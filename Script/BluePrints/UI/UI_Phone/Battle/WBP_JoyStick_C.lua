@@ -28,9 +28,17 @@ function WBP_JoyStick_C:Construct()
       end
     end
   end)
+  self:InitJoyStickHitGuard()
+  self:AddTimer(0.9, function()
+    if IsValid(self) and not self.IsHide then
+      UIManager(self):SetRealVirtualJoystickZOrder(6)
+    end
+  end, false, 0, "JoyStickZOrderFix")
 end
 
 function WBP_JoyStick_C:Destruct()
+  self:RemoveTimer("JoyStickHitGuard")
+  self:RemoveTimer("JoyStickZOrderFix")
   self:RecoverOriginalPosition()
   EventManager:RemoveEvent(EventID.OnSwitchMobileHUDLayout, self)
   EventManager:RemoveEvent(EventID.OnMobileHudPlanChanged, self)
@@ -170,52 +178,4 @@ function WBP_JoyStick_C:UpdateMobileLayoutInfoByServerData(OpType, LayoutPlan)
       ResponseRangeScale = FVector2D(MoveAutoPosData.ScaleX, MoveAutoPosData.ScaleY)
       local CanvasSlot = UWidgetLayoutLibrary.SlotAsCanvasSlot(self.JoystickMoveNode)
       CanvasSlot:SetPosition(NodeResponseRange)
-      self.JoystickMoveNode:SetRenderScale(ResponseRangeScale)
-    else
-      local NodeResponseRange = self.JoystickMoveNodePosition + FVector2D(0, SafeZonePaddingBottom)
-      ResponseRange = self.JoystickMoveNodePosition + FVector2D(SafeZonePaddingLeft, 0)
-      ResponseRangeScale = FVector2D(1, 1)
-      local CanvasSlot = UWidgetLayoutLibrary.SlotAsCanvasSlot(self.JoystickMoveNode)
-      CanvasSlot:SetPosition(NodeResponseRange)
-    end
-    local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
-    local UIManager = GameInstance:GetGameUIManager()
-    UIManager:SetVirtualJoystickCustomData(InteractionSize, Center, CenterScale, ResponseRange, ResponseRangeScale)
-  end
-end
-
-function WBP_JoyStick_C:GetOriginalPosition()
-  local CanvasSlot = UWidgetLayoutLibrary.SlotAsCanvasSlot(self.JoystickNode)
-  self.JoystickNodePosition = CanvasSlot:GetPosition()
-  local CanvasSlot = UWidgetLayoutLibrary.SlotAsCanvasSlot(self.JoystickMoveNode)
-  self.JoystickMoveNodePosition = CanvasSlot:GetPosition()
-end
-
-function WBP_JoyStick_C:RecoverOriginalPosition()
-  if self.JoystickNodePosition then
-    local CanvasSlot = UWidgetLayoutLibrary.SlotAsCanvasSlot(self.JoystickNode)
-    CanvasSlot:SetPosition(self.JoystickNodePosition)
-  end
-  if self.JoystickMoveNodePosition then
-    local CanvasSlot = UWidgetLayoutLibrary.SlotAsCanvasSlot(self.JoystickMoveNode)
-    CanvasSlot:SetPosition(self.JoystickMoveNodePosition)
-  end
-end
-
-function WBP_JoyStick_C:UpdateMoveModel(NewValue)
-  local CachedMoveModel = NewValue
-  if nil == CachedMoveModel then
-    CachedMoveModel = EMCache:Get("MoveModel")
-  end
-  if nil == CachedMoveModel then
-    local DefaultValueString = DataMgr.Option.MoveModel.DefaultValueM
-    local DefaultValue = "True" == DefaultValueString and true or false
-    EMCache:Set("MoveModel", DefaultValue)
-    CachedMoveModel = DefaultValue
-  end
-  local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
-  local UIManager = GameInstance:GetGameUIManager()
-  UIManager:SetVirtualJoystickIsStable(not CachedMoveModel)
-end
-
-return WBP_JoyStick_C
+      self.JoystickMoveNode:SetRenderScale(ResponseRang

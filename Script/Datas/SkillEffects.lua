@@ -36471,7 +36471,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
       [1] = {
-        BaseAttr = "ATK_Melee",
+        BaseAttr = "ATK_Char",
         DamageTag = T.RT_123,
         DamageType = "Psionic",
         Function = "Damage",
