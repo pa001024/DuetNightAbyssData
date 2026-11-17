@@ -72,31 +72,27 @@ describe("skill 模块", () => {
         ])
     })
 
-    test("召唤物 effect 索引懒加载且只构建一次", () => {
-        const tableReads: string[] = []
-        let indexBuilds = 0
-        const dm = {
-            getTable(name: string) {
-                tableReads.push(name)
-                return {}
+    test("伤害字段 tag 仅来自官方 DamageTag，Summon 映射为召唤物", async () => {
+        const g = new Graph()
+        g.defineModule({
+            name: "skill",
+            deps: [],
+            outputs: false,
+            build: ctx => skillModule(ctx),
+        })
+        const artifacts = await g.build({})
+        const s = artifacts.get("skill") as unknown as SkillArtifacts
+        const skillEffects = {
+            "210253": {
+                TaskEffects: [
+                    { Function: "Damage", DamageTag: ["Skill", "Summon"] },
+                    { Function: "CutToughness", Value: 120, BossValue: 50 },
+                ],
             },
-            findSummonEffectIds() {
-                indexBuilds++
-                return [1, 2]
-            },
+            "600401": { TaskEffects: [{ Function: "Damage", DamageTag: ["Skill"] }] },
         }
-        const artifacts = skillModule({ dm } as any)
-        expect(tableReads).toEqual([])
-
-        artifacts.resolveFieldCombatMeta("$#SkillEffects[1]", { "1": { TaskEffects: [] } })
-        expect(indexBuilds).toBe(0)
-        artifacts.resolveFieldCombatMeta("$#SkillEffects[1]", { "1": { TaskEffects: [{ Function: "Damage" }] } })
-        expect(tableReads).toEqual([])
-        expect(indexBuilds).toBe(1)
-
-        artifacts.resolveFieldCombatMeta("$#SkillEffects[1]", { "1": { TaskEffects: [] } })
-        expect(tableReads).toHaveLength(0)
-        expect(indexBuilds).toBe(1)
+        expect(s.resolveFieldCombatMeta("$#SkillEffects[210253].TaskEffects[1]", skillEffects).tag).toEqual(["技能", "召唤物"])
+        expect(s.resolveFieldCombatMeta("$#SkillEffects[600401].TaskEffects[1]", skillEffects).tag).toEqual(["技能"])
     })
 
     test("calcSkillDesc 计算技能描述值", () => {

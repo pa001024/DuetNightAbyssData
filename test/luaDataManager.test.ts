@@ -76,21 +76,10 @@ describe("LuaDataManager", () => {
         expect(dm.materializedTableNames).not.toContain("Skill")
     })
 
-    test("召唤物效果索引包含已验证的静态 ID", () => {
+    test("SkillEffects 的官方召唤物伤害标签", () => {
         const dm = getLuaDataManager()
-        const ids = dm.findSummonEffectIds()
-        expect(ids).toContain(600401)
-        expect(ids).toContain(210263)
-        for (const id of [180113, 310216, 310322, 310331, 430122, 430123, 430125]) {
-            expect(ids).toContain(id)
-        }
-    })
-
-    test("召唤物效果索引返回副本", () => {
-        const dm = new LuaDataManager()
-        const first = dm.findSummonEffectIds()
-        first.pop()
-        expect(dm.findSummonEffectIds().length).toBeGreaterThan(first.length)
+        const effect = dm.getTableItem("SkillEffects", 210253) as any
+        expect(effect.TaskEffects[0].DamageTag).toContain("Summon")
     })
 
     test("Lua 表可直接读取（Fish）", () => {

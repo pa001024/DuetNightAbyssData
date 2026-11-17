@@ -20,7 +20,6 @@ import type { LuaState } from "fengari"
 import { lauxlib, lua, lualib, to_jsstring, to_luastring } from "fengari"
 import { type LuaValue, luaValueToJs } from "./luaToJs.ts"
 import { GT_RE, installBaseStubs, installUtils, registerDatasPreload } from "./stubs.ts"
-import { SUMMON_EFFECT_IDS } from "./summonEffectIds.ts"
 
 const PROJECT_ROOT = join(import.meta.dir, "..", "..")
 
@@ -573,11 +572,6 @@ export class LuaDataManager {
         lua.lua_pop(L, 1)
         if (!Array.isArray(result)) return []
         return result.filter((value): value is number | string => typeof value === "number" || typeof value === "string")
-    }
-
-    /** 在 Lua VM 内构建召唤物伤害 effect 索引，只把 ID 数组返回到 TS。 */
-    findSummonEffectIds(): number[] {
-        return [...SUMMON_EFFECT_IDS]
     }
 
     /** 已加载的 Datas 表名（供调试/统计） */

@@ -106,6 +106,7 @@ export const DAMAGE_TAG_CN: Record<string, string> = {
     Explode: "爆炸",
     BonusDamage: "追加",
     HyperTrigger: "充盈",
+    Summon: "召唤物",
 }
 
 /** 伤害类型 → 中文（沿用旧版导出的类型表） */
@@ -410,18 +411,12 @@ export function skillModule(ctx: ModuleContext) {
 
     const damageTagCn = (tag: string): string => DAMAGE_TAG_CN[tag] ?? tag
 
-    /** 从 SkillEffects 解析字段的削韧/Boss削韧/tag/延迟/卡肉。召唤物索引只在首次使用时构建。 */
-    let summonEffectIds: ReadonlySet<number> | undefined
-    const getSummonEffectIds = (): ReadonlySet<number> => {
-        if (summonEffectIds === undefined) summonEffectIds = buildSummonEffectIds(dm)
-        return summonEffectIds
-    }
-
+    /** 从 SkillEffects 解析字段的削韧/Boss削韧/tag/延迟/卡肉。 */
     const resolveFieldCombatMeta = (
         descValue: string,
         skillEffects?: Record<string, any>
     ): { isDamage: boolean; 削韧?: number; Boss削韧?: number; tag?: string[]; 延迟?: number; 卡肉?: number } =>
-        resolveFieldCombatMetaImpl(descValue, skillEffects ?? skillEffectsData, getSummonEffectIds)
+        resolveFieldCombatMetaImpl(descValue, skillEffects ?? skillEffectsData)
 
     /** 技能字段解释（对齐 char.process_skill_desc 的核心路径） */
     const explainSkillFields = (skillEntry: Record<string, unknown>, _tableId: number, _maxLevel?: number): unknown[] => {
@@ -736,8 +731,7 @@ function extractCreaturesImpl(skillId: number, keepHidden: boolean, deps: Creatu
 /** 从 SkillEffects 解析字段的削韧/Boss削韧/tag/延迟/卡肉（独立实现，供多处共用） */
 export function resolveFieldCombatMetaImpl(
     descValue: string,
-    skillEffects: Record<string, any> | ((id: number | string) => any),
-    summonEffectIds?: ReadonlySet<number> | (() => ReadonlySet<number>)
+    skillEffects: Record<string, any> | ((id: number | string) => any)
 ): { isDamage: boolean; 削韧?: number; Boss削韧?: number; tag?: string[]; 延迟?: number; 卡肉?: number } {
     const references: Array<{ effectId: number; taskIndex?: number }> = []
     const seenReferences = new Set<string>()
@@ -753,15 +747,6 @@ export function resolveFieldCombatMetaImpl(
     if (references.length === 0) return { isDamage: false }
     const result: { isDamage: boolean; 削韧?: number; Boss削韧?: number; tag?: string[]; 延迟?: number; 卡肉?: number } = {
         isDamage: false,
-    }
-
-    let summonEffectSet: ReadonlySet<number> | undefined
-    const isSummonEffect = (effectId: number): boolean => {
-        if (summonEffectIds === undefined) return false
-        if (summonEffectSet === undefined) {
-            summonEffectSet = typeof summonEffectIds === "function" ? summonEffectIds() : summonEffectIds
-        }
-        return summonEffectSet.has(effectId)
     }
 
     for (const { effectId, taskIndex } of references) {
@@ -802,20 +787,8 @@ export function resolveFieldCombatMetaImpl(
                 }
             }
         }
-        if (
-            (selectedTasks as Array<Record<string, any>>).some((task: Record<string, any>) => task.Function === "Damage") &&
-            isSummonEffect(effectId) &&
-            !(result.tag ?? []).includes("召唤物")
-        ) {
-            ;(result.tag ??= []).push("召唤物")
-        }
     }
     return result
-}
-
-/** 从召唤单位的数据链收集其 SkillEffects 伤害 ID。 */
-function buildSummonEffectIds(dm: ModuleContext["dm"]): ReadonlySet<number> {
-    return new Set(dm.findSummonEffectIds())
 }
 
 function asArray(v: unknown): unknown[] {
