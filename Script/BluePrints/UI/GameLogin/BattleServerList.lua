@@ -2,152 +2,98 @@ return {
   [101] = {
     area = "China",
     hostnum = 101,
-    ip = "10.18.200.101",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 6035
   },
   [102] = {
     area = "China",
     hostnum = 102,
-    ip = "10.18.200.102",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 10000
   },
   [103] = {
     area = "China",
     hostnum = 103,
-    ip = "10.18.200.113",
-    port = 8000
-  },
-  [104] = {
-    area = "America",
-    hostnum = 104,
-    ip = "10.110.0.30",
-    port = 8000
-  },
-  [105] = {
-    area = "Europe",
-    hostnum = 105,
-    ip = "10.50.0.91",
-    port = 8000
-  },
-  [106] = {
-    area = "China",
-    hostnum = 106,
-    ip = "10.112.0.43",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 10100
   },
   [108] = {
     area = "China",
     hostnum = 108,
-    ip = "10.18.200.62",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 10200
   },
   [201] = {
     area = "China",
     hostnum = 201,
-    ip = "10.112.0.214",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24000
   },
   [202] = {
     area = "China",
     hostnum = 202,
-    ip = "10.112.0.29",
-    port = 8000
-  },
-  [203] = {
-    area = "China",
-    hostnum = 203,
-    ip = "10.112.0.31",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24100
   },
   [204] = {
     area = "China",
     hostnum = 204,
-    ip = "10.112.0.251",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24200
   },
   [205] = {
     area = "China",
     hostnum = 205,
-    ip = "10.112.0.32",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24300
+  },
+  [206] = {
+    area = "China",
+    hostnum = 206,
+    ip = "47.111.169.7",
+    port = 25700
+  },
+  [207] = {
+    area = "China",
+    hostnum = 207,
+    ip = "47.111.169.7",
+    port = 25800
+  },
+  [208] = {
+    area = "China",
+    hostnum = 208,
+    ip = "47.111.169.7",
+    port = 25900
   },
   [303] = {
     area = "China",
     hostnum = 303,
-    ip = "10.18.200.171",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 10300
   },
   [306] = {
     area = "China",
     hostnum = 306,
-    ip = "10.18.7.153",
-    port = 8000
-  },
-  [307] = {
-    area = "China",
-    hostnum = 307,
-    ip = "10.18.8.171",
-    port = 8000
-  },
-  [308] = {
-    area = "China",
-    hostnum = 308,
     ip = "10.18.200.76",
-    port = 8000
-  },
-  [309] = {
-    area = "China",
-    hostnum = 309,
-    ip = "10.18.200.55",
-    port = 28000
-  },
-  [311] = {
-    area = "China",
-    hostnum = 311,
-    ip = "10.18.8.155",
-    port = 18000
-  },
-  [312] = {
-    area = "China",
-    hostnum = 312,
-    ip = "10.18.8.245",
-    port = 8000
-  },
-  [313] = {
-    area = "China",
-    hostnum = 313,
-    ip = "10.18.200.6",
-    port = 18000
+    port = 10400
   },
   [314] = {
     area = "China",
     hostnum = 314,
-    ip = "10.18.200.79",
-    port = 8000
-  },
-  [317] = {
-    area = "China",
-    hostnum = 317,
-    ip = "10.112.0.81",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 10500
   },
   [318] = {
     area = "China",
     hostnum = 318,
-    ip = "10.18.200.64",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 10600
   },
   [319] = {
     area = "China",
     hostnum = 319,
-    ip = "10.18.200.104",
-    port = 8000
-  },
-  [333] = {
-    area = "China",
-    hostnum = 333,
-    ip = "10.18.5.70",
-    port = 8000
+    ip = "10.18.200.76",
+    port = 10700
   },
   [398] = {
     area = "China",
@@ -164,80 +110,44 @@ return {
   [401] = {
     area = "China",
     hostnum = 401,
-    ip = "10.112.0.21",
-    port = 8000
-  },
-  [402] = {
-    area = "China",
-    hostnum = 402,
-    ip = "10.112.0.30",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24400
   },
   [403] = {
     area = "Asian",
     hostnum = 403,
-    ip = "10.10.0.43",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24500
   },
   [501] = {
     area = "China",
     hostnum = 501,
-    ip = "10.112.0.147",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24600
   },
   [502] = {
     area = "Asian",
     hostnum = 502,
-    ip = "10.1.0.2",
-    port = 8000
-  },
-  [511] = {
-    area = "Asian",
-    hostnum = 512,
-    ip = "10.113.0.2",
-    port = 8000
-  },
-  [513] = {
-    area = "SEA",
-    hostnum = 514,
-    ip = "10.113.0.1",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24700
   },
   [5001] = {
     area = "China",
     hostnum = 5001,
-    ip = "10.112.0.199",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24800
   },
   [5002] = {
     area = "China",
     hostnum = 5002,
-    ip = "172.16.0.119",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 24900
   },
   [5003] = {
     area = "America",
     hostnum = 5003,
-    ip = "10.100.1.40",
-    port = 8000
-  },
-  [5004] = {
-    area = "China",
-    hostnum = 5004,
-    ip = "10.112.0.168",
-    port = 8000
-  },
-  [5005] = {
-    area = "America",
-    hostnum = 5005,
-    ip = "10.100.0.12",
-    port = 8000
-  },
-  [6001] = {
-    area = "China",
-    hostnum = 6001,
-    ip = "10.112.0.165",
-    port = 8000
+    ip = "43.130.78.193",
+    port = 25000
   },
   [7001] = {
     area = "China",
@@ -263,26 +173,14 @@ return {
     ip = "172.22.32.134",
     port = 8000
   },
-  [8003] = {
-    area = "America",
-    hostnum = 8003,
-    ip = "10.110.0.36",
-    port = 8000
-  },
-  [8004] = {
-    area = "Europe",
-    hostnum = 8004,
-    ip = "10.50.0.133",
-    port = 8000
-  },
   [10001] = {
     area = "China",
     hostnum = 10051,
     ip = "10.112.0.53",
     port = {
-      [1] = 8000,
-      [2] = 8001,
-      [3] = 8002
+      8000,
+      8001,
+      8002
     }
   },
   [20001] = {
@@ -306,37 +204,37 @@ return {
   [70001] = {
     area = "China",
     hostnum = 70001,
-    ip = "10.112.0.164",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 25100
   },
   [70002] = {
     area = "Asian",
     hostnum = 70002,
-    ip = "10.10.0.18",
-    port = 8000
+    ip = "101.32.100.102",
+    port = 25200
   },
   [70003] = {
     area = "America",
     hostnum = 70003,
-    ip = "10.110.0.18",
-    port = 8000
+    ip = "43.130.78.193",
+    port = 25300
   },
   [80001] = {
     area = "China",
     hostnum = 80001,
-    ip = "10.112.0.42",
-    port = 8000
+    ip = "47.111.169.7",
+    port = 25400
   },
   [80002] = {
     area = "Asian",
     hostnum = 80002,
-    ip = "10.10.0.141",
-    port = 8000
+    ip = "101.32.100.102",
+    port = 25500
   },
   [80003] = {
     area = "America",
     hostnum = 80003,
-    ip = "10.110.5.171",
-    port = 8000
+    ip = "43.130.78.193",
+    port = 25600
   }
 }

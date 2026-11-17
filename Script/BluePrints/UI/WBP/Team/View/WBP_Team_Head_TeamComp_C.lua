@@ -1,9 +1,36 @@
 local FriendModel = FriendController:GetModel()
 local TeamModel = TeamController:GetModel()
 local TeamHallController = require("BluePrints.UI.WBP.TeamHall.TeamHallController")
+
+local function ToInteger(Value)
+  if type(Value) == "number" then
+    return math.tointeger(Value)
+  end
+  if type(Value) ~= "string" or not string.match(Value, "^%d+$") then
+    return nil
+  end
+  return math.tointeger(tonumber(Value))
+end
+
+local function IsSameInteger(Left, Right)
+  local LeftInteger = ToInteger(Left)
+  local RightInteger = ToInteger(Right)
+  return nil ~= LeftInteger and LeftInteger == RightInteger
+end
+
 local Component = {}
 
+function Component:ResetTeamHallHeadMenuRequest()
+  self.TeamHallMenuAvatarRequestVersion = (self.TeamHallMenuAvatarRequestVersion or 0) + 1
+  self.bTeamHallMenuAvatarRequesting = false
+  self.TeamHallMenuAvatarInfo = nil
+  if self.Head_Anchor and self.Head_Anchor:IsOpen() then
+    self.Head_Anchor:Close()
+  end
+end
+
 function Component:InitComp(Owner, MemberInfo, Index, bAnim)
+  self:ResetTeamHallHeadMenuRequest()
   self.MemberInfo = MemberInfo
   self.Owner = Owner
   self.Panel_Level:SetVisibility(UIConst.VisibilityOp.Collapsed)
@@ -57,8 +84,16 @@ function Component:OpenTeamHallHeadMenu()
     return
   end
   self.bTeamHallMenuAvatarRequesting = true
+  local RequestVersion = self.TeamHallMenuAvatarRequestVersion
+  local RequestUid = self.MemberInfo and self.MemberInfo.Uid
   TeamHallController:ResolveRecruitmentPlayerAvatarInfo(self.MemberInfo, function(AvatarInfo)
     if not IsValid(self) then
+      return
+    end
+    if RequestVersion ~= self.TeamHallMenuAvatarRequestVersion then
+      return
+    end
+    if not IsSameInteger(self.MemberInfo and self.MemberInfo.Uid, RequestUid) then
       return
     end
     self.bTeamHallMenuAvatarRequesting = false

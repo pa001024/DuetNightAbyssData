@@ -1,7 +1,9 @@
 local Component = {}
 
 function Component:InitAbyss()
-  self:InitAbyssRoomInfo()
+  if not self:InitAbyssRoomInfo() then
+    return
+  end
   self:InitAbyssUi()
   self:HandleAbyssRoomSelection(self.AbyssDungeonIndex)
   self.Abyss_Btn_L.Btn_Click.OnClicked:Add(self, function()
@@ -64,7 +66,7 @@ function Component:InitAbyssRoomInfo()
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     DebugPrint("thy      AbyssSettlement can not get Avatar!!!")
-    return
+    return false
   end
   self.AbyssName = GText(DataMgr.AbyssSeason[self.AbyssId].AbyssIdName)
   local levelName = string.format(GText("Abyss_LevelName"), self.AbyssLevelId)
@@ -74,12 +76,12 @@ function Component:InitAbyssRoomInfo()
   self.AbyssInfo = Avatar.Abysses[self.AbyssId]
   if not self.AbyssInfo then
     DebugPrint("thy     self.AbyssInfo is nil")
-    return
+    return false
   end
   self.AbyssLevelInfo = self.AbyssInfo.AbyssLevelList[self.AbyssLevelId]
   if not self.AbyssLevelInfo then
     DebugPrint("thy      self.AbyssLevelInfo is nil")
-    return
+    return false
   end
   self.AbyssProgress = self.AbyssLevelInfo.AbyssLevelProgress
   self.PassARoomNum = self.AbyssProgress[1]
@@ -92,6 +94,7 @@ function Component:InitAbyssRoomInfo()
   self.ARoomNum = self.AbyssLevelInfo.DungeonReward1
   self.BRoomNum = self.AbyssLevelInfo.DungeonReward2
   self.AbyssTeamInfo = self.AbyssLevelInfo.AbyssLockedTeamList
+  return true
 end
 
 function Component:RefreshAbyssRoomInfo(index)
@@ -212,7 +215,10 @@ function Component:RefreshAbyssRoomInfo(index)
 end
 
 function Component:RefreshAbyssTeamInfo(index)
-  local TeamInfo = self.AbyssTeamInfo[index]
+  local TeamInfo = self.AbyssTeamInfo and self.AbyssTeamInfo[index]
+  if not TeamInfo then
+    return
+  end
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return

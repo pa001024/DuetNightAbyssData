@@ -383,13 +383,24 @@ function M:RefreshViewAfterPageDataSet(ActivityConfigData, PageConfigData)
 end
 
 function M:RefreshCurrentBGVideo()
+  if self.bSkipBackgroundRefreshOnSeasonReturn and UIManager(self):GetCurrentState() == self then
+    self.bSkipBackgroundRefreshOnSeasonReturn = nil
+    if self:IsExistTimer(RefreshActivityEntryVideoTimerName) then
+      self:RemoveTimer(RefreshActivityEntryVideoTimerName)
+      local VideoBgWidget = self.CurrentVideoBgWidget
+      if IsValid(VideoBgWidget) then
+        VideoBgWidget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+      end
+    end
+    return
+  end
   local VideoBgWidget = self.CurrentVideoBgWidget
   if not IsValid(VideoBgWidget) then
     return
   end
   self:PlayCurrentActiveBgInAnimation()
   local CurrentActiveBg = self.CurrentActiveBg
-  if IsValid(CurrentActiveBg) and CurrentActiveBg.In ~= nil and CurrentActiveBg:IsAnimationPlaying(CurrentActiveBg.In) then
+  if IsValid(CurrentActiveBg) and nil ~= CurrentActiveBg.In and CurrentActiveBg:IsAnimationPlaying(CurrentActiveBg.In) then
     return
   end
   VideoBgWidget:SetVisibility(UIConst.VisibilityOp.Collapsed)

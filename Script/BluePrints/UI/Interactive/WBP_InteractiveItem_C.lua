@@ -391,7 +391,11 @@ function WBP_InteractiveItem_C:UpdateCostItemDetail()
     DebugPrint(ErrorTag, "WBP_InteractiveItem_C ShowCostItemInfo IconPath 加载失败, 使用默认图标")
   end
   self.Img_Currency:SetBrushFromTexture(IconObj)
-  self.Text_Cost:SetText(CostItemInfo.CostNum)
+  if CostItemInfo.CostText then
+    self.Text_Cost:SetText(CostItemInfo.CostText)
+  else
+    self.Text_Cost:SetText(CostItemInfo.CostNum)
+  end
   if CostItemInfo.PossessNum < CostItemInfo.CostNum then
     self.Text_Cost:SetColorAndOpacity(self.UnEnoughColor)
   else

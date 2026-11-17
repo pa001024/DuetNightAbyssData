@@ -1323,5 +1323,21 @@ return ReadOnly("GuideBook", {
     GuideNoteTab = 2,
     MonsterId = 9500001,
     RewardId = 7000
+  },
+  [1031] = {
+    CompleteUIGuideId = 10025,
+    GuideId = 10025,
+    GuideNoteId = 1031,
+    GuideNoteTab = 2,
+    MonsterId = 10025,
+    RewardId = 7000
+  },
+  [1032] = {
+    CompleteUIGuideId = 10026,
+    GuideId = 10026,
+    GuideNoteId = 1032,
+    GuideNoteTab = 2,
+    MonsterId = 10026,
+    RewardId = 7000
   }
 })

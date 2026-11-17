@@ -241,83 +241,7 @@ function Component:CheckActionMappingAdd()
 end
 
 function Component:CheckActionMappingWithAvatar()
-  local InputSetting = UE4.UInputSettings.GetInputSettings()
-  local ActionMappings = InputSetting.ActionMappings:ToTable()
-  local EngineActionMappings = {}
-  local KeyInfo = DataMgr.KeyboardMap
-  for k, v in ipairs(ActionMappings) do
-    local Res = string.find(v.Key.KeyName, "Gamepad")
-    local KeyData = DataMgr.KeyboardMap[v.ActionName]
-    if nil == Res and KeyData and KeyData.IsShowInSetting then
-      EngineActionMappings[v.ActionName] = v
-    end
-  end
-  local AxisMappings = InputSetting.AxisMappings:ToTable()
-  for k, v in ipairs(AxisMappings) do
-    local Res = string.find(v.Key.KeyName, "Gamepad")
-    local Res2 = string.find(v.AxisName, "Talk")
-    if nil == Res2 and nil == Res and DataMgr.AxisName2ActionName[v.AxisName] then
-      local ActionName = ResolveAxisActionName(v.AxisName, v.Scale)
-      if ActionName then
-        EngineActionMappings[ActionName] = v
-      end
-    end
-  end
-  local AddActionList = {}
-  if 0 == self.ActionMapping:Length() then
-    for Action, Data in pairs(KeyInfo) do
-      local EngineAction = EngineActionMappings[Action]
-      if Data.CanChanged then
-        if Data.AxisActionName then
-          if EngineAction and EngineAction.Key.KeyName ~= Data.Key then
-            local NewKey = UE4.EKeys[Data.Key]
-            if NewKey then
-              InputSetting:RemoveAxisMapping(EngineAction)
-              EngineAction.Key = NewKey
-              local Scale = tonumber(Data.Scale)
-              EngineAction.Scale = Scale
-              table.insert(AddActionList, EngineAction)
-            end
-          end
-        elseif EngineAction and EngineAction.Key.KeyName ~= Data.Key then
-          InputSetting:RemoveActionMapping(EngineAction)
-          local NewKey = UE4.EKeys[Data.Key]
-          if NewKey then
-            EngineAction.Key = NewKey
-            InputSetting:AddActionMapping(EngineAction)
-          end
-        end
-      end
-    end
-  else
-    for Action, Key in pairs(self.ActionMapping) do
-      local EngineAction = EngineActionMappings[Action]
-      local ActionInfo = DataMgr.KeyboardMap[Action]
-      if ActionInfo and ActionInfo.AxisActionName then
-        if EngineAction and EngineAction.Key.KeyName ~= Key then
-          local NewKey = UE4.EKeys[Key]
-          if NewKey then
-            InputSetting:RemoveAxisMapping(EngineAction)
-            EngineAction.Key = NewKey
-            local Scale = tonumber(ActionInfo.Scale)
-            EngineAction.Scale = Scale
-            table.insert(AddActionList, EngineAction)
-          end
-        end
-      elseif EngineAction and EngineAction.Key.KeyName ~= Key then
-        InputSetting:RemoveActionMapping(EngineAction)
-        local NewKey = UE4.EKeys[Key]
-        if NewKey then
-          EngineAction.Key = NewKey
-          InputSetting:AddActionMapping(EngineAction)
-        end
-      end
-    end
-  end
-  for _, value in pairs(AddActionList) do
-    InputSetting:AddAxisMapping(value)
-  end
-  InputSetting:SaveKeyMappings()
+  self:ApplyKeyMappingToEngine(self:GetCurrentKeyMapping())
 end
 
 function Component:UpdateSignBoardNpc(SignBoard, NpcId)
@@ -328,19 +252,6 @@ function Component:UpdateSignBoardNpc(SignBoard, NpcId)
   end
   
   self:CallServer("UpdateSignBoardNpc", callback, SignBoard, NpcId)
-end
-
-function Component:UpdateActionMapping(ActionMapping, Callback)
-  local function callback(Ret)
-    self.logger.debug("UpdateActionMapping", Ret, ActionMapping)
-    
-    EventManager:FireEvent(EventID.OnUpdateActionMapping, Ret, ActionMapping)
-    if Callback then
-      Callback(Ret, ActionMapping)
-    end
-  end
-  
-  self:CallServer("UpdateActionMapping", callback, ActionMapping)
 end
 
 function Component:CheckSignBoardNpcDailyTalkIsLimit(NpcId)
@@ -441,6 +352,113 @@ function Component:TriggerRecordSignBoardNpcTalk(NpcId, DialogueId)
   end
   
   self:CallServer("TriggerRecordSignBoardNpcTalk", Callback, NpcId, DialogueId)
+end
+
+function Component:GetSettingPlan()
+  return SerializeUtils:UnSerialize(self.SettingPlan)
+end
+
+function Component:UpdateSettingPlan(PlanInfo, Callback)
+  self.logger.debug("UpdateSettingPlan Begin")
+  
+  local function OnUpdated(Ret)
+    self.logger.debug("UpdateSettingPlan Callback", Ret)
+    if Callback then
+      Callback(Ret)
+    end
+  end
+  
+  self:CallServer("UpdateSettingPlan", OnUpdated, PlanInfo)
+end
+
+function Component:GetCurrentKeyboardPlanIndex()
+  return self:GetSettingPlan().KeyboardPlanIndex or 1
+end
+
+function Component:GetKeyboardPlanMapping(PlanIndex, bDefault)
+  local SavedMapping
+  if not bDefault then
+    local SavedPlans = self:GetSettingPlan().KeyboardPlans or {}
+    SavedMapping = SavedPlans[PlanIndex]
+    if not SavedMapping and 1 == PlanIndex and self.ActionMapping:Length() > 0 then
+      SavedMapping = self.ActionMapping
+    end
+  end
+  local Mapping = {}
+  for ActionName, Data in pairs(DataMgr.KeyboardMap) do
+    if Data.IsShowInSetting and Data.CanChanged then
+      local DefaultKey = PlanIndex > 1 and Data["Key" .. PlanIndex] or Data.Key
+      Mapping[ActionName] = SavedMapping and SavedMapping[ActionName] or DefaultKey
+    end
+  end
+  return Mapping
+end
+
+function Component:GetCurrentKeyMapping()
+  if not self.CurrentKeyMapping or self.CurrentKeyMappingSource ~= self.SettingPlan then
+    self.CurrentKeyMapping = self:GetKeyboardPlanMapping(self:GetCurrentKeyboardPlanIndex())
+    self.CurrentKeyMappingSource = self.SettingPlan
+  end
+  return self.CurrentKeyMapping
+end
+
+function Component:SaveKeyboardPlan(PlanIndex, Mapping, Callback)
+  local SettingPlan = self:GetSettingPlan()
+  SettingPlan.KeyboardPlanIndex = PlanIndex
+  SettingPlan.KeyboardPlans = SettingPlan.KeyboardPlans or {}
+  SettingPlan.KeyboardPlans[PlanIndex] = Mapping
+  self:UpdateSettingPlan(SettingPlan, function(Ret)
+    if ErrorCode:Check(Ret) then
+      self:ApplyKeyMappingToEngine(Mapping)
+      EventManager:FireEvent(EventID.OnChangeKeyBoardSet)
+    end
+    if Callback then
+      Callback(Ret)
+    end
+  end)
+end
+
+function Component:ApplyKeyMappingToEngine(Mapping)
+  local InputSetting = UE4.UInputSettings.GetInputSettings()
+  local EngineMappings = {}
+  for _, ActionMapping in ipairs(InputSetting.ActionMappings:ToTable()) do
+    if Mapping[ActionMapping.ActionName] and not string.find(ActionMapping.Key.KeyName, "Gamepad") then
+      EngineMappings[ActionMapping.ActionName] = ActionMapping
+    end
+  end
+  for _, AxisMapping in ipairs(InputSetting.AxisMappings:ToTable()) do
+    if not string.find(AxisMapping.Key.KeyName, "Gamepad") and not string.find(AxisMapping.AxisName, "Talk") then
+      local ActionName = ResolveAxisActionName(AxisMapping.AxisName, AxisMapping.Scale)
+      if ActionName and Mapping[ActionName] then
+        EngineMappings[ActionName] = AxisMapping
+      end
+    end
+  end
+  local ChangedActions = {}
+  for ActionName, EngineMapping in pairs(EngineMappings) do
+    if EngineMapping.Key.KeyName ~= Mapping[ActionName] and UE4.EKeys[Mapping[ActionName]] then
+      table.insert(ChangedActions, ActionName)
+    end
+  end
+  for _, ActionName in ipairs(ChangedActions) do
+    if DataMgr.KeyboardMap[ActionName].AxisActionName then
+      InputSetting:RemoveAxisMapping(EngineMappings[ActionName])
+    else
+      InputSetting:RemoveActionMapping(EngineMappings[ActionName])
+    end
+  end
+  for _, ActionName in ipairs(ChangedActions) do
+    local EngineMapping = EngineMappings[ActionName]
+    local KeyData = DataMgr.KeyboardMap[ActionName]
+    EngineMapping.Key = UE4.EKeys[Mapping[ActionName]]
+    if KeyData.AxisActionName then
+      EngineMapping.Scale = tonumber(KeyData.Scale)
+      InputSetting:AddAxisMapping(EngineMapping)
+    else
+      InputSetting:AddActionMapping(EngineMapping)
+    end
+  end
+  InputSetting:SaveKeyMappings()
 end
 
 function Component:GetCurrentMobileHudPlanIndex()

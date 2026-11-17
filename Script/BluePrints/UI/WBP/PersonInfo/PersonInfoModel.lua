@@ -5,7 +5,6 @@ local DisplayDraft = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_D
 local DisplayConfig = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayConfig")
 local DisplayPersistence = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayPersistence")
 local PersonalInfoCustomTypes = require("BluePrints.Client.CustomTypes.PersonalInfo")
-local DisplayTypes = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayTypes")
 local CommonUtils = require("Utils.CommonUtils")
 local ArmoryUtils = require("BluePrints.UI.WBP.Armory.ArmoryUtils")
 local M = Class("BluePrints.Common.MVC.Model")
@@ -33,6 +32,68 @@ function M:Init()
   }
 end
 
+function M:CacheOtherRaidRankRecord(Uid, RankRecord)
+  if nil == Uid or type(RankRecord) ~= "table" then
+    return
+  end
+  if not self.OtherRaidRankRecordByUid then
+    self.OtherRaidRankRecordByUid = {}
+    self.OtherRaidRankRecordOrder = {}
+  end
+  local Key = tostring(Uid)
+  local Cache = self.OtherRaidRankRecordByUid
+  local Order = self.OtherRaidRankRecordOrder
+  if nil == Cache[Key] then
+    Order[#Order + 1] = Key
+    while #Order > 16 do
+      local OldKey = table.remove(Order, 1)
+      Cache[OldKey] = nil
+    end
+  end
+  Cache[Key] = RankRecord
+  if nil ~= self._PendingRaidUid and self._PendingRaidUid == Key then
+    local Cb = self._PendingRaidReady
+    self._PendingRaidUid = nil
+    self._PendingRaidReady = nil
+    if Cb then
+      Cb(RankRecord)
+    end
+  end
+end
+
+function M:WaitOtherRaidRankRecord(Uid, Callback)
+  if nil == Uid then
+    return
+  end
+  self._PendingRaidUid = tostring(Uid)
+  self._PendingRaidReady = Callback
+end
+
+function M:CancelWaitOtherRaidRankRecord()
+  self._PendingRaidUid = nil
+  self._PendingRaidReady = nil
+end
+
+function M:GetOtherRaidRankRecord(Uid)
+  if nil == Uid or not self.OtherRaidRankRecordByUid then
+    return nil
+  end
+  return self.OtherRaidRankRecordByUid[tostring(Uid)]
+end
+
+function M:GetOtherPersonUid()
+  if self:IsOwener() then
+    return nil
+  end
+  return self._PersonID
+end
+
+function M:HasRaidSeasonHistory()
+  local Info = self.OtherPersonInfo
+  local Records = Info and Info.RaidSeasonsRecord
+  return type(Records) == "table" and next(Records) ~= nil
+end
+
 function M:InitData(PlayerInfo)
   if self._Avatar == nil then
     self._Avatar = GWorld:GetAvatar()
@@ -45,6 +106,8 @@ function M:InitData(PlayerInfo)
     self.OtherPersonInfo = nil
   end
   self.OtherRaidSeasonRankRecord = nil
+  self.OtherInfoReadyTime = GWorld and GWorld.GetCurrentTime and GWorld:GetCurrentTime() or nil
+  self:CancelWaitOtherRaidRankRecord()
   self._DisplayPlan = {}
   self._DisplayPlan.CharDisplayPlans = {
     [1] = {},
@@ -505,124 +568,6 @@ function M:GetFirstOwnedCustomDisplaySceneId(FallbackSceneId)
   return FallbackSceneId or CurrentSceneId or 101
 end
 
-local function BuildTransformFromServerParam(ParamInfo)
-  if not ParamInfo then
-    return nil
-  end
-  local Position = ParamInfo.Position
-  local Rotation = ParamInfo.Rotation
-  if type(Position) ~= "table" and type(Rotation) ~= "table" then
-    return nil
-  end
-  local Location = FVector(PersonInfoCommon.RoundEditInteger(Position and Position[1]), PersonInfoCommon.RoundEditInteger(Position and Position[2]), PersonInfoCommon.RoundEditInteger(Position and Position[3]))
-  local Rotator = FRotator(PersonInfoCommon.RoundEditInteger(Rotation and Rotation[2]), PersonInfoCommon.RoundEditInteger(Rotation and Rotation[3]), PersonInfoCommon.RoundEditInteger(Rotation and Rotation[1]))
-  return FTransform(Rotator:ToQuat(), Location, FVector(1, 1, 1))
-end
-
-local function BuildTransformRotationFromServerParam(ParamInfo)
-  local Rotation = ParamInfo and ParamInfo.Rotation or nil
-  if type(Rotation) ~= "table" then
-    return nil
-  end
-  return {
-    Roll = PersonInfoCommon.RoundEditInteger(Rotation[1]),
-    Pitch = PersonInfoCommon.RoundEditInteger(Rotation[2]),
-    Yaw = PersonInfoCommon.RoundEditInteger(Rotation[3])
-  }
-end
-
-local function BuildCameraDataFromServerParam(CameraParam)
-  if not CameraParam then
-    return nil
-  end
-  local Position = CameraParam.Position
-  local Rotation = CameraParam.Rotation
-  if type(Position) ~= "table" or type(Rotation) ~= "table" then
-    return nil
-  end
-  if nil == Position[1] or nil == Position[2] or nil == Position[3] or nil == Rotation[1] or nil == Rotation[2] or nil == Rotation[3] then
-    return nil
-  end
-  local PositionX = Position and Position[1] or 0
-  local PositionY = Position and Position[2] or 0
-  local PositionZ = Position and Position[3] or 0
-  local RotationRoll = Rotation and Rotation[1] or 0
-  local RotationPitch = Rotation and Rotation[2] or 0
-  local RotationYaw = Rotation and Rotation[3] or 0
-  if 0 == PositionX and 0 == PositionY and 0 == PositionZ and 0 == RotationRoll and 0 == RotationPitch and 0 == RotationYaw then
-    DebugPrint("PersonInfoModel: ignore zero camera param from server")
-    return nil
-  end
-  local LocalPosition = {
-    X = PositionX,
-    Y = PositionY,
-    Z = PositionZ
-  }
-  local LocalRotation = {
-    Roll = RotationRoll,
-    Pitch = RotationPitch,
-    Yaw = RotationYaw
-  }
-  return {
-    LocalPosition = LocalPosition,
-    LocalRotation = LocalRotation,
-    Offset = {
-      Horizontal = LocalPosition.Y or 0,
-      Vertical = LocalPosition.Z or 0
-    },
-    Distance = LocalPosition.X or 0,
-    Rotation = {
-      Pitch = LocalRotation.Pitch or 0,
-      Yaw = LocalRotation.Yaw or 0
-    },
-    HasCustomCamera = true
-  }
-end
-
-local function BuildCharacterActionFromServerParam(CharParam)
-  if not CharParam then
-    return nil
-  end
-  local PoseId = CharParam.PoseId
-  if nil == PoseId then
-    return nil
-  end
-  local GestureConfig = PoseId and DataMgr.CustomGesture and DataMgr.CustomGesture[PoseId] or nil
-  if not GestureConfig then
-    return nil
-  end
-  local ReleaseWheel = GestureConfig.ReleaseWheel
-  if ReleaseWheel and 0 ~= ReleaseWheel then
-    local Resource = DataMgr.Resource and DataMgr.Resource[ReleaseWheel] or nil
-    return {
-      PoseId = PoseId,
-      Mode = DisplayTypes.AnimMode.Montage,
-      GestureTag = GestureConfig.GestureTag or "Gesture",
-      ReleaseWheel = ReleaseWheel,
-      ResourceId = ReleaseWheel,
-      MontagePath = Resource and Resource.PlayAnim or nil
-    }
-  end
-  return {
-    PoseId = PoseId,
-    Mode = DisplayTypes.AnimMode.Sequence,
-    GestureTag = GestureConfig.GestureTag or "Pose",
-    Document = GestureConfig.Document,
-    PoseName = GestureConfig.PoseName
-  }
-end
-
-local function BuildDefaultWeaponActionFromWeaponData(WeaponData)
-  if not WeaponData then
-    return nil
-  end
-  local PoseTag = "Melee"
-  if WeaponData.HasTag and WeaponData:HasTag("Ranged") then
-    PoseTag = "Ranged"
-  end
-  return {PoseTag = PoseTag}
-end
-
 local function NormalizeCustomDisplayInfo(CustomDisplayInfo)
   if type(CustomDisplayInfo) ~= "table" then
     return CustomDisplayInfo
@@ -650,60 +595,8 @@ local function ResolveCustomDisplaySlotIndex(CharParam, FallbackIndex)
   return SlotIndex
 end
 
-local function BuildSortedCustomDisplayItemParams(ItemParamGroup)
-  local Entries = {}
-  if type(ItemParamGroup) ~= "table" then
-    return Entries
-  end
-  for Key, ItemParam in pairs(ItemParamGroup) do
-    if type(ItemParam) == "table" then
-      local ItemId = tonumber(ItemParam.ItemId) or tonumber(ItemParam.Id) or tonumber(Key)
-      if ItemId then
-        Entries[#Entries + 1] = {
-          ItemId = ItemId,
-          SlotIndex = tonumber(ItemParam.SlotIndex),
-          Param = ItemParam
-        }
-      end
-    end
-  end
-  table.sort(Entries, function(EntryA, EntryB)
-    if EntryA.SlotIndex and EntryB.SlotIndex then
-      if EntryA.SlotIndex == EntryB.SlotIndex then
-        return EntryA.ItemId < EntryB.ItemId
-      end
-      return EntryA.SlotIndex < EntryB.SlotIndex
-    end
-    if EntryA.SlotIndex then
-      return true
-    end
-    if EntryB.SlotIndex then
-      return false
-    end
-    return EntryA.ItemId < EntryB.ItemId
-  end)
-  return Entries
-end
-
 local function EnrichStickerData(Sticker)
-  if type(Sticker) ~= "table" then
-    return nil
-  end
-  local StickerId = tonumber(Sticker.StickerId or Sticker.Id)
-  if not StickerId or StickerId <= 0 then
-    return nil
-  end
-  local Position2D = Sticker.Position2D
-  local Cfg = DataMgr.CustomStick and DataMgr.CustomStick[StickerId] or nil
-  return {
-    StickerId = StickerId,
-    PosX = Sticker.PosX or type(Position2D) == "table" and Position2D[1] or 0,
-    PosY = Sticker.PosY or type(Position2D) == "table" and Position2D[2] or 0,
-    Scale = Sticker.Scale or 1,
-    Icon = Sticker.Icon or Cfg and Cfg.Icon or nil,
-    StickerPath = Sticker.StickerPath or Cfg and Cfg.StickerPath or Sticker.Icon or Cfg and Cfg.Icon or nil,
-    Name = Sticker.Name or Cfg and Cfg.Name or nil
-  }
+  return DisplayPersistence:BuildStickerDisplayData(Sticker)
 end
 
 function M:ResolveDisplayStickerData(Sticker)
@@ -766,53 +659,10 @@ local function BuildFilterSaveParam(Filter)
   }
 end
 
-local function BuildDisplayPetDataFromParam(PetParam, OwnerAvatar)
-  if type(PetParam) ~= "table" then
-    return nil
-  end
-  local UniqueId = tonumber(PetParam.UniqueId)
-  local PetId = tonumber(PetParam.PetId)
-  if (not (PetId and DataMgr.Pet) or not DataMgr.Pet[PetId]) and UniqueId and OwnerAvatar and OwnerAvatar.Pets then
-    local OwnedPet = OwnerAvatar.Pets[UniqueId]
-    PetId = OwnedPet and tonumber(OwnedPet.PetId) or nil
-  end
-  if not (PetId and DataMgr.Pet) or not DataMgr.Pet[PetId] then
-    return nil
-  end
-  return {PetId = PetId, UniqueId = UniqueId}
-end
-
-local function CollectPetParamEntries(PetParamGroup)
-  local Entries = {}
-  if type(PetParamGroup) ~= "table" then
-    return Entries
-  end
-  if type(PetParamGroup.Keys) == "function" and "function" == type(PetParamGroup.Get) then
-    for _, Key in ipairs(PetParamGroup:Keys() or {}) do
-      local Index = tonumber(Key)
-      local PetParam = PetParamGroup:Get(Key)
-      if Index and type(PetParam) == "table" then
-        Entries[#Entries + 1] = {Index = Index, Param = PetParam}
-      end
-    end
-  else
-    for Key, PetParam in pairs(PetParamGroup) do
-      local Index = tonumber(Key)
-      if Index and type(PetParam) == "table" then
-        Entries[#Entries + 1] = {Index = Index, Param = PetParam}
-      end
-    end
-  end
-  table.sort(Entries, function(EntryA, EntryB)
-    return EntryA.Index < EntryB.Index
-  end)
-  return Entries
-end
-
 local function CloneCustomDisplayExtend(Source)
   Source = Source or {}
   local PetParamGroup = {}
-  for _, Entry in ipairs(CollectPetParamEntries(Source.PetParamGroup)) do
+  for _, Entry in ipairs(DisplayPersistence:CollectPetParamEntries(Source.PetParamGroup)) do
     local PetParam = Entry.Param
     PetParamGroup[Entry.Index] = {
       PetId = PetParam.PetId,
@@ -904,7 +754,7 @@ function M:_GetCustomDisplayRawTable()
   end
   local Extend = self._CustomDisplayExtend or {}
   if CustomDisplayServerSupport.Pet == true then
-    local bUseExtend = "table" ~= type(Raw.PetParamGroup) or 0 == #CollectPetParamEntries(Raw.PetParamGroup)
+    local bUseExtend = "table" ~= type(Raw.PetParamGroup) or 0 == #DisplayPersistence:CollectPetParamEntries(Raw.PetParamGroup)
     if bUseExtend then
       Raw.PetParamGroup = Extend.PetParamGroup or {}
     end
@@ -1079,45 +929,6 @@ function M:_GetOtherCustomDisplayAppearance(CharId, SlotIndex)
   return nil
 end
 
-function M:_ConvertServerAppearanceToSuit(ServerAppearance)
-  if not ServerAppearance then
-    return nil
-  end
-  local CurrentPlanIndex = ServerAppearance.CurrentPlanIndex or 1
-  local CurrentHairPlanIndex = ServerAppearance.CurrentHairPlanIndex or 1
-  local SkinColors = ServerAppearance.SkinColors or {}
-  local HairColors = ServerAppearance.HairColors or {}
-  local AccessorySuit = {}
-  for AccessoryTypeIndex, AccessoryId in pairs(ServerAppearance.Accessory or {}) do
-    local NumericAccessoryId = tonumber(AccessoryId)
-    if NumericAccessoryId and NumericAccessoryId > 0 then
-      AccessorySuit[AccessoryTypeIndex] = NumericAccessoryId
-    end
-  end
-  
-  local function ResolveColorPlan(Colors, PlanIndex)
-    local PlanColors = Colors[PlanIndex]
-    if type(PlanColors) == "table" then
-      return PlanColors
-    end
-    return Colors
-  end
-  
-  return {
-    SkinId = ServerAppearance.SkinId,
-    SkinLevel = ServerAppearance.SkinSelectedLevel or ServerAppearance.SkinLevel or 1,
-    HairId = ServerAppearance.HairId,
-    Colors = ResolveColorPlan(SkinColors, CurrentPlanIndex),
-    HairColors = ResolveColorPlan(HairColors, CurrentHairPlanIndex),
-    AccessorySuit = AccessorySuit,
-    AccessoryCustomParams = ServerAppearance.AccessoryCustomParams or {},
-    IsShowPartMesh = ServerAppearance.IsShowPartMesh,
-    IsCornerVisible = ServerAppearance.IsCornerVisible,
-    CurrentPlanIndex = CurrentPlanIndex,
-    CharId = ServerAppearance.CharId
-  }
-end
-
 function M:GetDisplayPreviewSourceSlots()
   local Slots = {}
   if self:IsOwener() then
@@ -1150,7 +961,7 @@ function M:GetDisplayPreviewSourceSlots()
         CharData = self:_FindFakeCharByCharId(CharInfo.CharId),
         Avatar = self:GetFakeAvatar(),
         WeaponData = WeaponInfo and WeaponInfo.WeaponId and self:_FindFakeWeaponByWeaponId(WeaponInfo.WeaponId) or nil,
-        Appearance = ServerAppearance and self:_ConvertServerAppearanceToSuit(ServerAppearance) or nil
+        Appearance = ServerAppearance and DisplayPersistence:BuildAppearanceSuitFromServerAppearance(ServerAppearance) or nil
       }
     end
   end
@@ -1172,20 +983,6 @@ function M:GetCustomDisplayDraft()
   local Draft = DisplayDraft:CreateEmpty(CustomDisplay.SceneId)
   local Avatar = self:IsOwener() and self._Avatar or self:GetFakeAvatar()
   local CustomDisplayRaw = self:_GetCustomDisplayRawTable() or CustomDisplay
-  local LightParam = CustomDisplayRaw.LightParam or CustomDisplay.LightParam
-  if type(LightParam) ~= "table" then
-    Draft.Scene.LightParam = DisplayPersistence:BuildSceneInitialLightParam(CustomDisplay.SceneId or Draft.Scene.SceneId)
-  else
-    local DirectionSource = LightParam.Direction or {}
-    Draft.Scene.LightParam = {
-      Intensity = LightParam.Intensity or CustomDisplayDefaults.LightIntensity,
-      Direction = {
-        DirectionSource[1] or 0,
-        DirectionSource[2] or 0,
-        DirectionSource[3] or 0
-      }
-    }
-  end
   for Index, CharParam in ipairs(CustomDisplay.CharParamGroup or {}) do
     local SlotIndex = ResolveCustomDisplaySlotIndex(CharParam, Index)
     local Slot = DisplayDraft:GetCharacterSlot(Draft, SlotIndex)
@@ -1200,9 +997,9 @@ function M:GetCustomDisplayDraft()
     if CharData then
       Slot.CharData = CharData
       Slot.Avatar = Avatar
-      Slot.Transform = BuildTransformFromServerParam(CharParam)
-      Slot.TransformRotation = BuildTransformRotationFromServerParam(CharParam)
-      Slot.Action = BuildCharacterActionFromServerParam(CharParam)
+      Slot.Transform = DisplayPersistence:BuildTransformFromServerParam(CharParam)
+      Slot.TransformRotation = DisplayPersistence:BuildTransformRotationFromServerParam(CharParam)
+      Slot.Action = DisplayPersistence:BuildCharacterActionFromServerParam(CharParam)
       if self:IsOwener() then
         local DisplayUnit
         if (CharParam.AppearancePlan or 0) > 0 then
@@ -1212,7 +1009,7 @@ function M:GetCustomDisplayDraft()
         end
         Slot.Appearance = self:_GetOwnerAppearanceByDisplay(CharUuid, DisplayUnit)
       elseif CharParam.Appearance then
-        Slot.Appearance = self:_ConvertServerAppearanceToSuit(CharParam.Appearance)
+        Slot.Appearance = DisplayPersistence:BuildAppearanceSuitFromServerAppearance(CharParam.Appearance)
       end
       local CharParamWeaponId = tonumber(CharParam.WeaponId)
       if CharParamWeaponId and 0 ~= CharParamWeaponId then
@@ -1223,74 +1020,20 @@ function M:GetCustomDisplayDraft()
         end
       end
       if Slot.WeaponData and Slot.Action == nil then
-        Slot.Action = BuildDefaultWeaponActionFromWeaponData(Slot.WeaponData)
+        Slot.Action = DisplayPersistence:BuildDefaultWeaponAction(Slot.WeaponData)
       end
     end
   end
-  if CustomDisplayServerSupport.Item == true then
-    local UsedItemSlotIndices = {}
-    local ItemSlotCount = DisplayConfig:GetItemSlotCount()
-    local FallbackItemEntries = {}
-    for _, ItemEntry in ipairs(BuildSortedCustomDisplayItemParams(CustomDisplayRaw.ItemParamGroup or CustomDisplay.ItemParamGroup)) do
-      local ItemParam = ItemEntry.Param
-      local SlotIndex = ItemEntry.SlotIndex
-      if not SlotIndex or 0 ~= SlotIndex % 1 or SlotIndex < 1 or ItemSlotCount < SlotIndex or UsedItemSlotIndices[SlotIndex] then
-        FallbackItemEntries[#FallbackItemEntries + 1] = ItemEntry
-      else
-        local ItemId = ItemEntry.ItemId
-        local ItemData = ItemId and DataMgr.CustomItem and DataMgr.CustomItem[ItemId] or nil
-        if ItemData then
-          UsedItemSlotIndices[SlotIndex] = true
-          local Slot = DisplayDraft:GetItemSlot(Draft, SlotIndex)
-          Slot.ItemData = ItemData
-          Slot.Transform = BuildTransformFromServerParam(ItemParam)
-          Slot.TransformRotation = BuildTransformRotationFromServerParam(ItemParam)
-        end
-      end
-    end
-    local FallbackIndex = 1
-    for _, ItemEntry in ipairs(FallbackItemEntries) do
-      while ItemSlotCount >= FallbackIndex and UsedItemSlotIndices[FallbackIndex] do
-        FallbackIndex = FallbackIndex + 1
-      end
-      if ItemSlotCount < FallbackIndex then
-        break
-      end
-      local ItemId = ItemEntry.ItemId
-      local ItemData = ItemId and DataMgr.CustomItem and DataMgr.CustomItem[ItemId] or nil
-      if ItemData then
-        UsedItemSlotIndices[FallbackIndex] = true
-        local Slot = DisplayDraft:GetItemSlot(Draft, FallbackIndex)
-        Slot.ItemData = ItemData
-        Slot.Transform = BuildTransformFromServerParam(ItemEntry.Param)
-        Slot.TransformRotation = BuildTransformRotationFromServerParam(ItemEntry.Param)
-      end
-    end
-  end
-  Draft.Camera = BuildCameraDataFromServerParam(CustomDisplay.CameraParam) or Draft.Camera
-  if true == CustomDisplayServerSupport.Pet then
-    local PetParamGroup = self:GetPetData() or {}
-    local OwnerAvatar = self:IsOwener() and (self._Avatar or GWorld:GetAvatar()) or nil
-    for _, Entry in ipairs(CollectPetParamEntries(PetParamGroup)) do
-      local PetParam = Entry.Param
-      if type(PetParam) == "table" then
-        local Slot = DisplayDraft:GetPetSlot(Draft, Entry.Index)
-        local PetData = BuildDisplayPetDataFromParam(PetParam, OwnerAvatar)
-        if PetData then
-          Slot.PetData = PetData
-          Slot.Transform = BuildTransformFromServerParam(PetParam)
-          Slot.TransformRotation = BuildTransformRotationFromServerParam(PetParam)
-        end
-      end
-    end
-  end
-  Draft.Other = Draft.Other or {}
+  Draft.Camera = DisplayPersistence:BuildCameraDataFromServerParam(CustomDisplay.CameraParam) or Draft.Camera
+  local OwnerAvatar = self:IsOwener() and (self._Avatar or GWorld:GetAvatar()) or nil
+  DisplayPersistence:ApplySaveDataToDraft(Draft, {
+    SceneId = CustomDisplayRaw.SceneId or CustomDisplay.SceneId,
+    LightParam = CustomDisplayRaw.LightParam or CustomDisplay.LightParam,
+    ItemParamGroup = CustomDisplayRaw.ItemParamGroup or CustomDisplay.ItemParamGroup,
+    PetParamGroup = CustomDisplayRaw.PetParamGroup,
+    Filter = CustomDisplayRaw.Filter
+  }, OwnerAvatar)
   Draft.Other.Sticker = self:GetStickerData()
-  if true == CustomDisplayServerSupport.Filter then
-    Draft.Other.Filter = self:GetFilterData()
-  else
-    Draft.Other.Filter = nil
-  end
   return Draft
 end
 
@@ -1889,6 +1632,8 @@ function M:ClearModel()
   self._DisplayPlan = {}
   self.OtherPersonInfo = nil
   self.OtherBattleDumpInfo = nil
+  self.OtherInfoReadyTime = nil
+  self:CancelWaitOtherRaidRankRecord()
   self._CustomDisplayExtend = {
     PetParamGroup = {},
     Sticker = nil,

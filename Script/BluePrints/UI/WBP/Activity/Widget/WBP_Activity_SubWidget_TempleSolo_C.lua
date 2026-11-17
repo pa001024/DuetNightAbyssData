@@ -4,7 +4,7 @@ local M = Class({
 })
 
 function M:Init(ActivityConfigData, PageConfigData, PlayerAvatar)
-  self.EventId = ActivityConfigData and ActivityConfigData.EventId or 108001
+  self.EventId = ActivityConfigData and ActivityConfigData.EventId or PlayerAvatar and PlayerAvatar:GetTempleEventId(true)
   self:UpdatePage()
   self:BindButtonPerformances()
   self.Controller:SetVisibility(UE4.ESlateVisibility.Collapsed)
@@ -59,11 +59,15 @@ function M:UpdatePage()
 end
 
 function M:OnClicked()
-  if not self.EventId then
-    self.EventId = 108001
-  end
   local Avatar = GWorld:GetAvatar()
-  local TempleData = Avatar.Temple[108001]
+  if not Avatar then
+    return
+  end
+  self.EventId = self.EventId or Avatar:GetTempleEventId(true)
+  if not self.EventId then
+    return
+  end
+  local TempleData = Avatar.Temple and Avatar.Temple[self.EventId]
   local Params = {}
   Params.ConfigData = {}
   Params.ConfigData.TabInfo = {}
@@ -85,8 +89,10 @@ function M:OnClicked()
   local MaxHardStars = 0
   local SortedTempleTaskData = {}
   for RewardId, TaskInfo in pairs(TempleTaskData) do
-    local Item = {Id = RewardId, Data = TaskInfo}
-    table.insert(SortedTempleTaskData, Item)
+    if TaskInfo.EventId == self.EventId then
+      local Item = {Id = RewardId, Data = TaskInfo}
+      table.insert(SortedTempleTaskData, Item)
+    end
   end
   table.sort(SortedTempleTaskData, function(a, b)
     return a.Id < b.Id
@@ -117,16 +123,14 @@ function M:OnClicked()
     TabNum[i] = {NowNum = 0, NumMax = 0}
   end
   for k, v in pairs(DataMgr.TempleEventLevel) do
-    if TempleData and TempleData.FinishStars[k] then
-      if v.IsHardMode then
-        CurrentHardStars = CurrentHardStars + TempleData.FinishStars[k]
-      else
-        CurrentStars = CurrentStars + TempleData.FinishStars[k]
-      end
-    end
-    if v.IsHardMode then
+    local TempleTypeInfo = DataMgr.TempleEventType[v.TempleTypeId]
+    local IsCurrentEventLevel = TempleTypeInfo and TempleTypeInfo.EventId == self.EventId
+    local FinishStars = TempleData and TempleData.FinishStars[k] or 0
+    if IsCurrentEventLevel and v.IsHardMode then
+      CurrentHardStars = CurrentHardStars + FinishStars
       MaxHardStars = MaxHardStars + 3
-    else
+    elseif IsCurrentEventLevel then
+      CurrentStars = CurrentStars + FinishStars
       MaxStars = MaxStars + 3
     end
   end
@@ -214,28 +218,32 @@ end
 
 function M:GetAllRewards(Content)
   local Avatar = GWorld:GetAvatar()
-  if Avatar then
-    local function CallBack(ErrCode, Ret)
-      local HaveReWardToGet = false
-      
-      for i = 0, Content.SelfWidget.List_Item:GetNumItems() - 1 do
-        local Item = Content.SelfWidget.List_Item:GetItemAt(i)
-        if Item.ConfigData.CanReceive == true then
-          Item.ConfigData.CanReceive = false
-          Item.ConfigData.RewardsGot = true
-        end
-        if Item.SelfWidget then
-          Item.SelfWidget:RefreshBtn(Item.ConfigData.RewardsGot)
-        end
-      end
-      Content.SelfWidget:RefreshBtnGetAll(Content.SelfWidget)
-      Content.SelfWidget:RefreshReddotInfo()
-      UIUtils.ShowGetItemPageAndOpenBagIfNeeded(nil, nil, nil, Ret, false, nil, nil, false)
-    end
-    
-    local IsHardMode = Content.IsHardMode
-    Avatar:TempleGetAllModeReward(108001, IsHardMode, CallBack)
+  if not Avatar or not Content.EventId then
+    return
   end
+  
+  local function CallBack(ErrCode, Ret)
+    if 0 ~= ErrCode then
+      Content.SelfWidget:RefreshButton(true)
+      return
+    end
+    for i = 0, Content.SelfWidget.List_Item:GetNumItems() - 1 do
+      local Item = Content.SelfWidget.List_Item:GetItemAt(i)
+      if Item.ConfigData.CanReceive == true then
+        Item.ConfigData.CanReceive = false
+        Item.ConfigData.RewardsGot = true
+      end
+      if Item.SelfWidget then
+        Item.SelfWidget:RefreshBtn(Item.ConfigData.RewardsGot)
+      end
+    end
+    Content.SelfWidget:RefreshBtnGetAll(Content.SelfWidget)
+    Content.SelfWidget:RefreshReddotInfo(Content.TabIndex)
+    UIUtils.ShowGetItemPageAndOpenBagIfNeeded(nil, nil, nil, Ret, false, nil, nil, false)
+  end
+  
+  local IsHardMode = Content.IsHardMode == true
+  Avatar:TempleGetAllModeReward(Content.EventId, IsHardMode, CallBack)
 end
 
 function M:MakeRewardData()
@@ -304,7 +312,7 @@ function M:RefreshReddotInfo()
   if not Avatar then
     return
   end
-  Avatar:RefreshTempleSoloEventRewardReddot()
+  Avatar:RefreshTempleSoloEventRewardReddot(self.EventId)
 end
 
 return M

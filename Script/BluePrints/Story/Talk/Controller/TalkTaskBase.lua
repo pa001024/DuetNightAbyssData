@@ -427,12 +427,6 @@ function TalkTaskBase_C:PlayAudio(DialogueData, Callback, bIsAttachActor, bPause
     local SoundHandle = self.TalkTaskData.BasicTalkType
     local DialogueId = DialogueData.DialogueId
     local ExtraDialogueInfo = DataMgr.Dialogue[DialogueId]
-    if ExtraDialogueInfo and ExtraDialogueInfo.bTurnOffVoice and AudioManager(GWorld.GameInstance).bTurnOffTalkVoice then
-      if Callback then
-        Callback()
-      end
-      return
-    end
     local TalkActorData = DialogueData.TalkActorData
     local SrcActor = TalkActorData and TalkActorData.TalkActor
     self.TalkAudioComp:PlayAudio(VoiceName, SrcActor, Callback, ExtraDialogueInfo, bIsAttachActor, SoundHandle, OverrideAttachActor, bPauseResume, bNoWait)

@@ -10,6 +10,7 @@ local MiscUtils = require("Utils.MiscUtils")
 local SettingUtils = require("Utils.SettingUtils")
 local GuildWarUtils = require("BluePrints.UI.WBP.Activity.Widget.GuildWar.GuildWarUtils")
 local LuaMemoryManager = require("LuaMemoryManager")
+local RiftSettlementLauncher = require("BluePrints.UI.WBP.DNASeasonRift.RiftSettlementLauncher")
 local Language2ESystemLanguage = {
   TextMapContent = ESystemLanguage.TextMapContent,
   ContentEN = ESystemLanguage.ContentEN,
@@ -29,7 +30,15 @@ function BP_EMGameInstance_C:OnLoginSuccess()
   if Const.OpenVerifyArray then
     self:InitVerifyArray()
   end
+  local RolePreloadSubsystem = UE4.USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, URolePreloadGameInstanceSubsystem:StaticClass())
+  RolePreloadSubsystem:TryInitPreloadPath()
   self.NightBookAttrFilter = {}
+  if self.bAFKWidgetLaunched then
+    self.LastAFKState = nil
+    self:SendAFKAccount()
+    self:SyncAFKCharacterState()
+    self:SendAFKCharList()
+  end
 end
 
 function BP_EMGameInstance_C:GetInt(TableName, VarName)
@@ -84,7 +93,7 @@ function BP_EMGameInstance_C:InitReady()
   else
     self:_FontOptimizeSetting()
     self:_ApplyKawaiiPhysicsSetting()
-    self:InitTBHStatusListener()
+    self:InitAFKStatusListener()
   end
   if URuntimeCommonFunctionLibrary.IsPlayInEditor(self) then
     DebugPrint("Check Open FX Budget in Editor ", Const.bEditorOpenFXBudget)
@@ -113,38 +122,54 @@ function BP_EMGameInstance_C:OnPostWorldCleanup(World, bSessionEnded, bCleanupRe
   end
 end
 
-function BP_EMGameInstance_C:InitTBHStatusListener()
-  if self.bTBHStatusBound then
+function BP_EMGameInstance_C:InitAFKStatusListener()
+  if self.bAFKStatusBound then
     return
   end
-  EventManager:AddEvent(EventID.OnAvatarStatusUpdate, self, self.OnTBHAvatarStatusUpdate)
-  EventManager:AddEvent(EventID.OnSwitchCurrentChar, self, self.OnTBHSwitchCurrentChar)
-  EventManager:AddEvent(EventID.CharWaitingResurgence, self, self.OnTBHMainDying)
-  EventManager:AddEvent(EventID.CharRecover, self, self.OnTBHMainRecover)
-  self.bTBHStatusBound = true
-  self.LastTBHState = nil
-  self.bTBHMainDead = false
-  self.TBHCharSwitchRetrySerial = 0
+  EventManager:AddEvent(EventID.OnAvatarStatusUpdate, self, self.OnAFKAvatarStatusUpdate)
+  EventManager:AddEvent(EventID.OnSwitchCurrentChar, self, self.OnAFKSwitchCurrentChar)
+  EventManager:AddEvent(EventID.CharWaitingResurgence, self, self.OnAFKMainDying)
+  EventManager:AddEvent(EventID.CharRecover, self, self.OnAFKMainRecover)
+  EventManager:AddEvent(EventID.SystemGuideEnterDungeon, self, self.OnAFKSystemGuideEnter)
+  EventManager:AddEvent(EventID.OnMainCharacterInitReady, self, self.OnAFKMainCharInitReady)
+  EventManager:AddEvent(EventID.OnNewCharObtained, self, self.OnAFKCharListChanged)
+  EventManager:AddEvent(EventID.OnCharDeleted, self, self.OnAFKCharListChanged)
+  EventManager:AddEvent(EventID.ChangeRole, self, self.OnAFKChangeRole)
+  self.bAFKStatusBound = true
+  self.LastAFKState = nil
+  self.bAFKMainDead = false
+  self.AFKCharSwitchRetrySerial = 0
+  self.bAFKAutoLaunched = false
+  self.bAFKWidgetLaunched = false
 end
 
-function BP_EMGameInstance_C:OnTBHAvatarStatusUpdate(OldStatus, NewStatus)
+function BP_EMGameInstance_C:OnAFKSystemGuideEnter(DungeonId)
+  DebugPrint("AFK OnAFKSystemGuideEnter, send enter, DungeonId:", DungeonId)
+  self:SendAFKDungeonStatus("enter")
+  local Avatar = GWorld:GetAvatar()
+  if Avatar then
+    local State = self:GetAFKSendState(Avatar)
+    if self:SendAFKCharacterInfo(State, self:GetAFKBattleCharUuid(Avatar)) then
+      self.LastAFKState = State
+    end
+  end
+end
+
+function BP_EMGameInstance_C:OnAFKAvatarStatusUpdate(OldStatus, NewStatus)
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return
   end
-  local State = self:GetTBHSendState(Avatar)
-  if self.LastTBHState == State then
+  local State = self:GetAFKSendState(Avatar)
+  if self.LastAFKState == State then
     return
   end
-  if "combat" == State then
-    self:SendTBHDungeonStatus("enter")
-  end
-  if self:SendTBHCharacterInfo(State) then
-    self.LastTBHState = State
+  if self:SendAFKCharacterInfo(State, self:GetAFKSendCharUuid(Avatar)) then
+    self.LastAFKState = State
   end
 end
 
-function BP_EMGameInstance_C:OnTBHMainDying(Eid)
+function BP_EMGameInstance_C:OnAFKMainDying(Eid)
   local BattleMgr = Battle(self)
   local Entity = BattleMgr and BattleMgr:GetEntity(Eid) or nil
   if not Entity or not Entity:IsMainPlayer() then
@@ -154,41 +179,75 @@ function BP_EMGameInstance_C:OnTBHMainDying(Eid)
   if not Avatar or not Avatar:IsInDungeon() then
     return
   end
-  self.bTBHMainDead = true
-  if self:SendTBHCharacterInfo("death") then
-    self.LastTBHState = "death"
+  self.bAFKMainDead = true
+  if self:SendAFKCharacterInfo("death", self:GetAFKSendCharUuid(Avatar)) then
+    self.LastAFKState = "death"
   end
 end
 
-function BP_EMGameInstance_C:OnTBHMainRecover(Eid)
+function BP_EMGameInstance_C:OnAFKMainRecover(Eid)
   local BattleMgr = Battle(self)
   local Entity = BattleMgr and BattleMgr:GetEntity(Eid) or nil
   if not Entity or not Entity:IsMainPlayer() then
     return
   end
-  self.bTBHMainDead = false
+  self.bAFKMainDead = false
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return
   end
-  local State = self:GetTBHSendState(Avatar)
-  if self:SendTBHCharacterInfo(State) then
-    self.LastTBHState = State
+  local State = self:GetAFKSendState(Avatar)
+  if self:SendAFKCharacterInfo(State, self:GetAFKSendCharUuid(Avatar)) then
+    self.LastAFKState = State
   end
 end
 
-function BP_EMGameInstance_C:GetTBHSendState(Avatar)
+function BP_EMGameInstance_C:GetAFKSendState(Avatar)
   if not Avatar:IsInDungeon() then
-    self.bTBHMainDead = false
+    self.bAFKMainDead = false
     return "idle"
   end
-  if self.bTBHMainDead then
+  if self.bAFKMainDead then
     return "death"
   end
   return "combat"
 end
 
-function BP_EMGameInstance_C:OnTBHSwitchCurrentChar(Ret, CharUuid)
+function BP_EMGameInstance_C:GetAFKBattleCharUuid(Avatar)
+  local Player = GWorld:GetMainPlayer()
+  if not Player then
+    return nil
+  end
+  local RoleId = Player.CurrentRoleId
+  if not RoleId or 0 == RoleId then
+    return nil
+  end
+  return Avatar:GetCharUuidByCharId(RoleId)
+end
+
+function BP_EMGameInstance_C:GetAFKSendCharUuid(Avatar)
+  if Avatar:IsInDungeon() then
+    return self:GetAFKBattleCharUuid(Avatar)
+  end
+  return nil
+end
+
+function BP_EMGameInstance_C:OnAFKChangeRole()
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar or not Avatar:IsInDungeon() then
+    return
+  end
+  local CharUuid = self:GetAFKBattleCharUuid(Avatar)
+  if not CharUuid then
+    return
+  end
+  local State = self:GetAFKSendState(Avatar)
+  if self:SendAFKCharacterInfo(State, CharUuid) then
+    self.LastAFKState = State
+  end
+end
+
+function BP_EMGameInstance_C:OnAFKSwitchCurrentChar(Ret, CharUuid)
   if not CharUuid or not ErrorCode:Check(Ret) then
     return
   end
@@ -196,45 +255,113 @@ function BP_EMGameInstance_C:OnTBHSwitchCurrentChar(Ret, CharUuid)
   if not Avatar then
     return
   end
-  local State = self:GetTBHSendState(Avatar)
-  self.TBHCharSwitchRetrySerial = (self.TBHCharSwitchRetrySerial or 0) + 1
-  local Serial = self.TBHCharSwitchRetrySerial
-  if self:SendTBHCharacterInfo(State, CharUuid) then
+  local State = self:GetAFKSendState(Avatar)
+  self.AFKCharSwitchRetrySerial = (self.AFKCharSwitchRetrySerial or 0) + 1
+  local Serial = self.AFKCharSwitchRetrySerial
+  if self:SendAFKCharacterInfo(State, CharUuid) then
     return
   end
   self:AddTimer(3, function()
-    if self.TBHCharSwitchRetrySerial ~= Serial then
+    if self.AFKCharSwitchRetrySerial ~= Serial then
       return
     end
     local CurAvatar = GWorld:GetAvatar()
     if not CurAvatar or CurAvatar.CurrentChar ~= CharUuid then
       return
     end
-    local CurState = self:GetTBHSendState(CurAvatar)
-    self:SendTBHCharacterInfo(CurState, CharUuid)
+    local CurState = self:GetAFKSendState(CurAvatar)
+    self:SendAFKCharacterInfo(CurState, CharUuid)
   end)
 end
 
-function BP_EMGameInstance_C:SyncTBHCharacterState()
+function BP_EMGameInstance_C:SyncAFKCharacterState()
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return false
   end
-  local State = self:GetTBHSendState(Avatar)
-  if self:SendTBHCharacterInfo(State) then
-    self.LastTBHState = State
+  local State = self:GetAFKSendState(Avatar)
+  if self:SendAFKCharacterInfo(State, self:GetAFKSendCharUuid(Avatar)) then
+    self.LastAFKState = State
     return true
   end
   return false
 end
 
-function BP_EMGameInstance_C:GetTBHSceneId(SubRegionId)
+function BP_EMGameInstance_C:LaunchAFKWidget()
+  if not UE4.UEMTaskbarRewardLibrary then
+    DebugPrint("[AFK] UE4.UEMTaskbarRewardLibrary is nil, C++ module may not be compiled/loaded.")
+    return false
+  end
+  local bOk, Result = pcall(function()
+    return UE4.UEMTaskbarRewardLibrary.LaunchTaskbarRewardWidget()
+  end)
+  if not bOk then
+    DebugPrint("[AFK] Launch failed (pcall error): " .. tostring(Result))
+    return false
+  end
+  DebugPrint("[AFK] Launch result: " .. tostring(Result))
+  if not Result then
+    return false
+  end
+  self.bAFKWidgetLaunched = true
+  if self:SendAFKAccount() then
+    DebugPrint("[AFK] Synced account to taskbar widget")
+  end
+  if self:SyncAFKCharacterState() then
+    DebugPrint("[AFK] Synced character state to taskbar widget")
+  end
+  if self:SendAFKCharList() then
+    DebugPrint("[AFK] Synced owned char list to taskbar widget")
+  end
+  self:SendAFKLang()
+  return true
+end
+
+function BP_EMGameInstance_C:OnAFKMainCharInitReady()
+  if self.bAFKAutoLaunched then
+    return
+  end
+  if self:TryAutoLaunchAFKSupport() then
+    self.bAFKAutoLaunched = true
+  end
+end
+
+function BP_EMGameInstance_C:TryAutoLaunchAFKSupport()
+  local OptionConfig = DataMgr.Option.AutoOpenAFKSupport
+  if not OptionConfig then
+    return false
+  end
+  local DefaultValue = OptionConfig.DefaultValue == "True"
+  if not SettingUtils.GetEMCache(OptionConfig.EMCacheName, OptionConfig.EMCacheKey, DefaultValue) then
+    return false
+  end
+  if not self:IsAFKWidgetAvailable() then
+    DebugPrint("[AFK] Auto launch skipped: widget exe not found")
+    return false
+  end
+  DebugPrint("[AFK] Auto launch taskbar widget by setting AutoOpenAFKSupport")
+  if not self:LaunchAFKWidget() then
+    return false
+  end
+  self:AddTimer(5, function()
+    self:SendAFKAccount()
+    if self:SyncAFKCharacterState() then
+      DebugPrint("[AFK] Auto launch delayed character sync done")
+    end
+    if self:SendAFKCharList() then
+      DebugPrint("[AFK] Auto launch delayed char list sync done")
+    end
+  end)
+  return true
+end
+
+function BP_EMGameInstance_C:GetAFKSceneId(SubRegionId)
   local SubRegionInfo = SubRegionId and DataMgr.SubRegion[tonumber(SubRegionId)]
   local RegionInfo = SubRegionInfo and SubRegionInfo.RegionId and DataMgr.Region[SubRegionInfo.RegionId]
   return RegionInfo and RegionInfo.AFKSupportScene or ""
 end
 
-function BP_EMGameInstance_C:NotifyTBHRegionChanged(SubRegionId)
+function BP_EMGameInstance_C:NotifyAFKRegionChanged(SubRegionId)
   if not SubRegionId then
     return false
   end
@@ -242,15 +369,15 @@ function BP_EMGameInstance_C:NotifyTBHRegionChanged(SubRegionId)
   if not Avatar then
     return false
   end
-  local State = self:GetTBHSendState(Avatar)
-  if self:SendTBHCharacterInfo(State, nil, SubRegionId) then
-    self.LastTBHState = State
+  local State = self:GetAFKSendState(Avatar)
+  if self:SendAFKCharacterInfo(State, nil, SubRegionId) then
+    self.LastAFKState = State
     return true
   end
   return false
 end
 
-function BP_EMGameInstance_C:SendTBHCharacterInfo(State, CharUuid, SubRegionId)
+function BP_EMGameInstance_C:SendAFKCharacterInfo(State, CharUuid, SubRegionId)
   if not UE4.UEMTaskbarRewardLibrary then
     return false
   end
@@ -270,17 +397,64 @@ function BP_EMGameInstance_C:SendTBHCharacterInfo(State, CharUuid, SubRegionId)
   local CharData = DataMgr.Char and DataMgr.Char[CharId] or nil
   local CharName = CharData and CharData.CharName and GText(CharData.CharName) or tostring(CharId)
   local SkinId = Char.CurrentSkinId or 0
-  local SceneId = self:GetTBHSceneId(SubRegionId or Avatar.CurrentRegionId)
+  local SceneId = self:GetAFKSceneId(SubRegionId or Avatar.CurrentRegionId)
   local bOk, Err = pcall(function()
     UE4.UEMTaskbarRewardLibrary.SendTaskbarCharacter(CharId, SkinId, State, CharName, SceneId)
   end)
   if not bOk then
-    ScreenPrint("[TBH] Send character info failed: " .. tostring(Err))
+    ScreenPrint("[AFK] Send character info failed: " .. tostring(Err))
   end
   return bOk
 end
 
-function BP_EMGameInstance_C:SendTBHDungeonStatus(Status)
+function BP_EMGameInstance_C:SendAFKAccount()
+  if not UE4.UEMTaskbarRewardLibrary then
+    return false
+  end
+  local Avatar = GWorld:GetAvatar()
+  if not (Avatar and Avatar.Uid) or Avatar.Uid <= 0 then
+    return false
+  end
+  local bOk, Err = pcall(function()
+    UE4.UEMTaskbarRewardLibrary.SendTaskbarAccount(Avatar.Uid)
+  end)
+  if not bOk then
+    ScreenPrint("[AFK] Send account failed: " .. tostring(Err))
+  end
+  return bOk
+end
+
+function BP_EMGameInstance_C:SendAFKCharList()
+  if not UE4.UEMTaskbarRewardLibrary then
+    return false
+  end
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar or not Avatar.Chars then
+    return false
+  end
+  local Ids = {}
+  local Seen = {}
+  for _, Char in pairs(Avatar.Chars) do
+    local CharId = Char and Char.CharId
+    if CharId and not Seen[CharId] then
+      Seen[CharId] = true
+      Ids[#Ids + 1] = CharId
+    end
+  end
+  local bOk, Err = pcall(function()
+    UE4.UEMTaskbarRewardLibrary.SendTaskbarCharacterList(Ids)
+  end)
+  if not bOk then
+    ScreenPrint("[AFK] Send char list failed: " .. tostring(Err))
+  end
+  return bOk
+end
+
+function BP_EMGameInstance_C:OnAFKCharListChanged()
+  self:SendAFKCharList()
+end
+
+function BP_EMGameInstance_C:SendAFKDungeonStatus(Status)
   if not UE4.UEMTaskbarRewardLibrary then
     return false
   end
@@ -298,48 +472,48 @@ function BP_EMGameInstance_C:SendTBHDungeonStatus(Status)
     UE4.UEMTaskbarRewardLibrary.SendTaskbarDungeonStatus(DungeonId, Status, DungeonName)
   end)
   if not bOk then
-    ScreenPrint("[TBH] Send dungeon status failed: " .. tostring(Err))
+    ScreenPrint("[AFK] Send dungeon status failed: " .. tostring(Err))
   end
   return bOk
 end
 
-function BP_EMGameInstance_C:ClearTBHDeathState()
-  if not self.bTBHMainDead then
+function BP_EMGameInstance_C:ClearAFKDeathState()
+  if not self.bAFKMainDead then
     return
   end
-  self.bTBHMainDead = false
+  self.bAFKMainDead = false
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return
   end
-  local State = self:GetTBHSendState(Avatar)
-  if self:SendTBHCharacterInfo(State) then
-    self.LastTBHState = State
+  local State = self:GetAFKSendState(Avatar)
+  if self:SendAFKCharacterInfo(State, self:GetAFKSendCharUuid(Avatar)) then
+    self.LastAFKState = State
   end
 end
 
-function BP_EMGameInstance_C:IsTBHWidgetAvailable()
-  if self.TBHWidgetAvailable ~= nil then
-    return self.TBHWidgetAvailable
+function BP_EMGameInstance_C:IsAFKWidgetAvailable()
+  if self.AFKWidgetAvailable ~= nil then
+    return self.AFKWidgetAvailable
   end
   local Available = false
   local Paths = UE4.UBlueprintPathsLibrary
   if Paths then
     local ProjectDir = Paths.ProjectDir()
-    local DevPath = ProjectDir .. "Tools/DNA_TBH/TBH_TaskbarRewardWidget/bin/Release/net8.0-windows/win-x64/AFKSupport.exe"
+    local DevPath = ProjectDir .. "Tools/AFKSupport/AFKSupportWidget/bin/Release/net8.0-windows/win-x64/AFKSupport.exe"
     local ShippingPath = ProjectDir .. "Binaries/Win64/AFKSupport/AFKSupport.exe"
     Available = Paths.FileExists(DevPath) or Paths.FileExists(ShippingPath)
-    DebugPrint(string.format("[TBH] Widget availability: available=%s, projectDir=%s", tostring(Available), tostring(ProjectDir)))
+    DebugPrint(string.format("[AFK] Widget availability: available=%s, projectDir=%s", tostring(Available), tostring(ProjectDir)))
   end
-  self.TBHWidgetAvailable = Available
+  self.AFKWidgetAvailable = Available
   return Available
 end
 
-function BP_EMGameInstance_C:SendTBHLang()
+function BP_EMGameInstance_C:SendAFKLang()
   if not UE4.UEMTaskbarRewardLibrary then
     return false
   end
-  local TBHLangMap = {
+  local AFKLangMap = {
     CN = "zh",
     EN = "en",
     JP = "ja",
@@ -348,7 +522,7 @@ function BP_EMGameInstance_C:SendTBHLang()
     FR = "fr"
   }
   local SystemLanguage = EMCache:Get("SystemLanguage")
-  local Lang = SystemLanguage and TBHLangMap[SystemLanguage]
+  local Lang = SystemLanguage and AFKLangMap[SystemLanguage]
   if not Lang then
     return false
   end
@@ -356,7 +530,7 @@ function BP_EMGameInstance_C:SendTBHLang()
     UE4.UEMTaskbarRewardLibrary.SendTaskbarLanguage(Lang)
   end)
   if not bOk then
-    ScreenPrint("[TBH] Send language failed: " .. tostring(Err))
+    ScreenPrint("[AFK] Send language failed: " .. tostring(Err))
   end
   return bOk
 end
@@ -720,6 +894,19 @@ function BP_EMGameInstance_C:RecordCombatData()
     if GameState and GameState.GameModeType == "MonsterRush" then
       self.CombatData.FinishTime = GameMode:TriggerDungeonComponentFun("GetFinishTime") or 0
     end
+    if GameState and GameState.GameModeType == "Rift" then
+      local RiftStats = GameState.RiftRankStats
+      if RiftStats then
+        self.CombatData.RiftKillEnemy = RiftStats.KillEnemy or 0
+      end
+      local RiftProgress = GameState.RiftProgress
+      if RiftProgress then
+        self.CombatData.RiftTotalScore = RiftProgress.TotalScore or 0
+      end
+      self.CombatData.RiftHistoryUnlockFloor = GameState.RiftHistoryUnlockFloor or -1
+      self.CombatData.RiftHistoryPassedFloor = GameState.RiftHistoryPassedFloor or -1
+      self.CombatData.RiftHistoryRankPassedFloor = GameState.RiftHistoryRankPassedFloor or -1
+    end
     local Avatar = GWorld:GetAvatar()
     self.CombatData.IsInOnlineDungeon = Avatar:IsInMultiDungeon()
     self.CombatData.TeammateDamageInfos = Player:GetTeammateDamageInfos():ToTable()
@@ -1062,6 +1249,8 @@ function BP_EMGameInstance_C:TryDungeonSettlement()
             UIManager:LoadUINew("RougeSettlement", LogicServerInfo)
           elseif CurDungeonType and CurDungeonType == CommonConst.DungeonType.Abyss then
             UIManager:LoadUINew("AbyssSettlement", LogicServerInfo)
+          elseif CurDungeonType == CommonConst.DungeonType.Rift then
+            self:LoadRiftSettlementUI(LogicServerInfo)
           elseif DataMgr.Dungeon[CurrentDungeonId] and DataMgr.Dungeon[CurrentDungeonId].IsGameEventDungeon then
             self:LoadGameEventSettlementUI(CurrentDungeonId, CurDungeonType, LogicServerInfo)
           elseif 80401 == CurrentDungeonId then
@@ -1076,6 +1265,8 @@ function BP_EMGameInstance_C:TryDungeonSettlement()
         UIManager:LoadUINew("RougeSettlement", LogicServerInfo)
       elseif CurDungeonType and CurDungeonType == CommonConst.DungeonType.Abyss then
         UIManager:LoadUINew("AbyssSettlement", LogicServerInfo)
+      elseif CurDungeonType == CommonConst.DungeonType.Rift then
+        self:LoadRiftSettlementUI(LogicServerInfo)
       elseif DataMgr.Dungeon[CurrentDungeonId] and DataMgr.Dungeon[CurrentDungeonId].IsGameEventDungeon then
         self:LoadGameEventSettlementUI(CurrentDungeonId, CurDungeonType, LogicServerInfo)
       elseif 80401 == CurrentDungeonId then
@@ -1119,6 +1310,9 @@ function BP_EMGameInstance_C:TryDungeonSettlement()
       bSkipOutAnim = true
     end
     if GameState and GameState.GameModeType == "AsyncCombat" then
+      bSkipOutAnim = true
+    end
+    if CurDungeonType == CommonConst.DungeonType.Rift then
       bSkipOutAnim = true
     end
     local BlackUI = UIManager:GetUI("DungeonBlackScreen")
@@ -1357,6 +1551,17 @@ function BP_EMGameInstance_C:ProcessSettlementCharacter()
   end
 end
 
+function BP_EMGameInstance_C:LoadRiftSettlementUI(LogicServerInfo)
+  if RiftSettlementLauncher.Open(LogicServerInfo) then
+    return
+  end
+  DebugPrint("DungeonSettlement: Rift 专属结算未打开，回落 DungeonSettlement")
+  local UIManager = GWorld.GameInstance:GetGameUIManager()
+  if UIManager then
+    UIManager:LoadUINew("DungeonSettlement", LogicServerInfo, self.DungeonIdCache, self.CombatData)
+  end
+end
+
 function BP_EMGameInstance_C:LoadGameEventSettlementUI(CurrentDungeonId, CurDungeonType, LogicServerInfo)
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
@@ -1574,12 +1779,19 @@ function BP_EMGameInstance_C:LoadGameEventSettlementUI(CurrentDungeonId, CurDung
     if self.CombatData and self.CombatData.StarLevel then
       CurStar = self.CombatData.StarLevel
     end
+    local TempleLevelInfo = DataMgr.TempleEventLevel[CurrentDungeonId]
+    local TempleTypeInfo = TempleLevelInfo and DataMgr.TempleEventType[TempleLevelInfo.TempleTypeId]
+    local EventId = TempleTypeInfo and TempleTypeInfo.EventId
+    if not EventId then
+      DebugPrint("Temple event config missing, DungeonId:", CurrentDungeonId)
+      return
+    end
     local Params = {
       LevelScore = CurScore,
       IsWin = IsWin,
       Text_Title = "TempleSolo_DungeonFinish_Title",
       Text_GetReward = "TempleSolo_DungeonFinish_Reward",
-      ActivityId = 108001,
+      ActivityId = EventId,
       IsNewRecord = CurScore > MaxScore,
       DungeonId = CurrentDungeonId,
       Text_TotalScore = "TempleSolo_Total_Time"
@@ -1613,17 +1825,17 @@ function BP_EMGameInstance_C:LoadGameEventSettlementUI(CurrentDungeonId, CurDung
         isFinish = i <= CurStar
       })
     end
-    local IsHardMode = DataMgr.TempleEventLevel[CurrentDungeonId].IsHardMode
+    local IsHardMode = TempleLevelInfo.IsHardMode
     if IsHardMode then
       Params.IconPath = "/Game/UI/Texture/Static/Atlas/Activity/Temple/Solo/T_Activity_Temple_Solo_Star_Challenge.T_Activity_Temple_Solo_Star_Challenge"
       Params.IconPath_2 = "/Game/UI/Texture/Static/Atlas/Activity/Temple/Solo/T_Activity_Temple_Solo_Star_Challenge_Empty.T_Activity_Temple_Solo_Star_Challenge_Empty"
     end
     
     function Params.ContinueCallback()
-      Avatar:EnterEventDungeon(nil, CurrentDungeonId, nil, 108001)
+      Avatar:EnterEventDungeon(nil, CurrentDungeonId, nil, EventId)
     end
     
-    ActivityUtils.OpenActivitySettlement(108001, CurrentDungeonId, Params)
+    ActivityUtils.OpenActivitySettlement(EventId, CurrentDungeonId, Params)
   elseif CurDungeonType and "MonsterRush" == CurDungeonType then
     local WuyoushengEventLevelData = DataMgr.WuyoushengEventLevel[CurrentDungeonId]
     local FinishTime = math.floor(self.CombatData.FinishTime or 0)
@@ -2220,6 +2432,17 @@ function BP_EMGameInstance_C:ReceiveShutdown()
   if IsDedicatedServer(self) then
     return
   end
+  if self.bAFKWidgetLaunched then
+    self.bAFKWidgetLaunched = false
+    local bOk, Err = pcall(function()
+      UE4.UEMTaskbarRewardLibrary.ShutdownTaskbarRewardWidget()
+    end)
+    if bOk then
+      DebugPrint("[AFK] Shutdown taskbar widget on game exit")
+    else
+      DebugPrint("[AFK] Shutdown taskbar widget failed: " .. tostring(Err))
+    end
+  end
   UE.UAnnounceHttpServerSubsystem.GetInstance(self):StopAnnouncementServer()
   local ShundownCount = EMCache:Get("ShundownCount") or 0
   EMCache:Set("ShundownCount", ShundownCount + 1)
@@ -2232,7 +2455,6 @@ function BP_EMGameInstance_C:ReceiveShutdown()
 end
 
 function BP_EMGameInstance_C:InitGameSetting()
-  SettingUtils.InitPerformanceSetting()
   self:InitGameSystemLanguage()
   self:InitGameSystemVoice()
   self:InitGameInterfaceMode()
@@ -2240,6 +2462,10 @@ function BP_EMGameInstance_C:InitGameSetting()
   self:InitHideBackWeapons()
   self:InitVoiceGuide()
   self:InitAutoFashionSwitch()
+end
+
+function BP_EMGameInstance_C:InitStartupPerformanceSetting()
+  SettingUtils.InitPerformanceSetting()
 end
 
 function BP_EMGameInstance_C:InitVoiceGuide()

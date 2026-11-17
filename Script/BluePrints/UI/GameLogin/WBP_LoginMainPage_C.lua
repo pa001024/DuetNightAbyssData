@@ -19,6 +19,13 @@ local RightBottomBtnName = {
   "Back"
 }
 
+local function GetDevelopmentEnterMode(WorldContext)
+  if UE4.URuntimeCommonFunctionLibrary.IsPlayInEditor(WorldContext) then
+    return "Quick"
+  end
+  return "Development"
+end
+
 function WBP_GameStartMainPage_C:Initialize(Initializer)
   self.Super.Initialize(self)
   self.AccountId = ""
@@ -74,6 +81,30 @@ end
 
 function WBP_GameStartMainPage_C:Construct()
   self.Super.Construct(self)
+  if UE4.URuntimeCommonFunctionLibrary.IsPlayInEditor(self) then
+    local QuickModeTextNames = {
+      "Text_DevelopmentMode_Normal",
+      "Text_DevelopmentMode_Hover",
+      "Text_DevelopmentMode_Pressed"
+    }
+    for _, WidgetName in ipairs(QuickModeTextNames) do
+      local TextWidget = self[WidgetName]
+      if TextWidget then
+        TextWidget:SetText("快速模式")
+      end
+    end
+    local QuickModeDescNames = {
+      "Text_Development_Normal",
+      "Text_Development_Hover",
+      "Text_Development_Pressed"
+    }
+    for _, WidgetName in ipairs(QuickModeDescNames) do
+      local TextWidget = self[WidgetName]
+      if TextWidget then
+        TextWidget:SetText("(进入性能测试场景)")
+      end
+    end
+  end
   if UE4.UUCloudGameInstanceSubsystem.IsCloudGame() then
     self.Btn_Fix:SetVisibility(ESlateVisibility.Collapsed)
     self.Btn_Close:SetVisibility(ESlateVisibility.Collapsed)
@@ -89,6 +120,8 @@ function WBP_GameStartMainPage_C:Construct()
   local bank = LoadObject("/Game/Asset/Audio/FMOD/Banks/ambience/ambience_login.ambience_login")
   UFMODBlueprintStatics.LoadBank(bank, true, true)
   self:PlayAudio()
+  USpineWidget.PreloadMaterials()
+  USpineSkeletonRendererComponent.PreloadMaterials()
   self:PlayAnimation(self.Click)
   self.IsQuickLogin = not HeroUSDKUtils.IsEnable()
   if not self.IsQuickLogin and HeroUSDKUtils.HasLogin() then
@@ -1380,8 +1413,9 @@ function WBP_GameStartMainPage_C:ChangeEnterMode(Btn, Mode)
   if HeroUSDKUtils.IsEnable() then
     return
   end
-  if not Mode or "" == Mode then
-    Mode = "Development"
+  local IsDevelopmentMode = not Mode or "" == Mode or "Development" == Mode or "Quick" == Mode
+  if IsDevelopmentMode then
+    Mode = GetDevelopmentEnterMode(self)
   end
   GWorld.EnterMode = Mode
   DebugPrint("EnterMode changed to ", Mode)
@@ -1389,7 +1423,7 @@ function WBP_GameStartMainPage_C:ChangeEnterMode(Btn, Mode)
     return
   end
   if not Btn then
-    if "Development" == Mode then
+    if IsDevelopmentMode then
       Btn = self.Switch_Development
     else
       Btn = self.Switch_Player
@@ -1397,7 +1431,7 @@ function WBP_GameStartMainPage_C:ChangeEnterMode(Btn, Mode)
   end
   self.CurrentMode = Mode
   Btn:SetActiveWidgetIndex(2)
-  if "Development" == Mode then
+  if IsDevelopmentMode then
     self.Switch_Player:SetActiveWidgetIndex(0)
   else
     self.Switch_Development:SetActiveWidgetIndex(0)
@@ -1405,7 +1439,7 @@ function WBP_GameStartMainPage_C:ChangeEnterMode(Btn, Mode)
 end
 
 function WBP_GameStartMainPage_C:OnUnHovered_Development()
-  self:OnUnHovered(self.Switch_Development, "Development", self.CurrentMode)
+  self:OnUnHovered(self.Switch_Development, GetDevelopmentEnterMode(self), self.CurrentMode)
 end
 
 function WBP_GameStartMainPage_C:OnUnHovered_Player()

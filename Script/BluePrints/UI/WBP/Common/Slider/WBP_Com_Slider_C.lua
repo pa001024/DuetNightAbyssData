@@ -55,6 +55,7 @@ function M:Init(ConfigData)
   self.ForbidGamePadLTRTKey = ConfigData.ForbidGamePadLTRTKey or false
   self.ForbidGamePadRSKey = ConfigData.ForbidGamePadRSKey or false
   self.GamePadRSRate = ConfigData.GamePadRSRate or 1
+  self.ThumbGamepadIcon = ConfigData.ThumbGamepadIcon or "RH"
   self.bDisableAutoHandleInputDeviceChange = ConfigData.bDisableAutoHandleInputDeviceChange or false
   self.bForbidPressAccelerate = ConfigData.bForbidPressAccelerate or false
   self.bUseDefaultKeyInit = ConfigData.bUseDefaultKeyInit or true
@@ -782,7 +783,7 @@ function M:UpdateMouseGamePadImage(CurGamepadName)
   if self.CurGamepadNameName == CurGamepadName then
     return
   end
-  local ResourceIconPath = UIUtils.UtilsGetKeyIconPathInGamepad("RH", CurGamepadName)
+  local ResourceIconPath = UIUtils.UtilsGetKeyIconPathInGamepad(self.ThumbGamepadIcon or "RH", CurGamepadName)
   local Img = LoadObject(ResourceIconPath)
   if not IsValid(Img) then
     return

@@ -12,21 +12,26 @@ function M:Init(ConfigData)
   rawset(self, "GamePadMinKeyPath", "Down")
   rawset(self, "GamePadAddKeyPath", "Up")
   M.Super.Init(self, ConfigData)
+  if not ConfigData or not ConfigData.ThumbGamepadIcon then
+    self.ThumbGamepadIcon = "RVH"
+  end
 end
 
 function M:MiniMaxUseGamePadStyle(UseGamePadStyle)
 end
 
-function M:UpdateMouseGamePadImage(CurGamepadName)
-  if self.CurGamepadNameName == CurGamepadName then
-    return
+function M:ButonUseGamePadStyle(UseGamePadStyle)
+  self.ButtonInGamePadStyle = UseGamePadStyle
+  local Visibility = UseGamePadStyle and UE4.ESlateVisibility.Collapsed or UE4.ESlateVisibility.Visible
+  local ActiveIndex = UseGamePadStyle and 1 or 0
+  if self.WS_Min then
+    self.WS_Min:SetVisibility(Visibility)
+    self.WS_Min:SetActiveWidgetIndex(ActiveIndex)
   end
-  local ResourceIconPath = UIUtils.UtilsGetKeyIconPathInGamepad("RVH", CurGamepadName)
-  local Img = LoadObject(ResourceIconPath)
-  if not IsValid(Img) then
-    return
+  if self.WS_Add then
+    self.WS_Add:SetVisibility(Visibility)
+    self.WS_Add:SetActiveWidgetIndex(ActiveIndex)
   end
-  self.Slider_Controller.WidgetStyle.NormalThumbImage.ResourceObject = Img
 end
 
 return M

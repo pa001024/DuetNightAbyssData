@@ -55,7 +55,7 @@ return ReadOnly("MidTermGoalConstant", {
   },
   MidTermGoalEventId = {
     ConstantName = "MidTermGoalEventId",
-    ConstantValue = 10300603
+    ConstantValue = 10300604
   },
   OFRewardCount = {
     ConstantName = "OFRewardCount",

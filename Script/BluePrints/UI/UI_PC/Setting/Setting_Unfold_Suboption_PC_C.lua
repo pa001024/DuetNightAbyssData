@@ -28,11 +28,47 @@ function M:InitSubOption(Parent, CacheName, CacheInfo, UpOption)
   self:InitOptionEMCache()
   self:SetHoverVisibility()
   self:RefreshSubOptionState()
+  if self.CacheName == "AntiAliasingQuality" then
+    EventManager:RemoveEvent(EventID.OnSwitchUpscalingMethod, self)
+    EventManager:AddEvent(EventID.OnSwitchUpscalingMethod, self, self.OnSwitchSuperResolution)
+  end
 end
 
-function M:RefreshSubOptionState()
+function M:IsAntiAliasingQualityLocked(UpscalingMethodOptionId)
+  if self.CacheName ~= "AntiAliasingQuality" then
+    return false
+  end
+  if nil ~= UpscalingMethodOptionId then
+    return 1 ~= UpscalingMethodOptionId
+  end
+  return SettingUtils.IsSuperResolutionActive() == true
+end
+
+function M:OnSwitchSuperResolution(UpscalingMethodOptionId)
+  self:RefreshSubOptionState(UpscalingMethodOptionId)
+end
+
+function M:RefreshSubOptionState(UpscalingMethodOptionId)
+  local bAntiAliasingQualityLocked = self:IsAntiAliasingQualityLocked(UpscalingMethodOptionId)
+  if self.CacheName == "AntiAliasingQuality" then
+    self.HasBeenForbidden = 0 == self.NowOptionId or self.NeedForceForbidden == true or bAntiAliasingQualityLocked
+    if self.HasBeenForbidden and self.IsListOpen then
+      self:OnClickLeftMouseButton()
+    end
+  end
+  if self.CacheName == "QualityMode" and SettingUtils.IsMobileGraphicsPlatform(self) then
+    self:RefreshMobileQualityModeState()
+    return
+  end
   if 0 == self.NowOptionId then
     self.Text_Current:SetText("")
+    self:PlayAnimation(self.Forbidden)
+    self.Button_Area:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    self.Bg_Set.Bg_Hover:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    self.Bg_Set.Bg_Outline:SetVisibility(UE4.ESlateVisibility.Collapsed)
+  elseif bAntiAliasingQualityLocked then
+    local CurrText = GText(self.UnFoldTextList[self.NowOptionId])
+    self.Text_Current:SetText(CurrText)
     self:PlayAnimation(self.Forbidden)
     self.Button_Area:SetVisibility(UE4.ESlateVisibility.Collapsed)
     self.Bg_Set.Bg_Hover:SetVisibility(UE4.ESlateVisibility.Collapsed)
@@ -52,6 +88,23 @@ function M:RefreshSubOptionState()
     self.Bg_Set.Bg_Hover:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
     self.Bg_Set.Bg_Outline:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
   end
+end
+
+function M:RefreshMobileQualityModeState()
+  local bForbidden = 0 == self.NowOptionId or self.NeedForceForbidden == true
+  self.Text_Current:SetText(0 == self.NowOptionId and "" or GText(self.UnFoldTextList[self.NowOptionId]))
+  if bForbidden ~= self.HasBeenForbidden then
+    if bForbidden then
+      self:PlayAnimation(self.Forbidden)
+    else
+      self:PlayAnimationReverse(self.Forbidden)
+    end
+  end
+  self.Button_Area:SetVisibility(bForbidden and UE4.ESlateVisibility.Collapsed or UE4.ESlateVisibility.Visible)
+  local HoverVisibility = bForbidden and UE4.ESlateVisibility.Collapsed or UE4.ESlateVisibility.SelfHitTestInvisible
+  self.Bg_Set.Bg_Hover:SetVisibility(HoverVisibility)
+  self.Bg_Set.Bg_Outline:SetVisibility(HoverVisibility)
+  self.HasBeenForbidden = bForbidden
 end
 
 function M:InitUnFoldTextList()
@@ -139,6 +192,15 @@ end
 
 function M:RefreshSubOptionList(UpOptionValue)
   self.UpOptionValue = UpOptionValue
+  if self.CacheName == "QualityMode" and SettingUtils.IsMobileGraphicsPlatform(self) then
+    self:InitUnFoldTextList()
+    self:RefreshSuperResolution()
+    local _, _, QualityId = SettingUtils.GetMobileUpscalingSettings()
+    self.NowOptionId = 1 == UpOptionValue and 0 or QualityId
+    self.OldOptionId = self.NowOptionId
+    self:RefreshSubOptionState()
+    return
+  end
   self:InitUnFoldTextList()
   self:RestoreDefaultOptionSet()
   self:RefreshSubOptionState()
@@ -353,6 +415,12 @@ function M:RestoreDefaultQualityMode()
 end
 
 function M:SaveQualityModeOptionSetting()
+  if SettingUtils.IsMobileGraphicsPlatform(self) then
+    if self:SaveMobileGraphicsOption() then
+      self.UpOption:RefreshMobileUpscalingOption()
+    end
+    return
+  end
   self:RefreshSuperResolution()
   local QualityModeValue = self.OptionIdToQuality[self.NowOptionId] or 1
   USRMBlueprintLibrary.SetSRTypeAndQuality(self.UpOption.UpscalingMethod, QualityModeValue)
@@ -363,6 +431,10 @@ function M:SaveQualityModeOptionSetting()
 end
 
 function M:RefreshSuperResolution()
+  if not SettingUtils.IsSuperResolutionManagerReady() then
+    self.OptionIdToQuality = {}
+    return
+  end
   if self.UpOption.UpscalingMethod == ESuperResolutionType.DLSS then
     self.OptionIdToQuality = {
       [1] = 1,

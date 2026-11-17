@@ -1072,6 +1072,138 @@ return ReadOnly("AbyssSeason", {
     ResourceId = 214,
     ResourceNum = 1800
   },
+  [1801] = {
+    AbyssEndTime = LocalTimeProxy(1797904800),
+    AbyssId = 1801,
+    AbyssIdName = "Abyss_Rotate",
+    AbyssLevelId = {
+      18021,
+      18022,
+      18023
+    },
+    AbyssRewardList = {
+      180201,
+      180202,
+      180203,
+      180204,
+      180205,
+      180206,
+      180207,
+      180208,
+      180209,
+      180210,
+      180211,
+      180212,
+      180213,
+      180214,
+      180215
+    },
+    AbyssRewardListTitle = "Abyss_RotateReward_Title",
+    AbyssSeasonId = 1017,
+    AbyssStartTime = LocalTimeProxy(1796029200),
+    AbyssType = 2,
+    DifficultyLock = 9991,
+    DifficultyLockToast = "Abyss_RotateLockToast",
+    Order = 3,
+    WalnutId = 1029,
+    WalnutNum = 20
+  },
+  [1802] = {
+    AbyssEndTime = LocalTimeProxy(1797904800),
+    AbyssId = 1802,
+    AbyssIdName = "Abyss_Infinite",
+    AbyssLevelId = {
+      18031,
+      18032,
+      18033,
+      18034,
+      18035,
+      18036
+    },
+    AbyssRewardList = {
+      180301,
+      180302,
+      180303,
+      180000
+    },
+    AbyssRewardListTitle = "Abyss_InfiniteReward_Title",
+    AbyssSeasonId = 1017,
+    AbyssStartTime = LocalTimeProxy(1796029200),
+    AbyssType = 3,
+    DifficultyLock = 1801,
+    DifficultyLockToast = "Abyss_InfiniteLockToast",
+    InfiniteNode = T.RT_5,
+    LastInfinite = 1704,
+    Order = 4,
+    WalnutId = 1029,
+    WalnutNum = 45
+  },
+  [1803] = {
+    AbyssEndTime = LocalTimeProxy(1799658000),
+    AbyssId = 1803,
+    AbyssIdName = "Abyss_Rotate",
+    AbyssLevelId = {
+      18121,
+      18122,
+      18123
+    },
+    AbyssRewardList = {
+      181201,
+      181202,
+      181203,
+      181204,
+      181205,
+      181206,
+      181207,
+      181208,
+      181209,
+      181210,
+      181211,
+      181212,
+      181213,
+      181214,
+      181215
+    },
+    AbyssRewardListTitle = "Abyss_RotateReward_Title",
+    AbyssSeasonId = 1018,
+    AbyssStartTime = LocalTimeProxy(1797904800),
+    AbyssType = 2,
+    DifficultyLock = 9991,
+    DifficultyLockToast = "Abyss_RotateLockToast",
+    Order = 3,
+    ResourceId = 214,
+    ResourceNum = 800
+  },
+  [1804] = {
+    AbyssEndTime = LocalTimeProxy(1799658000),
+    AbyssId = 1804,
+    AbyssIdName = "Abyss_Infinite",
+    AbyssLevelId = {
+      18131,
+      18132,
+      18133,
+      18134,
+      18135,
+      18136
+    },
+    AbyssRewardList = {
+      181301,
+      181302,
+      181303,
+      181000
+    },
+    AbyssRewardListTitle = "Abyss_InfiniteReward_Title",
+    AbyssSeasonId = 1018,
+    AbyssStartTime = LocalTimeProxy(1797904800),
+    AbyssType = 3,
+    DifficultyLock = 1803,
+    DifficultyLockToast = "Abyss_InfiniteLockToast",
+    InfiniteNode = T.RT_5,
+    LastInfinite = 1802,
+    Order = 4,
+    ResourceId = 214,
+    ResourceNum = 1800
+  },
   [9991] = {
     AbyssId = 9991,
     AbyssIdName = "Abyss_Normal_1",

@@ -48,6 +48,9 @@ return ReadOnly("DamageTag", {
     DamageTag = "HyperTrigger"
   },
   IceOrb = {DamageTag = "IceOrb"},
+  KajiaPaotai = {
+    DamageTag = "KajiaPaotai"
+  },
   KamiCrack = {DamageTag = "KamiCrack"},
   KamiPassive = {
     DamageTag = "KamiPassive"
@@ -132,6 +135,7 @@ return ReadOnly("DamageTag", {
   SpiritualFire = {
     DamageTag = "SpiritualFire"
   },
+  Summon = {DamageTag = "Summon"},
   Support = {DamageTag = "Support"},
   SuyiGrade6 = {DamageTag = "SuyiGrade6"},
   SuyiSkill02Creature = {

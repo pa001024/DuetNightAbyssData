@@ -1,6 +1,7 @@
 local TimeUtils = require("Utils.TimeUtils")
 local MiscUtils = require("Utils.MiscUtils")
 local GameFlowUtils = require("Utils.GameFlowUtils")
+local LuaConst = require("EMLuaConst")
 local Component = Class({
   "BluePrints.Common.TimerMgr"
 })
@@ -250,6 +251,19 @@ function Component:OnInit_Lua()
         self.SoloRaidHistoryMaxFloorPassTime = SeasonData.RaidFloorPassTime
         self.SoloRaidHistoryMaxUnlockFloor = SeasonData.RaidUnlockFloor
       end
+    end
+  end
+  if self.GameModeType == "Rift" then
+    self.RiftHistoryUnlockFloor = -1
+    self.RiftHistoryPassedFloor = -1
+    self.RiftHistoryRankPassedFloor = -1
+    local Avatar = GWorld:GetAvatar()
+    local DNASeason = Avatar and Avatar.DNASeason
+    local Dungeon = DNASeason and DNASeason.Dungeon
+    if Dungeon then
+      self.RiftHistoryUnlockFloor = Dungeon:GetRiftUnlockFloor()
+      self.RiftHistoryPassedFloor = Dungeon.RiftPassedFloor or 0
+      self.RiftHistoryRankPassedFloor = Dungeon.RiftRankPassedFloor or 0
     end
   end
 end
@@ -949,6 +963,9 @@ function Component:ShowDungeonToast_Lua(TextMapIndex, Duration, ToastType, Toast
   if ToastType == EToastType.CombineWarning then
     UIManager:ShowUITip(UIConst.Tip_CombineWarning, GText(TextMapIndex), Duration)
   end
+  if ToastType == EToastType.Story then
+    UIManager:ShowUITip(UIConst.Tip_StoryToast, TextMapIndex, Duration)
+  end
 end
 
 function Component:UnShowDungeonToast_Lua(Key, ToastType)
@@ -1588,12 +1605,21 @@ function Component:PreloadGameAssets()
   PreloadSystem:ReleaseAllCacheBeforeChangeScene(UE.TArray(0))
   PreloadSystem:ReleaseAllCacheObj(false)
   PreloadSystem:PreloadScatteredAsset_All()
-  if Player and true == Player.DelayCacheLoadPlayerAssets then
+  local bHasPreloadPhantomAsset = false
+  if Player and true == Player.DelayCacheLoadPlayerAssets and not LuaConst.EnableMainPlayerDungeonPreload then
     if not PreloadSystem:IsRoleAssetCached(Player.CurrentRoleId) then
       Player:GetCharPreloadComp():CacheLoadAssets()
     end
     for _, Phantom in pairs(PhantomTable) do
       Phantom:GetCharPreloadComp():PreloadAssets({})
+    end
+    bHasPreloadPhantomAsset = true
+  end
+  if true == LuaConst.EnablePhantomPreloadFix and self:IsInDungeon() and false == bHasPreloadPhantomAsset then
+    for _, Phantom in pairs(PhantomTable) do
+      if Phantom and Phantom.GetCharPreloadComp and Phantom:GetCharPreloadComp() then
+        Phantom:GetCharPreloadComp():PreloadAssets({})
+      end
     end
   end
   local DungeonId = GWorld.GameInstance:GetCurrentDungeonId()
@@ -2102,6 +2128,74 @@ function Component:RemoveSabotageProLimitTimer_Lua()
     return
   end
   CommonClientTimerUI:CloseClientTimerByHandleName()
+end
+
+function Component:RiftMain_Lua()
+  DebugPrint("RiftComponent:Client RiftMain_Lua", self.DungeonId)
+end
+
+function Component:RemoveRiftMain_Lua()
+  DebugPrint("RiftComponent:Client RemoveRiftMain_Lua", self.DungeonId)
+end
+
+function Component:RiftScoreStage_Lua()
+  local _, TotalMaxScore = self:GetRiftMaxScore()
+  self.BattleProgressInfo.Style = EBattleProgressStyle.EStandard
+  self.BattleProgressInfo.MaxProgressNum = TotalMaxScore
+  self.BattleProgressInfo.IsFlexibleTimer = true
+  self.BattleProgressNum = self.RiftProgress.TotalScore or 0
+  local CommonBattleProgressWidget = UIManager(self):_CreateWidgetNew("CommonBattleProgress")
+  CommonBattleProgressWidget.CurTimerHandle = "RiftMain"
+  CommonBattleProgressWidget.BlockSuccessAnimation = true
+  CommonBattleProgressWidget:InitWidgetUI()
+end
+
+function Component:RemoveRiftScoreStage_Lua()
+  local BattleMain = UIManager(self):GetUIObj("BattleMain")
+  BattleMain.Pos_Abyss_CountDown_1:ClearChildren()
+end
+
+function Component:RiftBossStage_Lua()
+  self.BattleProgressInfo.Style = EBattleProgressStyle.EClassicTime
+  self.BattleProgressInfo.IsFlexibleTimer = true
+  self.BattleProgressInfo.DisPlayText:Add("")
+  self.BattleProgressInfo.DisPlayText:Add("UI_Raid_BattleCountDown")
+  local CommonBattleCountDownWidget = UIManager(self):_CreateWidgetNew("CommonBattleCountDown")
+  CommonBattleCountDownWidget.CurTimerHandle = "RiftMain"
+  CommonBattleCountDownWidget:InitWidgetUI()
+end
+
+function Component:RemoveRiftBossStage_Lua()
+  local BattleMain = UIManager(self):GetUIObj("BattleMain")
+  BattleMain.Pos_Abyss_CountDown:ClearChildren()
+end
+
+function Component:OnRep_RiftProgress()
+  DebugPrint("BP_EMGameState_C:OnRep_RiftProgress", self.RiftProgress.TotalScore, self.RiftProgress.RoomScore)
+  local _, TotalMaxScore = self:GetRiftMaxScore()
+  local CurTotalScore = TotalMaxScore >= self.RiftProgress.TotalScore and self.RiftProgress.TotalScore or TotalMaxScore
+  self.BattleProgressNum = CurTotalScore
+  self.BattleProgressInfo.MaxProgressNum = TotalMaxScore
+  EventManager:FireEvent(EventID.OnRepBattleProgressNum, self.BattleProgressNum, self.BattleProgressInfo.MaxProgressNum)
+end
+
+function Component:OnRep_RiftFloorId()
+  DebugPrint("BP_EMGameState_C:OnRep_RiftFloorId", self.RiftFloorId)
+  EventManager:FireEvent(EventID.OnRepRiftFloorId, self.RiftFloorId)
+end
+
+function Component:OnRep_RiftRankStats()
+  local Stats = self.RiftRankStats
+  DebugPrint("BP_EMGameState_C:OnRep_RiftRankStats", Stats and Stats.DeathCount, Stats and Stats.PenaltyTime, Stats and Stats.KillEnemy, Stats and Stats.KillVeteran)
+  EventManager:FireEvent(EventID.OnRepRiftRankStats)
+end
+
+function Component:GetRiftMaxScore()
+  if self._RoomMaxScore == nil or nil == self._TotalMaxScore then
+    local RiftHudUtils = require("BluePrints.UI.WBP.DNASeasonRift.RiftHudUtils")
+    self._RoomMaxScore, self._TotalMaxScore = RiftHudUtils.GetScoreThreshold(self.DungeonId, self.RiftFloorId)
+  end
+  return self._RoomMaxScore, self._TotalMaxScore
 end
 
 function Component:SynthesisBuffList_Lua()

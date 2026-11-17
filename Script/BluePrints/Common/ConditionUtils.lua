@@ -1,3 +1,4 @@
+local DataUtils = require("Utils.DataUtils")
 local ConditionUtils = {}
 
 function ConditionUtils.CheckCondition(Avatar, ConditionIds, bShowFailed)
@@ -76,7 +77,12 @@ function ConditionUtils:CheckShowFailed(ConditionId, Result, bShowFailed)
     return
   end
   local UIManger = GWorld.GameInstance:GetGameUIManager()
-  local ShowText = DataMgr.Condition[ConditionId].ConditionText
+  local ConditionInfo = DataMgr.Condition[ConditionId]
+  if not ConditionInfo then
+    UIManger:ShowUITip(UIConst.Tip_CommonToast, "Unconfigured ConditionId " .. tostring(ConditionId))
+    return
+  end
+  local ShowText = ConditionInfo.ConditionText
   if not ShowText then
     UIManger:ShowUITip(UIConst.Tip_CommonToast, "Unconfigured ConditionText " .. tostring(ConditionId))
   else
@@ -210,8 +216,7 @@ end
 function ConditionUtils:JudgeHaveResource(Params)
   if GWorld:IsSkynetServer() or not IsDedicatedServer(GWorld.GameInstance) then
     local ResourceId, ResourceCount = Params[1], Params[2]
-    local Count = self.Resources:QueryResourceCount(ResourceId)
-    return ResourceCount <= Count
+    return ResourceCount <= self:GetResourceNum(ResourceId)
   end
   return false
 end
@@ -412,6 +417,29 @@ function ConditionUtils:JudgeInDungeon(Params)
   end
 end
 
+function ConditionUtils:JudgeInSeasonDungeon()
+  local DungeonId
+  if GWorld:IsSkynetServer() then
+    if not self:IsInDungeon() then
+      return false
+    end
+    local DungeonComponentBase = require("src.components.dungeon_components.DungeonComponentBase")
+    DungeonId = DungeonComponentBase:GetUniqueDungeonId()
+  elseif not IsDedicatedServer(GWorld.GameInstance) then
+    if not self:IsInDungeon() then
+      return false
+    end
+    DungeonId = GWorld.GameInstance:GetCurrentDungeonId()
+  else
+    local GameMode = UE4.UGameplayStatics.GetGameMode(GWorld.GameInstance)
+    if not GameMode:IsInDungeon() then
+      return false
+    end
+    DungeonId = GameMode.DungeonId
+  end
+  return DataUtils.IsSeasonDungeon(DungeonId)
+end
+
 function ConditionUtils:JudgeInHardBossDifficulty(Params)
   if GWorld:IsSkynetServer() then
     if not self:IsInHardBoss() then
@@ -467,6 +495,68 @@ function ConditionUtils:JudgeCharEquipRarityLevelModCount(Params)
         end
       end
     end
+  end
+  return false
+end
+
+function ConditionUtils:JudgeDNASeasonDifficulty(Params)
+  if not GWorld:IsSkynetServer() and not not IsDedicatedServer(GWorld.GameInstance) then
+    return false
+  end
+  if not (self and self.DNASeasonSeasonId) or self.DNASeasonSeasonId <= 0 then
+    return false
+  end
+  local Run
+  if GWorld:IsSkynetServer() then
+    local DungeonComponentBase = require("src.components.dungeon_components.DungeonComponentBase")
+    if not DungeonComponentBase:IsDungeonActualRunning() then
+      return false
+    end
+    Run = DungeonComponentBase.SeasonDungeonData
+  else
+    if not self:IsInDungeon() then
+      return false
+    end
+    Run = self.SeasonDungeonRun
+  end
+  return nil ~= Run and Run.DNASeasonId == self.DNASeasonSeasonId and Run.TierId == Params
+end
+
+function ConditionUtils:JudgeDNASeasonEquipRarityCount(Params)
+  if not GWorld:IsSkynetServer() and not not IsDedicatedServer(GWorld.GameInstance) then
+    return false
+  end
+  local DNASeason = self and self.DNASeason
+  local ItemModule = DNASeason and DNASeason.DNASeasonItemModule
+  if not ItemModule or not ItemModule.Equip then
+    return false
+  end
+  local Rarity, NeedCount = tonumber(Params[1]) or 0, tonumber(Params[2]) or 0
+  if NeedCount <= 0 then
+    return false
+  end
+  local EquipCount = 0
+  for _, ItemUid in pairs(ItemModule.Equip.SlotList or {}) do
+    local Equip = ItemModule:GetDNASeasonEquip(ItemUid)
+    if Equip and Rarity <= Equip.RarityId then
+      EquipCount = EquipCount + 1
+    end
+  end
+  return NeedCount <= EquipCount
+end
+
+function ConditionUtils:JudgeRiftNormalLayers(Params)
+  if GWorld:IsSkynetServer() or not IsDedicatedServer(GWorld.GameInstance) then
+    local Dungeon = self.DNASeason and self.DNASeason.Dungeon
+    return nil ~= Dungeon and Params <= Dungeon.RiftPassedFloor
+  end
+  return false
+end
+
+function ConditionUtils:JudgeRiftRankLayers(Params)
+  if GWorld:IsSkynetServer() or not IsDedicatedServer(GWorld.GameInstance) then
+    local Dungeon = self.DNASeason and self.DNASeason.Dungeon
+    return nil ~= Dungeon and Params <= Dungeon.RiftRankPassedFloor
   end
   return false
 end

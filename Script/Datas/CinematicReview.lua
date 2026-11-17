@@ -902,6 +902,18 @@ return ReadOnly("CinematicReview", {
     IconPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Memory/Anime/T_Memory_1203_1203003.T_Memory_1203_1203003'",
     StoryLinePath = "Cinematic/1203/1203004"
   },
+  [1207001] = {
+    CinematicId = 1207001,
+    CinematicName = "UI_Name_Memory_1207_1207001",
+    IconPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Memory/Anime/T_Memory_1207_1207001.T_Memory_1207_1207001'",
+    StoryLinePath = "Cinematic/1207/1207001"
+  },
+  [1207002] = {
+    CinematicId = 1207002,
+    CinematicName = "UI_Name_Memory_1207_1207002",
+    IconPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Memory/Anime/T_Memory_1207_1207002.T_Memory_1207_1207002'",
+    StoryLinePath = "Cinematic/1207/1207002"
+  },
   [11201001] = {
     CinematicId = 11201001,
     CinematicName = "UI_Name_Memory_11201_11201001",

@@ -237,18 +237,18 @@ T.RT_49 = {
   120
 }
 T.RT_50 = {
-  -10,
-  670,
+  10,
+  -670,
   270
 }
 T.RT_51 = {
   0,
   -15,
-  -90
+  90
 }
 T.RT_52 = {
-  -10,
-  675,
+  10,
+  -675,
   275
 }
 T.RT_53 = {
@@ -2621,8 +2621,8 @@ return ReadOnly("ArmoryCameraData", {
     CameraName = "Char_FX_PlungingATK_Loli",
     Ease = 14,
     Location = {
-      -10,
-      655,
+      10,
+      -655,
       255
     },
     Rotation = T.RT_51,

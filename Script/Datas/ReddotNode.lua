@@ -82,6 +82,13 @@ return ReadOnly("ReddotNode", {
     NodeModuleName = "Activity.AccessoryDrop",
     Type = 1
   },
+  Acti_AccessoryDrop_10302005 = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_AccessoryDrop_10302005",
+    NodeModuleName = "Activity.AccessoryDrop",
+    Type = 1
+  },
   Acti_AnniversaryEntrance = {
     CacheType = 1,
     IsLeaf = true,
@@ -205,6 +212,22 @@ return ReadOnly("ReddotNode", {
     NodeModuleName = "Activity.Community",
     Type = 0
   },
+  Acti_DNASeason = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_DNASeason",
+    NodeModuleName = "Activity.DNASeason",
+    Type = 1
+  },
+  Acti_DNASeasonTab = {
+    Childs = {
+      "Acti_DNASeason",
+      "DNASeasonQuestEntry",
+      "DNASeasonTalentActivate"
+    },
+    Name = "Acti_DNASeasonTab",
+    bInvokeEveryTime = true
+  },
   Acti_DobuleMod = {
     CacheType = 1,
     IsLeaf = true,
@@ -296,6 +319,20 @@ return ReadOnly("ReddotNode", {
     NodeModuleName = "Activity.ActivityBase",
     Type = 0
   },
+  Acti_DoubleMod180 = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_DoubleMod180",
+    NodeModuleName = "Activity.ActivityBase",
+    Type = 0
+  },
+  Acti_DoubleMod185 = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_DoubleMod185",
+    NodeModuleName = "Activity.ActivityBase",
+    Type = 0
+  },
   Acti_FeinaEvent = {
     CacheType = 1,
     IsLeaf = true,
@@ -338,6 +375,13 @@ return ReadOnly("ReddotNode", {
     NodeModuleName = "Activity.JJGame",
     Type = 0,
     bInvokeEveryTime = true
+  },
+  Acti_KajiaQuest = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_KajiaQuest",
+    NodeModuleName = "Activity.QuestEvent",
+    Type = 0
   },
   Acti_Leyuan = {
     CacheType = 1,
@@ -397,6 +441,14 @@ return ReadOnly("ReddotNode", {
     CacheType = 1,
     IsLeaf = true,
     Name = "Acti_LimitedPrize_10302104",
+    NodeModuleName = "Activity.LimitedPrize",
+    Type = 1,
+    bInvokeEveryTime = true
+  },
+  Acti_LimitedPrize_10302105 = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_LimitedPrize_10302105",
     NodeModuleName = "Activity.LimitedPrize",
     Type = 1,
     bInvokeEveryTime = true
@@ -533,6 +585,13 @@ return ReadOnly("ReddotNode", {
     CacheType = 1,
     IsLeaf = true,
     Name = "Acti_SignInFuluo",
+    NodeModuleName = "Activity.DailySignIn",
+    Type = 0
+  },
+  Acti_SignInKajia = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_SignInKajia",
     NodeModuleName = "Activity.DailySignIn",
     Type = 0
   },
@@ -737,6 +796,13 @@ return ReadOnly("ReddotNode", {
     CacheType = 1,
     IsLeaf = true,
     Name = "Acti_TrailFuluoSkin01",
+    NodeModuleName = "Activity.TrialChar",
+    Type = 1
+  },
+  Acti_TrailKajiaSkin01 = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "Acti_TrailKajiaSkin01",
     NodeModuleName = "Activity.TrialChar",
     Type = 1
   },
@@ -1270,6 +1336,38 @@ return ReadOnly("ReddotNode", {
     Type = 1,
     bInvokeEveryTime = true
   },
+  DNASeasonQuestEntry = {
+    Childs = {
+      "DNASeasonQuestNew",
+      "DNASeasonQuestReward"
+    },
+    Name = "DNASeasonQuestEntry"
+  },
+  DNASeasonQuestNew = {
+    CacheType = 1,
+    IsLeaf = true,
+    Name = "DNASeasonQuestNew",
+    Type = 1
+  },
+  DNASeasonQuestReward = {
+    CacheType = -1,
+    IsLeaf = true,
+    Name = "DNASeasonQuestReward",
+    Type = 0
+  },
+  DNASeasonQuestUpgrade = {
+    CacheType = -1,
+    IsLeaf = true,
+    Name = "DNASeasonQuestUpgrade",
+    Type = 0
+  },
+  DNASeasonTalentActivate = {
+    CacheType = -1,
+    IsLeaf = true,
+    Name = "DNASeasonTalentActivate",
+    Type = 0,
+    bInvokeEveryTime = true
+  },
   DailyMain = {
     CacheType = -1,
     IsLeaf = true,
@@ -1397,11 +1495,13 @@ return ReadOnly("ReddotNode", {
       "Gacha_Special_6",
       "Gacha_Special_7",
       "Gacha_Special_8",
+      "Gacha_Special_9",
       "Gacha_New",
       "Gacha_ReSpecial_1",
       "Gacha_ReSpecial_2",
       "Gacha_ReSpecial_3",
-      "Gacha_ReSpecial_4"
+      "Gacha_ReSpecial_4",
+      "Gacha_ReSpecial_5"
     },
     Name = "Gacha"
   },
@@ -1444,6 +1544,13 @@ return ReadOnly("ReddotNode", {
     CacheType = 0,
     IsLeaf = true,
     Name = "Gacha_ReSpecial_4",
+    NodeModuleName = "Gacha",
+    Type = 0
+  },
+  Gacha_ReSpecial_5 = {
+    CacheType = 0,
+    IsLeaf = true,
+    Name = "Gacha_ReSpecial_5",
     NodeModuleName = "Gacha",
     Type = 0
   },
@@ -1500,6 +1607,13 @@ return ReadOnly("ReddotNode", {
     CacheType = 0,
     IsLeaf = true,
     Name = "Gacha_Special_8",
+    NodeModuleName = "Gacha",
+    Type = 0
+  },
+  Gacha_Special_9 = {
+    CacheType = 0,
+    IsLeaf = true,
+    Name = "Gacha_Special_9",
     NodeModuleName = "Gacha",
     Type = 0
   },
@@ -2455,6 +2569,22 @@ return ReadOnly("ReddotNode", {
     IsLeaf = true,
     Name = "SoloTreasure_PermanentReward_New",
     Type = 1,
+    bInvokeEveryTime = true
+  },
+  SoloTreasure_Permanent_ActivityContent = {
+    CacheType = -1,
+    IsLeaf = true,
+    Name = "SoloTreasure_Permanent_ActivityContent",
+    NodeModuleName = "SoloTreasure.ActivityContent",
+    Type = 0,
+    bInvokeEveryTime = true
+  },
+  SoloTreasure_Permanent_ActivityTab = {
+    Childs = {
+      "SoloTreasure_Permanent_TabNew",
+      "SoloTreasure_Permanent_ActivityContent"
+    },
+    Name = "SoloTreasure_Permanent_ActivityTab",
     bInvokeEveryTime = true
   },
   SoloTreasure_Permanent_Illustrated = {

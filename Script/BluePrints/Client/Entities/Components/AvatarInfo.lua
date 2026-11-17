@@ -1,14 +1,37 @@
 local Component = {}
 local HeroUSDKUtils = require("Utils.HeroUSDKUtils")
 local MiscUtils = require("Utils.MiscUtils")
+local CommonConst = require("CommonConst")
 local Decorator = require("BluePrints.Client.Wrapper.Decorator")
 Decorator:ApplyDecorator(Component)
+
+local function BuildHeadFrameLimitedSignature(LimitedItems)
+  if not LimitedItems or not LimitedItems.GetLimitedItem then
+    return ""
+  end
+  local TypeItems = LimitedItems[CommonConst.ItemType.HeadFrame]
+  if not TypeItems or not TypeItems.Keys then
+    return ""
+  end
+  local Parts = {}
+  for _, FrameId in pairs(TypeItems:Keys()) do
+    local Item = TypeItems[FrameId]
+    local ExpireAt = 0
+    if Item and Item.ExpireAt then
+      ExpireAt = Item.ExpireAt
+    end
+    Parts[#Parts + 1] = tostring(FrameId) .. "=" .. tostring(ExpireAt)
+  end
+  table.sort(Parts)
+  return table.concat(Parts, ",")
+end
 
 function Component:EnterWorld()
   self:InitPortraitReddotNode()
   self:InitPortraitFrameReddotNode()
   self:InitEscPortraitReddotNode()
   self:InitEditBtnReddotNode()
+  self.HeadFrameLimitedSignature = BuildHeadFrameLimitedSignature(self.LimitedItems)
 end
 
 function Component:InitEscPortraitReddotNode()
@@ -167,6 +190,44 @@ function Component:_OnPropChangeHeadFrameList()
       UIUtils.TryAddReddotCacheDetailNumber(CacheKey, "PortraitFrame")
     end
   end
+  EventManager:FireEvent(EventID.OnHeadFrameDataChanged)
+end
+
+function Component:GetHeadFrameExpireTime(FrameId)
+  if not FrameId or -1 == FrameId then
+    return nil
+  end
+  if not self.HeadFrameList or not self.HeadFrameList:HasValue(FrameId) then
+    return nil
+  end
+  if not self.LimitedItems or not self.LimitedItems.GetLimitedItem then
+    return nil
+  end
+  local Item = self.LimitedItems:GetLimitedItem(CommonConst.ItemType.HeadFrame, FrameId)
+  if not (Item and Item.ExpireAt) or Item.ExpireAt <= TimeUtils.NowTime() then
+    return nil
+  end
+  return Item.ExpireAt
+end
+
+function Component:GetWornHeadFrameId()
+  local HeadFrameId = self.HeadFrameId
+  if not HeadFrameId or -1 == HeadFrameId then
+    return -1
+  end
+  if self.HeadFrameList and self.HeadFrameList:HasValue(HeadFrameId) then
+    return HeadFrameId
+  end
+  return -1
+end
+
+function Component:_OnPropChangeLimitedItems(Keys)
+  local Signature = BuildHeadFrameLimitedSignature(self.LimitedItems)
+  if self.HeadFrameLimitedSignature == Signature then
+    return
+  end
+  self.HeadFrameLimitedSignature = Signature
+  EventManager:FireEvent(EventID.OnHeadFrameDataChanged)
 end
 
 function Component:NotifyNextDay5AM(ServerTime)

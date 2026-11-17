@@ -1,5 +1,6 @@
 require("UnLua")
 local TimeUtils = require("Utils.TimeUtils")
+local DNASeasonUtils = require("Utils.DNASeasonUtils")
 local M = Class("BluePrints.UI.BP_UIState_C")
 
 function M:InitItemInfo(ItemType, ItemId, UnitId, Content)
@@ -27,7 +28,9 @@ function M:InitItemInfo(ItemType, ItemId, UnitId, Content)
     self.Text_LongDescribe:SetText(ItemData.FunctionDes and GText(ItemData.FunctionDes) or "")
     return
   end
-  self:SetFocus()
+  if not Content.bNotFocus then
+    self:SetFocus()
+  end
   self.ParentWidget.Panel_Describe:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
   if "CharPartMesh" == ItemType or "Skin" == ItemType or "WeaponSkin" == ItemType or "Title" == ItemType or "TitleFrame" == ItemType then
     assert(DataMgr[ItemType][ItemId], "未找到对应CharPartMesh信息：", ItemType, ItemId)
@@ -342,15 +345,11 @@ function M:InitItemInfo(ItemType, ItemId, UnitId, Content)
   if type(ItemId) == "string" then
     ItemId = math.tointeger(ItemId)
   end
-  local ResourceServerData = PlayerAvatar.Resources[ItemId]
   self.ParentWidget.Panel_Describe:SetVisibility(ResourceInfo.FunctionDes == nil and ESlateVisibility.Collapsed or ESlateVisibility.Visible)
   self.Text_LongDescribe:SetVisibility(nil == ResourceInfo.DetailDes and ESlateVisibility.Collapsed or ESlateVisibility.Visible)
   self.ParentWidget.Text_ItemDescribe:SetText(GText(ResourceInfo.FunctionDes))
   self.Text_LongDescribe:SetText(GText(ResourceInfo.DetailDes))
-  local Count = 0
-  if ResourceServerData then
-    Count = ResourceServerData.Count
-  end
+  local Count = DNASeasonUtils.GetDNASeasonResourceNum(ItemId, PlayerAvatar)
   if ResourceInfo.HoldDisplayRule == "ActionPoint" then
     local Avatar = GWorld:GetAvatar()
     if not Avatar then
@@ -588,10 +587,7 @@ function M:InitTipsInfo(ItemInfo)
       end
     end
   else
-    local ResourceServerData = PlayerAvatar.Resources[ItemInfo.ItemId]
-    if ResourceServerData then
-      Count = ResourceServerData.Count
-    end
+    Count = DNASeasonUtils.GetDNASeasonResourceNum(ItemInfo.ItemId, PlayerAvatar)
   end
   self.ParentWidget.Text_Hold02:SetText(Count)
 end

@@ -119,9 +119,14 @@ function Component:RaidSeasonGetRaidRankReward(InCallBack)
   self:CallServer("RaidSeasonGetRaidRankReward", Cb)
 end
 
-function Component:OnPlayerRaidRankRecord(RankInfo)
+function Component:OnPlayerRaidRankRecord(RankInfo, PlayerUid)
   DebugPrintTable(RankInfo)
-  self.logger.debug("OnPlayerRaidRankRecord", RankInfo)
+  self.logger.debug("OnPlayerRaidRankRecord", RankInfo, PlayerUid)
+  if nil ~= PlayerUid then
+    PersonInfoModel:CacheOtherRaidRankRecord(PlayerUid, RankInfo)
+    DebugPrint("OnPlayerRaidRankRecord cached by uid:", PlayerUid)
+    return
+  end
   PersonInfoModel.OtherRaidSeasonRankRecord = RankInfo
   DebugPrint("PersonInfoModel.OtherRaidSeasonRankRecord updated:", RankInfo)
 end

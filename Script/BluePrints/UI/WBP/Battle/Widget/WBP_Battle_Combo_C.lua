@@ -6,6 +6,7 @@ function M:Initialize(Initializer)
   self.Super.Initialize(self)
   self.CurLevel = 0
   self.IsShowingCombo = false
+  self.bConsumeCombo = false
 end
 
 function M:OnLoaded()
@@ -22,17 +23,19 @@ function M:Tick(MyGeometry, InDeltaTime)
   end
 end
 
-function M:OnBattleCountChanged(BeforeCount, BeforeLevel, CurCount, CurLevel, Reason)
+function M:OnBattleCountChanged(BeforeCount, BeforeLevel, CurCount, CurLevel, bConsumeCombo)
   CurCount = CurCount or 0
   BeforeCount = BeforeCount or 0
   if CurCount > 0 then
     self:ShowCombo(BeforeCount, BeforeLevel, CurCount, CurLevel)
   else
-    self:PendingHide(Reason)
+    self:PendingHide(bConsumeCombo)
   end
 end
 
 function M:ShowCombo(BeforeCount, BeforeLevel, CurCount, CurLevel)
+  self.IsPendingHide = false
+  self.bConsumeCombo = false
   self.CurLevel = CurLevel
   self.Text_ComboNum:SetText(CurCount)
   if BeforeLevel < CurLevel or BeforeCount < CurCount then
@@ -68,7 +71,7 @@ function M:ShowCombo(BeforeCount, BeforeLevel, CurCount, CurLevel)
   end
 end
 
-function M:PendingHide(Reason)
+function M:PendingHide(bConsumeCombo)
   if self.IsPendingHide then
     return
   end
@@ -76,7 +79,7 @@ function M:PendingHide(Reason)
     return
   end
   self.IsPendingHide = true
-  self.HideReason = Reason
+  self.bConsumeCombo = bConsumeCombo and true or false
 end
 
 function M:HideCombo()
@@ -84,7 +87,7 @@ function M:HideCombo()
   self.IsPendingHide = false
   EMUIAnimationSubsystem:EMStopAnimation(self, self.In)
   EMUIAnimationSubsystem:EMStopAnimation(self, self.Change)
-  if self.HideReason == UE4.EClearComboReason.SkillEffect then
+  if self.bConsumeCombo then
     self:SetConsumeColor(self["ComboConsumeColor_" .. self.CurLevel])
     if 4 == self.CurLevel then
       self.VX_01Line_3:SetColorAndOpacity(UE4.UUIFunctionLibrary.StringToLinearColor("FFEC7FFF"))
@@ -101,7 +104,7 @@ function M:RealHideCombo()
 end
 
 function M:OnAnimationFinished(InAnimation)
-  if InAnimation == self.Out and not self.IsShowingCombo then
+  if (InAnimation == self.Out or InAnimation == self.Used) and not self.IsShowingCombo then
     self:RealHideCombo()
   end
 end

@@ -31,7 +31,7 @@ end
 
 function BP_NpcCharacterBase_C:OnEMActorDestroy_Lua(DestroyReason)
   local GameMode = UGameplayStatics.GetGameMode(self)
-  if GameMode then
+  if GameMode and URuntimeCommonFunctionLibrary.IsWorldCompositionEnabled(self) then
     GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, DestroyReason, GameMode:GetActorLevelName(self))
   end
   self:CommonOnEMActorDestroy(DestroyReason)

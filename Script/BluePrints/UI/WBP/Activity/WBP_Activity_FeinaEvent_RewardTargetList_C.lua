@@ -59,13 +59,6 @@ function WBP_Activity_FeinaEvent_RewardTargetList_C:InitGamepadView()
   end
 end
 
-function WBP_Activity_FeinaEvent_RewardTargetList_C:NavigateToFisrtItem()
-  if self.GameInputModeSubsystem and UIUtils.UtilsGetCurrentInputType() == ECommonInputType.Gamepad then
-    self.List_Item:SetFocus()
-    self.List_Item:SetSelectedIndex(1)
-  end
-end
-
 function WBP_Activity_FeinaEvent_RewardTargetList_C:NavigateToFirstDisplayedItem()
   local ItemUIs = self.List_Item:GetDisplayedEntryWidgets()
   if ItemUIs:Length() > 0 then

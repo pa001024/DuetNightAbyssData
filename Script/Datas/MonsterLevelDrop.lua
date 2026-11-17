@@ -193,5 +193,25 @@ return ReadOnly("MonsterLevelDrop", {
       [9] = 313002
     },
     StartTime = LocalTimeProxy(1794276000)
+  },
+  [16] = {
+    BaseProbability = T.RT_5,
+    EndTime = LocalTimeProxy(2524622400),
+    MonsterLevel = T.RT_2,
+    MonsterLevelDropId = 16,
+    MonsterLevelDropView = 15008,
+    ProbabilityUp = T.RT_6,
+    RewardId = {
+      [1] = 313003,
+      [2] = 313003,
+      [3] = 313003,
+      [4] = 313003,
+      [5] = 313003,
+      [6] = 313003,
+      [7] = 313003,
+      [8] = 313003,
+      [9] = 313003
+    },
+    StartTime = LocalTimeProxy(1797904800)
   }
 })

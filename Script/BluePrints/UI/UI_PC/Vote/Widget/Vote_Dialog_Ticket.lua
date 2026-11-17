@@ -28,8 +28,9 @@ function M:InitContent(Params, PopupData, Owner)
     self:StartSelectCountDownInDungeon()
   else
     local GameState = UE4.UGameplayStatics.GetGameState(self)
-    print(_G.LogTag, "LXZ OnLoaded Ticket", GameState.DungeonProgress, Avatar.Dungeons[self.DungeonId].AutoProgress)
-    if GameState.DungeonProgress - 1 <= Avatar.Dungeons[self.DungeonId].AutoProgress then
+    local AutoProgress = Avatar:GetDungeonAutoProgress(self.DungeonId)
+    print(_G.LogTag, "LXZ OnLoaded Ticket", GameState.DungeonProgress, AutoProgress)
+    if AutoProgress >= GameState.DungeonProgress - 1 then
       self.LastTicketId = GWorld.GameInstance:GetTicketId() or -1
       self.AutoSelectTime = DataMgr.GlobalConstant.AutoRoundsCheckTime.ConstantValue or 5
       self:AddTimer(0.1, self.OnAutoSelectCountDown, true, -0.1, "OnAutoSelectCountDown")

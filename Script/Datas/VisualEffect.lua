@@ -458,624 +458,699 @@ T.RT_117 = {
 T.RT_118 = {
   Rotation = T.RT_117
 }
-T.RT_119 = {50, 0.0}
-T.RT_120 = {
-  Location = T.RT_119,
-  Rotation = T.RT_117
+T.RT_119 = {
+  socket = "root_hook_arm_r"
 }
+T.RT_120 = {50, 0.0}
 T.RT_121 = {
-  UseAccessoryMesh = true,
-  socket = "SP01_Fanbone01_a"
+  Location = T.RT_120,
+  Rotation = T.RT_117
 }
 T.RT_122 = {
   UseAccessoryMesh = true,
-  socket = "SP01_Fanbone01_i"
+  socket = "SP01_Fanbone01_a"
 }
 T.RT_123 = {
   UseAccessoryMesh = true,
-  socket = "SP01_Fanbone01_p"
+  socket = "SP01_Fanbone01_i"
 }
 T.RT_124 = {
   UseAccessoryMesh = true,
-  socket = "SP01_Fanbone01_q"
+  socket = "SP01_Fanbone01_p"
 }
 T.RT_125 = {
   UseAccessoryMesh = true,
-  socket = "SP01_Fanbone02_a"
+  socket = "SP01_Fanbone01_q"
 }
 T.RT_126 = {
   UseAccessoryMesh = true,
-  socket = "SP01_Fanbone02_b"
+  socket = "SP01_Fanbone02_a"
 }
 T.RT_127 = {
   UseAccessoryMesh = true,
-  socket = "SP01_Fanbone02_c"
+  socket = "SP01_Fanbone02_b"
 }
 T.RT_128 = {
   UseAccessoryMesh = true,
-  socket = "SP01_Fanbone02_d"
+  socket = "SP01_Fanbone02_c"
 }
 T.RT_129 = {
   UseAccessoryMesh = true,
-  socket = "Fanbone01_g"
+  socket = "SP01_Fanbone02_d"
 }
 T.RT_130 = {
+  UseAccessoryMesh = true,
+  socket = "Fanbone01_g"
+}
+T.RT_131 = {
   1,
   -1,
   1
 }
-T.RT_131 = {
+T.RT_132 = {
   UseAccessoryMesh = true,
   socket = "Fanbone01_j"
 }
-T.RT_132 = {UseAccessoryMesh = true, socket = "Petal09_b"}
-T.RT_133 = {
+T.RT_133 = {UseAccessoryMesh = true, socket = "Petal09_b"}
+T.RT_134 = {
   -1,
   1,
   1
 }
-T.RT_134 = {UseAccessoryMesh = true, socket = "Petal10_b"}
-T.RT_135 = {
+T.RT_135 = {UseAccessoryMesh = true, socket = "Petal10_b"}
+T.RT_136 = {
   UseAccessoryMesh = true,
   socket = "Fanbone01_f"
 }
-T.RT_136 = {
+T.RT_137 = {
   UseAccessoryMesh = true,
   socket = "Fanbone01_k"
 }
-T.RT_137 = {
+T.RT_138 = {
   [150499] = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_FlyBuff.NS_Suyi01_FlyBuff"
 }
-T.RT_138 = {
+T.RT_139 = {
   -90,
   0,
   90
 }
-T.RT_139 = {
+T.RT_140 = {
   0,
   0,
   70
 }
-T.RT_140 = {
+T.RT_141 = {
   [160102] = "/Game/Asset/Effect/Niagara/Player/Nvzhu/NS_nanzhu_skill01_chaungshengred.NS_nanzhu_skill01_chaungshengred",
   [160103] = "/Game/Asset/Effect/Niagara/Player/Nvzhu/NS_nanzhu_skill01_chaungshengred.NS_nanzhu_skill01_chaungshengred"
 }
-T.RT_141 = {
+T.RT_142 = {
   UseWeaponBone = "main",
   socket = "gunpoint_01"
 }
-T.RT_142 = {
+T.RT_143 = {
   0.5,
   0.5,
   0.5
 }
-T.RT_143 = {
+T.RT_144 = {
+  Rotation = T.RT_117,
+  scale = T.RT_143
+}
+T.RT_145 = {
+  0.2,
+  0.2,
+  0.2
+}
+T.RT_146 = {
   Rotation = T.RT_34
 }
-T.RT_144 = {
+T.RT_147 = {
   0,
   0,
   200
 }
-T.RT_145 = {
+T.RT_148 = {
   0,
   0,
   20
 }
-T.RT_146 = {Life = 0.5}
-T.RT_147 = {Life = 1}
-T.RT_148 = {
+T.RT_149 = {Life = 0.5}
+T.RT_150 = {
+  Life = 1,
+  Rotation = T.RT_117
+}
+T.RT_151 = {Life = 1}
+T.RT_152 = {
   Rotation = T.RT_1
 }
-T.RT_149 = {
+T.RT_153 = {
   50,
   0,
   0
 }
-T.RT_150 = {
+T.RT_154 = {
   1.2,
   1.2,
   1.2
 }
-T.RT_151 = {
+T.RT_155 = {
   Life = 0.2,
   Rotation = T.RT_93
 }
-T.RT_152 = {Life = 0.2}
-T.RT_153 = {
+T.RT_156 = {Life = 0.2}
+T.RT_157 = {
   0.25,
   0.25,
   0.25
 }
-T.RT_154 = {
-  scale = T.RT_153
+T.RT_158 = {
+  scale = T.RT_157
 }
-T.RT_155 = {
-  Location = T.RT_149,
-  scale = T.RT_142
+T.RT_159 = {
+  Location = T.RT_153,
+  scale = T.RT_143
 }
-T.RT_156 = {
+T.RT_160 = {
   1,
   1,
   1
 }
-T.RT_157 = {
+T.RT_161 = {
   Location = T.RT_3,
-  scale = T.RT_156
+  scale = T.RT_160
 }
-T.RT_158 = {
+T.RT_162 = {
   0.1,
   0.1,
   0.1
 }
-T.RT_159 = {
+T.RT_163 = {
   Location = T.RT_3
 }
-T.RT_160 = {
+T.RT_164 = {
   Rotation = T.RT_93,
   scale = T.RT_64
 }
-T.RT_161 = {
+T.RT_165 = {
   1.99,
   1.02,
   1
 }
-T.RT_162 = {socket = "upperarm_r"}
-T.RT_163 = {socket = "upperarm_l"}
-T.RT_164 = {
+T.RT_166 = {socket = "upperarm_r"}
+T.RT_167 = {socket = "upperarm_l"}
+T.RT_168 = {
   [210299] = "/Game/Asset/Effect/Niagara/Player/Eve01/NS_Eve01_Summon_Disappear.NS_Eve01_Summon_Disappear"
 }
-T.RT_165 = {
-  scale = T.RT_150
+T.RT_169 = {
+  scale = T.RT_154
 }
-T.RT_166 = {
+T.RT_170 = {
   -200,
   30,
   25
 }
-T.RT_167 = {
-  Location = T.RT_166,
+T.RT_171 = {
+  Location = T.RT_170,
   scale = T.RT_84
 }
-T.RT_168 = {socket = "calf_l"}
-T.RT_169 = {
+T.RT_172 = {socket = "calf_l"}
+T.RT_173 = {
   120,
   0,
   0
 }
-T.RT_170 = {
-  Location = T.RT_169
+T.RT_174 = {
+  Location = T.RT_173
 }
-T.RT_171 = {
+T.RT_175 = {
   0,
   0,
   40
 }
-T.RT_172 = {
+T.RT_176 = {
   0,
   0,
   45
 }
-T.RT_173 = {
+T.RT_177 = {
   0,
   0,
   190
 }
-T.RT_174 = {
+T.RT_178 = {
   Life = 1.2,
-  Location = T.RT_173
+  Location = T.RT_177
 }
-T.RT_175 = {
+T.RT_179 = {
   Location = T.RT_1,
-  Rotation = T.RT_138
+  Rotation = T.RT_139
 }
-T.RT_176 = {
+T.RT_180 = {
   0,
   0,
   -120
 }
-T.RT_177 = {
+T.RT_181 = {
   -166.2,
   90,
   -158.4
 }
-T.RT_178 = {
-  Rotation = T.RT_177
+T.RT_182 = {
+  Rotation = T.RT_181
 }
-T.RT_179 = {
+T.RT_183 = {
   50,
   50,
   120
 }
-T.RT_180 = {
-  Location = T.RT_179
+T.RT_184 = {
+  Location = T.RT_183
 }
-T.RT_181 = {
-  Location = T.RT_144,
-  scale = T.RT_156
+T.RT_185 = {
+  Location = T.RT_147,
+  scale = T.RT_160
 }
-T.RT_182 = {
+T.RT_186 = {
   0,
   0,
   50
 }
-T.RT_183 = {
-  Location = T.RT_182
+T.RT_187 = {
+  Location = T.RT_186
 }
-T.RT_184 = {
-  Location = T.RT_139
+T.RT_188 = {
+  Location = T.RT_140
 }
-T.RT_185 = {
+T.RT_189 = {
   socket = "EffectPoint_Condemned"
 }
-T.RT_186 = {socket = "thigh_l"}
-T.RT_187 = {socket = "thigh_r"}
-T.RT_188 = {
+T.RT_190 = {socket = "thigh_l"}
+T.RT_191 = {socket = "thigh_r"}
+T.RT_192 = {
   9,
   0,
   -15
 }
-T.RT_189 = {
-  Location = T.RT_188,
+T.RT_193 = {
+  Location = T.RT_192,
   Rotation = T.RT_38,
-  scale = T.RT_156
+  scale = T.RT_160
 }
-T.RT_190 = {
+T.RT_194 = {
+  Location = T.RT_100
+}
+T.RT_195 = {
   socket = "LaserPortForBig"
 }
-T.RT_191 = {
+T.RT_196 = {
   socket = "spine_01Slot"
 }
-T.RT_192 = {
+T.RT_197 = {
   0.6,
   0.6,
   0.6
 }
-T.RT_193 = {
-  scale = T.RT_192
+T.RT_198 = {
+  scale = T.RT_197
 }
-T.RT_194 = {Life = 0.4}
-T.RT_195 = {socket = "spine_02"}
-T.RT_196 = {
+T.RT_199 = {Life = 0.4}
+T.RT_200 = {socket = "spine_02"}
+T.RT_201 = {
   BaseObBloodUI = 1,
-  Location = T.RT_145
+  Location = T.RT_148
 }
-T.RT_197 = {
+T.RT_202 = {socket = "calf_r"}
+T.RT_203 = {
   Rotation = T.RT_19
 }
-T.RT_198 = {
+T.RT_204 = {
+  [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_01_Bullet.NS_Kajia01_Summon_Shooting_01_Bullet"
+}
+T.RT_205 = {
+  [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_01_Explode.NS_Kajia01_Summon_Shooting_01_Explode"
+}
+T.RT_206 = {
+  [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_02_Bullet.NS_Kajia01_Summon_Shooting_02_Bullet"
+}
+T.RT_207 = {
+  [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_02_Explode.NS_Kajia01_Summon_Shooting_02_Explode"
+}
+T.RT_208 = {
+  [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_03_Bullet.NS_Kajia01_Summon_Shooting_03_Bullet"
+}
+T.RT_209 = {
+  [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_03_Explode.NS_Kajia01_Summon_Shooting_03_Explode"
+}
+T.RT_210 = {
+  [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Buff_Damage.NS_Kajia01_Buff_Damage"
+}
+T.RT_211 = {socket = "FX_Top"}
+T.RT_212 = {
+  -2.58,
+  0,
+  0
+}
+T.RT_213 = {
+  Location = T.RT_212
+}
+T.RT_214 = {
+  socket = "Sp_UpArm_L_Base01"
+}
+T.RT_215 = {
+  socket = "Sp_UpArm_R_Base01"
+}
+T.RT_216 = {
+  -18.5,
+  6,
+  0.5
+}
+T.RT_217 = {
+  0,
+  90,
+  180
+}
+T.RT_218 = {
+  Location = T.RT_216,
+  Rotation = T.RT_217
+}
+T.RT_219 = {
   0,
   0,
   -35
 }
-T.RT_199 = {
+T.RT_220 = {
   0,
   100,
   0
 }
-T.RT_200 = {
+T.RT_221 = {
   2.5,
   2.5,
   2.5
 }
-T.RT_201 = {
-  scale = T.RT_200
+T.RT_222 = {
+  scale = T.RT_221
 }
-T.RT_202 = {
+T.RT_223 = {
   0.3333,
   0,
   1,
   1
 }
-T.RT_203 = {
+T.RT_224 = {
   190,
   7,
   7,
   1
 }
-T.RT_204 = {
+T.RT_225 = {
   scale = T.RT_69
 }
-T.RT_205 = {
+T.RT_226 = {
   160,
   0,
   102,
   1
 }
-T.RT_206 = {
+T.RT_227 = {
   0,
   0,
   110
 }
-T.RT_207 = {
-  Location = T.RT_206
+T.RT_228 = {
+  Location = T.RT_227
 }
-T.RT_208 = {
+T.RT_229 = {
   1,
   0.5167,
   0,
   1
 }
-T.RT_209 = {
+T.RT_230 = {
   [410299] = "/Game/Asset/Effect/Niagara/Player/Zhiliu01/Skill02_02/NS_Zhiliu01_Skill02_02_Fazhen.NS_Zhiliu01_Skill02_02_Fazhen"
 }
-T.RT_210 = {
+T.RT_231 = {
   [410399] = "/Game/Asset/Effect/Niagara/Player/SPLise01/NS_SPLise01_Aim.NS_SPLise01_Aim"
 }
-T.RT_211 = {
+T.RT_232 = {
   8,
   13,
   0
 }
-T.RT_212 = {
-  Location = T.RT_211
+T.RT_233 = {
+  Location = T.RT_232
 }
-T.RT_213 = {socket = "Tassel01_a"}
-T.RT_214 = {
+T.RT_234 = {socket = "Tassel01_a"}
+T.RT_235 = {
   30,
   0,
   180
 }
-T.RT_215 = {
-  Location = T.RT_145
+T.RT_236 = {
+  Location = T.RT_148
 }
-T.RT_216 = {
+T.RT_237 = {
   0,
   0,
   4.85
 }
-T.RT_217 = {
-  Location = T.RT_216
+T.RT_238 = {
+  Location = T.RT_237
 }
-T.RT_218 = {socket = "L_Wing01_d"}
-T.RT_219 = {
+T.RT_239 = {socket = "L_Wing01_d"}
+T.RT_240 = {
   Location = T.RT_7,
   Rotation = T.RT_60
 }
-T.RT_220 = {
+T.RT_241 = {
   Rotation = T.RT_60
 }
-T.RT_221 = {
+T.RT_242 = {
   [530199] = "/Game/Asset/Effect/Niagara/Player/Saiqi01/NS_Saiqi01_Butterfly_Destroy.NS_Saiqi01_Butterfly_Destroy"
 }
-T.RT_222 = {socket = "fanbone_01"}
-T.RT_223 = {
+T.RT_243 = {socket = "fanbone_01"}
+T.RT_244 = {
   0.3,
   1,
   0.2,
   1
 }
-T.RT_224 = {Life = 0.3}
-T.RT_225 = {
+T.RT_245 = {Life = 0.3}
+T.RT_246 = {
   5.869262,
   0.17964,
   -2.7E-5
 }
-T.RT_226 = {
-  Location = T.RT_225
+T.RT_247 = {
+  Location = T.RT_246
 }
-T.RT_227 = {
+T.RT_248 = {
   0,
   -15,
   346.5
 }
-T.RT_228 = {
-  Location = T.RT_227,
+T.RT_249 = {
+  Location = T.RT_248,
   Rotation = T.RT_100,
   scale = T.RT_64
 }
-T.RT_229 = {
+T.RT_250 = {
   90,
   -5,
   17
 }
-T.RT_230 = {
-  Rotation = T.RT_229
+T.RT_251 = {
+  Rotation = T.RT_250
 }
-T.RT_231 = {
+T.RT_252 = {
   socket = "middle_01_r"
 }
-T.RT_232 = {socket = "basket"}
-T.RT_233 = {
+T.RT_253 = {socket = "basket"}
+T.RT_254 = {
   31,
   23,
   1
 }
-T.RT_234 = {
+T.RT_255 = {
   -6,
   90,
   -78
 }
-T.RT_235 = {
-  Location = T.RT_233,
-  Rotation = T.RT_234
+T.RT_256 = {
+  Location = T.RT_254,
+  Rotation = T.RT_255
 }
-T.RT_236 = {
+T.RT_257 = {
   socket = "head_front01_a"
 }
-T.RT_237 = {
+T.RT_258 = {
   33,
   2,
   11
 }
-T.RT_238 = {
+T.RT_259 = {
   -32,
   4,
   -35
 }
-T.RT_239 = {
-  Location = T.RT_237,
-  Rotation = T.RT_238
+T.RT_260 = {
+  Location = T.RT_258,
+  Rotation = T.RT_259
 }
-T.RT_240 = {
+T.RT_261 = {
   socket = "head_right01_a"
 }
-T.RT_241 = {
+T.RT_262 = {
   48,
   5,
   10
 }
-T.RT_242 = {
+T.RT_263 = {
   0,
   28,
   -38
 }
-T.RT_243 = {
-  Location = T.RT_241,
-  Rotation = T.RT_242
+T.RT_264 = {
+  Location = T.RT_262,
+  Rotation = T.RT_263
 }
-T.RT_244 = {
+T.RT_265 = {
   socket = "head_left01_a"
 }
-T.RT_245 = {
+T.RT_266 = {
   Location = T.RT_112
 }
-T.RT_246 = {
+T.RT_267 = {
   0.19,
   0,
   1,
   1
 }
-T.RT_247 = {
+T.RT_268 = {
   scale = T.RT_92
 }
-T.RT_248 = {
+T.RT_269 = {
   1,
   0.778,
   0.138
 }
-T.RT_249 = {
+T.RT_270 = {
   1.35,
   1.35,
   1.35
 }
-T.RT_250 = {
-  scale = T.RT_249
+T.RT_271 = {
+  scale = T.RT_270
 }
-T.RT_251 = {
+T.RT_272 = {
   0,
   0,
   -80
 }
-T.RT_252 = {
+T.RT_273 = {
   1250,
   0,
   -120
 }
-T.RT_253 = {
-  Location = T.RT_252,
+T.RT_274 = {
+  Location = T.RT_273,
   OnGround = true
 }
-T.RT_254 = {
+T.RT_275 = {
   1050,
   0,
   -90
 }
-T.RT_255 = {
-  Location = T.RT_254,
+T.RT_276 = {
+  Location = T.RT_275,
   OnGround = true,
   Rotation = T.RT_1
 }
-T.RT_256 = {
+T.RT_277 = {
   900,
   -700,
   -90
 }
-T.RT_257 = {
+T.RT_278 = {
   0,
   0,
   -45
 }
-T.RT_258 = {
-  Location = T.RT_256,
+T.RT_279 = {
+  Location = T.RT_277,
   OnGround = true,
-  Rotation = T.RT_257
+  Rotation = T.RT_278
 }
-T.RT_259 = {
+T.RT_280 = {
   900,
   700,
   -90
 }
-T.RT_260 = {
-  Location = T.RT_259,
+T.RT_281 = {
+  Location = T.RT_280,
   OnGround = true,
-  Rotation = T.RT_172
+  Rotation = T.RT_176
 }
-T.RT_261 = {
+T.RT_282 = {
   1875,
   0,
   -180
 }
-T.RT_262 = {
-  Location = T.RT_261,
+T.RT_283 = {
+  Location = T.RT_282,
   OnGround = true
 }
-T.RT_263 = {
+T.RT_284 = {
   625,
   0,
   -180
 }
-T.RT_264 = {
-  Location = T.RT_263,
+T.RT_285 = {
+  Location = T.RT_284,
   OnGround = true
 }
-T.RT_265 = {
+T.RT_286 = {
   socket = "SleepWeaponLockPoint"
 }
-T.RT_266 = {
-  scale = T.RT_142
+T.RT_287 = {
+  scale = T.RT_143
 }
-T.RT_267 = {
+T.RT_288 = {
   0,
   0,
   -55
 }
-T.RT_268 = {
-  Location = T.RT_267,
+T.RT_289 = {
+  Location = T.RT_288,
   OnGround = true
 }
-T.RT_269 = {
+T.RT_290 = {
   1,
   0.5,
   1
 }
-T.RT_270 = {
-  Location = T.RT_267,
+T.RT_291 = {
+  Location = T.RT_288,
   OnGround = true,
-  scale = T.RT_269
+  scale = T.RT_290
 }
-T.RT_271 = {
-  scale = T.RT_156
+T.RT_292 = {
+  0.588,
+  0.588,
+  0.588
 }
-T.RT_272 = {
+T.RT_293 = {
+  scale = T.RT_292
+}
+T.RT_294 = {
   0.25,
   0.75,
   1,
   1
 }
-T.RT_273 = {
-  color = T.RT_272
+T.RT_295 = {
+  color = T.RT_294
 }
-T.RT_274 = {
+T.RT_296 = {
   0,
   82.9,
   258
 }
-T.RT_275 = {
+T.RT_297 = {
   0.58,
   0.85,
   1.0,
   1
 }
-T.RT_276 = {
+T.RT_298 = {
   0,
   -10,
   20
 }
-T.RT_277 = {
-  Location = T.RT_276
+T.RT_299 = {
+  Location = T.RT_298
 }
-T.RT_278 = {
+T.RT_300 = {
   -5,
   -45,
   25
@@ -1106,7 +1181,7 @@ return ReadOnly("VisualEffect", {
   [4] = {EffectId = 4, FXPriorityType = 80},
   [5] = {EffectId = 5, FXPriorityType = 80},
   [6] = {
-    EffectColor = T.RT_223,
+    EffectColor = T.RT_244,
     EffectId = 6,
     EffectMaxNum = 1,
     EffectPath = "/Game/Asset/Effect/Niagara/Item/NS_Item_Restore.NS_Item_Restore",
@@ -1199,19 +1274,19 @@ return ReadOnly("VisualEffect", {
   [31] = {
     ChangeColorByChar = true,
     EffectId = 31,
-    EffectParam = T.RT_184,
+    EffectParam = T.RT_188,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Heitao/NS_Heitao_Condemned_Hit_01.NS_Heitao_Condemned_Hit_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_185,
+    PlayLocation = T.RT_189,
     SoundID = 5
   },
   [32] = {
     ChangeColorByChar = true,
     EffectId = 32,
-    EffectParam = T.RT_184,
+    EffectParam = T.RT_188,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Heitao/NS_Heitao_Condemned_Hit_02.NS_Heitao_Condemned_Hit_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_185,
+    PlayLocation = T.RT_189,
     SoundID = 32
   },
   [33] = {
@@ -1219,7 +1294,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 33,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Heitao/NS_Heitao_Condemned_Throns.NS_Heitao_Condemned_Throns",
     FXPriorityType = 90,
-    PlayLocation = T.RT_185
+    PlayLocation = T.RT_189
   },
   [34] = {
     EffectId = 34,
@@ -1571,7 +1646,7 @@ return ReadOnly("VisualEffect", {
   },
   [241] = {
     EffectId = 241,
-    EffectParam = T.RT_180,
+    EffectParam = T.RT_184,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_PartySkill_StickyBomb.NS_PartySkill_StickyBomb",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -1579,7 +1654,7 @@ return ReadOnly("VisualEffect", {
   },
   [242] = {
     EffectId = 242,
-    EffectParam = T.RT_180,
+    EffectParam = T.RT_184,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_PartySkill_StickyBomb_Blast.NS_PartySkill_StickyBomb_Blast",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -1715,7 +1790,7 @@ return ReadOnly("VisualEffect", {
   },
   [306] = {
     EffectId = 306,
-    EffectParam = T.RT_183,
+    EffectParam = T.RT_187,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_Common_Dye.NS_Common_Dye",
     PlayLocation = T.RT_11
   },
@@ -1727,17 +1802,17 @@ return ReadOnly("VisualEffect", {
   [411] = {
     EffectId = 411,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/NS_ColorfurFishingRod_001.NS_ColorfurFishingRod_001",
-    PlayLocation = T.RT_213
+    PlayLocation = T.RT_234
   },
   [412] = {
     EffectId = 412,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/NS_GoldenFishingRod_001.NS_GoldenFishingRod_001",
-    PlayLocation = T.RT_213
+    PlayLocation = T.RT_234
   },
   [413] = {
     EffectId = 413,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/NS_Fish_HX01.NS_Fish_HX01",
-    PlayLocation = T.RT_213
+    PlayLocation = T.RT_234
   },
   [1000] = {
     EffectId = 1000,
@@ -2061,35 +2136,35 @@ return ReadOnly("VisualEffect", {
   },
   [2101] = {
     EffectId = 2101,
-    EffectParam = T.RT_160,
+    EffectParam = T.RT_164,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Water.NS_Water",
     FXPriorityType = 70,
     PlayLocation = T.RT_67
   },
   [2102] = {
     EffectId = 2102,
-    EffectParam = T.RT_160,
+    EffectParam = T.RT_164,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Fire.NS_Fire",
     FXPriorityType = 70,
     PlayLocation = T.RT_67
   },
   [2103] = {
     EffectId = 2103,
-    EffectParam = T.RT_160,
+    EffectParam = T.RT_164,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Thunder.NS_Thunder",
     FXPriorityType = 70,
     PlayLocation = T.RT_67
   },
   [2104] = {
     EffectId = 2104,
-    EffectParam = T.RT_160,
+    EffectParam = T.RT_164,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Wind.NS_Wind",
     FXPriorityType = 70,
     PlayLocation = T.RT_67
   },
   [2105] = {
     EffectId = 2105,
-    EffectParam = T.RT_160,
+    EffectParam = T.RT_164,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Fire.NS_Fire",
     FXPriorityType = 70,
     PlayLocation = T.RT_67,
@@ -2113,7 +2188,7 @@ return ReadOnly("VisualEffect", {
     SoundID = 601
   },
   [4012] = {
-    EffectColor = T.RT_202,
+    EffectColor = T.RT_223,
     EffectId = 4012,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_hit_char_dark.NS_hit_char_dark",
     FXPriorityType = 45,
@@ -2150,7 +2225,7 @@ return ReadOnly("VisualEffect", {
   },
   [4041] = {
     EffectId = 4041,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_Zhamao_Shield.NS_Zhamao_Shield",
     FXPriorityType = 90,
     NotFollowRotation = true,
@@ -2159,7 +2234,7 @@ return ReadOnly("VisualEffect", {
   },
   [4042] = {
     EffectId = 4042,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_Zhamao_Shield02.NS_Zhamao_Shield02",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -2188,7 +2263,7 @@ return ReadOnly("VisualEffect", {
     SoundID = 607
   },
   [4062] = {
-    EffectColor = T.RT_208,
+    EffectColor = T.RT_229,
     EffectId = 4062,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_hit_char_dark.NS_hit_char_dark",
     FXPriorityType = 90,
@@ -2204,7 +2279,7 @@ return ReadOnly("VisualEffect", {
   },
   [4081] = {
     EffectId = 4081,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_Zhenzhu_Buff.NS_Zhenzhu_Buff",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -2226,7 +2301,7 @@ return ReadOnly("VisualEffect", {
     SoundID = 612
   },
   [4112] = {
-    EffectColor = T.RT_202,
+    EffectColor = T.RT_223,
     EffectId = 4112,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_hit_char_dark.NS_hit_char_dark",
     FXPriorityType = 90,
@@ -2256,7 +2331,7 @@ return ReadOnly("VisualEffect", {
     SoundID = 614
   },
   [4132] = {
-    EffectColor = T.RT_202,
+    EffectColor = T.RT_223,
     EffectId = 4132,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_hit_char_fire.NS_hit_char_fire",
     FXPriorityType = 90,
@@ -2299,7 +2374,7 @@ return ReadOnly("VisualEffect", {
     SoundID = 617
   },
   [4162] = {
-    EffectColor = T.RT_208,
+    EffectColor = T.RT_229,
     EffectId = 4162,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_hit_char_dark.NS_hit_char_dark",
     FXPriorityType = 90,
@@ -2314,7 +2389,7 @@ return ReadOnly("VisualEffect", {
   },
   [4172] = {
     EffectId = 4172,
-    EffectParam = T.RT_201,
+    EffectParam = T.RT_222,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_Pet_Qingluan_Skill01_Burst.NS_Pet_Qingluan_Skill01_Burst",
     FXPriorityType = 90,
     SoundID = 630
@@ -2405,7 +2480,7 @@ return ReadOnly("VisualEffect", {
   },
   [4911] = {
     EffectId = 4911,
-    EffectParam = T.RT_146,
+    EffectParam = T.RT_149,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Jt/NS_HealRobot_Heal.NS_HealRobot_Heal",
     FXPriorityType = 90,
     PlayLocation = T.RT_99,
@@ -2414,7 +2489,7 @@ return ReadOnly("VisualEffect", {
   [4921] = {
     EffectId = 4921,
     EffectParam = {
-      scale = T.RT_158
+      scale = T.RT_162
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Jt/NS_BlastRobot_Blast.NS_BlastRobot_Blast",
     FXPriorityType = 90,
@@ -2423,7 +2498,7 @@ return ReadOnly("VisualEffect", {
   },
   [4931] = {
     EffectId = 4931,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_YYD_Shield.NS_YYD_Shield",
     FXPriorityType = 90,
     PlayLocation = T.RT_11
@@ -2449,10 +2524,10 @@ return ReadOnly("VisualEffect", {
       1
     },
     EffectId = 5001,
-    EffectParam = T.RT_217,
+    EffectParam = T.RT_238,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_Fuyou_Idle.NS_Fuyou_Idle",
     FXPriorityType = 90,
-    PlayLocation = T.RT_218,
+    PlayLocation = T.RT_239,
     canPlayAsync = true
   },
   [5002] = {
@@ -2463,10 +2538,10 @@ return ReadOnly("VisualEffect", {
       1
     },
     EffectId = 5002,
-    EffectParam = T.RT_217,
+    EffectParam = T.RT_238,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_Fuyou_Idle.NS_Fuyou_Idle",
     FXPriorityType = 90,
-    PlayLocation = T.RT_218,
+    PlayLocation = T.RT_239,
     canPlayAsync = true
   },
   [5003] = {
@@ -2477,10 +2552,10 @@ return ReadOnly("VisualEffect", {
       1
     },
     EffectId = 5003,
-    EffectParam = T.RT_217,
+    EffectParam = T.RT_238,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_Fuyou_Idle.NS_Fuyou_Idle",
     FXPriorityType = 90,
-    PlayLocation = T.RT_218,
+    PlayLocation = T.RT_239,
     canPlayAsync = true
   },
   [5441] = {
@@ -2507,7 +2582,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 5442,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5443] = {
@@ -2520,7 +2595,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 5443,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5444] = {
@@ -2547,7 +2622,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 5445,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5446] = {
@@ -2575,7 +2650,7 @@ return ReadOnly("VisualEffect", {
     EffectParam = T.RT_103,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5448] = {
@@ -2616,7 +2691,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 5461,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5462] = {
@@ -2657,7 +2732,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 5464,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5465] = {
@@ -2670,7 +2745,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 5465,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5466] = {
@@ -2684,7 +2759,7 @@ return ReadOnly("VisualEffect", {
     EffectParam = T.RT_103,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/NS_ShiningPet.NS_ShiningPet",
     FXPriorityType = 90,
-    PlayLocation = T.RT_222,
+    PlayLocation = T.RT_243,
     canPlayAsync = true
   },
   [5496] = {
@@ -2798,7 +2873,7 @@ return ReadOnly("VisualEffect", {
   },
   [6041] = {
     EffectId = 6041,
-    EffectParam = T.RT_193,
+    EffectParam = T.RT_198,
     EffectPath = "/Game/Asset/Effect/Niagara/Pet/Wuyou/NS_NE_Wuyou04_Skill01_Range.NS_NE_Wuyou04_Skill01_Range",
     FXPriorityType = 90
   },
@@ -3920,11 +3995,11 @@ return ReadOnly("VisualEffect", {
       BodyShapeOffset = {
         {
           BattleCharTag = "Girl",
-          Location = T.RT_139
+          Location = T.RT_140
         },
         {
           BattleCharTag = "Loli",
-          Location = T.RT_139
+          Location = T.RT_140
         },
         {
           BattleCharTag = "Woman",
@@ -3944,7 +4019,7 @@ return ReadOnly("VisualEffect", {
   [15322] = {
     EffectId = 15322,
     EffectParam = {
-      Location = T.RT_139,
+      Location = T.RT_140,
       Rotation = T.RT_60
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_mod_Dodge_Fire_B.NS_Mod_Dodge_Fire_B",
@@ -3995,7 +4070,7 @@ return ReadOnly("VisualEffect", {
   },
   [43703] = {
     EffectId = 43703,
-    EffectParam = T.RT_215,
+    EffectParam = T.RT_236,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Mod_FireExplode.NS_Mod_FireExplode",
     FXPriorityType = 90,
     PlayLocation = T.RT_11
@@ -4044,6 +4119,11 @@ return ReadOnly("VisualEffect", {
     EffectId = 70009,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/07JY/NS_JY_hua_001_blue.NS_JY_hua_001_blue",
     SoundID = 3009
+  },
+  [70010] = {
+    EffectId = 70010,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/07JY/NS_JY_Kajia_001_Blue.NS_JY_Kajia_001_Blue",
+    SoundID = 3010
   },
   [70011] = {
     EffectId = 70011,
@@ -4174,6 +4254,21 @@ return ReadOnly("VisualEffect", {
     EffectId = 70093,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/07JY/NS_JY_hua_001_red.NS_JY_hua_001_red",
     SoundID = 3009
+  },
+  [70101] = {
+    EffectId = 70101,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/07JY/NS_JY_Kajia_001_Green.NS_JY_Kajia_001_Green",
+    SoundID = 3010
+  },
+  [70102] = {
+    EffectId = 70102,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/07JY/NS_JY_Kajia_001_Pink.NS_JY_Kajia_001_Pink",
+    SoundID = 3010
+  },
+  [70103] = {
+    EffectId = 70103,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/07JY/NS_JY_Kajia_001_Yellow.NS_JY_Kajia_001_Yellow",
+    SoundID = 3010
   },
   [80010] = {
     EffectId = 80010,
@@ -4542,7 +4637,7 @@ return ReadOnly("VisualEffect", {
   },
   [81012] = {
     EffectId = 81012,
-    EffectParam = T.RT_226,
+    EffectParam = T.RT_247,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/06CS/NS_Teleport04_Hand.NS_Teleport04_Hand",
     FXPriorityType = 90,
     IgnoreHidden = true,
@@ -4551,7 +4646,7 @@ return ReadOnly("VisualEffect", {
   },
   [81013] = {
     EffectId = 81013,
-    EffectParam = T.RT_226,
+    EffectParam = T.RT_247,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/06CS/NS_Teleport04_Hand.NS_Teleport04_Hand",
     FXPriorityType = 90,
     IgnoreHidden = true,
@@ -4590,7 +4685,7 @@ return ReadOnly("VisualEffect", {
   },
   [81016] = {
     EffectId = 81016,
-    EffectParam = T.RT_228,
+    EffectParam = T.RT_249,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/06CS/NS_Teleport05_Start05.NS_Teleport05_Start05'",
     FXPriorityType = 90,
     IgnoreHidden = true,
@@ -4599,7 +4694,7 @@ return ReadOnly("VisualEffect", {
   },
   [81017] = {
     EffectId = 81017,
-    EffectParam = T.RT_228,
+    EffectParam = T.RT_249,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/06CS/NS_Teleport05_Start06.NS_Teleport05_Start06'",
     FXPriorityType = 90,
     IgnoreHidden = true,
@@ -4625,7 +4720,7 @@ return ReadOnly("VisualEffect", {
   [81020] = {
     EffectId = 81020,
     EffectParam = {
-      Location = T.RT_227,
+      Location = T.RT_248,
       Rotation = T.RT_100
     },
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/06CS/NS_Teleport05_End04.NS_Teleport05_End04'",
@@ -4636,7 +4731,7 @@ return ReadOnly("VisualEffect", {
   },
   [81021] = {
     EffectId = 81021,
-    EffectParam = T.RT_228,
+    EffectParam = T.RT_249,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/06CS/NS_Teleport05_End05.NS_Teleport05_End05'",
     FXPriorityType = 90,
     IgnoreHidden = true,
@@ -4825,10 +4920,10 @@ return ReadOnly("VisualEffect", {
   },
   [82024] = {
     EffectId = 82024,
-    EffectParam = T.RT_230,
+    EffectParam = T.RT_251,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_LP_Yequ_shou.NS_LP_Yequ_shou'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_231,
+    PlayLocation = T.RT_252,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_LP_Yequ_Color_01.NS_LP_Yequ_Color_01",
     TickInArmory = true,
     canPlayAsync = true
@@ -4871,10 +4966,10 @@ return ReadOnly("VisualEffect", {
   },
   [82029] = {
     EffectId = 82029,
-    EffectParam = T.RT_230,
+    EffectParam = T.RT_251,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_LP_Yequ_shou.NS_LP_Yequ_shou'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_231,
+    PlayLocation = T.RT_252,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_LP_Yequ_Color_02.NS_LP_Yequ_Color_02",
     TickInArmory = true,
     canPlayAsync = true
@@ -4917,10 +5012,10 @@ return ReadOnly("VisualEffect", {
   },
   [82034] = {
     EffectId = 82034,
-    EffectParam = T.RT_230,
+    EffectParam = T.RT_251,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_LP_Yequ_shou.NS_LP_Yequ_shou'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_231,
+    PlayLocation = T.RT_252,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_LP_Yequ_Color_03.NS_LP_Yequ_Color_03",
     TickInArmory = true,
     canPlayAsync = true
@@ -4965,34 +5060,34 @@ return ReadOnly("VisualEffect", {
     EffectId = 82039,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_dm_Blue.NS_Show_Diyu_SM_dm_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_232,
+    PlayLocation = T.RT_253,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_01.NS_Show_Diyu_Color_01",
     TickInArmory = true
   },
   [82040] = {
     EffectId = 82040,
-    EffectParam = T.RT_235,
+    EffectParam = T.RT_256,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_01_Blue.NS_Show_Diyu_SM_head_01_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_236,
+    PlayLocation = T.RT_257,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_01.NS_Show_Diyu_Color_01",
     TickInArmory = true
   },
   [82041] = {
     EffectId = 82041,
-    EffectParam = T.RT_239,
+    EffectParam = T.RT_260,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_02_Blue.NS_Show_Diyu_SM_head_02_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_240,
+    PlayLocation = T.RT_261,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_01.NS_Show_Diyu_Color_01",
     TickInArmory = true
   },
   [82042] = {
     EffectId = 82042,
-    EffectParam = T.RT_243,
+    EffectParam = T.RT_264,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_02_Blue.NS_Show_Diyu_SM_head_02_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_244,
+    PlayLocation = T.RT_265,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_01.NS_Show_Diyu_Color_01",
     TickInArmory = true
   },
@@ -5000,34 +5095,34 @@ return ReadOnly("VisualEffect", {
     EffectId = 82043,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_dm_Blue.NS_Show_Diyu_SM_dm_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_232,
+    PlayLocation = T.RT_253,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_02.NS_Show_Diyu_Color_02",
     TickInArmory = true
   },
   [82044] = {
     EffectId = 82044,
-    EffectParam = T.RT_235,
+    EffectParam = T.RT_256,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_01_Blue.NS_Show_Diyu_SM_head_01_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_236,
+    PlayLocation = T.RT_257,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_02.NS_Show_Diyu_Color_02",
     TickInArmory = true
   },
   [82045] = {
     EffectId = 82045,
-    EffectParam = T.RT_239,
+    EffectParam = T.RT_260,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_02_Blue.NS_Show_Diyu_SM_head_02_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_240,
+    PlayLocation = T.RT_261,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_02.NS_Show_Diyu_Color_02",
     TickInArmory = true
   },
   [82046] = {
     EffectId = 82046,
-    EffectParam = T.RT_243,
+    EffectParam = T.RT_264,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_02_Blue.NS_Show_Diyu_SM_head_02_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_244,
+    PlayLocation = T.RT_265,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_02.NS_Show_Diyu_Color_02",
     TickInArmory = true
   },
@@ -5035,34 +5130,34 @@ return ReadOnly("VisualEffect", {
     EffectId = 82047,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_dm_Blue.NS_Show_Diyu_SM_dm_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_232,
+    PlayLocation = T.RT_253,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_03.NS_Show_Diyu_Color_03",
     TickInArmory = true
   },
   [82048] = {
     EffectId = 82048,
-    EffectParam = T.RT_235,
+    EffectParam = T.RT_256,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_01_Blue.NS_Show_Diyu_SM_head_01_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_236,
+    PlayLocation = T.RT_257,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_03.NS_Show_Diyu_Color_03",
     TickInArmory = true
   },
   [82049] = {
     EffectId = 82049,
-    EffectParam = T.RT_239,
+    EffectParam = T.RT_260,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_02_Blue.NS_Show_Diyu_SM_head_02_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_240,
+    PlayLocation = T.RT_261,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_03.NS_Show_Diyu_Color_03",
     TickInArmory = true
   },
   [82050] = {
     EffectId = 82050,
-    EffectParam = T.RT_243,
+    EffectParam = T.RT_264,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_SM_head_02_Blue.NS_Show_Diyu_SM_head_02_Blue'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_244,
+    PlayLocation = T.RT_265,
     StructPath = "/Game/Asset/Effect/Niagara/Costume/10LP/NS_Show_Diyu_Color_03.NS_Show_Diyu_Color_03",
     TickInArmory = true
   },
@@ -5178,14 +5273,14 @@ return ReadOnly("VisualEffect", {
   },
   [83001] = {
     EffectId = 83001,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_BulletJump.NS_BulletJump",
     FXPriorityType = 90,
     TickInArmory = true
   },
   [83002] = {
     EffectId = 83002,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_StarrySky.NS_BulletJump_StarrySky",
     FXPriorityType = 90,
     SoundID = 3401,
@@ -5193,7 +5288,7 @@ return ReadOnly("VisualEffect", {
   },
   [83003] = {
     EffectId = 83003,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Summer.NS_BulletJump_Summer",
     FXPriorityType = 90,
     SoundID = 3402,
@@ -5201,7 +5296,7 @@ return ReadOnly("VisualEffect", {
   },
   [83004] = {
     EffectId = 83004,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_NewYear.NS_BulletJump_NewYear",
     FXPriorityType = 90,
     SoundID = 3403,
@@ -5209,7 +5304,7 @@ return ReadOnly("VisualEffect", {
   },
   [83005] = {
     EffectId = 83005,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiangSu.NS_BulletJump_XiangSu",
     FXPriorityType = 90,
     SoundID = 3404,
@@ -5217,7 +5312,7 @@ return ReadOnly("VisualEffect", {
   },
   [83006] = {
     EffectId = 83006,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Blue.NS_BulletJump_Zombie_Blue",
     FXPriorityType = 90,
     SoundID = 3407,
@@ -5225,7 +5320,7 @@ return ReadOnly("VisualEffect", {
   },
   [83007] = {
     EffectId = 83007,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Purple.NS_BulletJump_Zombie_Purple",
     FXPriorityType = 90,
     SoundID = 3406,
@@ -5233,7 +5328,7 @@ return ReadOnly("VisualEffect", {
   },
   [83008] = {
     EffectId = 83008,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Yellow.NS_BulletJump_Zombie_Yellow",
     FXPriorityType = 90,
     SoundID = 3405,
@@ -5241,7 +5336,7 @@ return ReadOnly("VisualEffect", {
   },
   [83009] = {
     EffectId = 83009,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Hellflower.NS_BulletJump_Hellflower",
     FXPriorityType = 90,
     SoundID = 3410,
@@ -5249,7 +5344,7 @@ return ReadOnly("VisualEffect", {
   },
   [83010] = {
     EffectId = 83010,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiuNv_01.NS_BulletJump_XiuNv_01",
     FXPriorityType = 90,
     SoundID = 3408,
@@ -5257,7 +5352,7 @@ return ReadOnly("VisualEffect", {
   },
   [83011] = {
     EffectId = 83011,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiuNv_02.NS_BulletJump_XiuNv_02",
     FXPriorityType = 90,
     SoundID = 3409,
@@ -5265,7 +5360,7 @@ return ReadOnly("VisualEffect", {
   },
   [83012] = {
     EffectId = 83012,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Bride.NS_BulletJump_Bride",
     FXPriorityType = 90,
     SoundID = 3413,
@@ -5273,7 +5368,7 @@ return ReadOnly("VisualEffect", {
   },
   [83013] = {
     EffectId = 83013,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_YiWei.NS_BulletJump_YiWei",
     FXPriorityType = 90,
     SoundID = 3411,
@@ -5281,7 +5376,7 @@ return ReadOnly("VisualEffect", {
   },
   [83014] = {
     EffectId = 83014,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_FaLuXi.NS_BulletJump_FaLuXi",
     FXPriorityType = 90,
     SoundID = 3412,
@@ -5289,7 +5384,7 @@ return ReadOnly("VisualEffect", {
   },
   [83015] = {
     EffectId = 83015,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Ghost.NS_BulletJump_Ghost",
     FXPriorityType = 90,
     SoundID = 3418,
@@ -5297,7 +5392,7 @@ return ReadOnly("VisualEffect", {
   },
   [83016] = {
     EffectId = 83016,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Halloween_Bas.NS_BulletJump_Halloween_Bas",
     FXPriorityType = 90,
     SoundID = 3416,
@@ -5305,7 +5400,7 @@ return ReadOnly("VisualEffect", {
   },
   [83017] = {
     EffectId = 83017,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Halloween_Plus.NS_BulletJump_Halloween_Plus",
     FXPriorityType = 90,
     SoundID = 3417,
@@ -5313,7 +5408,7 @@ return ReadOnly("VisualEffect", {
   },
   [83018] = {
     EffectId = 83018,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Plus.NS_BulletJump_Zombie_Plus",
     FXPriorityType = 90,
     SoundID = 3414,
@@ -5321,22 +5416,38 @@ return ReadOnly("VisualEffect", {
   },
   [83019] = {
     EffectId = 83019,
-    EffectParam = T.RT_245,
+    EffectParam = T.RT_266,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_SPLise.NS_BulletJump_SPLise",
     FXPriorityType = 90,
     SoundID = 3415,
     TickInArmory = true
   },
+  [83020] = {
+    EffectId = 83020,
+    EffectParam = T.RT_266,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Kajia.NS_BulletJump_Kajia",
+    FXPriorityType = 90,
+    SoundID = 3420,
+    TickInArmory = true
+  },
+  [83021] = {
+    EffectId = 83021,
+    EffectParam = T.RT_266,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiuNv_Plus.NS_BulletJump_XiuNv_Plus",
+    FXPriorityType = 90,
+    SoundID = 3419,
+    TickInArmory = true
+  },
   [83601] = {
     EffectId = 83601,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_BulletJump.NS_BulletJump",
     FXPriorityType = 90,
     TickInArmory = true
   },
   [83602] = {
     EffectId = 83602,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_StarrySky.NS_BulletJump_StarrySky",
     FXPriorityType = 90,
     SoundID = 3401,
@@ -5344,7 +5455,7 @@ return ReadOnly("VisualEffect", {
   },
   [83603] = {
     EffectId = 83603,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Summer.NS_BulletJump_Summer",
     FXPriorityType = 90,
     SoundID = 3402,
@@ -5352,7 +5463,7 @@ return ReadOnly("VisualEffect", {
   },
   [83604] = {
     EffectId = 83604,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_NewYear.NS_BulletJump_NewYear",
     FXPriorityType = 90,
     SoundID = 3403,
@@ -5360,7 +5471,7 @@ return ReadOnly("VisualEffect", {
   },
   [83605] = {
     EffectId = 83605,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiangSu.NS_BulletJump_XiangSu",
     FXPriorityType = 90,
     SoundID = 3404,
@@ -5368,7 +5479,7 @@ return ReadOnly("VisualEffect", {
   },
   [83606] = {
     EffectId = 83606,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Blue.NS_BulletJump_Zombie_Blue",
     FXPriorityType = 90,
     SoundID = 3407,
@@ -5376,7 +5487,7 @@ return ReadOnly("VisualEffect", {
   },
   [83607] = {
     EffectId = 83607,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Purple.NS_BulletJump_Zombie_Purple",
     FXPriorityType = 90,
     SoundID = 3406,
@@ -5384,7 +5495,7 @@ return ReadOnly("VisualEffect", {
   },
   [83608] = {
     EffectId = 83608,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Yellow.NS_BulletJump_Zombie_Yellow",
     FXPriorityType = 90,
     SoundID = 3405,
@@ -5392,7 +5503,7 @@ return ReadOnly("VisualEffect", {
   },
   [83609] = {
     EffectId = 83609,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Hellflower.NS_BulletJump_Hellflower",
     FXPriorityType = 90,
     SoundID = 3410,
@@ -5400,7 +5511,7 @@ return ReadOnly("VisualEffect", {
   },
   [83610] = {
     EffectId = 83610,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiuNv_01.NS_BulletJump_XiuNv_01",
     FXPriorityType = 90,
     SoundID = 3408,
@@ -5408,7 +5519,7 @@ return ReadOnly("VisualEffect", {
   },
   [83611] = {
     EffectId = 83611,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiuNv_02.NS_BulletJump_XiuNv_02",
     FXPriorityType = 90,
     SoundID = 3409,
@@ -5416,7 +5527,7 @@ return ReadOnly("VisualEffect", {
   },
   [83612] = {
     EffectId = 83612,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Bride.NS_BulletJump_Bride",
     FXPriorityType = 90,
     SoundID = 3413,
@@ -5424,7 +5535,7 @@ return ReadOnly("VisualEffect", {
   },
   [83613] = {
     EffectId = 83613,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_YiWei.NS_BulletJump_YiWei",
     FXPriorityType = 90,
     SoundID = 3411,
@@ -5432,7 +5543,7 @@ return ReadOnly("VisualEffect", {
   },
   [83614] = {
     EffectId = 83614,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_FaLuXi.NS_BulletJump_FaLuXi",
     FXPriorityType = 90,
     SoundID = 3412,
@@ -5440,7 +5551,7 @@ return ReadOnly("VisualEffect", {
   },
   [83615] = {
     EffectId = 83615,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Ghost.NS_BulletJump_Ghost",
     FXPriorityType = 90,
     SoundID = 3418,
@@ -5448,7 +5559,7 @@ return ReadOnly("VisualEffect", {
   },
   [83616] = {
     EffectId = 83616,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Halloween_Bas.NS_BulletJump_Halloween_Bas",
     FXPriorityType = 90,
     SoundID = 3416,
@@ -5456,7 +5567,7 @@ return ReadOnly("VisualEffect", {
   },
   [83617] = {
     EffectId = 83617,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Halloween_Plus.NS_BulletJump_Halloween_Plus",
     FXPriorityType = 90,
     SoundID = 3417,
@@ -5464,7 +5575,7 @@ return ReadOnly("VisualEffect", {
   },
   [83618] = {
     EffectId = 83618,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Zombie_Plus.NS_BulletJump_Zombie_Plus",
     FXPriorityType = 90,
     SoundID = 3414,
@@ -5472,10 +5583,26 @@ return ReadOnly("VisualEffect", {
   },
   [83619] = {
     EffectId = 83619,
-    EffectParam = T.RT_207,
+    EffectParam = T.RT_228,
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_SPLise.NS_BulletJump_SPLise",
     FXPriorityType = 90,
     SoundID = 3415,
+    TickInArmory = true
+  },
+  [83620] = {
+    EffectId = 83620,
+    EffectParam = T.RT_228,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_Kajia.NS_BulletJump_Kajia",
+    FXPriorityType = 90,
+    SoundID = 3420,
+    TickInArmory = true
+  },
+  [83621] = {
+    EffectId = 83621,
+    EffectParam = T.RT_228,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/11LXFY/NS_BulletJump_XiuNv_Plus.NS_BulletJump_XiuNv_Plus",
+    FXPriorityType = 90,
+    SoundID = 3419,
     TickInArmory = true
   },
   [90001] = {
@@ -5507,13 +5634,13 @@ return ReadOnly("VisualEffect", {
   },
   [90006] = {
     EffectId = 90006,
-    EffectParam = T.RT_165,
+    EffectParam = T.RT_169,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/NS_NPC_JT_Mec01_SM_boom.NS_NPC_JT_Mec01_SM_boom",
     FXPriorityType = 90
   },
   [90007] = {
     EffectId = 90007,
-    EffectParam = T.RT_165,
+    EffectParam = T.RT_169,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Paotai_Explo03_01.NS_Paotai_Explo03_01",
     FXPriorityType = 90,
     SoundID = 2042
@@ -5526,7 +5653,7 @@ return ReadOnly("VisualEffect", {
   },
   [90009] = {
     EffectId = 90009,
-    EffectParam = T.RT_266,
+    EffectParam = T.RT_287,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Paotai_Explo03_01.NS_Paotai_Explo03_01",
     FXPriorityType = 90,
     SoundID = 2044
@@ -5819,6 +5946,23 @@ return ReadOnly("VisualEffect", {
     EffectId = 110324,
     FXPriorityType = 90,
     SoundID = 110303
+  },
+  [110325] = {
+    EffectId = 110325,
+    EffectParam = {
+      Location = {
+        0,
+        0,
+        -450
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill08_xishou.NS_Boss_Tuosi_Skill08_xishou",
+    FXPriorityType = 90
+  },
+  [110326] = {
+    EffectId = 110326,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill08_LastBurst.NS_Boss_Tuosi_Skill08_LastBurst",
+    FXPriorityType = 90
   },
   [110331] = {
     EffectId = 110331,
@@ -6363,9 +6507,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 150442,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlashTrail.NS_Suyi_SlashTrail",
     FXPriorityType = 90,
-    PlayLocation = {
-      socket = "root_hook_arm_r"
-    },
+    PlayLocation = T.RT_119,
     ReplaceEffectPaths = {
       [150499] = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlashTrail.NS_Suyi01_SlashTrail"
     }
@@ -6448,73 +6590,73 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150451,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_121
+    PlayLocation = T.RT_122
   },
   [150452] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150452,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_122
+    PlayLocation = T.RT_123
   },
   [150453] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150453,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_123
+    PlayLocation = T.RT_124
   },
   [150454] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150454,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_124
+    PlayLocation = T.RT_125
   },
   [150455] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150455,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_125
+    PlayLocation = T.RT_126
   },
   [150456] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150456,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_126
+    PlayLocation = T.RT_127
   },
   [150457] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150457,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_127
+    PlayLocation = T.RT_128
   },
   [150458] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150458,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_SlowFly.NS_Suyi01_SlowFly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_128
+    PlayLocation = T.RT_129
   },
   [150459] = {
     DeactiveParam = "DeadTime",
@@ -6522,7 +6664,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 150459,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Fly_Trail01.NS_Suyi01_Fly_Trail01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_127
+    PlayLocation = T.RT_128
   },
   [150460] = {
     DeactiveParam = "DeadTime",
@@ -6530,7 +6672,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 150460,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Fly_Trail01.NS_Suyi01_Fly_Trail01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_123
+    PlayLocation = T.RT_124
   },
   [150461] = {
     DeactiveParam = "DeadTime",
@@ -6558,73 +6700,73 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150463,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_121
+    PlayLocation = T.RT_122
   },
   [150464] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150464,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_122
+    PlayLocation = T.RT_123
   },
   [150465] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150465,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_123
+    PlayLocation = T.RT_124
   },
   [150466] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150466,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_124
+    PlayLocation = T.RT_125
   },
   [150467] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150467,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_125
+    PlayLocation = T.RT_126
   },
   [150468] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150468,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_126
+    PlayLocation = T.RT_127
   },
   [150469] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150469,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_127
+    PlayLocation = T.RT_128
   },
   [150470] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
     EffectId = 150470,
-    EffectParam = T.RT_120,
+    EffectParam = T.RT_121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_Suyi01_Skill01Fly.NS_Suyi01_Skill01Fly",
     FXPriorityType = 90,
-    PlayLocation = T.RT_128
+    PlayLocation = T.RT_129
   },
   [150471] = {
     DeactiveParam = "DeadTime",
@@ -6639,7 +6781,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_01.NS_Suyi_SlowFlyL_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_129
+    PlayLocation = T.RT_130
   },
   [150472] = {
     DeactiveParam = "DeadTime",
@@ -6651,11 +6793,11 @@ return ReadOnly("VisualEffect", {
         2.5,
         -5.8
       },
-      scale = T.RT_130
+      scale = T.RT_131
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_01.NS_Suyi_SlowFlyL_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_131
+    PlayLocation = T.RT_132
   },
   [150473] = {
     DeactiveParam = "DeadTime",
@@ -6675,7 +6817,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_02.NS_Suyi_SlowFlyL_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_132
+    PlayLocation = T.RT_133
   },
   [150474] = {
     DeactiveParam = "DeadTime",
@@ -6692,11 +6834,11 @@ return ReadOnly("VisualEffect", {
         -40,
         -121
       },
-      scale = T.RT_133
+      scale = T.RT_134
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_02.NS_Suyi_SlowFlyL_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_134
+    PlayLocation = T.RT_135
   },
   [150475] = {
     DeactiveParam = "DeadTime",
@@ -6716,7 +6858,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_05.NS_Suyi_SlowFlyL_05",
     FXPriorityType = 90,
-    PlayLocation = T.RT_135
+    PlayLocation = T.RT_136
   },
   [150476] = {
     DeactiveParam = "DeadTime",
@@ -6733,11 +6875,11 @@ return ReadOnly("VisualEffect", {
         5.28,
         -176
       },
-      scale = T.RT_133
+      scale = T.RT_134
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_05.NS_Suyi_SlowFlyL_05",
     FXPriorityType = 90,
-    PlayLocation = T.RT_136
+    PlayLocation = T.RT_137
   },
   [150477] = {
     DeactiveParam = "DeadTime",
@@ -6746,7 +6888,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_FlyBuff.NS_Suyi_FlyBuff",
     FXPriorityType = 90,
     PlayLocation = T.RT_78,
-    ReplaceEffectPaths = T.RT_137,
+    ReplaceEffectPaths = T.RT_138,
     SoundID = 150401
   },
   [150481] = {
@@ -6756,7 +6898,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_Skill01_JetRush.NS_Suyi_Skill01_JetRush",
     FXPriorityType = 90,
     PlayLocation = T.RT_78,
-    ReplaceEffectPaths = T.RT_137,
+    ReplaceEffectPaths = T.RT_138,
     SoundID = 150402
   },
   [150482] = {
@@ -6788,7 +6930,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_04.NS_Suyi_SlowFlyL_04",
     FXPriorityType = 90,
-    PlayLocation = T.RT_129
+    PlayLocation = T.RT_130
   },
   [150484] = {
     DeactiveParam = "DeadTime",
@@ -6805,11 +6947,11 @@ return ReadOnly("VisualEffect", {
         -0.63,
         178.8
       },
-      scale = T.RT_133
+      scale = T.RT_134
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_04.NS_Suyi_SlowFlyL_04",
     FXPriorityType = 90,
-    PlayLocation = T.RT_131
+    PlayLocation = T.RT_132
   },
   [150485] = {
     DeactiveParam = "DeadTime",
@@ -6829,7 +6971,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_03.NS_Suyi_SlowFlyL_03",
     FXPriorityType = 90,
-    PlayLocation = T.RT_135
+    PlayLocation = T.RT_136
   },
   [150486] = {
     DeactiveParam = "DeadTime",
@@ -6846,11 +6988,11 @@ return ReadOnly("VisualEffect", {
         -1.59,
         179.33
       },
-      scale = T.RT_133
+      scale = T.RT_134
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_03.NS_Suyi_SlowFlyL_03",
     FXPriorityType = 90,
-    PlayLocation = T.RT_136
+    PlayLocation = T.RT_137
   },
   [150487] = {
     DeactiveParam = "DeadTime",
@@ -6870,7 +7012,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_06.NS_Suyi_SlowFlyL_06",
     FXPriorityType = 90,
-    PlayLocation = T.RT_132
+    PlayLocation = T.RT_133
   },
   [150488] = {
     DeactiveParam = "DeadTime",
@@ -6887,11 +7029,11 @@ return ReadOnly("VisualEffect", {
         38.96,
         102.57
       },
-      scale = T.RT_133
+      scale = T.RT_134
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi/NS_Suyi_SlowFlyL_06.NS_Suyi_SlowFlyL_06",
     FXPriorityType = 90,
-    PlayLocation = T.RT_134
+    PlayLocation = T.RT_135
   },
   [150489] = {
     DeactiveParam = "DeadTime",
@@ -6909,7 +7051,7 @@ return ReadOnly("VisualEffect", {
         7.8,
         0
       },
-      Rotation = T.RT_138
+      Rotation = T.RT_139
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Suyi01/NS_SP01_SM_neck_01_star.NS_SP01_SM_neck_01_star",
     FXPriorityType = 100,
@@ -7026,14 +7168,14 @@ return ReadOnly("VisualEffect", {
     EffectId = 160101,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Nvzhu/NS_nanzhu_skill01_chaungsheng.NS_nanzhu_skill01_chaungsheng",
     FXPriorityType = 90,
-    ReplaceEffectPaths = T.RT_140,
+    ReplaceEffectPaths = T.RT_141,
     SoundID = 160102
   },
   [160102] = {
     EffectId = 160102,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Nvzhu/NS_nanzhu_skill01_chaungsheng.NS_nanzhu_skill01_chaungsheng",
     FXPriorityType = 90,
-    ReplaceEffectPaths = T.RT_140,
+    ReplaceEffectPaths = T.RT_141,
     SoundID = 160102
   },
   [160103] = {
@@ -7115,6 +7257,16 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
     SoundID = 180105
+  },
+  [180121] = {
+    DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 1,
+    EffectId = 180121,
+    EffectParam = T.RT_83,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Feina/SJ/NS_FeinaSJ_Buff.NS_FeinaSJ_Buff",
+    FXPriorityType = 90,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_11
   },
   [180201] = {
     EffectId = 180201,
@@ -7212,12 +7364,12 @@ return ReadOnly("VisualEffect", {
         -42.24,
         -1.2
       },
-      scale = T.RT_161
+      scale = T.RT_165
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Shuimu01/NS_Shuimu01_Update_neck.NS_Shuimu01_Update_neck",
     FXPriorityType = 100,
     NotHideInSkillFeature = true,
-    PlayLocation = T.RT_162,
+    PlayLocation = T.RT_166,
     TickInArmory = true
   },
   [210192] = {
@@ -7233,12 +7385,12 @@ return ReadOnly("VisualEffect", {
         50.75,
         -4.24
       },
-      scale = T.RT_161
+      scale = T.RT_165
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Shuimu01/NS_Shuimu01_Update_neck.NS_Shuimu01_Update_neck",
     FXPriorityType = 100,
     NotHideInSkillFeature = true,
-    PlayLocation = T.RT_163,
+    PlayLocation = T.RT_167,
     TickInArmory = true
   },
   [210193] = {
@@ -7384,7 +7536,7 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 90,
     HideOnSkillFeature = true,
     PlayLocation = T.RT_90,
-    ReplaceEffectPaths = T.RT_164,
+    ReplaceEffectPaths = T.RT_168,
     SoundID = 210205
   },
   [210232] = {
@@ -7393,47 +7545,47 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 90,
     HideOnSkillFeature = true,
     PlayLocation = T.RT_90,
-    ReplaceEffectPaths = T.RT_164,
+    ReplaceEffectPaths = T.RT_168,
     SoundID = 210205
   },
   [210233] = {
     EffectId = 210233,
-    EffectParam = T.RT_165,
+    EffectParam = T.RT_169,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Eve/NS_Eve_Summon_Disappear.NS_Eve_Summon_Disappear",
     FXPriorityType = 90,
     HideOnSkillFeature = true,
     PlayLocation = T.RT_90,
-    ReplaceEffectPaths = T.RT_164,
+    ReplaceEffectPaths = T.RT_168,
     SoundID = 210205
   },
   [210234] = {
     EffectId = 210234,
-    EffectParam = T.RT_165,
+    EffectParam = T.RT_169,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Eve/NS_Eve_Summon_Disappear.NS_Eve_Summon_Disappear",
     FXPriorityType = 90,
     HideOnSkillFeature = true,
     PlayLocation = T.RT_90,
-    ReplaceEffectPaths = T.RT_164,
+    ReplaceEffectPaths = T.RT_168,
     SoundID = 210205
   },
   [210235] = {
     EffectId = 210235,
-    EffectParam = T.RT_167,
+    EffectParam = T.RT_171,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Eve/NS_Eve_Summon_Disappear.NS_Eve_Summon_Disappear",
     FXPriorityType = 90,
     HideOnSkillFeature = true,
     PlayLocation = T.RT_90,
-    ReplaceEffectPaths = T.RT_164,
+    ReplaceEffectPaths = T.RT_168,
     SoundID = 210205
   },
   [210236] = {
     EffectId = 210236,
-    EffectParam = T.RT_167,
+    EffectParam = T.RT_171,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Eve/NS_Eve_Summon_Disappear.NS_Eve_Summon_Disappear",
     FXPriorityType = 90,
     HideOnSkillFeature = true,
     PlayLocation = T.RT_90,
-    ReplaceEffectPaths = T.RT_164,
+    ReplaceEffectPaths = T.RT_168,
     SoundID = 210205
   },
   [210237] = {
@@ -7528,7 +7680,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Eve01/Levelup/NS_Eve_SP11_foot.NS_Eve_SP11_foot",
     FXPriorityType = 90,
     NotHideInSkillFeature = true,
-    PlayLocation = T.RT_168,
+    PlayLocation = T.RT_172,
     TickInArmory = true
   },
   [210292] = {
@@ -7638,7 +7790,7 @@ return ReadOnly("VisualEffect", {
       BodyShapeOffset = {
         {
           BattleCharTag = "Girl",
-          Location = T.RT_145
+          Location = T.RT_148
         },
         {
           BattleCharTag = "Loli",
@@ -7646,11 +7798,11 @@ return ReadOnly("VisualEffect", {
         },
         {
           BattleCharTag = "Woman",
-          Location = T.RT_171
+          Location = T.RT_175
         },
         {
           BattleCharTag = "Man",
-          Location = T.RT_172
+          Location = T.RT_176
         }
       }
     },
@@ -7690,7 +7842,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 2,
     EffectId = 240101,
-    EffectParam = T.RT_174,
+    EffectParam = T.RT_178,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_E_003.NS_Baiheng_E_003",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -7703,7 +7855,7 @@ return ReadOnly("VisualEffect", {
   [240102] = {
     EffectId = 240102,
     EffectParam = {
-      Location = T.RT_173
+      Location = T.RT_177
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_E_004_Back.NS_Baiheng_E_004_Back",
     FXPriorityType = 90,
@@ -7712,6 +7864,15 @@ return ReadOnly("VisualEffect", {
       [240199] = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_E_004_Back.NS_Baiheng01_E_004_Back"
     },
     SoundID = 240102
+  },
+  [240103] = {
+    EffectId = 240103,
+    EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_E_001.NS_Baiheng_E_001'",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_11,
+    ReplaceEffectPaths = {
+      [240199] = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_E_001.NS_Baiheng01_E_001"
+    }
   },
   [240105] = {
     EffectId = 240105,
@@ -7736,7 +7897,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 2,
     EffectId = 240121,
-    EffectParam = T.RT_175,
+    EffectParam = T.RT_179,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_Buff.NS_Baiheng_Buff",
     FXPriorityType = 90,
     PlayLocation = T.RT_99,
@@ -7749,7 +7910,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 2,
     EffectId = 240122,
-    EffectParam = T.RT_175,
+    EffectParam = T.RT_179,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_BuffSelf.NS_Baiheng_BuffSelf",
     FXPriorityType = 90,
     PlayLocation = T.RT_99,
@@ -7763,7 +7924,7 @@ return ReadOnly("VisualEffect", {
     DelayDeactiveTime = 2,
     EffectId = 240123,
     EffectParam = {
-      Location = T.RT_176
+      Location = T.RT_180
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_BFSelfRoot.NS_Baiheng_BFSelfRoot",
     FXPriorityType = 90,
@@ -7773,6 +7934,50 @@ return ReadOnly("VisualEffect", {
       [240199] = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_BFSelfRoot.NS_Baiheng01_BFSelfRoot"
     },
     SoundID = 240104
+  },
+  [240124] = {
+    EffectId = 240124,
+    EffectParam = {
+      Location = {
+        0,
+        50,
+        0
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_Skill02_Burst_new.NS_Baiheng_Skill02_Burst_new",
+    FXPriorityType = 90,
+    ReplaceEffectPaths = {
+      [240199] = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_Skill02_Burst_new.NS_Baiheng01_Skill02_Burst_new"
+    }
+  },
+  [240125] = {
+    EffectId = 240125,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_Skill2_Summon.NS_Baiheng_Skill2_Summon",
+    FXPriorityType = 90,
+    ReplaceEffectPaths = {
+      [240199] = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_Skill2_Summon.NS_Baiheng01_Skill2_Summon"
+    }
+  },
+  [240126] = {
+    EffectId = 240126,
+    EffectParam = {
+      Location = {
+        5.036,
+        -2.692,
+        8.708
+      },
+      Rotation = {
+        95.251,
+        -48.634,
+        -298.077
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_Eye.NS_Baiheng_Eye",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_32,
+    ReplaceEffectPaths = {
+      [240199] = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_Eye.NS_Baiheng01_Eye"
+    }
   },
   [240151] = {
     DeactiveParam = "DeadTime",
@@ -7865,7 +8070,7 @@ return ReadOnly("VisualEffect", {
   },
   [240165] = {
     EffectId = 240165,
-    EffectParam = T.RT_178,
+    EffectParam = T.RT_182,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_yongzhuanLens_001.NS_Baiheng01_yongzhuanLens_001",
     FXPriorityType = 100,
     NotHideInSkillFeature = true,
@@ -7874,11 +8079,57 @@ return ReadOnly("VisualEffect", {
   },
   [240166] = {
     EffectId = 240166,
-    EffectParam = T.RT_178,
+    EffectParam = T.RT_182,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_yongzhuanLens_001.NS_Baiheng01_yongzhuanLens_001",
     FXPriorityType = 100,
     NotHideInSkillFeature = true,
     PlayLocation = T.RT_26,
+    TickInArmory = true
+  },
+  [240167] = {
+    EffectId = 240167,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_Jxk_Burst.NS_Baiheng_Jxk_Burst",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_14,
+    ReplaceEffectPaths = {
+      [240199] = "/Game/Asset/Effect/Niagara/Player/Baiheng01/NS_Baiheng01_Jxk_Burst.NS_Baiheng01_Jxk_Burst"
+    },
+    TickInArmory = true
+  },
+  [240192] = {
+    EffectId = 240192,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/13Cos/NS_Cos_SP19headpendant_c.NS_Cos_SP19headpendant_c",
+    FXPriorityType = 100,
+    NotHideInSkillFeature = true,
+    PlayLocation = {
+      socket = "SP02_headpendant_left01_c"
+    },
+    TickInArmory = true
+  },
+  [240193] = {
+    EffectId = 240193,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/13Cos/NS_Cos_SP19headpendant_c.NS_Cos_SP19headpendant_c",
+    FXPriorityType = 100,
+    NotHideInSkillFeature = true,
+    PlayLocation = {
+      socket = "SP02_headpendant_right01_c"
+    },
+    TickInArmory = true
+  },
+  [240194] = {
+    EffectId = 240194,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/13Cos/NS_Cos_SP19_Hand.NS_Cos_SP19_Hand",
+    FXPriorityType = 100,
+    NotHideInSkillFeature = true,
+    PlayLocation = T.RT_26,
+    TickInArmory = true
+  },
+  [240195] = {
+    EffectId = 240195,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/13Cos/NS_Cos_SP19_Hand.NS_Cos_SP19_Hand",
+    FXPriorityType = 100,
+    NotHideInSkillFeature = true,
+    PlayLocation = T.RT_27,
     TickInArmory = true
   },
   [310101] = {
@@ -7921,7 +8172,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 310121,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Linen/NS_Linen_Buff_Body_Arm.NS_Linen_Buff_Body_Arm",
     FXPriorityType = 90,
-    PlayLocation = T.RT_162
+    PlayLocation = T.RT_166
   },
   [310122] = {
     DeactiveParam = "Deactive",
@@ -7929,7 +8180,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 310122,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Linen/NS_Linen_Buff_Body_Arm.NS_Linen_Buff_Body_Arm",
     FXPriorityType = 90,
-    PlayLocation = T.RT_163
+    PlayLocation = T.RT_167
   },
   [310123] = {
     DeactiveParam = "Deactive",
@@ -7953,7 +8204,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 310125,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Linen/NS_Linen_Buff_Body_Leg.NS_Linen_Buff_Body_Leg",
     FXPriorityType = 90,
-    PlayLocation = T.RT_186
+    PlayLocation = T.RT_190
   },
   [310126] = {
     DeactiveParam = "Deactive",
@@ -7961,7 +8212,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 310126,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Linen/NS_Linen_Buff_Body_Leg.NS_Linen_Buff_Body_Leg",
     FXPriorityType = 90,
-    PlayLocation = T.RT_187
+    PlayLocation = T.RT_191
   },
   [310127] = {
     DeactiveParam = "Deactive",
@@ -7974,14 +8225,14 @@ return ReadOnly("VisualEffect", {
   },
   [310128] = {
     EffectId = 310128,
-    EffectParam = T.RT_189,
+    EffectParam = T.RT_193,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Linen/NS_Linen_Buff_Gun.NS_Linen_Buff_Gun",
     FXPriorityType = 90,
     PlayLocation = {UseWeaponBone = "child", socket = "Root"}
   },
   [310129] = {
     EffectId = 310129,
-    EffectParam = T.RT_189,
+    EffectParam = T.RT_193,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Linen/NS_Linen_Buff_Gun.NS_Linen_Buff_Gun",
     FXPriorityType = 90,
     PlayLocation = {UseWeaponBone = "main", socket = "Root"}
@@ -8002,9 +8253,7 @@ return ReadOnly("VisualEffect", {
   },
   [310202] = {
     EffectId = 310202,
-    EffectParam = {
-      Location = T.RT_100
-    },
+    EffectParam = T.RT_194,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_Xier_OpenFire.NS_Xier_OpenFire",
     FXPriorityType = 90,
     SoundID = 310202
@@ -8017,18 +8266,18 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 90,
     IgnoreHidden = true,
     NotBlocking = true,
-    PlayLocation = T.RT_190
+    PlayLocation = T.RT_195
   },
   [310204] = {
     DeactiveParam = "Deactive",
     EffectId = 310204,
     EffectParam = {
       Life = 0.25,
-      Location = T.RT_169
+      Location = T.RT_173
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_Xier_Skill01_Disappear.NS_Xier_Skill01_Disappear",
     FXPriorityType = 90,
-    PlayLocation = T.RT_190
+    PlayLocation = T.RT_195
   },
   [310205] = {
     EffectId = 310205,
@@ -8051,7 +8300,7 @@ return ReadOnly("VisualEffect", {
         0,
         0
       },
-      scale = T.RT_142
+      scale = T.RT_143
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_Xier_OpenFire.NS_Xier_OpenFire",
     FXPriorityType = 90,
@@ -8063,7 +8312,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_xier_chain.NS_xier_chain",
     FXPriorityType = 90,
     PlayLocation = {socket = "Float04"},
-    TargetLocation = T.RT_191
+    TargetLocation = T.RT_196
   },
   [310208] = {
     DeactiveParam = "DeadTime",
@@ -8071,7 +8320,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_xier_chain.NS_xier_chain",
     FXPriorityType = 90,
     PlayLocation = {socket = "Float08"},
-    TargetLocation = T.RT_191
+    TargetLocation = T.RT_196
   },
   [310213] = {
     DeactiveParam = "Deactive",
@@ -8089,7 +8338,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DestroyWhenSkillEnds = true,
     EffectId = 310214,
-    EffectParam = T.RT_193,
+    EffectParam = T.RT_198,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_Xier_Skill01_Weapon.NS_Xier_Skill01_Weapon",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -8098,7 +8347,7 @@ return ReadOnly("VisualEffect", {
   [310215] = {
     DeactiveParam = "Deactive",
     EffectId = 310215,
-    EffectParam = T.RT_194,
+    EffectParam = T.RT_199,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_Xier_Skill01_Weapon_Disappear.NS_Xier_Skill01_Weapon_Disappear",
     FXPriorityType = 90,
     PlayLocation = T.RT_11
@@ -8108,11 +8357,39 @@ return ReadOnly("VisualEffect", {
     EffectId = 310216,
     EffectParam = {
       Life = 0.4,
-      scale = T.RT_192
+      scale = T.RT_197
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/NS_Xier_Skill01_Weapon_Disappear.NS_Xier_Skill01_Weapon_Disappear",
     FXPriorityType = 90,
     PlayLocation = T.RT_11
+  },
+  [310221] = {
+    EffectId = 310221,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/SJ/NS_XierSJ_Skill01_Bullet.NS_XierSJ_Skill01_Bullet"
+  },
+  [310222] = {
+    EffectId = 310222,
+    EffectParam = T.RT_194,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/SJ/NS_XierSJ_Skill01_OpenFire.NS_XierSJ_Skill01_OpenFire",
+    FXPriorityType = 90
+  },
+  [310225] = {
+    EffectId = 310225,
+    EffectParam = T.RT_159,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/SJ/NS_XierSJ_Skill01_OpenFire.NS_XierSJ_Skill01_OpenFire",
+    FXPriorityType = 90
+  },
+  [310226] = {
+    EffectId = 310226,
+    EffectParam = T.RT_194,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/SJ/NS_XierSJ_Skill01_OpenFire_Opacity.NS_XierSJ_Skill01_OpenFire_Opacity",
+    FXPriorityType = 90
+  },
+  [310227] = {
+    EffectId = 310227,
+    EffectParam = T.RT_159,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Xier/SJ/NS_XierSJ_Skill01_OpenFire_Opacity.NS_XierSJ_Skill01_OpenFire_Opacity",
+    FXPriorityType = 90
   },
   [310291] = {
     EffectId = 310291,
@@ -8120,7 +8397,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Costume/13Cos/NS_Cos_SP12_Body.NS_Cos_SP12_Body",
     FXPriorityType = 100,
     NotHideInSkillFeature = true,
-    PlayLocation = T.RT_195,
+    PlayLocation = T.RT_200,
     TickInArmory = true
   },
   [310301] = {
@@ -8158,7 +8435,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 0.5,
     EffectId = 310403,
-    EffectParam = T.RT_196,
+    EffectParam = T.RT_201,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu/NS_Falu_Skill02_Buff.NS_Falu_Skill02_Buff'",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -8180,14 +8457,14 @@ return ReadOnly("VisualEffect", {
     EffectId = 310452,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu01/NS_QNF_SP13_calf.NS_QNF_SP13_calf'",
     FXPriorityType = 100,
-    PlayLocation = {socket = "calf_r"},
+    PlayLocation = T.RT_202,
     TickInArmory = true
   },
   [310453] = {
     EffectId = 310453,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu01/NS_QNF_SP13_calf.NS_QNF_SP13_calf'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_168,
+    PlayLocation = T.RT_172,
     TickInArmory = true
   },
   [310454] = {
@@ -8206,12 +8483,12 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu01/NS_QNF_SP13_thigh_l.NS_QNF_SP13_thigh_l'",
     FXPriorityType = 100,
-    PlayLocation = T.RT_186,
+    PlayLocation = T.RT_190,
     TickInArmory = true
   },
   [310455] = {
     EffectId = 310455,
-    EffectParam = T.RT_197,
+    EffectParam = T.RT_203,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu01/NS_QNF_SP13_hand.NS_QNF_SP13_hand'",
     FXPriorityType = 100,
     PlayLocation = T.RT_26,
@@ -8219,7 +8496,7 @@ return ReadOnly("VisualEffect", {
   },
   [310456] = {
     EffectId = 310456,
-    EffectParam = T.RT_197,
+    EffectParam = T.RT_203,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu01/NS_QNF_SP13_hand.NS_QNF_SP13_hand'",
     FXPriorityType = 100,
     PlayLocation = T.RT_27,
@@ -8236,7 +8513,7 @@ return ReadOnly("VisualEffect", {
   },
   [310458] = {
     EffectId = 310458,
-    EffectParam = T.RT_197,
+    EffectParam = T.RT_203,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu01/NS_QNF_SP13_hand02.NS_QNF_SP13_hand02'",
     FXPriorityType = 100,
     PlayLocation = T.RT_26,
@@ -8244,7 +8521,7 @@ return ReadOnly("VisualEffect", {
   },
   [310459] = {
     EffectId = 310459,
-    EffectParam = T.RT_197,
+    EffectParam = T.RT_203,
     EffectPath = "NiagaraSystem'/Game/Asset/Effect/Niagara/Player/Falu01/NS_QNF_SP13_hand02.NS_QNF_SP13_hand02'",
     FXPriorityType = 100,
     PlayLocation = T.RT_27,
@@ -8340,13 +8617,13 @@ return ReadOnly("VisualEffect", {
     EffectId = 320107,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Haier/NS_Haier_Buff_Leg.NS_Haier_Buff_Leg",
     FXPriorityType = 90,
-    PlayLocation = T.RT_186
+    PlayLocation = T.RT_190
   },
   [320108] = {
     EffectId = 320108,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Haier/NS_Haier_Buff_Leg.NS_Haier_Buff_Leg",
     FXPriorityType = 90,
-    PlayLocation = T.RT_187
+    PlayLocation = T.RT_191
   },
   [320111] = {
     DeactiveParam = "DeadTime",
@@ -8420,53 +8697,362 @@ return ReadOnly("VisualEffect", {
   },
   [320311] = {
     EffectId = 320311,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_ka_skill01_bao02.NS_ka_skill01_bao02"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_ka_skill01_bao02.NS_ka_skill01_bao02",
+    ReplaceEffectPaths = {
+      [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Skill01_02_08.NS_Kajia01_Skill01_02_08"
+    },
+    SoundID = 320302
   },
   [320312] = {
     EffectId = 320312,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_ka_skill01_bao1.NS_ka_skill01_bao1"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_ka_skill01_bao1.NS_ka_skill01_bao1",
+    ReplaceEffectPaths = {
+      [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Skill01_01_11.NS_Kajia01_Skill01_01_11"
+    },
+    SoundID = 320301
   },
   [320321] = {
     EffectId = 320321,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Bullet.NS_Kajia_Summon_Shooting_01_Bullet"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Bullet.NS_Kajia_Summon_Shooting_01_Bullet",
+    ReplaceEffectPaths = T.RT_204
   },
   [320322] = {
     EffectId = 320322,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Brust_.NS_Kajia_Summon_Shooting_01_Brust_"
+    EffectParam = {
+      Location = {
+        -5,
+        0,
+        0
+      },
+      Rotation = T.RT_34
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Brust_.NS_Kajia_Summon_Shooting_01_Brust_",
+    PlayLocation = {
+      socket = "BulletPoint_01"
+    },
+    ReplaceEffectPaths = {
+      [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_01_Brust.NS_Kajia01_Summon_Shooting_01_Brust"
+    }
   },
   [320323] = {
     EffectId = 320323,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Explode.NS_Kajia_Summon_Shooting_01_Explode"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Explode.NS_Kajia_Summon_Shooting_01_Explode",
+    IsHitFX = true,
+    MaxNumAtLocation = 1,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_67,
+    ReplaceEffectPaths = T.RT_205
   },
   [320324] = {
     EffectId = 320324,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Bullet.NS_Kajia_Summon_Shooting_02_Bullet"
+    EffectParam = T.RT_85,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Bullet.NS_Kajia_Summon_Shooting_02_Bullet",
+    ReplaceEffectPaths = T.RT_206
   },
   [320325] = {
     EffectId = 320325,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Brust_.NS_Kajia_Summon_Shooting_02_Brust_"
+    EffectParam = T.RT_146,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Brust_.NS_Kajia_Summon_Shooting_02_Brust_",
+    PlayLocation = {
+      socket = "BulletPoint_02"
+    },
+    ReplaceEffectPaths = {
+      [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_02_Brust.NS_Kajia01_Summon_Shooting_02_Brust"
+    }
   },
   [320326] = {
     EffectId = 320326,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Explode.NS_Kajia_Summon_Shooting_02_Explode"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Explode.NS_Kajia_Summon_Shooting_02_Explode",
+    IsHitFX = true,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_67,
+    ReplaceEffectPaths = T.RT_207
   },
   [320327] = {
     EffectId = 320327,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Bullet.NS_Kajia_Summon_Shooting_03_Bullet"
+    EffectParam = T.RT_85,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Bullet.NS_Kajia_Summon_Shooting_03_Bullet",
+    ReplaceEffectPaths = T.RT_208
   },
   [320328] = {
     EffectId = 320328,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Brust_.NS_Kajia_Summon_Shooting_03_Brust_"
+    EffectParam = T.RT_146,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Brust_.NS_Kajia_Summon_Shooting_03_Brust_",
+    PlayLocation = {
+      socket = "BulletPoint_03"
+    },
+    ReplaceEffectPaths = {
+      [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Summon_Shooting_03_Brust_.NS_Kajia01_Summon_Shooting_03_Brust_"
+    }
   },
   [320329] = {
     EffectId = 320329,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Explode.NS_Kajia_Summon_Shooting_03_Explode"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Explode.NS_Kajia_Summon_Shooting_03_Explode",
+    NotFollowRotation = true,
+    ReplaceEffectPaths = T.RT_209,
+    SoundID = 320304
+  },
+  [320330] = {
+    EffectId = 320330,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Explode.NS_Kajia_Summon_Shooting_01_Explode",
+    MaxNumAtLocation = 1,
+    ReplaceEffectPaths = T.RT_205
+  },
+  [320331] = {
+    DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 0.5,
+    EffectId = 320331,
+    EffectParam = T.RT_201,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Buff.NS_Kajia_Buff",
+    PlayLocation = T.RT_11,
+    ReplaceEffectPaths = {
+      [320399] = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Buff.NS_Kajia01_Buff"
+    }
+  },
+  [320332] = {
+    EffectId = 320332,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Buff_Damage.NS_Kajia_Buff_Damage",
+    PlayLocation = T.RT_67,
+    ReplaceEffectPaths = T.RT_210
+  },
+  [320333] = {
+    EffectId = 320333,
+    EffectParam = T.RT_85,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Buff_Damage.NS_Kajia_Buff_Damage",
+    PlayLocation = T.RT_67,
+    ReplaceEffectPaths = T.RT_210
+  },
+  [320341] = {
+    EffectId = 320341,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Bullet.NS_Kajia_Summon_Shooting_01_Bullet",
+    ReplaceEffectPaths = T.RT_204,
+    SoundID = 320317
+  },
+  [320343] = {
+    EffectId = 320343,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Explode.NS_Kajia_Summon_Shooting_01_Explode",
+    IsHitFX = true,
+    MaxNumAtLocation = 1,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_67,
+    ReplaceEffectPaths = T.RT_205
+  },
+  [320344] = {
+    EffectId = 320344,
+    EffectParam = T.RT_85,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Bullet.NS_Kajia_Summon_Shooting_02_Bullet",
+    ReplaceEffectPaths = T.RT_206,
+    SoundID = 320314
+  },
+  [320346] = {
+    EffectId = 320346,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_02_Explode.NS_Kajia_Summon_Shooting_02_Explode",
+    IsHitFX = true,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_67,
+    ReplaceEffectPaths = T.RT_207
+  },
+  [320347] = {
+    EffectId = 320347,
+    EffectParam = T.RT_85,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Bullet.NS_Kajia_Summon_Shooting_03_Bullet",
+    ReplaceEffectPaths = T.RT_208,
+    SoundID = 320315
+  },
+  [320349] = {
+    EffectId = 320349,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_03_Explode.NS_Kajia_Summon_Shooting_03_Explode",
+    NotFollowRotation = true,
+    ReplaceEffectPaths = T.RT_209,
+    SoundID = 320316
+  },
+  [320350] = {
+    EffectId = 320350,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Summon_Shooting_01_Explode.NS_Kajia_Summon_Shooting_01_Explode",
+    MaxNumAtLocation = 1,
+    ReplaceEffectPaths = T.RT_205
+  },
+  [320371] = {
+    EffectId = 320371,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia/NS_Kajia_Armory_Show_02.NS_Kajia_Armory_Show_02",
+    PlayLocation = T.RT_211
+  },
+  [320372] = {
+    EffectId = 320372,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/NS_Kajia01_Armory_Show01_02.NS_Kajia01_Armory_Show01_02",
+    PlayLocation = T.RT_211
+  },
+  [320381] = {
+    EffectId = 320381,
+    EffectParam = {
+      Location = {
+        19,
+        -9,
+        -0.6
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_calf_l.NS_SP18_calf_l",
+    FXPriorityType = 100,
+    PlayLocation = {
+      socket = "thigh_twist_02_l"
+    },
+    TickInArmory = true
+  },
+  [320382] = {
+    EffectId = 320382,
+    EffectParam = T.RT_213,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_hand_l.NS_SP18_hand_l",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_27,
+    TickInArmory = true
+  },
+  [320383] = {
+    EffectId = 320383,
+    EffectParam = T.RT_213,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_hand_l.NS_SP18_hand_l",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_26,
+    TickInArmory = true
+  },
+  [320384] = {
+    EffectId = 320384,
+    EffectParam = {
+      Location = {
+        -0.47,
+        3.06,
+        -0.8
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_Sp_UpAm_L_Base01.NS_SP18_Sp_UpAm_L_Base01",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_214,
+    TickInArmory = true
+  },
+  [320385] = {
+    EffectId = 320385,
+    EffectParam = {
+      Location = {
+        -0.38,
+        -4.67,
+        -0.76
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_Sp_UpAm_L_Base01.NS_SP18_Sp_UpAm_L_Base01",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_214,
+    TickInArmory = true
+  },
+  [320386] = {
+    EffectId = 320386,
+    EffectParam = {
+      Location = {
+        -0.35,
+        -5.28,
+        -0.73
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_Sp_UpAm_L_Base01.NS_SP18_Sp_UpAm_L_Base01",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_215,
+    TickInArmory = true
+  },
+  [320387] = {
+    EffectId = 320387,
+    EffectParam = {
+      Location = {
+        -0.39,
+        2.6,
+        -0.89
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_Sp_UpAm_L_Base01.NS_SP18_Sp_UpAm_L_Base01",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_215,
+    TickInArmory = true
+  },
+  [320388] = {
+    EffectId = 320388,
+    EffectParam = {
+      Location = {
+        10,
+        10.5,
+        0
+      },
+      Rotation = {
+        -60,
+        -90,
+        -25
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_pelvis.NS_SP18_pelvis",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_21,
+    TickInArmory = true
+  },
+  [320389] = {
+    EffectId = 320389,
+    EffectParam = T.RT_218,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_spine_02.NS_SP18_spine_02",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_200,
+    TickInArmory = true
+  },
+  [320390] = {
+    EffectId = 320390,
+    EffectParam = {
+      Location = {
+        11,
+        -3.5,
+        1
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_calf_l.NS_SP18_calf_l",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_202,
+    TickInArmory = true
+  },
+  [320391] = {
+    EffectId = 320391,
+    EffectParam = {
+      Location = {
+        20,
+        0,
+        -3
+      },
+      Rotation = T.RT_117
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_foot_l.NS_SP18_foot_l",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_172,
+    TickInArmory = true
+  },
+  [320392] = {
+    EffectId = 320392,
+    EffectParam = T.RT_218,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_level1_spine_02.NS_SP18_level1_spine_02",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_200,
+    TickInArmory = true
+  },
+  [320393] = {
+    EffectId = 320393,
+    EffectParam = {
+      Location = {
+        30,
+        0,
+        0
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/Kajia01/SP/NS_SP18_calf_r.NS_SP18_calf_r",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_191,
+    TickInArmory = true
   },
   [330101] = {
     ChangeColorByChar = true,
     EffectId = 330101,
     EffectParam = {
-      Location = T.RT_198
+      Location = T.RT_219
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Maer/NS_Maer_Skill02_Explode.NS_Maer_Skill02_Explode",
     FXPriorityType = 90,
@@ -8477,7 +9063,7 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     EffectId = 330102,
     EffectParam = {
-      Location = T.RT_198,
+      Location = T.RT_219,
       scale = T.RT_64
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Maer/NS_Maer_Skill02_Explode.NS_Maer_Skill02_Explode",
@@ -8489,7 +9075,7 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     EffectId = 330103,
     EffectParam = {
-      Location = T.RT_199,
+      Location = T.RT_220,
       scale = T.RT_64
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Maer/NS_Maer_Skill02_Explode_Small.NS_Maer_Skill02_Explode_Small",
@@ -8515,21 +9101,21 @@ return ReadOnly("VisualEffect", {
   },
   [410101] = {
     EffectId = 410101,
-    EffectParam = T.RT_196,
+    EffectParam = T.RT_201,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Lise/NS_lise_zheng.NS_lise_zheng",
     FXPriorityType = 90,
     PlayLocation = T.RT_11
   },
   [410102] = {
     EffectId = 410102,
-    EffectParam = T.RT_196,
+    EffectParam = T.RT_201,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Lise/NS_lise_fuji.NS_lise_fuji",
     FXPriorityType = 90,
     PlayLocation = T.RT_11
   },
   [410121] = {
     EffectId = 410121,
-    EffectParam = T.RT_194,
+    EffectParam = T.RT_199,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Lise/NS_lise_shandian_CharToMon.NS_lise_shandian_CharToMon",
     FXPriorityType = 90,
     NotDestroyWithTarget = true,
@@ -8539,7 +9125,7 @@ return ReadOnly("VisualEffect", {
   },
   [410123] = {
     EffectId = 410123,
-    EffectParam = T.RT_194,
+    EffectParam = T.RT_199,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Lise/NS_lise_shandian_MonToMon.NS_lise_shandian_MonToMon",
     FXPriorityType = 90,
     NotDestroyWithTarget = true,
@@ -8632,7 +9218,7 @@ return ReadOnly("VisualEffect", {
   [410201] = {
     DeactiveParam = "DeadTime",
     EffectId = 410201,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_04_Boom_Spawn.NS_Zhiliu_Skill02_04_Boom_Spawn",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8641,7 +9227,7 @@ return ReadOnly("VisualEffect", {
   },
   [410202] = {
     EffectId = 410202,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill01_Fuzhou_Spawn.NS_Zhiliu_Skill01_Fuzhou_Spawn",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8666,7 +9252,7 @@ return ReadOnly("VisualEffect", {
   [410204] = {
     DeactiveParam = "DeadTime",
     EffectId = 410204,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_04_Boom_Spawn_Range.NS_Zhiliu_Skill02_04_Boom_Spawn_Range",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8679,7 +9265,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 410212,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/Zhiliu_Skill02_2/NS_Zhiliu_Skill02_02_Fazhen.NS_Zhiliu_Skill02_02_Fazhen",
     FXPriorityType = 90,
-    ReplaceEffectPaths = T.RT_209,
+    ReplaceEffectPaths = T.RT_230,
     SoundID = 410206
   },
   [410213] = {
@@ -8730,7 +9316,7 @@ return ReadOnly("VisualEffect", {
   },
   [410220] = {
     EffectId = 410220,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_01_Dian.NS_Zhiliu_Skill02_01_Dian",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8749,12 +9335,12 @@ return ReadOnly("VisualEffect", {
     EffectId = 410222,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/Zhiliu_Skill02_2/NS_Zhiliu_Skill02_02_Fazhen.NS_Zhiliu_Skill02_02_Fazhen",
     FXPriorityType = 90,
-    ReplaceEffectPaths = T.RT_209,
+    ReplaceEffectPaths = T.RT_230,
     SoundID = 410206
   },
   [410224] = {
     EffectId = 410224,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_01_Zadi_Range.NS_Zhiliu_Skill02_01_Zadi_Range",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8764,7 +9350,7 @@ return ReadOnly("VisualEffect", {
   },
   [410225] = {
     EffectId = 410225,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_01_Zadi.NS_Zhiliu_Skill02_01_Zadi",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8773,7 +9359,7 @@ return ReadOnly("VisualEffect", {
   },
   [410226] = {
     EffectId = 410226,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_01_Dilie.NS_Zhiliu_Skill02_01_Dilie",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8782,7 +9368,7 @@ return ReadOnly("VisualEffect", {
   },
   [410227] = {
     EffectId = 410227,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_01_Stone.NS_Zhiliu_Skill02_01_Stone",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8791,7 +9377,7 @@ return ReadOnly("VisualEffect", {
   },
   [410228] = {
     EffectId = 410228,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Zhiliu/NS_Zhiliu_Skill02_01_Fazhen.NS_Zhiliu_Skill02_01_Fazhen",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -8853,14 +9439,14 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Player/SPLise/NS_SPLise_Aim.NS_SPLise_Aim",
     FXPriorityType = 90,
     PlayLocation = T.RT_67,
-    ReplaceEffectPaths = T.RT_210
+    ReplaceEffectPaths = T.RT_231
   },
   [410342] = {
     EffectId = 410342,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/SPLise01/NS_SPLise01_Aim.NS_SPLise01_Aim",
     FXPriorityType = 90,
     PlayLocation = T.RT_67,
-    ReplaceEffectPaths = T.RT_210
+    ReplaceEffectPaths = T.RT_231
   },
   [410391] = {
     EffectId = 410391,
@@ -8878,7 +9464,7 @@ return ReadOnly("VisualEffect", {
   },
   [410392] = {
     EffectId = 410392,
-    EffectParam = T.RT_212,
+    EffectParam = T.RT_233,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/SPLise01/SP/NS_SPLise01_jiao_001.NS_SPLise01_jiao_001",
     NotHideInSkillFeature = true,
     PlayLocation = T.RT_99,
@@ -8886,7 +9472,7 @@ return ReadOnly("VisualEffect", {
   },
   [410393] = {
     EffectId = 410393,
-    EffectParam = T.RT_212,
+    EffectParam = T.RT_233,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/SPLise01/SP/NS_SPLise01_jiao_002.NS_SPLise01_jiao_002",
     NotHideInSkillFeature = true,
     PlayLocation = T.RT_99,
@@ -8960,7 +9546,7 @@ return ReadOnly("VisualEffect", {
   },
   [420122] = {
     EffectId = 420122,
-    EffectParam = T.RT_152,
+    EffectParam = T.RT_156,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Lise/NS_lise_shouji.NS_lise_shouji",
     FXPriorityType = 90,
     IsHitFX = true,
@@ -8979,7 +9565,7 @@ return ReadOnly("VisualEffect", {
   [420211] = {
     EffectId = 420211,
     EffectParam = {
-      Location = T.RT_199,
+      Location = T.RT_220,
       Rotation = T.RT_60
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Landi/NS_Landi_Skill01_03.NS_Landi_Skill01_03",
@@ -9113,7 +9699,7 @@ return ReadOnly("VisualEffect", {
   },
   [510101] = {
     EffectId = 510101,
-    EffectParam = T.RT_219,
+    EffectParam = T.RT_240,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Songlu/NS_Songlu_Skill01_Explo.NS_Songlu_Skill01_Explo",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -9123,7 +9709,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 3,
     EffectId = 510102,
-    EffectParam = T.RT_220,
+    EffectParam = T.RT_241,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Songlu/NS_Songlu_Skill02_Running.NS_Songlu_Skill02_Running",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -9133,7 +9719,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 3,
     EffectId = 510103,
-    EffectParam = T.RT_220,
+    EffectParam = T.RT_241,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Songlu/NS_Songlu_Skill02_Trail01.NS_Songlu_Skill02_Trail01",
     FXPriorityType = 90,
     PlayLocation = T.RT_88
@@ -9142,7 +9728,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 3,
     EffectId = 510104,
-    EffectParam = T.RT_220,
+    EffectParam = T.RT_241,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Songlu/NS_Songlu_Skill02_Trail02.NS_Songlu_Skill02_Trail02",
     FXPriorityType = 90,
     PlayLocation = T.RT_27
@@ -9160,7 +9746,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 510106,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Songlu/NS_Songlu_Buff_Loop.NS_Songlu_Buff_Loop",
     FXPriorityType = 45,
-    PlayLocation = T.RT_195,
+    PlayLocation = T.RT_200,
     SoundID = 510105
   },
   [510108] = {
@@ -9225,7 +9811,7 @@ return ReadOnly("VisualEffect", {
   },
   [510121] = {
     EffectId = 510121,
-    EffectParam = T.RT_219,
+    EffectParam = T.RT_240,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Songlu/NS_Songlu_Skill02_Explo.NS_Songlu_Skill02_Explo",
     FXPriorityType = 90,
     PlayLocation = T.RT_11,
@@ -9235,7 +9821,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 2,
     EffectId = 510201,
-    EffectParam = T.RT_175,
+    EffectParam = T.RT_179,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Aote/NS_Aote_BuffSelf.NS_Aote_BuffSelf",
     FXPriorityType = 90,
     PlayLocation = T.RT_99,
@@ -9280,7 +9866,7 @@ return ReadOnly("VisualEffect", {
   },
   [530102] = {
     EffectId = 530102,
-    EffectParam = T.RT_165,
+    EffectParam = T.RT_169,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Saiqi/NS_Saiqi_Butterfly_Bullet.NS_Saiqi_Butterfly_Bullet",
     FXPriorityType = 90,
     ReplaceEffectPaths = {
@@ -9302,7 +9888,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 530104,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Saiqi/NS_Saiqi_Butterfly_Destroy.NS_Saiqi_Butterfly_Destroy",
     FXPriorityType = 90,
-    ReplaceEffectPaths = T.RT_221
+    ReplaceEffectPaths = T.RT_242
   },
   [530105] = {
     DeactiveParam = "DeadTime",
@@ -9345,7 +9931,7 @@ return ReadOnly("VisualEffect", {
   },
   [530112] = {
     DeactiveParam = "DeadTime",
-    DelayDeactiveTime = 0.5,
+    DelayDeactiveTime = 0.3,
     EffectId = 530112,
     EffectParam = T.RT_85,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Saiqi/NS_Saiqi_Skill01_InBuff.NS_Saiqi_Skill01_InBuff",
@@ -9427,11 +10013,11 @@ return ReadOnly("VisualEffect", {
   [530141] = {
     EffectId = 530141,
     EffectMaxNum = 5,
-    EffectParam = T.RT_201,
+    EffectParam = T.RT_222,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Saiqi/NS_Saiqi_Butterfly_Destroy.NS_Saiqi_Butterfly_Destroy",
     FXPriorityType = 45,
     IsHitFX = true,
-    ReplaceEffectPaths = T.RT_221
+    ReplaceEffectPaths = T.RT_242
   },
   [530171] = {
     EffectId = 530171,
@@ -9489,23 +10075,82 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_Common_DeBuff_Loop.NS_Common_DeBuff_Loop",
     FXPriorityType = 45
   },
+  [540201] = {
+    DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 0.5,
+    EffectId = 540201,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_LilikouFly_Loop.NS_LilikouFly_Loop",
+    FXPriorityType = 90,
+    HideOnSkillFeature = true,
+    PlayLocation = T.RT_11,
+    ReplaceEffectPaths = {
+      [540299] = "/Game/Asset/Effect/Niagara/Player/LLK01/NS_Lilikou01Fly_Loop.NS_Lilikou01Fly_Loop"
+    }
+  },
   [540211] = {
     EffectId = 540211,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Saiqi/NS_Saiqi_Skill01_InBuff.NS_Saiqi_Skill01_InBuff"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_Lilikou_Skill01_Missile.NS_Lilikou_Skill01_Missile",
+    FXPriorityType = 90,
+    ReplaceEffectPaths = {
+      [540299] = "/Game/Asset/Effect/Niagara/Player/LLK01/NS_Lilikou01_Skill01_Missile.NS_Lilikou01_Skill01_Missile"
+    }
   },
   [540212] = {
     EffectId = 540212,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Saiqi01/NS_Saiqi01_Skill01_InBuff.NS_Saiqi01_Skill01_InBuff"
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_Lilikou_Skill01_Missile_02.NS_Lilikou_Skill01_Missile_02",
+    FXPriorityType = 90,
+    ReplaceEffectPaths = {
+      [540299] = "/Game/Asset/Effect/Niagara/Player/LLK01/NS_Lilikou01_Skill01_Missile_02.NS_Lilikou01_Skill01_Missile_02"
+    }
+  },
+  [540213] = {
+    EffectId = 540213,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_Lilikou_Skill01_AttackHit.NS_Lilikou_Skill01_AttackHit",
+    FXPriorityType = 45,
+    IsHitFX = true
+  },
+  [540214] = {
+    EffectId = 540214,
+    EffectParam = {
+      Location = {
+        14,
+        14,
+        0
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_Lilikou_Skill01_StartMissile.NS_Lilikou_Skill01_StartMissile",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_119,
+    ReplaceEffectPaths = {
+      [540299] = "/Game/Asset/Effect/Niagara/Player/LLK01/NS_Lilikou01_Skill01_Launch.NS_Lilikou01_Skill01_Launch"
+    }
   },
   [540221] = {
     EffectId = 540221,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Shuimu/NS_Shuimu_Skill01_Summon_Attack.NS_Shuimu_Skill01_Summon_Attack",
-    PlayLocation = T.RT_11
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_Lilikou_Passive_Wave_02.NS_Lilikou_Passive_Wave_02",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_11,
+    ReplaceEffectPaths = {
+      [540299] = "/Game/Asset/Effect/Niagara/Player/LLK01/NS_Lilikou01_Passive_Wave_02.NS_Lilikou01_Passive_Wave_02"
+    }
   },
   [540222] = {
     EffectId = 540222,
-    EffectPath = "/Game/Asset/Effect/Niagara/Player/Shuimu01/NS_Shuimu01_Skill01_Summon_Attack.NS_Shuimu01_Skill01_Summon_Attack",
-    PlayLocation = T.RT_11
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_Lilikou_Passive_Wave.NS_Lilikou_Passive_Wave",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_11,
+    ReplaceEffectPaths = {
+      [540299] = "/Game/Asset/Effect/Niagara/Player/LLK01/NS_Lilikou01_Passive_Wave.NS_Lilikou01_Passive_Wave"
+    }
+  },
+  [540223] = {
+    EffectId = 540223,
+    EffectPath = "/Game/Asset/Effect/Niagara/Player/LLK/NS_Lilikou_Skill02_Line.NS_Lilikou_Skill02_Line",
+    FXPriorityType = 90,
+    HideOnSkillFeature = true,
+    ReplaceEffectPaths = {
+      [540299] = "/Game/Asset/Effect/Niagara/Player/LLK01/NS_Lilikou01_Skill02_Line.NS_Lilikou01_Skill02_Line"
+    }
   },
   [600000] = {
     EffectId = 600000,
@@ -9643,20 +10288,16 @@ return ReadOnly("VisualEffect", {
   [600204] = {EffectId = 600204, FXPriorityType = 80},
   [600205] = {
     EffectId = 600205,
-    EffectParam = T.RT_224,
+    EffectParam = T.RT_245,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_AimlineOn.NS_AimlineOn",
     FXPriorityType = 80,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     TargetLocation = T.RT_90
   },
   [600301] = {
     EffectId = 600301,
     EffectParam = {
-      scale = {
-        0.2,
-        0.2,
-        0.2
-      }
+      scale = T.RT_145
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Strong_Shield_Creature.NS_Strong_Shield_Creature",
     FXPriorityType = 80
@@ -9847,10 +10488,10 @@ return ReadOnly("VisualEffect", {
   [601604] = {EffectId = 601604, FXPriorityType = 80},
   [601605] = {
     EffectId = 601605,
-    EffectParam = T.RT_224,
+    EffectParam = T.RT_245,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_AimlineOn.NS_AimlineOn",
     FXPriorityType = 80,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     TargetLocation = T.RT_90
   },
   [601606] = {
@@ -9955,17 +10596,17 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 0.7,
     EffectId = 700101,
-    EffectParam = T.RT_146,
+    EffectParam = T.RT_149,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_AimlineOn.NS_AimlineOn",
     FXPriorityType = 80,
-    PlayLocation = T.RT_141,
-    TargetLocation = T.RT_195
+    PlayLocation = T.RT_142,
+    TargetLocation = T.RT_200
   },
   [700102] = {
     EffectId = 700102,
     EffectParam = {
       Location = T.RT_1,
-      scale = T.RT_156
+      scale = T.RT_160
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Jt/NS_Capture_Invisible_Smoke.NS_Capture_Invisible_Smoke",
     FXPriorityType = 80,
@@ -9978,10 +10619,10 @@ return ReadOnly("VisualEffect", {
   },
   [700104] = {
     EffectId = 700104,
-    EffectParam = T.RT_148,
+    EffectParam = T.RT_152,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Jt/NS_Jt_Ranger_OpenFire.NS_Jt_Ranger_OpenFire",
     FXPriorityType = 80,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [700105] = {
     DeactiveParam = "Deactive",
@@ -9989,11 +10630,11 @@ return ReadOnly("VisualEffect", {
     EffectId = 700105,
     EffectParam = {
       Life = 0.5,
-      Rotation = T.RT_172
+      Rotation = T.RT_176
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_AimlineOn.NS_AimlineOn",
     FXPriorityType = 80,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     TargetLocation = T.RT_21
   },
   [700301] = {
@@ -10013,7 +10654,7 @@ return ReadOnly("VisualEffect", {
   },
   [700304] = {
     EffectId = 700304,
-    EffectParam = T.RT_204,
+    EffectParam = T.RT_225,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Jt/NS_Jt_Ranger_Grenade_Explode.NS_Jt_Ranger_Grenade_Explode",
     FXPriorityType = 80,
     NotFollowRotation = true,
@@ -10125,7 +10766,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 700806,
     EffectParam = {
       Rotation = T.RT_19,
-      scale = T.RT_156
+      scale = T.RT_160
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Jh/NS_Jh_Xianfeng_CoopState_Loop.NS_Jh_Xianfeng_CoopState_Loop",
     NotFollowRotation = true,
@@ -10256,7 +10897,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 701907,
     EffectParam = T.RT_94,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Lieche/NS_JT_Hongshan_Attack01_Charge.NS_JT_Hongshan_Attack01_Charge",
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [701908] = {
     EffectId = 701908,
@@ -10287,7 +10928,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_AimlineOn.NS_AimlineOn",
     FXPriorityType = 80,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     TargetLocation = T.RT_21
   },
   [800201] = {
@@ -10327,7 +10968,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 800302,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Jt/NS_Jt_Ranger_OpenFire.NS_Jt_Ranger_OpenFire",
     FXPriorityType = 80,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [800303] = {
     EffectId = 800303,
@@ -10376,16 +11017,16 @@ return ReadOnly("VisualEffect", {
     SoundID = 800504
   },
   [850001] = {
-    EffectColor = T.RT_246,
+    EffectColor = T.RT_267,
     EffectId = 850001,
-    EffectParam = T.RT_247,
+    EffectParam = T.RT_268,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Monster/NS_knifehit_mon_normal.NS_knifehit_mon_normal",
     FXPriorityType = 90,
     IsHitFX = true,
     SoundID = 850001
   },
   [850002] = {
-    EffectColor = T.RT_246,
+    EffectColor = T.RT_267,
     EffectId = 850002,
     EffectParam = T.RT_85,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Monster/NS_hit_mon_thunder.NS_hit_mon_thunder",
@@ -10401,7 +11042,7 @@ return ReadOnly("VisualEffect", {
   [850005] = {
     EffectId = 850005,
     FXPriorityType = 90,
-    PlayLocation = T.RT_195
+    PlayLocation = T.RT_200
   },
   [850006] = {EffectId = 850006, FXPriorityType = 90},
   [850007] = {
@@ -10420,7 +11061,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Xibi/NS_Xibi_Hit.NS_Xibi_Hit",
     FXPriorityType = 90,
     PlayFXCD = 0.1,
-    PlayLocation = T.RT_195,
+    PlayLocation = T.RT_200,
     SoundID = 850052
   },
   [850031] = {
@@ -10438,7 +11079,7 @@ return ReadOnly("VisualEffect", {
   },
   [850051] = {
     EffectId = 850051,
-    EffectParam = T.RT_247,
+    EffectParam = T.RT_268,
     FXPriorityType = 90,
     SoundID = 850051
   },
@@ -10580,7 +11221,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 850204,
     EffectParam = {
       Life = 999,
-      scale = T.RT_200
+      scale = T.RT_221
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Saiqi/NS_Boss_Saiqi_Skill07_tornado.NS_Boss_Saiqi_Skill07_tornado",
     FXPriorityType = 90,
@@ -10676,7 +11317,7 @@ return ReadOnly("VisualEffect", {
   },
   [850303] = {
     EffectId = 850303,
-    EffectParam = T.RT_154,
+    EffectParam = T.RT_158,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Strong_Shield_Creature.NS_Strong_Shield_Creature",
     FXPriorityType = 90
   },
@@ -10725,7 +11366,7 @@ return ReadOnly("VisualEffect", {
   },
   [850309] = {
     EffectId = 850309,
-    EffectParam = T.RT_170,
+    EffectParam = T.RT_174,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Shijingzhe/NS_Boss_Shijingzhe_Breaks_Right.NS_Boss_Shijingzhe_Breaks_Right",
     FXPriorityType = 100,
     NotFollowRotation = true,
@@ -10736,7 +11377,7 @@ return ReadOnly("VisualEffect", {
   },
   [850310] = {
     EffectId = 850310,
-    EffectParam = T.RT_170,
+    EffectParam = T.RT_174,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Shijingzhe/NS_Boss_Shijingzhe_Breaks_Right.NS_Boss_Shijingzhe_Breaks_Right",
     FXPriorityType = 100,
     NotFollowRotation = true,
@@ -10753,17 +11394,17 @@ return ReadOnly("VisualEffect", {
     SoundID = 850304
   },
   [850312] = {
-    EffectColor = T.RT_248,
+    EffectColor = T.RT_269,
     EffectId = 850312,
-    EffectParam = T.RT_250,
+    EffectParam = T.RT_271,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_gunhit_char_01.NS_gunhit_char_01",
     FXPriorityType = 90,
     IsHitFX = true
   },
   [850313] = {
-    EffectColor = T.RT_248,
+    EffectColor = T.RT_269,
     EffectId = 850313,
-    EffectParam = T.RT_250,
+    EffectParam = T.RT_271,
     EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_gunhit_char_01.NS_gunhit_char_01",
     FXPriorityType = 90,
     IsHitFX = true,
@@ -10976,7 +11617,7 @@ return ReadOnly("VisualEffect", {
   [850506] = {
     EffectId = 850506,
     EffectParam = {
-      Location = T.RT_251
+      Location = T.RT_272
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/LianHuo/NS_Boss_LianHuo_Skill08_Burst.NS_Boss_LianHuo_Skill08_Burst",
     FXPriorityType = 90,
@@ -11052,14 +11693,14 @@ return ReadOnly("VisualEffect", {
   [850905] = {
     CustomDepthValue = 2,
     EffectId = 850905,
-    EffectParam = T.RT_253,
+    EffectParam = T.RT_274,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill04_Ground2.NS_Boss_Tuosi_Skill04_Ground2",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
   },
   [850906] = {
     EffectId = 850906,
-    EffectParam = T.RT_253,
+    EffectParam = T.RT_274,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill04_Decal.NS_Boss_Tuosi_Skill04_Decal",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
@@ -11067,14 +11708,14 @@ return ReadOnly("VisualEffect", {
   [850907] = {
     CustomDepthValue = 2,
     EffectId = 850907,
-    EffectParam = T.RT_255,
+    EffectParam = T.RT_276,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill06_Ground3.NS_Boss_Tuosi_Skill06_Ground3",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
   },
   [850908] = {
     EffectId = 850908,
-    EffectParam = T.RT_255,
+    EffectParam = T.RT_276,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill06_Decal.NS_Boss_Tuosi_Skill06_Decal",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
@@ -11082,14 +11723,14 @@ return ReadOnly("VisualEffect", {
   [850909] = {
     CustomDepthValue = 2,
     EffectId = 850909,
-    EffectParam = T.RT_258,
+    EffectParam = T.RT_279,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill06_Ground3.NS_Boss_Tuosi_Skill06_Ground3",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
   },
   [850910] = {
     EffectId = 850910,
-    EffectParam = T.RT_258,
+    EffectParam = T.RT_279,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill06_Decal.NS_Boss_Tuosi_Skill06_Decal",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
@@ -11097,14 +11738,14 @@ return ReadOnly("VisualEffect", {
   [850911] = {
     CustomDepthValue = 2,
     EffectId = 850911,
-    EffectParam = T.RT_260,
+    EffectParam = T.RT_281,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill06_Ground3.NS_Boss_Tuosi_Skill06_Ground3",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
   },
   [850912] = {
     EffectId = 850912,
-    EffectParam = T.RT_260,
+    EffectParam = T.RT_281,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill06_Decal.NS_Boss_Tuosi_Skill06_Decal",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
@@ -11112,14 +11753,14 @@ return ReadOnly("VisualEffect", {
   [850913] = {
     CustomDepthValue = 2,
     EffectId = 850913,
-    EffectParam = T.RT_262,
+    EffectParam = T.RT_283,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill04_Ground2.NS_Boss_Tuosi_Skill04_Ground2",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
   },
   [850914] = {
     EffectId = 850914,
-    EffectParam = T.RT_262,
+    EffectParam = T.RT_283,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill04_Decal.NS_Boss_Tuosi_Skill04_Decal",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
@@ -11127,14 +11768,14 @@ return ReadOnly("VisualEffect", {
   [850915] = {
     CustomDepthValue = 2,
     EffectId = 850915,
-    EffectParam = T.RT_264,
+    EffectParam = T.RT_285,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill04_Ground2.NS_Boss_Tuosi_Skill04_Ground2",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
   },
   [850916] = {
     EffectId = 850916,
-    EffectParam = T.RT_264,
+    EffectParam = T.RT_285,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill04_Decal.NS_Boss_Tuosi_Skill04_Decal",
     FXPriorityType = 100,
     PlayLocation = T.RT_62
@@ -11197,7 +11838,7 @@ return ReadOnly("VisualEffect", {
   [850922] = {
     EffectId = 850922,
     EffectParam = {
-      Location = T.RT_176,
+      Location = T.RT_180,
       OnGround = true
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuosi/NS_Boss_Tuosi_Skill04_Burst.NS_Boss_Tuosi_Skill04_Burst",
@@ -11221,8 +11862,8 @@ return ReadOnly("VisualEffect", {
   [851002] = {
     EffectId = 851002,
     EffectParam = {
-      Location = T.RT_171,
-      scale = T.RT_156
+      Location = T.RT_175,
+      scale = T.RT_160
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Heilong/NS_Boss_Heilong_Skill04_DimianRing.NS_Boss_Heilong_Skill04_DimianRing",
     FXPriorityType = 90,
@@ -11256,7 +11897,7 @@ return ReadOnly("VisualEffect", {
   },
   [851005] = {
     EffectId = 851005,
-    EffectParam = T.RT_201,
+    EffectParam = T.RT_222,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Heilong/NS_Boss_Heilong_Skill05_Dabaofa02.NS_Boss_Heilong_Skill05_Dabaofa02",
     FXPriorityType = 90
   },
@@ -11282,7 +11923,7 @@ return ReadOnly("VisualEffect", {
   [851008] = {
     EffectId = 851008,
     EffectParam = {
-      Location = T.RT_139,
+      Location = T.RT_140,
       OnGround = true,
       scale = T.RT_80
     },
@@ -11292,7 +11933,7 @@ return ReadOnly("VisualEffect", {
   [851009] = {
     EffectId = 851009,
     EffectParam = {
-      Location = T.RT_171,
+      Location = T.RT_175,
       scale = T.RT_64
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Heilong/NS_Boss_Heilong_Skill07_Groud.NS_Boss_Heilong_Skill07_Groud",
@@ -11452,7 +12093,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 851209,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Linen/NS_Boss_Linen_Skill08_Fire.NS_Boss_Linen_Skill08_Fire",
     FXPriorityType = 90,
-    PlayLocation = {socket = "FX_Top"},
+    PlayLocation = T.RT_211,
     SoundID = 851209
   },
   [851210] = {
@@ -11640,7 +12281,7 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 100,
     PlayLocation = T.RT_62,
     SoundID = 851235,
-    TargetLocation = T.RT_265
+    TargetLocation = T.RT_286
   },
   [851231] = {
     EffectId = 851231,
@@ -11655,7 +12296,7 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 100,
     PlayLocation = T.RT_62,
     SoundID = 851235,
-    TargetLocation = T.RT_265
+    TargetLocation = T.RT_286
   },
   [851232] = {
     EffectId = 851232,
@@ -11670,7 +12311,7 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 100,
     PlayLocation = T.RT_62,
     SoundID = 851235,
-    TargetLocation = T.RT_265
+    TargetLocation = T.RT_286
   },
   [851301] = {
     EffectId = 851301,
@@ -11817,7 +12458,7 @@ return ReadOnly("VisualEffect", {
   },
   [851410] = {
     EffectId = 851410,
-    EffectParam = T.RT_266,
+    EffectParam = T.RT_287,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Strong_Burst_Fire.NS_Strong_Burst_Fire",
     FXPriorityType = 90,
     NotFollowRotation = true
@@ -11916,7 +12557,7 @@ return ReadOnly("VisualEffect", {
   },
   [851604] = {
     EffectId = 851604,
-    EffectParam = T.RT_266,
+    EffectParam = T.RT_287,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Fuer/Skill03/NS_Boss_Fuer_Skill03_Bullet_Hit.NS_Boss_Fuer_Skill03_Bullet_Hit",
     FXPriorityType = 90,
     SoundID = 851604
@@ -12055,17 +12696,17 @@ return ReadOnly("VisualEffect", {
   },
   [851807] = {
     EffectId = 851807,
-    EffectParam = T.RT_268,
+    EffectParam = T.RT_289,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Juque02/NS_Boss_juque_Skill09_02.NS_Boss_juque_Skill09_02"
   },
   [851808] = {
     EffectId = 851808,
-    EffectParam = T.RT_270,
+    EffectParam = T.RT_291,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Juque02/NS_Boss_juque_Skill09_02.NS_Boss_juque_Skill09_02"
   },
   [851809] = {
     EffectId = 851809,
-    EffectParam = T.RT_270,
+    EffectParam = T.RT_291,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Juque02/NS_Boss_juque_Skill09_02.NS_Boss_juque_Skill09_02"
   },
   [851810] = {
@@ -12074,7 +12715,7 @@ return ReadOnly("VisualEffect", {
   },
   [851811] = {
     EffectId = 851811,
-    EffectParam = T.RT_268,
+    EffectParam = T.RT_289,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Juque02/NS_Boss_juque_Skill13_01.NS_Boss_juque_Skill13_01",
     SoundID = 851815
   },
@@ -12166,7 +12807,7 @@ return ReadOnly("VisualEffect", {
         1043,
         0
       },
-      Rotation = T.RT_171
+      Rotation = T.RT_175
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/LiechHand/NS_Boss_LiecheHand_Skill06_Explode_L.NS_Boss_LiecheHand_Skill06_Explode_L",
     FXPriorityType = 100,
@@ -12228,7 +12869,7 @@ return ReadOnly("VisualEffect", {
         0,
         -154
       },
-      scale = T.RT_156
+      scale = T.RT_160
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Aida/Skill02/NS_Boss_Aida_Skill02_Explosion_01.NS_Boss_Aida_Skill02_Explosion_01",
     FXPriorityType = 100,
@@ -12237,8 +12878,8 @@ return ReadOnly("VisualEffect", {
   [852004] = {
     EffectId = 852004,
     EffectParam = {
-      Location = T.RT_251,
-      scale = T.RT_156
+      Location = T.RT_272,
+      scale = T.RT_160
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Aida/Skill04/NS_Boss_Aida_Skill04_Explosion_01.NS_Boss_Aida_Skill04_Explosion_01",
     FXPriorityType = 100
@@ -12381,7 +13022,7 @@ return ReadOnly("VisualEffect", {
   },
   [852304] = {
     EffectId = 852304,
-    EffectParam = T.RT_220,
+    EffectParam = T.RT_241,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Jishi/NS_Boss_Jishi_Skill07_01_Exp.NS_Boss_Jishi_Skill07_01_Exp",
     FXPriorityType = 90,
     PlayLocation = T.RT_62,
@@ -12389,7 +13030,7 @@ return ReadOnly("VisualEffect", {
   },
   [852305] = {
     EffectId = 852305,
-    EffectParam = T.RT_220,
+    EffectParam = T.RT_241,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Jishi/NS_Boss_Jishi_Skill07_03_Exp_Smoker.NS_Boss_Jishi_Skill07_03_Exp_Smoker",
     FXPriorityType = 90,
     PlayLocation = T.RT_62
@@ -12402,54 +13043,68 @@ return ReadOnly("VisualEffect", {
   },
   [852401] = {
     EffectId = 852401,
-    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Jushizhe/NS_jushi_skill04_dan.NS_jushi_skill04_dan",
-    FXPriorityType = 90
+    EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Poison_AOE.NS_Poison_AOE",
+    FXPriorityType = 100
   },
   [852402] = {
     EffectId = 852402,
-    EffectPath = "/Game/Asset/Effect/Common/NPC/NS_gunhit_mon_02.NS_gunhit_mon_02",
-    FXPriorityType = 90
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuisheng/NS_Boss_Tuisheng_Skill01_01_Jian.NS_Boss_Tuisheng_Skill01_01_Jian",
+    FXPriorityType = 100
   },
   [852403] = {
+    DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 0.8,
     EffectId = 852403,
-    EffectParam = T.RT_271,
-    EffectPath = "/Game/Asset/Effect/Niagara/Monster/Kuxiu/NS_Kuxiu_Skill05_Bullet.NS_Kuxiu_Skill05_Bullet",
-    FXPriorityType = 90
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuisheng/NS_Boss_Tuisheng_Skill04_01_JingGu.NS_Boss_Tuisheng_Skill04_01_JingGu",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_62
   },
   [852404] = {
     EffectId = 852404,
-    EffectParam = T.RT_266,
-    EffectPath = "/Game/Asset/Effect/Niagara/Monster/Kuxiu/NS_Kuxiu_ShockWave.NS_Kuxiu_ShockWave",
-    FXPriorityType = 90
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Tuisheng/NS_Boss_Tuisheng_Skill04_01_Glow.NS_Boss_Tuisheng_Skill04_01_Glow"
   },
   [852405] = {
     DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 2,
     EffectId = 852405,
-    EffectParam = T.RT_85,
-    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Lizhanzhe/NS_Boss_Lizhanzhe_Skill05_knife_bullet.NS_Boss_Lizhanzhe_Skill05_knife_bullet",
-    FXPriorityType = 90
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Linen/NS_Boss_Linen_Skill03_MissileBullet.NS_Boss_Linen_Skill03_MissileBullet",
+    FXPriorityType = 100,
+    SoundID = 851204
   },
   [852406] = {
-    EffectColor = T.RT_248,
     EffectId = 852406,
-    EffectParam = T.RT_250,
-    EffectPath = "/Game/Asset/Effect/Niagara/Common/Player/NS_gunhit_char_01.NS_gunhit_char_01",
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Linen/NS_Boss_Linen_Skill03_Explode.NS_Boss_Linen_Skill03_Explode",
     FXPriorityType = 90,
     IsHitFX = true,
-    SoundID = 850306
+    SoundID = 851205
   },
   [852407] = {
-    DeactiveParam = "DeadTime",
-    DelayDeactiveTime = 0.3,
     EffectId = 852407,
-    EffectPath = "/Game/Asset/Effect/Niagara/Monster/Hx/NS_HX_Bian_Skill02_WindBlade.NS_HX_Bian_Skill02_WindBlade",
-    FXPriorityType = 90
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Linen/NS_Boss_Linen_Skill03_Explode.NS_Boss_Linen_Skill03_Explode",
+    FXPriorityType = 100,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_67,
+    SoundID = 851205
+  },
+  [852408] = {
+    DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 0.2,
+    EffectId = 852408,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Shijingzhe/NS_Boss_Shijingzhe_Skill12_Crystal.NS_Boss_Shijingzhe_Skill12_Crystal",
+    FXPriorityType = 90,
+    SoundID = 850303
+  },
+  [852409] = {
+    EffectId = 852409,
+    EffectParam = T.RT_85,
+    EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Poison_AOE.NS_Poison_AOE",
+    FXPriorityType = 100
   },
   [852501] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 2,
     EffectId = 852501,
-    EffectParam = T.RT_174,
+    EffectParam = T.RT_178,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baiheng/NS_Baiheng_E_003.NS_Baiheng_E_003",
     FXPriorityType = 100,
     PlayLocation = T.RT_11,
@@ -12458,22 +13113,16 @@ return ReadOnly("VisualEffect", {
   [852502] = {
     EffectId = 852502,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Saiqi/NS_Boss_Saiqi_Skill10_Wave.NS_Boss_Saiqi_Skill10_Wave",
-    FXPriorityType = 100,
-    SoundID = 850293
+    FXPriorityType = 100
   },
   [852503] = {
     EffectId = 852503,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/Kuxiu/NS_Kuxiu_ShockWave.NS_Kuxiu_ShockWave",
-    FXPriorityType = 100,
-    SoundID = 851302
+    FXPriorityType = 100
   },
   [852504] = {
     EffectId = 852504,
-    EffectParam = {
-      Location = T.RT_28,
-      scale = T.RT_80
-    },
-    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Linen/NS_Boss_Linen_Skill07_Ground.NS_Boss_Linen_Skill07_Ground",
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/skill_06/NS_Boss_Yidai_Skill06_Attack.NS_Boss_Yidai_Skill06_Attack",
     FXPriorityType = 100
   },
   [852505] = {
@@ -12485,7 +13134,7 @@ return ReadOnly("VisualEffect", {
   },
   [852506] = {
     EffectId = 852506,
-    EffectParam = T.RT_201,
+    EffectParam = T.RT_222,
     EffectPath = "/Game/Asset/Effect/Niagara/Boss/Shijingzhe/NS_Boss_Shijingzhe_Skill07_Burst02.NS_Boss_Shijingzhe_Skill07_Burst02",
     FXPriorityType = 100,
     PlayLocation = T.RT_11
@@ -12505,13 +13154,99 @@ return ReadOnly("VisualEffect", {
     PlayLocation = T.RT_11
   },
   [852509] = {
+    EffectId = 852509,
+    EffectParam = T.RT_85,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill_01/NS_Boss_Yidai_Skill01_002.NS_Boss_Yidai_Skill01_002",
+    FXPriorityType = 100
+  },
+  [852510] = {
+    EffectId = 852510,
+    EffectParam = T.RT_79,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill_01/NS_Boss_Yidai_Skill01_003.NS_Boss_Yidai_Skill01_003",
+    FXPriorityType = 100,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_67
+  },
+  [852511] = {
+    EffectId = 852511,
+    EffectParam = T.RT_79,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill_01/NS_Boss_Yidai_Skill01_003.NS_Boss_Yidai_Skill01_003",
+    FXPriorityType = 100,
+    IsHitFX = true
+  },
+  [852512] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 2,
-    EffectId = 852509,
-    EffectParam = T.RT_81,
-    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Linen/NS_Boss_Linen_Skill03_MissileBullet.NS_Boss_Linen_Skill03_MissileBullet",
+    EffectId = 852512,
+    EffectParam = T.RT_293,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill05/NS_Boss_Yidai_Skill05_Bo01.NS_Boss_Yidai_Skill05_Bo01",
     FXPriorityType = 100,
-    SoundID = 851204
+    PlayLocation = T.RT_11
+  },
+  [852513] = {
+    DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 2,
+    EffectId = 852513,
+    EffectParam = T.RT_293,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill05/NS_Boss_Yidai_Skill05_Ring01.NS_Boss_Yidai_Skill05_Ring01",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_11
+  },
+  [852514] = {
+    DeactiveParam = "DeadTime",
+    DelayDeactiveTime = 2,
+    EffectId = 852514,
+    EffectParam = {
+      Location = {
+        0,
+        0,
+        16
+      },
+      scale = T.RT_292
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill05/NS_Boss_Yidai_Skill05_Power01.NS_Boss_Yidai_Skill05_Power01",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_11
+  },
+  [852515] = {
+    EffectId = 852515,
+    EffectParam = {
+      Location = {
+        0,
+        -69.7,
+        0
+      },
+      scale = {
+        1.7,
+        1.7,
+        1.7
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill04/NS_Boss_Yidai_Skill04_Bullet.NS_Boss_Yidai_Skill04_Bullet",
+    FXPriorityType = 100
+  },
+  [852516] = {
+    EffectId = 852516,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill04/NS_Boss_Yidai_Skill04_BulletHit.NS_Boss_Yidai_Skill04_BulletHit",
+    FXPriorityType = 100,
+    NotFollowRotation = true,
+    PlayLocation = T.RT_67
+  },
+  [852517] = {
+    EffectId = 852517,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/Skill04/NS_Boss_Yidai_Skill04_BulletHit.NS_Boss_Yidai_Skill04_BulletHit",
+    FXPriorityType = 100,
+    IsHitFX = true
+  },
+  [852518] = {
+    EffectId = 852518,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/skill_07/NS_Boss_Yidai_Skill07_Attack.NS_Boss_Yidai_Skill07_Attack",
+    FXPriorityType = 100
+  },
+  [852519] = {
+    EffectId = 852519,
+    EffectPath = "/Game/Asset/Effect/Niagara/Boss/Yidai/skill_09/NS_Boss_Yidai_Skill09_Attack.NS_Boss_Yidai_Skill09_Attack",
+    FXPriorityType = 100
   },
   [900001] = {
     EffectId = 900001,
@@ -12527,7 +13262,7 @@ return ReadOnly("VisualEffect", {
   },
   [900002] = {
     EffectId = 900002,
-    EffectParam = T.RT_215,
+    EffectParam = T.RT_236,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/A_Common/NS_Monster_catch.NS_Monster_catch",
     PlayLocation = T.RT_62
   },
@@ -12576,16 +13311,16 @@ return ReadOnly("VisualEffect", {
   },
   [900010] = {
     EffectId = 900010,
-    EffectParam = T.RT_273
+    EffectParam = T.RT_295
   },
   [900011] = {
     EffectId = 900011,
-    EffectParam = T.RT_273
+    EffectParam = T.RT_295
   },
   [900012] = {
     EffectId = 900012,
     EffectParam = {
-      Location = T.RT_274,
+      Location = T.RT_296,
       Rotation = T.RT_1
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Med_Interactive",
@@ -12595,7 +13330,7 @@ return ReadOnly("VisualEffect", {
   [900013] = {
     EffectId = 900013,
     EffectParam = {
-      Location = T.RT_274,
+      Location = T.RT_296,
       Rotation = {
         9.5,
         0,
@@ -12677,19 +13412,19 @@ return ReadOnly("VisualEffect", {
   },
   [900020] = {
     EffectId = 900020,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Kongzhitai_Diguo_Interactive.NS_Kongzhitai_Diguo_Interactive",
     PlayLocation = T.RT_62
   },
   [900021] = {
     EffectId = 900021,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Kongzhitai_Diguo_Active.NS_Kongzhitai_Diguo_Active",
     PlayLocation = T.RT_62
   },
   [900022] = {
     EffectId = 900022,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Kongzhitai_Diguo_Running.NS_Kongzhitai_Diguo_Running",
     PlayLocation = T.RT_62
   },
@@ -12729,8 +13464,8 @@ return ReadOnly("VisualEffect", {
   [900028] = {
     EffectId = 900028,
     EffectParam = {
-      Location = T.RT_182,
-      color = T.RT_275,
+      Location = T.RT_186,
+      color = T.RT_297,
       scale = T.RT_64
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Harvest_Explode.NS_Harvest_Explode",
@@ -12738,21 +13473,21 @@ return ReadOnly("VisualEffect", {
   },
   [900029] = {
     EffectId = 900029,
-    EffectParam = T.RT_277,
+    EffectParam = T.RT_299,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Harvest_Bling.NS_Harvest_Bling",
     PlayLocation = T.RT_62
   },
   [900030] = {
     EffectId = 900030,
-    EffectParam = T.RT_277,
+    EffectParam = T.RT_299,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Harvest_BlingRare.NS_Harvest_BlingRare",
     PlayLocation = T.RT_62
   },
   [900031] = {
     EffectId = 900031,
     EffectParam = {
-      Location = T.RT_278,
-      color = T.RT_275,
+      Location = T.RT_300,
+      color = T.RT_297,
       scale = T.RT_64
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Harvest_Explode.NS_Harvest_Explode",
@@ -12766,7 +13501,7 @@ return ReadOnly("VisualEffect", {
         -40,
         25
       },
-      Rotation = T.RT_171
+      Rotation = T.RT_175
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Common/NS_Harvest_Bling.NS_Harvest_Bling",
     PlayLocation = T.RT_62
@@ -12783,7 +13518,7 @@ return ReadOnly("VisualEffect", {
   [900034] = {
     EffectId = 900034,
     EffectParam = {
-      Location = T.RT_278,
+      Location = T.RT_300,
       color = {
         1.2,
         0.61,
@@ -12972,7 +13707,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 900072,
     EffectParam = {
       Location = T.RT_3,
-      scale = T.RT_142
+      scale = T.RT_143
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Maer/NS_Maer_Skill02_Ground.NS_Maer_Skill02_Ground"
   },
@@ -12985,7 +13720,7 @@ return ReadOnly("VisualEffect", {
     SoundID = 900000001
   },
   [900074] = {
-    EffectColor = T.RT_223,
+    EffectColor = T.RT_244,
     EffectId = 900074,
     EffectMaxNum = 1,
     EffectPath = "/Game/Asset/Effect/Niagara/Item/NS_Item_Restore.NS_Item_Restore",
@@ -13143,7 +13878,9 @@ return ReadOnly("VisualEffect", {
   },
   [950002] = {
     EffectId = 950002,
-    EffectParam = T.RT_271,
+    EffectParam = {
+      scale = T.RT_160
+    },
     EffectPath = "/Game/Asset/Effect/Niagara/NPC/Dajie/NS_NE_Dajie_Colorful02.NS_NE_Dajie_Colorful02",
     FXPriorityType = 10,
     PlayLocation = {
@@ -13175,7 +13912,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 2,
     EffectId = 950006,
-    EffectParam = T.RT_183,
+    EffectParam = T.RT_187,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Temple/NS_Dajie_Shield.NS_Dajie_Shield",
     PlayLocation = T.RT_11,
     SoundID = 950003
@@ -13978,13 +14715,19 @@ return ReadOnly("VisualEffect", {
     FXPriorityType = 90,
     PlayLocation = T.RT_62
   },
+  [1069901] = {
+    EffectId = 1069901,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Katana/NS_katana_Yemei.NS_katana_Yemei",
+    FXPriorityType = 100,
+    TickInArmory = true
+  },
   [2010101] = {
     ChangeColorByChar = true,
     EffectId = 2010101,
     EffectParam = T.RT_94,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Pistol/Pistol_Wuxu/NS_Wuxu_OpenFire_01.NS_Wuxu_OpenFire_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2010102] = {
     ChangeColorByChar = true,
@@ -13992,7 +14735,7 @@ return ReadOnly("VisualEffect", {
     EffectParam = T.RT_94,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Pistol/Pistol_Wuxu/NS_Wuxu_OpenFire_02.NS_Wuxu_OpenFire_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     SoundID = 2010103
   },
   [2010111] = {
@@ -14011,10 +14754,7 @@ return ReadOnly("VisualEffect", {
   [2010121] = {
     ChangeColorByChar = true,
     EffectId = 2010121,
-    EffectParam = {
-      Rotation = T.RT_117,
-      scale = T.RT_142
-    },
+    EffectParam = T.RT_144,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Pistol/Pistol_Wuxu/NS_Wuxu_Explode_01.NS_Wuxu_Explode_01",
     FXPriorityType = 90
   },
@@ -14024,6 +14764,69 @@ return ReadOnly("VisualEffect", {
     EffectParam = T.RT_118,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Pistol/Pistol_Wuxu/NDC_Wuxu_Explode.NDC_Wuxu_Explode",
     FXPriorityType = 90
+  },
+  [2010195] = {
+    EffectId = 2010195,
+    EffectParam = {
+      Location = {
+        -3,
+        0,
+        -1.6
+      },
+      Rotation = {
+        88,
+        0,
+        -90
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_cahngzhu.NS_Tiancai_cahngzhu",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_62,
+    TickInArmory = true
+  },
+  [2010196] = {
+    EffectId = 2010196,
+    EffectParam = {
+      Location = {
+        1.7,
+        0,
+        -9.2
+      },
+      Rotation = {
+        0,
+        -90,
+        180
+      },
+      scale = {
+        0.86,
+        0.97,
+        1.06
+      }
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_qiangkou.NS_Tiancai_qiangkou",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_62,
+    TickInArmory = true
+  },
+  [2010197] = {
+    EffectId = 2010197,
+    EffectParam = {
+      Location = {
+        6.49,
+        -0.5,
+        -10.5
+      },
+      Rotation = {
+        88,
+        -1,
+        -93
+      },
+      scale = T.RT_145
+    },
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_trail.NS_Tiancai_trail",
+    FXPriorityType = 100,
+    PlayLocation = T.RT_62,
+    TickInArmory = true
   },
   [2010198] = {
     EffectId = 2010198,
@@ -14074,7 +14877,7 @@ return ReadOnly("VisualEffect", {
     EffectParam = T.RT_94,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Pistol/Pistol_Leishen/NS_Leishen_Openfire.NS_Leishen_Openfire",
     FXPriorityType = 45,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2010405] = {
     ChangeColorByChar = true,
@@ -14082,6 +14885,52 @@ return ReadOnly("VisualEffect", {
     EffectMaxNum = 8,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Pistol/Pistol_Leishen/NS_Leishen_Hit.NS_Leishen_Hit",
     FXPriorityType = 45
+  },
+  [2010501] = {
+    ChangeColorByChar = true,
+    EffectId = 2010501,
+    EffectParam = T.RT_94,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_OpenFire_01.NS_Tiancai_OpenFire_01",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_142
+  },
+  [2010502] = {
+    ChangeColorByChar = true,
+    EffectId = 2010502,
+    EffectParam = T.RT_94,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_OpenFire_02.NS_Tiancai_OpenFire_02",
+    FXPriorityType = 90,
+    PlayLocation = T.RT_142,
+    SoundID = 2010502
+  },
+  [2010511] = {
+    ChangeColorByChar = true,
+    EffectId = 2010511,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_Bullet_01.NS_Tiancai_Bullet_01",
+    FXPriorityType = 90
+  },
+  [2010512] = {
+    ChangeColorByChar = true,
+    EffectId = 2010512,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_Bullet_02.NS_Tiancai_Bullet_02",
+    FXPriorityType = 90,
+    SoundID = 2010505
+  },
+  [2010521] = {
+    ChangeColorByChar = true,
+    EffectId = 2010521,
+    EffectParam = T.RT_144,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_Explode_01.NS_Tiancai_Explode_01",
+    FXPriorityType = 90,
+    PlayFXCD = 0.1
+  },
+  [2010522] = {
+    ChangeColorByChar = true,
+    EffectId = 2010522,
+    EffectParam = T.RT_118,
+    EffectPath = "/Game/Asset/Effect/Niagara/Costume/09Weapon/Tiancai/NS_Tiancai_Explode_02.NS_Tiancai_Explode_02",
+    FXPriorityType = 90,
+    MaxNumAtLocation = 1
   },
   [2019901] = {
     ChangeColorByChar = true,
@@ -14097,7 +14946,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Crossbow/NS_Chixing_Muzzle.NS_Chixing_Muzzle",
     FXPriorityType = 45,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2020101] = {
     ChangeColorByChar = true,
@@ -14116,7 +14965,7 @@ return ReadOnly("VisualEffect", {
   [2020199] = {
     EffectId = 2020199,
     EffectParam = {
-      Location = T.RT_145,
+      Location = T.RT_148,
       Rotation = T.RT_93,
       scale = {
         0.6,
@@ -14152,7 +15001,7 @@ return ReadOnly("VisualEffect", {
   [2029901] = {
     EffectId = 2029901,
     EffectParam = {
-      scale = T.RT_130
+      scale = T.RT_131
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/LingHua/NS_Crossbow_Linghua.NS_Crossbow_Linghua",
     FXPriorityType = 100,
@@ -14171,7 +15020,7 @@ return ReadOnly("VisualEffect", {
   [2029912] = {
     ChangeColorByChar = true,
     EffectId = 2029912,
-    EffectParam = T.RT_146,
+    EffectParam = T.RT_149,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/LingHua/NS_Yemei_Explode.NS_Yemei_Explode",
     FXPriorityType = 45,
     PlayFXCD = 0.1,
@@ -14262,10 +15111,7 @@ return ReadOnly("VisualEffect", {
   [2030301] = {
     ChangeColorByChar = true,
     EffectId = 2030301,
-    EffectParam = {
-      Life = 1,
-      Rotation = T.RT_117
-    },
+    EffectParam = T.RT_150,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Cannon/NS_Chiqiang_Explode.NS_Chiqiang_Explode",
     FXPriorityType = 90
   },
@@ -14274,7 +15120,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 1.5,
     EffectId = 2030302,
-    EffectParam = T.RT_147,
+    EffectParam = T.RT_151,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Cannon/NS_Chiqiang_Smoke_02.NS_Chiqiang_Smoke_02",
     FXPriorityType = 90
   },
@@ -14289,7 +15135,7 @@ return ReadOnly("VisualEffect", {
   [2030401] = {
     ChangeColorByChar = true,
     EffectId = 2030401,
-    EffectParam = T.RT_148,
+    EffectParam = T.RT_152,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Shotgun/Qiege/NS_Qiege_Hit03.NS_Qiege_Hit03",
     FXPriorityType = 90,
     IsHitFX = true
@@ -14338,6 +15184,35 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Huozhe/NS_SPLise_Grenade_Hit_Stickers.NS_SPLise_Grenade_Hit_Stickers",
     FXPriorityType = 90,
     PlayLocation = T.RT_62
+  },
+  [2030701] = {
+    ChangeColorByChar = true,
+    EffectId = 2030701,
+    EffectParam = T.RT_150,
+    EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NDC_Ronghuo_Bloom.NDC_Ronghuo_Bloom",
+    FXPriorityType = 90
+  },
+  [2030702] = {
+    ChangeColorByChar = true,
+    DeactiveParam = "Deactive",
+    DelayDeactiveTime = 1.5,
+    EffectId = 2030702,
+    EffectParam = T.RT_151,
+    EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Bloom_02.NS_Ronghuo_Bloom_02",
+    FXPriorityType = 90
+  },
+  [2030703] = {
+    ChangeColorByChar = true,
+    DelayDestroyTime = 0.1,
+    EffectId = 2030703,
+    EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Bullet.NS_Ronghuo_Bullet",
+    FXPriorityType = 90
+  },
+  [2030704] = {
+    ChangeColorByChar = true,
+    EffectId = 2030704,
+    EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Juji.NS_Ronghuo_Juji",
+    FXPriorityType = 90
   },
   [2040103] = {
     ChangeColorByChar = true,
@@ -14446,8 +15321,8 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     EffectId = 2040501,
     EffectParam = {
-      Location = T.RT_149,
-      scale = T.RT_150
+      Location = T.RT_153,
+      scale = T.RT_154
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Shotgun/Baopo/NS_Baopo_Bullet.NS_Baopo_Bullet",
     FXPriorityType = 90,
@@ -14457,7 +15332,7 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     EffectId = 2040502,
     EffectParam = {
-      Location = T.RT_149
+      Location = T.RT_153
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Shotgun/Baopo/NS_Baopo_Bullet2.NS_Baopo_Bullet2",
     FXPriorityType = 90,
@@ -14514,10 +15389,10 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2050102,
-    EffectParam = T.RT_151,
+    EffectParam = T.RT_155,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Common/NS_Smg_Common_Shoot.NS_Smg_Common_Shoot",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050197] = {
     EffectId = 2050197,
@@ -14560,16 +15435,16 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2050201,
-    EffectParam = T.RT_151,
+    EffectParam = T.RT_155,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Fangzhu/NS_Smg_Fangzhu_Laser_01.NS_Smg_Fangzhu_Laser_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050202] = {
     AllowRefreshAudio = true,
     ChangeColorByChar = true,
     EffectId = 2050202,
-    EffectParam = T.RT_152,
+    EffectParam = T.RT_156,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Fangzhu/NS_Smg_Fangzhu_Laser_02.NS_Smg_Fangzhu_Laser_02",
     FXPriorityType = 90,
     PlayLocation = T.RT_67,
@@ -14588,10 +15463,10 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2050204,
-    EffectParam = T.RT_152,
+    EffectParam = T.RT_156,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Fangzhu/NS_Smg_Fangzhu_Attack_01.NS_Smg_Fangzhu_Attack_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050205] = {
     ChangeColorByChar = true,
@@ -14623,7 +15498,7 @@ return ReadOnly("VisualEffect", {
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Qiqing/NS_Smg_Qiqing_Attack_01.NS_Smg_Qiqing_Attack_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050401] = {
     ChangeColorByChar = true,
@@ -14631,7 +15506,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2050401,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_poxiao_01.NS_weapon_poxiao_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050402] = {
     ChangeColorByChar = true,
@@ -14639,7 +15514,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2050402,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_poxiao_02.NS_weapon_poxiao_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050403] = {
     ChangeColorByChar = true,
@@ -14647,7 +15522,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2050403,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_poxiao_03.NS_weapon_poxiao_03",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050411] = {
     ChangeColorByChar = true,
@@ -14698,10 +15573,10 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2050501,
-    EffectParam = T.RT_151,
+    EffectParam = T.RT_155,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Sanjiao/NS_Smg_Sanjiao_Laser.NS_Smg_Sanjiao_Laser",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050503] = {
     ChangeColorByChar = true,
@@ -14729,7 +15604,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2050505,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Sanjiao/NS_Smg_Sanjiao_ShootBurst.NS_Smg_Sanjiao_ShootBurst",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2050601] = {
     AllowRefreshAudio = true,
@@ -14739,7 +15614,7 @@ return ReadOnly("VisualEffect", {
     EffectParam = {Life = 0.12},
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_Quewu_01.NS_weapon_Quewu_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     SortPriority = 2,
     SoundID = 2050602
   },
@@ -14750,7 +15625,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2050602,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_Quewu_02.NS_weapon_Quewu_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     SortPriority = 0,
     SoundID = 2050601
   },
@@ -14761,7 +15636,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2050603,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_Quewu_02.NS_weapon_Quewu_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     SortPriority = 1,
     SoundID = 2050601
   },
@@ -14803,7 +15678,7 @@ return ReadOnly("VisualEffect", {
   [2051003] = {
     ChangeColorByChar = true,
     EffectId = 2051003,
-    EffectParam = T.RT_147,
+    EffectParam = T.RT_151,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Shotgun/Ruohua/NS_Ruohua_BulletBurst.NS_Ruohua_BulletBurst",
     FXPriorityType = 90,
     SoundID = 2051001
@@ -14823,7 +15698,7 @@ return ReadOnly("VisualEffect", {
     EffectParam = T.RT_94,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Shotgun/Ruohua/NS_Ruohua_OpenFire.NS_Ruohua_OpenFire",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2051006] = {
     ChangeColorByChar = true,
@@ -14842,7 +15717,7 @@ return ReadOnly("VisualEffect", {
   [2051102] = {
     ChangeColorByChar = true,
     EffectId = 2051102,
-    EffectParam = T.RT_154,
+    EffectParam = T.RT_158,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/Bomu/NS_Machinegun_Bomu_Explode.NS_Machinegun_Bomu_Explode",
     FXPriorityType = 90,
     SoundID = 2051104
@@ -14851,10 +15726,10 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2051103,
-    EffectParam = T.RT_151,
+    EffectParam = T.RT_155,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/Bomu/NS_Machinegun_Bomu_Shoot.NS_Machinegun_Bomu_Shoot",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2051104] = {
     ChangeColorByChar = true,
@@ -14889,7 +15764,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2051202,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_Beizhong_02.NS_weapon_Beizhong_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     SortPriority = 0,
     SoundID = 2050601
   },
@@ -14900,7 +15775,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 2051203,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Machinegun/NS_weapon_Beizhong_02.NS_weapon_Beizhong_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141,
+    PlayLocation = T.RT_142,
     SortPriority = 1,
     SoundID = 2050601
   },
@@ -14963,7 +15838,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 1,
     EffectId = 2060101,
-    EffectParam = T.RT_155,
+    EffectParam = T.RT_159,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Bullet_01.NS_Bow_Bullet_01",
     FXPriorityType = 90,
     PlayLocation = T.RT_62,
@@ -14973,26 +15848,26 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2060102,
-    EffectParam = T.RT_157,
+    EffectParam = T.RT_161,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_OpenFire_Shooting_01.NS_Bow_OpenFire_Shooting_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2060103] = {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2060103,
-    EffectParam = T.RT_157,
+    EffectParam = T.RT_161,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_OpenFire_HeavyShooting_01.NS_Bow_OpenFire_HeavyShooting_01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2060111] = {
     ChangeColorByChar = true,
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 1,
     EffectId = 2060111,
-    EffectParam = T.RT_155,
+    EffectParam = T.RT_159,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Bullet_02.NS_Bow_Bullet_02",
     FXPriorityType = 90,
     PlayLocation = T.RT_62,
@@ -15003,7 +15878,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 1,
     EffectId = 2060112,
-    EffectParam = T.RT_155,
+    EffectParam = T.RT_159,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Bullet_03.NS_Bow_Bullet_03",
     FXPriorityType = 90,
     PlayLocation = T.RT_62,
@@ -15013,10 +15888,10 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2060131,
-    EffectParam = T.RT_157,
+    EffectParam = T.RT_161,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_OpenFire_HeavyShooting_02.NS_Bow_OpenFire_HeavyShooting_02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2060194] = {
     EffectId = 2060194,
@@ -15078,8 +15953,8 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     EffectId = 2060201,
     EffectParam = {
-      Location = T.RT_149,
-      scale = T.RT_158
+      Location = T.RT_153,
+      scale = T.RT_162
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Bullet_04.NS_Bow_Bullet_04",
     FXPriorityType = 90,
@@ -15110,26 +15985,26 @@ return ReadOnly("VisualEffect", {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2060501,
-    EffectParam = T.RT_159,
+    EffectParam = T.RT_163,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Maojiang_Shoot01.NS_Bow_Maojiang_Shoot01",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2060502] = {
     ChangeColorByChar = true,
     DestroyWhenSkillEnds = true,
     EffectId = 2060502,
-    EffectParam = T.RT_159,
+    EffectParam = T.RT_163,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Maojiang_Shoot02.NS_Bow_Maojiang_Shoot02",
     FXPriorityType = 90,
-    PlayLocation = T.RT_141
+    PlayLocation = T.RT_142
   },
   [2060503] = {
     ChangeColorByChar = true,
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 1,
     EffectId = 2060503,
-    EffectParam = T.RT_155,
+    EffectParam = T.RT_159,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Maojiang_Bullet01.NS_Bow_Maojiang_Bullet01",
     FXPriorityType = 90,
     PlayLocation = T.RT_62
@@ -15139,7 +16014,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 1,
     EffectId = 2060504,
-    EffectParam = T.RT_155,
+    EffectParam = T.RT_159,
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Bow/NS_Bow_Maojiang_Bullet02.NS_Bow_Maojiang_Bullet02",
     FXPriorityType = 90,
     PlayLocation = T.RT_62
@@ -15157,7 +16032,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 4200101,
     EffectParam = {
       Life = 0.2,
-      Location = T.RT_214,
+      Location = T.RT_235,
       Rotation = T.RT_93
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Fangzhu/NS_Smg_Fangzhu_Laser_01.NS_Smg_Fangzhu_Laser_01",
@@ -15170,7 +16045,7 @@ return ReadOnly("VisualEffect", {
     EffectId = 4200102,
     EffectParam = {
       Life = 0.2,
-      Location = T.RT_214
+      Location = T.RT_235
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Weapon/Smg/Fangzhu/NS_Smg_Fangzhu_Attack_01.NS_Smg_Fangzhu_Attack_01",
     FXPriorityType = 90,
@@ -15582,7 +16457,7 @@ return ReadOnly("VisualEffect", {
     DeactiveParam = "Deactive",
     DelayDeactiveTime = 1.5,
     EffectId = 20130001,
-    EffectParam = T.RT_143,
+    EffectParam = T.RT_146,
     EffectPath = "/Game/Asset/Effect/Niagara/Roguelike/Rou_20130_bullet.Rou_20130_bullet",
     FXPriorityType = 90,
     SoundID = 21030001
@@ -15592,7 +16467,7 @@ return ReadOnly("VisualEffect", {
     DelayDeactiveTime = 2,
     EffectId = 20131001,
     EffectParam = {
-      Location = T.RT_144,
+      Location = T.RT_147,
       scale = T.RT_80
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Roguelike/Rou_20131_blast.Rou_20131_blast",
@@ -15630,7 +16505,7 @@ return ReadOnly("VisualEffect", {
   },
   [21102091] = {
     EffectId = 21102091,
-    EffectParam = T.RT_170,
+    EffectParam = T.RT_174,
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Baonu/NS_Baonu_Skill02_Attack_01.NS_Baonu_Skill02_Attack_01",
     FXPriorityType = 100,
     PlayLocation = T.RT_11
@@ -15638,7 +16513,7 @@ return ReadOnly("VisualEffect", {
   [21102092] = {
     EffectId = 21102092,
     EffectParam = {
-      Location = T.RT_169,
+      Location = T.RT_173,
       Rotation = {
         0,
         0,
@@ -15702,14 +16577,14 @@ return ReadOnly("VisualEffect", {
   },
   [40101007] = {
     EffectId = 40101007,
-    EffectParam = T.RT_201,
+    EffectParam = T.RT_222,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Paotai_Burst01.NS_Paotai_Burst01",
     FXPriorityType = 90,
     SoundID = 2017
   },
   [40101008] = {
     EffectId = 40101008,
-    EffectParam = T.RT_201,
+    EffectParam = T.RT_222,
     EffectPath = "/Game/Asset/Effect/Niagara/Events/NS_Events_PTIceHit.NS_Events_PTIceHit"
   },
   [40101009] = {
@@ -15717,7 +16592,7 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/NS_Paotai_FireDecal.NS_Paotai_FireDecal"
   },
   [40201001] = {
-    EffectColor = T.RT_203,
+    EffectColor = T.RT_224,
     EffectId = 40201001,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Trigger.NS_WeaponBuff_Trigger",
     FXPriorityType = 99,
@@ -15727,7 +16602,7 @@ return ReadOnly("VisualEffect", {
   [40201002] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
-    EffectColor = T.RT_203,
+    EffectColor = T.RT_224,
     EffectId = 40201002,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Loop.NS_WeaponBuff_Loop",
     FXPriorityType = 99,
@@ -15742,7 +16617,7 @@ return ReadOnly("VisualEffect", {
       1
     },
     EffectId = 40201003,
-    EffectParam = T.RT_204,
+    EffectParam = T.RT_225,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Burst.NS_WeaponBuff_Burst",
     FXPriorityType = 100,
     SoundID = 40201003
@@ -15760,15 +16635,15 @@ return ReadOnly("VisualEffect", {
     SoundID = 40201003
   },
   [40201005] = {
-    EffectColor = T.RT_205,
+    EffectColor = T.RT_226,
     EffectId = 40201005,
-    EffectParam = T.RT_204,
+    EffectParam = T.RT_225,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Burst.NS_WeaponBuff_Burst",
     FXPriorityType = 100,
     SoundID = 40201003
   },
   [40201006] = {
-    EffectColor = T.RT_205,
+    EffectColor = T.RT_226,
     EffectId = 40201006,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Trigger.NS_WeaponBuff_Trigger",
     FXPriorityType = 99,
@@ -15778,7 +16653,7 @@ return ReadOnly("VisualEffect", {
   [40201007] = {
     DeactiveParam = "DeadTime",
     DelayDeactiveTime = 1,
-    EffectColor = T.RT_205,
+    EffectColor = T.RT_226,
     EffectId = 40201007,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Loop.NS_WeaponBuff_Loop",
     FXPriorityType = 99,
@@ -15835,7 +16710,7 @@ return ReadOnly("VisualEffect", {
       1
     },
     EffectId = 40201011,
-    EffectParam = T.RT_204,
+    EffectParam = T.RT_225,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Burst.NS_WeaponBuff_Burst",
     FXPriorityType = 99,
     SoundID = 40201003
@@ -15860,7 +16735,7 @@ return ReadOnly("VisualEffect", {
       1
     },
     EffectId = 40201013,
-    EffectParam = T.RT_204,
+    EffectParam = T.RT_225,
     EffectPath = "/Game/Asset/Effect/Niagara/GamePlay/WeaponBuff/NS_WeaponBuff_Burst.NS_WeaponBuff_Burst",
     FXPriorityType = 99,
     SoundID = 40201003
@@ -15916,27 +16791,27 @@ return ReadOnly("VisualEffect", {
   [304000005] = {
     EffectId = 304000005,
     EffectParam = {
-      Location = T.RT_144,
-      scale = T.RT_142
+      Location = T.RT_147,
+      scale = T.RT_143
     },
     EffectPath = "/Game/Asset/Effect/Niagara/Player/Xibi/NS_Xibi_Skill02_Ball.NS_Xibi_Skill02_Ball",
     PlayLocation = T.RT_62
   },
   [304000006] = {
     EffectId = 304000006,
-    EffectParam = T.RT_181,
+    EffectParam = T.RT_185,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Temple/NS_hitball_temple03.NS_hitball_temple03",
     PlayLocation = T.RT_62
   },
   [304000007] = {
     EffectId = 304000007,
-    EffectParam = T.RT_181,
+    EffectParam = T.RT_185,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Temple/NS_hitball_temple01.NS_hitball_temple01",
     PlayLocation = T.RT_62
   },
   [304000008] = {
     EffectId = 304000008,
-    EffectParam = T.RT_181,
+    EffectParam = T.RT_185,
     EffectPath = "/Game/Asset/Effect/Niagara/Scene/Temple/NS_hitball_temple02.NS_hitball_temple02",
     PlayLocation = T.RT_62
   },
@@ -16007,7 +16882,7 @@ return ReadOnly("VisualEffect", {
   },
   [600000301] = {
     EffectId = 600000301,
-    EffectParam = T.RT_220,
+    EffectParam = T.RT_241,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Poison_AOE.NS_Poison_AOE",
     FXPriorityType = 80,
     NotFollowRotation = true
@@ -16035,7 +16910,7 @@ return ReadOnly("VisualEffect", {
   },
   [600000405] = {
     EffectId = 600000405,
-    EffectParam = T.RT_165,
+    EffectParam = T.RT_169,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Strong_Thunder_Warning.NS_Strong_Thunder_Warning",
     FXPriorityType = 80,
     NotFollowRotation = true,
@@ -16190,7 +17065,8 @@ return ReadOnly("VisualEffect", {
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Strong_Empower_Aura.NS_Strong_Empower_Aura",
     FXPriorityType = 90,
     NotFollowRotation = true,
-    PlayLocation = T.RT_11
+    PlayLocation = T.RT_11,
+    SoundID = 600001501
   },
   [600001502] = {
     EffectId = 600001502,
@@ -16202,12 +17078,14 @@ return ReadOnly("VisualEffect", {
     EffectId = 600001601,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Strong_Shred_Absorb.NS_Strong_Shred_Absorb",
     FXPriorityType = 90,
-    NotFollowRotation = true
+    NotFollowRotation = true,
+    SoundID = 600001601
   },
   [600001602] = {
     EffectId = 600001602,
     EffectPath = "/Game/Asset/Effect/Niagara/Monster/A_Common/NS_Strong_Shred_Explode.NS_Strong_Shred_Explode",
-    FXPriorityType = 80
+    FXPriorityType = 80,
+    SoundID = 600001602
   },
   [600001603] = {
     EffectId = 600001603,

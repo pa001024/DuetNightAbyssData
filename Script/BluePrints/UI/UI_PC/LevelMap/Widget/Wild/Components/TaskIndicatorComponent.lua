@@ -19,6 +19,7 @@ function Component:RemoveComponentEvent()
 end
 
 function Component:ClearData()
+  self.TaskAreaClassRequest = (self.TaskAreaClassRequest or 0) + 1
   if self.TaskArea then
     for _, area in pairs(self.TaskArea) do
       area:RemoveFromParent()
@@ -53,14 +54,17 @@ function Component:OnScaleChange_Component(Percent)
     local ConstIndicatorScale = 0.5
     for k, v in pairs(self.IndicatorWidgets) do
       local LocationData = self.IndicatorLocations:FindRef(k)
-      local UIPos = self:TransformWorldLocToUILoc(LocationData.X, LocationData.Y)
-      if IsValid(v) and nil ~= LocationData then
-        v:SetRenderTranslation(UIPos)
-        if v.Img_Point and v.Img_Point.Visibility == UE4.ESlateVisibility.Collapsed then
-          v:SetRenderScale(FVector2D(ConstIndicatorScale, ConstIndicatorScale) * self.MapScale)
+      local UIPos
+      if LocationData then
+        UIPos = self:TransformWorldLocToUILoc(LocationData.X, LocationData.Y)
+        if IsValid(v) then
+          v:SetRenderTranslation(UIPos)
+          if v.Img_Point and v.Img_Point.Visibility == UE4.ESlateVisibility.Collapsed then
+            v:SetRenderScale(FVector2D(ConstIndicatorScale, ConstIndicatorScale) * self.MapScale)
+          end
         end
       end
-      if IsValid(self.SelectWidgetTable[k]) then
+      if IsValid(self.SelectWidgetTable[k]) and UIPos then
         self.SelectWidgetTable[k]:SetRenderTranslation(UIPos)
       end
     end
@@ -274,7 +278,8 @@ function Component:AddTaskMiniMapIndicator(InUIName, Widget)
     return
   end
   local TargetPointKey, TargetActorKey
-  local IsNpcIndicator = IndicatorUI.GuideInfoCache.PointType == "N" or IndicatorUI.GuideInfoCache.PointType == "Npc" or IndicatorUI.GuideInfoCache.PointType == "NpcBubble"
+  local IsNpcBubbleIndicator = IndicatorUI.GuideInfoCache.PointType == "NpcBubble"
+  local IsNpcIndicator = IndicatorUI.GuideInfoCache.PointType == "N" or IndicatorUI.GuideInfoCache.PointType == "Npc" or IsNpcBubbleIndicator
   if IndicatorUI.GuideInfoCache and IndicatorUI.GuideInfoCache.PointName then
     TargetPointKey = IndicatorUI.GuideInfoCache.PointName
   end
@@ -282,7 +287,9 @@ function Component:AddTaskMiniMapIndicator(InUIName, Widget)
   if IndicatorUI.GuideInfoCache and IndicatorUI.GuideInfoCache.PointOrStaticCreatorName then
     PointOrStaticKey = IndicatorUI.GuideInfoCache.PointOrStaticCreatorName
   end
-  if nil == GuidePointLocData[TargetPointKey] and nil ~= PointOrStaticKey then
+  if IsNpcBubbleIndicator and nil ~= PointOrStaticKey then
+    TargetPointKey = PointOrStaticKey
+  elseif nil == GuidePointLocData[TargetPointKey] and nil ~= PointOrStaticKey then
     TargetPointKey = PointOrStaticKey
   end
   if IndicatorUI.IsInTaskRegion == false and IndicatorUI.SmartGuidePointInfo and IndicatorUI.SmartGuidePointInfo[2] then
@@ -302,7 +309,7 @@ function Component:AddTaskMiniMapIndicator(InUIName, Widget)
     R = 0
   }
   local TargetActor
-  if IsNpcIndicator then
+  if IsNpcIndicator and false == IsNpcBubbleIndicator then
     TargetActor = self.GameState.NpcCharacterMap:Find(tonumber(IndicatorUI.GuideInfoCache.PointName))
     if nil == TargetActor then
       TargetActor = self:TryToFindGuidePointTarget(TargetPointKey)
@@ -1726,6 +1733,7 @@ function Component:ShowQuestDetailInRegionMap(InQuestChainId)
     self.MapTipsWidget.Text_Title:SetText(GText(Info.QuestDescription))
   end
   self.MapTipsWidget.Text_Desc:SetText(GText(Info.QuestDeatil))
+  self:TrySetSTLDetailForMapTipsWidget(CurTrackingQuestChaindId, TrackingQuestId)
   self.MapTipsWidget.Text_TaskContent:SetText(GText("UI_QUEST_CONTENT"))
   self.MapTipsWidget.Text_TaskRewards:SetText(GText("UI_QUEST_REWARDS"))
   local Icon
@@ -1773,6 +1781,34 @@ function Component:ShowQuestDetailInRegionMap(InQuestChainId)
   end
   self:OnPanelOpen(4)
   AudioManager(self):PlayUISound(self, "event:/ui/common/map_click_level", nil, nil)
+end
+
+function Component:TrySetSTLDetailForMapTipsWidget(InQuestChain, InQuestId)
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar then
+    return
+  end
+  if Avatar.InSpecialQuest and ClientEventUtils:GetCurrentEvent() and ClientEventUtils:GetCurrentEvent().PreQuestChainId and (not (InQuestChain == ClientEventUtils:GetCurrentEvent().PreQuestChainId and Avatar.QuestChains[InQuestChain]) or InQuestId ~= Avatar.QuestChains[InQuestChain].DoingQuestId) then
+    return
+  end
+  local QuestExtraInfo = TaskUtils:GetQuestExtraInfo(InQuestChain, InQuestId)
+  if not QuestExtraInfo or IsEmptyTable(QuestExtraInfo) then
+    return
+  end
+  local NewDetail, NewDescription
+  for _, Data in pairs(QuestExtraInfo) do
+    if Data.Node and Data.Node.Type == "UpdateTaskBarAndTaskMainNode" and 0 == Data.SubTaskIndex and 0 == Data.CurNode then
+      NewDetail = Data.Detail
+      NewDescription = Data.Description
+      break
+    end
+  end
+  if NewDetail and "" ~= NewDetail then
+    self.MapTipsWidget.Text_Desc:SetText(GText(NewDetail))
+  end
+  if NewDescription and "" ~= NewDescription then
+    self.MapTipsWidget.Text_Title:SetText(GText(NewDescription) .. TaskUtils:GetQuestCountExtraInfoString(InQuestChain, InQuestId))
+  end
 end
 
 function Component:OnSpecialSideTaskGuidePointTrackClick()
@@ -1839,15 +1875,18 @@ function Component:OnGuidePointUnHover(InName)
   end
 end
 
-function Component:InitTaskArea()
+function Component:BuildTaskAreaByClass(TaskIndicatorBaseClass, OnComplete)
   local uiManager = UIManager(self)
-  local Result = uiManager:GetAllUINameByBPClass(UE4.UClass.Load(UIConst.TASKINDICATORUIBASE))
+  local Result = uiManager:GetAllUINameByBPClass(TaskIndicatorBaseClass)
   for i = 1, Result:Length() do
     local UIName = Result:GetRef(i)
     local UIObj = uiManager:GetUIObj(UIName)
     if UIObj.TargetAreaName then
       local TargetArea = self.GameState.QuestArea[UIObj.TargetAreaName]
       if not TargetArea then
+        if OnComplete then
+          OnComplete()
+        end
         return
       end
       local pos = TargetArea:K2_GetActorLocation()
@@ -1859,6 +1898,35 @@ function Component:InitTaskArea()
       table.insert(self.TaskArea, area)
     end
   end
+  if OnComplete then
+    OnComplete()
+  end
+end
+
+function Component:InitTaskArea(OnComplete)
+  self.TaskAreaClassRequest = (self.TaskAreaClassRequest or 0) + 1
+  local Request = self.TaskAreaClassRequest
+  local AssetPath = UIConst.TASKINDICATORUIBASE
+  local LoadedClass = UE4.UResourceLibrary.FindClass(self, AssetPath)
+  if LoadedClass then
+    self:BuildTaskAreaByClass(LoadedClass, OnComplete)
+    return
+  end
+  UE4.UResourceLibrary.LoadClassAsync(self, AssetPath, {
+    self,
+    function(_, LoadedAsyncClass)
+      if not IsValid(self) or self.TaskAreaClassRequest ~= Request then
+        return
+      end
+      if not LoadedAsyncClass then
+        if OnComplete then
+          OnComplete()
+        end
+        return
+      end
+      self:BuildTaskAreaByClass(LoadedAsyncClass, OnComplete)
+    end
+  })
 end
 
 function Component:CreateDynamicRegionMapGuidPointIndicator(InName)

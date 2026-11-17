@@ -18,7 +18,8 @@ return ReadOnly("GoodsToBattlePass", {
     [100010] = "RANK2",
     [100011] = "RANK2",
     [100012] = "RANK2",
-    [100013] = "RANK2"
+    [100013] = "RANK2",
+    [100014] = "RANK2"
   },
   ["com.hero.dna.Pay_BattlePassRank2to3"] = {
     [100001] = "RANK2_UPGRADE_RANK3",
@@ -33,7 +34,8 @@ return ReadOnly("GoodsToBattlePass", {
     [100010] = "RANK2_UPGRADE_RANK3",
     [100011] = "RANK2_UPGRADE_RANK3",
     [100012] = "RANK2_UPGRADE_RANK3",
-    [100013] = "RANK2_UPGRADE_RANK3"
+    [100013] = "RANK2_UPGRADE_RANK3",
+    [100014] = "RANK2_UPGRADE_RANK3"
   },
   ["com.hero.dna.Pay_BattlePassRank3"] = {
     [100001] = "RANK3",
@@ -48,6 +50,7 @@ return ReadOnly("GoodsToBattlePass", {
     [100010] = "RANK3",
     [100011] = "RANK3",
     [100012] = "RANK3",
-    [100013] = "RANK3"
+    [100013] = "RANK3",
+    [100014] = "RANK3"
   }
 })

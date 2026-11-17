@@ -1262,7 +1262,7 @@
         "id": 2000063,
         "type": "Drop",
         "name": "Silvercandle Hymn (Ⅶ)",
-        "text": "Ⅶ. The Proclamation of Vengeance\n \n Dis Galea returned into the snowbound wilderness.\n \n Words forsook him; darkness veiled his sight without end.\n \n In silence he recalled his brother's face.\n \n Had he yet trod the sacred halls of Elysium,\n \n He would have cried aloud the names of the Great Nine,\n \n Entreating the power that guides the fallen home.\n \n But blind faith was long renounced, the idols cast down,\n \n And death itself bore witness: the gods were gone.\n \n So the host kept silence, and with Dis Galea they mourned wordlessly.\n \n The soldiers, wrath bound in silence, awaited his command.\n \n The frozen earth trembled beneath his wrath.\n \n Three days and three nights his silence endured.\n \n The host waited, and waited still — for their lord to call forth vengeance, to cast the demons into dust.\n \n At last he spoke, slow and measured: \"Leave these snows. Let us bide our time.\n \n The Charon are indeed our foes; yet more loathsome still is our own frailty.\n \n The demons bear no Solarian virtue. They wield their strength in wanton excess.\n \n Then must we forge a strength redoubled, to cast them down and bind them fast in chains.\n \n Better to gather strength, to lie low in wait for a just vengeance,\n \n Than to squander rage to our common ruin.\"",
+        "text": "Ⅶ. The Proclamation of Vengeance\n \nDis Galea returned into the snowbound wilderness.\n \nWords forsook him; darkness veiled his sight without end.\n \nIn silence he recalled his brother's face.\n \nHad he yet trod the sacred halls of Elysium,\n \nHe would have cried aloud the names of the Great Nine,\n \nEntreating the power that guides the fallen home.\n \nBut blind faith was long renounced, the idols cast down,\n \nAnd death itself bore witness: the gods were gone.\n \nSo the host kept silence, and with Dis Galea they mourned wordlessly.\n \nThe soldiers, wrath bound in silence, awaited his command.\n \nThe frozen earth trembled beneath his wrath.\n \nThree days and three nights his silence endured.\n \nThe host waited, and waited still — for their lord to call forth vengeance, to cast the demons into dust.\n \nAt last he spoke, slow and measured: \"Leave these snows. Let us bide our time.\n \nThe Charon are indeed our foes; yet more loathsome still is our own frailty.\n \nThe demons bear no Solarian virtue. They wield their strength in wanton excess.\n \nThen must we forge a strength redoubled, to cast them down and bind them fast in chains.\n \nBetter to gather strength, to lie low in wait for a just vengeance,\n \nThan to squander rage to our common ruin.",
         "srId": 101701,
         "pos": [
           -27242,
@@ -2816,6 +2816,32 @@
           16968,
           17918
         ]
+      }
+    ]
+  },
+  {
+    "id": 1142,
+    "name": "Canticle of the Great Nine (Excerpt)",
+    "desc": "《九神颂歌·节选》描述，【待包装】",
+    "icon": "T_Read_01",
+    "res": [
+      {
+        "id": 2000140,
+        "type": "Read",
+        "text": "Golden roots embrace the earth; Saeculum writes eternity's chronicle.\nLife buds upon the branches; the Primordial Deity watches over the first light of all things.\n\nRed flames light the road ahead; Aegis reads aloud a proclamation of the future.\nAt time's end, the Deity of the Future keeps vigil and bows in greeting to tomorrow.\n\nStars wheels beneath the deep-blue veil of night; Meteoron inscribes the laws of the heavens.\nTeaching the ways of nature and philosophy, the Deity of the Stars ordains laws in the celestial depths.\n\nBlue-green waters wash away pain; Pneuma bids the shadow of death farewell.\nWaters of comfort and healing flow; the Deity of Health keeps mortals safe and well.\n\nThe bright sun hangs high above the mortal world; Adytum guides us in morality and faith.\nLight floods the heart's shadowed valleys; the Deity of Light shows the lost their way.\n\nAn amber shadow passes through streets and lanes; Drachma sets the measure of prosperity.\nTrade flows beneath the town's lamps; the Deity of Wealth brings abundance to its lamplit streets.\n\nA green wind turns the pages of all things; Logos writes, kindling inspiration.\nArt and creation flourish with the wind; the Deity of Insight turns the heart's voice into verses.\n\nViolet lightning tempers a great steel hammer; Dioptra forges the bones of machines.\nArtisans' hammers ring like peals of thunder; the Deity of Craft makes gears and stars sing as one.\n\nHigh above the mortal world, the silver moon gazes down; Fusa weaves the threads of fate.\n<H>The last deity to manifest watches over all beings; the Deity of Fate lets none wander in confusion.</>\n\nO Great Nine, may your names be sung through ages untold,\nAnd may we never lose our way in this mortal world."
+      }
+    ]
+  },
+  {
+    "id": 1143,
+    "name": "A General Treatise on Dreamweaving Rituals: Chapter 1",
+    "desc": "《筑梦仪式通论·第一章》描述，【待包装】",
+    "icon": "T_Read_01",
+    "res": [
+      {
+        "id": 2000141,
+        "type": "Read",
+        "text": "The dreamweaving ritual is the fundamental rite through which dreamweavers of Elysium enter the realm of dreams and practise dream magic. They do so using music or song, with the permission of Fusa, deity of fate.\nPractitioners must understand that music and song are more than mere accompaniment: they are the conduits that carry a dreamweaver's will and magic into dreams. The ritual's success or failure depends on the dreamweaver's command of music, their sensitivity to dreams and the stability of their own soul.\n\nDreamweaving rituals are divided into three tiers according to the dreamweaver's level of ability.\n\nBasic Dreamweaving Ritual: Dream Observation.\nThe basic ritual allows dreamweavers to enter and observe the dreams of others. At this tier, the guiding principle is to \"enter a dream without disturbing it\": practitioners may only watch its scenes unfold, without interfering with the people or events within it. Apprentices should first learn to keep their own music steady, lest they lose themselves in another person's dream visions.\n\nIntermediate Dreamweaving Ritual: Dream Weaving.\nThe intermediate ritual allows dreamweavers to weave and alter dreams for others. At this stage, dreamweavers can use music to guide dream imagery and reshape the structure of dreams, but must still adhere to the ethics of dreamweaving and remain within the limits prescribed for the ritual. <H>Those who master the intermediate dreamweaving ritual are eligible to become specialised priests known as \"Chanters\".</> The title of Chanter denotes not merely a dreamweaver's rank, but a duty to listen to, guide and guard dreams.\n\nAdvanced Dreamweaving Ritual: Shared Dreams and Divine Revelation.\nThe advanced ritual allows a dreamweaver to weave a single dream for several people at once, connecting all participants' souls within that shared dream so that they may hear divine teachings and revelations. This ritual places exceptional demands on a dreamweaver's musical magic and their soul's ability to bear the strain, and only a very few can preside over it. Practitioners must not attempt it without authorisation; any involvement in an advanced ritual requires rigorous screening and supervision.\n\nThus, dreamweaving rituals are organised into three tiers, progressing from observation to weaving and then to shared dreams. Each tier has its own permitted practices. Apprentices must progress through their training one tier at a time and never perform rituals above their tier."
       }
     ]
   }

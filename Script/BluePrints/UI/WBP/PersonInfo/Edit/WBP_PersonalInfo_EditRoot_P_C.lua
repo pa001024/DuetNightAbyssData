@@ -2,10 +2,7 @@ require("UnLua")
 local PersonInfoCustomEditPageController = require("BluePrints.UI.WBP.PersonInfo.Edit.PersonInfo_CustomEditPageController")
 local PersonInfoCustomEditMainPageBase = require("BluePrints.UI.WBP.PersonInfo.Edit.PersonInfo_CustomEditMainPageBase")
 local CommonUtils = require("Utils.CommonUtils")
-local M = Class({
-  "BluePrints.UI.BP_UIState_C",
-  "BluePrints.UI.WBP.PersonInfo.Edit.PersonInfo_CustomEditMainPageBase"
-})
+local M = Class("BluePrints.UI.WBP.PersonInfo.Edit.PersonInfo_CustomEditMainPageBase")
 M._components = {
   "BluePrints.UI.WBP.PersonInfo.Edit.PersonInfo_CustomEditPointerInputComponent",
   "BluePrints.UI.WBP.PersonInfo.Base.PersonInfoCameraRoamComponent",
@@ -276,10 +273,6 @@ function M:_ResumeEditPreviewCameraControl()
   if self.ActorController.ViewTarget then
     self.ActorController:ViewTarget()
   end
-end
-
-function M:EMDestruct()
-  self.Super.EMDestruct(self)
 end
 
 AssembleComponents(M)

@@ -174492,7 +174492,7 @@ LookAt{LookAtDescription{"250006:n(100001)"}}
   },
   {
     MinKey = 12070547,
-    MaxKey = 20000513,
+    MaxKey = 12080111,
     Loader = function()
       return {
         [12070547] = {
@@ -175889,6 +175889,4103 @@ LookAt{LookAtDescription{"250006:n(100001)"}}
           NextDialogue = 12070694,
           SpeakNpcId = 260028
         },
+        [12080000] = {
+          Content = "“极光号”列车劫案发生前144小时，在神弃者同盟潜伏于暗处的獠牙露出之前——",
+          DialogueId = 12080000,
+          GUID = "1E3DB300",
+          NextDialogue = 12080001
+        },
+        [12080001] = {
+          Content = "地下锻铁厂，杰克的牌局上，场内的气氛已至高点。",
+          ContentFR = "Aux Installations de forge, autour de la table de jeu de Monsieur Jack, l’ambiance était à son comble.",
+          DialogueId = 12080001,
+          GUID = "1E3DB32A"
+        },
+        [12080100] = {
+          Content = "加注啊，卡诺师傅，这把牌不错！",
+          ContentFR = "Relancez, maître Carnot ! Vous avez une sacrée bonne main !",
+          DialogueId = 12080100,
+          GUID = "1E3DC368",
+          NextDialogue = 12080101,
+          SpeakNpcId = 270009
+        },
+        [12080101] = {
+          Content = "铁砧上可敲不出金币，就算你把那修理锤抡生风了，能抡出三俩个铜板吗？这可是顺风翻盘的大好机会！",
+          ContentFR = "Ce n’est pas sur une enclume que tu vas forger des pièces ! Tu peux bien agiter ton marteau de réparation jusqu’à t’en arracher le bras, ça ne fera pas tomber trois sous ! Là, t’as une occasion en or de renverser la partie !",
+          DialogueId = 12080101,
+          GUID = "1E3DC392",
+          NextDialogue = 12080102,
+          SpeakNpcId = 270010
+        },
+        [12080102] = {
+          Content = "就是啊，现在不赶快抓住机会，下半生还得继续当牛做马！",
+          ContentFR = "Exactement ! Si tu ne saisis pas ta chance maintenant, tu passeras le restant de tes jours à trimer comme une bête !",
+          DialogueId = 12080102,
+          GUID = "1E3DC3BC",
+          NextDialogue = 12080103,
+          SpeakNpcId = 270009
+        },
+        [12080103] = {
+          Content = "能安静点吗……你们这样，让我没法集中精神思考……",
+          ContentFR = "Vous pourriez vous taire un peu... ? Avec tout ce bruit, je n’arrive pas à réfléchir...",
+          DialogueId = 12080103,
+          GUID = "1E3DC3E6",
+          NextDialogue = 12080104,
+          SpeakNpcId = 270003
+        },
+        [12080104] = {
+          Content = "急死我了，还在等什么啊，这可是一张J和一张K，绝佳的赢面，赶紧把你的筹码全推上前！",
+          ContentFR = "Tu vas me rendre dingue ! Qu’est-ce que t’attends encore ? Un valet et un roi, t’as toutes les chances de gagner ! Allez, pousse tous tes jetons !",
+          DialogueId = 12080104,
+          GUID = "1E3DC410",
+          NextDialogue = 12080105,
+          SpeakNpcId = 270010
+        },
+        [12080105] = {
+          Content = "……",
+          ContentFR = "...",
+          DialogueId = 12080105,
+          GUID = "1E3DC43A",
+          NextDialogue = 12080106,
+          SpeakNpcId = 270003
+        },
+        [12080106] = {
+          Content = "我、我不跟了……",
+          ContentFR = "J-Je me couche...",
+          DialogueId = 12080106,
+          GUID = "1E3DC464",
+          NextDialogue = 12080107,
+          SpeakNpcId = 270003
+        },
+        [12080107] = {
+          Content = "嘘————",
+          ContentFR = "Bouh——",
+          DialogueId = 12080107,
+          GUID = "1E3DC48E",
+          NextDialogue = 12080108,
+          SpeakNpcName = "UI_Npc_Name_Gambler"
+        },
+        [12080108] = {
+          Content = "打了一晚上牌，铜板没出几个，怕这怕那的，搁这儿浪费你爷爷时间呢！缺钱还不敢赌，那就别来我们的牌局啊！",
+          ContentFR = "Ça fait toute la nuit qu’on joue et t’as presque rien misé ! T’as peur de tout, tu nous fais perdre notre temps ! Si t’as besoin d’argent mais pas les tripes pour parier, viens pas jouer avec nous !",
+          DialogueId = 12080108,
+          GUID = "1E3DC4B8",
+          NextDialogue = 12080109,
+          SpeakNpcName = "UI_Npc_Name_Gambler"
+        },
+        [12080109] = {
+          Content = "锻铁厂的工人连这点血性都没有，活该怂一辈子。没劲，散了散了。",
+          ContentFR = "Même les ouvriers des Installations de forge n’ont pas plus de cran que ça ? Pas étonnant que tu restes un trouillard toute ta vie. Allez, ça suffit, on se tire.",
+          DialogueId = 12080109,
+          GUID = "1E3DC4E2",
+          NextDialogue = 12080110,
+          SpeakNpcName = "UI_Npc_Name_Gambler"
+        },
+        [12080110] = {
+          Content = "好无聊的做局手法，也就是这些冰湖城的乡巴佬还会上当受骗。唉，都把我看困了～",
+          ContentFR = "Quelle arnaque grossière... Il n’y a vraiment que ces péquenauds de Givrelac pour tomber dans le panneau. Pff... rien que de regarder, ça me donne envie de dormir~",
+          DialogueId = 12080110,
+          GUID = "1E3DC50C",
+          NextDialogue = 12080111,
+          SpeakNpcId = 270001
+        },
+        [12080111] = {
+          Content = "喏，目标就是这个人，卡诺，在地下锻铁厂干了二十年的老师傅。",
+          ContentFR = "Là. Notre cible, c’est lui : Carnot. Un ouvrier chevronné qui travaille aux Installations de forge depuis vingt ans.",
+          DialogueId = 12080111,
+          GUID = "1E3DC536",
+          NextDialogue = 12080112,
+          SpeakNpcId = 270002
+        }
+      }
+    end
+  },
+  {
+    MinKey = 12080112,
+    MaxKey = 12081006,
+    Loader = function()
+      return {
+        [12080112] = {
+          Content = "根据先前探子打探到的消息，他是个老实人，最近急需一大笔钱，适合发展成我们的合作对象。",
+          ContentFR = "D’après ce que nos éclaireurs ont appris, c’est un homme honnête qui a besoin de toute urgence d’une grosse somme d’argent. Il ferait un bon collaborateur.",
+          DialogueId = 12080112,
+          GUID = "1E3DC560",
+          NextDialogue = 12080113,
+          SpeakNpcId = 270002
+        },
+        [12080113] = {
+          Content = "不过也有些小缺点，工人们都说他人有点迂腐，做事不知道变通。你怎么看？",
+          ContentFR = "Il a quand même quelques défauts. Les ouvriers disent qu’il est plutôt rigide et incapable de s’adapter. T’en penses quoi ?",
+          DialogueId = 12080113,
+          GUID = "1E3DC58A",
+          NextDialogue = 12080114,
+          SpeakNpcId = 270002
+        },
+        [12080114] = {
+          Content = "呵呵，典型的老好人，没什么胆量。这种人我见得多了。",
+          ContentFR = "Héhé... Le brave type par excellence, sans le moindre cran. J’en ai vu des tas comme lui.",
+          DialogueId = 12080114,
+          GUID = "1E3DC5B4",
+          NextDialogue = 12080115,
+          SpeakNpcId = 270001
+        },
+        [12080115] = {
+          Content = "他们呀，只会跪在那些索拉老爷脚下摇着尾巴，从老爷的手指缝里讨一点面包屑吃，被踹了都闷着嘴巴听不到半句汪声，成不了大事。",
+          ContentFR = "Tout ce qu’ils savent faire, c’est ramper aux pieds de leurs maîtres Solariens en remuant la queue, dans l’espoir de récupérer quelques miettes tombées de leur table. Même quand on leur donne un coup de pied, ils encaissent sans laisser échapper le moindre jappement. Avec ça, ils n’accompliront jamais rien de grand.",
+          DialogueId = 12080115,
+          GUID = "1E3DC5DE",
+          NextDialogue = 12080116,
+          SpeakNpcId = 270001
+        },
+        [12080116] = {
+          Content = "那也没办法。这百花车站能出入管理区的高级技工没几个，穷得揭不开锅的更是只有他一个。",
+          ContentFR = "On n’a pas vraiment le choix. À la Gare des Cent-Fleurs, il n’y a pas beaucoup de techniciens qualifiés autorisés à entrer et sortir de la zone sous contrôle. Et parmi eux, c’est le seul qui soit dans la dèche à ce point.",
+          DialogueId = 12080116,
+          GUID = "1E3DC608",
+          NextDialogue = 12080117,
+          SpeakNpcId = 270002
+        },
+        [12080117] = {
+          Content = "别挑三拣四了，我的姑奶奶，任务时间有限，我们还有别的事情要打探呢。",
+          ContentFR = "Arrête de faire la difficile. On n’a pas beaucoup de temps pour cette mission et il nous reste encore d’autres renseignements à obtenir.",
+          DialogueId = 12080117,
+          GUID = "1E3DC632",
+          NextDialogue = 12080118,
+          SpeakNpcId = 270002
+        },
+        [12080118] = {
+          Content = "别误会，我好像没说不行吧？",
+          ContentFR = "Ne va pas te faire des idées. Je n’ai jamais dit qu’il ne ferait pas l’affaire, si ?",
+          DialogueId = 12080118,
+          GUID = "1E3DC65C",
+          NextDialogue = 12080119,
+          SpeakNpcId = 270001
+        },
+        [12080119] = {
+          Content = "我呀，最喜欢和这些“好人”打交道了～",
+          ContentFR = "Moi, j’adore traiter avec ce genre de « braves gens »~",
+          DialogueId = 12080119,
+          GUID = "1E3DC686",
+          NextDialogue = 12080120,
+          SpeakNpcId = 270001
+        },
+        [12080120] = {
+          Content = "虽然他们软弱的膝盖总是一次次地跪下，给我们的同胞带来苦难。但另一方面，只要掌握住了这些好人的软肋，他们又能成为最亲切、最不会背叛你的帮手。",
+          ContentFR = "Leurs genoux trop mous finissent toujours par plier, encore et encore, et ce sont nos frères qui en paient le prix. Mais d’un autre côté... une fois qu’on tient le point faible de ces braves gens, ils deviennent les alliés les plus dociles et les moins susceptibles de vous trahir.",
+          DialogueId = 12080120,
+          GUID = "1E3DC6B0",
+          NextDialogue = 12080121,
+          SpeakNpcId = 270001
+        },
+        [12080121] = {
+          Content = "只要我们花点时间，打探出他的软肋是什么～",
+          ContentFR = "Il suffit donc de prendre un peu de temps pour découvrir où se trouve son point faible~",
+          DialogueId = 12080121,
+          GUID = "1E3DC6DA",
+          NextDialogue = 12080122,
+          SpeakNpcId = 270001
+        },
+        [12080122] = {
+          Content = "……差不多得了吧，你确定我们要在这种单手就能摁死的小角色身上浪费时间吗？",
+          ContentFR = "... Tu vas pas un peu loin ? Tu veux vraiment qu’on perde notre temps sur un minable qu’on pourrait écraser d’une seule main ?",
+          DialogueId = 12080122,
+          GUID = "1E3DC704",
+          NextDialogue = 12080123,
+          SpeakNpcId = 270002
+        },
+        [12080123] = {
+          Content = "哈洛吉，出来之前，我好像交代过不要贸然行事吧？不要让我说第二遍。",
+          ContentFR = "Halogi. Avant de venir ici, il me semble t’avoir dit de ne rien faire d’irréfléchi, non ? Ne m’oblige pas à le répéter.",
+          DialogueId = 12080123,
+          GUID = "1E3DC72E",
+          NextDialogue = 12080124,
+          SpeakNpcId = 270001
+        },
+        [12080124] = {
+          Content = "需要我提醒你吗？前几天大摇大摆潜入车站惊动帝国的狗官员，害得我们只能乔装打扮挤在这阴沟里的罪魁祸首，可是你的手下。",
+          ContentFR = "Besoin que je te rafraîchisse la mémoire ? Ceux qui ont infiltré la gare sans la moindre discrétion il y a quelques jours, alerté les chiens de l’Empire et nous ont forcés à nous déguiser pour nous entasser dans ce trou à rats... c’étaient tes hommes.",
+          DialogueId = 12080124,
+          GUID = "1E3DC758",
+          NextDialogue = 12080125,
+          SpeakNpcId = 270001
+        },
+        [12080125] = {
+          Content = "前些日子还有个蠢货，贸然跑去和连底细都摸不清楚的炼金院改造体合作，结果被对方反过来下套，害得同盟在科赛托斯省的布局元气大伤———好巧哦！怎么也是你的手下。",
+          ContentFR = "Et il n’y a pas si longtemps, un autre imbécile est allé proposer une coopération à un sujet modifié par l’Académie d’Alchimie sans même savoir à qui il avait affaire. Résultat : il s’est fait piéger à son tour et a porté un coup terrible à tout le dispositif des Déchus dans la Région de Cocytus— Quelle coïncidence ! Lui aussi était sous tes ordres.",
+          DialogueId = 12080125,
+          GUID = "1E3DC782",
+          NextDialogue = 12080126,
+          SpeakNpcId = 270001
+        },
+        [12080126] = {
+          Content = "长长记性吧，伙计。这次的事再搞砸，你怕是要没职可降了！",
+          ContentFR = "Tâche de retenir la leçon, mon cher. Si tu rates encore cette opération, il ne te restera bientôt même plus de grade à perdre !",
+          DialogueId = 12080126,
+          GUID = "1E3DC7AC",
+          NextDialogue = 12080127,
+          SpeakNpcId = 270001
+        },
+        [12080127] = {
+          Content = "南方那边捷报连连，结果到北方来，堂堂一位“信使”和一名“渡鸦”连件炸火车站的小事都做不好。上头会怎么想？",
+          ContentFR = "Le Sud enchaîne les victoires, et pendant ce temps, ici, dans le Nord, un « Messager » et un « Corvin » ne sont même pas fichus de faire sauter une gare. À ton avis, qu’est-ce que les supérieurs vont en penser ?",
+          DialogueId = 12080127,
+          GUID = "1E3DC7D6",
+          NextDialogue = 12080128,
+          SpeakNpcId = 270001
+        },
+        [12080128] = {
+          Content = "啊，真是令人烦躁！帝国那些无能狂吠的官员，还有那些秃鹫一样挥之不去的守卫，迟早有一天，我要把他们通通杀光！",
+          ContentFR = "Ah, ça me rend dingue ! Ces incapables de fonctionnaires impériaux qui ne savent qu’aboyer, et ces gardes qui nous collent aux basques comme des vautours... Un jour, je les massacrerai tous jusqu’au dernier !",
+          DialogueId = 12080128,
+          GUID = "1E3DC800",
+          NextDialogue = 12080129,
+          SpeakNpcId = 270002
+        },
+        [12080129] = {
+          Content = "收收你那疯狗性子。走吧，我们现在还需要更多情报。",
+          ContentFR = "Calme un peu tes instincts de chien enragé. Viens. Il nous faut encore davantage de renseignements.",
+          DialogueId = 12080129,
+          GUID = "1E3DC82A",
+          SpeakNpcId = 270001
+        },
+        [12080200] = {
+          Content = "开始调查，对吧？所以计划是什么？",
+          ContentFR = "On commence l’enquête, c’est ça ? Alors, c’est quoi le plan ?",
+          DialogueId = 12080200,
+          Duration = 5,
+          GUID = "1E3DD3D0",
+          HeadIconType = "Special",
+          NextDialogue = 12080201,
+          PortraitFacialType = "Haluoji_Angry",
+          SpeakNpcId = 270002
+        },
+        [12080201] = {
+          Content = "跟着我来就对了～",
+          ContentFR = "Contente-toi de me suivre~",
+          DialogueId = 12080201,
+          Duration = 3,
+          GUID = "1E3DD3FA",
+          HeadIconType = "Special",
+          NextDialogue = 12080202,
+          PortraitFacialType = "KajiaNew_Happy",
+          SpeakNpcId = 270001
+        },
+        [12080202] = {
+          Content = "喂，等等，你在往哪个方向走！",
+          ContentFR = "Hé, attends ! Mais où est-ce que tu vas ?!",
+          DialogueId = 12080202,
+          Duration = 5,
+          GUID = "1E3DD424",
+          HeadIconType = "Special",
+          PortraitFacialType = "Haluoji_Shock",
+          SpeakNpcId = 270002
+        },
+        [12080300] = {
+          Content = "这位先生，您的安全检查通过了，请拿好随身行李。感谢您的配合。",
+          ContentFR = "Monsieur, votre contrôle de sécurité est terminé. N’oubliez pas vos bagages. Merci de votre coopération.",
+          DialogueId = 12080300,
+          GUID = "1E3DE438",
+          NextDialogue = 12080301,
+          SpeakNpcId = 270011
+        },
+        [12080301] = {
+          Content = "祝您度过愉快的旅途时光。",
+          ContentFR = "Nous vous souhaitons un agréable voyage.",
+          DialogueId = 12080301,
+          GUID = "1E3DE462",
+          NextDialogue = 12080302,
+          SpeakNpcId = 270011
+        },
+        [12080302] = {
+          Content = "后面的旅客，麻烦排好队，发车时间临近的旅客可以排在左边的快速队伍，不用心急。",
+          ContentFR = "Les voyageurs suivants, veuillez rester dans la file. Ceux dont le départ est imminent peuvent emprunter la file rapide sur la gauche. Inutile de vous presser.",
+          DialogueId = 12080302,
+          GUID = "1E3DE48C",
+          NextDialogue = 12080303,
+          SpeakNpcId = 270012
+        },
+        [12080303] = {
+          Content = "配合安全检查是每一个帝国公民应尽的义务，请安心。百花车站会保障你们按时、安稳地踏上旅途。",
+          ContentFR = "Se soumettre au contrôle de sécurité est le devoir de tout citoyen de l’Empire. Soyez tranquilles : la Gare des Cent-Fleurs veillera à ce que vous puissiez entreprendre votre voyage à l’heure et en toute sécurité.",
+          DialogueId = 12080303,
+          GUID = "1E3DE4B6",
+          NextDialogue = 12080304,
+          SpeakNpcId = 270012
+        },
+        [12080304] = {
+          Content = "你疯了吗？我们真就这样明目张胆走进站厅吗？",
+          ContentFR = "T’es devenue folle ?! On va vraiment entrer dans le hall de la gare comme ça, au vu et au su de tout le monde ?",
+          DialogueId = 12080304,
+          GUID = "1E3DE4E0",
+          NextDialogue = 12080305,
+          SpeakNpcId = 270002
+        },
+        [12080305] = {
+          Content = "你自己亲口说的“不要贸然行事”……原来只是双标吗？！",
+          ContentFR = "C’est toi qui m’as dit de « ne rien faire d’irréfléchi »... Ah, donc c’est deux poids, deux mesures ?!",
+          DialogueId = 12080305,
+          GUID = "1E3DE50A",
+          NextDialogue = 12080306,
+          SpeakNpcId = 270002
+        },
+        [12080306] = {
+          Content = "闭上你的嘴巴，跟着我走。",
+          ContentFR = "Ferme-la et suis-moi.",
+          DialogueId = 12080306,
+          GUID = "1E3DE534",
+          NextDialogue = 12080307,
+          SpeakNpcId = 270001
+        },
+        [12080307] = {
+          Content = "这位女士，还有随行的先生，请留步。",
+          ContentFR = "Madame, ainsi que le monsieur qui vous accompagne, veuillez vous arrêter.",
+          DialogueId = 12080307,
+          GUID = "1E3DE55E",
+          NextDialogue = 12080308,
+          SpeakNpcId = 270011
+        },
+        [12080308] = {
+          Content = "您好——听到我说话了吗？请不要自顾自地往前走。",
+          ContentFR = "Madame ? Vous m’entendez ? Je vous prie de ne pas continuer votre chemin comme si de rien n’était.",
+          DialogueId = 12080308,
+          GUID = "1E3DE588",
+          NextDialogue = 12080309,
+          SpeakNpcId = 270011
+        },
+        [12080309] = {
+          Content = "您随身携带的行李箱超过规格了，请配合安全检查。",
+          ContentFR = "Votre mallette dépasse les dimensions autorisées. Veuillez vous soumettre au contrôle de sécurité.",
+          DialogueId = 12080309,
+          GUID = "1E3DE5B2",
+          NextDialogue = 12080310,
+          SpeakNpcId = 270012
+        },
+        [12080310] = {
+          Content = "（糟糕……）",
+          ContentFR = "<I>Merde...</>",
+          DialogueId = 12080310,
+          GUID = "1E3DE5DC",
+          NextDialogue = 12080311,
+          SpeakNpcId = 270002
+        },
+        [12080311] = {
+          Content = "（“牲王”……！你到底在想什么？！）",
+          ContentFR = "<I>« Roi des Bêtes »... ! Mais qu’est-ce qui te passe par la tête ?!</>",
+          DialogueId = 12080311,
+          GUID = "1E3DE606",
+          NextDialogue = 12080312,
+          SpeakNpcId = 270002
+        },
+        [12080312] = {
+          Content = "啊抱歉抱歉，看我这记性，光想着接下来要干哪些活好早点收工了，忘了安全检查这一环。",
+          ContentFR = "Ah, pardon, pardon ! Quelle tête en l’air... J’étais tellement occupée à penser à tout ce qu’il me restait à faire avant de pouvoir finir ma journée que j’en ai oublié le contrôle de sécurité.",
+          DialogueId = 12080312,
+          GUID = "1E3DE630",
+          NextDialogue = 12080313,
+          SpeakNpcId = 270001
+        },
+        [12080313] = {
+          Content = "小哥，你是最近新来的吧？好像有点面生，没怎么见过你。",
+          ContentFR = "Dites-moi, jeune homme, vous êtes nouveau, pas vrai ? Votre visage ne me dit pas grand-chose. Je ne crois pas vous avoir souvent vu par ici.",
+          DialogueId = 12080313,
+          GUID = "1E3DE65A",
+          NextDialogue = 12080314,
+          SpeakNpcId = 270001
+        },
+        [12080314] = {
+          Content = "报告，我确实是最近两个月刚刚入伍，成为海伯利亚军团光荣的一员。请问你是……？",
+          ContentFR = "En effet ! J’ai rejoint l’armée il y a seulement deux mois et suis récemment devenu un fier membre de la Légion Hyperboréenne. Puis-je savoir qui vous êtes... ?",
+          DialogueId = 12080314,
+          GUID = "1E3DE684",
+          NextDialogue = 12080315,
+          SpeakNpcId = 270012
+        },
+        [12080315] = {
+          Content = "喏，我是上头派来检修月髓引擎的工程师，这里是我的证件。",
+          ContentFR = "Voilà. Je suis l’ingénieure envoyée par mes supérieurs pour inspecter le Moteur Phoxichor. Voici mes papiers.",
+          DialogueId = 12080315,
+          GUID = "1E3DE6AE",
+          NextDialogue = 12080316,
+          SpeakNpcId = 270001
+        },
+        [12080316] = {
+          Content = "那个臭着一张脸的家伙是我的助手，负责帮我搬搬重物什么的。毕竟我可不想让机油毁了我的一身好衣服。",
+          ContentFR = "Et le type qui tire cette tête d’enterrement, c’est mon assistant. Il est surtout là pour porter les trucs lourds. Je n’ai quand même pas envie de ruiner une si belle tenue avec de l’huile de moteur.",
+          DialogueId = 12080316,
+          GUID = "1E3DE6D8",
+          NextDialogue = 12080317,
+          SpeakNpcId = 270001
+        },
+        [12080317] = {
+          Content = "证件核验通过，谢谢您，女士，请收好。",
+          ContentFR = "Vos papiers sont en règle. Merci, madame. Veuillez les reprendre.",
+          DialogueId = 12080317,
+          GUID = "1E3DE702",
+          NextDialogue = 12080318,
+          SpeakNpcId = 270011
+        },
+        [12080318] = {
+          Content = "连一位普通卫兵也如此认真负责，看来百花车站管得不错。小哥，记得让艾森巴恩多给你涨涨薪水。",
+          ContentFR = "Même un simple garde prend son travail autant au sérieux... La Gare des Cent-Fleurs est donc plutôt bien tenue. Jeune homme, pensez à demander une augmentation à Eisenbahn.",
+          DialogueId = 12080318,
+          GUID = "1E3DE72C",
+          NextDialogue = 12080319,
+          SpeakNpcId = 270001
+        },
+        [12080319] = {
+          Content = "来，这是我的工具箱。认真点对待，别摔着了，里面的东西都价值不菲呢。",
+          ContentFR = "Tenez, voici ma boîte à outils. Manipulez-la avec soin et ne la laissez surtout pas tomber. Ce qu’elle contient vaut une petite fortune.",
+          DialogueId = 12080319,
+          GUID = "1E3DE756",
+          NextDialogue = 12080320,
+          SpeakNpcId = 270001
+        },
+        [12080320] = {
+          Content = "一番查验后，二人顺利通过了安全检查，进入了候车大厅。",
+          ContentFR = "Après une série de vérifications, tous deux passèrent le contrôle de sécurité sans encombre et pénétrèrent dans la salle d’attente.",
+          DialogueId = 12080320,
+          GUID = "1E3DE780",
+          NextDialogue = 12080321
+        },
+        [12080321] = {
+          Content = "耍我很好玩吗？！既然早有准备，你干嘛瞒着不说！",
+          ContentFR = "Ça t’amuse tant que ça de te foutre de moi ?! Si t’avais tout prévu depuis le début, pourquoi tu ne m’as rien dit ?!",
+          DialogueId = 12080321,
+          GUID = "1E3DE7AA",
+          NextDialogue = 12080322,
+          SpeakNpcId = 270002
+        },
+        [12080322] = {
+          Content = "你想听真话吗？",
+          ContentFR = "Tu veux vraiment entendre la vérité ?",
+          DialogueId = 12080322,
+          GUID = "1E3DE7D4",
+          NextDialogue = 12080323,
+          SpeakNpcId = 270001
+        },
+        [12080323] = {
+          Content = "真话就是——就是很好玩呀！看你一戳一蹦跶的样子，马戏团的小丑都没你好玩。",
+          ContentFR = "La vérité, c’est que— oui, c’est très amusant ! Il suffit de te piquer un peu pour te voir bondir dans tous les sens. Même les clowns d’un cirque sont moins divertissants que toi.",
+          DialogueId = 12080323,
+          GUID = "1E3DE7FE",
+          NextDialogue = 12080324,
+          SpeakNpcId = 270001
+        },
+        [12080324] = {
+          Content = "你——",
+          ContentFR = "Toi—",
+          DialogueId = 12080324,
+          GUID = "1E3DE828",
+          NextDialogue = 12080325,
+          SpeakNpcId = 270002
+        },
+        [12080325] = {
+          Content = "不过呢，这也是临时起意啦。我手上的证件是我以前处置过一个工程师，从他身上顺过来的。",
+          ContentFR = "Cela dit, ça m’est venu au dernier moment. Ces papiers appartenaient à un ingénieur dont je me suis débarrassée autrefois. Je les lui ai subtilisés au passage.",
+          DialogueId = 12080325,
+          GUID = "1E3DE852",
+          NextDialogue = 12080326,
+          SpeakNpcId = 270001
+        },
+        [12080326] = {
+          Content = "没想到在这里能废物利用，让它发挥最后的价值。那家伙也算是死得有点用处了。",
+          ContentFR = "Je ne pensais pas pouvoir leur trouver une dernière utilité ici. Finalement, ce type ne sera pas mort pour rien.",
+          DialogueId = 12080326,
+          GUID = "1E3DE87C",
+          NextDialogue = 12080327,
+          SpeakNpcId = 270001
+        },
+        [12080327] = {
+          Content = "好了好了，时间容不得我们慢悠悠的聊天。今天过来三件事，还记得吗？",
+          ContentFR = "Bon, bon. On n’a pas le temps de bavarder tranquillement. On est venus pour trois choses aujourd’hui. Tu t’en souviens ?",
+          DialogueId = 12080327,
+          GUID = "1E3DE8A6",
+          NextDialogue = 12080328,
+          SpeakNpcId = 270001
+        },
+        [12080328] = {
+          Content = "你可别用那种老师鼓励弱智学生的语气向我提问，怪恶心的。",
+          ContentFR = "Arrête de me poser des questions avec cette voix de prof qui félicite l’idiot de la classe. C’est franchement écœurant.",
+          DialogueId = 12080328,
+          GUID = "1E3DE8D0",
+          NextDialogue = 12080329,
+          SpeakNpcId = 270002
+        },
+        [12080329] = {
+          Content = "不就是提前踩点，确认那个工程师缺钱的原因，以及核对帝国公主被关押在百花车站的情报吗？",
+          ContentFR = "On doit repérer les lieux à l’avance, découvrir pourquoi cet ingénieur a besoin d’autant d’argent et vérifier l’information selon laquelle la princesse impériale serait détenue à la Gare des Cent-Fleurs. C’est tout, non ?",
+          DialogueId = 12080329,
+          GUID = "1E3DE8FA",
+          NextDialogue = 12080330,
+          SpeakNpcId = 270002
+        },
+        [12080330] = {
+          Content = "真棒！哈洛吉，我为你感到骄傲！",
+          ContentFR = "Bravo ! Halogi, je suis tellement fière de toi !",
+          DialogueId = 12080330,
+          GUID = "1E3DE924",
+          NextDialogue = 12080331,
+          SpeakNpcId = 270001
+        },
+        [12080331] = {
+          Content = "我说过了，别再阴阳怪气地说话！！",
+          ContentFR = "Je viens de te dire d’arrêter avec ce ton sarcastique !",
+          DialogueId = 12080331,
+          GUID = "1E3DE94E",
+          NextDialogue = 12080332,
+          SpeakNpcId = 270002
+        },
+        [12080332] = {
+          Content = "车站里总会有那种闲来嚼舌的好事之徒，向他们打听情报是最方便的来源，让我们一起找找看吧。",
+          ContentFR = "Dans une gare, il y a toujours des fouineurs désœuvrés qui adorent colporter des ragots. C’est auprès d’eux qu’il est le plus facile de glaner des renseignements. Allons voir si on en trouve.",
+          DialogueId = 12080332,
+          GUID = "1E3DE978",
+          SpeakNpcId = 270001
+        },
+        [12080400] = {
+          Content = "家庭的是非，亲人的隔阂，心底的遗憾，悱恻的故事，任何事情都可以和我畅聊。",
+          ContentFR = "Querelles de famille, brouilles entre proches, regrets enfouis, histoires déchirantes... Vous pouvez absolument tout me raconter.",
+          DialogueId = 12080400,
+          Duration = 12,
+          GUID = "1E3DF4A0",
+          SpeakNpcId = 270007
+        },
+        [12080401] = {
+          Content = "家庭的是非，亲人的隔阂，心底的遗憾，悱恻的故事，任何事情都可以和我畅聊。离下工还有两个钟头，过时不候哦～",
+          ContentFR = "Querelles de famille, brouilles entre proches, regrets enfouis, histoires déchirantes... Vous pouvez absolument tout me raconter. Il me reste encore deux heures avant la fin de mon service. Après ça, l’offre expire~",
+          DialogueId = 12080401,
+          GUID = "1E3DF4CA",
+          NextDialogue = 12080402,
+          SpeakNpcId = 270007
+        },
+        [12080402] = {
+          Content = "这位美丽的小姐，你刚刚是不是把目光投射在我身上了，你有什么事吗？",
+          ContentFR = "Mademoiselle, ravissante créature... n’auriez-vous pas posé votre regard sur moi à l’instant ? Auriez-vous quelque chose à me demander ?",
+          DialogueId = 12080402,
+          GUID = "1E3DF4F4",
+          NextDialogue = 12080403,
+          SpeakNpcId = 270007
+        },
+        [12080403] = {
+          Content = "我想找您打听一个人的事情……",
+          ContentFR = "J’aimerais vous poser quelques questions au sujet de quelqu’un...",
+          DialogueId = 12080403,
+          GUID = "1E3DF51E",
+          NextDialogue = 12080404,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12080404] = {
+          Content = "对，这就对了！",
+          ContentFR = "Oui ! Voilà qui devient intéressant !",
+          DialogueId = 12080404,
+          GUID = "1E3DF548",
+          NextDialogue = 12080405,
+          SpeakNpcId = 270007
+        },
+        [12080405] = {
+          Content = "你可能不知道，这百花车站每每到了下午，人来人往，空气格外浑浊，叫人昏昏欲睡，简直不是人类生存的土壤。",
+          ContentFR = "Vous l’ignorez peut-être, mais tous les après-midi, les gens vont et viennent sans arrêt dans la Gare des Cent-Fleurs. L’air devient irrespirable, les paupières s’alourdissent... On se demande comment un être humain peut survivre là-dedans.",
+          DialogueId = 12080405,
+          GUID = "1E3DF572",
+          NextDialogue = 12080406,
+          SpeakNpcId = 270007
+        },
+        [12080406] = {
+          Content = "这时候啊，来了你这么一句，比什么都提神！",
+          ContentFR = "Et là, vous arrivez avec une question pareille... Rien de tel pour me réveiller !",
+          DialogueId = 12080406,
+          GUID = "1E3DF59C",
+          NextDialogue = 12080407,
+          SpeakNpcId = 270007
+        },
+        [12080407] = {
+          Content = "你想知道什么尽管问。只要是我能答上来的，我一定知无不言！",
+          ContentFR = "Demandez-moi tout ce que vous voulez. Tant que je connais la réponse, je vous dirai absolument tout !",
+          DialogueId = 12080407,
+          GUID = "1E3DF5C6",
+          NextDialogue = 12080408,
+          SpeakNpcId = 270007
+        },
+        [12080408] = {
+          Content = "嘻嘻，您可真靠谱，看来我是找对人了。",
+          ContentFR = "Hihi, vous avez l’air drôlement fiable. Je crois bien que je suis tombée sur la bonne personne.",
+          DialogueId = 12080408,
+          GUID = "1E3DF5F0",
+          NextDialogue = 12080409,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12080409] = {
+          Content = "那，请问你知道一个叫卡诺的人吗？",
+          ContentFR = "Alors... est-ce que vous connaissez un homme nommé Carnot ?",
+          DialogueId = 12080409,
+          GUID = "1E3DF61A",
+          NextDialogue = 12080410,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270001
+        },
+        [12080410] = {
+          Content = "卡诺？当然知道了。他在我们这儿待了快十年了。这车站内啊，大伙儿天天抬头不见低头见，关系那就和穿同一条裤子长大一样。",
+          ContentFR = "Carnot ? Évidemment que je le connais ! Ça fait presque dix ans qu’il est ici. Dans cette gare, on se croise du matin au soir. À force, c’est comme si on avait grandi ensemble !",
+          DialogueId = 12080410,
+          GUID = "1E3DF644",
+          NextDialogue = 12080411,
+          SpeakNpcId = 270007
+        },
+        [12080411] = {
+          Content = "你想问什么？他儿子刚出生的时候啼哭了几声？他的袜子上打了几个补丁？这些我全都能答上来！",
+          ContentFR = "Qu’est-ce que vous voulez savoir ? Combien de fois son fils a pleuré à sa naissance ? Combien de pièces il a cousues sur ses chaussettes ? Je peux répondre à tout !",
+          DialogueId = 12080411,
+          GUID = "1E3DF66E",
+          NextDialogue = 12080412,
+          SpeakNpcId = 270007
+        },
+        [12080412] = {
+          Content = "对了，你为什么要打听他来着？这个能说吗？要是不能说的话当我没问，我一定守口如瓶，你就放一万个心！",
+          ContentFR = "Au fait, pourquoi est-ce que vous vous renseignez sur lui ? Vous pouvez me le dire ? Enfin, si c’est indiscret, oubliez que j’ai demandé. Je sais parfaitement garder un secret, vous pouvez dormir sur vos deux oreilles !",
+          DialogueId = 12080412,
+          GUID = "1E3DF698",
+          NextDialogue = 12080413,
+          SpeakNpcId = 270007
+        },
+        [12080413] = {
+          Content = "其实啊……他是我姐姐十几年前的初恋对象，被家里强行拆散了。",
+          ContentFR = "En fait... Carnot était le premier amour de ma sœur, il y a plus de dix ans. Mais ma famille les a séparés de force.",
+          DialogueId = 12080413,
+          GUID = "1E3DF6C2",
+          NextDialogue = 12080414,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080414] = {
+          Content = "……！！！",
+          ContentFR = "... !",
+          DialogueId = 12080414,
+          GUID = "1E3DF6EC",
+          NextDialogue = 12080415,
+          SpeakNpcId = 270007
+        },
+        [12080415] = {
+          Content = "他性子傲，自那之后就和我姐断了联系。但人呢，反而是越得不到什么，就越念想着什么。",
+          ContentFR = "Il était très fier et, après ça, il a complètement coupé les ponts avec elle. Mais vous savez ce que c’est... plus une chose nous échappe, plus on s’y accroche.",
+          DialogueId = 12080415,
+          GUID = "1E3DF716",
+          NextDialogue = 12080416,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080416] = {
+          Content = "这么多年过去了，我姐对他念念不忘，和家里的关系都因此闹僵了。所以我这回来冰湖城背负着一个艰巨的任务，就是打听下他这些年过得怎么样。",
+          ContentFR = "Toutes ces années ont passé, mais ma sœur n’a jamais réussi à l’oublier. Elle s’est même brouillée avec notre famille à cause de lui. Alors cette fois, en venant à Givrelac, j’ai une mission extrêmement importante : découvrir ce qu’il est devenu pendant toutes ces années.",
+          DialogueId = 12080416,
+          GUID = "1E3DF740",
+          NextDialogue = 12080417,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080417] = {
+          Content = "咳咳，最好是一些真实的内容，越劝退越好，你懂的，我爸妈就等着这些。要是有用，肯定有重酬答谢你！",
+          ContentFR = "Hum hum... De préférence, des choses vraies. Et plus ça peut lui passer l’envie, mieux c’est. Vous voyez ce que je veux dire ? Mes parents n’attendent que ça. Si vos informations leur sont utiles, vous serez généreusement récompensé !",
+          DialogueId = 12080417,
+          GUID = "1E3DF76A",
+          NextDialogue = 12080418,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080418] = {
+          Content = "天呐——没想到那其貌不扬的家伙年轻时候撞过这种桃花运！",
+          ContentFR = "Bon sang— Dire que ce type à l’allure si banale a eu une telle chance avec les femmes quand il était jeune !",
+          DialogueId = 12080418,
+          GUID = "1E3DF794",
+          NextDialogue = 12080419,
+          SpeakNpcId = 270007
+        },
+        [12080419] = {
+          Content = "咳咳，你问我算是问对人了。不是为了钱的事啊，纯粹出于一颗熊熊之心的正义感！我跟你说啊，你姐姐当初没跟着他过，那肯定是命运眷顾了她呀！",
+          ContentFR = "Hum hum... Vous avez vraiment frappé à la bonne porte ! Et je précise que ce n’est absolument pas une question d’argent. Je fais ça uniquement par pur sens de la justice ! La flamme de la justice brûle en moi ! Je vous le dis : si votre sœur ne l’a pas suivi à l’époque, c’est que le destin veillait sur elle !",
+          DialogueId = 12080419,
+          GUID = "1E3DF7BE",
+          NextDialogue = 12080420,
+          SpeakNpcId = 270007
+        },
+        [12080420] = {
+          Content = "哦？意思是他这些年过得不太好吗？",
+          ContentFR = "Oh ? Vous voulez dire que les choses ne se sont pas très bien passées pour lui ?",
+          DialogueId = 12080420,
+          GUID = "1E3DF7E8",
+          NextDialogue = 12080421,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270001
+        },
+        [12080421] = {
+          Content = "他呀，刚来我们这边的时候还算个小有前途的人物，毕竟是读过书的，懂技术的，和那些大字不识的人不一样，你说对吧？",
+          ContentFR = "Quand il est arrivé ici, il avait pourtant un certain avenir devant lui. Il avait étudié, il connaissait son métier. Rien à voir avec tous ceux qui savaient à peine lire. Vous voyez ce que je veux dire ?",
+          DialogueId = 12080421,
+          GUID = "1E3DF812",
+          NextDialogue = 12080422,
+          SpeakNpcId = 270007
+        },
+        [12080422] = {
+          Content = "结果呢，俗话都说水往低处流，人往高处走。他却反过来。",
+          ContentFR = "Mais bon, normalement, tout le monde cherche à gravir les échelons. Lui, il a réussi à faire exactement l’inverse.",
+          DialogueId = 12080422,
+          GUID = "1E3DF83C",
+          NextDialogue = 12080423,
+          SpeakNpcId = 270007
+        },
+        [12080423] = {
+          Content = "和他同时期进来的人呢，一个个高升了。他倒好，现在沦落到锻铁厂当个不起眼的工人。原因呢，也很简单，死脑筋呗。",
+          ContentFR = "Tous ceux qui sont arrivés en même temps que lui ont fini par monter en grade. Lui ? Il a dégringolé jusqu’à devenir un simple ouvrier sans importance aux Installations de forge. Pourquoi ? C’est très simple : il a la tête dure.",
+          DialogueId = 12080423,
+          GUID = "1E3DF866",
+          NextDialogue = 12080424,
+          SpeakNpcId = 270007
+        },
+        [12080424] = {
+          Content = "他刚来的时候就是典型的那种假清高，总是把大话放在嘴边，搞得自己跟个道德标兵似的，一点都不切实际。什么是实际？很简单——钱呗。",
+          ContentFR = "À son arrivée, c’était déjà le genre à jouer les saints. Toujours à débiter de grands principes, comme s’il était la vertu incarnée, sans jamais avoir les pieds sur terre. Et la réalité, c’est quoi ? Très simple : l’argent.",
+          DialogueId = 12080424,
+          GUID = "1E3DF890",
+          NextDialogue = 12080425,
+          SpeakNpcId = 270007
+        },
+        [12080425] = {
+          Content = "死工资哪养活得了人。为了一家老小能滋润地活，大伙多多少少都得找点灰色收入。结果任何事碰上他都会被搞黄，上面受不了，就只能把他发配得远远的。",
+          ContentFR = "Un salaire normal, ça ne suffit pas pour faire vivre toute une famille correctement. Alors tout le monde se débrouille pour gagner quelques revenus à côté, plus ou moins propres. Mais dès que Carnot mettait le nez dans une affaire, il la faisait capoter. À la fin, les supérieurs n’en pouvaient plus et l’ont envoyé travailler le plus loin possible.",
+          DialogueId = 12080425,
+          GUID = "1E3DF8BA",
+          NextDialogue = 12080426,
+          SpeakNpcId = 270007
+        },
+        [12080426] = {
+          Content = "啊真是的……十几年前听我姐形容他就是这个性格，没想到这么多年都改不了。",
+          ContentFR = "Ah là là... Ma sœur me disait déjà qu’il était comme ça il y a plus de dix ans. Dire qu’il n’a pas changé d’un poil depuis tout ce temps.",
+          DialogueId = 12080426,
+          GUID = "1E3DF8E4",
+          NextDialogue = 12080427,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270001
+        },
+        [12080427] = {
+          Content = "有个纺织女工跟了他，得了病没钱治，早早去世了。留下他和他儿子，他儿子也是倒霉催的，小小年纪就得去擦钢架。",
+          ContentFR = "Une ouvrière du textile s’est mise avec lui. Elle est tombée malade, mais ils n’avaient pas de quoi payer les soins, alors elle est morte jeune. Elle l’a laissé seul avec leur fils. Et le pauvre gosse n’a pas eu plus de chance : il a dû se mettre à nettoyer des structures d’acier alors qu’il était encore tout petit.",
+          DialogueId = 12080427,
+          GUID = "1E3DF90E",
+          NextDialogue = 12080428,
+          SpeakNpcId = 270007
+        },
+        [12080428] = {
+          Content = "我听说他最近缺一大笔钱，和这件事情有关吗？",
+          ContentFR = "J’ai entendu dire qu’il avait récemment besoin d’une grosse somme d’argent. Ça aurait un rapport avec tout ça ?",
+          DialogueId = 12080428,
+          GUID = "1E3DF938",
+          NextDialogue = 12080429,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270001
+        },
+        [12080429] = {
+          Content = "是有这回事，不过具体我就不太清楚了。",
+          ContentFR = "Oui, j’en ai entendu parler. Mais je ne connais pas vraiment les détails.",
+          DialogueId = 12080429,
+          GUID = "1E3DF962",
+          NextDialogue = 12080430,
+          SpeakNpcId = 270007
+        },
+        [12080430] = {
+          Content = "借钱嘛，都知道是一件有去无回的事情，所以我最近离他躲得远远的，怕被他缠上了不好拒绝。",
+          ContentFR = "Vous savez ce qu’on dit des prêts : l’argent part, mais il ne revient jamais. Alors ces derniers temps, j’évite soigneusement Carnot. J’ai pas envie qu’il me tombe dessus pour me demander de l’argent et de me retrouver incapable de lui dire non.",
+          DialogueId = 12080430,
+          GUID = "1E3DF98C",
+          NextDialogue = 12080431,
+          SpeakNpcId = 270007
+        },
+        [12080431] = {
+          Content = "毕竟大家还是抬头不见低头见的关系，伤了和气也不好嘛。你说对吧？",
+          ContentFR = "Après tout, on continue à se croiser tous les jours. Ce serait dommage de gâcher nos bonnes relations, non ?",
+          DialogueId = 12080431,
+          GUID = "1E3DF9B6",
+          NextDialogue = 12080432,
+          SpeakNpcId = 270007
+        },
+        [12080432] = {
+          Content = "我了解得差不多了，谢啦，朋友。",
+          ContentFR = "Je crois que j’en sais suffisamment. Merci, mon ami.",
+          DialogueId = 12080432,
+          GUID = "1E3DF9E0",
+          NextDialogue = 12080433,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270001
+        },
+        [12080433] = {
+          Content = "哪里哪里！你带我吃了这口惊天大瓜，我谢谢你还来不及呢！",
+          ContentFR = "Mais de rien ! Après le potin monumental que vous venez de m’offrir, c’est plutôt moi qui devrais vous remercier !",
+          DialogueId = 12080433,
+          GUID = "1E3DFA0A",
+          NextDialogue = 12080434,
+          SpeakNpcId = 270007
+        },
+        [12080434] = {
+          Content = "年轻时有个富家小姐对象……被家里拆散……嘿嘿嘿……真是人不可貌相……",
+          ContentFR = "Une fille de bonne famille quand il était jeune... séparés de force par les parents... Héhéhé... Comme quoi, il ne faut vraiment pas se fier aux apparences...",
+          DialogueId = 12080434,
+          GUID = "1E3DFA34",
+          SpeakNpcId = 270007
+        },
+        [12080500] = {
+          Content = "怎么样，他的经历了解得差不多了吧？",
+          ContentFR = "Alors, ça y est ? On sait à peu près tout sur lui ?",
+          DialogueId = 12080500,
+          GUID = "1E3E0508",
+          NextDialogue = 12080501,
+          SpeakNpcId = 270002
+        },
+        [12080501] = {
+          Content = "大差不差。除了一点，他赌钱的原因。",
+          ContentFR = "À peu près. Il reste juste un point : pourquoi il s’est mis à jouer.",
+          DialogueId = 12080501,
+          GUID = "1E3E0532",
+          NextDialogue = 12080502,
+          SpeakNpcId = 270001
+        },
+        [12080502] = {
+          Content = "这是个老实人，近期也没摊上什么事，为什么突然赌钱？搞清楚这点，就差不多了。",
+          ContentFR = "C’est un homme honnête, et il ne lui est rien arrivé de particulier récemment. Alors pourquoi se mettre soudain à jouer ? Une fois qu’on aura compris ça, on aura fait le tour.",
+          DialogueId = 12080502,
+          GUID = "1E3E055C",
+          NextDialogue = 12080503,
+          SpeakNpcId = 270001
+        },
+        [12080503] = {
+          Content = "这得上哪问去！我说，凡事都要刨根问底也是一种毛病。",
+          ContentFR = "Et tu veux qu’on aille demander ça où ? Je te jure, vouloir tout savoir dans les moindres détails, ça devient une maladie.",
+          DialogueId = 12080503,
+          GUID = "1E3E0586",
+          NextDialogue = 12080504,
+          SpeakNpcId = 270002
+        },
+        [12080504] = {
+          Content = "让我看看……啊，有了。那个人昨晚在赌场出现过。",
+          ContentFR = "Laisse-moi voir... Ah, trouvé. Cet homme était au casino hier soir.",
+          DialogueId = 12080504,
+          GUID = "1E3E05B0",
+          NextDialogue = 12080505,
+          SpeakNpcId = 270001
+        },
+        [12080505] = {
+          Content = "别人的眼睛都直直盯着赌桌，只有他抱着双手一脸严肃，打量着四周，一看就是庄家手底下的打手。",
+          ContentFR = "Tous les autres avaient les yeux rivés sur la table. Lui, il était le seul à rester les bras croisés, l’air sérieux, à surveiller les alentours. Ça crève les yeux que c’est un homme de main du patron.",
+          DialogueId = 12080505,
+          GUID = "1E3E05DA",
+          NextDialogue = 12080506,
+          SpeakNpcId = 270001
+        },
+        [12080506] = {
+          Content = "不过嘛，这种硬骨头，撬开他的嘴有点费时费力。",
+          ContentFR = "Mais bon... Avec ce genre de dur à cuire, ça prend du temps de lui délier la langue.",
+          DialogueId = 12080506,
+          GUID = "1E3E0604",
+          NextDialogue = 12080507,
+          SpeakNpcId = 270001
+        },
+        [12080507] = {
+          Content = "为了提高效率，让我们略施手段，加快一点调查进度吧～",
+          ContentFR = "Alors, pour gagner du temps, employons une petite méthode pour faire avancer l’enquête plus vite~",
+          DialogueId = 12080507,
+          GUID = "1E3E062E",
+          SpeakNpcId = 270001
+        },
+        [12080600] = {
+          Content = "擦身而过的瞬间，卡嘉在斗篷底下将扳钳轻轻抵在了男人的腰上。",
+          ContentFR = "Au moment où ils se croisèrent, Katya glissa discrètement une pince sous sa cape et la posa contre la taille de l’homme.",
+          DialogueId = 12080600,
+          GUID = "1E3E1570",
+          NextDialogue = 12080601
+        },
+        [12080601] = {
+          Content = "这是人家特制的扳钳，钳口可是很锋利的哟，轻轻松松就能在你的身体上开一个对穿的大洞。",
+          ContentFR = "C’est une pince spécialement conçue pour moi. Ses mâchoires sont très tranchantes, tu sais~ Il suffirait d’un rien pour te percer de part en part.",
+          DialogueId = 12080601,
+          GUID = "1E3E159A",
+          NextDialogue = 12080602,
+          SpeakNpcId = 270001
+        },
+        [12080602] = {
+          Content = "所以嘛，为了我们双方的便利，配合一点，不要出声。好不好？",
+          ContentFR = "Alors, pour nous faciliter les choses à tous les deux, sois gentil, coopère et ne fais pas de bruit. D’accord ?",
+          DialogueId = 12080602,
+          GUID = "1E3E15C4",
+          NextDialogue = 12080603,
+          SpeakNpcId = 270001
+        },
+        [12080603] = {
+          Content = "——你是谁？",
+          ContentFR = "Qui es-tu ?",
+          DialogueId = 12080603,
+          GUID = "1E3E15EE",
+          NextDialogue = 12080604,
+          SpeakNpcId = 270014
+        },
+        [12080604] = {
+          Content = "同行，讨债的。",
+          ContentFR = "Même milieu que toi. Je viens recouvrer une dette.",
+          DialogueId = 12080604,
+          GUID = "1E3E1618",
+          NextDialogue = 12080605,
+          SpeakNpcId = 270001
+        },
+        [12080605] = {
+          Content = "放心，我们没什么利益冲突，我问完几个问题就走。",
+          ContentFR = "Rassure-toi, nos intérêts ne sont pas en conflit. Je te pose quelques questions et je m’en vais.",
+          DialogueId = 12080605,
+          GUID = "1E3E1642",
+          NextDialogue = 12080606,
+          SpeakNpcId = 270001
+        },
+        [12080606] = {
+          Content = "你问吧。",
+          ContentFR = "Vas-y.",
+          DialogueId = 12080606,
+          GUID = "1E3E166C",
+          NextDialogue = 12080607,
+          SpeakNpcId = 270014
+        },
+        [12080607] = {
+          Content = "卡诺，这个男人，你知道吧？",
+          ContentFR = "Carnot. Tu connais cet homme, pas vrai ?",
+          DialogueId = 12080607,
+          GUID = "1E3E1696",
+          NextDialogue = 12080608,
+          SpeakNpcId = 270001
+        },
+        [12080608] = {
+          Content = "他借了我们家主人一大笔钱，到期不还，让我们家主人很是恼火。",
+          ContentFR = "Il a emprunté une grosse somme à notre patron et n’a pas remboursé à l’échéance. Autant te dire que notre patron n’est pas ravi.",
+          DialogueId = 12080608,
+          GUID = "1E3E16C0",
+          NextDialogue = 12080609,
+          SpeakNpcId = 270001
+        },
+        [12080609] = {
+          Content = "他昨天出现在了你们的赌场，我们家主人非常需要知道他把这笔钱花到哪去了，好做下一步打算。把你知道的信息一五一十地告诉我。",
+          ContentFR = "Il s’est présenté dans votre casino hier. Notre patron tient vraiment à savoir où est passé son argent avant de décider de la suite. Alors raconte-moi tout ce que tu sais, dans les moindres détails.",
+          DialogueId = 12080609,
+          GUID = "1E3E16EA",
+          NextDialogue = 12080610,
+          SpeakNpcId = 270001
+        },
+        [12080610] = {
+          Content = "那你可能要失望了。他前两天才出现在赌局上，是个新客。",
+          ContentFR = "Alors tu risques d’être déçue. Il n’a commencé à venir jouer qu’il y a deux jours. C’est un nouveau.",
+          DialogueId = 12080610,
+          GUID = "1E3E1714",
+          NextDialogue = 12080611,
+          SpeakNpcId = 270014
+        },
+        [12080611] = {
+          Content = "过去的两个晚上，他几乎没怎么跟注，也拒绝了我们提供的放款。",
+          ContentFR = "Ces deux dernières nuits, il n’a presque jamais suivi les mises et il a refusé le crédit qu’on lui proposait.",
+          DialogueId = 12080611,
+          GUID = "1E3E173E",
+          NextDialogue = 12080612,
+          SpeakNpcId = 270014
+        },
+        [12080612] = {
+          Content = "老板已经下了逐客令，要是今晚他依然这样行事，就要我们把他赶出去，不要干扰了赌场的正常运营。",
+          ContentFR = "Le patron a déjà donné ses ordres. S’il recommence ce soir, on le met dehors. Pas question qu’il perturbe les affaires du casino.",
+          DialogueId = 12080612,
+          GUID = "1E3E1768",
+          NextDialogue = 12080613,
+          SpeakNpcId = 270014
+        },
+        [12080613] = {
+          Content = "我能提供的信息只有这么多了。虽然不知道他把你老板的那笔钱花在了哪里，但肯定与我们赌场无关。",
+          ContentFR = "C’est tout ce que je peux te dire. Je ne sais pas où est passé l’argent qu’il doit à ton patron, mais une chose est sûre : notre casino n’a rien à voir là-dedans.",
+          DialogueId = 12080613,
+          GUID = "1E3E1792",
+          NextDialogue = 12080614,
+          SpeakNpcId = 270014
+        },
+        [12080614] = {
+          Content = "原来如此原来如此，冒犯你真是不好意思啦。",
+          ContentFR = "Je vois, je vois~ Désolée pour ce petit dérangement.",
+          DialogueId = 12080614,
+          GUID = "1E3E17BC",
+          NextDialogue = 12080615,
+          SpeakNpcId = 270001
+        },
+        [12080615] = {
+          Content = "不过呢，你在我们离开后也不要做什么出格的事情，不然我不介意炸掉你们的地盘，给你看点痛快的。",
+          ContentFR = "Par contre, une fois qu’on sera partis, évite de faire quoi que ce soit de stupide. Sinon, je n’aurai aucun scrupule à faire sauter votre repaire. Ça te donnera quelque chose d’intéressant à regarder.",
+          DialogueId = 12080615,
+          GUID = "1E3E17E6",
+          NextDialogue = 12080616,
+          SpeakNpcId = 270001
+        },
+        [12080616] = {
+          Content = "大家都是同行，这点规矩还是懂得吧？",
+          ContentFR = "On est du même milieu. Tu connais les règles, pas vrai ?",
+          DialogueId = 12080616,
+          GUID = "1E3E1810",
+          NextDialogue = 12080617,
+          SpeakNpcId = 270001
+        },
+        [12080617] = {
+          Content = "男人沉默地点了点头，任由二人走出了视线。",
+          ContentFR = "L’homme acquiesça en silence et les regarda s’éloigner sans rien faire.",
+          DialogueId = 12080617,
+          GUID = "1E3E183A"
+        },
+        [12080700] = {
+          Content = "该打听的消息都已经差不多了，回去找我们的大工程师吧～",
+          ContentFR = "On a presque tout ce qu’il nous faut. Retournons voir notre cher ingénieur~",
+          DialogueId = 12080700,
+          Duration = 7,
+          GUID = "1E3E25D8",
+          GuideFacialId = "KajiaNew_Confident",
+          HeadIconType = "Special",
+          NextDialogue = 12080701,
+          SpeakNpcId = 270001
+        },
+        [12080701] = {
+          Content = "这就够了吗？！关于那家伙赌钱的理由，还什么都没问出来呢！",
+          ContentFR = "C’est tout ?! On ne sait toujours pas pourquoi ce type s’est mis à jouer !",
+          DialogueId = 12080701,
+          Duration = 7,
+          GUID = "1E3E2602",
+          GuideFacialId = "Haluoji_Shock",
+          HeadIconType = "Special",
+          NextDialogue = 12080702,
+          SpeakNpcId = 270002
+        },
+        [12080702] = {
+          Content = "怎么，你还不满足？胃口真大呢～",
+          ContentFR = "Quoi, ça ne te suffit toujours pas ? Quel appétit~",
+          DialogueId = 12080702,
+          Duration = 5,
+          GUID = "1E3E262C",
+          GuideFacialId = "KajiaNew_Confident",
+          HeadIconType = "Special",
+          NextDialogue = 12080703,
+          SpeakNpcId = 270001
+        },
+        [12080703] = {
+          Content = "不不不，你还是饶了我吧。",
+          ContentFR = "Non, non, oublie. Épargne-moi ça.",
+          DialogueId = 12080703,
+          Duration = 5,
+          GUID = "1E3E2656",
+          GuideFacialId = "Haluoji_Sad",
+          HeadIconType = "Special",
+          SpeakNpcId = 270002
+        },
+        [12080800] = {
+          Content = "啊，你们是上头派来检视新型列车开发进度的吗？",
+          ContentFR = "Ah, vous êtes envoyés par la hiérarchie pour voir où en est le développement du nouveau train ?",
+          DialogueId = 12080800,
+          GUID = "1E3E3640",
+          NextDialogue = 12080801,
+          SpeakNpcId = 270003
+        },
+        [12080801] = {
+          Content = "哟，挺机灵嘛，卡诺师傅，省得我们自我介绍了。",
+          ContentFR = "Oh, pas mal, maître Carnot. Vous nous épargnez les présentations.",
+          DialogueId = 12080801,
+          GUID = "1E3E366A",
+          NextDialogue = 12080802,
+          SpeakNpcId = 270001
+        },
+        [12080802] = {
+          Content = "不好意思，我这里东西有点乱，让我收拾一下……",
+          ContentFR = "Désolé, c’est un peu en désordre ici. Laissez-moi ranger un peu...",
+          DialogueId = 12080802,
+          GUID = "1E3E3694",
+          NextDialogue = 12080803,
+          SpeakNpcId = 270003
+        },
+        [12080803] = {
+          Content = "……对了。那个，工头通知近期有身份不明的人员混迹在百花车站内，让大家都提高警惕。不好意思，虽然可能有点麻烦，但是请你们出示一下证件。",
+          ContentFR = "... Ah, au fait. Le contremaître nous a prévenus que des individus non identifiés rôdaient récemment dans la Gare des Cent-Fleurs et nous a demandé de rester sur nos gardes. Désolé de vous embêter avec ça, mais pourriez-vous me montrer vos papiers ?",
+          DialogueId = 12080803,
+          GUID = "1E3E36BE",
+          NextDialogue = 12080804,
+          SpeakNpcId = 270003
+        },
+        [12080804] = {
+          Content = "理解理解，按规章制度办事嘛，有点警惕心是好事。让我看看证件放在哪了……",
+          ContentFR = "Je comprends, je comprends. Le règlement, c’est le règlement. Un peu de prudence ne fait jamais de mal. Voyons voir où j’ai mis mes papiers...",
+          DialogueId = 12080804,
+          GUID = "1E3E36E8",
+          NextDialogue = 12080805,
+          SpeakNpcId = 270001
+        },
+        [12080805] = {
+          Content = "不用麻烦了，卡诺师傅，我们不是帝国派来的人。恰恰相反，我很清楚你怎么被他们对待、利用——以及抛弃。",
+          ContentFR = "Pas la peine, maître Carnot. Nous ne sommes pas envoyés par l’Empire. Bien au contraire, je sais parfaitement comment ils vous ont traité, exploité... puis abandonné.",
+          DialogueId = 12080805,
+          GUID = "1E3E3712",
+          NextDialogue = 12080806,
+          SpeakNpcId = 270002
+        },
+        [12080806] = {
+          Content = "我们这次特意来找你，是为了给你一次改变命运、挑战命运的机会。",
+          ContentFR = "Si nous sommes venus vous voir aujourd’hui, c’est pour vous offrir une chance de changer votre destin... et de défier le sort.",
+          DialogueId = 12080806,
+          GUID = "1E3E373C",
+          NextDialogue = 12080807,
+          SpeakNpcId = 270002
+        },
+        [12080807] = {
+          Content = "你……你们是……什么人？难不成是……神弃者同盟？",
+          ContentFR = "Vous... vous êtes... qui ? Ne me dites pas que vous êtes... les Déchus ?",
+          DialogueId = 12080807,
+          GUID = "1E3E3766",
+          NextDialogue = 12080808,
+          SpeakNpcId = 270003
+        },
+        [12080808] = {
+          Content = "很荣幸你听过我们的名声。",
+          ContentFR = "C’est un honneur de voir que notre réputation nous précède.",
+          DialogueId = 12080808,
+          GUID = "1E3E3790",
+          NextDialogue = 12080809,
+          SpeakNpcId = 270002
+        },
+        [12080809] = {
+          Content = "我、我只是百花车站一个不起眼的小职工，给不了你们什么，你们找错人了吧……",
+          ContentFR = "J-Je ne suis qu’un petit employé sans importance de la Gare des Cent-Fleurs. Je n’ai rien à vous offrir... Vous devez vous tromper de personne...",
+          DialogueId = 12080809,
+          GUID = "1E3E37BA",
+          NextDialogue = 12080810,
+          SpeakNpcId = 270003
+        },
+        [12080810] = {
+          Content = "不起眼？不不不，卡诺师傅，您不用这么贬低自己。",
+          ContentFR = "Sans importance ? Non, non, maître Carnot. Ne vous rabaissez pas comme ça.",
+          DialogueId = 12080810,
+          GUID = "1E3E37E4",
+          NextDialogue = 12080811,
+          SpeakNpcId = 270002
+        },
+        [12080811] = {
+          Content = "您曾经也是一个才华横溢的工程师，带着理想和抱负走出学校。但自从来到这里后，您的构想被别人打压，您被排挤、边缘化，以至于只能屈才在这个满是灰尘的角落。",
+          ContentFR = "Vous étiez autrefois un ingénieur talentueux, sorti de l’école avec des idéaux et de grandes ambitions. Mais depuis votre arrivée ici, vos idées ont été étouffées, on vous a mis à l’écart, marginalisé... jusqu’à vous forcer à gâcher votre talent dans ce coin couvert de poussière.",
+          DialogueId = 12080811,
+          GUID = "1E3E380E",
+          NextDialogue = 12080812,
+          SpeakNpcId = 270002
+        },
+        [12080812] = {
+          Content = "您薪水微薄，又不愿意像同僚一样吃回扣，于是你的妻子甚至没钱治病，早早去世了。",
+          ContentFR = "Votre salaire est dérisoire et, contrairement à vos collègues, vous refusez les pots-de-vin. Résultat : vous n’aviez même pas les moyens de faire soigner votre femme, et elle est morte bien trop jeune.",
+          DialogueId = 12080812,
+          GUID = "1E3E3838",
+          NextDialogue = 12080813,
+          SpeakNpcId = 270002
+        },
+        [12080813] = {
+          Content = "您的孩子年纪轻轻就不得不做钢架清理工，冒着生命危险挣那五铜币一天的工钱。",
+          ContentFR = "Votre fils, lui, doit travailler comme nettoyeur des structures métalliques malgré son jeune âge, risquant sa vie pour cinq pièces de cuivre par jour.",
+          DialogueId = 12080813,
+          GUID = "1E3E3862",
+          NextDialogue = 12080814,
+          SpeakNpcId = 270002
+        },
+        [12080814] = {
+          Content = "这些我们都打听得很清楚了——但这一切真的公平吗？",
+          ContentFR = "Nous nous sommes renseignés sur tout ça en détail... Mais est-ce vraiment juste ?",
+          DialogueId = 12080814,
+          GUID = "1E3E388C",
+          NextDialogue = 12080815,
+          SpeakNpcId = 270002
+        },
+        [12080815] = {
+          Content = "那些学识不如您的人坐在高位指手画脚，那些贪婪的同僚动动食指就能有大把银币入账。而你呢？你固守着自己可笑的道德标准，但这又让你获得了什么？",
+          ContentFR = "Des gens bien moins instruits que vous occupent de hautes fonctions et donnent des ordres à tout le monde. Vos collègues cupides, eux, n’ont qu’à lever le petit doigt pour empocher des poignées de pièces d’argent. Et vous ? Vous vous accrochez à vos ridicules principes moraux. Qu’est-ce que ça vous a apporté ?",
+          DialogueId = 12080815,
+          GUID = "1E3E38B6",
+          NextDialogue = 12080816,
+          SpeakNpcId = 270002
+        },
+        [12080816] = {
+          Content = "在这个颠倒是非的世界里，你空有一身才华却只能屈居人下。卡诺师傅，难道没有一些瞬间让你觉得，这个世界的不公是需要某些人去予以纠正的吗？",
+          ContentFR = "Dans ce monde où tout marche à l’envers, vous avez du talent à revendre et pourtant, vous êtes condamné à rester sous les ordres des autres. Maître Carnot... vous n’avez jamais pensé, ne serait-ce qu’un instant, que quelqu’un devait corriger toute cette injustice ?",
+          DialogueId = 12080816,
+          GUID = "1E3E38E0",
+          NextDialogue = 12080817,
+          SpeakNpcId = 270002
+        },
+        [12080817] = {
+          Content = "你、你不用把我捧得那么高。",
+          ContentFR = "V-Vous n’avez pas besoin de me faire passer pour quelqu’un d’aussi exceptionnel.",
+          DialogueId = 12080817,
+          GUID = "1E3E390A",
+          NextDialogue = 12080818,
+          SpeakNpcId = 270003
+        },
+        [12080818] = {
+          Content = "是我不会灵活做事，不会和上面的人打交道，还性子执拗，怨不得别人。",
+          ContentFR = "Je ne sais pas m’adapter, je ne sais pas m’y prendre avec les gens d’en haut, et je suis trop obstiné. Je ne peux m’en prendre qu’à moi-même.",
+          DialogueId = 12080818,
+          GUID = "1E3E3934",
+          NextDialogue = 12080819,
+          SpeakNpcId = 270003
+        },
+        [12080819] = {
+          Content = "我没有你说的那么有才华，我的技术放在这百花车站里，也就是不值一提的水平罢了。这点自知之明我还是有的。",
+          ContentFR = "Je ne suis pas aussi talentueux que vous le dites. Ici, à la Gare des Cent-Fleurs, mes compétences n’ont vraiment rien d’exceptionnel. J’en ai au moins conscience.",
+          DialogueId = 12080819,
+          GUID = "1E3E395E",
+          NextDialogue = 12080820,
+          SpeakNpcId = 270003
+        },
+        [12080820] = {
+          Content = "就算你觉得我过得可悲，我认了。但那也不代表我会帮你们做有悖良心的事……",
+          ContentFR = "Même si vous trouvez ma vie pitoyable, je l’accepte. Mais ça ne veut pas dire que je ferai quelque chose contre ma conscience pour vous aider...",
+          DialogueId = 12080820,
+          GUID = "1E3E3988",
+          NextDialogue = 12080821,
+          SpeakNpcId = 270003
+        },
+        [12080821] = {
+          Content = "唉，卡诺师傅啊，卡诺师傅，工人们都说你做事不知变通，他们说得还真没错。",
+          ContentFR = "Ah, maître Carnot, maître Carnot... Les ouvriers disent que vous manquez de souplesse. Ils n’avaient vraiment pas tort.",
+          DialogueId = 12080821,
+          GUID = "1E3E39B2",
+          NextDialogue = 12080822,
+          SpeakNpcId = 270002
+        },
+        [12080822] = {
+          Content = "那让我们换个话题吧——你急缺一大笔钱，对吧？这是众人皆知的事情。",
+          ContentFR = "Alors changeons de sujet. Vous avez besoin de toute urgence d’une grosse somme d’argent, pas vrai ? Tout le monde est au courant.",
+          DialogueId = 12080822,
+          GUID = "1E3E39DC",
+          NextDialogue = 12080823,
+          SpeakNpcId = 270002
+        },
+        [12080823] = {
+          Content = "只要你协助我们做一件小小的事情，作为回报，一大把闪亮的银币就会进入你的口袋。这个条件足以让你心动吗？",
+          ContentFR = "Il vous suffit de nous rendre un tout petit service. En échange, une belle poignée de pièces d’argent brillantes finira dans votre poche. Est-ce que cette proposition suffit à vous tenter ?",
+          DialogueId = 12080823,
+          GUID = "1E3E3A06",
+          NextDialogue = 12080824,
+          SpeakNpcId = 270002
+        },
+        [12080824] = {
+          Content = "……你们到底想要做什么？",
+          ContentFR = "... Qu’est-ce que vous voulez exactement ?",
+          DialogueId = 12080824,
+          GUID = "1E3E3A30",
+          NextDialogue = 12080825,
+          SpeakNpcId = 270003
+        },
+        [12080825] = {
+          Content = "放心，不是什么大不了的事情。",
+          ContentFR = "Rassurez-vous, rien de bien méchant.",
+          DialogueId = 12080825,
+          GUID = "1E3E3A5A",
+          NextDialogue = 12080826,
+          SpeakNpcId = 270002
+        },
+        [12080826] = {
+          Content = "我们只需要你在七天后往百花车站里放置一枚炸弹，然后“砰”地一声将它引爆。",
+          ContentFR = "On a seulement besoin que, dans sept jours, vous placiez une bombe dans la Gare des Cent-Fleurs... puis que vous la fassiez exploser avec un joli « boum ».",
+          DialogueId = 12080826,
+          GUID = "1E3E3A84",
+          NextDialogue = 12080827,
+          SpeakNpcId = 270002
+        },
+        [12080827] = {
+          Content = "你可以将这视为来自同盟的一个小小恶作剧，或者是一封挑战信。给腐朽的帝国一点颜色看看，也让那些身居高位的人看看你的愤怒。怎么样？",
+          ContentFR = "Vous pouvez voir ça comme une petite plaisanterie des Déchus... ou comme une lettre de défi. De quoi donner une petite leçon à cet Empire pourri et montrer à tous ceux qui trônent au sommet à quel point vous êtes en colère. Alors ?",
+          DialogueId = 12080827,
+          GUID = "1E3E3AAE",
+          NextDialogue = 12080828,
+          SpeakNpcId = 270002
+        },
+        [12080828] = {
+          Content = "不、不可能，我做不到的……",
+          ContentFR = "N-Non... Impossible. Je ne peux pas faire ça...",
+          DialogueId = 12080828,
+          GUID = "1E3E3AD8",
+          NextDialogue = 12080829,
+          SpeakNpcId = 270003
+        },
+        [12080829] = {
+          Content = "再怎么说，我也不会和你们这些杀人犯同流合污的！",
+          ContentFR = "Quoi qu’il arrive, je ne m’associerai jamais à des meurtriers comme vous !",
+          DialogueId = 12080829,
+          GUID = "1E3E3B02",
+          NextDialogue = 12080830,
+          SpeakNpcId = 270003
+        },
+        [12080830] = {
+          Content = "……看来，你需要一点时间再好好考虑考虑我们的提议。",
+          ContentFR = "... On dirait qu’il vous faut encore un peu de temps pour réfléchir sérieusement à notre proposition.",
+          DialogueId = 12080830,
+          GUID = "1E3E3B2C",
+          NextDialogue = 12080831,
+          SpeakNpcId = 270002
+        },
+        [12080831] = {
+          Content = "爸爸，你在这里吗——你出门的时候忘记带上面包和冷汤了——",
+          ContentFR = "Papa, tu es là ? Tu as oublié ton pain et ta soupe froide en partant—",
+          DialogueId = 12080831,
+          GUID = "1E3E3B56",
+          NextDialogue = 12080832,
+          SpeakNpcId = 270004
+        },
+        [12080832] = {
+          Content = "……抱歉，我儿子要来了，不能再说了。",
+          ContentFR = "... Désolé, mon fils arrive. On ne peut plus continuer cette conversation.",
+          DialogueId = 12080832,
+          GUID = "1E3E3B80",
+          NextDialogue = 12080833,
+          SpeakNpcId = 270003
+        },
+        [12080833] = {
+          Content = "我不会答应你们的。你们现在走，我还能装作没见过你们……再不离开，我、我就只好叫帝国卫兵了……",
+          ContentFR = "Je ne vous aiderai pas. Partez maintenant, et je pourrai encore faire comme si je ne vous avais jamais vus... Si vous restez, j-je n’aurai pas d’autre choix que d’appeler les gardes impériaux...",
+          DialogueId = 12080833,
+          GUID = "1E3E3BAA",
+          NextDialogue = 12080834,
+          SpeakNpcId = 270003
+        },
+        [12080834] = {
+          Content = "……是吗？那可真是不凑巧。",
+          ContentFR = "... Vraiment ? Quel dommage.",
+          DialogueId = 12080834,
+          GUID = "1E3E3BD4",
+          NextDialogue = 12080835,
+          SpeakNpcId = 270002
+        },
+        [12080835] = {
+          Content = "我为你浅薄的认知感到悲哀，很遗憾我们不得不走到如今这一步……",
+          ContentFR = "Votre vision des choses est tristement limitée. Je regrette sincèrement qu’on soit obligés d’en arriver là...",
+          DialogueId = 12080835,
+          GUID = "1E3E3BFE",
+          NextDialogue = 12080836,
+          SpeakNpcId = 270002
+        },
+        [12080836] = {
+          Content = "哈洛吉的手缓缓伸向了腰间。在他拔出武器前的一瞬间，卡嘉突然按住了他。",
+          ContentFR = "La main de Halogi glissa lentement vers sa taille. Une fraction de seconde avant qu’il ne dégaine son arme, Katya l’arrêta brusquement.",
+          DialogueId = 12080836,
+          GUID = "1E3E3C28",
+          NextDialogue = 12080837
+        },
+        [12080837] = {
+          Content = "哈洛吉，别这样，容易引起误会。你会吓到我们的工程师朋友的。",
+          ContentFR = "Halogi, ne fais pas ça. Ça pourrait être mal interprété. Tu vas effrayer notre ami ingénieur.",
+          DialogueId = 12080837,
+          GUID = "1E3E3C52",
+          NextDialogue = 12080838,
+          SpeakNpcId = 270001
+        },
+        [12080838] = {
+          Content = "……你干嘛？！",
+          ContentFR = "... Qu’est-ce que tu fais ?!",
+          DialogueId = 12080838,
+          GUID = "1E3E3C7C",
+          NextDialogue = 12080839,
+          SpeakNpcId = 270002
+        },
+        [12080839] = {
+          Content = "爸爸，原来你在这里呢！他们是……？",
+          ContentFR = "Papa, te voilà ! Et eux, ce sont... ?",
+          DialogueId = 12080839,
+          GUID = "1E3E3CA6",
+          NextDialogue = 12080840,
+          SpeakNpcId = 270004
+        },
+        [12080840] = {
+          Content = "啊，小家伙，你好呀。我们是你爸爸以前的同事，今天恰好路过，来找他叙叙旧。",
+          ContentFR = "Ah, bonjour, petit bonhomme~ Nous sommes d’anciens collègues de ton père. On passait justement dans le coin, alors on est venus lui dire bonjour.",
+          DialogueId = 12080840,
+          GUID = "1E3E3CD0",
+          NextDialogue = 12080841,
+          SpeakNpcId = 270001
+        },
+        [12080841] = {
+          Content = "原来是这样。很高兴认识你，大姐姐，还有这位大哥哥！",
+          ContentFR = "Ah, d’accord ! Ravi de vous rencontrer, mademoiselle ! Et vous aussi, monsieur !",
+          DialogueId = 12080841,
+          GUID = "1E3E3CFA",
+          NextDialogue = 12080842,
+          SpeakNpcId = 270004
+        },
+        [12080842] = {
+          Content = "正好我们这里也聊完了。享受你们的午餐吧，我就不打扰你们啦，拜拜。",
+          ContentFR = "Justement, on avait fini de discuter. Profitez bien de votre déjeuner, je ne vais pas vous déranger plus longtemps. Bye-bye~",
+          DialogueId = 12080842,
+          GUID = "1E3E3D24",
+          SpeakNpcId = 270001
+        },
+        [12080843] = {
+          Content = "你刚刚为什么要阻止我？！",
+          ContentFR = "Pourquoi tu m’as arrêté tout à l’heure ?!",
+          DialogueId = 12080843,
+          GUID = "1E3E3D4E",
+          NextDialogue = 12080844,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12080844] = {
+          Content = "再大声点。不行啊，现在的音量还不够——",
+          ContentFR = "Plus fort. Non, non, ce n’est pas encore assez—",
+          DialogueId = 12080844,
+          GUID = "1E3E3D78",
+          NextDialogue = 12080845,
+          PortraitFacialType = "Afraid",
+          SpeakNpcId = 270001
+        },
+        [12080845] = {
+          Content = "喂喂，那边的士兵大哥，这个人有话要对你说～",
+          ContentFR = "Hé, monsieur le soldat, là-bas ! Cet homme a quelque chose à vous dire~",
+          DialogueId = 12080845,
+          GUID = "1E3E3DA2",
+          NextDialogue = 12080846,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270001
+        },
+        [12080846] = {
+          Content = "你、你干什么？！轻点声！",
+          ContentFR = "M-Mais qu’est-ce que tu fais ?! Moins fort !",
+          DialogueId = 12080846,
+          GUID = "1E3E3DCC",
+          NextDialogue = 12080847,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12080847] = {
+          Content = "……？",
+          ContentFR = "... ?",
+          DialogueId = 12080847,
+          GUID = "1E3E3DF6",
+          NextDialogue = 12080848,
+          SpeakNpcId = 270013
+        },
+        [12080848] = {
+          Content = "哎？难道说，你刚刚吼这么响亮不是想把帝国士兵叫过来？不好意思不好意思，误解你啦，真是对不起。",
+          ContentFR = "Oh ? Tu ne criais pas aussi fort parce que tu voulais attirer les soldats de l’Empire ? Pardon, pardon, j’avais mal compris. Vraiment désolée~",
+          DialogueId = 12080848,
+          GUID = "1E3E3E20",
+          NextDialogue = 12080849,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270001
+        },
+        [12080849] = {
+          Content = "那么，既然你不想惹起士兵的警戒，那就麻烦你控制好自己的脾气，轻声细语，安分点。",
+          ContentFR = "Alors, puisque tu ne veux pas mettre les soldats sur leurs gardes, fais-moi le plaisir de maîtriser ton caractère, de parler doucement et de te tenir tranquille.",
+          DialogueId = 12080849,
+          GUID = "1E3E3E4A",
+          NextDialogue = 12080850,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270001
+        },
+        [12080850] = {
+          Content = "…………",
+          ContentFR = "...",
+          DialogueId = 12080850,
+          GUID = "1E3E3E74",
+          NextDialogue = 12080851,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12080851] = {
+          Content = "好啦，在你试图平心静气的这段时间内呢，我再去和那个工程师私下里谈谈。你在这儿等着我，我去去就回。",
+          ContentFR = "Bon. Pendant que tu essaies de retrouver ton calme, je vais retourner parler un peu avec notre ingénieur en privé. Attends-moi ici, je reviens tout de suite.",
+          DialogueId = 12080851,
+          GUID = "1E3E3E9E",
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12080900] = {
+          Content = "粉头发的大姐姐，又见面啦～",
+          ContentFR = "Mademoiselle aux cheveux roses, vous revoilà~",
+          DialogueId = 12080900,
+          GUID = "1E3E46A8",
+          NextDialogue = 12080901,
+          SpeakNpcId = 270004
+        },
+        [12080901] = {
+          Content = "你、你怎么回来了……",
+          ContentFR = "V-Vous êtes revenue...",
+          DialogueId = 12080901,
+          GUID = "1E3E46D2",
+          NextDialogue = 12080902,
+          SpeakNpcId = 270003
+        },
+        [12080902] = {
+          Content = "我已经说过了，就算你们给再多的钱，我也不会同意的……所以，不要再白费工夫了，我不会和你们多讲一个字……",
+          ContentFR = "Je vous l’ai déjà dit. Vous aurez beau m’offrir tout l’argent du monde, je ne changerai pas d’avis... Alors inutile d’insister. Je ne vous dirai pas un mot de plus...",
+          DialogueId = 12080902,
+          GUID = "1E3E46FC",
+          NextDialogue = 12080903,
+          SpeakNpcId = 270003
+        },
+        [12080903] = {
+          Content = "……爸爸，你的语气怎么怪怪的？发生什么事情了吗？",
+          ContentFR = "... Papa, pourquoi tu parles comme ça ? Il s’est passé quelque chose ?",
+          DialogueId = 12080903,
+          GUID = "1E3E4726",
+          NextDialogue = 12080904,
+          SpeakNpcId = 270004
+        },
+        [12080904] = {
+          Content = "放轻松点，笑一笑嘛。唉，说到底，为什么大家说话要带着一股火药味呢，都是我那搭档害的。",
+          ContentFR = "Détendez-vous un peu, souriez~ Franchement, pourquoi faut-il toujours que les gens parlent avec autant d’agressivité ? Tout ça, c’est la faute de mon partenaire.",
+          DialogueId = 12080904,
+          GUID = "1E3E4750",
+          NextDialogue = 12080905,
+          SpeakNpcId = 270001
+        },
+        [12080905] = {
+          Content = "我来找你是来谈些别的事情。你脚边的这些零件不是你工作上需要用到的吧？",
+          ContentFR = "Je suis revenue pour parler d’autre chose. Ces pièces à vos pieds... elles ne servent pas à votre travail habituel, pas vrai ?",
+          DialogueId = 12080905,
+          GUID = "1E3E477A",
+          NextDialogue = 12080906,
+          SpeakNpcId = 270001
+        },
+        [12080906] = {
+          Content = "让我猜猜……它们是从那些采矿的外骨骼装置上拆下来的，你想改进它的减震装置，对不对？",
+          ContentFR = "Laissez-moi deviner... Elles viennent de ces exosquelettes utilisés dans les mines. Vous essayez d’améliorer leur système d’amortissement, c’est ça ?",
+          DialogueId = 12080906,
+          GUID = "1E3E47A4",
+          NextDialogue = 12080907,
+          SpeakNpcId = 270001
+        },
+        [12080907] = {
+          Content = "……你怎么知道的？",
+          ContentFR = "... Comment vous le savez ?",
+          DialogueId = 12080907,
+          GUID = "1E3E47CE",
+          NextDialogue = 12080908,
+          SpeakNpcId = 270003
+        },
+        [12080908] = {
+          Content = "喏，扫一眼就能看出来了，列车引擎可用不到这么精细的组件。更不用说，你测试失败的报废件还都扔在这附近呢。",
+          ContentFR = "Oh, ça se voit au premier coup d’œil. Un moteur de train n’utilise pas de composants aussi sophistiqués. Sans compter toutes les pièces bonnes pour la casse laissées par vos essais ratés juste à côté.",
+          DialogueId = 12080908,
+          GUID = "1E3E47F8",
+          NextDialogue = 12080909,
+          SpeakNpcId = 270001
+        },
+        [12080909] = {
+          Content = "卡诺师傅，你在百花车站老老实实干了这么多年活，突然急缺一大笔钱。他们都以为你是沾上了什么瘾——但他们猜错了。",
+          ContentFR = "Maître Carnot, vous avez travaillé honnêtement à la Gare des Cent-Fleurs pendant toutes ces années, puis soudain, vous avez eu besoin d’une grosse somme d’argent. Tout le monde pense que vous êtes devenu accro à quelque chose... mais ils se trompent.",
+          DialogueId = 12080909,
+          GUID = "1E3E4822",
+          NextDialogue = 12080910,
+          SpeakNpcId = 270001
+        },
+        [12080910] = {
+          Content = "毕竟，过了这么多年的清贫生活，一般人早就被驯化了，遇到什么难处都能咬咬牙忍过去。",
+          ContentFR = "Après tant d’années à vivre dans la pauvreté, la plupart des gens auraient déjà été bien dressés : peu importe ce qui leur tombe dessus, ils serrent les dents et encaissent.",
+          DialogueId = 12080910,
+          GUID = "1E3E484C",
+          NextDialogue = 12080911,
+          SpeakNpcId = 270001
+        },
+        [12080911] = {
+          Content = "你其实是急需大量的测试材料，来找到这种外骨骼采矿装置的改进方案，我的答案对不对？",
+          ContentFR = "En réalité, vous avez besoin d’une grande quantité de matériaux pour vos essais, afin de trouver comment améliorer ces exosquelettes miniers. J’ai bon ?",
+          DialogueId = 12080911,
+          GUID = "1E3E4876",
+          NextDialogue = 12080912,
+          SpeakNpcId = 270001
+        },
+        [12080912] = {
+          Content = "大姐姐，你好厉害，猜得好准！",
+          ContentFR = "Mademoiselle, vous êtes trop forte ! Vous avez tout deviné !",
+          DialogueId = 12080912,
+          GUID = "1E3E48A0",
+          NextDialogue = 12080913,
+          SpeakNpcId = 270004
+        },
+        [12080913] = {
+          Content = "爸爸这阵子都在埋头苦干，每天研究这个厉害的机器人，连饭都顾不上吃呢！",
+          ContentFR = "Papa travaille dessus comme un fou en ce moment. Il passe ses journées à étudier ce super robot, au point d’oublier de manger !",
+          DialogueId = 12080913,
+          GUID = "1E3E48CA",
+          NextDialogue = 12080914,
+          SpeakNpcId = 270004
+        },
+        [12080914] = {
+          Content = "咳咳，史蒂芬，少说两句。",
+          ContentFR = "Hum hum... Stéphane, ça suffit.",
+          DialogueId = 12080914,
+          GUID = "1E3E48F4",
+          NextDialogue = 12080915,
+          SpeakNpcId = 270003
+        },
+        [12080915] = {
+          Content = "史蒂芬，爸爸有重要的事情要和这位姐姐谈，你先走远点，去做自己的事情。听话。",
+          ContentFR = "Stéphane, papa doit parler de quelque chose d’important avec cette dame. Va t’occuper un peu plus loin. Sois sage.",
+          DialogueId = 12080915,
+          GUID = "1E3E491E",
+          NextDialogue = 12080916,
+          SpeakNpcId = 270003
+        },
+        [12080916] = {
+          Content = "……没意思，爸爸总是把我当小孩，重要的事情都不让我一起参与！",
+          ContentFR = "... C’est nul. Papa me traite toujours comme un enfant ! Il ne me laisse jamais participer quand c’est important !",
+          DialogueId = 12080916,
+          GUID = "1E3E4948",
+          NextDialogue = 12080917,
+          SpeakNpcId = 270004
+        },
+        [12080917] = {
+          Content = "——好了，快走！",
+          ContentFR = "Ça suffit, va-t’en maintenant !",
+          DialogueId = 12080917,
+          GUID = "1E3E4972",
+          NextDialogue = 12080918,
+          SpeakNpcId = 270003
+        },
+        [12080918] = {
+          Content = "史蒂芬嘟囔着嘴跑远了。卡诺直到确认他彻底离开自己的视线后，才把脸又转向回来，他的脸色铁青，拳头无意识地微微攥紧。",
+          ContentFR = "Stéphane s’éloigna en boudant. Carnot attendit qu’il ait complètement disparu de son champ de vision avant de se tourner de nouveau vers Katya. Son visage était livide et ses poings se serrèrent légèrement sans même qu’il s’en rende compte.",
+          DialogueId = 12080918,
+          GUID = "1E3E499C",
+          NextDialogue = 12080919
+        },
+        [12080919] = {
+          Content = "……好了，你到底想说什么。就算是你说的那样，那又关你什么事。",
+          ContentFR = "... Bon. Qu’est-ce que vous voulez vraiment dire ? Même si vous avez raison, en quoi ça vous concerne ?",
+          DialogueId = 12080919,
+          GUID = "1E3E49C6",
+          NextDialogue = 12080920,
+          SpeakNpcId = 270003
+        },
+        [12080920] = {
+          Content = "真是无情～人家猜的这么准，好歹也给人家一些夸赞嘛。",
+          ContentFR = "Quelle froideur~ Moi qui avais si bien deviné, vous pourriez au moins me faire un petit compliment.",
+          DialogueId = 12080920,
+          GUID = "1E3E49F0",
+          NextDialogue = 12080921,
+          SpeakNpcId = 270001
+        },
+        [12080921] = {
+          Content = "没办法，谁让我是一个人美心善的大好人呢。看好了，我只示范一遍。",
+          ContentFR = "Que voulez-vous, je suis aussi gentille que jolie. Regardez bien, je ne vais vous le montrer qu’une fois.",
+          DialogueId = 12080921,
+          GUID = "1E3E4A1A",
+          SpeakNpcId = 270001
+        },
+        [12081000] = {
+          Content = "卡嘉灵巧地将地上的零件以眼花缭乱的速度组装在了一起。卡诺看着卡嘉的操作过程，逐渐呆在了原地，陷入了久久的沉思。",
+          ContentFR = "Avec une dextérité impressionnante, Katya assembla les pièces éparpillées au sol à une vitesse vertigineuse. Carnot suivit chacun de ses gestes, puis resta peu à peu figé sur place, plongé dans une longue réflexion.",
+          DialogueId = 12081000,
+          GUID = "1E3E5710",
+          NextDialogue = 12081001
+        },
+        [12081001] = {
+          Content = "原来是这样……把压力分散到三个辅助结构上，再用环状循环来冷却……我之前怎么就没想到……",
+          ContentFR = "Alors c’était ça... Répartir la pression sur trois structures auxiliaires, puis utiliser un circuit annulaire pour refroidir l’ensemble... Comment est-ce que je n’y ai pas pensé plus tôt... ?",
+          DialogueId = 12081001,
+          GUID = "1E3E573A",
+          NextDialogue = 12081002,
+          SpeakNpcId = 270003
+        },
+        [12081002] = {
+          Content = "这样一来，就算降低外装甲的材料强度，减震装置也能保护其中的操作者不受伤害……",
+          ContentFR = "Avec ça, même en réduisant la résistance du blindage extérieur, le système d’amortissement pourrait empêcher l’opérateur d’être blessé...",
+          DialogueId = 12081002,
+          GUID = "1E3E5764",
+          NextDialogue = 12081003,
+          SpeakNpcId = 270003
+        },
+        [12081003] = {
+          Content = "要是把外装甲换成次一点的钢……不，再大胆一点，换成铜！那样的话，省下来的制造成本就能达到要求了！",
+          ContentFR = "Si je remplaçais le blindage extérieur par un acier de qualité inférieure... Non, autant aller plus loin : du cuivre ! Là, le coût de fabrication respecterait enfin les exigences !",
+          DialogueId = 12081003,
+          GUID = "1E3E578E",
+          NextDialogue = 12081004,
+          SpeakNpcId = 270003
+        },
+        [12081004] = {
+          Content = "能行吗？必须赶紧再做一次实验……",
+          ContentFR = "Ça pourrait marcher ? Il faut absolument que je refasse un essai au plus vite...",
+          DialogueId = 12081004,
+          GUID = "1E3E57B8",
+          NextDialogue = 12081005,
+          SpeakNpcId = 270003
+        },
+        [12081005] = {
+          Content = "喂喂——还在吗？你们读书读多了的呆子都这么擅长无视别人的吗？",
+          ContentFR = "Hé ho— Je suis toujours là, vous savez ? Vous autres intellos, vous êtes tous aussi doués pour ignorer les gens ?",
+          DialogueId = 12081005,
+          GUID = "1E3E57E2",
+          NextDialogue = 12081006,
+          SpeakNpcId = 270001
+        },
+        [12081006] = {
+          Content = "不好意思。我卡了几年的难题，竟然就这么被你随手解出来了。太让我震惊了，一时间没顾得上别的……",
+          ContentFR = "Désolé. Ça fait des années que je bloque sur ce problème, et vous venez de le résoudre comme si de rien n’était. J’étais tellement stupéfait que j’en ai complètement oublié le reste...",
+          DialogueId = 12081006,
+          GUID = "1E3E580C",
+          NextDialogue = 12081007,
+          SpeakNpcId = 270003
+        }
+      }
+    end
+  },
+  {
+    MinKey = 12081007,
+    MaxKey = 12081835,
+    Loader = function()
+      return {
+        [12081007] = {
+          Content = "嗯嗯，好的，知道了。然后呢？",
+          ContentFR = "Hmm hmm, d’accord, j’ai compris. Et ensuite ?",
+          DialogueId = 12081007,
+          GUID = "1E3E5836",
+          NextDialogue = 12081008,
+          SpeakNpcId = 270001
+        },
+        [12081008] = {
+          Content = "…………",
+          ContentFR = "...",
+          DialogueId = 12081008,
+          GUID = "1E3E5860",
+          NextDialogue = 12081009,
+          SpeakNpcId = 270003
+        },
+        [12081009] = {
+          Content = "抱歉，虽然这是天大的恩惠，但我还是不能做出违反原则的事情。",
+          ContentFR = "Désolé. Même si ce que vous venez de faire pour moi est inestimable, je ne peux toujours pas aller à l’encontre de mes principes.",
+          DialogueId = 12081009,
+          GUID = "1E3E588A",
+          NextDialogue = 12081010,
+          SpeakNpcId = 270003
+        },
+        [12081010] = {
+          Content = "但是，尽管听起来很厚脸皮，我恳请你把这个技术让给我！你简直不知道这对很多人来说意味着什么！",
+          ContentFR = "Mais... même si c’est terriblement effronté de ma part, je vous en supplie : cédez-moi cette technologie ! Vous n’imaginez pas ce que cela représenterait pour tant de gens !",
+          DialogueId = 12081010,
+          GUID = "1E3E58B4",
+          NextDialogue = 12081011,
+          SpeakNpcId = 270003
+        },
+        [12081011] = {
+          Content = "要是减震装置可以普及，那些矿洞里的劳工就不用再以身躯直接承受机器运作的压力，也不用再因为脊椎受损而后半生瘫痪在床……",
+          ContentFR = "Si ce système d’amortissement pouvait être généralisé, les ouvriers des mines n’auraient plus à encaisser directement dans leur corps les contraintes produites par les machines. Ils ne finiraient plus paralysés à vie à cause de blessures à la colonne vertébrale",
+          DialogueId = 12081011,
+          GUID = "1E3E58DE",
+          NextDialogue = 12081012,
+          SpeakNpcId = 270003
+        },
+        [12081012] = {
+          Content = "我是不是漏听了一句谢谢？",
+          ContentFR = "Il me semble que j’ai raté un petit « merci », non ?",
+          DialogueId = 12081012,
+          GUID = "1E3E5908",
+          NextDialogue = 12081013,
+          SpeakNpcId = 270001
+        },
+        [12081013] = {
+          Content = "……啊？你说什么？",
+          ContentFR = "... Hein ? Qu’est-ce que vous avez dit ?",
+          DialogueId = 12081013,
+          GUID = "1E3E5932",
+          NextDialogue = 12081014,
+          SpeakNpcId = 270003
+        },
+        [12081014] = {
+          Content = "呜呜，我们神弃者同盟也是会扶老奶奶过马路的，要是被你误会成青面獠牙的怪兽，人家会很伤心的呢。",
+          ContentFR = "Bouhou... Vous savez, même les Déchus aident parfois les petites grand-mères à traverser la rue. Si vous nous prenez pour des monstres aux crocs acérés, vous allez me briser le cœur.",
+          DialogueId = 12081014,
+          GUID = "1E3E595C",
+          NextDialogue = 12081015,
+          SpeakNpcId = 270001
+        },
+        [12081015] = {
+          Content = "这、这样吗……对不起，谢谢…………",
+          ContentFR = "C-C’est vrai... ? Désolé. Merci...",
+          DialogueId = 12081015,
+          GUID = "1E3E5986",
+          NextDialogue = 12081016,
+          SpeakNpcId = 270003
+        },
+        [12081016] = {
+          Content = "哈哈哈哈哈，你可真容易上当，当然是骗你的！",
+          ContentFR = "Hahahaha ! Vous êtes vraiment facile à avoir ! Évidemment que je vous mentais !",
+          DialogueId = 12081016,
+          GUID = "1E3E59B0",
+          NextDialogue = 12081017,
+          SpeakNpcId = 270001
+        },
+        [12081017] = {
+          Content = "你想的没错，神弃者同盟的人大多数都是你眼中杀人放火的疯子。我呢，也不是大发善心。单纯是你那技术太烂了，让人看着碍眼。",
+          ContentFR = "Vous aviez raison depuis le début. La plupart des Déchus sont exactement le genre de fous meurtriers et incendiaires que vous imaginez. Et moi non plus, je ne fais pas ça par bonté d’âme. Votre technique était simplement tellement mauvaise que ça me faisait mal aux yeux.",
+          DialogueId = 12081017,
+          GUID = "1E3E59DA",
+          NextDialogue = 12081018,
+          SpeakNpcId = 270001
+        },
+        [12081018] = {
+          Content = "别多想，举手之劳而已。",
+          ContentFR = "N’allez pas vous faire des idées. Ça ne m’a demandé aucun effort.",
+          DialogueId = 12081018,
+          GUID = "1E3E5A04",
+          NextDialogue = 12081019,
+          SpeakNpcId = 270001
+        },
+        [12081019] = {
+          Content = "…………",
+          ContentFR = "...",
+          DialogueId = 12081019,
+          GUID = "1E3E5A2E",
+          NextDialogue = 12081020,
+          SpeakNpcId = 270003
+        },
+        [12081020] = {
+          Content = "好啦。想必和一个恐怖分子交谈这么久，你一定浑身不自在，那我差不多也该告辞啦。",
+          ContentFR = "Bon. Après avoir discuté aussi longtemps avec une terroriste, vous devez être terriblement mal à l’aise. Je crois qu’il est temps pour moi de prendre congé.",
+          DialogueId = 12081020,
+          GUID = "1E3E5A58",
+          NextDialogue = 12081021,
+          SpeakNpcId = 270001
+        },
+        [12081021] = {
+          Content = "哦对了，顺带一提，之前的改进思路是你自己想出来的吗？",
+          ContentFR = "Ah, au fait. Cette idée d’amélioration que vous aviez avant... vous l’avez trouvée vous-même ?",
+          DialogueId = 12081021,
+          GUID = "1E3E5A82",
+          NextDialogue = 12081022,
+          SpeakNpcId = 270001
+        },
+        [12081022] = {
+          Content = "不，我不能冒领别人的发明，这是我从一本机械制造笔记里看来的。",
+          ContentFR = "Non. Je ne peux pas m’attribuer l’invention de quelqu’un d’autre. Je l’ai découverte dans un carnet consacré à la conception mécanique.",
+          DialogueId = 12081022,
+          GUID = "1E3E5AAC",
+          NextDialogue = 12081023,
+          SpeakNpcId = 270003
+        },
+        [12081023] = {
+          Content = "那本笔记的所有者名字被划掉了，所以我没法告诉你这个技术的来历。如果有一天我找到了那个人的名字，我一定会原原本本地将他的功劳公之于众。",
+          ContentFR = "Le nom de son propriétaire avait été rayé, alors je ne peux pas vous dire d’où vient cette technique. Mais si je découvre un jour qui il était, je ferai connaître son mérite au grand jour, sans rien m’attribuer.",
+          DialogueId = 12081023,
+          GUID = "1E3E5AD6",
+          NextDialogue = 12081024,
+          SpeakNpcId = 270003
+        },
+        [12081024] = {
+          Content = "笔记？哪来的？",
+          ContentFR = "Un carnet ? Vous l’avez trouvé où ?",
+          DialogueId = 12081024,
+          GUID = "1E3E5B00",
+          NextDialogue = 12081025,
+          SpeakNpcId = 270001
+        },
+        [12081025] = {
+          Content = "……意外获得它的时候，我还只是个不得志的车间修理工。某天我闲来没事想着打发时间，于是随手翻开了资料库角落里一本破破烂烂的笔记。",
+          ContentFR = "... Quand je suis tombé dessus par hasard, je n’étais encore qu’un réparateur d’atelier sans avenir. Un jour, alors que je cherchais simplement de quoi tuer le temps, j’ai ouvert au hasard un vieux carnet tout abîmé qui traînait dans un coin des archives.",
+          DialogueId = 12081025,
+          GUID = "1E3E5B2A",
+          NextDialogue = 12081026,
+          SpeakNpcId = 270003
+        },
+        [12081026] = {
+          Content = "一开始，我只是带着可有可无的心情随便翻一翻。但看了几页后，我就不知不觉地坐直了。",
+          ContentFR = "Au début, je le feuilletais sans vraiment y prêter attention. Mais après quelques pages, je me suis retrouvé à me redresser sur ma chaise sans même m’en rendre compte.",
+          DialogueId = 12081026,
+          GUID = "1E3E5B54",
+          NextDialogue = 12081027,
+          SpeakNpcId = 270003
+        },
+        [12081027] = {
+          Content = "那本笔记里记录了很多前瞻性的想法，能解决帝国当前运作中机械的很多痛点，我不知道这样建设性的内容为什么会被塞在这种小角落里不见天日。",
+          ContentFR = "Ce carnet contenait quantité d’idées en avance sur leur temps, capables de résoudre beaucoup des problèmes que rencontrent actuellement les machines de l’Empire. Je ne comprenais pas pourquoi quelque chose d’aussi utile avait été abandonné dans un coin, condamné à ne jamais voir la lumière du jour.",
+          DialogueId = 12081027,
+          GUID = "1E3E5B7E",
+          NextDialogue = 12081028,
+          SpeakNpcId = 270003
+        },
+        [12081028] = {
+          Content = "但内容还是其次的。那本笔记的扉页上写了几句话，看到的瞬间，那些文字像闪电一样击中了我……算了，说出来你肯定会笑话我。",
+          ContentFR = "Mais au fond, le contenu lui-même était presque secondaire. Sur la première page, quelques phrases étaient écrites. Dès que je les ai lues, elles m’ont frappé comme la foudre... Enfin, laissez tomber. Si je vous raconte ça, vous allez sûrement vous moquer de moi.",
+          DialogueId = 12081028,
+          GUID = "1E3E5BA8",
+          NextDialogue = 12081029,
+          SpeakNpcId = 270003
+        },
+        [12081029] = {
+          Content = "怎么？感谢我的时候千恩万谢，人家没有利用价值了就半句话都不愿意多说？好势利哦！",
+          ContentFR = "Oh ? Tout à l’heure, vous ne saviez plus comment me remercier, et maintenant que je ne vous suis plus utile, vous refusez même de m’accorder quelques mots ? Quel opportuniste~",
+          DialogueId = 12081029,
+          GUID = "1E3E5BD2",
+          NextDialogue = 12081030,
+          SpeakNpcId = 270001
+        },
+        [12081030] = {
+          Content = "……我说就是了。",
+          ContentFR = "... Très bien, je vais vous les dire.",
+          DialogueId = 12081030,
+          GUID = "1E3E5BFC",
+          NextDialogue = 12081031,
+          SpeakNpcId = 270003
+        },
+        [12081031] = {
+          Content = "“铁轨铺向远方，不是为了将人桎梏在工厂之中，而是为了让那些腿脚不便的人，也能抵达他们本该抵达的远方。”",
+          ContentFR = "« Si les rails s’étendent vers l’horizon, ce n’est pas pour enfermer les hommes dans les usines, mais pour permettre à ceux qui marchent difficilement d’atteindre eux aussi les lieux auxquels ils devraient pouvoir accéder. »",
+          DialogueId = 12081031,
+          GUID = "1E3E5C26",
+          NextDialogue = 12081032,
+          SpeakNpcId = 270003
+        },
+        [12081032] = {
+          Content = "“齿轮咬合的方式有千百种，但其转动的目的永远只有一个——那便是人的存在。”",
+          ContentFR = "« Il existe mille façons d’emboîter des engrenages, mais ils ne tournent jamais que pour une seule raison : l’être humain. »",
+          DialogueId = 12081032,
+          GUID = "1E3E5C50",
+          NextDialogue = 12081033,
+          SpeakNpcId = 270003
+        },
+        [12081033] = {
+          Content = "“机械技术的伟大之处，从来不在于它的产物有多么精密高效，而在于它愿意为谁而转动。”",
+          ContentFR = "« La grandeur de la mécanique ne réside pas dans la précision ou l’efficacité de ce qu’elle produit, mais dans ceux pour qui elle se met en mouvement. »",
+          DialogueId = 12081033,
+          GUID = "1E3E5C7A",
+          NextDialogue = 12081034,
+          SpeakNpcId = 270003
+        },
+        [12081034] = {
+          Content = "“如果有一天，你设计的机械让活生生的人也变成了机器，那么你就悖离了这门学问的初心。”",
+          ContentFR = "« Si un jour les machines que tu conçois transforment à leur tour des êtres vivants en machines, alors tu auras trahi la raison même pour laquelle cette discipline existe. »",
+          DialogueId = 12081034,
+          GUID = "1E3E5CA4",
+          NextDialogue = 12081035,
+          SpeakNpcId = 270003
+        },
+        [12081035] = {
+          Content = "读到这几句话的时候，我坐在资料库的角落里，四周静悄悄的，没有人。我反复读了好几遍……我没法解释为什么，但是那一刻，我感觉我并不是独自一人在坚持。",
+          ContentFR = "Quand j’ai lu ces phrases, j’étais assis seul dans un coin des archives. Tout était silencieux autour de moi. Je les ai relues encore et encore... Je ne saurais pas expliquer pourquoi, mais à cet instant, j’ai eu l’impression de ne plus être seul à m’accrocher à ces convictions.",
+          DialogueId = 12081035,
+          GUID = "1E3E5CCE",
+          NextDialogue = 12081036,
+          SpeakNpcId = 270003
+        },
+        [12081036] = {
+          Content = "哦……是吗？是挺好笑的。",
+          ContentFR = "Oh... vraiment ? C’est plutôt drôle, oui.",
+          DialogueId = 12081036,
+          GUID = "1E3E5CF8",
+          NextDialogue = 12081037,
+          SpeakNpcId = 270001
+        },
+        [12081037] = {
+          Content = "你不会感兴趣的，我早就说过。",
+          ContentFR = "Je vous avais bien dit que ça ne vous intéresserait pas.",
+          DialogueId = 12081037,
+          GUID = "1E3E5D22",
+          NextDialogue = 12081038,
+          SpeakNpcId = 270003
+        },
+        [12081038] = {
+          Content = "真是个无趣的故事，耽误了我宝贵的时间。那么再见啦。",
+          ContentFR = "Quelle histoire ennuyeuse. Vous venez de me faire perdre un temps précieux. Sur ce, au revoir~",
+          DialogueId = 12081038,
+          GUID = "1E3E5D4C",
+          NextDialogue = 12081039,
+          SpeakNpcId = 270001
+        },
+        [12081039] = {
+          Content = "还是说——再也不见，这是不是你更想听到的？",
+          ContentFR = "Ou alors— « adieu pour toujours », c’est plutôt ça que vous aviez envie d’entendre ?",
+          DialogueId = 12081039,
+          GUID = "1E3E5D76",
+          NextDialogue = 12081040,
+          SpeakNpcId = 270001
+        },
+        [12081040] = {
+          Content = "嘻嘻，你呆若木鸡的表情真好笑，总之呢，拜拜了，大工程师！",
+          ContentFR = "Hihi, cette tête ahurie est vraiment trop drôle. Bref, bye-bye, grand ingénieur !",
+          DialogueId = 12081040,
+          GUID = "1E3E5DA0",
+          SpeakNpcId = 270001
+        },
+        [12081100] = {
+          Content = "回来了？现在四处没人，我总算能说话了吧？",
+          ContentFR = "Te revoilà ? Il n’y a personne autour, maintenant. J’ai enfin le droit de parler ?",
+          DialogueId = 12081100,
+          GUID = "1E3E6778",
+          NextDialogue = 12081101,
+          SpeakNpcId = 270002
+        },
+        [12081101] = {
+          Content = "唉，拿你没办法，说吧说吧——",
+          ContentFR = "<I>Pff...</> Qu’est-ce que je vais faire de toi ? Vas-y, parle—",
+          DialogueId = 12081101,
+          GUID = "1E3E67A2",
+          NextDialogue = 12081102,
+          SpeakNpcId = 270001
+        },
+        [12081102] = {
+          Content = "这就是你的计划是吗？你狗***的计划！放跑了一个知情人，等着他向帝国告密！",
+          ContentFR = "C’était ça, ton plan ? Ton plan de merde ?! Laisser repartir quelqu’un qui sait tout et attendre tranquillement qu’il aille nous dénoncer à l’Empire ?!",
+          DialogueId = 12081102,
+          GUID = "1E3E67CC",
+          NextDialogue = 12081103,
+          SpeakNpcId = 270002
+        },
+        [12081103] = {
+          Content = "搞什么，你疯了吗？！看到一个和你一样打心里爱修那些破铜烂铁的同行，大发善心了？",
+          ContentFR = "Mais qu’est-ce qui te prend ? T’es devenue folle ?! T’as vu un type qui adore bricoler la ferraille autant que toi et ton cœur s’est soudain mis à fondre ?",
+          DialogueId = 12081103,
+          GUID = "1E3E67F6",
+          NextDialogue = 12081104,
+          SpeakNpcId = 270002
+        },
+        [12081104] = {
+          Content = "认识你这么久，我怎么不知道你有善心这种东西了，嗯？",
+          ContentFR = "Ça fait tout ce temps qu’on se connaît, et j’ignorais encore que tu avais un cœur, figure-toi.",
+          DialogueId = 12081104,
+          GUID = "1E3E6820",
+          NextDialogue = 12081105,
+          SpeakNpcId = 270002
+        },
+        [12081105] = {
+          Content = "呜哇，你好凶哦，人家怕怕的。",
+          ContentFR = "Ouh là là, qu’est-ce que tu peux être méchant~ J’ai peur, moi.",
+          DialogueId = 12081105,
+          GUID = "1E3E684A",
+          NextDialogue = 12081106,
+          SpeakNpcId = 270001
+        },
+        [12081106] = {
+          Content = "别想和我装傻。刚刚为什么要阻止我灭口那个人？你最好给我一个说得过去的解释。",
+          ContentFR = "Arrête de faire l’idiote. Pourquoi tu m’as empêché de le faire taire définitivement ? T’as intérêt à me donner une explication qui tienne debout.",
+          DialogueId = 12081106,
+          GUID = "1E3E6874",
+          NextDialogue = 12081107,
+          SpeakNpcId = 270002
+        },
+        [12081107] = {
+          Content = "回去我就向同盟一五一十汇报这次行动的细节，要是搞砸了，责任全都算在你头上！",
+          ContentFR = "À notre retour, je raconterai tout dans les moindres détails aux Déchus. Si cette opération tourne mal, tu porteras toute la responsabilité !",
+          DialogueId = 12081107,
+          GUID = "1E3E689E",
+          NextDialogue = 12081108,
+          SpeakNpcId = 270002
+        },
+        [12081108] = {
+          Content = "唉……你该不会以为你那些拙劣的威胁和诱惑管用吧？你听过北风和太阳的故事吗？",
+          ContentFR = "<I>Pff...</> Tu crois vraiment que tes menaces grossières et tes belles promesses allaient fonctionner ? Tu connais l’histoire du Vent du Nord et du Soleil ?",
+          DialogueId = 12081108,
+          GUID = "1E3E68C8",
+          NextDialogue = 12081109,
+          SpeakNpcId = 270001
+        },
+        [12081109] = {
+          Content = "听过。然后呢？你想说什么？",
+          ContentFR = "Oui. Et alors ? Où tu veux en venir ?",
+          DialogueId = 12081109,
+          GUID = "1E3E68F2",
+          NextDialogue = 12081110,
+          SpeakNpcId = 270002
+        },
+        [12081110] = {
+          Content = "我是那穷凶极恶的北风，你想当那温声细语的太阳？",
+          ContentFR = "Moi, je serais le terrible Vent du Nord, et toi, tu veux jouer le gentil Soleil ?",
+          DialogueId = 12081110,
+          GUID = "1E3E691C",
+          NextDialogue = 12081111,
+          SpeakNpcId = 270002
+        },
+        [12081111] = {
+          Content = "也没见那工程师对你敞开心怀啊，人不是照样拒绝了你，嗤，惹人发笑。",
+          ContentFR = "Ton ingénieur ne t’a pas ouvert son cœur pour autant. Il t’a refusée exactement comme moi. <I>Pff...</> Ridicule.",
+          DialogueId = 12081111,
+          GUID = "1E3E6946",
+          NextDialogue = 12081112,
+          SpeakNpcId = 270002
+        },
+        [12081112] = {
+          Content = "省省吧。我可没想说帝国间谍的那套理论。",
+          ContentFR = "Épargne-moi ça. Ce n’est pas cette théorie d’espion impérial que j’essaie de te servir.",
+          DialogueId = 12081112,
+          GUID = "1E3E6970",
+          NextDialogue = 12081113,
+          SpeakNpcId = 270001
+        },
+        [12081113] = {
+          Content = "在那些畏手畏脚的卡戎同胞看来，我们神弃者同盟可能确实是凶猛的北风，吹打着他们破烂的庇护所。但他们忘了一点，海伯利亚帝国，可是一直高悬于他们头上的烈日。",
+          ContentFR = "Aux yeux de nos frères Charons, trop effrayés pour agir, les Déchus ressemblent peut-être effectivement à un Vent du Nord violent qui malmène leurs abris délabrés. Mais ils oublient une chose : l’Empire Hyperboréen, lui, est le soleil brûlant qui reste suspendu en permanence au-dessus de leur tête.",
+          DialogueId = 12081113,
+          GUID = "1E3E699A",
+          NextDialogue = 12081114,
+          SpeakNpcId = 270001
+        },
+        [12081114] = {
+          Content = "它啊，不分时间，不分地点，永恒地散发出酷热的光芒，烤干大地上每一滴水分，剥削走每一个活物的生机，不顾它们的死活。自千年前以来从未有过更改。",
+          ContentFR = "Peu importe l’heure, peu importe l’endroit, il déverse sans cesse sa chaleur écrasante. Il assèche chaque goutte d’eau sur cette terre et arrache jusqu’à la dernière parcelle de vie à tout ce qui respire, sans jamais se soucier de savoir qui survivra. Et depuis mille ans, rien n’a changé.",
+          DialogueId = 12081114,
+          GUID = "1E3E69C4",
+          NextDialogue = 12081115,
+          SpeakNpcId = 270001
+        },
+        [12081115] = {
+          Content = "这种时候，“北风”什么都不用做，只要让我们的卡戎同胞看到烈日毫无遮挡的暴晒，你猜怎么样？那炽热歹毒的光辉自然会让他们改变心意。",
+          ContentFR = "Dans ce cas, le « Vent du Nord » n’a même pas besoin de faire quoi que ce soit. Il suffit de laisser nos frères Charons sentir le soleil les brûler sans le moindre abri. Et tu sais ce qui se passera ? Cette lumière cruelle et brûlante finira naturellement par leur faire changer d’avis.",
+          DialogueId = 12081115,
+          GUID = "1E3E69EE",
+          NextDialogue = 12081116,
+          SpeakNpcId = 270001
+        },
+        [12081116] = {
+          Content = "你是说……",
+          ContentFR = "Tu veux dire que...",
+          DialogueId = 12081116,
+          GUID = "1E3E6A18",
+          NextDialogue = 12081117,
+          SpeakNpcId = 270002
+        },
+        [12081117] = {
+          Content = "等着瞧吧，事情顺利进行着呢，很快你就能明白了。",
+          ContentFR = "Attends un peu et regarde. Tout se déroule comme prévu. Tu comprendras très bientôt.",
+          DialogueId = 12081117,
+          GUID = "1E3E6A42",
+          SpeakNpcId = 270001
+        },
+        [12081200] = {
+          Content = "老太婆，你怎么还在这闷头做研究呢。",
+          ContentFR = "La vieille, t’es encore là à t’enterrer dans tes recherches ?",
+          DialogueId = 12081200,
+          GUID = "1E3E77E0",
+          NextDialogue = 12081201,
+          SpeakNpcId = 270001
+        },
+        [12081201] = {
+          Content = "列奥研究员最近天天去院长面前刷脸汇报，忙前忙后，再不上上心，你的研究成果都要被他抢走啦。",
+          ContentFR = "Ces derniers temps, le chercheur Leo va tous les jours se montrer devant le directeur pour lui faire ses rapports. Il court partout pour se faire remarquer. Si tu continues à t’en moquer, il va finir par te voler tous les mérites de tes recherches.",
+          DialogueId = 12081201,
+          GUID = "1E3E780A",
+          NextDialogue = 12081202,
+          SpeakNpcId = 270001
+        },
+        [12081202] = {
+          Content = "列奥研究员想要那些虚名，那让给他就好。都是些无关紧要的小事。",
+          ContentFR = "Si Leo tient tant à ces honneurs sans importance, qu’il les prenne. Ce ne sont que des détails.",
+          DialogueId = 12081202,
+          GUID = "1E3E7834",
+          NextDialogue = 12081203,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081203] = {
+          Content = "唉，真不知道你怎么保持这么好的心态的……",
+          ContentFR = "<I>Pff...</> Je ne sais vraiment pas comment tu fais pour rester aussi tranquille...",
+          DialogueId = 12081203,
+          GUID = "1E3E785E",
+          NextDialogue = 12081204,
+          SpeakNpcId = 270001
+        },
+        [12081204] = {
+          Content = "中年女性工程师停下了手上的工作，转向了卡嘉。",
+          ContentFR = "L’ingénieure d’âge mûr interrompit son travail et se tourna vers Katya.",
+          DialogueId = 12081204,
+          GUID = "1E3E7888",
+          NextDialogue = 12081205
+        },
+        [12081205] = {
+          Content = "卡嘉，你有想过，人类文明最大的恩赐是什么吗？",
+          ContentFR = "Katya, t’es-tu déjà demandé quel était le plus grand don dont bénéficie la civilisation humaine ?",
+          DialogueId = 12081205,
+          GUID = "1E3E78B2",
+          NextDialogue = 12081206,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081206] = {
+          Content = "恩赐？哈哈哈……这是什么词，好滑稽！",
+          ContentFR = "Un don ? Hahahaha... C’est quoi, ce mot ? Ça sonne tellement ridicule !",
+          DialogueId = 12081206,
+          GUID = "1E3E78DC",
+          NextDialogue = 12081207,
+          SpeakNpcId = 270001
+        },
+        [12081207] = {
+          Content = "要是走在路上，有个人愿意平白无故送我五百万，那大概能算得上吧。或者能升官加禄也不错～可惜呢，这等好事是从来没发生过。",
+          ContentFR = "Si quelqu’un me croisait dans la rue et décidait de me donner cinq millions sans aucune raison, là, peut-être que je pourrais appeler ça un don. Une promotion avec une belle augmentation, ça m’irait aussi~ Dommage que ce genre de miracle ne me soit jamais arrivé.",
+          DialogueId = 12081207,
+          GUID = "1E3E7906",
+          NextDialogue = 12081208,
+          SpeakNpcId = 270001
+        },
+        [12081208] = {
+          Content = "你要说“诅咒”这个词，我熟。卡戎的角是诅咒，活着是一种诅咒，所有倒霉事统统都是诅咒。",
+          ContentFR = "Par contre, « malédiction », ça, je connais. Les cornes des Charons sont une malédiction, être en vie est une malédiction... Dès qu’il arrive quelque chose de mauvais, hop, c’est encore une malédiction.",
+          DialogueId = 12081208,
+          GUID = "1E3E7930",
+          NextDialogue = 12081209,
+          SpeakNpcId = 270001
+        },
+        [12081209] = {
+          Content = "毕竟嘛，坏事总比好事多，而那狗屁恩赐从来没有降临过，对不对？",
+          ContentFR = "Après tout, les mauvaises choses arrivent bien plus souvent que les bonnes, tandis que ces foutus « dons », eux, ne tombent jamais sur personne. Pas vrai ?",
+          DialogueId = 12081209,
+          GUID = "1E3E795A",
+          NextDialogue = 12081210,
+          SpeakNpcId = 270001
+        },
+        [12081210] = {
+          Content = "……不，卡嘉。太阳和知识，这是世界上最无私的两种恩赐。",
+          ContentFR = "... Non, Katya. Le soleil et la connaissance sont les deux dons les plus désintéressés qui soient.",
+          DialogueId = 12081210,
+          GUID = "1E3E7984",
+          NextDialogue = 12081211,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081211] = {
+          Content = "太阳的光辉每日清晨准时降临，普照大地。无论贫贵富贱，那光芒会一视同仁地洒落在每个人的屋前，让植物生长出果实，喂养生灵万物，使它们得以存续。",
+          ContentFR = "Chaque matin, la lumière du soleil revient sans faute et illumine la terre entière. Riche ou pauvre, puissant ou humble, ses rayons atteignent le seuil de chacun sans faire de distinction. Elle fait pousser les plantes, mûrir les fruits et nourrit tous les êtres vivants afin qu’ils puissent continuer d’exister.",
+          DialogueId = 12081211,
+          GUID = "1E3E79AE",
+          NextDialogue = 12081212,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081212] = {
+          Content = "知识也是一样。它可以在任何人的心中播下种子，也是最有可能让人类走出黑夜的原动力。知识可以带来科技的进步，能够在不久的将来终结一切苦难和饥饿。",
+          ContentFR = "Il en va de même pour la connaissance. Elle peut semer une graine dans l’esprit de n’importe qui, et c’est peut-être la force qui a le plus de chances de conduire l’humanité hors de la nuit. La connaissance permet au progrès technologique d’avancer et pourrait, dans un avenir proche, mettre fin à la souffrance et à la faim.",
+          DialogueId = 12081212,
+          GUID = "1E3E79D8",
+          NextDialogue = 12081213,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081213] = {
+          Content = "既然拥有了这样珍贵的恩赐，我们就不必汲汲于眼前的得失——",
+          ContentFR = "Puisque nous avons reçu un don aussi précieux, nous n’avons pas à nous préoccuper sans cesse de ce que nous gagnons ou perdons aujourd’hui—",
+          DialogueId = 12081213,
+          GUID = "1E3E7A02",
+          NextDialogue = 12081214,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081214] = {
+          Content = "停停停，老太婆，你要是说教瘾犯了，我的建议呢是自己生一个孩子去教养。再不济呢，还有福利院里没上过学的孤儿们嗷嗷待哺地等着你，绝对让你一次性满足个够。",
+          ContentFR = "Stop, stop, stop. La vieille, si ton envie de faire la morale te démange à ce point, mon conseil, c’est de faire un enfant et de lui apprendre la vie. Et au pire, il y a plein d’orphelins qui n’ont jamais mis les pieds à l’école et qui n’attendent que toi. Là, tu pourras te défouler autant que tu veux.",
+          DialogueId = 12081214,
+          GUID = "1E3E7A2C",
+          NextDialogue = 12081215,
+          SpeakNpcId = 270001
+        },
+        [12081215] = {
+          Content = "其貌不扬的中年女性工程师沉默了，失望的神色从她脸上一闪而过。",
+          ContentFR = "L’ingénieure d’âge mûr à l’apparence quelconque se tut. Une lueur de déception traversa brièvement son visage.",
+          DialogueId = 12081215,
+          GUID = "1E3E7A56",
+          NextDialogue = 12081216
+        },
+        [12081216] = {
+          Content = "看到了她的表情，卡嘉顿住了。",
+          ContentFR = "En voyant son expression, Katya s’interrompit.",
+          DialogueId = 12081216,
+          GUID = "1E3E7A80",
+          NextDialogue = 12081217
+        },
+        [12081217] = {
+          Content = "算了算了，你想说，说就是了——当然啦，听不听是我的事。",
+          ContentFR = "Bon, bon... Si tu veux parler, parle— Mais après, que je t’écoute ou pas, c’est mon affaire.",
+          DialogueId = 12081217,
+          GUID = "1E3E7AAA",
+          NextDialogue = 12081218,
+          SpeakNpcId = 270001
+        },
+        [12081218] = {
+          Content = "……卡嘉，你是我见过在机械方面最有天赋的人。",
+          ContentFR = "... Katya, tu es la personne la plus douée en mécanique que j’aie jamais rencontrée.",
+          DialogueId = 12081218,
+          GUID = "1E3E7AD4",
+          NextDialogue = 12081219,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081219] = {
+          Content = "很多人，比如列奥研究员，他们仅仅将机械知识视作为一种工具和手段。但你不一样，你的天赋还能创造出更多的东西。",
+          ContentFR = "Beaucoup de gens, comme Leo, considèrent la mécanique comme un simple outil, un moyen d’obtenir quelque chose. Mais toi, tu es différente. Ton talent pourrait servir à créer bien davantage.",
+          DialogueId = 12081219,
+          GUID = "1E3E7AFE",
+          NextDialogue = 12081220,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081220] = {
+          Content = "比如说——一个幸福的社会。",
+          ContentFR = "Par exemple... une société où les gens seraient heureux.",
+          DialogueId = 12081220,
+          GUID = "1E3E7B28",
+          NextDialogue = 12081221,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081221] = {
+          Content = "如今我们所生活的时代，钢铁的洪流和铁路线将帝国的各个角落连接在一起，荒原中的孤镇能够获得远方运来的煤炭和食物，生病的孩子被送到城市中得到医治。",
+          ContentFR = "À notre époque, les flots d’acier et les voies ferrées relient désormais tous les recoins de l’Empire. Des bourgades isolées au milieu des terres désolées peuvent recevoir du charbon et de la nourriture venus de très loin. Des enfants malades peuvent être conduits jusqu’aux villes pour y être soignés.",
+          DialogueId = 12081221,
+          GUID = "1E3E7B52",
+          NextDialogue = 12081222,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081222] = {
+          Content = "这些都是科技进步的力量——但还远远不够。",
+          ContentFR = "Voilà ce que permet le progrès technologique— Mais nous sommes encore très loin d’en avoir fait assez.",
+          DialogueId = 12081222,
+          GUID = "1E3E7B7C",
+          NextDialogue = 12081223,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081223] = {
+          Content = "工人们还不得不在矿洞底层出卖劳力，飞扬的月石粉尘戕害着他们的肺部。天灾频频毁坏河堤和田地，制造饥不果腹的荒年。这些是我们能够解决的课题。",
+          ContentFR = "Les ouvriers sont toujours contraints de vendre leur force au fond des mines, tandis que la poussière de Phoxène ravage leurs poumons. Les catastrophes naturelles détruisent encore régulièrement les digues et les champs, provoquant des années de famine. Ce sont pourtant des problèmes que nous pouvons résoudre.",
+          DialogueId = 12081223,
+          GUID = "1E3E7BA6",
+          NextDialogue = 12081224,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081224] = {
+          Content = "等到每个人都能用上干净的水和明亮的灯的那一天，索拉也好，卡戎也好，人人都能过上吃得饱、穿得暖的日子。不必再为了争夺资源相互仇恨。",
+          ContentFR = "Le jour où chacun aura accès à de l’eau propre et à un bon éclairage, qu’il soit Sola ou Charon, tous pourront manger à leur faim et se vêtir chaudement. Plus personne n’aura besoin de haïr son voisin pour quelques ressources.",
+          DialogueId = 12081224,
+          GUID = "1E3E7BD0",
+          NextDialogue = 12081225,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081225] = {
+          Content = "到那时候，卡嘉，千千万万个像你这样的年轻人，都可以走进学校，拿起扳手和尺规，堂堂正正地追寻自己的梦想……这就是我想要的未来。",
+          ContentFR = "Et ce jour-là, Katya, des milliers et des milliers de jeunes comme toi pourront entrer dans une école, prendre une clé et un compas entre leurs mains et poursuivre leurs rêves la tête haute... Voilà le futur que j’aimerais voir.",
+          DialogueId = 12081225,
+          GUID = "1E3E7BFA",
+          NextDialogue = 12081226,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081226] = {
+          Content = "你说完了？我能发言了吗？",
+          ContentFR = "Tu as fini ? J’ai le droit de parler, maintenant ?",
+          DialogueId = 12081226,
+          GUID = "1E3E7C24",
+          NextDialogue = 12081227,
+          SpeakNpcId = 270001
+        },
+        [12081227] = {
+          Content = "卡嘉，你有什么想说的，随时都可以说出来。",
+          ContentFR = "Katya, si tu as quelque chose à dire, tu peux toujours me le dire.",
+          DialogueId = 12081227,
+          GUID = "1E3E7C4E",
+          NextDialogue = 12081228,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081228] = {
+          Content = "都是些理想主义的狗屁言论。你是不是太久没到外面的世界看过了？",
+          ContentFR = "Tout ça, c’est du baratin idéaliste. Ça fait combien de temps que t’as pas mis les pieds dehors ?",
+          DialogueId = 12081228,
+          GUID = "1E3E7C78",
+          NextDialogue = 12081229,
+          SpeakNpcId = 270001
+        },
+        [12081229] = {
+          Content = "一张最次的火车票两百多银币，哪个穷人买得起。科技发展得再好，那也是贵族老爷的事。",
+          ContentFR = "Même le billet de train le moins cher coûte plus de deux cents pièces d’argent. Quel pauvre peut se permettre ça ? La technologie peut bien progresser autant qu’elle veut, ça restera toujours une affaire de nobles.",
+          DialogueId = 12081229,
+          GUID = "1E3E7CA2",
+          NextDialogue = 12081230,
+          SpeakNpcId = 270001
+        },
+        [12081230] = {
+          Content = "……那是因为火车的制造成本还太过高昂，无法惠及到每一个人。",
+          ContentFR = "... C’est parce que le coût de fabrication des trains reste encore trop élevé pour que tout le monde puisse en profiter.",
+          DialogueId = 12081230,
+          GUID = "1E3E7CCC",
+          NextDialogue = 12081231,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081231] = {
+          Content = "不不不，外面的世界，总是事与愿违的——相信我，我见得多了。至于我们底层人，只会越来越烂，越来越活不起。",
+          ContentFR = "Non, non. Dans le monde réel, les choses ne se passent jamais comme on l’espère— Crois-moi, j’en ai assez vu. Et pour ceux d’entre nous qui sont tout en bas, ça ne fera qu’empirer. Vivre deviendra toujours plus difficile.",
+          DialogueId = 12081231,
+          GUID = "1E3E7CF6",
+          NextDialogue = 12081232,
+          SpeakNpcId = 270001
+        },
+        [12081232] = {
+          Content = "到时候，要是看到想象中的景象完全落空，你可不要哭鼻子才是。",
+          ContentFR = "Alors, le jour où tu verras que tout ce que tu imaginais ne s’est jamais réalisé... viens pas pleurer.",
+          DialogueId = 12081232,
+          GUID = "1E3E7D20",
+          SpeakNpcId = 270001
+        },
+        [12081300] = {
+          Content = "跟我来。车站内暂时不太安全，我们从锻铁厂抄一条捷径过去。",
+          ContentFR = "Suis-moi. La gare n’est pas très sûre pour le moment. On va prendre un raccourci par les Installations de forge.",
+          DialogueId = 12081300,
+          Duration = 7,
+          GUID = "1E3E8848",
+          GuideFacialId = "KajiaNew_Shock",
+          HeadIconType = "Special",
+          NextDialogue = 12081301,
+          SpeakNpcId = 270001
+        },
+        [12081301] = {
+          Content = "“牲王”，从昨天开始，你的脑子就像被驴踢过一样不太正常，现在还笑嘻嘻的，到底是在搞什么鬼勾当。",
+          ContentFR = "« Roi des Bêtes », depuis hier, on dirait qu’un âne t’a donné un coup de sabot dans le crâne. T’es plus bizarre que d’habitude, et maintenant tu souris toute seule... Qu’est-ce que tu mijotes encore ?",
+          DialogueId = 12081301,
+          Duration = 9,
+          GUID = "1E3E8872",
+          GuideFacialId = "Haluoji_Afraid",
+          HeadIconType = "Special",
+          NextDialogue = 12081302,
+          SpeakNpcId = 270002
+        },
+        [12081302] = {
+          Content = "你要带我去哪，至少这点得说清楚吧？",
+          ContentFR = "Tu pourrais au moins me dire où tu m’emmènes, non ?",
+          DialogueId = 12081302,
+          Duration = 5,
+          GUID = "1E3E889C",
+          GuideFacialId = "Haluoji_Afraid",
+          HeadIconType = "Special",
+          NextDialogue = 12081303,
+          SpeakNpcId = 270002
+        },
+        [12081303] = {
+          Content = "闭上你的臭嘴，还有别叫我那个名字。我的忍耐是有限度的。",
+          ContentFR = "Ferme ta sale bouche. Et arrête de m’appeler comme ça. Ma patience a ses limites.",
+          DialogueId = 12081303,
+          Duration = 5,
+          GUID = "1E3E88C6",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081304,
+          SpeakNpcId = 270001
+        },
+        [12081304] = {
+          Content = "你——",
+          ContentFR = "T-Toi...",
+          DialogueId = 12081304,
+          Duration = 2,
+          GUID = "1E3E88F0",
+          GuideFacialId = "Haluoji_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081305,
+          SpeakNpcId = 270002
+        },
+        [12081305] = {
+          Content = "好啦好啦，要是你能做到安分一会儿，我就奖励你看一场好戏。怎么样，期待吗～",
+          ContentFR = "Bon, bon~ Si tu arrives à te tenir tranquille un petit moment, je te récompenserai avec un joli spectacle. Alors, impatient de voir ça ?",
+          DialogueId = 12081305,
+          Duration = 7,
+          GUID = "1E3E891A",
+          GuideFacialId = "KajiaNew_Smile",
+          HeadIconType = "Special",
+          NextDialogue = 12081306,
+          SpeakNpcId = 270001
+        },
+        [12081306] = {
+          Content = "别磨磨蹭蹭啦，快跟我来！",
+          ContentFR = "Allez, arrête de traîner et suis-moi !",
+          DialogueId = 12081306,
+          Duration = 4,
+          GUID = "1E3E8944",
+          GuideFacialId = "KajiaNew_Smile",
+          HeadIconType = "Special",
+          SpeakNpcId = 270001
+        },
+        [12081400] = {
+          Content = "兜了这么一大圈，害得我一身的好衣服都蹭上了煤灰。卡嘉，现在该说了吧，你到底想带我看什么？",
+          ContentFR = "On a fait tout ce détour et maintenant mes beaux vêtements sont couverts de suie... Katya, tu peux enfin me dire ce que tu voulais me montrer ?",
+          DialogueId = 12081400,
+          Duration = 8,
+          GUID = "1E3E98B0",
+          GuideFacialId = "Haluoji_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081401,
+          SpeakNpcId = 270002
+        },
+        [12081401] = {
+          Content = "嘘——来得正好，主演刚好就位了，听。",
+          ContentFR = "Chut— On arrive juste à temps. L’acteur principal vient d’entrer en scène. Écoute.",
+          DialogueId = 12081401,
+          Duration = 4,
+          GUID = "1E3E98DA",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          SpeakNpcId = 270001
+        },
+        [12081500] = {
+          Content = "怎么又是你？我不是说过，在有新的进展之前不要来找我吗？",
+          ContentFR = "Encore toi ? Je t’avais pourtant dit de ne plus venir me voir avant d’avoir fait de nouveaux progrès.",
+          DialogueId = 12081500,
+          GUID = "1E3EA918",
+          NextDialogue = 12081501,
+          SpeakNpcId = 270005
+        },
+        [12081501] = {
+          Content = "你知道我的时间有多宝贵吗？每一秒换算成银币，都够你一个月的工钱了，现在我本来应该在审批南区的军需单！你当我是你车间的工头，随叫随到？",
+          ContentFR = "Tu sais combien mon temps est précieux ? Chaque seconde que tu me fais perdre vaut à elle seule un mois de ton salaire ! À l’heure qu’il est, je devrais être en train d’approuver les réquisitions militaires du secteur sud ! Tu me prends pour ton contremaître d’atelier, disponible dès que tu claques des doigts ?",
+          DialogueId = 12081501,
+          GUID = "1E3EA942",
+          NextDialogue = 12081502,
+          SpeakNpcId = 270005
+        },
+        [12081502] = {
+          Content = "大人！您上次提出来的那个问题，我解决了！",
+          ContentFR = "Monsieur ! J’ai résolu le problème que vous m’aviez soumis la dernière fois !",
+          DialogueId = 12081502,
+          GUID = "1E3EA96C",
+          NextDialogue = 12081503,
+          SpeakNpcId = 270003
+        },
+        [12081503] = {
+          Content = "更别提一早上耗在这里……你说什么？",
+          ContentFR = "Et en plus, voilà que je perds toute ma matinée ici... Qu’est-ce que tu viens de dire ?",
+          DialogueId = 12081503,
+          GUID = "1E3EA996",
+          NextDialogue = 12081504,
+          SpeakNpcId = 270005
+        },
+        [12081504] = {
+          Content = "您上次说过，我要是能把制造成本压低到通用规格的八成内，才有资格再来找您。",
+          ContentFR = "La dernière fois, vous m’avez dit que je ne pourrais revenir vous voir que si je réduisais le coût de fabrication à moins de 80 % de la norme habituelle.",
+          DialogueId = 12081504,
+          GUID = "1E3EA9C0",
+          NextDialogue = 12081505,
+          SpeakNpcId = 270003
+        },
+        [12081505] = {
+          Content = "嗯哼，继续。",
+          ContentFR = "Hmm. Continue.",
+          DialogueId = 12081505,
+          GUID = "1E3EA9EA",
+          NextDialogue = 12081506,
+          SpeakNpcId = 270005
+        },
+        [12081506] = {
+          Content = "我回去自己琢磨了下，把整个传动结构重新设计了一遍，之前的方案卡住是因为压力分配不均衡，我改成了三路分流，再加上环装循环冷却结构……",
+          ContentFR = "J’y ai réfléchi de mon côté et j’ai entièrement repensé la transmission. Le problème de l’ancien modèle venait d’une mauvaise répartition de la pression. Je l’ai donc divisée entre trois structures auxiliaires, puis j’ai ajouté un circuit annulaire de refroidissement...",
+          DialogueId = 12081506,
+          GUID = "1E3EAA14",
+          NextDialogue = 12081507,
+          SpeakNpcId = 270003
+        },
+        [12081507] = {
+          Content = "实验数据都写在这份研究资料上了，不好意思，这是我连夜整理出来的，家里的煤灯没油了，字迹可能有点草率。",
+          ContentFR = "Toutes les données expérimentales sont dans ce dossier. Désolé pour l’écriture, j’ai tout compilé cette nuit et ma lampe n’avait plus d’huile...",
+          DialogueId = 12081507,
+          GUID = "1E3EAA3E",
+          NextDialogue = 12081508,
+          SpeakNpcId = 270003
+        },
+        [12081508] = {
+          Content = "这样一来，外装甲就算换成普通的铜材料，强度也可以合规，这样就能节约很多成本，算是堪堪能达到您的要求吧……",
+          ContentFR = "Grâce à ça, même en remplaçant le blindage extérieur par du cuivre ordinaire, sa résistance reste conforme aux normes. On économise énormément sur les coûts... Ça devrait tout juste répondre à vos exigences.",
+          DialogueId = 12081508,
+          GUID = "1E3EAA68",
+          NextDialogue = 12081509,
+          SpeakNpcId = 270003
+        },
+        [12081509] = {
+          Content = "停停停——没人对你那些婆婆妈妈的技术细节感兴趣，这里台面上谈的可都是生意。",
+          ContentFR = "Stop, stop, stop— Personne ne s’intéresse à tous ces détails techniques interminables. Ici, on parle affaires.",
+          DialogueId = 12081509,
+          GUID = "1E3EAA92",
+          NextDialogue = 12081510,
+          SpeakNpcId = 270005
+        },
+        [12081510] = {
+          Content = "我再确认一遍，你把原材料从一银币一千克的炼镀精钢，换成了七十三银币一吨的铜，但造出来的外骨骼采矿装置依然能扛重量，能跑，是吗？",
+          ContentFR = "Je vais te le redemander une fois : tu as remplacé l’acier raffiné, qui coûte une pièce d’argent le kilo, par du cuivre à soixante-treize pièces d’argent la tonne, et malgré ça, ton exosquelette minier peut toujours supporter sa charge et fonctionner normalement. C’est bien ça ?",
+          DialogueId = 12081510,
+          GUID = "1E3EAABC",
+          NextDialogue = 12081511,
+          SpeakNpcId = 270005
+        },
+        [12081511] = {
+          Content = "是的，是这个意思……",
+          ContentFR = "Oui... c’est bien ça.",
+          DialogueId = 12081511,
+          GUID = "1E3EAAE6",
+          NextDialogue = 12081512,
+          SpeakNpcId = 270003
+        },
+        [12081512] = {
+          Content = "你叫卡——卡什么来着，卡维师傅，您可真是个被埋没的机械天才！还好我慧眼识珠，看出了你的天赋。从第一眼见到你开始，我就知道你是个能成大事的人！",
+          ContentFR = "Tu t’appelles Car... Carvin, c’est ça ? Maître Carvin, vous êtes un véritable génie de la mécanique resté dans l’ombre ! Heureusement que j’ai su reconnaître votre talent. Dès notre première rencontre, j’ai compris que vous étiez destiné à accomplir de grandes choses !",
+          DialogueId = 12081512,
+          GUID = "1E3EAB10",
+          NextDialogue = 12081513,
+          SpeakNpcId = 270005
+        },
+        [12081513] = {
+          Content = "你知道这划时代的发明意味着什么吗？每台外骨骼采矿装置要用到两吨炼镀精钢，这成本一直叫我们大为头疼。你改进了它的原材料，这就给我们每台省下了……",
+          ContentFR = "Vous comprenez ce que représente une invention aussi révolutionnaire ? Chaque exosquelette minier nécessite deux tonnes d’acier raffiné. Son coût nous a toujours posé un énorme problème. En remplaçant le matériau utilisé, vous nous faites économiser sur chaque machine...",
+          DialogueId = 12081513,
+          GUID = "1E3EAB3A",
+          NextDialogue = 12081514,
+          SpeakNpcId = 270005
+        },
+        [12081514] = {
+          Content = "对，足足一千八百多个银币！卖出两台，就能挣三千六百个银币。要是能卖出几千台，光靠专利费，您和我可就都是数钱数到手软的百万富翁了！",
+          ContentFR = "Oui, plus de mille huit cents pièces d’argent ! Deux machines vendues, et ce sont déjà trois mille six cents pièces de bénéfice. Et si nous en vendons plusieurs milliers... rien qu’avec les droits de brevet, vous et moi deviendrons millionnaires à force de compter notre argent !",
+          DialogueId = 12081514,
+          GUID = "1E3EAB64",
+          NextDialogue = 12081515,
+          SpeakNpcId = 270005
+        },
+        [12081515] = {
+          Content = "不妨畅想一下，要是海伯利亚从南到北所有矿洞的采集装置都换成我们提供的机器，我们就能发大财了！",
+          ContentFR = "Imaginez un peu : si toutes les mines d’Hyperborea, du nord au sud, remplaçaient leurs équipements par nos machines... nous serions riches !",
+          DialogueId = 12081515,
+          GUID = "1E3EAB8E",
+          NextDialogue = 12081516,
+          SpeakNpcId = 270005
+        },
+        [12081516] = {
+          Content = "不，大人，您还漏算了减震装置的成本……那玩意儿工艺有点复杂， 可能省不出几个银币。",
+          ContentFR = "Non, monsieur, vous avez oublié le coût du système d’amortissement... Sa fabrication est assez complexe. Au final, on n’économiserait probablement que quelques pièces d’argent.",
+          DialogueId = 12081516,
+          GUID = "1E3EABB8",
+          NextDialogue = 12081517,
+          SpeakNpcId = 270003
+        },
+        [12081517] = {
+          Content = "您忘了吗，当初就是您觉得减震装置过于昂贵，才让我自己回去琢磨下怎么在其他地方节省成本，让我有了方案再来找您。",
+          ContentFR = "Vous avez oublié ? C’est justement parce que vous trouviez ce système trop coûteux que vous m’avez demandé de chercher comment économiser ailleurs et de revenir vous voir quand j’aurais une solution.",
+          DialogueId = 12081517,
+          GUID = "1E3EABE2",
+          NextDialogue = 12081518,
+          SpeakNpcId = 270003
+        },
+        [12081518] = {
+          Content = "那你说的这个减震装置，它的作用是……？",
+          ContentFR = "Et ce système d’amortissement... à quoi sert-il exactement ?",
+          DialogueId = 12081518,
+          GUID = "1E3EAC0C",
+          NextDialogue = 12081519,
+          SpeakNpcId = 270005
+        },
+        [12081519] = {
+          Content = "呃，要是没有它，工人操作机器的风险会大大增加……如果出了意外，可能会重伤甚至残疾……",
+          ContentFR = "Eh bien... sans lui, utiliser la machine devient beaucoup plus dangereux pour les ouvriers. En cas d’accident, ils pourraient être grièvement blessés, voire devenir invalides...",
+          DialogueId = 12081519,
+          GUID = "1E3EAC36",
+          NextDialogue = 12081520,
+          SpeakNpcId = 270003
+        },
+        [12081520] = {
+          Content = "那有什么大不了的，随便赔几百银币不就解决了？还不到一千八百银币的零头，他们还得谢谢你呢！",
+          ContentFR = "Et alors ? Quelques centaines de pièces d’indemnisation et le problème est réglé. Ce n’est même pas une fraction des mille huit cents pièces économisées ! Ils devraient presque nous remercier !",
+          DialogueId = 12081520,
+          GUID = "1E3EAC60",
+          NextDialogue = 12081521,
+          SpeakNpcId = 270005
+        },
+        [12081521] = {
+          Content = "再说了，那些下矿的大多是卡戎贱民，他们活着本身就是一种罪孽了。咳咳……当然，这里说的是那些毫无价值的工人，您和他们不一样，卡维师傅。",
+          ContentFR = "Et puis, ceux qui descendent dans les mines sont pour la plupart de misérables Charons. Leur simple existence est déjà un péché. Hum hum... Bien sûr, je parle de ces ouvriers sans aucune valeur. Vous, vous êtes différent, maître Carvin.",
+          DialogueId = 12081521,
+          GUID = "1E3EAC8A",
+          NextDialogue = 12081522,
+          SpeakNpcId = 270005
+        },
+        [12081522] = {
+          Content = "但、但是，呃，这和我们说好的不一样……您之前承诺的是，我要是能解决成本问题，您就帮我推广这个减震技术……",
+          ContentFR = "M-Mais... ce n’est pas ce qui était convenu. Vous m’aviez promis que si je trouvais un moyen de réduire les coûts, vous m’aideriez à généraliser cette technologie d’amortissement...",
+          DialogueId = 12081522,
+          GUID = "1E3EACB4",
+          NextDialogue = 12081523,
+          SpeakNpcId = 270003
+        },
+        [12081523] = {
+          Content = "要是您不兑现这个承诺，我宁愿收回这个改良方案，也不愿意放它出去害人。",
+          ContentFR = "Si vous ne tenez pas cette promesse, je préfère retirer mon projet plutôt que de le laisser servir à blesser des gens.",
+          DialogueId = 12081523,
+          GUID = "1E3EACDE",
+          NextDialogue = 12081524,
+          SpeakNpcId = 270003
+        },
+        [12081524] = {
+          Content = "卡维啊卡维，你清醒一下。唾手可得的荣华富贵，和那点没必要的坚持，究竟哪个更重要？",
+          ContentFR = "Carvin, Carvin... ouvre donc les yeux. Entre une fortune qui te tend les bras et quelques principes inutiles, qu’est-ce qui compte vraiment ?",
+          DialogueId = 12081524,
+          GUID = "1E3EAD08",
+          NextDialogue = 12081525,
+          SpeakNpcId = 270005
+        },
+        [12081525] = {
+          Content = "大人，我说过了，我不干了。另外……我不叫卡维，我的名字是卡诺。",
+          ContentFR = "Monsieur, je vous l’ai dit : j’abandonne. Et puis... je ne m’appelle pas Carvin. Mon nom est Carnot.",
+          DialogueId = 12081525,
+          GUID = "1E3EAD32",
+          NextDialogue = 12081526,
+          SpeakNpcId = 270003
+        },
+        [12081526] = {
+          Content = "卡维……卡诺……有什么区别吗，都是卡戎贱种才会有的名字！",
+          ContentFR = "Carvin... Carnot... quelle différence ? Ce sont tous des noms de vermine Charon !",
+          DialogueId = 12081526,
+          GUID = "1E3EAD5C",
+          NextDialogue = 12081527,
+          SpeakNpcId = 270005
+        },
+        [12081527] = {
+          Content = "你们这种人我见多了，就好像同一个模子印出来的。清高，眼高于顶，不想和这个肮脏的世道同流合污。你现在一定觉得我就是个见钱眼开的傻*，对不对？！",
+          ContentFR = "Des gens comme toi, j’en ai vu des tas. On dirait que vous sortez tous du même moule : arrogants, convaincus d’être au-dessus des autres, refusant de vous salir les mains avec ce monde pourri. Là, tu dois sûrement me prendre pour un abruti qui ne pense qu’au fric, pas vrai ?!",
+          DialogueId = 12081527,
+          GUID = "1E3EAD86",
+          NextDialogue = 12081528,
+          SpeakNpcId = 270005
+        },
+        [12081528] = {
+          Content = "……大人，恕我直言，您难道不是吗？",
+          ContentFR = "... Monsieur, avec tout le respect que je vous dois... ce n’est pas exactement ce que vous êtes ?",
+          DialogueId = 12081528,
+          GUID = "1E3EADB0",
+          NextDialogue = 12081529,
+          SpeakNpcId = 270003
+        },
+        [12081529] = {
+          Content = "对，我是见钱眼开，但这可不仅仅是我个人的意志，这是资本的意志！资本就是见钱眼开的！",
+          ContentFR = "Oui, je ne pense qu’au fric ! Mais ce n’est pas simplement ma volonté : c’est celle du capital ! Le capital ne vit que pour le profit !",
+          DialogueId = 12081529,
+          GUID = "1E3EADDA",
+          NextDialogue = 12081530,
+          SpeakNpcId = 270005
+        },
+        [12081530] = {
+          Content = "我们这个技术公开后，暴利能持续多久？别的贵族和工厂主很快就会像嗅到肉味的野狗一样跟上来，想方设法地抄走我们的技术，也把他们的炼镀精钢换成铜。",
+          ContentFR = "Une fois cette technologie rendue publique, combien de temps crois-tu que ces profits dureront ? Les autres nobles et propriétaires d’usines rappliqueront comme des chiens sauvages ayant senti la viande. Ils trouveront tous les moyens possibles de copier notre technologie et remplaceront eux aussi leur acier raffiné par du cuivre.",
+          DialogueId = 12081530,
+          GUID = "1E3EAE04",
+          NextDialogue = 12081531,
+          SpeakNpcId = 270005
+        },
+        [12081531] = {
+          Content = "到时候，别人偷工减料，凭借价格优势获得了大笔订单。只有我们还在坚守这可笑的减震装置，抱着空空如也的饭碗饿死在工厂角落——有什么用？",
+          ContentFR = "À ce moment-là, les autres rogneront sur tout et rafleront les commandes grâce à leurs prix plus bas. Et nous, on sera les seuls idiots à nous accrocher à ce ridicule système d’amortissement, condamnés à mourir de faim dans un coin de l’usine avec notre gamelle vide entre les mains. À quoi ça servirait ?",
+          DialogueId = 12081531,
+          GUID = "1E3EAE2E",
+          NextDialogue = 12081532,
+          SpeakNpcId = 270005
+        },
+        [12081532] = {
+          Content = "世界照样在运行，你在乎的那些卡戎贱民照样会因为别人的装置落个半身不遂，什么都不会改变。",
+          ContentFR = "Le monde continuera de tourner exactement pareil. Et les misérables Charons qui te préoccupent tant finiront quand même paralysés à cause des machines des autres. Rien ne changera.",
+          DialogueId = 12081532,
+          GUID = "1E3EAE58",
+          NextDialogue = 12081533,
+          SpeakNpcId = 270005
+        },
+        [12081533] = {
+          Content = "只有逐利才是这世上永恒的真理，其余一切都会被它裹挟进去，明白吗？",
+          ContentFR = "La recherche du profit est la seule vérité éternelle de ce monde. Tout le reste finit entraîné dans son sillage. Tu comprends ?",
+          DialogueId = 12081533,
+          GUID = "1E3EAE82",
+          NextDialogue = 12081534,
+          SpeakNpcId = 270005
+        },
+        [12081534] = {
+          Content = "……大人，您说的或许有道理。那么我选择收回这份方案，我回去把它撕掉，撕成纸片，扔进马桶里，再也不让它流进市面上。",
+          ContentFR = "... Monsieur, vous avez peut-être raison. Dans ce cas, je retire mon projet. Je vais rentrer chez moi, le déchirer en morceaux, jeter les bouts dans les toilettes et faire en sorte qu’il n’arrive jamais sur le marché.",
+          DialogueId = 12081534,
+          GUID = "1E3EAEAC",
+          NextDialogue = 12081535,
+          SpeakNpcId = 270003
+        },
+        [12081535] = {
+          Content = "你该不会是来诳我的吧？这明明是我改进出来的方案，和你有什么关系？",
+          ContentFR = "Tu te moques de moi ? C’est moi qui ai mis au point ce projet. Qu’est-ce que ça a à voir avec toi ?",
+          DialogueId = 12081535,
+          GUID = "1E3EAED6",
+          NextDialogue = 12081536,
+          SpeakNpcId = 270005
+        },
+        [12081536] = {
+          Content = "啊？你在说什么？",
+          ContentFR = "Hein ? Qu’est-ce que vous racontez ?",
+          DialogueId = 12081536,
+          GUID = "1E3EAF00",
+          NextDialogue = 12081537,
+          SpeakNpcId = 270003
+        },
+        [12081537] = {
+          Content = "来人，把这个不识抬举的穷鬼给我赶出去！",
+          ContentFR = "Gardes ! Foutez-moi dehors ce pauvre imbécile qui ne sait pas reconnaître sa chance !",
+          DialogueId = 12081537,
+          GUID = "1E3EAF2A",
+          NextDialogue = 12081538,
+          SpeakNpcId = 270005
+        },
+        [12081538] = {
+          Content = "——是！",
+          ContentFR = "À vos ordres !",
+          DialogueId = 12081538,
+          GUID = "1E3EAF54",
+          NextDialogue = 12081539,
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081539] = {
+          Content = "还有，给我买一张今天开去迪斯玛尼亚的头等车厢票，越快越好。",
+          ContentFR = "Et achetez-moi un billet en wagon de première classe pour Dismania aujourd’hui. Le plus tôt possible.",
+          DialogueId = 12081539,
+          GUID = "1E3EAF7E",
+          NextDialogue = 12081540,
+          SpeakNpcId = 270005
+        },
+        [12081540] = {
+          Content = "我现在就要赶去皇都，抢在巴塞男爵之前拿出新方案，谈下这笔炼金院的大生意，挫一挫他的气焰。",
+          ContentFR = "Je pars immédiatement pour la capitale impériale. Je dois présenter ce nouveau projet avant le baron Basse, décrocher ce gros contrat avec l’Académie d’Alchimie et lui clouer un peu le bec.",
+          DialogueId = 12081540,
+          GUID = "1E3EAFA8",
+          NextDialogue = 12081541,
+          SpeakNpcId = 270005
+        },
+        [12081541] = {
+          Content = "至于这家伙……你们看着办吧，别让他生事。",
+          ContentFR = "Quant à ce type... faites-en ce que vous voulez. Assurez-vous seulement qu’il ne cause aucun problème.",
+          DialogueId = 12081541,
+          GUID = "1E3EAFD2",
+          SpeakNpcId = 270005
+        },
+        [12081600] = {
+          Content = "啧，又是一个没眼力的家伙。",
+          ContentFR = "<I>Tss...</> Encore un type qui ne sait pas quand il faut baisser les yeux.",
+          DialogueId = 12081600,
+          Duration = 4,
+          GUID = "1E3EB980",
+          GuideFacialId = "Juntuan_Idle",
+          HeadIconType = "Special",
+          NextDialogue = 12081601,
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081601] = {
+          Content = "你们……要干什么？！",
+          ContentFR = "Vous... qu’est-ce que vous allez faire ?!",
+          DialogueId = 12081601,
+          Duration = 4,
+          GUID = "1E3EB9AA",
+          NextDialogue = 12081602,
+          SpeakNpcId = 270003
+        },
+        [12081602] = {
+          Content = "要怪就怪你那条不会说话的舌头吧。",
+          ContentFR = "T’avais qu’à apprendre à tenir ta langue.",
+          DialogueId = 12081602,
+          Duration = 3,
+          GUID = "1E3EB9D4",
+          GuideFacialId = "Juntuan_Idle",
+          HeadIconType = "Special",
+          NextDialogue = 12081603,
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081603] = {
+          Content = "——什么人？！",
+          ContentFR = "Qui va là ?!",
+          DialogueId = 12081603,
+          Duration = 3,
+          GUID = "1E3EB9FE",
+          GuideFacialId = "Juntuan_Idle",
+          HeadIconType = "Special",
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081700] = {
+          Content = "……是你们救了我。",
+          ContentFR = "... C’est vous qui m’avez sauvé.",
+          DialogueId = 12081700,
+          GUID = "1E3EC9E8",
+          NextDialogue = 12081701,
+          SpeakNpcId = 270003
+        },
+        [12081701] = {
+          Content = "你们……早就料到了是不是？她就是故意把那个方法交给我的……对吧？",
+          ContentFR = "Vous... vous aviez prévu tout ça depuis le début, pas vrai ? Elle m’a donné cette solution exprès... c’est ça ?",
+          DialogueId = 12081701,
+          GUID = "1E3ECA12",
+          NextDialogue = 12081702,
+          SpeakNpcId = 270003
+        },
+        [12081702] = {
+          Content = "你怎么还在问这种蠢问题。故不故意的，这重要吗？事到如今，你难道还没有看清他们的嘴脸吗？",
+          ContentFR = "Tu poses encore ce genre de question stupide ? Qu’elle l’ait fait exprès ou non, qu’est-ce que ça change ? Après tout ça, t’as toujours pas vu leur vrai visage ?",
+          DialogueId = 12081702,
+          GUID = "1E3ECA3C",
+          NextDialogue = 12081703,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12081703] = {
+          Content = "看清了……是啊，看清了……原来我之前那么久的坚持，都像小丑一样……",
+          ContentFR = "Si... Je l’ai vu. Oui... je l’ai enfin vu. Toutes ces années où je me suis accroché à mes principes... j’avais l’air d’un clown.",
+          DialogueId = 12081703,
+          GUID = "1E3ECA66",
+          NextDialogue = 12081704,
+          SpeakNpcId = 270003
+        },
+        [12081704] = {
+          Content = "那位大人……他这是打算把我灭口吗……要是发现我还活着，他会不会继续动手——或者，他们会不会拿史蒂芬要挟我？",
+          ContentFR = "Cet homme... il comptait me faire disparaître, pas vrai ? S’il apprend que je suis encore vivant, est-ce qu’il recommencera ? Ou alors... est-ce qu’ils pourraient s’en prendre à Stéphane pour me faire céder ?",
+          DialogueId = 12081704,
+          GUID = "1E3ECA90",
+          NextDialogue = 12081705,
+          SpeakNpcId = 270003
+        },
+        [12081705] = {
+          Content = "史蒂芬跟我吃了那么多苦，如果连累了这孩子，我……",
+          ContentFR = "Stéphane a déjà tellement souffert à cause de moi... S’il lui arrivait quelque chose par ma faute, je...",
+          DialogueId = 12081705,
+          GUID = "1E3ECABA",
+          NextDialogue = 12081706,
+          SpeakNpcId = 270003
+        },
+        [12081706] = {
+          Content = "卡诺啊卡诺，你可真走运，帝国的人想让你重重摔个粉身碎骨，我们神弃者同盟还在悬崖底下不离不弃地接着你——之前的提议依然有效。",
+          ContentFR = "Carnot, Carnot... T’as vraiment de la chance. L’Empire cherche à te pousser du haut de la falaise pour te voir t’écraser en bas, et les Déchus sont encore là pour te rattraper au pied du précipice. Notre proposition tient toujours.",
+          DialogueId = 12081706,
+          GUID = "1E3ECAE4",
+          NextDialogue = 12081707,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12081707] = {
+          Content = "现在醒悟还不晚，怎么样，是不是该回心转意投向同盟的怀抱了？",
+          ContentFR = "Il n’est pas trop tard pour ouvrir les yeux. Alors ? Il serait peut-être temps de changer d’avis et de rejoindre les bras grands ouverts des Déchus, non ?",
+          DialogueId = 12081707,
+          GUID = "1E3ECB0E",
+          NextDialogue = 12081708,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12081708] = {
+          Content = "……我答应你，我只有一个要求。",
+          ContentFR = "... J’accepte. Mais je n’ai qu’une seule demande.",
+          DialogueId = 12081708,
+          GUID = "1E3ECB38",
+          NextDialogue = 12081709,
+          SpeakNpcId = 270003
+        },
+        [12081709] = {
+          Content = "卡诺师傅，你好像没有认清自己的处境，提要求不是有求于人的态度吧。",
+          ContentFR = "Maître Carnot, j’ai l’impression que vous n’avez pas encore bien compris votre situation. Quand on demande une faveur, on n’est pas vraiment en position de poser ses conditions.",
+          DialogueId = 12081709,
+          GUID = "1E3ECB62",
+          NextDialogue = 12081710,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270002
+        },
+        [12081710] = {
+          Content = "哈洛吉，让他说吧。",
+          ContentFR = "Halogi. Laisse-le parler.",
+          DialogueId = 12081710,
+          GUID = "1E3ECB8C",
+          NextDialogue = 12081711,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12081711] = {
+          Content = "……谢谢你。",
+          ContentFR = "... Merci.",
+          DialogueId = 12081711,
+          GUID = "1E3ECBB6",
+          NextDialogue = 12081712,
+          SpeakNpcId = 270003
+        },
+        [12081712] = {
+          Content = "我想让你们准备两张去迪斯玛尼亚的车票……对了，要“极光号”的。史蒂芬他一直想坐一次极光号火车。",
+          ContentFR = "J’aimerais que vous prépariez deux billets pour Dismania... Ah, et pour l’Express Aurora. Stéphane rêve depuis toujours de monter à bord de l’Express Aurora.",
+          DialogueId = 12081712,
+          GUID = "1E3ECBE0",
+          NextDialogue = 12081713,
+          SpeakNpcId = 270003
+        },
+        [12081713] = {
+          Content = "这孩子从小就没过过什么好日子，早早就懂事了，从来没和我提过什么要过分的要求。哪怕一次也好，让他能完成他的心愿吧……",
+          ContentFR = "Ce garçon n’a jamais vraiment eu une vie facile. Il a dû grandir trop vite et ne m’a jamais rien demandé d’excessif. Même si ce n’est qu’une seule fois... j’aimerais qu’il puisse réaliser ce souhait.",
+          DialogueId = 12081713,
+          GUID = "1E3ECC0A",
+          NextDialogue = 12081714,
+          SpeakNpcId = 270003
+        },
+        [12081714] = {
+          Content = "没问题。事成之后，这也是你的酬劳之一。",
+          ContentFR = "Pas de problème. Une fois le travail terminé, ce sera l’une de tes récompenses.",
+          DialogueId = 12081714,
+          GUID = "1E3ECC34",
+          NextDialogue = 12081715,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12081715] = {
+          Content = "你们的计划具体是什么？要在百花车站里制造一场爆炸案，是吗？",
+          ContentFR = "Quel est exactement votre plan ? Vous voulez provoquer une explosion à l’intérieur de la Gare des Cent-Fleurs, c’est bien ça ?",
+          DialogueId = 12081715,
+          GUID = "1E3ECC5E",
+          NextDialogue = 12081716,
+          SpeakNpcId = 270003
+        },
+        [12081716] = {
+          Content = "没错，卡诺师傅。你只要想方设法将一枚炸弹运进百花车站，让它在固定时间爆炸，剩下的事情，我们来操作。",
+          ContentFR = "Exactement, maître Carnot. Vous avez seulement besoin de trouver un moyen de faire entrer une bombe dans la Gare des Cent-Fleurs et de la faire exploser à l’heure prévue. Nous nous occuperons du reste.",
+          DialogueId = 12081716,
+          GUID = "1E3ECC88",
+          NextDialogue = 12081717,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270002
+        },
+        [12081717] = {
+          Content = "你的想法行不通。艾森巴恩是个很有手段的男人，这几年在他的管控下，百花车站的安检非常严格。几乎所有爆炸相关的物品都会被立马筛查出来。",
+          ContentFR = "Votre idée ne fonctionnera pas. Eisenbahn sait parfaitement ce qu’il fait. Depuis qu’il dirige la gare, les contrôles de sécurité sont extrêmement stricts. Presque tout ce qui a un rapport avec des explosifs est immédiatement détecté.",
+          DialogueId = 12081717,
+          GUID = "1E3ECCB2",
+          NextDialogue = 12081718,
+          SpeakNpcId = 270003
+        },
+        [12081718] = {
+          Content = "……但是我有办法……",
+          ContentFR = "... Mais j’ai peut-être une solution...",
+          DialogueId = 12081718,
+          GUID = "1E3ECCDC",
+          NextDialogue = 12081719,
+          SpeakNpcId = 270003
+        },
+        [12081719] = {
+          Content = "如果把炸弹的制作过程拆解成几个步骤，分别将材料运进去，或许能瞒过他的眼睛……",
+          ContentFR = "Si on décompose la fabrication de la bombe en plusieurs étapes et qu’on fait entrer les matériaux séparément... on pourrait peut-être passer entre les mailles de ses contrôles.",
+          DialogueId = 12081719,
+          GUID = "1E3ECD06",
+          NextDialogue = 12081720,
+          SpeakNpcId = 270003
+        },
+        [12081720] = {
+          Content = "哟～看来我们还真是找对行家了！",
+          ContentFR = "Oh~ On dirait bien qu’on a trouvé notre expert !",
+          DialogueId = 12081720,
+          GUID = "1E3ECD30",
+          NextDialogue = 12081721,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270002
+        },
+        [12081721] = {
+          Content = "……好了，让我先静一静吧……",
+          ContentFR = "... Ça suffit. Laissez-moi un peu seul maintenant...",
+          DialogueId = 12081721,
+          GUID = "1E3ECD5A",
+          NextDialogue = 12081722,
+          SpeakNpcId = 270003
+        },
+        [12081722] = {
+          Content = "如今我们都是一条船上的蚂蚱了，你们想必也没什么不放心的……",
+          ContentFR = "Nous sommes tous dans le même bateau désormais. Vous n’avez sûrement plus aucune raison de vous méfier de moi...",
+          DialogueId = 12081722,
+          GUID = "1E3ECD84",
+          NextDialogue = 12081723,
+          SpeakNpcId = 270003
+        },
+        [12081723] = {
+          Content = "卡诺不再说话了。他缓缓站了起来，像是一个被掏空的木偶，摇摇晃晃地走出了二人的视线。",
+          ContentFR = "Carnot ne dit plus rien. Il se releva lentement puis, tel un pantin vidé de l’intérieur, s’éloigna d’un pas chancelant jusqu’à disparaître de leur vue.",
+          DialogueId = 12081723,
+          GUID = "1E3ECDAE",
+          IsBlack = 1,
+          RelatedWikiId = {
+            [1] = 201039
+          }
+        },
+        [12081800] = {
+          Content = "（口哨声）有点手段啊，老伙计！",
+          ContentFR = "<I>Fiuu~</> Pas mal du tout, partenaire !",
+          DialogueId = 12081800,
+          GUID = "1E3EDA50",
+          NextDialogue = 12081801,
+          SpeakNpcId = 270002
+        },
+        [12081801] = {
+          Content = "你看到了他刚刚脸上的表情吗，那副万念俱灰的模样简直是太精彩了，看多少次都不过瘾！",
+          ContentFR = "T’as vu la tête qu’il faisait ? Ce regard complètement désespéré... C’était magnifique ! Je pourrais voir ça cent fois sans m’en lasser !",
+          DialogueId = 12081801,
+          GUID = "1E3EDA7A",
+          NextDialogue = 12081802,
+          SpeakNpcId = 270002
+        },
+        [12081802] = {
+          Content = "现在我不得不承认了，你这套手段确实比我高明。先让人看到希望，再让他高高摔个粉身碎骨，简直能称得上是一门艺术！",
+          ContentFR = "Je dois bien l’admettre : ta méthode est largement meilleure que la mienne. D’abord lui montrer l’espoir, puis le laisser tomber de tout en haut pour qu’il se brise en mille morceaux... Ça relève presque de l’art !",
+          DialogueId = 12081802,
+          GUID = "1E3EDAA4",
+          NextDialogue = 12081803,
+          SpeakNpcId = 270002
+        },
+        [12081803] = {
+          Content = "他要是迫于威逼和我们合作，可能还含着什么倒打一耙的小心思。如今他也算是认清了帝国的真面目，大家的利益捆绑在一起，他就只能死心塌地协助我们了。",
+          ContentFR = "S’il avait accepté de travailler avec nous uniquement sous la menace, il aurait toujours pu chercher un moyen de nous poignarder dans le dos. Mais maintenant qu’il a enfin vu le vrai visage de l’Empire et que nos intérêts sont liés, il ne lui reste plus qu’à nous aider jusqu’au bout.",
+          DialogueId = 12081803,
+          GUID = "1E3EDACE",
+          NextDialogue = 12081804,
+          SpeakNpcId = 270002
+        },
+        [12081804] = {
+          Content = "拷打酷刑我算得上是行家，但论到玩弄人心这方面的品味，还远远比不上你……喂，你怎么不说话？",
+          ContentFR = "La torture et les interrogatoires, ça, c’est mon domaine. Mais pour ce qui est de l’art de jouer avec l’esprit des gens, je suis encore loin de t’arriver à la cheville... Hé, pourquoi tu dis rien ?",
+          DialogueId = 12081804,
+          GUID = "1E3EDAF8",
+          NextDialogue = 12081805,
+          SpeakNpcId = 270002
+        },
+        [12081805] = {
+          Content = "你这样显得我一个人自言自语很滑稽！！",
+          ContentFR = "Tu me fais passer pour un idiot qui parle tout seul !",
+          DialogueId = 12081805,
+          GUID = "1E3EDB22",
+          NextDialogue = 12081806,
+          SpeakNpcId = 270002
+        },
+        [12081806] = {
+          Content = "啊？嗯，就没什么好说的呀～",
+          ContentFR = "Hein ? Hmm... Il n’y a juste pas grand-chose à dire~",
+          DialogueId = 12081806,
+          GUID = "1E3EDB4C",
+          NextDialogue = 12081807,
+          SpeakNpcId = 270001
+        },
+        [12081807] = {
+          Content = "早和你说过了，一切都在预料之中。只是你这家伙不愿意相信，总是在一旁大呼小叫地质疑人家，害得人家很伤心呢。",
+          ContentFR = "Je te l’avais bien dit : tout se déroulait comme prévu. C’est toi qui refusais de me croire et qui passais ton temps à crier dans tous les sens en remettant tout ce que je faisais en question. Tu m’as vraiment brisé le cœur~",
+          DialogueId = 12081807,
+          GUID = "1E3EDB76",
+          NextDialogue = 12081808,
+          SpeakNpcId = 270001
+        },
+        [12081808] = {
+          Content = "现在一切算是解决啦，可谓是可喜可贺，皆大欢喜～鼓掌鼓掌。",
+          ContentFR = "Maintenant, tout est réglé. Quelle merveilleuse nouvelle, tout le monde est content~ Allez, applaudissons.",
+          DialogueId = 12081808,
+          GUID = "1E3EDBA0",
+          NextDialogue = 12081809,
+          SpeakNpcId = 270001
+        },
+        [12081809] = {
+          Content = "……怎么感觉你好像兴致不高的样子？",
+          ContentFR = "... Pourquoi j’ai l’impression que t’as pas l’air très enthousiaste ?",
+          DialogueId = 12081809,
+          GUID = "1E3EDBCA",
+          NextDialogue = 12081810,
+          SpeakNpcId = 270002
+        },
+        [12081810] = {
+          Content = "是吗？可能是最近几天老是和你这种动不动喊打喊杀的低智力儿童待在一起，稍微有点反胃了吧。",
+          ContentFR = "Ah bon ? C’est peut-être parce que ça fait plusieurs jours que je traîne avec un gamin à deux neurones qui veut tuer quelqu’un dès qu’il ouvre la bouche. Ça commence à me donner un peu la nausée.",
+          DialogueId = 12081810,
+          GUID = "1E3EDBF4",
+          NextDialogue = 12081811,
+          SpeakNpcId = 270001
+        },
+        [12081811] = {
+          Content = "——你。我好心好意关心你，你非要反过来呛我一下，不然不舒服，是吧？",
+          ContentFR = "Toi... Je m’inquiète gentiment pour toi et il faut quand même que tu trouves un moyen de m’envoyer une pique, sinon tu te sens mal, c’est ça ?",
+          DialogueId = 12081811,
+          GUID = "1E3EDC1E",
+          NextDialogue = 12081812,
+          SpeakNpcId = 270002
+        },
+        [12081812] = {
+          Content = "抱歉抱歉，不小心一下子把真心话说出来了。",
+          ContentFR = "Pardon, pardon~ J’ai laissé échapper ce que je pensais vraiment.",
+          DialogueId = 12081812,
+          GUID = "1E3EDC48",
+          NextDialogue = 12081813,
+          SpeakNpcId = 270001
+        },
+        [12081813] = {
+          Content = "人家虽然不是什么娇生惯养的美少女，但也需要自己的私人时间呢。不然啊，皮肤和心情都会一起凋零。",
+          ContentFR = "Je ne suis peut-être pas une petite beauté qu’on a toujours choyée, mais j’ai quand même besoin d’un peu de temps pour moi. Sinon, ma peau et mon humeur vont finir par faner ensemble.",
+          DialogueId = 12081813,
+          GUID = "1E3EDC72",
+          NextDialogue = 12081814,
+          SpeakNpcId = 270001
+        },
+        [12081814] = {
+          Content = "那么，恕我失陪一会会儿啦。我有一点小小的个人私事需要处理，待会见～",
+          ContentFR = "Sur ce, veuillez m’excuser un petit moment~ J’ai une toute petite affaire personnelle à régler. À tout à l’heure~",
+          DialogueId = 12081814,
+          GUID = "1E3EDC9C",
+          NextDialogue = 12081815,
+          SpeakNpcId = 270001
+        },
+        [12081815] = {
+          Content = "……老太婆，你在吗？快回答我！",
+          ContentFR = "... La vieille, t’es là ? Réponds-moi, vite !",
+          DialogueId = 12081815,
+          GUID = "1E3EDCC6",
+          NextDialogue = 12081816,
+          SpeakNpcId = 270001
+        },
+        [12081816] = {
+          Content = "…………",
+          ContentFR = "...",
+          DialogueId = 12081816,
+          GUID = "1E3EDCF0",
+          NextDialogue = 12081817,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081817] = {
+          Content = "你疯了吗，怎么把一整瓶药都吃下去了？！你这样会死的，赶紧吐出来！！来，我扶你起来……",
+          ContentFR = "T’es devenue folle ?! Pourquoi t’as avalé tout le flacon ?! Tu vas mourir à ce rythme ! Vite, recrache tout ! Viens, je vais t’aider à te relever...",
+          DialogueId = 12081817,
+          GUID = "1E3EDD1A",
+          NextDialogue = 12081818,
+          SpeakNpcId = 270001
+        },
+        [12081818] = {
+          Content = "没、咳咳、没事的，卡嘉，不用了……",
+          ContentFR = "C-C’est bon... <I>kof kof...</> Katya, laisse tomber...",
+          DialogueId = 12081818,
+          GUID = "1E3EDD44",
+          NextDialogue = 12081819,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081819] = {
+          Content = "药效已经发挥作用了，现在做什么都晚了……",
+          ContentFR = "Le médicament fait déjà effet. Maintenant, quoi qu’on fasse... il est trop tard...",
+          DialogueId = 12081819,
+          GUID = "1E3EDD6E",
+          NextDialogue = 12081820,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081820] = {
+          Content = "别再抢救了，那样反而会让我死得难堪。在我生命的最后时刻，和我说说话吧，卡嘉……",
+          ContentFR = "N’essaie plus de me sauver. Ça ne ferait que rendre ma mort plus misérable... Pour mes derniers instants, reste simplement avec moi et parle-moi, Katya...",
+          DialogueId = 12081820,
+          GUID = "1E3EDD98",
+          NextDialogue = 12081821,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081821] = {
+          Content = "你——老太婆，你到底为什么要走上绝路？就因为列奥那个贱人侵占了你的发明吗？我去替你杀了他！！",
+          ContentFR = "La vieille... pourquoi t’as fait ça ?! C’est parce que cette ordure de Leo t’a volé ton invention ?! Je vais le tuer pour toi !",
+          DialogueId = 12081821,
+          GUID = "1E3EDDC2",
+          NextDialogue = 12081822,
+          SpeakNpcId = 270001
+        },
+        [12081822] = {
+          Content = "…………不，不是这样……",
+          ContentFR = "... Non, ce n’est pas ça...",
+          DialogueId = 12081822,
+          GUID = "1E3EDDEC",
+          NextDialogue = 12081823,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081823] = {
+          Content = "我一闭眼，就看到那些截肢的工人，看到他们怨恨的眼神，看到他们血淋淋的伤口……都是我造成的孽果……",
+          ContentFR = "Dès que je ferme les yeux, je revois ces ouvriers amputés... leurs regards pleins de haine, leurs plaies couvertes de sang... Tout ça est arrivé à cause de moi...",
+          DialogueId = 12081823,
+          GUID = "1E3EDE16",
+          NextDialogue = 12081824,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081824] = {
+          Content = "还有他们瘦骨嶙峋的孩子们，以泪洗面的妻子们，我没有勇气再去面对那些眼神……我无颜再活在这个世界上啊，卡嘉……",
+          ContentFR = "Et leurs enfants qui n’ont plus que la peau sur les os... leurs femmes qui passent leurs journées à pleurer... Je n’ai plus le courage d’affronter ces regards. Je n’ai plus le droit de continuer à vivre dans ce monde, Katya...",
+          DialogueId = 12081824,
+          GUID = "1E3EDE40",
+          NextDialogue = 12081825,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081825] = {
+          Content = "那一切都不是你的本意，是列奥自作主张改了你的外骨骼采矿装置的图纸才造成的。",
+          ContentFR = "Mais tu n’as jamais voulu que ça arrive ! C’est Leo qui a modifié de son propre chef les plans de ton exosquelette minier !",
+          DialogueId = 12081825,
+          GUID = "1E3EDE6A",
+          NextDialogue = 12081826,
+          RelatedWikiId = {
+            [1] = 403015
+          },
+          SpeakNpcId = 270001
+        },
+        [12081826] = {
+          Content = "他还活得好好的，甚至靠这个升了官，成天春风得意的，你反而在这儿快不行了。世界上哪有这种道理？",
+          ContentFR = "Lui, il est toujours bien vivant. Il a même été promu grâce à ça et parade partout avec le sourire, pendant que toi, t’es ici en train de mourir. Depuis quand le monde fonctionne comme ça ?!",
+          DialogueId = 12081826,
+          GUID = "1E3EDE94",
+          NextDialogue = 12081827,
+          SpeakNpcId = 270001
+        },
+        [12081827] = {
+          Content = "就算没有这个外骨骼技术，也会有别的什么乱七八糟的技术。矿难、新的生产机器、哪一样带不走卡戎劳工的命，我都见惯了。",
+          ContentFR = "Et même sans cette technologie d’exosquelette, il y en aurait eu une autre, puis une autre encore. Les accidents dans les mines, les nouvelles machines... Combien de vies de travailleurs Charons tout ça a déjà emportées ? J’en ai vu tellement que j’ai arrêté de compter.",
+          DialogueId = 12081827,
+          GUID = "1E3EDEBE",
+          NextDialogue = 12081828,
+          SpeakNpcId = 270001
+        },
+        [12081828] = {
+          Content = "当初不是你告诉我的吗？什么“不要汲汲于眼前的名利”！他抢了你的研究成果，你不在意。就算那个贱人用你的发明去做了坏事，恶果也是他一个人承担，关你什么事？",
+          ContentFR = "C’est pas toi qui me disais de ne pas « courir après les gains et les honneurs du moment » ?! Il t’a volé tes recherches et tu t’en fichais. Alors même si cette ordure s’est servie de ton invention pour faire du mal, c’est à lui d’en porter les conséquences ! Qu’est-ce que ça a à voir avec toi ?!",
+          DialogueId = 12081828,
+          GUID = "1E3EDEE8",
+          NextDialogue = 12081829,
+          SpeakNpcId = 270001
+        },
+        [12081829] = {
+          Content = "不……那是我的发明，这个责任，我逃脱不了……",
+          ContentFR = "Non... C’était mon invention. Je ne peux pas fuir cette responsabilité...",
+          DialogueId = 12081829,
+          GUID = "1E3EDF12",
+          NextDialogue = 12081830,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081830] = {
+          Content = "克拉拉·布伦特。他们也只会记住是这个名字的主人发明出来的技术，害他们走上了绝路。",
+          ContentFR = "Clara Brent. C’est ce nom qu’ils retiendront. Celui de la personne dont l’invention les a conduits à leur perte.",
+          DialogueId = 12081830,
+          GUID = "1E3EDF3C",
+          NextDialogue = 12081831,
+          RelatedWikiId = {
+            [1] = 201038
+          },
+          SpeakNpcId = 270006
+        },
+        [12081831] = {
+          Content = "老太婆，你和我说过的那些狗屁言论，什么技术能创造幸福的未来，你忘光了吗？！这点小事就打倒你了，你撂挑子两眼一闭走了，还有谁去干？",
+          ContentFR = "La vieille, toutes ces conneries que tu me racontais... La technologie qui devait créer un avenir heureux et tout le reste, t’as déjà tout oublié ?! Une chose pareille suffit à t’abattre ? Si tu laisses tout tomber, que tu fermes les yeux et que tu t’en vas, qui va continuer à faire tout ça à ta place ?!",
+          DialogueId = 12081831,
+          GUID = "1E3EDF66",
+          NextDialogue = 12081832,
+          SpeakNpcId = 270001
+        },
+        [12081832] = {
+          Content = "…………",
+          ContentFR = "...",
+          DialogueId = 12081832,
+          GUID = "1E3EDF90",
+          NextDialogue = 12081833,
+          SpeakNpcId = 270006
+        },
+        [12081833] = {
+          Content = "卡嘉，我唯一放心不下的就是你……",
+          ContentFR = "Katya... La seule chose qui m’empêche de partir l’esprit tranquille, c’est toi...",
+          DialogueId = 12081833,
+          GUID = "1E3EDFBA",
+          NextDialogue = 12081834,
+          SpeakNpcId = 270006
+        },
+        [12081834] = {
+          Content = "别自以为是了！谁稀罕天天听你那些破道理啊，没你我反而过得更滋润了。",
+          ContentFR = "Arrête de te donner autant d’importance ! Qui a envie de t’écouter débiter tes grands principes tous les jours ? Sans toi, je m’en porterai même mieux !",
+          DialogueId = 12081834,
+          GUID = "1E3EDFE4",
+          NextDialogue = 12081835,
+          SpeakNpcId = 270001
+        },
+        [12081835] = {
+          Content = "呵呵……那就好……",
+          ContentFR = "Héhé... Tant mieux, alors...",
+          DialogueId = 12081835,
+          GUID = "1E3EE00E",
+          NextDialogue = 12081836,
+          SpeakNpcId = 270006
+        }
+      }
+    end
+  },
+  {
+    MinKey = 12081836,
+    MaxKey = 20000916,
+    Loader = function()
+      return {
+        [12081836] = {
+          Content = "卡嘉，我曾经和你说过的那些话，忘了它们吧……",
+          ContentFR = "Katya... Tout ce que je t’ai dit autrefois... oublie-le.",
+          DialogueId = 12081836,
+          GUID = "1E3EE038",
+          NextDialogue = 12081837,
+          SpeakNpcId = 270006
+        },
+        [12081837] = {
+          Content = "在这个海伯利亚帝国，良心只会拖累自己，也拖累别人……太好了，你不会遇到这种烦恼……",
+          ContentFR = "Dans cet Empire Hyperboréen, avoir une conscience ne fait que nous compliquer la vie... et compliquer celle des autres. Tant mieux... toi, au moins, tu n’auras jamais à connaître ce genre de tourment...",
+          DialogueId = 12081837,
+          GUID = "1E3EE062",
+          NextDialogue = 12081838,
+          SpeakNpcId = 270006
+        },
+        [12081838] = {
+          Content = "忘了我说过的话……这样你才能好好活下去……",
+          ContentFR = "Oublie tout ce que je t’ai dit... C’est comme ça que tu pourras continuer à vivre...",
+          DialogueId = 12081838,
+          GUID = "1E3EE08C",
+          SpeakNpcId = 270006
+        },
+        [12081900] = {
+          Content = "（啧，怎么又想起那时候的事了……）",
+          ContentFR = "<I>Tss... Pourquoi est-ce que je repense encore à tout ça...</>",
+          DialogueId = 12081900,
+          Duration = 5,
+          GUID = "1E3EEAB8",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081901,
+          SpeakNpcId = 270001
+        },
+        [12081901] = {
+          Content = "（让我看看……还差三十五分钟，时候不早了，赶紧前往郊外吧。）",
+          ContentFR = "<I>Voyons voir... Plus que trente-cinq minutes. Il commence à se faire tard, mieux vaut rejoindre les environs de la ville au plus vite.</>",
+          DialogueId = 12081901,
+          Duration = 7,
+          GUID = "1E3EEAE2",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          SpeakNpcId = 270001
+        },
+        [12082000] = {
+          Content = "哈，被我猜中了。",
+          ContentFR = "Ha ! J’avais vu juste.",
+          DialogueId = 12082000,
+          GUID = "1E3EFB20",
+          NextDialogue = 12082001,
+          SpeakNpcId = 270002
+        },
+        [12082001] = {
+          Content = "……",
+          ContentFR = "...",
+          DialogueId = 12082001,
+          GUID = "1E3EFB4A",
+          NextDialogue = 12082002,
+          SpeakNpcId = 270001
+        },
+        [12082002] = {
+          Content = "十七分钟后，今日从冰湖城前往迪斯玛尼亚的最后一班快车即将发车。驶出百花车站后，列车将在这附近的道岔前稍作停留，接着驶向帝国南境。",
+          ContentFR = "Dans dix-sept minutes, le dernier express de la journée pour Dismania quittera Givrelac. Après avoir quitté la Gare des Cent-Fleurs, il fera une courte halte près de l’aiguillage, juste à côté d’ici, avant de poursuivre vers le sud de l’Empire.",
+          DialogueId = 12082002,
+          GUID = "1E3EFB74",
+          NextDialogue = 12082003,
+          SpeakNpcId = 270002
+        },
+        [12082003] = {
+          Content = "至于你为什么出现在这里呢……让我猜猜，你该不会是想趁这个机会偷偷溜上车，去会一会我们有过一面之缘的那位官员吧？",
+          ContentFR = "Quant à savoir ce que tu fais ici... laisse-moi deviner. Tu comptes profiter de l’occasion pour monter discrètement à bord et aller rendre une petite visite à ce fonctionnaire qu’on a déjà croisé, pas vrai ?",
+          DialogueId = 12082003,
+          GUID = "1E3EFB9E",
+          NextDialogue = 12082004,
+          SpeakNpcId = 270002
+        },
+        [12082004] = {
+          Content = "哈洛吉，我好像说过，我要处理的是我的私事吧？",
+          ContentFR = "Halogi, il me semble t’avoir dit que j’avais une affaire personnelle à régler.",
+          DialogueId = 12082004,
+          GUID = "1E3EFBC8",
+          NextDialogue = 12082005,
+          SpeakNpcId = 270001
+        },
+        [12082005] = {
+          Content = "以防你听不懂，我再解释一遍，“私事”这个词的意思就是与你无关。",
+          ContentFR = "Et au cas où tu ne comprendrais pas, je vais te l’expliquer : « personnelle », ça veut dire que ça ne te regarde pas.",
+          DialogueId = 12082005,
+          GUID = "1E3EFBF2",
+          NextDialogue = 12082006,
+          SpeakNpcId = 270001
+        },
+        [12082006] = {
+          Content = "呵，私事……",
+          ContentFR = "Ha... Une affaire personnelle...",
+          DialogueId = 12082006,
+          GUID = "1E3EFC1C",
+          NextDialogue = 12082007,
+          SpeakNpcId = 270002
+        },
+        [12082007] = {
+          Content = "同盟让我们劫一辆火车烧天之树，结果你猜怎么着？百花车站驶出的火车提前出事了！高贵的索拉贵族的尸体被发现在沿途的轨道上！",
+          ContentFR = "Les Déchus nous ordonnent de détourner un train pour incendier l’Arbre Céleste, et devine ce qui se passe ? Un train parti de la Gare des Cent-Fleurs a un accident avant même qu’on passe à l’action ! On retrouve le cadavre d’un noble Sola sur les rails !",
+          DialogueId = 12082007,
+          GUID = "1E3EFC46",
+          NextDialogue = 12082008,
+          SpeakNpcId = 270002
+        },
+        [12082008] = {
+          Content = "那位阴险的站长……他叫什么来着，对，艾森巴恩，蛇一样的名字，他如临大敌，火车站的安保层层增加，水滴不漏，我们的计划只好告吹！",
+          ContentFR = "Et ce sournois de chef de gare... comment il s’appelle déjà ? Ah oui, Eisenbahn. Même son nom sonne comme celui d’un serpent. Il se met en état d’alerte, renforce la sécurité partout dans la gare jusqu’à ne plus laisser passer une mouche... et tout notre plan tombe à l’eau !",
+          DialogueId = 12082008,
+          GUID = "1E3EFC70",
+          NextDialogue = 12082009,
+          SpeakNpcId = 270002
+        },
+        [12082009] = {
+          Content = "你想看到事情这样发生吗？嗯？回答我！",
+          ContentFR = "C’est ça que tu veux ? Hein ? Réponds-moi !",
+          DialogueId = 12082009,
+          GUID = "1E3EFC9A",
+          NextDialogue = 12082010,
+          SpeakNpcId = 270002
+        },
+        [12082010] = {
+          Content = "我会把痕迹做干净的，用不着你操心。",
+          ContentFR = "Je ne laisserai aucune trace. Pas besoin de t’en mêler.",
+          DialogueId = 12082010,
+          GUID = "1E3EFCC4",
+          NextDialogue = 12082011,
+          SpeakNpcId = 270001
+        },
+        [12082011] = {
+          Content = "没这么简单，别想着这么轻易就能打发我。",
+          ContentFR = "Ça ne suffira pas. Tu ne vas pas te débarrasser de moi aussi facilement.",
+          DialogueId = 12082011,
+          GUID = "1E3EFCEE",
+          NextDialogue = 12082012,
+          SpeakNpcId = 270002
+        },
+        [12082012] = {
+          Content = "这一路上，你一直奚落我、挤兑我，叫我非常不爽……更重要的是，你那突然大发的善心让我感到恶心！我不能容许你用这种毫无来由的理由搞砸我们的行动。",
+          ContentFR = "Depuis le début, tu passes ton temps à te foutre de moi et à me provoquer, et ça me tape sérieusement sur les nerfs... Mais surtout, cette soudaine poussée de bonté me donne envie de vomir ! Je ne te laisserai pas compromettre notre opération pour une raison aussi absurde.",
+          DialogueId = 12082012,
+          GUID = "1E3EFD18",
+          NextDialogue = 12082013,
+          SpeakNpcId = 270002
+        },
+        [12082013] = {
+          Content = "我不过是突然手痒，想去教训一两个猪猡一样的官员，好像还谈不上什么大发善心吧？",
+          ContentFR = "J’avais juste les mains qui me démangeaient, alors j’ai eu envie d’aller corriger un ou deux porcs de fonctionnaires. J’appellerais pas vraiment ça une « poussée de bonté ».",
+          DialogueId = 12082013,
+          GUID = "1E3EFD42",
+          NextDialogue = 12082014,
+          SpeakNpcId = 270001
+        },
+        [12082014] = {
+          Content = "还在假惺惺地掩饰……我搞到过你的档案。",
+          ContentFR = "Continue de faire semblant... J’ai réussi à mettre la main sur ton dossier.",
+          DialogueId = 12082014,
+          GUID = "1E3EFD6C",
+          NextDialogue = 12082015,
+          SpeakNpcId = 270002
+        },
+        [12082015] = {
+          Content = "什么所谓的双亲健在、叛逆离家出走中产大小姐，那些都是你随口扯的谎。",
+          ContentFR = "Tes prétendus parents encore en vie, cette histoire de petite bourgeoise rebelle qui aurait fugué... Tout ça, c’était des conneries que t’avais inventées.",
+          DialogueId = 12082015,
+          GUID = "1E3EFD96",
+          NextDialogue = 12082016,
+          SpeakNpcId = 270002
+        },
+        [12082016] = {
+          Content = "虽然不知道同盟上层为什么愿意帮你掩饰，但你当初的笔录里就没有一个字是真的。",
+          ContentFR = "J’ignore pourquoi les dirigeants des Déchus ont accepté de couvrir ton histoire, mais dans ta déposition de l’époque, il n’y avait pas un seul mot de vrai.",
+          DialogueId = 12082016,
+          GUID = "1E3EFDC0",
+          NextDialogue = 12082017,
+          SpeakNpcId = 270002
+        },
+        [12082017] = {
+          Content = "你和我们一样，都是街头摸爬滚打出来的小畜生，满口谎言，无恶不作，成天和下水道里的疯老鼠打交道，连自己的亲妈都没见过。",
+          ContentFR = "T’es comme nous. Une petite ordure qui a grandi dans la rue, à mentir comme elle respire, prête à toutes les saloperies, entourée jour après jour de rats fous sortis des égouts... T’as même jamais vu le visage de ta propre mère.",
+          DialogueId = 12082017,
+          GUID = "1E3EFDEA",
+          NextDialogue = 12082018,
+          SpeakNpcId = 270002
+        },
+        [12082018] = {
+          Content = "你找了点门路混到了一个桂冠卡戎的假头衔，进了工程炼金院，然后，遇到了你生命中的贵人——那个叫克拉拉的工程师，是不是？",
+          ContentFR = "T’as trouvé quelques combines pour te faire passer pour une Charon Couronnée et entrer aux Éolipyliens. Et là, t’as rencontré la personne qui allait changer ta vie : cette ingénieure appelée Clara. Pas vrai ?",
+          DialogueId = 12082018,
+          GUID = "1E3EFE14",
+          NextDialogue = 12082019,
+          SpeakNpcId = 270002
+        },
+        [12082019] = {
+          Content = "结果，她受了些小打击，吞药自杀了。你生命中的光消失了。你疯了，所以你要报复龙莎要塞那位刚刚高升的工程院长，报复全世界！",
+          ContentFR = "Puis elle a pris un petit coup dur et s’est suicidée en avalant des médicaments. La lumière de ta vie s’est éteinte. T’as perdu la tête, alors t’as voulu te venger du directeur des Éolipyliens de la Forteresse de Lonza, qui venait juste d’être promu... et te venger du monde entier !",
+          DialogueId = 12082019,
+          GUID = "1E3EFE3E",
+          NextDialogue = 12082020,
+          SpeakNpcId = 270002
+        },
+        [12082020] = {
+          Content = "现在，多巧呀，又出现了一个懦弱、老实的工程师，唤起了你的雏鸟情结，你那令人作呕的畸形迷恋。",
+          ContentFR = "Et maintenant, quelle coïncidence ! Un autre ingénieur faible et honnête apparaît devant toi et réveille ton petit complexe d’oisillon, cette obsession tordue et écœurante.",
+          DialogueId = 12082020,
+          GUID = "1E3EFE68",
+          NextDialogue = 12082021,
+          SpeakNpcId = 270002
+        },
+        [12082021] = {
+          Content = "所以你忍不住又开始行善，为了抓住那个人的影子。这就是今天这一切的解释，严丝合缝，对吧？我早就看穿了！",
+          ContentFR = "Alors t’as pas pu t’empêcher de recommencer à jouer les bonnes âmes, juste pour retrouver en lui l’ombre de cette femme. Voilà l’explication de tout ce qui s’est passé aujourd’hui. Tout colle parfaitement, pas vrai ?! Je t’ai percée à jour depuis longtemps !",
+          DialogueId = 12082021,
+          GUID = "1E3EFE92",
+          NextDialogue = 12082022,
+          RelatedWikiId = {
+            [1] = 201015
+          },
+          SpeakNpcId = 270002
+        },
+        [12082022] = {
+          Content = "哈哈……哈哈哈哈哈……这是我今天听到的最好笑的笑话！！",
+          ContentFR = "Haha... Hahahaha... C’est la meilleure blague que j’ai entendue de toute la journée !",
+          DialogueId = 12082022,
+          GUID = "1E3EFEBC",
+          NextDialogue = 12082023,
+          SpeakNpcId = 270001
+        },
+        [12082023] = {
+          Content = "你笑什么？！",
+          ContentFR = "Qu’est-ce qui te fait rire ?!",
+          DialogueId = 12082023,
+          GUID = "1E3EFEE6",
+          NextDialogue = 12082024,
+          SpeakNpcId = 270002
+        },
+        [12082024] = {
+          Content = "别搞笑了，那个叫克拉拉的工程师？我从第一眼见到她开始就知道她一脸死相，她成天念叨的那些空话没一句能成真的。",
+          ContentFR = "Arrête un peu. Cette ingénieure appelée Clara ? Dès le premier regard, j’ai su qu’elle avait la mort écrite sur le visage. Aucune des belles paroles qu’elle répétait à longueur de journée n’avait la moindre chance de devenir réalité.",
+          DialogueId = 12082024,
+          GUID = "1E3EFF10",
+          NextDialogue = 12082025,
+          SpeakNpcId = 270001
+        },
+        [12082025] = {
+          Content = "我记挂她？你还不如编排我对宰相家的狗产生了多余的感情，可能信的人还更多些。",
+          ContentFR = "Moi, penser encore à elle ? Tu pourrais tout aussi bien raconter que j’ai développé des sentiments pour le chien du chancelier, il y aurait probablement davantage de gens pour te croire.",
+          DialogueId = 12082025,
+          GUID = "1E3EFF3A",
+          NextDialogue = 12082026,
+          SpeakNpcId = 270001
+        },
+        [12082026] = {
+          Content = "别搞错了，我只不过是想杀人而已。",
+          ContentFR = "Ne te fais pas d’idées. J’ai simplement envie de tuer quelqu’un.",
+          DialogueId = 12082026,
+          GUID = "1E3EFF64",
+          NextDialogue = 12082027,
+          SpeakNpcId = 270001
+        },
+        [12082027] = {
+          Content = "而你，可别忘了，现在的你只是个“渡鸦”。你凭什么对上司的行动指手画脚？",
+          ContentFR = "Et toi, n’oublie pas qu’en ce moment, tu n’es qu’un « Corvin ». Depuis quand tu te permets de dicter sa conduite à ta supérieure ?",
+          DialogueId = 12082027,
+          GUID = "1E3EFF8E",
+          NextDialogue = 12082028,
+          SpeakNpcId = 270001
+        },
+        [12082028] = {
+          Content = "呵，光用头衔压人可不够，同盟向来以实力为尊，你挥刀的速度最好还能配得上你“信使”的身份。",
+          ContentFR = "Ha ! Me balancer ton titre à la figure ne suffira pas. Chez les Déchus, c’est la force qui fait loi. Alors j’espère que ta lame est encore assez rapide pour mériter ton titre de « Messager ».",
+          DialogueId = 12082028,
+          GUID = "1E3EFFB8",
+          NextDialogue = 12082029,
+          SpeakNpcId = 270002
+        },
+        [12082029] = {
+          Content = "证明给我看！证明你的良心没使你变得软弱！",
+          ContentFR = "Prouve-le-moi ! Prouve-moi que ta conscience ne t’a pas rendue faible !",
+          DialogueId = 12082029,
+          GUID = "1E3EFFE2",
+          NextDialogue = 12082030,
+          SpeakNpcId = 270002
+        },
+        [12082030] = {
+          Content = "唉，看来不教训你一顿，你是不会乖乖老实下来。那人家也只好满足你的心愿了。",
+          ContentFR = "<I>Pff...</> On dirait que tant que je t’aurai pas donné une bonne leçon, tu ne sauras pas te tenir tranquille. Alors je vais devoir exaucer ton souhait.",
+          DialogueId = 12082030,
+          GUID = "1E3F000C",
+          SpeakNpcId = 270001
+        },
+        [12082100] = {
+          Content = "怎么样，心服口服了吗？",
+          ContentFR = "Alors ? Tu t’avoues vaincu, maintenant ?",
+          DialogueId = 12082100,
+          GUID = "1E3F0B88",
+          NextDialogue = 12082101,
+          SpeakNpcId = 270001
+        },
+        [12082101] = {
+          Content = "哼……败在你这些下三滥的招数里，意味不了什么。别以为这样你就能骑在我头上了。",
+          ContentFR = "Hmpf... Perdre contre tes coups bas ne prouve rien. Va pas croire que ça t’autorise à me marcher dessus.",
+          DialogueId = 12082101,
+          GUID = "1E3F0BB2",
+          NextDialogue = 12082102,
+          SpeakNpcId = 270002
+        },
+        [12082102] = {
+          Content = "不过，看到你依然这么心狠手辣，我就放心了。",
+          ContentFR = "Mais bon... Maintenant que je vois que t’es toujours aussi impitoyable, je suis rassuré.",
+          DialogueId = 12082102,
+          GUID = "1E3F0BDC",
+          NextDialogue = 12082103,
+          SpeakNpcId = 270002
+        },
+        [12082103] = {
+          Content = "早和你说过了，我只是想杀人，是你不愿意相信而已，自顾自沉浸在自己编织出的那套恶心理论里。",
+          ContentFR = "Je te l’avais dit depuis le début : j’ai juste envie de tuer quelqu’un. C’est toi qui refusais de me croire et qui t’es perdu tout seul dans cette théorie dégoûtante que tu t’étais inventée.",
+          DialogueId = 12082103,
+          GUID = "1E3F0C06",
+          NextDialogue = 12082104,
+          SpeakNpcId = 270001
+        },
+        [12082104] = {
+          Content = "既然你已经是我的手下败将，现在没理由再阻止我了吧。",
+          ContentFR = "Maintenant que je t’ai battu, t’as plus aucune raison de m’arrêter, pas vrai ?",
+          DialogueId = 12082104,
+          GUID = "1E3F0C30",
+          NextDialogue = 12082105,
+          SpeakNpcId = 270001
+        },
+        [12082105] = {
+          Content = "呵，你要做掉那个官员是吧？赶紧动手，早去早回。",
+          ContentFR = "Ha. Tu veux te débarrasser de ce fonctionnaire, c’est ça ? Alors vas-y. Plus vite tu pars, plus vite tu reviens.",
+          DialogueId = 12082105,
+          GUID = "1E3F0C5A",
+          NextDialogue = 12082106,
+          SpeakNpcId = 270002
+        },
+        [12082106] = {
+          Content = "要是赶不回来吃今天的晚饭，我会狠狠嘲笑你的。",
+          ContentFR = "Et si t’es pas revenue à temps pour le dîner, je vais bien me foutre de toi.",
+          DialogueId = 12082106,
+          GUID = "1E3F0C84",
+          NextDialogue = 12082107,
+          SpeakNpcId = 270002
+        },
+        [12082107] = {
+          Content = "痕迹做干净点。哦对了，还有最重要的——一定要让那个肥猪死得痛苦些，让他惨死前响彻天际的哀嚎给我们的行动助助兴。",
+          ContentFR = "Efface bien toutes les traces. Ah, et surtout— fais souffrir ce gros porc autant que possible. Que ses hurlements avant de crever résonnent jusqu’au ciel et mettent un peu d’ambiance pour notre opération.",
+          DialogueId = 12082107,
+          GUID = "1E3F0CAE",
+          NextDialogue = 12082108,
+          SpeakNpcId = 270002
+        },
+        [12082108] = {
+          Content = "当然，还用你说。",
+          ContentFR = "Évidemment. Pas besoin de me le dire.",
+          DialogueId = 12082108,
+          GUID = "1E3F0CD8",
+          SpeakNpcId = 270001
+        },
+        [12082200] = {
+          Content = "（敲门声。）",
+          ContentFR = "On frappe à la porte.",
+          DialogueId = 12082200,
+          GUID = "1E3F1BF0",
+          NextDialogue = 12082201
+        },
+        [12082201] = {
+          Content = "——求求你了——求求——大人，发发善心吧——",
+          ContentFR = "— Je vous en supplie— S’il vous plaît— Monsieur, ayez pitié de moi—",
+          DialogueId = 12082201,
+          GUID = "1E3F1C1A",
+          NextDialogue = 12082202,
+          SpeakNpcId = 270001,
+          SpeakNpcName = "UI_Npc_Name_VagueSound"
+        },
+        [12082202] = {
+          Content = "外面什么声音这么聒噪？",
+          ContentFR = "Qu’est-ce que c’est encore que tout ce vacarme dehors ?",
+          DialogueId = 12082202,
+          GUID = "1E3F1C44",
+          NextDialogue = 12082203,
+          SpeakNpcId = 270005
+        },
+        [12082203] = {
+          Content = "原来帝国的贵族车厢竟然沦为菜市场了吗，这种事情为什么不提前通知我？",
+          ContentFR = "Depuis quand les wagons réservés aux nobles de l’Empire sont devenus des marchés ? Pourquoi personne ne m’a prévenu ?",
+          DialogueId = 12082203,
+          GUID = "1E3F1C6E",
+          NextDialogue = 12082204,
+          SpeakNpcId = 270005
+        },
+        [12082204] = {
+          Content = "抱歉，大人。这个少女的母亲去世了。她混上了这辆列车，想要卖身好给她的母亲买一口棺材，我们这就把她撵走。",
+          ContentFR = "Veuillez nous excuser, monsieur. La mère de cette jeune fille vient de mourir. Elle s’est glissée clandestinement à bord du train dans l’espoir de se vendre pour pouvoir acheter un cercueil à sa mère. Nous allions justement la chasser.",
+          DialogueId = 12082204,
+          GUID = "1E3F1C98",
+          NextDialogue = 12082205,
+          SpeakNpcId = 270008
+        },
+        [12082205] = {
+          Content = "这些卡戎平民真是越来越精明了，知道贵族车厢里有大人物，能把自己卖出个好价钱，于是忙不迭地凑上来，赶都赶不走……让您听到这些喧闹是我们的失职。",
+          ContentFR = "Ces civils Charons deviennent vraiment de plus en plus rusés. Ils savent qu’il y a des personnages importants dans les wagons des nobles et qu’ils pourront s’y vendre plus cher, alors ils se précipitent ici dès qu’ils en ont l’occasion, et impossible de les faire partir... C’est notre faute si ce vacarme vous a dérangé.",
+          DialogueId = 12082205,
+          GUID = "1E3F1CC2",
+          NextDialogue = 12082206,
+          SpeakNpcId = 270008
+        },
+        [12082206] = {
+          Content = "呵，卡戎贱民毕竟是下等人。心思都活络在这种地方了，成不了大事。",
+          ContentFR = "Ha. Les misérables Charons restent des êtres inférieurs. Ils ne savent faire preuve d’intelligence que pour ce genre de choses. Avec ça, ils n’accompliront jamais rien de grand.",
+          DialogueId = 12082206,
+          GUID = "1E3F1CEC",
+          NextDialogue = 12082207,
+          SpeakNpcId = 270005
+        },
+        [12082207] = {
+          Content = "不过，算她今天走运，我今天心情很好。",
+          ContentFR = "Mais bon... elle a de la chance aujourd’hui. Je suis d’excellente humeur.",
+          DialogueId = 12082207,
+          GUID = "1E3F1D16",
+          NextDialogue = 12082208,
+          SpeakNpcId = 270005
+        },
+        [12082208] = {
+          Content = "海伯利亚的贵族之所以配得上这身勋章，不正是因为我们在勤勉尽责之余，懂得垂怜那些匍匐在脚下的可怜人吗？",
+          ContentFR = "Après tout, si les nobles d’Hyperborea méritent leurs décorations, n’est-ce pas justement parce qu’en plus d’accomplir consciencieusement leur devoir, nous savons aussi prendre en pitié les malheureux qui rampent à nos pieds ?",
+          DialogueId = 12082208,
+          GUID = "1E3F1D40",
+          NextDialogue = 12082209,
+          SpeakNpcId = 270005
+        },
+        [12082209] = {
+          Content = "……大人，有您这样固守荣誉的贵族存在，简直是那些底层贫民一生中能遇到最大的幸事。",
+          ContentFR = "... Monsieur, pour ces pauvres gens des bas-fonds, rencontrer dans leur vie un noble aussi attaché à l’honneur que vous est sans doute la plus grande des bénédictions.",
+          DialogueId = 12082209,
+          GUID = "1E3F1D6A",
+          NextDialogue = 12082210,
+          SpeakNpcId = 270008
+        },
+        [12082210] = {
+          Content = "嗯……她姿色怎么样？",
+          ContentFR = "Hmm... Elle est jolie ?",
+          DialogueId = 12082210,
+          GUID = "1E3F1D94",
+          NextDialogue = 12082211,
+          SpeakNpcId = 270005
+        },
+        [12082211] = {
+          Content = "瞧着还挺清秀的，大人，您可以亲自过目。",
+          ContentFR = "Plutôt charmante, monsieur. Vous pouvez en juger vous-même.",
+          DialogueId = 12082211,
+          GUID = "1E3F1DBE",
+          NextDialogue = 12082212,
+          SpeakNpcId = 270008
+        },
+        [12082212] = {
+          Content = "将她带过来吧。",
+          ContentFR = "Amenez-la-moi.",
+          DialogueId = 12082212,
+          GUID = "1E3F1DE8",
+          NextDialogue = 12082213,
+          SpeakNpcId = 270005
+        },
+        [12082213] = {
+          Content = "放恭敬点，大人难得发善心，别说错话了。",
+          ContentFR = "Un peu de respect. Monsieur est rarement aussi généreux. Ne va pas gâcher ça en disant quelque chose qu’il ne faut pas.",
+          DialogueId = 12082213,
+          GUID = "1E3F1E12",
+          NextDialogue = 12082214,
+          SpeakNpcId = 270008
+        },
+        [12082214] = {
+          Content = "大人，谢谢您的好心，真的谢谢您……",
+          ContentFR = "Monsieur... merci pour votre bonté. Merci, vraiment...",
+          DialogueId = 12082214,
+          GUID = "1E3F1E3C",
+          NextDialogue = 12082215,
+          SpeakNpcId = 270001
+        },
+        [12082215] = {
+          Content = "这样一来我的母亲终于能够安息，她的尸体不用再躺在稻草棚里发臭了……天气快变得炎热起来了……我不知道应该怎么感谢您……",
+          ContentFR = "Grâce à vous, ma mère pourra enfin reposer en paix. Son corps n’aura plus à pourrir dans une cabane de paille... Il commence à faire de plus en plus chaud... Je ne sais vraiment pas comment vous remercier...",
+          DialogueId = 12082215,
+          GUID = "1E3F1E66",
+          NextDialogue = 12082216,
+          SpeakNpcId = 270001
+        },
+        [12082216] = {
+          Content = "喂！刚刚提点过你，怎么就满口晦气话？你可别冲撞了大人的好心情！",
+          ContentFR = "Hé ! Je viens de te prévenir ! Pourquoi tu débites des choses aussi sinistres ? Ne va pas gâcher la bonne humeur de monsieur !",
+          DialogueId = 12082216,
+          GUID = "1E3F1E90",
+          NextDialogue = 12082217,
+          SpeakNpcId = 270008
+        },
+        [12082217] = {
+          Content = "无妨，抬起头来让我看看。",
+          ContentFR = "Ce n’est rien. Relève la tête, que je te regarde.",
+          DialogueId = 12082217,
+          GUID = "1E3F1EBA",
+          NextDialogue = 12082218,
+          SpeakNpcId = 270005
+        },
+        [12082218] = {
+          Content = "……嗯，勉强过关，这些钱拿去吧。向你的家人传达我的哀悼之意。",
+          ContentFR = "... Hmm. Ça peut aller. Prends cet argent. Transmets mes condoléances à ta famille.",
+          DialogueId = 12082218,
+          GUID = "1E3F1EE4",
+          NextDialogue = 12082219,
+          SpeakNpcId = 270005
+        },
+        [12082219] = {
+          Content = "我已经没有家人了。母亲一个人拉扯我长大，她病逝后，我们家只剩我一个人孤零零地活在这世上。",
+          ContentFR = "Je n’ai plus de famille. Ma mère m’a élevée toute seule. Depuis qu’elle est morte de maladie, je suis la seule qui reste... toute seule au monde.",
+          DialogueId = 12082219,
+          GUID = "1E3F1F0E",
+          NextDialogue = 12082220,
+          SpeakNpcId = 270001
+        },
+        [12082220] = {
+          Content = "够了，无关的废话少说点。既然已经被我买下来了，接下来该怎么做，明白吗？",
+          ContentFR = "Ça suffit. Épargne-moi les détails inutiles. Maintenant que je t’ai achetée, tu sais ce que tu dois faire, pas vrai ?",
+          DialogueId = 12082220,
+          GUID = "1E3F1F38",
+          NextDialogue = 12082221,
+          SpeakNpcId = 270005
+        },
+        [12082221] = {
+          Content = "…………我，我明白了……",
+          ContentFR = "O-Oui... je comprends...",
+          DialogueId = 12082221,
+          GUID = "1E3F1F62",
+          NextDialogue = 12082222,
+          SpeakNpcId = 270001
+        },
+        [12082222] = {
+          Content = "大人，我只有一个请求，让旁人都离开吧，就当做给我留的最后一丝尊严。",
+          ContentFR = "Monsieur... je n’ai qu’une seule demande. Faites sortir les autres. Laissez-moi au moins préserver ce qu’il me reste de dignité.",
+          DialogueId = 12082222,
+          GUID = "1E3F1F8C",
+          NextDialogue = 12082223,
+          SpeakNpcId = 270001
+        },
+        [12082223] = {
+          Content = "官员挥挥手，示意周围的仆人退下。",
+          ContentFR = "Le fonctionnaire fit un geste de la main et ordonna aux serviteurs de se retirer.",
+          DialogueId = 12082223,
+          GUID = "1E3F1FB6",
+          NextDialogue = 12082224
+        },
+        [12082224] = {
+          Content = "等到包厢中只剩下二人之时，卡嘉电光火石般出手，打晕了官员。",
+          ContentFR = "Dès qu’ils furent seuls dans le compartiment, Katya passa à l’action en un éclair et assomma le fonctionnaire.",
+          DialogueId = 12082224,
+          GUID = "1E3F1FE0"
+        },
+        [12082300] = {
+          Content = "又消灭了一只水蛭……这些家伙死前的哀嚎还真是惊人的一致。",
+          ContentFR = "Encore une sangsue de moins... C’est fou comme ils poussent tous exactement les mêmes hurlements avant de mourir.",
+          DialogueId = 12082300,
+          GUID = "1E3F2C58",
+          NextDialogue = 12082301,
+          SpeakNpcId = 270001
+        },
+        [12082301] = {
+          Content = "看到了吗，老太婆，就是这样的一只只水蛭，吸附在帝国庞大臃肿的身躯之上，直到将它吸成一段空心发霉的朽木。",
+          ContentFR = "Tu vois ça, la vieille ? Ce sont des sangsues comme lui qui s’accrochent au corps immense et boursouflé de l’Empire, le vidant peu à peu jusqu’à n’en laisser qu’un morceau de bois creux, moisi de l’intérieur.",
+          DialogueId = 12082301,
+          GUID = "1E3F2C82",
+          NextDialogue = 12082302,
+          SpeakNpcId = 270001
+        },
+        [12082302] = {
+          Content = "海伯利亚……从根子上就烂透了，早就无可救药了。",
+          ContentFR = "Hyperborea... est pourrie jusqu’à la racine. Il n’y a plus rien à sauver.",
+          DialogueId = 12082302,
+          GUID = "1E3F2CAC",
+          NextDialogue = 12082303,
+          SpeakNpcId = 270001
+        },
+        [12082303] = {
+          Content = "“铁轨铺向远方，不是为了将人桎梏在工厂之中，而是为了让那些腿脚不便的人，也能抵达他们本该抵达的远方。”",
+          ContentFR = "« Si les rails s’étendent vers l’horizon, ce n’est pas pour enfermer les hommes dans les usines, mais pour permettre à ceux qui marchent difficilement d’atteindre eux aussi les lieux auxquels ils devraient pouvoir accéder. »",
+          DialogueId = 12082303,
+          GUID = "1E3F2CD6",
+          NextDialogue = 12082304
+        },
+        [12082304] = {
+          Content = "“齿轮咬合的方式有千百种，但其转动的目的永远只有一个——那便是人的存在。”",
+          ContentFR = "« Il existe mille façons d’emboîter des engrenages, mais ils ne tournent jamais que pour une seule raison : l’être humain. »",
+          DialogueId = 12082304,
+          GUID = "1E3F2D00",
+          NextDialogue = 12082305
+        },
+        [12082305] = {
+          Content = "“机械技术的伟大之处，从来不在于它的产物有多么精密高效，而在于它愿意为谁而转动。”",
+          ContentFR = "« La grandeur de la mécanique ne réside pas dans la précision ou l’efficacité de ce qu’elle produit, mais dans ceux pour qui elle se met en mouvement. »",
+          DialogueId = 12082305,
+          GUID = "1E3F2D2A",
+          NextDialogue = 12082306
+        },
+        [12082306] = {
+          Content = "“如果有一天，你设计的机械让活生生的人也变成了机器，那么你就悖离了这门学问的初心。”",
+          ContentFR = "« Si un jour les machines que tu conçois transforment à leur tour des êtres vivants en machines, alors tu auras trahi la raison même pour laquelle cette discipline existe. »",
+          DialogueId = 12082306,
+          GUID = "1E3F2D54",
+          NextDialogue = 12082307
+        },
+        [12082307] = {
+          Content = "…………",
+          ContentFR = "...",
+          DialogueId = 12082307,
+          GUID = "1E3F2D7E",
+          NextDialogue = 12082308,
+          SpeakNpcId = 270001
+        },
+        [12082308] = {
+          Content = "……老太婆，你留下来的东西可真不少。",
+          ContentFR = "... La vieille, t’en as laissé des choses derrière toi.",
+          DialogueId = 12082308,
+          GUID = "1E3F2DA8",
+          NextDialogue = 12082309,
+          SpeakNpcId = 270001
+        },
+        [12082309] = {
+          Content = "你平时可不是把笔记乱糟糟地放得到处都是的那种人，连我的手稿杂乱了点，你都要说教我两句……虽然我也不会听。",
+          ContentFR = "T’étais pourtant pas du genre à laisser traîner tes carnets partout. Il suffisait que mes brouillons soient un peu en désordre pour que tu me fasses déjà la morale... Même si je t’écoutais jamais.",
+          DialogueId = 12082309,
+          GUID = "1E3F2DD2",
+          NextDialogue = 12082310,
+          SpeakNpcId = 270001
+        },
+        [12082310] = {
+          Content = "看来你死前，真的什么都顾不上了。",
+          ContentFR = "On dirait qu’avant de mourir... t’avais vraiment plus la tête à rien.",
+          DialogueId = 12082310,
+          GUID = "1E3F2DFC",
+          NextDialogue = 12082311,
+          SpeakNpcId = 270001
+        },
+        [12082311] = {
+          Content = "你总是写这些话，说这些大道理，说的次数多了，连自己都信了。",
+          ContentFR = "Tu passais ton temps à écrire ce genre de choses, à débiter tous ces grands principes... À force de les répéter, t’avais fini par y croire toi-même.",
+          DialogueId = 12082311,
+          GUID = "1E3F2E26",
+          NextDialogue = 12082312,
+          SpeakNpcId = 270001
+        },
+        [12082312] = {
+          Content = "可你忘了一件事……如果那些掌控技术的人本身就是蛀虫，再好的技术也会被他们的贪婪所扭曲，脱离原本的愿景。",
+          ContentFR = "Mais t’as oublié une chose... Si ceux qui contrôlent la technologie sont eux-mêmes des parasites, même la meilleure des inventions finira déformée par leur cupidité, jusqu’à trahir le rêve qui l’a fait naître.",
+          DialogueId = 12082312,
+          GUID = "1E3F2E50",
+          NextDialogue = 12082313,
+          SpeakNpcId = 270001
+        },
+        [12082313] = {
+          Content = "所以——与其眼睁睁地看着你勾勒的未来被他们蛀空，不如……",
+          ContentFR = "Alors— plutôt que de rester là à regarder le futur que t’avais imaginé se faire ronger de l’intérieur par ces parasites... autant...",
+          DialogueId = 12082313,
+          GUID = "1E3F2E7A",
+          NextDialogue = 12082314,
+          SpeakNpcId = 270001
+        },
+        [12082314] = {
+          Content = "——不如让毁灭来得更彻底一点吧。",
+          ContentFR = "—autant que la destruction soit totale.",
+          DialogueId = 12082314,
+          GUID = "1E3F2EA4",
+          SpeakNpcId = 270001
+        },
+        [12082401] = {
+          Content = "翌日",
+          ContentFR = "Le lendemain",
+          DialogueId = 12082401,
+          GUID = "1E3F3CEA"
+        },
+        [12082501] = {
+          Content = "房间入口用围栏围了起来，地上铺着地毯，应当可以悄悄挪动围栏不发出声响。",
+          DialogueId = 12082501,
+          GUID = "1E3F4D52"
+        },
+        [12082502] = {
+          Content = "房间中摆着高大的红木书柜，书柜后很适合藏身偷听。",
+          DialogueId = 12082502,
+          GUID = "1E3F4D7C"
+        },
+        [12082503] = {
+          Content = "卡诺在房间中央和某人交谈着，根据服饰细节判断，他对面的人士是一名有一定身份的海伯利亚官员。",
+          DialogueId = 12082503,
+          GUID = "1E3F4DA6"
+        },
         [20000401] = {
           Content = "喂。",
           ContentFR = "Hé.",
@@ -176117,15 +180214,7 @@ CameraMoveTo{_delay{3.1},TargetPosition{"-91.685059,197.57959,64.746826,0.000323
             [1] = "100001:Give"
           },
           VoiceName = "voice/$Locale$/story/2001/200005/3211B62A"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 20000514,
-    MaxKey = 20005005,
-    Loader = function()
-      return {
+        },
         [20000514] = {
           Camera = "-77.902344,12.708496,47.934082,0.00031,5.598692,-20.219845,50.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……！",
@@ -177873,7 +181962,15 @@ PlayAnimation{ActorId{200027},AnimationId{"DisagreeHead"},Duration{1}}
             [1] = "200027:AgreeHead"
           },
           VoiceName = "voice/$Locale$/story/2001/200009/3211F848"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 20000917,
+    MaxKey = 20006001,
+    Loader = function()
+      return {
         [20000917] = {
           Camera = "125.382812,-36.4729,125.59375,-0.0,0.599998,-168.793137,25.0,147.010483,false,DoNotOverride,1.8,16:9 Digital Film",
           Content = "嗯……我明白，我也是这么想的。",
@@ -179095,15 +183192,7 @@ PlayAnimation{_delay{6.3},ActorId{700261},AnimationId{"Angry01_Start"},Duration{
           },
           ToFinalCameraBlendTime = 6,
           VoiceName = "voice/$Locale$/story/2001/200050/32149722"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 20005101,
-    MaxKey = 20006721,
-    Loader = function()
-      return {
+        },
         [20005101] = {
           Content = "来嘛来嘛，要是不是的话我们就回去。",
           ContentFR = "Allez, viens ! Si jamais ce n’est pas ça, on rentrera.",
@@ -180731,7 +184820,15 @@ PlayAnimation{_delay{4.1},ActorId{200074},AnimationId{"Confident_Start"}}
           SpeakNpcId = 100001,
           ToFinalCameraBlendTime = 10,
           VoiceName = "voice/$Locale$/story/2001/200060/32153A8A"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 20006002,
+    MaxKey = 50004601,
+    Loader = function()
+      return {
         [20006002] = {
           Camera = "-38.9104,-306.495117,391.232422,0.000209,-8.45895,-1.344757,35.000015,174.116943,false,Manual,12.0,16:9 Digital Film",
           Content = "嗯，这附近有很多水汽，而又没什么人，肯定会有魔灵出没的。",
@@ -182114,15 +186211,7 @@ PlayAnimation{_delay{2.1},ActorId{100001},AnimationId{"Talk02_Start"}}
             [1] = "200002:Confident_Start"
           },
           VoiceName = "voice/$Locale$/story/2001/200067/3215B0AA"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 20006722,
-    MaxKey = 50107023,
-    Loader = function()
-      return {
+        },
         [20006722] = {
           Content = "我也来帮忙！",
           ContentFR = "Je viens aussi !",
@@ -183227,7 +187316,15 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
             [1] = "700070:Sigh_Start"
           },
           VoiceName = "voice/$Locale$/env/700070/7D2E67DA"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 50004701,
+    MaxKey = 50107120,
+    Loader = function()
+      return {
         [50004701] = {
           Content = "宝藏情报，不可错过……",
           ContentFR = "Des infos sur des trésors... à ne manquer sous aucun prétexte !",
@@ -184017,15 +188114,7 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           DialogueId = 50107023,
           GUID = "7D700B76",
           VoiceName = "voice/$Locale$/env/Ver0102/7D702C46"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 50107024,
-    MaxKey = 50107265,
-    Loader = function()
-      return {
+        },
         [50107024] = {
           Content = "这皓京城的地形，怎么看怎么觉得邪乎呢……",
           ContentFR = "La disposition de Haojing... plus je la regarde, plus elle me semble étrange...",
@@ -184709,7 +188798,15 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           DialogueId = 50107120,
           GUID = "7D701B60",
           VoiceName = "voice/$Locale$/env/Ver0102/7D703C30"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 50107121,
+    MaxKey = 51000002,
+    Loader = function()
+      return {
         [50107121] = {
           Content = "你这关节做的根本不行！偶人要做抬手、转腰的动作，反复受力下来，榫头迟早开裂！",
           ContentFR = "Ton articulation ne tiendra jamais ! Un automate doit lever les bras et tourner la taille — à force de contraintes, ton tenon finira par se fissurer !",
@@ -185495,15 +189592,7 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           GUID = "7D70332A",
           SpeakNpcId = 701178,
           VoiceName = "voice/$Locale$/env/Ver0102/7D70332A"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 50107266,
-    MaxKey = 51000790,
-    Loader = function()
-      return {
+        },
         [50107266] = {
           Content = "三百九十九？！",
           ContentFR = "Trois cent quatre-vingt-dix-neuf ?!",
@@ -186249,7 +190338,15 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           DialogueId = 51000002,
           GUID = "7FAC53D4",
           Scripts = "SetOutport{FinishType{\"Fail\"}}"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51000101,
+    MaxKey = 51001308,
+    Loader = function()
+      return {
         [51000101] = {
           Content = "嗯，今晚就煮奶油蘑菇浓汤吧……啊呀？可爱的孩子。",
           ContentFR = "Hmm, ce soir je vais préparer une bonne crème de champignons... Oh ? Mais quel adorable enfant que voilà.",
@@ -187186,15 +191283,7 @@ MoveTo{ActorId{700006},TargetPoint{"Point_510005_Aier"},MoveSpeed{150},Visibilit
           GUID = "7FACD51C",
           NextDialogue = 51000791,
           SpeakNpcId = 700032
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51000791,
-    MaxKey = 51001707,
-    Loader = function()
-      return {
+        },
         [51000791] = {
           Content = "（你开始思索最近遇到的两个人——近乎疯癫地寻找女儿的爱尔莎夫人，以及失忆的少女。当然，还有少女口袋里那封写给母亲的信。）",
           ContentFR = "Les indices commencent à se relier : Madame Elsa, qui cherche sa fille à la limite de la folie, et cette jeune fille amnésique... sans oublier la lettre apparemment adressée à une mère.",
@@ -188155,7 +192244,15 @@ MoveTo{ActorId{700006},TargetPoint{"Point_510005_Aier"},MoveSpeed{150},Visibilit
           TalkActionId = {
             [1] = "700014:Explain02_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51001309,
+    MaxKey = 51002109,
+    Loader = function()
+      return {
         [51001309] = {
           Content = "事实是，我的发酵饮品价格只有卡米拉的一半，而且口味几乎没有差别，我敢保证！只要在我这里尝试一次，就能体会到“实惠”的味道。",
           ContentFR = "La vérité, c’est que mon alcool coûte deux fois moins cher que celui de Camilla, et il a exactement le même goût, je le garantis ! Goûte un peu, tu verras ce que c’est qu’un vrai bon plan.",
@@ -189229,15 +193326,7 @@ MoveTo{ActorId{700085},MoveSpeed{150},TargetPoint{"Point_Sangni_nearby_YNM01"},V
           TalkActionId = {
             [1] = "700069:Explain02_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51001708,
-    MaxKey = 51002808,
-    Loader = function()
-      return {
+        },
         [51001708] = {
           Content = "那时候我可有着不轻的洁癖呢，地砖缝但凡有一点灰尘都受不了......",
           ContentFR = "À l’époque, j’étais un vrai maniaque de la propreté... le moindre grain de poussière entre deux carreaux me rendait fou.",
@@ -190238,7 +194327,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Sigh_End"},Duration{2}},
 PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
 }]],
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51002110,
+    MaxKey = 51003513,
+    Loader = function()
+      return {
         [51002110] = {
           Camera = "70.748047,32.113281,1751.04126,0.000001,-10.799894,-176.601151,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "后来……好像是和好了吧？我记得我们爬到屋顶上……",
@@ -191233,15 +195330,7 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TalkActionId = {
             [1] = "700112:Disagree"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51002809,
-    MaxKey = 51004107,
-    Loader = function()
-      return {
+        },
         [51002809] = {
           Camera = "-3.327148,-490.567383,115.4375,0.000011,0.0,94.803833,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "对了，还得例行公事一下。感谢{nickname}给卫戍部队提供的帮助，这些是协助的报酬。",
@@ -192252,7 +196341,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TalkActionId = {
             [1] = "700016:Explain02_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51003514,
+    MaxKey = 51004911,
+    Loader = function()
+      return {
         [51003514] = {
           Content = "我们本来约好了今天见面，可是学校临时增加了纪念活动，我只能爽约了，如果你有空，可不可以帮我把这个布娃娃带给她？",
           ContentFR = "On devait se voir aujourd’hui, mais l’école a ajouté cette commémoration au dernier moment. Du coup je ne peux pas y aller... Est-ce que tu pourrais lui apporter cette poupée à ma place ?",
@@ -193325,15 +197422,7 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           GUID = "7FAEF54E",
           NextDialogue = 51004108,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51004108,
-    MaxKey = 51005035,
-    Loader = function()
-      return {
+        },
         [51004108] = {
           Content = "……嗯！",
           ContentFR = "... Oui !",
@@ -194295,7 +198384,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TalkActionId = {
             [1] = "700010:Shock_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51004912,
+    MaxKey = 51005605,
+    Loader = function()
+      return {
         [51004912] = {
           Content = "这张纸如果落在其他人手里，你会惹上不小的麻烦吧？",
           ContentFR = "Si ce papier tombe entre de mauvaises mains, vous pourriez avoir de gros ennuis, non ?",
@@ -195190,15 +199287,7 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           DialogueId = 51005035,
           GUID = "7FAF8D8E",
           NextDialogue = 51005036
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51005036,
-    MaxKey = 51006012,
-    Loader = function()
-      return {
+        },
         [51005036] = {
           Camera = "-3490.197266,-340.706116,876.251953,0.000004,0.0,0.812196,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "“在我死后，本人名下的所有房屋产权将移交给莱娜·贝尔女士——”",
@@ -196197,7 +200286,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TurnTo = {
             [1] = "700117:n(0)"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51005606,
+    MaxKey = 51006807,
+    Loader = function()
+      return {
         [51005606] = {
           Content = "（马库斯不愿过多讨论自己的伤势，抬手将北风莓丢进锅里，搅拌均匀后舀出一勺汤汁轻抿了一口。）",
           ContentFR = "Marcus refuse de parler davantage de ses blessures. Il jette les Baies boréales dans le ragoût, mélange soigneusement et goûte une cuillerée, ajustant l’assaisonnement avec précision.",
@@ -197399,15 +201496,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           TalkActionId = {
             [1] = "700145:Talk03_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51006013,
-    MaxKey = 51007142,
-    Loader = function()
-      return {
+        },
         [51006013] = {
           Camera = "-262.660034,43.351562,185.205078,0.000012,-11.200007,-53.19593,33.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "你的小队名字是什么？",
@@ -198651,7 +202740,15 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           TurnTo = {
             [1] = "700133:n(100001)"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51006808,
+    MaxKey = 51007391,
+    Loader = function()
+      return {
         [51006808] = {
           Content = "我听见此处彷徨灵魂的絮语，因此前来指引“她”回归雾海。",
           ContentFR = "J’ai entendu les murmures d’une âme égarée en ce lieu. Je suis venue la guider vers la Mer du Silence.",
@@ -199782,15 +203879,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           TalkActionId = {
             [1] = "700147:Explain02_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51007143,
-    MaxKey = 51007608,
-    Loader = function()
-      return {
+        },
         [51007143] = {
           Content = "（她又拆开了一颗星星，这张车票的颜色有些泛黄。车票背面写着“我想离开这里，追上你的脚步”。）",
           ContentFR = "Elle ouvre une autre étoile. Le billet jauni à l’intérieur porte une phrase : « Je veux quitter cet endroit et marcher dans tes pas. »",
@@ -200639,7 +204728,15 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           GUID = "7FB11016",
           NextDialogue = 51007392,
           SpeakNpcId = 700069
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51007392,
+    MaxKey = 51007707,
+    Loader = function()
+      return {
         [51007392] = {
           Content = "那时候我可有着不轻的洁癖呢，地砖缝但凡有一点灰尘都受不了......",
           ContentFR = "À l’époque, j’étais un vrai maniaque de la propreté... le moindre grain de poussière entre deux carreaux me rendait fou.",
@@ -201549,15 +205646,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           GUID = "7FB133B0",
           NextDialogue = 51007609,
           SpeakNpcId = 700204
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51007609,
-    MaxKey = 51007907,
-    Loader = function()
-      return {
+        },
         [51007609] = {
           Content = "我是狩月人。",
           ContentFR = "Je suis {性别:un Chasseur de Phoxène|une Chasseuse de Phoxène}.",
@@ -202443,7 +206532,15 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           GUID = "7FB143EE",
           NextDialogue = 51007708,
           SpeakNpcId = 700204
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51007708,
+    MaxKey = 51009110,
+    Loader = function()
+      return {
         [51007708] = {
           Content = "其他大人说的也都差不多。但是我越想越觉得奇怪呀！",
           ContentFR = "Les autres adultes disent à peu près la même chose. Mais plus j’y pense, plus ça me paraît bizarre !",
@@ -203274,15 +207371,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           DialogueId = 51007907,
           GUID = "7FB164BE",
           SpeakNpcId = 700069
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51007908,
-    MaxKey = 51009332,
-    Loader = function()
-      return {
+        },
         [51007908] = {
           Content = "你这项目靠谱吗……为什么我们一直在钻下水道。",
           ContentFR = "Tu es {性别:sûr|sûre} que ce trajet est fiable... Pourquoi on continue de s’enfoncer dans les égouts ?",
@@ -204167,7 +208256,15 @@ LookAt{_delay{1.5},LookAtDescription{"100001:n(230001)"}},
           Scripts = "PlayOrStopBGM{PlayType{\"Play\"},SoundPriority{\"StoryCustom\"},SoundType{\"SOUND_BGM\"},SoundUnitKey{\"sidestory_tiejiangjiaojiao\"},EventPath{\"event:/bgm/cbt02/0041_story_jiaojiao_tiejiang\"}}",
           SpeakNpcId = 230002,
           ToFinalCameraBlendTime = 10
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009111,
+    MaxKey = 51009452,
+    Loader = function()
+      return {
         [51009111] = {
           Camera = "-109.266235,212.040771,142.030579,0.000303,-12.201387,-63.418461,35.000011,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "哇——铁匠前辈，好厉害！",
@@ -205423,15 +209520,7 @@ PlayAnimation{ActorId{230003},AnimationId{"Think_End"},Duration{2}}
           GUID = "7FB24E88",
           NextDialogue = 51009337,
           SpeakNpcId = 700247
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51009333,
-    MaxKey = 51009642,
-    Loader = function()
-      return {
+        },
         [51009333] = {
           Content = "莫非你的朋友是风精灵吗？",
           ContentFR = "<I>Votre ami serait-il une fée du vent ?</>",
@@ -206427,7 +210516,15 @@ PlayAnimation{ActorId{230003},AnimationId{"Think_End"},Duration{2}}
           DialogueId = 51009452,
           GUID = "7FB26238",
           NextDialogue = 51009453
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009453,
+    MaxKey = 51009739,
+    Loader = function()
+      return {
         [51009453] = {
           Content = "它坏掉了吗？",
           ContentFR = "Il est cassé ?",
@@ -207656,15 +211753,7 @@ TurnTo{TurnToDescription{"700306:n(700300)"}}
           TalkActionId = {
             [1] = "700301:Explain02_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51009643,
-    MaxKey = 51009853,
-    Loader = function()
-      return {
+        },
         [51009643] = {
           Camera = "-375.460938,260.694336,170.375488,0.000148,-11.001406,-38.598434,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "多谢你，年轻人……",
@@ -208759,7 +212848,15 @@ TurnTo{TurnToDescription{"100001:n(700309)"}}
           GUID = "7FB2914E",
           NextDialogue = 51009740,
           SpeakNpcId = 700309
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009740,
+    MaxKey = 51009950,
+    Loader = function()
+      return {
         [51009740] = {
           Content = "每个人都认为一只木箱不应该说话，就像他们记忆中那个只会响起回音的树洞一样。但是扪心自问，谁不想要一个会说话的木箱呢？",
           ContentFR = "Tout le monde pense qu’une caisse ne devrait pas parler — tout comme un vieux tronc d’arbre ne devrait que renvoyer l’écho de ta voix. Mais, au fond, dis-moi honnêtement... qui n’a jamais rêvé d’une caisse qui lui répondrait vraiment ?",
@@ -209802,15 +213899,7 @@ TurnTo{TurnToDescription{"100001:n(700313)"}}
           GUID = "7FB2A402",
           NextDialogue = 51009854,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51009854,
-    MaxKey = 51010053,
-    Loader = function()
-      return {
+        },
         [51009854] = {
           Content = "（如果推断没错，现在吉赛尔应该已经见到薇奥莱塔了。）",
           ContentFR = "<I>Si j’ai raison, elles doivent être ensemble en ce moment.</>",
@@ -210828,7 +214917,15 @@ TurnTo{TurnToDescription{"100001:n(700313)"}}
           TalkActionId = {
             [1] = "700302:Agree"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009951,
+    MaxKey = 51010207,
+    Loader = function()
+      return {
         [51009951] = {
           Camera = "-257.950684,511.992188,553.037598,0.000167,-36.995567,-61.979073,17.27956,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "这里已经重建了，但在我眼里，它的每一寸砖石都还是当年的样子。",
@@ -211947,15 +216044,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           NextDialogue = 51010054,
           SpeakNpcId = 700305,
           SpeakNpcName = "UI_CMNpc_Name_Rosalind02"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51010054,
-    MaxKey = 51010703,
-    Loader = function()
-      return {
+        },
         [51010054] = {
           Content = "我没事，下次注意就好。",
           ContentFR = "Je vais bien. Faites juste attention, d’accord ?",
@@ -213028,7 +217117,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           NextDialogue = 51010208,
           SpeakNpcId = 700342,
           VoiceName = "voice/$Locale$/story/1002/510102/7FB2DE16"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51010208,
+    MaxKey = 51011031,
+    Loader = function()
+      return {
         [51010208] = {
           Content = "艾利西安的风是融化在晚祷里的乳香，卢卡的风是画室的松节油和咖啡店的焦糖，伊瑟尔的风是混着野薄荷的油墨……",
           ContentFR = "À Élysium, le vent sent l’encens fondu dans les prières du soir. À Luca, il porte l’odeur de l’essence de pin des ateliers de peinture et du caramel des cafés. À Aethyrie, il se mêle à l’encre et à la menthe sauvage...",
@@ -213938,15 +218035,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           DialogueId = 51010703,
           GUID = "7FB32F76",
           NextDialogue = 51010705
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51010704,
-    MaxKey = 51012307,
-    Loader = function()
-      return {
+        },
         [51010704] = {
           Content = "让她继续睡。",
           ContentFR = "<I>Laisser dormir</>",
@@ -214730,7 +218819,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB36546",
           NextDialogue = 51011032,
           SpeakNpcId = 700008
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51011032,
+    MaxKey = 51014216,
+    Loader = function()
+      return {
         [51011032] = {
           Content = "不过最近这位先生的言辞不像往常那样直白，就像对一个捉摸不透的梦产生了犹豫……",
           ContentFR = "Dernièrement pourtant, ses mots sont moins directs... Comme s’il hésitait face à un rêve qu’il ne parvient plus à saisir.",
@@ -215538,15 +219635,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB4369E",
           NextDialogue = 51012308,
           SpeakNpcId = 700383
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51012308,
-    MaxKey = 51015000,
-    Loader = function()
-      return {
+        },
         [51012308] = {
           Content = "“摄影师”……就是专门拍照的人？原来世界上还有这种职业啊。你拍过很多照片吗？",
           ContentFR = "« Photographe »... quelqu’un dont le métier est de prendre des photos ? Je ne savais même pas que ça existait. Vous en avez pris beaucoup ?",
@@ -216316,7 +220405,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB56FD0",
           NextDialogue = 51014217,
           SpeakNpcId = 701283
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51014217,
+    MaxKey = 51017038,
+    Loader = function()
+      return {
         [51014217] = {
           Content = "天知道外面多少人在觊觎这样的机会，我却连摇摇指头都不用，躺在家里就能第二天来报道上班，我自己都觉得自己太不知足……",
           ContentFR = "Je sais bien combien de gens rêveraient d’avoir une opportunité pareille... et moi, je n’ai même pas eu à lever le petit doigt. J’étais tranquillement chez moi, et le lendemain, j’étais déjà en poste. Même moi, je me dis que je suis vraiment ingrat...",
@@ -217302,15 +221399,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           DialogueId = 51015000,
           GUID = "7FB5F070",
           SpeakNpcId = 701286
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51015001,
-    MaxKey = 51100023,
-    Loader = function()
-      return {
+        },
         [51015001] = {
           Content = "昨天太倒霉了！一分钱没赢，还亏了一瓶酒，哎！我跟你说，我今天手气特别好，肯定能赢钱。",
           ContentFR = "Quelle poisse hier ! Pas un sou gagné, et en plus j’y ai laissé l’équivalent d’une bouteille d’alcool... <I>pff.</> Mais aujourd’hui, je le sens bien. La chance est de mon côté. Ce soir, je gagne à coup sûr.",
@@ -218187,7 +222276,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB73ECC",
           NextDialogue = 51017039,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51017039,
+    MaxKey = 51100125,
+    Loader = function()
+      return {
         [51017039] = {
           Content = "唉……确是如此，你的见解令我受益匪浅。",
           ContentFR = "Ah... oui, c’est vrai. Votre point de vue m’éclaire beaucoup.",
@@ -219134,15 +223231,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FEC6D86",
           ImprPlusId = 1209,
           NextDialogue = 51100024
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51100024,
-    MaxKey = 51101078,
-    Loader = function()
-      return {
+        },
         [51100024] = {
           Content = "没想到你年纪轻轻，却是个知心人。人生中，总有几件事是不能退缩的。",
           ContentFR = "Je ne m’attendais pas à trouver, en quelqu’un d’aussi jeune, une oreille si attentive... Il y a des choses, dans la vie, devant lesquelles on ne peut pas reculer.",
@@ -220131,7 +224220,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FEC7E42",
           ImprPlusId = 1208,
           NextDialogue = 51100126
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51100126,
+    MaxKey = 51103001,
+    Loader = function()
+      return {
         [51100126] = {
           Content = "老先生认为生死都是太皓的安排，那么被飘零人救下自然也是白龙神君的旨意，从这个角度想，你理应坦然接受救命恩人是法外狂徒。",
           ContentFR = "Puisque tu crois que la vie et la mort relèvent de Taihao, être sauvé par un vagabond relève aussi de Sa volonté. Dans ce cas, tu devrais accepter, sans t’en offusquer, que ton sauveur soit un hors-la-loi.",
@@ -220952,15 +225049,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FED1A9C",
           NextDialogue = 51101079,
           SpeakNpcId = 700321
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51101079,
-    MaxKey = 51104048,
-    Loader = function()
-      return {
+        },
         [51101079] = {
           Content = "唔嗯……",
           ContentFR = "Mmmh...",
@@ -222043,7 +226132,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           DialogueId = 51103001,
           GUID = "7FEE561A",
           NextDialogue = 51103002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51103002,
+    MaxKey = 51105016,
+    Loader = function()
+      return {
         [51103002] = {
           Camera = "-231.298828,240.494141,220.422852,0.000012,-20.813593,-48.089558,35.000008,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "小仆从，什么声音？是什么东西在震？！",
@@ -223243,15 +227340,7 @@ MoveTo{ActorId{700324},TargetPoint{"P51104031White"},MoveSpeed{80},Visibility{"S
             [1] = "700328:Sigh_End",
             [2] = "100001:Think_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51104049,
-    MaxKey = 51105119,
-    Loader = function()
-      return {
+        },
         [51104049] = {
           Content = "小孩嘛，能吃多少？送就送了。当初我举目无亲在这街头闲逛，要不是馋这一口桂花糕让老爷子注意到我，收留我做了个学徒，恐怕也……",
           ContentFR = "Et puis un enfant, ça mange combien ? Offrir un gâteau, ce n’est pas grand-chose. À l’époque, je traînais dans les rues sans famille ni foyer... Si ce n’était pas mon envie irrépressible de goûter à un gâteau à l’osmanthe qui avait attiré l’attention du vieux maître, qui sait ce que je serais devenu...",
@@ -224345,7 +228434,15 @@ MoveTo{_delay{3},ActorId{700324},TargetPoint{"P51104118White"},MoveSpeed{80},Vis
           TalkActionId = {
             [1] = "700329:Think_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51105017,
+    MaxKey = 51105501,
+    Loader = function()
+      return {
         [51105017] = {
           Content = "你的家人呢？",
           ContentFR = "Et ta famille ?",
@@ -225415,15 +229512,7 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
           GUID = "7FEF6EFA",
           ImprPlusId = 1208,
           NextDialogue = 51105120
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51105120,
-    MaxKey = 51105902,
-    Loader = function()
-      return {
+        },
         [51105120] = {
           Camera = "-49.523438,-67.03125,140.350586,0.000003,-9.599905,56.198746,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "灵灵是很害怕虫子，它有好多会乱动的腿，拿在手上刺挠挠的……但是想到这是太爷爷和奶奶的共同回忆，灵灵好像也没有那么害怕了。",
@@ -226579,7 +230668,15 @@ Explorer !]],
             [1] = "700356:Avoid",
             [2] = "700357:Avoid"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51105502,
+    MaxKey = 51107006,
+    Loader = function()
+      return {
         [51105502] = {
           Camera = "913.757812,-865.021484,276.827148,0.00001,-4.399905,137.398376,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "没错，每当我来到这里，都觉得内心被治愈了一样，所以我相信其他人也一定能重新打起精神来的。",
@@ -227580,15 +231677,7 @@ Explorer !]],
           TalkActionId = {
             [1] = "701005:Talk01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51105903,
-    MaxKey = 51109024,
-    Loader = function()
-      return {
+        },
         [51105903] = {
           Content = "嘶……等等，我懂了，前辈这是在考验我的心性！",
           ContentFR = "<I>Hss...</> attendez... je comprends ! Vous mettez mon cœur à l’épreuve !",
@@ -228458,7 +232547,15 @@ Explorer !]],
           GUID = "7FF0E72C",
           ImprPlusId = 1209,
           NextDialogue = 51107007
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51107007,
+    MaxKey = 51113015,
+    Loader = function()
+      return {
         [51107007] = {
           Content = "你好？",
           ContentFR = "Bonjour... ?",
@@ -229365,15 +233462,7 @@ Explorer !]],
           TalkActionId = {
             [1] = "701009:Sigh_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51109025,
-    MaxKey = 51116000,
-    Loader = function()
-      return {
+        },
         [51109025] = {
           Content = "没事，哭一哭把情绪宣泄出来也好。",
           ContentFR = "Ce n’est rien. Pleurer permet parfois de libérer ce que l’on garde trop longtemps en soi.",
@@ -230249,7 +234338,15 @@ Explorer !]],
           TalkActionId = {
             [1] = "701014:Give"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51113016,
+    MaxKey = 51118012,
+    Loader = function()
+      return {
         [51113016] = {
           Content = "（男人从怀里取出一根香，点燃后递到你的面前。）",
           ContentFR = "L’homme sort un bâton d’encens de sa manche, l’allume, puis vous le tend.",
@@ -231378,15 +235475,7 @@ Explorer !]],
             [1] = 51116001
           },
           SpeakNpcId = 701020
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51116001,
-    MaxKey = 51120022,
-    Loader = function()
-      return {
+        },
         [51116001] = {
           Content = "什么事？",
           ContentFR = "<I>Qu’y a-t-il ?</>",
@@ -232411,7 +236500,15 @@ MoveTo{ActorId{701023},TargetPoint{"YuXian_Leave_Target"},MoveSpeed{100},Visibil
           TalkActionId = {
             [1] = "701024:Talk02_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51118013,
+    MaxKey = 51123014,
+    Loader = function()
+      return {
         [51118013] = {
           Content = "（想想该怎么帮助她。）",
           ContentFR = "<I>Réfléchir à un moyen de l’aider</>",
@@ -233367,15 +237464,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FF93E9C",
           NextDialogue = 51120023,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51120023,
-    MaxKey = 51125065,
-    Loader = function()
-      return {
+        },
         [51120023] = {
           Content = "诶？不敢很懂，只敢略懂，客人，小药师我只是做着一些小本生意，勉强在这黑市混口饭吃而已。",
           ContentFR = "Oh, je n’oserais pas dire cela. Disons simplement que je m’y connais un peu. Je ne suis qu’un humble apothicaire, survivant tant bien que mal dans ce marché noir.",
@@ -234312,7 +238401,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           TalkActionId = {
             [1] = "701032:Talk01_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51123015,
+    MaxKey = 51125605,
+    Loader = function()
+      return {
         [51123015] = {
           Content = "对老农我来说啊，吟诗作对就是消遣罢了，和赏花看戏没什么区别。",
           ContentFR = "Pour un vieux fermier comme moi, rimer deux phrases n’est qu’un passe-temps. Un loisir, comme admirer les fleurs ou regarder un spectacle.",
@@ -235286,15 +239383,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFC79FA",
           NextDialogue = 51125066,
           SpeakNpcId = 700366
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51125066,
-    MaxKey = 51126025,
-    Loader = function()
-      return {
+        },
         [51125066] = {
           Content = "喂，喂，怎么就生气了！冷静一点！今天可是我们的最后期限啊！",
           ContentFR = "Hé ! Attends ! Calme-toi ! On est sur la dernière ligne droite !",
@@ -236086,7 +240175,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFCD292",
           NextDialogue = 51125606,
           SpeakNpcId = 701040
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51125606,
+    MaxKey = 51126503,
+    Loader = function()
+      return {
         [51125606] = {
           Content = "等客人在华胥发了财，可别忘了来我这再挑挑，选些纪念品带给亲朋好友啊！",
           ContentFR = "Et quand la fortune vous sourira à Huaxu, revenez donc m’acheter quelques souvenirs pour vos proches.",
@@ -236921,15 +241018,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFD177A",
           NextDialogue = 51126026,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51126026,
-    MaxKey = 51126919,
-    Loader = function()
-      return {
+        },
         [51126026] = {
           Content = "哼……这就对了嘛，成为有龙氏是我的梦想……",
           ContentFR = "<I>Hmpf...</> voilà qui est mieux. Devenir une Descendante draconique, c’est mon rêve...",
@@ -237696,7 +241785,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFD65E6",
           NextDialogue = 51126504,
           SpeakNpcId = 701053
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51126504,
+    MaxKey = 51127319,
+    Loader = function()
+      return {
         [51126504] = {
           Content = "可我也没背下来大风九章啊……",
           ContentFR = "Encore faudrait-il que je connaisse ceux-là aussi...",
@@ -238524,15 +242621,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFDAA26",
           NextDialogue = 51126920,
           SpeakNpcId = 701059
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51126920,
-    MaxKey = 51127718,
-    Loader = function()
-      return {
+        },
         [51126920] = {
           Content = "所以我每次都会回来，无论走了多远，我都会回来，你说，这里会不会就是我的家，不然我为什么会有如此安心的感觉？",
           ContentFR = "C’est pour ça que je reviens toujours. Peu importe la distance, je finis par revenir ici. Dis... si ce n’est pas ma maison, pourquoi me sentirais-je aussi apaisé ?",
@@ -239316,7 +243405,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFDEBC6",
           NextDialogue = 51127320,
           SpeakNpcId = 701063
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51127320,
+    MaxKey = 51128211,
+    Loader = function()
+      return {
         [51127320] = {
           Content = "但在名字之外，我又听到了它自己的声音，它在和我们说……",
           ContentFR = "Mais au-delà de nos voix, j’ai entendu la sienne. Il nous dit...",
@@ -240134,15 +244231,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFE2D3C",
           NextDialogue = 51127719,
           SpeakNpcId = 701068
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51127719,
-    MaxKey = 51140076,
-    Loader = function()
-      return {
+        },
         [51127719] = {
           Content = "傻子才做呢，哈哈！我看啊，要做的是先把这些不守规矩的家伙们全清空。",
           ContentFR = "Seul un idiot accepterait ! Dans ce cas-là, autant commencer par virer tous ceux qui ne respectent pas les règles.",
@@ -240925,7 +245014,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
             [1] = 51128212
           },
           SpeakNpcId = 701073
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51128212,
+    MaxKey = 51151062,
+    Loader = function()
+      return {
         [51128212] = {
           Content = "我压根不用逃，直接击退玄色狴犴都可以。",
           ContentFR = "<I>Je n’ai pas besoin de fuir. Je peux repousser un Bi’an obscur sans problème.</>",
@@ -242048,15 +246145,7 @@ SEQ{ MoveTo{ActorId{701075},MoveSpeed{150},TargetPoint{"Targetpoint_20030907"}},
           TalkActionId = {
             [1] = "100001:ConfidentLToExplain_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51140077,
-    MaxKey = 51151411,
-    Loader = function()
-      return {
+        },
         [51140077] = {
           Camera = "-24.294922,12.818359,82.566406,0.000001,0.0,-178.519165,18.36294,75.471931,false,Manual,2.8,16:9 Digital Film",
           Content = "……我明白了！扶疏的姐姐救治的那个病人，不是尾生的妻子，而是尾生自己！他的妻子早就过世了，而他得了心病，一直以为自己的妻子还在身边！",
@@ -243374,7 +247463,15 @@ SEQ{ TurnTo{TurnToDescription{"701075:p(-20)"}}, LookAt{LookAtDescription{"70107
             [1] = "100001:AgreeHead",
             [2] = "200002:Confident_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51151063,
+    MaxKey = 51153055,
+    Loader = function()
+      return {
         [51151063] = {
           Content = "勇气可嘉，不愧是我看中的人，我这就……咦？",
           ContentFR = "Voilà une belle assurance. Je savais que je ne m’étais pas trompé sur votre compte. Je vais donc... hein ?",
@@ -244537,15 +248634,7 @@ LookAt{_delay{1},LookAtDescription{"900012:n(100001)"}}
             [1] = 51151412
           },
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51151412,
-    MaxKey = 51155229,
-    Loader = function()
-      return {
+        },
         [51151412] = {
           Content = "那么，能打开蛋壳给我看看吗？",
           ContentFR = "<I>Dans ce cas, tu pourrais ouvrir la coquille et me montrer ce qu’il y a à l’intérieur ?</>",
@@ -245677,7 +249766,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Wave02_End"}}
           GUID = "800E6A16",
           NextDialogue = 51153056,
           SpeakNpcId = 701092
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51153056,
+    MaxKey = 51156301,
+    Loader = function()
+      return {
         [51153056] = {
           Camera = "388.880859,100.010376,1.513672,0.00003,10.692913,-163.316513,38.0,306.638,false,Manual,2.8,16:9 Digital Film",
           Content = "我……我知道了！",
@@ -246628,15 +250725,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "800FCEC2",
           NextDialogue = 51155230,
           SpeakNpcId = 200002
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51155230,
-    MaxKey = 51157002,
-    Loader = function()
-      return {
+        },
         [51155230] = {
           Content = "那也不是非做这种生意不可吧……如果真有什么难处，也许我可以帮你？",
           ContentFR = "Tu n’es pourtant pas obligé de faire ce genre de commerce... S’il y a vraiment un problème, peut-être que je peux t’aider.",
@@ -247425,7 +251514,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80107EA2",
           NextDialogue = 51156302,
           SpeakNpcId = 701117
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51156302,
+    MaxKey = 51158112,
+    Loader = function()
+      return {
         [51156302] = {
           Content = "我们只是在讨论此事，你别一副我已经错了的语气，我只是说我看见过，真有个小贼，那贼不一定是自己亲自偷的，可能有别的办法……",
           ContentFR = "Nous ne faisons qu’en discuter, inutile de prendre ce ton comme si j’avais déjà tort. Je vous dis que je l’ai vue — une petite voleuse, sans l’ombre d’un doute. Et elle ne dérobe pas les choses de manière ordinaire... il doit y avoir une autre méthode.",
@@ -248261,15 +252358,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8010F1A4",
           NextDialogue = 51157003,
           SpeakNpcId = 701124
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51157003,
-    MaxKey = 51158805,
-    Loader = function()
-      return {
+        },
         [51157003] = {
           Content = "我一吃，连连哈气了好几下，那入口之味，先是辣，辣的心肝脾胃一齐起飞，再是咸，最直接的味觉刺激舌尖，最后才是食材原本之味。",
           ContentFR = "À la première bouchée, je me suis mis à haleter ! D’abord le piquant — si intense qu’il vous traverse de part en part. Puis le salé, net et incisif sur la langue. Et enfin, seulement à la fin, la saveur propre des ingrédients.",
@@ -249045,7 +253134,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8011A5F1",
           NextDialogue = 51158101,
           SpeakNpcId = 701129
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51158201,
+    MaxKey = 51159323,
+    Loader = function()
+      return {
         [51158201] = {
           Content = "你居然没去凑那同福饭馆的热闹？哼，我就知道顾客的眼睛终究是雪亮的！那些凑热闹的人，说白了都是不会吃，不懂吃的。",
           ContentFR = "Alors, tu n’es pas allé voir l’agitation du Restaurant Tongfu ? <I>Hmpf...</> Je le savais. Les clients ne sont pas si naïfs. Ceux qui s’y précipitent n’y connaissent rien.",
@@ -249881,15 +253978,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80121972",
           NextDialogue = 51158806,
           SpeakNpcId = 701135
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51158806,
-    MaxKey = 51159912,
-    Loader = function()
-      return {
+        },
         [51158806] = {
           Content = "为了画出更好的翠屏雀，我只能亲自到野外，去观察那些雀儿的一举一动，直到我真的画出了一只完美的雀儿。",
           ContentFR = "Pour le représenter au mieux, je n’ai eu d’autre choix que de me rendre moi-même dans la nature, à observer chaque mouvement de ces oiseaux... jusqu’à parvenir à en peindre un parfaitement fidèle.",
@@ -250666,7 +254755,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80126E6E",
           NextDialogue = 51159324,
           SpeakNpcId = 701141
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51159324,
+    MaxKey = 51160510,
+    Loader = function()
+      return {
         [51159324] = {
           Content = "嘿！现在看起来像模像样的，倒是真有几分修仙方术的意思了！",
           ContentFR = "Hé ! Maintenant que je regarde bien... ça a presque l’air crédible. On dirait vraiment une méthode de cultivation !",
@@ -251501,15 +255598,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51159912,
           GUID = "8012CF10",
           NextDialogue = 51159913
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51159913,
-    MaxKey = 51161302,
-    Loader = function()
-      return {
+        },
         [51159913] = {
           Content = "我现在这样，只是因为我没办法自己沉浸在悲伤里。你也看到了，我娘因为爹走了，现在谁的话也听不进去。",
           ContentFR = "Si j’agis ainsi... c’est parce que je ne peux pas me permettre de m’effondrer. Vous avez vu ma mère... depuis que père est parti, elle n’écoute plus personne.",
@@ -252287,7 +256376,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8013312C",
           NextDialogue = 51160511,
           SpeakNpcId = 701154
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51160511,
+    MaxKey = 51162101,
+    Loader = function()
+      return {
         [51160511] = {
           Content = "你什么意思？",
           ContentFR = "Qu’est-ce que tu veux dire par là ?",
@@ -253106,15 +257203,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51161302,
           GUID = "8013B31C",
           NextDialogue = 51161303
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51161303,
-    MaxKey = 51162615,
-    Loader = function()
-      return {
+        },
         [51161303] = {
           Content = "港口消防……港口消防就是消防呀，还能是什么工作？就像普通的消防工作一样，哪里有火就扑灭哪里。",
           ContentFR = "La sécurité incendie du port... eh bien, c’est de la sécurité incendie, tout simplement. Comme partout ailleurs : là où il y a du feu, on l’éteint.",
@@ -253877,7 +257966,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80143632",
           NextDialogue = 51162102,
           SpeakNpcId = 701169
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51162102,
+    MaxKey = 51165003,
+    Loader = function()
+      return {
         [51162102] = {
           Content = "虽说的确有些要在西郊筹备的事情，也通知了一部分居民，但这投诉信还是纷迭而来……",
           ContentFR = "Certes, il y a bien des préparatifs en cours là-bas, et certains habitants ont été informés... mais les plaintes continuent d’affluer...",
@@ -254701,15 +258798,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80148A86",
           NextDialogue = 51162616,
           SpeakNpcId = 701175
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51162616,
-    MaxKey = 51165510,
-    Loader = function()
-      return {
+        },
         [51162616] = {
           Content = "锦云谷全年温和，降水频繁，空气湿润，也有冬暖夏凉的美称，不似皓京这般温差明显，我冬日里来过一趟，冰刀子一样的风冷冷往脸上划。",
           ContentFR = "Le climat est doux toute l’année, avec beaucoup d’humidité. Rien à voir avec Haojing et ses écarts de température... je suis venu ici en hiver une fois, le vent vous fouette le visage.",
@@ -255465,7 +259554,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51165003,
           GUID = "8016124E",
           ImprPlusId = 1209
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51165004,
+    MaxKey = 51165903,
+    Loader = function()
+      return {
         [51165004] = {
           Content = "我再钓一下看看能不能钓上琴谱。",
           ContentFR = "<I>Je relance. On verra si je peux remonter la partition.</>",
@@ -256183,15 +260280,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51165510,
           GUID = "8016657C",
           SpeakNpcId = 700386
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51165511,
-    MaxKey = 51167206,
-    Loader = function()
-      return {
+        },
         [51165511] = {
           Content = "小仆从！上证据！",
           ContentFR = "Petit larbin ! Les preuves !",
@@ -256850,7 +260939,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51165903,
           GUID = "8016A5F6",
           SpeakNpcId = 200002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51165904,
+    MaxKey = 51167532,
+    Loader = function()
+      return {
         [51165904] = {
           Content = "这位皎皎之民对风水一说的确颇有造诣，那请二位稍等，我将师兄放下便来挖坑。",
           ContentFR = "Vous semblez très versée en feng shui... Attendez-moi un instant, je vais le déposer et commencer à creuser.",
@@ -257596,15 +261693,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80177BBC",
           NextDialogue = 51167207,
           SpeakNpcId = 701181
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51167207,
-    MaxKey = 51168206,
-    Loader = function()
-      return {
+        },
         [51167207] = {
           Content = "这说得就是咱们灭火用的水龙车啊。",
           ContentFR = "Ça parle justement de notre pompe-dragon.",
@@ -258388,7 +262477,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51167532,
           GUID = "8017B138",
           NextDialogue = 51167533
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51167533,
+    MaxKey = 51169401,
+    Loader = function()
+      return {
         [51167533] = {
           Content = "不不不，我亲眼看到的，他真的很厉害，他可以左脚踩右脚在空中跳两下，还能在飞起来的时候转圈圈！",
           ContentFR = "Non non ! Je l’ai vu ! Il était incroyable ! Il sautait en l’air en prenant appui sur ses propres pieds ! Et il tournoyait même !",
@@ -259224,15 +263321,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80181FCC",
           NextDialogue = 51168207,
           SpeakNpcName = "UI_NPC_Name_honglei_Sce"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51168207,
-    MaxKey = 51169903,
-    Loader = function()
-      return {
+        },
         [51168207] = {
           Content = "哟~那在外面念书可贵了吧？一年得花不少？",
           ContentFR = "Oh là là... ça doit coûter cher, non ? Chaque année, ça doit représenter une sacrée somme ?",
@@ -259977,7 +264066,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8018E3DA",
           NextDialogue = 51169402,
           SpeakNpcId = 701196
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51169402,
+    MaxKey = 51170307,
+    Loader = function()
+      return {
         [51169402] = {
           Content = "阿娘，我的眼睛都要睁到落泪了……怎么还没看见神君呢？",
           ContentFR = "Maman, j’ai les yeux tout irrités à force de regarder... pourquoi je ne vois toujours pas le Seigneur Dragon ?",
@@ -260789,15 +264886,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80193636",
           NextDialogue = 51169904,
           SpeakNpcId = 701201
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51169904,
-    MaxKey = 51171014,
-    Loader = function()
-      return {
+        },
         [51169904] = {
           Content = "这有些消息啊，还是不能让他们听着了。",
           ContentFR = "Franchement... il y a des choses qu’il vaudrait mieux éviter de leur dire.",
@@ -261577,7 +265666,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51170307,
           GUID = "8019787E",
           NextDialogue = 51170308
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51170308,
+    MaxKey = 51171605,
+    Loader = function()
+      return {
         [51170308] = {
           Content = "你瞧瞧你，分明和我差不多岁数，怎得说话和夫子一样！说什么闹市在外，静心其中，我要真有如此造诣，我早就……",
           ContentFR = "Regarde-moi ça... On a le même âge, et tu parles déjà comme le maître ! « Le tumulte au dehors, la sérénité au-dedans »... Si j’étais capable de ça, je serais déjà...",
@@ -262401,15 +266498,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8019EC7C",
           NextDialogue = 51171015,
           SpeakNpcId = 701213
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51171015,
-    MaxKey = 51172116,
-    Loader = function()
-      return {
+        },
         [51171015] = {
           Content = "这本身也是我自己的问题，在我尚未想出解决办法之前，盲目告诉别人，也只是会让他们徒增烦忧罢了。",
           ContentFR = "C’est aussi un problème qui m’est propre. Tant que je n’ai pas trouvé de solution, en parler ne ferait qu’inquiéter inutilement les autres.",
@@ -263187,7 +267276,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
             [2] = 51171609
           },
           SpeakNpcId = 701219
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51171606,
+    MaxKey = 51172805,
+    Loader = function()
+      return {
         [51171606] = {
           Content = "你认错人了。",
           ContentFR = "<I>Vous faites erreur.</>",
@@ -264013,15 +268110,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51172116,
           GUID = "801AA148",
           NextDialogue = 51172117
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51172117,
-    MaxKey = 51173418,
-    Loader = function()
-      return {
+        },
         [51172117] = {
           Content = "需要用一种专门的器材，我们叫它芬氲测量仪，那种东西小巧的很，大概只有两枚铜钱大？",
           ContentFR = "À l’aide d’un appareil spécialisé, que nous appelons un mesureur de densité aromatique. C’est un objet très compact, à peine de la taille de deux pièces de cuivre.",
@@ -264797,7 +268886,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51172805,
           GUID = "801B1252",
           NextDialogue = 51172806
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51172806,
+    MaxKey = 51174204,
+    Loader = function()
+      return {
         [51172806] = {
           Content = "喏，你看，从这里往下面看。那些地上走的水里游的天上飞的，是不是都是小小的一个黑点点？",
           ContentFR = "Regarde là-bas, en contrebas. Ceux qui marchent, nagent ou volent... ils ne ressemblent pas tous à de tout petits points noirs ?",
@@ -265605,15 +269702,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51173418,
           GUID = "801B76E4",
           NextDialogue = 51173419
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51173419,
-    MaxKey = 51174923,
-    Loader = function()
-      return {
+        },
         [51173419] = {
           Content = "（你按自己的心意处理了香料。）",
           ContentFR = "Vous faites à votre manière.",
@@ -266382,7 +270471,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801BF7D8",
           NextDialogue = 51174205,
           SpeakNpcId = 701253
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51174205,
+    MaxKey = 51175312,
+    Loader = function()
+      return {
         [51174205] = {
           Content = "不是有哥哥就够了吗……",
           ContentFR = "Mais... tu es déjà là pour le transmettre... ça ne suffit pas... ?",
@@ -267201,15 +271298,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51174923,
           GUID = "801C6DCE",
           NextDialogue = 51174924
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51174924,
-    MaxKey = 51175528,
-    Loader = function()
-      return {
+        },
         [51174924] = {
           Content = "这是内行的事情，你问一个阁内的师傅比问我靠谱。",
           ContentFR = "C’est une question de spécialiste. Vous feriez mieux de demander à un maître du Pavillon plutôt qu’à moi.",
@@ -267978,7 +272067,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801CADA0",
           NextDialogue = 51175313,
           SpeakNpcId = 700392
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51175313,
+    MaxKey = 51175755,
+    Loader = function()
+      return {
         [51175313] = {
           Content = "…………",
           ContentFR = "...",
@@ -268821,15 +272918,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801CD110",
           NextDialogue = 51175529,
           SpeakNpcId = 700392
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51175529,
-    MaxKey = 51175928,
-    Loader = function()
-      return {
+        },
         [51175529] = {
           Content = "不敢当。于药理一道，扶疏只是初学者。今后烦请你们指教了。",
           ContentFR = "Je suis encore débutante en médecine... j’aurai beaucoup à apprendre de vous.",
@@ -269697,7 +273786,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801CF64E",
           NextDialogue = 51175756,
           SpeakNpcId = 701268
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51175756,
+    MaxKey = 51178011,
+    Loader = function()
+      return {
         [51175756] = {
           Content = "好吧……也不是不行。",
           ContentFR = "... On peut voir ça comme ça.",
@@ -270579,15 +274676,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801D12B0",
           NextDialogue = 51175929,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51175929,
-    MaxKey = 51178150,
-    Loader = function()
-      return {
+        },
         [51175929] = {
           Content = "那是自然！你也知道最近的奉香大典吧？其实早年有些说法，就是奉香大典前我们会组织一场去椒兰村制香的活动。",
           ContentFR = "Évidemment ! Tu sais que la Cérémonie de l’Encens approche, n’est-ce pas ? Autrefois, avant la cérémonie, on organisait une sortie au Village de Jiaolan pour fabriquer soi-même de l’encens.",
@@ -271452,7 +275541,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801E686E",
           NextDialogue = 51178012,
           SpeakNpcId = 701274
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51178012,
+    MaxKey = 51178415,
+    Loader = function()
+      return {
         [51178012] = {
           Content = "你说的这个辩论我不懂，之前也没学过。",
           ContentFR = "Je ne connais rien au débat. Je n’ai jamais appris.",
@@ -272344,15 +276441,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801E7F3C",
           NextDialogue = 51178151,
           SpeakNpcId = 701276
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51178151,
-    MaxKey = 51178643,
-    Loader = function()
-      return {
+        },
         [51178151] = {
           Content = "说到底，都是因为狴犴大人它……",
           ContentFR = "En fin de compte, tout cela est arrivé à cause des Bi’an...",
@@ -273192,7 +277281,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801EAAB6",
           NextDialogue = 51178416,
           SpeakNpcId = 701279
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51178416,
+    MaxKey = 51180201,
+    Loader = function()
+      return {
         [51178416] = {
           Content = "反正无论怎么样努力都要被质疑……我早就习惯了……",
           ContentFR = "De toute façon... quoi que je fasse, on me remet toujours en question... j’ai fini par m’y habituer...",
@@ -274046,15 +278143,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801ED01E",
           NextDialogue = 51178644,
           SpeakNpcId = 701281
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51178644,
-    MaxKey = 51200096,
-    Loader = function()
-      return {
+        },
         [51178644] = {
           Content = "至于为什么他点火就旺其他人不行，这自然是他自己的功夫，但他非要说是自己到处行善积德，一颗赤子之心的缘故。",
           ContentFR = "Bien sûr, ce n’était pas de la magie : c’était simplement son savoir-faire. Mais il prétendait que cela venait de ses bonnes actions et de la pureté de son cœur.",
@@ -274660,7 +278749,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           ContentFR = "J’aimerais trop aller voir, au-delà de Huaxu, à quoi ressemblent les sorciers...",
           DialogueId = 51180201,
           GUID = "801FCFBA"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51180202,
+    MaxKey = 51200193,
+    Loader = function()
+      return {
         [51180202] = {
           Content = "听说在海伯利亚帝国，会魔法的有龙氏可以身披黑色的斗篷，坐着大大的扫帚在夜空中穿行。",
           ContentFR = "J’ai entendu dire que, dans l’Empire Hyperboréen, les Descendants draconiques qui savent faire de la magie portent de grandes capes noires et traversent le ciel la nuit sur d’énormes balais !",
@@ -275483,15 +279580,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           NextDialogue = 51200097,
           SpeakNpcId = 700405,
           SpeakNpcName = "UI_CMNpc_Name_LengMoGongRen"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200097,
-    MaxKey = 51200457,
-    Loader = function()
-      return {
+        },
         [51200097] = {
           Content = "那些人全是发车时间临近的，他们来不及去找艾森巴恩。",
           ContentFR = "Tous ceux que j’ai abordés allaient prendre un train. Ils n’avaient pas le temps d’aller voir Eisenbahn.",
@@ -276272,7 +280361,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802C9FAA",
           NextDialogue = 51200194,
           SpeakNpcId = 200002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51200194,
+    MaxKey = 51200554,
+    Loader = function()
+      return {
         [51200194] = {
           Content = "别这么凶嘛，我来只是为了传句话——螺丝刀行会的会长想见你们。",
           ContentFR = "Nul besoin de vous emporter. Je suis seulement venu transmettre un message : le patron de l’Union du Tournevis souhaite vous rencontrer.",
@@ -277171,15 +281268,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700395:Confident_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200458,
-    MaxKey = 51200657,
-    Loader = function()
-      return {
+        },
         [51200458] = {
           Content = "老板大气！一口价成交，我再送您些小物当添头。",
           ContentFR = "Quel panache ! Marché conclu. Je vais même vous offrir quelques bricoles en prime.",
@@ -278093,7 +282182,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802CDAE4",
           NextDialogue = 51200555,
           SpeakNpcId = 700395
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51200555,
+    MaxKey = 51200832,
+    Loader = function()
+      return {
         [51200555] = {
           Content = "呜呜……好多钱飞走了，白晚上一定会做噩梦的。",
           ContentFR = "Bouhou... Tout cet argent envolé... Je vais sûrement faire des cauchemars cette nuit.",
@@ -278996,15 +283093,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802CEBCA",
           NextDialogue = 51200658,
           SpeakNpcId = 700398
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200658,
-    MaxKey = 51200935,
-    Loader = function()
-      return {
+        },
         [51200658] = {
           Content = "（托兰还在兴奋不已地拍照，你却留意到一行列兵走了过来。你快速收起了相机，但已经来不及阻止托兰了。）",
           ContentFR = "Tandis que Toran continuait de photographier, fou de joie, vous remarquez une escouade de soldats qui s’approche. Vous rangez aussitôt votre propre appareil, mais il est déjà trop tard pour arrêter Toran.",
@@ -279786,7 +283875,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802D0880",
           NextDialogue = 51200833,
           SpeakNpcId = 700409
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51200833,
+    MaxKey = 51201215,
+    Loader = function()
+      return {
         [51200833] = {
           Content = "烟熏大角鹿腿。",
           ContentFR = "Une cuisse de grand cerf fumée.",
@@ -280601,15 +284698,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802D1966",
           NextDialogue = 51200936,
           SpeakNpcId = 700413
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200936,
-    MaxKey = 51201501,
-    Loader = function()
-      return {
+        },
         [51200936] = {
           Content = "才知道……艾森巴恩站长可能不是什么好人，好像在打着自己的算盘。",
           ContentFR = "C’est aussi grâce à lui que j’ai compris que le chef de gare Eisenbahn n’était peut-être pas quelqu’un de bien... qu’il tramait quelque chose pour son propre compte dans l’ombre.",
@@ -281379,7 +285468,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802D4756",
           NextDialogue = 51201216,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51201216,
+    MaxKey = 51201922,
+    Loader = function()
+      return {
         [51201216] = {
           Content = "华……胥……有点耳熟，是不是什么织星客的故乡？好像是很远的地方呢……",
           ContentFR = "Hua... xu... Ça me dit quelque chose. C’est pas le pays des Tisse-Étoiles ? Ça doit être super loin...",
@@ -282190,15 +286287,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51201501,
           GUID = "802D7642",
           SpeakNpcId = 700509
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51201502,
-    MaxKey = 51202231,
-    Loader = function()
-      return {
+        },
         [51201502] = {
           Content = "没了……什么都没有了，最后陪着我的，只剩酒和一张车票……",
           ContentFR = "C’est fini... il ne reste plus rien. Au final, il ne me reste que cette bouteille... et un billet de train...",
@@ -282969,7 +287058,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802DBB54",
           NextDialogue = 51201923,
           SpeakNpcId = 700503
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51201923,
+    MaxKey = 51202512,
+    Loader = function()
+      return {
         [51201923] = {
           Content = "天呐！我撞大奖了吗，这样的好事居然能够轮得到我？",
           ContentFR = "Bonté divine... j’ai gagné au sort ou quoi ?! Une chance pareille, pour moi ?!",
@@ -283781,15 +287878,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802DEE06",
           NextDialogue = 51202232,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51202232,
-    MaxKey = 51202912,
-    Loader = function()
-      return {
+        },
         [51202232] = {
           Content = "当然！乐意之至！我一定会把这封信写到所有人都对他恨之入骨，就像我现在一样！",
           ContentFR = "Avec plaisir ! Je vais leur écrire une plainte si salée que tout le monde là-dedans finira par le détester autant que moi !",
@@ -284559,7 +288648,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802E1C20",
           NextDialogue = 51202517,
           SpeakNpcId = 700524
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51202513,
+    MaxKey = 51203406,
+    Loader = function()
+      return {
         [51202513] = {
           Content = "凭什么给你钱？",
           ContentFR = "<I>Et pourquoi je vous donnerais de l’argent ?</>",
@@ -285336,15 +289433,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802E5DC0",
           NextDialogue = 51202913,
           SpeakNpcId = 700529
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51202913,
-    MaxKey = 51204007,
-    Loader = function()
-      return {
+        },
         [51202913] = {
           Content = "我看并非如此。",
           ContentFR = "J’en doute fortement.",
@@ -286109,7 +290198,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802EAECC",
           NextDialogue = 51203407,
           SpeakNpcId = 700537
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51203407,
+    MaxKey = 51204604,
+    Loader = function()
+      return {
         [51203407] = {
           Content = "要来一根吗？上次帮一位老爷扶行李后他丢给我的。",
           ContentFR = "T’en veux une ? Un type m’a filé ça après que je lui ai porté ses bagages.",
@@ -286929,15 +291026,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51204007,
           GUID = "802F1166",
           SpeakNpcId = 701296
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51204008,
-    MaxKey = 51205508,
-    Loader = function()
-      return {
+        },
         [51204008] = {
           Content = "（用平民的方式打招呼。）",
           ContentFR = "<I>Saluer comme un roturier</>",
@@ -287709,7 +291798,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802F7358",
           NextDialogue = 51204605,
           SpeakNpcId = 701303
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51204605,
+    MaxKey = 51206202,
+    Loader = function()
+      return {
         [51204605] = {
           Content = "只是我手里还差点钱凑车票……",
           ContentFR = "C’est juste que... il me manque encore un peu d’argent pour les billets.",
@@ -288522,15 +292619,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51205508,
           GUID = "803007A8",
           NextDialogue = 51205509
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51205509,
-    MaxKey = 51206723,
-    Loader = function()
-      return {
+        },
         [51205509] = {
           Content = "（哦……也许它获取的不只是盐分，更是生命的延续、是劳动的意义。）",
           ContentFR = "Oh... Peut-être n’y cherche-t-il pas seulement du sel, mais aussi le sens de la vie... voire celui du travail.",
@@ -289295,7 +293384,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80307984",
           NextDialogue = 51206203,
           SpeakNpcId = 701320
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51206203,
+    MaxKey = 51207202,
+    Loader = function()
+      return {
         [51206203] = {
           Content = "口口声声说着自己怎么怎么好，也不想想是谁帮的他。",
           ContentFR = "À l’entendre parler, il a tout réussi seul... Il oublie vite qui l’a aidé.",
@@ -290116,15 +294213,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51206723,
           GUID = "8030CEFE",
           SpeakNpcId = 701325
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51206724,
-    MaxKey = 51207803,
-    Loader = function()
-      return {
+        },
         [51206724] = {
           Content = "你态度太差了，不给你了。",
           ContentFR = "<I>Avec cette attitude, t’as aucune chance.</>",
@@ -290976,7 +295065,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80311D94",
           NextDialogue = 51207203,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51207203,
+    MaxKey = 51208715,
+    Loader = function()
+      return {
         [51207203] = {
           Content = "呜啊！小仆从！你可算出来了！我还以为那个笑起来眯眯眼的男人要把你卖了呢，本来准备数到2000就进去救你的！",
           ContentFR = "Ouah ! Petit larbin ! Enfin ! J’ai cru que ce type avec son sourire bizarre allait te vendre quelque part ! J’allais entrer te sauver dès que j’aurais atteint 2000 !",
@@ -291814,15 +295911,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700430:TilteHead_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51207804,
-    MaxKey = 51209518,
-    Loader = function()
-      return {
+        },
         [51207804] = {
           Content = "你好，初次见面。",
           ContentFR = "<I>Enchanté. C’est notre première rencontre.</>",
@@ -292611,7 +296700,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "803215CE",
           NextDialogue = 51208716,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51208716,
+    MaxKey = 51210024,
+    Loader = function()
+      return {
         [51208716] = {
           Content = "回忆罗文的话。",
           ContentFR = "<I>Se souvenir des explications de Rowan</>",
@@ -293471,15 +297568,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51209518,
           GUID = "8032998C",
           NextDialogue = 51209519
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51209519,
-    MaxKey = 51210520,
-    Loader = function()
-      return {
+        },
         [51209519] = {
           Content = "是7啊……",
           ContentFR = "... Un 7.",
@@ -294297,7 +298386,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8032EC90",
           NextDialogue = 51210025,
           SpeakNpcId = 700428
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51210025,
+    MaxKey = 51210951,
+    Loader = function()
+      return {
         [51210025] = {
           Content = "我*？关我什么事？她在外面也学了！",
           ContentFR = "Quoi ?! Pourquoi ce serait ma faute ? Elle apprend aussi des trucs dehors !",
@@ -295118,15 +299215,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80333DF0",
           NextDialogue = 51210521,
           SpeakNpcName = "UI_Npc_Name_1.5_gongtou"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51210521,
-    MaxKey = 51211813,
-    Loader = function()
-      return {
+        },
         [51210521] = {
           Content = "偷东西的贼？你是说休是偷东西的贼？",
           ContentFR = "Un voleur ? Tu veux dire que Hugh est un voleur ?",
@@ -295964,7 +300053,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "803384A6",
           NextDialogue = 51210952,
           SpeakNpcId = 700444
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51210952,
+    MaxKey = 51213012,
+    Loader = function()
+      return {
         [51210952] = {
           Content = "我有个主意！",
           ContentFR = "J’ai une idée !",
@@ -296959,15 +301056,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700447:Explain01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51211814,
-    MaxKey = 51213126,
-    Loader = function()
-      return {
+        },
         [51211814] = {
           Content = "不客气啦~这点小忙本魔王简直是信手拈来~小仆从，我们也快点回去找克罗格和休吧~",
           ContentFR = "Pas de quoi~ Pour un Roi Démon, ce genre de mission est d’une facilité déconcertante~ Petit larbin, allons vite retrouver Kroger et Hugh~",
@@ -297740,7 +301829,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8034D6C8",
           NextDialogue = 51213013,
           SpeakNpcId = 700450
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51213013,
+    MaxKey = 51213229,
+    Loader = function()
+      return {
         [51213013] = {
           Content = "就是你会成为更好、更大、更强的魔王的意思。",
           ContentFR = "Que tu deviendras un Roi Démon encore plus grand, plus fort et plus incroyable.",
@@ -298667,15 +302764,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
             [2] = 51213129
           },
           SpeakNpcId = 700457
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51213127,
-    MaxKey = 51214096,
-    Loader = function()
-      return {
+        },
         [51213127] = {
           Content = "既然白喜欢，之后就买一台。",
           ContentFR = "<I>Puisque Snow l’aime autant, on lui en achètera une plus tard.</>",
@@ -299559,7 +303648,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700460:Talk01_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51213230,
+    MaxKey = 51214193,
+    Loader = function()
+      return {
         [51213230] = {
           Content = "（西顿转身离开了休息室。在他推门出去前，似乎嘴里念叨着什么……但是你离得有些远，没听清楚。）",
           ContentFR = "Seaton se détourne ensuite et quitte le salon. Juste avant de franchir la porte, il semble murmurer quelque chose... mais vous êtes trop loin pour distinguer clairement ses paroles.",
@@ -300344,15 +304441,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700467:Talk01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51214097,
-    MaxKey = 51215099,
-    Loader = function()
-      return {
+        },
         [51214097] = {
           Content = "他利用身份和人做生意，肯定是中饱私囊，赚了个盆满钵满。可是我们的锻铁工兄弟们呢？每天吃也吃不好，穿也穿不好。",
           ContentFR = "Il profite de sa position pour faire des affaires avec les gens. Il doit forcément s’en mettre plein les poches. Et nos gars des forges, alors ? Ils mangent mal et s’habillent à peine correctement !",
@@ -301153,7 +305242,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8035988A",
           NextDialogue = 51214194,
           SpeakNpcId = 700400
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51214194,
+    MaxKey = 51215196,
+    Loader = function()
+      return {
         [51214194] = {
           Content = "很高兴与你相识，新人……不，我的朋友。",
           ContentFR = "Je suis vraiment heureux de vous avoir rencontré, jeune recrue... Non. Mon {性别:ami|amie}.",
@@ -301846,15 +305943,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51215099,
           GUID = "80362D2E",
           SpeakNpcId = 100402
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51215100,
-    MaxKey = 51215299,
-    Loader = function()
-      return {
+        },
         [51215100] = {DialogueId = 51215100, GUID = "80362D58"},
         [51215101] = {
           Content = "这里，这个声音好熟悉。",
@@ -302506,7 +306595,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51215196,
           GUID = "80363D18",
           SpeakNpcId = 100401
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51215197,
+    MaxKey = 51300401,
+    Loader = function()
+      return {
         [51215197] = {
           Content = "那么，我曾经亲爱的战友，艾森巴恩站长大人，为了庆祝您抵达百花车站任职十年，我们汽笛沙龙排练了一场戏剧，传播您的功绩，希望您能喜欢。",
           ContentFR = "Ainsi donc, mon ancien et cher compagnon d’armes, le chef de gare Eisenbahn. Afin de célébrer vos dix années passées à la Gare des Cent-Fleurs, le Salon du Sifflet a préparé une pièce retraçant vos exploits. Nous espérons sincèrement qu’elle saura vous plaire.",
@@ -303159,15 +307256,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51215299,
           GUID = "80364DFE",
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51215300,
-    MaxKey = 60060202,
-    Loader = function()
-      return {
+        },
         [51215300] = {
           Content = "狩月人，你们是不是一直在盯着天上的月亮，却忘记了一些基本的常识。没有人能够讨所有人喜欢。",
           ContentFR = "Chasseurs de Phoxène... À force de fixer la lune, vous avez fini par oublier certaines vérités élémentaires. Personne ne peut satisfaire tout le monde.",
@@ -303831,7 +307920,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           ContentFR = "Lors de leur retraite, l’Église Élyséenne a enterré de nombreuses mines dans les environs. Faites bien attention où vous mettez les pieds pendant les recherches.",
           DialogueId = 51300401,
           GUID = "806CD80A"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51300501,
+    MaxKey = 60149009,
+    Loader = function()
+      return {
         [51300501] = {
           Content = "这几个布娃娃还蛮新的，扔这多可惜啊，我给女儿带回去一个吧。",
           ContentFR = "Ces quelques poupées en tissu sont encore en assez bon état... Ce serait dommage de les laisser ici. Je vais en rapporter une à ma fille.",
@@ -304808,15 +308905,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           SpeakNpcId = 200002,
           VoiceName = "voice/$Locale$/story/0/600602/965ABAE4",
           bTurnOffVoice = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 60060203,
-    MaxKey = 70011101,
-    Loader = function()
-      return {
+        },
         [60060203] = {
           Content = "说起来，这个目标到底是什么人啊……值这么多钱又神神秘秘的，该不会是什么大人物吧？",
           ContentFR = "Mais au fait, qui est cette personne qu’on doit sauver ? Autant d’argent pour un inconnu aussi mystérieux... Ce serait pas un gros poisson, par hasard ?",
@@ -305567,6 +309656,72 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "968E3218",
           VoiceName = "sfx/boss/Lianhuo/vo_$Locale$_skill03"
         },
+        [60140601] = {
+          DialogueId = 60140601,
+          Duration = 3,
+          GUID = "968E415A",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_BattleStart"
+        },
+        [60140602] = {
+          DialogueId = 60140602,
+          Duration = 3,
+          GUID = "968E4184",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_Condemn"
+        },
+        [60140603] = {
+          DialogueId = 60140603,
+          Duration = 3,
+          GUID = "968E41AE",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_BattleEnd"
+        },
+        [60140604] = {
+          DialogueId = 60140604,
+          Duration = 3,
+          GUID = "968E41D8",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_Skill07"
+        },
+        [60140701] = {
+          Content = "我编织的摇篮里，摇曳着无可比拟的幸福。",
+          DialogueId = 60140701,
+          Duration = 5,
+          GUID = "968E51C2",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_BattleStart"
+        },
+        [60140702] = {
+          Content = "请别挣扎……我会永远、永远保护你们。",
+          DialogueId = 60140702,
+          Duration = 5,
+          GUID = "968E51EC",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_ChangeState"
+        },
+        [60140703] = {
+          Content = "为什么一定要走？",
+          DialogueId = 60140703,
+          Duration = 3,
+          GUID = "968E5216",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_Condemn"
+        },
+        [60140704] = {
+          Content = "别打碎……我的……摇篮……",
+          DialogueId = 60140704,
+          Duration = 4,
+          GUID = "968E5240",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_BattleEnd"
+        },
+        [60140705] = {
+          Content = "……晚安。",
+          DialogueId = 60140705,
+          Duration = 3,
+          GUID = "968E526A",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_Skill04"
+        },
+        [60140706] = {
+          Content = "我将献予你……幸福、宽恕与爱。",
+          DialogueId = 60140706,
+          Duration = 5,
+          GUID = "968E5294",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_Skill10"
+        },
         [60149001] = {
           Content = "打打打打打劫，唔……这家伙看起来好猛，溜了溜了。",
           ContentFR = "H-H-H-H-Haut les mains ! Oh, {性别:celui-là|celle-là} a l’air costaud... je m’en vais !",
@@ -305647,7 +309802,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "9693A4CA",
           SpeakNpcId = 920001,
           VoiceName = "voice/$Locale$/char/Dajiebai/vo_be_hit_heavy_r03"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 60149010,
+    MaxKey = 70016402,
+    Loader = function()
+      return {
         [60149010] = {
           Content = "笨笨笨蛋，追不上我吧，桀桀桀桀桀桀~",
           ContentFR = "Espèce {性别:d’idiot|d’idiote}... tu n’arriveras jamais à m’attraper ! HYA-HYA-HYA !",
@@ -306670,15 +310833,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           Duration = 5,
           GUID = "AF43F442",
           SpeakNpcId = 102021
-        }
-      }
-    end
-  },
-  {
-    MinKey = 70011201,
-    MaxKey = 71001202,
-    Loader = function()
-      return {
+        },
         [70011201] = {
           Camera = "460.416016,1822.310425,211.930038,0.000008,-4.800414,169.194534,35.0,100000.0,false,Manual,2.8,16:9 Digital Film",
           Content = "艾克的档案\n年龄：19\n症状：失明\n艾克是独自来修普诺斯之家的，不知道他的父母是不忍心看到孩子的结局，还是单纯的狠心。居然任由一个盲人独自来到冰湖城。\n……\n他说想看书，但我这里只有无趣冗长的医学典籍，即使这样他也没有嫌弃。我读着书，他坐在一旁听，就这样度过了一天。\n……\n我听到艾克在梦里呼唤他父亲的名字。\n……\n我在弗莱格桑行省找到了艾克的父亲，他没注意到我，只是专注地哼着摇篮曲，哄着他怀里的人族婴儿入睡。\n……\n我去买了些用盲文撰写的书，艾克开心地说谢谢父亲，我本想告诉他我不是，但最后只能艰难地嗯了一声然后匆匆离开了病房。\n……",
@@ -307388,7 +311543,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 70016402,
           Duration = 5,
           GUID = "AF4759F4"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 70016501,
+    MaxKey = 71002203,
+    Loader = function()
+      return {
         [70016501] = {
           Camera = "29.942383,-19.513672,525.364014,0.000019,28.799376,-80.196136,15.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "不见天日的潮声岩穴反而能催生出大型的发光植物，这就是生命对于光明的永恒向往吗？",
@@ -308240,15 +312403,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71001202,
           GUID = "B1BE7AB4",
           SpeakNpcId = 800006
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71001301,
-    MaxKey = 71004501,
-    Loader = function()
-      return {
+        },
         [71001301] = {
           Content = "依贝蕾所说，这里就是我们曾经的家，可我却一点印象都没有……",
           ContentFR = "D’après Berry, c’est ici que nous vivions autrefois... mais je n’ai aucun souvenir.",
@@ -308916,7 +313071,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B1BF1EEE",
           NextDialogue = 71002204,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 71002204,
+    MaxKey = 71005303,
+    Loader = function()
+      return {
         [71002204] = {
           Content = "需要，我非常需要一个人替我上工，不花钱的那种！唉……可惜根本没有这种好事！",
           ContentFR = "Absolument ! Si quelqu’un pouvait bosser à ma place, et sans rien demander en retour, ce serait le rêve ! Mais bon... on sait tous que ça n’arrive jamais...",
@@ -309747,15 +313910,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71004501,
           GUID = "B1C097F2",
           SpeakNpcId = 800006
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71004502,
-    MaxKey = 71006516,
-    Loader = function()
-      return {
+        },
         [71004502] = {
           Content = "（不详的化身终于降临于此，击败它后再回收物资吧。）",
           ContentFR = "L’incarnation de la destruction surgit dans la zone. Abats-la pour récupérer les ressources.",
@@ -310417,7 +314572,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71005303,
           GUID = "B1C11B86",
           SpeakNpcId = 818042
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 71005304,
+    MaxKey = 71007401,
+    Loader = function()
+      return {
         [71005304] = {
           Content = "内城的家伙一个比一个有钱啊，几个月不愁吃喝喽。",
           ContentFR = "Jackpot ! Ces gosses de la cité intérieure sont bourrés de fric ! On est tranquilles pour des mois !",
@@ -311322,15 +315485,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           },
           SpeakNpcId = 818060,
           bForbidSkipOptions = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71006517,
-    MaxKey = 71009102,
-    Loader = function()
-      return {
+        },
         [71006517] = {
           Content = "恭喜你答对了！这是为你准备的豪华奖品，请拿好～",
           ContentFR = "Félicitations, bonne réponse ! Voici le prix de luxe que nous avions préparé pour vous. Tenez !",
@@ -312027,7 +316182,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71007401,
           GUID = "B1C273BA",
           SpeakNpcId = 800006
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 71007501,
+    MaxKey = 72001901,
+    Loader = function()
+      return {
         [71007501] = {
           Content = "别抢了别抢了，都被你们抢完了我还卖什么啊！有没有人来帮帮我！",
           ContentFR = "Hé ! Arrêtez, arrêtez ! Vous avez tout raflé ! Qu’est-ce que je vais vendre, moi ? Quelqu’un... quelqu’un pourrait m’aider ?",
@@ -312900,15 +317063,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71009102,
           GUID = "B1C38ACC",
           SpeakNpcId = 800006
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71009103,
-    MaxKey = 72004705,
-    Loader = function()
-      return {
+        },
         [71009103] = {
           Content = "（这里暂时安全了，趁现在解救魔灵吧。）",
           ContentFR = "La zone est sécurisée pour le moment. Profitez-en pour secourir le Géniemon.",
@@ -313845,7 +318000,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           NextDialogue = 72001902,
           Scripts = "PlayAnimation{Sync{true},Duration{1},ActorId{820000},AnimationId{\"Wuyou_Born\"}}",
           bAllowClickSkipScript = false
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 72001902,
+    MaxKey = 72006502,
+    Loader = function()
+      return {
         [72001902] = {
           Content = "哼哼，大家都坐在一起，只有它跑开了。",
           ContentFR = "<I>Hmpf !</> Tout le monde est assis côte à côte... sauf celui qui s’est enfui !",
@@ -315130,15 +319293,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B44197EA",
           Scripts = "PlayAnimation{ActorId{820000},AnimationId{\"Wuyou_Disappear\"}}",
           bAllowClickSkipScript = false
-        }
-      }
-    end
-  },
-  {
-    MinKey = 72004801,
-    MaxKey = 72101603,
-    Loader = function()
-      return {
+        },
         [72004801] = {
           Camera = "196.204834,-2.952148,87.243896,0.0,-7.999989,179.200043,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           ContentFR = "{空格}",
@@ -316213,7 +320368,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B442BEBC",
           NextDialogue = 72006503,
           SpeakNpcId = 820000
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 72006503,
+    MaxKey = 72202101,
+    Loader = function()
+      return {
         [72006503] = {
           Content = "乐园里好玩的东西真不少呀，我们下个地方见~",
           ContentFR = "Il y a vraiment plein de choses amusantes au Paradis. On se retrouve au prochain endroit~",
@@ -317336,15 +321499,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           Scripts = "PlayAnimation{ActorId{830001},AnimationId{\"Wuyou_Agree\"}}",
           SpeakNpcId = 830001,
           bAllowClickSkipScript = false
-        }
-      }
-    end
-  },
-  {
-    MinKey = 72101604,
-    MaxKey = 80004103,
-    Loader = function()
-      return {
+        },
         [72101604] = {
           DialogueId = 72101604,
           DialoguePanelType = "AllHide",
@@ -318078,7 +322233,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B4C01932",
           NextDialogue = 72202102,
           Scripts = "PlayAnimation{Sync{true},Duration{1},ActorId{240110},AnimationId{\"Wuyou_Born\"}}"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 72202102,
+    MaxKey = 80010315,
+    Loader = function()
+      return {
         [72202102] = {
           Content = "世间千万事流转，我且遍游自逍遥～",
           ContentFR = "Les myriades d’affaires du monde vont et viennent... et moi, je vagabonde en toute liberté~",
@@ -319284,15 +323447,7 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           NextDialogue = 80004104,
           SpeakNpcId = 700142,
           VoiceName = "voice/$Locale$/story/1201/120114/C8482926"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80004104,
-    MaxKey = 80020320,
-    Loader = function()
-      return {
+        },
         [80004104] = {
           Content = "等我给空白的部分涂上颜色，也许它就会动起来啦。",
           ContentFR = "Si je leur rends leurs couleurs, peut-être qu’elles s’écarteront ?",
@@ -319986,7 +324141,15 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           DialogueId = 80010315,
           GUID = "C84C244E",
           VoiceName = "voice/$Locale$/inv/Fuluo/003/C84C244E"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80010316,
+    MaxKey = 80030213,
+    Loader = function()
+      return {
         [80010316] = {
           Content = "到那天，我们就可以像这样，邀来最优秀的画师，来为我们画一幅家族肖像。像那些可爱的三口之家一样。",
           DialogueId = 80010316,
@@ -320939,15 +325102,7 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           },
           GUID = "C8528DC0",
           SpeakNpcId = 93102
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80020401,
-    MaxKey = 80040119,
-    Loader = function()
-      return {
+        },
         [80020401] = {
           Camera = "106.860352,-6.606262,134.715088,0.0,-0.99996,-137.196014,30.0,125.0,false,Manual,2.8,16:9 Digital Film",
           Content = "谢谢邀请，嗯，谢谢。",
@@ -321871,7 +326026,15 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           TalkActionId = {
             [1] = "94202:Sit_Talk01_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80030214,
+    MaxKey = 80040415,
+    Loader = function()
+      return {
         [80030214] = {
           Content = "有爱，但不多。",
           ContentFR = "Oui, bienveillance... mais pas beaucoup.",
@@ -323120,15 +327283,7 @@ CameraMoveTo{TargetPosition{"-178.94751,-87.67041,150.519897,-0.000519,-4.804505
           SpeakNpcId = 790007,
           ToFinalCameraBlendTime = 10,
           VoiceName = "voice/$Locale$/inv/Heitao/001/C85F3E06"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80040120,
-    MaxKey = 80050308,
-    Loader = function()
-      return {
+        },
         [80040120] = {
           Camera = "-13.283691,10.45752,179.854492,-0.000762,-22.994616,-151.191467,40.0,306.072357,false,DoNotOverride,1.2,16:9 Digital Film",
           Content = "很小的时候有人教导我，食物仅仅是用来果腹的工具。美味的食物只会让人沉溺于无意义的享乐，而我不需要味觉这种东西。",
@@ -324606,7 +328761,15 @@ CameraMoveTo{TargetPosition{"-6.992676,87.786133,149.375549,0.002281,-24.6068,-1
 }]],
           SpeakNpcId = 790060,
           VoiceName = "voice/$Locale$/inv/Heitao/004/C85F6E96"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80040416,
+    MaxKey = 80050459,
+    Loader = function()
+      return {
         [80040416] = {
           Camera = "-225.149414,36.097168,86.482788,0.002315,-11.20821,41.174503,35.000008,373.138092,false,Manual,2.993798,16:9 Digital Film",
           Content = "我们没有真正的区别。为什么我总是下意识地保护你……就好像这是我的本能一样？",
@@ -325958,15 +330121,7 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
           NextDialogue = 80050311,
           SpeakNpcId = 790017,
           VoiceName = "voice/$Locale$/inv/Feina/003/C865C5A8"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80050309,
-    MaxKey = 80060328,
-    Loader = function()
-      return {
+        },
         [80050309] = {
           Content = "太阳——你好！",
           ContentFR = "<I>Bonjour, Soleil !</>",
@@ -326965,7 +331120,15 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
             [1] = "790017:Explain02_Start"
           },
           VoiceName = "voice/$Locale$/inv/Feina/004/C865DE6E"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80050460,
+    MaxKey = 80070126,
+    Loader = function()
+      return {
         [80050460] = {
           Content = "原来……是这样啊……菲娜全都明白了。",
           ContentFR = "Je vois... C’est pour ça... Maintenant, je comprends tout.",
@@ -328320,15 +332483,7 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
           NextDialogue = 80060329,
           SpeakNpcId = 95101,
           VoiceName = "voice/$Locale$/inv/Songlu/003/C86C3190"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80060329,
-    MaxKey = 80080128,
-    Loader = function()
-      return {
+        },
         [80060329] = {
           Content = "世界上有那么多魔灵，帅气的，可爱的……为什么我的同伴非榛子不可呢？",
           ContentFR = "Dans ce monde, il y a tellement de Géniemon, beaux, mignons... alors pourquoi Filbert ?",
@@ -329406,7 +333561,15 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
             [1] = "790016:Disagree"
           },
           VoiceName = "voice/$Locale$/inv/Xibi/001/C872790C"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80070127,
+    MaxKey = 80080323,
+    Loader = function()
+      return {
         [80070127] = {
           Camera = "-5.173111,14.265663,123.404297,0.000001,4.199979,-175.594803,35.000008,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "我说的是，“运气好的人”哦。",
@@ -330937,15 +335100,7 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
             [2] = "790004:Explain02_End"
           },
           VoiceName = "voice/$Locale$/inv/Saiqi/001/C878E200"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80080129,
-    MaxKey = 80090320,
-    Loader = function()
-      return {
+        },
         [80080129] = {
           Camera = "-330.722656,-239.585709,105.560547,0.000012,0.0,51.204903,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……你不觉得这很好笑，很残忍吗？",
@@ -332174,7 +336329,15 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           Scripts = "SEQ{LookAt{LookAtDescription{\"790004:n(790004)\"}},LookAt{_delay{2},LookAtDescription{\"790004:n(790005)\"}}}",
           SpeakNpcId = 790004,
           VoiceName = "voice/$Locale$/inv/Saiqi/003/C87901FE"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80080324,
+    MaxKey = 80100100,
+    Loader = function()
+      return {
         [80080324] = {
           Camera = "-96.466797,191.58667,114.650391,0.000046,4.999999,-93.795868,32.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……五成希望。",
@@ -333382,15 +337545,7 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           DialogueId = 80090320,
           GUID = "C87F6A20",
           NextDialogue = 80090321
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80090321,
-    MaxKey = 80110106,
-    Loader = function()
-      return {
+        },
         [80090321] = {
           Content = "怎么突然……救命，住口啊，尴尬死了！",
           ContentFR = "Eh, arrête ça ! Tu me mets trop mal à l’aise !",
@@ -334229,7 +338384,15 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           DialogueId = 80100100,
           GUID = "C885AEA8",
           VoiceName = "voice/$Locale$/inv/Shuimu/001/C885AEA8"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80100101,
+    MaxKey = 80110324,
+    Loader = function()
+      return {
         [80100101] = {
           Camera = "106.860352,-6.606262,131.715088,0.0,-0.799959,-137.395889,30.0,125.0,false,Manual,2.8,16:9 Digital Film",
           Content = "终于收到了你的邀请，自从我到达这里已经过去许久，我原本还在想，你到底要让我这个漂泊的调香师等到什么时候。",
@@ -335754,15 +339917,7 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           NextDialogue = 80110107,
           SpeakNpcId = 93101,
           VoiceName = "voice/$Locale$/inv/Linen/001/C88C1844"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80110107,
-    MaxKey = 80120331,
-    Loader = function()
-      return {
+        },
         [80110107] = {
           Content = "……我就知道，无事献殷勤，一定图谋不轨。",
           ContentFR = "... Je me doutais bien que ce n’était pas gratuit, personne ne fait de cadeaux sans attendre quelque chose en retour.",
@@ -336905,7 +341060,15 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
             [1] = "93101:Sit_Talk03_End"
           },
           VoiceName = "voice/$Locale$/inv/Linen/003/C88C3C08"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80110325,
+    MaxKey = 80130110,
+    Loader = function()
+      return {
         [80110325] = {
           Content = "……直到她在冰湖城看到我时抖得像条畏畏缩缩的鹅，她喊我也从“琳恩”变成了“琳恩长官”，我就知道，她和我一样，都回不去了。",
           ContentFR = "... Jusqu’à ce que je la revoie à Givrelac, en train de trembler comme une oie et de m’appeler « Major Lynn ». Là, j’ai compris, y a pas de retour possible pour nous deux.",
@@ -338615,15 +342778,7 @@ LookAt{LookAtDescription{"790019:p(P33010202)"}},
             [1] = "93301:Sit_DisagreeHead"
           },
           VoiceName = "voice/$Locale$/inv/Maer/003/C892A5CE"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80120332,
-    MaxKey = 80130413,
-    Loader = function()
-      return {
+        },
         [80120332] = {
           Content = "而且你听出来没有，臭老头对自己的过去明明充满了怀念与自得，我总觉得他并不完全是讨厌老家的混乱才离开那里的。",
           ContentFR = "Tu sais, j’ai capté que, même si ce vieux crétin critique le chaos de notre ancien chez-nous, il y est attaché et fier en secret. Je crois pas qu’il soit parti juste parce qu’il détestait l’anarchie.",
@@ -339795,7 +343950,15 @@ LookAt{LookAtDescription{"790019:p(P33010202)"}},
             [1] = "93103:Sit_DisagreeHead"
           },
           VoiceName = "voice/$Locale$/inv/Yeer/001/C898EA2C"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80130111,
+    MaxKey = 80140158,
+    Loader = function()
+      return {
         [80130111] = {
           Content = "怕什么，你看{性别：他|她}又不吃人，像正常对待小朋友那样说话就好了。",
           ContentFR = "Arrête de faire ta mauviette. {性别:Il|Elle} va pas te manger. Parle-lui comme tu parles aux gamins qui viennent chez nous.",
@@ -341397,15 +345560,7 @@ LookAt{LookAtDescription{"790019:p(P33010202)"}},
             [2] = "790023:n(790024)"
           },
           VoiceName = "voice/$Locale$/inv/Yeer/004/C8991BE2"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80130414,
-    MaxKey = 80140338,
-    Loader = function()
-      return {
+        },
         [80130414] = {
           Camera = "138.503418,-201.674438,112.0,0.000002,-2.799927,155.996429,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "我没有什么憋在心里的，但是我觉得耶尔有。",
@@ -342662,7 +346817,15 @@ PlayAnimation{ActorId{790036},AnimationId{"Explain02_End"},Duration{1},_click{fa
           SpeakNpcId = 790034,
           SpeakNpcName = "UI_CMNpc_Name_UproarAudience",
           VoiceName = "voice/$Locale$/inv/Tuosi/001/C89F5AAC"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80140159,
+    MaxKey = 80150112,
+    Loader = function()
+      return {
         [80140159] = {
           Camera = "-1232.833984,-169.477966,838.933594,0.000135,49.99144,76.002792,15.0,100.0,false,Manual,2.8,16:9 Digital Film",
           Content = "不……我不是……",
@@ -344100,15 +348263,7 @@ PlayAnimation{_delay{2},ActorId{790041},AnimationId{"Think_End"},Duration{1},_cl
           SpeakNpcId = 100336,
           SpeakNpcName = "UI_Npc_Name_XiaoLianjin",
           VoiceName = "voice/$Locale$/inv/Tuosi/003/C89F7834"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80140339,
-    MaxKey = 80160118,
-    Loader = function()
-      return {
+        },
         [80140339] = {
           Camera = "-94.440186,-1.264404,77.296875,0.000404,36.399063,-23.382465,14.951323,125.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……我知道。",
@@ -345217,7 +349372,15 @@ MoveTo{ActorId{790025},MoveSpeed{80},TargetPoint{"P790029"}}
           SpeakNpcId = 790044,
           ToFinalCameraBlendTime = 15,
           VoiceName = "voice/$Locale$/inv/Lise/001/C8A5BBC0"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80150113,
+    MaxKey = 80160341,
+    Loader = function()
+      return {
         [80150113] = {
           Camera = "-28.686066,121.959473,136.35405,0.000194,-1.994627,-75.695625,35.000008,189.677307,false,Manual,5.0,16:9 Digital Film",
           Content = "你一定从来没有迟到过吧。",
@@ -347005,15 +351168,7 @@ CameraMoveTo{TargetPosition{"-46.92395,-890.245117,476.808594,0.000113,-11.39855
           },
           ToFinalCameraBlendTime = 8,
           VoiceName = "voice/$Locale$/inv/Haier/001/C8AC255C"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80160119,
-    MaxKey = 80170154,
-    Loader = function()
-      return {
+        },
         [80160119] = {
           Camera = "-65.366943,-360.875,145.677734,0.000188,-1.99826,138.407349,28.136471,451.476898,false,DoNotOverride,10.496961,16:9 Digital Film",
           Content = "（海尔法意味深长地看了一眼酒吧大厅里的机械齿轮，很显然，她能够察觉到机械结构的另一端联结着被精心隐藏的秘密。）",
@@ -347996,7 +352151,15 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           NextDialogue = 80160342,
           SpeakNpcId = 93201,
           VoiceName = "voice/$Locale$/inv/Haier/003/C8AC49F2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80160342,
+    MaxKey = 80170343,
+    Loader = function()
+      return {
         [80160342] = {
           Content = "很不幸，我终究还是逐渐忘却了这只是一个狡猾调香师为我调配的幻觉，我习惯并且接受了——这就是我本来的生活。",
           ContentFR = "Hélas, j’ai fini par oublier que ce n’était qu’une illusion concoctée par une parfumeuse rusée. J’ai accepté, j’ai cru que c’était ma vraie vie.",
@@ -349174,15 +353337,7 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           NextDialogue = 80170155,
           SpeakNpcId = 91502,
           VoiceName = "voice/$Locale$/inv/Nifu/001/C8B293E4"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80170155,
-    MaxKey = 80180220,
-    Loader = function()
-      return {
+        },
         [80170155] = {
           Content = "死亡对于生命而言，并不总是一位恶客。有时，它也是温柔的。就像植物开始结果时凋零的花瓣一般，终结是为了新的开始。",
           ContentFR = "La mort n’est pas toujours cruelle. Elle peut être douce. Comme les pétales qui tombent lorsqu’un fruit arrive à maturité. Une fin... pour laisser place à un commencement.",
@@ -350094,7 +354249,15 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
             [1] = "91502:Sit_AgreeHead"
           },
           VoiceName = "voice/$Locale$/inv/Nifu/003/C8B2B2E6"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80170344,
+    MaxKey = 80190001,
+    Loader = function()
+      return {
         [80170344] = {
           Content = "我们人类啊，只要活着，就总是会做出一些错误的选择。有时是因为目光短浅，有时是因为心存侥幸，有时则是明知故犯。",
           ContentFR = "Nous, les humains, nous faisons tous des erreurs. Par aveuglement. Par espoir. Ou même délibérément.",
@@ -351410,15 +355573,7 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           NextDialogue = 80180221,
           SpeakNpcId = 790045,
           VoiceName = "voice/$Locale$/inv/Dafu/002/C8B90758"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80180221,
-    MaxKey = 80200008,
-    Loader = function()
-      return {
+        },
         [80180221] = {
           Camera = "44.922852,-289.09082,141.619141,0.000184,-3.598758,107.796936,30.000002,298.325684,false,Manual,2.8,16:9 Digital Film",
           Content = "我拒绝，军团长。我拒绝按照院长的吩咐参加激化实验——因为，我不想成为第二个艾米莉亚·加斯顿。",
@@ -352596,7 +356751,15 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           ContentFR = "Manger et boire gratuitement ? Je ne vais pas me gêner, faut pas être idiot au point de laisser passer ça.",
           DialogueId = 80190001,
           GUID = "C8BF4C0A"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80190101,
+    MaxKey = 80200156,
+    Loader = function()
+      return {
         [80190101] = {
           Camera = "184.82782,72.338623,127.99707,0.000026,1.199654,-136.185898,35.0,125.0,false,Disable,2.8,16:9 Digital Film",
           DialogueId = 80190101,
@@ -353790,15 +357953,7 @@ PlayAnimation{_delay{11.5},ActorId{790053},AnimationId{"Baiheng_Story_Special03_
             [1] = "790053:Talk02_Start"
           },
           VoiceName = "voice/$Locale$/inv/Fushu/001/C8C5B5D0"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80200009,
-    MaxKey = 80210108,
-    Loader = function()
-      return {
+        },
         [80200009] = {
           Camera = "330.082214,-1013.532104,415.926758,0.000049,-15.199328,108.205627,45.0,1011.382263,false,DoNotOverride,1.2,16:9 Digital Film",
           Content = "正巧，我已读了半晌书，是该休息的时候了。",
@@ -355096,7 +359251,15 @@ CameraMoveTo{TargetPosition{"-551.471924,-865.434082,360.678711,0.000064,-15.199
           },
           ToFinalCameraBlendTime = 15,
           VoiceName = "voice/$Locale$/inv/Fushu/002/C8C5CE18"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80200157,
+    MaxKey = 80210301,
+    Loader = function()
+      return {
         [80200157] = {
           Content = "我在如今版本的《草木精要》中从未见过这样的记录，或许是抄写遗漏，倒是可以补录。",
           ContentFR = "Je n’ai jamais vu cette mention dans les éditions récentes du <I>Guide des plantes médicinales</>. Une omission, sans doute. Il faudrait la corriger.",
@@ -356897,15 +361060,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80210109,
           SpeakNpcId = 790066,
           VoiceName = "voice/$Locale$/inv/Kezhou/001/C8CC2ED8"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80210109,
-    MaxKey = 80210466,
-    Loader = function()
-      return {
+        },
         [80210109] = {
           Content = "你为什么要走？",
           ContentFR = "Pourquoi tu dois partir ?",
@@ -358091,7 +362246,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           Scripts = "PlayAnimation{ActorId{790071},AnimationId{\"Sit_Idle_Loop\"},Sync{true}}",
           ToFinalCameraBlendTime = 10,
           VoiceName = "voice/$Locale$/inv/Kezhou/003/C8CC4E82"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80210302,
+    MaxKey = 80220226,
+    Loader = function()
+      return {
         [80210302] = {
           Content = "至于酒食，更是极为精细。以至于提起侠客，总是感觉他们好酒，大块吃肉。而如果一个侠客明言不喝酒，就多少觉得他的剑意少了三分老辣。",
           ContentFR = "Quant à la nourriture et aux breuvages, l’exigence est d’autant plus grande. À tel point que l’image du Vagabond se confond souvent avec celle d’un homme buvant à grandes rasades et mangeant à pleines bouchées. Et lorsqu’un héros proclame ne pas toucher à l’alcool, on a presque l’impression que son sabre manque d’un peu de maturité.",
@@ -359414,15 +363577,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 80210466,
           GUID = "C8CC6994",
           VoiceName = "voice/$Locale$/inv/Kezhou/004/C8CC6994"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80210467,
-    MaxKey = 80220440,
-    Loader = function()
-      return {
+        },
         [80210467] = {
           DialogueId = 80210467,
           Duration = 1,
@@ -360198,7 +364353,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80220227,
           SpeakNpcName = "UI_Npc_Name_240024",
           VoiceName = "voice/$Locale$/inv/Yuming/002/C8D2AAD4"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80220227,
+    MaxKey = 80230240,
+    Loader = function()
+      return {
         [80220227] = {
           Content = "言尽于此，汝其慎思。",
           ContentFR = "J’ai dit ce qui devait l’être. Réfléchis avec soin.",
@@ -361206,15 +365369,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80220441,
           SpeakNpcId = 790072,
           VoiceName = "voice/$Locale$/inv/Yuming/004/C8D2CDF0"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80220441,
-    MaxKey = 80240114,
-    Loader = function()
-      return {
+        },
         [80220441] = {
           Content = "嗷呜！",
           ContentFR = "<I>Aouh !</>",
@@ -361990,7 +366145,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80230241,
           SpeakNpcId = 790077,
           VoiceName = "voice/$Locale$/inv/Zhiliu/002/C8D915C0"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80230241,
+    MaxKey = 80240317,
+    Loader = function()
+      return {
         [80230241] = {
           Content = "要是没有救我的那位医师，我现在已经是黄土之下的一缕亡魂了。对死人来说，钱还能花到哪里去呢？",
           ContentFR = "Tout cela paraît raisonnable... mais ce n’est pas ce que je souhaite. Sans cette médecin, je serais déjà morte. À quoi l’argent peut-il bien servir aux défunts ?",
@@ -362979,15 +367142,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80240115,
           SpeakNpcId = 790082,
           VoiceName = "voice/$Locale$/inv/Suyi/001/C8DF69B4"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80240115,
-    MaxKey = 80250222,
-    Loader = function()
-      return {
+        },
         [80240115] = {
           Content = "小苏年年都要买，买了之后又不开心，唐叔都看在眼里，担心着呢。",
           ContentFR = "Tu en achètes un chaque année. Puis tu passes les jours suivants à faire la tête. Je vois bien tout ça, moi. Ça m’inquiète.",
@@ -363766,7 +367921,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80240318,
           SpeakNpcId = 790085,
           VoiceName = "voice/$Locale$/inv/Suyi/003/C8DF8B02"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80240318,
+    MaxKey = 80250349,
+    Loader = function()
+      return {
         [80240318] = {
           Content = "……好吧！那你快点说，好不容易回来一趟，我真的赶时间。",
           ContentFR = "... Bon, d’accord ! Mais faites vite. Ce n’était pas simple de revenir jusqu’ici, et je suis vraiment pressée.",
@@ -364781,15 +368944,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80250223,
           SpeakNpcId = 790052,
           VoiceName = "voice/$Locale$/inv/Kami/002/14171DFC"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80250223,
-    MaxKey = 80260302,
-    Loader = function()
-      return {
+        },
         [80250223] = {
           Content = "姐姐，旅行？那是什么？姐姐也去吗？",
           ContentFR = "Un voyage ? C’est quoi ? Lynn vient avec nous ?",
@@ -365571,7 +369726,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80250350,
           SpeakNpcId = 790052,
           VoiceName = "voice/$Locale$/inv/Kami/003/141732D2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80250350,
+    MaxKey = 80270110,
+    Loader = function()
+      return {
         [80250350] = {
           Content = "我也没想到呢，当年的无心之举，竟然保下了一位未来的长官。",
           ContentFR = "Je n’aurais jamais imaginé que ce geste fait presque par hasard sauverait un jour une future officière.",
@@ -366583,15 +370746,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80260303,
           SpeakNpcId = 790088,
           VoiceName = "voice/$Locale$/inv/Fuluo/003/C8EC59CC"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80260303,
-    MaxKey = 80270325,
-    Loader = function()
-      return {
+        },
         [80260303] = {
           Content = "芙罗蒂娅殿下，日安。",
           ContentFR = "Bonjour, Votre Altesse Flodia.",
@@ -367356,7 +371511,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "C8F2A2EC",
           NextDialogue = 80270111,
           SpeakNpcId = 790093
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80270111,
+    MaxKey = 80280227,
+    Loader = function()
+      return {
         [80270111] = {
           Content = "小姑娘扑在花丛上，小心翼翼地张开双手，就在她张开手的瞬间，无数蝴蝶从周围的花丛中飞起，在空中组成了一片斑斓的画卷。",
           ContentFR = "Elle se laissa tomber dans les fleurs et ouvrit tout doucement les mains. À l’instant où elle les ouvrit, d’innombrables papillons s’envolèrent des fleurs alentour, formant dans le ciel un magnifique tableau aux mille couleurs.",
@@ -368264,15 +372427,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           IsBlack = 1,
           NextDialogue = 80270326,
           SpeakNpcName = "UI_Npc_Name_Aware"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80270326,
-    MaxKey = 80290132,
-    Loader = function()
-      return {
+        },
         [80270326] = {
           Content = "然而骑士的攻击太孱弱了，伤不到魔王分毫，很快便在对决中败下阵来。",
           ContentFR = "Hélas, les attaques du chevalier étaient bien trop faibles pour blesser le Roi Démon. Il fut rapidement vaincu.",
@@ -368971,7 +373126,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "C8F91EBE",
           NextDialogue = 80280228,
           SpeakNpcId = 790094
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80280228,
+    MaxKey = 80290338,
+    Loader = function()
+      return {
         [80280228] = {
           Content = "只是一些不值钱的东西而已，他的那些笔记和照片，除了我这个老头子，还有谁会稀罕？",
           ContentFR = "Ce ne sont que des objets sans valeur... Ses carnets, ses photographies... À part un vieil homme comme moi, qui pourrait bien y tenir ?",
@@ -369613,6 +373776,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290101] = {
           Content = "还不错嘛。你的宅子、调酒台、这里的一切陈设……比我想象中的豪华多了。",
+          ContentFR = "Pas mal du tout. Ta demeure, ton bar, toute la déco... C’est bien plus luxueux que je l’imaginais.",
           DialogueId = 80290101,
           GUID = "C8FF72B2",
           NextDialogue = 80290102,
@@ -369620,6 +373784,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290102] = {
           Content = "唔——朗姆酒搭配了橙皮和杏仁糖浆，品味也不错……不过可惜了，天冷的时候，要是能有杯热饮就更好了。",
+          ContentFR = "Hmm... Du rhum avec des zestes d’orange et du sirop d’amande. Tu as plutôt bon goût... Dommage, par ce froid, une boisson chaude aurait été encore meilleure.",
           DialogueId = 80290102,
           GUID = "C8FF72DC",
           NextOptions = {
@@ -369630,12 +373795,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290103] = {
           Content = "我好像没有邀请过你……",
+          ContentFR = "Je ne me souviens pas t’avoir invitée...",
           DialogueId = 80290103,
           GUID = "C8FF7306",
           NextDialogue = 80290104
         },
         [80290104] = {
           Content = "呀，怎么露出这样的表情。我进来了，你也没有拒绝，这不就是邀请吗？",
+          ContentFR = "Oh, pourquoi cette tête ? Je suis entrée et tu ne m’as pas mise dehors. Ça compte comme une invitation, non ?",
           DialogueId = 80290104,
           GUID = "C8FF7330",
           NextDialogue = 80290108,
@@ -369643,12 +373810,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290105] = {
           Content = "你是怎么进来的？",
+          ContentFR = "Comment t’es entrée ?",
           DialogueId = 80290105,
           GUID = "C8FF735A",
           NextDialogue = 80290106
         },
         [80290106] = {
           Content = "你、是、怎、么、进、来、的——",
+          ContentFR = "Com-ment... t’es... en-trée...",
           DialogueId = 80290106,
           GUID = "C8FF7384",
           NextDialogue = 80290107,
@@ -369656,6 +373825,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290107] = {
           Content = "话说得也太无情了，你这样可是会把天聊死的。",
+          ContentFR = "C’est d’un froid... Avec toi, une conversation meurt avant même d’avoir commencé.",
           DialogueId = 80290107,
           GUID = "C8FF73AE",
           NextDialogue = 80290108,
@@ -369663,6 +373833,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290108] = {
           Content = "……",
+          ContentFR = "...",
           DialogueId = 80290108,
           GUID = "C8FF73D8",
           NextDialogue = 80290109,
@@ -369670,6 +373841,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290109] = {
           Content = "好了好了，气氛别那么僵硬嘛。我这次可不是空手来的，还给你准备了见面礼呢。",
+          ContentFR = "Allez, allez, ne plombe pas l’ambiance comme ça. Je ne suis pas venue les mains vides cette fois, je t’ai même préparé un petit cadeau.",
           DialogueId = 80290109,
           GUID = "C8FF7402",
           NextDialogue = 80290110,
@@ -369677,6 +373849,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290110] = {
           Content = "喏，你看。",
+          ContentFR = "Tiens, regarde.",
           DialogueId = 80290110,
           GUID = "C8FF742C",
           NextDialogue = 80290111,
@@ -369684,12 +373857,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290111] = {
           Content = "卡嘉取出一个拇指大小的“磁暴机”。磁暴机滋滋响了两下。",
+          ContentFR = "Katya sort un « drone magnétique » de la taille d’un pouce. L’appareil grésille deux fois.",
           DialogueId = 80290111,
           GUID = "C8FF7456",
           NextDialogue = 80290112
         },
         [80290112] = {
           Content = "送我的？谢啦，小东西还挺别致的。",
+          ContentFR = "C’est pour moi ? Merci. Il est plutôt original, ce petit truc.",
           DialogueId = 80290112,
           GUID = "C8FF7480",
           NextDialogue = 80290113,
@@ -369697,6 +373872,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290113] = {
           Content = "你就没有其他想说的？",
+          ContentFR = "C’est tout ce que tu trouves à dire ?",
           DialogueId = 80290113,
           GUID = "C8FF74AA",
           NextDialogue = 80290114,
@@ -369704,6 +373880,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290114] = {
           Content = "……？",
+          ContentFR = "... ?",
           DialogueId = 80290114,
           GUID = "C8FF74D4",
           NextDialogue = 80290115,
@@ -369711,6 +373888,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290115] = {
           Content = "这可是我精心准备的礼物啊——别看它只有这~么一点大，但可足以把你，连同这栋漂亮的大房子一起噼里啪啦炸成碎片呢！",
+          ContentFR = "Et pourtant, je l’ai préparé avec tellement de soin... Ne te fie pas à sa taille : il est tout petit comme ça, mais largement assez puissant pour te faire exploser en mille morceaux, toi et cette jolie grande maison !",
           DialogueId = 80290115,
           GUID = "C8FF74FE",
           NextDialogue = 80290116,
@@ -369718,6 +373896,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290116] = {
           Content = "那就请你加油吧，卡嘉女士！我为你鼓掌。",
+          ContentFR = "Eh bien, vas-y, Mademoiselle Katya. Je demande à voir.",
           DialogueId = 80290116,
           GUID = "C8FF7528",
           NextDialogue = 80290117,
@@ -369725,6 +373904,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290117] = {
           Content = "……",
+          ContentFR = "...",
           DialogueId = 80290117,
           GUID = "C8FF7552",
           NextDialogue = 80290118,
@@ -369732,6 +373912,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290118] = {
           Content = "哎呀，没吓到你呢，真是太遗憾了。",
+          ContentFR = "Oh là là... même pas peur. Quel dommage.",
           DialogueId = 80290118,
           GUID = "C8FF757C",
           NextDialogue = 80290119,
@@ -369739,6 +373920,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290119] = {
           Content = "在百花车站和极光号，你做事总是另有预谋。所以，我想你不至于在这里毫无意义地杀戮。",
+          ContentFR = "À la Gare des Cent-Fleurs comme à bord de l’Express Aurora, tu avais toujours une autre idée derrière la tête. Alors je doute que tu sois venue me tuer ici sans raison.",
           DialogueId = 80290119,
           GUID = "C8FF75A6",
           NextDialogue = 80290120,
@@ -369746,6 +373928,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290120] = {
           Content = "哦~？你怎么就能笃定，你的死亡没有这个价值呢？",
+          ContentFR = "Oh~ ? Et qu’est-ce qui te fait croire que ta mort n’en vaudrait pas la peine ?",
           DialogueId = 80290120,
           GUID = "C8FF75D0",
           NextDialogue = 80290121,
@@ -369753,6 +373936,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290121] = {
           Content = "……？",
+          ContentFR = "... ?",
           DialogueId = 80290121,
           GUID = "C8FF75FA",
           NextDialogue = 80290122,
@@ -369760,6 +373944,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290122] = {
           Content = "哎呀，开个玩笑。我说来给你送见面礼的，当然就真的是送见面礼喽。",
+          ContentFR = "Oh, je plaisante. J’ai dit que j’étais venue t’apporter un cadeau, alors évidemment que c’est vraiment un cadeau.",
           DialogueId = 80290122,
           GUID = "C8FF7624",
           NextDialogue = 80290123,
@@ -369767,6 +373952,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290123] = {
           Content = "再给我调一杯吧……唔，喝些什么好呢？还是要朗姆酒吧，搭配黄油、糖浆，要是能有肉桂就好了……",
+          ContentFR = "Prépare-moi encore un verre... Hmm, qu’est-ce que je pourrais prendre ? Restons sur du rhum, avec du beurre et du sirop... Et s’il y avait un peu de cannelle, ce serait parfait...",
           DialogueId = 80290123,
           GUID = "C8FF764E",
           NextDialogue = 80290124,
@@ -369774,6 +373960,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290124] = {
           Content = "等等等等，还是我自己来吧，一杯美妙的鸡尾酒，除了合适的材料，一定还要有完美的配比。今天让你来见识一下我的手艺。",
+          ContentFR = "Attends, attends, attends. Finalement, je vais le faire moi-même. Pour réussir un bon cocktail, les bons ingrédients ne suffisent pas : il faut aussi des proportions parfaites. Aujourd’hui, je vais te montrer ce que je sais faire.",
           DialogueId = 80290124,
           GUID = "C8FF7678",
           NextDialogue = 80290125,
@@ -369781,12 +373968,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290125] = {
           Content = "卡嘉在吧台找齐食材，自己调了一杯酒。",
+          ContentFR = "Katya rassemble les ingrédients au bar et se prépare un verre.",
           DialogueId = 80290125,
           GUID = "C8FF76A2",
           NextDialogue = 80290126
         },
         [80290126] = {
           Content = "看好了，我给你变个魔术。",
+          ContentFR = "Regarde bien, je vais te faire un tour de magie.",
           DialogueId = 80290126,
           GUID = "C8FF76CC",
           NextDialogue = 80290127,
@@ -369794,12 +373983,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290127] = {
           Content = "卡嘉把微型“磁暴机”放进杯子，酒液滋一声冒出热气，香味弥散开来。",
+          ContentFR = "Katya plonge le « drone magnétique » miniature dans le verre. Le liquide grésille aussitôt, de la vapeur s’en élève et son parfum se répand dans l’air.",
           DialogueId = 80290127,
           GUID = "C8FF76F6",
           NextDialogue = 80290128
         },
         [80290128] = {
           Content = "暖呼呼的热黄油朗姆酒做好了。尝尝？",
+          ContentFR = "Et voilà, un bon rhum chaud au beurre bien réconfortant. Tu goûtes ?",
           DialogueId = 80290128,
           GUID = "C8FF7720",
           NextOptions = {
@@ -369810,12 +374001,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290129] = {
           Content = "尝一小口",
+          ContentFR = "Goûter une petite gorgée",
           DialogueId = 80290129,
           GUID = "C8FF774A",
           NextDialogue = 80290130
         },
         [80290130] = {
           Content = "怎么样，味道不错吧。是不是比那些冷得发苦的酒要好多了？",
+          ContentFR = "Alors ? C’est bon, pas vrai ? C’est quand même bien meilleur que tous ces alcools froids et amers, non ?",
           DialogueId = 80290130,
           GUID = "C8FF7774",
           NextDialogue = 80290131,
@@ -369823,6 +374016,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290131] = {
           Content = "不过真想不到，我还以为你不会喝我的酒呢……你这人还蛮有意思的嘛。",
+          ContentFR = "Mais je dois dire que je suis surprise. Je pensais que tu refuserais de boire ce que je t’avais préparé... Tu es plutôt {性别:intéressant|intéressante}, finalement.",
           DialogueId = 80290131,
           GUID = "C8FF779E",
           NextDialogue = 80290134,
@@ -369830,20 +374024,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290132] = {
           Content = "拒绝",
+          ContentFR = "Refuser",
           DialogueId = 80290132,
           GUID = "C8FF77C8",
           NextDialogue = 80290133
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80290133,
-    MaxKey = 90050205,
-    Loader = function()
-      return {
+        },
         [80290133] = {
           Content = "不喝吗？是觉得喝了神弃者同盟的酒，让你有失身份，还是担心我在酒里下毒？",
+          ContentFR = "Tu n’en veux pas ? Boire un verre préparé par les Déchus serait indigne de ton rang ? Ou alors tu as peur que j’aie mis du poison dedans ?",
           DialogueId = 80290133,
           GUID = "C8FF77F2",
           NextDialogue = 80290134,
@@ -369851,6 +374039,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290134] = {
           Content = "不，我只是在好奇，你这么大费周章地忙了一通，是为什么呢？",
+          ContentFR = "Non. Je me demande juste pourquoi tu t’es donné tant de mal pour tout ça.",
           DialogueId = 80290134,
           GUID = "C8FF781C",
           NextDialogue = 80290135,
@@ -369858,6 +374047,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290135] = {
           Content = "好吧，看来你更喜欢开门见山的说话方式。",
+          ContentFR = "D’accord. On dirait que tu préfères qu’on aille droit au but.",
           DialogueId = 80290135,
           GUID = "C8FF7846",
           NextDialogue = 80290136,
@@ -369865,6 +374055,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290136] = {
           Content = "那我就直说了，你愿不愿意加入神弃者同盟，和我们成为并肩作战的同伴？",
+          ContentFR = "Alors je vais être directe : ça te dirait de rejoindre les Déchus et de combattre à nos côtés ?",
           DialogueId = 80290136,
           GUID = "C8FF7870",
           NextDialogue = 80290137,
@@ -369872,6 +374063,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290137] = {
           Content = "太幼稚了，我可不是会被一个玩具随随便便骗走的小孩子。",
+          ContentFR = "C’est vraiment puéril. Je ne suis pas du genre à me laisser amadouer par un simple jouet.",
           DialogueId = 80290137,
           GUID = "C8FF789A",
           NextDialogue = 80290138,
@@ -369879,6 +374071,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290138] = {
           Content = "哈哈哈，我还从来没听过有人把磁暴机称作“玩具”的呢。一般人光是看到就已经害怕得开始发抖，或者抱头鼠窜了。这样看来，你和我果然很合得来。",
+          ContentFR = "Hahaha ! C’est bien la première fois que j’entends quelqu’un traiter un drone magnétique de « jouet ». La plupart des gens se mettent à trembler rien qu’en le voyant ou prennent leurs jambes à leur cou. Décidément, toi et moi, on est vraiment {性别:faits|faites} pour s’entendre.",
           DialogueId = 80290138,
           GUID = "C8FF78C4",
           NextDialogue = 80290139,
@@ -369886,6 +374079,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290139] = {
           Content = "这个小家伙和磁暴机是一个原理造出来的，但只能用来加热饮品。",
+          ContentFR = "Ce petit appareil repose sur le même principe qu’un drone magnétique, sauf qu’il ne peut servir qu’à réchauffer des boissons.",
           DialogueId = 80290139,
           GUID = "C8FF78EE",
           NextDialogue = 80290140,
@@ -369893,6 +374087,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290140] = {
           Content = "不得不说，海伯利亚炼金院里还勉强有几个不那么草包的家伙。",
+          ContentFR = "Je dois bien reconnaître qu’à l’Académie d’Alchimie d’Hyperborea, il reste encore quelques types qui ne sont pas complètement bons à rien.",
           DialogueId = 80290140,
           GUID = "C8FF7918",
           NextDialogue = 80290141,
@@ -369900,6 +374095,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290141] = {
           Content = "可惜他们把仅存的脑容量都用在发明战争机器上了……你看，只要稍稍调转方向，磁暴机马上就能变成造福可怜人的好东西。",
+          ContentFR = "Dommage qu’ils aient consacré le peu de cervelle qu’ils avaient à inventer des machines de guerre... Tu vois ? Il suffit de changer un peu la façon de s’en servir pour transformer un drone magnétique en quelque chose qui améliore vraiment la vie des gens.",
           DialogueId = 80290141,
           GUID = "C8FF7942",
           NextDialogue = 80290142,
@@ -369907,6 +374103,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290142] = {
           Content = "谁不想在冬天喝上一杯暖和的呢，你说是不是？",
+          ContentFR = "Qui refuserait une boisson bien chaude en plein hiver, hein ?",
           DialogueId = 80290142,
           GUID = "C8FF796C",
           NextDialogue = 80290143,
@@ -369914,19 +374111,22 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290143] = {
           Content = "哎呀呀，是时候该走了。这个小东西就留给你吧，这样你每次喝到热饮就总会想起我——神弃者同盟期待你的加入。",
+          ContentFR = "Oh là là, il est déjà temps que j’y aille. Je te laisse ce petit appareil. Comme ça, chaque fois que tu boiras quelque chose de chaud, tu penseras à moi... Les Déchus attendent toujours que tu nous rejoignes.",
           DialogueId = 80290143,
           GUID = "C8FF7996",
           NextDialogue = 80290144,
           SpeakNpcId = 793203
         },
         [80290144] = {
-          Content = "对了，希望我们下次见面时，你能向我问好，而不是说“你是怎么进来的”这种让人伤心的话。",
+          Content = "对了，希望我们下次见面时，你能向我问好，而不是说“我好像没有邀请过你”“你是怎么进来的”这种让人伤心的话。",
+          ContentFR = "Ah, et j’espère que la prochaine fois qu’on se verra, tu penseras à me dire bonjour au lieu de m’accueillir avec un cruel « Comment t’es entrée ? ».",
           DialogueId = 80290144,
           GUID = "C8FF79C0",
           SpeakNpcId = 793203
         },
         [80290201] = {
           Content = "又见面了。最近过得怎么样，有没有什么新鲜事？",
+          ContentFR = "On se retrouve. Alors, comment ça va ces derniers temps ? Du nouveau ?",
           DialogueId = 80290201,
           GUID = "C8FF831A",
           NextDialogue = 80290202,
@@ -369934,6 +374134,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290202] = {
           Content = "你又来干什么？",
+          ContentFR = "Qu’est-ce que tu viens encore faire ici ?",
           DialogueId = 80290202,
           GUID = "C8FF8344",
           NextDialogue = 80290203,
@@ -369941,6 +374142,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290203] = {
           Content = "唔，只是碰巧路过，想着你这里的酒不错，以及看看你有没有回心转意。",
+          ContentFR = "Hmm, je passais simplement dans le coin. Je me suis dit que tu servais de bons alcools... et je voulais voir si tu avais changé d’avis.",
           DialogueId = 80290203,
           GUID = "C8FF836E",
           NextDialogue = 80290204,
@@ -369948,6 +374150,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290204] = {
           Content = "如果你有这个意愿，我可以代表神弃者同盟向你发出正式的邀约。",
+          ContentFR = "Si c’est le cas, je peux t’adresser une invitation officielle au nom des Déchus.",
           DialogueId = 80290204,
           GUID = "C8FF8398",
           NextOptions = {
@@ -369957,12 +374160,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290205] = {
           Content = "没有这个必要。",
+          ContentFR = "Pas la peine.",
           DialogueId = 80290205,
           GUID = "C8FF83C2",
           NextDialogue = 80290206
         },
         [80290206] = {
           Content = "这么抗拒吗，比起我们，我以为你会更讨厌帝国十三军团。",
+          ContentFR = "À ce point-là ? Je pensais pourtant que tu détestais encore plus la XIIIᵉ Légion que nous.",
           DialogueId = 80290206,
           GUID = "C8FF83EC",
           NextDialogue = 80290207,
@@ -369970,6 +374175,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290207] = {
           Content = "毕竟世上恶人千千万，可不是个个都顶着神弃者同盟的名号的，你说对不对？",
+          ContentFR = "Après tout, le monde ne manque pas de salauds, et ils ne se réclament pas tous des Déchus, tu ne crois pas ?",
           DialogueId = 80290207,
           GUID = "C8FF8416",
           NextDialogue = 80290208,
@@ -369977,6 +374183,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290208] = {
           Content = "比起我，我以为你们会更愿意把注意力放到帝国军团身上。",
+          ContentFR = "Je pensais que les légions impériales méritaient davantage votre attention que moi.",
           DialogueId = 80290208,
           GUID = "C8FF8440",
           NextDialogue = 80290209,
@@ -369984,6 +374191,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290209] = {
           Content = "哦，仇敌永远不会比伙伴更值得关注，更何况是一位像你这样……勇敢仗义、敢想敢做的同伴。",
+          ContentFR = "Oh ? Un ennemi ne mérite jamais autant d’attention qu’un allié. Surtout {性别:un allié|une alliée} comme toi... {性别:courageux, loyal et toujours prêt|courageuse, loyale et toujours prête} à passer à l’action.",
           DialogueId = 80290209,
           GUID = "C8FF846A",
           NextDialogue = 80290210,
@@ -369991,12 +374199,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290210] = {
           Content = "卡嘉捧起酒喝了一口。",
+          ContentFR = "Katya porte son verre à ses lèvres et en boit une gorgée.",
           DialogueId = 80290210,
           GUID = "C8FF8494",
           NextDialogue = 80290211
         },
         [80290211] = {
           Content = "{nickname}，在你眼里，我是什么样的人呢？",
+          ContentFR = "{nickname}, à tes yeux, quel genre de personne suis-je ?",
           DialogueId = 80290211,
           GUID = "C8FF84BE",
           NextOptions = {
@@ -370006,12 +374216,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290212] = {
           Content = "反正不是好人。",
+          ContentFR = "En tout cas, pas quelqu’un de bien.",
           DialogueId = 80290212,
           GUID = "C8FF84E8",
           NextDialogue = 80290213
         },
         [80290213] = {
           Content = "唔，虽然我确实称不上好人，但从你这里听到，还真是有些令人失望。上次我们聊得挺愉快的，我以为你会有些更积极的评价呢。",
+          ContentFR = "Hmm... C’est vrai que je ne suis pas vraiment quelqu’un de bien, mais l’entendre de ta bouche, c’est tout de même un peu décevant. On avait pourtant passé un bon moment la dernière fois. Je pensais que tu aurais quelque chose d’un peu plus flatteur à dire sur moi.",
           DialogueId = 80290213,
           GUID = "C8FF8512",
           NextDialogue = 80290214,
@@ -370019,6 +374231,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290214] = {
           Content = "不如这样，我们来玩个小游戏，看看我和你，究竟谁更像好人。",
+          ContentFR = "Et si on faisait un petit jeu ? Histoire de voir qui de nous deux ressemble le plus à quelqu’un de bien.",
           DialogueId = 80290214,
           GUID = "C8FF853C",
           NextDialogue = 80290215,
@@ -370026,6 +374239,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290215] = {
           Content = "听着，如果我出五千银币，用来换你的一条腿，你会怎么选？",
+          ContentFR = "Écoute. Si je t’offrais cinq mille pièces d’argent en échange d’une de tes jambes, tu choisirais quoi ?",
           DialogueId = 80290215,
           GUID = "C8FF8566",
           NextOptions = {
@@ -370036,12 +374250,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290216] = {
           Content = "我要腿。",
+          ContentFR = "Je garde ma jambe.",
           DialogueId = 80290216,
           GUID = "C8FF8590",
           NextDialogue = 80290217
         },
         [80290217] = {
           Content = "五千银币可不是一个小数目哦，只是用一条腿换，还是很划算的吧。",
+          ContentFR = "Cinq mille pièces d’argent, ce n’est pas rien. Pour une seule jambe, c’est plutôt une bonne affaire, non ?",
           DialogueId = 80290217,
           GUID = "C8FF85BA",
           NextDialogue = 80290220,
@@ -370049,12 +374265,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290218] = {
           Content = "我要银币。",
+          ContentFR = "Je prends les pièces.",
           DialogueId = 80290218,
           GUID = "C8FF85E4",
           NextDialogue = 80290219
         },
         [80290219] = {
           Content = "真的吗？我这儿刚好有五千银币，你准备用哪条腿来换呢？",
+          ContentFR = "Vraiment ? Ça tombe bien, j’ai justement cinq mille pièces d’argent sur moi. Alors, tu comptes me donner laquelle ?",
           DialogueId = 80290219,
           GUID = "C8FF860E",
           NextDialogue = 80290220,
@@ -370062,6 +374280,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290220] = {
           Content = "好吧好吧，下一个问题。如果给你五千银币，让你砍下别人的一条腿，你会不会去做呢？",
+          ContentFR = "D’accord, d’accord. Question suivante. Si je te donnais cinq mille pièces d’argent pour couper une jambe à quelqu’un d’autre, tu le ferais ?",
           DialogueId = 80290220,
           GUID = "C8FF8638",
           NextOptions = {
@@ -370071,12 +374290,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290221] = {
           Content = "你不该做这种假设。",
+          ContentFR = "Tu ne devrais même pas poser ce genre de question.",
           DialogueId = 80290221,
           GUID = "C8FF8662",
           NextDialogue = 80290222
         },
         [80290222] = {
           Content = "啊——无聊透顶！只是和你玩个游戏而已。更何况，我们在这里说破天了也不会真的有人少一条腿，不是吗。",
+          ContentFR = "Aah... tu es d’un ennui ! Ce n’est qu’un jeu. Et puis, on aura beau en discuter pendant des heures, personne ne perdra vraiment une jambe ici, pas vrai ?",
           DialogueId = 80290222,
           GUID = "C8FF868C",
           NextDialogue = 80290223,
@@ -370084,6 +374305,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290223] = {
           Content = "唔，那么再稍微变化一下条件吧。如果你愿意砍下他一条腿，不仅你能得到这笔钱，他也能赚五百银币，这时你会怎么选呢？",
+          ContentFR = "Hmm... Alors changeons encore un peu les conditions. Si tu acceptes de lui couper une jambe, non seulement tu toucheras les cinq mille pièces, mais lui aussi en recevra cinq cents. Et là, tu choisis quoi ?",
           DialogueId = 80290223,
           GUID = "C8FF86B6",
           NextDialogue = 80290224,
@@ -370091,6 +374313,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290224] = {
           Content = "这两者之间一点儿区别也没有。",
+          ContentFR = "Ça ne change absolument rien.",
           DialogueId = 80290224,
           GUID = "C8FF86E0",
           NextDialogue = 80290225,
@@ -370098,6 +374321,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290225] = {
           Content = "没区别吗？这当然不一样。这个人愿意赚这五百银币，他可不在意这条腿。",
+          ContentFR = "Ça ne change rien ? Bien sûr que si. Lui, il veut ces cinq cents pièces. Sa jambe, il s’en fiche.",
           DialogueId = 80290225,
           GUID = "C8FF870A",
           NextDialogue = 80290226,
@@ -370105,6 +374329,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290226] = {
           Content = "所以现在决定权完全在你了。世间最善良的狩月人啊，你愿不愿意施舍他一个机会，让他得到梦寐以求的五百银币呢？",
+          ContentFR = "Alors maintenant, la décision t’appartient entièrement. Ô {性别:Chasseur de Phoxène|Chasseuse de Phoxène} au grand cœur, daigneras-tu lui accorder cette chance de gagner les cinq cents pièces dont il rêve tant ?",
           DialogueId = 80290226,
           GUID = "C8FF8734",
           NextOptions = {
@@ -370114,12 +374339,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290227] = {
           Content = "不会有这样的人。",
+          ContentFR = "Personne n’accepterait ça.",
           DialogueId = 80290227,
           GUID = "C8FF875E",
           NextDialogue = 80290228
         },
         [80290228] = {
           Content = "啊，与其说没有这样的人，不如说是你还没遇见过吧。",
+          ContentFR = "Ah, ce n’est pas qu’il n’y en a pas. C’est simplement que tu n’en as encore jamais rencontré.",
           DialogueId = 80290228,
           GUID = "C8FF8788",
           NextDialogue = 80290229,
@@ -370127,6 +374354,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290229] = {
           Content = "这样的人在海伯利亚帝国可不少见。别说五百银币了，即使是五枚银币也有人会愿意献出自己一条腿的。",
+          ContentFR = "Des gens comme ça, il y en a beaucoup dans l’Empire Hyperboréen. Cinq cents pièces ? Certains seraient prêts à sacrifier une jambe pour seulement cinq pièces d’argent.",
           DialogueId = 80290229,
           GUID = "C8FF87B2",
           NextDialogue = 80290230,
@@ -370134,6 +374362,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290230] = {
           Content = "看来你自己也还从没有落到这样的境地里过，真是幸运啊。能赚到钱活下去，一条腿又算什么呢。",
+          ContentFR = "On dirait que toi non plus, tu n’as jamais eu à vivre ce genre de situation. Quelle chance. Quand cet argent peut te permettre de rester en vie, qu’est-ce qu’une jambe, au fond ?",
           DialogueId = 80290230,
           GUID = "C8FF87DC",
           NextDialogue = 80290231,
@@ -370141,6 +374370,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290231] = {
           Content = "好了，现在来回答我的问题吧。你愿不愿意做一回大善人，满足他们赚到钱，然后活下去的心愿呢？",
+          ContentFR = "Bien. Maintenant, réponds-moi. Tu accepterais de jouer {性别:le grand bienfaiteur|la grande bienfaitrice} et de leur permettre de gagner de quoi continuer à vivre ?",
           DialogueId = 80290231,
           GUID = "C8FF8806",
           NextOptions = {
@@ -370151,12 +374381,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290232] = {
           Content = "（拒绝。）",
+          ContentFR = "Refuser",
           DialogueId = 80290232,
           GUID = "C8FF8830",
           NextDialogue = 80290233
         },
         [80290233] = {
           Content = "真是出乎意料的回答，我开始有点欣赏你了。看来你和我一样，都做不成善良人。",
+          ContentFR = "Voilà une réponse à laquelle je ne m’attendais pas. Je commence presque à t’apprécier. On dirait que toi et moi, on ne sera jamais des gens de bien.",
           DialogueId = 80290233,
           GUID = "C8FF885A",
           NextDialogue = 80290234,
@@ -370164,18 +374396,21 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290234] = {
           Content = "来吧，让我们一起干了这杯，敬这个世上的恶棍！",
+          ContentFR = "Allez, vidons ce verre ensemble. À tous les salauds de ce monde !",
           DialogueId = 80290234,
           GUID = "C8FF8884",
           SpeakNpcId = 793203
         },
         [80290235] = {
           Content = "（同意。）",
+          ContentFR = "Accepter",
           DialogueId = 80290235,
           GUID = "C8FF88AE",
           NextDialogue = 80290236
         },
         [80290236] = {
           Content = "真是出乎意料的回答，简直让人刮目相看呢。看来你和海伯利亚的官员老爷们一样，都是大善人。",
+          ContentFR = "Voilà une réponse à laquelle je ne m’attendais pas. Tu me surprends, vraiment. On dirait que tu es comme ces messieurs les fonctionnaires de l’Empire Hyperboréen : {性别:un grand bienfaiteur|une grande bienfaitrice}.",
           DialogueId = 80290236,
           GUID = "C8FF88D8",
           NextDialogue = 80290237,
@@ -370183,12 +374418,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290237] = {
           Content = "这杯酒还是我自己干了吧，想来大善人也看不上我的这点东西。",
+          ContentFR = "Je vais donc finir ce verre toute seule. {性别:Un grand bienfaiteur|Une grande bienfaitrice} comme toi n’a sûrement que faire de ce que j’ai à offrir.",
           DialogueId = 80290237,
           GUID = "C8FF8902",
           SpeakNpcId = 793203
         },
         [80290301] = {
           Content = "好久不见。这次我就不客气了，你要不要也来一杯？",
+          ContentFR = "Ça faisait longtemps. Cette fois, je ne vais pas me gêner. Tu en veux un aussi ?",
           DialogueId = 80290301,
           GUID = "C8FF9382",
           NextDialogue = 80290302,
@@ -370196,6 +374433,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290302] = {
           Content = "……你还真是锲而不舍啊。",
+          ContentFR = "... Tu ne lâches vraiment jamais l’affaire.",
           DialogueId = 80290302,
           GUID = "C8FF93AC",
           NextDialogue = 80290303,
@@ -370203,6 +374441,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290303] = {
           Content = "你不也是吗？这段时间我想了想，你不愿意来，也许是因为我的价码还开得不够高。",
+          ContentFR = "Toi non plus, non ? J’y ai réfléchi ces derniers temps... Si tu refuses toujours de venir, c’est peut-être simplement que mon offre n’était pas assez alléchante.",
           DialogueId = 80290303,
           GUID = "C8FF93D6",
           NextDialogue = 80290304,
@@ -370210,6 +374449,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290304] = {
           Content = "让我帮你的宅子做个全屋改造怎么样？我可以给你安装全自动升降酒柜，快速制冰加热一体机，还有……你还想要点什么？",
+          ContentFR = "Et si je refaisais entièrement ta demeure ? Je pourrais t’installer une cave à vin escamotable entièrement automatisée, une machine tout-en-un capable de faire des glaçons ou de chauffer en un instant... Qu’est-ce que tu voudrais d’autre ?",
           DialogueId = 80290304,
           GUID = "C8FF9400",
           NextDialogue = 80290305,
@@ -370217,6 +374457,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290305] = {
           Content = "或者，我还有一个你绝对感兴趣的东西……",
+          ContentFR = "Ou alors... j’ai encore quelque chose qui devrait vraiment t’intéresser...",
           DialogueId = 80290305,
           GUID = "C8FF942A",
           NextDialogue = 80290306,
@@ -370224,6 +374465,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290306] = {
           Content = "“秘密”。你究竟是谁，你的双亲又是谁……你难道不好奇吗？",
+          ContentFR = "Un « secret ». Qui tu es vraiment, qui sont tes parents... Ça ne t’intrigue pas ?",
           DialogueId = 80290306,
           GUID = "C8FF9454",
           NextDialogue = 80290307,
@@ -370231,6 +374473,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290307] = {
           Content = "……我的事，你知道些什么？",
+          ContentFR = "... Qu’est-ce que tu sais sur moi ?",
           DialogueId = 80290307,
           GUID = "C8FF947E",
           NextDialogue = 80290308,
@@ -370238,6 +374481,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290308] = {
           Content = "哼哼~这个消息在神弃者同盟里也是绝密哦。价码恐怕高得超出你想象——",
+          ContentFR = "Héhé~ Même au sein des Déchus, c’est un secret absolu. J’ai bien peur que son prix dépasse tout ce que tu imagines...",
           DialogueId = 80290308,
           GUID = "C8FF94A8",
           NextDialogue = 80290309,
@@ -370245,6 +374489,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290309] = {
           Content = "但~是~呢！现在加入神弃者同盟您马上就可以得到您想要的一切无论是金钱还是秘密还是实现理想的手段心动的话就马上联系您面前的卡嘉小姐吧！",
+          ContentFR = "Maiiis~ ! Rejoignez les Déchus dès maintenant et vous obtiendrez aussitôt tout ce que vous désirez, que ce soit de l’argent, des secrets ou les moyens de réaliser vos idéaux, alors si l’offre vous tente, adressez-vous sans plus attendre à Mademoiselle Katya, juste devant vous !",
           DialogueId = 80290309,
           GUID = "C8FF94D2",
           NextDialogue = 80290310,
@@ -370252,6 +374497,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290310] = {
           Content = "好的，现在你可以走了。下次记得直说。",
+          ContentFR = "Très bien. Maintenant, tu peux partir. La prochaine fois, va droit au but.",
           DialogueId = 80290310,
           GUID = "C8FF94FC",
           NextDialogue = 80290311,
@@ -370259,6 +374505,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290311] = {
           Content = "又是这样无聊透顶的回答。不过你现在拒绝也晚了，刚才我进来之后，已经趁你不注意在这里布置了三处炸弹哦。",
+          ContentFR = "Encore une réponse d’un ennui mortel. Mais il est un peu tard pour refuser : quand je suis entrée tout à l’heure, j’ai profité d’un moment d’inattention pour cacher trois bombes ici.",
           DialogueId = 80290311,
           GUID = "C8FF9526",
           NextDialogue = 80290312,
@@ -370266,6 +374513,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290312] = {
           Content = "怎么样，找找看？哦对了，顺带一提，这些炸弹可都是设置了倒计时的，如果太久没找出来，这里马上就会被夷为平地。",
+          ContentFR = "Alors ? Essaie de les trouver. Ah, et tant que j’y pense : elles ont toutes un compte à rebours. Si tu mets trop de temps, cet endroit sera bientôt rasé jusqu’aux fondations.",
           DialogueId = 80290312,
           GUID = "C8FF9550",
           NextDialogue = 80290313,
@@ -370273,6 +374521,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290313] = {
           Content = "你这个强盗！",
+          ContentFR = "Quelle crapule !",
           DialogueId = 80290313,
           GUID = "C8FF957A",
           NextDialogue = 80290314,
@@ -370280,6 +374529,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290314] = {
           Content = "我可是先礼后兵的哦。谁叫你不乖乖听话~",
+          ContentFR = "J’ai commencé par la manière douce. C’est toi qui n’as pas voulu être sage~",
           DialogueId = 80290314,
           GUID = "C8FF95A4",
           NextDialogue = 80290315,
@@ -370287,6 +374537,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290315] = {
           Content = "不过嘛，对未来的同伴当然要更宽容些。如果你愿意和我玩一个游戏，说不定我就大发慈悲直接把炸弹帮你拆掉了哦。",
+          ContentFR = "Mais bon, je peux bien me montrer un peu plus indulgente avec quelqu’un qui finira peut-être par nous rejoindre. Si tu acceptes de jouer à un petit jeu avec moi, je pourrais même, dans un élan de bonté, désamorcer les bombes pour toi.",
           DialogueId = 80290315,
           GUID = "C8FF95CE",
           NextOptions = {
@@ -370296,12 +374547,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290316] = {
           Content = "什么游戏？",
+          ContentFR = "Quel genre de jeu ?",
           DialogueId = 80290316,
           GUID = "C8FF95F8",
           NextDialogue = 80290317
         },
         [80290317] = {
           Content = "我提问，你回答，只要回答得让我满意就算过关。怎么样，简单吧？",
+          ContentFR = "Je pose les questions, tu réponds. Tant que tes réponses me satisfont, tu as gagné. Facile, non ?",
           DialogueId = 80290317,
           GUID = "C8FF9622",
           NextDialogue = 80290318,
@@ -370309,6 +374562,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290318] = {
           Content = "第一个问题，如果你要给一位德高望重的前辈送花，你会选什么样的花？",
+          ContentFR = "Première question. Si tu devais offrir des fleurs à un aîné que tu respectes profondément, lesquelles choisirais-tu ?",
           DialogueId = 80290318,
           GUID = "C8FF964C",
           NextOptions = {
@@ -370320,24 +374574,28 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290319] = {
           Content = "康乃馨。",
+          ContentFR = "Des œillets.",
           DialogueId = 80290319,
           GUID = "C8FF9676",
           NextDialogue = 80290322
         },
         [80290320] = {
           Content = "红玫瑰。",
+          ContentFR = "Des roses rouges.",
           DialogueId = 80290320,
           GUID = "C8FF96A0",
           NextDialogue = 80290322
         },
         [80290321] = {
           Content = "铃兰。",
+          ContentFR = "Du muguet.",
           DialogueId = 80290321,
           GUID = "C8FF96CA",
           NextDialogue = 80290322
         },
         [80290322] = {
           Content = "第二个问题，如果你要给关系很好的朋友送花，你又会送什么样的花呢？",
+          ContentFR = "Deuxième question. Si tu voulais offrir des fleurs à quelqu’un dont tu es très proche, lesquelles choisirais-tu ?",
           DialogueId = 80290322,
           GUID = "C8FF96F4",
           NextOptions = {
@@ -370349,24 +374607,28 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290323] = {
           Content = "雏菊。",
+          ContentFR = "Des pâquerettes.",
           DialogueId = 80290323,
           GUID = "C8FF971E",
           NextDialogue = 80290326
         },
         [80290324] = {
           Content = "银莲花。",
+          ContentFR = "Des anémones.",
           DialogueId = 80290324,
           GUID = "C8FF9748",
           NextDialogue = 80290326
         },
         [80290325] = {
           Content = "百里香。",
+          ContentFR = "Du thym.",
           DialogueId = 80290325,
           GUID = "C8FF9772",
           NextDialogue = 80290326
         },
         [80290326] = {
           Content = "哎呀，你今天这么乖乖地回答问题还真有点让人不习惯呢。",
+          ContentFR = "Oh là là... Te voir répondre si sagement à mes questions aujourd’hui, ça me fait presque tout drôle.",
           DialogueId = 80290326,
           GUID = "C8FF979C",
           NextDialogue = 80290327,
@@ -370374,6 +374636,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290327] = {
           Content = "最后一个问题了。如果要把花送给讨厌的人，你会怎么选？",
+          ContentFR = "Dernière question. Si tu devais offrir des fleurs à quelqu’un que tu détestes, tu choisirais quoi ?",
           DialogueId = 80290327,
           GUID = "C8FF97C6",
           NextOptions = {
@@ -370383,12 +374646,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290328] = {
           Content = "为什么给讨厌的人送花？",
+          ContentFR = "Pourquoi offrir des fleurs à quelqu’un qu’on déteste ?",
           DialogueId = 80290328,
           GUID = "C8FF97F0",
           NextDialogue = 80290329
         },
         [80290329] = {
           Content = "当然是因为，鲜花和炸弹是非常相衬的搭配呀。你想想，娇艳欲滴的瓣叶里藏着足以致死的危险品，多迷人……",
+          ContentFR = "Parce que les fleurs et les bombes vont merveilleusement bien ensemble, évidemment. Imagine un peu... Parmi de magnifiques pétales se cache un engin capable de tuer. C’est fascinant...",
           DialogueId = 80290329,
           GUID = "C8FF981A",
           NextDialogue = 80290330,
@@ -370396,6 +374661,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290330] = {
           Content = "再来一杯酒吧！为爆炸干杯！",
+          ContentFR = "Allez, encore un verre ! Aux explosions !",
           DialogueId = 80290330,
           GUID = "C8FF9844",
           NextDialogue = 80290331,
@@ -370403,12 +374669,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290331] = {
           Content = "卡嘉似乎醉了，说话也开始变得不连贯。",
+          ContentFR = "Katya semble ivre. Ses propos commencent à devenir décousus.",
           DialogueId = 80290331,
           GUID = "C8FF986E",
           NextDialogue = 80290332
         },
         [80290332] = {
           Content = "为什么要问这个问题？",
+          ContentFR = "Pourquoi tu m’as posé toutes ces questions ?",
           DialogueId = 80290332,
           GUID = "C8FF9898",
           NextDialogue = 80290333,
@@ -370416,6 +374684,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290333] = {
           Content = "当然是想知道……你会喜欢……什么样的花……",
+          ContentFR = "Évidemment que c’était pour savoir... quelles fleurs... tu aimerais...",
           DialogueId = 80290333,
           GUID = "C8FF98C2",
           NextDialogue = 80290334,
@@ -370423,6 +374692,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290334] = {
           Content = "如果……我愿意每天带给你鲜花……而不是炸弹的话……你会不会就会考虑加入同盟了呢？",
+          ContentFR = "Si... je t’apportais des fleurs tous les jours... au lieu de bombes... est-ce que tu envisagerais enfin... de nous rejoindre ?",
           DialogueId = 80290334,
           GUID = "C8FF98EC",
           NextDialogue = 80290335,
@@ -370430,6 +374700,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290335] = {
           Content = "你这个……铁石心肠的家伙……",
+          ContentFR = "T’as vraiment... un cœur de pierre...",
           DialogueId = 80290335,
           GUID = "C8FF9916",
           NextDialogue = 80290336,
@@ -370437,6 +374708,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290336] = {
           Content = "…………",
+          ContentFR = "...",
           DialogueId = 80290336,
           GUID = "C8FF9940",
           NextDialogue = 80290337,
@@ -370444,6 +374716,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290337] = {
           Content = "为什么你就不肯睁开眼睛……看看……我们的愿景……",
+          ContentFR = "Pourquoi tu refuses d’ouvrir les yeux... de voir... ce qu’on essaie de bâtir...",
           DialogueId = 80290337,
           GUID = "C8FF996A",
           NextDialogue = 80290338,
@@ -370451,13 +374724,23 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290338] = {
           Content = "这片该死的土地上，到处都是，为了几枚铜币工作到精疲力竭的劳工，因为饥饿，四处乞讨的孩子……",
+          ContentFR = "Sur cette terre maudite, il y a partout des ouvriers qui s’épuisent pour quelques pièces de cuivre... des enfants qui mendient parce qu’ils ont faim...",
           DialogueId = 80290338,
           GUID = "C8FF9994",
           NextDialogue = 80290339,
           SpeakNpcId = 793203
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80290339,
+    MaxKey = 90090201,
+    Loader = function()
+      return {
         [80290339] = {
           Content = "但是那帮帝国的走狗们都视而不见！",
+          ContentFR = "Et tous ces chiens de l’Empire ferment les yeux !",
           DialogueId = 80290339,
           GUID = "C8FF99BE",
           NextDialogue = 80290340,
@@ -370465,12 +374748,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290340] = {
           Content = "卡嘉的身体摇摇晃晃的，脸也愈发通红。",
+          ContentFR = "Katya chancelle, le visage de plus en plus rouge.",
           DialogueId = 80290340,
           GUID = "C8FF99E8",
           NextDialogue = 80290341
         },
         [80290341] = {
           Content = "你喝醉了。",
+          ContentFR = "Tu es ivre.",
           DialogueId = 80290341,
           GUID = "C8FF9A12",
           NextDialogue = 80290342,
@@ -370478,6 +374763,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290342] = {
           Content = "——只有我们！我，和你，还有同盟……只有我们能看到那些在帝国的暗角挣扎着求生的人们！",
+          ContentFR = "Il n’y a que nous ! Moi, toi, les Déchus... Nous seuls voyons ceux qui se débattent pour survivre dans les recoins sombres de l’Empire !",
           DialogueId = 80290342,
           GUID = "C8FF9A3C",
           NextDialogue = 80290343,
@@ -370485,6 +374771,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290343] = {
           Content = "我们一直想创造一个新的世界……一个将正义还给卡戎之民的世界！",
+          ContentFR = "Nous avons toujours voulu bâtir un monde nouveau... un monde où justice sera enfin rendue aux Charons !",
           DialogueId = 80290343,
           GUID = "C8FF9A66",
           NextDialogue = 80290344,
@@ -370492,6 +374779,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290344] = {
           Content = "如果不是目睹过你们的所作所为，我或许就信了。",
+          ContentFR = "Si je n’avais pas vu de mes propres yeux ce que vous faites, je pourrais presque te croire.",
           DialogueId = 80290344,
           GUID = "C8FF9A90",
           NextDialogue = 80290345,
@@ -370499,6 +374787,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290345] = {
           Content = "所作所为——？那你觉得，我们应该怎么做呢？像“泪湖之夜”那些善良而愚蠢的先辈那样，为敌人送上鲜花美酒吗？",
+          ContentFR = "Ce qu’on fait... ? Alors, selon toi, qu’est-ce qu’on devrait faire ? Faire comme ces prédécesseurs de la Nuit du Lac du Deuil, aussi bienveillants que stupides, et offrir des fleurs et du bon vin à nos ennemis ?",
           DialogueId = 80290345,
           GUID = "C8FF9ABA",
           NextDialogue = 80290346,
@@ -370506,6 +374795,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290346] = {
           Content = "还是像老太婆那个傻瓜一样，天真地觉得靠自己就能改变所有，最后把自己的性命赔上？",
+          ContentFR = "Ou faire comme cette vieille idiote, assez naïve pour croire qu’elle pourrait tout changer toute seule... et finir par y laisser sa peau ?",
           DialogueId = 80290346,
           GUID = "C8FF9AE4",
           NextDialogue = 80290347,
@@ -370513,6 +374803,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290347] = {
           Content = "根本行不通的……用善意对待恶人，就像把血肉捧给豺狼……你会被吃干抹净，最后剩下一堆烂肉碎骨……",
+          ContentFR = "Ça ne marche pas... Traiter les salauds avec bonté, c’est comme tendre sa propre chair à des chacals... Ils te dévoreront jusqu’à l’os, et il ne restera de toi qu’un tas de chair pourrie et d’os brisés...",
           DialogueId = 80290347,
           GUID = "C8FF9B0E",
           NextDialogue = 80290348,
@@ -370520,6 +374811,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290348] = {
           Content = "况且……你没有同伴……是没办法一个人……对抗帝国的……",
+          ContentFR = "Et puis... sans personne à tes côtés... tu ne peux pas affronter l’Empire...",
           DialogueId = 80290348,
           GUID = "C8FF9B38",
           NextDialogue = 80290349,
@@ -370527,6 +374819,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290349] = {
           Content = "我们会做你最坚实的依靠……一起……实现……",
+          ContentFR = "Nous serons là pour te soutenir... Ensemble... on pourra accomplir...",
           DialogueId = 80290349,
           GUID = "C8FF9B62",
           NextDialogue = 80290350,
@@ -370534,6 +374827,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290350] = {
           Content = "再来……再来一杯……为了理想……干杯……我们……",
+          ContentFR = "Encore... encore un verre... À nos idéaux... Santé... Nous...",
           DialogueId = 80290350,
           GUID = "C8FF9B8C",
           NextDialogue = 80290351,
@@ -370541,12 +374835,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290351] = {
           Content = "卡嘉话还没说完，很快醉倒在了桌面上。",
+          ContentFR = "Katya n’a pas le temps de finir sa phrase qu’elle s’effondre sur la table.",
           DialogueId = 80290351,
           GUID = "C8FF9BB6",
           NextDialogue = 80290352
         },
         [80290352] = {
           Content = "喂，醒醒。",
+          ContentFR = "Hé, réveille-toi.",
           DialogueId = 80290352,
           GUID = "C8FF9BE0",
           NextDialogue = 80290353,
@@ -370554,6 +374850,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290353] = {
           Content = "……",
+          ContentFR = "...",
           DialogueId = 80290353,
           GUID = "C8FF9C0A",
           NextDialogue = 80290354,
@@ -370561,6 +374858,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290354] = {
           Content = "别装醉了。",
+          ContentFR = "Arrête de faire semblant d’être ivre.",
           DialogueId = 80290354,
           GUID = "C8FF9C34",
           NextDialogue = 80290355,
@@ -370568,6 +374866,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290355] = {
           Content = "唉，被看出来了呀~",
+          ContentFR = "Ah, tu m’as démasquée~",
           DialogueId = 80290355,
           GUID = "C8FF9C5E",
           NextDialogue = 80290356,
@@ -370575,6 +374874,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290356] = {
           Content = "人家还以为说些理想啊，正义啊什么的，就能把你打动得热泪盈眶，直接跟我走呢~",
+          ContentFR = "Moi qui pensais qu’en te parlant d’idéal, de justice et tout ça, j’allais t’émouvoir aux larmes et que tu me suivrais sur-le-champ~",
           DialogueId = 80290356,
           GUID = "C8FF9C88",
           NextDialogue = 80290357,
@@ -370582,6 +374882,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290357] = {
           Content = "无聊~算了算了，下次再说吧。",
+          ContentFR = "Quel ennui~ Bon, laisse tomber. On reprendra ça une autre fois.",
           DialogueId = 80290357,
           GUID = "C8FF9CB2",
           NextDialogue = 80290358,
@@ -370589,6 +374890,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290358] = {
           Content = "等等，你刚才说的三枚炸弹呢？",
+          ContentFR = "Attends. Et les trois bombes dont tu parlais ?",
           DialogueId = 80290358,
           GUID = "C8FF9CDC",
           NextDialogue = 80290359,
@@ -370596,6 +374898,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290359] = {
           Content = "嗯？什么炸弹？",
+          ContentFR = "Hmm ? Quelles bombes ?",
           DialogueId = 80290359,
           GUID = "C8FF9D06",
           NextDialogue = 80290360,
@@ -370603,6 +374906,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290360] = {
           Content = "啊，你说那个啊。我随便说的，其实这里根本没有炸弹。你怎么这么可爱，什么都相信。",
+          ContentFR = "Ah, ça. J’ai tout inventé. Il n’y a jamais eu la moindre bombe ici. Qu’est-ce que tu peux être adorable, toi... Tu crois vraiment tout ce qu’on te raconte.",
           DialogueId = 80290360,
           GUID = "C8FF9D30",
           NextDialogue = 80290361,
@@ -370610,6 +374914,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290361] = {
           Content = "而且我每次来，你都是一副冷冰冰的样子。要是我不说有炸弹，你会和我聊天吗？",
+          ContentFR = "Et puis, chaque fois que je viens, tu m’accueilles avec cet air glacial. Si je n’avais pas parlé de bombes, tu aurais vraiment discuté avec moi ?",
           DialogueId = 80290361,
           GUID = "C8FF9D5A",
           NextDialogue = 80290362,
@@ -370617,6 +374922,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290362] = {
           Content = "没有炸弹的话，兴许我会更愿意聊天。",
+          ContentFR = "Sans les bombes, j’aurais peut-être eu davantage envie de discuter.",
           DialogueId = 80290362,
           GUID = "C8FF9D84",
           NextDialogue = 80290363,
@@ -370624,6 +374930,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290363] = {
           Content = "……假惺惺。既然你这么喜欢炸弹，下次我一定给你带几个真的。到时候你可别被吓得哭鼻子。",
+          ContentFR = "... Quelle mauvaise foi. Puisque tu aimes tellement les bombes, la prochaine fois, je t’en apporterai de vraies. Et ne va pas te mettre à pleurnicher de peur.",
           DialogueId = 80290363,
           GUID = "C8FF9DAE",
           NextDialogue = 80290364,
@@ -370631,6 +374938,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290364] = {
           Content = "……亲爱的，继续在你选择的道路上走下去吧。",
+          ContentFR = "... {性别:Mon cher|Ma chère}, continue donc d’avancer sur la voie que tu as choisie.",
           DialogueId = 80290364,
           GUID = "C8FF9DD8",
           NextDialogue = 80290365,
@@ -370638,6 +374946,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290365] = {
           Content = "……我会一直等着，看你那颗善良而愚蠢的心，将如何被我们的海伯利亚一寸寸剜下血肉。",
+          ContentFR = "... J’attendrai de voir comment notre chère Hyperborea arrachera, lambeau après lambeau, la chair de ce cœur si bon et si stupide.",
           DialogueId = 80290365,
           GUID = "C8FF9E02",
           NextDialogue = 80290366,
@@ -370645,6 +374954,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290366] = {
           Content = "总有一天，你会真正地明白，我今天所说的一切。",
+          ContentFR = "Un jour, tu comprendras vraiment tout ce que je t’ai dit aujourd’hui.",
           DialogueId = 80290366,
           GUID = "C8FF9E2C",
           SpeakNpcId = 793203
@@ -371573,15 +375883,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           SpeakNpcId = 82301,
           VoiceName = "voice/$Locale$/char/Zhangyu/vo_topic_02_3",
           bForbidSkipOptions = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90050301,
-    MaxKey = 90130304,
-    Loader = function()
-      return {
+        },
         [90050301] = {
           Content = "喂喂喂——我可和那些什么都偷还一肚子坏水的家伙不一样！",
           ContentFR = "Hé ho ! Je ne suis pas comme ces voleurs pleins de mauvaises intentions, ok ?",
@@ -372639,7 +376941,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "84301:Disagree"
           },
           VoiceName = "voice/$Locale$/char/Xibi/vo_topic_02_1"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90090203,
+    MaxKey = 90160701,
+    Loader = function()
+      return {
         [90090203] = {
           Content = "你在诡辩。不管原因为何，你的所作所为就是为虎作伥。",
           ContentFR = "Ce ne sont que des excuses. Peu importe vos raisons, vos actes ne font que renforcer la tyrannie.",
@@ -373972,15 +378282,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           SpeakNpcId = 83101,
           VoiceName = "voice/$Locale$/char/Linen/vo_topic_03_2",
           bForbidSkipOptions = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90130401,
-    MaxKey = 90200105,
-    Loader = function()
-      return {
+        },
         [90130401] = {
           Content = "不工作就没饭吃，这个道理不懂吗？",
           ContentFR = "Si je bosse pas, je mange pas. C’est clair, non ?",
@@ -374939,7 +379241,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 90160702,
           SpeakNpcId = 85102,
           VoiceName = "voice/$Locale$/char/Aote/vo_companio_02_1"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90160702,
+    MaxKey = 90220302,
+    Loader = function()
+      return {
         [90160702] = {
           Content = "不用跟我客气，我家里也有个体弱多病的妹妹，早就习惯照顾人了……要是饿了、渴了，尽管跟我说，{nickname}的朋友就是我的朋友。",
           ContentFR = "Si t’as faim, soif, ou besoin de quoi que ce soit, dis-le-moi. J’ai l’habitude de veiller sur les autres... Ma petite sœur est malade, alors tu sais, je gère. Et puis, une amie de {nickname}, c’est aussi une amie à moi.",
@@ -376230,15 +380540,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "81103:Talk02_End"
           },
           VoiceName = "voice/$Locale$/char/Tuosi/vo_topic_01_4"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90200106,
-    MaxKey = 90260102,
-    Loader = function()
-      return {
+        },
         [90200106] = {
           Content = "所以，你被他吸引，和他成为了朋友。",
           ContentFR = "Tu as donc été attiré par lui, et vous êtes devenus amis.",
@@ -377183,7 +381485,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "81502:Talk01_End"
           },
           VoiceName = "voice/$Locale$/char/Nifu/vo_topic_03_2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90220303,
+    MaxKey = 90280403,
+    Loader = function()
+      return {
         [90220303] = {
           Content = "在旅途中，我也会时不时要与盘桓的兽群搏斗，它们也曾带给我爪痕，淤伤，甚至理当的死亡。",
           ContentFR = "Au cours de mes errances, il m’est souvent arrivé d’affronter des bêtes errantes. Leurs griffes m’ont laissé des cicatrices, des hématomes... et parfois, une mort que j’aurais dû accepter.",
@@ -378410,15 +382720,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "81504:Talk01_End"
           },
           VoiceName = "voice/$Locale$/char/Suyi/vo_topic_01_2"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90260103,
-    MaxKey = 90400029,
-    Loader = function()
-      return {
+        },
         [90260103] = {
           Content = "一直工作不累吗？",
           ContentFR = "Tu ne te fatigues jamais à travailler autant ?",
@@ -379252,7 +383554,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 90280404,
           SpeakNpcId = 81102,
           VoiceName = "voice/$Locale$/char/Fuluo/vo_topic_04_2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90280404,
+    MaxKey = 100499134,
+    Loader = function()
+      return {
         [90280404] = {
           Content = "但每当你希望和他们多谈一些什么的时候，他们就会谦卑地低下头，说自己不敢逾矩。",
           ContentFR = "Et pourtant, dès que je souhaitais parler de quelque chose de plus sincère, tous baissaient les yeux en disant ne pas oser franchir les limites.",
@@ -380282,15 +384592,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 90400029,
           GUID = "E24E96C2",
           NextDialogue = 90400030
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90400030,
-    MaxKey = 101070171,
-    Loader = function()
-      return {
+        },
         [90400030] = {
           Content = "对。但你不用担心，我不会被仇恨冲昏头脑去以卵击石，也不会让仇恨成为生活的全部。",
           ContentFR = "Oui. Mais ne t’inquiète pas. Je ne laisserai pas la haine me rendre imprudente. Et je ne la laisserai pas devenir le seul sens de ma vie.",
@@ -380354,6 +384656,338 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "E24E97E8",
           SpeakNpcId = 84103,
           VoiceName = "voice/$Locale$/char/SpLise/vo_companio_03"
+        },
+        [90500000] = {
+          Content = "嗯……总觉得今天少了点什么。啊，对了，是硝烟美妙的气味！没有爆炸声的一天是不完整的！",
+          ContentFR = "Hm... J’ai l’impression qu’il manque quelque chose aujourd’hui. Ah, oui ! C’est l’odeur merveilleuse de la poudre et de la fumée ! Une journée sans explosion n’est pas une vraie journée !",
+          DialogueId = 90500000,
+          GUID = "E28EA840",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_idle"
+        },
+        [90500001] = {
+          Content = "欢迎回来，我亲爱的共犯！这么美好的一天，想不想和我一起制造一场盛大的“烟花”助助兴？",
+          ContentFR = "Bienvenue à nouveau, mon cher complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?",
+          DialogueId = 90500001,
+          GUID = "E28EA86A",
+          NextOptions = {
+            [1] = 90500004,
+            [2] = 90500011,
+            [3] = 90500018,
+            [4] = 90500024
+          },
+          RandomOptionNum = 3,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_welcome",
+          bForbidSkipOptions = true
+        },
+        [90500002] = {
+          Content = "聊点别的",
+          DialogueId = 90500002,
+          GUID = "E28EA894",
+          NextDialogue = 90500001
+        },
+        [90500003] = {
+          Content = "再见",
+          DialogueId = 90500003,
+          GUID = "E28EA8BE"
+        },
+        [90500004] = {
+          Content = "你为什么这么喜欢摆弄机械？",
+          ContentFR = "Pourquoi aimes-tu autant bricoler des machines ?",
+          DialogueId = 90500004,
+          GUID = "E28EA8E8",
+          NextDialogue = 90500005
+        },
+        [90500005] = {
+          Content = "怎么？吃醋啦？",
+          ContentFR = "Quoi ? Tu serais {性别:jaloux|jalouse} ?",
+          DialogueId = 90500005,
+          GUID = "E28EA912",
+          NextOptions = {
+            [1] = 90500006
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_1"
+        },
+        [90500006] = {
+          Content = "……你不愿意回答就算了。",
+          ContentFR = "... Si tu ne veux pas répondre, tant pis.",
+          DialogueId = 90500006,
+          GUID = "E28EA93C",
+          NextDialogue = 90500007
+        },
+        [90500007] = {
+          Content = "哎，别走别走，人家正无聊呢。",
+          ContentFR = "Hé, ne pars pas ! Je m’ennuie, moi.",
+          DialogueId = 90500007,
+          GUID = "E28EA966",
+          NextDialogue = 90500008,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_2"
+        },
+        [90500008] = {
+          Content = "你知道吗？机械比人类可爱多了。人类会撒谎，会背叛，会出卖自己的亲朋好友，但机械不会。你给它一颗螺丝，它的动力心脏就永远为你转动。",
+          ContentFR = "Tu sais ? Les machines sont bien plus adorables que les humains. Les humains mentent, trahissent, vendent même leurs proches... mais pas les machines. Donne-lui simplement une vis, et son cœur mécanique tournera pour toi éternellement.",
+          DialogueId = 90500008,
+          GUID = "E28EA990",
+          NextDialogue = 90500009,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_3"
+        },
+        [90500009] = {
+          Content = "只可惜——再可爱再无害的机械，也会被你们这些家伙改造成杀人的工具啊。",
+          ContentFR = "Dommage que même les machines les plus adorables et inoffensives puissent être transformées par des gens comme vous en outils pour tuer.",
+          DialogueId = 90500009,
+          GUID = "E28EA9BA",
+          NextDialogue = 90500010,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_4"
+        },
+        [90500010] = {
+          Content = "所以我只好亲自动手，让它们变回“纯洁”的样子了——比如，轰地一下！",
+          ContentFR = "Alors je dois m’en charger moi-même, pour leur rendre leur apparence « pure »... Par exemple, avec une belle explosion !",
+          DialogueId = 90500010,
+          GUID = "E28EA9E4",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_5",
+          bForbidSkipOptions = true
+        },
+        [90500011] = {
+          Content = "你为什么这么恨海伯利亚帝国？",
+          ContentFR = "Pourquoi détestes-tu autant l’Empire Hyperboréen ?",
+          DialogueId = 90500011,
+          GUID = "E28EAA0E",
+          NextDialogue = 90500012
+        },
+        [90500012] = {
+          Content = "你这样概括有点狭隘了哦～要说爱恨交加才对嘛，这才符合我们成年人复杂的心境！",
+          ContentFR = "Tu réduis un peu trop les choses, tu ne trouves pas~ ? Il faudrait plutôt parler d’amour et de haine entremêlés. Après tout, c’est ça qui rend les sentiments des adultes si compliqués !",
+          DialogueId = 90500012,
+          GUID = "E28EAA38",
+          NextDialogue = 90500013,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_1"
+        },
+        [90500013] = {
+          Content = "还有爱的部分？",
+          ContentFR = "Il y aurait donc une part d’amour ?",
+          DialogueId = 90500013,
+          GUID = "E28EAA62",
+          NextDialogue = 90500014,
+          SpeakNpcId = 100001
+        },
+        [90500014] = {
+          Content = "当然是……爱它无奇不有，让人家大开眼界啦！",
+          ContentFR = "Bien sûr que oui... J’aime surtout le fait qu’il soit rempli de choses inattendues, au point de me faire découvrir tant de merveilles !",
+          DialogueId = 90500014,
+          GUID = "E28EAA8C",
+          NextDialogue = 90500015,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_2"
+        },
+        [90500015] = {
+          Content = "你知道卡戎的孩子在街边乞讨时，路过的那些大人们会怎么做吗？他们会让你在地上咚咚地磕头，直到逗到他们哈哈大笑，才愿意扔给你一枚铜板。",
+          ContentFR = "Tu sais ce que font ces adultes lorsqu’ils voient un enfant Charon mendier dans la rue ? Ils le forcent à se prosterner encore et encore, jusqu’à ce que leurs rires retentissent... et seulement alors ils acceptent de lui jeter une pièce de cuivre.",
+          DialogueId = 90500015,
+          GUID = "E28EAAB6",
+          NextDialogue = 90500016,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_3"
+        },
+        [90500016] = {
+          Content = "仅仅是手里多了一枚铜板，这些大人就以为自己有了天大的权力，可以随便践踏别人的尊严……这就是海伯利亚，有意思吗？",
+          ContentFR = "Avec une simple pièce de cuivre de plus dans leur main, ces adultes pensent avoir acquis un pouvoir immense et se permettent d’écraser la dignité des autres... Voilà ce qu’est l’Empire Hyperboréen. Fascinant, non ?",
+          DialogueId = 90500016,
+          GUID = "E28EAAE0",
+          NextDialogue = 90500017,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_4"
+        },
+        [90500017] = {
+          Content = "至于恨，当然是恨这样一个地方居然到现在还没被我挫骨扬灰，燃成灰烬！等到火光烧遍帝国的那一天，你一定会欣赏我制造出来的绝美的景象，对吗？",
+          ContentFR = "Quant à la haine... Bien sûr que je hais le fait qu’un endroit pareil existe encore, sans que je l’aie réduit en cendres ! Le jour où les flammes consumeront tout l’Empire, tu admireras sûrement le spectacle magnifique que j’aurai créé, n’est-ce pas ?",
+          DialogueId = 90500017,
+          GUID = "E28EAB0A",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_5",
+          bForbidSkipOptions = true
+        },
+        [90500018] = {
+          Content = "你小时候的生活是什么样的？",
+          ContentFR = "Quel genre de vie avais-tu quand tu étais enfant ?",
+          DialogueId = 90500018,
+          GUID = "E28EAB34",
+          NextDialogue = 90500019
+        },
+        [90500019] = {
+          Content = "哎呀，打听淑女的过去可是很失礼的。",
+          ContentFR = "Oh là là... Demander à une dame de parler de son passé, c’est très impoli.",
+          DialogueId = 90500019,
+          GUID = "E28EAB5E",
+          NextDialogue = 90500020,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_1"
+        },
+        [90500020] = {
+          Content = "不过……如果你真的想知道，我倒是可以编一个又感人又悲惨的故事给你听，保证让你哭出来哦！",
+          ContentFR = "Mais... si tu veux vraiment savoir, je peux toujours t’inventer une histoire triste et émouvante. Je te garantis que tu en pleureras !",
+          DialogueId = 90500020,
+          GUID = "E28EAB88",
+          NextDialogue = 90500021,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_2"
+        },
+        [90500021] = {
+          Content = "比如说……很久很久以前，有一个衣衫褴褛的小女孩，她每天拖着快冻僵的双脚徘徊在贫民窟里，只能靠卖火柴来挣取一点可怜的面包钱……",
+          ContentFR = "Par exemple... Il était une fois une petite fille pauvre, vêtue de haillons, qui errait chaque jour dans les bas-fonds avec les pieds presque gelés... Elle ne pouvait survivre qu’en vendant des allumettes pour gagner quelques maigres pièces de pain...",
+          DialogueId = 90500021,
+          GUID = "E28EABB2",
+          NextDialogue = 90500022,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_3"
+        },
+        [90500022] = {
+          Content = "不用了，我不想听编出来的故事。",
+          ContentFR = "Laisse tomber. Je n’ai pas envie d’écouter une histoire inventée.",
+          DialogueId = 90500022,
+          GUID = "E28EABDC",
+          NextDialogue = 90500023,
+          SpeakNpcId = 100001
+        },
+        [90500023] = {
+          Content = "呜呜，这么没耐心，可是得不到女孩子的心的哦！",
+          ContentFR = "Bouhou... Avec si peu de patience, tu n’arriveras jamais à gagner le cœur d’une fille !",
+          DialogueId = 90500023,
+          GUID = "E28EAC06",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_4",
+          bForbidSkipOptions = true
+        },
+        [90500024] = {
+          Content = "我听说你在工程炼金院时有一位老师。",
+          ContentFR = "J’ai entendu dire que, lorsque tu étais aux Éolipyliens, tu avais un professeur.",
+          DialogueId = 90500024,
+          GUID = "E28EAC30",
+          NextDialogue = 90500025
+        },
+        [90500025] = {
+          Content = "嗯？你难不成说的是……老太婆？算是吧，人特烦，天天唠叨，但……还不算坏吧。",
+          ContentFR = "Hm ? Tu veux parler de... la vieille dame ? On peut dire ça. Elle était insupportable, toujours à me faire la morale... mais bon, elle n’était pas si mauvaise.",
+          DialogueId = 90500025,
+          GUID = "E28EAC5A",
+          NextDialogue = 90500026,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_1"
+        },
+        [90500026] = {
+          Content = "她教过我一些东西，包括怎么画机械图纸，怎么拆解月髓装置的核心结构……怎么突然问这个？",
+          ContentFR = "Elle m’a appris beaucoup de choses : comment dessiner des plans mécaniques, comment démonter la structure interne d’un dispositif en Phoxichor... Pourquoi cette question soudaine ?",
+          DialogueId = 90500026,
+          GUID = "E28EAC84",
+          NextDialogue = 90500027,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_2"
+        },
+        [90500027] = {
+          Content = "听起来是个很不错的人。她现在在哪里？",
+          ContentFR = "Elle avait l’air d’être quelqu’un de bien. Où est-elle maintenant ?",
+          DialogueId = 90500027,
+          GUID = "E28EACAE",
+          NextDialogue = 90500028,
+          SpeakNpcId = 100001
+        },
+        [90500028] = {
+          Content = "……死啦。服药过度走了。走的时候嘴唇都紫了，涎水流了一脸，很不体面。",
+          ContentFR = "... Morte. Elle est partie après avoir trop pris de médicaments. Ses lèvres étaient violettes, et elle avait de la bave partout sur le visage... Une fin vraiment peu élégante.",
+          DialogueId = 90500028,
+          GUID = "E28EACD8",
+          NextDialogue = 90500029,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_3"
+        },
+        [90500029] = {
+          Content = "抱歉，我不该提的。",
+          ContentFR = "{性别:Désolé|Désolée}, je n’aurais pas dû en parler.",
+          DialogueId = 90500029,
+          GUID = "E28EAD02",
+          NextDialogue = 90500030,
+          SpeakNpcId = 100001
+        },
+        [90500030] = {
+          Content = "没关系呀，你道歉什么？她又不是你害死的。那个老太婆是被自己相信的东西害死的，她相信技术能改变世界，相信人性的善意能压倒恶意，你说傻不傻？",
+          ContentFR = "Ce n’est rien. Pourquoi tu t’excuses ? Ce n’est pas toi qui l’as tuée. Cette vieille dame a été détruite par ce en quoi elle croyait. Elle pensait que la technologie pouvait changer le monde. Elle pensait que la bonté humaine pouvait vaincre la malveillance. Tu ne trouves pas ça naïf ?",
+          DialogueId = 90500030,
+          GUID = "E28EAD2C",
+          NextDialogue = 90500031,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_4"
+        },
+        [90500031] = {
+          Content = "那你呢，你相信什么？",
+          ContentFR = "Et toi ? En quoi crois-tu ?",
+          DialogueId = 90500031,
+          GUID = "E28EAD56",
+          NextDialogue = 90500032,
+          SpeakNpcId = 100001
+        },
+        [90500032] = {
+          Content = "我？我相信……一场绚烂的爆炸后，这个世界可以变得简单很多。",
+          ContentFR = "Moi ? Je crois que... après une explosion éclatante, ce monde pourrait devenir beaucoup plus simple.",
+          DialogueId = 90500032,
+          GUID = "E28EAD80",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_5",
+          bForbidSkipOptions = true
+        },
+        [90500033] = {
+          Content = "瞧，一位爆炸的行家，帝国忠心的猎犬！要不是时机不对，真想和你打一场赌，看看谁爆炸的技艺更加高超……就以你家大小姐的安危为赌注，如何？",
+          ContentFR = "Oh, regardez-moi ça... Une experte en explosions, le fidèle chien de chasse de l’Empire ! Si le moment était mieux choisi, je te proposerais bien un pari pour voir lequel de nous deux maîtrise le mieux l’art des explosions... Avec la vie de ta chère maîtresse comme enjeu. Qu’en dis-tu ?",
+          DialogueId = 90500033,
+          GUID = "E28EADAA",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_01"
+        },
+        [90500034] = {
+          Content = "帝国的明珠，尊贵的芙罗蒂娅殿下……你真的甘愿被你的叔父圈养起来，一直做笼子里的金丝雀吗？",
+          ContentFR = "La perle de l’Empire, la noble princesse Flodia... Tu acceptes vraiment de rester enfermée par ton oncle, à vivre éternellement comme un oiseau doré dans une cage ?",
+          DialogueId = 90500034,
+          GUID = "E28EADD4",
+          NextDialogue = 90500035,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_02_1"
+        },
+        [90500035] = {
+          Content = "不如加入我们神弃者同盟吧。同盟会亲手清扫海伯利亚那腐朽蛀空的躯壳，然后再将你送上王座，这个提议能不能让你心动？",
+          ContentFR = "Pourquoi ne pas rejoindre les Déchus ? Nous réduirons nous-mêmes en poussière la carcasse pourrie et rongée de l’Empire Hyperboréen... puis nous te placerons sur le trône. Cette proposition ne te tente pas ?",
+          DialogueId = 90500035,
+          GUID = "E28EADFE",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_02_2"
+        },
+        [90500036] = {
+          Content = "可以给我调一杯酒吗……喂，不要用这种提防的眼神看着人家啦！既然我被邀请到这里来，就不会对这里做什么破坏，这点做客的礼仪我还是明白的！",
+          ContentFR = "Tu pourrais me préparer un verre... ? Hé, ne me regarde pas comme ça ! Puisque j’ai été invitée ici, je ne vais rien détruire. Je connais quand même les bonnes manières lorsqu’on est reçue chez quelqu’un !",
+          DialogueId = 90500036,
+          GUID = "E28EAE28",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_03"
         },
         [100365691] = {
           DialogueId = 100365691,
@@ -380732,7 +385366,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "100499134",
           SpeakNpcId = 100404,
           VoiceName = "voice/$Locale$/story/1004/100499/100499134"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 100499135,
+    MaxKey = 101287023,
+    Loader = function()
+      return {
         [100499135] = {
           Content = "对于他们来说，听这样的曲调，就意味着身份的尊贵。所以同样，他们也会讲究穿什么样的衣服，吃什么样的食物，才能彰显自己的身份。",
           ContentFR = "Pour eux, ce genre de mélodie est synonyme de distinction. C’est pour cela qu’ils attachent tant d’importance aux vêtements qu’ils portent, aux mets qu’ils mangent, à tout ce qui peut afficher leur rang.",
@@ -381750,15 +386392,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 101070171,
           GUID = "101070171",
           NextDialogue = 10107018
-        }
-      }
-    end
-  },
-  {
-    MinKey = 101070291,
-    MaxKey = 200055012,
-    Loader = function()
-      return {
+        },
         [101070291] = {
           Content = "谢谢你，是很漂亮的花。",
           ContentFR = "<I>Merci, elle est vraiment jolie.</>",
@@ -382108,7 +386742,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 101287023,
           GUID = "101287023",
           NextDialogue = 10128712
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 101287024,
+    MaxKey = 510009101,
+    Loader = function()
+      return {
         [101287024] = {
           Content = "再见。",
           ContentFR = "À bientôt.",
@@ -383287,15 +387929,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 200055012,
           GUID = "200055012",
           NextDialogue = 20005504
-        }
-      }
-    end
-  },
-  {
-    MinKey = 200055013,
-    MaxKey = 510049022,
-    Loader = function()
-      return {
+        },
         [200055013] = {
           Content = "好的哦。",
           ContentFR = "<I>D’accord.</>",
@@ -383702,7 +388336,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 510009101,
           GUID = "510009101",
           ImprPlusId = 1002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 510009102,
+    MaxKey = 510054062,
+    Loader = function()
+      return {
         [510009102] = {
           Content = "你售卖情报，但你看起来不像个私家侦探，难道你有特别的情报来源？",
           ContentFR = "<I>Tu vends des informations. Pourtant, tu n’as pas l’air d’un détective... Quelle est donc ta source ?</>",
@@ -384892,15 +389534,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 510049022,
           GUID = "510049022",
           NextDialogue = 51004905
-        }
-      }
-    end
-  },
-  {
-    MinKey = 510049023,
-    MaxKey = 710014042,
-    Loader = function()
-      return {
+        },
         [510049023] = {
           Content = "出示“旧钥匙”",
           ContentFR = "<I>Montrer la clé</>",
@@ -385293,7 +389927,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           GUID = "510054062",
           ImprPlusId = 1004,
           NextDialogue = 51005408
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 510054063,
+    MaxKey = 710052141,
+    Loader = function()
+      return {
         [510054063] = {
           Content = "如果我一分钟后就要饿死了，那么我宁愿去吃冰渣。",
           ContentFR = "<I>Même {性别:affamé|affamée}, je préférerais manger de la neige.</>",
@@ -386423,15 +391065,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 710014042,
           GUID = "710014042",
           Scripts = "SetOutport{FinishType{2},OptionIdx{2}}"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 710014051,
-    MaxKey = 741147026,
-    Loader = function()
-      return {
+        },
         [710014051] = {
           Content = "（卖给外地商人。）",
           ContentFR = "<I>Vendre au marchand venu de l’extérieur</>",
@@ -386762,7 +391396,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           ContentFR = "<I>Elles sont incroyables ! Je les prends toutes !</>",
           DialogueId = 710052141,
           GUID = "710052071"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 710052142,
+    MaxKey = 741147076,
+    Loader = function()
+      return {
         [710052142] = {
           Content = "比起借助外物，我选择靠自己的双手来获得幸福。",
           ContentFR = "<I>Plutôt que de compter sur des objets, je préfère trouver le bonheur par moi-même.</>",
@@ -387924,15 +392566,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114701:Think_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741147027,
-    MaxKey = 741147226,
-    Loader = function()
-      return {
+        },
         [741147027] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Think_End",
@@ -388430,7 +393064,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114703:Talk02_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741147077,
+    MaxKey = 741147276,
+    Loader = function()
+      return {
         [741147077] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Talk02_End",
@@ -389923,15 +394565,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114726:Talk01_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741147227,
-    MaxKey = 741147510,
-    Loader = function()
-      return {
+        },
         [741147227] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.20",
           Content = "Talk02_Start",
@@ -390428,7 +395062,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114729:Think_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741147277,
+    MaxKey = 741147705,
+    Loader = function()
+      return {
         [741147277] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Think_End",
@@ -391917,15 +396559,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114741:Disagree"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741147511,
-    MaxKey = 741148220,
-    Loader = function()
-      return {
+        },
         [741147511] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Explain01_Start",
@@ -392423,7 +397057,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114745:Agree"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741147706,
+    MaxKey = 741148412,
+    Loader = function()
+      return {
         [741147706] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Angry01_Start",
@@ -393918,15 +398560,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114755:Talk01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741148221,
-    MaxKey = 741149001,
-    Loader = function()
-      return {
+        },
         [741148221] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Talk01_End",
@@ -394408,7 +399042,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114761:Explain01_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741148413,
+    MaxKey = 741149124,
+    Loader = function()
+      return {
         [741148413] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "Explain02_Start",
@@ -395902,15 +400544,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TurnTo = {
             [1] = "74114771:p(90)"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741149002,
-    MaxKey = 741149712,
-    Loader = function()
-      return {
+        },
         [741149002] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "L180",
@@ -396409,7 +401043,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114773:Talk03_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741149125,
+    MaxKey = 750000904,
+    Loader = function()
+      return {
         [741149125] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "Talk03_End",
@@ -397903,15 +402545,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114785:Explain01_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741149713,
-    MaxKey = 801103032,
-    Loader = function()
-      return {
+        },
         [741149713] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "Explain02_Start",
@@ -398358,7 +402992,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           },
           NextDialogue = 750000905,
           SpeakNpcId = 76000015
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 750000905,
+    MaxKey = 801204401,
+    Loader = function()
+      return {
         [750000905] = {
           Camera = "43.609863,-3.280762,142.0,0.0,-0.200008,179.000198,35.0,100000.0,false,DoNotOverride,2.8",
           Content = "CM_Sad01",
@@ -399532,15 +404174,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 801103032,
           GUID = "801103032",
           NextDialogue = 80110304
-        }
-      }
-    end
-  },
-  {
-    MinKey = 801103051,
-    MaxKey = 802000101,
-    Loader = function()
-      return {
+        },
         [801103051] = {
           Content = "打一下试试！",
           ContentFR = "<I>Allez, je teste !</>",
@@ -399890,7 +404524,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 801204401,
           GUID = "801204401",
           NextDialogue = 80120441
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 801204471,
+    MaxKey = 900700012,
+    Loader = function()
+      return {
         [801204471] = {
           Content = "都长大了——指今天又哭着鼻子跑了过来？",
           ContentFR = "<I>Oui, grandi... et aujourd’hui encore, tu es venue en pleurant.</>",
@@ -400939,15 +405581,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 802000101,
           GUID = "C8C5B64E",
           NextDialogue = 80200012
-        }
-      }
-    end
-  },
-  {
-    MinKey = 802000102,
-    MaxKey = 7411482302,
-    Loader = function()
-      return {
+        },
         [802000102] = {
           Content = "这点小事不用介意的。",
           ContentFR = "<I>Ce n’est vraiment pas un souci.</>",
@@ -401295,7 +405929,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 900700012,
           GUID = "900700012",
           NextDialogue = 90070201
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 900700013,
+    MaxKey = 7411482302,
+    Loader = function()
+      return {
         [900700013] = {
           Content = "你似乎总是闷闷不乐，是不是最近有什么心事？",
           ContentFR = "Tu as l’air souvent sombre. Il y a quelque chose qui ne va pas ?",

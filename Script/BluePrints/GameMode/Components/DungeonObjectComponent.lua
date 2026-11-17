@@ -2,6 +2,7 @@ require("UnLua")
 local DungeonFactory = require("BluePrints.DungeonObject.DungeonFactory")
 local SDRC = require("Datas.ServerDomLevel_data.ServerDomRandomCreator")
 local RewardBox = require("BluePrints.Client.CustomTypes.SimpleRewardBox")
+local Json = require("rapidjson")
 local DungeonObjectComponent = {}
 
 function DungeonObjectComponent:yxdtest(EventName)
@@ -323,7 +324,31 @@ function DungeonObjectComponent:OnNotifyGameModeDungeonEvent_CreatDrop(DropRes, 
   local LevelId = self:GetItemLevelId(Transform.Translation)
   OtherParams = OtherParams or {}
   
-  local function CreateDrop(DropId, Count, bExtra, UniqueIds)
+  local function CreateDropInstance(DropId, bExtra, UniqueIds, DropInstance)
+    if self.LevelGameMode.DropRule[DropId] then
+      return
+    end
+    if not IsStandAlone(self) and not ItemUtils:IsServerCreate(DropId) then
+      local Avatar = OtherParams.Avatar or ""
+      local Ok, DropInstanceData = pcall(Json.encode, DropInstance)
+      if not Ok or type(DropInstanceData) ~= "string" then
+        DebugPrint("DungeonObjectComponent:CreateDropInstance serialize failed", DropInstanceData)
+        DropInstanceData = ""
+      end
+      self:PickupToSpecPlayer(DropId, #UniqueIds, Avatar, DropRes.Reason, Transform, LevelId, UniqueIds, bExtra, 0, DropInstanceData)
+      self.bNeedNotifyClientCreateDrop = true
+      return
+    end
+    for _, UniqueId in ipairs(UniqueIds) do
+      GameState.EventMgr:RealSpawnDropInstance_Normal(DropId, Transform, DropRes.Reason, DropRes.ExtraInfo, bExtra, UniqueId, DropInstance)
+    end
+  end
+  
+  local function CreateDrop(DropId, Count, bExtra, UniqueIds, DropInstance)
+    if DropInstance then
+      CreateDropInstance(DropId, bExtra, UniqueIds, DropInstance)
+      return
+    end
     if self.LevelGameMode.DropRule[DropId] then
       return
     end
@@ -344,13 +369,20 @@ function DungeonObjectComponent:OnNotifyGameModeDungeonEvent_CreatDrop(DropRes, 
   for _, Info in pairs(DropRes.DropInfos) do
     local DropId = tonumber(Info.DropId)
     local DropCountTable = Info.DropCountTable
-    local ExtraCount = RewardBox:FindCountByTag(DropCountTable, "Extra")
-    if ExtraCount > 0 then
-      CreateDrop(DropId, ExtraCount, true, Info.UniqueIds)
-    end
-    local OtherCount = RewardBox:FindCountByTag(DropCountTable, "Normal")
-    if OtherCount > 0 then
-      CreateDrop(DropId, OtherCount, false, Info.UniqueIds)
+    local DropInstance = Info.DropInstanceUniqueId and DropRes.DropInstances and DropRes.DropInstances[Info.DropInstanceUniqueId]
+    if DropInstance then
+      local Tag = tostring(DropInstance.Tag or RewardBox:GetTag("Normal"))
+      local bExtra = RewardBox:HasTag(Tag, RewardBox:GetTag("Extra"))
+      CreateDropInstance(DropId, bExtra, Info.UniqueIds, DropInstance)
+    else
+      local ExtraCount = RewardBox:FindCountByTag(DropCountTable, "Extra")
+      if ExtraCount > 0 then
+        CreateDrop(DropId, ExtraCount, true, Info.UniqueIds, DropInstance)
+      end
+      local OtherCount = RewardBox:FindCountByTag(DropCountTable, "Normal")
+      if OtherCount > 0 then
+        CreateDrop(DropId, OtherCount, false, Info.UniqueIds, DropInstance)
+      end
     end
   end
 end

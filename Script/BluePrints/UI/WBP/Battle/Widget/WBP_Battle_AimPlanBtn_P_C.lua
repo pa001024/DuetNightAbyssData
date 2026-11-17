@@ -1,6 +1,5 @@
 require("UnLua")
 local UIUtils = require("Utils.UIUtils")
-local AimPlanData = require("BluePrints.UI.WBP.Battle.WBP_Battle_AimPlan_P_Data")
 local M = Class({
   "BluePrints.UI.BP_EMUserWidget_C"
 })
@@ -10,29 +9,12 @@ function M:Construct()
   self.bIsDealWithVirtualAccept = true
 end
 
-local function BuildKeyInfo(Row, CurrentKeyMap, ActionKeyMappings)
-  local Key = Row.ActionName and CurrentKeyMap and CurrentKeyMap[Row.ActionName]
-  if not Key and Row.ActionName and ActionKeyMappings then
-    Key = ActionKeyMappings[Row.ActionName]
-  end
-  return {
-    {
-      Type = "Text",
-      Text = Key or ""
-    }
-  }
-end
-
-function M:Init(Parent, PlanIndex, CurrentKeyMap)
-  local PlanData = AimPlanData.Plans[PlanIndex]
-  if not PlanData then
-    return
-  end
+function M:Init(Parent, PlanIndex, PlanData, PlanMapping)
   self.Parent = Parent
   self.PlanIndex = PlanIndex
   self.Text_Plan:SetText(GText(PlanData.TitleKey))
   if self.Text_PlanDesc then
-    self.Text_PlanDesc:SetText(PlanData.DescKey and GText(PlanData.DescKey) or "")
+    self.Text_PlanDesc:SetText(GText(PlanData.DescKey))
   end
   if self.New then
     self.New:SetVisibility(ESlateVisibility.Collapsed)
@@ -42,7 +24,12 @@ function M:Init(Parent, PlanIndex, CurrentKeyMap)
     local Content = NewObject(UIUtils.GetCommonItemContentClass())
     Content.TagKey = Row.TagKey
     Content.KeyTextKey = Row.KeyTextKey
-    Content.KeyInfoList = BuildKeyInfo(Row, CurrentKeyMap, PlanData.ActionKeyMappings)
+    Content.KeyInfoList = {
+      {
+        Type = "Text",
+        Text = PlanMapping and PlanMapping[Row.ActionName] or ""
+      }
+    }
     self.List_Key:AddItem(Content)
   end
   self.List_Key:RequestRefresh()
@@ -72,6 +59,15 @@ function M:OnRemovedFromFocusPath()
   if self.Parent and self.Parent.CancelGamepadConfirmLongPress then
     self.Parent:CancelGamepadConfirmLongPress()
   end
+end
+
+function M:SafePlayAnimation(Animation)
+  local bInterruptedIn = self:IsAnimationPlaying(self.In)
+  self:StopAllAnimations()
+  if bInterruptedIn then
+    EMUIAnimationSubsystem:SetWidgetAnimation(self, self.In)
+  end
+  self:PlayAnimation(Animation)
 end
 
 return M

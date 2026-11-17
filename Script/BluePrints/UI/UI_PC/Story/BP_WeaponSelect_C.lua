@@ -6,6 +6,7 @@ function BP_WeaponSelect_C:Construct()
   self.FindWeapon = false
   self.WeaponEffectBox = {}
   self.ControlEid = 0
+  self.LastPickTime = 0
   self.Common_BlackBtn01_PC:BindEventOnClicked(self, self.OnChooseWeapon)
   self.Common_BlackBtn01_PC.SoundFunc = self.PlaySoundOnClick
   self.Overridden.Construct(self)
@@ -230,6 +231,9 @@ function BP_WeaponSelect_C:Handle_OnGamePadUp(InKeyName)
 end
 
 function BP_WeaponSelect_C:SetWeaponEffectBox()
+  if not self.SelectActor then
+    return
+  end
   if self.WeaponEffectBox[self.SelectActor.Eid] then
     return
   end
@@ -245,80 +249,96 @@ function BP_WeaponSelect_C:SetWeaponEffectBox()
   end
 end
 
-function BP_WeaponSelect_C:TraceWeaponMobile(InKeyEvent)
-  local IsCloudGamePC = UE4.UUCloudGameInstanceSubsystem.IsCloudGame(self) and CommonUtils.GetDeviceTypeByPlatformName(self) == "PC"
-  if CommonUtils.GetDeviceTypeByPlatformName(self) == "PC" and not UE4.UUCloudGameInstanceSubsystem.IsCloudGame(self) then
-    return
+function BP_WeaponSelect_C:GetViewportPosition(ScreenPos)
+  local Geometry = UE4.UWidgetLayoutLibrary.GetViewportWidgetGeometry(self:GetOwningPlayer())
+  local LocalSize = UE4.USlateBlueprintLibrary.GetLocalSize(Geometry)
+  if LocalSize.X <= 0 or LocalSize.Y <= 0 then
+    return ScreenPos
   end
+  local Local = UE4.USlateBlueprintLibrary.AbsoluteToLocal(Geometry, ScreenPos)
+  local ViewportSize = UE4.UWidgetLayoutLibrary.GetViewportSize(self)
+  return UE4.FVector2D(Local.X * ViewportSize.X / LocalSize.X, Local.Y * ViewportSize.Y / LocalSize.Y)
+end
+
+function BP_WeaponSelect_C:TraceWeaponMobile(InKeyEvent)
   local PlayerController = UE4.UGameplayStatics.GetPlayerController(self, 0)
   local ObjectTypes = TArray(EObjectTypeQuery)
   ObjectTypes:Add(EObjectTypeQuery.Item)
-  local Results = UE4.TArray(UE4.FHitResult)
-  if UE4.URuntimeCommonFunctionLibrary.IsPlayInEditor(self) then
-    PlayerController:GetHitResultsUnderCursorForObjects(ObjectTypes, true, Results)
-  elseif IsCloudGamePC then
-    DebugPrint("jly    TraceWeaponMobile CloudGamePC")
-    local MousePosition = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(InKeyEvent)
-    DebugPrint("MousePosition before scale:", MousePosition)
-    local ViewportScale = UE4.UWidgetLayoutLibrary.GetViewportScale(self)
-    DebugPrint("ViewportScale:", ViewportScale)
-    if ViewportScale and 1.0 ~= ViewportScale then
-      MousePosition.X = MousePosition.X * ViewportScale
-      MousePosition.Y = MousePosition.Y * ViewportScale
-      DebugPrint("MousePosition after scale:", MousePosition)
-    end
-    Results = PlayerController:GetHitResultsAtScreenPosition(MousePosition, ObjectTypes, true)
-  else
-    local MousePosition = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(InKeyEvent)
-    DebugPrint("MousePosition:", MousePosition)
-    Results = PlayerController:GetHitResultsAtScreenPosition(MousePosition, ObjectTypes, true)
+  local ScreenPos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(InKeyEvent)
+  local ViewportPos = self:GetViewportPosition(ScreenPos)
+  local First, Second = PlayerController:GetHitResultsAtScreenPosition(ViewportPos, ObjectTypes, true)
+  local Results = First
+  if type(First) == "boolean" then
+    Results = Second
   end
-  DebugPrint("Results:Length():", Results:Length())
+  if not Results then
+    return nil
+  end
+  DebugPrint("BP_WeaponSelect_C:TraceWeaponMobile", "ScreenPos:", ScreenPos, "ViewportPos:", ViewportPos, "Results:", Results:Length())
   for i = 1, Results:Length() do
     local Actori = Results[i].Actor
     DebugPrint(Actori:GetName())
     if Actori:Cast(UE4.APickupBase) then
-      self.bIsWeapon = true
-      if self.SelectActor ~= Actori then
-        self.SelectActor = Actori
-        DebugPrint("self.SelectActor", Actori:GetName())
-      end
+      return Actori
     end
   end
-  self:IsWeapon(self.SelectActor)
-  if self.FindWeapon then
-    self:SetWeaponEffectBox()
-  end
+  return nil
 end
 
 function BP_WeaponSelect_C:OnMouseButtonDown(MyGeometry, InKeyEvent)
   DebugPrint("BP_WeaponSelect_C:OnMouseButtonDown")
-  self:TraceWeaponMobile(InKeyEvent)
-  self:OnSelectWeapon()
+  self:TrySelectWeaponAt(InKeyEvent)
   return UE4.UWidgetBlueprintLibrary.Handled()
 end
 
 function BP_WeaponSelect_C:OnTouchStarted(MyGeometry, InTouchEvent)
-  DebugPrint("JLY    BP_WeaponSelect_C:OnMouseButtonDown")
-  self:TraceWeaponMobile(InTouchEvent)
-  self:OnSelectWeapon()
+  DebugPrint("JLY    BP_WeaponSelect_C:OnTouchStarted")
+  self:TrySelectWeaponAt(InTouchEvent)
   return UE4.UWidgetBlueprintLibrary.Handled()
+end
+
+function BP_WeaponSelect_C:TrySelectWeaponAt(InKeyEvent)
+  local Now = UE4.UKismetSystemLibrary.GetGameTimeInSeconds(self)
+  if self.LastPickTime and Now and Now - self.LastPickTime < 0.05 then
+    return
+  end
+  local HitActor = self:TraceWeaponMobile(InKeyEvent)
+  if not HitActor then
+    return
+  end
+  self.LastPickTime = Now
+  self.SelectActor = HitActor
+  self:IsWeapon(self.SelectActor)
+  if self.FindWeapon then
+    self:SetWeaponEffectBox()
+  end
+  self:OnSelectWeapon()
 end
 
 function BP_WeaponSelect_C:OnSelectWeapon()
   print(_G.LogTag, "OnSelectWeapon", self.SelectActor, self.ControlEid)
-  if not (self.SelectActor and self.ControlEid) or self.SelectActor.Eid == self.ControlEid then
+  if not self.SelectActor or not self.SelectActor.Eid then
     return
   end
-  if 0 == self.ControlEid then
-    self.ControlEid = self.SelectActor.Eid
+  if self.SelectActor.Eid == self.ControlEid then
+    return
   end
-  Battle(self):GetEntity(self.ControlEid):SetWeaponLight(20)
-  DebugPrint("thy   test", self.WeaponEffectBox, self.ControlEid, self.WeaponEffectBox[self.ControlEid])
-  self.WeaponEffectBox[self.ControlEid]:PlayLeaveEffect()
+  local PrevEffectBox = self.WeaponEffectBox[self.ControlEid]
+  if PrevEffectBox then
+    PrevEffectBox:PlayLeaveEffect()
+  end
+  if 0 ~= self.ControlEid then
+    local PrevActor = Battle(self):GetEntity(self.ControlEid)
+    if PrevActor then
+      PrevActor:SetWeaponLight(20)
+    end
+  end
   self.ControlEid = self.SelectActor.Eid
   self.SelectActor:SetWeaponLight(100)
-  self.WeaponEffectBox[self.ControlEid]:PlaySelectEffect()
+  local EffectBox = self.WeaponEffectBox[self.ControlEid]
+  if EffectBox then
+    EffectBox:PlaySelectEffect()
+  end
   self.WidgetSwitcher:SetActiveWidgetIndex(0)
   local WeaponId = PickupUseComponent.ClientGetWeaponId.GetWeaponId(self.SelectActor.UnitId)
   local WeaponData = DataMgr.Weapon[WeaponId]

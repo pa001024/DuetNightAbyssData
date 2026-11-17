@@ -104,6 +104,114 @@ return ReadOnly("Music", {
     PathDes = "HomePianoAcc_101411",
     Resource = 3101411
   },
+  [101501] = {
+    Event = "event:/bgm/1_6/musicbox/0180_cs_intro_loop_ver",
+    MusicDes = "HomePianoDes_101501",
+    MusicId = 101501,
+    MusicName = "HomePianoName_101501",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101501
+  },
+  [101502] = {
+    Event = "event:/bgm/1_6/musicbox/0185_scene_aerkanuo_town",
+    MusicDes = "HomePianoDes_101502",
+    MusicId = 101502,
+    MusicName = "HomePianoName_101502",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101502
+  },
+  [101503] = {
+    Event = "event:/bgm/1_6/musicbox/0181_scene_aerkanuo_mountain",
+    MusicDes = "HomePianoDes_101503",
+    MusicId = 101503,
+    MusicName = "HomePianoName_101503",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101503
+  },
+  [101504] = {
+    Event = "event:/bgm/1_6/musicbox/0177_story_investigate",
+    MusicDes = "HomePianoDes_101504",
+    MusicId = 101504,
+    MusicName = "HomePianoName_101504",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101504
+  },
+  [101505] = {
+    Event = "event:/bgm/1_6/musicbox/0178_story_mysterious",
+    MusicDes = "HomePianoDes_101505",
+    MusicId = 101505,
+    MusicName = "HomePianoName_101505",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101505
+  },
+  [101506] = {
+    Event = "event:/bgm/1_6/musicbox/0176_story_horror",
+    MusicDes = "HomePianoDes_101506",
+    MusicId = 101506,
+    MusicName = "HomePianoName_101506",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101506
+  },
+  [101507] = {
+    Event = "event:/bgm/1_6/musicbox/0183_scene_park",
+    MusicDes = "HomePianoDes_101507",
+    MusicId = 101507,
+    MusicName = "HomePianoName_101507",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101507
+  },
+  [101508] = {
+    Event = "event:/bgm/1_6/musicbox/0192_boss_aida_stage_full",
+    MusicDes = "HomePianoDes_101508",
+    MusicId = 101508,
+    MusicName = "HomePianoName_101508",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101508
+  },
+  [101509] = {
+    Event = "event:/bgm/1_6/musicbox/0187_boss_fuerweisi",
+    MusicDes = "HomePianoDes_101509",
+    MusicId = 101509,
+    MusicName = "HomePianoName_101509",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101509
+  },
+  [101510] = {
+    Event = "event:/bgm/1_6/musicbox/0184_story_curse_echoes",
+    MusicDes = "HomePianoDes_101510",
+    MusicId = 101510,
+    MusicName = "HomePianoName_101510",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101510
+  },
+  [101511] = {
+    Event = "event:/bgm/1_6/musicbox/0193_story_regret",
+    MusicDes = "HomePianoDes_101511",
+    MusicId = 101511,
+    MusicName = "HomePianoName_101511",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101511
+  },
+  [101512] = {
+    Event = "event:/bgm/1_6/musicbox/0186_scene_aerkanuo_town_gentle_ver",
+    MusicDes = "HomePianoDes_101512",
+    MusicId = 101512,
+    MusicName = "HomePianoName_101512",
+    MusicScoreId = 1015,
+    PathDes = "HomePianoAcc_101501",
+    Resource = 3101512
+  },
   [1001001] = {
     Event = "event:/bgm/cbt01/musicbox/0015_login",
     MusicDes = "HomePianoDes_1001001",

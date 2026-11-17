@@ -1378,6 +1378,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupWeight = T.RT_6,
     MonsterGroupIds = {6001701}
   },
+  [6001702] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 6001702,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {6001702}
+  },
   [6002011] = {
     CloseGroupReplenish = true,
     GroupDetectDelayTime = 0,
@@ -1479,6 +1496,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupUnitSpawnCenterRange = T.RT_7,
     GroupWeight = T.RT_6,
     MonsterGroupIds = {6002701}
+  },
+  [6002702] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 6002702,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {6002702}
   },
   [6004013] = {
     CloseGroupReplenish = true,
@@ -2619,6 +2653,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupWeight = T.RT_6,
     MonsterGroupIds = {7018701}
   },
+  [7018702] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 7018702,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {7018702}
+  },
   [7019701] = {
     CloseGroupReplenish = true,
     GroupDetectDelayTime = 0,
@@ -2635,6 +2686,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupUnitSpawnCenterRange = T.RT_7,
     GroupWeight = T.RT_6,
     MonsterGroupIds = {7019701}
+  },
+  [7019702] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 7019702,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {7019702}
   },
   [8001011] = {
     CloseGroupReplenish = true,
@@ -3061,6 +3129,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupWeight = T.RT_6,
     MonsterGroupIds = {8002704}
   },
+  [8002705] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 8002705,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {8002705}
+  },
   [8003011] = {
     CloseGroupReplenish = true,
     GroupDetectDelayTime = 0,
@@ -3299,6 +3384,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupWeight = T.RT_6,
     MonsterGroupIds = {8003704}
   },
+  [8003705] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 8003705,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {8003705}
+  },
   [9001011] = {
     CloseGroupReplenish = true,
     GroupDetectDelayTime = 0,
@@ -3520,6 +3622,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupWeight = T.RT_6,
     MonsterGroupIds = {9001702}
   },
+  [9001703] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 9001703,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {9001703}
+  },
   [9002011] = {
     CloseGroupReplenish = true,
     GroupDetectDelayTime = 0,
@@ -3723,6 +3842,23 @@ return ReadOnly("MonsterGroupSpawn", {
     GroupUnitSpawnCenterRange = T.RT_7,
     GroupWeight = T.RT_6,
     MonsterGroupIds = {9002702}
+  },
+  [9002703] = {
+    CloseGroupReplenish = true,
+    GroupDetectDelayTime = 0,
+    GroupDetectTime = 0,
+    GroupInitUnitSpawnCenterRange = T.RT_4,
+    GroupLevel = T.RT_5,
+    GroupLimit = 60,
+    GroupNumber = T.RT_6,
+    GroupRadius = 300,
+    GroupRangeZ = 1500,
+    GroupReplenishInterval = 0,
+    GroupSpawnId = 9002703,
+    GroupThreshold = 10,
+    GroupUnitSpawnCenterRange = T.RT_7,
+    GroupWeight = T.RT_6,
+    MonsterGroupIds = {9002703}
   },
   [9007011] = {
     CloseGroupReplenish = true,

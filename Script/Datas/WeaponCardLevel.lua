@@ -190,6 +190,11 @@ return ReadOnly("WeaponCardLevel", {
     CollectRewardExp = 200,
     WeaponId = 20104
   },
+  [20105] = {
+    CardLevelMax = 5,
+    CollectRewardExp = 200,
+    WeaponId = 20105
+  },
   [20201] = {
     CardLevelMax = 5,
     CollectRewardExp = 200,
@@ -239,6 +244,11 @@ return ReadOnly("WeaponCardLevel", {
     CardLevelMax = 5,
     CollectRewardExp = 200,
     WeaponId = 20306
+  },
+  [20307] = {
+    CardLevelMax = 5,
+    CollectRewardExp = 200,
+    WeaponId = 20307
   },
   [20401] = {
     CardLevelMax = 5,

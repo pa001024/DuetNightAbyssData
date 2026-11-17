@@ -22,5 +22,23 @@ return ReadOnly("TempleEventType", {
     GUIPath = "/Game/UI/Texture/Dynamic/Atlas/Activity/Temple/Solo/T_Activity_Temple_Solo_IconType_02.T_Activity_Temple_Solo_IconType_02",
     TempleTypeId = 1080013,
     TempleTypeName = "UI_TempleEvent_ShiftShot"
+  },
+  [1080021] = {
+    EventId = 108002,
+    GUIPath = "/Game/UI/Texture/Dynamic/Atlas/Activity/Temple/Solo/T_Activity_Temple_Solo_IconType_03.T_Activity_Temple_Solo_IconType_03",
+    TempleTypeId = 1080021,
+    TempleTypeName = "UI_TempleEvent_Ball"
+  },
+  [1080022] = {
+    EventId = 108002,
+    GUIPath = "/Game/UI/Texture/Dynamic/Atlas/Activity/Temple/Solo/T_Activity_Temple_Solo_IconType_01.T_Activity_Temple_Solo_IconType_01",
+    TempleTypeId = 1080022,
+    TempleTypeName = "UI_TempleEvent_Shot"
+  },
+  [1080023] = {
+    EventId = 108002,
+    GUIPath = "/Game/UI/Texture/Dynamic/Atlas/Activity/Temple/Solo/T_Activity_Temple_Solo_IconType_02.T_Activity_Temple_Solo_IconType_02",
+    TempleTypeId = 1080023,
+    TempleTypeName = "UI_TempleEvent_ShiftShot"
   }
 })

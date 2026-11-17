@@ -2828,7 +2828,7 @@ return ReadOnly("CommonPopupUIContext", {
   [100378] = {
     Id = 100378,
     NoButtonText = "UI_PATCH_CANCEL",
-    PopoverText = "UI_AppearanceCollect_ConfirmUnlock2",
+    PopoverText = "UI_AppearanceCollect_ConfirmUnlock",
     Style = "ShortTextDefault",
     Title = "UI_COMMONPOP_TITLE_100010",
     YesButtonText = "UI_PATCH_ENSURE"
@@ -2874,7 +2874,7 @@ return ReadOnly("CommonPopupUIContext", {
   [100384] = {
     Id = 100384,
     NoButtonText = "UI_PATCH_CANCEL",
-    Style = "WBP_Guild_Construct_BuyPart",
+    Style = "ShortTextDefault",
     TabCoin = {4005},
     Title = "UI_BuyComponent",
     YesButtonText = "UI_SHOP_PURCHASE"
@@ -2882,7 +2882,7 @@ return ReadOnly("CommonPopupUIContext", {
   [100385] = {
     Id = 100385,
     NoButtonText = "UI_PATCH_CANCEL",
-    Style = "WBP_Guild_Construct_ExchangePart",
+    Style = "ShortTextDefault",
     TabCoin = {4005, 99},
     Tip = T.RT_10,
     Title = "UI_ExchangeGuildFunds",
@@ -3360,6 +3360,120 @@ return ReadOnly("CommonPopupUIContext", {
   [100444] = {
     Id = 100444,
     ShowQuitTip = 1,
-    Style = "D4SeasonQuest_BuffDialog"
+    Style = "DNASeasonQuest_BuffDialog"
+  },
+  [100445] = {
+    Id = 100445,
+    ShowQuitTip = 1,
+    Style = "Season_TalentTree_Dialog_Experience",
+    Title = "UI_Title_SeasonExpSource"
+  },
+  [100446] = {
+    Id = 100446,
+    ShowQuitTip = 1,
+    Style = "Season_TalentTree_Dialog_Detail",
+    Title = "UI_Title_SeasonLevelBuff"
+  },
+  [100447] = {
+    HintText = "UI_Pet_Decompose_NotToday",
+    Id = 100447,
+    NoButtonText = "UI_PATCH_CANCEL",
+    PopoverText = "UI_PopUp_NestBoss_NoKeys",
+    Style = "CheckDefault",
+    Title = "UI_PopUpTitle_NestBoss_NoKeys",
+    YesButtonText = "UI_PATCH_ENSURE"
+  },
+  [100448] = {
+    Id = 100448,
+    NoButtonText = "UI_PATCH_CANCEL",
+    PopoverText = "UI_PopUp_TempBag_Full_Popup",
+    Style = "AlertDefault",
+    Tip = {
+      [1] = "UI_Warning_TempBag_Full"
+    },
+    Title = "UI_PopUpTitle_TempBag_Full",
+    YesButtonText = "UI_PATCH_ENSURE"
+  },
+  [100449] = {
+    Id = 100449,
+    ShowQuitTip = 1,
+    Style = "Ranking_Dialog_Grouping",
+    Title = "UI_Rift_GroupDetailTitle"
+  },
+  [100450] = {
+    Id = 100450,
+    ShowQuitTip = 1,
+    Style = "Ranking_Dialog_PlayerTeam",
+    Title = "UI_Rift_TeamDetailTitle"
+  },
+  [100451] = {
+    Id = 100451,
+    ShowQuitTip = 1,
+    Style = "Season_Bag_Dialog_Attribute",
+    Title = "UI_Title_SeasonBagAttribute"
+  },
+  [100452] = {
+    Id = 100452,
+    ShowQuitTip = 1,
+    Style = "Season_Bag_Dialog_PhantomAttribute",
+    Title = "UI_Title_SeasonBagPhantomAttribute"
+  },
+  [100453] = {
+    Id = 100453,
+    ShowQuitTip = 1,
+    Style = "Season_Bag_Dialog_SelectEntry_02",
+    Title = "UI_EquipCraft_EnchantSelectAffixTitle"
+  },
+  [100454] = {
+    Id = 100454,
+    NotShowCloseButton = 1,
+    ShowQuitTip = 1,
+    Style = "Season_Bag_DialogReplaceEntry",
+    Title = "UI_EquipCraft_EnchantTitle"
+  },
+  [100455] = {
+    Id = 100455,
+    ShowQuitTip = 1,
+    Style = "Season_Bag_Dialog_SelectEntry_01",
+    Title = "UI_EquipCraft_TemperTitle"
+  },
+  [100456] = {
+    Id = 100456,
+    NoButtonText = "UI_PATCH_CANCEL",
+    PopoverText = "UI_EquipCraft_EnchantConfirmPrompt",
+    Style = "ShortTextDefault",
+    Title = "UI_COMMONPOP_TITLE_100010",
+    YesButtonText = "UI_PATCH_ENSURE"
+  },
+  [100457] = {
+    Id = 100457,
+    NoButtonText = "UI_PATCH_CANCEL",
+    PopoverText = "UI_EquipCraft_RecycleConfirm",
+    Style = "WeaponResolveDialog",
+    Title = "UI_EquipCraft_RecycleTitle",
+    YesButtonText = "UI_EquipCraft_RecycleConfirm"
+  },
+  [100458] = {
+    Id = 100458,
+    PopoverText = "UI_Rift_RankRewardPreviewDesc",
+    ShowQuitTip = 1,
+    Style = "Ranking_RewardPreview",
+    Tip = {
+      [1] = "UI_Rift_RankRewardMailTip"
+    },
+    Title = "UI_GameEvent_StarterQuest_RewardPreview"
+  },
+  [100459] = {
+    Id = 100459,
+    ShowQuitTip = 1,
+    Style = "Season_Bag_Dialog_Temporary",
+    Title = "UI_SeasonBag_Temporary",
+    YesButtonText = "UI_SeasonBag_TakeAll"
+  },
+  [100460] = {
+    Id = 100460,
+    ShowQuitTip = 1,
+    Style = "Season_Bag_Dialog_Material",
+    Title = "UI_SeasonBag_Material"
   }
 })

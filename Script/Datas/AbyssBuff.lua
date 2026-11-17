@@ -18,20 +18,38 @@ T.RT_4 = {
   [2] = "$#Buff[2012112].AddAttrs[2].Value*100$%"
 }
 T.RT_5 = {
+  [1] = "$#GlobalPassiveData[13221].Vars.HitCount$",
+  [2] = "$#Buff[2013221].AddAttrs[1].Rate*100$%",
+  [3] = "$#GlobalPassiveData[13221].Vars.LastTime$",
+  [4] = "$#Buff[2013221].MaxLayer$"
+}
+T.RT_6 = {
+  [1] = "$#GlobalPassiveData[16121].Vars.HitCount$",
+  [2] = "$#Buff[2016121].AddAttrs[1].Value*100$%",
+  [3] = "$#GlobalPassiveData[16121].Vars.LastTime$",
+  [4] = "$#Buff[2016121].MaxLayer$"
+}
+T.RT_7 = {
+  [1] = "$#GlobalPassiveData[20304].Vars.SpCost$",
+  [2] = "$(#Buff[2010304].AddAttrs[1].Rate)*100$%",
+  [3] = "$#GlobalPassiveData[20304].Vars.LastTime$",
+  [4] = "$#Buff[2010304].MaxLayer$"
+}
+T.RT_8 = {
   [1] = "$(#Buff[2010201].MaxLayer)*(#Buff[2010201].BuffDamagedRate.Value)*-100$%",
   [2] = "$(#Buff[2010201].BuffDamagedRate.Value)*-100$%"
 }
-T.RT_6 = {2010201}
-T.RT_7 = {
-  BuffList = T.RT_6
+T.RT_9 = {2010201}
+T.RT_10 = {
+  BuffList = T.RT_9
 }
-T.RT_8 = {80}
-T.RT_9 = {40}
-T.RT_10 = {20}
-T.RT_11 = {1}
-T.RT_12 = {2010212}
-T.RT_13 = {
-  BuffList = T.RT_12
+T.RT_11 = {80}
+T.RT_12 = {40}
+T.RT_13 = {20}
+T.RT_14 = {1}
+T.RT_15 = {2010212}
+T.RT_16 = {
+  BuffList = T.RT_15
 }
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
@@ -55,14 +73,14 @@ return ReadOnly("AbyssBuff", {
     AbyssBuffDes = "Buff_Content_201",
     AbyssBuffID = 20,
     AbyssBuffName = "Buff_Title_201",
-    AbyssBuffParameter = T.RT_5,
+    AbyssBuffParameter = T.RT_8,
     AbyssBuffType = 2,
     BuffLockToast = "Abyss_NormalBuffLockToast_1",
     GlobalPassiveId = 20201,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_7,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_10,
+    MonsterBuffLayer = T.RT_11
   },
   [30] = {
     AbyssBuffDes = "Buff_Content_30",
@@ -136,14 +154,14 @@ return ReadOnly("AbyssBuff", {
     AbyssBuffDes = "Buff_Content_201",
     AbyssBuffID = 201,
     AbyssBuffName = "Buff_Title_201",
-    AbyssBuffParameter = T.RT_5,
+    AbyssBuffParameter = T.RT_8,
     AbyssBuffType = 2,
     BuffLockToast = "Abyss_InfiniteLockToast_1",
     GlobalPassiveId = 20201,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_7,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_10,
+    MonsterBuffLayer = T.RT_11
   },
   [202] = {
     AbyssBuffDes = "Buff_Content_202",
@@ -161,7 +179,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010202}
     },
-    MonsterBuffLayer = T.RT_9
+    MonsterBuffLayer = T.RT_12
   },
   [203] = {
     AbyssBuffDes = "Buff_Content_203",
@@ -179,7 +197,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010203}
     },
-    MonsterBuffLayer = T.RT_9
+    MonsterBuffLayer = T.RT_12
   },
   [204] = {
     AbyssBuffDes = "Buff_Content_204",
@@ -197,7 +215,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010204}
     },
-    MonsterBuffLayer = T.RT_9
+    MonsterBuffLayer = T.RT_12
   },
   [205] = {
     AbyssBuffDes = "Buff_Content_205",
@@ -215,7 +233,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010205}
     },
-    MonsterBuffLayer = T.RT_10
+    MonsterBuffLayer = T.RT_13
   },
   [206] = {
     AbyssBuffDes = "Buff_Content_206",
@@ -251,7 +269,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010207}
     },
-    MonsterBuffLayer = T.RT_10
+    MonsterBuffLayer = T.RT_13
   },
   [211] = {
     AbyssBuffDes = "Buff_Content_211",
@@ -266,7 +284,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010211}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [212] = {
     AbyssBuffDes = "Buff_Content_212",
@@ -282,8 +300,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20002,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [213] = {
     AbyssBuffDes = "Buff_Content_213",
@@ -299,8 +317,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20003,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [214] = {
     AbyssBuffDes = "Buff_Content_214",
@@ -316,8 +334,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20004,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [215] = {
     AbyssBuffDes = "Buff_Content_215",
@@ -333,8 +351,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20005,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [216] = {
     AbyssBuffDes = "Buff_Content_216",
@@ -350,8 +368,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20006,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [217] = {
     AbyssBuffDes = "Buff_Content_217",
@@ -367,8 +385,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20007,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [218] = {
     AbyssBuffDes = "Buff_Content_218",
@@ -384,8 +402,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20008,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [219] = {
     AbyssBuffDes = "Buff_Content_219",
@@ -401,8 +419,8 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 20009,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Mon_Survive02.T_Abyss_Buff_Mon_Survive02",
-    MonsterBuff = T.RT_13,
-    MonsterBuffLayer = T.RT_8
+    MonsterBuff = T.RT_16,
+    MonsterBuffLayer = T.RT_11
   },
   [301] = {
     AbyssBuffDes = "Buff_Content_301",
@@ -450,12 +468,7 @@ return ReadOnly("AbyssBuff", {
     AbyssBuffDes = "Buff_Content_304",
     AbyssBuffID = 304,
     AbyssBuffName = "Buff_Title_304",
-    AbyssBuffParameter = {
-      [1] = "$#GlobalPassiveData[20304].Vars.SpCost$",
-      [2] = "$(#Buff[2010304].AddAttrs[1].Rate)*100$%",
-      [3] = "$#GlobalPassiveData[20304].Vars.LastTime$",
-      [4] = "$#Buff[2010304].MaxLayer$"
-    },
+    AbyssBuffParameter = T.RT_7,
     AbyssBuffType = 1,
     BuffLockToast = "Abyss_InfiniteLockToast_1",
     GlobalPassiveId = 20304,
@@ -488,7 +501,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010402}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [511] = {
     AbyssBuffDes = "Buff_Content_511",
@@ -531,7 +544,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010005}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [920] = {
     AbyssBuffDes = "Buff_Content_920",
@@ -542,7 +555,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010020}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [925] = {
     AbyssBuffDes = "Buff_Content_925",
@@ -553,7 +566,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010025}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [934] = {
     AbyssBuffDes = "Buff_Content_934",
@@ -564,7 +577,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010034}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [935] = {
     AbyssBuffDes = "Buff_Content_935",
@@ -575,7 +588,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010035}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [940] = {
     AbyssBuffDes = "Buff_Content_940",
@@ -586,7 +599,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010040}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [951] = {
     AbyssBuffDes = "Buff_Content_951",
@@ -597,7 +610,7 @@ return ReadOnly("AbyssBuff", {
     MonsterBuff = {
       BuffList = {2010051}
     },
-    MonsterBuffLayer = T.RT_11
+    MonsterBuffLayer = T.RT_14
   },
   [11111] = {
     AbyssBuffDes = "Buff_Content_11111",
@@ -878,12 +891,7 @@ return ReadOnly("AbyssBuff", {
     AbyssBuffDes = "Buff_Content_301",
     AbyssBuffID = 13221,
     AbyssBuffName = "Buff_Title_301",
-    AbyssBuffParameter = {
-      [1] = "$#GlobalPassiveData[13221].Vars.HitCount$",
-      [2] = "$#Buff[2013221].AddAttrs[1].Rate*100$%",
-      [3] = "$#GlobalPassiveData[13221].Vars.LastTime$",
-      [4] = "$#Buff[2013221].MaxLayer$"
-    },
+    AbyssBuffParameter = T.RT_5,
     AbyssBuffType = 1,
     BuffLockToast = "Abyss_InfiniteLockToast_1",
     GlobalPassiveId = 13221,
@@ -1057,12 +1065,7 @@ return ReadOnly("AbyssBuff", {
     AbyssBuffDes = "Buff_Content_16121",
     AbyssBuffID = 16121,
     AbyssBuffName = "Buff_Title_12221",
-    AbyssBuffParameter = {
-      [1] = "$#GlobalPassiveData[16121].Vars.HitCount$",
-      [2] = "$#Buff[2016121].AddAttrs[1].Value*100$%",
-      [3] = "$#GlobalPassiveData[16121].Vars.LastTime$",
-      [4] = "$#Buff[2016121].MaxLayer$"
-    },
+    AbyssBuffParameter = T.RT_6,
     AbyssBuffType = 1,
     BuffLockToast = "Abyss_InfiniteLockToast_1",
     GlobalPassiveId = 16121,
@@ -1189,5 +1192,63 @@ return ReadOnly("AbyssBuff", {
     GlobalPassiveId = 17231,
     GlobalPassiveLv = 1,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Exchange.T_Abyss_Buff_Exchange"
+  },
+  [18111] = {
+    AbyssBuffDes = "Buff_Content_304",
+    AbyssBuffID = 18111,
+    AbyssBuffName = "Buff_Title_304",
+    AbyssBuffParameter = T.RT_7,
+    AbyssBuffType = 1,
+    BuffLockToast = "Abyss_InfiniteLockToast_1",
+    GlobalPassiveId = 20304,
+    GlobalPassiveLv = 1,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Skill.T_Abyss_Buff_Skill"
+  },
+  [18121] = {
+    AbyssBuffDes = "Buff_Content_16121",
+    AbyssBuffID = 18121,
+    AbyssBuffName = "Buff_Title_12221",
+    AbyssBuffParameter = T.RT_6,
+    AbyssBuffType = 1,
+    BuffLockToast = "Abyss_InfiniteLockToast_1",
+    GlobalPassiveId = 16121,
+    GlobalPassiveLv = 1,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Skill.T_Abyss_Buff_Skill"
+  },
+  [18131] = {
+    AbyssBuffDes = "Buff_Content_13222",
+    AbyssBuffID = 18131,
+    AbyssBuffName = "Buff_Title_13222",
+    AbyssBuffParameter = T.RT_3,
+    AbyssBuffType = 2,
+    BuffLockToast = "Abyss_InfiniteLockToast_1",
+    GlobalPassiveId = 13222,
+    GlobalPassiveLv = 1,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Exchange.T_Abyss_Buff_Exchange"
+  },
+  [18211] = {
+    AbyssBuffDes = "Buff_Content_301",
+    AbyssBuffID = 18211,
+    AbyssBuffName = "Buff_Title_301",
+    AbyssBuffParameter = T.RT_5,
+    AbyssBuffType = 1,
+    BuffLockToast = "Abyss_InfiniteLockToast_1",
+    GlobalPassiveId = 13221,
+    GlobalPassiveLv = 1,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Skill.T_Abyss_Buff_Skill"
+  },
+  [18221] = {
+    AbyssBuffDes = "Buff_Content_305",
+    AbyssBuffID = 18221,
+    AbyssBuffName = "Buff_Title_303",
+    AbyssBuffParameter = {
+      [1] = "$#GlobalPassiveData[20305].Vars.DmgRate*100$%",
+      [2] = "$#GlobalPassiveData[20305].Vars.Max$"
+    },
+    AbyssBuffType = 1,
+    BuffLockToast = "Abyss_InfiniteLockToast_1",
+    GlobalPassiveId = 20305,
+    GlobalPassiveLv = 1,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Abyss/T_Abyss_Buff_Common.T_Abyss_Buff_Common"
   }
 })

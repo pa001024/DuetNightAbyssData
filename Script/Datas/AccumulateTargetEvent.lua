@@ -81,5 +81,15 @@ return ReadOnly("AccumulateTargetEvent", {
     MaxProgressType = "Day",
     QuestPhaseId = 1206,
     TargetDes = "Event_TargetDes_112001"
+  },
+  [112007] = {
+    EventId = 112007,
+    JumpUIId = 70,
+    JumpUnlockCondition = 112005,
+    JumpUnlockTips = "Event_JumpUnlock_112005",
+    MaxProgressNum = T.RT_1,
+    MaxProgressType = "Day",
+    QuestPhaseId = 1207,
+    TargetDes = "Event_TargetDes_112001"
   }
 })

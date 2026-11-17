@@ -3,6 +3,7 @@ local M = Class()
 
 function M:InitEnterDungeon(Params)
   Params = Params or {}
+  self.EnterDungeonApi = Params.EnterApi or self.EnterDungeonApi or "Dungeon"
   TeamController:RegisterEvent(self, function(self, EventId, ...)
     if EventId == TeamCommon.EventId.TeamOnInit or EventId == TeamCommon.EventId.TeamLeave or EventId == TeamCommon.EventId.TeamOnChangeLeader then
       self:RefreshTeamEntryBtnState()
@@ -77,6 +78,14 @@ function M:DeinitEnterDungeon()
   self:RemoveDispatcher(EventID.TeamMatchTimingEnd)
 end
 
+function M:GetEnterDungeonApi()
+  return self.EnterDungeonApi or "Dungeon"
+end
+
+function M:IsRiftEnterDungeon()
+  return self:GetEnterDungeonApi() == "Rift"
+end
+
 function M:EnsureOptionalPatchDownloaded(DungeonId)
   local DungeonId = DungeonId or self.CurSelectedDungeonId
   if not DungeonId then
@@ -99,6 +108,14 @@ function M:EnsureOptionalPatchDownloaded(DungeonId)
 end
 
 function M:CheckDungeonCondition(DungeonId)
+  if self:IsRiftEnterDungeon() then
+    local FloorId = self.CurSelectedFloorId
+    if not (FloorId and DataMgr.RiftFloor) or not DataMgr.RiftFloor[FloorId] then
+      DebugPrint("[TeamEnter] CheckDungeonCondition invalid RiftFloor:", FloorId)
+      return false
+    end
+    return true
+  end
   if not DungeonId or not DataMgr.Dungeon[DungeonId] then
     DebugPrint("[TeamEnter] CheckDungeonCondition invalid DungeonId:", DungeonId)
     return false
@@ -127,7 +144,7 @@ end
 
 function M:OnClickSolo(DungeonId)
   local DungeonId = DungeonId or self.CurSelectedDungeonId
-  if not DungeonId then
+  if not DungeonId and not self:IsRiftEnterDungeon() then
     DebugPrint("[TeamEnter] CurSelectedDungeonId is nil")
     return
   end
@@ -149,7 +166,7 @@ end
 
 function M:OnClickMulti(DungeonId)
   local DungeonId = DungeonId or self.CurSelectedDungeonId
-  if not DungeonId then
+  if not DungeonId and not self:IsRiftEnterDungeon() then
     DebugPrint("[TeamEnter] CurSelectedDungeonId is nil")
     return
   end
@@ -174,7 +191,7 @@ end
 
 function M:EnterStandalone(DungeonId, TicketId)
   local DungeonId = DungeonId or self.CurSelectedDungeonId
-  if not DungeonId then
+  if not DungeonId and not self:IsRiftEnterDungeon() then
     DebugPrint("[TeamEnter] CurSelectedDungeonId is nil")
     return
   end
@@ -195,11 +212,18 @@ function M:EnterStandalone(DungeonId, TicketId)
       end
     end)
   else
+    if self:IsRiftEnterDungeon() then
+      DebugPrint("[TeamEnter] EnterStandalone without Avatar, skip local travel. FloorId:", self.CurSelectedFloorId)
+      return
+    end
     WorldTravelSubsystem(self):ChangeDungeonByDungeonId(DungeonId, CommonConst.DungeonNetMode.Standalone)
   end
 end
 
 function M:OnStandaloneEnterFailed()
+end
+
+function M:OnEnterDungeonSuccess(RetCode, ...)
 end
 
 function M:OnPreEnterDungeonCheck(DungeonId, bIsSolo, continueCallback)
@@ -226,7 +250,7 @@ function M:ExecuteEnterLogic(DungeonId, Avatar, bIsSolo)
         self:BlockAllUIInput(false)
         local bCanEnter = self:HandleEnterDungeonRetCode(RetCode, ...)
         if bCanEnter then
-          UIManager(self):LoadUINew("DungeonMatchTimingBar", DungeonId, Const.DUNGEON_MATCH_BAR_STATE.SPONSOR_WAITING_CONFIRM, false)
+          self:TryLoadDungeonMatchTimingBar(DungeonId, Const.DUNGEON_MATCH_BAR_STATE.SPONSOR_WAITING_CONFIRM, false)
         end
       end)
       self:RefreshTeamEntryBtnState()
@@ -290,12 +314,38 @@ end
 function M:TryEnterDungeon(Avatar, DungeonId, DungeonNetMode, OtherCallback, TicketId, CustomParams)
   if self:DoCheckCanEnterDungeon(Avatar, DungeonId) then
     self:BlockAllUIInput(true)
-    DebugPrint("[TeamEnter] TryEnterDungeon ", Avatar, DungeonId, DungeonNetMode, OtherCallback, TicketId)
-    Avatar:EnterDungeon(DungeonId, DungeonNetMode, OtherCallback, TicketId, self:GetEnterDungeonSquadId(), CustomParams)
+    local EnterCustomParams = CustomParams or self:GetEnterDungeonCustomParams()
+    DebugPrint("[TeamEnter] TryEnterDungeon ", Avatar, DungeonId, DungeonNetMode, OtherCallback, TicketId, self:GetEnterDungeonApi(), self.CurSelectedFloorId, self:GetEnterDungeonSquadId())
+    self:SubmitEnterDungeonRequest(Avatar, DungeonId, DungeonNetMode, OtherCallback, TicketId, EnterCustomParams)
   else
     self:ResetTeamPressed()
     self:BlockAllUIInput(false)
   end
+end
+
+function M:SubmitEnterDungeonRequest(Avatar, DungeonId, DungeonNetMode, OtherCallback, TicketId, CustomParams)
+  if self:IsRiftEnterDungeon() then
+    Avatar:EnterRiftDungeon(self.CurSelectedFloorId, OtherCallback, self:GetEnterDungeonSquadId(), CustomParams)
+    return
+  end
+  Avatar:EnterDungeon(DungeonId, DungeonNetMode, OtherCallback, TicketId, self:GetEnterDungeonSquadId(), CustomParams)
+end
+
+function M:TryLoadDungeonMatchTimingBar(DungeonId, EnterState, bIsMatch)
+  if self:IsRiftEnterDungeon() then
+    DebugPrint("[TeamEnter] skip DungeonMatchTimingBar for Rift. FloorId:", self.CurSelectedFloorId)
+    return
+  end
+  UIManager(self):LoadUINew("DungeonMatchTimingBar", DungeonId, EnterState, bIsMatch)
+end
+
+function M:GetEnterDungeonCustomParams()
+  if self.CurSelectedFloorId == nil then
+    return nil
+  end
+  return {
+    FloorId = self.CurSelectedFloorId
+  }
 end
 
 function M:TryEnterMultiDungeon(Avatar, DungeonId, TicketId, OnEntered)
@@ -306,11 +356,8 @@ function M:TryEnterMultiDungeon(Avatar, DungeonId, TicketId, OnEntered)
     self:BlockAllUIInput(false)
     if bCanEnter then
       local bIsInTeam = Avatar:IsInTeam()
-      if bIsInTeam then
-        UIManager(self):LoadUINew("DungeonMatchTimingBar", DungeonId, Const.DUNGEON_MATCH_BAR_STATE.SPONSOR_WAITING_CONFIRM, true)
-      else
-        UIManager(self):LoadUINew("DungeonMatchTimingBar", DungeonId, Const.DUNGEON_MATCH_BAR_STATE.WAITING_MATCHING_WITH_CANCEL, true)
-      end
+      local EnterState = bIsInTeam and Const.DUNGEON_MATCH_BAR_STATE.SPONSOR_WAITING_CONFIRM or Const.DUNGEON_MATCH_BAR_STATE.WAITING_MATCHING_WITH_CANCEL
+      self:TryLoadDungeonMatchTimingBar(DungeonId, EnterState, true)
     end
     if OnEntered then
       OnEntered(bCanEnter)
@@ -321,6 +368,7 @@ end
 function M:HandleEnterDungeonRetCode(RetCode, ...)
   DebugPrint("[TeamEnter] EnterDungeonCallback RetCode", RetCode)
   if RetCode == ErrorCode.RET_SUCCESS then
+    self:OnEnterDungeonSuccess(RetCode, ...)
     return true
   else
     if RetCode == ErrorCode.RET_DUNGEON_MAX_PLAYERS then

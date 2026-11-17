@@ -98,6 +98,7 @@ function M:OnUpdateSubUIViewStyle(IsUseGamePad, bIsWithButton)
     self.TryOutChar_Title.WS_DetailImg:SetActiveWidgetIndex(1)
     self.TryOutSkin_Title.WS_DetailImg:SetActiveWidgetIndex(1)
     self.Btn_Buy.Key_Shop:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+    self.Btn_Gacha.Key_Shop:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     if self.ActivityTryOutAvatarNeedWidget then
       self.ActivityTryOutAvatarNeedWidget.Key_Click:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     end
@@ -108,20 +109,19 @@ function M:OnUpdateSubUIViewStyle(IsUseGamePad, bIsWithButton)
     self.TryOutChar_Title.WS_DetailImg:SetActiveWidgetIndex(0)
     self.TryOutSkin_Title.WS_DetailImg:SetActiveWidgetIndex(0)
     self.Btn_Buy.Key_Shop:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    self.Btn_Gacha.Key_Shop:SetVisibility(UIConst.VisibilityOp.Collapsed)
     if self.ActivityTryOutAvatarNeedWidget then
       self.ActivityTryOutAvatarNeedWidget.Key_Click:SetVisibility(UIConst.VisibilityOp.Collapsed)
     end
   end
   if bIsWithButton then
     if IsUseGamePad then
-      self.Btn_Gacha:SetGamepadIconVisibility(true)
       self.Btn_Goto:SetGamepadIconVisibility(true)
       self.Btn_Reward:SetGamePadIconVisible(true)
       if self.ActivityTryOutAvatarNeedWidget then
         self.ActivityTryOutAvatarNeedWidget.Key_Click:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
       end
     else
-      self.Btn_Gacha:SetGamepadIconVisibility(false)
       self.Btn_Goto:SetGamepadIconVisibility(false)
       self.Btn_Reward:SetGamePadIconVisible(false)
       if self.ActivityTryOutAvatarNeedWidget then

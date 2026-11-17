@@ -506,6 +506,42 @@ function M:GetItemTransformEditRange(SlotIndex, SceneId, CurrentTranslation)
   }
 end
 
+local function ClampCameraAxis(Value, MinValue, MaxValue)
+  if nil ~= MinValue then
+    Value = math.max(MinValue, Value)
+  end
+  if nil ~= MaxValue then
+    Value = math.min(MaxValue, Value)
+  end
+  return Value
+end
+
+local function ClampDraftCameraToLimit(Camera)
+  local LimitConfig = Camera and Camera.LimitConfig
+  local LocalPosition = Camera and Camera.LocalPosition
+  if type(LimitConfig) ~= "table" or type(LocalPosition) ~= "table" then
+    return
+  end
+  LocalPosition.X = ClampCameraAxis(LocalPosition.X or 0, LimitConfig.DistanceMin, LimitConfig.DistanceMax)
+  LocalPosition.Y = ClampCameraAxis(LocalPosition.Y or 0, LimitConfig.HorizontalMin, LimitConfig.HorizontalMax)
+  LocalPosition.Z = ClampCameraAxis(LocalPosition.Z or 0, LimitConfig.VerticalMin, LimitConfig.VerticalMax)
+  Camera.Distance = LocalPosition.X or 0
+  Camera.Offset = {
+    Horizontal = LocalPosition.Y or 0,
+    Vertical = LocalPosition.Z or 0
+  }
+  local LocalRotation = Camera.LocalRotation
+  if type(LocalRotation) ~= "table" then
+    return
+  end
+  LocalRotation.Pitch = ClampCameraAxis(LocalRotation.Pitch or 0, LimitConfig.PitchMin, LimitConfig.PitchMax)
+  LocalRotation.Yaw = ClampCameraAxis(LocalRotation.Yaw or 0, LimitConfig.YawMin, LimitConfig.YawMax)
+  Camera.Rotation = {
+    Pitch = LocalRotation.Pitch or 0,
+    Yaw = LocalRotation.Yaw or 0
+  }
+end
+
 function M:ApplySceneDefaults(Draft, ForceRefreshCameraLimit, SceneIdOverride)
   if type(Draft) ~= "table" then
     return
@@ -551,6 +587,7 @@ function M:ApplySceneDefaults(Draft, ForceRefreshCameraLimit, SceneIdOverride)
   end
   if ForceRefreshCameraLimit or nil == Draft.Camera.LimitConfig then
     Draft.Camera.LimitConfig = self:GetSceneCameraLimitConfig(Draft.Scene.SceneId)
+    ClampDraftCameraToLimit(Draft.Camera)
   end
 end
 

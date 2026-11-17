@@ -182,5 +182,16 @@ return ReadOnly("DailyLogin", {
     EventReward = T.RT_2,
     LoginDuration = 5,
     RewardBannerBP = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/WarmUp/Splise/WBP_Activity_WarmUp_Splise_Item.WBP_Activity_WarmUp_Splise_Item'"
+  },
+  [101022] = {
+    EventId = 101022,
+    EventReward = T.RT_1,
+    LoginDuration = 7,
+    RewardBannerBP = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/SevenDay/Kajia/WBP_Activity_SevenDayItems_Kajia.WBP_Activity_SevenDayItems_Kajia'"
+  },
+  [101023] = {
+    EventId = 101023,
+    EventReward = T.RT_2,
+    LoginDuration = 5
   }
 })

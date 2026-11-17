@@ -96,6 +96,19 @@
     ]
   },
   {
+    "RaidBuffID": 18,
+    "RaidBuffDes": "Lorsque le Tir multiple de l’arme à distance d’un personnage dépasse 1, chaque tranche de 0.4 au-delà de ce seuil augmente la Pénétration de tous les attributs de 5%, jusqu’à 50%.\nLorsque le personnage applique un Désordre correspondant à son attribut, il obtient 1 cumul d’un effet permettant aux Dégâts de compétence qu’il inflige d’ignorer 5% de la Défense de la cible pendant 6 s, jusqu’à 6 cumuls.",
+    "RaidBuffParameter": [
+      "1",
+      "0.4",
+      "5%",
+      "50%",
+      "5%",
+      "6",
+      "6"
+    ]
+  },
+  {
     "RaidBuffID": 1001,
     "RaidBuffDes": "Chaque fois que la posture d’une menace majeure est brisée, les dégâts qu’elle subit en état de faiblesse augmentent de 75%. Cependant, sa posture maximale augmente de 30% et les dégâts qu’elle inflige augmentent de 50%.",
     "RaidBuffParameter": [

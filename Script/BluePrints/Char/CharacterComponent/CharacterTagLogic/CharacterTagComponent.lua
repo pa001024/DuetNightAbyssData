@@ -1,7 +1,4 @@
 require("UnLua")
-local CharacterFSM = require("BluePrints.Char.CharacterComponent.CharacterTagLogic.CharacterFSM")
-local PlayerTagRule = require("BluePrints.Char.CharacterComponent.CharacterTagLogic.PlayerCharacterTagRule")
-local MonsterTagRule = require("BluePrints.Char.CharacterComponent.CharacterTagLogic.MonsterCharacterTagRule")
 local Component = {}
 
 function Component:ApplyLeaveCharacterTag(OldTag, NewTag)

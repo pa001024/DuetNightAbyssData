@@ -4,6 +4,10 @@ local UIUtils = require("Utils.UIUtils")
 local M = {}
 
 function M:Construct()
+  if self.PetExpandSortState then
+    self:UpdatePetExpandSortLayer(false)
+  end
+  self.PetExpandSortState = nil
   self.CharFilterTags, self.CharFilterNames = UIUtils.GetAllElementTypes()
   self.CharFilterIcons = {}
   for key, Tag in pairs(self.CharFilterTags) do
@@ -77,7 +81,8 @@ function M:InitUIInfo()
   }
   self.ResourcePetOrderByDisplayNames = {
     "UI_RARITY_NAME",
-    "Pet_Affix_Type"
+    "Pet_Affix_Type",
+    "Pet_Affix"
   }
   self.CharOrderByAttrNames = self.CommonOrderByAttrNames
   self.MeleeOrderByAttrNames = self.CommonOrderByAttrNames
@@ -186,6 +191,76 @@ function M:SetReceivedEvent(IsReceive)
   self.ComponentReceivedEvent.SelectRoleListItem = IsReceive
 end
 
+function M:UpdatePetExpandSortLayer(bPet)
+  local Listing = self.Selective_Listing
+  local SortPanel = Listing.Panel_Sort
+  local State = self.PetExpandSortState
+  if not bPet then
+    if not State then
+      return
+    end
+    local ListSlot = State.Parent.Slot
+    local Offsets = ListSlot:GetOffsets()
+    Offsets.Bottom = State.Bottom
+    ListSlot:SetOffsets(Offsets)
+    SortPanel:RemoveFromParent()
+    local Slot = State.Parent:AddChildToVerticalBox(SortPanel)
+    local Size = FSlateChildSize()
+    Size.Value, Size.SizeRule = State.SizeValue, State.SizeRule
+    Slot:SetSize(Size)
+    local Padding = FMargin()
+    Padding.Left, Padding.Top, Padding.Right, Padding.Bottom = State.Left, State.Top, State.Right, State.PaddingBottom
+    Slot:SetPadding(Padding)
+    Slot:SetHorizontalAlignment(State.HorizontalAlignment)
+    Slot:SetVerticalAlignment(State.VerticalAlignment)
+    self.PetExpandSortState = nil
+    return
+  end
+  if State then
+    return
+  end
+  local Parent = SortPanel:GetParent()
+  if not Parent or Parent == Listing.Panel_List or Parent:GetChildIndex(SortPanel) ~= Parent:GetChildrenCount() - 1 then
+    return
+  end
+  SortPanel:ForceLayoutPrepass()
+  local Height = SortPanel:GetDesiredSize().Y
+  if Height <= 0 then
+    return
+  end
+  local OldSlot = SortPanel.Slot
+  local ListSlot = Parent.Slot
+  local Offsets = ListSlot:GetOffsets()
+  local Anchors = ListSlot:GetAnchors()
+  local Alignment = ListSlot:GetAlignment()
+  self.PetExpandSortState = {
+    Parent = Parent,
+    Bottom = Offsets.Bottom,
+    SizeValue = OldSlot.Size.Value,
+    SizeRule = OldSlot.Size.SizeRule,
+    Left = OldSlot.Padding.Left,
+    Top = OldSlot.Padding.Top,
+    Right = OldSlot.Padding.Right,
+    PaddingBottom = OldSlot.Padding.Bottom,
+    HorizontalAlignment = OldSlot.HorizontalAlignment,
+    VerticalAlignment = OldSlot.VerticalAlignment
+  }
+  SortPanel:RemoveFromParent()
+  local SortSlot = Listing.Panel_List:AddChildToCanvas(SortPanel)
+  local SortAnchors = FAnchors()
+  SortAnchors.Minimum = FVector2D(Anchors.Minimum.X, Anchors.Maximum.Y)
+  SortAnchors.Maximum = FVector2D(Anchors.Maximum.X, Anchors.Maximum.Y)
+  SortSlot:SetAnchors(SortAnchors)
+  SortSlot:SetAlignment(FVector2D(Alignment.X, 1))
+  local SortOffsets = FMargin()
+  SortOffsets.Left, SortOffsets.Top = Offsets.Left, -Offsets.Bottom
+  SortOffsets.Right, SortOffsets.Bottom = Offsets.Right, Height
+  SortSlot:SetOffsets(SortOffsets)
+  SortSlot:SetZOrder(ListSlot:GetZOrder() + 1)
+  Offsets.Bottom = Offsets.Bottom + Height
+  ListSlot:SetOffsets(Offsets)
+end
+
 function M:ExpandList(IsListExpanded)
   if IsListExpanded then
     self.IsListExpanded = true
@@ -209,8 +284,10 @@ function M:ExpandList(IsListExpanded)
       FilterFunction = self.FilterItemContents
     })
     local OrderByDisplayNames
+    local DefaultSortIdx = 1
     if self.CurMainTab.Name == ArmoryUtils.ArmoryMainTabNames.Pet and self.PetItemContentsArray == self.ResourcePetItemContentsArray then
       OrderByDisplayNames = self.ResourcePetOrderByDisplayNames
+      DefaultSortIdx = 3
     else
       OrderByDisplayNames = self[self.CurMainTab.Name .. "OrderByDisplayNames"]
     end
@@ -221,10 +298,14 @@ function M:ExpandList(IsListExpanded)
     self.Selective_Listing:Init(self, {
       Filters = self.Filters,
       OrderByDisplayNames = OrderByDisplayNames,
-      SortIdx = self:GetCurSortIdx() or 1,
+      SortIdx = self:GetCurSortIdx() or DefaultSortIdx,
       SortType = self:GetCurSortType() or CommonConst.DESC,
       ItemContents = ItemContents
     })
+    self:UpdatePetExpandSortLayer(self.CurMainTab.Name == ArmoryUtils.ArmoryMainTabNames.Pet)
+    if 3 == DefaultSortIdx then
+      self.Selective_Listing.Common_Sort_List:SelectItem(self:GetCurSortIdx() or DefaultSortIdx)
+    end
     local LastCameraTags = self.ActorController.LastCameraTags
     if LastCameraTags then
       self.LastCameraTagsBeforeExpandList = {
@@ -251,6 +332,7 @@ function M:ExpandList(IsListExpanded)
     end
   else
     self.IsListExpanded = false
+    self:UpdatePetExpandSortLayer(false)
     self.Selective_Listing:PlayOutAnim()
     self:PlayAnimation(self.RoleList_In)
     self:PlayAnimation(self.BG_BackFirst)
@@ -284,6 +366,9 @@ function M:ExpandList(IsListExpanded)
     if self.IsPC then
       self:InitKeySetting()
     end
+  end
+  if self.IsPC and self.CurMainTab.Name == ArmoryUtils.ArmoryMainTabNames.Pet and self.CurrentSubUI and self.CurrentSubUI.RefreshHidePetVisibility then
+    self.CurrentSubUI:RefreshHidePetVisibility()
   end
 end
 
@@ -403,6 +488,10 @@ function M:ExpandList_SortItemContents(InOutContentArray, SortIdx, SortType)
   end
   self:SetCurSortIdx(SortIdx)
   self:SetCurSortType(SortType)
+  if self.CurMainTab.Name == ArmoryUtils.ArmoryMainTabNames.Pet and self.PetItemContentsArray == self.ResourcePetItemContentsArray and 3 == SortIdx then
+    ArmoryUtils:SortEntryPets(InOutContentArray, 3, SortType == CommonConst.DESC)
+    return
+  end
   local FirtContent = self[self.CurMainTab.Name .. "Main_CurContent"]
   local SortAttrNames
   local Func = self[self.CurMainTab.Name .. "_GetSortAttrNames"]

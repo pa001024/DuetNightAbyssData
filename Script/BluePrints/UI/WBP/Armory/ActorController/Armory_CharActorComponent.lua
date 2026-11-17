@@ -1,10 +1,91 @@
 local HitResult = FHitResult()
 local BattleEventName = require("BluePrints/Combat/BattleEvents/BattleEventName")
+local pairs = _ENV.pairs
+local next = _ENV.next
 local M = {}
 local PlayerActorRefs = {}
 local PlayerReflectionRefs = {}
+local PlayerAnimTickOverrides = {}
+
+local function ReleasePlayerAnimTickOverride(Mesh, Token)
+  local Override = PlayerAnimTickOverrides[Mesh]
+  if not Override or not Override.Owners[Token] then
+    return
+  end
+  Override.Owners[Token] = nil
+  if not next(Override.Owners) then
+    PlayerAnimTickOverrides[Mesh] = nil
+    if IsValid(Mesh) and Mesh.VisibilityBasedAnimTickOption == EVisibilityBasedAnimTickOption.AlwaysTickPoseAndRefreshBones then
+      Mesh.VisibilityBasedAnimTickOption = Override.OriginalOption
+    end
+  end
+end
+
+function M:ReleasePlayerAnimTickOverrides()
+  local Leases = self.PlayerAnimTickLeases
+  self.PlayerAnimTickLeases = {}
+  for Mesh, Token in pairs(Leases) do
+    ReleasePlayerAnimTickOverride(Mesh, Token)
+  end
+end
+
+function M:RefreshPlayerAnimTickOverrides()
+  if self.bClosed or self.bDestructed or not self.IsControlled and not self.IsPlayingSequence then
+    self:ReleasePlayerAnimTickOverrides()
+    return
+  end
+  local Meshes = {}
+  local Player = self.ArmoryPlayer
+  if IsValid(Player) then
+    if IsValid(Player.Mesh) then
+      Meshes[Player.Mesh] = true
+    end
+    local Reflection = self.bEnableReflection and self:GetReflectionActor(Player) or nil
+    if IsValid(Reflection) and IsValid(Reflection.Mesh) then
+      Meshes[Reflection.Mesh] = true
+    end
+  end
+  local Leases = self.PlayerAnimTickLeases
+  for Mesh, Token in pairs(Leases) do
+    if not Meshes[Mesh] then
+      Leases[Mesh] = nil
+      ReleasePlayerAnimTickOverride(Mesh, Token)
+    end
+  end
+  for Mesh in pairs(Meshes) do
+    local Override = PlayerAnimTickOverrides[Mesh]
+    if not Override then
+      Override = {
+        OriginalOption = Mesh.VisibilityBasedAnimTickOption,
+        Owners = {}
+      }
+      PlayerAnimTickOverrides[Mesh] = Override
+    end
+    if not Leases[Mesh] then
+      local Token = {}
+      Leases[Mesh] = Token
+      Override.Owners[Token] = true
+    end
+    Mesh.VisibilityBasedAnimTickOption = EVisibilityBasedAnimTickOption.AlwaysTickPoseAndRefreshBones
+  end
+end
+
+function M:OnHelperBecomeViewTarget(PC)
+  self:RefreshPlayerAnimTickOverrides()
+end
+
+function M:OnHelperEndViewTarget(PC)
+  if not self.IsPlayingSequence then
+    self:ReleasePlayerAnimTickOverrides()
+  end
+end
+
+function M:Component_OnDestruct()
+  self:ReleasePlayerAnimTickOverrides()
+end
 
 function M:Init(Params)
+  self.PlayerAnimTickLeases = {}
   self.PlayerMontageTimerKeys = {}
   self.PlayerFXTimerKeys = {}
   self.PlayerActorHideTags = {}
@@ -245,6 +326,7 @@ function M:ChangeCharModel(Info, bIfNoDelay, bNoCharVoice, bForceChange, IsProta
   if self.bEnableReflection then
     ChangeCharModelInternal(self, self:GetReflectionActor(PlayCharacter), Avatar, Info, Char)
   end
+  self:RefreshPlayerAnimTickOverrides()
   self:UpdatePlayerReflectionTrans()
   if IsProtagonist then
     self.IsProtagonist = true
@@ -302,6 +384,7 @@ function M:GetPlayerActor(bCreate)
   if self.ArmoryPlayer == nil and bCreate then
     self:CreatePlayerActor()
   end
+  self:RefreshPlayerAnimTickOverrides()
   return self.ArmoryPlayer
 end
 
@@ -313,6 +396,7 @@ function M:CreatePlayerActor()
   local IsCharActorFirstCreated
   self.ArmoryPlayer, IsCharActorFirstCreated = UIManager:CreateOrGetArmoryPlayerActor(self.CurrentCharInfo, self:GetAvatar(), {bLightweightPreview = false})
   PlayerActorRefs[self] = self.ArmoryPlayer
+  self:RefreshPlayerAnimTickOverrides()
   self:UpdateAudioListener()
   self:ClearPlayerHideTag(self.ArmoryPlayer)
   local Params = {}
@@ -363,6 +447,7 @@ function M:CreatePlayerActor()
   end
   self:SetReflectionActor(self.ArmoryPlayer, PlayerReflection)
   PlayerReflectionRefs[self] = PlayerReflection
+  self:RefreshPlayerAnimTickOverrides()
   if not IsCharActorFirstCreated and self.CurrentCharInfo then
     self:ChangeCharModel(self.CurrentCharInfo, true, nil, true)
   end
@@ -631,6 +716,7 @@ function M:Component_OnClosed()
 end
 
 function M:Component_DestroyActors()
+  self:ReleasePlayerAnimTickOverrides()
   self.CurrentCharInfo = nil
   for Tag, bIsHidden in pairs(self.PlayerActorHideTags) do
     if bIsHidden then

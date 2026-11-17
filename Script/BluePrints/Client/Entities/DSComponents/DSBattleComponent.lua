@@ -1,13 +1,16 @@
 local Component = {}
+local DNASeasonAffixLibrary = require("BluePrints.Combat.DNASeason.DNASeasonAffixLibrary")
 
 function Component:EnterWorld()
   self.logger.debug("DSBattleComponent EnterWorld")
   self.AvatarInfos = {}
   self.PersistPlayerInfos = {}
   self.HasLeaveAvatars = {}
+  self.SeasonRunContext = nil
+  self.CustomDungeonParams = nil
 end
 
-function Component:HandleAvatarBattleInfo(Callback, AvatarBattleInfos)
+function Component:HandleAvatarBattleInfo(Callback, AvatarBattleInfos, SeasonRunContext, CustomDungeonParams)
   self.logger.debug("HandleAvatarBattleInfo [GetAvatarCrossInfo Success]", CommonUtils.TableToString(AvatarBattleInfos))
   local GameMode = UE.UGameplayStatics.GetGameMode(GWorld.GameInstance)
   assert(GameMode, "GameMode is nil")
@@ -22,6 +25,17 @@ function Component:HandleAvatarBattleInfo(Callback, AvatarBattleInfos)
     if DungeonInfo and DungeonInfo.DungeonType == CommonConst.DungeonType.SoloRaid and PreInitInfo and PreInitInfo.FloorId then
       GameMode.PreInitInfo = CommonUtils.CopyTable(PreInitInfo)
       GameMode:TriggerDungeonComponentFun("HandlePreInitInfo")
+    elseif DungeonInfo and DungeonInfo.DungeonType == CommonConst.DungeonType.Rift and PreInitInfo and PreInitInfo.SeasonDungeon and PreInitInfo.SeasonDungeon.FloorId then
+      GameMode.PreInitInfo = CommonUtils.CopyTable(PreInitInfo)
+      GameMode:TriggerDungeonComponentFun("HandlePreInitInfo")
+    elseif DungeonInfo and DungeonInfo.DungeonType == CommonConst.DungeonType.NestBoss and PreInitInfo and PreInitInfo.SeasonDungeon then
+      GameMode.PreInitInfo = CommonUtils.CopyTable(PreInitInfo)
+      GameMode:TriggerDungeonComponentFun("HandlePreInitInfo")
+    elseif DungeonInfo and PreInitInfo and PreInitInfo.SeasonDungeon then
+      local DungeonType = DungeonInfo.DungeonType
+      if DungeonType ~= CommonConst.DungeonType.Rift and DungeonType ~= CommonConst.DungeonType.NestBoss and DungeonType ~= CommonConst.DungeonType.SoloRaid then
+        GameMode.EMGameState:ApplySeasonDungeonPreInitInfo(PreInitInfo.SeasonDungeon)
+      end
     end
     self:DungeonObjectAddPlayer(AvatarEid)
     self:AddMoreInfoForDungeonObject(Info)
@@ -41,6 +55,8 @@ function Component:HandleAvatarBattleInfo(Callback, AvatarBattleInfos)
   end
   self:ServerMulticast("TryAddRecentMatchedFriendList", PlayerInfos)
   GameMode:InitDungeonRandomEvent(AvatarBattleInfos)
+  self.SeasonRunContext = SeasonRunContext and CommonUtils.CopyTable(SeasonRunContext)
+  self.CustomDungeonParams = CustomDungeonParams and CommonUtils.CopyTable(CustomDungeonParams)
   self:CallSkynetServerCallback(Callback)
 end
 
@@ -178,8 +194,8 @@ function Component:AddFinishAvatar(ExtraInfo, AvatarEid, RealFinishAvatar, Avata
   if rawget(self.PersistenceRewards, AvatarStr) then
     ExtraInfo[AvatarEid].PersistenceRewards = self.PersistenceRewards[AvatarStr]:DumpAll()
   end
-  if IsWin and rawget(self.CacheRewards, AvatarStr) then
-    self.CacheRewards[AvatarStr]:Merge(self.CommonRewards)
+  if IsWin then
+    self.CacheRewards[AvatarStr]:Merge(self:GetCommonRewardsForAvatar(AvatarStr))
     ExtraInfo[AvatarEid].CacheRewards = self.CacheRewards[AvatarStr]:DumpAll()
   end
   if rawget(self.ImmediateResources, AvatarStr) then
@@ -196,6 +212,10 @@ function Component:AddFinishAvatar(ExtraInfo, AvatarEid, RealFinishAvatar, Avata
   ExtraInfo[AvatarEid].PlayerTime = PlayerTime
   ExtraInfo[AvatarEid].CombatStatistics = PlayerController and PlayerController:GetCombatStatistics() or {}
   ExtraInfo[AvatarEid].CustomInfo = GameMode:TriggerDungeonComponentFun("CustomFinishInfo", AvatarStr, IsWin) or {}
+  if self.SeasonRunContext then
+    ExtraInfo[AvatarEid].CustomInfo.DNASeasonId = self.SeasonRunContext.DNASeasonId
+    ExtraInfo[AvatarEid].CustomInfo.RunId = self.SeasonRunContext.RunId
+  end
   ExtraInfo[AvatarEid].PlayerInfo = self.PersistPlayerInfos[AvatarStr] and self.PersistPlayerInfos[AvatarStr].PlayerInfo
   ExtraInfo[AvatarEid].bInactive = bInactive
   rawset(self.HasLeaveAvatars, AvatarStr, IsWin)
@@ -219,13 +239,46 @@ function Component:BlockEntrance()
   GameMode:BlockEntrance()
 end
 
+function Component:OnDNASeasonEquipChanged(AvatarEid, EquipChangeInfo)
+  local GameMode = GWorld.GameInstance:GetCurrentGameMode()
+  if not GameMode then
+    return
+  end
+  local PlayerEid = GameMode:GetPlayerEidByAvatarEidStr(AvatarEid)
+  local BattleObj = Battle(self)
+  local Player = PlayerEid and BattleObj and BattleObj:GetEntity(PlayerEid)
+  if not Player then
+    DebugPrint("OnDNASeasonEquipChanged: 找不到玩家角色", AvatarEid)
+    return
+  end
+  local Changes = EquipChangeInfo and EquipChangeInfo.Changes or {EquipChangeInfo}
+  local Groups = {}
+  for _, Change in ipairs(Changes) do
+    local Target = DNASeasonAffixLibrary.ResolveEquipTarget(Player, Change)
+    if Target then
+      local Group = Groups[Target]
+      if not Group then
+        Group = {}
+        Groups[Target] = Group
+      end
+      Group[#Group + 1] = Change
+    else
+      DebugPrint("OnDNASeasonEquipChanged: 无法确定换装目标（缺槽位号 / 旧装备归属）", AvatarEid)
+    end
+  end
+  local CurrentSeasonId = self.SeasonRunContext and self.SeasonRunContext.DNASeasonId or 0
+  for Target, TargetChanges in pairs(Groups) do
+    DNASeasonAffixLibrary.ApplyEquipChanges(Target, TargetChanges, CurrentSeasonId)
+  end
+end
+
 function Component:UpdateDungeonProgress()
   ServerPrint("UpdateDungeonProgress")
   for Eid, _ in pairs(self.AvatarInfos) do
     local Rewards = self.CacheRewards[Eid]
     self.PersistenceRewards[Eid]:Merge(Rewards)
     self.CacheRewards[Eid]:Clear()
-    self.PersistenceRewards[Eid]:Merge(self.CommonRewards)
+    self.PersistenceRewards[Eid]:Merge(self:GetCommonRewardsForAvatar(Eid))
     self.PersistPlayerInfos[Eid] = CommonUtils.CopyTable(self.AvatarInfos[Eid].PlayerInfo)
   end
   self.CommonRewards:Clear()

@@ -64,5 +64,65 @@ return ReadOnly("TempleEventLevel", {
     TempleId = 81204,
     TempleTypeId = 1080013,
     UnlockDate = LocalTimeProxy(1767819600)
+  },
+  [8040101] = {TempleId = 8040101, TempleTypeId = 1080022},
+  [8040201] = {
+    PreDungeon = 8040101,
+    TempleId = 8040201,
+    TempleTypeId = 1080022,
+    UnlockDate = LocalTimeProxy(1798768800)
+  },
+  [8040301] = {
+    PreDungeon = 8040201,
+    TempleId = 8040301,
+    TempleTypeId = 1080022,
+    UnlockDate = LocalTimeProxy(1798855200)
+  },
+  [8040401] = {
+    IsHardMode = true,
+    PreDungeon = 8040301,
+    TempleId = 8040401,
+    TempleTypeId = 1080022,
+    UnlockDate = LocalTimeProxy(1798941600)
+  },
+  [8080101] = {TempleId = 8080101, TempleTypeId = 1080021},
+  [8080201] = {
+    PreDungeon = 8080101,
+    TempleId = 8080201,
+    TempleTypeId = 1080021,
+    UnlockDate = LocalTimeProxy(1798768800)
+  },
+  [8080301] = {
+    PreDungeon = 8080201,
+    TempleId = 8080301,
+    TempleTypeId = 1080021,
+    UnlockDate = LocalTimeProxy(1798855200)
+  },
+  [8080401] = {
+    IsHardMode = true,
+    PreDungeon = 8080301,
+    TempleId = 8080401,
+    TempleTypeId = 1080021,
+    UnlockDate = LocalTimeProxy(1798941600)
+  },
+  [8120101] = {TempleId = 8120101, TempleTypeId = 1080023},
+  [8120201] = {
+    PreDungeon = 8120101,
+    TempleId = 8120201,
+    TempleTypeId = 1080023,
+    UnlockDate = LocalTimeProxy(1798768800)
+  },
+  [8120301] = {
+    PreDungeon = 8120201,
+    TempleId = 8120301,
+    TempleTypeId = 1080023,
+    UnlockDate = LocalTimeProxy(1798855200)
+  },
+  [8120401] = {
+    IsHardMode = true,
+    PreDungeon = 8120301,
+    TempleId = 8120401,
+    TempleTypeId = 1080023,
+    UnlockDate = LocalTimeProxy(1798941600)
   }
 })

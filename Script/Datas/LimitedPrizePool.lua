@@ -43,6 +43,28 @@ return ReadOnly("LimitedPrizePool", {
     BigPrizeBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/Nun/WBP_LimitedPrizePool_SelectPrize_Nun_P.WBP_LimitedPrizePool_SelectPrize_Nun_P'",
     BigPrizeMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/Nun/WBP_LimitedPrizePool_SelectPrize_Nun_M.WBP_LimitedPrizePool_SelectPrize_Nun_M'",
     EventId = 10302101,
+    ExtraItem = {
+      [1] = {
+        9,
+        1008,
+        1
+      },
+      [2] = {
+        4,
+        21022,
+        1
+      },
+      [3] = {
+        4,
+        13038,
+        1
+      },
+      [4] = {
+        4,
+        20085,
+        1
+      }
+    },
     HistoryBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/Nun/History/WBP_LimitedPrizePool_DetailHistoryContent_Nun.WBP_LimitedPrizePool_DetailHistoryContent_Nun'",
     LimitedPrizePoolId = {1003, 1004},
     ProcessBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/Nun/WBP_LimitedPrizePool_Gacha_Nun_P.WBP_LimitedPrizePool_Gacha_Nun_P'",
@@ -134,5 +156,40 @@ return ReadOnly("LimitedPrizePool", {
     ResultBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/Halloween/WBP_LimitedPrizePool_GetReward_Halloween_P.WBP_LimitedPrizePool_GetReward_Halloween_P'",
     ResultMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/Halloween/WBP_LimitedPrizePool_GetReward_Halloween_M.WBP_LimitedPrizePool_GetReward_Halloween_M'",
     RoundBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/Halloween/WBP_LimitedPrizePool_RewardSwitchTip_Halloween.WBP_LimitedPrizePool_RewardSwitchTip_Halloween'"
+  },
+  [10302105] = {
+    BigPrizeBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_SelectPrize_NineTails_P.WBP_LimitedPrizePool_SelectPrize_NineTails_P'",
+    BigPrizeMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_SelectPrize_NineTails_M.WBP_LimitedPrizePool_SelectPrize_NineTails_M'",
+    BigPrizeVideoPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/Activity/Activity_LimitedPrizePool_BG04.Activity_LimitedPrizePool_BG04'",
+    EventId = 10302105,
+    ExtraItem = {
+      [1] = {
+        9,
+        1007,
+        1
+      },
+      [2] = {
+        4,
+        20119,
+        1
+      },
+      [3] = {
+        4,
+        13064,
+        1
+      },
+      [4] = {
+        4,
+        10172,
+        1
+      }
+    },
+    HistoryBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/NineTails/History/WBP_LimitedPrizePool_DetailHistoryContent_NineTails.WBP_LimitedPrizePool_DetailHistoryContent_NineTails'",
+    LimitedPrizePoolId = {1011, 1012},
+    ProcessBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_Gacha_NineTails_P.WBP_LimitedPrizePool_Gacha_NineTails_P'",
+    ProcessMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_Gacha_NineTails_M.WBP_LimitedPrizePool_Gacha_NineTails_M'",
+    ResultBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_GetReward_NineTails_P.WBP_LimitedPrizePool_GetReward_NineTails_P'",
+    ResultMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_GetReward_NineTails_M.WBP_LimitedPrizePool_GetReward_NineTails_M'",
+    RoundBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_RewardSwitchTip_NineTails.WBP_LimitedPrizePool_RewardSwitchTip_NineTails'"
   }
 })

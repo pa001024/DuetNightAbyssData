@@ -1,5 +1,7 @@
 require("UnLua")
 local RewardBox = require("BluePrints.Client.CustomTypes.SimpleRewardBox")
+local SeasonEquipPreview = require("BluePrints.UI.WBP.DNASeasonEquip.DNASeasonEquipPreview")
+local SEASON_GENERATE_TYPE = "DNASeasonEquipGenerate"
 local M = Class("BluePrints.UI.BP_UIState_C")
 
 function M:Init(IsCurrentWave, Type, CurrentDungeonProgress, RewardId)
@@ -33,6 +35,56 @@ function M:InitLeave(DefenceWave, CurrentDungeonProgress)
   end
 end
 
+function M:ApplySeasonEntryClass(bUseSeason)
+  if not self.RewardList then
+    return
+  end
+  if self.DefaultRewardEntryClass == nil then
+    self.DefaultRewardEntryClass = self.RewardList.EntryWidgetClass
+  end
+  bUseSeason = true == bUseSeason
+  if self.bRewardEntryClassIsSeason == bUseSeason then
+    return
+  end
+  local Target = bUseSeason and LoadClass(SeasonEquipPreview.GetEntryClassPath()) or self.DefaultRewardEntryClass
+  if not Target then
+    return
+  end
+  self.RewardList.EntryWidgetClass = Target
+  self.bRewardEntryClassIsSeason = bUseSeason
+end
+
+function M:IsSeasonEntryCompatible(RoundRewards)
+  for ItemType, _ in pairs(RoundRewards or {}) do
+    if "DNASeasonEquipInstances" ~= ItemType and "Special" ~= ItemType and "DropInstances" ~= ItemType then
+      local RealType = string.gsub(ItemType, "s$", "")
+      if "Resource" ~= RealType and DataMgr.RewardType[RealType] then
+        return false
+      end
+    end
+  end
+  return true
+end
+
+function M:AppendSeasonRewards(SeasonEntries, bUseSeasonEntry)
+  bUseSeasonEntry = true == bUseSeasonEntry
+  for _, Entry in ipairs(SeasonEntries or {}) do
+    local Content = SeasonEquipPreview.BuildItemContent(Entry, self, {IsShowDetails = bUseSeasonEntry, bHideLock = true})
+    if Content then
+      Content.UIName = "Vote"
+      if bUseSeasonEntry then
+        Content.OnMenuOpenChangedEvents = {
+          Obj = self,
+          Callback = self.OnItemMenuOpenChanged
+        }
+      end
+      self.ResourceNum = self.ResourceNum + 1
+      self.RewardList:AddItem(Content)
+      self.RewardContentList[self.ResourceNum] = Content
+    end
+  end
+end
+
 function M:InitRewardList(CurrentDungeonProgress, RewardId, IsContinue, IsIronDungeon)
   self:SetWaveText(CurrentDungeonProgress)
   local Reward = DataMgr.Reward[RewardId]
@@ -44,33 +96,46 @@ function M:InitRewardList(CurrentDungeonProgress, RewardId, IsContinue, IsIronDu
   self.IsContinue = IsContinue
   local ListItemNums = self.RewardList:GetNumItems()
   local Avatar = GWorld:GetAvatar()
+  local RoundRewards, SeasonEntries
+  local UseSeasonEntry = false
   if not IsContinue then
     if not Avatar then
       return
     end
     local CachedDungeonProgressRewards = Avatar:GetCachedDungeonProgressRewards()
-    if not CachedDungeonProgressRewards[CurrentDungeonProgress] then
+    RoundRewards = CachedDungeonProgressRewards[CurrentDungeonProgress]
+    if not RoundRewards then
       return
     end
-    PrintTable(CachedDungeonProgressRewards[CurrentDungeonProgress], 5)
-    local WalnutTag = tostring(RewardBox:GetTag("Walnut"))
-    for ItemType, Rewards in pairs(CachedDungeonProgressRewards[CurrentDungeonProgress]) do
+    PrintTable(RoundRewards, 5)
+    SeasonEntries = {}
+    SeasonEquipPreview.AppendFromInstances(SeasonEntries, RoundRewards.DNASeasonEquipInstances, {bExtra = true})
+    UseSeasonEntry = #SeasonEntries > 0 and self:IsSeasonEntryCompatible(RoundRewards)
+    self:ApplySeasonEntryClass(UseSeasonEntry)
+  else
+    self:ApplySeasonEntryClass(false)
+  end
+  if not IsContinue then
+    for ItemType, Rewards in pairs(RoundRewards) do
       if "IronTickets" == ItemType then
-        self:CreateIronDungeonRewards(CachedDungeonProgressRewards[CurrentDungeonProgress], ListItemNums)
+        self:CreateIronDungeonRewards(RoundRewards, ListItemNums)
       else
-        for ItemId, ItemTable in pairs(Rewards) do
-          local RealType = string.gsub(ItemType, "s$", "")
-          local WalnutNum = RewardBox:FindCountByTag(ItemTable, "Walnut")
-          local ExtraNum = RewardBox:FindCountByTag(ItemTable, "Extra")
-          local NormalNum = RewardBox:FindCountByTag(ItemTable, "Normal")
-          local FirstNum = RewardBox:FindCountByTag(ItemTable, "First")
-          self:CreateOneReward("Walnut", RealType, ItemId, WalnutNum, ListItemNums)
-          self:CreateOneReward("Normal", RealType, ItemId, NormalNum, ListItemNums)
-          self:CreateOneReward("Extra", RealType, ItemId, ExtraNum, ListItemNums)
-          self:CreateOneReward("First", RealType, ItemId, FirstNum, ListItemNums)
+        local RealType = string.gsub(ItemType, "s$", "")
+        if RealType ~= SEASON_GENERATE_TYPE and DataMgr.RewardType[RealType] then
+          for ItemId, ItemTable in pairs(Rewards) do
+            local WalnutNum = RewardBox:FindCountByTag(ItemTable, "Walnut")
+            local ExtraNum = RewardBox:FindCountByTag(ItemTable, "Extra")
+            local NormalNum = RewardBox:FindCountByTag(ItemTable, "Normal")
+            local FirstNum = RewardBox:FindCountByTag(ItemTable, "First")
+            self:CreateOneReward("Walnut", RealType, ItemId, WalnutNum, ListItemNums)
+            self:CreateOneReward("Normal", RealType, ItemId, NormalNum, ListItemNums)
+            self:CreateOneReward("Extra", RealType, ItemId, ExtraNum, ListItemNums)
+            self:CreateOneReward("First", RealType, ItemId, FirstNum, ListItemNums)
+          end
         end
       end
     end
+    self:AppendSeasonRewards(SeasonEntries, UseSeasonEntry)
   else
     self:ReadRewardInfo(Reward, ListItemNums)
     if IsIronDungeon then
@@ -234,6 +299,8 @@ function M:ReadRewardInfo(Reward, ListItemNums)
     if Reward.Type[i] == "Reward" then
       local RewardInfo = DataMgr.Reward[ResourceId]
       self:ReadRewardInfo(RewardInfo, ListItemNums)
+    elseif Reward.Type[i] == SEASON_GENERATE_TYPE then
+      Content = nil
     else
       Content = self:NewItemContent(Reward.Type[i], ResourceId, Reward.Count[i][1] * DungeonDoubleCost, nil, ListItemNums <= self.ResourceNum)
       if Content then
@@ -249,6 +316,9 @@ function M:NewItemContent(ItemType, ItemId, Count, BonusType, NeedAdd, Uid)
     local Obj
     if NeedAdd then
       Obj = NewObject(UIUtils.GetCommonItemContentClass())
+      Obj.Type = "Resource"
+      Obj.ItemType = "Resource"
+      Obj.NotInteractive = true
       self.RewardList:AddItem(Obj)
     else
       Obj = self.RewardList:GetItemAt(self.ResourceNum)
@@ -282,6 +352,7 @@ function M:NewItemContent(ItemType, ItemId, Count, BonusType, NeedAdd, Uid)
     ItemId = ModId
   end
   Obj.ItemType = ItemType:gsub("^%l", string.upper)
+  Obj.Type = Obj.ItemType
   Obj.Id = ItemId
   Obj.Rarity = ItemData.Rarity or ItemData.WeaponRarity or 1
   Obj.Icon = ItemData.Icon
@@ -317,13 +388,22 @@ end
 
 function M:OnItemMenuOpenChanged(bIsOpen)
   local VoteMain = UIManager(self):GetUIObj("Vote")
+  if not VoteMain then
+    return
+  end
   VoteMain:OnItemMenuOpenChanged(bIsOpen)
 end
 
 function M:OnAddedToFocusPathEvent()
+  if not IsValid(self.RewardList) then
+    return
+  end
   self.SelectedContent = self.RewardList:BP_GetSelectedItem()
   self.bFirstSelect = true
   local VoteMain = UIManager(self):GetUIObj("Vote")
+  if not VoteMain then
+    return
+  end
   VoteMain.SelectContinueWaveReward = self.IsContinue
 end
 

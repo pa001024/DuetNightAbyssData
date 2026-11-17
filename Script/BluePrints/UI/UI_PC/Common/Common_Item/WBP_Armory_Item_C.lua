@@ -5,6 +5,7 @@ local M = Class({
 
 function M:InitData(Content)
   M.Super.InitData(self, Content)
+  self.TouchDragStartPositions = nil
   self.bHovered = false
   self.bPressed = false
   self.bEnableDrag = Content.bEnableDrag
@@ -135,6 +136,11 @@ function M:OnMouseButtonDown(MyGeometry, MouseEvent)
     return UE4.UWidgetBlueprintLibrary.Unhandled()
   end
   self.MouseDownPos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(MouseEvent)
+  if self.Content and self.Content.bTouchDragHorizontalOnly and UE4.UKismetInputLibrary.PointerEvent_IsTouchEvent(MouseEvent) then
+    local PointerIndex = UE4.UKismetInputLibrary.PointerEvent_GetPointerIndex(MouseEvent)
+    self.TouchDragStartPositions = self.TouchDragStartPositions or {}
+    self.TouchDragStartPositions[PointerIndex] = self.MouseDownPos
+  end
   self:OnPressedChanged(true)
   return M.Super.OnMouseButtonDown(self, MyGeometry, MouseEvent)
 end
@@ -146,6 +152,10 @@ end
 
 function M:OnMouseButtonUp(MyGeometry, MouseEvent)
   CommonUtils:CloseGuideTouchIfExist(self)
+  if self.TouchDragStartPositions and MouseEvent and UE4.UKismetInputLibrary.PointerEvent_IsTouchEvent(MouseEvent) then
+    local PointerIndex = UE4.UKismetInputLibrary.PointerEvent_GetPointerIndex(MouseEvent)
+    self.TouchDragStartPositions[PointerIndex] = nil
+  end
   self.MouseDownPos = nil
   self:OnPressedChanged(false)
   return M.Super.OnMouseButtonUp(self, MyGeometry, MouseEvent)
@@ -162,7 +172,7 @@ function M:OnMouseMove(MyGeometry, MouseEvent)
 end
 
 function M:OnTouchMoved(MyGeometry, InTouchEvent)
-  if self.bEnableDrag then
+  if self.bEnableDrag and (not self.Content or not self.Content.bTouchDragHorizontalOnly) then
     self.Item.ItemDetails_MenuAnchor:SetAllowRetain(false)
     self:SetSelected(false)
   end
@@ -175,6 +185,21 @@ function M:OnDragDetected(MyGeometry, PointerEvent)
   if not self.bEnableDrag and not self._OnDragLeave then
     return
   end
+  local bCheckTouchDirection = self.Content and self.Content.bTouchDragHorizontalOnly and UE4.UKismetInputLibrary.PointerEvent_IsTouchEvent(PointerEvent)
+  if bCheckTouchDirection then
+    local PointerIndex = UE4.UKismetInputLibrary.PointerEvent_GetPointerIndex(PointerEvent)
+    local StartPos = self.TouchDragStartPositions and self.TouchDragStartPositions[PointerIndex]
+    if self.TouchDragStartPositions then
+      self.TouchDragStartPositions[PointerIndex] = nil
+    end
+    if not StartPos then
+      return nil
+    end
+    local CurrentPos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(PointerEvent)
+    if math.abs(CurrentPos.X - StartPos.X) <= math.abs(CurrentPos.Y - StartPos.Y) then
+      return nil
+    end
+  end
   local DragDropOperation = NewObject(UIUtils.GetCommonDragDropOperationClass())
   DragDropOperation.Payload = self.Content
   if self._CreateDragWidget then
@@ -182,6 +207,10 @@ function M:OnDragDetected(MyGeometry, PointerEvent)
   end
   if not DragDropOperation.DefaultDragVisual then
     return nil
+  end
+  if bCheckTouchDirection then
+    self.Item.ItemDetails_MenuAnchor:SetAllowRetain(false)
+    self:SetSelected(false)
   end
   DragDropOperation.Tag = "WBP_Com_Item_Universal_L_C"
   DragDropOperation.Pivot = self.DragPivot or UE4.EDragPivot.CenterCenter

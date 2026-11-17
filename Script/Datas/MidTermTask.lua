@@ -6003,5 +6003,1014 @@ return ReadOnly("MidTermTask", {
     TaskDes = "MidTermGoal_Des_A2_20",
     TaskId = 602204,
     TaskType = 4
+  },
+  [602205] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 21,
+    Target = 3,
+    TargetId = T.RT_1,
+    TaskDes = "MidTermGoal_Des_0_1",
+    TaskId = 602205,
+    TaskType = 3
+  },
+  [602206] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 5,
+    TargetId = T.RT_2,
+    TaskDes = "MidTermGoal_Des_0_2",
+    TaskId = 602206,
+    TaskType = 3
+  },
+  [602207] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_3,
+    TaskDes = "MidTermGoal_Des_1_1",
+    TaskId = 602207,
+    TaskType = 1
+  },
+  [602208] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_1_2",
+    TaskId = 602208,
+    TaskType = 2
+  },
+  [602209] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_1_3",
+    TaskId = 602209,
+    TaskType = 2
+  },
+  [602210] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 31,
+    Target = 3,
+    TargetId = T.RT_6,
+    TaskDes = "MidTermGoal_Des_1_4",
+    TaskId = 602210,
+    TaskType = 2
+  },
+  [602211] = {
+    EnableDay = 2,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_7,
+    TaskDes = "MidTermGoal_Des_2_1",
+    TaskId = 602211,
+    TaskType = 1
+  },
+  [602212] = {
+    EnableDay = 2,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 300,
+    TargetId = T.RT_8,
+    TaskDes = "MidTermGoal_Des_2_2",
+    TaskId = 602212,
+    TaskType = 2
+  },
+  [602213] = {
+    EnableDay = 2,
+    EventId = 10300604,
+    JumpUIId = 47,
+    Target = 1,
+    TargetId = T.RT_9,
+    TaskDes = "MidTermGoal_Des_2_3",
+    TaskId = 602213,
+    TaskType = 2
+  },
+  [602214] = {
+    EnableDay = 2,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_2_4",
+    TaskId = 602214,
+    TaskType = 2
+  },
+  [602215] = {
+    EnableDay = 3,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_10,
+    TaskDes = "MidTermGoal_Des_3_1",
+    TaskId = 602215,
+    TaskType = 1
+  },
+  [602216] = {
+    EnableDay = 3,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_11,
+    TaskDes = "MidTermGoal_Des_3_2",
+    TaskId = 602216,
+    TaskType = 2
+  },
+  [602217] = {
+    EnableDay = 3,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_12,
+    TaskDes = "MidTermGoal_Des_3_3",
+    TaskId = 602217,
+    TaskType = 2
+  },
+  [602218] = {
+    EnableDay = 3,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_13,
+    TaskDes = "MidTermGoal_Des_3_4",
+    TaskId = 602218,
+    TaskType = 2
+  },
+  [602219] = {
+    EnableDay = 4,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_14,
+    TaskDes = "MidTermGoal_Des_4_1",
+    TaskId = 602219,
+    TaskType = 1
+  },
+  [602220] = {
+    EnableDay = 4,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_14,
+    TaskDes = "MidTermGoal_Des_4_2",
+    TaskId = 602220,
+    TaskType = 2
+  },
+  [602221] = {
+    EnableDay = 4,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 4,
+    TargetId = T.RT_15,
+    TaskDes = "MidTermGoal_Des_4_3",
+    TaskId = 602221,
+    TaskType = 2
+  },
+  [602222] = {
+    EnableDay = 4,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_4_4",
+    TaskId = 602222,
+    TaskType = 2
+  },
+  [602223] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_16,
+    TaskDes = "MidTermGoal_Des_5_1",
+    TaskId = 602223,
+    TaskType = 1
+  },
+  [602224] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_16,
+    TaskDes = "MidTermGoal_Des_5_2",
+    TaskId = 602224,
+    TaskType = 2
+  },
+  [602225] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 31,
+    Target = 1,
+    TargetId = T.RT_6,
+    TaskDes = "MidTermGoal_Des_5_3",
+    TaskId = 602225,
+    TaskType = 2
+  },
+  [602226] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_5_4",
+    TaskId = 602226,
+    TaskType = 2
+  },
+  [602227] = {
+    EnableDay = 6,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_17,
+    TaskDes = "MidTermGoal_Des_6_1",
+    TaskId = 602227,
+    TaskType = 1
+  },
+  [602228] = {
+    EnableDay = 6,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_17,
+    TaskDes = "MidTermGoal_Des_6_2",
+    TaskId = 602228,
+    TaskType = 2
+  },
+  [602229] = {
+    EnableDay = 6,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 4,
+    TargetId = T.RT_18,
+    TaskDes = "MidTermGoal_Des_6_3",
+    TaskId = 602229,
+    TaskType = 2
+  },
+  [602230] = {
+    EnableDay = 6,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_6_4",
+    TaskId = 602230,
+    TaskType = 2
+  },
+  [602231] = {
+    EnableDay = 7,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_19,
+    TaskDes = "MidTermGoal_Des_7_1",
+    TaskId = 602231,
+    TaskType = 1
+  },
+  [602232] = {
+    EnableDay = 7,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_19,
+    TaskDes = "MidTermGoal_Des_7_2",
+    TaskId = 602232,
+    TaskType = 2
+  },
+  [602233] = {
+    EnableDay = 7,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_20,
+    TaskDes = "MidTermGoal_Des_7_3",
+    TaskId = 602233,
+    TaskType = 2
+  },
+  [602234] = {
+    EnableDay = 7,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_7_4",
+    TaskId = 602234,
+    TaskType = 2
+  },
+  [602235] = {
+    EnableDay = 8,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_3,
+    TaskDes = "MidTermGoal_Des_1_1",
+    TaskId = 602235,
+    TaskType = 1
+  },
+  [602236] = {
+    EnableDay = 8,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_1_2",
+    TaskId = 602236,
+    TaskType = 2
+  },
+  [602237] = {
+    EnableDay = 8,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_1_3",
+    TaskId = 602237,
+    TaskType = 2
+  },
+  [602238] = {
+    EnableDay = 8,
+    EventId = 10300604,
+    JumpUIId = 31,
+    Target = 3,
+    TargetId = T.RT_6,
+    TaskDes = "MidTermGoal_Des_1_4",
+    TaskId = 602238,
+    TaskType = 2
+  },
+  [602239] = {
+    EnableDay = 9,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_7,
+    TaskDes = "MidTermGoal_Des_2_1",
+    TaskId = 602239,
+    TaskType = 1
+  },
+  [602240] = {
+    EnableDay = 9,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 300,
+    TargetId = T.RT_8,
+    TaskDes = "MidTermGoal_Des_2_2",
+    TaskId = 602240,
+    TaskType = 2
+  },
+  [602241] = {
+    EnableDay = 9,
+    EventId = 10300604,
+    JumpUIId = 47,
+    Target = 1,
+    TargetId = T.RT_9,
+    TaskDes = "MidTermGoal_Des_2_3",
+    TaskId = 602241,
+    TaskType = 2
+  },
+  [602242] = {
+    EnableDay = 9,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_2_4",
+    TaskId = 602242,
+    TaskType = 2
+  },
+  [602243] = {
+    EnableDay = 10,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_10,
+    TaskDes = "MidTermGoal_Des_3_1",
+    TaskId = 602243,
+    TaskType = 1
+  },
+  [602244] = {
+    EnableDay = 10,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_11,
+    TaskDes = "MidTermGoal_Des_3_2",
+    TaskId = 602244,
+    TaskType = 2
+  },
+  [602245] = {
+    EnableDay = 10,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_12,
+    TaskDes = "MidTermGoal_Des_3_3",
+    TaskId = 602245,
+    TaskType = 2
+  },
+  [602246] = {
+    EnableDay = 10,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 1,
+    TargetId = T.RT_13,
+    TaskDes = "MidTermGoal_Des_3_4",
+    TaskId = 602246,
+    TaskType = 2
+  },
+  [602247] = {
+    EnableDay = 11,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_14,
+    TaskDes = "MidTermGoal_Des_4_1",
+    TaskId = 602247,
+    TaskType = 1
+  },
+  [602248] = {
+    EnableDay = 11,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_14,
+    TaskDes = "MidTermGoal_Des_4_2",
+    TaskId = 602248,
+    TaskType = 2
+  },
+  [602249] = {
+    EnableDay = 11,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 4,
+    TargetId = T.RT_15,
+    TaskDes = "MidTermGoal_Des_4_3",
+    TaskId = 602249,
+    TaskType = 2
+  },
+  [602250] = {
+    EnableDay = 11,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_4_4",
+    TaskId = 602250,
+    TaskType = 2
+  },
+  [602251] = {
+    EnableDay = 12,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_16,
+    TaskDes = "MidTermGoal_Des_5_1",
+    TaskId = 602251,
+    TaskType = 1
+  },
+  [602252] = {
+    EnableDay = 12,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_16,
+    TaskDes = "MidTermGoal_Des_5_2",
+    TaskId = 602252,
+    TaskType = 2
+  },
+  [602253] = {
+    EnableDay = 12,
+    EventId = 10300604,
+    JumpUIId = 31,
+    Target = 1,
+    TargetId = T.RT_6,
+    TaskDes = "MidTermGoal_Des_5_3",
+    TaskId = 602253,
+    TaskType = 2
+  },
+  [602254] = {
+    EnableDay = 12,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_5_4",
+    TaskId = 602254,
+    TaskType = 2
+  },
+  [602255] = {
+    EnableDay = 13,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_17,
+    TaskDes = "MidTermGoal_Des_6_1",
+    TaskId = 602255,
+    TaskType = 1
+  },
+  [602256] = {
+    EnableDay = 13,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_17,
+    TaskDes = "MidTermGoal_Des_6_2",
+    TaskId = 602256,
+    TaskType = 2
+  },
+  [602257] = {
+    EnableDay = 13,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 4,
+    TargetId = T.RT_18,
+    TaskDes = "MidTermGoal_Des_6_3",
+    TaskId = 602257,
+    TaskType = 2
+  },
+  [602258] = {
+    EnableDay = 13,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_6_4",
+    TaskId = 602258,
+    TaskType = 2
+  },
+  [602259] = {
+    EnableDay = 14,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 5,
+    TargetId = T.RT_19,
+    TaskDes = "MidTermGoal_Des_7_1",
+    TaskId = 602259,
+    TaskType = 1
+  },
+  [602260] = {
+    EnableDay = 14,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_19,
+    TaskDes = "MidTermGoal_Des_7_2",
+    TaskId = 602260,
+    TaskType = 2
+  },
+  [602261] = {
+    EnableDay = 14,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_20,
+    TaskDes = "MidTermGoal_Des_7_3",
+    TaskId = 602261,
+    TaskType = 2
+  },
+  [602262] = {
+    EnableDay = 14,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_7_4",
+    TaskId = 602262,
+    TaskType = 2
+  },
+  [602263] = {
+    EnableDay = 15,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_3,
+    TaskDes = "MidTermGoal_Des_1_1",
+    TaskId = 602263,
+    TaskType = 1
+  },
+  [602264] = {
+    EnableDay = 15,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_1_2",
+    TaskId = 602264,
+    TaskType = 2
+  },
+  [602265] = {
+    EnableDay = 15,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_1_3",
+    TaskId = 602265,
+    TaskType = 2
+  },
+  [602266] = {
+    EnableDay = 15,
+    EventId = 10300604,
+    JumpUIId = 31,
+    Target = 3,
+    TargetId = T.RT_6,
+    TaskDes = "MidTermGoal_Des_1_4",
+    TaskId = 602266,
+    TaskType = 2
+  },
+  [602267] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 22,
+    Target = 3,
+    TargetId = T.RT_27,
+    TaskDes = "MidTermGoal_Des_A1_1",
+    TaskId = 602267,
+    TaskType = 4
+  },
+  [602268] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 22,
+    Target = 5,
+    TargetId = T.RT_27,
+    TaskDes = "MidTermGoal_Des_A1_2",
+    TaskId = 602268,
+    TaskType = 4
+  },
+  [602269] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 22,
+    Target = 7,
+    TargetId = T.RT_27,
+    TaskDes = "MidTermGoal_Des_A1_3",
+    TaskId = 602269,
+    TaskType = 4
+  },
+  [602270] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 22,
+    Target = 10,
+    TargetId = T.RT_27,
+    TaskDes = "MidTermGoal_Des_A1_4",
+    TaskId = 602270,
+    TaskType = 4
+  },
+  [602271] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 30,
+    TargetId = T.RT_2,
+    TaskDes = "MidTermGoal_Des_A1_5",
+    TaskId = 602271,
+    TaskType = 4
+  },
+  [602272] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 50,
+    TargetId = T.RT_2,
+    TaskDes = "MidTermGoal_Des_A1_6",
+    TaskId = 602272,
+    TaskType = 4
+  },
+  [602273] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 20,
+    Target = 70,
+    TargetId = T.RT_2,
+    TaskDes = "MidTermGoal_Des_A1_7",
+    TaskId = 602273,
+    TaskType = 4
+  },
+  [602274] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 21,
+    Target = 10,
+    TargetId = T.RT_1,
+    TaskDes = "MidTermGoal_Des_A1_8",
+    TaskId = 602274,
+    TaskType = 4
+  },
+  [602275] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 21,
+    Target = 30,
+    TargetId = T.RT_1,
+    TaskDes = "MidTermGoal_Des_A1_9",
+    TaskId = 602275,
+    TaskType = 4
+  },
+  [602276] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 21,
+    Target = 50,
+    TargetId = T.RT_1,
+    TaskDes = "MidTermGoal_Des_A1_10",
+    TaskId = 602276,
+    TaskType = 4
+  },
+  [602277] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 21,
+    Target = 70,
+    TargetId = T.RT_1,
+    TaskDes = "MidTermGoal_Des_A1_11",
+    TaskId = 602277,
+    TaskType = 4
+  },
+  [602278] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    JumpUIId = 21,
+    Target = 100,
+    TargetId = T.RT_1,
+    TaskDes = "MidTermGoal_Des_A1_12",
+    TaskId = 602278,
+    TaskType = 4
+  },
+  [602279] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 50000,
+    TargetId = T.RT_21,
+    TaskDes = "MidTermGoal_Des_A1_13",
+    TaskId = 602279,
+    TaskType = 4
+  },
+  [602280] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 100000,
+    TargetId = T.RT_21,
+    TaskDes = "MidTermGoal_Des_A1_14",
+    TaskId = 602280,
+    TaskType = 4
+  },
+  [602281] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 200000,
+    TargetId = T.RT_21,
+    TaskDes = "MidTermGoal_Des_A1_15",
+    TaskId = 602281,
+    TaskType = 4
+  },
+  [602282] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 500000,
+    TargetId = T.RT_21,
+    TaskDes = "MidTermGoal_Des_A1_16",
+    TaskId = 602282,
+    TaskType = 4
+  },
+  [602283] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 5000,
+    TargetId = T.RT_22,
+    TaskDes = "MidTermGoal_Des_A1_17",
+    TaskId = 602283,
+    TaskType = 4
+  },
+  [602284] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 7000,
+    TargetId = T.RT_22,
+    TaskDes = "MidTermGoal_Des_A1_18",
+    TaskId = 602284,
+    TaskType = 4
+  },
+  [602285] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 10000,
+    TargetId = T.RT_22,
+    TaskDes = "MidTermGoal_Des_A1_19",
+    TaskId = 602285,
+    TaskType = 4
+  },
+  [602286] = {
+    EnableDay = 1,
+    EventId = 10300604,
+    Target = 15000,
+    TargetId = T.RT_22,
+    TaskDes = "MidTermGoal_Des_A1_20",
+    TaskId = 602286,
+    TaskType = 4
+  },
+  [602287] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    Target = 5,
+    TargetId = T.RT_25,
+    TaskDes = "MidTermGoal_Des_A2_1",
+    TaskId = 602287,
+    TaskType = 4
+  },
+  [602288] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    Target = 15,
+    TargetId = T.RT_25,
+    TaskDes = "MidTermGoal_Des_A2_2",
+    TaskId = 602288,
+    TaskType = 4
+  },
+  [602289] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    Target = 20,
+    TargetId = T.RT_25,
+    TaskDes = "MidTermGoal_Des_A2_3",
+    TaskId = 602289,
+    TaskType = 4
+  },
+  [602290] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 20,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_A2_4",
+    TaskId = 602290,
+    TaskType = 4
+  },
+  [602291] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 30,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_A2_5",
+    TaskId = 602291,
+    TaskType = 4
+  },
+  [602292] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 50,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_A2_6",
+    TaskId = 602292,
+    TaskType = 4
+  },
+  [602293] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 70,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_A2_7",
+    TaskId = 602293,
+    TaskType = 4
+  },
+  [602294] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 100,
+    TargetId = T.RT_4,
+    TaskDes = "MidTermGoal_Des_A2_8",
+    TaskId = 602294,
+    TaskType = 4
+  },
+  [602295] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 10,
+    TargetId = T.RT_3,
+    TaskDes = "MidTermGoal_Des_A2_9",
+    TaskId = 602295,
+    TaskType = 4
+  },
+  [602296] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 15,
+    TargetId = T.RT_3,
+    TaskDes = "MidTermGoal_Des_A2_10",
+    TaskId = 602296,
+    TaskType = 4
+  },
+  [602297] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 20,
+    TargetId = T.RT_3,
+    TaskDes = "MidTermGoal_Des_A2_11",
+    TaskId = 602297,
+    TaskType = 4
+  },
+  [602298] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 10,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_A2_12",
+    TaskId = 602298,
+    TaskType = 4
+  },
+  [602299] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 15,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_A2_13",
+    TaskId = 602299,
+    TaskType = 4
+  },
+  [602300] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 20,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_A2_14",
+    TaskId = 602300,
+    TaskType = 4
+  },
+  [602301] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 30,
+    TargetId = T.RT_5,
+    TaskDes = "MidTermGoal_Des_A2_15",
+    TaskId = 602301,
+    TaskType = 4
+  },
+  [602302] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 100000,
+    TargetId = T.RT_28,
+    TaskDes = "MidTermGoal_Des_A2_16",
+    TaskId = 602302,
+    TaskType = 4
+  },
+  [602303] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 200000,
+    TargetId = T.RT_28,
+    TaskDes = "MidTermGoal_Des_A2_17",
+    TaskId = 602303,
+    TaskType = 4
+  },
+  [602304] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1000,
+    TargetId = T.RT_8,
+    TaskDes = "MidTermGoal_Des_A2_18",
+    TaskId = 602304,
+    TaskType = 4
+  },
+  [602305] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 1500,
+    TargetId = T.RT_8,
+    TaskDes = "MidTermGoal_Des_A2_19",
+    TaskId = 602305,
+    TaskType = 4
+  },
+  [602306] = {
+    EnableDay = 5,
+    EventId = 10300604,
+    JumpUIId = 19,
+    Target = 2000,
+    TargetId = T.RT_8,
+    TaskDes = "MidTermGoal_Des_A2_20",
+    TaskId = 602306,
+    TaskType = 4
   }
 })

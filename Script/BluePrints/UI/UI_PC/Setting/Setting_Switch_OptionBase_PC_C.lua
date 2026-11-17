@@ -961,41 +961,36 @@ end
 function S:SaveRealtimeSunlightOptionSetting()
   SettingUtils.SaveEMCache(self.EMCacheName, self.EMCacheKey, self.NowValue)
   if self.NowValue then
-    GWorld.GameInstance:SetGameScalabilityLevelByName("EM.FixedSunlightDirection", 0)
   else
-    GWorld.GameInstance:SetGameScalabilityLevelByName("EM.FixedSunlightDirection", 1)
   end
 end
 
-function S:SetAntiAliasingMobileOldValue()
-  self.OldValue = SettingUtils.GetEMCache(self.EMCacheName, self.EMCacheKey, self.DefaultValue)
+function S:SetMobileGraphicsOldValue()
+  self.OldValue = SettingUtils.GetMobileGraphicsSettings()[self.CacheName]
 end
 
-function S:RestoreDefaultAntiAliasingMobileOptionSet()
-  self:SaveAntiAliasingMobileOptionSetting()
+function S:RestoreDefaultMobileHDROptionSet()
+  local Settings = SettingUtils.ResetMobileGraphicsSettings(self)
+  self.NowValue = Settings.MobileHDR
+  self.OldValue = self.NowValue
 end
 
-function S:SaveAntiAliasingMobileOptionSetting()
-  if self.OldValue then
-    URuntimeCommonFunctionLibrary.SetConsoleVariableIntValue("r.DefaultFeature.AntiAliasing", 2, 3)
-    SettingUtils.SaveEMCache(self.EMCacheName, self.EMCacheKey, self.NowValue)
-    EventManager:FireEvent(EventID.OnSwitchAntiAliasing, 4)
-  else
-    local Params = {}
-    
-    function Params.RightCallbackFunction()
-      URuntimeCommonFunctionLibrary.SetConsoleVariableIntValue("r.DefaultFeature.AntiAliasing", 2, 3)
-      SettingUtils.SaveEMCache(self.EMCacheName, self.EMCacheKey, self.NowValue)
-      EventManager:FireEvent(EventID.OnSwitchAntiAliasing, 2)
-    end
-    
-    function Params.LeftCallbackFunction()
-      self:SetSwitcher(not self.NowValue)
-    end
-    
-    UIManager(self):ShowCommonPopupUI(100283, Params, self.Parent)
+function S:SaveMobileGraphicsOptionSetting()
+  local bChanged = SettingUtils.SaveMobileGraphicsOption(self, self.CacheName, self.NowValue)
+  self.NowValue = SettingUtils.GetMobileGraphicsSettings()[self.CacheName]
+  if bChanged and self.Parent.OverallPreset then
+    self.Parent.OverallPreset:RefreshOverallPreset()
   end
 end
+
+S.SetMobileHDROldValue = S.SetMobileGraphicsOldValue
+S.SetAntiAliasingMobileOldValue = S.SetMobileGraphicsOldValue
+S.SetAntiAliasingBloomOldValue = S.SetMobileGraphicsOldValue
+S.SaveMobileHDROptionSetting = S.SaveMobileGraphicsOptionSetting
+S.SaveAntiAliasingMobileOptionSetting = S.SaveMobileGraphicsOptionSetting
+S.SaveAntiAliasingBloomOptionSetting = S.SaveMobileGraphicsOptionSetting
+S.RestoreDefaultAntiAliasingMobileOptionSet = S.SaveMobileGraphicsOptionSetting
+S.RestoreDefaultAntiAliasingBloomOptionSet = S.SaveMobileGraphicsOptionSetting
 
 function S:SetMoveLockOldValue()
   self.OldValue = SettingUtils.GetEMCache(self.EMCacheName, self.EMCacheKey, self.DefaultValue)
@@ -1265,8 +1260,22 @@ function S:SavebEnableStrafeCircleOptionSetting()
     self:RevertSwitch(self, self.OldValue)
     return
   end
-  Player:UpdateEnableStrafeCircle(self.NowValue)
+  if Player.UpdateEnableStrafeCircle then
+    Player:UpdateEnableStrafeCircle(self.NowValue)
+  end
   self.OldValue = self.NowValue
+end
+
+function S:SetAutoOpenAFKSupportOldValue()
+  self.OldValue = SettingUtils.GetEMCache(self.EMCacheName, self.EMCacheKey, self.DefaultValue)
+end
+
+function S:RestoreDefaultAutoOpenAFKSupportOptionSet()
+  self:SaveAutoOpenAFKSupportOptionSetting()
+end
+
+function S:SaveAutoOpenAFKSupportOptionSetting()
+  SettingUtils.SaveEMCache(self.EMCacheName, self.EMCacheKey, self.NowValue)
 end
 
 return S

@@ -14,6 +14,7 @@ function BP_EMPlayerState_C:ReceiveEndPlay(EndReason)
   DebugPrint("gmy@BP_EMPlayerState_C:ReceiveEndPlay ", IsClient(self), self.PlayerName)
   self.OnRepbIsEMInactiveDelegate:Clear()
   self.OnReceiveActorStateChangeDelegate:Clear()
+  EventManager:RemoveEvent(EventID.CloseLoading, self)
   self:DungeonOtherPlayerChange(false, EndReason)
 end
 
@@ -86,8 +87,49 @@ end
 function BP_EMPlayerState_C:OnRep_DyingDuration()
 end
 
-function BP_EMPlayerState_C:OnRep_ActivatedDungeonDeliveryPointId()
-  DebugPrint("ayff test OnRep_ActivatedDungeonDeliveryPointId:", self.ActivatedDungeonDeliveryPointId, "Eid:", self.Eid)
+local function IsRiftGameMode(Context)
+  local GameStateObj = GameState(Context)
+  return nil ~= GameStateObj and GameStateObj.GameModeType == "Rift"
+end
+
+function BP_EMPlayerState_C:IsClientLoading()
+  local GameInstance = GWorld and GWorld.GameInstance
+  if not GameInstance then
+    return false
+  end
+  return GameInstance:GetLoadingUI() ~= nil
+end
+
+function BP_EMPlayerState_C:RefreshAfterLoading()
+  EventManager:RemoveEvent(EventID.CloseLoading, self)
+  EventManager:AddEvent(EventID.CloseLoading, self, function()
+    EventManager:RemoveEvent(EventID.CloseLoading, self)
+    self:HandleDeliveryPointChanged()
+  end)
+end
+
+function BP_EMPlayerState_C:RefreshRiftToastWarning()
+  local UIMgr = UIManager(self)
+  if not UIMgr then
+    return
+  end
+  local bCanTeleport = self.ActivatedDungeonDeliveryPointId ~= nil and -1 ~= self.ActivatedDungeonDeliveryPointId
+  if bCanTeleport then
+    UIMgr:LoadUINew("RiftToastWarning")
+    return
+  end
+  local ToastUI = UIMgr:GetUIObj("RiftToastWarning")
+  if ToastUI then
+    ToastUI:Close()
+    DebugPrint("BP_EMPlayerState_C: 大秘境传送提示关闭")
+  end
+end
+
+function BP_EMPlayerState_C:HandleDeliveryPointChanged()
+  if IsRiftGameMode(self) then
+    self:RefreshRiftToastWarning()
+    return
+  end
   if -1 ~= self.ActivatedDungeonDeliveryPointId then
     EventManager:FireEvent(EventID.OnTeleportReady)
     DebugPrint("ayff test set TeleportReady open")
@@ -95,6 +137,16 @@ function BP_EMPlayerState_C:OnRep_ActivatedDungeonDeliveryPointId()
     EventManager:FireEvent(EventID.OnTeleportReady, true)
     DebugPrint("ayff test set TeleportReady close")
   end
+end
+
+function BP_EMPlayerState_C:OnRep_ActivatedDungeonDeliveryPointId()
+  DebugPrint("ayff test OnRep_ActivatedDungeonDeliveryPointId:", self.ActivatedDungeonDeliveryPointId, "Eid:", self.Eid)
+  if self:IsClientLoading() then
+    DebugPrint("BP_EMPlayerState_C: 客户端 Loading 中，延迟补刷传送提示")
+    self:RefreshAfterLoading()
+    return
+  end
+  self:HandleDeliveryPointChanged()
 end
 
 return BP_EMPlayerState_C

@@ -966,6 +966,46 @@ return ReadOnly("UIGuide", {
     GuideId = 164,
     MainGuideTitle = "MAINUIGUIDE_TITLE_DamageChongying_1"
   },
+  [165] = {
+    ChildGuideId = {16501, 16502},
+    GuideId = 165,
+    MainGuideTitle = "MAINUIGUIDE_TITLE_SeasonQuest"
+  },
+  [166] = {
+    ChildGuideId = {16601, 16602},
+    GuideId = 166,
+    MainGuideTitle = "MAINUIGUIDE_TITLE_SeasonTalent"
+  },
+  [169] = {
+    ChildGuideId = {
+      16901,
+      16902,
+      16903
+    },
+    GuideId = 169,
+    MainGuideTitle = "MAINUIGUIDE_TITLE_SeasonAbyss"
+  },
+  [170] = {
+    ChildGuideId = {17001, 17002},
+    GuideId = 170,
+    MainGuideTitle = "MAINUIGUIDE_TITLE_SeasonBoss"
+  },
+  [171] = {
+    ChildGuideId = {
+      17101,
+      17102,
+      17103,
+      17104,
+      17105,
+      17106,
+      17107,
+      17108,
+      17109,
+      17110
+    },
+    GuideId = 171,
+    MainGuideTitle = "MAINUIGUIDE_TITLE_SeasonBagEquipment"
+  },
   [1001] = {
     ChildGuideId = {
       100101,
@@ -1216,6 +1256,16 @@ return ReadOnly("UIGuide", {
     ChildGuideId = {1002401},
     GuideId = 10024,
     MainGuideTitle = "Mon_Guide_Title_Strong_Threefold"
+  },
+  [10025] = {
+    ChildGuideId = {1002501},
+    GuideId = 10025,
+    MainGuideTitle = "Mon_Guide_Title_Strong_Empower"
+  },
+  [10026] = {
+    ChildGuideId = {1002601},
+    GuideId = 10026,
+    MainGuideTitle = "Mon_Guide_Title_Strong_Shred"
   },
   [10100] = {
     ChildGuideId = {1010001},

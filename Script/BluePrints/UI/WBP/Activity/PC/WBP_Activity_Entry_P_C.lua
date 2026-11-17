@@ -114,6 +114,9 @@ function M:Close()
 end
 
 function M:Destruct()
+  if IsValid(self.Activity_Tab) and IsValid(self.Activity_Tab.WBP_Com_Tab_ResourceBar) then
+    self.Activity_Tab.WBP_Com_Tab_ResourceBar:InitSift(nil)
+  end
   self.WidgetBGAnchor:ClearChildren()
   self.Group_Anchor:ClearChildren()
   self.List_Tab.OnCreateEmptyContent:Unbind()
@@ -156,6 +159,7 @@ function M:UpdateUIStyleInPlatform(IsUseGamePad)
 end
 
 function M:UpdateCommonWidgetsStyleInPlatform(IsUseGamePad)
+  self.Activity_Tab.WBP_Com_Tab_ResourceBar:SetSiftGamepadHint(IsUseGamePad)
   if IsUseGamePad then
     self.EventTypeTab.Key_Left:CreateGamepadKey(UIConst.GamePadImgKey.LeftShoulder)
     self.EventTypeTab.Key_Left:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
@@ -183,6 +187,16 @@ function M:GetTopTabInfo()
     InfoCallback = "NotShow"
   }
   return TopTabInfo
+end
+
+function M:OnActivitySiftClicked()
+  local ActivityPage = self.AllCurrentActivityPage and self.AllCurrentActivityPage[self.CurTabId]
+  if not IsValid(ActivityPage) then
+    return
+  end
+  if ActivityPage.OnFilterButtonClicked then
+    ActivityPage:OnFilterButtonClicked()
+  end
 end
 
 function M:OnKeyDown(MyGeometry, InKeyEvent)
@@ -232,6 +246,9 @@ function M:Handle_KeyDownOnGamePad(InKeyName)
   if InKeyName == UIConst.GamePadKey.FaceButtonLeft then
     return false
   elseif InKeyName == UIConst.GamePadKey.RightThumb then
+    if self.Activity_Tab.WBP_Com_Tab_ResourceBar:TryActivateSift() then
+      return true
+    end
     if self.Activity_Tab.WBP_Com_Tab_ResourceBar:IsVisible() then
       self.Activity_Tab.WBP_Com_Tab_ResourceBar:SetFocus()
       self:UpdateUIStyleInPlatform(false)

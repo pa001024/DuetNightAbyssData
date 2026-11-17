@@ -197,6 +197,16 @@ return ReadOnly("ShopTabMain", {
     MainName = "Event_FreeAppearance_tittle01",
     MainTabId = 10015
   },
+  [10016] = {
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Tab/T_Tab_Item.T_Tab_Item'",
+    MainName = "UI_DNASeasonQuest_Shop",
+    MainTabId = 10016
+  },
+  [10017] = {
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Tab/T_Tab_Item.T_Tab_Item'",
+    MainName = "UI_DNASeasonActivity_Shop",
+    MainTabId = 10017
+  },
   [90001] = {
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Tab/T_Tab_ShopClothes.T_Tab_ShopClothes'",
     MainName = "UI_SHOP_SUBTAB_SKIN",

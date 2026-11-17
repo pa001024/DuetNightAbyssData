@@ -1,5 +1,19 @@
 local M = Class("BluePrints.Common.MVC.Model")
 local ActivityUtils = require("Blueprints.UI.WBP.Activity.ActivityUtils")
+local RoomFilterSelections = {}
+
+function M:ClearRoomFilterState()
+  RoomFilterSelections = {}
+end
+
+function M:GetRoomFilterState()
+  return RoomFilterSelections
+end
+
+function M:SetRoomFilterState(SelectedItems)
+  RoomFilterSelections = CommonUtils.DeepCopy(SelectedItems or {})
+  return RoomFilterSelections
+end
 
 local function ClearPendingRoomRankRequest(self, Avatar)
   if Avatar and Avatar.UnregisterRoomDamageListListener then
@@ -11,6 +25,7 @@ end
 function M:Init()
   M.Super.Init(self)
   self.PendingRoomRankRequest = nil
+  EventManager:AddEvent(EventID.OnLoginSuccess, self, self.ClearRoomFilterState)
 end
 
 function M:Destory()

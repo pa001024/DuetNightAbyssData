@@ -70,12 +70,49 @@ function SimpleRewardBox:New()
     SimpleRewardBox.InitConfigCache()
   end
   rawset(_self, "bEmpty", true)
+  rawset(_self, "DropBonusEffectOnce", false)
+  rawset(_self, "DNASeasonRewardRuleEffectOnce", false)
   rawset(_self, "Tags", {})
   rawset(_self, "CacheTagStr", {})
   rawset(_self, "OriginRewardIds", {})
   rawset(_self, "Special", {})
+  rawset(_self, "DropInstances", {})
+  rawset(_self, "DNASeasonEquipInstances", {})
   setmetatable(_self, {__index = IndexFunc})
   return _self
+end
+
+function SimpleRewardBox:AddDropInstance(UniqueId, DropId, Data, Tag, AlreadyPickUp)
+  self.DropInstances[UniqueId] = {
+    UniqueId = UniqueId,
+    DropId = DropId,
+    Data = Data,
+    Tag = Tag,
+    AlreadyPickUp = true == AlreadyPickUp
+  }
+  self.bEmpty = false
+end
+
+function SimpleRewardBox:AddDNASeasonEquipInstance(UniqueId, Data, Tag)
+  self.DNASeasonEquipInstances[UniqueId] = {
+    UniqueId = UniqueId,
+    Data = Data,
+    Tag = Tag
+  }
+  self.bEmpty = false
+end
+
+function SimpleRewardBox:PickUpDropInstance(DropId, UniqueId)
+  local DropInstance = self.DropInstances[UniqueId]
+  if not DropInstance or DropInstance.AlreadyPickUp or DropInstance.DropId ~= DropId then
+    return
+  end
+  DropInstance.AlreadyPickUp = true
+  return DropInstance
+end
+
+function SimpleRewardBox:CanPickUpDropInstance(DropId, UniqueId)
+  return self.DropInstances[UniqueId] and self.DropInstances[UniqueId].AlreadyPickUp == false and self.DropInstances[UniqueId].DropId == DropId
 end
 
 local function FastInsertTag(t, Tag)
@@ -205,6 +242,14 @@ function SimpleRewardBox:Merge(Box, Tag)
       result = true
     end
   end
+  for UniqueId, Instance in pairs(rawget(Box, "DropInstances") or {}) do
+    self.DropInstances[UniqueId] = CommonUtils.DeepCopy(Instance)
+    result = true
+  end
+  for UniqueId, Instance in pairs(rawget(Box, "DNASeasonEquipInstances") or {}) do
+    self.DNASeasonEquipInstances[UniqueId] = CommonUtils.DeepCopy(Instance)
+    result = true
+  end
   local OriginKey = "OriginRewardIds"
   local s_t = rawget(Box, OriginKey)
   if s_t then
@@ -245,9 +290,15 @@ function SimpleRewardBox:Clear()
     rawset(self, CacheRewardName[RewardType], nil)
   end
   self.bEmpty = true
+  self.DropBonusEffectOnce = false
+  self.DNASeasonRewardRuleEffectOnce = false
+  self.IsDNASeasonReward = nil
+  self.DNASeasonRewardBoxes = nil
   self.Tags = {}
   self.CacheTagStr = {}
   self.Special = {}
+  self.DropInstances = {}
+  self.DNASeasonEquipInstances = {}
 end
 
 function SimpleRewardBox:Dump()
@@ -265,6 +316,12 @@ function SimpleRewardBox:Dump()
   if next(self.Special) then
     result.Special = CommonUtils.DeepCopy(self.Special)
   end
+  if next(self.DropInstances) then
+    result.DropInstances = CommonUtils.DeepCopy(self.DropInstances)
+  end
+  if next(self.DNASeasonEquipInstances) then
+    result.DNASeasonEquipInstances = CommonUtils.DeepCopy(self.DNASeasonEquipInstances)
+  end
   return result
 end
 
@@ -281,6 +338,16 @@ local function MergeDumpInner(target, source)
   for key, value in pairs(source) do
     if "Special" == key then
       MergeSpecial(target.Special, value)
+    elseif "DropInstances" == key then
+      target.DropInstances = target.DropInstances or {}
+      for UniqueId, Instance in pairs(value) do
+        target.DropInstances[UniqueId] = CommonUtils.DeepCopy(Instance)
+      end
+    elseif "DNASeasonEquipInstances" == key then
+      target.DNASeasonEquipInstances = target.DNASeasonEquipInstances or {}
+      for UniqueId, Instance in pairs(value) do
+        target.DNASeasonEquipInstances[UniqueId] = CommonUtils.DeepCopy(Instance)
+      end
     else
       local v_type = type(value)
       if "table" == v_type then
@@ -322,6 +389,12 @@ function SimpleRewardBox:DumpAll()
   end
   if next(self.Special) then
     result.Special = CommonUtils.DeepCopy(self.Special)
+  end
+  if next(self.DropInstances) then
+    result.DropInstances = CommonUtils.DeepCopy(self.DropInstances)
+  end
+  if next(self.DNASeasonEquipInstances) then
+    result.DNASeasonEquipInstances = CommonUtils.DeepCopy(self.DNASeasonEquipInstances)
   end
   return result
 end

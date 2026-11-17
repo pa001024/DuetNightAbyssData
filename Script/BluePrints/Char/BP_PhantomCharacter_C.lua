@@ -18,10 +18,6 @@ end
 
 function BP_PhantomCharacter:ClientInitInfoNew(Context)
   self:InitUIWidgetComponent()
-  if self.PhantomOwner and self.PhantomOwner:IsMainPlayer() then
-    self:AddInteractiveTrigger()
-    self.InteractiveTriggerComponent.SpecInteractiveComps:Add(UPickUpInteractiveComponent:StaticClass())
-  end
   if self.BP_RecoverInteractiveComponent then
     self.BP_RecoverInteractiveComponent:InitCharInfo()
   end
@@ -30,10 +26,6 @@ end
 function BP_PhantomCharacter:ClientInitInfo(Info)
   BP_PhantomCharacter.Super.ClientInitInfo(self, Info)
   self:InitUIWidgetComponent()
-  if self.PhantomOwner and self.PhantomOwner:IsMainPlayer() then
-    self:AddInteractiveTrigger()
-    self.InteractiveTriggerComponent.SpecInteractiveComps:Add(UPickUpInteractiveComponent:StaticClass())
-  end
   if self.BP_RecoverInteractiveComponent then
     self.BP_RecoverInteractiveComponent:InitCharInfo()
   end

@@ -96,7 +96,7 @@ local function BuildCommonRankingParams(SelfRankInfo, TopNInfo)
     SelfRankInfo = {
       [1] = SelfRankInfo or {}
     },
-    RankEmptyText = "RaidDungeon_Rank_Empty",
+    RankEmptyText = "UI_AppearanceScore_NoRanktoast",
     PreviewActorTabId = 1
   }
 end

@@ -5,8 +5,26 @@ local M = Class({
   "BluePrints.Common.TimerMgr"
 })
 
+function M:Initialize(Initializer)
+  self.SiftOwner = nil
+  self.SiftCallback = nil
+end
+
 function M:Construct()
   self.ResourceBarWidget = {}
+  if IsValid(self.Controller_Sift) then
+    self.Controller_Sift:CreateCommonKey({
+      KeyInfoList = {
+        {
+          Type = "Img",
+          ImgShortPath = UIConst.GamePadImgKey.RightThumb
+        }
+      }
+    })
+  end
+  if IsValid(self.Panel_Controller_Sift) then
+    self.Panel_Controller_Sift:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
   self.bIsFocusable = true
   self.bHasFocusedDescendants = false
   self.GameInputModeSubsystem = UGameInputModeSubsystem.GetGameInputModeSubsystem(self:GetOwningPlayer())
@@ -17,6 +35,11 @@ function M:Construct()
 end
 
 function M:Destruct()
+  if IsValid(self.Btn_Sift) and self.SiftOwner and self.SiftCallback then
+    self.Btn_Sift:UnBindEventOnClicked(self.SiftOwner, self.SiftCallback)
+  end
+  self.SiftOwner = nil
+  self.SiftCallback = nil
   if self.BubbleTimers then
     for TimerId, _ in pairs(self.BubbleTimers) do
       if self:IsExistTimer(TimerId) then
@@ -206,6 +229,54 @@ function M:SetGamePadKeyImgByPath(Path)
   self.KeyImg_GamePad.Img:SetBrushFromTexture(Img)
 end
 
+function M:InitSift(Info)
+  if self.SiftOwner and self.SiftCallback then
+    self.Btn_Sift:UnBindEventOnClicked(self.SiftOwner, self.SiftCallback)
+  end
+  self.SiftOwner = nil
+  self.SiftCallback = nil
+  local bVisible = nil ~= Info and Info.bVisible == true
+  self.HBox_Sift:SetVisibility(bVisible and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+  self:SetSiftText(Info and Info.TextMapKey)
+  self:SetSiftActive(nil ~= Info and true == Info.bActive)
+  if bVisible and Info.Owner and type(Info.OnClicked) == "function" then
+    self.SiftOwner = Info.Owner
+    self.SiftCallback = Info.OnClicked
+    self.Btn_Sift:BindEventOnClicked(self.SiftOwner, self.SiftCallback)
+  end
+  self:SetSiftGamepadHint(self.CurInputDeviceType == ECommonInputType.Gamepad)
+end
+
+function M:SetSiftText(TextMapKey)
+  if not IsValid(self.Text_Sift) then
+    return
+  end
+  local bHasText = nil ~= TextMapKey and "" ~= TextMapKey
+  self.Text_Sift:SetText(bHasText and GText(TextMapKey) or "")
+  self.Text_Sift:SetVisibility(bHasText and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+end
+
+function M:SetSiftGamepadHint(bUseGamepad)
+  local bShow = bUseGamepad and self.HBox_Sift:GetVisibility() ~= UIConst.VisibilityOp.Collapsed and self.SiftOwner ~= nil and type(self.SiftCallback) == "function"
+  self.Panel_Controller_Sift:SetVisibility(bShow and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+  self:RefreshGamePadKey()
+end
+
+function M:TryActivateSift()
+  if not self:IsVisible() or self.HBox_Sift:GetVisibility() == UIConst.VisibilityOp.Collapsed then
+    return false
+  end
+  if not self.SiftOwner or type(self.SiftCallback) ~= "function" then
+    return false
+  end
+  self.SiftCallback(self.SiftOwner)
+  return true
+end
+
+function M:SetSiftActive(bActive)
+  self.WS_Sift:SetActiveWidgetIndex(bActive and 1 or 0)
+end
+
 function M:InitGamePadTip(Params)
   if Params.bNeedLongPressInfo then
     Params.KeyInfo.bLongPress = true
@@ -289,7 +360,9 @@ end
 
 function M:RefreshGamePadKey()
   if self.CurInputDeviceType == ECommonInputType.Gamepad then
-    if self.bHasFocusedDescendants and self.Panel_ResourceBar:IsVisible() then
+    if IsValid(self.Panel_Controller_Sift) and self.Panel_Controller_Sift:GetVisibility() ~= UIConst.VisibilityOp.Collapsed then
+      self:HideGamePadKey(true)
+    elseif self.bHasFocusedDescendants and self.Panel_ResourceBar:IsVisible() then
       self:HideGamePadKey(true)
     else
       self:HideGamePadKey(false)

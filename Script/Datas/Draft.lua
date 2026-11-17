@@ -3872,6 +3872,31 @@ return ReadOnly("Draft", {
     Sound = "SOUND_ITEM_PAPER",
     Time = 30
   },
+  [151739] = {
+    AccessKey = T.RT_32,
+    Batch = true,
+    DraftId = 151739,
+    FoundryCost = T.RT_1,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Mod_Mephisto01_Red.T_Draft_Mod_Mephisto01_Red",
+    ProductId = 51739,
+    ProductNum = 1,
+    ProductType = "Mod",
+    Rarity = 5,
+    ReleaseVersion = 100,
+    Resource = {
+      [1] = {
+        Id = 41739,
+        Num = 5,
+        Type = "Mod"
+      }
+    },
+    ResourceToCoinType = 102,
+    ResourceValue = 50,
+    ShowInBag = 1,
+    ShowInDraftArchive = true,
+    Sound = "SOUND_ITEM_PAPER",
+    Time = 30
+  },
   [151741] = {
     AccessKey = T.RT_32,
     Batch = true,
@@ -4467,6 +4492,31 @@ return ReadOnly("Draft", {
     Resource = {
       [1] = {
         Id = 41768,
+        Num = 5,
+        Type = "Mod"
+      }
+    },
+    ResourceToCoinType = 102,
+    ResourceValue = 50,
+    ShowInBag = 1,
+    ShowInDraftArchive = true,
+    Sound = "SOUND_ITEM_PAPER",
+    Time = 30
+  },
+  [151769] = {
+    AccessKey = T.RT_32,
+    Batch = true,
+    DraftId = 151769,
+    FoundryCost = T.RT_1,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Mod_Mephisto01_Orange.T_Draft_Mod_Mephisto01_Orange",
+    ProductId = 51769,
+    ProductNum = 1,
+    ProductType = "Mod",
+    Rarity = 5,
+    ReleaseVersion = 100,
+    Resource = {
+      [1] = {
+        Id = 41769,
         Num = 5,
         Type = "Mod"
       }
@@ -9791,6 +9841,34 @@ return ReadOnly("Draft", {
     Sound = "SOUND_ITEM_PAPER",
     Time = 180
   },
+  [910699] = {
+    AccessKey = T.RT_110,
+    DraftId = 910699,
+    FoundryCost = T.RT_114,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Katana_Yemei.T_Draft_Katana_Yemei",
+    ProductId = 10699,
+    ProductNum = 1,
+    ProductType = "Weapon",
+    Rarity = 5,
+    ReleaseVersion = 150,
+    Resource = {
+      [1] = {
+        Id = 15020,
+        Num = 5,
+        Type = "Resource"
+      },
+      [2] = {
+        Id = 15008,
+        Num = 50,
+        Type = "Resource"
+      }
+    },
+    ResourceValue = -1,
+    ShowInBag = 1,
+    ShowInDraftArchive = true,
+    Sound = "SOUND_ITEM_PAPER",
+    Time = 180
+  },
   [920101] = {
     AccessKey = T.RT_110,
     DraftId = 920101,
@@ -9917,6 +9995,40 @@ return ReadOnly("Draft", {
       },
       [4] = {
         Id = 12165,
+        Num = 1,
+        Type = "Resource"
+      }
+    },
+    ResourceValue = -1,
+    ShowInBag = 1,
+    ShowInDraftArchive = true,
+    Sound = "SOUND_ITEM_PAPER",
+    Time = 180
+  },
+  [920105] = {
+    AccessKey = T.RT_113,
+    DraftId = 920105,
+    FoundryCost = T.RT_114,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Pistol_Tiancai.T_Draft_Pistol_Tiancai",
+    ProductId = 20105,
+    ProductNum = 1,
+    ProductType = "Weapon",
+    Rarity = 5,
+    ReleaseVersion = 150,
+    Resource = {
+      [1] = T.RT_115,
+      [2] = {
+        Id = 12181,
+        Num = 1,
+        Type = "Resource"
+      },
+      [3] = {
+        Id = 12182,
+        Num = 1,
+        Type = "Resource"
+      },
+      [4] = {
+        Id = 12183,
         Num = 1,
         Type = "Resource"
       }
@@ -10260,6 +10372,40 @@ return ReadOnly("Draft", {
       },
       [4] = {
         Id = 12180,
+        Num = 1,
+        Type = "Resource"
+      }
+    },
+    ResourceValue = -1,
+    ShowInBag = 1,
+    ShowInDraftArchive = true,
+    Sound = "SOUND_ITEM_PAPER",
+    Time = 180
+  },
+  [920307] = {
+    AccessKey = T.RT_110,
+    DraftId = 920307,
+    FoundryCost = T.RT_114,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Cannon_Ronghuo.T_Draft_Cannon_Ronghuo",
+    ProductId = 20307,
+    ProductNum = 1,
+    ProductType = "Weapon",
+    Rarity = 5,
+    ReleaseVersion = 150,
+    Resource = {
+      [1] = T.RT_115,
+      [2] = {
+        Id = 12184,
+        Num = 1,
+        Type = "Resource"
+      },
+      [3] = {
+        Id = 12185,
+        Num = 1,
+        Type = "Resource"
+      },
+      [4] = {
+        Id = 12186,
         Num = 1,
         Type = "Resource"
       }

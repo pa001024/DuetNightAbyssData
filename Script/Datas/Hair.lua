@@ -307,6 +307,19 @@ return ReadOnly("Hair", {
     ReleaseVersion = 130,
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [3203] = {
+    BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar_Icon/T_Icon_Kajia.T_Icon_Kajia'",
+    CharId = 3203,
+    CharPartId = 320302,
+    ExcludeCollect = true,
+    ExcludeCollectServer = true,
+    HairId = 3203,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar_Icon/T_Icon_Kajia.T_Icon_Kajia'",
+    LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar_Icon/T_Icon_Kajia.T_Icon_Kajia'",
+    Rarity = 0,
+    ReleaseVersion = 180,
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [3301] = {
     BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar_Icon/T_Icon_Maer.T_Icon_Maer'",
     CharId = 3301,
@@ -850,6 +863,19 @@ return ReadOnly("Hair", {
     LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Fashion/T_Fashion_Falu_01.T_Fashion_Falu_01'",
     Rarity = 5,
     ReleaseVersion = 160,
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [320392] = {
+    BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Fashion/T_Fashion_Kajia_01.T_Fashion_Kajia_01'",
+    CharId = 3203,
+    CharPartId = 320392,
+    ExcludeCollect = true,
+    HairId = 320392,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Fashion/T_Fashion_Kajia_01.T_Fashion_Kajia_01'",
+    LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Fashion/T_Fashion_Kajia_01.T_Fashion_Kajia_01'",
+    Name = "UI_Skin_Name_320301",
+    Rarity = 5,
+    ReleaseVersion = 180,
     Sound = "SOUND_ITEM_NORMAL"
   },
   [410292] = {

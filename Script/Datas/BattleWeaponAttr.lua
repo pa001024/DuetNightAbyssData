@@ -215,6 +215,12 @@ return ReadOnly("BattleWeaponAttr", {
     MeleeWeaponAttrDisplay = "AlwaysFalse",
     RangedWeaponAttrDisplay = "AlwaysFalse"
   },
+  HxRate = {
+    AttrName = "HxRate",
+    DefaultValue = 0,
+    MeleeWeaponAttrDisplay = "AlwaysFalse",
+    RangedWeaponAttrDisplay = "AlwaysFalse"
+  },
   HyperTriggerConvertRate = {
     AttrName = "HyperTriggerConvertRate",
     DefaultValue = 1,

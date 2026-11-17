@@ -21236,6 +21236,47 @@
     ]
   },
   {
+    "id": 320301,
+    "charId": 3203,
+    "name": "A Welcome Gift",
+    "desc": "To burn or to warm — sometimes, the difference lies in a single thought.",
+    "memoryName": "Drink: Boiling Point",
+    "memoryDesc": "The most unexpected tools often bring things to a boil the fastest.",
+    "reward": 7050,
+    "consume": {
+      "19001": 2,
+      "19008": 2
+    }
+  },
+  {
+    "id": 320302,
+    "charId": 3203,
+    "name": "Kind Souls",
+    "desc": "Virtue often flows in silence. The kind never proclaim their goodness aloud.",
+    "memoryName": "Drink: Priceless Treasure",
+    "memoryDesc": "Colorless and tasteless, yet indispensable — a priceless treasure found in every corner.",
+    "reward": 7051,
+    "consume": {
+      "19002": 5,
+      "19006": 5,
+      "19007": 5
+    }
+  },
+  {
+    "id": 320303,
+    "charId": 3203,
+    "name": "Blooms and Bombs",
+    "desc": "A new world is made not with flowers, but with explosions.",
+    "memoryName": "Drink: Spirited Delight",
+    "memoryDesc": "Even the finest brew turns harsh and hard to swallow after being battered by wind and sand.",
+    "reward": 7052,
+    "consume": {
+      "19002": 8,
+      "19004": 8,
+      "19005": 8
+    }
+  },
+  {
     "id": 330101,
     "charId": 3301,
     "name": "The Scavenger's Work",

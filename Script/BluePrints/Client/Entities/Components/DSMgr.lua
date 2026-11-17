@@ -1,7 +1,10 @@
 local Component = {}
 
-function Component:ConnectAndEnterDS(DSIp, DSPort, DungeonId, CurrentRewards)
+function Component:ConnectAndEnterDS(DSIp, DSPort, DungeonId, CurrentRewards, SeasonDungeon)
   self.logger.info("DSMgr ConnectAndEnterDS")
+  self.SeasonDungeonRun = SeasonDungeon and CommonUtils.CopyTable(SeasonDungeon) or nil
+  self.SeasonDungeonSettlement = nil
+  self:CaptureDNASeasonTopLevel(self.SeasonDungeonRun, DungeonId)
   self.AvatarBattleInfo = nil
   self.CacheDSInfo = {
     DSIp = DSIp,

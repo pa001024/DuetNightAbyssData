@@ -294,6 +294,10 @@ end
 function M:PlayCharInVideo()
   self.SpineContent:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
   local CharInfo = DataMgr.Char[self.TargetId]
+  if CharInfo and (not CharInfo.VideoInPath or CharInfo.VideoInPath == "") and CharInfo.VideoLoopPath and "" ~= CharInfo.VideoLoopPath then
+    self:OnCharInVideoEnd()
+    return
+  end
   if CharInfo and CharInfo.VideoInPath and self.CharVideoUI.WBP_VideoPlayer and self.CharVideoUI.WBP_LoopVideoPlayer then
     self.CharVideoUI.WBP_VideoPlayer:HideSkipButton(true)
     self.CharVideoUI.WBP_VideoPlayer:BindEventToMediaPlayEnd(self, self.OnCharInVideoEnd)

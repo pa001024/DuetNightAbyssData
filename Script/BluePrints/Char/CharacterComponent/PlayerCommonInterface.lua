@@ -382,7 +382,7 @@ function PlayerCommonInterface:ChangeToNewWeapon(WeaponId)
   local NewWeapons = {}
   table.insert(NewWeapons, {WeaponId = WeaponId, Weight = 1.5})
   for _WeaponId, _Weapon in pairs(self.Weapons) do
-    if not _Weapon.IsChild then
+    if not _Weapon.bChildWeapon then
       if _Weapon:HasTag("Ultra") or _Weapon:HasTag("Condemn") then
         table.insert(NewWeapons, {WeaponId = _WeaponId, Weight = 3})
       elseif IsMelee then

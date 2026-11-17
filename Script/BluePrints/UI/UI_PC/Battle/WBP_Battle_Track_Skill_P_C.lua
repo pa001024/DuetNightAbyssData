@@ -7,8 +7,9 @@ local TRACK_ATTACK_SKILL_NAME = "Attack"
 
 local function GetKeyboardKey(ActionName, Fallback)
   local Avatar = GWorld and GWorld:GetAvatar()
-  if Avatar and Avatar.ActionMapping and Avatar.ActionMapping[ActionName] then
-    return Avatar.ActionMapping[ActionName]
+  local KeyName = Avatar and Avatar:GetCurrentKeyMapping()[ActionName]
+  if KeyName then
+    return KeyName
   end
   if DataMgr and DataMgr.KeyBoardMap and DataMgr.KeyBoardMap[ActionName] then
     return DataMgr.KeyBoardMap[ActionName].Key or Fallback

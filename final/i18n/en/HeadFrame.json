@@ -350,5 +350,40 @@
     "desc": "Used as an avatar frame.",
     "icon": "T_Head_Frame49",
     "access": "Available from events"
+  },
+  {
+    "id": 10054,
+    "name": "Helix Labyrinth",
+    "desc": "UI_HeadFrame_Des_10054",
+    "icon": "",
+    "access": "Source: Helix Labyrinth Ranking Rewards"
+  },
+  {
+    "id": 10055,
+    "name": "Nine-Tailed Fox: Bloomshade",
+    "desc": "Used as an avatar frame.",
+    "icon": "T_Head_Frame50",
+    "access": "Available from events"
+  },
+  {
+    "id": 10056,
+    "name": "Nine-Tailed Fox: Foxfire",
+    "desc": "Used as an avatar frame.",
+    "icon": "T_Head_Frame51",
+    "access": "Available from events"
+  },
+  {
+    "id": 10057,
+    "name": "Katya: Starlight",
+    "desc": "Used as an avatar frame.",
+    "icon": "T_Head_Frame52",
+    "access": "Available through Monthly Pass"
+  },
+  {
+    "id": 10058,
+    "name": "UI_HeadFrame_Name_10058",
+    "desc": "Used as an avatar frame.",
+    "icon": "T_Head_Frame54",
+    "access": "Available through Monthly Pass"
   }
 ]

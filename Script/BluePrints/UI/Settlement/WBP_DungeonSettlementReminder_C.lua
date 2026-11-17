@@ -14,7 +14,11 @@ function M:OnLoaded(...)
     return
   end
   local Describe = ""
-  if Avatar:IsInDungeon() then
+  local DungeonId = type(self.BattleInfo) == "number" and self.BattleInfo or nil
+  local NestBossCfg = DungeonId and DataMgr.NestBossInfo and DataMgr.NestBossInfo[DungeonId]
+  if NestBossCfg and NestBossCfg.HardBossName then
+    Describe = GText(NestBossCfg.HardBossName)
+  elseif Avatar:IsInDungeon() then
     local DungeonInfo = self:GetDungeonInfo(self.BattleInfo)
     Describe = self:GetDungeonName(DungeonInfo)
   elseif Avatar:IsInHardBoss() then

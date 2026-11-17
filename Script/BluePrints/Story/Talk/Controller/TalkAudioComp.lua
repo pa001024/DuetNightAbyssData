@@ -95,13 +95,20 @@ function TalkAudioComp_C:PlayAudio(VoiceName, SrcActor, OriginalCallback, ExtraI
     end
   end
   
-  if bPauseResume and not AudioManager:IsSoundStoped_CPP(self.sound_event_instance) then
+  local ExtraInfo = ExtraInfo or {}
+  local bTurnOffVoice = ExtraInfo.bTurnOffVoice and AudioManager.bTurnOffTalkVoice
+  if bPauseResume and not bTurnOffVoice and not AudioManager:IsSoundStoped_CPP(self.sound_event_instance) then
     self.SoundFinishCallback = Callback
     return
   end
   self:StopVOSound()
+  self:ClearPlayAudioProxy()
   self.bCallbackExecuted = false
   self.SoundFinishCallback = Callback
+  if bTurnOffVoice then
+    Callback()
+    return
+  end
   if not VoiceName then
     if Callback then
       Callback()
@@ -109,7 +116,6 @@ function TalkAudioComp_C:PlayAudio(VoiceName, SrcActor, OriginalCallback, ExtraI
     return
   end
   self.PauseEventVolume = nil
-  local ExtraInfo = ExtraInfo or {}
   self.ExtraInfo = ExtraInfo
   local AssetPaths = self:GetAssetPaths(AudioManager, VoiceName, ExtraInfo.ExStoryInfo)
   if not AssetPaths or 0 == #AssetPaths then
@@ -120,7 +126,6 @@ function TalkAudioComp_C:PlayAudio(VoiceName, SrcActor, OriginalCallback, ExtraI
     self.ExtraInfo = nil
     return
   end
-  self:ClearPlayAudioProxy()
   
   local function OnComplete()
     self.bStopSoundWhenClear = true

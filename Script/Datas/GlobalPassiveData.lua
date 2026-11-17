@@ -242,7 +242,7 @@ return ReadOnly("GlobalPassiveData", {
     Vars = {
       Buff = 2016121,
       DamageTag = "Skill",
-      HitCount = 20,
+      HitCount = 10,
       LastTime = 10
     }
   },
@@ -513,11 +513,22 @@ return ReadOnly("GlobalPassiveData", {
   },
   [20304] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Abyss/BP_AbyssGP_SpAddBuff.BP_AbyssGP_SpAddBuff",
+    Camp = "Player",
     ID = 20304,
     Vars = {
       Buff = 2010304,
       LastTime = 15,
       SpCost = 15
+    }
+  },
+  [20305] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Abyss/BP_AbyssGP_DmgUpByBuff.BP_AbyssGP_DmgUpByBuff",
+    Camp = "Player",
+    ID = 20305,
+    Vars = {
+      BuffType = 110,
+      DmgRate = 0.1,
+      Max = 5
     }
   },
   [20401] = {
@@ -767,6 +778,18 @@ return ReadOnly("GlobalPassiveData", {
       LastTime = 3,
       MaxRate = 0.5,
       Penetration = 0.1
+    }
+  },
+  [30108] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Raid/BP_RaidGP_018.BP_RaidGP_018",
+    Camp = "Player",
+    ID = 30108,
+    Vars = {
+      BaseValue = 1,
+      Divider = 0.4,
+      LastTime = 6,
+      MaxRate = 0.5,
+      Penetration = 0.05
     }
   },
   [30101001] = {

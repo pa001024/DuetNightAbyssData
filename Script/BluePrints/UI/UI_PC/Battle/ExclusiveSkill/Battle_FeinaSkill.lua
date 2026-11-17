@@ -19,6 +19,8 @@ end
 
 function M:InitBuffParam(PlayerCharacter, Params)
   self.Owner = PlayerCharacter
+  self.AllElementBuffId = type(Params) == "table" and Params.AllElementBuffId or nil
+  self.bAllElementBuff = false
   self:K2_SetBuffsOwner(PlayerCharacter)
   self:RegisterOnBuffsChangedDelegate()
   self.Buff2Anim = {}
@@ -27,10 +29,12 @@ function M:InitBuffParam(PlayerCharacter, Params)
   self.BuffAnimPlaying = {}
   if Params then
     for BuffId, BuffIndex in pairs(Params) do
-      self.Buff2Anim[BuffId] = self.BuffAnims[BuffIndex]
-      self.Buff2State[BuffId] = false
-      self.Buff2Index[BuffId] = BuffIndex
-      self.BuffAnimPlaying[BuffIndex] = false
+      if type(BuffId) == "number" then
+        self.Buff2Anim[BuffId] = self.BuffAnims[BuffIndex]
+        self.Buff2State[BuffId] = false
+        self.Buff2Index[BuffId] = BuffIndex
+        self.BuffAnimPlaying[BuffIndex] = false
+      end
     end
   end
   self.bHasBuff = false
@@ -48,12 +52,23 @@ function M:IsBuffIndexActive(BuffIndex)
   return false
 end
 
+function M:SetAllElementAnim(bActive)
+  if bActive then
+    EMUIAnimationSubsystem:EMPlayAnimation(self, self.All_Hover)
+  else
+    self:ResetToNormal()
+  end
+end
+
 function M:ResetToNormal(ExceptIndex)
   self:StopAllAnimations()
   for Index, NormalAnim in ipairs(self.SummonNormalAnim) do
     if Index ~= ExceptIndex then
       EMUIAnimationSubsystem:EMPlayAnimation(self, NormalAnim)
     end
+  end
+  if self.bAllElementBuff then
+    return
   end
   for BuffIndex, BuffAnim in pairs(self.BuffAnims) do
     local bHasActiveBuff = self.Buff2State and self.Buff2Index and self:IsBuffIndexActive(BuffIndex)
@@ -227,11 +242,20 @@ end
 function M:OnBuffsChanged(Buffs)
   local NewBuffState = {}
   local bHasAnyBuff = false
+  local bHasAllElementBuff = false
   for _, Buff in pairs(Buffs) do
-    if IsValid(Buff) and Buff.BuffId and nil ~= self.Buff2Anim[Buff.BuffId] then
-      NewBuffState[Buff.BuffId] = true
-      bHasAnyBuff = true
+    if IsValid(Buff) then
+      if self.AllElementBuffId and Buff.BuffId == self.AllElementBuffId then
+        bHasAllElementBuff = true
+      elseif Buff.BuffId and nil ~= self.Buff2Anim[Buff.BuffId] then
+        NewBuffState[Buff.BuffId] = true
+        bHasAnyBuff = true
+      end
     end
+  end
+  if bHasAllElementBuff ~= self.bAllElementBuff then
+    self.bAllElementBuff = bHasAllElementBuff
+    self:SetAllElementAnim(bHasAllElementBuff)
   end
   if bHasAnyBuff then
     if not self.bHasBuff then
@@ -241,6 +265,9 @@ function M:OnBuffsChanged(Buffs)
   elseif self.bHasBuff then
     self:EndRefreshBuffTime()
     self.bHasBuff = false
+  end
+  if bHasAllElementBuff then
+    return
   end
   for BuffId, OldState in pairs(self.Buff2State) do
     local NewState = not not NewBuffState[BuffId]

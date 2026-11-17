@@ -60,6 +60,8 @@ UIConst.UPGRADEPROMPT = "/Game/UI/WBP/Common/Dialog/WBP_Com_Dialog_Upgrade_Promp
 UIConst.SKILLLEVELUP = "/Game/UI/WBP/Armory/Widget/CharSkill/WBP_Armory_CharSkillLevelUp.WBP_Armory_CharSkillLevelUp"
 UIConst.BAGSTUFFSALESELECTPC = "/Game/UI/WBP/Bag/PC/WBP_Bag_Sell_P.WBP_Bag_Sell_P_C"
 UIConst.BAGSTUFFSALESELECTMOBILE = "/Game/UI/WBP/Bag/Mobile/WBP_Bag_Sell_M.WBP_Bag_Sell_M_C"
+UIConst.DNASEASONBAG_PC = "/Game/UI/WBP/Season/PC/WBP_Season_Bag_P.WBP_Season_Bag_P_C"
+UIConst.DNASEASONBAG_MOBILE = "/Game/UI/WBP/Season/Mobile/WBP_Season_Bag_M.WBP_Season_Bag_M_C"
 UIConst.WALNUTBAGSALESELECT = "/Game/UI/WBP/Walnut/PC/WBP_Walnut_Bag_Sell_P.WBP_Walnut_Bag_Sell_P"
 UIConst.BAGITEMDETAILS = "/Game/UI/WBP/Bag/Widget/WBP_Bag_Detail.WBP_Bag_Detail"
 UIConst.FORGEMAIN = "/Game/UI/UI_PC/Forging/Page/Forging_Main_Page_PC.Forging_Main_Page_PC"
@@ -209,6 +211,11 @@ UIConst.AllUIConfig = {
     resource = UIConst.BATTLEWEAPONHINT
   },
   BagStuffSelectToList = {popup = false, addtostack = false},
+  DNASeasonBag = {
+    popup = true,
+    addtostack = true,
+    needuimode = true
+  },
   TaskPanel = {
     popup = true,
     addtostack = false,

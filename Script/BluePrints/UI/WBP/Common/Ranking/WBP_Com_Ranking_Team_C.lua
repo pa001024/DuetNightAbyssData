@@ -22,11 +22,7 @@ function M:Init(Data)
       self.WS_Show:SetActiveWidgetIndex(1)
     end
     if self.Text_Hide then
-      local HiddenText = GText(SquadHiddenTextKey)
-      if not HiddenText or "" == HiddenText or HiddenText == SquadHiddenTextKey then
-        HiddenText = "阵容不可见"
-      end
-      self.Text_Hide:SetText(HiddenText)
+      self.Text_Hide:SetText(GText(SquadHiddenTextKey))
     end
     return
   end

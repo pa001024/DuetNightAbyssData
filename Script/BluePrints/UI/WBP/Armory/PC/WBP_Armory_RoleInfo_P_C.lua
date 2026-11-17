@@ -32,12 +32,16 @@ function M:RefreshOpInfoByInputDevice(CurInputDevice, CurGamepadName)
       self.Button_More:SetFocus()
     end
   end
+  self:RefreshKeyEvents()
+end
+
+function M:RefreshKeyEvents()
   self:ClearAllKeyEvents()
   self:AddKeyDownEvent(UIConst.GamePadKey.RightThumb, self.OnGamepadRightThumbstick)
   self:AddKeyClickEvent(UIConst.GamePadKey.FaceButtonLeft, self.OnFaceButtonLeftClick)
   self:AddKeyUpEvent(UIConst.GamePadKey.FaceButtonTop, self.OnFaceButtonTopKeyUp)
   self:AddLongPressEvent(UIConst.GamePadKey.FaceButtonLeft, 1, self.OnGamepad_FaceButton_Left_LongPressStart, self.OnGamepad_FaceButton_Left_LongPressCancel, self.OnGamepad_FaceButton_Left_LongPressEnd)
-  if self.UnlockBtnParams and self.UnlockBtnParams.bShowCoin then
+  if not self.IsPreviewMode and self.IsTargetUnowned and 1 == self.WidgetSwitcher_State:GetActiveWidgetIndex() and self.Btn_Unlock:IsVisible() and self.UnlockBtnParams and self.UnlockBtnParams.bShowCoin and self.UnlockBtnParams.ResourceKeyInfos and self.UnlockBtnParams.ResourceKeyInfos.bLongPress then
     self:AddLongPressEvent(UIConst.GamePadKey.FaceButtonTop, 1, self.OnGamepad_FaceButton_Top_LongPressStart, self.OnGamepad_FaceButton_Top_LongPressCancel, self.OnGamepad_FaceButton_Top_LongPressEnd)
   end
 end
@@ -133,6 +137,7 @@ function M:Init(Params)
   self._OnAddedToFocusPath = Params.OnAddedToFocusPath
   self._OnRemovedFromFocusPath = Params.OnRemovedFromFocusPath
   self:InitNavigationRules()
+  self:RefreshKeyEvents()
 end
 
 function M:OnParentKeyDown(MyGeometry, InKeyEvent)

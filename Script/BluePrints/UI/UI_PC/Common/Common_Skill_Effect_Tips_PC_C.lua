@@ -50,6 +50,7 @@ end
 function M:UpdateInfos(SkillId, Level, WeaponId)
   self.SkillId = SkillId
   self.Level = Level
+  self.SkillData = nil
   self.CurrentTab = 1
   self.AttrCount = 0
   self.Key:SetVisibility(UIConst.VisibilityOp.Collapsed)
@@ -109,8 +110,8 @@ function M:UpdateInfos(SkillId, Level, WeaponId)
       end
       local Avatar = GWorld:GetAvatar()
       local Key
-      if Avatar and Avatar.ActionMapping then
-        Key = Avatar.ActionMapping[data.SkillType]
+      if Avatar then
+        Key = Avatar:GetCurrentKeyMapping()[data.SkillType]
       end
       if not Key and DataMgr.KeyboardMap[data.SkillType] then
         Key = DataMgr.KeyboardMap[data.SkillType].Key

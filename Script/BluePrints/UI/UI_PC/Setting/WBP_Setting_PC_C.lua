@@ -65,9 +65,11 @@ function WBP_Setting_PC_C:OnLoaded(...)
   self.Plan1CurrentLayout = 1
   self.Plan2CurrentLayout = 2
   self.Plan3CurrentLayout = 7
+  self.KeyboardPlanIndex = 1
   local Avatar = GWorld:GetAvatar()
   if Avatar then
     self.Plan1CurrentLayout, self.Plan2CurrentLayout, self.Plan3CurrentLayout = Avatar:GetMappedPlanCurrentLayout()
+    self.KeyboardPlanIndex = Avatar:GetCurrentKeyboardPlanIndex()
   end
   rawset(self, "SettingUIs", {})
   rawset(self, "HoverContentList", {})
@@ -81,7 +83,6 @@ function WBP_Setting_PC_C:OnLoaded(...)
   self:InitSettingParameter()
   self:InitCommonTab(1, false)
   self:AddTimer(0.033, self.ListenScreenResolution, true, 0.0, "ListenScreenResolution", true)
-  self:UpdateGPUMemoryInfo()
   if not self.IsInLoginMainPage then
     UIManager(self):SwitchUINpcCamera(true, "Setting", self.NpcId, {
       IsHaveInOutAnim = self.IsNeedPlayNpcAnim
@@ -268,7 +269,10 @@ function WBP_Setting_PC_C:FocusToOptionFirstWidget()
     end
     return
   end
-  local FirstPanel = self.SettingUIs[self.CurrentTab][1]
+  local FirstPanel
+  for i = 1, self.CommonTabInfo[self.CurrentTab].Regions do
+    FirstPanel = FirstPanel or self.SettingUIs[self.CurrentTab][i]
+  end
   if FirstPanel then
     local FirstWidget = FirstPanel:GetFirstWidgetToNavigate()
     FirstWidget:SetFocus()
@@ -354,15 +358,6 @@ function WBP_Setting_PC_C:ListenScreenResolution()
     end
     self:OnClickAllLeftMouseButton()
   end
-end
-
-function WBP_Setting_PC_C:UpdateGPUMemoryInfo()
-  local Info = URuntimeCommonFunctionLibrary.GetGPUMemoryInfo()
-  if not Info then
-    return
-  end
-  local Text = string.format("%d MB / %d MB", Info.UsedMB, Info.TotalMB)
-  DebugPrint(string.format("[GPUMemory] Used=%d MB, Total=%d MB", Info.UsedMB, Info.TotalMB))
 end
 
 function WBP_Setting_PC_C:InitSettingParameter()
@@ -1016,16 +1011,23 @@ function WBP_Setting_PC_C:InitCommonTabInfo()
       if "Key" == Tag then
         if not self.IsInLoginMainPage then
           self.TabNums = self.TabNums + 1
+          local RegionNames = {
+            [2] = GText("UI_Option_Area_6"),
+            [3] = GText("UI_Option_Area_7")
+          }
+          for _, Cache in pairs(OptionTags or {}) do
+            local OptionInfo = DataMgr.Option[Cache]
+            if 1 == OptionInfo.Region and self:CheckOptionSpecialHide(Cache, OptionInfo.SpecialHide) then
+              RegionNames[1] = OptionInfo.RegionName or ""
+            end
+          end
           self.CommonTabInfo[self.TabNums] = {
             Text = GText(TabInfo.TabName),
             TabId = self.TabNums,
             TabName = TabInfo.Tag,
             IconPath = TabInfo.Icon,
-            Regions = 2,
-            RegionNames = {
-              [1] = GText("UI_Option_Area_6"),
-              [2] = GText("UI_Option_Area_7")
-            }
+            Regions = 3,
+            RegionNames = RegionNames
           }
         end
       elseif OptionTags and self:CheckSpecialHide(OptionTags) then
@@ -1411,11 +1413,9 @@ function WBP_Setting_PC_C:OnKeyDown(MyGeometry, InKeyEvent)
   elseif "A" == InKeyName and 1 == self.CurrentTab then
     if 1 ~= self.MultiPlateIndex and self.Tab_MultiPlate and self.Tab_MultiPlate:GetVisibility() ~= UE4.ESlateVisibility.Collapsed then
       self.Tab_MultiPlate:Handle_KeyEventOnPC(InKeyName)
-      self.MultiPlateIndex = 1
     end
   elseif "D" == InKeyName and 1 == self.CurrentTab and self.Tab_MultiPlate:GetVisibility() ~= UE4.ESlateVisibility.Collapsed and 2 ~= self.MultiPlateIndex and self.Tab_MultiPlate and self.Tab_MultiPlate:GetVisibility() ~= UE4.ESlateVisibility.Collapsed then
     self.Tab_MultiPlate:Handle_KeyEventOnPC(InKeyName)
-    self.MultiPlateIndex = 2
   end
   if IsEventHandled then
     return UE4.UWidgetBlueprintLibrary.Handled()
@@ -1449,12 +1449,10 @@ function WBP_Setting_PC_C:OnGamePadDown(InKeyName)
   if InKeyName == Const.GamepadLeftTrigger and 1 == self.CurrentTab then
     if 1 ~= self.MultiPlateIndex and self.Tab_MultiPlate and self.Tab_MultiPlate:GetVisibility() ~= UE4.ESlateVisibility.Collapsed then
       self.Tab_MultiPlate:Handle_KeyEventOnGamePad(InKeyName)
-      self.MultiPlateIndex = 1
     end
   elseif InKeyName == Const.GamepadRightTrigger and 1 == self.CurrentTab then
     if 2 ~= self.MultiPlateIndex and self.Tab_MultiPlate and self.Tab_MultiPlate:GetVisibility() ~= UE4.ESlateVisibility.Collapsed then
       self.Tab_MultiPlate:Handle_KeyEventOnGamePad(InKeyName)
-      self.MultiPlateIndex = 2
     end
   elseif InKeyName == UIConst.GamePadKey.DPadLeft and 1 == self.CurrentTab and 2 == self.MultiPlateIndex then
     self:ShowFightGamepadBottomContent()
@@ -1604,7 +1602,6 @@ function WBP_Setting_PC_C:SaveAllSetting()
       end
     end
   end
-  self:AddTimer(0.5, self.UpdateGPUMemoryInfo, false, 0.0, "GPUMemoryRefreshOnce", true)
 end
 
 function WBP_Setting_PC_C:RestoreAllDefaultSet()
@@ -1634,6 +1631,29 @@ function WBP_Setting_PC_C:RestoreOldValueSet()
       value:RestoreOldValueSet()
     end
   end
+  local Avatar = GWorld:GetAvatar()
+  if Avatar and self.CommonTabInfo[self.CurrentTab].TabName == "Key" then
+    self:PreviewKeyboardPlan(Avatar:GetCurrentKeyboardPlanIndex())
+  end
+end
+
+function WBP_Setting_PC_C:PreviewKeyboardPlan(PlanIndex)
+  self.KeyboardPlanIndex = PlanIndex
+  if self.KeyboardPresetOption then
+    self.KeyboardPresetOption:ShowKeyboardPreset(PlanIndex)
+  end
+  for _, SettingUI in pairs(self.SettingUIs[self.CurrentTab]) do
+    SettingUI:RefreshKeyboardPlanPreview()
+  end
+end
+
+function WBP_Setting_PC_C:HasUnsavedKeyEdits()
+  for _, SettingUI in pairs(self.SettingUIs[self.CurrentTab]) do
+    if SettingUI:HasKeyEditsInPreview() then
+      return true
+    end
+  end
+  return false
 end
 
 function WBP_Setting_PC_C:OnClickAllLeftMouseButton()

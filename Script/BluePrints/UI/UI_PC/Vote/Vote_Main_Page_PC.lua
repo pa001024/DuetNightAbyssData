@@ -116,14 +116,15 @@ function M:InitAutoVote()
     return
   end
   local Avatar = GWorld:GetAvatar()
-  print(_G.LogTag, "LXZ OnLoaded Vote", DungeonId, GameState.DungeonProgress, Avatar.Dungeons[DungeonId].AutoProgress, self.IsInit)
-  if Avatar.Dungeons[DungeonId].AutoProgress > 0 then
-    if GameState.DungeonProgress - 1 <= Avatar.Dungeons[DungeonId].AutoProgress then
+  local AutoProgress = Avatar:GetDungeonAutoProgress(DungeonId)
+  print(_G.LogTag, "LXZ OnLoaded Vote", DungeonId, GameState.DungeonProgress, AutoProgress, self.IsInit)
+  if AutoProgress > 0 then
+    if AutoProgress >= GameState.DungeonProgress - 1 then
       self.TotalAutoSelectTime = DataMgr.GlobalConstant.AutoRoundsCheckTime.ConstantValue or 5
       self.AutoSelectTime = self.TotalAutoSelectTime
       self:AddTimer(0.1, self.OnAutoVoteCountDown, true, 0, "OnAutoVoteCountDown", true, true)
       self.Switch_Show:SetActiveWidgetIndex(1)
-      self.Text_Tips:SetText(string.format(GText("UI_Auto_Round_DungeonTips_1"), GameState.DungeonProgress - 1, Avatar.Dungeons[DungeonId].AutoProgress))
+      self.Text_Tips:SetText(string.format(GText("UI_Auto_Round_DungeonTips_1"), GameState.DungeonProgress - 1, AutoProgress))
     else
       self.TotalAutoSelectTime = DataMgr.GlobalConstant.AutoRoundsCheckTime.ConstantValue or 5
       self.AutoSelectTime = self.TotalAutoSelectTime

@@ -1,5 +1,6 @@
 require("UnLua")
 local FriendCommon = require("BluePrints.UI.WBP.Friend.FriendCommon")
+local ChatController = require("BluePrints.UI.WBP.Chat.ChatController")
 local TeamController = require("BluePrints.UI.WBP.Team.TeamController")
 local TeamCommon = require("BluePrints.UI.WBP.Team.TeamCommon")
 local M = Class({
@@ -70,6 +71,7 @@ function M:FirstInitGamePadView()
 end
 
 function M:OnListItemObjectSet(Content)
+  self.bGuildInvite = Content.bGuildInvite == true
   Content.Type = Content.Type or FriendCommon.FriendTabType.MyFriend
   M.Super.OnListItemObjectSet(self, Content)
   self:SetGamepadIconVisibility(false)
@@ -80,6 +82,38 @@ function M:OnListItemObjectSet(Content)
   else
     self:FreshKeyBoardView()
   end
+end
+
+function M:GetInviteFriendChatMenuAction()
+  if self.bGuildInvite then
+    return nil
+  end
+  local FriendData = self.FriendData
+  local Uid = FriendData and tonumber(FriendData.Uid)
+  return function(Content)
+    Content.Text = GText("UI_SendPrivateMessage")
+    
+    function Content.Callback()
+      if not (IsValid(self) and not self.bGuildInvite and Uid) or Uid <= 0 or self.FriendData ~= FriendData or tonumber(self.FriendData.Uid) ~= Uid then
+        return
+      end
+      self:OnBtnFunctionReleased_MyFriend()
+      self.Head_Anchor:Close()
+    end
+  end
+end
+
+function M:OnBtnFunctionReleased_MyFriend()
+  if not self.bGuildInvite then
+    return M.Super.OnBtnFunctionReleased_MyFriend(self)
+  end
+  local Info = self.PersonData
+  local Uid = Info and tonumber(Info.Uid)
+  if not Uid or Uid <= 0 then
+    return
+  end
+  ChatController:OpenView(self)
+  ChatController:SelectGuildMemberToChat(Uid, Info)
 end
 
 function M:OnItemSelectionChanged(IsSelected)

@@ -649,12 +649,30 @@ function M:CheckTalkCanBeInterrupted(TalkTask)
   return true
 end
 
+function M:IsTalkTypeDisableGameInput(TalkType)
+  local TalkTypeData = DataMgr.TalkType[TalkType]
+  if not TalkTypeData then
+    return false
+  end
+  return not TalkTypeData.GameInput
+end
+
+function M:IsTalkTypeOccupied(Type, bIncludePaused)
+  if not IsEmptyTable(self:GetTasksQueue(ETaskState.Working, Type)) then
+    return true
+  end
+  if bIncludePaused and not IsEmptyTable(self:GetTasksQueue(ETaskState.Paused, Type)) then
+    return true
+  end
+  return false
+end
+
 function M:IsTaskShouldQueue(TalkTask, TaskData)
   local TalkType = TalkTask:GetTalkType()
+  local bIncludePaused = self:IsTalkTypeDisableGameInput(TalkType)
   local QueueTaskTypes = self.TalkInterruptComponent:GetSpecificInterruptTypes(TalkType, ETalkInterruptType.Queue)
   for _, Type in pairs(QueueTaskTypes) do
-    local TQ = self:GetTasksQueue(ETaskState.Working, Type)
-    if not IsEmptyTable(TQ) then
+    if self:IsTalkTypeOccupied(Type, bIncludePaused) then
       return true
     end
   end
@@ -734,11 +752,11 @@ end
 
 function M:CheckBlockedByOthers(TalkType)
   DebugPrint("@@@ CheckBlockedByOthers", TalkType)
+  local bIncludePaused = self:IsTalkTypeDisableGameInput(TalkType)
   local BlockingTypes = self.TalkInterruptComponent:GetSpecificInterruptTypes(TalkType, ETalkInterruptType.Blocked)
   for _, Type in pairs(BlockingTypes) do
     DebugPrint("@@@ CheckBlockedBy", Type)
-    local Queue = self:GetTasksQueue(ETaskState.Working, Type)
-    if not IsEmptyTable(Queue) then
+    if self:IsTalkTypeOccupied(Type, bIncludePaused) then
       DebugPrint("@@@ " .. TalkType .. "任务被正在运行中的" .. Type .. "任务阻塞")
       return true
     end

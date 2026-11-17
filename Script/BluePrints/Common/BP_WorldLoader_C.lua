@@ -4,6 +4,7 @@ local M = Class({
   "BluePrints.Common.TimerMgr"
 })
 local GMFunctionLibrary = require("BluePrints.UI.GMInterface.GMFunctionLibrary")
+local GMVariable = require("BluePrints.UI.GMInterface.GMVariable")
 
 function M:Initialize(Initializer)
   self.Super.Initialize(self, Initializer)
@@ -280,7 +281,7 @@ end
 function M:CheckWorldCompositionLevelLoaded(id)
   self:SetLoadProgress(self.WorldCompositionSubSystem:GetLoadedLevelPercent() * 100)
   DebugPrint("JLy CheckWorldCompositionLevelLoaded", self.WorldCompositionSubSystem:GetLoadedLevelPercent() * 100)
-  if self.WorldCompositionSubSystem and _G.EnableShowLevelLoadingInfo then
+  if self.WorldCompositionSubSystem and GMVariable.EnableShowLevelLoadingInfo then
     local Message = ""
     local LevelInfos = self.WorldCompositionSubSystem:GetAllLevelLoadingInfo()
     if LevelInfos and LevelInfos:Num() > 0 then

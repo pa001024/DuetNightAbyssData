@@ -209,155 +209,154 @@ T.RT_66 = {
   0
 }
 T.RT_67 = {Radius = 10, ShapeType = "Sphere"}
-T.RT_68 = {
+T.RT_68 = {0.95, 1}
+T.RT_69 = {
+  Ecc = 0.97,
+  EccRange = T.RT_68,
+  K = 0.5,
+  Length = 3000
+}
+T.RT_70 = {
   BoxHeight = 10,
   BoxLength = 10,
   BoxWidth = 10,
   ShapeType = "Box"
 }
-T.RT_69 = {
+T.RT_71 = {
   Radius = 2,
   Strength = 20,
   WindMotorType = "Omni"
 }
-T.RT_70 = {
+T.RT_72 = {
   true,
   false,
   false
 }
-T.RT_71 = {
+T.RT_73 = {
   BoxHeight = 200,
   BoxLength = 300,
   BoxWidth = 1250,
   ShapeType = "Box"
 }
-T.RT_72 = {
+T.RT_74 = {
   SpawnSocket = "root_hook_arm_r",
   UseLocation = "Char"
 }
-T.RT_73 = {DefaultLocation = 1250}
-T.RT_74 = {150427}
-T.RT_75 = {150428}
-T.RT_76 = {Radius = 15, ShapeType = "Sphere"}
-T.RT_77 = {150533}
-T.RT_78 = {
-  BoxHeight = 50,
-  BoxLength = 500,
-  BoxWidth = 200,
-  ShapeType = "Box"
-}
-T.RT_79 = {SpawnSocket = "hook_arm_r", UseLocation = "Weapon"}
-T.RT_80 = {150534}
-T.RT_81 = {
-  BoxHeight = 100,
-  BoxLength = 500,
-  BoxWidth = 200,
-  ShapeType = "Box"
-}
-T.RT_82 = {160124}
-T.RT_83 = {18015}
-T.RT_84 = {0.92, 1}
-T.RT_85 = {
+T.RT_75 = {DefaultLocation = 1250}
+T.RT_76 = {150427}
+T.RT_77 = {150428}
+T.RT_78 = {Radius = 15, ShapeType = "Sphere"}
+T.RT_79 = {150528}
+T.RT_80 = {160124}
+T.RT_81 = {180148, 180147}
+T.RT_82 = {18015}
+T.RT_83 = {0.92, 1}
+T.RT_84 = {
   Ecc = 0.96,
-  EccRange = T.RT_84,
+  EccRange = T.RT_83,
   K = 0.5,
   Length = 2000
 }
-T.RT_86 = {Radius = 20, ShapeType = "Sphere"}
-T.RT_87 = {
+T.RT_85 = {Radius = 20, ShapeType = "Sphere"}
+T.RT_86 = {
   EffectCreatureId = 18011,
   SpawnSocket = "root",
   UseLocation = "EffectCreature"
 }
-T.RT_88 = {18016}
-T.RT_89 = {18017}
-T.RT_90 = {410248}
-T.RT_91 = {
+T.RT_87 = {18016}
+T.RT_88 = {18017}
+T.RT_89 = {410248}
+T.RT_90 = {
   Interval = 0.2,
   Loop = 0,
-  SkillEffects = T.RT_90
+  SkillEffects = T.RT_89
 }
-T.RT_92 = {20114}
-T.RT_93 = {Radius = 30, ShapeType = "Sphere"}
-T.RT_94 = {
+T.RT_91 = {20114}
+T.RT_92 = {Radius = 30, ShapeType = "Sphere"}
+T.RT_93 = {
   SpawnSocket = "lowerarmpendant_left01_a",
   UseLocation = "Char"
 }
-T.RT_95 = {
+T.RT_94 = {
   BoxHeight = 15,
   BoxLength = 15,
   BoxWidth = 15,
   ShapeType = "Box"
 }
-T.RT_96 = {201350012}
-T.RT_97 = {2020113}
-T.RT_98 = {2020114}
-T.RT_99 = {
+T.RT_95 = {201350012}
+T.RT_96 = {2020113}
+T.RT_97 = {2020114}
+T.RT_98 = {
   SpawnSocket = "gunpoint_01",
   UseLocation = "ChildWeapon"
 }
-T.RT_100 = {2020313}
-T.RT_101 = {
+T.RT_99 = {2020313}
+T.RT_100 = {
   2,
   0,
   2
 }
-T.RT_102 = {2020314}
-T.RT_103 = {2020713}
-T.RT_104 = {2020714}
-T.RT_105 = {2029913}
-T.RT_106 = {2029914}
-T.RT_107 = {2030412, 2030413}
-T.RT_108 = {2030414}
-T.RT_109 = {2030416}
-T.RT_110 = {
+T.RT_101 = {2020314}
+T.RT_102 = {2020713}
+T.RT_103 = {2020714}
+T.RT_104 = {2029913}
+T.RT_105 = {2029914}
+T.RT_106 = {2030412, 2030413}
+T.RT_107 = {2030414}
+T.RT_108 = {2030416}
+T.RT_109 = {
   BoxHeight = 150,
   BoxLength = 50,
   BoxWidth = 150,
   ShapeType = "Box"
 }
-T.RT_111 = {10}
-T.RT_112 = {Means = "Permanent", Range = 10}
-T.RT_113 = {
+T.RT_110 = {10}
+T.RT_111 = {Means = "Permanent", Range = 10}
+T.RT_112 = {
   0,
   1,
   0
 }
-T.RT_114 = {
+T.RT_113 = {
   BoxHeight = 5,
   BoxLength = 5,
   BoxWidth = 5,
   ShapeType = "Box"
 }
-T.RT_115 = {
+T.RT_114 = {
   BoxHeight = 1,
   BoxLength = 1,
   BoxWidth = 1,
   ShapeType = "Box"
 }
-T.RT_116 = {2050517}
-T.RT_117 = {
+T.RT_115 = {2050517}
+T.RT_116 = {
   -1,
   -1,
   1
 }
-T.RT_118 = {
+T.RT_117 = {
   BoxHeight = 50,
   BoxLength = 50,
   BoxWidth = 50,
   ShapeType = "Box"
 }
-T.RT_119 = {2060113}
-T.RT_120 = {"Bullet"}
-T.RT_121 = {2069913}
-T.RT_122 = {Radius = 40, ShapeType = "Sphere"}
-T.RT_123 = {TypeId = 30401}
-T.RT_124 = {TypeId = 30402}
-T.RT_125 = {TypeId = 30407}
-T.RT_126 = {Radius = 600, ShapeType = "Sphere"}
-T.RT_127 = {SpawnSocket = "pelvis", UseLocation = "Char"}
-T.RT_128 = {320312}
-T.RT_129 = {60201}
+T.RT_118 = {2060113}
+T.RT_119 = {"Bullet"}
+T.RT_120 = {2069913}
+T.RT_121 = {Radius = 40, ShapeType = "Sphere"}
+T.RT_122 = {TypeId = 30401}
+T.RT_123 = {TypeId = 30402}
+T.RT_124 = {TypeId = 30407}
+T.RT_125 = {Radius = 600, ShapeType = "Sphere"}
+T.RT_126 = {SpawnSocket = "pelvis", UseLocation = "Char"}
+T.RT_127 = {
+  EffectCreatureId = 320325,
+  SpawnSocket = "BulletPoint_04",
+  UseLocation = "EffectCreature"
+}
+T.RT_128 = {320366}
+T.RT_129 = {320336}
 T.RT_130 = {
   BoxHeight = 30,
   BoxLength = 30,
@@ -470,346 +469,341 @@ T.RT_183 = {
   SpawnSocket = "Weapon_Fire",
   UseLocation = "Char"
 }
-T.RT_184 = {700304}
-T.RT_185 = {
+T.RT_184 = {"Friend"}
+T.RT_185 = {700304}
+T.RT_186 = {
   SpawnSocket = "middle_03_l",
   UseLocation = "Char"
 }
-T.RT_186 = {
+T.RT_187 = {
   "Grenade",
   "PauseRemovable"
 }
-T.RT_187 = {
+T.RT_188 = {
   PreFXColorIndex = 0,
   PreFXRadius = 400,
   PreFXTime = 1.2
 }
-T.RT_188 = {700803}
-T.RT_189 = {SpawnSocket = "hook_arm_l", UseLocation = "Char"}
-T.RT_190 = {
+T.RT_189 = {700803}
+T.RT_190 = {SpawnSocket = "hook_arm_l", UseLocation = "Char"}
+T.RT_191 = {
   SpawnSocket = "wing_left01_d2",
   UseLocation = "Char"
 }
-T.RT_191 = {700815}
-T.RT_192 = {Means = "Permanent", Range = 100}
-T.RT_193 = {701007}
-T.RT_194 = {701005}
-T.RT_195 = {701006}
-T.RT_196 = {701305}
-T.RT_197 = {701903}
-T.RT_198 = {701904}
-T.RT_199 = {701907}
-T.RT_200 = {701908}
-T.RT_201 = {701911}
-T.RT_202 = {701912}
-T.RT_203 = {800104}
-T.RT_204 = {800405}
-T.RT_205 = {800504}
-T.RT_206 = {
+T.RT_192 = {700815}
+T.RT_193 = {Means = "Permanent", Range = 100}
+T.RT_194 = {701007}
+T.RT_195 = {701005}
+T.RT_196 = {701006}
+T.RT_197 = {701305}
+T.RT_198 = {701903}
+T.RT_199 = {701904}
+T.RT_200 = {701907}
+T.RT_201 = {701908}
+T.RT_202 = {701911}
+T.RT_203 = {701912}
+T.RT_204 = {800104}
+T.RT_205 = {800405}
+T.RT_206 = {800504}
+T.RT_207 = {
   BoxHeight = 800,
   BoxLength = 120,
   BoxWidth = 120,
   ShapeType = "Box"
 }
-T.RT_207 = {Means = "Permanent", Range = 600}
-T.RT_208 = {850217}
-T.RT_209 = {
+T.RT_208 = {Means = "Permanent", Range = 600}
+T.RT_209 = {850217}
+T.RT_210 = {
   BoxHeight = 20,
   BoxLength = 180,
   BoxWidth = 180,
   ShapeType = "Box"
 }
-T.RT_210 = {Vector = 550}
-T.RT_211 = {
+T.RT_211 = {Vector = 550}
+T.RT_212 = {
   BoxHeight = 500,
   BoxLength = 150,
   BoxWidth = 150,
   ShapeType = "Box"
 }
-T.RT_212 = {Means = "Temporary", Range = 50}
-T.RT_213 = {
+T.RT_213 = {Means = "Temporary", Range = 50}
+T.RT_214 = {
   BoxHeight = 20,
   BoxLength = 300,
   BoxWidth = 200,
   ShapeType = "Box"
 }
-T.RT_214 = {850223}
-T.RT_215 = {Radius = 340, ShapeType = "Sphere"}
-T.RT_216 = {850230}
-T.RT_217 = {SpawnSocket = "Root", UseLocation = "Target"}
-T.RT_218 = {8502123}
-T.RT_219 = {Means = "Temporary", Range = 200}
-T.RT_220 = {
+T.RT_215 = {850223}
+T.RT_216 = {Radius = 340, ShapeType = "Sphere"}
+T.RT_217 = {850230}
+T.RT_218 = {SpawnSocket = "Root", UseLocation = "Target"}
+T.RT_219 = {8502123}
+T.RT_220 = {Means = "Temporary", Range = 200}
+T.RT_221 = {
   DamageInterval = 1,
   SkillEffectId1 = 8502120,
   SkillEffectId2 = 8502161
 }
-T.RT_221 = {850306}
-T.RT_222 = {
+T.RT_222 = {850306}
+T.RT_223 = {
   BoxHeight = 800,
   BoxLength = 200,
   BoxWidth = 200,
   ShapeType = "Box"
 }
-T.RT_223 = {SavedLocTag = 1}
-T.RT_224 = {8503148}
-T.RT_225 = {850342}
-T.RT_226 = {Radius = 150, ShapeType = "Sphere"}
-T.RT_227 = {SavedLocTag = 2}
-T.RT_228 = {SavedLocTag = 3}
-T.RT_229 = {SavedLocTag = 4}
-T.RT_230 = {SpawnSocket = "Head", UseLocation = "Char"}
-T.RT_231 = {8503158, 8503219}
-T.RT_232 = {850406}
-T.RT_233 = {Radius = 80, ShapeType = "Sphere"}
-T.RT_234 = {850511}
-T.RT_235 = {8505118}
-T.RT_236 = {850534}
-T.RT_237 = {850543}
-T.RT_238 = {850548}
-T.RT_239 = {
+T.RT_224 = {SavedLocTag = 1}
+T.RT_225 = {8503148}
+T.RT_226 = {850342}
+T.RT_227 = {
+  BoxHeight = 400,
+  BoxLength = 300,
+  BoxWidth = 300,
+  ShapeType = "Box"
+}
+T.RT_228 = {Radius = 150, ShapeType = "Sphere"}
+T.RT_229 = {SavedLocTag = 2}
+T.RT_230 = {SavedLocTag = 3}
+T.RT_231 = {SavedLocTag = 4}
+T.RT_232 = {SpawnSocket = "Head", UseLocation = "Char"}
+T.RT_233 = {8503158, 8503219}
+T.RT_234 = {850406}
+T.RT_235 = {Radius = 80, ShapeType = "Sphere"}
+T.RT_236 = {850511}
+T.RT_237 = {8505118}
+T.RT_238 = {850534}
+T.RT_239 = {850543}
+T.RT_240 = {850548}
+T.RT_241 = {
   BoxHeight = 800,
   BoxLength = 300,
   BoxWidth = 300,
   ShapeType = "Box"
 }
-T.RT_240 = {8505125}
-T.RT_241 = {8505147}
-T.RT_242 = {8505128}
-T.RT_243 = {8505160}
-T.RT_244 = {851004}
-T.RT_245 = {851007}
-T.RT_246 = {Radius = 3000, ShapeType = "Sphere"}
-T.RT_247 = {851008}
-T.RT_248 = {851020}
-T.RT_249 = {851023}
-T.RT_250 = {Radius = 350, ShapeType = "Sphere"}
-T.RT_251 = {851026}
-T.RT_252 = {Radius = 2000, ShapeType = "Sphere"}
-T.RT_253 = {Yaw = 180}
-T.RT_254 = {Yaw = 90}
-T.RT_255 = {Yaw = 0}
-T.RT_256 = {Yaw = 270}
-T.RT_257 = {851052}
-T.RT_258 = {851053}
-T.RT_259 = {851106}
-T.RT_260 = {851107}
-T.RT_261 = {851214}
-T.RT_262 = {851215}
-T.RT_263 = {
+T.RT_242 = {8505125}
+T.RT_243 = {8505147}
+T.RT_244 = {8505128}
+T.RT_245 = {8505160}
+T.RT_246 = {851004}
+T.RT_247 = {851007}
+T.RT_248 = {Radius = 3000, ShapeType = "Sphere"}
+T.RT_249 = {851008}
+T.RT_250 = {851020}
+T.RT_251 = {851023}
+T.RT_252 = {Radius = 350, ShapeType = "Sphere"}
+T.RT_253 = {851026}
+T.RT_254 = {Radius = 2000, ShapeType = "Sphere"}
+T.RT_255 = {Yaw = 180}
+T.RT_256 = {Yaw = 90}
+T.RT_257 = {Yaw = 0}
+T.RT_258 = {Yaw = 270}
+T.RT_259 = {851052}
+T.RT_260 = {851053}
+T.RT_261 = {851106}
+T.RT_262 = {851107}
+T.RT_263 = {851214}
+T.RT_264 = {851215}
+T.RT_265 = {
   SpawnSocket = "Gunpoint_R_01",
   UseLocation = "Char"
 }
-T.RT_264 = {Means = "Permanent", Range = 500}
-T.RT_265 = {
+T.RT_266 = {Means = "Permanent", Range = 500}
+T.RT_267 = {
   SpawnSocket = "Gunpoint_R_06",
   UseLocation = "Char"
 }
-T.RT_266 = {
+T.RT_268 = {
   SpawnSocket = "Gunpoint_R_03",
   UseLocation = "Char"
 }
-T.RT_267 = {
+T.RT_269 = {
   SpawnSocket = "Gunpoint_L_01",
   UseLocation = "Char"
 }
-T.RT_268 = {
+T.RT_270 = {
   SpawnSocket = "Gunpoint_L_06",
   UseLocation = "Char"
 }
-T.RT_269 = {
+T.RT_271 = {
   SpawnSocket = "Gunpoint_L_03",
   UseLocation = "Char"
 }
-T.RT_270 = {851252}
-T.RT_271 = {851253}
-T.RT_272 = {
+T.RT_272 = {851252}
+T.RT_273 = {851253}
+T.RT_274 = {
   SpawnSocket = "Gunpoint_L_07",
   UseLocation = "Char"
 }
-T.RT_273 = {
+T.RT_275 = {
   SpawnSocket = "Gunpoint_L_04",
   UseLocation = "Char"
 }
-T.RT_274 = {
+T.RT_276 = {
   SpawnSocket = "Gunpoint_L_02",
   UseLocation = "Char"
 }
-T.RT_275 = {
+T.RT_277 = {
   SpawnSocket = "Gunpoint_R_02",
   UseLocation = "Char"
 }
-T.RT_276 = {
+T.RT_278 = {
   SpawnSocket = "Gunpoint_R_04",
   UseLocation = "Char"
 }
-T.RT_277 = {
+T.RT_279 = {
   SpawnSocket = "Gunpoint_R_07",
   UseLocation = "Char"
 }
-T.RT_278 = {851276}
-T.RT_279 = {
+T.RT_280 = {851276}
+T.RT_281 = {
   SpawnSocket = "Gunpoint_R_05",
   UseLocation = "Char"
 }
-T.RT_280 = {
+T.RT_282 = {
   SpawnSocket = "Gunpoint_L_05",
   UseLocation = "Char"
 }
-T.RT_281 = {8512914}
-T.RT_282 = {8512915}
-T.RT_283 = {
+T.RT_283 = {8512914}
+T.RT_284 = {8512915}
+T.RT_285 = {
   BoxHeight = 200,
   BoxLength = 160,
   BoxWidth = 160,
   ShapeType = "Box"
 }
-T.RT_284 = {851307}
-T.RT_285 = {851315}
-T.RT_286 = {851316}
-T.RT_287 = {851317, 851318}
-T.RT_288 = {851318, 851319}
-T.RT_289 = {851411}
-T.RT_290 = {
+T.RT_286 = {851307}
+T.RT_287 = {851315}
+T.RT_288 = {851316}
+T.RT_289 = {851317, 851318}
+T.RT_290 = {851318, 851319}
+T.RT_291 = {851411}
+T.RT_292 = {
   BoxHeight = 20,
   BoxLength = 20,
   BoxWidth = 100,
   ShapeType = "Box"
 }
-T.RT_291 = {
+T.RT_293 = {
   SpawnSocket = "spinependant03_right01_b",
   UseLocation = "Char"
 }
-T.RT_292 = {
+T.RT_294 = {
   SpawnSocket = "spinependant03_left01_b",
   UseLocation = "Char"
 }
-T.RT_293 = {851513}
-T.RT_294 = {851516}
-T.RT_295 = {
+T.RT_295 = {851513}
+T.RT_296 = {851516}
+T.RT_297 = {
   SpawnSocket = "ShoulderLaserL1",
   UseLocation = "Char"
 }
-T.RT_296 = {Type = 2}
-T.RT_297 = {
+T.RT_298 = {Type = 2}
+T.RT_299 = {
   SpawnSocket = "ShoulderLaserL2",
   UseLocation = "Char"
 }
-T.RT_298 = {
+T.RT_300 = {
   SpawnSocket = "ShoulderLaserR1",
   UseLocation = "Char"
 }
-T.RT_299 = {Type = 1}
-T.RT_300 = {
+T.RT_301 = {Type = 1}
+T.RT_302 = {
   SpawnSocket = "ShoulderLaserR2",
   UseLocation = "Char"
 }
-T.RT_301 = {
+T.RT_303 = {
   SpawnSocket = "RightArm_slot",
   UseLocation = "Char"
 }
-T.RT_302 = {Radius = 800, ShapeType = "Sphere"}
-T.RT_303 = {851712}
-T.RT_304 = {851807}
-T.RT_305 = {
+T.RT_304 = {Radius = 800, ShapeType = "Sphere"}
+T.RT_305 = {851712}
+T.RT_306 = {851807}
+T.RT_307 = {
   BoxHeight = 15,
   BoxLength = 30,
   BoxWidth = 15,
   ShapeType = "Box"
 }
-T.RT_306 = {851816}
-T.RT_307 = {851820}
-T.RT_308 = {851857}
-T.RT_309 = {Radius = 500, ShapeType = "Sphere"}
-T.RT_310 = {851835}
-T.RT_311 = {851854}
-T.RT_312 = {
+T.RT_308 = {851816}
+T.RT_309 = {851820}
+T.RT_310 = {851857}
+T.RT_311 = {Radius = 500, ShapeType = "Sphere"}
+T.RT_312 = {851835}
+T.RT_313 = {851854}
+T.RT_314 = {
   BoxHeight = 200,
   BoxLength = 1000,
   BoxWidth = 235,
   ShapeType = "Box"
 }
-T.RT_313 = {SpawnSocket = "hand_r", UseLocation = "Char"}
-T.RT_314 = {SpawnSocket = "hand_l", UseLocation = "Char"}
-T.RT_315 = {851858}
-T.RT_316 = {
+T.RT_315 = {SpawnSocket = "hand_r", UseLocation = "Char"}
+T.RT_316 = {SpawnSocket = "hand_l", UseLocation = "Char"}
+T.RT_317 = {851858}
+T.RT_318 = {
   SpawnSocket = "root_Part04",
   UseLocation = "Char"
 }
-T.RT_317 = {851914}
-T.RT_318 = {851988}
-T.RT_319 = {85200129}
-T.RT_320 = {Speed = 4500}
-T.RT_321 = {85200136}
-T.RT_322 = {
+T.RT_319 = {851914}
+T.RT_320 = {851988}
+T.RT_321 = {85200129}
+T.RT_322 = {Speed = 4500}
+T.RT_323 = {85200136}
+T.RT_324 = {
   BoxHeight = 450,
   BoxLength = 250,
   BoxWidth = 1500,
   ShapeType = "Box"
 }
-T.RT_323 = {85200149}
-T.RT_324 = {85200150}
-T.RT_325 = {
+T.RT_325 = {85200149}
+T.RT_326 = {85200150}
+T.RT_327 = {
   SpawnSocket = "middle_01_l",
   UseLocation = "Char"
 }
-T.RT_326 = {Radius = 85, ShapeType = "Sphere"}
-T.RT_327 = {8521017}
-T.RT_328 = {8523008}
-T.RT_329 = {
+T.RT_328 = {Radius = 85, ShapeType = "Sphere"}
+T.RT_329 = {8521017}
+T.RT_330 = {8522018}
+T.RT_331 = {8523008}
+T.RT_332 = {
   BoxHeight = 100,
   BoxLength = 40,
   BoxWidth = 150,
   ShapeType = "Box"
 }
-T.RT_330 = {
+T.RT_333 = {
   SpawnSocket = "LaserMuzzle",
   UseLocation = "Char"
 }
-T.RT_331 = {8524002}
-T.RT_332 = {8524003}
-T.RT_333 = {
-  BoxHeight = 40,
-  BoxLength = 40,
-  BoxWidth = 80,
-  ShapeType = "Box"
-}
-T.RT_334 = {8524020}
+T.RT_334 = {852523}
 T.RT_335 = {
-  SpawnSocket = "Grandharp01_k",
-  UseLocation = "Char"
-}
-T.RT_336 = {852549}
-T.RT_337 = {
   "ExplodeBullet"
 }
-T.RT_338 = {900081}
-T.RT_339 = {90022}
-T.RT_340 = {90023}
-T.RT_341 = {
+T.RT_336 = {900081}
+T.RT_337 = {90022}
+T.RT_338 = {90023}
+T.RT_339 = {
   90035,
   90038,
   90037
 }
-T.RT_342 = {900403}
-T.RT_343 = {900404}
-T.RT_344 = {900407}
-T.RT_345 = {900503}
-T.RT_346 = {
+T.RT_340 = {900403}
+T.RT_341 = {900404}
+T.RT_342 = {900407}
+T.RT_343 = {900503}
+T.RT_344 = {
   BoxHeight = 70,
   BoxLength = 70,
   BoxWidth = 30,
   ShapeType = "Box"
 }
-T.RT_347 = {900708}
-T.RT_348 = {
+T.RT_345 = {900708}
+T.RT_346 = {
   SpawnSocket = "rootpendant_right01_a",
   UseLocation = "Char"
 }
-T.RT_349 = {MaxSpeedRate = 1.5}
-T.RT_350 = {950007}
-T.RT_351 = {951102}
-T.RT_352 = {951103}
+T.RT_347 = {MaxSpeedRate = 1.5}
+T.RT_348 = {950007}
+T.RT_349 = {951102}
+T.RT_350 = {951103}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -925,13 +919,13 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 10301003,
     CreatureId = 18011,
-    DestroyEffects = T.RT_83,
+    DestroyEffects = T.RT_82,
     EnterPool = true,
     HitEnemy = {18018},
-    HitScene = T.RT_83,
-    ParabolaInfo = T.RT_85,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_87,
+    HitScene = T.RT_82,
+    ParabolaInfo = T.RT_84,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_86,
     Speed = 1500,
     Tags = T.RT_13,
     TimeLife = 2
@@ -940,13 +934,13 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 10301001,
     CreatureId = 18012,
-    DestroyEffects = T.RT_88,
+    DestroyEffects = T.RT_87,
     EnterPool = true,
     HitEnemy = {18019},
-    HitScene = T.RT_88,
-    ParabolaInfo = T.RT_85,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_87,
+    HitScene = T.RT_87,
+    ParabolaInfo = T.RT_84,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_86,
     Speed = 1500,
     Tags = T.RT_13,
     TimeLife = 2
@@ -955,13 +949,13 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 10301002,
     CreatureId = 18013,
-    DestroyEffects = T.RT_89,
+    DestroyEffects = T.RT_88,
     EnterPool = true,
     HitEnemy = {18020},
-    HitScene = T.RT_89,
-    ParabolaInfo = T.RT_85,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_87,
+    HitScene = T.RT_88,
+    ParabolaInfo = T.RT_84,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_86,
     Speed = 1500,
     Tags = T.RT_13,
     TimeLife = 2
@@ -972,7 +966,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 19131,
     DestroyEffects = {191302},
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_1,
     Speed = 0,
     TimeLife = 3
@@ -983,7 +977,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 19132,
     DestroyEffects = {191303},
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_1,
     Speed = 0,
     TimeLife = 3
@@ -992,11 +986,11 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 20101,
     CreatureId = 20101,
-    DestroyEffects = T.RT_92,
+    DestroyEffects = T.RT_91,
     EnterPool = true,
-    HitScene = T.RT_92,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_94,
+    HitScene = T.RT_91,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_93,
     Speed = 2000,
     Tags = T.RT_16,
     TimeLife = 0.35
@@ -1005,11 +999,11 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 20101,
     CreatureId = 20102,
-    DestroyEffects = T.RT_92,
+    DestroyEffects = T.RT_91,
     EnterPool = true,
-    HitScene = T.RT_92,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_94,
+    HitScene = T.RT_91,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_93,
     Speed = 2000,
     Tags = T.RT_16,
     TimeLife = 0.35
@@ -1018,11 +1012,11 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 20101,
     CreatureId = 20103,
-    DestroyEffects = T.RT_92,
+    DestroyEffects = T.RT_91,
     EnterPool = true,
-    HitScene = T.RT_92,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_94,
+    HitScene = T.RT_91,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_93,
     Speed = 2000,
     Tags = T.RT_16,
     TimeLife = 0.35
@@ -1173,7 +1167,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     Speed = 0,
     TimeLife = 100,
-    Vars = T.RT_123
+    Vars = T.RT_122
   },
   [30417] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_BossOnline_ColorCreature.BP_BossOnline_ColorCreature",
@@ -1182,7 +1176,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     Speed = 0,
     TimeLife = 100,
-    Vars = T.RT_124
+    Vars = T.RT_123
   },
   [30418] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_BossOnline_ColorCreature.BP_BossOnline_ColorCreature",
@@ -1191,7 +1185,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     Speed = 0,
     TimeLife = 100,
-    Vars = T.RT_125
+    Vars = T.RT_124
   },
   [30419] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_BossOnline_ColorLessCreature.BP_BossOnline_ColorLessCreature",
@@ -1200,7 +1194,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     Speed = 0,
     TimeLife = 15,
-    Vars = T.RT_123
+    Vars = T.RT_122
   },
   [30420] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_BossOnline_ColorLessCreature.BP_BossOnline_ColorLessCreature",
@@ -1209,7 +1203,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     Speed = 0,
     TimeLife = 15,
-    Vars = T.RT_124
+    Vars = T.RT_123
   },
   [30421] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_BossOnline_ColorLessCreature.BP_BossOnline_ColorLessCreature",
@@ -1218,7 +1212,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     Speed = 0,
     TimeLife = 15,
-    Vars = T.RT_125
+    Vars = T.RT_124
   },
   [30422] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Common_DelayExecuteSkillEffect.BP_Common_DelayExecuteSkillEffect",
@@ -1259,7 +1253,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 41700,
     GravityCoefficient = 4,
     RealDestroyEffects = {41701},
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_155,
     Speed = 1500,
     Tags = T.RT_16,
@@ -1300,7 +1294,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 6021,
     CreatureId = 60200,
-    HitEnemy = T.RT_129,
+    HitEnemy = {60201},
     ShapeInfo = T.RT_20,
     SpawnSocket = T.RT_180,
     Speed = 1,
@@ -1369,7 +1363,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 60500,
     DestroyEffects = {60501},
     GravityCoefficient = 4,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_155,
     Speed = 1500,
     Tags = T.RT_16,
@@ -1381,7 +1375,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 60600,
     DestroyEffects = {60601},
     GravityCoefficient = 5.5,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_155,
     Speed = 2000,
     Tags = T.RT_16,
@@ -1394,7 +1388,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 90001,
     HitEnemy = {90002},
     HitScene = {90003},
-    ShapeInfo = T.RT_114,
+    ShapeInfo = T.RT_113,
     Speed = 5000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -1406,7 +1400,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 90002,
     HitEnemy = {90005},
     HitScene = {90006},
-    ShapeInfo = T.RT_115,
+    ShapeInfo = T.RT_114,
     Speed = 15000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -1418,7 +1412,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 90011,
     HitEnemy = {90012},
     HitScene = {90013},
-    ShapeInfo = T.RT_114,
+    ShapeInfo = T.RT_113,
     Speed = 5000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -1430,7 +1424,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 90012,
     HitEnemy = {90015},
     HitScene = {90016},
-    ShapeInfo = T.RT_115,
+    ShapeInfo = T.RT_114,
     Speed = 15000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -1441,9 +1435,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 90005,
     ClientOwner = true,
     CreatureId = 90021,
-    HitEnemy = T.RT_339,
-    HitScene = T.RT_340,
-    ShapeInfo = T.RT_114,
+    HitEnemy = T.RT_337,
+    HitScene = T.RT_338,
+    ShapeInfo = T.RT_113,
     Speed = 5000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -1454,9 +1448,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 90005,
     ClientOwner = true,
     CreatureId = 90022,
-    HitEnemy = T.RT_339,
-    HitScene = T.RT_340,
-    ShapeInfo = T.RT_114,
+    HitEnemy = T.RT_337,
+    HitScene = T.RT_338,
+    ShapeInfo = T.RT_113,
     Speed = 5000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -1468,7 +1462,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 90031,
     HitEnemy = {90032},
     HitScene = {90033},
-    ShapeInfo = T.RT_114,
+    ShapeInfo = T.RT_113,
     Speed = 5000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -1478,8 +1472,8 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 90001,
     CreatureId = 90032,
-    DestroyEffects = T.RT_341,
-    HitEnemy = T.RT_341,
+    DestroyEffects = T.RT_339,
+    HitEnemy = T.RT_339,
     HitScene = {90036, 90038},
     ShapeInfo = T.RT_14,
     Speed = 2000,
@@ -1682,6 +1676,30 @@ return ReadOnly("SkillCreature", {
     Speed = 0,
     Tags = T.RT_13,
     TimeLife = 0.3
+  },
+  [110302] = {
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/Season/BP_Tuosi_Skill2_Season01.BP_Tuosi_Skill2_Season01",
+    BoundCount = 1,
+    BulletFXID = 110325,
+    ClientOwner = true,
+    CollisionDelayTime = 1,
+    CreatureId = 110302,
+    DestroyEffects = {110326},
+    EnterPool = true,
+    FixedBornRotation = true,
+    FixedMoveRotation = true,
+    HitEnemyIgnore = 110326,
+    HitScene = {110327},
+    SceneShapeInfo = T.RT_32,
+    ShapeInfo = {Radius = 1000, ShapeType = "Sphere"},
+    SpawnSocket = {
+      SpawnSocket = "Root_Effect",
+      UseLocation = "Char"
+    },
+    Speed = 0,
+    Tags = T.RT_13,
+    TimeLife = 3,
+    WindInfo = T.RT_34
   },
   [110401] = {
     AttachOwner = T.RT_3,
@@ -1994,6 +2012,7 @@ return ReadOnly("SkillCreature", {
     Speed = 100,
     Tags = T.RT_13,
     TimeLife = 0.8,
+    UseBulletCreature = true,
     WindInfo = T.RT_34
   },
   [150333] = {
@@ -2032,6 +2051,7 @@ return ReadOnly("SkillCreature", {
     Speed = 4000,
     Tags = T.RT_13,
     TimeLife = 1,
+    UseBulletCreature = true,
     WindInfo = T.RT_30
   },
   [150342] = {
@@ -2047,6 +2067,7 @@ return ReadOnly("SkillCreature", {
     Speed = 3000,
     Tags = T.RT_13,
     TimeLife = 2,
+    UseBulletCreature = true,
     WindInfo = T.RT_30
   },
   [150343] = {
@@ -2062,6 +2083,7 @@ return ReadOnly("SkillCreature", {
     Speed = 3000,
     Tags = T.RT_13,
     TimeLife = 2,
+    UseBulletCreature = true,
     Vars = T.RT_19,
     WindInfo = T.RT_30
   },
@@ -2106,12 +2128,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {150434},
     HitScene = {150435},
-    ParabolaInfo = {
-      Ecc = 0.97,
-      EccRange = {0.95, 1},
-      K = 0.5,
-      Length = 3000
-    },
+    ParabolaInfo = T.RT_69,
     ShapeInfo = T.RT_14,
     Speed = 4000,
     Tags = T.RT_13,
@@ -2129,11 +2146,11 @@ return ReadOnly("SkillCreature", {
       Loop = 1,
       SkillEffects = {150446}
     },
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     Speed = 8000,
     Tags = T.RT_13,
     TimeLife = 1.2,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [150404] = {
     BoundCount = -1,
@@ -2141,14 +2158,14 @@ return ReadOnly("SkillCreature", {
     CreatureId = 150404,
     DestroyWithCreator = 1,
     RealDestroyEffects = {150445},
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     Speed = 0,
     Tags = T.RT_13,
     TimeLife = 0.5,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [150405] = {
-    AllowSkillRangeModify = T.RT_70,
+    AllowSkillRangeModify = T.RT_72,
     AttachOwner = T.RT_3,
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Suyi_Skill02_Creature_02.BP_Suyi_Skill02_Creature_02",
     BoundCount = -1,
@@ -2159,17 +2176,17 @@ return ReadOnly("SkillCreature", {
     DirectionOnSocket = true,
     FixedBornRotation = true,
     HitEnemy = {150455},
-    ShapeInfo = T.RT_71,
-    SpawnSocket = T.RT_72,
+    ShapeInfo = T.RT_73,
+    SpawnSocket = T.RT_74,
     Speed = 0,
     Tags = T.RT_13,
     TickCollision = true,
     TimeLife = -1,
-    Vars = T.RT_73,
+    Vars = T.RT_75,
     WindInfo = T.RT_34
   },
   [150406] = {
-    AllowSkillRangeModify = T.RT_70,
+    AllowSkillRangeModify = T.RT_72,
     AttachOwner = T.RT_3,
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Suyi_Skill02_Creature_02.BP_Suyi_Skill02_Creature_02",
     BoundCount = -1,
@@ -2180,13 +2197,13 @@ return ReadOnly("SkillCreature", {
     DirectionOnSocket = true,
     FixedBornRotation = true,
     HitEnemy = {150456},
-    ShapeInfo = T.RT_71,
-    SpawnSocket = T.RT_72,
+    ShapeInfo = T.RT_73,
+    SpawnSocket = T.RT_74,
     Speed = 0,
     Tags = T.RT_13,
     TickCollision = true,
     TimeLife = -1,
-    Vars = T.RT_73,
+    Vars = T.RT_75,
     WindInfo = T.RT_34
   },
   [150407] = {
@@ -2207,8 +2224,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 150421,
     DestroyWithCreator = 1,
     EffectCreatureID = 150413,
-    HitEnemy = T.RT_74,
-    HitScene = T.RT_74,
+    HitEnemy = T.RT_76,
+    HitScene = T.RT_76,
     RealDestroyEffects = {150429},
     ShapeInfo = T.RT_67,
     Speed = 3000,
@@ -2224,9 +2241,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 150422,
     DestroyWithCreator = 1,
     EffectCreatureID = 150415,
-    HitEnemy = T.RT_75,
-    HitScene = T.RT_75,
-    ShapeInfo = T.RT_76,
+    HitEnemy = T.RT_77,
+    HitScene = T.RT_77,
+    ShapeInfo = T.RT_78,
     Speed = 3000,
     Tags = T.RT_13,
     TimeLife = 3,
@@ -2238,133 +2255,101 @@ return ReadOnly("SkillCreature", {
     ClientOwner = true,
     CreatureId = 150441,
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     Speed = 0,
     Tags = T.RT_13,
     TimeLife = 0.5,
-    WindInfo = T.RT_69
-  },
-  [150501] = {
-    AllowAttackRangeModify = T.RT_46,
-    AllowSkillRangeModify = T.RT_46,
-    AttackRangeType = "Normal",
-    BoundCount = -1,
-    BulletFXID = 160101,
-    ClientOwner = true,
-    CreatureId = 150501,
-    DestroyWithCreator = 1,
-    HitEnemy = T.RT_77,
-    ShapeInfo = T.RT_78,
-    SpawnSocket = T.RT_79,
-    Speed = 3500,
-    Tags = T.RT_13,
-    TimeLife = 2,
-    WindInfo = T.RT_34
-  },
-  [150502] = {
-    AllowAttackRangeModify = T.RT_46,
-    AllowSkillRangeModify = T.RT_46,
-    AttackRangeType = "Normal",
-    BoundCount = 1,
-    BulletFXID = 160102,
-    ClientOwner = true,
-    CreatureId = 150502,
-    DestroyWithCreator = 1,
-    HitEnemy = T.RT_80,
-    ShapeInfo = T.RT_81,
-    SpawnSocket = T.RT_79,
-    Speed = 3500,
-    Tags = T.RT_13,
-    TimeLife = 2,
-    WindInfo = T.RT_34
-  },
-  [150503] = {
-    AllowAttackRangeModify = T.RT_42,
-    AllowSkillRangeModify = T.RT_42,
-    AttachOwner = T.RT_3,
-    AttackRangeType = "Normal",
-    BoundCount = -1,
-    CreatureId = 150503,
-    DestroyWithCreator = 1,
-    HitEnemy = {150542},
-    ShapeInfo = {
-      Height = 200,
-      Radius = 300,
-      ShapeType = "Cylinder"
-    },
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 0.5
-  },
-  [150504] = {
-    AllowAttackRangeModify = T.RT_42,
-    AllowSkillRangeModify = T.RT_42,
-    AttachOwner = T.RT_3,
-    AttackRangeType = "Normal",
-    BoundCount = 1,
-    BulletFXID = 150504,
-    CreatureId = 150504,
-    DestroyWithCreator = 1,
-    DontDestroyExceptLife = true,
-    HitEnemy = {150563, 150564},
-    RefreshTargetParam = 1,
-    RefreshTargetRule = 3,
-    ShapeInfo = {
-      Height = 200,
-      Radius = 600,
-      ShapeType = "Cylinder"
-    },
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TickCollision = true,
-    TimeLife = -1
-  },
-  [150511] = {
-    AllowAttackRangeModify = T.RT_46,
-    AllowSkillRangeModify = T.RT_46,
-    AttackRangeType = "Normal",
-    BoundCount = -1,
-    BulletFXID = 160101,
-    ClientOwner = true,
-    CreatureId = 150511,
-    DestroyWithCreator = 1,
-    HitEnemy = T.RT_77,
-    ShapeInfo = T.RT_78,
-    SpawnSocket = {
-      EffectCreatureId = 150511,
-      SpawnSocket = "hook_arm_r",
-      UseLocation = "EffectCreature"
-    },
-    Speed = 3500,
-    Tags = T.RT_13,
-    TimeLife = 2,
-    WindInfo = T.RT_34
+    WindInfo = T.RT_71
   },
   [150521] = {
-    AllowAttackRangeModify = T.RT_46,
-    AllowSkillRangeModify = T.RT_46,
-    AttackRangeType = "Normal",
-    BoundCount = 1,
-    BulletFXID = 160102,
+    BoundCount = -1,
     ClientOwner = true,
     CreatureId = 150521,
+    DelayDestroyTime = 0.5,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_80,
-    ShapeInfo = T.RT_81,
-    SpawnSocket = {
-      EffectCreatureId = 150512,
-      SpawnSocket = "hook_arm_r",
-      UseLocation = "EffectCreature"
-    },
-    Speed = 3500,
+    DirectionOnSocket = true,
+    EffectCreatureID = 150521,
+    RealDestroyEffects = T.RT_79,
+    SpawnSocket = T.RT_33,
+    Speed = 0,
     Tags = T.RT_13,
-    TimeLife = 2,
-    WindInfo = T.RT_34
+    TimeLife = 0.5
+  },
+  [150522] = {
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureId = 150522,
+    DelayDestroyTime = 0.5,
+    DestroyWithCreator = 1,
+    DirectionOnSocket = true,
+    EffectCreatureID = 150522,
+    RealDestroyEffects = T.RT_79,
+    SpawnSocket = T.RT_33,
+    Speed = 0,
+    Tags = T.RT_13,
+    TimeLife = 0.5
+  },
+  [150523] = {
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureId = 150523,
+    DelayDestroyTime = 0.5,
+    DestroyWithCreator = 1,
+    DirectionOnSocket = true,
+    EffectCreatureID = 150523,
+    RealDestroyEffects = T.RT_79,
+    SpawnSocket = T.RT_33,
+    Speed = 0,
+    Tags = T.RT_13,
+    TimeLife = 0.5
+  },
+  [150524] = {
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureId = 150524,
+    DelayDestroyTime = 0.5,
+    DestroyWithCreator = 1,
+    DirectionOnSocket = true,
+    EffectCreatureID = 150524,
+    RealDestroyEffects = T.RT_79,
+    SpawnSocket = T.RT_33,
+    Speed = 0,
+    Tags = T.RT_13,
+    TimeLife = 0.5
+  },
+  [150525] = {
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureId = 150525,
+    DelayDestroyTime = 0.5,
+    DestroyWithCreator = 1,
+    DirectionOnSocket = true,
+    EffectCreatureID = 150525,
+    RealDestroyEffects = T.RT_79,
+    SpawnSocket = T.RT_33,
+    Speed = 0,
+    Tags = T.RT_13,
+    TimeLife = 0.5
+  },
+  [150526] = {
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureId = 150526,
+    DelayDestroyTime = 0.5,
+    DestroyWithCreator = 1,
+    DirectionOnSocket = true,
+    EffectCreatureID = 150526,
+    RealDestroyEffects = T.RT_79,
+    SpawnSocket = T.RT_33,
+    Speed = 0,
+    Tags = T.RT_13,
+    TimeLife = 0.5
   },
   [160101] = {
     AllowSkillRangeModify = T.RT_46,
     BoundCount = -1,
     BulletFXID = 160101,
+    ClientOwner = true,
     CreatureId = 160101,
     DestroyWithCreator = 1,
     HitEnemy = T.RT_57,
@@ -2373,12 +2358,14 @@ return ReadOnly("SkillCreature", {
     Speed = 3500,
     Tags = T.RT_13,
     TimeLife = 2,
+    UseBulletCreature = true,
     WindInfo = T.RT_59
   },
   [160102] = {
     AllowSkillRangeModify = T.RT_46,
     BoundCount = -1,
     BulletFXID = 160102,
+    ClientOwner = true,
     CreatureId = 160102,
     DestroyWithCreator = 1,
     HitEnemy = T.RT_57,
@@ -2387,25 +2374,61 @@ return ReadOnly("SkillCreature", {
     Speed = 3500,
     Tags = T.RT_13,
     TimeLife = 2,
+    UseBulletCreature = true,
     WindInfo = T.RT_59
   },
   [160103] = {
     AllowSkillRangeModify = T.RT_50,
     BoundCount = -1,
     BulletFXID = 160123,
-    CreatureEffects = T.RT_82,
+    CreatureEffects = T.RT_80,
     CreatureId = 160103,
     DestroyWithCreator = 1,
     FixBySkillSustain = true,
     FixedBornRotation = true,
     LoopExecuteSkillEffects = {
       Interval = 1,
-      SkillEffects = T.RT_82
+      SkillEffects = T.RT_80
     },
     SpawnSocket = T.RT_33,
     Speed = 0,
     Tags = T.RT_13,
     TimeLife = 10
+  },
+  [180101] = {
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureEffects = T.RT_81,
+    CreatureId = 180101,
+    DestroyWithCreator = 1,
+    DirectionOnSocket = true,
+    EffectCreatureID = 180113,
+    EffectMultiple = true,
+    EffectMultipleToDamage = true,
+    LoopExecuteSkillEffects = {
+      Interval = 0.5,
+      SkillEffects = T.RT_81
+    },
+    SpawnSocket = T.RT_33,
+    Speed = 0,
+    TickCollision = true,
+    TimeLife = -1
+  },
+  [180102] = {
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureEffects = {180143},
+    CreatureId = 180102,
+    DestroyWithCreator = 1,
+    EffectCreatureID = 180126,
+    FixedBornRotation = true,
+    LoopExecuteSkillEffects = {
+      Interval = 2,
+      SkillEffects = {180143, 180149}
+    },
+    SpawnSocket = T.RT_33,
+    Speed = 0,
+    TimeLife = -1
   },
   [180201] = {
     AllowAttackRangeModify = T.RT_42,
@@ -2454,7 +2477,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     EnterPool = true,
     FixedBornRotation = true,
-    LoopExecuteSkillEffects = T.RT_91,
+    LoopExecuteSkillEffects = T.RT_90,
     Speed = 0,
     Tags = T.RT_13,
     TimeLife = 1.3
@@ -2464,7 +2487,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 210202,
     CreatureId = 210201,
     HitEnemy = {210232},
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     SpawnSocket = {
       SpawnSocket = "root_hook_arm_r_01",
       UseLocation = "Char"
@@ -2492,7 +2515,7 @@ return ReadOnly("SkillCreature", {
     HitEnemy = {310212},
     ShapeInfo = T.RT_24,
     Speed = 3000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 2
   },
   [310202] = {
@@ -2503,7 +2526,17 @@ return ReadOnly("SkillCreature", {
     HitEnemy = {310218},
     ShapeInfo = T.RT_24,
     Speed = 3000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
+    TimeLife = 2
+  },
+  [310203] = {
+    BoundCount = -1,
+    BulletFXID = 310221,
+    CreatureId = 310203,
+    HitEnemy = {310234},
+    ShapeInfo = T.RT_24,
+    Speed = 3000,
+    Tags = T.RT_119,
     TimeLife = 2
   },
   [310411] = {
@@ -2514,8 +2547,8 @@ return ReadOnly("SkillCreature", {
     EnterPool = true,
     FixedBornRotation = true,
     HitEnemy = {310414},
-    ShapeInfo = T.RT_126,
-    SpawnSocket = T.RT_127,
+    ShapeInfo = T.RT_125,
+    SpawnSocket = T.RT_126,
     Speed = 0,
     Tags = T.RT_13,
     TickCollision = true,
@@ -2562,44 +2595,113 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Kajia_Skill01_Bomb.BP_Kajia_Skill01_Bomb",
     BoundAttenuation = 0.2,
     BoundCount = 2,
-    BoundIgnoreCamp = "Friend",
+    BoundIgnoreCamp = {"Friend", "Enemy"},
     CreatureId = 320301,
     DirectionOnSocket = true,
     EffectCreatureID = 320301,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_128,
+    HitEnemy = {320314},
     HitEnemyIgnore = 1,
-    HitScene = T.RT_128,
+    HitScene = {320312},
     RealDestroyEffects = {320313},
     ScenceBound = 2,
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_72,
+    SpawnSocket = T.RT_74,
     Speed = 0,
     Tags = T.RT_13,
     TimeLife = 4,
+    UseBulletCreature = true,
+    WindInfo = T.RT_34
+  },
+  [320321] = {
+    BoundCount = 1,
+    BulletFXID = 320341,
+    CreatureId = 320321,
+    HitEnemy = {320364},
+    HitScene = {320368},
+    ShapeInfo = T.RT_70,
+    SpawnSocket = T.RT_127,
+    Speed = 2500,
+    Tags = T.RT_56,
+    TimeLife = 5,
+    UseBulletCreature = true
+  },
+  [320322] = {
+    BoundCount = -1,
+    BulletFXID = 320344,
+    CreatureId = 320322,
+    HitEnemy = {320365},
+    ShapeInfo = T.RT_67,
+    SpawnSocket = T.RT_127,
+    Speed = 2000,
+    Tags = T.RT_56,
+    TimeLife = 5,
+    UseBulletCreature = true
+  },
+  [320323] = {
+    BoundCount = 1,
+    BulletFXID = 320347,
+    CreatureId = 320323,
+    HitEnemy = T.RT_128,
+    HitScene = T.RT_128,
+    ParabolaInfo = T.RT_69,
+    RealDestroyEffects = {320367},
+    ShapeInfo = T.RT_67,
+    SpawnSocket = T.RT_127,
+    Speed = 2000,
+    Tags = T.RT_56,
+    TimeLife = 5,
     WindInfo = T.RT_34
   },
   [320331] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Pet602_Skill01_Creature.BP_Pet602_Skill01_Creature",
     BoundCount = 1,
-    BulletFXID = 6021,
+    BulletFXID = 320321,
     CreatureId = 320331,
-    HitEnemy = T.RT_129,
-    ShapeInfo = T.RT_20,
-    Speed = 1,
-    Tags = T.RT_13,
-    TimeLife = 3
+    HitEnemy = {320332},
+    HitScene = {320338},
+    ShapeInfo = T.RT_70,
+    SpawnSocket = {
+      SpawnSocket = "BulletPoint_01",
+      UseLocation = "Char"
+    },
+    Speed = 2500,
+    Tags = T.RT_56,
+    TimeLife = 5,
+    UseBulletCreature = true
   },
   [320332] = {
+    BoundCount = -1,
+    BulletFXID = 320324,
     CreatureId = 320332,
+    HitEnemy = {320334},
     ShapeInfo = T.RT_67,
-    Tags = T.RT_13
+    SpawnSocket = {
+      SpawnSocket = "BulletPoint_02",
+      UseLocation = "Char"
+    },
+    Speed = 2000,
+    Tags = T.RT_56,
+    TimeLife = 5,
+    UseBulletCreature = true
   },
   [320333] = {
+    BoundCount = 1,
+    BulletFXID = 320327,
     CreatureId = 320333,
+    HitEnemy = T.RT_129,
+    HitScene = T.RT_129,
+    ParabolaInfo = T.RT_69,
+    RealDestroyEffects = {320337},
     ShapeInfo = T.RT_67,
-    Tags = T.RT_13
+    SpawnSocket = {
+      SpawnSocket = "BulletPoint_03",
+      UseLocation = "Char"
+    },
+    Speed = 2000,
+    Tags = T.RT_56,
+    TimeLife = 5,
+    WindInfo = T.RT_34
   },
   [330103] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Maer_Skill01.BP_Maer_Skill01",
@@ -2616,7 +2718,7 @@ return ReadOnly("SkillCreature", {
     ClientOwner = true,
     CreatureId = 330111,
     DestroyWithCreator = 1,
-    HitOthers = T.RT_101,
+    HitOthers = T.RT_100,
     RealDestroyEffects = {
       330123,
       330127,
@@ -2829,7 +2931,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     EnterPool = true,
     FixedBornRotation = true,
-    LoopExecuteSkillEffects = T.RT_91,
+    LoopExecuteSkillEffects = T.RT_90,
     Speed = 0,
     Tags = T.RT_13,
     TimeLife = 1.3
@@ -2858,7 +2960,7 @@ return ReadOnly("SkillCreature", {
     DontDestroyExceptLife = true,
     FixedMoveRotation = true,
     HitScene = {410235},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     Speed = 0.01,
     Tags = T.RT_13,
     TimeLife = 5,
@@ -2984,7 +3086,7 @@ return ReadOnly("SkillCreature", {
     HitOthers = T.RT_40,
     HitScene = T.RT_151,
     HitSceneIgnore = 1,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = T.RT_152,
     Speed = 7000,
     Tags = T.RT_56,
@@ -3002,7 +3104,7 @@ return ReadOnly("SkillCreature", {
     HitOthers = T.RT_40,
     HitScene = T.RT_151,
     HitSceneIgnore = 1,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = T.RT_152,
     Speed = 7000,
     Tags = T.RT_56,
@@ -3018,7 +3120,7 @@ return ReadOnly("SkillCreature", {
     HitEnemy = {410334},
     HitOthers = T.RT_40,
     HitScene = T.RT_151,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = T.RT_152,
     Speed = 7000,
     Tags = T.RT_56,
@@ -3034,7 +3136,7 @@ return ReadOnly("SkillCreature", {
     HitEnemy = {410336},
     HitOthers = T.RT_40,
     HitScene = T.RT_151,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = T.RT_152,
     Speed = 7000,
     Tags = T.RT_56,
@@ -3273,16 +3375,20 @@ return ReadOnly("SkillCreature", {
     TimeLife = 5
   },
   [530111] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Saiqi_Missile_Skill01New.BP_Saiqi_Missile_Skill01New",
     BoundCount = 1,
     BulletFXID = 530112,
     ClientOwner = true,
     CreatureId = 530111,
     HitEnemy = {530115},
     ShapeInfo = T.RT_20,
-    Speed = 1,
+    Speed = 4000,
     Tags = T.RT_13,
-    TimeLife = 3
+    TimeLife = 3,
+    TraceDelay = 0.15,
+    TraceSpeed = 300,
+    TraceTargetFilter = "Saiqi_Skill01_Search",
+    TraceType = "BezierHoming",
+    UseBulletCreature = true
   },
   [530121] = {
     BornLocationOffset = T.RT_55,
@@ -3315,7 +3421,6 @@ return ReadOnly("SkillCreature", {
     UseBulletCreature = true
   },
   [540201] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_TraceMissile_TypeA.BP_TraceMissile_TypeA",
     BoundCount = 1,
     BulletFXID = 540211,
     ClientOwner = true,
@@ -3324,15 +3429,16 @@ return ReadOnly("SkillCreature", {
     EffectMultiple = true,
     EffectMultipleToDamage = true,
     HitEnemy = {540215},
-    ShapeInfo = T.RT_86,
-    Speed = 2000,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_74,
+    Speed = 1200,
     Tags = T.RT_13,
     TimeLife = 3,
-    Vars = {
-      MaxTraceRadSpeed = 4,
-      PathTurnRate = 3,
-      TraceDelay = 0.3
-    }
+    TraceDelay = 0.1,
+    TraceSpeed = 240,
+    TraceTargetFilter = "Saiqi_Skill01_Search",
+    TraceType = "BezierHoming",
+    UseBulletCreature = true
   },
   [540202] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Lilikou_Stage.BP_Lilikou_Stage",
@@ -3345,7 +3451,6 @@ return ReadOnly("SkillCreature", {
     Vars = {AddTime = 2}
   },
   [540211] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_TraceMissile_TypeA.BP_TraceMissile_TypeA",
     BornLocationOffset = T.RT_55,
     BoundCount = 1,
     BulletFXID = 540212,
@@ -3353,20 +3458,20 @@ return ReadOnly("SkillCreature", {
     CreatureId = 540211,
     EffectMultiple = true,
     HitEnemy = {540224},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = {
       EffectCreatureId = 540202,
-      SpawnSocket = "root",
+      SpawnSocket = "root_hook_arm_r",
       UseLocation = "EffectCreature"
     },
-    Speed = 3000,
+    Speed = 1800,
     Tags = T.RT_13,
     TimeLife = 2,
-    Vars = {
-      MaxTraceRadSpeed = 6,
-      PathTurnRate = 3,
-      TraceDelay = 0.2
-    }
+    TraceDelay = 0.05,
+    TraceSpeed = 300,
+    TraceTargetFilter = "Saiqi_Skill01_Search",
+    TraceType = "BezierHoming",
+    UseBulletCreature = true
   },
   [600101] = {
     BoundCount = 1,
@@ -3374,7 +3479,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 600101,
     HitEnemy = T.RT_161,
     HitScene = T.RT_161,
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_160,
     Speed = 1500,
     Tags = T.RT_2,
@@ -3382,7 +3487,8 @@ return ReadOnly("SkillCreature", {
     TraceAxisLock = T.RT_162,
     TraceDelay = 0.1,
     TraceRange = T.RT_163,
-    TraceSpeed = 50000
+    TraceSpeed = 50000,
+    UseBulletCreature = true
   },
   [600201] = {
     BoundCount = 1,
@@ -3475,7 +3581,7 @@ return ReadOnly("SkillCreature", {
     EnterPool = true,
     HitEnemy = {600305},
     HitScene = {600306},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_167,
     Speed = 1500,
     Tags = T.RT_2,
@@ -3503,7 +3609,7 @@ return ReadOnly("SkillCreature", {
     EnterPool = true,
     HitEnemy = {600502},
     HitScene = {600503},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_169,
     Speed = 1500,
     Tags = T.RT_2,
@@ -3526,7 +3632,8 @@ return ReadOnly("SkillCreature", {
     Speed = 1500,
     Tags = T.RT_7,
     TimeLife = 2.2,
-    TimeToHit = 2
+    TimeToHit = 2,
+    UseBulletCreature = true
   },
   [600601] = {
     BoundCount = 1,
@@ -3587,7 +3694,7 @@ return ReadOnly("SkillCreature", {
     GravityFactor = 1,
     HitEnemy = {600702},
     HitScene = {600703},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_173,
     Speed = 800,
     Tags = T.RT_2,
@@ -3604,7 +3711,7 @@ return ReadOnly("SkillCreature", {
     GravityFactor = 1,
     HitEnemy = {600707},
     HitScene = {600708},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_173,
     Speed = 800,
     Tags = T.RT_2,
@@ -3668,7 +3775,7 @@ return ReadOnly("SkillCreature", {
     GravityFactor = 1,
     HitEnemy = {601502},
     HitScene = {601503},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_173,
     Speed = 800,
     Tags = T.RT_2,
@@ -3685,7 +3792,7 @@ return ReadOnly("SkillCreature", {
     GravityFactor = 1,
     HitEnemy = {601507},
     HitScene = {601508},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_173,
     Speed = 800,
     Tags = T.RT_2,
@@ -3788,7 +3895,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 601701,
     HitEnemy = T.RT_179,
     HitScene = T.RT_179,
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_160,
     Speed = 1500,
     Tags = T.RT_2,
@@ -3796,7 +3903,8 @@ return ReadOnly("SkillCreature", {
     TraceAxisLock = T.RT_162,
     TraceDelay = 0.1,
     TraceRange = T.RT_163,
-    TraceSpeed = 50000
+    TraceSpeed = 50000,
+    UseBulletCreature = true
   },
   [700101] = {
     BoundCount = 1,
@@ -3830,49 +3938,49 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_7Ranger_Grenade.BP_7Ranger_Grenade",
     BoundAttenuation = 0.7,
     BoundCount = 1,
-    BoundIgnoreCamp = "Friend",
+    BoundIgnoreCamp = T.RT_184,
     BulletFXID = 700303,
     CreatureId = 700302,
     DelayEffect = 1.4,
     GravityAdapt = true,
     GravityCoefficient = 1.7,
     GravityFactor = 1,
-    HitEnemy = T.RT_184,
-    HitScene = T.RT_184,
+    HitEnemy = T.RT_185,
+    HitScene = T.RT_185,
     ScenceBound = 4,
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_185,
+    SpawnSocket = T.RT_186,
     Speed = 1400,
-    Tags = T.RT_186,
+    Tags = T.RT_187,
     TimeLife = 10,
-    Vars = T.RT_187
+    Vars = T.RT_188
   },
   [700303] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_7Ranger_Grenade.BP_7Ranger_Grenade",
     BoundAttenuation = 0.65,
     BoundCount = 1,
-    BoundIgnoreCamp = "Friend",
+    BoundIgnoreCamp = T.RT_184,
     BulletFXID = 700303,
     CreatureId = 700303,
     DelayEffect = 1.4,
     GravityAdapt = true,
     GravityCoefficient = 1.8,
     GravityFactor = 1,
-    HitEnemy = T.RT_184,
-    HitScene = T.RT_184,
+    HitEnemy = T.RT_185,
+    HitScene = T.RT_185,
     ScenceBound = 4,
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_185,
+    SpawnSocket = T.RT_186,
     Speed = 1000,
-    Tags = T.RT_186,
+    Tags = T.RT_187,
     TimeLife = 10,
-    Vars = T.RT_187
+    Vars = T.RT_188
   },
   [700321] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Capture_LandMine.BP_Capture_LandMine",
     BoundAttenuation = 0.3,
     BoundCount = -1,
-    BoundIgnoreCamp = "Friend",
+    BoundIgnoreCamp = T.RT_184,
     CreatureId = 700321,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
@@ -3880,7 +3988,7 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 2,
     ScenceBound = 20,
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_185,
+    SpawnSocket = T.RT_186,
     Speed = 500,
     TimeLife = 10,
     Vars = {
@@ -3910,10 +4018,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 700801,
     CreatureId = 700801,
     EnterPool = true,
-    HitEnemy = T.RT_188,
-    HitScene = T.RT_188,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_189,
+    HitEnemy = T.RT_189,
+    HitScene = T.RT_189,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_190,
     Speed = 2000,
     Tags = T.RT_2,
     TimeLife = 3,
@@ -3929,8 +4037,8 @@ return ReadOnly("SkillCreature", {
     GravityFactor = 1,
     HitEnemy = {700808},
     HitScene = {700807},
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_190,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_191,
     Speed = 1200,
     Tags = T.RT_2,
     TimeLife = 3,
@@ -3941,10 +4049,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 700801,
     CreatureId = 700803,
     EnterPool = true,
-    HitEnemy = T.RT_191,
-    HitScene = T.RT_191,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_189,
+    HitEnemy = T.RT_192,
+    HitScene = T.RT_192,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_190,
     Speed = 2000,
     Tags = T.RT_2,
     TimeLife = 3,
@@ -3971,22 +4079,23 @@ return ReadOnly("SkillCreature", {
     CreatureId = 701001,
     HitEnemy = {701002},
     HitScene = {701003},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_15,
     Speed = 1600,
     Tags = T.RT_2,
     TimeLife = 5,
-    TraceRange = T.RT_192,
-    TraceSpeed = 150
+    TraceRange = T.RT_193,
+    TraceSpeed = 150,
+    UseBulletCreature = true
   },
   [701002] = {
     BoundCount = 1,
     BulletFXID = 701003,
     CreatureId = 701002,
-    DestroyEffects = T.RT_193,
-    HitEnemy = T.RT_194,
-    HitScene = T.RT_195,
-    ShapeInfo = T.RT_76,
+    DestroyEffects = T.RT_194,
+    HitEnemy = T.RT_195,
+    HitScene = T.RT_196,
+    ShapeInfo = T.RT_78,
     SpawnSocket = {
       SpawnSocket = "Zhijian_Part01L",
       UseLocation = "ChildWeapon"
@@ -3994,16 +4103,17 @@ return ReadOnly("SkillCreature", {
     Speed = 700,
     Tags = T.RT_2,
     TimeLife = 5,
-    TraceSpeed = 30
+    TraceSpeed = 30,
+    UseBulletCreature = true
   },
   [701003] = {
     BoundCount = 1,
     BulletFXID = 701003,
     CreatureId = 701003,
-    DestroyEffects = T.RT_193,
-    HitEnemy = T.RT_194,
-    HitScene = T.RT_195,
-    ShapeInfo = T.RT_76,
+    DestroyEffects = T.RT_194,
+    HitEnemy = T.RT_195,
+    HitScene = T.RT_196,
+    ShapeInfo = T.RT_78,
     SpawnSocket = {
       SpawnSocket = "Zhijian_Part01R",
       UseLocation = "ChildWeapon"
@@ -4011,7 +4121,8 @@ return ReadOnly("SkillCreature", {
     Speed = 700,
     Tags = T.RT_2,
     TimeLife = 5,
-    TraceSpeed = 30
+    TraceSpeed = 30,
+    UseBulletCreature = true
   },
   [701301] = {
     BoundCount = 1,
@@ -4020,7 +4131,7 @@ return ReadOnly("SkillCreature", {
     EnterPool = true,
     HitEnemy = {701302},
     HitScene = {701303},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_183,
     Speed = 1000,
     Tags = T.RT_2,
@@ -4031,23 +4142,23 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_7Ranger_Electric_Grenade.BP_7Ranger_Electric_Grenade",
     BoundAttenuation = 0.7,
     BoundCount = 1,
-    BoundIgnoreCamp = "Friend",
+    BoundIgnoreCamp = T.RT_184,
     BulletFXID = 701302,
     CreatureId = 701302,
     DelayEffect = 1.4,
     GravityAdapt = true,
     GravityCoefficient = 1.7,
     GravityFactor = 1,
-    HitEnemy = T.RT_196,
+    HitEnemy = T.RT_197,
     HitOthers = T.RT_66,
-    HitScene = T.RT_196,
+    HitScene = T.RT_197,
     ScenceBound = 4,
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_185,
+    SpawnSocket = T.RT_186,
     Speed = 1400,
-    Tags = T.RT_186,
+    Tags = T.RT_187,
     TimeLife = 10,
-    Vars = T.RT_187
+    Vars = T.RT_188
   },
   [701401] = {
     AttachOwner = T.RT_3,
@@ -4084,7 +4195,7 @@ return ReadOnly("SkillCreature", {
     EnterPool = true,
     HitEnemy = {701508},
     HitScene = {701509},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_173,
     Speed = 2000,
     Tags = T.RT_2,
@@ -4124,73 +4235,79 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 701901,
     CreatureId = 701901,
-    HitEnemy = T.RT_197,
-    HitScene = T.RT_198,
+    HitEnemy = T.RT_198,
+    HitScene = T.RT_199,
     ShapeInfo = T.RT_182,
     SpawnSocket = T.RT_15,
     Speed = 4000,
     Tags = T.RT_2,
-    TimeLife = 10
+    TimeLife = 10,
+    UseBulletCreature = true
   },
   [701902] = {
     BoundCount = 1,
     BulletFXID = 701901,
     CreatureId = 701902,
-    HitEnemy = T.RT_197,
-    HitScene = T.RT_198,
+    HitEnemy = T.RT_198,
+    HitScene = T.RT_199,
     ShapeInfo = T.RT_182,
-    SpawnSocket = T.RT_99,
+    SpawnSocket = T.RT_98,
     Speed = 4000,
     Tags = T.RT_2,
-    TimeLife = 10
+    TimeLife = 10,
+    UseBulletCreature = true
   },
   [701903] = {
     BoundCount = 1,
     BulletFXID = 701903,
     CreatureId = 701903,
-    HitEnemy = T.RT_199,
-    HitScene = T.RT_200,
+    HitEnemy = T.RT_200,
+    HitScene = T.RT_201,
     ShapeInfo = T.RT_182,
     SpawnSocket = T.RT_15,
     Speed = 4000,
     Tags = T.RT_2,
-    TimeLife = 10
+    TimeLife = 10,
+    UseBulletCreature = true
   },
   [701904] = {
     BoundCount = 1,
     BulletFXID = 701903,
     CreatureId = 701904,
-    HitEnemy = T.RT_199,
-    HitScene = T.RT_200,
+    HitEnemy = T.RT_200,
+    HitScene = T.RT_201,
     ShapeInfo = T.RT_182,
-    SpawnSocket = T.RT_99,
+    SpawnSocket = T.RT_98,
     Speed = 4000,
     Tags = T.RT_2,
-    TimeLife = 10
+    TimeLife = 10,
+    UseBulletCreature = true
   },
   [701905] = {
     BoundCount = 1,
     BulletFXID = 701905,
     CreatureId = 701905,
-    HitEnemy = T.RT_201,
-    HitScene = T.RT_202,
+    HitEnemy = T.RT_202,
+    HitScene = T.RT_203,
     ShapeInfo = T.RT_182,
     SpawnSocket = T.RT_15,
     Speed = 4000,
     Tags = T.RT_2,
-    TimeLife = 10
+    TimeLife = 10,
+    UseBulletCreature = true
   },
   [701906] = {
     BoundCount = 1,
     BulletFXID = 701905,
     CreatureId = 701906,
-    HitEnemy = T.RT_201,
-    HitScene = T.RT_202,
+    HitEnemy = T.RT_202,
+    HitScene = T.RT_203,
     ShapeInfo = T.RT_182,
-    SpawnSocket = T.RT_99,
+    SpawnSocket = T.RT_98,
     Speed = 4000,
     Tags = T.RT_2,
-    TimeLife = 10
+    TimeLife = 10,
+    UseBulletCreature = true
   },
   [800101] = {
     BoundCount = 1,
@@ -4198,7 +4315,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 800101,
     EnterPool = true,
     HitEnemy = {800103},
-    HitScene = T.RT_203,
+    HitScene = T.RT_204,
     ShapeInfo = T.RT_166,
     SpawnSocket = T.RT_15,
     Speed = 3500,
@@ -4212,7 +4329,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 800102,
     EnterPool = true,
     HitEnemy = {800108},
-    HitScene = T.RT_203,
+    HitScene = T.RT_204,
     ShapeInfo = T.RT_166,
     SpawnSocket = T.RT_15,
     Speed = 3500,
@@ -4252,46 +4369,49 @@ return ReadOnly("SkillCreature", {
     CreatureId = 800401,
     HitEnemy = {800402},
     HitScene = {800403},
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_127,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_126,
     Speed = 650,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 10,
     TraceDelay = 0.5,
     TraceRange = T.RT_168,
-    TraceSpeed = 250
+    TraceSpeed = 250,
+    UseBulletCreature = true
   },
   [800402] = {
     BoundCount = 1,
     BulletFXID = 800403,
     CreatureId = 800402,
-    DestroyEffects = T.RT_204,
+    DestroyEffects = T.RT_205,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_204,
-    HitScene = T.RT_204,
+    HitEnemy = T.RT_205,
+    HitScene = T.RT_205,
     ShapeInfo = T.RT_6,
-    SpawnSocket = T.RT_127,
+    SpawnSocket = T.RT_126,
     Speed = 500,
     Tags = T.RT_7,
     TimeLife = 5,
     TraceRange = T.RT_163,
-    TraceSpeed = 400
+    TraceSpeed = 400,
+    UseBulletCreature = true
   },
   [800501] = {
     BoundCount = 1,
     BulletFXID = 800501,
     CreatureId = 800501,
-    DestroyEffects = T.RT_205,
+    DestroyEffects = T.RT_206,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_205,
-    HitScene = T.RT_205,
+    HitEnemy = T.RT_206,
+    HitScene = T.RT_206,
     ShapeInfo = T.RT_67,
     SpawnSocket = {SpawnSocket = "neck_01", UseLocation = "Char"},
     Speed = 400,
     Tags = T.RT_7,
     TimeLife = 5,
     TraceRange = T.RT_168,
-    TraceSpeed = 50
+    TraceSpeed = 50,
+    UseBulletCreature = true
   },
   [850011] = {
     AttachOwner = T.RT_3,
@@ -4335,7 +4455,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850041,
     DestroyWithCreator = 1,
     HitEnemy = {850042},
-    ShapeInfo = T.RT_206,
+    ShapeInfo = T.RT_207,
     SpawnSocket = T.RT_33,
     Speed = 1000,
     Tags = T.RT_7,
@@ -4348,7 +4468,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850042,
     DestroyWithCreator = 1,
     HitEnemy = {8500142},
-    ShapeInfo = T.RT_206,
+    ShapeInfo = T.RT_207,
     SpawnSocket = T.RT_33,
     Speed = 600,
     Tags = T.RT_7,
@@ -4362,7 +4482,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {8501112},
     HitScene = {8501113},
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     SpawnSocket = {
       SpawnSocket = "Skill03Fire",
       UseLocation = "Char"
@@ -4371,8 +4491,9 @@ return ReadOnly("SkillCreature", {
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.03,
-    TraceRange = T.RT_207,
-    TraceSpeed = 7500
+    TraceRange = T.RT_208,
+    TraceSpeed = 7500,
+    UseBulletCreature = true
   },
   [850102] = {
     BoundCount = 1,
@@ -4381,11 +4502,12 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {8501122},
     HitScene = {8501123},
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     SpawnSocket = T.RT_33,
     Speed = 3500,
     Tags = T.RT_2,
-    TimeLife = 5
+    TimeLife = 5,
+    UseBulletCreature = true
   },
   [850103] = {
     AttachOwner = T.RT_3,
@@ -4408,7 +4530,7 @@ return ReadOnly("SkillCreature", {
     HitEnemy = {8501148},
     HitScene = {8501149},
     ParabolaDelay = 1,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 300,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -4418,9 +4540,9 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     BulletFXID = 850203,
     CreatureId = 850201,
-    HitEnemy = T.RT_208,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_190,
+    HitEnemy = T.RT_209,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_191,
     Speed = 2000,
     Tags = T.RT_2,
     TimeLife = 3,
@@ -4432,8 +4554,8 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     BulletFXID = 850203,
     CreatureId = 850202,
-    HitEnemy = T.RT_208,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_209,
+    ShapeInfo = T.RT_92,
     SpawnSocket = {
       SpawnSocket = "wing_left01_e3",
       UseLocation = "Char"
@@ -4449,8 +4571,8 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     BulletFXID = 850203,
     CreatureId = 850204,
-    HitEnemy = T.RT_208,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_209,
+    ShapeInfo = T.RT_92,
     SpawnSocket = {
       SpawnSocket = "wing_right01_d2",
       UseLocation = "Char"
@@ -4466,8 +4588,8 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     BulletFXID = 850203,
     CreatureId = 850205,
-    HitEnemy = T.RT_208,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_209,
+    ShapeInfo = T.RT_92,
     SpawnSocket = {
       SpawnSocket = "wing_right01_e3",
       UseLocation = "Char"
@@ -4485,7 +4607,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850201,
     CreatureId = 850207,
     HitEnemy = {850205},
-    ShapeInfo = T.RT_209,
+    ShapeInfo = T.RT_210,
     SpawnSocket = T.RT_183,
     Speed = 2000,
     Tags = T.RT_2,
@@ -4502,7 +4624,7 @@ return ReadOnly("SkillCreature", {
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3,
-    Vars = T.RT_210
+    Vars = T.RT_211
   },
   [850209] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Saiqi_Skill07_Bullet.BP_Saiqi_Skill07_Bullet",
@@ -4511,14 +4633,14 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850209,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 300,
     Tags = T.RT_7,
     TimeLife = 20,
     TraceAxisLock = T.RT_162,
     TraceDelay = 0.5,
-    TraceRange = T.RT_212,
+    TraceRange = T.RT_213,
     TraceSpeed = 600,
     Vars = {
       DamageInterval = 1,
@@ -4532,7 +4654,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850202,
     CreatureId = 850210,
     HitEnemy = {850207},
-    ShapeInfo = T.RT_213,
+    ShapeInfo = T.RT_214,
     SpawnSocket = T.RT_183,
     Speed = 2000,
     Tags = T.RT_2,
@@ -4546,9 +4668,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850211,
     DelayDestroyTime = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_214,
-    HitScene = T.RT_214,
-    ShapeInfo = T.RT_215,
+    HitEnemy = T.RT_215,
+    HitScene = T.RT_215,
+    ShapeInfo = T.RT_216,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 1.5
@@ -4558,10 +4680,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850206,
     CreatureId = 850212,
     FixedBornRotation = true,
-    HitEnemy = T.RT_216,
-    HitScene = T.RT_216,
+    HitEnemy = T.RT_217,
+    HitScene = T.RT_217,
     ShapeInfo = T.RT_32,
-    SpawnSocket = T.RT_217,
+    SpawnSocket = T.RT_218,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -4571,9 +4693,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850207,
     CreatureId = 850213,
     FixedBornRotation = true,
-    HitEnemy = T.RT_218,
-    HitScene = T.RT_218,
-    ShapeInfo = T.RT_215,
+    HitEnemy = T.RT_219,
+    HitScene = T.RT_219,
+    ShapeInfo = T.RT_216,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 1.5
@@ -4583,7 +4705,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850203,
     CreatureId = 850214,
     HitEnemy = {8502148},
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = T.RT_33,
     Speed = 3500,
     Tags = T.RT_7,
@@ -4596,16 +4718,16 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850218,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 400,
     Tags = T.RT_7,
     TimeLife = -1,
     TraceAxisLock = T.RT_162,
     TraceDelay = 0.5,
-    TraceRange = T.RT_219,
+    TraceRange = T.RT_220,
     TraceSpeed = 500,
-    Vars = T.RT_220
+    Vars = T.RT_221
   },
   [850219] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Saiqi_Skill07_Bullet.BP_Saiqi_Skill07_Bullet",
@@ -4632,7 +4754,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850220,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 520,
     Tags = T.RT_7,
@@ -4650,7 +4772,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850221,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 520,
     Tags = T.RT_7,
@@ -4668,16 +4790,16 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850222,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 520,
     Tags = T.RT_7,
     TimeLife = -1,
     TraceAxisLock = T.RT_162,
     TraceDelay = 0.5,
-    TraceRange = T.RT_219,
+    TraceRange = T.RT_220,
     TraceSpeed = 500,
-    Vars = T.RT_220
+    Vars = T.RT_221
   },
   [850223] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Saiqi_Skill23_Bullet.BP_Saiqi_Skill23_Bullet",
@@ -4686,7 +4808,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850223,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 520,
     Tags = T.RT_7,
@@ -4716,8 +4838,8 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_6Baotu_CollisionCheck.BP_6Baotu_CollisionCheck",
     BoundCount = -1,
     CreatureId = 850301,
-    HitEnemy = T.RT_221,
-    ShapeInfo = T.RT_126,
+    HitEnemy = T.RT_222,
+    ShapeInfo = T.RT_125,
     SpawnSocket = T.RT_33,
     Speed = 0,
     TimeLife = 3
@@ -4732,7 +4854,7 @@ return ReadOnly("SkillCreature", {
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_210
+    Vars = T.RT_211
   },
   [850303] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Shijingzhe_Boom.BP_Boss_Shijingzhe_Boom",
@@ -4741,11 +4863,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850303,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_222,
+    ShapeInfo = T.RT_223,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_223
+    Vars = T.RT_224
   },
   [850304] = {
     BoundCount = 1,
@@ -4753,7 +4875,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850304,
     DestroyWithCreator = 1,
     HitEnemy = {850310},
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = T.RT_183,
     Speed = 2000,
     Tags = T.RT_7,
@@ -4764,7 +4886,7 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_6Baotu_CollisionCheck.BP_6Baotu_CollisionCheck",
     BoundCount = -1,
     CreatureId = 850305,
-    HitEnemy = T.RT_221,
+    HitEnemy = T.RT_222,
     ShapeInfo = {Radius = 700, ShapeType = "Sphere"},
     SpawnSocket = T.RT_33,
     Speed = 0,
@@ -4774,15 +4896,15 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 850305,
     CreatureId = 850306,
-    HitEnemy = T.RT_224,
-    HitScene = T.RT_225,
-    ShapeInfo = T.RT_122,
+    HitEnemy = T.RT_225,
+    HitScene = T.RT_226,
+    ShapeInfo = T.RT_121,
     SpawnSocket = T.RT_33,
     Speed = 1750,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.03,
-    TraceRange = T.RT_207,
+    TraceRange = T.RT_208,
     TraceSpeed = 7500
   },
   [850307] = {
@@ -4791,12 +4913,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850307,
     DestroyWithCreator = 1,
     HitEnemy = {8503158},
-    ShapeInfo = {
-      BoxHeight = 400,
-      BoxLength = 300,
-      BoxWidth = 300,
-      ShapeType = "Box"
-    },
+    ShapeInfo = T.RT_227,
     SpawnSocket = T.RT_33,
     Speed = 2000,
     Tags = T.RT_7,
@@ -4810,7 +4927,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850308,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = {
       SpawnSocket = "shawl_right01_b",
       UseLocation = "Char"
@@ -4832,7 +4949,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850309,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = {
       SpawnSocket = "shawl_left01_b",
       UseLocation = "Char"
@@ -4854,7 +4971,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850310,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = {
       SpawnSocket = "calf_right01_b",
       UseLocation = "Char"
@@ -4876,7 +4993,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850311,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = {
       SpawnSocket = "calf_left01_b",
       UseLocation = "Char"
@@ -4896,11 +5013,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850312,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_223
+    Vars = T.RT_224
   },
   [850313] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Shijingzhe_Boom.BP_Boss_Shijingzhe_Boom",
@@ -4909,11 +5026,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850313,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_222,
+    ShapeInfo = T.RT_223,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_227
+    Vars = T.RT_229
   },
   [850314] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Shijingzhe_Boom.BP_Boss_Shijingzhe_Boom",
@@ -4922,11 +5039,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850314,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_222,
+    ShapeInfo = T.RT_223,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_228
+    Vars = T.RT_230
   },
   [850315] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Shijingzhe_Boom.BP_Boss_Shijingzhe_Boom",
@@ -4935,11 +5052,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850315,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_222,
+    ShapeInfo = T.RT_223,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_229
+    Vars = T.RT_231
   },
   [850316] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Shijingzhe_Skill15.BP_Shijingzhe_Skill15",
@@ -4947,10 +5064,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850305,
     CreatureId = 850316,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_224,
-    HitScene = T.RT_225,
-    ShapeInfo = T.RT_122,
-    SpawnSocket = T.RT_230,
+    HitEnemy = T.RT_225,
+    HitScene = T.RT_226,
+    ShapeInfo = T.RT_121,
+    SpawnSocket = T.RT_232,
     Speed = 3000,
     Tags = T.RT_2,
     TimeLife = 5
@@ -4961,11 +5078,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850317,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_227
+    Vars = T.RT_229
   },
   [850318] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Shijingzhe_Boom_2.BP_Boss_Shijingzhe_Boom_2",
@@ -4973,11 +5090,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850318,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_228
+    Vars = T.RT_230
   },
   [850319] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Shijingzhe_Boom_2.BP_Boss_Shijingzhe_Boom_2",
@@ -4985,11 +5102,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850319,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
-    Vars = T.RT_229
+    Vars = T.RT_231
   },
   [850320] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Shijingzhe_Boom_2.BP_Boss_Shijingzhe_Boom_2",
@@ -4997,7 +5114,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850320,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
@@ -5009,7 +5126,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850321,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
@@ -5021,7 +5138,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850322,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
@@ -5033,7 +5150,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850323,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 20,
@@ -5045,8 +5162,8 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850305,
     CreatureId = 850324,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_224,
-    HitScene = T.RT_225,
+    HitEnemy = T.RT_225,
+    HitScene = T.RT_226,
     ShapeInfo = T.RT_17,
     SpawnSocket = T.RT_33,
     Speed = 1500,
@@ -5059,9 +5176,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850302,
     CreatureId = 850325,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_231,
+    HitEnemy = T.RT_233,
     HitOthers = T.RT_66,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = T.RT_33,
     Speed = 1000,
     Tags = T.RT_7,
@@ -5102,9 +5219,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850302,
     CreatureId = 850328,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_231,
+    HitEnemy = T.RT_233,
     HitOthers = T.RT_66,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = T.RT_33,
     Speed = 1000,
     Tags = T.RT_7,
@@ -5117,9 +5234,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850302,
     CreatureId = 850329,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_231,
+    HitEnemy = T.RT_233,
     HitOthers = T.RT_66,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = T.RT_33,
     Speed = 1000,
     Tags = T.RT_7,
@@ -5131,7 +5248,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     BulletFXID = 850402,
     CreatureId = 850401,
-    ShapeInfo = T.RT_209,
+    ShapeInfo = T.RT_210,
     SpawnSocket = T.RT_183,
     Speed = 2000,
     Tags = T.RT_7,
@@ -5141,9 +5258,9 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 850405,
     CreatureId = 850402,
-    HitEnemy = T.RT_232,
-    HitScene = T.RT_232,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_234,
+    HitScene = T.RT_234,
+    ShapeInfo = T.RT_92,
     Speed = 1200,
     Tags = T.RT_7,
     TimeLife = 4,
@@ -5155,7 +5272,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850404,
     CreatureId = 850403,
     HitEnemy = {850415},
-    ShapeInfo = T.RT_213,
+    ShapeInfo = T.RT_214,
     SpawnSocket = T.RT_183,
     Speed = 2000,
     Tags = T.RT_7,
@@ -5168,7 +5285,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850404,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 0,
     Tags = {
@@ -5184,7 +5301,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850403,
     CreatureId = 850405,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_209,
+    ShapeInfo = T.RT_210,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 4
@@ -5192,7 +5309,7 @@ return ReadOnly("SkillCreature", {
   [850406] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Saiqi02_Skill28_Bullet.BP_Boss_Saiqi02_Skill28_Bullet",
     CreatureId = 850406,
-    ShapeInfo = T.RT_233,
+    ShapeInfo = T.RT_235,
     Speed = 300,
     Tags = T.RT_7,
     TimeLife = 10
@@ -5202,7 +5319,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850408,
     CreatureId = 850407,
     HitEnemy = {850466},
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 2000,
     Tags = T.RT_7,
     TimeLife = 3,
@@ -5214,9 +5331,9 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 850405,
     CreatureId = 850408,
-    HitEnemy = T.RT_232,
-    HitScene = T.RT_232,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_234,
+    HitScene = T.RT_234,
+    ShapeInfo = T.RT_92,
     Speed = 1200,
     Tags = T.RT_7,
     TimeLife = 4
@@ -5226,7 +5343,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 850409,
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 10
@@ -5277,9 +5394,9 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     BulletFXID = 850509,
     CreatureId = 850501,
-    HitEnemy = T.RT_234,
-    HitScene = T.RT_234,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_236,
+    HitScene = T.RT_236,
+    ShapeInfo = T.RT_92,
     Speed = 3000,
     Tags = T.RT_7,
     TimeLife = 3,
@@ -5293,9 +5410,9 @@ return ReadOnly("SkillCreature", {
     CollisionDelayTime = 2,
     CreatureId = 850502,
     FixedBornRotation = true,
-    HitEnemy = T.RT_235,
-    HitScene = T.RT_235,
-    ShapeInfo = T.RT_215,
+    HitEnemy = T.RT_237,
+    HitScene = T.RT_237,
+    ShapeInfo = T.RT_216,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5337,7 +5454,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 850505,
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 5
@@ -5348,10 +5465,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850506,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_236,
-    HitScene = T.RT_236,
+    HitEnemy = T.RT_238,
+    HitScene = T.RT_238,
     ServerOwner = true,
-    ShapeInfo = T.RT_215,
+    ShapeInfo = T.RT_216,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5366,7 +5483,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     HitEnemy = {850540},
     HitScene = {850541},
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 0,
     Tags = T.RT_2,
     TimeLife = 3
@@ -5378,10 +5495,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850508,
     DelayDestroyTime = 3,
     FixedBornRotation = true,
-    HitEnemy = T.RT_237,
-    HitScene = T.RT_237,
+    HitEnemy = T.RT_239,
+    HitScene = T.RT_239,
     ServerOwner = true,
-    ShapeInfo = T.RT_215,
+    ShapeInfo = T.RT_216,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 1.5
@@ -5393,9 +5510,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850509,
     DelayPlayFX = 0.6,
     FixedBornRotation = true,
-    HitEnemy = T.RT_238,
-    HitScene = T.RT_238,
-    ShapeInfo = T.RT_239,
+    HitEnemy = T.RT_240,
+    HitScene = T.RT_240,
+    ShapeInfo = T.RT_241,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2.1
@@ -5405,7 +5522,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 850510,
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 5,
@@ -5417,7 +5534,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850509,
     CreatureId = 850511,
     HitScene = {8505159},
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 3000,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5440,9 +5557,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850508,
     CollisionDelayTime = 2,
     CreatureId = 850513,
-    HitEnemy = T.RT_240,
-    HitScene = T.RT_240,
-    ShapeInfo = T.RT_215,
+    HitEnemy = T.RT_242,
+    HitScene = T.RT_242,
+    ShapeInfo = T.RT_216,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5454,9 +5571,9 @@ return ReadOnly("SkillCreature", {
     CollisionDelayTime = 0.6,
     CreatureId = 850514,
     DelayPlayFX = 0.6,
-    HitEnemy = T.RT_241,
-    HitScene = T.RT_241,
-    ShapeInfo = T.RT_239,
+    HitEnemy = T.RT_243,
+    HitScene = T.RT_243,
+    ShapeInfo = T.RT_241,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2.1
@@ -5468,9 +5585,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850515,
     DelayDestroyTime = 3,
     FixedBornRotation = true,
-    HitEnemy = T.RT_242,
-    HitScene = T.RT_242,
-    ShapeInfo = T.RT_215,
+    HitEnemy = T.RT_244,
+    HitScene = T.RT_244,
+    ShapeInfo = T.RT_216,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 1.5
@@ -5492,9 +5609,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 850517,
     DelayDestroyTime = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_243,
-    HitScene = T.RT_243,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_245,
+    HitScene = T.RT_245,
+    ShapeInfo = T.RT_92,
     Speed = 0,
     Tags = T.RT_2,
     TimeLife = 3
@@ -5587,9 +5704,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 850501,
     CreatureId = 851001,
     FixedBornRotation = true,
-    HitEnemy = T.RT_244,
-    HitScene = T.RT_244,
-    ShapeInfo = T.RT_126,
+    HitEnemy = T.RT_246,
+    HitScene = T.RT_246,
+    ShapeInfo = T.RT_125,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2
@@ -5601,9 +5718,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851002,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_245,
-    HitScene = T.RT_245,
-    ShapeInfo = T.RT_246,
+    HitEnemy = T.RT_247,
+    HitScene = T.RT_247,
+    ShapeInfo = T.RT_248,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5615,9 +5732,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851003,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_247,
-    HitScene = T.RT_247,
-    ShapeInfo = T.RT_246,
+    HitEnemy = T.RT_249,
+    HitScene = T.RT_249,
+    ShapeInfo = T.RT_248,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5630,14 +5747,14 @@ return ReadOnly("SkillCreature", {
     DelayDestroyTime = 1.3,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_211,
+    ShapeInfo = T.RT_212,
     SpawnSocket = T.RT_33,
     Speed = 350,
     Tags = T.RT_7,
     TimeLife = 15,
     TraceAxisLock = T.RT_162,
     TraceDelay = 2,
-    TraceRange = T.RT_212,
+    TraceRange = T.RT_213,
     TraceSpeed = 600
   },
   [851005] = {
@@ -5649,8 +5766,8 @@ return ReadOnly("SkillCreature", {
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_248,
-    HitScene = T.RT_248,
+    HitEnemy = T.RT_250,
+    HitScene = T.RT_250,
     ShapeInfo = T.RT_32,
     Speed = 0,
     Tags = T.RT_7,
@@ -5665,9 +5782,9 @@ return ReadOnly("SkillCreature", {
     DelayDestroyTime = 3,
     DelayPlayFX = 1.3,
     FixedBornRotation = true,
-    HitEnemy = T.RT_249,
-    HitScene = T.RT_249,
-    ShapeInfo = T.RT_126,
+    HitEnemy = T.RT_251,
+    HitScene = T.RT_251,
+    ShapeInfo = T.RT_125,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 1.5,
@@ -5683,7 +5800,7 @@ return ReadOnly("SkillCreature", {
     HitEnemy = {851032},
     RefreshTargetParam = 0.5,
     RefreshTargetRule = 1,
-    ShapeInfo = T.RT_250,
+    ShapeInfo = T.RT_252,
     SpawnSocket = T.RT_33,
     Speed = 520,
     Tags = T.RT_7,
@@ -5701,13 +5818,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851008,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_253
+    Vars = T.RT_255
   },
   [851009] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Heilong_Skill08.BP_Boss_Heilong_Skill08",
@@ -5716,13 +5833,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851009,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_254
+    Vars = T.RT_256
   },
   [851010] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Heilong_Skill08.BP_Boss_Heilong_Skill08",
@@ -5731,13 +5848,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851010,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_255
+    Vars = T.RT_257
   },
   [851011] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Heilong_Skill08.BP_Boss_Heilong_Skill08",
@@ -5746,13 +5863,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851011,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_256
+    Vars = T.RT_258
   },
   [851012] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Common_ShockWave.BP_Common_ShockWave",
@@ -5771,7 +5888,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 851015,
     CreatureId = 851013,
-    ShapeInfo = T.RT_250,
+    ShapeInfo = T.RT_252,
     Speed = 2500,
     Tags = T.RT_7,
     TimeLife = 1,
@@ -5784,9 +5901,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851014,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_257,
-    HitScene = T.RT_257,
-    ShapeInfo = T.RT_246,
+    HitEnemy = T.RT_259,
+    HitScene = T.RT_259,
+    ShapeInfo = T.RT_248,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5798,9 +5915,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851015,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_258,
-    HitScene = T.RT_258,
-    ShapeInfo = T.RT_246,
+    HitEnemy = T.RT_260,
+    HitScene = T.RT_260,
+    ShapeInfo = T.RT_248,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3
@@ -5813,7 +5930,7 @@ return ReadOnly("SkillCreature", {
     DelayPlayFX = 30,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_246,
+    ShapeInfo = T.RT_248,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 31
@@ -5825,7 +5942,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851101,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_246,
+    ShapeInfo = T.RT_248,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3,
@@ -5838,7 +5955,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851102,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_246,
+    ShapeInfo = T.RT_248,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3,
@@ -5851,13 +5968,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851103,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_255
+    Vars = T.RT_257
   },
   [851104] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Bailong_Skill08.BP_Boss_Bailong_Skill08",
@@ -5866,13 +5983,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851104,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_256
+    Vars = T.RT_258
   },
   [851105] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Bailong_Skill08.BP_Boss_Bailong_Skill08",
@@ -5881,13 +5998,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851105,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_253
+    Vars = T.RT_255
   },
   [851106] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Bailong_Skill08.BP_Boss_Bailong_Skill08",
@@ -5896,21 +6013,21 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851106,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_251,
-    HitScene = T.RT_251,
-    ShapeInfo = T.RT_252,
+    HitEnemy = T.RT_253,
+    HitScene = T.RT_253,
+    ShapeInfo = T.RT_254,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2,
-    Vars = T.RT_254
+    Vars = T.RT_256
   },
   [851107] = {
     BoundCount = 1,
     CreatureId = 851107,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_259,
-    HitScene = T.RT_259,
+    HitEnemy = T.RT_261,
+    HitScene = T.RT_261,
     ShapeInfo = T.RT_32,
     Speed = 0,
     Tags = T.RT_7,
@@ -5920,8 +6037,8 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     CreatureId = 851108,
     FixedBornRotation = true,
-    HitEnemy = T.RT_260,
-    HitScene = T.RT_260,
+    HitEnemy = T.RT_262,
+    HitScene = T.RT_262,
     ShapeInfo = T.RT_32,
     Speed = 0,
     Tags = T.RT_7,
@@ -5931,7 +6048,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 851102,
     CreatureId = 851109,
-    ShapeInfo = T.RT_250,
+    ShapeInfo = T.RT_252,
     Speed = 2500,
     Tags = T.RT_7,
     TimeLife = 1,
@@ -5956,15 +6073,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851202,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_263,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_265,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851203] = {
@@ -5973,15 +6090,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851203,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_265,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_267,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851204] = {
@@ -5990,15 +6107,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851204,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_266,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_268,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851205] = {
@@ -6007,15 +6124,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851205,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_267,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_269,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851206] = {
@@ -6024,15 +6141,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851206,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_268,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_270,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851207] = {
@@ -6041,15 +6158,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851207,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_269,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_271,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851208] = {
@@ -6105,10 +6222,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 851206,
     CreatureId = 851212,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_263,
+    SpawnSocket = T.RT_265,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6152,10 +6269,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851216,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_263,
+    SpawnSocket = T.RT_265,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6167,10 +6284,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851217,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_266,
+    SpawnSocket = T.RT_268,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6182,10 +6299,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851218,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_265,
+    SpawnSocket = T.RT_267,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6197,10 +6314,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851219,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_272,
+    SpawnSocket = T.RT_274,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6212,10 +6329,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851220,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_273,
+    SpawnSocket = T.RT_275,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6227,10 +6344,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851221,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_274,
+    SpawnSocket = T.RT_276,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6242,10 +6359,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851222,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_275,
+    SpawnSocket = T.RT_277,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6257,10 +6374,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851223,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_276,
+    SpawnSocket = T.RT_278,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6272,10 +6389,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851224,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_277,
+    SpawnSocket = T.RT_279,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6287,10 +6404,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851225,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_268,
+    SpawnSocket = T.RT_270,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6302,10 +6419,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851226,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_269,
+    SpawnSocket = T.RT_271,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6317,10 +6434,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851227,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_270,
-    HitScene = T.RT_271,
+    HitEnemy = T.RT_272,
+    HitScene = T.RT_273,
     ShapeInfo = T.RT_17,
-    SpawnSocket = T.RT_267,
+    SpawnSocket = T.RT_269,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5
@@ -6331,15 +6448,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851228,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_278,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_279,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_280,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_281,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851229] = {
@@ -6348,15 +6465,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851229,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_278,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_280,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_280,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_282,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [851230] = {
@@ -6381,15 +6498,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851231,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_263,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_265,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851232] = {
@@ -6398,15 +6515,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851232,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_266,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_268,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851233] = {
@@ -6415,15 +6532,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851233,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_265,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_267,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851234] = {
@@ -6432,15 +6549,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851234,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_272,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_274,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851235] = {
@@ -6449,15 +6566,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851235,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_273,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_275,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851236] = {
@@ -6466,15 +6583,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851236,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_274,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_276,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851237] = {
@@ -6483,15 +6600,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851237,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_275,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_277,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851238] = {
@@ -6500,15 +6617,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851238,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_276,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_278,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851239] = {
@@ -6517,15 +6634,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851239,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_277,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_279,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851240] = {
@@ -6534,15 +6651,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851240,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_268,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_270,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851241] = {
@@ -6551,15 +6668,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851241,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_269,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_271,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851242] = {
@@ -6568,15 +6685,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851242,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_261,
-    HitScene = T.RT_262,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_267,
+    HitEnemy = T.RT_263,
+    HitScene = T.RT_264,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_269,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [851301] = {
@@ -6585,7 +6702,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851301,
     DestroyWithCreator = 1,
     HitEnemy = {851304},
-    ShapeInfo = T.RT_283,
+    ShapeInfo = T.RT_285,
     SpawnSocket = T.RT_33,
     Speed = 0,
     Tags = T.RT_7,
@@ -6598,7 +6715,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851302,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_284,
+    HitEnemy = T.RT_286,
     SpawnSocket = T.RT_33,
     Speed = 0,
     Tags = T.RT_7,
@@ -6611,7 +6728,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {851309},
     HitScene = {851310},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     Speed = 1200,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -6627,8 +6744,8 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {851312},
     HitScene = {851313},
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_127,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_126,
     Speed = 1000,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -6643,8 +6760,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851305,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_285,
-    HitScene = T.RT_286,
+    HitEnemy = T.RT_287,
+    HitScene = T.RT_288,
     ShapeInfo = T.RT_6,
     Speed = 0,
     Tags = T.RT_7,
@@ -6658,8 +6775,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851306,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_285,
-    HitScene = T.RT_286,
+    HitEnemy = T.RT_287,
+    HitScene = T.RT_288,
     ShapeInfo = T.RT_6,
     Speed = 0,
     Tags = T.RT_7,
@@ -6673,8 +6790,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851307,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_285,
-    HitScene = T.RT_286,
+    HitEnemy = T.RT_287,
+    HitScene = T.RT_288,
     ShapeInfo = T.RT_6,
     Speed = 0,
     Tags = T.RT_7,
@@ -6688,8 +6805,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851308,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_285,
-    HitScene = T.RT_286,
+    HitEnemy = T.RT_287,
+    HitScene = T.RT_288,
     ShapeInfo = T.RT_6,
     Speed = 0,
     Tags = T.RT_7,
@@ -6703,8 +6820,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851309,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_285,
-    HitScene = T.RT_286,
+    HitEnemy = T.RT_287,
+    HitScene = T.RT_288,
     ShapeInfo = T.RT_6,
     Speed = 0,
     Tags = T.RT_7,
@@ -6722,8 +6839,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851310,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_285,
-    HitScene = T.RT_286,
+    HitEnemy = T.RT_287,
+    HitScene = T.RT_288,
     ShapeInfo = T.RT_6,
     Speed = 0,
     Tags = T.RT_7,
@@ -6741,8 +6858,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851311,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_285,
-    HitScene = T.RT_286,
+    HitEnemy = T.RT_287,
+    HitScene = T.RT_288,
     ShapeInfo = T.RT_6,
     Speed = 0,
     Tags = T.RT_7,
@@ -6769,8 +6886,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851313,
     DestroyWithCreator = 1,
     GravityCoefficient = 2,
-    HitEnemy = T.RT_287,
-    HitScene = T.RT_288,
+    HitEnemy = T.RT_289,
+    HitScene = T.RT_290,
     ShapeInfo = T.RT_6,
     Speed = 5000,
     Tags = T.RT_7,
@@ -6782,8 +6899,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851314,
     DestroyWithCreator = 1,
     GravityCoefficient = 2,
-    HitEnemy = T.RT_287,
-    HitScene = T.RT_288,
+    HitEnemy = T.RT_289,
+    HitScene = T.RT_290,
     ShapeInfo = T.RT_6,
     Speed = 5000,
     Tags = T.RT_7,
@@ -6796,7 +6913,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851315,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_284,
+    HitEnemy = T.RT_286,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 3.5
@@ -6819,10 +6936,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 851407,
     CreatureId = 851402,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_289,
-    HitScene = T.RT_289,
-    ShapeInfo = T.RT_290,
-    SpawnSocket = T.RT_291,
+    HitEnemy = T.RT_291,
+    HitScene = T.RT_291,
+    ShapeInfo = T.RT_292,
+    SpawnSocket = T.RT_293,
     Speed = 4200,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -6835,10 +6952,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 851407,
     CreatureId = 851403,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_289,
-    HitScene = T.RT_289,
-    ShapeInfo = T.RT_290,
-    SpawnSocket = T.RT_292,
+    HitEnemy = T.RT_291,
+    HitScene = T.RT_291,
+    ShapeInfo = T.RT_292,
+    SpawnSocket = T.RT_294,
     Speed = 4200,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -6939,10 +7056,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 851407,
     CreatureId = 851411,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_289,
-    HitScene = T.RT_289,
-    ShapeInfo = T.RT_290,
-    SpawnSocket = T.RT_291,
+    HitEnemy = T.RT_291,
+    HitScene = T.RT_291,
+    ShapeInfo = T.RT_292,
+    SpawnSocket = T.RT_293,
     Speed = 4200,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -6955,10 +7072,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 851407,
     CreatureId = 851412,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_289,
-    HitScene = T.RT_289,
-    ShapeInfo = T.RT_290,
-    SpawnSocket = T.RT_292,
+    HitEnemy = T.RT_291,
+    HitScene = T.RT_291,
+    ShapeInfo = T.RT_292,
+    SpawnSocket = T.RT_294,
     Speed = 4200,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -6973,7 +7090,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {851505},
     HitScene = {851506},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     Speed = 1200,
     Tags = T.RT_2,
     TimeLife = 8
@@ -6985,9 +7102,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851502,
     DestroyWithCreator = 1,
     GravityCoefficient = 0.2,
-    HitEnemy = T.RT_293,
-    HitScene = T.RT_293,
-    ShapeInfo = T.RT_122,
+    HitEnemy = T.RT_295,
+    HitScene = T.RT_295,
+    ShapeInfo = T.RT_121,
     SpawnSocket = T.RT_33,
     Speed = 3500,
     Tags = T.RT_7,
@@ -7008,10 +7125,10 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     BulletFXID = 851505,
     CreatureId = 851504,
-    DestroyEffects = T.RT_294,
+    DestroyEffects = T.RT_296,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_294,
-    HitScene = T.RT_294,
+    HitEnemy = T.RT_296,
+    HitScene = T.RT_296,
     ShapeInfo = T.RT_25,
     SpawnSocket = T.RT_33,
     Speed = 1000,
@@ -7028,10 +7145,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851505,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_295,
+    SpawnSocket = T.RT_297,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_296
+    Vars = T.RT_298
   },
   [851506] = {
     AttachOwner = T.RT_3,
@@ -7040,10 +7157,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851506,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_297,
+    SpawnSocket = T.RT_299,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_296
+    Vars = T.RT_298
   },
   [851507] = {
     AttachOwner = T.RT_3,
@@ -7052,10 +7169,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851507,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_298,
+    SpawnSocket = T.RT_300,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_299
+    Vars = T.RT_301
   },
   [851508] = {
     AttachOwner = T.RT_3,
@@ -7064,10 +7181,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851508,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_300,
+    SpawnSocket = T.RT_302,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_299
+    Vars = T.RT_301
   },
   [851509] = {
     AttachOwner = T.RT_3,
@@ -7076,10 +7193,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851509,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_295,
+    SpawnSocket = T.RT_297,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_299
+    Vars = T.RT_301
   },
   [851510] = {
     AttachOwner = T.RT_3,
@@ -7088,10 +7205,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851510,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_297,
+    SpawnSocket = T.RT_299,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_299
+    Vars = T.RT_301
   },
   [851511] = {
     AttachOwner = T.RT_3,
@@ -7100,10 +7217,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851511,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_298,
+    SpawnSocket = T.RT_300,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_296
+    Vars = T.RT_298
   },
   [851512] = {
     AttachOwner = T.RT_3,
@@ -7112,10 +7229,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851512,
     DelayDestroyTime = 1,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_300,
+    SpawnSocket = T.RT_302,
     Tags = T.RT_7,
     TimeLife = 5,
-    Vars = T.RT_296
+    Vars = T.RT_298
   },
   [851513] = {
     AttachOwner = T.RT_3,
@@ -7147,7 +7264,7 @@ return ReadOnly("SkillCreature", {
     HitEnemy = {851608},
     HitScene = {851609},
     ShapeInfo = T.RT_166,
-    SpawnSocket = T.RT_301,
+    SpawnSocket = T.RT_303,
     Speed = 3500,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -7164,8 +7281,8 @@ return ReadOnly("SkillCreature", {
     GravityFactor = 2,
     HitEnemy = {851612},
     HitOthers = T.RT_40,
-    ShapeInfo = T.RT_233,
-    SpawnSocket = T.RT_301,
+    ShapeInfo = T.RT_235,
+    SpawnSocket = T.RT_303,
     Speed = 1600,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -7181,7 +7298,7 @@ return ReadOnly("SkillCreature", {
     GravityFactor = 100,
     HitEnemy = {851614},
     HitScene = {851615},
-    ShapeInfo = T.RT_122,
+    ShapeInfo = T.RT_121,
     Speed = 800,
     Tags = T.RT_2,
     TimeLife = 5,
@@ -7256,7 +7373,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    SpawnSocket = T.RT_301,
+    SpawnSocket = T.RT_303,
     Tags = T.RT_7,
     TimeLife = 2
   },
@@ -7267,7 +7384,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    SpawnSocket = T.RT_301,
+    SpawnSocket = T.RT_303,
     Tags = T.RT_7,
     TimeLife = 2
   },
@@ -7279,7 +7396,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     FixedMoveRotation = true,
     HitEnemy = {851651},
-    ShapeInfo = T.RT_302,
+    ShapeInfo = T.RT_304,
     SpawnSocket = T.RT_33,
     Speed = 0,
     TimeLife = 2
@@ -7292,7 +7409,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    ShapeInfo = T.RT_226,
+    ShapeInfo = T.RT_228,
     SpawnSocket = T.RT_33,
     Speed = 0,
     Tags = T.RT_7,
@@ -7306,7 +7423,7 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     FixedMoveRotation = true,
     HitEnemy = {851654},
-    ShapeInfo = T.RT_302,
+    ShapeInfo = T.RT_304,
     SpawnSocket = T.RT_33,
     Speed = 0,
     TimeLife = 2
@@ -7317,8 +7434,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851701,
     DestroyWithCreator = 1,
     DontDestroyExceptLife = true,
-    HitEnemy = T.RT_303,
-    ShapeInfo = T.RT_283,
+    HitEnemy = T.RT_305,
+    ShapeInfo = T.RT_285,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 2
@@ -7332,8 +7449,8 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     DontDestroyExceptLife = true,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_303,
-    ShapeInfo = T.RT_283,
+    HitEnemy = T.RT_305,
+    ShapeInfo = T.RT_285,
     SpawnSocket = T.RT_33,
     Speed = 800,
     Tags = T.RT_7,
@@ -7346,10 +7463,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851801,
     DontDestroyExceptLife = true,
     EnterPool = true,
-    HitEnemy = T.RT_304,
-    HitScene = T.RT_304,
-    ShapeInfo = T.RT_305,
-    SpawnSocket = T.RT_190,
+    HitEnemy = T.RT_306,
+    HitScene = T.RT_306,
+    ShapeInfo = T.RT_307,
+    SpawnSocket = T.RT_191,
     Speed = 0,
     Tags = T.RT_2,
     TimeLife = 1.16,
@@ -7363,9 +7480,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851802,
     DontDestroyExceptLife = true,
     EnterPool = true,
-    HitEnemy = T.RT_304,
+    HitEnemy = T.RT_306,
     ShapeInfo = {Radius = 140, ShapeType = "Sphere"},
-    SpawnSocket = T.RT_190,
+    SpawnSocket = T.RT_191,
     Speed = 0,
     Tags = T.RT_2,
     TimeLife = 5,
@@ -7378,10 +7495,10 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851803,
     DontDestroyExceptLife = true,
     EnterPool = true,
-    HitEnemy = T.RT_304,
-    HitScene = T.RT_304,
-    ShapeInfo = T.RT_305,
-    SpawnSocket = T.RT_190,
+    HitEnemy = T.RT_306,
+    HitScene = T.RT_306,
+    ShapeInfo = T.RT_307,
+    SpawnSocket = T.RT_191,
     Speed = 0,
     Tags = T.RT_2,
     TimeLife = 1.2,
@@ -7396,10 +7513,10 @@ return ReadOnly("SkillCreature", {
     GravityAdapt = true,
     GravityCoefficient = 1.5,
     GravityFactor = 1,
-    HitEnemy = T.RT_306,
-    HitScene = T.RT_306,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_190,
+    HitEnemy = T.RT_308,
+    HitScene = T.RT_308,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_191,
     Speed = 1200,
     Tags = T.RT_2,
     TimeLife = 3,
@@ -7412,8 +7529,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851805,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_307,
-    HitScene = T.RT_307,
+    HitEnemy = T.RT_309,
+    HitScene = T.RT_309,
     ShapeInfo = T.RT_31,
     Speed = 0,
     Tags = T.RT_2,
@@ -7429,9 +7546,9 @@ return ReadOnly("SkillCreature", {
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_308,
-    HitScene = T.RT_308,
-    ShapeInfo = T.RT_309,
+    HitEnemy = T.RT_310,
+    HitScene = T.RT_310,
+    ShapeInfo = T.RT_311,
     Speed = 0.1,
     TickCollision = true,
     TimeLife = 3
@@ -7441,9 +7558,9 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 851807,
     DontDestroyExceptLife = true,
-    HitEnemy = T.RT_310,
-    ShapeInfo = T.RT_309,
-    SpawnSocket = T.RT_190,
+    HitEnemy = T.RT_312,
+    ShapeInfo = T.RT_311,
+    SpawnSocket = T.RT_191,
     Speed = 0,
     Tags = T.RT_2,
     TickCollision = true,
@@ -7458,9 +7575,9 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_311,
-    ShapeInfo = T.RT_312,
-    SpawnSocket = T.RT_313,
+    HitEnemy = T.RT_313,
+    ShapeInfo = T.RT_314,
+    SpawnSocket = T.RT_315,
     Speed = 0,
     Tags = T.RT_2,
     TickCollision = true,
@@ -7475,9 +7592,9 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_311,
-    ShapeInfo = T.RT_312,
-    SpawnSocket = T.RT_314,
+    HitEnemy = T.RT_313,
+    ShapeInfo = T.RT_314,
+    SpawnSocket = T.RT_316,
     Speed = 0,
     Tags = T.RT_2,
     TickCollision = true,
@@ -7488,9 +7605,9 @@ return ReadOnly("SkillCreature", {
     BoundCount = 1,
     CollisionDelayTime = 1.3,
     CreatureId = 851810,
-    HitEnemy = T.RT_307,
-    HitScene = T.RT_307,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_309,
+    HitScene = T.RT_309,
+    ShapeInfo = T.RT_92,
     Speed = 0,
     Tags = T.RT_2,
     TickCollision = true,
@@ -7502,9 +7619,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 851802,
     CreatureId = 851811,
     DontDestroyExceptLife = true,
-    HitEnemy = T.RT_310,
-    ShapeInfo = T.RT_309,
-    SpawnSocket = T.RT_190,
+    HitEnemy = T.RT_312,
+    ShapeInfo = T.RT_311,
+    SpawnSocket = T.RT_191,
     Speed = 0,
     Tags = T.RT_2,
     TickCollision = true,
@@ -7522,8 +7639,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851812,
     DontDestroyExceptLife = true,
     FixedBornRotation = true,
-    HitEnemy = T.RT_315,
-    HitScene = T.RT_315,
+    HitEnemy = T.RT_317,
+    HitScene = T.RT_317,
     ShapeInfo = {
       BoxHeight = 300,
       BoxLength = 1000,
@@ -7541,7 +7658,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 851813,
     DontDestroyExceptLife = false,
     FixedBornRotation = true,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 0,
     Tags = T.RT_2,
     TickCollision = true,
@@ -7551,7 +7668,7 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_LiecheCannon_Skill02Laser.BP_Boss_LiecheCannon_Skill02Laser",
     CreatureId = 851901,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_316,
+    SpawnSocket = T.RT_318,
     TimeLife = 10
   },
   [851902] = {
@@ -7569,7 +7686,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 851903,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_317,
+    HitEnemy = T.RT_319,
     ShapeInfo = {
       BoxHeight = 300,
       BoxLength = 330,
@@ -7594,7 +7711,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 851906,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_317,
+    HitEnemy = T.RT_319,
     ShapeInfo = {
       BoxHeight = 400,
       BoxLength = 330,
@@ -7703,15 +7820,15 @@ return ReadOnly("SkillCreature", {
     GravityAdapt = true,
     GravityCoefficient = 0.6,
     GravityFactor = 9999,
-    HitEnemy = T.RT_318,
-    HitScene = T.RT_318,
-    ShapeInfo = T.RT_86,
+    HitEnemy = T.RT_320,
+    HitScene = T.RT_320,
+    ShapeInfo = T.RT_85,
     SpawnSocket = {
       SpawnSocket = "Hand_OpenFire",
       UseLocation = "Char"
     },
     Speed = 750,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 10
   },
   [851923] = {
@@ -7722,7 +7839,7 @@ return ReadOnly("SkillCreature", {
     GravityAdapt = true,
     GravityCoefficient = 2,
     GravityFactor = 9999,
-    SpawnSocket = T.RT_316,
+    SpawnSocket = T.RT_318,
     Speed = 3000,
     TimeLife = 2
   },
@@ -7756,7 +7873,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     RealDestroyEffects = {8521004},
-    ShapeInfo = T.RT_233,
+    ShapeInfo = T.RT_235,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 0.6
@@ -7767,8 +7884,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 852102,
     DestroyWithCreator = 1,
     HitEnemy = {8521007},
-    ShapeInfo = T.RT_233,
-    SpawnSocket = T.RT_314,
+    ShapeInfo = T.RT_235,
+    SpawnSocket = T.RT_316,
     Speed = 3000,
     Tags = T.RT_2,
     TimeLife = 4
@@ -7780,7 +7897,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     HitEnemy = {8521011},
-    ShapeInfo = T.RT_233,
+    ShapeInfo = T.RT_235,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 6
@@ -7791,7 +7908,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 852104,
     DestroyWithCreator = 1,
     HitEnemy = {8521013},
-    ShapeInfo = T.RT_326,
+    ShapeInfo = T.RT_328,
     Speed = 0,
     Tags = T.RT_7,
     TickCollision = true,
@@ -7802,7 +7919,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 852101,
     CreatureId = 852105,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_327,
+    HitEnemy = T.RT_329,
     ShapeInfo = T.RT_47,
     Speed = 2500,
     Tags = T.RT_2,
@@ -7813,7 +7930,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 852102,
     CreatureId = 852106,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_327,
+    HitEnemy = T.RT_329,
     ShapeInfo = T.RT_47,
     Speed = 2500,
     Tags = T.RT_2,
@@ -7824,7 +7941,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 852103,
     CreatureId = 852107,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_327,
+    HitEnemy = T.RT_329,
     ShapeInfo = T.RT_47,
     Speed = 2500,
     Tags = T.RT_2,
@@ -7834,7 +7951,7 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Tuisheng_Skill02Laser.BP_Boss_Tuisheng_Skill02Laser",
     CreatureId = 852201,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_313,
+    SpawnSocket = T.RT_315,
     TimeLife = 10
   },
   [852202] = {
@@ -7844,8 +7961,8 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {8522009},
     HitScene = {8522010},
-    ShapeInfo = T.RT_118,
-    SpawnSocket = T.RT_314,
+    ShapeInfo = T.RT_117,
+    SpawnSocket = T.RT_316,
     Speed = 3500,
     TimeLife = 10
   },
@@ -7860,7 +7977,7 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Tuisheng_Skill05Laser.BP_Boss_Tuisheng_Skill05Laser",
     CreatureId = 852204,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_314,
+    SpawnSocket = T.RT_316,
     TimeLife = 10
   },
   [852205] = {
@@ -7880,7 +7997,7 @@ return ReadOnly("SkillCreature", {
       BoxWidth = 25,
       ShapeType = "Box"
     },
-    SpawnSocket = T.RT_313,
+    SpawnSocket = T.RT_315,
     Speed = 2500,
     TimeLife = 10
   },
@@ -7890,7 +8007,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 852206,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = {8522018},
+    HitEnemy = T.RT_330,
     Speed = 0,
     TimeLife = 2.4
   },
@@ -7926,7 +8043,7 @@ return ReadOnly("SkillCreature", {
     AttachOwner = T.RT_3,
     BoundCount = -1,
     CreatureId = 852301,
-    HitEnemy = T.RT_328,
+    HitEnemy = T.RT_331,
     ShapeInfo = {
       BoxHeight = 100,
       BoxLength = 240,
@@ -7941,7 +8058,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 852304,
     HitEnemy = {8523032},
-    ShapeInfo = T.RT_329,
+    ShapeInfo = T.RT_332,
     Speed = 0,
     TimeLife = 1
   },
@@ -7952,7 +8069,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    SpawnSocket = T.RT_330,
+    SpawnSocket = T.RT_333,
     Tags = T.RT_7,
     TimeLife = 3,
     Vars = {IsSkill08 = true}
@@ -7964,7 +8081,7 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     FixedBornRotation = true,
     FixedMoveRotation = true,
-    SpawnSocket = T.RT_330,
+    SpawnSocket = T.RT_333,
     Tags = T.RT_7,
     TimeLife = 3
   },
@@ -7972,241 +8089,109 @@ return ReadOnly("SkillCreature", {
     AttachOwner = T.RT_3,
     BoundCount = -1,
     CreatureId = 852310,
-    HitEnemy = T.RT_328,
-    ShapeInfo = T.RT_329,
+    HitEnemy = T.RT_331,
+    ShapeInfo = T.RT_332,
     Speed = 0,
     TimeLife = 1
   },
   [852401] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill01Bullet.BP_Boss_Hengmeng_Skill01Bullet",
-    BoundCount = 1,
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_CircleSmall.BP_Boss_Hengmeng_CircleSmall",
+    BoundCount = -1,
     BulletFXID = 852401,
     CreatureId = 852401,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_331,
-    HitScene = T.RT_332,
-    ShapeInfo = T.RT_166,
-    SpawnSocket = T.RT_1,
-    Speed = 500,
-    Tags = T.RT_2,
+    DontDestroyExceptLife = true,
+    FixedBornRotation = true,
+    Speed = 0,
+    Tags = T.RT_7,
     TimeLife = 5,
-    Vars = {Left = true}
+    Vars = {SkillEffectId = 8524099}
   },
   [852402] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill01Bullet.BP_Boss_Hengmeng_Skill01Bullet",
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Javelin.BP_Boss_Hengmeng_Javelin",
     BoundCount = 1,
-    BulletFXID = 852401,
+    BulletFXID = 852402,
     CreatureId = 852402,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_331,
-    HitScene = T.RT_332,
-    ShapeInfo = T.RT_166,
-    SpawnSocket = T.RT_1,
-    Speed = 500,
-    Tags = T.RT_2,
-    TimeLife = 5,
-    Vars = {Left = false}
+    HitEnemy = {8524012},
+    HitScene = {8524013},
+    ShapeInfo = T.RT_117,
+    SpawnSocket = T.RT_316,
+    Speed = 3500,
+    TimeLife = 10,
+    Vars = {SkillId = 3}
   },
   [852403] = {
     BoundCount = 1,
-    BulletFXID = 852401,
+    BulletFXID = 852405,
     CreatureId = 852403,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_331,
-    HitScene = T.RT_332,
-    ShapeInfo = T.RT_166,
-    SpawnSocket = T.RT_1,
-    Speed = 500,
+    HitEnemy = {8524097},
+    HitScene = {8524098},
+    ShapeInfo = T.RT_235,
+    SpawnSocket = T.RT_316,
+    Speed = 1000,
     Tags = T.RT_2,
-    TimeLife = 5,
-    TraceDelay = 0,
+    TimeLife = 10,
+    TraceDelay = 0.25,
     TraceRange = T.RT_168,
-    TraceSpeed = 280
+    TraceSpeed = 250
   },
   [852404] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill03Bullet.BP_Boss_Hengmeng_Skill03Bullet",
-    BoundCount = -1,
-    BulletFXID = 852403,
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Javelin.BP_Boss_Hengmeng_Javelin",
+    BoundCount = 1,
+    BulletFXID = 852402,
     CreatureId = 852404,
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_333,
-    Speed = 0,
-    TimeLife = 3
+    HitEnemy = {8524022},
+    HitOthers = T.RT_40,
+    ShapeInfo = T.RT_117,
+    SpawnSocket = T.RT_316,
+    Speed = 3500,
+    TimeLife = 10,
+    Vars = {
+      RootSkillEffectId = 8524025,
+      SkillEffectId = 8524023,
+      SkillId = 5
+    }
   },
   [852405] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill03Wave.BP_Boss_Hengmeng_Skill03Wave",
-    BoundCount = -1,
-    BulletFXID = 852404,
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Javelin.BP_Boss_Hengmeng_Javelin",
+    BoundCount = 1,
+    BulletFXID = 852402,
     CreatureId = 852405,
     DestroyWithCreator = 1,
-    ShapeInfo = T.RT_166,
-    Speed = 0,
-    TimeLife = 4
+    HitOthers = T.RT_23,
+    ShapeInfo = T.RT_117,
+    SpawnSocket = T.RT_315,
+    Speed = 3500,
+    TimeLife = 10,
+    Vars = {SkillEffectId = 8524032, SkillId = 7}
   },
   [852406] = {
-    BoundCount = 1,
-    BulletFXID = 852405,
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_CircleSmall.BP_Boss_Hengmeng_CircleSmall",
+    BoundCount = -1,
+    BulletFXID = 852409,
     CreatureId = 852406,
     DestroyWithCreator = 1,
-    HitEnemy = {8524011},
-    HitScene = {8524012},
-    ShapeInfo = T.RT_233,
-    Speed = 2000,
-    Tags = T.RT_2,
-    TimeLife = 5
+    DontDestroyExceptLife = true,
+    FixedBornRotation = true,
+    Speed = 0,
+    Tags = T.RT_7,
+    TimeLife = 5,
+    Vars = {SkillEffectId = 8524096}
   },
   [852407] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill06Creature.BP_Boss_Hengmeng_Skill06Creature",
     BoundCount = -1,
-    BulletFXID = 852407,
+    BulletFXID = 852408,
     CreatureId = 852407,
     DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    FixedMoveRotation = true,
-    HitEnemy = T.RT_334,
-    ShapeInfo = T.RT_6,
-    TimeLife = 5,
-    Vars = {CanRotate = false}
-  },
-  [852408] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_BlackWave.BP_Boss_Hengmeng_BlackWave",
-    BoundCount = -1,
-    CreatureId = 852408,
-    DestroyWithCreator = 1,
-    ShapeInfo = T.RT_126,
-    Speed = 0,
-    TimeLife = 999
-  },
-  [852409] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill03Bullet.BP_Boss_Hengmeng_Skill03Bullet",
-    BoundCount = -1,
-    BulletFXID = 852403,
-    CreatureId = 852409,
-    DestroyWithCreator = 1,
-    ShapeInfo = T.RT_333,
-    Speed = 0,
-    TimeLife = 4
-  },
-  [852410] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill03Bullet.BP_Boss_Hengmeng_Skill03Bullet",
-    BoundCount = -1,
-    BulletFXID = 852403,
-    CreatureId = 852410,
-    DestroyWithCreator = 1,
-    ShapeInfo = T.RT_333,
-    Speed = 0,
+    HitEnemy = {8524033},
+    ShapeInfo = T.RT_227,
+    SpawnSocket = T.RT_33,
+    Speed = 3500,
+    Tags = T.RT_7,
     TimeLife = 5
-  },
-  [852411] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill03Bullet.BP_Boss_Hengmeng_Skill03Bullet",
-    BoundCount = -1,
-    BulletFXID = 852403,
-    CreatureId = 852411,
-    DestroyWithCreator = 1,
-    ShapeInfo = T.RT_333,
-    Speed = 0,
-    TimeLife = 6
-  },
-  [852412] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill06Creature.BP_Boss_Hengmeng_Skill06Creature",
-    BoundCount = -1,
-    BulletFXID = 852407,
-    CreatureId = 852412,
-    DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    FixedMoveRotation = true,
-    HitEnemy = T.RT_334,
-    ShapeInfo = T.RT_6,
-    TimeLife = 5,
-    Vars = {CanRotate = true}
-  },
-  [852413] = {
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill08Creature.BP_Boss_Hengmeng_Skill08Creature",
-    BoundCount = -1,
-    CreatureId = 852413,
-    DestroyWithCreator = 1,
-    ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 2.3
-  },
-  [852414] = {
-    AttachOwner = T.RT_3,
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill05_Muzzle.BP_Boss_Hengmeng_Skill05_Muzzle",
-    BoundCount = 1,
-    BreakCount = 2,
-    CreatureId = 852414,
-    DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    ShapeInfo = T.RT_25,
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 0.673
-  },
-  [852415] = {
-    AttachOwner = T.RT_3,
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill05_Muzzle.BP_Boss_Hengmeng_Skill05_Muzzle",
-    BoundCount = 1,
-    BreakCount = 2,
-    CreatureId = 852415,
-    DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    ShapeInfo = T.RT_25,
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 1.183
-  },
-  [852416] = {
-    AttachOwner = T.RT_3,
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill05_Muzzle.BP_Boss_Hengmeng_Skill05_Muzzle",
-    BoundCount = 1,
-    BreakCount = 2,
-    CreatureId = 852416,
-    DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    ShapeInfo = T.RT_25,
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 1.668
-  },
-  [852417] = {
-    AttachOwner = T.RT_3,
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill05_Muzzle.BP_Boss_Hengmeng_Skill05_Muzzle",
-    BoundCount = 1,
-    BreakCount = 2,
-    CreatureId = 852417,
-    DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    ShapeInfo = T.RT_25,
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 2.158
-  },
-  [852418] = {
-    AttachOwner = T.RT_3,
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill05_Muzzle.BP_Boss_Hengmeng_Skill05_Muzzle",
-    BoundCount = 1,
-    BreakCount = 2,
-    CreatureId = 852418,
-    DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    ShapeInfo = T.RT_25,
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 2.664
-  },
-  [852419] = {
-    AttachOwner = T.RT_3,
-    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Hengmeng_Skill05_Muzzle.BP_Boss_Hengmeng_Skill05_Muzzle",
-    BoundCount = 1,
-    BreakCount = 2,
-    CreatureId = 852419,
-    DestroyWithCreator = 1,
-    FixedBornRotation = true,
-    ShapeInfo = T.RT_25,
-    SpawnSocket = T.RT_33,
-    Speed = 0,
-    TimeLife = 3.156
   },
   [852501] = {
     BoundCount = 1,
@@ -8215,29 +8200,33 @@ return ReadOnly("SkillCreature", {
     DestroyWithCreator = 1,
     HitEnemy = {852512},
     HitScene = {852513},
-    ShapeInfo = T.RT_233,
-    SpawnSocket = T.RT_335,
-    Speed = 900,
+    ShapeInfo = T.RT_235,
+    SpawnSocket = {
+      SpawnSocket = "Grandharp01_k",
+      UseLocation = "Char"
+    },
+    Speed = 1200,
     Tags = T.RT_2,
     TimeLife = 10,
-    TraceDelay = 0.1,
-    TraceRange = T.RT_264,
-    TraceSpeed = 5000
+    TraceDelay = 0.5,
+    TraceRange = T.RT_266,
+    TraceSpeed = 1200
   },
   [852502] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Yidai_Skill03.BP_Boss_Yidai_Skill03",
     BoundCount = 1,
-    CollisionDelayTime = 2.6,
+    CollisionDelayTime = 0.6,
     CreatureId = 852502,
     DelayDestroyTime = 1.5,
     DestroyWithCreator = 1,
     DontDestroyExceptLife = true,
-    HitScene = {852523},
+    HitScene = T.RT_334,
     ServerOwner = true,
-    ShapeInfo = T.RT_215,
+    ShapeInfo = T.RT_22,
     Speed = 0,
     Tags = T.RT_7,
-    TimeLife = 4
+    TimeLife = 4,
+    Vars = {Effect = 1}
   },
   [852503] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Kuxiu_ShockWave.BP_Boss_Kuxiu_ShockWave",
@@ -8246,7 +8235,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 852503,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_284,
+    HitEnemy = T.RT_286,
     SpawnSocket = T.RT_33,
     Speed = 0,
     Tags = T.RT_7,
@@ -8257,6 +8246,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 852504,
     DestroyWithCreator = 1,
+    FixedBornRotation = true,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 5
@@ -8272,27 +8262,27 @@ return ReadOnly("SkillCreature", {
   },
   [852506] = {
     BoundCount = -1,
-    BulletFXID = 850302,
+    BulletFXID = 852518,
     CreatureId = 852506,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_336,
+    HitEnemy = {852549},
     ShapeInfo = {Radius = 450, ShapeType = "Sphere"},
     SpawnSocket = T.RT_33,
-    Speed = 3000,
+    Speed = 1900,
     Tags = T.RT_7,
-    TimeLife = 5
+    TimeLife = 3.5
   },
   [852507] = {
     BoundCount = -1,
-    BulletFXID = 850302,
+    BulletFXID = 852519,
     CreatureId = 852507,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_336,
+    HitEnemy = {852560},
     ShapeInfo = T.RT_22,
     SpawnSocket = T.RT_33,
-    Speed = 2000,
+    Speed = 3000,
     Tags = T.RT_7,
-    TimeLife = 5
+    TimeLife = 1.5
   },
   [852508] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Yidai_Skill09.BP_Boss_Yidai_Skill09",
@@ -8330,9 +8320,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 10106101,
     CreatureId = 852511,
     DestroyWithCreator = 1,
-    HitOthers = T.RT_113,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_230,
+    HitOthers = T.RT_112,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_232,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 13,
@@ -8344,9 +8334,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 10106101,
     CreatureId = 852512,
     DestroyWithCreator = 1,
-    HitOthers = T.RT_113,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_230,
+    HitOthers = T.RT_112,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_232,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 13,
@@ -8358,9 +8348,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 10106101,
     CreatureId = 852513,
     DestroyWithCreator = 1,
-    HitOthers = T.RT_113,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_230,
+    HitOthers = T.RT_112,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_232,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 13,
@@ -8372,9 +8362,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 900501,
     CreatureId = 852514,
     DestroyWithCreator = 1,
-    HitOthers = T.RT_113,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_230,
+    HitOthers = T.RT_112,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_232,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 15,
@@ -8386,9 +8376,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 900501,
     CreatureId = 852515,
     DestroyWithCreator = 1,
-    HitOthers = T.RT_113,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_230,
+    HitOthers = T.RT_112,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_232,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 15,
@@ -8400,9 +8390,9 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 900501,
     CreatureId = 852516,
     DestroyWithCreator = 1,
-    HitOthers = T.RT_113,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_230,
+    HitOthers = T.RT_112,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_232,
     Speed = 0,
     Tags = T.RT_7,
     TimeLife = 15,
@@ -8444,17 +8434,73 @@ return ReadOnly("SkillCreature", {
     TimeLife = 3.5
   },
   [852520] = {
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Yidai_Skill04.BP_Boss_Yidai_Skill04",
     BoundCount = 1,
-    BulletFXID = 852509,
+    BulletFXID = 852515,
     CreatureId = 852520,
     DestroyWithCreator = 1,
     HitEnemy = {852528},
-    ShapeInfo = T.RT_233,
-    SpawnSocket = T.RT_335,
-    Speed = 3600,
+    HitScene = {852529},
+    ShapeInfo = T.RT_92,
+    SpawnSocket = {
+      SpawnSocket = "Grandharp01_a",
+      UseLocation = "Char"
+    },
+    Speed = 2400,
     Tags = T.RT_2,
+    TimeLife = 4
+  },
+  [852521] = {
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Yidai_Skill03.BP_Boss_Yidai_Skill03",
+    BoundCount = 1,
+    CollisionDelayTime = 0.6,
+    CreatureId = 852521,
+    DelayDestroyTime = 1.5,
+    DestroyWithCreator = 1,
+    DontDestroyExceptLife = true,
+    HitScene = T.RT_334,
+    ServerOwner = true,
+    ShapeInfo = T.RT_22,
+    Speed = 0,
+    Tags = T.RT_7,
     TimeLife = 4,
-    TraceSpeed = 5000
+    Vars = {Effect = 2}
+  },
+  [852522] = {
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_Boss_Yidai_Skill03.BP_Boss_Yidai_Skill03",
+    BoundCount = 1,
+    CollisionDelayTime = 0.6,
+    CreatureId = 852522,
+    DelayDestroyTime = 1.5,
+    DestroyWithCreator = 1,
+    DontDestroyExceptLife = true,
+    HitScene = T.RT_334,
+    ServerOwner = true,
+    ShapeInfo = T.RT_22,
+    Speed = 0,
+    Tags = T.RT_7,
+    TimeLife = 4,
+    Vars = {Effect = 3}
+  },
+  [852701] = {
+    AttachOwner = T.RT_3,
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Shenyuan/BP_Boss_Shenyuan_Skill03Field.BP_Boss_Shenyuan_Skill03Field",
+    BoundCount = -1,
+    CreatureId = 852701,
+    DestroyWithCreator = 1,
+    SpawnSocket = {SpawnSocket = "Pelvis", UseLocation = "Char"},
+    Speed = 0,
+    TimeLife = 30
+  },
+  [852702] = {
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Shenyuan/BP_Boss_Shenyuan_Skill03Star.BP_Boss_Shenyuan_Skill03Star",
+    BoundCount = 1,
+    BulletFXID = 852001,
+    CreatureId = 852702,
+    DestroyWithCreator = 1,
+    HitEnemy = T.RT_330,
+    Speed = 800,
+    TimeLife = 15
   },
   [900001] = {
     BoundCount = 1,
@@ -8465,10 +8511,10 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1,
     GravityFactor = 7,
     HitScene = {900016},
-    ShapeInfo = T.RT_233,
-    SpawnSocket = T.RT_217,
+    ShapeInfo = T.RT_235,
+    SpawnSocket = T.RT_218,
     Speed = 0.1,
-    Tags = T.RT_337,
+    Tags = T.RT_335,
     TimeLife = 3
   },
   [900002] = {
@@ -8480,11 +8526,11 @@ return ReadOnly("SkillCreature", {
     DelayPlayFX = 0.9,
     DestroyWithCreator = 1,
     DontDestroyExceptLife = true,
-    HitEnemy = T.RT_338,
-    HitScene = T.RT_338,
+    HitEnemy = T.RT_336,
+    HitScene = T.RT_336,
     ShapeInfo = {Radius = 200, ShapeType = "Sphere"},
     Speed = 0,
-    Tags = T.RT_337,
+    Tags = T.RT_335,
     TimeLife = 3
   },
   [900003] = {
@@ -8515,10 +8561,10 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1,
     GravityFactor = 7,
     HitScene = {900036},
-    ShapeInfo = T.RT_233,
-    SpawnSocket = T.RT_217,
+    ShapeInfo = T.RT_235,
+    SpawnSocket = T.RT_218,
     Speed = 0.1,
-    Tags = T.RT_337,
+    Tags = T.RT_335,
     TimeLife = 3
   },
   [900061] = {
@@ -8530,7 +8576,7 @@ return ReadOnly("SkillCreature", {
     HitScene = {900063},
     ShapeInfo = T.RT_182,
     Speed = 4000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 5
   },
   [900071] = {
@@ -8560,9 +8606,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 900401,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_342,
-    HitScene = T.RT_343,
-    ShapeInfo = T.RT_86,
+    HitEnemy = T.RT_340,
+    HitScene = T.RT_341,
+    ShapeInfo = T.RT_85,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -8579,9 +8625,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 900402,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_342,
-    HitScene = T.RT_343,
-    ShapeInfo = T.RT_86,
+    HitEnemy = T.RT_340,
+    HitScene = T.RT_341,
+    ShapeInfo = T.RT_85,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -8598,9 +8644,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 900403,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_342,
-    HitScene = T.RT_343,
-    ShapeInfo = T.RT_86,
+    HitEnemy = T.RT_340,
+    HitScene = T.RT_341,
+    ShapeInfo = T.RT_85,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -8617,9 +8663,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 900404,
     DestroyWithCreator = 1,
     FixedBornRotation = true,
-    HitEnemy = T.RT_342,
-    HitScene = T.RT_343,
-    ShapeInfo = T.RT_86,
+    HitEnemy = T.RT_340,
+    HitScene = T.RT_341,
+    ShapeInfo = T.RT_85,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 10,
@@ -8636,9 +8682,9 @@ return ReadOnly("SkillCreature", {
     GravityAdapt = true,
     GravityCoefficient = 1.5,
     GravityFactor = 1,
-    HitEnemy = T.RT_344,
-    HitScene = T.RT_344,
-    ShapeInfo = T.RT_93,
+    HitEnemy = T.RT_342,
+    HitScene = T.RT_342,
+    ShapeInfo = T.RT_92,
     SpawnSocket = {SpawnSocket = "Petal06_a", UseLocation = "Char"},
     Speed = 1200,
     Tags = T.RT_2,
@@ -8651,8 +8697,8 @@ return ReadOnly("SkillCreature", {
     GravityAdapt = true,
     GravityCoefficient = 1,
     GravityFactor = 1000,
-    HitEnemy = T.RT_345,
-    HitScene = T.RT_345,
+    HitEnemy = T.RT_343,
+    HitScene = T.RT_343,
     ShapeInfo = T.RT_67,
     SpawnSocket = T.RT_18,
     Speed = 900,
@@ -8664,7 +8710,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 900601,
     HitEnemy = {900606},
-    ShapeInfo = T.RT_346,
+    ShapeInfo = T.RT_344,
     Speed = 0,
     TimeLife = 2
   },
@@ -8673,7 +8719,7 @@ return ReadOnly("SkillCreature", {
     BoundCount = -1,
     CreatureId = 900602,
     HitEnemy = {900613},
-    ShapeInfo = T.RT_346,
+    ShapeInfo = T.RT_344,
     Speed = 0,
     TimeLife = 2
   },
@@ -8683,27 +8729,29 @@ return ReadOnly("SkillCreature", {
     CreatureId = 900701,
     HitEnemy = {900702},
     HitScene = {900703},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_15,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 10,
     TraceRange = T.RT_170,
-    TraceSpeed = 500
+    TraceSpeed = 500,
+    UseBulletCreature = true
   },
   [900702] = {
     BoundCount = 1,
     BulletFXID = 900703,
     CreatureId = 900702,
-    DestroyEffects = T.RT_347,
-    HitEnemy = T.RT_347,
-    HitScene = T.RT_347,
+    DestroyEffects = T.RT_345,
+    HitEnemy = T.RT_345,
+    HitScene = T.RT_345,
     ShapeInfo = {Radius = 25, ShapeType = "Sphere"},
     SpawnSocket = T.RT_15,
     Speed = 700,
     Tags = T.RT_2,
     TimeLife = 1.1,
-    TraceSpeed = 30
+    TraceSpeed = 30,
+    UseBulletCreature = true
   },
   [950001] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8715,11 +8763,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950002},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950002] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8731,11 +8779,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950006},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950003] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8745,13 +8793,13 @@ return ReadOnly("SkillCreature", {
     FixedBornRotation = true,
     FixedMoveRotation = true,
     GravityCoefficient = 1.5,
-    HitScene = T.RT_350,
+    HitScene = T.RT_348,
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950004] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8763,11 +8811,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950008},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950005] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8779,11 +8827,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950009},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950006] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure02.BP_NE_Dajie_Treasure02",
@@ -8794,7 +8842,7 @@ return ReadOnly("SkillCreature", {
     GravityAdapt = true,
     GravityCoefficient = 2,
     GravityFactor = 9999,
-    HitScene = T.RT_350,
+    HitScene = T.RT_348,
     ScenceBound = 5,
     ShapeInfo = T.RT_67,
     SpawnSocket = T.RT_18,
@@ -8812,11 +8860,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950014},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950008] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8828,11 +8876,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950015},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950009] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8844,11 +8892,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950016},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950010] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_Treasure.BP_NE_Dajie_Treasure",
@@ -8860,11 +8908,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950017},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950011] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Dajie_TemBomb.BP_NE_Dajie_TemBomb",
@@ -8876,11 +8924,11 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1.5,
     HitScene = {950020},
     ShapeInfo = T.RT_67,
-    SpawnSocket = T.RT_348,
+    SpawnSocket = T.RT_346,
     Speed = 800,
     Tags = T.RT_7,
     TimeLife = 10,
-    Vars = T.RT_349
+    Vars = T.RT_347
   },
   [950101] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/BP_NE_Haer_Creature01.BP_NE_Haer_Creature01",
@@ -8915,13 +8963,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 950401,
     HitEnemy = {950402},
     HitScene = {950403},
-    ShapeInfo = T.RT_86,
+    ShapeInfo = T.RT_85,
     SpawnSocket = T.RT_11,
     Speed = 1200,
     Tags = T.RT_2,
     TimeLife = 10,
     TraceDelay = 0.1,
-    TraceRange = T.RT_192,
+    TraceRange = T.RT_193,
     TraceSpeed = 250
   },
   [951101] = {
@@ -8930,8 +8978,8 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 951101,
     CreatureId = 951101,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_351,
-    HitScene = T.RT_352,
+    HitEnemy = T.RT_349,
+    HitScene = T.RT_350,
     ShapeInfo = T.RT_166,
     SpawnSocket = T.RT_18,
     Speed = 800,
@@ -8945,8 +8993,8 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 951101,
     CreatureId = 951102,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_351,
-    HitScene = T.RT_352,
+    HitEnemy = T.RT_349,
+    HitScene = T.RT_350,
     ShapeInfo = T.RT_166,
     SpawnSocket = T.RT_18,
     Speed = 800,
@@ -8960,8 +9008,8 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 951101,
     CreatureId = 951103,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_351,
-    HitScene = T.RT_352,
+    HitEnemy = T.RT_349,
+    HitScene = T.RT_350,
     ShapeInfo = T.RT_166,
     SpawnSocket = T.RT_18,
     Speed = 800,
@@ -8987,7 +9035,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 951105,
     DestroyWithCreator = 1,
     HitEnemy = {951109},
-    ShapeInfo = T.RT_326,
+    ShapeInfo = T.RT_328,
     Speed = 0,
     Tags = T.RT_7,
     TickCollision = true,
@@ -9346,6 +9394,7 @@ return ReadOnly("SkillCreature", {
     Speed = 3000,
     Tags = T.RT_13,
     TimeLife = 2,
+    UseBulletCreature = true,
     Vars = T.RT_19,
     WindInfo = T.RT_30
   },
@@ -9413,6 +9462,7 @@ return ReadOnly("SkillCreature", {
     Speed = 1000,
     Tags = T.RT_13,
     TimeLife = 3,
+    UseBulletCreature = true,
     WindInfo = T.RT_38
   },
   [1030202] = {
@@ -9429,6 +9479,7 @@ return ReadOnly("SkillCreature", {
     Speed = 1000,
     Tags = T.RT_13,
     TimeLife = 3,
+    UseBulletCreature = true,
     WindInfo = T.RT_38
   },
   [1030221] = {
@@ -9712,7 +9763,7 @@ return ReadOnly("SkillCreature", {
   [2010412] = {
     CreatureId = 2010412,
     RealDestroyEffects = {2010415, 2010416},
-    ShapeInfo = T.RT_95,
+    ShapeInfo = T.RT_94,
     Speed = 0,
     Tags = T.RT_16,
     TimeLife = 0.1
@@ -9720,10 +9771,46 @@ return ReadOnly("SkillCreature", {
   [2010413] = {
     CreatureId = 2010413,
     RealDestroyEffects = {2010417},
-    ShapeInfo = T.RT_95,
+    ShapeInfo = T.RT_94,
     Speed = 0,
     Tags = T.RT_16,
     TimeLife = 0.5
+  },
+  [2010511] = {
+    BornLocationOffset = T.RT_55,
+    BoundCount = 1,
+    BulletFXID = 2010511,
+    ClientOwner = true,
+    CreatureId = 2010511,
+    EffectMultiple = true,
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    HitEnemy = {2010512},
+    HitScene = {2010513},
+    ShapeInfo = T.RT_14,
+    SpawnSocket = T.RT_15,
+    Speed = 13500,
+    Tags = T.RT_56,
+    TimeLife = 3,
+    UseBulletCreature = true
+  },
+  [2010521] = {
+    BornLocationOffset = T.RT_55,
+    BoundCount = 1,
+    BulletFXID = 2010512,
+    ClientOwner = true,
+    CreatureId = 2010521,
+    EffectMultiple = true,
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    HitEnemy = {2010514},
+    HitScene = {2010515},
+    ShapeInfo = T.RT_14,
+    SpawnSocket = T.RT_15,
+    Speed = 13500,
+    Tags = T.RT_56,
+    TimeLife = 3,
+    UseBulletCreature = true
   },
   [2019911] = {
     BornLocationOffset = T.RT_55,
@@ -9752,8 +9839,8 @@ return ReadOnly("SkillCreature", {
     EffectMultiple = true,
     EnterPool = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_97,
-    HitScene = T.RT_98,
+    HitEnemy = T.RT_96,
+    HitScene = T.RT_97,
     ShapeInfo = T.RT_14,
     SpawnSocket = T.RT_15,
     Speed = 15000,
@@ -9770,10 +9857,10 @@ return ReadOnly("SkillCreature", {
     EffectMultiple = true,
     EnterPool = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_97,
-    HitScene = T.RT_98,
+    HitEnemy = T.RT_96,
+    HitScene = T.RT_97,
     ShapeInfo = T.RT_14,
-    SpawnSocket = T.RT_99,
+    SpawnSocket = T.RT_98,
     Speed = 15000,
     Tags = T.RT_56,
     TimeLife = 0.8,
@@ -9788,9 +9875,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2020311,
     EffectMultiple = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_100,
-    HitOthers = T.RT_101,
-    HitScene = T.RT_102,
+    HitEnemy = T.RT_99,
+    HitOthers = T.RT_100,
+    HitScene = T.RT_101,
     RayCrossSceneCount = 1,
     SpawnSocket = T.RT_15,
     Speed = 6500,
@@ -9806,11 +9893,11 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2020312,
     EffectMultiple = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_100,
-    HitOthers = T.RT_101,
-    HitScene = T.RT_102,
+    HitEnemy = T.RT_99,
+    HitOthers = T.RT_100,
+    HitScene = T.RT_101,
     RayCrossSceneCount = 1,
-    SpawnSocket = T.RT_99,
+    SpawnSocket = T.RT_98,
     Speed = 6500,
     Tags = T.RT_56,
     TimeLife = 3
@@ -9825,9 +9912,9 @@ return ReadOnly("SkillCreature", {
     EffectMultiple = true,
     EffectMultipleToDamage = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_103,
-    HitOthers = T.RT_101,
-    HitScene = T.RT_104,
+    HitEnemy = T.RT_102,
+    HitOthers = T.RT_100,
+    HitScene = T.RT_103,
     RayCrossSceneCount = 1,
     RefreshTargetParam = 0.1,
     RefreshTargetRule = 1,
@@ -9846,13 +9933,13 @@ return ReadOnly("SkillCreature", {
     EffectMultiple = true,
     EffectMultipleToDamage = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_103,
-    HitOthers = T.RT_101,
-    HitScene = T.RT_104,
+    HitEnemy = T.RT_102,
+    HitOthers = T.RT_100,
+    HitScene = T.RT_103,
     RayCrossSceneCount = 1,
     RefreshTargetParam = 0.1,
     RefreshTargetRule = 1,
-    SpawnSocket = T.RT_99,
+    SpawnSocket = T.RT_98,
     Speed = 6500,
     Tags = T.RT_56,
     TimeLife = 7
@@ -9866,9 +9953,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2029911,
     EffectMultiple = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_105,
-    HitOthers = T.RT_101,
-    HitScene = T.RT_106,
+    HitEnemy = T.RT_104,
+    HitOthers = T.RT_100,
+    HitScene = T.RT_105,
     RayCrossSceneCount = 1,
     RefreshTargetParam = 0.1,
     RefreshTargetRule = 1,
@@ -9886,13 +9973,13 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2029912,
     EffectMultiple = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_105,
-    HitOthers = T.RT_101,
-    HitScene = T.RT_106,
+    HitEnemy = T.RT_104,
+    HitOthers = T.RT_100,
+    HitScene = T.RT_105,
     RayCrossSceneCount = 1,
     RefreshTargetParam = 0.1,
     RefreshTargetRule = 1,
-    SpawnSocket = T.RT_99,
+    SpawnSocket = T.RT_98,
     Speed = 6500,
     Tags = T.RT_56,
     TimeLife = 2
@@ -9906,9 +9993,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2029913,
     EffectMultiple = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_105,
-    HitOthers = T.RT_101,
-    HitScene = T.RT_106,
+    HitEnemy = T.RT_104,
+    HitOthers = T.RT_100,
+    HitScene = T.RT_105,
     RayCrossSceneCount = 1,
     RefreshTargetParam = 0.1,
     RefreshTargetRule = 1,
@@ -9952,7 +10039,7 @@ return ReadOnly("SkillCreature", {
       2030214,
       2030215
     },
-    HitOthers = T.RT_101,
+    HitOthers = T.RT_100,
     HitScene = {
       2030213,
       2030214,
@@ -10072,8 +10159,8 @@ return ReadOnly("SkillCreature", {
     EffectMultiple = true,
     EnterPool = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_107,
-    HitScene = T.RT_107,
+    HitEnemy = T.RT_106,
+    HitScene = T.RT_106,
     ShapeInfo = T.RT_29,
     SpawnSocket = T.RT_15,
     Speed = 2000,
@@ -10087,12 +10174,12 @@ return ReadOnly("SkillCreature", {
     ClientOwner = true,
     CreatureId = 2030402,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_108,
+    HitEnemy = T.RT_107,
     HitOthers = T.RT_23,
-    RealDestroyEffects = T.RT_109,
+    RealDestroyEffects = T.RT_108,
     RefreshTargetParam = 0.3,
     RefreshTargetRule = 1,
-    ShapeInfo = T.RT_110,
+    ShapeInfo = T.RT_109,
     Speed = 1000,
     Tags = T.RT_16,
     TimeLife = 8,
@@ -10104,12 +10191,12 @@ return ReadOnly("SkillCreature", {
     ClientOwner = true,
     CreatureId = 2030403,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_108,
+    HitEnemy = T.RT_107,
     HitOthers = T.RT_23,
-    RealDestroyEffects = T.RT_109,
+    RealDestroyEffects = T.RT_108,
     RefreshTargetParam = 0.3,
     RefreshTargetRule = 1,
-    ShapeInfo = T.RT_110,
+    ShapeInfo = T.RT_109,
     Speed = 1000,
     Tags = T.RT_16,
     TimeLife = 8,
@@ -10152,6 +10239,86 @@ return ReadOnly("SkillCreature", {
     TimeLife = 3,
     UseBulletCreature = true
   },
+  [2030711] = {
+    BoundCount = 1,
+    BulletFXID = 2030703,
+    ClientOwner = true,
+    CreatureId = 2030711,
+    EffectMultiple = true,
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    GravityAdapt = true,
+    GravityCoefficient = 1,
+    HitEnemy = {2030712, 2030714},
+    HitScene = {2030713, 2030714},
+    ParabolaDelay = 0.25,
+    ShapeInfo = T.RT_14,
+    SpawnSocket = T.RT_15,
+    Speed = 7000,
+    Tags = T.RT_16,
+    TimeLife = 5,
+    UseBulletCreature = true
+  },
+  [2030712] = {
+    BoundCount = 1,
+    BulletFXID = 2030703,
+    ClientOwner = true,
+    CreatureId = 2030712,
+    EffectMultiple = true,
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    GravityAdapt = true,
+    GravityCoefficient = 1,
+    HitEnemy = {2030712, 2030715},
+    HitScene = {2030713, 2030715},
+    ParabolaDelay = 0.25,
+    ShapeInfo = T.RT_14,
+    SpawnSocket = T.RT_15,
+    Speed = 7000,
+    Tags = T.RT_16,
+    TimeLife = 5,
+    UseBulletCreature = true
+  },
+  [2030713] = {
+    BoundCount = 1,
+    BulletFXID = 2030703,
+    ClientOwner = true,
+    CreatureId = 2030713,
+    EffectMultiple = true,
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    GravityAdapt = true,
+    GravityCoefficient = 1,
+    HitEnemy = {2030712, 2030716},
+    HitScene = {2030713, 2030716},
+    ParabolaDelay = 0.25,
+    ShapeInfo = T.RT_14,
+    SpawnSocket = T.RT_15,
+    Speed = 7000,
+    Tags = T.RT_16,
+    TimeLife = 5,
+    UseBulletCreature = true
+  },
+  [2030714] = {
+    BoundCount = 1,
+    BulletFXID = 2030703,
+    ClientOwner = true,
+    CreatureId = 2030714,
+    EffectMultiple = true,
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    GravityAdapt = true,
+    GravityCoefficient = 1,
+    HitEnemy = {2030712, 2030717},
+    HitScene = {2030713, 2030717},
+    ParabolaDelay = 0.25,
+    ShapeInfo = T.RT_14,
+    SpawnSocket = T.RT_15,
+    Speed = 7000,
+    Tags = T.RT_16,
+    TimeLife = 5,
+    UseBulletCreature = true
+  },
   [2040111] = {
     BornLocationOffset = T.RT_55,
     BoundCount = 1,
@@ -10182,17 +10349,17 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2040211,
     DontDestroyExceptLife = true,
     FixSpeedByWeapon = true,
-    HitEnemy = T.RT_111,
+    HitEnemy = T.RT_110,
     HitOthers = {
       2,
       2,
       2
     },
-    HitScene = T.RT_111,
+    HitScene = T.RT_110,
     RayCrossSceneCount = 1,
     RealDestroyEffects = {2040213},
     ServerOwner = true,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_15,
     Speed = 2000,
     Tags = T.RT_16,
@@ -10208,13 +10375,13 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     HitEnemy = {2040313, 2040315},
     HitScene = {2040314, 2040315},
-    ShapeInfo = T.RT_95,
+    ShapeInfo = T.RT_94,
     SpawnSocket = T.RT_15,
     Speed = 1400,
     Tags = T.RT_16,
     TimeLife = 8,
     TraceDelay = 0.11,
-    TraceRange = T.RT_112,
+    TraceRange = T.RT_111,
     TraceSpeed = 200
   },
   [2040511] = {
@@ -10244,7 +10411,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2040512,
     EffectMultiple = true,
     HitEnemy = {2040515},
-    HitOthers = T.RT_113,
+    HitOthers = T.RT_112,
     RealDestroyEffects = {2040518, 2040519},
     RefreshTargetParam = 1,
     RefreshTargetRule = 1,
@@ -10290,7 +10457,41 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     HitEnemy = {2040615},
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_114,
+    ShapeInfo = T.RT_113,
+    Speed = 1000,
+    Tags = T.RT_16,
+    TimeLife = 3
+  },
+  [2040631] = {
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Shotgun_20406_3.BP_Shotgun_20406_3",
+    BoundCount = -1,
+    ClientOwner = true,
+    CreatureId = 2040631,
+    DestroyEffects = {2040636},
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    HitEnemy = {2040632},
+    HitOthers = T.RT_12,
+    LoopExecuteSkillEffects = {
+      Interval = 0.3,
+      Loop = 1,
+      SkillEffects = {2040634}
+    },
+    ShapeInfo = T.RT_29,
+    SpawnSocket = T.RT_15,
+    Speed = 300,
+    Tags = T.RT_16,
+    TimeLife = 5.2,
+    UseBulletCreature = true,
+    WindInfo = T.RT_34
+  },
+  [2040632] = {
+    BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Shotgun_20406_2.BP_Shotgun_20406_2",
+    BoundCount = 1,
+    CreatureId = 2040632,
+    HitEnemy = {2040635},
+    RayCrossSceneCount = 1,
+    ShapeInfo = T.RT_113,
     Speed = 1000,
     Tags = T.RT_16,
     TimeLife = 3
@@ -10304,13 +10505,13 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     HitEnemy = {2040712},
     HitScene = {2040713},
-    ShapeInfo = T.RT_95,
+    ShapeInfo = T.RT_94,
     SpawnSocket = T.RT_15,
     Speed = 3000,
     Tags = T.RT_16,
     TimeLife = 3,
     TraceDelay = 0.11,
-    TraceRange = T.RT_112,
+    TraceRange = T.RT_111,
     TraceSpeed = 200
   },
   [2050111] = {
@@ -10324,7 +10525,7 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     HitEnemy = {2050113},
     HitScene = {2050114},
-    ShapeInfo = T.RT_115,
+    ShapeInfo = T.RT_114,
     SpawnSocket = T.RT_15,
     Speed = 12000,
     Tags = T.RT_56,
@@ -10339,9 +10540,9 @@ return ReadOnly("SkillCreature", {
     CreatureId = 2050511,
     EffectMultiple = true,
     EnterPool = true,
-    HitEnemy = T.RT_116,
+    HitEnemy = T.RT_115,
     HitOthers = T.RT_40,
-    HitScene = T.RT_116,
+    HitScene = T.RT_115,
     ShapeInfo = T.RT_14,
     SpawnSocket = T.RT_15,
     Speed = 12000,
@@ -10355,7 +10556,7 @@ return ReadOnly("SkillCreature", {
     ClientOwner = true,
     CreatureId = 2050701,
     FixSpeedByWeapon = true,
-    HitBountCount = T.RT_117,
+    HitBountCount = T.RT_116,
     HitEnemy = {2050713},
     HitScene = {2050714, 2050721},
     LoopExecuteSkillEffects = {
@@ -10365,7 +10566,7 @@ return ReadOnly("SkillCreature", {
     },
     RealDestroyEffects = {2050722},
     RefreshTargetRule = 2,
-    ShapeInfo = T.RT_95,
+    ShapeInfo = T.RT_94,
     SpawnSocket = T.RT_15,
     Speed = 2500,
     Tags = T.RT_56,
@@ -10378,7 +10579,7 @@ return ReadOnly("SkillCreature", {
     ClientOwner = true,
     CreatureId = 2051001,
     FixSpeedByWeapon = true,
-    HitBountCount = T.RT_117,
+    HitBountCount = T.RT_116,
     HitEnemy = {2051013},
     HitScene = {2051014, 2051021},
     LoopExecuteSkillEffects = {
@@ -10388,7 +10589,7 @@ return ReadOnly("SkillCreature", {
     },
     RealDestroyEffects = {2051022},
     RefreshTargetRule = 2,
-    ShapeInfo = T.RT_95,
+    ShapeInfo = T.RT_94,
     SpawnSocket = T.RT_15,
     Speed = 3500,
     Tags = T.RT_56,
@@ -10405,13 +10606,13 @@ return ReadOnly("SkillCreature", {
     EnterPool = true,
     FixSpeedByWeapon = true,
     HitOthers = T.RT_66,
-    ShapeInfo = T.RT_118,
+    ShapeInfo = T.RT_117,
     SpawnSocket = T.RT_15,
     Speed = 200,
     Tags = T.RT_56,
     TimeLife = 10,
     TraceDelay = 0.1,
-    TraceRange = T.RT_112,
+    TraceRange = T.RT_111,
     TraceSpeed = 100,
     UseBulletCreature = true
   },
@@ -10466,7 +10667,7 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     HitEnemy = {2059913},
     HitScene = {2059914},
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_15,
     Speed = 2500,
     Tags = T.RT_56,
@@ -10484,15 +10685,15 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     GravityCoefficient = 1,
     HitEnemy = {2060112},
-    HitScene = T.RT_119,
+    HitScene = T.RT_118,
     ParabolaDelay = 0.6,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_27,
     Speed = 4000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 20,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [2060121] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Bow_20601.BP_Bow_20601",
@@ -10507,13 +10708,13 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1,
     HitEnemy = {2060122},
     HitOthers = T.RT_26,
-    HitScene = T.RT_119,
+    HitScene = T.RT_118,
     ParabolaDelay = 0.8,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_118,
+    ShapeInfo = T.RT_117,
     SpawnSocket = T.RT_27,
     Speed = 5000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 20,
     WindInfo = {
       Radius = 2.5,
@@ -10534,13 +10735,13 @@ return ReadOnly("SkillCreature", {
     GravityCoefficient = 1,
     HitEnemy = {2060132},
     HitOthers = T.RT_26,
-    HitScene = T.RT_119,
+    HitScene = T.RT_118,
     ParabolaDelay = 1.5,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_118,
+    ShapeInfo = T.RT_117,
     SpawnSocket = T.RT_27,
     Speed = 6000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 20,
     WindInfo = T.RT_34
   },
@@ -10558,13 +10759,13 @@ return ReadOnly("SkillCreature", {
     HitScene = {2060214},
     ParabolaDelay = 1.5,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_27,
     Speed = 4000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 20,
     UseBulletCreature = true,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [2060311] = {
     BornLocationOffset = T.RT_55,
@@ -10576,13 +10777,13 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     HitEnemy = {2060316},
     HitOthers = T.RT_66,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_27,
     Speed = 8000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 5,
     UseBulletCreature = true,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [2060312] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Player/BP_Bow_20603_Creature.BP_Bow_20603_Creature",
@@ -10595,12 +10796,12 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     HitEnemy = {2060318},
     HitOthers = T.RT_66,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_27,
     Speed = 8000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 20,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [2060511] = {
     BornLocationOffset = T.RT_55,
@@ -10616,13 +10817,13 @@ return ReadOnly("SkillCreature", {
     HitScene = {2060513},
     ParabolaDelay = 0.6,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_27,
     Speed = 4000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 5,
     UseBulletCreature = true,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [2060521] = {
     BornLocationOffset = T.RT_55,
@@ -10638,10 +10839,10 @@ return ReadOnly("SkillCreature", {
     HitScene = {2060523},
     ParabolaDelay = 1.2,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_118,
+    ShapeInfo = T.RT_117,
     SpawnSocket = T.RT_27,
     Speed = 9000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 5,
     UseBulletCreature = true,
     WindInfo = T.RT_34
@@ -10660,13 +10861,36 @@ return ReadOnly("SkillCreature", {
     HitScene = {2060526},
     ParabolaDelay = 1.2,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_118,
+    ShapeInfo = T.RT_117,
     SpawnSocket = T.RT_27,
     Speed = 9000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 5,
     UseBulletCreature = true,
     WindInfo = T.RT_34
+  },
+  [2060611] = {
+    BornLocationOffset = T.RT_55,
+    BoundCount = 1,
+    BulletFXID = 530105,
+    ClientOwner = true,
+    CreatureId = 2060611,
+    EffectMultiple = true,
+    EnterPool = true,
+    FixSpeedByWeapon = true,
+    GravityCoefficient = 1,
+    HitEnemy = {2060612},
+    HitScene = {2060613},
+    ParabolaDelay = 1.5,
+    RayCrossSceneCount = 1,
+    ShapeInfo = T.RT_70,
+    SpawnSocket = T.RT_27,
+    Speed = 4000,
+    Tags = T.RT_119,
+    TimeLife = 20,
+    UnAttachBulletFXID = 530104,
+    UseBulletCreature = true,
+    WindInfo = T.RT_71
   },
   [2069911] = {
     BornLocationOffset = T.RT_55,
@@ -10679,16 +10903,16 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     GravityCoefficient = 1,
     HitEnemy = {2069912},
-    HitScene = T.RT_121,
+    HitScene = T.RT_120,
     ParabolaDelay = 0.6,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_68,
+    ShapeInfo = T.RT_70,
     SpawnSocket = T.RT_27,
     Speed = 4000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 20,
     UseBulletCreature = true,
-    WindInfo = T.RT_69
+    WindInfo = T.RT_71
   },
   [2069921] = {
     BornLocationOffset = T.RT_55,
@@ -10701,13 +10925,13 @@ return ReadOnly("SkillCreature", {
     FixSpeedByWeapon = true,
     GravityCoefficient = 1,
     HitEnemy = {2069922},
-    HitScene = T.RT_121,
+    HitScene = T.RT_120,
     ParabolaDelay = 0.8,
     RayCrossSceneCount = 1,
-    ShapeInfo = T.RT_118,
+    ShapeInfo = T.RT_117,
     SpawnSocket = T.RT_27,
     Speed = 5000,
-    Tags = T.RT_120,
+    Tags = T.RT_119,
     TimeLife = 20,
     UseBulletCreature = true,
     WindInfo = T.RT_34
@@ -10732,7 +10956,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 4010102,
     HitEnemy = T.RT_134,
     HitScene = T.RT_135,
-    ShapeInfo = T.RT_115,
+    ShapeInfo = T.RT_114,
     Speed = 15000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -10744,7 +10968,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 4010103,
     HitEnemy = T.RT_134,
     HitScene = T.RT_135,
-    ShapeInfo = T.RT_115,
+    ShapeInfo = T.RT_114,
     Speed = 15000,
     Tags = T.RT_16,
     TimeLife = 5,
@@ -10767,7 +10991,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 90002,
     CreatureId = 4010105,
     HitEnemy = T.RT_136,
-    HitOthers = T.RT_101,
+    HitOthers = T.RT_100,
     HitScene = T.RT_137,
     RefreshTargetParam = 0.1,
     RefreshTargetRule = 1,
@@ -10781,7 +11005,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 90002,
     CreatureId = 4010106,
     HitEnemy = {401020006},
-    HitOthers = T.RT_101,
+    HitOthers = T.RT_100,
     HitScene = T.RT_138,
     RefreshTargetParam = 0.1,
     RefreshTargetRule = 1,
@@ -10809,7 +11033,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 4010202,
     HitEnemy = T.RT_137,
     HitScene = T.RT_136,
-    ShapeInfo = T.RT_115,
+    ShapeInfo = T.RT_114,
     Speed = 25000,
     Tags = T.RT_16,
     TimeLife = 3
@@ -10821,7 +11045,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 4010203,
     HitEnemy = {401020008},
     HitScene = T.RT_138,
-    ShapeInfo = T.RT_115,
+    ShapeInfo = T.RT_114,
     Speed = 25000,
     Tags = T.RT_16,
     TimeLife = 3
@@ -10910,7 +11134,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 4200101,
     HitEnemy = {4200107},
     HitScene = {4200108},
-    ShapeInfo = T.RT_114,
+    ShapeInfo = T.RT_113,
     Speed = 8000,
     Tags = T.RT_16,
     TimeLife = 5
@@ -10921,15 +11145,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512902,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_263,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_265,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512903] = {
@@ -10938,15 +11162,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512903,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_265,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_267,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512904] = {
@@ -10955,15 +11179,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512904,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_266,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_268,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512905] = {
@@ -10972,15 +11196,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512905,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_267,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_269,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512906] = {
@@ -10989,15 +11213,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512906,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_268,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_270,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512907] = {
@@ -11006,15 +11230,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512907,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_269,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_271,
     Speed = 1800,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512908] = {
@@ -11033,15 +11257,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512928,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_279,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_281,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512929] = {
@@ -11050,15 +11274,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512929,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_280,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_282,
     Speed = 1500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.2,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1000
   },
   [8512931] = {
@@ -11067,15 +11291,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512931,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_263,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_265,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512932] = {
@@ -11084,15 +11308,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512932,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_266,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_268,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512933] = {
@@ -11101,15 +11325,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512933,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_265,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_267,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512934] = {
@@ -11118,15 +11342,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512934,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_272,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_274,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512935] = {
@@ -11135,15 +11359,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512935,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_273,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_275,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512936] = {
@@ -11152,15 +11376,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512936,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_274,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_276,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512937] = {
@@ -11169,15 +11393,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512937,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_275,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_277,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512938] = {
@@ -11186,15 +11410,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512938,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_276,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_278,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512939] = {
@@ -11203,15 +11427,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512939,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_277,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_279,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512940] = {
@@ -11220,15 +11444,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512940,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_268,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_270,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512941] = {
@@ -11237,15 +11461,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512941,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_269,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_271,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [8512942] = {
@@ -11254,15 +11478,15 @@ return ReadOnly("SkillCreature", {
     CreatureId = 8512942,
     DestroyWithCreator = 1,
     DirectionOnSocket = true,
-    HitEnemy = T.RT_281,
-    HitScene = T.RT_282,
-    ShapeInfo = T.RT_86,
-    SpawnSocket = T.RT_267,
+    HitEnemy = T.RT_283,
+    HitScene = T.RT_284,
+    ShapeInfo = T.RT_85,
+    SpawnSocket = T.RT_269,
     Speed = 2500,
     Tags = T.RT_2,
     TimeLife = 5,
     TraceDelay = 0.1,
-    TraceRange = T.RT_264,
+    TraceRange = T.RT_266,
     TraceSpeed = 1500
   },
   [10105102] = {
@@ -11368,11 +11592,11 @@ return ReadOnly("SkillCreature", {
   },
   [20135001] = {
     BoundCount = -1,
-    CreatureEffects = T.RT_96,
+    CreatureEffects = T.RT_95,
     CreatureId = 20135001,
     LoopExecuteSkillEffects = {
       Interval = 0.4,
-      SkillEffects = T.RT_96
+      SkillEffects = T.RT_95
     },
     SpawnSocket = T.RT_33,
     Speed = 1000,
@@ -11467,7 +11691,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 85200105,
     DestroyWithCreator = 1,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_319,
+    HitEnemy = T.RT_321,
     ShapeInfo = {
       BoxHeight = 1000,
       BoxLength = 700,
@@ -11476,7 +11700,7 @@ return ReadOnly("SkillCreature", {
     },
     Speed = 1,
     TimeLife = 10,
-    Vars = T.RT_320
+    Vars = T.RT_322
   },
   [85200106] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Aida/BP_Boss_Aida_Skill06Box02.BP_Boss_Aida_Skill06Box02",
@@ -11485,7 +11709,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 85200106,
     DestroyWithCreator = 1,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_319,
+    HitEnemy = T.RT_321,
     ShapeInfo = {
       BoxHeight = 500,
       BoxLength = 350,
@@ -11494,7 +11718,7 @@ return ReadOnly("SkillCreature", {
     },
     Speed = 1,
     TimeLife = 10,
-    Vars = T.RT_320
+    Vars = T.RT_322
   },
   [85200107] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Aida/BP_Boss_Aida_Skill06Box03.BP_Boss_Aida_Skill06Box03",
@@ -11503,7 +11727,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 85200107,
     DestroyWithCreator = 1,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_319,
+    HitEnemy = T.RT_321,
     ShapeInfo = {
       BoxHeight = 1000,
       BoxLength = 175,
@@ -11512,7 +11736,7 @@ return ReadOnly("SkillCreature", {
     },
     Speed = 1,
     TimeLife = 10,
-    Vars = T.RT_320
+    Vars = T.RT_322
   },
   [85200108] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Aida/BP_Boss_Aida_Skill06Box04.BP_Boss_Aida_Skill06Box04",
@@ -11521,7 +11745,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 85200108,
     DestroyWithCreator = 1,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_319,
+    HitEnemy = T.RT_321,
     ShapeInfo = {
       BoxHeight = 500,
       BoxLength = 500,
@@ -11530,7 +11754,7 @@ return ReadOnly("SkillCreature", {
     },
     Speed = 1,
     TimeLife = 10,
-    Vars = T.RT_320
+    Vars = T.RT_322
   },
   [85200109] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Aida/BP_Boss_Aida_Skill06Box05.BP_Boss_Aida_Skill06Box05",
@@ -11539,7 +11763,7 @@ return ReadOnly("SkillCreature", {
     CreatureId = 85200109,
     DestroyWithCreator = 1,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_319,
+    HitEnemy = T.RT_321,
     ShapeInfo = {
       BoxHeight = 250,
       BoxLength = 175,
@@ -11548,7 +11772,7 @@ return ReadOnly("SkillCreature", {
     },
     Speed = 1,
     TimeLife = 10,
-    Vars = T.RT_320
+    Vars = T.RT_322
   },
   [85200111] = {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Aida/BP_Boss_Aida_Skill07Train01.BP_Boss_Aida_Skill07Train01",
@@ -11587,8 +11811,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 85200113,
     DestroyWithCreator = 1,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_321,
-    ShapeInfo = T.RT_322,
+    HitEnemy = T.RT_323,
+    ShapeInfo = T.RT_324,
     Speed = 1,
     TimeLife = 10,
     Vars = {
@@ -11605,10 +11829,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 852001,
     CreatureId = 85200116,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_323,
-    HitScene = T.RT_324,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_325,
+    HitEnemy = T.RT_325,
+    HitScene = T.RT_326,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_327,
     Speed = 800,
     TimeLife = 10
   },
@@ -11619,10 +11843,10 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 852001,
     CreatureId = 85200117,
     DestroyWithCreator = 1,
-    HitEnemy = T.RT_323,
-    HitScene = T.RT_324,
-    ShapeInfo = T.RT_93,
-    SpawnSocket = T.RT_325,
+    HitEnemy = T.RT_325,
+    HitScene = T.RT_326,
+    ShapeInfo = T.RT_92,
+    SpawnSocket = T.RT_327,
     Speed = 800,
     TimeLife = 10,
     Vars = {ReverseAll = "true"}
@@ -11631,7 +11855,7 @@ return ReadOnly("SkillCreature", {
     BPPath = "/Game/BluePrints/Combat/SkillCreatures/Monster/Boss_Aida/BP_Boss_Aida_Sum01_Skill02Laser.BP_Boss_Aida_Sum01_Skill02Laser",
     CreatureId = 85200118,
     DestroyWithCreator = 1,
-    SpawnSocket = T.RT_314,
+    SpawnSocket = T.RT_316,
     TimeLife = 10
   },
   [85200119] = {
@@ -11724,8 +11948,8 @@ return ReadOnly("SkillCreature", {
     CreatureId = 85200125,
     DestroyWithCreator = 1,
     FixedMoveRotation = true,
-    HitEnemy = T.RT_321,
-    ShapeInfo = T.RT_322,
+    HitEnemy = T.RT_323,
+    ShapeInfo = T.RT_324,
     Speed = 1,
     TimeLife = 10,
     Vars = {
@@ -11767,7 +11991,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 10106102,
     CreatureId = 500000301,
     HitEnemy = T.RT_157,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = {
       EffectCreatureId = 5000303,
       SpawnSocket = "Root",
@@ -11782,7 +12006,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 10106102,
     CreatureId = 500000302,
     HitEnemy = T.RT_157,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = {
       EffectCreatureId = 5000304,
       SpawnSocket = "Root",
@@ -11797,7 +12021,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 10106102,
     CreatureId = 500000303,
     HitEnemy = T.RT_157,
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     SpawnSocket = {
       EffectCreatureId = 5000305,
       SpawnSocket = "Root",
@@ -11813,7 +12037,7 @@ return ReadOnly("SkillCreature", {
     BulletFXID = 500000305,
     CreatureId = 500000305,
     HitEnemy = {500000306},
-    ShapeInfo = T.RT_93,
+    ShapeInfo = T.RT_92,
     Speed = 2000,
     Tags = T.RT_7,
     TimeLife = 8
@@ -11887,6 +12111,7 @@ return ReadOnly("SkillCreature", {
     SpawnSocket = T.RT_1,
     Speed = 0,
     Tags = T.RT_7,
-    TimeLife = 5
+    TimeLife = 5,
+    Vars = {TotalTime = 5}
   }
 })

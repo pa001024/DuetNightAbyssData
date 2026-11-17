@@ -14,6 +14,9 @@ function M:Update(Idx, Info, PlatformDeviceName)
     self:PlayAnimation(self.Lock)
   end
   self.Text_SubTab:SetText(Info.Text)
+  if self.Reddot_Star and Info.ShowStar ~= nil then
+    self.Reddot_Star:SetVisibility(Info.ShowStar and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+  end
   if self.Reddot then
     self:SetReddot(Info.IsNew, Info.ShowRedDot)
   end

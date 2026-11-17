@@ -61,5 +61,19 @@ return ReadOnly("PermanentTreasureHunt", {
     SeasonStartDate = LocalTimeProxy(1792454400),
     SeasonTicket = 6000007,
     SeasonTicketShopId = 10012137
+  },
+  [180] = {
+    Season = 180,
+    SeasonAvailableDate = LocalTimeProxy(1799658000),
+    SeasonBackpackId = T.RT_1,
+    SeasonCurrency = 6000006,
+    SeasonDungeonId = T.RT_2,
+    SeasonEndDate = LocalTimeProxy(1799701200),
+    SeasonEventId = 103039,
+    SeasonLimitTaskId = {1030390, 1030391},
+    SeasonShop = 119,
+    SeasonStartDate = LocalTimeProxy(1796083200),
+    SeasonTicket = 6000007,
+    SeasonTicketShopId = 10012137
   }
 })

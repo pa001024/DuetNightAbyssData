@@ -280,6 +280,85 @@ return ReadOnly("HyperWeaponCardLevel", {
       WeaponId = 10399
     }
   },
+  [10699] = {
+    [1] = {
+      CollectRewardExp = 200,
+      ResourceId = {
+        [1] = 15008,
+        [2] = 202,
+        [3] = 15026,
+        [4] = 15027
+      },
+      ResourceNum = T.RT_1,
+      UnlockCondition = 443001,
+      UnlockConditionDes = "UI_HyperWeapon_ForgeLevel1",
+      WeaponCardLevel = 1,
+      WeaponId = 10699
+    },
+    [2] = {
+      CollectRewardExp = 200,
+      ResourceId = {
+        [1] = 15008,
+        [2] = 15032,
+        [3] = 20027,
+        [4] = 15026,
+        [5] = 15027
+      },
+      ResourceNum = T.RT_2,
+      UnlockCondition = 443002,
+      UnlockConditionDes = "UI_HyperWeapon_ForgeLevel2",
+      WeaponCardLevel = 2,
+      WeaponId = 10699
+    },
+    [3] = {
+      CollectRewardExp = 200,
+      ResourceId = {
+        [1] = 15008,
+        [2] = 15032,
+        [3] = 15037,
+        [4] = 202,
+        [5] = 15026,
+        [6] = 15027
+      },
+      ResourceNum = T.RT_3,
+      UnlockCondition = 443003,
+      UnlockConditionDes = "UI_HyperWeapon_ForgeLevel3",
+      WeaponCardLevel = 3,
+      WeaponId = 10699
+    },
+    [4] = {
+      CollectRewardExp = 200,
+      ResourceId = {
+        [1] = 15008,
+        [2] = 15032,
+        [3] = 15037,
+        [4] = 20027,
+        [5] = 15026,
+        [6] = 15027
+      },
+      ResourceNum = T.RT_4,
+      UnlockCondition = 443004,
+      UnlockConditionDes = "UI_HyperWeapon_ForgeLevel4",
+      WeaponCardLevel = 4,
+      WeaponId = 10699
+    },
+    [5] = {
+      CollectRewardExp = 200,
+      ResourceId = {
+        [1] = 15008,
+        [2] = 15032,
+        [3] = 15037,
+        [4] = 1006,
+        [5] = 15026,
+        [6] = 15027
+      },
+      ResourceNum = T.RT_5,
+      UnlockCondition = 443005,
+      UnlockConditionDes = "UI_HyperWeapon_ForgeLevel5",
+      WeaponCardLevel = 5,
+      WeaponId = 10699
+    }
+  },
   [20298] = {
     [1] = {
       CollectRewardExp = 200,

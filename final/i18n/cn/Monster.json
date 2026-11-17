@@ -215,6 +215,26 @@
     ]
   },
   {
+    "id": 6001702,
+    "n": "霹雳·凛霜 疾冲秽兽",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 32,
+    "def": 300,
+    "hp": 5000,
+    "tn": 600,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder.Double",
+      "Mon.Strong.Frozen.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 6002001,
     "n": "游击秽兽",
     "f": 1,
@@ -394,6 +414,26 @@
     ]
   },
   {
+    "id": 6002702,
+    "n": "霜狱·王权 游击秽兽",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 5000,
+    "tn": 600,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb.Double",
+      "Mon.Strong.Empower.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 6003001,
     "n": "飘浮秽兽",
     "f": 1,
@@ -456,7 +496,8 @@
     "tags": [
       "Mon.Gr",
       "Mon.Melee",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -471,7 +512,8 @@
     "tags": [
       "Mon.Gr",
       "Mon.Melee",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -638,7 +680,8 @@
     "tags": [
       "Mon.Gr",
       "Mon.Melee",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -1045,7 +1088,8 @@
       "Mon.Gr",
       "Mon.Melee",
       "Mon.Attribute.Fire",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -1082,7 +1126,8 @@
       "Mon.Gr",
       "Mon.Melee",
       "Mon.Attribute.Fire",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2256,7 +2301,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2310,7 +2356,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2470,7 +2517,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2570,7 +2618,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2823,7 +2872,8 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E",
-      "Mon.Attribute.Thunder"
+      "Mon.Attribute.Thunder",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2840,7 +2890,8 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E",
-      "Mon.Attribute.Thunder"
+      "Mon.Attribute.Thunder",
+      "Mon.Advanced"
     ]
   },
   {
@@ -3030,6 +3081,27 @@
     ]
   },
   {
+    "id": 7018702,
+    "n": "舍身·残火 钢拳铁卫",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 32,
+    "def": 300,
+    "es": 5000,
+    "hp": 2500,
+    "tn": 150,
+    "icon": "JT_Tiequan",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze.Double",
+      "Mon.Strong.Reflect.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 7019001,
     "n": "红衫铁卫",
     "f": 2,
@@ -3102,6 +3174,27 @@
       "Mon.Strong.Frozen.Double",
       "Mon.Reward.B",
       "Mon.Elite",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
+    "id": 7019702,
+    "n": "转雷·霹雳 红衫铁卫",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 32,
+    "def": 300,
+    "es": 5000,
+    "hp": 2500,
+    "tn": 150,
+    "icon": "JT_Hongshan",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser.Double",
+      "Mon.Strong.Thunder.Double",
       "Mon.Strong.Double"
     ]
   },
@@ -3446,6 +3539,27 @@
     ]
   },
   {
+    "id": 8002705,
+    "n": "爆破·复仇 蒙恩的先锋",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 32,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 150,
+    "icon": "Jh_Xianfeng",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst.Double",
+      "Mon.Strong.Revenge.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 8003001,
     "n": "蒙恩的神甫",
     "f": 4,
@@ -3634,6 +3748,27 @@
     ]
   },
   {
+    "id": 8003705,
+    "n": "舍身·凛霜 蒙恩的神甫",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 20,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 150,
+    "icon": "Jh_Shenfu",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze.Double",
+      "Mon.Strong.Frozen.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 8004001,
     "n": "梦徊烛台",
     "f": 4,
@@ -3642,7 +3777,7 @@
     "es": 82,
     "hp": 14,
     "tn": 150,
-    "icon": "Empty",
+    "icon": "Jh_Zhutai",
     "tags": [
       "Mon.Jh",
       "Mon.Ranged",
@@ -3658,7 +3793,7 @@
     "es": 82,
     "hp": 14,
     "tn": 150,
-    "icon": "Empty",
+    "icon": "Jh_Shiji",
     "tags": [
       "Mon.Jh",
       "Mon.Melee",
@@ -3785,6 +3920,20 @@
     "def": 300,
     "hp": 240000,
     "tn": 2000,
+    "icon": "Boss_00_Xibi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8500802,
+    "n": "西比尔",
+    "t": "Boss",
+    "atk": 15,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
     "icon": "Boss_00_Xibi",
     "tags": [
       "Mon.Boss",
@@ -4003,6 +4152,20 @@
     ]
   },
   {
+    "id": 8502802,
+    "n": "羽化者",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_01_Saiqi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
     "id": 8503001,
     "n": "嗜晶者",
     "t": "Boss",
@@ -4188,6 +4351,20 @@
     ]
   },
   {
+    "id": 8505802,
+    "n": "“炼火的典狱长”",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_05_Lianhuo",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
     "id": 8509001,
     "n": "？？？",
     "t": "Boss",
@@ -4307,6 +4484,20 @@
     "def": 300,
     "hp": 60000,
     "tn": 6000,
+    "icon": "Boss_Tuosi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8509802,
+    "n": "神秘怪物",
+    "t": "Boss",
+    "atk": 15,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
     "icon": "Boss_Tuosi",
     "tags": [
       "Mon.Boss",
@@ -4510,6 +4701,20 @@
     ]
   },
   {
+    "id": 8512802,
+    "n": "“雪国的野兽”",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_Linen",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
     "id": 8513001,
     "n": "蒙恩的苦修士",
     "t": "Boss",
@@ -4598,14 +4803,29 @@
     "n": "转雷 蒙恩的苦修士",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 2000,
     "icon": "Boss_Kuxiu",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.ThunderLaser"
+    ]
+  },
+  {
+    "id": 8513702,
+    "n": "王权 蒙恩的苦修士",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 2000,
+    "icon": "Boss_Kuxiu",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Empower"
     ]
   },
   {
@@ -4726,14 +4946,29 @@
     "n": "霹雳 蒙恩的审判官",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 4500,
     "icon": "Boss_Shenpan",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Thunder"
+    ]
+  },
+  {
+    "id": 8514702,
+    "n": "凛霜 蒙恩的审判官",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 4500,
+    "icon": "Boss_Shenpan",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Frozen"
     ]
   },
   {
@@ -4871,14 +5106,29 @@
     "n": "转雷 帝皇怒号",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 1000,
     "icon": "Boss16_Fuer",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.ThunderLaser"
+    ]
+  },
+  {
+    "id": 8516702,
+    "n": "守护 帝皇怒号",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 1000,
+    "icon": "Boss16_Fuer",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Shield"
     ]
   },
   {
@@ -4928,14 +5178,29 @@
     "n": "霹雳 巨阙",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 3000,
     "icon": "Boss_Juque",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Thunder"
+    ]
+  },
+  {
+    "id": 8518702,
+    "n": "残火 巨阙",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 3000,
+    "icon": "Boss_Juque",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Reflect"
     ]
   },
   {
@@ -5014,6 +5279,20 @@
     "def": 300,
     "hp": 60000,
     "tn": 6000,
+    "icon": "Boss20_Aida",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8520802,
+    "n": "「审判」兔妈妈",
+    "t": "Boss",
+    "atk": 25,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
     "icon": "Boss20_Aida",
     "tags": [
       "Mon.Boss",
@@ -5223,14 +5502,29 @@
     "n": "凛霜 蜕生者",
     "t": "Boss",
     "atk": 60,
-    "def": 300,
-    "hp": 225000,
+    "def": 900,
+    "hp": 54000,
     "tn": 4500,
     "icon": "HX_Tuisheng",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Frozen"
+    ]
+  },
+  {
+    "id": 8522702,
+    "n": "枯萎 蜕生者",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 4500,
+    "icon": "HX_Tuisheng",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Fade"
     ]
   },
   {
@@ -5253,8 +5547,8 @@
     "n": "枯萎 蒙恩的圣骑士",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 2000,
     "icon": "Boss23_Jishi",
     "tags": [
@@ -5265,8 +5559,24 @@
     ]
   },
   {
+    "id": 8523702,
+    "n": "复仇 蒙恩的圣骑士",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 2000,
+    "icon": "Boss23_Jishi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Corp",
+      "Mon.Strong.Revenge"
+    ]
+  },
+  {
     "id": 8524001,
-    "n": "恒梦咏叹调【远期待包装】",
+    "n": "恒梦咏叹调",
     "t": "Boss",
     "atk": 24,
     "def": 0,
@@ -5280,13 +5590,13 @@
   },
   {
     "id": 8525001,
-    "n": "伊黛【远期待包装】",
+    "n": "伊黛",
     "t": "Boss",
     "atk": 200,
     "def": 300,
     "hp": 4500,
     "tn": 6000,
-    "icon": "Boss_Linen",
+    "icon": "Empty",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
@@ -5304,6 +5614,21 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8528001,
+    "n": "Mon_Name_8528001",
+    "t": "Boss",
+    "atk": 30,
+    "def": 160,
+    "hp": 6000,
+    "tn": 6000,
+    "icon": "Empty",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.IgnoreSeekEnemy"
     ]
   },
   {
@@ -5533,6 +5858,27 @@
       "Mon.Strong.Burst.Double",
       "Mon.Reward.B",
       "Mon.Elite",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
+    "id": 9001703,
+    "n": "凛霜·王权 野蜂利刃",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 32,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 600,
+    "icon": "SQ_Yinxie",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen.Double",
+      "Mon.Strong.Empower.Double",
       "Mon.Strong.Double"
     ]
   },
@@ -5781,6 +6127,27 @@
       "Mon.Strong.Frozen.Double",
       "Mon.Reward.B",
       "Mon.Elite",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
+    "id": 9002703,
+    "n": "守护·蚀甲 野蜂暗箭",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 600,
+    "icon": "SQ_Dufeng",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield.Double",
+      "Mon.Strong.Shred.Double",
       "Mon.Strong.Double"
     ]
   },

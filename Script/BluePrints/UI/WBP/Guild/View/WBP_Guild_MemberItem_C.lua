@@ -33,7 +33,19 @@ function M:Construct()
   self:RefreshOpInfoByInputDevice()
 end
 
+function M:_CancelCardGuildInfoRequest()
+  self._CardGuildRequestId = (self._CardGuildRequestId or 0) + 1
+  self._CardGuildRequestUid = nil
+  self._CardGuildRequestContent = nil
+  self._CardGuildRequestAvatar = nil
+  self.WaitCardGuildInfo = nil
+  self.WaitGuildId = nil
+  self.CardGuildFullInfo = nil
+  self.CardGuildChatOpen = nil
+end
+
 function M:Destruct()
+  self:_CancelCardGuildInfoRequest()
   self.Head_Anchor.OnMenuOpenChanged:Remove(self, self.HeadMenuOpenChanged)
   self.Btn_Dismiss.MenuAnchor.OnMenuOpenChanged:Remove(self, self.OnDismissMenuOpenChanged)
   self.Button_Funtion:UnBindEventOnClicked(self, self.OnClickBtnFucntion)
@@ -77,6 +89,11 @@ function M:HandleChatBtnClick()
 end
 
 function M:OnListItemObjectSet(Content)
+  local OldUid = self.Info and tonumber(self.Info.Uid)
+  local NewUid = Content.Info and tonumber(Content.Info.Uid)
+  if self.Content ~= Content or OldUid ~= NewUid or self.WaitCardGuildInfo and self._CardGuildRequestUid ~= NewUid then
+    self:_CancelCardGuildInfoRequest()
+  end
   self.Main:SetRenderOpacity(0)
   self.Content = Content
   Content.SelfWidget = self
@@ -370,53 +387,88 @@ function M:WaitCardGuildInfoCallback()
   end
   self.WaitCardGuildInfo = self.WaitCardGuildInfo - 1
   if 0 == self.WaitCardGuildInfo then
+    local MenuGuildInfo
     if self.CardGuildFullInfo then
-      self.CardGuildFullInfo.CardGuildChatOpen = self.CardGuildChatOpen
+      MenuGuildInfo = {}
+      for Key, Value in pairs(self.CardGuildFullInfo) do
+        MenuGuildInfo[Key] = Value
+      end
+      setmetatable(MenuGuildInfo, getmetatable(self.CardGuildFullInfo))
+      MenuGuildInfo.CardGuildChatOpen = self.CardGuildChatOpen
     end
-    self.Head_Friend:SetGuildFullInfo(self.CardGuildFullInfo)
+    self:_CancelCardGuildInfoRequest()
+    self.Head_Friend:SetGuildFullInfo(MenuGuildInfo)
     self.Head_Anchor:Open(true)
-    self.CardGuildFullInfo = nil
-    self.CardGuildChatOpen = nil
-    self.WaitCardGuildInfo = nil
   end
 end
 
 function M:GetCardGuildInfo(GuildId, Uid)
-  self.WaitCardGuildInfo = 2
-  self.CardGuildFullInfo = nil
-  self.WaitGuildId = nil
   local Avatar = ChatController:GetAvatar()
-  self.Content.Parent.IsOpeningHeadAnchor = true
+  local TargetUid = tonumber(Uid)
+  if not (Avatar and TargetUid) or TargetUid <= 0 then
+    return
+  end
+  self:_CancelCardGuildInfoRequest()
+  local RequestId, Content = self._CardGuildRequestId, self.Content
+  self._CardGuildRequestUid = TargetUid
+  self._CardGuildRequestContent = Content
+  self._CardGuildRequestAvatar = Avatar
+  self.WaitCardGuildInfo = 2
+  self._CardGuildInfoReady = false
+  self._CardGuildChatReady = false
+  
+  local function IsCurrentRequest()
+    return IsValid(self) and self._CardGuildRequestId == RequestId and self.Content == Content and self.Info and tonumber(self.Info.Uid) == TargetUid and ChatController:GetAvatar() == Avatar and self.WaitCardGuildInfo ~= nil
+  end
+  
   Avatar:QueryGuildMemberInfo(function(Ret, MemberInfos)
+    if not IsCurrentRequest() then
+      return
+    end
     if Ret ~= ErrorCode.RET_SUCCESS then
+      self:_CancelCardGuildInfoRequest()
       return
     end
-    if not IsValid(self) then
+    local Info = type(MemberInfos) == "table" and (MemberInfos[TargetUid] or MemberInfos[tostring(TargetUid)])
+    local TargetGuildId = type(Info) == "table" and tonumber(Info.GuildId)
+    if not TargetGuildId or TargetGuildId < 0 then
+      self:_CancelCardGuildInfoRequest()
       return
     end
-    local Info = MemberInfos[Uid]
-    if Info.GuildId and 0 ~= Info.GuildId then
-      self.WaitGuildId = Info.GuildId
-      if Info.GuildId == GuildController:GetAvatar().GuildId then
-        self:OnGetGuildFullInfo(GuildController:GetModel():GetCurrGuild())
+    if TargetGuildId > 0 then
+      local CurrGuild = GuildController:GetModel():GetCurrGuild()
+      if TargetGuildId == tonumber(Avatar.GuildId) and CurrGuild and tonumber(CurrGuild.GuildId) == TargetGuildId then
+        self:OnGetGuildFullInfo(CurrGuild)
       else
-        GuildController:SendGetGuildInfo(Info.GuildId)
+        self.WaitGuildId = TargetGuildId
+        GuildController:SendGetGuildInfo(TargetGuildId)
       end
-      Avatar:QueryGuildChatOpen(function(Ret, IsOpen)
-        if Ret ~= ErrorCode.RET_SUCCESS then
+      Avatar:QueryGuildChatOpen(function(ChatRet, IsOpen)
+        if not IsCurrentRequest() or self._CardGuildChatReady then
           return
         end
+        if ChatRet ~= ErrorCode.RET_SUCCESS then
+          self:_CancelCardGuildInfoRequest()
+          return
+        end
+        self._CardGuildChatReady = true
         self.CardGuildChatOpen = IsOpen
         self:WaitCardGuildInfoCallback()
-      end, Info.Uid)
+      end, TargetUid, true)
     else
-      self:WaitCardGuildInfoCallback()
+      self:OnGetGuildFullInfo(nil)
+      self._CardGuildChatReady = true
       self:WaitCardGuildInfoCallback()
     end
-  end, {Uid})
+  end, {TargetUid}, true)
 end
 
 function M:OnGetGuildFullInfo(Info)
+  if not (self.WaitCardGuildInfo and not self._CardGuildInfoReady and self.Content == self._CardGuildRequestContent and self.Info) or tonumber(self.Info.Uid) ~= self._CardGuildRequestUid or ChatController:GetAvatar() ~= self._CardGuildRequestAvatar then
+    return
+  end
+  self._CardGuildInfoReady = true
+  self.WaitGuildId = nil
   self.CardGuildFullInfo = Info
   self:WaitCardGuildInfoCallback()
 end

@@ -10,6 +10,7 @@ Resource.__Props__ = {
   Status = prop.prop("Int", "client save", 0),
   WeaponUuid = prop.prop("ObjId", "client save"),
   MountId = prop.prop("Int", "client save"),
+  DNASeasonId = prop.prop("Int", "client save"),
   ResourceName = prop.getter("Data", "ResourceName"),
   Type = prop.getter("Data", "Type"),
   ResourceSType = prop.getter("Data", "ResourceSType"),

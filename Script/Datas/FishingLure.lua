@@ -38,5 +38,13 @@ return ReadOnly("FishingLure", {
     ItemId = 801004,
     Param = 1,
     ResourceId = 5210400
+  },
+  [105] = {
+    FishingLureId = 105,
+    FishingLureSort = 5,
+    FishingLureType = 2,
+    Function = "GuaranteedAutoCatch",
+    ItemId = 801009,
+    ResourceId = 5210500
   }
 })

@@ -14,7 +14,8 @@ return ReadOnly("CombatVersionControl", {
       14,
       15,
       16,
-      17
+      17,
+      18
     },
     Id = 1
   }

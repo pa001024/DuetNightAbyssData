@@ -350,5 +350,40 @@
     "desc": "アイコンフレームに使用できる。",
     "icon": "T_Head_Frame49",
     "access": "イベントで入手"
+  },
+  {
+    "id": 10054,
+    "name": "螺旋の迷境",
+    "desc": "UI_HeadFrame_Des_10054",
+    "icon": "",
+    "access": "螺旋の迷境ランキング報酬を獲得"
+  },
+  {
+    "id": 10055,
+    "name": "九尾の狐・花影",
+    "desc": "アイコンフレームに使用できる。",
+    "icon": "T_Head_Frame50",
+    "access": "イベントで入手"
+  },
+  {
+    "id": 10056,
+    "name": "九尾の狐・狐火",
+    "desc": "アイコンフレームに使用できる。",
+    "icon": "T_Head_Frame51",
+    "access": "イベントで入手"
+  },
+  {
+    "id": 10057,
+    "name": "カーチャ・スターライト",
+    "desc": "アイコンフレームに使用できる。",
+    "icon": "T_Head_Frame52",
+    "access": "月間オーダーで獲得可能"
+  },
+  {
+    "id": 10058,
+    "name": "UI_HeadFrame_Name_10058",
+    "desc": "アイコンフレームに使用できる。",
+    "icon": "T_Head_Frame54",
+    "access": "月間オーダーで獲得可能"
   }
 ]

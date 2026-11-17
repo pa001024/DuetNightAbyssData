@@ -20,18 +20,25 @@ UIUtils.Handle = UIUtils.Handled
 UIUtils.Unhandled = UE4.UWidgetBlueprintLibrary.Unhandled()
 
 function UIUtils.ShowGotItemTipsUI(TableTypeName, ItemId, ItemCount, AdditionalParam)
-  local ItemData = DataMgr[TableTypeName][ItemId]
-  if not ItemData or not ItemData.Icon then
-    return
+  local IsRandomEquip = "RandomEquip" == TableTypeName
+  local DropInstance = AdditionalParam and AdditionalParam.DropInstance
+  local ItemData
+  if IsRandomEquip then
+    ItemData = {Icon = true}
+  else
+    ItemData = DataMgr[TableTypeName][ItemId]
+    if not ItemData or not ItemData.Icon then
+      return
+    end
   end
   if "Drop" ~= TableTypeName then
-    ItemUtils.TrySendTaskbarReward(TableTypeName, ItemId, ItemCount)
+    ItemUtils.TrySendTaskbarReward(TableTypeName, ItemId, ItemCount, AdditionalParam)
   end
   local GameInstance = GWorld.GameInstance
   local Player = UGameplayStatics.GetPlayerCharacter(GameInstance, 0)
   local UIManager = GameInstance:GetGameUIManager()
   local PickUpCache = EMCache:Get("PickUp", true) or {}
-  local IsSpecialReward = false
+  local IsSpecialReward = IsRandomEquip
   if "Pet" == TableTypeName then
     IsSpecialReward = true
   end
@@ -46,6 +53,10 @@ function UIUtils.ShowGotItemTipsUI(TableTypeName, ItemId, ItemCount, AdditionalP
     end
     local PickUpUI
     local bNew = nil == PickUpCache[TableTypeName] or nil == PickUpCache[TableTypeName][ItemId]
+    local QueueKey = ItemId
+    if IsRandomEquip and DropInstance and DropInstance.UniqueId then
+      QueueKey = DropInstance.UniqueId
+    end
     if bNew or IsSpecialReward then
       if BattleMain.Pos_SpecialDrops and not BattleMain.Pos_SpecialDrops:HasAnyChildren() then
         PickUpUI = UIManager:_CreateWidgetNew("BattleSpecialDrops")
@@ -54,20 +65,31 @@ function UIUtils.ShowGotItemTipsUI(TableTypeName, ItemId, ItemCount, AdditionalP
         PickUpUI = BattleMain.Pos_SpecialDrops:GetChildAt(0)
       end
       if PickUpUI then
-        if PickUpUI.bShowing and "Pet" ~= PickUpUI.ItemType and PickUpUI.ItemType == TableTypeName and PickUpUI.ItemId == ItemId then
+        local bSameItem = PickUpUI.ItemType == TableTypeName and PickUpUI.ItemId == ItemId
+        if IsRandomEquip then
+          bSameItem = bSameItem and PickUpUI.RandomEquipUniqueId == QueueKey
+        end
+        if PickUpUI.bShowing and "Pet" ~= PickUpUI.ItemType and bSameItem then
           PickUpUI.ItemCount = PickUpUI.ItemCount + ItemCount
           PickUpUI.Text_Num:SetText(PickUpUI.ItemCount)
           return
         end
-        if PickUpUI.ItemDataInfoDict[TableTypeName] and PickUpUI.ItemDataInfoDict[TableTypeName][ItemId] and not PickUpUI.ItemDataInfoDict[TableTypeName][ItemId].IsNew then
-          PickUpUI.ItemDataInfoDict[TableTypeName][ItemId].ItemCount = PickUpUI.ItemDataInfoDict[TableTypeName][ItemId].ItemCount + ItemCount
+        local ItemInfoDict = PickUpUI.ItemDataInfoDict[TableTypeName]
+        local CachedInfo = ItemInfoDict and ItemInfoDict[QueueKey]
+        if CachedInfo and not CachedInfo.IsNew then
+          CachedInfo.ItemCount = CachedInfo.ItemCount + ItemCount
         else
-          PickUpUI.UITopTipsList:PushBack({ItemId = ItemId, ItemType = TableTypeName})
-          if not PickUpUI.ItemDataInfoDict[TableTypeName] then
-            PickUpUI.ItemDataInfoDict[TableTypeName] = {}
+          PickUpUI.UITopTipsList:PushBack({
+            ItemId = ItemId,
+            ItemType = TableTypeName,
+            Key = QueueKey
+          })
+          if not ItemInfoDict then
+            ItemInfoDict = {}
+            PickUpUI.ItemDataInfoDict[TableTypeName] = ItemInfoDict
           end
-          if not PickUpUI.ItemDataInfoDict[TableTypeName][ItemId] then
-            PickUpUI.ItemDataInfoDict[TableTypeName][ItemId] = {
+          if not ItemInfoDict[QueueKey] then
+            ItemInfoDict[QueueKey] = {
               ItemId = ItemId,
               ItemType = TableTypeName,
               ItemCount = ItemCount,
@@ -84,7 +106,9 @@ function UIUtils.ShowGotItemTipsUI(TableTypeName, ItemId, ItemCount, AdditionalP
         PickUpCache[TableTypeName][ItemId] = 1
         EMCache:Set("PickUp", PickUpCache, true)
       end
-      PickUpUI:PopSpecialDropQueue()
+      if PickUpUI then
+        PickUpUI:PopSpecialDropQueue()
+      end
     end
     if not IsSpecialReward and not bNew then
       BattleMain:SetSubSystemVisibility("Pos_Drops", ESlateVisibility.SelfHitTestInvisible)
@@ -1735,7 +1759,7 @@ function UIUtils.CanApplyWeaponSkin(WeaponId, SkinApplicationType)
   return false
 end
 
-function UIUtils.ShowDungeonRewardUI(Rewards, Reason, TableTypeName)
+function UIUtils.ShowDungeonRewardUI(Rewards, Reason, TableTypeName, AdditionalParam)
   if not Rewards then
     return
   end
@@ -1747,7 +1771,8 @@ function UIUtils.ShowDungeonRewardUI(Rewards, Reason, TableTypeName)
     table.insert(GWorld.GameInstance.CacheShowRewardUIParams, {
       Rewards,
       Reason,
-      TableTypeName
+      TableTypeName,
+      AdditionalParam
     })
     return
   end
@@ -1755,7 +1780,7 @@ function UIUtils.ShowDungeonRewardUI(Rewards, Reason, TableTypeName)
     if "table" == type(Count) then
       Count = RewardBox:GetCount(Count)
     end
-    UIUtils.ShowGotItemTipsUI(TableTypeName, ItemId, Count)
+    UIUtils.ShowGotItemTipsUI(TableTypeName, ItemId, Count, AdditionalParam)
   end
 end
 
@@ -1763,6 +1788,17 @@ function UIUtils.OnGetRewardShowUI(Rewards, Reason)
   UIUtils.ShowDungeonRewardUI(Rewards.Resources, Reason, "Resource")
   UIUtils.ShowDungeonRewardUI(Rewards.Weapons, Reason, "Weapon")
   UIUtils.ShowDungeonRewardUI(Rewards.Mods, Reason, "Mod")
+  if Reason == CommonConst.RewardReason.PickUp then
+    for _, DropInstance in pairs(Rewards.DropInstances or {}) do
+      local EquipData = DropInstance.Data
+      if DropInstance.AlreadyPickUp and EquipData and EquipData.EquipGenerateGroupId then
+        local RandomEquips = {
+          [EquipData.EquipGenerateGroupId] = 1
+        }
+        UIUtils.ShowDungeonRewardUI(RandomEquips, Reason, "RandomEquip", {DropInstance = DropInstance})
+      end
+    end
+  end
 end
 
 function UIUtils.GenRougeBlessingDesc(BlessingId, ModLevel, ComparedGradeLevel)

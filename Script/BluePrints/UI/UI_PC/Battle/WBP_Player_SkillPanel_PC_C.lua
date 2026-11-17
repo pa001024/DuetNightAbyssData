@@ -166,13 +166,14 @@ function WBP_Player_SkillPanel_PC_C:InitVariable(OwnerPlayer)
   self.OwnerPlayer = OwnerPlayer
   local Avatar = GWorld:GetAvatar()
   local KeySkill1Name, KeySkill2Name, KeySkill3Name, KeyFireName, KeyDownName, KeyMountFlyName = "", "", "", "", "", "", ""
-  if Avatar and Avatar.ActionMapping ~= nil then
-    KeySkill1Name = Avatar.ActionMapping.Skill1 or DataMgr.KeyBoardMap.Skill1.Key
-    KeySkill2Name = Avatar.ActionMapping.Skill2 or DataMgr.KeyBoardMap.Skill2.Key
-    KeySkill3Name = Avatar.ActionMapping.Skill3 or DataMgr.KeyBoardMap.Skill3.Key
-    KeyFireName = Avatar.ActionMapping.Fire or DataMgr.KeyBoardMap.Fire.Key
-    KeyDownName = Avatar.ActionMapping.Slide or DataMgr.KeyBoardMap.Slide.Key
-    KeyMountFlyName = Avatar.ActionMapping.Jump or DataMgr.KeyBoardMap.Jump.Key
+  if Avatar then
+    local KeyMapping = Avatar:GetCurrentKeyMapping()
+    KeySkill1Name = KeyMapping.Skill1 or DataMgr.KeyBoardMap.Skill1.Key
+    KeySkill2Name = KeyMapping.Skill2 or DataMgr.KeyBoardMap.Skill2.Key
+    KeySkill3Name = KeyMapping.Skill3 or DataMgr.KeyBoardMap.Skill3.Key
+    KeyFireName = KeyMapping.Fire or DataMgr.KeyBoardMap.Fire.Key
+    KeyDownName = KeyMapping.Slide or DataMgr.KeyBoardMap.Slide.Key
+    KeyMountFlyName = KeyMapping.Jump or DataMgr.KeyBoardMap.Jump.Key
   else
     KeySkill1Name = DataMgr.KeyBoardMap.Skill1.Key
     KeySkill2Name = DataMgr.KeyBoardMap.Skill2.Key

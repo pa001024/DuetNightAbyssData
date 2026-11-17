@@ -1335,6 +1335,11 @@ return {
       UnitType = "Mechanism",
       UnitId = 1
     },
+    ["351192127"] = {
+      CreatorId = 351192127,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
     ["1190909"] = {
       CreatorId = 1190909,
       UnitType = "Mechanism",
@@ -1985,10 +1990,30 @@ return {
       UnitType = "Npc",
       UnitId = 700104
     },
+    ["351192122"] = {
+      CreatorId = 351192122,
+      UnitType = "Npc",
+      UnitId = 260030
+    },
+    ["351192125"] = {
+      CreatorId = 351192125,
+      UnitType = "Npc",
+      UnitId = 260030
+    },
     ["351192110"] = {
       CreatorId = 351192110,
       UnitType = "Npc",
       UnitId = 260030
+    },
+    ["351192123"] = {
+      CreatorId = 351192123,
+      UnitType = "Npc",
+      UnitId = 260031
+    },
+    ["351192126"] = {
+      CreatorId = 351192126,
+      UnitType = "Npc",
+      UnitId = 260031
     },
     ["351192111"] = {
       CreatorId = 351192111,
@@ -2044,6 +2069,16 @@ return {
       CreatorId = 1191259,
       UnitType = "Npc",
       UnitId = 700232
+    },
+    ["351192121"] = {
+      CreatorId = 351192121,
+      UnitType = "Npc",
+      UnitId = 260022
+    },
+    ["351192124"] = {
+      CreatorId = 351192124,
+      UnitType = "Npc",
+      UnitId = 260022
     },
     ["351192109"] = {
       CreatorId = 351192109,
@@ -2235,40 +2270,15 @@ return {
       UnitType = "Npc",
       UnitId = 220028
     },
-    ["351192121"] = {
-      CreatorId = 351192121,
+    ["331192128"] = {
+      CreatorId = 331192128,
       UnitType = "Npc",
-      UnitId = 260022
+      UnitId = 250037
     },
-    ["351192122"] = {
-      CreatorId = 351192122,
-      UnitType = "Npc",
-      UnitId = 260030
-    },
-    ["351192123"] = {
-      CreatorId = 351192123,
-      UnitType = "Npc",
-      UnitId = 260031
-    },
-    ["351192124"] = {
-      CreatorId = 351192124,
-      UnitType = "Npc",
-      UnitId = 260022
-    },
-    ["351192125"] = {
-      CreatorId = 351192125,
-      UnitType = "Npc",
-      UnitId = 260030
-    },
-    ["351192126"] = {
-      CreatorId = 351192126,
-      UnitType = "Npc",
-      UnitId = 260031
-    },
-    ["351192127"] = {
-      CreatorId = 351192127,
+    ["1192129"] = {
+      CreatorId = 1192129,
       UnitType = "Mechanism",
-      UnitId = 1
+      UnitId = 190121
     },
     ["1190678"] = {
       CreatorId = 1190678,
@@ -4429,6 +4439,16 @@ return {
       CreatorId = 1191048,
       UnitType = "Npc",
       UnitId = 220014
+    },
+    ["1220010101"] = {
+      CreatorId = 1220010101,
+      UnitType = "Npc",
+      UnitId = 200002
+    },
+    ["1210051"] = {
+      CreatorId = 1210051,
+      UnitType = "Npc",
+      UnitId = 200024
     }
   },
   ManualItem = {
@@ -5442,5 +5462,28 @@ return {
     ["9020302"] = {RandomRuleId = 9020302},
     ["8010701"] = {RandomRuleId = 8010701}
   },
-  MissionGroup = {}
+  MissionGroup = {
+    BP_MissionGroup_EscapeBread_01_4 = {
+      QuestID = 13010102,
+      StaticCreator = {
+        ["1192082"] = {
+          CreatorId = 1192082,
+          UnitType = "Mechanism",
+          UnitId = 190031
+        }
+      },
+      ManualItem = {}
+    },
+    BP_MissionGroup_EscapeBread_5 = {
+      QuestID = 13010102,
+      StaticCreator = {
+        ["1192083"] = {
+          CreatorId = 1192083,
+          UnitType = "Mechanism",
+          UnitId = 190032
+        }
+      },
+      ManualItem = {}
+    }
+  }
 }

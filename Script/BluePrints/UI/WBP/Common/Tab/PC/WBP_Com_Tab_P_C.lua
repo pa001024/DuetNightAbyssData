@@ -575,7 +575,7 @@ function M:UpdateTabs(Tabs)
   end
   if self.ShowSquadBuildBtn then
     self.Entrance_Build:SetVisibility(ESlateVisibility.Visible)
-    self.Entrance_Build:InitUI()
+    self.Entrance_Build:InitUI(true)
   else
     self.Entrance_Build:SetVisibility(ESlateVisibility.Collapsed)
   end
@@ -998,7 +998,9 @@ function M:SetSingleBottomKeyInfo(BottomKeyWidget, SingleKeyInfo)
       else
         BottomKeyWidget:CreateCommonKey({
           KeyInfoList = SingleKeyInfo.GamePadInfoList,
-          Desc = SingleKeyInfo.Desc
+          Desc = SingleKeyInfo.Desc,
+          bLongPress = SingleKeyInfo.bLongPress,
+          bSpecialLongPress = SingleKeyInfo.bSpecialLongPress
         })
       end
       BottomKeyWidget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)

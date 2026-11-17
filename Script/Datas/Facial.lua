@@ -40,6 +40,13 @@ return ReadOnly("Facial", {
     NpcMouth = "Angry02_Mouth",
     SoundBaseMouth = "LipSyncBase_Normal_Mouth"
   },
+  Angry02New = {
+    Eye1BlendInTime = 0.4,
+    FacialId = "Angry02New",
+    NpcEye = "Angry02New",
+    NpcMouth = "Angry02New_Mouth",
+    SoundBaseMouth = "LipSyncBase_Normal_Mouth"
+  },
   Angry03 = {
     Eye1BlendInTime = 0.3,
     FacialId = "Angry03",
@@ -94,6 +101,13 @@ return ReadOnly("Facial", {
     FacialId = "Blink",
     NpcEye = "Blink",
     NpcMouth = "None_Mouth"
+  },
+  BlinkNew = {
+    Eye1BlendInTime = 0.4,
+    FacialId = "BlinkNew",
+    NpcEye = "BlinkNew",
+    NpcMouth = "None_Mouth",
+    SoundBaseMouth = "LipSyncBase_Normal_Mouth"
   },
   CM_Ahaha01 = {
     Eye1BlendInTime = 0.4,
@@ -698,11 +712,25 @@ return ReadOnly("Facial", {
     NpcMouth = "Sad01_Mouth",
     SoundBaseMouth = "LipSyncBase_Normal_Mouth"
   },
+  Sad01New = {
+    Eye1BlendInTime = 0.4,
+    FacialId = "Sad01New",
+    NpcEye = "Sad01New",
+    NpcMouth = "Sad01New_Mouth",
+    SoundBaseMouth = "LipSyncBase_Normal_Mouth"
+  },
   Sad02 = {
     Eye1BlendInTime = 0.4,
     FacialId = "Sad02",
     NpcEye = "Sad02",
     NpcMouth = "Sad02_Mouth",
+    SoundBaseMouth = "LipSyncBase_Normal_Mouth"
+  },
+  Sad02New = {
+    Eye1BlendInTime = 0.4,
+    FacialId = "Sad02New",
+    NpcEye = "Sad02New",
+    NpcMouth = "Sad02New_Mouth",
     SoundBaseMouth = "LipSyncBase_Normal_Mouth"
   },
   Sad03 = {
@@ -731,6 +759,13 @@ return ReadOnly("Facial", {
     FacialId = "Shock01",
     NpcEye = "Shock01",
     NpcMouth = "Shock01_Mouth",
+    SoundBaseMouth = "LipSyncBase_Normal_Mouth"
+  },
+  Shock01New = {
+    Eye1BlendInTime = 0.4,
+    FacialId = "Shock01New",
+    NpcEye = "Shock01New",
+    NpcMouth = "Shock01New_Mouth",
     SoundBaseMouth = "LipSyncBase_Normal_Mouth"
   },
   Shock02 = {
@@ -873,6 +908,13 @@ return ReadOnly("Facial", {
     NpcMouth = "Think01_Mouth",
     SoundBaseMouth = "LipSyncBase_Normal_Mouth"
   },
+  Think01New = {
+    Eye1BlendInTime = 0.4,
+    FacialId = "Think01New",
+    NpcEye = "Think01New",
+    NpcMouth = "Think01New_Mouth",
+    SoundBaseMouth = "LipSyncBase_Normal_Mouth"
+  },
   Think02 = {
     Eye1BlendInTime = 0.4,
     FacialId = "Think02",
@@ -906,6 +948,13 @@ return ReadOnly("Facial", {
     FacialId = "Unhappy01",
     NpcEye = "Unhappy01",
     NpcMouth = "Unhappy01_Mouth",
+    SoundBaseMouth = "LipSyncBase_Normal_Mouth"
+  },
+  Unhappy01New = {
+    Eye1BlendInTime = 0.4,
+    FacialId = "Unhappy01New",
+    NpcEye = "Unhappy01New",
+    NpcMouth = "Unhappy01New_Mouth",
     SoundBaseMouth = "LipSyncBase_Normal_Mouth"
   },
   Unhappy02 = {

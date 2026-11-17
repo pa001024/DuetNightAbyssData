@@ -1,6 +1,17 @@
 local Component = {}
 local ActivityUtils = require("Blueprints.UI.WBP.Activity.ActivityUtils")
-local EventId = 108001
+
+function Component:GetTempleEventId(IsUseRewardTime)
+  local EventIds = {}
+  for EventId in pairs(DataMgr.EventId2TempleLevelType) do
+    local EventConfig = DataMgr.EventMain[EventId]
+    if EventConfig and EventConfig.ServerEventType == "Temple" and ActivityUtils.CheckEventIsOpen(EventId, EventConfig, IsUseRewardTime) then
+      table.insert(EventIds, EventId)
+    end
+  end
+  table.sort(EventIds)
+  return EventIds[#EventIds]
+end
 
 function Component:EnterWorld()
   EventManager:AddEvent(EventID.OnLoginSuccess, self, self.OnLoginSuccess)
@@ -11,11 +22,12 @@ function Component:LeaveWorld()
 end
 
 function Component:OnLoginSuccess()
-  if not ActivityUtils.CheckEventIsOpen(EventId) then
+  local EventId = self:GetTempleEventId()
+  if not EventId then
     return
   end
-  self:RefreshTempleSoloNewLevelReddot()
-  self:RefreshTempleSoloEventRewardReddot()
+  self:RefreshTempleSoloNewLevelReddot(EventId)
+  self:RefreshTempleSoloEventRewardReddot(EventId)
 end
 
 function Component:TempleGetReward(TempleRewardId, CallBack)
@@ -44,7 +56,11 @@ function Component:TempleGetAllModeReward(EventId, IsHardMode, CallBack)
   self:CallServer("TempleGetAllModeReward", Cb, EventId, IsHardMode)
 end
 
-function Component:RefreshTempleSoloNewLevelReddot()
+function Component:RefreshTempleSoloNewLevelReddot(EventId)
+  EventId = EventId or self:GetTempleEventId()
+  if not EventId then
+    return
+  end
   if not ReddotManager.GetTreeNode("TempleSoloNewLevel") then
     ReddotManager.AddNodeEx("TempleSoloNewLevel")
   end
@@ -75,7 +91,9 @@ function Component:_TryAddTempleSoloNewLevelReddot(EventId)
     return
   end
   for DungeonId, Info in pairs(TempleSoloLevel) do
-    if not CacheDetail[DungeonId] and (not Info.UnlockDate or CurrentTime >= Info.UnlockDate) then
+    local TempleTypeInfo = DataMgr.TempleEventType[Info.TempleTypeId]
+    local IsCurrentEventLevel = TempleTypeInfo and TempleTypeInfo.EventId == EventId
+    if IsCurrentEventLevel and not CacheDetail[DungeonId] and (not Info.UnlockDate or CurrentTime >= Info.UnlockDate) then
       local IsPass = false
       if Avatar.Temple then
         local CurStar = Avatar.Temple[EventId] and Avatar.Temple[EventId].FinishStars[DungeonId] or 0
@@ -107,7 +125,11 @@ function Component:_TryAddTempleSoloNewLevelReddot(EventId)
   end
 end
 
-function Component:RefreshTempleSoloEventRewardReddot()
+function Component:RefreshTempleSoloEventRewardReddot(EventId)
+  EventId = EventId or self:GetTempleEventId(true)
+  if not EventId then
+    return
+  end
   if not ReddotManager.GetTreeNode("TempleSoloEventReward") then
     ReddotManager.AddNodeEx("TempleSoloEventReward")
   end
@@ -134,7 +156,7 @@ function Component:_TryAddTempleSoloEventRewardReddot(EventId)
     return
   end
   for TempleRewardId, Info in pairs(TempleEventReward) do
-    if not CacheDetail[TempleRewardId] then
+    if Info.EventId == EventId and not CacheDetail[TempleRewardId] then
       local CanGot = false
       if Avatar.Temple then
         local TempleEventData = Avatar.Temple[EventId]

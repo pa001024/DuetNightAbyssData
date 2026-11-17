@@ -26,7 +26,7 @@
   },
   {
     "type": "GACHA_SKIN_TYPE_SPECIAL_5",
-    "name": "活動限定",
+    "name": "限時復刻",
     "subTabId": 1401
   },
   {
@@ -41,6 +41,11 @@
   },
   {
     "type": "GACHA_SKIN_TYPE_SPECIAL_8",
+    "name": "活動限定",
+    "subTabId": 1401
+  },
+  {
+    "type": "GACHA_SKIN_TYPE_SPECIAL_9",
     "name": "活動限定",
     "subTabId": 1401
   }

@@ -229,6 +229,10 @@ end
 
 function M:ShowMissingComponentHint()
   if not self.SquadInfo then
+    if self.Parent and type(self.Parent.OpenSquadEditor) == "function" then
+      self.Parent:OpenSquadEditor(true)
+      return
+    end
     local SquadMainUI = UIManager(self):GetUIObj("SquadMainUINew")
     if SquadMainUI then
       SquadMainUI.IsFromDungeonPage = true

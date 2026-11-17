@@ -15,10 +15,6 @@ return ReadOnly("MapIdConfig", {
     MapID = 295,
     MapName = "Ailixian_Chenmian_Design"
   },
-  Ailixian_LLKWon_Design = {
-    MapID = 292,
-    MapName = "Ailixian_LLKWon_Design"
-  },
   Ailixian_LizibeierHJ_Design = {
     ExploreID = 7096,
     MapID = 299,
@@ -33,9 +29,17 @@ return ReadOnly("MapIdConfig", {
     MapID = 290,
     MapName = "Ailixian_Miandao_Design"
   },
-  Ailixian_SLF_Design = {
+  Ailixian_Miandao_LilikouMJ_Design = {
+    MapID = 292,
+    MapName = "Ailixian_Miandao_LilikouMJ_Design"
+  },
+  Ailixian_Miandao_MM_Design = {
+    MapID = 300,
+    MapName = "Ailixian_Miandao_MM_Design"
+  },
+  Ailixian_Miandao_SLF_Design = {
     MapID = 291,
-    MapName = "Ailixian_SLF_Design"
+    MapName = "Ailixian_Miandao_SLF_Design"
   },
   Ailixian_Shendianfeixu_Design = {
     ExploreID = 7093,

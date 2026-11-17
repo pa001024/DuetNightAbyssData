@@ -351,7 +351,8 @@ function M:SetupDefaultCharacterModel()
 end
 
 function M:SetupInitialBackgroundPreview()
-  self.ActorController:SetMontageAndCamera("Char", nil, nil)
+  self.ActorController:StopPlayerMontage()
+  self.ActorController:SetArmoryCameraTag(self.ActorController:CalcArmoryCameraTag("Char", nil, nil))
   self.ActorController:HidePlayerActor(self.UIName, true)
   self.ActorController:EnableCameraScrolling(false)
 end
@@ -471,7 +472,8 @@ function M:UpdateToBackgroundPreview(ItemData)
   self.ActorController.ArmoryHelper:SetOriginalRotation(FRotator(0, 90, 0))
   self.ActorController.ExCameraOffset = FVector(0, 0, 0)
   self.ActorController:ChangeCharModel(self.Params.Target, true, true)
-  self.ActorController:SetMontageAndCamera("Char", nil, nil)
+  self.ActorController:StopPlayerMontage()
+  self.ActorController:SetArmoryCameraTag(self.ActorController:CalcArmoryCameraTag("Char", nil, nil))
   self.ActorController:HidePlayerActor(self.UIName, true)
   self.ActorController:EnableCameraScrolling(false)
 end

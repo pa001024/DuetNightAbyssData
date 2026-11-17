@@ -35,13 +35,6 @@ return ReadOnly("QuestTurnInItem", {
     SpecialQuestId = 10040106,
     bShowQuest = true
   },
-  [10040201] = {
-    ItemCounts = T.RT_1,
-    ItemIds = T.RT_2,
-    QuestId = 10040201,
-    QuestTurnInItemId = 10040201,
-    bShowQuest = true
-  },
   [10040205] = {
     ItemCounts = T.RT_1,
     ItemIds = T.RT_2,

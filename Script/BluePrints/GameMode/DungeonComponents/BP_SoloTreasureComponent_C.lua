@@ -108,8 +108,15 @@ function M:OnMechanismStateChange(Mechanism, StateId, LeaveStateId)
   if not self.HasDefenceGame then
     return
   end
-  if Mechanism.CreatorId == self.DefenceGameInteractiveStaticId and StateId == self.DefenceGameInteractiveStateId and LeaveStateId == self.DefenceGameInteractiveInitStateId then
-    DebugPrint("yly BP_SoloTreasureComponent DefenceGame Begin.")
+  local DefenceGamePlayId = self.DefenceGamePlayIdByInteractiveId and self.DefenceGamePlayIdByInteractiveId[Mechanism.CreatorId]
+  local DefenceGameInfo = DefenceGamePlayId and self.DefenceGameInfoMap and self.DefenceGameInfoMap[DefenceGamePlayId]
+  if DefenceGameInfo and StateId == DefenceGameInfo.InteractiveStateId and LeaveStateId == self.DefenceGameInteractiveInitStateId then
+    if self.DefenceGameFinishedMap[DefenceGamePlayId] or self.IsPlayingDefenceGame then
+      DebugPrint("yly BP_SoloTreasureComponent DefenceGame already finished or playing, skip begin. GamePlayId=", DefenceGamePlayId, "IsPlayingDefenceGame=", self.IsPlayingDefenceGame)
+      return
+    end
+    self:SetupDefenceGameRuntime(DefenceGameInfo)
+    DebugPrint("yly BP_SoloTreasureComponent DefenceGame Begin. GamePlayId=", DefenceGamePlayId)
     self.GameMode:NotifyServerDungeonEvent("DefenceGameBegin", Mechanism.CreatorId, Mechanism.ServerUniqueId, self.DefenceGamePlayId)
     local MechanismIdArray = TArray(0)
     for Id, _ in pairs(self.DefenceContainerInfos) do
@@ -232,23 +239,42 @@ function M:InitDefenceGameInfo(GamePlayInfo)
   self.ContainerRewardsClaimedStateId = 1310675
   self.DefenceGameInteractiveInitStateId = 1310711
   self.HasDefenceGame = true
-  self.DefenceGamePlayId = GamePlayInfo.GamePlayId
-  self.DefenceGameInteractiveStaticId = GamePlayInfo.Interactive
-  self.DefenceGameInteractiveStateId = GamePlayInfo.InteractiveStateId
-  self.DefenceGameTotalTime = GamePlayInfo.CountDown
   self.ToastCD = DataMgr.GlobalConstant.SoloTreasureGuardToastCD.ConstantValue
-  self.bForbidShowToastAgain = false
-  self:OnSetHudTipsbOnDisplay(false)
-  self.IsPlayingDefenceGame = false
-  self.IsPlayerOutBoundsCauseFailed = false
-  self.DefenceContainerInfos = {}
+  self.DefenceGameInfoMap = self.DefenceGameInfoMap or {}
+  self.DefenceGameFinishedMap = self.DefenceGameFinishedMap or {}
+  self.DefenceGamePlayIdByInteractiveId = self.DefenceGamePlayIdByInteractiveId or {}
+  local ContainerInfos = {}
   for Index, ContainerId in pairs(GamePlayInfo.Container or {}) do
-    self.DefenceContainerInfos[ContainerId] = {
+    ContainerInfos[ContainerId] = {
       IsAlive = true,
       GuideOrderId = Index,
       IsRewardsClaimed = false
     }
   end
+  local DefenceGameInfo = {
+    GamePlayId = GamePlayInfo.GamePlayId,
+    Interactive = GamePlayInfo.Interactive,
+    InteractiveStateId = GamePlayInfo.InteractiveStateId,
+    TotalTime = GamePlayInfo.CountDown,
+    ContainerInfos = ContainerInfos
+  }
+  self.DefenceGameInfoMap[DefenceGameInfo.GamePlayId] = DefenceGameInfo
+  self.DefenceGamePlayIdByInteractiveId[DefenceGameInfo.Interactive] = DefenceGameInfo.GamePlayId
+  if not self.DefenceGamePlayId then
+    self:SetupDefenceGameRuntime(DefenceGameInfo)
+  end
+end
+
+function M:SetupDefenceGameRuntime(DefenceGameInfo)
+  self.DefenceGamePlayId = DefenceGameInfo.GamePlayId
+  self.DefenceGameInteractiveStaticId = DefenceGameInfo.Interactive
+  self.DefenceGameInteractiveStateId = DefenceGameInfo.InteractiveStateId
+  self.DefenceGameTotalTime = DefenceGameInfo.TotalTime
+  self.DefenceContainerInfos = DefenceGameInfo.ContainerInfos
+  self.IsPlayingDefenceGame = false
+  self.IsPlayerOutBoundsCauseFailed = false
+  self.bForbidShowToastAgain = false
+  self:OnSetHudTipsbOnDisplay(false)
   EventManager:AddEvent(EventID.OnPlayerNearbyGuardBounds, self, self.ShowNearbyBoundsWarn)
 end
 
@@ -291,8 +317,36 @@ function M:DefenceGameEnd(IsWin)
     self:OnShowToast(Const.DefenceGameToastType.Fail)
   end
   self.IsPlayingDefenceGame = false
+  if self.DefenceGamePlayId then
+    self.DefenceGameFinishedMap[self.DefenceGamePlayId] = true
+  end
+  self:RemoveTimer("ClientGuardTaskTimer")
   EventManager:RemoveEvent(EventID.OnPlayerNearbyGuardBounds, self)
   EventManager:FireEvent(EventID.OnTaskEnded, IsWin)
+end
+
+function M:IsDefenceGameStarted(InteractiveStaticId)
+  local GamePlayId = self.DefenceGamePlayIdByInteractiveId and self.DefenceGamePlayIdByInteractiveId[InteractiveStaticId]
+  if not GamePlayId then
+    return false
+  end
+  if self.DefenceGameFinishedMap and self.DefenceGameFinishedMap[GamePlayId] then
+    return true
+  end
+  return self.IsPlayingDefenceGame == true and self.DefenceGamePlayId == GamePlayId
+end
+
+function M:DefenceGameAlreadyFinished(DefenceGamePlayId)
+  DebugPrint("yly BP_SoloTreasureComponent DefenceGameAlreadyFinished GamePlayId=", DefenceGamePlayId)
+  if not DefenceGamePlayId then
+    return
+  end
+  self.DefenceGameFinishedMap = self.DefenceGameFinishedMap or {}
+  self.DefenceGameFinishedMap[DefenceGamePlayId] = true
+  if self.DefenceGamePlayId == DefenceGamePlayId then
+    self.IsPlayingDefenceGame = false
+    self:RemoveTimer("ClientGuardTaskTimer")
+  end
 end
 
 function M:ShowRainToast()

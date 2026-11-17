@@ -922,6 +922,9 @@ function BP_TalkContext_C:ShowHideActor(Actor, bShow)
   elseif URuntimeCommonFunctionLibrary.ObjIsChildOf(Actor, ACharacter) then
     local EMGameState = UE4.UGameplayStatics.GetGameState(self)
     EMGameState:HideNpc(not bShow, Const.TalkHideTag, Actor)
+    if Actor.SetNpcSkeletalMeshComponentTickEnable then
+      Actor:SetNpcSkeletalMeshComponentTickEnable(bShow)
+    end
   else
     self:SetActorHidden(Actor, not bShow)
   end

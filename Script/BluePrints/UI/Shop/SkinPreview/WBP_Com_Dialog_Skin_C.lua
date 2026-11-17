@@ -12,21 +12,25 @@ function M:InitContent(Params, PopupData, Owner)
       Content.ItemType = "CharAccessory"
       Content.Icon = DataMgr.CharAccessory[Params.ItemId[i]].Icon
       Content.Name = DataMgr.CharAccessory[Params.ItemId[i]].Name
+      Content.Rarity = DataMgr.CharAccessory[Params.ItemId[i]].Rarity
     elseif "WeaponAccessory" == ShopType then
       Content.ItemId = Params.ItemId[i]
       Content.ItemType = "WeaponAccessory"
       Content.Icon = DataMgr.WeaponAccessory[Params.ItemId[i]].Icon
       Content.Name = DataMgr.WeaponAccessory[Params.ItemId[i]].Name
+      Content.Rarity = DataMgr.WeaponAccessory[Params.ItemId[i]].Rarity
     elseif "WeaponSkin" == ShopType then
       Content.ItemId = Params.ItemId[i]
       Content.ItemType = "WeaponSkin"
       Content.Icon = DataMgr.WeaponSkin[Params.ItemId[i]].Icon
       Content.Name = DataMgr.WeaponSkin[Params.ItemId[i]].Name
+      Content.Rarity = DataMgr.WeaponSkin[Params.ItemId[i]].Rarity
     elseif "Skin" == ShopType then
       Content.ItemId = Params.ItemId[i]
       Content.ItemType = "Skin"
       Content.Icon = DataMgr.Skin[Params.ItemId[i]].Icon
       Content.Name = DataMgr.Skin[Params.ItemId[i]].SkinName
+      Content.Rarity = DataMgr.Skin[Params.ItemId[i]].Rarity
     end
     self.CommonTileView_Rewards:AddItem(Content)
   end

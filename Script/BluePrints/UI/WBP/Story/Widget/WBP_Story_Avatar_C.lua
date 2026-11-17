@@ -2,6 +2,9 @@ local MOUTH_FRAME_MIN = 0
 local MOUTH_FRAME_MAX = 2
 local MOUTH_FRAME_INTERVAL_MIN = 0.08
 local MOUTH_FRAME_INTERVAL_MAX = 0.16
+local FACE_TEXTURE_PARAM = "MainTex"
+local EMOTION_TEXTURE_PARAM = "EmotionTex"
+local EMOTION_ROW_INDEX_PARAM = "RowIndex"
 local EMouthState = {
   None = 0,
   Idle = 1,
@@ -28,8 +31,6 @@ function M:Construct()
   self.MouthFrameOffset = MOUTH_FRAME_MIN
   self.MouthFrameElapsed = 0
   self.MouthFrameNextInterval = MOUTH_FRAME_INTERVAL_MIN
-  self.EyesMaterial = self.EyesWidget:GetDynamicMaterial()
-  self.MouthMaterial = self.MouthWidget:GetDynamicMaterial()
   self:SetVisibility(ESlateVisibility.Collapsed)
 end
 
@@ -123,16 +124,21 @@ function M:ApplyRowTextures(Row, RequestSeq)
   local Parts = {
     {
       Path = Row.FaceTexture,
-      Widget = self.FaceWidget
+      Widget = self.FaceWidget,
+      TexParam = FACE_TEXTURE_PARAM
     },
     {
       Path = Row.EyesTexture,
-      Material = self.EyesMaterial,
+      Widget = self.EyesWidget,
+      TexParam = EMOTION_TEXTURE_PARAM,
+      Atlas = true,
       Index = Row.EyesIndex
     },
     {
       Path = Row.MouthTexture,
-      Material = self.MouthMaterial,
+      Widget = self.MouthWidget,
+      TexParam = EMOTION_TEXTURE_PARAM,
+      Atlas = true,
       Index = Row.MouthIndex
     }
   }
@@ -149,15 +155,14 @@ function M:ApplyRowTextures(Row, RequestSeq)
     end
     for _, Loaded in ipairs(Parts) do
       if not Loaded.Texture then
+        self.CurrentRowId = nil
         UStoryLogUtils.PrintToFeiShu(GWorld and GWorld.GameInstance, UE.EStoryLogType.NPC, "头像表情贴图加载失败", string.format("头像表情非空但三部位贴图未齐（面部/眼睛/嘴巴需同配），反馈策划检查配置，表行键：%s", tostring(RowId)))
         return
       end
     end
     for _, Loaded in ipairs(Parts) do
-      if Loaded.Material then
-        self:ApplyPartEmotion(Loaded.Material, Loaded.Texture, Loaded.Index)
-      else
-        Loaded.Widget:SetBrushFromTexture(Loaded.Texture)
+      if not self:ApplyPartTexture(Loaded) then
+        UStoryLogUtils.PrintToFeiShu(GWorld and GWorld.GameInstance, UE.EStoryLogType.NPC, "头像表情材质缺失", string.format("部位控件取不到动态材质，贴图参数无法写入（画面会停在材质默认值），表行键：%s，部位：%s", tostring(RowId), tostring(Loaded.Path)))
       end
     end
   end
@@ -177,10 +182,11 @@ function M:ApplyRowTextures(Row, RequestSeq)
 end
 
 function M:SetMouthFrameOffset(Offset)
-  if not self.MouthMaterial then
+  local Material = self.MouthWidget and self.MouthWidget:GetDynamicMaterial()
+  if not Material then
     return
   end
-  self.MouthMaterial:SetScalarParameterValue("FrameOffset", Offset)
+  Material:SetScalarParameterValue("FrameOffset", Offset)
 end
 
 function M:PlayEyesAnimation()
@@ -190,12 +196,16 @@ function M:PlayEyesAnimation()
   self:PlayAnimation(self.EyesAnimation, 0, 0, EUMGSequencePlayMode.Forward, 1.0)
 end
 
-function M:ApplyPartEmotion(Material, Texture, Index)
+function M:ApplyPartTexture(Part)
+  local Material = Part.Widget and Part.Widget:GetDynamicMaterial()
   if not Material then
-    return
+    return false
   end
-  Material:SetTextureParameterValue("EmotionTex", Texture)
-  Material:SetScalarParameterValue("RowIndex", Index or 0)
+  Material:SetTextureParameterValue(Part.TexParam, Part.Texture)
+  if Part.Atlas then
+    Material:SetScalarParameterValue(EMOTION_ROW_INDEX_PARAM, Part.Index or 0)
+  end
+  return true
 end
 
 return M

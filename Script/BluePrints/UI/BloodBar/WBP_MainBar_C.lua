@@ -5,15 +5,20 @@ local CommonUtils = require("Utils.CommonUtils")
 local EMCache = require("EMCache.EMCache")
 local BloodBarUtils = require("BluePrints.UI.BloodBar.BloodBarUtils")
 local Const = require("Const")
+local SeasonController = require("BluePrints.UI.WBP.DNASeasonTopLevel.Controller.DNASeasonTopLevelController")
+local SeasonLevelData = require("BluePrints.UI.WBP.DNASeasonTopLevel.Model.DNASeasonTopLevelData")
+local DNASeasonUtils = require("Utils.DNASeasonUtils")
 local WBP_MainBar_C = Class("BluePrints.UI.BP_UIState_C")
 UE4.UMainBar.SetIsShowMonsterName(EMCache:Get("ShowMonsterName") or false)
 UE4.UMainBar.SetIsForbidenShowBloodUI(false)
 
 function WBP_MainBar_C:Initialize(Initializer)
   self.Super.Initialize(self)
+  self.bSeasonLevelMainPlayer = false
 end
 
 function WBP_MainBar_C:InitConfig_Lua(IsMainPlayer, ActorOwner)
+  self.bSeasonLevelMainPlayer = true == IsMainPlayer
   rawset(self, "Owner", ActorOwner)
   self.LastChaosLayerByBuffId = {}
   self.LastDisplayChaosBuffId = nil
@@ -40,9 +45,15 @@ function WBP_MainBar_C:InitConfig_Lua(IsMainPlayer, ActorOwner)
   local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
   self.SceneMgrComponent = GameInstance:GetSceneManager()
   self:SetName()
+  SeasonController:UnRegisterEvent(self)
+  if self.bSeasonLevelMainPlayer and IsValid(self.Season_Level) then
+    SeasonController:RegisterEvent(self)
+  end
+  self:RefreshSeasonLevel()
 end
 
 function WBP_MainBar_C:ReInit_Lua(ActorOwner)
+  self.bSeasonLevelMainPlayer = ActorOwner and ActorOwner.IsMainPlayer and ActorOwner:IsMainPlayer() == true or false
   rawset(self, "Owner", ActorOwner)
   self.LastChaosLayerByBuffId = {}
   self.LastDisplayChaosBuffId = nil
@@ -52,6 +63,26 @@ function WBP_MainBar_C:ReInit_Lua(ActorOwner)
   end
   self:UpdateCharBuffUI()
   self:RegisterEventsNormal()
+  SeasonController:UnRegisterEvent(self)
+  if self.bSeasonLevelMainPlayer and IsValid(self.Season_Level) then
+    SeasonController:RegisterEvent(self)
+  end
+  self:RefreshSeasonLevel()
+end
+
+function WBP_MainBar_C:RefreshSeasonLevel()
+  if not IsValid(self.Season_Level) then
+    return
+  end
+  local State = GameState(self)
+  local Info = self.bSeasonLevelMainPlayer and State and DNASeasonUtils.IsDNASeasonDungeon(State.DungeonId) and SeasonLevelData.ReadLevelProgress(GWorld:GetAvatar()) or nil
+  self.Season_Level:SetLevelInfo(Info)
+end
+
+function WBP_MainBar_C:NotifyOnDataChanged(Reason)
+  if "Season" == Reason then
+    self:RefreshSeasonLevel()
+  end
 end
 
 function WBP_MainBar_C:Construct()
@@ -120,6 +151,7 @@ function WBP_MainBar_C:CheckIsReduceDelay(DamageEvent)
 end
 
 function WBP_MainBar_C:Reinitialize()
+  self:RefreshSeasonLevel()
   self:InitValue(self.Owner)
   self:OnUpdateCharLevelAndExp()
   self.HpBar:ReInit()
@@ -473,6 +505,8 @@ function WBP_MainBar_C:RefreshChaosBuffUI_Lua(ChaosBuffs)
 end
 
 function WBP_MainBar_C:Destruct()
+  SeasonController:UnRegisterEvent(self)
+  self.bSeasonLevelMainPlayer = nil
   WBP_MainBar_C.Super.Destruct(self)
   self.IsDestroied = true
   self:RemoveDispatcher(EventID.OnRepOwnerEidPhantomState)

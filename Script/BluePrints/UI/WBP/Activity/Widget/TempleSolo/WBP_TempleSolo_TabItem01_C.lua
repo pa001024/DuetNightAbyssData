@@ -44,11 +44,7 @@ function M:Init(Content)
   self.Text_Challenge:SetText(Content.HardStar .. "/" .. Content.MaxHardStar)
   local IconImage = LoadObject(self.GUIPath)
   self.Icon_Type:SetBrushResourceObject(IconImage)
-  self.TEMPLE_TYPE_COLOR = {
-    [1080011] = "Red",
-    [1080012] = "Blue",
-    [1080013] = "Yellow"
-  }
+  self.TempleTypeColor = Content.TempleTypeColor
   if Content.DelaySelected then
     self:SetSelected(true)
   end
@@ -76,8 +72,8 @@ end
 function M:SetSelected(bIsSelected)
   if bIsSelected then
     self.IsSelected = true
-    local Anim = "Click_" .. self.TEMPLE_TYPE_COLOR[self.TempleTypeId]
-    local Color = self.TEMPLE_TYPE_COLOR[self.TempleTypeId]
+    local Anim = "Click_" .. self.TempleTypeColor
+    local Color = self.TempleTypeColor
     self.CanvasPanel_0:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
     self:PlayAnimation(self[Anim])
     self.Parent:SetBGColor(Color)
@@ -91,7 +87,7 @@ function M:SetSelected(bIsSelected)
 end
 
 function M:SetTextColor()
-  local Color = self.TEMPLE_TYPE_COLOR[self.TempleTypeId]
+  local Color = self.TempleTypeColor
   self.Icon_Type:SetColorAndOpacity(Color)
   self.Text_Type:SetColorAndOpacity(Color)
   self.Text_Normal:SetColorAndOpacity(Color)

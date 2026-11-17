@@ -25,5 +25,12 @@ return ReadOnly("EventId2AppearanceCollectEntranceId", {
     [3] = 13,
     [4] = 14,
     [5] = 15
+  },
+  [10302404] = {
+    [1] = 16,
+    [2] = 17,
+    [3] = 18,
+    [4] = 19,
+    [5] = 20
   }
 })

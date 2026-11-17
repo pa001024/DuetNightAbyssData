@@ -64,7 +64,8 @@ function WBP_Battle_Blood_Boss_PC_C:InitBossComponent()
     if nil ~= BossData.BossUIValues.ShowES then
       self.ShowES = BossData.BossUIValues.ShowES
     end
-    self.ToughnessHit = DataMgr.BattleMonster[self.Owner.Data.BattleRoleId].DeductToughnessHit or {}
+    local BossBattleData = DataMgr.BattleMonster[self.Owner.CurrentRoleId]
+    self.ToughnessHit = BossBattleData and BossBattleData.DeductToughnessHit or {}
     self.Part_Count = #self.PhaseValues
     local Sum = 0
     for i = 1, self.Part_Count do
@@ -114,10 +115,12 @@ function WBP_Battle_Blood_Boss_PC_C:InitBossComponent()
         self:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
         self:OutHideTag()
         self:RemoveTimer("CheckCanShow")
+        self:NotifyHudLayoutChanged()
       end
     end, true, 0, "CheckCanShow")
   end
   self:UpdateBossInvincibleState()
+  self:NotifyHudLayoutChanged()
 end
 
 function WBP_Battle_Blood_Boss_PC_C:InitBossParams()
@@ -211,6 +214,43 @@ function WBP_Battle_Blood_Boss_PC_C:SetBossBarPosition()
     local Padding = OverlaySlot.Padding
     Padding.Top = Position.Y
     OverlaySlot:SetPadding(Padding)
+  end
+end
+
+function WBP_Battle_Blood_Boss_PC_C:IsHudBlockVisible()
+  if self:GetVisibility() == UE4.ESlateVisibility.Collapsed then
+    return false
+  end
+  return self.Boss_Part ~= nil and self.Boss_Part:GetVisibility() ~= UE4.ESlateVisibility.Collapsed
+end
+
+function WBP_Battle_Blood_Boss_PC_C:GetHudStateRowCount()
+  if not self:IsHudBlockVisible() then
+    return -1
+  end
+  
+  local function IsShown(Widget)
+    return Widget and Widget:GetVisibility() ~= UE4.ESlateVisibility.Collapsed
+  end
+  
+  local Rows = 0
+  if IsShown(self.HB_Buff_BP) then
+    Rows = Rows + 1
+  end
+  if IsShown(self.ChaosBuff) then
+    Rows = Rows + 1
+  end
+  if IsShown(self.PanelTip) then
+    Rows = Rows + 2
+  end
+  return Rows
+end
+
+function WBP_Battle_Blood_Boss_PC_C:NotifyHudLayoutChanged()
+  local UIMgr = UIManager(self)
+  local BattleMain = UIMgr and UIMgr:GetUIObj("BattleMain")
+  if BattleMain and BattleMain.RequestAbyssCountDownRelayout then
+    BattleMain:RequestAbyssCountDownRelayout()
   end
 end
 
@@ -370,8 +410,8 @@ end
 function WBP_Battle_Blood_Boss_PC_C:InitMultiHpBar(BossData)
   self.bMultiHpBar = false
   local BossBattleData
-  if BossData and BossData.BattleRoleId then
-    BossBattleData = DataMgr.BattleMonster[BossData.BattleRoleId]
+  if BossData then
+    BossBattleData = DataMgr.BattleMonster[self.Owner.CurrentRoleId]
   end
   if not (BossBattleData and BossBattleData.MultiHpBar) or BossBattleData.MultiHpBar <= 1 then
     self.Text_BloodNum:SetVisibility(UE.ESlateVisibility.Collapsed)
@@ -918,6 +958,7 @@ function WBP_Battle_Blood_Boss_PC_C:SetPanelTipVisibility(Option)
     self.VX_percent_L:SetRenderTranslation(FVector2D(-self.ToughnessWeakLength * 1 + self.ToughnessWeakLength / 2, 0))
     self.VX_percent_R:SetRenderTranslation(FVector2D(self.ToughnessWeakLength * 1 + -self.ToughnessWeakLength / 2, 0))
   end
+  self:NotifyHudLayoutChanged()
 end
 
 function WBP_Battle_Blood_Boss_PC_C:UnLoadSelf()
@@ -931,6 +972,10 @@ function WBP_Battle_Blood_Boss_PC_C:UnLoadSelf()
     if DoubleBossBlood then
       DoubleBossBlood:OnBossDead()
     end
+  end
+  local BattleMain = UIManager and UIManager:GetUIObj("BattleMain")
+  if BattleMain and BattleMain.ResetAbyssCountDownPos then
+    BattleMain:ResetAbyssCountDownPos()
   end
 end
 
@@ -985,6 +1030,7 @@ end
 
 function WBP_Battle_Blood_Boss_PC_C:RefreshChaosBuffUI_Lua(ChaosBuffs)
   if not self.ChaosBuff then
+    self:NotifyHudLayoutChanged()
     return
   end
   self:EnsureChaosBuffWidgets()
@@ -1022,16 +1068,19 @@ function WBP_Battle_Blood_Boss_PC_C:RefreshChaosBuffUI_Lua(ChaosBuffs)
   end
   self.LastChaosLayerByBuffId = CurrentLayers
   self.ChaosBuff:SetVisibility(HasVisibleBuff and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+  self:NotifyHudLayoutChanged()
 end
 
 function WBP_Battle_Blood_Boss_PC_C:RefreshChaosBuffContainerVisibility()
   for _, BuffWidget in pairs(self.ChaosBuffWidgetsById or {}) do
     if BuffWidget:GetVisibility() ~= UIConst.VisibilityOp.Collapsed then
       self.ChaosBuff:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+      self:NotifyHudLayoutChanged()
       return
     end
   end
   self.ChaosBuff:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  self:NotifyHudLayoutChanged()
 end
 
 return WBP_Battle_Blood_Boss_PC_C

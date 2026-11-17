@@ -39,5 +39,12 @@ return ReadOnly("VersionContent", {
     StartTime = LocalTimeProxy(1792454401),
     Version = 170,
     VersionName = "EventVersionName_170"
+  },
+  [180] = {
+    EndTime = LocalTimeProxy(1799712000),
+    RewardViewId = 100000180,
+    StartTime = LocalTimeProxy(1796083200),
+    Version = 180,
+    VersionName = "EventVersionName_180"
   }
 })

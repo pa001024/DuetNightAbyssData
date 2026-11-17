@@ -23,7 +23,7 @@ function M:Init(ConfigData)
   if self.DeviceTypeByPlatformName == CommonConst.CLIENT_DEVICE_TYPE.MOBILE or ConfigData.LeftKey == "NotShow" then
     self.Key_Left:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
-  if self.DeviceTypeByPlatformName == CommonConst.CLIENT_DEVICE_TYPE.MOBILE or ConfigData.LeftKey == "NotShow" then
+  if self.DeviceTypeByPlatformName == CommonConst.CLIENT_DEVICE_TYPE.MOBILE or ConfigData.RightKey == "NotShow" then
     self.Key_Right:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
   self:UpdateTabs(self.ConfigData.Tabs or {})
@@ -93,19 +93,36 @@ end
 function M:UpdateUIStyleInPlatform(IsUseGamePad, bIsNotRegerate)
   if not bIsNotRegerate then
     if IsUseGamePad then
-      self:CreateHotKeyAndAddToParent(self.Key_Left, "Img", self.LeftGamePadKeyName)
-      self:CreateHotKeyAndAddToParent(self.Key_Right, "Img", self.RightGamePadKeyName)
+      if self.LeftGamePadKeyName ~= "NotShow" then
+        self:CreateHotKeyAndAddToParent(self.Key_Left, "Img", self.LeftGamePadKeyName)
+      end
+      if "NotShow" ~= self.RightGamePadKeyName then
+        self:CreateHotKeyAndAddToParent(self.Key_Right, "Img", self.RightGamePadKeyName)
+      end
     else
       self:CreateHotKeyAndAddToParent(self.Key_Left, "Text", self.LeftKeyName)
       self:CreateHotKeyAndAddToParent(self.Key_Right, "Text", self.RightKeyName)
     end
   end
-  if self.CurInputDeviceType == ECommonInputType.Gamepad and not IsUseGamePad then
-    self.Key_Left:SetVisibility(UIConst.VisibilityOp.Collapsed)
-    self.Key_Right:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  if self.CurInputDeviceType == ECommonInputType.Gamepad then
+    self.Key_Left:SetVisibility(IsUseGamePad and self.LeftGamePadKeyName ~= "NotShow" and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+    self.Key_Right:SetVisibility(IsUseGamePad and "NotShow" ~= self.RightGamePadKeyName and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
   else
     self.Key_Left:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     self.Key_Right:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  end
+end
+
+function M:SetGamepadSwitchKeys(LeftGamePadKey, RightGamePadKey)
+  local NewLeftGamePadKey = LeftGamePadKey or "NotShow"
+  local NewRightGamePadKey = RightGamePadKey or "NotShow"
+  if self.LeftGamePadKeyName == NewLeftGamePadKey and self.RightGamePadKeyName == NewRightGamePadKey then
+    return
+  end
+  self.LeftGamePadKeyName = NewLeftGamePadKey
+  self.RightGamePadKeyName = NewRightGamePadKey
+  if self.CurInputDeviceType == ECommonInputType.Gamepad then
+    self:UpdateUIStyleInPlatform(true)
   end
 end
 
@@ -263,9 +280,9 @@ end
 
 function M:Handle_KeyEventOnGamePad(InKeyName)
   local IsEventHandled = true
-  if InKeyName == UIConst.GamePadKey[self.LeftGamePadKeyName] then
+  if self.LeftGamePadKeyName ~= "NotShow" and InKeyName == UIConst.GamePadKey[self.LeftGamePadKeyName] then
     self:TabToLeft()
-  elseif InKeyName == UIConst.GamePadKey[self.RightGamePadKeyName] then
+  elseif "NotShow" ~= self.RightGamePadKeyName and InKeyName == UIConst.GamePadKey[self.RightGamePadKeyName] then
     self:TabToRight()
   else
     IsEventHandled = false

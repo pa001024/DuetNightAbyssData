@@ -145,7 +145,7 @@ function M:IsFocusStateValid()
 end
 
 function M:GetItemWidget(ItemIndex)
-  return self.VB_Custom:GetChildAt(ItemIndex + 1)
+  return self.VB_Custom:GetChildAt(ItemIndex)
 end
 
 function M:OnKeyDown(MyGeometry, InKeyEvent)

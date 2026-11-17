@@ -192,6 +192,12 @@
     "icon": "T_Head_Falu"
   },
   {
+    "id": 10034,
+    "name": "卡嘉的肖像",
+    "desc": "可將頭像更換為卡嘉的形象。",
+    "icon": "T_Head_Kajia"
+  },
+  {
     "id": 20001,
     "name": "播種之人的肖像·仲夏",
     "desc": "可將頭像更換為「夢中的舞會」的形象。",
@@ -286,6 +292,24 @@
     "name": "謀愛之人的肖像·誓約",
     "desc": "適用於頭像。",
     "icon": "T_Head_Shuimu02"
+  },
+  {
+    "id": 20017,
+    "name": "卡嘉的肖像·盛裝",
+    "desc": "適用於頭像。",
+    "icon": "T_Head_Kajia01"
+  },
+  {
+    "id": 20018,
+    "name": "UI_PlayerHead_Name_20018",
+    "desc": "適用於頭像。",
+    "icon": "T_Head_Baiheng02"
+  },
+  {
+    "id": 20019,
+    "name": "UI_PlayerHead_Name_20019",
+    "desc": "適用於頭像。",
+    "icon": "T_Head_Xier02"
   },
   {
     "id": 30001,
@@ -1432,6 +1456,12 @@
     "name": "逐燈者的肖像·夜行",
     "desc": "適用於頭像。",
     "icon": "T_Head_SPLise01"
+  },
+  {
+    "id": 30192,
+    "name": "貓貓凝視",
+    "desc": "適用於頭像。",
+    "icon": "T_Head_Art_0044"
   },
   {
     "id": 40001,

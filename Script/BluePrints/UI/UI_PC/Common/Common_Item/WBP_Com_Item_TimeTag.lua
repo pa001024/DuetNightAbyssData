@@ -6,11 +6,11 @@ local M = Class({
 function M:SetUpTimeTag(TimeTagList)
   local AllChildren = self.HB_TimeTag:GetAllChildren()
   local ChildCount = AllChildren:Length()
-  for _, TimeTagUI in ipairs(AllChildren) do
+  for _, TimeTagUI in ipairs(AllChildren:ToTable()) do
     TimeTagUI:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
   for i, TimeTag in ipairs(TimeTagList) do
-    if i > ChildCount then
+    if ChildCount < i then
       break
     end
     local TimeTagUI = self.HB_TimeTag:GetChildAt(i - 1)

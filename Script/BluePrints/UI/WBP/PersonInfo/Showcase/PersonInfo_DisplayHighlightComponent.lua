@@ -95,6 +95,9 @@ function M:_SetEntityHighlighted(EntityId, bHighlighted)
   end
   local Handle = self.Controller:GetEntityHandle(EntityId)
   if not Handle then
+    if true ~= bHighlighted and self.HighlightedEntityState then
+      self.HighlightedEntityState[EntityId] = false
+    end
     return
   end
   local Actor = Handle.GetActor and Handle:GetActor() or nil

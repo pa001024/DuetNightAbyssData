@@ -5,7 +5,7 @@ local SKIN_VALIDATORS = {
     return DataMgr.Skin[id]
   end,
   Weapon = function(id)
-    return DataMgr.WeaponSkin[id] and not DataMgr.Weapon[id]
+    return DataMgr.WeaponSkin[id] or DataMgr.Weapon[id]
   end,
   Hair = function(id)
     return DataMgr.Hair[id]
@@ -128,10 +128,13 @@ function Component:GenerateShareCommunityCopyCode(DyePlanInfo)
 end
 
 function Component:AnalysisShareCommunityCopyCode(CommunityCopyCode)
-  if not CommunityCopyCode or "" == CommunityCopyCode then
+  if type(CommunityCopyCode) ~= "string" or "" == CommunityCopyCode then
     return nil
   end
   local code = string.upper(CommunityCopyCode)
+  if string.find(code, "[^0-9A-Z]") then
+    return nil
+  end
   local codeLength = string.len(code)
   if codeLength < 11 then
     return nil
@@ -171,7 +174,7 @@ function Component:AnalysisShareCommunityCopyCode(CommunityCopyCode)
   while pos + 1 <= string.len(code) do
     local colorIdStr = string.sub(code, pos, pos + 1)
     local colorId = self:Base36ToNumber(colorIdStr)
-    table.insert(DyePlanInfo.Colors, colorId)
+    table.insert(DyePlanInfo.Colors, 0 == colorId and -1 or colorId)
     pos = pos + 2
   end
   return DyePlanInfo

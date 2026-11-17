@@ -7,13 +7,13 @@ T.RT_2 = {
 T.RT_3 = {4, 5}
 T.RT_4 = {8028}
 T.RT_5 = {
+  "UI_Locked_Des_NewMap"
+}
+T.RT_6 = {
   "UI_Disabled_Des_Play",
   "UI_Disabled_InStoryMode"
 }
-T.RT_6 = {1, 5}
-T.RT_7 = {
-  "UI_Locked_Des_NewMap"
-}
+T.RT_7 = {1, 5}
 T.RT_8 = {2}
 T.RT_9 = {
   "UI_Locked_Des_Shop"
@@ -185,6 +185,14 @@ return ReadOnly("UIUnlockRule", {
     UIUnlockRuleId = "Chat",
     UnlockPopupType = "Normal"
   },
+  DNASeasonBag = {
+    ConditionId = 4220,
+    IsHideUnlockPopup = 1,
+    OpenConditionId = {6029},
+    OpenSystemDesc = T.RT_5,
+    UIUnlockName = "UI_Season_Bag_Title",
+    UIUnlockRuleId = "DNASeasonBag"
+  },
   DailyGoal = {
     AfterUIUnlockDesc = "System_Des_DailyGoal_CBT3",
     ConditionId = 4320,
@@ -215,7 +223,7 @@ return ReadOnly("UIUnlockRule", {
     AfterUIUnlockDesc = "System_Des_Play",
     ConditionId = 4320,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_Pve.T_Entrance_Pve",
-    OpenSystemDesc = T.RT_5,
+    OpenSystemDesc = T.RT_6,
     UIUnlockDesc = "UI_Locked_Des_Play",
     UIUnlockName = "MAIN_UI_PLAY",
     UIUnlockRuleId = "Dungeon",
@@ -225,7 +233,7 @@ return ReadOnly("UIUnlockRule", {
     AfterUIUnlockDesc = "System_Des_Enterntainment",
     ConditionId = 4250,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_Entertainment.T_Entrance_Entertainment",
-    OpenConditionId = T.RT_6,
+    OpenConditionId = T.RT_7,
     OpenSystemDesc = {
       "UI_Disabled_Des_Entertainment",
       "UI_Disabled_InStoryMode"
@@ -253,7 +261,7 @@ return ReadOnly("UIUnlockRule", {
     ConditionId = 10040501,
     IsHideUnlockPopup = 1,
     OpenConditionId = T.RT_1,
-    OpenSystemDesc = T.RT_7,
+    OpenSystemDesc = T.RT_5,
     UIUnlockName = "UI_SHOP_TAB_ExploreBadge_EXChapter01",
     UIUnlockRuleId = "FTShopTab"
   },
@@ -331,7 +339,7 @@ return ReadOnly("UIUnlockRule", {
     ConditionId = 12020101,
     IsHideUnlockPopup = 1,
     OpenConditionId = T.RT_1,
-    OpenSystemDesc = T.RT_7,
+    OpenSystemDesc = T.RT_5,
     UIUnlockName = "UI_SHOP_TAB_ExploreBadge_East02",
     UIUnlockRuleId = "HaoJingShopTab"
   },
@@ -380,7 +388,7 @@ return ReadOnly("UIUnlockRule", {
     AfterUIUnlockDesc = "System_Des_Invite_CBT3",
     ConditionId = 4060,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_Invite.T_Entrance_Invite",
-    OpenConditionId = T.RT_6,
+    OpenConditionId = T.RT_7,
     OpenSystemDesc = {
       "UI_Disabled_Des_Invite",
       "UI_Disabled_InStoryMode"
@@ -400,7 +408,7 @@ return ReadOnly("UIUnlockRule", {
     ConditionId = 322,
     IsHideUnlockPopup = 1,
     OpenConditionId = T.RT_1,
-    OpenSystemDesc = T.RT_7,
+    OpenSystemDesc = T.RT_5,
     UIUnlockName = "UI_SHOP_TAB_ExploreBadge_EXChapter01",
     UIUnlockRuleId = "LonzaFortressShopTab"
   },
@@ -448,7 +456,7 @@ return ReadOnly("UIUnlockRule", {
     AfterUIUnlockDesc = "System_Des_Memory",
     ConditionId = 4470,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_Memory.T_Entrance_Memory",
-    OpenConditionId = T.RT_6,
+    OpenConditionId = T.RT_7,
     OpenSystemDesc = {
       "UI_Disabled_Des_Memory",
       "UI_Disabled_InStoryMode"
@@ -590,7 +598,7 @@ return ReadOnly("UIUnlockRule", {
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_Pve.T_Entrance_Pve",
     IsHideUnlockPopup = 1,
     OpenConditionId = T.RT_1,
-    OpenSystemDesc = T.RT_5,
+    OpenSystemDesc = T.RT_6,
     UIUnlockDesc = "UI_Locked_Des_Play",
     UIUnlockName = "MAIN_UI_PLAY",
     UIUnlockRuleId = "Play",
@@ -749,7 +757,7 @@ return ReadOnly("UIUnlockRule", {
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_Pve.T_Entrance_Pve",
     IsHideUnlockPopup = 1,
     OpenConditionId = T.RT_1,
-    OpenSystemDesc = T.RT_5,
+    OpenSystemDesc = T.RT_6,
     UIUnlockDesc = "UI_Locked_Des_Play",
     UIUnlockName = "UI_Squad",
     UIUnlockRuleId = "Squad",
@@ -871,7 +879,7 @@ return ReadOnly("UIUnlockRule", {
     ConditionId = 325,
     IsHideUnlockPopup = 1,
     OpenConditionId = T.RT_1,
-    OpenSystemDesc = T.RT_7,
+    OpenSystemDesc = T.RT_5,
     UIUnlockName = "UI_SHOP_TAB_ExploreBadge_East01",
     UIUnlockRuleId = "YanjinduShopTab"
   }

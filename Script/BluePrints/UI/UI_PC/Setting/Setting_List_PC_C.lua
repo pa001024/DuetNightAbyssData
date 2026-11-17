@@ -1,5 +1,7 @@
 require("UnLua")
 local S = Class("BluePrints.UI.BP_UIState_C")
+local KeyRegionOption = 1
+local KeyRegionChangeable = 2
 
 function S:Construct()
   self.Super.Construct(self)
@@ -31,10 +33,9 @@ function S:Init(Parent, TabName, RegionIndex, RegionName, IsInit)
   rawset(self, "Parent", Parent)
   rawset(self, "TabType", TabName)
   rawset(self, "RegionIndex", RegionIndex)
-  rawset(self, "RegionDefaultFold", false)
   rawset(self, "BanHover", false)
   rawset(self, "Parent", Parent)
-  if "Other" == TabName then
+  if "Other" == TabName or "Key" == TabName and "" == RegionName then
     self.Panel_Title:SetVisibility(UE4.ESlateVisibility.Collapsed)
   else
     self.Text_Title:SetText(GText(RegionName))
@@ -45,9 +46,10 @@ function S:Init(Parent, TabName, RegionIndex, RegionName, IsInit)
   end
   self:BindEvents()
   if IsInit then
+    rawset(self, "RegionDefaultFold", false)
     self:InitListOptions()
+    self:InitFoldState()
   end
-  self:InitFoldState()
   self:SetNavigationRuleCustomBoundary(UE4.EUINavigation.Up, {
     self,
     self.OnNavigateUp
@@ -277,11 +279,7 @@ end
 
 function S:InitListOptions()
   self.List_Options:ClearListItems()
-  if self.TabType == "Key" then
-    if 1 == self.RegionIndex then
-      EventManager:RemoveEvent(EventID.OnUpdateActionMapping, self)
-      EventManager:AddEvent(EventID.OnUpdateActionMapping, self, self.OnUpdateEngineActionMapping)
-    end
+  if self.TabType == "Key" and self.RegionIndex ~= KeyRegionOption then
     self:InitKeyListOptions(self.RegionIndex)
   else
     local OptionData = {}
@@ -448,20 +446,20 @@ end
 function S:InitKeySettingParameter()
   self.IsCanChanged = false
   self.HasBeenChanged = false
-  self.OldActionMappings = {}
   self.NewActionMappingKeyName = {}
   self.KeyMappingAction = {}
   self.ActionMappingKey = {}
   self.AllKeyMappingAction = {}
   self.AllActionMappingKey = {}
   self.SelectKeyContent = nil
-  self.InputSetting = nil
   self.ContentIndexWithAction = {}
 end
 
-function S:InitKeyListOptions(RegionIndex)
+function S:InitKeyListOptions(RegionIndex, PlanMapping)
   self:InitKeySettingParameter()
   self.List_Options:ClearListItems()
+  local Avatar = GWorld:GetAvatar()
+  PlanMapping = PlanMapping or Avatar and Avatar:GetKeyboardPlanMapping(self.Parent.KeyboardPlanIndex) or {}
   local KeyData = DataMgr.KeyboardMap
   self.KeyCanChanged = {}
   self.KeyIsActionMapping = {}
@@ -470,8 +468,8 @@ function S:InitKeyListOptions(RegionIndex)
     if not Data.IsShowInSetting then
     elseif Data.CanChanged then
       table.insert(self.KeyCanChanged, Data)
-      self.AllActionMappingKey[ActionName] = Data.Key
-      self.ActionMappingKey[ActionName] = Data.Key
+      self.AllActionMappingKey[ActionName] = PlanMapping[ActionName] or Data.Key
+      self.ActionMappingKey[ActionName] = PlanMapping[ActionName] or Data.Key
     elseif Data.IsActionMapping then
       table.insert(self.KeyIsActionMapping, Data)
       self.AllActionMappingKey[ActionName] = Data.Key
@@ -481,7 +479,7 @@ function S:InitKeyListOptions(RegionIndex)
     end
   end
   self.ContentId = 1
-  if 1 == RegionIndex then
+  if RegionIndex == KeyRegionChangeable then
     self:GetEngineActionMapping()
     self:AddKeyOptionContentItem(self.KeyCanChanged)
   else
@@ -537,68 +535,20 @@ function S:AddKeyOptionContentItem(KeyTable)
   self.List_Options:SetScrollbarVisibility(UIConst.VisibilityOp.Collapsed)
 end
 
-local function ResolveAxisActionName(AxisName, Scale)
-  local AxisMap = DataMgr.AxisName2ActionName[AxisName]
-  if not AxisMap then
-    return nil
-  end
-  local ScaleStr = tostring(Scale)
-  local ActionName = AxisMap[ScaleStr]
-  if ActionName then
-    return ActionName
-  end
-  local ScaleNum = tonumber(ScaleStr)
-  if not ScaleNum then
-    return nil
-  end
-  local ScaleInt = math.floor(ScaleNum)
-  ActionName = AxisMap[tostring(ScaleInt)]
-  if ActionName then
-    return ActionName
-  end
-  ActionName = AxisMap[string.format("%.1f", ScaleNum)]
-  if ActionName then
-    return ActionName
-  end
-  return nil
-end
-
 function S:GetEngineActionMapping()
-  self.InputSetting = UE4.UInputSettings.GetInputSettings()
-  local ActionMappings = self.InputSetting.ActionMappings:ToTable()
-  self.OldActionMappings = {}
-  for k, v in ipairs(ActionMappings) do
-    local Res = string.find(v.Key.KeyName, "Gamepad")
+  local InputSetting = UE4.UInputSettings.GetInputSettings()
+  for _, v in ipairs(InputSetting.ActionMappings:ToTable()) do
     local KeyData = DataMgr.KeyboardMap[v.ActionName]
-    if nil == Res and KeyData and KeyData.IsShowInSetting then
-      self.OldActionMappings[v.ActionName] = v
+    local IsFixedKey = KeyData and KeyData.IsShowInSetting and not KeyData.CanChanged
+    if IsFixedKey and not string.find(v.Key.KeyName, "Gamepad") then
       self.AllActionMappingKey[v.ActionName] = v.Key.KeyName
-      if self.ActionMappingKey[v.ActionName] then
-        self.ActionMappingKey[v.ActionName] = v.Key.KeyName
-      end
     end
   end
-  local AxisMappings = self.InputSetting.AxisMappings:ToTable()
-  for k, v in ipairs(AxisMappings) do
-    local Res = string.find(v.Key.KeyName, "Gamepad")
-    local Res2 = string.find(v.AxisName, "Talk")
-    if nil == Res2 and nil == Res and DataMgr.AxisName2ActionName[v.AxisName] then
-      local ActionName = ResolveAxisActionName(v.AxisName, v.Scale)
-      if ActionName then
-        self.OldActionMappings[ActionName] = v
-        self.AllActionMappingKey[ActionName] = v.Key.KeyName
-        if self.ActionMappingKey[ActionName] then
-          self.ActionMappingKey[ActionName] = v.Key.KeyName
-        end
-      end
-    end
-  end
-  self:CheckAvatar()
   self:InitKeyMappingAction()
 end
 
 function S:OnUpdateKeyMappingTable(NewKeyName, IsNeedSwitch)
-  if 2 == self.RegionIndex then
+  if self.RegionIndex ~= KeyRegionChangeable then
     return
   end
   local ConflictAction = ""
@@ -639,14 +589,16 @@ function S:OnUpdateKeyMappingTable(NewKeyName, IsNeedSwitch)
 end
 
 function S:CheckNewActionMappingKeyName()
-  if 2 == self.RegionIndex then
+  if self.RegionIndex ~= KeyRegionChangeable then
     return
   end
   local Avatar = GWorld:GetAvatar()
   local IsDifferent = false
-  if Avatar and Avatar.ActionMapping then
-    for ActionName, KeyName in pairs(self.NewActionMappingKeyName) do
-      if Avatar.ActionMapping[ActionName] ~= KeyName then
+  if Avatar then
+    IsDifferent = self.Parent.KeyboardPlanIndex ~= Avatar:GetCurrentKeyboardPlanIndex()
+    local CurrentMapping = Avatar:GetCurrentKeyMapping()
+    for ActionName, KeyName in pairs(self.ActionMappingKey) do
+      if CurrentMapping[ActionName] ~= KeyName then
         IsDifferent = true
       end
     end
@@ -663,19 +615,30 @@ function S:CheckNewActionMappingKeyName()
   end
 end
 
-function S:CheckAvatar()
-  if self.ActionMappingKey.Jump == nil then
+function S:RefreshKeyboardPlanPreview()
+  if self.TabType ~= "Key" or self.RegionIndex ~= KeyRegionChangeable then
     return
   end
-  local Avatar = GWorld:GetAvatar()
-  if Avatar and 0 == Avatar.ActionMapping:Length() then
-    self.Parent:BlockAllUIInput(true)
-    Avatar:UpdateActionMapping(self.ActionMappingKey)
+  self:InitKeyListOptions(self.RegionIndex)
+  self:CheckNewActionMappingKeyName()
+end
+
+function S:HasKeyEditsInPreview()
+  if self.TabType ~= "Key" or self.RegionIndex ~= KeyRegionChangeable then
+    return false
   end
+  local Avatar = GWorld:GetAvatar()
+  local PlanMapping = Avatar and Avatar:GetKeyboardPlanMapping(self.Parent.KeyboardPlanIndex) or {}
+  for ActionName, KeyName in pairs(self.ActionMappingKey) do
+    if PlanMapping[ActionName] ~= KeyName then
+      return true
+    end
+  end
+  return false
 end
 
 function S:InitKeyMappingAction()
-  if 2 == self.RegionIndex then
+  if self.RegionIndex ~= KeyRegionChangeable then
     return
   end
   self.AllKeyMappingAction = {}
@@ -847,55 +810,43 @@ function S:ConfirmChangeKey()
   end
 end
 
-function S:OnUpdateEngineActionMapping(Ret, ActionMapping)
-  self.Parent:BlockAllUIInput(false)
-  if 2 == self.RegionIndex then
+function S:SaveKeySetting()
+  if self.RegionIndex ~= KeyRegionChangeable then
     return
   end
-  if ErrorCode:Check(Ret) then
-    local AddActionList = {}
-    for ActionName, KeyName in pairs(ActionMapping) do
-      local OldActionMapping = self.OldActionMappings and self.OldActionMappings[ActionName] or nil
-      if not (OldActionMapping and OldActionMapping.Key) or not OldActionMapping.Key.KeyName then
-      elseif OldActionMapping.Key.KeyName ~= KeyName then
-        local ActionInfo = DataMgr.KeyboardMap[ActionName]
-        if ActionInfo and ActionInfo.AxisActionName then
-          local NewKey = UE4.EKeys[KeyName]
-          if NewKey then
-            self.InputSetting:RemoveAxisMapping(OldActionMapping)
-            local Scale = tonumber(ActionInfo.Scale)
-            OldActionMapping.Key = NewKey
-            OldActionMapping.Scale = Scale
-            table.insert(AddActionList, OldActionMapping)
-            HeroUSDKSubsystem():UploadTrackLog_Lua("key_bindings", {
-              key_bindings_info = {key_name = ActionName, key_binding = KeyName}
-            })
-          end
-        else
-          local NewKey = UE4.EKeys[KeyName]
-          if NewKey then
-            self.InputSetting:RemoveActionMapping(OldActionMapping)
-            OldActionMapping.Key = NewKey
-            self.InputSetting:AddActionMapping(OldActionMapping)
-            self.InputSetting:SaveKeyMappings()
-            HeroUSDKSubsystem():UploadTrackLog_Lua("key_bindings", {
-              key_bindings_info = {key_name = ActionName, key_binding = KeyName}
-            })
-          end
-        end
+  if self.ActionMappingKey.Jump == nil then
+    return
+  end
+  local Avatar = GWorld:GetAvatar()
+  if Avatar then
+    local ChangedKeys = {}
+    local CurrentMapping = Avatar:GetCurrentKeyMapping()
+    for ActionName, KeyName in pairs(self.ActionMappingKey) do
+      if CurrentMapping[ActionName] ~= KeyName then
+        ChangedKeys[ActionName] = KeyName
       end
     end
-    for _, value in pairs(AddActionList) do
-      self.InputSetting:AddAxisMapping(value)
+    local HadChanges = self.HasBeenChanged
+    self.Parent:BlockAllUIInput(true)
+    Avatar:SaveKeyboardPlan(self.Parent.KeyboardPlanIndex, self.ActionMappingKey, function(Ret)
+      self:OnKeyboardPlanSaved(Ret, ChangedKeys, HadChanges)
+    end)
+  end
+end
+
+function S:OnKeyboardPlanSaved(Ret, ChangedKeys, HadChanges)
+  self.Parent:BlockAllUIInput(false)
+  if ErrorCode:Check(Ret) then
+    for ActionName, KeyName in pairs(ChangedKeys) do
+      HeroUSDKSubsystem():UploadTrackLog_Lua("key_bindings", {
+        key_bindings_info = {key_name = ActionName, key_binding = KeyName}
+      })
     end
-    self.InputSetting:SaveKeyMappings()
-    if self.HasBeenChanged then
+    if HadChanges then
       UIManager(self):ShowUITip("CommonToastMain", GText("UI_OPTION_ChangeKeySuccess"))
     end
     self.IsCanChanged = false
-    self.HasBeenChanged = false
-    self.NewActionMappingKeyName = {}
-    EventManager:FireEvent(EventID.OnChangeKeyBoardSet)
+    self:CheckNewActionMappingKeyName()
   else
     UIManager(self):ShowUITip("CommonToastMain", GText("UI_OPTION_ChangeKeyFail"))
   end
@@ -904,67 +855,16 @@ function S:OnUpdateEngineActionMapping(Ret, ActionMapping)
   end
 end
 
-function S:SaveKeySetting()
-  if 2 == self.RegionIndex then
-    return
-  end
-  if self.ActionMappingKey.Jump == nil then
+function S:RestoreDefaultKeySet()
+  if self.RegionIndex ~= KeyRegionChangeable then
     return
   end
   local Avatar = GWorld:GetAvatar()
-  if Avatar then
-    self.Parent:BlockAllUIInput(true)
-    Avatar:UpdateActionMapping(self.ActionMappingKey)
-  end
-end
-
-function S:RestoreDefaultKeySet()
-  if 2 == self.RegionIndex then
+  if not Avatar then
     return
   end
-  local AddActionList = {}
-  for ActionName, ActionMapping in pairs(self.OldActionMappings) do
-    local DefaultKeyName
-    local ActionInfo = DataMgr.KeyboardMap[ActionName]
-    if ActionInfo then
-      DefaultKeyName = ActionInfo.Key
-    end
-    if nil ~= DefaultKeyName and ActionMapping.Key.KeyName ~= DefaultKeyName then
-      if ActionInfo.AxisActionName then
-        local NewKey = UE4.EKeys[DefaultKeyName]
-        if NewKey then
-          self.InputSetting:RemoveAxisMapping(self.OldActionMappings[ActionName])
-          local Scale = tonumber(ActionInfo.Scale)
-          ActionMapping.Key = NewKey
-          ActionMapping.Scale = Scale
-          table.insert(AddActionList, self.OldActionMappings[ActionName])
-          HeroUSDKSubsystem():UploadTrackLog_Lua("key_bindings", {
-            key_bindings_info = {key_name = ActionName, key_binding = DefaultKeyName}
-          })
-        end
-      else
-        self.InputSetting:RemoveActionMapping(ActionMapping)
-        local NewKey = UE4.EKeys[DefaultKeyName]
-        if NewKey then
-          ActionMapping.Key = NewKey
-          self.InputSetting:AddActionMapping(ActionMapping)
-          HeroUSDKSubsystem():UploadTrackLog_Lua("key_bindings", {
-            key_bindings_info = {key_name = ActionName, key_binding = DefaultKeyName}
-          })
-        end
-      end
-    end
-  end
-  for _, value in pairs(AddActionList) do
-    self.InputSetting:AddAxisMapping(value)
-  end
-  self.InputSetting:SaveKeyMappings()
-  self.ActionMappingKey = {}
-  for ActionName, Data in pairs(self.KeyCanChanged) do
-    self.ActionMappingKey[Data.ActionName] = Data.Key
-  end
+  self:InitKeyListOptions(self.RegionIndex, Avatar:GetKeyboardPlanMapping(self.Parent.KeyboardPlanIndex, true))
   self:SaveKeySetting()
-  self:InitKeyListOptions(self.RegionIndex)
 end
 
 function S:SaveSetting()
@@ -1009,14 +909,20 @@ function S:OnClickLeftMouseButton()
 end
 
 function S:PlayInAnim()
+  local IsInPlaying = EMUIAnimationSubsystem:EMAnimationIsPlaying(self, self.In)
   self:StopAllEMAnimations()
   EMUIAnimationSubsystem:EMPlayAnimation(self, self.Normal)
   self:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
-  EMUIAnimationSubsystem:EMPlayAnimation(self, self.In)
+  if IsInPlaying or self.IsListFolded then
+    self.List_Options:SetRenderOpacity(1)
+    self.List_Options:SetVisibility(self.IsListFolded and UE4.ESlateVisibility.Collapsed or UE4.ESlateVisibility.Visible)
+  else
+    EMUIAnimationSubsystem:EMPlayAnimation(self, self.In)
+  end
 end
 
 function S:OnParentTabSwitch()
-  if self.TabType ~= "Key" then
+  if self.TabType ~= "Key" or self.RegionIndex == KeyRegionOption then
     for i = 0, self.List_Options:GetNumItems() - 1 do
       local Item = self.List_Options:GetItemAt(i)
       if Item and Item.SelfWidget and Item.SelfWidget.OnParentTabSwitch then

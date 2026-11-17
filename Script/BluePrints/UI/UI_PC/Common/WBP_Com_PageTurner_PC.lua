@@ -30,7 +30,7 @@ function WBP_Com_PageTurner_PC:SwtichPagePointAnimation(CurrentPageIndex)
     return
   end
   PagePoint:StopAllAnimations()
-  PagePoint:PlayAnimation(PagePoint.Click, 0, 1, 0, 1, true)
+  PagePoint:PlayAnimation(PagePoint.Click)
 end
 
 function WBP_Com_PageTurner_PC:PageLeft(IsNeedLoop)
@@ -145,7 +145,11 @@ function WBP_Com_PageTurner_PC:InitPagePoint()
     return
   end
   self:AddDelayFrameFunc(function()
-    CurPoint:PlayAnimation(CurPoint.Click)
+    local Point = self.Root:GetChildAt(self.CurrentPageIndex - 1)
+    if not Point then
+      return
+    end
+    Point:PlayAnimation(Point.Click)
   end, 3, "DelayClick")
 end
 

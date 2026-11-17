@@ -354,45 +354,15 @@ return ReadOnly("BossSkillToast", {
     TipsStyle = "Common"
   },
   [8525001] = {
-    Duration = 4,
+    Duration = 5,
     ID = 8525001,
-    TextMapKey = "超载秒杀（待包装）",
+    TextMapKey = "BossSkillToast_Yidai_Skill04",
     TipsStyle = "Common"
   },
   [8525002] = {
-    Duration = 4,
-    ID = 8525002,
-    TextMapKey = "大范围激活（待包装）",
-    TipsStyle = "Common"
-  },
-  [8525003] = {
-    Duration = 4,
-    ID = 8525003,
-    TextMapKey = "追踪并激活（待包装）",
-    TipsStyle = "Common"
-  },
-  [8525004] = {
-    Duration = 2,
-    ID = 8525004,
-    TextMapKey = "浪潮（待包装）",
-    TipsStyle = "Common"
-  },
-  [8525005] = {
-    Duration = 4,
-    ID = 8525005,
-    TextMapKey = "十字升级（待包装）",
-    TipsStyle = "Common"
-  },
-  [8525006] = {
-    Duration = 4,
-    ID = 8525006,
-    TextMapKey = "三向激活（待包装）",
-    TipsStyle = "Common"
-  },
-  [8525007] = {
     Duration = 18,
-    ID = 8525007,
-    TextMapKey = "运动会（待包装）",
+    ID = 8525002,
+    TextMapKey = "BossSkillToast_Yidai_Skill10",
     TipsStyle = "Common"
   }
 })

@@ -65,34 +65,66 @@ function ServerDungeonBase:DungeonRewardEvent(Info)
   local function ServerDungeonCallback(FilterRewards, OtherParams)
     local Drops = FilterRewards.Drops
     local Exps = FilterRewards.Exps
+    local DropInstances = FilterRewards.DropInstances
+    local HasDrops = Drops and not CommonUtils.IsEmpty(Drops)
+    local HasDropInstances = DropInstances and not CommonUtils.IsEmpty(DropInstances)
     if Exps then
       self:NotifyGameModeDungeonEvent("ResolveExp", Exps, OtherParams)
     end
     print("ServerDungeonBase:DungeonRewardEvent:ServerDungeonCallback", Drops)
-    if not Drops or CommonUtils.IsEmpty(Drops) then
+    if not HasDrops and not HasDropInstances then
       return
     end
     local DropRes = {
       Reason = Info.Reason,
       Transform = Info.Transform,
       ExtraInfo = Info.ExtraInfo,
-      DropInfos = {}
+      DropInfos = {},
+      DropInstances = DropInstances
     }
-    for Id, DropCountTable in pairs(Drops) do
-      local DropId = tonumber(Id)
-      local DropInfo = {
-        DropId = DropId,
-        DropCountTable = DropCountTable,
-        UniqueIds = {}
-      }
-      local ExtraCount = RewardBox:FindCountByTag(DropCountTable, "Extra") or 0
-      local OtherCount = RewardBox:FindCountByTag(DropCountTable, "Normal") or 0
-      local TotalCount = ExtraCount + OtherCount
-      for i = 1, TotalCount do
-        local _DropInfo = self:CreateDrop(DropId)
-        table.insert(DropInfo.UniqueIds, _DropInfo.UniqueId)
+    if HasDrops then
+      for Id, DropCountTable in pairs(Drops) do
+        local DropId = tonumber(Id)
+        local DropData = DataMgr.Drop[DropId]
+        if not DropData or DropData.UseEffectType ~= CommonConst.DropUseEffectType.GetRandomEquip then
+          local DropInfo = {
+            DropId = DropId,
+            DropCountTable = DropCountTable,
+            UniqueIds = {}
+          }
+          local ExtraCount = RewardBox:FindCountByTag(DropCountTable, "Extra") or 0
+          local OtherCount = RewardBox:FindCountByTag(DropCountTable, "Normal") or 0
+          local TotalCount = ExtraCount + OtherCount
+          for i = 1, TotalCount do
+            local _DropInfo = self:CreateDrop(DropId)
+            table.insert(DropInfo.UniqueIds, _DropInfo.UniqueId)
+          end
+          table.insert(DropRes.DropInfos, DropInfo)
+        end
       end
-      table.insert(DropRes.DropInfos, DropInfo)
+    end
+    if HasDropInstances then
+      for _, DropInstance in pairs(DropInstances) do
+        local DropId = tonumber(DropInstance.DropId)
+        local DropData = DropId and DataMgr.Drop[DropId]
+        if DropData and DropData.UseEffectType == CommonConst.DropUseEffectType.GetRandomEquip and DropInstance.UniqueId and not DropInstance.AlreadyPickUp then
+          local _DropInfo = self:CreateDrop(DropId, DropInstance)
+          local Tag = DropInstance.Tag or RewardBox:GetTag("Normal")
+          table.insert(DropRes.DropInfos, {
+            DropId = DropId,
+            DropCountTable = {
+              [Tag] = 1
+            },
+            UniqueIds = {
+              _DropInfo.UniqueId
+            },
+            DropInstanceUniqueId = DropInstance.UniqueId
+          })
+        end
+      end
+    end
+    if CommonUtils.IsEmpty(DropRes.DropInfos) then
+      return
     end
     print("ServerDungeonBase:DungeonRewardEvent:ServerDungeonCallback", DropRes)
     self:NotifyGameModeCreatDrop(DropRes, OtherParams)

@@ -217,6 +217,14 @@ function M:StartFishingRound(bFromAuto, SmallToBigLureFishId)
     return false
   end
   local bIsSmallToBigCast = nil ~= SmallToBigLureFishId
+  local Avatar = GWorld:GetAvatar()
+  if Avatar and not self.bIsSpecial and not bIsSmallToBigCast then
+    local FishSpotAvatar = Avatar.FishingSpots[self.FishingSpotId]
+    if FishSpotAvatar and FishSpotAvatar.RemainFishCount <= 0 then
+      UIManager(self):ShowUITip(UIConst.Tip_CommonTop, string.format(GText("UI_Fishing_Toast_NoFish"), self.RootPage.RemainTimeStr))
+      return false
+    end
+  end
   if not bFromAuto then
     self:DismissAutoFishingSwitchNew()
   end
@@ -747,7 +755,7 @@ function M:OnFishHook(FishId, bIsSpecial)
       self:StopFullAutoFishingSession(false)
       self:SwitchFishing()
     end
-  elseif not self:CheckSkipAngling() then
+  else
     self:AddTimer(self.FishingHookResponseTime, self.OnFishHookTimeOut, false, 0, "OnFishHookTimeOut")
   end
 end
@@ -765,6 +773,9 @@ function M:CheckAutoFishingRodLevel(FishingRodId, FishId)
   if not FishingRodId or not FishId then
     return false
   end
+  if self:CheckGuaranteedAutoCatch(self.RootPage.FishingLureId) then
+    return true
+  end
   local FishingRodData = DataMgr.FishingRod[FishingRodId]
   local FishData = DataMgr.Fish[FishId]
   if not FishingRodData or not FishData then
@@ -773,6 +784,17 @@ function M:CheckAutoFishingRodLevel(FishingRodId, FishId)
   local AutoFishLevel = FishingRodData.AutoFishingLevel or 1
   local FishLevel = FishData.FishLevel or 1
   return AutoFishLevel >= FishLevel
+end
+
+function M:CheckGuaranteedAutoCatch(FishingLureId)
+  if not FishingLureId then
+    return false
+  end
+  local FishingLureData = DataMgr.FishingLure[FishingLureId]
+  if not FishingLureData or FishingLureData.Function ~= CommonConst.FishingLureEffect.Guaranteed then
+    return false
+  end
+  return self.RootPage:CheckSkipFishingPet()
 end
 
 function M:CheckSkipAngling()
@@ -981,9 +1003,7 @@ function M:OnAutoFishingRecast(AutoRound, SmallToBigLureFishId)
   end
   if not SmallToBigLureFishId then
     local FishingLureData = DataMgr.FishingLure[self.RootPage.FishingLureId]
-    local Avatar = GWorld:GetAvatar()
-    local FishingSpot = Avatar and Avatar.FishingSpots[self.FishingSpotId]
-    if not (FishingLureData and FishingLureData.ResourceId) or 0 == self.RootPage.Angling_Main:GetResourceCount(FishingLureData.ResourceId) or FishingSpot and not FishingSpot:CheckCanFish() then
+    if not (FishingLureData and FishingLureData.ResourceId) or 0 == self.RootPage.Angling_Main:GetResourceCount(FishingLureData.ResourceId) then
       self:StopFullAutoFishingSession(true)
       return
     end

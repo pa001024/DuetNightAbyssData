@@ -20,5 +20,6 @@ return ReadOnly("WeaponCostumeTemplate", {
   [3010615] = {SkinId = 3010615, WeaponCostumeId = 3010615},
   [3010905] = {SkinId = 3010905, WeaponCostumeId = 3010905},
   [3011002] = {SkinId = 3011002, WeaponCostumeId = 3011002},
+  [3011104] = {SkinId = 3011104, WeaponCostumeId = 3011104},
   [3011207] = {SkinId = 3011207, WeaponCostumeId = 3011207}
 })

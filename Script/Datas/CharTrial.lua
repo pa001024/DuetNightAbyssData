@@ -189,5 +189,10 @@ return ReadOnly("CharTrial", {
     CharTrialId = 101035,
     QuestRoleId = 410301,
     TrialDungeonId = 900002
+  },
+  [101036] = {
+    CharTrialId = 101036,
+    QuestRoleId = 320301,
+    TrialDungeonId = 900002
   }
 })

@@ -144,6 +144,7 @@ function Component:CheckCommonQuestActivityHasFinishRewardToGet(FinishRewardId, 
 end
 
 function Component:_OnPropChangeCommonQuestActivity(EventIDs, OldValue)
+  EventManager:FireEvent(EventID.OnCommonQuestActivityChanged, EventIDs, OldValue)
   GuildWarUtils.RefreshQuestReddot()
   AprilFoolDayUtils.RefreshQuestReddot()
   ReturnUtils.RefreshComeBackTaskQuestReddot()

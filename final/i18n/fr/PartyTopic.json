@@ -21236,6 +21236,47 @@
     ]
   },
   {
+    "id": 320301,
+    "charId": 3203,
+    "name": "Cadeau de visite",
+    "desc": "Entre brûlure et chaleur, il suffit parfois d’un rien pour que tout bascule.",
+    "memoryName": "Boisson : Réchauffement express",
+    "memoryDesc": "Les appareils les plus inattendus sont parfois ceux qui portent le plus vite à ébullition.",
+    "reward": 7050,
+    "consume": {
+      "19001": 2,
+      "19008": 2
+    }
+  },
+  {
+    "id": 320302,
+    "charId": 3203,
+    "name": "Les gens de bien",
+    "desc": "Les plus belles qualités s’expriment souvent en silence. Les gens de bien n’éprouvent jamais le besoin de les clamer haut et fort.",
+    "memoryName": "Boisson : Trésor inestimable",
+    "memoryDesc": "Un liquide sans couleur ni goût, source indispensable à toute vie, un trésor inestimable pourtant à portée de main.",
+    "reward": 7051,
+    "consume": {
+      "19002": 5,
+      "19006": 5,
+      "19007": 5
+    }
+  },
+  {
+    "id": 320303,
+    "charId": 3203,
+    "name": "Fleurs et bombes",
+    "desc": "Ce ne sont pas des fleurs qu’il faut pour créer un monde nouveau, mais des explosions.",
+    "memoryName": "Boisson : Délice corsé",
+    "memoryDesc": "Même le meilleur des crus, battu par le vent et le sable, finit par devenir âpre et difficile à avaler.",
+    "reward": 7052,
+    "consume": {
+      "19002": 8,
+      "19004": 8,
+      "19005": 8
+    }
+  },
+  {
     "id": 330101,
     "charId": 3301,
     "name": "Le travail de la récupératrice",

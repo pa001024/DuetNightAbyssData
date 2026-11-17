@@ -62,7 +62,8 @@ T.RT_13 = {
   [180135] = 1,
   [180136] = 2,
   [180137] = 3,
-  [180138] = 4
+  [180138] = 4,
+  AllElementBuffId = 180105
 }
 T.RT_14 = {
   180131,
@@ -410,43 +411,66 @@ T.RT_87 = {
   SkillGrade = T.RT_11,
   UIName = "UISkillSpliseUlti01"
 }
-T.RT_88 = {RideBuff = 510121, SummonerId = 510101}
-T.RT_89 = {
+T.RT_88 = {
+  ID = 49,
+  ScaleNode = "Main",
+  SkillGrade = T.RT_11,
+  UIName = "UISkillKajia"
+}
+T.RT_89 = {RideBuff = 510121, SummonerId = 510101}
+T.RT_90 = {
   ID = 5,
-  Params = T.RT_88,
+  Params = T.RT_89,
   ScaleNode = "Main",
   SkillGrade = T.RT_11,
   UIName = "UISkillSonglu"
 }
-T.RT_90 = {SummonerId = 420101}
 T.RT_91 = {
+  ID = 50,
+  ScaleNode = "Main",
+  SkillGrade = T.RT_11,
+  UIName = "UISkillKajia01"
+}
+T.RT_92 = {
+  ID = 51,
+  SkillGrade = T.RT_11,
+  TriggerBuffId = 310421,
+  UIName = "UIFaluUltiSkill"
+}
+T.RT_93 = {
+  ID = 52,
+  SkillGrade = T.RT_11,
+  UIName = "UIFaluUltiSkill_SP"
+}
+T.RT_94 = {SummonerId = 420101}
+T.RT_95 = {
   ID = 6,
-  Params = T.RT_90,
+  Params = T.RT_94,
   ScaleNode = "Main",
   SkillGrade = T.RT_11,
   UIName = "UISkillHeilong"
 }
-T.RT_92 = {310122}
-T.RT_93 = {
+T.RT_96 = {310122}
+T.RT_97 = {
   ID = 7,
-  RelatedBuffId = T.RT_92,
+  RelatedBuffId = T.RT_96,
   ScaleNode = "Main",
   SkillGrade = T.RT_11,
   TriggerBuffId = 310122,
   UIName = "UISkill2Linen"
 }
-T.RT_94 = {850405}
-T.RT_95 = {
+T.RT_98 = {850405}
+T.RT_99 = {
   ID = 8,
-  RelatedBuffId = T.RT_94,
+  RelatedBuffId = T.RT_98,
   SkillGrade = T.RT_11,
   TriggerBuffId = 850405,
   UIName = "UISkillSaqiUlti"
 }
-T.RT_96 = {310301}
-T.RT_97 = {
+T.RT_100 = {310301}
+T.RT_101 = {
   ID = 9,
-  RelatedBuffId = T.RT_96,
+  RelatedBuffId = T.RT_100,
   SkillGrade = T.RT_11,
   TriggerBuffId = 310301,
   UIName = "UISkilYeerUlti"
@@ -495,33 +519,15 @@ return ReadOnly("BattleCharUI", {
     [6] = T.RT_73
   },
   [5] = {
-    [0] = T.RT_89,
-    [1] = T.RT_89,
-    [2] = T.RT_89,
-    [3] = T.RT_89,
-    [4] = T.RT_89,
-    [5] = T.RT_89,
-    [6] = T.RT_89
+    [0] = T.RT_90,
+    [1] = T.RT_90,
+    [2] = T.RT_90,
+    [3] = T.RT_90,
+    [4] = T.RT_90,
+    [5] = T.RT_90,
+    [6] = T.RT_90
   },
   [6] = {
-    [0] = T.RT_91,
-    [1] = T.RT_91,
-    [2] = T.RT_91,
-    [3] = T.RT_91,
-    [4] = T.RT_91,
-    [5] = T.RT_91,
-    [6] = T.RT_91
-  },
-  [7] = {
-    [0] = T.RT_93,
-    [1] = T.RT_93,
-    [2] = T.RT_93,
-    [3] = T.RT_93,
-    [4] = T.RT_93,
-    [5] = T.RT_93,
-    [6] = T.RT_93
-  },
-  [8] = {
     [0] = T.RT_95,
     [1] = T.RT_95,
     [2] = T.RT_95,
@@ -530,7 +536,7 @@ return ReadOnly("BattleCharUI", {
     [5] = T.RT_95,
     [6] = T.RT_95
   },
-  [9] = {
+  [7] = {
     [0] = T.RT_97,
     [1] = T.RT_97,
     [2] = T.RT_97,
@@ -538,6 +544,24 @@ return ReadOnly("BattleCharUI", {
     [4] = T.RT_97,
     [5] = T.RT_97,
     [6] = T.RT_97
+  },
+  [8] = {
+    [0] = T.RT_99,
+    [1] = T.RT_99,
+    [2] = T.RT_99,
+    [3] = T.RT_99,
+    [4] = T.RT_99,
+    [5] = T.RT_99,
+    [6] = T.RT_99
+  },
+  [9] = {
+    [0] = T.RT_101,
+    [1] = T.RT_101,
+    [2] = T.RT_101,
+    [3] = T.RT_101,
+    [4] = T.RT_101,
+    [5] = T.RT_101,
+    [6] = T.RT_101
   },
   [10] = {
     [0] = T.RT_8,
@@ -886,5 +910,41 @@ return ReadOnly("BattleCharUI", {
     [4] = T.RT_87,
     [5] = T.RT_87,
     [6] = T.RT_87
+  },
+  [49] = {
+    [0] = T.RT_88,
+    [1] = T.RT_88,
+    [2] = T.RT_88,
+    [3] = T.RT_88,
+    [4] = T.RT_88,
+    [5] = T.RT_88,
+    [6] = T.RT_88
+  },
+  [50] = {
+    [0] = T.RT_91,
+    [1] = T.RT_91,
+    [2] = T.RT_91,
+    [3] = T.RT_91,
+    [4] = T.RT_91,
+    [5] = T.RT_91,
+    [6] = T.RT_91
+  },
+  [51] = {
+    [0] = T.RT_92,
+    [1] = T.RT_92,
+    [2] = T.RT_92,
+    [3] = T.RT_92,
+    [4] = T.RT_92,
+    [5] = T.RT_92,
+    [6] = T.RT_92
+  },
+  [52] = {
+    [0] = T.RT_93,
+    [1] = T.RT_93,
+    [2] = T.RT_93,
+    [3] = T.RT_93,
+    [4] = T.RT_93,
+    [5] = T.RT_93,
+    [6] = T.RT_93
   }
 })

@@ -4,6 +4,7 @@ local PersonInfoEditModel = require("BluePrints.UI.WBP.PersonInfo.Edit.PersonInf
 local PersonInfoDataModel = require("BluePrints.UI.WBP.PersonInfo.Data.PersonInfoDataModel")
 local GuildBaseInfo = require("BluePrints.UI.WBP.Guild.Common.GuildBaseInfo")
 local GuildWarUtils = require("BluePrints.UI.WBP.Activity.Widget.GuildWar.GuildWarUtils")
+local PersonInfoRankingParams = require("BluePrints.UI.WBP.PersonInfo.Data.PersonInfoRankingParams")
 local PreviewLevelHandoffMask = require("BluePrints.UI.Common.Preview.PreviewLevelHandoffMask")
 local M = Class("BluePrints.Common.MVC.Controller")
 M.PageEnum = {
@@ -22,6 +23,7 @@ function M:Init()
   self.CurPage = nil
   self.bIsHide = false
   self.HistoryRankOpenToken = 0
+  self.RankPrefetch = nil
 end
 
 function M:Destory()
@@ -48,6 +50,8 @@ function M:OpenView(PlayerInfo, ForceServerData)
     PersonInfoModel:SetPersonID(PlayerInfo.Uid)
   end
   self.CurPage = M.PageEnum.MainPage
+  self.RankPrefetch = nil
+  PersonInfoModel:CancelWaitOtherRaidRankRecord()
   PersonInfoModel:InitData(PlayerInfo)
   self.bIsHide = false
   self.bReturnMain = false
@@ -172,6 +176,7 @@ function M:OpenDataView()
   if -1 ~= self.MainPage.PersonInfoMainPage.SelectCharIndex and ActorController then
     ActorController:SetArmoryMontageTag(nil)
   end
+  self:PrefetchPersonalRanking()
 end
 
 function M:CreatDataPage()
@@ -414,8 +419,290 @@ function M:OpenGuildWarHistoryRank()
   OpenWithRecord(PersonInfoModel.OtherRaidSeasonRankRecord or {})
 end
 
+function M:PlaceOrLoadCommonRanking(Params)
+  local Manager = UIManager(self)
+  if not Manager then
+    return
+  end
+  local ExistRank = Manager:GetUI("CommonRanking")
+  if IsValid(ExistRank) then
+    if ExistRank._bIsClosing and type(ExistRank.ReloadWhileClosing) == "function" then
+      ExistRank:ReloadWhileClosing(Params)
+      return
+    end
+    local Entry = self.MainPage
+    if IsValid(Entry) then
+      local Page = Entry.PersonInfoMainPage
+      if IsValid(Page) then
+        Page.bStackCovered = true
+        PreviewLevelHandoffMask.Show(Entry)
+        local Service = Page.ActorController and Page.ActorController.SceneService
+        if Service and Service.UnloadScene then
+          Service:UnloadScene(true)
+        end
+      end
+    end
+    ExistRank._bStackCovered = nil
+    if ExistRank.PreviewScene then
+      ExistRank.PreviewScene.bStackCovered = nil
+    end
+    local bPlaced = Manager:PlaceUIStateToTop("CommonRanking")
+    if IsValid(ExistRank) then
+      local CurrentState = Manager.GetCurrentState and Manager:GetCurrentState() or nil
+      if bPlaced or CurrentState == ExistRank then
+        ExistRank:OnLoaded(Params)
+      end
+    end
+    return
+  end
+  Manager:LoadUINew("CommonRanking", Params)
+end
+
+local RANK_OPEN_TIMEOUT_SEC = 2
+local RANK_WAIT_BUDGET_SEC = 0.6
+
+function M:BuildRaidHistoryRows(RankRecord)
+  local BaseInfo = PersonInfoModel:GetGuildWarHistoryBaseInfo()
+  return PersonInfoModel:BuildGuildWarHistoryTopN(BaseInfo, RankRecord or {})
+end
+
+function M:PrefetchPersonalRanking()
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar or not PersonInfoModel:IsOwener() then
+    return
+  end
+  local Cache = self.RankPrefetch
+  if not Cache then
+    Cache = {
+      Rift = {State = "idle"},
+      Raid = {State = "idle"},
+      Waiters = {}
+    }
+    self.RankPrefetch = Cache
+  end
+  
+  local function Finish(Kind)
+    local Waiters = Cache.Waiters[Kind]
+    Cache.Waiters[Kind] = nil
+    if not Waiters then
+      return
+    end
+    for _, Cb in ipairs(Waiters) do
+      Cb(Cache[Kind].Records)
+    end
+  end
+  
+  local function Request(Kind, MethodName)
+    local Slot = Cache[Kind]
+    if Slot.State == "success" or Slot.State == "inflight" then
+      return
+    end
+    if type(Avatar[MethodName]) ~= "function" then
+      Slot.State = "failed"
+      return
+    end
+    Slot.State = "inflight"
+    Avatar[MethodName](Avatar, function(ErrCode, Ret)
+      if self.RankPrefetch ~= Cache then
+        return
+      end
+      if ErrorCode:Check(ErrCode) then
+        Slot.State = "success"
+        Slot.Records = Ret
+      else
+        Slot.State = "failed"
+        Slot.Records = nil
+      end
+      Finish(Kind)
+    end)
+  end
+  
+  Request("Raid", "GetRaidSeasonRankRecord")
+end
+
+function M:ConsumeRankPrefetch(Kind, OnReady)
+  local Cache = self.RankPrefetch
+  if not Cache then
+    return false
+  end
+  local Slot = Cache[Kind]
+  if not Slot then
+    return false
+  end
+  if Slot.State == "success" then
+    OnReady(Slot.Records)
+    return true
+  end
+  if Slot.State == "inflight" then
+    Cache.Waiters[Kind] = Cache.Waiters[Kind] or {}
+    table.insert(Cache.Waiters[Kind], OnReady)
+    return true
+  end
+  return false
+end
+
+function M:RefreshOpenRankingRaidTab(Rows)
+  local Manager = UIManager(self)
+  local RankUI = Manager and Manager:GetUI("CommonRanking") or nil
+  if not IsValid(RankUI) or type(RankUI.Params) ~= "table" then
+    return
+  end
+  if RankUI.Params.SourceTag ~= PersonInfoRankingParams.SourceTag then
+    return
+  end
+  local RaidTabId = PersonInfoRankingParams.RaidTabId
+  local ParamsTopN = RankUI.Params.TopNRankInfo
+  if type(ParamsTopN) ~= "table" or nil == ParamsTopN[RaidTabId] then
+    return
+  end
+  local NewRows = Rows or {}
+  ParamsTopN[RaidTabId] = NewRows
+  RankUI.TopNRankInfo = RankUI.TopNRankInfo or {}
+  RankUI.TopNRankInfo[RaidTabId] = NewRows
+  if RankUI.TopNContents then
+    RankUI.TopNContents[RaidTabId] = nil
+  end
+  if RankUI.TabId ~= RaidTabId then
+    return
+  end
+  if RankUI.UpdateRankInfos then
+    RankUI:UpdateRankInfos(RaidTabId)
+  end
+  if type(RankUI.Params.OnTabActivated) == "function" then
+    RankUI.Params.OnTabActivated(RankUI, RaidTabId, RaidTabId)
+  end
+end
+
+function M:OpenPersonalRanking()
+  DebugPrint("PersonInfo OpenPersonalRanking")
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar then
+    DebugPrint("PersonInfo OpenPersonalRanking no avatar")
+    return
+  end
+  self.HistoryRankOpenToken = (self.HistoryRankOpenToken or 0) + 1
+  local Token = self.HistoryRankOpenToken
+  PersonInfoModel:CancelWaitOtherRaidRankRecord()
+  local bOpened = false
+  local Pending = {Rift = nil, Raid = nil}
+  local bRiftDone, bRaidDone = true, false
+  local TimerKey = "PersonInfoRankOpenTimeout"
+  
+  local function OpenOnce()
+    if bOpened or self.IsDestroied or Token ~= self.HistoryRankOpenToken then
+      return
+    end
+    if not bRiftDone or not bRaidDone then
+      return
+    end
+    bOpened = true
+    self:StopTimer(TimerKey)
+    local TargetUid = PersonInfoModel:IsOwener() and Avatar.Uid or PersonInfoModel:GetOtherPersonUid()
+    self:PlaceOrLoadCommonRanking(PersonInfoRankingParams.Build(Pending.Rift or {}, Pending.Raid or {}, TargetUid))
+  end
+  
+  local function MarkRaidDone(Rows)
+    bRaidDone = true
+    Pending.Raid = Rows
+    if bOpened then
+      self:RefreshOpenRankingRaidTab(Rows)
+      return
+    end
+    OpenOnce()
+  end
+  
+  local bOwner = PersonInfoModel:IsOwener()
+  
+  local function ApplyOtherRaidRows()
+    local TargetUid = PersonInfoModel:GetOtherPersonUid()
+    local Cached = PersonInfoModel:GetOtherRaidRankRecord(TargetUid)
+    if not Cached and PersonInfoModel:HasRaidSeasonHistory() then
+      Cached = PersonInfoModel.OtherRaidSeasonRankRecord
+    end
+    if not Cached then
+      return false
+    end
+    MarkRaidDone(self:BuildRaidHistoryRows(Cached))
+    return true
+  end
+  
+  local bFlushImmediately = false
+  if bOwner then
+    self:AddTimer(RANK_OPEN_TIMEOUT_SEC, function()
+      bRiftDone = true
+      bRaidDone = true
+      OpenOnce()
+    end, false, 0, TimerKey, true)
+  else
+    local Budget = RANK_WAIT_BUDGET_SEC
+    local ReadyTime = PersonInfoModel.OtherInfoReadyTime
+    if ReadyTime and GWorld and GWorld.GetCurrentTime then
+      local Remain = Budget - (GWorld:GetCurrentTime() - ReadyTime)
+      if Budget > Remain then
+        Budget = Remain
+      end
+    end
+    if Budget > 0 then
+      self:AddTimer(Budget, function()
+        if not bRaidDone then
+          ApplyOtherRaidRows()
+        end
+        bRiftDone = true
+        bRaidDone = true
+        OpenOnce()
+      end, false, 0, TimerKey, true)
+    else
+      bFlushImmediately = true
+    end
+  end
+  if bOwner then
+    local bFromPrefetch = self:ConsumeRankPrefetch("Raid", function(Records)
+      if self.IsDestroied or Token ~= self.HistoryRankOpenToken then
+        return
+      end
+      MarkRaidDone(self:BuildRaidHistoryRows(Records))
+    end)
+    if not bFromPrefetch then
+      if type(Avatar.GetRaidSeasonRankRecord) == "function" then
+        Avatar:GetRaidSeasonRankRecord(function(ErrCode, Ret)
+          if self.IsDestroied or Token ~= self.HistoryRankOpenToken then
+            return
+          end
+          local Records = ErrorCode:Check(ErrCode) and Ret or nil
+          MarkRaidDone(self:BuildRaidHistoryRows(Records))
+        end)
+      else
+        MarkRaidDone(self:BuildRaidHistoryRows(nil))
+      end
+    end
+  elseif not ApplyOtherRaidRows() then
+    if PersonInfoModel:HasRaidSeasonHistory() then
+      DebugPrint("PersonInfo OpenPersonalRanking wait other raid rank record")
+      PersonInfoModel:WaitOtherRaidRankRecord(PersonInfoModel:GetOtherPersonUid(), function(RankRecord)
+        if self.IsDestroied or Token ~= self.HistoryRankOpenToken then
+          return
+        end
+        MarkRaidDone(self:BuildRaidHistoryRows(RankRecord))
+      end)
+    else
+      MarkRaidDone(self:BuildRaidHistoryRows(nil))
+    end
+  end
+  if bFlushImmediately then
+    if not bRaidDone then
+      ApplyOtherRaidRows()
+    end
+    bRiftDone = true
+    bRaidDone = true
+    OpenOnce()
+  end
+end
+
 function M:OnClose()
   self.HistoryRankOpenToken = (self.HistoryRankOpenToken or 0) + 1
+  self:StopTimer("PersonInfoRankOpenTimeout")
+  self.RankPrefetch = nil
+  PersonInfoModel:CancelWaitOtherRaidRankRecord()
   local FocusWidget = UIManager(self):GetLastestAndFocusableUIWidgetObj()
   if FocusWidget and FocusWidget.SetFocus_Lua and type(FocusWidget.SetFocus_Lua) == "function" then
     FocusWidget:SetFocus_Lua()

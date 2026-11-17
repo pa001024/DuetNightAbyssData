@@ -8,15 +8,19 @@ function M:InitContent(Params)
   if Params.IsGamePadIconVisible == false then
     self.IsGamePadIconVisible = false
   end
+  self.Btn_Cost.OnPressed:Clear()
   self.Btn_Cost.OnPressed:Add(self, function()
     self.Common_Item_Icon:OnMouseButtonDown()
   end)
+  self.Btn_Cost.OnReleased:Clear()
   self.Btn_Cost.OnReleased:Add(self, function()
     self.Common_Item_Icon:OnMouseButtonUp()
   end)
+  self.Btn_Cost.OnHovered:Clear()
   self.Btn_Cost.OnHovered:Add(self, function()
     self.Common_Item_Icon:OnMouseEnter()
   end)
+  self.Btn_Cost.OnUnhovered:Clear()
   self.Btn_Cost.OnUnhovered:Add(self, function()
     self.Common_Item_Icon:OnMouseLeave()
   end)
@@ -71,9 +75,12 @@ function M:InitContent(Params)
     self:RefreshOpInfoByInputDevice(self.GameInputModeSubsystem:GetCurrentInputType(), self.GameInputModeSubsystem:GetCurrentGamepadName())
   end
   if IsValid(self.GameInputModeSubsystem) then
+    self.GameInputModeSubsystem.OnInputMethodChanged:Remove(self, self.RefreshOpInfoByInputDevice)
     self.GameInputModeSubsystem.OnInputMethodChanged:Add(self, self.RefreshOpInfoByInputDevice)
   end
-  self.Common_Item_Icon.ItemDetails_MenuAnchor.ItemDetailsMenuAnchor.OnMenuOpenChanged:Add(self, self.ItemMenuAnchorChanged)
+  self.Common_Item_Icon:BindEvents(self, {
+    OnMenuOpenChanged = self.ItemMenuAnchorChanged
+  })
   self:InitConfig()
   self:InitGamePad(Params.KeyIconName)
   self.IsOpen = false
@@ -178,8 +185,7 @@ function M:ItemMenuAnchorChanged(IsOpen)
   if self.ItemMenuAnchorChangedCallback then
     self.ItemMenuAnchorChangedCallback(self.Owner, IsOpen)
   end
-  if not IsOpen and self.OpenByKey then
-    self.Common_Item_Icon:PlayAnimation(self.Common_Item_Icon.Normal)
+  if not IsOpen then
     self.OpenByKey = false
   end
 end

@@ -6,8 +6,10 @@ local ReadOnly = (DataMgr or {}).ReadOnly or function(n, x)
 end
 return ReadOnly("AttrConfig", {
   ATK = {
+    IconPath = "/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_ATK",
     Id = "ATK",
     Name = "Attr_ATK_Name",
+    ShowInDNASeasonBuff = 1,
     ShowInInspector = true,
     SortIndex1 = 1,
     SortIndex2 = 1,
@@ -181,6 +183,36 @@ return ReadOnly("AttrConfig", {
     SortIndex3 = 20.5,
     SortIndex4 = 20.5
   },
+  BonusDamage_Dark = {
+    Id = "BonusDamage_Dark",
+    IsPercent = true,
+    Name = "Attr_BonusDamage_Dark_Name"
+  },
+  BonusDamage_Fire = {
+    Id = "BonusDamage_Fire",
+    IsPercent = true,
+    Name = "Attr_BonusDamage_Fire_Name"
+  },
+  BonusDamage_Light = {
+    Id = "BonusDamage_Light",
+    IsPercent = true,
+    Name = "Attr_BonusDamage_Light_Name"
+  },
+  BonusDamage_Thunder = {
+    Id = "BonusDamage_Thunder",
+    IsPercent = true,
+    Name = "Attr_BonusDamage_Thunder_Name"
+  },
+  BonusDamage_Water = {
+    Id = "BonusDamage_Water",
+    IsPercent = true,
+    Name = "Attr_BonusDamage_Water_Name"
+  },
+  BonusDamage_Wind = {
+    Id = "BonusDamage_Wind",
+    IsPercent = true,
+    Name = "Attr_BonusDamage_Wind_Name"
+  },
   BulletConver = {
     AttrDesc = "ATTR_DESC_BulletConver",
     Id = "BulletConver",
@@ -247,8 +279,10 @@ return ReadOnly("AttrConfig", {
     Name = "Attr_CutTNRate_Name"
   },
   DEF = {
+    IconPath = "/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_DEFUP",
     Id = "DEF",
     Name = "Attr_DEF_Name",
+    ShowInDNASeasonBuff = 1,
     ShowInInspector = true,
     SortIndex1 = 12,
     SortIndex2 = 12,
@@ -275,6 +309,21 @@ return ReadOnly("AttrConfig", {
     SortIndex3 = 9.53,
     SortIndex4 = 9.53
   },
+  DamageRate_Melee_Normal = {
+    Id = "DamageRate_Melee_Normal",
+    IsPercent = true,
+    Name = "Attr_DamageRate_Melee_Normal_Name"
+  },
+  DamageRate_NoTag_S0DamageRate = {
+    Id = "DamageRate_NoTag_S0DamageRate",
+    IsPercent = true,
+    Name = "Attr_DamageRate_NoTag_S0DamageRate_Name"
+  },
+  DamageRate_Ranged_Normal = {
+    Id = "DamageRate_Ranged_Normal",
+    IsPercent = true,
+    Name = "Attr_DamageRate_Ranged_Normal_Name"
+  },
   DamageRate_Skill_Almighty = {
     Id = "DamageRate_Skill_Almighty",
     IsPercent = true,
@@ -295,6 +344,21 @@ return ReadOnly("AttrConfig", {
     SortIndex3 = 9.51,
     SortIndex4 = 9.51
   },
+  DamageRate_Summon_Normal = {
+    Id = "DamageRate_Summon_Normal",
+    IsPercent = true,
+    Name = "Attr_DamageRate_Summon_Normal_Name"
+  },
+  DamageRate_Weapon_Normal = {
+    Id = "DamageRate_Weapon_Normal",
+    IsPercent = true,
+    Name = "Attr_DamageRate_Weapon_Normal_Name",
+    ShowInInspector = true,
+    SortIndex1 = 9.51,
+    SortIndex2 = 9.51,
+    SortIndex3 = 9.51,
+    SortIndex4 = 9.51
+  },
   DamagedRate = {
     Id = "DamagedRate",
     IsPercent = true,
@@ -304,6 +368,16 @@ return ReadOnly("AttrConfig", {
     SortIndex2 = 9.6,
     SortIndex3 = 9.6,
     SortIndex4 = 9.6
+  },
+  DamagedRate_NoTag_Individual = {
+    Id = "DamagedRate_NoTag_Individual",
+    IsPercent = true,
+    Name = "Attr_DamagedRate_NoTag_Individual_Name"
+  },
+  DarkDamageRate = {
+    Id = "DarkDamageRate",
+    IsPercent = true,
+    Name = "Attr_DarkDamageRate_Name"
   },
   DropDistance = {
     Id = "DropDistance",
@@ -336,6 +410,11 @@ return ReadOnly("AttrConfig", {
     IsPercent = true,
     Name = "Attr_FallAttackRate_Name"
   },
+  FireDamageRate = {
+    Id = "FireDamageRate",
+    IsPercent = true,
+    Name = "Attr_FireDamageRate_Name"
+  },
   HeavyAttackRate = {
     Id = "HeavyAttackRate",
     IsPercent = true,
@@ -345,6 +424,21 @@ return ReadOnly("AttrConfig", {
     Id = "HitMontageRate",
     IsPercent = true,
     Name = "HitMontageRate_Name"
+  },
+  HpRecoverValue = {
+    AttrDesc = "ATTR_DESC_HpRecoverValue",
+    Id = "HpRecoverValue",
+    Name = "Attr_HpRecoverValue_Name",
+    ShowInInspector = true,
+    SortIndex1 = 10.5,
+    SortIndex2 = 10.5,
+    SortIndex3 = 10.5,
+    SortIndex4 = 10.5
+  },
+  HpRecoverValueModifierRate = {
+    Id = "HpRecoverValueModifierRate",
+    IsPercent = true,
+    Name = "Attr_HpRecoverValueModifierRate_Name"
   },
   HyperTriggerConvertRate = {
     AttrDesc = "Attr_DESC_HyperTriggerConvertRate",
@@ -382,6 +476,11 @@ return ReadOnly("AttrConfig", {
     SortIndex3 = 29,
     SortIndex4 = 29
   },
+  LightDamageRate = {
+    Id = "LightDamageRate",
+    IsPercent = true,
+    Name = "Attr_LightDamageRate_Name"
+  },
   MagazineCapacity = {
     Id = "MagazineCapacity",
     Name = "Attr_MagazineCapacity_Name",
@@ -396,8 +495,10 @@ return ReadOnly("AttrConfig", {
     Name = "Attr_MaxAvoidExecuteTimes_Name"
   },
   MaxES = {
+    IconPath = "/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_ESUP",
     Id = "MaxES",
     Name = "Attr_ES_Name",
+    ShowInDNASeasonBuff = 1,
     ShowInInspector = true,
     SortIndex1 = 11,
     SortIndex2 = 11,
@@ -405,8 +506,10 @@ return ReadOnly("AttrConfig", {
     SortIndex4 = 11
   },
   MaxHp = {
+    IconPath = "/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_HPUP",
     Id = "MaxHp",
     Name = "Attr_Hp_Name",
+    ShowInDNASeasonBuff = 1,
     ShowInInspector = true,
     SortIndex1 = 10,
     SortIndex2 = 10,
@@ -565,6 +668,11 @@ return ReadOnly("AttrConfig", {
     SortIndex3 = 17.2,
     SortIndex4 = 17.2
   },
+  ThunderDamageRate = {
+    Id = "ThunderDamageRate",
+    IsPercent = true,
+    Name = "Attr_ThunderDamageRate_Name"
+  },
   TriggerEsRate = {
     Id = "TriggerEsRate",
     IsPercent = true,
@@ -574,6 +682,26 @@ return ReadOnly("AttrConfig", {
     Id = "TriggerHpRate",
     IsPercent = true,
     Name = "Attr_TriggerHpRate_Name"
+  },
+  TriggerProbModifierRate_CMelee = {
+    Id = "TriggerProbModifierRate_CMelee",
+    IsPercent = true,
+    Name = "Attr_TriggerProbModifierRate_CMelee_Name"
+  },
+  TriggerProbModifierRate_CRanged = {
+    Id = "TriggerProbModifierRate_CRanged",
+    IsPercent = true,
+    Name = "Attr_TriggerProbModifierRate_CRanged_Name"
+  },
+  TriggerProbModifierRate_UMelee = {
+    Id = "TriggerProbModifierRate_UMelee",
+    IsPercent = true,
+    Name = "Attr_TriggerProbModifierRate_UMelee_Name"
+  },
+  TriggerProbModifierRate_URanged = {
+    Id = "TriggerProbModifierRate_URanged",
+    IsPercent = true,
+    Name = "Attr_TriggerProbModifierRate_URanged_Name"
   },
   TriggerProbModifierValue = {
     Id = "TriggerProbModifierValue",
@@ -596,10 +724,85 @@ return ReadOnly("AttrConfig", {
     SortIndex3 = 22,
     SortIndex4 = 22
   },
+  WalkSpeedModifier = {
+    Id = "WalkSpeedModifier",
+    IsPercent = true,
+    Name = "Attr_WalkSpeedModifier_Name",
+    ShowInInspector = true,
+    SortIndex1 = 13.5,
+    SortIndex2 = 13.5,
+    SortIndex3 = 13.5,
+    SortIndex4 = 13.5
+  },
+  WaterDamageRate = {
+    Id = "WaterDamageRate",
+    IsPercent = true,
+    Name = "Attr_WaterDamageRate_Name"
+  },
+  WeaponATKModifierRate_CMelee = {
+    Id = "WeaponATKModifierRate_CMelee",
+    IsPercent = true,
+    Name = "Attr_WeaponATKModifierRate_CMelee_Name"
+  },
+  WeaponATKModifierRate_CRanged = {
+    Id = "WeaponATKModifierRate_CRanged",
+    IsPercent = true,
+    Name = "Attr_WeaponATKModifierRate_CRanged_Name"
+  },
+  WeaponATKModifierRate_UMelee = {
+    Id = "WeaponATKModifierRate_UMelee",
+    IsPercent = true,
+    Name = "Attr_WeaponATKModifierRate_UMelee_Name"
+  },
+  WeaponATKModifierRate_URanged = {
+    Id = "WeaponATKModifierRate_URanged",
+    IsPercent = true,
+    Name = "Attr_WeaponATKModifierRate_URanged_Name"
+  },
+  WeaponCRDModifierRate_CMelee = {
+    Id = "WeaponCRDModifierRate_CMelee",
+    IsPercent = true,
+    Name = "Attr_WeaponCRDModifierRate_CMelee_Name"
+  },
+  WeaponCRDModifierRate_CRanged = {
+    Id = "WeaponCRDModifierRate_CRanged",
+    IsPercent = true,
+    Name = "Attr_WeaponCRDModifierRate_CRanged_Name"
+  },
+  WeaponCRDModifierRate_UMelee = {
+    Id = "WeaponCRDModifierRate_UMelee",
+    IsPercent = true,
+    Name = "Attr_WeaponCRDModifierRate_UMelee_Name"
+  },
+  WeaponCRDModifierRate_URanged = {
+    Id = "WeaponCRDModifierRate_URanged",
+    IsPercent = true,
+    Name = "Attr_WeaponCRDModifierRate_URanged_Name"
+  },
   WeaponCRIModifierRate = {
     Id = "WeaponCRIModifierRate",
     IsPercent = true,
     Name = "Attr_WeaponCRIModifierRate_Name"
+  },
+  WeaponCRIModifierRate_CMelee = {
+    Id = "WeaponCRIModifierRate_CMelee",
+    IsPercent = true,
+    Name = "Attr_WeaponCRIModifierRate_CMelee_Name"
+  },
+  WeaponCRIModifierRate_CRanged = {
+    Id = "WeaponCRIModifierRate_CRanged",
+    IsPercent = true,
+    Name = "Attr_WeaponCRIModifierRate_CRanged_Name"
+  },
+  WeaponCRIModifierRate_UMelee = {
+    Id = "WeaponCRIModifierRate_UMelee",
+    IsPercent = true,
+    Name = "Attr_WeaponCRIModifierRate_UMelee_Name"
+  },
+  WeaponCRIModifierRate_URanged = {
+    Id = "WeaponCRIModifierRate_URanged",
+    IsPercent = true,
+    Name = "Attr_WeaponCRIModifierRate_URanged_Name"
   },
   WeaponType = {
     Id = "WeaponType",
@@ -608,5 +811,10 @@ return ReadOnly("AttrConfig", {
     SortIndex2 = 0.5,
     SortIndex3 = 0.5,
     SortIndex4 = 0.5
+  },
+  WindDamageRate = {
+    Id = "WindDamageRate",
+    IsPercent = true,
+    Name = "Attr_WindDamageRate_Name"
   }
 })

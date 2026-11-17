@@ -16,8 +16,7 @@ function M:InitBaseView()
   self.Text_DetailTitleAchievement:SetText(GText("MAIN_UI_ACHIEVEMENT"))
   self.Title:SetText(GText("UI_Achievement_Title"))
   self.Text_DataTitle:SetText(GText("UI_PersonalPage_Recount_Name"))
-  self.Btn_PersonalInfo.Text_Button:SetText(GText("Event_Raid_Title"))
-  self.Btn_PersonalInfo.Button_Area.OnClicked:Add(self, self.OnClickHistoryRank)
+  self:BindRankingEntry()
   self:InitDetaildView()
   self:PlayAnimationForward(self.In)
   self.IsCloseing = false
@@ -100,6 +99,62 @@ function M:OnReturnKeyDown()
   end)
   self:PlayAnimationForward(self.Out)
   self.IsCloseing = true
+end
+
+local RankingButtonTextKey = "UI_Rift_RankOverview"
+local RankingClickOwner = {}
+
+function RankingClickOwner:OnClick()
+  PersonInfoController:OpenPersonalRanking()
+end
+
+local function ApplyRankingButtonText(Btn, Label)
+  if Btn.SetText then
+    Btn:SetText(Label)
+  end
+  
+  local function SetLabel(Widget)
+    if not (Widget and Widget.SetText) or Widget == Btn then
+      return
+    end
+    Widget:SetText(Label)
+    if Widget.SetVisibility then
+      Widget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+    end
+  end
+  
+  SetLabel(Btn.Text_Button)
+  if Btn.Text ~= Btn.Text_Button then
+    SetLabel(Btn.Text)
+  end
+end
+
+function M:BindRankingEntry()
+  local OldBtn = self.Btn_PersonalInfo
+  if OldBtn then
+    if OldBtn.Button_Area and OldBtn.Button_Area.OnClicked then
+      OldBtn.Button_Area.OnClicked:Clear()
+    end
+    OldBtn:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
+  local Btn = self.Btn_Ranking
+  if not Btn then
+    return
+  end
+  Btn:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  ApplyRankingButtonText(Btn, GText(RankingButtonTextKey))
+  if Btn.UnBindEventOnClickedByObj then
+    Btn:UnBindEventOnClickedByObj(RankingClickOwner)
+  end
+  if Btn.BindSingleEventOnClicked then
+    Btn:BindSingleEventOnClicked(RankingClickOwner, RankingClickOwner.OnClick)
+  elseif Btn.BindEventOnClicked then
+    Btn:BindEventOnClicked(RankingClickOwner, RankingClickOwner.OnClick)
+  end
+end
+
+function M:OnClickRanking()
+  PersonInfoController:OpenPersonalRanking()
 end
 
 function M:OnClickHistoryRank()

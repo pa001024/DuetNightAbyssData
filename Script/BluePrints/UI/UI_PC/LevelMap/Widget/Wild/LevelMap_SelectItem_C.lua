@@ -11,6 +11,7 @@ function M:Construct()
 end
 
 function M:Init(SelectPoint, MainMap)
+  self.SelectPoint = SelectPoint
   self.Button_Area.OnClicked:Clear()
   self.Button_Area.OnClicked:Add(self, function()
     MainMap:OnAreaClicked()
@@ -21,7 +22,7 @@ function M:Init(SelectPoint, MainMap)
   local ClassName = SelectPoint:GetClass():GetName()
   local Text = ""
   if "WBP_Map_Point_C" == ClassName then
-    self.Img_Icon:SetBrushFromTexture(SelectPoint.Img_Point.Brush.ResourceObject)
+    self.Img_Icon:SetBrushResourceObject(SelectPoint.Img_Point.Brush.ResourceObject)
     if SelectPoint.TargetQuestChainId then
       local QuestChainData = DataMgr.QuestChain[SelectPoint.TargetQuestChainId]
       if QuestChainData and QuestChainData.QuestChainName then
@@ -38,7 +39,7 @@ function M:Init(SelectPoint, MainMap)
       end
     end
   elseif "WBP_GuidePoint_MiniMap_C" == ClassName then
-    self.Img_Icon:SetBrushFromTexture(SelectPoint.Img_GuidePoint_Icon.Brush.ResourceObject)
+    self.Img_Icon:SetBrushResourceObject(SelectPoint.Img_GuidePoint_Icon.Brush.ResourceObject)
     local Avatar = GWorld:GetAvatar()
     local CurTrackingQuestChaindId = Avatar.TrackingQuestChainId
     local TrackingQuestId = Avatar.QuestChains[CurTrackingQuestChaindId].DoingQuestId
@@ -47,7 +48,7 @@ function M:Init(SelectPoint, MainMap)
       Text = GText(Info.QuestDescription)
     end
   elseif "WBP_Map_DispatchPointInfo_C" == ClassName then
-    self.Img_Icon:SetBrushFromTexture(SelectPoint.GuidePoint.Img_GuidePoint_Icon.Brush.ResourceObject)
+    self.Img_Icon:SetBrushResourceObject(SelectPoint.GuidePoint.Img_GuidePoint_Icon.Brush.ResourceObject)
     local UIId = DataMgr.Dispatch[SelectPoint.DispatchInfo.DispatchId].DispatchUIId
     local Name = DataMgr.DispatchUI[UIId].DispatchName
     Text = GText(Name)

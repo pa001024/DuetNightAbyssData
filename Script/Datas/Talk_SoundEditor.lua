@@ -3820,6 +3820,341 @@ return ReadOnly("Talk_SoundEditor", {
     SelectKey = "voice_ch_char_Kaao_vo_welcome",
     SoundLength = 8180
   },
+  voice_ch_char_Kajia_vo_appear = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_appear",
+    SoundLength = 3030
+  },
+  voice_ch_char_Kajia_vo_battleidle = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_battleidle",
+    SoundLength = 4460
+  },
+  voice_ch_char_Kajia_vo_birthday = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_birthday",
+    SoundLength = 20820
+  },
+  voice_ch_char_Kajia_vo_companio_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_companio_01",
+    SoundLength = 14690
+  },
+  voice_ch_char_Kajia_vo_companio_02_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_companio_02_1",
+    SoundLength = 9610
+  },
+  voice_ch_char_Kajia_vo_companio_02_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_companio_02_2",
+    SoundLength = 11660
+  },
+  voice_ch_char_Kajia_vo_companio_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_companio_03",
+    SoundLength = 13000
+  },
+  voice_ch_char_Kajia_vo_emotion_amaze_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_amaze_01",
+    SoundLength = 780
+  },
+  voice_ch_char_Kajia_vo_emotion_complacent_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_complacent_01",
+    SoundLength = 1100
+  },
+  voice_ch_char_Kajia_vo_emotion_conclude_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_conclude_01",
+    SoundLength = 1110
+  },
+  voice_ch_char_Kajia_vo_emotion_confuse_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_confuse_01",
+    SoundLength = 930
+  },
+  voice_ch_char_Kajia_vo_emotion_continue_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_continue_01",
+    SoundLength = 1020
+  },
+  voice_ch_char_Kajia_vo_emotion_disdain_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_disdain_01",
+    SoundLength = 490
+  },
+  voice_ch_char_Kajia_vo_emotion_dislike_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_dislike_01",
+    SoundLength = 680
+  },
+  voice_ch_char_Kajia_vo_emotion_dislike_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_dislike_02",
+    SoundLength = 710
+  },
+  voice_ch_char_Kajia_vo_emotion_dislike_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_dislike_03",
+    SoundLength = 980
+  },
+  voice_ch_char_Kajia_vo_emotion_excuse_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_excuse_01",
+    SoundLength = 930
+  },
+  voice_ch_char_Kajia_vo_emotion_happy_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_happy_01",
+    SoundLength = 630
+  },
+  voice_ch_char_Kajia_vo_emotion_happy_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_happy_02",
+    SoundLength = 630
+  },
+  voice_ch_char_Kajia_vo_emotion_happy_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_happy_03",
+    SoundLength = 930
+  },
+  voice_ch_char_Kajia_vo_emotion_hesitate_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_hesitate_01",
+    SoundLength = 1320
+  },
+  voice_ch_char_Kajia_vo_emotion_no_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_no_01",
+    SoundLength = 710
+  },
+  voice_ch_char_Kajia_vo_emotion_objection_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_objection_01",
+    SoundLength = 1040
+  },
+  voice_ch_char_Kajia_vo_emotion_personal_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_01",
+    SoundLength = 740
+  },
+  voice_ch_char_Kajia_vo_emotion_personal_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_02",
+    SoundLength = 680
+  },
+  voice_ch_char_Kajia_vo_emotion_personal_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_03",
+    SoundLength = 1120
+  },
+  voice_ch_char_Kajia_vo_emotion_personal_04 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_04",
+    SoundLength = 1640
+  },
+  voice_ch_char_Kajia_vo_emotion_personal_05 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_05",
+    SoundLength = 1090
+  },
+  voice_ch_char_Kajia_vo_emotion_realize_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_realize_01",
+    SoundLength = 1620
+  },
+  voice_ch_char_Kajia_vo_emotion_refute_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_refute_01",
+    SoundLength = 680
+  },
+  voice_ch_char_Kajia_vo_emotion_reply_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_reply_01",
+    SoundLength = 600
+  },
+  voice_ch_char_Kajia_vo_emotion_reply_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_reply_02",
+    SoundLength = 710
+  },
+  voice_ch_char_Kajia_vo_emotion_sigh_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_sigh_01",
+    SoundLength = 690
+  },
+  voice_ch_char_Kajia_vo_emotion_sigh_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_sigh_02",
+    SoundLength = 970
+  },
+  voice_ch_char_Kajia_vo_emotion_start_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_start_01",
+    SoundLength = 1050
+  },
+  voice_ch_char_Kajia_vo_emotion_start_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_start_02",
+    SoundLength = 1320
+  },
+  voice_ch_char_Kajia_vo_emotion_thank_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_thank_01",
+    SoundLength = 860
+  },
+  voice_ch_char_Kajia_vo_emotion_think_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_think_01",
+    SoundLength = 1350
+  },
+  voice_ch_char_Kajia_vo_emotion_understand_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_understand_01",
+    SoundLength = 640
+  },
+  voice_ch_char_Kajia_vo_emotion_unexpect_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_unexpect_01",
+    SoundLength = 490
+  },
+  voice_ch_char_Kajia_vo_emotion_yes_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_emotion_yes_01",
+    SoundLength = 810
+  },
+  voice_ch_char_Kajia_vo_fail = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_fail",
+    SoundLength = 4950
+  },
+  voice_ch_char_Kajia_vo_gain = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_gain",
+    SoundLength = 6520
+  },
+  voice_ch_char_Kajia_vo_idle = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_idle",
+    SoundLength = 10590
+  },
+  voice_ch_char_Kajia_vo_lvup = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_lvup",
+    SoundLength = 4160
+  },
+  voice_ch_char_Kajia_vo_mouth = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_mouth",
+    SoundLength = 11090
+  },
+  voice_ch_char_Kajia_vo_topic_01_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_01_1",
+    SoundLength = 2020
+  },
+  voice_ch_char_Kajia_vo_topic_01_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_01_2",
+    SoundLength = 3340
+  },
+  voice_ch_char_Kajia_vo_topic_01_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_01_3",
+    SoundLength = 13960
+  },
+  voice_ch_char_Kajia_vo_topic_01_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_01_4",
+    SoundLength = 7190
+  },
+  voice_ch_char_Kajia_vo_topic_01_5 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_01_5",
+    SoundLength = 8040
+  },
+  voice_ch_char_Kajia_vo_topic_02_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_02_1",
+    SoundLength = 8220
+  },
+  voice_ch_char_Kajia_vo_topic_02_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_02_2",
+    SoundLength = 5870
+  },
+  voice_ch_char_Kajia_vo_topic_02_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_02_3",
+    SoundLength = 12300
+  },
+  voice_ch_char_Kajia_vo_topic_02_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_02_4",
+    SoundLength = 11520
+  },
+  voice_ch_char_Kajia_vo_topic_02_5 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_02_5",
+    SoundLength = 13660
+  },
+  voice_ch_char_Kajia_vo_topic_03_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_03_1",
+    SoundLength = 3830
+  },
+  voice_ch_char_Kajia_vo_topic_03_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_03_2",
+    SoundLength = 8340
+  },
+  voice_ch_char_Kajia_vo_topic_03_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_03_3",
+    SoundLength = 15210
+  },
+  voice_ch_char_Kajia_vo_topic_03_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_03_4",
+    SoundLength = 5710
+  },
+  voice_ch_char_Kajia_vo_topic_04_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_04_1",
+    SoundLength = 11000
+  },
+  voice_ch_char_Kajia_vo_topic_04_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_04_2",
+    SoundLength = 9070
+  },
+  voice_ch_char_Kajia_vo_topic_04_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_04_3",
+    SoundLength = 7780
+  },
+  voice_ch_char_Kajia_vo_topic_04_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_04_4",
+    SoundLength = 14140
+  },
+  voice_ch_char_Kajia_vo_topic_04_5 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_topic_04_5",
+    SoundLength = 7580
+  },
+  voice_ch_char_Kajia_vo_victory = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_victory",
+    SoundLength = 4040
+  },
+  voice_ch_char_Kajia_vo_welcome = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+    SelectKey = "voice_ch_char_Kajia_vo_welcome",
+    SoundLength = 8550
+  },
   voice_ch_char_Kami_vo_appear = {
     ProgrammerSoundPath = "event:/voice/ch/char/Kami/vo",
     SelectKey = "voice_ch_char_Kami_vo_appear",
@@ -4809,6 +5144,366 @@ return ReadOnly("Talk_SoundEditor", {
     ProgrammerSoundPath = "event:/voice/ch/char/Landi/vo",
     SelectKey = "voice_ch_char_Landi_vo_welcome",
     SoundLength = 13980
+  },
+  voice_ch_char_Lilikou_vo_appear = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_appear",
+    SoundLength = 4110
+  },
+  voice_ch_char_Lilikou_vo_battleidle = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_battleidle",
+    SoundLength = 2750
+  },
+  voice_ch_char_Lilikou_vo_birthday = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_birthday",
+    SoundLength = 24590
+  },
+  voice_ch_char_Lilikou_vo_companio_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_companio_01",
+    SoundLength = 11830
+  },
+  voice_ch_char_Lilikou_vo_companio_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_companio_02",
+    SoundLength = 5140
+  },
+  voice_ch_char_Lilikou_vo_companio_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_companio_03",
+    SoundLength = 16620
+  },
+  voice_ch_char_Lilikou_vo_emotion_amaze_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_amaze_01",
+    SoundLength = 750
+  },
+  voice_ch_char_Lilikou_vo_emotion_amaze_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_amaze_02",
+    SoundLength = 700
+  },
+  voice_ch_char_Lilikou_vo_emotion_complacent_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_complacent_01",
+    SoundLength = 750
+  },
+  voice_ch_char_Lilikou_vo_emotion_conclude_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_conclude_01",
+    SoundLength = 1680
+  },
+  voice_ch_char_Lilikou_vo_emotion_confuse_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_confuse_01",
+    SoundLength = 670
+  },
+  voice_ch_char_Lilikou_vo_emotion_continue_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_continue_01",
+    SoundLength = 1050
+  },
+  voice_ch_char_Lilikou_vo_emotion_disdain_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_disdain_01",
+    SoundLength = 2080
+  },
+  voice_ch_char_Lilikou_vo_emotion_dislike_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_dislike_01",
+    SoundLength = 1290
+  },
+  voice_ch_char_Lilikou_vo_emotion_dislike_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_dislike_02",
+    SoundLength = 1140
+  },
+  voice_ch_char_Lilikou_vo_emotion_dislike_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_dislike_03",
+    SoundLength = 1570
+  },
+  voice_ch_char_Lilikou_vo_emotion_excuse_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_excuse_01",
+    SoundLength = 920
+  },
+  voice_ch_char_Lilikou_vo_emotion_happy_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_happy_01",
+    SoundLength = 720
+  },
+  voice_ch_char_Lilikou_vo_emotion_happy_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_happy_02",
+    SoundLength = 1090
+  },
+  voice_ch_char_Lilikou_vo_emotion_happy_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_happy_03",
+    SoundLength = 1750
+  },
+  voice_ch_char_Lilikou_vo_emotion_hesitate_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_hesitate_01",
+    SoundLength = 1460
+  },
+  voice_ch_char_Lilikou_vo_emotion_no_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_no_01",
+    SoundLength = 760
+  },
+  voice_ch_char_Lilikou_vo_emotion_objection_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_objection_01",
+    SoundLength = 1250
+  },
+  voice_ch_char_Lilikou_vo_emotion_personal_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_01",
+    SoundLength = 800
+  },
+  voice_ch_char_Lilikou_vo_emotion_personal_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_02",
+    SoundLength = 1080
+  },
+  voice_ch_char_Lilikou_vo_emotion_personal_03 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_03",
+    SoundLength = 1490
+  },
+  voice_ch_char_Lilikou_vo_emotion_personal_04 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_04",
+    SoundLength = 960
+  },
+  voice_ch_char_Lilikou_vo_emotion_personal_05 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_05",
+    SoundLength = 1000
+  },
+  voice_ch_char_Lilikou_vo_emotion_realize_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_realize_01",
+    SoundLength = 2280
+  },
+  voice_ch_char_Lilikou_vo_emotion_refute_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_refute_01",
+    SoundLength = 1370
+  },
+  voice_ch_char_Lilikou_vo_emotion_reply_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_reply_01",
+    SoundLength = 610
+  },
+  voice_ch_char_Lilikou_vo_emotion_reply_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_reply_02",
+    SoundLength = 710
+  },
+  voice_ch_char_Lilikou_vo_emotion_sigh_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_sigh_01",
+    SoundLength = 890
+  },
+  voice_ch_char_Lilikou_vo_emotion_sigh_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_sigh_02",
+    SoundLength = 1170
+  },
+  voice_ch_char_Lilikou_vo_emotion_start_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_start_01",
+    SoundLength = 1080
+  },
+  voice_ch_char_Lilikou_vo_emotion_start_02 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_start_02",
+    SoundLength = 880
+  },
+  voice_ch_char_Lilikou_vo_emotion_thank_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_thank_01",
+    SoundLength = 830
+  },
+  voice_ch_char_Lilikou_vo_emotion_think_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_think_01",
+    SoundLength = 1510
+  },
+  voice_ch_char_Lilikou_vo_emotion_understand_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_understand_01",
+    SoundLength = 750
+  },
+  voice_ch_char_Lilikou_vo_emotion_unexpect_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_unexpect_01",
+    SoundLength = 570
+  },
+  voice_ch_char_Lilikou_vo_emotion_yes_01 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_emotion_yes_01",
+    SoundLength = 750
+  },
+  voice_ch_char_Lilikou_vo_fail = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_fail",
+    SoundLength = 3630
+  },
+  voice_ch_char_Lilikou_vo_gain_m = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_gain_m",
+    SoundLength = 9200
+  },
+  voice_ch_char_Lilikou_vo_idle = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_idle",
+    SoundLength = 26150
+  },
+  voice_ch_char_Lilikou_vo_lvup = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_lvup",
+    SoundLength = 1180
+  },
+  voice_ch_char_Lilikou_vo_mouth = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_mouth",
+    SoundLength = 12570
+  },
+  voice_ch_char_Lilikou_vo_topic_01_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_01_1",
+    SoundLength = 14630
+  },
+  voice_ch_char_Lilikou_vo_topic_01_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_01_2",
+    SoundLength = 11700
+  },
+  voice_ch_char_Lilikou_vo_topic_01_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_01_3",
+    SoundLength = 14090
+  },
+  voice_ch_char_Lilikou_vo_topic_01_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_01_4",
+    SoundLength = 6700
+  },
+  voice_ch_char_Lilikou_vo_topic_02_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_02_1",
+    SoundLength = 9110
+  },
+  voice_ch_char_Lilikou_vo_topic_02_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_02_2",
+    SoundLength = 12780
+  },
+  voice_ch_char_Lilikou_vo_topic_02_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_02_3",
+    SoundLength = 15960
+  },
+  voice_ch_char_Lilikou_vo_topic_02_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_02_4",
+    SoundLength = 11230
+  },
+  voice_ch_char_Lilikou_vo_topic_02_5 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_02_5",
+    SoundLength = 7130
+  },
+  voice_ch_char_Lilikou_vo_topic_02_6 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_02_6",
+    SoundLength = 15110
+  },
+  voice_ch_char_Lilikou_vo_topic_02_7 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_02_7",
+    SoundLength = 8790
+  },
+  voice_ch_char_Lilikou_vo_topic_03_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_03_1",
+    SoundLength = 8570
+  },
+  voice_ch_char_Lilikou_vo_topic_03_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_03_2",
+    SoundLength = 8100
+  },
+  voice_ch_char_Lilikou_vo_topic_03_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_03_3",
+    SoundLength = 13960
+  },
+  voice_ch_char_Lilikou_vo_topic_03_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_03_4",
+    SoundLength = 12240
+  },
+  voice_ch_char_Lilikou_vo_topic_03_5 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_03_5",
+    SoundLength = 11780
+  },
+  voice_ch_char_Lilikou_vo_topic_04_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_04_1",
+    SoundLength = 7990
+  },
+  voice_ch_char_Lilikou_vo_topic_04_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_04_2",
+    SoundLength = 9870
+  },
+  voice_ch_char_Lilikou_vo_topic_04_3 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_04_3",
+    SoundLength = 12860
+  },
+  voice_ch_char_Lilikou_vo_topic_04_4 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_04_4",
+    SoundLength = 4820
+  },
+  voice_ch_char_Lilikou_vo_topic_04_5 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_04_5",
+    SoundLength = 14380
+  },
+  voice_ch_char_Lilikou_vo_topic_04_6 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_04_6",
+    SoundLength = 4060
+  },
+  voice_ch_char_Lilikou_vo_topic_05_1 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_05_1",
+    SoundLength = 14380
+  },
+  voice_ch_char_Lilikou_vo_topic_05_2 = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_topic_05_2",
+    SoundLength = 16280
+  },
+  voice_ch_char_Lilikou_vo_victory = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_victory",
+    SoundLength = 2960
+  },
+  voice_ch_char_Lilikou_vo_welcome = {
+    ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+    SelectKey = "voice_ch_char_Lilikou_vo_welcome",
+    SoundLength = 11130
   },
   voice_ch_char_Linen_vo_appear = {
     ProgrammerSoundPath = "event:/voice/ch/char/Linen/vo",
@@ -115976,6 +116671,346 @@ return ReadOnly("Talk_SoundEditor", {
     SelectKey = "voice_en_char_Kaao_vo_welcome",
     SoundLength = 7220
   },
+  voice_en_char_Kajia_vo_appear = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_appear",
+    SoundLength = 4230
+  },
+  voice_en_char_Kajia_vo_battleidle = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_battleidle",
+    SoundLength = 7510
+  },
+  voice_en_char_Kajia_vo_birthday = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_birthday",
+    SoundLength = 17160
+  },
+  voice_en_char_Kajia_vo_companio_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_companio_01",
+    SoundLength = 17920
+  },
+  voice_en_char_Kajia_vo_companio_02_1 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_companio_02_1",
+    SoundLength = 10370
+  },
+  voice_en_char_Kajia_vo_companio_02_2 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_companio_02_2",
+    SoundLength = 9910
+  },
+  voice_en_char_Kajia_vo_companio_03 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_companio_03",
+    SoundLength = 8980
+  },
+  voice_en_char_Kajia_vo_emotion_amaze_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_amaze_01",
+    SoundLength = 950
+  },
+  voice_en_char_Kajia_vo_emotion_amaze_02 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_amaze_02",
+    SoundLength = 870
+  },
+  voice_en_char_Kajia_vo_emotion_complacent_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_complacent_01",
+    SoundLength = 660
+  },
+  voice_en_char_Kajia_vo_emotion_conclude_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_conclude_01",
+    SoundLength = 1040
+  },
+  voice_en_char_Kajia_vo_emotion_confuse_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_confuse_01",
+    SoundLength = 930
+  },
+  voice_en_char_Kajia_vo_emotion_continue_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_continue_01",
+    SoundLength = 820
+  },
+  voice_en_char_Kajia_vo_emotion_disdain_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_disdain_01",
+    SoundLength = 740
+  },
+  voice_en_char_Kajia_vo_emotion_dislike_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_dislike_01",
+    SoundLength = 550
+  },
+  voice_en_char_Kajia_vo_emotion_dislike_02 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_dislike_02",
+    SoundLength = 670
+  },
+  voice_en_char_Kajia_vo_emotion_dislike_03 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_dislike_03",
+    SoundLength = 1330
+  },
+  voice_en_char_Kajia_vo_emotion_excuse_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_excuse_01",
+    SoundLength = 1150
+  },
+  voice_en_char_Kajia_vo_emotion_happy_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_happy_01",
+    SoundLength = 670
+  },
+  voice_en_char_Kajia_vo_emotion_happy_02 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_happy_02",
+    SoundLength = 930
+  },
+  voice_en_char_Kajia_vo_emotion_happy_03 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_happy_03",
+    SoundLength = 1390
+  },
+  voice_en_char_Kajia_vo_emotion_hesitate_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_hesitate_01",
+    SoundLength = 1020
+  },
+  voice_en_char_Kajia_vo_emotion_no_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_no_01",
+    SoundLength = 760
+  },
+  voice_en_char_Kajia_vo_emotion_objection_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_objection_01",
+    SoundLength = 1200
+  },
+  voice_en_char_Kajia_vo_emotion_personal_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_personal_01",
+    SoundLength = 1910
+  },
+  voice_en_char_Kajia_vo_emotion_personal_02 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_personal_02",
+    SoundLength = 910
+  },
+  voice_en_char_Kajia_vo_emotion_personal_03 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_personal_03",
+    SoundLength = 1160
+  },
+  voice_en_char_Kajia_vo_emotion_personal_04 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_personal_04",
+    SoundLength = 1910
+  },
+  voice_en_char_Kajia_vo_emotion_personal_05 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_personal_05",
+    SoundLength = 1000
+  },
+  voice_en_char_Kajia_vo_emotion_realize_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_realize_01",
+    SoundLength = 1400
+  },
+  voice_en_char_Kajia_vo_emotion_refute_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_refute_01",
+    SoundLength = 770
+  },
+  voice_en_char_Kajia_vo_emotion_reply_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_reply_01",
+    SoundLength = 650
+  },
+  voice_en_char_Kajia_vo_emotion_reply_02 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_reply_02",
+    SoundLength = 1100
+  },
+  voice_en_char_Kajia_vo_emotion_sigh_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_sigh_01",
+    SoundLength = 720
+  },
+  voice_en_char_Kajia_vo_emotion_sigh_02 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_sigh_02",
+    SoundLength = 1410
+  },
+  voice_en_char_Kajia_vo_emotion_start_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_start_01",
+    SoundLength = 1300
+  },
+  voice_en_char_Kajia_vo_emotion_start_02 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_start_02",
+    SoundLength = 1310
+  },
+  voice_en_char_Kajia_vo_emotion_thank_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_thank_01",
+    SoundLength = 1060
+  },
+  voice_en_char_Kajia_vo_emotion_think_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_think_01",
+    SoundLength = 980
+  },
+  voice_en_char_Kajia_vo_emotion_understand_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_understand_01",
+    SoundLength = 810
+  },
+  voice_en_char_Kajia_vo_emotion_unexpect_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_unexpect_01",
+    SoundLength = 630
+  },
+  voice_en_char_Kajia_vo_emotion_yes_01 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_emotion_yes_01",
+    SoundLength = 1220
+  },
+  voice_en_char_Kajia_vo_fail = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_fail",
+    SoundLength = 4340
+  },
+  voice_en_char_Kajia_vo_gain = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_gain",
+    SoundLength = 6160
+  },
+  voice_en_char_Kajia_vo_idle = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_idle",
+    SoundLength = 11450
+  },
+  voice_en_char_Kajia_vo_lvup = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_lvup",
+    SoundLength = 4410
+  },
+  voice_en_char_Kajia_vo_mouth = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_mouth",
+    SoundLength = 8180
+  },
+  voice_en_char_Kajia_vo_topic_01_1 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_01_1",
+    SoundLength = 3020
+  },
+  voice_en_char_Kajia_vo_topic_01_2 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_01_2",
+    SoundLength = 4080
+  },
+  voice_en_char_Kajia_vo_topic_01_3 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_01_3",
+    SoundLength = 19510
+  },
+  voice_en_char_Kajia_vo_topic_01_4 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_01_4",
+    SoundLength = 9340
+  },
+  voice_en_char_Kajia_vo_topic_01_5 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_01_5",
+    SoundLength = 5900
+  },
+  voice_en_char_Kajia_vo_topic_02_1 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_02_1",
+    SoundLength = 9280
+  },
+  voice_en_char_Kajia_vo_topic_02_2 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_02_2",
+    SoundLength = 6280
+  },
+  voice_en_char_Kajia_vo_topic_02_3 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_02_3",
+    SoundLength = 12130
+  },
+  voice_en_char_Kajia_vo_topic_02_4 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_02_4",
+    SoundLength = 10080
+  },
+  voice_en_char_Kajia_vo_topic_02_5 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_02_5",
+    SoundLength = 14280
+  },
+  voice_en_char_Kajia_vo_topic_03_1 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_03_1",
+    SoundLength = 5710
+  },
+  voice_en_char_Kajia_vo_topic_03_2 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_03_2",
+    SoundLength = 10470
+  },
+  voice_en_char_Kajia_vo_topic_03_3 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_03_3",
+    SoundLength = 10350
+  },
+  voice_en_char_Kajia_vo_topic_03_4 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_03_4",
+    SoundLength = 5060
+  },
+  voice_en_char_Kajia_vo_topic_04_1 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_04_1",
+    SoundLength = 11110
+  },
+  voice_en_char_Kajia_vo_topic_04_2 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_04_2",
+    SoundLength = 8490
+  },
+  voice_en_char_Kajia_vo_topic_04_3 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_04_3",
+    SoundLength = 8160
+  },
+  voice_en_char_Kajia_vo_topic_04_4 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_04_4",
+    SoundLength = 12550
+  },
+  voice_en_char_Kajia_vo_topic_04_5 = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_topic_04_5",
+    SoundLength = 8590
+  },
+  voice_en_char_Kajia_vo_victory = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_victory",
+    SoundLength = 2820
+  },
+  voice_en_char_Kajia_vo_welcome = {
+    ProgrammerSoundPath = "event:/voice/en/char/Kajia/vo",
+    SelectKey = "voice_en_char_Kajia_vo_welcome",
+    SoundLength = 7590
+  },
   voice_en_char_Kami_vo_appear = {
     ProgrammerSoundPath = "event:/voice/en/char/Kami/vo",
     SelectKey = "voice_en_char_Kami_vo_appear",
@@ -223240,6 +224275,351 @@ return ReadOnly("Talk_SoundEditor", {
     SelectKey = "voice_jp_char_Kaao_vo_welcome",
     SoundLength = 8480
   },
+  voice_jp_char_Kajia_vo_appear = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_appear",
+    SoundLength = 4780
+  },
+  voice_jp_char_Kajia_vo_battleidle = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_battleidle",
+    SoundLength = 5390
+  },
+  voice_jp_char_Kajia_vo_birthday = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_birthday",
+    SoundLength = 23660
+  },
+  voice_jp_char_Kajia_vo_companio_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_companio_01",
+    SoundLength = 17160
+  },
+  voice_jp_char_Kajia_vo_companio_02_1 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_companio_02_1",
+    SoundLength = 10650
+  },
+  voice_jp_char_Kajia_vo_companio_02_2 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_companio_02_2",
+    SoundLength = 16870
+  },
+  voice_jp_char_Kajia_vo_companio_03 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_companio_03",
+    SoundLength = 16080
+  },
+  voice_jp_char_Kajia_vo_emotion_amaze_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_amaze_01",
+    SoundLength = 740
+  },
+  voice_jp_char_Kajia_vo_emotion_amaze_02 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_amaze_02",
+    SoundLength = 860
+  },
+  voice_jp_char_Kajia_vo_emotion_complacent_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_complacent_01",
+    SoundLength = 1210
+  },
+  voice_jp_char_Kajia_vo_emotion_conclude_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_conclude_01",
+    SoundLength = 1480
+  },
+  voice_jp_char_Kajia_vo_emotion_confuse_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_confuse_01",
+    SoundLength = 1550
+  },
+  voice_jp_char_Kajia_vo_emotion_continue_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_continue_01",
+    SoundLength = 1210
+  },
+  voice_jp_char_Kajia_vo_emotion_disdain_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_disdain_01",
+    SoundLength = 740
+  },
+  voice_jp_char_Kajia_vo_emotion_dislike_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_dislike_01",
+    SoundLength = 1050
+  },
+  voice_jp_char_Kajia_vo_emotion_dislike_02 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_dislike_02",
+    SoundLength = 950
+  },
+  voice_jp_char_Kajia_vo_emotion_dislike_03 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_dislike_03",
+    SoundLength = 1570
+  },
+  voice_jp_char_Kajia_vo_emotion_excuse_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_excuse_01",
+    SoundLength = 1000
+  },
+  voice_jp_char_Kajia_vo_emotion_happy_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_happy_01",
+    SoundLength = 1250
+  },
+  voice_jp_char_Kajia_vo_emotion_happy_02 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_happy_02",
+    SoundLength = 1030
+  },
+  voice_jp_char_Kajia_vo_emotion_happy_03 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_happy_03",
+    SoundLength = 1510
+  },
+  voice_jp_char_Kajia_vo_emotion_hesitate_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_hesitate_01",
+    SoundLength = 1180
+  },
+  voice_jp_char_Kajia_vo_emotion_no_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_no_01",
+    SoundLength = 1570
+  },
+  voice_jp_char_Kajia_vo_emotion_objection_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_objection_01",
+    SoundLength = 2090
+  },
+  voice_jp_char_Kajia_vo_emotion_personal_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_personal_01",
+    SoundLength = 1890
+  },
+  voice_jp_char_Kajia_vo_emotion_personal_02 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_personal_02",
+    SoundLength = 1040
+  },
+  voice_jp_char_Kajia_vo_emotion_personal_03 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_personal_03",
+    SoundLength = 1870
+  },
+  voice_jp_char_Kajia_vo_emotion_personal_04 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_personal_04",
+    SoundLength = 1450
+  },
+  voice_jp_char_Kajia_vo_emotion_personal_05 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_personal_05",
+    SoundLength = 1320
+  },
+  voice_jp_char_Kajia_vo_emotion_realize_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_realize_01",
+    SoundLength = 1480
+  },
+  voice_jp_char_Kajia_vo_emotion_refute_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_refute_01",
+    SoundLength = 950
+  },
+  voice_jp_char_Kajia_vo_emotion_reply_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_reply_01",
+    SoundLength = 1600
+  },
+  voice_jp_char_Kajia_vo_emotion_reply_02 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_reply_02",
+    SoundLength = 1400
+  },
+  voice_jp_char_Kajia_vo_emotion_sigh_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_sigh_01",
+    SoundLength = 1360
+  },
+  voice_jp_char_Kajia_vo_emotion_sigh_02 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_sigh_02",
+    SoundLength = 1370
+  },
+  voice_jp_char_Kajia_vo_emotion_start_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_start_01",
+    SoundLength = 1890
+  },
+  voice_jp_char_Kajia_vo_emotion_start_02 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_start_02",
+    SoundLength = 1320
+  },
+  voice_jp_char_Kajia_vo_emotion_thank_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_thank_01",
+    SoundLength = 1250
+  },
+  voice_jp_char_Kajia_vo_emotion_think_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_think_01",
+    SoundLength = 1740
+  },
+  voice_jp_char_Kajia_vo_emotion_understand_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_understand_01",
+    SoundLength = 1150
+  },
+  voice_jp_char_Kajia_vo_emotion_unexpect_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_unexpect_01",
+    SoundLength = 1310
+  },
+  voice_jp_char_Kajia_vo_emotion_yes_01 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_emotion_yes_01",
+    SoundLength = 1130
+  },
+  voice_jp_char_Kajia_vo_fail = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_fail",
+    SoundLength = 7460
+  },
+  voice_jp_char_Kajia_vo_gain = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_gain",
+    SoundLength = 6640
+  },
+  voice_jp_char_Kajia_vo_idle = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_idle",
+    SoundLength = 11700
+  },
+  voice_jp_char_Kajia_vo_lvup = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_lvup",
+    SoundLength = 6450
+  },
+  voice_jp_char_Kajia_vo_mouth = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_mouth",
+    SoundLength = 11750
+  },
+  voice_jp_char_Kajia_vo_topic_01_1 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_01_1",
+    SoundLength = 2430
+  },
+  voice_jp_char_Kajia_vo_topic_01_2 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_01_2",
+    SoundLength = 5060
+  },
+  voice_jp_char_Kajia_vo_topic_01_3 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_01_3",
+    SoundLength = 20300
+  },
+  voice_jp_char_Kajia_vo_topic_01_4 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_01_4",
+    SoundLength = 8900
+  },
+  voice_jp_char_Kajia_vo_topic_01_5 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_01_5",
+    SoundLength = 9870
+  },
+  voice_jp_char_Kajia_vo_topic_02_1 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_02_1",
+    SoundLength = 11430
+  },
+  voice_jp_char_Kajia_vo_topic_02_2 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_02_2",
+    SoundLength = 7360
+  },
+  voice_jp_char_Kajia_vo_topic_02_3 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_02_3",
+    SoundLength = 17950
+  },
+  voice_jp_char_Kajia_vo_topic_02_4 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_02_4",
+    SoundLength = 13010
+  },
+  voice_jp_char_Kajia_vo_topic_02_5 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_02_5",
+    SoundLength = 16460
+  },
+  voice_jp_char_Kajia_vo_topic_03_1 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_03_1",
+    SoundLength = 5200
+  },
+  voice_jp_char_Kajia_vo_topic_03_2 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_03_2",
+    SoundLength = 11720
+  },
+  voice_jp_char_Kajia_vo_topic_03_3 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_03_3",
+    SoundLength = 14860
+  },
+  voice_jp_char_Kajia_vo_topic_03_4_f = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_03_4_f",
+    SoundLength = 7390
+  },
+  voice_jp_char_Kajia_vo_topic_03_4_m = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_03_4_m",
+    SoundLength = 7710
+  },
+  voice_jp_char_Kajia_vo_topic_04_1 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_04_1",
+    SoundLength = 16030
+  },
+  voice_jp_char_Kajia_vo_topic_04_2 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_04_2",
+    SoundLength = 9900
+  },
+  voice_jp_char_Kajia_vo_topic_04_3 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_04_3",
+    SoundLength = 15310
+  },
+  voice_jp_char_Kajia_vo_topic_04_4 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_04_4",
+    SoundLength = 18590
+  },
+  voice_jp_char_Kajia_vo_topic_04_5 = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_topic_04_5",
+    SoundLength = 11100
+  },
+  voice_jp_char_Kajia_vo_victory = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_victory",
+    SoundLength = 4520
+  },
+  voice_jp_char_Kajia_vo_welcome = {
+    ProgrammerSoundPath = "event:/voice/jp/char/Kajia/vo",
+    SelectKey = "voice_jp_char_Kajia_vo_welcome",
+    SoundLength = 11350
+  },
   voice_jp_char_Kami_vo_appear = {
     ProgrammerSoundPath = "event:/voice/jp/char/Kami/vo",
     SelectKey = "voice_jp_char_Kami_vo_appear",
@@ -329733,6 +331113,346 @@ return ReadOnly("Talk_SoundEditor", {
     ProgrammerSoundPath = "event:/voice/kr/char/Kaaosi/vo",
     SelectKey = "voice_kr_char_Kaaosi_vo_appear",
     SoundLength = 6610
+  },
+  voice_kr_char_Kajia_vo_appear = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_appear",
+    SoundLength = 3520
+  },
+  voice_kr_char_Kajia_vo_battleidle = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_battleidle",
+    SoundLength = 6040
+  },
+  voice_kr_char_Kajia_vo_birthday = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_birthday",
+    SoundLength = 22000
+  },
+  voice_kr_char_Kajia_vo_companio_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_companio_01",
+    SoundLength = 16670
+  },
+  voice_kr_char_Kajia_vo_companio_02_1 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_companio_02_1",
+    SoundLength = 11150
+  },
+  voice_kr_char_Kajia_vo_companio_02_2 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_companio_02_2",
+    SoundLength = 14380
+  },
+  voice_kr_char_Kajia_vo_companio_03 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_companio_03",
+    SoundLength = 17290
+  },
+  voice_kr_char_Kajia_vo_emotion_amaze_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_amaze_01",
+    SoundLength = 720
+  },
+  voice_kr_char_Kajia_vo_emotion_amaze_02 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_amaze_02",
+    SoundLength = 890
+  },
+  voice_kr_char_Kajia_vo_emotion_complacent_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_complacent_01",
+    SoundLength = 730
+  },
+  voice_kr_char_Kajia_vo_emotion_conclude_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_conclude_01",
+    SoundLength = 940
+  },
+  voice_kr_char_Kajia_vo_emotion_confuse_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_confuse_01",
+    SoundLength = 1260
+  },
+  voice_kr_char_Kajia_vo_emotion_continue_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_continue_01",
+    SoundLength = 1300
+  },
+  voice_kr_char_Kajia_vo_emotion_disdain_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_disdain_01",
+    SoundLength = 780
+  },
+  voice_kr_char_Kajia_vo_emotion_dislike_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_dislike_01",
+    SoundLength = 960
+  },
+  voice_kr_char_Kajia_vo_emotion_dislike_02 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_dislike_02",
+    SoundLength = 890
+  },
+  voice_kr_char_Kajia_vo_emotion_dislike_03 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_dislike_03",
+    SoundLength = 1160
+  },
+  voice_kr_char_Kajia_vo_emotion_excuse_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_excuse_01",
+    SoundLength = 1100
+  },
+  voice_kr_char_Kajia_vo_emotion_happy_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_happy_01",
+    SoundLength = 760
+  },
+  voice_kr_char_Kajia_vo_emotion_happy_02 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_happy_02",
+    SoundLength = 1210
+  },
+  voice_kr_char_Kajia_vo_emotion_happy_03 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_happy_03",
+    SoundLength = 2610
+  },
+  voice_kr_char_Kajia_vo_emotion_hesitate_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_hesitate_01",
+    SoundLength = 1300
+  },
+  voice_kr_char_Kajia_vo_emotion_no_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_no_01",
+    SoundLength = 1250
+  },
+  voice_kr_char_Kajia_vo_emotion_objection_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_objection_01",
+    SoundLength = 1640
+  },
+  voice_kr_char_Kajia_vo_emotion_personal_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_personal_01",
+    SoundLength = 2040
+  },
+  voice_kr_char_Kajia_vo_emotion_personal_02 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_personal_02",
+    SoundLength = 1240
+  },
+  voice_kr_char_Kajia_vo_emotion_personal_03 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_personal_03",
+    SoundLength = 1590
+  },
+  voice_kr_char_Kajia_vo_emotion_personal_04 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_personal_04",
+    SoundLength = 1860
+  },
+  voice_kr_char_Kajia_vo_emotion_personal_05 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_personal_05",
+    SoundLength = 1090
+  },
+  voice_kr_char_Kajia_vo_emotion_realize_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_realize_01",
+    SoundLength = 1780
+  },
+  voice_kr_char_Kajia_vo_emotion_refute_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_refute_01",
+    SoundLength = 1080
+  },
+  voice_kr_char_Kajia_vo_emotion_reply_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_reply_01",
+    SoundLength = 760
+  },
+  voice_kr_char_Kajia_vo_emotion_reply_02 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_reply_02",
+    SoundLength = 640
+  },
+  voice_kr_char_Kajia_vo_emotion_sigh_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_sigh_01",
+    SoundLength = 830
+  },
+  voice_kr_char_Kajia_vo_emotion_sigh_02 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_sigh_02",
+    SoundLength = 690
+  },
+  voice_kr_char_Kajia_vo_emotion_start_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_start_01",
+    SoundLength = 1100
+  },
+  voice_kr_char_Kajia_vo_emotion_start_02 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_start_02",
+    SoundLength = 1270
+  },
+  voice_kr_char_Kajia_vo_emotion_thank_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_thank_01",
+    SoundLength = 1040
+  },
+  voice_kr_char_Kajia_vo_emotion_think_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_think_01",
+    SoundLength = 1170
+  },
+  voice_kr_char_Kajia_vo_emotion_understand_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_understand_01",
+    SoundLength = 1030
+  },
+  voice_kr_char_Kajia_vo_emotion_unexpect_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_unexpect_01",
+    SoundLength = 620
+  },
+  voice_kr_char_Kajia_vo_emotion_yes_01 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_emotion_yes_01",
+    SoundLength = 1100
+  },
+  voice_kr_char_Kajia_vo_fail = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_fail",
+    SoundLength = 4480
+  },
+  voice_kr_char_Kajia_vo_gain = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_gain",
+    SoundLength = 4700
+  },
+  voice_kr_char_Kajia_vo_idle = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_idle",
+    SoundLength = 14130
+  },
+  voice_kr_char_Kajia_vo_lvup = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_lvup",
+    SoundLength = 5040
+  },
+  voice_kr_char_Kajia_vo_mouth = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_mouth",
+    SoundLength = 17120
+  },
+  voice_kr_char_Kajia_vo_topic_01_1 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_01_1",
+    SoundLength = 2040
+  },
+  voice_kr_char_Kajia_vo_topic_01_2 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_01_2",
+    SoundLength = 4410
+  },
+  voice_kr_char_Kajia_vo_topic_01_3 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_01_3",
+    SoundLength = 18040
+  },
+  voice_kr_char_Kajia_vo_topic_01_4 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_01_4",
+    SoundLength = 11690
+  },
+  voice_kr_char_Kajia_vo_topic_01_5 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_01_5",
+    SoundLength = 10190
+  },
+  voice_kr_char_Kajia_vo_topic_02_1 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_02_1",
+    SoundLength = 10060
+  },
+  voice_kr_char_Kajia_vo_topic_02_2 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_02_2",
+    SoundLength = 6100
+  },
+  voice_kr_char_Kajia_vo_topic_02_3 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_02_3",
+    SoundLength = 16850
+  },
+  voice_kr_char_Kajia_vo_topic_02_4 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_02_4",
+    SoundLength = 16420
+  },
+  voice_kr_char_Kajia_vo_topic_02_5 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_02_5",
+    SoundLength = 16300
+  },
+  voice_kr_char_Kajia_vo_topic_03_1 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_03_1",
+    SoundLength = 4090
+  },
+  voice_kr_char_Kajia_vo_topic_03_2 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_03_2",
+    SoundLength = 10160
+  },
+  voice_kr_char_Kajia_vo_topic_03_3 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_03_3",
+    SoundLength = 13730
+  },
+  voice_kr_char_Kajia_vo_topic_03_4 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_03_4",
+    SoundLength = 6160
+  },
+  voice_kr_char_Kajia_vo_topic_04_1 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_04_1",
+    SoundLength = 11330
+  },
+  voice_kr_char_Kajia_vo_topic_04_2 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_04_2",
+    SoundLength = 11710
+  },
+  voice_kr_char_Kajia_vo_topic_04_3 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_04_3",
+    SoundLength = 11510
+  },
+  voice_kr_char_Kajia_vo_topic_04_4 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_04_4",
+    SoundLength = 16430
+  },
+  voice_kr_char_Kajia_vo_topic_04_5 = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_topic_04_5",
+    SoundLength = 9370
+  },
+  voice_kr_char_Kajia_vo_victory = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_victory",
+    SoundLength = 3480
+  },
+  voice_kr_char_Kajia_vo_welcome = {
+    ProgrammerSoundPath = "event:/voice/kr/char/Kajia/vo",
+    SelectKey = "voice_kr_char_Kajia_vo_welcome",
+    SoundLength = 8120
   },
   voice_kr_char_Kami_vo_appear = {
     ProgrammerSoundPath = "event:/voice/kr/char/Kami/vo",

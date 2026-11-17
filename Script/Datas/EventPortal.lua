@@ -35,6 +35,18 @@ return ReadOnly("EventPortal", {
     JumpUnlockTips = "EventPortal_UnlockTips_Common",
     RewardPreview = 102005
   },
+  [102006] = {
+    EventId = 102006,
+    EventShop = 167,
+    JumpUIId = 166,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common"
+  },
+  [102007] = {
+    EventId = 102007,
+    JumpUnlockCondition = 120801,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardPreview = 102007
+  },
   [103001] = {
     EventId = 103001,
     JumpUIId = 13,
@@ -268,12 +280,26 @@ return ReadOnly("EventPortal", {
     JumpUnlockTips = "EventPortal_UnlockTips_Common",
     RewardPreview = 103038
   },
+  [103039] = {
+    EventId = 103039,
+    JumpUIId = 118,
+    JumpUnlockCondition = 120307,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardPreview = 103039
+  },
   [108001] = {
     EventId = 108001,
     JumpUIId = 64,
     JumpUnlockTips = "EventPortal_UnlockTips_Common",
     RewardBPPath = "/Game/UI/WBP/Activity/Widget/Temple/Solo/WBP_Activity_Temple_Solo_Reward.WBP_Activity_Temple_Solo_Reward",
     RewardPreview = 1030079
+  },
+  [108002] = {
+    EventId = 108002,
+    JumpUIId = 64,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardBPPath = "/Game/UI/WBP/Activity/Widget/Temple/Solo/WBP_Activity_Temple_Solo_Reward.WBP_Activity_Temple_Solo_Reward",
+    RewardPreview = 108002
   },
   [110001] = {
     EventId = 110001,
@@ -354,6 +380,16 @@ return ReadOnly("EventPortal", {
     RewardPreview = 1030083,
     SubBPPath2 = "/Game/UI/WBP/Activity/Widget/GuildWar/WBP_Activity_GuildWar_JumpBoard.WBP_Activity_GuildWar_JumpBoard"
   },
+  [111008] = {
+    EventId = 111008,
+    EventShop = 71,
+    JumpFinishDes = "UI_EventPortalFinish",
+    JumpUIId = 69,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardBPPath = "/Game/UI/WBP/Activity/Widget/GuildWar/WBP_Activity_GuildWar_Entrance.WBP_Activity_GuildWar_Entrance",
+    RewardPreview = 1030083,
+    SubBPPath2 = "/Game/UI/WBP/Activity/Widget/GuildWar/WBP_Activity_GuildWar_JumpBoard.WBP_Activity_GuildWar_JumpBoard"
+  },
   [121001] = {
     EventId = 121001,
     JumpFinishDes = "UI_EventPortalFinish",
@@ -374,6 +410,12 @@ return ReadOnly("EventPortal", {
   },
   [121004] = {
     EventId = 121004,
+    JumpFinishDes = "UI_EventPortalFinish",
+    JumpUIId = 91,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common"
+  },
+  [121005] = {
+    EventId = 121005,
     JumpFinishDes = "UI_EventPortalFinish",
     JumpUIId = 91,
     JumpUnlockTips = "EventPortal_UnlockTips_Common"
@@ -519,6 +561,24 @@ return ReadOnly("EventPortal", {
     RewardPreview = 1030037,
     SubBPPath2 = "/Game/UI/WBP/Activity/Widget/Abyss/WBP_Activity_Abyss_Progress.WBP_Activity_Abyss_Progress"
   },
+  [1030038] = {
+    EventId = 1030038,
+    EventShop = 28,
+    JumpUIId = 77,
+    JumpUnlockCondition = 8002,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardPreview = 1030038,
+    SubBPPath2 = "/Game/UI/WBP/Activity/Widget/Abyss/WBP_Activity_Abyss_Progress.WBP_Activity_Abyss_Progress"
+  },
+  [1030039] = {
+    EventId = 1030039,
+    EventShop = 28,
+    JumpUIId = 77,
+    JumpUnlockCondition = 8002,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardPreview = 1030039,
+    SubBPPath2 = "/Game/UI/WBP/Activity/Widget/Abyss/WBP_Activity_Abyss_Progress.WBP_Activity_Abyss_Progress"
+  },
   [10300601] = {
     EventId = 10300601,
     IsUseTabJumpBtn = false,
@@ -537,6 +597,14 @@ return ReadOnly("EventPortal", {
   },
   [10300603] = {
     EventId = 10300603,
+    IsUseTabJumpBtn = false,
+    JumpUIId = 36,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardPreview = 1030071,
+    SubBPPath2 = "/Game/UI/WBP/Activity/Widget/JJGame/WBP_Activity_JJGame_TaskEntryBtn.WBP_Activity_JJGame_TaskEntryBtn"
+  },
+  [10300604] = {
+    EventId = 10300604,
     IsUseTabJumpBtn = false,
     JumpUIId = 36,
     JumpUnlockTips = "EventPortal_UnlockTips_Common",
@@ -589,10 +657,18 @@ return ReadOnly("EventPortal", {
   },
   [10302004] = {
     EventId = 10302004,
-    EventShop = 123,
     JumpUIId = 147,
     JumpUnlockTips = "UI_Locked_Des_Play",
     RewardPreview = 10302005,
+    ShowBtnMore = 1
+  },
+  [10302005] = {
+    EventId = 10302005,
+    EventShop = 88,
+    JumpUIId = 19,
+    JumpUnlockCondition = 4320,
+    JumpUnlockTips = "UI_Locked_Des_Play",
+    RewardPreview = 10302006,
     ShowBtnMore = 1
   },
   [10302402] = {
@@ -604,6 +680,12 @@ return ReadOnly("EventPortal", {
     EventId = 10302403,
     JumpUIId = 103,
     JumpUnlockTips = "EventPortal_UnlockTips_Common"
+  },
+  [10302404] = {
+    EventId = 10302404,
+    JumpUIId = 103,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    RewardPreview = 10302404
   },
   [103009001] = {
     EventId = 103009001,
@@ -691,6 +773,20 @@ return ReadOnly("EventPortal", {
   },
   [103009013] = {
     EventId = 103009013,
+    JumpUIId = 20,
+    JumpUnlockCondition = 4360,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    SubBPPath2 = "/Game/UI/WBP/Activity/Widget/DoubleMod/WBP_Activity_DoubleMod_Content.WBP_Activity_DoubleMod_Content"
+  },
+  [103009014] = {
+    EventId = 103009014,
+    JumpUIId = 20,
+    JumpUnlockCondition = 4360,
+    JumpUnlockTips = "EventPortal_UnlockTips_Common",
+    SubBPPath2 = "/Game/UI/WBP/Activity/Widget/DoubleMod/WBP_Activity_DoubleMod_Content.WBP_Activity_DoubleMod_Content"
+  },
+  [103009015] = {
+    EventId = 103009015,
     JumpUIId = 20,
     JumpUnlockCondition = 4360,
     JumpUnlockTips = "EventPortal_UnlockTips_Common",

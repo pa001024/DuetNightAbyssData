@@ -126,6 +126,24 @@ return ReadOnly("AssetPathSplitRules", {
     ModelId = 1014,
     MontageSuffixList = T.RT_1
   },
+  [1015] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 1015,
+    MontageSuffixList = T.RT_1
+  },
+  [1016] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 1016,
+    MontageSuffixList = T.RT_1
+  },
+  [1017] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 1017,
+    MontageSuffixList = T.RT_1
+  },
   [1101] = {
     IsPreloadMesh = true,
     IsPreloadWeapon = true,
@@ -174,10 +192,22 @@ return ReadOnly("AssetPathSplitRules", {
     ModelId = 1504,
     MontageSuffixList = T.RT_1
   },
+  [1505] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 1505,
+    MontageSuffixList = T.RT_1
+  },
   [1801] = {
     IsPreloadMesh = true,
     IsPreloadWeapon = true,
     ModelId = 1801,
+    MontageSuffixList = T.RT_1
+  },
+  [1802] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 1802,
     MontageSuffixList = T.RT_1
   },
   [2101] = {
@@ -244,6 +274,12 @@ return ReadOnly("AssetPathSplitRules", {
     IsPreloadMesh = true,
     IsPreloadWeapon = true,
     ModelId = 3202,
+    MontageSuffixList = T.RT_1
+  },
+  [3203] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 3203,
     MontageSuffixList = T.RT_1
   },
   [3301] = {
@@ -340,6 +376,24 @@ return ReadOnly("AssetPathSplitRules", {
     IsPreloadMesh = true,
     IsPreloadWeapon = true,
     ModelId = 110299,
+    MontageSuffixList = T.RT_1
+  },
+  [110301] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 110301,
+    MontageSuffixList = T.RT_1
+  },
+  [110302] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 110302,
+    MontageSuffixList = T.RT_1
+  },
+  [110303] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 110303,
     MontageSuffixList = T.RT_1
   },
   [120101] = {
@@ -474,6 +528,12 @@ return ReadOnly("AssetPathSplitRules", {
     ModelId = 240102,
     MontageSuffixList = T.RT_1
   },
+  [240189] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 240189,
+    MontageSuffixList = T.RT_1
+  },
   [240199] = {
     IsPreloadMesh = true,
     IsPreloadWeapon = true,
@@ -552,6 +612,12 @@ return ReadOnly("AssetPathSplitRules", {
     ModelId = 310208,
     MontageSuffixList = T.RT_1
   },
+  [310289] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 310289,
+    MontageSuffixList = T.RT_1
+  },
   [310299] = {
     IsPreloadMesh = true,
     IsPreloadWeapon = true,
@@ -586,6 +652,24 @@ return ReadOnly("AssetPathSplitRules", {
     IsPreloadMesh = true,
     IsPreloadWeapon = true,
     ModelId = 320299,
+    MontageSuffixList = T.RT_1
+  },
+  [320306] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 320306,
+    MontageSuffixList = T.RT_1
+  },
+  [320307] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 320307,
+    MontageSuffixList = T.RT_1
+  },
+  [320399] = {
+    IsPreloadMesh = true,
+    IsPreloadWeapon = true,
+    ModelId = 320399,
     MontageSuffixList = T.RT_1
   },
   [330101] = {

@@ -5,7 +5,6 @@ local CommonUtils = require("Utils.CommonUtils")
 local DisplayConfig = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayConfig")
 local DisplayDraft = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayDraft")
 local DisplayPersistence = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayPersistence")
-local DisplayTypes = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayTypes")
 local ComRankingUtils = require("BluePrints.UI.WBP.Common.Ranking.ComRankingUtils")
 local M = {}
 local TAG = "[AccessoryRank]"
@@ -333,151 +332,6 @@ local function ResolveCustomDisplaySlotIndex(CharParam, FallbackIndex)
   return SlotIndex
 end
 
-local function BuildTransformFromServerParam(ParamInfo)
-  if not ParamInfo then
-    return nil
-  end
-  local Position = ParamInfo.Position
-  local Rotation = ParamInfo.Rotation
-  if type(Position) ~= "table" and type(Rotation) ~= "table" then
-    return nil
-  end
-  local Location = FVector(Position and Position[1] or 0, Position and Position[2] or 0, Position and Position[3] or 0)
-  local Rotator = FRotator(Rotation and Rotation[2] or 0, Rotation and Rotation[3] or 0, Rotation and Rotation[1] or 0)
-  return FTransform(Rotator:ToQuat(), Location, FVector(1, 1, 1))
-end
-
-local function BuildTransformRotationFromServerParam(ParamInfo)
-  local Rotation = ParamInfo and ParamInfo.Rotation or nil
-  if type(Rotation) ~= "table" then
-    return nil
-  end
-  return {
-    Roll = Rotation[1] or 0,
-    Pitch = Rotation[2] or 0,
-    Yaw = Rotation[3] or 0
-  }
-end
-
-local function BuildCharacterActionFromServerParam(CharParam)
-  if not CharParam then
-    return nil
-  end
-  local PoseId = CharParam.PoseId
-  if nil == PoseId then
-    return nil
-  end
-  local GestureConfig = PoseId and DataMgr.CustomGesture and DataMgr.CustomGesture[PoseId] or nil
-  if not GestureConfig then
-    return nil
-  end
-  local ReleaseWheel = GestureConfig.ReleaseWheel
-  if ReleaseWheel and 0 ~= ReleaseWheel then
-    local Resource = DataMgr.Resource and DataMgr.Resource[ReleaseWheel] or nil
-    return {
-      PoseId = PoseId,
-      Mode = DisplayTypes.AnimMode.Montage,
-      GestureTag = GestureConfig.GestureTag or "Gesture",
-      ReleaseWheel = ReleaseWheel,
-      ResourceId = ReleaseWheel,
-      MontagePath = Resource and Resource.PlayAnim or nil
-    }
-  end
-  return {
-    PoseId = PoseId,
-    Mode = DisplayTypes.AnimMode.Sequence,
-    GestureTag = GestureConfig.GestureTag or "Pose",
-    Document = GestureConfig.Document,
-    PoseName = GestureConfig.PoseName
-  }
-end
-
-local function BuildCameraDataFromServerParam(CameraParam)
-  if not CameraParam then
-    return nil
-  end
-  local Position = CameraParam.Position
-  local Rotation = CameraParam.Rotation
-  if type(Position) ~= "table" or type(Rotation) ~= "table" then
-    return nil
-  end
-  if nil == Position[1] or nil == Position[2] or nil == Position[3] or nil == Rotation[1] or nil == Rotation[2] or nil == Rotation[3] then
-    return nil
-  end
-  local PositionX = Position[1] or 0
-  local PositionY = Position[2] or 0
-  local PositionZ = Position[3] or 0
-  local RotationRoll = Rotation[1] or 0
-  local RotationPitch = Rotation[2] or 0
-  local RotationYaw = Rotation[3] or 0
-  if 0 == PositionX and 0 == PositionY and 0 == PositionZ and 0 == RotationRoll and 0 == RotationPitch and 0 == RotationYaw then
-    return nil
-  end
-  local LocalPosition = {
-    X = PositionX,
-    Y = PositionY,
-    Z = PositionZ
-  }
-  local LocalRotation = {
-    Roll = RotationRoll,
-    Pitch = RotationPitch,
-    Yaw = RotationYaw
-  }
-  return {
-    LocalPosition = LocalPosition,
-    LocalRotation = LocalRotation,
-    Offset = {
-      Horizontal = LocalPosition.Y or 0,
-      Vertical = LocalPosition.Z or 0
-    },
-    Distance = LocalPosition.X or 0,
-    Rotation = {
-      Pitch = LocalRotation.Pitch or 0,
-      Yaw = LocalRotation.Yaw or 0
-    },
-    HasCustomCamera = true
-  }
-end
-
-local function ConvertServerAppearanceToSuit(ServerAppearance)
-  if not ServerAppearance then
-    return nil
-  end
-  local CurrentPlanIndex = ServerAppearance.CurrentPlanIndex or 1
-  local CurrentHairPlanIndex = ServerAppearance.CurrentHairPlanIndex or 1
-  local SkinColors = ServerAppearance.SkinColors or {}
-  local HairColors = ServerAppearance.HairColors or {}
-  local AccessorySuit = {}
-  for AccessoryTypeIndex, AccessoryId in pairs(ServerAppearance.Accessory or {}) do
-    local NumericAccessoryId = tonumber(AccessoryId)
-    if NumericAccessoryId and NumericAccessoryId > 0 then
-      AccessorySuit[AccessoryTypeIndex] = NumericAccessoryId
-    end
-  end
-  
-  local function ResolveColorPlan(Colors, PlanIndex)
-    local PlanColors = Colors[PlanIndex]
-    if type(PlanColors) == "table" then
-      return PlanColors
-    end
-    return Colors
-  end
-  
-  return {
-    SkinId = ServerAppearance.SkinId,
-    SkinLevel = ServerAppearance.SkinSelectedLevel or ServerAppearance.SkinLevel or 1,
-    HairId = ServerAppearance.HairId,
-    Colors = ResolveColorPlan(SkinColors, CurrentPlanIndex),
-    HairColors = ResolveColorPlan(HairColors, CurrentHairPlanIndex),
-    AccessorySuit = AccessorySuit,
-    AccessoryCustomParams = ServerAppearance.AccessoryCustomParams or {},
-    IsShowPartMesh = ServerAppearance.IsShowPartMesh,
-    IsCornerVisible = ServerAppearance.IsCornerVisible,
-    CurrentPlanIndex = CurrentPlanIndex,
-    CharId = ServerAppearance.CharId
-  }
-end
-
 local function FindCharInDummyAvatar(DummyAvatar, CharId)
   if not DummyAvatar or not CharId then
     return nil
@@ -527,7 +381,7 @@ local function BuildDraftFromCustomDisplay(CustomDisplay)
       AddedCharIds[CharId] = true
       local AppearanceSuit
       if CharParam.Appearance then
-        AppearanceSuit = ConvertServerAppearanceToSuit(CharParam.Appearance)
+        AppearanceSuit = DisplayPersistence:BuildAppearanceSuitFromServerAppearance(CharParam.Appearance)
       end
       SimpleCharInfos[#SimpleCharInfos + 1] = {
         RoleId = CharId,
@@ -552,7 +406,11 @@ local function BuildDraftFromCustomDisplay(CustomDisplay)
     end
   end
   local DummyAvatar = BuildDummyAvatarFromSimpleInfos(SimpleCharInfos, SimpleWeaponInfos)
-  local Draft = DisplayDraft:CreateEmpty(nil)
+  local SceneId = tonumber(CustomDisplay.SceneId)
+  if not SceneId or SceneId <= 0 then
+    SceneId = nil
+  end
+  local Draft = DisplayDraft:CreateEmpty(SceneId)
   for Index, CharParam in ipairs(CharParamGroup) do
     local CharId = tonumber(CharParam and CharParam.CharId or nil)
     if CharId and CharId > 0 then
@@ -562,20 +420,23 @@ local function BuildDraftFromCustomDisplay(CustomDisplay)
       if CharData then
         Slot.CharData = CharData
         Slot.Avatar = DummyAvatar
-        Slot.Transform = BuildTransformFromServerParam(CharParam)
-        Slot.TransformRotation = BuildTransformRotationFromServerParam(CharParam)
-        Slot.Action = BuildCharacterActionFromServerParam(CharParam)
+        Slot.Transform = DisplayPersistence:BuildTransformFromServerParam(CharParam)
+        Slot.TransformRotation = DisplayPersistence:BuildTransformRotationFromServerParam(CharParam)
+        Slot.Action = DisplayPersistence:BuildCharacterActionFromServerParam(CharParam)
         if CharParam.Appearance then
-          Slot.Appearance = ConvertServerAppearanceToSuit(CharParam.Appearance)
+          Slot.Appearance = DisplayPersistence:BuildAppearanceSuitFromServerAppearance(CharParam.Appearance)
         end
         local WeaponId = tonumber(CharParam.WeaponId)
         if WeaponId and 0 ~= WeaponId then
           Slot.WeaponData = FindWeaponInDummyAvatar(DummyAvatar, WeaponId)
         end
+        if Slot.WeaponData and Slot.Action == nil then
+          Slot.Action = DisplayPersistence:BuildDefaultWeaponAction(Slot.WeaponData)
+        end
       end
     end
   end
-  Draft.Camera = BuildCameraDataFromServerParam(CustomDisplay.CameraParam) or Draft.Camera
+  Draft.Camera = DisplayPersistence:BuildCameraDataFromServerParam(CustomDisplay.CameraParam) or Draft.Camera
   return Draft, DummyAvatar
 end
 
@@ -628,12 +489,17 @@ local function BuildDraftFromArmoryData(RankAccessoryInfo)
   return BuildDraftFromConvertedCharInfos(CharInfos, WeaponInfos)
 end
 
-local function ApplyRankingDefaultScene(Draft)
+local function ApplyRankingDefaultScene(Draft, bKeepDraftScene)
   if type(Draft) ~= "table" then
     return
   end
   if "table" ~= type(Draft.Scene) then
     Draft.Scene = {}
+  end
+  local DraftSceneId = tonumber(Draft.Scene.SceneId)
+  if bKeepDraftScene and DraftSceneId then
+    Draft.Scene.LightParam = Draft.Scene.LightParam or DisplayPersistence:BuildSceneInitialLightParam(DraftSceneId)
+    return
   end
   local SceneId = DisplayConfig:GetDefaultSceneId()
   Draft.Scene.SceneId = SceneId
@@ -671,22 +537,70 @@ function M:HandlePreviewPayload(Context, Ret, Source)
     RankAccessoryInfo = CustomDisplay
   end
   local bHasCustomDisplay = type(RankAccessoryInfo) == "table" and "table" == type(RankAccessoryInfo.CharParamGroup)
-  local Draft, WeaponTag
-  if SourceType == CommonConst.DisplayAppearanceSourceType.PersonalInfoCustom or bHasCustomDisplay then
+  local bCustomSource = SourceType == CommonConst.DisplayAppearanceSourceType.PersonalInfoCustom or bHasCustomDisplay
+  local Draft, DummyAvatar, WeaponTag
+  if bCustomSource then
     Draft = BuildDraftFromCustomDisplay(RankAccessoryInfo)
+    DisplayPersistence:ApplySaveDataToDraft(Draft, RankAccessoryInfo, nil)
     WeaponTag = nil
   else
-    Draft, WeaponTag = BuildDraftFromArmoryData(RankAccessoryInfo)
+    Draft, DummyAvatar, WeaponTag = BuildDraftFromArmoryData(RankAccessoryInfo)
   end
   if not Draft then
     DebugPrint(TAG .. " V2 build draft failed")
     return false
   end
-  ApplyRankingDefaultScene(Draft)
+  local DefaultSlot = not bCustomSource and DisplayDraft:GetCharacterSlot(Draft, 1) or nil
+  if DefaultSlot and DefaultSlot.CharData and type(Context.ShowDefaultPreview) == "function" then
+    local AppliedUid = Context.PendingPreviewUid
+    if not Context.ShowDefaultPreview(DummyAvatar, DefaultSlot.CharData, DefaultSlot.WeaponData) then
+      return false
+    end
+    Context.PendingPreviewUid = nil
+    Context.PendingPreviewRankInfo = nil
+    if Context.UI then
+      Context.UI._LastWeaponTag = WeaponTag or Context.UI._LastWeaponTag
+      if Context.UI.ApplyRankingStickerPreview then
+        Context.UI:ApplyRankingStickerPreview(nil, AppliedUid)
+      end
+    end
+    return true
+  end
+  if "function" == type(Context.HideDefaultPreview) then
+    Context.HideDefaultPreview()
+  end
+  local SavedSceneId = tonumber(type(RankAccessoryInfo) == "table" and RankAccessoryInfo.SceneId or nil)
+  local bKeepCustomScene = bCustomSource and nil ~= SavedSceneId and SavedSceneId > 0
+  if not bKeepCustomScene then
+    local bKeepDraftScene = Context.Scene and Context.Scene.bKeepDraftScene == true
+    if bKeepDraftScene and type(RankAccessoryInfo) == "table" then
+      local KeepSceneId = tonumber(RankAccessoryInfo.SceneId)
+      if KeepSceneId then
+        Draft.Scene = "table" == type(Draft.Scene) and Draft.Scene or {}
+        Draft.Scene.SceneId = KeepSceneId
+        if "table" == type(RankAccessoryInfo.LightParam) then
+          Draft.Scene.LightParam = RankAccessoryInfo.LightParam
+        end
+      end
+    end
+    ApplyRankingDefaultScene(Draft, bKeepDraftScene)
+  end
+  local bShown = Context.Scene:Show(Draft)
+  if not bShown then
+    if "LocalAvatar" ~= Source then
+      Context.PendingPreviewUid = nil
+      Context.PendingPreviewRankInfo = nil
+    end
+    return false
+  end
+  local AppliedUid = Context.PendingPreviewUid
   Context.PendingPreviewUid = nil
   Context.PendingPreviewRankInfo = nil
-  Context.Scene:Show(Draft)
   Context.UI._LastWeaponTag = WeaponTag or Context.UI._LastWeaponTag
+  if Context.UI and Context.UI.ApplyRankingStickerPreview then
+    local StickerData = Draft.Other and Draft.Other.Sticker
+    Context.UI:ApplyRankingStickerPreview(StickerData, AppliedUid)
+  end
   return true
 end
 
@@ -719,12 +633,22 @@ function M:BuildDraftFromLocalAvatar(Context)
   }, "LocalAvatar")
 end
 
+function M:HandleRequestFailure(Context, Uid)
+  Context.PendingPreviewUid = nil
+  Context.PendingPreviewRankInfo = nil
+  if IsValid(Context.UI) and Context.UI.OnRankPreviewFailed then
+    Context.UI:OnRankPreviewFailed(Uid)
+  end
+  Context.FailedPreviewUid = Uid
+end
+
 function M:RequestPreview(Context, Uid)
   if not (Context and Context.Avatar) or not Uid then
     return
   end
   Context.PreviewRequestId = (Context.PreviewRequestId or 0) + 1
   Context.PendingPreviewUid = Uid
+  Context.FailedPreviewUid = nil
   local RequestId = Context.PreviewRequestId
   if ComRankingUtils.IsSameUid(Uid, Context.Avatar.Uid) then
     if self:BuildDraftFromLocalAvatar(Context) then
@@ -741,16 +665,16 @@ function M:RequestPreview(Context, Uid)
     end
     if not ErrorCode:Check(ErrCode) then
       DebugPrint(TAG .. " RequestRankTargetPreview V2 failed", ErrorCode:Name(ErrCode), BuildRankPreviewTargetSummary(Context.PendingPreviewRankInfo))
-      Context.PendingPreviewUid = nil
-      Context.PendingPreviewRankInfo = nil
+      self:HandleRequestFailure(Context, Uid)
       return
     end
     if type(Ret) == "table" then
-      self:HandlePreviewPayload(Context, Ret, "Callback")
+      if not self:HandlePreviewPayload(Context, Ret, "Callback") then
+        self:HandleRequestFailure(Context, Uid)
+      end
     else
       DebugPrint(TAG .. " RequestRankTargetPreview V2 invalid payload type=" .. type(Ret))
-      Context.PendingPreviewUid = nil
-      Context.PendingPreviewRankInfo = nil
+      self:HandleRequestFailure(Context, Uid)
     end
   end, Uid)
 end

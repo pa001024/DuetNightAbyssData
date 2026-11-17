@@ -249,6 +249,7 @@ function M:CloseSelf()
     return
   end
   self:UnBindButtonEvents()
+  self:PlayCloseAudio()
   self:PlayAnimation(self.Out)
   if self.BgItem then
     self.BgItem.bPlayBgBlend = self.PlayBgBlend
@@ -491,7 +492,6 @@ end
 function M:Close()
   DebugPrint("WBP_Impression_Shop_P:Close")
   self:HorizontalListViewResize_TearDown()
-  self:PlayCloseAudio()
   M.Super.Close(self)
 end
 

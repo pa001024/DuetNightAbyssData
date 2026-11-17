@@ -154,6 +154,9 @@ local function CalcPreviewInstanceLocationOffset(InstanceKey)
   return (HashValue + 1) * 5000
 end
 
+M.SanitizePreviewInstanceKey = SanitizePreviewInstanceKey
+M.CalcPreviewInstanceLocationOffset = CalcPreviewInstanceLocationOffset
+
 local function TryLoadPreviewLevel(WorldLoader, PreviewLevelName, PathCandidates, Callback, PreviewLevelLocation)
   for _, CandidatePath in ipairs(PathCandidates or {}) do
     local bSuccess = WorldLoader:LoadPreviewLevel(PreviewLevelName, CandidatePath, Callback, PreviewLevelLocation, FRotator(0, 0, 0))

@@ -295,14 +295,26 @@ function BP_PlayerCharacter_C:StartOpenMap()
         self.Key_ChatEntry = BattleMainUI.Key_ChatEntry
         self.Key_ChatEntry:AddExecuteLogic(self, self.ChatUpdate)
         self.Key_ChatEntry:OnButtonPressed(nil, true, 0, 0.5)
+        DebugPrint("[ChatEntry] View 按下：已启动 0.5s 长按开聊天，Key=", self.Key_ChatEntry:GetName())
         return
       end
+      DebugPrint("[ChatEntry] View 按下：BattleMain 或 Key_ChatEntry 缺失，落回开地图")
     end
   end
   self:OpenMap()
 end
 
 function BP_PlayerCharacter_C:ClearChatEntryKey()
+  self.Key_ChatEntry:RemoveExecuteLogic()
+  self.Key_ChatEntry:OnButtonReleased()
+  self.Key_ChatEntry = nil
+end
+
+function BP_PlayerCharacter_C:CancelChatEntryLongPress()
+  if not IsValid(self.Key_ChatEntry) then
+    self.Key_ChatEntry = nil
+    return
+  end
   self.Key_ChatEntry:RemoveExecuteLogic()
   self.Key_ChatEntry:OnButtonReleased()
   self.Key_ChatEntry = nil
@@ -724,15 +736,17 @@ function BP_PlayerCharacter_C:InitSceneStartUI()
   end
 end
 
-function BP_PlayerCharacter_C:RefreshCharUIByPlatform()
-  local UIManager = UIManager(self)
-  self.SkillUINames = self.SkillUINames or {}
-  for SkillUIName, _ in pairs(self.SkillUINames) do
-    DebugPrint("gmy@BP_PlayerCharacter_C:RefreshCharUIByPlatform ", SkillUIName)
-    UIManager:UnLoadUI(SkillUIName)
-    self.SkillUINames[SkillUIName] = nil
-    if self.SkillUIRequests then
-      self.SkillUIRequests[SkillUIName] = nil
+function BP_PlayerCharacter_C:RefreshCharUIByPlatform(bOnlyRefreshResident)
+  if not bOnlyRefreshResident then
+    local UIManager = UIManager(self)
+    self.SkillUINames = self.SkillUINames or {}
+    for SkillUIName, _ in pairs(self.SkillUINames) do
+      DebugPrint("gmy@BP_PlayerCharacter_C:RefreshCharUIByPlatform ", SkillUIName)
+      UIManager:UnLoadUI(SkillUIName)
+      self.SkillUINames[SkillUIName] = nil
+      if self.SkillUIRequests then
+        self.SkillUIRequests[SkillUIName] = nil
+      end
     end
   end
   DebugPrint("gmy@BP_PlayerCharacter_C BP_PlayerCharacter_C:RefreshCharUIByPlatform1", self.CurrentRoleId)
@@ -1286,14 +1300,6 @@ function BP_PlayerCharacter_C:CheckShouldEnterNormalIdle()
     return false
   end
   return true
-end
-
-function BP_PlayerCharacter_C:EnterSkillTag()
-  self.PreSkillId = self.CurrentSkillId
-  if self:IsAnimCrouch() and self.CurrentSkillId == self:GetSkillByType(UE.ESkillType.SlideAttack) then
-    return
-  end
-  self:ResetCapSize()
 end
 
 function BP_PlayerCharacter_C:LeaveSkillTag()
@@ -3020,7 +3026,7 @@ function BP_PlayerCharacter_C:PlayDungeonSettlementMVPMontage(FileName)
 end
 
 function BP_PlayerCharacter_C:PlayDungeonSettlementMVPSequence(FolderPath, Offset)
-  local SequencePath = "/Game/Asset/Char/Player/Common/MVPShow/" .. FolderPath .. "/Sequence/" .. FolderPath .. "_MVPShow_Cam." .. FolderPath .. "_MVPShow_Cam"
+  local SequencePath = "/Game/Asset/Char/Player/Common/MVPShow/" .. FolderPath .. "/Sequence/" .. "SQ_" .. FolderPath .. "_MVPShow_Cam." .. "SQ_" .. FolderPath .. "_MVPShow_Cam"
   DebugPrint("PlayMVPSequence RealMVPSequencePath:", SequencePath)
   self:PlayMVPSequence(SequencePath, Offset)
 end
@@ -3814,7 +3820,7 @@ function BP_PlayerCharacter_C:AfterLoading(Eid)
   if bIsImmersionMode then
     self:ImmersionModel()
   end
-  self:RefreshCharUIByPlatform()
+  self:RefreshCharUIByPlatform(true)
   local Avatar = GWorld:GetAvatar()
   if Avatar and Avatar:CheckSubRegionType(nil, CommonConst.SubRegionType.Home) then
     self:CheckDraftCanProduce()
@@ -3879,6 +3885,42 @@ function BP_PlayerCharacter_C:GetIsInDelivery()
   local bIsInLoading = LoadingUI and LoadingUI.bIsInLoading
   local bIsInBlackScreen = UIManager(self):GetUIObj("BlackScreenXiaobai")
   return bIsInLoading or bIsInBlackScreen or GameInstance.ShouldPlayDeliveryEndMontage or self.IsInDeliver
+end
+
+function BP_PlayerCharacter_C:MulticastPlayDeliveryTakeoff_Lua(TeleportTag)
+  DebugPrint("MulticastPlayDeliveryTakeoff_Lua", self.Eid, TeleportTag)
+  if IsDedicatedServer(self) or self:IsMainPlayer() then
+    return
+  end
+  self.DeliveryTakeoffPlayedTag = TeleportTag
+  
+  local function HidePlayer()
+    if IsValid(self) then
+      self:SetActorHideTag("DeliveryMontage", true)
+    end
+  end
+  
+  local AllCallback = {OnNotifyBegin = HidePlayer}
+  self:InitCharacterInfo(self.InfoForInit)
+  self:ResetIdle()
+  self:PlayTeleportAction(AllCallback, false, true, false)
+  self:AddTimer(3, HidePlayer, false, 0, "DeliveryHideProxy_" .. self.Eid)
+end
+
+function BP_PlayerCharacter_C:MulticastPlayDeliveryLanding_Lua(TeleportTag)
+  DebugPrint("MulticastPlayDeliveryLanding_Lua", self.Eid, TeleportTag, self.DeliveryTakeoffPlayedTag)
+  if IsDedicatedServer(self) or self:IsMainPlayer() then
+    return
+  end
+  self.DeliveryTakeoffPlayedTag = nil
+  local HideTimerHandle = "DeliveryHideProxy_" .. self.Eid
+  if self:IsExistTimer(HideTimerHandle) then
+    self:RemoveTimer(HideTimerHandle)
+  end
+  self:SetActorHideTag("DeliveryMontage", false)
+  local AllCallback = {}
+  self:PlayTeleportAction(AllCallback, false, true, false)
+  self.Mesh:GetAnimInstance():Montage_JumpToSection("End")
 end
 
 function BP_PlayerCharacter_C:LoadHitDirection(HitDirectionsObject, Attacker)
@@ -4160,9 +4202,9 @@ end
 function BP_PlayerCharacter_C:SetEnableStrafeCircleFromCache()
   local bEnableStrafeCircle = EMCache:Get("bEnableStrafeCircle")
   if nil == bEnableStrafeCircle then
-    local OptionInfo = DataMgr.Option.bEnableStrafeCircle
-    local DefaultValue = OptionInfo.DefaultValue
-    if (CommonUtils.GetRuntimePlatform(self) == "Mobile" or GWorld.GameInstance and GWorld.GameInstance:GetUseMapPhoneInPC()) and OptionInfo.DefaultValueM then
+    local OptionInfo = DataMgr.Option and DataMgr.Option.bEnableStrafeCircle
+    local DefaultValue = OptionInfo and OptionInfo.DefaultValue
+    if (CommonUtils.GetRuntimePlatform(self) == "Mobile" or GWorld.GameInstance and GWorld.GameInstance:GetUseMapPhoneInPC()) and OptionInfo and OptionInfo.DefaultValueM then
       DefaultValue = OptionInfo.DefaultValueM
     end
     bEnableStrafeCircle = true

@@ -5,51 +5,52 @@ T.RT_2 = {
 }
 T.RT_3 = {Name = "IQ10040401", Value = 1}
 T.RT_4 = {Name = "IQ10040424", Value = 1}
-T.RT_5 = {Name = "IQ10040424", Value = 0}
-T.RT_6 = {Name = "IQ10040506", Value = 1}
-T.RT_7 = {
-  [1] = T.RT_6,
-  [2] = T.RT_5
+T.RT_5 = {Name = "IQ10040406", Value = 1}
+T.RT_6 = {Name = "IQ10040424", Value = 0}
+T.RT_7 = {Name = "IQ10040506", Value = 1}
+T.RT_8 = {
+  [1] = T.RT_7,
+  [2] = T.RT_6
 }
-T.RT_8 = {Name = "IQ10040506", Value = 0}
-T.RT_9 = {
+T.RT_9 = {Name = "IQ10040506", Value = 0}
+T.RT_10 = {
   [1] = T.RT_4,
-  [2] = T.RT_8
+  [2] = T.RT_9
 }
-T.RT_10 = {Name = "IQ11020302", Value = 1}
-T.RT_11 = {
-  [1] = T.RT_10
+T.RT_11 = {Name = "IQ11020302", Value = 1}
+T.RT_12 = {
+  [1] = T.RT_11
 }
-T.RT_12 = {Name = "IQ11020302", Value = 0}
-T.RT_13 = {
+T.RT_13 = {Name = "IQ11020302", Value = 0}
+T.RT_14 = {
   Name = "Scehutao_110220",
   Value = 0
 }
-T.RT_14 = {Name = "AltStart", Value = 1}
-T.RT_15 = {
-  [1] = T.RT_14
-}
+T.RT_15 = {Name = "AltStart", Value = 1}
 T.RT_16 = {
+  [1] = T.RT_15
+}
+T.RT_17 = {
   Name = "FengxiangBoss",
   Value = 1
 }
-T.RT_17 = {
+T.RT_18 = {
   Name = "ZhiliuA12020414",
   Value = 1
 }
-T.RT_18 = {
-  [1] = T.RT_17
-}
 T.RT_19 = {
+  [1] = T.RT_18
+}
+T.RT_20 = {
   Name = "ZhiliuA12020414",
   Value = 0
 }
-T.RT_20 = {
-  [1] = T.RT_19
+T.RT_21 = {
+  [1] = T.RT_20
 }
-T.RT_21 = {Name = "IQ200404", Value = 0}
-T.RT_22 = {
-  [1] = T.RT_21
+T.RT_22 = {Name = "IQ200404", Value = 0}
+T.RT_23 = {
+  [1] = T.RT_22
 }
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
@@ -277,9 +278,9 @@ return ReadOnly("QuestSetVariable", {
   [10040406] = {
     Success = {
       Info = {
-        [1] = {Name = "IQ10040406", Value = 1},
+        [1] = T.RT_5,
         [2] = {Name = "IQ10040403", Value = 0},
-        [3] = T.RT_5,
+        [3] = T.RT_6,
         [4] = T.RT_3
       },
       QuestId = 10040406,
@@ -298,14 +299,14 @@ return ReadOnly("QuestSetVariable", {
   },
   [10040504] = {
     Success = {
-      Info = T.RT_7,
+      Info = T.RT_8,
       QuestId = 10040504,
       QuestStartorSuccess = "Success"
     }
   },
   [10040506] = {
     Success = {
-      Info = T.RT_7,
+      Info = T.RT_8,
       QuestId = 10040506,
       QuestStartorSuccess = "Success"
     }
@@ -321,14 +322,14 @@ return ReadOnly("QuestSetVariable", {
   },
   [10040512] = {
     Success = {
-      Info = T.RT_9,
+      Info = T.RT_10,
       QuestId = 10040512,
       QuestStartorSuccess = "Success"
     }
   },
   [10040514] = {
     Success = {
-      Info = T.RT_9,
+      Info = T.RT_10,
       QuestId = 10040514,
       QuestStartorSuccess = "Success"
     }
@@ -512,7 +513,7 @@ return ReadOnly("QuestSetVariable", {
   },
   [11020301] = {
     Start = {
-      Info = T.RT_11,
+      Info = T.RT_12,
       QuestId = 11020301,
       QuestStartorSuccess = "Start"
     }
@@ -520,8 +521,8 @@ return ReadOnly("QuestSetVariable", {
   [11022001] = {
     Start = {
       Info = {
-        [1] = T.RT_12,
-        [2] = T.RT_13
+        [1] = T.RT_13,
+        [2] = T.RT_14
       },
       QuestId = 11022001,
       QuestStartorSuccess = "Start"
@@ -548,7 +549,7 @@ return ReadOnly("QuestSetVariable", {
   },
   [11022101] = {
     Success = {
-      Info = T.RT_11,
+      Info = T.RT_12,
       QuestId = 11022101,
       QuestStartorSuccess = "Success"
     }
@@ -556,7 +557,7 @@ return ReadOnly("QuestSetVariable", {
   [11022201] = {
     Success = {
       Info = {
-        [1] = T.RT_12
+        [1] = T.RT_13
       },
       QuestId = 11022201,
       QuestStartorSuccess = "Success"
@@ -566,9 +567,9 @@ return ReadOnly("QuestSetVariable", {
     Start = {
       Info = {
         [1] = {Name = "IQ11023101", Value = 0},
-        [2] = T.RT_12,
+        [2] = T.RT_13,
         [3] = {Name = "IQ11022101", Value = 0},
-        [4] = T.RT_13
+        [4] = T.RT_14
       },
       QuestId = 11023101,
       QuestStartorSuccess = "Start"
@@ -596,7 +597,7 @@ return ReadOnly("QuestSetVariable", {
   [11023201] = {
     Start = {
       Info = {
-        [1] = T.RT_13
+        [1] = T.RT_14
       },
       QuestId = 11023201,
       QuestStartorSuccess = "Start"
@@ -729,7 +730,7 @@ return ReadOnly("QuestSetVariable", {
   },
   [12010602] = {
     Success = {
-      Info = T.RT_15,
+      Info = T.RT_16,
       QuestId = 12010602,
       QuestStartorSuccess = "Success"
     }
@@ -761,7 +762,7 @@ return ReadOnly("QuestSetVariable", {
       QuestStartorSuccess = "Start"
     },
     Success = {
-      Info = T.RT_15,
+      Info = T.RT_16,
       QuestId = 12010606,
       QuestStartorSuccess = "Success"
     }
@@ -774,7 +775,7 @@ return ReadOnly("QuestSetVariable", {
           Value = 1
         },
         [2] = {Name = "IQ120315", Value = 0},
-        [3] = T.RT_16
+        [3] = T.RT_17
       },
       QuestId = 12020101,
       QuestStartorSuccess = "Start"
@@ -864,12 +865,12 @@ return ReadOnly("QuestSetVariable", {
   },
   [12020414] = {
     Start = {
-      Info = T.RT_18,
+      Info = T.RT_19,
       QuestId = 12020414,
       QuestStartorSuccess = "Start"
     },
     Success = {
-      Info = T.RT_20,
+      Info = T.RT_21,
       QuestId = 12020414,
       QuestStartorSuccess = "Success"
     }
@@ -909,12 +910,12 @@ return ReadOnly("QuestSetVariable", {
   },
   [12020612] = {
     Start = {
-      Info = T.RT_18,
+      Info = T.RT_19,
       QuestId = 12020612,
       QuestStartorSuccess = "Start"
     },
     Success = {
-      Info = T.RT_20,
+      Info = T.RT_21,
       QuestId = 12020612,
       QuestStartorSuccess = "Success"
     }
@@ -935,7 +936,7 @@ return ReadOnly("QuestSetVariable", {
           Name = "FengxiangBaoming",
           Value = 1
         },
-        [2] = T.RT_16
+        [2] = T.RT_17
       },
       QuestId = 12030101,
       QuestStartorSuccess = "Start"
@@ -1031,6 +1032,18 @@ return ReadOnly("QuestSetVariable", {
       QuestStartorSuccess = "Success"
     }
   },
+  [12080106] = {
+    Success = {
+      Info = {
+        [1] = T.RT_3,
+        [2] = T.RT_7,
+        [3] = T.RT_5,
+        [4] = T.RT_4
+      },
+      QuestId = 12080106,
+      QuestStartorSuccess = "Success"
+    }
+  },
   [20030303] = {
     Success = {
       Info = {
@@ -1075,14 +1088,14 @@ return ReadOnly("QuestSetVariable", {
   },
   [20040416] = {
     Success = {
-      Info = T.RT_22,
+      Info = T.RT_23,
       QuestId = 20040416,
       QuestStartorSuccess = "Success"
     }
   },
   [20040417] = {
     Success = {
-      Info = T.RT_22,
+      Info = T.RT_23,
       QuestId = 20040417,
       QuestStartorSuccess = "Success"
     }

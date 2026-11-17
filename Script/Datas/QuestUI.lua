@@ -212,5 +212,29 @@ return ReadOnly("QuestUI", {
     IconPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Region/T_Region_FengXiang.T_Region_FengXiang'",
     QuestId = 120300,
     UIName = "ChapterUI"
+  },
+  [120801] = {
+    AudioPath = "event:/ui/common/chapter_3_trans_clock",
+    AudioPathFinal = "event:/ui/common/chapter_3_trans_clock",
+    ChapterName = "UI_Chapter03_Transition03",
+    Params = {"144", "1"},
+    QuestId = 120801,
+    UIName = "Chapter_Transition04_02"
+  },
+  [120802] = {
+    AudioPath = "event:/ui/common/chapter_3_trans_clock",
+    AudioPathFinal = "event:/ui/common/chapter_3_trans_clock",
+    ChapterName = "UI_Chapter03_Transition03",
+    Params = {"132", "1"},
+    QuestId = 120802,
+    UIName = "Chapter_Transition04_02"
+  },
+  [120803] = {
+    AudioPath = "event:/ui/common/chapter_3_trans_clock",
+    AudioPathFinal = "event:/ui/common/chapter_3_trans_clock",
+    ChapterName = "UI_Chapter03_Transition03",
+    Params = {"122", "1"},
+    QuestId = 120803,
+    UIName = "Chapter_Transition04_02"
   }
 })

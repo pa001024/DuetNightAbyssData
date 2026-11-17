@@ -1054,5 +1054,15 @@ return ReadOnly("DoubleModDrop", {
     EliteRushDungeonId = T.RT_11,
     EventId = 103009013,
     ModDungeonId = T.RT_12
+  },
+  [103009014] = {
+    EliteRushDungeonId = T.RT_11,
+    EventId = 103009014,
+    ModDungeonId = T.RT_12
+  },
+  [103009015] = {
+    EliteRushDungeonId = T.RT_11,
+    EventId = 103009015,
+    ModDungeonId = T.RT_12
   }
 })

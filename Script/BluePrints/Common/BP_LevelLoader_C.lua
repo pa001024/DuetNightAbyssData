@@ -111,6 +111,7 @@ function BP_LevelLoader_C:ReceiveBeginPlay()
   self.CacheEids = {}
   self.LevelLoadQueue = {}
   self.CoroutineTable = {}
+  self.LoadAllNextWhenReconnect = true
   self.StreamLevelLoadFlag = false
   local platformName = UGameplayStatics.GetPlatformName()
   self.UseDungeonLevelBounds = _G.UseDungeonLevelBounds or "Android" == platformName or "IOS" == platformName
@@ -905,7 +906,27 @@ function BP_LevelLoader_C:SetLevelDoor(door)
   end
 end
 
+function BP_LevelLoader_C:IsDoorGuideDisabled()
+  local GameState = UE4.UGameplayStatics.GetGameState(self)
+  if nil == GameState then
+    return false
+  end
+  local DisabledTypes = CommonConst.DoorGuideDisabledDungeonTypes
+  if nil == DisabledTypes then
+    return false
+  end
+  local DungeonType = GameState.GameModeType
+  if nil == DungeonType or "" == DungeonType or "Blank" == DungeonType then
+    local DungeonInfo = DataMgr.Dungeon[GameState.DungeonId]
+    DungeonType = DungeonInfo and DungeonInfo.DungeonType
+  end
+  return nil ~= DungeonType and true == DisabledTypes[DungeonType]
+end
+
 function BP_LevelLoader_C:StartPathfindingToActorByEid(eid)
+  if self:IsDoorGuideDisabled() then
+    return
+  end
   local thisBattle = Battle(self)
   if nil == thisBattle or not self.levelLoadComplete then
     local SceneMgr = UE4.UGameplayStatics.GetGameInstance(self):GetSceneManager()

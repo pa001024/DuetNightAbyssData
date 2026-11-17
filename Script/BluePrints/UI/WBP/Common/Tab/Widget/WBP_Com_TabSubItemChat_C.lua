@@ -8,6 +8,7 @@ function M:Update(Idx, Info, PlatformDeviceName)
   if Info.HideText then
     self.Text_SubTab:SetVisibility(UE.ESlateVisibility.Collapsed)
   end
+  self:SetLockIcon(Info.IsLocked)
   self.Super.Update(self, Idx, Info, PlatformDeviceName)
 end
 
@@ -38,6 +39,13 @@ function M:SetDisturbIcon(bNotDisturb)
       self.Group_ChatDontDisturb:SetVisibility(UIConst.VisibilityOp.Collapsed)
     end
   end)
+end
+
+function M:SetLockIcon(IsLocked)
+  if not (self.WS_Type and self.Icon_Lock) or not self.Icon_Tab then
+    return
+  end
+  self.WS_Type:SetActiveWidget(IsLocked and self.Icon_Lock or self.Icon_Tab)
 end
 
 return M

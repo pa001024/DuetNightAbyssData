@@ -607,6 +607,15 @@ return ReadOnly("Mail", {
     MailTimeLimit = 30,
     MailTitle = "Mail_Title_10090"
   },
+  [10091] = {
+    IfStar = true,
+    MailContent = "Mail_Content_10091",
+    MailId = 10091,
+    MailReward = 82054,
+    MailSenderId = 85101,
+    MailTimeLimit = 30,
+    MailTitle = "Mail_Title_10091"
+  },
   [19101] = {
     MailContent = "Mail_Content_19101",
     MailId = 19101,

@@ -23,6 +23,11 @@ function M:OnRemovedFromFocusPath(MyGeometry, InFocusEvent)
 end
 
 function M:OnPreviewKeyDown(MyGeometry, InKeyEvent)
+  local InKey = UE4.UKismetInputLibrary.GetKey(InKeyEvent)
+  local InKeyName = UE4.UFormulaFunctionLibrary.Key_GetFName(InKey)
+  if InKeyName == UIConst.GamePadKey.DPadUp or InKeyName == UIConst.GamePadKey.DPadDown or InKeyName == UIConst.GamePadKey.DPadLeft or InKeyName == UIConst.GamePadKey.DPadRight then
+    return UWidgetBlueprintLibrary.Unhandled()
+  end
   return self.Parent:OnKeyDown(MyGeometry, InKeyEvent)
 end
 

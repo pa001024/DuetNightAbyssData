@@ -49,7 +49,7 @@
     "id": 112,
     "icon": "Exchange",
     "n": "Adagio coordonné : Tempête à la dérive",
-    "d": "L’ATQ des alliés diminue de 150%, mais leur Tir multiple augmente de 120%.",
+    "d": "L’ATQ des alliés diminue de 150%, mais leur Tir multiple augmente de 200%.",
     "t": 2,
     "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
   },
@@ -217,7 +217,7 @@
     "id": 304,
     "icon": "Skill",
     "n": "Allegro féroce : Archives hors de contrôle",
-    "d": "Chaque fois que les alliés consomment un total de 15 de Lucidité, ils gagnent 1 cumul augmentant leur Puissance de compétence de 20% pendant 15 s, jusqu’à 5 cumuls. Au cumul maximal, les dégâts subis ne provoquent plus d’interruption.",
+    "d": "Chaque fois que les alliés consomment un total de 15 de Lucidité, ils gagnent 1 cumul augmentant leur Puissance de compétence de 30% pendant 15 s, jusqu’à 5 cumuls. Au cumul maximal, les dégâts subis ne provoquent plus d’interruption.",
     "t": 1,
     "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
   },
@@ -467,7 +467,7 @@
     "id": 13222,
     "icon": "Exchange",
     "n": "Adagio coordonné : Tempête à la dérive",
-    "d": "L’ATQ des alliés diminue de 150%, mais leur Tir multiple augmente de 120%.",
+    "d": "L’ATQ des alliés diminue de 150%, mais leur Tir multiple augmente de 200%.",
     "t": 2,
     "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
   },
@@ -555,7 +555,7 @@
     "id": 16121,
     "icon": "Skill",
     "n": "Andante furioso : Le courage du défi",
-    "d": "Toutes les 20 instances de Dégâts de compétence infligées par un allié confèrent 1 cumul augmentant les dégâts infligés de 5% pendant 10 s, cumulable jusqu’à 10 fois.",
+    "d": "Toutes les 10 instances de Dégâts de compétence infligées par un allié confèrent 1 cumul augmentant les dégâts infligés de 5% pendant 10 s, cumulable jusqu’à 10 fois.",
     "t": 1,
     "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
   },
@@ -621,6 +621,46 @@
     "n": "Adagio coordonné : Clairvoyance de l’âme",
     "d": "Les DGT d’arme infligés par les alliés diminuent de 50%. Lorsqu’ils infligent des Dégâts de compétence, ils ont 100% de chances de déclencher un Effet supplémentaire élémentaire.",
     "t": 2,
+    "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
+  },
+  {
+    "id": 18111,
+    "icon": "Skill",
+    "n": "Allegro féroce : Archives hors de contrôle",
+    "d": "Chaque fois que les alliés consomment un total de 15 de Lucidité, ils gagnent 1 cumul augmentant leur Puissance de compétence de 30% pendant 15 s, jusqu’à 5 cumuls. Au cumul maximal, les dégâts subis ne provoquent plus d’interruption.",
+    "t": 1,
+    "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
+  },
+  {
+    "id": 18121,
+    "icon": "Skill",
+    "n": "Andante furioso : Le courage du défi",
+    "d": "Toutes les 10 instances de Dégâts de compétence infligées par un allié confèrent 1 cumul augmentant les dégâts infligés de 5% pendant 10 s, cumulable jusqu’à 10 fois.",
+    "t": 1,
+    "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
+  },
+  {
+    "id": 18131,
+    "icon": "Exchange",
+    "n": "Adagio coordonné : Tempête à la dérive",
+    "d": "L’ATQ des alliés diminue de 150%, mais leur Tir multiple augmente de 200%.",
+    "t": 2,
+    "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
+  },
+  {
+    "id": 18211,
+    "icon": "Skill",
+    "n": "Andante furioso : L’éloge de la virtuosité",
+    "d": "Tous les alliés gagnent 1 cumul de +3% de Puissance de compétence toutes les 3 instances de dégâts infligées, pendant 20 s, jusqu’à 50 cumuls.",
+    "t": 1,
+    "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
+  },
+  {
+    "id": 18221,
+    "icon": "Common",
+    "n": "Andante furioso : L’oiseau avide de mana",
+    "d": "Lorsqu’un allié inflige des dégâts, ces dégâts augmentent de 10% pour chaque type de Désordre affectant la cible, jusqu’à 5 types pris en compte.",
+    "t": 1,
     "tip": "Prend effet au début de la Représentation à l’affiche – Acte II"
   }
 ]

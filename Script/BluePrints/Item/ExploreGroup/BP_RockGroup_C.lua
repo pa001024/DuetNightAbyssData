@@ -3,6 +3,8 @@ local M = Class({
   "BluePrints.Item.BP_CombatItemBase_C",
   "BluePrints.Common.TimerMgr"
 })
+local TimerKeyResetRock = "RockGroup_ResetRock"
+local TimerKeyWaitRotate = "RockGroup_WaitRotate"
 
 function M:ReceiveBeginPlay()
   self.Super.ReceiveBeginPlay(self)
@@ -16,6 +18,11 @@ function M:OnActorReady(Info)
   M.Super.OnActorReady(self, Info)
   EventManager:AddEvent(EventID.OnRingRockFinish, self, self.OnRingRockFinish)
   self:GetAllRocks()
+end
+
+function M:ReceiveEndPlay(Reason)
+  EventManager:RemoveEvent(EventID.OnRingRockFinish, self)
+  M.Super.ReceiveEndPlay(self, Reason)
 end
 
 function M:ReceiveTick(DeltaSeconds)
@@ -66,6 +73,9 @@ function M:OnRingRockFinish(IsRightOne, Eid)
 end
 
 function M:ActiveCombat()
+  if self.IsActive then
+    return
+  end
   M.Super.ActiveCombat(self)
   for _, v in pairs(self.Rocks) do
     v.CanPull = false
@@ -79,11 +89,24 @@ function M:ActiveCombat()
   end
   self.FinishNum = 0
   self.HasWrongOne = false
-  self:AddTimer(self.ResetRockTime, self.OnActive, false, 0)
+  self:AddTimer(self.ResetRockTime, self.OnActive, false, 0, TimerKeyResetRock)
 end
 
-function M:DeActiveCombat()
-  M.Super.DeActiveCombat(self)
+function M:DeActive()
+  M.Super.DeActive(self)
+  self:RemoveTimer(TimerKeyResetRock)
+  self:RemoveTimer(TimerKeyWaitRotate)
+  self:SetActorTickEnabled(false)
+  self.CurRotate = 0
+  self.RotateHalf = false
+  if self.BaseRotation then
+    for _, v in pairs(self.Rocks) do
+      v:K2_SetActorRotation(self.BaseRotation, false, nil, false)
+    end
+  end
+  for _, v in pairs(self.Rocks) do
+    v.CanPull = true
+  end
 end
 
 function M:OnActive()
@@ -93,6 +116,9 @@ function M:OnActive()
     self:GetAllRocks()
   end
   local CurRot = self.Rocks[1]:K2_GetActorRotation()
+  if self.RotateHalf then
+    self.BaseRotation = CurRot
+  end
   self.TargetRotation = FRotator(CurRot.Pitch, CurRot.Yaw + tonumber(string.format("%.1f", self.RotateNum)) % 1 * 360.0, CurRot.Roll)
   self:SetActorTickEnabled(true)
 end
@@ -107,9 +133,10 @@ end
 
 function M:OnDeActive()
   if self.RotateHalf then
-    self:AddTimer(self.WaitTime, self.OnActive, false, 0)
+    self:AddTimer(self.WaitTime, self.OnActive, false, 0, TimerKeyWaitRotate)
     self:OnRotateEnd()
   else
+    self.BaseRotation = nil
     self:ChangeState("Manual", 0, self.InitStateId)
     for _, v in pairs(self.Rocks) do
       v.CanPull = true

@@ -3,14 +3,24 @@ local ComRankingUtils = require("BluePrints.UI.WBP.Common.Ranking.ComRankingUtil
 local RankingPreviewScene = require("BluePrints.UI.WBP.Common.Ranking.RankingPreviewScene")
 local RankingAppearancePreview = require("BluePrints.UI.WBP.Common.Ranking.RankingAppearancePreview")
 local PreviewLevelHandoffMask = require("BluePrints.UI.Common.Preview.PreviewLevelHandoffMask")
+local StickerPreviewHost = require("BluePrints.UI.WBP.PersonInfo.Edit.PersonInfo_CustomEditStickerPreviewHost")
+local ArmoryActorController = require("BluePrints.UI.WBP.Armory.ActorController.Armory_ActorController")
 local M = Class({
   "BluePrints.UI.BP_UIState_C"
 })
+StickerPreviewHost.BindMethods(M)
 M._components = {
-  "BluePrints.UI.WBP.Armory.MainComponent.Armory_PointerInputComponent"
+  "BluePrints.UI.WBP.Armory.MainComponent.Armory_PointerInputComponent",
+  "BluePrints.UI.KeyInputComponent"
 }
 local TypeWidgetPath = "WidgetBlueprint'/Game/UI/WBP/Common/Ranking/Widget/WBP_Com_Ranking_Type.WBP_Com_Ranking_Type'"
 local RANKING_NEXT_FRAME_SEC = 0.001
+M.RankEmptyPreviewTag = "RankingEmptyPreview"
+
+function M:Initialize()
+  self._SubTabStripOriginWidth = nil
+  self._SubTabStripOriginX = nil
+end
 
 function M:Construct()
   M.Super.Construct(self)
@@ -80,8 +90,12 @@ function M:SelectDefaultRankEntry()
   self.List_Ranking:NavigateToIndex(Index)
   self:RemoveTimer("RankingSelectDefaultEntry")
   self.bAutoSelectingRankEntry = true
+  local FocusRequestId = self._RankingFocusRequestId or 0
   self:AddTimer(0.05, function()
-    if not IsValid(self) or (self.TabId or 1) ~= TabId then
+    if not IsValid(self) or FocusRequestId ~= (self._RankingFocusRequestId or 0) then
+      return
+    end
+    if (self.TabId or 1) ~= TabId or self.IsGamePad and not self:CanFocusRankingList() then
       self.bAutoSelectingRankEntry = false
       return
     end
@@ -99,7 +113,7 @@ function M:SelectDefaultRankEntry()
       end
       if self.IsShowActor and self._PreviewRankContent ~= Content then
         self._PreviewRankContent = Content
-        self:RequestRankTargetPreview(Content.RankInfo.Uid, Content.RankInfo)
+        self:RequestRankTargetPreview(nil, Content.RankInfo)
       end
       self:RefreshDisplayedRankSelection(nil, nil)
     else
@@ -115,13 +129,44 @@ function M:SelectDefaultRankEntry()
   end, false, 0, "RankingSelectDefaultEntry", true)
 end
 
-function M:CancelPendingRankSelection()
+function M:CancelRankingDeferredFocus()
+  self._RankingFocusRequestId = (self._RankingFocusRequestId or 0) + 1
   self:RemoveTimer("RankingSelectDefaultEntry")
   self:RemoveTimer("RankingDeferredScroll")
+  self:RemoveTimer("RankingDeferredFocus")
   self.bAutoSelectingRankEntry = false
 end
 
+function M:CancelRankingTransientInput()
+  self:CancelRankingDeferredFocus()
+  self.PendingMyselfScrollIndex = nil
+  if self.CancelRankingLongPresses then
+    self:CancelRankingLongPresses()
+  end
+end
+
+function M:CanFocusRankingList()
+  if self.IsGamePad == false or false == self._bRankingShown or self._bIsClosing or self._bStackCovered or self:IsRankingUIHidden() then
+    return false
+  end
+  if self:GetActiveRankingPopup() or self:IsSelectedItemHeadMenuOpen() then
+    return false
+  end
+  if self.CanSwitchQa or self.IsHeaderQaMenuOpen and self:IsHeaderQaMenuOpen() then
+    return false
+  end
+  if self.Sort_Visible and self.Sort_Visible.IsListViewOpened or self.SortUp and self.SortUp.IsListViewOpened then
+    return false
+  end
+  return true
+end
+
+function M:CancelPendingRankSelection()
+  self:CancelRankingTransientInput()
+end
+
 function M:ReceiveExitState(StackAction)
+  self:CancelRankingTransientInput()
   M.Super.ReceiveExitState(self, StackAction)
   if 0 ~= StackAction then
     return
@@ -140,6 +185,14 @@ function M:ReceiveExitState(StackAction)
   if self.PreviewScene and self.PreviewScene.ReleaseLevelForStack then
     self.PreviewScene:ReleaseLevelForStack()
   end
+  local Controller = self.DefaultArmoryController
+  if Controller and self.ActorController == Controller and self._DefaultArmoryArgs then
+    self._PendingDefaultArmoryPreview = self._DefaultArmoryArgs
+    if not self._bDefaultArmoryLevelUnloaded then
+      self._bDefaultArmoryLevelUnloaded = true
+      Controller:UnloadPreviewScene(true)
+    end
+  end
 end
 
 function M:ReceiveEnterState(StackAction)
@@ -151,6 +204,14 @@ function M:ReceiveEnterState(StackAction)
   if self.PreviewScene and self.PreviewScene.RestoreLevelForStack then
     self.PreviewScene:RestoreLevelForStack()
   end
+  local Pending = self._PendingDefaultArmoryPreview
+  self._PendingDefaultArmoryPreview = nil
+  if Pending then
+    if not self._bDefaultArmoryLevelUnloaded then
+      PreviewLevelHandoffMask.Hide(self)
+    end
+    self:ShowDefaultArmoryPreview(Pending.DummyAvatar, Pending.CharData, Pending.WeaponData)
+  end
 end
 
 function M:Destruct()
@@ -161,17 +222,19 @@ function M:Destruct()
     self:BlockAllUIInput(false)
     self._bIsClosing = false
   end
-  self:RemoveTimer("RankingPreviewReadyFallback")
-  self:RemoveTimer("RankingPreviewReady")
+  self:UnloadRankingResetTimeWidget()
   self:CancelPendingRankSelection()
   self:RemoveTimer("RankingFillEmptyContent")
   self:RemoveTimer("RankingFillEmptyReady")
   self:RemoveTimer("RankingScrollRefresh")
-  self:RemoveTimer("AlignHeaderColumnWidth")
+  self:RemoveTimer("FitRankingSubTab")
   self:RemoveTimer("DelaySelectTab")
   self:UnbindAllFromAnimationFinished(self.Out)
   if self.SubTab and self.SubTab.BindEventOnTabSelected then
     self.SubTab:BindEventOnTabSelected(nil, nil)
+  end
+  if self.SubTab02 and self.SubTab02.BindEventOnTabSelected then
+    self.SubTab02:BindEventOnTabSelected(nil, nil)
   end
   if self.List_Ranking then
     if self.List_Ranking.OnCreateEmptyContent then
@@ -193,29 +256,41 @@ function M:Destruct()
     self.PreviewContext.PendingPreviewUid = nil
     self.PreviewContext.PendingPreviewRankInfo = nil
   end
+  local DefaultArmoryController = self.DefaultArmoryController
+  if DefaultArmoryController and DefaultArmoryController.IsPreviewSceneLoading then
+    PreviewLevelHandoffMask.Hide(self)
+  end
+  self:DestroyDefaultArmoryPreview()
   if self.PreviewScene then
     self.PreviewScene:Destroy()
     self.PreviewScene = nil
   end
   self.PreviewContext = nil
+  self:ClearRankingStickerPreview()
+  self._SubTabStripOriginWidth = nil
+  self._SubTabStripOriginX = nil
   M.Super.Destruct(self)
 end
 
 function M:OnLoaded(...)
+  self:CancelRankingTransientInput()
   self.Params = (...) or {}
   self.MainTab = self.Params.MainTab or {}
   self.TopNRankInfo = self.Params.TopNRankInfo or {}
   self.SelfRankInfo = self.Params.SelfRankInfo or {}
+  self.bSelfBarEnabled = self.Params.SelfRankInfo ~= nil
   self.ColumnSchema = self.Params.ColumnSchema or {}
   self.PreviewActorTabId = self.Params.PreviewActorTabId or 1
   self.Avatar = GWorld:GetAvatar()
   self._bRankingShown = false
   self._bIsClosing = false
   self._bStackCovered = nil
+  self:DestroyDefaultArmoryPreview()
   if self.PreviewScene then
     self.PreviewScene:Destroy()
     self.PreviewScene = nil
   end
+  self:ClearRankingStickerPreview()
   if self.PreviewContext then
     self.PreviewContext.PendingPreviewUid = nil
     self.PreviewContext.PendingPreviewRankInfo = nil
@@ -227,13 +302,14 @@ function M:OnLoaded(...)
   self.PreviewContext = nil
   EventManager:AddEvent(EventID.OnPlayerRankAccessoryInfo, self, self.OnPlayerRankAccessoryInfo)
   self.SelectedRankNumByTab = {}
-  self.bShowTeam = true
+  local ShowTeamCfg = self.Params.FilterBar and self.Params.FilterBar.ShowTeam
+  self.bShowTeam = not ShowTeamCfg or ShowTeamCfg.bEnable ~= true or true == ShowTeamCfg.bDefaultChecked
+  self.bShowTeamByTab = {}
   self.TopNContents = {}
   self.SelfContents = {}
   self.SelfRankNumByTab = {}
-  self.HeaderColumnWidths = nil
-  self.HeaderColumnWidthsByTab = {}
   self.TabId = nil
+  self.PrimaryTabId = nil
   self.LastClickedItem = nil
   self.NavigatedRankIndex = 0
   self.ValidItemNum = 0
@@ -244,36 +320,9 @@ function M:OnLoaded(...)
   self:ResetRankingUIHiddenState()
   self:InitMainTab()
   self:InitSubTab()
-  self:InitBackground(function()
-    self:NotifyRankingPreviewReady()
-  end)
-  self:ScheduleRankingPreviewFallback()
-end
-
-local RANKING_PREVIEW_READY_FALLBACK_SEC = 0.8
-local RANKING_PREVIEW_READY_DELAY_SEC = 0.08
-
-function M:NotifyRankingPreviewReady()
-  if self._bRankingShown or not IsValid(self) then
-    return
-  end
-  self:RemoveTimer("RankingPreviewReady")
-  self:AddTimer(RANKING_PREVIEW_READY_DELAY_SEC, function()
-    if not IsValid(self) then
-      return
-    end
-    self:ShowRankingUI()
-  end, false, 0, "RankingPreviewReady", true)
-end
-
-function M:ScheduleRankingPreviewFallback()
-  self:RemoveTimer("RankingPreviewReadyFallback")
-  self:AddTimer(RANKING_PREVIEW_READY_FALLBACK_SEC, function()
-    if not IsValid(self) then
-      return
-    end
-    self:ShowRankingUI()
-  end, false, 0, "RankingPreviewReadyFallback", true)
+  self:InitRankingChromeTexts()
+  self:InitBackground()
+  self:ShowRankingUI()
 end
 
 function M:ForceHideStackUnderUI()
@@ -297,10 +346,8 @@ function M:ShowRankingUI()
     return
   end
   self._bRankingShown = true
-  self:RemoveTimer("RankingPreviewReadyFallback")
-  self:RemoveTimer("RankingPreviewReady")
   self:ForceHideStackUnderUI()
-  self:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+  self:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   self:PlayInAnimation()
   self:RequestFillRankingEmptyContent()
 end
@@ -323,18 +370,53 @@ function M:InitMainTab()
   end
 end
 
+function M:ApplyRankingSeasonBoard(SeasonTabId)
+  local Boards = self.Params and self.Params.BoardsBySeason
+  local Board = Boards and Boards[SeasonTabId]
+  if type(Board) ~= "table" then
+    return false
+  end
+  self.SeasonTabId = SeasonTabId
+  if Board.SubTab then
+    self.Params.SubTab = Board.SubTab
+  end
+  if Board.ColumnSchema then
+    self.Params.ColumnSchema = Board.ColumnSchema
+    self.ColumnSchema = Board.ColumnSchema
+  end
+  if Board.TopNRankInfo then
+    self.Params.TopNRankInfo = Board.TopNRankInfo
+    self.TopNRankInfo = Board.TopNRankInfo
+  end
+  self.Params.SelfRankInfo = Board.SelfRankInfo or {}
+  self.SelfRankInfo = self.Params.SelfRankInfo
+  if Board.PreviewActorTabId then
+    self.Params.PreviewActorTabId = Board.PreviewActorTabId
+    self.PreviewActorTabId = Board.PreviewActorTabId
+  end
+  if Board.ResetEndTime ~= nil then
+    self.Params.ResetEndTime = Board.ResetEndTime
+  end
+  if nil ~= Board.RankEmptyText then
+    self.Params.RankEmptyText = Board.RankEmptyText
+  end
+  return true
+end
+
 function M:InitSubTab()
   if not self.Params then
     return
   end
   if self.Text_Title then
-    if self.Params.TitleText then
-      self.Text_Title:SetText(GText(self.Params.TitleText))
+    local Title = GText(self.Params.TitleText or "")
+    if Title and "" ~= Title then
+      self.Text_Title:SetText(Title)
       self.Text_Title:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     else
       self.Text_Title:SetVisibility(UIConst.VisibilityOp.Collapsed)
     end
   end
+  self:SetSecondarySubTabVisible(false)
   local Tabs = self.Params.SubTab
   if not Tabs or #Tabs <= 1 then
     if self.Panel_Tab then
@@ -355,7 +437,9 @@ function M:InitSubTab()
       for Key, Value in pairs(Tab) do
         TabCopy[Key] = Value
       end
-      TabCopy.Text = GText(Tab.Text)
+      if Tab.bTextResolved ~= true then
+        TabCopy.Text = GText(Tab.Text or "")
+      end
       table.insert(LocalizedTabs, TabCopy)
     end
     self.SubTab:Init({
@@ -365,13 +449,23 @@ function M:InitSubTab()
       end
     })
     self.SubTab:BindEventOnTabSelected(self, self.UpdateSubTab)
-    local FirstTabId = Tabs[1] and Tabs[1].TabId or 1
+    local DefaultIndex = 1
+    local DefaultTabId = self.Params.DefaultSubTabId
+    if DefaultTabId then
+      for Index, Tab in ipairs(Tabs) do
+        if Tab.TabId == DefaultTabId then
+          DefaultIndex = Index
+          break
+        end
+      end
+    end
+    local FirstTabId = Tabs[DefaultIndex] and Tabs[DefaultIndex].TabId or 1
     self:UpdateSubTab(nil, {TabId = FirstTabId})
     self:AddTimer(0.1, function()
       if not IsValid(self) or not self.SubTab then
         return
       end
-      self.SubTab:SelectTab(1)
+      self.SubTab:SelectTab(DefaultIndex)
       if self.IsGamePad and self.FocusSelectedItem then
         self:FocusSelectedItem()
       elseif self.IsGamePad and self.FocusSelectedListEntry then
@@ -386,24 +480,309 @@ function M:InitSubTab()
   end
 end
 
+function M:GetPrimaryTabChildren(PrimaryTabId)
+  local Tabs = self.Params and self.Params.SubTab
+  if not Tabs then
+    return nil
+  end
+  for _, Tab in ipairs(Tabs) do
+    if Tab.TabId == PrimaryTabId then
+      local Children = Tab.Children
+      if type(Children) == "table" and #Children > 0 then
+        return Children
+      end
+      return nil
+    end
+  end
+  return nil
+end
+
+function M:SetSecondarySubTabVisible(bShow)
+  if self.Panel_Tab02 then
+    self.Panel_Tab02:SetVisibility(bShow and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+  end
+  if self.SubTab02 then
+    self.SubTab02:SetVisibility(bShow and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
+  end
+end
+
+function M:RefreshSecondarySubTab(PrimaryTabId)
+  local Children = self:GetPrimaryTabChildren(PrimaryTabId)
+  if not Children then
+    if self.SubTab02 and self.SubTab02.BindEventOnTabSelected then
+      self.SubTab02:BindEventOnTabSelected(nil, nil)
+    end
+    self:SetSecondarySubTabVisible(false)
+    self:ApplyLeafTabId(PrimaryTabId)
+    return
+  end
+  self:SetSecondarySubTabVisible(true)
+  if not self.SubTab02 then
+    local FirstChildId = Children[1] and Children[1].TabId or PrimaryTabId
+    self:ApplyLeafTabId(FirstChildId)
+    return
+  end
+  local LocalizedChildren = {}
+  for _, Tab in ipairs(Children) do
+    local TabCopy = {}
+    for Key, Value in pairs(Tab) do
+      TabCopy[Key] = Value
+    end
+    if Tab.bTextResolved ~= true then
+      TabCopy.Text = GText(Tab.Text or "")
+    end
+    table.insert(LocalizedChildren, TabCopy)
+  end
+  self.SubTab02:Init({
+    ChildWidgetBPPath = "/Game/UI/WBP/Common/Tab/Widget/WBP_Com_TabSubItem01_02.WBP_Com_TabSubItem01_02",
+    Tabs = LocalizedChildren,
+    LeftKey = "Z",
+    RightKey = "C",
+    LeftGamePadKey = "DPadLeft",
+    RightGamePadKey = "DPadRight",
+    SoundFunc = function()
+      AudioManager(self):PlayUISound(self, "event:/ui/common/click_btn_sort_tab", nil, nil)
+    end
+  })
+  self.SubTab02:BindEventOnTabSelected(self, self.UpdateSecondarySubTab)
+  local FirstChildId = Children[1] and Children[1].TabId or PrimaryTabId
+  self:ApplyLeafTabId(FirstChildId)
+  self.SubTab02:SelectTab(1)
+end
+
+local function SetHBoxSlotAutomatic(Child)
+  if not (Child and Child.Slot) or not Child.Slot.SetSize then
+    return
+  end
+  local SizeStruct = FSlateChildSize()
+  SizeStruct.SizeRule = UE.ESlateSizeRule.Automatic
+  Child.Slot:SetSize(SizeStruct)
+end
+
+function M:UpdateSecondarySubTab(TabWidget, TabInfo)
+  local NewTabId = TabInfo and TabInfo.TabId or self.PrimaryTabId or 1
+  self:ApplyLeafTabId(NewTabId)
+end
+
 function M:UpdateSubTab(TabWidget, TabInfo)
-  local NewTabId = TabInfo and TabInfo.TabId or 1
-  if self.TabId == NewTabId then
+  local NewPrimaryId = TabInfo and TabInfo.TabId or 1
+  if self.PrimaryTabId == NewPrimaryId and self.TabId ~= nil then
+    self:UpdateBottomKeyOnSubTabChange()
+    return
+  end
+  self.PrimaryTabId = NewPrimaryId
+  self:RefreshSecondarySubTab(NewPrimaryId)
+  if self.UpdateDetailButtonVisibility then
+    self:UpdateDetailButtonVisibility()
+  end
+  if self.UpdateSquadViewVisibility then
+    self:UpdateSquadViewVisibility()
+  end
+end
+
+function M:ApplyLeafTabId(LeafTabId)
+  LeafTabId = LeafTabId or 1
+  if self.TabId == LeafTabId then
     self:UpdateBottomKeyOnSubTabChange()
     return
   end
   local PrevTabId = self.TabId
-  self.TabId = NewTabId
-  self:UpdateRankInfos(NewTabId)
-  self:UpdateSelfInfos(NewTabId)
+  self.TabId = LeafTabId
+  if self.bShowTeamByTab[LeafTabId] ~= nil then
+    self.bShowTeam = self.bShowTeamByTab[LeafTabId]
+    if self.CheckBox_ShowTeam and self.CheckBox_ShowTeam.SetChecked then
+      self.CheckBox_ShowTeam:SetChecked(self.bShowTeam, false)
+    end
+  end
+  self:UpdateRankInfos(LeafTabId)
+  self:UpdateSelfInfos(LeafTabId)
   if self.UpdateShowTeamToggleVisibility then
     self:UpdateShowTeamToggleVisibility()
   end
-  self:UpdateHeaderInfo(NewTabId)
+  self:UpdateHeaderInfo(LeafTabId)
   self:UpdateBottomKeyOnSubTabChange()
-  if PrevTabId and NewTabId ~= PrevTabId and self.Change then
+  if self.Params and type(self.Params.OnTabActivated) == "function" then
+    self.Params.OnTabActivated(self, LeafTabId, PrevTabId)
+  end
+  if PrevTabId and LeafTabId ~= PrevTabId and self.Change then
     self:PlayAnimation(self.Change)
   end
+end
+
+function M:InitRankingChromeTexts()
+  local function ApplyOptionalText(Widget, TextKey)
+    if not Widget then
+      return
+    end
+    local Text = GText(TextKey or "")
+    if not Text or "" == Text then
+      Widget:SetVisibility(UIConst.VisibilityOp.Collapsed)
+      return
+    end
+    Widget:SetText(Text)
+    Widget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  end
+  
+  local Params = self.Params or {}
+  ApplyOptionalText(self.Text_ResetTime or self:FindRankingWidget("Text_ResetTime"), Params.ResetTimeText)
+  ApplyOptionalText(self.Text_RewardTime or self:FindRankingWidget("Text_RewardTime"), Params.RewardTimeText)
+end
+
+local RankingTabTimePath = "WidgetBlueprint'/Game/UI/WBP/Common/Tab/Widget/WBP_Com_TabTime.WBP_Com_TabTime'"
+local RankingTabHideUIPath = "WidgetBlueprint'/Game/UI/WBP/Common/Button/WBP_Com_BtnVisible02.WBP_Com_BtnVisible02'"
+M.RankingResetTimeInterval = 1
+M.RankingResetTimerKey = "RankingResetTimeTick"
+
+function M:GetRankingResetTimeTipText()
+  local Text = self.Params and self.Params.ResetTimeTipText
+  if type(Text) ~= "string" or "" == Text then
+    return GText("UI_GameEvent_EventTimeRemain")
+  end
+  if string.match(Text, "^[%w_]+$") then
+    local Translated = GText(Text)
+    if Translated and "" ~= Translated and Translated ~= Text then
+      return Translated
+    end
+  end
+  return Text
+end
+
+function M:GetRankingResetTimeHost()
+  if not IsValid(self.Tab) then
+    return nil
+  end
+  if IsValid(self.MainTabSubWidget) and IsValid(self.Tab.Pos_Right) then
+    return self.Tab.Pos_Right
+  end
+  return self.Tab.Pos_Common
+end
+
+function M:LoadRankingResetTimeWidget()
+  local Host = self:GetRankingResetTimeHost()
+  if not IsValid(Host) then
+    return
+  end
+  self:UnloadRankingResetTimeWidget()
+  Host:ClearChildren()
+  self._RankingResetTimeHost = Host
+  self.RankingResetTimeWidget = UIManager(self):CreateWidget(RankingTabTimePath, false)
+  if IsValid(self.RankingResetTimeWidget) then
+    Host:AddChild(self.RankingResetTimeWidget)
+  else
+    Host:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
+  if self.Params and self.Params.bUseTabHideUIButton then
+    self:LoadRankingTabHideUIButton()
+  end
+end
+
+function M:LoadRankingTabHideUIButton()
+  local Host = self.Tab.Pos_Right
+  if not IsValid(Host) or Host == self._RankingResetTimeHost or Host:GetChildrenCount() > 0 then
+    return
+  end
+  local Widget = UIManager(self):CreateWidget(RankingTabHideUIPath, false)
+  local VisibleButton = IsValid(Widget) and Widget.Btn_Visible
+  local Button = IsValid(VisibleButton) and VisibleButton.Button_Area
+  if not IsValid(Button) or not Button.OnClicked then
+    return
+  end
+  if not Host:AddChild(Widget) then
+    return
+  end
+  self.RankingTabHideUIWidget = Widget
+  self._RankingTabHideUIHost = Host
+  self._RankingTabHideUIHostVisibility = Host:GetVisibility()
+  Host:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  Button.OnClicked:Add(self, self.OnHideUIClick)
+  self.RankingTabHideUIButton = Button
+  if IsValid(self.Btn_Visible) then
+    self._RankingOriginalHideUIVisibility = self.Btn_Visible:GetVisibility()
+    self.Btn_Visible:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
+end
+
+function M:UnloadRankingResetTimeWidget()
+  self:StopRankingResetTimeTick()
+  if IsValid(self.RankingTabHideUIButton) then
+    self.RankingTabHideUIButton.OnClicked:Remove(self, self.OnHideUIClick)
+  end
+  self.RankingTabHideUIButton = nil
+  if IsValid(self.RankingTabHideUIWidget) then
+    self.RankingTabHideUIWidget:RemoveFromParent()
+  end
+  self.RankingTabHideUIWidget = nil
+  if IsValid(self._RankingTabHideUIHost) then
+    self._RankingTabHideUIHost:SetVisibility(self._RankingTabHideUIHostVisibility)
+  end
+  self._RankingTabHideUIHost = nil
+  self._RankingTabHideUIHostVisibility = nil
+  if IsValid(self.Btn_Visible) and nil ~= self._RankingOriginalHideUIVisibility then
+    self.Btn_Visible:SetVisibility(self._RankingOriginalHideUIVisibility)
+  end
+  self._RankingOriginalHideUIVisibility = nil
+  if IsValid(self.RankingResetTimeWidget) then
+    self.RankingResetTimeWidget:RemoveFromParent()
+    self.RankingResetTimeWidget = nil
+  end
+  local Host = self._RankingResetTimeHost
+  self._RankingResetTimeHost = nil
+  if IsValid(Host) then
+    Host:ClearChildren()
+    Host:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
+end
+
+function M:RefreshRankingResetTime()
+  local Host = self._RankingResetTimeHost or self:GetRankingResetTimeHost()
+  if not IsValid(Host) then
+    self:StopRankingResetTimeTick()
+    return
+  end
+  local TimeWidget = self.RankingResetTimeWidget
+  if not IsValid(TimeWidget) then
+    Host:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    self:StopRankingResetTimeTick()
+    return
+  end
+  local EndTime = self.Params and self.Params.ResetEndTime
+  local Now = TimeUtils and TimeUtils.NowTime and TimeUtils.NowTime() or os.time()
+  if not EndTime or EndTime <= Now then
+    Host:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    self:StopRankingResetTimeTick()
+    return
+  end
+  local ComTime = TimeWidget.Com_Time
+  if not IsValid(ComTime) or not ComTime.SetTimeText then
+    Host:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    self:StopRankingResetTimeTick()
+    return
+  end
+  local TimeDict = UIUtils.GetLeftTimeStrStyle2(EndTime, Now)
+  ComTime:SetTimeText(self:GetRankingResetTimeTipText(), TimeDict)
+  Host:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  self:StartRankingResetTimeTick()
+end
+
+function M:StartRankingResetTimeTick()
+  if self._bRankingResetTicking then
+    return
+  end
+  self._bRankingResetTicking = true
+  self:AddTimer(M.RankingResetTimeInterval, function()
+    if not IsValid(self) then
+      return
+    end
+    self:RefreshRankingResetTime()
+  end, true, 0, M.RankingResetTimerKey)
+end
+
+function M:StopRankingResetTimeTick()
+  if not self._bRankingResetTicking then
+    return
+  end
+  self._bRankingResetTicking = false
+  self:RemoveTimer(M.RankingResetTimerKey)
 end
 
 function M:HideHBox_Type()
@@ -427,18 +806,18 @@ function M:UpdateHeaderInfo(TabId)
   self.HeaderColumns = {}
   self.QaWidgets = {}
   self.CurQaIndex = nil
-  for Index, NameInfo in ipairs(HeaderNames) do
+  for _, NameInfo in ipairs(HeaderNames) do
     local ColumnWidget = UIManager(self):CreateWidget(TypeWidgetPath)
     if ColumnWidget then
       self.HBox_Type:AddChild(ColumnWidget)
       table.insert(self.HeaderColumns, ColumnWidget)
-      local CachedWidths = self.HeaderColumnWidthsByTab and self.HeaderColumnWidthsByTab[TabId] or self.HeaderColumnWidths
-      local PrevWidth = CachedWidths and CachedWidths[Index]
-      if PrevWidth then
-        self:SetHeaderColumnWidth(ColumnWidget, PrevWidth)
+      local Width = self:GetHeaderDesignWidth(NameInfo.Type)
+      if Width then
+        SetHBoxSlotAutomatic(ColumnWidget)
+        self:SetHeaderColumnWidth(ColumnWidget, Width)
       end
       if ColumnWidget.Text then
-        ColumnWidget.Text:SetText(GText(NameInfo.Text))
+        ColumnWidget.Text:SetText(GText(NameInfo.Text or ""))
       end
       if ColumnWidget.Btn_Qa then
         if NameInfo.QaText then
@@ -457,55 +836,33 @@ function M:UpdateHeaderInfo(TabId)
       end
     end
   end
-  self:RemoveTimer("AlignHeaderColumnWidth")
-  self:AddTimer(0.15, function()
-    if not IsValid(self) then
-      return
-    end
-    self:AlignHeaderColumnWidth()
-  end, false, 0, "AlignHeaderColumnWidth", true)
-end
-
-function M:AlignHeaderColumnWidth()
-  if not self.HeaderColumns then
-    return
-  end
-  if not self._bRankingShown then
-    return
-  end
-  if self.ForceLayoutPrepass then
-    self:ForceLayoutPrepass()
-  end
-  local RefWidths = self:GetRefColumnWidths()
-  if not self:IsValidHeaderColumnWidths(RefWidths) then
-    return
-  end
-  self.HeaderColumnWidths = RefWidths
-  if not self.HeaderColumnWidthsByTab then
-    self.HeaderColumnWidthsByTab = {}
-  end
-  self.HeaderColumnWidthsByTab[self.TabId or 1] = RefWidths
-  for Index, ColumnWidget in ipairs(self.HeaderColumns) do
-    local Width = RefWidths[Index]
-    if Width then
-      self:SetHeaderColumnWidth(ColumnWidget, Width)
-    end
+  local FirstColumn = self.HeaderColumns[1]
+  if FirstColumn and FirstColumn.Line then
+    FirstColumn.Line:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
 end
 
-function M:IsValidHeaderColumnWidths(RefWidths)
-  if type(RefWidths) ~= "table" then
-    return false
+function M:GetHeaderDesignWidth(ColumnType)
+  local WidgetPath = ComRankingUtils.ColumnWidgetPathByType[ColumnType]
+  if not WidgetPath then
+    return nil
   end
-  if #self.HeaderColumns ~= #RefWidths then
-    return false
+  self.HeaderDesignWidths = self.HeaderDesignWidths or {}
+  local Width = self.HeaderDesignWidths[ColumnType]
+  if Width then
+    return Width
   end
-  for _, Width in ipairs(RefWidths) do
-    if type(Width) ~= "number" or Width <= 0 then
-      return false
+  local Widget = UIManager(self):CreateWidget(WidgetPath)
+  local Content = Widget and Widget.WS_Type
+  local Slot = Content and UE4.UWidgetLayoutLibrary.SlotAsCanvasSlot(Content)
+  if Slot then
+    Width = Slot:GetSize().X
+    if Width > 0 then
+      self.HeaderDesignWidths[ColumnType] = Width
+      return Width
     end
   end
-  return true
+  return nil
 end
 
 function M:SetHeaderColumnWidth(ColumnWidget, Width)
@@ -516,29 +873,6 @@ function M:SetHeaderColumnWidth(ColumnWidget, Width)
   if RootWidget and RootWidget.SetWidthOverride then
     RootWidget:SetWidthOverride(Width)
   end
-end
-
-function M:GetRefColumnWidths()
-  local RefWidget
-  if self.List_Ranking then
-    RefWidget = UE4.URuntimeCommonFunctionLibrary.GetEntryWidgetFromItem(self.List_Ranking, 0)
-  end
-  RefWidget = RefWidget or self.Ranking_Myself
-  if not RefWidget or not RefWidget.HBox_Info then
-    return nil
-  end
-  local Widths = {}
-  local ChildCount = RefWidget.HBox_Info:GetChildrenCount()
-  for i = 0, ChildCount - 1 do
-    local Child = RefWidget.HBox_Info:GetChildAt(i)
-    if Child then
-      Widths[#Widths + 1] = Child:GetDesiredSize().X
-    end
-  end
-  if #Widths < 1 then
-    return nil
-  end
-  return Widths
 end
 
 function M:ShouldShowMyselfBar(TabId)
@@ -579,26 +913,76 @@ function M:UpdateSelfInfos(TabId)
   end
 end
 
+function M:FindSelfRankInfoOnList(TabId)
+  for _, RankInfo in ipairs(self.TopNRankInfo and self.TopNRankInfo[TabId] or {}) do
+    if self:IsSelfRankInfo(RankInfo) then
+      return RankInfo
+    end
+  end
+  return nil
+end
+
 function M:BuildSelfRankInfo(TabId)
   TabId = TabId or 1
-  local CurRankInfo = self.SelfRankInfo and self.SelfRankInfo[TabId]
-  if not CurRankInfo or ComRankingUtils.IsEmptyTable(CurRankInfo) then
+  if not self.bSelfBarEnabled then
     return nil
   end
-  local RankInfo = {}
+  local CurRankInfo = self:FindSelfRankInfoOnList(TabId) or self.SelfRankInfo and self.SelfRankInfo[TabId] or {}
+  return self:BuildRankInfoWithLocalPlayer(CurRankInfo, true)
+end
+
+local LocalPlayerDisplayKeys = {
+  "HeadIconId",
+  "HeadFrameId",
+  "Level",
+  "Nickname",
+  "TitleBefore",
+  "TitleAfter",
+  "TitleFrame",
+  "Signature",
+  "Uid"
+}
+
+function M:ApplyLocalPlayerDisplayFields(Target)
   local Avatar = self.Avatar
-  if Avatar then
-    RankInfo.HeadIconId = Avatar.HeadIconId
-    RankInfo.HeadFrameId = Avatar.HeadFrameId
-    RankInfo.Level = Avatar.Level
-    RankInfo.Nickname = Avatar.Nickname
-    RankInfo.TitleBefore = Avatar.TitleBefore
-    RankInfo.TitleAfter = Avatar.TitleAfter
-    RankInfo.TitleFrame = Avatar.TitleFrame
-    RankInfo.Uid = Avatar.Uid
+  if Target and Avatar then
+    for _, Key in ipairs(LocalPlayerDisplayKeys) do
+      Target[Key] = Avatar[Key]
+    end
   end
-  for Key, Value in pairs(CurRankInfo) do
+  return Target
+end
+
+function M:BuildRankInfoWithLocalPlayer(Source, bForceSelf)
+  local RankInfo = {}
+  for Key, Value in pairs(Source or {}) do
     RankInfo[Key] = Value
+  end
+  if bForceSelf or self:IsSelfUid(RankInfo.Uid) then
+    self:ApplyLocalPlayerDisplayFields(RankInfo)
+  end
+  local MembersKey = RankInfo.TeamMembers ~= nil and "TeamMembers" or "Members"
+  local Members = RankInfo[MembersKey]
+  if type(Members) == "table" then
+    local NewMembers
+    for Index, Member in ipairs(Members) do
+      if type(Member) == "table" and self:IsSelfUid(Member.Uid) then
+        if not NewMembers then
+          NewMembers = {}
+          for CopyIndex, CopyMember in ipairs(Members) do
+            NewMembers[CopyIndex] = CopyMember
+          end
+        end
+        local NewMember = {}
+        for Key, Value in pairs(Member) do
+          NewMember[Key] = Value
+        end
+        NewMembers[Index] = self:ApplyLocalPlayerDisplayFields(NewMember)
+      end
+    end
+    if NewMembers then
+      RankInfo[MembersKey] = NewMembers
+    end
   end
   return RankInfo
 end
@@ -608,6 +992,11 @@ function M:ResolveSelfContentRankNum(TabId)
   local OnListRankNum = self.SelfRankNumByTab and self.SelfRankNumByTab[TabId]
   if OnListRankNum and OnListRankNum >= 1 then
     return OnListRankNum
+  end
+  local SelfInfo = self.SelfRankInfo and self.SelfRankInfo[TabId]
+  local ServerRankNum = SelfInfo and tonumber(SelfInfo.RankNum)
+  if ServerRankNum and ServerRankNum >= 1 then
+    return ServerRankNum
   end
   return -1
 end
@@ -656,6 +1045,28 @@ function M:GetSelfContent(TabId)
   return Content
 end
 
+function M:ClearRankPreview()
+  local Scene = self.PreviewScene
+  local Controller = Scene and Scene.Controller or nil
+  if Controller then
+    if Controller.ClearEntities then
+      Controller:ClearEntities()
+    elseif Controller.SetPreviewEntitiesHidden then
+      Controller:SetPreviewEntitiesHidden("RankingEmptyPreview", true)
+    end
+  end
+  local DefaultController = self.DefaultArmoryController
+  if DefaultController and DefaultController.HidePlayerActor then
+    DefaultController:HidePlayerActor(M.RankEmptyPreviewTag, true)
+  end
+  if self.PreviewContext then
+    self.PreviewContext.PendingPreviewUid = nil
+    self.PreviewContext.PendingPreviewRankInfo = nil
+  end
+  self._PreviewRankContent = nil
+  self:ClearRankingStickerPreview()
+end
+
 function M:UpdateRankInfos(TabId)
   TabId = TabId or 1
   self:CancelPendingRankSelection()
@@ -664,26 +1075,42 @@ function M:UpdateRankInfos(TabId)
   self.bRankingListScrolling = false
   local TopNInfo = self.TopNRankInfo[TabId]
   if not TopNInfo or ComRankingUtils.IsEmptyTable(TopNInfo) then
-    self.WS_Type:SetActiveWidget(self.Com_Empty)
-    self:HideHBox_Type()
-    local EmptyText = "UI_AppearanceScore_NoRanktoast"
-    if self.Com_Empty and self.Com_Empty.Text_Empty then
-      self.Com_Empty.Text_Empty:SetText(GText(EmptyText))
+    local EmptyPage = self.WS_Type and self.WS_Type:GetChildAt(1) or nil
+    if IsValid(self.WS_Type) then
+      if IsValid(EmptyPage) then
+        self.WS_Type:SetActiveWidget(EmptyPage)
+      else
+        DebugPrint("[Ranking] 空态页缺失：WS_Type 没有第 2 页（Panel_Empty）")
+      end
     end
-    if self.Text_Empty then
-      self.Text_Empty:SetText(GText(EmptyText))
+    if IsValid(self.Com_Empty) then
+      self.Com_Empty:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+    end
+    self:HideHBox_Type()
+    local EmptyText = GText(self.Params and self.Params.RankEmptyText or "UI_AppearanceScore_NoRanktoast")
+    local EmptyTextWidget = self.Text_Empty
+    if not IsValid(EmptyTextWidget) and IsValid(self.Com_Empty) then
+      EmptyTextWidget = self.Com_Empty.Text_Empty
+    end
+    if IsValid(EmptyTextWidget) then
+      EmptyTextWidget:SetText(EmptyText)
+      EmptyTextWidget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     end
     if self.List_Ranking then
       self.List_Ranking:ClearListItems()
     end
     self.ValidItemNum = 0
     self.LastClickedItem = nil
+    self:ClearRankPreview()
     return
   end
   if self.HBox_Type then
     self.HBox_Type:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   end
-  self.WS_Type:SetActiveWidget(self.List_Ranking)
+  self.WS_Type:SetActiveWidgetIndex(0)
+  if IsValid(self.Com_Empty) then
+    self.Com_Empty:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
   self.List_Ranking:ClearListItems()
   self.LastClickedItem = nil
   self.bRankingListScrollReady = false
@@ -745,7 +1172,6 @@ end
 function M:MarkRankingListScrollReady()
   self.bRankingListScrollReady = true
   self:FlushPendingMyselfScroll()
-  self:AlignHeaderColumnWidth()
 end
 
 function M:FlushPendingMyselfScroll()
@@ -790,6 +1216,10 @@ function M:GetTopNContens(TabId)
     self.ValidItemNum = #self.TopNContents[TabId]
     return self.TopNContents[TabId]
   end
+  if not self.SelfRankNumByTab then
+    self.SelfRankNumByTab = {}
+  end
+  self.SelfRankNumByTab[TabId] = nil
   local TopNInfo = self.TopNRankInfo[TabId]
   if not TopNInfo or ComRankingUtils.IsEmptyTable(TopNInfo) then
     self.ValidItemNum = 0
@@ -797,21 +1227,23 @@ function M:GetTopNContens(TabId)
   end
   local ColumnSchema = self:GetEffectiveColumnSchema(TabId)
   local RankCount = 0
-  if not self.SelfRankNumByTab then
-    self.SelfRankNumByTab = {}
-  end
-  self.SelfRankNumByTab[TabId] = nil
   for _, RankInfo in ipairs(TopNInfo or {}) do
     RankCount = RankCount + 1
-    if self:IsSelfUid(RankInfo.Uid) then
+    if self:IsSelfRankInfo(RankInfo) then
       self.SelfRankNumByTab[TabId] = RankCount
     end
     local Content = NewObject(UIUtils.GetCommonItemContentClass())
     Content.Empty = false
     Content.TabId = TabId
     Content.RankNum = RankCount
-    Content.RankInfo = RankInfo
-    Content.Columns = self:BuildColumns(ColumnSchema, RankInfo, RankCount)
+    local ShownRank = RankCount
+    local ExplicitRank = tonumber(RankInfo.DisplayRank)
+    if ExplicitRank and ExplicitRank > 0 then
+      ShownRank = math.floor(ExplicitRank)
+    end
+    local DisplayRankInfo = self:BuildRankInfoWithLocalPlayer(RankInfo)
+    Content.RankInfo = DisplayRankInfo
+    Content.Columns = self:BuildColumns(ColumnSchema, DisplayRankInfo, ShownRank)
     Content.ParentWidget = self
     Content.SelfAvatar = self.Avatar
     Content.CallbackObj = self
@@ -854,6 +1286,11 @@ function M:BuildColumns(ColumnSchema, RankInfo, RankNum, bPlaceholderWhenNil)
         PhantomSlots = PhantomSlots,
         bHide = RankInfo.bSquadView == false
       })
+    elseif "PlayerTeam" == ColumnType then
+      table.insert(Columns, {
+        Type = "PlayerTeam",
+        Members = ComRankingUtils.GetTeamMembers(RankInfo)
+      })
     end
   end
   return Columns
@@ -873,6 +1310,8 @@ function M:BuildEmptyColumns(ColumnSchema)
       table.insert(Columns, {Type = "TextInfo"})
     elseif "Team" == ColumnType then
       table.insert(Columns, {Type = "Team"})
+    elseif "PlayerTeam" == ColumnType then
+      table.insert(Columns, {Type = "PlayerTeam"})
     end
   end
   return Columns
@@ -1008,7 +1447,7 @@ function M:GetEffectiveColumnSchema(TabId)
   end
   local Filtered = {}
   for _, ColumnDecl in ipairs(Schema or {}) do
-    if ColumnDecl.Type ~= "Team" then
+    if ColumnDecl.bAlwaysShow or ColumnDecl.Type ~= "Team" and ColumnDecl.Type ~= "PlayerTeam" then
       table.insert(Filtered, ColumnDecl)
     end
   end
@@ -1018,16 +1457,11 @@ end
 function M:GetEffectiveHeaderNames(TabId)
   local HeaderNames = {}
   for _, ColumnDecl in ipairs(self:GetEffectiveColumnSchema(TabId) or {}) do
-    local HeaderText, QaText
-    if ColumnDecl.Type == "TextInfo" then
-      HeaderText = ColumnDecl.HeaderName
-      QaText = ColumnDecl.QaText
-    else
-      HeaderText = ComRankingUtils.HeaderNameByType[ColumnDecl.Type]
-    end
+    local HeaderText = ColumnDecl.HeaderName or ComRankingUtils.HeaderNameByType[ColumnDecl.Type]
     table.insert(HeaderNames, {
+      Type = ColumnDecl.Type,
       Text = HeaderText or "",
-      QaText = QaText
+      QaText = ColumnDecl.QaText
     })
   end
   return HeaderNames
@@ -1039,9 +1473,9 @@ function M:ApplyShowTeam(bShow)
   end
   self.bShowTeam = bShow
   local TabId = self.TabId or 1
+  self.bShowTeamByTab = self.bShowTeamByTab or {}
+  self.bShowTeamByTab[TabId] = bShow
   self.SelfContents = {}
-  self.HeaderColumnWidths = nil
-  self.HeaderColumnWidthsByTab = {}
   self:UpdateRankInfos(TabId)
   self:UpdateSelfInfos(TabId)
   self:UpdateHeaderInfo(TabId)
@@ -1050,18 +1484,22 @@ function M:ApplyShowTeam(bShow)
   end
 end
 
-function M:InitBackground(OnReady)
+function M:OnPlayerTeamCheckClicked(Content)
+  local Cb = self.Params and self.Params.OnOpenPlayerTeam
+  if Cb then
+    Cb(self, Content and Content.RankInfo)
+  end
+end
+
+function M:InitBackground()
   local BgParams = self.Params.BgParams
   local BgWidgetPath = BgParams and BgParams.BgWidgetPath
   local HasBGWidget = BgParams and BgWidgetPath
   self.IsShowActor = not HasBGWidget
   if self.IsShowActor then
-    self:InitRankingPreviewScene(OnReady)
+    self:InitRankingPreviewScene()
   else
     self:InitBackgroundImage()
-    if OnReady then
-      OnReady()
-    end
   end
 end
 
@@ -1074,13 +1512,25 @@ function M:EnsurePreviewContext()
       UIName = DataMgr.SystemUI.CommonRanking.UIName,
       PreviewInstanceKey = "CommonRanking"
     })
+    self.PreviewScene.bKeepDraftScene = type(self.Params) == "table" and self.Params.KeepLocalShowcaseScene == true
     if self._bStackCovered then
       self.PreviewScene.bStackCovered = true
     end
     self.PreviewContext = {
       UI = self,
       Scene = self.PreviewScene,
-      Avatar = self.Avatar
+      Avatar = self.Avatar,
+      ShowDefaultPreview = function(DummyAvatar, CharData, WeaponData)
+        if not IsValid(self) then
+          return false
+        end
+        return self:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData)
+      end,
+      HideDefaultPreview = function()
+        if IsValid(self) then
+          self:HideDefaultArmoryPreview()
+        end
+      end
     }
   else
     self.PreviewContext.Avatar = self.Avatar
@@ -1088,26 +1538,118 @@ function M:EnsurePreviewContext()
   return self.PreviewContext
 end
 
-function M:InitRankingPreviewScene(OnReady)
-  self:EnsurePreviewContext()
-  self.PreviewScene:Init(function()
-    if OnReady then
-      OnReady()
+function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData)
+  if not CharData then
+    DebugPrint("[AccessoryRank] DefaultArmoryPreview missing char data")
+    return false
+  end
+  if self.PreviewScene then
+    self.PreviewScene:SuspendView()
+  end
+  local PreviewArgs = {
+    DummyAvatar = DummyAvatar,
+    CharData = CharData,
+    WeaponData = WeaponData
+  }
+  if self._bStackCovered then
+    self._PendingDefaultArmoryPreview = PreviewArgs
+    return true
+  end
+  self._DefaultArmoryArgs = PreviewArgs
+  local Controller = self.DefaultArmoryController
+  if Controller then
+    if self._bDefaultArmoryLevelUnloaded then
+      self._bDefaultArmoryLevelUnloaded = nil
+      PreviewLevelHandoffMask.Show(self)
+      Controller:TryLoadPreviewScene()
     end
-  end)
+    if not Controller.IsControlled then
+      Controller:ViewTarget()
+    end
+    Controller:SetAvatar(DummyAvatar)
+    Controller:ChangeCharModel(CharData, true)
+  else
+    Controller = ArmoryActorController:New({
+      ViewUI = self,
+      IsPreviewMode = true,
+      Avatar = DummyAvatar,
+      Char = CharData,
+      EPreviewSceneType = CommonConst.EPreviewSceneType.PreviewCommon,
+      PreviewInstanceKey = "CommonRankingArmory"
+    })
+    self.DefaultArmoryController = Controller
+    Controller:OnOpened()
+  end
+  if Controller.HidePlayerActor then
+    Controller:HidePlayerActor(M.RankEmptyPreviewTag, false)
+  end
+  self.ActorController = Controller
+  if WeaponData then
+    Controller:ChangeWeaponModel(WeaponData)
+    local WeaponTag = WeaponData.IsMelee and WeaponData:IsMelee() and "Melee" or "Ranged"
+    Controller:SetMontageAndCamera("Weapon", WeaponTag)
+  else
+    Controller:SetMontageAndCamera("Char", "Char", "Char")
+  end
+  return true
+end
+
+function M:HideDefaultArmoryPreview()
+  self._PendingDefaultArmoryPreview = nil
+  self._DefaultArmoryArgs = nil
+  self.ActorController = nil
+  local Controller = self.DefaultArmoryController
+  if Controller and not self._bDefaultArmoryLevelUnloaded then
+    self._bDefaultArmoryLevelUnloaded = true
+    Controller:UnloadPreviewScene(true)
+  end
+end
+
+function M:DestroyDefaultArmoryPreview()
+  self._PendingDefaultArmoryPreview = nil
+  self._DefaultArmoryArgs = nil
+  self._bDefaultArmoryLevelUnloaded = nil
+  self.ActorController = nil
+  local Controller = self.DefaultArmoryController
+  self.DefaultArmoryController = nil
+  if not Controller then
+    return
+  end
+  if Controller.IsControlled then
+    Controller:OnClosed()
+  end
+  Controller:OnDestruct()
+end
+
+function M:InitRankingPreviewScene()
+  self:EnsurePreviewContext()
+  self.PreviewScene:Init()
   local TopNInfo = self.TopNRankInfo[self.PreviewActorTabId] or {}
   local RankInfo = TopNInfo[1]
-  if RankInfo and RankInfo.Uid then
-    self:RequestRankTargetPreview(RankInfo.Uid, RankInfo)
+  local PreviewUid = ComRankingUtils.ResolvePreviewUid(RankInfo)
+  if PreviewUid then
+    self:RequestRankTargetPreview(PreviewUid, RankInfo)
   elseif self.Avatar and self.Avatar.Uid then
     self:RequestRankTargetPreview(self.Avatar.Uid)
   end
+end
+
+function M:OnRankPreviewFailed(Uid)
+  self:ClearRankPreview()
+  if self.PreviewScene then
+    self.PreviewScene.LastDraft = nil
+  end
+  self._DefaultArmoryArgs = nil
+  self._PendingDefaultArmoryPreview = nil
 end
 
 function M:RequestRankTargetPreview(Uid, RankInfo)
   local Context = self.PreviewContext
   if not Context then
     return
+  end
+  if (nil == Uid or 0 == Uid) and RankInfo then
+    Uid = ComRankingUtils.ResolvePreviewUid(RankInfo)
   end
   Uid = tonumber(Uid)
   if not Uid or Uid <= 0 then
@@ -1120,6 +1662,36 @@ function M:RequestRankTargetPreview(Uid, RankInfo)
     return
   end
   RankingAppearancePreview:RequestPreview(Context, Uid)
+end
+
+function M:GetStickerPreviewHostCanvas()
+  return self.Group_Stickers
+end
+
+function M:ApplyRankingStickerPreview(StickerData, PreviewUid)
+  if self.IsShowActor ~= true then
+    self:ClearConfirmedStickerPreview()
+    if nil ~= PreviewUid then
+      self._RankingStickerUid = PreviewUid
+    end
+    return
+  end
+  if type(StickerData) ~= "table" or nil == StickerData.StickerId or StickerData.StickerId == "" then
+    self:ClearConfirmedStickerPreview()
+    if nil ~= PreviewUid then
+      self._RankingStickerUid = PreviewUid
+    end
+    return
+  end
+  self:ShowConfirmedStickerPreview(StickerData)
+  if nil ~= PreviewUid then
+    self._RankingStickerUid = PreviewUid
+  end
+end
+
+function M:ClearRankingStickerPreview()
+  self:ClearConfirmedStickerPreview()
+  self._RankingStickerUid = nil
 end
 
 function M:OnPlayerRankAccessoryInfo(Obj, Ret)
@@ -1230,6 +1802,12 @@ function M:OnListRankItemClicked(Content, bForceRefresh)
   local NewRankNum = Content.RankNum
   local OldRankNum = self.SelectedRankNumByTab[TabId]
   if OldRankNum == NewRankNum then
+    local Context = self.PreviewContext
+    local PreviewUid = tonumber(ComRankingUtils.ResolvePreviewUid(Content.RankInfo))
+    if self.IsShowActor and Context and PreviewUid and Context.FailedPreviewUid == PreviewUid then
+      self._PreviewRankContent = Content
+      self:RequestRankTargetPreview(PreviewUid, Content.RankInfo)
+    end
     self:RefreshDisplayedRankSelection(nil, nil)
     return
   end
@@ -1240,7 +1818,7 @@ function M:OnListRankItemClicked(Content, bForceRefresh)
   end
   if self.IsShowActor and self._PreviewRankContent ~= Content then
     self._PreviewRankContent = Content
-    self:RequestRankTargetPreview(Content.RankInfo.Uid, Content.RankInfo)
+    self:RequestRankTargetPreview(nil, Content.RankInfo)
   end
   if self.bAutoSelectingRankEntry then
     self:RefreshDisplayedRankSelection(nil, nil)
@@ -1316,8 +1894,25 @@ function M:OpenSelectedRankItemHeadMenu()
   return self:OpenHeadMenuForRankContent(self:GetSelectedRankItemContent())
 end
 
+local function GetOpenRankingHeadMenuRow(self)
+  local MyselfRow = self.Ranking_Myself
+  if MyselfRow and MyselfRow.IsHeadMenuOpen and MyselfRow:IsHeadMenuOpen() then
+    return MyselfRow
+  end
+  local SelectedRow = self:GetRankItemWidgetFromContent(self:GetSelectedRankItemContent())
+  if SelectedRow and SelectedRow.IsHeadMenuOpen and SelectedRow:IsHeadMenuOpen() then
+    return SelectedRow
+  end
+  for _, Row in ipairs(self:GetDisplayedRankEntryWidgets()) do
+    if Row ~= SelectedRow and Row and Row.IsHeadMenuOpen and Row:IsHeadMenuOpen() then
+      return Row
+    end
+  end
+  return nil
+end
+
 function M:GetOpenHeadMenuWidget()
-  local ItemWidget = self:GetRankItemWidgetFromContent(self:GetSelectedRankItemContent())
+  local ItemWidget = GetOpenRankingHeadMenuRow(self)
   if ItemWidget and ItemWidget.GetHeadMenuWidget then
     return ItemWidget:GetHeadMenuWidget()
   end
@@ -1325,8 +1920,7 @@ function M:GetOpenHeadMenuWidget()
 end
 
 function M:IsSelectedItemHeadMenuOpen()
-  local ItemWidget = self:GetRankItemWidgetFromContent(self:GetSelectedRankItemContent())
-  return (ItemWidget and ItemWidget.IsHeadMenuOpen and ItemWidget:IsHeadMenuOpen()) == true
+  return nil ~= GetOpenRankingHeadMenuRow(self)
 end
 
 function M:OpenHeadMenuForRankContent(Content)
@@ -1354,9 +1948,11 @@ function M:CloseOpenedRankHeadMenus(ExceptRow)
 end
 
 function M:FocusSelectedListEntry(Index, bSilent)
-  if not (self.List_Ranking and self.ValidItemNum) or self.ValidItemNum <= 0 then
+  if not (self:CanFocusRankingList() and self.List_Ranking and self.ValidItemNum) or self.ValidItemNum <= 0 then
     return
   end
+  self:CancelRankingDeferredFocus()
+  local FocusRequestId = self._RankingFocusRequestId
   Index = Index or self.NavigatedRankIndex or 0
   if Index < 0 then
     Index = 0
@@ -1375,7 +1971,7 @@ function M:FocusSelectedListEntry(Index, bSilent)
   end
   
   local function IsStillValid()
-    return IsValid(self) and (self.TabId or 1) == TabId
+    return IsValid(self) and self._RankingFocusRequestId == FocusRequestId and (self.TabId or 1) == TabId and self:CanFocusRankingList()
   end
   
   local Content = self:GetRankItemContentByIndex(Index)
@@ -1411,7 +2007,7 @@ function M:FocusSelectedListEntry(Index, bSilent)
   end
   
   local function EndSilentSelect()
-    if bSilent and IsValid(self) then
+    if bSilent and IsValid(self) and self._RankingFocusRequestId == FocusRequestId then
       self.bAutoSelectingRankEntry = false
     end
   end
@@ -1448,6 +2044,24 @@ function M:IsSelfUid(Uid)
   return ComRankingUtils.IsSameUid(Uid, self.Avatar and self.Avatar.Uid)
 end
 
+function M:IsSelfRankInfo(RankInfo)
+  if type(RankInfo) ~= "table" then
+    return false
+  end
+  if self:IsSelfUid(RankInfo.Uid) then
+    return true
+  end
+  local Members = RankInfo.TeamMembers or RankInfo.Members
+  if type(Members) == "table" then
+    for _, Member in ipairs(Members) do
+      if type(Member) == "table" and self:IsSelfUid(Member.Uid) then
+        return true
+      end
+    end
+  end
+  return false
+end
+
 function M:GetSelfRankNumOnList(TabId)
   TabId = TabId or self.TabId or 1
   local RankNum = self.SelfRankNumByTab and self.SelfRankNumByTab[TabId]
@@ -1457,7 +2071,7 @@ function M:GetSelfRankNumOnList(TabId)
   local Contents = self.TopNContents and self.TopNContents[TabId]
   if Contents then
     for _, Content in ipairs(Contents) do
-      if Content and not Content.Empty and Content.RankInfo and self:IsSelfUid(Content.RankInfo.Uid) then
+      if Content and not Content.Empty and self:IsSelfRankInfo(Content.RankInfo) then
         return Content.RankNum
       end
     end
@@ -1494,13 +2108,15 @@ function M:OnMyselfButtonClicked()
 end
 
 function M:TryCloseListRankItemHeadMenu()
-  local ItemWidget = self:GetLastClickedRankItemWidget()
-  if ItemWidget and ItemWidget.IsHeadMenuOpen and ItemWidget:IsHeadMenuOpen() then
+  local ItemWidget = GetOpenRankingHeadMenuRow(self)
+  if ItemWidget and ItemWidget.CloseHeadMenu then
     ItemWidget:CloseHeadMenu()
-    if self.FocusSelectedItem then
-      self:FocusSelectedItem()
-    elseif ItemWidget.SetFocus then
-      ItemWidget:SetFocus()
+    if ItemWidget ~= self.Ranking_Myself then
+      if self.FocusSelectedItem then
+        self:FocusSelectedItem()
+      elseif ItemWidget.SetFocus then
+        ItemWidget:SetFocus()
+      end
     end
     return true
   end
@@ -1508,6 +2124,43 @@ function M:TryCloseListRankItemHeadMenu()
 end
 
 function M:OnHeadMenuOpenChanged(bOpen)
+end
+
+function M:SetRankingPopup(Popup)
+  if nil ~= Popup and IsValid(Popup) then
+    self:CancelRankingTransientInput()
+    self._RankingPopup = Popup
+  else
+    self._RankingPopup = nil
+  end
+end
+
+function M:GetActiveRankingPopup()
+  local Popup = self._RankingPopup
+  if not Popup then
+    return nil
+  end
+  if not IsValid(Popup) or Popup.IsClosing or Popup.IsMarkToRemove then
+    self._RankingPopup = nil
+    return nil
+  end
+  return Popup
+end
+
+function M:CloseRankingPopup()
+  local Popup = self:GetActiveRankingPopup()
+  if not Popup then
+    return false
+  end
+  if Popup.OnClose then
+    Popup:OnClose()
+  elseif Popup.CloseSelf then
+    Popup:CloseSelf()
+  elseif Popup.Close then
+    Popup:Close()
+  end
+  self._RankingPopup = nil
+  return true
 end
 
 function M:UpdateBottomKeyOnSubTabChange()
@@ -1536,6 +2189,7 @@ function M:CloseSelf()
   end
   self:CloseOpenedRankHeadMenus()
   self._bIsClosing = true
+  self:CancelRankingTransientInput()
   AudioManager(self):SetEventSoundParam(self, "CommonRankingIn", {ToEnd = 1})
   self:BlockAllUIInput(true, "SP_DisplayOnly")
   if self.Out then
@@ -1584,19 +2238,7 @@ function M:FindRankingWidget(Name)
   if not Name then
     return nil
   end
-  if self.GetWidgetFromName then
-    local Widget = self:GetWidgetFromName(Name)
-    if Widget then
-      return Widget
-    end
-  end
-  if self[Name] then
-    return self[Name]
-  end
-  if self.WidgetTree and self.WidgetTree.FindWidget then
-    return self.WidgetTree:FindWidget(Name)
-  end
-  return nil
+  return self[Name]
 end
 
 function M:GetRankingChromeWidgetNames()
@@ -1677,9 +2319,10 @@ function M:HideRankingUI()
   if self._bRankingUIHidden then
     return
   end
+  self:CancelRankingTransientInput()
+  self._bRankingUIHidden = true
   self:CloseRankingOverlaysBeforeHide()
   self:ApplyRankingChromeHidden(true)
-  self._bRankingUIHidden = true
   self:SetRankingNavigateOpacity(0)
   if self.SetFocus then
     self:SetFocus()

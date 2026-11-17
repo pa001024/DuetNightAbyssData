@@ -53,15 +53,15 @@ function M:OnStage()
     end
   else
     self.PassiveOwner:BlueprintUseSkill(540222)
-    local P = self
-    self:AddTimer(0.5, function()
-      local Stage = GetStage(P)
-      if Stage then
-        Stage:SwitchStage(false)
-      end
-      CallClient(P, "CreateCopy", true)
-    end, false, 0, "LilikouOnStageDelay")
   end
+end
+
+function M:RealOnStage()
+  local Stage = GetStage(self)
+  if Stage then
+    Stage:SwitchStage(false)
+  end
+  CallClient(self, "CreateCopy", true)
 end
 
 function M:DownStage()

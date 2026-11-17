@@ -1120,6 +1120,7 @@ function WBP_Battle_Button_Phone:ChangeSkillButtonState(SkillName, StateName)
         self:SetVisibleByFoldState(self.AtkRangedLeft, UE4.ESlateVisibility.SelfHitTestInvisible)
       end
       self:SetVisibleByFoldState(self.Bullet, UE4.ESlateVisibility.SelfHitTestInvisible)
+      self:SetVisibleByFoldState(self.Aim, UE4.ESlateVisibility.SelfHitTestInvisible)
     elseif SkillName == ESkillName.Avoid then
       self.Dodge:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
     elseif SkillName == ESkillName.BulletJump then
@@ -1168,6 +1169,7 @@ function WBP_Battle_Button_Phone:ChangeSkillButtonState(SkillName, StateName)
       self.AtkRanged:SetVisibility(UE4.ESlateVisibility.Collapsed)
       self.AtkRangedLeft:SetVisibility(UE4.ESlateVisibility.Collapsed)
       self.Bullet:SetVisibility(UE4.ESlateVisibility.Collapsed)
+      self.Aim:SetVisibility(UE4.ESlateVisibility.Collapsed)
     elseif SkillName == ESkillName.Avoid then
       self.Dodge:SetVisibility(UE4.ESlateVisibility.Collapsed)
     elseif SkillName == ESkillName.BulletJump then
@@ -1204,6 +1206,7 @@ function WBP_Battle_Button_Phone:ChangeSkillButtonState(SkillName, StateName)
       EMUIAnimationSubsystem:EMPlayAnimation(self.AtkRangedLeft, self.AtkRangedLeft.Ban)
       self.Bullet.CurButtonState = "Ban"
       self.Bullet:PlayButtonStateAnimation()
+      EMUIAnimationSubsystem:EMPlayAnimation(self.Aim, self.Aim.Ban)
     elseif SkillName == ESkillName.Avoid then
       self.Dodge:PlayAnimationForward(self.Dodge.Ban)
       if self:CheckHasBulletJumpButton() then
@@ -1239,6 +1242,7 @@ function WBP_Battle_Button_Phone:ChangeSkillButtonState(SkillName, StateName)
       self.AtkRangedLeft.CurButtonState = nil
       EMUIAnimationSubsystem:EMPlayAnimation(self.AtkRangedLeft, self.AtkRangedLeft.Normal)
       self.Bullet:PlayAnimationForward(self.Bullet.Normal)
+      self.Aim:PlayAnimationForward(self.Aim.Normal)
     elseif SkillName == ESkillName.Avoid then
       self.Dodge:PlayAnimationForward(self.Dodge.Normal)
       if self:CheckHasBulletJumpButton() then

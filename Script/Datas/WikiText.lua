@@ -425,6 +425,13 @@ return ReadOnly("WikiText", {
     TextRelatedDialogue = T.RT_16,
     TextUnlock = 20101504
   },
+  [20101505] = {
+    EntryId = 201015,
+    TextDetail = "WikiText_20101505",
+    TextId = 20101505,
+    TextRelatedDialogue = {12082021},
+    TextUnlock = 20101505
+  },
   [20101601] = {
     EntryId = 201016,
     TextDetail = "WikiText_20101601",
@@ -711,6 +718,20 @@ return ReadOnly("WikiText", {
     TextDetail = "WikiText_20103701",
     TextId = 20103701,
     TextUnlock = 20103701
+  },
+  [20103801] = {
+    EntryId = 201038,
+    TextDetail = "WikiText_20103801",
+    TextId = 20103801,
+    TextRelatedDialogue = {12081830},
+    TextUnlock = 20103801
+  },
+  [20103901] = {
+    EntryId = 201039,
+    TextDetail = "WikiText_20103901",
+    TextId = 20103901,
+    TextRelatedDialogue = {12081723},
+    TextUnlock = 20103901
   },
   [20300101] = {
     EntryId = 203001,
@@ -1575,6 +1596,13 @@ return ReadOnly("WikiText", {
     TextRelatedDialogue = {10048506},
     TextUnlock = 40301401
   },
+  [40301501] = {
+    EntryId = 403015,
+    TextDetail = "WikiText_40301501",
+    TextId = 40301501,
+    TextRelatedDialogue = {12081825},
+    TextUnlock = 40301501
+  },
   [40400101] = {
     EntryId = 404001,
     TextDetail = "WikiText_40400101",
@@ -2322,5 +2350,11 @@ return ReadOnly("WikiText", {
     TextDetail = "WikiText_40901001",
     TextId = 40901001,
     TextUnlock = 40901001
+  },
+  [40901101] = {
+    EntryId = 409011,
+    TextDetail = "WikiText_40901101",
+    TextId = 40901101,
+    TextUnlock = 40901101
   }
 })

@@ -301,7 +301,7 @@ function GuildWarUtils.BuildHistoryRankParams(TopNInfo)
     TopNRankInfo = {
       [1] = TopNRankInfo
     },
-    RankEmptyText = "RaidDungeon_Rank_Empty",
+    RankEmptyText = "UI_AppearanceScore_NoRanktoast",
     FillRankingEmptyContent = true,
     PreviewActorTabId = 1,
     FilterBar = {
@@ -387,7 +387,7 @@ function GuildWarUtils.BuildCommonRankParams(SelfRankInfo, TopNInfo, SeasonId)
     SelfRankInfo = {
       [1] = GuildWarUtils.MakeCommonSelfRankItem(SelfRankInfo, SeasonId)
     },
-    RankEmptyText = "RaidDungeon_Rank_Empty",
+    RankEmptyText = "UI_AppearanceScore_NoRanktoast",
     PreviewActorTabId = 1,
     FillRankingEmptyContent = false,
     FilterBar = {

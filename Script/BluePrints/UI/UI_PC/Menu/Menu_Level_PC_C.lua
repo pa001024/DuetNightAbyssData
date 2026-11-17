@@ -5,6 +5,9 @@ local Menu_Level_PC_C = Class({
 })
 local UIUtils = require("Utils.UIUtils")
 local CoopUtils = require("BluePrints.UI.WBP.Activity.PC.Coop.CoopUtils")
+local DNASeasonUtils = require("Utils.DNASeasonUtils")
+local SeasonLevelData = require("BluePrints.UI.WBP.DNASeasonTopLevel.Model.DNASeasonTopLevelData")
+local SeasonEquipPreview = require("BluePrints.UI.WBP.DNASeasonEquip.DNASeasonEquipPreview")
 Menu_Level_PC_C._components = {
   "BluePrints.UI.UI_PC.Menu.MenuLevelAbyssComponent"
 }
@@ -573,15 +576,18 @@ function Menu_Level_PC_C:CalcPropInfo(Avatar)
   if DungeonInfo then
     self.IsDungeonTypeEndless = DungeonInfo.DungeonWinMode == CommonConst.DungeonWinMode.Endless
   end
+  self:CollectSeasonRewards(Avatar)
   if self.IsDungeonTypeEndless then
     local CachedDungeonProgressRewards = Avatar:GetCachedDungeonProgressRewards()
     if GameState.DungeonProgress > 1 then
       for i = 1, GameState.DungeonProgress - 1 do
         if CachedDungeonProgressRewards[i] then
           for ItemType, Rewards in pairs(CachedDungeonProgressRewards[i]) do
-            for ItemId, ItemTable in pairs(Rewards) do
-              for Tag, Count in pairs(ItemTable) do
-                self:FillSpRewards(Tag, ItemType, ItemId, Count)
+            if "Special" ~= ItemType and "DropInstances" ~= ItemType and "DNASeasonEquipInstances" ~= ItemType then
+              for ItemId, ItemTable in pairs(Rewards) do
+                for Tag, Count in pairs(ItemTable) do
+                  self:FillSpRewards(Tag, ItemType, ItemId, Count)
+                end
               end
             end
           end
@@ -593,7 +599,7 @@ function Menu_Level_PC_C:CalcPropInfo(Avatar)
   self:RewardsAddToArray(self.RewardsArray, self.Rewards, false)
   self:SortRewardsArray(self.SpRewardsArray)
   self:SortRewardsArray(self.RewardsArray)
-  if #self.SpRewardsArray > 0 then
+  if #self.SpRewardsArray > 0 or #(self.SpSeasonRewardsArray or {}) > 0 then
     self.Panel_Reward:SetVisibility(ESlateVisibility.Visible)
     self.Text_RewardTitle:SetText(GText("UI_DUNGEON_ObtainType"))
   else
@@ -608,8 +614,10 @@ function Menu_Level_PC_C:CalcPropInfo(Avatar)
     end
   end
   self:AddTimer(0.01, function()
-    self:InitRewardsInfo(self.SpRewardsArray, self.TileView_Reward)
-    self:InitRewardsInfo(self.RewardsArray, self.TileView_Prop)
+    local SpExtraRows, SpPerRow = self:InitRewardsInfo(self.SpRewardsArray, self.TileView_Reward, self.SpSeasonRewardsArray)
+    local DropExtraRows, DropPerRow = self:InitRewardsInfo(self.RewardsArray, self.TileView_Prop, self.RewardsSeasonArray)
+    self:InitSeasonRewardsInfo(self.SpSeasonRewardsArray, self.TileView_Reward_Season, SpExtraRows, SpPerRow)
+    self:InitSeasonRewardsInfo(self.RewardsSeasonArray, self.TileView_Prop_Season, DropExtraRows, DropPerRow)
   end, false, 0, nil, true)
 end
 
@@ -757,12 +765,27 @@ function Menu_Level_PC_C:CalcRoleInfo(Avatar)
   end
   local NowExps = self:SetNowExps()
   local InitSuccess = false
+  local GameState = UE4.UGameplayStatics.GetGameState(self)
+  local DungeonId = IsValid(GameState) and GameState.DungeonId
+  local bSeasonDungeon = nil ~= DungeonId and DNASeasonUtils.IsDNASeasonDungeon(DungeonId)
+  local SeasonProgress = bSeasonDungeon and SeasonLevelData.ReadLevelProgress(Avatar)
   for RoleName, Widget in pairs(self.RoleItemInfos) do
-    local OldBattleInfo = self.PlayerState:GetOldBattleInfo(RoleName)
-    local IncrsExps = self:CalcIncrsExps(NowExps)
-    InitSuccess = Widget.Widget:SetItem(OldBattleInfo, RoleName, IncrsExps[RoleName], true, nil, not self.IsInCommonDungeon)
-    Widget.Widget:SetVisibility(ESlateVisibility.Visible)
-    Widget.Widget:PlayInAnimation()
+    local bReady
+    if bSeasonDungeon and "Player" == RoleName then
+      local Info = SeasonProgress and {Before = SeasonProgress, After = SeasonProgress}
+      bReady = Widget.Widget:SetSeasonItem(Info)
+    else
+      local OldBattleInfo = self.PlayerState:GetOldBattleInfo(RoleName)
+      local IncrsExps = self:CalcIncrsExps(NowExps)
+      bReady = Widget.Widget:SetItem(OldBattleInfo, RoleName, IncrsExps[RoleName], true, nil, not self.IsInCommonDungeon)
+    end
+    if bReady then
+      InitSuccess = true
+      Widget.Widget:SetVisibility(ESlateVisibility.Visible)
+      Widget.Widget:PlayInAnimation()
+    else
+      Widget.Widget:SetVisibility(ESlateVisibility.Collapsed)
+    end
   end
   if not InitSuccess then
     DebugPrint("ljh@:关卡ESC RoleInfo初始化失败")
@@ -904,6 +927,12 @@ function Menu_Level_PC_C:PreInitPropInfo()
   self.TileView_Prop:SetVisibility(UIConst.VisibilityOp.Visible)
   self.TileView_Reward:SetVisibility(UIConst.VisibilityOp.Visible)
   self.Text_None:SetText(GText("UI_NONE"))
+  self.SpSeasonRewardsArray = {}
+  self.RewardsSeasonArray = {}
+  self.TileView_Reward_Season:ClearListItems()
+  self.TileView_Reward_Season:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  self.TileView_Prop_Season:ClearListItems()
+  self.TileView_Prop_Season:SetVisibility(UIConst.VisibilityOp.Collapsed)
 end
 
 function Menu_Level_PC_C:GetDungeonInfo(DungeonId)
@@ -957,24 +986,47 @@ function Menu_Level_PC_C:InitDungeonClearanceTime()
   table.insert(self.TimeDict, 2, {TimeType = "Sec", TimeValue = Second})
 end
 
-function Menu_Level_PC_C:InitRewardsInfo(RewardArr, RewardViewWidget)
+function Menu_Level_PC_C:HasAnySeasonReward()
+  return #(self.SpSeasonRewardsArray or {}) > 0 or #(self.RewardsSeasonArray or {}) > 0
+end
+
+function Menu_Level_PC_C:InitRewardsInfo(RewardArr, RewardViewWidget, SeasonArr)
   local RewardTotalNum = #RewardArr
-  if RewardTotalNum < 1 and 0 == #self.SpRewardsArray and 0 == #self.RewardsArray then
+  local ExtraRows, PerRow = 0, 0
+  if RewardTotalNum < 1 and 0 == #self.SpRewardsArray and 0 == #self.RewardsArray and not self:HasAnySeasonReward() then
     self.WidgetSwitcher_State:SetActiveWidgetIndex(1)
     if CommonUtils.GetDeviceTypeByPlatformName(self) == "PC" then
       self:ShowOrHideGamepadRewardKey(false)
     end
-  else
-    for i = 1, #RewardArr do
-      RewardViewWidget:AddItem(self:NewPropContent(RewardArr[i]))
-    end
-    RewardViewWidget:DisableScroll(true)
-    RewardViewWidget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+    return ExtraRows, PerRow
   end
-  self:AddTimer(0.01, function()
-    self.ScrollBox_RewardDrop:ForceLayoutPrepass()
-    RewardViewWidget:RequestFillEmptyContent()
-  end)
+  if RewardTotalNum < 1 and #(SeasonArr or {}) > 0 then
+    RewardViewWidget:ClearListItems()
+    RewardViewWidget:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    return ExtraRows, PerRow
+  end
+  for i = 1, RewardTotalNum do
+    RewardViewWidget:AddItem(self:NewPropContent(RewardArr[i]))
+  end
+  RewardViewWidget:DisableScroll(true)
+  RewardViewWidget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  if #(SeasonArr or {}) > 0 then
+    local XCount, YCount = UIUtils.GetTileViewContentMaxCount(RewardViewWidget, "XY", true)
+    PerRow = XCount > 0 and XCount or math.max(RewardTotalNum, 1)
+    local NormalRows = math.ceil(RewardTotalNum / PerRow)
+    ExtraRows = math.max(0, math.max(YCount or 0, 1) - NormalRows)
+    local FillNum = NormalRows * PerRow
+    for i = RewardTotalNum + 1, FillNum do
+      RewardViewWidget:AddItem(self:NewPropContent(nil))
+    end
+    RewardViewWidget:SetEmptyGridItemCount(math.max(0, FillNum - RewardTotalNum))
+  else
+    self:AddTimer(0.01, function()
+      self.ScrollBox_RewardDrop:ForceLayoutPrepass()
+      RewardViewWidget:RequestFillEmptyContent()
+    end)
+  end
+  return ExtraRows, PerRow
 end
 
 function Menu_Level_PC_C:NewPropContent(Content)
@@ -1018,6 +1070,68 @@ function Menu_Level_PC_C:NewPropContent(Content)
     end
   end
   return Obj
+end
+
+function Menu_Level_PC_C:CollectSeasonRewards(Avatar)
+  self.SpSeasonRewardsArray = {}
+  self.RewardsSeasonArray = {}
+  if not Avatar or not Avatar:IsInDungeon() then
+    return
+  end
+  SeasonEquipPreview.Clear()
+  local CachedDungeonProgressRewards = Avatar:GetCachedDungeonProgressRewards()
+  if CachedDungeonProgressRewards then
+    local Rounds = {}
+    for Round, _ in pairs(CachedDungeonProgressRewards) do
+      Rounds[#Rounds + 1] = Round
+    end
+    table.sort(Rounds)
+    for _, Round in ipairs(Rounds) do
+      SeasonEquipPreview.AppendFromRewardBox(self.SpSeasonRewardsArray, CachedDungeonProgressRewards[Round], {bExtra = true})
+    end
+  end
+  SeasonEquipPreview.AppendFromRewardBox(self.RewardsSeasonArray, self.Rewards, {bExtra = false})
+end
+
+function Menu_Level_PC_C:InitSeasonRewardsInfo(RewardArr, TileView, ExtraRows, PerRow)
+  if not IsValid(TileView) then
+    return
+  end
+  TileView:ClearListItems()
+  local Count = #(RewardArr or {})
+  if Count < 1 then
+    TileView:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    return
+  end
+  PerRow = tonumber(PerRow) or 0
+  local ItemRows = PerRow > 0 and math.ceil(Count / PerRow) or 1
+  local MaxItemNum = PerRow > 0 and (ItemRows + (ExtraRows or 0)) * PerRow or Count
+  if Count > MaxItemNum then
+    MaxItemNum = Count
+  end
+  TileView:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  for i = 1, MaxItemNum do
+    local Content
+    if i <= Count then
+      Content = SeasonEquipPreview.BuildItemContent(RewardArr[i], self, {bHideLock = true})
+      if Content then
+        function Content.AfterInitCallback(Widget)
+          if self.IsAllowPropInAnimation and not Widget.Content.IsPlayedInAnimation then
+            Widget:PlayInAnimation()
+            
+            Widget.Content.IsPlayedInAnimation = true
+          end
+          self:OpenTipsBindEvents(Widget)
+        end
+      end
+    end
+    if not Content then
+      Content = self:CreateEmptyContent()
+      Content.IsShowDetails = false
+    end
+    TileView:AddItem(Content)
+  end
+  TileView:DisableScroll(true)
 end
 
 function Menu_Level_PC_C:OpenTipsBindEvents(Widget)

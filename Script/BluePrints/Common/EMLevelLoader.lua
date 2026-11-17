@@ -1,5 +1,7 @@
 local EMLevelLoader = Class()
 local EMCache = require("EMCache.EMCache")
+local SettingUtils = require("Utils.SettingUtils")
+local SettingUtils = require("Utils.SettingUtils")
 local EMDungeonPreloadData = require("DungeonPreloadData")
 local EMRegionPreloadData = require("RegionPreloadData")
 local EMAbyssPreloadData = require("AbyssPreloadData")
@@ -72,34 +74,34 @@ function EMLevelLoader:InitGameGraphicsSettings()
     return
   end
   DebugPrint("InitGameGraphicsSettings")
-  local IsMobilePlatform = CommonUtils.GetDeviceTypeByPlatformName(self) == "Mobile"
-  if UUCloudGameInstanceSubsystem and UUCloudGameInstanceSubsystem.IsCloudGame() then
-    IsMobilePlatform = false
-  end
+  local IsMobilePlatform = SettingUtils.IsMobileGraphicsPlatform(self)
   local AAValue
   if not IsMobilePlatform then
     local AAOptionName = "AntiAliasing"
-    AAValue = EMCache:Get(AAOptionName)
-    if nil == AAValue then
+    local CachedAAValue = EMCache:Get(AAOptionName)
+    if nil == CachedAAValue then
+      CachedAAValue = 2
+    end
+    AAValue = CachedAAValue
+    local bForceTAA = false
+    if 100 == (EMCache:Get("RenderingValue") or 100) then
+      bForceTAA = SettingUtils.IsSuperResolutionActive()
+      if not bForceTAA and SettingUtils.IsSuperResolutionManagerReady() then
+        local SRType = EMCache:Get("UpscalingMethodValue")
+        local QualityMode = EMCache:Get("QualityModeValue")
+        local bIsPCSRType = SRType == ESuperResolutionType.DLSS or SRType == ESuperResolutionType.FSR or SRType == ESuperResolutionType.XeSS
+        bForceTAA = bIsPCSRType and type(QualityMode) == "number" and QualityMode > 0 and USRMBlueprintLibrary.IsSRTypeAvailable(SRType)
+      end
+    end
+    if bForceTAA then
       AAValue = 2
     end
     URuntimeCommonFunctionLibrary.SetConsoleVariableIntValue("r.DefaultFeature.AntiAliasing", AAValue, 3)
-    EMCache:Set(AAOptionName, AAValue)
+    local OverallPreset = EMCache:Get("OverallPreset")
+    local bIsPreset = type(OverallPreset) == "number" and OverallPreset >= 0 and OverallPreset <= 4
+    EMCache:Set(AAOptionName, bIsPreset and AAValue or CachedAAValue)
   else
-    local AAMOptionName = "AntiAliasingMobile"
-    local AAMSwitch = EMCache:Get(AAMOptionName)
-    AAValue = 4
-    if nil == AAMSwitch then
-      AAMSwitch = true
-    end
-    if AAMSwitch then
-      AAValue = 2
-    else
-      AAValue = 4
-    end
-    AAValue = 2
-    URuntimeCommonFunctionLibrary.SetConsoleVariableIntValue("r.DefaultFeature.AntiAliasing", AAValue, 3)
-    EMCache:Set(AAMOptionName, AAMSwitch)
+    SettingUtils.ApplyMobileHDRSettings(self)
   end
   local ScreenPercentage = 100
   if not IsMobilePlatform then
@@ -108,17 +110,17 @@ function EMLevelLoader:InitGameGraphicsSettings()
       ScreenPercentage = RenderingValue
       UKismetSystemLibrary.ExecuteConsoleCommand(self, "r.ScreenPercentage " .. ScreenPercentage)
     end
+    if 100 ~= ScreenPercentage then
+      SettingUtils.DisableSuperResolution("EMLevelLoader:ManualRendering")
+    end
   end
-  if 2 == AAValue and nil ~= USRMBlueprintLibrary and 100 == ScreenPercentage then
+  if not IsMobilePlatform and 2 == AAValue and SettingUtils.IsSuperResolutionManagerReady() and 100 == ScreenPercentage then
     local UMOptionName = "UpscalingMethodValue"
     local QMOptionName = "QualityModeValue"
     local UpscalingMethod = EMCache:Get(UMOptionName)
     local QualityMode = EMCache:Get(QMOptionName)
     if nil == UpscalingMethod or nil == QualityMode then
-      if IsMobilePlatform then
-        UpscalingMethod = ESuperResolutionType.Default
-        QualityMode = 0
-      elseif USRMBlueprintLibrary.IsSRTypeAvailable(ESuperResolutionType.DLSS) then
+      if USRMBlueprintLibrary.IsSRTypeAvailable(ESuperResolutionType.DLSS) then
         UpscalingMethod = ESuperResolutionType.DLSS
         local DefaultQualityMode = URuntimeCommonFunctionLibrary.GetDefaultDLSSQualityMode()
         if 0 ~= DefaultQualityMode then
@@ -135,6 +137,12 @@ function EMLevelLoader:InitGameGraphicsSettings()
       USRMBlueprintLibrary.SetSRTypeAndQuality(UpscalingMethod, QualityMode)
       EMCache:Set(UMOptionName, UpscalingMethod)
       EMCache:Set(QMOptionName, QualityMode)
+    end
+  end
+  if not IsMobilePlatform and UStreamlineLibraryDLSSG and UStreamlineLibraryDLSSG.IsDLSSGSupported() then
+    local DLSSFGMode = EMCache:Get("DLSSFG")
+    if nil ~= DLSSFGMode then
+      UStreamlineLibraryDLSSG.SetDLSSGMode(DLSSFGMode)
     end
   end
   if not IsMobilePlatform and UStreamlineLibraryDLSSG and UStreamlineLibraryDLSSG.IsDLSSGSupported() then

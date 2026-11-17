@@ -31246,10 +31246,10 @@
             "id": "177763795518716773324",
             "type": "TalkNode",
             "name": "对话节点",
-            "srId": 106001,
+            "srId": 106301,
             "pos": [
-              -38560,
-              -6600
+              -38250,
+              -6680
             ],
             "next": [
               "177763795518716773319"
@@ -31259,10 +31259,10 @@
             "id": "177763795518716773319",
             "type": "TalkNode",
             "name": "芙罗拉出场",
-            "srId": 106001,
+            "srId": 106301,
             "pos": [
-              -38560,
-              -6600
+              -38250,
+              -6680
             ],
             "next": [
               "177763795518716773320"
@@ -31483,10 +31483,10 @@
             "id": "177763795518716773320",
             "type": "TalkNode",
             "name": "与芙罗拉交谈",
-            "srId": 106001,
+            "srId": 106301,
             "pos": [
-              -38560,
-              -6600
+              -38250,
+              -6680
             ],
             "next": [
               "177763795518716773321"
@@ -31618,10 +31618,10 @@
             "id": "177763795518716773321",
             "type": "TalkNode",
             "name": "与希尔妲交谈",
-            "srId": 106001,
+            "srId": 106301,
             "pos": [
-              -38560,
-              -6600
+              -38250,
+              -6680
             ],
             "dialogues": [
               {
@@ -114282,6 +114282,850 @@
             "type": "PlayOrStopBGMNode",
             "name": "BGM节点",
             "resource": "bgm/cbt03/0071_lise_secret"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 120801,
+    "quests": [
+      {
+        "id": 12080100,
+        "name": "Go to Mr Jack's Game",
+        "desc": "The story rewinds to several days before the Bloomfield Station bombing. Katya, a Messenger of the Forsakens, arrives at the station's underground ironworks with her subordinate Halogi. Together, they begin laying the groundwork for a major plot soon to unfold..."
+      },
+      {
+        "id": 12080101,
+        "name": "Go to Mr Jack's Game",
+        "desc": "The story rewinds to several days before the Bloomfield Station bombing. Katya, a Messenger of the Forsakens, arrives at the station's underground ironworks with her subordinate Halogi. Together, they begin laying the groundwork for a major plot soon to unfold...",
+        "nodes": [
+          {
+            "id": "17894705419295739622",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "srId": 106301,
+            "pos": [
+              -33799,
+              5177
+            ],
+            "next": [
+              "17894700831585736968"
+            ],
+            "dialogues": [
+              {
+                "id": 12080000,
+                "content": "“极光号”列车劫案发生前144小时，在神弃者同盟潜伏于暗处的獠牙露出之前——",
+                "next": 12080001
+              },
+              {
+                "id": 12080001,
+                "content": "Deep in the Ironworks, the crowd around one of Jack's card tables is in a frenzy."
+              }
+            ]
+          },
+          {
+            "id": "17894700831585736968",
+            "type": "TalkNode",
+            "name": "SQ_Task_12080100",
+            "srId": 106301,
+            "pos": [
+              -33799,
+              5177
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12080102,
+        "name": "Head to Bloomfield Station and gather information",
+        "desc": "The Forsakens are planning a bombing and need someone on the inside at the station. They have set their sights on Carnot, who is short of money.\nKatya calls for caution: ask around at the station to learn more about Carnot before making your next move.",
+        "nodes": [
+          {
+            "id": "17894791794751148252",
+            "type": "TalkNode",
+            "name": "开始调查，对吧？所以计划是什么？",
+            "dialogues": [
+              {
+                "id": 12080200,
+                "content": "All right. What's the plan?",
+                "npc": 270002,
+                "next": 12080201
+              },
+              {
+                "id": 12080201,
+                "content": "Just follow my lead.",
+                "npc": 270001,
+                "next": 12080202
+              },
+              {
+                "id": 12080202,
+                "content": "Hey, wait! Where do you think you're going?",
+                "npc": 270002
+              }
+            ]
+          },
+          {
+            "id": "17894792902601149460",
+            "type": "TalkNode",
+            "name": "SQ_Task_12080300",
+            "next": [
+              "17895443932704591417"
+            ]
+          },
+          {
+            "id": "17895443932704591417",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "srId": 106001,
+            "pos": [
+              -28906,
+              4471
+            ],
+            "next": [
+              "17895464879765735802"
+            ],
+            "dialogues": [
+              {
+                "id": 12080401,
+                "content": "Family drama, estranged relatives, old regrets, heartbreak... Tell me everything. I'm all ears! Two hours till I clock off — catch me while you can!",
+                "npc": 270007,
+                "next": 12080402
+              },
+              {
+                "id": 12080402,
+                "content": "Well, hello there, lovely lady. Did I catch you looking my way? Something you wanted to ask?",
+                "npc": 270007,
+                "next": 12080403
+              },
+              {
+                "id": 12080403,
+                "content": "I was hoping you could tell me about someone—",
+                "npc": 270001,
+                "next": 12080404
+              },
+              {
+                "id": 12080404,
+                "content": "Yes! Now you're talking!",
+                "npc": 270007,
+                "next": 12080405
+              },
+              {
+                "id": 12080405,
+                "content": "Afternoons at Bloomfield Station are unbearable, you know. All those people, all that stale air — it gets so stuffy in here you can barely keep your eyes open. Honestly, it's no place for a civilised person!",
+                "npc": 270007,
+                "next": 12080406
+              },
+              {
+                "id": 12080406,
+                "content": "Then you come along with a little mystery, and suddenly I'm wide awake!",
+                "npc": 270007,
+                "next": 12080407
+              },
+              {
+                "id": 12080407,
+                "content": "Ask away. If I know anything about it, you'll hear every last detail!",
+                "npc": 270007,
+                "next": 12080408
+              },
+              {
+                "id": 12080408,
+                "content": "Hehe, knew I picked the right person.",
+                "npc": 270001,
+                "next": 12080409
+              },
+              {
+                "id": 12080409,
+                "content": "Do you happen to know a man named Carnot?",
+                "npc": 270001,
+                "next": 12080410
+              },
+              {
+                "id": 12080410,
+                "content": "Carnot? Of course! He's been here nearly ten years. We see each other practically every day. Feels like I've known him forever!",
+                "npc": 270007,
+                "next": 12080411
+              },
+              {
+                "id": 12080411,
+                "content": "What do you want to know? How loud his boy cried when he was born? How many patches he's got on his socks? I can tell you the lot!",
+                "npc": 270007,
+                "next": 12080412
+              },
+              {
+                "id": 12080412,
+                "content": "Actually... why are you asking about him? Can you tell me? If not, never mind. Not a word leaves this counter, I swear. You can trust me!",
+                "npc": 270007,
+                "next": 12080413
+              },
+              {
+                "id": 12080413,
+                "content": "Well... he was my sister's first love, over ten years ago. Our family forced them apart.",
+                "npc": 270001,
+                "next": 12080414
+              },
+              {
+                "id": 12080414,
+                "content": "...!!!",
+                "npc": 270007,
+                "next": 12080415
+              },
+              {
+                "id": 12080415,
+                "content": "He's a proud man. Cut her off completely after that. And somehow that only made things worse for my sister — the more out of reach he was, the harder she found it to let go.",
+                "npc": 270001,
+                "next": 12080416
+              },
+              {
+                "id": 12080416,
+                "content": "All these years later, she still hasn't got over him. It's driven a wedge between her and the family. So here I am in Icelake on a rather delicate family errand — to find out how he's doing these days.",
+                "npc": 270001,
+                "next": 12080417
+              },
+              {
+                "id": 12080417,
+                "content": "Ahem. The truth, preferably. The less flattering, the better, if you catch my drift. That's what my parents are hoping for. And if you can give me something useful, I'll make it worth your while.",
+                "npc": 270001,
+                "next": 12080418
+              },
+              {
+                "id": 12080418,
+                "content": "Good heavens! A man like Carnot had a rich girl in love with him? Him!?",
+                "npc": 270007,
+                "next": 12080419
+              },
+              {
+                "id": 12080419,
+                "content": "Ahem! Well, you've certainly come to the right person. It's not about the money, mind you. I'm only doing this for your poor sister! Fate did her a favour when she didn't end up with him.",
+                "npc": 270007,
+                "next": 12080420
+              },
+              {
+                "id": 12080420,
+                "content": "Oh? Things haven't gone well for him, then?",
+                "npc": 270001,
+                "next": 12080421
+              },
+              {
+                "id": 12080421,
+                "content": "When he first came here, he showed promise. Had an education, knew his trade. A cut above the ones who could barely read, if you ask me.",
+                "npc": 270007,
+                "next": 12080422
+              },
+              {
+                "id": 12080422,
+                "content": "But you know how most people try to climb the ladder? He went the other way.",
+                "npc": 270007,
+                "next": 12080423
+              },
+              {
+                "id": 12080423,
+                "content": "Everyone he started with has moved up. Carnot? He actually went backwards. Got himself knocked back down to an ordinary ironworker. The reason's simple: too stubborn for his own good.",
+                "npc": 270007,
+                "next": 12080424
+              },
+              {
+                "id": 12080424,
+                "content": "From day one, it was principles this, principles that. Always acting like he was better than the rest of us. Never understood how things really work around here. Money. Simple as that.",
+                "npc": 270007,
+                "next": 12080425
+              },
+              {
+                "id": 12080425,
+                "content": "Around here, wages alone aren't enough to give your family a decent life. You need a little something on the side. Doesn't have to be strictly above board — everyone here does it. But Carnot kept getting in the way, so eventually the bosses had enough and packed him off somewhere out of sight.",
+                "npc": 270007,
+                "next": 12080426
+              },
+              {
+                "id": 12080426,
+                "content": "Oh, honestly... That's exactly how my sister described him all those years ago. He hasn't changed a bit.",
+                "npc": 270001,
+                "next": 12080427
+              },
+              {
+                "id": 12080427,
+                "content": "He ended up marrying a woman from the textile mill. She fell ill, and they couldn't afford the treatment. Died young, leaving him with their boy. Poor little lad — already out there scrubbing steel girders at his age.",
+                "npc": 270007,
+                "next": 12080428
+              },
+              {
+                "id": 12080428,
+                "content": "I heard he's desperate for money at the moment. Do you know what that's about?",
+                "npc": 270001,
+                "next": 12080429
+              },
+              {
+                "id": 12080429,
+                "content": "He is, yeah. No idea what for, though.",
+                "npc": 270007,
+                "next": 12080430
+              },
+              {
+                "id": 12080430,
+                "content": "We all know how it goes — lend someone money and you never see it again. I've been giving him a wide berth lately. If he corners me and asks, it'd be hard to say no.",
+                "npc": 270007,
+                "next": 12080431
+              },
+              {
+                "id": 12080431,
+                "content": "We still see each other every day, after all. No point making things awkward between us. You know what I mean?",
+                "npc": 270007,
+                "next": 12080432
+              },
+              {
+                "id": 12080432,
+                "content": "That tells me plenty. Thanks. You've been a huge help.",
+                "npc": 270001,
+                "next": 12080433
+              },
+              {
+                "id": 12080433,
+                "content": "Not at all! I should be thanking you for a story that juicy!",
+                "npc": 270007,
+                "next": 12080434
+              },
+              {
+                "id": 12080434,
+                "content": "A rich girl in love with him when he was young... Her family forced them apart... Hehehe... You really can't judge a book by its cover...",
+                "npc": 270007
+              }
+            ]
+          },
+          {
+            "id": "17895464879765735802",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "srId": 106001,
+            "pos": [
+              -28906,
+              4471
+            ],
+            "next": [
+              "17895480601798031523"
+            ]
+          },
+          {
+            "id": "17895480601798031523",
+            "type": "TalkNode",
+            "name": "SQ_Task_12080600",
+            "next": [
+              "17896124824659190773"
+            ]
+          },
+          {
+            "id": "17896124824659190773",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "dialogues": [
+              {
+                "id": 12080700,
+                "content": "We've got just about everything we need. Time to pay our dear engineer another visit.",
+                "npc": 270001,
+                "next": 12080701
+              },
+              {
+                "id": 12080701,
+                "content": "That's it? But we still don't know why he started gambling!",
+                "npc": 270002,
+                "next": 12080702
+              },
+              {
+                "id": 12080702,
+                "content": "Oh? Still not satisfied? My, look who's suddenly obsessed with the details...",
+                "npc": 270001,
+                "next": 12080703
+              },
+              {
+                "id": 12080703,
+                "content": "All right, all right. Don't start.",
+                "npc": 270002
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12080103,
+        "name": "Head to the ironworks and win Carnot over",
+        "desc": "The Forsakens are planning a bombing and need someone on the inside at the station. They have set their sights on Carnot, who is short of money.\nWith the initial information gathering complete, it's time to approach him directly and win him over.",
+        "nodes": [
+          {
+            "id": "17896332772192294855",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "srId": 106301,
+            "pos": [
+              -16272,
+              10123
+            ],
+            "next": [
+              "17896348671802296146"
+            ]
+          },
+          {
+            "id": "17896348671802296146",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "srId": 106301,
+            "pos": [
+              -18258,
+              7990
+            ],
+            "next": [
+              "17896368514811147275"
+            ],
+            "dialogues": [
+              {
+                "id": 12080843,
+                "content": "Why did you stop me!?",
+                "npc": 270002,
+                "next": 12080844
+              },
+              {
+                "id": 12080844,
+                "content": "Go on, shout a little louder. I don't think they heard you.",
+                "npc": 270001,
+                "next": 12080845
+              },
+              {
+                "id": 12080845,
+                "content": "Hello! You there, soldier! This gentleman has something to tell you!",
+                "npc": 270001,
+                "next": 12080846
+              },
+              {
+                "id": 12080846,
+                "content": "Wh—What are you doing!? Keep your voice down!",
+                "npc": 270002,
+                "next": 12080847
+              },
+              {
+                "id": 12080847,
+                "content": "...?",
+                "npc": 270013,
+                "next": 12080848
+              },
+              {
+                "id": 12080848,
+                "content": "Oh? I thought you were trying to get their attention. You were doing such a good job of it. My mistake.",
+                "npc": 270001,
+                "next": 12080849
+              },
+              {
+                "id": 12080849,
+                "content": "Now get a grip. One more scene like that, and we'll have every soldier in the station on our backs.",
+                "npc": 270001,
+                "next": 12080850
+              },
+              {
+                "id": 12080850,
+                "content": "...",
+                "npc": 270002,
+                "next": 12080851
+              },
+              {
+                "id": 12080851,
+                "content": "All right. You stay here and cool off. I'll go and have another word with our engineer. I won't be long.",
+                "npc": 270001
+              }
+            ]
+          },
+          {
+            "id": "17896368514811147275",
+            "type": "TalkNode",
+            "name": "SQ_Task_12080900",
+            "srId": 106301,
+            "pos": [
+              -16272,
+              10123
+            ],
+            "next": [
+              "17896452035242297339"
+            ]
+          },
+          {
+            "id": "17896452035242297339",
+            "type": "TalkNode",
+            "name": "SQ_Task_12081000",
+            "next": [
+              "17896973696536887505"
+            ]
+          },
+          {
+            "id": "17896973696536887505",
+            "type": "TalkNode",
+            "name": "SQ_Task_12081100",
+            "srId": 106301,
+            "pos": [
+              -18258,
+              7990
+            ],
+            "next": [
+              "17927240476171593"
+            ]
+          },
+          {
+            "id": "17927240476171593",
+            "type": "TalkNode",
+            "name": "SQ_Task_12081200"
+          }
+        ]
+      },
+      {
+        "id": 12080104,
+        "name": "Sneak into the station and enjoy the \"show\"",
+        "desc": "Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.\nNow she plans to take Halogi through the underground ironworks to see a \"show\".",
+        "nodes": [
+          {
+            "id": "17897233236675741076",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "dialogues": [
+              {
+                "id": 12081300,
+                "content": "Follow me. Going through the station's too risky right now. We'll take the back way in, through Ironworks.",
+                "npc": 270001,
+                "next": 12081301
+              },
+              {
+                "id": 12081301,
+                "content": "Beast-King, did you hit your head or something? You've been acting weird since yesterday, and now you can't stop grinning. What the hell are you up to?",
+                "npc": 270002,
+                "next": 12081302
+              },
+              {
+                "id": 12081302,
+                "content": "And where are we even going? You can at least tell me that much.",
+                "npc": 270002,
+                "next": 12081303
+              },
+              {
+                "id": 12081303,
+                "content": "Oh, shut it. And don't call me that. You're really testing my patience.",
+                "npc": 270001,
+                "next": 12081304
+              },
+              {
+                "id": 12081304,
+                "content": "You—!",
+                "npc": 270002,
+                "next": 12081305
+              },
+              {
+                "id": 12081305,
+                "content": "All right, all right. Be good for a little longer and I'll treat you to a show. Something you'll enjoy.",
+                "npc": 270001,
+                "next": 12081306
+              },
+              {
+                "id": 12081306,
+                "content": "Now quit dragging your feet. Come on!",
+                "npc": 270001
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12080105,
+        "name": "The \"show\" begins",
+        "desc": "Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.\nKatya sneaks into Bloomfield Station from the underground ironworks, bringing Halogi along. As she puts it, the star is in place and the show is about to begin.",
+        "nodes": [
+          {
+            "id": "17898953346311161422",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "dialogues": [
+              {
+                "id": 12081400,
+                "content": "You dragged me all the way through Ironworks, and now my decent clothes are covered in coal dust. Are you finally going to tell me what this is all about?",
+                "npc": 270002,
+                "next": 12081401
+              },
+              {
+                "id": 12081401,
+                "content": "Shh. Right on cue. Our star's taken the stage. Listen.",
+                "npc": 270001
+              }
+            ]
+          },
+          {
+            "id": "17898950352101160305",
+            "type": "TalkNode",
+            "name": "SQ_Task_12081500",
+            "next": [
+              "17899030207475756716",
+              "17899031088526904824"
+            ]
+          },
+          {
+            "id": "17899030207475756716",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "dialogues": [
+              {
+                "id": 12081600,
+                "content": "Tch. Another fool who doesn't know his place.",
+                "speakerName": "Imperial Soldier",
+                "next": 12081601
+              },
+              {
+                "id": 12081601,
+                "content": "What... what are you doing!?",
+                "npc": 270003,
+                "next": 12081602
+              },
+              {
+                "id": 12081602,
+                "content": "Should've kept your head down. You brought this on yourself.",
+                "speakerName": "Imperial Soldier",
+                "next": 12081603
+              },
+              {
+                "id": 12081603,
+                "content": "Who's there!?",
+                "speakerName": "Imperial Soldier"
+              }
+            ]
+          },
+          {
+            "id": "17899031088526904824",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "srId": 106001,
+            "pos": [
+              -32183,
+              -7061
+            ],
+            "next": [
+              "17899040139178053690"
+            ],
+            "dialogues": [
+              {
+                "id": 12081700,
+                "content": "...You saved me.",
+                "npc": 270003,
+                "next": 12081701
+              },
+              {
+                "id": 12081701,
+                "content": "You... you knew this would happen, didn't you? She gave me that solution because she knew how this would end... didn't she?",
+                "npc": 270003,
+                "next": 12081702
+              },
+              {
+                "id": 12081702,
+                "content": "You're seriously still asking that? What does it matter whether she planned it? After what you just saw, how can you still not see the Empire for what it is?",
+                "npc": 270002,
+                "next": 12081703
+              },
+              {
+                "id": 12081703,
+                "content": "I see it... Yes. I see it now. All these years, holding on to my principles... What a fool I've been.",
+                "npc": 270003,
+                "next": 12081704
+              },
+              {
+                "id": 12081704,
+                "content": "He... he really was going to have me killed, wasn't he? If he finds out I'm still alive, will he try again? What if they use Stéphane to get to me...?",
+                "npc": 270003,
+                "next": 12081705
+              },
+              {
+                "id": 12081705,
+                "content": "My boy's already had to go without so much because of me. If they drag him into this too, I...",
+                "npc": 270003,
+                "next": 12081706
+              },
+              {
+                "id": 12081706,
+                "content": "Oh, Carnot. Lucky for you, the Forsakens aren't the Empire. When the Empire throws you over the edge and leaves you to die, we're the ones waiting below to break your fall. Our offer still stands.",
+                "npc": 270002,
+                "next": 12081707
+              },
+              {
+                "id": 12081707,
+                "content": "It's not too late to come to your senses. Well? Changed your mind?",
+                "npc": 270002,
+                "next": 12081708
+              },
+              {
+                "id": 12081708,
+                "content": "...All right. I'll do it. But I have one request.",
+                "npc": 270003,
+                "next": 12081709
+              },
+              {
+                "id": 12081709,
+                "content": "A request? You're the one who needs us, Carnot. You're not exactly in a position to bargain.",
+                "npc": 270002,
+                "next": 12081710
+              },
+              {
+                "id": 12081710,
+                "content": "Halogi. Let him finish.",
+                "npc": 270001,
+                "next": 12081711
+              },
+              {
+                "id": 12081711,
+                "content": "...Thank you.",
+                "npc": 270003,
+                "next": 12081712
+              },
+              {
+                "id": 12081712,
+                "content": "I'd like two tickets to Dismania... on the Aurora Express, please. Stéphane's always wanted to ride it.",
+                "npc": 270003,
+                "next": 12081713
+              },
+              {
+                "id": 12081713,
+                "content": "I've never been able to give him much. He's had to grow up far too soon, and he hardly ever asks me for anything. Just this once... I want to give him something he's always wanted.",
+                "npc": 270003,
+                "next": 12081714
+              },
+              {
+                "id": 12081714,
+                "content": "Done. Once the job's finished, consider the tickets part of your payment.",
+                "npc": 270001,
+                "next": 12081715
+              },
+              {
+                "id": 12081715,
+                "content": "...What exactly are you planning? You want an explosion at Bloomfield Station. Is that it?",
+                "npc": 270003,
+                "next": 12081716
+              },
+              {
+                "id": 12081716,
+                "content": "That's right. Find a way to get a bomb into the station and make sure it goes off at the agreed time. We'll handle the rest.",
+                "npc": 270002,
+                "next": 12081717
+              },
+              {
+                "id": 12081717,
+                "content": "That won't work. Eisenbahn doesn't leave much to chance. Security at Bloomfield has been airtight for years. Anything even remotely suspicious gets stopped at inspection.",
+                "npc": 270003,
+                "next": 12081718
+              },
+              {
+                "id": 12081718,
+                "content": "...But there may be a way around that.",
+                "npc": 270003,
+                "next": 12081719
+              },
+              {
+                "id": 12081719,
+                "content": "If the components were brought in separately, then assembled once they were inside the station... the individual parts might make it through inspection.",
+                "npc": 270003,
+                "next": 12081720
+              },
+              {
+                "id": 12081720,
+                "content": "Well, well. Looks like we found the right man after all.",
+                "npc": 270002,
+                "next": 12081721
+              },
+              {
+                "id": 12081721,
+                "content": "...Please. I need a moment alone.",
+                "npc": 270003,
+                "next": 12081722
+              },
+              {
+                "id": 12081722,
+                "content": "I'm in this with you now. You don't need to keep an eye on me...",
+                "npc": 270003,
+                "next": 12081723
+              },
+              {
+                "id": 12081723,
+                "content": "Carnot falls silent. Slowly, he gets to his feet and staggers away, his expression vacant, every movement stiff and mechanical."
+              }
+            ]
+          },
+          {
+            "id": "17899040139178053690",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "srId": 106001,
+            "pos": [
+              -32102,
+              -6934
+            ],
+            "next": [
+              "17926384195805790609"
+            ]
+          },
+          {
+            "id": "17926384195805790609",
+            "type": "TalkNode",
+            "name": "SQ_Task_12081815",
+            "next": [
+              "17899614643663458030",
+              "17899613109562306748"
+            ]
+          },
+          {
+            "id": "17899614643663458030",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "dialogues": [
+              {
+                "id": 12081900,
+                "content": "(Tch. Why am I thinking about that now...?)",
+                "npc": 270001,
+                "next": 12081901
+              },
+              {
+                "id": 12081901,
+                "content": "(Thirty-five minutes to go... Better get to the outskirts.)",
+                "npc": 270001
+              }
+            ]
+          },
+          {
+            "id": "17899613109562306748",
+            "type": "TalkNode",
+            "name": "SQ_Task_12082000"
+          }
+        ]
+      },
+      {
+        "id": 12080106,
+        "name": "Defeat Halogi",
+        "desc": "Katya heads to the outskirts, where she finds Halogi waiting. Halogi has already worked out what lies behind her unusual behaviour today and taunts her about it. At this point, only a duel can decide who gets the final say.",
+        "nodes": [
+          {
+            "id": "17899755686476918515",
+            "type": "TalkNode",
+            "name": "SQ_Task_12082100",
+            "srId": 106001,
+            "pos": [
+              -87937,
+              -11559
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12080107,
+        "name": "Execute the official",
+        "desc": "Carry out an execution to eliminate the parasite.",
+        "nodes": [
+          {
+            "id": "17899903178253459256",
+            "type": "TalkNode",
+            "name": "SQ_Task_12082200",
+            "next": [
+              "17899909664583461994"
+            ]
+          },
+          {
+            "id": "17899909664583461994",
+            "type": "TalkNode",
+            "name": "SQ_Task_12082300"
           }
         ]
       }

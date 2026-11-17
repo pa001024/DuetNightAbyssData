@@ -10,6 +10,7 @@ LimitedResource.__Props__ = {
   LimitedResourceId = prop.prop("Int", "client save"),
   LimitedTimeId = prop.prop("Int", "client save"),
   CreateTime = prop.prop("Int", "client save"),
+  ExpireAt = prop.prop("Int", "client save", 0),
   IsSendTwoMail = prop.prop("Bool", "client save"),
   IsSendOneMail = prop.prop("Bool", "client save"),
   EndTime = prop.getter("LimitedResourceData", "EndTime"),
@@ -19,11 +20,12 @@ LimitedResource.__Props__ = {
   TransCount = prop.getter("LimitedResourceData", "TransCount")
 }
 
-function LimitedResource:Init(Type, LimitedResourceId, LimitedTimeId)
+function LimitedResource:Init(Type, LimitedResourceId, LimitedTimeId, ExpireAt)
   self.Type = Type
   self.LimitedResourceId = LimitedResourceId
   self.LimitedTimeId = LimitedTimeId
   self.CreateTime = TimeUtils.NowTime()
+  self.ExpireAt = ExpireAt or 0
 end
 
 function LimitedResource:GetSendTwoMail()
@@ -47,6 +49,9 @@ function LimitedResource:Data()
 end
 
 function LimitedResource:LimitedResourceData()
+  if self.ExpireAt > 0 then
+    return {}
+  end
   local LimitedResourceData = self:Data()
   return LimitedResourceData[self.LimitedTimeId]
 end
@@ -56,9 +61,9 @@ local LimitedResourceDict = Class("LimitedResourceDict", CustomTypes.CustomDict)
 LimitedResourceDict.KeyType = BaseTypes.Int
 LimitedResourceDict.ValueType = LimitedResource
 
-function LimitedResourceDict:GetNewLimitedResource(Type, LimitedResourceId, EndTimeIndex)
+function LimitedResourceDict:GetNewLimitedResource(Type, LimitedResourceId, EndTimeIndex, ExpireAt)
   if not self[LimitedResourceId] then
-    self[LimitedResourceId] = self:NewLimitedResource(Type, LimitedResourceId, EndTimeIndex)
+    self[LimitedResourceId] = self:NewLimitedResource(Type, LimitedResourceId, EndTimeIndex, ExpireAt)
   end
   return self[LimitedResourceId]
 end
@@ -67,8 +72,8 @@ function LimitedResourceDict:GetLimitedResource(LimitedResourceId)
   return self[LimitedResourceId]
 end
 
-function LimitedResourceDict:NewLimitedResource(Type, LimitedResourceId, EndTimeIndex)
-  return LimitedResource(Type, LimitedResourceId, EndTimeIndex)
+function LimitedResourceDict:NewLimitedResource(Type, LimitedResourceId, EndTimeIndex, ExpireAt)
+  return LimitedResource(Type, LimitedResourceId, EndTimeIndex, ExpireAt)
 end
 
 local LimitedItemDict = Class("LimitedItemDict", CustomTypes.CustomDict)
@@ -99,10 +104,10 @@ function LimitedItemDict:NewLimitedResourceDict()
   return LimitedResourceDict()
 end
 
-function LimitedItemDict:GetNewLimitedItem(Type, LimitedResourceId, EndTimeIndex)
+function LimitedItemDict:GetNewLimitedItem(Type, LimitedResourceId, EndTimeIndex, ExpireAt)
   local TypeItems = self[Type]
   TypeItems = TypeItems or self:NewLimitedResourceDict()
-  local LimitedItem = TypeItems:GetNewLimitedResource(Type, LimitedResourceId, EndTimeIndex)
+  local LimitedItem = TypeItems:GetNewLimitedResource(Type, LimitedResourceId, EndTimeIndex, ExpireAt)
   self:AddValue(Type, TypeItems)
   return LimitedItem
 end

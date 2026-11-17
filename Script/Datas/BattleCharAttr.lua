@@ -134,6 +134,26 @@ return ReadOnly("BattleCharAttr", {
     DefaultValue = 0,
     RoleAttrDisplay = "AlwaysFalse"
   },
+  HpRecoverRate = {
+    AttrName = "HpRecoverRate",
+    DefaultValue = 0,
+    RoleAttrDisplay = "AlwaysFalse"
+  },
+  HpRecoverTime = {
+    AttrName = "HpRecoverTime",
+    DefaultValue = 1,
+    RoleAttrDisplay = "AlwaysFalse"
+  },
+  HpRecoverValue = {
+    AttrName = "HpRecoverValue",
+    DefaultValue = 0,
+    RoleAttrDisplay = "OnlyModified"
+  },
+  HpRecoverValueModifierRate = {
+    AttrName = "HpRecoverValueModifierRate",
+    DefaultValue = 0,
+    RoleAttrDisplay = "AlwaysFalse"
+  },
   HyperTriggerRate = {
     AttrName = "HyperTriggerRate",
     DefaultValue = 1,

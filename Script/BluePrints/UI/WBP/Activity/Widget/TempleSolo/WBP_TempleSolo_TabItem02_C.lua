@@ -41,11 +41,7 @@ function M:Init(Content)
   else
     self.Panel_Challenge:SetVisibility(UE4.ESlateVisibility.Collapsed)
   end
-  self.TEMPLE_TYPE_COLOR = {
-    [1080011] = "Red",
-    [1080012] = "Blue",
-    [1080013] = "Yellow"
-  }
+  self.TempleTypeColor = Content.TempleTypeColor
   self:SetColor()
   self:SetState(self.TempleId)
   if Content.DelaySelected then
@@ -137,7 +133,7 @@ function M:SetSelected(bIsSelected)
 end
 
 function M:SetColor()
-  local Color = self.TEMPLE_TYPE_COLOR[self.TempleTypeId]
+  local Color = self.TempleTypeColor
   self.Text_Num:SetColorAndOpacity(self["Color_" .. Color])
   self.Text_Challenge:SetColorAndOpacity(self["Color_" .. Color])
   self.BG_VX_Click_1:SetBrushTintColor(self["Color_" .. Color])

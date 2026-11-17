@@ -11,7 +11,7 @@ function Common_Button_Text_PC:Construct()
   self.bAutoButtonChange = true
   self:RefreshIconAndGamePadVisibility()
   self.Reddot:SetVisibility(UE4.ESlateVisibility.Collapsed)
-  self.Super.Construct(self, self.Button_Area)
+  Common_Button_Text_PC.Super.Construct(self, self.Button_Area)
   self.bGamepadIconVisible = true
   self:PlayButtonUnForbidAnim()
   self:SetKey_PCVisibility(UIConst.VisibilityOp.Collapsed)
@@ -19,7 +19,7 @@ end
 
 function Common_Button_Text_PC:Destruct()
   self:UnBindInputMethodChangedDelegate()
-  self.Super.Destruct(self)
+  Common_Button_Text_PC.Super.Destruct(self)
 end
 
 function Common_Button_Text_PC:RefreshIconAndGamePadVisibility()
@@ -313,7 +313,7 @@ function Common_Button_Text_PC:PlayButtonForbidAnim()
   if self.Key_PC then
     self.Key_PC:DisableKey()
   end
-  self.Super.PlayButtonForbidAnim(self)
+  Common_Button_Text_PC.Super.PlayButtonForbidAnim(self)
 end
 
 function Common_Button_Text_PC:PlayButtonUnForbidAnim()
@@ -321,7 +321,7 @@ function Common_Button_Text_PC:PlayButtonUnForbidAnim()
   if self.Key_PC then
     self.Key_PC:EnableKey()
   end
-  self.Super.PlayButtonUnForbidAnim(self)
+  Common_Button_Text_PC.Super.PlayButtonUnForbidAnim(self)
 end
 
 function Common_Button_Text_PC:OnListItemObjectSet(Content)

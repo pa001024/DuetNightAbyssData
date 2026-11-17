@@ -944,13 +944,22 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "装备对应类型的武器时，该武器的攻击提高20%。",
     TextMapId = "ATTR_DESC_ExcelWeaponTag"
   },
+  ATTR_DESC_HpRecoverValue = {
+    ContentEN = "HP restored per second",
+    ContentFR = "Restaure des PV chaque seconde.",
+    ContentJP = "毎秒HP回復",
+    ContentKR = "초당 HP 회복",
+    ContentTC = "每秒回復生命值",
+    TextMapContent = "每秒回复生命值",
+    TextMapId = "ATTR_DESC_HpRecoverValue"
+  },
   ATTR_DESC_MultiShoot = {
-    ContentEN = "The chance of firing 1 additional projectile when shooting, which does not consume ammo. When it exceeds 100%, there is a chance to fire more than 1 additional projectile.",
-    ContentFR = "Probabilité de tirer un projectile supplémentaire sans consommer de munitions. Au-delà de 100 %, possibilité de tirer plusieurs projectiles additionnels.",
-    ContentJP = "射撃時に追加の弾丸1発が発射される確率。追加の弾丸は弾薬を消費しない。100％を越えると一定確率で2発以上の弾丸が発射される。",
-    ContentKR = "탄환을 발사할 때 1발의 탄환을 추가로 발사하는 확률. 해당 추가 발사는 탄약을 소모하지 않는다. 100% 초과 시 일정 확률로 한 번에 여러 발의 탄환을 발사한다.",
-    ContentTC = "發射子彈時額外發射1枚子彈的機率，該額外發射不消耗彈藥。超過100%時，有機率一次額外發射多枚子彈。",
-    TextMapContent = "发射子弹时额外发射1枚子弹的概率，该额外发射不消耗弹药。超过100%时，有概率一次额外发射多枚子弹。",
+    ContentEN = "The chance of firing 1 additional projectile per shot at no extra ammo cost. Above 100%, there is a chance to fire multiple additional projectiles per shot. Maximum: 700%.",
+    ContentFR = "Probabilité de tirer un projectile supplémentaire sans consommer de munitions. Au-delà de 100 %, possibilité de tirer plusieurs projectiles additionnels, jusqu’à un maximum de 700 %.",
+    ContentJP = "弾丸を発射する際、弾薬を消費せずに弾丸を1発追加で発射する確率。100%を超えると、一度に複数の弾丸を追加で発射することがある。最大700%。",
+    ContentKR = "탄환을 발사할 때 1발의 탄환을 추가로 발사하는 확률. 해당 추가 발사는 탄약을 소모하지 않는다. 100% 초과 시 일정 확률로 한 번에 여러 발의 탄환을 발사한다. 최대 700%",
+    ContentTC = "發射子彈時額外發射1枚子彈的機率，該額外發射不消耗彈藥。超過100%時，有機率一次額外發射多枚子彈，最大為700%。",
+    TextMapContent = "发射子弹时额外发射1枚子弹的概率，该额外发射不消耗弹药。超过100%时，有概率一次额外发射多枚子弹，最大为700%。",
     TextMapId = "ATTR_DESC_MultiShoot"
   },
   ATTR_DESC_SkillEfficiency = {
@@ -2424,6 +2433,60 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "滑行攻击速度",
     TextMapId = "Attr_AttackSpeed_SlideAttack_Name"
   },
+  Attr_BonusDamage_Dark_Name = {
+    ContentEN = "Umbro Additional DMG",
+    ContentFR = "Dégâts Umbro supplémentaires",
+    ContentJP = "闇属性追撃ダメージ",
+    ContentKR = "어둠 속성 추가 대미지",
+    ContentTC = "暗屬性追傷",
+    TextMapContent = "暗属性追伤",
+    TextMapId = "Attr_BonusDamage_Dark_Name"
+  },
+  Attr_BonusDamage_Fire_Name = {
+    ContentEN = "Pyro Additional DMG",
+    ContentFR = "Dégâts Pyro supplémentaires",
+    ContentJP = "火属性追撃ダメージ",
+    ContentKR = "불 속성 추가 대미지",
+    ContentTC = "火屬性追傷",
+    TextMapContent = "火属性追伤",
+    TextMapId = "Attr_BonusDamage_Fire_Name"
+  },
+  Attr_BonusDamage_Light_Name = {
+    ContentEN = "Lumino Additional DMG",
+    ContentFR = "Dégâts Lumino supplémentaires",
+    ContentJP = "光属性追撃ダメージ",
+    ContentKR = "빛 속성 추가 대미지",
+    ContentTC = "光屬性追傷",
+    TextMapContent = "光属性追伤",
+    TextMapId = "Attr_BonusDamage_Light_Name"
+  },
+  Attr_BonusDamage_Thunder_Name = {
+    ContentEN = "Electro Additional DMG",
+    ContentFR = "Dégâts Électro supplémentaires",
+    ContentJP = "雷属性追撃ダメージ",
+    ContentKR = "번개 속성 추가 대미지",
+    ContentTC = "雷屬性追傷",
+    TextMapContent = "雷属性追伤",
+    TextMapId = "Attr_BonusDamage_Thunder_Name"
+  },
+  Attr_BonusDamage_Water_Name = {
+    ContentEN = "Hydro Additional DMG",
+    ContentFR = "Dégâts Hydro supplémentaires",
+    ContentJP = "水属性追撃ダメージ",
+    ContentKR = "물 속성 추가 대미지",
+    ContentTC = "水屬性追傷",
+    TextMapContent = "水属性追伤",
+    TextMapId = "Attr_BonusDamage_Water_Name"
+  },
+  Attr_BonusDamage_Wind_Name = {
+    ContentEN = "Anemo Additional DMG",
+    ContentFR = "Dégâts Anémo supplémentaires",
+    ContentJP = "風属性追撃ダメージ",
+    ContentKR = "바람 속성 추가 대미지",
+    ContentTC = "風屬性追傷",
+    TextMapContent = "风属性追伤",
+    TextMapId = "Attr_BonusDamage_Wind_Name"
+  },
   Attr_BulletConver_Name = {
     ContentEN = "Ammo Conversion Rate",
     ContentFR = "Conversion de munitions",
@@ -2532,6 +2595,24 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "全属性穿透",
     TextMapId = "Attr_DamageRate_Almighty_Name"
   },
+  Attr_DamageRate_Melee_Normal_Name = {
+    ContentEN = "Melee Weapon DMG",
+    ContentFR = "DGT d’arme de mêlée",
+    ContentJP = "近接武器ダメージ",
+    ContentKR = "근접 무기 대미지",
+    ContentTC = "近戰武器傷害",
+    TextMapContent = "近战武器伤害",
+    TextMapId = "Attr_DamageRate_Melee_Normal_Name"
+  },
+  Attr_DamageRate_NoTag_S0DamageRate_Name = {
+    ContentEN = "Damage Dealt (Into Slumber)",
+    ContentFR = "Dégâts infligés (Au pays des rêves)",
+    ContentJP = "与ダメージ（夢見る世界）",
+    ContentKR = "입히는 대미지(꿈의 세계로)",
+    ContentTC = "造成傷害（步入夢鄉）",
+    TextMapContent = "造成伤害（步入梦乡）",
+    TextMapId = "Attr_DamageRate_NoTag_S0DamageRate_Name"
+  },
   Attr_DamageRate_Normal_Nmae = {
     ContentEN = "Damage Dealt",
     ContentFR = "Dégâts infligés",
@@ -2540,6 +2621,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "造成的傷害",
     TextMapContent = "造成的伤害",
     TextMapId = "Attr_DamageRate_Normal_Nmae"
+  },
+  Attr_DamageRate_Ranged_Normal_Name = {
+    ContentEN = "Ranged Weapon DMG",
+    ContentFR = "DGT d’arme à distance",
+    ContentJP = "遠隔武器ダメージ",
+    ContentKR = "원거리 무기 대미지",
+    ContentTC = "遠端武器傷害",
+    TextMapContent = "远程武器伤害",
+    TextMapId = "Attr_DamageRate_Ranged_Normal_Name"
   },
   Attr_DamageRate_Skill_Almighty_Name = {
     ContentEN = "Skill DMG PEN",
@@ -2559,6 +2649,24 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "造成技能伤害",
     TextMapId = "Attr_DamageRate_Skill_Normal_Name"
   },
+  Attr_DamageRate_Summon_Normal_Name = {
+    ContentEN = "Summon DMG",
+    ContentFR = "Dégâts d’invocation",
+    ContentJP = "召喚ユニットダメージ",
+    ContentKR = "소환물 대미지",
+    ContentTC = "召喚物傷害",
+    TextMapContent = "召唤物伤害",
+    TextMapId = "Attr_DamageRate_Summon_Normal_Name"
+  },
+  Attr_DamageRate_Weapon_Normal_Name = {
+    ContentEN = "Weapon DMG Dealt",
+    ContentFR = "DGT d’arme infligés",
+    ContentJP = "武器ダメージを与える",
+    ContentKR = "입히는 무기 대미지",
+    ContentTC = "造成武器傷害",
+    TextMapContent = "造成武器伤害",
+    TextMapId = "Attr_DamageRate_Weapon_Normal_Name"
+  },
   Attr_DamagedRate_Nmae = {
     ContentEN = "Damage Received",
     ContentFR = "Dégâts subis",
@@ -2567,6 +2675,24 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "受到的傷害",
     TextMapContent = "受到的伤害",
     TextMapId = "Attr_DamagedRate_Nmae"
+  },
+  Attr_DamagedRate_NoTag_Individual_Name = {
+    ContentEN = "Damage Taken",
+    ContentFR = "Dégâts subis",
+    ContentJP = "被ダメージ",
+    ContentKR = "받는 대미지",
+    ContentTC = "受到傷害",
+    TextMapContent = "受到伤害",
+    TextMapId = "Attr_DamagedRate_NoTag_Individual_Name"
+  },
+  Attr_DarkDamageRate_Name = {
+    ContentEN = "Umbro Damage Boost",
+    ContentFR = "Bonus de Dégâts Umbro",
+    ContentJP = "闇属性ダメージアップ",
+    ContentKR = "어둠 속성 대미지 상승",
+    ContentTC = "暗屬性傷害提升",
+    TextMapContent = "暗属性伤害提升",
+    TextMapId = "Attr_DarkDamageRate_Name"
   },
   Attr_DropDistance_Name = {
     ContentEN = "Auto-Pickup Range",
@@ -2613,6 +2739,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "下落攻击伤害",
     TextMapId = "Attr_FallAttackRate_Name"
   },
+  Attr_FireDamageRate_Name = {
+    ContentEN = "Pyro Damage Boost",
+    ContentFR = "Bonus de Dégâts Pyro",
+    ContentJP = "火属性ダメージアップ",
+    ContentKR = "불 속성 대미지 상승",
+    ContentTC = "火屬性傷害提升",
+    TextMapContent = "火属性伤害提升",
+    TextMapId = "Attr_FireDamageRate_Name"
+  },
   Attr_HeavyAttackRate_Name = {
     ContentEN = "Charged Attack DMG",
     ContentFR = "Dégâts d’attaque chargée",
@@ -2621,6 +2756,24 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "蓄力攻擊傷害",
     TextMapContent = "蓄力攻击伤害",
     TextMapId = "Attr_HeavyAttackRate_Name"
+  },
+  Attr_HpRecoverValueModifierRate_Name = {
+    ContentEN = "HP Recovery Boost",
+    ContentFR = "Bonus de récupération de PV",
+    ContentJP = "HP回復量増幅",
+    ContentKR = "HP 회복 증폭",
+    ContentTC = "生命恢復增幅",
+    TextMapContent = "生命恢复增幅",
+    TextMapId = "Attr_HpRecoverValueModifierRate_Name"
+  },
+  Attr_HpRecoverValue_Name = {
+    ContentEN = "HP Restoration",
+    ContentFR = "Régénération de PV",
+    ContentJP = "HP回復",
+    ContentKR = "HP 회복",
+    ContentTC = "生命回復",
+    TextMapContent = "生命回复",
+    TextMapId = "Attr_HpRecoverValue_Name"
   },
   Attr_Hp_Name = {
     ContentEN = "HP",
@@ -2666,6 +2819,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "等級上限",
     TextMapContent = "等级上限",
     TextMapId = "Attr_LevelLimit_Name"
+  },
+  Attr_LightDamageRate_Name = {
+    ContentEN = "Lumino Damage Boost",
+    ContentFR = "Bonus de Dégâts Lumino",
+    ContentJP = "光属性ダメージアップ",
+    ContentKR = "빛 속성 대미지 상승",
+    ContentTC = "光屬性傷害提升",
+    TextMapContent = "光属性伤害提升",
+    TextMapId = "Attr_LightDamageRate_Name"
   },
   Attr_MagazineCapacity_Name = {
     ContentEN = "Mag Capacity",
@@ -2883,6 +3045,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "昂扬",
     TextMapId = "Attr_StrongValue_Name"
   },
+  Attr_ThunderDamageRate_Name = {
+    ContentEN = "Electro Damage Boost",
+    ContentFR = "Bonus de Dégâts Électro",
+    ContentJP = "雷属性ダメージアップ",
+    ContentKR = "번개 속성 대미지 상승",
+    ContentTC = "雷屬性傷害提升",
+    TextMapContent = "雷属性伤害提升",
+    TextMapId = "Attr_ThunderDamageRate_Name"
+  },
   Attr_TriggerEsRate_Name = {
     ContentEN = "Shield Reduce on Bonus Effect: Slash",
     ContentFR = "Dégâts infligés aux boucliers lors d’un Effet supplémentaire : Tranchant",
@@ -2900,6 +3071,42 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "觸發貫穿額外效果時對生命傷害",
     TextMapContent = "触发贯穿额外效果时对生命伤害",
     TextMapId = "Attr_TriggerHpRate_Name"
+  },
+  Attr_TriggerProbModifierRate_CMelee_Name = {
+    ContentEN = "Standard Melee Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement des armes de mêlée standards",
+    ContentJP = "通常近接武器の発動確率",
+    ContentKR = "일반 근접 무기 발동 확률",
+    ContentTC = "普通近戰武器觸發概率",
+    TextMapContent = "普通近战武器触发概率",
+    TextMapId = "Attr_TriggerProbModifierRate_CMelee_Name"
+  },
+  Attr_TriggerProbModifierRate_CRange_Name = {
+    ContentEN = "Standard Ranged Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement des armes à distance standards",
+    ContentJP = "通常遠隔武器の発動確率",
+    ContentKR = "일반 원거리 무기 발동 확률",
+    ContentTC = "普通遠端武器觸發概率",
+    TextMapContent = "普通远程武器触发概率",
+    TextMapId = "Attr_TriggerProbModifierRate_CRange_Name"
+  },
+  Attr_TriggerProbModifierRate_UMelee_Name = {
+    ContentEN = "Melee Consonance Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement des armes de mêlée de Consonance",
+    ContentJP = "同調近接武器の発動確率",
+    ContentKR = "근접 동조 무기 발동 확률",
+    ContentTC = "同律近戰武器觸發概率",
+    TextMapContent = "同律近战武器触发概率",
+    TextMapId = "Attr_TriggerProbModifierRate_UMelee_Name"
+  },
+  Attr_TriggerProbModifierRate_URange_Name = {
+    ContentEN = "Ranged Consonance Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement des armes à distance de Consonance",
+    ContentJP = "同調遠隔武器の発動確率",
+    ContentKR = "원거리 동조 무기 발동 확률",
+    ContentTC = "同律遠端武器觸發概率",
+    TextMapContent = "同律远程武器触发概率",
+    TextMapId = "Attr_TriggerProbModifierRate_URange_Name"
   },
   Attr_TriggerProbModifierValue_Name = {
     ContentEN = "Weapon Trigger Probability",
@@ -2919,6 +3126,114 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "触发概率",
     TextMapId = "Attr_TriggerProbability_Name"
   },
+  Attr_WalkSpeedModifier_Name = {
+    ContentEN = "Movement Speed",
+    ContentFR = "Vitesse de déplacement",
+    ContentJP = "移動速度",
+    ContentKR = "이동 속도",
+    ContentTC = "移動速度",
+    TextMapContent = "移动速度",
+    TextMapId = "Attr_WalkSpeedModifier_Name"
+  },
+  Attr_WaterDamageRate_Name = {
+    ContentEN = "Hydro Damage Boost",
+    ContentFR = "Bonus de Dégâts Hydro",
+    ContentJP = "水属性ダメージアップ",
+    ContentKR = "물 속성 대미지 상승",
+    ContentTC = "水屬性傷害提升",
+    TextMapContent = "水属性伤害提升",
+    TextMapId = "Attr_WaterDamageRate_Name"
+  },
+  Attr_WeaponATKModifierRate_CMelee_Name = {
+    ContentEN = "Standard Melee Weapon ATK",
+    ContentFR = "ATQ des armes de mêlée standards",
+    ContentJP = "通常近接武器攻撃力",
+    ContentKR = "일반 근접 무기 공격력",
+    ContentTC = "普通近戰武器攻擊力",
+    TextMapContent = "普通近战武器攻击力",
+    TextMapId = "Attr_WeaponATKModifierRate_CMelee_Name"
+  },
+  Attr_WeaponATKModifierRate_CRange_Name = {
+    ContentEN = "Standard Ranged Weapon ATK",
+    ContentFR = "ATQ des armes à distance standards",
+    ContentJP = "通常遠隔武器攻撃力",
+    ContentKR = "일반 원거리 무기 공격력",
+    ContentTC = "普通遠端武器攻擊力",
+    TextMapContent = "普通远程武器攻击力",
+    TextMapId = "Attr_WeaponATKModifierRate_CRange_Name"
+  },
+  Attr_WeaponATKModifierRate_UMelee_Name = {
+    ContentEN = "Melee Consonance Weapon ATK",
+    ContentFR = "ATQ des armes de mêlée de Consonance",
+    ContentJP = "同調近接武器攻撃力",
+    ContentKR = "근접 동조 무기 공격력",
+    ContentTC = "同律近戰武器攻擊力",
+    TextMapContent = "同律近战武器攻击力",
+    TextMapId = "Attr_WeaponATKModifierRate_UMelee_Name"
+  },
+  Attr_WeaponATKModifierRate_URange_Name = {
+    ContentEN = "Ranged Consonance Weapon ATK",
+    ContentFR = "ATQ des armes à distance de Consonance",
+    ContentJP = "同調遠隔武器攻撃力",
+    ContentKR = "원거리 동조 무기 공격력",
+    ContentTC = "同律遠端武器攻擊力",
+    TextMapContent = "同律远程武器攻击力",
+    TextMapId = "Attr_WeaponATKModifierRate_URange_Name"
+  },
+  Attr_WeaponCRDModifierRate_CMelee_Name = {
+    ContentEN = "Standard Melee Weapon CRIT DMG",
+    ContentFR = "Dégâts CRIT des armes de mêlée standards",
+    ContentJP = "通常近接武器クリティカルダメージ",
+    ContentKR = "일반 근접 무기 크리티컬 대미지",
+    ContentTC = "普通近戰武器暴擊傷害",
+    TextMapContent = "普通近战武器暴击伤害",
+    TextMapId = "Attr_WeaponCRDModifierRate_CMelee_Name"
+  },
+  Attr_WeaponCRDModifierRate_CRange_Name = {
+    ContentEN = "Standard Ranged Weapon CRIT DMG",
+    ContentFR = "Dégâts CRIT des armes à distance standards",
+    ContentJP = "通常遠隔武器クリティカルダメージ",
+    ContentKR = "일반 원거리 무기 크리티컬 대미지",
+    ContentTC = "普通遠端武器暴擊傷害",
+    TextMapContent = "普通远程武器暴击伤害",
+    TextMapId = "Attr_WeaponCRDModifierRate_CRange_Name"
+  },
+  Attr_WeaponCRDModifierRate_UMelee_Name = {
+    ContentEN = "Melee Consonance Weapon CRIT DMG",
+    ContentFR = "Dégâts CRIT des armes de mêlée de Consonance",
+    ContentJP = "同調近接武器クリティカルダメージ",
+    ContentKR = "근접 동조 무기 크리티컬 대미지",
+    ContentTC = "同律近戰武器暴擊傷害",
+    TextMapContent = "同律近战武器暴击伤害",
+    TextMapId = "Attr_WeaponCRDModifierRate_UMelee_Name"
+  },
+  Attr_WeaponCRDModifierRate_URange_Name = {
+    ContentEN = "Ranged Consonance Weapon CRIT DMG",
+    ContentFR = "Dégâts CRIT des armes à distance de Consonance",
+    ContentJP = "同調遠隔武器クリティカルダメージ",
+    ContentKR = "원거리 동조 무기 크리티컬 대미지",
+    ContentTC = "同律遠端武器暴擊傷害",
+    TextMapContent = "同律远程武器暴击伤害",
+    TextMapId = "Attr_WeaponCRDModifierRate_URange_Name"
+  },
+  Attr_WeaponCRIModifierRate_CMelee_Name = {
+    ContentEN = "Standard Melee Weapon CRIT Chance",
+    ContentFR = "Taux CRIT des armes de mêlée standards",
+    ContentJP = "通常近接武器クリティカル率",
+    ContentKR = "일반 근접 무기 크리티컬 확률",
+    ContentTC = "普通近戰武器暴擊率",
+    TextMapContent = "普通近战武器暴击率",
+    TextMapId = "Attr_WeaponCRIModifierRate_CMelee_Name"
+  },
+  Attr_WeaponCRIModifierRate_CRange_Name = {
+    ContentEN = "Standard Ranged Weapon CRIT Chance",
+    ContentFR = "Taux CRIT des armes à distance standards",
+    ContentJP = "通常遠隔武器クリティカル率",
+    ContentKR = "일반 원거리 무기 크리티컬 확률",
+    ContentTC = "普通遠端武器暴擊率",
+    TextMapContent = "普通远程武器暴击率",
+    TextMapId = "Attr_WeaponCRIModifierRate_CRange_Name"
+  },
   Attr_WeaponCRIModifierRate_Name = {
     ContentEN = "Weapon CRIT Chance",
     ContentFR = "Taux CRIT (Arme)",
@@ -2927,6 +3242,33 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "武器暴擊率",
     TextMapContent = "武器暴击率",
     TextMapId = "Attr_WeaponCRIModifierRate_Name"
+  },
+  Attr_WeaponCRIModifierRate_UMelee_Name = {
+    ContentEN = "Melee Consonance Weapon CRIT Chance",
+    ContentFR = "Taux CRIT des armes de mêlée de Consonance",
+    ContentJP = "同調近接武器クリティカル率",
+    ContentKR = "근접 동조 무기 크리티컬 확률",
+    ContentTC = "同律近戰武器暴擊率",
+    TextMapContent = "同律近战武器暴击率",
+    TextMapId = "Attr_WeaponCRIModifierRate_UMelee_Name"
+  },
+  Attr_WeaponCRIModifierRate_URange_Name = {
+    ContentEN = "Ranged Consonance Weapon CRIT Chance",
+    ContentFR = "Taux CRIT des armes à distance de Consonance",
+    ContentJP = "同調遠隔武器クリティカル率",
+    ContentKR = "원거리 동조 무기 크리티컬 확률",
+    ContentTC = "同律遠端武器暴擊率",
+    TextMapContent = "同律远程武器暴击率",
+    TextMapId = "Attr_WeaponCRIModifierRate_URange_Name"
+  },
+  Attr_WindDamageRate_Name = {
+    ContentEN = "Anemo Damage Boost",
+    ContentFR = "Bonus de Dégâts Anémo",
+    ContentJP = "風属性ダメージアップ",
+    ContentKR = "바람 속성 대미지 상승",
+    ContentTC = "風屬性傷害提升",
+    TextMapContent = "风属性伤害提升",
+    TextMapId = "Attr_WindDamageRate_Name"
   },
   AutoChess_Phase_1 = {
     ContentEN = "Daily Insights",
@@ -3494,6 +3836,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "彈匣已滿",
     TextMapContent = "弹匣已满",
     TextMapId = "BATTLE_MAGAZINECAPACITYMAX"
+  },
+  BATTLE_MAGAZINEEMPTY = {
+    ContentEN = "Magazine Empty",
+    ContentFR = "Chargeur vide",
+    ContentJP = "弾倉が空です",
+    ContentKR = "탄창 비어 있음",
+    ContentTC = "彈匣為空",
+    TextMapContent = "弹匣为空",
+    TextMapId = "BATTLE_MAGAZINEEMPTY"
   },
   BATTLE_MENU_BAN_PHANTOM_TOAST = {
     ContentEN = "The Combat Partner is currently dispatched on Expedition and unable to join the team",
@@ -5070,6 +5421,24 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "灭顶桎梏",
     TextMapId = "BossSkillToast_Xibi_Skill15"
   },
+  BossSkillToast_Yidai_Skill04 = {
+    ContentEN = "Deep Slumber's Embrace",
+    ContentFR = "Étreinte du sommeil profond",
+    ContentJP = "深き眠りの抱擁",
+    ContentKR = "깊은 잠의 포옹",
+    ContentTC = "深眠的抱擁",
+    TextMapContent = "深眠的抱拥",
+    TextMapId = "BossSkillToast_Yidai_Skill04"
+  },
+  BossSkillToast_Yidai_Skill10 = {
+    ContentEN = "Requiem of Dreams",
+    ContentFR = "Requiem des rêves",
+    ContentJP = "夢のレクイエム",
+    ContentKR = "꿈의 레퀴엠",
+    ContentTC = "夢之安魂曲",
+    TextMapContent = "梦之安魂曲",
+    TextMapId = "BossSkillToast_Yidai_Skill10"
+  },
   Boss_Saiqi_Penalize = {
     ContentEN = "Present a bouquet of flowers",
     ContentFR = "Offrir un bouquet de fleurs",
@@ -5726,6 +6095,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "友方單位每累計消耗#1神智時，獲得1層技能威力提高#2，持續#3秒，最多疊加#4層，滿層時受到傷害不會產生僵直。",
     TextMapContent = "友方单位每累计消耗#1神智时，获得1层技能威力提高#2，持续#3秒，最多叠加#4层，满层时受到伤害不会产生僵直。",
     TextMapId = "Buff_Content_304"
+  },
+  Buff_Content_305 = {
+    ContentEN = "When an allied unit deals damage, that damage increases by #1 for each type of Element Disruption affecting the target, up to #2 types.",
+    ContentFR = "Lorsqu’un allié inflige des dégâts, ces dégâts augmentent de #1 pour chaque type de Désordre affectant la cible, jusqu’à #2 types pris en compte.",
+    ContentJP = "味方ユニットがダメージを与える際、対象に付加されている属性の乱調1種類につき、そのダメージが#1アップする。最大#2種類まで計算される。",
+    ContentKR = "아군 유닛이 대미지를 입힐 때 대상이 보유한 속성 혼돈 효과 1종마다 해당 대미지가 #1 상승한다. 최대 #2종 계산.",
+    ContentTC = "友方單位造成傷害時，目標每帶有1種屬性紊亂效果，此次傷害提高#1，最多計算#2種。",
+    TextMapContent = "友方单位造成伤害时，目标每带有1种属性紊乱效果，此次伤害提高#1，最多计算#2种。",
+    TextMapId = "Buff_Content_305"
   },
   Buff_Content_401 = {
     ContentEN = "While a Primander is present, nearby enemies take #1 less damage.",
@@ -6636,6 +7014,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "施燕燕",
     TextMapId = "CVName1028"
   },
+  CVName1029 = {
+    ContentEN = "Yan Yeqiao",
+    ContentFR = "Yan Yeqiao",
+    ContentJP = "闫夜桥",
+    ContentKR = "闫夜桥",
+    ContentTC = "閆夜橋",
+    TextMapContent = "闫夜桥",
+    TextMapId = "CVName1029"
+  },
   CVName2001 = {
     ContentEN = "Alexandra Guelff",
     ContentFR = "Alexandra Guelff",
@@ -6888,6 +7275,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapContent = "Rae Lim",
     TextMapId = "CVName2028"
   },
+  CVName2029 = {
+    ContentEN = "Holly Earl",
+    ContentFR = "Holly Earl",
+    ContentJP = "Holly Earl",
+    ContentKR = "Holly Earl",
+    ContentTC = "Holly Earl",
+    TextMapContent = "Holly Earl",
+    TextMapId = "CVName2029"
+  },
   CVName3001 = {
     ContentEN = "石川由依",
     ContentFR = "石川由依",
@@ -7114,7 +7510,7 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapId = "CVName3025"
   },
   CVName3026 = {
-    ContentEN = "原由実",
+    ContentEN = "Yumi Hara",
     ContentFR = "Yumi Hara",
     ContentJP = "原由実",
     ContentKR = "原由実",
@@ -7123,7 +7519,7 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapId = "CVName3026"
   },
   CVName3027 = {
-    ContentEN = "雨宮天",
+    ContentEN = "Sora Amamiya",
     ContentFR = "Sora Amamiya",
     ContentJP = "雨宮天",
     ContentKR = "雨宫天",
@@ -7139,6 +7535,15 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     ContentTC = "今井麻美",
     TextMapContent = "今井麻美",
     TextMapId = "CVName3028"
+  },
+  CVName3029 = {
+    ContentEN = "Hasegawa Ikumi",
+    ContentFR = "Ikumi Hasegawa",
+    ContentJP = "長谷川育美",
+    ContentKR = "长谷川育美",
+    ContentTC = "長谷川育美",
+    TextMapContent = "长谷川育美",
+    TextMapId = "CVName3029"
   },
   CVName4001 = {
     ContentEN = "김하영",
@@ -7366,7 +7771,7 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapId = "CVName4025"
   },
   CVName4026 = {
-    ContentEN = "김가령",
+    ContentEN = "Kim Ga-ryeong",
     ContentFR = "Kim Ga-ryeong",
     ContentJP = "김가령",
     ContentKR = "김가령",
@@ -7375,7 +7780,7 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapId = "CVName4026"
   },
   CVName4027 = {
-    ContentEN = "김이안",
+    ContentEN = "Kim I-an",
     ContentFR = "Kim I-an",
     ContentJP = "김이안",
     ContentKR = "김이안",
@@ -7384,13 +7789,22 @@ Reaching maximum stacks consumes all stacks to deal 1 instance of Overflow Damag
     TextMapId = "CVName4027"
   },
   CVName4028 = {
-    ContentEN = "Min Ah",
+    ContentEN = "Min-ah",
     ContentFR = "Min-ah",
     ContentJP = "민아",
     ContentKR = "민아",
     ContentTC = "민아",
     TextMapContent = "민아",
     TextMapId = "CVName4028"
+  },
+  CVName4029 = {
+    ContentEN = "Min-ah",
+    ContentFR = "Min-ah",
+    ContentJP = "민아",
+    ContentKR = "민아",
+    ContentTC = "민아",
+    TextMapContent = "민아",
+    TextMapId = "CVName4029"
   },
   Caesura = {
     ContentEN = ",",
@@ -15256,6 +15670,297 @@ Sensing the intrusion, Taihao and Zhuyin, already on the brink of madness, turn 
     TextMapContent = "你回想起了曾经与布鲁斯在城墙上畅谈未来的时光。再一次登上城墙，向过去正式告别。",
     TextMapId = "Content_120706_2"
   },
+  Content_120801_01 = {
+    ContentEN = "The story rewinds to several days before the Bloomfield Station bombing. Katya, a Messenger of the Forsakens, arrives at the station's underground ironworks with her subordinate Halogi. Together, they begin laying the groundwork for a major plot soon to unfold...",
+    ContentFR = "Quelques jours avant l’attentat de la Gare des Cent-Fleurs, Katya, « Messager » des Déchus, arriva dans les Installations de forge souterraines de la gare avec son subordonné Halogi. Tous deux commencèrent alors les préparatifs d’un vaste complot...",
+    ContentJP = "時は、フラワー駅爆破事件の数日前にさかのぼる。フォーセイクン同盟の「伝令」カーチャは、部下のハロギを連れてフラワー駅地下の鍛鉄工場にやってきた。二人は、間もなく起こる大きな陰謀の準備に取りかかる……",
+    ContentKR = "시간을 거슬러 올라 폭발 사건이 일어나기 며칠 전. 포세이큰 동맹의 '연락책' 카지아는 부하 하로기를 데리고 블룸필드역의 지하 제철소를 찾아, 거대한 음모의 사전 준비를 시작하는데...",
+    ContentTC = "時間倒退到百花車站爆炸案發生的數日之前，神棄者同盟的「信使」卡嘉帶著下屬哈洛吉來到了百花車站地下鍛鐵廠。二人為行將發生的巨大陰謀開始了前期籌備……",
+    TextMapContent = "时间倒退到百花车站爆炸案发生的数日之前，神弃者同盟的“信使”卡嘉带着下属哈洛吉来到了百花车站地下锻铁厂。二人为行将发生的巨大阴谋开始了前期筹备……",
+    TextMapId = "Content_120801_01"
+  },
+  Content_120801_02 = {
+    ContentEN = [[
+The Forsakens are planning a bombing and need someone on the inside at the station. They have set their sights on Carnot, who is short of money.
+Katya calls for caution: ask around at the station to learn more about Carnot before making your next move.]],
+    ContentFR = "Pour préparer un attentat, les Déchus ont besoin d’un complice à l’intérieur de la gare. Carnot, qui manque cruellement d’argent, devient leur cible.\nKatya tient toutefois à agir avec prudence : renseignez-vous sur Carnot dans la gare avant de passer à l’étape suivante.",
+    ContentJP = "爆破事件を計画するフォーセイクン同盟は、駅の内部で手引きする協力者を必要としていた。資金に困っているカルノーが、その標的となる。\n カーチャは慎重に動くよう求めた。次の行動に移る前に、駅でカルノーについて詳しく調べよう。",
+    ContentKR = "폭발 사건을 계획하며 역 내부의 조력자를 찾던 포세이큰 동맹은, 마침 돈이 궁하던 카르노를 끌어들이기로 한다.\n하지만 카지아는 역 안에서 카르노에 대해 확실히 알아본 뒤에 신중히 행동하자고 말한다.",
+    ContentTC = "為了策劃一起爆炸案，神棄者同盟需要找到一位車站內部人士作為內應，手頭正缺錢的卡諾成為了他們盯上的目標。\n卡嘉要求謹慎行事，去車站內打聽清楚卡諾的相關情報再做下一步行動。",
+    TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n卡嘉要求谨慎行事，去车站内打听清楚卡诺的相关情报再做下一步行动。",
+    TextMapId = "Content_120801_02"
+  },
+  Content_120801_02a = {
+    ContentEN = [[
+The Forsakens are planning a bombing and need someone on the inside at the station. They have set their sights on Carnot, who is short of money.
+Go through security and enter the station.]],
+    ContentFR = "Pour préparer un attentat, les Déchus ont besoin d’un complice à l’intérieur de la gare. Carnot, qui manque cruellement d’argent, devient leur cible.\nPassez le contrôle de sécurité et entrez dans la gare.",
+    ContentJP = "爆破事件を計画するフォーセイクン同盟は、駅の内部で手引きする協力者を必要としていた。資金に困っているカルノーが、その標的となる。\n 保安検査を通り、駅に入ろう。",
+    ContentKR = "폭발 사건을 계획하며 역 내부의 조력자를 찾던 포세이큰 동맹은, 마침 돈이 궁하던 카르노를 끌어들이기로 했다.\n보안 검색을 통과해 역 안으로 들어가자.",
+    ContentTC = "為了策劃一起爆炸案，神棄者同盟需要找到一位車站內部人士作為內應，手頭正缺錢的卡諾成為了他們盯上的目標。\n通過安檢，進入車站吧。",
+    TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n通过安检，进入车站吧。",
+    TextMapId = "Content_120801_02a"
+  },
+  Content_120801_02b = {
+    ContentEN = "After a \"minor incident\", Katya and Halogi managed to slip into Bloomfield Station. Gather information about Carnot.",
+    ContentFR = "Après un petit « incident », Katya et Halogi ont réussi à se faufiler dans la Gare des Cent-Fleurs. Recueillez des informations sur Carnot.",
+    ContentJP = "ちょっとした「一幕」を経て、カーチャとハロギはフラワー駅に潜り込んだ。カルノーについての情報を集めよう。",
+    ContentKR = "작은 '해프닝'이 있었지만, 카지아와 하로기는 블룸필드역 잠입에 성공했다. 카르노에 관한 정보를 모아 보자.",
+    ContentTC = "一段「小插曲」後，卡嘉和哈洛吉成功混入了百花車站。搜集卡諾的相關情報吧。",
+    TextMapContent = "一段“小插曲”后，卡嘉和哈洛吉成功混入了百花车站。搜集卡诺的相关情报吧。",
+    TextMapId = "Content_120801_02b"
+  },
+  Content_120801_02c = {
+    ContentEN = "The man on the bench was at last night's card game. Pry some information out of him.",
+    ContentFR = "L’homme assis sur le banc était présent à la partie de cartes d’hier soir. Faites-le parler.",
+    ContentJP = "ベンチの男は昨夜のカード勝負にいた。彼から情報を聞き出そう。",
+    ContentKR = "벤치에 앉아 있는 남자는 어젯밤 도박판에서도 본 적이 있는 인물이다. 저 사람에게서 정보를 캐내자.",
+    ContentTC = "長椅上的男人在昨晚的牌局上出現過，從他嘴裡撬出情報。",
+    TextMapContent = "长椅上的男人在昨晚的牌局上出现过，从他嘴里撬出情报。",
+    TextMapId = "Content_120801_02c"
+  },
+  Content_120801_02e = {
+    ContentEN = "Katya has picked up plenty of useful information from the gossipy shop assistant. Talk to Halogi and compare notes.",
+    ContentFR = "Grâce à un employé friand de ragots, Katya a obtenu de précieuses informations. Parlez à Halogi pour faire le point.",
+    ContentJP = "噂好きの店員から、カーチャは有益な情報をいくつも得た。ハロギと話し、確認しよう。",
+    ContentKR = "카지아가 역 안 사정에 밝은 점원에게서 쓸 만한 정보를 얻었다. 하로기와 대화하며 정보를 교차 검증해 보자.",
+    ContentTC = "從愛八卦的店員那裡，卡嘉獲得了不少有價值的情報。和哈洛吉交談確認一下吧。",
+    TextMapContent = "从爱八卦的店员那里，卡嘉获得了不少有价值的情报。和哈洛吉交谈确认一下吧。",
+    TextMapId = "Content_120801_02e"
+  },
+  Content_120801_02f = {
+    ContentEN = "The information gathering is done for now, and Katya seems very confident. Go and find the \"genius engineer\" the plan calls for.",
+    ContentFR = "La collecte d’informations est terminée et Katya semble particulièrement sûre d’elle. Il est temps d’aller retrouver le « grand ingénieur » de leur plan.",
+    ContentJP = "情報収集が一段落し、カーチャはかなり自信があるようだ。計画の鍵を握る「大エンジニア」に会いに行こう。",
+    ContentKR = "정보 수집을 마친 카지아가 꽤나 자신만만해 보인다. 이제 계획대로 '대단하신 기술자님'을 만나러 가자.",
+    ContentTC = "資訊搜集告一段落，卡嘉似乎十分有把握。現在，去找計劃中的「大工程師」吧。",
+    TextMapContent = "信息搜集告一段落，卡嘉似乎十分有把握。现在，去找计划中的“大工程师”吧。",
+    TextMapId = "Content_120801_02f"
+  },
+  Content_120801_03 = {
+    ContentEN = [[
+The Forsakens are planning a bombing and need someone on the inside at the station. They have set their sights on Carnot, who is short of money.
+With the initial information gathering complete, it's time to approach him directly and win him over.]],
+    ContentFR = "Pour préparer un attentat, les Déchus ont besoin d’un complice à l’intérieur de la gare. Carnot, qui manque cruellement d’argent, devient leur cible.\nLes renseignements sont désormais réunis. Il est temps d’aller convaincre la cible en personne.",
+    ContentJP = "爆破事件を計画するフォーセイクン同盟は、駅の内部で手引きする協力者を必要としていた。資金に困っているカルノーが、その標的となる。\n 事前の情報収集は一段落した。今こそ、目当ての人物を正面から説得する時だ。",
+    ContentKR = "폭발 사건을 계획하며 역 내부의 조력자를 찾던 포세이큰 동맹은, 마침 돈이 궁하던 카르노를 끌어들이기로 했다.\n사전 정보 수집은 어느 정도 마무리된 만큼, 목표 인물을 직접 설득할 차례다.",
+    ContentTC = "為了策劃一起爆炸案，神棄者同盟需要找到一位車站內部人士作為內應，手頭正缺錢的卡諾成為了他們盯上的目標。\n前期的資訊搜集已經告一段落，現在，到了正面說服目標人物的時候。",
+    TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n前期的信息搜集已经告一段落，现在，到了正面说服目标人物的时候。",
+    TextMapId = "Content_120801_03"
+  },
+  Content_120801_03a = {
+    ContentEN = [[
+The Forsakens are planning a bombing and need someone on the inside at the station. They have set their sights on Carnot, who is short of money.
+With the initial information gathering complete, it's time to approach him directly and win him over.]],
+    ContentFR = "Pour préparer un attentat, les Déchus ont besoin d’un complice à l’intérieur de la gare. Carnot, qui manque cruellement d’argent, devient leur cible.\nLes renseignements sont désormais réunis. Il est temps d’aller convaincre la cible en personne.",
+    ContentJP = "爆破事件を計画するフォーセイクン同盟は、駅の内部で手引きする協力者を必要としていた。資金に困っているカルノーが、その標的となる。\n 事前の情報収集は一段落した。今こそ、目当ての人物を正面から説得する時だ。",
+    ContentKR = "폭발 사건을 계획하며 역 내부의 조력자를 찾던 포세이큰 동맹은, 마침 돈이 궁하던 카르노를 끌어들이기로 했다.\n사전 정보 수집은 어느 정도 마무리된 만큼, 목표 인물을 직접 설득할 차례다.",
+    ContentTC = "為了策劃一起爆炸案，神棄者同盟需要找到一位車站內部人士作為內應，手頭正缺錢的卡諾成為了他們盯上的目標。\n前期的資訊搜集已經告一段落，現在，到了正面說服目標人物的時候。",
+    TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n前期的信息搜集已经告一段落，现在，到了正面说服目标人物的时候。",
+    TextMapId = "Content_120801_03a"
+  },
+  Content_120801_03b = {
+    ContentEN = [[
+Katya and Halogi's conversation with Carnot does not go well. Their affiliation with the Forsakens clearly makes him wary, and he wants no part of their schemes. With the talks faltering, Halogi moves to kill Carnot to keep their plans secret, but Katya stops him.
+The hot-headed subordinate is clearly unhappy about this. Go and talk to him.]],
+    ContentFR = "La discussion entre Katya, Halogi et Carnot ne s’est pas déroulée comme prévu. Méfiant envers les Déchus, Carnot refuse de s’associer à eux. Craignant que leurs plans ne soient révélés, Halogi tente alors de l’éliminer, mais Katya l’en empêche.\nSon subordonné au tempérament explosif ne semble guère apprécier cette décision. Allez lui parler.",
+    ContentJP = "カーチャたちとカルノーの話し合いは難航した。フォーセイクン同盟という素性にカルノーは警戒し、悪事に加担するつもりはないようだ。旗色が悪いと見たハロギは、計画の漏洩を防ぐためカルノーを口封じしようとしたが、カーチャがそれを止めた。\n 気の短い部下は、明らかに不満を抱いている。彼と話してみよう。",
+    ContentKR = "포세이큰 동맹 소속인 카지아 일행을 경계한 카르노가 협력을 거부하면서, 설득은 좀처럼 진전되지 않았다. 일이 뜻대로 풀리지 않자 하로기는 계획이 새어 나갈 것을 우려해 카르노를 죽여 입을 막으려 했지만, 카지아가 이를 제지한다.\n성질이 불같은 하로기는 자신을 말린 게 영 못마땅한 모양이니, 이야기를 나눠 보자.",
+    ContentTC = "卡嘉二人與卡諾的交談並不順利，神棄者同盟的身份顯然使卡諾有所忌憚，不願同流合污。見勢不妙，哈洛吉意圖滅口卡諾，以防己方謀劃洩露，但卡嘉卻阻止了哈洛吉的出手。\n這位脾氣暴躁的下屬顯然對此不太高興，和他聊聊吧。",
+    TextMapContent = "卡嘉二人与卡诺的交谈并不顺利，神弃者同盟的身份显然使卡诺有所忌惮，不愿同流合污。见势不妙，哈洛吉意图灭口卡诺，以防己方谋划泄露，但卡嘉却阻止了哈洛吉的出手。\n这位脾气暴躁的下属显然对此不太高兴，和他聊聊吧。",
+    TextMapId = "Content_120801_03b"
+  },
+  Content_120801_03c = {
+    ContentEN = "After reining in the disgruntled Halogi, Katya orders him to stay put and await instructions, then goes to speak to Carnot again in private.",
+    ContentFR = "Après avoir calmé le mécontentement de Halogi, Katya lui ordonne d’attendre sur place et retourne parler à Carnot en privé.",
+    ContentJP = "ハロギの不満を抑えたカーチャは、その場で待機するよう命じ、自分一人でカルノーと話すことにした。",
+    ContentKR = "하로기의 불만을 잠재운 카지아는 그에게 그 자리에서 대기하라고 지시한 뒤, 카르노를 다시 찾아가 단둘이 이야기를 나누기로 했다.",
+    ContentTC = "壓制了哈洛吉的不滿之後，卡嘉要求他在原地待命，自己再去和卡諾私下裡聊聊。",
+    TextMapContent = "压制了哈洛吉的不满之后，卡嘉要求他在原地待命，自己再去和卡诺私下里聊聊。",
+    TextMapId = "Content_120801_03c"
+  },
+  Content_120801_03d = {
+    ContentEN = "Katya points out the real reason Carnot needs money: to improve a machine called the \"Mining Exoskeleton\". She offers to show him how.",
+    ContentFR = "Katya comprend immédiatement que Carnot manque d’argent parce qu’il cherche à améliorer une machine appelée « Exosquelette minier ». Elle affirme pouvoir lui montrer comment faire.",
+    ContentJP = "カーチャは、カルノーが金に困っているのは「外骨格採掘装置」という機械を改良するためだと言い当て、自分なら手本を示せると告げた。",
+    ContentKR = "카르노가 '외골격 채굴 장치'를 개량하기 위해 돈이 필요하다는 사실을 단번에 짚어 낸 카지아는 자신이 직접 시범을 보여 주겠다며 나섰다.",
+    ContentTC = "卡嘉一語道破卡諾缺錢是為了改進一款名為「外骨骼採礦裝置」的機械，並表示自己在這方面能夠給出示範。",
+    TextMapContent = "卡嘉一语道破卡诺缺钱是为了改进一款名为“外骨骼采矿装置”的机械，并表示自己在这方面能够给出示范。",
+    TextMapId = "Content_120801_03d"
+  },
+  Content_120801_03e = {
+    ContentEN = "Katya points out the real reason Carnot needs money: to improve a machine called the \"Mining Exoskeleton\". She offers to show him how.",
+    ContentFR = "Katya comprend immédiatement que Carnot manque d’argent parce qu’il cherche à améliorer une machine appelée « Exosquelette minier ». Elle affirme pouvoir lui montrer comment faire.",
+    ContentJP = "カーチャは、カルノーが金に困っているのは「外骨格採掘装置」という機械を改良するためだと言い当て、自分なら手本を示せると告げた。",
+    ContentKR = "카르노가 '외골격 채굴 장치'를 개량하기 위해 돈이 필요하다는 사실을 단번에 짚어 낸 카지아는 자신이 직접 시범을 보여 주겠다며 나섰다.",
+    ContentTC = "卡嘉一語道破卡諾缺錢是為了改進一款名為「外骨骼採礦裝置」的機械，並表示自己在這方面能夠給出示範。",
+    TextMapContent = "卡嘉一语道破卡诺缺钱是为了改进一款名为“外骨骼采矿装置”的机械，并表示自己在这方面能够给出示范。",
+    TextMapId = "Content_120801_03e"
+  },
+  Content_120801_03f = {
+    ContentEN = "Katya has taught Carnot how to improve the mining exoskeleton, asking nothing in return. But what is she up to? Head back and talk to Halogi again.",
+    ContentFR = "Katya a transmis gratuitement à Carnot les techniques permettant d’améliorer l’Exosquelette minier. Difficile de savoir ce qu’elle mijote. Retournez parler à Halogi.",
+    ContentJP = "カーチャは外骨格採掘装置の改良技術を、無償でカルノーに教えた。その裏には、どんな企みが潜んでいるのだろう。戻ってハロギと話そう。",
+    ContentKR = "카지아는 카르노에게 외골격 채굴 장치의 개량 기술을 아무 대가 없이 가르쳐 주었지만, 이런 호의 뒤에 어떤 음모가 숨어 있는지는 알 수 없다. 돌아가 하로기와 다시 이야기해 보자.",
+    ContentTC = "卡嘉無償地將外骨骼採礦裝置的改進技術教給了卡諾，不知道其背後蘊涵著何種陰謀。回去再和哈洛吉聊聊吧。",
+    TextMapContent = "卡嘉无偿地将外骨骼采矿装置的改进技术教给了卡诺，不知道其背后蕴涵着何种阴谋。回去再和哈洛吉聊聊吧。",
+    TextMapId = "Content_120801_03f"
+  },
+  Content_120801_04 = {
+    ContentEN = [[
+Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.
+Now she plans to take Halogi through the underground ironworks to see a "show".]],
+    ContentFR = "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nElle compte maintenant traverser les Installations de forge souterraines avec Halogi afin d’assister à un « spectacle ».",
+    ContentJP = "利益をちらつかせてカルノーを買収する試みは失敗した。それでもカーチャは自信満々で、すべて計算のうちだという。\n 今度はハロギを連れて地下の鍛鉄工場を抜け、「見もの」を楽しみに行くようだ。",
+    ContentKR = "카르노를 돈으로 매수하는 데 실패했지만, 카지아는 모든 게 자기 뜻대로 돌아가고 있다며 자신만만해한다.\n이제 하로기를 데리고 지하 제철소를 지나 '재미있는 구경'을 하러 가자.",
+    ContentTC = "利誘收買卡諾的行動受挫後，卡嘉似乎信心十足，表示一切都在掌握之中。\n現在，她要帶著哈洛吉穿越地下鍛鐵廠，去看一場「好戲」。",
+    TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。",
+    TextMapId = "Content_120801_04"
+  },
+  Content_120801_04a = {
+    ContentEN = [[
+Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.
+Now she plans to take Halogi through the underground ironworks to see a "show".]],
+    ContentFR = "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nElle compte maintenant traverser les Installations de forge souterraines avec Halogi afin d’assister à un « spectacle ».",
+    ContentJP = "利益をちらつかせてカルノーを買収する試みは失敗した。それでもカーチャは自信満々で、すべて計算のうちだという。\n 今度はハロギを連れて地下の鍛鉄工場を抜け、「見もの」を楽しみに行くようだ。",
+    ContentKR = "카르노를 돈으로 매수하는 데 실패했지만, 카지아는 모든 게 자기 뜻대로 돌아가고 있다며 자신만만해한다.\n이제 하로기를 데리고 지하 제철소를 지나 '재미있는 구경'을 하러 가자.",
+    ContentTC = "利誘收買卡諾的行動受挫後，卡嘉似乎信心十足，表示一切都在掌握之中。\n現在，她要帶著哈洛吉穿越地下鍛鐵廠，去看一場「好戲」。",
+    TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。",
+    TextMapId = "Content_120801_04a"
+  },
+  Content_120801_04b = {
+    ContentEN = [[
+Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.
+Now she plans to take Halogi through the underground ironworks to see a "show".]],
+    ContentFR = "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nElle compte maintenant traverser les Installations de forge souterraines avec Halogi afin d’assister à un « spectacle ».",
+    ContentJP = "利益をちらつかせてカルノーを買収する試みは失敗した。それでもカーチャは自信満々で、すべて計算のうちだという。\n 今度はハロギを連れて地下の鍛鉄工場を抜け、「見もの」を楽しみに行くようだ。",
+    ContentKR = "카르노를 돈으로 매수하는 데 실패했지만, 카지아는 모든 게 자기 뜻대로 돌아가고 있다며 자신만만해한다.\n이제 하로기를 데리고 지하 제철소를 지나 '재미있는 구경'을 하러 가자.",
+    ContentTC = "利誘收買卡諾的行動受挫後，卡嘉似乎信心十足，表示一切都在掌握之中。\n現在，她要帶著哈洛吉穿越地下鍛鐵廠，去看一場「好戲」。",
+    TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。",
+    TextMapId = "Content_120801_04b"
+  },
+  Content_120801_04c = {
+    ContentEN = [[
+Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.
+Now she plans to take Halogi through the underground ironworks to see a "show".]],
+    ContentFR = "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nElle compte maintenant traverser les Installations de forge souterraines avec Halogi afin d’assister à un « spectacle ».",
+    ContentJP = "利益をちらつかせてカルノーを買収する試みは失敗した。それでもカーチャは自信満々で、すべて計算のうちだという。\n 今度はハロギを連れて地下の鍛鉄工場を抜け、「見もの」を楽しみに行くようだ。",
+    ContentKR = "카르노를 돈으로 매수하는 데 실패했지만, 카지아는 모든 게 자기 뜻대로 돌아가고 있다며 자신만만해한다.\n이제 하로기를 데리고 지하 제철소를 지나 '재미있는 구경'을 하러 가자.",
+    ContentTC = "利誘收買卡諾的行動受挫後，卡嘉似乎信心十足，表示一切都在掌握之中。\n現在，她要帶著哈洛吉穿越地下鍛鐵廠，去看一場「好戲」。",
+    TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。",
+    TextMapId = "Content_120801_04c"
+  },
+  Content_120801_05 = {
+    ContentEN = [[
+Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.
+Katya sneaks into Bloomfield Station from the underground ironworks, bringing Halogi along. As she puts it, the star is in place and the show is about to begin.]],
+    ContentFR = "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nKatya et Halogi se sont infiltrés dans la Gare des Cent-Fleurs depuis les Installations de forge souterraines. Selon Katya, l’acteur principal est désormais en place et le spectacle peut commencer.",
+    ContentJP = "利益をちらつかせてカルノーを買収する試みは失敗した。それでもカーチャは自信満々で、すべて計算のうちだという。\n カーチャはハロギを連れて、地下の鍛鉄工場からフラワー駅へ潜入した。彼女によれば、主役はすでに揃い、間もなく幕が上がるという。",
+    ContentKR = "카르노를 돈으로 매수하는 데 실패했지만, 카지아는 모든 게 자기 뜻대로 돌아가고 있다며 자신만만해한다.\n하로기와 함께 지하 제철소를 통과해 블룸필드역에 잠입한 카지아는 주연 배우가 이미 등장했으니 곧 '재미있는 구경'이 시작될 거라고 말한다.",
+    ContentTC = "利誘收買卡諾的行動受挫後，卡嘉似乎信心十足，表示一切都在掌握之中。\n卡嘉帶著哈洛吉從地下鍛鐵廠潛入到百花車站中，按照她的說法，主演已經就位，好戲即將上演。",
+    TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n卡嘉带着哈洛吉从地下锻铁厂潜入到百花车站中，按照她的说法，主演已经就位，好戏即将上演。",
+    TextMapId = "Content_120801_05"
+  },
+  Content_120801_05a = {
+    ContentEN = [[
+Despite the setback in her attempt to bribe Carnot, Katya seems sure of herself and says she has everything under control.
+Katya sneaks into Bloomfield Station from the underground ironworks, bringing Halogi along. As she puts it, the star is in place and the show is about to begin.]],
+    ContentFR = "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nKatya et Halogi se sont infiltrés dans la Gare des Cent-Fleurs depuis les Installations de forge souterraines. Selon Katya, l’acteur principal est désormais en place et le spectacle peut commencer.",
+    ContentJP = "利益をちらつかせてカルノーを買収する試みは失敗した。それでもカーチャは自信満々で、すべて計算のうちだという。\n カーチャはハロギを連れて、地下の鍛鉄工場からフラワー駅へ潜入した。彼女によれば、主役はすでに揃い、間もなく幕が上がるという。",
+    ContentKR = "카르노를 돈으로 매수하는 데 실패했지만, 카지아는 모든 게 자기 뜻대로 돌아가고 있다며 자신만만해한다.\n하로기와 함께 지하 제철소를 통과해 블룸필드역에 잠입한 카지아는 주연 배우가 이미 등장했으니 곧 '재미있는 구경'이 시작될 거라고 말한다.",
+    ContentTC = "利誘收買卡諾的行動受挫後，卡嘉似乎信心十足，表示一切都在掌握之中。\n卡嘉帶著哈洛吉從地下鍛鐵廠潛入到百花車站中，按照她的說法，主演已經就位，好戲即將上演。",
+    TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n卡嘉带着哈洛吉从地下锻铁厂潜入到百花车站中，按照她的说法，主演已经就位，好戏即将上演。",
+    TextMapId = "Content_120801_05a"
+  },
+  Content_120801_05b = {
+    ContentEN = "Carnot comes into view, talking to an Imperial official in a luxurious room. Take a look inside.",
+    ContentFR = "Carnot est en vue. Il discute avec un fonctionnaire impérial dans une pièce luxueuse. Observez ce qui se passe à l’intérieur.",
+    ContentJP = "カルノーの姿が見えた。豪華な部屋で、帝国の官吏と話している。室内の様子をうかがおう。",
+    ContentKR = "카지아 일행은 호화로운 방에서 제국 관료와 이야기를 나누는 카르노를 발견한다.\n방 안의 상황을 살펴보자.",
+    ContentTC = "卡諾的身影出現在視線當中，他正在一間豪華的房間內與帝國官員交談。觀察一下室內情況吧。",
+    TextMapContent = "卡诺的身影出现在视线当中，他正在一间豪华的房间内与帝国官员交谈。观察一下室内情况吧。",
+    TextMapId = "Content_120801_05b"
+  },
+  Content_120801_05c = {
+    ContentEN = [[
+Carnot comes into view, talking to an Imperial official in a luxurious room.
+You're too far away to make out what they're saying. Sneak into the room and eavesdrop on their conversation.]],
+    ContentFR = "Carnot est en vue. Il discute avec un fonctionnaire impérial dans une pièce luxueuse.\nVous êtes trop loin pour entendre leur conversation. Infiltrez-vous dans la pièce et rapprochez-vous pour les écouter.",
+    ContentJP = "カルノーの姿が見えた。豪華な部屋で、帝国の官吏と話している。\n ここからでは遠すぎて、会話の内容が聞き取れない。部屋に忍び込んで盗み聞きしよう。",
+    ContentKR = "카지아 일행은 호화로운 방에서 제국 관료와 이야기를 나누는 카르노를 발견한다.\n하지만 거리가 너무 멀어 무슨 말을 하는지 들리지 않는다. 방 안으로 숨어들어 대화를 엿듣자.",
+    ContentTC = "卡諾的身影出現在視線當中，他正在一間豪華的房間內與帝國官員交談。\n現在隔著太遠距離，聽不清具體的交談內容。潛入房間偷聽吧。",
+    TextMapContent = "卡诺的身影出现在视线当中，他正在一间豪华的房间内与帝国官员交谈。\n现在隔着太远距离，听不清具体的交谈内容。潜入房间偷听吧。",
+    TextMapId = "Content_120801_05c"
+  },
+  Content_120801_05d = {
+    ContentEN = [[
+Inside the room, Katya and Halogi watch as the official suddenly turns on Carnot, seeking to steal his exoskeleton technology and ordering him killed to silence him.
+Defeat the soldiers here and protect Carnot.]],
+    ContentFR = "Dans la pièce, Katya et Halogi voient le fonctionnaire impérial se retourner soudainement contre Carnot : il tente de s’emparer de sa technologie avant d’ordonner son élimination.\nVainquez les soldats et protégez Carnot.",
+    ContentJP = "部屋の中で、官吏は態度を豹変させた。カルノーの技術を奪い、口を封じるよう命じる場面を、カーチャたちは目の当たりにする。\n ここの兵士を倒し、カルノーを守ろう。",
+    ContentKR = "방 안에서 카지아 일행이 지켜보는 가운데, 제국 관료는 갑자기 태도를 바꿔 카르노의 기술을 가로채려 들더니 입막음을 위해 그를 죽이라고까지 명령했다.\n방 안의 병사들을 물리치고 카르노를 보호하자.",
+    ContentTC = "在房間中，卡嘉二人目睹了官員當場翻臉，想要竊取卡諾的技術，並下令將其滅口的一幕。\n擊敗這裡的士兵，保護卡諾。",
+    TextMapContent = "在房间中，卡嘉二人目睹了官员当场翻脸，想要窃取卡诺的技术，并下令将其灭口的一幕。\n击败这里的士兵，保护卡诺。",
+    TextMapId = "Content_120801_05d"
+  },
+  Content_120801_05e = {
+    ContentEN = [[
+Inside the room, Katya and Halogi watch as the official suddenly turns on Carnot, seeking to steal his exoskeleton technology and ordering him killed to silence him. Fortunately, the pair intervene in time and drive off the soldiers sent to kill him.
+Carnot has lost heart. Talk to him again.]],
+    ContentFR = "Dans la pièce, Katya et Halogi ont vu le fonctionnaire impérial se retourner soudainement contre Carnot : il a tenté de s’emparer de sa technologie avant d’ordonner son élimination. Heureusement, tous deux sont intervenus à temps et ont repoussé les soldats venus le faire taire.\nAllez maintenant parler à Carnot, totalement désabusé.",
+    ContentJP = "部屋の中で、官吏は態度を豹変させた。カルノーの技術を奪い、口を封じるよう命じる場面を、カーチャたちは目の当たりにする。幸い、二人は間一髪で手を出し、口封じに来た兵士を撃退した。\n 今は、すっかり気落ちしたカルノーともう一度話そう。",
+    ContentKR = "방 안에서 카지아 일행이 지켜보는 가운데, 제국 관료는 갑자기 태도를 바꿔 카르노의 기술을 가로채려 들더니 입막음을 위해 그를 죽이라고까지 명령했다.\n이제, 실의에 빠진 카르노와 다시 이야기해 보자.",
+    ContentTC = "在房間中，卡嘉二人目睹了官員當場翻臉，想要竊取卡諾的技術，並下令將其滅口的一幕。好在二人及時出手，擊退了前來滅口的士兵。\n現在，和心灰意冷的卡諾重新聊聊吧。",
+    TextMapContent = "在房间中，卡嘉二人目睹了官员当场翻脸，想要窃取卡诺的技术，并下令将其灭口的一幕。好在二人及时出手，击退了前来灭口的士兵。\n现在，和心灰意冷的卡诺重新聊聊吧。",
+    TextMapId = "Content_120801_05e"
+  },
+  Content_120801_05f = {
+    ContentEN = [[
+Deeply disillusioned, Carnot has agreed to act as the Forsakens' inside man for the bombing. The dreams and convictions he once held seem to have vanished without a trace.
+Everything is going smoothly. Talk to Halogi again.]],
+    ContentFR = "Profondément ébranlé, Carnot accepte d’aider les Déchus et de servir de complice pour l’attentat. Ses anciens rêves et convictions semblent désormais avoir disparu.\nTout se déroule comme prévu. Retournez parler à Halogi.",
+    ContentJP = "大きな衝撃を受けたカルノーは、爆破計画の内通者としてフォーセイクン同盟に協力すると約束した。かつての夢も信念も、彼の中から消え失せてしまったようだ。\n すべては順調に進んでいる。ハロギともう一度話そう。",
+    ContentKR = "큰 충격을 받고 꿈과 신념마저 잃은 듯한 카르노는 결국 포세이큰 동맹이 계획한 폭발 사건에 내부 협력자로 가담하기로 했다.\n모든 일이 순조롭게 진행되고 있으니 하로기와 다시 이야기해 보자.",
+    ContentTC = "遭遇了重大打擊後，卡諾答應了協助神棄者同盟成為爆炸案的內應，曾經的夢想和堅持似乎已經從他身上煙消雲散。\n一切進展順利，再和哈洛吉聊聊吧。",
+    TextMapContent = "遭遇了重大打击后，卡诺答应了协助神弃者同盟成为爆炸案的内应，曾经的梦想和坚持似乎已经从他身上烟消云散。\n一切进展顺利，再和哈洛吉聊聊吧。",
+    TextMapId = "Content_120801_05f"
+  },
+  Content_120801_05g = {
+    ContentEN = "With everything settled, Katya says she's going to clear her head and take care of some personal business.",
+    ContentFR = "Tout est réglé. Katya dit vouloir prendre l’air et régler une affaire personnelle.",
+    ContentJP = "すべて片がついたところで、カーチャは気晴らしがてら、少し私用を済ませたいと言った。",
+    ContentKR = "일이 모두 마무리되자 카지아는 바람도 쐴 겸 개인적인 볼일을 보고 오겠다고 했다.",
+    ContentTC = "事情都已解決，卡嘉表示自己要散散心，處理一點個人私事。",
+    TextMapContent = "事情都已解决，卡嘉表示自己要散散心，处理一点个人私事。",
+    TextMapId = "Content_120801_05g"
+  },
+  Content_120801_06 = {
+    ContentEN = "Katya heads to the outskirts, where she finds Halogi waiting. Halogi has already worked out what lies behind her unusual behaviour today and taunts her about it. At this point, only a duel can decide who gets the final say.",
+    ContentFR = "Aux environs de la ville, Katya tombe sur Halogi, qui l’attendait. Celui-ci avait déjà remarqué son comportement inhabituel ce jour-là et ne manque pas de la provoquer. À ce stade, seul un duel pourra décider qui aura le dernier mot.",
+    ContentJP = "郊外へ向かったカーチャは、そこで待っていたハロギと出会う。彼は今日の彼女の様子がおかしいことを見抜いており、皮肉を浴びせた。こうなれば、どちらの言い分が通るか、決闘で決めるしかない。",
+    ContentKR = "교외로 간 카지아는 그곳에서 자신을 기다리던 하로기와 마주쳤다. 오늘 하루 카지아가 평소답지 않게 행동했다는 사실을 눈치챈 하로기는 그녀에게 빈정거리기 시작했다. 둘 중 누가 주도권을 쥘지, 이제는 결투로 결정하는 수밖에 없다.",
+    ContentTC = "前往郊外的卡嘉遇到了等候在此的哈洛吉。後者早已看穿她今天的反常，並出言譏諷。事到如今，只能用一場對決來證明誰更有話語權。",
+    TextMapContent = "前往郊外的卡嘉遇到了等候在此的哈洛吉。后者早已看穿她今天的反常，并出言讥讽。事到如今，只能用一场对决来证明谁更有话语权。",
+    TextMapId = "Content_120801_06"
+  },
+  Content_120801_07 = {
+    ContentEN = "Carry out an execution to eliminate the parasite.",
+    ContentFR = "Une exécution s’impose : débarrassez-vous de ce parasite.",
+    ContentJP = "処刑を執行し、害虫を排除する。",
+    ContentKR = "좀벌레를 처형해 없애 버리자.",
+    ContentTC = "執行一場處決，清除蛀蟲。",
+    TextMapContent = "执行一场处决，清除蛀虫。",
+    TextMapId = "Content_120801_07"
+  },
+  Content_120801_07a = {
+    ContentEN = "Carry out an execution to eliminate the parasite.",
+    ContentFR = "Une exécution s’impose : débarrassez-vous de ce parasite.",
+    ContentJP = "処刑を執行し、害虫を排除する。",
+    ContentKR = "좀벌레를 처형해 없애 버리자.",
+    ContentTC = "執行一場處決，清除蛀蟲。",
+    TextMapContent = "执行一场处决，清除蛀虫。",
+    TextMapId = "Content_120801_07a"
+  },
   Content_200101_1 = {
     ContentEN = "There's a familiar figure reminiscent of Snow outside Sanctuary.",
     ContentFR = "Une silhouette familière vous attend devant le Sanctuaire, elle ressemble étrangement à Snow.",
@@ -20506,7 +21211,7 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
   },
   Convert_ClearAll = {
     ContentEN = "Clear all",
-    ContentFR = "Tout effacer",
+    ContentFR = "Tout retirer",
     ContentJP = "すべてクリア",
     ContentKR = "모두 제거",
     ContentTC = "全部清除",
@@ -21034,6 +21739,87 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentTC = "一些匍地枝",
     TextMapContent = "一些匍地枝",
     TextMapId = "DROP_NAME_1020"
+  },
+  DROP_QUEST_12080101_ENTERSTATION = {
+    ContentEN = "Head to Bloomfield Station to gather information",
+    ContentFR = "Se rendre à la Gare des Cent-Fleurs pour se renseigner",
+    ContentJP = "フラワー駅へ情報を探りに行く",
+    ContentKR = "블룸필드역으로 가서 정보 알아보기",
+    ContentTC = "前往百花車站探聽訊息",
+    TextMapContent = "前往百花车站探听消息",
+    TextMapId = "DROP_QUEST_12080101_ENTERSTATION"
+  },
+  DROP_QUEST_12080102_XUNZHAOKanuo = {
+    ContentEN = "Find Carnot",
+    ContentFR = "Trouver Carnot",
+    ContentJP = "カルノーを探す",
+    ContentKR = "카르노 찾기",
+    ContentTC = "尋找卡諾",
+    TextMapContent = "寻找卡诺",
+    TextMapId = "DROP_QUEST_12080102_XUNZHAOKanuo"
+  },
+  DROP_QUEST_12080104_xunzhaoekanuo = {
+    ContentEN = "Sneak into the station",
+    ContentFR = "S’infiltrer dans la gare",
+    ContentJP = "駅に潜入する",
+    ContentKR = "역에 잠입하기",
+    ContentTC = "潛入車站",
+    TextMapContent = "潜入车站",
+    TextMapId = "DROP_QUEST_12080104_xunzhaoekanuo"
+  },
+  DROP_QUEST_12080105_xunzhaoekanuo02 = {
+    ContentEN = "Find Carnot",
+    ContentFR = "Trouver Carnot",
+    ContentJP = "カルノーを探す",
+    ContentKR = "카르노 찾기",
+    ContentTC = "尋找卡諾",
+    TextMapContent = "寻找卡诺",
+    TextMapId = "DROP_QUEST_12080105_xunzhaoekanuo02"
+  },
+  DROP_QUEST_12080106_Transform = {
+    ContentEN = "Move the barrier",
+    ContentFR = "Déplacer la barrière",
+    ContentJP = "柵を動かす",
+    ContentKR = "차단봉 옮기기",
+    ContentTC = "挪動圍欄",
+    TextMapContent = "挪动围栏",
+    TextMapId = "DROP_QUEST_12080106_Transform"
+  },
+  DROP_QUEST_12080106_observe = {
+    ContentEN = "See what's going on",
+    ContentFR = "Observer la situation",
+    ContentJP = "様子をうかがう",
+    ContentKR = "상황 살피기",
+    ContentTC = "觀察情況",
+    TextMapContent = "观察情况",
+    TextMapId = "DROP_QUEST_12080106_observe"
+  },
+  DROP_QUEST_12080107_Boss = {
+    ContentEN = "Defeat Halogi",
+    ContentFR = "Vaincre Halogi",
+    ContentJP = "ハロギを倒す",
+    ContentKR = "하로기 처치하기",
+    ContentTC = "擊敗哈洛吉",
+    TextMapContent = "击败哈洛吉",
+    TextMapId = "DROP_QUEST_12080107_Boss"
+  },
+  DROP_QUEST_12080108_Knock = {
+    ContentEN = "[Hold] Knock on the door",
+    ContentFR = "(Maintenir) Frapper à la porte",
+    ContentJP = "[長押し]ノックする",
+    ContentKR = "[길게 눌러] 문을 두드리기",
+    ContentTC = "[長按]敲門",
+    TextMapContent = "[长按]敲门",
+    TextMapId = "DROP_QUEST_12080108_Knock"
+  },
+  DROP_QUEST_12080108_Punish = {
+    ContentEN = "Board the train and punish the official",
+    ContentFR = "Monter à bord du train et punir le fonctionnaire",
+    ContentJP = "列車に乗り、官吏を懲らしめる",
+    ContentKR = "열차에 탑승해 관료 응징하기",
+    ContentTC = "登上列車，懲治官員",
+    TextMapContent = "登上列车，惩治官员",
+    TextMapId = "DROP_QUEST_12080108_Punish"
   },
   DROP_QUEST_200209D = {
     ContentEN = "Prescription",
@@ -23094,6 +23880,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     TextMapContent = "打靶试炼 I",
     TextMapId = "DUNGEON_NAME_80401"
   },
+  DUNGEON_NAME_8040101 = {
+    ContentEN = "Target Trial Ⅰ",
+    ContentFR = "Épreuve de tir I",
+    ContentJP = "射撃試練 I",
+    ContentKR = "사격 시련 Ⅰ",
+    ContentTC = "打靶試煉 I",
+    TextMapContent = "打靶试炼 I",
+    TextMapId = "DUNGEON_NAME_8040101"
+  },
   DUNGEON_NAME_80402 = {
     ContentEN = "Target Trial Ⅱ",
     ContentFR = "Épreuve de tir II",
@@ -23102,6 +23897,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentTC = "打靶試煉 Ⅱ",
     TextMapContent = "打靶试炼 II",
     TextMapId = "DUNGEON_NAME_80402"
+  },
+  DUNGEON_NAME_8040201 = {
+    ContentEN = "Target Trial Ⅱ",
+    ContentFR = "Épreuve de tir II",
+    ContentJP = "射撃試練 II",
+    ContentKR = "사격 시련 Ⅱ",
+    ContentTC = "打靶試煉 II",
+    TextMapContent = "打靶试炼 II",
+    TextMapId = "DUNGEON_NAME_8040201"
   },
   DUNGEON_NAME_80403 = {
     ContentEN = "Target Trial Ⅲ",
@@ -23112,6 +23916,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     TextMapContent = "打靶试炼 III",
     TextMapId = "DUNGEON_NAME_80403"
   },
+  DUNGEON_NAME_8040301 = {
+    ContentEN = "Target Trial Ⅲ",
+    ContentFR = "Épreuve de tir III",
+    ContentJP = "射撃試練 III",
+    ContentKR = "사격 시련 Ⅲ",
+    ContentTC = "打靶試煉 III",
+    TextMapContent = "打靶试炼 III",
+    TextMapId = "DUNGEON_NAME_8040301"
+  },
   DUNGEON_NAME_80404 = {
     ContentEN = "Target Trial IV",
     ContentFR = "Épreuve de tir IV",
@@ -23120,6 +23933,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentTC = "打靶試煉 IV",
     TextMapContent = "打靶试炼 IV",
     TextMapId = "DUNGEON_NAME_80404"
+  },
+  DUNGEON_NAME_8040401 = {
+    ContentEN = "Target Trial Ⅳ",
+    ContentFR = "Épreuve de tir IV",
+    ContentJP = "射撃試練 IV",
+    ContentKR = "사격 시련 Ⅳ",
+    ContentTC = "打靶試煉 IV",
+    TextMapContent = "打靶试炼 IV",
+    TextMapId = "DUNGEON_NAME_8040401"
   },
   DUNGEON_NAME_80501 = {
     ContentEN = "Shooting Mastery Ⅰ",
@@ -23238,6 +24060,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     TextMapContent = "掷铁球者 I",
     TextMapId = "DUNGEON_NAME_80801"
   },
+  DUNGEON_NAME_8080101 = {
+    ContentEN = "Ironball Pitcher Ⅰ",
+    ContentFR = "Lance-boulets I",
+    ContentJP = "アイアンスローI",
+    ContentKR = "포환 투척자 I",
+    ContentTC = "擲鐵球者 I",
+    TextMapContent = "掷铁球者 I",
+    TextMapId = "DUNGEON_NAME_8080101"
+  },
   DUNGEON_NAME_80802 = {
     ContentEN = "Ironball Pitcher Ⅱ",
     ContentFR = "Lance-boulets II",
@@ -23246,6 +24077,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentTC = "擲鐵球者 II",
     TextMapContent = "掷铁球者 II",
     TextMapId = "DUNGEON_NAME_80802"
+  },
+  DUNGEON_NAME_8080201 = {
+    ContentEN = "Ironball Pitcher Ⅱ",
+    ContentFR = "Lance-boulets II",
+    ContentJP = "アイアンスローII",
+    ContentKR = "포환 투척자 Ⅱ",
+    ContentTC = "擲鐵球者 II",
+    TextMapContent = "掷铁球者 II",
+    TextMapId = "DUNGEON_NAME_8080201"
   },
   DUNGEON_NAME_80803 = {
     ContentEN = "Ironball Pitcher Ⅲ",
@@ -23256,6 +24096,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     TextMapContent = "掷铁球者 III",
     TextMapId = "DUNGEON_NAME_80803"
   },
+  DUNGEON_NAME_8080301 = {
+    ContentEN = "Ironball Pitcher Ⅲ",
+    ContentFR = "Lance-boulets III",
+    ContentJP = "アイアンスローIII",
+    ContentKR = "포환 투척자 Ⅲ",
+    ContentTC = "擲鐵球者 III",
+    TextMapContent = "掷铁球者 III",
+    TextMapId = "DUNGEON_NAME_8080301"
+  },
   DUNGEON_NAME_80804 = {
     ContentEN = "Ironball Pitcher Ⅳ",
     ContentFR = "Lance-boulets IV",
@@ -23264,6 +24113,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentTC = "擲鐵球者 IV",
     TextMapContent = "掷铁球者 IV",
     TextMapId = "DUNGEON_NAME_80804"
+  },
+  DUNGEON_NAME_8080401 = {
+    ContentEN = "Ironball Pitcher Ⅳ",
+    ContentFR = "Lance-boulets IV",
+    ContentJP = "アイアンスローIV",
+    ContentKR = "포환 투척자 Ⅳ",
+    ContentTC = "擲鐵球者 IV",
+    TextMapContent = "掷铁球者 IV",
+    TextMapId = "DUNGEON_NAME_8080401"
   },
   DUNGEON_NAME_80901 = {
     ContentEN = "Quick Reaction: Ranged Attack Ⅰ",
@@ -23364,6 +24222,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     TextMapContent = "掩体射击 I",
     TextMapId = "DUNGEON_NAME_81201"
   },
+  DUNGEON_NAME_8120101 = {
+    ContentEN = "Shooting from Cover Ⅰ",
+    ContentFR = "Tir à couvert I",
+    ContentJP = "掩体射撃 I",
+    ContentKR = "엄폐물 사격 Ⅰ",
+    ContentTC = "掩體射擊 I",
+    TextMapContent = "掩体射击 I",
+    TextMapId = "DUNGEON_NAME_8120101"
+  },
   DUNGEON_NAME_81202 = {
     ContentEN = "Shooting from Cover Ⅱ",
     ContentFR = "Tir à couvert II",
@@ -23372,6 +24239,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentTC = "掩體射擊 II",
     TextMapContent = "掩体射击 II",
     TextMapId = "DUNGEON_NAME_81202"
+  },
+  DUNGEON_NAME_8120201 = {
+    ContentEN = "Shooting from Cover Ⅱ",
+    ContentFR = "Tir à couvert II",
+    ContentJP = "掩体射撃 II",
+    ContentKR = "엄폐물 사격 Ⅱ",
+    ContentTC = "掩體射擊 II",
+    TextMapContent = "掩体射击 II",
+    TextMapId = "DUNGEON_NAME_8120201"
   },
   DUNGEON_NAME_81203 = {
     ContentEN = "Shooting from Cover Ⅲ",
@@ -23382,6 +24258,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     TextMapContent = "掩体射击 III",
     TextMapId = "DUNGEON_NAME_81203"
   },
+  DUNGEON_NAME_8120301 = {
+    ContentEN = "Shooting from Cover Ⅲ",
+    ContentFR = "Tir à couvert III",
+    ContentJP = "掩体射撃 III",
+    ContentKR = "엄폐물 사격 Ⅲ",
+    ContentTC = "掩體射擊 III",
+    TextMapContent = "掩体射击 III",
+    TextMapId = "DUNGEON_NAME_8120301"
+  },
   DUNGEON_NAME_81204 = {
     ContentEN = "Shooting from Cover Ⅳ",
     ContentFR = "Tir à couvert IV",
@@ -23390,6 +24275,15 @@ Looking back on all that has happened, you have seen the changes in Huaxu with y
     ContentTC = "掩體射擊 IV",
     TextMapContent = "掩体射击 IV",
     TextMapId = "DUNGEON_NAME_81204"
+  },
+  DUNGEON_NAME_8120401 = {
+    ContentEN = "Shooting from Cover Ⅳ",
+    ContentFR = "Tir à couvert IV",
+    ContentJP = "掩体射撃 IV",
+    ContentKR = "엄폐물 사격 Ⅳ",
+    ContentTC = "掩體射擊 IV",
+    TextMapContent = "掩体射击 IV",
+    TextMapId = "DUNGEON_NAME_8120401"
   },
   DUNGEON_NAME_81301 = {
     ContentEN = "Crystal Thief Ⅰ",
@@ -32137,6 +33031,276 @@ Find Xiaoyao
     TextMapContent = "登上城墙",
     TextMapId = "Description_120706_2"
   },
+  Description_120801_01 = {
+    ContentEN = "Go to Mr Jack's Game",
+    ContentFR = "Se rendre au « Jeu de Monsieur Jack »",
+    ContentJP = "「ジャックのゲーム」へ向かう",
+    ContentKR = "'잭의 게임' 장소로 가기",
+    ContentTC = "前往「傑克的遊戲」",
+    TextMapContent = "前往“杰克的游戏”",
+    TextMapId = "Description_120801_01"
+  },
+  Description_120801_02 = {
+    ContentEN = "Head to Bloomfield Station and gather information",
+    ContentFR = "Se rendre à la Gare des Cent-Fleurs pour recueillir des informations",
+    ContentJP = "フラワー駅へ向かい、情報を集める",
+    ContentKR = "블룸필드역으로 가서 정보 수집하기",
+    ContentTC = "前往百花車站，收集資訊",
+    TextMapContent = "前往百花车站，收集信息",
+    TextMapId = "Description_120801_02"
+  },
+  Description_120801_02a = {
+    ContentEN = "Head to the security checkpoint",
+    ContentFR = "Se rendre au poste de contrôle",
+    ContentJP = "保安検査場へ向かう",
+    ContentKR = "보안 검색대로 가기",
+    ContentTC = "前往安檢處",
+    TextMapContent = "前往安检处",
+    TextMapId = "Description_120801_02a"
+  },
+  Description_120801_02b = {
+    ContentEN = "Gather information inside Bloomfield Station",
+    ContentFR = "Recueillir des informations dans la Gare des Cent-Fleurs",
+    ContentJP = "フラワー駅で情報を集める",
+    ContentKR = "블룸필드역에서 정보 수집하기",
+    ContentTC = "在百花車站內搜集資訊",
+    TextMapContent = "在百花车站内搜集信息",
+    TextMapId = "Description_120801_02b"
+  },
+  Description_120801_02c = {
+    ContentEN = "Sit behind the target",
+    ContentFR = "S’asseoir derrière la cible",
+    ContentJP = "目当ての人物の後ろに座る",
+    ContentKR = "목표 인물 뒤에 앉기",
+    ContentTC = "坐在目標人物身後",
+    TextMapContent = "坐在目标人物身后",
+    TextMapId = "Description_120801_02c"
+  },
+  Description_120801_02e = {
+    ContentEN = "Talk to Halogi",
+    ContentFR = "Parler à Halogi",
+    ContentJP = "ハロギと話す",
+    ContentKR = "하로기와 대화하기",
+    ContentTC = "與哈洛吉交談",
+    TextMapContent = "与哈洛吉交谈",
+    TextMapId = "Description_120801_02e"
+  },
+  Description_120801_02f = {
+    ContentEN = "Head to the ironworks and look for Carnot",
+    ContentFR = "Se rendre aux Installations de forge pour trouver Carnot",
+    ContentJP = "鍛鉄工場へ向かい、カルノーを探す",
+    ContentKR = "제철소로 가서 카르노 찾기",
+    ContentTC = "前往鍛鐵廠，尋找卡諾",
+    TextMapContent = "前往锻铁厂，寻找卡诺",
+    TextMapId = "Description_120801_02f"
+  },
+  Description_120801_02g = {
+    ContentEN = "Approach the target",
+    ContentFR = "Rejoindre la cible",
+    ContentJP = "目当ての人物のもとへ向かう",
+    ContentKR = "대상 인물에게 가기",
+    ContentTC = "前往目標人物身邊",
+    TextMapContent = "前往目标人物身边",
+    TextMapId = "Description_120801_02g"
+  },
+  Description_120801_03 = {
+    ContentEN = "Head to the ironworks and win Carnot over",
+    ContentFR = "Se rendre aux Installations de forge pour convaincre Carnot",
+    ContentJP = "鍛鉄工場へ向かい、カルノーを説得する",
+    ContentKR = "제철소로 가서 카르노 설득하기",
+    ContentTC = "前往鍛鐵廠，說服卡諾",
+    TextMapContent = "前往锻铁厂，说服卡诺",
+    TextMapId = "Description_120801_03"
+  },
+  Description_120801_03a = {
+    ContentEN = "Find Carnot",
+    ContentFR = "Trouver Carnot",
+    ContentJP = "カルノーを探す",
+    ContentKR = "카르노 찾기",
+    ContentTC = "尋找卡諾",
+    TextMapContent = "寻找卡诺",
+    TextMapId = "Description_120801_03a"
+  },
+  Description_120801_03b = {
+    ContentEN = "Talk to Halogi",
+    ContentFR = "Parler à Halogi",
+    ContentJP = "ハロギと話す",
+    ContentKR = "하로기와 대화하기",
+    ContentTC = "與哈洛吉交談",
+    TextMapContent = "与哈洛吉交谈",
+    TextMapId = "Description_120801_03b"
+  },
+  Description_120801_03c = {
+    ContentEN = "Talk to Carnot again",
+    ContentFR = "Parler de nouveau à Carnot",
+    ContentJP = "もう一度カルノーと話す",
+    ContentKR = "카르노와 다시 대화하기",
+    ContentTC = "再次與卡諾交談",
+    TextMapContent = "再次与卡诺交谈",
+    TextMapId = "Description_120801_03c"
+  },
+  Description_120801_03d = {
+    ContentEN = "Assemble the parts",
+    ContentFR = "Assembler les pièces",
+    ContentJP = "部品を組み立てる",
+    ContentKR = "부품 조립하기",
+    ContentTC = "組裝零件",
+    TextMapContent = "组装零件",
+    TextMapId = "Description_120801_03d"
+  },
+  Description_120801_03e = {
+    ContentEN = "You're making progress. Keep assembling the parts.",
+    ContentFR = "Poursuivre l’assemblage",
+    ContentJP = "手応えを得たところで、組み立てを続ける",
+    ContentKR = "모양 잡고 계속 조립하기",
+    ContentTC = "初具成效，繼續組裝",
+    TextMapContent = "初具成效，继续组装",
+    TextMapId = "Description_120801_03e"
+  },
+  Description_120801_03f = {
+    ContentEN = "Talk to Halogi",
+    ContentFR = "Parler à Halogi",
+    ContentJP = "ハロギと話す",
+    ContentKR = "하로기와 대화하기",
+    ContentTC = "與哈洛吉交談",
+    TextMapContent = "与哈洛吉交谈",
+    TextMapId = "Description_120801_03f"
+  },
+  Description_120801_04 = {
+    ContentEN = "Sneak into the station and enjoy the \"show\"",
+    ContentFR = "S’infiltrer dans la gare pour assister au « spectacle »",
+    ContentJP = "駅に潜入し、「見もの」を楽しむ",
+    ContentKR = "역에 잠입해 '재미있는 구경' 하기",
+    ContentTC = "潛入車站，看一場「好戲」",
+    TextMapContent = "潜入车站，看一场“好戏”",
+    TextMapId = "Description_120801_04"
+  },
+  Description_120801_04a = {
+    ContentEN = "Make your way through the underground ironworks",
+    ContentFR = "Traverser les sous-sols des Installations de forge",
+    ContentJP = "鍛鉄工場の地下を通り抜ける",
+    ContentKR = "제철소 지하 통과하기",
+    ContentTC = "穿越鍛鐵廠地下",
+    TextMapContent = "穿越锻铁厂地下",
+    TextMapId = "Description_120801_04a"
+  },
+  Description_120801_04b = {
+    ContentEN = "Defeat the guards",
+    ContentFR = "Vaincre les gardes",
+    ContentJP = "衛兵を倒す",
+    ContentKR = "경비병 처치하기",
+    ContentTC = "擊敗衛兵",
+    TextMapContent = "击败卫兵",
+    TextMapId = "Description_120801_04b"
+  },
+  Description_120801_04c = {
+    ContentEN = "Head to the top floor",
+    ContentFR = "Rejoindre le passage supérieur",
+    ContentJP = "最上階の通路へ向かう",
+    ContentKR = "꼭대기층 통로로 가기",
+    ContentTC = "前往頂層通道",
+    TextMapContent = "前往顶层通道",
+    TextMapId = "Description_120801_04c"
+  },
+  Description_120801_05 = {
+    ContentEN = "The \"show\" begins",
+    ContentFR = "Assister au début du « spectacle »",
+    ContentJP = "「見もの」の幕が上がる",
+    ContentKR = "'재미있는 구경'의 시작",
+    ContentTC = "「好戲」開演",
+    TextMapContent = "“好戏”开演",
+    TextMapId = "Description_120801_05"
+  },
+  Description_120801_05a = {
+    ContentEN = "Find Carnot",
+    ContentFR = "Trouver Carnot",
+    ContentJP = "カルノーを探す",
+    ContentKR = "카르노 찾기",
+    ContentTC = "尋找卡諾",
+    TextMapContent = "寻找卡诺",
+    TextMapId = "Description_120801_05a"
+  },
+  Description_120801_05b = {
+    ContentEN = "See what's going on",
+    ContentFR = "Observer la situation",
+    ContentJP = "様子をうかがう",
+    ContentKR = "상황 살피기",
+    ContentTC = "觀察情況",
+    TextMapContent = "观察情况",
+    TextMapId = "Description_120801_05b"
+  },
+  Description_120801_05c = {
+    ContentEN = "Sneak into the room and eavesdrop on their conversation from behind the bookcase",
+    ContentFR = "Se glisser derrière la bibliothèque et écouter leur conversation",
+    ContentJP = "部屋の本棚の裏に忍び込み、二人の話を盗み聞く",
+    ContentKR = "방 안 책장 뒤에 숨어 두 사람의 대화 엿듣기",
+    ContentTC = "潛入房間書櫃後，偷聽二人交談",
+    TextMapContent = "潜入房间书柜后，偷听二人交谈",
+    TextMapId = "Description_120801_05c"
+  },
+  Description_120801_05d = {
+    ContentEN = "Protect Carnot and defeat the soldiers",
+    ContentFR = "Protéger Carnot et vaincre les soldats",
+    ContentJP = "カルノーを守り、兵士を倒す",
+    ContentKR = "카르노를 보호하고 병사 처치하기",
+    ContentTC = "保護卡諾，擊敗士兵",
+    TextMapContent = "保护卡诺，击败士兵",
+    TextMapId = "Description_120801_05d"
+  },
+  Description_120801_05e = {
+    ContentEN = "Talk to Carnot",
+    ContentFR = "Parler à Carnot",
+    ContentJP = "カルノーと話す",
+    ContentKR = "카르노와 대화하기",
+    ContentTC = "與卡諾交談",
+    TextMapContent = "与卡诺交谈",
+    TextMapId = "Description_120801_05e"
+  },
+  Description_120801_05f = {
+    ContentEN = "Talk to Halogi",
+    ContentFR = "Parler à Halogi",
+    ContentJP = "ハロギと話す",
+    ContentKR = "하로기와 대화하기",
+    ContentTC = "與哈洛吉交談",
+    TextMapContent = "与哈洛吉交谈",
+    TextMapId = "Description_120801_05f"
+  },
+  Description_120801_05g = {
+    ContentEN = "Go to the outskirts",
+    ContentFR = "Se rendre aux environs de la ville",
+    ContentJP = "郊外へ向かう",
+    ContentKR = "교외로 가기",
+    ContentTC = "前往郊外",
+    TextMapContent = "前往郊外",
+    TextMapId = "Description_120801_05g"
+  },
+  Description_120801_06 = {
+    ContentEN = "Defeat Halogi",
+    ContentFR = "Vaincre Halogi",
+    ContentJP = "ハロギを倒す",
+    ContentKR = "하로기 처치하기",
+    ContentTC = "擊敗哈洛吉",
+    TextMapContent = "击败哈洛吉",
+    TextMapId = "Description_120801_06"
+  },
+  Description_120801_07 = {
+    ContentEN = "Execute the official",
+    ContentFR = "Exécuter le fonctionnaire",
+    ContentJP = "官吏を処刑する",
+    ContentKR = "관료 처형하기",
+    ContentTC = "處決官員",
+    TextMapContent = "处决官员",
+    TextMapId = "Description_120801_07"
+  },
+  Description_120801_07a = {
+    ContentEN = "Go to the first-class carriage",
+    ContentFR = "Se rendre au wagon noble",
+    ContentJP = "貴族車両へ向かう",
+    ContentKR = "귀족 객차로 가기",
+    ContentTC = "前往貴族車廂",
+    TextMapContent = "前往贵族车厢",
+    TextMapId = "Description_120801_07a"
+  },
   Description_200101_1 = {
     ContentEN = "There's a familiar figure outside Sanctuary...",
     ContentFR = "Une silhouette familière se tient à l’extérieur du Sanctuaire...",
@@ -39920,6 +41084,267 @@ Complete any Phoxhunter Commission
     TextMapContent = "永不下课",
     TextMapId = "DynQuest_Zhiyao_Title"
   },
+  EQUIP_150201_DESC = {
+    ContentEN = "Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by <H>Lady Nifle</>'s [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s.",
+    ContentFR = "Les effets de [Chasse lunaire] et [Éclipse solaire] déclenchés par [Lamentation entrelacée] de <H>Dame Nifle</> peuvent être renforcés par [Requiem de la Mer du Silence]. De plus, chaque déclenchement de [Lamentation entrelacée] a 60 % de chances d’augmenter de 1 le nombre d’utilisations possibles de [Chasse lunaire] ou [Éclipse solaire] pendant [Rite funéraire], et de prolonger [Rite funéraire] de 0,5 s.",
+    ContentJP = "<H>ニフル夫人</>の[百鳥の輪唱]で発動する[月食]と[日食]の効果が、ニヴルヘイムのレクイエムによって強化されるようになる。また、[百鳥の輪唱]が発動するたびに、60%の確率で[葬送]状態中の[月食]または[日食]の発動回数が1回増え、[葬送]の持続時間が0.5秒延長される。",
+    ContentKR = "<H>나이플 부인</>의 [뒤엉킨 울음]으로 발동하는 [달 사냥]과 [일식] 효과를 안개의 바다 진혼으로 강화할 수 있게 된다. 또한 [뒤엉킨 울음]이 발동할 때마다 60% 확률로 [장송] 상태에서 [달 사냥] 또는 [일식]을 시전할 수 있는 횟수가 1회 증가하고, [장송]의 지속 시간이 0.5초 연장된다.",
+    ContentTC = "<H>妮弗爾夫人</>[啼鳴交織]觸發的[月獵]和[日食]效果可以被霧海安魂提升，且每次觸發[啼鳴交織]有60%概率增加1次[送葬]狀態下釋放[月獵]或[日食]的次數並使[送葬]持續時間延長0.5s。",
+    TextMapContent = "<H>妮弗尔夫人</>[啼鸣交织]触发的[月猎]和[日食]效果可以被雾海安魂提升，且每次触发[啼鸣交织]有60%概率增加1次[送葬]状态下释放[月猎]或[日食]的次数并使[送葬]持续时间延长0.5s。",
+    TextMapId = "EQUIP_150201_DESC"
+  },
+  EQUIP_150202_DESC = {
+    ContentEN = "<H>Lady Nifle</> no longer switches to [Lunar Hunt] after casting [Solar Eclipse].",
+    ContentFR = "Après avoir utilisé [Éclipse solaire], <H>Dame Nifle</> ne passe plus à [Chasse lunaire].",
+    ContentJP = "<H>ニフル夫人</>が[日食]を発動しても、[月食]に切り替わらなくなる。",
+    ContentKR = "<H>나이플 부인</>이 [일식]을 시전한 후 [달 사냥]으로 전환되지 않는다.",
+    ContentTC = "<H>妮弗爾夫人</>釋放[日食]後不會切換至[月獵]。",
+    TextMapContent = "<H>妮弗尔夫人</>释放[日食]后不会切换至[月猎]。",
+    TextMapId = "EQUIP_150202_DESC"
+  },
+  EQUIP_150203_DESC = {
+    ContentEN = "<H>Lady Nifle</>'s [Lunar Hunt] deals #1 more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt].",
+    ContentFR = "Les dégâts de [Chasse lunaire] de <H>Dame Nifle</> augmentent de #1. Après avoir utilisé [Chasse lunaire], elle ne passe plus à [Éclipse solaire].",
+    ContentJP = "<H>ニフル夫人</>の[月食]のダメージが#1アップし、[月食]を発動しても[日食]に切り替わらなくなる。",
+    ContentKR = "<H>나이플 부인</>의 [달 사냥] 대미지가 #1 상승하며, [달 사냥]을 시전한 후 [일식]으로 전환되지 않는다.",
+    ContentTC = "<H>妮弗爾夫人</>[月獵]的傷害提升#1，且釋放[月獵]後不會切換至[日食]。",
+    TextMapContent = "<H>妮弗尔夫人</>[月猎]的伤害提升#1，且释放[月猎]后不会切换至[日食]。",
+    TextMapId = "EQUIP_150203_DESC"
+  },
+  EQUIP_150401_DESC = {
+    ContentEN = "<H>Su Yi</>'s [Soar] now lasts indefinitely. At 10 stacks, her Skill Speed increases by #1 and [Sword Aflash]'s ammo cost is set to 3 per attack.",
+    ContentFR = "La durée d’[Errance céleste] de <H>Su Yi</> devient permanente. À 10 cumuls, sa Vitesse de compétence augmente de #1 et chaque attaque de [Lame irisée] consomme désormais 3 munitions.",
+    ContentJP = "<H>スーイー</>の[漫遊]の持続時間が無制限になる。10スタックに達すると、自身のスキル速度が#1アップし、[虹色の剣]の攻撃1回あたりの弾薬消費量が3発になる。",
+    ContentKR = "<H>소을</>의 [유람]이 영구 지속된다. 10단계에 도달하면 자신이 스킬 속도 #1 상승 효과를 획득하며, [찬란한 검빛]의 공격당 탄약 소모량이 3발로 변경된다.",
+    ContentTC = "<H>蘇乙</>[遨遊]持續時間變為永續，達10層時，自身獲得技能速度提高#1效果，[劍如虹]每次攻擊消耗彈藥變為3枚。",
+    TextMapContent = "<H>苏乙</>[遨游]持续时间变为永续，达10层时,自身获得技能速度提高#1效果，[剑如虹]每次攻击消耗弹药变为3枚。",
+    TextMapId = "EQUIP_150401_DESC"
+  },
+  EQUIP_2030201_DESC = {
+    ContentEN = "<H>Firearm Feast</> consumes only 1 round of ammo per volley and gains a multiplicative damage bonus of [#1 × your Skill Intensity] (unaffected by other modifiers).",
+    ContentFR = "Chaque salve de <H>Banquet incandescent</> ne consomme qu’1 munition. Les dégâts infligés augmentent (bonus indépendant) selon le multiplicateur [#1 × valeur de Puissance de compétence].",
+    ContentJP = "<H>ガンズバンケット</>の射撃1回あたりの弾薬消費量が1発になる。さらに、与ダメージが独立してアップする。上昇倍率は[#1×自身のスキル威力のステータス値]となる。",
+    ContentKR = "<H>불꽃의 향연</>이 사격 1회당 탄환을 1발만 소모하며, 입히는 대미지가 독립적으로 상승한다. 상승 배율은 [#1×자신의 스킬 위력 속성치]이다.",
+    ContentTC = "<H>熾槍的花宴</>每輪射擊僅消耗1枚子彈，且造成的傷害提高（獨立），提高倍率為[#1×自身技能威力屬性值]。",
+    TextMapContent = "<H>炽枪的花宴</>每轮射击仅消耗1枚子弹，且造成的伤害提高（独立），提高倍率为[#1×自身技能威力属性值]。",
+    TextMapId = "EQUIP_2030201_DESC"
+  },
+  EQUIP_2040601_DESC = {
+    ContentEN = "The damage multiplier of <H>Jagged Growl</>'s projectiles increases by 120%. Multishot now increases the duration of the primary projectile instead of firing additional projectiles. Up to 3 primary projectiles can be active at once.",
+    ContentFR = "Le multiplicateur d’attaque des projectiles d’<H>Engrenage déchiqueté</> augmente de 120 %. Le Tir multiple ne génère plus de projectiles supplémentaires ; à la place, il prolonge la durée du projectile principal. Jusqu’à 3 projectiles principaux peuvent être présents simultanément.",
+    ContentJP = "<H>ジャギッドギア</>の弾の攻撃倍率が120%アップする。また、多重射撃では追加の破片を発射せず、代わりに主破片の持続時間が延長される。主破片は同時に最大3個まで存在できる。",
+    ContentKR = "<H>절단의 톱날</>의 탄환 공격 배율이 120% 상승한다. 또한 다중 사격이 추가 파편을 발사하는 대신 주 파편의 지속 시간을 늘리며, 주 파편은 동시에 최대 3개까지 존재할 수 있다.",
+    ContentTC = "<H>切割齒輪</>的子彈的攻擊倍率提升120%；且多重射擊不再額外發射彈片，轉而提升主彈片的持續時間，主彈片同時最多存在3枚。",
+    TextMapContent = "<H>切割齿轮</>的子弹的攻击倍率提升120%；且多重射击不再额外发射弹片，转而提升主弹片的持续时间，主弹片同时最多存在3枚。",
+    TextMapId = "EQUIP_2040601_DESC"
+  },
+  EQUIP_210101_DESC = {
+    ContentEN = "Each time <H>Rebecca</>'s [Aurelia Aurita] hits a target, it has a #1 chance to deal one additional instance of #2 Summon DMG to that target.",
+    ContentFR = "À chaque attaque d’[Aurelia] de <H>Rebecca</> qui touche, il y a #1 de chances d’infliger #2 de Dégâts d’invocation supplémentaires à la cible touchée.",
+    ContentJP = "<H>レベッカ</>の[クラゲ]の攻撃が命中するたびに、#1の確率でその対象に追加で#2の召喚物ダメージを1回与える。",
+    ContentKR = "<H>레베카</>의 [달의 해파리]가 공격을 명중시킬 때마다 #1 확률로 해당 대상에게 #2의 소환물 대미지를 1회 추가로 입힌다.",
+    ContentTC = "<H>麗蓓卡</>的[海月水母]每次攻擊命中時，有#1概率對本次命中的目標額外造成一次#2的召喚物傷害。",
+    TextMapContent = "<H>丽蓓卡</>的[海月水母]每次攻击命中时，有#1概率对本次命中的目标额外造成一次#2的召唤物伤害。",
+    TextMapId = "EQUIP_210101_DESC"
+  },
+  EQUIP_240101_DESC = {
+    ContentEN = "The Skill Intensity Increase granted by <H>Fushu</>'s [Nine-Needle Therapy] is no longer capped.",
+    ContentFR = "La limite du bonus de Puissance de compétence conféré par [Thérapie des neuf aiguilles] de <H>Fushu</> est supprimée.",
+    ContentJP = "<H>フーシュ</>の[九針擁護]によるスキル威力アップの上限が撤廃される。",
+    ContentKR = "<H>부소</>의 [아홉 침의 치료]가 제공하는 스킬 위력 상승 효과의 상한이 제거된다.",
+    ContentTC = "<H>扶疏</>[九針治未]提供的技能威力提高移除上限。",
+    TextMapContent = "<H>扶疏</>[九针治未]提供的技能威力提高移除上限。",
+    TextMapId = "EQUIP_240101_DESC"
+  },
+  EQUIP_240102_DESC = {
+    ContentEN = "When <H>Fushu</> casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, her PEN stats increase by #1 of her Skill Intensity.",
+    ContentFR = "Lorsque <H>Fushu</> utilise [Symbiose parfaite], [Thérapie des neuf aiguilles] n’est plus accordée aux autres alliés. À la place, Fushu obtient un bonus de Pénétration de tous les attributs égal à #1 de sa Puissance de compétence.",
+    ContentJP = "<H>フーシュ</>が[神の御座す形]を発動しても、他の味方に[九針擁護]を付加しなくなる。代わりに、自身のスキル威力の#1に相当する全属性貫通を獲得する。",
+    ContentKR = "<H>부소</>가 [혼신합일]을 시전해도 다른 팀원에게 [아홉 침의 치료]를 부여하지 않는다. 대신 자신의 스킬 위력의 #1에 해당하는 모든 속성 관통을 획득한다.",
+    ContentTC = "<H>扶疏</>釋放[形與神俱]不再為其他隊友附加[九針治未]，轉而獲得全屬性穿透，數值為自身技能威力的#1。",
+    TextMapContent = "<H>扶疏</>释放[形与神俱]不再为其他队友附加[九针治未]，转而获得全属性穿透，数值为自身技能威力的#1。",
+    TextMapId = "EQUIP_240102_DESC"
+  },
+  EQUIP_240103_DESC = {
+    ContentEN = "<H>Fushu</>'s Intron Lv. 6 effect changes to: While the ATK Speed Increase from [Holistic Harmony] is active, she gains #1 additional damage of each type: Hydro, Pyro, Anemo and Electro.",
+    ContentFR = "L’effet de l’Intron VI de <H>Fushu</> est modifié : tant que l’augmentation de Vitesse d’attaque de [Symbiose parfaite] est active, Fushu obtient #1 de Dégâts supplémentaires pour chacun des attributs Hydro, Pyro, Anémo et Électro.",
+    ContentJP = "<H>フーシュ</>の6thルートの効果が次のように変化する。[神の御座す形]の攻撃速度アップ効果の持続中、自身は水・火・風・雷の4属性の追加ダメージを、それぞれ#1獲得する。",
+    ContentKR = "<H>부소</>의 제6근원 효과가 다음과 같이 변경된다. [혼신합일]의 공격 속도 상승 효과가 지속되는 동안, 자신이 물, 불, 바람, 번개 속성의 추가 대미지를 각각 #1 획득한다.",
+    ContentTC = "<H>扶疏</>第六根源的效果修正為：[形與神俱]的攻擊速度提高效果持續期間，自身獲得水、火、風、雷四屬性追加傷害，每種#1。",
+    TextMapContent = "<H>扶疏</>第六根源的效果修正为：[形与神俱]的攻击速度提高效果持续期间，自身获得水、火、风、雷四属性追加伤害，每种#1。",
+    TextMapId = "EQUIP_240103_DESC"
+  },
+  EQUIP_310201_DESC = {
+    ContentEN = "<H>Hilda</>'s [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to #1 and damage multiplier to #2.",
+    ContentFR = "Le [Nettoyage thermique] de <H>Hilda</> ne commande plus aux [Crassinators] de tourner continuellement autour d’elle en projetant des [Rayons incinérateurs]. À la place, l’intervalle entre les tirs automatiques des [Crassinators] passe à #1 et leur multiplicateur de dégâts à #2.",
+    ContentJP = "<H>ヒルダ</>の[高温につきご注意を]を発動しても、[掃除機]が自身の周囲を回り続けながら[高温洗浄フレイム]を放たなくなる。代わりに、[掃除機]の自動射撃の間隔が#1、ダメージ倍率が#2になる。",
+    ContentKR = "<H>힐다</>의 [고온 청소]가 더 이상 [청소기]를 자신의 주위에서 계속 회전시키며 [고온 정화 화염]을 발사하도록 명령하지 않는다. 대신 [청소기]의 자동 사격 간격이 #1로, 대미지 배율이 #2로 변경된다.",
+    ContentTC = "<H>希爾妲</>的[高溫清掃]不再命令[清掃機]在自身周圍持續旋轉並發射[高溫祛污焰束]，轉而使[清掃機]自動射擊間隔變為#1，傷害倍率為#2。",
+    TextMapContent = "<H>希尔妲</>的[高温清扫]不再命令[清扫机]在自身周围持续旋转并发射[高温祛污焰束]，转而使[清扫机]自动射击间隔变为#1，伤害倍率为#2。",
+    TextMapId = "EQUIP_310201_DESC"
+  },
+  EQUIP_310202_DESC = {
+    ContentEN = "While <H>Hilda</>'s [Elegant Anger] is active, she deals #1 more damage, and her ranged weapon automatically reloads when its magazine is empty.",
+    ContentFR = "Pendant [Colère raffinée] de <H>Hilda</>, les dégâts infligés augmentent de #1 et l’arme à distance se recharge automatiquement lorsque son chargeur est vide.",
+    ContentJP = "<H>ヒルダ</>の[華麗なる怒り]の持続中、与ダメージが#1アップし、遠隔武器の弾倉が空になると自動で装填する。",
+    ContentKR = "<H>힐다</>의 [우아한 분노]가 지속되는 동안 입히는 대미지가 #1 상승하며, 원거리 무기의 탄창이 비면 자동으로 장전된다.",
+    ContentTC = "<H>希爾妲</>[優雅怒意]持續期間，造成的傷害提高#1，遠端武器彈夾清空時自動裝填。",
+    TextMapContent = "<H>希尔妲</>[优雅怒意]持续期间，造成的伤害提高#1，远程武器弹夹清空时自动装填。",
+    TextMapId = "EQUIP_310202_DESC"
+  },
+  EQUIP_320301_DESC = {
+    ContentEN = "<H>Katya</>'s [Ready, Aim, Meow!] no longer summons small [Kitty Cannons] or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by #1 in [Rapid Fire Mode], #2 in [Piercing Mode] and #3 in [Bombardment Mode].",
+    ContentFR = "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de #1, #2 et #3 par rapport à ceux des petites [Tourelles félines].",
+    ContentJP = "<H>カーチャ</>の[ネコ顔出撃！]の効果が変化する。小型の[ネコ顔タレット]を生成せず、強化効果も付与しなくなる。代わりに、カーチャ自身が[ネコ顔タレット]を操作して攻撃する。カーチャが操作する[速射モード]、[貫通モード]、[爆撃モード]のダメージ倍率は、小型の[ネコ顔タレット]の元の倍率に対して、それぞれ#1、#2、#3アップする。",
+    ContentKR = "<H>카지아</>의 [냐옹 출격!] 효과가 변경된다. 소형 [냐옹 포대]를 생성하지 않고 버프 효과도 제공하지 않으며, 대신 카지아가 직접 [냐옹 포대]를 조종하여 공격한다. 카지아가 조종하는 [속사 모드], [관통 모드], [폭격 모드]의 대미지 배율은 기존 소형 [냐옹 포대] 대비 각각 #1, #2, #3 상승한다.",
+    ContentTC = "<H>卡嘉</>的[貓貓頭出擊！]效果變化：不再生成小型[貓貓頭炮台]且不再提供增益效果，轉而使卡嘉自身操控[貓貓頭炮台]進行攻擊。卡嘉操控下的[速射模式]、[貫穿模式]、[轟炸模式]相對小型[貓貓頭炮台]原本傷害倍率分別提高#1、#2、#3。",
+    TextMapContent = "<H>卡嘉</>的[猫猫头出击！]效果变化：不再生成小型[猫猫头炮台]且不再提供增益效果，转而使卡嘉自身操控[猫猫头炮台]进行攻击。卡嘉操控下的[速射模式]、[贯穿模式]、[轰炸模式]相对小型[猫猫头炮台]原本伤害倍率分别提高#1、#2、#3。",
+    TextMapId = "EQUIP_320301_DESC"
+  },
+  EQUIP_320302_DESC = {
+    ContentEN = "<H>Katya</>'s [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds #1, it consumes #2 stacks of [Pyro Disruption] on its target, dealing one additional instance of #3 Pyro Overflow Damage to that target.",
+    ContentFR = "L’effet des [Tourelles félines] de <H>Katya</> est renforcé : lorsque l’[Inspiration destructrice] est supérieure à #1, les dégâts infligés par une [Tourelle féline] consomment #2 cumuls de [Désordre Pyro] sur la cible pour lui infliger #3 de Dégâts de Surabondance Pyro supplémentaires.",
+    ContentJP = "<H>カーチャ</>の[ネコ顔タレット]の効果が強化される。[破滅のインスピレーション]が#1を超えている場合、[ネコ顔タレット]がダメージを与えると、対象の[火属性の乱調]を#2スタック消費し、追加で#3の火属性チャージダメージを1回与える。",
+    ContentKR = "<H>카지아</>의 [냐옹 포대] 효과가 강화된다. [파멸의 영감]이 #1을 초과할 때 [냐옹 포대]가 대미지를 입히면, 대상의 [불 속성 혼돈] #2단계를 소모해 #3의 불 속성 오버차지 대미지를 1회 추가로 입힌다.",
+    ContentTC = "<H>卡嘉</>的[貓貓頭炮台]效果強化：[毀滅靈感]大於#1時，[貓貓頭炮台]造成傷害時，消耗目標#2層[火屬性紊亂]對其追加1次#3火屬性充盈傷害。",
+    TextMapContent = "<H>卡嘉</>的[猫猫头炮台]效果强化：[毁灭灵感]大于#1时，[猫猫头炮台]造成伤害时，消耗目标#2层[火属性紊乱]对其追加1次#3火属性充盈伤害。",
+    TextMapId = "EQUIP_320302_DESC"
+  },
+  EQUIP_PASSIVE_COMBOCRITCOMBO_DESC = {
+    ContentEN = "When a Normal Attack deals damage, that hit gains #1 CRIT Chance if your Combo Points are at their maximum, and has a #3 chance to deal double damage if your HP is above #2.",
+    ContentFR = "Lorsqu’une attaque normale inflige des dégâts, si vos points de Combo sont au maximum, cette attaque bénéficie de #1 de Taux CRIT supplémentaire ; si vos PV sont supérieurs à #2, il y a #3 de chances que ses dégâts soient doublés.",
+    ContentJP = "通常攻撃でダメージを与える際、コンボポイントが最大の場合、そのダメージのクリティカル率が追加で#1アップする。自身のHPが#2を超えている場合、#3の確率でそのダメージが2倍になる。",
+    ContentKR = "기본 공격으로 대미지를 입힐 때 콤보 포인트가 가득 차 있으면, 해당 대미지에 크리티컬 확률 #1이 추가로 적용된다. 자신의 HP가 #2를 초과하면 #3 확률로 해당 대미지가 2배가 된다.",
+    ContentTC = "普通攻擊造成傷害時，若連擊點數已滿，本次傷害額外附加#1暴擊率；若自身生命值高於#2，有#3概率使本次傷害翻倍。",
+    TextMapContent = "普通攻击造成伤害时，若连击点数已满，本次伤害额外附加#1暴击率；若自身生命值高于#2，有#3概率使本次伤害翻倍。",
+    TextMapId = "EQUIP_PASSIVE_COMBOCRITCOMBO_DESC"
+  },
+  EQUIP_PASSIVE_DARK_BONUS_DESC = {
+    ContentEN = "When an Umbro character deals Weapon DMG, they have a #1 chance to gain an Additional Damage stack of a random element for #3 seconds. Each stack grants #4 Additional Damage, with a maximum of {int}#2 stacks per element.",
+    ContentFR = "Lorsque les personnages Umbro infligent des DGT d’arme, ils ont #1 de chances d’obtenir 1 cumul de Dégâts supplémentaires d’un attribut aléatoire. Chaque cumul confère #4 de Dégâts supplémentaires pendant #3 s, jusqu’à {int}#2 cumuls par attribut.",
+    ContentJP = "闇属性キャラクターが武器ダメージを与えると、#1の確率でランダムな属性の追撃ダメージを1スタック獲得する。追撃ダメージは1スタックにつき#4、#3秒間持続する。各属性につき最大{int}#2スタックまで重ねがけできる。",
+    ContentKR = "어둠 속성 캐릭터가 무기 대미지를 입힐 때, #1 확률로 무작위 속성의 추가 대미지를 1단계 획득한다. 단계당 추가 대미지 #4, #3초 지속. 속성별 최대 {int}#2단계 중첩.",
+    ContentTC = "暗屬性角色造成武器傷害時，有#1概率獲得一層隨機屬性追傷，每層追傷#4，持續#3秒；每種屬性最多疊加{int}#2層。",
+    TextMapContent = "暗属性角色造成武器伤害时，有#1概率获得一层随机属性追伤，每层追伤#4，持续#3秒；每种属性最多叠加{int}#2层。",
+    TextMapId = "EQUIP_PASSIVE_DARK_BONUS_DESC"
+  },
+  EQUIP_PASSIVE_DODGE_MOVE_SPEED_DESC = {
+    ContentEN = "After you dodge, your Movement Speed increases by #1 for #2 seconds.",
+    ContentFR = "Après une esquive, la Vitesse de déplacement augmente de #1 pendant #2 s.",
+    ContentJP = "回避後、移動速度が#1アップする。#2秒間持続する。",
+    ContentKR = "회피 후, 이동 속도가 #1 상승한다. #2초 지속.",
+    ContentTC = "閃避後，移動速度提高#1，持續#2秒。",
+    TextMapContent = "闪避后，移动速度提高#1，持续#2秒。",
+    TextMapId = "EQUIP_PASSIVE_DODGE_MOVE_SPEED_DESC"
+  },
+  EQUIP_PASSIVE_FIRE_WEAKNESS_DESC = {
+    ContentEN = "When a Pyro character deals Skill DMG, they have a #1 chance to apply #2 Pyro Vulnerability to the target for #3 seconds.",
+    ContentFR = "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont #1 de chances d’appliquer #2 de Faiblesse Pyro à la cible pendant #3 s.",
+    ContentJP = "火属性キャラクターがスキルダメージを与えると、#1の確率で対象に#2の火耐性ダウンを付加する。#3秒間持続する。",
+    ContentKR = "불 속성 캐릭터가 스킬 대미지를 입힐 때, #1 확률로 대상에게 불 속성 취약을 #2 부여한다. #3초 지속.",
+    ContentTC = "火屬性角色造成技能傷害時，#1概率為目標附加#2火弱，持續#3秒。",
+    TextMapContent = "火属性角色造成技能伤害时，#1概率为目标附加#2火属性弱点（受到的火属性伤害提升），持续#3秒。",
+    TextMapId = "EQUIP_PASSIVE_FIRE_WEAKNESS_DESC"
+  },
+  EQUIP_PASSIVE_HEAL_PENETRATION_DESC = {
+    ContentEN = "When you heal a target, all their PEN stats increase by #1 for #2 seconds.",
+    ContentFR = "Lorsque vous prodiguez des soins, la cible obtient #1 de Pénétration de tous les attributs pendant #2 s.",
+    ContentJP = "HP回復効果を与えると、対象に#1の全属性貫通を付与する。#2秒間持続する。",
+    ContentKR = "치료 효과를 부여할 때, 대상이 모든 속성 관통 #1을 획득한다. #2초 지속.",
+    ContentTC = "造成治療效果時，使目標獲得#1全屬性穿透，持續#2秒。",
+    TextMapContent = "造成治疗效果时，使目标获得#1全属性穿透，持续#2秒。",
+    TextMapId = "EQUIP_PASSIVE_HEAL_PENETRATION_DESC"
+  },
+  EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC = {
+    ContentEN = "After a Helix Leap, the Damage Dealt by your next Plunging Attack is increased by #1.",
+    ContentFR = "Après un Bond Cyclonique, les dégâts de la prochaine Attaque plongeante augmentent de #1.",
+    ContentJP = "スピンジャンプ後、次の落下攻撃の与ダメージが#1アップする。",
+    ContentKR = "스파이럴 점프 후, 다음 낙하 공격으로 입히는 대미지가 #1 상승한다.",
+    ContentTC = "螺旋飛躍後，下一次下落攻擊造成的傷害提高#1。",
+    TextMapContent = "螺旋飞跃后，下一次下落攻击造成的伤害提高#1。",
+    TextMapId = "EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC"
+  },
+  EQUIP_PASSIVE_LIGHT_DISORDER_DESC = {
+    ContentEN = "When a Lumino character triggers Element Disruption, their Skill DMG increases by #1 for #2 seconds.",
+    ContentFR = "Lorsqu’un personnage Lumino déclenche un Désordre, ses Dégâts de compétence augmentent de #1 pendant #2 s.",
+    ContentJP = "光属性キャラクターが乱調を発動すると、スキル与ダメージが#1アップする。#2秒間持続する。",
+    ContentKR = "빛 속성 캐릭터가 혼돈을 발동한 후, 입히는 스킬 대미지가 #1 상승한다. #2초 지속.",
+    ContentTC = "光屬性角色觸發紊亂後，造成的技能傷害提高#1，持續#2秒。",
+    TextMapContent = "光属性角色触发紊乱后，造成的技能伤害提高#1，持续#2秒。",
+    TextMapId = "EQUIP_PASSIVE_LIGHT_DISORDER_DESC"
+  },
+  EQUIP_PASSIVE_SKILLEFFICIENCY_CONVERT_DESC = {
+    ContentEN = "When your Skill Efficiency exceeds #1, the excess is converted into a separate damage bonus at a rate of #2.",
+    ContentFR = "Lorsque l’Efficacité de compétence dépasse #1, l’excédent est converti en bonus de dégâts indépendant, avec un taux de conversion de #2.",
+    ContentJP = "スキル効率が#1を超えた場合、超過分を独立した与ダメージアップ効果に変換する。変換率は#2。",
+    ContentKR = "스킬 효율이 #1을 초과하면, 초과분을 독립적인 대미지 상승 효과로 전환한다. 전환 비율은 #2이다.",
+    ContentTC = "技能效益超過#1時，溢出部分轉化為獨立的傷害提高效果，轉化比例為#2。",
+    TextMapContent = "技能效益超过#1时，溢出部分转化为独立的伤害提高效果，转化比例为#2。",
+    TextMapId = "EQUIP_PASSIVE_SKILLEFFICIENCY_CONVERT_DESC"
+  },
+  EQUIP_PASSIVE_SKILLRANGE_CONVERT_DESC = {
+    ContentEN = "When your Skill Range exceeds #1, the excess is converted into a separate damage bonus at a rate of #2.",
+    ContentFR = "Lorsque la Portée de compétence dépasse #1, l’excédent est converti en bonus de dégâts indépendant, avec un taux de conversion de #2.",
+    ContentJP = "スキル範囲が#1を超えた場合、超過分を独立した与ダメージアップ効果に変換する。変換率は#2。",
+    ContentKR = "스킬 범위가 #1을 초과하면, 초과분을 독립적인 대미지 상승 효과로 전환한다. 전환 비율은 #2이다.",
+    ContentTC = "技能範圍超過#1時，溢出部分轉化為獨立的傷害提高效果，轉化比例為#2。",
+    TextMapContent = "技能范围超过#1时，溢出部分转化为独立的伤害提高效果，转化比例为#2。",
+    TextMapId = "EQUIP_PASSIVE_SKILLRANGE_CONVERT_DESC"
+  },
+  EQUIP_PASSIVE_SKILLSUSTAIN_CONVERT_DESC = {
+    ContentEN = "When your Skill Duration exceeds #1, the excess is converted into a separate damage bonus at a rate of #2.",
+    ContentFR = "Lorsque la Durée de compétence dépasse #1, l’excédent est converti en bonus de dégâts indépendant, avec un taux de conversion de #2.",
+    ContentJP = "スキル耐久が#1を超えた場合、超過分を独立した与ダメージアップ効果に変換する。変換率は#2。",
+    ContentKR = "스킬 지속이 #1을 초과하면, 초과분을 독립적인 대미지 상승 효과로 전환한다. 전환 비율은 #2이다.",
+    ContentTC = "技能耐久超過#1時，溢出部分轉化為獨立的傷害提高效果，轉化比例為#2。",
+    TextMapContent = "技能耐久超过#1时，溢出部分转化为独立的伤害提高效果，转化比例为#2。",
+    TextMapId = "EQUIP_PASSIVE_SKILLSUSTAIN_CONVERT_DESC"
+  },
+  EQUIP_PASSIVE_SPCONSUME_AMMODROP_DESC = {
+    ContentEN = "For every #1 Sanity you consume, 1 Ammo Supply Chest drops near you.",
+    ContentFR = "Chaque fois que vous avez consommé un total de #1 de Lucidité, 1 Caisse de munitions apparaît à proximité.",
+    ContentJP = "SPの累計消費量が#1に達するごとに、自身の周囲に弾薬パックを1個ドロップする。",
+    ContentKR = "정신력을 누적 #1 소모할 때마다 자신의 근처에 탄약 보급 상자 1개를 드롭한다.",
+    ContentTC = "每累計消耗#1點神智，在自身附近掉落1個彈藥包。",
+    TextMapContent = "每累计消耗#1点神智，在自身附近掉落1个弹药包。",
+    TextMapId = "EQUIP_PASSIVE_SPCONSUME_AMMODROP_DESC"
+  },
+  EQUIP_PASSIVE_THUNDER_REPEAT_DESC = {
+    ContentEN = "When an Electro character deals Skill DMG, they have a #1 chance to deal that damage again.",
+    ContentFR = "Lorsque les personnages Électro infligent des Dégâts de compétence, ils ont #1 de chances de répéter ces dégâts.",
+    ContentJP = "雷属性キャラクターがスキルダメージを与えると、#1の確率でそのダメージがもう一度発生する。",
+    ContentKR = "번개 속성 캐릭터가 스킬 대미지를 입힐 때, #1 확률로 해당 대미지가 한 번 더 발생한다.",
+    ContentTC = "雷屬性角色造成技能傷害時，#1概率重複此次傷害。",
+    TextMapContent = "雷属性角色造成技能伤害时，#1概率重复此次伤害。",
+    TextMapId = "EQUIP_PASSIVE_THUNDER_REPEAT_DESC"
+  },
+  EQUIP_PASSIVE_ULTIMATE_MORALE_DESC = {
+    ContentEN = "After you cast your Ultimate Skill, your allies gain #1 Morale for #2 seconds.",
+    ContentFR = "Après avoir utilisé une Compétence ultime, les autres alliés obtiennent #1 de Vigueur pendant #2 s.",
+    ContentJP = "必殺技発動後、他の味方に#1の高揚を付与する。#2秒間持続する。",
+    ContentKR = "종결 스킬 시전 후, 다른 팀원에게 격양 #1을 부여한다. #2초 지속.",
+    ContentTC = "釋放終結技後，使其他隊友獲得#1昂揚，持續#2秒。",
+    TextMapContent = "释放终结技后，使其他队友获得#1昂扬和#3技能速度，持续时间无限。",
+    TextMapId = "EQUIP_PASSIVE_ULTIMATE_MORALE_DESC"
+  },
+  EQUIP_PASSIVE_WATER_IGNORE_DEF_DESC = {
+    ContentEN = "A Hydro character's Summons ignore #1 of the target's DEF when dealing damage.",
+    ContentFR = "Lorsque les invocations des personnages Hydro infligent des dégâts, elles ignorent #1 de la DÉF de la cible.",
+    ContentJP = "水属性キャラクターの召喚ユニットがダメージを与える際、対象の防御を#1無視する。",
+    ContentKR = "물 속성 캐릭터의 소환물이 대미지를 입힐 때, 대상의 방어력 #1을 무시한다.",
+    ContentTC = "水屬性角色的召喚物造成傷害時，無視目標#1防禦。",
+    TextMapContent = "水属性角色的召唤物造成伤害时，无视目标#1防御。",
+    TextMapId = "EQUIP_PASSIVE_WATER_IGNORE_DEF_DESC"
+  },
+  EQUIP_PASSIVE_WIND_OVERLOAD_DESC = {
+    ContentEN = "Anemo characters gain a Weapon DMG bonus equal to #1 of their Overflow Intensity in excess of 100%.",
+    ContentFR = "Les DGT d’arme des personnages Anémo augmentent d’une valeur correspondant à #1 de la portion de Puissance de Surabondance dépassant 100 %.",
+    ContentJP = "風属性キャラクターの武器与ダメージがアップする。上昇値は、チャージ威力の100%を超える部分の#1となる。",
+    ContentKR = "바람 속성 캐릭터가 입히는 무기 대미지가 상승하며, 상승 수치는 오버차지 위력이 100%를 초과한 부분의 #1이다.",
+    ContentTC = "風屬性角色造成的武器傷害提高，數值為充盈威力超過100%部分的#1。",
+    TextMapContent = "风属性角色造成的武器伤害提高，数值为充盈威力超过100%部分的#1。",
+    TextMapId = "EQUIP_PASSIVE_WIND_OVERLOAD_DESC"
+  },
   EX02_observepatten_caihai = {
     ContentEN = "Airship Wreckage",
     ContentFR = "Épave de dirigeable",
@@ -40594,6 +42019,24 @@ Complete any Phoxhunter Commission
     TextMapContent = "蕾伊",
     TextMapId = "EntryTitle_201037"
   },
+  EntryTitle_201038 = {
+    ContentEN = "Clara",
+    ContentFR = "Clara",
+    ContentJP = "クララ",
+    ContentKR = "클라라",
+    ContentTC = "克拉拉",
+    TextMapContent = "克拉拉",
+    TextMapId = "EntryTitle_201038"
+  },
+  EntryTitle_201039 = {
+    ContentEN = "Carnot",
+    ContentFR = "Carnot",
+    ContentJP = "カルノー",
+    ContentKR = "카르노",
+    ContentTC = "卡諾",
+    TextMapContent = "卡诺",
+    TextMapId = "EntryTitle_201039"
+  },
   EntryTitle_203001 = {
     ContentEN = "Zhiliu",
     ContentFR = "Zhiliu",
@@ -41223,6 +42666,15 @@ Complete any Phoxhunter Commission
     ContentTC = "列車主炮",
     TextMapContent = "列车主炮",
     TextMapId = "EntryTitle_403014"
+  },
+  EntryTitle_403015 = {
+    ContentEN = "Mining Exoskeleton",
+    ContentFR = "Exosquelette minier",
+    ContentJP = "外骨格採掘装置",
+    ContentKR = "외골격 채굴 장치",
+    ContentTC = "外骨骼採礦裝置",
+    TextMapContent = "外骨骼采矿装置",
+    TextMapId = "EntryTitle_403015"
   },
   EntryTitle_404001 = {
     ContentEN = "Magic Flute",
@@ -41989,6 +43441,15 @@ Complete any Phoxhunter Commission
     TextMapContent = "行于破晓",
     TextMapId = "EntryTitle_409010"
   },
+  EntryTitle_409011 = {
+    ContentEN = "Where the Whistle Calls",
+    ContentFR = "Pour qui retentit le sifflet ?",
+    ContentJP = "汽笛は誰のために鳴る",
+    ContentKR = "누구를 위하여 기적은 울리나",
+    ContentTC = "汽笛為誰而鳴",
+    TextMapContent = "汽笛为谁而鸣",
+    TextMapId = "EntryTitle_409011"
+  },
   EpisodeName_100301 = {
     ContentEN = "From the Depths of Night",
     ContentFR = "Depuis les profondeurs de la nuit",
@@ -42608,6 +44069,15 @@ Complete any Phoxhunter Commission
     ContentTC = "夜鶯飛往彩色的夢",
     TextMapContent = "夜莺飞往彩色的梦",
     TextMapId = "Episode_Feina"
+  },
+  Episode_Kajia = {
+    ContentEN = "Where the Whistle Calls",
+    ContentFR = "Pour qui retentit le sifflet ?",
+    ContentJP = "汽笛は誰のために鳴る",
+    ContentKR = "누구를 위하여 기적은 울리나",
+    ContentTC = "汽笛為誰而鳴",
+    TextMapContent = "汽笛为谁而鸣",
+    TextMapId = "Episode_Kajia"
   },
   Episode_Region_EX02_AEKNS = {
     ContentEN = "Mount Arcano",
@@ -43230,6 +44700,15 @@ Complete any Phoxhunter Commission
     TextMapContent = "行于破晓",
     TextMapId = "EventVersionName_170"
   },
+  EventVersionName_180 = {
+    ContentEN = "Where the Whistle Calls",
+    ContentFR = "Pour qui retentit le sifflet ?",
+    ContentJP = "汽笛は誰のために鳴る",
+    ContentKR = "누구를 위하여 기적은 울리나",
+    ContentTC = "汽笛為誰而鳴",
+    TextMapContent = "汽笛为谁而鸣",
+    TextMapId = "EventVersionName_180"
+  },
   Event_102001_Quest01_Tips = {
     ContentEN = "Progress through the main story to complete this chapter's quests",
     ContentFR = "Progressez dans l’histoire principale pour accomplir les quêtes de ce chapitre",
@@ -43337,6 +44816,15 @@ Complete any Phoxhunter Commission
     ContentTC = "行於破曉",
     TextMapContent = "行于破晓",
     TextMapId = "Event_102005_QuestName1"
+  },
+  Event_102007_QuestName = {
+    ContentEN = "For Whom It Calls",
+    ContentFR = "Pour qui retentit-il ?",
+    ContentJP = "誰がために鳴る",
+    ContentKR = "누구를 위하여 울리나",
+    ContentTC = "為誰而鳴",
+    TextMapContent = "为谁而鸣",
+    TextMapId = "Event_102007_QuestName"
   },
   Event_10301801_Title01 = {
     ContentEN = "Unlock <H>10</> transformations",
@@ -43593,6 +45081,24 @@ Log in on 5 different days during the event to claim rewards.]],
     TextMapContent = "活动期间签到5日领取赠礼",
     TextMapId = "Event_Des_101021"
   },
+  Event_Des_101022 = {
+    ContentEN = "Log in for 7 days to claim rewards",
+    ContentFR = "Connectez-vous pendant 7 jours pour recevoir des récompenses",
+    ContentJP = "イベント期間中、7日間ログインしてプレゼントを受け取ろう",
+    ContentKR = "이벤트 기간 중 7일 출석 시 선물 지급",
+    ContentTC = "活動期間簽到7日領取贈禮",
+    TextMapContent = "活动期间签到7日领取赠礼",
+    TextMapId = "Event_Des_101022"
+  },
+  Event_Des_101023 = {
+    ContentEN = "Log in for 5 days to claim rewards",
+    ContentFR = "Connectez-vous pendant 5 jours durant l’événement pour obtenir les récompenses",
+    ContentJP = "イベント期間中、5日間ログインしてプレゼントを受け取る",
+    ContentKR = "이벤트 기간 5일 출석 시 선물 수령",
+    ContentTC = "活動期間簽到5日領取贈禮",
+    TextMapContent = "活动期间签到5日领取赠礼",
+    TextMapId = "Event_Des_101023"
+  },
   Event_Des_102001 = {
     ContentEN = "Huaxu — a tranquil land wreathed in incense.\nYou arrive by invitation, awaiting the vision Zhiliu has promised to paint: a scene both timeless and unseen.",
     ContentFR = "Huaxu, terre paisible où flotte un parfum d’encens.\nVous y êtes {性别:convié|conviée}, attendant que Zhiliu vous dévoile un paysage éthéré, à la fois immémorial et jamais vu.",
@@ -43646,6 +45152,26 @@ She knocks on doors, bringing warmth to those within.]],
     ContentTC = "熄滅的燈塔下，冰湖城的風依舊熟悉而冷冽。\n少女叩響一扇扇門扉，為人們帶來暖意。",
     TextMapContent = "熄灭的灯塔下，冰湖城的风依旧熟悉而冷冽。\n少女叩响一扇扇门扉，为人们带来暖意。",
     TextMapId = "Event_Des_102005"
+  },
+  Event_Des_102006 = {
+    ContentEN = [[
+Collect Transcendence Gear in this brand-new event mode to expand your squad's build options.
+*Transcendence Gear effects only apply in this event mode. All Transcendence Gear will disappear when the event ends.]],
+    ContentFR = "Dans ce tout nouveau mode, collectez de l’équipement de transcendance pour diversifier les configurations de votre escouade de Chasseurs de Phoxène.\n*L’équipement de transcendance n’est actif que dans ce mode et disparaîtra à la fin de l’événement.",
+    ContentJP = "新たなイベントコンテンツで昇華装備を集め、月狩り人チームのビルドを充実させよう。\n *昇華装備は今回のイベントコンテンツ内でのみ有効です。イベント終了後、すべての昇華装備は消失します。",
+    ContentKR = "새롭게 펼쳐지는 이벤트 콘텐츠에서 승화 장비를 모아 월석 사냥꾼 파티의 빌드를 더욱 다양하게 구성해 보세요!\n*승화 장비는 이번 이벤트 콘텐츠에서만 적용되며, 이벤트가 종료되면 모두 사라집니다.",
+    ContentTC = "在全新的活動玩法中，收集升華裝備，豐富狩月人小隊的構築吧。\n*升華裝備僅在當前活動玩法中生效，活動結束後所有升華裝備將會消失。",
+    TextMapContent = "在全新的活动玩法中，收集升华装备，丰富狩月人小队的构筑吧。\n*升华装备仅在当前活动玩法中生效，活动结束后所有升华装备将会消失。",
+    TextMapId = "Event_Des_102006"
+  },
+  Event_Des_102007 = {
+    ContentEN = "How grand Bloomfield Station is, its shadow vast enough to conceal countless schemes and sorrows — just like the Empire itself.",
+    ContentFR = "La Gare des Cent-Fleurs est si majestueuse, si imposante, que son ombre suffirait à recouvrir d’innombrables complots et chagrins — à l’image de l’Empire tout entier.",
+    ContentJP = "フラワー駅はなんと壮大で高くそびえていることか。その影は、数えきれない陰謀と悲哀を覆い隠せるほど大きい。まるで帝国そのもののように。",
+    ContentKR = "블룸필드역은 얼마나 거대하고 웅장한가. 그 거대한 돔이 드리운 그림자만으로도 헤아릴 수 없는 음모와 비탄을 모조리 집어삼킬 만큼. 마치 이 제국 전체가 그렇듯.",
+    ContentTC = "百花車站是多麼宏偉與高大，大到讓它的陰影，足夠覆蓋無以計數的陰謀與悲哀，就像整個帝國一樣。",
+    TextMapContent = "百花车站是多么宏伟与高大，大到让它的阴影，足够覆盖无以计数的阴谋与悲哀，就像整个帝国一样。",
+    TextMapId = "Event_Des_102007"
   },
   Event_Des_103001 = {
     ContentEN = "Allow me to lead you onto the endless pathways of time.",
@@ -44184,7 +45710,7 @@ Grand Master]],
   },
   Event_FreeAppearance2_GetCoinDes = {
     ContentEN = "Quests refresh daily, and rewards are claimed automatically upon completion",
-    ContentFR = "Les missions sont réinitialisées chaque jour.\nLes récompenses sont obtenues automatiquement une fois les missions accomplies.",
+    ContentFR = "Les tâches sont réinitialisées chaque jour.\nLes récompenses sont obtenues automatiquement une fois les tâches accomplies.",
     ContentJP = "クエストは毎日更新されます。クエストをクリアすると報酬を自動で獲得できます。",
     ContentKR = "퀘스트는 매일 리셋되며, 퀘스트 완료 후 보상은 자동으로 수령됩니다.",
     ContentTC = "任務每日刷新，完成任務後自動領取獎勵",
@@ -45319,7 +46845,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   },
   Event_TargetDes_10200501 = {
     ContentEN = "Complete Phase I of the event quest [Towards the Dawn]",
-    ContentFR = "Terminer la phase 1 de la quête d’événement « En marche vers l’aube »",
+    ContentFR = "Terminer la phase 1 de la quête d’événement\n« En marche vers l’aube »",
     ContentJP = "イベントクエスト「暁を歩む」第一段階をクリアする",
     ContentKR = "이벤트 퀘스트 '여명 속으로' 1단계 완료",
     ContentTC = "完成活動任務「行於破曉」階段一",
@@ -45328,7 +46854,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   },
   Event_TargetDes_10200502 = {
     ContentEN = "Complete Phase Ⅱ of the event quest [Towards the Dawn]",
-    ContentFR = "Terminer la phase 2 de la quête d’événement « En marche vers l’aube »",
+    ContentFR = "Terminer la phase 2 de la quête d’événement\n« En marche vers l’aube »",
     ContentJP = "イベントクエスト「暁を歩む」第二段階をクリアする",
     ContentKR = "이벤트 퀘스트 '여명 속으로' 2단계 완료",
     ContentTC = "完成活動任務「行於破曉」階段二",
@@ -45337,7 +46863,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   },
   Event_TargetDes_10200503 = {
     ContentEN = "Complete Phase Ⅲ of the event quest [Towards the Dawn]",
-    ContentFR = "Terminer la phase 3 de la quête d’événement « En marche vers l’aube »",
+    ContentFR = "Terminer la phase 3 de la quête d’événement\n« En marche vers l’aube »",
     ContentJP = "イベントクエスト「暁を歩む」第三段階をクリアする",
     ContentKR = "이벤트 퀘스트 '여명 속으로' 3단계 완료",
     ContentTC = "完成活動任務「行於破曉」階段三",
@@ -45346,7 +46872,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   },
   Event_TargetDes_10200504 = {
     ContentEN = "Complete Phase Ⅳ of the event quest [Towards the Dawn]",
-    ContentFR = "Terminer la phase 4 de la quête d’événement « En marche vers l’aube »",
+    ContentFR = "Terminer la phase 4 de la quête d’événement\n« En marche vers l’aube »",
     ContentJP = "イベントクエスト「暁を歩む」第四段階をクリアする",
     ContentKR = "이벤트 퀘스트 '여명 속으로' 4단계 완료",
     ContentTC = "完成活動任務「行於破曉」階段四",
@@ -45355,7 +46881,7 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   },
   Event_TargetDes_10200505 = {
     ContentEN = "Complete Phase Ⅴ of the event quest [Towards the Dawn]",
-    ContentFR = "Terminer la phase 5 de la quête d’événement « En marche vers l’aube »",
+    ContentFR = "Terminer la phase 5 de la quête d’événement\n« En marche vers l’aube »",
     ContentJP = "イベントクエスト「暁を歩む」第五段階をクリアする",
     ContentKR = "이벤트 퀘스트 '여명 속으로' 5단계 완료",
     ContentTC = "完成活動任務「行於破曉」階段五",
@@ -45364,12 +46890,48 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
   },
   Event_TargetDes_10200506 = {
     ContentEN = "Complete Phase Ⅵ of the event quest [Towards the Dawn]",
-    ContentFR = "Terminer la phase 6 de la quête d’événement « En marche vers l’aube »",
+    ContentFR = "Terminer la phase 6 de la quête d’événement\n« En marche vers l’aube »",
     ContentJP = "イベントクエスト「暁を歩む」第六段階をクリアする",
     ContentKR = "이벤트 퀘스트 '여명 속으로' 6단계 완료",
     ContentTC = "完成活動任務「行於破曉」階段六",
     TextMapContent = "完成活动任务“行于破晓”阶段六",
     TextMapId = "Event_TargetDes_10200506"
+  },
+  Event_TargetDes_10200701 = {
+    ContentEN = "Complete Phase Ⅰ of the event quest \"Where the Whistle Calls\"",
+    ContentFR = "Terminer la phase 1 de la quête d’événement\n« Pour qui retentit le sifflet ? »",
+    ContentJP = "イベントクエスト「汽笛は誰のために鳴る」の第一段階をクリア",
+    ContentKR = "이벤트 퀘스트 '누구를 위하여 기적은 울리나' 1단계 완료",
+    ContentTC = "完成活動任務「汽笛為誰而鳴」階段一",
+    TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段一",
+    TextMapId = "Event_TargetDes_10200701"
+  },
+  Event_TargetDes_10200702 = {
+    ContentEN = "Complete Phase Ⅱ of the event quest \"Where the Whistle Calls\"",
+    ContentFR = "Terminer la phase 2 de la quête d’événement\n« Pour qui retentit le sifflet ? »",
+    ContentJP = "イベントクエスト「汽笛は誰のために鳴る」の第二段階をクリア",
+    ContentKR = "이벤트 퀘스트 '누구를 위하여 기적은 울리나' 2단계 완료",
+    ContentTC = "完成活動任務「汽笛為誰而鳴」階段二",
+    TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段二",
+    TextMapId = "Event_TargetDes_10200702"
+  },
+  Event_TargetDes_10200703 = {
+    ContentEN = "Complete Phase Ⅲ of the event quest \"Where the Whistle Calls\"",
+    ContentFR = "Terminer la phase 3 de la quête d’événement\n« Pour qui retentit le sifflet ? »",
+    ContentJP = "イベントクエスト「汽笛は誰のために鳴る」の第三段階をクリア",
+    ContentKR = "이벤트 퀘스트 '누구를 위하여 기적은 울리나' 3단계 완료",
+    ContentTC = "完成活動任務「汽笛為誰而鳴」階段三",
+    TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段三",
+    TextMapId = "Event_TargetDes_10200703"
+  },
+  Event_TargetDes_10200704 = {
+    ContentEN = "Complete Phase Ⅳ of the event quest \"Where the Whistle Calls\"",
+    ContentFR = "Terminer la phase 4 de la quête d’événement\n« Pour qui retentit le sifflet ? »",
+    ContentJP = "イベントクエスト「汽笛は誰のために鳴る」の第四段階をクリア",
+    ContentKR = "이벤트 퀘스트 '누구를 위하여 기적은 울리나' 4단계 완료",
+    ContentTC = "完成活動任務「汽笛為誰而鳴」階段四",
+    TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段四",
+    TextMapId = "Event_TargetDes_10200704"
   },
   Event_TargetDes_10301401 = {
     ContentEN = "Complete Quest: After the Storm",
@@ -46145,6 +47707,24 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     TextMapContent = "汽笛为谁而鸣",
     TextMapId = "Event_Title_101021"
   },
+  Event_Title_101022 = {
+    ContentEN = "A Fool's Farce",
+    ContentFR = "La comédie du fou",
+    ContentJP = "愚者の喜劇",
+    ContentKR = "광대의 희극",
+    ContentTC = "愚人的喜劇",
+    TextMapContent = "愚人的喜剧",
+    TextMapId = "Event_Title_101022"
+  },
+  Event_Title_101023 = {
+    ContentEN = "Lullaby of the Sea Mist",
+    ContentFR = "Berceuse des brumes marines",
+    ContentJP = "海霧の子守唄",
+    ContentKR = "해무의 자장가",
+    ContentTC = "海霧搖籃曲",
+    TextMapContent = "海雾摇篮曲",
+    TextMapId = "Event_Title_101023"
+  },
   Event_Title_102001 = {
     ContentEN = "Huaxu — Incense and Marvels",
     ContentFR = "Huaxu — Parfums et Merveilles",
@@ -46198,6 +47778,24 @@ Each challenge awards a certain number of Phoxcoins based on the stage reached.
     ContentTC = "她將成為燈火",
     TextMapContent = "她将成为灯火",
     TextMapId = "Event_Title_102005"
+  },
+  Event_Title_102006 = {
+    ContentEN = "Into Slumber",
+    ContentFR = "Au pays des rêves",
+    ContentJP = "夢見る世界",
+    ContentKR = "꿈의 세계로",
+    ContentTC = "步入夢鄉",
+    TextMapContent = "步入梦乡",
+    TextMapId = "Event_Title_102006"
+  },
+  Event_Title_102007 = {
+    ContentEN = "Where the Whistle Calls",
+    ContentFR = "Pour qui retentit le sifflet ?",
+    ContentJP = "汽笛は誰のために鳴る",
+    ContentKR = "누구를 위하여 기적은 울리나",
+    ContentTC = "汽笛為誰而鳴",
+    TextMapContent = "汽笛为谁而鸣",
+    TextMapId = "Event_Title_102007"
   },
   Event_Title_103001 = {
     ContentEN = "Mystic Maze",
@@ -49290,6 +50888,60 @@ When defeating an enemy, Hilda gains #1 DMG Boost for #2s, up to #3 stacks.]],
     TextMapContent = "带有[开酒刀]时，自身全属性穿透提高#6。触发[酒红伤]移除时，额外移除1层并额外造成1次伤害。",
     TextMapId = "GRADEUP_3202_06"
   },
+  GRADEUP_3203_01 = {
+    ContentEN = "Starts with #1 [Destructive Inspiration]. When a weapon attack triggers an elemental bonus effect, gains #2 [Destructive Inspiration].",
+    ContentFR = "Vous commencez avec #1 points d’[Inspiration destructrice]. Lorsqu’une attaque d’arme déclenche un Effet supplémentaire élémentaire, vous obtenez #2 points d’[Inspiration destructrice].",
+    ContentJP = "初期状態で[破滅のインスピレーション]を#1ポイント獲得する。武器攻撃で属性追加効果が発動すると、[破滅のインスピレーション]を#2ポイント獲得する。",
+    ContentKR = "초기에 [파멸의 영감]을 #1 획득한다. 무기 공격으로 속성 추가 효과 발동 시 [파멸의 영감]을 #2 획득한다.",
+    ContentTC = "初始獲得#1點[毀滅靈感]。武器攻擊觸發屬性額外效果時，獲得#2點[毀滅靈感]。",
+    TextMapContent = "初始获得#1点[毁灭灵感]。武器攻击触发属性额外效果时，获得#2点[毁灭灵感]。",
+    TextMapId = "GRADEUP_3203_01"
+  },
+  GRADEUP_3203_02 = {
+    ContentEN = "Increases Skill DMG by [Multishot] × #3 (independent), up to #4.",
+    ContentFR = "Vos Dégâts de compétence augmentent de [Tir multiple] × #3 (bonus indépendant), jusqu’à un maximum de #4.",
+    ContentJP = "自身のスキルダメージが上昇する（独立乗算）。上昇量は[多重射撃]×#3、上限は#4。",
+    ContentKR = "자신의 스킬 대미지가 상승하며(독립), 상승 수치는 [다중 사격]×#3이다. 최대 #4.",
+    ContentTC = "自身技能傷害提高（獨立），數值為[多重射擊]×#3，上限#4。",
+    TextMapContent = "自身技能伤害提高（独立），数值为[多重射击]×#3，上限#4。",
+    TextMapId = "GRADEUP_3203_02"
+  },
+  GRADEUP_3203_03 = {
+    ContentEN = "[Today's Surprise!] Level +2; [Love at First Mark!] Level +1.",
+    ContentFR = "[Surprise du jour !] niveau +2 ; [Marque palpitante !] niveau +1.",
+    ContentJP = "[デイリーサプライズ！]のレベル+2、[ときめきの刻印！]のレベル+1。",
+    ContentKR = "[오늘의 서프라이즈!] 레벨+2, [두근두근 표식!] 레벨+1",
+    ContentTC = "[今日驚喜！]等級+2，[心動印記！]等級+1。",
+    TextMapContent = "[今日惊喜！]等级+2，[心动印记！]等级+1。",
+    TextMapId = "GRADEUP_3203_03"
+  },
+  GRADEUP_3203_04 = {
+    ContentEN = "When [Ashen Mark] triggers, the marked target gains 1 stack of [Pyro Disruption].",
+    ContentFR = "Lorsque [Marque de cendres] se déclenche, la cible portant [Marque de cendres] reçoit 1 cumul de [Désordre Pyro].",
+    ContentJP = "[灰燼の印]が発動した時、[灰燼の印]が付与されている対象に[火属性乱調]を1スタック付与する。",
+    ContentKR = "[잿더미 표식]이 발동 시 [잿더미 표식]이 부여된 대상에게 [불 속성 혼돈]을 1중첩 부여한다.",
+    ContentTC = "[灰燼標記]觸發時，對被施加[灰燼標記]的目標施加1層[火屬性紊亂]。",
+    TextMapContent = "[灰烬标记]触发时，对被施加[灰烬标记]的目标施加1层[火属性紊乱]。",
+    TextMapId = "GRADEUP_3203_04"
+  },
+  GRADEUP_3203_05 = {
+    ContentEN = "[Ready, Aim, Meow!] Level +2; [Love at First Mark!] Level +1.",
+    ContentFR = "[Tourelles félines, à l’attaque !] niveau +2 ; [Marque palpitante !] niveau +1.",
+    ContentJP = "[ネコ顔出撃！]のレベル+2、[ときめきの刻印！]のレベル+1。",
+    ContentKR = "[냐옹 출격!] 레벨+2, [두근두근 표식!] 레벨+1",
+    ContentTC = "[貓貓頭出擊！]等級+2，[心動印記！]等級+1。",
+    TextMapContent = "[猫猫头出击！]等级+2，[心动印记！]等级+1。",
+    TextMapId = "GRADEUP_3203_05"
+  },
+  GRADEUP_3203_06 = {
+    ContentEN = "When [Destructive Inspiration] exceeds #5, Katya gains #6 PEN stats.",
+    ContentFR = "Lorsque vous avez plus de #5 points d’[Inspiration destructrice], vous obtenez #6 de Pénétration de tous les attributs.",
+    ContentJP = "[破滅のインスピレーション]が#5ポイントを超えると、自身に#6の全属性貫通効果を付与する。",
+    ContentKR = "[파멸의 영감]이 #5 이상일 때 자신이 모든 속성 관통을 #6 획득한다.",
+    ContentTC = "[毀滅靈感]大於#5點時，自身獲得#6全屬性穿透效果。",
+    TextMapContent = "[毁灭灵感]大于#5点时，自身获得#6全属性穿透效果。",
+    TextMapId = "GRADEUP_3203_06"
+  },
   GRADEUP_3301_01 = {
     ContentEN = "When [Margie's Combustible Bin] consumes [Jackpot!] stacks, there's a #1 chance to regain the consumed stacks.",
     ContentFR = "Lorsqu’un [Jackpot !] est consommé par [Poubelle explosive de Margie], a #1 de chance de restituer les cumuls consommés.",
@@ -51631,12 +53283,12 @@ Current Guild Level Cap: Lv. 10]],
     TextMapId = "HUD_BtnCollapse_Toast01"
   },
   HardBossEvent_Buff_1 = {
-    ContentEN = "Each time an Extreme-Threat Enemy's Stance is broken, they take #1 additional damage while in the Weakness state, but gain +#2 Max Stance and +#3 Damage Dealt.",
+    ContentEN = "Each time an Extreme-Threat Enemy's Stance is broken, its damage taken while in the Weakness state increases by #1, but its Max Stance also increases by #2 and it gains a Damage Dealt Increase of #3.",
     ContentFR = "Chaque fois que la posture d’une menace majeure est brisée, les dégâts qu’elle subit en état de faiblesse augmentent de #1. Cependant, sa posture maximale augmente de #2 et les dégâts qu’elle inflige augmentent de #3.",
     ContentJP = "超凶悪な敵は、体勢が破壊されるたびに、弱点状態で受けるダメージが#1増加するが、体勢の上限が#2上昇し、与えるダメージが#3増加する。",
     ContentKR = "고위험 적의 전투 태세가 파괴될 때마다 약점 상태에서 받는 대미지가 #1 상승하지만, 전투 태세 최대치가 #2 상승하고, 입히는 대미지가 #3 상승한다.",
-    ContentTC = "高危敵人每次戰姿被擊破後，弱點狀態下受到的傷害提高#1，但戰姿上限提高#2，造成傷害提高#3。",
-    TextMapContent = "高危敌人每次战姿被击破后，弱点状态下受到的伤害提高#1，但战姿上限提高#2，造成伤害提高#3。",
+    ContentTC = "高危敵人每次戰姿被擊破後，弱點狀態下受到的傷害提高#1，但同時戰姿上限提高#2，造成傷害提高#3。",
+    TextMapContent = "高危敌人每次战姿被击破后，弱点状态下受到的伤害提高#1，但同时战姿上限提高#2，造成伤害提高#3。",
     TextMapId = "HardBossEvent_Buff_1"
   },
   HardBossEvent_Buff_2 = {
@@ -52701,6 +54353,15 @@ Current Guild Level Cap: Lv. 10]],
     TextMapContent = "完成主线任务“嫌疑人的现身”后，在银色和平广场蛋皎处购买获取",
     TextMapId = "HomePianoAcc_101411"
   },
+  HomePianoAcc_101501 = {
+    ContentEN = "Source: Purchase from Lunoeggy at Silverpeace Square after completing the main story \"Paradise Lost\"",
+    ContentFR = "Source : Une fois la quête principale « Paradis perdu » accomplie,\nacheter auprès de Lunoeggy sur la Place de la Paix d’Argent.",
+    ContentJP = "メインストーリー「失楽園」クリア後、シルバーピース広場のルーナエッグで購入して入手",
+    ContentKR = "메인 퀘스트 '실낙원' 완료 후, 은색 평화 광장의 달걀 루나에게서 구매하여 획득",
+    ContentTC = "完成主線任務「失樂園」後，在銀色和平廣場蛋皎處購買獲取",
+    TextMapContent = "完成主线任务“失乐园”后，在银色和平广场蛋皎处购买获取",
+    TextMapId = "HomePianoAcc_101501"
+  },
   HomePianoDes_1001001 = {
     ContentEN = "Bathed in twilight, we sailed through the boundless dark — together, ever onward, toward the dawn.",
     ContentFR = "Baignés par le crépuscule, nous avons traversé la nuit sans fin — ensemble, toujours en marche vers l’aube.",
@@ -53717,6 +55378,114 @@ Current Guild Level Cap: Lv. 10]],
     ContentTC = "渡過霧海，前往下一個新生的彼岸。",
     TextMapContent = "渡过雾海，前往下一个新生的彼岸。",
     TextMapId = "HomePianoDes_101411"
+  },
+  HomePianoDes_101501 = {
+    ContentEN = "By the time this letter reaches you, I should already be on my way.",
+    ContentFR = "Lorsque tu liras cette lettre, j’aurai déjà repris la route.",
+    ContentJP = "君がこの手紙を読む頃には、私はすでに旅立っているだろう。",
+    ContentKR = "이 편지를 읽고 계실 때쯤이면, 저는 이미 길을 나섰겠죠.",
+    ContentTC = "當你看到這封書信時，我已踏上前路。",
+    TextMapContent = "当你看到这封书信时，我已踏上前路。",
+    TextMapId = "HomePianoDes_101501"
+  },
+  HomePianoDes_101502 = {
+    ContentEN = "In this village, essence makes everyone who they are.",
+    ContentFR = "Dans cette petite ville, chacun est né de son essence.",
+    ContentJP = "この町の誰もが、本質によって生まれた。",
+    ContentKR = "마을의 모두는 본질로부터 태어났다.",
+    ContentTC = "小鎮的每個人，都因本質而生。",
+    TextMapContent = "小镇的每个人，都因本质而生。",
+    TextMapId = "HomePianoDes_101502"
+  },
+  HomePianoDes_101503 = {
+    ContentEN = "Secrets lie hidden among the mountains.",
+    ContentFR = "Le secret se cache au cœur des montagnes.",
+    ContentJP = "秘密は山々の間に隠されている。",
+    ContentKR = "첩첩산중에 감춰진 비밀.",
+    ContentTC = "秘密藏於群山之間。",
+    TextMapContent = "秘密藏于群山之间。",
+    TextMapId = "HomePianoDes_101503"
+  },
+  HomePianoDes_101504 = {
+    ContentEN = "Explore a village that now lies in ruins.",
+    ContentFR = "Partir à la découverte d’une ville désormais en ruines.",
+    ContentJP = "すでに廃墟と化した町を探る。",
+    ContentKR = "폐허로 변한 마을을 조사한다.",
+    ContentTC = "探尋一座已經成為廢墟的城鎮。",
+    TextMapContent = "探寻一座已经成为废墟的城镇。",
+    TextMapId = "HomePianoDes_101504"
+  },
+  HomePianoDes_101505 = {
+    ContentEN = "Lost in hazy fragments of memory.",
+    ContentFR = "Se perdre dans les fragments indistincts d’une mémoire.",
+    ContentJP = "曖昧な記憶の欠片の中で迷う。",
+    ContentKR = "희미한 기억의 파편 속에서 길을 잃는다.",
+    ContentTC = "迷失於模糊的記憶殘片。",
+    TextMapContent = "迷失于模糊的记忆残片。",
+    TextMapId = "HomePianoDes_101505"
+  },
+  HomePianoDes_101506 = {
+    ContentEN = "The labyrinth of memories claimed my life.",
+    ContentFR = "Le labyrinthe des souvenirs m’a tué.",
+    ContentJP = "記憶の迷宮が私を殺した。",
+    ContentKR = "기억의 미로가 나의 목숨을 빼앗겠지.",
+    ContentTC = "記憶的迷宮將我殺害。",
+    TextMapContent = "记忆的迷宫将我杀害。",
+    TextMapId = "HomePianoDes_101506"
+  },
+  HomePianoDes_101507 = {
+    ContentEN = "The laughter and song of days gone by now slumber beneath the ruins.",
+    ContentFR = "Les rires et les chants d’autrefois dorment désormais sous les ruines.",
+    ContentJP = "かつての笑い声や歌声は、今や廃墟の下で眠っている。",
+    ContentKR = "한때 울려 퍼지던 웃음과 노래는 이제 폐허 아래 잠들어 있다.",
+    ContentTC = "昔日的笑語歡歌，已沉眠於廢墟之下。",
+    TextMapContent = "昔日的笑语欢歌，已沉眠于废墟之下。",
+    TextMapId = "HomePianoDes_101507"
+  },
+  HomePianoDes_101508 = {
+    ContentEN = "We must never forget Mother Bunny's love, not even for a day.",
+    ContentFR = "Jamais nous ne devons oublier la tendresse de Maman Lapin.",
+    ContentJP = "うさぎママの慈愛を、一日たりとも忘れてはならない。",
+    ContentKR = "우리는 단 하루도 엄마 토끼의 너그러운 사랑을 잊어서는 안 된다.",
+    ContentTC = "兔媽媽的慈愛，我們一日也不可忘卻。",
+    TextMapContent = "兔妈妈的慈爱，我们一日也不可忘却。",
+    TextMapId = "HomePianoDes_101508"
+  },
+  HomePianoDes_101509 = {
+    ContentEN = "The iron bones roar, heralding the end of paradise.",
+    ContentFR = "La carcasse d’acier gronde, annonçant la fin du Paradis.",
+    ContentJP = "鋼鉄の骸が轟音を響かせ、楽園の終焉を告げる。",
+    ContentKR = "강철 주검이 굉음과 함께 낙원의 종말을 알린다.",
+    ContentTC = "鋼鐵的屍骸轟鳴著，宣告著樂園的末日。",
+    TextMapContent = "钢铁的尸骸轰鸣着，宣告着乐园的末日。",
+    TextMapId = "HomePianoDes_101509"
+  },
+  HomePianoDes_101510 = {
+    ContentEN = "Any peace born of fear will end in fear.",
+    ContentFR = "Toute paix née de la peur finira par périr par la peur.",
+    ContentJP = "恐怖で生まれた安らぎは、恐怖によって終わる。",
+    ContentKR = "두려움에서 비롯된 평온은 결국 두려움으로 무너지는 법.",
+    ContentTC = "一切因恐懼而生的安寧，都將因恐懼終結。",
+    TextMapContent = "一切因恐惧而生的安宁，都将因恐惧终结。",
+    TextMapId = "HomePianoDes_101510"
+  },
+  HomePianoDes_101511 = {
+    ContentEN = "If the sins of the past can no longer be undone, why open that door and call me in?",
+    ContentFR = "Si les péchés du passé sont irréparables, pourquoi donc ouvrir cette porte et m’inviter à entrer ?",
+    ContentJP = "過去の罪がもう取り返しのつかないものなら、なぜあの扉を開け、私を中へと招くのか？",
+    ContentKR = "지난날의 죄를 돌이킬 수 없다면, 대체 왜 그 문을 열어 나를 불러들인 거지?",
+    ContentTC = "若昔日的罪已無可挽回，又為何要打開那扇門，喚我入內？",
+    TextMapContent = "若昔日的罪已无可挽回，又为何要打开那扇门，唤我入内？",
+    TextMapId = "HomePianoDes_101511"
+  },
+  HomePianoDes_101512 = {
+    ContentEN = "Her paradise was gone even before then.",
+    ContentFR = "Son Paradis avait déjà disparu bien avant cela.",
+    ContentJP = "彼女の楽園は、もっと前から存在していなかった。",
+    ContentKR = "그녀의 낙원은, 이미 오래전에 사라져 있었다.",
+    ContentTC = "她的樂園，在更早之前就不復存在了。",
+    TextMapContent = "她的乐园，在更早之前就不复存在了。",
+    TextMapId = "HomePianoDes_101512"
   },
   HomePianoNAme_1001001 = {
     ContentEN = "Duet Night Abyss Main Theme",
@@ -54735,6 +56504,114 @@ Current Guild Level Cap: Lv. 10]],
     TextMapContent = "Rebirth 涉过雾海",
     TextMapId = "HomePianoName_101411"
   },
+  HomePianoName_101501 = {
+    ContentEN = "For Vergilius",
+    ContentFR = "For Vergilius — Lettre à un ami",
+    ContentJP = "For Vergilius 友への手紙",
+    ContentKR = "For Vergilius 벗에게 보내는 편지",
+    ContentTC = "For Vergilius 致友人的書信",
+    TextMapContent = "For Vergilius 致友人的书信",
+    TextMapId = "HomePianoName_101501"
+  },
+  HomePianoName_101502 = {
+    ContentEN = "Arcana",
+    ContentFR = "Arcana — Sous l’essence",
+    ContentJP = "Arcana 本質の奥に",
+    ContentKR = "Arcana 본질 아래",
+    ContentTC = "Arcana 本質之下",
+    TextMapContent = "Arcana 本质之下",
+    TextMapId = "HomePianoName_101502"
+  },
+  HomePianoName_101503 = {
+    ContentEN = "Deep Within the Mountains",
+    ContentFR = "Deep Within the Mountains — Au cœur des montagnes",
+    ContentJP = "Deep Within the Mountains 山々の奥深く",
+    ContentKR = "Deep Within the Mountains 깊은 산속",
+    ContentTC = "Deep Within the Mountains 群山深處",
+    TextMapContent = "Deep Within the Mountains 群山深处",
+    TextMapId = "HomePianoName_101503"
+  },
+  HomePianoName_101504 = {
+    ContentEN = "The Investigation",
+    ContentFR = "The Investigation — Enquête",
+    ContentJP = "The Investigation 調査",
+    ContentKR = "The Investigation 조사",
+    ContentTC = "The Investigation 調查",
+    TextMapContent = "The Investigation 调查",
+    TextMapId = "HomePianoName_101504"
+  },
+  HomePianoName_101505 = {
+    ContentEN = "The Lost Path",
+    ContentFR = "The Lost Path — La voie perdue",
+    ContentJP = "The Lost Path 失われた道",
+    ContentKR = "he Lost Path 사라진 앞길",
+    ContentTC = "The Lost Path 遺失前路",
+    TextMapContent = "The Lost Path 遗失前路",
+    TextMapId = "HomePianoName_101505"
+  },
+  HomePianoName_101506 = {
+    ContentEN = "Endless Wanderings",
+    ContentFR = "Endless Wanderings — Errance sans fin",
+    ContentJP = "Endless Wanderings 果てなき迷途",
+    ContentKR = "Endless Wanderings 끝없는 방황",
+    ContentTC = "Endless Wanderings 無盡迷途",
+    TextMapContent = "Endless Wanderings 无尽迷途",
+    TextMapId = "HomePianoName_101506"
+  },
+  HomePianoName_101507 = {
+    ContentEN = "Where Laughter Lies in Ruins",
+    ContentFR = "Where Laughter Lies in Ruins — Parc d’attractions en ruines",
+    ContentJP = "Where Laughter Lies in Ruins 廃墟の遊園地",
+    ContentKR = "Where Laughter Lies in Ruins 버려진 놀이공원",
+    ContentTC = "Where Laughter Lies in Ruins 廢墟遊樂場",
+    TextMapContent = "Where Laughter Lies in Ruins 废墟游乐场",
+    TextMapId = "HomePianoName_101507"
+  },
+  HomePianoName_101508 = {
+    ContentEN = "Mother Bunny",
+    ContentFR = "Mother Bunny — Le Lapin blanc écarlate",
+    ContentJP = "Mother Bunny 血色の白兎",
+    ContentKR = "Mother Bunny 진홍빛 하얀 토끼",
+    ContentTC = "Mother Bunny 殷紅的白兔",
+    TextMapContent = "Mother Bunny 殷红的白兔",
+    TextMapId = "HomePianoName_101508"
+  },
+  HomePianoName_101509 = {
+    ContentEN = "Iron Bones",
+    ContentFR = "Iron Bones — Carcasse d’acier",
+    ContentJP = "Iron Bones 鋼鉄の骸",
+    ContentKR = "Iron Bones 강철 주검",
+    ContentTC = "Iron Bones 鋼鐵屍骸",
+    TextMapContent = "Iron Bones 钢铁尸骸",
+    TextMapId = "HomePianoName_101509"
+  },
+  HomePianoName_101510 = {
+    ContentEN = "The Shuddering Echo",
+    ContentFR = "The Shuddering Echo — Écho frémissant",
+    ContentJP = "The Shuddering Echo 戦慄の残響",
+    ContentKR = "The Shuddering Echo 전율의 메아리",
+    ContentTC = "The Shuddering Echo 戰慄的迴音",
+    TextMapContent = "The Shuddering Echo 战栗的回音",
+    TextMapId = "HomePianoName_101510"
+  },
+  HomePianoName_101511 = {
+    ContentEN = "The Left Behind",
+    ContentFR = "The Left Behind — Les abandonnés",
+    ContentJP = "The Left Behind 見捨てられた者",
+    ContentKR = "The Left Behind 버려진 자",
+    ContentTC = "The Left Behind 被拋棄者",
+    TextMapContent = "The Left Behind 被抛弃者",
+    TextMapId = "HomePianoName_101511"
+  },
+  HomePianoName_101512 = {
+    ContentEN = "Paradise No More",
+    ContentFR = "Paradise No More — Le Paradis n’est plus",
+    ContentJP = "Paradise No More 楽園はもうない",
+    ContentKR = "Paradise No More 사라진 낙원",
+    ContentTC = "Paradise No More 樂園不再",
+    TextMapContent = "Paradise No More 乐园不再",
+    TextMapId = "HomePianoName_101512"
+  },
   HomePiano_AlreadySet = {
     ContentEN = "Already in use",
     ContentFR = "Déjà défini",
@@ -55688,6 +57565,33 @@ Current Guild Level Cap: Lv. 10]],
     ContentTC = "是否確認獲得角色 <H>%s</> ？",
     TextMapContent = "是否确认获得角色 <H>%s</> ？",
     TextMapId = "Join_Team"
+  },
+  Kajia_Observe_enterstation = {
+    ContentEN = "Fence at the Entrance",
+    ContentFR = "Barrière à l’entrée de la pièce",
+    ContentJP = "部屋の入口の柵",
+    ContentKR = "방 입구 로프 차단봉",
+    ContentTC = "房間入口的圍欄",
+    TextMapContent = "房间入口的围栏",
+    TextMapId = "Kajia_Observe_enterstation"
+  },
+  Kajia_Observe_person = {
+    ContentEN = "Two People Talking",
+    ContentFR = "Les deux interlocuteurs",
+    ContentJP = "話し込んでいる二人",
+    ContentKR = "대화 중인 두 사람",
+    ContentTC = "交談中的二人",
+    TextMapContent = "交谈中的二人",
+    TextMapId = "Kajia_Observe_person"
+  },
+  Kajia_Observe_position = {
+    ContentEN = "Eavesdropping Spot",
+    ContentFR = "Point d’écoute",
+    ContentJP = "盗み聞きできる場所",
+    ContentKR = "엿듣기 지점",
+    ContentTC = "可偷聽點",
+    TextMapContent = "可偷听点",
+    TextMapId = "Kajia_Observe_position"
   },
   Left = {
     ContentEN = "Left",
@@ -62199,7 +64103,7 @@ Smash: Further weakens target's Stance.]],
   MOD_DESC_1420 = {
     ContentEN = "When attacking with a weapon, deals #1 additional damage of the same element type.",
     ContentFR = "Lors des attaques avec une arme, inflige #1 de Dégâts supplémentaires du même attribut.",
-    ContentJP = "スキルダメージが#1ダウン、武器を使用して攻撃すると#2の同属性追加ダメージを与える。",
+    ContentJP = "武器を使用して攻撃すると#1の同属性追加ダメージを与える。",
     ContentKR = "무기로 공격할 시 #1의 동일 속성 추가 대미지를 입힌다.",
     ContentTC = "使用武器進行攻擊時造成#1同屬性追加傷害。",
     TextMapContent = "使用武器进行攻击时造成#1同属性追加伤害。",
@@ -64113,6 +66017,15 @@ Smash: Further weakens target's Stance.]],
     TextMapContent = "涅槃·决断",
     TextMapId = "MOD_NAME_1738"
   },
+  MOD_NAME_1739 = {
+    ContentEN = "Blaze – Refinement",
+    ContentFR = "Ardeur · Raffinement",
+    ContentJP = "灼熱・精錬",
+    ContentKR = "작열·정련",
+    ContentTC = "熾灼·精煉",
+    TextMapContent = "炽灼·精炼",
+    TextMapId = "MOD_NAME_1739"
+  },
   MOD_NAME_1741 = {
     ContentEN = "Blaze·Nirvana",
     ContentFR = "Ardeur · Nirvana",
@@ -64328,6 +66241,15 @@ Smash: Further weakens target's Stance.]],
     ContentTC = "熾灼·決斷",
     TextMapContent = "炽灼·决断",
     TextMapId = "MOD_NAME_1768"
+  },
+  MOD_NAME_1769 = {
+    ContentEN = "Blaze – Impetus",
+    ContentFR = "Ardeur · Fulgurance",
+    ContentJP = "灼熱・攻勢",
+    ContentKR = "작열·공세",
+    ContentTC = "熾灼·攻勢",
+    TextMapContent = "炽灼·攻势",
+    TextMapId = "MOD_NAME_1769"
   },
   MOD_NAME_1801 = {
     ContentEN = "Gleaming Sword",
@@ -66880,6 +68802,15 @@ Your unclaimed rewards from the [Phoxhunter Summit] event have been sent to your
     TextMapContent = "亲爱的狩月人：\n  您在「狩月人之阶」活动中有未领取的排行榜奖励内容，现已通过本邮件发放，请注意查收。",
     TextMapId = "Mail_Content_10090"
   },
+  Mail_Content_10091 = {
+    ContentEN = "Thank you for taking part in the Helix Labyrinth challenge. You have qualified for this season's ranking rewards. Please claim the attached rewards.",
+    ContentFR = "Merci d’avoir participé aux défis de la Faille en spirale. Vous avez rempli les conditions pour recevoir les récompenses de classement de cette saison. Veuillez trouver vos récompenses en pièce jointe.",
+    ContentJP = "螺旋の迷境への挑戦、ありがとうございます。今期のランキング報酬の獲得条件を達成しました。添付の報酬をお受け取りください。",
+    ContentKR = "나선의 아공간에 도전해 주셔서 감사합니다. 이번 시즌의 랭킹 보상 조건을 달성하셨습니다. 첨부된 보상을 확인 후 수령해 주세요.",
+    ContentTC = "感謝您參與螺旋迷境挑戰，您已達到本期排行獎勵條件，請查收附件獎勵",
+    TextMapContent = "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+    TextMapId = "Mail_Content_10091"
+  },
   Mail_Content_101001 = {
     ContentEN = [[
 Dear Phoxhunter,
@@ -67473,6 +69404,15 @@ Your unclaimed prediction rewards from the yesterday's [Golden Journey: Geniemon
     ContentTC = "「狩月人之階」排行榜獎勵補發",
     TextMapContent = "「狩月人之阶」排行榜奖励补发",
     TextMapId = "Mail_Title_10090"
+  },
+  Mail_Title_10091 = {
+    ContentEN = "Helix Labyrinth Ranking Rewards",
+    ContentFR = "Récompenses de classement – Faille en spirale",
+    ContentJP = "螺旋の迷境ランキング報酬",
+    ContentKR = "나선의 아공간 랭킹 보상",
+    ContentTC = "螺旋迷境排行獎勵",
+    TextMapContent = "螺旋迷境排行奖励",
+    TextMapId = "Mail_Title_10091"
   },
   Mail_Title_101001 = {
     ContentEN = "Unclaimed [{EventName}] Rewards",
@@ -69377,12 +71317,12 @@ Each weapon can be assigned to only 1 Combat Partner.]],
     TextMapId = "Message_Guide_Fish05"
   },
   Message_Guide_Forge_1 = {
-    ContentEN = "This is the forging bench. The materials we collect can be forged into various weapons and useful items here!",
-    ContentFR = "Voici l’atelier de forge. Les matériaux que nous collectons peuvent y être transformés en armes ou objets utiles !",
-    ContentJP = "素材が揃ったら、ここでいろいろな武器やアイテムを製造できるよ！",
-    ContentKR = "여기는 주조대야. 평소에 수집한 재료를 가져오면 여기에서 다양한 무기와 유용한 아이템으로 만들 수 있지!",
-    ContentTC = "這裡是鑄造台。我們平時收集的材料，將在這裡被鑄造成各種武器和有用的道具！",
-    TextMapContent = "这里是铸造台。我们平时收集的材料，将在这里被铸造成各种武器和有用的道具！",
+    ContentEN = "The forging bench is now unlocked. We can use the materials we collect to forge all sorts of weapons and useful items here!",
+    ContentFR = "L’atelier de forge est désormais disponible. Les matériaux que nous collectons peuvent y être transformés en armes ou objets utiles !",
+    ContentJP = "鋳造台が解放されました。素材が揃ったら、ここでいろいろな武器やアイテムを製造できるよ！",
+    ContentKR = "주조대가 해제됐어. 평소에 수집한 재료를 가져오면 여기에서 다양한 무기와 유용한 아이템으로 만들 수 있지!",
+    ContentTC = "鑄造台已解鎖。我們平時收集的材料，將在這裡被鑄造成各種武器和有用的道具！",
+    TextMapContent = "铸造台已解锁。我们平时收集的材料，将在这里被铸造成各种武器和有用的道具！",
     TextMapId = "Message_Guide_Forge_1"
   },
   Message_Guide_Forge_10 = {
@@ -69411,6 +71351,15 @@ Each weapon can be assigned to only 1 Combat Partner.]],
     ContentTC = "持有<H>玩具氣錘</>時，按下「加速鑄造」即可縮短鑄造時間。",
     TextMapContent = "持有<H>玩具气锤</>时，按下“加速铸造”即可缩短铸造时间。",
     TextMapId = "Message_Guide_Forge_11_Pad"
+  },
+  Message_Guide_Forge_12 = {
+    ContentEN = "Click \"Forge\"",
+    ContentFR = "Cliquez sur « Forge »",
+    ContentJP = "「製造」タップ",
+    ContentKR = "'주조'를 누르세요.",
+    ContentTC = "點擊「鑄造」",
+    TextMapContent = "点击“铸造”",
+    TextMapId = "Message_Guide_Forge_12"
   },
   Message_Guide_Forge_2 = {
     ContentEN = "Before forging, make sure you've got the blueprints and the necessary materials.",
@@ -75107,6 +77056,24 @@ They can leave Landmines behind to disrupt enemies while escaping hunt.]],
     TextMapContent = "来自某人记忆深处的梦魇，外形仿若诗集。在艾利西安，描绘那场灾难的诗篇不被允许存在，在写下的瞬间便注定有朝一日要毁于烈火；但在梦中，它们长出了尖刺和利爪，为自己争得了放声表达的自由。",
     TextMapId = "Mon_DesDetail_8005001"
   },
+  Mon_DesDetail_8006001 = {
+    ContentEN = "A dreamborn creature from the depths of lingering nightmares, taking the form of a horn. At times, its tone is bright and stirring, evoking knights advancing across a battlefield; at others, it is gentle and serene, like the sweet dreams the Chanters weave for the people. These lyrical shifts in timbre paint an idealised vision of Elysium.",
+    ContentFR = "Cauchemar venu du plus profond de la mémoire de quelqu’un, dont la forme évoque un cor. Tantôt éclatant et exalté tel un chevalier avançant sur le champ de bataille, tantôt doux et serein comme les beaux rêves qu’un prêtre tisse pour tous, son timbre aux variations empreintes de poésie esquisse une vision idéale d’Élysium.",
+    ContentJP = "誰かの記憶の奥底から生まれた、ホルンのような姿の悪夢。その音色は、ある時は戦場を進む騎士のように明るく高らかに響き、またある時は司祭が人々のために織りなす美しい夢のように優しく落ち着いている。詩情あふれる音色の移ろいが、エリュシオンの理想の姿を描き出す。",
+    ContentKR = "누군가의 기억 깊은 곳에서 비롯된, 호른을 닮은 악몽. 전장을 진군하는 기사처럼 밝고 드높다가도 사제가 사람들을 위해 엮어 내는 아름다운 꿈처럼 부드럽고 차분해지는 음색은, 시적인 변화를 거듭하며 엘리시안의 이상향을 한 폭의 그림처럼 그려 낸다.",
+    ContentTC = "來自某人記憶深處的夢魘，外形仿若圓號。時而明亮高昂如同戰場上前進的騎士，時而溫柔沉穩如同司祭為人們編織的美夢，它充滿詩意的音色變化勾勒出一幅艾利西安的理想圖景。",
+    TextMapContent = "来自某人记忆深处的梦魇，外形仿若圆号。时而明亮高昂如同战场上前进的骑士，时而温柔沉稳如同司祭为人们编织的美梦，它充满诗意的音色变化勾勒出一幅艾利西安的理想图景。",
+    TextMapId = "Mon_DesDetail_8006001"
+  },
+  Mon_DesDetail_8007001 = {
+    ContentEN = "A dreamborn creature from the depths of lingering nightmares, taking the form of a violin. Its lilting music once flowed beneath the monastery's pristine white dome, bringing comfort and peace to those tormented in their sleep. That music has now become a shrill nightmare, as if intent on piercing that hollow illusion.",
+    ContentFR = "Cauchemar venu du plus profond de la mémoire de quelqu’un, dont la forme évoque un violon. Sa douce mélodie résonnait jadis sous les voûtes immaculées du monastère, apportant réconfort et sérénité à ceux prisonniers de leurs cauchemars. Aujourd’hui, elle s’est muée en un cauchemar strident, comme si elle cherchait à transpercer cette illusion mensongère.",
+    ContentJP = "誰かの記憶の奥底から生まれた、ヴァイオリンのような姿の悪夢。かつてその悠々たる調べは修道院の白いドームの下に流れ、悪夢に囚われた人々に慰めと安らぎをもたらした。今やそれは鋭い悪夢へと変わり、虚ろな幻想を突き破ろうとしているかのようだ。",
+    ContentKR = "누군가의 기억 깊은 곳에서 비롯된, 바이올린을 닮은 악몽. 한때 수도원의 새하얀 돔 아래 울려 퍼지며 악몽에 시달리는 이들에게 위안과 평온을 안겨 주던 선율은 이제 날카로운 악몽으로 변해, 금방이라도 허상을 깨뜨릴 것만 같다.",
+    ContentTC = "來自某人記憶深處的夢魘，外形仿若提琴。它悠揚的樂音曾流淌在修道院潔白的穹頂之下，為深陷噩夢的人們帶來撫慰與安寧，如今卻化作尖銳的夢魘，似是要戳穿那虛妄的幻想。",
+    TextMapContent = "来自某人记忆深处的梦魇，外形仿若提琴。它悠扬的乐音曾流淌在修道院洁白的穹顶之下，为深陷噩梦的人们带来抚慰与安宁，如今却化作尖锐的梦魇，似是要戳穿那虚妄的幻想。",
+    TextMapId = "Mon_DesDetail_8007001"
+  },
   Mon_DesDetail_8500001 = {
     ContentEN = "The Chief of the Empire's 13th Legion. A formidable force with unknown motives and a relentless determination to reclaim Berenica. ",
     ContentFR = "Commandante de la XIIIᵉ Légion de l’Empire Hyperboréen. Guerrière d’une puissance redoutable aux objectifs obscurs, elle semble vouer à Berenica une obsession profonde.",
@@ -75284,16 +77251,30 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
     TextMapId = "Mon_DesDetail_8523001"
   },
   Mon_DesDetail_8524001 = {
-    TextMapContent = "远期待包装",
+    ContentEN = "A sentinel of the dreamscape, warding off all intruders who seek to pry into it.",
+    ContentFR = "Gardienne du rêve, elle repousse tout intrus qui cherche à s’y immiscer.",
+    ContentJP = "夢を守護し、その内を窺おうとするあらゆる侵入者を阻む衛兵。",
+    ContentKR = "꿈을 지키는 수호자. 꿈을 엿보려는 침입자라면 누구든 앞을 가로막는다.",
+    ContentTC = "夢境的戍衛，阻止著所有窺探夢境的入侵者。",
+    TextMapContent = "梦境的戍卫，阻止着所有窥探梦境的入侵者。",
     TextMapId = "Mon_DesDetail_8524001"
   },
   Mon_DesDetail_8525001 = {
-    TextMapContent = "远期待包装",
+    ContentEN = "I shall wield divine authority and create an eternal dream of bliss for all.",
+    ContentFR = "Je brandirai le pouvoir divin pour offrir au monde un rêve éternel.",
+    ContentJP = "私は神の権能を手にし、人々のために永遠の美しい夢を創り出す。",
+    ContentKR = "나는 신의 권능을 손에 쥐고, 세상 모든 이를 위해 영원토록 이어질 아름다운 꿈을 엮어 내리라.",
+    ContentTC = "我將執起神明的權柄，為世人創造出一場永恆的美夢。",
+    TextMapContent = "我将执起神明的权柄，为世人创造出一场永恒的美梦。",
     TextMapId = "Mon_DesDetail_8525001"
   },
   Mon_DesDetail_8527001 = {
     TextMapContent = "远期待包装",
     TextMapId = "Mon_DesDetail_8527001"
+  },
+  Mon_DesDetail_8528001 = {
+    TextMapContent = "远期待包装",
+    TextMapId = "Mon_DesDetail_8528001"
   },
   Mon_DesDetail_9001001 = {
     ContentEN = "A member of The Forsakens, the \"Wildswarm\" tier. They excel at close-quarters combat. Common Charon-folk turned warriors, their combat techniques lack refinement, yet their fury—forged in the blood of kin—shall become the blade that shatters chains and breaks the enemy's Hammerblow.",
@@ -75550,7 +77531,7 @@ When <Highlight>Sniper Private - Stealth</> takes damage at below 80% Max HP, it
     TextMapId = "Mon_Guide_7001005_02"
   },
   Mon_Guide_7002005_01 = {
-    ContentEN = "When appearing in battle, <Highlight>Cleaving Private - Battlewise</> summons a <Highlight>[Healing Drone]</> and periodically summons a <Highlight>[Magnetix Drone]</> to assist in combat.",
+    ContentEN = "When appearing in battle, <Highlight>Cleaver Private - Battlewise</> summons a <Highlight>[Healing Drone]</> and periodically summons a <Highlight>[Magnetix Drone]</> to assist in combat.",
     ContentFR = "Lorsque le <Highlight>Soldat brise-lames — Instinct de guerre</> apparaît, il invoque un <Highlight>[Drone guérisseur]</> et appelle périodiquement un <Highlight>[Drone magnétique]</> pour l’assister.",
     ContentJP = "<Highlight>タクティカル-切込兵</>は出現時に回復支援を行う<Highlight>「治療ドローン」</>を召喚し、さらに一定の間隔で戦闘支援を行う<Highlight>「磁気ドローン」</>を召喚する。",
     ContentKR = "<Highlight>검병·용맹</>: 등장 시 전투를 보조하는 <Highlight>[치료 드론]</>을 소환하고, 일정 시간마다 전투를 보조하는 <Highlight>[자기 폭풍 드론]</>을 소환합니다.",
@@ -75560,7 +77541,7 @@ When <Highlight>Sniper Private - Stealth</> takes damage at below 80% Max HP, it
   },
   Mon_Guide_7002005_02 = {
     ContentEN = [[
-<Highlight>Healing Drone</>: Continuously links <Highlight>Cleaving Private - Battlewise</>.
+<Highlight>Healing Drone</>: Continuously links <Highlight>Cleaver Private - Battlewise</>.
 The linked target gains Movement Speed and ATK boosts, and continually recovers HP.]],
     ContentFR = "<Highlight>Drone guérisseur</> : maintient un lien avec le Soldat brise-lames, augmentant sa Vitesse de déplacement, son Attaque et régénérant continuellement ses PV. ",
     ContentJP = "<Highlight>治療ドローン</>：<Highlight>タクティカル-切込兵</>とのリンクを継続。\nリンク対象は移動速度・攻撃力がアップ、HPが持続的に回復。",
@@ -75734,6 +77715,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>爆破 号令者</>每隔一段时间以自身为中心引发爆炸，击飞周围的敌对目标。",
     TextMapId = "Mon_Guide_Strong_Burst_01"
   },
+  Mon_Guide_Strong_Empower_01 = {
+    ContentEN = "Primanders are powerful hostile entities with unique <Highlight>Primander abilities</>.\nThe <Highlight>Primander – Conquest</> periodically applies [Empowering Aureole] to itself for #1 seconds, granting [Frenzy] to allied units within range: they deal and take more damage and have increased Movement Speed and ATK Speed.",
+    ContentFR = "Les Ordonnateurs sont des ennemis d’élite dotés de <Highlight>capacités d’Ordonnateur</>.\nL’<Highlight>Ordonnateur — Conquête</> s’octroie périodiquement une [Aura de renforcement] pendant #1 s. Les alliés dans la zone gagnent [Frénésie] : les dégâts infligés et subis augmentent, ainsi que la Vitesse de déplacement et la Vitesse d’attaque.",
+    ContentJP = "「ホルダー」は、敵の中でも<Highlight>ホルダー能力</>を持つ強力な個体。\n <Highlight>征伐-ホルダー</>は一定時間ごとに、自身に#1秒間持続する[強化オーラ]を付加する。範囲内の味方ユニットは[狂暴]を獲得し、与ダメージと被ダメージが増加し、移動速度と攻撃速度がアップする。",
+    ContentKR = "'지휘자'는 적들 중에서 <Highlight>지휘자 능력</>을 가진 강력한 개체입니다.\n<Highlight>지휘자·정벌</>: 일정 시간마다 자신에게 #1초 동안 지속되는 [강화 오러]를 부여합니다. 오러 범위 내 아군 유닛은 [광폭]을 획득하며, 입히는 대미지와 받는 대미지가 모두 증가하고 이동 속도와 공격 속도도 높아집니다.",
+    ContentTC = "「號令者」是敵人中擁有<Highlight>號令者能力</>的強大個體。\n<Highlight>征伐 號令者</>每隔一段時間為自身附加持續#1秒的[強化光環]，令範圍內的友方單位獲得[狂暴]：造成和受到傷害增加，移動和攻擊速度提升。",
+    TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>征伐 号令者</>每隔一段时间为自身附加持续#1秒的[强化光环]，令范围内的友方单位获得[狂暴]：造成和受到伤害增加，移动和攻击速度提升。",
+    TextMapId = "Mon_Guide_Strong_Empower_01"
+  },
   Mon_Guide_Strong_Fade_01 = {
     ContentEN = "Primanders are powerful entities among the hostile forces that wield unique <Highlight>Primander abilities</>.\n<Highlight>Primander – Wither</> periodically unleashes 3 rotating [Withering Beams].\n[Withering Beam]: Lasts for 10s. Circles the Primander, dealing damage to targets on contact and reducing their Sanity.",
     ContentFR = "Les Ordonnateurs sont des ennemis d’élite dotés de <Highlight>capacités d’Ordonnateur</>.\nL’<Highlight>Ordonnateur — Flétrissure</> invoque régulièrement trois [Rayons flétrissants].\nCes rayons persistent 10 s et tournent autour de l’Ordonnateur, infligeant des dégâts aux cibles touchées et réduisant leur Lucidité.",
@@ -75815,6 +77805,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>守护 号令者</>每隔一段时间在以自身为中心召唤[守护立场]：持续#1秒，阻挡所有命中立场的敌对子弹和飞行物。",
     TextMapId = "Mon_Guide_Strong_Shield_01"
   },
+  Mon_Guide_Strong_Shred_01 = {
+    ContentEN = "Primanders are powerful hostile entities with unique <Highlight>Primander abilities</>.\nThe <Highlight>Primander – Vortex</> periodically creates a [Black Hole] beneath hostile targets. The black hole continuously pulls in targets within range, then explodes after #1 seconds. The explosion deals damage to hostile targets within range, knocks them into the air and temporarily increases the damage they take.",
+    ContentFR = "Les Ordonnateurs sont des ennemis d’élite dotés de <Highlight>capacités d’Ordonnateur</>.\nL’<Highlight>Ordonnateur — Vortex</> crée périodiquement un [Trou noir] sous les pieds d’une cible ennemie. Celui-ci attire continuellement les cibles dans sa zone, puis explose après #1 s, infligeant des dégâts et projetant les ennemis touchés. Ces derniers subissent ensuite davantage de dégâts pendant un certain temps.",
+    ContentJP = "「ホルダー」は、敵の中でも<Highlight>ホルダー能力</>を持つ強力な個体。\n <Highlight>渦流-ホルダー</>は一定時間ごとに、敵対する対象の足元に[ブラックホール]を生成する。範囲内の対象を引き寄せ続け、#1秒後に爆発し、範囲内の敵対する対象にダメージと吹き飛ばし効果を与える。さらに、対象の被ダメージを一定時間増加させる。",
+    ContentKR = "'지휘자'는 적들 중에서 <Highlight>지휘자 능력</>을 가진 강력한 개체입니다.\n<Highlight>지휘자·소용돌이</>: 일정 시간마다 적의 발밑에 [블랙홀]을 생성합니다. [블랙홀]은 범위 내 대상을 계속 끌어당기다가 #1초 후 폭발해 범위 내 적에게 대미지를 입히고 적을 날려버립니다. 폭발에 맞은 적은 이후 일정 시간 동안 받는 대미지가 증가합니다. ",
+    ContentTC = "「號令者」是敵人中擁有<Highlight>號令者能力</>的強大個體。\n<Highlight>渦流 號令者</>每隔一段時間在敵對目標腳下生成[黑洞]：持續牽引範圍內的目標，持續#1秒後爆炸，對範圍內的敵對目標造成傷害和擊飛效果，並使目標之後一段時間內受到傷害增加。",
+    TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>涡流 号令者</>每隔一段时间在敌对目标脚下生成[黑洞]：持续牵引范围内的目标，持续#1秒后爆炸，对范围内的敌对目标造成伤害和击飞效果，并使目标之后一段时间内受到伤害增加。",
+    TextMapId = "Mon_Guide_Strong_Shred_01"
+  },
   Mon_Guide_Strong_Threefold_01 = {
     ContentEN = "Primanders are powerful entities among the hostile forces that wield unique <Highlight>Primander abilities</>.\n<Highlight>Primander – Phantom</> summons #1 [Phantom(s)] at the start of battle.\n[Phantom]: Takes increased damage but mirrors its summoner's combat abilities.",
     ContentFR = "Les Ordonnateurs sont des ennemis d’élite dotés de <Highlight>capacités d’Ordonnateur</>.\nAu début du combat, l’<Highlight>Ordonnateur — Spectre</> invoque #1 [Spectre]. Ces entités subissent davantage de dégâts, mais reproduisent exactement les techniques de combat de leur invocateur.",
@@ -75888,7 +77887,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Guide_Title_6015001"
   },
   Mon_Guide_Title_7001005 = {
-    ContentEN = "Target: Sniper Private - Stealth",
+    ContentEN = "Target: Sniper Private – Stealth",
     ContentFR = "Cible : Soldat sniper — Camouflage",
     ContentJP = "追跡対象：潜伏-狙撃兵",
     ContentKR = "목표 추적: 저격병·은신",
@@ -75897,7 +77896,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Guide_Title_7001005"
   },
   Mon_Guide_Title_7002005 = {
-    ContentEN = "Target: Cleaving Private - Battlewise",
+    ContentEN = "Target: Cleaver Private – Battlewise",
     ContentFR = "Cible : Soldat brise-lames — Instinct de guerre",
     ContentJP = "追跡対象：タクティカル-切込兵",
     ContentKR = "목표 추적: 검병·용맹",
@@ -75906,7 +77905,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Guide_Title_7002005"
   },
   Mon_Guide_Title_7003005 = {
-    ContentEN = "Target: Expedition Private - Armed Assault",
+    ContentEN = "Target: Expedition Private – Armed Assault",
     ContentFR = "Cible : Soldat expéditionnaire — Assaut armé",
     ContentJP = "追跡対象：アームド-遠征兵",
     ContentKR = "목표 추적: 원정대 병사·무장",
@@ -76013,6 +78012,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "爆破 号令者",
     TextMapId = "Mon_Guide_Title_Strong_Burst"
   },
+  Mon_Guide_Title_Strong_Empower = {
+    ContentEN = "Primander – Conquest",
+    ContentFR = "Ordonnateur — Conquête",
+    ContentJP = "征伐-ホルダー",
+    ContentKR = "지휘자·정벌",
+    ContentTC = "征伐 號令者",
+    TextMapContent = "征伐 号令者",
+    TextMapId = "Mon_Guide_Title_Strong_Empower"
+  },
   Mon_Guide_Title_Strong_Fade = {
     ContentEN = "Primander - Wither",
     ContentFR = "Ordonnateur — Flétrissure",
@@ -76093,6 +78101,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     ContentTC = "守護 號令者",
     TextMapContent = "守护 号令者",
     TextMapId = "Mon_Guide_Title_Strong_Shield"
+  },
+  Mon_Guide_Title_Strong_Shred = {
+    ContentEN = "Primander – Vortex",
+    ContentFR = "Ordonnateur — Vortex",
+    ContentJP = "渦流-ホルダー",
+    ContentKR = "지휘자·소용돌이",
+    ContentTC = "渦流 號令者",
+    TextMapContent = "涡流 号令者",
+    TextMapId = "Mon_Guide_Title_Strong_Shred"
   },
   Mon_Guide_Title_Strong_Threefold = {
     ContentEN = "Primander - Phantom",
@@ -76669,6 +78686,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "霹雳·舍身 疾冲秽兽",
     TextMapId = "Mon_Name_6001701"
   },
+  Mon_Name_6001702 = {
+    ContentEN = "Veloci Filthoid – Thunderbolt & Frostbite",
+    ContentFR = "Souillé fulgurant — Éclair foudroyant et Morsure de givre",
+    ContentJP = "エレキ・フロスト-疾駆の穢獣",
+    ContentKR = "벨로시 필토이드·벼락&서리",
+    ContentTC = "霹靂·凜霜 疾衝穢獸",
+    TextMapContent = "霹雳·凛霜 疾冲秽兽",
+    TextMapId = "Mon_Name_6001702"
+  },
   Mon_Name_6002001 = {
     ContentEN = "Guerrilla Filthoid",
     ContentFR = "Souillé errant",
@@ -76830,6 +78856,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     ContentTC = "復仇·殘火 遊擊穢獸",
     TextMapContent = "复仇·残火 游击秽兽",
     TextMapId = "Mon_Name_6002701"
+  },
+  Mon_Name_6002702 = {
+    ContentEN = "Guerrilla Filthoid – Icehell & Sovereignty",
+    ContentFR = "Souillé errant — Geôle de givre et Souveraineté",
+    ContentJP = "ブリザード・オウケン-遊撃の穢獣",
+    ContentKR = "게릴라 필토이드·서리옥&왕권",
+    ContentTC = "霜獄·王權 遊擊穢獸",
+    TextMapContent = "霜狱·王权 游击秽兽",
+    TextMapId = "Mon_Name_6002702"
   },
   Mon_Name_6003001 = {
     ContentEN = "Floating Filthoid",
@@ -78461,7 +80496,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7001301"
   },
   Mon_Name_7002001 = {
-    ContentEN = "Cleaving Private",
+    ContentEN = "Cleaver Private",
     ContentFR = "Soldat brise-lames",
     ContentJP = "切込兵",
     ContentKR = "검병",
@@ -78470,7 +80505,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002001"
   },
   Mon_Name_7002005 = {
-    ContentEN = "Cleaving Private – Battlewise",
+    ContentEN = "Cleaver Private – Battlewise",
     ContentFR = "Soldat brise-lames — Instinct de guerre",
     ContentJP = "タクティカル-切込兵",
     ContentKR = "검병·용맹",
@@ -78479,7 +80514,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002005"
   },
   Mon_Name_7002011 = {
-    ContentEN = "Cleaving Private – Frostbite",
+    ContentEN = "Cleaver Private – Frostbite",
     ContentFR = "Soldat brise-lames — Morsure de givre",
     ContentJP = "フロスト-切込兵",
     ContentKR = "검병·서리",
@@ -78488,7 +80523,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002011"
   },
   Mon_Name_7002012 = {
-    ContentEN = "Cleaving Private – Blast",
+    ContentEN = "Cleaver Private – Blast",
     ContentFR = "Soldat brise-lames — Déflagration",
     ContentJP = "ボム-切込兵",
     ContentKR = "검병·폭파",
@@ -78497,7 +80532,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002012"
   },
   Mon_Name_7002013 = {
-    ContentEN = "Cleaving Private – Corrosion",
+    ContentEN = "Cleaver Private – Corrosion",
     ContentFR = "Soldat brise-lames — Corrosion",
     ContentJP = "ベノム-切込兵",
     ContentKR = "검병·침식",
@@ -78506,7 +80541,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002013"
   },
   Mon_Name_7002014 = {
-    ContentEN = "Cleaving Private – Thunderclap",
+    ContentEN = "Cleaver Private – Thunderclap",
     ContentFR = "Soldat brise-lames — Éclair foudroyant",
     ContentJP = "エレキ-切込兵",
     ContentKR = "검병·벼락",
@@ -78515,7 +80550,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002014"
   },
   Mon_Name_7002015 = {
-    ContentEN = "Cleaving Private – Decay",
+    ContentEN = "Cleaver Private – Decay",
     ContentFR = "Soldat brise-lames — Pourriture cramoisie",
     ContentJP = "ブラッド-切込兵",
     ContentKR = "검병·진홍",
@@ -78524,7 +80559,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002015"
   },
   Mon_Name_7002016 = {
-    ContentEN = "Cleaving Private – Wither",
+    ContentEN = "Cleaver Private – Wither",
     ContentFR = "Soldat brise-lames — Flétrissure",
     ContentJP = "ウィザー-切込兵",
     ContentKR = "검병·메마름",
@@ -78533,7 +80568,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002016"
   },
   Mon_Name_7002017 = {
-    ContentEN = "Cleaving Private – Guardian",
+    ContentEN = "Cleaver Private – Guardian",
     ContentFR = "Soldat brise-lames — Gardien",
     ContentJP = "ガーディアン-切込兵",
     ContentKR = "검병·수호",
@@ -78542,7 +80577,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7002017"
   },
   Mon_Name_7002018 = {
-    ContentEN = "Cleaving Private – Revenge",
+    ContentEN = "Cleaver Private – Revenge",
     ContentFR = "Soldat brise-lames — Représailles",
     ContentJP = "リベンジャー-切込兵",
     ContentKR = "검병·복수",
@@ -78603,6 +80638,24 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     ContentTC = "掠影 劈斬列兵",
     TextMapContent = "掠影 劈斩列兵",
     TextMapId = "Mon_Name_7002024"
+  },
+  Mon_Name_7002025 = {
+    ContentEN = "Cleaver Private – Conquest",
+    ContentFR = "Soldat brise-lames — Conquête",
+    ContentJP = "征伐-切込兵",
+    ContentKR = "검병·정벌",
+    ContentTC = "征伐 劈斬列兵",
+    TextMapContent = "征伐 劈斩列兵",
+    TextMapId = "Mon_Name_7002025"
+  },
+  Mon_Name_7002026 = {
+    ContentEN = "Cleaver Private – Vortex",
+    ContentFR = "Soldat brise-lames — Vortex",
+    ContentJP = "渦流-切込兵",
+    ContentKR = "검병·소용돌이",
+    ContentTC = "渦流 劈斬列兵",
+    TextMapContent = "涡流 劈斩列兵",
+    TextMapId = "Mon_Name_7002026"
   },
   Mon_Name_7002201 = {
     ContentEN = "Cleaver Private – Thunderbolt & Frostbite",
@@ -79595,7 +81648,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7011301"
   },
   Mon_Name_7012001 = {
-    ContentEN = "Cleaving Private Ⅱ",
+    ContentEN = "Cleaver Private Ⅱ",
     ContentFR = "Soldat brise-lames II",
     ContentJP = "切込兵Ⅱ",
     ContentKR = "검병 Ⅱ",
@@ -79604,7 +81657,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012001"
   },
   Mon_Name_7012011 = {
-    ContentEN = "Cleaving Private – Frostbite Ⅱ",
+    ContentEN = "Cleaver Private – Frostbite Ⅱ",
     ContentFR = "Soldat brise-lames II — Morsure de givre",
     ContentJP = "フロスト-切込兵Ⅱ",
     ContentKR = "검병·서리 Ⅱ",
@@ -79613,7 +81666,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012011"
   },
   Mon_Name_7012012 = {
-    ContentEN = "Cleaving Private – Blast Ⅱ",
+    ContentEN = "Cleaver Private – Blast Ⅱ",
     ContentFR = "Soldat brise-lames II — Déflagration",
     ContentJP = "ボム-切込兵Ⅱ",
     ContentKR = "검병·폭파 Ⅱ",
@@ -79622,7 +81675,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012012"
   },
   Mon_Name_7012013 = {
-    ContentEN = "Cleaving Private – Corrosion Ⅱ",
+    ContentEN = "Cleaver Private – Corrosion Ⅱ",
     ContentFR = "Soldat brise-lames II — Corrosion",
     ContentJP = "ベノム-切込兵Ⅱ",
     ContentKR = "검병·침식 Ⅱ",
@@ -79631,7 +81684,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012013"
   },
   Mon_Name_7012014 = {
-    ContentEN = "Cleaving Private – Thunderclap Ⅱ",
+    ContentEN = "Cleaver Private – Thunderclap Ⅱ",
     ContentFR = "Soldat brise-lames II — Éclair foudroyant",
     ContentJP = "エレキ-切込兵Ⅱ",
     ContentKR = "검병·벼락 Ⅱ",
@@ -79640,7 +81693,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012014"
   },
   Mon_Name_7012015 = {
-    ContentEN = "Cleaving Private – Decay Ⅱ",
+    ContentEN = "Cleaver Private – Decay Ⅱ",
     ContentFR = "Soldat brise-lames II — Pourriture cramoisie",
     ContentJP = "ブラッド-切込兵Ⅱ",
     ContentKR = "검병·진홍 Ⅱ",
@@ -79649,7 +81702,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012015"
   },
   Mon_Name_7012016 = {
-    ContentEN = "Cleaving Private – Wither Ⅱ",
+    ContentEN = "Cleaver Private – Wither Ⅱ",
     ContentFR = "Soldat brise-lames II — Flétrissure",
     ContentJP = "ウィザー-切込兵Ⅱ",
     ContentKR = "검병·메마름 Ⅱ",
@@ -79658,7 +81711,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012016"
   },
   Mon_Name_7012017 = {
-    ContentEN = "Cleaving Private – Guardian Ⅱ",
+    ContentEN = "Cleaver Private – Guardian Ⅱ",
     ContentFR = "Soldat brise-lames II — Gardien",
     ContentJP = "ガーディアン-切込兵Ⅱ",
     ContentKR = "검병·수호 Ⅱ",
@@ -79667,7 +81720,7 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapId = "Mon_Name_7012017"
   },
   Mon_Name_7012018 = {
-    ContentEN = "Cleaving Private – Revenge Ⅱ",
+    ContentEN = "Cleaver Private – Revenge Ⅱ",
     ContentFR = "Soldat brise-lames II — Représailles",
     ContentJP = "リベンジャー-切込兵Ⅱ",
     ContentKR = "검병·복수 Ⅱ",
@@ -80368,6 +82421,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "霹雳·复仇 钢拳铁卫",
     TextMapId = "Mon_Name_7018701"
   },
+  Mon_Name_7018702 = {
+    ContentEN = "Ironfist Sentinel – Sacrifice & Glimmer",
+    ContentFR = "Sentinelle poing-de-fer — Sacrifice et Feu résiduel",
+    ContentJP = "バーサーク・フレイム-鉄衛兵",
+    ContentKR = "강철 가디언·희생&잔불",
+    ContentTC = "舍身·殘火 鋼拳鐵衛",
+    TextMapContent = "舍身·残火 钢拳铁卫",
+    TextMapId = "Mon_Name_7018702"
+  },
   Mon_Name_7019001 = {
     ContentEN = "Red-clad Sentinel",
     ContentFR = "Sentinelle rouge",
@@ -80511,6 +82573,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     ContentTC = "枯萎·凜霜 紅衫鐵衛",
     TextMapContent = "枯萎·凛霜 红衫铁卫",
     TextMapId = "Mon_Name_7019701"
+  },
+  Mon_Name_7019702 = {
+    ContentEN = "Red-clad Sentinel – Thunderstorm & Thunderbolt",
+    ContentFR = "Sentinelle rouge — Tempête électrique et Éclair foudroyant",
+    ContentJP = "サンダー・エレキ-赤服兵",
+    ContentKR = "붉은 옷의 가디언·전뢰&벼락",
+    ContentTC = "轉雷·霹靂 紅衫鐵衛",
+    TextMapContent = "转雷·霹雳 红衫铁卫",
+    TextMapId = "Mon_Name_7019702"
   },
   Mon_Name_8001001 = {
     ContentEN = "Blessed Deacon",
@@ -80836,6 +82907,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "爆破·枯萎 蒙恩的先锋",
     TextMapId = "Mon_Name_8002704"
   },
+  Mon_Name_8002705 = {
+    ContentEN = "Blessed Vanguard – Blast & Revenge",
+    ContentFR = "Sentinelle bénie — Déflagration et Représailles",
+    ContentJP = "ボム・リベンジャー-恩寵の前衛",
+    ContentKR = "몽은의 선교사·폭파&복수",
+    ContentTC = "爆破·復仇 蒙恩的先鋒",
+    TextMapContent = "爆破·复仇 蒙恩的先锋",
+    TextMapId = "Mon_Name_8002705"
+  },
   Mon_Name_8003001 = {
     ContentEN = "Blessed Priest",
     ContentFR = "Prêtre béni",
@@ -81015,23 +83095,338 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "浴血·凛霜 蒙恩的神甫",
     TextMapId = "Mon_Name_8003704"
   },
+  Mon_Name_8003705 = {
+    ContentEN = "Blessed Priest – Sacrifice & Frostbite",
+    ContentFR = "Prêtre béni — Sacrifice et Morsure de givre",
+    ContentJP = "バーサーク・フロスト-恩寵の神父",
+    ContentKR = "몽은의 신부·희생&서리",
+    ContentTC = "舍身·凜霜 蒙恩的神甫",
+    TextMapContent = "舍身·凛霜 蒙恩的神甫",
+    TextMapId = "Mon_Name_8003705"
+  },
   Mon_Name_8004001 = {
     ContentEN = "Remnant Light",
-    ContentFR = "Candélabre du songe rémanent",
+    ContentFR = "Candélabre onirique",
     ContentJP = "夢徊の燭台",
     ContentKR = "꿈속을 떠도는 촛대",
     ContentTC = "夢徊燭台",
     TextMapContent = "梦徊烛台",
     TextMapId = "Mon_Name_8004001"
   },
+  Mon_Name_8004011 = {
+    ContentEN = "Remnant Light – Frostbite",
+    ContentFR = "Candélabre onirique — Morsure de givre",
+    ContentJP = "フロスト-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·서리",
+    ContentTC = "凜霜 夢徊燭台",
+    TextMapContent = "凛霜 梦徊烛台",
+    TextMapId = "Mon_Name_8004011"
+  },
+  Mon_Name_8004012 = {
+    ContentEN = "Remnant Light – Blast",
+    ContentFR = "Candélabre onirique — Déflagration",
+    ContentJP = "ボム-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·폭파",
+    ContentTC = "爆破 夢徊燭台",
+    TextMapContent = "爆破 梦徊烛台",
+    TextMapId = "Mon_Name_8004012"
+  },
+  Mon_Name_8004013 = {
+    ContentEN = "Remnant Light – Corrosion",
+    ContentFR = "Candélabre onirique — Corrosion",
+    ContentJP = "ベノム-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·침식",
+    ContentTC = "侵蝕 夢徊燭台",
+    TextMapContent = "侵蚀 梦徊烛台",
+    TextMapId = "Mon_Name_8004013"
+  },
+  Mon_Name_8004014 = {
+    ContentEN = "Remnant Light – Thunderbolt",
+    ContentFR = "Candélabre onirique — Éclair foudroyant",
+    ContentJP = "エレキ-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·벼락",
+    ContentTC = "霹靂 夢徊燭台",
+    TextMapContent = "霹雳 梦徊烛台",
+    TextMapId = "Mon_Name_8004014"
+  },
+  Mon_Name_8004015 = {
+    ContentEN = "Remnant Light – Decay",
+    ContentFR = "Candélabre onirique — Pourriture cramoisie",
+    ContentJP = "ブラッド-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·진홍",
+    ContentTC = "猩紅 夢徊燭台",
+    TextMapContent = "猩红 梦徊烛台",
+    TextMapId = "Mon_Name_8004015"
+  },
+  Mon_Name_8004016 = {
+    ContentEN = "Remnant Light – Wither",
+    ContentFR = "Candélabre onirique — Flétrissure",
+    ContentJP = "ウィザー-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·메마름",
+    ContentTC = "枯萎 夢徊燭台",
+    TextMapContent = "枯萎 梦徊烛台",
+    TextMapId = "Mon_Name_8004016"
+  },
+  Mon_Name_8004017 = {
+    ContentEN = "Remnant Light – Guard",
+    ContentFR = "Candélabre onirique — Gardien",
+    ContentJP = "ガーディアン-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·수호",
+    ContentTC = "守護 夢徊燭台",
+    TextMapContent = "守护 梦徊烛台",
+    TextMapId = "Mon_Name_8004017"
+  },
+  Mon_Name_8004018 = {
+    ContentEN = "Remnant Light – Revenge",
+    ContentFR = "Candélabre onirique — Représailles",
+    ContentJP = "リベンジャー-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·복수",
+    ContentTC = "復仇 夢徊燭台",
+    TextMapContent = "复仇 梦徊烛台",
+    TextMapId = "Mon_Name_8004018"
+  },
+  Mon_Name_8004019 = {
+    ContentEN = "Remnant Light – Icehell",
+    ContentFR = "Candélabre onirique — Geôle de givre",
+    ContentJP = "ブリザード-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·서리옥",
+    ContentTC = "霜獄 夢徊燭台",
+    TextMapContent = "霜狱 梦徊烛台",
+    TextMapId = "Mon_Name_8004019"
+  },
+  Mon_Name_8004020 = {
+    ContentEN = "Remnant Light – Glimmer",
+    ContentFR = "Candélabre onirique — Feu résiduel",
+    ContentJP = "フレイム-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·잔불",
+    ContentTC = "殘火 夢徊燭台",
+    TextMapContent = "残火 梦徊烛台",
+    TextMapId = "Mon_Name_8004020"
+  },
+  Mon_Name_8004021 = {
+    ContentEN = "Remnant Light – Sacrifice",
+    ContentFR = "Candélabre onirique — Sacrifice",
+    ContentJP = "バーサーク-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·희생",
+    ContentTC = "舍身 夢徊燭台",
+    TextMapContent = "舍身 梦徊烛台",
+    TextMapId = "Mon_Name_8004021"
+  },
+  Mon_Name_8004022 = {
+    ContentEN = "Remnant Light – Thunderstorm",
+    ContentFR = "Candélabre onirique — Tempête électrique",
+    ContentJP = "サンダー-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·전뢰",
+    ContentTC = "轉雷 夢徊燭台",
+    TextMapContent = "转雷 梦徊烛台",
+    TextMapId = "Mon_Name_8004022"
+  },
+  Mon_Name_8004023 = {
+    ContentEN = "Remnant Light – Bloodbath",
+    ContentFR = "Candélabre onirique — Bain de sang",
+    ContentJP = "レイズ-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·사혈",
+    ContentTC = "浴血 夢徊燭台",
+    TextMapContent = "浴血 梦徊烛台",
+    TextMapId = "Mon_Name_8004023"
+  },
+  Mon_Name_8004024 = {
+    ContentEN = "Remnant Light – Phantom",
+    ContentFR = "Candélabre onirique — Spectre",
+    ContentJP = "シャドウ-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·스냅",
+    ContentTC = "掠影 夢徊燭台",
+    TextMapContent = "掠影 梦徊烛台",
+    TextMapId = "Mon_Name_8004024"
+  },
+  Mon_Name_8004025 = {
+    ContentEN = "Remnant Light – Conquest",
+    ContentFR = "Candélabre onirique — Conquête",
+    ContentJP = "征伐-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·정벌",
+    ContentTC = "征伐 夢徊燭台",
+    TextMapContent = "征伐 梦徊烛台",
+    TextMapId = "Mon_Name_8004025"
+  },
+  Mon_Name_8004026 = {
+    ContentEN = "Remnant Light – Vortex",
+    ContentFR = "Candélabre onirique — Vortex",
+    ContentJP = "渦流-夢徊の燭台",
+    ContentKR = "꿈속을 떠도는 촛대·소용돌이",
+    ContentTC = "渦流 夢徊燭台",
+    TextMapContent = "涡流 梦徊烛台",
+    TextMapId = "Mon_Name_8004026"
+  },
   Mon_Name_8005001 = {
     ContentEN = "Remnant Verse",
-    ContentFR = "Recueil du songe rémanent",
+    ContentFR = "Recueil onirique",
     ContentJP = "夢徊の詩集",
     ContentKR = "꿈속을 떠도는 시집",
     ContentTC = "夢徊詩集",
     TextMapContent = "梦徊诗集",
     TextMapId = "Mon_Name_8005001"
+  },
+  Mon_Name_8005011 = {
+    ContentEN = "Remnant Verse – Frostbite",
+    ContentFR = "Recueil onirique — Morsure de givre",
+    ContentJP = "フロスト-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·서리",
+    ContentTC = "凜霜 夢徊詩集",
+    TextMapContent = "凛霜 梦徊诗集",
+    TextMapId = "Mon_Name_8005011"
+  },
+  Mon_Name_8005012 = {
+    ContentEN = "Remnant Verse – Blast",
+    ContentFR = "Recueil onirique — Déflagration",
+    ContentJP = "ボム-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·폭파",
+    ContentTC = "爆破 夢徊詩集",
+    TextMapContent = "爆破 梦徊诗集",
+    TextMapId = "Mon_Name_8005012"
+  },
+  Mon_Name_8005013 = {
+    ContentEN = "Remnant Verse – Corrosion",
+    ContentFR = "Recueil onirique — Corrosion",
+    ContentJP = "ベノム-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·침식",
+    ContentTC = "侵蝕 夢徊詩集",
+    TextMapContent = "侵蚀 梦徊诗集",
+    TextMapId = "Mon_Name_8005013"
+  },
+  Mon_Name_8005014 = {
+    ContentEN = "Remnant Verse – Thunderbolt",
+    ContentFR = "Recueil onirique — Éclair foudroyant",
+    ContentJP = "エレキ-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·벼락",
+    ContentTC = "霹靂 夢徊詩集",
+    TextMapContent = "霹雳 梦徊诗集",
+    TextMapId = "Mon_Name_8005014"
+  },
+  Mon_Name_8005015 = {
+    ContentEN = "Remnant Verse – Decay",
+    ContentFR = "Recueil onirique — Pourriture cramoisie",
+    ContentJP = "ブラッド-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·진홍",
+    ContentTC = "猩紅 夢徊詩集",
+    TextMapContent = "猩红 梦徊诗集",
+    TextMapId = "Mon_Name_8005015"
+  },
+  Mon_Name_8005016 = {
+    ContentEN = "Remnant Verse – Wither",
+    ContentFR = "Recueil onirique — Flétrissure",
+    ContentJP = "ウィザー-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·메마름",
+    ContentTC = "枯萎 夢徊詩集",
+    TextMapContent = "枯萎 梦徊诗集",
+    TextMapId = "Mon_Name_8005016"
+  },
+  Mon_Name_8005017 = {
+    ContentEN = "Remnant Verse – Guard",
+    ContentFR = "Recueil onirique — Gardien",
+    ContentJP = "ガーディアン-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·수호",
+    ContentTC = "守護 夢徊詩集",
+    TextMapContent = "守护 梦徊诗集",
+    TextMapId = "Mon_Name_8005017"
+  },
+  Mon_Name_8005018 = {
+    ContentEN = "Remnant Verse – Revenge",
+    ContentFR = "Recueil onirique — Représailles",
+    ContentJP = "リベンジャー-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·복수",
+    ContentTC = "復仇 夢徊詩集",
+    TextMapContent = "复仇 梦徊诗集",
+    TextMapId = "Mon_Name_8005018"
+  },
+  Mon_Name_8005019 = {
+    ContentEN = "Remnant Verse – Icehell",
+    ContentFR = "Recueil onirique — Geôle de givre",
+    ContentJP = "ブリザード-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·서리옥",
+    ContentTC = "霜獄 夢徊詩集",
+    TextMapContent = "霜狱 梦徊诗集",
+    TextMapId = "Mon_Name_8005019"
+  },
+  Mon_Name_8005020 = {
+    ContentEN = "Remnant Verse – Glimmer",
+    ContentFR = "Recueil onirique — Feu résiduel",
+    ContentJP = "フレイム-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·잔불",
+    ContentTC = "殘火 夢徊詩集",
+    TextMapContent = "残火 梦徊诗集",
+    TextMapId = "Mon_Name_8005020"
+  },
+  Mon_Name_8005021 = {
+    ContentEN = "Remnant Verse – Sacrifice",
+    ContentFR = "Recueil onirique — Sacrifice",
+    ContentJP = "バーサーク-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·희생",
+    ContentTC = "舍身 夢徊詩集",
+    TextMapContent = "舍身 梦徊诗集",
+    TextMapId = "Mon_Name_8005021"
+  },
+  Mon_Name_8005022 = {
+    ContentEN = "Remnant Verse – Thunderstorm",
+    ContentFR = "Recueil onirique — Tempête électrique",
+    ContentJP = "サンダー-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·전뢰",
+    ContentTC = "轉雷 夢徊詩集",
+    TextMapContent = "转雷 梦徊诗集",
+    TextMapId = "Mon_Name_8005022"
+  },
+  Mon_Name_8005023 = {
+    ContentEN = "Remnant Verse – Bloodbath",
+    ContentFR = "Recueil onirique — Bain de sang",
+    ContentJP = "レイズ-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·사혈",
+    ContentTC = "浴血 夢徊詩集",
+    TextMapContent = "浴血 梦徊诗集",
+    TextMapId = "Mon_Name_8005023"
+  },
+  Mon_Name_8005024 = {
+    ContentEN = "Remnant Verse – Phantom",
+    ContentFR = "Recueil onirique — Spectre",
+    ContentJP = "シャドウ-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·스냅",
+    ContentTC = "掠影 夢徊詩集",
+    TextMapContent = "掠影 梦徊诗集",
+    TextMapId = "Mon_Name_8005024"
+  },
+  Mon_Name_8005025 = {
+    ContentEN = "Remnant Verse – Conquest",
+    ContentFR = "Recueil onirique — Conquête",
+    ContentJP = "征伐-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·정벌",
+    ContentTC = "征伐 夢徊詩集",
+    TextMapContent = "征伐 梦徊诗集",
+    TextMapId = "Mon_Name_8005025"
+  },
+  Mon_Name_8005026 = {
+    ContentEN = "Remnant Verse – Vortex",
+    ContentFR = "Recueil onirique — Vortex",
+    ContentJP = "渦流-夢徊の詩集",
+    ContentKR = "꿈속을 떠도는 시집·소용돌이",
+    ContentTC = "渦流 夢徊詩集",
+    TextMapContent = "涡流 梦徊诗集",
+    TextMapId = "Mon_Name_8005026"
+  },
+  Mon_Name_8006001 = {
+    ContentEN = "Remnant Horn",
+    ContentFR = "Cor onirique",
+    ContentJP = "夢徊のホルン",
+    ContentKR = "꿈속을 떠도는 호른",
+    ContentTC = "夢徊圓號",
+    TextMapContent = "梦徊圆号",
+    TextMapId = "Mon_Name_8006001"
+  },
+  Mon_Name_8007001 = {
+    ContentEN = "Remnant Violin",
+    ContentFR = "Violon onirique",
+    ContentJP = "夢徊のヴァイオリン",
+    ContentKR = "꿈속을 떠도는 바이올린",
+    ContentTC = "夢徊提琴",
+    TextMapContent = "梦徊提琴",
+    TextMapId = "Mon_Name_8007001"
   },
   Mon_Name_8500001 = {
     ContentEN = "Sibylle",
@@ -81438,6 +83833,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "转雷 蒙恩的苦修士",
     TextMapId = "Mon_Name_8513701"
   },
+  Mon_Name_8513702 = {
+    ContentEN = "Blessed Ascetic – Sovereignty",
+    ContentFR = "Ascète béni — Souveraineté",
+    ContentJP = "オウケン-恩寵の求道者",
+    ContentKR = "몽은의 고수사·왕권",
+    ContentTC = "王權 蒙恩的苦修士",
+    TextMapContent = "王权 蒙恩的苦修士",
+    TextMapId = "Mon_Name_8513702"
+  },
   Mon_Name_8514001 = {
     ContentEN = "Blessed Arbiter",
     ContentFR = "Juge béni",
@@ -81581,6 +83985,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     ContentTC = "霹靂 蒙恩的審判官",
     TextMapContent = "霹雳 蒙恩的审判官",
     TextMapId = "Mon_Name_8514701"
+  },
+  Mon_Name_8514702 = {
+    ContentEN = "Blessed Arbiter – Frostbite",
+    ContentFR = "Juge béni — Morsure de givre",
+    ContentJP = "フロスト-恩寵の審問官",
+    ContentKR = "몽은의 심판관·서리",
+    ContentTC = "凜霜 蒙恩的審判官",
+    TextMapContent = "凛霜 蒙恩的审判官",
+    TextMapId = "Mon_Name_8514702"
   },
   Mon_Name_8515001 = {
     ContentEN = "The Devourer",
@@ -81735,6 +84148,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "转雷 帝皇怒号",
     TextMapId = "Mon_Name_8516701"
   },
+  Mon_Name_8516702 = {
+    ContentEN = "Emperor's Roar – Guard",
+    ContentFR = "Tyran rugissant — Gardien",
+    ContentJP = "ガーディアン-暴帝の怒号",
+    ContentKR = "제황의 포효·수호",
+    ContentTC = "守護 帝皇怒號",
+    TextMapContent = "守护 帝皇怒号",
+    TextMapId = "Mon_Name_8516702"
+  },
   Mon_Name_8517001 = {
     ContentEN = "Yuming",
     ContentFR = "Yuming",
@@ -81761,6 +84183,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     ContentTC = "霹靂 巨闕",
     TextMapContent = "霹雳 巨阙",
     TextMapId = "Mon_Name_8518701"
+  },
+  Mon_Name_8518702 = {
+    ContentEN = "Terracolossus – Glimmer",
+    ContentFR = "Terracolosse — Feu résiduel",
+    ContentJP = "フレイム-巨闕",
+    ContentKR = "거궐·잔불",
+    ContentTC = "殘火 巨闕",
+    TextMapContent = "残火 巨阙",
+    TextMapId = "Mon_Name_8518702"
   },
   Mon_Name_8519001 = {
     ContentEN = "Aurora Express Main Cannon",
@@ -81843,6 +84274,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "凛霜 蜕生者",
     TextMapId = "Mon_Name_8522701"
   },
+  Mon_Name_8522702 = {
+    ContentEN = "Eclosis – Wither",
+    ContentFR = "Transfiguré — Flétrissure",
+    ContentJP = "ウィザー-羽脱せし者",
+    ContentKR = "탈생자·메마름",
+    ContentTC = "枯萎 蛻生者",
+    TextMapContent = "枯萎 蜕生者",
+    TextMapId = "Mon_Name_8522702"
+  },
   Mon_Name_8523001 = {
     ContentEN = "Blessed Paladin",
     ContentFR = "Paladin béni",
@@ -81861,12 +84301,31 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "枯萎 蒙恩的圣骑士",
     TextMapId = "Mon_Name_8523701"
   },
+  Mon_Name_8523702 = {
+    ContentEN = "Blessed Paladin – Revenge",
+    ContentFR = "Paladin béni — Représailles",
+    ContentJP = "リベンジャー-恩寵の聖騎士",
+    ContentKR = "몽은의 성기사·복수",
+    ContentTC = "復仇 蒙恩的聖騎士",
+    TextMapContent = "复仇 蒙恩的圣骑士",
+    TextMapId = "Mon_Name_8523702"
+  },
   Mon_Name_8524001 = {
-    TextMapContent = "恒梦咏叹调【远期待包装】",
+    ContentEN = "Aria of Eternal Dreams",
+    ContentFR = "Aria du rêve éternel",
+    ContentJP = "常夢のアリア",
+    ContentKR = "영원한 꿈의 아리아",
+    ContentTC = "恆夢詠嘆調",
+    TextMapContent = "恒梦咏叹调",
     TextMapId = "Mon_Name_8524001"
   },
   Mon_Name_8525001 = {
-    TextMapContent = "伊黛【远期待包装】",
+    ContentEN = "Idylle",
+    ContentFR = "Idylle",
+    ContentJP = "イディル",
+    ContentKR = "이딜",
+    ContentTC = "伊黛",
+    TextMapContent = "伊黛",
     TextMapId = "Mon_Name_8525001"
   },
   Mon_Name_8527001 = {
@@ -82044,6 +84503,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     TextMapContent = "舍身·爆破 野蜂利刃",
     TextMapId = "Mon_Name_9001702"
   },
+  Mon_Name_9001703 = {
+    ContentEN = "Wildswarm's Sword – Frostbite & Sovereignty",
+    ContentFR = "Lame de l’Essaim — Morsure de givre et Souveraineté",
+    ContentJP = "フロスト・オウケン-スティンソード",
+    ContentKR = "와일드비 칼날·서리&왕권",
+    ContentTC = "凜霜·王權 野蜂利刃",
+    TextMapContent = "凛霜·王权 野蜂利刃",
+    TextMapId = "Mon_Name_9001703"
+  },
   Mon_Name_9002001 = {
     ContentEN = "Wildswarm's Arrow",
     ContentFR = "Flèche de l’Essaim",
@@ -82214,6 +84682,15 @@ In <Highlight>"Commission: Mediation"</>, once a Deceiver is defeated, elite ene
     ContentTC = "霹靂·凜霜 野蜂暗箭",
     TextMapContent = "霹雳·凛霜 野蜂暗箭",
     TextMapId = "Mon_Name_9002702"
+  },
+  Mon_Name_9002703 = {
+    ContentEN = "Wildswarm's Arrow – Guard & Erosion",
+    ContentFR = "Flèche de l’Essaim — Gardien et Brise-armure",
+    ContentJP = "ガーディアン・鎧蝕-スティンアロー",
+    ContentKR = "와일드비 불의의 화살·수호&부식",
+    ContentTC = "守護·蝕甲 野蜂暗箭",
+    TextMapContent = "守护·蚀甲 野蜂暗箭",
+    TextMapId = "Mon_Name_9002703"
   },
   Mon_Name_9003001 = {
     ContentEN = "Toymaker",
@@ -84030,6 +86507,15 @@ What wish, you wonder, keeps them tethered to this world?]],
     TextMapContent = "群花与汽笛的咏叹",
     TextMapId = "MusicScoreName_1014"
   },
+  MusicScoreName_1015 = {
+    ContentEN = "Paradise Lost",
+    ContentFR = "Paradis perdu",
+    ContentJP = "失楽園",
+    ContentKR = "실낙원",
+    ContentTC = "失樂園",
+    TextMapContent = "失乐园",
+    TextMapId = "MusicScoreName_1015"
+  },
   Name_100101 = {
     ContentEN = "Escape the Purgatorio Island",
     ContentFR = "Fuite de l’Île du Purgatoire",
@@ -84740,6 +87226,15 @@ What wish, you wonder, keeps them tethered to this world?]],
     ContentTC = "行於破曉",
     TextMapContent = "行于破晓",
     TextMapId = "Name_120706"
+  },
+  Name_120801 = {
+    ContentEN = "Where the Whistle Calls",
+    ContentFR = "Pour qui retentit le sifflet ?",
+    ContentJP = "汽笛は誰のために鳴る",
+    ContentKR = "누구를 위하여 기적은 울리나",
+    ContentTC = "汽笛為誰而鳴",
+    TextMapContent = "汽笛为谁而鸣",
+    TextMapId = "Name_120801"
   },
   Name_1301 = {
     TextMapContent = "深渊第一部【待包装】",
@@ -88703,6 +91198,132 @@ Those you've helped haven't forgotten your kindness and have sent you a small gi
     ContentTC = "燈火萬華週禮箱",
     TextMapContent = "灯火万华周礼箱",
     TextMapId = "Pack_Name_17_Weekly_01"
+  },
+  Pack_Name_18_CharPiece_01 = {
+    ContentEN = "Thought Chest: Katya",
+    ContentFR = "Coffret de pensées : Katya",
+    ContentJP = "想いの欠片ギフトボックス・カーチャ",
+    ContentKR = "아이디어 패키지·카지아",
+    ContentTC = "思緒禮箱·卡嘉",
+    TextMapContent = "思绪礼箱·卡嘉",
+    TextMapId = "Pack_Name_18_CharPiece_01"
+  },
+  Pack_Name_18_Cosmetic_01 = {
+    ContentEN = "Character Skin Selection – Starlit Ⅱ",
+    ContentFR = "Coffret de sélection d’apparence – Lueur astrale II",
+    ContentJP = "スキン選択ボックス・スターライト・Ⅱ",
+    ContentKR = "선택 코스튬 패키지·별빛 Ⅱ",
+    ContentTC = "自選形象禮箱·星芒·二",
+    TextMapContent = "自选形象礼箱·星芒·二",
+    TextMapId = "Pack_Name_18_Cosmetic_01"
+  },
+  Pack_Name_18_Pack_01 = {
+    ContentEN = "Steamwhistle Myriad Accessory Chest Ⅰ",
+    ContentFR = "Coffret d’accessoires de Myriade – Sifflet I",
+    ContentJP = "汽笛の万華アクセサリーボックス・Ⅰ",
+    ContentKR = "기적 소리 광채 장식 패키지 Ⅰ",
+    ContentTC = "汽笛萬華裝飾禮箱·一",
+    TextMapContent = "汽笛万华装饰礼箱·一",
+    TextMapId = "Pack_Name_18_Pack_01"
+  },
+  Pack_Name_18_Pack_02 = {
+    ContentEN = "Steamwhistle Myriad Accessory Chest Ⅱ",
+    ContentFR = "Coffret d’accessoires de Myriade – Sifflet II",
+    ContentJP = "汽笛の万華アクセサリーボックス・Ⅱ",
+    ContentKR = "기적 소리 광채 장식 패키지 Ⅱ",
+    ContentTC = "汽笛萬華裝飾禮箱·二",
+    TextMapContent = "汽笛万华装饰礼箱·二",
+    TextMapId = "Pack_Name_18_Pack_02"
+  },
+  Pack_Name_18_Pack_03 = {
+    ContentEN = "Steamwhistle Myriad Supply Chest Ⅰ",
+    ContentFR = "Coffret de ravitaillement de Myriade – Sifflet I",
+    ContentJP = "汽笛の万華補給ボックス・Ⅰ",
+    ContentKR = "기적 소리 광채 보급 패키지 Ⅰ",
+    ContentTC = "汽笛萬華補給禮箱·一",
+    TextMapContent = "汽笛万华补给礼箱·一",
+    TextMapId = "Pack_Name_18_Pack_03"
+  },
+  Pack_Name_18_Pack_04 = {
+    ContentEN = "Steamwhistle Myriad Supply Chest Ⅱ",
+    ContentFR = "Coffret de ravitaillement de Myriade – Sifflet II",
+    ContentJP = "汽笛の万華補給ボックス・Ⅱ",
+    ContentKR = "기적 소리 광채 보급 패키지 Ⅱ",
+    ContentTC = "汽笛萬華補給禮箱·二",
+    TextMapContent = "汽笛万华补给礼箱·二",
+    TextMapId = "Pack_Name_18_Pack_04"
+  },
+  Pack_Name_18_Pack_05 = {
+    ContentEN = "Steamwhistle Myriad Supply Chest Ⅲ",
+    ContentFR = "Coffret de ravitaillement de Myriade – Sifflet III",
+    ContentJP = "汽笛の万華補給ボックス・Ⅲ",
+    ContentKR = "기적 소리 광채 보급 패키지 Ⅲ",
+    ContentTC = "汽笛萬華補給禮箱·三",
+    TextMapContent = "汽笛万华补给礼箱·三",
+    TextMapId = "Pack_Name_18_Pack_05"
+  },
+  Pack_Name_18_Pack_06 = {
+    ContentEN = "Steamwhistle Myriad Chest Ⅰ",
+    ContentFR = "Coffret de Myriade – Sifflet I",
+    ContentJP = "汽笛の万華ボックス・Ⅰ",
+    ContentKR = "기적 소리 광채 패키지 Ⅰ",
+    ContentTC = "汽笛萬華禮箱·一",
+    TextMapContent = "汽笛万华礼箱·一",
+    TextMapId = "Pack_Name_18_Pack_06"
+  },
+  Pack_Name_18_Pack_07 = {
+    ContentEN = "Steamwhistle Myriad Chest Ⅱ",
+    ContentFR = "Coffret de Myriade – Sifflet II",
+    ContentJP = "汽笛の万華ボックス・Ⅱ",
+    ContentKR = "기적 소리 광채 패키지 Ⅱ",
+    ContentTC = "汽笛萬華禮箱·二",
+    TextMapContent = "汽笛万华礼箱·二",
+    TextMapId = "Pack_Name_18_Pack_07"
+  },
+  Pack_Name_18_Pack_08 = {
+    ContentEN = "Steamwhistle Myriad Chest Ⅲ",
+    ContentFR = "Coffret de Myriade – Sifflet III",
+    ContentJP = "汽笛の万華ボックス・Ⅲ",
+    ContentKR = "기적 소리 광채 패키지 Ⅲ",
+    ContentTC = "汽笛萬華禮箱·三",
+    TextMapContent = "汽笛万华礼箱·三",
+    TextMapId = "Pack_Name_18_Pack_08"
+  },
+  Pack_Name_18_PopUp_01 = {
+    ContentEN = "Steamwhistle Myriad Support Chest Ⅰ",
+    ContentFR = "Coffret de soutien de Myriade – Sifflet I",
+    ContentJP = "汽笛の万華支援ボックス・Ⅰ",
+    ContentKR = "기적 소리 광채 지원 패키지 Ⅰ",
+    ContentTC = "汽笛萬華支援禮箱·一",
+    TextMapContent = "汽笛万华支援礼箱·一",
+    TextMapId = "Pack_Name_18_PopUp_01"
+  },
+  Pack_Name_18_PopUp_02 = {
+    ContentEN = "Steamwhistle Myriad Support Chest Ⅱ",
+    ContentFR = "Coffret de soutien de Myriade – Sifflet II",
+    ContentJP = "汽笛の万華支援ボックス・Ⅱ",
+    ContentKR = "기적 소리 광채 지원 패키지 Ⅱ",
+    ContentTC = "汽笛萬華支援禮箱·二",
+    TextMapContent = "汽笛万华支援礼箱·二",
+    TextMapId = "Pack_Name_18_PopUp_02"
+  },
+  Pack_Name_18_PopUp_03 = {
+    ContentEN = "Steamwhistle Myriad Support Chest Ⅲ",
+    ContentFR = "Coffret de soutien de Myriade – Sifflet III",
+    ContentJP = "汽笛の万華支援ボックス・Ⅲ",
+    ContentKR = "기적 소리 광채 지원 패키지 Ⅲ",
+    ContentTC = "汽笛萬華支援禮箱·三",
+    TextMapContent = "汽笛万华支援礼箱·三",
+    TextMapId = "Pack_Name_18_PopUp_03"
+  },
+  Pack_Name_18_Weekly_01 = {
+    ContentEN = "Steamwhistle Myriad Weekly Chest",
+    ContentFR = "Coffret hebdomadaire de Myriade – Sifflet",
+    ContentJP = "汽笛の万華週間ギフトボックス",
+    ContentKR = "기적 소리 광채 주간 패키지",
+    ContentTC = "汽笛萬華週禮箱",
+    TextMapContent = "汽笛万华周礼箱",
+    TextMapId = "Pack_Name_18_Weekly_01"
   },
   Pack_Name_Battle_Dispatch_1 = {
     ContentEN = "Battle Reward Pack Lv. 1",
@@ -103537,6 +106158,14 @@ It was originally set up so the Drifters could spar and hone their craft, but ov
     TextMapContent = "军团士兵交给维吉尔的镇民审讯报告，此为珍妮·布朗特的口供。",
     TextMapId = "READ_DESC_2000139"
   },
+  READ_DESC_2000140 = {
+    TextMapContent = "《九神颂歌·节选》描述，【待包装】",
+    TextMapId = "READ_DESC_2000140"
+  },
+  READ_DESC_2000141 = {
+    TextMapContent = "《筑梦仪式通论·第一章》描述，【待包装】",
+    TextMapId = "READ_DESC_2000141"
+  },
   READ_DESC_20600 = {
     ContentEN = "A collection of enigmatic pages discovered by chance. Some are delicate scrolls of fine parchment; others, freshly printed sheets with ink still crisp and dark. A few are no more than torn scraps from half-used notebooks. Whether neatly penned or barely legible, they all share one thing in common — each contains a hint pointing to the whereabouts of a hidden treasure.",
     ContentFR = "Une collection de feuillets énigmatiques trouvés au hasard de vos pérégrinations.\nCertains sont de délicats rouleaux de parchemin, d’autres encore portent l’odeur fraîche d’une encre à peine sèche ; quelques-uns ne sont que des lambeaux arrachés à la hâte d’un vieux carnet.\nOrdonnées ou illisibles, détaillées ou brouillonnes, toutes partagent pourtant un même trait manifeste : chacune indique, à sa manière, l’emplacement d’un \"trésor\".",
@@ -104833,6 +107462,24 @@ It was originally set up so the Drifters could spar and hone their craft, but ov
     TextMapContent = "珍妮·布朗特的口供",
     TextMapId = "READ_NAME_2000139"
   },
+  READ_NAME_2000140 = {
+    ContentEN = "Canticle of the Great Nine (Excerpt)",
+    ContentFR = "Hymne aux Neuf Dieux (extrait)",
+    ContentJP = "『九神讃歌・抜粋』",
+    ContentKR = "〈아홉 신의 송가·발췌〉",
+    ContentTC = "《九神頌歌·節選》",
+    TextMapContent = "《九神颂歌·节选》",
+    TextMapId = "READ_NAME_2000140"
+  },
+  READ_NAME_2000141 = {
+    ContentEN = "A General Treatise on Dreamweaving Rituals: Chapter 1",
+    ContentFR = "Traité du rituel de tissage des rêves — Chapitre I",
+    ContentJP = "『夢織りの儀式概論・第1章』",
+    ContentKR = "〈직몽 의식 통론·제1장〉",
+    ContentTC = "《築夢儀式通論·第一章》",
+    TextMapContent = "《筑梦仪式通论·第一章》",
+    TextMapId = "READ_NAME_2000141"
+  },
   READ_NAME_20602 = {
     ContentEN = "Purgatorio Island: Volume Ⅰ",
     ContentFR = "Île du Purgatoire — Tome I",
@@ -105945,7 +108592,7 @@ All glory to our Emperor.]],
     TextMapId = "READ_TEXT_2000062"
   },
   READ_TEXT_2000063 = {
-    ContentEN = "Ⅶ. The Proclamation of Vengeance\n \n Dis Galea returned into the snowbound wilderness.\n \n Words forsook him; darkness veiled his sight without end.\n \n In silence he recalled his brother's face.\n \n Had he yet trod the sacred halls of Elysium,\n \n He would have cried aloud the names of the Great Nine,\n \n Entreating the power that guides the fallen home.\n \n But blind faith was long renounced, the idols cast down,\n \n And death itself bore witness: the gods were gone.\n \n So the host kept silence, and with Dis Galea they mourned wordlessly.\n \n The soldiers, wrath bound in silence, awaited his command.\n \n The frozen earth trembled beneath his wrath.\n \n Three days and three nights his silence endured.\n \n The host waited, and waited still — for their lord to call forth vengeance, to cast the demons into dust.\n \n At last he spoke, slow and measured: \"Leave these snows. Let us bide our time.\n \n The Charon are indeed our foes; yet more loathsome still is our own frailty.\n \n The demons bear no Solarian virtue. They wield their strength in wanton excess.\n \n Then must we forge a strength redoubled, to cast them down and bind them fast in chains.\n \n Better to gather strength, to lie low in wait for a just vengeance,\n \n Than to squander rage to our common ruin.\"",
+    ContentEN = "Ⅶ. The Proclamation of Vengeance\n \nDis Galea returned into the snowbound wilderness.\n \nWords forsook him; darkness veiled his sight without end.\n \nIn silence he recalled his brother's face.\n \nHad he yet trod the sacred halls of Elysium,\n \nHe would have cried aloud the names of the Great Nine,\n \nEntreating the power that guides the fallen home.\n \nBut blind faith was long renounced, the idols cast down,\n \nAnd death itself bore witness: the gods were gone.\n \nSo the host kept silence, and with Dis Galea they mourned wordlessly.\n \nThe soldiers, wrath bound in silence, awaited his command.\n \nThe frozen earth trembled beneath his wrath.\n \nThree days and three nights his silence endured.\n \nThe host waited, and waited still — for their lord to call forth vengeance, to cast the demons into dust.\n \nAt last he spoke, slow and measured: \"Leave these snows. Let us bide our time.\n \nThe Charon are indeed our foes; yet more loathsome still is our own frailty.\n \nThe demons bear no Solarian virtue. They wield their strength in wanton excess.\n \nThen must we forge a strength redoubled, to cast them down and bind them fast in chains.\n \nBetter to gather strength, to lie low in wait for a just vengeance,\n \nThan to squander rage to our common ruin.",
     ContentFR = "VII) Proclamation de vengeance\n\nDis Galea revint sur la plaine enneigée.\nLes mots lui manquaient ;\nune nuit sans bords lui voilait les yeux.\n\nEn silence, il revoyait le visage de son frère.\n\nS’il était encore resté dans les salles sacrées de l’Église Élyséenne,\nil aurait crié les noms des Neuf Dieux,\nimploré la puissance qui ramène les morts au rivage.\n\nMais il avait renoncé à la foi aveugle,\nbrisé les idoles,\net la mort, désormais,\ntémoignait d’une seule vérité :\nles dieux n’étaient plus.\n\nAlors, tous se turent,\nportant avec Dis Galea un deuil muet.\n\nLes soldats, la colère serrée dans la gorge,\nattendaient son ordre.\n\nLa terre gelée elle-même frémissait sous le poids de sa rage.\n\nTrois jours, trois nuits son silence dura.\n\nIls attendaient, attendaient encore,\nqu’il déverse une vengeance qui les emmènerait, démons et humains confondus,\nen poussière.\n\nEnfin, il parla, d’une voix lente, posée :\n« Quittons ces étendues de neige. Attendons. Les Charons sont nos ennemis, certes.\nMais plus détestable encore est notre propre faiblesse.\nLes démons ne possèdent aucune vertu solarienne ;\nils abusent de leur force sans retenue.\n\nAlors nous devons forger une force deux fois plus grande,\npour les renverser et les enchaîner.\n\nPlutôt que de troquer notre colère contre une ruine partagée,\nmieux vaut amasser notre puissance,\nnous tapir dans l’ombre et guetter le jour de la juste vengeance. »",
     ContentJP = "VII.復讐の宣告\n \n ディズ・ガレアは雪原へ戻った\n \n 彼は言葉を失い 双眸は果てなき闇に覆われていた\n \n 黙して血族の面影を思い返す\n \n もし彼がまだエリュシオン礼賛会にいたら\n \n 必ずや九柱の神の御名を声高に唱えただろう\n \n 亡者を帰還させる大いなる力を願い求めただろう\n \n だがすでに盲信を棄て 神像を打ち壊した以上\n \n 死はすなわち神明が存在しない鉄の証明であった\n \n そこで人々は口を閉ざし ディズ・ガレアと共に沈黙した\n \n 憤怒に燃える兵士たちは彼の号令を静かに待ち受けた\n \n 氷に閉ざされた大地は彼の怒りに慄いた\n \n ディズ・ガレアの沈黙は三日三晩継続した\n \n 人々は待った――悪魔と共に塵と化す復讐が醸し出されるのを\n \n だが彼がゆるやかに口にしたのはただ一言――雪原を離れ 時を静かに待て\n \n カロン族こそ我らの仇敵である だがさらに憎むべきは己の無力だ\n \n 悪魔にはソラの道徳などなく すでに力に溺れている\n \n ならば我らはその倍の暴力を得て 彼らを残らず隷属させねばならぬ\n \n 一時の武力で相討ちするよりも\n \n 力を蓄え 潜み 復讐の時を待つほうがよい",
     ContentKR = "7. 복수 선언\n\n설원으로 돌아온 디스 갈레아\n \n끝없는 어둠에 잠긴 두 눈으로 말을 잇지 못하고\n \n조용히 형제의 얼굴을 떠올렸네\n \n엘리시안 교회의 품을 떠나지 않았다면\n \n그는 아홉 신의 이름을 높이 외치며\n \n망자를 돌려보내는 위대한 권능을 바라보았으리라\n \n그러나 눈 먼 신앙을 버리고 신상을 파괴한 지금\n \n죽음이야말로 신의 부재를 알리는 확실한 증거일지니\n \n그리하여 모두 디스 갈레아와 함께 침묵했네\n \n분노에 찬 병사들은 그의 호령을 기다리고\n \n얼어붙은 대지는 그의 분노에 몸서리쳤노라\n \n디스 갈레아의 분노는 사흘 밤낮으로 이어졌고\n \n모두는 악마와 공멸할 복수의 시간을 기다렸네\n \n그러나 그는 말했네, 설원을 떠나 때를 기다리자고\n \n카론은 우리의 원수지만 그보다 가증스러운 것은 우리의 무력함이로다\n \n악마는 솔라와 달리 도리를 몰라 힘을 함부로 휘두르니\n \n그들 모두를 노예로 삼으려면 더 큰 힘이 필요하노라\n \n섣부른 무력으로 공멸을 자초하기보다\n \n힘을 비축하고 조용히 복수의 그날을 기다림이 마땅하도다",
@@ -106843,6 +109490,68 @@ Oh, right. My name's Tom. Don't know my last name. I didn't lose my memory or an
     ContentTC = "我叫珍妮·布朗特，只是個住在丹流城的普通市民而已。如果一定要說有什麼特別的，就是年輕時膽子大，又特別好面子吧。\n兩年前，我在咖啡店喝茶時，聽到有人在繪聲繪色地聊一些阿爾卡諾山的傳說，就忍不住笑話他們，這種騙小孩的都市傳說也能被嚇到。\n結果他們非要跟我打賭說那些傳聞都是真的。我自然是不信的，就接下了他們的賭約，親自來阿爾卡諾山旅行一趟。\n結果就是長官們看到的這樣……我一來，就被兔媽媽困在這裡兩年。唉……都這麼大歲數了，當時我非爭那一口氣做什麼……唉……\n\n（受害者與我們分享了一些關於阿爾卡諾山的傳聞，無過多有效資訊。）",
     TextMapContent = "我叫珍妮·布朗特，只是个住在丹流城的普通市民而已。如果一定要说有什么特别的，就是年轻时胆子大，又特别好面子吧。\n两年前，我在咖啡店喝茶时，听到有人在绘声绘色地聊一些阿尔卡诺山的传说，就忍不住笑话他们，这种骗小孩的都市传说也能被吓到。\n结果他们非要跟我打赌说那些传闻都是真的。我自然是不信的，就接下了他们的赌约，亲自来阿尔卡诺山旅行一趟。\n结果就是长官们看到的这样……我一来，就被兔妈妈困在这里两年。唉……都这么大岁数了，当时我非争那一口气做什么……唉……\n\n（受害者与我们分享了一些关于阿尔卡诺山的传闻，无过多有效信息。）",
     TextMapId = "READ_TEXT_2000139"
+  },
+  READ_TEXT_2000140 = {
+    ContentEN = [[
+Golden roots embrace the earth; Saeculum writes eternity's chronicle.
+Life buds upon the branches; the Primordial Deity watches over the first light of all things.
+
+Red flames light the road ahead; Aegis reads aloud a proclamation of the future.
+At time's end, the Deity of the Future keeps vigil and bows in greeting to tomorrow.
+
+Stars wheels beneath the deep-blue veil of night; Meteoron inscribes the laws of the heavens.
+Teaching the ways of nature and philosophy, the Deity of the Stars ordains laws in the celestial depths.
+
+Blue-green waters wash away pain; Pneuma bids the shadow of death farewell.
+Waters of comfort and healing flow; the Deity of Health keeps mortals safe and well.
+
+The bright sun hangs high above the mortal world; Adytum guides us in morality and faith.
+Light floods the heart's shadowed valleys; the Deity of Light shows the lost their way.
+
+An amber shadow passes through streets and lanes; Drachma sets the measure of prosperity.
+Trade flows beneath the town's lamps; the Deity of Wealth brings abundance to its lamplit streets.
+
+A green wind turns the pages of all things; Logos writes, kindling inspiration.
+Art and creation flourish with the wind; the Deity of Insight turns the heart's voice into verses.
+
+Violet lightning tempers a great steel hammer; Dioptra forges the bones of machines.
+Artisans' hammers ring like peals of thunder; the Deity of Craft makes gears and stars sing as one.
+
+High above the mortal world, the silver moon gazes down; Fusa weaves the threads of fate.
+<H>The last deity to manifest watches over all beings; the Deity of Fate lets none wander in confusion.</>
+
+O Great Nine, may your names be sung through ages untold,
+And may we never lose our way in this mortal world.]],
+    ContentFR = "Des racines d’or enlacent la terre, Saeculum écrit le chapitre de l’éternité,\nLa vie bourgeonne au bout des branches, et le Dieu primordial veille sur la première lumière de toute chose.\n \nLe feu écarlate éclaire les chemins encore à venir, Aegis proclame le manifeste du futur,\nVeillant au bout du temps, le Dieu de l’Avenir ouvre la porte de demain.\n \nSous le voile nocturne d’un bleu profond tourne une mer d’étoiles, Meteoron consigne les lois du firmament,\nIl transmet les enseignements de la nature et de la philosophie, et le Dieu des Étoiles légifère au cœur de l’espace profond.\n \nLes eaux turquoise lavent la douleur, Pneuma chasse l’ombre de la mort,\nLes flots de consolation et de guérison s’écoulent, et la Déesse de la Santé veille sur la paix des mortels.\n \nLe soleil blanc trône au-dessus du monde, Adytum guide la foi et la morale,\nLa lumière pénètre les vallées obscures du cœur, et le Dieu de la Lumière montre la voie aux égarés.\n \nL’ombre orangée traverse rues et ruelles, Drachma fixe la mesure de la prospérité,\nLe commerce circule sous les lumières des villes, et le Dieu des Richesses fait prospérer les rues et les foyers.\n \nLe vent vert tourne les pages du monde, Logos y inscrit l’étincelle de l’inspiration,\nLes arts et la création croissent au gré du vent, et le Dieu de la Connaissance change la voix du cœur en chant.\n \nLa foudre violette trempe le marteau d’acier, Dioptra forge l’ossature des machines,\nLes coups des artisans grondent comme le tonnerre, et la Déesse des Artisans fait chanter ensemble les rouages et les étoiles.\n \nLa lune d’argent trône dans le ciel et contemple le monde, Fusa tisse les fils du destin,\n<H>Première à se révéler, dernière à se manifester, elle veille sur tous les êtres, et la Déesse du Destin empêche la vie de se perdre dans les brumes.</>\n \nÔ Neuf Dieux, puissent vos noms être chantés durant mille milliards d’années,\nPuissions-nous ne jamais perdre notre chemin dans le monde des mortels.",
+    ContentJP = "金色の根は大地を抱き、サエクルムは永遠の章を記す。\n枝先より命は芽吹き、原初の神は万物の初光を見守る。\n\n紅き炎は未踏の道を照らし、アイギスは未来の宣言を読み上げる。\n時の果てに立ち、未来の神は明日の扉を叩く。\n\n深き青の夜空に星海は巡り、ミディオレンは蒼穹の律を記す。\n自然と哲学を説き、星空の神は深宇宙に法を定める。\n\n青碧の水は苦痛を洗い流し、プネウマは死の影を送り出す。\n慰めと癒やしの水は流れ、健康の神は人の世の安寧を守る。\n\n白日は地上高くに輝き、アディトゥムは道徳と信仰を導く。\n光は心の深き谷まで照らし、光明の神は迷える者に道を示す。\n\n橙の影は街路を抜け、ドラクマは繁栄の尺度を定める。\n街の灯の下に商いは巡り、財貨の神は市井の暮らしを潤す。\n\n緑の風は万物の書を開き、ロゴスは霊感の火種を記す。\n文芸と創作は風とともに育ち、霊知の神は心の声を歌へと変える。\n\n紫電は鋼の大槌を鍛え、ディオプラは機械の骨を鋳る。\n職人の槌音は雷のように響き、工匠の神は歯車と星々に歌を合わせる。\n\n銀月は高く人の世を見下ろし、フサは運命の糸を紡ぐ。\n<H>最後の顕聖者は衆生を見守り、運命の神は命を迷妄から救う。</>\n\n九神よ、御名が幾万億年も歌い継がれんことを。\n我らがこの世で、永遠に道を見失わぬことを。",
+    ContentKR = "금빛 나무뿌리가 흙을 감싸 안고, 세쿨렘이 영원의 장을 써 내려가며,\n가지 끝에서는 생명이 움트고, 태초의 신은 만물이 처음 맞이한 빛을 굽어본다.\n\n붉은 불꽃이 아직 발길 닿지 않은 길을 밝히고, 아이기스가 미래의 선언을 낭독하며,\n시간의 끝에서 모든 것을 지켜보는 미래의 신은, 다가올 내일을 맞이한다.\n\n검푸른 밤장막 아래 별바다가 소용돌이치고, 미디올룬은 창공의 율법을 써 내려가며,\n자연과 철학의 이치를 전하고, 별하늘의 신은 심우주에 법을 세운다.\n\n청록빛 물결이 고통을 씻어 내고, 프뉴마가 죽음의 그림자를 떠나보내며,\n위로와 치유의 물이 흐르고, 건강의 신은 인간 세상의 평안을 지킨다.\n\n흰 태양이 속세 위에 높이 걸리고, 아디툼은 도덕과 신앙을 이끌며,\n광명이 마음 깊은 골짜기까지 비추고, 광명의 신은 길 잃은 이들에게 나아갈 방향을 일러 준다.\n\n주황빛 그림자가 거리와 골목을 누비고, 드라크마는 번영의 척도를 정하며,\n마을의 등불 아래 상업의 흐름이 이어지고, 재물의 신은 저잣거리 등불마다 풍요를 더한다.\n\n초록 바람이 만물의 책장을 넘기고, 로고스는 영감의 불씨를 글로 옮기며,\n문예와 창작이 바람을 따라 자라나고, 영지의 신은 마음속 소리를 노래로 빚어 낸다.\n\n보랏빛 우레가 거대한 강철 망치를 벼리고, 디오프라는 기계의 뼈대를 주조하며,\n장인들의 망치 소리가 천둥처럼 울려 퍼지고, 장인의 신은 톱니바퀴와 별이 함께 노래하게 한다.\n\n은빛 달이 높이 걸려 인간 세상을 굽어보고, 포르소는 운명의 실을 잣으며,\n<H>마지막으로 현신한 성자가 뭇 생명을 지켜보고, 운명의 신은 생명이 미몽에 빠지지 않도록 이끈다.</>\n\n아홉 신이시여, 원하옵건대 그대들의 이름이 억만 년의 세월을 넘어 울려 퍼지게 하시고,\n저희가 속세에서 길을 잃지 않고 영원히 올바른 길을 걷게 하소서.",
+    ContentTC = "金色樹根擁抱泥土，塞庫勒姆寫下永恆篇章，\n生命自枝頭萌發，原初神守望萬物初光。\n\n紅火照亮未至之路，艾伊基斯宣讀未來宣言，\n在時間盡頭守望，未來神把明天叩見。\n\n幽藍夜幕星海旋轉，米笛奧倫書寫蒼穹之律，\n為自然與哲學傳道，星空神立法於深空。\n\n青碧之水洗滌痛楚，普涅瑪送別死之陰影，\n撫慰與療愈之水流淌，健康神守人間安寧。\n\n白日高懸塵世之上，阿狄圖姆引領道德信仰，\n光明照徹心靈幽谷，光明神讓迷途者看見方向。\n\n橙黃之影穿過街巷，德拉克瑪指定繁榮尺度，\n商業在城鎮燈下流轉，財帛神讓市井燈火富足。\n\n綠風翻開萬物書頁，邏各斯書寫靈感火種，\n文藝與創作隨風生長，靈知神讓心聲化作歌詠。\n\n紫雷淬鍊鋼鐵巨錘，狄歐普拉鑄造機械之骨，\n匠人錘聲如陣陣雷鳴，工匠神讓齒輪與星辰同歌。\n\n銀月高懸俯瞰人間，芙薩紡織命運絲線，\n<H>最後的顯聖者守望眾生，命運神讓生命不陷迷濛。</>\n\n九神啊，願你們的名被萬億年傳唱，\n願我等在塵世永不迷失方向。",
+    TextMapContent = "金色树根拥抱泥土，塞库勒姆写下永恒篇章，\n生命自枝头萌发，原初神守望万物初光。\n\n红火照亮未至之路，艾伊基斯宣读未来宣言，\n在时间尽头守望，未来神把明天叩见。\n\n幽蓝夜幕星海旋转，米笛奥伦书写苍穹之律，\n为自然与哲学传道，星空神立法于深空。\n\n青碧之水洗涤痛楚，普涅玛送别死之阴影，\n抚慰与疗愈之水流淌，健康神守人间安宁。\n\n白日高悬尘世之上，阿狄图姆引领道德信仰，\n光明照彻心灵幽谷，光明神让迷途者看见方向。\n\n橙黄之影穿过街巷，德拉克玛指定繁荣尺度，\n商业在城镇灯下流转，财帛神让市井灯火富足。\n\n绿风翻开万物书页，逻各斯书写灵感火种，\n文艺与创作随风生长，灵知神让心声化作歌咏。\n\n紫雷淬炼钢铁巨锤，狄欧普拉铸造机械之骨，\n匠人锤声如阵阵雷鸣，工匠神让齿轮与星辰同歌。\n\n银月高悬俯瞰人间，芙萨纺织命运丝线，\n<H>最后的显圣者守望众生，命运神让生命不陷迷蒙。</>\n\n九神啊，愿你们的名被万亿年传唱，\n愿我等在尘世永不迷失方向。",
+    TextMapId = "READ_TEXT_2000140"
+  },
+  READ_TEXT_2000141 = {
+    ContentEN = [[
+The dreamweaving ritual is the fundamental rite through which dreamweavers of Elysium enter the realm of dreams and practise dream magic. They do so using music or song, with the permission of Fusa, deity of fate.
+Practitioners must understand that music and song are more than mere accompaniment: they are the conduits that carry a dreamweaver's will and magic into dreams. The ritual's success or failure depends on the dreamweaver's command of music, their sensitivity to dreams and the stability of their own soul.
+
+Dreamweaving rituals are divided into three tiers according to the dreamweaver's level of ability.
+
+Basic Dreamweaving Ritual: Dream Observation.
+The basic ritual allows dreamweavers to enter and observe the dreams of others. At this tier, the guiding principle is to "enter a dream without disturbing it": practitioners may only watch its scenes unfold, without interfering with the people or events within it. Apprentices should first learn to keep their own music steady, lest they lose themselves in another person's dream visions.
+
+Intermediate Dreamweaving Ritual: Dream Weaving.
+The intermediate ritual allows dreamweavers to weave and alter dreams for others. At this stage, dreamweavers can use music to guide dream imagery and reshape the structure of dreams, but must still adhere to the ethics of dreamweaving and remain within the limits prescribed for the ritual. <H>Those who master the intermediate dreamweaving ritual are eligible to become specialised priests known as "Chanters".</> The title of Chanter denotes not merely a dreamweaver's rank, but a duty to listen to, guide and guard dreams.
+
+Advanced Dreamweaving Ritual: Shared Dreams and Divine Revelation.
+The advanced ritual allows a dreamweaver to weave a single dream for several people at once, connecting all participants' souls within that shared dream so that they may hear divine teachings and revelations. This ritual places exceptional demands on a dreamweaver's musical magic and their soul's ability to bear the strain, and only a very few can preside over it. Practitioners must not attempt it without authorisation; any involvement in an advanced ritual requires rigorous screening and supervision.
+
+Thus, dreamweaving rituals are organised into three tiers, progressing from observation to weaving and then to shared dreams. Each tier has its own permitted practices. Apprentices must progress through their training one tier at a time and never perform rituals above their tier.]],
+    ContentFR = "Le rituel de tissage des rêves est le rituel fondamental par lequel les tisseurs de rêves d’Élysium, avec l’autorisation de Fusa, divinité du Destin, utilisent la mélodie ou le chant comme médium afin de pénétrer dans le royaume des rêves et d’y exercer la magie onirique.\n \nLes pratiquants doivent retenir ceci : la mélodie et le chant ne sont pas de simples accompagnements, mais le fil conducteur par lequel la volonté et la magie du tisseur de rêves pénètrent dans le rêve. La réussite du rituel dépend de sa maîtrise de la mélodie, de sa sensibilité aux rêves et de la stabilité de son âme.\n \nSelon le degré de maîtrise du tisseur de rêves, le rituel se divise en trois degrés.\n \nPremier degré du rituel de tissage des rêves : Observation du rêve.\n \nCe rituel permet au tisseur de rêves d’entrer dans le rêve d’autrui afin de l’observer. À ce degré, le principe fondamental est « entrer dans le rêve sans le troubler » : le pratiquant ne peut qu’observer les scènes et l’évolution du rêve, sans interagir avec les personnes présentes ni intervenir dans les événements qui s’y déroulent. Les apprentis doivent d’abord apprendre à stabiliser leur propre mélodie afin de ne pas se perdre dans les images oniriques d’autrui.\n \nDeuxième degré du rituel de tissage des rêves : Tissage du rêve.\n \nCe rituel permet au tisseur de rêves de tisser un rêve pour autrui et d’en modifier le contenu. À ce degré, il est capable de guider les images oniriques par la mélodie et de remodeler la structure du rêve, mais doit toujours respecter scrupuleusement l’éthique des rêves et les limites du rituel. <H>Ceux qui maîtrisent le deuxième degré du rituel de tissage des rêves remplissent les conditions pour devenir des prêtres spéciaux appelés « Chantres ».</> Le titre de Chantre n’est pas seulement un rang parmi les tisseurs de rêves : il désigne également la charge d’écouter, de guider et de protéger les rêves.\n \nTroisième degré du rituel de tissage des rêves : Rêve partagé et oracle.\n \nCe rituel permet au tisseur de rêves de tisser simultanément un même rêve pour plusieurs personnes, reliant les âmes de tous les participants au sein d’un rêve commun afin qu’ils puissent entendre les enseignements et les révélations des dieux. Ce degré exige une maîtrise exceptionnelle de la magie mélodique ainsi qu’une âme capable d’en supporter le poids, et seuls de très rares tisseurs de rêves sont aptes à le diriger. Les pratiquants ne doivent jamais tenter ce rituel de leur propre initiative ; tout rituel de troisième degré doit faire l’objet d’un examen rigoureux et d’une supervision stricte.\n \nEn somme, le rituel de tissage des rêves progresse de l’observation au tissage, puis du tissage au rêve partagé. Ces trois degrés se succèdent et chacun possède ses propres prérogatives. Les apprentis doivent progresser dans l’ordre et ne jamais pratiquer un rituel d’un degré supérieur au leur.",
+    ContentJP = "夢織りの儀式とは、エリュシオンの夢織り人が運命の神フサの許しを得て、音律や歌声を媒介に夢の領域へ入り、夢の魔法を行使するための基本儀式である。\n修習者は心得ておかねばならない。音律と歌声は単なる伴奏ではなく、夢織り人の意志と魔力を夢へ導く糸口である。儀式の成否は、音律を操る力、夢を感じ取る力、そして自らの魂の安定にかかっている。\n\n夢織り人の力量に応じて、夢織りの儀式は三つの段階に分かれる。\n\n初級の夢織りの儀式：夢の観測。\n初級儀式では、他者の夢に入り、その夢を観測できる。この段階の要諦は「夢に入れど、夢を乱さず」にある。修習者に許されるのは夢の情景と移ろいを見ることのみであり、夢の中の人や出来事に干渉してはならない。見習いはまず自らの音律を安定させ、他者の夢に入っても、その夢の姿に惑わされぬよう修練すべきである。\n\n中級の夢織りの儀式：夢の編織。\n中級儀式では、他者のために夢を織り、その夢を変えることができる。この段階に至った夢織り人は、音律によって夢の姿を導き、夢の構造を作り直せる。しかし、夢に関わる倫理と儀式の限界を厳守しなければならない。<H>中級の夢織りの儀式に通じた者は、特別な司祭――「司音」となる資格を得る。</>司音は夢織り人の位階であるだけでなく、夢の声を聴き、導き、守る職務でもある。\n\n上級の夢織りの儀式：夢の共有と神託。\n上級儀式では、複数人のために同じ夢を同時に織り、参加者全員の魂を一つの夢の中で結びつけ、神の教えと啓示を聴くことができる。この段階では、夢織り人の音律の魔力と魂の許容量に極めて高い資質が求められるため、執り行える者はごくわずかである。修習者は独断で試みてはならない。上級儀式に関わる場合は、必ず厳密な適性審査と監督を受けねばならない。\n\n以上のように、夢織りの儀式は観測から編織へ、編織から夢の共有へと進む。三つの段階は順を追って進み、それぞれに許される範囲がある。見習いは段階に従って修練し、己の段階を超える儀式を行ってはならない。",
+    ContentKR = "직몽 의식은 엘리시안의 직몽사들이 운명의 신 포르소의 허락을 받아 행하는 근본 의식으로, 음률이나 노랫소리를 매개로 꿈의 영역에 들어가 꿈 마법을 펼치는 데 쓰인다.\n\n음률과 노랫소리는 단순한 반주가 아니라 직몽사의 의지와 마력을 꿈속으로 이끄는 실마리인 만큼, 수련자는 음률을 다루는 솜씨와 꿈에 대한 감응력, 그리고 영혼을 안정적으로 유지하는 능력이 의식의 성패를 좌우한다는 점을 명심해야 한다.\n\n직몽 의식은 직몽사의 능력에 따라 세 단계로 나뉜다.\n\n초급 직몽 의식: 꿈의 관측.\n초급 의식으로는 타인의 꿈속에 들어가 그 꿈을 관측할 수 있다. 다만 이 단계에서는 '꿈에 들어가되 꿈을 어지럽히지 않는다'는 원칙에 따라 꿈속의 풍경과 흐름을 살피는 것만 허용하며, 꿈속 인물이나 사건에 개입하는 행위는 일절 허용하지 않는다. 견습생은 꿈에 들어간 뒤 타인의 꿈속 형상에 휩쓸려 길을 잃지 않도록 먼저 자신의 음률을 안정시키는 법부터 익혀야 한다.\n\n중급 직몽 의식: 꿈의 직조.\n중급 의식에 이르면 타인을 위해 꿈을 엮고 그 내용을 바꿀 수 있다. 음률로 꿈속 형상을 이끌고 꿈의 구조까지 새로 짤 수 있게 되지만, 꿈을 다룰 때의 윤리와 의식의 경계는 여전히 엄격히 지켜야 한다. <H>중급 직몽 의식에 통달한 자는 특수 사제인 '성음 사제'가 될 자격을 얻는다.</> 성음 사제는 직몽사에게 주어지는 지위이자, 꿈에 귀 기울이고 그 흐름을 이끌며 수호하는 직분이기도 하다.\n\n고급 직몽 의식: 꿈의 공유와 신탁.\n고급 의식에서는 여러 사람을 위해 동시에 같은 꿈을 엮어, 그 안에서 모든 참여자의 영혼을 서로 연결하고 신의 가르침과 계시를 듣게 할 수 있다. 이 의식에는 매우 높은 수준의 음률 마력과 영혼의 수용력이 필요하므로, 이를 주재할 수 있는 직몽사는 극소수에 불과하다. 따라서 수련자가 함부로 고급 의식을 시도하는 것은 허용하지 않으며, 고급 의식에 관한 모든 일은 엄격한 자격 심사와 감독을 거쳐야 한다.\n\n이처럼 직몽 의식은 관측에서 직조로, 직조에서 꿈의 공유로 나아가는 세 단계로 이루어져 있으며, 단계마다 행사할 수 있는 권한이 다르다. 견습생은 단계의 순서를 지켜 수련해야 하며, 자신의 단계를 넘어선 의식을 행할 권한은 없다.",
+    ContentTC = "築夢儀式，乃艾利西安織夢者經由命運之神芙薩的准許，以音律或歌聲為媒介，進入夢境領域、施行夢境魔法的根本儀式。\n修習者須知：音律與歌聲並非單純伴奏，而是織夢者意志與魔力進入夢境的引線；儀式之成敗，取決於織夢者對音律的掌控、對夢境的感應，以及其自身靈魂的穩定。\n\n依織夢者能力之深淺，築夢儀式分為三階。\n\n初階築夢儀式：夢之觀測。\n初階儀式可使織夢者進入他人夢境，觀測他人之夢。此階以「入夢而不擾夢」為要義，修習者只可觀看夢境之景象與流轉，不得干預夢中人事。學徒應先習穩定自身音律，使入夢後不致迷失於他人夢象。\n\n中階築夢儀式：夢之編織。\n中階儀式可使織夢者為他人編織夢境，改變他人之夢。至此階，織夢者已能以音律引導夢象、重塑夢境結構，但仍須謹守夢境倫理與儀式界限。<H>通曉中階築夢儀式者，即具備成為特殊司祭——「司音」的資格。</>司音不僅為織夢者之階\n位，亦為聆聽、引導與守護夢境之職分。\n\n高階築夢儀式：共夢與神諭。\n高階儀式可使織夢者為多人同時編織同一場夢，使所有參與者的靈魂在同一場夢中彼此連接，聆聽神明的教海與諭示。此階儀式對織夢者的音律魔力與靈魂承載力要求極高，唯有極少數織夢者可以主持。修習者不可擅自嘗試；凡涉高階儀式，須經嚴格甄別與監護。\n\n綜上，築夢儀式由觀測而入編織，由編織而達共夢，三階遞進，各有權限。學徒當依階修習，不可越階施儀。",
+    TextMapContent = "筑梦仪式，乃艾利西安织梦者经由命运之神芙萨的准许，以音律或歌声为媒介，进入梦境领域、施行梦境魔法的根本仪式。\n修习者须知：音律与歌声并非单纯伴奏，而是织梦者意志与魔力进入梦境的引线；仪式之成败，取决于织梦者对音律的掌控、对梦境的感应，以及其自身灵魂的稳定。\n\n依织梦者能力之深浅，筑梦仪式分为三阶。\n\n初阶筑梦仪式：梦之观测。\n初阶仪式可使织梦者进入他人梦境，观测他人之梦。此阶以“入梦而不扰梦”为要\n义，修习者只可观看梦境之景象与流转，不得干预梦中人事。学徒应先习稳定自\n身音律，使入梦后不致迷失于他人梦象。\n\n中阶筑梦仪式：梦之编织。\n中阶仪式可使织梦者为他人编织梦境，改变他人之梦。至此阶，织梦者已能以音\n律引导梦象、重塑梦境结构，但仍须谨守梦境伦理与仪式界限。<H>通晓中阶筑\n梦仪式者，即具备成为特殊司祭——“司音”的资格。</>司音不仅为织梦者之阶\n位，亦为聆听、引导与守护梦境之职分。\n\n高阶筑梦仪式：共梦与神谕。\n高阶仪式可使织梦者为多人同时编织同一场梦，使所有参与者的灵魂在同一场梦\n中彼此连接，聆听神明的教海与谕示。此阶仪式对织梦者的音律魔力与灵魂承\n载力要求极高，唯有极少数织梦者可以主持。修习者不可擅自尝试；凡涉高阶仪\n式，须经严格甄别与监护。\n\n综上，筑梦仪式由观测而入编织，由编织而达共梦，三阶递进，各有权限。学徒\n当依阶修习，不可越阶施仪。",
+    TextMapId = "READ_TEXT_2000141"
   },
   READ_TEXT_20602 = {
     ContentEN = "January 1st\nToday, ▇▇▇▇ gave me some Phoxene shards as \"pocket money.\" She said that back in the capital, kids get pocket money from their elders before they come of age — to spend on treats or toys.\nThere aren't any shops around here, so she told me to save it. Then, when there's something I really want or need, I can use it to ask for her help.\nThing is... I can't really think of anything I want.\n\n\nJanuary 2nd\nI've got it! I could get {nickname} a \"birthday present\"! Maybe one of those \"birthday cakes\" kids in the capital have when they turn a year older — I read they're really tasty! They might be expensive... but if I save enough pocket money to give to ▇▇▇▇, I bet she could help me get one.\nI found an old clay jar in the kitchen. It's just right for keeping my savings.\n\n\nJanuary 16th\nWe were playing hide-and-seek today, and {nickname} found the jar and almost opened it... I need to find a better hiding spot.\nMaybe tomorrow I'll sneak into the room where ▇▇▇▇ does her alchemy work. There are loads of strange machines in there — she never lets {nickname} go near them.\n\n\nJanuary 17th\nI hid my piggy bank under the <H>waterfall, right next to the alchemy chamber</>. That way, neither {nickname} nor ▇▇▇▇ will stumble across it.\n\n\n...\n\n\n▇▇ ▇▇\n{nickname}'s birthday is coming up, and I've saved a whole box full of pocket money. It should be enough for a cake. But ▇▇▇▇ seems really busy these days. She's been staying up late a lot... Maybe it's not the right time to bother her. I guess I'll ask her next year.\nWith another year of saving, I can get an even bigger cake — big enough for all three of us.",
@@ -107938,7 +110647,7 @@ Heartfelt prayers shall be answered, and the desired one shall appear by your si
     ContentEN = "Grants a material from Umbro Crystal or Hydro Crystal.",
     ContentFR = "Après utilisation, permet de choisir un matériau parmi Cristal Hydro et Cristal Umbro.",
     ContentJP = "使用すると水の晶塊、闇の晶塊の中から素材を1種類選択できます。",
-    ContentKR = "사용 후 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+    ContentKR = "사용 후 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
     ContentTC = "使用後可從水之晶塊，暗之晶塊中自選一種材料。",
     TextMapContent = "使用后可从水之晶块，暗之晶块中自选一种材料。",
     TextMapId = "RESOURCE_DESC_110056"
@@ -107947,7 +110656,7 @@ Heartfelt prayers shall be answered, and the desired one shall appear by your si
     ContentEN = "Grants a material from Lumino Crystal, Umbro Crystal or Hydro Crystal.",
     ContentFR = "Après utilisation, permet de choisir un matériau parmi Cristal Lumino, Cristal Hydro et Cristal Umbro.",
     ContentJP = "使用すると光の晶塊、水の晶塊、闇の晶塊の中から素材を1種類選択できます。",
-    ContentKR = "사용 후 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+    ContentKR = "사용 후 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
     ContentTC = "使用後可從光之晶塊，水之晶塊，暗之晶塊中自選一種材料。",
     TextMapContent = "使用后可从光之晶块，水之晶块，暗之晶块中自选一种材料。",
     TextMapId = "RESOURCE_DESC_110059"
@@ -107965,7 +110674,7 @@ Heartfelt prayers shall be answered, and the desired one shall appear by your si
     ContentEN = "Grants 1 of the following: Pyro Crystal, Lumino Crystal, Hydro Crystal, or Umbro Crystal.",
     ContentFR = "Après utilisation, permet de choisir un matériau parmi Cristal Pyro, Cristal Lumino, Cristal Hydro et Cristal Umbro.",
     ContentJP = "使用すると火の晶塊、光の晶塊、水の晶塊、闇の晶塊の中から素材を1種類選択できます。",
-    ContentKR = "사용 후 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+    ContentKR = "사용 후 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
     ContentTC = "使用後可從火之晶塊，光之晶塊，水之晶塊，暗之晶塊中自選一種材料。",
     TextMapContent = "使用后可从火之晶块，光之晶块，水之晶块，暗之晶块中自选一种材料。",
     TextMapId = "RESOURCE_DESC_110062"
@@ -108001,10 +110710,19 @@ Heartfelt prayers shall be answered, and the desired one shall appear by your si
     ContentEN = "Grants 1 of the following: Electro Crystal, Pyro Crystal, Lumino Crystal, Hydro Crystal, or Umbro Crystal.",
     ContentFR = "Après utilisation, permet de choisir un matériau parmi Cristal Électro, Cristal Pyro, Cristal Lumino, Cristal Hydro et Cristal Umbro.",
     ContentJP = "使用すると雷の晶塊、火の晶塊、光の晶塊、水の晶塊、闇の晶塊の中から素材を1種類選択できます。",
-    ContentKR = "사용 후 번개의 결정, 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+    ContentKR = "사용 후 번개의 결정, 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
     ContentTC = "使用後可從雷之晶塊，火之晶塊，光之晶塊，水之晶塊，暗之晶塊中自選一種材料。",
     TextMapContent = "使用后可从雷之晶块，火之晶块，光之晶块，水之晶块，暗之晶块中自选一种材料。",
     TextMapId = "RESOURCE_DESC_110076"
+  },
+  RESOURCE_DESC_110079 = {
+    ContentEN = "Grants 1 of the following: Anemo Crystal, Electro Crystal, Pyro Crystal, Lumino Crystal, Hydro Crystal, or Umbro Crystal.",
+    ContentFR = "Après utilisation, permet de choisir un matériau parmi Cristal Anémo, Cristal Électro, Cristal Pyro, Cristal Lumino, Cristal Hydro et Cristal Umbro.",
+    ContentJP = "使用すると、風の晶塊、雷の晶塊、火の晶塊、光の晶塊、水の晶塊、闇の晶塊の中から、素材を1種類選べる。",
+    ContentKR = "사용 후 바람의 결정, 번개의 결정, 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
+    ContentTC = "使用後可從風之晶塊，雷之晶塊，火之晶塊，光之晶塊，水之晶塊，暗之晶塊中自選一種材料。",
+    TextMapContent = "使用后可从风之晶块，雷之晶块，火之晶块，光之晶块，水之晶块，暗之晶块中自选一种材料。",
+    TextMapId = "RESOURCE_DESC_110079"
   },
   RESOURCE_DESC_11008 = {
     ContentEN = "Crafted with precision from the blueprint of an intermediate weapon component. It embodies the wielder's will — only the strong are entitled to showcase their unique individuality on the battlefield.",
@@ -109753,6 +112471,60 @@ There is no turning back once the trigger is pulled, much like the commitment th
     ContentTC = "嚴格按照圖紙打造的活著的重量部件。子彈從這裡傾泄而出，每到此時，槍管與戰士的心同樣滾燙。",
     TextMapContent = "严格按照图纸打造的活着的重量部件。子弹从这里倾泄而出，每到此时，枪管与战士的心同样滚烫。",
     TextMapId = "RESOURCE_DESC_12180"
+  },
+  RESOURCE_DESC_12181 = {
+    ContentEN = "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+    ContentFR = "Assemblé selon les plans de la Rhapsodie d’un génie, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme l’éclair d’une idée de génie devenue irrévocable.",
+    ContentJP = "設計図に基づき製造された「天才の狂想」のパーツ。引き金を引けばもう後戻りはできない。――決意を下す瞬間のように。",
+    ContentKR = "도면대로 정확히 제작한 천재의 광상곡 부품. 일단 방아쇠를 당기면, 마치 결심을 내린 그 순간처럼 탄환은 절대 뒤를 돌아보지 않는다.",
+    ContentTC = "嚴格按照圖紙打造的天才的狂想部件。一旦扣下扳機，子彈就不會回頭——就如同人下定決心的那一瞬。",
+    TextMapContent = "严格按照图纸打造的天才的狂想部件。一旦扣下扳机，子弹就不会回头——就如同人下定决心的那一瞬。",
+    TextMapId = "RESOURCE_DESC_12181"
+  },
+  RESOURCE_DESC_12182 = {
+    ContentEN = "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+    ContentFR = "Forgée selon les plans de la Rhapsodie d’un génie, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — le génie consiste aussi à savoir improviser.",
+    ContentJP = "設計図に基づき製造された「天才の狂想」のパーツ。鋼鉄製で非常に硬い。弾丸が空になっても鈍器や投げ道具として使用できる。",
+    ContentKR = "도면대로 정확히 제작한 천재의 광상곡 부품. 강철로 만들어 매우 단단하기 때문에 탄환이 부족할 때 둔기 또는 투척물로 사용할 수 있다.",
+    ContentTC = "嚴格按照圖紙打造的天才的狂想部件。由鋼鐵打造，足夠堅硬。當子彈打空，也是一件趁手的鈍器或投擲物。",
+    TextMapContent = "严格按照图纸打造的天才的狂想部件。由钢铁打造，足够坚硬。当子弹打空，也是一件趁手的钝器或投掷物。",
+    TextMapId = "RESOURCE_DESC_12182"
+  },
+  RESOURCE_DESC_12183 = {
+    ContentEN = "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+    ContentFR = "Conçu selon les plans de la Rhapsodie d’un génie, ce canon déverse les balles en rafale ; à chaque tir, le métal et le cœur du combattant s’échauffent à l’unisson, emportés par la même fièvre.",
+    ContentJP = "設計図に基づき製造された「天才の狂想」のパーツ。弾丸が飛び出すとき、射撃手の心は銃身と同じくらい熱くなる。",
+    ContentKR = "도면대로 정확히 제작한 천재의 광상곡 부품. 탄환이 쏘아져 나갈 때면, 전사의 심장은 그 총열처럼 뜨거워진다.",
+    ContentTC = "嚴格按照圖紙打造的天才的狂想部件。子彈從這裡傾泄而出，每到此時，槍管與戰士的心同樣滾燙。",
+    TextMapContent = "严格按照图纸打造的天才的狂想部件。子弹从这里倾泄而出，每到此时，枪管与战士的心同样滚烫。",
+    TextMapId = "RESOURCE_DESC_12183"
+  },
+  RESOURCE_DESC_12184 = {
+    ContentEN = "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+    ContentFR = "Assemblé selon les plans du Brasier d’acier, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme une résolution forgée au feu.",
+    ContentJP = "設計図に基づき製造された「鉄火砲」のパーツ。引き金を引けばもう後戻りはできない。――決意を下す瞬間のように。",
+    ContentKR = "도면대로 정확히 제작한 용융된 강철 부품. 일단 방아쇠를 당기면, 마치 결심을 내린 그 순간처럼 탄환은 절대 뒤를 돌아보지 않는다.",
+    ContentTC = "嚴格按照圖紙打造的融火於鐵部件。一旦扣下扳機，子彈就不會回頭——就如同人下定決心的那一瞬。",
+    TextMapContent = "严格按照图纸打造的融火于铁部件。一旦扣下扳机，子弹就不会回头——就如同人下定决心的那一瞬。",
+    TextMapId = "RESOURCE_DESC_12184"
+  },
+  RESOURCE_DESC_12185 = {
+    ContentEN = "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+    ContentFR = "Forgée selon les plans du Brasier d’acier, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — même sans balles, l’acier conserve tout son poids.",
+    ContentJP = "設計図に基づき製造された「鉄火砲」のパーツ。鋼鉄製で非常に硬い。弾丸が空になっても鈍器や投げ道具として使用できる。",
+    ContentKR = "도면대로 정확히 제작한 용융된 강철 부품. 강철로 만들어 매우 단단하기 때문에 탄환이 부족할 때 둔기 또는 투척물로 사용할 수 있다.",
+    ContentTC = "嚴格按照圖紙打造的融火於鐵部件。由鋼鐵打造，足夠堅硬。當子彈打空，也是一件趁手的鈍器或投擲物。",
+    TextMapContent = "严格按照图纸打造的融火于铁部件。由钢铁打造，足够坚硬。当子弹打空，也是一件趁手的钝器或投掷物。",
+    TextMapId = "RESOURCE_DESC_12185"
+  },
+  RESOURCE_DESC_12186 = {
+    ContentEN = "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+    ContentFR = "Conçu selon les plans du Brasier d’acier, ce canon déverse les balles dans une rafale brûlante — à chaque tir, le métal et le cœur du combattant s’embrasent d’un même feu.",
+    ContentJP = "設計図に基づき製造された「鉄火砲」のパーツ。弾丸が飛び出すとき、射撃手の心は銃身と同じくらい熱くなる。",
+    ContentKR = "도면대로 정확히 제작한 용융된 강철 부품. 탄환이 쏘아져 나갈 때면, 전사의 심장은 그 총열처럼 뜨거워진다.",
+    ContentTC = "嚴格按照圖紙打造的融火於鐵部件。子彈從這裡傾泄而出，每到此時，槍管與戰士的心同樣滾燙。",
+    TextMapContent = "严格按照图纸打造的融火于铁部件。子弹从这里倾泄而出，每到此时，枪管与战士的心同样滚烫。",
+    TextMapId = "RESOURCE_DESC_12186"
   },
   RESOURCE_DESC_122 = {
     ContentEN = "A recurring Phoxene delivery arranged through Lunotress. Grants a daily supply for the duration of the subscription.",
@@ -112460,6 +115232,33 @@ No Reputation Perk is required to pilot this mount.]],
     TextMapContent = "可用作稀有魔之楔的强化",
     TextMapId = "RESOURCE_DESC_5000000"
   },
+  RESOURCE_DESC_5001 = {
+    ContentEN = "Used to open Basic Chests in the Nocturnal Labyrinth",
+    ContentFR = "Permet d’ouvrir les coffres standards de la Faille cauchemardesque",
+    ContentJP = "悪夢の迷境の通常の宝箱を開ける際に使用できる",
+    ContentKR = "악몽의 아공간 일반 보물 상자를 여는 데 사용할 수 있다.",
+    ContentTC = "可用於開啟夢魘迷境的普通寶箱",
+    TextMapContent = "可用于开启梦魇迷境的普通宝箱",
+    TextMapId = "RESOURCE_DESC_5001"
+  },
+  RESOURCE_DESC_5002 = {
+    ContentEN = "Used to open Premium Chests in the Nocturnal Labyrinth",
+    ContentFR = "Permet d’ouvrir les coffres supérieurs de la Faille cauchemardesque",
+    ContentJP = "悪夢の迷境の上質な宝箱を開ける際に使用できる",
+    ContentKR = "악몽의 아공간 고급 보물 상자를 여는 데 사용할 수 있다.",
+    ContentTC = "可用於開啟夢魘迷境的優質寶箱",
+    TextMapContent = "可用于开启梦魇迷境的优质宝箱",
+    TextMapId = "RESOURCE_DESC_5002"
+  },
+  RESOURCE_DESC_5003 = {
+    ContentEN = "Used to open Deluxe Chests in the Nocturnal Labyrinth",
+    ContentFR = "Permet d’ouvrir les coffres de prestige de la Faille cauchemardesque",
+    ContentJP = "悪夢の迷境の豪華な宝箱を開ける際に使用できる",
+    ContentKR = "악몽의 아공간 프리미엄 보물 상자를 여는 데 사용할 수 있다.",
+    ContentTC = "可用於開啟夢魘迷境的豪華寶箱",
+    TextMapContent = "可用于开启梦魇迷境的豪华宝箱",
+    TextMapId = "RESOURCE_DESC_5003"
+  },
   RESOURCE_DESC_5011010 = {
     ContentEN = "A key commercial species across Atlasia, this fish can be found in every sea. It forms vast schools in the open ocean and migrates to coastal shallows with the turning of the seasons, year after year.",
     ContentFR = "L’un des poissons les plus importants pour l’économie d’Atlasia, présent dans toutes les mers du continent. Il forme d’immenses bancs dans les eaux profondes avant de gagner les côtes lorsque les saisons changent. Chaque année, inlassablement, sa grande migration se répète — comme si les marées elles-mêmes en rythmaient la procession.",
@@ -113270,6 +116069,15 @@ No Reputation Perk is required to pilot this mount.]],
     TextMapContent = "特别的鱼饵，可以增加稀有鱼类上钩的概率，看起来平平无奇，实则用料讲究。只要尝过一口，无论是多么挑嘴的鱼都会无法遏制地把它吃完。",
     TextMapId = "RESOURCE_DESC_5210400"
   },
+  RESOURCE_DESC_5210500 = {
+    ContentEN = "This legendary bait is every angler's dream, guaranteeing a catch during Auto-Fishing regardless of your fishing level.",
+    ContentFR = "Appât légendaire qui, lors de la pêche automatique, garantit une pêche réussie quel que soit le niveau. Un outil dont rêve tout pêcheur.",
+    ContentJP = "伝説の釣り餌。オート釣りの際、レベルに関係なく必ず釣りに成功する。すべての釣り人が夢にまで見る逸品。",
+    ContentKR = "낚시꾼이라면 누구나 꿈꾸는 전설 속 미끼. 자동 낚시를 할 때 레벨에 상관없이 반드시 성공하게 해 주는 비장의 도구다.",
+    ContentTC = "傳說中的魚餌，自動釣魚時，可以無視等級必定釣魚成功，是每一個釣魚客夢寐以求的利器。",
+    TextMapContent = "传说中的鱼饵，自动钓鱼时，可以无视等级必定钓鱼成功，是每一个钓鱼客梦寐以求的利器。",
+    TextMapId = "RESOURCE_DESC_5210500"
+  },
   RESOURCE_DESC_6000001 = {
     ContentEN = "A trade voucher issued by EverSpring, Zhiliu's guild.",
     ContentFR = "Un bon émis par Printemps éternel, la guilde marchande placée sous la houlette de Zhiliu.",
@@ -113337,6 +116145,15 @@ A set of scoring tokens prepared by the Grand Incense Rite for use in the trials
     ContentTC = "可提升段位",
     TextMapContent = "可提升段位",
     TextMapId = "RESOURCE_DESC_6100122"
+  },
+  RESOURCE_DESC_7000005 = {
+    ContentEN = "A record of a Phoxhunter's activities throughout their journey. Can be used to upgrade Journey Buffs.",
+    ContentFR = "Consigne les différentes activités du Chasseur de Phoxène au fil de son voyage. Peut être utilisé pour améliorer les bonus de voyage.",
+    ContentJP = "旅路における月狩り人のさまざまな活躍が記録されている。旅路強化の強化に使用できる。",
+    ContentKR = "월석 사냥꾼이 여정 중에 펼친 다양한 활약을 담은 기록. 여정 버프 레벨업에 사용한다.",
+    ContentTC = "記錄著狩月人於旅程中的各種活躍表現，可用於旅程增益的提升。",
+    TextMapContent = "记录着狩月人于旅程中的各种活跃表现，可用于旅程增益的提升。",
+    TextMapId = "RESOURCE_DESC_7000005"
   },
   RESOURCE_DESC_99 = {
     ContentEN = "A crystal harvested from a Heaventree — one of the most widely used minerals across Atlasia.\nIt emits a gentle glow, reminiscent of a full moon's radiance.",
@@ -113440,6 +116257,15 @@ The companionship might be fleeting, yet the friendship endures. Perhaps the nex
     ContentTC = "使用後可從貝蕾妮卡，幻景，莉茲貝爾，妮弗爾夫人，菲娜，麗蓓卡，塔比瑟，琳恩，耶爾與奧利弗，海爾法，瑪爾潔，黎瑟，蘭迪，西比爾，松露與榛子，奧特賽德，賽琪，達芙涅中自選一套角色形象。",
     TextMapContent = "使用后可从贝蕾妮卡，幻景，莉兹贝尔，妮弗尔夫人，菲娜，丽蓓卡，塔比瑟，琳恩，耶尔与奥利弗，海尔法，玛尔洁，黎瑟，兰迪，西比尔，松露与榛子，奥特赛德，赛琪，达芙涅中自选一套角色形象。",
     TextMapId = "RESOURCE_DESC_GENERALSKIN_1"
+  },
+  RESOURCE_DESC_GENERALSKIN_10 = {
+    ContentEN = "Grants a character skin for one of the following: Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm: Flamewrought, and Yuming.",
+    ContentFR = "Permet de choisir une apparence parmi les personnages suivants : Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm – Née des flammes ou Yuming.",
+    ContentJP = "使用すると、フローラ、スーイー、イブ、フーシュ、ヒルダ、フォルス、カミラ、シリュウ、リズム・焔を纏う者、ユーミンの中から、キャラクタースキンを1セット選べる。",
+    ContentKR = "사용 시 플로라, 소을, 이브, 부소, 힐다, 펄시, 카밀라, 지류, 리듬·되살아난 불꽃, 욱명 캐릭터 코스튬 중 1세트를 선택할 수 있다.",
+    ContentTC = "使用後可從芙羅拉，蘇乙，伊薇，扶疏，希爾妲，法露茜，卡蜜拉，止流，黎瑟·浴火，煜明中自選一套角色形象。",
+    TextMapContent = "使用后可从芙罗拉，苏乙，伊薇，扶疏，希尔妲，法露茜，卡米拉，止流，黎瑟·浴火，煜明中自选一套角色形象。",
+    TextMapId = "RESOURCE_DESC_GENERALSKIN_10"
   },
   RESOURCE_DESC_GENERALSKIN_2 = {
     ContentEN = "Grants a character skin from: Berenica, Phantasio, Lisbell, Lady Nifle, Kezhou, Fina, Rebecca, Tabethe, Fushu, Lynn, Yale and Oliver, Hellfire, Margie, Rhythm, Randy, Sibylle, Truffle and Filbert, Outsider, Psyche, or Daphne.",
@@ -114337,6 +117163,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapContent = "回复神智值，可在[战术背包]中装备后在[奉香群英试][寻珍演练]玩法中使用",
     TextMapId = "RESOURCE_FUNCTION_40015"
   },
+  RESOURCE_FUNCTION_5001 = {
+    ContentEN = "A key for opening chests in the Nocturnal Labyrinth",
+    ContentFR = "Clé permettant d’ouvrir les coffres de la Faille cauchemardesque",
+    ContentJP = "悪夢の迷境の宝箱を開ける鍵",
+    ContentKR = "악몽의 아공간 보물 상자를 여는 열쇠",
+    ContentTC = "開啟夢魘迷境寶箱的鑰匙",
+    TextMapContent = "开启梦魇迷境宝箱的钥匙",
+    TextMapId = "RESOURCE_FUNCTION_5001"
+  },
   RESOURCE_FUNCTION_6000002 = {
     ContentEN = "Event Item",
     ContentFR = "Objet d’événement",
@@ -114354,6 +117189,60 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentTC = "用於進入特邀賽的入場道具",
     TextMapContent = "用于进入特邀赛的入场道具",
     TextMapId = "RESOURCE_FUNCTION_6000005"
+  },
+  RESOURCE_FUNCTION_7000101 = {
+    ContentEN = "Basic Currency",
+    ContentFR = "Monnaie de base",
+    ContentJP = "基本通貨",
+    ContentKR = "기본 화폐",
+    ContentTC = "基礎貨幣",
+    TextMapContent = "基础货币",
+    TextMapId = "RESOURCE_FUNCTION_7000101"
+  },
+  RESOURCE_FUNCTION_7000102 = {
+    ContentEN = "Obtained by disassembling Transcendence Gear",
+    ContentFR = "S’obtient en démantelant de l’équipement transcendant",
+    ContentJP = "昇華装備を分解すると獲得できる",
+    ContentKR = "승화 장비 분해를 통해 획득할 수 있습니다.",
+    ContentTC = "可透過分解升華裝備獲得",
+    TextMapContent = "可通过分解升华装备获得",
+    TextMapId = "RESOURCE_FUNCTION_7000102"
+  },
+  RESOURCE_FUNCTION_7000103 = {
+    ContentEN = "Obtained by disassembling Transcendence Gear",
+    ContentFR = "S’obtient en démantelant de l’équipement transcendant",
+    ContentJP = "昇華装備を分解すると獲得できる",
+    ContentKR = "승화 장비 분해를 통해 획득할 수 있습니다.",
+    ContentTC = "可透過分解升華裝備獲得",
+    TextMapContent = "可通过分解升华装备获得",
+    TextMapId = "RESOURCE_FUNCTION_7000103"
+  },
+  RESOURCE_FUNCTION_7000104 = {
+    ContentEN = "Used to masterwork Transcendence Gear",
+    ContentFR = "Permet de perfectionner de l’équipement transcendant",
+    ContentJP = "昇華装備の精錬に使用できる",
+    ContentKR = "승화 장비 재련에 사용할 수 있습니다.",
+    ContentTC = "可用於精鍛升華裝備",
+    TextMapContent = "可用于精锻升华装备",
+    TextMapId = "RESOURCE_FUNCTION_7000104"
+  },
+  RESOURCE_FUNCTION_7000105 = {
+    ContentEN = "Used to masterwork Transcendence Gear",
+    ContentFR = "Permet de perfectionner de l’équipement transcendant",
+    ContentJP = "昇華装備の精錬に使用できる",
+    ContentKR = "승화 장비 재련에 사용할 수 있습니다.",
+    ContentTC = "可用於精鍛升華裝備",
+    TextMapContent = "可用于精锻升华装备",
+    TextMapId = "RESOURCE_FUNCTION_7000105"
+  },
+  RESOURCE_FUNCTION_7000106 = {
+    ContentEN = "Used to add sockets to Transcendence Gear",
+    ContentFR = "Permet d’ajouter des châsses à l’équipement transcendant",
+    ContentJP = "昇華装備にスロットを追加できる",
+    ContentKR = "승화 장비 소켓 추가에 사용할 수 있습니다.",
+    ContentTC = "可為升華裝備添加鑲孔",
+    TextMapContent = "可为升华装备添加镶孔",
+    TextMapId = "RESOURCE_FUNCTION_7000106"
   },
   RESOURCE_FUNCTION_ACTION = {
     ContentEN = "A Posture, can be equipped to your [Postures]",
@@ -114967,6 +117856,24 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapContent = "供与他人播散的传闻，可用于提升区域声名。",
     TextMapId = "RESOURCE_FUNCTION_ReputationExp"
   },
+  RESOURCE_FUNCTION_SEASONBUFFUPDATE = {
+    ContentEN = "Used to upgrade Journey Buffs",
+    ContentFR = "Permet d’améliorer les bonus de voyage",
+    ContentJP = "旅路強化のレベルアップに使用できる",
+    ContentKR = "여정 버프 레벨업에 사용 가능",
+    ContentTC = "可用於旅程增益的升級",
+    TextMapContent = "可用于旅程增益的升级",
+    TextMapId = "RESOURCE_FUNCTION_SEASONBUFFUPDATE"
+  },
+  RESOURCE_FUNCTION_SEASONEXP = {
+    ContentEN = "Used to increase your Transcendence Level",
+    ContentFR = "Permet d’augmenter le niveau de transcendance",
+    ContentJP = "昇華レベルのアップに使用できる",
+    ContentKR = "승화 레벨업에 사용 가능",
+    ContentTC = "可用於提升升華等級",
+    TextMapContent = "可用于提升升华等级",
+    TextMapId = "RESOURCE_FUNCTION_SEASONEXP"
+  },
   RESOURCE_FUNCTION_SKILL = {
     ContentEN = "Upgrades character skills",
     ContentFR = "Matériau d’amélioration de compétences",
@@ -114984,6 +117891,24 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentTC = "可用於角色形象進階",
     TextMapContent = "可用于角色形象进阶",
     TextMapId = "RESOURCE_FUNCTION_SKINUPGRADE"
+  },
+  RESOURCE_FUNCTION_TALENTPOINT = {
+    ContentEN = "Used to activate Transcendence talent nodes",
+    ContentFR = "Permet d’activer des nœuds de talent de transcendance",
+    ContentJP = "昇華天賦ノードの解放に使用できる",
+    ContentKR = "승화 특성 노드 활성화에 사용 가능",
+    ContentTC = "可用於激活升華天賦節點",
+    TextMapContent = "可用于激活升华天赋节点",
+    TextMapId = "RESOURCE_FUNCTION_TALENTPOINT"
+  },
+  RESOURCE_FUNCTION_TALENTPOINTLEVEL = {
+    ContentEN = "Used to upgrade Transcendence talent nodes",
+    ContentFR = "Permet d’améliorer les nœuds de talent de transcendance",
+    ContentJP = "昇華天賦ノードのレベルアップに使用できる",
+    ContentKR = "승화 특성 노드 레벨업에 사용 가능",
+    ContentTC = "可用於升級升華天賦節點",
+    TextMapContent = "可用于升级升华天赋节点",
+    TextMapId = "RESOURCE_FUNCTION_TALENTPOINTLEVEL"
   },
   RESOURCE_FUNCTION_TASK = {
     ContentEN = "Quest Item",
@@ -117001,6 +119926,24 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapContent = "自选形象礼箱·守护·二",
     TextMapId = "RESOURCE_NAME_110077"
   },
+  RESOURCE_NAME_110078 = {
+    ContentEN = "Character Skin Selection – Starlit Ⅱ",
+    ContentFR = "Coffret de sélection d’apparence – Lueur astrale II",
+    ContentJP = "スキン選択ボックス・スターライト・Ⅱ",
+    ContentKR = "선택 코스튬 패키지·별빛 Ⅱ",
+    ContentTC = "自選形象禮箱·星芒·二",
+    TextMapContent = "自选形象礼箱·星芒·二",
+    TextMapId = "RESOURCE_NAME_110078"
+  },
+  RESOURCE_NAME_110079 = {
+    ContentEN = "Crystal Selection Chest Ⅴ",
+    ContentFR = "Coffret de sélection de cristaux V",
+    ContentJP = "晶塊選択ボックス・その5",
+    ContentKR = "결정 선택 상자 Ⅴ",
+    ContentTC = "晶塊自選禮箱·其五",
+    TextMapContent = "晶块自选礼箱·其五",
+    TextMapId = "RESOURCE_NAME_110079"
+  },
   RESOURCE_NAME_11008 = {
     ContentEN = "Intermediate Weapon Component: Decoration",
     ContentFR = "Composant d’arme intermédiaire : Ornement",
@@ -118828,6 +121771,60 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapContent = "活着的重量的枪管",
     TextMapId = "RESOURCE_NAME_12180"
   },
+  RESOURCE_NAME_12181 = {
+    ContentEN = "The Genius's Rhapsody: Bolt",
+    ContentFR = "Rhapsodie d’un génie : Verrou",
+    ContentJP = "天才の狂想の銃把",
+    ContentKR = "천재의 광상곡 방아쇠",
+    ContentTC = "天才的狂想的槍機",
+    TextMapContent = "天才的狂想的枪机",
+    TextMapId = "RESOURCE_NAME_12181"
+  },
+  RESOURCE_NAME_12182 = {
+    ContentEN = "The Genius's Rhapsody: Frame",
+    ContentFR = "Rhapsodie d’un génie : Armature",
+    ContentJP = "天才の狂想の銃底",
+    ContentKR = "천재의 광상곡 총신",
+    ContentTC = "天才的狂想的槍身",
+    TextMapContent = "天才的狂想的枪身",
+    TextMapId = "RESOURCE_NAME_12182"
+  },
+  RESOURCE_NAME_12183 = {
+    ContentEN = "The Genius's Rhapsody: Barrel",
+    ContentFR = "Rhapsodie d’un génie : Canon",
+    ContentJP = "天才の狂想の銃身",
+    ContentKR = "천재의 광상곡 총열",
+    ContentTC = "天才的狂想的槍管",
+    TextMapContent = "天才的狂想的枪管",
+    TextMapId = "RESOURCE_NAME_12183"
+  },
+  RESOURCE_NAME_12184 = {
+    ContentEN = "Flame Within Iron: Bolt",
+    ContentFR = "Brasier d’acier : Verrou",
+    ContentJP = "鉄火砲の銃把",
+    ContentKR = "용융된 강철 방아쇠",
+    ContentTC = "融火於鐵的槍機",
+    TextMapContent = "融火于铁的枪机",
+    TextMapId = "RESOURCE_NAME_12184"
+  },
+  RESOURCE_NAME_12185 = {
+    ContentEN = "Flame Within Iron: Frame",
+    ContentFR = "Brasier d’acier : Armature",
+    ContentJP = "鉄火砲の銃底",
+    ContentKR = "용융된 강철 총신",
+    ContentTC = "融火於鐵的槍身",
+    TextMapContent = "融火于铁的枪身",
+    TextMapId = "RESOURCE_NAME_12185"
+  },
+  RESOURCE_NAME_12186 = {
+    ContentEN = "Flame Within Iron: Barrel",
+    ContentFR = "Brasier d’acier : Canon",
+    ContentJP = "鉄火砲の銃身",
+    ContentKR = "용융된 강철 총열",
+    ContentTC = "融火於鐵的槍管",
+    TextMapContent = "融火于铁的枪管",
+    TextMapId = "RESOURCE_NAME_12186"
+  },
   RESOURCE_NAME_122 = {
     ContentEN = "Lunotress's Monthly Pass #2",
     ContentFR = "Pass mensuel de Luno, la servante n° 2",
@@ -118894,7 +121891,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
   RESOURCE_NAME_15005 = {
     ContentEN = "Prototype: Endless Enigma",
     ContentFR = "Prototype : Énigme insoluble",
-    ContentJP = "夜想・片手剣の原型",
+    ContentJP = "解なき謎の原型",
     ContentKR = "답 없는 수수께끼의 원형",
     ContentTC = "無解謎題的原型",
     TextMapContent = "无解谜题的原型",
@@ -118919,12 +121916,12 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapId = "RESOURCE_NAME_15007"
   },
   RESOURCE_NAME_15008 = {
-    ContentEN = "Prototype: Nocturne – Katana",
-    ContentFR = "Prototype : Nocturne – Katana",
-    ContentJP = "夜想・太刀の原型",
-    ContentKR = "밤의 적막·대도의 원형",
-    ContentTC = "夜寐·太刀的原型",
-    TextMapContent = "夜寐·太刀的原型【待包装】",
+    ContentEN = "Prototype: Unfathomed Zenith",
+    ContentFR = "Prototype : Ignorance des limites",
+    ContentJP = "限界無明の原型",
+    ContentKR = "미답의 경지의 원형",
+    ContentTC = "限界無明的原型",
+    TextMapContent = "限界无明的原型",
     TextMapId = "RESOURCE_NAME_15008"
   },
   RESOURCE_NAME_15009 = {
@@ -121699,6 +124696,114 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapContent = "《涉过雾海》",
     TextMapId = "RESOURCE_NAME_3101411"
   },
+  RESOURCE_NAME_3101501 = {
+    ContentEN = "For Vergilius",
+    ContentFR = "Lettre à un ami",
+    ContentJP = "『友への手紙』",
+    ContentKR = "〈벗에게 보내는 편지〉",
+    ContentTC = "《致友人的書信》",
+    TextMapContent = "《致友人的书信》",
+    TextMapId = "RESOURCE_NAME_3101501"
+  },
+  RESOURCE_NAME_3101502 = {
+    ContentEN = "Arcana",
+    ContentFR = "Sous l’essence",
+    ContentJP = "『本質の奥に』",
+    ContentKR = "〈본질 아래〉",
+    ContentTC = "《本質之下》",
+    TextMapContent = "《本质之下》",
+    TextMapId = "RESOURCE_NAME_3101502"
+  },
+  RESOURCE_NAME_3101503 = {
+    ContentEN = "Deep Within the Mountains",
+    ContentFR = "Au cœur des montagnes",
+    ContentJP = "『山々の奥深く』",
+    ContentKR = "〈깊은 산속〉",
+    ContentTC = "《群山深處》",
+    TextMapContent = "《群山深处》",
+    TextMapId = "RESOURCE_NAME_3101503"
+  },
+  RESOURCE_NAME_3101504 = {
+    ContentEN = "The Investigation",
+    ContentFR = "Enquête",
+    ContentJP = "『調査』",
+    ContentKR = "〈조사〉",
+    ContentTC = "《調查》",
+    TextMapContent = "《调查》",
+    TextMapId = "RESOURCE_NAME_3101504"
+  },
+  RESOURCE_NAME_3101505 = {
+    ContentEN = "The Lost Path",
+    ContentFR = "La voie perdue",
+    ContentJP = "『失われた道』",
+    ContentKR = "〈사라진 앞길〉",
+    ContentTC = "《遺失前路》",
+    TextMapContent = "《遗失前路》",
+    TextMapId = "RESOURCE_NAME_3101505"
+  },
+  RESOURCE_NAME_3101506 = {
+    ContentEN = "Endless Wanderings",
+    ContentFR = "Errance sans fin",
+    ContentJP = "『果てなき迷途』",
+    ContentKR = "〈끝없는 방황〉",
+    ContentTC = "《無盡迷途》",
+    TextMapContent = "《无尽迷途》",
+    TextMapId = "RESOURCE_NAME_3101506"
+  },
+  RESOURCE_NAME_3101507 = {
+    ContentEN = "Where Laughter Lies in Ruins",
+    ContentFR = "Parc d’attractions en ruines",
+    ContentJP = "『廃墟の遊園地』",
+    ContentKR = "〈버려진 놀이공원〉",
+    ContentTC = "《廢墟遊樂場》",
+    TextMapContent = "《废墟游乐场》",
+    TextMapId = "RESOURCE_NAME_3101507"
+  },
+  RESOURCE_NAME_3101508 = {
+    ContentEN = "Mother Bunny",
+    ContentFR = "Le Lapin blanc écarlate",
+    ContentJP = "『血色の白兎』",
+    ContentKR = "〈진홍빛 하얀 토끼〉",
+    ContentTC = "《殷紅的白兔》",
+    TextMapContent = "《殷红的白兔》",
+    TextMapId = "RESOURCE_NAME_3101508"
+  },
+  RESOURCE_NAME_3101509 = {
+    ContentEN = "Iron Bones",
+    ContentFR = "Carcasse d’acier",
+    ContentJP = "『鋼鉄の骸』",
+    ContentKR = "〈강철 주검〉",
+    ContentTC = "《鋼鐵屍骸》",
+    TextMapContent = "《钢铁尸骸》",
+    TextMapId = "RESOURCE_NAME_3101509"
+  },
+  RESOURCE_NAME_3101510 = {
+    ContentEN = "The Shuddering Echo",
+    ContentFR = "Écho frémissant",
+    ContentJP = "『戦慄の残響』",
+    ContentKR = "〈전율의 메아리〉",
+    ContentTC = "《戰慄的迴音》",
+    TextMapContent = "《战栗的回音》",
+    TextMapId = "RESOURCE_NAME_3101510"
+  },
+  RESOURCE_NAME_3101511 = {
+    ContentEN = "The Left Behind",
+    ContentFR = "Les abandonnés",
+    ContentJP = "『見捨てられた者』",
+    ContentKR = "〈버려진 자〉",
+    ContentTC = "《被拋棄者》",
+    TextMapContent = "《被抛弃者》",
+    TextMapId = "RESOURCE_NAME_3101511"
+  },
+  RESOURCE_NAME_3101512 = {
+    ContentEN = "Paradise No More",
+    ContentFR = "Le Paradis n’est plus",
+    ContentJP = "『楽園はもうない』",
+    ContentKR = "〈사라진 낙원〉",
+    ContentTC = "《樂園不再》",
+    TextMapContent = "《乐园不再》",
+    TextMapId = "RESOURCE_NAME_3101512"
+  },
   RESOURCE_NAME_40001 = {
     ContentEN = "Sal Volatile Ⅰ",
     ContentFR = "Sel volatil I",
@@ -122958,6 +126063,33 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentTC = "魔之楔·瑰寶",
     TextMapContent = "魔之楔·瑰宝",
     TextMapId = "RESOURCE_NAME_5000000"
+  },
+  RESOURCE_NAME_5001 = {
+    ContentEN = "Basic Key",
+    ContentFR = "Clé standard",
+    ContentJP = "通常の鍵",
+    ContentKR = "일반 열쇠",
+    ContentTC = "普通鑰匙",
+    TextMapContent = "普通钥匙",
+    TextMapId = "RESOURCE_NAME_5001"
+  },
+  RESOURCE_NAME_5002 = {
+    ContentEN = "Premium Key",
+    ContentFR = "Clé supérieure",
+    ContentJP = "上質な鍵",
+    ContentKR = "고급 열쇠",
+    ContentTC = "優質鑰匙",
+    TextMapContent = "优质钥匙",
+    TextMapId = "RESOURCE_NAME_5002"
+  },
+  RESOURCE_NAME_5003 = {
+    ContentEN = "Deluxe Key",
+    ContentFR = "Clé de prestige",
+    ContentJP = "豪華な鍵",
+    ContentKR = "프리미엄 열쇠",
+    ContentTC = "豪華鑰匙",
+    TextMapContent = "豪华钥匙",
+    TextMapId = "RESOURCE_NAME_5003"
   },
   RESOURCE_NAME_5011010 = {
     ContentEN = "Tidewanderer",
@@ -124480,6 +127612,15 @@ Acquired through special means. Can be used as smelting material for Calamity We
     TextMapContent = "好翅爱吃",
     TextMapId = "RESOURCE_NAME_5210400"
   },
+  RESOURCE_NAME_5210500 = {
+    ContentEN = "All Fish Shall Bow",
+    ContentFR = "Pour les pêcher tous",
+    ContentJP = "万魚臣服",
+    ContentKR = "만어의 굴복",
+    ContentTC = "萬魚臣服",
+    TextMapContent = "万鱼臣服",
+    TextMapId = "RESOURCE_NAME_5210500"
+  },
   RESOURCE_NAME_6000001 = {
     ContentEN = "EverSpring Voucher",
     ContentFR = "Bon de Printemps éternel",
@@ -124578,6 +127719,114 @@ Acquired through special means. Can be used as smelting material for Calamity We
     ContentTC = "對局積分",
     TextMapContent = "对局积分",
     TextMapId = "RESOURCE_NAME_6100122"
+  },
+  RESOURCE_NAME_7000000 = {
+    ContentEN = "Transcendence EXP",
+    ContentFR = "EXP de transcendance",
+    ContentJP = "昇華経験値",
+    ContentKR = "승화 경험치",
+    ContentTC = "升華經驗",
+    TextMapContent = "升华经验",
+    TextMapId = "RESOURCE_NAME_7000000"
+  },
+  RESOURCE_NAME_7000001 = {
+    ContentEN = "Talent Key",
+    ContentFR = "Clé de talent",
+    ContentJP = "天賦の鍵",
+    ContentKR = "특성 비밀키",
+    ContentTC = "天賦秘鑰",
+    TextMapContent = "天赋秘钥",
+    TextMapId = "RESOURCE_NAME_7000001"
+  },
+  RESOURCE_NAME_7000002 = {
+    ContentEN = "Upgrade Key Ⅰ",
+    ContentFR = "Clé d’amélioration I",
+    ContentJP = "レベルアップの鍵・一",
+    ContentKR = "레벨업 비밀키 Ⅰ",
+    ContentTC = "升級秘鑰·一",
+    TextMapContent = "升级秘钥·一",
+    TextMapId = "RESOURCE_NAME_7000002"
+  },
+  RESOURCE_NAME_7000003 = {
+    ContentEN = "Upgrade Key Ⅱ",
+    ContentFR = "Clé d’amélioration II",
+    ContentJP = "レベルアップの鍵・二",
+    ContentKR = "레벨업 비밀키 Ⅱ",
+    ContentTC = "升級秘鑰·二",
+    TextMapContent = "升级秘钥·二",
+    TextMapId = "RESOURCE_NAME_7000003"
+  },
+  RESOURCE_NAME_7000004 = {
+    ContentEN = "Upgrade Key Ⅲ",
+    ContentFR = "Clé d’amélioration III",
+    ContentJP = "レベルアップの鍵・三",
+    ContentKR = "레벨업 비밀키 Ⅲ",
+    ContentTC = "升級秘鑰·三",
+    TextMapContent = "升级秘钥·三",
+    TextMapId = "RESOURCE_NAME_7000004"
+  },
+  RESOURCE_NAME_7000005 = {
+    ContentEN = "Journey Log",
+    ContentFR = "Carnet de voyage",
+    ContentJP = "旅の記録",
+    ContentKR = "여정 기록",
+    ContentTC = "旅程記錄",
+    TextMapContent = "旅程记录",
+    TextMapId = "RESOURCE_NAME_7000005"
+  },
+  RESOURCE_NAME_7000101 = {
+    ContentEN = "Labyrinth Coins",
+    ContentFR = "Pièce de la Faille",
+    ContentJP = "迷境古銭",
+    ContentKR = "아공간 주화",
+    ContentTC = "迷境古幣",
+    TextMapContent = "迷境古币",
+    TextMapId = "RESOURCE_NAME_7000101"
+  },
+  RESOURCE_NAME_7000102 = {
+    ContentEN = "Transcendence Metal",
+    ContentFR = "Métal de transcendance",
+    ContentJP = "昇華金属",
+    ContentKR = "승화 금속",
+    ContentTC = "升華金屬",
+    TextMapContent = "升华金属",
+    TextMapId = "RESOURCE_NAME_7000102"
+  },
+  RESOURCE_NAME_7000103 = {
+    ContentEN = "Transcendence Crystal",
+    ContentFR = "Cristal de transcendance",
+    ContentJP = "昇華水晶",
+    ContentKR = "승화 수정",
+    ContentTC = "升華水晶",
+    TextMapContent = "升华水晶",
+    TextMapId = "RESOURCE_NAME_7000103"
+  },
+  RESOURCE_NAME_7000104 = {
+    ContentEN = "Masterworking Ore",
+    ContentFR = "Pierre brute de perfectionnement",
+    ContentJP = "精錬原石",
+    ContentKR = "재련 원석",
+    ContentTC = "精鍛原石",
+    TextMapContent = "精锻原石",
+    TextMapId = "RESOURCE_NAME_7000104"
+  },
+  RESOURCE_NAME_7000105 = {
+    ContentEN = "Masterworking Crystal",
+    ContentFR = "Cristal de perfectionnement",
+    ContentJP = "精錬水晶",
+    ContentKR = "재련 수정",
+    ContentTC = "精鍛水晶",
+    TextMapContent = "精锻水晶",
+    TextMapId = "RESOURCE_NAME_7000105"
+  },
+  RESOURCE_NAME_7000106 = {
+    ContentEN = "Iridescent Wedge",
+    ContentFR = "Sceau iridescent",
+    ContentJP = "流光ノ楔",
+    ContentKR = "유광의 쐐기",
+    ContentTC = "流光之楔",
+    TextMapContent = "流光之楔",
+    TextMapId = "RESOURCE_NAME_7000106"
   },
   RESOURCE_NAME_99 = {
     ContentEN = "Phoxene Plumule",
@@ -124896,7 +128145,7 @@ Acquired through special means. Can be used as smelting material for Calamity We
   },
   RESOURCE_TEXT_1003 = {
     ContentEN = "\"O The Spindle of fate!\nThat which thou weaveth \nIs grains of sand, a cord entwined in silicate— \nAlone it knows neither beginning nor end!\"\n\n—Excerpt from The Spindle of the Goddess of Fate, by an anonymous poet",
-    ContentFR = "« Ô fuseau du destin !\nCe que tu files n’est que sable, corde de verre et de poussière —\nSeule elle connaît ni commencement ni fin. »\n— Extrait du <I>Fuseau de la Déesse du Destin</>, poème d’un auteur anonyme",
+    ContentFR = "« Ô fuseau du destin !\nCe que tu files n’est que sable, corde de verre et de poussière —\nSeule elle connaît ni commencement ni fin. »\n\n— Extrait du <I>Fuseau de la Déesse du Destin</>, poème d’un auteur anonyme",
     ContentJP = "「運命の女神の紡錘（つむ）よ！\nそれが織りなすものは、\n砂粒であり、砂で作られた糸――\nそれだけが、始まりもなく、終わりもないのだ！」\n\n―― 名もなき詩人、『運命の女神の紡錘』より抜粋",
     ContentKR = "\"운명의 물레여!\n네가 짜는 건\n자갈과 모래로 만든 밧줄이지.\n시작도, 끝도 없다네!\"\n\n—— 무명 시인, 〈운명 여신의 베틀〉에서 발췌",
     ContentTC = "「命運的紡錘呵！\n那將你織造之物，\n是沙礫，沙制的繩索——\n唯有它既無開始，亦無終結！」\n\n——無名詩人，《命運女神的紡錘》節選",
@@ -127544,6 +130793,15 @@ Let go of the troubles beyond your reach.
     ContentTC = "快撤！是打窩仙人！\n \n ——某望風而逃的釣魚高手",
     TextMapContent = "快撤！是打窝仙人！\n\n——某望风而逃的钓鱼高手",
     TextMapId = "RESOURCE_TEXT_5210400"
+  },
+  RESOURCE_TEXT_5210500 = {
+    ContentEN = "An angler never goes home empty-handed. That's a matter of faith, a point of pride for a master. Your keepnet may be empty, but your heart must never be. When your heart is full, the wind is a fish, the moon is a fish, and even the shadow of your rod can be a fish.\n\n— A master angler who found enlightenment through fishing",
+    ContentFR = "« Un pêcheur ne rentre jamais bredouille. C’est une conviction, une fierté de maître. La bourriche peut être vide, mais pas le cœur. Si le cœur est plein, alors le vent est poisson, la lune est poisson, et même l’ombre de la canne peut en être un. »\n \n— Un maître pêcheur ayant atteint la Voie par la pêche",
+    ContentJP = "釣り人は決して手ぶらで帰らない。それは信念であり、達人の誇りでもある。魚籠は空でも、心まで空であってはならない。心が満ちていれば、風も魚、月も魚、竿の影さえ魚となる。\n \n ――釣りの道を極めた、とある達人",
+    ContentKR = "낚시꾼이 결코 빈손으로 돌아가지 않는다는 건 고수의 신념이자 자부심이다. 살림망은 텅텅 비었을지라도, 마음만은 가득 차 있어야 한다. 마음이 넉넉하면 바람도, 달도, 심지어는 낚싯대의 그림자마저 물고기가 될 수 있다.\n\n—— 낚시로 도를 깨친 어느 고수",
+    ContentTC = "釣魚客絕不空軍，這是一種信念，一種高手的自矜。魚護可以空，心不能空。心若滿了，風是魚，月是魚，竿影也可以是魚。\n\n——某以漁入道的釣魚高手",
+    TextMapContent = "钓鱼客绝不空军，这是一种信念，一种高手的自矜。鱼护可以空，心不能空。心若满了，风是鱼，月是鱼，竿影也可以是鱼。\n\n——某以渔入道的钓鱼高手",
+    TextMapId = "RESOURCE_TEXT_5210500"
   },
   RESOURCE_TEXT_99 = {
     ContentEN = "\"Heaventrees, their branches aglow with crystalline fruit, once bathed the southern towers in silver light. From that radiance, humanity's earliest faiths took root. A millennium later, scholars in pursuit of the trees' secrets distilled from them a substance known as Phoxichor — the very essence of their light. Thus began Atlasia's age of Blue Gold and whirring gears. Once more, mankind stood at the cusp of transformation... The history of Atlasia is — and has always been — the history of Heaventrees.\"\n\n— Tachitus, Elysian Historian, Chronicles",
@@ -136988,6 +140246,17 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     TextMapContent = "角色技能速度大于#1时，每超过#2，全属性穿透提高#3，最多提高#4。\n角色消耗紊乱时，获得造成技能伤害时无视目标#5防御效果，持续#6秒。",
     TextMapId = "Raid_Buff_17"
   },
+  Raid_Buff_18 = {
+    ContentEN = [[
+When Ranged Weapon Multishot exceeds #1, gain #3 PEN stats for every #2 above the threshold, up to a maximum increase of #4.
+When the character applies Element Disruption matching their own element, their Skill DMG ignores #5 of the target's DEF for #6 seconds. Max #7 stacks.]],
+    ContentFR = "Lorsque le Tir multiple de l’arme à distance d’un personnage dépasse #1, chaque tranche de #2 au-delà de ce seuil augmente la Pénétration de tous les attributs de #3, jusqu’à #4.\nLorsque le personnage applique un Désordre correspondant à son attribut, il obtient 1 cumul d’un effet permettant aux Dégâts de compétence qu’il inflige d’ignorer #5 de la Défense de la cible pendant #6 s, jusqu’à #7 cumuls.",
+    ContentJP = "遠隔武器の多重射撃が#1を超えている場合、#2超過するごとに全属性貫通が#3アップする。最大#4まで。\n キャラクターが自身と同じ属性の乱調を付加すると、スキルダメージを与える際に対象の防御を#5無視する効果を獲得する。#6秒間持続し、最大#7スタックまで重ねがけできる。",
+    ContentKR = "원거리 무기 다중 사격이 #1을 초과하면, 초과한 #2마다 모든 속성 관통이 #3 상승한다. 최대 #4 상승.\n캐릭터가 대상에게 자체 속성 혼돈을 부여하면 스킬 대미지를 입힐 때 대상의 방어를 #5 무시하는 효과를 획득한다. 지속 시간 #6초, 최대 #7단계 중첩.",
+    ContentTC = "遠端武器多重射擊大於#1時，每超過#2，全屬性穿透提高#3，最多提高#4。\n角色附加自屬性紊亂時，獲得造成技能傷害時無視目標#5防禦效果，持續#6秒，最多疊加#7層。",
+    TextMapContent = "远程武器多重射击大于#1时，每超过#2，全属性穿透提高#3，最多提高#4。\n角色附加自属性紊乱时，获得造成技能伤害时无视目标#5防御效果，持续#6秒，最多叠加#7层。",
+    TextMapId = "Raid_Buff_18"
+  },
   Raid_Season_Floor_Enter = {
     ContentEN = "Go",
     ContentFR = "Aller",
@@ -137037,7 +140306,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentEN = "Level up characters and weapons.",
     ContentFR = "Améliorez le niveau de vos personnages et de vos armes",
     ContentJP = "キャラクターの武器レベルを上げる",
-    ContentKR = "캐릭터 무기 레벨업",
+    ContentKR = "캐릭터 무기 레벨을 올리세요.",
     ContentTC = "提升角色武器等級",
     TextMapContent = "提升角色武器等级",
     TextMapId = "Raid_Season_Floor_Lost_Tips1"
@@ -137046,7 +140315,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentEN = "Optimize your Demon Wedge Set.",
     ContentFR = "Optimisez votre combinaison de Sceaux démoniaques",
     ContentJP = "魔の楔の組み合わせを見直す",
-    ContentKR = "악마의 쐐기 조합 최적화",
+    ContentKR = "악마의 쐐기 조합을 최적화하세요.",
     ContentTC = "最佳化魔之楔搭配",
     TextMapContent = "优化魔之楔搭配",
     TextMapId = "Raid_Season_Floor_Lost_Tips2"
@@ -138625,6 +141894,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>くらい路地裏を行く</>」をクリア",
     ContentKR = "메인 퀘스트 <H>어두운 뒷골목</> 완료",
     ContentTC = "歷經主線任務<H>暗巷行路</>",
+    TextMapContent = "历经主线任务<H>暗巷行路</>",
     TextMapId = "Repu_Name_100401"
   },
   Repu_Name_100402 = {
@@ -138633,6 +141903,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>鉄道路線上の陰謀</>」をクリア",
     ContentKR = "메인 퀘스트 <H>철도 위의 음모</> 완료",
     ContentTC = "歷經主線任務<H>鐵道線上的陰謀</>",
+    TextMapContent = "历经主线任务<H>铁道线上的阴谋</>",
     TextMapId = "Repu_Name_100402"
   },
   Repu_Name_100403 = {
@@ -138641,6 +141912,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>爆破事件の研究</>」をクリア",
     ContentKR = "메인 퀘스트 <H>폭발 사건 연구</> 완료",
     ContentTC = "歷經主線任務<H>爆炸案研究</>",
+    TextMapContent = "历经主线任务<H>爆炸案研究</>",
     TextMapId = "Repu_Name_100403"
   },
   Repu_Name_100404 = {
@@ -138649,6 +141921,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>オーロラ号の秘密</>」をクリア",
     ContentKR = "메인 퀘스트 <H>오로라호의 비밀</> 완료",
     ContentTC = "歷經主線任務<H>極光快車上的秘密</>",
+    TextMapContent = "历经主线任务<H>极光快车上的秘密</>",
     TextMapId = "Repu_Name_100404"
   },
   Repu_Name_100405 = {
@@ -138657,6 +141930,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>容疑者の出現</>」をクリア",
     ContentKR = "메인 퀘스트 <H>용의자의 등장</> 완료",
     ContentTC = "歷經主線任務<H>嫌疑人的現身</>",
+    TextMapContent = "历经主线任务<H>嫌疑人的现身</>",
     TextMapId = "Repu_Name_100405"
   },
   Repu_Name_110101 = {
@@ -138899,6 +142173,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>初めての華胥訪問</>」をクリア",
     ContentKR = "메인 퀘스트 <H>화서 초입</> 완료",
     ContentTC = "歷經主線任務<H>初謁華胥</>",
+    TextMapContent = "历经主线任务<H>初谒华胥</>",
     TextMapId = "Repu_Name_120101"
   },
   Repu_Name_120102 = {
@@ -138907,6 +142182,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>潮は天に巡り逢う</>」をクリア",
     ContentKR = "메인 퀘스트 <H>하늘에 닿은 파도</> 완료",
     ContentTC = "歷經主線任務<H>潮逢應天</>",
+    TextMapContent = "历经主线任务<H>潮逢应天</>",
     TextMapId = "Repu_Name_120102"
   },
   Repu_Name_120103 = {
@@ -138915,6 +142191,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>群れなす玄獣の咆哮</>」をクリア",
     ContentKR = "메인 퀘스트 <H>수많은 포효</> 완료",
     ContentTC = "歷經主線任務<H>群玄嘯鳴</>",
+    TextMapContent = "历经主线任务<H>群玄啸鸣</>",
     TextMapId = "Repu_Name_120103"
   },
   Repu_Name_120104 = {
@@ -138923,6 +142200,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>三途川に揺らめく影</>」をクリア",
     ContentKR = "메인 퀘스트 <H>망각의 강 그림자</> 완료",
     ContentTC = "歷經主線任務<H>忘川照影</>",
+    TextMapContent = "历经主线任务<H>忘川照影</>",
     TextMapId = "Repu_Name_120104"
   },
   Repu_Name_120105 = {
@@ -138931,6 +142209,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>怪しき原野に驚く鴉</>」をクリア",
     ContentKR = "메인 퀘스트 <H>기묘한 평원의 까마귀</> 완료",
     ContentTC = "歷經主線任務<H>詭原驚鴉</>",
+    TextMapContent = "历经主线任务<H>诡原惊鸦</>",
     TextMapId = "Repu_Name_120105"
   },
   Repu_Name_120106 = {
@@ -138939,6 +142218,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "メインストーリー「<H>神を瀆して天は傾く</>」をクリア",
     ContentKR = "메인 퀘스트 <H>신성 모독</> 완료",
     ContentTC = "歷經主線任務<H>神瀆天傾</>",
+    TextMapContent = "历经主线任务<H>神渎天倾</>",
     TextMapId = "Repu_Name_120106"
   },
   Repu_Name_120111 = {
@@ -139109,6 +142389,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>花が散るときまで</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>오지 않은 봄</> 완료",
     ContentTC = "歷經支線任務<H>花期未至</>",
+    TextMapContent = "历经支线任务<H>花期未至</>",
     TextMapId = "Repu_Name_200102"
   },
   Repu_Name_200213 = {
@@ -139117,6 +142398,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>ハロー！アイスレイク</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>안녕, 아이스레이크 시티</> 완료",
     ContentTC = "歷經支線任務<H>你好，冰湖城</>",
+    TextMapContent = "历经支线任务<H>你好，冰湖城</>",
     TextMapId = "Repu_Name_200213"
   },
   Repu_Name_200216 = {
@@ -139125,6 +142407,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>帝国三兄弟</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>제국 삼 형제</> 완료",
     ContentTC = "歷經支線任務<H>帝國三兄弟</>",
+    TextMapContent = "历经支线任务<H>帝国三兄弟</>",
     TextMapId = "Repu_Name_200216"
   },
   Repu_Name_200218 = {
@@ -139133,6 +142416,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>ニヴルヘイムの呼び声</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>안개의 바다의 부름</> 완료",
     ContentTC = "歷經支線任務<H>霧海的呼喚</>",
+    TextMapContent = "历经支线任务<H>雾海的呼唤</>",
     TextMapId = "Repu_Name_200218"
   },
   Repu_Name_200221 = {
@@ -139141,6 +142425,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>欲望と考古のはざまで</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>욕망과 고고학</> 완료",
     ContentTC = "歷經支線任務<H>欲望與考古</>",
+    TextMapContent = "历经支线任务<H>欲望与考古</>",
     TextMapId = "Repu_Name_200221"
   },
   Repu_Name_200227 = {
@@ -139149,6 +142434,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>新たな劇</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>새로운 연극</> 완료",
     ContentTC = "歷經支線任務<H>全新戲劇</>",
+    TextMapContent = "历经支线任务<H>全新戏剧</>",
     TextMapId = "Repu_Name_200227"
   },
   Repu_Name_200228 = {
@@ -139157,6 +142443,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>再び幕を開ける</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>다시 목격한 시작</> 완료",
     ContentTC = "歷經支線任務<H>再次見證的伊始</>",
+    TextMapContent = "历经支线任务<H>再次见证的伊始</>",
     TextMapId = "Repu_Name_200228"
   },
   Repu_Name_200229 = {
@@ -139165,6 +142452,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>アトラシア美学の巨匠</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>아트라시아 미학 대가</> 완료",
     ContentTC = "歷經支線任務<H>阿特拉西亞美學大師</>",
+    TextMapContent = "历经支线任务<H>阿特拉西亚美学大师</>",
     TextMapId = "Repu_Name_200229"
   },
   Repu_Name_200230 = {
@@ -139173,6 +142461,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>千面歌手の悩み</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>'천의 얼굴'의 우울</> 완료",
     ContentTC = "歷經支線任務<H>千面歌者的憂鬱</>",
+    TextMapContent = "历经支线任务<H>千面歌者的忧郁</>",
     TextMapId = "Repu_Name_200230"
   },
   Repu_Name_200231 = {
@@ -139181,6 +142470,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>癒えぬ傷痕</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>아물지 않는 옛 상처</> 완료",
     ContentTC = "歷經支線任務<H>舊痕難彌</>",
+    TextMapContent = "历经支线任务<H>旧痕难弥</>",
     TextMapId = "Repu_Name_200231"
   },
   Repu_Name_200232 = {
@@ -139189,6 +142479,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>箱の少女の悩み</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>상자 아가씨의 고민</> 완료",
     ContentTC = "歷經支線任務<H>箱子小姐的煩惱</>",
+    TextMapContent = "历经支线任务<H>箱子小姐的烦恼</>",
     TextMapId = "Repu_Name_200232"
   },
   Repu_Name_200233 = {
@@ -139197,6 +142488,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>眠らぬ夜に帆を上げて</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>잠 못 이루는 밤의 항해</> 완료",
     ContentTC = "歷經支線任務<H>於無眠之夜遠航</>",
+    TextMapContent = "历经支线任务<H>于无眠之夜远航</>",
     TextMapId = "Repu_Name_200233"
   },
   Repu_Name_200234 = {
@@ -139205,6 +142497,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>猫の恩返し</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>은혜 갚는 고양이</> 완료",
     ContentTC = "歷經支線任務<H>貓的報恩</>",
+    TextMapContent = "历经支线任务<H>猫的报恩</>",
     TextMapId = "Repu_Name_200234"
   },
   Repu_Name_200301 = {
@@ -139213,6 +142506,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>神の恩寵</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>신께서 굽어살피시니</> 완료",
     ContentTC = "歷經支線任務<H>神的垂青</>",
+    TextMapContent = "历经支线任务<H>神的垂青</>",
     TextMapId = "Repu_Name_200301"
   },
   Repu_Name_200302 = {
@@ -139221,6 +142515,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>諸星の輝く時</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>별무리가 빛나는 시간</> 완료",
     ContentTC = "歷經支線任務<H>諸星耀時</>",
+    TextMapContent = "历经支线任务<H>诸星耀时</>",
     TextMapId = "Repu_Name_200302"
   },
   Repu_Name_200303 = {
@@ -139229,6 +142524,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>風の狭間</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>대풍구장의 틈새</> 완료",
     ContentTC = "歷經支線任務<H>大風之隙</>",
+    TextMapContent = "历经支线任务<H>大风之隙</>",
     TextMapId = "Repu_Name_200303"
   },
   Repu_Name_200304 = {
@@ -139237,6 +142533,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>金木犀には還れぬ道</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>계화는 돌아갈 곳 없고</> 완료",
     ContentTC = "歷經支線任務<H>不似木樨歸處</>",
+    TextMapContent = "历经支线任务<H>不似木樨归处</>",
     TextMapId = "Repu_Name_200304"
   },
   Repu_Name_200305 = {
@@ -139245,6 +142542,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>すれ違いの果てに</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>엇갈린 시간 속 재회</> 완료",
     ContentTC = "歷經支線任務<H>錯時重逢</>",
+    TextMapContent = "历经支线任务<H>错时重逢</>",
     TextMapId = "Repu_Name_200305"
   },
   Repu_Name_200306 = {
@@ -139253,6 +142551,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>時のからくり</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>오묘한 기추의 세계</> 완료",
     ContentTC = "歷經支線任務<H>機樞探妙</>",
+    TextMapContent = "历经支线任务<H>机枢探妙</>",
     TextMapId = "Repu_Name_200306"
   },
   Repu_Name_200307 = {
@@ -139261,6 +142560,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>輝かしき瞬間</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>빛나는 순간</> 완료",
     ContentTC = "歷經支線任務<H>高光時刻</>",
+    TextMapContent = "历经支线任务<H>高光时刻</>",
     TextMapId = "Repu_Name_200307"
   },
   Repu_Name_200308 = {
@@ -139269,6 +142569,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>幽霊騒ぎ</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>우당탕탕 귀신 소동</> 완료",
     ContentTC = "歷經支線任務<H>鬧鬼妙妙香</>",
+    TextMapContent = "历经支线任务<H>闹鬼妙妙香</>",
     TextMapId = "Repu_Name_200308"
   },
   Repu_Name_200309 = {
@@ -139277,6 +142578,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>一蓮托生</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>우직한 미련</> 완료",
     ContentTC = "歷經支線任務<H>尾生抱柱</>",
+    TextMapContent = "历经支线任务<H>尾生抱柱</>",
     TextMapId = "Repu_Name_200309"
   },
   Repu_Name_200310 = {
@@ -139285,6 +142587,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>香塵に帰す</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>재가 된 향불</> 완료",
     ContentTC = "歷經支線任務<H>香火歸塵</>",
+    TextMapContent = "历经支线任务<H>香火归尘</>",
     TextMapId = "Repu_Name_200310"
   },
   Repu_Name_200311 = {
@@ -139293,6 +142596,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>梨と贈り物</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>의좋은 사이</> 완료",
     ContentTC = "歷經支線任務<H>梨與禮</>",
+    TextMapContent = "历经支线任务<H>梨与礼</>",
     TextMapId = "Repu_Name_200311"
   },
   Repu_Name_200312 = {
@@ -139301,6 +142605,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>柳の色は昔のまま</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>버드나무 여전하고</> 완료",
     ContentTC = "歷經支線任務<H>柳色如故</>",
+    TextMapContent = "历经支线任务<H>柳色如故</>",
     TextMapId = "Repu_Name_200312"
   },
   Repu_Name_200313 = {
@@ -139309,6 +142614,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>花茶の味</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>꽃차의 맛</> 완료",
     ContentTC = "歷經支線任務<H>花茶的味道</>",
+    TextMapContent = "历经支线任务<H>花茶的味道</>",
     TextMapId = "Repu_Name_200313"
   },
   Repu_Name_200314 = {
@@ -139317,6 +142623,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>キョウンの投資</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>규선생의 투자</> 완료",
     ContentTC = "歷經支線任務<H>虬先生的投資</>",
+    TextMapContent = "历经支线任务<H>虬先生的投资</>",
     TextMapId = "Repu_Name_200314"
   },
   Repu_Name_200315 = {
@@ -139325,6 +142632,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>煙津渡最大の危機！</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>연진 나루터 최대의 위기!</> 완료",
     ContentTC = "歷經支線任務<H>煙津渡最大危機！</>",
+    TextMapContent = "历经支线任务<H>烟津渡最大危机！</>",
     TextMapId = "Repu_Name_200315"
   },
   Repu_Name_200317 = {
@@ -139333,6 +142641,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>もし琴の上に琴の音ありと言うなら</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>고요히 울리는 칠현금 소리</> 완료",
     ContentTC = "歷經支線任務<H>若言琴上有琴聲</>",
+    TextMapContent = "历经支线任务<H>若言琴上有琴声</>",
     TextMapId = "Repu_Name_200317"
   },
   Repu_Name_200318 = {
@@ -139341,6 +142650,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>三途川のこだま</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>망각의 강의 메아리</> 완료",
     ContentTC = "歷經支線任務<H>忘川迴響</>",
+    TextMapContent = "历经支线任务<H>忘川回响</>",
     TextMapId = "Repu_Name_200318"
   },
   Repu_Name_200401 = {
@@ -139349,6 +142659,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>黒いパンとバター</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>검은 빵과 버터</> 완료",
     ContentTC = "歷經支線任務<H>黑麵包與黃油</>",
+    TextMapContent = "历经支线任务<H>黑面包与黄油</>",
     TextMapId = "Repu_Name_200401"
   },
   Repu_Name_200402 = {
@@ -139357,6 +142668,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>汽笛が泣くころに</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>기적이 울리면</> 완료",
     ContentTC = "歷經支線任務<H>汽笛鳴泣之時</>",
+    TextMapContent = "历经支线任务<H>汽笛鸣泣之时</>",
     TextMapId = "Repu_Name_200402"
   },
   Repu_Name_200403 = {
@@ -139365,6 +142677,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>戦慄のサプライズ</>」をクリア",
     ContentKR = "사이드 퀘스트 <H>공포의 선물</> 완료",
     ContentTC = "歷經支線任務<H>驚悚驚喜</>",
+    TextMapContent = "历经支线任务<H>惊悚惊喜</>",
     TextMapId = "Repu_Name_200403"
   },
   Repu_Name_200404 = {
@@ -139373,6 +142686,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>何のために生きるのか</>」を完了",
     ContentKR = "사이드 퀘스트 <H>무엇을 위해 사는가</> 완료",
     ContentTC = "歷經支線任務<H>你為什麼而活</>",
+    TextMapContent = "历经支线任务<H>你为什么而活</>",
     TextMapId = "Repu_Name_200404"
   },
   Repu_Name_200405 = {
@@ -139381,6 +142695,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>禅と列車整備の芸術</>」を完了",
     ContentKR = "사이드 퀘스트 <H>참선으로 깨닫는 수리의 예술</> 완료",
     ContentTC = "歷經支線任務<H>禪與火車維修藝術</>",
+    TextMapContent = "历经支线任务<H>禅与火车维修艺术</>",
     TextMapId = "Repu_Name_200405"
   },
   Repu_Name_200406 = {
@@ -139389,6 +142704,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>帳の裏に潜むもの</>」を完了",
     ContentKR = "사이드 퀘스트 <H>장막 아래</> 완료",
     ContentTC = "歷經支線任務<H>隱於帷幕之下</>",
+    TextMapContent = "历经支线任务<H>隐于帷幕之下</>",
     TextMapId = "Repu_Name_200406"
   },
   Repu_Name_200407 = {
@@ -139397,6 +142713,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>四角い証拠</>」を完了",
     ContentKR = "사이드 퀘스트 <H>네모난 죄의 증거</> 완료",
     ContentTC = "歷經支線任務<H>方形罪證</>",
+    TextMapContent = "历经支线任务<H>方形罪证</>",
     TextMapId = "Repu_Name_200407"
   },
   Repu_Name_200408 = {
@@ -139405,6 +142722,7 @@ When the character consumes Disruption, their Skill Damage ignores #5 of the tar
     ContentJP = "サブストーリー「<H>ファエトンの墜落</>」を完了",
     ContentKR = "사이드 퀘스트 <H>파에톤의 추락</> 완료",
     ContentTC = "歷經支線任務<H>法厄同的墜落</>",
+    TextMapContent = "历经支线任务<H>法厄同的坠落</>",
     TextMapId = "Repu_Name_200408"
   },
   ReputationEntrust_Required = {
@@ -140651,6 +143969,46 @@ Civil & Martial Tokens were issued to contestants as a way to record their score
     TextMapContent = "优先备选武器占用中，协战伙伴将使用其他武器",
     TextMapId = "Rule_Describe"
   },
+  S01_110201_DESC = {
+    ContentEN = "While <H>Flora</> have more than {int}#1 stacks of [Reprise], gain 1 stack of [Symphony] every #2 seconds; when [Symphony]'s DMG effect hits fewer than {int}#3 targets, gain {int}#4 additional Combo Points; for every stack of [Symphony] consumed by the <H>Intron Lv. 1</> effect, gain 1 stack of [Thorns] instead.",
+    ContentFR = "Lorsque <H>Flora</> a plus de {int}#1 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les #2 s. Lorsque les dégâts de [Symphonie] touchent moins de {int}#3 cibles, elle obtient {int}#4 points de Combo supplémentaires. L’effet de <H>Intron I</> est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale].",
+    ContentJP = "フローラの[アンサンブル]が{int}#1スタックを超えている時、#2秒ごとに[シンフォニー]を1スタック獲得する。[シンフォニー]のダメージ効果が命中した時、対象の数が{int}#3未満の場合、追加で{int}#4コンボポイントを獲得する。[1stルート]の効果で[シンフォニー]を1スタック消費するたびに、代わりに[花のトゲ]を1スタック獲得する。",
+    ContentKR = "<H>플로라</>의 [앙상블]이 {int}#1단계를 초과하면 #2초마다 [심포니] 1단계를 획득한다. [심포니]의 대미지 효과가 적중할 시 대상 수가 {int}#3 미만이면 콤보 포인트를 {int}#4 추가로 획득한다. <H>제1근원</> 효과가 [심포니] 1단계를 소모할 때마다 [꽃가시] 1단계를 획득하도록 변경된다.",
+    ContentTC = "<H>芙羅拉</>的[重奏]大於{int}#1層時，每#2秒獲得1層[交響]；[交響]的傷害效果命中時，如果目標數量少於{int}#3，額外獲得{int}#4點連擊點數；<H>第一根源</>效果每消耗1層[交響]，改為獲得1層[花刺]。",
+    TextMapContent = "<H>芙萝拉</>的[重奏]大于{int}#1层时，每#2秒获得1层[交响]；[交响]的伤害效果命中时，如果目标数量少于{int}#3，额外获得{int}#4点连击点数；<H>第一根源</>效果每消耗1层[交响]，改为获得1层[花刺]。",
+    TextMapId = "S01_110201_DESC"
+  },
+  S01_1801_Skill01 = {
+    ContentEN = "<H>Fina</>'s [\"On a Warm Afternoon\"] now consumes ammo equal to #1 of your ranged weapon's Max Ammo (up to {int}#6 rounds). It deals [Ammo Consumed×#2] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. This skill's DMG increases by #4 (independent), stacking up to {int}#5 times.\n[Nightingale] then remains in place, consuming ammo and dealing DMG in the same way every #3 seconds. Press and hold to end the effect. The effect also ends when the magazine is empty. The DMG bonus stacks reset when the skill is cast again.",
+    ContentFR = "L’effet de [« Par une belle journée »] de <H>Fina</> est modifié : consomme une quantité de munitions du chargeur correspondant à #1 des [Munitions max] de l’arme à distance (maximum {int}#6 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × #2]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de #4 (bonus indépendant), jusqu’à {int}#5 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les #3 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide.",
+    ContentJP = "「あるうららかな午後のこと」の効果が変化する。遠隔武器の[最大装弾数]の#1に相当する弾倉内の弾薬を消費する（上限{int}#6発）。前方範囲内の敵に[消費弾薬数×#2]の光属性ダメージを与える。このダメージは遠隔武器ダメージとして扱われる。このスキルによる与ダメージが#4上昇する（独立乗算）。最大{int}#5スタックまで累積可能。その後、[ナイチンゲール]がその場に留まり、#3秒ごとに上記の効果を繰り返す。スキルボタンを長押しするか、弾倉内の残弾数が0になると終了し、与ダメージ上昇効果がリセットされる。",
+    ContentKR = "<H>피나</>의 ['어느 따뜻한 오후에'] 효과 변경: 원거리 무기 [최대 탄약량]의 #1만큼 탄약을 소모한다(최대 {int}#6발). 전방 범위 내의 적에게 [소모량×#2]의 빛 속성 대미지를 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, 이번 스킬로 입히는 대미지를 #4 상승시킨다(독립). 최대 {int}#5회 중첩된다.\n이후 [나이팅게일]이 제자리에 남아 #3초마다 위 효과를 반복한다. 이 스킬을 길게 눌러 시전하거나 탄창에 남은 탄약이 0이 되면 해당 효과가 종료되며, 대미지 상승 효과도 초기화된다.",
+    ContentTC = "\n<H>菲娜</>的[「在一個暖和的午後」]效果變化：消耗相等於遠端武器[最大彈藥量]的#1的彈夾彈藥（上限{int}#6發），對前方範圍內的敵人造成[消耗量×#2]光屬性傷害，視為遠端武器傷害，使此次技能造成的傷害提高#4（獨立），最多疊加{int}#5次。\n隨後[夜鶯]留在原地，每#3秒重複上述效果，長按釋放此技能或彈夾內剩餘彈藥為0時結束。",
+    TextMapContent = "<H>菲娜</>的[“在一个暖和的午后”]效果变化：消耗相等于远程武器[最大弹药量]#1的弹夹弹药（上限{int}#6发），对前方范围内的敌人造成[消耗量×#2]光属性伤害，视为远程武器伤害，使此次技能造成的伤害提高#4（独立），最多叠加{int}#5次。随后[夜莺]留在原地，每#3秒重复上述效果，长按释放此技能或弹夹内剩余弹药为0时结束并重置伤害提高效果。",
+    TextMapId = "S01_1801_Skill01"
+  },
+  S01_1801_Skill02 = {
+    ContentEN = [[
+<H>Fina</>'s [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides bonus DMG of the four summons' respective elements. Each deals #2 DMG of that element to enemies within the field once every #1 seconds. This counts as Ranged Weapon DMG and triggers ["To Be Continued"] once (if unlocked).
+While the field is active, taking DMG no longer causes Hitstun, field switching is disabled, and ["On a Warm Afternoon"] no longer switches between effects.]],
+    ContentFR = "L’effet de [Goûter endiablé] de <H>Fina</> est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, quatre types de Dégâts supplémentaires correspondant à leurs attributs respectifs, sous la forme d’un bonus unique. Toutes les #1 s, chacun inflige #2 Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet.",
+    ContentJP = "「にぎやかなお茶会」の効果が強化される。[ナイチンゲール][猟犬][ユニコーン][チョウ]が同時に出現し、自身と味方にそれぞれ対応する4種類の属性の追加ダメージを付与する（単一バフ）。#1秒ごとに領域内の敵に、各属性の#2ダメージを1回ずつ与える。これらは遠隔武器ダメージとして扱われ、「この物語はまだ続く」が1回発動する（解放が必要）。領域の継続中、ダメージを受けてものけ反らなくなる。領域の切り替え効果および「あるうららかな午後のこと」の変化効果は無効になる。",
+    ContentKR = "<H>피나</>의 [떠들썩한 티타임] 효과 강화: [나이팅게일], [사냥개], [유니콘], [나비]가 동시에 등장한다. 자신과 팀원에게 각 속성에 해당하는 4종의 속성 추가 대미지를 부여하고(단일 버프), #1초마다 영역 내의 적에게 각 속성으로 #2의 대미지를 1회씩 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, ['이야기는 끝나지 않았다']를 1회 발동한다(해제 필요).\n영역 지속 중에는 대미지를 받아도 경직되지 않으며, 영역 효과를 전환할 수 없고 ['어느 따뜻한 오후에']의 효과가 더 이상 변경되지 않는다.",
+    ContentTC = "<H>菲娜</>的[喧鬧下午茶]效果強化：[夜鶯][獵犬][獨角獸][蝴蝶]同時出場，為自身和隊友附加4種對應屬性的追加傷害（單一增益），每#1秒對領域內敵人造成#2對應屬性傷害各1次，視為遠端武器傷害，並觸發1次[「故事還沒有結束」]（需解鎖）。領域持續期間，受到傷害時不會產生僵直，取消領域切換及[「在一個暖和的午後」]的變化效果。",
+    TextMapContent = "<H>菲娜</>的[喧闹下午茶]效果强化：[夜莺][猎犬][独角兽][蝴蝶]同时出场，为自身和队友附加4种对应属性的追加伤害（单一增益），每#1秒对领域内敌人造成#2对应属性伤害各1次，视为远程武器伤害，并触发1次[“故事还没有结束”]（需解锁）。领域持续期间，受到伤害时不会产生僵直，取消领域切换及[“在一个暖和的午后”]的变化效果。",
+    TextMapId = "S01_1801_Skill02"
+  },
+  S01_4201_HeavyAttack01 = {
+    ContentEN = [[
+<H>Yuming</>'s casting [Starlight Descent] or [Starstorm Descent] costs {int}#1 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].
+At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealing DMG and consumes all Combo Points.]],
+    ContentFR = "Lorsque <H>Yuming</> utilise [Fracas étoilé] ou [Fracas astral], {int}#1 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent #2 de la DÉF de la cible et tous les points de Combo sont consommés.",
+    ContentJP = "[流星群]および[星川凋零]の発動時、SPを#1消費する必要がある。発動後に空中へ戻り、[玉山崩れ]を1回発動したものとみなされる。\nコンボLvSで[星川凋零]を発動すると、与えるダメージが対象の防御を#2無視し、すべてのコンボポイントを消費する。",
+    ContentKR = "<H>욱명</>의 [별의 추락]과 [적막한 은하수] 시전 시 정신력을 {int}#1 소모하고, 시전 후 다시 공중으로 돌아간다. 해당 시전은 [옥산붕]을 1회 시전한 것으로 간주한다.\n콤보 레벨이 S인 상태에서 [적막한 은하수]를 시전하면 대상의 방어력을 #2 무시하는 대미지를 입히고 모든 콤보 포인트를 소모한다.",
+    ContentTC = "<H>煜明</>釋放[疑星落]及[星河寥落]時，需消耗{int}#1點神智，並在釋放後回到空中，視為釋放了1次[玉山崩]。\n連擊等級S釋放[星河寥落]時，造成的傷害無視目標#2防禦，並消耗所有連擊點數。",
+    TextMapContent = "<H>煜明</>释放[疑星落]及[星河寥落]时，需消耗{int}#1点神智，并在释放后回到空中，视为释放了1次[玉山崩]。\n连击等级S释放[星河寥落]时，造成的伤害无视目标#2防御，并消耗所有连击点数。",
+    TextMapId = "S01_4201_HeavyAttack01"
+  },
   SCEREAD_NAME_1000001 = {
     ContentEN = "{空格}",
     ContentFR = "{空格}",
@@ -140995,7 +144353,7 @@ Additional Skill DMG of the character's element +<H>#1</>.
 At maximum [Inquiry] stacks, when Skill DMG triggers a Bonus Effect, also deals <H>#3</> Calamity DMG to enemies within <H>#2</>m of the target. This counts as Skill DMG, with its DMG bonus calculated as [Skill Speed - 100%]. This effect can trigger at most once every <H>#4</> seconds.]],
     ContentFR = "Dégâts de compétence supplémentaires de votre attribut +<H>#1</>. Lorsque [Recherche] atteint le nombre maximal de cumuls, les Dégâts de compétence qui déclenchent un Effet supplémentaire infligent également <H>#3</> dégâts de calamité aux ennemis dans un rayon de <H>#2</> m autour de la cible. Ces dégâts sont considérés comme des Dégâts de compétence et leur bonus de dégâts est calculé selon [Vitesse de compétence - 100 %]. Cet effet peut se déclencher au maximum une fois toutes les <H>#4</> s.",
     ContentJP = "自身と同じ属性のスキル追加ダメージ+<H>#1</>。\n[探求]の重複数が最大の時、追加効果を獲得する：スキルダメージで追加効果が発動すると、対象から半径<H>#2</>m以内の敵に<H>#3</>の災厄ダメージを与える。このダメージはスキルダメージとみなされ、キャラクターのスキル速度に応じて上昇する。上昇倍率は[スキル速度のステータス値-100%]となる。最大で<H>#4</>秒に1回発動する。",
-    ContentKR = "자체 속성 스킬 추가 대미지+<H>#1</>.\n[탐구] 최대 중첩 단계 도달 시 추가 효과를 획득한다. 스킬 대미지로 추가 효과 발동 시 대상 반경 <H>#2</>m 내의 적에게 재앙 대미지를 <H>#3</> 입힌다. 해당 대미지는 스킬 대미지로 간주되며, 캐릭터의 스킬 속도에 따라 상승한다. 상승 배율은 [스킬 위력 속성치-100%]이며, <H>#4</>초마다 최대 1회 발동한다.",
+    ContentKR = "자체 속성 스킬 추가 대미지+<H>#1</>.\n[탐구] 최대 중첩 단계 도달 시 추가 효과를 획득한다. 스킬 대미지로 추가 효과 발동 시 대상 반경 <H>#2</>m 내의 적에게 재앙 대미지를 <H>#3</> 입힌다. 해당 대미지는 스킬 대미지로 간주되며, 캐릭터의 스킬 속도에 따라 상승한다. 상승 배율은 [스킬 속도 속성치-100%]이며, <H>#4</>초마다 최대 1회 발동한다.",
     ContentTC = "自屬性技能追加傷害+<H>#1</>。\n[求索]滿層時額外獲得效果：技能傷害觸發額外效果時，對目標半徑<H>#2</>米內的敵人造成<H>#3</>災厄傷害，視為技能傷害，該傷害基於角色技能速度提高，提高倍率為[技能速度屬性值-100%]，每<H>#4</>秒最多觸發1次。",
     TextMapContent = "自属性技能追加伤害+<H>#1</>。\n[求索]满层时额外获得效果：技能伤害触发额外效果时，对目标半径<H>#2</>米内的敌人造成<H>#3</>灾厄伤害，视为技能伤害，该伤害基于角色技能速度提高，提高倍率为[技能速度属性值-100%]，每<H>#4</>秒最多触发1次。",
     TextMapId = "SKILL_10199_10_DESC"
@@ -141095,7 +144453,7 @@ When Calamity reaches its cap, all Calamity is consumed to trigger [Parting Requ
   SKILL_10299_02_DESC = {
     ContentEN = "Gain <H>#1</> Calamity each time a Summon is brought onto the field.",
     ContentFR = "Chaque invocation d’un familier confère <H>#1</> points de calamité.",
-    ContentJP = "召喚ユニットを召喚時、<H>#1</>の災厄値を獲得する",
+    ContentJP = "召喚ユニットを召喚時、<H>#1</>の災厄値を獲得する。",
     ContentKR = "소환물을 소환할 시, 자신이 재앙도를 <H>#1</> 획득한다.",
     ContentTC = "召喚召喚物時，自身獲得<H>#1</>點災厄值。",
     TextMapContent = "召唤召唤物时，自身获得<H>#1</>点灾厄值。",
@@ -141112,11 +144470,11 @@ When Calamity reaches its cap, all Calamity is consumed to trigger [Parting Requ
   },
   SKILL_10299_03_DESC = {
     ContentEN = "Gain <H>#1</> Calamity when a Summon deals damage.",
-    ContentFR = "Lorsque les familiers infligent des dégâts, confère <H>#1</> points de calamité.",
-    ContentJP = "召喚ユニットがダメージを与えた時、<H>#1</>の災厄値を獲得する",
+    ContentFR = "Lorsque les familiers infligent des dégâts, vous obtenez <H>#1</> points de calamité.",
+    ContentJP = "召喚ユニットがダメージを与えた時、<H>#1</>の災厄値を獲得する。",
     ContentKR = "소환물이 대미지를 입힐 시, 자신이 재앙도를 <H>#1</> 획득한다.",
     ContentTC = "召喚物造成傷害時，自身獲得<H>#1</>點災厄值。",
-    TextMapContent = "召唤物造成伤害时，自身获得获得<H>#1</>点灾厄值。",
+    TextMapContent = "召唤物造成伤害时，自身获得<H>#1</>点灾厄值。",
     TextMapId = "SKILL_10299_03_DESC"
   },
   SKILL_10299_03_Name = {
@@ -141268,7 +144626,7 @@ At <H>#4</> stacks of [Invocation], additionally gain [Awakening]: Weapon Trigge
   SKILL_10305_DESC = {
     ContentEN = "Stance Reduction +<H>#1</>. Dealing CRIT Damage with this weapon grants +<H>#2</> ATK Speed and +<H>#3</>Charge Speed for <H>#4</>s. This effect is removed when switching weapons.",
     ContentFR = "Réduction de posture +<H>#1</>. Lorsque cette arme inflige un coup critique, la Vitesse d’attaque augmente de <H>#2</> et la Vitesse d’attaque chargée augmente de <H>#3</> pendant <H>#4</> s. L’effet est annulé lors du changement d’arme.",
-    ContentJP = "発動確率+<H>#1</>。この武器によるダメージで追加効果が発動した時、<H>#2</>の確率で<H>5</>発の弾薬を回復する。",
+    ContentJP = "体勢削減能力＋<H>#1</>。この武器によるダメージがクリティカルヒットすると、攻撃速度が<H>#2</>、チャージ速度が<H>#3</>アップする。効果は<H>#4</>秒間持続する。他の武器に切り替えると効果を失う。",
     ContentKR = "전투 태세 약화 능력+<H>#1</>. 해당 무기로 입힌 대미지가 크리티컬 발동 시, 공격 속도가 <H>#2</>, 차지 공격 속도가 <H>#3</> 상승한다. 지속 시간 <H>#4</>초. 다른 무기로 전환 시 효과가 사라진다.",
     ContentTC = "戰姿削減能力+<H>#1</>。使用此武器造成的傷害暴擊時，攻擊速度提升<H>#2</>、蓄力速度提升<H>#3</>，持續<H>#4</>秒。切換至其他武器時，失去效果。",
     TextMapContent = "战姿削减能力+<H>#1</>。使用此武器造成的伤害暴击时，攻击速度提升<H>#2</>、蓄力速度提升<H>#3</>，持续<H>#4</>秒。切换至其他武器时，失去效果。",
@@ -141477,7 +144835,7 @@ When Calamity reaches its cap, all Calamity is consumed to trigger [Flame-Wreath
   SKILL_10404_DESC = {
     ContentEN = "CRIT Chance +<H>#1</>. Performing a Charged Attack with this weapon refunds <H>#2</> of consumed Combo Points.",
     ContentFR = "Taux CRIT +<H>#1</>. Lors d’une Attaque chargée avec cette arme, restitue <H>#2</> des points de Combo consommés.",
-    ContentJP = "攻撃範囲+<H>#1</>。この武器で溜め攻撃を行う時、<H>#2</>の確率でコンボポイントを消費しない。",
+    ContentJP = "クリティカル率＋<H>#1</>。この武器で溜め攻撃を行うと、消費したコンボポイントを<H>#2</>返還する。",
     ContentKR = "크리티컬 확률+<H>#1</>. 해당 무기로 차지 공격 시, 소모한 콤보 포인트를 <H>#2</> 돌려받는다.",
     ContentTC = "暴擊率+<H>#1</>。使用此武器進行蓄力攻擊時，返還<H>#2</>消耗的連擊點數。",
     TextMapContent = "暴击率+<H>#1</>。使用此武器进行蓄力攻击时，返还<H>#2</>消耗的连击点数。",
@@ -141572,6 +144930,174 @@ When Calamity reaches its cap, all Calamity is consumed to trigger [Flame-Wreath
     ContentTC = "攻擊範圍+<H>#1</>。連擊等級提高時，獲得1層普通攻擊傷害提高<H>#2</>，持續<H>#3</>秒，最多疊加<H>#4</>層。切換至其他武器時，失去效果。",
     TextMapContent = "攻击范围+<H>#1</>。连击等级提高时，获得1层普通攻击伤害提高<H>#2</>，持续<H>#3</>秒，最多叠加<H>#4</>层。切换至其他武器时，失去效果。",
     TextMapId = "SKILL_10604_DESC"
+  },
+  SKILL_10699_01_DESC = {
+    ContentEN = [[
+Dealing damage with this weapon grants you <H>#1</> Calamity. Calamity is capped at 100.
+When Calamity reaches 100, 100 Calamity is consumed to grant <H>#2</> stacks of [Tempered]: Ranged Weapon damage +<H>#3</> for 10s. [Tempered] has a maximum of 5 stacks. Gaining a stack refreshes the duration.]],
+    ContentFR = "Lorsque cette arme inflige des dégâts, vous obtenez <H>#1</> points de calamité. Le maximum de calamité est de 100 points.\nLorsque vous atteignez 100 points de calamité, 100 points sont consommés et vous obtenez <H>#2</> cumuls d’[Affûtage]. [Affûtage] est cumulable jusqu’à 5 fois et augmente les DGT d’arme à distance de <H>#3</> pendant 10 s. Obtenir de nouveaux cumuls réinitialise la durée.",
+    ContentJP = "この武器でダメージを与えると、災厄値を<H>#1</>獲得する。災厄値の上限は100。\n 災厄値が100に達すると、100消費し、自身は[研鑽]を<H>#2</>スタック獲得する。最大5スタックまで。遠隔武器の与ダメージが<H>#3</>アップし、10秒間持続する。獲得時に持続時間がリセットされる。",
+    ContentKR = "이 무기로 대미지를 입힐 시 재앙도를 <H>#1</> 획득한다(최대치 100).\n재앙도가 100에 도달하면 재앙도 100을 소모해 자신이 [연마] <H>#2</>단계를 획득한다. 최대 5단계 중첩. 원거리 무기로 입히는 대미지가 <H>#3</> 상승한다. 지속 시간 10초, 획득 시 지속 시간이 리셋된다.",
+    ContentTC = "使用此武器造成傷害時，獲得<H>#1</>點災厄值。災厄值上限為100點。\n災厄值達到100時，消耗100點災厄值，自身獲得<H>#2</>層[磨礪]：最多5層，遠端武器造成的傷害提高<H>#3</>，持續10秒，獲得時刷新持續時間。",
+    TextMapContent = "使用此武器造成伤害时，获得<H>#1</>点灾厄值。灾厄值上限为100点。\n灾厄值达到100时，消耗100点灾厄值，自身获得<H>#2</>层[磨砺]：最多5层，远程武器造成的伤害提高<H>#3</>，持续10秒，获得时刷新持续时间。",
+    TextMapId = "SKILL_10699_01_DESC"
+  },
+  SKILL_10699_01_Name = {
+    ContentEN = "Zenith – Blindness",
+    ContentFR = "Limite – Aveuglement",
+    ContentJP = "限界・盲目",
+    ContentKR = "한계·맹목",
+    ContentTC = "限界·盲目",
+    TextMapContent = "限界·盲目",
+    TextMapId = "SKILL_10699_01_Name"
+  },
+  SKILL_10699_02_DESC = {
+    ContentEN = "Dealing CRIT Damage using a ranged weapon grants you <H>#1</> Calamity.",
+    ContentFR = "Lorsqu’une arme à distance inflige un coup critique, vous obtenez <H>#1</> points de calamité.",
+    ContentJP = "遠隔武器のダメージがクリティカルになった時、災厄値を<H>#1</>獲得する。",
+    ContentKR = "원거리 무기로 크리티컬 대미지를 입힐 시 재앙도를 <H>#1</> 획득한다.",
+    ContentTC = "遠端武器造成的傷害暴擊時，獲得<H>#1</>點災厄值。",
+    TextMapContent = "远程武器造成的伤害暴击时，获得<H>#1</>点灾厄值。",
+    TextMapId = "SKILL_10699_02_DESC"
+  },
+  SKILL_10699_02_Name = {
+    ContentEN = "Zenith – Fluctuation",
+    ContentFR = "Limite – Vibration",
+    ContentJP = "限界・波動",
+    ContentKR = "한계·파동",
+    ContentTC = "限界·波動",
+    TextMapContent = "限界·波动",
+    TextMapId = "SKILL_10699_02_Name"
+  },
+  SKILL_10699_03_DESC = {
+    ContentEN = "Dealing damage with a ranged weapon grants you <H>#1</> Calamity.",
+    ContentFR = "Lorsqu’un effet est déclenché par les dégâts d’une arme à distance, vous obtenez <H>#1</> points de calamité.",
+    ContentJP = "遠隔武器のダメージで効果が発動した時、災厄値を<H>#1</>獲得する。",
+    ContentKR = "원거리 무기로 대미지를 입힐 시 재앙도를 <H>#1</> 획득한다.",
+    ContentTC = "遠端武器造成的傷害觸發時，獲得<H>#1</>點災厄值。",
+    TextMapContent = "远程武器造成的伤害触发时，获得<H>#1</>点灾厄值。",
+    TextMapId = "SKILL_10699_03_DESC"
+  },
+  SKILL_10699_03_Name = {
+    ContentEN = "Zenith – Meditation",
+    ContentFR = "Limite – Méditation",
+    ContentJP = "限界・瞑想",
+    ContentKR = "한계·명상",
+    ContentTC = "限界·冥想",
+    TextMapContent = "限界·冥想",
+    TextMapId = "SKILL_10699_03_Name"
+  },
+  SKILL_10699_04_DESC = {
+    ContentEN = "[Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Explosion Range also increases by <H>#1</>.",
+    ContentFR = "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Portée d’explosion des armes à distance +<H>#1</>.",
+    ContentJP = "[研鑽]に追加効果：スタック数の上限+5。さらに、遠隔武器の爆発範囲が<H>#1</>拡大する。",
+    ContentKR = "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 원거리 무기의 폭발 범위가 <H>#1</> 증가한다.",
+    ContentTC = "[磨礪]額外獲得效果：層數上限+5。且遠端武器爆炸範圍增加<H>#1</>。",
+    TextMapContent = "[磨砺]额外获得效果：层数上限+5。且远程武器爆炸范围增加<H>#1</>。",
+    TextMapId = "SKILL_10699_04_DESC"
+  },
+  SKILL_10699_04_Name = {
+    ContentEN = "Zenith – Perception",
+    ContentFR = "Limite – Perception",
+    ContentJP = "限界・感知",
+    ContentKR = "한계·감지",
+    ContentTC = "限界·感知",
+    TextMapContent = "限界·感知",
+    TextMapId = "SKILL_10699_04_Name"
+  },
+  SKILL_10699_05_DESC = {
+    ContentEN = "[Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Beam Length also increases by <H>#1</>.",
+    ContentFR = "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Longueur du rayon des armes à distance +<H>#1</>.",
+    ContentJP = "[研鑽]に追加効果：スタック数の上限+5。さらに、遠隔武器の射線の長さが<H>#1</>延長される。",
+    ContentKR = "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 원거리 무기의 광선 길이가 <H>#1</> 증가한다.",
+    ContentTC = "[磨礪]額外獲得效果：層數上限+5。且遠端武器射線長度增加<H>#1</>。",
+    TextMapContent = "[磨砺]额外获得效果：层数上限+5。且远程武器射线长度增加<H>#1</>。",
+    TextMapId = "SKILL_10699_05_DESC"
+  },
+  SKILL_10699_05_Name = {
+    ContentEN = "Unfathomed – Deadly Combat",
+    ContentFR = "Ignorance – Combat",
+    ContentJP = "無明・搏殺",
+    ContentKR = "미지·사투",
+    ContentTC = "無明·搏殺",
+    TextMapContent = "无明·搏杀",
+    TextMapId = "SKILL_10699_05_Name"
+  },
+  SKILL_10699_06_DESC = {
+    ContentEN = [[
+Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.
+When [Tempered] reaches 5 stacks, the ATK of ranged weapons (excluding Consonance Weapons) increases by <H>#1</> of Unfathomed Zenith's ATK.
+When [Tempered] reaches 10 stacks, ranged weapon CRIT Damage increases by <H>#2</> of Unfathomed Zenith's CRIT Damage.
+When [Tempered] reaches 15 stacks, ranged weapon CRIT Chance increases by <H>#3</> of Unfathomed Zenith's CRIT Chance.]],
+    ContentFR = "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance augmente (hors Arme de Consonance), d’une valeur correspondant à <H>#1</> de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les Dégâts CRIT des armes à distance augmentent d’une valeur correspondant à <H>#2</> de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance augmente d’une valeur correspondant à <H>#3</> de la stat correspondante d’Ignorance des limites.",
+    ContentJP = "[研鑽]を獲得するたびに弾倉を補充し、弾薬箱を1個生成する。\n[研鑽]が5スタックに達すると、遠隔武器の攻撃力がアップする（同調武器を除く）。上昇量は限界無明の対応するステータスの<H>#1</>。\n[研鑽]が10スタックに達すると、遠隔武器のクリティカルダメージがアップする。上昇量は限界無明の対応するステータスの<H>#2</>。\n[研鑽]が15スタックに達すると、遠隔武器のクリティカル率がアップする。上昇量は限界無明の対応するステータスの<H>#3</>。",
+    ContentKR = "[연마]를 획득할 때마다 탄창을 채우고 탄약 상자 1개를 생성한다.\n[연마]가 5단계에 도달하면 원거리 무기의 공격력이 상승한다(동조 무기 제외). 상승 수치: 미답의 경지의 대응 속성 <H>#1</>.\n[연마]가 10단계에 도달하면 원거리 무기의 크리티컬 대미지가 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#2</>.\n[연마]가 15단계에 도달하면 원거리 무기의 크리티컬 확률이 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#3</>.",
+    ContentTC = "每次獲得[磨礪]時，填充彈匣，並生成一個彈藥箱；\n[磨礪]層數達到5層時，遠端武器攻擊力提高（不包含同律武器），提高值為限界無明的對應屬性的<H>#1</>；\n[磨礪]層數達到10層時，遠端武器的暴擊傷害提高，提高值為限界無明的對應屬性的<H>#2</>；\n[磨礪]層數達到15層時，遠端武器的暴擊率提高，提高值為限界無明的對應屬性的<H>#3</>。",
+    TextMapContent = "每次获得[磨砺]时，填充弹匣，并生成一个弹药箱；\n[磨砺]层数达到5层时，远程武器攻击力提高（不包含同律武器），提高值为限界无明的对应属性的<H>#1</>；\n[磨砺]层数达到10层时，远程武器的暴击伤害提高，提高值为限界无明的对应属性的<H>#2</>；\n[磨砺]层数达到15层时，远程武器的暴击率提高，提高值为限界无明的对应属性的<H>#3</>。",
+    TextMapId = "SKILL_10699_06_DESC"
+  },
+  SKILL_10699_06_Name = {
+    ContentEN = "Zenith – Edge",
+    ContentFR = "Limite – Seuil",
+    ContentJP = "限界・境界",
+    ContentKR = "한계·극한",
+    ContentTC = "限界·邊界",
+    TextMapContent = "限界·边界",
+    TextMapId = "SKILL_10699_06_Name"
+  },
+  SKILL_10699_07_DESC = {
+    ContentEN = "Character ATK +#1",
+    ContentFR = "ATQ du personnage +#1",
+    ContentJP = "キャラ攻撃力+#1",
+    ContentKR = "캐릭터 공격력+#1",
+    ContentTC = "角色攻擊+#1",
+    TextMapContent = "角色攻击+#1",
+    TextMapId = "SKILL_10699_07_DESC"
+  },
+  SKILL_10699_07_Name = {
+    ContentEN = "Unfathomed – Limit Break",
+    ContentFR = "Ignorance – Dépassement",
+    ContentJP = "無明・限界突破",
+    ContentKR = "미지·돌파",
+    ContentTC = "無明·破限",
+    TextMapContent = "无明·破限",
+    TextMapId = "SKILL_10699_07_Name"
+  },
+  SKILL_10699_08_DESC = {
+    ContentEN = "The character's own element deals +#1 additional damage.",
+    ContentFR = "Dégâts supplémentaires de l’attribut +#1.",
+    ContentJP = "自属性追加ダメージ+#1",
+    ContentKR = "자체 속성 추가 대미지+#1",
+    ContentTC = "自屬性追加傷害+#1",
+    TextMapContent = "自属性追加伤害+#1",
+    TextMapId = "SKILL_10699_08_DESC"
+  },
+  SKILL_10699_08_Name = {
+    ContentEN = "Zenith – Pursuit Slash",
+    ContentFR = "Limite – Traque",
+    ContentJP = "限界・追斬",
+    ContentKR = "한계·추살",
+    ContentTC = "限界·追斬",
+    TextMapContent = "限界·追斩",
+    TextMapId = "SKILL_10699_08_Name"
+  },
+  SKILL_10699_09_Name = {
+    ContentEN = "Unfathomed – Valour",
+    ContentFR = "Ignorance – Vaillance",
+    ContentJP = "無明・奮勇",
+    ContentKR = "미지·분전",
+    ContentTC = "無明·奮勇",
+    TextMapContent = "无明·奋勇",
+    TextMapId = "SKILL_10699_09_Name"
+  },
+  SKILL_10699_10_Name = {
+    ContentEN = "Zenith – Mind's Eye",
+    ContentFR = "Limite – Œil intérieur",
+    ContentJP = "限界・心眼",
+    ContentKR = "한계·심안",
+    ContentTC = "限界·心眼",
+    TextMapContent = "限界·心眼",
+    TextMapId = "SKILL_10699_10_Name"
   },
   SKILL_110001_DESC = {
     ContentEN = [[
@@ -142376,7 +145902,7 @@ All [Momentum] stacks are removed when [Starfall Mode] ends. If 50 or more stack
     ContentEN = [[
 Deals Lumino Damage to enemies in front and reduces their Movement Speed.
 While [Boisterous Tea Party] is active, using this skill relocates the field to the user's position, expands its range to match [Boisterous Tea Party], and increases its damage.]],
-    ContentFR = "Inflige des Dégâts Lumino aux ennemis devant vous et réduit leur Vitesse de déplacement.\nSi la compétence est utilisée pendant [Goûter endiablé], le champ est déplacé à votre position, sa portée devient celle de [Goûter endiablé], et ses dégâts sont augmentés.",
+    ContentFR = "Inflige des Dégâts Lumino aux ennemis devant vous et réduit leur Vitesse de déplacement.\nSi la compétence est utilisée pendant [Goûter endiablé], le champ est déplacé à votre position, la zone d’effet de la compétence devient celle de [Goûter endiablé], et ses dégâts augmentent.",
     ContentJP = "前方範囲内の敵に光属性ダメージを与え、移動速度をダウンさせる。\n 「にぎやかなお茶会」持続中の場合、「にぎやかなお茶会」の効果範囲を現在位置に移動し、効果範囲が「にぎやかなお茶会」の範囲に変わり、与ダメージがアップする。",
     ContentKR = "전방 범위 내 적에게 빛 속성 대미지를 입히고, 이동 속도 감소 효과를 부여한다.\n[떠들썩한 티타임] 지속 기간 내 시전 시 [떠들썩한 티타임] 영역을 자신의 현재 위치로 변경한다. 효과 범위가 [떠들썩한 티타임] 범위로 변경되며 입히는 대미지가 상승한다.",
     ContentTC = "對面前範圍內的敵人造成光屬性傷害並附加移動速度降低。\n如果在[喧鬧下午茶]持續期間釋放，將[喧鬧下午茶]領域轉移至自身當前位置，效果範圍變為[喧鬧下午茶]範圍，並提高造成的傷害。",
@@ -142394,7 +145920,7 @@ While [Boisterous Tea Party] is active, using this skill relocates the field to 
   },
   SKILL_180102_DESC = {
     ContentEN = "Creates a [Boisterous Tea Party] field in front of Fina. [Boisterous Tea Party] continuously consumes Sanity and ends when Sanity drops to 0 or when this skill is held.\n\nDuring [Boisterous Tea Party], using the skill again will switch the field effects in the order of the [Tea Party Guests] — [Nightingale], [Hound], [Unicorn], and [Butterfly].\nUsing the skill again outside the range of [Boisterous Tea Party] will relocate it to Fina's current location.",
-    ContentFR = "Crée une zone de [Goûter endiablé] devant Fina. La zone consomme continuellement de la Lucidité et se dissipe si la Lucidité atteint 0 ou si la compétence est maintenue.\nPendant [Goûter endiablé], réutiliser la compétence change l’effet actif de la zone dans l’ordre suivant : [Rossignol] → [Limier] → [Licorne] → [Papillon].\nSi la compétence est utilisée à l’extérieur de la zone, celle-ci se déplace à la position actuelle de Fina.",
+    ContentFR = "Déploie un champ de [Goûter endiablé] devant Fina. Le champ consomme continuellement de la Lucidité et se dissipe si la Lucidité atteint 0 ou si la compétence est maintenue.\nPendant [Goûter endiablé], réutiliser la compétence change l’effet du champ dans l’ordre suivant : [Rossignol] → [Limier] → [Licorne] → [Papillon].\nSi la compétence est réutilisée en dehors du champ, celui-ci se déplace à la position actuelle de Fina.",
     ContentJP = "前方に「にぎやかなお茶会」領域を展開する。「にぎやかなお茶会」領域では持続的にSP消費する。SPが0になる、またはこのスキルを長押しして発動すると、「にぎやかなお茶会」が終了する。\n「にぎやかなお茶会」効果期間中、スキルを短押しすることで、「ナイチンゲール」「猟犬」「ユニコーン」「チョウ」の順に領域効果を切り替えられる。\n領域外で切り替えると、「にぎやかなお茶会」が自身の前の位置に移動する。",
     ContentKR = "[떠들썩한 티타임] 영역을 전개한다. [떠들썩한 티타임] 영역에서 정신력을 계속 소모하고, 정신력이 0으로 내려가거나 해당 스킬 시전을 길게 누르면 [떠들썩한 티타임] 영역을 종료한다.\n[떠들썩한 티타임] 지속 기간에, 해당 스킬 시전 버튼을 눌러 [나이팅게일], [사냥개], [유니콘], [나비]의 순서로 영역 효과를 전환할 수 있다.\n만약 [떠들썩한 티타임] 영역 범위 밖에서 전환할 경우, [떠들썩한 티타임] 영역은 자신의 현재 위치로 이동한다.",
     ContentTC = "在身前展開「喧鬧下午茶」領域。「喧鬧下午茶」領域持續消耗神智，神智下降為0或長按釋放此技能時結束「喧鬧下午茶」領域。 \n 「喧鬧下午茶」持續期間，點按釋放此技能時可按照「夜鶯」「獵犬」「獨角獸」「蝴蝶」的順序切換領域效果。 \n 如果在「喧鬧下午茶」領域範圍外進行切換，將「喧鬧下午茶」領域轉移至自身當前位置。",
@@ -142501,6 +146027,15 @@ Increases Weapon DMG for self and allies proficient in Swords or Assault Rifles.
     ContentTC = "暴擊傷害+<H>#1</>。使用此武器擊敗目標時，獲得1層暴擊率提高<H>#2</>，持續<H>#3</>秒，最多疊加<H>#4</>層。切換至其他武器時，失去效果。",
     TextMapContent = "暴击伤害+<H>#1</>。使用此武器击败目标时，获得1层暴击率提高<H>#2</>，持续<H>#3</>秒，最多叠加<H>#4</>层。切换至其他武器时，失去效果。",
     TextMapId = "SKILL_20104_DESC"
+  },
+  SKILL_20105_DESC = {
+    ContentEN = "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. Triggering this effect grants you and your teammates 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks.",
+    ContentFR = "Tir multiple +<H>#1</>. Lorsqu’un personnage Pyro tire avec cette arme, chaque tir a une probabilité (selon sa Chance de déclenchement) de tirer un projectile supplémentaire sans consommer de munitions, infligeant à l’impact des Dégâts de zone équivalents à <H>#2</> de l’ATQ de cette arme. Lorsque cet effet se déclenche, vous et vos alliés gagnez 1 cumul conférant +<H>#3</> Tir multiple pendant <H>#4</> s, jusqu’à <H>#5</> cumuls.",
+    ContentJP = "多重射撃+<H>#1</>。火属性キャラクターがこの武器で射撃する際、この武器の発動確率に基づき、予備弾薬を消費せずに弾丸を1発追加で発射する。命中時、この武器の攻撃力の<H>#2</>の範囲ダメージを与える。この効果が発動すると、自身と味方は多重射撃が<H>#3</>アップする効果を1スタック獲得する。<H>#4</>秒間持続し、最大<H>#5</>スタックまで重ねがけできる。",
+    ContentKR = "다중 사격+<H>#1</>. 불 속성 캐릭터가 해당 무기로 사격 시, 무기의 발동 확률에 따라 탄약 소모 없이 탄환 1발을 추가로 발사한다. 추가 탄환이 명중하면 해당 무기 공격력 <H>#2</>의 범위 대미지를 입힌다. 이 효과가 발동하면 자신과 팀원이 다중 사격 <H>#3</> 상승 효과 1단계를 획득한다. 지속 시간 <H>#4</>초, 최대 <H>#5</>단계 중첩.",
+    ContentTC = "多重射擊+<H>#1</>。火屬性角色使用此武器射擊時，基於該武器觸發概率，額外發射1枚子彈，不消耗備彈，命中時造成此武器攻擊<H>#2</>的範圍傷害。觸發此效果時自身和隊友獲得1層多重射擊提高<H>#3</>，持續<H>#4</>秒，最多疊加<H>#5</>層。",
+    TextMapContent = "多重射击+<H>#1</>。火属性角色使用此武器射击时，基于该武器触发概率，额外发射1枚子弹，不消耗备弹，命中时造成此武器攻击<H>#2</>的范围伤害。触发此效果时自身和队友获得1层多重射击提高<H>#3</>，持续<H>#4</>秒，最多叠加<H>#5</>层。",
+    TextMapId = "SKILL_20105_DESC"
   },
   SKILL_20201_DESC = {
     ContentEN = "Skill Intensity +<H>#1</>.",
@@ -142690,7 +146225,7 @@ Consuming Element Disruption matching the character's element causes <H>#2</> ex
     ContentEN = [[
 Explosion Range +<H>#1</>. When its projectiles explode, they split into 6 additional projectiles that explode and deal damage. When defeating a target with this weapon, grants 1 stack that increases CRIT Damage by <H>#2</> for <H>#3</>s, up to <H>#4</> stacks.
 This effect is removed when switching to another weapon.]],
-    ContentFR = "Rayon de l’explosion +<H>#1</>. À l’explosion, le projectile se divise en 6 projectiles supplémentaires qui explosent à leur tour. Vaincre un ennemi avec cette arme octroie 1 cumul augmentant les DGT CRIT de <H>#2</> pendant <H>#3</> s, jusqu’à <H>#4 cumuls</>. Changer d’arme retire cet effet.",
+    ContentFR = "Portée d’explosion +<H>#1</>. À l’explosion, le projectile se divise en 6 projectiles supplémentaires qui explosent à leur tour. Vaincre un ennemi avec cette arme octroie 1 cumul augmentant les DGT CRIT de <H>#2</> pendant <H>#3</> s, jusqu’à <H>#4</> cumuls. Changer d’arme retire cet effet.",
     ContentJP = "爆発範囲+<H>#1</>。弾丸が爆発すると6つの小型弾に分裂し、さらに爆発してダメージを与える。この武器で目標を倒すと、<H>#3</>秒間クリティカルダメージが<H>#2</>アップする（最大<H>#4</>スタックまで重ねがけ可）。他の武器に切り替えると、この効果は消える。",
     ContentKR = "폭발 범위+<H>#1</>. 탄환이 폭발한 후, 6개의 탄환으로 분열되어 다시 폭발 대미지를 입힌다. 이 무기로 대상을 처치할 시, 1단계의 크리티컬 대미지 <H>#2</> 상승 효과를 획득한다. 지속 시간 <H>#3</>초. 최대 <H>#4</>단계 중첩. 다른 무기로 전환 시 효과가 사라진다.",
     ContentTC = "爆炸範圍+<H>#1</>。子彈爆炸後，分裂出6個子彈再次爆炸造成傷害。使用此武器擊敗目標時，獲得1層暴擊傷害提高<H>#2</>，持續<H>#3</>秒，最多疊加<H>#4</>層。切換至其他武器時，失去效果。",
@@ -142741,6 +146276,15 @@ This effect is removed when switching to another weapon.]],
     ContentTC = "暴擊傷害+<H>#1</>。雷屬性角色射擊時，自身獲得技能威力提高<H>#2</>，退出射擊或遠端武器蓄力時清除。",
     TextMapContent = "暴击伤害+<H>#1</>。雷属性角色射击时，自身获得技能威力提高<H>#2</>，退出射击或远程武器蓄力时清除。",
     TextMapId = "SKILL_20306_DESC"
+  },
+  SKILL_20307_DESC = {
+    ContentEN = "CRIT Chance +<H>#1</>. Critical hits with this weapon have a <H>#2</> chance to grant 1 stack of a Ranged Weapon DMG buff (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. This effect is removed when you switch to another weapon.",
+    ContentFR = "Taux CRIT +<H>#1</>. Lorsqu’un coup critique est infligé avec cette arme, vous avez <H>#2</> de chances d’obtenir 1 cumul conférant +<H>#3</> DGT d’arme à distance pendant <H>#4</> s, jusqu’à <H>#5</> cumuls. L’effet est annulé lors du changement d’arme.",
+    ContentJP = "クリティカル率+<H>#1</>。この武器で与えたダメージがクリティカルした際、<H>#2</>の確率で<H>#4</>秒間遠隔武器ダメージが<H>#3</>アップする（最大<H>#5</>スタックまで重ねがけ可）。他の武器に切り替えると、この効果は消える。",
+    ContentKR = "크리티컬 확률+<H>#1</>. 해당 무기로 입힌 대미지가 크리티컬 발동 시, <H>#2</> 확률로 원거리 무기 대미지 <H>#3</> 상승 효과를 1단계 획득한다. 지속 시간 <H>#4</>초, 최대 <H>#5</>단계 중첩. 다른 무기로 전환 시 효과가 사라진다.",
+    ContentTC = "暴擊率+<H>#1</>。使用此武器造成的傷害暴擊時，有<H>#2</>概率獲得1層遠端武器傷害提高<H>#3</>，持續<H>#4</>秒，最多疊加<H>#5</>層。切換至其他武器時，失去效果。",
+    TextMapContent = "暴击率+<H>#1</>。使用此武器造成的伤害暴击时，有<H>#2</>概率获得1层远程武器伤害提高<H>#3</>，持续<H>#4</>秒，最多叠加<H>#5</>层。切换至其他武器时，失去效果。",
+    TextMapId = "SKILL_20307_DESC"
   },
   SKILL_20401_DESC = {
     ContentEN = "Skill Duration +<H>#1</>.",
@@ -142835,7 +146379,7 @@ This effect is removed when switching to another weapon.]],
   SKILL_20505_DESC = {
     ContentEN = "Mag Capacity +<H>#1</>. After firing 10 rounds, the weapon consumes all remaining rounds in the magazine to fire a special round that deals AoE DMG. For each round consumed, this damage increases by <H>#2</>, up to <H>#3</>. Hitting an enemy with the special round grants +<H>#4</> Ranged Weapon DMG for <H>#6</>s, stacking up to <H>#5</> times.",
     ContentFR = "Capacité du chargeur +<H>#1</>. Après avoir consommé 10 munitions en tirant avec cette arme, toutes les munitions restantes du chargeur sont consommées pour tirer 1 projectile spécial infligeant des dégâts de zone. Chaque munition consommée augmente les dégâts de ce tir de <H>#2</>, jusqu’à un maximum de <H>#3</>. Lorsque le projectile spécial touche, vous obtenez un effet augmentant les DGT d’arme à distance de <H>#4</> pendant <H>#6</> s, cumulable jusqu’à <H>#5</> fois.",
-    ContentJP = "弾倉容量+<H>#1</>。この武器で射撃して弾薬を10発消費すると、弾倉内の残弾をすべて消費して特殊弾を1発発射し、範囲ダメージを与える。消費した弾薬1発ごとに今回のダメージが<H>#2</>上昇し、最大<H>#3</>まで上昇。さらに、この武器で敵を撃破すると、<H>#4</>の確率で弾薬を1発獲得する。",
+    ContentJP = "弾倉容量＋<H>#1</>。この武器で10発の弾薬を消費して射撃すると、弾倉内の残弾をすべて消費し、特殊弾を1発発射して範囲ダメージを与える。消費した弾薬1発につき、このダメージが<H>#2</>アップし、最大<H>#3</>までアップする。特殊弾が命中すると、自身の遠隔武器ダメージが<H>#4</>アップする。最大<H>#5</>回まで累積し、<H>#6</>秒間持続する。",
     ContentKR = "탄창 용량+<H>#1</>. 해당 무기로 사격하여 탄환 10발 소모 후, 탄창의 남은 탄환을 전부 소모해 특수 탄환 1개를 발사하여 범위 대미지를 입힌다. 탄환을 1개 소모할 때마다 이번 대미지가 <H>#2</> 상승한다. 최대 <H>#3</> 상승. 특수 탄환 적중 시 원거리 무기 대미지 <H>#4</> 상승 효과를 1단계 획득한다. 지속 시간 <H>#6</>초, 최대 <H>#5</>단계 중첩.",
     ContentTC = "彈匣容量+<H>#1</>。使用此武器射擊消耗10枚彈藥後，消耗彈夾內的所有剩餘彈藥，發射1枚特殊子彈造成範圍傷害，每消耗1枚彈藥令此次傷害提高<H>#2</>，最大提高<H>#3</>。特殊子彈命中時，自身獲得遠端武器傷害提升<H>#4</>，最多可疊加<H>#5</>層，持續<H>#6</>秒。",
     TextMapContent = "弹匣容量+<H>#1</>。使用此武器射击消耗10枚弹药后，消耗弹夹内的所有剩余弹药，发射1枚特殊子弹造成范围伤害，每消耗1枚弹药令此次伤害提高<H>#2</>，最大提高<H>#3</>。特殊子弹命中时，自身获得远程武器伤害提升<H>#4</>，最多可叠加<H>#5</>层，持续<H>#6</>秒。",
@@ -142880,7 +146424,7 @@ This effect is removed when switching to another weapon.]],
   SKILL_20511_DESC = {
     ContentEN = "Trigger Probability +<H>#1</>. Hitting an enemy with this weapon increases the DMG they take from this weapon by <H>#2</>, stacking up to <H>#3</> times.",
     ContentFR = "Chance de déclenchement +<H>#1</>. Après avoir touché une cible, les dégâts que cette arme lui inflige augmentent de <H>#2</>, cumulable jusqu’à <H>#3</> fois.",
-    ContentJP = "弾丸装填速度+<H>#1</>。弾を装填すると、<H>#3</>秒間攻撃速度が<H>#2</>アップする。他の武器に切り替えると効果は失われる。",
+    ContentJP = "発動確率＋<H>#1</>。対象に命中すると、その対象がこの武器から受けるダメージが<H>#2</>アップする。最大<H>#3</>回まで累積する。",
     ContentKR = "발동 확률+<H>#1</>. 대상 명중 후, 해당 대상이 이 무기로 받는 대미지가 <H>#2</> 상승한다. 최대 <H>#3</>단계 중첩.",
     ContentTC = "觸發概率+<H>#1</>。命中目標後，使其受到此武器傷害提升<H>#2</>，最多疊加<H>#3</>層。",
     TextMapContent = "触发概率+<H>#1</>。命中目标后，使其受到此武器伤害提升<H>#2</>，最多叠加<H>#3</>层。",
@@ -143091,7 +146635,7 @@ When using a Charged Attack, if Combo Points are below max, consume an equal num
   },
   SKILL_20605_DESC = {
     ContentEN = "ATK Speed +<H>#1</>. Arrows fired during Charged Attack Stage 3 grant +<H>#3</> Explosion Range for #4s.",
-    ContentFR = "Vitesse d’attaque +<H>#1</>. Tirer une flèche pendant la 3e phase de charge augmente le Rayon de l’explosion de <H>#3</> pendant <H>#4</> s.",
+    ContentFR = "Vitesse d’attaque +<H>#1</>. Tirer une flèche pendant la 3e phase de charge augmente la Portée d’explosion de <H>#3</> pendant <H>#4</> s.",
     ContentJP = "攻撃速度+<H>#1</>。チャージ第3段階中に矢を放つと、自身の爆発範囲が<H>#3</>アップし、<H>#4</>秒間持続する。",
     ContentKR = "공격 속도+<H>#1</>. 3단계 차지 중 화살을 발사하면 자신의 폭발 범위가 <H>#3</> 상승한다. 지속 시간 <H>#4</>초.",
     ContentTC = "攻擊速度+<H>#1</>。在蓄力第三階段期間射出箭矢時，自身獲得爆炸範圍提高<H>#3</>，持續<H>#4</>秒。",
@@ -144075,6 +147619,86 @@ When [Revelry] is removed, allies recover #1 Sanity. For #3s, Pyro Damage dealt 
     ContentTC = "瑰色裙裾",
     TextMapContent = "瑰色裙裾",
     TextMapId = "SKILL_320291_NAME"
+  },
+  SKILL_320301_DESC = {
+    ContentEN = [[
+Throws a bomb forward that bounces once before exploding. It deals Pyro Damage to enemies in its path and whenever it bounces or explodes.
+If [Kitty Cannons] are active and more than 20 metres away from Katya, using [Today's Surprise!] recreates a [Kitty Cannon] at her current location.]],
+    ContentFR = "Lance 1 bombe vers l’avant. Elle explose après avoir rebondi une fois. Elle inflige des Dégâts Pyro aux ennemis sur sa trajectoire, ainsi qu’à chaque rebond ou lors de l’explosion.\nLorsque les [Tourelles félines] sont présentes à plus de 20 m de Katya, l’utilisation de [Surprise du jour !] les recrée à l’emplacement actuel de Katya.",
+    ContentJP = "前方に爆弾を1個投げる。爆弾は1回跳ね返った後に爆発する。軌道上の敵に火属性ダメージを与え、跳ね返るたび、または爆発するたびに火属性ダメージを与える。\n[ネコ顔タレット]が存在し、カーチャから20メートルを超えて離れている場合、[デイリーサプライズ！]を発動すると、カーチャの現在位置に[ネコ顔タレット]を再設置する。",
+    ContentKR = "전방으로 폭탄 1개를 던진다. 폭탄은 한 번 튕긴 후 폭발한다. 경로상의 적에게 불 속성 대미지를 입히며, 튕기거나 폭발할 때마다 불 속성 대미지를 입힌다.\n[냐옹 포대]가 존재하고 카지아와의 거리가 20m를 초과할 때 [오늘의 서프라이즈!]를 시전하면, 카지아의 현재 위치에 [냐옹 포대]를 다시 생성한다.",
+    ContentTC = "向前方投擲1顆炸彈，炸彈會在彈跳1次後爆炸。對路徑上的敵人造成火屬性傷害，且每次彈跳或爆炸時造成火屬性傷害。\n當[貓貓頭炮台]存在且距離卡嘉超過20米時，釋放[今日驚喜！]會在卡嘉當前位置重新創造[貓貓頭炮台]。",
+    TextMapContent = "向前方投掷1颗炸弹，炸弹会在弹跳1次后爆炸。对路径上的敌人造成火属性伤害，且每次弹跳或爆炸时造成火属性伤害。\n当[猫猫头炮台]存在且距离卡嘉超过20米时，释放[今日惊喜！]会在卡嘉当前位置重新创造[猫猫头炮台]。",
+    TextMapId = "SKILL_320301_DESC"
+  },
+  SKILL_320301_NAME = {
+    ContentEN = "Today's Surprise!",
+    ContentFR = "Surprise du jour !",
+    ContentJP = "デイリーサプライズ！",
+    ContentKR = "오늘의 서프라이즈!",
+    ContentTC = "今日驚喜！",
+    TextMapContent = "今日惊喜！",
+    TextMapId = "SKILL_320301_NAME"
+  },
+  SKILL_320302_DESC = {
+    ContentEN = [[
+Summons 3 small [Kitty Cannons] in front of her to assist in combat.
+[Kitty Cannons] continuously consume Sanity and [Destructive Inspiration] while active. The [Kitty Cannons] are recalled when Sanity drops to 0 or when you press and hold the Ultimate Skill button.
+While [Destructive Inspiration] is above 0, [Kitty Cannons] gain a damage bonus.
+[Kitty Cannons] have three attack modes: [Rapid Fire Mode], [Piercing Mode], and [Bombardment Mode]. Press the Ultimate Skill button to switch between modes. Each mode grants different buffs to Katya and her allies.]],
+    ContentFR = "Crée 3 petites [Tourelles félines] devant vous pour combattre à vos côtés.\nTant que les [Tourelles félines] sont présentes, elles consomment continuellement de la Lucidité et de l’[Inspiration destructrice]. Les [Tourelles félines] sont rappelées lorsque la Lucidité tombe à 0 ou si vous maintenez la touche de Compétence ultime.\nTant que l’[Inspiration destructrice] est supérieure à 0, les [Tourelles félines] bénéficient d’un bonus de dégâts.\nLes [Tourelles félines] disposent de trois modes d’attaque : [Mode tir rapide], [Mode perforant] et [Mode bombardement]. Appuyez brièvement sur la touche de Compétence ultime pour changer de mode. Chaque mode vous confère, ainsi qu’aux alliés, des bonus différents.",
+    ContentJP = "前方に小型の[ネコ顔タレット]を3基設置し、戦闘をサポートさせる。\n[ネコ顔タレット]の設置中は、SPと[破滅のインスピレーション]を継続的に消費する。SPが0になるか、必殺技を長押しすると、[ネコ顔タレット]を回収できる。\n[破滅のインスピレーション]が0でない場合、[ネコ顔タレット]のダメージがアップする。\n[ネコ顔タレット]には[速射モード]、[貫通モード]、[爆撃モード]の3種類の攻撃モードがある。必殺技を短押しすると、攻撃モードを切り替えられる。攻撃モードに応じて、カーチャ自身と味方ユニットに異なる強化効果を付与する。",
+    ContentKR = "전방에 소형 [냐옹 포대] 3기를 설치해 전투를 지원한다.\n[냐옹 포대]가 존재하는 동안 정신력과 [파멸의 영감]을 계속 소모한다. 정신력이 0이 되거나 종결 스킬을 길게 누르면 [냐옹 포대]를 회수한다.\n[파멸의 영감]이 0이 아닐 때 [냐옹 포대]에 대미지 상승 효과를 제공한다.\n[냐옹 포대]는 [속사 모드], [관통 모드], [폭격 모드]의 세 가지 공격 모드를 가지며, 종결 스킬을 짧게 눌러 공격 모드를 전환할 수 있다. 공격 모드에 따라 카지아 자신과 아군에게 서로 다른 버프 효과를 제공한다.",
+    ContentTC = "在前方創造3個小型[貓貓頭炮台]協助作戰。\n[貓貓頭炮台]存在時持續消耗神智與[毀滅靈感]。神智下降為0或長按終結技可召回[貓貓頭炮台]。\n[毀滅靈感]不為0時為[貓貓頭炮台]提供傷害提升效果。\n[貓貓頭炮台]擁有[速射模式]、[貫穿模式]、[轟炸模式]三種攻擊模式，可短按終結技切換攻擊模式。在不同攻擊模式下對卡嘉自身及友方單位提供不同的增益效果。",
+    TextMapContent = "在前方创造3个小型[猫猫头炮台]协助作战。\n[猫猫头炮台]存在时持续消耗神智与[毁灭灵感]。神智下降为0或长按终结技可召回[猫猫头炮台]。\n[毁灭灵感]不为0时为[猫猫头炮台]提供伤害提升效果。\n[猫猫头炮台]拥有[速射模式]、[贯穿模式]、[轰炸模式]三种攻击模式，可短按终结技切换攻击模式。在不同攻击模式下对卡嘉自身及友方单位提供不同的增益效果。",
+    TextMapId = "SKILL_320302_DESC"
+  },
+  SKILL_320302_NAME = {
+    ContentEN = "Ready, Aim, Meow!",
+    ContentFR = "Tourelles félines, à l’attaque !",
+    ContentJP = "ネコ顔出撃！",
+    ContentKR = "냐옹 출격!",
+    ContentTC = "貓貓頭出擊！",
+    TextMapContent = "猫猫头出击！",
+    TextMapId = "SKILL_320302_NAME"
+  },
+  SKILL_320303_DESC = {
+    ContentEN = [[
+Katya can hold up to 600 [Destructive Inspiration]. Each use of [Today's Surprise!] grants 30 [Destructive Inspiration].
+When Katya's [Kitty Cannons] deal damage to enemies, they apply 1 [Ashen Mark] to the target. When enemies with [Ashen Mark] takes Pyro DMG from Katya's allies, [Ashen Mark] triggers, dealing 1 instance of DMG from Katya. After [Ashen Mark] is triggered, it cannot be reapplied to the same enemy for 2s.]],
+    ContentFR = "Katya peut cumuler jusqu’à 600 points d’[Inspiration destructrice]. Chaque utilisation de [Surprise du jour !] lui confère 30 points d’[Inspiration destructrice].\nLorsqu’une [Tourelle féline] inflige des dégâts à un ennemi, elle lui applique une [Marque de cendres]. Lorsqu’un ennemi portant [Marque de cendres] subit des Dégâts Pyro infligés par un allié de Katya, [Marque de cendres] se déclenche et Katya lui inflige des dégâts. Après son déclenchement, [Marque de cendres] ne peut pas être appliquée de nouveau pendant 2 s.",
+    ContentJP = "カーチャは[破滅のインスピレーション]を最大600ポイントまで所持できる。[デイリーサプライズ！]を発動するたびに、[破滅のインスピレーション]を30ポイント獲得する。\n カーチャの[ネコ顔タレット]が敵にダメージを与えると、[灰燼の印]を1つ付与する。[灰燼の印]が付与された敵がカーチャの味方から火属性ダメージを受けると、[灰燼の印]が発動し、カーチャから1回ダメージを受ける。[灰燼の印]の発動後2秒間、再付与できない。",
+    ContentKR = "카지아는 최대 600의 [파멸의 영감]을 보유할 수 있으며, [오늘의 서프라이즈!]를 시전할 때마다 [파멸의 영감]을 30 획득한다.\n카지아의 [냐옹 포대]가 적에게 대미지를 입힐 때, 대상에게 [잿더미 표식] 1개를 부여한다. [잿더미 표식]이 부여된 적이 카지아의 아군에게 불 속성 대미지를 받으면 [잿더미 표식]이 발동해 카지아에게서 대미지를 1회 받는다. [잿더미 표식] 발동 후 2초 동안 해당 대상에게 [잿더미 표식]을 다시 부여할 수 없다.",
+    ContentTC = "卡嘉可擁有最多600點的[毀滅靈感]，每次釋放[今日驚喜！]時，可獲得30點[毀滅靈感]。\n卡嘉的[貓貓頭炮台]對敵人造成傷害時，會對其施加1個[灰燼標記]。攜帶[灰燼標記]的敵人受到來自卡嘉友方的火屬性傷害時，會觸發[灰燼標記]並受到1次來自卡嘉的傷害。[灰燼標記]觸發後2秒內不可再次被施加[灰燼標記]。",
+    TextMapContent = "卡嘉可拥有最多600点的[毁灭灵感]，每次释放[今日惊喜！]时，可获得30点[毁灭灵感]。\n卡嘉的[猫猫头炮台]对敌人造成伤害时，会对其施加1个[灰烬标记]。携带[灰烬标记]的敌人受到来自卡嘉友方的火属性伤害时，会触发[灰烬标记]并受到1次来自卡嘉的伤害。[灰烬标记]触发后2秒内不可再次被施加[灰烬标记]。",
+    TextMapId = "SKILL_320303_DESC"
+  },
+  SKILL_320303_NAME = {
+    ContentEN = "Love at First Mark!",
+    ContentFR = "Marque palpitante !",
+    ContentJP = "ときめきの刻印！",
+    ContentKR = "두근두근 표식!",
+    ContentTC = "心動印記！",
+    TextMapContent = "心动印记！",
+    TextMapId = "SKILL_320303_NAME"
+  },
+  SKILL_320304_DESC = {
+    ContentEN = "When Katya's skills deal damage, they have a chance to apply a Pyro bonus effect to the target based on the ranged weapon's trigger probability.",
+    ContentFR = "Lorsque les compétences de Katya infligent des dégâts, elles peuvent appliquer aux ennemis un Effet supplémentaire Pyro en fonction de la Chance de déclenchement de l’arme à distance.",
+    ContentJP = "カーチャのスキルがダメージを与えた時、遠隔武器の発動確率に応じて、敵に火属性の追加効果を付与する。",
+    ContentKR = "카지아의 스킬이 적에게 대미지를 입힐 때 원거리 무기의 발동 확률에 따라 적에게 불 속성 추가 효과를 부여한다.",
+    ContentTC = "卡嘉的技能造成傷害時，會基於遠端武器的觸發概率，對敵人施加火屬性額外效果。",
+    TextMapContent = "卡嘉的技能造成伤害时，会基于远程武器的触发概率，对敌人施加火属性额外效果。",
+    TextMapId = "SKILL_320304_DESC"
+  },
+  SKILL_320304_NAME = {
+    ContentEN = "It's on Fire!",
+    ContentFR = "Ça chauffe !",
+    ContentJP = "燃えてきた！",
+    ContentKR = "불타올라라!",
+    ContentTC = "燃起來了！",
+    TextMapContent = "燃起来了！",
+    TextMapId = "SKILL_320304_NAME"
   },
   SKILL_330101_DESC = {
     ContentEN = "Attack enemies within range, dealing Pyro Damage and stunning them. When using this skill by holding, Margie makes a continuous attack.",
@@ -145331,7 +148955,7 @@ Daphne can hold up to 30 [Azoth Projectiles], and each ranged weapon attack cons
   },
   SKILL_DESC_1103RayDamage = {
     ContentEN = "[Mournful Howl] Beam DMG",
-    ContentFR = "Dégâts du rayon d’énergie de [Hurlement funèbre]",
+    ContentFR = "Dégâts du rayon de [Hurlement funèbre]",
     ContentJP = "「悲嘆の咆哮」ビームダメージ",
     ContentKR = "[비통한 울부짖음] 광선 대미지",
     ContentTC = "「悲慟的鳴嘯」射線傷害",
@@ -145340,7 +148964,7 @@ Daphne can hold up to 30 [Azoth Projectiles], and each ranged weapon attack cons
   },
   SKILL_DESC_1103RayLength = {
     ContentEN = "[Mournful Howl] Beam Length",
-    ContentFR = "Longueur du rayon d’énergie de [Hurlement funèbre]",
+    ContentFR = "Longueur du rayon de [Hurlement funèbre]",
     ContentJP = "「悲嘆の咆哮」ビームの長さ",
     ContentKR = "[비통한 울부짖음] 광선 길이",
     ContentTC = "「悲慟的鳴嘯」射線長度",
@@ -146716,6 +150340,150 @@ per stack of [Poison of Love]]=],
     TextMapContent = "[开酒刀]击飞飞行速度",
     TextMapId = "SKILL_DESC_3202Skill02Speed"
   },
+  SKILL_DESC_3203Skill01Explore01Damage = {
+    ContentEN = "Bounce DMG",
+    ContentFR = "Dégâts de rebond",
+    ContentJP = "跳ね返りダメージ",
+    ContentKR = "튕김 대미지",
+    ContentTC = "彈跳傷害",
+    TextMapContent = "弹跳伤害",
+    TextMapId = "SKILL_DESC_3203Skill01Explore01Damage"
+  },
+  SKILL_DESC_3203Skill01Explore01Range = {
+    ContentEN = "Bounce DMG Range",
+    ContentFR = "Zone d’effet du rebond",
+    ContentJP = "跳ね返りダメージ範囲",
+    ContentKR = "튕김 대미지 범위",
+    ContentTC = "彈跳傷害範圍",
+    TextMapContent = "弹跳伤害范围",
+    TextMapId = "SKILL_DESC_3203Skill01Explore01Range"
+  },
+  SKILL_DESC_3203Skill01Explore02Damage = {
+    ContentEN = "Explosion DMG",
+    ContentFR = "Dégâts d’explosion",
+    ContentJP = "爆発ダメージ",
+    ContentKR = "폭발 대미지",
+    ContentTC = "爆炸傷害",
+    TextMapContent = "爆炸伤害",
+    TextMapId = "SKILL_DESC_3203Skill01Explore02Damage"
+  },
+  SKILL_DESC_3203Skill01Explore02Range = {
+    ContentEN = "Explosion DMG Range",
+    ContentFR = "Zone d’effet de l’explosion",
+    ContentJP = "爆発範囲",
+    ContentKR = "폭발 대미지 범위",
+    ContentTC = "爆炸傷害範圍",
+    TextMapContent = "爆炸伤害范围",
+    TextMapId = "SKILL_DESC_3203Skill01Explore02Range"
+  },
+  SKILL_DESC_3203Skill01Touch03Damage = {
+    ContentEN = "Collision DMG",
+    ContentFR = "Dégâts de collision",
+    ContentJP = "衝突ダメージ",
+    ContentKR = "충돌 대미지",
+    ContentTC = "碰撞傷害",
+    TextMapContent = "碰撞伤害",
+    TextMapId = "SKILL_DESC_3203Skill01Touch03Damage"
+  },
+  SKILL_DESC_3203Skill02DamageUpRate = {
+    ContentEN = "DMG Boost from [Destructive Inspiration]",
+    ContentFR = "Bonus de dégâts conféré par [Inspiration destructrice]",
+    ContentJP = "[破滅のインスピレーション]によるダメージ上昇",
+    ContentKR = "[파멸의 영감]이 제공하는 대미지 상승",
+    ContentTC = "[毀滅靈感]提供傷害提升",
+    TextMapContent = "[毁灭灵感]提供伤害提升",
+    TextMapId = "SKILL_DESC_3203Skill02DamageUpRate"
+  },
+  SKILL_DESC_3203Skill02Mod01Buff = {
+    ContentEN = "[Rapid Fire Mode] Skill SPD Boost",
+    ContentFR = "Bonus de Vitesse de compétence en [Mode tir rapide]",
+    ContentJP = "[速射モード]スキル速度上昇",
+    ContentKR = "[속사 모드] 스킬 속도 상승",
+    ContentTC = "[速射模式]技能速度提高",
+    TextMapContent = "[速射模式]技能速度提高",
+    TextMapId = "SKILL_DESC_3203Skill02Mod01Buff"
+  },
+  SKILL_DESC_3203Skill02Mod01Damage = {
+    ContentEN = "[Rapid Fire Mode] DMG",
+    ContentFR = "Dégâts du [Mode tir rapide]",
+    ContentJP = "[速射モード]ダメージ",
+    ContentKR = "[속사 모드] 대미지",
+    ContentTC = "[速射模式]傷害",
+    TextMapContent = "[速射模式]伤害",
+    TextMapId = "SKILL_DESC_3203Skill02Mod01Damage"
+  },
+  SKILL_DESC_3203Skill02Mod02Buff = {
+    ContentEN = "[Rapid Fire Mode] ATK SPD Boost",
+    ContentFR = "Bonus de Vitesse d’attaque en [Mode perforant]",
+    ContentJP = "[貫通モード]攻撃速度上昇",
+    ContentKR = "[관통 모드] 공격 속도 상승",
+    ContentTC = "[貫穿模式]攻擊速度提高",
+    TextMapContent = "[贯穿模式]攻击速度提高",
+    TextMapId = "SKILL_DESC_3203Skill02Mod02Buff"
+  },
+  SKILL_DESC_3203Skill02Mod02Damage = {
+    ContentEN = "[Piercing Mode] DMG",
+    ContentFR = "Dégâts du [Mode perforant]",
+    ContentJP = "[貫通モード]ダメージ",
+    ContentKR = "[관통 모드] 대미지",
+    ContentTC = "[貫穿模式]傷害",
+    TextMapContent = "[贯穿模式]伤害",
+    TextMapId = "SKILL_DESC_3203Skill02Mod02Damage"
+  },
+  SKILL_DESC_3203Skill02Mod03Buff = {
+    ContentEN = "Pyro DMG Boost from [Bombardment Mode] ",
+    ContentFR = "Bonus de Dégâts Pyro en [Mode bombardement]",
+    ContentJP = "[爆撃モード]火属性ダメージ上昇",
+    ContentKR = "[폭격 모드] 불 속성 대미지 상승",
+    ContentTC = "[轟炸模式]火屬性傷害提升",
+    TextMapContent = "[轰炸模式]火属性伤害提升",
+    TextMapId = "SKILL_DESC_3203Skill02Mod03Buff"
+  },
+  SKILL_DESC_3203Skill02Mod03Damage = {
+    ContentEN = "[Bombardment Mode] DMG",
+    ContentFR = "Dégâts du [Mode bombardement]",
+    ContentJP = "[爆撃モード]ダメージ",
+    ContentKR = "[폭격 모드] 대미지",
+    ContentTC = "[轟炸模式]傷害",
+    TextMapContent = "[轰炸模式]伤害",
+    TextMapId = "SKILL_DESC_3203Skill02Mod03Damage"
+  },
+  SKILL_DESC_3203Skill02Mod03Range = {
+    ContentEN = "[Bombardment Mode] DMG Range",
+    ContentFR = "Zone d’effet du [Mode bombardement]",
+    ContentJP = "[爆撃モード]ダメージ範囲",
+    ContentKR = "[폭격 모드] 대미지 범위",
+    ContentTC = "[轟炸模式]傷害範圍",
+    TextMapContent = "[轰炸模式]伤害范围",
+    TextMapId = "SKILL_DESC_3203Skill02Mod03Range"
+  },
+  SKILL_DESC_3203Skill02SecSpChangeScd = {
+    ContentEN = "[Destructive Inspiration] Cost per Second",
+    ContentFR = "Coût d’[Inspiration destructrice] par seconde",
+    ContentJP = "1秒ごとの[破滅のインスピレーション]消費量",
+    ContentKR = "초당 [파멸의 영감] 소모",
+    ContentTC = "每秒[毀滅靈感]消耗",
+    TextMapContent = "每秒[毁灭灵感]消耗",
+    TextMapId = "SKILL_DESC_3203Skill02SecSpChangeScd"
+  },
+  SKILL_DESC_3203Skill03Damage = {
+    ContentEN = "[Ashen Mark] DMG",
+    ContentFR = "Dégâts de déclenchement de [Marque de cendres]",
+    ContentJP = "[灰燼の印]発動ダメージ",
+    ContentKR = "[잿더미 표식] 발동 대미지",
+    ContentTC = "[灰燼標記]觸發傷害",
+    TextMapContent = "[灰烬标记]触发伤害",
+    TextMapId = "SKILL_DESC_3203Skill03Damage"
+  },
+  SKILL_DESC_3203Skill04Rate = {
+    ContentEN = "Effect Trigger Probability",
+    ContentFR = "Chance d’activation de l’effet",
+    ContentJP = "効果確率",
+    ContentKR = "효과 확률",
+    ContentTC = "效果概率",
+    TextMapContent = "效果概率",
+    TextMapId = "SKILL_DESC_3203Skill04Rate"
+  },
   SKILL_DESC_3301Skill01Num = {
     ContentEN = "Max Targets",
     ContentFR = "Nombre max de cibles",
@@ -146781,7 +150549,7 @@ per stack of [Poison of Love]]=],
   },
   SKILL_DESC_3301Skill02DamageRadius = {
     ContentEN = "Explosion Range",
-    ContentFR = "Rayon de l’explosion",
+    ContentFR = "Portée d’explosion",
     ContentJP = "爆発範囲",
     ContentKR = "폭발 범위",
     ContentTC = "爆炸範圍",
@@ -148635,7 +152403,7 @@ per stack of [Poison of Love]]=],
   },
   SKILL_DESC_RayDamage = {
     ContentEN = "Beam DMG",
-    ContentFR = "Dégâts du rayon d’énergie",
+    ContentFR = "Dégâts du rayon",
     ContentJP = "ビームダメージ",
     ContentKR = "광선 대미지",
     ContentTC = "射線傷害",
@@ -148644,7 +152412,7 @@ per stack of [Poison of Love]]=],
   },
   SKILL_DESC_RayDamage2 = {
     ContentEN = "Beam DMG - Phase 2",
-    ContentFR = "Dégâts du rayon d’énergie — Phase 2",
+    ContentFR = "Dégâts du rayon — Phase 2",
     ContentJP = "2ndビームダメージ",
     ContentKR = "2급 광선 대미지",
     ContentTC = "二階射線傷害",
@@ -148653,7 +152421,7 @@ per stack of [Poison of Love]]=],
   },
   SKILL_DESC_RayDamage3 = {
     ContentEN = "Beam DMG - Phase 3",
-    ContentFR = "Dégâts du rayon d’énergie — Phase 3",
+    ContentFR = "Dégâts du rayon — Phase 3",
     ContentJP = "3rdビームダメージ",
     ContentKR = "3급 광선 대미지",
     ContentTC = "三階射線傷害",
@@ -148662,7 +152430,7 @@ per stack of [Poison of Love]]=],
   },
   SKILL_DESC_RayLength = {
     ContentEN = "Beam Length",
-    ContentFR = "Longueur du rayon d’énergie",
+    ContentFR = "Longueur du rayon",
     ContentJP = "射線長さ",
     ContentKR = "광선 길이",
     ContentTC = "射線長度",
@@ -149830,6 +153598,15 @@ per stack of [Poison of Love]]=],
     TextMapContent = "牵丝织故梦",
     TextMapId = "SkinGacha_Name_Special_8"
   },
+  SkinGacha_Name_Special_9 = {
+    ContentEN = "Frightful Grins",
+    ContentFR = "Nuit du sourire macabre",
+    ContentJP = "怪笑の宵",
+    ContentKR = "섬뜩한 웃음의 밤",
+    ContentTC = "詭笑驚魂夜",
+    TextMapContent = "诡笑惊魂夜",
+    TextMapId = "SkinGacha_Name_Special_9"
+  },
   SkinGacha_Warning_Normal = {
     ContentEN = "<Title>Guaranteed Golden-tier Item</>\nCurrent Weaves: <highlight>%d</>/90\n \n<Title>Standard Myriad Drop Rates</>\n The base drop rate per Weave for a Golden-tier item is <highlight>0.3%%</>. The overall rate, including guarantee, is <highlight>1.42%%</>. A Golden-tier item is guaranteed within <highlight>90</> Weaves. \nThe drop rates for each item are as follows:\nTideborn Rhapsody: <highlight>0.427%%</>\nSunrise Scherzo: <highlight>0.427%%</>\nVeils and Whispers: <highlight>0.285%%</>\nSunlit Gristmill: <highlight>0.285%%</>\n \nThe base drop rate per Weave for a Purple-tier item is <highlight>5.1%%</>. The overall rate, including guarantee, is <highlight>12.46%%</>. A Purple-tier item is guaranteed within <highlight>10</> Weaves;\nWhen the guarantee triggers, the chance of receiving a Purple-tier item is <highlight>99.7%%</>, and a Golden-tier item is <highlight>0.3%%</>.\nIn cases involving rate-ups or guarantees, please refer to the specific banner rules.\n \n<Title>About Duplicates</>\n \nOn obtaining a skin you already own, it converts into Lucent Prism:\nEach duplicate Golden-tier character skin converts to Lucent Prism ×<highlight>60</>.\nEach duplicate Golden-tier weapon skin converts to Lucent Prism ×<highlight>40</>.\nEach duplicate Purple-tier skin converts to Lucent Prism ×<highlight>4</>.\nEach duplicate Blue-tier skin converts to Lucent Prism ×<highlight>1</>.\n \n<Title>About Weave Progress</>\nThe counts of Weaves for the <highlight> Starlight Rondo</> are tallied separately and do not carry over to other Myriad banners.",
     ContentFR = "<Title>Objet légendaire garanti</>\nNombres d’évocations en cours : <highlight>%d</>/90\n\n<Title>Probabilités de la Myriade permanente</>\nTaux de base d’obtention d’un objet légendaire par évocation : <highlight>0,3 %%</>. \nTaux global (incluant la garantie) : <highlight>1,42 %%</>.\nUn objet légendaire est garanti dans un maximum de <highlight>90</> évocations.\n\nTaux individuels :\n— Rhapsodie des vagues : <highlight>0,427 %%</>\n— Scherzo de l’aurore : <highlight>0,427 %%</>\n— Voiles et murmures : <highlight>0,285 %%</>\n— Moulin d’or : <highlight>0,285 %%</>\n\nTaux de base d’obtention d’un objet épique : <highlight>5,1 %%</>. \nTaux global (incluant la garantie) : <highlight>12,46 %%</>.\nUn objet épique est garanti dans un maximum de <highlight>10</> évocations.\nLorsque la garantie s’active, la probabilité d’obtenir un objet épique est de <highlight>99,7 %%</>, et un objet légendaire de <highlight>0,3 %%</>.\nEn cas de bonus de taux ou d’ajustement de garantie, veuillez vous référer aux règles spécifiques de la bannière.\n\n<Title>À propos des doublons</>\nLes apparences (tenues, armes et accessoires) déjà obtenues sont automatiquement converties en Prismes azurés :\n— Apparence de personnage légendaire → ×<highlight>60</> \n— Apparence d’arme légendaire → ×<highlight>40</> \n— Apparence épique → ×<highlight>4</> \n— Apparence rare → ×<highlight>1</> \n\n<Title>Transfert de progression entre Myriades</>\nLes évocations de <highlight>Rhapsodie stellaire</> sont comptabilisés séparément et ne sont pas partagés avec les autres bannières de la Myriade.",
@@ -149911,6 +153688,15 @@ per stack of [Poison of Love]]=],
     TextMapContent = "<Title>必定获取金色品质道具</>\n正在进行的寻觅 <highlight>%d</>/90\n\n<Title>活动限定万华概率说明</>\n经由寻觅获取金色品质道具的基础概率为<highlight>0.3%%</>，综合概率（含保底）为<highlight>1.42%%</>，至多<highlight>90</>次寻觅必定获取金色品质道具，其中各道具概率如下：\n结丝夜行：<highlight>0.641%%</>\n虹色棱镜*25：<highlight>0.641%%</>\n虹色棱镜*50：<highlight>0.142%%</>\n经由寻觅获取紫色品质道具的基础概率为<highlight>5.1%%</>，综合概率（含保底）为<highlight>12.46%%</>，至多<highlight>10</>次寻觅必定获取紫色品质道具；\n通过保底获取紫色品质道具的概率为<highlight>99.7%%</>，获取金色品质道具的概率为<highlight>0.3%%</>。\n当触发概率提升、保底等情况时的概率，请以具体规则为准。\n\n<Title>重复获取说明</>\n如果重复获取金色品质形象结丝夜行，将转化为虹色棱镜*<highlight>25</>。\n如果重复获取其余已拥有的外观，将转化为水色棱镜；重复紫色品质外观将转化为水色棱镜*<highlight>4</>，重复蓝色品质外观将转化为水色棱镜*<highlight>1</>。\n\n<Title>万华继承说明</>\n在<highlight>牵丝织故梦</>中的寻觅次数将独立计算，不与其他活动万华合并计算。",
     TextMapId = "SkinGacha_Warning_Special_8"
   },
+  SkinGacha_Warning_Special_9 = {
+    ContentEN = "<Title>Guaranteed Golden-tier Item</>\nCurrent Weaves: <highlight>%d</>/90\n\n<Title>Event-Exclusive Myriad Drop Rates</>\nThe base drop rate per Weave for a Golden-tier item is <highlight>0.3%%</>. The overall drop rate, including guarantees, is <highlight>1.42%%</>. A Golden-tier item is guaranteed within <highlight>90</> Weaves. Individual drop rates:\nDarling Disaster: <highlight>0.641%%</>\nIridescent Prism ×25: <highlight>0.641%%</>\nIridescent Prism ×50: <highlight>0.142%%</>\nThe base drop rate per Weave for a Purple-tier item is <highlight>5.1%%</>. The overall drop rate, including guarantees, is <highlight>12.46%%</>. A Purple-tier item is guaranteed within <highlight>10</> Weaves.\nWhen the guarantee triggers, the chance of receiving a Purple-tier item is <highlight>99.7%%</>, and of receiving a Golden-tier item is <highlight>0.3%%</>.\nIn cases involving rate-ups or guarantees, please refer to the specific banner rules.\n\n<Title>About Duplicates</>\nEach duplicate Darling Disaster (Golden-tier skin) converts into Iridescent Prism ×<highlight>25</>.\nWhen you obtain a Purple- or Blue-tier skin you already own, it converts into Lucent Prism:\nEach duplicate Purple-tier skin converts into Lucent Prism ×<highlight>4</>.\nEach duplicate Blue-tier skin converts into Lucent Prism ×<highlight>1</>.\n\n<Title>About Weave Progress</>\nWeave counts for the <highlight>Frightful Grins</> banner are tallied separately and do not carry over to other Myriad banners.",
+    ContentFR = "<Title>Objet légendaire garanti</>\nNombre d’évocations en cours : <highlight>%d</>/90\n \n<Title>Probabilités de la Myriade limitée</>\nTaux de base d’obtention d’un objet légendaire par évocation : <highlight>0,3 %%</>.\nTaux global (incluant la garantie) : <highlight>1,42 %%</>.\nUn objet légendaire est garanti dans un maximum de <highlight>90</> évocations.\n \nTaux individuels :\n— Ange espiègle : <highlight>0,641 %%</>\n— Prisme iridescent ×25 : <highlight>0,641 %%</>\n— Prisme iridescent ×50 : <highlight>0,142 %%</>\n \nTaux de base d’obtention d’un objet épique : <highlight>5,1 %%</>.\nTaux global (incluant la garantie) : <highlight>12,46 %%</>.\nUn objet épique est garanti dans un maximum de <highlight>10</> évocations.\n \nLorsque la garantie s’active, la probabilité d’obtenir un objet épique est de <highlight>99,7 %%</>, et celle d’obtenir un objet légendaire de <highlight>0,3 %%</>.\nEn cas de bonus de taux ou d’ajustement de garantie, veuillez vous référer aux règles spécifiques de la bannière.\n \n<Title>À propos des doublons</>\nSi vous obtenez à nouveau l’apparence légendaire « Ange espiègle », elle sera convertie en Prismes iridescents ×<highlight>25</>.\n \nLes autres apparences (tenues, armes et accessoires) déjà obtenues seront automatiquement converties en Prismes azurés :\n— Apparence épique → ×<highlight>4</>\n— Apparence rare → ×<highlight>1</>\n \n<Title>Transfert de progression entre Myriades</>\nLes évocations de <highlight>Nuit du sourire macabre</> sont comptabilisées séparément et ne sont pas partagées avec les autres bannières de la Myriade.",
+    ContentJP = "<Title>必ずエピックアイテムを獲得</>\n進行中の探求 <highlight>%d</>/90\n\n<Title>イベント限定万華の確率説明</>\n探求でエピックアイテムを獲得する基礎確率は<highlight>0.3%%</>、総合確率（保証を含む）は<highlight>1.42%%</>で、最大<highlight>90</>回の探求で必ずエピックアイテムを獲得できます。各アイテムの出現率は以下の通りです：\nいたずら天使：<highlight>0.641%%</>\n虹色のプリズム*25：<highlight>0.641%%</>\n虹色のプリズム*50：<highlight>0.142%%</>\n探求でレジェンドアイテムを獲得する基礎確率は<highlight>5.1%%</>、総合確率（保証を含む）は<highlight>12.46%%</>で、最大<highlight>10</>回の探求で必ずレジェンドアイテムを獲得できます。\n保証によってレジェンドアイテムを獲得する確率は<highlight>99.7%%</>、エピックアイテムを獲得する確率は<highlight>0.3%%</>です。\n確率アップや保証などが発動した場合の確率については、具体的な規則に従ってください。\n\n<Title>重複獲得に関する説明</>\nエピックスキン「いたずら天使」を重複して獲得した場合、虹色のプリズム*<highlight>25</>に変換されます。\nその他すでに所持しているスキンを重複して獲得した場合は水色のプリズムに変換され、レジェンドスキンは水色のプリズム*<highlight>4</>、レアスキンは水色のプリズム*<highlight>1</>となります。\n\n<Title>万華カウント継承について</>\n<highlight>怪笑の宵</>での探求回数は独立してカウントされ、他のイベント万華とは合算されません。",
+    ContentKR = "<Title>금색 등급 아이템 확정 획득</>\n현재 진행 중인 탐색 <highlight>%d</>/90\n\n<Title>이벤트 한정 광채 확률 설명</>\n금색 등급 아이템의 기본 탐색 확률은 <highlight>0.3%%</>이며, 종합 확률(확정 획득 포함)은 <highlight>1.42%%</>입니다. 최대 <highlight>90</>회 탐색 시 금색 등급 아이템을 확정적으로 획득합니다. 각 아이템의 획득 확률은 다음과 같습니다.\n짓궂은 천사: <highlight>0.641%%</> \n무지개빛 프리즘x25: <highlight>0.641%%</>\n무지개빛 프리즘x50: <highlight>0.142%%</>\n보라색 등급 아이템의 기본 탐색 확률은 <highlight>5.1%%</>이며, 종합 확률(확정 획득 포함)은 <highlight>12.46%%</>입니다. 최대 <highlight>10</>회 탐색 시 보라색 등급 아이템을 확정적으로 획득합니다.\n보라색 등급 아이템의 확정 확률은 <highlight>99.7%%</>이며, 금색 등급 아이템의 확정 확률은 <highlight>0.3%%</>입니다.\n확률 증가, 확정 획득 등이 적용될 경우, 해당 확률은 상세 규칙을 참고해 주시기 바랍니다.\n\n<Title>중복 획득 설명</>\n금색 등급 코스튬 '짓궂은 천사'를 중복 획득할 경우, 무지개빛 프리즘x<highlight>25</>개로 전환됩니다.\n이미 보유한 외형을 중복 획득할 경우, 물빛 프리즘으로 전환됩니다. 중복 획득한 보라색 등급 외형은 물빛 프리즘x<highlight>4</>개, 중복 획득한 파란색 등급 외형은 물빛 프리즘x<highlight>1</>개로 전환됩니다.\n\n<Title>광채 계승 설명</>\n<highlight>섬뜩한 웃음의 밤</>의 탐색 횟수는 독립적으로 계산되며, 다른 광채 이벤트와 합산되지 않습니다.",
+    ContentTC = "<Title>必定獲取金色品質道具</>\n正在進行的尋覓 <highlight>%d</>/90\n\n<Title>活動限定萬華概率說明</>\n經由尋覓獲取金色品質道具的基礎概率為<highlight>0.3%%</>，綜合概率（含保底）為<highlight>1.42%%</>，至多<highlight>90</>次尋覓必定獲取金色品質道具，其中各道具概率如下：\n惡作劇天使：<highlight>0.641%%</>\n虹色稜鏡*25：<highlight>0.641%%</>\n虹色稜鏡*50：<highlight>0.142%%</>\n經由尋覓獲取紫色品質道具的基礎概率為<highlight>5.1%%</>，綜合概率（含保底）為<highlight>12.46%%</>，至多<highlight>10</>次尋覓必定獲取紫色品質道具；\n透過保底獲取紫色品質道具的概率為<highlight>99.7%%</>，獲取金色品質道具的概率為<highlight>0.3%%</>。\n當觸發概率提升、保底等情況時的概率，請以具體規則為準。\n\n<Title>重複獲取說明</>\n如果重複獲取金色品質形象惡作劇天使，將轉化為虹色稜鏡*<highlight>25</>。\n如果重複獲取其餘已擁有的外觀，將轉化為水色稜鏡；重複紫色品質外觀將轉化為水色稜鏡*<highlight>4</>，重複藍色品質外觀將轉化為水色稜鏡*<highlight>1</>。\n\n<Title>萬華繼承說明</>\n在<highlight>詭笑驚魂夜</>中的尋覓次數將獨立計算，不與其他活動萬華合併計算。",
+    TextMapContent = "<Title>必定获取金色品质道具</>\n正在进行的寻觅 <highlight>%d</>/90\n\n<Title>活动限定万华概率说明</>\n经由寻觅获取金色品质道具的基础概率为<highlight>0.3%%</>，综合概率（含保底）为<highlight>1.42%%</>，至多<highlight>90</>次寻觅必定获取金色品质道具，其中各道具概率如下：\n恶作剧天使：<highlight>0.641%%</>\n虹色棱镜*25：<highlight>0.641%%</>\n虹色棱镜*50：<highlight>0.142%%</>\n经由寻觅获取紫色品质道具的基础概率为<highlight>5.1%%</>，综合概率（含保底）为<highlight>12.46%%</>，至多<highlight>10</>次寻觅必定获取紫色品质道具；\n通过保底获取紫色品质道具的概率为<highlight>99.7%%</>，获取金色品质道具的概率为<highlight>0.3%%</>。\n当触发概率提升、保底等情况时的概率，请以具体规则为准。\n\n<Title>重复获取说明</>\n如果重复获取金色品质形象恶作剧天使，将转化为虹色棱镜*<highlight>25</>。\n如果重复获取其余已拥有的外观，将转化为水色棱镜；重复紫色品质外观将转化为水色棱镜*<highlight>4</>，重复蓝色品质外观将转化为水色棱镜*<highlight>1</>。\n\n<Title>万华继承说明</>\n在<highlight>诡笑惊魂夜</>中的寻觅次数将独立计算，不与其他活动万华合并计算。",
+    TextMapId = "SkinGacha_Warning_Special_9"
+  },
   SkinTrialEvent_Des_210101 = {
     ContentEN = "Hand in hand, we dance — and seal this moment into eternity.",
     ContentFR = "Main dans la main, dansons, et que cet instant se fige dans l’éternité.",
@@ -149946,6 +153732,15 @@ per stack of [Poison of Love]]=],
     ContentTC = "涉過荊棘遍布的苦海，去往光的彼岸。",
     TextMapContent = "涉过荆棘遍布的苦海，去往光的彼岸。",
     TextMapId = "SkinTrialEvent_Des_Fuluo"
+  },
+  SkinTrialEvent_Des_Kajia = {
+    ContentEN = "Who can handle this sweet yet dangerous prank?",
+    ContentFR = "Qui saura encaisser cette plaisanterie aussi douce que dangereuse ?",
+    ContentJP = "この甘く危険ないたずらを受け止められるのは誰？",
+    ContentKR = "누가 이 달콤하면서도 위험한 장난을 받아 줄 수 있을까?",
+    ContentTC = "誰能接下這個甜蜜又危險的玩笑呢？",
+    TextMapContent = "谁能接下这个甜蜜又危险的玩笑呢？",
+    TextMapId = "SkinTrialEvent_Des_Kajia"
   },
   SkinTrialEvent_Des_SpLise = {
     ContentEN = "As songs echo through the night, the huntress begins her hunt.",
@@ -150018,6 +153813,15 @@ per stack of [Poison of Love]]=],
     ContentTC = "水色吐息",
     TextMapContent = "水色吐息",
     TextMapId = "SkinTrialEvent_Title_Fushu"
+  },
+  SkinTrialEvent_Title_Kajia = {
+    ContentEN = "Operation Mischief",
+    ContentFR = "Opération : mauvais tour",
+    ContentJP = "いたずら作戦",
+    ContentKR = "장난 작전",
+    ContentTC = "惡作劇行動",
+    TextMapContent = "恶作剧行动",
+    TextMapId = "SkinTrialEvent_Title_Kajia"
   },
   SkinTrialEvent_Title_Saiqi = {
     ContentEN = "When Dreams Gild the Night",
@@ -152913,7 +156717,7 @@ While [Battle Command] is active, summoning a [Summon: Legion Standard] grants e
   },
   TERMEXP_2401_Skill02Buff = {
     ContentEN = "Increases Skill Intensity by a percentage of [Fushu]'s Skill Intensity.",
-    ContentFR = "Augmente la Puissance de compétence en fonction d’un pourcentage des Dégâts de compétence de Fushu.",
+    ContentFR = "Augmente la Puissance de compétence en fonction d’un pourcentage de la Puissance de compétence de Fushu.",
     ContentJP = "スキル威力がアップする。数値は「フーシュ」のスキル威力の一定比率に相当する。",
     ContentKR = "스킬 위력 상승. 수치는 [부소] 스킬 위력의 일정 비율.",
     ContentTC = "技能威力提高。數值為「扶疏」技能威力的一定比例。",
@@ -153072,6 +156876,33 @@ If struck by [Scarlet Banquet] while returning, they are launched again at a ran
     ContentTC = "[開酒刀]環繞角色飛行時，對路徑上的敵人造成傷害。\n[開酒刀]被擊飛後，飛行一定距離後返回，往返途中均能對路徑上的敵人造成傷害。\n返回途中如果被[猩紅歡宴]的攻擊命中，將其向周圍的隨機目標再次擊飛。",
     TextMapContent = "[开酒刀]环绕角色飞行时，对路径上的敌人造成伤害。\n[开酒刀]被击飞后，飞行一定距离后返回，往返途中均能对路径上的敌人造成伤害。\n返回途中如果被[猩红欢宴]的攻击命中，将其向周围的随机目标再次击飞。",
     TextMapId = "TERMEXP_3202_Skill02"
+  },
+  TERMEXP_3203_Skill02_01 = {
+    ContentEN = "Continuously fires small projectiles that deal damage to enemies hit. This mode grants a Skill SPD Boost.",
+    ContentFR = "Tire en continu de petits projectiles qui infligent des dégâts aux ennemis touchés. Ce mode augmente la Vitesse de compétence.",
+    ContentJP = "小型弾を連続発射し、命中した敵にダメージを与える。このモードではスキル速度が上昇する。",
+    ContentKR = "소형 탄환을 연속 발사해 적중한 적에게 대미지를 입힌다. 해당 모드에서는 스킬 속도가 상승한다.",
+    ContentTC = "連續發射小型子彈，對命中敵人造成傷害。此模式下提供技能速度提高效果。",
+    TextMapContent = "连续发射小型子弹，对命中敌人造成伤害。此模式下提供技能速度提高效果。",
+    TextMapId = "TERMEXP_3203_Skill02_01"
+  },
+  TERMEXP_3203_Skill02_02 = {
+    ContentEN = "Fires 1 piercing projectile that passes through enemies hit, dealing DMG. This mode grants an ATK SPD Boost.",
+    ContentFR = "Tire 1 projectile perforant qui traverse les ennemis touchés et leur inflige des dégâts. Ce mode augmente la Vitesse d’attaque.",
+    ContentJP = "貫通弾を1発発射する。弾は命中した敵を貫通し、ダメージを与える。このモードでは攻撃速度が上昇する。",
+    ContentKR = "관통 탄환 1발을 발사해 적중한 적을 관통하며 대미지를 입힌다. 해당 모드에서는 공격 속도가 상승한다.",
+    ContentTC = "發射1枚貫穿子彈，子彈會穿透命中的敵人並造成傷害。此模式下提供攻擊速度提高效果。",
+    TextMapContent = "发射1枚贯穿子弹，子弹会穿透命中的敌人并造成伤害。此模式下提供攻击速度提高效果。",
+    TextMapId = "TERMEXP_3203_Skill02_02"
+  },
+  TERMEXP_3203_Skill02_03 = {
+    ContentEN = "Fires 1 bomb that explodes upon hitting an enemy or the ground, dealing damage to nearby enemies. This mode grants a Pyro DMG Boost.",
+    ContentFR = "Tire 1 bombe qui explose au contact d’un ennemi ou du sol et inflige des dégâts aux ennemis proches. Ce mode augmente les Dégâts Pyro.",
+    ContentJP = "爆弾を1発発射する。敵または地面に命中すると爆発し、周囲の敵にダメージを与える。このモードでは火属性ダメージが上昇する。",
+    ContentKR = "폭탄 1개를 발사하며, 적이나 지면에 명중하면 폭발해 주변 적에게 대미지를 입힌다. 해당 모드에서는 불 속성 대미지가 상승한다.",
+    ContentTC = "發射1枚炸彈，子彈命中敵人或地面時會發生爆炸並對周圍敵人造成傷害。此模式下提供火屬性傷害提升效果。",
+    TextMapContent = "发射1枚炸弹，子弹命中敌人或地面时会发生爆炸并对周围敌人造成伤害。此模式下提供火属性伤害提升效果。",
+    TextMapId = "TERMEXP_3203_Skill02_03"
   },
   TERMEXP_4101_Skill02_01 = {
     ContentEN = "Increases Movement Speed for self and allies. Every second, deals Electro Damage to 1 random enemy in range, alternating between [Positive Charge] and [Negative Charge]. Prioritises enemies with no [Electric Charge].",
@@ -154076,6 +157907,33 @@ When a new [Phantasm] is created, the existing [Phantasm] immediately deals Anem
     ContentTC = "開酒刀",
     TextMapContent = "开酒刀",
     TextMapId = "TERM_3202_Skill02"
+  },
+  TERM_3203_Skill02_01 = {
+    ContentEN = "Rapid Fire Mode",
+    ContentFR = "Mode tir rapide",
+    ContentJP = "速射モード",
+    ContentKR = "속사 모드",
+    ContentTC = "速射模式",
+    TextMapContent = "速射模式",
+    TextMapId = "TERM_3203_Skill02_01"
+  },
+  TERM_3203_Skill02_02 = {
+    ContentEN = "Piercing Mode",
+    ContentFR = "Mode perforant",
+    ContentJP = "貫通モード",
+    ContentKR = "관통 모드",
+    ContentTC = "貫穿模式",
+    TextMapContent = "贯穿模式",
+    TextMapId = "TERM_3203_Skill02_02"
+  },
+  TERM_3203_Skill02_03 = {
+    ContentEN = "Bombardment Mode",
+    ContentFR = "Mode bombardement",
+    ContentJP = "爆撃モード",
+    ContentKR = "폭격 모드",
+    ContentTC = "轟炸模式",
+    TextMapContent = "轰炸模式",
+    TextMapId = "TERM_3203_Skill02_03"
   },
   TERM_4101_Skill02_01 = {
     ContentEN = "Electro Surge",
@@ -156993,6 +160851,51 @@ While she fits the profile of a child, it's clear the popcorn beneath Buck's win
     TextMapContent = "消耗素材",
     TextMapId = "Text_Same"
   },
+  Text_SeasonAbyss = {
+    ContentEN = "Helix Labyrinth (Event: [Into Slumber])",
+    ContentFR = "Faille en spirale (« Au pays des rêves »)",
+    ContentJP = "螺旋の迷境（「夢見る世界」イベント）",
+    ContentKR = "나선의 아공간 (「꿈의 세계로」 이벤트)",
+    ContentTC = "螺旋迷境（「步入夢鄉」活動）",
+    TextMapContent = "螺旋迷境（「步入梦乡」活动）",
+    TextMapId = "Text_SeasonAbyss"
+  },
+  Text_SeasonDepute = {
+    ContentEN = "Commissions (Event: [Into Slumber])",
+    ContentFR = "Missions (« Au pays des rêves »)",
+    ContentJP = "依頼（「夢見る世界」イベント）",
+    ContentKR = "의뢰(「꿈의 세계로」 이벤트)",
+    ContentTC = "委託（「步入夢鄉」活動）",
+    TextMapContent = "委托（「步入梦乡」活动）",
+    TextMapId = "Text_SeasonDepute"
+  },
+  Text_SeasonEquipBreakdown = {
+    ContentEN = "Disassemble Transcendence Gear",
+    ContentFR = "Démanteler l’équipement transcendant",
+    ContentJP = "昇華装備を分解する",
+    ContentKR = "승화 장비 분해",
+    ContentTC = "分解升華裝備",
+    TextMapContent = "分解升华装备",
+    TextMapId = "Text_SeasonEquipBreakdown"
+  },
+  Text_SeasonNestBoss = {
+    ContentEN = "Nocturnal Labyrinth (Event: [Into Slumber])",
+    ContentFR = "Faille cauchemardesque (« Au pays des rêves »)",
+    ContentJP = "悪夢の迷境（「夢見る世界」イベント）",
+    ContentKR = "악몽의 아공간 (「꿈의 세계로」 이벤트)",
+    ContentTC = "夢魘迷境（「步入夢鄉」活動）",
+    TextMapContent = "梦魇迷境（「步入梦乡」活动）",
+    TextMapId = "Text_SeasonNestBoss"
+  },
+  Text_SeasonQuest = {
+    ContentEN = "Obtained by completing Journey Quests",
+    ContentFR = "Accomplir des quêtes de voyage",
+    ContentJP = "旅路クエストをクリアすると獲得",
+    ContentKR = "여정 퀘스트 완료 시 획득",
+    ContentTC = "完成旅程任務獲取",
+    TextMapContent = "完成旅程任务获取",
+    TextMapId = "Text_SeasonQuest"
+  },
   Text_SellWeapon = {
     ContentEN = "Obtained by disassembling specific weapon types from the Inventory",
     ContentFR = "Obtenu en recyclant certaines armes depuis l’inventaire",
@@ -157001,6 +160904,15 @@ While she fits the profile of a child, it's clear the popcorn beneath Buck's win
     ContentTC = "背包分解特定類型武器獲得",
     TextMapContent = "背包分解特定类型武器获得",
     TextMapId = "Text_SellWeapon"
+  },
+  Text_TopLevel = {
+    ContentEN = "Obtained by raising your Transcendence Level",
+    ContentFR = "Augmenter le niveau de transcendance",
+    ContentJP = "昇華レベルを上げると獲得",
+    ContentKR = "승화 레벨업으로 획득",
+    ContentTC = "提升升華等級獲取",
+    TextMapContent = "提升升华等级获取",
+    TextMapId = "Text_TopLevel"
   },
   Text_WeeklyDungeon = {
     ContentEN = "Source: Bounty Commissions",
@@ -157861,6 +161773,51 @@ You can earn Trial EXP by:
     ContentTC = "B級狩月人·7",
     TextMapContent = "B级狩月人·7",
     TextMapId = "TitleFrame_10059"
+  },
+  TitleFrame_10060 = {
+    ContentEN = "SSS-Rank Phoxhunter Ⅷ",
+    ContentFR = "{性别:Chasseur de Phoxène|Chasseuse de Phoxène} SSS – VIII",
+    ContentJP = "SSSランク月狩り人・8",
+    ContentKR = "SSS급 월석 사냥꾼 Ⅷ",
+    ContentTC = "SSS級狩月人·8",
+    TextMapContent = "SSS级狩月人·8",
+    TextMapId = "TitleFrame_10060"
+  },
+  TitleFrame_10061 = {
+    ContentEN = "SS-Rank Phoxhunter Ⅷ",
+    ContentFR = "{性别:Chasseur de Phoxène|Chasseuse de Phoxène} SS – VIII",
+    ContentJP = "SSランク月狩り人・8",
+    ContentKR = "SS급 월석 사냥꾼 Ⅷ",
+    ContentTC = "SS級狩月人·8",
+    TextMapContent = "SS级狩月人·8",
+    TextMapId = "TitleFrame_10061"
+  },
+  TitleFrame_10062 = {
+    ContentEN = "S-Rank Phoxhunter Ⅷ",
+    ContentFR = "{性别:Chasseur de Phoxène|Chasseuse de Phoxène} S – VIII",
+    ContentJP = "Sランク月狩り人・8",
+    ContentKR = "S급 월석 사냥꾼 Ⅷ",
+    ContentTC = "S級狩月人·8",
+    TextMapContent = "S级狩月人·8",
+    TextMapId = "TitleFrame_10062"
+  },
+  TitleFrame_10063 = {
+    ContentEN = "A-Rank Phoxhunter Ⅷ",
+    ContentFR = "{性别:Chasseur de Phoxène|Chasseuse de Phoxène} A – VIII",
+    ContentJP = "Aランク月狩り人・8",
+    ContentKR = "A급 월석 사냥꾼 Ⅷ",
+    ContentTC = "A級狩月人·8",
+    TextMapContent = "A级狩月人·8",
+    TextMapId = "TitleFrame_10063"
+  },
+  TitleFrame_10064 = {
+    ContentEN = "B-Rank Phoxhunter Ⅷ",
+    ContentFR = "{性别:Chasseur de Phoxène|Chasseuse de Phoxène} B – VIII",
+    ContentJP = "Bランク月狩り人・8",
+    ContentKR = "B급 월석 사냥꾼 Ⅷ",
+    ContentTC = "B級狩月人·8",
+    TextMapContent = "B级狩月人·8",
+    TextMapId = "TitleFrame_10064"
   },
   TitleFrame_Des = {
     ContentEN = "Equip this in [Title] - [Frame]",
@@ -160023,13 +163980,2776 @@ You can earn Trial EXP by:
     TextMapId = "Title_Des"
   },
   Title_Des_Limited = {
-    ContentEN = "Equip this in [Title] (Expires: December 30, 2026, 05:00, server time)",
-    ContentFR = "Peut être équipé dans les [Titres] (expire le 30 décembre 2026 à 5 h 00)",
-    ContentJP = "称号で装備できます（2026-12-30 05:00:00 （サーバー時間）まで）",
-    ContentKR = "칭호에서 장착 가능 [2026-12-30 05:00:00(서버 시간) 기간 만료]",
-    ContentTC = "可在稱號中佩戴（2026-12-30 05:00:00 到期）",
-    TextMapContent = "可在称号中佩戴（2026-12-30 05:00:00 到期）",
+    ContentEN = "Equip this in [Title] (Expires: February 10, 2027, 05:00, server time)",
+    ContentFR = "Peut être équipé dans les [Titres] (expire le 10 février 2027 à 5 h 00)",
+    ContentJP = "称号で装備できます（2027-02-10 05:00:00 （サーバー時間）まで）",
+    ContentKR = "칭호에서 장착 가능 [2027-02-10 05:00:00(서버 시간) 기간 만료]",
+    ContentTC = "可在稱號中佩戴（2027-02-10 05:00:00 到期）",
+    TextMapContent = "可在称号中佩戴（2027-02-10 05:00:00 到期）",
     TextMapId = "Title_Des_Limited"
+  },
+  Title_TalentType_1 = {
+    ContentEN = "Standard Nodes",
+    ContentFR = "Nœud standard",
+    ContentJP = "通常ノード",
+    ContentKR = "일반 노드",
+    ContentTC = "普通節點",
+    TextMapContent = "普通节点",
+    TextMapId = "Title_TalentType_1"
+  },
+  Title_TalentType_2 = {
+    ContentEN = "Low-Tier Nodes",
+    ContentFR = "Nœud mineur",
+    ContentJP = "下級ノード",
+    ContentKR = "초급 노드",
+    ContentTC = "低級節點",
+    TextMapContent = "低级节点",
+    TextMapId = "Title_TalentType_2"
+  },
+  Title_TalentType_3 = {
+    ContentEN = "Mid-Tier Nodes",
+    ContentFR = "Nœud intermédiaire",
+    ContentJP = "中級ノード",
+    ContentKR = "중급 노드",
+    ContentTC = "中級節點",
+    TextMapContent = "中级节点",
+    TextMapId = "Title_TalentType_3"
+  },
+  Title_TalentType_4 = {
+    ContentEN = "High-Tier Nodes",
+    ContentFR = "Nœud avancé",
+    ContentJP = "上級ノード",
+    ContentKR = "고급 노드",
+    ContentTC = "高級節點",
+    TextMapContent = "高级节点",
+    TextMapId = "Title_TalentType_4"
+  },
+  Title_Talent_100001 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100001"
+  },
+  Title_Talent_100002 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100002"
+  },
+  Title_Talent_100003 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100003"
+  },
+  Title_Talent_100004 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100004"
+  },
+  Title_Talent_100005 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100005"
+  },
+  Title_Talent_100006 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100006"
+  },
+  Title_Talent_100007 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100007"
+  },
+  Title_Talent_100008 = {
+    ContentEN = "Skill Intensity",
+    ContentFR = "Puissance de compétence",
+    ContentJP = "スキル威力",
+    ContentKR = "스킬 위력",
+    ContentTC = "技能威力",
+    TextMapContent = "技能威力",
+    TextMapId = "Title_Talent_100008"
+  },
+  Title_Talent_100009 = {
+    ContentEN = "Skill Efficiency",
+    ContentFR = "Efficacité de compétence",
+    ContentJP = "スキル効率",
+    ContentKR = "스킬 효율",
+    ContentTC = "技能效益",
+    TextMapContent = "技能效益",
+    TextMapId = "Title_Talent_100009"
+  },
+  Title_Talent_100010 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100010"
+  },
+  Title_Talent_100011 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100011"
+  },
+  Title_Talent_100012 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100012"
+  },
+  Title_Talent_100013 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100013"
+  },
+  Title_Talent_100014 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100014"
+  },
+  Title_Talent_100015 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100015"
+  },
+  Title_Talent_100016 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100016"
+  },
+  Title_Talent_100017 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100017"
+  },
+  Title_Talent_100018 = {
+    ContentEN = "Skill Duration",
+    ContentFR = "Durée de compétence",
+    ContentJP = "スキル持続時間",
+    ContentKR = "스킬 지속",
+    ContentTC = "技能持續",
+    TextMapContent = "技能持续",
+    TextMapId = "Title_Talent_100018"
+  },
+  Title_Talent_100019 = {
+    ContentEN = "Skill Range",
+    ContentFR = "Portée de compétence",
+    ContentJP = "スキル範囲",
+    ContentKR = "스킬 범위",
+    ContentTC = "技能範圍",
+    TextMapContent = "技能范围",
+    TextMapId = "Title_Talent_100019"
+  },
+  Title_Talent_100020 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100020"
+  },
+  Title_Talent_100021 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100021"
+  },
+  Title_Talent_100022 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100022"
+  },
+  Title_Talent_100023 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100023"
+  },
+  Title_Talent_100024 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100024"
+  },
+  Title_Talent_100025 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100025"
+  },
+  Title_Talent_100026 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100026"
+  },
+  Title_Talent_100027 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100027"
+  },
+  Title_Talent_100028 = {
+    ContentEN = "Resolve",
+    ContentFR = "Ténacité",
+    ContentJP = "背水",
+    ContentKR = "필사",
+    ContentTC = "背水",
+    TextMapContent = "背水",
+    TextMapId = "Title_Talent_100028"
+  },
+  Title_Talent_100029 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100029"
+  },
+  Title_Talent_100030 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100030"
+  },
+  Title_Talent_100031 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100031"
+  },
+  Title_Talent_100032 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100032"
+  },
+  Title_Talent_100033 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100033"
+  },
+  Title_Talent_100034 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100034"
+  },
+  Title_Talent_100035 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100035"
+  },
+  Title_Talent_100036 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100036"
+  },
+  Title_Talent_100037 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100037"
+  },
+  Title_Talent_100038 = {
+    ContentEN = "Morale",
+    ContentFR = "Vigueur",
+    ContentJP = "高揚",
+    ContentKR = "격양",
+    ContentTC = "昂揚",
+    TextMapContent = "昂扬",
+    TextMapId = "Title_Talent_100038"
+  },
+  Title_Talent_100039 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100039"
+  },
+  Title_Talent_100040 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100040"
+  },
+  Title_Talent_100041 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100041"
+  },
+  Title_Talent_100042 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100042"
+  },
+  Title_Talent_100043 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100043"
+  },
+  Title_Talent_100044 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100044"
+  },
+  Title_Talent_100045 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100045"
+  },
+  Title_Talent_100046 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100046"
+  },
+  Title_Talent_100047 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100047"
+  },
+  Title_Talent_100048 = {
+    ContentEN = "Overflow Intensity",
+    ContentFR = "Puissance de Surabondance",
+    ContentJP = "チャージ威力",
+    ContentKR = "오버차지 위력",
+    ContentTC = "充盈威力",
+    TextMapContent = "充盈威力",
+    TextMapId = "Title_Talent_100048"
+  },
+  Title_Talent_100049 = {
+    ContentEN = "Skill Duration",
+    ContentFR = "Durée de compétence",
+    ContentJP = "スキル持続時間",
+    ContentKR = "스킬 지속",
+    ContentTC = "技能持續",
+    TextMapContent = "技能持续",
+    TextMapId = "Title_Talent_100049"
+  },
+  Title_Talent_100050 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100050"
+  },
+  Title_Talent_100051 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100051"
+  },
+  Title_Talent_100052 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100052"
+  },
+  Title_Talent_100053 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100053"
+  },
+  Title_Talent_100054 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100054"
+  },
+  Title_Talent_100055 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100055"
+  },
+  Title_Talent_100056 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100056"
+  },
+  Title_Talent_100057 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100057"
+  },
+  Title_Talent_100058 = {
+    ContentEN = "Resolve",
+    ContentFR = "Ténacité",
+    ContentJP = "背水",
+    ContentKR = "필사",
+    ContentTC = "背水",
+    TextMapContent = "背水",
+    TextMapId = "Title_Talent_100058"
+  },
+  Title_Talent_100059 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100059"
+  },
+  Title_Talent_100060 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100060"
+  },
+  Title_Talent_100061 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100061"
+  },
+  Title_Talent_100062 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100062"
+  },
+  Title_Talent_100063 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100063"
+  },
+  Title_Talent_100064 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100064"
+  },
+  Title_Talent_100065 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100065"
+  },
+  Title_Talent_100066 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100066"
+  },
+  Title_Talent_100067 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100067"
+  },
+  Title_Talent_100068 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100068"
+  },
+  Title_Talent_100069 = {
+    ContentEN = "Overflow Intensity",
+    ContentFR = "Puissance de Surabondance",
+    ContentJP = "チャージ威力",
+    ContentKR = "오버차지 위력",
+    ContentTC = "充盈威力",
+    TextMapContent = "充盈威力",
+    TextMapId = "Title_Talent_100069"
+  },
+  Title_Talent_100070 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100070"
+  },
+  Title_Talent_100071 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100071"
+  },
+  Title_Talent_100072 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100072"
+  },
+  Title_Talent_100073 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100073"
+  },
+  Title_Talent_100074 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100074"
+  },
+  Title_Talent_100075 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100075"
+  },
+  Title_Talent_100076 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100076"
+  },
+  Title_Talent_100077 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100077"
+  },
+  Title_Talent_100078 = {
+    ContentEN = "Skill Duration",
+    ContentFR = "Durée de compétence",
+    ContentJP = "スキル持続時間",
+    ContentKR = "스킬 지속",
+    ContentTC = "技能持續",
+    TextMapContent = "技能持续",
+    TextMapId = "Title_Talent_100078"
+  },
+  Title_Talent_100079 = {
+    ContentEN = "Resolve",
+    ContentFR = "Ténacité",
+    ContentJP = "背水",
+    ContentKR = "필사",
+    ContentTC = "背水",
+    TextMapContent = "背水",
+    TextMapId = "Title_Talent_100079"
+  },
+  Title_Talent_100080 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100080"
+  },
+  Title_Talent_100081 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100081"
+  },
+  Title_Talent_100082 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100082"
+  },
+  Title_Talent_100083 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100083"
+  },
+  Title_Talent_100084 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100084"
+  },
+  Title_Talent_100085 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100085"
+  },
+  Title_Talent_100086 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100086"
+  },
+  Title_Talent_100087 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100087"
+  },
+  Title_Talent_100088 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100088"
+  },
+  Title_Talent_100089 = {
+    ContentEN = "Overflow Intensity",
+    ContentFR = "Puissance de Surabondance",
+    ContentJP = "チャージ威力",
+    ContentKR = "오버차지 위력",
+    ContentTC = "充盈威力",
+    TextMapContent = "充盈威力",
+    TextMapId = "Title_Talent_100089"
+  },
+  Title_Talent_100090 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100090"
+  },
+  Title_Talent_100091 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100091"
+  },
+  Title_Talent_100092 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100092"
+  },
+  Title_Talent_100093 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100093"
+  },
+  Title_Talent_100094 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100094"
+  },
+  Title_Talent_100095 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100095"
+  },
+  Title_Talent_100096 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100096"
+  },
+  Title_Talent_100097 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100097"
+  },
+  Title_Talent_100098 = {
+    ContentEN = "Skill Duration",
+    ContentFR = "Durée de compétence",
+    ContentJP = "スキル持続時間",
+    ContentKR = "스킬 지속",
+    ContentTC = "技能持續",
+    TextMapContent = "技能持续",
+    TextMapId = "Title_Talent_100098"
+  },
+  Title_Talent_100099 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100099"
+  },
+  Title_Talent_100100 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100100"
+  },
+  Title_Talent_100101 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100101"
+  },
+  Title_Talent_100102 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100102"
+  },
+  Title_Talent_100103 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100103"
+  },
+  Title_Talent_100104 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100104"
+  },
+  Title_Talent_100105 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100105"
+  },
+  Title_Talent_100106 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100106"
+  },
+  Title_Talent_100107 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100107"
+  },
+  Title_Talent_100108 = {
+    ContentEN = "Skill Intensity",
+    ContentFR = "Puissance de compétence",
+    ContentJP = "スキル威力",
+    ContentKR = "스킬 위력",
+    ContentTC = "技能威力",
+    TextMapContent = "技能威力",
+    TextMapId = "Title_Talent_100108"
+  },
+  Title_Talent_100109 = {
+    ContentEN = "Skill Efficiency",
+    ContentFR = "Efficacité de compétence",
+    ContentJP = "スキル効率",
+    ContentKR = "스킬 효율",
+    ContentTC = "技能效益",
+    TextMapContent = "技能效益",
+    TextMapId = "Title_Talent_100109"
+  },
+  Title_Talent_100110 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100110"
+  },
+  Title_Talent_100111 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100111"
+  },
+  Title_Talent_100112 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100112"
+  },
+  Title_Talent_100113 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100113"
+  },
+  Title_Talent_100114 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100114"
+  },
+  Title_Talent_100115 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100115"
+  },
+  Title_Talent_100116 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100116"
+  },
+  Title_Talent_100117 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100117"
+  },
+  Title_Talent_100118 = {
+    ContentEN = "Skill Duration",
+    ContentFR = "Durée de compétence",
+    ContentJP = "スキル持続時間",
+    ContentKR = "스킬 지속",
+    ContentTC = "技能持續",
+    TextMapContent = "技能持续",
+    TextMapId = "Title_Talent_100118"
+  },
+  Title_Talent_100119 = {
+    ContentEN = "Skill Range",
+    ContentFR = "Portée de compétence",
+    ContentJP = "スキル範囲",
+    ContentKR = "스킬 범위",
+    ContentTC = "技能範圍",
+    TextMapContent = "技能范围",
+    TextMapId = "Title_Talent_100119"
+  },
+  Title_Talent_100120 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100120"
+  },
+  Title_Talent_100121 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100121"
+  },
+  Title_Talent_100122 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100122"
+  },
+  Title_Talent_100123 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100123"
+  },
+  Title_Talent_100124 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100124"
+  },
+  Title_Talent_100125 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100125"
+  },
+  Title_Talent_100126 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100126"
+  },
+  Title_Talent_100127 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100127"
+  },
+  Title_Talent_100128 = {
+    ContentEN = "Morale",
+    ContentFR = "Vigueur",
+    ContentJP = "高揚",
+    ContentKR = "격양",
+    ContentTC = "昂揚",
+    TextMapContent = "昂扬",
+    TextMapId = "Title_Talent_100128"
+  },
+  Title_Talent_100129 = {
+    ContentEN = "Resolve",
+    ContentFR = "Ténacité",
+    ContentJP = "背水",
+    ContentKR = "필사",
+    ContentTC = "背水",
+    TextMapContent = "背水",
+    TextMapId = "Title_Talent_100129"
+  },
+  Title_Talent_100130 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100130"
+  },
+  Title_Talent_100131 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100131"
+  },
+  Title_Talent_100132 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100132"
+  },
+  Title_Talent_100133 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100133"
+  },
+  Title_Talent_100134 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100134"
+  },
+  Title_Talent_100135 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100135"
+  },
+  Title_Talent_100136 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100136"
+  },
+  Title_Talent_100137 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100137"
+  },
+  Title_Talent_100138 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100138"
+  },
+  Title_Talent_100139 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100139"
+  },
+  Title_Talent_100140 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100140"
+  },
+  Title_Talent_100141 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100141"
+  },
+  Title_Talent_100142 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100142"
+  },
+  Title_Talent_100143 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100143"
+  },
+  Title_Talent_100144 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100144"
+  },
+  Title_Talent_100145 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100145"
+  },
+  Title_Talent_100146 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100146"
+  },
+  Title_Talent_100147 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100147"
+  },
+  Title_Talent_100148 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100148"
+  },
+  Title_Talent_100149 = {
+    ContentEN = "Overflow Intensity",
+    ContentFR = "Puissance de Surabondance",
+    ContentJP = "チャージ威力",
+    ContentKR = "오버차지 위력",
+    ContentTC = "充盈威力",
+    TextMapContent = "充盈威力",
+    TextMapId = "Title_Talent_100149"
+  },
+  Title_Talent_100150 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100150"
+  },
+  Title_Talent_100151 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100151"
+  },
+  Title_Talent_100152 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100152"
+  },
+  Title_Talent_100153 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100153"
+  },
+  Title_Talent_100154 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100154"
+  },
+  Title_Talent_100155 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100155"
+  },
+  Title_Talent_100156 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100156"
+  },
+  Title_Talent_100157 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100157"
+  },
+  Title_Talent_100158 = {
+    ContentEN = "Skill Efficiency",
+    ContentFR = "Efficacité de compétence",
+    ContentJP = "スキル効率",
+    ContentKR = "스킬 효율",
+    ContentTC = "技能效益",
+    TextMapContent = "技能效益",
+    TextMapId = "Title_Talent_100158"
+  },
+  Title_Talent_100159 = {
+    ContentEN = "Skill Range",
+    ContentFR = "Portée de compétence",
+    ContentJP = "スキル範囲",
+    ContentKR = "스킬 범위",
+    ContentTC = "技能範圍",
+    TextMapContent = "技能范围",
+    TextMapId = "Title_Talent_100159"
+  },
+  Title_Talent_100160 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100160"
+  },
+  Title_Talent_100161 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100161"
+  },
+  Title_Talent_100162 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100162"
+  },
+  Title_Talent_100163 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100163"
+  },
+  Title_Talent_100164 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100164"
+  },
+  Title_Talent_100165 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100165"
+  },
+  Title_Talent_100166 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100166"
+  },
+  Title_Talent_100167 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100167"
+  },
+  Title_Talent_100168 = {
+    ContentEN = "Resolve",
+    ContentFR = "Ténacité",
+    ContentJP = "背水",
+    ContentKR = "필사",
+    ContentTC = "背水",
+    TextMapContent = "背水",
+    TextMapId = "Title_Talent_100168"
+  },
+  Title_Talent_100169 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100169"
+  },
+  Title_Talent_100170 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100170"
+  },
+  Title_Talent_100171 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100171"
+  },
+  Title_Talent_100172 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100172"
+  },
+  Title_Talent_100173 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100173"
+  },
+  Title_Talent_100174 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100174"
+  },
+  Title_Talent_100175 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100175"
+  },
+  Title_Talent_100176 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100176"
+  },
+  Title_Talent_100177 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100177"
+  },
+  Title_Talent_100178 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100178"
+  },
+  Title_Talent_100179 = {
+    ContentEN = "Overflow Intensity",
+    ContentFR = "Puissance de Surabondance",
+    ContentJP = "チャージ威力",
+    ContentKR = "오버차지 위력",
+    ContentTC = "充盈威力",
+    TextMapContent = "充盈威力",
+    TextMapId = "Title_Talent_100179"
+  },
+  Title_Talent_100180 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100180"
+  },
+  Title_Talent_100181 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100181"
+  },
+  Title_Talent_100182 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100182"
+  },
+  Title_Talent_100183 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100183"
+  },
+  Title_Talent_100184 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100184"
+  },
+  Title_Talent_100185 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100185"
+  },
+  Title_Talent_100186 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100186"
+  },
+  Title_Talent_100187 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100187"
+  },
+  Title_Talent_100188 = {
+    ContentEN = "Skill Efficiency",
+    ContentFR = "Efficacité de compétence",
+    ContentJP = "スキル効率",
+    ContentKR = "스킬 효율",
+    ContentTC = "技能效益",
+    TextMapContent = "技能效益",
+    TextMapId = "Title_Talent_100188"
+  },
+  Title_Talent_100189 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100189"
+  },
+  Title_Talent_100190 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100190"
+  },
+  Title_Talent_100191 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100191"
+  },
+  Title_Talent_100192 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100192"
+  },
+  Title_Talent_100193 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100193"
+  },
+  Title_Talent_100194 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100194"
+  },
+  Title_Talent_100195 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100195"
+  },
+  Title_Talent_100196 = {
+    ContentEN = "DEF",
+    ContentFR = "DÉF",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "Title_Talent_100196"
+  },
+  Title_Talent_100197 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100197"
+  },
+  Title_Talent_100198 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100198"
+  },
+  Title_Talent_100199 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100199"
+  },
+  Title_Talent_100200 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100200"
+  },
+  Title_Talent_100201 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100201"
+  },
+  Title_Talent_100202 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100202"
+  },
+  Title_Talent_100203 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100203"
+  },
+  Title_Talent_100204 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100204"
+  },
+  Title_Talent_100205 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100205"
+  },
+  Title_Talent_100206 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100206"
+  },
+  Title_Talent_100207 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100207"
+  },
+  Title_Talent_100208 = {
+    ContentEN = "Skill Intensity",
+    ContentFR = "Puissance de compétence",
+    ContentJP = "スキル威力",
+    ContentKR = "스킬 위력",
+    ContentTC = "技能威力",
+    TextMapContent = "技能威力",
+    TextMapId = "Title_Talent_100208"
+  },
+  Title_Talent_100209 = {
+    ContentEN = "Skill Efficiency",
+    ContentFR = "Efficacité de compétence",
+    ContentJP = "スキル効率",
+    ContentKR = "스킬 효율",
+    ContentTC = "技能效益",
+    TextMapContent = "技能效益",
+    TextMapId = "Title_Talent_100209"
+  },
+  Title_Talent_100210 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100210"
+  },
+  Title_Talent_100211 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100211"
+  },
+  Title_Talent_100212 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100212"
+  },
+  Title_Talent_100213 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100213"
+  },
+  Title_Talent_100214 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100214"
+  },
+  Title_Talent_100215 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100215"
+  },
+  Title_Talent_100216 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100216"
+  },
+  Title_Talent_100217 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100217"
+  },
+  Title_Talent_100218 = {
+    ContentEN = "Skill Range",
+    ContentFR = "Portée de compétence",
+    ContentJP = "スキル範囲",
+    ContentKR = "스킬 범위",
+    ContentTC = "技能範圍",
+    TextMapContent = "技能范围",
+    TextMapId = "Title_Talent_100218"
+  },
+  Title_Talent_100219 = {
+    ContentEN = "Morale",
+    ContentFR = "Vigueur",
+    ContentJP = "高揚",
+    ContentKR = "격양",
+    ContentTC = "昂揚",
+    TextMapContent = "昂扬",
+    TextMapId = "Title_Talent_100219"
+  },
+  Title_Talent_100220 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100220"
+  },
+  Title_Talent_100221 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100221"
+  },
+  Title_Talent_100222 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100222"
+  },
+  Title_Talent_100223 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100223"
+  },
+  Title_Talent_100224 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100224"
+  },
+  Title_Talent_100225 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100225"
+  },
+  Title_Talent_100226 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100226"
+  },
+  Title_Talent_100227 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100227"
+  },
+  Title_Talent_100228 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100228"
+  },
+  Title_Talent_100229 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100229"
+  },
+  Title_Talent_100230 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100230"
+  },
+  Title_Talent_100231 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100231"
+  },
+  Title_Talent_100232 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100232"
+  },
+  Title_Talent_100233 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100233"
+  },
+  Title_Talent_100234 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100234"
+  },
+  Title_Talent_100235 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100235"
+  },
+  Title_Talent_100236 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100236"
+  },
+  Title_Talent_100237 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100237"
+  },
+  Title_Talent_100238 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100238"
+  },
+  Title_Talent_100239 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100239"
+  },
+  Title_Talent_100240 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100240"
+  },
+  Title_Talent_100241 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100241"
+  },
+  Title_Talent_100242 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100242"
+  },
+  Title_Talent_100243 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100243"
+  },
+  Title_Talent_100244 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100244"
+  },
+  Title_Talent_100245 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100245"
+  },
+  Title_Talent_100246 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100246"
+  },
+  Title_Talent_100247 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100247"
+  },
+  Title_Talent_100248 = {
+    ContentEN = "Overflow Intensity",
+    ContentFR = "Puissance de Surabondance",
+    ContentJP = "チャージ威力",
+    ContentKR = "오버차지 위력",
+    ContentTC = "充盈威力",
+    TextMapContent = "充盈威力",
+    TextMapId = "Title_Talent_100248"
+  },
+  Title_Talent_100249 = {
+    ContentEN = "Skill Intensity",
+    ContentFR = "Puissance de compétence",
+    ContentJP = "スキル威力",
+    ContentKR = "스킬 위력",
+    ContentTC = "技能威力",
+    TextMapContent = "技能威力",
+    TextMapId = "Title_Talent_100249"
+  },
+  Title_Talent_100250 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100250"
+  },
+  Title_Talent_100251 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100251"
+  },
+  Title_Talent_100252 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100252"
+  },
+  Title_Talent_100253 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100253"
+  },
+  Title_Talent_100254 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100254"
+  },
+  Title_Talent_100255 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100255"
+  },
+  Title_Talent_100256 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100256"
+  },
+  Title_Talent_100257 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100257"
+  },
+  Title_Talent_100258 = {
+    ContentEN = "Skill Range",
+    ContentFR = "Portée de compétence",
+    ContentJP = "スキル範囲",
+    ContentKR = "스킬 범위",
+    ContentTC = "技能範圍",
+    TextMapContent = "技能范围",
+    TextMapId = "Title_Talent_100258"
+  },
+  Title_Talent_100259 = {
+    ContentEN = "Morale",
+    ContentFR = "Vigueur",
+    ContentJP = "高揚",
+    ContentKR = "격양",
+    ContentTC = "昂揚",
+    TextMapContent = "昂扬",
+    TextMapId = "Title_Talent_100259"
+  },
+  Title_Talent_100260 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100260"
+  },
+  Title_Talent_100261 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100261"
+  },
+  Title_Talent_100262 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100262"
+  },
+  Title_Talent_100263 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100263"
+  },
+  Title_Talent_100264 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100264"
+  },
+  Title_Talent_100265 = {
+    ContentEN = "Weapon CRIT Damage",
+    ContentFR = "DGT CRIT (Arme)",
+    ContentJP = "武器クリティカルダメージ",
+    ContentKR = "무기 크리티컬 대미지",
+    ContentTC = "武器暴擊傷害",
+    TextMapContent = "武器暴击伤害",
+    TextMapId = "Title_Talent_100265"
+  },
+  Title_Talent_100266 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100266"
+  },
+  Title_Talent_100267 = {
+    ContentEN = "Weapon ATK",
+    ContentFR = "ATQ de l’arme",
+    ContentJP = "武器攻撃力",
+    ContentKR = "무기 공격력",
+    ContentTC = "武器攻擊力",
+    TextMapContent = "武器攻击力",
+    TextMapId = "Title_Talent_100267"
+  },
+  Title_Talent_100268 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100268"
+  },
+  Title_Talent_100269 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100269"
+  },
+  Title_Talent_100270 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100270"
+  },
+  Title_Talent_100271 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100271"
+  },
+  Title_Talent_100272 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100272"
+  },
+  Title_Talent_100273 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100273"
+  },
+  Title_Talent_100274 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100274"
+  },
+  Title_Talent_100275 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100275"
+  },
+  Title_Talent_100276 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100276"
+  },
+  Title_Talent_100277 = {
+    ContentEN = "Weapon Trigger Probability",
+    ContentFR = "Chance de déclenchement d’arme",
+    ContentJP = "武器の発動確率",
+    ContentKR = "무기 발동 확률",
+    ContentTC = "武器觸發概率",
+    TextMapContent = "武器触发概率",
+    TextMapId = "Title_Talent_100277"
+  },
+  Title_Talent_100278 = {
+    ContentEN = "Skill Intensity",
+    ContentFR = "Puissance de compétence",
+    ContentJP = "スキル威力",
+    ContentKR = "스킬 위력",
+    ContentTC = "技能威力",
+    TextMapContent = "技能威力",
+    TextMapId = "Title_Talent_100278"
+  },
+  Title_Talent_100279 = {
+    ContentEN = "Morale",
+    ContentFR = "Vigueur",
+    ContentJP = "高揚",
+    ContentKR = "격양",
+    ContentTC = "昂揚",
+    TextMapContent = "昂扬",
+    TextMapId = "Title_Talent_100279"
+  },
+  Title_Talent_100280 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100280"
+  },
+  Title_Talent_100281 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100281"
+  },
+  Title_Talent_100282 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100282"
+  },
+  Title_Talent_100283 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100283"
+  },
+  Title_Talent_100284 = {
+    ContentEN = "ATK",
+    ContentFR = "ATQ",
+    ContentJP = "攻撃力",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "Title_Talent_100284"
+  },
+  Title_Talent_100285 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100285"
+  },
+  Title_Talent_100286 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100286"
+  },
+  Title_Talent_100287 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100287"
+  },
+  Title_Talent_100288 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100288"
+  },
+  Title_Talent_100289 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100289"
+  },
+  Title_Talent_100290 = {
+    ContentEN = "Weapon CRIT Chance",
+    ContentFR = "Taux CRIT (Arme)",
+    ContentJP = "武器クリティカル率",
+    ContentKR = "무기 크리티컬 확률",
+    ContentTC = "武器暴擊率",
+    TextMapContent = "武器暴击率",
+    TextMapId = "Title_Talent_100290"
+  },
+  Title_Talent_100291 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100291"
+  },
+  Title_Talent_100292 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100292"
+  },
+  Title_Talent_100293 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100293"
+  },
+  Title_Talent_100294 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100294"
+  },
+  Title_Talent_100295 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100295"
+  },
+  Title_Talent_100296 = {
+    ContentEN = "Max Shield",
+    ContentFR = "Bouclier max",
+    ContentJP = "最大シールド",
+    ContentKR = "최대 실드",
+    ContentTC = "最大護盾",
+    TextMapContent = "最大护盾",
+    TextMapId = "Title_Talent_100296"
+  },
+  Title_Talent_100297 = {
+    ContentEN = "Max Sanity",
+    ContentFR = "Lucidité max",
+    ContentJP = "最大SP",
+    ContentKR = "최대 정신력",
+    ContentTC = "最大神智",
+    TextMapContent = "最大神智",
+    TextMapId = "Title_Talent_100297"
+  },
+  Title_Talent_100298 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100298"
+  },
+  Title_Talent_100299 = {
+    ContentEN = "Damage Dealt",
+    ContentFR = "Dégâts infligés",
+    ContentJP = "与ダメージ",
+    ContentKR = "입히는 대미지",
+    ContentTC = "造成傷害",
+    TextMapContent = "造成伤害",
+    TextMapId = "Title_Talent_100299"
+  },
+  Title_Talent_100300 = {
+    ContentEN = "Max HP",
+    ContentFR = "PV max",
+    ContentJP = "最大HP",
+    ContentKR = "최대 HP",
+    ContentTC = "最大生命",
+    TextMapContent = "最大生命",
+    TextMapId = "Title_Talent_100300"
+  },
+  Title_TopLevel_1 = {
+    ContentEN = "Transcendence Stage Ⅰ",
+    ContentFR = "Phase de transcendance I",
+    ContentJP = "昇華段階・一",
+    ContentKR = "승화 단계 Ⅰ",
+    ContentTC = "升華階段·一",
+    TextMapContent = "升华阶段·一",
+    TextMapId = "Title_TopLevel_1"
+  },
+  Title_TopLevel_2 = {
+    ContentEN = "Transcendence Stage Ⅱ",
+    ContentFR = "Phase de transcendance II",
+    ContentJP = "昇華段階・二",
+    ContentKR = "승화 단계 Ⅱ",
+    ContentTC = "升華階段·二",
+    TextMapContent = "升华阶段·二",
+    TextMapId = "Title_TopLevel_2"
+  },
+  Title_TopLevel_3 = {
+    ContentEN = "Transcendence Stage Ⅲ",
+    ContentFR = "Phase de transcendance III",
+    ContentJP = "昇華段階・三",
+    ContentKR = "승화 단계 Ⅲ",
+    ContentTC = "升華階段·三",
+    TextMapContent = "升华阶段·三",
+    TextMapId = "Title_TopLevel_3"
   },
   Toast_Access_HardBossUnlock = {
     ContentEN = "Nocturnal Echoes for this difficulty are not unlocked",
@@ -165489,6 +172209,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在猫耳的面前都会显得黯淡无光，这就是猫耳那让人无法拒绝的魔力。",
     TextMapId = "UI_Accessory_Desc_10131"
   },
+  UI_Accessory_Desc_10145 = {
+    ContentEN = "Blessings trail across the ground, tracing a path to happiness.",
+    ContentFR = "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+    ContentJP = "祝福されたトレーンが地面をなぞり、幸せへと続く道を描き出す。",
+    ContentKR = "축복의 자락이 바닥을 스치며, 행복으로 이어지는 길을 수놓는다.",
+    ContentTC = "祝福的拖尾划過地面，勾勒出一條通往幸福的道路。",
+    TextMapContent = "祝福的拖尾划过地面，勾勒出一条通往幸福的道路。",
+    TextMapId = "UI_Accessory_Desc_10145"
+  },
   UI_Accessory_Desc_10155 = {
     ContentEN = "No matter how unfamiliar the prey, a hunter can always find something worth claiming as a trophy.",
     ContentFR = "Même face à une proie inconnue, le chasseur sait toujours en tirer son propre trophée.",
@@ -165506,6 +172235,24 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentTC = "提起木偶，不斷舞動。",
     TextMapContent = "提起木偶，不断舞动。",
     TextMapId = "UI_Accessory_Desc_10159"
+  },
+  UI_Accessory_Desc_10166 = {
+    ContentEN = "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    ContentFR = "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    ContentJP = "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、兎耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+    ContentKR = "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 달토끼 귀 앞에서는 빛을 잃는다. 그것이 바로 달토끼 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+    ContentTC = "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在兔耳朵的面前都會顯得黯淡無光，這就是兔耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+    TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在兔耳朵的面前都会显得黯淡无光，这就是兔耳朵那让人无法拒绝的魔力……这台词总感觉在哪里说过，应该是错觉吧。",
+    TextMapId = "UI_Accessory_Desc_10166"
+  },
+  UI_Accessory_Desc_10170 = {
+    ContentEN = "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    ContentFR = "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles d’ourson. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    ContentJP = "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、熊耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+    ContentKR = "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 곰돌이 귀 앞에서는 빛을 잃는다. 그것이 바로 곰돌이 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+    ContentTC = "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在熊耳朵的面前都會顯得黯淡無光，這就是熊耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+    TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在熊耳朵的面前都会显得黯淡无光，这就是熊耳朵那让人无法拒绝的魔力……这台词总感觉在哪里说过，应该是错觉吧。",
+    TextMapId = "UI_Accessory_Desc_10170"
   },
   UI_Accessory_Desc_11001 = {
     TextMapId = "UI_Accessory_Desc_11001"
@@ -165581,6 +172328,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentTC = "於亡骸中綻放。",
     TextMapContent = "于亡骸中绽放。",
     TextMapId = "UI_Accessory_Desc_11010"
+  },
+  UI_Accessory_Desc_11011 = {
+    ContentEN = "In full bloom at destruction's end.",
+    ContentFR = "Éclot au terme de la destruction.",
+    ContentJP = "破滅の果てに咲き誇る。",
+    ContentKR = "파멸의 끝자락에서 만개한다.",
+    ContentTC = "盛放在毀滅的盡頭。",
+    TextMapContent = "盛放在毁灭的尽头。",
+    TextMapId = "UI_Accessory_Desc_11011"
   },
   UI_Accessory_Desc_12001 = {
     ContentEN = "A glazed cup, brimful of half a life's bitters and sweets — yet a whole landscape rests in your hands.",
@@ -165879,6 +172635,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     TextMapContent = "聆听发条的回响。",
     TextMapId = "UI_Accessory_Desc_13057"
   },
+  UI_Accessory_Desc_13064 = {
+    ContentEN = "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    ContentFR = "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux queues de renard. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    ContentJP = "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、狐のしっぽの持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+    ContentKR = "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 여우 꼬리 앞에서는 빛을 잃는다. 그것이 바로 여우 꼬리가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+    ContentTC = "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在狐狸尾巴的面前都會顯得黯淡無光，這就是狐狸尾巴那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+    TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在狐狸尾巴的面前都会显得黯淡无光，这就是狐狸尾巴那让人无法拒绝的魔力……这台词总感觉在哪里说过，应该是错觉吧。",
+    TextMapId = "UI_Accessory_Desc_13064"
+  },
   UI_Accessory_Desc_20001 = {
     ContentEN = "Wisdom precisely encircled in those round frames, greatly magnifying the wearer's aura of sagacity.",
     ContentFR = "La sagesse s’inscrit dans le cercle parfait de ces montures, amplifiant l’aura clairvoyante de celle ou celui qui les porte.",
@@ -166158,6 +172923,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     TextMapContent = "连夜色也会为面纱之后的浅笑倾倒。",
     TextMapId = "UI_Accessory_Desc_20082"
   },
+  UI_Accessory_Desc_20099 = {
+    ContentEN = "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+    ContentFR = "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
+    ContentJP = "ふわふわで美味しいパン。地面に落とさないように。",
+    ContentKR = "폭신하고 맛있는 빵. 바닥에 떨어뜨리지 않도록 조심 또 조심.",
+    ContentTC = "鬆軟可口的麵包，注意不要掉到地上。",
+    TextMapContent = "松软可口的面包，注意不要掉到地上。",
+    TextMapId = "UI_Accessory_Desc_20099"
+  },
   UI_Accessory_Desc_20102 = {
     ContentEN = "Embrace this wordless farewell.",
     ContentFR = "Accueillir un adieu silencieux.",
@@ -166184,6 +172958,24 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentTC = "穿行於死亡的時代。",
     TextMapContent = "穿行于死亡的时代。",
     TextMapId = "UI_Accessory_Desc_20110"
+  },
+  UI_Accessory_Desc_20113 = {
+    ContentEN = "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+    ContentFR = "Boum boum... Le cœur s’emballe après une farce réussie.",
+    ContentJP = "ドキドキ。いたずらが成功したあとの、胸躍る鼓動。",
+    ContentKR = "두근두근, 장난이 제대로 먹혔을 때의 그 짜릿한 박동이라니!",
+    ContentTC = "撲通撲通，這是惡作劇得逞之後興奮的脈動。",
+    TextMapContent = "扑通扑通，这是恶作剧得逞之后兴奋的脉动。",
+    TextMapId = "UI_Accessory_Desc_20113"
+  },
+  UI_Accessory_Desc_20117 = {
+    ContentEN = "That adorable face can't hide the cunning in those eyes.",
+    ContentFR = "Même le plus adorable des visages ne peut dissimuler la malice qui brille dans le regard.",
+    ContentJP = "可愛らしい顔でも、瞳に潜むいたずら心は隠せない。",
+    ContentKR = "귀여운 얼굴로도, 눈빛에 서린 앙큼함만큼은 감출 수 없다.",
+    ContentTC = "可愛的面容也藏不住眼底的狡黠。",
+    TextMapContent = "可爱的面容也藏不住眼底的狡黠。",
+    TextMapId = "UI_Accessory_Desc_20117"
   },
   UI_Accessory_Desc_21001 = {
     TextMapId = "UI_Accessory_Desc_21001"
@@ -166313,6 +173105,24 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentTC = "蛛絲在空中搖曳，勾勒出獵手的輪廓。",
     TextMapContent = "蛛丝在空中摇曳，勾勒出猎手的轮廓。",
     TextMapId = "UI_Accessory_Desc_21020"
+  },
+  UI_Accessory_Desc_21023 = {
+    ContentEN = "Etch your trail into the hearts of your enemies.",
+    ContentFR = "Gravez votre trace dans le cœur de vos ennemis.",
+    ContentJP = "敵の心に、自分の軌跡を刻み込む。",
+    ContentKR = "적의 마음속에 자기만의 궤적을 새겨라.",
+    ContentTC = "在敵人的心頭，刻入自己的軌跡。",
+    TextMapContent = "在敌人的心头，刻入自己的轨迹。",
+    TextMapId = "UI_Accessory_Desc_21023"
+  },
+  UI_Accessory_Desc_21024 = {
+    ContentEN = "Stardust and fallen feathers scatter behind — embers left behind as faith drifts through the world.",
+    ContentFR = "La poussière d’étoiles et les plumes semées dans son sillage sont les braises laissées par une foi répandue à travers le monde.",
+    ContentJP = "背後に降り注ぐ星屑と飛羽は、信仰が人の世に広まった時に残されたエンバー。",
+    ContentKR = "등 뒤에 흩날리는 별빛과 깃털은 신앙이 인간 세상에 퍼질 때 남긴 잿불이다.",
+    ContentTC = "身後灑落的星塵與飛羽，是信仰播散人間時留下的餘燼。",
+    TextMapContent = "身后洒落的星尘与飞羽，是信仰播散人间时留下的余烬。",
+    TextMapId = "UI_Accessory_Desc_21024"
   },
   UI_Accessory_Desc_30001 = {
     ContentEN = "A beacon of light to keep by your side. A constant source of comfort on your journey.",
@@ -166475,6 +173285,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentTC = "不可對人使用！",
     TextMapContent = "不可对人使用！",
     TextMapId = "UI_Accessory_Desc_30033"
+  },
+  UI_Accessory_Desc_30066 = {
+    ContentEN = "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+    ContentFR = "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+    ContentJP = "バラの下の秘密をしまった、上品で精巧な小さなバッグ。",
+    ContentKR = "장미 아래 감춰진 비밀을 품은 작은 가방. 우아한 디자인에 세공도 정교하다.",
+    ContentTC = "典雅精緻的小包，裝著玫瑰之下的秘密。",
+    TextMapContent = "典雅精致的小包，装着玫瑰之下的秘密。",
+    TextMapId = "UI_Accessory_Desc_30066"
   },
   UI_Accessory_Desc_31001 = {
     ContentEN = "Changes your Victory Posture.",
@@ -166773,6 +173592,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     TextMapContent = "不要回头，就在你身后。",
     TextMapId = "UI_Accessory_Desc_40094"
   },
+  UI_Accessory_Desc_40101 = {
+    ContentEN = "Your mischievous heart is your magic.",
+    ContentFR = "Ton cœur espiègle est ta magie.",
+    ContentJP = "いたずら心こそ、あなたの魔法。",
+    ContentKR = "장난기 가득한 마음, 그게 바로 너만의 마법이지.",
+    ContentTC = "搗蛋的心就是你的魔法。",
+    TextMapContent = "捣蛋的心就是你的魔法。",
+    TextMapId = "UI_Accessory_Desc_40101"
+  },
   UI_Accessory_Desc_50004 = {
     ContentEN = "{空格}",
     ContentFR = "{空格}",
@@ -166935,6 +173763,42 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     TextMapContent = "丝线编织的花朵，引渡着迷失在夜色中的亡灵。",
     TextMapId = "UI_Accessory_Desc_70087"
   },
+  UI_Accessory_Desc_70088 = {
+    ContentEN = "Every wicked scheme takes shape one step at a time.",
+    ContentFR = "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    ContentJP = "新たな悪だくみは、一歩ずつ考えていくもの。",
+    ContentKR = "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+    ContentTC = "新的邪惡計劃，總是一步一步想出來的。",
+    TextMapContent = "新的邪恶计划，总是一步一步想出来的。",
+    TextMapId = "UI_Accessory_Desc_70088"
+  },
+  UI_Accessory_Desc_70089 = {
+    ContentEN = "Every wicked scheme takes shape one step at a time.",
+    ContentFR = "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    ContentJP = "新たな悪だくみは、一歩ずつ考えていくもの。",
+    ContentKR = "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+    ContentTC = "新的邪惡計劃，總是一步一步想出來的。",
+    TextMapContent = "新的邪恶计划，总是一步一步想出来的。",
+    TextMapId = "UI_Accessory_Desc_70089"
+  },
+  UI_Accessory_Desc_70090 = {
+    ContentEN = "Every wicked scheme takes shape one step at a time.",
+    ContentFR = "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    ContentJP = "新たな悪だくみは、一歩ずつ考えていくもの。",
+    ContentKR = "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+    ContentTC = "新的邪惡計劃，總是一步一步想出來的。",
+    TextMapContent = "新的邪恶计划，总是一步一步想出来的。",
+    TextMapId = "UI_Accessory_Desc_70090"
+  },
+  UI_Accessory_Desc_70091 = {
+    ContentEN = "Every wicked scheme takes shape one step at a time.",
+    ContentFR = "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    ContentJP = "新たな悪だくみは、一歩ずつ考えていくもの。",
+    ContentKR = "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+    ContentTC = "新的邪惡計劃，總是一步一步想出來的。",
+    TextMapContent = "新的邪恶计划，总是一步一步想出来的。",
+    TextMapId = "UI_Accessory_Desc_70091"
+  },
   UI_Accessory_Desc_80001 = {
     ContentEN = "Bearing pansies, butterflies await the star's arrival to begin the ball's grand overture.",
     ContentFR = "Des papillons, chargés de pensées, attendent l’arrivée du protagoniste pour ouvrir le bal.",
@@ -167033,6 +173897,15 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentTC = "即使化為白骨，也請不要忘記飛翔。",
     TextMapContent = "即使化为白骨，也请不要忘记飞翔。",
     TextMapId = "UI_Accessory_Desc_80070"
+  },
+  UI_Accessory_Desc_80074 = {
+    ContentEN = "Make a pact with me, meow.",
+    ContentFR = "Passe un pacte avec moi, miaou !",
+    ContentJP = "ボクと契約するにゃ。",
+    ContentKR = "이 몸과 계약을 맺는 거냥.",
+    ContentTC = "與本喵簽訂契約吧喵。",
+    TextMapContent = "与本喵签订契约吧喵。",
+    TextMapId = "UI_Accessory_Desc_80074"
   },
   UI_Accessory_Desc_90001 = {
     ContentEN = "Berenica's favorite cloak. When the sea breeze blows, it rattles like a seabird spreading its feathers in silence.",
@@ -168130,7 +175003,7 @@ Lynn's Headpiece
   UI_Accessory_Name_10090 = {
     ContentEN = "Hushed Shade: Violet",
     ContentFR = "Esprit du mutisme – Pourpre profond",
-    ContentJP = "蓮草の髪飾り",
+    ContentJP = "黙する怪霊・レッドパープル",
     ContentKR = "금언의 사령·보라",
     ContentTC = "噤言詭靈·絳紫",
     TextMapContent = "噤言诡灵·绛紫",
@@ -168770,6 +175643,69 @@ Lynn's Headpiece
     TextMapContent = "提线人偶·铅灰",
     TextMapId = "UI_Accessory_Name_10161"
   },
+  UI_Accessory_Name_10166 = {
+    ContentEN = "Bunny Headpiece: Rust Red",
+    ContentFR = "Oreilles de lapin – Rouille",
+    ContentJP = "うさ耳・ペルシアンレッド",
+    ContentKR = "달토끼 머리 장식·러스트 레드",
+    ContentTC = "兔兔髮飾·銹紅",
+    TextMapContent = "兔兔发饰·锈红",
+    TextMapId = "UI_Accessory_Name_10166"
+  },
+  UI_Accessory_Name_10167 = {
+    ContentEN = "Bunny Headpiece: Violet",
+    ContentFR = "Oreilles de lapin – Pourpre profond",
+    ContentJP = "うさ耳・レッドパープル",
+    ContentKR = "달토끼 머리 장식·보라",
+    ContentTC = "兔兔髮飾·絳紫",
+    TextMapContent = "兔兔发饰·绛紫",
+    TextMapId = "UI_Accessory_Name_10167"
+  },
+  UI_Accessory_Name_10168 = {
+    ContentEN = "Bunny Headpiece: Azure",
+    ContentFR = "Oreilles de lapin – Bleu indigo",
+    ContentJP = "うさ耳・インディゴ",
+    ContentKR = "달토끼 머리 장식·다크 블루",
+    ContentTC = "兔兔髮飾·黛藍",
+    TextMapContent = "兔兔发饰·黛蓝",
+    TextMapId = "UI_Accessory_Name_10168"
+  },
+  UI_Accessory_Name_10169 = {
+    ContentEN = "Bunny Headpiece: Apricot",
+    ContentFR = "Oreilles de lapin – Jaune abricot",
+    ContentJP = "うさ耳・アンズ",
+    ContentKR = "달토끼 머리 장식·오렌지",
+    ContentTC = "兔兔髮飾·杏黃",
+    TextMapContent = "兔兔发饰·杏黄",
+    TextMapId = "UI_Accessory_Name_10169"
+  },
+  UI_Accessory_Name_10170 = {
+    ContentEN = "Teddy Headpiece: Caramel",
+    ContentFR = "Oreilles d’ourson – Caramel",
+    ContentJP = "くまの髪飾り・キャラメル",
+    ContentKR = "곰돌이 머리 장식·캐러멜",
+    ContentTC = "熊熊髮飾·焦糖",
+    TextMapContent = "熊熊发饰·焦糖",
+    TextMapId = "UI_Accessory_Name_10170"
+  },
+  UI_Accessory_Name_10171 = {
+    ContentEN = "Teddy Headpiece: Opaque White",
+    ContentFR = "Oreilles d’ourson – Blanc ivoire",
+    ContentJP = "くまの髪飾り・アイボリー",
+    ContentKR = "곰돌이 머리 장식·아이보리",
+    ContentTC = "熊熊髮飾·涅白",
+    TextMapContent = "熊熊发饰·涅白",
+    TextMapId = "UI_Accessory_Name_10171"
+  },
+  UI_Accessory_Name_10172 = {
+    ContentEN = "Teddy Headpiece: Dark Jade",
+    ContentFR = "Oreilles d’ourson – Jade noir",
+    ContentJP = "くまの髪飾り・ジェットブラック",
+    ContentKR = "곰돌이 머리 장식·제트 블랙",
+    ContentTC = "熊熊髮飾·墨玉",
+    TextMapContent = "熊熊发饰·墨玉",
+    TextMapId = "UI_Accessory_Name_10172"
+  },
   UI_Accessory_Name_11001 = {
     TextMapId = "UI_Accessory_Name_11001"
   },
@@ -168844,6 +175780,15 @@ Lynn's Headpiece
     ContentTC = "骨冢爆破·黛藍",
     TextMapContent = "骨冢爆破·黛蓝",
     TextMapId = "UI_Accessory_Name_11010"
+  },
+  UI_Accessory_Name_11011 = {
+    ContentEN = "Devilish Beat",
+    ContentFR = "Battement envoûtant",
+    ContentJP = "魔女の鼓動",
+    ContentKR = "사악한 두근거림",
+    ContentTC = "邪魅心跳",
+    TextMapContent = "邪魅心跳",
+    TextMapId = "UI_Accessory_Name_11011"
   },
   UI_Accessory_Name_12001 = {
     ContentEN = "Glazed Whisper",
@@ -169629,7 +176574,12 @@ Lynn's Headpiece
     TextMapId = "UI_Accessory_Name_13038"
   },
   UI_Accessory_Name_13039 = {
-    TextMapContent = "修女主题配饰.红（待包装）",
+    ContentEN = "Sacred Remains: Rust Red",
+    ContentFR = "Reliquaire sacré – Rouille",
+    ContentJP = "聖潔の遺骸・ペルシアンレッド",
+    ContentKR = "성결한 유해·러스트 레드",
+    ContentTC = "聖潔遺骸·銹紅",
+    TextMapContent = "圣洁遗骸·锈红",
     TextMapId = "UI_Accessory_Name_13039"
   },
   UI_Accessory_Name_13040 = {
@@ -169671,6 +176621,42 @@ Lynn's Headpiece
     ContentTC = "野性尾巴·鉛灰",
     TextMapContent = "野性尾巴·铅灰",
     TextMapId = "UI_Accessory_Name_13044"
+  },
+  UI_Accessory_Name_13045 = {
+    ContentEN = "Train of Vows: Opaque White",
+    ContentFR = "Traîne du serment – Blanc ivoire",
+    ContentJP = "誓約の軌跡・アイボリー",
+    ContentKR = "서약의 궤적·아이보리",
+    ContentTC = "誓約拖尾·涅白",
+    TextMapContent = "誓约拖尾·涅白",
+    TextMapId = "UI_Accessory_Name_13045"
+  },
+  UI_Accessory_Name_13046 = {
+    ContentEN = "Train of Vows: Azure",
+    ContentFR = "Traîne du serment – Bleu indigo",
+    ContentJP = "誓約の軌跡・インディゴ",
+    ContentKR = "서약의 궤적·다크 블루",
+    ContentTC = "誓約拖尾·黛藍",
+    TextMapContent = "誓约拖尾·黛蓝",
+    TextMapId = "UI_Accessory_Name_13046"
+  },
+  UI_Accessory_Name_13047 = {
+    ContentEN = "Train of Vows: Rust Red",
+    ContentFR = "Traîne du serment – Rouille",
+    ContentJP = "誓約の軌跡・ペルシアンレッド",
+    ContentKR = "서약의 궤적·러스트 레드",
+    ContentTC = "誓約拖尾·銹紅",
+    TextMapContent = "誓约拖尾·锈红",
+    TextMapId = "UI_Accessory_Name_13047"
+  },
+  UI_Accessory_Name_13048 = {
+    ContentEN = "Train of Vows: Dark Jade",
+    ContentFR = "Traîne du serment – Jade noir",
+    ContentJP = "誓約の軌跡・ジェットブラック",
+    ContentKR = "서약의 궤적·제트 블랙",
+    ContentTC = "誓約拖尾·墨玉",
+    TextMapContent = "誓约拖尾·墨玉",
+    TextMapId = "UI_Accessory_Name_13048"
   },
   UI_Accessory_Name_13050 = {
     ContentEN = "Wavy Tail: Opaque White",
@@ -169761,6 +176747,69 @@ Lynn's Headpiece
     ContentTC = "魔法發條·鉛灰",
     TextMapContent = "魔法发条·铅灰",
     TextMapId = "UI_Accessory_Name_13059"
+  },
+  UI_Accessory_Name_13060 = {
+    ContentEN = "Lightborne Plume Waistpiece: Leaden Grey",
+    ContentFR = "Accessoire de taille de Plume Porte-Lumière – Gris plomb",
+    ContentJP = "ルミナスウイングの腰飾り・鉛灰",
+    ContentKR = "빛을 머금은 날개 허리 장식·그레이",
+    ContentTC = "銜光飛羽腰飾·鉛灰",
+    TextMapContent = "衔光飞羽腰饰·铅灰",
+    TextMapId = "UI_Accessory_Name_13060"
+  },
+  UI_Accessory_Name_13061 = {
+    ContentEN = "Lightborne Plume Waistpiece: White Sakura",
+    ContentFR = "Accessoire de taille de Plume Porte-Lumière – Blanc sakura",
+    ContentJP = "ルミナスウイングの腰飾り・チェリーホワイト",
+    ContentKR = "빛을 머금은 날개 허리 장식·벚꽃",
+    ContentTC = "銜光飛羽腰飾·白櫻",
+    TextMapContent = "衔光飞羽腰饰·白樱",
+    TextMapId = "UI_Accessory_Name_13061"
+  },
+  UI_Accessory_Name_13062 = {
+    ContentEN = "Lightborne Plume Waistpiece: Gilt",
+    ContentFR = "Accessoire de taille de Plume Porte-Lumière – Doré",
+    ContentJP = "ルミナスウイングの腰飾り・マリーゴールド",
+    ContentKR = "빛을 머금은 날개 허리 장식·골드",
+    ContentTC = "銜光飛羽腰飾·鎏金",
+    TextMapContent = "衔光飞羽腰饰·鎏金",
+    TextMapId = "UI_Accessory_Name_13062"
+  },
+  UI_Accessory_Name_13063 = {
+    ContentEN = "Lightborne Plume Waistpiece: Violet",
+    ContentFR = "Accessoire de taille de Plume Porte-Lumière – Pourpre profond",
+    ContentJP = "ルミナスウイングの腰飾り・レッドパープル",
+    ContentKR = "빛을 머금은 날개 허리 장식·보라",
+    ContentTC = "銜光飛羽腰飾·絳紫",
+    TextMapContent = "衔光飞羽腰饰·绛紫",
+    TextMapId = "UI_Accessory_Name_13063"
+  },
+  UI_Accessory_Name_13064 = {
+    ContentEN = "Elffox Tail: Opaque White",
+    ContentFR = "Queues de renard mystique – Blanc ivoire",
+    ContentJP = "霊狐のふわふわ尻尾・アイボリー",
+    ContentKR = "앙큼한 여우 꼬리·아이보리",
+    ContentTC = "靈狐絨尾·涅白",
+    TextMapContent = "灵狐绒尾·涅白",
+    TextMapId = "UI_Accessory_Name_13064"
+  },
+  UI_Accessory_Name_13065 = {
+    ContentEN = "Elffox Tail: Rust Red",
+    ContentFR = "Queues de renard mystique – Rouille",
+    ContentJP = "霊狐のふわふわ尻尾・ペルシアンレッド",
+    ContentKR = "앙큼한 여우 꼬리·러스트 레드",
+    ContentTC = "靈狐絨尾·銹紅",
+    TextMapContent = "灵狐绒尾·锈红",
+    TextMapId = "UI_Accessory_Name_13065"
+  },
+  UI_Accessory_Name_13066 = {
+    ContentEN = "Elffox Tail: Dark Jade",
+    ContentFR = "Queues de renard mystique – Jade noir",
+    ContentJP = "霊狐のふわふわ尻尾・ジェットブラック",
+    ContentKR = "앙큼한 여우 꼬리·제트 블랙",
+    ContentTC = "靈狐絨尾·墨玉",
+    TextMapContent = "灵狐绒尾·墨玉",
+    TextMapId = "UI_Accessory_Name_13066"
   },
   UI_Accessory_Name_20001 = {
     ContentEN = "Sage's Spectacles",
@@ -170252,6 +177301,15 @@ Lynn's Headpiece
     TextMapContent = "风师护目·墨玉",
     TextMapId = "UI_Accessory_Name_20056"
   },
+  UI_Accessory_Name_20057 = {
+    ContentEN = "Toastie: Opaque White",
+    ContentFR = "Pain du matin – Blanc ivoire",
+    ContentJP = "朝食パン・アイボリー",
+    ContentKR = "모닝 토스트·아이보리",
+    ContentTC = "早餐麵包·涅白",
+    TextMapContent = "早餐面包·涅白",
+    TextMapId = "UI_Accessory_Name_20057"
+  },
   UI_Accessory_Name_20058 = {
     ContentEN = "Fengshi Visor: Azure",
     ContentFR = "Visière Fengshi – Bleu indigo",
@@ -170476,7 +177534,12 @@ Lynn's Headpiece
     TextMapId = "UI_Accessory_Name_20084"
   },
   UI_Accessory_Name_20085 = {
-    TextMapContent = "修女-脸部-红（待包装）",
+    ContentEN = "Sacred Radiance: Rust Red",
+    ContentFR = "Radiance sacrée – Rouille",
+    ContentJP = "聖潔の輝き・ペルシアンレッド",
+    ContentKR = "성결한 빛·러스트 레드",
+    ContentTC = "聖潔光輝·銹紅",
+    TextMapContent = "圣洁光辉·锈红",
     TextMapId = "UI_Accessory_Name_20085"
   },
   UI_Accessory_Name_20086 = {
@@ -170596,6 +177659,33 @@ Lynn's Headpiece
     TextMapContent = "惑夜轻纱·白樱",
     TextMapId = "UI_Accessory_Name_20098"
   },
+  UI_Accessory_Name_20099 = {
+    ContentEN = "Toastie: Mint",
+    ContentFR = "Pain du matin – Menthe",
+    ContentJP = "朝食パン・ミント",
+    ContentKR = "모닝 토스트·민트",
+    ContentTC = "早餐麵包·薄荷",
+    TextMapContent = "早餐面包·薄荷",
+    TextMapId = "UI_Accessory_Name_20099"
+  },
+  UI_Accessory_Name_20100 = {
+    ContentEN = "Toastie: Caramel",
+    ContentFR = "Pain du matin – Caramel",
+    ContentJP = "朝食パン・キャラメル",
+    ContentKR = "모닝 토스트·캐러멜",
+    ContentTC = "早餐麵包·焦糖",
+    TextMapContent = "早餐面包·焦糖",
+    TextMapId = "UI_Accessory_Name_20100"
+  },
+  UI_Accessory_Name_20101 = {
+    ContentEN = "Toastie: White Sakura",
+    ContentFR = "Pain du matin – Blanc sakura",
+    ContentJP = "朝食パン・チェリーホワイト",
+    ContentKR = "모닝 토스트·벚꽃",
+    ContentTC = "早餐麵包·白櫻",
+    TextMapContent = "早餐面包·白樱",
+    TextMapId = "UI_Accessory_Name_20101"
+  },
   UI_Accessory_Name_20102 = {
     ContentEN = "Silent Guise: Azure",
     ContentFR = "Parure frontale du silence – Bleu indigo",
@@ -170694,6 +177784,69 @@ Lynn's Headpiece
     ContentTC = "瘟疫行者·涅白",
     TextMapContent = "瘟疫行者·涅白",
     TextMapId = "UI_Accessory_Name_20112"
+  },
+  UI_Accessory_Name_20113 = {
+    ContentEN = "Devilish Pulse: White Sakura",
+    ContentFR = "Pulsation malicieuse – Blanc sakura",
+    ContentJP = "いたずらパルス・チェリーホワイト",
+    ContentKR = "장난의 박동·벚꽃",
+    ContentTC = "惡作劇脈動·白櫻",
+    TextMapContent = "恶作剧脉动·白樱",
+    TextMapId = "UI_Accessory_Name_20113"
+  },
+  UI_Accessory_Name_20114 = {
+    ContentEN = "Devilish Pulse: Azure",
+    ContentFR = "Pulsation malicieuse – Bleu indigo",
+    ContentJP = "いたずらパルス・インディゴ",
+    ContentKR = "장난의 박동·다크 블루",
+    ContentTC = "惡作劇脈動·黛藍",
+    TextMapContent = "恶作剧脉动·黛蓝",
+    TextMapId = "UI_Accessory_Name_20114"
+  },
+  UI_Accessory_Name_20115 = {
+    ContentEN = "Devilish Pulse: Gilt",
+    ContentFR = "Pulsation malicieuse – Doré",
+    ContentJP = "いたずらパルス・マリーゴールド",
+    ContentKR = "장난의 박동·골드",
+    ContentTC = "惡作劇脈動·鎏金",
+    TextMapContent = "恶作剧脉动·鎏金",
+    TextMapId = "UI_Accessory_Name_20115"
+  },
+  UI_Accessory_Name_20116 = {
+    ContentEN = "Devilish Pulse: Opaque White",
+    ContentFR = "Pulsation malicieuse – Blanc ivoire",
+    ContentJP = "いたずらパルス・アイボリー",
+    ContentKR = "장난의 박동·아이보리",
+    ContentTC = "惡作劇脈動·涅白",
+    TextMapContent = "恶作剧脉动·涅白",
+    TextMapId = "UI_Accessory_Name_20116"
+  },
+  UI_Accessory_Name_20117 = {
+    ContentEN = "Elffox Mask: Opaque White",
+    ContentFR = "Masque de renard mystique – Blanc ivoire",
+    ContentJP = "霊狐のお面・アイボリー",
+    ContentKR = "앙큼한 여우 복면·아이보리",
+    ContentTC = "靈狐覆面·涅白",
+    TextMapContent = "灵狐覆面·涅白",
+    TextMapId = "UI_Accessory_Name_20117"
+  },
+  UI_Accessory_Name_20118 = {
+    ContentEN = "Elffox Mask: Rust Red",
+    ContentFR = "Masque de renard mystique – Rouille",
+    ContentJP = "霊狐のお面・ペルシアンレッド",
+    ContentKR = "앙큼한 여우 복면·러스트 레드",
+    ContentTC = "靈狐覆面·銹紅",
+    TextMapContent = "灵狐覆面·锈红",
+    TextMapId = "UI_Accessory_Name_20118"
+  },
+  UI_Accessory_Name_20119 = {
+    ContentEN = "Elffox Mask: Gilt",
+    ContentFR = "Masque de renard mystique – Doré",
+    ContentJP = "霊狐のお面・マリーゴールド",
+    ContentKR = "앙큼한 여우 복면·골드",
+    ContentTC = "靈狐覆面·鎏金",
+    TextMapContent = "灵狐覆面·鎏金",
+    TextMapId = "UI_Accessory_Name_20119"
   },
   UI_Accessory_Name_21001 = {
     TextMapId = "UI_Accessory_Name_21001"
@@ -170841,6 +177994,24 @@ Lynn's Headpiece
     ContentTC = "懸絲曳影·黛藍",
     TextMapContent = "悬丝曳影·黛蓝",
     TextMapId = "UI_Accessory_Name_21020"
+  },
+  UI_Accessory_Name_21023 = {
+    ContentEN = "Trail of Trouble",
+    ContentFR = "Sillage envoûtant",
+    ContentJP = "魔女の軌跡",
+    ContentKR = "사악한 궤적",
+    ContentTC = "邪魅軌跡",
+    TextMapContent = "邪魅轨迹",
+    TextMapId = "UI_Accessory_Name_21023"
+  },
+  UI_Accessory_Name_21024 = {
+    ContentEN = "Sacred Wake: Opaque White",
+    ContentFR = "Sillage sacré – Blanc ivoire",
+    ContentJP = "聖潔の軌跡・アイボリー",
+    ContentKR = "성결한 궤적·아이보리",
+    ContentTC = "聖潔軌跡·涅白",
+    TextMapContent = "圣洁轨迹·涅白",
+    TextMapId = "UI_Accessory_Name_21024"
   },
   UI_Accessory_Name_30001 = {
     ContentEN = "Lantern",
@@ -171385,6 +178556,42 @@ Lynn's Headpiece
     TextMapContent = "暮色配枪·白樱",
     TextMapId = "UI_Accessory_Name_30065"
   },
+  UI_Accessory_Name_30066 = {
+    ContentEN = "Rosette Letter: Opaque White",
+    ContentFR = "Sac à la rose – Blanc ivoire",
+    ContentJP = "ローズバッグ・アイボリー",
+    ContentKR = "장미 핸드백·아이보리",
+    ContentTC = "玫瑰挎包·涅白",
+    TextMapContent = "玫瑰挎包·涅白",
+    TextMapId = "UI_Accessory_Name_30066"
+  },
+  UI_Accessory_Name_30067 = {
+    ContentEN = "Rosette Letter: Azure",
+    ContentFR = "Sac à la rose – Bleu indigo",
+    ContentJP = "ローズバッグ・インディゴ",
+    ContentKR = "장미 핸드백·다크 블루",
+    ContentTC = "玫瑰挎包·黛藍",
+    TextMapContent = "玫瑰挎包·黛蓝",
+    TextMapId = "UI_Accessory_Name_30067"
+  },
+  UI_Accessory_Name_30068 = {
+    ContentEN = "Rosette Letter: Rust Red",
+    ContentFR = "Sac à la rose – Rouille",
+    ContentJP = "ローズバッグ・ペルシアンレッド",
+    ContentKR = "장미 핸드백·러스트 레드",
+    ContentTC = "玫瑰挎包·銹紅",
+    TextMapContent = "玫瑰挎包·锈红",
+    TextMapId = "UI_Accessory_Name_30068"
+  },
+  UI_Accessory_Name_30069 = {
+    ContentEN = "Rosette Letter: Dark Jade",
+    ContentFR = "Sac à la rose – Jade noir",
+    ContentJP = "ローズバッグ・ジェットブラック",
+    ContentKR = "장미 핸드백·제트 블랙",
+    ContentTC = "玫瑰挎包·墨玉",
+    TextMapContent = "玫瑰挎包·墨玉",
+    TextMapId = "UI_Accessory_Name_30069"
+  },
   UI_Accessory_Name_30070 = {
     ContentEN = "Everlight Lantern",
     ContentFR = "Lueur éternelle",
@@ -171782,12 +178989,17 @@ Lynn's Headpiece
     TextMapId = "UI_Accessory_Name_40035"
   },
   UI_Accessory_Name_40036 = {
-    TextMapContent = "僵尸主题背饰3【远期待包装】",
+    ContentEN = "Array of Designs: Azure",
+    ContentFR = "Stratagème déployé – Bleu indigo",
+    ContentJP = "鬼道伏兵・インディゴ",
+    ContentKR = "간악한 하수인·다크 블루",
+    ContentTC = "詭道陳兵·黛藍",
+    TextMapContent = "诡道陈兵·黛蓝",
     TextMapId = "UI_Accessory_Name_40036"
   },
   UI_Accessory_Name_40037 = {
     ContentEN = "Array of Designs: Violet",
-    ContentFR = "Déploiement perfide – Pourpre profond",
+    ContentFR = "Stratagème déployé – Pourpre profond",
     ContentJP = "鬼道伏兵・レッドパープル",
     ContentKR = "간악한 하수인·보라",
     ContentTC = "詭道陳兵·絳紫",
@@ -172325,6 +179537,78 @@ Lynn's Headpiece
     TextMapContent = "捣蛋笑魇·涅白",
     TextMapId = "UI_Accessory_Name_40096"
   },
+  UI_Accessory_Name_40097 = {
+    ContentEN = "Lightborne Plume Backpiece: Leaden Grey",
+    ContentFR = "Accessoire dorsal de Plume Porte-Lumière – Gris plomb",
+    ContentJP = "ルミナスウイングの背飾り・鉛灰",
+    ContentKR = "빛을 머금은 날개 등 장식·그레이",
+    ContentTC = "銜光飛羽背飾·鉛灰",
+    TextMapContent = "衔光飞羽背饰·铅灰",
+    TextMapId = "UI_Accessory_Name_40097"
+  },
+  UI_Accessory_Name_40098 = {
+    ContentEN = "Lightborne Plume Backpiece: White Sakura",
+    ContentFR = "Accessoire dorsal de Plume Porte-Lumière – Blanc sakura",
+    ContentJP = "ルミナスウイングの背飾り・チェリーホワイト",
+    ContentKR = "빛을 머금은 날개 등 장식·벚꽃",
+    ContentTC = "銜光飛羽背飾·白櫻",
+    TextMapContent = "衔光飞羽背饰·白樱",
+    TextMapId = "UI_Accessory_Name_40098"
+  },
+  UI_Accessory_Name_40099 = {
+    ContentEN = "Lightborne Plume Backpiece: Gilt",
+    ContentFR = "Accessoire dorsal de Plume Porte-Lumière – Doré",
+    ContentJP = "ルミナスウイングの背飾り・マリーゴールド",
+    ContentKR = "빛을 머금은 날개 등 장식·골드",
+    ContentTC = "銜光飛羽背飾·鎏金",
+    TextMapContent = "衔光飞羽背饰·鎏金",
+    TextMapId = "UI_Accessory_Name_40099"
+  },
+  UI_Accessory_Name_40100 = {
+    ContentEN = "Lightborne Plume Backpiece: Violet",
+    ContentFR = "Accessoire dorsal de Plume Porte-Lumière – Pourpre profond",
+    ContentJP = "ルミナスウイングの背飾り・レッドパープル",
+    ContentKR = "빛을 머금은 날개 등 장식·보라",
+    ContentTC = "銜光飛羽背飾·絳紫",
+    TextMapContent = "衔光飞羽背饰·绛紫",
+    TextMapId = "UI_Accessory_Name_40100"
+  },
+  UI_Accessory_Name_40101 = {
+    ContentEN = "Devilish Wand: White Sakura",
+    ContentFR = "Sceptre malicieux – Blanc sakura",
+    ContentJP = "いたずらステッキ・チェリーホワイト",
+    ContentKR = "장난의 지팡이·벚꽃",
+    ContentTC = "惡作劇手杖·白櫻",
+    TextMapContent = "恶作剧手杖·白樱",
+    TextMapId = "UI_Accessory_Name_40101"
+  },
+  UI_Accessory_Name_40102 = {
+    ContentEN = "Devilish Wand: Azure",
+    ContentFR = "Sceptre malicieux – Bleu indigo",
+    ContentJP = "いたずらステッキ・インディゴ",
+    ContentKR = "장난의 지팡이·다크 블루",
+    ContentTC = "惡作劇手杖·黛藍",
+    TextMapContent = "恶作剧手杖·黛蓝",
+    TextMapId = "UI_Accessory_Name_40102"
+  },
+  UI_Accessory_Name_40103 = {
+    ContentEN = "Devilish Wand: Gilt",
+    ContentFR = "Sceptre malicieux – Doré",
+    ContentJP = "いたずらステッキ・マリーゴールド",
+    ContentKR = "장난의 지팡이·골드",
+    ContentTC = "惡作劇手杖·鎏金",
+    TextMapContent = "恶作剧手杖·鎏金",
+    TextMapId = "UI_Accessory_Name_40103"
+  },
+  UI_Accessory_Name_40104 = {
+    ContentEN = "Devilish Wand: Rust Red",
+    ContentFR = "Sceptre malicieux – Rouille",
+    ContentJP = "いたずらステッキ・ペルシアンレッド",
+    ContentKR = "장난의 지팡이·러스트 레드",
+    ContentTC = "惡作劇手杖·銹紅",
+    TextMapContent = "恶作剧手杖·锈红",
+    TextMapId = "UI_Accessory_Name_40104"
+  },
   UI_Accessory_Name_50003 = {
     ContentEN = "Silvercandle Doll",
     ContentFR = "Poupée de la Chandelle d’Argent",
@@ -172703,6 +179987,42 @@ Lynn's Headpiece
     TextMapContent = "花影悬丝·锈红",
     TextMapId = "UI_Accessory_Name_70087"
   },
+  UI_Accessory_Name_70088 = {
+    ContentEN = "Wicked Wanderings: White Sakura",
+    ContentFR = "Empreintes envoûtantes – Blanc sakura",
+    ContentJP = "魔女の足跡・チェリーホワイト",
+    ContentKR = "사악한 발자취·벚꽃",
+    ContentTC = "邪魅足跡·白櫻",
+    TextMapContent = "邪魅足迹·白樱",
+    TextMapId = "UI_Accessory_Name_70088"
+  },
+  UI_Accessory_Name_70089 = {
+    ContentEN = "Wicked Wanderings: Gilt",
+    ContentFR = "Empreintes envoûtantes – Doré",
+    ContentJP = "魔女の足跡・マリーゴールド",
+    ContentKR = "사악한 발자취·골드",
+    ContentTC = "邪魅足跡·鎏金",
+    TextMapContent = "邪魅足迹·鎏金",
+    TextMapId = "UI_Accessory_Name_70089"
+  },
+  UI_Accessory_Name_70090 = {
+    ContentEN = "Wicked Wanderings: Azure",
+    ContentFR = "Empreintes envoûtantes – Bleu indigo",
+    ContentJP = "魔女の足跡・インディゴ",
+    ContentKR = "사악한 발자취·다크 블루",
+    ContentTC = "邪魅足跡·黛藍",
+    TextMapContent = "邪魅足迹·黛蓝",
+    TextMapId = "UI_Accessory_Name_70090"
+  },
+  UI_Accessory_Name_70091 = {
+    ContentEN = "Wicked Wanderings: Mint",
+    ContentFR = "Empreintes envoûtantes – Menthe",
+    ContentJP = "魔女の足跡・ミント",
+    ContentKR = "사악한 발자취·민트",
+    ContentTC = "邪魅足跡·薄荷",
+    TextMapContent = "邪魅足迹·薄荷",
+    TextMapId = "UI_Accessory_Name_70091"
+  },
   UI_Accessory_Name_80001 = {
     ContentEN = "Midsummer Rendezvous",
     ContentFR = "Invitation d’une nuit d’été",
@@ -173026,6 +180346,42 @@ Lynn's Headpiece
     ContentTC = "骨冢蝶·銹紅",
     TextMapContent = "骨冢蝶·锈红",
     TextMapId = "UI_Accessory_Name_80073"
+  },
+  UI_Accessory_Name_80074 = {
+    ContentEN = "Purrfect Accomplice: White Sakura",
+    ContentFR = "Complices maléfiques – Blanc sakura",
+    ContentJP = "ワル仲間・チェリーホワイト",
+    ContentKR = "악동 단짝·벚꽃",
+    ContentTC = "邪惡同夥·白櫻",
+    TextMapContent = "邪恶同伙·白樱",
+    TextMapId = "UI_Accessory_Name_80074"
+  },
+  UI_Accessory_Name_80075 = {
+    ContentEN = "Purrfect Accomplice: Gilt",
+    ContentFR = "Complices maléfiques – Doré",
+    ContentJP = "ワル仲間・マリーゴールド",
+    ContentKR = "악동 단짝·골드",
+    ContentTC = "邪惡同夥·鎏金",
+    TextMapContent = "邪恶同伙·鎏金",
+    TextMapId = "UI_Accessory_Name_80075"
+  },
+  UI_Accessory_Name_80076 = {
+    ContentEN = "Purrfect Accomplice: Azure",
+    ContentFR = "Complices maléfiques – Bleu indigo",
+    ContentJP = "ワル仲間・インディゴ",
+    ContentKR = "악동 단짝·다크 블루",
+    ContentTC = "邪惡同夥·黛藍",
+    TextMapContent = "邪恶同伙·黛蓝",
+    TextMapId = "UI_Accessory_Name_80076"
+  },
+  UI_Accessory_Name_80077 = {
+    ContentEN = "Purrfect Accomplice: Mint",
+    ContentFR = "Complices maléfiques – Menthe",
+    ContentJP = "ワル仲間・ミント",
+    ContentKR = "악동 단짝·민트",
+    ContentTC = "邪惡同夥·薄荷",
+    TextMapContent = "邪恶同伙·薄荷",
+    TextMapId = "UI_Accessory_Name_80077"
   },
   UI_Accessory_Name_90001 = {
     ContentEN = "The Wings of Darkness",
@@ -173458,6 +180814,15 @@ Lynn's Headpiece
     ContentTC = "透過聲名升級獎勵獲得",
     TextMapContent = "通过声名升级奖励获得",
     TextMapId = "UI_Accessory_Unlock_RegionReputation"
+  },
+  UI_Accessory_Unlock_RiftRank = {
+    ContentEN = "Source: Helix Labyrinth Ranking Rewards",
+    ContentFR = "Obtenu via le classement de la Faille en spirale",
+    ContentJP = "螺旋の迷境ランキング報酬を獲得",
+    ContentKR = "나선의 아공간 랭킹 보상으로 획득",
+    ContentTC = "螺旋迷境排行獎勵獲得",
+    TextMapContent = "螺旋迷境排行奖励获得",
+    TextMapId = "UI_Accessory_Unlock_RiftRank"
   },
   UI_Accessory_Unlock_Shop = {
     ContentEN = "Available at Shop",
@@ -184290,7 +191655,7 @@ Lynn's Headpiece
     ContentJP = "バトルスキル調整",
     ContentKR = "전투 스킬",
     ContentTC = "戰技調整",
-    TextMapContent = "战技调整",
+    TextMapContent = "战技",
     TextMapId = "UI_AimPlan_KeyCombatSkill"
   },
   UI_AimPlan_KeyFire = {
@@ -184308,7 +191673,7 @@ Lynn's Headpiece
     ContentJP = "射撃調整",
     ContentKR = "사격",
     ContentTC = "射擊調整",
-    TextMapContent = "射击调整",
+    TextMapContent = "射击",
     TextMapId = "UI_AimPlan_KeyFireChanged"
   },
   UI_AimPlan_KeyMelee = {
@@ -184326,7 +191691,7 @@ Lynn's Headpiece
     ContentJP = "近接調整",
     ContentKR = "근접",
     ContentTC = "近戰調整",
-    TextMapContent = "近战调整",
+    TextMapContent = "近战",
     TextMapId = "UI_AimPlan_KeyMeleeChanged"
   },
   UI_AimPlan_KeyUltimateSkill = {
@@ -184335,7 +191700,7 @@ Lynn's Headpiece
     ContentJP = "必殺技調整",
     ContentKR = "종결 스킬",
     ContentTC = "終結技調整",
-    TextMapContent = "终结技调整",
+    TextMapContent = "终结技",
     TextMapId = "UI_AimPlan_KeyUltimateSkill"
   },
   UI_AimPlan_NormalPlan_Desc1 = {
@@ -188550,7 +195915,7 @@ Lynn's Headpiece
     TextMapId = "UI_AutoChess_ExtraBuffDesc_30"
   },
   UI_AutoChess_ExtraBuffDesc_31 = {
-    ContentEN = "<Title>Buff Effect:</> All Mechapuppets take a percentage of their Max Shield as Water DMG each second.",
+    ContentEN = "<Title>Buff Effect:</> All Mechapuppets take a percentage of their Max Shield as Hydro DMG each second.",
     ContentFR = "<Title>Effet du trait :</> Toutes les méchapoupées subissent chaque seconde des Dégâts Hydro équivalents à un certain pourcentage de leur Bouclier max.",
     ContentJP = "<Title>タグ効果:</> すべてのからくり人形は毎秒最大シールドの一定割合に相当する水属性ダメージを受ける。",
     ContentKR = "<Title>옵션 효과:</> 모든 기계 꼭두각시가 매초 최대 실드의 일정 비율만큼 물 속성 대미지를 입는다.",
@@ -190039,12 +197404,12 @@ Lynn's Headpiece
     TextMapId = "UI_Auto_Round_Tips"
   },
   UI_Auto_Round_Tips_NotEndless = {
-    ContentEN = "In single-player mode, Auto-Continue can be enabled for Commission: ∞.\nWhile Auto-Continue is active:\n1. Continue is automatically selected during voting.\n2. Whenever possible, the previously selected Commission Manual or Secret Letter will be used at the start of each round. If the selection is changed during a round, the new selection will take effect from the next round onward.\n3. For Secret Letter rewards, the first option is selected by default. If the selection is changed before the timer ends, the new selection will apply to that round.",
-    ContentFR = "Les Missions ∞ peuvent activer l’enchaînement automatique, uniquement en jeu solo.\nPendant l’enchaînement automatique :\n1) Lors des phases de vote, l’option « Continuer » est sélectionnée automatiquement. \n2) Le Carnet de mission ou le Mandat scellé sélectionné au début est utilisé en priorité. Toute modification manuelle prendra effet à la manche suivante. \n3) Pour les récompenses de Mandat scellé, la première option est sélectionnée par défaut. Toute modification effectuée avant la fin du décompte s’applique à la manche en cours.",
-    ContentJP = "∞タイプの依頼では自動周回機能を有効化でき、ソロプレイ時のみ有効です。\n 自動周回中のルールは以下のとおりです：\n 1.投票時は自動で「続行」を選択します\n 2.可能な限り、依頼開始時に選んだ依頼手帳・依頼密書を使用します。依頼途中で手動変更した場合、以降の周回は手動変更後の選択が優先されます\n 3.密書報酬は常に1つ目の報酬を選択します。カウントダウン終了前に手動で変更した場合、手動変更後の報酬が優先されます【準備中】",
-    ContentKR = "무한 유형의 의뢰는 자동 라운드 기능을 활성화할 수 있으며, 1인 모드에서만 적용됩니다.\n자동 라운드는 다음 규칙에 따라 진행됩니다.\n1. 투표 시 자동으로 '계속하기'를 선택합니다.\n2. 의뢰 진입 시 선택한 의뢰 수첩/의뢰 편지를 우선적으로 사용하며, 의뢰 중 수동으로 아이템을 변경할 경우, 이후 라운드는 수동으로 변경한 아이템을 소모합니다.\n3. 의뢰 편지 보상은 첫 번째 보상을 기본으로 선택하며, 카운트다운 종료 전에 수동으로 변경할 경우, 수동으로 변경한 보상을 획득합니다.(준비 중)",
-    ContentTC = "無盡類型委託可啟用自動輪次功能，且僅在單機遊玩時生效。\n自動輪次生效期間的具體規則如下：\n1.在投票時會自動選擇繼續\n2.儘可能使用進入委託時選擇的委託手冊/委託密函，委託中途手動更改後，後續輪次以手動更改的選擇為準\n3.密函獎勵始終會選擇第一個獎勵，倒計時結束前手動更改後，以手動更改的獎勵為準",
-    TextMapContent = "无尽类型委托和部分非无尽类型委托可启用自动轮次功能，且仅在单机游玩时生效。\n自动轮次生效期间的具体规则如下：\n1.在投票时会自动选择继续\n2.尽可能使用进入委托时选择的委托手册/委托密函，委托中途手动更改后，后续轮次以手动更改的选择为准\n3.密函奖励始终会选择第一个奖励，倒计时结束前手动更改后，以手动更改的奖励为准（待包装）",
+    ContentEN = "In single-player mode, Auto-Continue can be enabled for Commission: ∞ and certain other commissions.\nWhile Auto-Continue is active:\n1. Continue is automatically selected during voting.\n2. Whenever possible, the previously selected Commission Manual or Secret Letter will be used at the start of each round. If the selection is changed during a round, the new selection will take effect from the next round onward.\n3. For Secret Letter rewards, the first reward option is selected by default. If the selection is changed before the timer ends, the new selection will apply to that round.",
+    ContentFR = "Les Missions ∞ et certaines missions non ∞ peuvent activer l’enchaînement automatique, uniquement en jeu solo.\nPendant l’enchaînement automatique :\n1) Lors des phases de vote, l’option « Continuer » est sélectionnée automatiquement. \n2) Le Carnet de mission ou le Mandat scellé sélectionné au début est utilisé en priorité. Toute modification manuelle prendra effet à la manche suivante. \n3) Pour les récompenses de Mandat scellé, la première option est sélectionnée par défaut. Toute modification effectuée avant la fin du décompte s’applique à la manche en cours.",
+    ContentJP = "∞（無限）タイプの依頼と一部の非∞（無限）タイプの依頼では、自動周回機能を有効にできます。この機能はソロプレイ時のみ有効です。\n 自動周回中は、以下のルールが適用されます。\n 1.投票時に自動で「続行」を選択します。\n 2.依頼開始時に選択した依頼手帳/依頼密書を可能な限り使用します。依頼の途中で手動で変更した場合、以降のラウンドでは変更後の選択が適用されます。\n 3.密書報酬は常に1つ目の報酬が選択されます。カウントダウン終了前に手動で変更した場合は、変更後の報酬が適用されます。",
+    ContentKR = "무한 유형 의뢰와 일부 기타 유형의 의뢰는 자동 라운드 기능을 활성화할 수 있으며, 1인 모드에서만 적용됩니다.\n자동 라운드는 다음 규칙에 따라 진행됩니다.\n1. 투표 시 자동으로 '계속하기'를 선택합니다.\n2. 의뢰 진입 시 선택한 의뢰 수첩/의뢰 편지를 우선적으로 사용하며, 의뢰 중 수동으로 아이템을 변경할 경우, 이후 라운드는 수동으로 변경한 아이템을 소모합니다.\n3. 의뢰 편지 보상은 첫 번째 보상을 기본으로 선택하며, 카운트다운 종료 전에 수동으로 변경할 경우, 수동으로 변경한 보상을 획득합니다.",
+    ContentTC = "無盡類型委託和部分非無盡類型委託可啟用自動輪次功能，且僅在單機遊玩時生效。\n自動輪次生效期間的具體規則如下：\n1.在投票時會自動選擇繼續\n2.儘可能使用進入委託時選擇的委託手冊/委託密函，委託中途手動更改後，後續輪次以手動更改的選擇為準\n3.密函獎勵始終會選擇第一個獎勵，倒計時結束前手動更改後，以手動更改的獎勵為準",
+    TextMapContent = "无尽类型委托和部分非无尽类型委托可启用自动轮次功能，且仅在单机游玩时生效。\n自动轮次生效期间的具体规则如下：\n1.在投票时会自动选择继续\n2.尽可能使用进入委托时选择的委托手册/委托密函，委托中途手动更改后，后续轮次以手动更改的选择为准\n3.密函奖励始终会选择第一个奖励，倒计时结束前手动更改后，以手动更改的奖励为准",
     TextMapId = "UI_Auto_Round_Tips_NotEndless"
   },
   UI_Auto_Round_Title = {
@@ -190388,6 +197753,15 @@ Lynn's Headpiece
     ContentTC = "吟遊詩集：深空旋律",
     TextMapContent = "吟游诗集：深空旋律",
     TextMapId = "UI_BPTitle_100013"
+  },
+  UI_BPTitle_100014 = {
+    ContentEN = "Bard's Tome: Song of Bronze",
+    ContentFR = "Ballade du Ménestrel : Harmonie de bronze",
+    ContentJP = "詩歌集：青銅の響き",
+    ContentKR = "음유 시집: 청동의 여운",
+    ContentTC = "吟遊詩集：青銅徽音",
+    TextMapContent = "吟游诗集：青铜徽音",
+    TextMapId = "UI_BPTitle_100014"
   },
   UI_BTN_AGREE = {
     ContentEN = "Accept",
@@ -191207,7 +198581,7 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]],
   },
   UI_Banner_Get_14 = {
     ContentEN = "Source: Resonant Orisons Event",
-    ContentFR = "Disponible via l’événement Cloître des prières",
+    ContentFR = "Disponible via « Cloître des prières »",
     ContentJP = "イベント「祈りの反響」で入手",
     ContentKR = "성음의 회랑 이벤트로 획득",
     ContentTC = "禱音迴廊活動獲取",
@@ -191225,30 +198599,12 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]],
   },
   UI_Banner_Get_16 = {
     ContentEN = "Source: Capriccio of Whimsy",
-    ContentFR = "Disponible via l’événement Rhapsodie fantasque",
+    ContentFR = "Disponible via « Rhapsodie fantasque »",
     ContentJP = "「幻想曲」イベントで獲得",
     ContentKR = "기이한 악장 이벤트로 획득",
     ContentTC = "奇想樂章活動獲取",
     TextMapContent = "奇想乐章活动获取",
     TextMapId = "UI_Banner_Get_16"
-  },
-  UI_Banner_Get_17_1 = {
-    ContentEN = "Source: Atelier of Candy Dreams",
-    ContentFR = "Disponible via l’événement Fabrique de rêves sucrés",
-    ContentJP = "イベント「お菓子の夢工場」で獲得",
-    ContentKR = "캔디 드림팩토리 이벤트로 획득",
-    ContentTC = "糖果夢工廠活動獲取",
-    TextMapContent = "糖果梦工厂活动获取",
-    TextMapId = "UI_Banner_Get_17_1"
-  },
-  UI_Banner_Get_17_2 = {
-    ContentEN = "Source: Fading Echoes Adrift",
-    ContentFR = "Disponible via l’événement Nocturnes du Fleuve de l’Oubli",
-    ContentJP = "イベント「三途川の夜話」で獲得",
-    ContentKR = "한밤의 망각의 강 이벤트로 획득",
-    ContentTC = "忘川夜話活動獲取",
-    TextMapContent = "忘川夜话活动获取",
-    TextMapId = "UI_Banner_Get_17_2"
   },
   UI_Banner_MonthlyCard = {
     ContentEN = "Monthly Order",
@@ -192671,6 +200027,15 @@ Please go to the [Cosmetics] screen to purchase the Skin Selection Chest.]],
     TextMapContent = "海伯利亚帝国",
     TextMapId = "UI_CHAR_BIRTH_3202"
   },
+  UI_CHAR_BIRTH_3203 = {
+    ContentEN = "Hyperborean Empire",
+    ContentFR = "Empire Hyperboréen",
+    ContentJP = "ヒュペリア帝国",
+    ContentKR = "휘페르보레아 제국",
+    ContentTC = "海伯利亞帝國",
+    TextMapContent = "海伯利亚帝国",
+    TextMapId = "UI_CHAR_BIRTH_3203"
+  },
   UI_CHAR_BIRTH_3301 = {
     ContentEN = "Hyperborean Empire",
     ContentFR = "Empire Hyperboréen",
@@ -193535,8 +200900,8 @@ Now and then, when she opens that drawer, Flora catches sight of the key. It lie
     ContentFR = "Lisbell fit un jour trembler tout Élysium d’une nouvelle retentissante : à douze ans, elle avait tiré Samaël, l’épée sacrée restée si longtemps sans maître. Comme une huître livrant sa perle, comme du sable révélant l’or, Lisbell cessa d’être une simple demoiselle noble : elle obtenait le droit d’accéder aux Sept Vertus. Elle tiendrait l’autorité entre ses mains, et se dresserait au sommet de cet antique royaume divin.\n\nPour les adultes qui l’entouraient, pourtant, rien là de si surprenant. La couronne de Résilience circulait depuis des générations au sein de la maison ancienne et prestigieuse des Evangelinos ; tôt ou tard, elle reviendrait à Lisbell, unique héritière. Mais Lisbell, trop jeune, ne comprenait pas encore. Le lendemain du jour où elle tira l’épée, elle s’assit comme d’habitude à table, les yeux lourds de sommeil, tapotant le rebord de son bol avec sa cuillère. Elle avait les caprices ordinaires d’une enfant : elle n’aimait ni le quinoa, ni les tourtes à la viande, ni l’esturgeon, ni le brochet. Pourtant, pour sa santé, le vieux majordome persistait à déposer ces plats dans son assiette.\n\nElle ne pouvait pas se fâcher contre lui ; alors, par ce petit geste contraire à l’étiquette — la porcelaine heurtée d’un tintement boudeur — elle faisait entendre son mécontentement. Décidément, ce matin n’était pas heureux... Elle força tout de même son petit-déjeuner, puis, selon les consignes de ses parents, vint l’inévitable temps de lecture. Sur la pointe des pieds, elle tira d’une bibliothèque haute comme quatre fois elle un paquet de journaux : <I>La Cloche Matinale de la Tour Sacrée</> — une nouveauté venue du nord, et, au moins, une lecture moins somnifère que les ouvrages habituels. Lisbell, se frottant les yeux, déplia le journal : si petite sur sa chaise que ses pieds pendaient dans le vide, elle ouvrait une feuille presque aussi large que l’envergure de ses bras.\n\nElle s’échina à étendre ce papier jauni et ennuyeux. <I>Frouf</>... et soudain, elle tomba nez à nez avec elle-même.\n\n« Hein — ?! » Un cri énorme, confus, indigne d’une jeune demoiselle, jaillit de sa gorge. Il lui fallut un instant pour accepter la nouvelle ; puis bientôt, sa voix résonna dans tout le manoir : « Monsieur le majordome ! Monsieur le majordome ! Pourquoi je suis dans le journal ?! » Elle courut à travers la maison, tirant maladroitement un coin de la feuille froissée. Elle ne comprenait pas encore ce qui se passait... mais le vieil homme à la barbe toute-puissante, lui, saurait forcément.\n\nOr le majordome, lui, n’avait presque pas dormi.\n\nServiteur fidèle de la maison Evangelinos, fils d’Élysium, il le savait : cette enfant favorisée par les dieux n’était autre que Résilience, dont le siège restait vacant depuis si longtemps. Il pria les Neuf Dieux pour que le temps recule, pour qu’il puisse retenir sa jeune maîtresse lancée comme un cheval sans bride — au moins... au moins quelques années de plus, ce n’était pas trop demander. Si les dieux, si le maître de maison, voulaient qu’elle devienne une Vertu, pourquoi ne pas se montrer plus indulgents, plus patients ? Pourquoi ne pas attendre qu’elle ait vécu toute son enfance... qu’elle apprenne peu à peu le sens des choses... qu’elle sache ranger sa perplexité, étouffer son insatisfaction... qu’elle oublie cette compassion trop vaste, cette pitié sans refuge... et qu’elle apprenne enfin à accepter, à endurer le destin que les Neuf assignent à chacun.\n\nLes pas et les appels de Lisbell se rapprochaient. Le vieux majordome le savait : la porte du salon s’ouvrirait d’un instant à l’autre.\n\nIl venait à peine de raccompagner l’émissaire du Patriarche. Entre ses mains reposaient désormais la couronne de fleurs d’or offerte par l’Église et l’édit ordonnant à Lisbell de se présenter en audience. Si légers qu’ils fussent, ces objets pesaient pour lui comme du plomb ; il n’osait imaginer déposer un fardeau si lourd sur des épaules si frêles.\n\nAh... les pas de la petite demoiselle restaient, comme toujours, légers — privilège de ceux qui ne portent encore rien. Il écouta, jusqu’à ce que Lisbell pousse la porte, le journal tout froissé à la main, et lui demande avec des yeux ronds : « Monsieur le majordome... c’est quoi, ce que vous tenez ? »\n\nEt à cet instant, il sut : la légèreté de sa jeune maîtresse venait de s’achever.",
     ContentJP = "リズベルにはエリュシオン中を騒がせた出来事がある。十二歳の細い腕で、主なき聖剣サマエルを引き抜いてしまったのだ。——貝の奥から珠がこぼれ、砂利の中から金が見つかるように、彼女はもはや「ただの令嬢」ではない。「セブンヴァーチェス」たりうる資格を得て、この古い神の国の頂に立つことになる。\n \n とはいえ周りの大人たちは、さほど驚かなかった。「ペイシェンス（忍耐）」の冠は、古く栄えあるエヴァンジェリノス家に長く受け継がれてきたもの。遅かれ早かれ、唯一の継承者であるリズベルに戻ってくるはず——そう信じていたからだ。だが幼いリズベルには、そんな筋書きはまだ分からない。剣を抜いた翌朝も、彼女はいつも通り食卓に座り、眠たげな目でスプーンを器の縁にコツコツ当てていた。彼女にも食べ物に少しばかり好き嫌いがあり、キヌアもミートパイも、チョウザメもカマスも苦手だ。けれど老執事は健康のためと、いつも頑固に皿へ盛りつける。\n \n リズベルは怒ることもできず、礼に外れた仕草でしか不満を示せない。あいにく今日は、朝から機嫌のいい日ではなかった。どうにか朝食を詰め込み、両親の決め事どおり、食後はお決まりの読書の時間。背伸びをして、自分の背丈の四倍はある書棚から新聞の束を引き抜く。『聖塔の朝鐘』——北の国から入ってきた近ごろの新風で、ほかの本よりは眠気を誘わないため、彼女は気に入っている。リズベルは目をこすりながら新聞を広げた。小柄な身体では椅子に座っても足が宙に浮き、広げた新聞は両腕いっぱいの大きさだ。\n \n パサリ、と開いた次の瞬間——紙面の向こうから、彼女自身が彼女を見返していた。\n \n 「え——!?」思わず令嬢らしからぬ大声が出る。状況をのみ込むのに少し時間がかかったが、やがてリズベルは屋敷中に響き渡る声で叫ぶ。「おじい！ おじい！ わたし、新聞に載ってるの!?」しわくちゃになった紙面の端を握りしめ、屋敷の廊下を駆けだす。何が起きているのか詳しくは分からない。けれど、万能の老執事なら答えをくれる——彼女はそう確信する。\n \n そのころ老執事は、ほとんど眠っていなかった。\n \n エリュシオンの民であり、エヴァンジェリノス家に尽くす忠実な使用人として、新聞に載った「神に愛された子」こそ、久しく空いていたペイシェンスの位に相違ないと悟っていたからだ。老執事は九柱の神に祈った。どうか時よ戻れ、と。どうか、あのとき駆け出すお嬢さまを引きとめられていたなら——せめて、あと数年だけ猶予を、と。神様でもご主人様でもよい。お嬢さまを「セブンヴァーチェス」に望むというのなら、なぜもっと待ってはくれないのか。子供時代を子供らしく過ごし、物事の理を少しずつ知り、理不尽への戸惑いや、過剰的な同情と慈悲の心を捨てて、九柱の神が人々に授ける運命を受け入れるまで——。\n \n やがて近づいてくる軽やかな足音に、執事は耳を澄ませた。\n \n つい先ほど、彼は総主教の使者を見送り、礼賛会から賜った黄金の花冠と、リズベルを謁見へ召す勅命書を手にしていた。薄いはずのそれらが、今の彼にとって何千キロのように重い。小さなリズベルに、この重みを渡さねばならぬのか——そう思うと、彼の胸が痛んだ。\n \n あの歩みは、いつものように軽い——まだ何も背負ってないからだ。扉が開き、しわだらけの新聞をつまんだお嬢さまが顔を出す。「おじい、その手に持っているものは——なに？」\n \n その瞬間、執事は知った。いまここで、お嬢さまの「軽さ」に幕が降りることを。",
     ContentKR = "리사벨은 엘리시안 전체를 떠들썩하게 한 사건을 일으켰다. 고작 열두 살의 나이로 주인 없는 성검 사마엘을 뽑아낸 것이다. 조개가 진주를 토해내고 모래에서 황금이 나오듯, 리사벨은 평범한 귀족 영애의 신분을 넘어, '세븐 버튜스'가 될 자격을 얻었다. 이제 곧 권력을 손에 쥐고 이 오래된 나라의 꼭대기에 서게 될 것이었다.\n \n리사벨 주변 사람들에게 이는 놀랄 일도 아니었다. '인내'의 관은 유구한 영광의 에반젤리노스 가문에 오랫동안 전해져 내려왔고, 곧 유일한 후계자인 리사벨의 차지가 될 터였다. 그러나 어린 리사벨은 이를 전혀 알지 못했다. 성검을 뽑아 올린 다음 날, 그녀는 평소처럼 식탁에 앉아 졸린 눈으로 그릇에 숟가락을 톡톡 두드리고 있었다. 여느 아이들이들처럼 그녀는 편식이 심해서, 퀴노아, 캐비어, 꼬치고기를 싫어했다. 그러나 늙은 집사는 그녀의 건강을 생각해 기어코 이 모든 걸 접시에 담았다.\n \n리사벨은 집사에게 화를 낼 수 없어, 예의범절에 어긋난 행동으로나마 자신의 불쾌함을 표시했다. 오늘은 확실히 즐거운 아침은 아니었다... 그녀는 아침 식사를 억지로 뱃속에 구겨 넣었다. 부모님의 엄격한 분부에 따라, 식사 후에는 읽기 시간이 기다리고 있었다. 그녀는 발끝을 세워 자기 키의 네 배는 될 듯한 책장에서 신문 한 부를 빼냈다. 〈성탑의 새벽종〉, 바로 최근 북쪽 나라에서 온 신문으로, 리사벨에겐 그나마 덜 졸린 읽을거리였다. 그녀는 눈을 비비며 신문을 펼쳤다. 작은 체구 때문에 바닥에 닿지 않는 발이, 의자 위에서 흔들거렸다. 펼쳐진 신문은 거의 그녀의 양팔만큼 길었다.\n \n그녀는 누렇게 바랜 재미 없는 종이를 가까스로 펼쳤다. 차르륵 소리와 함께, 눈앞에 자신의 얼굴이 나타났다.\n \n\"어어——?!\" 그녀는 놀라, 자신도 모르게 영애답지 않은 큰 소리를 냈다. 이 상황을 이해하는 데 약간의 시간이 필요했다. 곧, 온 저택이 들썩일 만큼 커다란 고함이 이어졌다. \"집사 할아버지! 집사 할아버지! 제가 왜 신문에 나와요?!\" 그녀는 정말로 깜짝 놀라서, 신문 한쪽을 질질 끌며 저택 안을 달렸다. 무슨 일이 일어난 건지는 알 수 없지만, 뭐든 척척 해결하는 수염 할배라면 분명히 답을 줄 터였다.\n \n한편 집사는 지난밤을 거의 뜬눈으로 지새웠다.\n \n엘리시안의 백성이자 에반젤리노스 가문의 충직한 하인으로서, 그는 신의 선택을 받은 이 소녀가 분명히 오랫동안 비어 있던 '인내' 나리가 될 것임을 굳게 믿었다. 다만 아홉 신께 시간을 되돌려 달라고 빌고 싶었다. 몇 년, 단 몇 년만이라도 좋으니, 자신이 이 고삐 풀린 망아지 같은 아가씨를 붙잡을 수 있도록 말이다. 신이든, 가주든, 만약 이 어린 아가씨가 꼭 '세븐 버튜스'가 되어야 한다면, 조금만 너그럽게 기다려줄 수도 있지 않은가. 적어도 아가씨가 온전한 어린 시절을 보내며 조금씩 철이 들고, 세상에 대한 당황과 불만을 억누르는 법과, 갈 데 없는 동정과 자비를 잊는 법을 배울 때까지, 그리하여 아홉 신이 모두에게 내린 운명을 받아들이고 인내하는 법을 배울 때까지 말이다.\n \n리사벨의 고함과 발소리가 점점 가까워지자, 늙은 집사는 곧 어린 주인이 응접실 문을 열고 들어올 것을 직감했다.\n \n막 총대주교의 사자를 배웅한 그의 손에는 교회에서 하사한 황금 화관과 리사벨의 소환 칙령이 들려 있었다. 종잇장의 무게는 천근처럼 무거웠다. 이 무거운 짐을 어린 리사벨에게 넘겨줘야 한다는 것이, 그는 상상조차 되지 않았다.\n \n아, 어린 아가씨의 발걸음은 여전히 가벼웠다. 그건 짐을 지지 않은 자의 특권이었다. 그는 가만히 발소리에 귀를 기울였다. 리사벨이 마침내 문을 열고, 구깃구깃한 신문을 쥔 채 물었다.\n \n\"집사 할아버지, 손에 들고 계신 게 뭐예요?\"\n \n그랬다. 바로 이 순간, 아가씨의 가벼운 발걸음은 끝난 것이다.",
-    ContentTC = "莉茲貝爾鬧出過一項轟動整個艾利西安的大新聞 —— 她年僅十二歲便拔出了無主聖劍薩麥爾。就像蚌殼吐出珍珠，砂石中淘出黃金，莉茲貝爾不再是一位普通的貴族小姐，她擁有了成為「七美德」的資格。她將執起權柄，站在這個古老的神之國度的巔峰。\n\n在莉茲貝爾身邊的大人们看來，這並不是值得稀奇的事。「堅忍」的冠冕早已在埃萬傑利諾斯這一古老而榮耀的家族手中流傳多年，或早或遲，它都將歸於莉茲貝爾這個唯一的繼承人。但年幼的莉茲貝爾尚不理解這一切。在她拔出聖劍的第二天，她照常坐在餐桌前，睡眼惺忪地用勺子敲著碗沿。她有一些小孩子常見的挑食，她不喜歡吃藜麥，不喜歡吃肉餡餅，不喜歡鱘魚和梭子魚。但是老管家為了她的身體健康，還是會固執地將這些放進她的碗盤。\n\n她沒辦法對他發火，只能用這樣違反禮儀的舉動表示自己的不開心。今天實在不是一個愉快的早晨…… 她硬是塞完了一頓早餐，根據父母的囑托，飯後是雷打不動的閱讀時間。她踮起腳尖，從四個她那麼高的書櫃中抽出一疊報紙，《聖塔的晨鐘》—— 這是近些年來自北方國度的新鮮物件，也是相對不那麼令她昏昏欲睡的讀物。莉茲貝爾揉著眼睛打開報紙 —— 她身材嬌小，坐在椅子上雙腳不著地地搖晃，打開的報紙幾乎和她的臂展一樣長。\n\n小女孩費勁兒地展開這些發黃無趣的紙張，「嘩」的一聲 —— 她和自己打了個照面。\n\n「啊 ——？！」她發出了大聲的，困惑的，非常不符合大小姐身份的巨大聲音，她花了一點時間接受這個消息，很快，整個宅邸幾乎都能聽到她的喊聲：「管家爺爺！管家爺爺！我怎麼上報紙了？！」她結結實實大吃一驚，拖著報紙的一角在宅邸裡奔跑，她還不太理解具體發生了什麼，但萬能的鬍子老頭一定會給她答案。\n\n而管家幾乎徹夜未眠。\n\n作為艾利西安的子民，埃萬傑利諾斯家族忠誠的僕人，他相信，報紙上這被神明所青睞的少女必是空懸已久的「堅忍」大人無疑。他向著九神祈禱，希望時光倒流，希望他能拉住脫缰而出的小小姐，至少…… 至少再晚幾年也不遲呀？神明也好，家主也好，如果他們希望小小姐必將成為「七美德」，為何不能更加寬容，更加耐心，至少等到她度過完整的童年，等到她漸漸明白事理，等到她學會收斂對世道的困惑與不滿，等到她忘記那無處安放的同情與慈悲…… 學會接受與忍耐九神賜予每個人的命運。\n\n莉茲貝爾的喊叫與腳步聲越來越近，老管家心知肚明，小主人很快就會推開會客室的大門。\n\n他剛剛送走牧首的使者，此刻正捧著傳頌會所賜予的黃金花冠與召喚莉茲貝爾前往覲見的敕令。簡薄的重量對他來說重逾千斤，他難以想象自己要將這些重擔交給小小的莉茲貝爾。\n\n啊，小小姐的步伐一如既往地輕快，那是身無負累者的特權，他側耳聆聽著，直到莉茲貝爾推開大門，捏著皺皺巴巴的報紙問他：「管家爺爺，你拿的是什麼呀？」\n\n他知道，從現在起，屬於小小姐的輕快結束了。",
-    TextMapContent = "莉兹贝尔闹出过一项轰动整个艾利西安的大新闻——她年仅十二岁便拔出了无主圣剑萨麦尔。就像蚌壳吐出珍珠，砂石中淘出黄金，莉兹贝尔不再是一位普通的贵族小姐，她拥有了成为“七美德”的资格。她将执起权柄，站在这个古老的神之国度的顶峰。\n\n在莉兹贝尔身边的大人们看来，这并不是值得稀奇的事。“坚忍”的冠冕早已在埃万杰利诺斯这一古老而荣耀的家族手中流传多年，或早或迟，它都将归于莉兹贝尔这个唯一的继承人。但年幼的莉兹贝尔尚不理解这一切。在她拔出圣剑的第二天，她照常坐在餐桌前，睡眼惺忪地用勺子瞧着碗沿。她有一些小孩子常见的挑食，她不喜欢吃藜麦，不喜欢吃肉馅饼，不喜欢鲟鱼和梭子鱼。但是老管家为了她的身体健康，还是会固执地将这些放进她的碗盘。\n\n她没办法对他发火，只能用这样违反礼仪的举动表示自己的不开心。今天实在不是一个愉快的早晨……她硬是塞完了一顿早餐，根据父母的嘱托，饭后是雷打不动的阅读时间。她踮起脚尖，从四个她那么高的的书柜中抽出一叠报纸，《圣塔的晨钟》——这是近些年来自北方国度的新鲜物件，也是相对不那么令她昏昏欲睡的读物。莉兹贝尔揉着眼睛打开报纸——她身材娇小，坐在椅子上双脚不着地地摇晃，打开的报纸几乎和她的臂展一样长。\n\n小女孩费劲儿地展开这些发黄无趣的纸张，“哗”的一声——她和自己打了个照面。\n\n“啊——？！”她发出了大声的，困惑的，非常不符合大小姐身份的巨大声音，她花了一点时间接受这个消息，很快，整个宅邸几乎都能听到她的喊声：“管家爷爷！管家爷爷！我怎么上报纸了？！”她结结实实大吃一惊，拖着报纸的一角在宅邸里奔跑，她还不太理解具体发生了什么，但万能的胡子老头一定会给她答案。\n\n而管家几乎彻夜未眠。\n\n作为艾利西安的子民，埃万杰利诺斯家族忠诚的仆人，他相信，报纸上这被神明所青睐的少女必是空悬已久的“坚忍”大人无疑。他向着九神祈祷，希望时光倒流，希望他能拉住脱缰而出的小小姐，至少……至少再晚几年也不迟呀？神明也好，家主也好，如果他们希望小小姐必将成为“七美德”，为何不能更加宽容，更加耐心，至少等到她度过完整的童年，等到她渐渐明白事理，等到她学会收敛对世道的困惑与不满，等到她忘记那无处安放的同情与慈悲……学会接受与忍耐九神赐予每个人的命运。\n\n莉兹贝尔的喊叫与脚步声越来越近，老管家心知肚明，小主人很快就会推开会客室的大门。\n\n他刚刚送走牧首的使者，此刻正捧着传颂会所赐予的黄金花冠与召唤莉兹贝尔前往觐见的敕令。简薄的重量对他来说重逾千斤，他难以想象自己要将这些重担交给小小的莉兹贝尔。\n\n啊，小小姐的步伐一如既往地轻快，那是身无负累者的特权，他侧耳聆听着，直到莉兹贝尔推开大门，捏着皱皱巴巴的报纸问他：“管家爷爷，你拿的是什么呀？”\n\n他知道，从现在起，属于小小姐的轻快结束了。",
+    ContentTC = "莉茲貝爾鬧出過一項轟動整個艾利西安的大新聞 —— 她年僅十二歲便拔出了無主聖劍薩麥爾。就像蚌殼吐出珍珠，砂石中淘出黃金，莉茲貝爾不再是一位普通的貴族小姐，她擁有了成為「七美德」的資格。她將執起權柄，站在這個古老的神之國度的巔峰。\n\n在莉茲貝爾身邊的大人們看來，這並不是值得稀奇的事。「堅忍」的冠冕早已在埃萬傑利諾斯這一古老而榮耀的家族手中流傳多年，或早或遲，它都將歸於莉茲貝爾這個唯一的繼承人。但年幼的莉茲貝爾尚不理解這一切。在她拔出聖劍的第二天，她照常坐在餐桌前，睡眼惺忪地用勺子敲著碗沿。她有一些小孩子常見的挑食，她不喜歡吃藜麥，不喜歡吃肉餡餅，不喜歡鱘魚和梭子魚。但是老管家為了她的身體健康，還是會固執地將這些放進她的碗盤。\n\n她沒辦法對他發火，只能用這樣違反禮儀的舉動表示自己的不開心。今天實在不是一個愉快的早晨…… 她硬是塞完了一頓早餐，根據父母的囑托，飯後是雷打不動的閱讀時間。她踮起腳尖，從四個她那麼高的書櫃中抽出一疊報紙，《聖塔的晨鐘》—— 這是近些年來自北方國度的新鮮物件，也是相對不那麼令她昏昏欲睡的讀物。莉茲貝爾揉著眼睛打開報紙 —— 她身材嬌小，坐在椅子上雙腳不著地地搖晃，打開的報紙幾乎和她的臂展一樣長。\n\n小女孩費勁兒地展開這些發黃無趣的紙張，「嘩」的一聲 —— 她和自己打了個照面。\n\n「啊 ——？！」她發出了大聲的，困惑的，非常不符合大小姐身份的巨大聲音，她花了一點時間接受這個消息，很快，整個宅邸幾乎都能聽到她的喊聲：「管家爺爺！管家爺爺！我怎麼上報紙了？！」她結結實實大吃一驚，拖著報紙的一角在宅邸裡奔跑，她還不太理解具體發生了什麼，但萬能的鬍子老頭一定會給她答案。\n\n而管家幾乎徹夜未眠。\n\n作為艾利西安的子民，埃萬傑利諾斯家族忠誠的僕人，他相信，報紙上這被神明所青睞的少女必是空懸已久的「堅忍」大人無疑。他向著九神祈禱，希望時光倒流，希望他能拉住脫韁而出的小小姐，至少…… 至少再晚幾年也不遲呀？神明也好，家主也好，如果他們希望小小姐必將成為「七美德」，為何不能更加寬容，更加耐心，至少等到她度過完整的童年，等到她漸漸明白事理，等到她學會收斂對世道的困惑與不滿，等到她忘記那無處安放的同情與慈悲…… 學會接受與忍耐九神賜予每個人的命運。\n\n莉茲貝爾的喊叫與腳步聲越來越近，老管家心知肚明，小主人很快就會推開會客室的大門。\n\n他剛剛送走牧首的使者，此刻正捧著傳頌會所賜予的黃金花冠與召喚莉茲貝爾前往覲見的敕令。簡薄的重量對他來說重逾千斤，他難以想象自己要將這些重擔交給小小的莉茲貝爾。\n\n啊，小小姐的步伐一如既往地輕快，那是身無負累者的特權，他側耳聆聽著，直到莉茲貝爾推開大門，捏著皺皺巴巴的報紙問他：「管家爺爺，你拿的是什麼呀？」\n\n他知道，從現在起，屬於小小姐的輕快結束了。",
+    TextMapContent = "莉兹贝尔闹出过一项轰动整个艾利西安的大新闻——她年仅十二岁便拔出了无主圣剑萨麦尔。就像蚌壳吐出珍珠，砂石中淘出黄金，莉兹贝尔不再是一位普通的贵族小姐，她拥有了成为“七美德”的资格。她将执起权柄，站在这个古老的神之国度的顶峰。\n\n在莉兹贝尔身边的大人们看来，这并不是值得稀奇的事。“坚忍”的冠冕早已在埃万杰利诺斯这一古老而荣耀的家族手中流传多年，或早或迟，它都将归于莉兹贝尔这个唯一的继承人。但年幼的莉兹贝尔尚不理解这一切。在她拔出圣剑的第二天，她照常坐在餐桌前，睡眼惺忪地用勺子敲着碗沿。她有一些小孩子常见的挑食，她不喜欢吃藜麦，不喜欢吃肉馅饼，不喜欢鲟鱼和梭子鱼。但是老管家为了她的身体健康，还是会固执地将这些放进她的碗盘。\n\n她没办法对他发火，只能用这样违反礼仪的举动表示自己的不开心。今天实在不是一个愉快的早晨……她硬是塞完了一顿早餐，根据父母的嘱托，饭后是雷打不动的阅读时间。她踮起脚尖，从四个她那么高的的书柜中抽出一叠报纸，《圣塔的晨钟》——这是近些年来自北方国度的新鲜物件，也是相对不那么令她昏昏欲睡的读物。莉兹贝尔揉着眼睛打开报纸——她身材娇小，坐在椅子上双脚不着地地摇晃，打开的报纸几乎和她的臂展一样长。\n\n小女孩费劲儿地展开这些发黄无趣的纸张，“哗”的一声——她和自己打了个照面。\n\n“啊——？！”她发出了大声的，困惑的，非常不符合大小姐身份的巨大声音，她花了一点时间接受这个消息，很快，整个宅邸几乎都能听到她的喊声：“管家爷爷！管家爷爷！我怎么上报纸了？！”她结结实实大吃一惊，拖着报纸的一角在宅邸里奔跑，她还不太理解具体发生了什么，但万能的胡子老头一定会给她答案。\n\n而管家几乎彻夜未眠。\n\n作为艾利西安的子民，埃万杰利诺斯家族忠诚的仆人，他相信，报纸上这被神明所青睐的少女必是空悬已久的“坚忍”大人无疑。他向着九神祈祷，希望时光倒流，希望他能拉住脱缰而出的小小姐，至少……至少再晚几年也不迟呀？神明也好，家主也好，如果他们希望小小姐必将成为“七美德”，为何不能更加宽容，更加耐心，至少等到她度过完整的童年，等到她渐渐明白事理，等到她学会收敛对世道的困惑与不满，等到她忘记那无处安放的同情与慈悲……学会接受与忍耐九神赐予每个人的命运。\n\n莉兹贝尔的喊叫与脚步声越来越近，老管家心知肚明，小主人很快就会推开会客室的大门。\n\n他刚刚送走牧首的使者，此刻正捧着传颂会所赐予的黄金花冠与召唤莉兹贝尔前往觐见的敕令。简薄的重量对他来说重逾千斤，他难以想象自己要将这些重担交给小小的莉兹贝尔。\n\n啊，小小姐的步伐一如既往地轻快，那是身无负累者的特权，他侧耳聆听着，直到莉兹贝尔推开大门，捏着皱皱巴巴的报纸问他：“管家爷爷，你拿的是什么呀？”\n\n他知道，从现在起，属于小小姐的轻快结束了。",
     TextMapId = "UI_CHAR_DATA_TEXT_15010401"
   },
   UI_CHAR_DATA_TEXT_15010402 = {
@@ -196318,6 +203683,207 @@ The wind eased. The snow softened, wrapping them up, as if ushering them back to
     TextMapContent = "冰湖城的长夜冻得人发颤，耳朵被凛冽的风割得通红，嘴角因为僵硬而无法发出准确的音节，吸入的每一口气都凉得让人头昏脑胀，小卡米拉快坚持不下去了。\n只要母亲少喝一些酒，或许母女两人就有厚外套穿，或许卡米拉就能少被打骂几次，或许就不会赊账过活，不会发愁下一餐究竟如何解决。\n只是不喝酒就可以吗？小卡米拉苦笑着，酒只是她们不幸的一部分，一切的根源在于母亲无法解决的痛苦，就像此时此刻母亲宿醉的身躯一样，压得卡米拉喘不过气，也只能咬牙扶着她回家。寒风越刮越大了，用力扶住母亲的手指，已经僵硬得无法活动，挂在手上的提酒绳，伴随走路的晃动磨着手腕，手腕上因母亲造成的旧伤正一点点被绳子咬开，而此刻罪魁祸首的母亲正半睡半醒着，仿佛卡米拉的这一切伤痛都与她无关。\n卡米拉再也忍受不了这种生活。\n她带着神志不清的母亲走向湖边，湖面的冰化开了些，足够吞食掉两个瘦小的女人。\n她甚至浑身充满了干劲，走得飞快，仿佛前方不是绝路，而是救赎。\n到达湖边的那一刻，母亲清醒了一下。\n“……冷了？”母亲半阖着眼睛，胡乱抓起了自己的外套，摇晃着将衣服压在了卡米拉的头上。“回家给你生点火。”她嘟囔完便又睡去了。\n是啊，现在沉进湖里太冷了。\n或许，回家生点火，等到暖和点的时候，再说吧。\n风雪变小了，正柔和地包裹着她们，将她们带往家的方向。",
     TextMapId = "UI_CHAR_DATA_TEXT_32020404"
   },
+  UI_CHAR_DATA_TEXT_32030101 = {
+    ContentEN = [[
+The flash and roar of an explosion never fail to thrill Katya. To keep that thrill going, she'll plant bombs wherever she finds a good spot, even along her own escape route.
+"What's there to be afraid of? There's always a way out," she says.
+And luck really does favour her every time: she always walks away unscathed. Her reckless "triumphs" have earned her one promotion after another among the Forsakens.]],
+    ContentFR = "Les flammes et le fracas des explosions ont toujours eu le don d’exalter Katya. Pour prolonger ce plaisir, elle n’hésite pas à placer des bombes partout où l’occasion se présente, même sur son propre chemin de retraite.\n« Pourquoi avoir peur ? On finit toujours par trouver une issue », dit-elle.\nEt jusqu’à présent, la chance lui a toujours souri, lui permettant de s’en sortir indemne à chaque fois. C’est d’ailleurs grâce à ces « exploits » insensés qu’elle a rapidement gravi les échelons des Déchus.",
+    ContentJP = "爆発の閃光と轟音は、いつだってカーチャの胸を躍らせる。その興奮を少しでも長く味わうためなら、仕掛けられる場所にはどこにでも爆弾を置く。たとえ、そこが自分の逃げ道であっても。\n「何を怖がることがあるの？逃げ道なんて、どうにかなるでしょ」\n実際、幸運の女神は毎回彼女に微笑み、カーチャはいつも無事に帰ってくる。そうした常軌を逸した「功績」を重ね、フォーセイクン同盟で瞬く間に出世を遂げたのだった。",
+    ContentKR = "폭발할 때 터져 나오는 화염과 굉음은 언제나 카지아를 들뜨게 한다. 그 짜릿함을 조금이라도 더 오래 즐기기 위해서라면, 설령 적당해 보이는 위치가 자신의 퇴로라 할지라도, 그녀는 어디든 서슴없이 폭탄을 설치한다.\n\"무서울 게 뭐 있어? 어떻게든 될 텐데.\" 카지아는 이렇게 말한다.\n실제로 행운의 여신은 매번 카지아의 편을 들어주었다. 덕분에 그녀는 언제나 무사히 빠져나올 수 있었고, 이런 광기 어린 '위대한 업적'을 쌓으며 포세이큰 동맹에서 거침없이 출세 가도를 달렸다.",
+    ContentTC = "爆炸的火光和聲響總是讓卡嘉感到興奮。為了讓這種興奮持續更久，卡嘉不惜在任何合適的位點布置上炸彈——即使它位於自己的退路上。\n「有什麼好怕呢，反正總會有出路的。」卡嘉這樣說。\n而幸運之神確實每次都眷顧，讓她總能全身而退。她也因為這樣瘋狂的「豐功偉績」在神棄者同盟裡一路高升。\n",
+    TextMapContent = "爆炸的火光和声响总是让卡嘉感到兴奋。为了让这种兴奋持续更久，卡嘉不惜在任何合适的位点布置上炸弹——即使它位于自己的退路上。\n“有什么好怕呢，反正总会有出路的。”卡嘉这样说。\n而幸运之神确实每次都眷顾，让她总能全身而退。她也因为这样疯狂的“丰功伟绩”在神弃者同盟里一路高升。\n",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030101"
+  },
+  UI_CHAR_DATA_TEXT_32030102 = {
+    ContentEN = [[
+Is being chosen by the Beast-King a blessing or a curse? Some are eager to serve as Katya's deputy. How often do you get a front-row seat to an explosion? Besides, everyone knows how lucky she is. Surely she'll keep her deputy safe. Others dread it. Every plan needs its cannon fodder, and Katya's seem to need more than most. What if they're next?
+"Soft-hearted fools never get anything done," Katya says.]],
+    ContentFR = "Être choisi comme bras droit de celle que l’on surnomme le « Roi des Bêtes » est-il une chance ou une malédiction ?\nCertains rêvent de devenir son adjoint : après tout, pouvoir admirer des explosions de près est un privilège rare, et Dame Katya, dont la chance est légendaire, saura forcément protéger celui qui l’accompagne.\nD’autres, en revanche, tremblent à cette idée. Tout plan comporte son lot de chair à canon, mais ceux de Katya semblent en exiger particulièrement beaucoup. Qui sait si l’on ne sera pas le prochain sacrifié ?\n« Les bonnes âmes trop faibles n’arrivent jamais à rien », affirme Katya.",
+    ContentJP = "この「獣王」に選ばれるのは、果たして幸運なのか、不運なのか。彼女の助手になりたいと心待ちにする者もいる。爆発を間近で眺められる機会など、そうそうない。しかも、強運で知られるカーチャ様なら、助手も無事に連れ帰ってくれるはずだ。一方、怯える者もいる。作戦に犠牲はつきものだが、カーチャの作戦では、どうも捨て駒が多すぎる。次が自分でない保証など、どこにもない。\n 「弱くてお人好しじゃ、何も成し遂げられないのよ」と、本人は言っている。",
+    ContentKR = "이 '야수왕'에게 선택받는 건 행운일까, 아니면 불행일까? 폭발이란 눈앞에서 구경할 기회도 흔치 않은 데다가, 운이 좋기로 소문난 카지아 님이라면 자신의 안전쯤은 거뜬히 지켜 주리라 믿기 때문인지, 어떤 이들은 그녀의 조수가 되기를 손꼽아 기다린다. 그렇지만 반대로 카지아의 조수가 되지는 않을까 마음을 졸이는 이들도 존재한다. 어떤 작전이든 총알받이는 생기기 마련이지만, 그 수가 유난히 많은 카지아라면, 다음 차례가 자신이 되지 말라는 법은 없지 않겠는가?\n\"착해 빠진 나약한 인간은 아무것도 못 해.\"라고, 카지아는 말한다.",
+    ContentTC = "能被這位「牲王」選中究竟是幸運還是不幸呢？有人滿心期盼成為她的副手——近距離欣賞爆炸可是件難得美事，而本身就以幸運著稱的卡嘉大人自然能保全副手無虞；有人則戰戰兢兢——計劃裡總要成為炮灰的人，卡嘉的計劃裡似乎炮灰尤其多，誰知道自己會不會是下一個呢？\n「軟弱的善人可成不了事。」卡嘉是這樣說的。",
+    TextMapContent = "能被这位“牲王”选中究竟是幸运还是不幸呢？有人满心期盼成为她的副手——近距离欣赏爆炸可是件难得美事，而本身就以幸运著称的卡嘉大人自然能保全副手无虞；有人则战战兢兢——计划里总要成为炮灰的人，卡嘉的计划里似乎炮灰尤其多，谁知道自己会不会是下一个呢？\n“软弱的善人可成不了事。”卡嘉是这样说的。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030102"
+  },
+  UI_CHAR_DATA_TEXT_32030103 = {
+    ContentEN = [[
+Katya is an accomplished con artist, able to pass herself off as anyone she needs to be. But she is at her best when playing someone to be pitied: a homeless child, a girl deep in debt, a disabled labourer who struggles to walk. It works wonders on enemies with a sympathetic streak. Even her own comrades, well aware of her ruthless side, often fall for the act.
+But can a performance that convincing really be all an act, with no genuine feeling behind it?]],
+    ContentFR = "Katya est une escroc hors pair. Si la situation l’exige, elle peut se faire passer pour à peu près n’importe qui. Mais son rôle favori reste celui de la « pauvre victime » : une enfant sans foyer, une jeune fille écrasée par les dettes ou encore une ouvrière handicapée incapable de se déplacer librement.\nCette ruse fonctionne à merveille contre les ennemis compatissants. Même ses compagnons, qui connaissent pourtant parfaitement sa nature impitoyable, se laissent régulièrement prendre à ses interprétations d’un réalisme troublant.\nMais est-il vraiment possible de jouer de tels rôles avec autant de conviction, sans y mêler la moindre parcelle de sincérité ?",
+    ContentJP = "カーチャは人を騙すのがうまい。必要とあらば、どんな人間にでもなりすませる。なかでも得意なのは、哀れを誘う役だ。帰る家のない子供、莫大な借金を背負った少女、体が不自由な労働者。その演技は情に厚い敵に絶大な効果を発揮するだけでなく、彼女の冷酷さを知り尽くした仲間さえ、たびたび騙されるほど真に迫っている。\n だが、自分の本心を一切交えず、演技だけでそこまでできるものなのだろうか。",
+    ContentKR = "카지아는 사람을 속이는 솜씨가 뛰어난 인물로, 필요하다면 세상의 그 어떤 사람으로도 위장할 수 있다. 그중에서도 가장 자신 있는 역할은 집 없는 아이, 막대한 빚을 떠안은 소녀, 거동이 불편한 장애인 노동자 같은 '딱한 처지의 사람'이다. 이런 연기는 동정심 많은 적에게 특히 잘 통하는데, 정작 카지아의 냉혹한 본모습을 잘 아는 동료들조차 진짜보다 더 진짜 같은 그녀의 연기에 종종 속아 넘어간다.\n다만, 진심을 조금도 담지 않은 채 오로지 연기만으로 이토록 완벽하게 사람들을 속일 수 있을까?",
+    ContentTC = "卡嘉是行騙的好手，如果有需要，她可以偽裝成世上任何一種人。不過，她最擅長的還是扮演「可憐人」：無家可歸的孩子，身負巨債的女孩，或是行動不便的殘疾勞工。這一招不僅對富有同情心的敵人有奇效，就連深諳卡嘉冷酷面孔的同伴也時常被她以假亂真的表演騙過。\n\n只是，世上真的有人能僅憑演技而不摻一絲真情地，就完成如此戲碼嗎？",
+    TextMapContent = "卡嘉是行骗的好手，如果有需要，她可以伪装成世上任何一种人。不过，她最擅长的还是扮演“可怜人”：无家可归的孩子，身负巨债的女孩，或是行动不便的残疾劳工。这一招不仅对富有同情心的敌人有奇效，就连深谙卡嘉冷酷面孔的同伴也时常被她以假乱真的表演骗过。\n只是，世上真的有人能仅凭演技而不掺一丝真情地，就完成如此戏码吗？",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030103"
+  },
+  UI_CHAR_DATA_TEXT_32030104 = {
+    ContentEN = "Sometimes, late at night, members of the Forsakens come across Katya sitting in a lit room, apparently talking to someone. If they come a little closer, they can make out words like \"ideals\" and \"a new world\".\n\"Katya, what are you talking about?\" one member once ventured to ask.\n\"Oh, you heard me?\" She leaned halfway out, grinning far too broadly. \"I'm working on a grand plan to blow those disgusting idiots in Hyperborea to pieces. All in one go.\"\n\"R—Really?\"\nHe soon regretted asking. The room behind her was cluttered with machinery. There was no one else there.",
+    ContentFR = "Il arrive parfois que des membres des Déchus croisent Katya au beau milieu de la nuit. Assise dans une pièce éclairée, elle semble discuter avec quelqu’un. En s’approchant, on peut distinguer des mots comme « idéal » ou « nouveau monde ».\n« Katya, de quoi parles-tu ? » osa un jour demander un membre des Déchus.\n« Ah, tu m’as entendue ? »\nKatya passa alors la moitié du corps par l’embrasure de la porte, affichant un sourire démesuré.\n« Je suis en train d’élaborer un plan grandiose pour faire sauter d’un seul coup tous ces incapables répugnants d’Hyperborea ! »\n« Ah... vraiment ? »\nLe membre des Déchus regretta aussitôt d’avoir posé la question. Car il venait de remarquer que, derrière Katya, la pièce était remplie de machines entassées dans le plus grand désordre... mais qu’il n’y avait absolument personne d’autre.",
+    ContentJP = "フォーセイクン同盟の者が、深夜にカーチャを見かけることがある。明かりのついた部屋に腰を下ろし、誰かと話し込んでいるようだ。近づいて耳を澄ませると、「理想」や「新しい世界」といった言葉が聞こえてくる。\n 「カーチャ、何の話をしてるんだ？」ある時、同盟の一人が思い切って尋ねた。\n 「あら、聞こえちゃった？」カーチャは部屋から半身を乗り出すと、大げさなほどの笑みを浮かべた。「壮大な計画を練ってたの。ヒュペリアの吐き気がするような能なしどもを、まとめて木っ端みじんにする計画をね」\n 「そ、そうか」\n 声をかけた男は、すぐに後悔した。カーチャの背後に見える部屋には、雑多な機械が積み上がっているばかりで、ほかには誰もいなかったのだ。",
+    ContentKR = "포세이큰 동맹원들은 가끔 한밤중에 불이 켜진 방에서 무언가를 이야기하는 카지아를 발견하곤 한다. 누군가와 의논이라도 하는지 가까이 가면 '이상'이나 '신세계' 같은 말이 들려온다.\n\"카지아, 무슨 얘기 중이야?\" 어느 날 한 동맹원이 용기를 내어 물었다.\n\"아, 들었나 보네.\" 카지아는 방에서 불쑥 몸을 내밀며 활짝 웃었다. \"구역질 나는 휘페르보레아의 얼간이들을 한꺼번에 날려 버릴 엄청난 계획을 짜고 있었어.\"\n\"그, 그래?\"\n동맹원은 곧 말을 건 것을 후회했다. 방 안에는 온갖 기계가 어지럽게 쌓여 있을 뿐, 카지아 말고는 아무도 없었다.",
+    ContentTC = "有時神棄者同盟的成員會在深夜偶遇卡嘉。她坐在亮著燈的屋子裡，似乎在和誰討論著什麼。再走近了聽，就會聽見諸如「理想」、「新世界」一類的字眼。\n「卡嘉，你在說什麼呢？」有次一個同盟成員大著膽子問道。\n「啊，被你聽到了啊。」這時的卡嘉就會從屋子裡探出半個身子，笑得異常誇張，「我正在構思一個宏偉的計劃，把海伯利亞那群令人作嘔的草包一次性轟個稀巴爛。」\n「是，是嗎？」\n同盟成員很快就後悔向卡嘉發問了。因為他發現，卡嘉身後的屋子裡，除了堆滿的雜亂機械外，一個人也沒有。",
+    TextMapContent = "有时神弃者同盟的成员会在深夜偶遇卡嘉。她坐在亮着灯的屋子里，似乎在和谁讨论着什么。再走近了听，就会听见诸如“理想”、“新世界”一类的字眼。\n“卡嘉，你在说什么呢？”有次一个同盟成员大着胆子问道。\n“啊，被你听到了啊。”这时的卡嘉就会从屋子里探出半个身子，笑得异常夸张，“我正在构思一个宏伟的计划，把海伯利亚那群令人作呕的草包一次性轰个稀巴烂。”\n“是，是吗？”\n同盟成员很快就后悔向卡嘉发问了。因为他发现，卡嘉身后的屋子里，除了堆满的杂乱机械外，一个人也没有。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030104"
+  },
+  UI_CHAR_DATA_TEXT_32030105 = {
+    ContentEN = [[
+What is it like to go on a mission with Katya?
+"It's a rush," says a disabled member of the Forsakens whom she once saved from a blast. "Once you've tasted hatred, there's nothing sweeter than revenge."
+He shifts with difficulty. One side of his body is almost completely paralysed. Half the damage came from the explosion on his last mission. The rest dates back to his time as a labourer in Hyperborea's mines, where the violent vibrations of a mining exoskeleton had wrecked his legs.
+"Those bastards running this country ruined my life. But Katya built me these limbs herself." Sitting in his wheelchair, he greases the smoothly moving joints of his prosthetic limbs. "She says my life's worth nothing now. Might as well spend what's left of it making the Aeolipile pay. Show them what a dead man can do."
+"I'll follow her to my last breath."]],
+    ContentFR = "À quoi ressemble une mission aux côtés de Katya ?\n« C’est grisant », répond un membre handicapé des Déchus, que Katya a sauvé d’une explosion. « Une fois qu’on a goûté à la haine, on finit par prendre goût à la vengeance. »\nL’homme déplace péniblement son corps. Un côté est désormais presque entièrement paralysé. C’est en partie à cause de l’explosion survenue lors de leur dernière opération, mais pas seulement. Autrefois, il faisait partie des ouvriers chargés d’extraire du minerai pour Hyperborea. Ces maudits exosquelettes lui avaient abîmé les jambes à force de vibrations.\n« Ces criminels d’Hyperborea ont détruit ma vie. Et pourtant, Dame Katya a bien voulu m’assembler une prothèse. »\nAssis dans son fauteuil roulant, il applique de la graisse sur les articulations mécaniques de sa prothèse, qui bougent avec une étonnante souplesse.\n« Dame Katya m’a aussi dit que, puisque ma vie ne valait déjà plus rien, autant consacrer le peu qu’il m’en restait aux Éolipyliens. Comme ça, ils verraient de quoi un mort est capable. »\n« Je suivrai Dame Katya jusqu’à mon dernier souffle. »",
+    ContentJP = "カーチャと行動を共にするのは、どんな気分なのだろうか。\n 「最高だよ」爆発からカーチャに救い出された、体の不自由な同盟の男はそう答えた。「一度でも憎しみを味わえば、復讐の虜になる」\n 男は苦労しながら身じろぎした。体の片側は、ほとんど動かない。原因の半分は前回の作戦で起きた爆発だ。そして残りの半分は――かつてヒュペリアの鉱山で働いていた時に、あの忌々しい外骨格装置の振動で足を壊されたせいだった。\n 「ヒュペリアの連中に、俺の人生はめちゃくちゃにされた。それでもカーチャ様は、こんな俺に義肢を組んでくださったんだ」車椅子に座った男は、滑らかに動く機械の関節に油を差す。「カーチャ様はこうも言ってくださった。もう価値のない人生なら、残りも工学錬金院にくれてやればいい。死人の怖さを思い知らせてやれ、ってな」\n 「俺はどこまでも、カーチャ様についていくよ」",
+    ContentKR = "카지아와 함께 작전을 수행하는 건 어떤 기분일까?\n\"통쾌하죠.\" 폭발 속에서 카지아에게 구조된 한 동맹원은 후유증이 남은 몸으로 이렇게 답했다. \"그쪽도 증오란 게 어떤 느낌인지 경험해 봤다면, 복수의 짜릿함에 빠질 수밖에 없을 겁니다.\"\n남자는 힘겹게 몸을 움직였다. 그는 지난 작전에서 폭발에 휘말리기도 했거니와, 휘페르보레아에서 광석을 캐던 시절에 그 망할 외골격 장치의 진동 때문에 다리가 망가져 몸 한쪽이 거의 마비된 상태였다.\n\"휘페르보레아의 죄인들은 제 인생을 망쳐 놨지만, 카지아 님은 오히려 저를 위해 의족까지 조립해 주셨습니다.\" 남자는 휠체어에 앉아 의족의 기계 관절에 기름을 바르며 말했다. \"게다가 이미 망가질 대로 망가진 인생인데, 차라리 남은 생을 전부 불살라 공학 연금원에 퍼부어 버리고, 죽은 자가 얼마나 무서운지 똑똑히 보여 주자고도 하셨죠.\"\n\"저는 영원히 카지아 님을 따를 겁니다.\"",
+    ContentTC = "和卡嘉一起行動是什麼樣的體驗？\n「很痛快。」一名被卡嘉從爆炸中救下的殘疾同盟成員如是說，「只要你嘗過仇恨的滋味，就會愛上復仇的感覺。」\n這名成員艱難地挪動了一下自己的身軀。他的一側身體已經幾乎完全癱瘓了，一半是因為上次行動中的爆炸，還有一半——他曾是海伯利亞挖掘礦石的勞工之一，該死的外骨骼裝置震壞了他的腿。\n「海伯利亞的罪人毀了我一輩子，反而是卡嘉大人還願意為我拼裝一副義肢。」他坐在輪椅上，給那副靈活的機械關節塗上油脂，「卡嘉大人還說，反正我的人生已經毫無價值了，不如把僅剩的一點也獻給工程煉金院，讓他們嘗嘗死人的厲害。」\n「我會永遠追隨卡嘉大人。」",
+    TextMapContent = "和卡嘉一起行动是什么样的体验？\n“很痛快。”一名被卡嘉从爆炸中救下的残疾同盟成员如是说，“只要你尝过仇恨的滋味，就会爱上复仇的感觉。”\n这名成员艰难地挪动了一下自己的身躯。他的一侧身体已经几乎完全瘫痪了，一半是因为上次行动中的爆炸，还有一半——他曾是海伯利亚挖掘矿石的劳工之一，该死的外骨骼装置震坏了他的腿。\n“海伯利亚的罪人毁了我一辈子，反而是卡嘉大人还愿意为我拼装一副义肢。”他坐在轮椅上，给那副灵活的机械关节涂上油脂，“卡嘉大人还说，反正我的人生已经毫无价值了，不如把仅剩的一点也献给工程炼金院，让他们尝尝死人的厉害。”\n“我会永远追随卡嘉大人。”",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030105"
+  },
+  UI_CHAR_DATA_TEXT_32030201 = {
+    ContentEN = "One of the Hazering's Seven Messengers, Katya stands at the very top of the Forsakens' hierarchy. She is also notoriously elusive. Her business is covert operations. Ask where the Beast-King has disappeared to this time, and you're unlikely to get a clear answer. Unless she has chosen you to play a part in her plans.",
+    ContentFR = "Membre parmi les plus haut placés des Déchus et l’un des Sept Messagers des Brumaires, Katya est aussi insaisissable qu’une ombre.\nSi vous cherchez à savoir où a encore disparu le fameux « Roi des Bêtes », chargé des opérations secrètes, vous risquez fort de ne recevoir aucune réponse précise...\nÀ moins, bien sûr, qu’elle ne vous ait choisi pour faire partie de son prochain plan.",
+    ContentJP = "フォーセイクン同盟の最高幹部であり、ミストヴェイルに属する七人の伝令の一人でもあるカーチャは、まさに神出鬼没だ。秘密作戦を担う「獣王」様が今度はどこへ行ったのかと尋ねても、はっきりした答えはまず返ってこない。彼女の計画に組み込まれることになった者でもない限りは。",
+    ContentKR = "포세이큰 동맹의 최고위 간부이자 미스트 새도우의 일곱 연락책 중 한 명인 카지아는 언제 어디서 나타날지 종잡을 수 없다. 비밀 작전 수행을 맡은 그 '야수왕' 님이 또 어디로 사라졌는지 수소문해 보았자, 당신이 그녀의 눈에 띄어 계획의 일부로 선택되지 않는 한 구체적인 대답은 돌아오지 않는다.",
+    ContentTC = "作為神棄者同盟的最高級成員、霧影會的七信使之一，卡嘉堪稱神出鬼沒。如果想打聽那位負責執行秘密行動的「牲王」大人又到哪裡去了，大概得不到什麼具體的回答——除非，你被她選中成為計劃的一部分。",
+    TextMapContent = "作为神弃者同盟的最高级成员、雾影会的七信使之一，卡嘉堪称神出鬼没。如果想打听那位负责执行秘密行动的“牲王”大人又到哪里去了，大概得不到什么具体的回答——除非，你被她选中成为计划的一部分。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030201"
+  },
+  UI_CHAR_DATA_TEXT_32030202 = {
+    ContentEN = [[
+Rumours once circulated among the Forsakens that an Imperial spy had infiltrated their ranks. Katya was the first to come under suspicion: everything in her file came from her own account. Some openly accused her of posing as a labourer at Lonza Fortress, waiting for the Forsakens to arrive and "rescue" her. Many of those doubts subsided when a medical record recovered from the fortress was made public:
+"Traumatic injuries. Loss of consciousness for several hours.
+...Open fracture of the right lower leg with exposed bone ends. Right chest wall depressed; reduced chest expansion on the left...
+Diagnoses: 1. Multiple traumatic injuries; 2. Traumatic pneumothorax; 3. Haemorrhagic shock..."
+Surely no Imperial spy would be mad enough to risk her life like that just to infiltrate the Forsakens?]],
+    ContentFR = "Pendant un temps, des rumeurs circulèrent au sein des Déchus : des espions impériaux auraient infiltré leurs rangs. Katya fut la première à éveiller les soupçons. Toutes les informations figurant dans son dossier provenaient de ses propres déclarations. Certains allèrent même jusqu’à l’accuser ouvertement de s’être fait passer pour une ouvrière à la Forteresse de Lonza, dans le seul but d’attendre que les Déchus viennent la « sauver ».\nMais peu après, la publication d’un rapport médical concernant les blessés évacués de la forteresse dissipa une bonne partie des inquiétudes :\n« Blessures externes, perte de connaissance pendant plusieurs heures.\n[...] Fracture ouverte de la jambe droite, avec extrémités osseuses apparentes. Enfoncement de la cage thoracique du côté droit, mouvements respiratoires peu perceptibles du côté gauche...\nDiagnostic : \n1) Traumatismes multiples ;\n2) Pneumothorax traumatique ;\n3) Choc hémorragique... »\n \nAprès tout, parmi les espions de l’Empire, il ne devait pas y avoir beaucoup de fous prêts à risquer leur vie pour infiltrer les Déchus... n’est-ce pas ?",
+    ContentJP = "フォーセイクン同盟に帝国の諜報員が潜り込んでいる。そんな噂が流れた時、真っ先に疑われたのはカーチャだった。同盟が把握している彼女の素性は、すべて本人の口から聞いたものだ。かつてロンザ要塞にいたのも、わざと労働者を装って潜入し、同盟に「救出」されるのを待っていたのではないかと、公然と疑う者さえ現れた。だが、ほどなく公開された、ロンザ要塞から持ち出された一通の『負傷者治療記録』が、多くの疑念を払拭することになる。\n 「外傷あり。数時間にわたり意識消失。\n ……右下腿に開放骨折を認め、骨折端が露出。右胸郭は陥没し、左胸郭にも明らかな呼吸性の動きを認めず……\n 診断：1．全身多発外傷、2．外傷性気胸、3．出血性ショック……」\n 帝国の諜報員といえど、潜入のために命まで投げ出すような狂人はいないだろう。",
+    ContentKR = "한때 포세이큰 동맹에 제국 요원이 숨어들었다는 소문이 돌자 가장 먼저 의심의 화살을 맞은 인물은 카지아였다. 동맹에 남은 그녀의 기록은 모두 카지아가 직접 들려준 이야기뿐이었다. 이를 수상히 여긴 이들 중에는 카지아가 일부러 노동자로 위장해 론샤 요새에 잠입한 뒤 동맹의 '구출'을 기다리고 있었다며 공개적으로 의혹을 제기하는 사람까지 있었다. 그러나 얼마 뒤 론샤 요새에서 가져온 부상자 치료 기록이 공개되자, 카지아의 말만으로는 풀리지 않던 의심도 상당 부분 가라앉았다.\n\"외상, 수 시간 동안 의식 소실.\n...우측 종아리 개방성 골절 관찰됨, 골절단이 외부로 노출됨. 우측 흉곽 함몰, 좌측 흉곽 호흡 운동 미약...\n진단: 1. 전신 다발성 손상, 2. 외상성 기흉, 3. 출혈성 쇼크...\"\n제국의 요원이라 해도, 자기 목숨까지 걸고 동맹에 잠입할 미치광이는 없으리라.",
+    ContentTC = "神棄者同盟裡一度流傳著有帝國密探混入的傳言。卡嘉首當其衝遭到懷疑——她在神棄者同盟內的一切資料來源均為自行口述，甚至有人公開質疑卡嘉當年是刻意扮成勞工潛伏於龍莎要塞，專門等著同盟到來「解救」。但不久後公開的一份從龍莎要塞裡帶出來的傷員救治記錄打消了不少人的顧慮：\n「外傷、意識喪失數小時。\n……右小腿可見開放性骨折，斷端外露。右側胸廓凹陷，左側胸廓起伏不明顯……\n診斷：1、全身多發傷；2、外傷性氣胸；3、失血性休克……」\n帝國的密探裡，應該不會有拼了命也要想要把自己送進來的瘋子吧？",
+    TextMapContent = "神弃者同盟里一度流传着有帝国密探混入的传言。卡嘉首当其冲遭到怀疑——她在神弃者同盟内的一切资料来源均为自行口述，甚至有人公开质疑卡嘉当年是刻意扮成劳工潜伏于龙莎要塞，专门等着同盟到来“解救”。但不久后公开的一份从龙莎要塞里带出来的伤员救治记录打消了不少人的顾虑：\n“外伤、意识丧失数小时。\n……右小腿可见开放性骨折，断端外露。右侧胸廓凹陷，左侧胸廓起伏不明显……\n诊断：1、全身多发伤；2、外伤性气胸；3、失血性休克……”\n帝国的密探里，应该不会有拼了命也要想要把自己送进来的疯子吧？",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030202"
+  },
+  UI_CHAR_DATA_TEXT_32030203 = {
+    ContentEN = [[
+Katya has far too many secrets. According to the Forsakens' records, she used to be an engineer who specialised in heating equipment. Yet her grasp of machinery seems to go well beyond that. Anyone who has watched her rig a contraption will tell you her craftsmanship rivals that of the Aeolipile's engineers. Some have tried to find out whether she has ties to the Aeolipile, pretending they only want technical advice. She denies any connection outright.
+"You honestly think those scheming, money-grubbing incompetents at the Aeolipile are in my league?"
+And yet, on more than one mission, she has shown a startling familiarity with the Aeolipile, as though she had once been part of it.
+But how could that be? The illustrious Aeolipile of Hyperborea, a driving force behind the great Empire's development, considers even the most loyal Laurelled Charon barely worthy of admission. What could it possibly have to do with someone like Katya?]],
+    ContentFR = "Katya dissimule décidément bien des secrets.\nD’après les archives des Déchus, elle aurait travaillé comme ingénieure spécialisée dans la fabrication d’appareils de chauffage avant de rejoindre leurs rangs. Pourtant, ses compétences en mécanique semblent aller bien au-delà de ce domaine. Tous ceux qui l’ont vue installer ses pièges sont formels : son savoir-faire n’a rien à envier à celui des Éolipyliens.\nCertains ont tenté de l’interroger subtilement sur ses liens avec les Éolipyliens, sous prétexte de lui demander conseil. Mais Katya a toujours nié catégoriquement toute relation avec eux.\n« Tu crois vraiment que cette bande de parasites cupides et d’incapables chez les Éolipyliens peut se comparer à moi ? »\nPourtant, au cours de nombreuses opérations, Katya a fait preuve d’une connaissance étonnamment approfondie de l’Académie d’Alchimie, comme si elle en avait autrefois fait partie.\nMais comment serait-ce possible ? Les prestigieux Éolipyliens d’Hyperborea, l’un des piliers du développement du glorieux Empire, ne daignent accepter que les Charons Couronnés d’une loyauté irréprochable. Comment une personne comme Katya pourrait-elle avoir le moindre lien avec eux ?",
+    ContentJP = "カーチャには秘密が多すぎる。同盟の資料によれば、加入前は暖房器具を専門とする技師だったというが、その機械の腕前は、どう見てもそれだけで身につくものではない。彼女が仕掛けを組むところを見た者は、工学錬金院の技師にも引けを取らないと口を揃える。教えを請うふりをして、工学錬金院との関係をそれとなく探ろうとした者もいたが、カーチャはきっぱりと否定した。\n 「あそこの連中と私が同じだって、本気で思ってるの？私腹を肥やすことしか頭にない、あんな役立たずどもと？」\n それでも彼女は、たび重なる作戦の中で、錬金院の内情を驚くほどよく知っていることを窺わせた。まるで、かつて自分もそこにいたかのように。\n とはいえ、そんなはずがない。由緒あるヒュペリア工学錬金院は、偉大なる帝国の発展を支える中枢の一つだ。誰より忠実な桂冠カロン族でさえ、ようやく門をくぐることを許される場所が、カーチャのような人間と関わるはずもないのだから。",
+    ContentKR = "카지아에게는 감춰 둔 비밀이 한둘이 아니다. 포세이큰 동맹의 기록에는 그녀가 합류하기 전 난방 설비를 만들던 엔지니어였다고 적혀 있지만, 기계를 다루는 솜씨는 그 경력만으로 설명하기 어려울 만큼 뛰어났다. 실제로 카지아가 장치를 설치하는 모습을 본 사람들은 공학 연금원의 기술자들과 견주어도 손색없다며 감탄하며, '가르침을 청한다'는 핑계로 연금원과의 관계를 넌지시 떠보는 이들도 있었지만, 카지아는 단칼에 부인했다.\n\"진심으로, 공학 연금원의 탐욕스러운 얼간이들이 나랑 비교나 된다고 생각하는 거야?\"\n그렇게 연금원과의 관계를 부인했지만, 카지아는 여러 작전에서 한때 그곳에 몸담았던 사람처럼 내부 사정을 속속들이 꿰고 있었다.\n위대한 제국의 발전을 이끄는 휘페르보레아 공학 연금원은 충성심 지극한 계관카론이라야 겨우 걸맞을 만큼 고귀한 기관이다. 카지아가 아무리 내부 사정에 밝다 해도, 그런 곳에 몸담았을 리는 없지 않은가?",
+    ContentTC = "卡嘉身上實在是藏了太多秘密。儘管神棄者同盟的資料顯示，卡嘉在加入前曾是一名專門製造取暖設備的工程師，但她對機械的擅長程度似乎遠超於此。親眼見過卡嘉布置機關的人都會感嘆，她的手藝絕對能和工程煉金院的人相媲美。也有人以「討教」為由旁敲側擊地詢問她和工程煉金院之間的聯繫，卡嘉卻矢口否認。\n「你真的覺得，工程煉金院裡那群蠅營狗苟、唯利是圖的酒囊飯袋，能和我相提並論？」\n儘管如此，卡嘉還是在多次行動中，表現出了對煉金院令人訝異的熟悉程度——仿佛她也曾是那些人中的一員。\n不過這怎麼可能呢，高貴的海伯利亞工程煉金院，偉大帝國發展的樞紐之一，只有忠誠無比的桂冠卡戎才勉強配得上它，又怎會和卡嘉這樣的人扯上關係。",
+    TextMapContent = "卡嘉身上实在是藏了太多秘密。尽管神弃者同盟的资料显示，卡嘉在加入前曾是一名专门制造取暖设备的工程师，但她对机械的擅长程度似乎远超于此。亲眼见过卡嘉布置机关的人都会感叹，她的手艺绝对能和工程炼金院的人相媲美。也有人以“讨教”为由旁敲侧击地询问她和工程炼金院之间的联系，卡嘉却矢口否认。\n“你真的觉得，工程炼金院里那群蝇营狗苟、唯利是图的酒囊饭袋，能和我相提并论？”\n尽管如此，卡嘉还是在多次行动中，表现出了对炼金院令人讶异的熟悉程度——仿佛她也曾是那些人中的一员。\n不过这怎么可能呢，高贵的海伯利亚工程炼金院，伟大帝国发展的枢纽之一，只有忠诚无比的桂冠卡戎才勉强配得上它，又怎会和卡嘉这样的人扯上关系。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030203"
+  },
+  UI_CHAR_DATA_TEXT_32030204 = {
+    ContentEN = "The Forsakens are united by hatred, though each has their own reasons for it. Katya's are harder to fathom. She claims she realised years ago just how evil the Empire was, yet her childhood was supposedly a happy one: both her parents were Laurelled Charons, enjoying the comfortable incomes and respect that came with their status. Some suspect something happened during the ten months she was forced to work at Lonza Fortress. Others suspect that she fooled the Forsakens' leaders with a fabricated past, and that the Empire killed her parents long ago. None of these theories has any evidence behind it. Hatred does not always need a neat explanation. Perhaps she really is driven by a sense of justice, as she claims, and simply cannot stomach the Empire's atrocities.",
+    ContentFR = "Les membres des Déchus se sont rassemblés, chacun animé par sa propre haine. Pourtant, celle de Katya reste particulièrement difficile à cerner.\nElle affirme avoir découvert le véritable visage maléfique de l’Empire il y a plusieurs années. Mais elle avait connu une enfance heureuse et sans histoire, auprès de deux parents respectés, tous deux Charons Couronnés et bénéficiant de revenus confortables. Certains pensent qu’il lui est arrivé quelque chose pendant les dix mois où elle a été contrainte de travailler à la Forteresse de Lonza. D’autres soupçonnent qu’elle a trompé les dirigeants des Déchus avec de faux renseignements, et que ses véritables parents ont été tués par l’Empire depuis longtemps.\nMais aucune de ces hypothèses ne repose sur la moindre preuve. Après tout, la haine n’a pas toujours besoin d’une raison bien précise. Peut-être Katya est-elle réellement, comme elle le prétend, une bonne âme incapable de supporter les atrocités de l’Empire.",
+    ContentJP = "フォーセイクン同盟に集まる者は、それぞれに憎しみを抱えている。だが、カーチャの憎しみだけは、その理由が今ひとつ掴めない。数年前に帝国の邪悪な本性を見抜いた、と彼女は言う。けれども、その幼少期は何不自由なく幸せだったらしい。両親はともに桂冠カロン族で、収入にも恵まれ、周囲からも尊敬されていたという。ロンザ要塞へ連行され、労働者として過ごした十か月の間に何かあったのではないか。いや、そもそも偽の経歴で同盟の上層部を欺いていて、本当の両親はとっくに帝国に殺されているのではないか。憶測は尽きないが、どれにも根拠はない。憎しみには、必ずしも明確なきっかけが必要なわけではないのだ。本人の言うとおり、ただ帝国の悪行を見過ごせない、心優しい善人なのかもしれない。",
+    ContentKR = "저마다의 증오를 품고 포세이큰 동맹에 모여든 이들도 카지아가 제국을 그토록 미워하는 이유만큼은 좀처럼 알지 못했다. 그녀는 수년 전에 이미 제국의 사악한 실체를 알아봤다고 주장하지만, 어린 시절에는 돈도 잘 벌고 사람들의 존경까지 받던 계관카론 부모 밑에서 행복하게 자랐다고 한다. 그 때문에 동맹 안에서는 여러 추측이 나돌았다. 론샤 요새에 끌려가 노동자로 지낸 열 달 동안 무슨 일을 겪었으리라 짐작하는 사람도 있었고, 아예 가짜 이력으로 동맹 상부를 속였으며 실제 부모는 일찍이 제국의 손에 목숨을 잃었다고 의심하는 이들도 있었다. 하지만 모두 근거 없는 추측일 뿐, 증오가 늘 뚜렷한 이유에서 비롯되지는 않는다. 어쩌면 카지아는 정말 자기 말대로 제국의 악행을 차마 두고 볼 수 없는 착한 사람일지도 모른다.",
+    ContentTC = "神棄者同盟的成員因為各種各樣的仇恨而聚集到一起，偏偏卡嘉的仇恨有些令人捉摸不透：她自稱在數年前就看清了帝國的邪惡真面目，但幼年的她生活幸福美滿，雙親都是收入可觀又令人尊敬的桂冠卡戎。有人猜是她被抓去龍莎要塞做勞工的十個月裡發生了什麼，還有人猜她根本就是用假資料騙過了同盟的高層，實際的雙親早已死於帝國之手。不過所有的猜測都毫無憑據，畢竟仇恨有時不需要太具體的根源——也許她真就像自己說的那樣，只是個見不慣帝國惡行的大善人罷了。",
+    TextMapContent = "神弃者同盟的成员因为各种各样的仇恨而聚集到一起，偏偏卡嘉的仇恨有些令人捉摸不透：她自称在数年前就看清了帝国的邪恶真面目，但幼年的她生活幸福美满，双亲都是收入可观又令人尊敬的桂冠卡戎。有人猜是她被抓去龙莎要塞做劳工的十个月里发生了什么，还有人猜她根本就是用假资料骗过了同盟的高层，实际的双亲早已死于帝国之手。不过所有的猜测都毫无凭据，毕竟仇恨有时不需要太具体的根源——也许她真就像自己说的那样，只是个见不惯帝国恶行的大善人罢了。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030204"
+  },
+  UI_CHAR_DATA_TEXT_32030205 = {
+    ContentEN = "The Forsakens once planned an attack on the Fifth Aeolipile in Dismania. The objective was to blow up every laboratory involved in the production of military machinery. Naturally, such a crucial assignment fell to their best operative: Katya. Her missions almost always succeeded. This one did not. For once, her superiors punished her. Any discussion of the operation's details was forbidden. Katya seemed untroubled. In public, though, she still insisted that the operation had been \"a success, just as expected\". A success in what sense? Surely she wasn't referring to the laboratory marked for destruction that had somehow survived intact.",
+    ContentFR = "Les Déchus avaient autrefois organisé une opération de sabotage contre le cinquième établissement des Éolipyliens de Dismania. Leur objectif : faire sauter tous les laboratoires consacrés à la fabrication de machines militaires.\nCette mission cruciale fut naturellement confiée à leur meilleure exécutante : Katya.\nPourtant, contre toute attente, celle dont les opérations se soldaient presque toujours par un succès échoua cette fois-ci. Katya fut sanctionnée par les dirigeants des Déchus, chose extrêmement rare, et il fut interdit d’évoquer les détails de l’opération.\nMais la principale intéressée ne semblait guère s’en soucier. Elle continua d’affirmer publiquement que cette mission avait été un « succès conforme à ses prévisions ».\nQuant à savoir en quoi consistait exactement ce succès... allez savoir. Ce ne pouvait tout de même pas être ce laboratoire qui, bien qu’inscrit sur la liste des cibles à détruire, était resté parfaitement intact... si ?",
+    ContentJP = "かつてフォーセイクン同盟は、ディズマニア第五工学錬金院を標的とした破壊工作を計画した。軍用機械の製造に関わる研究室を、すべて爆破するのが目的だった。この重要な任務が、同盟で最も優秀な実行役であるカーチャに託されたのは、当然のことだった。ところが、ほとんど失敗を知らないはずの彼女が、今回に限ってしくじった。カーチャは珍しく上層部から処罰を受け、作戦の詳細を口にすることも禁じられた。それでも本人はさほど気にした様子もなく、「狙いどおりの成功だった」と吹聴し続けている。何がどう成功したのかは、誰にもわからない。まさか、破壊対象に含まれていながら、傷一つつかなかったあの研究室のことでもあるまい。",
+    ContentKR = "포세이큰 동맹은 과거 디즈마니아 제5 공학 연금원에서 군수 기계 제작과 관련된 연구실을 남김없이 폭파할 작전을 기획했다. 이 중대한 임무는 자연스레 동맹 최고의 실행자—— 카지아에게 돌아갔다. 그런데 언제나 높은 성공률을 자랑하던 카지아가 이번에는 뜻밖에도 작전에 실패했다. 상부는 이례적으로 카지아에게 벌을 내렸고, 자세한 작전 경위를 입에 올리는 일도 금지했다. 그런데도 카지아는 별로 개의치 않는 듯 여전히 이번 작전이 '예상대로 성공했다'고 사람들에게 말하고 다녔다. 대체 어디가 성공했다는 걸까? 설마 파괴 대상에 포함됐는데도 흠집 하나 없이 남은 그 연구실을 두고 하는 말은 아닐 테지.",
+    ContentTC = "神棄者同盟曾經安排過一場針對迪斯瑪尼亞第五工程煉金院的破壞行動，目標是炸毀全部和軍備機械製作有關的實驗室。這項關鍵任務自然落到了同盟最優秀的執行者——卡嘉的頭上。然而向來成功率極高的卡嘉竟意外失手了。卡嘉罕見地受到了高層的懲罰，具體的行動過程也被禁止提起。但卡嘉本人似乎對此不甚在意，依舊對外宣稱這次行動取得了「預料般的成功」。至於究竟成功在了什麼地方——誰知道呢，總不能是那間被納入了摧毀計劃，卻毫髮無損的實驗室吧。",
+    TextMapContent = "神弃者同盟曾经安排过一场针对迪斯玛尼亚第五工程炼金院的破坏行动，目标是炸毁全部和军备机械制作有关的实验室。这项关键任务自然落到了同盟最优秀的执行者——卡嘉的头上。然而向来成功率极高的卡嘉竟意外失手了。卡嘉罕见地受到了高层的惩罚，具体的行动过程也被禁止提起。但卡嘉本人似乎对此不甚在意，依旧对外宣称这次行动取得了“预料般的成功”。至于究竟成功在了什么地方——谁知道呢，总不能是那间被纳入了摧毁计划，却毫发无损的实验室吧。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030205"
+  },
+  UI_CHAR_DATA_TEXT_32030301 = {
+    ContentEN = "Katya loves beauty in all its forms: a beautifully laid plan, a beautifully executed mission... and, of course, beautiful clothes and bombs. She takes great care tying her long pink hair into twin ponytails, then decks herself out with toy kittens on her arms, clothes, and around her neck. Kittens are beautiful creatures. Pink kittens are even better. Even her bomb casings are carefully fashioned in their likeness. And when it comes to her enemies, she likes to give them a beautiful send-off.",
+    ContentFR = "Katya aime tout ce qui est beau : les beaux plans, les belles opérations... et bien sûr, les beaux vêtements et les belles bombes.\nElle prend grand soin d’attacher ses longs cheveux roses en deux couettes, puis accroche de petites peluches en forme de chat à ses bras, à son corps et autour de son cou.\nLes chats sont de très jolies créatures. Et lorsqu’ils sont roses, ils sont encore plus adorables. C’est pourquoi elle confectionne même les coques de ses bombes avec le plus grand soin, pour leur donner l’apparence de petits chats roses.\nMême face à ses ennemis, Katya tient à leur offrir une belle fin.",
+    ContentJP = "カーチャは、きれいなものなら何でも好きだ。鮮やかな計画、見事な作戦……もちろん、かわいい服や爆弾も。ピンクの長い髪を丁寧にツインテールに結び、腕や体、首元には子猫のぬいぐるみを飾る。子猫はかわいい。ピンクなら、もっとかわいい。だから爆弾の外装まで、手間をかけてピンクの子猫の形に仕上げる。敵にだって、せっかくならきれいな最期を用意してあげたい。それがカーチャなのだ。",
+    ContentKR = "카지아는 아름다운 계획과 아름다운 작전을 좋아한다… 물론 아름다운 옷과 폭탄도 빼놓을 수 없다. 긴 분홍색 머리를 정성껏 양갈래로 묶고 팔과 몸, 목에도 아기 고양이 인형을 매단다. 아기 고양이는 그 자체로도 아름답지만, 분홍색이라면 더더욱 아름답다. 그래서—— 폭탄의 겉모양까지 분홍색 아기 고양이를 본떠 정성껏 만든다. 상대가 적이라 해도, 카지아는 아름다운 결말을 선사하고 싶어 한다.",
+    ContentTC = "卡嘉喜歡一切漂亮的東西：漂亮的計劃，漂亮的行動……當然，還有漂亮的衣服和炸彈。她會認真地將自己的粉色長髮綁成雙馬尾，再在手臂上、身上和脖頸處系上小貓玩偶。小貓是一種很漂亮的生物，如果是粉色的就更漂亮了——所以，就連炸彈的外殼也會被精心做成粉色小貓的模樣。即使是面對敵人，卡嘉也會想給對方一個漂亮的結局。",
+    TextMapContent = "卡嘉喜欢一切漂亮的东西：漂亮的计划，漂亮的行动……当然，还有漂亮的衣服和炸弹。她会认真地将自己的粉色长发绑成双马尾，再在手臂上、身上和脖颈处系上小猫玩偶。小猫是一种很漂亮的生物，如果是粉色的就更漂亮了——所以，就连炸弹的外壳也会被精心做成粉色小猫的模样。即使是面对敌人，卡嘉也会想给对方一个漂亮的结局。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030301"
+  },
+  UI_CHAR_DATA_TEXT_32030302 = {
+    ContentEN = "Tucked away at the back of Katya's room is a copy of <I>Introduction to Mechanical Engineering</>, torn in two. Faint traces of glue remain along the broken spine. Inside, the pages are mottled with notes in different hands and frantic scrawls of \"DIE\".",
+    ContentFR = "Tout au fond de la chambre de Katya se trouve un exemplaire du <I>Introduction à l’ingénierie mécanique</>, déchiré en deux. Des traces de colle sont encore visibles le long de la reliure brisée.\nÀ l’intérieur, les pages sont couvertes de notes griffonnées de différentes écritures, ainsi que d’innombrables « Crève ! » tracés avec une rage presque frénétique.",
+    ContentJP = "カーチャの部屋の奥深くに、真っ二つに引き裂かれた『機械工学入門』がある。裂けた背の部分には、かすかに糊の跡が残っている。ページを開くと、筆跡の異なる書き込みがあちこちに見られ、その上を、狂ったように書き殴られた「死ね」の文字が埋め尽くしている。",
+    ContentKR = "카지아의 방 가장 깊숙한 곳에는 두 동강 난 〈기계공학 입문〉이 한 권 놓여 있다. 갈라진 책등에는 풀 자국이 희미하게 남아 있고, 책장을 펼치면 제각각 다른 필체로 적힌 얼룩진 메모와 미친 듯이 휘갈긴 '죽어'라는 글자가 페이지 곳곳을 뒤덮고 있다.",
+    ContentTC = "卡嘉房間的最深處有一本被撕成兩半的《機械工程入門》，書脊斷裂處隱約殘留著膠水痕跡，翻開內頁只見字跡不一的斑駁筆記，以及遍布書頁的狂亂「去死」字樣。",
+    TextMapContent = "卡嘉房间的最深处有一本被撕成两半的《机械工程入门》，书脊断裂处隐约残留着胶水痕迹，翻开内页只见字迹不一的斑驳笔记，以及遍布书页的狂乱“去死”字样。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030302"
+  },
+  UI_CHAR_DATA_TEXT_32030303 = {
+    ContentEN = "Katya's hands are covered in calluses and small scars, with a few old burns among them.",
+    ContentFR = "Les mains de Katya portent de nombreuses callosités et de petites cicatrices, ainsi que plusieurs traces de brûlures.",
+    ContentJP = "カーチャの手には、いくつものたこと細かな傷がある。ところどころに、火傷の痕も残っている。",
+    ContentKR = "카지아의 손에는 굳은살과 자잘한 흉터가 많고, 불에 덴 자국까지 몇 군데 남아 있다.",
+    ContentTC = "卡嘉手上有很多繭和細小的傷痕，甚至還有幾處被火燎過的痕跡。",
+    TextMapContent = "卡嘉手上有很多茧和细小的伤痕，甚至还有几处被火燎过的痕迹。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030303"
+  },
+  UI_CHAR_DATA_TEXT_32030304 = {
+    ContentEN = "Katya keeps an old notebook in excellent condition. Its contents are a jumble: sketches of exoskeletons unlike the models currently in service, scattered notes on bills and debts. It clearly belonged to someone else. Katya's handwriting is neither so neat nor so rigid, and she has no debts to her name.",
+    ContentFR = "Katya possède un vieux carnet de notes qu’elle conserve précieusement. Ses pages sont remplies d’informations consignées dans le désordre : des ébauches de plusieurs modèles d’exosquelettes différents de ceux actuellement en service, des factures éparses et des traces de dettes impayées.\nCe carnet n’appartenait manifestement pas à Katya à l’origine. Elle n’a ni cette écriture si soignée et rigide, ni la moindre dette à rembourser.",
+    ContentJP = "カーチャが大切に保管している古い手帳には、さまざまな事柄が雑然と書き留められている。現在使われている規格とは異なる数種類の外骨格の設計案に、細々とした支払いの明細や借金の記録。元の持ち主がカーチャでないことは明らかだ。彼女の字は、これほど几帳面で堅苦しくはないし、借金もしていない。",
+    ContentKR = "카지아는 낡은 원고 한 권을 잘 보관하고 있다. 그 안에는 현행 제식과 다른 외골격 설계 초안 몇 가지를 비롯해 자잘한 청구서와 채무 기록 같은 온갖 내용이 두서없이 적혀 있다. 하지만 이 원고의 본래 주인은 카지아가 아닌 게 분명하다. 그녀는 이렇게 반듯하고 틀에 박힌 글씨를 쓰지도 않고, 빚을 지고 있지도 않기 때문이다.",
+    ContentTC = "卡嘉有一本保存得很好的舊手稿，裡面凌亂地記載了各種事項，包括幾種與現役制式不同的外骨骼草稿，零零碎碎的帳單和欠款記錄。這本手稿的原主人顯然不是卡嘉，她既沒有這般齊整且刻板的字跡，身上也沒有背負欠款。",
+    TextMapContent = "卡嘉有一本保存得很好的旧手稿，里面凌乱地记载了各种事项，包括几种与现役制式不同的外骨骼草稿，零零碎碎的账单和欠款记录。这本手稿的原主人显然不是卡嘉，她既没有这般齐整且刻板的字迹，身上也没有背负欠款。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030304"
+  },
+  UI_CHAR_DATA_TEXT_32030305 = {
+    ContentEN = "Katya's plans never fail. Even when things look hopeless, some miraculous twist of fate always saves the day. The attack on the Aeolipile was the one exception: two bombs secretly planted in a research laboratory turned out to be duds, and the demolition plan failed. Everyone said her luck had finally run out. Only Katya knew that this time, luck really had been on her side. Or rather, it was \"luck\" she had made for herself. Her teacher was gone. But she could still save something her teacher had loved, even if it was only a laboratory.",
+    ContentFR = "Les plans de Katya n’échouent jamais. Même dans les situations les plus désespérées, un retournement de situation presque miraculeux finit toujours par lui sourire.\nSeule l’opération contre les Éolipyliens fit exception. Deux bombes, secrètement placées dans un laboratoire de mécanique, n’explosèrent pas, entraînant directement l’échec du plan de destruction.\nTout le monde prétendit que Katya avait enfin épuisé sa réserve de chance. Mais elle seule savait que, cette fois, la chance lui avait véritablement souri.\nOu plutôt, qu’elle avait elle-même forgé cette « chance » de ses propres mains.\nPuisqu’elle n’avait pas pu retenir son mentor, elle pouvait au moins préserver ce que celle-ci avait aimé. Même s’il ne s’agissait que d’un simple laboratoire.",
+    ContentJP = "カーチャの計画は失敗しない。どれほど絶望的な状況に陥っても、必ず奇跡のような逆転の機会が訪れる。ただ一度、工学錬金院を狙った作戦だけは例外だった。ある機械研究室に密かに仕掛けた二発の爆弾が不発に終わり、破壊計画は失敗したのだ。誰もがカーチャの運も尽きたと言った。けれども、今回こそ幸運の女神が自分に微笑んだのだと、彼女だけは知っていた。いや、それは彼女が自らの手で作り出した「幸運」だった。先生を引き留められなかったのなら、せめて先生が愛したものだけでも残そう。たとえ、研究室一つだけでも。",
+    ContentKR = "최악의 상황에서도 기적 같은 반전이 찾아오곤 했기에, 카지아의 계획에는 실패란 없었다. 단 한 번, 공학 연금원을 겨냥한 작전만은 달랐다. 어느 기계 연구실에 몰래 설치해 둔 폭탄 두 개가 모두 불발되면서 파괴 계획이 수포로 돌아갔다. 사람들은 카지아의 행운도 다했다고 여겼지만, 그녀는 이번에야말로 행운이 자신의 편이었다는 사실을 알고 있었다. 아니, 정확히는 카지아가 제 손으로 만들어 낸 '행운'이었다—— 스승은 붙잡아 둘 수 없었지만, 스승이 사랑했던 연구실 하나만큼은 남겨 두고 싶었으니까.",
+    ContentTC = "卡嘉的計劃從不失敗，即使遭遇了最壞的境況，她也總能碰上奇蹟般的轉機。只有那次針對工程煉金院的行動是個意外：兩枚被秘密安放在某機械實驗室裡的炸彈變成了啞炮，直接導致了摧毀計劃的失敗。儘管大家都說是卡嘉的好運氣用光了，但只有卡嘉自己知道，幸運之神這次是真的眷顧了她。又或者說，這是她自己給自己親手創造的「幸運」——沒辦法留住老師，那就留住老師熱愛過的事物吧，即使只是一間實驗室。",
+    TextMapContent = "卡嘉的计划从不失败，即使遭遇了最坏的境况，她也总能碰上奇迹般的转机。只有那次针对工程炼金院的行动是个意外：两枚被秘密安放在某机械实验室里的炸弹变成了哑炮，直接导致了摧毁计划的失败。尽管大家都说是卡嘉的好运气用光了，但只有卡嘉自己知道，幸运之神这次是真的眷顾了她。又或者说，这是她自己给自己亲手创造的“幸运”——没办法留住老师，那就留住老师热爱过的事物吧，即使只是一间实验室。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030305"
+  },
+  UI_CHAR_DATA_TEXT_32030401 = {
+    ContentEN = "Katya would never forget the streets where she had lived before she turned ten: a hellhole of black, stinking drains, rotting rats and rubbish piled above head height. She roamed that hell with her fellow orphans, stealing, snatching and swindling. They would do anything to satisfy the most basic urge of all: to stay alive. Hunger shadowed her entire childhood, impossible to shake off.\nAs a child, Katya was small and weak, not even particularly fast. But she was clever, and she soon discovered the secret to a good con: the kinder the mark, the easier the job. So when a soft-spoken boy appeared among the street children, he became her prime target.\nThe weak often prey on those weaker than themselves. The kind ones are easier still. There is no need for an elaborate con. Katya lay on the ground clutching her stomach and made herself sound weak. She told him she had gone two whole days without food, that her stomach burned as though there were a fire inside it. The boy hesitated for a long time. At last, he took a piece of bread from inside his clothes, carefully broke it in two and offered her half.\n\"A kind lady gave it to me,\" he said. \"You can have half. It'll make you feel better.\"\nWhat was his name? Katya could not remember. Perhaps she had never asked. What did it matter? Kindness could not survive in the slums, and the names of the dead would be forgotten. All the same, that winter she shared some old newspapers with him to keep him warm, along with a self-heating hand warmer she had cobbled together.\nThe boy starved to death late one night. His corpse was worth even less than a vagrant's — the drunks who froze to death in the streets usually had a few copper coins on them.\nHe had nothing.\nKatya couldn't help laughing. See? This was how the good ones always ended up. But as she laughed, the north wind stung her eyes. She rubbed them, and her palms came away wet.",
+    ContentFR = "Katya n’oublierait jamais les ruelles où elle avait vécu avant ses dix ans. Un véritable enfer fait de caniveaux noirs et nauséabonds, de cadavres de rats en décomposition et de montagnes d’ordures plus hautes qu’un homme.\nAvec ses compagnons d’infortune, tous orphelins comme elle, elle errait dans cet enfer, volant, pillant, escroquant, prête à tout pour satisfaire le plus primitif des instincts : survivre.\nLa faim ne la quittait jamais. Telle une ombre impossible à chasser ou à saisir, elle avait assombri toute son enfance.\nPetite et chétive, Katya n’était même pas capable de courir vite. Mais son intelligence lui avait rapidement permis de découvrir le secret d’une bonne escroquerie : plus une personne était généreuse, plus il était facile de la piéger.\nC’est ainsi que ce garçon des rues, qui parlait toujours d’une voix douce, devint naturellement sa proie favorite.\nLes faibles s’en prennent souvent à plus faibles qu’eux. Quant aux faibles qui ont bon cœur, ils sont encore plus faciles à duper. Inutile même de recourir à de véritables mensonges.\nAllongée par terre, se tenant le ventre, Katya lui raconta d’une voix volontairement épuisée qu’elle n’avait rien mangé depuis deux jours et qu’une douleur brûlante lui dévorait l’estomac.\nLe garçon hésita longuement. Puis il sortit finalement un morceau de pain de sa veste, le rompit délicatement en deux et en tendit une moitié à Katya.\n« C’est une gentille dame qui me l’a donné, expliqua-t-il. Je t’en donne la moitié. Comme ça, tu n’auras plus mal au ventre. »\nComment s’appelait ce garçon ? Katya ne s’en souvenait plus. Peut-être ne le lui avait-elle même jamais demandé.\nDe toute façon, cela n’avait aucune importance. La bonté ne permettait pas de survivre dans les bidonvilles, et les noms des morts étaient condamnés à l’oubli.\nPourtant, cet hiver-là, Katya lui avait donné quelques vieux journaux pour se protéger du froid, ainsi qu’une chaufferette qu’elle avait assemblée elle-même.\nLe garçon finit par mourir de faim, au beau milieu d’une nuit.\nSon cadavre avait encore moins de valeur que celui d’un vagabond. Après tout, on pouvait parfois récupérer quelques pièces de cuivre sur les vagabonds morts de froid dans la rue après avoir trop bu.\nLui n’avait rien.\nKatya ne put s’empêcher de rire.\nVous voyez ? Voilà ! Les bonnes âmes finissent toujours de la même manière.\nMais à force de rire, le vent du nord finit par lui piquer les yeux. Katya se les frotta, et lorsqu’elle retira ses mains, ses paumes étaient humides.",
+    ContentJP = "十歳になるまで暮らしたあの路地を、カーチャは決して忘れない。黒く濁ったどぶ、腐ったネズミの死骸、人の背丈を超えるごみの山。そこは地獄だった。同じ孤児の仲間たちとその中を駆け回り、盗み、奪い、騙した。生きたい。ただそれだけの、むき出しの欲求に突き動かされ、何でもした。空腹は片時も離れなかった。払うことも掴むこともできない暗雲のように、幼い日々を覆い尽くしていた。\n 幼いカーチャは小柄で力も弱く、足さえ速くなかった。それでも頭はよく回り、人を騙すこつをすぐに掴んだ。優しい人間ほど、簡単に引っかかる。だから、路上暮らしの子供たちの中に、いつも小さな声で穏やかに話すあの子が現れた時、真っ先に狙いをつけた。\n 弱い者は、自分より弱い者に牙をむく。相手がお人好しなら、なおさらたやすい。「騙す」と呼べるほどの手練手管さえいらなかった。カーチャは地面に横たわって腹を押さえ、わざと弱々しい声を出した。丸二日、何も食べていない。お腹の中が燃えているみたいに痛い。あの子は長いこと迷っていたが、やがて懐からパンを取り出すと、そっと割ってカーチャに差し出した。\n 「親切なおばさんがくれたんだ。半分あげる。食べたら、お腹も痛くなくなるよ」\n あの子は何という名前だったか。カーチャは覚えていない。聞いたことさえなかったのかもしれない。覚えても意味はない。優しさだけでは、この貧民街で生きていけない。死んだ人間の名前など、いずれ忘れられる。それでもその冬、カーチャはあの子に、寒さをしのぐ古新聞を少しと、自分で組み立てた小さなカイロを分けてやった。\n あの子は、ある夜更けに餓死した。その亡骸には、浮浪者の死体ほどの価値さえなかった。酔いつぶれて道端で凍え死んだ浮浪者なら、服を探れば銅貨の数枚くらいは出てくるものだ。\n あの子は、何一つ持っていなかった。\n カーチャは思わず笑った。ほら、やっぱり。お人好しの行き着く先なんて、みんな同じだ。けれど笑っているうちに、北風が目にしみた。目元をこすると、手のひらがぐっしょりと濡れた。",
+    ContentKR = "카지아는 열 살이 되기 전까지 살았던 뒷골목을 평생 잊지 못한다——시커먼 시궁창과 썩어 가는 쥐 사체, 사람 키보다 높이 쌓인 쓰레기 더미가 뒤엉킨 지옥이었다. 그곳에서 같은 처지의 고아들과 떠돌던 카지아는 도둑질과 강탈, 사기를 일삼았다. '생존'이라는 원초적인 욕망 앞에서는 못 할 짓이 없었다. 그림자처럼 따라붙던 굶주림은 떨쳐 낼 수도 붙잡을 수도 없는 먹구름이 되어 그녀의 어린 시절을 온통 뒤덮었다.\n어릴 적 카지아는 몸집도 작고 힘도 약해 달리기마저 느렸지만, 영리한 머리 덕에 사기 치는 요령만큼은 금세 깨쳤다. 선량한 사람일수록 쉽게 속아 넘어간다는 사실이었다. 늘 조곤조곤 말하던 아이가 부랑아들 사이에 나타났을 때, 그 아이가 카지아의 가장 만만한 사냥감이 된 것도 그래서였다.\n약자는 종종 자신보다 더 약한 이를 향해 칼을 겨눴다. 착한 약자는 더 만만해서, '사기'라고 부를 만한 수법조차 필요 없었다. 카지아는 바닥에 드러누워 배를 움켜쥐고는 아이에게 이틀째 먹을 것을 구하지 못해 배 속이 불타는 듯 아프다며 일부러 기운 없는 목소리로 하소연했다. 아이는 한참을 망설이다 끝내 품에서 빵 한 조각을 꺼내 조심스럽게 반으로 나눠 카지아에게 건넸다.\n\"마음씨 좋은 아주머니가 주셨어.\" 아이가 말했다. \"반 줄게. 그러면 배가 안 아플 거야.\"\n그 아이의 이름은 무엇이었을까? 카지아는 기억하지 못했고, 어쩌면 애초에 물어본 적조차 없었을지 모른다. 어차피 의미 없는 일이었다. 착한 사람은 빈민가에서 살아남지 못하고, 죽은 자의 이름은 결국 잊히기 마련이니까. 그래도 그해 겨울, 카지아는 아이에게 추위를 막을 헌 신문지 몇 장과 직접 조립한 발열 손난로를 나누어 주었다.\n아이는 결국 어느 깊은 밤에 굶어 죽었다. 그 시체는 부랑자의 시체보다도 값어치가 없었다. 술에 취해 거리에서 얼어 죽은 부랑자들은 몸을 뒤지면 대개 동전 몇 닢쯤은 나오곤 했으니까.\n아이에게는 아무것도 없었다.\n카지아는 웃음을 참지 못했다. 거봐, 거봐. 착한 사람들은 언제나 똑같은 결말을 맞는다니까. 그렇게 웃고 또 웃다가 그만 북풍에 눈이 시려 왔다. 카지아가 눈을 비비자 손바닥이 축축하게 젖어 있었다.",
+    ContentTC = "卡嘉永遠不會忘記自己十歲前生活過的街巷——那是由污黑的臭水溝、餿掉的老鼠屍體、以及比人還高的垃圾堆組成的地獄。她和同為孤兒的同伴們在這地獄裡流竄，偷竊、搶奪、行騙，最原始的，名叫「生存」的欲望驅使著他們無所不為。飢餓感如影隨形，像一片趕不走又抓不到的陰霾，籠罩了她的整個童年。\n幼時的卡嘉個子小力氣弱，連跑也跑不快，但聰明的頭腦讓她很快發現了行騙的秘訣：越是善良的人越容易上鉤。因此，流浪兒裡那個總是低聲細語的孩子出現時，毫無疑問成為了卡嘉的頭號獵物。\n弱者時常拔刀刺向更弱者，而善良的弱者更加好騙，甚至用不上「騙」這樣高級的話術。卡嘉躺在地上，捂著腹部，故意有氣無力地告訴他，自己已經整整兩天沒有找到吃的東西了，肚子痛得像是有一團火在燒。那孩子猶豫了很久，但最後還是從懷中摸出一塊麵包，小心翼翼地掰開，把遞給卡嘉。\n「這是一個好心的太太給我的，」他說，「分你一半，肚子就不會痛了。」\n那孩子叫什麼名字？卡嘉不記得了，也許她也從未過問。沒有意義的，善良沒辦法在貧民窟裡活下來，而死人的名字注定被遺忘。不過那個冬天，卡嘉還是給他分享了一些用作保暖的舊報紙，以及一個她自己拼裝的自發熱手爐。\n那孩子最後餓死在了一個深夜。他的屍體甚至還不如一個流浪漢的有價值，那些喝醉酒凍死在街頭的流浪漢們，身上往往還能摸出幾個銅幣。\n他什麼也沒有。\n卡嘉忍不住笑出來。看吧看吧，善人總是落得同一個結局。可笑著笑著，她卻不小心被北風迷了眼睛。卡嘉揉了揉眼睛，掌心一片濕漉漉的。",
+    TextMapContent = "卡嘉永远不会忘记自己十岁前生活过的街巷——那是由污黑的臭水沟、馊掉的老鼠尸体、以及比人还高的垃圾堆组成的地狱。她和同为孤儿的同伴们在这地狱里流窜，偷窃、抢夺、行骗，最原始的，名叫“生存”的欲望驱使着他们无所不为。饥饿感如影随形，像一片赶不走又抓不到的阴霾，笼罩了她的整个童年。\n幼时的卡嘉个子小力气弱，连跑也跑不快，但聪明的头脑让她很快发现了行骗的秘诀：越是善良的人越容易上钩。因此，流浪儿里那个总是低声细语的孩子出现时，毫无疑问成为了卡嘉的头号猎物。\n弱者时常拔刀刺向更弱者，而善良的弱者更加好骗，甚至用不上“骗”这样高级的话术。卡嘉躺在地上，捂着腹部，故意有气无力地告诉他，自己已经整整两天没有找到吃的东西了，肚子痛得像是有一团火在烧。那孩子犹豫了很久，但最后还是从怀中摸出一块面包，小心翼翼地掰开，把递给卡嘉。\n“这是一个好心的太太给我的，”他说，“分你一半，肚子就不会痛了。”\n那孩子叫什么名字？卡嘉不记得了，也许她也从未过问。没有意义的，善良没办法在贫民窟里活下来，而死人的名字注定被遗忘。不过那个冬天，卡嘉还是给他分享了一些用作保暖的旧报纸，以及一个她自己拼装的自发热手炉。\n那孩子最后饿死在了一个深夜。他的尸体甚至还不如一个流浪汉的有价值，那些喝醉酒冻死在街头的流浪汉们，身上往往还能摸出几个铜币。\n他什么也没有。\n卡嘉忍不住笑出来。看吧看吧，善人总是落得同一个结局。可笑着笑着，她却不小心被北风迷了眼睛。卡嘉揉了揉眼睛，掌心一片湿漉漉的。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030401"
+  },
+  UI_CHAR_DATA_TEXT_32030402 = {
+    ContentEN = "Across the way stood a large Phoxichor engine. Engineers from the Aeolipile arrived to service it at intervals of a little over a month, cases in hand. Nearly all were Solarian. They hurried past with their eyes fixed straight ahead. Wealthy, pressed for time and too proud to squabble with slum children over a little money, they were perfect targets for a practised petty thief like Katya.\nShe had expected to spend her whole life this way: scrabbling and swindling in filthy back alleys, laughing at the kind-hearted fools she ran rings around, watching people die and others pour in to take their place. Until one day, she too would be another rotting corpse.\nThen she met the woman. It was another cold winter morning. A middle-aged engineer, bundled in a thick coat, was carrying a case of equipment for servicing the engine. Katya could not see her face. Only the outlines of two horns beneath her scarf gave her away as a Charon.\nThat was a small surprise, but it did not change Katya's plan. She darted out from a corner, jostled the woman off balance with practised ease and lifted her purse. Katya was a little older now, no longer the frail child she had been. She could weave through the streets and alleys, stealing as she went.\nThe woman chased Katya down two streets and finally cornered her in her temporary \"secret hideout\". She reclaimed her purse and gave Katya two raps on the head. Katya muttered and was about to talk back when the scolding abruptly stopped. The woman was looking at a heap of small mechanical devices in a corner of the room.\n\"These...\" She sounded surprised. \"Did you make all of them?\"\nKatya had. She had always liked digging through rubbish for odds and ends, then assembling them into little mechanical contraptions that could give people a fright.\nFor a moment, the question caught Katya completely off guard. Well-dressed people had only ever hurled abuse at her. No one had ever taken an interest in her \"inventions\". Not one of her well-practised lies would come to her lips. She could only blush and nod.\nFrom the jumble of metal, the woman picked up a mechanical arm that had snapped in half and studied it with interest.\n\"You're good with your hands,\" she told Katya, deftly fitting the mechanism back together. \"Hands like yours should be making things that improve people's lives. Not stealing.\" She paused. \"Tell me, can you read?\"\n\"A—A little...\"\n\"That's enough to start with. Here, take this. Given time, you could become a fine engineer.\"\nKatya took the repaired arm and a somewhat worn copy of <I>Introduction to Mechanical Engineering</>. She never got a clear look at the woman's face. But the woman's words took hold of her like a spell.\nI could be an engineer too, Katya thought. I could build myself a good life with these hands, and walk in the sunlight with my head held high.",
+    ContentFR = "De l’autre côté du quartier se trouvait un imposant Moteur Phoxichor. Toutes les cinq ou six semaines environ, des ingénieurs de l’Académie d’Alchimie venaient l’inspecter, une mallette à la main.\nCes gens, presque tous des Solariens, marchaient d’un pas pressé sans regarder autour d’eux. Mais ils constituaient aussi des cibles idéales : ils avaient de l’argent, étaient toujours pressés et ne daignaient pas perdre leur temps à se disputer avec les enfants des bidonvilles pour quelques pièces.\nPour Katya, habituée aux petits larcins, c’étaient des proies rêvées.\nElle pensait alors que sa vie se poursuivrait toujours ainsi : traîner dans les ruelles sordides, escroquer les passants, éclater de rire en voyant toutes sortes de bonnes âmes se faire berner, regarder les gens mourir et d’autres prendre leur place... jusqu’au jour où elle rejoindrait elle aussi les cadavres en décomposition.\nPuis elle rencontra cette femme.\nC’était un autre matin d’hiver, et l’air était glacial. Une ingénieure d’âge mûr avançait, enveloppée dans un épais manteau, une mallette contenant ses outils d’entretien du moteur à la main.\nKatya ne distinguait pas son visage. Mais les deux bosses qui déformaient son écharpe suffisaient à lui faire comprendre qu’il s’agissait d’une Charon.\nCette découverte la surprit légèrement, sans pour autant la détourner de son plan.\nElle surgit d’un coin de rue, heurta habilement la femme au point de la faire trébucher et lui déroba sa bourse.\nKatya avait un peu grandi depuis son enfance. Elle n’était plus aussi faible qu’autrefois et pouvait désormais se faufiler dans les rues pour voler à la tire.\nCe jour-là, son larcin se termina par une course-poursuite de deux rues. La femme finit par la coincer dans ce que Katya appelait sa « base secrète provisoire ».\nElle récupéra sa bourse, puis donna deux petites tapes sur la tête de Katya pour la punir.\nKatya marmonna quelques mots, prête à répliquer, lorsque les remontrances de la femme s’interrompirent brusquement.\nSon regard venait de se poser sur un coin de la pièce, où de nombreux petits mécanismes étaient éparpillés dans le plus grand désordre.\n« Tout ça... demanda-t-elle, visiblement surprise. C’est toi qui l’as fabriqué ? »\nOui, tout cela était bien l’œuvre de Katya.\nElle avait toujours aimé fouiller les tas d’ordures à la recherche de pièces et de débris mécaniques, qu’elle assemblait ensuite pour fabriquer de petits engins capables de faire sursauter les gens.\nCette question inattendue la laissa un instant sans voix.\nD’ordinaire, les gens bien habillés ne lui adressaient que des insultes méprisantes. Jamais personne ne s’était intéressé à ses « inventions ».\nPour la première fois, les mensonges qu’elle avait pourtant répétés des centaines de fois lui restèrent coincés dans la gorge.\nLe visage rouge, elle se contenta de hocher la tête.\nLa femme ramassa parmi les pièces métalliques une main mécanique à moitié brisée, et l’examina avec curiosité.\n« Tu as des mains habiles, lui dit-elle tout en réparant l’objet avec une aisance remarquable. Des mains comme les tiennes devraient servir à créer des choses qui apportent du bonheur aux autres, pas à voler. »\nElle marqua une pause.\n« Dis-moi, petite, tu sais lire ? »\n« Un... un petit peu. »\n« C’est suffisant. Tiens, prends ça. Avec le temps, tu deviendras peut-être une excellente ingénieure. »\nKatya reçut de ses mains la pièce mécanique réparée, ainsi qu’un exemplaire déjà un peu usé d’<I>Introduction à l’ingénierie mécanique</>.\n \nElle ne sut jamais à quoi ressemblait le visage de cette femme. Mais ses paroles restèrent gravées dans son esprit, comme une formule magique.\nMoi aussi, je peux devenir ingénieure, pensa Katya. Moi aussi, je peux devenir quelqu’un qui construit son bonheur de ses propres mains, quelqu’un qui peut marcher au grand jour, la tête haute.",
+    ContentJP = "街区の向かいには、大型のイコルエンジンが据えられていた。一か月と少しおきに、錬金院から鞄を提げた技師がやってくる。そのほとんどがソラの民で、脇目も振らず、せわしなく歩いていく。だが、これほど都合のいい獲物もなかった。金があり、時間に追われ、少々盗まれたところで貧民街の子供など相手にしない。盗みを日常としていたカーチャには、うってつけの相手だった。\n ずっとこうして生きていくのだろうと、カーチャは思っていた。汚れきった裏路地を這い回り、人を騙し、手玉に取ったお人好したちを見ては笑う。周りでは誰かが死に、また誰かが流れ着く。やがて自分も、腐っていく死骸の一つになる。\n あの女性に出会うまでは。冬がまた巡ってきた、冷え込む朝のことだった。中年の女性技師は厚い外套に身を包み、エンジンの点検道具が入った鞄を提げていた。顔はよく見えなかったが、マフラーに二か所、出っ張りがあった。それでカロン族だとわかった。\n 少し意外には思ったものの、やることは変わらない。カーチャは物陰から駆け出し、慣れた手つきで女性にぶつかってよろけさせ、ポケットから財布を抜き取った。少し成長したカーチャは、もう幼い頃ほど非力ではなく、通りや路地を駆け抜けながら盗みを働けるようになっていた。\n だが、その日は二本先の通りまで追いかけられ、しまいには「仮の秘密基地」に逃げ込んだところで捕まった。女性は財布を取り返し、罰としてカーチャの頭をこつんと二度叩いた。カーチャがぶつぶつ言いながら言い返そうとした時、女性の小言がふいに途切れた。その目は、小さな機械がいくつも転がる部屋の隅に向けられていた。\n 「これ……全部、あなたが作ったの？」少し驚いたような声だった。\n 確かに、すべてカーチャが作ったものだった。ごみの山からがらくたを拾い集めては、誰かをあっと言わせるような機械仕掛けの小物に組み上げる。それが、昔から好きだった。\n 思いもよらない問いかけに、カーチャは一瞬、呆気に取られた。身なりのいい大人たちから浴びせられるのは、いつもひどい罵りだけだった。自分の「発明」に目を向けた人など、一人もいない。何百回と使ってきた口先だけの言葉が、なぜか出てこなかった。顔を真っ赤にして、ただ頷くことしかできなかった。\n 女性は金属のがらくたの中から、半ばで折れた機械の腕を拾い上げ、興味深そうに眺めた。\n 「器用な手をしているのね」手際よく機械を組み直しながら、女性は言った。「その手は、人を幸せにするものを作るために使わなくちゃ。盗みに使うものじゃないわ」少し間を置いて、尋ねた。「あなた、字は読める？」\n 「少し……なら」\n 「それなら十分よ。これを持っていきなさい。いつか、立派な技師になれるかもしれないわ」\n カーチャは直された機械の腕と、少し使い込まれた『機械工学入門』を受け取った。結局、女性がどんな顔をしていたのかはわからずじまいだった。それでもその言葉は、まるで魔法のように、カーチャの頭から離れなくなった。\n 私も、技師になれる。カーチャは思った。私だって、この手で幸せを掴める。日の当たる場所を、胸を張って歩けるんだ。",
+    ContentKR = "거리 맞은편에는 대형 폭시코르 엔진 장치가 있었고, 한 달 남짓한 주기로 연금원 기술자들이 가방을 들고 찾아왔다. 항상 시간에 쫓기는 그들은 대부분 솔라였고, 주머니 사정이 넉넉해서 고작 푼돈 때문에 빈민가 아이들과 실랑이를 하려 들지 않는 덕분에, 좀도둑질에 이골이 난 카지아에게는 더없이 좋은 표적이었다.\n카지아는 자신이 평생 더럽고 구질구질한 뒷골목에서 사기를 치고, 선량한 사람들이 제 꾐에 넘어가 쩔쩔매는 꼴을 보며 실컷 웃고, 주변에서 누군가 죽어 나가도 끊임없이 새로운 사람들이 그 자리를 메우는 모습을 지켜보다가, 결국에는 다른 사람들과 같이 썩어 문드러진 시체 꼴이 될 거라고 여겼다.\n그 여자를 만나기 전까지는. 다시 겨울이 찾아온 어느 추운 아침, 두꺼운 외투 차림의 한 중년 여성 기술자가 엔진 점검용 가방을 들고 나타났다. 얼굴은 잘 보이지 않았지만, 목도리의 두 군데가 볼록 솟아 있는 모습을 보고, 카지아는 그녀가 카론이라는 사실을 알아챘다.\n조금 놀랐지만, 카지아는 계획을 바꿀 생각이 없었다. 지금은 어릴 때보다 몸집도 커지고 힘도 붙어서 골목을 누비며 도둑질하는 정도는 거뜬했으니까. 카지아는 모퉁이에서 뛰쳐나와 익숙한 솜씨로 일부러 여자에게 부딪쳤고, 그녀가 휘청이는 틈을 타 돈주머니를 슬쩍했다.\n하지만 여자는 두 블록이나 떨어진 '임시 비밀기지'까지 뒤쫓아와 돈주머니를 되돌려 받고는, 벌이라도 주듯 카지아의 머리를 콩콩 쥐어박았다. 투덜대는 카지아가 말대꾸를 하려 했지만, 여자는 쏟아내던 잔소리를 갑자기 멈춘 후, 작은 기계들이 이리저리 널브러져 있는 방 한구석을 바라보았다.\n\"저 기계들...\" 여자가 놀란 듯한 목소리로 물었다. \"다 네가 만든 거니?\"\n카지아는 쓰레기 더미에서 온갖 잡동사니를 찾아서 사람들을 깜짝 놀라게 할 만한 새로운 기계로 조립하는 걸 좋아했고, 그 기계들은 전부 그녀가 직접 만든 결과물이었다.\n뜻밖의 질문에 카지아는 순간 멍해졌다. 번듯한 옷을 입은 사람들 중에서 험한 욕설을 퍼붓지 않고 자신의 '발명품'에 관심을 보인 사람은 처음이었다. 사람들에게 거짓말을 할 때 몇 번이고 써먹었던 말조차 입 밖으로 나오지 않아, 카지아는 얼굴을 붉힌 채 고개만 끄덕였다.\n여자는 금속 잡동사니들 사이에서 반쯤 부서진 기계 팔을 집어 들고, 흥미롭다는 듯 살펴보았다.\n\"손재주가 정말 좋구나.\" 여자는 능숙하게 기계를 조립하며 카지아에게 말했다. \"그런 손으로는 도둑질을 할 게 아니라, 사람들에게 도움이 되는 물건을 만들어야 해.\" 여자는 잠시 말이 없다가 질문을 던졌다. \"얘, 글은 읽을 줄 아니?\"\n\"많이는 아니고... 조금.\"\n\"그 정도면 충분해. 자, 이걸 받으렴. 기회가 되면 너도 훌륭한 기술자가 될 수 있을 거야.\"\n여자는 수리가 끝난 기계 팔과 조금은 낡은 〈기계공학 입문〉을 카지아에게 건넸다. 끝까지 여자의 얼굴은 제대로 보지 못했지만, 카지아는 마법의 주문처럼 그녀가 했던 말을 머릿속에 깊이 새겼다.\n'나도 기술자가 될 수 있어.' 카지아는 생각했다. '나도 내 손으로 행복을 거머쥐고, 햇빛 아래를 당당히 걷는 거야.'",
+    ContentTC = "街區對面有一台大型月髓引擎裝置，每隔一個多月，總會有從煉金院來的工程師拎著箱子出現。這些人——幾乎都是索拉之民——他們目不斜視，步履匆匆，但也是極佳的下手目標：有錢，趕時間，不屑為了一點錢財與貧民窟的孩子們糾纏。對於習慣了小偷小摸的卡嘉來說，他們簡直是最好的下手對象。\n卡嘉原以為自己會一直這樣活著：在藏污納垢的暗巷裡打滾、行騙，看著各式各樣的善人們被耍得團團轉而自己哈哈大笑，看著周圍不斷有人死去又有人湧入，最後自己也變成腐爛屍體的一員。\n直到她遇見了那個女人。那是又一個冬天的早晨，空氣很冷。中年女工程師提著檢修引擎的行李箱，裹在厚厚的大衣裡。卡嘉看不清女人的臉，只從圍巾上的兩處突起判斷，這是一個卡戎之民。\n卡嘉有一絲小驚訝，但這並沒有影響她的計劃。她從角落裡跑出來，熟練地撞了女人一個趔趄，從女人口中掏出錢袋——卡嘉稍微長大了一些，已經不像幼時那般孱弱，可以穿梭在街頭巷尾偷竊了。\n這一天的偷竊以女人追了卡嘉兩條街，最終把她堵在自己的「臨時秘密基地」告終。女人奪回錢袋，敲了兩下卡嘉的腦殼以示懲戒。卡嘉嘟囔了兩聲，正要還嘴，女人的絮叨卻突然停止了——她的視線落在房間一角，那裡橫七豎八地躺著很多小型機械。\n「這些……」女人的聲音似乎有些驚訝，「都是你做的嗎？」\n這些確實都是卡嘉做的。她向來喜歡在垃圾堆裡翻這些雞零狗碎的東西，然後組裝成新的，足夠嚇人一跳的機械小玩意兒。\n出乎意料的詢問讓卡嘉有一瞬的失神——那些衣著光鮮的人們向來只會向她吐出惡毒的辱罵，從未有人關注過她的「發明」。一時間，用了幾百遍的行騙話術竟然無法說出口。她只得漲紅了臉，點點頭。\n女人從卡嘉的金屬雜物裡拈起一條斷了半截的機械手，饒有興致地看了起來。\n「你有一雙靈巧的手。」她對卡嘉說，一邊熟練地拼裝著機器，「這樣的一雙手，應該用來創造那些會給人類帶來福祉的事物。而不應該用來偷東西。」她頓了頓，「小姑娘，你識字嗎？」\n「認識……一點點。」\n「這就夠了。拿著它。假以時日，或許你有機會成為一名優秀的工程師。」\n卡嘉從她手裡接過修好的機械手，還有一本半新不舊的《機械工程入門》。她最終也不知道女人長什麼樣子，但女人的話語卻像魔咒一樣刻在卡嘉的腦海中。\n我也可以成為一名工程師。卡嘉想，我也可以成為一個靠自己的雙手獲得幸福，可以堂堂正正走在陽光之下的人。",
+    TextMapContent = "街区对面有一台大型月髓引擎装置，每隔一个多月，总会有从炼金院来的工程师拎着箱子出现。这些人——几乎都是索拉之民——他们目不斜视，步履匆匆，但也是极佳的下手目标：有钱，赶时间，不屑为了一点钱财与贫民窟的孩子们纠缠。对于习惯了小偷小摸的卡嘉来说，他们简直是最好的下手对象。\n卡嘉原以为自己会一直这样活着：在藏污纳垢的暗巷里打滚、行骗，看着各式各样的善人们被耍得团团转而自己哈哈大笑，看着周围不断有人死去又有人涌入，最后自己也变成腐烂尸体的一员。\n直到她遇见了那个女人。那是又一个冬天的早晨，空气很冷。中年女工程师提着检修引擎的行李箱，裹在厚厚的大衣里。卡嘉看不清女人的脸，只从围巾上的两处突起判断，这是一个卡戎之民。\n卡嘉有一丝小惊讶，但这并没有影响她的计划。她从角落里跑出来，熟练地撞了女人一个趔趄，从女人口中掏出钱袋——卡嘉稍微长大了一些，已经不像幼时那般孱弱，可以穿梭在街头巷尾偷窃了。\n这一天的偷窃以女人追了卡嘉两条街，最终把她堵在自己的“临时秘密基地”告终。女人夺回钱袋，敲了两下卡嘉的脑壳以示惩戒。卡嘉嘟囔了两声，正要还嘴，女人的絮叨却突然停止了——她的视线落在房间一角，那里横七竖八地躺着很多小型机械。\n“这些……”女人的声音似乎有些惊讶，“都是你做的吗？”\n这些确实都是卡嘉做的。她向来喜欢在垃圾堆里翻这些鸡零狗碎的东西，然后组装成新的，足够吓人一跳的机械小玩意儿。\n出乎意料的询问让卡嘉有一瞬的失神——那些衣着光鲜的人们向来只会向她吐出恶毒的辱骂，从未有人关注过她的“发明”。一时间，用了几百遍的行骗话术竟然无法说出口。她只得涨红了脸，点点头。\n女人从卡嘉的金属杂物里拈起一条断了半截的机械手，饶有兴致地看了起来。\n“你有一双灵巧的手。”她对卡嘉说，一边熟练地拼装着机器，“这样的一双手，应该用来创造那些会给人类带来福祉的事物。而不应该用来偷东西。”她顿了顿，“小姑娘，你识字吗？”\n“认识……一点点。”\n“这就够了。拿着它。假以时日，或许你有机会成为一名优秀的工程师。”\n卡嘉从她手里接过修好的机械手，还有一本半新不旧的《机械工程入门》。她最终也不知道女人长什么样子，但女人的话语却像魔咒一样刻在卡嘉的脑海中。\n我也可以成为一名工程师。卡嘉想，我也可以成为一个靠自己的双手获得幸福，可以堂堂正正走在阳光之下的人。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030402"
+  },
+  UI_CHAR_DATA_TEXT_32030403 = {
+    ContentEN = "One winter was enough to turn a person into a beast. Katya had seen that for herself. But how long did it take for a beast to become human again? She did not know. Ever since meeting that Charon engineer, though, she had never stopped trying.\nThe first time, she drew up a meticulous plan. Huddled at \"home\", she pored over <I>Introduction to Mechanical Engineering</> until the pages nearly came loose. She was going to build the greatest machines in the world: machines that could produce an endless supply of food and Phoxichor, and blow anyone who bullied her sky-high...\n\"Run! The cops are coming!\" one of the other street children warned her. Jolted out of her daydreams, Katya dropped the book and ran. She ended up behind the Security Bureau's high walls, feigning remorse. When she was finally released and went \"home\", she found her treasured book torn in two. Who had done it? She had no idea. It could have been anyone. They all mocked her, calling her a stupid duck that dreamed of becoming a swan. Once, she had shrugged it off. Now she understood: skill was useless. She needed more.\nThe second time, at sixteen, Katya applied to the Hyperborean Imperial Military College. She put on her cleanest clothes and drew herself up straight, copying the young ladies' graceful bearing. The day was brilliantly clear. For one brief moment in that dazzling sunlight, she could almost believe she was someone respectable.\n\"You there, the pink-haired Charon. Get the hell out of that line.\"\n\"But sir!\" she protested. \"Charons are allowed to serve the Empire too—\"\n\"Serve? You? Three years ago you stole my money and dumped stove ash over my head, you little gutter rat. Or have you forgotten?\"\nThe illusion of respectability did not last. The burly soldier seized her by the hair, pinned her to the ground and beat her savagely. Her clean clothes were soon filthy. \"Lowborn scum!\" \"Criminal!\" The insults came from every side, while someone stood nearby reading out her criminal record: fraud, theft, extortion... Katya could no longer remember how she had got away. Only how she had stripped off her clothes and washed them, over and over. The dirt and blood had worked into the fabric. They would not wash out, any more than she could wash away her criminal record. At last, she understood: clean clothes were not enough. She needed more.\nThe third time, at seventeen, Katya finally learned the trick. She spent every coin she had saved from years of theft and fraud on a black-market Laurelled Charon badge, and forged a travel permit. Whether it was the quality of the forgeries or Katya's skill as a con artist, she somehow got past the Aeolipile's checks. She then stood out in its selection tests. \"Madam,\" people called as she walked through the streets. Wherever she went, she was met with smiles and flattery. Becoming human had taken so long, season after season, year after year. And yet it could happen so quickly. All it took was the right disguise, and the world changed overnight. Katya revelled in it. She meant to stay on top, with everyone else looking up at her. So when her supervisor at the Aeolipile, a fellow Charon engineer named Clara Brent, advised her to concentrate on her craft, Katya scoffed.\n\"All that 'skill' you keep talking about means nothing next to status.\" Katya toyed disdainfully with a silver coin. \"Admit it. You'd never have let me in if I weren't a Laurelled Charon.\"\n\"I would have. You did exceptionally well in the tests.\" Clara looked at her, quite serious. \"And I've known all along that you're not a Laurelled Charon.\"\n\"Don't you remember?\" She smiled gently. \"We've met before. I gave you a book: <I>Introduction to Mechanical Engineering</>.\"",
+    ContentFR = "Il suffit d’un seul hiver pour qu’un être humain devienne une bête. Katya l’avait déjà vu de ses propres yeux. Mais combien de temps fallait-il à une bête pour redevenir humaine ? Elle l’ignorait. Pourtant, depuis sa rencontre avec cette ingénieure Charon, elle n’avait cessé d’essayer.\nLa première fois, elle s’était fixé un programme minutieux. Recroquevillée dans ce qu’elle appelait son « chez-elle », elle avait lu et relu <I>Introduction à l’ingénierie mécanique</> jusqu’à ce que les pages menacent de se détacher. Elle allait fabriquer les plus grandes merveilles mécaniques du monde ! Des machines capables de produire de la nourriture sans interruption, de générer du Phoxichor et même de faire exploser tous ceux qui osaient s’en prendre à elle...\n« Vite, tire-toi ! Les flics du Bureau de la Sécurité arrivent ! » la prévint un de ses compagnons.\nEncore plongée dans ses rêves, Katya dut abandonner son livre et prendre la fuite. Elle fut finalement contrainte de faire semblant de regretter ses actes derrière les hauts murs du Bureau de la Sécurité.\nLorsqu’elle fut enfin libérée et retrouva son « chez-elle », elle découvrit que son précieux livre avait été déchiré en deux.\nQui avait fait ça ? Katya n’en avait pas la moindre idée. Cela pouvait être n’importe qui. Tous se moquaient d’elle, la traitant de stupide petit canard qui rêvait de devenir un cygne.\nAutrefois, elle n’y aurait pas prêté attention. Mais désormais, elle comprenait : avoir du talent et maîtriser son art ne servait à rien. Il lui fallait davantage.\nLa deuxième fois, Katya avait seize ans. Elle se présenta aux épreuves d’admission de l’École Militaire d’Hyperborea. Elle avait pris soin d’enfiler ses vêtements les plus propres et se tenait bien droite, comme ces jeunes demoiselles à l’allure élégante.\nCe jour-là, le ciel était particulièrement dégagé. Sous l’éclat du soleil, elle eut même, l’espace d’un instant, l’illusion d’être devenue une personne respectable.\n« Hé, toi, la Charon aux cheveux roses ! Sors de ce rang, et plus vite que ça ! »\n« Monsieur le soldat ! tenta-t-elle de protester. Même les Charons ont le droit de servir l’Empire... »\n« Servir l’Empire ? Toi ? T’as déjà oublié que c’est toi, sale vermine, qui m’as volé mon argent il y a trois ans avant de me vider des cendres de fourneau sur la tête ? »\nSon illusion de respectabilité ne dura pas longtemps.\nLe soldat, une véritable brute, l’empoigna par les cheveux, la plaqua au sol et la roua de coups. Ses vêtements propres furent rapidement souillés.\nLes insultes fusaient de toutes parts : « racaille », « criminelle »... Pendant ce temps, quelqu’un énumérait les méfaits consignés dans son dossier au Bureau de la Sécurité : escroquerie, vol, extorsion...\n \nKatya ne se souvenait même plus de la façon dont elle avait quitté les lieux.\nElle se rappelait seulement avoir retiré ses vêtements et les avoir lavés encore et encore. Mais la poussière et le sang avaient pénétré si profondément dans le tissu qu’aucun lavage ne parvenait à les faire disparaître.\nTout comme un casier judiciaire, dont on ne pouvait plus se débarrasser une fois qu’il vous collait à la peau.\nElle comprit enfin que de beaux vêtements ne suffisaient pas. Il lui fallait davantage.\nLa troisième fois, à dix-sept ans, Katya avait enfin trouvé la solution.\nElle dépensa toutes les économies amassées au fil de ses vols et de ses escroqueries pour acheter à un marchand du marché noir un insigne de Charon Couronné. Elle fabriqua également un faux permis de circulation.\nÉtait-ce grâce au talent des faussaires du marché noir ou à sa propre maîtrise de la tromperie ? Toujours est-il que Katya réussit, par un incroyable coup de chance, à tromper les examinateurs des Éolipyliens et à se distinguer lors des épreuves de sélection.\nDésormais, lorsqu’elle traversait les rues, les habitants l’interpellaient respectueusement en l’appelant « Madame ». Sourires et flatteries se succédaient sans fin.\nIl lui avait donc fallu tout ce temps pour devenir un être humain à part entière, assez longtemps pour voir les saisons défiler plusieurs fois. Et pourtant, il suffisait de si peu pour y parvenir : revêtir la bonne apparence, et le monde pouvait basculer du jour au lendemain.\n \nKatya savourait chaque instant de cette nouvelle existence. Elle voulait conserver à jamais son prestige, rester au-dessus de tous.\nAussi, lorsque sa supérieure directe aux Éolipyliens, l’ingénieure Charon Clara Brent, lui conseilla de se concentrer sur la technique elle-même, Katya accueillit ses paroles avec mépris.\n« Ta fameuse \"technique\" ne vaut rien face au statut social », rétorqua Katya en faisant distraitement tourner une pièce d’argent entre ses doigts. « Avoue-le. Si je n’avais pas été une Charon Couronnée, tu m’aurais laissée réussir les épreuves de sélection de l’Académie d’Alchimie ? »\n« Oui. Parce que tu as été remarquable lors des épreuves », répondit Clara en la regardant avec le plus grand sérieux. « Et puis, je savais depuis le début que tu n’étais pas une Charon Couronnée. »\n« Tu ne te souviens pas ? » ajouta-t-elle avec un doux sourire. « Nous nous sommes déjà rencontrées. À l’époque, je t’avais offert un livre : <I>Introduction à l’ingénierie mécanique</>. »",
+    ContentJP = "人が獣に堕ちるには、一度冬を越すだけでいい。カーチャは、それを見てきた。では、獣が人に戻るには、どれほどかかるのだろう。答えはわからなかった。それでも、あのカロン族の技師に出会ってから、彼女は何度でも試そうとした。\n 最初は、綿密な計画を立てた。「家」にこもり、あの『機械工学入門』をページが抜け落ちそうなほど読み込んだ。世界一の機械を作ってやる。食べ物もイコル液も尽きることなく生み出し、自分をいじめる連中まで吹き飛ばせる機械を……\n 「逃げろ！保安署の連中が来たぞ！」仲間の声に、夢に浸っていたカーチャは本を放り出して走るしかなかった。その後は保安署の高い塀の中で、心にもない反省の言葉を繰り返した。ようやく釈放されて「家」に戻ると、大切な本が真っ二つに引き裂かれていた。誰の仕業なのか、見当もつかない。誰だっておかしくなかった。みんな彼女を笑っていた。白鳥になれると思い込んだ、間抜けなアヒルだと。今までは気に留めなかった。けれど、ようやくわかった。腕を磨くだけでは駄目なのだ。まだ、何かが足りない。\n 二度目は十六歳の時。ヒュペリア士官学校の入学試験を受けに行った。一番きれいな服を着て、すらりとした首筋の令嬢たちを真似て背筋を伸ばした。抜けるような青空が広がる日だった。まぶしい日差しの中で、一瞬、本当に自分もまっとうな人間になれたような気がした。\n 「そこのピンク頭のカロン、列から出ろ」\n 「兵士さん！」カーチャは食い下がった。「カロン族にだって、帝国のために働く機会は――」\n 「帝国のため？お前が？三年前、俺の金を盗んだ挙句、頭から灰をぶっかけたのはお前だろうが、この薄汚いガキめ！」\n まっとうな人間になれたという幻想は、長くは続かなかった。大柄な兵士に髪を鷲掴みにされ、地面に押しつけられて、さんざん殴られた。きれいだった服は、あっという間に汚れきった。「下賤な奴」「犯罪者」と罵る声が飛び交い、その横では別の一人が、保安署に残る彼女の悪行を読み上げていた。詐欺、窃盗、恐喝……どうやってそこを去ったのか、もう覚えていない。ただ、脱いだ服を何度も何度も洗ったことだけは覚えている。布に染み込んだ土と血は、どうしても落ちなかった。一度つけば二度と消せない前科と同じだった。やっとわかった。服を変えたくらいでは駄目なのだ。まだ、何かが足りない。\n 三度目。十七歳になったカーチャは、ついにこつを掴んだ。長年、盗みと詐欺で貯めた金をすべて使い、闇商人から桂冠カロン族の徽章を買い、偽の通行許可証も作った。偽物の出来がよほどよかったのか、それともカーチャの騙し方がうまかったのか。運よく工学錬金院の身元審査をすり抜け、採用試験も見事に通過した。通りを歩けば、市民たちから丁重に声をかけられ、笑顔とおべっかが次々に向けられた。人になるには、こんなにも長い時間がかかる。春と秋を何度も繰り返すほどに。それなのに、人の皮をうまく被りさえすれば、たった一晩で何もかも変わってしまう。カーチャはそのすべてを満喫した。いつまでも華やかに、誰より高いところにいたかった。だから直属の上司であるカロン族の技師、クララ・ブレントから、技術そのものに目を向けるよう諭されても、鼻で笑うだけだった。\n 「技術、技術って言うけど、そんなもの、身分の前じゃ何の役にも立たないでしょ」カーチャは銀貨を弄びながら、冷ややかに言った。「認めたら？私が桂冠カロン族じゃなかったら、錬金院に入れてくれた？」\n 「もちろんよ。試験の出来が、あれほど素晴らしかったんだもの」クララはまっすぐに彼女を見た。「それに、あなたが桂冠カロン族ではないことは、最初から知っていたわ」\n 「覚えていない？」クララは穏やかに微笑んだ。「私たち、一度会っているのよ。あの時、一冊の本をあげたでしょう。『機械工学入門』を」",
+    ContentKR = "카지아는 사람이 짐승으로 전락하는 데 겨울 한 철이면 충분하다는 사실을 이미 알고 있었다. 하지만 짐승이 다시 사람이 되기까지 얼마나 걸릴지는 알 수 없었다. 그 카론 기술자를 만난 뒤, 카지아는 끝이 보이지 않는 도전을 시작했다.\n첫 도전으로 카지아는 치밀한 계획을 세우고 '집'에 틀어박혀, 책장이 떨어져 나갈 만큼 〈기계공학 입문〉을 읽고 또 읽었다. 언젠가 세상에서 가장 위대한 기계를 만들어 식량과 액체 폭시코르를 끊임없이 생산하고, 자기를 괴롭히는 놈들까지 날려 버리기를 꿈꿨다...\n\"빨리 도망쳐! 치안서 놈들이 떴어!\" 동료가 외쳤다. 한창 꿈에 부풀어 있던 카지아는 책을 내던지고 달아났지만, 결국 치안서의 높은 담장 안에서 반성하는 시늉을 해야 했다. 풀려난 뒤 '집'에 돌아와 보니, 아끼던 책은 두 동강이 나 있었다. 대체 누가 그랬을까? 짐작조차 가지 않았지만, 누구의 짓이어도 이상할 건 없었다. 다들 백조를 꿈꾸는 멍청한 오리라며 카지아를 비웃었으니까. 예전에는 그런 말을 대수롭지 않게 넘겼지만, 이제는 똑똑히 깨달았다. 아무리 손재주가 뛰어나도 소용없었다. 그보다 더 많은 게 필요했다.\n두 번째 도전은 열여섯 살 때였다. 가장 깨끗한 옷을 골라 입고 휘페르보레아 군사 아카데미의 입학 선발에 참가한 카지아는 목선이 고운 아가씨들처럼 허리를 꼿꼿이 폈다. 유난히 맑은 날이라, 눈부신 햇살을 받으며 서 있자니 잠깐이나마 자신도 정말 번듯한 사람이 된 듯했다.\n\"거기 분홍 머리 카론, 당장 대열에서 기어 나와.\"\n\"왜 이러세요!\" 카지아가 항변했다. \"카론이지만, 제국에 충성할 기회는...\"\n\"충성? 네가? 3년 전에 내 돈을 훔치고, 머리에 화로 재를 뒤집어씌운 쓰레기 주제에!\"\n번듯한 사람이 된 듯한 착각은 오래가지 못했다. 덩치 큰 병사가 카지아의 머리채를 움켜쥐고 바닥에 짓누른 채 사정없이 두들겨 팼고, 애써 차려입은 옷도 금세 엉망이 됐다. 사방에서는 '천민', '범죄자'라는 욕설이 쏟아졌으며, 누군가는 곁에 서서 치안서에 기록된 카지아의 전과를 큰 소리로 읽어 내려갔다. 사기, 절도, 갈취... 그 뒤 그곳을 어떻게 빠져나왔는지는 기억나지 않았다. 다만 한 번 그어지면 지우기 어려운 빨간 줄처럼, 옷감 깊이 밴 흙먼지와 핏자국도 아무리 빨아도 사라지지 않았던 기억만은 또렷했다. 그제야 카지아는 깨끗한 옷만이 아니라 그 이상의 무언가가 필요하다는 사실을 깨달았다.\n열일곱 살에 나선 세 번째 도전에서 카지아는 마침내 방법을 찾아냈다. 그동안 훔치고 사기 쳐 모은 돈을 모두 털어 암시장 상인에게서 '계관카론' 휘장을 사고 가짜 통행증까지 손에 넣었다. 암시장의 위조 솜씨가 뛰어났던 건지, 카지아의 속임수가 기막혔던 건지, 운 좋게도 공학 연금원의 심사를 감쪽같이 통과해 선발에서 두각을 나타냈다. 이제 거리를 지나면 평민들이 카지아를 '아가씨'라 불렀고, 웃으며 굽실거리는 사람도 끊이지 않았다. 사람이 되려면 봄가을을 몇 번이고 보내야 할 줄 알았는데, 사람의 탈만 제대로 쓰자 하룻밤 만에 세상이 뒤집혔다. 카지아는 이 모든 변화를 마음껏 즐겼고, 언제까지나 남들 위에 군림하며 화려하게 살고 싶었다. 그래서 카론 출신 기술자이자 직속 상관인 클라라 브렌트가 기술에 집중하라고 충고했을 때도 코웃음만 쳤다.\n\"그 잘난 '기술'도 신분 앞에서는 아무것도 아니야.\" 카지아는 은화 한 닢을 시큰둥하게 만지작거렸다. \"인정해. 내가 계관카론이니까 뽑아 준 거 아냐?\"\n\"아니, 시험에서 보여 준 실력이 워낙 뛰어나서 뽑은 거야.\" 클라라는 카지아를 진지하게 바라보며 말했다. \"게다가 네가 계관카론이 아니라는 것도 진작 알고 있었단다.\"\n\"기억나니?\" 클라라가 부드럽게 웃었다. \"예전에 만났을 때, 내가 〈기계공학 입문〉을 한 권 줬었는데.\"",
+    ContentTC = "從人墮為野獸只需要一個冬天——這一點，卡嘉已經見過了——可從野獸變成人，又需要多久呢？卡嘉不知道。但自從遇見了那個卡戎工程師後，她就開始了永無止境的嘗試。\n第一次，她給自己制定了細緻的計劃，縮在「家裡」將那本《機械工程入門》翻得幾乎掉頁。她要製作出世界上最偉大的機械，這些機械可以源源不斷地生產食物、產出月髓液，還可以炸飛欺負她的人……\n「快跑吧，治安署的條子來了！」同伴提醒她。於是還沉浸在美夢裡的卡嘉不得不甩了書開始奔逃，又不得不在治安署的高牆裡假情假意地懺悔。直到卡嘉終於被釋放，再次回到自己的「家」，才發現那本珍藏的書被撕成了兩半。誰幹的呢？卡嘉一點頭緒也沒有。誰都有可能——每個人都在嘲笑她，說她是妄想做天鵝的蠢鴨子。曾經她不以為然，可現在她看清了：精湛的手藝毫無用處，她還要更多。\n第二次，十六歲的卡嘉去參加海伯利亞軍事學院的入學選拔。她特意換上最乾淨的衣服，把脊背挺得筆直，就像那些有著漂亮脖頸的小姐一樣。那一天格外晴朗，耀眼的陽光讓她有那麼一瞬間，產生了自己真的是個體面人的幻覺。\n「那邊那個粉頭髮的卡戎，從隊伍裡滾出來。」\n「士兵先生！」她試圖抗辯，「就算是卡戎之民，也有為帝國效命的機會——」\n「效命？你？你是不是忘了，三年前就是你這個賤坯子偷了我的錢，還把爐灰澆在我頭上！」\n她體面的幻覺沒有持續太久。五大三粗的士兵粗暴地揪住她的頭髮，將她按在地上一頓毒打。乾淨的衣服很快便骯髒不堪。「賤民」和「罪犯」的咒罵聲此起彼伏，還有一個人站在一旁宣讀她曾在治安署留下過的斑斑劣跡：行騙、偷竊、敲詐……卡嘉已經記不清自己後來是怎麼離開的了。她只記得自己把衣服脫下來洗了又洗，可塵土和污血滲進布料裡怎麼也洗不乾淨，就像一旦沾上就再難掙脫的案底。她終於明白，自己需要的不只是衣服，她還要更多。\n第三次，十七歲的卡嘉終於找到了訣竅。她花光這些年偷騙來的全部積蓄，從黑市商人那裡買來了一枚「桂冠卡戎」的徽章，並造了一張假通行證。不知是黑市的造假能力太過優秀，還是卡嘉的騙術太過嫻熟，她竟然幸運地騙過了工程煉金院的審查，在選拔中脫穎而出。她穿過街巷時，一聲聲「女士」從平民們口中傳來；笑臉和逢迎絡繹不絕。原來成為人要這樣久，久到春去秋來過了好幾遭；而要成為人也這樣快，只要披好了人皮，一夜之間便能天翻地覆。卡嘉享受著這一切——她要一直風光，一直高高在上。所以當她在工程院的頂頭上司，出身卡戎之民的工程師克拉拉·布倫特發出應當專注於技術本身的勸誡時，卡嘉嗤之以鼻。\n「你所謂的『技術』在身份面前根本不值一提。」卡嘉不屑地把玩著一枚銀幣，「承認吧，如果我不是桂冠卡戎，你會讓我通過煉金院的選拔嗎？」\n「我會的。因為你在測驗中完成得那樣出色。」克拉拉很認真地看著她，「並且，我早就知道你不是什麼桂冠卡戎。」\n「還記得嗎？」她柔和地笑了，「我們見過面的，那時我送了你一本書——《機械工程入門》。」\n",
+    TextMapContent = "从人堕为野兽只需要一个冬天——这一点，卡嘉已经见过了——可从野兽变成人，又需要多久呢？卡嘉不知道。但自从遇见了那个卡戎工程师后，她就开始了永无止境的尝试。\n第一次，她给自己制定了细致的计划，缩在“家里”将那本《机械工程入门》翻得几乎掉页。她要制作出世界上最伟大的机械，这些机械可以源源不断地生产食物、产出月髓液，还可以炸飞欺负她的人……\n“快跑吧，治安署的条子来了！”同伴提醒她。于是还沉浸在美梦里的卡嘉不得不甩了书开始奔逃，又不得不在治安署的高墙里假情假意地忏悔。直到卡嘉终于被释放，再次回到自己的“家”，才发现那本珍藏的书被撕成了两半。谁干的呢？卡嘉一点头绪也没有。谁都有可能——每个人都在嘲笑她，说她是妄想做天鹅的蠢鸭子。曾经她不以为然，可现在她看清了：精湛的手艺毫无用处，她还要更多。\n第二次，十六岁的卡嘉去参加海伯利亚军事学院的入学选拔。她特意换上最干净的衣服，把脊背挺得笔直，就像那些有着漂亮脖颈的小姐一样。那一天格外晴朗，耀眼的阳光让她有那么一瞬间，产生了自己真的是个体面人的幻觉。\n“那边那个粉头发的卡戎，从队伍里滚出来。”\n“士兵先生！”她试图抗辩，“就算是卡戎之民，也有为帝国效命的机会——”\n“效命？你？你是不是忘了，三年前就是你这个贱坯子偷了我的钱，还把炉灰浇在我头上！”\n她体面的幻觉没有持续太久。五大三粗的士兵粗暴地揪住她的头发，将她按在地上一顿毒打。干净的衣服很快便肮脏不堪。“贱民”和“罪犯”的咒骂声此起彼伏，还有一个人站在一旁宣读她曾在治安署留下过的斑斑劣迹：行骗、偷窃、敲诈……卡嘉已经记不清自己后来是怎么离开的了。她只记得自己把衣服脱下来洗了又洗，可尘土和污血渗进布料里怎么也洗不干净，就像一旦沾上就再难挣脱的案底。她终于明白，自己需要的不只是衣服，她还要更多。\n第三次，十七岁的卡嘉终于找到了诀窍。她花光这些年偷骗来的全部积蓄，从黑市商人那里买来了一枚“桂冠卡戎”的徽章，并造了一张假通行证。不知是黑市的造假能力太过优秀，还是卡嘉的骗术太过娴熟，她竟然幸运地骗过了工程炼金院的审查，在选拔中脱颖而出。她穿过街巷时，一声声“女士”从平民们口中传来；笑脸和逢迎络绎不绝。原来成为人要这样久，久到春去秋来过了好几遭；而要成为人也这样快，只要披好了人皮，一夜之间便能天翻地覆。卡嘉享受着这一切——她要一直风光，一直高高在上。所以当她在工程院的顶头上司，出身卡戎之民的工程师克拉拉·布伦特发出应当专注于技术本身的劝诫时，卡嘉嗤之以鼻。\n“你所谓的‘技术’在身份面前根本不值一提。”卡嘉不屑地把玩着一枚银币，“承认吧，如果我不是桂冠卡戎，你会让我通过炼金院的选拔吗？”\n“我会的。因为你在测验中完成得那样出色。”克拉拉很认真地看着她，“并且，我早就知道你不是什么桂冠卡戎。”\n“还记得吗？”她柔和地笑了，“我们见过面的，那时我送了你一本书——《机械工程入门》。”\n",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030403"
+  },
+  UI_CHAR_DATA_TEXT_32030404 = {
+    ContentEN = "At the Aeolipile, Katya had two favourite subjects of study: machinery and her supervisor, Clara Brent. Clara had shared everything she knew with her. Katya turned to the blank pages at the back of her teacher's notebook and began a new section: \"Observations on the Old Lady\".\n\"3 June. They docked the old lady a third of her pay because she forgot to make a toy model for that bigwig's nephew.\"\n\"14 August. The new promotions list is out. No sign of the old lady. That waste of space Leo made it, though.\"\n\"21 November. Asked the old lady when we'd get more fuel for the boiler. She said a few days. As if I can't tell they're shortchanging our lab. Still putting on a brave face for me.\"\n\"26 November. The boiler finally has enough fuel. Experiments have resumed... Saw her IOU. She's actually borrowed money to plug the hole in our budget? Must have burnt out her brain along with the boiler...\"\nKatya knew Clara would read what she had written. That was the point. One day in December, she found a note from Clara in the notebook: Come and see me in my office.\nWhen Katya arrived, Clara was sitting at her desk with a large blueprint spread before her. Katya had seen an early version in the notebook: an exoskeleton for mining ore. She sat down opposite Clara, unsure what this was about.\n\"Katya, I don't think your mind has been on your work lately,\" Clara said. \"You're getting too close to those officials. You go to tea parties and salons several times a week, but the new Phoxichor engine you're responsible for still isn't coming along as it should.\"\n\"And you think burying myself in the lab like you do will get me anywhere?\" Katya said. \"Wake up. How many times have those bigwigs stood in your way? How much of your work have they stolen? Don't you—\"\n\"Katya, invention has never been about personal fame or fortune. Our job is to use machines to free people from drudgery.\"\n\"This is my new exoskeleton for mining Phoxene. Look: these three supports spread the load. Together with the shock absorber here, they can do a great deal to protect the operator. Once these devices are in use, miners won't have to bear the full physical strain of the work. The Empire's mines will be far more efficient, too.\"\n\"If we keep inventing things like this, one day no one will have to worry about food or clothing.\"\nIt was an ordinary afternoon. Outside the window, the wind stirred the Empire's flags. As Clara spoke in her calm, unhurried voice, Katya's attention wandered. Beyond the window, a train swept through the mountains. It ran on the latest Phoxichor engine, its passengers talking and laughing as it sped towards a far-off destination: the future.\nCould that future really exist? Could machines alone change so much?\n\"What are you thinking about?\" Clara gave her arm a gentle pinch. \"I'll give you a copy of the plans. When you have time, take a look and see what we could improve.\"\nKatya came back to herself and gathered up the plans. \"Got it, old lady.\"\nShe did not believe for a moment that the bright future Clara described could ever become reality. People were bad. Some were less bad than others, that was all. And yet... she could not forget Clara's eyes. She had never seen hope shine like that in anyone's eyes.\nThen why not try? Maybe things could get better. Even if... even if it came to nothing, the world was rotten already. How much worse could it get?",
+    ContentFR = "Aux Éolipyliens, Katya avait deux occupations favorites : étudier les machines et étudier sa supérieure directe, Clara Brent.\nElle avait ressorti les manuscrits de ce mentor qui lui transmettait généreusement tout son savoir et avait ouvert une nouvelle rubrique sur les pages vierges à la fin du carnet. Elle l’avait intitulée « Journal d’observation de la vieille ».\n« 3 juin. La vieille s’est fait retirer un tiers de son salaire parce qu’elle a oublié de fabriquer une maquette pour le neveu d’un de ces hauts dignitaires. »\n« 14 août. La nouvelle liste des promotions est sortie. Pas de vieille à l’horizon. Par contre, le nom de cet incapable de Leo y figure. »\n« 21 novembre. J’ai demandé à la vieille quand on allait enfin remettre du combustible dans la chaudière. Elle m’a répondu dans quelques jours. Quelle blague ! C’est évident qu’on a réduit le budget de notre laboratoire, mais la vieille ne dit toujours rien. »\n« 26 novembre. La chaudière a enfin été réapprovisionnée. Les expériences reprennent... J’ai vu ses reconnaissances de dette. Elle a vraiment emprunté de l’argent pour combler le trou dans notre budget ? Elle a dû se faire griller le cerveau en même temps que la chaudière... »\n \nKatya savait parfaitement que Clara finirait par lire ce qu’elle écrivait. Mais cela n’avait aucune importance : ces notes lui étaient justement destinées.\nUn jour de décembre, Katya découvrit une annotation de Clara dans son journal d’observation :\n« Passe me voir dans mon bureau. »\nLorsqu’elle arriva, Clara était assise à son bureau. Un immense plan était étalé devant elle.\nKatya avait déjà aperçu les premières ébauches de ce projet dans ses manuscrits. Il s’agissait d’un exosquelette conçu pour l’extraction minière.\nSans comprendre ce que Clara lui voulait, elle s’assit en face d’elle.\n« Katya, j’ai l’impression que ces derniers temps, tu ne te consacres plus vraiment à la mécanique, commença Clara. Tu fréquentes beaucoup trop ces fonctionnaires. Les goûters mondains, les salons... Tu y passes plusieurs fois par semaine. Pendant ce temps, ton projet de nouveau Moteur Phoxichor n’avance pas aussi bien que prévu. »\n« Et tu crois qu’on obtient des résultats en restant enfermée dans un laboratoire, comme toi ? répliqua Katya. Ouvre les yeux ! Ces messieurs ne cessent de te mettre des bâtons dans les roues ! Combien de tes découvertes se sont-ils déjà appropriées ? Tu ne vas quand même pas... »\n« Katya, le véritable sens de la création n’a jamais résidé dans la gloire ou les intérêts personnels. Notre rôle est de libérer les êtres humains du labeur grâce aux machines. »\nClara lui montra le plan étalé sur son bureau.\n« Voici un nouvel exosquelette que j’ai conçu pour l’extraction du Phoxène. Regarde : ces trois structures auxiliaires permettent de répartir la pression. En y ajoutant ce dispositif d’amortissement, nous pouvons considérablement améliorer la protection de son utilisateur. Une fois cette technologie mise en service, les mineurs disposeront d’un outil qui leur évitera de supporter les terribles contraintes de leur travail avec leur seul corps. L’efficacité de l’exploitation minière de l’Empire s’en trouvera également grandement améliorée. »\n« Si nous parvenons à inventer toujours plus de technologies de ce genre, alors un jour, plus personne ne manquera de nourriture ni de vêtements. »\nC’était un après-midi comme tant d’autres. Derrière la fenêtre, le vent faisait flotter les étendards de l’Empire.\nTandis que Clara poursuivait son discours de sa voix calme et posée, l’esprit de Katya se mit à vagabonder.\nSon regard se porta au-delà de la fenêtre. Là-bas, au milieu des montagnes, elle aperçut un train qui filait à toute allure. Équipé du tout dernier Moteur Phoxichor, il emportait dans son sillage les rires et les conversations joyeuses de ses passagers, lancé vers cet horizon lointain qu’on appelait « l’avenir ».\n \nCette vision pourrait-elle réellement devenir réalité ? La seule puissance des machines suffirait-elle à provoquer un changement aussi considérable ?\n« À quoi tu penses ? »\nClara lui pinça doucement le bras.\n« Je vais aussi te donner un exemplaire des plans. Quand tu auras un moment, tu pourras y jeter un œil et voir s’il reste des améliorations à apporter. »\nKatya revint à elle et ramassa les plans posés sur le bureau.\n« Compris, la vieille. »\nElle ne croyait pas une seconde au merveilleux avenir que Clara venait de lui décrire.\nLes gens étaient tous mauvais. Certains l’étaient simplement un peu moins que d’autres.\nEt pourtant... Katya n’arrivait pas à oublier les yeux de Clara. Jamais elle n’avait vu un regard aussi plein d’espoir, aussi lumineux.\n \nAlors, pourquoi ne pas essayer ? Peut-être que les choses pourraient s’améliorer.\nEt même si... même si cela ne servait à rien, ce monde était déjà tellement pourri. Comment pourrait-il devenir pire encore ?",
+    ContentJP = "工学錬金院でカーチャが好んで研究したものは、二つあった。一つは機械。もう一つは、直属の上司クララ・ブレントだ。惜しみなく知識を教えてくれるその師の手帳を見つけると、後ろの空白ページに新たな項目を設け、「ババア観察日記」と名づけた。\n 「六月三日。ババアの給料が三分の一減らされた。お偉いさんの甥っ子に頼まれてた模型のおもちゃを、作り忘れたんだって」\n 「八月十四日。今度の昇進者が発表された。ババアの名前はなし。あの役立たずのレオは載ってたけど」\n 「十一月二十一日。ボイラーの燃料はいつ補充されるのか聞いたら、あと数日だって。笑わせる。ただうちの研究室の予算を削られただけでしょ。それなのに、ババアは文句一つ言わない」\n 「十一月二十六日。やっとボイラーの燃料が届いた。実験再開……あの人の借用書を見つけた。まさか、予算の穴埋めに借金したわけ？ボイラーと一緒に頭まで焼けたんじゃないの……」\n クララがこれを読むことはわかっていた。構わない。そのために書いているのだから。十二月のある日、観察日記にクララの書き込みを見つけた。「あとで私の部屋に来なさい」\n 訪ねていくと、クララは机についていた。机いっぱいに、大きな設計図が広げられている。鉱石採掘用の外骨格装置だ。初期の案なら、手帳で見たことがあった。カーチャは何の用かわからないまま、向かいに座った。\n 「カーチャ、最近は機械以外のことに気を取られているようね」クララは言った。「あの役人たちと、少し付き合いすぎじゃないかしら。お茶会にサロン……毎週何度も顔を出しているでしょう。でも、あなたが担当している新型イコルエンジンの開発は、あまり進んでいないわ」\n 「じゃあ、あんたみたいに研究室にこもってれば、成果が出るわけ？」カーチャは言い返した。「いい加減、目を覚ましなよ。あのお偉いさんたちに、何度足を引っ張られたの？どれだけ成果を横取りされたと思って……」\n 「カーチャ、ものを作るのは、自分の名誉やお金のためじゃないの。私たちの仕事は、機械の力で人をつらい労働から解放することよ」\n 「これは、私が新しく設計した月ノ石採掘用の外骨格。見て。この三つの補助機構で負荷を分散させて、さらにここの緩衝装置で振動を抑えるの。これなら、装着する人の体をずっと守れるわ。実用化できれば、もう生身で過酷な採掘作業に耐えなくていい。帝国の採掘効率も、大幅に上がるはずよ」\n 「こういう技術を、もっとたくさん生み出していけば、いつか誰もが衣食に困らずに暮らせるようになるわ」\n ありふれた午後だった。窓の外では、帝国の旗が風にはためいていた。穏やかに語り続けるクララの声を聞くうちに、カーチャの心はいつしか別の場所へ向かっていた。窓の向こう、山あいを一台の列車が駆け抜けていく。最新のイコルエンジンを積み、人々の笑い声を乗せて、「未来」という名の遠くへ。\n ――本当に、そんな日が来るのだろうか。機械の力だけで、そこまで世界を変えられるのだろうか。\n 「何を考えているの？」クララがそっと腕をつついた。「あなたにも図面を渡しておくわ。時間があったら、もっとよくできるところがないか、一緒に考えてちょうだい」\n 我に返ったカーチャは、机の図面を手元に引き寄せた。「わかったよ、ババア」\n クララの描く美しい未来など、実現するとは少しも思えなかった。人間はみんな悪い。少し悪いか、とことん悪いかの違いでしかない。それでも……クララの目が忘れられなかった。あんなにも希望に満ちて輝く瞳を、カーチャは初めて見た。\n それなら、試してみようか。少しはよくなるかもしれない。たとえ……何も変わらなくたって、どうせ腐りきった世界なのだ。これ以上、悪くなりようもないだろう。",
+    ContentKR = "공학 연금원에서 카지아가 가장 좋아하는 일은 두 가지였다. 하나는 기계 연구였고, 다른 하나는 직속 상관인 클라라 브렌트를 연구하는 일이었다. 카지아는 기술을 아낌없이 가르쳐 준 스승의 원고를 꺼내 뒤쪽 빈 페이지에 '할망구 관찰 일기'라는 칸을 새로 만들었다.\n\"6월 3일, 할망구 월급이 3분의 1이나 깎였다. 어느 높으신 분의 조카에게 줄 장난감 모형 만드는 걸 깜빡한 탓이란다.\"\n\"8월 14일, 새 승진자 명단이 나왔다. 할망구 이름은 빠졌는데, 쓸모없는 레오 녀석은 떡하니 이름을 올렸다.\"\n\"11월 21일, 할망구에게 보일러 연료를 언제 채우냐고 물었더니 며칠 뒤란다. 웃기고 있네. 우리 연구실 경비가 깎인 게 뻔한데도 할망구는 아무 말도 안 한다.\"\n\"11월 26일, 드디어 보일러 연료가 채워져 실험을 재개했다... 그런데 할망구가 쓴 차용증을 봤다. 설마 부족한 연구비를 메우려고 돈까지 빌린 거야? 보일러랑 같이 머리도 타 버렸나...\"\n카지아는 클라라가 관찰 일기를 읽을 걸 알면서도 개의치 않았다. 애초에 보라고 쓴 글이었으니까. 그러던 12월 어느 날, 일기를 펼쳐 보니 사무실로 잠깐 오라는 클라라의 메모가 남아 있었다.\n카지아가 찾아갔을 때 클라라는 커다란 설계도가 펼쳐진 책상 앞에 앉아 있었다. 광석 채굴용 외골격 설계도로, 카지아도 스승의 원고에서 초기 구상을 본 적이 있었다. 카지아는 무슨 일로 불렀는지 알 수 없어 일단 맞은편에 앉았다.\n\"카지아, 요즘은 기계 연구에 집중하지 않는 것 같구나.\" 클라라가 입을 열었다. \"관리들과 너무 가깝게 지내는 데다 다과회나 살롱 모임에도 일주일에 몇 번씩 참석하더구나. 그러면서 정작 네가 맡은 신형 폭시코르 엔진 개발은 아직 기대만큼 진척되지 않았잖니.\"\n\"그럼 할망구처럼 연구실에만 틀어박혀 있으면 성과가 나와?\" 카지아가 받아쳤다. \"정신 좀 차려. 그 높으신 양반들이 앞길을 얼마나 가로막고, 연구 성과는 또 얼마나 가로챘는데. 설마 아직도...\"\n\"카지아, 무언가를 만드는 의미는 개인의 명예나 이익에 있지 않단다. 우리가 해야 할 일은 기계로 사람들을 고된 노동에서 벗어나게 하는 거야.\"\n\"이건 내가 새로 설계한 월석 채굴용 외골격이야. 여기 보렴. 이 보조 구조물 세 개가 압력을 분산하고, 이쪽 완충 장치가 진동을 줄여서 착용자를 최대한 보호해 주지. 이 기술이 실제로 쓰이면 사람들은 더는 맨몸으로 힘든 채굴 작업을 견디지 않아도 되고, 제국의 채굴 효율도 크게 높아질 거야.\"\n\"이런 기술을 더 많이, 훨씬 더 많이 만들어 낸다면 언젠가는 모두가 먹고사는 걱정 없이 지낼 수 있을 거야.\"\n어느 평범한 오후였다. 창밖에서는 제국의 깃발이 바람에 나부꼈고, 클라라의 길고 차분한 설명을 듣던 카지아는 어느새 딴생각에 빠져 있었다. 문득 창틀 너머로 시선을 돌리자, 최신형 폭시코르 엔진을 단 열차 한 대가 굉음을 내며 산 사이로 지나갔다. 사람들의 웃음소리를 싣고 '미래'라 불리는 먼 곳을 향해 달려가는 열차였다.\n저런 미래가 정말 올까? 기계의 힘만으로 세상을 그토록 바꿀 수 있을까?\n\"무슨 생각 하니?\" 클라라가 카지아의 팔을 살짝 꼬집었다. \"설계도도 한 부 줄 테니까, 시간 날 때 너도 함께 살펴보고 더 고칠 데가 없는지 봐 주렴.\"\n정신을 차린 카지아는 책상 위의 설계도를 챙겨 들었다. \"알았어, 할망구.\"\n카지아는 클라라가 그려 보인 아름다운 미래가 실현되리라고는 조금도 믿지 않았다. 사람은 누구나 나쁘고, 다만 덜 나쁜 사람과 더 나쁜 사람이 있을 뿐이었다. 하지만... 클라라의 눈빛만큼은 도무지 잊을 수 없었다. 그토록 희망에 차서 반짝이는 눈빛은 처음이었으니까.\n그렇다면 한번 해 보자. 어쩌면 잘될지도 모르잖아? 설령... 설령 아무 소용이 없더라도, 이미 썩을 대로 썩은 세상인데 더 나빠질 게 어디 있겠어?",
+    ContentTC = "在工程煉金院裡，卡嘉最喜歡做的事有兩件，一件是研究機械，還有一件是研究自己的頂頭上司克拉拉·布倫特。她翻出了這位向她傾囊相授的老師的手稿，在後面的空白頁裡新開了一欄，叫做「老太婆觀察日記」。\n「六月三日，老太婆被扣了三分之一的薪水，因為她忘了給那位大人的侄子做玩具模型。」\n「八月十四日，新的晉升名單出來了，沒有老太婆。列奧那個廢物的名字倒是在上面。」\n「十一月二十一日，我問老太婆鍋爐裡的燃料什麼時候能補充，她說過幾天。開玩笑，分明是我們實驗室的經費被剋扣了，老太婆還什麼都不說。」\n「十一月二十六日，鍋爐裡的燃料終於補足了，實驗繼續……看到了她的欠條，居然借錢來補經費的窟窿嗎，腦子和鍋爐一起燒壞掉了吧……」\n卡嘉知道自己寫的東西會被克拉拉看到，不過沒關係，自己就是寫給她看的。十二月的一天，卡嘉在觀察日記裡看到了克拉拉的批註：來辦公室找我一下。\n卡嘉去到時，克拉拉正坐在桌前，桌上平鋪著一張巨大的設計圖。卡嘉在手稿裡見過這個設計的雛形，是一種挖掘礦石的外骨骼裝置。她不明所以地在克拉拉對面坐下。\n「卡嘉，我覺得你最近的心思沒有放在機械上。」克拉拉說，「你和那些官員走得太近，往來太頻繁了。茶會、沙龍……你每週都要去好幾趟，但是你負責的那個新型月髓引擎的進展還不太理想。」\n「那難道像你一樣，悶頭在實驗室裡，就能出成果？」卡嘉說，「醒醒吧，那些老爺們給你下的絆子還少嗎？他們搶了你多少成果，難道你……」\n「卡嘉，創造的意義從不在於個人名利。我們要做的，是用機械把人從勞作中解放出來。」\n「這是我新設計的挖掘月石用的外骨骼。你看，這三個輔助結構能把壓力分散，再加上這裡的減震裝置，可以極大程度上保護其中的操作者。這項技術一旦投入使用，人們有了工具輔助，就不用再以血肉之軀承受採礦的艱辛，帝國的採礦效率也能得到極大提升。」\n「只要我們能發明更多、更多這樣的技術，最終所有人就都可以衣食無憂。」\n那是一個平平無奇的午後，窗外的風吹動了帝國的旌旗。卡嘉在克拉拉平緩悠長的語調中走神了，她的目光越過窗棱，她看到群山中，一輛火車呼嘯而過。它搭載著最新的月髓引擎，載著人們的笑語歡聲，奔向名叫「未來」的遠方。\n——那幅圖景真的會實現嗎？僅僅靠著機械的力量，能夠帶來這樣大的變革嗎？\n「想什麼呢。」克拉拉輕輕捏了下她的手臂，「圖紙也給你一份，你有空也可以一起看看還能不能改進。」\n卡嘉回過神來，收起了桌上的圖紙：「知道了，老太婆。」\n她一點兒也不相信克拉拉所描述的美好未來能實現。人都是壞的，只是有的人壞得少一些，有的人壞得多一些。可是……卡嘉忘不掉克拉拉的眼睛，她從沒見過那樣充滿希冀的，閃著光的眼神。\n那便試試吧，或許會好呢？就算……就算沒有作用，反正這個世界也爛透了，還能再壞到哪裡去呢。\n",
+    TextMapContent = "在工程炼金院里，卡嘉最喜欢做的事有两件，一件是研究机械，还有一件是研究自己的顶头上司克拉拉·布伦特。她翻出了这位向她倾囊相授的老师的手稿，在后面的空白页里新开了一栏，叫做“老太婆观察日记”。\n“六月三日，老太婆被扣了三分之一的薪水，因为她忘了给那位大人的侄子做玩具模型。”\n“八月十四日，新的晋升名单出来了，没有老太婆。列奥那个废物的名字倒是在上面。”\n“十一月二十一日，我问老太婆锅炉里的燃料什么时候能补充，她说过几天。开玩笑，分明是我们实验室的经费被克扣了，老太婆还什么都不说。”\n“十一月二十六日，锅炉里的燃料终于补足了，实验继续……看到了她的欠条，居然借钱来补经费的窟窿吗，脑子和锅炉一起烧坏掉了吧……”\n卡嘉知道自己写的东西会被克拉拉看到，不过没关系，自己就是写给她看的。十二月的一天，卡嘉在观察日记里看到了克拉拉的批注：来办公室找我一下。\n卡嘉去到时，克拉拉正坐在桌前，桌上平铺着一张巨大的设计图。卡嘉在手稿里见过这个设计的雏形，是一种挖掘矿石的外骨骼装置。她不明所以地在克拉拉对面坐下。\n“卡嘉，我觉得你最近的心思没有放在机械上。”克拉拉说，“你和那些官员走得太近，往来太频繁了。茶会、沙龙……你每周都要去好几趟，但是你负责的那个新型月髓引擎的进展还不太理想。”\n“那难道像你一样，闷头在实验室里，就能出成果？”卡嘉说，“醒醒吧，那些老爷们给你下的绊子还少吗？他们抢了你多少成果，难道你……”\n“卡嘉，创造的意义从不在于个人名利。我们要做的，是用机械把人从劳作中解放出来。”\n“这是我新设计的挖掘月石用的外骨骼。你看，这三个辅助结构能把压力分散，再加上这里的减震装置，可以极大程度上保护其中的操作者。这项技术一旦投入使用，人们有了工具辅助，就不用再以血肉之躯承受采矿的艰辛，帝国的采矿效率也能得到极大提升。”\n“只要我们能发明更多、更多这样的技术，最终所有人就都可以衣食无忧。”\n那是一个平平无奇的午后，窗外的风吹动了帝国的旌旗。卡嘉在克拉拉平缓悠长的语调中走神了，她的目光越过窗棱，她看到群山中，一辆火车呼啸而过。它搭载着最新的月髓引擎，载着人们的笑语欢声，奔向名叫“未来”的远方。\n——那幅图景真的会实现吗？仅仅靠着机械的力量，能够带来这样大的变革吗？\n“想什么呢。”克拉拉轻轻捏了下她的手臂，“图纸也给你一份，你有空也可以一起看看还能不能改进。”\n卡嘉回过神来，收起了桌上的图纸：“知道了，老太婆。”\n她一点儿也不相信克拉拉所描述的美好未来能实现。人都是坏的，只是有的人坏得少一些，有的人坏得多一些。可是……卡嘉忘不掉克拉拉的眼睛，她从没见过那样充满希冀的，闪着光的眼神。\n那便试试吧，或许会好呢？就算……就算没有作用，反正这个世界也烂透了，还能再坏到哪里去呢。\n",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030404"
+  },
+  UI_CHAR_DATA_TEXT_32030405 = {
+    ContentEN = "Turn back the clock, to before Katya joined the Forsakens.\nIf she could truly turn back time, she would return to that afternoon with Clara. She would tear up the plans on the desk, spit on the old lady's impossible dreams, then blow Leo to pieces. Leo, the bastard who had left so many workers disabled and destroyed Clara's reputation. After that, Clara had taken her own life with poison.\nBut it was far too late for that. Leo had risen through the ranks to become chief engineer of Lonza Fortress. So Katya chose a clearer target, one more easily within reach: destroy that whole wretched place.\nShe had already spent ten months there, undercover as a labourer. The engine room, the central control room... she knew every last mechanism inside out. And she had a perfect plan: cut off all communications, use false alarms to draw the Empire's lackeys into one place, then blow them all to pieces. The only pity was that she would die with them. No more chances to blow anything up after that.\nThat small regret still on her mind, Katya approached a soldier.\n\"Sir...\" She put on her usual helpless look, her voice high and plaintive. \"That alarm just now... is something wrong? I—\"\nA sudden roar overhead drowned out her soft voice. The whole of Lonza Fortress shook as though an earthquake had struck.\nKatya hit the ground hard. The little detonator flew from her hand before she could press it.\nWho were these people pouring in and fighting the soldiers? They weren't wearing soldiers' uniforms. Some looked like labourers, others like ordinary civilians... The ground kept shaking. A falling rock broke Katya's right leg, and dust got into her eyes. She lay limp on the ground, just able to hear someone say that the Forsakens had come.\nThe Forsakens... what were they doing here? Had they come to destroy this place too?\nKatya could barely think. Her breath came in thin, ragged rasps. Her throat was raw and burning. Did dying always hurt this much? She thought again of Clara Brent. That stupid old lady had actually killed herself because she thought her exoskeleton design had cost people their lives. So weak. So pathetic. So...\nSo much pain.\nA few of the Forsakens came towards her. She did not know any of them. Her sight grew hazier, and her thoughts slipped further out of reach. All she remembered was facing those strangers, not knowing whether they were friend or foe, and bursting into laughter just before she blacked out. She had never laughed with such abandon.\nIf I live through this, she thought, let's blow this whole rotten world to pieces together.",
+    ContentFR = "Revenons un peu plus loin dans le passé, à une époque où Katya n’avait pas encore rejoint Les Déchus.\nSi elle avait réellement possédé le pouvoir de remonter le temps, Katya aurait voulu retourner à cet après-midi où elle avait discuté avec Clara. Elle aurait déchiré les plans étalés sur le bureau, craché sur les rêves irréalistes de cette vieille folle, puis réduit en miettes à coups d’explosifs cette ordure de Leo, responsable de l’infirmité de tant d’ouvriers, de la disgrâce de Clara et de son suicide par empoisonnement.\nMais il était désormais trop tard pour les regrets.\nLeo avait depuis longtemps gravi les échelons et était devenu l’ingénieur en chef de la Forteresse de Lonza.\nKatya s’était donc fixé un objectif plus précis, et surtout plus facile à atteindre : rayer cette maudite forteresse de la carte.\n \nVoilà dix mois qu’elle avait réussi à s’y infiltrer en tant qu’ouvrière. La salle des machines, la Salle de commande centrale... Elle connaissait désormais les moindres mécanismes de chaque installation.\nElle avait également élaboré un plan absolument parfait : commencer par couper tous les dispositifs de communication, puis déclencher une fausse alerte pour rassembler les chiens de l’Empire Hyperboréen et les faire tous sauter d’un seul coup.\nQuel dommage qu’elle doive elle aussi périr dans l’explosion ! Elle n’aurait plus jamais l’occasion de détruire quoi que ce soit d’autre.\nC’est avec ce léger regret que Katya s’approcha d’un soldat.\n« Monsieur... »\nElle prit une petite voix aiguë et afficha, comme à son habitude, une expression pitoyable.\n« L’alarme qui vient de retentir... Il s’est passé quelque chose ? Je... »\nSoudain, une formidable détonation retentit au-dessus de leurs têtes.\nToute la Forteresse de Lonza se mit à trembler comme si un séisme venait de la frapper, engloutissant les paroles douces et timides de Katya dans un fracas assourdissant.\nKatya fut violemment projetée au sol. Le petit détonateur qu’elle tenait dans sa main lui échappa avant même qu’elle ait pu appuyer dessus.\nQui étaient donc ces gens qui venaient de faire irruption et se battaient maintenant contre les soldats ?\nIls ne portaient pas d’uniformes militaires. À vrai dire, ils étaient vêtus de toutes sortes de façons : certains ressemblaient à des ouvriers, d’autres à de simples civils...\n \nLe sol continuait de trembler.\nUn bloc de pierre s’abattit sur Katya et lui brisa la jambe droite. De la poussière lui entra dans les yeux.\nÉtendue au sol, incapable de bouger, elle entendit vaguement quelqu’un annoncer l’arrivée des Déchus.\nLes Déchus... Pourquoi étaient-ils venus ? Eux aussi voulaient-ils détruire cet endroit ?\nKatya avait de plus en plus de mal à réfléchir.\nÀ chaque inspiration, elle avait l’impression que l’air s’échappait de ses poumons. Une douleur amère lui déchirait la gorge. Était-ce donc aussi douloureux de mourir ?\nElle repensa à Clara Brent.\nCette vieille idiote s’était suicidée simplement parce qu’elle se sentait responsable des morts provoquées par son exosquelette.\nQuelle faiblesse. Quelle fin pitoyable. Quelle...\nQuelle douleur.\n \nPlusieurs membres inconnus des Déchus s’approchèrent d’elle.\nSa vision se brouillait toujours davantage et son esprit commençait à lui échapper.\nDe cet instant, elle ne garda qu’un seul souvenir : juste avant de perdre connaissance, face à ces inconnus dont elle ignorait s’ils étaient amis ou ennemis, elle avait soudain éclaté d’un rire retentissant.\nJamais de sa vie elle n’avait ri avec autant de plaisir.\nSi je survis, songea-t-elle, alors faisons sauter ensemble ce monde complètement pourri, jusqu’à ce qu’il n’en reste plus rien.",
+    ContentJP = "少し時を遡る。カーチャがまだフォーセイクン同盟に加わる前のことだ。\n もし本当に時を戻せるのなら、クララと話したあの午後に戻りたかった。机の図面を引き裂き、ババアの夢物語を罵ってやる。そして、多くの労働者の体を不自由にし、クララを失墜させ、毒をあおるまでに追い込んだあのレオを、粉々に吹き飛ばしてやるのだ。\n だが、今さら何を言っても遅い。レオは順調に出世し、今やロンザ要塞の主任技師となっていた。そこでカーチャは、もっとわかりやすく、手の届く目標を定めた。この忌々しいロンザ要塞を、跡形もなく壊してしまおう。\n 労働者として潜り込んで、十か月が経っていた。動力室、中央制御室……どんな小さな仕掛けも、隅々まで把握している。計画も完璧だった。まず通信装置をすべて断ち、偽の警報でヒュペリアの犬どもを一か所に集めて、まとめて吹き飛ばす。ただ一つ残念なのは、自分もここで死ぬことだ。そうなれば、ほかを壊す機会はもう二度とない。\n そのことだけを少し惜しみながら、カーチャは一人の兵士に歩み寄った。\n 「兵隊さん……」声を細くし、いつものように哀れを誘う表情を作る。「さっきの警報……何かあったんですか？私――」\n 不意に、頭上で轟音が響いた。ロンザ要塞全体が、地震に襲われたように揺れ、カーチャのか細い声を呑み込んだ。\n 地面に激しく叩きつけられた拍子に、小さな起爆装置が手から弾き飛ばされた。まだ、押してもいなかったのに。\n なだれ込んできて兵士たちと戦っているのは、何者だろう。軍服ではない。というより、服装はまちまちだった。労働者の格好もいれば、市民のような者もいる。地の底からの揺れは続き、落ちてきた岩がカーチャの右足を砕いた。目に砂埃が入る。地面に伏せたまま、体に力が入らなかった。フォーセイクン同盟が来たのだと、誰かが言うのがかすかに聞こえた。\n フォーセイクン同盟……何をしに来たの？あいつらも、ここを壊しに？\n もう、ほとんど何も考えられなかった。息をするたびに、空気がどこかへ漏れていくようだった。喉が焼けつくように痛む。死ぬ時は、誰でもこんなに痛いものなのだろうか。クララ・ブレントのことが、また頭に浮かんだ。あの馬鹿なババアは、自分が設計した外骨格のせいで人が死んだと思い詰めて、命を絶った。弱すぎる。惨めすぎる。あまりにも……\n 痛すぎる。\n 見知らぬ同盟の者たちが、数人近づいてきた。視界がますます霞み、頭も働かなくなる。意識が途切れる寸前、敵か味方かもわからないその人たちを前に、突然、大声で笑い出したことだけは覚えている。あんなに気持ちよく笑ったのは、初めてだった。\n もし、生き延びられたら――カーチャは思った。その時は一緒に、この最低な世界を木っ端みじんにしてやろう。",
+    ContentKR = "이야기는 카지아가 포세이큰 동맹에 들어가기 전으로 거슬러 올라간다.\n시간을 되돌릴 수만 있다면, 카지아는 클라라와 이야기를 나누던 그 오후로 돌아가고 싶었다. 그랬다면 책상 위의 설계도를 갈기갈기 찢고 할망구의 허황된 꿈에 침을 뱉고 나서, 수많은 노동자에게 장애를 안기고 클라라를 불명예에 빠뜨려 독약까지 삼키게 만든 레오를 폭탄으로 산산조각 내 버렸을 테니까.\n하지만 이제 와서 그런 생각을 해 봐야 소용없었다. 레오는 이미 승승장구해 론샤 요새의 수석 기술자가 되었고, 카지아에게는 더 분명하고 이루기 쉬운 목표가 생겼다. 바로 그 빌어먹을 론샤 요새를 통째로 날려 버리는 것이었다.\n카지아는 이미 론샤 요새에 잠입해 열 달 동안 노동자로 일하며 동력실과 중앙 제어실은 물론, 작은 장치 하나까지 속속들이 파악해 두었다. 계획도 완벽했다. 먼저 모든 통신 장치를 차단한 뒤 거짓 경보를 울려 휘페르보레아의 앞잡이들을 한자리에 모아 놓고 통째로 날려 버리면 그만이었지만... 자신도 그 과정에서 목숨을 잃고, 앞으로 더 많은 걸 파괴할 기회가 사라진다는 점만큼은 조금 아쉬웠다.\n카지아는 그런 아쉬움을 안고 병사 한 명에게 다가갔다.\n\"장교님...\" 카지아는 짐짓 가녀린 목소리를 내며 늘 그랬듯 가련한 표정을 지었다. \"방금 경보가 울렸는데... 무슨 일이라도 생긴 건가요? 저...\"\n그 순간 모두의 머리 위에서 느닷없이 굉음이 터져 나와 카지아의 가녀린 목소리를 집어삼켰고, 론샤 요새 전체가 지진이라도 난 듯 흔들렸다.\n카지아는 그대로 바닥에 나동그라졌고, 미처 누르지도 못한 작은 기폭 장치가 손에서 튕겨 나갔다.\n갑자기 쳐들어와 병사들과 뒤엉켜 싸우는 저들은 대체 누구일까? 난입한 사람들 중에는 군복을 입은 사람이 없었다. 아니, 정확히는 노동자 차림에 평민 차림까지 복장이 제각각이었다... 땅속에서 진동이 계속되는 가운데, 떨어진 돌덩이에 맞아 카지아의 오른쪽 다리가 부러졌고 눈에는 흙먼지까지 들어갔다. 힘없이 바닥에 엎어진 카지아에게 포세이큰 동맹이 쳐들어왔다는 누군가의 말이 어렴풋이 들려왔다.\n포세이큰 동맹... 여긴 왜 온 거지? 저들도 이곳을 날려 버리려는 걸까?\n카지아는 이제 생각조차 제대로 할 수 없었다. 숨을 쉴 때마다 바람이 새는 듯했고, 목구멍이 쓰라려 쓴맛까지 느껴졌다. 사람은 죽기 직전에 다 이렇게 아픈 걸까? 그러다 문득 클라라 브렌트가 떠올랐다. 자신이 설계한 외골격 때문에 사람들이 죽었다고 여겨 스스로 목숨을 끊어 버린 그 멍청한 할망구. 너무 나약하고, 너무 가련하고, 너무...\n너무 아팠다.\n낯선 동맹원 몇 명이 카지아에게 다가왔다. 시야는 점점 흐려지고 머리도 제대로 돌아가지 않았다. 의식을 잃기 직전 마지막으로 기억에 남은 건, 적인지 아군인지도 모를 그들을 마주한 채 갑자기 목청껏 웃음을 터뜨린 순간이었다. 그렇게 통쾌하게 웃어 본 것은 평생 처음이었다.\n살아남을 수만 있다면, 그때는 저들과 함께 이 거지 같은 세상을 산산조각 내 버리자. 카지아는 그렇게 생각했다.",
+    ContentTC = "時光撥回到更早——那是卡嘉還未曾加入神棄者同盟時的事了。\n如果真的擁有時光倒流的能力，卡嘉希望自己能回到與克拉拉對談的那個午後。她會撕碎桌上的圖紙，唾棄老太婆不切實際的美夢，再把那個害眾多勞工落下殘疾，害克拉拉身敗名裂、服下毒藥的惡棍列奧炸成碎片。\n可如今說什麼都遲了，列奧早已步步高升，成了龍莎要塞的主工程師。於是卡嘉有了更明晰，也更容易實現的目標——毀掉龍莎要塞這個鬼地方。\n她已經成功潛入這裡做了十個月的勞工，動力室、中央控制室……每一處最小的機關她都深諳於心；她還有一個完美無缺的計劃：先切斷所有通訊聯絡裝置，再利用假警報將海伯利亞的走狗們引誘到一起通通炸掉……只可惜，自己也會隨著這個計劃一起犧牲，以後就再也沒機會去毀掉更多了。\n卡嘉帶著小小的遺憾朝一名士兵走去。\n「長官……」她夾起嗓子，習慣性地換上楚楚可憐的表情，「剛剛的警報聲……是出什麼事了嗎？我——」\n所有人的頭頂忽然傳來一聲巨響，整個龍莎要塞如遇地震般晃動起來，吞沒了卡嘉的軟語柔聲。\n卡嘉重重地摔在地上，那枚小小的引爆裝置從手心裡飛出去，還沒來得及按下。\n闖進來又和士兵纏鬥在一起的那些，是什麼人呢？他們並沒有穿著士兵的制服，或者說，他們穿成什麼樣的都有——勞工的模樣、平民的模樣……地底的震動持續著，卡嘉被一塊落石砸斷右腿，眼睛裡進了塵土。她軟綿綿地趴在地上，隱約聽見有人說，是神棄者同盟來了。\n神棄者同盟……來做什麼的？也是來把這裡毀掉嗎？\n卡嘉已經快要無法思考了。她的每次呼吸都像在漏著風，喉嚨痛得發苦——人在快要死的時候，都是這麼疼的嗎？她又想到了克拉拉·布倫特，那個愚蠢的老太婆竟因為覺得自己的外骨骼設計害死了人，就這麼自殺了。太軟弱，太可悲，太……\n太疼了。\n幾位陌生的同盟成員向她走來。她的視線越來越模糊，大腦也開始不聽使喚。她只記得意識消失前的那一刻，她面對著不知是敵是友的陌生人，突然放聲大笑起來。她從未如此暢快地笑過。\n如果能活下去——她想，那就一起把這個糟透了的世界炸個稀巴爛吧。",
+    TextMapContent = "时光拨回到更早——那是卡嘉还未曾加入神弃者同盟时的事了。\n如果真的拥有时光倒流的能力，卡嘉希望自己能回到与克拉拉对谈的那个午后。她会撕碎桌上的图纸，唾弃老太婆不切实际的美梦，再把那个害众多劳工落下残疾，害克拉拉身败名裂、服下毒药的恶棍列奥炸成碎片。\n可如今说什么都迟了，列奥早已步步高升，成了龙莎要塞的主工程师。于是卡嘉有了更明晰，也更容易实现的目标——毁掉龙莎要塞这个鬼地方。\n她已经成功潜入这里做了十个月的劳工，动力室、中央控制室……每一处最小的机关她都深谙于心；她还有一个完美无缺的计划：先切断所有通讯联络装置，再利用假警报将海伯利亚的走狗们引诱到一起通通炸掉……只可惜，自己也会随着这个计划一起牺牲，以后就再也没机会去毁掉更多了。\n卡嘉带着小小的遗憾朝一名士兵走去。\n“长官……”她夹起嗓子，习惯性地换上楚楚可怜的表情，“刚刚的警报声……是出什么事了吗？我——”\n所有人的头顶忽然传来一声巨响，整个龙莎要塞如遇地震般晃动起来，吞没了卡嘉的软语柔声。\n卡嘉重重地摔在地上，那枚小小的引爆装置从手心里飞出去，还没来得及按下。\n闯进来又和士兵缠斗在一起的那些，是什么人呢？他们并没有穿着士兵的制服，或者说，他们穿成什么样的都有——劳工的模样、平民的模样……地底的震动持续着，卡嘉被一块落石砸断右腿，眼睛里进了尘土。她软绵绵地趴在地上，隐约听见有人说，是神弃者同盟来了。\n神弃者同盟……来做什么的？也是来把这里毁掉吗？\n卡嘉已经快要无法思考了。她的每次呼吸都像在漏着风，喉咙痛得发苦——人在快要死的时候，都是这么疼的吗？她又想到了克拉拉·布伦特，那个愚蠢的老太婆竟因为觉得自己的外骨骼设计害死了人，就这么自杀了。太软弱，太可悲，太……\n太疼了。\n几位陌生的同盟成员向她走来。她的视线越来越模糊，大脑也开始不听使唤。她只记得意识消失前的那一刻，她面对着不知是敌是友的陌生人，突然放声大笑起来。她从未如此畅快地笑过。\n如果能活下去——她想，那就一起把这个糟透了的世界炸个稀巴烂吧。",
+    TextMapId = "UI_CHAR_DATA_TEXT_32030405"
+  },
   UI_CHAR_DATA_TEXT_33010101 = {
     ContentEN = [[
 You first met Margie in The Asphodel. In stark contrast to the tavernkeeper's unruffled demeanour, the girl appeared frantic and dishevelled, evidently in urgent need of help.
@@ -198575,6 +206141,15 @@ Complete Quest: Requiem for the Nameless]],
     TextMapContent = "无",
     TextMapId = "UI_CHAR_FORCE_3202"
   },
+  UI_CHAR_FORCE_3203 = {
+    ContentEN = "The Forsakens",
+    ContentFR = "Les Déchus",
+    ContentJP = "フォーセイクン同盟",
+    ContentKR = "포세이큰 동맹",
+    ContentTC = "神棄者同盟",
+    TextMapContent = "神弃者同盟",
+    TextMapId = "UI_CHAR_FORCE_3203"
+  },
   UI_CHAR_FORCE_3301 = {
     ContentEN = "Unaffiliated",
     ContentFR = "Aucune affiliation",
@@ -199619,7 +207194,12 @@ Complete Quest: Requiem for the Nameless]],
     TextMapId = "UI_CHAR_SUBTITLE_3202"
   },
   UI_CHAR_SUBTITLE_3203 = {
-    TextMapContent = "（待包装）",
+    ContentEN = "Beast-King of the Rabble",
+    ContentFR = "Roi des Bêtes de la Plèbe",
+    ContentJP = "有象無象の獣王",
+    ContentKR = "무리의 야수왕",
+    ContentTC = "群氓的牲王",
+    TextMapContent = "群氓的牲王",
     TextMapId = "UI_CHAR_SUBTITLE_3203"
   },
   UI_CHAR_SUBTITLE_3301 = {
@@ -209412,6 +216992,51 @@ Do you want to start a <H>%s Check</> attempt to acquire this item?
     TextMapContent = "你对",
     TextMapId = "UI_Chat_YouTo"
   },
+  UI_Cinematic_ChapterName_01 = {
+    ContentEN = "Noctoyager Arc: Chapter 1",
+    ContentFR = "Chapitre 1 du Vagabond de la Nuit",
+    ContentJP = "「夜の航海」篇 第1章",
+    ContentKR = "밤의 항해편·제1장",
+    ContentTC = "夜航篇 第一章",
+    TextMapContent = "夜航篇 第一章",
+    TextMapId = "UI_Cinematic_ChapterName_01"
+  },
+  UI_Cinematic_ChapterName_02 = {
+    ContentEN = "Noctoyager Arc: Chapter 2",
+    ContentFR = "Chapitre 2 du Vagabond de la Nuit",
+    ContentJP = "「夜の航海」篇 第2章",
+    ContentKR = "밤의 항해편·제2장",
+    ContentTC = "夜航篇 第二章",
+    TextMapContent = "夜航篇 第二章",
+    TextMapId = "UI_Cinematic_ChapterName_02"
+  },
+  UI_Cinematic_ChapterName_03 = {
+    ContentEN = "Noctoyager Arc: Chapter 3",
+    ContentFR = "Chapitre 3 du Vagabond de la Nuit",
+    ContentJP = "「夜の航海」篇 第3章",
+    ContentKR = "밤의 항해편·제3장",
+    ContentTC = "夜航篇 第三章",
+    TextMapContent = "夜航篇 第三章",
+    TextMapId = "UI_Cinematic_ChapterName_03"
+  },
+  UI_Cinematic_ChapterName_EX01 = {
+    ContentEN = "Twilight Arc: Chapter 1",
+    ContentFR = "Chapitre 1 du Crépuscule",
+    ContentJP = "「黄昏の碇泊」篇 第1章",
+    ContentKR = "황혼의 정박편·제1장",
+    ContentTC = "泊暮篇 第一章",
+    TextMapContent = "泊暮篇 第一章",
+    TextMapId = "UI_Cinematic_ChapterName_EX01"
+  },
+  UI_Cinematic_ChapterName_EX02 = {
+    ContentEN = "Twilight Arc: Chapter 2",
+    ContentFR = "Chapitre 2 du Crépuscule",
+    ContentJP = "「黄昏の碇泊」篇 第2章",
+    ContentKR = "황혼의 정박편·제2장",
+    ContentTC = "泊暮篇 第二章",
+    TextMapContent = "泊暮篇 第二章",
+    TextMapId = "UI_Cinematic_ChapterName_EX02"
+  },
   UI_ClearModFilter = {
     ContentEN = "Clear Filters",
     ContentFR = "Réinitialiser les filtres",
@@ -212461,6 +220086,1210 @@ Proceed with the purchase?]],
     ContentTC = "看起來像保鏢的人",
     TextMapContent = "看起来像保镖的人",
     TextMapId = "UI_DGNpc_Name_bodyguard"
+  },
+  UI_DNASeasonActivity_Shop = {
+    ContentEN = "Material Exchange",
+    ContentFR = "Échange de matériaux",
+    ContentJP = "素材交換",
+    ContentKR = "재료 교환",
+    ContentTC = "材料兌換",
+    TextMapContent = "材料兑换",
+    TextMapId = "UI_DNASeasonActivity_Shop"
+  },
+  UI_DNASeasonEquipBaseName_1001 = {
+    ContentEN = "Tideworn Helm",
+    ContentFR = "Casque d’érosion marine",
+    ContentJP = "海蝕の兜",
+    ContentKR = "해식 헬멧",
+    ContentTC = "海蝕頭盔",
+    TextMapContent = "海蚀头盔",
+    TextMapId = "UI_DNASeasonEquipBaseName_1001"
+  },
+  UI_DNASeasonEquipBaseName_1002 = {
+    ContentEN = "Seamist Helm",
+    ContentFR = "Casque de brume marine",
+    ContentJP = "海霧の兜",
+    ContentKR = "해무 헬멧",
+    ContentTC = "海霧頭盔",
+    TextMapContent = "海雾头盔",
+    TextMapId = "UI_DNASeasonEquipBaseName_1002"
+  },
+  UI_DNASeasonEquipBaseName_1003 = {
+    ContentEN = "Siren Helm",
+    ContentFR = "Casque de sirène",
+    ContentJP = "セイレーンの兜",
+    ContentKR = "세이렌 헬멧",
+    ContentTC = "海妖頭盔",
+    TextMapContent = "海妖头盔",
+    TextMapId = "UI_DNASeasonEquipBaseName_1003"
+  },
+  UI_DNASeasonEquipBaseName_1004 = {
+    ContentEN = "Tideworn Chestguard",
+    ContentFR = "Plastron d’érosion marine",
+    ContentJP = "海蝕の胸当て",
+    ContentKR = "해식 흉갑",
+    ContentTC = "海蝕護胸",
+    TextMapContent = "海蚀护胸",
+    TextMapId = "UI_DNASeasonEquipBaseName_1004"
+  },
+  UI_DNASeasonEquipBaseName_1005 = {
+    ContentEN = "Seamist Chestguard",
+    ContentFR = "Plastron de brume marine",
+    ContentJP = "海霧の胸当て",
+    ContentKR = "해무 흉갑",
+    ContentTC = "海霧護胸",
+    TextMapContent = "海雾护胸",
+    TextMapId = "UI_DNASeasonEquipBaseName_1005"
+  },
+  UI_DNASeasonEquipBaseName_1006 = {
+    ContentEN = "Siren Chestguard",
+    ContentFR = "Plastron de sirène",
+    ContentJP = "セイレーンの胸当て",
+    ContentKR = "세이렌 흉갑",
+    ContentTC = "海妖護胸",
+    TextMapContent = "海妖护胸",
+    TextMapId = "UI_DNASeasonEquipBaseName_1006"
+  },
+  UI_DNASeasonEquipBaseName_1007 = {
+    ContentEN = "Tideworn Gloves",
+    ContentFR = "Gants d’érosion marine",
+    ContentJP = "海蝕の手袋",
+    ContentKR = "해식 장갑",
+    ContentTC = "海蝕手套",
+    TextMapContent = "海蚀手套",
+    TextMapId = "UI_DNASeasonEquipBaseName_1007"
+  },
+  UI_DNASeasonEquipBaseName_1008 = {
+    ContentEN = "Seamist Gloves",
+    ContentFR = "Gants de brume marine",
+    ContentJP = "海霧の手袋",
+    ContentKR = "해무 장갑",
+    ContentTC = "海霧手套",
+    TextMapContent = "海雾手套",
+    TextMapId = "UI_DNASeasonEquipBaseName_1008"
+  },
+  UI_DNASeasonEquipBaseName_1009 = {
+    ContentEN = "Siren Gloves",
+    ContentFR = "Gants de sirène",
+    ContentJP = "セイレーンの手袋",
+    ContentKR = "세이렌 장갑",
+    ContentTC = "海妖手套",
+    TextMapContent = "海妖手套",
+    TextMapId = "UI_DNASeasonEquipBaseName_1009"
+  },
+  UI_DNASeasonEquipBaseName_1010 = {
+    ContentEN = "Tideworn Boots",
+    ContentFR = "Bottes d’érosion marine",
+    ContentJP = "海蝕の靴",
+    ContentKR = "해식 장화",
+    ContentTC = "海蝕靴子",
+    TextMapContent = "海蚀靴子",
+    TextMapId = "UI_DNASeasonEquipBaseName_1010"
+  },
+  UI_DNASeasonEquipBaseName_1011 = {
+    ContentEN = "Seamist Boots",
+    ContentFR = "Bottes de brume marine",
+    ContentJP = "海霧の靴",
+    ContentKR = "해무 장화",
+    ContentTC = "海霧靴子",
+    TextMapContent = "海雾靴子",
+    TextMapId = "UI_DNASeasonEquipBaseName_1011"
+  },
+  UI_DNASeasonEquipBaseName_1012 = {
+    ContentEN = "Siren Boots",
+    ContentFR = "Bottes de sirène",
+    ContentJP = "セイレーンの靴",
+    ContentKR = "세이렌 장화",
+    ContentTC = "海妖靴子",
+    TextMapContent = "海妖靴子",
+    TextMapId = "UI_DNASeasonEquipBaseName_1012"
+  },
+  UI_DNASeasonEquipBaseName_1013 = {
+    ContentEN = "Tideworn Necklace",
+    ContentFR = "Collier d’érosion marine",
+    ContentJP = "海蝕の首飾り",
+    ContentKR = "해식 목걸이",
+    ContentTC = "海蝕項鍊",
+    TextMapContent = "海蚀项链",
+    TextMapId = "UI_DNASeasonEquipBaseName_1013"
+  },
+  UI_DNASeasonEquipBaseName_1014 = {
+    ContentEN = "Seamist Necklace",
+    ContentFR = "Collier de brume marine",
+    ContentJP = "海霧の首飾り",
+    ContentKR = "해무 목걸이",
+    ContentTC = "海霧項鍊",
+    TextMapContent = "海雾项链",
+    TextMapId = "UI_DNASeasonEquipBaseName_1014"
+  },
+  UI_DNASeasonEquipBaseName_1015 = {
+    ContentEN = "Siren Necklace",
+    ContentFR = "Collier de sirène",
+    ContentJP = "セイレーンの首飾り",
+    ContentKR = "세이렌 목걸이",
+    ContentTC = "海妖項鍊",
+    TextMapContent = "海妖项链",
+    TextMapId = "UI_DNASeasonEquipBaseName_1015"
+  },
+  UI_DNASeasonEquipBaseName_1016 = {
+    ContentEN = "Tideworn Ring",
+    ContentFR = "Anneau d’érosion marine",
+    ContentJP = "海蝕の指輪",
+    ContentKR = "해식 반지",
+    ContentTC = "海蝕戒指",
+    TextMapContent = "海蚀戒指",
+    TextMapId = "UI_DNASeasonEquipBaseName_1016"
+  },
+  UI_DNASeasonEquipBaseName_1017 = {
+    ContentEN = "Seamist Ring",
+    ContentFR = "Anneau de brume marine",
+    ContentJP = "海霧の指輪",
+    ContentKR = "해무 반지",
+    ContentTC = "海霧戒指",
+    TextMapContent = "海雾戒指",
+    TextMapId = "UI_DNASeasonEquipBaseName_1017"
+  },
+  UI_DNASeasonEquipBaseName_1018 = {
+    ContentEN = "Siren Ring",
+    ContentFR = "Anneau de sirène",
+    ContentJP = "セイレーンの指輪",
+    ContentKR = "세이렌 반지",
+    ContentTC = "海妖戒指",
+    TextMapContent = "海妖戒指",
+    TextMapId = "UI_DNASeasonEquipBaseName_1018"
+  },
+  UI_DNASeasonEquipBaseName_1019 = {
+    ContentEN = "Tideworn Earrings",
+    ContentFR = "Boucles d’oreilles d’érosion marine",
+    ContentJP = "海蝕の耳飾り",
+    ContentKR = "해식 귀걸이",
+    ContentTC = "海蝕耳環",
+    TextMapContent = "海蚀耳环",
+    TextMapId = "UI_DNASeasonEquipBaseName_1019"
+  },
+  UI_DNASeasonEquipBaseName_1020 = {
+    ContentEN = "Seamist Earrings",
+    ContentFR = "Boucles d’oreilles de brume marine",
+    ContentJP = "海霧の耳飾り",
+    ContentKR = "해무 귀걸이",
+    ContentTC = "海霧耳環",
+    TextMapContent = "海雾耳环",
+    TextMapId = "UI_DNASeasonEquipBaseName_1020"
+  },
+  UI_DNASeasonEquipBaseName_1021 = {
+    ContentEN = "Siren Earrings",
+    ContentFR = "Boucles d’oreilles de sirène",
+    ContentJP = "セイレーンの耳飾り",
+    ContentKR = "세이렌 귀걸이",
+    ContentTC = "海妖耳環",
+    TextMapContent = "海妖耳环",
+    TextMapId = "UI_DNASeasonEquipBaseName_1021"
+  },
+  UI_DNASeasonEquipBaseName_1022 = {
+    ContentEN = "Tideworn Sigil",
+    ContentFR = "Sceau d’érosion marine",
+    ContentJP = "海蝕の印章",
+    ContentKR = "해식 인장",
+    ContentTC = "海蝕印章",
+    TextMapContent = "海蚀印章",
+    TextMapId = "UI_DNASeasonEquipBaseName_1022"
+  },
+  UI_DNASeasonEquipBaseName_1023 = {
+    ContentEN = "Seamist Sigil",
+    ContentFR = "Sceau de brume marine",
+    ContentJP = "海霧の印章",
+    ContentKR = "해무 인장",
+    ContentTC = "海霧印章",
+    TextMapContent = "海雾印章",
+    TextMapId = "UI_DNASeasonEquipBaseName_1023"
+  },
+  UI_DNASeasonEquipBaseName_1024 = {
+    ContentEN = "Siren Sigil",
+    ContentFR = "Sceau de sirène",
+    ContentJP = "セイレーンの印章",
+    ContentKR = "세이렌 인장",
+    ContentTC = "海妖印章",
+    TextMapContent = "海妖印章",
+    TextMapId = "UI_DNASeasonEquipBaseName_1024"
+  },
+  UI_DNASeasonEquipBaseName_1025 = {
+    ContentEN = "Tideworn Amulet",
+    ContentFR = "Amulette d’érosion marine",
+    ContentJP = "海蝕の護符",
+    ContentKR = "해식 아뮬렛",
+    ContentTC = "海蝕護符",
+    TextMapContent = "海蚀护符",
+    TextMapId = "UI_DNASeasonEquipBaseName_1025"
+  },
+  UI_DNASeasonEquipBaseName_1026 = {
+    ContentEN = "Seamist Amulet",
+    ContentFR = "Amulette de brume marine",
+    ContentJP = "海霧の護符",
+    ContentKR = "해무 아뮬렛",
+    ContentTC = "海霧護符",
+    TextMapContent = "海雾护符",
+    TextMapId = "UI_DNASeasonEquipBaseName_1026"
+  },
+  UI_DNASeasonEquipBaseName_1027 = {
+    ContentEN = "Siren Amulet",
+    ContentFR = "Amulette de sirène",
+    ContentJP = "セイレーンの護符",
+    ContentKR = "세이렌 아뮬렛",
+    ContentTC = "海妖護符",
+    TextMapContent = "海妖护符",
+    TextMapId = "UI_DNASeasonEquipBaseName_1027"
+  },
+  UI_DNASeasonEquipBaseName_1028 = {
+    ContentEN = "Tideworn Ornament",
+    ContentFR = "Ornement d’érosion marine",
+    ContentJP = "海蝕の紋飾り",
+    ContentKR = "해식 문양",
+    ContentTC = "海蝕紋飾",
+    TextMapContent = "海蚀纹饰",
+    TextMapId = "UI_DNASeasonEquipBaseName_1028"
+  },
+  UI_DNASeasonEquipBaseName_1029 = {
+    ContentEN = "Seamist Ornament",
+    ContentFR = "Ornement de brume marine",
+    ContentJP = "海霧の紋飾り",
+    ContentKR = "해무 문양",
+    ContentTC = "海霧紋飾",
+    TextMapContent = "海雾纹饰",
+    TextMapId = "UI_DNASeasonEquipBaseName_1029"
+  },
+  UI_DNASeasonEquipBaseName_1030 = {
+    ContentEN = "Siren Ornament",
+    ContentFR = "Ornement de sirène",
+    ContentJP = "セイレーンの紋飾り",
+    ContentKR = "세이렌 문양",
+    ContentTC = "海妖紋飾",
+    TextMapContent = "海妖纹饰",
+    TextMapId = "UI_DNASeasonEquipBaseName_1030"
+  },
+  UI_DNASeasonEquipBaseName_1031 = {
+    ContentEN = "Tideworn Tome",
+    ContentFR = "Tome d’érosion marine",
+    ContentJP = "海蝕の典籍",
+    ContentKR = "해식 고서",
+    ContentTC = "海蝕典籍",
+    TextMapContent = "海蚀典籍",
+    TextMapId = "UI_DNASeasonEquipBaseName_1031"
+  },
+  UI_DNASeasonEquipBaseName_1032 = {
+    ContentEN = "Seamist Tome",
+    ContentFR = "Tome de brume marine",
+    ContentJP = "海霧の典籍",
+    ContentKR = "해무 고서",
+    ContentTC = "海霧典籍",
+    TextMapContent = "海雾典籍",
+    TextMapId = "UI_DNASeasonEquipBaseName_1032"
+  },
+  UI_DNASeasonEquipBaseName_1033 = {
+    ContentEN = "Siren Tome",
+    ContentFR = "Tome de sirène",
+    ContentJP = "セイレーンの典籍",
+    ContentKR = "세이렌 고서",
+    ContentTC = "海妖典籍",
+    TextMapContent = "海妖典籍",
+    TextMapId = "UI_DNASeasonEquipBaseName_1033"
+  },
+  UI_DNASeasonEquipName_1001 = {
+    ContentEN = ": Powerful",
+    ContentFR = "· Puissance",
+    ContentJP = "ハイパワー",
+    ContentKR = "강력",
+    ContentTC = "強力",
+    TextMapContent = "强力",
+    TextMapId = "UI_DNASeasonEquipName_1001"
+  },
+  UI_DNASeasonEquipName_1002 = {
+    ContentEN = ": Exquisite",
+    ContentFR = "· Raffinement",
+    ContentJP = "精巧",
+    ContentKR = "정교",
+    ContentTC = "精緻",
+    TextMapContent = "精致",
+    TextMapId = "UI_DNASeasonEquipName_1002"
+  },
+  UI_DNASeasonEquipName_1003 = {
+    ContentEN = ": Robust",
+    ContentFR = "· Robustesse",
+    ContentJP = "耐摩耗",
+    ContentKR = "견실",
+    ContentTC = "耐磨",
+    TextMapContent = "耐磨",
+    TextMapId = "UI_DNASeasonEquipName_1003"
+  },
+  UI_DNASeasonEquipName_1004 = {
+    ContentEN = ": Sharp",
+    ContentFR = "· Tranchant",
+    ContentJP = "鋭利",
+    ContentKR = "예리",
+    ContentTC = "鋒利",
+    TextMapContent = "锋利",
+    TextMapId = "UI_DNASeasonEquipName_1004"
+  },
+  UI_DNASeasonEquipName_1005 = {
+    ContentEN = ": Perfect",
+    ContentFR = "· Perfection",
+    ContentJP = "完璧",
+    ContentKR = "완벽",
+    ContentTC = "完美",
+    TextMapContent = "完美",
+    TextMapId = "UI_DNASeasonEquipName_1005"
+  },
+  UI_DNASeasonEquipName_1006 = {
+    ContentEN = ": Noble",
+    ContentFR = "· Prestige",
+    ContentJP = "高貴",
+    ContentKR = "고귀",
+    ContentTC = "尊貴",
+    TextMapContent = "尊贵",
+    TextMapId = "UI_DNASeasonEquipName_1006"
+  },
+  UI_DNASeasonEquipName_1007 = {
+    ContentEN = ": Antique",
+    ContentFR = "· Antique",
+    ContentJP = "古代",
+    ContentKR = "고대",
+    ContentTC = "古老",
+    TextMapContent = "古老",
+    TextMapId = "UI_DNASeasonEquipName_1007"
+  },
+  UI_DNASeasonEquipName_1008 = {
+    ContentEN = ": Exceptional",
+    ContentFR = "· Excellence",
+    ContentJP = "卓越",
+    ContentKR = "탁월",
+    ContentTC = "卓越",
+    TextMapContent = "卓越",
+    TextMapId = "UI_DNASeasonEquipName_1008"
+  },
+  UI_DNASeasonEquipName_1009 = {
+    ContentEN = ": Massive",
+    ContentFR = "· Massif",
+    ContentJP = "重量",
+    ContentKR = "중후",
+    ContentTC = "厚重",
+    TextMapContent = "厚重",
+    TextMapId = "UI_DNASeasonEquipName_1009"
+  },
+  UI_DNASeasonEquipName_1010 = {
+    ContentEN = ": Mysterious",
+    ContentFR = "· Mystère",
+    ContentJP = "神秘",
+    ContentKR = "신비",
+    ContentTC = "神秘",
+    TextMapContent = "神秘",
+    TextMapId = "UI_DNASeasonEquipName_1010"
+  },
+  UI_DNASeasonEquipName_SP1001 = {
+    ContentEN = "Amulet of Universal Grace",
+    ContentFR = "Amulette de grâce universelle",
+    ContentJP = "万物を潤す護符",
+    ContentKR = "만물의 은택 아뮬렛",
+    ContentTC = "澤被萬物護符",
+    TextMapContent = "泽被万物护符",
+    TextMapId = "UI_DNASeasonEquipName_SP1001"
+  },
+  UI_DNASeasonEquipName_SP1002 = {
+    ContentEN = "Grip of the Ancient Arts",
+    ContentFR = "Poigne des arts anciens",
+    ContentJP = "古術の握り",
+    ContentKR = "고대 술법의 손아귀",
+    ContentTC = "古術之握",
+    TextMapContent = "古术之握",
+    TextMapId = "UI_DNASeasonEquipName_SP1002"
+  },
+  UI_DNASeasonEquipName_SP1003 = {
+    ContentEN = "Pendant of Radiant Unity",
+    ContentFR = "Pendentif du lien radieux",
+    ContentJP = "同輝のリンクペンダント",
+    ContentKR = "찬란한 유대 펜던트",
+    ContentTC = "同輝連結吊墜",
+    TextMapContent = "同辉链接吊坠",
+    TextMapId = "UI_DNASeasonEquipName_SP1003"
+  },
+  UI_DNASeasonEquipName_SP1004 = {
+    ContentEN = "Crown of the Gunfire Rose",
+    ContentFR = "Diadème de la rose de plomb",
+    ContentJP = "銃火のバラの宝冠",
+    ContentKR = "총구 끝의 장미 왕관",
+    ContentTC = "槍火玫瑰寶冠",
+    TextMapContent = "枪火玫瑰宝冠",
+    TextMapId = "UI_DNASeasonEquipName_SP1004"
+  },
+  UI_DNASeasonEquipName_SP1005 = {
+    ContentEN = "Ring of Relentless Reload",
+    ContentFR = "Anneau du rechargement perpétuel",
+    ContentJP = "絶えざる装填の指輪",
+    ContentKR = "쉼 없는 장전 반지",
+    ContentTC = "不息裝填戒指",
+    TextMapContent = "不息装填戒指",
+    TextMapId = "UI_DNASeasonEquipName_SP1005"
+  },
+  UI_DNASeasonEquipName_SP1006 = {
+    ContentEN = "Hand of Mastery",
+    ContentFR = "Main de la maîtrise",
+    ContentJP = "掌握の手",
+    ContentKR = "지배하는 손",
+    ContentTC = "掌握之手",
+    TextMapContent = "掌握之手",
+    TextMapId = "UI_DNASeasonEquipName_SP1006"
+  },
+  UI_DNASeasonEquipName_SP1007 = {
+    ContentEN = "Earrings of the Dark Moon Pact",
+    ContentFR = "Boucles du pacte de la lune noire",
+    ContentJP = "晦月の契約の耳飾り",
+    ContentKR = "그믐달의 계약 귀걸이",
+    ContentTC = "晦月契約耳環",
+    TextMapContent = "晦月契约耳环",
+    TextMapId = "UI_DNASeasonEquipName_SP1007"
+  },
+  UI_DNASeasonEquipName_SP1008 = {
+    ContentEN = "Dawn-Crossing Chain",
+    ContentFR = "Chaîne par-delà l’aube",
+    ContentJP = "夜明けを渡る鎖",
+    ContentKR = "새벽을 건너는 사슬",
+    ContentTC = "涉過黎明之鏈",
+    TextMapContent = "涉过黎明之链",
+    TextMapId = "UI_DNASeasonEquipName_SP1008"
+  },
+  UI_DNASeasonEquipName_SP1009 = {
+    ContentEN = "Chestguard of the Moonlight Hexspirit",
+    ContentFR = "Plastron du spectre lunaire",
+    ContentJP = "月光の呪霊の胸当て",
+    ContentKR = "월광의 망령 흉갑",
+    ContentTC = "月光咒靈護胸",
+    TextMapContent = "月光咒灵护胸",
+    TextMapId = "UI_DNASeasonEquipName_SP1009"
+  },
+  UI_DNASeasonEquipName_SP1010 = {
+    ContentEN = "Chestguard of the Blazing Sun Hexspirit",
+    ContentFR = "Plastron du spectre solaire",
+    ContentJP = "烈日の呪霊の胸当て",
+    ContentKR = "일륜의 망령 흉갑",
+    ContentTC = "烈陽咒靈護胸",
+    TextMapContent = "烈阳咒灵护胸",
+    TextMapId = "UI_DNASeasonEquipName_SP1010"
+  },
+  UI_DNASeasonEquipName_SP1011 = {
+    ContentEN = "Drifting Conch Helm",
+    ContentFR = "Casque de la conque errante",
+    ContentJP = "漂流する巻貝の兜",
+    ContentKR = "표류하는 소라 헬멧",
+    ContentTC = "漂流海螺頭盔",
+    TextMapContent = "漂流海螺头盔",
+    TextMapId = "UI_DNASeasonEquipName_SP1011"
+  },
+  UI_DNASeasonEquipName_SP1012 = {
+    ContentEN = "Necklace of the Dance Finale",
+    ContentFR = "Collier de l’ultime danse",
+    ContentJP = "フィナーレの舞曲の首飾り",
+    ContentKR = "종막의 무곡 목걸이",
+    ContentTC = "終章舞曲項鍊",
+    TextMapContent = "终章舞曲项链",
+    TextMapId = "UI_DNASeasonEquipName_SP1012"
+  },
+  UI_DNASeasonEquipName_SP1013 = {
+    ContentEN = "Gloomgrind Necklace",
+    ContentFR = "Collier au poli sombre",
+    ContentJP = "昏き研磨の首飾り",
+    ContentKR = "음울한 연마 목걸이",
+    ContentTC = "晦暗研磨項鍊",
+    TextMapContent = "晦暗研磨项链",
+    TextMapId = "UI_DNASeasonEquipName_SP1013"
+  },
+  UI_DNASeasonEquipName_SP1014 = {
+    ContentEN = "Helm of Crimson Abundance",
+    ContentFR = "Casque de plénitude cramoisie",
+    ContentJP = "血に満ちる兜",
+    ContentKR = "넘치는 진홍빛 헬멧",
+    ContentTC = "猩紅盈滿頭盔",
+    TextMapContent = "猩红盈满头盔",
+    TextMapId = "UI_DNASeasonEquipName_SP1014"
+  },
+  UI_DNASeasonEquipName_SP1015 = {
+    ContentEN = "Starcatcher Battle Boots",
+    ContentFR = "Bottes du cueilleur d’étoiles",
+    ContentJP = "星摘みの戦靴",
+    ContentKR = "별 수확 전투화",
+    ContentTC = "摘星戰靴",
+    TextMapContent = "摘星战靴",
+    TextMapId = "UI_DNASeasonEquipName_SP1015"
+  },
+  UI_DNASeasonEquipName_SP1016 = {
+    ContentEN = "Blade Walker",
+    ContentFR = "Marcheur des lames",
+    ContentJP = "刃の上を歩む者",
+    ContentKR = "칼날 위를 걷는 자",
+    ContentTC = "刀鋒漫步者",
+    TextMapContent = "刀锋漫步者",
+    TextMapId = "UI_DNASeasonEquipName_SP1016"
+  },
+  UI_DNASeasonEquipName_SP1017 = {
+    ContentEN = "Earrings of Boundary Reversal – Skill Duration",
+    ContentFR = "Boucles des limites inversées · Durée de compétence",
+    ContentJP = "限界反転の耳飾り・スキル耐久",
+    ContentKR = "경계 반전 귀걸이·스킬 지속",
+    ContentTC = "界限反轉耳環·技能耐久",
+    TextMapContent = "界限反转耳环·技能耐久",
+    TextMapId = "UI_DNASeasonEquipName_SP1017"
+  },
+  UI_DNASeasonEquipName_SP1018 = {
+    ContentEN = "Earrings of Boundary Reversal – Skill Range",
+    ContentFR = "Boucles des limites inversées · Portée de compétence",
+    ContentJP = "限界反転の耳飾り・スキル範囲",
+    ContentKR = "경계 반전 귀걸이·스킬 범위",
+    ContentTC = "界限反轉耳環·技能範圍",
+    TextMapContent = "界限反转耳环·技能范围",
+    TextMapId = "UI_DNASeasonEquipName_SP1018"
+  },
+  UI_DNASeasonEquipName_SP1019 = {
+    ContentEN = "Earrings of Boundary Reversal – Skill Efficiency",
+    ContentFR = "Boucles des limites inversées · Efficacité de compétence",
+    ContentJP = "限界反転の耳飾り・スキル効率",
+    ContentKR = "경계 반전 귀걸이·스킬 효율",
+    ContentTC = "界限反轉耳環·技能效益",
+    TextMapContent = "界限反转耳环·技能效益",
+    TextMapId = "UI_DNASeasonEquipName_SP1019"
+  },
+  UI_DNASeasonEquipName_SP1020 = {
+    ContentEN = "Ring of the Sage's Remains",
+    ContentFR = "Anneau des vestiges du sage",
+    ContentJP = "賢者の遺骸の指輪",
+    ContentKR = "현자의 유해 반지",
+    ContentTC = "智者遺骸戒指",
+    TextMapContent = "智者遗骸戒指",
+    TextMapId = "UI_DNASeasonEquipName_SP1020"
+  },
+  UI_DNASeasonEquipName_SP1021 = {
+    ContentEN = "Etched Ring of the Vortex",
+    ContentFR = "Anneau au vortex gravé",
+    ContentJP = "渦流を刻む指輪",
+    ContentKR = "소용돌이를 새긴 반지",
+    ContentTC = "蝕刻渦流之戒",
+    TextMapContent = "蚀刻涡流之戒",
+    TextMapId = "UI_DNASeasonEquipName_SP1021"
+  },
+  UI_DNASeasonEquipName_SP1022 = {
+    ContentEN = "Etched Ring of the Brand",
+    ContentFR = "Anneau à la marque gravée",
+    ContentJP = "スティグマを刻む指輪",
+    ContentKR = "낙인을 새긴 반지",
+    ContentTC = "蝕刻烙印之戒",
+    TextMapContent = "蚀刻烙印之戒",
+    TextMapId = "UI_DNASeasonEquipName_SP1022"
+  },
+  UI_DNASeasonEquipName_SP1023 = {
+    ContentEN = "Etched Ring of the Tempest",
+    ContentFR = "Anneau à la tempête gravée",
+    ContentJP = "嵐を刻む指輪",
+    ContentKR = "폭풍을 새긴 반지",
+    ContentTC = "蝕刻風暴之戒",
+    TextMapContent = "蚀刻风暴之戒",
+    TextMapId = "UI_DNASeasonEquipName_SP1023"
+  },
+  UI_DNASeasonEquipName_SP1024 = {
+    ContentEN = "Etched Ring of the Roar",
+    ContentFR = "Anneau au grondement gravé",
+    ContentJP = "轟鳴を刻む指輪",
+    ContentKR = "굉음을 새긴 반지",
+    ContentTC = "蝕刻轟鳴之戒",
+    TextMapContent = "蚀刻轰鸣之戒",
+    TextMapId = "UI_DNASeasonEquipName_SP1024"
+  },
+  UI_DNASeasonEquipName_SP1025 = {
+    ContentEN = "Etched Ring of Radiance",
+    ContentFR = "Anneau à l’éclat gravé",
+    ContentJP = "光輝を刻む指輪",
+    ContentKR = "광휘를 새긴 반지",
+    ContentTC = "蝕刻光耀之戒",
+    TextMapContent = "蚀刻光耀之戒",
+    TextMapId = "UI_DNASeasonEquipName_SP1025"
+  },
+  UI_DNASeasonEquipName_SP1026 = {
+    ContentEN = "Etched Ring of Metaphor",
+    ContentFR = "Anneau à la métaphore gravée",
+    ContentJP = "暗喩を刻む指輪",
+    ContentKR = "은유를 새긴 반지",
+    ContentTC = "蝕刻暗喻之戒",
+    TextMapContent = "蚀刻暗喻之戒",
+    TextMapId = "UI_DNASeasonEquipName_SP1026"
+  },
+  UI_DNASeasonEquipName_SP1027 = {
+    ContentEN = "Gloves of Resplendent Shadows",
+    ContentFR = "Gants aux reflets éclatants",
+    ContentJP = "絢影の輝きの手袋",
+    ContentKR = "찬란한 잔영 장갑",
+    ContentTC = "絢影輝煌手套",
+    TextMapContent = "绚影辉煌手套",
+    TextMapId = "UI_DNASeasonEquipName_SP1027"
+  },
+  UI_DNASeasonEquipName_SP1028 = {
+    ContentEN = "Chestguard of the Immovable Domain",
+    ContentFR = "Plastron du domaine immuable",
+    ContentJP = "不動の領域の胸当て",
+    ContentKR = "흔들림 없는 영역 흉갑",
+    ContentTC = "不動領域護胸",
+    TextMapContent = "不动领域护胸",
+    TextMapId = "UI_DNASeasonEquipName_SP1028"
+  },
+  UI_DNASeasonEquipName_SP1029 = {
+    ContentEN = "Ring of Wondrous Divination",
+    ContentFR = "Anneau des augures prodigieux",
+    ContentJP = "奇妙な占いの指輪",
+    ContentKR = "기묘한 점술 반지",
+    ContentTC = "奇妙占卜戒指",
+    TextMapContent = "奇妙占卜戒指",
+    TextMapId = "UI_DNASeasonEquipName_SP1029"
+  },
+  UI_DNASeasonEquip_CrossSeason = {
+    TextMapContent = "已结束赛季装备：无法打造或分解，售价为0（待包装）",
+    TextMapId = "UI_DNASeasonEquip_CrossSeason"
+  },
+  UI_DNASeasonEquip_EmptyGroove = {
+    TextMapContent = "镶嵌空槽（待包装）",
+    TextMapId = "UI_DNASeasonEquip_EmptyGroove"
+  },
+  UI_DNASeasonEquip_Equip = {
+    TextMapContent = "装备（待包装）",
+    TextMapId = "UI_DNASeasonEquip_Equip"
+  },
+  UI_DNASeasonEquip_EquipTypeName = {
+    ContentEN = "Equipment",
+    ContentFR = "Équipement",
+    ContentJP = "装備",
+    ContentKR = "장비",
+    ContentTC = "裝備",
+    TextMapContent = "装备",
+    TextMapId = "UI_DNASeasonEquip_EquipTypeName"
+  },
+  UI_DNASeasonEquip_FilterToast = {
+    TextMapContent = "筛选已应用（待包装）",
+    TextMapId = "UI_DNASeasonEquip_FilterToast"
+  },
+  UI_DNASeasonEquip_Location_Bag = {
+    ContentEN = "Inventory",
+    ContentFR = "Inventaire",
+    ContentJP = "バックパック",
+    ContentKR = "가방",
+    ContentTC = "背包",
+    TextMapContent = "背包",
+    TextMapId = "UI_DNASeasonEquip_Location_Bag"
+  },
+  UI_DNASeasonEquip_Location_Equipped = {
+    TextMapContent = "装备中（待包装）",
+    TextMapId = "UI_DNASeasonEquip_Location_Equipped"
+  },
+  UI_DNASeasonEquip_Location_Stash = {
+    ContentEN = "Stash",
+    ContentFR = "Coffre",
+    ContentJP = "倉庫",
+    ContentKR = "창고",
+    ContentTC = "倉庫",
+    TextMapContent = "仓库",
+    TextMapId = "UI_DNASeasonEquip_Location_Stash"
+  },
+  UI_DNASeasonEquip_Lock = {
+    TextMapContent = "锁定（待包装）",
+    TextMapId = "UI_DNASeasonEquip_Lock"
+  },
+  UI_DNASeasonEquip_Masterwork = {
+    TextMapContent = "精造 %d级（待包装）",
+    TextMapId = "UI_DNASeasonEquip_Masterwork"
+  },
+  UI_DNASeasonEquip_Power_Default = {
+    TextMapContent = "强度 %d（待包装）",
+    TextMapId = "UI_DNASeasonEquip_Power_Default"
+  },
+  UI_DNASeasonEquip_Rarity1 = {
+    ContentEN = "White",
+    ContentFR = "Commun",
+    ContentJP = "ノーマル",
+    ContentKR = "흰색 등급",
+    ContentTC = "白色品質",
+    TextMapContent = "白色品质",
+    TextMapId = "UI_DNASeasonEquip_Rarity1"
+  },
+  UI_DNASeasonEquip_Rarity10 = {
+    ContentEN = "Dark Golden",
+    ContentFR = "Mythique",
+    ContentJP = "ミシック",
+    ContentKR = "앤티크 골드 등급",
+    ContentTC = "暗金品質",
+    TextMapContent = "暗金品质",
+    TextMapId = "UI_DNASeasonEquip_Rarity10"
+  },
+  UI_DNASeasonEquip_Rarity3 = {
+    ContentEN = "Blue",
+    ContentFR = "Rare",
+    ContentJP = "レア",
+    ContentKR = "파란색 등급",
+    ContentTC = "藍色品質",
+    TextMapContent = "蓝色品质",
+    TextMapId = "UI_DNASeasonEquip_Rarity3"
+  },
+  UI_DNASeasonEquip_Rarity5 = {
+    ContentEN = "Golden",
+    ContentFR = "Légendaire",
+    ContentJP = "エピック",
+    ContentKR = "금색 등급",
+    ContentTC = "金色品質",
+    TextMapContent = "金色品质",
+    TextMapId = "UI_DNASeasonEquip_Rarity5"
+  },
+  UI_DNASeasonEquip_Season = {
+    TextMapContent = "装备-%s（待包装）",
+    TextMapId = "UI_DNASeasonEquip_Season"
+  },
+  ["UI_DNASeasonEquip_SeasonUniqupeEquip "] = {
+    TextMapContent = "装备-暗金-%s（待包装）",
+    TextMapId = "UI_DNASeasonEquip_SeasonUniqupeEquip "
+  },
+  UI_DNASeasonEquip_SellPrice = {
+    TextMapContent = "售价 %d（待包装）",
+    TextMapId = "UI_DNASeasonEquip_SellPrice"
+  },
+  UI_DNASeasonEquip_Slot_Amulet = {
+    ContentEN = "Amulet",
+    ContentFR = "Amulette",
+    ContentJP = "護符",
+    ContentKR = "아뮬렛",
+    ContentTC = "護符",
+    TextMapContent = "护符",
+    TextMapId = "UI_DNASeasonEquip_Slot_Amulet"
+  },
+  UI_DNASeasonEquip_Slot_Chest = {
+    ContentEN = "Chestguard",
+    ContentFR = "Plastron",
+    ContentJP = "胸当て",
+    ContentKR = "흉갑",
+    ContentTC = "護胸",
+    TextMapContent = "护胸",
+    TextMapId = "UI_DNASeasonEquip_Slot_Chest"
+  },
+  UI_DNASeasonEquip_Slot_CrystalBall = {
+    ContentEN = "Sigil",
+    ContentFR = "Sceau",
+    ContentJP = "印章",
+    ContentKR = "인장",
+    ContentTC = "印章",
+    TextMapContent = "印章",
+    TextMapId = "UI_DNASeasonEquip_Slot_CrystalBall"
+  },
+  UI_DNASeasonEquip_Slot_Feet = {
+    ContentEN = "Boots",
+    ContentFR = "Bottes",
+    ContentJP = "ブーツ",
+    ContentKR = "장화",
+    ContentTC = "靴子",
+    TextMapContent = "靴子",
+    TextMapId = "UI_DNASeasonEquip_Slot_Feet"
+  },
+  UI_DNASeasonEquip_Slot_Hands = {
+    ContentEN = "Gloves",
+    ContentFR = "Gants",
+    ContentJP = "手袋",
+    ContentKR = "장갑",
+    ContentTC = "手套",
+    TextMapContent = "手套",
+    TextMapId = "UI_DNASeasonEquip_Slot_Hands"
+  },
+  UI_DNASeasonEquip_Slot_Head = {
+    ContentEN = "Helmet",
+    ContentFR = "Casque",
+    ContentJP = "兜",
+    ContentKR = "헬멧",
+    ContentTC = "頭盔",
+    TextMapContent = "头盔",
+    TextMapId = "UI_DNASeasonEquip_Slot_Head"
+  },
+  UI_DNASeasonEquip_Slot_Necklace = {
+    ContentEN = "Necklace",
+    ContentFR = "Collier",
+    ContentJP = "ネックレス",
+    ContentKR = "목걸이",
+    ContentTC = "項鍊",
+    TextMapContent = "项链",
+    TextMapId = "UI_DNASeasonEquip_Slot_Necklace"
+  },
+  UI_DNASeasonEquip_Slot_Ring = {
+    ContentEN = "Ring",
+    ContentFR = "Anneau",
+    ContentJP = "指輪",
+    ContentKR = "반지",
+    ContentTC = "戒指",
+    TextMapContent = "戒指",
+    TextMapId = "UI_DNASeasonEquip_Slot_Ring"
+  },
+  UI_DNASeasonEquip_Slot_Shield = {
+    ContentEN = "Ornament",
+    ContentFR = "Ornement",
+    ContentJP = "紋飾り",
+    ContentKR = "문양",
+    ContentTC = "紋飾",
+    TextMapContent = "纹饰",
+    TextMapId = "UI_DNASeasonEquip_Slot_Shield"
+  },
+  UI_DNASeasonEquip_Slot_SpellBook = {
+    ContentEN = "Tome",
+    ContentFR = "Tome",
+    ContentJP = "典籍",
+    ContentKR = "고서",
+    ContentTC = "典籍",
+    TextMapContent = "典籍",
+    TextMapId = "UI_DNASeasonEquip_Slot_SpellBook"
+  },
+  UI_DNASeasonEquip_Slot_Unknown = {
+    TextMapContent = "部位 %s（待包装）",
+    TextMapId = "UI_DNASeasonEquip_Slot_Unknown"
+  },
+  UI_DNASeasonEquip_Slot_Waist = {
+    ContentEN = "Earrings",
+    ContentFR = "Boucles d’oreilles",
+    ContentJP = "イヤリング",
+    ContentKR = "귀걸이",
+    ContentTC = "耳環",
+    TextMapContent = "耳环",
+    TextMapId = "UI_DNASeasonEquip_Slot_Waist"
+  },
+  UI_DNASeasonQuest_BuffDetails = {
+    ContentEN = "Details",
+    ContentFR = "Détails",
+    ContentJP = "詳細",
+    ContentKR = "상세",
+    ContentTC = "詳情",
+    TextMapContent = "详情",
+    TextMapId = "UI_DNASeasonQuest_BuffDetails"
+  },
+  UI_DNASeasonQuest_BuffMax = {
+    ContentEN = "Max Level Reached",
+    ContentFR = "Maximum atteint",
+    ContentJP = "上限に達しています",
+    ContentKR = "상한에 도달했습니다.",
+    ContentTC = "已達上限",
+    TextMapContent = "已达上限",
+    TextMapId = "UI_DNASeasonQuest_BuffMax"
+  },
+  UI_DNASeasonQuest_BuffTitle = {
+    ContentEN = "Journey Buffs",
+    ContentFR = "Bonus de voyage",
+    ContentJP = "旅路強化",
+    ContentKR = "여정 버프",
+    ContentTC = "旅程增益",
+    TextMapContent = "旅程增益",
+    TextMapId = "UI_DNASeasonQuest_BuffTitle"
+  },
+  UI_DNASeasonQuest_BuffUpgrade = {
+    ContentEN = "Upgrade",
+    ContentFR = "Améliorer",
+    ContentJP = "レベルアップ",
+    ContentKR = "레벨업",
+    ContentTC = "升級",
+    TextMapContent = "升级",
+    TextMapId = "UI_DNASeasonQuest_BuffUpgrade"
+  },
+  UI_DNASeasonQuest_CoreQuestTip = {
+    ContentEN = "Claim your current quest reward to unlock the next stage",
+    ContentFR = "Récupérez la récompense de la quête actuelle pour débloquer l’étape suivante",
+    ContentJP = "現在のクエスト報酬を受け取ると、次の段階が解放される",
+    ContentKR = "현재 퀘스트 보상을 수령해 다음 단계를 해제하세요.",
+    ContentTC = "領取當前任務獎勵以解鎖下一階段",
+    TextMapContent = "领取当前任务奖励以解锁下一阶段",
+    TextMapId = "UI_DNASeasonQuest_CoreQuestTip"
+  },
+  UI_DNASeasonQuest_Shop = {
+    ContentEN = "Journey Shop",
+    ContentFR = "Boutique de voyage",
+    ContentJP = "旅路ショップ",
+    ContentKR = "여정 상점",
+    ContentTC = "旅程商店",
+    TextMapContent = "旅程商店",
+    TextMapId = "UI_DNASeasonQuest_Shop"
+  },
+  UI_DNASeasonQuest_Title = {
+    ContentEN = "Journey Quests",
+    ContentFR = "Quêtes de voyage",
+    ContentJP = "旅路クエスト",
+    ContentKR = "여정 퀘스트",
+    ContentTC = "旅程任務",
+    TextMapContent = "旅程任务",
+    TextMapId = "UI_DNASeasonQuest_Title"
+  },
+  UI_DNASeasonTier_Close = {
+    ContentEN = "Cancel",
+    ContentFR = "Annuler",
+    ContentJP = "キャンセル",
+    ContentKR = "취소",
+    ContentTC = "取消",
+    TextMapContent = "取消",
+    TextMapId = "UI_DNASeasonTier_Close"
+  },
+  UI_DNASeasonTier_Confirm = {
+    ContentEN = "Confirm Changes",
+    ContentFR = "Confirmer",
+    ContentJP = "変更を確定",
+    ContentKR = "수정 확인",
+    ContentTC = "確定修改",
+    TextMapContent = "确定修改",
+    TextMapId = "UI_DNASeasonTier_Confirm"
+  },
+  UI_DNASeasonTier_LockedTip = {
+    ContentEN = "This difficulty is not yet unlocked",
+    ContentFR = "Cette difficulté n’est pas encore débloquée",
+    ContentJP = "この難易度はまだ解放されていません",
+    ContentKR = "해당 난이도는 아직 해제되지 않았습니다.",
+    ContentTC = "該難度尚未解鎖",
+    TextMapContent = "该难度尚未解锁",
+    TextMapId = "UI_DNASeasonTier_LockedTip"
+  },
+  UI_DNASeasonTier_Name_1 = {
+    ContentEN = "Easy",
+    ContentFR = "Facile",
+    ContentJP = "イージー",
+    ContentKR = "쉬움",
+    ContentTC = "簡單",
+    TextMapContent = "简单",
+    TextMapId = "UI_DNASeasonTier_Name_1"
+  },
+  UI_DNASeasonTier_Name_2 = {
+    ContentEN = "Normal",
+    ContentFR = "Normal",
+    ContentJP = "ノーマル",
+    ContentKR = "일반",
+    ContentTC = "普通",
+    TextMapContent = "普通",
+    TextMapId = "UI_DNASeasonTier_Name_2"
+  },
+  UI_DNASeasonTier_Name_3 = {
+    ContentEN = "Difficult",
+    ContentFR = "Difficile",
+    ContentJP = "ハード",
+    ContentKR = "어려움",
+    ContentTC = "困難",
+    TextMapContent = "困难",
+    TextMapId = "UI_DNASeasonTier_Name_3"
+  },
+  UI_DNASeasonTier_Name_4 = {
+    ContentEN = "Extreme",
+    ContentFR = "Extrême",
+    ContentJP = "チャレンジ",
+    ContentKR = "도전",
+    ContentTC = "挑戰",
+    TextMapContent = "挑战",
+    TextMapId = "UI_DNASeasonTier_Name_4"
+  },
+  UI_DNASeasonTier_SeasonNotReady = {
+    ContentEN = "This difficulty is not yet available",
+    ContentFR = "Cette difficulté n’est pas encore disponible",
+    ContentJP = "この難易度はまだ開放されていません",
+    ContentKR = "해당 난이도는 아직 오픈되지 않았습니다.",
+    ContentTC = "該難度暫未開啟",
+    TextMapContent = "该难度暂未开启",
+    TextMapId = "UI_DNASeasonTier_SeasonNotReady"
+  },
+  UI_DNASeasonTier_Tips_1 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>5</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>5</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>5</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>5</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>5</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>5</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_1"
+  },
+  UI_DNASeasonTier_Tips_10 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+280%</>\n・迷境古銭獲得量 <Highlight>+210%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+140%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+280%</>\n·아공간 주화 획득량 <Highlight>+210%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+140%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·精造、分解及打孔材料獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+280%</>\n·迷境古币获取量 <Highlight>+210%</>\n·精造、分解及打孔材料获取量 <Highlight>+140%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_10"
+  },
+  UI_DNASeasonTier_Tips_11 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+320%</>\n・迷境古銭獲得量 <Highlight>+240%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+160%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+320%</>\n·아공간 주화 획득량 <Highlight>+240%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+160%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·精造、分解及打孔材料獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+320%</>\n·迷境古币获取量 <Highlight>+240%</>\n·精造、分解及打孔材料获取量 <Highlight>+160%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_11"
+  },
+  UI_DNASeasonTier_Tips_12 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+360%</>\n・迷境古銭獲得量 <Highlight>+270%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+180%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+360%</>\n·아공간 주화 획득량 <Highlight>+270%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+180%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·精造、分解及打孔材料獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+360%</>\n·迷境古币获取量 <Highlight>+270%</>\n·精造、分解及打孔材料获取量 <Highlight>+180%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_12"
+  },
+  UI_DNASeasonTier_Tips_13 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+400%</>\n・迷境古銭獲得量 <Highlight>+300%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+200%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+400%</>\n·아공간 주화 획득량 <Highlight>+300%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+200%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·精造、分解及打孔材料獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+400%</>\n·迷境古币获取量 <Highlight>+300%</>\n·精造、分解及打孔材料获取量 <Highlight>+200%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_13"
+  },
+  UI_DNASeasonTier_Tips_1_2 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>10</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>10</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>10</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>10</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>10</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>10</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_1_2"
+  },
+  UI_DNASeasonTier_Tips_2 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>15</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>15</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>15</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>15</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>15</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>15</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_2"
+  },
+  UI_DNASeasonTier_Tips_2_2 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>25</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>25</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>25</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>25</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>25</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>25</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_2_2"
+  },
+  UI_DNASeasonTier_Tips_3 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>35</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>35</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>35</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>35</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>35</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>35</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_3"
+  },
+  UI_DNASeasonTier_Tips_3_2 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>45</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>45</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>45</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>45</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>45</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>45</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_3_2"
+  },
+  UI_DNASeasonTier_Tips_4 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+40%</>\n· Labyrinth Coins gained: <Highlight>+30%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+20%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+40 %</>\n– Pièces de la Faille obtenues <Highlight>+30 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+20 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+40%</>\n・迷境古銭獲得量 <Highlight>+30%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+20%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+40%</>\n·아공간 주화 획득량 <Highlight>+30%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+20%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+40%</>\n·迷境古幣獲取量 <Highlight>+30%</>\n·精造、分解及打孔材料獲取量 <Highlight>+20%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+40%</>\n·迷境古币获取量 <Highlight>+30%</>\n·精造、分解及打孔材料获取量 <Highlight>+20%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_4"
+  },
+  UI_DNASeasonTier_Tips_5 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+80%</>\n・迷境古銭獲得量 <Highlight>+60%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+40%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+80%</>\n·아공간 주화 획득량 <Highlight>+60%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+40%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·精造、分解及打孔材料獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+80%</>\n·迷境古币获取量 <Highlight>+60%</>\n·精造、分解及打孔材料获取量 <Highlight>+40%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_5"
+  },
+  UI_DNASeasonTier_Tips_6 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n ・昇華経験値獲得量 <Highlight>+120%</>\n ・迷境古銭獲得量 <Highlight>+90%</>\n ・精造、分解、穴開け素材の獲得量 <Highlight>+60%</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+120%</>\n·아공간 주화 획득량 <Highlight>+90%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+60%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·精造、分解及打孔材料獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+120%</>\n·迷境古币获取量 <Highlight>+90%</>\n·精造、分解及打孔材料获取量 <Highlight>+60%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_6"
+  },
+  UI_DNASeasonTier_Tips_7 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+160%</>\n・迷境古銭獲得量 <Highlight>+120%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+80%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+160%</>\n·아공간 주화 획득량 <Highlight>+120%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+80%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·精造、分解及打孔材料獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+160%</>\n·迷境古币获取量 <Highlight>+120%</>\n·精造、分解及打孔材料获取量 <Highlight>+80%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_7"
+  },
+  UI_DNASeasonTier_Tips_8 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+200%</>\n・迷境古銭獲得量 <Highlight>+150%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+100%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+200%</>\n·아공간 주화 획득량 <Highlight>+150%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+100%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·精造、分解及打孔材料獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+200%</>\n·迷境古币获取量 <Highlight>+150%</>\n·精造、分解及打孔材料获取量 <Highlight>+100%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_8"
+  },
+  UI_DNASeasonTier_Tips_9 = {
+    ContentEN = "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+    ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+    ContentJP = "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+240%</>\n・迷境古銭獲得量 <Highlight>+180%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+120%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+    ContentKR = "·획득 가능한 장비의 최대 위력 <Highlight>50</>\n·승화 경험치 획득량 <Highlight>+240%</>\n·아공간 주화 획득량 <Highlight>+180%</>\n·재련, 분해 및 소켓 추가 재료 획득량 <Highlight>+120%</>\n·<Qua2>고등급 장비</> 드롭 확률 상승",
+    ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·精造、分解及打孔材料獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+    TextMapContent = "·获取装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+240%</>\n·迷境古币获取量 <Highlight>+180%</>\n·精造、分解及打孔材料获取量 <Highlight>+120%</>\n·<Qua2>高品质装备</>掉落几率提升",
+    TextMapId = "UI_DNASeasonTier_Tips_9"
+  },
+  UI_DNASeasonTier_TitleCondition = {
+    ContentEN = "Prerequisites",
+    ContentFR = "Conditions de déblocage",
+    ContentJP = "解放条件",
+    ContentKR = "해제 조건",
+    ContentTC = "解鎖條件",
+    TextMapContent = "解锁条件",
+    TextMapId = "UI_DNASeasonTier_TitleCondition"
+  },
+  UI_DNASeasonTier_TitleDetail = {
+    ContentEN = "Difficulty Details",
+    ContentFR = "Détails de la difficulté",
+    ContentJP = "難易度詳細",
+    ContentKR = "난이도 상세",
+    ContentTC = "難度詳情",
+    TextMapContent = "难度详情",
+    TextMapId = "UI_DNASeasonTier_TitleDetail"
+  },
+  UI_DNASeasonTier_UnlockConditionText_10 = {
+    TextMapContent = "·历练等级打到60级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_10"
+  },
+  UI_DNASeasonTier_UnlockConditionText_11 = {
+    TextMapContent = "·历练等级打到65级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_11"
+  },
+  UI_DNASeasonTier_UnlockConditionText_12 = {
+    TextMapContent = "·历练等级打到65级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_12"
+  },
+  UI_DNASeasonTier_UnlockConditionText_13 = {
+    TextMapContent = "·历练等级打到65级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_13"
+  },
+  UI_DNASeasonTier_UnlockConditionText_4 = {
+    TextMapContent = "·历练等级打到30级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_4"
+  },
+  UI_DNASeasonTier_UnlockConditionText_5 = {
+    TextMapContent = "·历练等级打到35级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_5"
+  },
+  UI_DNASeasonTier_UnlockConditionText_6 = {
+    TextMapContent = "·历练等级打到40级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_6"
+  },
+  UI_DNASeasonTier_UnlockConditionText_7 = {
+    TextMapContent = "·历练等级打到45级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_7"
+  },
+  UI_DNASeasonTier_UnlockConditionText_8 = {
+    TextMapContent = "·历练等级打到50级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_8"
+  },
+  UI_DNASeasonTier_UnlockConditionText_9 = {
+    TextMapContent = "·历练等级打到55级（测试用条件）",
+    TextMapId = "UI_DNASeasonTier_UnlockConditionText_9"
   },
   UI_DO_NOT_PASS_CONDITION = {
     ContentEN = "Feature unavailable in current state",
@@ -215776,6 +224605,15 @@ Proceed with the purchase?]],
     ContentTC = "購買後可立即獲得月石晶胚*<highlight>150</>、玩具氣錘*<highlight>5</>；\n購買當日起，每日登入可在信件中領取黎瑟·浴火的思緒片段*<highlight>1</>、玩具氣錘*<highlight>1</>，持續5天；\n交織的思緒限購6次，重複購買將累加領取時間；\n商品下架不影響持續時間",
     TextMapContent = "购买后可立即获得月石晶胚*<highlight>150</>、玩具气锤*<highlight>5</>；\n购买当日起，每日登录可在邮件中领取黎瑟·浴火的思绪片段*<highlight>1</>、玩具气锤*<highlight>1</>，持续5天；\n交织的思绪限购6次，重复购买将累加领取时间；\n商品下架不影响持续时间",
     TextMapId = "UI_DailyPack_RuleDes_11"
+  },
+  UI_DailyPack_RuleDes_12 = {
+    ContentEN = "Upon purchase, you will immediately receive Phoxene Plumule ×<highlight>150</> and Toy Hammer ×<highlight>5</>.\nStarting on the day of purchase, log in daily to claim Katya's Thought ×<highlight>1</> and Toy Hammer ×<highlight>1</> via Mail, for a total of 5 days.\nInterwoven Thoughts can be purchased up to 6 times. Additional purchases will extend the reward period accordingly.\nThe reward period will not be affected if the item is removed from the shop.",
+    ContentFR = "Après l’achat, vous recevrez immédiatement Gemme de Phoxène ×<highlight>150</> et Marteau-jouet ×<highlight>5</>.\nÀ partir du jour de l’achat, connectez-vous chaque jour pour recevoir par courrier Fragment de pensée de Katya ×<highlight>1</> et Marteau-jouet ×<highlight>1</>, pendant 5 jours.\nPensées entrelacées est limité à 6 achats ; chaque achat supplémentaire prolonge la durée de réception.\nLe retrait de l’article n’affecte pas la durée de réception en cours.",
+    ContentJP = "購入後、すぐに月ノ核×<highlight>150</>、ピコピコハンマー×<highlight>5</>を獲得できます。\n 購入日より5日間、毎日ログインするとメールでカーチャの想いの欠片×<highlight>1</>、ピコピコハンマー×<highlight>1</>を受け取れます。\n 「交わる想い」はお一人様6回まで購入可能で、重複購入した場合は受取期間が加算されます。（販売終了しても継続します）",
+    ContentKR = "구매 후 즉시 월석의 싹x<highlight>150</>과 장난감 망치x<highlight>5</>를 획득합니다.\n구매 당일부터 5일간, 매일 로그인 시, 우편으로 카지아 아이디어 조각x<highlight>1</>, 장난감 망치x<highlight>1</>이 제공됩니다.\n뒤얽힌 마음은 최대 6회까지 구매할 수 있으며, 중복 구매 시 혜택 적용 기간이 연장됩니다.\n상품 판매 종료 후에도 지속 시간은 유지됩니다.",
+    ContentTC = "購買後可立即獲得月石晶胚*<highlight>150</>、玩具氣錘*<highlight>5</>；\n購買當日起，每日登入可在信件中領取卡嘉的思緒片段*<highlight>1</>、玩具氣錘*<highlight>1</>，持續5天；\n交織的思緒限購6次，重複購買將累加領取時間；\n商品下架不影響持續時間",
+    TextMapContent = "购买后可立即获得月石晶胚*<highlight>150</>、玩具气锤*<highlight>5</>；\n购买当日起，每日登录可在邮件中领取卡嘉的思绪片段*<highlight>1</>、玩具气锤*<highlight>1</>，持续5天；\n交织的思绪限购6次，重复购买将累加领取时间；\n商品下架不影响持续时间",
+    TextMapId = "UI_DailyPack_RuleDes_12"
   },
   UI_DailyPack_RuleDes_2 = {
     ContentEN = "Upon purchase, you will immediately receive Phoxene Plumule ×<highlight>100</> and Toy Hammer ×<highlight>5</>.\nFrom the day of purchase onward, log in each day to claim Fushu's Thought ×<highlight>1</> and Toy Hammer ×<highlight>1</> via Mail, for a total of 5 days.\nInterwoven Thoughts may be purchased up to 6 times. Repeated purchases will extend the reward period accordingly.",
@@ -219107,6 +227945,521 @@ Proceed with the purchase?]],
     TextMapContent = "增益",
     TextMapId = "UI_Entry"
   },
+  UI_EquipCraft_ConfirmEnhance = {
+    ContentEN = "Confirm Enhancement",
+    ContentFR = "Confirmer",
+    ContentJP = "強化を確定",
+    ContentKR = "강화 확인",
+    ContentTC = "確認強化",
+    TextMapContent = "确认强化",
+    TextMapId = "UI_EquipCraft_ConfirmEnhance"
+  },
+  UI_EquipCraft_EnchantCurrentAffix = {
+    ContentEN = "Current Enchantment Affix",
+    ContentFR = "Affixe enchanté actuel",
+    ContentJP = "現在のエンチャント追加効果",
+    ContentKR = "현재 마법 부여 옵션",
+    ContentTC = "當前附魔詞綴",
+    TextMapContent = "当前附魔词缀",
+    TextMapId = "UI_EquipCraft_EnchantCurrentAffix"
+  },
+  UI_EquipCraft_EnchantDesc = {
+    ContentEN = "Enchanting replaces one existing affix with a new one",
+    ContentFR = "L’enchantement remplace un affixe existant par un nouvel affixe",
+    ContentJP = "エンチャントすると、既存の追加効果1つが新しい追加効果に置き換わります",
+    ContentKR = "마법 부여는 기존 옵션 중 하나를 새로운 옵션으로 교체합니다.",
+    ContentTC = "附魔會用新的詞綴替換一條已有的詞綴",
+    TextMapContent = "附魔会用新的词缀替换一条已有的词缀",
+    TextMapId = "UI_EquipCraft_EnchantDesc"
+  },
+  UI_EquipCraft_EnchantPlaceHolder = {
+    ContentEN = "Place the equipment you want to enchant here",
+    ContentFR = "Placez l’équipement à enchanter",
+    ContentJP = "エンチャントする装備をセットしてください",
+    ContentKR = "마법 부여할 장비를 넣어 주세요.",
+    ContentTC = "請放入要附魔的裝備",
+    TextMapContent = "请放入要附魔的装备",
+    TextMapId = "UI_EquipCraft_EnchantPlaceHolder"
+  },
+  UI_EquipCraft_EnchantReplaceDesc = {
+    ContentEN = "Replace with another random affix",
+    ContentFR = "Remplacer par un autre affixe aléatoire",
+    ContentJP = "別のランダムな追加効果に置き換える",
+    ContentKR = "다른 랜덤 옵션으로 교체",
+    ContentTC = "替換為另一個隨機詞綴",
+    TextMapContent = "替换为另一个随机词缀",
+    TextMapId = "UI_EquipCraft_EnchantReplaceDesc"
+  },
+  UI_EquipCraft_EnchantReplacedAffix = {
+    ContentEN = "Affix to Be Replaced",
+    ContentFR = "Affixe à remplacer",
+    ContentJP = "置き換える追加効果",
+    ContentKR = "교체될 옵션",
+    ContentTC = "被替換的詞綴",
+    TextMapContent = "被替换的词缀",
+    TextMapId = "UI_EquipCraft_EnchantReplacedAffix"
+  },
+  UI_EquipCraft_EnchantSelectAffixHint = {
+    ContentEN = "Select the affix you want to replace",
+    ContentFR = "Sélectionnez l’affixe à enchanter",
+    ContentJP = "エンチャントする追加効果を選択してください",
+    ContentKR = "마법 부여할 옵션을 선택하세요.",
+    ContentTC = "請選擇要附魔的詞綴",
+    TextMapContent = "请选择要附魔的词缀",
+    TextMapId = "UI_EquipCraft_EnchantSelectAffixHint"
+  },
+  UI_EquipCraft_EnchantSelectAffixTitle = {
+    ContentEN = "Select an Affix",
+    ContentFR = "Choisir l’affixe à enchanter",
+    ContentJP = "エンチャントする追加効果を選択",
+    ContentKR = "마법 부여 옵션 선택",
+    ContentTC = "選擇附魔詞綴",
+    TextMapContent = "选择附魔词缀",
+    TextMapId = "UI_EquipCraft_EnchantSelectAffixTitle"
+  },
+  UI_EquipCraft_EnchantTitle = {
+    ContentEN = "Enchanting",
+    ContentFR = "Enchantement",
+    ContentJP = "エンチャント",
+    ContentKR = "마법 부여",
+    ContentTC = "附魔",
+    TextMapContent = "附魔",
+    TextMapId = "UI_EquipCraft_EnchantTitle"
+  },
+  UI_EquipCraft_EquipPanelTitle = {
+    ContentEN = "Equipment",
+    ContentFR = "Équipement",
+    ContentJP = "装備",
+    ContentKR = "장비",
+    ContentTC = "裝備",
+    TextMapContent = "装备",
+    TextMapId = "UI_EquipCraft_EquipPanelTitle"
+  },
+  UI_EquipCraft_MaterialNeeded = {
+    ContentEN = "Required Materials",
+    ContentFR = "Matériaux requis",
+    ContentJP = "必要素材",
+    ContentKR = "필요 재료",
+    ContentTC = "所需材料",
+    TextMapContent = "所需材料",
+    TextMapId = "UI_EquipCraft_MaterialNeeded"
+  },
+  UI_EquipCraft_RecycleConfirm = {
+    ContentEN = "Confirm Salvage",
+    ContentFR = "Confirmer",
+    ContentJP = "回収を確定",
+    ContentKR = "처분 확인",
+    ContentTC = "確定回收",
+    TextMapContent = "确定回收",
+    TextMapId = "UI_EquipCraft_RecycleConfirm"
+  },
+  UI_EquipCraft_RecycleDecompose = {
+    ContentEN = "Disassemble",
+    ContentFR = "Démanteler",
+    ContentJP = "分解",
+    ContentKR = "분해",
+    ContentTC = "分解",
+    TextMapContent = "分解",
+    TextMapId = "UI_EquipCraft_RecycleDecompose"
+  },
+  UI_EquipCraft_RecycleGainMaterial = {
+    ContentEN = "Materials to Receive",
+    ContentFR = "Matériaux obtenus",
+    ContentJP = "素材を獲得",
+    ContentKR = "획득 재료",
+    ContentTC = "獲得材料",
+    TextMapContent = "获得材料",
+    TextMapId = "UI_EquipCraft_RecycleGainMaterial"
+  },
+  UI_EquipCraft_RecycleGainResource = {
+    ContentEN = "Resources to Receive",
+    ContentFR = "Ressources obtenues",
+    ContentJP = "資源を獲得",
+    ContentKR = "획득 자원",
+    ContentTC = "獲得資源",
+    TextMapContent = "获得资源",
+    TextMapId = "UI_EquipCraft_RecycleGainResource"
+  },
+  UI_EquipCraft_RecycleSelectMethod = {
+    ContentEN = "Select a Salvage Option",
+    ContentFR = "Choisir le mode de recyclage",
+    ContentJP = "回収方法を選択",
+    ContentKR = "처분 방식 선택",
+    ContentTC = "選擇回收方式",
+    TextMapContent = "选择回收方式",
+    TextMapId = "UI_EquipCraft_RecycleSelectMethod"
+  },
+  UI_EquipCraft_RecycleSelectedCount = {
+    ContentEN = "Selected:{空格}",
+    ContentFR = "Objets sélectionnés",
+    ContentJP = "選択数",
+    ContentKR = "선택한 수량",
+    ContentTC = "已選擇數量",
+    TextMapContent = "已选择数量",
+    TextMapId = "UI_EquipCraft_RecycleSelectedCount"
+  },
+  UI_EquipCraft_RecycleSell = {
+    ContentEN = "Sell",
+    ContentFR = "Vendre",
+    ContentJP = "売却",
+    ContentKR = "판매",
+    ContentTC = "出售",
+    TextMapContent = "出售",
+    TextMapId = "UI_EquipCraft_RecycleSell"
+  },
+  UI_EquipCraft_RecycleTitle = {
+    ContentEN = "Salvage",
+    ContentFR = "Recyclage",
+    ContentJP = "回収",
+    ContentKR = "처분",
+    ContentTC = "回收",
+    TextMapContent = "回收",
+    TextMapId = "UI_EquipCraft_RecycleTitle"
+  },
+  UI_EquipCraft_RefineChangeAffixTitle = {
+    ContentEN = "Change Which Affix Masterworking Boosts",
+    ContentFR = "Changer l’affixe renforcé",
+    ContentJP = "精鍛で強化する追加効果を変更",
+    ContentKR = "재련으로 강화할 옵션 변경",
+    ContentTC = "更改精鍛強化的詞綴",
+    TextMapContent = "更改精锻强化的词缀",
+    TextMapId = "UI_EquipCraft_RefineChangeAffixTitle"
+  },
+  UI_EquipCraft_RefineCurrentAffix = {
+    ContentEN = "Current Affix",
+    ContentFR = "Affixe actuel",
+    ContentJP = "現在の追加効果",
+    ContentKR = "현재 옵션",
+    ContentTC = "當前詞綴",
+    TextMapContent = "当前词缀",
+    TextMapId = "UI_EquipCraft_RefineCurrentAffix"
+  },
+  UI_EquipCraft_RefineDesc = {
+    ContentEN = "Masterworking increases an item's base stats and affix values",
+    ContentFR = "Le perfectionnement augmente les attributs de base de l’objet et la valeur de ses affixes",
+    ContentJP = "精鍛すると、アイテムの基礎ステータスと追加効果の数値が上昇します",
+    ContentKR = "재련은 아이템의 기본 속성과 옵션 수치를 높입니다.",
+    ContentTC = "精鍛會提升物品的基礎屬性和詞綴數值",
+    TextMapContent = "精锻会提升物品的基础属性和词缀数值",
+    TextMapId = "UI_EquipCraft_RefineDesc"
+  },
+  UI_EquipCraft_RefineFinalDesc = {
+    ContentEN = "Final Masterworking: Boosts one existing affix at random",
+    ContentFR = "Perfectionnement final : renforce aléatoirement un affixe existant",
+    ContentJP = "最終精鍛：既存の追加効果をランダムに1つ強化",
+    ContentKR = "최종 재련: 기존 옵션 1개를 랜덤으로 강화",
+    ContentTC = "最終精鍛：隨機強化一個已有詞綴",
+    TextMapContent = "最终精锻：随机强化一个已有词缀",
+    TextMapId = "UI_EquipCraft_RefineFinalDesc"
+  },
+  UI_EquipCraft_RefinePlaceHolder = {
+    ContentEN = "Place the equipment you want to masterwork here",
+    ContentFR = "Placez l’équipement à perfectionner",
+    ContentJP = "精鍛する装備をセットしてください",
+    ContentKR = "재련할 장비를 넣어 주세요.",
+    ContentTC = "請放入要精鍛的裝備",
+    TextMapContent = "请放入要精锻的装备",
+    TextMapId = "UI_EquipCraft_RefinePlaceHolder"
+  },
+  UI_EquipCraft_RefineProgress = {
+    ContentEN = "Masterworking: %s/%s",
+    ContentFR = "Perfectionnement %s/%s",
+    ContentJP = "%s/%s精鍛",
+    ContentKR = "재련 %s/%s",
+    ContentTC = "%s/%s精鍛",
+    TextMapContent = "%s/%s精锻",
+    TextMapId = "UI_EquipCraft_RefineProgress"
+  },
+  UI_EquipCraft_RefineResultPreview = {
+    ContentEN = "Preview",
+    ContentFR = "Aperçu du résultat",
+    ContentJP = "結果プレビュー",
+    ContentKR = "결과 미리 보기",
+    ContentTC = "結果預覽",
+    TextMapContent = "结果预览",
+    TextMapId = "UI_EquipCraft_RefineResultPreview"
+  },
+  UI_EquipCraft_RefineTitle = {
+    ContentEN = "Masterworking",
+    ContentFR = "Perfectionnement",
+    ContentJP = "精鍛",
+    ContentKR = "재련",
+    ContentTC = "精鍛",
+    TextMapContent = "精锻",
+    TextMapId = "UI_EquipCraft_RefineTitle"
+  },
+  UI_EquipCraft_SocketAddConfirm = {
+    ContentEN = "Confirm",
+    ContentFR = "Confirmer",
+    ContentJP = "追加を確定",
+    ContentKR = "추가 확인",
+    ContentTC = "確認添加",
+    TextMapContent = "确认添加",
+    TextMapId = "UI_EquipCraft_SocketAddConfirm"
+  },
+  UI_EquipCraft_SocketAddCount = {
+    ContentEN = "+1 Socket [%s/%s]",
+    ContentFR = "Châsses +1 [%s/%s]",
+    ContentJP = "ソケット数+1 [%s/%s]",
+    ContentKR = "소켓 개수+1 [%s/%s]",
+    ContentTC = "鑲孔數量+1 [%s/%s]",
+    TextMapContent = "镶孔数量+1 [%s/%s]",
+    TextMapId = "UI_EquipCraft_SocketAddCount"
+  },
+  UI_EquipCraft_SocketDesc = {
+    ContentEN = "You can add sockets to the equipment placed here, socket gems or remove socketed gems.",
+    ContentFR = "Permet d’ajouter des châsses à l’équipement, d’y sertir des gemmes et de retirer les gemmes serties",
+    ContentJP = "セットした装備にスロットを追加したり、宝石を装着・取り外したりできる。",
+    ContentKR = "투입한 장비에 소켓을 추가하고, 보석을 장착하거나 제거할 수 있습니다.",
+    ContentTC = "可為放入的裝備添加鑲孔、鑲嵌寶石、拆取鑲嵌的寶石",
+    TextMapContent = "可为放入的装备添加镶孔、镶嵌宝石、拆取镶嵌的宝石",
+    TextMapId = "UI_EquipCraft_SocketDesc"
+  },
+  UI_EquipCraft_SocketDetachConfirm = {
+    TextMapContent = "全部拆取（待包装）",
+    TextMapId = "UI_EquipCraft_SocketDetachConfirm"
+  },
+  UI_EquipCraft_SocketDetachTip = {
+    TextMapContent = "宝石拆取（待包装）",
+    TextMapId = "UI_EquipCraft_SocketDetachTip"
+  },
+  UI_EquipCraft_SocketInlayAvailable = {
+    ContentEN = "Socketable",
+    ContentFR = "Sertissable",
+    ContentJP = "装着可能",
+    ContentKR = "장착 가능",
+    ContentTC = "可鑲嵌",
+    TextMapContent = "可镶嵌",
+    TextMapId = "UI_EquipCraft_SocketInlayAvailable"
+  },
+  UI_EquipCraft_SocketInlayConfirm = {
+    ContentEN = "Confirm",
+    ContentFR = "Confirmer",
+    ContentJP = "装着を確定",
+    ContentKR = "장착 확인",
+    ContentTC = "確認鑲嵌",
+    TextMapContent = "确认镶嵌",
+    TextMapId = "UI_EquipCraft_SocketInlayConfirm"
+  },
+  UI_EquipCraft_SocketInlayPlaceHolder = {
+    ContentEN = "Place the gem you want to socket here",
+    ContentFR = "Placez la gemme à sertir",
+    ContentJP = "装着する宝石をセットしてください",
+    ContentKR = "장착할 보석을 넣어 주세요.",
+    ContentTC = "請放入鑲嵌的寶石",
+    TextMapContent = "请放入镶嵌的宝石",
+    TextMapId = "UI_EquipCraft_SocketInlayPlaceHolder"
+  },
+  UI_EquipCraft_SocketInlayUnavailable = {
+    TextMapContent = "未镶嵌（待包装）",
+    TextMapId = "UI_EquipCraft_SocketInlayUnavailable"
+  },
+  UI_EquipCraft_SocketPlaceHolder = {
+    ContentEN = "Place the equipment you want to modify here",
+    ContentFR = "Placez l’équipement à modifier",
+    ContentJP = "加工する装備をセットしてください",
+    ContentKR = "처리할 장비를 넣어 주세요.",
+    ContentTC = "請放入要處理的裝備",
+    TextMapContent = "请放入要处理的装备",
+    TextMapId = "UI_EquipCraft_SocketPlaceHolder"
+  },
+  UI_EquipCraft_SocketTabAdd = {
+    ContentEN = "Add",
+    ContentFR = "Ajouter une châsse",
+    ContentJP = "追加",
+    ContentKR = "추가",
+    ContentTC = "添加",
+    TextMapContent = "添加",
+    TextMapId = "UI_EquipCraft_SocketTabAdd"
+  },
+  UI_EquipCraft_SocketTabInlay = {
+    ContentEN = "Socket",
+    ContentFR = "Sertir",
+    ContentJP = "装着",
+    ContentKR = "보석 장착",
+    ContentTC = "鑲嵌",
+    TextMapContent = "镶嵌",
+    TextMapId = "UI_EquipCraft_SocketTabInlay"
+  },
+  UI_EquipCraft_SocketTabRemove = {
+    ContentEN = "Remove",
+    ContentFR = "Retirer",
+    ContentJP = "取り外す",
+    ContentKR = "제거",
+    ContentTC = "拆取",
+    TextMapContent = "拆取",
+    TextMapId = "UI_EquipCraft_SocketTabRemove"
+  },
+  UI_EquipCraft_SocketTitle = {
+    ContentEN = "Socket",
+    ContentFR = "Sertissage",
+    ContentJP = "装着",
+    ContentKR = "보석 장착",
+    ContentTC = "鑲嵌",
+    TextMapContent = "镶嵌",
+    TextMapId = "UI_EquipCraft_SocketTitle"
+  },
+  UI_EquipCraft_TabWarehouse = {
+    ContentEN = "Stash",
+    ContentFR = "Coffre",
+    ContentJP = "倉庫",
+    ContentKR = "창고",
+    ContentTC = "倉庫",
+    TextMapContent = "仓库",
+    TextMapId = "UI_EquipCraft_TabWarehouse"
+  },
+  UI_EquipCraft_TabWorkbench = {
+    ContentEN = "Equipment Modification",
+    ContentFR = "Modification d’équipement",
+    ContentJP = "装備改造",
+    ContentKR = "장비 개조",
+    ContentTC = "裝備改造",
+    TextMapContent = "装备改造",
+    TextMapId = "UI_EquipCraft_TabWorkbench"
+  },
+  UI_EquipCraft_TemperCurrent = {
+    ContentEN = "Current: %s",
+    ContentFR = "Actuel : %s",
+    ContentJP = "現在：%s",
+    ContentKR = "현재: %s",
+    ContentTC = "當前：%s",
+    TextMapContent = "当前：%s",
+    TextMapId = "UI_EquipCraft_TemperCurrent"
+  },
+  UI_EquipCraft_TemperDesc = {
+    ContentEN = "Tempering adds a new affix to equipment",
+    ContentFR = "La trempe ajoute un nouvel affixe à l’équipement",
+    ContentJP = "焼き入れすると、装備に追加効果を1つ付与できます",
+    ContentKR = "담금질로 장비에 옵션을 1개 추가할 수 있습니다.",
+    ContentTC = "淬鍊可為裝備新增一條詞綴",
+    TextMapContent = "淬炼可为装备新增一条词缀",
+    TextMapId = "UI_EquipCraft_TemperDesc"
+  },
+  UI_EquipCraft_TemperNew = {
+    ContentEN = "New: %s",
+    ContentFR = "Nouveau : %s",
+    ContentJP = "追加：%s",
+    ContentKR = "추가: %s",
+    ContentTC = "新增：%s",
+    TextMapContent = "新增：%s",
+    TextMapId = "UI_EquipCraft_TemperNew"
+  },
+  UI_EquipCraft_TemperPlaceHolder = {
+    ContentEN = "Place the equipment you want to temper here",
+    ContentFR = "Placez l’équipement à tremper",
+    ContentJP = "焼き入れする装備をセットしてください",
+    ContentKR = "담금질할 장비를 넣어 주세요.",
+    ContentTC = "請放入要淬鍊的裝備",
+    TextMapContent = "请放入要淬炼的装备",
+    TextMapId = "UI_EquipCraft_TemperPlaceHolder"
+  },
+  UI_EquipCraft_TemperRecipeGroup = {
+    ContentEN = "Affix Recipe Set",
+    ContentFR = "Groupe de recettes d’affixes",
+    ContentJP = "追加効果のレシピグループ",
+    ContentKR = "옵션 조합군",
+    ContentTC = "詞綴配方組",
+    TextMapContent = "词缀配方组",
+    TextMapId = "UI_EquipCraft_TemperRecipeGroup"
+  },
+  UI_EquipCraft_TemperRecipeHint = {
+    ContentEN = "Select the affix you want from the recipe",
+    ContentFR = "Sélectionnez l’affixe souhaité parmi les recettes",
+    ContentJP = "レシピから希望する追加効果を選択してください",
+    ContentKR = "조합군에서 원하는 옵션을 선택하세요.",
+    ContentTC = "請從配方中選擇期望的詞綴",
+    TextMapContent = "请从配方中选择期望的词缀",
+    TextMapId = "UI_EquipCraft_TemperRecipeHint"
+  },
+  UI_EquipCraft_TemperRecipePreview = {
+    ContentEN = "Preview Affix Recipe Set",
+    ContentFR = "Aperçu des groupes d’affixes",
+    ContentJP = "追加効果のレシピグループをプレビュー",
+    ContentKR = "옵션 조합군 미리보기",
+    ContentTC = "詞綴配方組預覽",
+    TextMapContent = "词缀配方组预览",
+    TextMapId = "UI_EquipCraft_TemperRecipePreview"
+  },
+  UI_EquipCraft_TemperReplace = {
+    ContentEN = "Replace with: %s",
+    ContentFR = "Remplacer par : %s",
+    ContentJP = "変更後：%s",
+    ContentKR = "교체: %s",
+    ContentTC = "更換：%s",
+    TextMapContent = "更换：%s",
+    TextMapId = "UI_EquipCraft_TemperReplace"
+  },
+  UI_EquipCraft_TemperSelectAffixHint = {
+    TextMapContent = "请选择目标词缀（待包装）",
+    TextMapId = "UI_EquipCraft_TemperSelectAffixHint"
+  },
+  UI_EquipCraft_TemperSelectedAffix = {
+    TextMapContent = "已选择词缀（待包装）",
+    TextMapId = "UI_EquipCraft_TemperSelectedAffix"
+  },
+  UI_EquipCraft_TemperTabAttack = {
+    ContentEN = "ATK",
+    ContentFR = "Attaque",
+    ContentJP = "攻撃",
+    ContentKR = "공격",
+    ContentTC = "攻擊",
+    TextMapContent = "攻击",
+    TextMapId = "UI_EquipCraft_TemperTabAttack"
+  },
+  UI_EquipCraft_TemperTabDefense = {
+    ContentEN = "DEF",
+    ContentFR = "Défense",
+    ContentJP = "防御",
+    ContentKR = "방어",
+    ContentTC = "防禦",
+    TextMapContent = "防御",
+    TextMapId = "UI_EquipCraft_TemperTabDefense"
+  },
+  UI_EquipCraft_TemperTabGeneral = {
+    ContentEN = "General",
+    ContentFR = "Général",
+    ContentJP = "汎用",
+    ContentKR = "범용",
+    ContentTC = "通用",
+    TextMapContent = "通用",
+    TextMapId = "UI_EquipCraft_TemperTabGeneral"
+  },
+  UI_EquipCraft_TemperTabResource = {
+    ContentEN = "Resources",
+    ContentFR = "Ressources",
+    ContentJP = "資源",
+    ContentKR = "자원",
+    ContentTC = "資源",
+    TextMapContent = "资源",
+    TextMapId = "UI_EquipCraft_TemperTabResource"
+  },
+  UI_EquipCraft_TemperTabWeapon = {
+    ContentEN = "Weapons",
+    ContentFR = "Arme",
+    ContentJP = "武器",
+    ContentKR = "무기",
+    ContentTC = "武器",
+    TextMapContent = "武器",
+    TextMapId = "UI_EquipCraft_TemperTabWeapon"
+  },
+  UI_EquipCraft_TemperTitle = {
+    ContentEN = "Tempering",
+    ContentFR = "Trempe",
+    ContentJP = "焼き入れ",
+    ContentKR = "담금질",
+    ContentTC = "淬鍊",
+    TextMapContent = "淬炼",
+    TextMapId = "UI_EquipCraft_TemperTitle"
+  },
+  UI_EquipCraft_Title = {
+    ContentEN = "Stash / Modification",
+    ContentFR = "Coffre / Modification",
+    ContentJP = "倉庫/改造",
+    ContentKR = "창고/개조",
+    ContentTC = "倉庫/改造",
+    TextMapContent = "仓库/改造",
+    TextMapId = "UI_EquipCraft_Title"
+  },
   UI_Esc_Challenge = {
     ContentEN = "Quit Challenge",
     ContentFR = "Abandonner le défi",
@@ -220340,6 +229693,19 @@ The list below shows how many points each item awards:]],
     ContentTC = "活動獎勵",
     TextMapContent = "活动奖励",
     TextMapId = "UI_Event_Reward"
+  },
+  UI_Event_Season_Rule = {
+    ContentEN = [[
+1. Transcendence Gear is only effective in this event mode. All Transcendence Gear will be removed when the event ends.
+2. Transcendence Talents are only effective in this event mode.
+3. Event-exclusive materials, socketables, and consumables obtained during the event will be removed when the event ends.
+4. Non-event-exclusive rewards obtained from commissions will be retained after the event ends.]],
+    ContentFR = "1) L’équipement transcendant n’est actif que dans le mode de l’événement. À la fin de celui-ci, tout l’équipement transcendant disparaîtra.\n2) Les talents de transcendance ne sont actifs que dans ce mode.\n3) Les matériaux exclusifs à l’événement, gemmes, consommables, etc. obtenus pendant l’événement disparaîtront à sa fin.\n4) Les récompenses non exclusives obtenues dans les quêtes de voyage seront conservées après la fin de l’événement.",
+    ContentJP = "1. 昇華装備は本イベントのプレイモード内でのみ有効です。イベント終了後、すべての昇華装備は消失します。\n2. 昇華天賦は本イベントのプレイモード内でのみ有効です。\n3. イベント中に獲得した専用素材、装着アイテム、消耗品などは、イベント終了後に消失します。\n4. 旅路任務で獲得したイベント専用ではない報酬は、イベント終了後も保持されます。",
+    ContentKR = "1. 승화 장비는 현재 이벤트에서만 사용할 수 있으며, 이벤트가 종료되면 모두 사라집니다.\n2. 승화 특성은 현재 이벤트에서만 사용할 수 있습니다.\n3. 이벤트에서 획득한 전용 재료, 장착 아이템, 소모품 등은 이벤트 종료 후 사라집니다.\n4. 여정 퀘스트에서 획득한 이벤트 전용이 아닌 보상은 이벤트 종료 후에도 유지됩니다.",
+    ContentTC = "1、升華裝備僅在當前活動玩法中生效，活動結束後所有升華裝備將會消失。\n2、升華天賦僅在當前活動玩法中生效。\n3、活動中獲取的專屬材料、鑲嵌物、消耗品等，活動結束後將會消失。\n4、旅程任務中獲取的非活動專屬獎勵，活動結束後將會保留。",
+    TextMapContent = "1、升华装备仅在当前活动玩法中生效，活动结束后所有升华装备将会消失。\n2、升华天赋仅在当前活动玩法中生效。\n3、活动中获取的专属材料、镶嵌物、消耗品等，活动结束后将会消失。\n4、旅程任务中获取的非活动专属奖励，活动结束后将会保留。",
+    TextMapId = "UI_Event_Season_Rule"
   },
   UI_Event_Title_InProgress = {
     ContentEN = "Ongoing",
@@ -224646,7 +234012,7 @@ The list below shows how many points each item awards:]],
     ContentJP = "新記録！",
     ContentKR = "신기록!",
     ContentTC = "新紀錄！",
-    TextMapContent = "新纪录！",
+    TextMapContent = "新纪录",
     TextMapId = "UI_GuildBoss_NewRecord"
   },
   UI_GuildBoss_NoAssisters = {
@@ -227312,6 +236678,42 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
     TextMapContent = "糖霜满屋·墨玉",
     TextMapId = "UI_HeadFrame_Name_10053"
   },
+  UI_HeadFrame_Name_10054 = {
+    ContentEN = "Helix Labyrinth",
+    ContentFR = "Faille en spirale",
+    ContentJP = "螺旋の迷境",
+    ContentKR = "나선의 아공간",
+    ContentTC = "螺旋迷境",
+    TextMapContent = "螺旋迷境",
+    TextMapId = "UI_HeadFrame_Name_10054"
+  },
+  UI_HeadFrame_Name_10055 = {
+    ContentEN = "Nine-Tailed Fox: Bloomshade",
+    ContentFR = "Renard à neuf queues – Ombres fleuries",
+    ContentJP = "九尾の狐・花影",
+    ContentKR = "구미호·꽃 그림자",
+    ContentTC = "九尾狐·花影",
+    TextMapContent = "九尾狐·花影",
+    TextMapId = "UI_HeadFrame_Name_10055"
+  },
+  UI_HeadFrame_Name_10056 = {
+    ContentEN = "Nine-Tailed Fox: Foxfire",
+    ContentFR = "Renard à neuf queues – Feu follet",
+    ContentJP = "九尾の狐・狐火",
+    ContentKR = "구미호·여우불",
+    ContentTC = "九尾狐·狐火",
+    TextMapContent = "九尾狐·狐火",
+    TextMapId = "UI_HeadFrame_Name_10056"
+  },
+  UI_HeadFrame_Name_10057 = {
+    ContentEN = "Katya: Starlight",
+    ContentFR = "Katya – Éclat stellaire",
+    ContentJP = "カーチャ・スターライト",
+    ContentKR = "카지아·별빛",
+    ContentTC = "卡嘉·星光",
+    TextMapContent = "卡嘉·星光",
+    TextMapId = "UI_HeadFrame_Name_10057"
+  },
   UI_HeadFrame_None = {
     ContentEN = "No avatar frames available",
     ContentFR = "Aucun cadre d’avatar disponible",
@@ -228296,7 +237698,7 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
   UI_Investigation_Tab_Ex02_Character_1203 = {
     ContentEN = "Arcano Residents (Ⅰ)",
     ContentFR = "Habitants d’Arcano (I)",
-    ContentJP = "アルカノの町の住民・その2",
+    ContentJP = "アルカノの町の住民・その1",
     ContentKR = "아르카노 마을의 주민 Ⅰ",
     ContentTC = "阿爾卡諾鎮的鎮民·其一",
     TextMapContent = "阿尔卡诺镇的镇民·其一",
@@ -228305,7 +237707,7 @@ Working in tandem with the train's other onboard weapons, it can destroy any ene
   UI_Investigation_Tab_Ex02_Character_1204 = {
     ContentEN = "Arcano Residents (Ⅰ)",
     ContentFR = "Habitants d’Arcano (I)",
-    ContentJP = "アルカノの町の住民・その3",
+    ContentJP = "アルカノの町の住民・その1",
     ContentKR = "아르카노 마을의 주민 Ⅰ",
     ContentTC = "阿爾卡諾鎮的鎮民·其一",
     TextMapContent = "阿尔卡诺镇的镇民·其一",
@@ -229699,7 +239101,7 @@ Leads, Participants, and the Star Performer:
   },
   UI_LimitedPrizePool_Background16 = {
     ContentEN = "Source: Capriccio of Whimsy",
-    ContentFR = "Disponible via l’événement Rhapsodie fantasque",
+    ContentFR = "Disponible via « Rhapsodie fantasque »",
     ContentJP = "「幻想曲」イベントで獲得",
     ContentKR = "기이한 악장 이벤트로 획득",
     ContentTC = "奇想樂章活動獲取",
@@ -229708,7 +239110,7 @@ Leads, Participants, and the Star Performer:
   },
   UI_LimitedPrizePool_Background17_1 = {
     ContentEN = "Source: Atelier of Candy Dreams",
-    ContentFR = "Disponible via l’événement Fabrique de rêves sucrés",
+    ContentFR = "Disponible via « Fabrique de rêves sucrés »",
     ContentJP = "イベント「お菓子の夢工場」で獲得",
     ContentKR = "캔디 드림팩토리 이벤트로 획득",
     ContentTC = "糖果夢工廠活動獲取",
@@ -229717,7 +239119,7 @@ Leads, Participants, and the Star Performer:
   },
   UI_LimitedPrizePool_Background17_2 = {
     ContentEN = "Source: Fading Echoes Adrift",
-    ContentFR = "Disponible via l’événement Nocturnes du Fleuve de l’Oubli",
+    ContentFR = "Disponible via « Nocturnes du Fleuve de l’Oubli »",
     ContentJP = "イベント「三途川の夜話」で獲得",
     ContentKR = "한밤의 망각의 강 이벤트로 획득",
     ContentTC = "忘川夜話活動獲取",
@@ -230385,7 +239787,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
   UI_Locked_Des_4030022 = {
     ContentEN = "Obtain all [The Scream] series weapon skins",
     ContentFR = "Obtenir toutes les apparences d’armes « Le Cri »",
-    ContentJP = "すべての「グワグワッ！」遠隔武器スキンを獲得",
+    ContentJP = "すべての「グワグワッ！」武器スキンを獲得",
     ContentKR = "절규 무기 코스튬 전부 획득",
     ContentTC = "獲得所有吶喊武器形象",
     TextMapContent = "获得所有呐喊武器形象",
@@ -239374,6 +248776,24 @@ If you or your family have a history of epilepsy or have experienced similar sym
     TextMapContent = "奉香",
     TextMapId = "UI_Name_Memory_1203_1203004"
   },
+  UI_Name_Memory_1207_1207001 = {
+    ContentEN = "A Girl's Impulse",
+    ContentFR = "Impulsion d’une jeune fille",
+    ContentJP = "少女の衝動",
+    ContentKR = "소녀의 충동",
+    ContentTC = "少女的衝動",
+    TextMapContent = "少女的冲动",
+    TextMapId = "UI_Name_Memory_1207_1207001"
+  },
+  UI_Name_Memory_1207_1207002 = {
+    ContentEN = "In Search",
+    ContentFR = "En quête",
+    ContentJP = "訪ね歩く道",
+    ContentKR = "탐색의 길",
+    ContentTC = "尋訪之路",
+    TextMapContent = "寻访之路",
+    TextMapId = "UI_Name_Memory_1207_1207002"
+  },
   UI_Name_Walnut_1000 = {
     ContentEN = "Secret Letter: Berenica",
     ContentFR = "Mandat scellé : Berenica",
@@ -239634,6 +249054,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
     ContentTC = "密函：黎瑟·浴火",
     TextMapContent = "密函：黎瑟·浴火",
     TextMapId = "UI_Name_Walnut_1028"
+  },
+  UI_Name_Walnut_1029 = {
+    ContentEN = "Secret Letter: Katya",
+    ContentFR = "Mandat scellé : Katya",
+    ContentJP = "密書：カーチャ",
+    ContentKR = "편지·카지아",
+    ContentTC = "密函：卡嘉",
+    TextMapContent = "密函：卡嘉",
+    TextMapId = "UI_Name_Walnut_1029"
   },
   UI_Name_Walnut_151317 = {
     ContentEN = "Secret Letter: Sphinx's Overflow – Finesse",
@@ -240238,6 +249667,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
     TextMapContent = "密函：契约者之涅槃·决断",
     TextMapId = "UI_Name_Walnut_151738"
   },
+  UI_Name_Walnut_151739 = {
+    ContentEN = "Secret Letter: Covenanter's Blaze – Refinement",
+    ContentFR = "Mandat scellé : Ardeur du Pactisant · Raffinement",
+    ContentJP = "密書：カヴェナンターの灼熱・精錬",
+    ContentKR = "편지·메피스토의 작열·정련",
+    ContentTC = "密函：契約者之熾灼·精煉",
+    TextMapContent = "密函：契约者之炽灼·精炼",
+    TextMapId = "UI_Name_Walnut_151739"
+  },
   UI_Name_Walnut_151741 = {
     ContentEN = "Secret Letter: Covenanter's Blaze – Nirvana",
     ContentFR = "Mandat scellé : Ardeur du Pactisant · Nirvana",
@@ -240454,6 +249892,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
     TextMapContent = "密函：契约者之炽灼·决断",
     TextMapId = "UI_Name_Walnut_151768"
   },
+  UI_Name_Walnut_151769 = {
+    ContentEN = "Secret Letter: Covenanter's Blaze – Impetus",
+    ContentFR = "Mandat scellé : Ardeur du Pactisant · Fulgurance",
+    ContentJP = "密書：カヴェナンターの灼熱・攻勢",
+    ContentKR = "편지·메피스토의 작열·공세",
+    ContentTC = "密函：契約者之熾灼·攻勢",
+    TextMapContent = "密函：契约者之炽灼·攻势",
+    TextMapId = "UI_Name_Walnut_151769"
+  },
   UI_Name_Walnut_151911 = {
     ContentEN = "Secret Letter: Arbiter's Illusionary Sacrifice",
     ContentFR = "Mandat scellé : Sacrifice illusoire de l’Arbitre",
@@ -240617,12 +250064,12 @@ If you or your family have a history of epilepsy or have experienced similar sym
     TextMapId = "UI_Name_Walnut_152801"
   },
   UI_Name_Walnut_152802 = {
-    ContentEN = "Secret Letter: Fenrir's Trammel – Dissolution",
-    ContentFR = "Mandat scellé : Entrave de Fenrir · Désagrégation",
-    ContentJP = "密書：フェンリルの束縛・崩壊",
-    ContentKR = "편지·펜리르의 속박·와해",
-    ContentTC = "密函：囚狼之纏縛·瓦解",
-    TextMapContent = "密函：囚狼之缠缚·瓦解",
+    ContentEN = "Secret Letter: Fenrir's Dissolution",
+    ContentFR = "Mandat scellé : Désagrégation de Fenrir",
+    ContentJP = "密書：フェンリルの崩壊",
+    ContentKR = "편지·펜리르의 와해",
+    ContentTC = "密函：囚狼之瓦解",
+    TextMapContent = "密函：囚狼之瓦解",
     TextMapId = "UI_Name_Walnut_152802"
   },
   UI_Name_Walnut_153011 = {
@@ -241507,6 +250954,24 @@ If you or your family have a history of epilepsy or have experienced similar sym
     TextMapContent = "密函：活着的重量",
     TextMapId = "UI_Name_Walnut_2068"
   },
+  UI_Name_Walnut_2069 = {
+    ContentEN = "Secret Letter: The Genius's Rhapsody",
+    ContentFR = "Mandat scellé : Rhapsodie d’un génie",
+    ContentJP = "密書：天才の狂想",
+    ContentKR = "편지·천재의 광상곡",
+    ContentTC = "密函：天才的狂想",
+    TextMapContent = "密函：天才的狂想",
+    TextMapId = "UI_Name_Walnut_2069"
+  },
+  UI_Name_Walnut_2070 = {
+    ContentEN = "Secret Letter: Flame Within Iron",
+    ContentFR = "Mandat scellé : Brasier d’acier",
+    ContentJP = "密書：鉄火砲",
+    ContentKR = "편지·용융된 강철",
+    ContentTC = "密函：融火於鐵",
+    TextMapContent = "密函：融火于铁",
+    TextMapId = "UI_Name_Walnut_2070"
+  },
   UI_NeedApproval = {
     ContentEN = "Approval Required",
     ContentFR = "Approbation requise",
@@ -241524,6 +250989,168 @@ If you or your family have a history of epilepsy or have experienced similar sym
     ContentTC = "需要點亮上一級節點",
     TextMapContent = "需要点亮上一级节点",
     TextMapId = "UI_Need_Preceding_Node"
+  },
+  UI_NestBoss_AssistSummon = {
+    ContentEN = "Summon Combat Partners",
+    ContentFR = "Invocation d’un Partenaire de combat",
+    ContentJP = "戦友サポート召喚",
+    ContentKR = "협력 동료 서포터 소환",
+    ContentTC = "協戰同伴輔助召喚",
+    TextMapContent = "协战同伴辅助召唤",
+    TextMapId = "UI_NestBoss_AssistSummon"
+  },
+  UI_NestBoss_BoxCost = {
+    ContentEN = "Cost to Open:{空格}",
+    ContentFR = "Coût d’ouverture :{空格}",
+    ContentJP = "宝箱を開ける際の消費：",
+    ContentKR = "상자 개봉 시 소모:",
+    ContentTC = "打開寶箱消耗：",
+    TextMapContent = "打开宝箱消耗：",
+    TextMapId = "UI_NestBoss_BoxCost"
+  },
+  UI_NestBoss_BoxCost_2 = {
+    ContentEN = "Cost to Open:{空格}",
+    ContentFR = "Coût d’ouverture :{空格}",
+    ContentJP = "宝箱を開ける際の消費：",
+    ContentKR = "상자 개봉 시 소모:",
+    ContentTC = "打開寶箱消耗：",
+    TextMapContent = "打开宝箱消耗：",
+    TextMapId = "UI_NestBoss_BoxCost_2"
+  },
+  UI_NestBoss_Difficulty = {
+    ContentEN = "Difficulty: %s",
+    ContentFR = "Difficulté : %s",
+    ContentJP = "難易度：%s",
+    ContentKR = "난이도: %s",
+    ContentTC = "難度：%s",
+    TextMapContent = "难度：%s",
+    TextMapId = "UI_NestBoss_Difficulty"
+  },
+  UI_NestBoss_GoTo = {
+    ContentEN = "Go",
+    ContentFR = "Aller",
+    ContentJP = "向かう",
+    ContentKR = "이동",
+    ContentTC = "前往",
+    TextMapContent = "前往",
+    TextMapId = "UI_NestBoss_GoTo"
+  },
+  UI_NestBoss_KeyNotEnough = {
+    ContentEN = "You don't have enough keys to open the chest and claim its rewards",
+    ContentFR = "Pas assez de clés pour ouvrir le coffre et obtenir les récompenses",
+    ContentJP = "鍵が不足しているため、宝箱を開けて報酬を獲得できません",
+    ContentKR = "열쇠가 부족해 보물 상자를 열어 보상을 획득할 수 없습니다.",
+    ContentTC = "當前鑰匙不足，無法打開寶箱獲取獎勵",
+    TextMapContent = "当前钥匙不足，无法打开宝箱获取奖励",
+    TextMapId = "UI_NestBoss_KeyNotEnough"
+  },
+  UI_NestBoss_KillEliteTip = {
+    ContentEN = "Defeat extreme-threat enemies in the Nocturnal Labyrinth",
+    ContentFR = "Vaincre la menace majeure de la Faille cauchemardesque",
+    ContentJP = "悪夢の迷境の超凶悪な敵を倒す",
+    ContentKR = "악몽의 아공간 고위험 적 처치하기",
+    ContentTC = "擊敗夢魘迷境高危敵人",
+    TextMapContent = "击败梦魇迷境高危敌人",
+    TextMapId = "UI_NestBoss_KillEliteTip"
+  },
+  UI_NestBoss_ModeName = {
+    ContentEN = "Nocturnal Labyrinth",
+    ContentFR = "Faille cauchemardesque",
+    ContentJP = "悪夢の迷境",
+    ContentKR = "악몽의 아공간",
+    ContentTC = "夢魘迷境",
+    TextMapContent = "梦魇迷境",
+    TextMapId = "UI_NestBoss_ModeName"
+  },
+  UI_NestBoss_Name_Aida = {
+    ContentEN = "Nocturnal Labyrinth: \"Judgement\" Mother Bunny",
+    ContentFR = "Faille cauchemardesque : « Le Jugement » Maman Lapin",
+    ContentJP = "悪夢の迷境・「審判」ウサギママ",
+    ContentKR = "악몽의 아공간·「심판」 엄마 토끼",
+    ContentTC = "夢魘迷境·「審判」兔媽媽",
+    TextMapContent = "梦魇迷境·「审判」兔妈妈",
+    TextMapId = "UI_NestBoss_Name_Aida"
+  },
+  UI_NestBoss_Name_Haier = {
+    ContentEN = "Nocturnal Labyrinth: The Warden of the Inferno",
+    ContentFR = "Faille cauchemardesque : Geôlière de la fournaise",
+    ContentJP = "悪夢の迷境・煉火の典獄",
+    ContentKR = "악몽의 아공간·지옥불의 교도소장",
+    ContentTC = "夢魘迷境·煉火的典獄長",
+    TextMapContent = "梦魇迷境·炼火的典狱长",
+    TextMapId = "UI_NestBoss_Name_Haier"
+  },
+  UI_NestBoss_Name_Linen = {
+    ContentEN = "Nocturnal Labyrinth: Beast From the Snowfield",
+    ContentFR = "Faille cauchemardesque : La Bête née du blizzard",
+    ContentJP = "悪夢の迷境・雪国の野獣",
+    ContentKR = "악몽의 아공간·설국의 야수",
+    ContentTC = "夢魘迷境·雪國的野獸",
+    TextMapContent = "梦魇迷境·雪国的野兽",
+    TextMapId = "UI_NestBoss_Name_Linen"
+  },
+  UI_NestBoss_Name_Saiqi = {
+    ContentEN = "Nocturnal Labyrinth: The Eclosioner",
+    ContentFR = "Faille cauchemardesque : L’Éclose",
+    ContentJP = "悪夢の迷境・羽化せし者",
+    ContentKR = "악몽의 아공간·우화를 이룬 자",
+    ContentTC = "夢魘迷境·羽化者",
+    TextMapContent = "梦魇迷境·羽化者",
+    TextMapId = "UI_NestBoss_Name_Saiqi"
+  },
+  UI_NestBoss_Name_Tuosi = {
+    ContentEN = "Nocturnal Labyrinth: Cryptid",
+    ContentFR = "Faille cauchemardesque : Monstre mystérieux",
+    ContentJP = "悪夢の迷境・謎の怪物",
+    ContentKR = "악몽의 아공간·신비한 괴물",
+    ContentTC = "夢魘迷境·神秘怪物",
+    TextMapContent = "梦魇迷境·神秘怪物",
+    TextMapId = "UI_NestBoss_Name_Tuosi"
+  },
+  UI_NestBoss_Name_Xibi = {
+    ContentEN = "Nocturnal Labyrinth: Sibylle",
+    ContentFR = "Faille cauchemardesque : Sibylle",
+    ContentJP = "悪夢の迷境・シビル",
+    ContentKR = "악몽의 아공간·시빌라",
+    ContentTC = "夢魘迷境·西比爾",
+    TextMapContent = "梦魇迷境·西比尔",
+    TextMapId = "UI_NestBoss_Name_Xibi"
+  },
+  UI_NestBoss_RewardPreview = {
+    ContentEN = "Rewards Preview",
+    ContentFR = "Aperçu des récompenses",
+    ContentJP = "報酬プレビュー",
+    ContentKR = "보상 미리보기",
+    ContentTC = "獎勵預覽",
+    TextMapContent = "奖励预览",
+    TextMapId = "UI_NestBoss_RewardPreview"
+  },
+  UI_NestBoss_TeamPrepare = {
+    ContentEN = "Preset Loadout",
+    ContentFR = "Préparer l’équipe",
+    ContentJP = "準備編成",
+    ContentKR = "정비 라인업",
+    ContentTC = "整備陣容",
+    TextMapContent = "整备阵容",
+    TextMapId = "UI_NestBoss_TeamPrepare"
+  },
+  UI_NestBoss_Title = {
+    ContentEN = "Nocturnal Labyrinth",
+    ContentFR = "Faille cauchemardesque",
+    ContentJP = "悪夢の迷境",
+    ContentKR = "악몽의 아공간",
+    ContentTC = "夢魘迷境",
+    TextMapContent = "梦魇迷境",
+    TextMapId = "UI_NestBoss_Title"
+  },
+  UI_NestBoss_Title2 = {
+    ContentEN = "Nocturnal Labyrinth",
+    ContentFR = "Faille cauchemardesque",
+    ContentJP = "悪夢の迷境",
+    ContentKR = "악몽의 아공간",
+    ContentTC = "夢魘迷境",
+    TextMapContent = "梦魇迷境",
+    TextMapId = "UI_NestBoss_Title2"
   },
   UI_NewWalnut_Unlock = {
     ContentEN = "New Secret Letter",
@@ -247532,6 +257159,15 @@ If you or your family have a history of epilepsy or have experienced similar sym
     TextMapContent = "自动进入区域联机",
     TextMapId = "UI_OPTION_AutoJoin"
   },
+  UI_OPTION_AutoOpenAFKSupport = {
+    ContentEN = "Automatically start Pocket Phoxhunter on login",
+    ContentFR = "Lancer automatiquement le Mini Chasseur de Phoxène à la connexion",
+    ContentJP = "ログイン時に小さな月狩り人を自動起動",
+    ContentKR = "로그인 시 꼬마 월석 사냥꾼 자동 실행",
+    ContentTC = "登入自動啟動小小狩月人",
+    TextMapContent = "登录自动启动小小狩月人",
+    TextMapId = "UI_OPTION_AutoOpenAFKSupport"
+  },
   UI_OPTION_AutoRepair = {
     ContentEN = "Auto-Repair",
     ContentFR = "Réparation automatique",
@@ -248278,6 +257914,33 @@ If you or your family have a history of epilepsy or have experienced similar sym
     ContentTC = "鍵盤及滑鼠",
     TextMapContent = "键盘及鼠标",
     TextMapId = "UI_OPTION_Keyboard"
+  },
+  UI_OPTION_KeyboardPreset = {
+    ContentEN = "Key Binding Preset",
+    ContentFR = "Configuration des touches",
+    ContentJP = "キー設定セット",
+    ContentKR = "버튼 플랜",
+    ContentTC = "按鍵方案",
+    TextMapContent = "按键方案",
+    TextMapId = "UI_OPTION_KeyboardPreset"
+  },
+  UI_OPTION_Keyboard_Preset1 = {
+    ContentEN = "Standard",
+    ContentFR = "Configuration standard",
+    ContentJP = "通常設定",
+    ContentKR = "일반 플랜",
+    ContentTC = "常規方案",
+    TextMapContent = "常规方案",
+    TextMapId = "UI_OPTION_Keyboard_Preset1"
+  },
+  UI_OPTION_Keyboard_Preset2 = {
+    ContentEN = "Shooting-Focused",
+    ContentFR = "Configuration de tir concentré",
+    ContentJP = "射撃特化設定",
+    ContentKR = "집중 사격 플랜",
+    ContentTC = "專注射擊方案",
+    TextMapContent = "专注射击方案",
+    TextMapId = "UI_OPTION_Keyboard_Preset2"
   },
   UI_OPTION_LANGUAGE = {
     ContentEN = "Language",
@@ -249324,7 +258987,7 @@ If you or your family have a history of epilepsy or have experienced similar sym
     TextMapId = "UI_Observation_Finsh"
   },
   UI_Observation_InfoTitle = {
-    ContentEN = "Observe",
+    ContentEN = "Observe{空格}",
     ContentFR = "Observation{空格}",
     ContentJP = "観察する",
     ContentKR = "관찰",
@@ -249691,6 +259354,33 @@ If you or your family have a history of epilepsy or have experienced similar sym
     ContentTC = "1.1",
     TextMapContent = "1.1",
     TextMapId = "UI_Option_Dropdown_10"
+  },
+  UI_Option_Dropdown_101 = {
+    ContentEN = "HDR",
+    ContentFR = "HDR",
+    ContentJP = "HDR",
+    ContentKR = "HDR",
+    ContentTC = "HDR",
+    TextMapContent = "HDR",
+    TextMapId = "UI_Option_Dropdown_101"
+  },
+  UI_Option_Dropdown_102 = {
+    ContentEN = "TAA",
+    ContentFR = "TAA",
+    ContentJP = "TAA",
+    ContentKR = "TAA",
+    ContentTC = "TAA",
+    TextMapContent = "TAA",
+    TextMapId = "UI_Option_Dropdown_102"
+  },
+  UI_Option_Dropdown_103 = {
+    ContentEN = "Bloom",
+    ContentFR = "Bloom",
+    ContentJP = "ブルーム",
+    ContentKR = "화면 블룸",
+    ContentTC = "螢幕泛光",
+    TextMapContent = "屏幕泛光",
+    TextMapId = "UI_Option_Dropdown_103"
   },
   UI_Option_Dropdown_11 = {
     ContentEN = "1.2",
@@ -252225,7 +261915,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentEN = "Unable to Release",
     ContentFR = "Impossible à libérer",
     ContentJP = "解放できません",
-    ContentKR = "방생할 수 없습니다.",
+    ContentKR = "방생 불가",
     ContentTC = "無法放生",
     TextMapContent = "无法放生",
     TextMapId = "UI_Pet_Decompose_Unavailable"
@@ -252898,6 +262588,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     TextMapContent = "可将头像更换为法露茜的形象。",
     TextMapId = "UI_PlayerHead_Des_10033"
   },
+  UI_PlayerHead_Des_10034 = {
+    ContentEN = "Unlocks Katya as your avatar icon.",
+    ContentFR = "Permet de remplacer l’icône d’avatar par celle de Katya.",
+    ContentJP = "アイコンをカーチャの姿に変更できる。",
+    ContentKR = "프로필을 카지아의 이미지로 변경할 수 있다.",
+    ContentTC = "可將頭像更換為卡嘉的形象。",
+    TextMapContent = "可将头像更换为卡嘉的形象。",
+    TextMapId = "UI_PlayerHead_Des_10034"
+  },
   UI_PlayerHead_Des_20001 = {
     ContentEN = "Unlocks \"Minuet Reverie\" as your avatar icon.",
     ContentFR = "Permet de remplacer l’icône d’avatar par celle de « Bal du songe ».",
@@ -253231,6 +262930,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     TextMapContent = "复仇者的肖像",
     TextMapId = "UI_PlayerHead_Name_10033"
   },
+  UI_PlayerHead_Name_10034 = {
+    ContentEN = "Portrait: Katya",
+    ContentFR = "Portrait : Katya",
+    ContentJP = "カーチャの肖像",
+    ContentKR = "카지아의 초상화",
+    ContentTC = "卡嘉的肖像",
+    TextMapContent = "卡嘉的肖像",
+    TextMapId = "UI_PlayerHead_Name_10034"
+  },
   UI_PlayerHead_Name_20001 = {
     ContentEN = "Portrait: The Sower - Midsummer",
     ContentFR = "Portrait : La semeuse – Nuit d’été",
@@ -253374,6 +263082,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentTC = "謀愛之人的肖像·誓約",
     TextMapContent = "谋爱之人的肖像·誓约",
     TextMapId = "UI_PlayerHead_Name_20016"
+  },
+  UI_PlayerHead_Name_20017 = {
+    ContentEN = "Portrait: Katya – Finery",
+    ContentFR = "Portrait : Katya – Tenue d’apparat",
+    ContentJP = "カーチャの肖像・正装",
+    ContentKR = "카지아의 초상화·화려한 차림",
+    ContentTC = "卡嘉的肖像·盛裝",
+    TextMapContent = "卡嘉的肖像·盛装",
+    TextMapId = "UI_PlayerHead_Name_20017"
   },
   UI_PlayerHead_Name_30001 = {
     ContentEN = "Daze",
@@ -255085,6 +264802,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     TextMapContent = "逐灯者的肖像·夜行",
     TextMapId = "UI_PlayerHead_Name_30191"
   },
+  UI_PlayerHead_Name_30192 = {
+    ContentEN = "Kitty Stare",
+    ContentFR = "Regard félin",
+    ContentJP = "ネコのまなざし",
+    ContentKR = "고양이의 응시",
+    ContentTC = "貓貓凝視",
+    TextMapContent = "猫猫凝视",
+    TextMapId = "UI_PlayerHead_Name_30192"
+  },
   UI_PlayerHead_Name_40001 = {
     ContentEN = "Uncanny Glow: Glimmer",
     ContentFR = "Lueur inquiétante – Scintillant",
@@ -255193,6 +264919,19 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     TextMapContent = "请输入协会名称或协会ID",
     TextMapId = "UI_PleaseInput_2"
   },
+  UI_PopUpTitle_NestBoss_NoKeys = {
+    TextMapContent = "钥匙不足（待包装）",
+    TextMapId = "UI_PopUpTitle_NestBoss_NoKeys"
+  },
+  UI_PopUpTitle_TempBag_Full = {
+    ContentEN = "Important Notice",
+    ContentFR = "Attention",
+    ContentJP = "重要なお知らせ",
+    ContentKR = "중요 알림",
+    ContentTC = "重要提醒",
+    TextMapContent = "重要提醒",
+    TextMapId = "UI_PopUpTitle_TempBag_Full"
+  },
   UI_PopUp_ExtraExcelWeapon_ResourceConsume = {
     ContentEN = "Use the following materials to unlock <H>%s</>'s Additional Weapon Proficiency for <H>%s</>?",
     ContentFR = "Voulez-vous consommer les matériaux suivants pour débloquer l’arme de prédilection supplémentaire de <H>%s</> : <H>%s</> ?",
@@ -255201,6 +264940,28 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentTC = "是否消耗以下材料解鎖<H>%s</>的額外精通武器：<H>%s</>",
     TextMapContent = "是否消耗以下材料解锁<H>%s</>的额外精通武器：<H>%s</>",
     TextMapId = "UI_PopUp_ExtraExcelWeapon_ResourceConsume"
+  },
+  UI_PopUp_NestBoss_NoKeys = {
+    TextMapContent = "当前持有的钥匙数量不足，完成挑战将无法获取奖励，是否继续？（待包装）",
+    TextMapId = "UI_PopUp_NestBoss_NoKeys"
+  },
+  UI_PopUp_TempBag_Full = {
+    ContentEN = "You have unclaimed items in your Temporary Inventory. You won't receive rewards of the same type from this challenge!",
+    ContentFR = "L’inventaire temporaire contient des objets non récupérés. Vous ne pourrez pas obtenir de récompenses du même type lors de ce défi !",
+    ContentJP = "臨時バックパックに未受取のアイテムがあるため、今回の挑戦では同種の報酬を獲得できません！",
+    ContentKR = "임시 가방에 수령하지 않은 아이템이 있으니, 이번 도전에서는 같은 종류의 보상을 획득할 수 없습니다!",
+    ContentTC = "臨時背包中存在未領取的物品，本次挑戰將無法獲取同類獎勵！",
+    TextMapContent = "临时背包中存在未领取的物品，本次挑战将无法获取同类奖励！",
+    TextMapId = "UI_PopUp_TempBag_Full"
+  },
+  UI_PopUp_TempBag_Full_Popup = {
+    ContentEN = "<Highlight>You have unclaimed items in your Temporary Inventory. You won't receive rewards of the same type from this challenge!</>",
+    ContentFR = "<Highlight>L’inventaire temporaire contient des objets non récupérés. Vous ne pourrez pas obtenir de récompenses du même type lors de ce défi !</>",
+    ContentJP = " <Highlight>臨時バックパックに未受取のアイテムがあるため、今回の挑戦では同種の報酬を獲得できません！</>",
+    ContentKR = "<Highlight>임시 가방에 수령하지 않은 아이템이 있으니, 이번 도전에서는 같은 종류의 보상을 획득할 수 없습니다!</>",
+    ContentTC = " <Highlight>臨時背包中存在未領取的物品，本次挑戰將無法獲取同類獎勵！</>",
+    TextMapContent = " <Highlight>临时背包中存在未领取的物品，本次挑战将无法获取同类奖励！</>",
+    TextMapId = "UI_PopUp_TempBag_Full_Popup"
   },
   UI_PopupPack_Bubble = {
     ContentEN = "Limited-Time Gift Chest Expires Soon",
@@ -258355,6 +268116,744 @@ But Vergilius and I had already put a plan in place.]],
     ContentTC = "未使用密函，無法選擇密函報酬",
     TextMapContent = "未使用密函，无法选择密函报酬",
     TextMapId = "UI_Reward_Walnut_Select_Warning"
+  },
+  UI_Rift_AllUnlocked = {
+    ContentEN = "All Unlocked",
+    ContentFR = "Tout débloqué",
+    ContentJP = "すべて解放済み",
+    ContentKR = "모두 해제됨",
+    ContentTC = "已全部解鎖",
+    TextMapContent = "已全部解锁",
+    TextMapId = "UI_Rift_AllUnlocked"
+  },
+  UI_Rift_BossAppearTip = {
+    ContentEN = "A boss has appeared! Hurry over and defeat it!",
+    ContentFR = "Un boss est apparu ! Allez l’affronter !",
+    ContentJP = "ボスが出現しました。倒しに向かおう",
+    ContentKR = "보스가 출현했습니다. 이동해 처치하세요.",
+    ContentTC = "首領出現，快去前往擊殺",
+    TextMapContent = "首领出现，快去前往击杀",
+    TextMapId = "UI_Rift_BossAppearTip"
+  },
+  UI_Rift_DataTitle = {
+    ContentEN = "Exploration Overview",
+    ContentFR = "Stats d’exploration",
+    ContentJP = "探索データ",
+    ContentKR = "탐색 데이터",
+    ContentTC = "探索數據",
+    TextMapContent = "探索数据",
+    TextMapId = "UI_Rift_DataTitle"
+  },
+  UI_Rift_DeathCount = {
+    ContentEN = "Deaths",
+    ContentFR = "Nombre de morts",
+    ContentJP = "死亡回数",
+    ContentKR = "사망 횟수",
+    ContentTC = "死亡次數",
+    TextMapContent = "死亡次数",
+    TextMapId = "UI_Rift_DeathCount"
+  },
+  UI_Rift_DropBonusTip = {
+    ContentEN = "Increases the number of items dropped by 30%",
+    ContentFR = "Quantité de butin +30 %",
+    ContentJP = "ドロップ数が30%増加",
+    ContentKR = "드롭 아이템 수 30% 증가",
+    ContentTC = "掉落物數量增加30%",
+    TextMapContent = "掉落物数量增加30%",
+    TextMapId = "UI_Rift_DropBonusTip"
+  },
+  UI_Rift_FastGo = {
+    ContentEN = "Go Now",
+    ContentFR = "Accès rapide",
+    ContentJP = "すぐに向かう",
+    ContentKR = "빠른 이동",
+    ContentTC = "快速前往",
+    TextMapContent = "快速前往",
+    TextMapId = "UI_Rift_FastGo"
+  },
+  UI_Rift_FastMove = {
+    ContentEN = "Hold X to Teleport",
+    ContentFR = "Maintenez X pour vous déplacer rapidement",
+    ContentJP = "X長押しで高速移動",
+    ContentKR = "X를 길게 눌러 전송",
+    ContentTC = "長按X快速移動",
+    TextMapContent = "长按X快速移动",
+    TextMapId = "UI_Rift_FastMove"
+  },
+  UI_Rift_GoNextArea = {
+    ContentEN = "Go to Next Area",
+    ContentFR = "Aller à la zone suivante",
+    ContentJP = "次のエリアへ",
+    ContentKR = "다음 구역으로 이동",
+    ContentTC = "前往下一區域",
+    TextMapContent = "前往下一区域",
+    TextMapId = "UI_Rift_GoNextArea"
+  },
+  UI_Rift_GroupCountTip = {
+    ContentEN = "Groups: %s",
+    ContentFR = "Groupe %s",
+    ContentJP = "%sグループ",
+    ContentKR = "%s조",
+    ContentTC = "%s組",
+    TextMapContent = "%s组",
+    TextMapId = "UI_Rift_GroupCountTip"
+  },
+  UI_Rift_GroupDetailTitle = {
+    ContentEN = "Character Group Details",
+    ContentFR = "Détails du groupe de personnages",
+    ContentJP = "キャラクターグループ詳細",
+    ContentKR = "캐릭터 그룹 상세",
+    ContentTC = "角色分組詳情",
+    TextMapContent = "角色分组详情",
+    TextMapId = "UI_Rift_GroupDetailTitle"
+  },
+  UI_Rift_KillEnemy = {
+    ContentEN = "Enemies Defeated",
+    ContentFR = "Ennemis vaincus",
+    ContentJP = "撃破した敵",
+    ContentKR = "처치한 적",
+    ContentTC = "擊敗敵人",
+    TextMapContent = "击败敌人",
+    TextMapId = "UI_Rift_KillEnemy"
+  },
+  UI_Rift_KillVeteran = {
+    ContentEN = "Battle Mavens Defeated",
+    ContentFR = "Maîtres de guerre vaincus",
+    ContentJP = "撃破した古強者",
+    ContentKR = "처치한 베테랑",
+    ContentTC = "擊敗歷戰者",
+    TextMapContent = "击败历战者",
+    TextMapId = "UI_Rift_KillVeteran"
+  },
+  UI_Rift_ListOnline = {
+    ContentEN = "Multiplayer Leaderboard – %s",
+    ContentFR = "Classement multijoueur — %s",
+    ContentJP = "マルチプレイランキング-%s",
+    ContentKR = "멀티 랭킹-%s",
+    ContentTC = "聯機排行榜-%s",
+    TextMapContent = "联机排行榜-%s",
+    TextMapId = "UI_Rift_ListOnline"
+  },
+  UI_Rift_ListRoleGroup = {
+    ContentEN = "Character Group Leaderboard: Group %s",
+    ContentFR = "Classement du groupe %s",
+    ContentJP = "キャラクターグループ別ランキング-%sグループ",
+    ContentKR = "캐릭터 그룹 랭킹-%s조",
+    ContentTC = "角色分組排行榜-%s組",
+    TextMapContent = "角色分组排行榜-%s组",
+    TextMapId = "UI_Rift_ListRoleGroup"
+  },
+  UI_Rift_ListTotal = {
+    ContentEN = "Overall Season Leaderboard",
+    ContentFR = "Classement général de la saison",
+    ContentJP = "シーズン総合ランキング",
+    ContentKR = "시즌 종합 랭킹",
+    ContentTC = "賽季總榜",
+    TextMapContent = "赛季总榜",
+    TextMapId = "UI_Rift_ListTotal"
+  },
+  UI_Rift_MainControlRoleGroup = {
+    ContentEN = "Your active character is in Character Group %s",
+    ContentFR = "Votre personnage actif appartient au groupe %s",
+    ContentJP = "現在操作中のキャラクターは%sグループです",
+    ContentKR = "현재 조종 중인 캐릭터는 %s조에 속합니다.",
+    ContentTC = "當前主控角色屬於%s組",
+    TextMapContent = "当前主控角色属于%s组",
+    TextMapId = "UI_Rift_MainControlRoleGroup"
+  },
+  UI_Rift_MaterialRiftDesc = {
+    ContentEN = "Explore the labyrinth stage by stage and complete extra challenges to earn more upgrade materials.",
+    ContentFR = "Explorez la Faille étage par étage, relevez des défis supplémentaires et obtenez davantage de matériaux de progression.",
+    ContentJP = "迷境を一層ずつ探索し、追加のチャレンジを達成して、より多くの育成素材を獲得しよう。",
+    ContentKR = "아공간을 차례로 돌파하고, 추가 도전을 완료해 더 많은 육성 재료를 획득하세요.",
+    ContentTC = "逐層探索迷境，完成額外挑戰，獲取更多養成材料。",
+    TextMapContent = "逐层探索迷境，完成额外挑战，获取更多养成材料。",
+    TextMapId = "UI_Rift_MaterialRiftDesc"
+  },
+  UI_Rift_MaterialRiftName = {
+    ContentEN = "Realm of Plenty",
+    ContentFR = "Faille d’abondance",
+    ContentJP = "豊穣の迷境",
+    ContentKR = "풍요의 아공간",
+    ContentTC = "豐饒的迷境",
+    TextMapContent = "丰饶的迷境",
+    TextMapId = "UI_Rift_MaterialRiftName"
+  },
+  UI_Rift_NextAreaUnlock = {
+    ContentEN = "Unlock the Next Area",
+    ContentFR = "Zone suivante débloquée",
+    ContentJP = "次のエリアを解放",
+    ContentKR = "다음 구역 해제",
+    ContentTC = "解鎖下一區域",
+    TextMapContent = "解锁下一区域",
+    TextMapId = "UI_Rift_NextAreaUnlock"
+  },
+  UI_Rift_OnlySelf = {
+    ContentEN = "Private",
+    ContentFR = "Composition privée",
+    ContentJP = "自分にのみ表示",
+    ContentKR = "비공개",
+    ContentTC = "僅自己可見",
+    TextMapContent = "仅自己可见",
+    TextMapId = "UI_Rift_OnlySelf"
+  },
+  UI_Rift_PenaltyTime = {
+    ContentEN = "Time Penalty",
+    ContentFR = "Temps de pénalité",
+    ContentJP = "ペナルティ時間",
+    ContentKR = "페널티 시간",
+    ContentTC = "懲罰時間",
+    TextMapContent = "惩罚时间",
+    TextMapId = "UI_Rift_PenaltyTime"
+  },
+  UI_Rift_RankCategory = {
+    ContentEN = "Category",
+    ContentFR = "Catégorie",
+    ContentJP = "ランキング種別",
+    ContentKR = "랭킹 분류",
+    ContentTC = "排名類別",
+    TextMapContent = "排名类别",
+    TextMapId = "UI_Rift_RankCategory"
+  },
+  UI_Rift_RankColName = {
+    ContentEN = "Nickname",
+    ContentFR = "Pseudo",
+    ContentJP = "ニックネーム",
+    ContentKR = "닉네임",
+    ContentTC = "暱稱",
+    TextMapContent = "昵称",
+    TextMapId = "UI_Rift_RankColName"
+  },
+  UI_Rift_RankColRank = {
+    ContentEN = "Rank",
+    ContentFR = "Rang",
+    ContentJP = "順位",
+    ContentKR = "랭킹",
+    ContentTC = "排名",
+    TextMapContent = "排名",
+    TextMapId = "UI_Rift_RankColRank"
+  },
+  UI_Rift_RankColRank_2 = {
+    ContentEN = "Rank",
+    ContentFR = "Rang",
+    ContentJP = "順位",
+    ContentKR = "랭킹",
+    ContentTC = "排名",
+    TextMapContent = "排名",
+    TextMapId = "UI_Rift_RankColRank_2"
+  },
+  UI_Rift_RankColScore = {
+    ContentEN = "Score",
+    ContentFR = "Score",
+    ContentJP = "成績",
+    ContentKR = "성적",
+    ContentTC = "成績",
+    TextMapContent = "成绩",
+    TextMapId = "UI_Rift_RankColScore"
+  },
+  UI_Rift_RankColScore_2 = {
+    ContentEN = "Score",
+    ContentFR = "Score",
+    ContentJP = "成績",
+    ContentKR = "성적",
+    ContentTC = "成績",
+    TextMapContent = "成绩",
+    TextMapId = "UI_Rift_RankColScore_2"
+  },
+  UI_Rift_RankColTeam = {
+    ContentEN = "Lineup",
+    ContentFR = "Composition",
+    ContentJP = "編成",
+    ContentKR = "라인업",
+    ContentTC = "陣容",
+    TextMapContent = "阵容",
+    TextMapId = "UI_Rift_RankColTeam"
+  },
+  UI_Rift_RankOverview = {
+    ContentEN = "Leaderboard Overview",
+    ContentFR = "Aperçu du classement",
+    ContentJP = "ランキング一覧",
+    ContentKR = "전체 보기",
+    ContentTC = "排行總覽",
+    TextMapContent = "排行总览",
+    TextMapId = "UI_Rift_RankOverview"
+  },
+  UI_Rift_RankRewardMailTip = {
+    ContentEN = "Rewards will be sent to your Mailbox",
+    ContentFR = "Les récompenses seront envoyées par courrier",
+    ContentJP = "報酬はメールで配布されます",
+    ContentKR = "보상은 우편으로 지급됩니다.",
+    ContentTC = "獎勵會以信件形式發放",
+    TextMapContent = "奖励会以邮件形式发放",
+    TextMapId = "UI_Rift_RankRewardMailTip"
+  },
+  UI_Rift_RankRewardPreviewDesc = {
+    ContentEN = "Awarded for a top %s overall ranking / a rank of %s in Character Group A",
+    ContentFR = "Pour les %s premiers du classement général / les %s premiers du groupe A",
+    ContentJP = "総合ランキング上位%s名／キャラクターAグループ上位%s名が獲得",
+    ContentKR = "종합 랭킹 상위 %s명 / 캐릭터 A조 %s명에게 지급",
+    ContentTC = "總上榜前%s名/角色A組%s名獲得",
+    TextMapContent = "总上榜前%s名/角色A组%s名获得",
+    TextMapId = "UI_Rift_RankRewardPreviewDesc"
+  },
+  UI_Rift_RankRiftDesc = {
+    ContentEN = "Take on powerful foes in timed challenges, reach higher stages and compete for a place on the seasonal leaderboard.",
+    ContentFR = "Affrontez de puissants ennemis dans un temps limité, atteignez des étages toujours plus élevés et visez une meilleure place au classement de saison.",
+    ContentJP = "制限時間内に強敵に挑み、より高い階層を目指して、シーズンランキングを競おう。",
+    ContentKR = "제한 시간 안에 강적을 처치하고 더 높은 층수를 돌파해 시즌 랭킹에 도전하세요!",
+    ContentTC = "限時挑戰強敵，衝擊更高層數，角逐賽季排行。",
+    TextMapContent = "限时挑战强敌，冲击更高层数，角逐赛季排行。",
+    TextMapId = "UI_Rift_RankRiftDesc"
+  },
+  UI_Rift_RankRiftName = {
+    ContentEN = "Realm of Glory",
+    ContentFR = "Faille de gloire",
+    ContentJP = "栄光の迷境",
+    ContentKR = "영광의 아공간",
+    ContentTC = "榮耀的迷境",
+    TextMapContent = "荣耀的迷境",
+    TextMapId = "UI_Rift_RankRiftName"
+  },
+  UI_Rift_RankTitle = {
+    ContentEN = "Leaderboard",
+    ContentFR = "Classement",
+    ContentJP = "ランキング",
+    ContentKR = "랭킹",
+    ContentTC = "排行榜",
+    TextMapContent = "排行榜",
+    TextMapId = "UI_Rift_RankTitle"
+  },
+  UI_Rift_ResetTimeTip = {
+    ContentEN = "Resets in: %s",
+    ContentFR = "Réinitialisation : %s",
+    ContentJP = "リセット時間：%s",
+    ContentKR = "초기화 시간: %s",
+    ContentTC = "重置時間：%s",
+    TextMapContent = "重置时间：%s",
+    TextMapId = "UI_Rift_ResetTimeTip"
+  },
+  UI_Rift_RetryChallenge = {
+    ContentEN = "Retry",
+    ContentFR = "Réessayer",
+    ContentJP = "再挑戦",
+    ContentKR = "재도전",
+    ContentTC = "再次挑戰",
+    TextMapContent = "再次挑战",
+    TextMapId = "UI_Rift_RetryChallenge"
+  },
+  UI_Rift_RewardOverview = {
+    ContentEN = "Reward Overview",
+    ContentFR = "Aperçu des récompenses",
+    ContentJP = "報酬一覧",
+    ContentKR = "보상 전체 보기",
+    ContentTC = "獎勵總覽",
+    TextMapContent = "奖励总览",
+    TextMapId = "UI_Rift_RewardOverview"
+  },
+  UI_Rift_RoleGroupRankLabel = {
+    ContentEN = "Character Group Rank",
+    ContentFR = "Classement par groupe de personnages",
+    ContentJP = "キャラクターグループランキング",
+    ContentKR = "캐릭터 그룹 랭킹",
+    ContentTC = "角色分組排名",
+    TextMapContent = "角色分组排名",
+    TextMapId = "UI_Rift_RoleGroupRankLabel"
+  },
+  UI_Rift_ScoreRate = {
+    ContentEN = "Score Percentage",
+    ContentFR = "Taux de score",
+    ContentJP = "スコア率",
+    ContentKR = "득점률",
+    ContentTC = "得分率",
+    TextMapContent = "得分率",
+    TextMapId = "UI_Rift_ScoreRate"
+  },
+  UI_Rift_SeasonBag = {
+    ContentEN = "Seasonal Inventory",
+    ContentFR = "Inventaire de saison",
+    ContentJP = "シーズンバックパック",
+    ContentKR = "시즌 가방",
+    ContentTC = "賽季背包",
+    TextMapContent = "赛季背包",
+    TextMapId = "UI_Rift_SeasonBag"
+  },
+  UI_Rift_Settlement_DataTitle = {
+    ContentEN = "Clear Statistics",
+    ContentFR = "Stats de la partie",
+    ContentJP = "クリア戦績",
+    ContentKR = "클리어 데이터",
+    ContentTC = "通關數據",
+    TextMapContent = "通关数据",
+    TextMapId = "UI_Rift_Settlement_DataTitle"
+  },
+  UI_Rift_Settlement_RankRoleGroup = {
+    ContentEN = "Character Rank",
+    ContentFR = "Rang par groupe de personnages",
+    ContentJP = "キャラクターグループ順位",
+    ContentKR = "캐릭터 그룹 순위",
+    ContentTC = "角色分組名次",
+    TextMapContent = "角色分组名次",
+    TextMapId = "UI_Rift_Settlement_RankRoleGroup"
+  },
+  UI_Rift_Settlement_RankTeamFour = {
+    ContentEN = "Teams of 4 Rank",
+    ContentFR = "Rang à 4 joueurs",
+    ContentJP = "4人ランキング順位",
+    ContentKR = "4인 순위",
+    ContentTC = "四人榜名次",
+    TextMapContent = "四人榜名次",
+    TextMapId = "UI_Rift_Settlement_RankTeamFour"
+  },
+  UI_Rift_Settlement_RankTeamThree = {
+    ContentEN = "Teams of 3 Rank",
+    ContentFR = "Rang à 3 joueurs",
+    ContentJP = "3人ランキング順位",
+    ContentKR = "3인 순위",
+    ContentTC = "三人榜名次",
+    TextMapContent = "三人榜名次",
+    TextMapId = "UI_Rift_Settlement_RankTeamThree"
+  },
+  UI_Rift_Settlement_RankTeamTwo = {
+    ContentEN = "Teams of 2 Rank",
+    ContentFR = "Rang à 2 joueurs",
+    ContentJP = "2人ランキング順位",
+    ContentKR = "2인 순위",
+    ContentTC = "二人榜名次",
+    TextMapContent = "二人榜名次",
+    TextMapId = "UI_Rift_Settlement_RankTeamTwo"
+  },
+  UI_Rift_Settlement_RankTitle = {
+    ContentEN = "Rank",
+    ContentFR = "Classement",
+    ContentJP = "成績ランキング",
+    ContentKR = "성적 랭킹",
+    ContentTC = "成績排名",
+    TextMapContent = "成绩排名",
+    TextMapId = "UI_Rift_Settlement_RankTitle"
+  },
+  UI_Rift_Settlement_RankTotal = {
+    ContentEN = "Overall Rank",
+    ContentFR = "Rang général",
+    ContentJP = "総合ランキング順位",
+    ContentKR = "종합 순위",
+    ContentTC = "總榜名次",
+    TextMapContent = "总榜名次",
+    TextMapId = "UI_Rift_Settlement_RankTotal"
+  },
+  UI_Rift_Settlement_RewardTitle = {
+    ContentEN = "Rewards",
+    ContentFR = "Récompenses",
+    ContentJP = "クリア報酬",
+    ContentKR = "클리어 보상",
+    ContentTC = "通關獎勵",
+    TextMapContent = "通关奖励",
+    TextMapId = "UI_Rift_Settlement_RewardTitle"
+  },
+  UI_Rift_Settlement_StatDeath = {
+    ContentEN = "Revival Attempt(s):{空格}",
+    ContentFR = "Nombre de morts",
+    ContentJP = "死亡回数",
+    ContentKR = "사망 횟수",
+    ContentTC = "死亡次數",
+    TextMapContent = "死亡次数",
+    TextMapId = "UI_Rift_Settlement_StatDeath"
+  },
+  UI_Rift_Settlement_StatKill = {
+    ContentEN = "Total Enemies Defeated",
+    ContentFR = "Total d’ennemis vaincus",
+    ContentJP = "累計撃破数",
+    ContentKR = "총 처치 수",
+    ContentTC = "總消滅數",
+    TextMapContent = "总消灭数",
+    TextMapId = "UI_Rift_Settlement_StatKill"
+  },
+  UI_Rift_Settlement_StatScorePerSec = {
+    ContentEN = "Score per Second",
+    ContentFR = "Score par seconde",
+    ContentJP = "秒間スコア",
+    ContentKR = "초당 획득 점수",
+    ContentTC = "每秒得分",
+    TextMapContent = "每秒得分",
+    TextMapId = "UI_Rift_Settlement_StatScorePerSec"
+  },
+  UI_Rift_Settlement_TrialTitle = {
+    ContentEN = "Trial Challenges",
+    ContentFR = "Épreuves",
+    ContentJP = "試練チャレンジ",
+    ContentKR = "시련 도전",
+    ContentTC = "試煉挑戰",
+    TextMapContent = "试炼挑战",
+    TextMapId = "UI_Rift_Settlement_TrialTitle"
+  },
+  UI_Rift_ShowTeam = {
+    ContentEN = "Public",
+    ContentFR = "Composition publique",
+    ContentJP = "編成を公開",
+    ContentKR = "공개 라인업",
+    ContentTC = "公開陣容",
+    TextMapContent = "公开阵容",
+    TextMapId = "UI_Rift_ShowTeam"
+  },
+  UI_Rift_StartChallenge = {
+    ContentEN = "Start",
+    ContentFR = "Commencer",
+    ContentJP = "探索開始",
+    ContentKR = "탐색 시작",
+    ContentTC = "開始探索",
+    TextMapContent = "开始探索",
+    TextMapId = "UI_Rift_StartChallenge"
+  },
+  UI_Rift_SurvivalTrialDesc = {
+    ContentEN = "Stay alive throughout your exploration",
+    ContentFR = "Restez en vie tout au long de l’exploration",
+    ContentJP = "探索中、一度も倒れない",
+    ContentKR = "사망 없이 탐색 완료",
+    ContentTC = "探索全程保持存活",
+    TextMapContent = "探索全程保持存活",
+    TextMapId = "UI_Rift_SurvivalTrialDesc"
+  },
+  UI_Rift_SurvivalTrialNoDeathTip = {
+    ContentEN = "No deaths during the challenge",
+    ContentFR = "Aucune mort",
+    ContentJP = "一度も死亡せずにクリア",
+    ContentKR = "도전 내내 사망하지 않음",
+    ContentTC = "全程無死亡",
+    TextMapContent = "全程无死亡",
+    TextMapId = "UI_Rift_SurvivalTrialNoDeathTip"
+  },
+  UI_Rift_SurvivalTrialTip = {
+    ContentEN = "0 deaths",
+    ContentFR = "Aucune mort",
+    ContentJP = "死亡回数0回",
+    ContentKR = "사망 0회",
+    ContentTC = "死亡0次",
+    TextMapContent = "死亡0次",
+    TextMapId = "UI_Rift_SurvivalTrialTip"
+  },
+  UI_Rift_SurvivalTrialTitle = {
+    ContentEN = "Survival Challenge",
+    ContentFR = "Survie",
+    ContentJP = "生存チャレンジ",
+    ContentKR = "생존 도전",
+    ContentTC = "生存挑戰",
+    TextMapContent = "生存挑战",
+    TextMapId = "UI_Rift_SurvivalTrialTitle"
+  },
+  UI_Rift_SwiftTrialDesc = {
+    ContentEN = "Finish exploring within %ss",
+    ContentFR = "Terminez l’exploration en moins de %s s",
+    ContentJP = "%s秒以内に探索を完了する",
+    ContentKR = "%s초 내에 탐색 완료",
+    ContentTC = "%s秒內完成探索",
+    TextMapContent = "%s秒内完成探索",
+    TextMapId = "UI_Rift_SwiftTrialDesc"
+  },
+  UI_Rift_SwiftTrialTip = {
+    ContentEN = "Finish exploring within %s",
+    ContentFR = "Terminer l’exploration en %s",
+    ContentJP = "%sで探索を完了する",
+    ContentKR = "%s 탐색 완료",
+    ContentTC = "%s完成探索",
+    TextMapContent = "%s完成探索",
+    TextMapId = "UI_Rift_SwiftTrialTip"
+  },
+  UI_Rift_SwiftTrialTitle = {
+    ContentEN = "Speed Challenge",
+    ContentFR = "Rapidité",
+    ContentJP = "敏捷チャレンジ",
+    ContentKR = "신속 도전",
+    ContentTC = "敏捷挑戰",
+    TextMapContent = "敏捷挑战",
+    TextMapId = "UI_Rift_SwiftTrialTitle"
+  },
+  UI_Rift_Tab1 = {
+    ContentEN = "Challenge Details",
+    ContentFR = "Détails du défi",
+    ContentJP = "チャレンジ詳細",
+    ContentKR = "도전 상세",
+    ContentTC = "挑戰詳情",
+    TextMapContent = "挑战详情",
+    TextMapId = "UI_Rift_Tab1"
+  },
+  UI_Rift_Tab2 = {
+    ContentEN = "Stage Info",
+    ContentFR = "Infos de l’étage",
+    ContentJP = "ステージ情報",
+    ContentKR = "스테이지 정보",
+    ContentTC = "關卡資訊",
+    TextMapContent = "关卡信息",
+    TextMapId = "UI_Rift_Tab2"
+  },
+  UI_Rift_Tab3 = {
+    ContentEN = "Completion Rewards",
+    ContentFR = "Récompenses",
+    ContentJP = "クリア報酬",
+    ContentKR = "클리어 보상",
+    ContentTC = "通關獎勵",
+    TextMapContent = "通关奖励",
+    TextMapId = "UI_Rift_Tab3"
+  },
+  UI_Rift_TabOnline = {
+    ContentEN = "Multiplayer",
+    ContentFR = "Multijoueur",
+    ContentJP = "マルチプレイ",
+    ContentKR = "멀티",
+    ContentTC = "聯機",
+    TextMapContent = "联机",
+    TextMapId = "UI_Rift_TabOnline"
+  },
+  UI_Rift_TabRoleGroup = {
+    ContentEN = "Characters",
+    ContentFR = "Groupes",
+    ContentJP = "キャラクターグループ",
+    ContentKR = "캐릭터 그룹",
+    ContentTC = "角色分組",
+    TextMapContent = "角色分组",
+    TextMapId = "UI_Rift_TabRoleGroup"
+  },
+  UI_Rift_TabSeasonRank = {
+    ContentEN = "Season Leaderboard",
+    ContentFR = "Classement de saison",
+    ContentJP = "シーズンランキング",
+    ContentKR = "시즌 랭킹",
+    ContentTC = "賽季排行榜",
+    TextMapContent = "赛季排行榜",
+    TextMapId = "UI_Rift_TabSeasonRank"
+  },
+  UI_Rift_TabTeamFour = {
+    ContentEN = "Teams of 4",
+    ContentFR = "4 joueurs",
+    ContentJP = "4人",
+    ContentKR = "4인",
+    ContentTC = "四人",
+    TextMapContent = "四人",
+    TextMapId = "UI_Rift_TabTeamFour"
+  },
+  UI_Rift_TabTeamThree = {
+    ContentEN = "Teams of 3",
+    ContentFR = "3 joueurs",
+    ContentJP = "3人",
+    ContentKR = "3인",
+    ContentTC = "三人",
+    TextMapContent = "三人",
+    TextMapId = "UI_Rift_TabTeamThree"
+  },
+  UI_Rift_TabTeamTwo = {
+    ContentEN = "Teams of 2",
+    ContentFR = "2 joueurs",
+    ContentJP = "2人",
+    ContentKR = "2인",
+    ContentTC = "雙人",
+    TextMapContent = "双人",
+    TextMapId = "UI_Rift_TabTeamTwo"
+  },
+  UI_Rift_TabTotalRank = {
+    ContentEN = "Overall Rankings",
+    ContentFR = "Général",
+    ContentJP = "総合",
+    ContentKR = "종합",
+    ContentTC = "總榜",
+    TextMapContent = "总榜",
+    TextMapId = "UI_Rift_TabTotalRank"
+  },
+  UI_Rift_TeamDetailTitle = {
+    ContentEN = "Lineup",
+    ContentFR = "Détails de la composition",
+    ContentJP = "編成詳細",
+    ContentKR = "라인업 상세",
+    ContentTC = "陣容詳情",
+    TextMapContent = "阵容详情",
+    TextMapId = "UI_Rift_TeamDetailTitle"
+  },
+  UI_Rift_Title = {
+    ContentEN = "Helix Labyrinth",
+    ContentFR = "Faille en spirale",
+    ContentJP = "螺旋の迷境",
+    ContentKR = "나선의 아공간",
+    ContentTC = "螺旋迷境",
+    TextMapContent = "螺旋迷境",
+    TextMapId = "UI_Rift_Title"
+  },
+  UI_Rift_TotalRankLabel = {
+    ContentEN = "Overall Rank",
+    ContentFR = "Classement général",
+    ContentJP = "総合順位",
+    ContentKR = "종합 랭킹",
+    ContentTC = "總榜排名",
+    TextMapContent = "总榜排名",
+    TextMapId = "UI_Rift_TotalRankLabel"
+  },
+  UI_Rift_TrialChallenge = {
+    ContentEN = "Trials of the Labyrinth",
+    ContentFR = "Défis de la Faille",
+    ContentJP = "迷境チャレンジ",
+    ContentKR = "아공간 도전",
+    ContentTC = "迷境挑戰",
+    TextMapContent = "迷境挑战",
+    TextMapId = "UI_Rift_TrialChallenge"
+  },
+  UI_Rift_TrialRewardLabel = {
+    ContentEN = "Completion Rewards",
+    ContentFR = "Récompenses d’objectif",
+    ContentJP = "達成報酬",
+    ContentKR = "달성 보상",
+    ContentTC = "達成獎勵",
+    TextMapContent = "达成奖励",
+    TextMapId = "UI_Rift_TrialRewardLabel"
+  },
+  UI_Rift_TrialSettleTip = {
+    ContentEN = "Some challenge results can only be confirmed after the final tally",
+    ContentFR = "Certains résultats de défi ne seront confirmés qu’après le calcul final",
+    ContentJP = "一部の挑戦結果はリザルト確定後に確認できます",
+    ContentKR = "일부 도전 결과는 결산 후 확인할 수 있습니다.",
+    ContentTC = "部分挑戰結果需結算後確認",
+    TextMapContent = "部分挑战结果需结算后确认",
+    TextMapId = "UI_Rift_TrialSettleTip"
+  },
+  UI_Rift_TrialTitle = {
+    ContentEN = "Trials of the Labyrinth",
+    ContentFR = "Défis de la Faille",
+    ContentJP = "迷境チャレンジ",
+    ContentKR = "아공간 도전",
+    ContentTC = "迷境挑戰",
+    TextMapContent = "迷境挑战",
+    TextMapId = "UI_Rift_TrialTitle"
+  },
+  UI_Rift_Trial_Desc_1 = {
+    ContentEN = "Gem Fragment Drops +30%",
+    ContentFR = "Taux d’obtention de fragments de gemme +30 %",
+    ContentJP = "宝石の欠片のドロップ量が30%アップ",
+    ContentKR = "보석 조각 드롭 30% 상승",
+    ContentTC = "寶石碎片掉落提升30%",
+    TextMapContent = "宝石碎片掉落提升30%",
+    TextMapId = "UI_Rift_Trial_Desc_1"
+  },
+  UI_Rift_Trial_Desc_2 = {
+    ContentEN = "Gem Fragment Drops +20%",
+    ContentFR = "Taux d’obtention de fragments de gemme +20 %",
+    ContentJP = "宝石の欠片のドロップ量が20%アップ",
+    ContentKR = "보석 조각 드롭 20% 상승",
+    ContentTC = "寶石碎片掉落提升20%",
+    TextMapContent = "宝石碎片掉落提升20%",
+    TextMapId = "UI_Rift_Trial_Desc_2"
+  },
+  UI_Rift_UnlockFloorsTip = {
+    ContentEN = "Next %s Tiers Unlocked",
+    ContentFR = "Défis des %s étages suivants débloqués",
+    ContentJP = "続く%s層のチャレンジが解放されました",
+    ContentKR = "다음 %s층의 도전 해제",
+    ContentTC = "已解鎖後續%s層挑戰",
+    TextMapContent = "已解锁后续%s层挑战",
+    TextMapId = "UI_Rift_UnlockFloorsTip"
+  },
+  UI_Rift_UnlockNextAreaProgress = {
+    ContentEN = "Next Area Unlock Progress: %s",
+    ContentFR = "Déblocage de la zone suivante : %s",
+    ContentJP = "次のエリアの解放進捗%s",
+    ContentKR = "다음 구역 해제 진행도 %s",
+    ContentTC = "解鎖下一區域進度%s",
+    TextMapContent = "解锁下一区域进度%s",
+    TextMapId = "UI_Rift_UnlockNextAreaProgress"
   },
   UI_RoleAdjustedSuccessfully = {
     ContentEN = "Role updated",
@@ -261577,6 +272076,663 @@ But Vergilius and I had already put a plan in place.]],
     TextMapContent = "搜索协会名称或协会ID",
     TextMapId = "UI_SearchGuildByNameOrID_2"
   },
+  UI_SeasonAbyss_Title = {
+    ContentEN = "Helix Labyrinth",
+    ContentFR = "Faille en spirale",
+    ContentJP = "螺旋の迷境",
+    ContentKR = "나선의 아공간",
+    ContentTC = "螺旋迷境",
+    TextMapContent = "螺旋迷境",
+    TextMapId = "UI_SeasonAbyss_Title"
+  },
+  UI_SeasonBag_Craft = {
+    ContentEN = "Equipment Modification",
+    ContentFR = "Modification d’équipement",
+    ContentJP = "装備改造",
+    ContentKR = "장비 개조",
+    ContentTC = "裝備改造",
+    TextMapContent = "装备改造",
+    TextMapId = "UI_SeasonBag_Craft"
+  },
+  UI_SeasonBag_Deposit = {
+    ContentEN = "Deposit",
+    ContentFR = "Déposer",
+    ContentJP = "入れる",
+    ContentKR = "넣기",
+    ContentTC = "放入",
+    TextMapContent = "放入",
+    TextMapId = "UI_SeasonBag_Deposit"
+  },
+  UI_SeasonBag_DungeonRecycle = {
+    ContentEN = "Salvage",
+    ContentFR = "Recycler",
+    ContentJP = "回収",
+    ContentKR = "처분",
+    ContentTC = "回收",
+    TextMapContent = "回收",
+    TextMapId = "UI_SeasonBag_DungeonRecycle"
+  },
+  UI_SeasonBag_EquipBuff_Empty = {
+    ContentEN = "No Equipment",
+    ContentFR = "Aucun équipement",
+    ContentJP = "装備がありません",
+    ContentKR = "장비가 없습니다.",
+    ContentTC = "暫無裝備",
+    TextMapContent = "暂无装备",
+    TextMapId = "UI_SeasonBag_EquipBuff_Empty"
+  },
+  UI_SeasonBag_Equipping_AssistPartner = {
+    ContentEN = "Combat Partner",
+    ContentFR = "Partenaires de combat",
+    ContentJP = "戦友",
+    ContentKR = "협력 동료",
+    ContentTC = "協戰同伴",
+    TextMapContent = "协战同伴",
+    TextMapId = "UI_SeasonBag_Equipping_AssistPartner"
+  },
+  UI_SeasonBag_Equipping_MainRole = {
+    ContentEN = "Main Character",
+    ContentFR = "Personnage actif",
+    ContentJP = "出撃キャラクター",
+    ContentKR = "출전 캐릭터",
+    ContentTC = "出戰角色",
+    TextMapContent = "出战角色",
+    TextMapId = "UI_SeasonBag_Equipping_MainRole"
+  },
+  UI_SeasonBag_Material = {
+    ContentEN = "Materials",
+    ContentFR = "Matériaux",
+    ContentJP = "素材",
+    ContentKR = "재료",
+    ContentTC = "材料",
+    TextMapContent = "材料",
+    TextMapId = "UI_SeasonBag_Material"
+  },
+  UI_SeasonBag_Material_Basic = {
+    ContentEN = "Basic Materials",
+    ContentFR = "Matériaux de base",
+    ContentJP = "基礎素材",
+    ContentKR = "기본 재료",
+    ContentTC = "基礎材料",
+    TextMapContent = "基础材料",
+    TextMapId = "UI_SeasonBag_Material_Basic"
+  },
+  UI_SeasonBag_Material_Refine = {
+    ContentEN = "Masterworking Materials",
+    ContentFR = "Matériaux de perfectionnement",
+    ContentJP = "精鍛素材",
+    ContentKR = "재련 재료",
+    ContentTC = "精鍛材料",
+    TextMapContent = "精锻材料",
+    TextMapId = "UI_SeasonBag_Material_Refine"
+  },
+  UI_SeasonBag_Material_Socket = {
+    ContentEN = "Socketable Materials",
+    ContentFR = "Matériaux de sertissage",
+    ContentJP = "装着アイテム素材",
+    ContentKR = "장착 아이템 재료",
+    ContentTC = "鑲嵌物材料",
+    TextMapContent = "镶嵌物材料",
+    TextMapId = "UI_SeasonBag_Material_Socket"
+  },
+  UI_SeasonBag_PhantomEquip = {
+    ContentEN = "Transcendence Gear for Combat Partners",
+    ContentFR = "Équipement transcendant du Partenaire de combat",
+    ContentJP = "戦友の昇華装備",
+    ContentKR = "협력 승화 장비",
+    ContentTC = "協戰升華裝備",
+    TextMapContent = "协战升华装备",
+    TextMapId = "UI_SeasonBag_PhantomEquip"
+  },
+  UI_SeasonBag_Power = {
+    ContentEN = "Survivability",
+    ContentFR = "Survivabilité",
+    ContentJP = "生存耐性",
+    ContentKR = "강인함",
+    ContentTC = "生存韌性",
+    TextMapContent = "生存韧性",
+    TextMapId = "UI_SeasonBag_Power"
+  },
+  UI_SeasonBag_Sort = {
+    ContentEN = "Sort",
+    ContentFR = "Trier",
+    ContentJP = "整理",
+    ContentKR = "정리",
+    ContentTC = "整理",
+    TextMapContent = "整理",
+    TextMapId = "UI_SeasonBag_Sort"
+  },
+  UI_SeasonBag_Stash = {
+    ContentEN = "Stash",
+    ContentFR = "Coffre",
+    ContentJP = "倉庫",
+    ContentKR = "창고",
+    ContentTC = "倉庫",
+    TextMapContent = "仓库",
+    TextMapId = "UI_SeasonBag_Stash"
+  },
+  UI_SeasonBag_StashNoMore = {
+    ContentEN = "Stash locked",
+    ContentFR = "Le coffre n’est pas encore débloqué",
+    ContentJP = "倉庫はまだ解放されていません",
+    ContentKR = "창고 기능이 해제되지 않았습니다.",
+    ContentTC = "倉庫暫未解鎖",
+    TextMapContent = "仓库暂未解锁",
+    TextMapId = "UI_SeasonBag_StashNoMore"
+  },
+  UI_SeasonBag_Stash_Tab = {
+    ContentEN = "Stash{空格}",
+    ContentFR = "Coffre{空格}",
+    ContentJP = "倉庫",
+    ContentKR = "창고",
+    ContentTC = "倉庫",
+    TextMapContent = "仓库 ",
+    TextMapId = "UI_SeasonBag_Stash_Tab"
+  },
+  UI_SeasonBag_TabName_01 = {
+    ContentEN = "Transcendence Gear",
+    ContentFR = "Équipement transcendant",
+    ContentJP = "昇華装備",
+    ContentKR = "승화 장비",
+    ContentTC = "升華裝備",
+    TextMapContent = "升华装备",
+    TextMapId = "UI_SeasonBag_TabName_01"
+  },
+  UI_SeasonBag_TabName_02 = {
+    ContentEN = "Gear for Combat Partners",
+    ContentFR = "Équipement du Partenaire",
+    ContentJP = "戦友の昇華装備",
+    ContentKR = "협력 승화 장비",
+    ContentTC = "協戰升華裝備",
+    TextMapContent = "协战升华装备",
+    TextMapId = "UI_SeasonBag_TabName_02"
+  },
+  UI_SeasonBag_TabName_03 = {
+    ContentEN = "Socketables",
+    ContentFR = "Gemmes",
+    ContentJP = "装着アイテム",
+    ContentKR = "장착 아이템",
+    ContentTC = "鑲嵌物",
+    TextMapContent = "镶嵌物",
+    TextMapId = "UI_SeasonBag_TabName_03"
+  },
+  UI_SeasonBag_TabName_04 = {
+    ContentEN = "Consumables",
+    ContentFR = "Consommables",
+    ContentJP = "消耗品",
+    ContentKR = "소모품",
+    ContentTC = "消耗品",
+    TextMapContent = "消耗品",
+    TextMapId = "UI_SeasonBag_TabName_04"
+  },
+  UI_SeasonBag_Tab_CharAttr = {
+    ContentEN = "Character Stats",
+    ContentFR = "Stats du personnage",
+    ContentJP = "キャラクターステータス",
+    ContentKR = "캐릭터 속성",
+    ContentTC = "角色屬性",
+    TextMapContent = "角色属性",
+    TextMapId = "UI_SeasonBag_Tab_CharAttr"
+  },
+  UI_SeasonBag_Tab_EquipBuff = {
+    ContentEN = "Equipment Stats",
+    ContentFR = "Stats de l’équipement",
+    ContentJP = "装備ステータス",
+    ContentKR = "장비 속성",
+    ContentTC = "裝備屬性",
+    TextMapContent = "装备属性",
+    TextMapId = "UI_SeasonBag_Tab_EquipBuff"
+  },
+  UI_SeasonBag_Tab_EquipGroup01 = {
+    ContentEN = "Combat Partner 1",
+    ContentFR = "Partenaire de combat 1",
+    ContentJP = "戦友01",
+    ContentKR = "협력 동료 01",
+    ContentTC = "協戰同伴01",
+    TextMapContent = "协战同伴01",
+    TextMapId = "UI_SeasonBag_Tab_EquipGroup01"
+  },
+  UI_SeasonBag_Tab_EquipGroup02 = {
+    ContentEN = "Combat Partner 2",
+    ContentFR = "Partenaire de combat 2",
+    ContentJP = "戦友02",
+    ContentKR = "협력 동료 02",
+    ContentTC = "協戰同伴02",
+    TextMapContent = "协战同伴02",
+    TextMapId = "UI_SeasonBag_Tab_EquipGroup02"
+  },
+  UI_SeasonBag_TakeAll = {
+    ContentEN = "Retrieve All",
+    ContentFR = "Tout récupérer",
+    ContentJP = "すべて取り出す",
+    ContentKR = "모두 꺼내기",
+    ContentTC = "全部取出",
+    TextMapContent = "全部取出",
+    TextMapId = "UI_SeasonBag_TakeAll"
+  },
+  UI_SeasonBag_TempBagEmpty = {
+    ContentEN = "No items",
+    ContentFR = "Aucun objet",
+    ContentJP = "アイテムがありません",
+    ContentKR = "아이템이 없습니다.",
+    ContentTC = "暫無物品",
+    TextMapContent = "暂无物品",
+    TextMapId = "UI_SeasonBag_TempBagEmpty"
+  },
+  UI_SeasonBag_Temporary = {
+    ContentEN = "Temporary Inventory",
+    ContentFR = "Inventaire temporaire",
+    ContentJP = "臨時バックパック",
+    ContentKR = "임시 가방",
+    ContentTC = "臨時背包",
+    TextMapContent = "临时背包",
+    TextMapId = "UI_SeasonBag_Temporary"
+  },
+  UI_SeasonBag_Tip_BagFull = {
+    ContentEN = "Inventory full",
+    ContentFR = "Inventaire plein",
+    ContentJP = "バックパックがいっぱいです",
+    ContentKR = "가방 가득 참",
+    ContentTC = "背包已滿",
+    TextMapContent = "背包已满",
+    TextMapId = "UI_SeasonBag_Tip_BagFull"
+  },
+  UI_SeasonBag_Tip_Busy = {
+    ContentEN = "Processing your request. Please wait.",
+    ContentFR = "Action en cours, veuillez patienter",
+    ContentJP = "処理中です。しばらくお待ちください",
+    ContentKR = "작업을 처리 중입니다. 잠시만 기다려 주세요.",
+    ContentTC = "操作處理中，請稍候",
+    TextMapContent = "操作处理中，请稍候",
+    TextMapId = "UI_SeasonBag_Tip_Busy"
+  },
+  UI_SeasonBag_Tip_FavoriteProtected = {
+    ContentEN = "Action unavailable for favourited items",
+    ContentFR = "Objet en favori : action impossible",
+    ContentJP = "お気に入りに登録されているため、操作できません",
+    ContentKR = "즐겨찾기한 아이템은 작업할 수 없습니다.",
+    ContentTC = "已收藏，無法操作",
+    TextMapContent = "已收藏，无法操作",
+    TextMapId = "UI_SeasonBag_Tip_FavoriteProtected"
+  },
+  UI_SeasonBag_Tip_InvalidTarget = {
+    ContentEN = "Invalid target",
+    ContentFR = "Action impossible sur cette cible",
+    ContentJP = "この対象には操作できません",
+    ContentKR = "해당 대상에는 작업할 수 없습니다.",
+    ContentTC = "無法對該目標操作",
+    TextMapContent = "无法对该目标操作",
+    TextMapId = "UI_SeasonBag_Tip_InvalidTarget"
+  },
+  UI_SeasonBag_Tip_LimitReached = {
+    ContentEN = "Max Level Reached",
+    ContentFR = "Limite atteinte",
+    ContentJP = "上限に達しています",
+    ContentKR = "상한 도달",
+    ContentTC = "已達上限",
+    TextMapContent = "已达上限",
+    TextMapId = "UI_SeasonBag_Tip_LimitReached"
+  },
+  UI_SeasonBag_Tip_NotEnoughResource = {
+    ContentEN = "Insufficient materials",
+    ContentFR = "Matériaux insuffisants",
+    ContentJP = "素材不足",
+    ContentKR = "재료 부족",
+    ContentTC = "材料不足",
+    TextMapContent = "材料不足",
+    TextMapId = "UI_SeasonBag_Tip_NotEnoughResource"
+  },
+  UI_SeasonBag_Tip_StashFull = {
+    ContentEN = "Stash full",
+    ContentFR = "Coffre plein",
+    ContentJP = "倉庫がいっぱいです",
+    ContentKR = "창고 가득 참",
+    ContentTC = "倉庫已滿",
+    TextMapContent = "仓库已满",
+    TextMapId = "UI_SeasonBag_Tip_StashFull"
+  },
+  UI_SeasonBag_Tip_StashLocked = {
+    ContentEN = "Stash locked",
+    ContentFR = "Le coffre n’est pas encore débloqué",
+    ContentJP = "倉庫はまだ解放されていません",
+    ContentKR = "창고 기능이 해제되지 않았습니다.",
+    ContentTC = "倉庫暫未解鎖",
+    TextMapContent = "仓库暂未解锁",
+    TextMapId = "UI_SeasonBag_Tip_StashLocked"
+  },
+  UI_SeasonBag_UnlockStash = {
+    ContentEN = "Unlock Stash",
+    ContentFR = "Débloquer",
+    ContentJP = "倉庫を解放",
+    ContentKR = "창고 해제",
+    ContentTC = "解鎖倉庫",
+    TextMapContent = "解锁仓库",
+    TextMapId = "UI_SeasonBag_UnlockStash"
+  },
+  UI_SeasonBag_Withdraw = {
+    ContentEN = "Withdraw",
+    ContentFR = "Retirer",
+    ContentJP = "取り出す",
+    ContentKR = "꺼내기",
+    ContentTC = "取出",
+    TextMapContent = "取出",
+    TextMapId = "UI_SeasonBag_Withdraw"
+  },
+  UI_SeasonExpSource_Dungeon_Des = {
+    ContentEN = "Complete Journey Challenges to earn Transcendence EXP (the EXP shown is the base amount <H>before bonuses</>).",
+    ContentFR = "Terminez des défis de voyage pour obtenir de l’EXP de transcendance (la valeur indiquée correspond à l’EXP de base <H>sans bonus</>).",
+    ContentJP = "旅路に関連する挑戦をクリアすると、昇華経験値報酬を獲得できる（数値は<H>ボーナス適用前</>の基礎経験値）。",
+    ContentKR = "승화 경험치는 여정 관련 도전을 완료하면 보상으로 획득할 수 있습니다(표시된 수치는 <H>보너스가 적용되지 않은</> 기본 경험치).",
+    ContentTC = "完成旅程相關挑戰可獲取升華經驗獎勵（數值為<H>未受到加成</>的基礎經驗值）。",
+    TextMapContent = "完成旅程相关挑战可获取升华经验奖励（数值为<H>未受到加成</>的基础经验值）。",
+    TextMapId = "UI_SeasonExpSource_Dungeon_Des"
+  },
+  UI_SeasonExpSource_Dungeon_Title = {
+    ContentEN = "Source: Journey Challenges",
+    ContentFR = "Défis de voyage",
+    ContentJP = "旅路挑戦での獲得",
+    ContentKR = "여정 도전 획득처",
+    ContentTC = "旅程挑戰來源",
+    TextMapContent = "旅程挑战来源",
+    TextMapId = "UI_SeasonExpSource_Dungeon_Title"
+  },
+  UI_SeasonExpSource_Quest_Des = {
+    ContentEN = "Complete Journey Quests to earn Transcendence EXP.",
+    ContentFR = "Terminez des quêtes de voyage pour obtenir de l’EXP de transcendance.",
+    ContentJP = "旅路クエストをクリアすると、昇華経験値報酬を獲得できる。",
+    ContentKR = "여정 퀘스트를 완료하면 보상으로 승화 경험치를 획득합니다.",
+    ContentTC = "完成旅程任務可獲取升華經驗獎勵。",
+    TextMapContent = "完成旅程任务可获取升华经验奖励。",
+    TextMapId = "UI_SeasonExpSource_Quest_Des"
+  },
+  UI_SeasonExpSource_Quest_Title = {
+    ContentEN = "Source: Journey Quests",
+    ContentFR = "Quêtes de voyage",
+    ContentJP = "旅路クエストでの獲得",
+    ContentKR = "여정 퀘스트 획득처",
+    ContentTC = "旅程任務來源",
+    TextMapContent = "旅程任务来源",
+    TextMapId = "UI_SeasonExpSource_Quest_Title"
+  },
+  UI_SeasonQuest_Toast_BuffResourceLack = {
+    ContentEN = "Not enough materials to upgrade the buff",
+    ContentFR = "Matériaux insuffisants pour améliorer le bonus",
+    ContentJP = "素材が不足しているため、強化効果をレベルアップできません",
+    ContentKR = "재료가 부족해 버프를 레벨업할 수 없습니다.",
+    ContentTC = "素材不足，無法升級增益",
+    TextMapContent = "素材不足，无法升级增益",
+    TextMapId = "UI_SeasonQuest_Toast_BuffResourceLack"
+  },
+  UI_SeasonTalent_ActivateSuccess = {
+    ContentEN = "Node unlocked",
+    ContentFR = "Nœud débloqué",
+    ContentJP = "ノードを解放しました",
+    ContentKR = "노드 해제 완료",
+    ContentTC = "節點解鎖成功",
+    TextMapContent = "节点解锁成功",
+    TextMapId = "UI_SeasonTalent_ActivateSuccess"
+  },
+  UI_SeasonTalent_BonusEmpty = {
+    ContentEN = "No buffs unlocked yet",
+    ContentFR = "Aucun bonus débloqué",
+    ContentJP = "解放済みの強化効果がありません",
+    ContentKR = "해제된 버프 없음",
+    ContentTC = "暫無解鎖增益",
+    TextMapContent = "暂无解锁增益",
+    TextMapId = "UI_SeasonTalent_BonusEmpty"
+  },
+  UI_SeasonTalent_InBattle = {
+    ContentEN = "Talents cannot be changed during combat",
+    ContentFR = "Impossible de modifier les talents pendant un combat",
+    ContentJP = "戦闘中は天賦を変更できません",
+    ContentKR = "전투 중 특성 변경 불가",
+    ContentTC = "戰鬥中無法更改天賦",
+    TextMapContent = "战斗中无法更改天赋",
+    TextMapId = "UI_SeasonTalent_InBattle"
+  },
+  UI_SeasonTalent_Level = {
+    ContentEN = "Transcendence Level",
+    ContentFR = "Niveau de transcendance",
+    ContentJP = "昇華レベル",
+    ContentKR = "승화 레벨",
+    ContentTC = "升華等級",
+    TextMapContent = "升华等级",
+    TextMapId = "UI_SeasonTalent_Level"
+  },
+  UI_SeasonTalent_MaterialNotEnough = {
+    ContentEN = "Insufficient materials",
+    ContentFR = "Matériaux insuffisants",
+    ContentJP = "必要な素材が不足しています",
+    ContentKR = "필요 재료 부족",
+    ContentTC = "所需材料不足",
+    TextMapContent = "所需材料不足",
+    TextMapId = "UI_SeasonTalent_MaterialNotEnough"
+  },
+  UI_SeasonTalent_NodeType_Advanced = {
+    ContentEN = "High-Tier Nodes",
+    ContentFR = "Nœud avancé",
+    ContentJP = "上級ノード",
+    ContentKR = "고급 노드",
+    ContentTC = "高級節點",
+    TextMapContent = "高级节点",
+    TextMapId = "UI_SeasonTalent_NodeType_Advanced"
+  },
+  UI_SeasonTalent_NodeType_Low = {
+    ContentEN = "Low-Tier Nodes",
+    ContentFR = "Nœud mineur",
+    ContentJP = "下級ノード",
+    ContentKR = "초급 노드",
+    ContentTC = "低級節點",
+    TextMapContent = "低级节点",
+    TextMapId = "UI_SeasonTalent_NodeType_Low"
+  },
+  UI_SeasonTalent_NodeType_Middle = {
+    ContentEN = "Mid-Tier Nodes",
+    ContentFR = "Nœud intermédiaire",
+    ContentJP = "中級ノード",
+    ContentKR = "중급 노드",
+    ContentTC = "中級節點",
+    TextMapContent = "中级节点",
+    TextMapId = "UI_SeasonTalent_NodeType_Middle"
+  },
+  UI_SeasonTalent_NodeType_Normal = {
+    ContentEN = "Standard Nodes",
+    ContentFR = "Nœud standard",
+    ContentJP = "通常ノード",
+    ContentKR = "일반 노드",
+    ContentTC = "普通節點",
+    TextMapContent = "普通节点",
+    TextMapId = "UI_SeasonTalent_NodeType_Normal"
+  },
+  UI_SeasonTalent_NodeUpdateResource = {
+    ContentEN = "Materials Required",
+    ContentFR = "Matériaux requis",
+    ContentJP = "消費素材",
+    ContentKR = "소모 재료",
+    ContentTC = "消耗材料",
+    TextMapContent = "消耗材料",
+    TextMapId = "UI_SeasonTalent_NodeUpdateResource"
+  },
+  UI_SeasonTalent_PreNodeLocked = {
+    ContentEN = "Prerequisite node locked",
+    ContentFR = "Nœud prérequis non débloqué",
+    ContentJP = "前提ノードが未解放です",
+    ContentKR = "선행 노드가 해제되지 않았습니다.",
+    ContentTC = "前置節點未解鎖",
+    TextMapContent = "前置节点未解锁",
+    TextMapId = "UI_SeasonTalent_PreNodeLocked"
+  },
+  UI_SeasonTalent_PreStageIncomplete = {
+    ContentEN = "Unlocks once all talent nodes in the previous stage are unlocked",
+    ContentFR = "Débloquez tous les nœuds de la phase précédente",
+    ContentJP = "前の段階のすべての天賦ノードを解放すると解放される",
+    ContentKR = "이전 단계의 모든 특성 노드를 해제한 후 해제됩니다.",
+    ContentTC = "解鎖上一階段所有天賦節點後解鎖",
+    TextMapContent = "解锁上一阶段所有天赋节点后解锁",
+    TextMapId = "UI_SeasonTalent_PreStageIncomplete"
+  },
+  UI_SeasonTalent_RequestBusy = {
+    ContentEN = "Processing your request. Please wait.",
+    ContentFR = "Opération en cours, veuillez patienter",
+    ContentJP = "処理中です。しばらくお待ちください",
+    ContentKR = "작업을 처리 중입니다. 잠시만 기다려 주세요.",
+    ContentTC = "操作處理中，請稍候",
+    TextMapContent = "操作处理中，请稍候",
+    TextMapId = "UI_SeasonTalent_RequestBusy"
+  },
+  UI_SeasonTalent_RequestTimeout = {
+    ContentEN = "We're confirming the outcome of your request. Please check back later.",
+    ContentFR = "Confirmation du résultat en cours. Veuillez vérifier plus tard",
+    ContentJP = "処理結果を確認中です。しばらくしてからご確認ください",
+    ContentKR = "작업 결과를 확인 중입니다. 잠시 후 다시 확인해 주세요.",
+    ContentTC = "操作結果確認中，請稍後查看",
+    TextMapContent = "操作结果确认中，请稍后查看",
+    TextMapId = "UI_SeasonTalent_RequestTimeout"
+  },
+  UI_SeasonTalent_StageLocked = {
+    ContentEN = "Unlocks once all talent nodes in the previous stage are unlocked",
+    ContentFR = "Débloquez tous les nœuds de la phase précédente",
+    ContentJP = "前の段階のすべての天賦ノードを解放すると解放される",
+    ContentKR = "이전 단계의 모든 특성 노드를 해제한 후 해제됩니다.",
+    ContentTC = "解鎖上一階段所有天賦節點後解鎖",
+    TextMapContent = "解锁上一阶段所有天赋节点后解锁",
+    TextMapId = "UI_SeasonTalent_StageLocked"
+  },
+  UI_SeasonTalent_Title = {
+    ContentEN = "Transcendence Talents",
+    ContentFR = "Talents de transcendance",
+    ContentJP = "昇華天賦",
+    ContentKR = "승화 특성",
+    ContentTC = "升華天賦",
+    TextMapContent = "升华天赋",
+    TextMapId = "UI_SeasonTalent_Title"
+  },
+  UI_SeasonTalent_UnlockWhenActivated = {
+    ContentEN = "Unlock to activate",
+    ContentFR = "S’active une fois débloqué",
+    ContentJP = "解放すると有効になる",
+    ContentKR = "해제 후 적용",
+    ContentTC = "解鎖後生效",
+    TextMapContent = "解锁后生效",
+    TextMapId = "UI_SeasonTalent_UnlockWhenActivated"
+  },
+  UI_SeasonTalent_UnlockWhenActivatedAndGrow = {
+    ContentEN = "Unlock to activate. Scales with node level.",
+    ContentFR = "S’active une fois débloqué et se renforce avec le niveau du nœud",
+    ContentJP = "解放すると有効になり、ノードのレベルに応じて効果が上昇する",
+    ContentKR = "해제 후 적용되며 노드 레벨에 따라 성장",
+    ContentTC = "解鎖後生效並隨節點等級增長",
+    TextMapContent = "解锁后生效并随节点等级增长",
+    TextMapId = "UI_SeasonTalent_UnlockWhenActivatedAndGrow"
+  },
+  UI_SeasonTalent_UnlockWhenLv1 = {
+    ContentEN = "Unlock to activate",
+    ContentFR = "S’active une fois débloqué",
+    ContentJP = "解放すると有効になる",
+    ContentKR = "해제 후 적용",
+    ContentTC = "解鎖後生效",
+    TextMapContent = "解锁后生效",
+    TextMapId = "UI_SeasonTalent_UnlockWhenLv1"
+  },
+  UI_SeasonTalent_UnlockWhenLv15 = {
+    ContentEN = "Upgrade the node to Lv. 15 to activate",
+    ContentFR = "S’active lorsque le nœud atteint le Niv. 15",
+    ContentJP = "ノードをLv.15にすると有効になる",
+    ContentKR = "노드 Lv.15 레벨업 후 적용",
+    ContentTC = "節點升級Lv.15後生效",
+    TextMapContent = "节点升级Lv.15后生效",
+    TextMapId = "UI_SeasonTalent_UnlockWhenLv15"
+  },
+  UI_SeasonTalent_UnlockWhenLv25 = {
+    ContentEN = "Upgrade the node to Lv. 25 to activate",
+    ContentFR = "S’active lorsque le nœud atteint le Niv. 25",
+    ContentJP = "ノードをLv.25にすると有効になる",
+    ContentKR = "노드 Lv.25 레벨업 후 적용",
+    ContentTC = "節點升級Lv.25後生效",
+    TextMapContent = "节点升级Lv.25后生效",
+    TextMapId = "UI_SeasonTalent_UnlockWhenLv25"
+  },
+  UI_SeasonTalent_UnlockWhenLv30 = {
+    ContentEN = "Upgrade the node to Lv. 30 to activate",
+    ContentFR = "S’active lorsque le nœud atteint le Niv. 30",
+    ContentJP = "ノードをLv.30にすると有効になる",
+    ContentKR = "노드 Lv.30 레벨업 후 적용",
+    ContentTC = "節點升級Lv.30後生效",
+    TextMapContent = "节点升级Lv.30后生效",
+    TextMapId = "UI_SeasonTalent_UnlockWhenLv30"
+  },
+  UI_SeasonTalent_UpgradeSuccess = {
+    ContentEN = "Node upgraded",
+    ContentFR = "Nœud amélioré",
+    ContentJP = "ノードをレベルアップしました",
+    ContentKR = "노드 레벨업 완료",
+    ContentTC = "節點升級成功",
+    TextMapContent = "节点升级成功",
+    TextMapId = "UI_SeasonTalent_UpgradeSuccess"
+  },
+  UI_SeasonTopLevel_ExpSource_NestBoss = {
+    ContentEN = "Nocturnal Labyrinth",
+    ContentFR = "Faille cauchemardesque",
+    ContentJP = "悪夢の迷境",
+    ContentKR = "악몽의 아공간",
+    ContentTC = "夢魘迷境",
+    TextMapContent = "梦魇迷境",
+    TextMapId = "UI_SeasonTopLevel_ExpSource_NestBoss"
+  },
+  UI_SeasonTopLevel_ExpSource_ResourceAbyss = {
+    ContentEN = "Helix Labyrinth – Realm of Plenty",
+    ContentFR = "Faille en spirale – Faille d’abondance",
+    ContentJP = "螺旋の迷境-豊穣の迷境",
+    ContentKR = "나선의 아공간-풍요의 아공간",
+    ContentTC = "螺旋迷境-豐饒的迷境",
+    TextMapContent = "螺旋迷境-丰饶的迷境",
+    TextMapId = "UI_SeasonTopLevel_ExpSource_ResourceAbyss"
+  },
+  UI_SeasonTopLevel_ExpSource_TopAbyss = {
+    ContentEN = "Helix Labyrinth – Realm of Glory",
+    ContentFR = "Faille en spirale – Faille de gloire",
+    ContentJP = "螺旋の迷境-栄光の迷境",
+    ContentKR = "나선의 아공간-영광의 아공간",
+    ContentTC = "螺旋迷境-榮耀的迷境",
+    TextMapContent = "螺旋迷境-荣耀的迷境",
+    TextMapId = "UI_SeasonTopLevel_ExpSource_TopAbyss"
+  },
+  UI_Season_Bag_Title = {
+    ContentEN = "Inventory",
+    ContentFR = "Inventaire",
+    ContentJP = "バックパック",
+    ContentKR = "가방",
+    ContentTC = "背包",
+    TextMapContent = "背包",
+    TextMapId = "UI_Season_Bag_Title"
+  },
+  UI_Season_Depute_Title = {
+    ContentEN = "Commissions",
+    ContentFR = "Missions",
+    ContentJP = "依頼",
+    ContentKR = "의뢰",
+    ContentTC = "委託",
+    TextMapContent = "委托",
+    TextMapId = "UI_Season_Depute_Title"
+  },
+  UI_Season_Main_Phase = {
+    ContentEN = "Stage %s",
+    ContentFR = "Phase %s",
+    ContentJP = "第%s段階",
+    ContentKR = "제%s단계",
+    ContentTC = "第%s階段",
+    TextMapContent = "第%s阶段",
+    TextMapId = "UI_Season_Main_Phase"
+  },
+  UI_Season_Talent_Title = {
+    ContentEN = "Transcendence Talents",
+    ContentFR = "Talents de transcendance",
+    ContentJP = "天賦を昇華",
+    ContentKR = "승화 특성",
+    ContentTC = "升華天賦",
+    TextMapContent = "升华天赋",
+    TextMapId = "UI_Season_Talent_Title"
+  },
   UI_SecPwd_ConfirmSetButton = {
     ContentEN = "Enable",
     ContentFR = "Activer",
@@ -263792,6 +274948,15 @@ Add First:
     TextMapContent = "易水涤尘，白浪静心。",
     TextMapId = "UI_Skin_Des_240101"
   },
+  UI_Skin_Des_240102 = {
+    ContentEN = "A moonlit glance, a thousand hearts enchanted.",
+    ContentFR = "À la lueur de la lune, un seul regard en arrière suffit à faire chavirer les cœurs.",
+    ContentJP = "月明かりの下で振り返れば、誰もが心を奪われる。",
+    ContentKR = "달빛 아래 스치는 눈길 하나로 모두의 마음을 빼앗네.",
+    ContentTC = "月下回眸，傾心傾城。",
+    TextMapContent = "月下回眸，倾心倾城。",
+    TextMapId = "UI_Skin_Des_240102"
+  },
   UI_Skin_Des_3101 = {
     ContentEN = "Gunpowder warmth clings to the matte uniform — driven on by the pulse of fervent blood.",
     ContentFR = "La chaleur de la poudre persiste sur l’uniforme mat — attisée par le rythme d’un sang trop ardent.",
@@ -263827,6 +274992,15 @@ Add First:
     ContentTC = "月華作幕，魅影為妝。",
     TextMapContent = "月华作幕，魅影为妆。",
     TextMapId = "UI_Skin_Des_310201"
+  },
+  UI_Skin_Des_310202 = {
+    ContentEN = "A moonlit glance, a thousand hearts enchanted.",
+    ContentFR = "À la lueur de la lune, un seul regard en arrière suffit à faire chavirer les cœurs.",
+    ContentJP = "月明かりの下で振り返る、その美しさに心を奪われる。",
+    ContentKR = "달빛 아래 스치는 눈길 하나로 모두의 마음을 빼앗네.",
+    ContentTC = "月下回眸，傾心傾城。",
+    TextMapContent = "月下回眸，倾心倾城。",
+    TextMapId = "UI_Skin_Des_310202"
   },
   UI_Skin_Des_3103 = {
     ContentEN = "Burning threads of red and white bind a madman's reveries — and stitch together a boy's innocent dream.",
@@ -263881,6 +275055,15 @@ Add First:
     ContentTC = "月華作幕，魅影為妝。",
     TextMapContent = "月华作幕，魅影为妆。",
     TextMapId = "UI_Skin_Des_320201"
+  },
+  UI_Skin_Des_320301 = {
+    ContentEN = "Let's turn the whole world into one delicious yet dangerous fairy tale!",
+    ContentFR = "Transformons le monde en un conte de fées aussi doux que dangereux.",
+    ContentJP = "世界を、甘く危険な童話に仕立て上げましょう。",
+    ContentKR = "세상을 달콤하고도 위험한 동화 한 편으로 빚어 보자.",
+    ContentTC = "把世界，揉成一段甜美而危險的童話吧。",
+    TextMapContent = "把世界，揉成一段甜美而危险的童话吧。",
+    TextMapId = "UI_Skin_Des_320301"
   },
   UI_Skin_Des_3301 = {
     ContentEN = "A multipurpose helmet forged from a pot — sturdy armour for a scavenger girl.",
@@ -264230,7 +275413,7 @@ Add First:
   },
   UI_Skin_Name_150101 = {
     ContentEN = "Treats Galore: Lisbell",
-    ContentFR = "Sucreries à foison : Lisbell",
+    ContentFR = "Sucreries à foison — Lisbell",
     ContentJP = "お菓子の家・リズベル",
     ContentKR = "캔디 풀하우스·리사벨",
     ContentTC = "糖霜滿屋·莉茲貝爾",
@@ -264390,6 +275573,15 @@ Add First:
     TextMapContent = "素浪濯心",
     TextMapId = "UI_Skin_Name_240101"
   },
+  UI_Skin_Name_240102 = {
+    ContentEN = "Lunar Allure",
+    ContentFR = "Floraison lunaire",
+    ContentJP = "月華爛漫",
+    ContentKR = "달빛 어린 밤",
+    ContentTC = "月華夭夭",
+    TextMapContent = "月华夭夭",
+    TextMapId = "UI_Skin_Name_240102"
+  },
   UI_Skin_Name_3101 = {
     ContentEN = "Lynn's Accessory",
     ContentFR = "Tenue de Lynn",
@@ -264401,7 +275593,7 @@ Add First:
   },
   UI_Skin_Name_310101 = {
     ContentEN = "Seven-Day Covenant: Lynn",
-    ContentFR = "Sept jours d’alliance : Lynn",
+    ContentFR = "Sept jours d’alliance — Lynn",
     ContentJP = "セブンデイズ・コヴェナント・リーン",
     ContentKR = "거룩한 7일의 약속·린",
     ContentTC = "七日聖約·琳恩",
@@ -264425,6 +275617,15 @@ Add First:
     ContentTC = "惑夜伶人·希爾妲",
     TextMapContent = "惑夜伶人·希尔妲",
     TextMapId = "UI_Skin_Name_310201"
+  },
+  UI_Skin_Name_310202 = {
+    ContentEN = "Lunar Allure",
+    ContentFR = "Floraison lunaire",
+    ContentJP = "月華爛漫",
+    ContentKR = "달빛 어린 밤",
+    ContentTC = "月華夭夭",
+    TextMapContent = "月华夭夭",
+    TextMapId = "UI_Skin_Name_310202"
   },
   UI_Skin_Name_3103 = {
     ContentEN = "Yale and Oliver's Accessory",
@@ -264479,6 +275680,15 @@ Add First:
     ContentTC = "惑夜伶人·卡蜜拉",
     TextMapContent = "惑夜伶人·卡米拉",
     TextMapId = "UI_Skin_Name_320201"
+  },
+  UI_Skin_Name_320301 = {
+    ContentEN = "Darling Disaster",
+    ContentFR = "Ange espiègle",
+    ContentJP = "いたずら天使",
+    ContentKR = "짓궂은 천사",
+    ContentTC = "惡作劇天使",
+    TextMapContent = "恶作剧天使",
+    TextMapId = "UI_Skin_Name_320301"
   },
   UI_Skin_Name_3301 = {
     ContentEN = "Margie's Accessory",
@@ -264590,7 +275800,7 @@ Add First:
   },
   UI_Skin_Name_510102 = {
     ContentEN = "Treats Galore: Truffle and Filbert",
-    ContentFR = "Sucreries à foison : Truffle et Filbert",
+    ContentFR = "Sucreries à foison — Truffle et Filbert",
     ContentJP = "お菓子の家・トリュフ&ヘーゼルナッツ",
     ContentKR = "캔디 풀하우스·트러플과 헤이즐넛",
     ContentTC = "糖霜滿屋·松露與榛子",
@@ -267444,12 +278654,12 @@ On Hard difficulty, completing scoring also grants <H>bonus</> Coins based on th
     TextMapId = "UI_TELEPORTPOINT_NAME_EXTERMINATE"
   },
   UI_TELEPORTPOINT_NAME_EXTERMINATE_1 = {
-    ContentEN = "Avian Spirit Echo: Termination (Hall of Ephemerality)",
-    ContentFR = "Écho de l’Oiseau onirique : Extermination (Pavillon de l’Éphémère)",
-    ContentJP = "霊鳥の残響・駆逐（枯栄閣）",
-    ContentKR = "영혼의 새의 메아리·퇴치 (고영각)",
-    ContentTC = "靈鳥回聲·驅逐（枯榮閣）",
-    TextMapContent = "灵鸟回声·驱逐（枯荣阁）",
+    ContentEN = "Avian Spirit Echo: Expulsion (Hall of Ephemerality)",
+    ContentFR = "Écho de l’Oiseau onirique : Expulsion (Pavillon de l’Éphémère)",
+    ContentJP = "霊鳥の残響・退治（枯栄閣）",
+    ContentKR = "영혼의 새의 메아리·격퇴 (고영각)",
+    ContentTC = "靈鳥回聲·驅離（枯榮閣）",
+    TextMapContent = "灵鸟回声·驱离（枯荣阁）",
     TextMapId = "UI_TELEPORTPOINT_NAME_EXTERMINATE_1"
   },
   UI_TELEPORTPOINT_NAME_EXTERMINATE_2 = {
@@ -267671,12 +278881,23 @@ Shoot the objects to earn points
  (Watch out! Do not hit the red ones!)]],
     ContentFR = [[
 Tirez sur les cibles pour marquer des points.
- (Attention : ne touchez pas les cibles rouges !)]],
+(Attention : ne touchez pas les cibles rouges !)]],
     ContentJP = "遠隔攻撃で仕掛けを破壊してポイントを獲得、赤いギミックに当たらないよう注意",
     ContentKR = "원거리 공격으로 장치를 파괴하면 포인트를 획득합니다.\n빨간색 장치가 맞지 않게 주의하세요.",
     ContentTC = "遠程攻擊破壞機關獲得積分，注意不要擊中紅色機關",
     TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
     TextMapId = "UI_TEMPLE_80401"
+  },
+  UI_TEMPLE_8040101 = {
+    ContentEN = "Destroy the devices with Ranged Attacks to earn points. Watch out! Don't hit the red ones!",
+    ContentFR = [[
+Tirer sur les cibles pour marquer des points.
+(Attention : ne touchez pas les cibles rouges !)]],
+    ContentJP = "遠隔攻撃で仕掛けを破壊してスコアを獲得、赤いギミックに当たらないよう注意",
+    ContentKR = "원거리 공격으로 장치를 파괴하면 포인트를 획득합니다. 빨간색 장치가 맞지 않게 주의하세요.",
+    ContentTC = "遠程攻擊破壞機關獲得積分，注意不要擊中紅色機關",
+    TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
+    TextMapId = "UI_TEMPLE_8040101"
   },
   UI_TEMPLE_80402 = {
     ContentEN = [[
@@ -267684,12 +278905,23 @@ Shoot the objects to earn points
  (Watch out! Do not hit the red ones!)]],
     ContentFR = [[
 Tirez sur les cibles pour marquer des points.
- (Attention : ne touchez pas les cibles rouges !)]],
+(Attention : ne touchez pas les cibles rouges !)]],
     ContentJP = "遠隔攻撃で仕掛けを破壊してポイントを獲得、赤いギミックに当たらないよう注意",
     ContentKR = "원거리 공격으로 장치를 파괴하면 포인트를 획득합니다.\n 빨간색 장치가 맞지 않게 주의하세요.",
     ContentTC = "遠程攻擊破壞機關獲得積分，注意不要擊中紅色機關",
     TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
     TextMapId = "UI_TEMPLE_80402"
+  },
+  UI_TEMPLE_8040201 = {
+    ContentEN = "Destroy the devices with Ranged Attacks to earn points. Watch out! Don't hit the red ones!",
+    ContentFR = [[
+Tirer sur les cibles pour marquer des points.
+(Attention : ne touchez pas les cibles rouges !)]],
+    ContentJP = "遠隔攻撃で仕掛けを破壊してスコアを獲得、赤いギミックに当たらないよう注意",
+    ContentKR = "원거리 공격으로 장치를 파괴하면 포인트를 획득합니다. 빨간색 장치가 맞지 않게 주의하세요.",
+    ContentTC = "遠程攻擊破壞機關獲得積分，注意不要擊中紅色機關",
+    TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
+    TextMapId = "UI_TEMPLE_8040201"
   },
   UI_TEMPLE_80403 = {
     ContentEN = [[
@@ -267704,6 +278936,17 @@ Tirer sur les cibles pour marquer des points.
     TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
     TextMapId = "UI_TEMPLE_80403"
   },
+  UI_TEMPLE_8040301 = {
+    ContentEN = "Destroy the devices with Ranged Attacks to earn points. Watch out! Don't hit the red ones!",
+    ContentFR = [[
+Tirer sur les cibles pour marquer des points.
+(Attention : ne touchez pas les cibles rouges !)]],
+    ContentJP = "遠隔攻撃で仕掛けを破壊してスコアを獲得、赤いギミックに当たらないよう注意",
+    ContentKR = "원거리 공격으로 장치를 파괴하면 포인트를 획득합니다. 빨간색 장치가 맞지 않게 주의하세요.",
+    ContentTC = "遠程攻擊破壞機關獲得積分，注意不要擊中紅色機關",
+    TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
+    TextMapId = "UI_TEMPLE_8040301"
+  },
   UI_TEMPLE_80404 = {
     ContentEN = [[
 Shoot the objects to earn points
@@ -267716,6 +278959,17 @@ Tirer sur les cibles pour marquer des points.
     ContentTC = "遠程攻擊破壞機關獲得積分，注意不要擊中紅色機關",
     TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
     TextMapId = "UI_TEMPLE_80404"
+  },
+  UI_TEMPLE_8040401 = {
+    ContentEN = "Destroy the devices with Ranged Attacks to earn points. Watch out! Don't hit the red ones!",
+    ContentFR = [[
+Tirer sur les cibles pour marquer des points.
+(Attention : ne touchez pas les cibles rouges !)]],
+    ContentJP = "遠隔攻撃で仕掛けを破壊してスコアを獲得、赤いギミックに当たらないよう注意",
+    ContentKR = "원거리 공격으로 장치를 파괴하면 포인트를 획득합니다. 빨간색 장치가 맞지 않게 주의하세요.",
+    ContentTC = "遠程攻擊破壞機關獲得積分，注意不要擊中紅色機關",
+    TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关",
+    TextMapId = "UI_TEMPLE_8040401"
   },
   UI_TEMPLE_80501 = {
     ContentEN = "Defeat all enemies within the time limit",
@@ -267825,6 +279079,15 @@ Step on the correct tiles
     TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_80801"
   },
+  UI_TEMPLE_8080101 = {
+    ContentEN = "Use marble bombs to defeat enemies and earn points",
+    ContentFR = "Utiliser les bombes-billes pour éliminer les ennemis et gagner des points",
+    ContentJP = "「ボム弾」で敵を倒すとスコアを獲得する",
+    ContentKR = "구슬 폭탄으로 적을 처치해 점수 획득하기",
+    ContentTC = "使用彈珠炸彈消滅敵人獲得積分",
+    TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8080101"
+  },
   UI_TEMPLE_80802 = {
     ContentEN = "Use marble bombs to defeat enemies and earn points",
     ContentFR = "Utiliser les bombes-billes pour éliminer les ennemis et gagner des points",
@@ -267833,6 +279096,15 @@ Step on the correct tiles
     ContentTC = "使用彈珠炸彈消滅敵人獲得積分",
     TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_80802"
+  },
+  UI_TEMPLE_8080201 = {
+    ContentEN = "Use marble bombs to defeat enemies and earn points",
+    ContentFR = "Utiliser les bombes-billes pour éliminer les ennemis et gagner des points",
+    ContentJP = "「ボム弾」で敵を倒すとスコアを獲得する",
+    ContentKR = "구슬 폭탄으로 적을 처치해 점수 획득하기",
+    ContentTC = "使用彈珠炸彈消滅敵人獲得積分",
+    TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8080201"
   },
   UI_TEMPLE_80803 = {
     ContentEN = "Use marble bombs to defeat enemies and earn points",
@@ -267843,6 +279115,15 @@ Step on the correct tiles
     TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_80803"
   },
+  UI_TEMPLE_8080301 = {
+    ContentEN = "Use marble bombs to defeat enemies and earn points",
+    ContentFR = "Utiliser les bombes-billes pour éliminer les ennemis et gagner des points",
+    ContentJP = "「ボム弾」で敵を倒すとスコアを獲得する",
+    ContentKR = "구슬 폭탄으로 적을 처치해 점수 획득하기",
+    ContentTC = "使用彈珠炸彈消滅敵人獲得積分",
+    TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8080301"
+  },
   UI_TEMPLE_80804 = {
     ContentEN = "Use marble bombs to defeat enemies and earn points",
     ContentFR = "Utiliser les bombes-billes pour éliminer les ennemis et gagner des points",
@@ -267851,6 +279132,15 @@ Step on the correct tiles
     ContentTC = "使用彈珠炸彈消滅敵人獲得積分",
     TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_80804"
+  },
+  UI_TEMPLE_8080401 = {
+    ContentEN = "Use marble bombs to defeat enemies and earn points",
+    ContentFR = "Utiliser les bombes-billes pour éliminer les ennemis et gagner des points",
+    ContentJP = "「ボム弾」で敵を倒すとスコアを獲得する",
+    ContentKR = "구슬 폭탄으로 적을 처치해 점수 획득하기",
+    ContentTC = "使用彈珠炸彈消滅敵人獲得積分",
+    TextMapContent = "使用弹珠炸弹消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8080401"
   },
   UI_TEMPLE_80901 = {
     ContentEN = "Earn Points by hitting active enemies with any ranged weapon.",
@@ -267951,6 +279241,15 @@ Step on the correct tiles
     TextMapContent = "消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_81201"
   },
+  UI_TEMPLE_8120101 = {
+    ContentEN = "Defeat enemies to earn points",
+    ContentFR = "Vaincre les ennemis pour gagner des points",
+    ContentJP = "敵を倒すとポイントを獲得する",
+    ContentKR = "적을 처치해 점수 획득하기",
+    ContentTC = "消滅敵人獲得積分",
+    TextMapContent = "消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8120101"
+  },
   UI_TEMPLE_81202 = {
     ContentEN = "Defeat enemies to earn points",
     ContentFR = "Vaincre les ennemis pour gagner des points",
@@ -267959,6 +279258,15 @@ Step on the correct tiles
     ContentTC = "消滅敵人獲得積分",
     TextMapContent = "消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_81202"
+  },
+  UI_TEMPLE_8120201 = {
+    ContentEN = "Defeat enemies to earn points",
+    ContentFR = "Vaincre les ennemis pour gagner des points",
+    ContentJP = "敵を倒すとポイントを獲得する",
+    ContentKR = "적을 처치해 점수 획득하기",
+    ContentTC = "消滅敵人獲得積分",
+    TextMapContent = "消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8120201"
   },
   UI_TEMPLE_81203 = {
     ContentEN = "Defeat enemies to earn points",
@@ -267969,6 +279277,15 @@ Step on the correct tiles
     TextMapContent = "消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_81203"
   },
+  UI_TEMPLE_8120301 = {
+    ContentEN = "Defeat enemies to earn points",
+    ContentFR = "Vaincre les ennemis pour gagner des points",
+    ContentJP = "敵を倒すとポイントを獲得する",
+    ContentKR = "적을 처치해 점수 획득하기",
+    ContentTC = "消滅敵人獲得積分",
+    TextMapContent = "消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8120301"
+  },
   UI_TEMPLE_81204 = {
     ContentEN = "Defeat enemies to earn points",
     ContentFR = "Vaincre les ennemis pour gagner des points",
@@ -267977,6 +279294,15 @@ Step on the correct tiles
     ContentTC = "消滅敵人獲得積分",
     TextMapContent = "消灭敌人获得积分",
     TextMapId = "UI_TEMPLE_81204"
+  },
+  UI_TEMPLE_8120401 = {
+    ContentEN = "Defeat enemies to earn points",
+    ContentFR = "Vaincre les ennemis pour gagner des points",
+    ContentJP = "敵を倒すとポイントを獲得する",
+    ContentKR = "적을 처치해 점수 획득하기",
+    ContentTC = "消滅敵人獲得積分",
+    TextMapContent = "消灭敌人获得积分",
+    TextMapId = "UI_TEMPLE_8120401"
   },
   UI_TEMPLE_81301 = {
     ContentEN = "Earn points by collecting crystals within the time limit.",
@@ -268273,12 +279599,21 @@ Step on the correct tiles
   },
   UI_TEMPLE_DES_80401 = {
     ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher)",
-    ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles, à l’exception des lance-grenades.",
+    ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles (hors lance-grenades).",
     ContentJP = "ランチャー以外の弾丸系遠隔武器で挑戦することをおすすめします",
     ContentKR = "탄환을 사용하는 원거리 무기 사용을 추천합니다. (핸드 캐논 불포함)",
     ContentTC = "推薦使用發射子彈的非榴炮類遠端武器",
     TextMapContent = "推荐使用发射子弹的非榴炮类远程武器",
     TextMapId = "UI_TEMPLE_DES_80401"
+  },
+  UI_TEMPLE_DES_8040101 = {
+    ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher)",
+    ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles (hors lance-grenades).",
+    ContentJP = "ランチャー以外の、弾丸を発射する遠隔武器の使用を推奨",
+    ContentKR = "탄환을 사용하는 원거리 무기 사용을 추천합니다. (핸드 캐논 불포함)",
+    ContentTC = "推薦使用發射子彈的非榴炮類遠端武器",
+    TextMapContent = "推荐使用发射子弹的非榴炮类远程武器",
+    TextMapId = "UI_TEMPLE_DES_8040101"
   },
   UI_TEMPLE_DES_80402 = {
     ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher). Stand in the right spot to break the mechanism more efficiently",
@@ -268289,6 +279624,15 @@ Step on the correct tiles
     TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，站在特定位置可以更轻松地破坏机关",
     TextMapId = "UI_TEMPLE_DES_80402"
   },
+  UI_TEMPLE_DES_8040201 = {
+    ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher). Standing in the right spots can make it easier to destroy the devices.",
+    ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles (hors lance-grenades). Placez-vous au bon endroit pour détruire les mécanismes plus facilement.",
+    ContentJP = "ランチャー以外の、弾丸を発射する遠隔武器の使用を推奨。特定の位置に立つと、装置をより簡単に破壊できる",
+    ContentKR = "탄환을 사용하는 원거리 무기 사용을 추천합니다(핸드 캐논 불포함). 특정 위치에 서면 더 쉽게 장치를 파괴할 수 있습니다.",
+    ContentTC = "推薦使用發射子彈的非榴炮類遠端武器，站在特定位置可以更輕鬆地破壞機關",
+    TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，站在特定位置可以更轻松地破坏机关",
+    TextMapId = "UI_TEMPLE_DES_8040201"
+  },
   UI_TEMPLE_DES_80403 = {
     ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher). Watch the devices carefully and spot the pattern",
     ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles  (hors lance-grenades). Observez attentivement les variations des mécanismes.",
@@ -268298,6 +279642,15 @@ Step on the correct tiles
     TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化规律",
     TextMapId = "UI_TEMPLE_DES_80403"
   },
+  UI_TEMPLE_DES_8040301 = {
+    ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher). Watch for patterns in how the devices change.",
+    ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles (hors lance-grenades). Observez attentivement les variations des mécanismes.",
+    ContentJP = "ランチャー以外の、弾丸を発射する遠隔武器の使用を推奨。装置の変化の法則をよく観察しよう",
+    ContentKR = "탄환을 사용하는 원거리 무기 사용을 추천합니다(핸드 캐논 불포함). 장치의 변화 규칙을 관찰하세요.",
+    ContentTC = "推薦使用發射子彈的非榴炮類遠端武器，注意觀察機關的變化規律",
+    TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化规律",
+    TextMapId = "UI_TEMPLE_DES_8040301"
+  },
   UI_TEMPLE_DES_80404 = {
     ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher). Watch how the devices move and shift and spot the pattern",
     ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles (hors lance-grenades). Étudiez les changements et les déplacements des mécanismes.",
@@ -268306,6 +279659,15 @@ Step on the correct tiles
     ContentTC = "推薦使用發射子彈的非榴炮類遠端武器，注意觀察機關的變化與移動規律",
     TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化与移动规律",
     TextMapId = "UI_TEMPLE_DES_80404"
+  },
+  UI_TEMPLE_DES_8040401 = {
+    ContentEN = "Ranged weapons are recommended (excluding Grenade Launcher). Watch for patterns in how the devices change and move.",
+    ContentFR = "Il est recommandé d’utiliser des armes à distance tirant des projectiles (hors lance-grenades). Étudiez les changements et les déplacements des mécanismes.",
+    ContentJP = "ランチャー以外の、弾丸を発射する遠隔武器の使用を推奨。装置の変化と移動の法則をよく観察しよう",
+    ContentKR = "탄환을 사용하는 원거리 무기 사용을 추천합니다(핸드 캐논 불포함). 장치의 변화 규칙과 이동 규칙을 관찰하세요.",
+    ContentTC = "推薦使用發射子彈的非榴炮類遠端武器，注意觀察機關的變化與移動規律",
+    TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化与移动规律",
+    TextMapId = "UI_TEMPLE_DES_8040401"
   },
   UI_TEMPLE_DES_80501 = {
     ContentEN = "Stay on the move and look for the best angle to shoot",
@@ -268406,6 +279768,15 @@ Step on the correct tiles
     TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
     TextMapId = "UI_TEMPLE_DES_80801"
   },
+  UI_TEMPLE_DES_8080101 = {
+    ContentEN = "Keep enemies from reaching the endpoint. Each enemy that reaches it will lower your score.",
+    ContentFR = "Empêchez les ennemis d’atteindre l’objectif : chaque ennemi qui y parvient réduit votre score.",
+    ContentJP = "敵がゴールに近づくのを阻止しよう。敵がゴールに到達するとポイントが減少する",
+    ContentKR = "종착점에 다가오는 적을 저지하세요. 적이 도달하면 점수가 감소합니다.",
+    ContentTC = "阻止敵人接近終點，敵人到達終點時會降低積分",
+    TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
+    TextMapId = "UI_TEMPLE_DES_8080101"
+  },
   UI_TEMPLE_DES_80802 = {
     ContentEN = "Keep enemies from reaching the endpoint. Each enemy that reaches it will lower your score.",
     ContentFR = "Empêchez les ennemis d’atteindre l’objectif : chaque ennemi qui y parvient réduit votre score.",
@@ -268414,6 +279785,15 @@ Step on the correct tiles
     ContentTC = "阻止敵人接近終點，敵人到達終點時會降低積分",
     TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
     TextMapId = "UI_TEMPLE_DES_80802"
+  },
+  UI_TEMPLE_DES_8080201 = {
+    ContentEN = "Keep enemies from reaching the endpoint. Each enemy that reaches it will lower your score.",
+    ContentFR = "Empêchez les ennemis d’atteindre l’objectif : chaque ennemi qui y parvient réduit votre score.",
+    ContentJP = "敵がゴールに近づくのを阻止しよう。敵がゴールに到達するとポイントが減少する",
+    ContentKR = "종착점에 다가오는 적을 저지하세요. 적이 도달하면 점수가 감소합니다.",
+    ContentTC = "阻止敵人接近終點，敵人到達終點時會降低積分",
+    TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
+    TextMapId = "UI_TEMPLE_DES_8080201"
   },
   UI_TEMPLE_DES_80803 = {
     ContentEN = "Keep enemies from reaching the endpoint. Each enemy that reaches it will lower your score.",
@@ -268424,6 +279804,15 @@ Step on the correct tiles
     TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
     TextMapId = "UI_TEMPLE_DES_80803"
   },
+  UI_TEMPLE_DES_8080301 = {
+    ContentEN = "Keep enemies from reaching the endpoint. Each enemy that reaches it will lower your score.",
+    ContentFR = "Empêchez les ennemis d’atteindre l’objectif : chaque ennemi qui y parvient réduit votre score.",
+    ContentJP = "敵がゴールに近づくのを阻止しよう。敵がゴールに到達するとポイントが減少する",
+    ContentKR = "종착점에 다가오는 적을 저지하세요. 적이 도달하면 점수가 감소합니다.",
+    ContentTC = "阻止敵人接近終點，敵人到達終點時會降低積分",
+    TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
+    TextMapId = "UI_TEMPLE_DES_8080301"
+  },
   UI_TEMPLE_DES_80804 = {
     ContentEN = "Keep enemies from reaching the endpoint. Each enemy that reaches it will lower your score.",
     ContentFR = "Empêchez les ennemis d’atteindre l’objectif : chaque ennemi qui y parvient réduit votre score.",
@@ -268432,6 +279821,15 @@ Step on the correct tiles
     ContentTC = "阻止敵人接近終點，敵人到達終點時會降低積分",
     TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
     TextMapId = "UI_TEMPLE_DES_80804"
+  },
+  UI_TEMPLE_DES_8080401 = {
+    ContentEN = "Keep enemies from reaching the endpoint. Each enemy that reaches it will lower your score.",
+    ContentFR = "Empêchez les ennemis d’atteindre l’objectif : chaque ennemi qui y parvient réduit votre score.",
+    ContentJP = "敵がゴールに近づくのを阻止しよう。敵がゴールに到達するとポイントが減少する",
+    ContentKR = "종착점에 다가오는 적을 저지하세요. 적이 도달하면 점수가 감소합니다.",
+    ContentTC = "阻止敵人接近終點，敵人到達終點時會降低積分",
+    TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分",
+    TextMapId = "UI_TEMPLE_DES_8080401"
   },
   UI_TEMPLE_DES_80901 = {
     ContentEN = "Use the right weapon to score higher",
@@ -268514,6 +279912,15 @@ Step on the correct tiles
     TextMapContent = "被敌人击中会减少积分，尽量规避",
     TextMapId = "UI_TEMPLE_DES_81201"
   },
+  UI_TEMPLE_DES_8120101 = {
+    ContentEN = "Getting hit lowers your score — avoid damage",
+    ContentFR = "Être touché réduit votre score — évitez les coups autant que possible",
+    ContentJP = "敵の攻撃を受けるとポイントが減少するため、できるだけ避けよう",
+    ContentKR = "적에게 명중되면 포인트가 감소하므로 조심해서 회피하세요.",
+    ContentTC = "被敵人擊中會減少積分，儘量規避",
+    TextMapContent = "被敌人击中会减少积分，尽量规避",
+    TextMapId = "UI_TEMPLE_DES_8120101"
+  },
   UI_TEMPLE_DES_81202 = {
     ContentEN = "Getting hit lowers your score — avoid damage",
     ContentFR = "Être touché réduit votre score — évitez les coups autant que possible",
@@ -268522,6 +279929,15 @@ Step on the correct tiles
     ContentTC = "被敵人擊中會減少積分，盡量規避",
     TextMapContent = "被敌人击中会减少积分，尽量规避",
     TextMapId = "UI_TEMPLE_DES_81202"
+  },
+  UI_TEMPLE_DES_8120201 = {
+    ContentEN = "Getting hit lowers your score — avoid damage",
+    ContentFR = "Être touché réduit votre score — évitez les coups autant que possible",
+    ContentJP = "敵の攻撃を受けるとポイントが減少するため、できるだけ避けよう",
+    ContentKR = "적에게 명중되면 포인트가 감소하므로 조심해서 회피하세요.",
+    ContentTC = "被敵人擊中會減少積分，儘量規避",
+    TextMapContent = "被敌人击中会减少积分，尽量规避",
+    TextMapId = "UI_TEMPLE_DES_8120201"
   },
   UI_TEMPLE_DES_81203 = {
     ContentEN = "Getting hit lowers your score — avoid damage",
@@ -268532,6 +279948,15 @@ Step on the correct tiles
     TextMapContent = "被敌人击中会减少积分，尽量规避",
     TextMapId = "UI_TEMPLE_DES_81203"
   },
+  UI_TEMPLE_DES_8120301 = {
+    ContentEN = "Getting hit lowers your score — avoid damage",
+    ContentFR = "Être touché réduit votre score — évitez les coups autant que possible",
+    ContentJP = "敵の攻撃を受けるとポイントが減少するため、できるだけ避けよう",
+    ContentKR = "적에게 명중되면 포인트가 감소하므로 조심해서 회피하세요.",
+    ContentTC = "被敵人擊中會減少積分，儘量規避",
+    TextMapContent = "被敌人击中会减少积分，尽量规避",
+    TextMapId = "UI_TEMPLE_DES_8120301"
+  },
   UI_TEMPLE_DES_81204 = {
     ContentEN = "Getting hit lowers your score — avoid damage",
     ContentFR = "Être touché réduit votre score — évitez les coups autant que possible",
@@ -268540,6 +279965,15 @@ Step on the correct tiles
     ContentTC = "被敵人擊中會減少積分，盡量規避",
     TextMapContent = "被敌人击中会减少积分，尽量规避",
     TextMapId = "UI_TEMPLE_DES_81204"
+  },
+  UI_TEMPLE_DES_8120401 = {
+    ContentEN = "Getting hit lowers your score — avoid damage",
+    ContentFR = "Être touché réduit votre score — évitez les coups autant que possible",
+    ContentJP = "敵の攻撃を受けるとポイントが減少するため、できるだけ避けよう",
+    ContentKR = "적에게 명중되면 포인트가 감소하므로 조심해서 회피하세요.",
+    ContentTC = "被敵人擊中會減少積分，儘量規避",
+    TextMapContent = "被敌人击中会减少积分，尽量规避",
+    TextMapId = "UI_TEMPLE_DES_8120401"
   },
   UI_TEMPLE_DES_81301 = {
     ContentEN = "Stay out of enemies' sight. Press and hold to collect crystals.",
@@ -270684,6 +282118,42 @@ Don't let up until she reaches the finish!]],
     TextMapContent = "提示",
     TextMapId = "UI_Title_SaiqiBossWarning"
   },
+  UI_Title_SeasonBagAttribute = {
+    ContentEN = "Stats",
+    ContentFR = "Détails des stats",
+    ContentJP = "ステータス詳細",
+    ContentKR = "속성 상세",
+    ContentTC = "屬性詳情",
+    TextMapContent = "属性详情",
+    TextMapId = "UI_Title_SeasonBagAttribute"
+  },
+  UI_Title_SeasonBagPhantomAttribute = {
+    ContentEN = "Equipment Stats",
+    ContentFR = "Stats de l’équipement",
+    ContentJP = "装備ステータス",
+    ContentKR = "장비 속성",
+    ContentTC = "裝備屬性",
+    TextMapContent = "装备属性",
+    TextMapId = "UI_Title_SeasonBagPhantomAttribute"
+  },
+  UI_Title_SeasonExpSource = {
+    ContentEN = "EXP Source",
+    ContentFR = "Sources d’EXP",
+    ContentJP = "経験値の獲得方法",
+    ContentKR = "경험치 획득처",
+    ContentTC = "經驗來源",
+    TextMapContent = "经验来源",
+    TextMapId = "UI_Title_SeasonExpSource"
+  },
+  UI_Title_SeasonLevelBuff = {
+    ContentEN = "Buff Overview",
+    ContentFR = "Aperçu des bonus",
+    ContentJP = "強化効果一覧",
+    ContentKR = "버프 일람",
+    ContentTC = "增益一覽",
+    TextMapContent = "增益一览",
+    TextMapId = "UI_Title_SeasonLevelBuff"
+  },
   UI_Title_Third = {
     ContentEN = "This chapter takes place after Journey Across the Lands: Huaxu (Mistwharf – Veiled in Fragrant Haze and Where the Wind Rises).\nFor the full story, play the chapters above first. Select Confirm to begin this chapter now.",
     ContentFR = "Dans la chronologie, ce chapitre se déroule après les histoires des Chroniques du Monde — Chapitre de Huaxu « Port-des-Brumes – Voile parfumé » et « Là où se lève le vent, interroger l’Azur ».\nJouer d’abord aux chapitres ci-dessus vous offrira une meilleure continuité narrative.\nSélectionnez « Confirmer » pour commencer directement l’histoire de ce chapitre.",
@@ -271599,6 +283069,150 @@ About Zones
     TextMapContent = "完成前置难度后解锁",
     TextMapId = "UI_Unlock_Des_HardbossEvent"
   },
+  UI_Unlock_Des_NestBoss = {
+    ContentEN = "Unlocks Nocturnal Labyrinth after unlocking Challenge Ⅲ.",
+    ContentFR = "Débloquer la difficulté Extrême III pour accéder à la Faille cauchemardesque",
+    ContentJP = "チャレンジ難易度3を解放すると、悪夢の迷境が開放される",
+    ContentKR = "도전 3 난이도 해제 시 악몽의 아공간 개방",
+    ContentTC = "解鎖挑戰3難度開啟夢魘迷境",
+    TextMapContent = "解锁挑战3难度开启梦魇迷境",
+    TextMapId = "UI_Unlock_Des_NestBoss"
+  },
+  UI_Unlock_Des_RiftLayers_1 = {
+    ContentEN = "Clear Stage 5 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 5 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の5層をクリア",
+    ContentKR = "임의의 나선의 아공간 5층 클리어",
+    ContentTC = "通關任意螺旋迷境5層",
+    TextMapContent = "通关任意螺旋迷镜5层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_1"
+  },
+  UI_Unlock_Des_RiftLayers_10 = {
+    ContentEN = "Clear Stage 50 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 50 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の50層をクリア",
+    ContentKR = "임의의 나선의 아공간 50층 클리어",
+    ContentTC = "通關任意螺旋迷境50層",
+    TextMapContent = "通关任意螺旋迷镜50层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_10"
+  },
+  UI_Unlock_Des_RiftLayers_11 = {
+    ContentEN = "Clear Stage 55 of any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 55 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の55層をクリア",
+    ContentKR = "임의의 나선의 아공간 55층 클리어",
+    ContentTC = "通關任意螺旋迷境55層",
+    TextMapContent = "通关任意螺旋迷镜55层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_11"
+  },
+  UI_Unlock_Des_RiftLayers_12 = {
+    ContentEN = "Clear Stage 60 of any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 60 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の60層をクリア",
+    ContentKR = "임의의 나선의 아공간 60층 클리어",
+    ContentTC = "通關任意螺旋迷境60層",
+    TextMapContent = "通关任意螺旋迷镜60层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_12"
+  },
+  UI_Unlock_Des_RiftLayers_13 = {
+    ContentEN = "Clear Stage 65 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 65 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の65層をクリア",
+    ContentKR = "임의의 나선의 아공간 65층 클리어",
+    ContentTC = "通關任意螺旋迷鏡65層",
+    TextMapContent = "通关任意螺旋迷镜65层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_13"
+  },
+  UI_Unlock_Des_RiftLayers_14 = {
+    ContentEN = "Clear Stage 70 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 70 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の70層をクリア",
+    ContentKR = "임의의 나선의 아공간 70층 클리어",
+    ContentTC = "通關任意螺旋迷鏡70層",
+    TextMapContent = "通关任意螺旋迷镜70层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_14"
+  },
+  UI_Unlock_Des_RiftLayers_15 = {
+    ContentEN = "Clear Stage 75 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 75 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の75層をクリア",
+    ContentKR = "임의의 나선의 아공간 75층 클리어",
+    ContentTC = "通關任意螺旋迷鏡75層",
+    TextMapContent = "通关任意螺旋迷镜75层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_15"
+  },
+  UI_Unlock_Des_RiftLayers_2 = {
+    ContentEN = "Clear Stage 10 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 10 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の10層をクリア",
+    ContentKR = "임의의 나선의 아공간 10층 클리어",
+    ContentTC = "通關任意螺旋迷境10層",
+    TextMapContent = "通关任意螺旋迷镜10层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_2"
+  },
+  UI_Unlock_Des_RiftLayers_3 = {
+    ContentEN = "Clear Stage 15 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 15 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の15層をクリア",
+    ContentKR = "임의의 나선의 아공간 15층 클리어",
+    ContentTC = "通關任意螺旋迷境15層",
+    TextMapContent = "通关任意螺旋迷镜15层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_3"
+  },
+  UI_Unlock_Des_RiftLayers_4 = {
+    ContentEN = "Clear Stage 20 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 20 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の20層をクリア",
+    ContentKR = "임의의 나선의 아공간 20층 클리어",
+    ContentTC = "通關任意螺旋迷境20層",
+    TextMapContent = "通关任意螺旋迷镜20层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_4"
+  },
+  UI_Unlock_Des_RiftLayers_5 = {
+    ContentEN = "Clear Stage 25 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 25 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の25層をクリア",
+    ContentKR = "임의의 나선의 아공간 25층 클리어",
+    ContentTC = "通關任意螺旋迷境25層",
+    TextMapContent = "通关任意螺旋迷镜25层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_5"
+  },
+  UI_Unlock_Des_RiftLayers_6 = {
+    ContentEN = "Clear Stage 30 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 30 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の30層をクリア",
+    ContentKR = "임의의 나선의 아공간 30층 클리어",
+    ContentTC = "通關任意螺旋迷境30層",
+    TextMapContent = "通关任意螺旋迷镜30层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_6"
+  },
+  UI_Unlock_Des_RiftLayers_7 = {
+    ContentEN = "Clear Stage 35 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 35 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の35層をクリア",
+    ContentKR = "임의의 나선의 아공간 35층 클리어",
+    ContentTC = "通關任意螺旋迷境35層",
+    TextMapContent = "通关任意螺旋迷镜35层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_7"
+  },
+  UI_Unlock_Des_RiftLayers_8 = {
+    ContentEN = "Clear Stage 40 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 40 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の40層をクリア",
+    ContentKR = "임의의 나선의 아공간 40층 클리어",
+    ContentTC = "通關任意螺旋迷境40層",
+    TextMapContent = "通关任意螺旋迷镜40层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_8"
+  },
+  UI_Unlock_Des_RiftLayers_9 = {
+    ContentEN = "Clear Stage 45 in any Helix Labyrinth challenge",
+    ContentFR = "Terminer l’étage 45 dans n’importe quelle Faille en spirale",
+    ContentJP = "いずれかの螺旋の迷境の45層をクリア",
+    ContentKR = "임의의 나선의 아공간 45층 클리어",
+    ContentTC = "通關任意螺旋迷境45層",
+    TextMapContent = "通关任意螺旋迷镜45层",
+    TextMapId = "UI_Unlock_Des_RiftLayers_9"
+  },
   UI_Unlock_Reward = {
     ContentEN = "Rewards",
     ContentFR = "Récompenses",
@@ -272002,7 +283616,7 @@ About Zones
   UI_WEAPON_DESC_10199 = {
     ContentEN = "One of those who received the weapon was a sage, rewarded by the Father for her wisdom. Consumed by a thirst for truth, she spent countless midnights pondering the nature of the world. Again and again she sought an answer without flaw or error, yet the more she learned, the more the unknown grew before her.\nShe steeped her days in darkness and blank pages, but there could be no end to the pursuit of truth. The agony of the unknowable tore her apart. On one long night, she turned her blade upon herself — only to leave behind an unsolved enigma that would drive countless others to madness.",
     ContentFR = "L’une des porteuses de cette arme était une sage. Père Ask récompensa son esprit. Obsédée par sa quête de vérité, elle passait nuit après nuit, seule au cœur des ténèbres, à méditer sur la véritable nature du monde, encore et encore. Elle aspirait à une conclusion parfaite, exempte de toute faille et de toute erreur. Pourtant, plus elle en apprenait, plus l’inconnu s’étendait devant elle.\n \nElle noya ses heures dans la nuit et les pages blanches, mais comment la quête de vérité pourrait-elle jamais connaître une fin ? La souffrance de l’inconnaissable finit par la déchirer. Au terme d’une longue nuit, elle mit fin à ses jours avec une lame. Quant à l’énigme insoluble qu’elle laissa derrière elle, elle en plongea bien d’autres dans la folie.",
-    ContentJP = "ありふれた片手剣。安価な金属で作られているので、壊れても惜しくない。",
+    ContentJP = "武器を手にした者の一人は、名高き賢者であった。父なる神はその思索を称え、彼女を祝福した。真理への渇望に深く囚われた彼女は、人なき真夜中に世界の真実を思索し続けた。幾度となく、繰り返し。\n彼女は一片の漏れも過ちもない、完璧な答えを求めた。しかし、知れば知るほど、未知なるものは増えていった。\n彼女は夜と白紙に時を浸し、思索の道に果てなどあるのだろうかと問い続けた。知り得ぬものへの苦悩に引き裂かれた彼女は、ある長い夜、刃を己に向け、その生涯を絶った。\nそして彼女が残した「解なき謎」は、後にさらなる人々を狂気へと引きずり込むこととなった。",
     ContentKR = "무기를 손에 넣은 이들 중 한 명은 현자였다. 아버지 신은 그녀의 사색을 치하했다. 진리를 향한 갈망에 사로잡힌 그녀는 사람들의 발길이 끊긴 깊은 밤마다 홀로 세계의 진실을 되짚고 또 되짚었다. 한 치의 허점도 오류도 없는 결론을 바라며 파고들었지만, 알아 갈수록 미지 또한 늘어날 뿐이었다.\n그녀는 백지 앞에서 수많은 밤을 지새웠지만, 탐구의 길에 끝이 있을 리 없었다. 끝내 알 수 없다는 고통에 무너진 그녀는 어느 긴 밤 칼날로 목숨을 끊었고, 그녀가 남긴 답 없는 수수께끼는 더 많은 이들을 광기로 몰아넣었다.",
     ContentTC = "獲得武器的其中一人是名智者，父神嘉獎她的思考。她深陷對真理的渴求，在夜半無人的深夜思索著世界的真相，一遍又一遍。她力求絕無疏漏與錯差的終果，可她知道的越多，未知的便越多。\n她將時間浸泡於黑夜與白紙，可求索的道路怎會有盡頭？不可知的痛苦將她撕裂，她以利刃自絕於一個漫長的夜，而她留下的無解謎題則令更多人陷入瘋狂。",
     TextMapContent = "获得武器的其中一人是名智者，父神嘉奖她的思考。她深陷对真理的渴求，在夜半无人的深夜思索着世界的真相，一遍又一遍。她力求绝无疏漏与错差的终果，可她知道的越多，未知的便越多。\n她将时间浸泡于黑夜与白纸，可求索的道路怎会有尽头？不可知的痛苦将她撕裂，她以利刃自绝于一个漫长的夜，而她留下的无解谜题则令更多人陷入疯狂。",
@@ -272344,12 +283958,12 @@ Yet he did not stop, certain that ever more followers would gather beneath his b
     TextMapId = "UI_WEAPON_DESC_10698"
   },
   UI_WEAPON_DESC_10699 = {
-    ContentEN = "An ordinary katana. Crafted from the cheapest metal, so there's no shame if it breaks.",
-    ContentFR = "Un katana ordinaire, forgé dans un métal bon marché. Même s’il venait à se briser, nul n’en éprouverait le moindre regret.",
-    ContentJP = "ありふれた太刀。安価な金属で作られているので、壊れても惜しくない。",
-    ContentKR = "흔히 볼 수 있는 대도. 가장 저렴한 금속으로 제작되어, 망가져도 전혀 아깝지 않다.",
-    ContentTC = "尋常的太刀。用最廉價的金屬製作而成，即使用壞也不心疼。",
-    TextMapContent = "寻常的太刀。用最廉价的金属制作而成，即使用坏也不心疼。",
+    ContentEN = "One of those who received the weapon was a blind man, rewarded by the Father for his obsession. He was consumed by the quest to reach the limits of strength. Training, deadly combat, meditation — he exhausted every means he could think of to surpass himself, honing both himself and the sabre in his hand to perfection.\nBut a blade that is too sharp is also too easily broken. Faced with war, he came to understand the limits of one man's strength. He set out alone for the battlefield, where guns and cannon thundered. When the smoke cleared, no one could find the mighty blind man. All they found was a sabre broken in two.",
+    ContentFR = "L’un des porteurs de cette arme était un homme aveugle. Père Ask récompensa son obsession. Il se consacrait corps et âme à la quête des limites de la puissance. Entraînement, combats à mort, méditation : il usa de tous les moyens imaginables pour dépasser ses propres limites, affûtant son corps et sa lame jusqu’à la perfection.\nMais une lame trop affûtée est aussi une lame trop fragile. Face à la guerre, il comprit les limites de la puissance individuelle. Seul, il se jeta sur un champ de bataille où tonnaient fusils et canons. Lorsque la fumée se dissipa, nul ne retrouva sa trace ; seule demeurait une lame brisée en deux.",
+    ContentJP = "武器を授かった者の一人に、盲目の男がいた。父なる神は、その執念を称えた。彼は力の極限を追い求めることに没頭し、鍛錬、死闘、瞑想と、思いつく限りのあらゆる手段で己を超えようとした。自分自身も手にした刀も、極限まで研ぎ澄ましたのである。\nしかし、鋭すぎる刀は折れやすくもある。戦争を前にして、彼は個人の力の限界を悟った。彼は一人、砲火の轟く戦場へと身を投じた。硝煙が晴れた時、あの強き盲人の姿はどこにもなく、ただ二つに折れた刀だけが残されていた。",
+    ContentKR = "무기를 손에 넣은 이들 중 한 명은 맹인이었고, 아버지 신은 그의 집념을 치하했다. 사내는 힘의 극한을 좇는 데 사로잡혀 있었다. 단련, 사투, 명상. 떠올릴 수 있는 모든 수단을 동원해 자신의 한계를 뛰어넘었고, 그렇게 자신과 손에 쥔 칼을 더없이 날카롭게 벼려 냈다.\n그러나 그렇게 날카롭게 벼린 칼은 정작 부러지기도 쉬웠다. 전쟁을 마주하고서야 한 사람의 힘에는 한계가 있음을 깨달은 사내는, 그럼에도 총포가 울려 퍼지는 전장으로 홀로 향했다. 자욱한 화약 연기가 걷힌 뒤, 사람들이 발견한 것은 그토록 막강한 힘을 지녔던 맹인이 아니라 두 동강 난 칼 한 자루뿐이었다.",
+    ContentTC = "獲得武器的其中一人是名盲人，父神嘉獎他的痴迷。他沉醉於追求力量的極限。鍛鍊、搏殺、冥想，他窮盡所有能想到的手段突破自身，將自己與手中的刀都打磨到極致。\n但過於鋒利的刀也是過於易折的刀，在戰爭面前，他意識到個人力量的極限。他隻身奔赴槍炮轟鳴的戰場，待硝煙散去，人們已找不到這位強大的盲人，只看到一把折成兩段的刀。",
+    TextMapContent = "获得武器的其中一人是名盲人，父神嘉奖他的痴迷。他沉醉于追求力量的极限。锻炼、搏杀、冥想，他穷尽所有能想到的手段突破自身，将自己与手中的刀都打磨到极致。\n但过于锋利的刀也是过于易折的刀，在战争面前，他意识到个人力量的极限。他只身奔赴枪炮轰鸣的战场，待硝烟散去，人们已找不到这位强大的盲人，只看到一把折成两段的刀。",
     TextMapId = "UI_WEAPON_DESC_10699"
   },
   UI_WEAPON_DESC_110101 = {
@@ -272405,6 +284019,15 @@ Yet he did not stop, certain that ever more followers would gather beneath his b
     ContentTC = "熱血終會乾涸，信念永不磨滅。",
     TextMapContent = "热血终会干涸，信念永不磨灭。",
     TextMapId = "UI_WEAPON_DESC_20104"
+  },
+  UI_WEAPON_DESC_20105 = {
+    ContentEN = "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+    ContentFR = "Les avancées qui changent le monde naissent parfois d’un éclair de génie, parfois des idées extravagantes d’un fou.",
+    ContentJP = "世界を変える進歩は、時に天才のひらめきから、時に狂人の奇想から生まれる。",
+    ContentKR = "세상에 변혁을 가져오는 진보는 때로는 천재의 번뜩이는 영감에서, 때로는 광인의 기상천외한 발상에서 비롯된다.",
+    ContentTC = "為世界帶來變革的進步有時出自天才的靈光一現，有時出自瘋子的奇思妙想。",
+    TextMapContent = "为世界带来变革的进步有时出自天才的灵光一现，有时出自疯子的奇思妙想。",
+    TextMapId = "UI_WEAPON_DESC_20105"
   },
   UI_WEAPON_DESC_20198 = {
     ContentEN = "A pistol refined with the latest surface-treatment techniques — favoured by those who ride beneath open skies.",
@@ -272531,6 +284154,15 @@ Yet he did not stop, certain that ever more followers would gather beneath his b
     ContentTC = "活下去，是生者需要背負的祝福。",
     TextMapContent = "活下去，是生者需要背负的祝福。",
     TextMapId = "UI_WEAPON_DESC_20306"
+  },
+  UI_WEAPON_DESC_20307 = {
+    ContentEN = "Molten iron flows through the barrel, singing a fiery song of war.",
+    ContentFR = "Le métal en fusion coule dans le canon, faisant retentir un chant de guerre embrasé.",
+    ContentJP = "溶けた鉄が薬室を流れ、燃え盛る戦歌を奏でる。",
+    ContentKR = "쇳물이 총신 위로 흘러내리며, 사납게 불타는 전장의 선율을 자아낸다.",
+    ContentTC = "鐵水流淌於槍膛，奏響熊熊燃燒的戰歌。",
+    TextMapContent = "铁水流淌于枪膛，奏响熊熊燃烧的战歌。",
+    TextMapId = "UI_WEAPON_DESC_20307"
   },
   UI_WEAPON_DESC_20398 = {
     ContentEN = "A grenade launcher refined with the latest surface-treatment techniques — favoured by fearless siegebreakers.",
@@ -272889,7 +284521,7 @@ In the end, those fragile strings could bear no more, and snapped. She was made 
   UI_WEAPON_NAME_10199 = {
     ContentEN = "Endless Enigma",
     ContentFR = "Énigme insoluble",
-    ContentJP = "メタルブレード",
+    ContentJP = "解なき謎",
     ContentKR = "답 없는 수수께끼",
     ContentTC = "無解謎題",
     TextMapContent = "无解谜题",
@@ -273229,12 +284861,12 @@ In the end, those fragile strings could bear no more, and snapped. She was made 
     TextMapId = "UI_WEAPON_NAME_10698"
   },
   UI_WEAPON_NAME_10699 = {
-    ContentEN = "Metal Katana",
-    ContentFR = "Katana en acier",
+    ContentEN = "Unfathomed Zenith",
+    ContentFR = "Ignorance des limites",
     ContentJP = "鍛金の太刀",
-    ContentKR = "금속 대도",
-    ContentTC = "金屬太刀",
-    TextMapContent = "金属太刀",
+    ContentKR = "미답의 경지",
+    ContentTC = "限界無明",
+    TextMapContent = "限界无明",
     TextMapId = "UI_WEAPON_NAME_10699"
   },
   UI_WEAPON_NAME_110101 = {
@@ -273290,6 +284922,15 @@ In the end, those fragile strings could bear no more, and snapped. She was made 
     ContentTC = "聖血·手槍",
     TextMapContent = "圣血·手枪",
     TextMapId = "UI_WEAPON_NAME_20104"
+  },
+  UI_WEAPON_NAME_20105 = {
+    ContentEN = "The Genius's Rhapsody",
+    ContentFR = "Rhapsodie d’un génie",
+    ContentJP = "天才の狂想",
+    ContentKR = "천재의 광상곡",
+    ContentTC = "天才的狂想",
+    TextMapContent = "天才的狂想",
+    TextMapId = "UI_WEAPON_NAME_20105"
   },
   UI_WEAPON_NAME_20198 = {
     ContentEN = "Herdsman Pistol",
@@ -273416,6 +285057,15 @@ In the end, those fragile strings could bear no more, and snapped. She was made 
     ContentTC = "活著的重量",
     TextMapContent = "活着的重量",
     TextMapId = "UI_WEAPON_NAME_20306"
+  },
+  UI_WEAPON_NAME_20307 = {
+    ContentEN = "Flame Within Iron",
+    ContentFR = "Brasier d’acier",
+    ContentJP = "鉄火砲",
+    ContentKR = "용융된 강철",
+    ContentTC = "融火於鐵",
+    TextMapContent = "融火于铁",
+    TextMapId = "UI_WEAPON_NAME_20307"
   },
   UI_WEAPON_NAME_20398 = {
     ContentEN = "Helepolis Grenade Launcher",
@@ -274609,6 +286259,15 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentTC = "目前角色等級過低",
     TextMapContent = "当前角色等级过低",
     TextMapId = "UI_Warning_CharLevel_Low"
+  },
+  UI_Warning_TempBag_Full = {
+    ContentEN = "You won't receive rewards of the same type from this challenge!",
+    ContentFR = "Vous ne pourrez pas obtenir de récompenses du même type lors de ce défi !",
+    ContentJP = "今回の挑戦では同種の報酬を獲得できません！",
+    ContentKR = "이번 도전에서는 같은 종류의 보상을 획득할 수 없습니다!",
+    ContentTC = "本次挑戰將無法獲取同類獎勵！",
+    TextMapContent = "本次挑战将无法获取同类奖励！",
+    TextMapId = "UI_Warning_TempBag_Full"
   },
   UI_Watch_Quit_Alert = {
     ContentEN = "Any collected clues will not be recorded.",
@@ -275942,6 +287601,15 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     TextMapContent = "承载死亡的枯骨，亦能绽放出坚强的生命。",
     TextMapId = "UI_WeaponSkin_Desc_3010905"
   },
+  UI_WeaponSkin_Desc_3011204 = {
+    ContentEN = "Meeeow—Boom!",
+    ContentFR = "Miaou... Boum !",
+    ContentJP = "ニャオーン——ドカン！",
+    ContentKR = "냐옹——쾅!",
+    ContentTC = "喵嗚——砰！",
+    TextMapContent = "喵呜——砰！",
+    TextMapId = "UI_WeaponSkin_Desc_3011204"
+  },
   UI_WeaponSkin_Name_3010101 = {
     ContentEN = "Victory by Receipt",
     ContentFR = "Percée inespérée",
@@ -276634,6 +288302,15 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentTC = "碧霄吟·雙槍",
     TextMapContent = "碧霄吟·双枪",
     TextMapId = "UI_WeaponSkin_Name_3011202"
+  },
+  UI_WeaponSkin_Name_3011204 = {
+    ContentEN = "Count Dracupurr",
+    ContentFR = "Dracumiaou",
+    ContentJP = "ドラキュニャン",
+    ContentKR = "드라큘냥",
+    ContentTC = "德古喵",
+    TextMapContent = "德古喵",
+    TextMapId = "UI_WeaponSkin_Name_3011204"
   },
   UI_WeaponSkin_Name_3011205 = {
     ContentEN = "The Scream – Dual Pistols",
@@ -277681,7 +289358,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
   },
   UI_WuyoushengEvent_LvUp = {
     ContentEN = "Level Up",
-    ContentFR = "Montée de niveau",
+    ContentFR = "Montée de niveau{空格}",
     ContentJP = "レベルアップ",
     ContentKR = "레벨업 ",
     ContentTC = "等級提升",
@@ -277744,7 +289421,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
   },
   UI_WuyoushengEvent_Progress = {
     ContentEN = "Enemies defeated: ",
-    ContentFR = "Ennemis vaincus :",
+    ContentFR = "Ennemis vaincus :{空格}",
     ContentJP = "撃破済みの敵：",
     ContentKR = "처치한 적: ",
     ContentTC = "已擊敗敵人：",
@@ -279808,7 +291485,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "About Ada",
     ContentFR = "À propos d’Ada",
     ContentJP = "エイダについて",
-    ContentKR = "아이다에 대해",
+    ContentKR = "아이다에 대하여",
     ContentTC = "關於艾達",
     TextMapContent = "关于艾达",
     TextMapId = "VoiceDes170"
@@ -279817,7 +291494,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "About Victor",
     ContentFR = "À propos de Victor",
     ContentJP = "ヴィクターについて",
-    ContentKR = "빅토르에 대해",
+    ContentKR = "빅토르에 대하여",
     ContentTC = "關於維克托",
     TextMapContent = "关于维克托",
     TextMapId = "VoiceDes171"
@@ -279826,7 +291503,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "About \"Yeewee\"",
     ContentFR = "À propos de « Yiou »",
     ContentJP = "「ひぃぅ」について",
-    ContentKR = "'이휴'에 대해",
+    ContentKR = "'이휴'에 대하여",
     ContentTC = "關於「咿嗚」",
     TextMapContent = "关于“咿呜”",
     TextMapId = "VoiceDes172"
@@ -279862,7 +291539,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "About Change",
     ContentFR = "À propos du changement",
     ContentJP = "変化について",
-    ContentKR = "변화에 관하여",
+    ContentKR = "변화에 대하여",
     ContentTC = "關於改變",
     TextMapContent = "关于改变",
     TextMapId = "VoiceDes176"
@@ -279880,7 +291557,7 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "About the Legion",
     ContentFR = "À propos de la Légion",
     ContentJP = "帝国軍について",
-    ContentKR = "군단에 관하여",
+    ContentKR = "군단에 대하여",
     ContentTC = "關於軍團",
     TextMapContent = "关于军团",
     TextMapId = "VoiceDes178"
@@ -279889,10 +291566,46 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
     ContentEN = "About Revenge",
     ContentFR = "À propos de la vengeance",
     ContentJP = "復讐について",
-    ContentKR = "복수에 관하여",
+    ContentKR = "복수에 대하여",
     ContentTC = "關於復仇",
     TextMapContent = "关于复仇",
     TextMapId = "VoiceDes179"
+  },
+  VoiceDes180 = {
+    ContentEN = "About Machinery",
+    ContentFR = "À propos de la mécanique",
+    ContentJP = "機械について",
+    ContentKR = "기계에 대하여",
+    ContentTC = "關於機械",
+    TextMapContent = "关于机械",
+    TextMapId = "VoiceDes180"
+  },
+  VoiceDes181 = {
+    ContentEN = "About Hyperborea",
+    ContentFR = "À propos d’Hyperborea",
+    ContentJP = "ヒュペリアの印象",
+    ContentKR = "휘페르보레아에 대하여",
+    ContentTC = "關於海伯利亞",
+    TextMapContent = "关于海伯利亚",
+    TextMapId = "VoiceDes181"
+  },
+  VoiceDes182 = {
+    ContentEN = "About the Past",
+    ContentFR = "À propos du passé",
+    ContentJP = "過去について",
+    ContentKR = "과거에 대하여",
+    ContentTC = "關於過去",
+    TextMapContent = "关于过去",
+    TextMapId = "VoiceDes182"
+  },
+  VoiceDes183 = {
+    ContentEN = "About Your Teacher",
+    ContentFR = "À propos du professeur",
+    ContentJP = "先生について",
+    ContentKR = "스승에 대하여",
+    ContentTC = "關於老師",
+    TextMapContent = "关于老师",
+    TextMapId = "VoiceDes183"
   },
   VoiceDesTest1 = {
     TextMapContent = "黑桃1",
@@ -280975,6 +292688,15 @@ A scion of an old Hyperborean noble house, Fulvis rose to his position in the mi
     TextMapContent = "目前担任神弃者同盟雾影会的“牲王”。劫持列车的真实目的似乎是希望点燃天之树，更深层的动机则不得而知。",
     TextMapId = "WikiText_20101504"
   },
+  WikiText_20101505 = {
+    ContentEN = "Before joining the Forsakens, Katya falsely claimed the title of Laurelled Charon to infiltrate the Aeolipile. Her presence at Lonza Fortress was no coincidence: it was tied to a personal vendetta.",
+    ContentFR = "Avant de rejoindre les Déchus, Katya usurpa le titre de « Charon Couronnée » afin d’infiltrer les Éolipyliens. Sa présence à la Forteresse de Lonza n’avait rien d’un hasard : elle était liée à une vengeance personnelle.",
+    ContentJP = "フォーセイクン同盟に加わる前、カーチャは「桂冠カロン族」の称号を偽り、帝国工学錬金院に潜り込んでいた。彼女がロンザ要塞に現れたのは偶然ではなく、個人的な復讐に関わるものだった。",
+    ContentKR = "카지아는 포세이큰 동맹에 합류하기 전, 자신의 신분을 '계관카론'이라고 위조해 제국의 공학 연금원에 잠입한 바 있다. 그런 그녀가 론샤 요새에 나타난 이유는, 우연 때문이 아닌 개인적인 원한에서 비롯되었다.",
+    ContentTC = "在加入神棄者同盟前，卡嘉曾偽造「桂冠卡戎」的頭銜，以此混入帝國工程煉金院。她出現於龍莎要塞並非偶然，而是與個人私仇有關。",
+    TextMapContent = "在加入神弃者同盟前，卡嘉曾伪造“桂冠卡戎”的头衔，以此混入帝国工程炼金院。她出现于龙莎要塞并非偶然，而是与个人私仇有关。",
+    TextMapId = "WikiText_20101505"
+  },
   WikiText_20101601 = {
     ContentEN = "A soldier of the Hyperborean Empire's 13th Legion, serving as adjutant to Colonel Fulvis.",
     ContentFR = "Soldat de la XIIIᵉ Légion Hyperboréenne, elle sert comme adjudante du colonel Fulvis.",
@@ -281379,6 +293101,24 @@ Rhythm uncovered the plot by chance and intervened before Rae could carry it out
     ContentTC = "蕾伊·斯洛安，其姐姐達西是第六軍團秘密實驗的受害者之一。蕾伊擁有能夠在夢中窺見姐姐記憶的特殊魔法能力，因此發現了姐姐被害的部分真相。悲憤交加的她為了向軍團報仇，將曾在徵兵現場負責維持秩序的約翰森中校視作目標，在暗中謀劃刺殺行動。\n機緣巧合之下，她的計劃被黎瑟發現並阻止。最終在黎瑟的開導下，她放棄了莽撞的復仇，決定帶著和姐姐之間珍貴的回憶好好活下去。",
     TextMapContent = "蕾伊·斯洛安，其姐姐达西是第六军团秘密实验的受害者之一。蕾伊拥有能够在梦中窥见姐姐记忆的特殊魔法能力，因此发现了姐姐被害的部分真相。悲愤交加的她为了向军团报仇，将曾在征兵现场负责维持秩序的约翰森中校视作目标，在暗中谋划刺杀行动。\n机缘巧合之下，她的计划被黎瑟发现并阻止。最终在黎瑟的开导下，她放弃了莽撞的复仇，决定带着和姐姐之间珍贵的回忆好好活下去。",
     TextMapId = "WikiText_20103701"
+  },
+  WikiText_20103801 = {
+    ContentEN = "Clara Brent was an engineer at the Aeolipile and Katya's former mentor and supervisor. An idealist, she believed that mechanical technology should exist to serve people. A researcher named Leo stole and tampered with her mining exoskeleton design, causing widespread disabling injuries and amputations among miners. Clara was consumed by guilt. With her ideals shattered, she took her own life with a fatal dose of medication.",
+    ContentFR = "Clara Brent. Ingénieure des Éolipyliens, elle fut autrefois la supérieure et la mentor de Katya. Animée par un profond idéalisme technologique, elle estimait que la mécanique devait être au service de l’être humain. L’Exosquelette minier qu’elle avait conçu fut volé puis altéré par le chercheur Leo, entraînant de nombreuses blessures invalidantes et amputations parmi les mineurs. Rongée par la culpabilité et voyant ses idéaux s’effondrer, Clara mit fin à ses jours en prenant des médicaments.",
+    ContentJP = "クララ・ブレント。帝国工学錬金院のエンジニアで、カーチャのかつての師であり上司でもあった。技術に理想を抱き、機械技術は人のためにあるべきだと考えていた。彼女が開発した外骨格採掘装置は研究員レオに盗まれ、改変された。その結果、多くの鉱員が障害を負い、手足の切断を余儀なくされた。クララは自責の念に苛まれ、理想を打ち砕かれた末、薬をあおって自ら命を絶った。",
+    ContentKR = "클라라 브렌트. 제국 공학 연금원의 기술자이자 카지아의 옛 스승 겸 상사였던 클라라는 기계 기술이 사람을 위해 존재해야 한다고 믿는 이상주의자였다. 그러나 연구원 레오가 그녀의 외골격 채굴 장치를 가로채 멋대로 개조하면서 수많은 광부가 부상을 입거나 사지를 잃었고, 이 일로 깊은 자책에 빠진 클라라는 자신이 품었던 이상마저 무너져 내리자, 끝내 독약을 삼켜 스스로 목숨을 끊었다.",
+    ContentTC = "克拉拉·布倫特。帝國工程煉金院的工程師，卡嘉曾經的導師兼上司。懷抱著技術理想主義，認為機械技術應以人的存在為目的。其研究出的外骨骼採礦裝置被列奧研究員竊取並篡改，導致礦工群體中大批量出現傷殘截肢。克拉拉因此陷入自責，理想破滅後服藥自殺。",
+    TextMapContent = "克拉拉·布伦特。帝国工程炼金院的工程师，卡嘉曾经的导师兼上司。怀抱着技术理想主义，认为机械技术应以人的存在为目的。其研究出的外骨骼采矿装置被列奥研究员窃取并篡改，导致矿工群体中大批量出现伤残截肢。克拉拉因此陷入自责，理想破灭后服药自杀。",
+    TextMapId = "WikiText_20103801"
+  },
+  WikiText_20103901 = {
+    ContentEN = "Carnot is a senior technician at the underground ironworks of Bloomfield Station. Once a promising engineer, he was ostracised by his colleagues for years because he was set in his ways and poor at currying favour. He spent nearly two decades languishing at the ironworks. He urgently needed funds to improve the mining exoskeleton, and his financial difficulties made him a target for the Forsakens. An imperial official took an interest in his proposed improvements, but cared only about making huge profits. The official broke their promise and tried to kill him to keep him silent. This left Carnot utterly disillusioned with the Empire. He subsequently chose to help the Forsakens carry out the Bloomfield Station bombing.",
+    ContentFR = "Technicien supérieur des Installations de forge souterraines de la Gare des Cent-Fleurs. Autrefois ingénieur prometteur, Carnot fut longtemps rejeté par ses collègues en raison de son caractère rigide et de son incapacité à flatter ses supérieurs, au point de rester relégué aux Installations de forge pendant près de vingt ans. Ayant désespérément besoin de fonds pour améliorer l’Exosquelette minier, il se retrouva en difficulté financière et attira ainsi l’attention des Déchus. Son projet d’amélioration suscita l’intérêt d’un fonctionnaire impérial, mais celui-ci, uniquement intéressé par le profit, trahit sa promesse et tenta de le faire éliminer. Totalement désillusionné par l’Empire, Carnot choisit dès lors d’aider les Déchus et participa à la préparation de l’attentat de la Gare des Cent-Fleurs.",
+    ContentJP = "フラワー駅地下の鍛鉄工場に勤める熟練技工。かつては将来有望なエンジニアだったが、融通が利かず、おべっかも使えない性格のため、長年同僚から疎まれ、二十年近く鍛鉄工場に甘んじてきた。外骨格採掘装置を改良するための資金が急ぎ必要となり、金策に窮したところをフォーセイクン同盟に目をつけられる。改良案は帝国の官吏に認められたものの、官吏は暴利だけを求めて約束を反故にし、彼の口を封じようとした。この一件で帝国に完全に失望したカルノーは、自らフォーセイクン同盟への協力を申し出て、フラワー駅爆破事件を計画した。",
+    ContentKR = "한때 전도유망한 기술자였으나, 고지식한 데다 윗사람의 비위를 맞출 줄 몰라 동료들에게 뒤처진 채 20년 가까이 제철소를 벗어나지 못했다. 그러던 중 외골격 채굴 장치를 개량하느라 급전이 필요해져 생활고에 빠지자, 포세이큰 동맹이 그를 눈여겨보고 포섭에 나섰다. 설상가상으로 개량안의 가치를 알아본 제국 관료마저 폭리에 눈이 멀어 약속을 어기고 그를 죽여 입을 막으려 들자, 제국에 철저히 환멸을 느낀 카르노는 결국 스스로 포세이큰 동맹을 도와 블룸필드역 폭발 사건을 기획했다.",
+    ContentTC = "百花車站地下鍛鐵廠高級技工。曾是有前途的工程師，因性格迂腐、不善逢迎，長期被同僚排擠，屈居鍛鐵廠近二十年。為了改進外骨骼採礦裝置，他急需資金，陷入經濟困境，從而被神棄者聯盟盯上。其改進方案被帝國官員看中，但官員只圖暴利，背棄承諾，試圖將他滅口。此事令卡諾對帝國徹底失望，此後自願協助神棄者同盟，策劃了百花車站爆炸案。",
+    TextMapContent = "百花车站地下锻铁厂高级技工。曾是有前途的工程师，因性格迂腐、不善逢迎，长期被同僚排挤，屈居锻铁厂近二十年。为了改进外骨骼采矿装置，他急需资金，陷入经济困境，从而被神弃者联盟盯上。其改进方案被帝国官员看中，但官员只图暴利，背弃承诺，试图将他灭口。此事令卡诺对帝国彻底失望，此后自愿协助神弃者同盟，策划了百花车站爆炸案。",
+    TextMapId = "WikiText_20103901"
   },
   WikiText_20300101 = {
     ContentEN = "A mysterious merchant from Huaxu who holds a high position despite being a Charon. She first met {nickname} after intervening to help at Galea Theatre.",
@@ -282581,6 +294321,15 @@ Though it does not always cause heavy casualties, it is highly effective at spre
     TextMapContent = "列车车头搭载的月髓动力炮，威力强大，可以击毁视线范围内一切敌人。列车最早是作为军用装备被研发的，既可以运输物资，本身也是搭载武器的平台，如同钢铁巨兽一般爬行在帝国的铁轨上。",
     TextMapId = "WikiText_40301401"
   },
+  WikiText_40301501 = {
+    ContentEN = "Clara Brent invented this device to ease the strain on miners. A researcher named Leo stole the technology and reworked its shock-absorbing system to cut costs, leaving large numbers of miners injured or disabled. The technology was heavily promoted nationwide because it increased mining efficiency. Years later, Carnot used notes he had come across in the archives to try to make the mining exoskeleton safer and improve working conditions for its operators. His attempt ultimately failed.",
+    ContentFR = "Dispositif technique conçu par Clara Brent afin d’alléger la charge de travail des mineurs. La technologie fut volée par le chercheur Leo, qui modifia son système d’amortissement afin de réduire les coûts, provoquant de nombreuses blessures invalidantes parmi les mineurs. Son efficacité accrue permit néanmoins son déploiement à grande échelle dans tout le pays. Plusieurs années plus tard, Carnot découvrit par hasard des notes dans une base de données et tenta de s’en servir pour améliorer la sécurité de l’Exosquelette minier et les conditions de travail des ouvriers. Cette tentative se solda finalement par un échec.",
+    ContentJP = "鉱員の負担を軽減するため、クララ・ブレントが発明した装置。その技術は研究員レオに盗まれ、費用削減のために緩衝装置を改変された結果、多くの鉱員が障害を負った。採掘効率を向上させることから、この技術は全国で大々的に普及した。数年後、カルノーは資料庫で偶然手に入れたノートをもとに、外骨格採掘装置の安全性を再び改良し、作業環境を改善しようとしたが、その試みは失敗に終わった。",
+    ContentKR = "광부들의 고된 부담을 덜어 주고자 클라라 브렌트가 발명한 장치. 그러나 이 기술을 가로챈 연구원 레오가 원가를 아끼겠다며 완충 장치를 축소하는 바람에, 수많은 광부가 다치거나 불구가 되는 참사가 벌어졌음에도 채굴 효율이 높다는 이유만으로 전국 각지에 보급되었다. 몇 년 뒤, 자료실에서 우연히 발견한 노트를 바탕으로 카르노가 장치의 안전성을 복구해 노동자들의 작업 환경을 개선하려 나섰지만, 그 시도는 끝내 수포로 돌아갔다.",
+    ContentTC = "由克拉拉·布倫特發明，用以減輕礦工負擔的技術裝置。該技術被列奧研究員竊取，最佳化了其中的減震裝置以降低成本，從而造成了大批量的礦工傷殘。該技術因其提升的採礦效率而在全國範圍內大加推廣。數年之後，卡諾根據資料庫中偶然獲得的筆記想重新改良外骨骼採礦裝置的安全性，從而改善工人操作環境，該嘗試最終以失敗告終。",
+    TextMapContent = "由克拉拉·布伦特发明，用以减轻矿工负担的技术装置。该技术被列奥研究员窃取，优化了其中的减震装置以降低成本，从而造成了大批量的矿工伤残。该技术因其提升的采矿效率而在全国范围内大加推广。数年之后，卡诺根据资料库中偶然获得的笔记想重新改良外骨骼采矿装置的安全性，从而改善工人操作环境，该尝试最终以失败告终。",
+    TextMapId = "WikiText_40301501"
+  },
   WikiText_40400101 = {
     ContentEN = "A long-established opera troupe with an extensive touring history across Hyperborea. Its current director is Ms Putsch, and its members include the celebrated soprano Violetta. In recent years, the troupe has taken up long-term residence at the Galea Theatre in Icelake — rumour has it this arrangement was made at Violetta's personal request.",
     ContentFR = "Ancienne troupe lyrique ayant longtemps parcouru l’Empire.\nDirigée aujourd’hui par Madame Putsch, elle compte parmi ses membres la célèbre chanteuse Violetta.\nDepuis plusieurs années, la troupe s’est installée au Théâtre Galea — rumeur attribuée au souhait personnel de Violetta.",
@@ -283636,6 +295385,20 @@ Just as Rhythm and the Noctoyagers reached a dead end, the creature came to them
     ContentTC = "「是啊……好好活下去，也許就足夠了。」\n編劇：小綠\n監修：豌豆\n\n經歷卡戎狩獵事件後，黎瑟離開了軍團。至親的離世、信仰的崩塌讓她一時迷失了人生的方向，只能依靠不停地打工來麻痹自己，直到某一天，她在布魯斯的遺物中偶然發現了當年第六軍團的錄取名單——看著那些與弟弟一樣遭遇了悲劇的名字，黎瑟決定去拜訪他們的家人，力所能及地提供幫助。\n在與形形色色的受害者家庭接觸的過程中，她見證了人性的冷漠與溫暖，看到了似曾相識的仇恨與痛苦，自身的心境也在不知不覺中發生了轉變……",
     TextMapContent = "“是啊……好好活下去，也许就足够了。”\n编剧：小绿\n监修：豌豆\n\n经历卡戎狩猎事件后，黎瑟离开了军团。至亲的离世、信仰的崩塌让她一时迷失了人生的方向，只能依靠不停地打工来麻痹自己，直到某一天，她在布鲁斯的遗物中偶然发现了当年第六军团的录取名单——看着那些与弟弟一样遭遇了悲剧的名字，黎瑟决定去拜访他们的家人，力所能及地提供帮助。\n在与形形色色的受害者家庭接触的过程中，她见证了人性的冷漠与温暖，看到了似曾相识的仇恨与痛苦，自身的心境也在不知不觉中发生了转变……",
     TextMapId = "WikiText_40901001"
+  },
+  WikiText_40901101 = {
+    ContentEN = [[
+"So if this rotten Empire is only going to devour the future you dreamed of... I'll tear it all down first."
+Written by WANDOU
+
+Determined to rescue Berenica, {nickname} infiltrates Bloomfield Station, only to be caught up in a bombing and train hijacking meticulously planned by the Forsakens. With help from Princess Flora and the others aboard the train, {nickname} manages to thwart part of the Forsakens' plot, but falls into the water as a result and goes missing.
+The story rewinds to several days before the Bloomfield Station bombing. Katya, a Messenger of the Forsakens, arrives at the station's underground ironworks with her subordinate Halogi. Together, they begin laying the groundwork for a major plot soon to unfold...]],
+    ContentFR = "« Plutôt que de rester là à regarder le futur que t’avais imaginé se faire ronger de l’intérieur par ces parasites... autant... pousser la destruction jusqu’au bout. »\nScénario : WANDOU\n \nDéterminé à sauver Berenica, {nickname} s’infiltra dans la Gare des Cent-Fleurs, mais se retrouva malgré {性别:lui|elle} au cœur d’un attentat et d’un détournement de train minutieusement orchestrés par les Déchus. Grâce à l’aide de la princesse impériale Flora et des autres passagers, {nickname} parvint à contrecarrer une partie de leur plan. Mais {性别:il|elle} finit par tomber dans l’eau et reste depuis introuvable.\nQuelques jours avant l’attentat, Katya, « Messager » des Déchus, arriva aux Installations de forge souterraines de la Gare des Cent-Fleurs avec son subordonné Halogi. Tous deux commencèrent alors les préparatifs d’un vaste complot...",
+    ContentJP = "「あなたが思い描いた未来が、奴らに食い荒らされていくのを黙って見ているくらいなら……いっそ、何もかも壊してしまいましょう」\n 脚本：エンドウ\n \n ベレニカを救い出す決意を胸に、{nickname}はフラワー駅へ潜入した。しかし、思いがけずフォーセイクン同盟が周到に計画した爆破事件と列車乗っ取り事件に巻き込まれてしまう。帝国の皇女フローラや列車に乗り合わせた人々の協力により、{nickname}は同盟の陰謀の一部を阻止したものの、{性别：他|她}自身も水中へ落ち、行方が分からなくなった。\n 時は、フラワー駅爆破事件の数日前にさかのぼる。フォーセイクン同盟の「伝令」カーチャは、部下のハロギを連れてフラワー駅地下の鍛鉄工場にやってきた。二人は、間もなく起こる大きな陰謀の準備に取りかかる……",
+    ContentKR = "\"피를 토해 가며 그렸던 미래가 녀석들에게 갉아먹혀 텅 빈 껍데기가 되는 꼴을 지켜보느니... 차라리 제대로 망가뜨려 버리는 게 낫겠어.\"\n각본: Wandou\n\n베레니카를 구하겠다는 각오로 블룸필드역에 잠입한 {nickname}은(는), 뜻밖에도 포세이큰 동맹이 치밀하게 계획한 폭파 및 열차 탈취 사건에 휘말리게 된다. 다행히 제국의 공주 플로라와 열차 승객들의 도움 덕분에 {nickname}은(는) 포세이큰 동맹의 음모를 어느 정도 저지하는 데 성공하지만, 그 과정에서 자신도 물에 빠져 행방을 알 수 없게 된다.\n시간을 거슬러 올라 폭발 사건이 일어나기 며칠 전. 포세이큰 동맹의 '연락책' 카지아는 부하 하로기를 데리고 블룸필드역의 지하 제철소를 찾아, 거대한 음모의 사전 준비를 시작하는데...",
+    ContentTC = "「與其眼睜睜地看著你勾勒的未來被他們蛀空，不如……讓毀滅來得更徹底一點吧。」\n編劇：豌豆\n\n抱著救出貝蕾妮卡的決心，{nickname}潛入了百花車站，卻意外捲入了神棄者同盟精心策劃的爆炸案和劫車案當中。儘管在帝國公主芙洛拉和列車上眾人的協力幫助下，{nickname}阻止了神棄者同盟的部分陰謀，但{性别：他|她}本人也因此落入水中，下落不明。\n時間倒退到爆炸案發生的數日之前，神棄者同盟的「信使」卡嘉帶著下屬哈洛吉來到了百花車站地下鍛鐵廠。二人為行將發生的巨大陰謀開始了前期籌備……",
+    TextMapContent = "“与其眼睁睁地看着你勾勒的未来被他们蛀空，不如……让毁灭来得更彻底一点吧。”\n编剧：豌豆\n\n抱着救出贝蕾妮卡的决心，{nickname}潜入了百花车站，却意外卷入了神弃者同盟精心策划的爆炸案和劫车案当中。尽管在帝国公主芙洛拉和列车上众人的协力帮助下，{nickname}阻止了神弃者同盟的部分阴谋，但{性别：他|她}本人也因此落入水中，下落不明。\n时间倒退到爆炸案发生的数日之前，神弃者同盟的“信使”卡嘉带着下属哈洛吉来到了百花车站地下锻铁厂。二人为行将发生的巨大阴谋开始了前期筹备……",
+    TextMapId = "WikiText_40901101"
   },
   Wiki_RewardList_Content = {
     ContentEN = "Entries unlock:{空格}",
@@ -287809,6 +299572,447 @@ I am Hellfire, and I'll show you what hell is truly like!]],
     ContentTC = "你回來了。今天打算做什麼？還是在家休息？",
     TextMapContent = "你回来了。今天打算做什么？还是在家休息？",
     TextMapId = "voice_ch_char_Heitao_vo_welcome"
+  },
+  voice_ch_char_Kajia01_vo_appear = {
+    ContentEN = "No running, my dear accomplice — the hunt is about to begin.",
+    ContentFR = "Ne t’enfuis pas, mon complice... La chasse ne fait que commencer~",
+    ContentJP = "お呼びかしら、親愛なる隊長様ぁ？フフ、今夜は誰を泣かせに行く？",
+    ContentKR = "도망치지 마, 나의 공범자 씨. 지금부턴 우리 둘의 사냥 시간이니까.",
+    ContentTC = "別逃，我的共犯——接下來可是我們的狩獵時間哦。",
+    TextMapContent = "别逃，我的共犯——接下来可是我们的狩猎时间哦。",
+    TextMapId = "voice_ch_char_Kajia01_vo_appear"
+  },
+  voice_ch_char_Kajia01_vo_battlestart = {
+    ContentEN = "Night falls. Time to start the hunt.",
+    ContentFR = "La nuit tombe... Que commence cette chasse pécheresse~",
+    ContentJP = "さぁて、楽しい夜遊びの始まりねぇ。逃げる子から、たっぷり可愛がってあげる。",
+    ContentKR = "땅거미가 내려앉았으니까, 죄악으로 물든 사냥을 시작하자~",
+    ContentTC = "夜幕降臨，開啟罪惡的狩獵吧～",
+    TextMapContent = "夜幕降临，开启罪恶的狩猎吧～",
+    TextMapId = "voice_ch_char_Kajia01_vo_battlestart"
+  },
+  voice_ch_char_Kajia01_vo_gain = {
+    ContentEN = "Darling, you have such a lovely, tempting neck... May I take a little bite? Just to see if I taste loyalty or fear.",
+    ContentFR = "Mon trésor, tu as un si joli cou, si blanc et fascinant... Laisse-moi y goûter, juste une fois. On verra bien si tu es vraiment mon complice... ou ma proie.",
+    ContentJP = "あぁら、そんなに見つめて……フフ。ねぇ、あんたのその喉元、ずいぶん無防備じゃない？――私みたいなの、近づけちゃダメでしょう？",
+    ContentKR = "너 말이야. 목이 되게 뽀얗고 예쁘구나... 살짝만 물게 해 줘. 네가 나의 공범자 씨인지, 내 사냥감인지 확인해 볼래.",
+    ContentTC = "親愛的，你有著潔白的、令人著迷的脖頸……讓我咬一口吧，看看你究竟是我的共犯，還是我的獵物？",
+    TextMapContent = "亲爱的，你有着洁白的、令人着迷的脖颈……让我咬一口吧，看看你究竟是我的共犯，还是我的猎物？",
+    TextMapId = "voice_ch_char_Kajia01_vo_gain"
+  },
+  voice_ch_char_Kajia01_vo_skill02_r01 = {
+    ContentEN = "Let the feast begin.",
+    ContentFR = "Que commence ce festin sanglant— !",
+    ContentJP = "アハッ！真っ赤に咲きな！",
+    ContentKR = "피의 연회를 시작하자——",
+    ContentTC = "讓這場血宴開席吧——",
+    TextMapContent = "让这场血宴开席吧——",
+    TextMapId = "voice_ch_char_Kajia01_vo_skill02_r01"
+  },
+  voice_ch_char_Kajia01_vo_skill02_r02 = {
+    ContentEN = "Shh... the prey is here.",
+    ContentFR = "Chut... La proie approche...",
+    ContentJP = "あぁら、もう逃げるの？",
+    ContentKR = "쉿, 사냥감이 나타났어...",
+    ContentTC = "噓，獵物來了……",
+    TextMapContent = "嘘，猎物来了……",
+    TextMapId = "voice_ch_char_Kajia01_vo_skill02_r02"
+  },
+  voice_ch_char_Kajia01_vo_skill02_r03 = {
+    ContentEN = "Give me everything you have.",
+    ContentFR = "Sois sage... et offre-moi tout ce que tu es.",
+    ContentJP = "フフ――最後まで楽しませてよねぇ！",
+    ContentKR = "얌전히 네 모든 걸 바쳐.",
+    ContentTC = "乖乖獻上你的全部吧。",
+    TextMapContent = "乖乖献上你的全部吧。",
+    TextMapId = "voice_ch_char_Kajia01_vo_skill02_r03"
+  },
+  voice_ch_char_Kajia_vo_appear = {
+    ContentEN = "Ah, you remember me? I'm so touched!",
+    ContentFR = "Tu pensais encore à moi ? Je suis tellement touchée !",
+    ContentJP = "あら、私のこと思い出してくれたの？うれしい♪",
+    ContentKR = "나 기억나? 진짜 감동이야!",
+    ContentTC = "想起我了？人家好感動！",
+    TextMapContent = "想起我了？人家好感动！",
+    TextMapId = "voice_ch_char_Kajia_vo_appear"
+  },
+  voice_ch_char_Kajia_vo_battleidle = {
+    ContentEN = "Hey, don't just stand there. Time waits for no one, and chaos is best served fresh.",
+    ContentFR = "Hé, hé ! Ne reste pas à rêvasser ! Le temps est fait pour semer le chaos !",
+    ContentJP = "ほら、ぼーっとしない。せっかくなら、もっと面白いことしなくちゃ♪",
+    ContentKR = "저기, 멍하니 있지 마! 가만있을 시간 있으면 한바탕 뒤집어 줘야지!",
+    ContentTC = "喂喂，別發呆呀！時間就是用來製造混亂的！",
+    TextMapContent = "喂喂，别发呆呀！时间就是用来制造混乱的！",
+    TextMapId = "voice_ch_char_Kajia_vo_battleidle"
+  },
+  voice_ch_char_Kajia_vo_battlestart = {
+    ContentEN = "I...am... re~a~dy~☆",
+    ContentFR = "Oui oui, je suis~ prête~☆",
+    ContentJP = "はぁい、準備できてまぁす♪",
+    ContentKR = "응응, 준~비~끝~났~어☆",
+    ContentTC = "嗯嗯，准~備~好~啦☆",
+    TextMapContent = "嗯嗯，准~备~好~啦☆",
+    TextMapId = "voice_ch_char_Kajia_vo_battlestart"
+  },
+  voice_ch_char_Kajia_vo_be_hit_heavy_r01 = {
+    ContentEN = "You hurt me!",
+    ContentFR = "Tu m’as fait mal, là !",
+    ContentJP = "いったぁい……もう！",
+    ContentKR = "아프잖아!",
+    ContentTC = "弄疼人家了！",
+    TextMapContent = "弄疼人家了！",
+    TextMapId = "voice_ch_char_Kajia_vo_be_hit_heavy_r01"
+  },
+  voice_ch_char_Kajia_vo_be_hit_heavy_r02 = {
+    ContentEN = "For real?",
+    ContentFR = "Tu es sérieux ?",
+    ContentJP = "へぇ、本気なんだ？",
+    ContentKR = "진심이야?",
+    ContentTC = "來真的？",
+    TextMapContent = "来真的？",
+    TextMapId = "voice_ch_char_Kajia_vo_be_hit_heavy_r02"
+  },
+  voice_ch_char_Kajia_vo_birthday = {
+    ContentEN = "Happy birthday! As a gift, I promise not to cause any trouble — at least until you blow out the candles! Wondering what happens after that? Hehe... guess what it is, and if you're right, I'll give you an even better reward. One you won't forget~",
+    ContentFR = "Joyeux anniversaire ! Comme cadeau, je te promets exceptionnellement de ne rien faire exploser aujourd’hui... Du moins, jusqu’à ce que tu aies fini de souffler tes bougies ! Tu te demandes ce qui arrivera après ? Hihi... devine donc ! Si tu trouves, tu auras droit à une récompense encore meilleure. Je te garantis que tu t’en souviendras longtemps~",
+    ContentJP = "\n    \nお誕生日おめでとう。今日は特別に、何も壊さないって約束してあげる。――あんたがロウソクを吹き消すまでは、ね♪その後？…さぁ、どうなるでしょう。ふふっ、当てられたら、とびきりのご褒美をあげる。忘れられないやつ。\n  \n ",
+    ContentKR = "생일 축하해! 오늘은 널 위한 포상으로 아무것도 망가뜨리지 않을게. 네가 촛불을 끄기 전까지만! 촛불이 다 꺼지면 무슨 일이 생길 것 같아? 후후, 맞혀 봐. 맞히면 더 좋은 상이 기다리고 있어~ 절대 잊지 못할 걸?",
+    ContentTC = "生日快樂！作為給你的獎勵，今天人家破例承諾不搞任何破壞——至少在你吹完蠟燭之前！你說吹完蠟燭會發生什麼？嘻嘻，猜猜看呀，猜中了有更好的獎勵喲，保證讓你印象深刻～",
+    TextMapContent = "生日快乐！作为给你的奖励，今天人家破例承诺不搞任何破坏——至少在你吹完蜡烛之前！你说吹完蜡烛会发生什么？嘻嘻，猜猜看呀，猜中了有更好的奖励哟，保证让你印象深刻～",
+    TextMapId = "voice_ch_char_Kajia_vo_birthday"
+  },
+  voice_ch_char_Kajia_vo_companio_01 = {
+    ContentEN = "Well, well. A connoisseur of explosions, and the Empire's loyal hound. If only the timing were right, I'd love to make a little bet with you. See whose art burns brighter. How about we stake it on your dear princess's safety?",
+    ContentFR = "Oh, regardez-moi ça... Une experte en explosions, le fidèle chien de chasse de l’Empire ! Si le moment était mieux choisi, je te proposerais bien un pari pour voir lequel de nous deux maîtrise le mieux l’art des explosions... Avec la vie de ta chère maîtresse comme enjeu. Qu’en dis-tu ?",
+    ContentJP = "あら、爆破の専門家にして、帝国の忠犬さん。こんな状況じゃなきゃ、どっちの腕が上か賭けてみたかったんだけど……そうねぇ、あんたのお嬢様を賭け金にするのはどう？",
+    ContentKR = "어머나? 폭발 전문가에 제국의 충실한 사냥개라니! 상황이 이렇지만 않았어도, 너하고 나 중에서 누가 더 화끈하게 터뜨리나 내기라도 하는 건데... 네 아가씨의 안전을 걸고 말이지. 어때?",
+    ContentTC = "瞧，一位爆炸的行家，帝國忠心的獵犬！要不是時機不對，真想和你打一場賭，看看誰的爆炸技藝更加高超……就以你家大小姐的安危為賭注，如何？",
+    TextMapContent = "瞧，一位爆炸的行家，帝国忠心的猎犬！要不是时机不对，真想和你打一场赌，看看谁的爆炸技艺更加高超……就以你家大小姐的安危为赌注，如何？",
+    TextMapId = "voice_ch_char_Kajia_vo_companio_01"
+  },
+  voice_ch_char_Kajia_vo_companio_02_1 = {
+    ContentEN = "Oh, jewel of the Empire, Her Highness Flodia... Are you truly content to be kept in a gilded cage by your own uncle?",
+    ContentFR = "La perle de l’Empire, la noble princesse Flodia... Tu acceptes vraiment de rester enfermée par ton oncle, à vivre éternellement comme un oiseau doré dans une cage ?",
+    ContentJP = "帝国の至宝、フロレンティア殿下……本当に、叔父様に飼われたまま、一生鳥籠の中で歌ってるつもり？",
+    ContentKR = "제국의 빛나는 진주이자 고귀하신 플로렌티아 전하... 계속 숙부 뜻대로 움직이면서, 새장 속 카나리아로 살 생각이야?",
+    ContentTC = "帝國的明珠，尊貴的芙羅蒂婭殿下……你真的甘願被你的叔父圈養起來，一直做籠子裡的金絲雀嗎？",
+    TextMapContent = "帝国的明珠，尊贵的芙罗蒂娅殿下……你真的甘愿被你的叔父圈养起来，一直做笼子里的金丝雀吗？",
+    TextMapId = "voice_ch_char_Kajia_vo_companio_02_1"
+  },
+  voice_ch_char_Kajia_vo_companio_02_2 = {
+    ContentEN = "Why not join the Forsakens instead? We'll sweep away the rotten shell of Hyperborea, and set you right on the throne. Does that sound tempting?",
+    ContentFR = "Pourquoi ne pas rejoindre les Déchus ? Nous réduirons nous-mêmes en poussière la carcasse pourrie et rongée de l’Empire Hyperboréen... puis nous te placerons sur le trône. Cette proposition ne te tente pas ?",
+    ContentJP = "いっそフォーセイクン同盟にいらっしゃいな。ヒュペリアの腐ったところは、私たちが綺麗に片づけてあげる。そのあとは、あなたを王座まで送り届けてあげる。――少しくらい、心が揺れたんじゃない？",
+    ContentKR = "차라리 우리 포세이큰 동맹에 들어와. 우리 손으로 썩어 빠진 휘페르보레아 제국을 갈아엎고, 널 왕좌에 앉혀 줄게. 이 정도면, 꽤 솔깃하지 않아?",
+    ContentTC = "不如加入我們神棄者同盟吧。同盟會親手清掃海伯利亞那腐朽蛀空的軀殼，然後再將你送上王座，這個提議能不能讓你心動？",
+    TextMapContent = "不如加入我们神弃者同盟吧。同盟会亲手清扫海伯利亚那腐朽蛀空的躯壳，然后再将你送上王座，这个提议能不能让你心动？",
+    TextMapId = "voice_ch_char_Kajia_vo_companio_02_2"
+  },
+  voice_ch_char_Kajia_vo_companio_03 = {
+    ContentEN = "Could you make me a drink? Oh, don't look at me like that. I know how to behave as a guest. I'm not going to blow anything up.",
+    ContentFR = "Tu pourrais me préparer un verre... ? Hé, ne me regarde pas comme ça ! Puisque j’ai été invitée ici, je ne vais rien détruire. Je connais quand même les bonnes manières lorsqu’on est reçue chez quelqu’un !",
+    ContentJP = "ねぇ、一杯作ってくれない？ ……ちょっと、その警戒丸出しの目は何よぉ。招かれて来たんだから、ここで暴れたりしないって。客としての礼儀くらい、私だってわきまえてるわ。",
+    ContentKR = "술 한 잔 만들어 줄래? ...저기, 그렇게 경계심 가득한 눈으로 보지 말아 줄래! 초대받아서 온 거니까, 여기서만큼은 얌전히 있을 거야. 나도 손님의 예의 정도는 알거든?!",
+    ContentTC = "可以給我調一杯酒嗎……喂，不要用這種提防的眼神看著人家啦！既然我被邀請到這裡來，就不會對這裡做什麼破壞，這點做客的禮儀我還是明白的！",
+    TextMapContent = "可以给我调一杯酒吗……喂，不要用这种提防的眼神看着人家啦！既然我被邀请到这里来，就不会对这里做什么破坏，这点做客的礼仪我还是明白的！",
+    TextMapId = "voice_ch_char_Kajia_vo_companio_03"
+  },
+  voice_ch_char_Kajia_vo_die_r01 = {
+    ContentEN = "Oops... went a bit too far.",
+    ContentFR = "Oups... J’ai un peu trop joué...",
+    ContentJP = "あぁ……ちょっと、遊びすぎたかも……",
+    ContentKR = "까불다가... 완전 망했다...",
+    ContentTC = "不小心……玩脫了呢……",
+    TextMapContent = "不小心……玩脱了呢……",
+    TextMapId = "voice_ch_char_Kajia_vo_die_r01"
+  },
+  voice_ch_char_Kajia_vo_die_r02 = {
+    ContentEN = "Didn't see that one coming...",
+    ContentFR = "Je n’aurais jamais cru... tomber dans un piège pareil...",
+    ContentJP = "まさか……ここでやられるなんてね……",
+    ContentKR = "어이없는 실수를 해 버렸네...",
+    ContentTC = "竟然陰溝裡翻船了……",
+    TextMapContent = "竟然阴沟里翻船了……",
+    TextMapId = "voice_ch_char_Kajia_vo_die_r02"
+  },
+  voice_ch_char_Kajia_vo_fail = {
+    ContentEN = "I'm sorry, I surrender — just kidding!",
+    ContentFR = "D’accord, d’accord, c’est ma faute~ Je me rends, je me rends... Je plaisante !",
+    ContentJP = "ごめんなさぁい、もうしませぇん。降参、降参――……なーんてね♪",
+    ContentKR = "내가 잘못했어. 항복할—— 리가 없잖아!",
+    ContentTC = "我錯了嘛，投降投降——才怪！",
+    TextMapContent = "我错了嘛，投降投降——才怪！",
+    TextMapId = "voice_ch_char_Kajia_vo_fail"
+  },
+  voice_ch_char_Kajia_vo_gain = {
+    ContentEN = "Oops, you caught me? What a shame... I was having such a good time.",
+    ContentFR = "Oh, tu m’as démasquée ? Quel dommage... Je n’ai pas encore assez joué...",
+    ContentJP = "あぁら、捕まっちゃった？ざぁんねん。私、まだ遊び足りないのにぃ……",
+    ContentKR = "어라, 잡혀 버렸네? 더 놀고 싶었는데, 아쉬운걸...",
+    ContentTC = "哎呀，被你捉到了？真可惜，我還沒玩夠呢……",
+    TextMapContent = "哎呀，被你捉到了？真可惜，我还没玩够呢……",
+    TextMapId = "voice_ch_char_Kajia_vo_gain"
+  },
+  voice_ch_char_Kajia_vo_idle = {
+    ContentEN = "Hmm... something's missing today. Oh, right. The smell of gunpowder. A day without an explosion is just incomplete!",
+    ContentFR = "Hm... J’ai l’impression qu’il manque quelque chose aujourd’hui. Ah, oui ! C’est l’odeur merveilleuse de la poudre et de la fumée ! Une journée sans explosion n’est pas une vraie journée !",
+    ContentJP = "ん～……なんか足りないと思ったら、火薬の匂いか。爆発のひとつもない一日って、どうしてこんなに退屈なのかしら。",
+    ContentKR = "음... 오늘은 뭔가 좀 허전한걸. 아, 그거다. 황홀한 화약 냄새가 안 나네! 폭발음이 들리지 않는 하루는 역시 뭔가 빠진 것 같다니까!",
+    ContentTC = "嗯……總覺得今天少了點什麼。啊，對了，是硝煙美妙的氣味！沒有爆炸聲的一天是不完整的！",
+    TextMapContent = "嗯……总觉得今天少了点什么。啊，对了，是硝烟美妙的气味！没有爆炸声的一天是不完整的！",
+    TextMapId = "voice_ch_char_Kajia_vo_idle"
+  },
+  voice_ch_char_Kajia_vo_lvup = {
+    ContentEN = "Thanks for the sponsorship! Now I can upgrade my little toys again.",
+    ContentFR = "Merci pour le financement ! Mes petits jouets vont encore pouvoir être améliorés~",
+    ContentJP = "ありがと♪これで私の可愛いオモチャたちを、もっと素敵に改造できるわ。",
+    ContentKR = "후원 고마워! 덕분에 내 장난감들을 업그레이드할 수 있겠어~",
+    ContentTC = "感謝贊助！這下我的小玩具們又可以升級了～",
+    TextMapContent = "感谢赞助！这下我的小玩具们又可以升级了～",
+    TextMapId = "voice_ch_char_Kajia_vo_lvup"
+  },
+  voice_ch_char_Kajia_vo_revive = {
+    ContentEN = "I'm back! Surprised?",
+    ContentFR = "Me revoilà ! Surprise, hein ?",
+    ContentJP = "ただいま～。驚いた？",
+    ContentKR = "누가 다시 돌아왔게! 깜짝 놀랐지?",
+    ContentTC = "人家又回來啦！驚不驚喜？",
+    TextMapContent = "人家又回来啦！惊不惊喜？",
+    TextMapId = "voice_ch_char_Kajia_vo_revive"
+  },
+  voice_ch_char_Kajia_vo_skill01_r01 = {
+    ContentEN = "Do you like it?",
+    ContentFR = "Ça te plaît ?",
+    ContentJP = "気に入った？",
+    ContentKR = "마음에 들어?",
+    ContentTC = "喜歡嗎？",
+    TextMapContent = "喜欢吗？",
+    TextMapId = "voice_ch_char_Kajia_vo_skill01_r01"
+  },
+  voice_ch_char_Kajia_vo_skill01_r02 = {
+    ContentEN = "Try this on!",
+    ContentFR = "Goûte donc ça !",
+    ContentJP = "じゃ、これはどう？",
+    ContentKR = "이거나 먹어랏!",
+    ContentTC = "嘗嘗這個！",
+    TextMapContent = "尝尝这个！",
+    TextMapId = "voice_ch_char_Kajia_vo_skill01_r02"
+  },
+  voice_ch_char_Kajia_vo_skill02_r01 = {
+    ContentEN = "Let the fireworks climb higher!",
+    ContentFR = "Faisons un feu d’artifice encore plus grandiose !",
+    ContentJP = "さぁ、もっと派手に咲いて！",
+    ContentKR = "이번엔 불꽃을 더 크게 터뜨려 보자!",
+    ContentTC = "讓煙花來得更盛大一點吧！",
+    TextMapContent = "让烟花来得更盛大一点吧！",
+    TextMapId = "voice_ch_char_Kajia_vo_skill02_r01"
+  },
+  voice_ch_char_Kajia_vo_skill02_r02 = {
+    ContentEN = "A salute to the show!",
+    ContentFR = "Un feu d’artifice pour ce magnifique spectacle !",
+    ContentJP = "せっかくの見せ場よ――派手にいきましょ！",
+    ContentKR = "멋진 볼거리엔 축포가 있어야지!",
+    ContentTC = "為這場好戲獻上禮炮！",
+    TextMapContent = "为这场好戏献上礼炮！",
+    TextMapId = "voice_ch_char_Kajia_vo_skill02_r02"
+  },
+  voice_ch_char_Kajia_vo_skill02_r03 = {
+    ContentEN = "Hehe... Like the gift?",
+    ContentFR = "Tu aimes mon cadeau ?",
+    ContentJP = "アハッ、素敵なプレゼントでしょ？",
+    ContentKR = "내 선물이 마음에 들어?",
+    ContentTC = "喜歡這個禮物嗎？",
+    TextMapContent = "喜欢这个礼物吗？",
+    TextMapId = "voice_ch_char_Kajia_vo_skill02_r03"
+  },
+  voice_ch_char_Kajia_vo_topic_01_1 = {
+    ContentEN = "Oh? Are you jealous of a machine?",
+    ContentFR = "Quoi ? Tu serais {性别:jaloux|jalouse} ?",
+    ContentJP = "あぁら、妬いてるの？",
+    ContentKR = "왜? 질투 나?",
+    ContentTC = "怎麼？吃醋啦？",
+    TextMapContent = "怎么？吃醋啦？",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_01_1"
+  },
+  voice_ch_char_Kajia_vo_topic_01_2 = {
+    ContentEN = "Hey, don't go! I was just getting started.",
+    ContentFR = "Hé, ne pars pas ! Je m’ennuie, moi.",
+    ContentJP = "あっ、待って待ってぇ。私、退屈してるのよぉ？",
+    ContentKR = "에이, 가지 마. 나 지금 심심하단 말이야.",
+    ContentTC = "哎，別走別走，人家正無聊呢。",
+    TextMapContent = "哎，别走别走，人家正无聊呢。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_01_2"
+  },
+  voice_ch_char_Kajia_vo_topic_01_3 = {
+    ContentEN = "You know what I think? Machines are so much cuter than people. People lie, they stab you in the back, they'd sell out their own mother for a coin. But machines? Give them a gear, and they'll keep ticking for you forever. No questions asked.",
+    ContentFR = "Tu sais ? Les machines sont bien plus adorables que les humains. Les humains mentent, trahissent, vendent même leurs proches... mais pas les machines. Donne-lui simplement une vis, et son cœur mécanique tournera pour toi éternellement.",
+    ContentJP = "知ってる？機械って、人間なんかよりずぅっと可愛いの。人間は嘘をつくし、裏切るし、親しい相手だって平気で売る。でも機械は違う。ネジを一本くれてやれば、その心臓はずっとあんたのために回り続けるのよ。",
+    ContentKR = "그거 알아? 사람보단 기계가 훨씬 더 귀엽다는 거? 사람은 속이고, 배신하고, 자기 친구까지 팔아먹지만, 기계는 안 그러거든. 네가 나사 하나만 조여 줘도, 동력의 심장은 영원히 널 위해 뛰어.",
+    ContentTC = "你知道嗎？機械比人類可愛多了。人類會撒謊，會背叛，會出賣自己的親朋好友，但機械不會。你給它一顆螺絲，它的動力心臟就永遠為你轉動。",
+    TextMapContent = "你知道吗？机械比人类可爱多了。人类会撒谎，会背叛，会出卖自己的亲朋好友，但机械不会。你给它一颗螺丝，它的动力心脏就永远为你转动。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_01_3"
+  },
+  voice_ch_char_Kajia_vo_topic_01_4 = {
+    ContentEN = "Pity, really. No matter how harmless a machine looks, you people always find a way to turn it into a weapon.",
+    ContentFR = "Dommage que même les machines les plus adorables et inoffensives puissent être transformées par des gens comme vous en outils pour tuer.",
+    ContentJP = "ま、それだけ可愛くて無害な機械も――あんたたちみたいなのにかかれば、人殺しの道具にされちゃうんだけど。",
+    ContentKR = "너무나 안타까운 사실은—— 아무리 귀엽고, 순진한 기계라도 너희 손에 들어가면 사람의 목숨을 빼앗는 도구가 되어 버린다는 거야.",
+    ContentTC = "只可惜——再可愛再無害的機械，也會被你們這些傢伙改造成殺人的工具啊。",
+    TextMapContent = "只可惜——再可爱再无害的机械，也会被你们这些家伙改造成杀人的工具啊。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_01_4"
+  },
+  voice_ch_char_Kajia_vo_topic_01_5 = {
+    ContentEN = "So I have to do it myself. I have to make them innocent again. Like — boom!",
+    ContentFR = "Alors je dois m’en charger moi-même, pour leur rendre leur apparence « pure »... Par exemple, avec une belle explosion !",
+    ContentJP = "だから私が直々に、「綺麗」な姿に戻してあげるの。たとえば――ドカンッ！ってね。",
+    ContentKR = "그러니까 어쩔 수 없이 내가 직접 그 친구들이 '순진무구'한 모습을 되찾게 해 줘야 하는 거지... 콰쾅! 하고 말이야.",
+    ContentTC = "所以我只好親自動手，讓它們變回「純潔」的樣子了——比如，轟地一下！",
+    TextMapContent = "所以我只好亲自动手，让它们变回“纯洁”的样子了——比如，轰地一下！",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_01_5"
+  },
+  voice_ch_char_Kajia_vo_topic_02_1 = {
+    ContentEN = "Only hate? That's a bit narrow, don't you think? Call it love and hate. That's the complicated heart of a grown-up like me.",
+    ContentFR = "Tu réduis un peu trop les choses, tu ne trouves pas~ ? Il faudrait plutôt parler d’amour et de haine entremêlés. Après tout, c’est ça qui rend les sentiments des adultes si compliqués !",
+    ContentJP = "あぁら、その言い方じゃ片手落ちね。愛憎入り混じってる、が正解。大人の心って複雑なのよぉ？",
+    ContentKR = "그렇게 단순히 표현하면 섭섭하지~ 애증의 관계라고 해 줘. 그래야 어른들의 복잡 미묘한 감정이 잘 드러날 거 아냐!",
+    ContentTC = "你這樣概括有點狹隘了哦～要說愛恨交加才對嘛，這才符合我們成年人複雜的心境！",
+    TextMapContent = "你这样概括有点狭隘了哦～要说爱恨交加才对嘛，这才符合我们成年人复杂的心境！",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_02_1"
+  },
+  voice_ch_char_Kajia_vo_topic_02_2 = {
+    ContentEN = "Of course. Love the peculiar little scenes, always something to keep me amused.",
+    ContentFR = "Bien sûr que oui... J’aime surtout le fait qu’il soit rempli de choses inattendues, au point de me faire découvrir tant de merveilles !",
+    ContentJP = "もちろん。あそこって本当に何でもありで、私をいっつも驚かせてくれるんだもの。",
+    ContentKR = "그야 물론... 사람 눈을 휘둥그레지게 만드는 기상천외한 부분들이지!",
+    ContentTC = "當然是……愛它無奇不有，讓人家大開眼界啦！",
+    TextMapContent = "当然是……爱它无奇不有，让人家大开眼界啦！",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_02_2"
+  },
+  voice_ch_char_Kajia_vo_topic_02_3 = {
+    ContentEN = "You know what they do to Charon kids when they beg on the streets? The adults make them knock their heads on the ground, over and over, until they're amused enough to toss a single coin.",
+    ContentFR = "Tu sais ce que font ces adultes lorsqu’ils voient un enfant Charon mendier dans la rue ? Ils le forcent à se prosterner encore et encore, jusqu’à ce que leurs rires retentissent... et seulement alors ils acceptent de lui jeter une pièce de cuivre.",
+    ContentJP = "カロンの子供が道端で物乞いしてるとき、通りすがりの「お偉いさん」が何するか知ってる？地面に額をゴンゴン打ちつけさせるの。自分たちが笑い飽きるまでね。で、ようやく銅貨を一枚、ぽいっ。",
+    ContentKR = "카론 아이들이 길거리에서 구걸할 때, 지나가는 귀족이란 작자들이 어떻게 하는지 알아? 땅바닥에 머리를 쿵쿵 찧으면서 절하게 만들어. 자기들이 깔깔 웃을 때까지 말이야. 그러고 나서야 동전 한 닢을 던져 주지.",
+    ContentTC = "你知道卡戎的孩子在街邊乞討時，路過的那些大人們會怎麼做嗎？他們會讓你在地上咚咚地磕頭，直到逗到他們哈哈大笑，才願意扔給你一枚銅板。",
+    TextMapContent = "你知道卡戎的孩子在街边乞讨时，路过的那些大人们会怎么做吗？他们会让你在地上咚咚地磕头，直到逗到他们哈哈大笑，才愿意扔给你一枚铜板。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_02_3"
+  },
+  voice_ch_char_Kajia_vo_topic_02_4 = {
+    ContentEN = "All it takes is one coin, and they think they own the right to walk all over someone. That's Hyperborea for you. Fascinating, isn't it?",
+    ContentFR = "Avec une simple pièce de cuivre de plus dans leur main, ces adultes pensent avoir acquis un pouvoir immense et se permettent d’écraser la dignité des autres... Voilà ce qu’est l’Empire Hyperboréen. Fascinant, non ?",
+    ContentJP = "たった一枚の銅貨を持ってるだけで、自分には人の尊厳を踏みにじる権利まであるって思い込める。――それがヒュペリア。ねぇ、面白いでしょう？",
+    ContentKR = "고작 손에 동전 한 닢 더 가지고 있다고, 그 인간들은 자기한테 남의 존엄을 마음대로 짓밟아도 되는 엄청난 권력이라도 생긴 줄 안다니까... 그게 바로 휘페르보레아야. 재미있지?",
+    ContentTC = "僅僅是手裡多了一枚銅板，這些大人就以為自己有了天大的權力，可以隨便踐踏別人的尊嚴……這就是海伯利亞，有意思嗎？",
+    TextMapContent = "仅仅是手里多了一枚铜板，这些大人就以为自己有了天大的权力，可以随便践踏别人的尊严……这就是海伯利亚，有意思吗？",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_02_4"
+  },
+  voice_ch_char_Kajia_vo_topic_02_5 = {
+    ContentEN = "As for hate? I hate that it's still standing, that it's not ashes yet. But when the flames finally reach the Empire, I'm sure you'll appreciate the view I've been working on. Don't you think?",
+    ContentFR = "Quant à la haine... Bien sûr que je hais le fait qu’un endroit pareil existe encore, sans que je l’aie réduit en cendres ! Le jour où les flammes consumeront tout l’Empire, tu admireras sûrement le spectacle magnifique que j’aurai créé, n’est-ce pas ?",
+    ContentJP = "で、嫌いなところは……そんな場所が今の今まで骨も残らず灰になってないことよ！帝国じゅうが真っ赤に燃え上がる日には、私の最高傑作、ちゃぁんと見届けてよね？",
+    ContentKR = "증오하는 이유야 당연히, 아직도 그딴 곳을 싹 불태워 잿더미로 만들지 못했으니까! 나중에 제국 전체가 불길에 휩싸이는 날이 오면, 너도 내가 만들어 낸 아름다운 광경을 감상해 줄 거지?",
+    ContentTC = "至於恨，當然是恨這樣一個地方居然到現在還沒被我挫骨揚灰，燃成灰燼！等到火光燒遍帝國的那一天，你一定會欣賞我製造出來的絕美的景象，對嗎？",
+    TextMapContent = "至于恨，当然是恨这样一个地方居然到现在还没被我挫骨扬灰，燃成灰烬！等到火光烧遍帝国的那一天，你一定会欣赏我制造出来的绝美的景象，对吗？",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_02_5"
+  },
+  voice_ch_char_Kajia_vo_topic_03_1 = {
+    ContentEN = "Oh, dear. Asking a lady about her past. That's quite forward of you.",
+    ContentFR = "Oh là là... Demander à une dame de parler de son passé, c’est très impoli.",
+    ContentJP = "あらぁ、レディの過去を詮索するなんて失礼じゃない？",
+    ContentKR = "어머, 숙녀의 과거를 묻는 건 예의가 아닌데.",
+    ContentTC = "哎呀，打聽淑女的過去可是很失禮的。",
+    TextMapContent = "哎呀，打听淑女的过去可是很失礼的。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_03_1"
+  },
+  voice_ch_char_Kajia_vo_topic_03_2 = {
+    ContentEN = "But... if you really are curious, I could make up a nice, tragic little story for you. Heartbreaking, I promise. Might even make you cry.",
+    ContentFR = "Mais... si tu veux vraiment savoir, je peux toujours t’inventer une histoire triste et émouvante. Je te garantis que tu en pleureras !",
+    ContentJP = "でも……そんなに知りたいなら、胸が潰れそうなくらい悲惨で感動的なお話、ひとつ作ってあげてもいいわよ？絶対泣かせてあげる。",
+    ContentKR = "그래도... 정 알고 싶다면, 감동적이면서도 비참한 이야기를 하나 지어내 줄게. 듣고 나면 펑펑 울게 될걸!",
+    ContentTC = "不過……如果你真的想知道，我倒是可以編一個又感人又悲慘的故事給你聽，保證讓你哭出來哦！",
+    TextMapContent = "不过……如果你真的想知道，我倒是可以编一个又感人又悲惨的故事给你听，保证让你哭出来哦！",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_03_2"
+  },
+  voice_ch_char_Kajia_vo_topic_03_3 = {
+    ContentEN = "Once upon a time, there was a ragged little girl who wandered the slums with frozen feet, selling matches just to afford a scrap of bread...",
+    ContentFR = "Par exemple... Il était une fois une petite fille pauvre, vêtue de haillons, qui errait chaque jour dans les bas-fonds avec les pieds presque gelés... Elle ne pouvait survivre qu’en vendant des allumettes pour gagner quelques maigres pièces de pain...",
+    ContentJP = "たとえばぁ……むかぁしむかし、ぼろぼろの服を着た女の子がいました。凍えそうな足を引きずって貧民街をさまよい、マッチを売って、ほんの少しのパン代を――",
+    ContentKR = "예를 들면... 옛날 옛날에 누더기나 입고 다니는 한 소녀가 있었어. 매일 꽁꽁 언 발을 끌고 빈민가를 헤매면서, 성냥을 팔아 겨우 빵 살 푼돈을 벌었지...",
+    ContentTC = "比如說……很久很久以前，有一個衣衫襤褸的小女孩，她每天拖著快凍僵的雙腳徘徊在貧民窟里，只能靠賣火柴來掙取一點可憐的麵包錢……",
+    TextMapContent = "比如说……很久很久以前，有一个衣衫褴褛的小女孩，她每天拖着快冻僵的双脚徘徊在贫民窟里，只能靠卖火柴来挣取一点可怜的面包钱……",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_03_3"
+  },
+  voice_ch_char_Kajia_vo_topic_03_4 = {
+    ContentEN = "Aww, so impatient. That's not how you win my heart, you know.",
+    ContentFR = "Bouhou... Avec si peu de patience, tu n’arriveras jamais à gagner le cœur d’une fille !",
+    ContentJP = "えぇ～、つれないなぁ。そんなにせっかちじゃ、{性别：女の子|私}のハートなんて掴めないわよぉ？",
+    ContentKR = "흑흑, 소녀의 마음을 얻으려면 참을성이 있어야 하는 법이야!",
+    ContentTC = "嗚嗚，這麼沒耐心，可是得不到女孩子的心的哦！",
+    TextMapContent = "呜呜，这么没耐心，可是得不到女孩子的心的哦！",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_03_4"
+  },
+  voice_ch_char_Kajia_vo_topic_04_1 = {
+    ContentEN = "Huh? You mean the old lady? Maybe. Annoying as hell, always nagging. But... she wasn't bad, I guess.",
+    ContentFR = "Hm ? Tu veux parler de... la vieille dame ? On peut dire ça. Elle était insupportable, toujours à me faire la morale... mais bon, elle n’était pas si mauvaise.",
+    ContentJP = "ん？ああ……あのババアのこと？まぁ、先生っちゃ先生ね。うるさいし、毎日ぐちぐち説教するし。でも……悪いヤツじゃなかったわ。",
+    ContentKR = "응? 설마... 그 할망구 말하는 거야? 뭐, 만날 잔소리해대는 귀찮은 인간이었지만... 나쁘진 않았어.",
+    ContentTC = "嗯？你難不成說的是……老太婆？算是吧，人特煩，天天嘮叨，但……還不算壞吧。",
+    TextMapContent = "嗯？你难不成说的是……老太婆？算是吧，人特烦，天天唠叨，但……还不算坏吧。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_04_1"
+  },
+  voice_ch_char_Kajia_vo_topic_04_2 = {
+    ContentEN = "She taught me a few things. How to read blueprints, how to take apart the core of a Phoxichor device. Why the sudden interest?",
+    ContentFR = "Elle m’a appris beaucoup de choses : comment dessiner des plans mécaniques, comment démonter la structure interne d’un dispositif en Phoxichor... Pourquoi cette question soudaine ?",
+    ContentJP = "機械図面の描き方とか、イコル装置のコアをどうバラすかとか……いろいろ教わった。――で？急にどうしたの。",
+    ContentKR = "기계 도면 그리는 법이랑 폭시코르에 장착된 코어 해체하는 법 같은 걸 가르쳐 주긴 했는데... 그 할망구 얘긴 갑자기 왜 물어보는 거야?",
+    ContentTC = "她教過我一些東西，包括怎麼畫機械圖紙，怎麼拆解月髓裝置的核心結構……怎麼突然問這個？",
+    TextMapContent = "她教过我一些东西，包括怎么画机械图纸，怎么拆解月髓装置的核心结构……怎么突然问这个？",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_04_2"
+  },
+  voice_ch_char_Kajia_vo_topic_04_3 = {
+    ContentEN = "Ah... Dead. Overdosed on something. Lips went blue, drool running down her face. Not a pretty way to go.",
+    ContentFR = "... Morte. Elle est partie après avoir trop pris de médicaments. Ses lèvres étaient violettes, et elle avait de la bave partout sur le visage... Une fin vraiment peu élégante.",
+    ContentJP = "……死んだわ。薬で身体を悪くして、そのままね。最後は唇まで紫になって、ひどい顔してた。……あのババアらしくない、みっともない最期だったわ。",
+    ContentKR = "...죽었지. 약을 너무 많이 먹어서. 갈 때는 입술은 새파랗게 변하고, 침까지 질질 흘려서, 썩 보기 좋은 모습은 아니었어.",
+    ContentTC = "……死啦。服藥過度走了。走的時候嘴唇都紫了，涎水流了一臉，很不體面。",
+    TextMapContent = "……死啦。服药过度走了。走的时候嘴唇都紫了，涎水流了一脸，很不体面。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_04_3"
+  },
+  voice_ch_char_Kajia_vo_topic_04_4 = {
+    ContentEN = "Why the sorry? You didn't kill her. That old fool was done in by the things she believed in. She thought technology could save the world, that people were fundamentally good. How stupid.",
+    ContentFR = "Ce n’est rien. Pourquoi tu t’excuses ? Ce n’est pas toi qui l’as tuée. Cette vieille dame a été détruite par ce en quoi elle croyait. Elle pensait que la technologie pouvait changer le monde. Elle pensait que la bonté humaine pouvait vaincre la malveillance. Tu ne trouves pas ça naïf ?",
+    ContentJP = "別に。なんであんたが謝るの？あんたのせいじゃないでしょ。あのババアは、自分が信じたものに裏切られただけ。技術で世界は変えられる、人の善意は悪意に勝てる……ねぇ、馬鹿みたいだと思わない？",
+    ContentKR = "괜찮아. 사과는 왜 해? 네가 죽인 것도 아닌데. 그 할망구는 자기 신념 때문에 죽은 거야. 기술이 이 세상을 바꾸고, 인간의 선한 마음이 악한 마음을 이길 수 있다고 믿었거든. 바보 같지 않아?",
+    ContentTC = "沒關係呀，你道歉什麼？她又不是你害死的。那個老太婆是被自己相信的東西害死的，她相信技術能改變世界，相信人性的善意能壓倒惡意，你說傻不傻？",
+    TextMapContent = "没关系呀，你道歉什么？她又不是你害死的。那个老太婆是被自己相信的东西害死的，她相信技术能改变世界，相信人性的善意能压倒恶意，你说傻不傻？",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_04_4"
+  },
+  voice_ch_char_Kajia_vo_topic_04_5 = {
+    ContentEN = "Me? I believe in one good, beautiful explosion — and the world getting a lot simpler afterwards.",
+    ContentFR = "Moi ? Je crois que... après une explosion éclatante, ce monde pourrait devenir beaucoup plus simple.",
+    ContentJP = "私？そうねぇ……派手に一発吹き飛ばせば、面倒なことってだいたい単純になる。そこだけは信じてる♪",
+    ContentKR = "나? 나는... 화려한 폭발이 한 번 휩쓸고 지나가면, 이 세상이 훨씬 단순해질 거라고 믿어.",
+    ContentTC = "我？我相信……一場絢爛的爆炸後，這個世界可以變得簡單很多。",
+    TextMapContent = "我？我相信……一场绚烂的爆炸后，这个世界可以变得简单很多。",
+    TextMapId = "voice_ch_char_Kajia_vo_topic_04_5"
+  },
+  voice_ch_char_Kajia_vo_victory = {
+    ContentEN = "Already done? I was just warming up.",
+    ContentFR = "C’est déjà fini ? Je venais à peine de m’échauffer.",
+    ContentJP = "もう終わり？やっと楽しくなってきたところなのに。",
+    ContentKR = "벌써 끝이야? 이제야 몸 좀 풀렸는데.",
+    ContentTC = "這就結束了？人家才剛剛熱身完呢。",
+    TextMapContent = "这就结束了？人家才刚刚热身完呢。",
+    TextMapId = "voice_ch_char_Kajia_vo_victory"
+  },
+  voice_ch_char_Kajia_vo_welcome = {
+    ContentEN = "Welcome back, my dear accomplice! Beautiful day, isn't it? Fancy making some \"fireworks\" with me?",
+    ContentFR = "Bienvenue à nouveau, mon cher complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?",
+    ContentJP = "おかえり、私の親愛なる共犯者さん！ねぇ、こんな素敵な日はさぁ……ド派手な「花火」でも打ち上げて、景気よくいかない？",
+    ContentKR = "어서 와, 나의 공범자 씨! 날도 좋은데, 기분도 낼 겸 나랑 같이 화려한 '불꽃놀이'라도 해 볼래?",
+    ContentTC = "歡迎回來，我親愛的共犯！這麼美好的一天，想不想和我一起製造一場盛大的「煙花」助助興？",
+    TextMapContent = "欢迎回来，我亲爱的共犯！这么美好的一天，想不想和我一起制造一场盛大的“烟花”助助兴？",
+    TextMapId = "voice_ch_char_Kajia_vo_welcome"
   },
   voice_ch_char_Kami_vo_appear = {
     ContentEN = "Time to stock up on a few bottles for The Asphodel.",

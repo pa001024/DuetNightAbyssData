@@ -2,6 +2,16 @@ local msgpack = require("msgpack_core")
 local Component = {}
 local GM_Command = require("BluePrints.Client.GM_Command")
 local MiscUtils = require("Utils.MiscUtils")
+local GMMaxValue = 1.0E18
+local GMMaxHudValue = 2000000000
+local GMMaxAttack = 1.0E14
+local GMMaxBullet = 100000000
+local GMMaxDamageMultiplier = 10
+
+local function GMSetAttr(Target, AttrName, Value)
+  Target:SetAddAttr(AttrName, "GM", nil)
+  Target:SetAddAttr(AttrName, "GM", Value - Target:GetAttr(AttrName))
+end
 
 function Component:DoBattleCommand(EffectStruct, bPrintToClient, EidFrom)
   local bDistribution = UE4.URuntimeCommonFunctionLibrary.IsDistribution()
@@ -295,7 +305,7 @@ end
 function Component:GM_MaxBullet(Eid)
   local Target = self:GetEntity(Eid)
   assert(Target, self:ShowEidError(Eid))
-  local Change = 1000000
+  local Change = GMMaxBullet
   if Target.RangedWeapon then
     Target.RangedWeapon:SetAttr("BulletMax", Change)
     Target:AddBullet(Change, EGetBulletReason.GMBullet)
@@ -305,7 +315,7 @@ end
 function Component:GM_MaxMagazineBullet(Eid)
   local Target = self:GetEntity(Eid)
   assert(Target, self:ShowEidError(Eid))
-  local Change = 1000000
+  local Change = GMMaxBullet
   Target.RangedWeapon:SetAttr("MagazineCapacity", Change)
   Target.RangedWeapon:AddMagazineBullet(Change)
 end
@@ -313,25 +323,29 @@ end
 function Component:GM_MaxAttack(Eid)
   local Target = self:GetEntity(Eid)
   assert(Target, self:ShowEidError(Eid))
-  local Attribute = Target:GetAttr("Attribute")
-  local AttrName = "ATK_" .. Attribute
-  local Change = 10000000 - Target:GetAttr("ATK")
-  Target:SetAddAttr(AttrName, "GM", Change)
+  local AttrName = "ATK_" .. Target:GetAttr("Attribute")
+  Target:SetAddAttr(AttrName, "GM", nil)
+  Target:CalcATK()
+  Target:SetAddAttr(AttrName, "GM", GMMaxAttack - Target:GetAttr("ATK"))
+  for DamageType in pairs(DataMgr.DamageType) do
+    GMSetAttr(Target, DamageType .. "DamageRate", GMMaxDamageMultiplier - 1)
+  end
+  GMSetAttr(Target, "AlmightyDamageRate", GMMaxDamageMultiplier - 1)
+  GMSetAttr(Target, "MonsterDamageRate", GMMaxDamageMultiplier)
+  GMSetAttr(Target, "SkillIntensity", GMMaxDamageMultiplier)
   Target:CalcATK()
 end
 
 function Component:GM_MaxDefence(Eid)
   local Target = self:GetEntity(Eid)
   assert(Target, self:ShowEidError(Eid))
-  Target:SetAddAttr("DEF", "GM", nil)
-  local Change = 1000000 - Target:GetAttr("DEF")
-  Target:SetAddAttr("DEF", "GM", Change)
+  GMSetAttr(Target, "DEF", GMMaxValue)
 end
 
 function Component:GM_MaxSp(Eid)
   local Target = self:GetEntity(Eid)
   assert(Target, self:ShowEidError(Eid))
-  local Sp = 1000000
+  local Sp = GMMaxHudValue
   Target:SetAttr("MaxSp", Sp)
   Battle(Target):AddSpToTarget(Target, Target, Sp, EChangedSpReason.GMMaximumSp)
 end
@@ -345,9 +359,7 @@ end
 function Component:GM_MaxES(Eid)
   local Target = self:GetEntity(Eid)
   assert(Target, self:ShowEidError(Eid))
-  Target:SetAddAttr("MaxES", "GM", nil)
-  local Change = 10000000 - Target:GetAttr("MaxES")
-  Target:SetAddAttr("MaxES", "GM", Change)
+  GMSetAttr(Target, "MaxES", GMMaxHudValue)
   Battle(self):AddEnergyShield(Target, Target, Target:GetAttr("MaxES"), false, false, "")
 end
 
@@ -360,10 +372,8 @@ end
 function Component:GM_MaxHp(Eid)
   local Target = self:GetEntity(Eid)
   assert(Target, self:ShowEidError(Eid))
-  Target:SetAddAttr("MaxHp", "GM", nil)
-  local Change = 10000000 - Target:GetAttr("MaxHp")
-  Target:SetAddAttr("MaxHp", "GM", Change)
-  Target:AddHp(Target:GetAttr("MaxHp"))
+  GMSetAttr(Target, "MaxHp", GMMaxHudValue)
+  Target:AddHp(Target:GetAttr("MaxHp") - Target:GetAttr("Hp"))
 end
 
 function Component:GM_AddHp(Eid, Value)
@@ -529,10 +539,6 @@ end
 function Component:GM_DamageSyncProfile(PlayerEid, Enable, DamageCount, MaxDamage, HealInterval, MonsterToPlayerDamageCount, MonsterToPlayerMaxDamage)
   local bEnable = tostring(Enable) == "1" or string.lower(tostring(Enable)) == "true"
   UE4.UDamageSyncProfileFunctionLibrary.SetDamageSyncProfile(self, tonumber(PlayerEid) or 0, bEnable, tonumber(DamageCount) or 1000, tonumber(MaxDamage) or 100, tonumber(HealInterval) or 3, tonumber(MonsterToPlayerDamageCount) or 0, tonumber(MonsterToPlayerMaxDamage) or 100)
-end
-
-function Component:GM_ComboCountSyncProfile(PlayerEid, ResultCount)
-  UE4.UGMFunctionLibrary.SyncComboCountResults(self, tonumber(PlayerEid) or 0, tonumber(ResultCount) or 1000)
 end
 
 function Component:GM_RecoverPlayer(PlayerEid, TargetEid, IsBegin, OverrideSpeed)

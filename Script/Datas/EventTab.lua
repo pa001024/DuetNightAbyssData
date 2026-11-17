@@ -831,7 +831,7 @@ return ReadOnly("EventTab", {
     EventTabId = 95,
     EventTabName = "Event_Title_10302101",
     ReddotNode = "Acti_LimitedPrize_10302101",
-    Sequence = 1415
+    Sequence = 1889
   },
   [96] = {
     EventId = {103024},
@@ -884,7 +884,7 @@ return ReadOnly("EventTab", {
     EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Permanent_SoloTreasure.T_Activity_Tab_Sign_Permanent_SoloTreasure'",
     EventTabId = 101,
     EventTabName = "UI_Play_TreasureHunt_Title",
-    ReddotNode = "SoloTreasure_Permanent_TabNew",
+    ReddotNode = "SoloTreasure_Permanent_ActivityTab",
     Sequence = 1502
   },
   [102] = {
@@ -1100,7 +1100,7 @@ return ReadOnly("EventTab", {
     EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Permanent_SoloTreasure.T_Activity_Tab_Sign_Permanent_SoloTreasure'",
     EventTabId = 126,
     EventTabName = "UI_Play_TreasureHunt_Title",
-    ReddotNode = "SoloTreasure_Permanent_TabNew",
+    ReddotNode = "SoloTreasure_Permanent_ActivityTab",
     Sequence = 1670
   },
   [127] = {
@@ -1239,8 +1239,8 @@ return ReadOnly("EventTab", {
   },
   [142] = {
     EventId = {101021},
-    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Warmup_Splise.T_Activity_Tab_Head_Warmup_Splise",
-    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_WarmUp_Splise.T_Activity_Tab_Sign_WarmUp_Splise",
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_SevenDayKajia.T_Activity_Tab_Head_SevenDayKajia'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_SevenDayKajia.T_Activity_Tab_Sign_SevenDayKajia'",
     EventTabId = 142,
     EventTabName = "Event_Title_101021",
     ReddotNode = "Acti_SignInYure",
@@ -1252,7 +1252,7 @@ return ReadOnly("EventTab", {
     EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Permanent_SoloTreasure.T_Activity_Tab_Sign_Permanent_SoloTreasure'",
     EventTabId = 143,
     EventTabName = "UI_Play_TreasureHunt_Title",
-    ReddotNode = "SoloTreasure_Permanent_TabNew",
+    ReddotNode = "SoloTreasure_Permanent_ActivityTab",
     Sequence = 1770
   },
   [144] = {
@@ -1309,6 +1309,123 @@ return ReadOnly("EventTab", {
     ReddotNode = "Acti_JJGame",
     Sequence = 1780
   },
+  [150] = {
+    EventId = {103039},
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Permanent_SoloTreasure.T_Activity_Tab_Head_Permanent_SoloTreasure'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Permanent_SoloTreasure.T_Activity_Tab_Sign_Permanent_SoloTreasure'",
+    EventTabId = 150,
+    EventTabName = "UI_Play_TreasureHunt_Title",
+    ReddotNode = "SoloTreasure_Permanent_ActivityTab",
+    Sequence = 1870
+  },
+  [151] = {
+    EventId = {102007},
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_WorldExplore_V15.T_Activity_Tab_Head_WorldExplore_V15'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_WorldExplore_V15.T_Activity_Tab_Sign_WorldExplore_V15'",
+    EventTabId = 151,
+    EventTabName = "Event_Title_102007",
+    ReddotNode = "Acti_KajiaQuest",
+    Sequence = 1886
+  },
+  [152] = {
+    EventId = {102006},
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Season_01.T_Activity_Tab_Head_Season_01'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Season_01.T_Activity_Tab_Sign_Season_01'",
+    EventTabId = 152,
+    EventTabName = "Event_Title_102006",
+    ReddotNode = "Acti_DNASeasonTab",
+    Sequence = 1898
+  },
+  [153] = {
+    EventId = {108002},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Temple_Solo.T_Activity_Tab_Head_Temple_Solo",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Temple_Solo.T_Activity_Tab_Sign_Temple_Solo",
+    EventTabId = 153,
+    EventTabName = "Event_Tab_108001",
+    ReddotNode = "Acti_TempleTab",
+    Sequence = 1885
+  },
+  [154] = {
+    EventId = {101022},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Warmup_Splise.T_Activity_Tab_Head_Warmup_Splise",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_WarmUp_Splise.T_Activity_Tab_Sign_WarmUp_Splise",
+    EventTabId = 154,
+    EventTabName = "Event_Title_101022",
+    ReddotNode = "Acti_SignInKajia",
+    Sequence = 1888
+  },
+  [155] = {
+    EventId = {105102027},
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_TryOut_Kajia01.T_Activity_Tab_Head_TryOut_Kajia01'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_TryOut_Kajia01.T_Activity_Tab_Sign_TryOut_Kajia01'",
+    EventTabId = 155,
+    EventTabName = "SkinTrialEvent_Title_Kajia",
+    ReddotNode = "Acti_TrailKajiaSkin01",
+    Sequence = 1889
+  },
+  [156] = {
+    EventId = {112007},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_OnlineTime.T_Activity_Tab_Head_OnlineTime",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_OnlineTime.T_Activity_Tab_Sign_OnlineTime",
+    EventTabId = 156,
+    EventTabName = "Event_Tab_112001",
+    ReddotNode = "Acti_OnlineTime",
+    Sequence = 1886
+  },
+  [157] = {
+    EventId = {1030038},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Abyss.T_Activity_Tab_Head_Abyss",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Abyss.T_Activity_Tab_Sign_Abyss",
+    EventTabId = 157,
+    EventTabName = "Abyss_entry",
+    ReddotNode = "Acti_Abyss02",
+    Sequence = 1875
+  },
+  [158] = {
+    EventId = {1030039},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Abyss.T_Activity_Tab_Head_Abyss",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Abyss.T_Activity_Tab_Sign_Abyss",
+    EventTabId = 158,
+    EventTabName = "Abyss_entry",
+    ReddotNode = "Acti_Abyss02",
+    Sequence = 1875
+  },
+  [159] = {
+    EventId = {10300604},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_JJGame.T_Activity_Tab_Head_JJGame",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_JJGame.T_Activity_Tab_Sign_JJGame",
+    EventTabId = 159,
+    EventTabName = "Event_Tab_103006",
+    ReddotNode = "Acti_JJGame",
+    Sequence = 1880
+  },
+  [160] = {
+    EventId = {103009014},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_DoubleMod.T_Activity_Tab_Head_DoubleMod",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_DoubleMod.T_Activity_Tab_Sign_DoubleMod",
+    EventTabId = 160,
+    EventTabName = "Event_Tab_103009001",
+    ReddotNode = "Acti_DoubleMod180",
+    Sequence = 1886
+  },
+  [161] = {
+    EventId = {103009015},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_DoubleMod.T_Activity_Tab_Head_DoubleMod",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_DoubleMod.T_Activity_Tab_Sign_DoubleMod",
+    EventTabId = 161,
+    EventTabName = "Event_Tab_103009001",
+    ReddotNode = "Acti_DoubleMod185",
+    Sequence = 1886
+  },
+  [162] = {
+    EventId = {101023},
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Warmup_Lilikou.T_Activity_Tab_Head_Warmup_Lilikou'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_Warmup_Lilikou.T_Activity_Tab_Sign_Warmup_Lilikou'",
+    EventTabId = 162,
+    EventTabName = "Event_Title_101023",
+    ReddotNode = "Acti_SignInYure",
+    Sequence = 1888
+  },
   [111002] = {
     EventId = {111002},
     EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_GuildWar.T_Activity_Tab_Head_GuildWar",
@@ -1363,6 +1480,15 @@ return ReadOnly("EventTab", {
     ReddotNode = "Acti_SoloRaid",
     Sequence = 1613
   },
+  [111008] = {
+    EventId = {111008},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_GuildWar02.T_Activity_Tab_Head_GuildWar02",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_GuildWar02.T_Activity_Tab_Sign_GuildWar02",
+    EventTabId = 111008,
+    EventTabName = "Event_Raid_Title",
+    ReddotNode = "Acti_SoloRaid",
+    Sequence = 1613
+  },
   [121001] = {
     EventId = {121001},
     EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Coop.T_Activity_Tab_Head_Coop",
@@ -1398,5 +1524,41 @@ return ReadOnly("EventTab", {
     EventTabName = "UI_AsyncCombat_CombatRoom",
     ReddotNode = "Acti_AsyncCombatTab",
     Sequence = 1784
+  },
+  [121005] = {
+    EventId = {121005},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Coop.T_Activity_Tab_Head_Coop",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_TryOut_Coop.T_Activity_Tab_Sign_TryOut_Coop",
+    EventTabId = 121005,
+    EventTabName = "UI_AsyncCombat_CombatRoom",
+    ReddotNode = "Acti_AsyncCombatTab",
+    Sequence = 1784
+  },
+  [121006] = {
+    EventId = {10302105},
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_LimitedPrizePool_NineTails.T_Activity_Tab_Head_LimitedPrizePool_NineTails'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_LimitedPrizePool_NineTails.T_Activity_Tab_Sign_LimitedPrizePool_NineTails'",
+    EventTabId = 121006,
+    EventTabName = "Event_Title_10302105",
+    ReddotNode = "Acti_LimitedPrize_10302105",
+    Sequence = 1890
+  },
+  [121007] = {
+    EventId = {10302005},
+    EventTabBg = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_AccessoryDrop.T_Activity_Tab_Head_AccessoryDrop",
+    EventTabIcon = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_AccessoryDrop.T_Activity_Tab_Sign_AccessoryDrop",
+    EventTabId = 121007,
+    EventTabName = "Event_Title_103020",
+    ReddotNode = "Acti_AccessoryDrop_10302005",
+    Sequence = 1880
+  },
+  [121008] = {
+    EventId = {10302404},
+    EventTabBg = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_SkinCollect_1_6.T_Activity_Tab_Head_SkinCollect_1_6'",
+    EventTabIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Sign_SkinCollect_1_6.T_Activity_Tab_Sign_SkinCollect_1_6'",
+    EventTabId = 121008,
+    EventTabName = "Event_Title_10302404",
+    ReddotNode = "Acti_SkinCollectTab",
+    Sequence = 1888
   }
 })

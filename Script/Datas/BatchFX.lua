@@ -77,6 +77,14 @@ return ReadOnly("BatchFX", {
     SourceEffect = "/Game/Asset/Effect/Niagara/Weapon/Cannon/NS_Chiqiang_Smoke_02.NS_Chiqiang_Smoke_02",
     TargetEffect = "/Game/Asset/Effect/Niagara/Weapon/Cannon/NS_Chiqiang_Smoke_02_Batch.NS_Chiqiang_Smoke_02_Batch"
   },
+  ["/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Bloom_02.NS_Ronghuo_Bloom_02"] = {
+    SourceEffect = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Bloom_02.NS_Ronghuo_Bloom_02",
+    TargetEffect = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Bloom_02_Batch.NS_Ronghuo_Bloom_02_Batch"
+  },
+  ["/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Juji.NS_Ronghuo_Juji"] = {
+    SourceEffect = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Juji.NS_Ronghuo_Juji",
+    TargetEffect = "/Game/Asset/Effect/Niagara/Weapon/Cannon/ronghuo/NS_Ronghuo_Juji_Batch.NS_Ronghuo_Juji_Batch"
+  },
   ["/Game/Asset/Effect/Niagara/Weapon/LingHua/NS_Machinegun_Linghua.NS_Machinegun_Linghua"] = {
     BatchRootMesh = "MainPlayer",
     OnlyRegionOnline = true,

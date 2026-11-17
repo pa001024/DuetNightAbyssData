@@ -225,7 +225,7 @@ local function GuildSendPrivateChat(Context)
       if GuildFullInfo.CardGuildChatOpen then
         CloseFrontUIBeforeNavigate()
         ChatController:OpenView(nil)
-        ChatController:SelectGuildMemberToChat(AvatarInfo.Uid or AvatarInfo.Uuid, nil)
+        ChatController:SelectGuildMemberToChat(AvatarInfo.Uid or AvatarInfo.Uuid, AvatarInfo)
         CloseMenu(Context)
       else
         UIManager:ShowUITip(UIConst.Tip_CommonToast, GText("UI_PrivateChatNotEnabled"))

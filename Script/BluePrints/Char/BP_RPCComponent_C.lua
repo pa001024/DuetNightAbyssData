@@ -177,6 +177,53 @@ function BP_RPCComponent_C:NotifyClientShowTeleportToast()
   EventManager:FireEvent(EventID.OnTeleportReady)
 end
 
+function BP_RPCComponent_C:ClientPlayDeliveryTakeoff_Lua(TeleportTag)
+  local Player = self:GetOwner()
+  if not IsValid(Player) or not Player:IsPlayer() then
+    return
+  end
+  if Player:IsDead() then
+    self:NotifyServerDeliveryTakeoffReady(TeleportTag)
+    return
+  end
+  Player.DungeonDeliveryTakeoffTag = TeleportTag
+  Player:ForceClearActorHideTag()
+  Player:AddDisableInputTag("DeliveryTakeoff")
+  Player:DisablePlayerInputInDeliver(true)
+  for _, Weapon in pairs(Player.Weapons or {}) do
+    Weapon:SetActorHideTag("Delivery", true)
+  end
+  
+  local function RecoverDeliveryState()
+    if not IsValid(Player) or Player.DungeonDeliveryTakeoffTag ~= TeleportTag then
+      return
+    end
+    Player.DungeonDeliveryTakeoffTag = nil
+    Player:SetActorHideTag("DeliveryMontage", false)
+    Player:RemoveDisableInputTag("DeliveryTakeoff")
+    Player:DisablePlayerInputInDeliver(false)
+    for _, Weapon in pairs(Player.Weapons or {}) do
+      Weapon:SetActorHideTag("Delivery", false)
+    end
+  end
+  
+  Player:AddTimer(Const.DeliveryTakeoffReadyTimeout + 3, RecoverDeliveryState, false, 0, "DeliveryTakeoffRecover")
+  local Notified = false
+  
+  local function NotifyServerReady()
+    if Notified or Player.DungeonDeliveryTakeoffTag ~= TeleportTag then
+      return
+    end
+    Notified = true
+    Player:SetActorHideTag("DeliveryMontage", true)
+    self:NotifyServerDeliveryTakeoffReady(TeleportTag)
+  end
+  
+  local AllCallback = {OnNotifyBegin = NotifyServerReady, OnInterrupted = NotifyServerReady}
+  Player:ResetIdle()
+  Player:PlayTeleportAction(AllCallback, false, true, false)
+end
+
 function BP_RPCComponent_C:SendGameModeDungeonEvent_GameMode(Message)
   local MessageStr = Message:GetBytes()
   local ParamTbl = msgpack.unpack(MessageStr)

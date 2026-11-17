@@ -59,6 +59,10 @@ return ReadOnly("RewardType", {
     RewardType = "CustomStick",
     UniqueType = true
   },
+  DNASeasonEquipGenerate = {
+    Remark = "赛季随机装备组",
+    RewardType = "DNASeasonEquipGenerate"
+  },
   Draft = {
     DungeonRewardSeq = 41,
     DungeonRewardType = true,

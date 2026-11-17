@@ -163,5 +163,25 @@ return ReadOnly("AbyssSeasonList", {
     EventId = 1030037,
     LastSeason = 1015,
     ResourceId = 15005
+  },
+  [1017] = {
+    Abyss = {Infinite = 1802, Rotate = 1801},
+    AbyssEndTime = LocalTimeProxy(1797904800),
+    AbyssSeasonId = 1017,
+    AbyssSeasonName = "Event_STitle_103002",
+    AbyssStartTime = LocalTimeProxy(1796029200),
+    CharId = 3203,
+    EventId = 1030038,
+    LastSeason = 1016
+  },
+  [1018] = {
+    Abyss = {Infinite = 1804, Rotate = 1803},
+    AbyssEndTime = LocalTimeProxy(1799658000),
+    AbyssSeasonId = 1018,
+    AbyssSeasonName = "Event_STitle_103002",
+    AbyssStartTime = LocalTimeProxy(1797904800),
+    EventId = 1030039,
+    LastSeason = 1017,
+    ResourceId = 15008
   }
 })

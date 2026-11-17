@@ -307,7 +307,7 @@ return ReadOnly("GlobalConstant", {
   },
   CurrentVersion = {
     ConstantName = "CurrentVersion",
-    ConstantValue = 170
+    ConstantValue = 180
   },
   Daily_Goal_RandomTaskNum = {
     ConstantName = "Daily_Goal_RandomTaskNum",
@@ -1207,6 +1207,10 @@ return ReadOnly("GlobalConstant", {
   ScriptPunishMail = {
     ConstantName = "ScriptPunishMail",
     ConstantValue = 10071
+  },
+  SeasonMonsterLevelUpperLimit = {
+    ConstantName = "SeasonMonsterLevelUpperLimit",
+    ConstantValue = 750
   },
   SecondaryPasswordAllowPasswordWrongTime = {
     ConstantName = "SecondaryPasswordAllowPasswordWrongTime",

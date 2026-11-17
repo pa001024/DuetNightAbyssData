@@ -3,52 +3,53 @@ T.RT_1 = {
   "UI_OPTION_Swicth_Close",
   "UI_OPTION_Swicth_Open"
 }
-T.RT_2 = {
+T.RT_2 = {0, 2}
+T.RT_3 = {
   "UI_EffectQuality_ExtremelyLow",
   "UI_EffectQuality_Low",
   "UI_EffectQuality_Middle",
   "UI_EffectQuality_High",
   "UI_EffectQuality_ExtremelyHigh"
 }
-T.RT_3 = {0}
-T.RT_4 = {0, 10}
-T.RT_5 = {0, 100}
-T.RT_6 = {1, 20}
-T.RT_7 = {
+T.RT_4 = {0}
+T.RT_5 = {0, 10}
+T.RT_6 = {0, 100}
+T.RT_7 = {1, 20}
+T.RT_8 = {
   "90%",
   "95%",
   "100%"
 }
-T.RT_8 = {
+T.RT_9 = {
   "UI_Setting_Hide",
   "UI_Setting_Display"
 }
-T.RT_9 = {
+T.RT_10 = {
   "UI_OPTION_Swicth_Close",
   "UI_EffectQuality_Low",
   "UI_EffectQuality_Middle",
   "UI_EffectQuality_High"
 }
-T.RT_10 = {
+T.RT_11 = {
   1,
   2,
   4,
   5,
   7
 }
-T.RT_11 = {
+T.RT_12 = {
   3,
   2,
   4,
   5
 }
-T.RT_12 = {
+T.RT_13 = {
   1,
   2,
   4,
   5
 }
-T.RT_13 = {
+T.RT_14 = {
   0,
   1,
   2,
@@ -87,7 +88,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 85,
+    SortId = 88,
     SpecialHide = 99,
     SwitchText = T.RT_1,
     Tag = "View",
@@ -124,9 +125,28 @@ return ReadOnly("Option", {
       "UI_Option_Dropdown_23"
     }
   },
+  AntiAliasingBloom = {
+    Cache = "AntiAliasingBloom",
+    CacheText = "UI_Option_Dropdown_103",
+    ControlType = "Switch",
+    DefaultValue = "True",
+    DefaultValueM = "True",
+    EMCacheName = "AntiAliasingBloom",
+    GameHide = 2,
+    HideOnPC = true,
+    Region = 2,
+    RegionName = "UI_Option_Area_11",
+    SortId = 72,
+    SubOptionDefaultValue = T.RT_2,
+    SwitchText = T.RT_1,
+    Tag = "View",
+    TagID = 3,
+    TagName = "UI_OPTION_DISPLAY",
+    UCloudHide = true
+  },
   AntiAliasingMobile = {
     Cache = "AntiAliasingMobile",
-    CacheText = "UI_Option_Dropdown_23",
+    CacheText = "UI_Option_Dropdown_102",
     ControlType = "Switch",
     DefaultValue = "True",
     DefaultValueM = "True",
@@ -135,7 +155,8 @@ return ReadOnly("Option", {
     HideOnPC = true,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 69,
+    SortId = 71,
+    SubOptionDefaultValue = T.RT_2,
     SwitchText = T.RT_1,
     Tag = "View",
     TagID = 3,
@@ -161,7 +182,7 @@ return ReadOnly("Option", {
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
   },
   AutoBackground = {
     Cache = "AutoBackground",
@@ -172,7 +193,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     HideOnPC = true,
     Region = 1,
-    SortId = 107,
+    SortId = 110,
     SwitchText = T.RT_1,
     Tag = "Other",
     TagID = 6,
@@ -204,7 +225,7 @@ return ReadOnly("Option", {
     DefaultValueM = "False",
     EMCacheName = "AutoFashion",
     Region = 1,
-    SortId = 102,
+    SortId = 105,
     SwitchText = T.RT_1,
     Tag = "Other",
     TagID = 6,
@@ -222,7 +243,7 @@ return ReadOnly("Option", {
     HideOnKeyboard = true,
     HideOnPC = true,
     SortId = 40,
-    SubOptionDefaultValue = T.RT_3,
+    SubOptionDefaultValue = T.RT_4,
     SwitchText = T.RT_1,
     Tag = "Control",
     TagID = 2
@@ -235,11 +256,28 @@ return ReadOnly("Option", {
     DefaultValueM = "True",
     EMCacheName = "AutoJoin",
     Region = 1,
-    SortId = 108,
+    SortId = 111,
     SwitchText = T.RT_1,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other"
+  },
+  AutoOpenAFKSupport = {
+    Cache = "AutoOpenAFKSupport",
+    CacheText = "UI_OPTION_AutoOpenAFKSupport",
+    ControlType = "Switch",
+    DefaultValue = "False",
+    DefaultValueM = "False",
+    EMCacheName = "AutoOpenAFKSupport",
+    GameHide = 2,
+    HideOnPhone = true,
+    Region = 1,
+    SortId = 113,
+    SwitchText = T.RT_1,
+    Tag = "Other",
+    TagID = 6,
+    TagName = "UI_OPTION_Other",
+    UCloudHide = true
   },
   AutoRepair = {
     Cache = "AutoRepair",
@@ -249,7 +287,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_GameEvent_Goto",
     GameHide = 2,
     Region = 1,
-    SortId = 123,
+    SortId = 127,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other"
@@ -284,7 +322,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     SortId = 23,
-    SubOptionDefaultValue = T.RT_3,
+    SubOptionDefaultValue = T.RT_4,
     SwitchText = T.RT_1,
     Tag = "Control",
     TagID = 2,
@@ -301,7 +339,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_4,
+    ScrollNum = T.RT_5,
     SortId = 11,
     Tag = "Control",
     TagID = 2,
@@ -330,7 +368,7 @@ return ReadOnly("Option", {
     DefaultValue = "UI_OPTION_Goto",
     DefaultValueM = "UI_OPTION_Goto",
     Region = 1,
-    SortId = 111,
+    SortId = 115,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other"
@@ -344,7 +382,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_Opition_View",
     GameHide = 2,
     Region = 1,
-    SortId = 118,
+    SortId = 122,
     SpecialHide = 1,
     Tag = "Other",
     TagID = 6,
@@ -365,7 +403,7 @@ return ReadOnly("Option", {
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
   },
   CustomerService = {
     Cache = "CustomerService",
@@ -375,7 +413,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_GameEvent_Goto",
     GameHide = 2,
     Region = 1,
-    SortId = 114,
+    SortId = 118,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other",
@@ -418,7 +456,7 @@ return ReadOnly("Option", {
     HideOnPhone = true,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 74,
+    SortId = 77,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
@@ -445,7 +483,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_4,
+    ScrollNum = T.RT_5,
     SortId = 27,
     Tag = "Control",
     TagID = 2,
@@ -478,7 +516,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 1,
-    ScrollNum = T.RT_5,
+    ScrollNum = T.RT_6,
     SortId = 28,
     Tag = "Control",
     TagID = 2,
@@ -493,7 +531,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 90,
+    SortId = 93,
     SpecialHide = 99,
     Tag = "View",
     TagID = 3,
@@ -516,13 +554,13 @@ return ReadOnly("Option", {
     HideOnPhone = true,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 91,
+    SortId = 94,
     SpecialHide = 99,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
   },
   DynamicReflection = {
     Cache = "DynamicReflection",
@@ -534,7 +572,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 77,
+    SortId = 80,
     SpecialHide = 99,
     SwitchText = T.RT_1,
     Tag = "View",
@@ -557,7 +595,7 @@ return ReadOnly("Option", {
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_2,
+    UnFoldText = T.RT_3,
     UnFoldTextM = {
       "UI_EffectQuality_ExtremelyLow",
       "UI_EffectQuality_Low",
@@ -593,7 +631,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_ActionPoint_Use",
     GameHide = 2,
     Region = 1,
-    SortId = 115,
+    SortId = 119,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other"
@@ -663,7 +701,7 @@ return ReadOnly("Option", {
     Region = 2,
     RegionName = "UI_OPTION_Gamepad",
     SortId = 37,
-    SubOptionDefaultValue = {0, 2},
+    SubOptionDefaultValue = T.RT_2,
     Tag = "Control",
     TagID = 2,
     TagName = "UI_OPTION_CONTROLLER",
@@ -714,7 +752,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 5,
     Tag = "Control",
     TagID = 2,
@@ -732,7 +770,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 7,
     Tag = "Control",
     TagID = 2,
@@ -750,7 +788,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 6,
     Tag = "Control",
     TagID = 2,
@@ -768,7 +806,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 8,
     Tag = "Control",
     TagID = 2,
@@ -812,8 +850,8 @@ return ReadOnly("Option", {
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_7,
-    UnFoldTextM = T.RT_7
+    UnFoldText = T.RT_8,
+    UnFoldTextM = T.RT_8
   },
   HideBackWeapons = {
     Cache = "HideBackWeapons",
@@ -839,7 +877,7 @@ return ReadOnly("Option", {
     DefaultValueM = "False",
     EMCacheName = "HidePlayer",
     Region = 1,
-    SortId = 109,
+    SortId = 112,
     SwitchText = T.RT_1,
     Tag = "Other",
     TagID = 6,
@@ -857,7 +895,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 1,
     Tag = "Control",
     TagID = 2,
@@ -875,7 +913,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 3,
     Tag = "Control",
     TagID = 2,
@@ -890,7 +928,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     HideOnPhone = true,
     Region = 1,
-    SortId = 103,
+    SortId = 106,
     SwitchText = T.RT_1,
     Tag = "Other",
     TagID = 6,
@@ -946,6 +984,22 @@ return ReadOnly("Option", {
       "Dynamic_Resolution"
     }
   },
+  KeyboardPreset = {
+    Cache = "KeyboardPreset",
+    CacheText = "UI_OPTION_KeyboardPreset",
+    ControlType = "UnFold",
+    DefaultValue = "1",
+    DefaultValueM = "1",
+    Region = 1,
+    SortId = 1,
+    Tag = "Key",
+    TagID = 1,
+    TagName = "UI_OPTION_SETKEY",
+    UnFoldText = {
+      "UI_OPTION_Keyboard_Preset1",
+      "UI_OPTION_Keyboard_Preset2"
+    }
+  },
   LeftBulletJumpShow = {
     Cache = "LeftBulletJumpShow",
     CacheText = "UI_OPTION_LeftBulletJumpShow",
@@ -958,8 +1012,8 @@ return ReadOnly("Option", {
     HideOnKeyboard = true,
     HideOnPC = true,
     SortId = 39,
-    SubOptionDefaultValue = T.RT_3,
-    SwitchText = T.RT_8,
+    SubOptionDefaultValue = T.RT_4,
+    SwitchText = T.RT_9,
     Tag = "Control",
     TagID = 2
   },
@@ -975,8 +1029,8 @@ return ReadOnly("Option", {
     HideOnKeyboard = true,
     HideOnPC = true,
     SortId = 38,
-    SubOptionDefaultValue = T.RT_3,
-    SwitchText = T.RT_8,
+    SubOptionDefaultValue = T.RT_4,
+    SwitchText = T.RT_9,
     Tag = "Control",
     TagID = 2
   },
@@ -991,13 +1045,13 @@ return ReadOnly("Option", {
     HideOnPhone = true,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 88,
+    SortId = 91,
     SwitchText = T.RT_1,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_9
+    UnFoldText = T.RT_10
   },
   LogOffAccount = {
     Cache = "LogOffAccount",
@@ -1008,7 +1062,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_OPTION_Logoff",
     GameHide = 2,
     Region = 1,
-    SortId = 121,
+    SortId = 125,
     SpecialHide = 1,
     Tag = "Other",
     TagID = 6,
@@ -1042,13 +1096,13 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 76,
+    SortId = 79,
     SpecialHide = 99,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
   },
   MaterialQuality = {
     Cache = "MaterialQuality",
@@ -1060,12 +1114,34 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 75,
+    SortId = 78,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
+  },
+  MobileHDR = {
+    Cache = "MobileHDR",
+    CacheText = "UI_Option_Dropdown_101",
+    ControlType = "Switch",
+    DefaultValue = "True",
+    DefaultValueM = "True",
+    EMCacheName = "MobileHDR",
+    GameHide = 2,
+    HideOnPC = true,
+    Region = 2,
+    RegionName = "UI_Option_Area_11",
+    SortId = 70,
+    SubOptionList = {
+      "AntiAliasingMobile",
+      "AntiAliasingBloom"
+    },
+    SwitchText = T.RT_1,
+    Tag = "View",
+    TagID = 3,
+    TagName = "UI_OPTION_DISPLAY",
+    UCloudHide = true
   },
   MobileResolution = {
     Cache = "MobileResolution",
@@ -1089,7 +1165,7 @@ return ReadOnly("Option", {
       "UI_EffectQuality_High",
       "UI_EffectQuality_High"
     },
-    UnFoldTextM = T.RT_2
+    UnFoldTextM = T.RT_3
   },
   MoveLock = {
     Cache = "MoveLock",
@@ -1139,8 +1215,8 @@ return ReadOnly("Option", {
     Region = 2,
     RegionName = "UI_Option_Area_5",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_4,
-    SortId = 96,
+    ScrollNum = T.RT_5,
+    SortId = 99,
     Tag = "Voice",
     TagID = 4,
     TagName = "UI_OPTION_AUDIO"
@@ -1155,7 +1231,7 @@ return ReadOnly("Option", {
     HideOnPhone = true,
     Region = 1,
     RegionName = "UI_Option_Area_4",
-    SortId = 95,
+    SortId = 98,
     SwitchText = T.RT_1,
     Tag = "Voice",
     TagID = 4,
@@ -1192,10 +1268,10 @@ return ReadOnly("Option", {
     DefaultValue = "False",
     DefaultValueM = "False",
     GameHide = 2,
-    MobileSubOptionDefaultValue = T.RT_3,
+    MobileSubOptionDefaultValue = T.RT_4,
     Region = 1,
-    SortId = 105,
-    SubOptionDefaultValue = T.RT_3,
+    SortId = 108,
+    SubOptionDefaultValue = T.RT_4,
     SwitchText = T.RT_1,
     Tag = "Other",
     TagID = 6,
@@ -1210,7 +1286,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     HideOnPC = true,
     Region = 1,
-    SortId = 106,
+    SortId = 109,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other",
@@ -1226,11 +1302,11 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 82,
+    SortId = 85,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
   },
   PostEffect = {
     Cache = "PostEffect",
@@ -1242,7 +1318,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 92,
+    SortId = 95,
     SpecialHide = 99,
     SwitchText = T.RT_1,
     Tag = "View",
@@ -1258,7 +1334,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_Opition_View",
     GameHide = 2,
     Region = 1,
-    SortId = 117,
+    SortId = 121,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other"
@@ -1275,7 +1351,7 @@ return ReadOnly("Option", {
     HideOnPhone = true,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 78,
+    SortId = 81,
     SwitchText = T.RT_1,
     Tag = "View",
     TagID = 3,
@@ -1296,7 +1372,7 @@ return ReadOnly("Option", {
     },
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 72,
+    SortId = 75,
     SubOptionDefaultValue = {
       0,
       2,
@@ -1304,15 +1380,15 @@ return ReadOnly("Option", {
       2
     },
     SubOptionMultiList = {
-      [1] = T.RT_10,
-      [2] = T.RT_10,
-      [3] = T.RT_11,
-      [4] = T.RT_11
+      [1] = T.RT_11,
+      [2] = T.RT_11,
+      [3] = T.RT_12,
+      [4] = T.RT_12
     },
     SubOptionMultiListM = {
-      [1] = T.RT_12,
-      [2] = T.RT_12,
-      [3] = T.RT_12
+      [1] = T.RT_13,
+      [2] = T.RT_13,
+      [3] = T.RT_13
     },
     Tag = "View",
     TagID = 3,
@@ -1353,7 +1429,7 @@ return ReadOnly("Option", {
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_9
+    UnFoldText = T.RT_10
   },
   RayTracingGlobalLight = {
     Cache = "RayTracingGlobalLight",
@@ -1366,7 +1442,7 @@ return ReadOnly("Option", {
     Region = 2,
     RegionName = "UI_Option_Area_11",
     SortId = 48,
-    SubOptionDefaultValue = T.RT_13,
+    SubOptionDefaultValue = T.RT_14,
     SwitchText = T.RT_1,
     Tag = "View",
     TagID = 3,
@@ -1384,28 +1460,12 @@ return ReadOnly("Option", {
     Region = 2,
     RegionName = "UI_Option_Area_11",
     SortId = 47,
-    SubOptionDefaultValue = T.RT_13,
+    SubOptionDefaultValue = T.RT_14,
     SwitchText = T.RT_1,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true
-  },
-  RealtimeSunlight = {
-    Cache = "RealtimeSunlight",
-    CacheText = "UI_OPTION_RealtimeSunlight",
-    ControlType = "Switch",
-    DefaultValue = "True",
-    DefaultValueM = "True",
-    EMCacheName = "RealtimeSunlight",
-    GameHide = 2,
-    Region = 2,
-    RegionName = "UI_Option_Area_11",
-    SortId = 81,
-    SwitchText = T.RT_1,
-    Tag = "View",
-    TagID = 3,
-    TagName = "UI_OPTION_DISPLAY"
   },
   RecordButton = {
     Cache = "RecordButton",
@@ -1417,7 +1477,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     HideOnPC = true,
     Region = 1,
-    SortId = 112,
+    SortId = 116,
     SwitchText = T.RT_1,
     Tag = "Other",
     TagID = 6,
@@ -1434,13 +1494,13 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 84,
+    SortId = 87,
     SpecialHide = 99,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_9
+    UnFoldText = T.RT_10
   },
   ReleaseStuck = {
     Cache = "ReleaseStuck",
@@ -1450,7 +1510,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_OPTION_ReleaseStuck_Default",
     GameHide = 2,
     Region = 1,
-    SortId = 113,
+    SortId = 117,
     Tag = "Other",
     TagID = 6,
     TagName = "UI_OPTION_Other"
@@ -1465,7 +1525,7 @@ return ReadOnly("Option", {
     HideOnPhone = true,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 70,
+    SortId = 73,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
@@ -1508,7 +1568,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 93,
+    SortId = 96,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
@@ -1527,7 +1587,7 @@ return ReadOnly("Option", {
     DefaultValueM = "False",
     GameHide = 2,
     Region = 1,
-    SortId = 104,
+    SortId = 107,
     SubOptionList = {
       "PasswordVerifyPerLogin"
     },
@@ -1551,7 +1611,7 @@ return ReadOnly("Option", {
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
   },
   Sharpen = {
     Cache = "Sharpen",
@@ -1565,8 +1625,8 @@ return ReadOnly("Option", {
     Region = 2,
     RegionName = "UI_Option_Area_11",
     ScrollMappingScale = 100,
-    ScrollNum = T.RT_5,
-    SortId = 73,
+    ScrollNum = T.RT_6,
+    SortId = 76,
     SubOptionDefaultValue = {
       0,
       50,
@@ -1727,8 +1787,8 @@ return ReadOnly("Option", {
     Region = 2,
     RegionName = "UI_Option_Area_5",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_4,
-    SortId = 98,
+    ScrollNum = T.RT_5,
+    SortId = 101,
     Tag = "Voice",
     TagID = 4,
     TagName = "UI_OPTION_AUDIO"
@@ -1760,7 +1820,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 1,
     RegionName = "UI_Option_Area_2",
-    SortId = 99,
+    SortId = 102,
     Tag = "Language",
     TagID = 5,
     TagName = "UI_OPTION_LANGUAGE",
@@ -1784,7 +1844,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_13",
-    SortId = 100,
+    SortId = 103,
     Tag = "Language",
     TagID = 5,
     TagName = "UI_OPTION_LANGUAGE",
@@ -1824,7 +1884,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_Opition_View",
     GameHide = 2,
     Region = 1,
-    SortId = 116,
+    SortId = 120,
     SpecialHide = 2,
     Tag = "Other",
     TagID = 6,
@@ -1839,7 +1899,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_Opition_View",
     GameHide = 2,
     Region = 1,
-    SortId = 119,
+    SortId = 123,
     SpecialHide = 1,
     Tag = "Other",
     TagID = 6,
@@ -1856,8 +1916,8 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_4",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_4,
-    SortId = 94,
+    ScrollNum = T.RT_5,
+    SortId = 97,
     Tag = "Voice",
     TagID = 4,
     TagName = "UI_OPTION_AUDIO"
@@ -1887,7 +1947,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 71,
+    SortId = 74,
     SubOptionList = {
       "QualityMode",
       "Sharpen"
@@ -1917,7 +1977,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_OPTION_Goto",
     GameHide = 2,
     Region = 1,
-    SortId = 122,
+    SortId = 126,
     SpecialHide = 2,
     Tag = "Other",
     TagID = 6,
@@ -1931,7 +1991,7 @@ return ReadOnly("Option", {
     DefaultValueM = "UI_Opition_View",
     GameHide = 2,
     Region = 1,
-    SortId = 120,
+    SortId = 124,
     SpecialHide = 1,
     Tag = "Other",
     TagID = 6,
@@ -1949,7 +2009,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 2,
     Tag = "Control",
     TagID = 2,
@@ -1967,7 +2027,7 @@ return ReadOnly("Option", {
     Region = 1,
     RegionName = "UI_Option_Area_1",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_6,
+    ScrollNum = T.RT_7,
     SortId = 4,
     Tag = "Control",
     TagID = 2,
@@ -2014,7 +2074,7 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_13",
-    SortId = 101,
+    SortId = 104,
     Tag = "Language",
     TagID = 5,
     TagName = "UI_OPTION_LANGUAGE"
@@ -2030,8 +2090,8 @@ return ReadOnly("Option", {
     Region = 2,
     RegionName = "UI_Option_Area_5",
     ScrollMappingScale = 10,
-    ScrollNum = T.RT_4,
-    SortId = 97,
+    ScrollNum = T.RT_5,
+    SortId = 100,
     Tag = "Voice",
     TagID = 4,
     TagName = "UI_OPTION_AUDIO"
@@ -2046,14 +2106,14 @@ return ReadOnly("Option", {
     GameHide = 2,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 86,
+    SortId = 89,
     SpecialHide = 99,
     SwitchText = T.RT_1,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
     UCloudHide = true,
-    UnFoldText = T.RT_9
+    UnFoldText = T.RT_10
   },
   WaterQuality = {
     Cache = "WaterQuality",
@@ -2066,11 +2126,11 @@ return ReadOnly("Option", {
     HideOnPhone = true,
     Region = 2,
     RegionName = "UI_Option_Area_11",
-    SortId = 83,
+    SortId = 86,
     Tag = "View",
     TagID = 3,
     TagName = "UI_OPTION_DISPLAY",
-    UnFoldText = T.RT_2
+    UnFoldText = T.RT_3
   },
   bEnableStrafeCircle = {
     Cache = "bEnableStrafeCircle",

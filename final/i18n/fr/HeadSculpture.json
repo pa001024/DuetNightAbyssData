@@ -192,6 +192,12 @@
     "icon": "T_Head_Falu"
   },
   {
+    "id": 10034,
+    "name": "Portrait : Katya",
+    "desc": "Permet de remplacer l’icône d’avatar par celle de Katya.",
+    "icon": "T_Head_Kajia"
+  },
+  {
     "id": 20001,
     "name": "Portrait : La semeuse – Nuit d’été",
     "desc": "Permet de remplacer l’icône d’avatar par celle de « Bal du songe ».",
@@ -286,6 +292,24 @@
     "name": "Portrait : Chercheuse d’amour – Vœux",
     "desc": "Utilisable comme avatar.",
     "icon": "T_Head_Shuimu02"
+  },
+  {
+    "id": 20017,
+    "name": "Portrait : Katya – Tenue d’apparat",
+    "desc": "Utilisable comme avatar.",
+    "icon": "T_Head_Kajia01"
+  },
+  {
+    "id": 20018,
+    "name": "UI_PlayerHead_Name_20018",
+    "desc": "Utilisable comme avatar.",
+    "icon": "T_Head_Baiheng02"
+  },
+  {
+    "id": 20019,
+    "name": "UI_PlayerHead_Name_20019",
+    "desc": "Utilisable comme avatar.",
+    "icon": "T_Head_Xier02"
   },
   {
     "id": 30001,
@@ -1432,6 +1456,12 @@
     "name": "Portrait : Chasseuse de lumière – Marche nocturne",
     "desc": "Utilisable comme avatar.",
     "icon": "T_Head_SPLise01"
+  },
+  {
+    "id": 30192,
+    "name": "Regard félin",
+    "desc": "Utilisable comme avatar.",
+    "icon": "T_Head_Art_0044"
   },
   {
     "id": 40001,

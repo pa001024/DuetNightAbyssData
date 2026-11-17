@@ -26,10 +26,18 @@ function M:Destruct()
   self.ItemType = nil
   self.ItemId = nil
   self.ItemDataInfoDict = {}
+  self.RandomEquipUniqueId = nil
   M.Super.Destruct(self)
 end
 
 function M:ShowPickupItem(PickUpItemInfo)
+  if not PickUpItemInfo then
+    return
+  end
+  if PickUpItemInfo.ItemType == "RandomEquip" then
+    self:ShowRandomEquipItem(PickUpItemInfo)
+    return
+  end
   if PickUpItemInfo then
     self.ItemType = PickUpItemInfo.ItemType
     self.ItemId = PickUpItemInfo.ItemId
@@ -129,6 +137,50 @@ function M:ShowPickupItem(PickUpItemInfo)
   end
 end
 
+function M:ShowRandomEquipItem(PickUpItemInfo)
+  local AdditionalParam = PickUpItemInfo.AdditionalParam
+  local DropInstance = AdditionalParam and AdditionalParam.DropInstance
+  local Info = self:GetRandomEquipDisplayInfo(AdditionalParam)
+  if not Info then
+    DebugPrint("RandomEquip: 展示数据缺失，跳过显示")
+    return
+  end
+  self.ItemType = PickUpItemInfo.ItemType
+  self.ItemId = PickUpItemInfo.ItemId
+  self.ItemCount = PickUpItemInfo.ItemCount or 1
+  self.RandomEquipUniqueId = DropInstance and DropInstance.UniqueId
+  self.bShowing = true
+  self.bHover = false
+  self.IsRead = false
+  local CurrentKey = self.RandomEquipUniqueId
+  if Info.EquipIcon and Info.EquipIcon ~= "" then
+    UE.UResourceLibrary.LoadObjectAsync(self, Info.EquipIcon, {
+      self,
+      function(Owner, IconObj)
+        if IconObj and Owner.RandomEquipUniqueId == CurrentKey then
+          Owner.Icon_Prop:SetBrushResourceObject(IconObj)
+        end
+      end
+    })
+  else
+    self.Icon_Prop:SetBrushResourceObject(nil)
+    DebugPrint("RandomEquip: 图标为空，IconSource=", tostring(Info.EquipIconSource))
+  end
+  self.Text_Name:SetText(Info.SlotNameText or "")
+  self.Text_ItemType:SetText(Info.EquipTypeName or "")
+  self.SizeBox_ItemType:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
+  self.Panel_Num:SetVisibility(ESlateVisibility.Collapsed)
+  self.New:SetVisibility(ESlateVisibility.Collapsed)
+  self.PetFX:SetVisibility(ESlateVisibility.Collapsed)
+  self.Text_Hint:SetVisibility(ESlateVisibility.Collapsed)
+  self.Panel_Check:SetVisibility(ESlateVisibility.Collapsed)
+  self:StopListeningForAllInputActions()
+  self.WidgetSwitcher_State:SetActiveWidgetIndex(0)
+  self:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
+  self:PlayInAnim(Info.ShowRarityId)
+  AudioManager(self):PlayUISound(self, "event:/ui/common/pick_up_item_add_important", nil, nil)
+end
+
 function M:PlayInAnim(Rarity, bSpecialColor)
   local RarityWidget = self.VX_Bg_glowline
   self.VX_Bg_glowline:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
@@ -141,7 +193,12 @@ function M:PlayInAnim(Rarity, bSpecialColor)
   local QualityMaterial = self.Bg_Quality:GetDynamicMaterial()
   FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_0)
   if FontMaterial then
-    if 5 == Rarity then
+    if 10 == Rarity then
+      QualityMaterial:SetTextureParameterValue("MainTex", self.DarkGold or self.Yellow)
+      RarityWidget:SetColorAndOpacity(self.Glow_DarkGold or self.Glow_Yellow)
+      self.VX_Bg_glow:SetColorAndOpacity(self.Glow_DarkGold or self.Glow_Yellow)
+      FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_10 or self.Img_Text_5)
+    elseif 5 == Rarity then
       QualityMaterial:SetTextureParameterValue("MainTex", self.Yellow)
       RarityWidget:SetColorAndOpacity(self.Glow_Yellow)
       self.VX_Bg_glow:SetColorAndOpacity(self.Glow_Yellow)
@@ -200,13 +257,14 @@ function M:PopSpecialDropQueue()
   end
   BattleMain:SetSubSystemVisibility("Pos_SpecialDrops", ESlateVisibility.SelfHitTestInvisible)
   local TopTipsInfo = self.UITopTipsList:Get(1)
-  local TopItemInfo = self.ItemDataInfoDict[TopTipsInfo.ItemType][TopTipsInfo.ItemId]
+  local TopKey = TopTipsInfo.Key or TopTipsInfo.ItemId
+  local TopItemInfo = self.ItemDataInfoDict[TopTipsInfo.ItemType][TopKey]
   if self.bShowing then
     return
   end
   self:ShowPickupItem(TopItemInfo)
   self.UITopTipsList:PopFront()
-  self.ItemDataInfoDict[TopTipsInfo.ItemType][TopTipsInfo.ItemId] = nil
+  self.ItemDataInfoDict[TopTipsInfo.ItemType][TopKey] = nil
 end
 
 function M:TryToViewItemDetail()
@@ -311,6 +369,151 @@ function M:InitPCView()
       Desc = GText("UI_CTL_Read")
     })
   end
+end
+
+M.RandomEquipTypeTextId = "UI_DNASeasonEquip_EquipTypeName"
+M.RandomEquipRarityStyle = {
+  [1] = {
+    Rarity = 1,
+    ColorKey = "White",
+    QualityTexName = "White",
+    GlowName = "Glow_White",
+    FontTexName = "Img_Text_1"
+  },
+  [2] = {
+    Rarity = 2,
+    ColorKey = "Green",
+    QualityTexName = "Green",
+    GlowName = "Glow_Green",
+    FontTexName = "Img_Text_2"
+  },
+  [3] = {
+    Rarity = 3,
+    ColorKey = "Blue",
+    QualityTexName = "Blue",
+    GlowName = "Glow_Blue",
+    FontTexName = "Img_Text_3"
+  },
+  [4] = {
+    Rarity = 4,
+    ColorKey = "Purple",
+    QualityTexName = "Purple",
+    GlowName = "Glow_Purple",
+    FontTexName = "Img_Text_4"
+  },
+  [5] = {
+    Rarity = 5,
+    ColorKey = "Yellow",
+    QualityTexName = "Yellow",
+    GlowName = "Glow_Yellow",
+    FontTexName = "Img_Text_5"
+  },
+  [10] = {
+    Rarity = 10,
+    ColorKey = "DarkGold",
+    QualityTexName = "DarkGold",
+    GlowName = "Glow_DarkGold",
+    FontTexName = "Img_Text_10",
+    DefaultColorRGBA = {
+      0.78,
+      0.62,
+      0.3,
+      1
+    }
+  }
+}
+
+function M:GetRandomEquipRarityStyle(ShowRarityId)
+  local Style = M.RandomEquipRarityStyle[ShowRarityId]
+  if Style then
+    return Style
+  end
+  DebugPrint("RandomEquip: 未配置的显示稀有度，回退到白色，ShowRarityId=", tostring(ShowRarityId))
+  return M.RandomEquipRarityStyle[1]
+end
+
+function M:GetRandomEquipRarityColor(ShowRarityId)
+  local Style = self:GetRandomEquipRarityStyle(ShowRarityId)
+  if not Style then
+    return nil
+  end
+  local WidgetColor = Style.ColorKey and self[Style.ColorKey]
+  if WidgetColor then
+    return WidgetColor
+  end
+  local RGBA = Style.DefaultColorRGBA
+  if RGBA then
+    return FLinearColor(RGBA[1], RGBA[2], RGBA[3], RGBA[4])
+  end
+  return nil
+end
+
+function M:GetRandomEquipDisplayInfo(AdditionalParam)
+  local DropInstance = AdditionalParam and AdditionalParam.DropInstance
+  local EquipData = DropInstance and DropInstance.Data
+  if not EquipData then
+    DebugPrint("RandomEquip: AdditionalParam 中缺少 DropInstance.Data")
+    return nil
+  end
+  local Info = {
+    IsValid = false,
+    SeasonEquipInfo = EquipData,
+    EquipIconId = EquipData.EquipIconId,
+    UniqueEquipId = EquipData.UniqueEquipId,
+    EquipSlotType = EquipData.EquipSlotType,
+    RarityId = EquipData.RarityId,
+    EquipTypeName = GText(M.RandomEquipTypeTextId)
+  }
+  
+  local function IsEmptyPath(Path)
+    return nil == Path or "" == Path
+  end
+  
+  local UniqueEquipId = tonumber(EquipData.UniqueEquipId) or -1
+  local EquipIconId = tonumber(EquipData.EquipIconId) or -1
+  local IconPath, IconSource
+  if UniqueEquipId > 0 then
+    local UniqueConf = DataMgr.DNASeasonUniqueEquip[UniqueEquipId]
+    IconPath = UniqueConf and UniqueConf.EquipIcon
+    IconSource = "Unique"
+    if IsEmptyPath(IconPath) then
+      DebugPrint("RandomEquip: 暗金图标未配置，UniqueEquipId=", tostring(UniqueEquipId))
+    end
+  end
+  if IsEmptyPath(IconPath) and EquipIconId > 0 then
+    local IconConf = DataMgr.DNASeasonEquipIcon[EquipIconId]
+    IconPath = IconConf and IconConf.EquipIcon
+    IconSource = IconSource and IconSource .. "->Icon" or "Icon"
+    if IsEmptyPath(IconPath) then
+      DebugPrint("RandomEquip: 图标未配置，EquipIconId=", tostring(EquipIconId))
+    end
+  end
+  if IsEmptyPath(IconPath) then
+    local GenConf = EquipData.EquipGenerateGroupId and DataMgr.DNASeasonEquipGenerate[EquipData.EquipGenerateGroupId]
+    IconPath = GenConf and GenConf.Icon
+    IconSource = IconSource and IconSource .. "->Generate" or "Generate"
+  end
+  Info.EquipIcon = IconPath
+  Info.EquipIconSource = IconSource
+  local SlotConf = EquipData.EquipSlotType and DataMgr.DNASeasonEquipSlot[EquipData.EquipSlotType]
+  if SlotConf and SlotConf.SlotName then
+    Info.SlotName = SlotConf.SlotName
+    Info.SlotNameText = GText(SlotConf.SlotName)
+  else
+    Info.SlotName = ""
+    Info.SlotNameText = ""
+    DebugPrint("RandomEquip: 部位名未配置，EquipSlotType=", tostring(EquipData.EquipSlotType))
+  end
+  local RarityConf = EquipData.RarityId and DataMgr.DNASeasonEquipRarity[EquipData.RarityId]
+  if RarityConf and RarityConf.ShowRarityId then
+    Info.ShowRarityId = RarityConf.ShowRarityId
+  else
+    Info.ShowRarityId = 1
+    DebugPrint("RandomEquip: 稀有度未配置，RarityId=", tostring(EquipData.RarityId))
+  end
+  Info.RarityStyle = self:GetRandomEquipRarityStyle(Info.ShowRarityId)
+  Info.IsValid = Info.EquipIcon ~= nil and Info.EquipIcon ~= ""
+  return Info
 end
 
 return M

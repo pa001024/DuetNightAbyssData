@@ -445,6 +445,9 @@ local function ApplySavedDraftPreviewByDiff(Editor, PreviousDraft)
   if Renderer.ApplyDraftFilter then
     Renderer:ApplyDraftFilter(NextDraft)
   end
+  if Renderer.ApplyDraftCamera then
+    Renderer:ApplyDraftCamera(NextDraft.Camera)
+  end
   return false
 end
 

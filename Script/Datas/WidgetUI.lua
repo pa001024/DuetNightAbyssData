@@ -791,6 +791,11 @@ return ReadOnly("WidgetUI", {
     MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Common/Toast/WBP_Com_Toast.WBP_Com_Toast'",
     UIName = "CommonToastItem"
   },
+  DNASeasonQuest_BuffEffectBG = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/01/WBP_Season_01_Quest_BuffEffectBG.WBP_Season_01_Quest_BuffEffectBG'",
+    MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/01/WBP_Season_01_Quest_BuffEffectBG.WBP_Season_01_Quest_BuffEffectBG'",
+    UIName = "DNASeasonQuest_BuffEffectBG"
+  },
   DailyDetailItem = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Play/Widget/Daily/Dialog/WBP_Play_DailyDetailItem.WBP_Play_DailyDetailItem'",
     MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Play/Widget/Daily/Dialog/WBP_Play_DailyDetailItem.WBP_Play_DailyDetailItem'",
@@ -934,6 +939,11 @@ return ReadOnly("WidgetUI", {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Play/PC/Depute/WBP_Play_Depute_Root_P.WBP_Play_Depute_Root_P'",
     MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Play/PC/Depute/WBP_Play_Depute_Root_P.WBP_Play_Depute_Root_P'",
     UIName = "DungeonMapSelectPC"
+  },
+  DungeonRiftHud = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/PC/WBP_Season_Abyss_HudTask_P.WBP_Season_Abyss_HudTask_P'",
+    MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Mobile/WBP_Season_Abyss_HudTask_M.WBP_Season_Abyss_HudTask_M'",
+    UIName = "DungeonRiftHud"
   },
   DungeonSelectLevel = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Play/Widget/Depute/WBP_Play_DeputeDetailList.WBP_Play_DeputeDetailList'",
@@ -1105,21 +1115,6 @@ return ReadOnly("WidgetUI", {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/PC/WBP_Guild_Boss_P.WBP_Guild_Boss_P'",
     MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Mobile/WBP_Guild_Boss_M.WBP_Guild_Boss_M'",
     UIName = "GuildBoss"
-  },
-  GuildConstructItemDetails = {
-    BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/WBP_Guild_Construct_Tips.WBP_Guild_Construct_Tips'",
-    MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/WBP_Guild_Construct_Tips.WBP_Guild_Construct_Tips'",
-    UIName = "GuildConstructItemDetails"
-  },
-  GuildConstructionComponentList = {
-    BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/Component/WBP_Guild_Construct_ComponentListPanel.WBP_Guild_Construct_ComponentListPanel'",
-    MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/Component/WBP_Guild_Construct_ComponentListPanel.WBP_Guild_Construct_ComponentListPanel'",
-    UIName = "GuildConstructionComponentList"
-  },
-  GuildConstructionSetting = {
-    BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/Setting/WBP_Guild_Construct_SettingPanel.WBP_Guild_Construct_SettingPanel'",
-    MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/Setting/WBP_Guild_Construct_SettingPanel.WBP_Guild_Construct_SettingPanel'",
-    UIName = "GuildConstructionSetting"
   },
   GuildCreate = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/PC/WBP_Guild_Create_P.WBP_Guild_Create_P'",
@@ -1741,6 +1736,11 @@ return ReadOnly("WidgetUI", {
     MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Common/Tips/Widget/WBP_Com_Tips_Reward.WBP_Com_Tips_Reward'",
     UIName = "RewardItemDetails"
   },
+  RiftHudNewAreaUnLock = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Abyss/Hud/WBP_Season_Abyss_Hud_NewAreaUnLock.WBP_Season_Abyss_Hud_NewAreaUnLock'",
+    MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Abyss/Hud/WBP_Season_Abyss_Hud_NewAreaUnLock.WBP_Season_Abyss_Hud_NewAreaUnLock'",
+    UIName = "RiftHudNewAreaUnLock"
+  },
   RougeArchiveEvent = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/RougeLike/PC/Archive/WBP_Rougelike_Archive_Event_P.WBP_Rougelike_Archive_Event_P'",
     MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/RougeLike/Mobile/Archive/WBP_Rougelike_Archive_Event_M.WBP_Rougelike_Archive_Event_M'",
@@ -1850,6 +1850,11 @@ return ReadOnly("WidgetUI", {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/RougeLike/PC/TalentTree/WBP_Rouge_TalentPage_P.WBP_Rouge_TalentPage_P'",
     MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/RougeLike/Mobile/TalentTree/WBP_Rouge_TalentPage_M.WBP_Rouge_TalentPage_M'",
     UIName = "RougeTalentPage"
+  },
+  SeasonAbyssLevelItem = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Abyss/WBP_Season_Abyss_LevelItem.WBP_Season_Abyss_LevelItem'",
+    MobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Abyss/WBP_Season_Abyss_LevelItem.WBP_Season_Abyss_LevelItem'",
+    UIName = "SeasonAbyssLevelItem"
   },
   SelectLimitedGrandPrize = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/Frame/WBP_Activity_LimitedPrizePool_SelectPrize_Frame.WBP_Activity_LimitedPrizePool_SelectPrize_Frame'",

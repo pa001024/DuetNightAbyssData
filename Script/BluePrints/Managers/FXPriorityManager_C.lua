@@ -4,30 +4,11 @@ local M = Class()
 
 function M:Initialize_Lua()
   local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
-  local IsTakeRecorder
-  if GameInstance then
-    IsTakeRecorder = GameInstance.IsTakeRecorderCapturing or GameInstance.IsTakeRecorderRendering
-  end
-  if true == IsTakeRecorder then
-    self.bEnableFXScalabilityOpt = false
-    self.bEnableFXPool = false
-  else
-    self.bEnableFXScalabilityOpt = true
-    self.bEnableFXMaxNumOpt = true
-    self.bEnableMaxNumAtLocationOpt = true
-    self.bEnableClientOpt = true
-    self.bOnlyDungeon = true
-    self.EnableRenderThreadBundget = true
-    self.EMFXBudget_HistorySize = 60
-    self.EMFXBudget_GameThread = 1
-    self.EMFXBudget_GameThreadConcurrent = 1
-    self.EMFXBudget_RenderThread = 1
-    self.EMFXBudget_AdjustedUsageDecayRate = -1
-    self.BindRemainingTime = 0.2
-    self.bEnableDetailDebug = true
-    self.bEnableFXPool = true
-    self.EnableDefaultNiagaraInstance = true
-  end
+  local IsTakeRecorder = GameInstance and (GameInstance.IsTakeRecorderCapturing or GameInstance.IsTakeRecorderRendering)
+  self.bEnableFXPool = not IsTakeRecorder
+  self.bEnableFXMaxNumOpt = not IsTakeRecorder
+  self.bEnableMaxNumAtLocationOpt = not IsTakeRecorder
+  self.bEnableDefaultNiagaraInstance = not IsTakeRecorder
 end
 
 return M

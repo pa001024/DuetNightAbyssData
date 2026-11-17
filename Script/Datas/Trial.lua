@@ -134,5 +134,9 @@ return ReadOnly("Trial", {
   [101035] = {
     CharTrialId = 101035,
     Tasks = T.RT_1
+  },
+  [101036] = {
+    CharTrialId = 101036,
+    Tasks = T.RT_1
   }
 })

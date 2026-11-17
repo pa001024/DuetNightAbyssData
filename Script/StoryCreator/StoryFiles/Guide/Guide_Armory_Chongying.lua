@@ -86,12 +86,6 @@ return {
           {
             startQuest = "17890275798513441982",
             startPort = "QuestStart",
-            endQuest = "178912394418714901216",
-            endPort = "In"
-          },
-          {
-            startQuest = "178912394418714901216",
-            startPort = "Out",
             endQuest = "17890275873403442231",
             endPort = "In"
           }
@@ -124,13 +118,6 @@ return {
             name = "显示图文引导",
             pos = {x = 1364, y = 310},
             propsData = {GuideId = 164}
-          },
-          ["178912394418714901216"] = {
-            key = "178912394418714901216",
-            type = "WaitOfTimeNode",
-            name = "延迟等待",
-            pos = {x = 1068, y = 286},
-            propsData = {WaitTime = 2}
           }
         },
         commentData = {}

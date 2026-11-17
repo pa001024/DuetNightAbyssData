@@ -180,10 +180,6 @@ return ReadOnly("ReasonType", {
     ReasonId = 42001,
     ReasonName = "CUMULATIVE_RECHARGE"
   },
-  D4SEASON_BUFF_UPGRADE_CONSUME = {
-    ReasonId = 59001,
-    ReasonName = "D4SEASON_BUFF_UPGRADE_CONSUME"
-  },
   DAILY_PACK_BUY = {
     ReasonId = 38001,
     ReasonName = "DAILY_PACK_BUY"
@@ -231,6 +227,46 @@ return ReadOnly("ReasonType", {
   DISPATCH_UPDATE_REFRESH = {
     ReasonId = 14003,
     ReasonName = "DISPATCH_UPDATE_REFRESH"
+  },
+  DNASEASON_BUFF_UPGRADE_CONSUME = {
+    ReasonId = 59001,
+    ReasonName = "DNASEASON_BUFF_UPGRADE_CONSUME"
+  },
+  DNASEASON_EQUIP_BREAKDOWN_GET = {
+    ReasonId = 59010,
+    ReasonName = "DNASEASON_EQUIP_BREAKDOWN_GET"
+  },
+  DNASEASON_EQUIP_CREATE_SOCKET_CONSUME = {
+    ReasonId = 59007,
+    ReasonName = "DNASEASON_EQUIP_CREATE_SOCKET_CONSUME"
+  },
+  DNASEASON_EQUIP_ENCHANT_CONSUME = {
+    ReasonId = 59006,
+    ReasonName = "DNASEASON_EQUIP_ENCHANT_CONSUME"
+  },
+  DNASEASON_EQUIP_FINAL_MASTERWORK_CONSUME = {
+    ReasonId = 59004,
+    ReasonName = "DNASEASON_EQUIP_FINAL_MASTERWORK_CONSUME"
+  },
+  DNASEASON_EQUIP_INLAY_CONSUME = {
+    ReasonId = 59008,
+    ReasonName = "DNASEASON_EQUIP_INLAY_CONSUME"
+  },
+  DNASEASON_EQUIP_MASTERWORK_CONSUME = {
+    ReasonId = 59003,
+    ReasonName = "DNASEASON_EQUIP_MASTERWORK_CONSUME"
+  },
+  DNASEASON_EQUIP_SELL_GET = {
+    ReasonId = 59009,
+    ReasonName = "DNASEASON_EQUIP_SELL_GET"
+  },
+  DNASEASON_EQUIP_TEMPER_CONSUME = {
+    ReasonId = 59005,
+    ReasonName = "DNASEASON_EQUIP_TEMPER_CONSUME"
+  },
+  DNASEASON_STASH_UNLOCK_CONSUME = {
+    ReasonId = 59002,
+    ReasonName = "DNASEASON_STASH_UNLOCK_CONSUME"
   },
   DUNGEON_REWARD = {
     ReasonId = 24001,
@@ -408,6 +444,10 @@ return ReadOnly("ReasonType", {
   MONTHLY_CARD_UNIQUE = {
     ReasonId = 31003,
     ReasonName = "MONTHLY_CARD_UNIQUE"
+  },
+  MOUNT_FLY_LICENSE_UNLOCK_CONSUME = {
+    ReasonId = 4028,
+    ReasonName = "MOUNT_FLY_LICENSE_UNLOCK_CONSUME"
   },
   OTHER_CHAR_SKIN = {
     ReasonId = 1004,

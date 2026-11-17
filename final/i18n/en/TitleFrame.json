@@ -354,6 +354,36 @@
     "icon": "T_Icon_Random_TitleFrame"
   },
   {
+    "id": 10060,
+    "name": "SSS-Rank Phoxhunter Ⅷ",
+    "desc": "Equip this in [Title] - [Frame]",
+    "icon": "T_Icon_Random_TitleFrame"
+  },
+  {
+    "id": 10061,
+    "name": "SS-Rank Phoxhunter Ⅷ",
+    "desc": "Equip this in [Title] - [Frame]",
+    "icon": "T_Icon_Random_TitleFrame"
+  },
+  {
+    "id": 10062,
+    "name": "S-Rank Phoxhunter Ⅷ",
+    "desc": "Equip this in [Title] - [Frame]",
+    "icon": "T_Icon_Random_TitleFrame"
+  },
+  {
+    "id": 10063,
+    "name": "A-Rank Phoxhunter Ⅷ",
+    "desc": "Equip this in [Title] - [Frame]",
+    "icon": "T_Icon_Random_TitleFrame"
+  },
+  {
+    "id": 10064,
+    "name": "B-Rank Phoxhunter Ⅷ",
+    "desc": "Equip this in [Title] - [Frame]",
+    "icon": "T_Icon_Random_TitleFrame"
+  },
+  {
     "id": 20001,
     "name": "Hall of Glamour Ⅶ",
     "desc": "Equip this in [Title] - [Frame]",

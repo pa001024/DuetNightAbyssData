@@ -229,6 +229,10 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "Description_20040611",
     WildcardClassification = "Story"
   },
+  EQUIP_PASSIVE_DARK_BONUS_DESC = {
+    TextMapId = "EQUIP_PASSIVE_DARK_BONUS_DESC",
+    WildcardClassification = "Story"
+  },
   EntryTitle_204001 = {
     TextMapId = "EntryTitle_204001",
     WildcardClassification = "Story"
@@ -661,6 +665,18 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "RougeMiniGamePointsReach",
     WildcardClassification = "Story"
   },
+  S01_110201_DESC = {
+    TextMapId = "S01_110201_DESC",
+    WildcardClassification = "Story"
+  },
+  S01_1801_Skill01 = {
+    TextMapId = "S01_1801_Skill01",
+    WildcardClassification = "Story"
+  },
+  S01_4201_HeavyAttack01 = {
+    TextMapId = "S01_4201_HeavyAttack01",
+    WildcardClassification = "Story"
+  },
   SCEREAD_NAME_1000001 = {
     TextMapId = "SCEREAD_NAME_1000001",
     WildcardClassification = "Story"
@@ -855,6 +871,26 @@ return ReadOnly("TextMapWildcard", {
   },
   TitleFrame_10059 = {
     TextMapId = "TitleFrame_10059",
+    WildcardClassification = "Story"
+  },
+  TitleFrame_10060 = {
+    TextMapId = "TitleFrame_10060",
+    WildcardClassification = "Story"
+  },
+  TitleFrame_10061 = {
+    TextMapId = "TitleFrame_10061",
+    WildcardClassification = "Story"
+  },
+  TitleFrame_10062 = {
+    TextMapId = "TitleFrame_10062",
+    WildcardClassification = "Story"
+  },
+  TitleFrame_10063 = {
+    TextMapId = "TitleFrame_10063",
+    WildcardClassification = "Story"
+  },
+  TitleFrame_10064 = {
+    TextMapId = "TitleFrame_10064",
     WildcardClassification = "Story"
   },
   Title_10001 = {
@@ -1685,6 +1721,10 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "UI_Disptach_State_Vanish",
     WildcardClassification = "Story"
   },
+  UI_EquipCraft_RecycleSelectedCount = {
+    TextMapId = "UI_EquipCraft_RecycleSelectedCount",
+    WildcardClassification = "Story"
+  },
   UI_EventReward_Achieved = {
     TextMapId = "UI_EventReward_Achieved",
     WildcardClassification = "Story"
@@ -1845,6 +1885,14 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "UI_Name_Memory_1101_1101018",
     WildcardClassification = "Story"
   },
+  UI_NestBoss_BoxCost = {
+    TextMapId = "UI_NestBoss_BoxCost",
+    WildcardClassification = "Story"
+  },
+  UI_NestBoss_BoxCost_2 = {
+    TextMapId = "UI_NestBoss_BoxCost_2",
+    WildcardClassification = "Story"
+  },
   UI_Npc_Aside = {
     TextMapId = "UI_Npc_Aside",
     WildcardClassification = "Story"
@@ -1969,6 +2017,10 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "UI_ResetRemaining",
     WildcardClassification = "Story"
   },
+  UI_Rift_Settlement_StatDeath = {
+    TextMapId = "UI_Rift_Settlement_StatDeath",
+    WildcardClassification = "Story"
+  },
   UI_Rou_RoomCurrent = {
     TextMapId = "UI_Rou_RoomCurrent",
     WildcardClassification = "Story"
@@ -2015,6 +2067,10 @@ return ReadOnly("TextMapWildcard", {
   },
   UI_SPECIALPOP_COMMON_TITLE = {
     TextMapId = "UI_SPECIALPOP_COMMON_TITLE",
+    WildcardClassification = "Story"
+  },
+  UI_SeasonBag_Stash_Tab = {
+    TextMapId = "UI_SeasonBag_Stash_Tab",
     WildcardClassification = "Story"
   },
   UI_SendGift_Condition3 = {
@@ -2167,6 +2223,14 @@ return ReadOnly("TextMapWildcard", {
   },
   UI_WeeklyDungeon_ChancesRemain = {
     TextMapId = "UI_WeeklyDungeon_ChancesRemain",
+    WildcardClassification = "Story"
+  },
+  UI_WuyoushengEvent_LvUp = {
+    TextMapId = "UI_WuyoushengEvent_LvUp",
+    WildcardClassification = "Story"
+  },
+  UI_WuyoushengEvent_Progress = {
+    TextMapId = "UI_WuyoushengEvent_Progress",
     WildcardClassification = "Story"
   },
   VoiceDes001 = {
@@ -2501,6 +2565,10 @@ return ReadOnly("TextMapWildcard", {
     TextMapId = "WikiText_40900901",
     WildcardClassification = "Story"
   },
+  WikiText_40901101 = {
+    TextMapId = "WikiText_40901101",
+    WildcardClassification = "Story"
+  },
   Wiki_RewardList_Content = {
     TextMapId = "Wiki_RewardList_Content",
     WildcardClassification = "Story"
@@ -2600,6 +2668,14 @@ return ReadOnly("TextMapWildcard", {
   },
   voice_ch_char_Heitao_vo_topic_05_2 = {
     TextMapId = "voice_ch_char_Heitao_vo_topic_05_2",
+    WildcardClassification = "Story"
+  },
+  voice_ch_char_Kajia_vo_topic_01_1 = {
+    TextMapId = "voice_ch_char_Kajia_vo_topic_01_1",
+    WildcardClassification = "Story"
+  },
+  voice_ch_char_Kajia_vo_topic_03_4 = {
+    TextMapId = "voice_ch_char_Kajia_vo_topic_03_4",
     WildcardClassification = "Story"
   },
   voice_ch_char_Kami_vo_topic_01_3 = {

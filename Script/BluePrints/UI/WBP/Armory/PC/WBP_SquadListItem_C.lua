@@ -331,7 +331,7 @@ function WBP_SquadListItem_C:OnTouchStarted(MyGeometry, InTouchEvent)
 end
 
 function WBP_SquadListItem_C:OnTouchMoved(MyGeometry, InTouchEvent)
-  local MousePos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(PointerEvent)
+  local MousePos = UE4.UKismetInputLibrary.PointerEvent_GetScreenSpacePosition(InTouchEvent)
   if not self.Owner.PreMousPos then
     self.Owner.PreMousPos = MousePos
   end

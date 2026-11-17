@@ -3,6 +3,15 @@ local ChatMessage = require("BluePrints.UI.WBP.Chat.ChatMessage")
 local MessageList = ChatMessage.MessageList
 local TimeUtils = require("Utils.TimeUtils")
 local EMCache = require("EMCache.EMCache")
+local pairs, ipairs = pairs, _ENV.ipairs
+local GuildPeerNumericFieldMinimum = {
+  Level = 1,
+  HeadIconId = 1,
+  GuildId = 0,
+  HeadFrameId = -1,
+  LastLoginTime = 0,
+  LastLogoutTime = 0
+}
 local TaskbarChatChannels = {
   [CommonConst.ChatChannel.InTeam] = true,
   [CommonConst.ChatChannel.InGuild] = true,
@@ -36,8 +45,15 @@ function M:Init()
   end
   self._CurrentFriendUid = nil
   self._CurrSubTab = ChatCommon.SubTabType.Friend
+  self._ChatInputStates = {}
+  self._PrivateChatDrafts = {}
   self._GuildUids = {}
   self._GuildUidOrder = {}
+  self._GuildPeerStates = {}
+  self._GuildPeerLeaveSession = nil
+  self._GuildPeerAvatar = self:GetAvatar()
+  self._GuildPeerGuildId = tonumber(self._GuildPeerAvatar and self._GuildPeerAvatar.GuildId) or 0
+  self._OnGuildPeerRemoved = nil
   self._GuildPrivateLocalSystemTips = {}
   self._CurrentChannelIndex = {}
   self._AllChannelList = nil
@@ -68,6 +84,17 @@ function M:Destory()
   end
   self._MessageDict = {}
   self._CurrentFriendUid = nil
+  self._ChatInputStates = {}
+  self._PrivateChatDrafts = {}
+  self._GuildUids = {}
+  self._GuildPeerStates = {}
+  self._GuildPeerLeaveSession = nil
+  if self._OnGuildPeerRemoved then
+    self._OnGuildPeerRemoved()
+  end
+  self._GuildPeerAvatar = nil
+  self._GuildPeerGuildId = nil
+  self._OnGuildPeerRemoved = nil
   self._GuildUidOrder = {}
   self._GuildPrivateLocalSystemTips = {}
   self._TaskbarChannelUnreadCount = nil
@@ -224,10 +251,16 @@ function M:IsForbidChat()
 end
 
 function M:SetCurrentChannel(ChannelType)
+  if self._CurrentChannel ~= ChannelType then
+    self._ChatChannelGeneration = (self._ChatChannelGeneration or 0) + 1
+  end
   self._CurrentChannel = ChannelType
 end
 
 function M:SetCurrentFriendUid(Uid)
+  if self._CurrentFriendUid ~= Uid then
+    self._PrivateChatGeneration = (self._PrivateChatGeneration or 0) + 1
+  end
   self._CurrentFriendUid = Uid
 end
 
@@ -236,11 +269,18 @@ function M:GetCurrentFriendUid()
 end
 
 function M:SetCurrentSubTab(SubTab)
+  if self:GetCurrentSubTab() ~= (SubTab or ChatCommon.SubTabType.Friend) then
+    self._PrivateChatGeneration = (self._PrivateChatGeneration or 0) + 1
+  end
   self._CurrSubTab = SubTab
 end
 
 function M:GetCurrentSubTab()
   return self._CurrSubTab or ChatCommon.SubTabType.Friend
+end
+
+function M:GetChatSessionGeneration()
+  return self._ChatChannelGeneration or 0, self._PrivateChatGeneration or 0
 end
 
 function M:UpdateCurrentChannel()
@@ -254,10 +294,10 @@ function M:UpdateCurrentChannel()
       break
     end
   end
-  self._CurrentChannel = CurrChannel
-  if self._CurrentChannel == ChatCommon.ChannelDef.SettlementOnline and GWorld:IsStandAlone() then
-    self._CurrentChannel = ChatCommon.ChannelDef.Public
+  if CurrChannel == ChatCommon.ChannelDef.SettlementOnline and GWorld:IsStandAlone() then
+    CurrChannel = ChatCommon.ChannelDef.Public
   end
+  self:SetCurrentChannel(CurrChannel)
 end
 
 function M:GetCurrentChannel()
@@ -589,41 +629,203 @@ function M:InitReddotCount()
   self:SyncTaskbarChatCount()
 end
 
-function M:RegisterGuildUid(Uid, AvatarInfo, bSkipCurrentUnread)
+function M:_EnsureGuildPeerSession(UpdatedUid)
+  local Avatar = self:GetAvatar()
+  local GuildId = tonumber(Avatar and Avatar.GuildId) or 0
+  UpdatedUid = UpdatedUid and self:NormalizeGuildPeerUid(UpdatedUid)
+  local UpdatedSession = self._GuildPeerLeaveSession
+  if UpdatedUid and UpdatedSession and UpdatedSession.Avatar == Avatar then
+    UpdatedSession.Records[UpdatedUid] = nil
+  end
+  if self._GuildPeerAvatar and (self._GuildPeerAvatar ~= Avatar or self._GuildPeerGuildId ~= GuildId) then
+    if self._PrivateChatDrafts then
+      if self._GuildPeerAvatar ~= Avatar then
+        self._PrivateChatDrafts = {}
+      else
+        self._PrivateChatDrafts[ChatCommon.SubTabType.Guild] = nil
+      end
+    end
+    local LeaveSession = self._GuildPeerLeaveSession
+    local Chats = Avatar and Avatar.GuildChats
+    if LeaveSession and LeaveSession.Avatar == Avatar and type(Chats) == "table" then
+      for Uid in pairs(LeaveSession.Pending) do
+        local Records = LeaveSession.Records[Uid]
+        if Records then
+          if nil ~= Records.Numeric and Chats[Uid] == Records.Numeric then
+            Chats[Uid] = nil
+          end
+          if nil ~= Records.String and Chats[tostring(Uid)] == Records.String then
+            Chats[tostring(Uid)] = nil
+          end
+        end
+      end
+    end
+    self._GuildPeerLeaveSession = nil
+    if self._GuildPeerAvatar == Avatar and self._GuildPeerGuildId > 0 and 0 == GuildId then
+      LeaveSession = {
+        Avatar = Avatar,
+        Uids = self._GuildUids,
+        Records = {},
+        Pending = {}
+      }
+      for Uid in pairs(self._GuildUids) do
+        if Uid ~= UpdatedUid and type(Chats) == "table" then
+          LeaveSession.Records[Uid] = {
+            Numeric = Chats[Uid],
+            String = Chats[tostring(Uid)]
+          }
+        end
+      end
+      self._GuildPeerLeaveSession = LeaveSession
+    end
+    self._GuildUids = {}
+    self._GuildUidOrder = {}
+    self._GuildPeerStates = {}
+    if self._OnGuildPeerRemoved then
+      self._OnGuildPeerRemoved()
+    end
+  end
+  self._GuildPeerAvatar = Avatar
+  self._GuildPeerGuildId = GuildId
+  self._GuildPeerStates = self._GuildPeerStates or {}
+end
+
+function M:GetGuildLeaveSession()
+  self:_EnsureGuildPeerSession()
+  return self._GuildPeerLeaveSession
+end
+
+function M:IsGuildLeaveSessionCurrent(Session, Uid)
+  self:_EnsureGuildPeerSession()
+  return nil ~= Session and self._GuildPeerLeaveSession == Session and Session.Avatar == self:GetAvatar() and 0 == self._GuildPeerGuildId and nil ~= Session.Uids[Uid] and nil == self._GuildUids[Uid]
+end
+
+function M:UnregisterGuildLeaveUid(Session, Uid)
+  if not self:IsGuildLeaveSessionCurrent(Session, Uid) then
+    return
+  end
+  Session.Uids[Uid] = nil
+  Session.Records[Uid] = nil
+  Session.Pending[Uid] = nil
+  self:ReadChannelMessage(ChatCommon.ChannelDef.Friend, Uid, ChatCommon.SubTabType.Guild)
+  if nil == next(Session.Uids) then
+    self._GuildPeerLeaveSession = nil
+  end
+end
+
+function M:NormalizeGuildPeerUid(Uid)
+  if type(Uid) ~= "number" and type(Uid) ~= "string" then
+    return nil
+  end
+  Uid = tonumber(Uid)
+  if not Uid or Uid ~= Uid or Uid <= 0 or Uid == math.huge or 0 ~= Uid % 1 then
+    return nil
+  end
+  return Uid
+end
+
+function M:SanitizeGuildPeerInfo(Uid, Info)
+  if type(Info) ~= "table" or Info.Uid ~= nil and self:NormalizeGuildPeerUid(Info.Uid) ~= Uid then
+    return nil
+  end
+  local Result = {}
+  local Nickname = Info.Nickname
+  if nil == Nickname then
+    Nickname = Info.Name
+  end
+  if type(Nickname) == "string" and "" ~= Nickname then
+    Result.Nickname = Nickname
+  end
+  for Key, Minimum in pairs(GuildPeerNumericFieldMinimum) do
+    local Value = Info[Key]
+    if type(Value) == "number" and Value == Value and Value < math.huge and Minimum <= Value and 0 == Value % 1 then
+      Result[Key] = Value
+    end
+  end
+  if type(Info.IsOnline) == "boolean" then
+    Result.IsOnline = Info.IsOnline
+  end
+  if nil == next(Result) then
+    return nil
+  end
+  Result.Uid = Uid
+  return Result
+end
+
+function M:IsGuildPeerInfoComplete(Info)
+  return type(Info) == "table" and type(Info.Nickname) == "string" and Info.Nickname ~= "" and type(Info.Level) == "number" and Info.Level > 0 and "number" == type(Info.HeadIconId) and Info.HeadIconId > 0 and type(Info.IsOnline) == "boolean"
+end
+
+function M:GetGuildPeerState(Uid)
+  self:_EnsureGuildPeerSession()
+  Uid = self:NormalizeGuildPeerUid(Uid)
+  if not Uid or self._GuildUids[Uid] == nil then
+    return nil
+  end
+  local State = self._GuildPeerStates[Uid]
+  if not State then
+    State = {
+      Identity = {},
+      Version = 0
+    }
+    self._GuildPeerStates[Uid] = State
+  end
+  return State
+end
+
+function M:RegisterGuildUid(Uid, AvatarInfo, bSkipCurrentUnread, Source)
+  self:_EnsureGuildPeerSession()
+  Uid = self:NormalizeGuildPeerUid(Uid)
   if not Uid then
     return false
   end
-  local OldValue = self._GuildUids[Uid]
-  local bChanged = false
+  local OldValue = self._GuildUids[Uid] or self._GuildUids[tostring(Uid)]
+  self._GuildUids[tostring(Uid)] = nil
+  local bChanged = nil == OldValue
   if nil == OldValue then
-    self._GuildUids[Uid] = AvatarInfo or true
+    self._GuildUids[Uid] = true
     self:_AppendGuildUidOrder(Uid)
-    bChanged = true
-  elseif true == OldValue and AvatarInfo then
-    self._GuildUids[Uid] = AvatarInfo
-    bChanged = true
-  elseif type(OldValue) == "table" and type(AvatarInfo) == "table" then
-    local function HasDifferentValue(Target, Source)
-      local IsChanged = false
-      
-      for Key, Value in pairs(Source) do
-        if Target[Key] ~= Value then
-          IsChanged = true
-          break
-        end
+  else
+    self._GuildUids[Uid] = OldValue
+  end
+  local State = self:GetGuildPeerState(Uid)
+  local Info = self:SanitizeGuildPeerInfo(Uid, AvatarInfo)
+  if Info then
+    local Target = type(OldValue) == "table" and OldValue or {}
+    for Key, Value in pairs(Info) do
+      if ("message" == Source or "query" == Source or nil == Target[Key]) and Target[Key] ~= Value then
+        Target[Key] = Value
+        bChanged = true
       end
-      return IsChanged
     end
-    
-    if HasDifferentValue(OldValue, AvatarInfo) then
-      CommonUtils.MergeTables(OldValue, AvatarInfo)
-      bChanged = true
-    end
+    self._GuildUids[Uid] = Target
+  end
+  if "message" == Source then
+    State.Version = State.Version + 1
+    State.LastSuccessAt = nil
   end
   if not OldValue then
     self:AddPrivateChatReddotNode(Uid, ChatCommon.SubTabType.Guild, true, bSkipCurrentUnread)
   end
   return bChanged
+end
+
+function M:ApplyGuildPeerQuery(Uid, Info, Identity, Version, Now)
+  local State = self:GetGuildPeerState(Uid)
+  if not State or State.Identity ~= Identity then
+    return false, false, false
+  end
+  local Clean = self:SanitizeGuildPeerInfo(Uid, Info)
+  local OldInfo = self._GuildUids[Uid]
+  local bWasOnline = type(OldInfo) == "table" and OldInfo.IsOnline == true
+  local bCurrentVersion = State.Version == Version
+  local bChanged = Clean and self:RegisterGuildUid(Uid, Clean, true, bCurrentVersion and "query" or nil) or false
+  local NewInfo = self._GuildUids[Uid]
+  local bSuccess = bCurrentVersion and nil ~= Clean and type(Clean.IsOnline) == "boolean" and self:IsGuildPeerInfoComplete(NewInfo)
+  if bSuccess then
+    State.LastSuccessAt = Now
+  end
+  return bChanged, bWasOnline ~= (type(NewInfo) == "table" and NewInfo.IsOnline == true), bSuccess
 end
 
 function M:_AppendGuildUidOrder(Uid)
@@ -651,19 +853,28 @@ function M:_RemoveGuildUidOrder(Uid)
 end
 
 function M:UnregisterGuildUid(Uid)
+  self:_EnsureGuildPeerSession()
+  Uid = self:NormalizeGuildPeerUid(Uid)
   if not Uid or not self._GuildUids[Uid] then
     return
   end
   self._GuildUids[Uid] = nil
+  self._GuildPeerStates[Uid] = nil
   self:_RemoveGuildUidOrder(Uid)
+  if self._OnGuildPeerRemoved then
+    self._OnGuildPeerRemoved(Uid)
+  end
   self:ReadChannelMessage(ChatCommon.ChannelDef.Friend, Uid, ChatCommon.SubTabType.Guild)
 end
 
 function M:IsGuildUid(Uid)
-  return Uid and self._GuildUids[Uid] ~= nil
+  self:_EnsureGuildPeerSession()
+  Uid = self:NormalizeGuildPeerUid(Uid)
+  return nil ~= Uid and nil ~= self._GuildUids[Uid]
 end
 
 function M:GetGuildUidList()
+  self:_EnsureGuildPeerSession()
   return self._GuildUids
 end
 
@@ -672,54 +883,51 @@ function M:GetGuildUidOrder()
 end
 
 function M:SyncGuildUidListWithChatDatas(KeepUid, KeepInfo)
+  self:_EnsureGuildPeerSession()
   local GuildChatDatas = self:GetGuildChatDatas()
   if type(GuildChatDatas) ~= "table" then
     return false
   end
-  local OldUids = self._GuildUids or {}
-  local OldOrder = self._GuildUidOrder or {}
-  local bHadOldUids = next(OldUids) ~= nil
   local AddedUids = {}
-  
-  local function GetChatByUid(Uid)
-    if not Uid then
-      return nil
-    end
-    return GuildChatDatas[Uid] or GuildChatDatas[tostring(Uid)]
-  end
+  local OldOrder = self._GuildUidOrder or {}
+  local bChanged = false
   
   local function RegisterChatUid(Uid, Chat)
-    local NormalizedUid = tonumber(Uid) or 0
-    if NormalizedUid <= 0 or AddedUids[NormalizedUid] then
-      return false
+    Uid = self:NormalizeGuildPeerUid(Uid)
+    if not Uid then
+      return
     end
-    AddedUids[NormalizedUid] = true
+    AddedUids[Uid] = true
     local PlayerInfo = type(Chat) == "table" and Chat.PlayerInfo or nil
-    local OldInfo = OldUids[NormalizedUid]
-    if type(PlayerInfo) == "table" and type(OldInfo) == "table" then
-      CommonUtils.MergeTables(OldInfo, PlayerInfo)
-      PlayerInfo = OldInfo
-    elseif not PlayerInfo and OldInfo then
-      PlayerInfo = OldInfo
+    if self:RegisterGuildUid(Uid, PlayerInfo) then
+      bChanged = true
     end
-    return self:RegisterGuildUid(NormalizedUid, PlayerInfo or true)
   end
   
-  self._GuildUids = {}
-  self._GuildUidOrder = {}
-  local bChanged = bHadOldUids
   for _, Uid in ipairs(OldOrder) do
-    local Chat = GetChatByUid(Uid)
-    if Chat and RegisterChatUid(Uid, Chat) then
-      bChanged = true
+    local Chat = GuildChatDatas[Uid] or GuildChatDatas[tostring(Uid)]
+    if Chat then
+      RegisterChatUid(Uid, Chat)
     end
   end
   for Uid, Chat in pairs(GuildChatDatas) do
-    if RegisterChatUid(Uid, Chat) then
+    RegisterChatUid(Uid, Chat)
+  end
+  KeepUid = self:NormalizeGuildPeerUid(KeepUid)
+  if KeepUid then
+    AddedUids[KeepUid] = true
+    if self:RegisterGuildUid(KeepUid, KeepInfo, true) then
       bChanged = true
     end
   end
-  if KeepUid and not self:IsGuildUid(KeepUid) and self:RegisterGuildUid(KeepUid, KeepInfo, true) then
+  local RemovedUids = {}
+  for Uid in pairs(self._GuildUids) do
+    if not AddedUids[Uid] then
+      RemovedUids[#RemovedUids + 1] = Uid
+    end
+  end
+  for _, Uid in ipairs(RemovedUids) do
+    self:UnregisterGuildUid(Uid)
     bChanged = true
   end
   return bChanged
@@ -735,11 +943,16 @@ function M:RestoreGuildUidListFromChatDatas()
 end
 
 function M:ClearAllGuildUids()
-  for Uid, _ in pairs(self._GuildUids) do
+  for Uid in pairs(self._GuildUids or {}) do
     self:ReadChannelMessage(ChatCommon.ChannelDef.Friend, Uid, ChatCommon.SubTabType.Guild)
   end
   self._GuildUids = {}
   self._GuildUidOrder = {}
+  self._GuildPeerStates = {}
+  self._GuildPeerLeaveSession = nil
+  if self._OnGuildPeerRemoved then
+    self._OnGuildPeerRemoved()
+  end
 end
 
 function M:AddMessage(Message, bCalcUnread)
@@ -876,17 +1089,59 @@ function M:SetChannelCDRemainTime(RemainTime, ChannelType)
   self._MessageDict[ChannelType].CDRemainTime = RemainTime
 end
 
+function M:SetPrivateChatMsgCache(MsgCache, Uid, SubTab)
+  if not Uid or not SubTab then
+    return
+  end
+  Uid = tonumber(Uid) or Uid
+  self._PrivateChatDrafts = self._PrivateChatDrafts or {}
+  local Drafts = self._PrivateChatDrafts[SubTab] or {}
+  self._PrivateChatDrafts[SubTab] = Drafts
+  local Chats
+  if SubTab == ChatCommon.SubTabType.Guild then
+    Chats = self:GetGuildChatDatas()
+  else
+    Chats = self:GetFriendChatDatas()
+  end
+  local Chat = Chats and Chats[Uid]
+  if Chat then
+    Chat:SetMsgCache(MsgCache)
+    Drafts[Uid] = nil
+  else
+    Drafts[Uid] = MsgCache
+  end
+end
+
+function M:GetPrivateChatMsgCache(Uid, SubTab)
+  if not Uid or not SubTab then
+    return ""
+  end
+  Uid = tonumber(Uid) or Uid
+  local Drafts = self._PrivateChatDrafts and self._PrivateChatDrafts[SubTab]
+  local Draft = Drafts and Drafts[Uid]
+  local Chats
+  if SubTab == ChatCommon.SubTabType.Guild then
+    Chats = self:GetGuildChatDatas()
+  else
+    Chats = self:GetFriendChatDatas()
+  end
+  local Chat = Chats and Chats[Uid]
+  if nil ~= Draft then
+    if Chat then
+      Chat:SetMsgCache(Draft)
+      Drafts[Uid] = nil
+    end
+    return Draft
+  end
+  return Chat and Chat:GetMsgCache() or ""
+end
+
 function M:SetChannelMsgCache(MsgCache, ChannelType)
   if nil == ChannelType then
     ChannelType = self._CurrentChannel
   end
   if self._CurrentFriendUid and ChannelType == ChatCommon.ChannelDef.Friend then
-    local bGuildTab = self._CurrSubTab == ChatCommon.SubTabType.Guild
-    local ChatsTable = bGuildTab and self:GetGuildChatDatas() or self:GetFriendChatDatas()
-    local Chat = ChatsTable and ChatsTable[self._CurrentFriendUid]
-    if Chat then
-      Chat:SetMsgCache(MsgCache)
-    end
+    self:SetPrivateChatMsgCache(MsgCache, self._CurrentFriendUid, self._CurrSubTab)
   end
   self._MessageDict[ChannelType].MsgCache = MsgCache
 end
@@ -895,13 +1150,8 @@ function M:GetChannelMsgCache(ChannelType)
   if nil == ChannelType then
     ChannelType = self._CurrentChannel
   end
-  if self._CurrentFriendUid and ChannelType == ChatCommon.ChannelDef.Friend then
-    local bGuildTab = self._CurrSubTab == ChatCommon.SubTabType.Guild
-    local ChatsTable = bGuildTab and self:GetGuildChatDatas() or self:GetFriendChatDatas()
-    local Chat = ChatsTable and ChatsTable[self._CurrentFriendUid]
-    if Chat then
-      self:SetChannelMsgCache(Chat:GetMsgCache())
-    end
+  if ChannelType == ChatCommon.ChannelDef.Friend then
+    return self:GetPrivateChatMsgCache(self._CurrentFriendUid, self._CurrSubTab)
   end
   return self._MessageDict[ChannelType].MsgCache
 end

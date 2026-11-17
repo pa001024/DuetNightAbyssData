@@ -589,5 +589,15 @@ return ReadOnly("BookSeriesArchive", {
     BookSeriesId = 1141,
     BookSeriesName = "READSERIES_1141",
     DetailDes = "READ_DESC_20600"
+  },
+  [1142] = {
+    BookSeriesId = 1142,
+    BookSeriesName = "READ_NAME_2000140",
+    DetailDes = "READ_DESC_2000140"
+  },
+  [1143] = {
+    BookSeriesId = 1143,
+    BookSeriesName = "READ_NAME_2000141",
+    DetailDes = "READ_DESC_2000141"
   }
 })

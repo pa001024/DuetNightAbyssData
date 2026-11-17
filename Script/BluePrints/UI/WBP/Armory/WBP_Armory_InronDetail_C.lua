@@ -7,7 +7,9 @@ function M:Construct()
   self.Image_Click.OnMouseButtonDownEvent:Bind(self, self.OnBackgroundClicked)
   self.Btn_Unlock:BindEventOnClicked(self, self.OnUnlockBtnClicked)
   self.Btn_Unlock:SetGamePadImg("Y")
-  self.Key_Consume:CreateGamepadKey("LS")
+  if self.Key_Consume then
+    self.Key_Consume:CreateGamepadKey("LS")
+  end
   self:SwitchGamepadKeyState(1)
   local PlayerController = UE4.UGameplayStatics.GetPlayerController(self, 0)
   self.GameInputModeSubsystem = UGameInputModeSubsystem.GetGameInputModeSubsystem(PlayerController)
@@ -66,7 +68,7 @@ function M:UpdateDetailInfo(TraceId, SelectMod)
   self.HB_Consume:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   self.HB_Item:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   self.Panel_Unlock:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
-  if self.CurInputDeviceType == ECommonInputType.GamePad then
+  if self.CurInputDeviceType == ECommonInputType.GamePad and self.Key_Consume then
     self.Key_Consume:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
   end
   self.Text_Consume:SetText(GText("UI_CTL_Armory_Consumables"))
@@ -79,7 +81,9 @@ function M:UpdateDetailInfo(TraceId, SelectMod)
     self.Hint_Lock.Text_Hint_Positive:SetText(GText("UI_UNLOCKED"))
     self.HB_Consume:SetVisibility(UIConst.VisibilityOp.Collapsed)
     self.HB_Item:SetVisibility(UIConst.VisibilityOp.Collapsed)
-    self.Key_Consume:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    if self.Key_Consume then
+      self.Key_Consume:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    end
     if 4 == SelectMod then
       self.Panel_Unlock:SetVisibility(UE4.ESlateVisibility.Collapsed)
     end
@@ -263,11 +267,15 @@ function M:OnInputChange()
       self.Armory_Inron["InronItem_" .. self.SelectTraceId]:SetFocus()
       self.FocusOnDetail = false
     end
-    self.Key_Consume:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+    if self.Key_Consume then
+      self.Key_Consume:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+    end
     self.Panel_GamePad:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
     self:SwitchGamepadKeyState(1)
   else
-    self.Key_Consume:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    if self.Key_Consume then
+      self.Key_Consume:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    end
     self.Panel_GamePad:SetVisibility(UE4.ESlateVisibility.Collapsed)
   end
 end
@@ -309,7 +317,9 @@ function M:Handle_OnGamePadDown(InKeyName)
     else
       self.FocusOnDetail = false
       self.Armory_Inron["InronItem_" .. self.SelectTraceId]:SetFocus()
-      self.Key_Consume:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+      if self.Key_Consume then
+        self.Key_Consume:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+      end
       self:SwitchGamepadKeyState(1)
     end
     return true
@@ -323,7 +333,9 @@ function M:Handle_OnGamePadDown(InKeyName)
       local FirstItem = self.HB_Item:GetChildAt(0)
       FirstItem:SetFocus()
       self.FocusOnDetail = true
-      self.Key_Consume:SetVisibility(UE4.ESlateVisibility.Collapsed)
+      if self.Key_Consume then
+        self.Key_Consume:SetVisibility(UE4.ESlateVisibility.Collapsed)
+      end
       self:SwitchGamepadKeyState(2)
     end
     return true

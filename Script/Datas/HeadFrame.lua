@@ -441,5 +441,49 @@ return ReadOnly("HeadFrame", {
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/HeadFrame/T_Head_Frame49.T_Head_Frame49'",
     Name = "UI_HeadFrame_Name_10052",
     SmallIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head_Frame/T_Head_Frame49.T_Head_Frame49'"
+  },
+  [10054] = {
+    AccessText = "UI_Accessory_Unlock_RiftRank",
+    CanPreView = true,
+    Des = "UI_HeadFrame_Des_10054",
+    DynamicPath = "WidgetBlueprint'/Game/UI/WBP/DynamicHead/DynamicFrame/WBP_DynamicFrame_03.WBP_DynamicFrame_03'",
+    FrameID = 10054,
+    Name = "UI_HeadFrame_Name_10054"
+  },
+  [10055] = {
+    AccessText = "UI_Accessory_Unlock_Event",
+    CanPreView = true,
+    Des = "UI_HeadFrame_Des_Common",
+    FrameID = 10055,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/HeadFrame/T_Head_Frame50.T_Head_Frame50'",
+    Name = "UI_HeadFrame_Name_10055",
+    SmallIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head_Frame/T_Head_Frame50.T_Head_Frame50'"
+  },
+  [10056] = {
+    AccessText = "UI_Accessory_Unlock_Event",
+    CanPreView = true,
+    Des = "UI_HeadFrame_Des_Common",
+    FrameID = 10056,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/HeadFrame/T_Head_Frame51.T_Head_Frame51'",
+    Name = "UI_HeadFrame_Name_10056",
+    SmallIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head_Frame/T_Head_Frame51.T_Head_Frame51'"
+  },
+  [10057] = {
+    AccessText = "UI_Accessory_Unlock_MonthlyCard",
+    CanPreView = true,
+    Des = "UI_HeadFrame_Des_Common",
+    FrameID = 10057,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/HeadFrame/T_Head_Frame52.T_Head_Frame52'",
+    Name = "UI_HeadFrame_Name_10057",
+    SmallIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head_Frame/T_Head_Frame52.T_Head_Frame52'"
+  },
+  [10058] = {
+    AccessText = "UI_Accessory_Unlock_MonthlyCard",
+    CanPreView = true,
+    Des = "UI_HeadFrame_Des_Common",
+    FrameID = 10058,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/HeadFrame/T_Head_Frame54.T_Head_Frame54'",
+    Name = "UI_HeadFrame_Name_10058",
+    SmallIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head_Frame/T_Head_Frame54.T_Head_Frame54'"
   }
 })

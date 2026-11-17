@@ -128,8 +128,7 @@ function M:RefreshItemInfo()
           self.Text_Num:SetText(Item.Count)
         end
       else
-        Item = Avatar.Resources[self.Id] or {Count = 0}
-        self.Text_Num:SetText(Item.Count)
+        self.Text_Num:SetText(Avatar:GetResourceNum(self.Id))
       end
       self.Panel_Resource:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
       return

@@ -1,6 +1,8 @@
 local MiscUtils = require("Utils.MiscUtils")
+local DataUtils = require("Utils.DataUtils")
 local SerializeUtils = require("Utils.SerializeUtils")
 local RewardBox = require("BluePrints.Client.CustomTypes.SimpleRewardBox")
+local RiftSettlementLauncher = require("BluePrints.UI.WBP.DNASeasonRift.RiftSettlementLauncher")
 local Component = {}
 
 function Component:EnterWorld()
@@ -32,13 +34,28 @@ function Component:EnterDungeon(DungeonId, DungeonNetMode, OtherCallback, Ticket
   end
   
   local DungeonType = DungeonInfo.DungeonType
-  print(_G.LogTag, "EnterDungeon with DungeonType", DungeonType, DungeonId, TicketId)
+  print(_G.LogTag, "EnterDungeon with DungeonType", DungeonType, DungeonId, TicketId, SquadId)
   DungeonNetMode = DungeonNetMode or CommonConst.DungeonNetMode.Standalone
   CustomParams = CustomParams or {}
   CustomParams.DSVersion = CustomParams.DSVersion or MiscUtils.GetGameCofingSettings("DSVersion") or 0
   TicketId = TicketId or -1
   SquadId = SquadId or 0
-  self:CallServer("ClientEnterDungeon", callback, DungeonId, DungeonNetMode, SquadId, TicketId, CustomParams)
+  if DataUtils.IsSeasonDungeon(DungeonId) then
+    self:CallServer("ClientEnterSeasonDungeon", callback, DungeonId, SquadId, CustomParams)
+  else
+    self:CallServer("ClientEnterDungeon", callback, DungeonId, DungeonNetMode, SquadId, TicketId, CustomParams)
+  end
+end
+
+function Component:EnterRiftDungeon(FloorId, OtherCallback, SquadId, CustomParams)
+  self:CommonPreEnterDungeon()
+  CustomParams = CustomParams or {}
+  CustomParams.DSVersion = CustomParams.DSVersion or MiscUtils.GetGameCofingSettings("DSVersion") or 0
+  self:CallServer("ClientEnterRiftDungeon", function(Ret, ...)
+    if OtherCallback then
+      OtherCallback(Ret, ...)
+    end
+  end, FloorId, SquadId or 0, CustomParams)
 end
 
 function Component:EnterDungeonAgain(OtherCallback, TicketId, CustomParams)
@@ -107,7 +124,49 @@ function Component:EnterEventDungeon(Callback, DungeonId, SquadId, EventId, Cust
   self:CallServer("EnterEventDungeon", cb, DungeonId, SquadId, EventId, CustomParams)
 end
 
+function Component:OnRiftRankUpdate(RunId, DungeonId, RankInfo)
+  local Run = self.SeasonDungeonRun
+  if not Run or Run.RunId ~= RunId then
+    return
+  end
+  local Result = self.RiftRankResult
+  if not Result or Result.RunId ~= RunId then
+    Result = {
+      RunId = RunId,
+      DungeonId = DungeonId,
+      RankInfo = {}
+    }
+    self.RiftRankResult = Result
+  end
+  for ConfigId, Rank in pairs(RankInfo) do
+    Result.RankInfo[ConfigId] = Rank
+  end
+  RiftSettlementLauncher.OnRankUpdate(RunId)
+end
+
 function Component:OnDungeonFinish(DungeonId, IsWin, Rewards, DungeonRewards, PlayerTime, GameTime, ClientRes)
+  local Season = ClientRes and ClientRes.SeasonDungeon
+  if Season then
+    local Run = self.SeasonDungeonRun
+    if not Run or Run.RunId ~= Season.RunId or Run.DNASeasonId ~= Season.DNASeasonId or not self:IsInDungeon2() then
+      return
+    end
+    if self.SeasonDungeonSettlement and self.SeasonDungeonSettlement.IsSettled then
+      return
+    end
+    self.SeasonDungeonSettlement = {
+      RunId = Season.RunId,
+      DNASeasonId = Season.DNASeasonId,
+      IsSettled = Season.IsSettled,
+      DungeonId = DungeonId,
+      IsWin = IsWin,
+      Rewards = Rewards
+    }
+    if Season.IsSettled ~= true then
+      self.logger.info("Season dungeon settlement pending", Season.RunId)
+      return
+    end
+  end
   self.logger.info(string.format("OnDungeonFinish, DungeonId is %d, IsWin is %s, PlayerTime is %s, GameTime is %s", DungeonId, IsWin, PlayerTime, GameTime))
   PrintTable({ClientRes = ClientRes}, 10)
   self.CacheDSInfo = nil
@@ -163,8 +222,8 @@ function Component:SendTaskbarDungeonFinish(DungeonId, Rewards, DungeonRewards)
     end
   end
   UE4.UEMTaskbarRewardLibrary.SendTaskbarDungeonStatus(DungeonId, "complete", DungeonName)
-  if GWorld.GameInstance and GWorld.GameInstance.ClearTBHDeathState then
-    GWorld.GameInstance:ClearTBHDeathState()
+  if GWorld.GameInstance and GWorld.GameInstance.ClearAFKDeathState then
+    GWorld.GameInstance:ClearAFKDeathState()
   end
 end
 
@@ -307,7 +366,7 @@ function Component:GetSerializedProgressData(DataTable)
   return SerializeUtils:Serialize(DataTable)
 end
 
-function Component:RecoverSingleDungeon(AvatarBattleInfo, DataString, PlayerSlice, DungeonId, bEnter, CurrentRewards)
+function Component:RecoverSingleDungeon(AvatarBattleInfo, DataString, PlayerSlice, DungeonId, bEnter, CurrentRewards, CustomPreInitInfo)
   print(_G.LogTag, "RecoverSingleDungeon", DungeonId, bEnter)
   local SerializedTable
   if "" ~= DataString then
@@ -319,6 +378,12 @@ function Component:RecoverSingleDungeon(AvatarBattleInfo, DataString, PlayerSlic
   self.AvatarBattleInfo = AvatarBattleInfo
   if not bEnter then
     return
+  end
+  self.SeasonDungeonRun = CustomPreInitInfo and CustomPreInitInfo.SeasonDungeon or nil
+  self.SeasonDungeonSettlement = nil
+  self:CaptureDNASeasonTopLevel(self.SeasonDungeonRun, DungeonId)
+  if CustomPreInitInfo then
+    GameInstance:PreInitGameMode(CustomPreInitInfo)
   end
   if CurrentRewards then
     self:CacheDungeonRewards(CurrentRewards)
@@ -334,6 +399,19 @@ end
 
 function Component:SetDungeonDoubleCost(bDoubleCost)
   self:CallServerMethod("SetDungeonDoubleCost", bDoubleCost)
+end
+
+function Component:GetDungeonAutoProgress(DungeonId)
+  local Record
+  if DataUtils.IsSeasonDungeon(DungeonId) then
+    Record = self.DNASeason.Dungeon.Records[DungeonId]
+  else
+    Record = self.Dungeons[DungeonId]
+  end
+  if not Record then
+    return 0
+  end
+  return Record.AutoProgress
 end
 
 function Component:SetDungeonAutoProgress(DungeonId, AutoProgress)

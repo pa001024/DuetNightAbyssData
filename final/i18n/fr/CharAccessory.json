@@ -280,8 +280,7 @@
     "desc": "Toc toc toc toc... petits sabots affolés !",
     "icon": "T_Fashion_Head05",
     "rarity": 5,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 10037,
@@ -1317,39 +1316,59 @@
   },
   {
     "id": 10166,
-    "name": "UI_Accessory_Name_10166",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "name": "Oreilles de lapin – Rouille",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Head78_04",
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 10167,
-    "name": "UI_Accessory_Name_10167",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "name": "Oreilles de lapin – Pourpre profond",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Head78_02",
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 10168,
-    "name": "UI_Accessory_Name_10168",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "name": "Oreilles de lapin – Bleu indigo",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Head78_01",
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 10169,
-    "name": "UI_Accessory_Name_10169",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "name": "Oreilles de lapin – Jaune abricot",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Head78_03",
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 10170,
+    "name": "Oreilles d’ourson – Caramel",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles d’ourson. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Head77_02",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 10171,
+    "name": "Oreilles d’ourson – Blanc ivoire",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles d’ourson. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Head77_04",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 10172,
+    "name": "Oreilles d’ourson – Jade noir",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles d’ourson. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Head77_03",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 11001,
@@ -1429,6 +1448,14 @@
     "name": "Déflagration d’ossuaire – Bleu indigo",
     "desc": "Éclot parmi les ossements.",
     "icon": "T_Fashion_Fx50",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 11011,
+    "name": "Battement envoûtant",
+    "desc": "Éclot au terme de la destruction.",
+    "icon": "T_Fashion_Fx59",
     "rarity": 5,
     "unlock": "Disponible via l’échange de Prismes"
   },
@@ -2070,12 +2097,11 @@
   },
   {
     "id": 13038,
-    "name": "修女主题配饰.红（待包装）",
+    "name": "Reliquaire sacré – Rouille",
     "desc": "Les dieux ont abandonné leur corps au monde des hommes, laissant derrière eux une chaleur qui ne s’éteint jamais.",
-    "icon": "",
+    "icon": "T_Fashion_Waist33_03",
     "rarity": 5,
-    "unlock": "Disponible via les événements",
-    "hide": 1
+    "unlock": "Disponible via les événements"
   },
   {
     "id": 13039,
@@ -2128,39 +2154,35 @@
   },
   {
     "id": 13045,
-    "name": "UI_Accessory_Name_13045",
-    "desc": "",
-    "icon": "",
+    "name": "Traîne du serment – Blanc ivoire",
+    "desc": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+    "icon": "T_Fashion_Back45_01",
     "rarity": 5,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 13046,
-    "name": "UI_Accessory_Name_13046",
-    "desc": "",
-    "icon": "",
+    "name": "Traîne du serment – Bleu indigo",
+    "desc": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+    "icon": "T_Fashion_Back45_04",
     "rarity": 5,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 13047,
-    "name": "UI_Accessory_Name_13047",
-    "desc": "",
-    "icon": "",
+    "name": "Traîne du serment – Rouille",
+    "desc": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+    "icon": "T_Fashion_Back45_02",
     "rarity": 5,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 13048,
-    "name": "UI_Accessory_Name_13048",
-    "desc": "",
-    "icon": "",
+    "name": "Traîne du serment – Jade noir",
+    "desc": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+    "icon": "T_Fashion_Back45_03",
     "rarity": 5,
-    "unlock": "Disponible dans la boutique",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 13049,
@@ -2249,6 +2271,62 @@
     "icon": "T_Fashion_Back56_03",
     "rarity": 5,
     "unlock": "Disponible via les événements"
+  },
+  {
+    "id": 13060,
+    "name": "Accessoire de taille de Plume Porte-Lumière – Gris plomb",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back59_02",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 13061,
+    "name": "Accessoire de taille de Plume Porte-Lumière – Blanc sakura",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back59_01",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 13062,
+    "name": "Accessoire de taille de Plume Porte-Lumière – Doré",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back59_03",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 13063,
+    "name": "Accessoire de taille de Plume Porte-Lumière – Pourpre profond",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back59_04",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 13064,
+    "name": "Queues de renard mystique – Blanc ivoire",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux queues de renard. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Back60_02",
+    "rarity": 5,
+    "unlock": ""
+  },
+  {
+    "id": 13065,
+    "name": "Queues de renard mystique – Rouille",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux queues de renard. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Back60_03",
+    "rarity": 5,
+    "unlock": ""
+  },
+  {
+    "id": 13066,
+    "name": "Queues de renard mystique – Jade noir",
+    "desc": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux queues de renard. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+    "icon": "T_Fashion_Back60_01",
+    "rarity": 5,
+    "unlock": ""
   },
   {
     "id": 20001,
@@ -2930,12 +3008,11 @@
   },
   {
     "id": 20085,
-    "name": "修女-脸部-红（待包装）",
+    "name": "Radiance sacrée – Rouille",
     "desc": "Les dieux ont abandonné leur lumière au monde, attendant silencieusement la réponse de la foi.",
     "icon": "T_Fashion_Face26_01",
     "rarity": 5,
-    "unlock": "Disponible via les événements",
-    "hide": 1
+    "unlock": "Disponible via les événements"
   },
   {
     "id": 20086,
@@ -3037,39 +3114,35 @@
   },
   {
     "id": 20098,
-    "name": "",
-    "desc": "",
+    "name": "Pain du matin – Blanc ivoire",
+    "desc": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
     "icon": "T_Fashion_Face28_03",
-    "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 20099,
-    "name": "",
-    "desc": "",
+    "name": "Pain du matin – Menthe",
+    "desc": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
     "icon": "T_Fashion_Face28_02",
-    "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 20100,
-    "name": "",
-    "desc": "",
+    "name": "Pain du matin – Caramel",
+    "desc": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
     "icon": "T_Fashion_Face28_04",
-    "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 20101,
-    "name": "",
-    "desc": "",
+    "name": "Pain du matin – Blanc sakura",
+    "desc": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
     "icon": "T_Fashion_Face28_01",
-    "rarity": 0,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 20102,
@@ -3158,6 +3231,62 @@
     "icon": "T_Fashion_Face32_02",
     "rarity": 5,
     "unlock": "Disponible via les événements"
+  },
+  {
+    "id": 20113,
+    "name": "Pulsation malicieuse – Blanc sakura",
+    "desc": "Boum boum... Le cœur s’emballe après une farce réussie.",
+    "icon": "T_Fashion_Face33_03",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 20114,
+    "name": "Pulsation malicieuse – Bleu indigo",
+    "desc": "Boum boum... Le cœur s’emballe après une farce réussie.",
+    "icon": "T_Fashion_Face33_04",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 20115,
+    "name": "Pulsation malicieuse – Doré",
+    "desc": "Boum boum... Le cœur s’emballe après une farce réussie.",
+    "icon": "T_Fashion_Face33_02",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 20116,
+    "name": "Pulsation malicieuse – Blanc ivoire",
+    "desc": "Boum boum... Le cœur s’emballe après une farce réussie.",
+    "icon": "T_Fashion_Face33_01",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 20117,
+    "name": "Masque de renard mystique – Blanc ivoire",
+    "desc": "Même le plus adorable des visages ne peut dissimuler la malice qui brille dans le regard.",
+    "icon": "T_Fashion_Face34_02",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 20118,
+    "name": "Masque de renard mystique – Rouille",
+    "desc": "Même le plus adorable des visages ne peut dissimuler la malice qui brille dans le regard.",
+    "icon": "T_Fashion_Face34_03",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 20119,
+    "name": "Masque de renard mystique – Doré",
+    "desc": "Même le plus adorable des visages ne peut dissimuler la malice qui brille dans le regard.",
+    "icon": "T_Fashion_Face34_01",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 21001,
@@ -3319,6 +3448,22 @@
     "name": "Fils d’ombre – Bleu indigo",
     "desc": "Des fils d’araignée ondulent dans les airs, dessinant la silhouette de la chasseuse.",
     "icon": "T_Fashion_Fx49",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 21021,
+    "name": "UI_Accessory_Name_21021",
+    "desc": "UI_Accessory_Desc_21021",
+    "icon": "T_Fashion_Fx58",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 21022,
+    "name": "UI_Accessory_Name_21022",
+    "desc": "UI_Accessory_Desc_21022",
+    "icon": "T_Fashion_Fx60",
     "rarity": 5,
     "unlock": "Disponible via l’échange de Prismes"
   },
@@ -3868,39 +4013,35 @@
   },
   {
     "id": 30066,
-    "name": "UI_Accessory_Name_30066",
-    "desc": "",
-    "icon": "",
+    "name": "Sac à la rose – Blanc ivoire",
+    "desc": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+    "icon": "T_Fashion_Back46_01",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 30067,
-    "name": "UI_Accessory_Name_30067",
-    "desc": "",
-    "icon": "",
+    "name": "Sac à la rose – Bleu indigo",
+    "desc": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+    "icon": "T_Fashion_Back46_04",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 30068,
-    "name": "UI_Accessory_Name_30068",
-    "desc": "",
-    "icon": "",
+    "name": "Sac à la rose – Rouille",
+    "desc": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+    "icon": "T_Fashion_Back46_02",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 30069,
-    "name": "UI_Accessory_Name_30069",
-    "desc": "",
-    "icon": "",
+    "name": "Sac à la rose – Jade noir",
+    "desc": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+    "icon": "T_Fashion_Back46_03",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Disponible dans la boutique"
   },
   {
     "id": 30070,
@@ -3970,7 +4111,7 @@
     "id": 31008,
     "name": "",
     "desc": "",
-    "icon": "",
+    "icon": "T_Fashion_SettlementAction_07",
     "rarity": 0,
     "unlock": "Disponible via l’échange de Prismes",
     "hide": 1
@@ -4278,7 +4419,7 @@
   },
   {
     "id": 40036,
-    "name": "僵尸主题背饰3【远期待包装】",
+    "name": "Stratagème déployé – Bleu indigo",
     "desc": "Les paroles sacrées chassent les ombres, nourrissent l’âme et élèvent les esprits.",
     "icon": "",
     "rarity": 5,
@@ -4287,7 +4428,7 @@
   },
   {
     "id": 40037,
-    "name": "Déploiement perfide – Pourpre profond",
+    "name": "Stratagème déployé – Pourpre profond",
     "desc": "Les paroles sacrées chassent les ombres, nourrissent l’âme et élèvent les esprits.",
     "icon": "T_Fashion_Back39_04",
     "rarity": 5,
@@ -4772,6 +4913,70 @@
     "unlock": "Disponible via les événements"
   },
   {
+    "id": 40097,
+    "name": "Accessoire dorsal de Plume Porte-Lumière – Gris plomb",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back58_02",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 40098,
+    "name": "Accessoire dorsal de Plume Porte-Lumière – Blanc sakura",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back58_01",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 40099,
+    "name": "Accessoire dorsal de Plume Porte-Lumière – Doré",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back58_03",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 40100,
+    "name": "Accessoire dorsal de Plume Porte-Lumière – Pourpre profond",
+    "desc": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+    "icon": "T_Fashion_Back58_04",
+    "rarity": 5,
+    "unlock": "Disponible dans la boutique"
+  },
+  {
+    "id": 40101,
+    "name": "Sceptre malicieux – Blanc sakura",
+    "desc": "Ton cœur espiègle est ta magie.",
+    "icon": "T_Fashion_Back57_01",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 40102,
+    "name": "Sceptre malicieux – Bleu indigo",
+    "desc": "Ton cœur espiègle est ta magie.",
+    "icon": "T_Fashion_Back57_02",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 40103,
+    "name": "Sceptre malicieux – Doré",
+    "desc": "Ton cœur espiègle est ta magie.",
+    "icon": "T_Fashion_Back57_03",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 40104,
+    "name": "Sceptre malicieux – Rouille",
+    "desc": "Ton cœur espiègle est ta magie.",
+    "icon": "T_Fashion_Back57_04",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
     "id": 49998,
     "name": "",
     "desc": "",
@@ -5144,6 +5349,38 @@
     "unlock": "Disponible via l’échange de Prismes"
   },
   {
+    "id": 70088,
+    "name": "Empreintes envoûtantes – Blanc sakura",
+    "desc": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    "icon": "T_Fashion_Fx57_01",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 70089,
+    "name": "Empreintes envoûtantes – Doré",
+    "desc": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    "icon": "T_Fashion_Fx57_02",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 70090,
+    "name": "Empreintes envoûtantes – Bleu indigo",
+    "desc": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    "icon": "T_Fashion_Fx57_03",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
+    "id": 70091,
+    "name": "Empreintes envoûtantes – Menthe",
+    "desc": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+    "icon": "T_Fashion_Fx57_04",
+    "rarity": 5,
+    "unlock": "Disponible via l’échange de Prismes"
+  },
+  {
     "id": 80001,
     "name": "Invitation d’une nuit d’été",
     "desc": "Des papillons, chargés de pensées, attendent l’arrivée du protagoniste pour ouvrir le bal.",
@@ -5461,38 +5698,34 @@
   },
   {
     "id": 80074,
-    "name": "UI_Accessory_Name_80074",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Complices maléfiques – Blanc sakura",
+    "desc": "Passe un pacte avec moi, miaou !",
+    "icon": "T_Fashion_Fx56_01",
     "rarity": 5,
-    "unlock": "Disponible via l’échange de Prismes",
-    "hide": 1
+    "unlock": "Disponible via l’échange de Prismes"
   },
   {
     "id": 80075,
-    "name": "UI_Accessory_Name_80075",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Complices maléfiques – Doré",
+    "desc": "Passe un pacte avec moi, miaou !",
+    "icon": "T_Fashion_Fx56_02",
     "rarity": 5,
-    "unlock": "Disponible via l’échange de Prismes",
-    "hide": 1
+    "unlock": "Disponible via l’échange de Prismes"
   },
   {
     "id": 80076,
-    "name": "UI_Accessory_Name_80076",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Complices maléfiques – Bleu indigo",
+    "desc": "Passe un pacte avec moi, miaou !",
+    "icon": "T_Fashion_Fx56_03",
     "rarity": 5,
-    "unlock": "Disponible via l’échange de Prismes",
-    "hide": 1
+    "unlock": "Disponible via l’échange de Prismes"
   },
   {
     "id": 80077,
-    "name": "UI_Accessory_Name_80077",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Complices maléfiques – Menthe",
+    "desc": "Passe un pacte avec moi, miaou !",
+    "icon": "T_Fashion_Fx56_04",
     "rarity": 5,
-    "unlock": "Disponible via l’échange de Prismes",
-    "hide": 1
+    "unlock": "Disponible via l’échange de Prismes"
   }
 ]

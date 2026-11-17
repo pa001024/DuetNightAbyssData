@@ -3025,7 +3025,7 @@ local Data = {
   },
   {
     MinKey = "voice_ch_char_Haier_vo_emotion_sigh_02",
-    MaxKey = "voice_ch_char_Kami_vo_emotion_start_01",
+    MaxKey = "voice_ch_char_Kajia_vo_emotion_thank_01",
     Loader = function()
       return {
         voice_ch_char_Haier_vo_emotion_sigh_02 = {
@@ -3843,6 +3843,349 @@ local Data = {
           SelectKey = "voice_ch_char_Kaao_vo_welcome",
           SoundLength = 8180
         },
+        voice_ch_char_Kajia_vo_appear = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_appear",
+          SoundLength = 3030
+        },
+        voice_ch_char_Kajia_vo_battleidle = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_battleidle",
+          SoundLength = 4460
+        },
+        voice_ch_char_Kajia_vo_birthday = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_birthday",
+          SoundLength = 20820
+        },
+        voice_ch_char_Kajia_vo_companio_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_companio_01",
+          SoundLength = 14690
+        },
+        voice_ch_char_Kajia_vo_companio_02_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_companio_02_1",
+          SoundLength = 9610
+        },
+        voice_ch_char_Kajia_vo_companio_02_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_companio_02_2",
+          SoundLength = 11660
+        },
+        voice_ch_char_Kajia_vo_companio_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_companio_03",
+          SoundLength = 13000
+        },
+        voice_ch_char_Kajia_vo_emotion_amaze_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_amaze_01",
+          SoundLength = 780
+        },
+        voice_ch_char_Kajia_vo_emotion_complacent_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_complacent_01",
+          SoundLength = 1100
+        },
+        voice_ch_char_Kajia_vo_emotion_conclude_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_conclude_01",
+          SoundLength = 1110
+        },
+        voice_ch_char_Kajia_vo_emotion_confuse_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_confuse_01",
+          SoundLength = 930
+        },
+        voice_ch_char_Kajia_vo_emotion_continue_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_continue_01",
+          SoundLength = 1020
+        },
+        voice_ch_char_Kajia_vo_emotion_disdain_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_disdain_01",
+          SoundLength = 490
+        },
+        voice_ch_char_Kajia_vo_emotion_dislike_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_dislike_01",
+          SoundLength = 680
+        },
+        voice_ch_char_Kajia_vo_emotion_dislike_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_dislike_02",
+          SoundLength = 710
+        },
+        voice_ch_char_Kajia_vo_emotion_dislike_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_dislike_03",
+          SoundLength = 980
+        },
+        voice_ch_char_Kajia_vo_emotion_excuse_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_excuse_01",
+          SoundLength = 930
+        },
+        voice_ch_char_Kajia_vo_emotion_happy_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_happy_01",
+          SoundLength = 630
+        },
+        voice_ch_char_Kajia_vo_emotion_happy_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_happy_02",
+          SoundLength = 630
+        },
+        voice_ch_char_Kajia_vo_emotion_happy_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_happy_03",
+          SoundLength = 930
+        },
+        voice_ch_char_Kajia_vo_emotion_hesitate_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_hesitate_01",
+          SoundLength = 1320
+        },
+        voice_ch_char_Kajia_vo_emotion_no_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_no_01",
+          SoundLength = 710
+        },
+        voice_ch_char_Kajia_vo_emotion_objection_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_objection_01",
+          SoundLength = 1040
+        },
+        voice_ch_char_Kajia_vo_emotion_personal_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_01",
+          SoundLength = 740
+        },
+        voice_ch_char_Kajia_vo_emotion_personal_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_02",
+          SoundLength = 680
+        },
+        voice_ch_char_Kajia_vo_emotion_personal_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_03",
+          SoundLength = 1120
+        },
+        voice_ch_char_Kajia_vo_emotion_personal_04 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_04",
+          SoundLength = 1640
+        },
+        voice_ch_char_Kajia_vo_emotion_personal_05 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_personal_05",
+          SoundLength = 1090
+        },
+        voice_ch_char_Kajia_vo_emotion_realize_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_realize_01",
+          SoundLength = 1620
+        },
+        voice_ch_char_Kajia_vo_emotion_refute_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_refute_01",
+          SoundLength = 680
+        },
+        voice_ch_char_Kajia_vo_emotion_reply_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_reply_01",
+          SoundLength = 600
+        },
+        voice_ch_char_Kajia_vo_emotion_reply_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_reply_02",
+          SoundLength = 710
+        },
+        voice_ch_char_Kajia_vo_emotion_sigh_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_sigh_01",
+          SoundLength = 690
+        },
+        voice_ch_char_Kajia_vo_emotion_sigh_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_sigh_02",
+          SoundLength = 970
+        },
+        voice_ch_char_Kajia_vo_emotion_start_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_start_01",
+          SoundLength = 1050
+        },
+        voice_ch_char_Kajia_vo_emotion_start_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_start_02",
+          SoundLength = 1320
+        },
+        voice_ch_char_Kajia_vo_emotion_thank_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_thank_01",
+          SoundLength = 860
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Kajia_vo_emotion_think_01",
+    MaxKey = "voice_ch_char_Landi_vo_emotion_sigh_01",
+    Loader = function()
+      return {
+        voice_ch_char_Kajia_vo_emotion_think_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_think_01",
+          SoundLength = 1350
+        },
+        voice_ch_char_Kajia_vo_emotion_understand_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_understand_01",
+          SoundLength = 640
+        },
+        voice_ch_char_Kajia_vo_emotion_unexpect_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_unexpect_01",
+          SoundLength = 490
+        },
+        voice_ch_char_Kajia_vo_emotion_yes_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_emotion_yes_01",
+          SoundLength = 810
+        },
+        voice_ch_char_Kajia_vo_fail = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_fail",
+          SoundLength = 4950
+        },
+        voice_ch_char_Kajia_vo_gain = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_gain",
+          SoundLength = 6520
+        },
+        voice_ch_char_Kajia_vo_idle = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_idle",
+          SoundLength = 10590
+        },
+        voice_ch_char_Kajia_vo_lvup = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_lvup",
+          SoundLength = 4160
+        },
+        voice_ch_char_Kajia_vo_mouth = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_mouth",
+          SoundLength = 11090
+        },
+        voice_ch_char_Kajia_vo_topic_01_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_01_1",
+          SoundLength = 2020
+        },
+        voice_ch_char_Kajia_vo_topic_01_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_01_2",
+          SoundLength = 3340
+        },
+        voice_ch_char_Kajia_vo_topic_01_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_01_3",
+          SoundLength = 13960
+        },
+        voice_ch_char_Kajia_vo_topic_01_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_01_4",
+          SoundLength = 7190
+        },
+        voice_ch_char_Kajia_vo_topic_01_5 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_01_5",
+          SoundLength = 8040
+        },
+        voice_ch_char_Kajia_vo_topic_02_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_02_1",
+          SoundLength = 8220
+        },
+        voice_ch_char_Kajia_vo_topic_02_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_02_2",
+          SoundLength = 5870
+        },
+        voice_ch_char_Kajia_vo_topic_02_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_02_3",
+          SoundLength = 12300
+        },
+        voice_ch_char_Kajia_vo_topic_02_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_02_4",
+          SoundLength = 11520
+        },
+        voice_ch_char_Kajia_vo_topic_02_5 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_02_5",
+          SoundLength = 13660
+        },
+        voice_ch_char_Kajia_vo_topic_03_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_03_1",
+          SoundLength = 3830
+        },
+        voice_ch_char_Kajia_vo_topic_03_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_03_2",
+          SoundLength = 8340
+        },
+        voice_ch_char_Kajia_vo_topic_03_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_03_3",
+          SoundLength = 15210
+        },
+        voice_ch_char_Kajia_vo_topic_03_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_03_4",
+          SoundLength = 5710
+        },
+        voice_ch_char_Kajia_vo_topic_04_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_04_1",
+          SoundLength = 11000
+        },
+        voice_ch_char_Kajia_vo_topic_04_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_04_2",
+          SoundLength = 9070
+        },
+        voice_ch_char_Kajia_vo_topic_04_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_04_3",
+          SoundLength = 7780
+        },
+        voice_ch_char_Kajia_vo_topic_04_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_04_4",
+          SoundLength = 14140
+        },
+        voice_ch_char_Kajia_vo_topic_04_5 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_topic_04_5",
+          SoundLength = 7580
+        },
+        voice_ch_char_Kajia_vo_victory = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_victory",
+          SoundLength = 4040
+        },
+        voice_ch_char_Kajia_vo_welcome = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Kajia/vo",
+          SelectKey = "voice_ch_char_Kajia_vo_welcome",
+          SoundLength = 8550
+        },
         voice_ch_char_Kami_vo_appear = {
           ProgrammerSoundPath = "event:/voice/ch/char/Kami/vo",
           SelectKey = "voice_ch_char_Kami_vo_appear",
@@ -4027,15 +4370,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Kami/vo",
           SelectKey = "voice_ch_char_Kami_vo_emotion_start_01",
           SoundLength = 1120
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Kami_vo_emotion_start_02",
-    MaxKey = "voice_ch_char_Linen_vo_emotion_understand_01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Kami_vo_emotion_start_02 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Kami/vo",
           SelectKey = "voice_ch_char_Kami_vo_emotion_start_02",
@@ -4700,7 +5035,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Landi/vo",
           SelectKey = "voice_ch_char_Landi_vo_emotion_sigh_01",
           SoundLength = 700
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Landi_vo_emotion_sigh_02",
+    MaxKey = "voice_ch_char_Lise_vo_emotion_think_01",
+    Loader = function()
+      return {
         voice_ch_char_Landi_vo_emotion_sigh_02 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Landi/vo",
           SelectKey = "voice_ch_char_Landi_vo_emotion_sigh_02",
@@ -4840,6 +5183,366 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Landi/vo",
           SelectKey = "voice_ch_char_Landi_vo_welcome",
           SoundLength = 13980
+        },
+        voice_ch_char_Lilikou_vo_appear = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_appear",
+          SoundLength = 4110
+        },
+        voice_ch_char_Lilikou_vo_battleidle = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_battleidle",
+          SoundLength = 2750
+        },
+        voice_ch_char_Lilikou_vo_birthday = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_birthday",
+          SoundLength = 24590
+        },
+        voice_ch_char_Lilikou_vo_companio_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_companio_01",
+          SoundLength = 11830
+        },
+        voice_ch_char_Lilikou_vo_companio_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_companio_02",
+          SoundLength = 5140
+        },
+        voice_ch_char_Lilikou_vo_companio_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_companio_03",
+          SoundLength = 16620
+        },
+        voice_ch_char_Lilikou_vo_emotion_amaze_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_amaze_01",
+          SoundLength = 750
+        },
+        voice_ch_char_Lilikou_vo_emotion_amaze_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_amaze_02",
+          SoundLength = 700
+        },
+        voice_ch_char_Lilikou_vo_emotion_complacent_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_complacent_01",
+          SoundLength = 750
+        },
+        voice_ch_char_Lilikou_vo_emotion_conclude_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_conclude_01",
+          SoundLength = 1680
+        },
+        voice_ch_char_Lilikou_vo_emotion_confuse_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_confuse_01",
+          SoundLength = 670
+        },
+        voice_ch_char_Lilikou_vo_emotion_continue_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_continue_01",
+          SoundLength = 1050
+        },
+        voice_ch_char_Lilikou_vo_emotion_disdain_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_disdain_01",
+          SoundLength = 2080
+        },
+        voice_ch_char_Lilikou_vo_emotion_dislike_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_dislike_01",
+          SoundLength = 1290
+        },
+        voice_ch_char_Lilikou_vo_emotion_dislike_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_dislike_02",
+          SoundLength = 1140
+        },
+        voice_ch_char_Lilikou_vo_emotion_dislike_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_dislike_03",
+          SoundLength = 1570
+        },
+        voice_ch_char_Lilikou_vo_emotion_excuse_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_excuse_01",
+          SoundLength = 920
+        },
+        voice_ch_char_Lilikou_vo_emotion_happy_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_happy_01",
+          SoundLength = 720
+        },
+        voice_ch_char_Lilikou_vo_emotion_happy_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_happy_02",
+          SoundLength = 1090
+        },
+        voice_ch_char_Lilikou_vo_emotion_happy_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_happy_03",
+          SoundLength = 1750
+        },
+        voice_ch_char_Lilikou_vo_emotion_hesitate_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_hesitate_01",
+          SoundLength = 1460
+        },
+        voice_ch_char_Lilikou_vo_emotion_no_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_no_01",
+          SoundLength = 760
+        },
+        voice_ch_char_Lilikou_vo_emotion_objection_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_objection_01",
+          SoundLength = 1250
+        },
+        voice_ch_char_Lilikou_vo_emotion_personal_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_01",
+          SoundLength = 800
+        },
+        voice_ch_char_Lilikou_vo_emotion_personal_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_02",
+          SoundLength = 1080
+        },
+        voice_ch_char_Lilikou_vo_emotion_personal_03 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_03",
+          SoundLength = 1490
+        },
+        voice_ch_char_Lilikou_vo_emotion_personal_04 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_04",
+          SoundLength = 960
+        },
+        voice_ch_char_Lilikou_vo_emotion_personal_05 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_personal_05",
+          SoundLength = 1000
+        },
+        voice_ch_char_Lilikou_vo_emotion_realize_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_realize_01",
+          SoundLength = 2280
+        },
+        voice_ch_char_Lilikou_vo_emotion_refute_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_refute_01",
+          SoundLength = 1370
+        },
+        voice_ch_char_Lilikou_vo_emotion_reply_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_reply_01",
+          SoundLength = 610
+        },
+        voice_ch_char_Lilikou_vo_emotion_reply_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_reply_02",
+          SoundLength = 710
+        },
+        voice_ch_char_Lilikou_vo_emotion_sigh_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_sigh_01",
+          SoundLength = 890
+        },
+        voice_ch_char_Lilikou_vo_emotion_sigh_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_sigh_02",
+          SoundLength = 1170
+        },
+        voice_ch_char_Lilikou_vo_emotion_start_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_start_01",
+          SoundLength = 1080
+        },
+        voice_ch_char_Lilikou_vo_emotion_start_02 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_start_02",
+          SoundLength = 880
+        },
+        voice_ch_char_Lilikou_vo_emotion_thank_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_thank_01",
+          SoundLength = 830
+        },
+        voice_ch_char_Lilikou_vo_emotion_think_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_think_01",
+          SoundLength = 1510
+        },
+        voice_ch_char_Lilikou_vo_emotion_understand_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_understand_01",
+          SoundLength = 750
+        },
+        voice_ch_char_Lilikou_vo_emotion_unexpect_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_unexpect_01",
+          SoundLength = 570
+        },
+        voice_ch_char_Lilikou_vo_emotion_yes_01 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_emotion_yes_01",
+          SoundLength = 750
+        },
+        voice_ch_char_Lilikou_vo_fail = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_fail",
+          SoundLength = 3630
+        },
+        voice_ch_char_Lilikou_vo_gain_m = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_gain_m",
+          SoundLength = 9200
+        },
+        voice_ch_char_Lilikou_vo_idle = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_idle",
+          SoundLength = 26150
+        },
+        voice_ch_char_Lilikou_vo_lvup = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_lvup",
+          SoundLength = 1180
+        },
+        voice_ch_char_Lilikou_vo_mouth = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_mouth",
+          SoundLength = 12570
+        },
+        voice_ch_char_Lilikou_vo_topic_01_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_01_1",
+          SoundLength = 14630
+        },
+        voice_ch_char_Lilikou_vo_topic_01_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_01_2",
+          SoundLength = 11700
+        },
+        voice_ch_char_Lilikou_vo_topic_01_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_01_3",
+          SoundLength = 14090
+        },
+        voice_ch_char_Lilikou_vo_topic_01_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_01_4",
+          SoundLength = 6700
+        },
+        voice_ch_char_Lilikou_vo_topic_02_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_02_1",
+          SoundLength = 9110
+        },
+        voice_ch_char_Lilikou_vo_topic_02_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_02_2",
+          SoundLength = 12780
+        },
+        voice_ch_char_Lilikou_vo_topic_02_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_02_3",
+          SoundLength = 15960
+        },
+        voice_ch_char_Lilikou_vo_topic_02_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_02_4",
+          SoundLength = 11230
+        },
+        voice_ch_char_Lilikou_vo_topic_02_5 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_02_5",
+          SoundLength = 7130
+        },
+        voice_ch_char_Lilikou_vo_topic_02_6 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_02_6",
+          SoundLength = 15110
+        },
+        voice_ch_char_Lilikou_vo_topic_02_7 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_02_7",
+          SoundLength = 8790
+        },
+        voice_ch_char_Lilikou_vo_topic_03_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_03_1",
+          SoundLength = 8570
+        },
+        voice_ch_char_Lilikou_vo_topic_03_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_03_2",
+          SoundLength = 8100
+        },
+        voice_ch_char_Lilikou_vo_topic_03_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_03_3",
+          SoundLength = 13960
+        },
+        voice_ch_char_Lilikou_vo_topic_03_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_03_4",
+          SoundLength = 12240
+        },
+        voice_ch_char_Lilikou_vo_topic_03_5 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_03_5",
+          SoundLength = 11780
+        },
+        voice_ch_char_Lilikou_vo_topic_04_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_04_1",
+          SoundLength = 7990
+        },
+        voice_ch_char_Lilikou_vo_topic_04_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_04_2",
+          SoundLength = 9870
+        },
+        voice_ch_char_Lilikou_vo_topic_04_3 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_04_3",
+          SoundLength = 12860
+        },
+        voice_ch_char_Lilikou_vo_topic_04_4 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_04_4",
+          SoundLength = 4820
+        },
+        voice_ch_char_Lilikou_vo_topic_04_5 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_04_5",
+          SoundLength = 14380
+        },
+        voice_ch_char_Lilikou_vo_topic_04_6 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_04_6",
+          SoundLength = 4060
+        },
+        voice_ch_char_Lilikou_vo_topic_05_1 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_05_1",
+          SoundLength = 14380
+        },
+        voice_ch_char_Lilikou_vo_topic_05_2 = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_topic_05_2",
+          SoundLength = 16280
+        },
+        voice_ch_char_Lilikou_vo_victory = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_victory",
+          SoundLength = 2960
+        },
+        voice_ch_char_Lilikou_vo_welcome = {
+          ProgrammerSoundPath = "event:/voice/ch/char/Lilikou/vo",
+          SelectKey = "voice_ch_char_Lilikou_vo_welcome",
+          SoundLength = 11130
         },
         voice_ch_char_Linen_vo_appear = {
           ProgrammerSoundPath = "event:/voice/ch/char/Linen/vo",
@@ -5035,15 +5738,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Linen/vo",
           SelectKey = "voice_ch_char_Linen_vo_emotion_understand_01",
           SoundLength = 700
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Linen_vo_emotion_unexpect_01",
-    MaxKey = "voice_ch_char_NanzhuLight_vo_emotion_conclude_01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Linen_vo_emotion_unexpect_01 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Linen/vo",
           SelectKey = "voice_ch_char_Linen_vo_emotion_unexpect_01",
@@ -5348,7 +6043,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Lise/vo",
           SelectKey = "voice_ch_char_Lise_vo_emotion_think_01",
           SoundLength = 830
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Lise_vo_emotion_understand_01",
+    MaxKey = "voice_ch_char_Nifu_vo_battleidle",
+    Loader = function()
+      return {
         voice_ch_char_Lise_vo_emotion_understand_01 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Lise/vo",
           SelectKey = "voice_ch_char_Lise_vo_emotion_understand_01",
@@ -6043,15 +6746,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/NanzhuLight/vo",
           SelectKey = "voice_ch_char_NanzhuLight_vo_emotion_conclude_01",
           SoundLength = 1050
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_NanzhuLight_vo_emotion_confuse_01",
-    MaxKey = "voice_ch_char_NvzhuLight_vo_emotion_yes_01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_NanzhuLight_vo_emotion_confuse_01 = {
           ProgrammerSoundPath = "event:/voice/ch/char/NanzhuLight/vo",
           SelectKey = "voice_ch_char_NanzhuLight_vo_emotion_confuse_01",
@@ -6356,7 +7051,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Nifu/vo",
           SelectKey = "voice_ch_char_Nifu_vo_battleidle",
           SoundLength = 7110
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Nifu_vo_birthday",
+    MaxKey = "voice_ch_char_Qiuxian_vo_emotion_realize_01",
+    Loader = function()
+      return {
         voice_ch_char_Nifu_vo_birthday = {
           ProgrammerSoundPath = "event:/voice/ch/char/Nifu/vo",
           SelectKey = "voice_ch_char_Nifu_vo_birthday",
@@ -7051,15 +7754,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/NvzhuLight/vo",
           SelectKey = "voice_ch_char_NvzhuLight_vo_emotion_yes_01",
           SoundLength = 550
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_NvzhuLight_vo_fail",
-    MaxKey = "voice_ch_char_Shuimu_vo_emotion_start_01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_NvzhuLight_vo_fail = {
           ProgrammerSoundPath = "event:/voice/ch/char/NvzhuLight/vo",
           SelectKey = "voice_ch_char_NvzhuLight_vo_fail",
@@ -7364,7 +8059,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Qiuxian/vo",
           SelectKey = "voice_ch_char_Qiuxian_vo_emotion_realize_01",
           SoundLength = 1320
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Qiuxian_vo_emotion_refute_01",
+    MaxKey = "voice_ch_char_Songlu_vo_emotion_personal_05",
+    Loader = function()
+      return {
         voice_ch_char_Qiuxian_vo_emotion_refute_01 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Qiuxian/vo",
           SelectKey = "voice_ch_char_Qiuxian_vo_emotion_refute_01",
@@ -8059,15 +8762,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Shuimu/vo",
           SelectKey = "voice_ch_char_Shuimu_vo_emotion_start_01",
           SoundLength = 1660
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Shuimu_vo_emotion_start_02",
-    MaxKey = "voice_ch_char_Suyi_vo_topic_04_5",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Shuimu_vo_emotion_start_02 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Shuimu/vo",
           SelectKey = "voice_ch_char_Shuimu_vo_emotion_start_02",
@@ -8372,7 +9067,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Songlu/vo",
           SelectKey = "voice_ch_char_Songlu_vo_emotion_personal_05",
           SoundLength = 1340
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Songlu_vo_emotion_realize_01",
+    MaxKey = "voice_ch_char_Tuosi_vo_topic_02_3",
+    Loader = function()
+      return {
         voice_ch_char_Songlu_vo_emotion_realize_01 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Songlu/vo",
           SelectKey = "voice_ch_char_Songlu_vo_emotion_realize_01",
@@ -9067,15 +9770,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Suyi/vo",
           SelectKey = "voice_ch_char_Suyi_vo_topic_04_5",
           SoundLength = 14600
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Suyi_vo_topic_04_6",
-    MaxKey = "voice_ch_char_Xibi_vo_lvup",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Suyi_vo_topic_04_6 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Suyi/vo",
           SelectKey = "voice_ch_char_Suyi_vo_topic_04_6",
@@ -9380,7 +10075,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Tuosi/vo",
           SelectKey = "voice_ch_char_Tuosi_vo_topic_02_3",
           SoundLength = 12220
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Tuosi_vo_topic_02_4",
+    MaxKey = "voice_ch_char_Xier_vo_fail",
+    Loader = function()
+      return {
         voice_ch_char_Tuosi_vo_topic_02_4 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Tuosi/vo",
           SelectKey = "voice_ch_char_Tuosi_vo_topic_02_4",
@@ -10075,15 +10778,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Xibi/vo",
           SelectKey = "voice_ch_char_Xibi_vo_lvup",
           SoundLength = 4920
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Xibi_vo_mouth",
-    MaxKey = "voice_ch_char_Yuming_vo_emotion_reply_02",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Xibi_vo_mouth = {
           ProgrammerSoundPath = "event:/voice/ch/char/Xibi/vo",
           SelectKey = "voice_ch_char_Xibi_vo_mouth",
@@ -10388,7 +11083,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Xier/vo",
           SelectKey = "voice_ch_char_Xier_vo_fail",
           SoundLength = 7480
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Xier_vo_gain",
+    MaxKey = "voice_ch_char_Zhangyu_vo_emotion_thank_01",
+    Loader = function()
+      return {
         voice_ch_char_Xier_vo_gain = {
           ProgrammerSoundPath = "event:/voice/ch/char/Xier/vo",
           SelectKey = "voice_ch_char_Xier_vo_gain",
@@ -11083,15 +11786,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Yuming/vo",
           SelectKey = "voice_ch_char_Yuming_vo_emotion_reply_02",
           SoundLength = 710
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Yuming_vo_emotion_sigh_01",
-    MaxKey = "voice_ch_env_Ver0101_7D6BBE70",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Yuming_vo_emotion_sigh_01 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Yuming/vo",
           SelectKey = "voice_ch_char_Yuming_vo_emotion_sigh_01",
@@ -11396,7 +12091,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/char/Zhangyu/vo",
           SelectKey = "voice_ch_char_Zhangyu_vo_emotion_thank_01",
           SoundLength = 1280
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Zhangyu_vo_emotion_think_01",
+    MaxKey = "voice_ch_env_Ver0101_7D6F5362",
+    Loader = function()
+      return {
         voice_ch_char_Zhangyu_vo_emotion_think_01 = {
           ProgrammerSoundPath = "event:/voice/ch/char/Zhangyu/vo",
           SelectKey = "voice_ch_char_Zhangyu_vo_emotion_think_01",
@@ -12091,15 +12794,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/env",
           SelectKey = "voice_ch_env_Ver0101_7D6BBE70",
           SoundLength = 4360
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_env_Ver0101_7D6BCD0A",
-    MaxKey = "voice_ch_env_Ver0102_7D703D80",
-    Loader = function()
-      return {
+        },
         voice_ch_env_Ver0101_7D6BCD0A = {
           ProgrammerSoundPath = "event:/voice/ch/env",
           SelectKey = "voice_ch_env_Ver0101_7D6BCD0A",
@@ -12404,7 +13099,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/env",
           SelectKey = "voice_ch_env_Ver0101_7D6F5362",
           SoundLength = 7020
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_env_Ver0101_7D6F63CA",
+    MaxKey = "voice_ch_inv_Dafu_001_C8B8F840",
+    Loader = function()
+      return {
         voice_ch_env_Ver0101_7D6F63CA = {
           ProgrammerSoundPath = "event:/voice/ch/env",
           SelectKey = "voice_ch_env_Ver0101_7D6F63CA",
@@ -13099,15 +13802,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/env",
           SelectKey = "voice_ch_env_Ver0102_7D703D80",
           SoundLength = 3790
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_env_Ver0102_7D703DAA",
-    MaxKey = "voice_ch_inv_Feina_001_C865A724_m",
-    Loader = function()
-      return {
+        },
         voice_ch_env_Ver0102_7D703DAA = {
           ProgrammerSoundPath = "event:/voice/ch/env",
           SelectKey = "voice_ch_env_Ver0102_7D703DAA",
@@ -13412,7 +14107,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Dafu/001",
           SelectKey = "voice_ch_inv_Dafu_001_C8B8F840",
           SoundLength = 5180
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Dafu_001_C8B8F86A",
+    MaxKey = "voice_ch_inv_Feina_002_C865BAFE_f",
+    Loader = function()
+      return {
         voice_ch_inv_Dafu_001_C8B8F86A = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Dafu/001",
           SelectKey = "voice_ch_inv_Dafu_001_C8B8F86A",
@@ -14107,15 +14810,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Feina/001",
           SelectKey = "voice_ch_inv_Feina_001_C865A724_m",
           SoundLength = 12950
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Feina_001_C865A7CC",
-    MaxKey = "voice_ch_inv_Fuluo_002_C84C13E6",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Feina_001_C865A7CC = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Feina/001",
           SelectKey = "voice_ch_inv_Feina_001_C865A7CC",
@@ -14420,7 +15115,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Feina/002",
           SelectKey = "voice_ch_inv_Feina_002_C865BAFE_f",
           SoundLength = 6050
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Feina_002_C865BAFE_m",
+    MaxKey = "voice_ch_inv_Fuluo_004_C84C3702",
+    Loader = function()
+      return {
         voice_ch_inv_Feina_002_C865BAFE_m = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Feina/002",
           SelectKey = "voice_ch_inv_Feina_002_C865BAFE_m",
@@ -15115,15 +15818,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fuluo/002",
           SelectKey = "voice_ch_inv_Fuluo_002_C84C13E6",
           SoundLength = 950
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Fuluo_002_C84C1410",
-    MaxKey = "voice_ch_inv_Fushu_002_C8C5CEEA_m",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Fuluo_002_C84C1410 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fuluo/002",
           SelectKey = "voice_ch_inv_Fuluo_002_C84C1410",
@@ -15428,7 +16123,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fuluo/004",
           SelectKey = "voice_ch_inv_Fuluo_004_C84C3702",
           SoundLength = 2910
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Fuluo_004_C84C372C",
+    MaxKey = "voice_ch_inv_Fushu_004_C8C5E60C_m",
+    Loader = function()
+      return {
         voice_ch_inv_Fuluo_004_C84C372C = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fuluo/004",
           SelectKey = "voice_ch_inv_Fuluo_004_C84C372C",
@@ -16123,15 +16826,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fushu/002",
           SelectKey = "voice_ch_inv_Fushu_002_C8C5CEEA_m",
           SoundLength = 5350
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Fushu_002_C8C5CF14",
-    MaxKey = "voice_ch_inv_Heitao_002_C85F4E6E_m",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Fushu_002_C8C5CF14 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fushu/002",
           SelectKey = "voice_ch_inv_Fushu_002_C8C5CF14",
@@ -16436,7 +17131,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fushu/004",
           SelectKey = "voice_ch_inv_Fushu_004_C8C5E60C_m",
           SoundLength = 2890
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Fushu_004_C8C5E636_f",
+    MaxKey = "voice_ch_inv_Heitao_004_C85F6C4A",
+    Loader = function()
+      return {
         voice_ch_inv_Fushu_004_C8C5E636_f = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Fushu/004",
           SelectKey = "voice_ch_inv_Fushu_004_C8C5E636_f",
@@ -17131,15 +17834,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Heitao/002",
           SelectKey = "voice_ch_inv_Heitao_002_C85F4E6E_m",
           SoundLength = 10710
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Heitao_002_C85F4E98",
-    MaxKey = "voice_ch_inv_Kami_003_14172C42",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Heitao_002_C85F4E98 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Heitao/002",
           SelectKey = "voice_ch_inv_Heitao_002_C85F4E98",
@@ -17444,7 +18139,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Heitao/004",
           SelectKey = "voice_ch_inv_Heitao_004_C85F6C4A",
           SoundLength = 3590
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Heitao_004_C85F6C74_f",
+    MaxKey = "voice_ch_inv_Kezhou_001_C8CC3052",
+    Loader = function()
+      return {
         voice_ch_inv_Heitao_004_C85F6C74_f = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Heitao/004",
           SelectKey = "voice_ch_inv_Heitao_004_C85F6C74_f",
@@ -18139,15 +18842,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kami/003",
           SelectKey = "voice_ch_inv_Kami_003_14172C42",
           SoundLength = 10340
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Kami_003_14172C6C",
-    MaxKey = "voice_ch_inv_Kezhou_004_C8CC608E",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Kami_003_14172C6C = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kami/003",
           SelectKey = "voice_ch_inv_Kami_003_14172C6C",
@@ -18452,7 +19147,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kezhou/001",
           SelectKey = "voice_ch_inv_Kezhou_001_C8CC3052",
           SoundLength = 8830
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Kezhou_001_C8CC307C",
+    MaxKey = "voice_ch_inv_Kezhou_004_C8CC68EC_f",
+    Loader = function()
+      return {
         voice_ch_inv_Kezhou_001_C8CC307C = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kezhou/001",
           SelectKey = "voice_ch_inv_Kezhou_001_C8CC307C",
@@ -19147,15 +19850,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kezhou/004",
           SelectKey = "voice_ch_inv_Kezhou_004_C8CC608E",
           SoundLength = 5880
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Kezhou_004_C8CC60B8",
-    MaxKey = "voice_ch_inv_Landi_005_C85919D0",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Kezhou_004_C8CC60B8 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kezhou/004",
           SelectKey = "voice_ch_inv_Kezhou_004_C8CC60B8",
@@ -19460,7 +20155,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kezhou/004",
           SelectKey = "voice_ch_inv_Kezhou_004_C8CC68EC_f",
           SoundLength = 3050
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Kezhou_004_C8CC68EC_m",
+    MaxKey = "voice_ch_inv_Linen_002_C88C29FC",
+    Loader = function()
+      return {
         voice_ch_inv_Kezhou_004_C8CC68EC_m = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Kezhou/004",
           SelectKey = "voice_ch_inv_Kezhou_004_C8CC68EC_m",
@@ -20155,15 +20858,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Landi/005",
           SelectKey = "voice_ch_inv_Landi_005_C85919D0",
           SoundLength = 5050
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Landi_005_C85919FA",
-    MaxKey = "voice_ch_inv_Nifu_002_C8B29E10",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Landi_005_C85919FA = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Landi/005",
           SelectKey = "voice_ch_inv_Landi_005_C85919FA",
@@ -20468,7 +21163,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Linen/002",
           SelectKey = "voice_ch_inv_Linen_002_C88C29FC",
           SoundLength = 12240
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Linen_002_C88C2A26",
+    MaxKey = "voice_ch_inv_Nifu_003_C8B2B142",
+    Loader = function()
+      return {
         voice_ch_inv_Linen_002_C88C2A26 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Linen/002",
           SelectKey = "voice_ch_inv_Linen_002_C88C2A26",
@@ -21163,15 +21866,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Nifu/002",
           SelectKey = "voice_ch_inv_Nifu_002_C8B29E10",
           SoundLength = 13810
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Nifu_002_C8B29E3A",
-    MaxKey = "voice_ch_inv_Saiqi_002_C878F2E6",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Nifu_002_C8B29E3A = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Nifu/002",
           SelectKey = "voice_ch_inv_Nifu_002_C8B29E3A",
@@ -21476,7 +22171,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Nifu/003",
           SelectKey = "voice_ch_inv_Nifu_003_C8B2B142",
           SoundLength = 11340
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Nifu_003_C8B2B16C",
+    MaxKey = "voice_ch_inv_Shuimu_001_C865A3B2",
+    Loader = function()
+      return {
         voice_ch_inv_Nifu_003_C8B2B16C = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Nifu/003",
           SelectKey = "voice_ch_inv_Nifu_003_C8B2B16C",
@@ -22171,15 +22874,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Saiqi/002",
           SelectKey = "voice_ch_inv_Saiqi_002_C878F2E6",
           SoundLength = 1960
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Saiqi_002_C878F310",
-    MaxKey = "voice_ch_inv_Shuimu_004_C865D78A",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Saiqi_002_C878F310 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Saiqi/002",
           SelectKey = "voice_ch_inv_Saiqi_002_C878F310",
@@ -22484,7 +23179,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Shuimu/001",
           SelectKey = "voice_ch_inv_Shuimu_001_C865A3B2",
           SoundLength = 5240
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Shuimu_001_C865A3DC",
+    MaxKey = "voice_ch_inv_Songlu_001_C86C0EF2",
+    Loader = function()
+      return {
         voice_ch_inv_Shuimu_001_C865A3DC = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Shuimu/001",
           SelectKey = "voice_ch_inv_Shuimu_001_C865A3DC",
@@ -23179,15 +23882,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Shuimu/004",
           SelectKey = "voice_ch_inv_Shuimu_004_C865D78A",
           SoundLength = 7940
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Shuimu_004_C865D7B4_f",
-    MaxKey = "voice_ch_inv_Suyi_001_C8DF6CD2",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Shuimu_004_C865D7B4_f = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Shuimu/004",
           SelectKey = "voice_ch_inv_Shuimu_004_C865D7B4_f",
@@ -23492,7 +24187,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Songlu/001",
           SelectKey = "voice_ch_inv_Songlu_001_C86C0EF2",
           SoundLength = 13010
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Songlu_001_C86C0F1C",
+    MaxKey = "voice_ch_inv_Suyi_003_C8DF8A06",
+    Loader = function()
+      return {
         voice_ch_inv_Songlu_001_C86C0F1C = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Songlu/001",
           SelectKey = "voice_ch_inv_Songlu_001_C86C0F1C",
@@ -24187,15 +24890,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Suyi/001",
           SelectKey = "voice_ch_inv_Suyi_001_C8DF6CD2",
           SoundLength = 9970
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Suyi_001_C8DF6CFC",
-    MaxKey = "voice_ch_inv_Tuosi_002_C89F6430",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Suyi_001_C8DF6CFC = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Suyi/001",
           SelectKey = "voice_ch_inv_Suyi_001_C8DF6CFC",
@@ -24500,7 +25195,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Suyi/003",
           SelectKey = "voice_ch_inv_Suyi_003_C8DF8A06",
           SoundLength = 12780
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Suyi_003_C8DF8A30",
+    MaxKey = "voice_ch_inv_Tuosi_003_C89F739C",
+    Loader = function()
+      return {
         voice_ch_inv_Suyi_003_C8DF8A30 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Suyi/003",
           SelectKey = "voice_ch_inv_Suyi_003_C8DF8A30",
@@ -25195,15 +25898,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Tuosi/002",
           SelectKey = "voice_ch_inv_Tuosi_002_C89F6430",
           SoundLength = 14510
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Tuosi_002_C89F645A",
-    MaxKey = "voice_ch_inv_Xibi_002_C872855A",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Tuosi_002_C89F645A = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Tuosi/002",
           SelectKey = "voice_ch_inv_Tuosi_002_C89F645A",
@@ -25508,7 +26203,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Tuosi/003",
           SelectKey = "voice_ch_inv_Tuosi_003_C89F739C",
           SoundLength = 6020
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Tuosi_003_C89F73C6",
+    MaxKey = "voice_ch_inv_Xibi_003_C8729A06",
+    Loader = function()
+      return {
         voice_ch_inv_Tuosi_003_C89F73C6 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Tuosi/003",
           SelectKey = "voice_ch_inv_Tuosi_003_C89F73C6",
@@ -26203,15 +26906,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Xibi/002",
           SelectKey = "voice_ch_inv_Xibi_002_C872855A",
           SoundLength = 6250
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Xibi_002_C8728584",
-    MaxKey = "voice_ch_inv_Yuming_001_C8D29A42",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Xibi_002_C8728584 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Xibi/002",
           SelectKey = "voice_ch_inv_Xibi_002_C8728584",
@@ -26516,7 +27211,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Xibi/003",
           SelectKey = "voice_ch_inv_Xibi_003_C8729A06",
           SoundLength = 10780
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Xibi_003_C8729A30",
+    MaxKey = "voice_ch_inv_Yuming_002_C8D2AB7C",
+    Loader = function()
+      return {
         voice_ch_inv_Xibi_003_C8729A30 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Xibi/003",
           SelectKey = "voice_ch_inv_Xibi_003_C8729A30",
@@ -27211,15 +27914,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Yuming/001",
           SelectKey = "voice_ch_inv_Yuming_001_C8D29A42",
           SoundLength = 15780
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Yuming_001_C8D29A6C",
-    MaxKey = "voice_ch_inv_Zhiliu_001_C8D9023A",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Yuming_001_C8D29A6C = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Yuming/001",
           SelectKey = "voice_ch_inv_Yuming_001_C8D29A6C",
@@ -27524,7 +28219,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Yuming/002",
           SelectKey = "voice_ch_inv_Yuming_002_C8D2AB7C",
           SoundLength = 9900
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Yuming_002_C8D2ABD0",
+    MaxKey = "voice_ch_inv_Zhiliu_002_C8D9173A",
+    Loader = function()
+      return {
         voice_ch_inv_Yuming_002_C8D2ABD0 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Yuming/002",
           SelectKey = "voice_ch_inv_Yuming_002_C8D2ABD0",
@@ -28219,15 +28922,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Zhiliu/001",
           SelectKey = "voice_ch_inv_Zhiliu_001_C8D9023A",
           SoundLength = 2250
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_inv_Zhiliu_001_C8D90264",
-    MaxKey = "voice_ch_story_0_600602_965ABB8C",
-    Loader = function()
-      return {
+        },
         voice_ch_inv_Zhiliu_001_C8D90264 = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Zhiliu/001",
           SelectKey = "voice_ch_inv_Zhiliu_001_C8D90264",
@@ -28532,7 +29227,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Zhiliu/002",
           SelectKey = "voice_ch_inv_Zhiliu_002_C8D9173A",
           SoundLength = 2340
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_inv_Zhiliu_002_C8D9178E",
+    MaxKey = "voice_ch_story_0_602209_9687C8C2",
+    Loader = function()
+      return {
         voice_ch_inv_Zhiliu_002_C8D9178E = {
           ProgrammerSoundPath = "event:/voice/ch/inv/Zhiliu/002",
           SelectKey = "voice_ch_inv_Zhiliu_002_C8D9178E",
@@ -29227,15 +29930,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/0",
           SelectKey = "voice_ch_story_0_600602_965ABB8C",
           SoundLength = 4290
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_0_600603_965ACB22",
-    MaxKey = "voice_ch_story_1001_100120_19106268",
-    Loader = function()
-      return {
+        },
         voice_ch_story_0_600603_965ACB22 = {
           ProgrammerSoundPath = "event:/voice/ch/story/0",
           SelectKey = "voice_ch_story_0_600603_965ACB22",
@@ -29540,7 +30235,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/0",
           SelectKey = "voice_ch_story_0_602209_9687C8C2",
           SoundLength = 5060
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_0_602209_9687C8C4",
+    MaxKey = "voice_ch_story_1001_100182_19145B44_m",
+    Loader = function()
+      return {
         voice_ch_story_0_602209_9687C8C4 = {
           ProgrammerSoundPath = "event:/voice/ch/story/0",
           SelectKey = "voice_ch_story_0_602209_9687C8C4",
@@ -30296,15 +30999,7 @@ local Data = {
           SelectKey = "voice_ch_story_1001_100120_19106268",
           SoundLength = 3180,
           SoundVolume = 0
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1001_100120_19106292",
-    MaxKey = "voice_ch_story_1002_100136_191169E4",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1001_100120_19106292 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1001",
           SelectKey = "voice_ch_story_1001_100120_19106292",
@@ -30630,7 +31325,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1001",
           SelectKey = "voice_ch_story_1001_100182_19145B44_m",
           SoundLength = 10360
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1001_100184_19147BEA_f",
+    MaxKey = "voice_ch_story_1002_100141_1911BC6A_f",
+    Loader = function()
+      return {
         voice_ch_story_1001_100184_19147BEA_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1001",
           SelectKey = "voice_ch_story_1001_100184_19147BEA_f",
@@ -31340,15 +32043,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100136_191169E4",
           SoundLength = 10070
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_100136_19116A0E_f",
-    MaxKey = "voice_ch_story_1002_100161_191302E6",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_100136_19116A0E_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100136_19116A0E_f",
@@ -31653,7 +32348,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100141_1911BC6A_f",
           SoundLength = 2090
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_100141_1911BC6A_m",
+    MaxKey = "voice_ch_story_1002_100199_19157202_f",
+    Loader = function()
+      return {
         voice_ch_story_1002_100141_1911BC6A_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100141_1911BC6A_m",
@@ -32348,15 +33051,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100161_191302E6",
           SoundLength = 3490
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_100168_1913756A",
-    MaxKey = "voice_ch_story_1002_100206_1915E822",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_100168_1913756A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100168_1913756A",
@@ -32661,7 +33356,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100199_19157202_f",
           SoundLength = 920
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_100199_19157202_m",
+    MaxKey = "voice_ch_story_1002_100220_1916CC58",
+    Loader = function()
+      return {
         voice_ch_story_1002_100199_19157202_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100199_19157202_m",
@@ -33356,15 +34059,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100206_1915E822",
           SoundLength = 13100
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_100206_1915E84C_f",
-    MaxKey = "voice_ch_story_1002_100281_191AB3FA_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_100206_1915E84C_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100206_1915E84C_f",
@@ -33669,7 +34364,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100220_1916CC58",
           SoundLength = 4700
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_100221_1916DAF2",
+    MaxKey = "voice_ch_story_1002_101002_1948E9DE",
+    Loader = function()
+      return {
         voice_ch_story_1002_100221_1916DAF2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100221_1916DAF2",
@@ -34364,15 +35067,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100281_191AB3FA_m",
           SoundLength = 5460
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_100285_191AF4F2",
-    MaxKey = "voice_ch_story_1002_101012_19498C4A_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_100285_191AF4F2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_100285_191AF4F2",
@@ -34680,7 +35375,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101002_1948E9DE",
           SoundLength = 15810
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101002_1948EA08_f",
+    MaxKey = "voice_ch_story_1002_101018_1949EF0E_m",
+    Loader = function()
+      return {
         voice_ch_story_1002_101002_1948EA08_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101002_1948EA08_f",
@@ -35379,15 +36082,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101012_19498C4A_f",
           SoundLength = 7070
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101012_19498C4A_m",
-    MaxKey = "voice_ch_story_1002_101032_194AD495",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101012_19498C4A_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101012_19498C4A_m",
@@ -35696,7 +36391,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101018_1949EF0E_m",
           SoundLength = 1030
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101018_1949EF38",
+    MaxKey = "voice_ch_story_1002_101038_194B36DA",
+    Loader = function()
+      return {
         voice_ch_story_1002_101018_1949EF38 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101018_1949EF38",
@@ -36403,15 +37106,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101032_194AD495",
           SoundLength = 2070
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101032_194AD496",
-    MaxKey = "voice_ch_story_1002_101053_194C2CF2_bs",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101032_194AD496 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101032_194AD496",
@@ -36719,7 +37414,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101038_194B36DA",
           SoundLength = 12350
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101038_194B3704",
+    MaxKey = "voice_ch_story_1002_101054_194C43EA",
+    Loader = function()
+      return {
         voice_ch_story_1002_101038_194B3704 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101038_194B3704",
@@ -37416,15 +38119,7 @@ local Data = {
           SelectKey = "voice_ch_story_1002_101053_194C2CF2_bs",
           SoundLength = 7440,
           SoundVolume = 0
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101053_194C2D1C",
-    MaxKey = "voice_ch_story_1002_101063_194CD2FA",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101053_194C2D1C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101053_194C2D1C",
@@ -37731,7 +38426,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101054_194C43EA",
           SoundLength = 11060
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101054_194C43EA_cbt1",
+    MaxKey = "voice_ch_story_1002_101069_194D339C_m",
+    Loader = function()
+      return {
         voice_ch_story_1002_101054_194C43EA_cbt1 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101054_194C43EA_cbt1",
@@ -38429,15 +39132,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101063_194CD2FA",
           SoundLength = 11920
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101063_194CD324",
-    MaxKey = "voice_ch_story_1002_101080_194DEB5C",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101063_194CD324 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101063_194CD324",
@@ -38743,7 +39438,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101069_194D339C_m",
           SoundLength = 710
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101069_194D33C6",
+    MaxKey = "voice_ch_story_1002_101085_194E3B42",
+    Loader = function()
+      return {
         voice_ch_story_1002_101069_194D33C6 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101069_194D33C6",
@@ -39438,15 +40141,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101080_194DEB5C",
           SoundLength = 5870
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101080_194DEB86",
-    MaxKey = "voice_ch_story_1002_101099_194F2146",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101080_194DEB86 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101080_194DEB86",
@@ -39751,7 +40446,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101085_194E3B42",
           SoundLength = 380
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101086_194E4A5A",
+    MaxKey = "voice_ch_story_1002_101102_194F566E_m",
+    Loader = function()
+      return {
         voice_ch_story_1002_101086_194E4A5A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101086_194E4A5A",
@@ -40454,15 +41157,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101099_194F2146",
           SoundLength = 5950
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101099_194F2170",
-    MaxKey = "voice_ch_story_1002_101115_191BB9D2",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101099_194F2170 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101099_194F2170",
@@ -40769,7 +41464,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101102_194F566E_m",
           SoundLength = 12240
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101102_194F5698",
+    MaxKey = "voice_ch_story_1002_101125_1950CA95_m",
+    Loader = function()
+      return {
         voice_ch_story_1002_101102_194F5698 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101102_194F5698",
@@ -41476,15 +42179,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101115_191BB9D2",
           SoundLength = 7230
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101115_191BB9FC",
-    MaxKey = "voice_ch_story_1002_101132_19513E5A_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101115_191BB9FC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101115_191BB9FC",
@@ -41795,7 +42490,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101125_1950CA95_m",
           SoundLength = 3440
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101125_968E208A",
+    MaxKey = "voice_ch_story_1002_101153_19529592",
+    Loader = function()
+      return {
         voice_ch_story_1002_101125_968E208A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101125_968E208A",
@@ -42497,15 +43200,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101132_19513E5A_m",
           SoundLength = 5320
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101132_19513E84_f",
-    MaxKey = "voice_ch_story_1002_101212_19565D8B_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101132_19513E84_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101132_19513E84_f",
@@ -42810,7 +43505,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101153_19529592",
           SoundLength = 5800
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101153_195295BC",
+    MaxKey = "voice_ch_story_1002_101235_1957D70C_b",
+    Loader = function()
+      return {
         voice_ch_story_1002_101153_195295BC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101153_195295BC",
@@ -43505,15 +44208,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101212_19565D8B_f",
           SoundLength = 3610
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101212_19565D8B_m",
-    MaxKey = "voice_ch_story_1002_101259_19596565_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101212_19565D8B_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101212_19565D8B_m",
@@ -43818,7 +44513,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101235_1957D70C_b",
           SoundLength = 3810
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101236_1957E74A_f",
+    MaxKey = "voice_ch_story_1002_101310_195BD052",
+    Loader = function()
+      return {
         voice_ch_story_1002_101236_1957E74A_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101236_1957E74A_f",
@@ -44513,15 +45216,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101259_19596565_m",
           SoundLength = 3610
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_101259_19596566_f",
-    MaxKey = "voice_ch_story_1002_110109_1B908C46",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_101259_19596566_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101259_19596566_f",
@@ -44826,7 +45521,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101310_195BD052",
           SoundLength = 4120
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_101310_195BD053_f",
+    MaxKey = "voice_ch_story_1002_110111_1B90B0DC",
+    Loader = function()
+      return {
         voice_ch_story_1002_101310_195BD053_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_101310_195BD053_f",
@@ -45529,15 +46232,7 @@ local Data = {
           SelectKey = "voice_ch_story_1002_110109_1B908C46",
           SoundLength = 620,
           SoundVolume = 0
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_110110_1B909C5A",
-    MaxKey = "voice_ch_story_1002_110115_1B90F546",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_110110_1B909C5A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110110_1B909C5A",
@@ -45843,7 +46538,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110111_1B90B0DC",
           SoundLength = 830
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_110111_1B90B106",
+    MaxKey = "voice_ch_story_1002_110118_1B912114_m",
+    Loader = function()
+      return {
         voice_ch_story_1002_110111_1B90B106 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110111_1B90B106",
@@ -46538,15 +47241,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110115_1B90F546",
           SoundLength = 4200
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_110115_1B90F570",
-    MaxKey = "voice_ch_story_1002_110124_1B91864E",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_110115_1B90F570 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110115_1B90F570",
@@ -46851,7 +47546,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110118_1B912114_m",
           SoundLength = 6140
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_110118_1B91213E",
+    MaxKey = "voice_ch_story_1002_110125_1B9193EC",
+    Loader = function()
+      return {
         voice_ch_story_1002_110118_1B91213E = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110118_1B91213E",
@@ -47546,15 +48249,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110124_1B91864E",
           SoundLength = 11990
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_110124_1B918678_f",
-    MaxKey = "voice_ch_story_1002_110134_1B9227E8_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_110124_1B918678_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110124_1B918678_f",
@@ -47874,7 +48569,15 @@ local Data = {
           SelectKey = "voice_ch_story_1002_110125_1B9193EC",
           SoundLength = 4920,
           SoundVolume = 0
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_110125_1B9193EC_1",
+    MaxKey = "voice_ch_story_1002_110139_1B927822_m",
+    Loader = function()
+      return {
         voice_ch_story_1002_110125_1B9193EC_1 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110125_1B9193EC_1",
@@ -48573,15 +49276,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110134_1B9227E8_f",
           SoundLength = 3310
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_110134_1B9227E8_m",
-    MaxKey = "voice_ch_story_1002_110151_1B934536_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_110134_1B9227E8_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110134_1B9227E8_m",
@@ -48888,7 +49583,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110139_1B927822_m",
           SoundLength = 8470
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_110140_1B9288B4_f",
+    MaxKey = "voice_ch_story_1002_110156_1B938F0A_f",
+    Loader = function()
+      return {
         voice_ch_story_1002_110140_1B9288B4_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110140_1B9288B4_f",
@@ -49587,15 +50290,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110151_1B934536_f",
           SoundLength = 5540
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_110151_1B934536_m",
-    MaxKey = "voice_ch_story_1002_110168_1B9457DA_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_110151_1B934536_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110151_1B934536_m",
@@ -49901,7 +50596,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110156_1B938F0A_f",
           SoundLength = 1130
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_110156_1B938F0A_m",
+    MaxKey = "voice_ch_story_1002_110172_1B9488C1_f",
+    Loader = function()
+      return {
         voice_ch_story_1002_110156_1B938F0A_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110156_1B938F0A_m",
@@ -50596,15 +51299,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110168_1B9457DA_m",
           SoundLength = 4960
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_110168_1B945804",
-    MaxKey = "voice_ch_story_1002_110184_1B955BBA_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_110168_1B945804 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110168_1B945804",
@@ -50911,7 +51606,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110172_1B9488C1_f",
           SoundLength = 2860
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_110172_1B9488C1_m",
+    MaxKey = "voice_ch_story_1002_110190_1B95BEA8",
+    Loader = function()
+      return {
         voice_ch_story_1002_110172_1B9488C1_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110172_1B9488C1_m",
@@ -51606,15 +52309,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110184_1B955BBA_f",
           SoundLength = 1270
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_110184_1B955BBA_m",
-    MaxKey = "voice_ch_story_1002_510102_7FB2DEBE",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_110184_1B955BBA_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110184_1B955BBA_m",
@@ -51919,7 +52614,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110190_1B95BEA8",
           SoundLength = 1560
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1002_110190_1B95BED2",
+    MaxKey = "voice_ch_story_1002_510104_7FB301B0",
+    Loader = function()
+      return {
         voice_ch_story_1002_110190_1B95BED2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_110190_1B95BED2",
@@ -52614,15 +53317,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_510102_7FB2DEBE",
           SoundLength = 7770
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1002_510102_7FB2DEE8",
-    MaxKey = "voice_ch_story_1003_100308_191C706C_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1002_510102_7FB2DEE8 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_510102_7FB2DEE8",
@@ -52927,7 +53622,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1002",
           SelectKey = "voice_ch_story_1002_510104_7FB301B0",
           SoundLength = 6980
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100301_191BFB72",
+    MaxKey = "voice_ch_story_1003_100311_191CA0A8_f",
+    Loader = function()
+      return {
         voice_ch_story_1003_100301_191BFB72 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100301_191BFB72",
@@ -53622,15 +54325,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100308_191C706C_m",
           SoundLength = 5760
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100308_191C7096",
-    MaxKey = "voice_ch_story_1003_100321_191D4392",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100308_191C7096 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100308_191C7096",
@@ -53935,7 +54630,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100311_191CA0A8_f",
           SoundLength = 940
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100311_191CA0A8_m",
+    MaxKey = "voice_ch_story_1003_100323_191D66D8_m",
+    Loader = function()
+      return {
         voice_ch_story_1003_100311_191CA0A8_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100311_191CA0A8_m",
@@ -54630,15 +55333,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100321_191D4392",
           SoundLength = 2350
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100321_191D43BC",
-    MaxKey = "voice_ch_story_1003_100329_191DC726",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100321_191D43BC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100321_191D43BC",
@@ -54943,7 +55638,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100323_191D66D8_m",
           SoundLength = 7750
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100323_191D6702",
+    MaxKey = "voice_ch_story_1003_100333_191E09EC_f",
+    Loader = function()
+      return {
         voice_ch_story_1003_100323_191D6702 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100323_191D6702",
@@ -55638,15 +56341,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100329_191DC726",
           SoundLength = 5890
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100329_191DC750",
-    MaxKey = "voice_ch_story_1003_100339_191E7076",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100329_191DC750 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100329_191DC750",
@@ -55951,7 +56646,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100333_191E09EC_f",
           SoundLength = 1200
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100333_191E09EC_m",
+    MaxKey = "voice_ch_story_1003_100341_191E8CD8",
+    Loader = function()
+      return {
         voice_ch_story_1003_100333_191E09EC_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100333_191E09EC_m",
@@ -56646,15 +57349,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100339_191E7076",
           SoundLength = 10090
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100339_191E70A0",
-    MaxKey = "voice_ch_story_1003_100345_191ECF20",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100339_191E70A0 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100339_191E70A0",
@@ -56959,7 +57654,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100341_191E8CD8",
           SoundLength = 3860
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100341_191E8CD8_f",
+    MaxKey = "voice_ch_story_1003_100347_191EF06E",
+    Loader = function()
+      return {
         voice_ch_story_1003_100341_191E8CD8_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100341_191E8CD8_f",
@@ -57654,15 +58357,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100345_191ECF20",
           SoundLength = 4960
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100345_191ECF4A",
-    MaxKey = "voice_ch_story_1003_100352_191F4612",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100345_191ECF4A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100345_191ECF4A",
@@ -57967,7 +58662,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100347_191EF06E",
           SoundLength = 3620
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100347_191EF06E_f",
+    MaxKey = "voice_ch_story_1003_100353_191F5332",
+    Loader = function()
+      return {
         voice_ch_story_1003_100347_191EF06E_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100347_191EF06E_f",
@@ -58662,15 +59365,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100352_191F4612",
           SoundLength = 5630
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100352_191F463C",
-    MaxKey = "voice_ch_story_1003_100359_191FB578",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100352_191F463C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100352_191F463C",
@@ -58975,7 +59670,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100353_191F5332",
           SoundLength = 2810
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100353_191F5332_f",
+    MaxKey = "voice_ch_story_1003_100361_191FD894",
+    Loader = function()
+      return {
         voice_ch_story_1003_100353_191F5332_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100353_191F5332_f",
@@ -59681,15 +60384,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100359_191FB578",
           SoundLength = 3390
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100359_191FB5A2",
-    MaxKey = "voice_ch_story_1003_100365_19201B84",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100359_191FB5A2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100359_191FB5A2",
@@ -59994,7 +60689,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100361_191FD894",
           SoundLength = 5670
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100361_191FD8BE",
+    MaxKey = "voice_ch_story_1003_100365_19202046",
+    Loader = function()
+      return {
         voice_ch_story_1003_100361_191FD8BE = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100361_191FD8BE",
@@ -60689,15 +61392,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100365_19201B84",
           SoundLength = 14660
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100365_19201BAE",
-    MaxKey = "voice_ch_story_1003_100376_1920CC60",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100365_19201BAE = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100365_19201BAE",
@@ -61002,7 +61697,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100365_19202046",
           SoundLength = 3500
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1003_100365_19202070",
+    MaxKey = "voice_ch_story_1004_100401_1922665E",
+    Loader = function()
+      return {
         voice_ch_story_1003_100365_19202070 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100365_19202070",
@@ -61702,15 +62405,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100376_1920CC60",
           SoundLength = 10520
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1003_100376_1920CC8A",
-    MaxKey = "voice_ch_story_1004_100405_1922AD92",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1003_100376_1920CC8A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1003",
           SelectKey = "voice_ch_story_1003_100376_1920CC8A",
@@ -62015,7 +62710,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100401_1922665E",
           SoundLength = 3920
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100401_19226706",
+    MaxKey = "voice_ch_story_1004_100408_1922D90C",
+    Loader = function()
+      return {
         voice_ch_story_1004_100401_19226706 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100401_19226706",
@@ -62710,15 +63413,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100405_1922AD92",
           SoundLength = 8800
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100405_1922ADBC",
-    MaxKey = "voice_ch_story_1004_100417_19236B64",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100405_1922ADBC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100405_1922ADBC",
@@ -63023,7 +63718,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100408_1922D90C",
           SoundLength = 9120
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100408_1922D936",
+    MaxKey = "voice_ch_story_1004_100419_19239078_m",
+    Loader = function()
+      return {
         voice_ch_story_1004_100408_1922D936 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100408_1922D936",
@@ -63718,15 +64421,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100417_19236B64",
           SoundLength = 10680
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100417_19236B8E",
-    MaxKey = "voice_ch_story_1004_100427_19240EA2",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100417_19236B8E = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100417_19236B8E",
@@ -64031,7 +64726,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100419_19239078_m",
           SoundLength = 3070
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100419_192390A2",
+    MaxKey = "voice_ch_story_1004_100431_1924506C",
+    Loader = function()
+      return {
         voice_ch_story_1004_100419_192390A2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100419_192390A2",
@@ -64726,15 +65429,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100427_19240EA2",
           SoundLength = 10780
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100427_19240ECC",
-    MaxKey = "voice_ch_story_1004_100438_1924C68C_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100427_19240ECC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100427_19240ECC",
@@ -65039,7 +65734,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100431_1924506C",
           SoundLength = 10040
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100431_19245096",
+    MaxKey = "voice_ch_story_1004_100442_19250562",
+    Loader = function()
+      return {
         voice_ch_story_1004_100431_19245096 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100431_19245096",
@@ -65734,15 +66437,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100438_1924C68C_f",
           SoundLength = 8370
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100438_1924C68C_m",
-    MaxKey = "voice_ch_story_1004_100449_1925790C",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100438_1924C68C_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100438_1924C68C_m",
@@ -66047,7 +66742,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100442_19250562",
           SoundLength = 18110
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100442_1925058C",
+    MaxKey = "voice_ch_story_1004_100451_19259E20_f",
+    Loader = function()
+      return {
         voice_ch_story_1004_100442_1925058C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100442_1925058C",
@@ -66742,15 +67445,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100449_1925790C",
           SoundLength = 7190
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100449_19257936",
-    MaxKey = "voice_ch_story_1004_100461_19263C72_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100449_19257936 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100449_19257936",
@@ -67055,7 +67750,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100451_19259E20_f",
           SoundLength = 750
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100451_19259E20_m",
+    MaxKey = "voice_ch_story_1004_100463_19265FB8_f",
+    Loader = function()
+      return {
         voice_ch_story_1004_100451_19259E20_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100451_19259E20_m",
@@ -67750,15 +68453,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100461_19263C72_m",
           SoundLength = 950
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100461_19263C9C_f",
-    MaxKey = "voice_ch_story_1004_100469_1926C05A_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100461_19263C9C_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100461_19263C9C_f",
@@ -68063,7 +68758,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100463_19265FB8_f",
           SoundLength = 3770
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100463_19265FB8_m",
+    MaxKey = "voice_ch_story_1004_100472_1926F2E2_m",
+    Loader = function()
+      return {
         voice_ch_story_1004_100463_19265FB8_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100463_19265FB8_m",
@@ -68758,15 +69461,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100469_1926C05A_f",
           SoundLength = 3720
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100469_1926C05A_m",
-    MaxKey = "voice_ch_story_1004_100477_192747B4_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100469_1926C05A_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100469_1926C05A_m",
@@ -69071,7 +69766,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100472_1926F2E2_m",
           SoundLength = 5130
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100472_1926F30C_f",
+    MaxKey = "voice_ch_story_1004_100481_1927853A",
+    Loader = function()
+      return {
         voice_ch_story_1004_100472_1926F30C_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100472_1926F30C_f",
@@ -69766,15 +70469,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100477_192747B4_m",
           SoundLength = 5160
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100478_1927535A_f",
-    MaxKey = "voice_ch_story_1004_100486_1927D8BC_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100478_1927535A_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100478_1927535A_f",
@@ -70079,7 +70774,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100481_1927853A",
           SoundLength = 11510
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100481_19278564",
+    MaxKey = "voice_ch_story_1004_100490_19281B82_m",
+    Loader = function()
+      return {
         voice_ch_story_1004_100481_19278564 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100481_19278564",
@@ -70774,15 +71477,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100486_1927D8BC_m",
           SoundLength = 6470
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100486_1927D8E6",
-    MaxKey = "voice_ch_story_1004_100494_19285B7E_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100486_1927D8E6 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100486_1927D8E6",
@@ -71088,7 +71783,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100490_19281B82_m",
           SoundLength = 9250
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100490_19281BAC",
+    MaxKey = "voice_ch_story_1004_100497_19288B66_m",
+    Loader = function()
+      return {
         voice_ch_story_1004_100490_19281BAC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100490_19281BAC",
@@ -71783,15 +72486,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100494_19285B7E_f",
           SoundLength = 1620
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100494_19285B7E_m",
-    MaxKey = "voice_ch_story_1004_100499_1928B4E8_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100494_19285B7E_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100494_19285B7E_m",
@@ -72096,7 +72791,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100497_19288B66_m",
           SoundLength = 2920
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1004_100497_19288B90",
+    MaxKey = "voice_ch_story_1102_111002_1BC9C6BA_m",
+    Loader = function()
+      return {
         voice_ch_story_1004_100497_19288B90 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100497_19288B90",
@@ -72798,15 +73501,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100499_1928B4E8_m",
           SoundLength = 1970
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1004_100499_1928B512_f",
-    MaxKey = "voice_ch_story_1102_111012_1BCA6ACA",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1004_100499_1928B512_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1004",
           SelectKey = "voice_ch_story_1004_100499_1928B512_f",
@@ -73111,7 +73806,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111002_1BC9C6BA_m",
           SoundLength = 15690
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111002_1BC9C6E4_f",
+    MaxKey = "voice_ch_story_1102_111017_1BCABCD2_f",
+    Loader = function()
+      return {
         voice_ch_story_1102_111002_1BC9C6E4_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111002_1BC9C6E4_f",
@@ -73810,15 +74513,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111012_1BCA6ACA",
           SoundLength = 4130
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111013_1BCA7B32",
-    MaxKey = "voice_ch_story_1102_111037_1BCC04F2",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111013_1BCA7B32 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111013_1BCA7B32",
@@ -74123,7 +74818,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111017_1BCABCD2_f",
           SoundLength = 1610
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111017_1BCABCD2_m",
+    MaxKey = "voice_ch_story_1102_111052_1BCCFB0A_f",
+    Loader = function()
+      return {
         voice_ch_story_1102_111017_1BCABCD2_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111017_1BCABCD2_m",
@@ -74823,15 +75526,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111037_1BCC04F2",
           SoundLength = 3870
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111037_1BCC051C",
-    MaxKey = "voice_ch_story_1102_111061_1BCD9002",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111037_1BCC051C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111037_1BCC051C",
@@ -75140,7 +75835,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111052_1BCCFB0A_f",
           SoundLength = 5200
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111052_1BCCFB0A_m",
+    MaxKey = "voice_ch_story_1102_111065_1BCDD53E",
+    Loader = function()
+      return {
         voice_ch_story_1102_111052_1BCCFB0A_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111052_1BCCFB0A_m",
@@ -75835,15 +76538,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111061_1BCD9002",
           SoundLength = 1890
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111061_1BCD902C",
-    MaxKey = "voice_ch_story_1102_111086_1BCF28DA_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111061_1BCD902C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111061_1BCD902C",
@@ -76148,7 +76843,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111065_1BCDD53E",
           SoundLength = 5280
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111065_1BCDD568",
+    MaxKey = "voice_ch_story_1102_111089_1BCF5D06_m",
+    Loader = function()
+      return {
         voice_ch_story_1102_111065_1BCDD568 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111065_1BCDD568",
@@ -76843,15 +77546,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111086_1BCF28DA_m",
           SoundLength = 5640
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111086_1BCF2904_f",
-    MaxKey = "voice_ch_story_1102_111095_1BCFC702_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111086_1BCF2904_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111086_1BCF2904_f",
@@ -77156,7 +77851,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111089_1BCF5D06_m",
           SoundLength = 12370
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111089_1BCF5D30_f",
+    MaxKey = "voice_ch_story_1102_111096_1BCFEE8C",
+    Loader = function()
+      return {
         voice_ch_story_1102_111089_1BCF5D30_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111089_1BCF5D30_f",
@@ -77851,15 +78554,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111095_1BCFC702_f",
           SoundLength = 6370
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111095_1BCFC702_m",
-    MaxKey = "voice_ch_story_1102_111096_1BD0B6DE_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111095_1BCFC702_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111095_1BCFC702_m",
@@ -78164,7 +78859,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BCFEE8C",
           SoundLength = 9800
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111096_1BCFEEB6",
+    MaxKey = "voice_ch_story_1102_111096_1BD0BDEC_f",
+    Loader = function()
+      return {
         voice_ch_story_1102_111096_1BCFEEB6 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BCFEEB6",
@@ -78859,15 +79562,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD0B6DE_m",
           SoundLength = 6450
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111096_1BD0B708",
-    MaxKey = "voice_ch_story_1102_111096_1BD2C0EA",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111096_1BD0B708 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD0B708",
@@ -79172,7 +79867,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD0BDEC_f",
           SoundLength = 11160
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111096_1BD0BDEC_m",
+    MaxKey = "voice_ch_story_1102_111096_1BD31220",
+    Loader = function()
+      return {
         voice_ch_story_1102_111096_1BD0BDEC_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD0BDEC_m",
@@ -79867,15 +80570,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD2C0EA",
           SoundLength = 640
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111096_1BD2C114",
-    MaxKey = "voice_ch_story_1102_111096_1BD41822_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111096_1BD2C114 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD2C114",
@@ -80190,7 +80885,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD31220",
           SoundLength = 5400
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111096_1BD3124A",
+    MaxKey = "voice_ch_story_1102_111096_1BD4ADEC_m",
+    Loader = function()
+      return {
         voice_ch_story_1102_111096_1BD3124A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD3124A",
@@ -80888,15 +81591,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD41822_m",
           SoundLength = 5860
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111096_1BD4288A",
-    MaxKey = "voice_ch_story_1102_111096_1BD54FDA_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111096_1BD4288A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD4288A",
@@ -81201,7 +81896,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD4ADEC_m",
           SoundLength = 3030
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111096_1BD4AE16",
+    MaxKey = "voice_ch_story_1102_111096_1BD5956A",
+    Loader = function()
+      return {
         voice_ch_story_1102_111096_1BD4AE16 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD4AE16",
@@ -81907,15 +82610,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD54FDA_f",
           SoundLength = 3220
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111096_1BD54FDA_m",
-    MaxKey = "voice_ch_story_1102_111096_1BD6AD4E",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111096_1BD54FDA_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD54FDA_m",
@@ -82220,7 +82915,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD5956A",
           SoundLength = 5650
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111096_1BD59594",
+    MaxKey = "voice_ch_story_1102_111096_1BD6EA2C",
+    Loader = function()
+      return {
         voice_ch_story_1102_111096_1BD59594 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD59594",
@@ -82921,15 +83624,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD6AD4E",
           SoundLength = 7600
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1102_111096_1BD6AD78",
-    MaxKey = "voice_ch_story_1200_120004_1E0AB0C6",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1102_111096_1BD6AD78 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD6AD78",
@@ -83244,7 +83939,15 @@ local Data = {
           SelectKey = "voice_ch_story_1102_111096_1BD6EA2C",
           SoundLength = 9080,
           SoundVolume = 0
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1102_111096_1BD6EA56",
+    MaxKey = "voice_ch_story_1200_120011_1E0B2374_m",
+    Loader = function()
+      return {
         voice_ch_story_1102_111096_1BD6EA56 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1102",
           SelectKey = "voice_ch_story_1102_111096_1BD6EA56",
@@ -83945,15 +84648,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120004_1E0AB0C6",
           SoundLength = 8360
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1200_120004_1E0AB0F0",
-    MaxKey = "voice_ch_story_1200_120017_1E0B8590",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1200_120004_1E0AB0F0 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120004_1E0AB0F0",
@@ -84258,7 +84953,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120011_1E0B2374_m",
           SoundLength = 4950
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1200_120011_1E0B239E",
+    MaxKey = "voice_ch_story_1200_120017_1E0B8E18",
+    Loader = function()
+      return {
         voice_ch_story_1200_120011_1E0B239E = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120011_1E0B239E",
@@ -84953,15 +85656,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120017_1E0B8590",
           SoundLength = 7550
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1200_120017_1E0B85BA",
-    MaxKey = "voice_ch_story_1201_120102_1E10F79A",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1200_120017_1E0B85BA = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120017_1E0B85BA",
@@ -85266,7 +85961,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120017_1E0B8E18",
           SoundLength = 13840
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1200_120017_1E0B8E42",
+    MaxKey = "voice_ch_story_1201_120104_1E1118E8",
+    Loader = function()
+      return {
         voice_ch_story_1200_120017_1E0B8E42 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1200",
           SelectKey = "voice_ch_story_1200_120017_1E0B8E42",
@@ -85962,15 +86665,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120102_1E10F79A",
           SoundLength = 9590
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120102_1E10F7C4",
-    MaxKey = "voice_ch_story_1201_120108_1E115AB2",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120102_1E10F7C4 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120102_1E10F7C4",
@@ -86276,7 +86971,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120104_1E1118E8",
           SoundLength = 9990
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120104_1E111912",
+    MaxKey = "voice_ch_story_1201_120110_1E117BAC_m",
+    Loader = function()
+      return {
         voice_ch_story_1201_120104_1E111912 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120104_1E111912",
@@ -86972,15 +87675,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120108_1E115AB2",
           SoundLength = 10760
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120108_1E115ADC",
-    MaxKey = "voice_ch_story_1201_120111_C8462DB4",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120108_1E115ADC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120108_1E115ADC",
@@ -87285,7 +87980,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120110_1E117BAC_m",
           SoundLength = 7800
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120111_1E118B42",
+    MaxKey = "voice_ch_story_1201_120112_1E1EBF46_f",
+    Loader = function()
+      return {
         voice_ch_story_1201_120111_1E118B42 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120111_1E118B42",
@@ -87980,15 +88683,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120111_C8462DB4",
           SoundLength = 8450
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120111_C8462DDE",
-    MaxKey = "voice_ch_story_1201_120113_1E1F24D4",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120111_C8462DDE = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120111_C8462DDE",
@@ -88293,7 +88988,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120112_1E1EBF46_f",
           SoundLength = 8560
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120112_1E1EBF46_m",
+    MaxKey = "voice_ch_story_1201_120114_1E11BDA0",
+    Loader = function()
+      return {
         voice_ch_story_1201_120112_1E1EBF46_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120112_1E1EBF46_m",
@@ -88989,15 +89692,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120113_1E1F24D4",
           SoundLength = 14620
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120113_1E1F24FE",
-    MaxKey = "voice_ch_story_1201_120114_1E1FF7A6_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120113_1E1F24FE = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120113_1E1F24FE",
@@ -89302,7 +89997,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_1E11BDA0",
           SoundLength = 6640
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120114_1E11BDCA",
+    MaxKey = "voice_ch_story_1201_120114_1E203874_m",
+    Loader = function()
+      return {
         voice_ch_story_1201_120114_1E11BDCA = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_1E11BDCA",
@@ -89997,15 +90700,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_1E1FF7A6_f",
           SoundLength = 5140
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120114_1E1FF7A6_m",
-    MaxKey = "voice_ch_story_1201_120114_C8483B09",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120114_1E1FF7A6_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_1E1FF7A6_m",
@@ -90313,7 +91008,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_1E203874_m",
           SoundLength = 20090
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120114_1E20389E",
+    MaxKey = "voice_ch_story_1201_120120_1E122358_m",
+    Loader = function()
+      return {
         voice_ch_story_1201_120114_1E20389E = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_1E20389E",
@@ -91015,15 +91718,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_C8483B09",
           SoundLength = 6030
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120114_C8483B0A",
-    MaxKey = "voice_ch_story_1201_120127_1E129684",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120114_C8483B0A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120114_C8483B0A",
@@ -91331,7 +92026,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120120_1E122358_m",
           SoundLength = 1680
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120120_1E122382",
+    MaxKey = "voice_ch_story_1201_120132_1E12E5C2",
+    Loader = function()
+      return {
         voice_ch_story_1201_120120_1E122382 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120120_1E122382",
@@ -92026,15 +92729,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120127_1E129684",
           SoundLength = 4210
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120128_1E12A22A",
-    MaxKey = "voice_ch_story_1201_120140_1E1367DC",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120128_1E12A22A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120128_1E12A22A",
@@ -92346,7 +93041,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120132_1E12E5C2",
           SoundLength = 11460
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120133_1E12F432",
+    MaxKey = "voice_ch_story_1201_120144_1E13A952",
+    Loader = function()
+      return {
         voice_ch_story_1201_120133_1E12F432 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120133_1E12F432",
@@ -93041,15 +93744,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120140_1E1367DC",
           SoundLength = 3570
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120140_1E136806",
-    MaxKey = "voice_ch_story_1201_120163_1E14E10A",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120140_1E136806 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120140_1E136806",
@@ -93354,7 +94049,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120144_1E13A952",
           SoundLength = 11430
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120144_1E13A97C",
+    MaxKey = "voice_ch_story_1201_120178_1E15D722",
+    Loader = function()
+      return {
         voice_ch_story_1201_120144_1E13A97C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120144_1E13A97C",
@@ -94050,15 +94753,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120163_1E14E10A",
           SoundLength = 7760
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120164_1E14F0CA_f",
-    MaxKey = "voice_ch_story_1201_120186_1E165B34",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120164_1E14F0CA_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120164_1E14F0CA_f",
@@ -94363,7 +95058,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120178_1E15D722",
           SoundLength = 8530
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120178_1E15D74C",
+    MaxKey = "voice_ch_story_1201_120193_1E16CF32",
+    Loader = function()
+      return {
         voice_ch_story_1201_120178_1E15D74C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120178_1E15D74C",
@@ -95059,15 +95762,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120186_1E165B34",
           SoundLength = 11720
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120186_1E165B5E",
-    MaxKey = "voice_ch_story_1201_120209_1E17D3E4",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120186_1E165B5E = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120186_1E165B5E",
@@ -95373,7 +96068,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120193_1E16CF32",
           SoundLength = 5990
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120193_1E16CF5C",
+    MaxKey = "voice_ch_story_1201_120222_1E18A980_m",
+    Loader = function()
+      return {
         voice_ch_story_1201_120193_1E16CF5C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120193_1E16CF5C",
@@ -96079,15 +96782,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120209_1E17D3E4",
           SoundLength = 6610
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120209_1E17D40E_f",
-    MaxKey = "voice_ch_story_1201_120233_1E195CD2_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120209_1E17D40E_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120209_1E17D40E_f",
@@ -96402,7 +97097,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120222_1E18A980_m",
           SoundLength = 1110
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1201_120222_1E18A9AA",
+    MaxKey = "voice_ch_story_1204_120402_1E2434C2_f",
+    Loader = function()
+      return {
         voice_ch_story_1201_120222_1E18A9AA = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120222_1E18A9AA",
@@ -97099,15 +97802,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120233_1E195CD2_m",
           SoundLength = 3510
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1201_120233_1E195CFC",
-    MaxKey = "voice_ch_story_1204_120409_1E24A4D0",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1201_120233_1E195CFC = {
           ProgrammerSoundPath = "event:/voice/ch/story/1201",
           SelectKey = "voice_ch_story_1201_120233_1E195CFC",
@@ -97412,7 +98107,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120402_1E2434C2_f",
           SoundLength = 7510
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120402_1E2434C2_m",
+    MaxKey = "voice_ch_story_1204_120418_1E253974_f",
+    Loader = function()
+      return {
         voice_ch_story_1204_120402_1E2434C2_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120402_1E2434C2_m",
@@ -98107,15 +98810,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120409_1E24A4D0",
           SoundLength = 8640
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120410_1E24B4BA",
-    MaxKey = "voice_ch_story_1204_120429_1E25F2D8_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120410_1E24B4BA = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120410_1E24B4BA",
@@ -98420,7 +99115,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120418_1E253974_f",
           SoundLength = 2470
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120418_1E253974_m",
+    MaxKey = "voice_ch_story_1204_120433_1E262E66_f",
+    Loader = function()
+      return {
         voice_ch_story_1204_120418_1E253974_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120418_1E253974_m",
@@ -99115,15 +99818,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120429_1E25F2D8_m",
           SoundLength = 12390
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120429_1E25F32C_f",
-    MaxKey = "voice_ch_story_1204_120438_1E268098",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120429_1E25F32C_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120429_1E25F32C_f",
@@ -99428,7 +100123,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120433_1E262E66_f",
           SoundLength = 9740
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120433_1E262E66_m",
+    MaxKey = "voice_ch_story_1204_120441_1E26B24E_m",
+    Loader = function()
+      return {
         voice_ch_story_1204_120433_1E262E66_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120433_1E262E66_m",
@@ -100123,15 +100826,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120438_1E268098",
           SoundLength = 6660
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120438_1E2680C2",
-    MaxKey = "voice_ch_story_1204_120451_1E275706_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120438_1E2680C2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120438_1E2680C2",
@@ -100436,7 +101131,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120441_1E26B24E_m",
           SoundLength = 1710
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120441_1E26B278",
+    MaxKey = "voice_ch_story_1204_120454_1E278868",
+    Loader = function()
+      return {
         voice_ch_story_1204_120441_1E26B278 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120441_1E26B278",
@@ -101131,15 +101834,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120451_1E275706_f",
           SoundLength = 1470
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120451_1E275706_m",
-    MaxKey = "voice_ch_story_1204_120457_1E27BDBA_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120451_1E275706_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120451_1E275706_m",
@@ -101444,7 +102139,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120454_1E278868",
           SoundLength = 700
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120454_1E278892",
+    MaxKey = "voice_ch_story_1204_120461_1E27FB40",
+    Loader = function()
+      return {
         voice_ch_story_1204_120454_1E278892 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120454_1E278892",
@@ -102139,15 +102842,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120457_1E27BDBA_m",
           SoundLength = 9420
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120457_1E27BE0E_f",
-    MaxKey = "voice_ch_story_1204_120469_1E2881C8",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120457_1E27BE0E_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120457_1E27BE0E_f",
@@ -102452,7 +103147,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120461_1E27FB40",
           SoundLength = 2060
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120461_1E27FB6A",
+    MaxKey = "voice_ch_story_1204_120473_1E28C242",
+    Loader = function()
+      return {
         voice_ch_story_1204_120461_1E27FB6A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120461_1E27FB6A",
@@ -103147,15 +103850,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120469_1E2881C8",
           SoundLength = 1580
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120470_1E288D1A",
-    MaxKey = "voice_ch_story_1204_120487_1E29A678",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120470_1E288D1A = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120470_1E288D1A",
@@ -103460,7 +104155,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120473_1E28C242",
           SoundLength = 3430
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120473_1E28C26C",
+    MaxKey = "voice_ch_story_1204_120490_1E29D92A",
+    Loader = function()
+      return {
         voice_ch_story_1204_120473_1E28C26C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120473_1E28C26C",
@@ -104155,15 +104858,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120487_1E29A678",
           SoundLength = 5160
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120487_1E29A6A2",
-    MaxKey = "voice_ch_story_1204_120491_1E29EC86_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120487_1E29A6A2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120487_1E29A6A2",
@@ -104468,7 +105163,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120490_1E29D92A",
           SoundLength = 2710
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120490_1E29D954",
+    MaxKey = "voice_ch_story_1204_120492_1E29FDEA",
+    Loader = function()
+      return {
         voice_ch_story_1204_120490_1E29D954 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120490_1E29D954",
@@ -105163,15 +105866,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120491_1E29EC86_m",
           SoundLength = 1800
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1204_120491_1E29ECB0",
-    MaxKey = "voice_ch_story_1206_120605_1E3136BC_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1204_120491_1E29ECB0 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120491_1E29ECB0",
@@ -105510,7 +106205,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120492_1E29FDEA",
           SoundLength = 1030
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1204_120492_1E29FE14",
+    MaxKey = "voice_ch_story_1206_120607_1E31556A",
+    Loader = function()
+      return {
         voice_ch_story_1204_120492_1E29FE14 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1204",
           SelectKey = "voice_ch_story_1204_120492_1E29FE14",
@@ -106205,15 +106908,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120605_1E3136BC_f",
           SoundLength = 1530
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1206_120605_1E3136BC_m",
-    MaxKey = "voice_ch_story_1206_120611_1E319B78_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1206_120605_1E3136BC_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120605_1E3136BC_m",
@@ -106518,7 +107213,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120607_1E31556A",
           SoundLength = 7820
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1206_120607_1E315594",
+    MaxKey = "voice_ch_story_1206_120614_1E31C7C4",
+    Loader = function()
+      return {
         voice_ch_story_1206_120607_1E315594 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120607_1E315594",
@@ -107213,15 +107916,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120611_1E319B78_m",
           SoundLength = 2670
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1206_120611_1E319BA2",
-    MaxKey = "voice_ch_story_1206_120617_1E31FF62",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1206_120611_1E319BA2 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120611_1E319BA2",
@@ -107526,7 +108221,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120614_1E31C7C4",
           SoundLength = 9270
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1206_120614_1E31C7EE_f",
+    MaxKey = "voice_ch_story_1206_120621_1E323BC2_f",
+    Loader = function()
+      return {
         voice_ch_story_1206_120614_1E31C7EE_f = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120614_1E31C7EE_f",
@@ -108221,15 +108924,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120617_1E31FF62",
           SoundLength = 9440
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1206_120617_1E31FF8C",
-    MaxKey = "voice_ch_story_1206_120625_1E327F06",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1206_120617_1E31FF8C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120617_1E31FF8C",
@@ -108534,7 +109229,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120621_1E323BC2_f",
           SoundLength = 1740
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1206_120621_1E323BC2_m",
+    MaxKey = "voice_ch_story_1206_120626_1E32945A_f",
+    Loader = function()
+      return {
         voice_ch_story_1206_120621_1E323BC2_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120621_1E323BC2_m",
@@ -109229,15 +109932,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120625_1E327F06",
           SoundLength = 3500
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1206_120625_1E327F30",
-    MaxKey = "voice_ch_story_1206_120632_1E32F2DA",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1206_120625_1E327F30 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120625_1E327F30",
@@ -109545,7 +110240,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120626_1E32945A_f",
           SoundLength = 2140
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1206_120626_1E32945A_m",
+    MaxKey = "voice_ch_story_1206_120635_1E332022",
+    Loader = function()
+      return {
         voice_ch_story_1206_120626_1E32945A_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120626_1E32945A_m",
@@ -110240,15 +110943,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120632_1E32F2DA",
           SoundLength = 14140
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_1206_120632_1E32F304",
-    MaxKey = "voice_ch_story_2001_200008_3211E6E4_f",
-    Loader = function()
-      return {
+        },
         voice_ch_story_1206_120632_1E32F304 = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120632_1E32F304",
@@ -110553,7 +111248,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120635_1E332022",
           SoundLength = 5340
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_1206_120635_1E33204C",
+    MaxKey = "voice_ch_story_2001_200009_3211F81E",
+    Loader = function()
+      return {
         voice_ch_story_1206_120635_1E33204C = {
           ProgrammerSoundPath = "event:/voice/ch/story/1206",
           SelectKey = "voice_ch_story_1206_120635_1E33204C",
@@ -111251,15 +111954,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200008_3211E6E4_f",
           SoundLength = 2820
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_2001_200008_3211E6E4_m",
-    MaxKey = "voice_ch_story_2001_200057_3215097C_m",
-    Loader = function()
-      return {
+        },
         voice_ch_story_2001_200008_3211E6E4_m = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200008_3211E6E4_m",
@@ -111564,7 +112259,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200009_3211F81E",
           SoundLength = 6590
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_2001_200009_3211F848",
+    MaxKey = "voice_ch_story_2001_200060_32153ECE",
+    Loader = function()
+      return {
         voice_ch_story_2001_200009_3211F848 = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200009_3211F848",
@@ -112259,15 +112962,7 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200057_3215097C_m",
           SoundLength = 4830
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_story_2001_200057_321509A6",
-    MaxKey = "voice_ch_story_2001_200070_3215E1B8",
-    Loader = function()
-      return {
+        },
         voice_ch_story_2001_200057_321509A6 = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200057_321509A6",
@@ -112572,7 +113267,15 @@ local Data = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200060_32153ECE",
           SoundLength = 5580
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_story_2001_200060_32153EF8",
+    MaxKey = "voice_ch_story_2001_200070_3215E1B8",
+    Loader = function()
+      return {
         voice_ch_story_2001_200060_32153EF8 = {
           ProgrammerSoundPath = "event:/voice/ch/story/2001",
           SelectKey = "voice_ch_story_2001_200060_32153EF8",

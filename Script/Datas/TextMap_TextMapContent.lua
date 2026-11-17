@@ -1,7 +1,7 @@
 local Data = {
   {
     MinKey = "AFDayEvent_ClaimItem",
-    MaxKey = "Access_Collecting_Icelake02",
+    MaxKey = "Access_Collecting_Icelake01",
     Loader = function()
       return {
         AFDayEvent_ClaimItem = {
@@ -266,8 +266,11 @@ local Data = {
         ATTR_DESC_ExcelWeaponTag = {
           TextMapContent = "装备对应类型的武器时，该武器的攻击提高20%。"
         },
+        ATTR_DESC_HpRecoverValue = {
+          TextMapContent = "每秒回复生命值"
+        },
         ATTR_DESC_MultiShoot = {
-          TextMapContent = "发射子弹时额外发射1枚子弹的概率，该额外发射不消耗弹药。超过100%时，有概率一次额外发射多枚子弹。"
+          TextMapContent = "发射子弹时额外发射1枚子弹的概率，该额外发射不消耗弹药。超过100%时，有概率一次额外发射多枚子弹，最大为700%。"
         },
         ATTR_DESC_SkillEfficiency = {
           TextMapContent = "影响技能的神智消耗大小，最大为175%。"
@@ -550,18 +553,18 @@ local Data = {
         },
         Access_Collecting_Icelake01 = {
           TextMapContent = "冰湖城东区·冰湖城内采集"
-        },
-        Access_Collecting_Icelake02 = {
-          TextMapContent = "冰湖城东区·冰湖城郊外采集"
         }
       }
     end
   },
   {
-    MinKey = "Access_Collecting_Icelake03",
-    MaxKey = "BATTLE_WHEEL_DISPLAY_TITLE3",
+    MinKey = "Access_Collecting_Icelake02",
+    MaxKey = "AutoChess_Quest_3_7",
     Loader = function()
       return {
+        Access_Collecting_Icelake02 = {
+          TextMapContent = "冰湖城东区·冰湖城郊外采集"
+        },
         Access_Collecting_Icelake03 = {
           TextMapContent = "冰湖城东区·泪湖湖畔采集"
         },
@@ -721,6 +724,24 @@ local Data = {
         Attr_AttackSpeed_SlideAttack_Name = {
           TextMapContent = "滑行攻击速度"
         },
+        Attr_BonusDamage_Dark_Name = {
+          TextMapContent = "暗属性追伤"
+        },
+        Attr_BonusDamage_Fire_Name = {
+          TextMapContent = "火属性追伤"
+        },
+        Attr_BonusDamage_Light_Name = {
+          TextMapContent = "光属性追伤"
+        },
+        Attr_BonusDamage_Thunder_Name = {
+          TextMapContent = "雷属性追伤"
+        },
+        Attr_BonusDamage_Water_Name = {
+          TextMapContent = "水属性追伤"
+        },
+        Attr_BonusDamage_Wind_Name = {
+          TextMapContent = "风属性追伤"
+        },
         Attr_BulletConver_Name = {
           TextMapContent = "弹药转化率"
         },
@@ -753,8 +774,17 @@ local Data = {
         Attr_DamageRate_Almighty_Name = {
           TextMapContent = "全属性穿透"
         },
+        Attr_DamageRate_Melee_Normal_Name = {
+          TextMapContent = "近战武器伤害"
+        },
+        Attr_DamageRate_NoTag_S0DamageRate_Name = {
+          TextMapContent = "造成伤害（步入梦乡）"
+        },
         Attr_DamageRate_Normal_Nmae = {
           TextMapContent = "造成的伤害"
+        },
+        Attr_DamageRate_Ranged_Normal_Name = {
+          TextMapContent = "远程武器伤害"
         },
         Attr_DamageRate_Skill_Almighty_Name = {
           TextMapContent = "技能穿透"
@@ -762,8 +792,20 @@ local Data = {
         Attr_DamageRate_Skill_Normal_Name = {
           TextMapContent = "造成技能伤害"
         },
+        Attr_DamageRate_Summon_Normal_Name = {
+          TextMapContent = "召唤物伤害"
+        },
+        Attr_DamageRate_Weapon_Normal_Name = {
+          TextMapContent = "造成武器伤害"
+        },
         Attr_DamagedRate_Nmae = {
           TextMapContent = "受到的伤害"
+        },
+        Attr_DamagedRate_NoTag_Individual_Name = {
+          TextMapContent = "受到伤害"
+        },
+        Attr_DarkDamageRate_Name = {
+          TextMapContent = "暗属性伤害提升"
         },
         Attr_DropDistance_Name = {
           TextMapContent = "拾取范围"
@@ -776,8 +818,17 @@ local Data = {
         Attr_FallAttackRate_Name = {
           TextMapContent = "下落攻击伤害"
         },
+        Attr_FireDamageRate_Name = {
+          TextMapContent = "火属性伤害提升"
+        },
         Attr_HeavyAttackRate_Name = {
           TextMapContent = "蓄力攻击伤害"
+        },
+        Attr_HpRecoverValueModifierRate_Name = {
+          TextMapContent = "生命恢复增幅"
+        },
+        Attr_HpRecoverValue_Name = {
+          TextMapContent = "生命回复"
         },
         Attr_Hp_Name = {TextMapContent = "生命"},
         Attr_HyperTriggerConvertRate_Name = {
@@ -791,6 +842,9 @@ local Data = {
         },
         Attr_LevelLimit_Name = {
           TextMapContent = "等级上限"
+        },
+        Attr_LightDamageRate_Name = {
+          TextMapContent = "光属性伤害提升"
         },
         Attr_MagazineCapacity_Name = {
           TextMapContent = "弹匣容量"
@@ -860,11 +914,26 @@ local Data = {
           TextMapContent = "初始神智"
         },
         Attr_StrongValue_Name = {TextMapContent = "昂扬"},
+        Attr_ThunderDamageRate_Name = {
+          TextMapContent = "雷属性伤害提升"
+        },
         Attr_TriggerEsRate_Name = {
           TextMapContent = "触发切割额外效果时对护盾伤害"
         },
         Attr_TriggerHpRate_Name = {
           TextMapContent = "触发贯穿额外效果时对生命伤害"
+        },
+        Attr_TriggerProbModifierRate_CMelee_Name = {
+          TextMapContent = "普通近战武器触发概率"
+        },
+        Attr_TriggerProbModifierRate_CRanged_Name = {
+          TextMapContent = "普通远程武器触发概率"
+        },
+        Attr_TriggerProbModifierRate_UMelee_Name = {
+          TextMapContent = "同律近战武器触发概率"
+        },
+        Attr_TriggerProbModifierRate_URanged_Name = {
+          TextMapContent = "同律远程武器触发概率"
         },
         Attr_TriggerProbModifierValue_Name = {
           TextMapContent = "武器触发概率"
@@ -872,8 +941,53 @@ local Data = {
         Attr_TriggerProbability_Name = {
           TextMapContent = "触发概率"
         },
+        Attr_WalkSpeedModifier_Name = {
+          TextMapContent = "移动速度"
+        },
+        Attr_WaterDamageRate_Name = {
+          TextMapContent = "水属性伤害提升"
+        },
+        Attr_WeaponATKModifierRate_CMelee_Name = {
+          TextMapContent = "普通近战武器攻击力"
+        },
+        Attr_WeaponATKModifierRate_CRanged_Name = {
+          TextMapContent = "普通远程武器攻击力"
+        },
+        Attr_WeaponATKModifierRate_UMelee_Name = {
+          TextMapContent = "同律近战武器攻击力"
+        },
+        Attr_WeaponATKModifierRate_URanged_Name = {
+          TextMapContent = "同律远程武器攻击力"
+        },
+        Attr_WeaponCRDModifierRate_CMelee_Name = {
+          TextMapContent = "普通近战武器暴击伤害"
+        },
+        Attr_WeaponCRDModifierRate_CRanged_Name = {
+          TextMapContent = "普通远程武器暴击伤害"
+        },
+        Attr_WeaponCRDModifierRate_UMelee_Name = {
+          TextMapContent = "同律近战武器暴击伤害"
+        },
+        Attr_WeaponCRDModifierRate_URanged_Name = {
+          TextMapContent = "同律远程武器暴击伤害"
+        },
+        Attr_WeaponCRIModifierRate_CMelee_Name = {
+          TextMapContent = "普通近战武器暴击率"
+        },
+        Attr_WeaponCRIModifierRate_CRanged_Name = {
+          TextMapContent = "普通远程武器暴击率"
+        },
         Attr_WeaponCRIModifierRate_Name = {
           TextMapContent = "武器暴击率"
+        },
+        Attr_WeaponCRIModifierRate_UMelee_Name = {
+          TextMapContent = "同律近战武器暴击率"
+        },
+        Attr_WeaponCRIModifierRate_URanged_Name = {
+          TextMapContent = "同律远程武器暴击率"
+        },
+        Attr_WindDamageRate_Name = {
+          TextMapContent = "风属性伤害提升"
         },
         AutoChess_Phase_1 = {
           TextMapContent = "每日感悟"
@@ -1003,7 +1117,15 @@ local Data = {
         },
         AutoChess_Quest_3_7 = {
           TextMapContent = "单局耗能不小于100的情况下完成棋局"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "AutoChess_Quest_3_8",
+    MaxKey = "BossSkillToast_Yidai_Skill10",
+    Loader = function()
+      return {
         AutoChess_Quest_3_8 = {
           TextMapContent = "单局耗能不小于200的情况下完成棋局"
         },
@@ -1050,6 +1172,9 @@ local Data = {
         BATTLE_MAGAZINECAPACITYMAX = {
           TextMapContent = "弹匣已满"
         },
+        BATTLE_MAGAZINEEMPTY = {
+          TextMapContent = "弹匣为空"
+        },
         BATTLE_MENU_BAN_PHANTOM_TOAST = {
           TextMapContent = "协战同伴正在进行派遣任务，无法召唤"
         },
@@ -1093,15 +1218,7 @@ local Data = {
         },
         BATTLE_WHEEL_DISPLAY_TITLE3 = {
           TextMapContent = "战术背包(3/3)"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "BUFF_ENERGYSUPPLY_5000012",
-    MaxKey = "Buff_Content_14221",
-    Loader = function()
-      return {
+        },
         BUFF_ENERGYSUPPLY_5000012 = {
           TextMapContent = "暴击率提高 "
         },
@@ -1531,6 +1648,20 @@ local Data = {
         BossSkillToast_Xibi_Skill15 = {
           TextMapContent = "灭顶桎梏"
         },
+        BossSkillToast_Yidai_Skill04 = {
+          TextMapContent = "深眠的抱拥"
+        },
+        BossSkillToast_Yidai_Skill10 = {
+          TextMapContent = "梦之安魂曲"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Boss_Saiqi_Penalize",
+    MaxKey = "CVName2024",
+    Loader = function()
+      return {
         Boss_Saiqi_Penalize = {
           TextMapContent = "递一束花"
         },
@@ -1653,15 +1784,7 @@ local Data = {
         },
         Buff_Content_14221 = {
           TextMapContent = "友方单位施放战技或终结技时，获得技能威力提高#1效果，持续#2秒，最多叠加#3层。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Buff_Content_15111",
-    MaxKey = "CVName4011",
-    Loader = function()
-      return {
+        },
         Buff_Content_15111 = {
           TextMapContent = "友方单位造成伤害时，使目标受到的伤害提高#1，持续#2秒，附加自不同单位的效果可叠加，最多叠加#3层。"
         },
@@ -1757,6 +1880,9 @@ local Data = {
         },
         Buff_Content_304 = {
           TextMapContent = "友方单位每累计消耗#1神智时，获得1层技能威力提高#2，持续#3秒，最多叠加#4层，满层时受到伤害不会产生僵直。"
+        },
+        Buff_Content_305 = {
+          TextMapContent = "友方单位造成伤害时，目标每带有1种属性紊乱效果，此次伤害提高#1，最多计算#2种。"
         },
         Buff_Content_401 = {
           TextMapContent = "号令者在场时，其周围的敌方单位受到的伤害降低#1。"
@@ -2005,6 +2131,7 @@ local Data = {
         CVName1026 = {TextMapContent = "刘雯"},
         CVName1027 = {TextMapContent = "张小豆"},
         CVName1028 = {TextMapContent = "施燕燕"},
+        CVName1029 = {TextMapContent = "闫夜桥"},
         CVName2001 = {
           TextMapContent = "Alexandra Guelff"
         },
@@ -2072,7 +2199,15 @@ local Data = {
         },
         CVName2024 = {
           TextMapContent = "Violet Patton-Ryder"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "CVName2025",
+    MaxKey = "Condition_Toast_DungeonUnlock_3075",
+    Loader = function()
+      return {
         CVName2025 = {
           TextMapContent = "Elizabeth Chu"
         },
@@ -2083,6 +2218,7 @@ local Data = {
           TextMapContent = "Rhiannon Moushall"
         },
         CVName2028 = {TextMapContent = "Rae Lim"},
+        CVName2029 = {TextMapContent = "Holly Earl"},
         CVName3001 = {
           TextMapContent = "石川由依"
         },
@@ -2155,6 +2291,9 @@ local Data = {
         CVName3028 = {
           TextMapContent = "今井麻美"
         },
+        CVName3029 = {
+          TextMapContent = "长谷川育美"
+        },
         CVName4001 = {TextMapContent = "김하영"},
         CVName4002 = {TextMapContent = "조경이"},
         CVName4003 = {TextMapContent = "성예원"},
@@ -2165,15 +2304,7 @@ local Data = {
         CVName4008 = {TextMapContent = "김민주"},
         CVName4009 = {TextMapContent = "남도형"},
         CVName4010 = {TextMapContent = "강새봄"},
-        CVName4011 = {TextMapContent = "유영"}
-      }
-    end
-  },
-  {
-    MinKey = "CVName4012",
-    MaxKey = "Condition_Toast_PlayerLv_16",
-    Loader = function()
-      return {
+        CVName4011 = {TextMapContent = "유영"},
         CVName4012 = {TextMapContent = "이새아"},
         CVName4013 = {TextMapContent = "이은조"},
         CVName4014 = {TextMapContent = "박이서"},
@@ -2191,6 +2322,7 @@ local Data = {
         CVName4026 = {TextMapContent = "김가령"},
         CVName4027 = {TextMapContent = "김이안"},
         CVName4028 = {TextMapContent = "민아"},
+        CVName4029 = {TextMapContent = "민아"},
         Caesura = {TextMapContent = "、"},
         Camp_Name_Diguo = {
           TextMapContent = "海伯利亚帝国"
@@ -2527,7 +2659,15 @@ local Data = {
         },
         Condition_Toast_DungeonUnlock_3075 = {
           TextMapContent = "完成 避险 Ⅴ 后解锁"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Condition_Toast_DungeonUnlock_3076",
+    MaxKey = "Content_10040404_04",
+    Loader = function()
+      return {
         Condition_Toast_DungeonUnlock_3076 = {
           TextMapContent = "完成 避险 Ⅵ 后解锁"
         },
@@ -2665,15 +2805,7 @@ local Data = {
         },
         Condition_Toast_PlayerLv_16 = {
           TextMapContent = "历练等级达到Lv.16后解锁"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Condition_Toast_PlayerLv_17",
-    MaxKey = "Content_110106_3",
-    Loader = function()
-      return {
+        },
         Condition_Toast_PlayerLv_17 = {
           TextMapContent = "历练等级达到Lv.17后解锁"
         },
@@ -3135,7 +3267,15 @@ local Data = {
         },
         Content_10040404_04 = {
           TextMapContent = "将颜料交给芙罗拉"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Content_10040405_01",
+    MaxKey = "Content_110232_4_1",
+    Loader = function()
+      return {
         Content_10040405_01 = {
           TextMapContent = "准备协助芙罗拉离开"
         },
@@ -3273,15 +3413,7 @@ local Data = {
         },
         Content_110106_3 = {
           TextMapContent = "虽然总指挥官富尔维斯要求你们继续执行突击任务，但根据现在的战况，盲目进攻恐怕只会是有去无回。相信阿瓦尔的判断，先去救援“狮鹫”分队的战友吧。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Content_110106_4",
-    MaxKey = "Content_120101_8",
-    Loader = function()
-      return {
+        },
         Content_110106_4 = {
           TextMapContent = "找到了被秽兽围困的西蒙。先把这些秽兽打倒吧。"
         },
@@ -3743,7 +3875,15 @@ local Data = {
         },
         Content_110232_4_1 = {
           TextMapContent = "是时候结束笼罩着阿尔卡诺镇的噩梦了。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Content_110232_4_2",
+    MaxKey = "Content_120202_5",
+    Loader = function()
+      return {
         Content_110232_4_2 = {
           TextMapContent = "是时候结束笼罩着阿尔卡诺镇的噩梦了。"
         },
@@ -3881,15 +4021,7 @@ local Data = {
         },
         Content_120101_8 = {
           TextMapContent = "止流因事务缠身先行离去。\n临走前她特意嘱咐你，任何进入华胥境内的人必须遵守大风九章的诫律。\n为了做一个遵纪守法的外乡人，跟随锦鲤皎皎去看诫碑吧。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Content_120101_9",
-    MaxKey = "Content_120204_maze6",
-    Loader = function()
-      return {
+        },
         Content_120101_9 = {
           TextMapContent = "锦鲤皎皎为你们讲解大风九章的中途，你却突然感受到了诫碑隐约的呼唤……"
         },
@@ -4345,7 +4477,15 @@ local Data = {
         },
         Content_120202_5 = {
           TextMapContent = "“辩法”将至，你们要营救的目标此时被关押在执律阁顶。\n别忘了止流托付给你们的任务，先把奉香大典所需的物资交给执律阁内的接待员吧。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Content_120202_6",
+    MaxKey = "Content_200205_10",
+    Loader = function()
+      return {
         Content_120202_6 = {
           TextMapContent = "“辩法”将至，你们要营救的目标此时被关押在执律阁顶。\n借由止流托付的任务，你们成功混入了执律阁内。寻找前往顶层的方法吧。"
         },
@@ -4483,15 +4623,7 @@ local Data = {
         },
         Content_120204_maze6 = {
           TextMapContent = "刻舟在和煜明的交手中落入下风，苏乙为自己无力扭转眼前的局面感到非常心焦。下定决心后，她拉着你把你带入了旁边的上古机枢派地宫中，拜托你和她一起寻找别的解决之道。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Content_120204_maze7",
-    MaxKey = "Content_200219_2",
-    Loader = function()
-      return {
+        },
         Content_120204_maze7 = {
           TextMapContent = "刻舟在和煜明的交手中落入下风，苏乙为自己无力扭转眼前的局面感到非常心焦。下定决心后，她拉着你把你带入了旁边的上古机枢派地宫中，拜托你和她一起寻找别的解决之道。"
         },
@@ -4717,6 +4849,93 @@ local Data = {
         Content_120706_2 = {
           TextMapContent = "你回想起了曾经与布鲁斯在城墙上畅谈未来的时光。再一次登上城墙，向过去正式告别。"
         },
+        Content_120801_01 = {
+          TextMapContent = "时间倒退到百花车站爆炸案发生的数日之前，神弃者同盟的“信使”卡嘉带着下属哈洛吉来到了百花车站地下锻铁厂。二人为行将发生的巨大阴谋开始了前期筹备……"
+        },
+        Content_120801_02 = {
+          TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n卡嘉要求谨慎行事，去车站内打听清楚卡诺的相关情报再做下一步行动。"
+        },
+        Content_120801_02a = {
+          TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n通过安检，进入车站吧。"
+        },
+        Content_120801_02b = {
+          TextMapContent = "一段“小插曲”后，卡嘉和哈洛吉成功混入了百花车站。搜集卡诺的相关情报吧。"
+        },
+        Content_120801_02c = {
+          TextMapContent = "长椅上的男人在昨晚的牌局上出现过，从他嘴里撬出情报。"
+        },
+        Content_120801_02e = {
+          TextMapContent = "从爱八卦的店员那里，卡嘉获得了不少有价值的情报。和哈洛吉交谈确认一下吧。"
+        },
+        Content_120801_02f = {
+          TextMapContent = "信息搜集告一段落，卡嘉似乎十分有把握。现在，去找计划中的“大工程师”吧。"
+        },
+        Content_120801_03 = {
+          TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n前期的信息搜集已经告一段落，现在，到了正面说服目标人物的时候。"
+        },
+        Content_120801_03a = {
+          TextMapContent = "为了策划一起爆炸案，神弃者同盟需要找到一位车站内部人士作为内应，手头正缺钱的卡诺成为了他们盯上的目标。\n前期的信息搜集已经告一段落，现在，到了正面说服目标人物的时候。"
+        },
+        Content_120801_03b = {
+          TextMapContent = "卡嘉二人与卡诺的交谈并不顺利，神弃者同盟的身份显然使卡诺有所忌惮，不愿同流合污。见势不妙，哈洛吉意图灭口卡诺，以防己方谋划泄露，但卡嘉却阻止了哈洛吉的出手。\n这位脾气暴躁的下属显然对此不太高兴，和他聊聊吧。"
+        },
+        Content_120801_03c = {
+          TextMapContent = "压制了哈洛吉的不满之后，卡嘉要求他在原地待命，自己再去和卡诺私下里聊聊。"
+        },
+        Content_120801_03d = {
+          TextMapContent = "卡嘉一语道破卡诺缺钱是为了改进一款名为“外骨骼采矿装置”的机械，并表示自己在这方面能够给出示范。"
+        },
+        Content_120801_03e = {
+          TextMapContent = "卡嘉一语道破卡诺缺钱是为了改进一款名为“外骨骼采矿装置”的机械，并表示自己在这方面能够给出示范。"
+        },
+        Content_120801_03f = {
+          TextMapContent = "卡嘉无偿地将外骨骼采矿装置的改进技术教给了卡诺，不知道其背后蕴涵着何种阴谋。回去再和哈洛吉聊聊吧。"
+        },
+        Content_120801_04 = {
+          TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。"
+        },
+        Content_120801_04a = {
+          TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。"
+        },
+        Content_120801_04b = {
+          TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。"
+        },
+        Content_120801_04c = {
+          TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n现在，她要带着哈洛吉穿越地下锻铁厂，去看一场“好戏”。"
+        },
+        Content_120801_05 = {
+          TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n卡嘉带着哈洛吉从地下锻铁厂潜入到百花车站中，按照她的说法，主演已经就位，好戏即将上演。"
+        },
+        Content_120801_05a = {
+          TextMapContent = "利诱收买卡诺的行动受挫后，卡嘉似乎信心十足，表示一切都在掌握之中。\n卡嘉带着哈洛吉从地下锻铁厂潜入到百花车站中，按照她的说法，主演已经就位，好戏即将上演。"
+        },
+        Content_120801_05b = {
+          TextMapContent = "卡诺的身影出现在视线当中，他正在一间豪华的房间内与帝国官员交谈。观察一下室内情况吧。"
+        },
+        Content_120801_05c = {
+          TextMapContent = "卡诺的身影出现在视线当中，他正在一间豪华的房间内与帝国官员交谈。\n现在隔着太远距离，听不清具体的交谈内容。潜入房间偷听吧。"
+        },
+        Content_120801_05d = {
+          TextMapContent = "在房间中，卡嘉二人目睹了官员当场翻脸，想要窃取卡诺的技术，并下令将其灭口的一幕。\n击败这里的士兵，保护卡诺。"
+        },
+        Content_120801_05e = {
+          TextMapContent = "在房间中，卡嘉二人目睹了官员当场翻脸，想要窃取卡诺的技术，并下令将其灭口的一幕。好在二人及时出手，击退了前来灭口的士兵。\n现在，和心灰意冷的卡诺重新聊聊吧。"
+        },
+        Content_120801_05f = {
+          TextMapContent = "遭遇了重大打击后，卡诺答应了协助神弃者同盟成为爆炸案的内应，曾经的梦想和坚持似乎已经从他身上烟消云散。\n一切进展顺利，再和哈洛吉聊聊吧。"
+        },
+        Content_120801_05g = {
+          TextMapContent = "事情都已解决，卡嘉表示自己要散散心，处理一点个人私事。"
+        },
+        Content_120801_06 = {
+          TextMapContent = "前往郊外的卡嘉遇到了等候在此的哈洛吉。后者早已看穿她今天的反常，并出言讥讽。事到如今，只能用一场对决来证明谁更有话语权。"
+        },
+        Content_120801_07 = {
+          TextMapContent = "执行一场处决，清除蛀虫。"
+        },
+        Content_120801_07a = {
+          TextMapContent = "执行一场处决，清除蛀虫。"
+        },
         Content_200101_1 = {
           TextMapContent = "休憩之所外好像有个熟悉的身影，看起来和白颇为相似。"
         },
@@ -4866,7 +5085,15 @@ local Data = {
         },
         Content_200205_10 = {
           TextMapContent = "你在净界岛找到了布鲁内托留下的书，钓上了净界岛的特产，有了这些，足够缓解布鲁内托好一阵的乡愁了。等以后重新回到冰湖城，便把这些东西一并交给他吧。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Content_200205_2",
+    MaxKey = "Content_200308_3",
+    Loader = function()
+      return {
         Content_200205_2 = {
           TextMapContent = "经过交谈，你知道布鲁内托和你一样来自净界岛，年轻时的他向往着外面的世界，在好奇心的驱使下，乘着渔船来到了帝国，可谁知这一来便让他永远失去了重返故乡的机会，落魄到只能靠行骗生活。\n你向他讲起净界岛的变故，勾起了他那挥之不去的乡愁。有机会的话，代替他重回净界岛，看看他的老房子，带点故乡的东西给他吧。"
         },
@@ -5091,15 +5318,7 @@ local Data = {
         },
         Content_200219_2 = {
           TextMapContent = "这位异国的商人好像遇到了麻烦，去和他聊聊吧。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Content_200219_3",
-    MaxKey = "Content_200402_8_3",
-    Loader = function()
-      return {
+        },
         Content_200219_3 = {
           TextMapContent = "作为一名勇敢热情的狩月人，你自然不能放着这位买不到车票外乡人不管，去和那位态度恶劣的售票员好好理论一番吧。"
         },
@@ -5474,7 +5693,15 @@ local Data = {
         },
         Content_200308_3 = {
           TextMapContent = "仓库里都是游荡的无由生，像是在守护什么东西。小心点，别被它们发现了。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Content_200308_4",
+    MaxKey = "Content_400126_2",
+    Loader = function()
+      return {
         Content_200308_4 = {
           TextMapContent = "所谓“闹鬼”，只是一只偷渡来华胥的魔灵被香料吸引，想要霸占此地，于是连同着常年孤独的无由生们一起上演的一出闹剧罢了，真相大白，该带走魔灵，结束这场误会了。"
         },
@@ -5699,15 +5926,7 @@ local Data = {
         },
         Content_200402_8_3 = {
           TextMapContent = "照片洗好了。托兰脸色苍白地表示，他会为你递交照片，走完摄影比赛的其他程序。接下来，你只需要等待比赛的结果。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Content_200402_9",
-    MaxKey = "Content__120303_2",
-    Loader = function()
-      return {
+        },
         Content_200402_9 = {
           TextMapContent = "摄影比赛的结果还需要一段时间，不过不会太久。事情已经交给托兰，你只需要等待。"
         },
@@ -6082,7 +6301,15 @@ local Data = {
         },
         Content_400126_2 = {
           TextMapContent = "烟津渡的地标性建筑，当地最大的商会。我于此处接下止流的委托，开启了在华胥的旅程。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Content_400127_1",
+    MaxKey = "DROP_QUEST_CheckRubishBin01",
+    Loader = function()
+      return {
         Content_400127_1 = {
           TextMapContent = "华胥神明“太皓”的居所，止流在此向我坦白了她孤注一掷的赌局。随着沉默的神明被唤醒，华胥终于迎来崭新的时代。"
         },
@@ -6307,15 +6534,7 @@ local Data = {
         },
         Content__120303_2 = {
           TextMapContent = "奉香群英试第二场晋级赛开始前，初出茅庐的“狩月逐香队”遭遇了第一场危机——塔比瑟久久不见人影。好在，煜明及时出现化解危机，尽管他和苏乙之间看似产生了一些不快。克服各种突发意外，完成晋级赛吧！"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Content__120303_3",
-    MaxKey = "DROP_QuestPlay_11023108",
-    Loader = function()
-      return {
+        },
         Content__120303_3 = {
           TextMapContent = "比赛成功晋级，小队气氛却并不融洽，情绪不佳的苏乙决定出去透透气。\n在她和煜明的对话中，你注意到了一个被反复提起的名字“苏暮鹧”，似乎与苏乙的情绪异常有关。\n找到苏乙，去安抚一下她吧。"
         },
@@ -6504,6 +6723,28 @@ local Data = {
           TextMapContent = "节日气球"
         },
         CustomItem_Name_1006 = {TextMapContent = "告示栏"},
+        DNASeasonEquip_Filter_Data1 = {TextMapContent = "5"},
+        DNASeasonEquip_Filter_Data10 = {TextMapContent = "50"},
+        DNASeasonEquip_Filter_Data2 = {TextMapContent = "10"},
+        DNASeasonEquip_Filter_Data3 = {TextMapContent = "15"},
+        DNASeasonEquip_Filter_Data4 = {TextMapContent = "20"},
+        DNASeasonEquip_Filter_Data5 = {TextMapContent = "25"},
+        DNASeasonEquip_Filter_Data6 = {TextMapContent = "30"},
+        DNASeasonEquip_Filter_Data7 = {TextMapContent = "35"},
+        DNASeasonEquip_Filter_Data8 = {TextMapContent = "40"},
+        DNASeasonEquip_Filter_Data9 = {TextMapContent = "45"},
+        DNASeasonEquip_Filter_Entry = {
+          TextMapContent = "装备筛选"
+        },
+        DNASeasonEquip_Filter_Title1 = {
+          TextMapContent = "屏蔽稀有度低于设定品质的装备"
+        },
+        DNASeasonEquip_Filter_Title2 = {
+          TextMapContent = "屏蔽升华词缀数量少于设定值的装备<highlight>（未获得带有升华词缀的装备前，请谨慎设置）</>"
+        },
+        DNASeasonEquip_Filter_Title3 = {
+          TextMapContent = "屏蔽强度低于设定值的装备"
+        },
         DROP_DES_1001 = {
           TextMapContent = "回复生命值"
         },
@@ -6541,6 +6782,33 @@ local Data = {
         DROP_NAME_1008 = {TextMapContent = "铜币"},
         DROP_NAME_1020 = {
           TextMapContent = "一些匍地枝"
+        },
+        DROP_QUEST_12080101_ENTERSTATION = {
+          TextMapContent = "前往百花车站探听消息"
+        },
+        DROP_QUEST_12080102_XUNZHAOKanuo = {
+          TextMapContent = "寻找卡诺"
+        },
+        DROP_QUEST_12080104_xunzhaoekanuo = {
+          TextMapContent = "潜入车站"
+        },
+        DROP_QUEST_12080105_xunzhaoekanuo02 = {
+          TextMapContent = "寻找卡诺"
+        },
+        DROP_QUEST_12080106_Transform = {
+          TextMapContent = "挪动围栏"
+        },
+        DROP_QUEST_12080106_observe = {
+          TextMapContent = "观察情况"
+        },
+        DROP_QUEST_12080107_Boss = {
+          TextMapContent = "击败哈洛吉"
+        },
+        DROP_QUEST_12080108_Knock = {
+          TextMapContent = "[长按]敲门"
+        },
+        DROP_QUEST_12080108_Punish = {
+          TextMapContent = "登上列车，惩治官员"
         },
         DROP_QUEST_200209D = {
           TextMapContent = "一纸药方"
@@ -6581,7 +6849,15 @@ local Data = {
         },
         DROP_QUEST_CheckRubishBin01 = {
           TextMapContent = "小垃圾桶"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DROP_QUEST_CheckRubishBin02",
+    MaxKey = "DUNGEON_NAME_30004",
+    Loader = function()
+      return {
         DROP_QUEST_CheckRubishBin02 = {
           TextMapContent = "大垃圾桶"
         },
@@ -6795,15 +7071,7 @@ local Data = {
         },
         DROP_QuestPlay_11023108 = {
           TextMapContent = "聆听他人发言"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DROP_QuestPlay_11023109",
-    MaxKey = "DUNGEON_NAME_90602",
-    Loader = function()
-      return {
+        },
         DROP_QuestPlay_11023109 = {
           TextMapContent = "操作装置"
         },
@@ -7087,7 +7355,15 @@ local Data = {
         },
         DUNGEON_NAME_30004 = {
           TextMapContent = "追缉·二"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DUNGEON_NAME_30005",
+    MaxKey = "DUNGEON_SYNTHESIS2_112",
+    Loader = function()
+      return {
         DUNGEON_NAME_30005 = {
           TextMapContent = "调停·一"
         },
@@ -7161,13 +7437,25 @@ local Data = {
         DUNGEON_NAME_80401 = {
           TextMapContent = "打靶试炼 I"
         },
+        DUNGEON_NAME_8040101 = {
+          TextMapContent = "打靶试炼 I"
+        },
         DUNGEON_NAME_80402 = {
+          TextMapContent = "打靶试炼 II"
+        },
+        DUNGEON_NAME_8040201 = {
           TextMapContent = "打靶试炼 II"
         },
         DUNGEON_NAME_80403 = {
           TextMapContent = "打靶试炼 III"
         },
+        DUNGEON_NAME_8040301 = {
+          TextMapContent = "打靶试炼 III"
+        },
         DUNGEON_NAME_80404 = {
+          TextMapContent = "打靶试炼 IV"
+        },
+        DUNGEON_NAME_8040401 = {
           TextMapContent = "打靶试炼 IV"
         },
         DUNGEON_NAME_80501 = {
@@ -7209,13 +7497,25 @@ local Data = {
         DUNGEON_NAME_80801 = {
           TextMapContent = "掷铁球者 I"
         },
+        DUNGEON_NAME_8080101 = {
+          TextMapContent = "掷铁球者 I"
+        },
         DUNGEON_NAME_80802 = {
+          TextMapContent = "掷铁球者 II"
+        },
+        DUNGEON_NAME_8080201 = {
           TextMapContent = "掷铁球者 II"
         },
         DUNGEON_NAME_80803 = {
           TextMapContent = "掷铁球者 III"
         },
+        DUNGEON_NAME_8080301 = {
+          TextMapContent = "掷铁球者 III"
+        },
         DUNGEON_NAME_80804 = {
+          TextMapContent = "掷铁球者 IV"
+        },
+        DUNGEON_NAME_8080401 = {
           TextMapContent = "掷铁球者 IV"
         },
         DUNGEON_NAME_80901 = {
@@ -7251,13 +7551,25 @@ local Data = {
         DUNGEON_NAME_81201 = {
           TextMapContent = "掩体射击 I"
         },
+        DUNGEON_NAME_8120101 = {
+          TextMapContent = "掩体射击 I"
+        },
         DUNGEON_NAME_81202 = {
+          TextMapContent = "掩体射击 II"
+        },
+        DUNGEON_NAME_8120201 = {
           TextMapContent = "掩体射击 II"
         },
         DUNGEON_NAME_81203 = {
           TextMapContent = "掩体射击 III"
         },
+        DUNGEON_NAME_8120301 = {
+          TextMapContent = "掩体射击 III"
+        },
         DUNGEON_NAME_81204 = {
+          TextMapContent = "掩体射击 IV"
+        },
+        DUNGEON_NAME_8120401 = {
           TextMapContent = "掩体射击 IV"
         },
         DUNGEON_NAME_81301 = {
@@ -7379,15 +7691,7 @@ local Data = {
         },
         DUNGEON_NAME_90602 = {
           TextMapContent = "避险·二"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DUNGEON_NAME_90701",
-    MaxKey = "Description_100101_5",
-    Loader = function()
-      return {
+        },
         DUNGEON_NAME_90701 = {
           TextMapContent = "迁移·一"
         },
@@ -7649,7 +7953,15 @@ local Data = {
         },
         DUNGEON_SYNTHESIS2_112 = {
           TextMapContent = "固定载具"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DUNGEON_SYNTHESIS2_113",
+    MaxKey = "Description_110104_1",
+    Loader = function()
+      return {
         DUNGEON_SYNTHESIS2_113 = {
           TextMapContent = "固定载具生命值"
         },
@@ -7963,15 +8275,7 @@ local Data = {
         },
         Description_100101_5 = {
           TextMapContent = "继续前进，前往山下村庄"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_100101_6",
-    MaxKey = "Description_110201_03c",
-    Loader = function()
-      return {
+        },
         Description_100101_6 = {
           TextMapContent = "前往码头寻找渡船"
         },
@@ -8237,7 +8541,15 @@ local Data = {
         },
         Description_110104_1 = {
           TextMapContent = "向要塞内部进发"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_110104_2",
+    MaxKey = "Description_110231_14",
+    Loader = function()
+      return {
         Description_110104_2 = {
           TextMapContent = "前往动力室"
         },
@@ -8563,15 +8875,7 @@ local Data = {
         },
         Description_110201_03c = {
           TextMapContent = "与艾达聊聊"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_110201_03d",
-    MaxKey = "Description_120103_4_1",
-    Loader = function()
-      return {
+        },
         Description_110201_03d = {
           TextMapContent = "与艾达聊聊"
         },
@@ -8837,7 +9141,15 @@ local Data = {
         },
         Description_110231_14 = {
           TextMapContent = "逃离阿尔卡诺镇"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_110231_15",
+    MaxKey = "Description_120113_4",
+    Loader = function()
+      return {
         Description_110231_15 = {
           TextMapContent = "与法露茜聊聊"
         },
@@ -9159,15 +9471,7 @@ local Data = {
         },
         Description_120103_4_1 = {
           TextMapContent = "教训一下黑市商人"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_120103_5",
-    MaxKey = "Description_120204_maze1",
-    Loader = function()
-      return {
+        },
         Description_120103_5 = {
           TextMapContent = "与虬先生交谈"
         },
@@ -9437,7 +9741,15 @@ local Data = {
         },
         Description_120113_4 = {
           TextMapContent = "回家练习魔法"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_120113_5",
+    MaxKey = "Description_120307_2",
+    Loader = function()
+      return {
         Description_120113_5 = {
           TextMapContent = "完成故事「渡越荆棘的河谷」"
         },
@@ -9759,15 +10071,7 @@ local Data = {
         },
         Description_120204_maze1 = {
           TextMapContent = "破解机关"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_120204_maze1_1",
-    MaxKey = "Description_200206_7",
-    Loader = function()
-      return {
+        },
         Description_120204_maze1_1 = {
           TextMapContent = "继续前进"
         },
@@ -10029,7 +10333,15 @@ local Data = {
         },
         Description_120307_2 = {
           TextMapContent = "完成复活赛"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_120307_3",
+    MaxKey = "Description_200217_1",
+    Loader = function()
+      return {
         Description_120307_3 = {
           TextMapContent = "前往小安家"
         },
@@ -10137,6 +10449,96 @@ local Data = {
         },
         Description_120706_2 = {
           TextMapContent = "登上城墙"
+        },
+        Description_120801_01 = {
+          TextMapContent = "前往“杰克的游戏”"
+        },
+        Description_120801_02 = {
+          TextMapContent = "前往百花车站，收集信息"
+        },
+        Description_120801_02a = {
+          TextMapContent = "前往安检处"
+        },
+        Description_120801_02b = {
+          TextMapContent = "在百花车站内搜集信息"
+        },
+        Description_120801_02c = {
+          TextMapContent = "坐在目标人物身后"
+        },
+        Description_120801_02e = {
+          TextMapContent = "与哈洛吉交谈"
+        },
+        Description_120801_02f = {
+          TextMapContent = "前往锻铁厂，寻找卡诺"
+        },
+        Description_120801_02g = {
+          TextMapContent = "前往目标人物身边"
+        },
+        Description_120801_03 = {
+          TextMapContent = "前往锻铁厂，说服卡诺"
+        },
+        Description_120801_03a = {
+          TextMapContent = "寻找卡诺"
+        },
+        Description_120801_03b = {
+          TextMapContent = "与哈洛吉交谈"
+        },
+        Description_120801_03c = {
+          TextMapContent = "再次与卡诺交谈"
+        },
+        Description_120801_03d = {
+          TextMapContent = "组装零件"
+        },
+        Description_120801_03e = {
+          TextMapContent = "初具成效，继续组装"
+        },
+        Description_120801_03f = {
+          TextMapContent = "与哈洛吉交谈"
+        },
+        Description_120801_04 = {
+          TextMapContent = "潜入车站，看一场“好戏”"
+        },
+        Description_120801_04a = {
+          TextMapContent = "穿越锻铁厂地下"
+        },
+        Description_120801_04b = {
+          TextMapContent = "击败卫兵"
+        },
+        Description_120801_04c = {
+          TextMapContent = "前往顶层通道"
+        },
+        Description_120801_05 = {
+          TextMapContent = "“好戏”开演"
+        },
+        Description_120801_05a = {
+          TextMapContent = "寻找卡诺"
+        },
+        Description_120801_05b = {
+          TextMapContent = "观察情况"
+        },
+        Description_120801_05c = {
+          TextMapContent = "潜入房间书柜后，偷听二人交谈"
+        },
+        Description_120801_05d = {
+          TextMapContent = "保护卡诺，击败士兵"
+        },
+        Description_120801_05e = {
+          TextMapContent = "与卡诺交谈"
+        },
+        Description_120801_05f = {
+          TextMapContent = "与哈洛吉交谈"
+        },
+        Description_120801_05g = {
+          TextMapContent = "前往郊外"
+        },
+        Description_120801_06 = {
+          TextMapContent = "击败哈洛吉"
+        },
+        Description_120801_07 = {
+          TextMapContent = "处决官员"
+        },
+        Description_120801_07a = {
+          TextMapContent = "前往贵族车厢"
         },
         Description_200101_1 = {
           TextMapContent = "休憩之所外有个眼熟的身影……"
@@ -10359,15 +10761,7 @@ local Data = {
         },
         Description_200206_7 = {
           TextMapContent = "与阿诺交谈"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_200206_8",
-    MaxKey = "Description_200308_4",
-    Loader = function()
-      return {
+        },
         Description_200206_8 = {
           TextMapContent = "与巴克交谈"
         },
@@ -10547,7 +10941,15 @@ local Data = {
         },
         Description_200217_1 = {
           TextMapContent = "与迪恩对话"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_200218_1",
+    MaxKey = "Description_20031808",
+    Loader = function()
+      return {
         Description_200218_1 = {
           TextMapContent = "去赛琪离开的地方看看"
         },
@@ -10967,15 +11369,7 @@ local Data = {
         },
         Description_200308_4 = {
           TextMapContent = "投喂魔灵"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_200309_1",
-    MaxKey = "Description_400123_2",
-    Loader = function()
-      return {
+        },
         Description_200309_1 = {
           TextMapContent = "去幽明涧看看发生了什么"
         },
@@ -11151,7 +11545,15 @@ local Data = {
         },
         Description_20031808 = {
           TextMapContent = "继续前行"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_200401_1",
+    MaxKey = "Description_Batt02_04_03",
+    Loader = function()
+      return {
         Description_200401_1 = {
           TextMapContent = "离开这里"
         },
@@ -11565,15 +11967,7 @@ local Data = {
         Description_400123_1 = {
           TextMapContent = "前往泪湖"
         },
-        Description_400123_2 = {TextMapContent = "拍照"}
-      }
-    end
-  },
-  {
-    MinKey = "Description_400124_1",
-    MaxKey = "DynQuest_EastTakePhoto_Des",
-    Loader = function()
-      return {
+        Description_400123_2 = {TextMapContent = "拍照"},
         Description_400124_1 = {
           TextMapContent = "前往小剧场"
         },
@@ -11731,7 +12125,15 @@ local Data = {
         },
         Description_Batt02_04_03 = {
           TextMapContent = "继续前进"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_Batt02_04_04",
+    MaxKey = "DynQuest_IcelakeCityFindcat_Target1",
+    Loader = function()
+      return {
         Description_Batt02_04_04 = {
           TextMapContent = "敲击醒世碑"
         },
@@ -12143,15 +12545,7 @@ local Data = {
         },
         DynQuest_EastTakePhoto_Des = {
           TextMapContent = "帮游客拍摄照片"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DynQuest_EastTakePhoto_Title",
-    MaxKey = "EX02_observepatten_huishou3",
-    Loader = function()
-      return {
+        },
         DynQuest_EastTakePhoto_Title = {
           TextMapContent = "百年春留念"
         },
@@ -12327,7 +12721,15 @@ local Data = {
         },
         DynQuest_IcelakeCityFindcat_Target1 = {
           TextMapContent = "与少女聊聊"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DynQuest_IcelakeCityFindcat_Title",
+    MaxKey = "EntryTitle_101007",
+    Loader = function()
+      return {
         DynQuest_IcelakeCityFindcat_Title = {
           TextMapContent = "杰瑞在哪里"
         },
@@ -12728,6 +13130,102 @@ local Data = {
         DynQuest_Zhiyao_Title = {
           TextMapContent = "永不下课"
         },
+        EQUIP_150201_DESC = {
+          TextMapContent = "<H>妮弗尔夫人</>[啼鸣交织]触发的[月猎]和[日食]效果可以被雾海安魂提升，且每次触发[啼鸣交织]有60%概率增加1次[送葬]状态下释放[月猎]或[日食]的次数并使[送葬]持续时间延长0.5s。"
+        },
+        EQUIP_150202_DESC = {
+          TextMapContent = "<H>妮弗尔夫人</>释放[日食]后不会切换至[月猎]。"
+        },
+        EQUIP_150203_DESC = {
+          TextMapContent = "<H>妮弗尔夫人</>[月猎]的伤害提升#1，且释放[月猎]后不会切换至[日食]。"
+        },
+        EQUIP_150401_DESC = {
+          TextMapContent = "<H>苏乙</>[遨游]持续时间变为永续，达10层时,自身获得技能速度提高#1效果，[剑如虹]每次攻击消耗弹药变为3枚。"
+        },
+        EQUIP_2030201_DESC = {
+          TextMapContent = "<H>炽枪的花宴</>每轮射击仅消耗1枚子弹，且造成的伤害提高（独立），提高倍率为[#1×自身技能威力属性值]。"
+        },
+        EQUIP_2040601_DESC = {
+          TextMapContent = "<H>切割齿轮</>的子弹的攻击倍率提升120%；且多重射击不再额外发射弹片，转而提升主弹片的持续时间，主弹片同时最多存在3枚。"
+        },
+        EQUIP_210101_DESC = {
+          TextMapContent = "<H>丽蓓卡</>的[海月水母]每次攻击时，有#1概率额外对范围内敌人造成一次水属性伤害，伤害倍率为#2。"
+        },
+        EQUIP_240101_DESC = {
+          TextMapContent = "<H>扶疏</>[九针治未]提供的技能威力提高移除上限。"
+        },
+        EQUIP_240102_DESC = {
+          TextMapContent = "<H>扶疏</>释放[形与神俱]不再为其他队友附加[九针治未]，转而获得全属性穿透，数值为自身技能威力的#1。"
+        },
+        EQUIP_240103_DESC = {
+          TextMapContent = "<H>扶疏</>第六根源的效果修正为：[形与神俱]的攻击速度提高效果持续期间，自身获得水、火、风、雷四属性追加伤害，每种#1。"
+        },
+        EQUIP_310201_DESC = {
+          TextMapContent = "<H>希尔妲</>的[高温清扫]不再命令[清扫机]在自身周围持续旋转并发射[高温祛污焰束]，转而使[清扫机]自动射击间隔变为#1，伤害倍率为#2。"
+        },
+        EQUIP_310202_DESC = {
+          TextMapContent = "<H>希尔妲</>[优雅怒意]持续期间，造成的伤害提高#1，远程武器弹夹清空时自动装填。"
+        },
+        EQUIP_320301_DESC = {
+          TextMapContent = "<H>卡嘉</>的[猫猫头出击！]效果变化：不再持续消耗[毁灭灵感]，不再生成小型[猫猫头炮台]且不再提供增益效果，转而使卡嘉自身操控[猫猫头炮台]进行攻击。卡嘉操控下的[速射模式]、[贯穿模式]、[轰炸模式]相对小型[猫猫头炮台]原本伤害倍率分别提高#1、#2、#3。"
+        },
+        EQUIP_320302_DESC = {
+          TextMapContent = "<H>卡嘉</>的[猫猫头炮台]效果强化：[毁灭灵感]大于#1时，[猫猫头炮台]造成伤害时，消耗目标#2层[火属性紊乱]对其追加1次#3火属性充盈伤害。"
+        },
+        EQUIP_PASSIVE_COMBOCRITCOMBO_DESC = {
+          TextMapContent = "普通攻击造成伤害时，若连击点数已满，本次伤害额外附加#1暴击率；若自身生命值高于#2，有#3概率使本次伤害翻倍。"
+        },
+        EQUIP_PASSIVE_DARK_BONUS_DESC = {
+          TextMapContent = "暗属性角色造成武器伤害时，有#1概率获得一层随机属性追伤，每层追伤#4，持续#3秒；每种属性最多叠加{int}#2层。"
+        },
+        EQUIP_PASSIVE_DODGE_MOVE_SPEED_DESC = {
+          TextMapContent = "闪避后，移动速度提高#1，持续#2秒。"
+        },
+        EQUIP_PASSIVE_FIRE_WEAKNESS_DESC = {
+          TextMapContent = "火属性角色造成技能伤害时，#1概率为目标附加#2火属性弱点（受到的火属性伤害提升），持续#3秒。"
+        },
+        EQUIP_PASSIVE_HEAL_PENETRATION_DESC = {
+          TextMapContent = "造成治疗效果时，使目标获得#1全属性穿透，持续#2秒。"
+        },
+        EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC = {
+          TextMapContent = "螺旋飞跃后，下一次下落攻击造成的伤害提高#1。"
+        },
+        EQUIP_PASSIVE_LIGHT_DISORDER_DESC = {
+          TextMapContent = "光属性角色触发紊乱后，造成的技能伤害提高#1，持续#2秒。"
+        },
+        EQUIP_PASSIVE_SKILLEFFICIENCY_CONVERT_DESC = {
+          TextMapContent = "技能效益超过#1时，溢出部分转化为独立的伤害提高效果，转化比例为#2。"
+        },
+        EQUIP_PASSIVE_SKILLRANGE_CONVERT_DESC = {
+          TextMapContent = "技能范围超过#1时，溢出部分转化为独立的伤害提高效果，转化比例为#2。"
+        },
+        EQUIP_PASSIVE_SKILLSUSTAIN_CONVERT_DESC = {
+          TextMapContent = "技能耐久超过#1时，溢出部分转化为独立的伤害提高效果，转化比例为#2。"
+        },
+        EQUIP_PASSIVE_SPCONSUME_AMMODROP_DESC = {
+          TextMapContent = "每累计消耗#1点神智，在自身附近掉落1个弹药补给箱。"
+        },
+        EQUIP_PASSIVE_THUNDER_REPEAT_DESC = {
+          TextMapContent = "雷属性角色造成技能伤害时，#1概率重复此次伤害。"
+        },
+        EQUIP_PASSIVE_ULTIMATE_MORALE_DESC = {
+          TextMapContent = "释放终结技后，使其他队友获得#1昂扬和#3技能速度，持续时间无限。"
+        },
+        EQUIP_PASSIVE_WATER_IGNORE_DEF_DESC = {
+          TextMapContent = "水属性角色的召唤物造成伤害时，无视目标#1防御。"
+        },
+        EQUIP_PASSIVE_WIND_OVERLOAD_DESC = {
+          TextMapContent = "风属性角色造成的武器伤害提高，数值为充盈威力超过100%部分的#1。"
+        },
+        EQUIP_Skill01 = {
+          TextMapContent = "战技技能等级"
+        },
+        EQUIP_Skill02 = {
+          TextMapContent = "终结技技能等级"
+        },
+        EQUIP_Skill03 = {
+          TextMapContent = "被动技能等级"
+        },
         EX02_observepatten_caihai = {
           TextMapContent = "飞艇残骸"
         },
@@ -12743,15 +13241,7 @@ local Data = {
         },
         EX02_observepatten_huishou3 = {
           TextMapContent = "游荡的秽兽"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "EX02_observepatten_huishou4",
-    MaxKey = "EntryTitle_408009",
-    Loader = function()
-      return {
+        },
         EX02_observepatten_huishou4 = {
           TextMapContent = "游荡的秽兽"
         },
@@ -12815,7 +13305,15 @@ local Data = {
         },
         EntryTitle_101007 = {
           TextMapContent = "海伯利亚炼金院"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "EntryTitle_101008",
+    MaxKey = "EntryTitle_409010",
+    Loader = function()
+      return {
         EntryTitle_101008 = {
           TextMapContent = "海伯利亚枢密院"
         },
@@ -12888,6 +13386,8 @@ local Data = {
           TextMapContent = "“兔妈妈”"
         },
         EntryTitle_201037 = {TextMapContent = "蕾伊"},
+        EntryTitle_201038 = {TextMapContent = "克拉拉"},
+        EntryTitle_201039 = {TextMapContent = "卡诺"},
         EntryTitle_203001 = {TextMapContent = "止流"},
         EntryTitle_203002 = {
           TextMapContent = "锦鲤皎皎"
@@ -13028,6 +13528,9 @@ local Data = {
         EntryTitle_403014 = {
           TextMapContent = "列车主炮"
         },
+        EntryTitle_403015 = {
+          TextMapContent = "外骨骼采矿装置"
+        },
         EntryTitle_404001 = {
           TextMapContent = "魔笛剧团"
         },
@@ -13159,15 +13662,7 @@ local Data = {
         EntryTitle_408008 = {
           TextMapContent = "凯旋大道"
         },
-        EntryTitle_408009 = {TextMapContent = "絮语河"}
-      }
-    end
-  },
-  {
-    MinKey = "EntryTitle_408010",
-    MaxKey = "Event_Des_101018",
-    Loader = function()
-      return {
+        EntryTitle_408009 = {TextMapContent = "絮语河"},
         EntryTitle_408010 = {TextMapContent = "华胥"},
         EntryTitle_408011 = {TextMapContent = "烟津渡"},
         EntryTitle_408012 = {TextMapContent = "微茫市"},
@@ -13220,6 +13715,17 @@ local Data = {
         },
         EntryTitle_409010 = {
           TextMapContent = "行于破晓"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "EntryTitle_409011",
+    MaxKey = "Event_Des_103009001",
+    Loader = function()
+      return {
+        EntryTitle_409011 = {
+          TextMapContent = "汽笛为谁而鸣"
         },
         EpisodeName_100301 = {
           TextMapContent = "自夜色深处"
@@ -13429,6 +13935,9 @@ local Data = {
         Episode_Feina = {
           TextMapContent = "夜莺飞往彩色的梦"
         },
+        Episode_Kajia = {
+          TextMapContent = "汽笛为谁而鸣"
+        },
         Episode_Region_EX02_AEKNS = {
           TextMapContent = "阿尔卡诺山"
         },
@@ -13562,6 +14071,9 @@ local Data = {
         EventVersionName_170 = {
           TextMapContent = "行于破晓"
         },
+        EventVersionName_180 = {
+          TextMapContent = "汽笛为谁而鸣"
+        },
         Event_102001_Quest01_Tips = {
           TextMapContent = "持续推进主线剧情，即可完成本章任务"
         },
@@ -13597,6 +14109,9 @@ local Data = {
         },
         Event_102005_QuestName1 = {
           TextMapContent = "行于破晓"
+        },
+        Event_102007_QuestName = {
+          TextMapContent = "为谁而鸣"
         },
         Event_10301801_Title01 = {
           TextMapContent = "累计解锁<H>10</>个变身"
@@ -13669,15 +14184,7 @@ local Data = {
         },
         Event_Des_101018 = {
           TextMapContent = "活动期间签到7日领取赠礼"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Event_Des_101019",
-    MaxKey = "Event_TargetDes_10301415",
-    Loader = function()
-      return {
+        },
         Event_Des_101019 = {
           TextMapContent = "冷冽的风中，她再度点燃心中的余火，向未来致礼。\n活动期间签到5日可领取赠礼。"
         },
@@ -13685,6 +14192,12 @@ local Data = {
           TextMapContent = "活动期间签到7日领取赠礼"
         },
         Event_Des_101021 = {
+          TextMapContent = "活动期间签到5日领取赠礼"
+        },
+        Event_Des_101022 = {
+          TextMapContent = "活动期间签到7日领取赠礼"
+        },
+        Event_Des_101023 = {
           TextMapContent = "活动期间签到5日领取赠礼"
         },
         Event_Des_102001 = {
@@ -13701,6 +14214,12 @@ local Data = {
         },
         Event_Des_102005 = {
           TextMapContent = "熄灭的灯塔下，冰湖城的风依旧熟悉而冷冽。\n少女叩响一扇扇门扉，为人们带来暖意。"
+        },
+        Event_Des_102006 = {
+          TextMapContent = "在全新的活动玩法中，收集升华装备，丰富狩月人小队的构筑吧。\n*升华装备仅在当前活动玩法中生效，活动结束后所有升华装备将会消失。\n*推荐历练等级达到55级后开始体验"
+        },
+        Event_Des_102007 = {
+          TextMapContent = "百花车站是多么宏伟与高大，大到让它的阴影，足够覆盖无以计数的阴谋与悲哀，就像整个帝国一样。"
         },
         Event_Des_103001 = {
           TextMapContent = "经由我，步入无始无终的时间歧路。"
@@ -13728,7 +14247,15 @@ local Data = {
         },
         Event_Des_103009001 = {
           TextMapContent = "活动期间，夜航手册相关委托中的魔之楔掉落概率提升；新增限时魔之楔委托。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Event_Des_103010",
+    MaxKey = "Event_TargetDes_1020060306",
+    Loader = function()
+      return {
         Event_Des_103010 = {
           TextMapContent = "当一只小夜莺飞出巢穴，它会见到广阔的天空，掠过柔软的草地，却也注定会迎上冰冷的雨和狂暴的风。\n但少女已决心不再退却，她将用魔法的画笔描绘彩色的梦，在这依然残酷的现实世界里，寻得一片永远如童话般温暖明亮的晴天。"
         },
@@ -13786,10 +14313,16 @@ local Data = {
         Event_Des_10302104 = {
           TextMapContent = "活动期间可获取[糖霜满屋]系列角色形象及其他外观"
         },
+        Event_Des_10302105 = {
+          TextMapContent = "活动期间可获取[月华夭夭]系列角色形象及其他外观"
+        },
         Event_Des_103022 = {
           TextMapContent = "完成各类活动,领取赠礼"
         },
         Event_Des_103024 = {
+          TextMapContent = "活动期间收集指定外观以获得积分，解锁后即可获得丰富奖励"
+        },
+        Event_Des_10302404 = {
           TextMapContent = "活动期间收集指定外观以获得积分，解锁后即可获得丰富奖励"
         },
         Event_Des_103025 = {
@@ -13986,6 +14519,9 @@ local Data = {
         },
         Event_Rule_10302104 = {
           TextMapContent = "1、本次活动共有2轮奖励，每轮各包含8个奖励，其中1个奖励为心意外观，每轮获得心意外观后，将直接获取本轮次的所有奖励\n2、达成[收集详情]中的收集目标后，可以自动获得额外收集奖励\n3、在开始一个轮次的首次编织前，可自由调整该轮的心意外观和自选奖励。在该轮次进行1次编织后，将无法修改本轮的心意外观和自选奖励\n4、同一轮次中的奖励不会重复获取，剩余奖励的获取概率将随着本轮奖励数量的减少而等比例提高。完成本轮编织后，奖励获取概率将恢复至初始状态\n5、各奖励的初始获取概率如下\n角色形象：0.08%\n螺旋飞跃特效：0.92%\n背部装饰·上：1%\n脸部装饰：2%\n头像框：13%\n头像：13%\n虹彩染剂*3：35%\n委托手册·三*6：35%\n6、编织所消耗的星辉丝线会随着编织次数增加而增多，完成本轮编织后，星辉丝线的消耗数量将恢复至初始状态\n每次编织所需的星辉丝线数量如下\n第1次编织：星辉丝线*1\n第2次编织：星辉丝线*3\n第3次编织：星辉丝线*6\n第4次编织：星辉丝线*10\n第5次编织：星辉丝线*15\n第6次编织：星辉丝线*20\n第7次编织：星辉丝线*25\n第8次编织：星辉丝线*30"
+        },
+        Event_Rule_10302105 = {
+          TextMapContent = "1、本次活动共有2轮奖励，每轮各包含8个奖励，其中1个奖励为心意外观，每轮获得心意外观后，将直接获取本轮次的所有奖励\n2、达成[收集详情]中的收集目标后，可以自动获得额外收集奖励\n3、在开始一个轮次的首次编织前，可自由调整该轮的心意外观和自选奖励。在该轮次进行1次编织后，将无法修改本轮的心意外观和自选奖励\n4、同一轮次中的奖励不会重复获取，剩余奖励的获取概率将随着本轮奖励数量的减少而等比例提高。完成本轮编织后，奖励获取概率将恢复至初始状态\n5、各奖励的初始获取概率如下\n角色形象：0.08%\n脸部装饰：0.92%\n背部装饰·下：1%\n头部装饰：2%\n头像框：13%\n头像：13%\n虹彩染剂*3：35%\n委托手册·三*6：35%\n6、编织所消耗的星辉丝线会随着编织次数增加而增多，完成本轮编织后，星辉丝线的消耗数量将恢复至初始状态\n每次编织所需的星辉丝线数量如下\n第1次编织：星辉丝线*1\n第2次编织：星辉丝线*3\n第3次编织：星辉丝线*6\n第4次编织：星辉丝线*10\n第5次编织：星辉丝线*15\n第6次编织：星辉丝线*20\n第7次编织：星辉丝线*25\n第8次编织：星辉丝线*30"
         },
         Event_Rule_103024 = {
           TextMapContent = "活动期间，完成外观收集列表中的收集任务以获得外观积分，消耗月石解锁后可领取丰富奖励"
@@ -14224,6 +14760,182 @@ local Data = {
         Event_TargetDes_10200506 = {
           TextMapContent = "完成活动任务“行于破晓”阶段六"
         },
+        Event_TargetDes_1020060101 = {
+          TextMapContent = "同时装备<H>4</>件<H>蓝色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060102 = {
+          TextMapContent = "在<H>“简单Ⅰ”</>或以上难度下完成<H>5</>次“驱离”或“避险”委托"
+        },
+        Event_TargetDes_1020060103 = {
+          TextMapContent = "升华等级达到<H>20</>级"
+        },
+        Event_TargetDes_1020060104 = {
+          TextMapContent = "分解<H>20</>件<H>蓝色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060105 = {
+          TextMapContent = "为<H>蓝色</>及以上品质的升华装备镶嵌<H>1</>颗宝石"
+        },
+        Event_TargetDes_1020060106 = {
+          TextMapContent = "将<H>1</>件升华装备<H>精锻</>至<H>1</>级"
+        },
+        Event_TargetDes_1020060107 = {
+          TextMapContent = "通关“丰饶的迷境”<H>30</>层"
+        },
+        Event_TargetDes_1020060108 = {
+          TextMapContent = "累计消耗<H>4</>份旅程记录，提升旅程增益"
+        },
+        Event_TargetDes_1020060201 = {
+          TextMapContent = "在梦魇迷境中击败<H>“困难Ⅱ”</>或以上难度的<H>炼火的典狱长</>"
+        },
+        Event_TargetDes_1020060202 = {
+          TextMapContent = "在<H>“普通Ⅰ”</>或以上难度下完成<H>5</>次“驱离”或“避险”委托"
+        },
+        Event_TargetDes_1020060203 = {
+          TextMapContent = "获得<H>3</>颗<H>二级</>宝石"
+        },
+        Event_TargetDes_1020060204 = {
+          TextMapContent = "升华等级达到<H>60</>级"
+        },
+        Event_TargetDes_1020060205 = {
+          TextMapContent = "在梦魇迷境中击败<H>“困难Ⅰ”</>或以上难度的<H>西比尔</>"
+        },
+        Event_TargetDes_1020060206 = {
+          TextMapContent = "通关“丰饶的迷境”<H>60</>层"
+        },
+        Event_TargetDes_1020060207 = {
+          TextMapContent = "同时装备<H>7</>件<H>蓝色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060208 = {
+          TextMapContent = "分解<H>60</>件<H>蓝色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060209 = {
+          TextMapContent = "镶嵌<H>3</>颗宝石"
+        },
+        Event_TargetDes_1020060210 = {
+          TextMapContent = "淬炼<H>1</>次升华装备"
+        },
+        Event_TargetDes_1020060211 = {
+          TextMapContent = "附魔<H>2</>次升华装备"
+        },
+        Event_TargetDes_1020060212 = {
+          TextMapContent = "累计消耗<H>8</>份旅程记录，提升旅程增益"
+        },
+        Event_TargetDes_1020060301 = {
+          TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅲ”</>或以上难度的<H>雪国的野兽</>"
+        },
+        Event_TargetDes_1020060302 = {
+          TextMapContent = "在<H>“困难Ⅰ”</>或以上难度下完成<H>10</>次“驱离”或“避险”委托"
+        },
+        Event_TargetDes_1020060303 = {
+          TextMapContent = "获得<H>3</>颗任意<H>三级</>宝石"
+        },
+        Event_TargetDes_1020060304 = {
+          TextMapContent = "升华等级达到<H>75</>级"
+        },
+        Event_TargetDes_1020060305 = {
+          TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅱ”</>或以上难度的<H>羽化者</>"
+        },
+        Event_TargetDes_1020060306 = {
+          TextMapContent = "同时装备<H>7</>件<H>金色</>或以上品质的升华装备"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Event_TargetDes_1020060307",
+    MaxKey = "Event_WV_CiTiaoName_10",
+    Loader = function()
+      return {
+        Event_TargetDes_1020060307 = {
+          TextMapContent = "将<H>5</>件升华装备<H>精锻</>至<H>5</>级"
+        },
+        Event_TargetDes_1020060308 = {
+          TextMapContent = "淬炼<H>2</>次<H>金色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060309 = {
+          TextMapContent = "附魔<H>4</>次<H>金色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060310 = {
+          TextMapContent = "为<H>金色</>及以上品质的升华装备镶嵌<H>6</>颗<H>二级</>或以上等级的宝石"
+        },
+        Event_TargetDes_1020060311 = {
+          TextMapContent = "通关“丰饶的迷境”<H>100</>层"
+        },
+        Event_TargetDes_1020060312 = {
+          TextMapContent = "通关“荣耀的迷境”<H>100</>层"
+        },
+        Event_TargetDes_1020060313 = {
+          TextMapContent = "累计消耗<H>12</>份旅程记录，提升旅程增益"
+        },
+        Event_TargetDes_1020060401 = {
+          TextMapContent = "通关“荣耀的迷境”<H>120</>层"
+        },
+        Event_TargetDes_1020060402 = {
+          TextMapContent = "在<H>“挑战Ⅳ”</>或以上难度下完成<H>10</>次“驱离”或“避险”委托"
+        },
+        Event_TargetDes_1020060403 = {
+          TextMapContent = "获得<H>1</>颗任意<H>四级</>宝石"
+        },
+        Event_TargetDes_1020060404 = {
+          TextMapContent = "升华等级达到<H>85</>级"
+        },
+        Event_TargetDes_1020060405 = {
+          TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅴ”</>或以上难度的<H>神秘怪物</>"
+        },
+        Event_TargetDes_1020060406 = {
+          TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅴ”</>或以上难度的<H>「审判」兔妈妈</>"
+        },
+        Event_TargetDes_1020060407 = {
+          TextMapContent = "装备<H>1</>件<H>暗金</>品质的升华装备"
+        },
+        Event_TargetDes_1020060408 = {
+          TextMapContent = "淬炼<H>3</>次<H>金色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060409 = {
+          TextMapContent = "附魔<H>6</>次<H>金色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060501 = {
+          TextMapContent = "通关“荣耀的迷境”<H>130</>层"
+        },
+        Event_TargetDes_1020060502 = {
+          TextMapContent = "在<H>“挑战Ⅵ”</>或以上难度下完成<H>50</>次“驱离”或“避险”委托"
+        },
+        Event_TargetDes_1020060503 = {
+          TextMapContent = "获得<H>1</>颗<H>五级</>宝石"
+        },
+        Event_TargetDes_1020060504 = {
+          TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅷ”</>或以上难度的<H>西比尔</>"
+        },
+        Event_TargetDes_1020060505 = {
+          TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅷ”</>或以上难度的<H>雪国的野兽</>"
+        },
+        Event_TargetDes_1020060506 = {
+          TextMapContent = "为<H>蓝色</>及以上品质的升华装备镶嵌<H>10</>次<H>四级</>或以上等级的宝石"
+        },
+        Event_TargetDes_1020060507 = {
+          TextMapContent = "淬炼<H>4</>次<H>金色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060508 = {
+          TextMapContent = "附魔<H>8</>次<H>金色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060509 = {
+          TextMapContent = "分解<H>200</>件<H>金色</>或以上品质的升华装备"
+        },
+        Event_TargetDes_1020060510 = {
+          TextMapContent = "升华等级达到<H>100</>级"
+        },
+        Event_TargetDes_10200701 = {
+          TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段一"
+        },
+        Event_TargetDes_10200702 = {
+          TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段二"
+        },
+        Event_TargetDes_10200703 = {
+          TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段三"
+        },
+        Event_TargetDes_10200704 = {
+          TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段四"
+        },
         Event_TargetDes_10301401 = {
           TextMapContent = "完成任务“且定风波”"
         },
@@ -14259,15 +14971,7 @@ local Data = {
         },
         Event_TargetDes_10301415 = {
           TextMapContent = "购买百宝囊升级凭证·四"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Event_TargetDes_10301416",
-    MaxKey = "FeinaEvent_DungeonLock_3_2",
-    Loader = function()
-      return {
+        },
         Event_TargetDes_10301416 = {
           TextMapContent = "购买百宝囊升级凭证·六"
         },
@@ -14482,6 +15186,12 @@ local Data = {
         Event_Title_101021 = {
           TextMapContent = "汽笛为谁而鸣"
         },
+        Event_Title_101022 = {
+          TextMapContent = "愚人的喜剧"
+        },
+        Event_Title_101023 = {
+          TextMapContent = "海雾摇篮曲"
+        },
         Event_Title_102001 = {
           TextMapContent = "华胥香识记"
         },
@@ -14499,6 +15209,12 @@ local Data = {
         },
         Event_Title_102005 = {
           TextMapContent = "她将成为灯火"
+        },
+        Event_Title_102006 = {
+          TextMapContent = "步入梦乡"
+        },
+        Event_Title_102007 = {
+          TextMapContent = "汽笛为谁而鸣"
         },
         Event_Title_103001 = {TextMapContent = "迷津"},
         Event_Title_103003 = {
@@ -14574,10 +15290,16 @@ local Data = {
         Event_Title_10302104 = {
           TextMapContent = "糖果梦工厂"
         },
+        Event_Title_10302105 = {
+          TextMapContent = "摘星祈月"
+        },
         Event_Title_103022 = {
           TextMapContent = "启行指南"
         },
         Event_Title_103024 = {
+          TextMapContent = "华彩图记"
+        },
+        Event_Title_10302404 = {
           TextMapContent = "华彩图记"
         },
         Event_Title_103025 = {
@@ -14711,7 +15433,15 @@ local Data = {
         },
         Event_WV_CiTiaoName_10 = {
           TextMapContent = "侵略如火V"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Event_WV_CiTiaoName_11",
+    MaxKey = "GRADEUP_1601_05",
+    Loader = function()
+      return {
         Event_WV_CiTiaoName_11 = {
           TextMapContent = "不动如山I"
         },
@@ -14853,15 +15583,7 @@ local Data = {
         },
         FeinaEvent_DungeonLock_3_2 = {
           TextMapContent = "完成关卡<highlight>渡越荆棘的河谷·上</>后解锁"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "FeinaEvent_DungeonLock_4",
-    MaxKey = "GRADEUP_3102_05",
-    Loader = function()
-      return {
+        },
         FeinaEvent_DungeonLock_4 = {
           TextMapContent = "完成任务 <highlight>小夜莺，向明天展翅吧</> 后解锁"
         },
@@ -15299,7 +16021,15 @@ local Data = {
         },
         GRADEUP_1601_05 = {
           TextMapContent = "[飞芒]等级+2，[散射]等级+1。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "GRADEUP_1601_06",
+    MaxKey = "Guide_Message_ModArchiveUI_11",
+    Loader = function()
+      return {
         GRADEUP_1601_06 = {
           TextMapContent = "[白炽]额外提供暴击率提高#7的效果。"
         },
@@ -15443,15 +16173,7 @@ local Data = {
         },
         GRADEUP_3102_05 = {
           TextMapContent = "[倾情服务]等级+2，[自动保洁]等级+1。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "GRADEUP_3102_06",
-    MaxKey = "GuildBoss_TestDes_201",
-    Loader = function()
-      return {
+        },
         GRADEUP_3102_06 = {
           TextMapContent = "[高温清扫]持续期间，自身全属性穿透提高#4。"
         },
@@ -15526,6 +16248,24 @@ local Data = {
         },
         GRADEUP_3202_06 = {
           TextMapContent = "带有[开酒刀]时，自身全属性穿透提高#6。触发[酒红伤]移除时，额外移除1层并额外造成1次伤害。"
+        },
+        GRADEUP_3203_01 = {
+          TextMapContent = "初始获得#1点[毁灭灵感]。武器攻击触发属性额外效果时，获得#2点[毁灭灵感]。"
+        },
+        GRADEUP_3203_02 = {
+          TextMapContent = "自身技能伤害提高（独立），数值为[多重射击]×#3，上限#4。"
+        },
+        GRADEUP_3203_03 = {
+          TextMapContent = "[今日惊喜！]等级+2，[心动印记！]等级+1。"
+        },
+        GRADEUP_3203_04 = {
+          TextMapContent = "[灰烬标记]触发时，对被施加[灰烬标记]的目标施加1层[火属性紊乱]。"
+        },
+        GRADEUP_3203_05 = {
+          TextMapContent = "[猫猫头出击！]等级+2，[心动印记！]等级+1。"
+        },
+        GRADEUP_3203_06 = {
+          TextMapContent = "[毁灭灵感]大于#5点时，自身获得#6全属性穿透效果。"
         },
         GRADEUP_3301_01 = {
           TextMapContent = "释放[玛尔洁的可燃垃圾箱]移除[捡到宝了！]后，有#1的概率返还移除的[捡到宝了！]。"
@@ -15883,7 +16623,15 @@ local Data = {
         },
         Guide_Message_ModArchiveUI_11 = {
           TextMapContent = "点击<H>魔之楔图鉴</>"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Guide_Message_ModArchiveUI_11_Pad",
+    MaxKey = "HomePianoAcc_1008003",
+    Loader = function()
+      return {
         Guide_Message_ModArchiveUI_11_Pad = {
           TextMapContent = "按下选中<H>魔之楔图鉴</>"
         },
@@ -16035,15 +16783,7 @@ local Data = {
         },
         GuildBoss_TestDes_201 = {
           TextMapContent = "累计造成#1次暴击伤害。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "GuildBoss_TestDes_202",
-    MaxKey = "HomePianoAcc_101406",
-    Loader = function()
-      return {
+        },
         GuildBoss_TestDes_202 = {
           TextMapContent = "累计触发#1次属性额外效果。"
         },
@@ -16295,7 +17035,7 @@ local Data = {
           TextMapContent = "功能已在其他槽位外显"
         },
         HardBossEvent_Buff_1 = {
-          TextMapContent = "高危敌人每次战姿被击破后，弱点状态下受到的伤害提高#1，但战姿上限提高#2，造成伤害提高#3。"
+          TextMapContent = "高危敌人每次战姿被击破后，弱点状态下受到的伤害提高#1，但同时战姿上限提高#2，造成伤害提高#3。"
         },
         HardBossEvent_Buff_2 = {
           TextMapContent = "高危敌人受到的技能伤害提高#1，但受到伤害后防御力提高#2，该效果可叠加#3次，命中我方后伤害提高#4，该效果可叠加#5次。"
@@ -16471,7 +17211,15 @@ local Data = {
         },
         HomePianoAcc_1008003 = {
           TextMapContent = "银色和平广场蛋皎处购买获取"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "HomePianoAcc_1008004",
+    MaxKey = "HomePianoNAme_1004002",
+    Loader = function()
+      return {
         HomePianoAcc_1008004 = {
           TextMapContent = "银色和平广场蛋皎处购买获取"
         },
@@ -16633,15 +17381,7 @@ local Data = {
         },
         HomePianoAcc_101406 = {
           TextMapContent = "完成主线任务“嫌疑人的现身”后，在银色和平广场蛋皎处购买获取"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "HomePianoAcc_101407",
-    MaxKey = "HomePianoName_1010019",
-    Loader = function()
-      return {
+        },
         HomePianoAcc_101407 = {
           TextMapContent = "完成主线任务“嫌疑人的现身”后，在银色和平广场蛋皎处购买获取"
         },
@@ -16656,6 +17396,9 @@ local Data = {
         },
         HomePianoAcc_101411 = {
           TextMapContent = "完成主线任务“嫌疑人的现身”后，在银色和平广场蛋皎处购买获取"
+        },
+        HomePianoAcc_101501 = {
+          TextMapContent = "完成主线任务“失乐园”后，在银色和平广场蛋皎处购买获取"
         },
         HomePianoDes_1001001 = {
           TextMapContent = "历经暮色的浸洗，驶过无垠的黑夜，而后，一起去往明天。"
@@ -16996,6 +17739,42 @@ local Data = {
         HomePianoDes_101411 = {
           TextMapContent = "渡过雾海，前往下一个新生的彼岸。"
         },
+        HomePianoDes_101501 = {
+          TextMapContent = "当你看到这封书信时，我已踏上前路。"
+        },
+        HomePianoDes_101502 = {
+          TextMapContent = "小镇的每个人，都因本质而生。"
+        },
+        HomePianoDes_101503 = {
+          TextMapContent = "秘密藏于群山之间。"
+        },
+        HomePianoDes_101504 = {
+          TextMapContent = "探寻一座已经成为废墟的城镇。"
+        },
+        HomePianoDes_101505 = {
+          TextMapContent = "迷失于模糊的记忆残片。"
+        },
+        HomePianoDes_101506 = {
+          TextMapContent = "记忆的迷宫将我杀害。"
+        },
+        HomePianoDes_101507 = {
+          TextMapContent = "昔日的笑语欢歌，已沉眠于废墟之下。"
+        },
+        HomePianoDes_101508 = {
+          TextMapContent = "兔妈妈的慈爱，我们一日也不可忘却。"
+        },
+        HomePianoDes_101509 = {
+          TextMapContent = "钢铁的尸骸轰鸣着，宣告着乐园的末日。"
+        },
+        HomePianoDes_101510 = {
+          TextMapContent = "一切因恐惧而生的安宁，都将因恐惧终结。"
+        },
+        HomePianoDes_101511 = {
+          TextMapContent = "若昔日的罪已无可挽回，又为何要打开那扇门，唤我入内？"
+        },
+        HomePianoDes_101512 = {
+          TextMapContent = "她的乐园，在更早之前就不复存在了。"
+        },
         HomePianoNAme_1001001 = {
           TextMapContent = "Duet Night Abyss Main Theme 二重螺旋"
         },
@@ -17040,7 +17819,15 @@ local Data = {
         },
         HomePianoNAme_1004002 = {
           TextMapContent = "The Iron Cage 黑铁城塞"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "HomePianoNAme_1004003",
+    MaxKey = "InsideBuffName_2001",
+    Loader = function()
+      return {
         HomePianoNAme_1004003 = {
           TextMapContent = "Lullaby for a Voyager 旅人浅眠"
         },
@@ -17225,15 +18012,7 @@ local Data = {
         HomePianoName_1010018 = {
           TextMapContent = "机傀苏醒"
         },
-        HomePianoName_1010019 = {TextMapContent = "焚心"}
-      }
-    end
-  },
-  {
-    MinKey = "HomePianoName_1010020",
-    MaxKey = "MAINUIGUIDE_TITLE_DELIVERY",
-    Loader = function()
-      return {
+        HomePianoName_1010019 = {TextMapContent = "焚心"},
         HomePianoName_1010020 = {TextMapContent = "倾天"},
         HomePianoName_1011001 = {
           TextMapContent = "A Nightingale in Wonderland I 夜莺漫游奇境记 I"
@@ -17324,6 +18103,42 @@ local Data = {
         },
         HomePianoName_101411 = {
           TextMapContent = "Rebirth 涉过雾海"
+        },
+        HomePianoName_101501 = {
+          TextMapContent = "For Vergilius 致友人的书信"
+        },
+        HomePianoName_101502 = {
+          TextMapContent = "Arcana 本质之下"
+        },
+        HomePianoName_101503 = {
+          TextMapContent = "Deep Within the Mountains 群山深处"
+        },
+        HomePianoName_101504 = {
+          TextMapContent = "The Investigation 调查"
+        },
+        HomePianoName_101505 = {
+          TextMapContent = "The Lost Path 遗失前路"
+        },
+        HomePianoName_101506 = {
+          TextMapContent = "Endless Wanderings 无尽迷途"
+        },
+        HomePianoName_101507 = {
+          TextMapContent = "Where Laughter Lies in Ruins 废墟游乐场"
+        },
+        HomePianoName_101508 = {
+          TextMapContent = "Mother Bunny 殷红的白兔"
+        },
+        HomePianoName_101509 = {
+          TextMapContent = "Iron Bones 钢铁尸骸"
+        },
+        HomePianoName_101510 = {
+          TextMapContent = "The Shuddering Echo 战栗的回音"
+        },
+        HomePianoName_101511 = {
+          TextMapContent = "The Left Behind 被抛弃者"
+        },
+        HomePianoName_101512 = {
+          TextMapContent = "Paradise No More 乐园不再"
         },
         HomePiano_AlreadySet = {TextMapContent = "已设置"},
         HomePiano_GoBack = {TextMapContent = "返回"},
@@ -17548,7 +18363,15 @@ local Data = {
           TextMapContent = "<H>%s</>使用了<H>迷路</>，一阵晕头转向后，竟往起点跑去了。"
         },
         InsideBuffName_1001 = {TextMapContent = "匀速"},
-        InsideBuffName_2001 = {TextMapContent = "躺平"},
+        InsideBuffName_2001 = {TextMapContent = "躺平"}
+      }
+    end
+  },
+  {
+    MinKey = "InsideBuffName_2002",
+    MaxKey = "MAINUIGUIDE_TITLE_SeasonBagEquipment",
+    Loader = function()
+      return {
         InsideBuffName_2002 = {TextMapContent = "躺平"},
         InsideBuffName_3001 = {TextMapContent = "调息"},
         InsideBuffName_3002 = {TextMapContent = "冲刺"},
@@ -17580,6 +18403,15 @@ local Data = {
         },
         Join_Team = {
           TextMapContent = "是否确认获得角色 <H>%s</> ？"
+        },
+        Kajia_Observe_enterstation = {
+          TextMapContent = "房间入口的围栏"
+        },
+        Kajia_Observe_person = {
+          TextMapContent = "交谈中的二人"
+        },
+        Kajia_Observe_position = {
+          TextMapContent = "可偷听点"
         },
         Left = {TextMapContent = "Left"},
         LeftAlt = {TextMapContent = "L Alt"},
@@ -17725,15 +18557,7 @@ local Data = {
         MAINUIGUIDE_TITLE_DEDUCE = {TextMapContent = "推理"},
         MAINUIGUIDE_TITLE_DELIVERY = {
           TextMapContent = "快速移动"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MAINUIGUIDE_TITLE_DESTRUCTIBLE",
-    MaxKey = "MAIN_UI_MEMORY",
-    Loader = function()
-      return {
+        },
         MAINUIGUIDE_TITLE_DESTRUCTIBLE = {
           TextMapContent = "可破坏物"
         },
@@ -18042,6 +18866,29 @@ local Data = {
         MAINUIGUIDE_TITLE_Saiqi_2 = {
           TextMapContent = "腐草为萤"
         },
+        MAINUIGUIDE_TITLE_SeasonAbyss = {
+          TextMapContent = "螺旋迷境"
+        },
+        MAINUIGUIDE_TITLE_SeasonBagEquipment = {
+          TextMapContent = "赛季背包与装备"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MAINUIGUIDE_TITLE_SeasonBoss",
+    MaxKey = "MESSAGE_LOADING_203_PC",
+    Loader = function()
+      return {
+        MAINUIGUIDE_TITLE_SeasonBoss = {
+          TextMapContent = "梦魇迷境"
+        },
+        MAINUIGUIDE_TITLE_SeasonQuest = {
+          TextMapContent = "旅程任务"
+        },
+        MAINUIGUIDE_TITLE_SeasonTalent = {
+          TextMapContent = "升华天赋"
+        },
         MAINUIGUIDE_TITLE_ShanYe_1 = {TextMapContent = "方圆翼"},
         MAINUIGUIDE_TITLE_ShenJi_1 = {TextMapContent = "神机铳"},
         MAINUIGUIDE_TITLE_ShengMing_1 = {TextMapContent = "声名"},
@@ -18219,15 +19066,7 @@ local Data = {
         },
         MAIN_UI_MEMORY = {
           TextMapContent = "光影陈列室"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MAIN_UI_MENU",
-    MaxKey = "MESSAGE_LOADING_428",
-    Loader = function()
-      return {
+        },
         MAIN_UI_MENU = {TextMapContent = "菜单"},
         MAIN_UI_MODDUNGEON = {
           TextMapContent = "夜航手册"
@@ -18532,7 +19371,15 @@ local Data = {
         },
         MESSAGE_LOADING_203_PC = {
           TextMapContent = "华胥对于卡戎之民的称谓。\n与海伯利亚相反，华胥人认为卡戎是护佑国家的祥瑞种族。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_LOADING_204_PC",
+    MaxKey = "MESSAGE_TITLE_LOADING_210_PC",
+    Loader = function()
+      return {
         MESSAGE_LOADING_204_PC = {
           TextMapContent = "降临于华胥境域内的灾祸，以尘漠石海为中心向外辐射，主要波及区域为烟津渡地区。\n烛阴之灾的蔓延阻断了商路的通行，对民生造成了很大困扰。"
         },
@@ -18793,15 +19640,7 @@ local Data = {
         },
         MESSAGE_LOADING_428 = {
           TextMapContent = "附属于百花车站的锻铁厂，位于车站地下。几百名锻铁工在此辛勤劳作，制造火车零件和储存提供火车动力的月髓，维系着地上世界光鲜亮丽的一切。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_LOADING_429",
-    MaxKey = "MESSAGE_TITLE_LOADING_433",
-    Loader = function()
-      return {
+        },
         MESSAGE_LOADING_429 = {
           TextMapContent = "附属于百花车站的锻铁厂，位于车站地下。几百名锻铁工在此辛勤劳作，制造火车零件和储存提供火车动力的月髓，维系着地上世界光鲜亮丽的一切。"
         },
@@ -19086,7 +19925,15 @@ local Data = {
         MESSAGE_TITLE_LOADING_20_PC = {
           TextMapContent = "螺旋飞跃"
         },
-        MESSAGE_TITLE_LOADING_210_PC = {TextMapContent = "香"},
+        MESSAGE_TITLE_LOADING_210_PC = {TextMapContent = "香"}
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_TITLE_LOADING_211_PC",
+    MaxKey = "MOD_DESC_1811",
+    Loader = function()
+      return {
         MESSAGE_TITLE_LOADING_211_PC = {TextMapContent = "烛阴"},
         MESSAGE_TITLE_LOADING_212_PC = {TextMapContent = "应天尉"},
         MESSAGE_TITLE_LOADING_213_PC = {
@@ -19271,15 +20118,7 @@ local Data = {
         MESSAGE_TITLE_LOADING_432 = {TextMapContent = "？？？"},
         MESSAGE_TITLE_LOADING_433 = {
           TextMapContent = "科赛托斯省南部"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_TITLE_LOADING_434",
-    MaxKey = "MOD_NAME_1015",
-    Loader = function()
-      return {
+        },
         MESSAGE_TITLE_LOADING_434 = {
           TextMapContent = "水仙平原"
         },
@@ -19610,7 +20449,15 @@ local Data = {
         },
         MOD_DESC_1811 = {
           TextMapContent = "自身及协战同伴每装备1把突击枪，自身造成的伤害提高#1，最多提高#2。（作为协战同伴时无效）"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MOD_DESC_1812",
+    MaxKey = "MOD_NAME_1766",
+    Loader = function()
+      return {
         MOD_DESC_1812 = {
           TextMapContent = "自身及协战同伴每装备1把弓，自身造成的伤害提高#1，最多提高#2。（作为协战同伴时无效）"
         },
@@ -19861,15 +20708,7 @@ local Data = {
         },
         MOD_NAME_1015 = {
           TextMapContent = "羽翼·坚守"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_102001",
-    MaxKey = "MOD_NAME_3009",
-    Loader = function()
-      return {
+        },
         MOD_NAME_102001 = {
           TextMapContent = "多重贯通"
         },
@@ -20078,6 +20917,9 @@ local Data = {
         MOD_NAME_1738 = {
           TextMapContent = "涅槃·决断"
         },
+        MOD_NAME_1739 = {
+          TextMapContent = "炽灼·精炼"
+        },
         MOD_NAME_1741 = {
           TextMapContent = "炽灼·涅槃"
         },
@@ -20129,12 +20971,23 @@ local Data = {
           TextMapContent = "涅槃·决断"
         },
         MOD_NAME_1765 = {TextMapContent = "昂扬"},
-        MOD_NAME_1766 = {TextMapContent = "决断"},
+        MOD_NAME_1766 = {TextMapContent = "决断"}
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_1767",
+    MaxKey = "MOD_Type_Name_Cerberus02",
+    Loader = function()
+      return {
         MOD_NAME_1767 = {
           TextMapContent = "决断·精炼"
         },
         MOD_NAME_1768 = {
           TextMapContent = "炽灼·决断"
+        },
+        MOD_NAME_1769 = {
+          TextMapContent = "炽灼·攻势"
         },
         MOD_NAME_1801 = {
           TextMapContent = "锋芒单手剑"
@@ -20327,15 +21180,7 @@ local Data = {
         },
         MOD_NAME_3009 = {
           TextMapContent = "专注·威压"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_3010",
-    MaxKey = "Mail_Title_100003",
-    Loader = function()
-      return {
+        },
         MOD_NAME_3010 = {
           TextMapContent = "盛怒·聚焦"
         },
@@ -20578,7 +21423,15 @@ local Data = {
         MOD_Type_Name_Cerberus01 = {TextMapContent = "冥犬之"},
         MOD_Type_Name_Cerberus02 = {
           TextMapContent = "异化冥犬之"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MOD_Type_Name_Changeling01",
+    MaxKey = "Message_Guide_AutoChessShare_5",
+    Loader = function()
+      return {
         MOD_Type_Name_Changeling01 = {
           TextMapContent = "换生灵之"
         },
@@ -20787,6 +21640,9 @@ local Data = {
         Mail_Content_10090 = {
           TextMapContent = "亲爱的狩月人：\n  您在「狩月人之阶」活动中有未领取的排行榜奖励内容，现已通过本邮件发放，请注意查收。"
         },
+        Mail_Content_10091 = {
+          TextMapContent = "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励"
+        },
         Mail_Content_101001 = {
           TextMapContent = "亲爱的狩月人：\n  您在「{EventName}」活动中有未领取的奖励内容，现已通过本邮件发放，请注意查收。"
         },
@@ -20811,15 +21667,7 @@ local Data = {
         },
         Mail_Title_100003 = {
           TextMapContent = "测试邮件10003 标题"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mail_Title_100005",
-    MaxKey = "Message_Guide_Dispatch_02",
-    Loader = function()
-      return {
+        },
         Mail_Title_100005 = {
           TextMapContent = "活动奖励"
         },
@@ -20985,6 +21833,9 @@ local Data = {
         Mail_Title_10090 = {
           TextMapContent = "「狩月人之阶」排行榜奖励补发"
         },
+        Mail_Title_10091 = {
+          TextMapContent = "螺旋迷境排行奖励"
+        },
         Mail_Title_101001 = {
           TextMapContent = "「{EventName}」奖励补发"
         },
@@ -21134,7 +21985,15 @@ local Data = {
         },
         Message_Guide_AutoChessShare_5 = {
           TextMapContent = "编辑完成后可以分享码形式分享给其他玩家。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_AutoChess_1",
+    MaxKey = "Message_Guide_Hyper_2_Pad",
+    Loader = function()
+      return {
         Message_Guide_AutoChess_1 = {
           TextMapContent = "开始棋局前，让我们先了解一些基础信息"
         },
@@ -21407,15 +22266,7 @@ local Data = {
         },
         Message_Guide_Dispatch_02 = {
           TextMapContent = "点击此处查看派遣列表。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Dispatch_02_Pad",
-    MaxKey = "Message_Guide_OnlineArea_1",
-    Loader = function()
-      return {
+        },
         Message_Guide_Dispatch_02_Pad = {
           TextMapContent = "按下查看派遣列表。"
         },
@@ -21615,7 +22466,7 @@ local Data = {
           TextMapContent = "点击此处拉起鱼竿"
         },
         Message_Guide_Forge_1 = {
-          TextMapContent = "这里是铸造台。我们平时收集的材料，将在这里被铸造成各种武器和有用的道具！"
+          TextMapContent = "铸造台已解锁。我们平时收集的材料，将在这里被铸造成各种武器和有用的道具！"
         },
         Message_Guide_Forge_10 = {
           TextMapContent = "差不多就是这样啦，现在我们去找铁匠前辈做一份补给箱，见识一下前辈的手艺吧~"
@@ -21625,6 +22476,9 @@ local Data = {
         },
         Message_Guide_Forge_11_Pad = {
           TextMapContent = "持有<H>玩具气锤</>时，按下“加速铸造”即可缩短铸造时间。"
+        },
+        Message_Guide_Forge_12 = {
+          TextMapContent = "点击“铸造”"
         },
         Message_Guide_Forge_2 = {
           TextMapContent = "铸造前需要先获得设计稿，并收集齐铸造所需要的材料。"
@@ -21739,7 +22593,15 @@ local Data = {
         },
         Message_Guide_Hyper_2_Pad = {
           TextMapContent = "按下查看近战武器"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Hyper_3",
+    MaxKey = "Message_Guide_Rouge_7",
+    Loader = function()
+      return {
         Message_Guide_Hyper_3 = {
           TextMapContent = "点击筛选灾厄武器"
         },
@@ -22013,15 +22875,7 @@ local Data = {
         },
         Message_Guide_OnlineArea_1 = {
           TextMapContent = "部分区域为联机区域，在这里可以遇到来自不同时空的狩月人/梦中人。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_OnlineArea_2",
-    MaxKey = "MidTermGoal_Des_A1_20",
-    Loader = function()
-      return {
+        },
         Message_Guide_OnlineArea_2 = {
           TextMapContent = "进入这些区域时将会自动加入联机，离开这些区域时将会自动结束联机。"
         },
@@ -22345,7 +23199,15 @@ local Data = {
         },
         Message_Guide_Rouge_7 = {
           TextMapContent = "点击“坠入深渊”。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Rouge_7_Pad",
+    MaxKey = "ModArchive_Name_Char_1210",
+    Loader = function()
+      return {
         Message_Guide_Rouge_7_Pad = {
           TextMapContent = "按下选中“坠入深渊”。"
         },
@@ -22621,15 +23483,7 @@ local Data = {
         },
         MidTermGoal_Des_A1_20 = {
           TextMapContent = "累计消耗<highlight>15000</>枚深红凝珠"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MidTermGoal_Des_A1_3",
-    MaxKey = "ModArchive_Name_Range_3130",
-    Loader = function()
-      return {
+        },
         MidTermGoal_Des_A1_3 = {
           TextMapContent = "完成<Highlight>7</>次梦魇残声"
         },
@@ -22897,7 +23751,15 @@ local Data = {
         ModArchive_Name_Char_1200 = {
           TextMapContent = "人面狮 Ⅰ"
         },
-        ModArchive_Name_Char_1210 = {TextMapContent = "狮鹫 Ⅱ"},
+        ModArchive_Name_Char_1210 = {TextMapContent = "狮鹫 Ⅱ"}
+      }
+    end
+  },
+  {
+    MinKey = "ModArchive_Name_Char_1220",
+    MaxKey = "Mon_DesDetail_8505001",
+    Loader = function()
+      return {
         ModArchive_Name_Char_1220 = {TextMapContent = "狮鹫 Ⅲ"},
         ModArchive_Name_Char_1230 = {
           TextMapContent = "契约者 光"
@@ -23039,15 +23901,7 @@ local Data = {
         ModArchive_Name_Range_3120 = {TextMapContent = "邪龙 Ⅶ"},
         ModArchive_Name_Range_3121 = {TextMapContent = "邪龙 Ⅷ"},
         ModArchive_Name_Range_3122 = {TextMapContent = "邪龙 Ⅸ"},
-        ModArchive_Name_Range_3130 = {TextMapContent = "夜魔 Ⅶ"}
-      }
-    end
-  },
-  {
-    MinKey = "ModArchive_Name_Range_3140",
-    MaxKey = "Mon_Guide_Title_Strong_Blood",
-    Loader = function()
-      return {
+        ModArchive_Name_Range_3130 = {TextMapContent = "夜魔 Ⅶ"},
         ModArchive_Name_Range_3140 = {TextMapContent = "夜魔 Ⅷ"},
         ModArchive_Name_Range_3150 = {TextMapContent = "夜魔 Ⅸ"},
         ModArchive_Name_UMelee_4010 = {
@@ -23317,6 +24171,12 @@ local Data = {
         Mon_DesDetail_8005001 = {
           TextMapContent = "来自某人记忆深处的梦魇，外形仿若诗集。在艾利西安，描绘那场灾难的诗篇不被允许存在，在写下的瞬间便注定有朝一日要毁于烈火；但在梦中，它们长出了尖刺和利爪，为自己争得了放声表达的自由。"
         },
+        Mon_DesDetail_8006001 = {
+          TextMapContent = "来自某人记忆深处的梦魇，外形仿若圆号。时而明亮高昂如同战场上前进的骑士，时而温柔沉稳如同司祭为人们编织的美梦，它充满诗意的音色变化勾勒出一幅艾利西安的理想图景。"
+        },
+        Mon_DesDetail_8007001 = {
+          TextMapContent = "来自某人记忆深处的梦魇，外形仿若提琴。它悠扬的乐音曾流淌在修道院洁白的穹顶之下，为深陷噩梦的人们带来抚慰与安宁，如今却化作尖锐的梦魇，似是要戳穿那虚妄的幻想。"
+        },
         Mon_DesDetail_8500001 = {
           TextMapContent = "帝国第十三军团军团长，实力强大，目的未知，对贝蕾妮卡似乎有着很深的执念。"
         },
@@ -23331,7 +24191,15 @@ local Data = {
         },
         Mon_DesDetail_8505001 = {
           TextMapContent = "帝国皇家军事监狱典狱长，她的锁链将会惩戒罪恶，她的火焰将会坚守正义。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_DesDetail_8509001",
+    MaxKey = "Mon_Name_6003001",
+    Loader = function()
+      return {
         Mon_DesDetail_8509001 = {
           TextMapContent = "鲜红的帷幕之下，寒风奏响了雪国的哀歌。"
         },
@@ -23375,12 +24243,15 @@ local Data = {
           TextMapContent = "厚重的甲胄既是戒律的约束，也是信仰的彰显。神使的一言一行皆是信徒的典范，神使的所作所为皆是神明的恩典。"
         },
         Mon_DesDetail_8524001 = {
-          TextMapContent = "远期待包装"
+          TextMapContent = "梦境的戍卫，阻止着所有窥探梦境的入侵者。"
         },
         Mon_DesDetail_8525001 = {
-          TextMapContent = "远期待包装"
+          TextMapContent = "我将执起神明的权柄，为世人创造出一场永恒的美梦。"
         },
         Mon_DesDetail_8527001 = {
+          TextMapContent = "远期待包装"
+        },
+        Mon_DesDetail_8528001 = {
           TextMapContent = "远期待包装"
         },
         Mon_DesDetail_9001001 = {
@@ -23522,6 +24393,9 @@ local Data = {
         Mon_Guide_Strong_Burst_01 = {
           TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>爆破 号令者</>每隔一段时间以自身为中心引发爆炸，击飞周围的敌对目标。"
         },
+        Mon_Guide_Strong_Empower_01 = {
+          TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>征伐 号令者</>每隔一段时间为自身附加持续#1秒的[强化光环]，令范围内的友方单位获得[狂暴]：造成和受到伤害增加，移动和攻击速度提升。"
+        },
         Mon_Guide_Strong_Fade_01 = {
           TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>枯萎 号令者</>每隔一段时间从自身周围发射3条[枯萎射线]：持续10秒，且持续旋转，对命中的敌对目标造成伤害并削减目标神智。"
         },
@@ -23548,6 +24422,9 @@ local Data = {
         },
         Mon_Guide_Strong_Shield_01 = {
           TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>守护 号令者</>每隔一段时间在以自身为中心召唤[守护立场]：持续#1秒，阻挡所有命中立场的敌对子弹和飞行物。"
+        },
+        Mon_Guide_Strong_Shred_01 = {
+          TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>涡流 号令者</>每隔一段时间在敌对目标脚下生成[黑洞]：持续牵引范围内的目标，持续#1秒后爆炸，对范围内的敌对目标造成伤害和击飞效果，并使目标之后一段时间内受到伤害增加。"
         },
         Mon_Guide_Strong_Threefold_01 = {
           TextMapContent = "“号令者”是敌人中拥有<Highlight>号令者能力</>的强大个体。\n<Highlight>掠影 号令者</>进入战斗后召唤#1个[幻影]：受到的伤害提高，与召唤者的战斗技能相同。"
@@ -23605,17 +24482,12 @@ local Data = {
         },
         Mon_Guide_Title_Strong_Blood = {
           TextMapContent = "猩红 号令者"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Guide_Title_Strong_Burst",
-    MaxKey = "Mon_Name_6013023",
-    Loader = function()
-      return {
+        },
         Mon_Guide_Title_Strong_Burst = {
           TextMapContent = "爆破 号令者"
+        },
+        Mon_Guide_Title_Strong_Empower = {
+          TextMapContent = "征伐 号令者"
         },
         Mon_Guide_Title_Strong_Fade = {
           TextMapContent = "枯萎 号令者"
@@ -23643,6 +24515,9 @@ local Data = {
         },
         Mon_Guide_Title_Strong_Shield = {
           TextMapContent = "守护 号令者"
+        },
+        Mon_Guide_Title_Strong_Shred = {
+          TextMapContent = "涡流 号令者"
         },
         Mon_Guide_Title_Strong_Threefold = {
           TextMapContent = "掠影 号令者"
@@ -23846,6 +24721,9 @@ local Data = {
         Mon_Name_6001701 = {
           TextMapContent = "霹雳·舍身 疾冲秽兽"
         },
+        Mon_Name_6001702 = {
+          TextMapContent = "霹雳·凛霜 疾冲秽兽"
+        },
         Mon_Name_6002001 = {
           TextMapContent = "游击秽兽"
         },
@@ -23900,9 +24778,20 @@ local Data = {
         Mon_Name_6002701 = {
           TextMapContent = "复仇·残火 游击秽兽"
         },
+        Mon_Name_6002702 = {
+          TextMapContent = "霜狱·王权 游击秽兽"
+        },
         Mon_Name_6003001 = {
           TextMapContent = "飘浮秽兽"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_6003011",
+    MaxKey = "Mon_Name_7002301",
+    Loader = function()
+      return {
         Mon_Name_6003011 = {
           TextMapContent = "凛霜 飘浮秽兽"
         },
@@ -24205,15 +25094,7 @@ local Data = {
         },
         Mon_Name_6013023 = {
           TextMapContent = "浴血 飘浮秽兽Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_6013024",
-    MaxKey = "Mon_Name_7011021",
-    Loader = function()
-      return {
+        },
         Mon_Name_6013024 = {
           TextMapContent = "掠影 飘浮秽兽Ⅱ"
         },
@@ -24499,12 +25380,26 @@ local Data = {
         Mon_Name_7002024 = {
           TextMapContent = "掠影 劈斩列兵"
         },
+        Mon_Name_7002025 = {
+          TextMapContent = "征伐 劈斩列兵"
+        },
+        Mon_Name_7002026 = {
+          TextMapContent = "涡流 劈斩列兵"
+        },
         Mon_Name_7002201 = {
           TextMapContent = "霹雳·凛霜 劈斩列兵"
         },
         Mon_Name_7002301 = {
           TextMapContent = "舍身·枯萎·守护 劈斩列兵"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_7003001",
+    MaxKey = "Mon_Name_7019014",
+    Loader = function()
+      return {
         Mon_Name_7003001 = {
           TextMapContent = "远征列兵"
         },
@@ -24807,15 +25702,7 @@ local Data = {
         },
         Mon_Name_7011021 = {
           TextMapContent = "舍身 狙击列兵Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_7011022",
-    MaxKey = "Mon_Name_8513015",
-    Loader = function()
-      return {
+        },
         Mon_Name_7011022 = {
           TextMapContent = "转雷 狙击列兵Ⅱ"
         },
@@ -25087,6 +25974,9 @@ local Data = {
         Mon_Name_7018701 = {
           TextMapContent = "霹雳·复仇 钢拳铁卫"
         },
+        Mon_Name_7018702 = {
+          TextMapContent = "舍身·残火 钢拳铁卫"
+        },
         Mon_Name_7019001 = {
           TextMapContent = "红衫铁卫"
         },
@@ -25101,7 +25991,15 @@ local Data = {
         },
         Mon_Name_7019014 = {
           TextMapContent = "霹雳 红衫铁卫"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_7019015",
+    MaxKey = "Mon_Name_8522701",
+    Loader = function()
+      return {
         Mon_Name_7019015 = {
           TextMapContent = "猩红 红衫铁卫"
         },
@@ -25134,6 +26032,9 @@ local Data = {
         },
         Mon_Name_7019701 = {
           TextMapContent = "枯萎·凛霜 红衫铁卫"
+        },
+        Mon_Name_7019702 = {
+          TextMapContent = "转雷·霹雳 红衫铁卫"
         },
         Mon_Name_8001001 = {
           TextMapContent = "蒙恩的执事"
@@ -25243,6 +26144,9 @@ local Data = {
         Mon_Name_8002704 = {
           TextMapContent = "爆破·枯萎 蒙恩的先锋"
         },
+        Mon_Name_8002705 = {
+          TextMapContent = "爆破·复仇 蒙恩的先锋"
+        },
         Mon_Name_8003001 = {
           TextMapContent = "蒙恩的神甫"
         },
@@ -25303,11 +26207,116 @@ local Data = {
         Mon_Name_8003704 = {
           TextMapContent = "浴血·凛霜 蒙恩的神甫"
         },
+        Mon_Name_8003705 = {
+          TextMapContent = "舍身·凛霜 蒙恩的神甫"
+        },
         Mon_Name_8004001 = {
           TextMapContent = "梦徊烛台"
         },
+        Mon_Name_8004011 = {
+          TextMapContent = "凛霜 梦徊烛台"
+        },
+        Mon_Name_8004012 = {
+          TextMapContent = "爆破 梦徊烛台"
+        },
+        Mon_Name_8004013 = {
+          TextMapContent = "侵蚀 梦徊烛台"
+        },
+        Mon_Name_8004014 = {
+          TextMapContent = "霹雳 梦徊烛台"
+        },
+        Mon_Name_8004015 = {
+          TextMapContent = "猩红 梦徊烛台"
+        },
+        Mon_Name_8004016 = {
+          TextMapContent = "枯萎 梦徊烛台"
+        },
+        Mon_Name_8004017 = {
+          TextMapContent = "守护 梦徊烛台"
+        },
+        Mon_Name_8004018 = {
+          TextMapContent = "复仇 梦徊烛台"
+        },
+        Mon_Name_8004019 = {
+          TextMapContent = "霜狱 梦徊烛台"
+        },
+        Mon_Name_8004020 = {
+          TextMapContent = "残火 梦徊烛台"
+        },
+        Mon_Name_8004021 = {
+          TextMapContent = "舍身 梦徊烛台"
+        },
+        Mon_Name_8004022 = {
+          TextMapContent = "转雷 梦徊烛台"
+        },
+        Mon_Name_8004023 = {
+          TextMapContent = "浴血 梦徊烛台"
+        },
+        Mon_Name_8004024 = {
+          TextMapContent = "掠影 梦徊烛台"
+        },
+        Mon_Name_8004025 = {
+          TextMapContent = "征伐 梦徊烛台"
+        },
+        Mon_Name_8004026 = {
+          TextMapContent = "涡流 梦徊烛台"
+        },
         Mon_Name_8005001 = {
           TextMapContent = "梦徊诗集"
+        },
+        Mon_Name_8005011 = {
+          TextMapContent = "凛霜 梦徊诗集"
+        },
+        Mon_Name_8005012 = {
+          TextMapContent = "爆破 梦徊诗集"
+        },
+        Mon_Name_8005013 = {
+          TextMapContent = "侵蚀 梦徊诗集"
+        },
+        Mon_Name_8005014 = {
+          TextMapContent = "霹雳 梦徊诗集"
+        },
+        Mon_Name_8005015 = {
+          TextMapContent = "猩红 梦徊诗集"
+        },
+        Mon_Name_8005016 = {
+          TextMapContent = "枯萎 梦徊诗集"
+        },
+        Mon_Name_8005017 = {
+          TextMapContent = "守护 梦徊诗集"
+        },
+        Mon_Name_8005018 = {
+          TextMapContent = "复仇 梦徊诗集"
+        },
+        Mon_Name_8005019 = {
+          TextMapContent = "霜狱 梦徊诗集"
+        },
+        Mon_Name_8005020 = {
+          TextMapContent = "残火 梦徊诗集"
+        },
+        Mon_Name_8005021 = {
+          TextMapContent = "舍身 梦徊诗集"
+        },
+        Mon_Name_8005022 = {
+          TextMapContent = "转雷 梦徊诗集"
+        },
+        Mon_Name_8005023 = {
+          TextMapContent = "浴血 梦徊诗集"
+        },
+        Mon_Name_8005024 = {
+          TextMapContent = "掠影 梦徊诗集"
+        },
+        Mon_Name_8005025 = {
+          TextMapContent = "征伐 梦徊诗集"
+        },
+        Mon_Name_8005026 = {
+          TextMapContent = "涡流 梦徊诗集"
+        },
+        Mon_Name_8006001 = {
+          TextMapContent = "梦徊圆号"
+        },
+        Mon_Name_8007001 = {
+          TextMapContent = "梦徊提琴"
         },
         Mon_Name_8500001 = {TextMapContent = "西比尔"},
         Mon_Name_8501001 = {TextMapContent = "历战者"},
@@ -25397,15 +26406,7 @@ local Data = {
         },
         Mon_Name_8513015 = {
           TextMapContent = "猩红 蒙恩的苦修士"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_8513016",
-    MaxKey = "Mon_Name_9806001",
-    Loader = function()
-      return {
+        },
         Mon_Name_8513016 = {
           TextMapContent = "枯萎 蒙恩的苦修士"
         },
@@ -25435,6 +26436,9 @@ local Data = {
         },
         Mon_Name_8513701 = {
           TextMapContent = "转雷 蒙恩的苦修士"
+        },
+        Mon_Name_8513702 = {
+          TextMapContent = "王权 蒙恩的苦修士"
         },
         Mon_Name_8514001 = {
           TextMapContent = "蒙恩的审判官"
@@ -25483,6 +26487,9 @@ local Data = {
         },
         Mon_Name_8514701 = {
           TextMapContent = "霹雳 蒙恩的审判官"
+        },
+        Mon_Name_8514702 = {
+          TextMapContent = "凛霜 蒙恩的审判官"
         },
         Mon_Name_8515001 = {TextMapContent = "巨噬者"},
         Mon_Name_8515011 = {
@@ -25533,10 +26540,16 @@ local Data = {
         Mon_Name_8516701 = {
           TextMapContent = "转雷 帝皇怒号"
         },
+        Mon_Name_8516702 = {
+          TextMapContent = "守护 帝皇怒号"
+        },
         Mon_Name_8517001 = {TextMapContent = "煜明"},
         Mon_Name_8518001 = {TextMapContent = "巨阙"},
         Mon_Name_8518701 = {
           TextMapContent = "霹雳 巨阙"
+        },
+        Mon_Name_8518702 = {
+          TextMapContent = "残火 巨阙"
         },
         Mon_Name_8519001 = {
           TextMapContent = "极光号主炮"
@@ -25562,6 +26575,17 @@ local Data = {
         Mon_Name_8522001 = {TextMapContent = "蜕生者"},
         Mon_Name_8522701 = {
           TextMapContent = "凛霜 蜕生者"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_8522702",
+    MaxKey = "MoneyTree_NotOpen",
+    Loader = function()
+      return {
+        Mon_Name_8522702 = {
+          TextMapContent = "枯萎 蜕生者"
         },
         Mon_Name_8523001 = {
           TextMapContent = "蒙恩的圣骑士"
@@ -25569,14 +26593,18 @@ local Data = {
         Mon_Name_8523701 = {
           TextMapContent = "枯萎 蒙恩的圣骑士"
         },
+        Mon_Name_8523702 = {
+          TextMapContent = "复仇 蒙恩的圣骑士"
+        },
         Mon_Name_8524001 = {
-          TextMapContent = "恒梦咏叹调【远期待包装】"
+          TextMapContent = "恒梦咏叹调"
         },
-        Mon_Name_8525001 = {
-          TextMapContent = "伊黛【远期待包装】"
-        },
+        Mon_Name_8525001 = {TextMapContent = "伊黛"},
         Mon_Name_8527001 = {
           TextMapContent = "深渊之心【远期待包装】"
+        },
+        Mon_Name_8528001 = {
+          TextMapContent = "恒常者【远期待包装】"
         },
         Mon_Name_9001001 = {
           TextMapContent = "野蜂利刃"
@@ -25635,6 +26663,9 @@ local Data = {
         Mon_Name_9001702 = {
           TextMapContent = "舍身·爆破 野蜂利刃"
         },
+        Mon_Name_9001703 = {
+          TextMapContent = "凛霜·王权 野蜂利刃"
+        },
         Mon_Name_9002001 = {
           TextMapContent = "野蜂暗箭"
         },
@@ -25691,6 +26722,9 @@ local Data = {
         },
         Mon_Name_9002702 = {
           TextMapContent = "霹雳·凛霜 野蜂暗箭"
+        },
+        Mon_Name_9002703 = {
+          TextMapContent = "守护·蚀甲 野蜂暗箭"
         },
         Mon_Name_9003001 = {
           TextMapContent = "“玩具家”"
@@ -25971,15 +27005,7 @@ local Data = {
         Mon_Name_9803001 = {TextMapContent = "银背鼠"},
         Mon_Name_9804001 = {TextMapContent = "啾啾莺"},
         Mon_Name_9805001 = {TextMapContent = "蓑翁鹭"},
-        Mon_Name_9806001 = {TextMapContent = "翠屏雀"}
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_9807001",
-    MaxKey = "Name_200215",
-    Loader = function()
-      return {
+        Mon_Name_9806001 = {TextMapContent = "翠屏雀"},
         Mon_Name_9807001 = {TextMapContent = "珍猪"},
         Mon_Name_9808001 = {TextMapContent = "赤狐"},
         Mon_Name_9809001 = {TextMapContent = "云鬃鹿"},
@@ -26113,7 +27139,15 @@ local Data = {
         },
         MoneyTree_NotOpen = {
           TextMapContent = "活动已结束"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MoneyTree_SingleDouble",
+    MaxKey = "Name_200407",
+    Loader = function()
+      return {
         MoneyTree_SingleDouble = {
           TextMapContent = "单次翻5倍"
         },
@@ -26247,6 +27281,7 @@ local Data = {
         MusicScoreName_1014 = {
           TextMapContent = "群花与汽笛的咏叹"
         },
+        MusicScoreName_1015 = {TextMapContent = "失乐园"},
         Name_100101 = {
           TextMapContent = "逃离净界岛"
         },
@@ -26456,6 +27491,9 @@ local Data = {
         Name_120706 = {
           TextMapContent = "行于破晓"
         },
+        Name_120801 = {
+          TextMapContent = "汽笛为谁而鸣"
+        },
         Name_1301 = {
           TextMapContent = "深渊第一部【待包装】"
         },
@@ -26521,15 +27559,7 @@ local Data = {
         },
         Name_200215 = {
           TextMapContent = "末等厨师"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Name_200216",
-    MaxKey = "PET_406_SKILL",
-    Loader = function()
-      return {
+        },
         Name_200216 = {
           TextMapContent = "帝国三兄弟"
         },
@@ -26671,7 +27701,15 @@ local Data = {
         },
         Name_200407 = {
           TextMapContent = "方形罪证"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Name_200408",
+    MaxKey = "PROLOGUE_SELECTGUN_TIP_3",
+    Loader = function()
+      return {
         Name_200408 = {
           TextMapContent = "法厄同的坠落"
         },
@@ -27079,15 +28117,7 @@ local Data = {
         },
         PET_406_SKILL = {
           TextMapContent = "对周围的敌人造成主角色攻击#1的光属性伤害，并附加造成的伤害降低#2的效果，持续#3秒。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PET_407_PASSIVE",
-    MaxKey = "Pack_Name_16_Gacha8",
-    Loader = function()
-      return {
+        },
         PET_407_PASSIVE = {
           TextMapContent = "拾取范围+#3米，击倒敌人获得的经验+#2，并有#1的概率获得额外掉落。"
         },
@@ -27229,7 +28259,15 @@ local Data = {
         PROLOGUE_SELECTGUN_TIP_2 = {TextMapContent = "点击"},
         PROLOGUE_SELECTGUN_TIP_3 = {
           TextMapContent = "选择一把武器"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PROLOGUE_SELECTGUN_TIP_4",
+    MaxKey = "Pack_Name_CharPiece_111",
+    Loader = function()
+      return {
         PROLOGUE_SELECTGUN_TIP_4 = {TextMapContent = "选择"},
         Pack_Des_Char_1101 = {
           TextMapContent = "获得角色：贝蕾妮卡"
@@ -27281,6 +28319,9 @@ local Data = {
         },
         Pack_Des_MainChar_General_5 = {
           TextMapContent = "可获得狩月人的不羁主题形象。"
+        },
+        Pack_Des_MainChar_General_6 = {
+          TextMapContent = "可获得苍白死神的星芒主题形象。"
         },
         Pack_Des_Mod_01 = {
           TextMapContent = "获取白色品质的魔之楔"
@@ -27413,6 +28454,15 @@ local Data = {
         },
         Pack_Desc_PopupPack1 = {
           TextMapContent = "已在【夜色与雪色】寻觅60次"
+        },
+        Pack_Desc_PopupPack10 = {
+          TextMapContent = "已在【诡笑惊魂夜】寻觅60次"
+        },
+        Pack_Desc_PopupPack11 = {
+          TextMapContent = "已在【诡笑惊魂夜】寻觅120次"
+        },
+        Pack_Desc_PopupPack12 = {
+          TextMapContent = "已在【诡笑惊魂夜】寻觅180次"
         },
         Pack_Desc_PopupPack2 = {
           TextMapContent = "已在【夜色与雪色】寻觅120次"
@@ -27683,15 +28733,7 @@ local Data = {
         },
         Pack_Name_16_Gacha8 = {
           TextMapContent = "白兔万华礼箱·三"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Name_16_Gacha9",
-    MaxKey = "Pack_Name_Weapon_Track",
-    Loader = function()
-      return {
+        },
         Pack_Name_16_Gacha9 = {
           TextMapContent = "白兔万华周礼箱"
         },
@@ -27737,6 +28779,57 @@ local Data = {
         Pack_Name_17_Weekly_01 = {
           TextMapContent = "灯火万华周礼箱"
         },
+        Pack_Name_18_CharPiece_01 = {
+          TextMapContent = "思绪礼箱·卡嘉"
+        },
+        Pack_Name_18_Cosmetic_01 = {
+          TextMapContent = "自选形象礼箱·星芒·二"
+        },
+        Pack_Name_18_Pack_01 = {
+          TextMapContent = "汽笛万华装饰礼箱·一"
+        },
+        Pack_Name_18_Pack_02 = {
+          TextMapContent = "汽笛万华装饰礼箱·二"
+        },
+        Pack_Name_18_Pack_03 = {
+          TextMapContent = "汽笛万华补给礼箱·一"
+        },
+        Pack_Name_18_Pack_04 = {
+          TextMapContent = "汽笛万华补给礼箱·二"
+        },
+        Pack_Name_18_Pack_05 = {
+          TextMapContent = "汽笛万华补给礼箱·三"
+        },
+        Pack_Name_18_Pack_06 = {
+          TextMapContent = "汽笛万华礼箱·一"
+        },
+        Pack_Name_18_Pack_07 = {
+          TextMapContent = "汽笛万华礼箱·二"
+        },
+        Pack_Name_18_Pack_08 = {
+          TextMapContent = "汽笛万华礼箱·三"
+        },
+        Pack_Name_18_PopUp_01 = {
+          TextMapContent = "汽笛万华支援礼箱·一"
+        },
+        Pack_Name_18_PopUp_02 = {
+          TextMapContent = "汽笛万华支援礼箱·二"
+        },
+        Pack_Name_18_PopUp_03 = {
+          TextMapContent = "汽笛万华支援礼箱·三"
+        },
+        Pack_Name_18_Weekly_01 = {
+          TextMapContent = "汽笛万华周礼箱"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox1 = {
+          TextMapContent = "汽笛万华支援礼箱·一"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox2 = {
+          TextMapContent = "汽笛万华支援礼箱·二"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox3 = {
+          TextMapContent = "汽笛万华支援礼箱·三"
+        },
         Pack_Name_Battle_Dispatch_1 = {
           TextMapContent = "战斗奖励包Lv.1"
         },
@@ -27772,7 +28865,15 @@ local Data = {
         },
         Pack_Name_CharPiece_111 = {
           TextMapContent = "思绪礼箱·扶疏"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_CharPiece_112",
+    MaxKey = "PaotaiGame_PropDes_7",
+    Loader = function()
+      return {
         Pack_Name_CharPiece_112 = {
           TextMapContent = "思绪礼箱·刻舟"
         },
@@ -27973,6 +29074,12 @@ local Data = {
         },
         Pack_Name_MainChar_General_1 = {
           TextMapContent = "狩月人形象礼箱·星芒"
+        },
+        Pack_Name_MainChar_General_181 = {
+          TextMapContent = "狩月人形象礼箱·星芒"
+        },
+        Pack_Name_MainChar_General_182 = {
+          TextMapContent = "苍白死神形象礼箱·星芒"
         },
         Pack_Name_MainChar_General_2 = {
           TextMapContent = "狩月人形象礼箱·墨玉"
@@ -28291,15 +29398,7 @@ local Data = {
         },
         Pack_Name_Weapon_Track = {
           TextMapContent = "武器移转礼箱"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Prob_IronTicket_1001",
-    MaxKey = "PartyReward_Name_310101",
-    Loader = function()
-      return {
+        },
         Pack_Prob_IronTicket_1001 = {
           TextMapContent = "概率掉落深境罗盘·探险"
         },
@@ -28368,7 +29467,15 @@ local Data = {
         },
         PaotaiGame_PropDes_7 = {
           TextMapContent = "获得冻结弹（冻结弹：击败敌人后，有概率冻结所有敌人）"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PaotaiGame_PropLock_1",
+    MaxKey = "PartyReward_Name_330102",
+    Loader = function()
+      return {
         PaotaiGame_PropLock_1 = {
           TextMapContent = "完成关卡<highlight>轰鸣演练Ⅰ</>后解锁"
         },
@@ -28883,15 +29990,7 @@ local Data = {
         PartyReward_Name_240104 = {TextMapContent = "怀梦草"},
         PartyReward_Name_310101 = {
           TextMapContent = "饮品·辛辣问候"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyReward_Name_310102",
-    MaxKey = "PartyTopic_Name_240101",
-    Loader = function()
-      return {
+        },
         PartyReward_Name_310102 = {
           TextMapContent = "饮品·摇晃契约"
         },
@@ -28966,7 +30065,15 @@ local Data = {
         },
         PartyReward_Name_330102 = {
           TextMapContent = "音乐家的乐谱"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyReward_Name_330103",
+    MaxKey = "PartyTopic_Name_320301",
+    Loader = function()
+      return {
         PartyReward_Name_330103 = {
           TextMapContent = "锅子头盔"
         },
@@ -29465,15 +30572,7 @@ local Data = {
         PartyTopic_Name_230104 = {
           TextMapContent = "塔比瑟的第六号腕足"
         },
-        PartyTopic_Name_240101 = {TextMapContent = "不眠症"}
-      }
-    end
-  },
-  {
-    MinKey = "PartyTopic_Name_240102",
-    MaxKey = "Pet_Name_4132",
-    Loader = function()
-      return {
+        PartyTopic_Name_240101 = {TextMapContent = "不眠症"},
         PartyTopic_Name_240102 = {TextMapContent = "惊梦"},
         PartyTopic_Name_240103 = {TextMapContent = "旧日影"},
         PartyTopic_Name_240104 = {TextMapContent = "归宁"},
@@ -29534,7 +30633,15 @@ local Data = {
         PartyTopic_Name_320203 = {
           TextMapContent = "无心的投资"
         },
-        PartyTopic_Name_320301 = {TextMapContent = "见面礼"},
+        PartyTopic_Name_320301 = {TextMapContent = "见面礼"}
+      }
+    end
+  },
+  {
+    MinKey = "PartyTopic_Name_320302",
+    MaxKey = "Pet_Name_426",
+    Loader = function()
+      return {
         PartyTopic_Name_320302 = {TextMapContent = "善良人"},
         PartyTopic_Name_320303 = {
           TextMapContent = "花与炸弹"
@@ -30015,15 +31122,7 @@ local Data = {
         },
         Pet_Name_4132 = {
           TextMapContent = "锐意摇摇火尾"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pet_Name_4133",
-    MaxKey = "Positioning_Name_HP",
-    Loader = function()
-      return {
+        },
         Pet_Name_4133 = {
           TextMapContent = "闪亮摇摇火尾"
         },
@@ -30094,7 +31193,15 @@ local Data = {
         },
         Pet_Name_426 = {
           TextMapContent = "欧泊艾尔芙"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pet_Name_4261",
+    MaxKey = "QuestDesc_10020105",
+    Loader = function()
+      return {
         Pet_Name_4261 = {
           TextMapContent = "欧泊艾尔芙"
         },
@@ -30274,6 +31381,9 @@ local Data = {
         },
         PhantomTalk_3202_Chest = {
           TextMapContent = "幸运也是积攒财富的手段，收下这些东西吧。"
+        },
+        PhantomTalk_3203_Chest = {
+          TextMapContent = "有宝箱？嘻嘻，那我就不客气了～"
         },
         PhantomTalk_3301_Chest = {
           TextMapContent = "我闻到了宝物的气息，今天也是大丰收！"
@@ -30601,15 +31711,7 @@ local Data = {
         Positioning_Name_ES = {TextMapContent = "护盾"},
         Positioning_Name_HP = {
           TextMapContent = "最大生命"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Positioning_Name_Heal",
-    MaxKey = "QuestDesc_1003plus04",
-    Loader = function()
-      return {
+        },
         Positioning_Name_Heal = {TextMapContent = "治疗"},
         Positioning_Name_MaxSP = {
           TextMapContent = "最大神智"
@@ -30673,7 +31775,15 @@ local Data = {
         },
         QuestDesc_10020105 = {
           TextMapContent = "尽管遇到了盘查通行证的卫兵，但在卡米拉女士的掩护和斡旋下，你最终成功进入冰湖城。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestDesc_10020106",
+    MaxKey = "QuestDesc_1003plus27",
+    Loader = function()
+      return {
         QuestDesc_10020106 = {
           TextMapContent = "卡米拉女士建议你前往“修普诺斯之家”投宿。\n虽然那里似乎有一些恐怖传说，但你还是决定去一探究竟……"
         },
@@ -31201,15 +32311,7 @@ local Data = {
         },
         QuestDesc_1003plus04 = {
           TextMapContent = "沟通之后，你决定与黎瑟共同调查卡戎狩猎一案。接下来要做的，便是在案发现场找寻与凶手有关的线索，从而确定下一步调查的方向。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestDesc_1003plus05",
-    MaxKey = "QuestName_100302sp201",
-    Loader = function()
-      return {
+        },
         QuestDesc_1003plus05 = {
           TextMapContent = "你带着众人来到了盖雷亚剧院，首先映入眼帘的是一幅幅硕大的海报，从这些海报上的信息也许能捕捉到一些剧院近期活动的走向，过去看看吧。"
         },
@@ -31281,7 +32383,15 @@ local Data = {
         },
         QuestDesc_1003plus27 = {
           TextMapContent = "让演出开始吧，让一切结束吧。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestDesc_1003plus28",
+    MaxKey = "QuestName_10030502",
+    Loader = function()
+      return {
         QuestDesc_1003plus28 = {
           TextMapContent = "排出废水的动静引来了大批秽兽，击退它们吧。"
         },
@@ -31803,15 +32913,7 @@ local Data = {
         },
         QuestName_100302sp201 = {
           TextMapContent = "救出市民"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestName_100302sp202",
-    MaxKey = "READ_DESC_2000097",
-    Loader = function()
-      return {
+        },
         QuestName_100302sp202 = {
           TextMapContent = "恢复控制台运转"
         },
@@ -31883,7 +32985,15 @@ local Data = {
         },
         QuestName_10030502 = {
           TextMapContent = "击败敌人"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestName_10030503",
+    MaxKey = "READ_DESC_2000122",
+    Loader = function()
+      return {
         QuestName_10030503 = {
           TextMapContent = "前往试验场，击败敌人"
         },
@@ -32411,15 +33521,7 @@ local Data = {
         },
         READ_DESC_2000097 = {
           TextMapContent = "遗留在格雷姆矿场深处的笔记，沾满暗红的污渍。从字迹看，与前面捡到的笔记为同一人所写。后半部分文字极为凌乱，似是在极度匆忙中写下。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_DESC_2000098",
-    MaxKey = "READ_NAME_20620",
-    Loader = function()
-      return {
+        },
         READ_DESC_2000098 = {
           TextMapContent = "一张手写的字条，字迹苍劲有力，透出长辈的威严。"
         },
@@ -32491,7 +33593,15 @@ local Data = {
         },
         READ_DESC_2000122 = {
           TextMapContent = "以艾森巴恩为主角的行为报告书，写有清晰的时间、地点和人物。以冷静理智的口吻，事无巨细地记录了艾森巴恩的行动轨迹、日程内容。\n仿佛笔者已经化身为对方身后的幽灵，对他的一切了若指掌。\n气质太过冷淡锐利，不带有任何主观判断，与汽笛沙龙整体的热烈氛围截然相反，透露着一丝奇怪的可疑。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_DESC_2000123",
+    MaxKey = "READ_NAME_20664",
+    Loader = function()
+      return {
         READ_DESC_2000123 = {
           TextMapContent = "质地柔软的账簿本，但没有一页记录寻常开支与收入，而是作为汽笛沙龙成员主要的置换与交易渠道存在。\n极端崇拜艾森巴恩的成员将它看得比自己的命还重要，认为它是一本高贵而不容进犯的“神圣记录”。"
         },
@@ -32542,6 +33652,12 @@ local Data = {
         },
         READ_DESC_2000139 = {
           TextMapContent = "军团士兵交给维吉尔的镇民审讯报告，此为珍妮·布朗特的口供。"
+        },
+        READ_DESC_2000140 = {
+          TextMapContent = "《九神颂歌·节选》描述，【待包装】"
+        },
+        READ_DESC_2000141 = {
+          TextMapContent = "《筑梦仪式通论·第一章》描述，【待包装】"
         },
         READ_DESC_20600 = {
           TextMapContent = "偶然寻得并收集的神秘纸张。其中有些是精致的兽皮卷轴，有些是油墨气息尚存的印刷品，还有些似乎只是匆忙间从笔记本上撕下的残页。只是，无论其上的字迹是工整还是凌乱、记述的内容是清晰还是模糊，这些纸张之间都有一个明显的共同点——它们都各自指向了一份“宝藏”的所在。"
@@ -32971,6 +34087,12 @@ local Data = {
         READ_NAME_2000139 = {
           TextMapContent = "珍妮·布朗特的口供"
         },
+        READ_NAME_2000140 = {
+          TextMapContent = "《九神颂歌·节选》"
+        },
+        READ_NAME_2000141 = {
+          TextMapContent = "《筑梦仪式通论·第一章》"
+        },
         READ_NAME_20602 = {
           TextMapContent = "净界岛·其一"
         },
@@ -33015,15 +34137,7 @@ local Data = {
         },
         READ_NAME_20620 = {
           TextMapContent = "龙莎要塞·其一"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_NAME_20621",
-    MaxKey = "READ_TEXT_20663",
-    Loader = function()
-      return {
+        },
         READ_NAME_20621 = {
           TextMapContent = "龙莎要塞·其二"
         },
@@ -33083,7 +34197,15 @@ local Data = {
         },
         READ_NAME_20664 = {
           TextMapContent = "阿尔卡诺镇·其五"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_NAME_JailInves01",
+    MaxKey = "RESOURCE_DESC_10010",
+    Loader = function()
+      return {
         READ_NAME_JailInves01 = {
           TextMapContent = "典狱长的笔录·之一"
         },
@@ -33516,6 +34638,12 @@ local Data = {
         READ_TEXT_2000139 = {
           TextMapContent = "我叫珍妮·布朗特，只是个住在丹流城的普通市民而已。如果一定要说有什么特别的，就是年轻时胆子大，又特别好面子吧。\n两年前，我在咖啡店喝茶时，听到有人在绘声绘色地聊一些阿尔卡诺山的传说，就忍不住笑话他们，这种骗小孩的都市传说也能被吓到。\n结果他们非要跟我打赌说那些传闻都是真的。我自然是不信的，就接下了他们的赌约，亲自来阿尔卡诺山旅行一趟。\n结果就是长官们看到的这样……我一来，就被兔妈妈困在这里两年。唉……都这么大岁数了，当时我非争那一口气做什么……唉……\n\n（受害者与我们分享了一些关于阿尔卡诺山的传闻，无过多有效信息。）"
         },
+        READ_TEXT_2000140 = {
+          TextMapContent = "金色树根拥抱泥土，塞库勒姆写下永恒篇章，\n生命自枝头萌发，原初神守望万物初光。\n\n红火照亮未至之路，艾伊基斯宣读未来宣言，\n在时间尽头守望，未来神把明天叩见。\n\n幽蓝夜幕星海旋转，米笛奥伦书写苍穹之律，\n为自然与哲学传道，星空神立法于深空。\n\n青碧之水洗涤痛楚，普涅玛送别死之阴影，\n抚慰与疗愈之水流淌，健康神守人间安宁。\n\n白日高悬尘世之上，阿狄图姆引领道德信仰，\n光明照彻心灵幽谷，光明神让迷途者看见方向。\n\n橙黄之影穿过街巷，德拉克玛指定繁荣尺度，\n商业在城镇灯下流转，财帛神让市井灯火富足。\n\n绿风翻开万物书页，逻各斯书写灵感火种，\n文艺与创作随风生长，灵知神让心声化作歌咏。\n\n紫雷淬炼钢铁巨锤，狄欧普拉铸造机械之骨，\n匠人锤声如阵阵雷鸣，工匠神让齿轮与星辰同歌。\n\n银月高悬俯瞰人间，芙萨纺织命运丝线，\n<H>最后的显圣者守望众生，命运神让生命不陷迷蒙。</>\n\n九神啊，愿你们的名被万亿年传唱，\n愿我等在尘世永不迷失方向。"
+        },
+        READ_TEXT_2000141 = {
+          TextMapContent = "筑梦仪式，乃艾利西安织梦者经由命运之神芙萨的准许，以音律或歌声为媒介，进入梦境领域、施行梦境魔法的根本仪式。\n修习者须知：音律与歌声并非单纯伴奏，而是织梦者意志与魔力进入梦境的引线；仪式之成败，取决于织梦者对音律的掌控、对梦境的感应，以及其自身灵魂的稳定。\n\n依织梦者能力之深浅，筑梦仪式分为三阶。\n\n初阶筑梦仪式：梦之观测。\n初阶仪式可使织梦者进入他人梦境，观测他人之梦。此阶以“入梦而不扰梦”为要\n义，修习者只可观看梦境之景象与流转，不得干预梦中人事。学徒应先习稳定自\n身音律，使入梦后不致迷失于他人梦象。\n\n中阶筑梦仪式：梦之编织。\n中阶仪式可使织梦者为他人编织梦境，改变他人之梦。至此阶，织梦者已能以音\n律引导梦象、重塑梦境结构，但仍须谨守梦境伦理与仪式界限。<H>通晓中阶筑\n梦仪式者，即具备成为特殊司祭——“司音”的资格。</>司音不仅为织梦者之阶\n位，亦为聆听、引导与守护梦境之职分。\n\n高阶筑梦仪式：共梦与神谕。\n高阶仪式可使织梦者为多人同时编织同一场梦，使所有参与者的灵魂在同一场梦\n中彼此连接，聆听神明的教海与谕示。此阶仪式对织梦者的音律魔力与灵魂承\n载力要求极高，唯有极少数织梦者可以主持。修习者不可擅自尝试；凡涉高阶仪\n式，须经严格甄别与监护。\n\n综上，筑梦仪式由观测而入编织，由编织而达共梦，三阶递进，各有权限。学徒\n当依阶修习，不可越阶施仪。"
+        },
         READ_TEXT_20602 = {
           TextMapContent = "1月1日\n今天▇▇▇▇给了我一些月石碎片，说这是“零花钱”。她说皇都的孩子们在成年之前都可以定期从长辈那里拿到“零花钱”，用来买自己想要的食物、玩具之类。\n遗迹里没有商店，她说我可以先攒着，等什么时候有了想要的东西或者想做的事时，可以用一定数量的“零花钱”作为交换，让她来帮忙实现。\n可是我没有什么想要的东西……\n\n1月2日\n我想到了，我可以给{nickname}送个“生日礼物”……就送书上说的，皇都的孩子在过生日时会吃的“蛋糕”好了！那好像是很珍贵的东西，不过，只要我多攒一些“零花钱”，拜托▇▇▇▇的话，她一定有办法变出来的。\n我在厨房里找到了一个旧瓦罐，正好可以用来存放“零花钱”。\n\n1月16日\n今天玩捉迷藏的时候，{nickname}发现了我的瓦罐，差点就打开看了……我得找一个更安全的地方藏它。\n明天溜进▇▇▇▇的炼金房看看好了。那个房间里有很多厉害的装置，▇▇▇▇是不会让{nickname}进去玩的。\n\n1月17日\n我把存钱罐藏在<H>炼金房的瀑布旁边</>了，这样{nickname}和▇▇▇▇就都不会发现啦。\n\n……\n\n▇▇月▇▇日\n很快就要到{nickname}的生日了，我已经攒了满满一箱的“零花钱”，应该足够换“蛋糕”了。不过，最近▇▇▇▇好像在担心什么事情，经常很晚才睡觉……也许，还是等明年再拜托她吧。\n到那时我就可以许愿要一个更大的蛋糕，我们三个人都可以吃得饱饱的。"
         },
@@ -33617,15 +34745,7 @@ local Data = {
         },
         READ_TEXT_20663 = {
           TextMapContent = "迫降失败了。我的半个身体失去了知觉，我想我应该撑不到救援来临了。<H>飞艇</>里还剩下一些物资，我的战友啊，请把这些物资拿走吧，愿你作战顺利。如果可以，请你去飞艇的后舱中，找到一张金色长发女孩的照片，把它放在我的胸口与我合葬吧……这是我唯一的念想。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_TEXT_20664",
-    MaxKey = "RESOURCE_DESC_12100",
-    Loader = function()
-      return {
+        },
         READ_TEXT_20664 = {
           TextMapContent = "亲爱的罗洁丽拉：\n我快到阿尔卡诺镇了。如之前所说的，我会把这里的取材经历记录下来，寄信给你。听说这个地方民俗很特别，对于我这种奇幻小说家来说，简直是最好的取材之地！\n你也知道，我最近灵感枯竭，为此很是苦恼。相信实地走一走，会给我很多不一样的想法。\n我都想好了，就写一个姑娘，意外获得了一双能许愿的红舞鞋。然而实际上，每一个愿望的实现都伴随着代价，当她再也不愿承受代价想要丢掉舞鞋时，她的脚已经和舞鞋长在了一起……\n你觉得这个带一点恐怖元素的故事怎么样？我已经写了十几张手稿了，果然新的环境，能让人灵感迸发。等我这次采风回来，把这些手稿整理完，再去出版社投递一次。\n……\n镇民们热情好客，并不似传言中恐怖。我就知道，那些都市传说大多是以讹传讹，完全无需担心。只是有点遗憾，这样就不能给我的恐怖故事积攒灵感了。\n喝多了酒，这会儿晕晕的……咦，我的行李放哪儿了来着？哦，<H>屋角的廊柱旁</>，我看到了。\n还是好晕……我该好好睡上一觉了。\n……\n……\n这是……我写的信吗？\n罗洁丽拉是谁……？\n我……又是谁……\n\n（后面的部分被烧毁了，碳化的边缘参差不齐。）"
         },
@@ -33679,7 +34799,15 @@ local Data = {
         },
         RESOURCE_DESC_10010 = {
           TextMapContent = "高吸水性树脂，又称保水剂。广泛用于农业、林业、园艺、建筑材料等领域，尽管多年前卢卡人就已经用类似的方法保存鱼类，但正式的研究以及商业化量产都是在帝国完成。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_10011",
+    MaxKey = "RESOURCE_DESC_12117",
+    Loader = function()
+      return {
         RESOURCE_DESC_10011 = {
           TextMapContent = "出自海伯利亚帝国，一种体积较小的净水装置，帝国远征军制式装备，用于在行军时净化水源，保障士兵的健康。"
         },
@@ -33883,6 +35011,9 @@ local Data = {
         },
         RESOURCE_DESC_110076 = {
           TextMapContent = "使用后可从雷之晶块，火之晶块，光之晶块，水之晶块，暗之晶块中自选一种材料。"
+        },
+        RESOURCE_DESC_110079 = {
+          TextMapContent = "使用后可从风之晶块，雷之晶块，火之晶块，光之晶块，水之晶块，暗之晶块中自选一种材料。"
         },
         RESOURCE_DESC_11008 = {
           TextMapContent = "严格按照图纸打造的中级武器部件。充分贯彻了使用者的意志，而唯有强大，才有资格在战场上彰显这份独一无二的个性。"
@@ -34225,15 +35356,7 @@ local Data = {
         },
         RESOURCE_DESC_12100 = {
           TextMapContent = "严格按照图纸打造的圣裁日部件。一旦扣下扳机，子弹就不会回头——就如同人下定决心的那一瞬。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_12101",
-    MaxKey = "RESOURCE_DESC_3004",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_12101 = {
           TextMapContent = "严格按照图纸打造的圣裁日部件。由钢铁打造，足够坚硬。当子弹打空，也是一件趁手的钝器或投掷物。"
         },
@@ -34284,7 +35407,15 @@ local Data = {
         },
         RESOURCE_DESC_12117 = {
           TextMapContent = "严格按照图纸打造的凋零部件。无论刀刃是曲是直，是轻是重，它的锋芒都只为战斗而生。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_12118",
+    MaxKey = "RESOURCE_DESC_30105",
+    Loader = function()
+      return {
         RESOURCE_DESC_12118 = {
           TextMapContent = "严格按照图纸打造的凋零部件。充分贯彻了使用者的意志，而唯有强大，才有资格在战场上彰显这份独一无二的个性。"
         },
@@ -34473,6 +35604,24 @@ local Data = {
         },
         RESOURCE_DESC_12180 = {
           TextMapContent = "严格按照图纸打造的活着的重量部件。子弹从这里倾泄而出，每到此时，枪管与战士的心同样滚烫。"
+        },
+        RESOURCE_DESC_12181 = {
+          TextMapContent = "严格按照图纸打造的天才的狂想部件。一旦扣下扳机，子弹就不会回头——就如同人下定决心的那一瞬。"
+        },
+        RESOURCE_DESC_12182 = {
+          TextMapContent = "严格按照图纸打造的天才的狂想部件。由钢铁打造，足够坚硬。当子弹打空，也是一件趁手的钝器或投掷物。"
+        },
+        RESOURCE_DESC_12183 = {
+          TextMapContent = "严格按照图纸打造的天才的狂想部件。子弹从这里倾泄而出，每到此时，枪管与战士的心同样滚烫。"
+        },
+        RESOURCE_DESC_12184 = {
+          TextMapContent = "严格按照图纸打造的融火于铁部件。一旦扣下扳机，子弹就不会回头——就如同人下定决心的那一瞬。"
+        },
+        RESOURCE_DESC_12185 = {
+          TextMapContent = "严格按照图纸打造的融火于铁部件。由钢铁打造，足够坚硬。当子弹打空，也是一件趁手的钝器或投掷物。"
+        },
+        RESOURCE_DESC_12186 = {
+          TextMapContent = "严格按照图纸打造的融火于铁部件。子弹从这里倾泄而出，每到此时，枪管与战士的心同样滚烫。"
         },
         RESOURCE_DESC_122 = {
           TextMapContent = "向侍者皎皎下的月石订单，每日可从订单中获得月石。"
@@ -34833,15 +35982,7 @@ local Data = {
         },
         RESOURCE_DESC_3004 = {
           TextMapContent = "魔灵们喜爱的营养膏，可用于魔灵升级，提供100经验值。\n正如它的名字一般，魔灵如果会说话一定会大喊：“妙啊！”"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_3005",
-    MaxKey = "RESOURCE_DESC_5024020",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_3005 = {
           TextMapContent = "魔灵们喜爱的营养膏，可用于魔灵升级，提供300经验值。\n正如它的名字一般，魔灵如果会说话一定会大喊：“妙、妙啊！”"
         },
@@ -34874,7 +36015,15 @@ local Data = {
         },
         RESOURCE_DESC_30105 = {
           TextMapContent = "多种原料调和而成的染剂，可染出如沙丘般的颜色。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_30106",
+    MaxKey = "RESOURCE_DESC_5025050",
+    Loader = function()
+      return {
         RESOURCE_DESC_30106 = {
           TextMapContent = "多种原料调和而成的染剂，可染出如红土般的颜色。"
         },
@@ -35364,6 +36513,15 @@ local Data = {
         RESOURCE_DESC_5000000 = {
           TextMapContent = "可用作稀有魔之楔的强化"
         },
+        RESOURCE_DESC_5001 = {
+          TextMapContent = "可用于开启梦魇迷境的普通宝箱"
+        },
+        RESOURCE_DESC_5002 = {
+          TextMapContent = "可用于开启梦魇迷境的优质宝箱"
+        },
+        RESOURCE_DESC_5003 = {
+          TextMapContent = "可用于开启梦魇迷境的豪华宝箱"
+        },
         RESOURCE_DESC_5011010 = {
           TextMapContent = "阿特拉西亚最重要的经济鱼类之一，在各个海域均有分布，通常以集群的形式在深海生活，在应季时它们会游向浅海，年年皆是如此。"
         },
@@ -35441,15 +36599,7 @@ local Data = {
         },
         RESOURCE_DESC_5024020 = {
           TextMapContent = "以星星命名的乌贼，个头不大，触须有力，可以像弹簧一样把他弹射到各种地方。在华胥老人过寿时，做成寿星乌贼形状的糕点是宴席上必不可少的菜肴。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_5024030",
-    MaxKey = "RESOURCE_FUNCTION_COIN",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_5024030 = {
           TextMapContent = "一种全身上下长满毛刺的鱼类，在遇到危险时会吞下水或空气使身体膨胀成多刺的圆球，是一种非常剧毒且难以处理的食材，但华胥人食用它的热情并没有降低。"
         },
@@ -35473,7 +36623,15 @@ local Data = {
         },
         RESOURCE_DESC_5025050 = {
           TextMapContent = "一种棕褐色鱼类，身侧有三对鱼鳍，游动时随水波摆动，游速惊人，头顶有一对触须挺立 ，通常在水体上层觅食，触须会像天线一样伸出水面，对猎物穷追不舍，甚至会上岸追击。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_5026010",
+    MaxKey = "RESOURCE_FUNCTION_20510",
+    Loader = function()
+      return {
         RESOURCE_DESC_5026010 = {
           TextMapContent = "一种产于华胥的鱼类，外形奇特，浑圆如同石磨因而得名，两只眼睛长在身体的一侧。据说这种鱼要和另一条同样身体扁平的鱼贴紧在一起才能游泳，但渔民们表示没听说过，是书上乱写的。"
         },
@@ -35642,6 +36800,9 @@ local Data = {
         RESOURCE_DESC_5210400 = {
           TextMapContent = "特别的鱼饵，可以增加稀有鱼类上钩的概率，看起来平平无奇，实则用料讲究。只要尝过一口，无论是多么挑嘴的鱼都会无法遏制地把它吃完。"
         },
+        RESOURCE_DESC_5210500 = {
+          TextMapContent = "传说中的鱼饵，自动钓鱼时，可以无视等级必定钓鱼成功，是每一个钓鱼客梦寐以求的利器。"
+        },
         RESOURCE_DESC_6000001 = {
           TextMapContent = "止流旗下商会「百年春」发行的信用凭证。"
         },
@@ -35662,6 +36823,117 @@ local Data = {
         },
         RESOURCE_DESC_6100122 = {
           TextMapContent = "可提升段位"
+        },
+        RESOURCE_DESC_7000005 = {
+          TextMapContent = "记录着狩月人于旅程中的各种活跃表现，可用于旅程增益的提升。"
+        },
+        RESOURCE_DESC_7001003 = {
+          TextMapContent = "水属性角色的召唤物造成伤害时，无视目标部分防御。"
+        },
+        RESOURCE_DESC_7001004 = {
+          TextMapContent = "火属性角色造成技能伤害时，概率为目标附加火属性弱点（受到的火属性伤害提升），持续一段时间。"
+        },
+        RESOURCE_DESC_7001005 = {
+          TextMapContent = "风属性角色造成的武器伤害提高，数值为充盈威力的一定比例。"
+        },
+        RESOURCE_DESC_7001006 = {
+          TextMapContent = "雷属性角色造成技能伤害时，概率重复此次伤害。"
+        },
+        RESOURCE_DESC_7001007 = {
+          TextMapContent = "光属性角色触发紊乱后，造成的技能伤害提高，持续一段时间。"
+        },
+        RESOURCE_DESC_7001008 = {
+          TextMapContent = "暗属性角色造成武器伤害时，概率获得任意属性追伤，持续一段时间，每种属性追伤最多可叠加10次。"
+        },
+        RESOURCE_DESC_7001101 = {
+          TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +1%。\n镶嵌于护胸或靴子时，最大生命 +12%。\n镶嵌于耳环、项链或戒指时，充盈威力 +15%。"
+        },
+        RESOURCE_DESC_7001102 = {
+          TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +2%。\n镶嵌于护胸或靴子时，最大生命 +24%。\n镶嵌于耳环、项链或戒指时，充盈威力 +30%。"
+        },
+        RESOURCE_DESC_7001103 = {
+          TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +3%。\n镶嵌于护胸或靴子时，最大生命 +36%。\n镶嵌于耳环、项链或戒指时，充盈威力 +45%。"
+        },
+        RESOURCE_DESC_7001104 = {
+          TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +4%。\n镶嵌于护胸或靴子时，最大生命 +48%。\n镶嵌于耳环、项链或戒指时，充盈威力 +60%。"
+        },
+        RESOURCE_DESC_7001105 = {
+          TextMapContent = "镶嵌于头盔或手套时，火属性攻击 +5%。\n镶嵌于护胸或靴子时，最大生命 +60%。\n镶嵌于耳环、项链或戒指时，充盈威力 +75%。"
+        },
+        RESOURCE_DESC_7001201 = {
+          TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +1%。\n镶嵌于护胸或靴子时，每秒生命回复 +12。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +5%。"
+        },
+        RESOURCE_DESC_7001202 = {
+          TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +2%。\n镶嵌于护胸或靴子时，每秒生命回复 +24。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +10%。"
+        },
+        RESOURCE_DESC_7001203 = {
+          TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +3%。\n镶嵌于护胸或靴子时，每秒生命回复 +36。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +15%。"
+        },
+        RESOURCE_DESC_7001204 = {
+          TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +4%。\n镶嵌于护胸或靴子时，每秒生命回复 +48。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +20%。"
+        },
+        RESOURCE_DESC_7001205 = {
+          TextMapContent = "镶嵌于头盔或手套时，水属性攻击 +5%。\n镶嵌于护胸或靴子时，每秒生命回复 +60。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +25%。"
+        },
+        RESOURCE_DESC_7001301 = {
+          TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +1%。\n镶嵌于护胸或靴子时，神智自然回复速度 +1。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +5%。"
+        },
+        RESOURCE_DESC_7001302 = {
+          TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +2%。\n镶嵌于护胸或靴子时，神智自然回复速度 +2。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +10%。"
+        },
+        RESOURCE_DESC_7001303 = {
+          TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +3%。\n镶嵌于护胸或靴子时，神智自然回复速度 +3。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +15%。"
+        },
+        RESOURCE_DESC_7001304 = {
+          TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +4%。\n镶嵌于护胸或靴子时，神智自然回复速度 +4。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +20%。"
+        },
+        RESOURCE_DESC_7001305 = {
+          TextMapContent = "镶嵌于头盔或手套时，风属性攻击 +5%。\n镶嵌于护胸或靴子时，神智自然回复速度 +5。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +25%。"
+        },
+        RESOURCE_DESC_7001401 = {
+          TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +1%。\n镶嵌于护胸或靴子时，最大护盾 +12%。\n镶嵌于耳环、项链或戒指时，技能伤害 +5%。"
+        },
+        RESOURCE_DESC_7001402 = {
+          TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +2%。\n镶嵌于护胸或靴子时，最大护盾 +24%。\n镶嵌于耳环、项链或戒指时，技能伤害 +10%。"
+        },
+        RESOURCE_DESC_7001403 = {
+          TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +3%。\n镶嵌于护胸或靴子时，最大护盾 +36%。\n镶嵌于耳环、项链或戒指时，技能伤害 +15%。"
+        },
+        RESOURCE_DESC_7001404 = {
+          TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +4%。\n镶嵌于护胸或靴子时，最大护盾 +48%。\n镶嵌于耳环、项链或戒指时，技能伤害 +20%。"
+        },
+        RESOURCE_DESC_7001405 = {
+          TextMapContent = "镶嵌于头盔或手套时，雷属性攻击 +5%。\n镶嵌于护胸或靴子时，最大护盾 +60%。\n镶嵌于耳环、项链或戒指时，技能伤害 +25%。"
+        },
+        RESOURCE_DESC_7001501 = {
+          TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +1%。\n镶嵌于护胸或靴子时，防御 +12%。\n镶嵌于耳环、项链或戒指时，技能威力 +8%。"
+        },
+        RESOURCE_DESC_7001502 = {
+          TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +2%。\n镶嵌于护胸或靴子时，防御 +24%。\n镶嵌于耳环、项链或戒指时，技能威力 +16%。"
+        },
+        RESOURCE_DESC_7001503 = {
+          TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +3%。\n镶嵌于护胸或靴子时，防御 +36%。\n镶嵌于耳环、项链或戒指时，技能威力 +24%。"
+        },
+        RESOURCE_DESC_7001504 = {
+          TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +4%。\n镶嵌于护胸或靴子时，防御 +48%。\n镶嵌于耳环、项链或戒指时，技能威力 +32%。"
+        },
+        RESOURCE_DESC_7001505 = {
+          TextMapContent = "镶嵌于头盔或手套时，光属性攻击 +5%。\n镶嵌于护胸或靴子时，防御 +60%。\n镶嵌于耳环、项链或戒指时，技能威力 +40%。"
+        },
+        RESOURCE_DESC_7001601 = {
+          TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +1%。\n镶嵌于护胸或靴子时，最大神智 +12%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +5%。"
+        },
+        RESOURCE_DESC_7001602 = {
+          TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +2%。\n镶嵌于护胸或靴子时，最大神智 +24%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +10%。"
+        },
+        RESOURCE_DESC_7001603 = {
+          TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +3%。\n镶嵌于护胸或靴子时，最大神智 +36%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +15%。"
+        },
+        RESOURCE_DESC_7001604 = {
+          TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +4%。\n镶嵌于护胸或靴子时，最大神智 +48%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +20%。"
+        },
+        RESOURCE_DESC_7001605 = {
+          TextMapContent = "镶嵌于头盔或手套时，暗属性攻击 +5%。\n镶嵌于护胸或靴子时，最大神智 +60%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +25%。"
         },
         RESOURCE_DESC_99 = {
           TextMapContent = "自天之树采撷的晶体，是阿特拉西亚大陆用途广泛的矿物。\n因闪耀着满月般的柔和光辉而得名。"
@@ -35695,6 +36967,9 @@ local Data = {
         },
         RESOURCE_DESC_GENERALSKIN_1 = {
           TextMapContent = "使用后可从贝蕾妮卡，幻景，莉兹贝尔，妮弗尔夫人，菲娜，丽蓓卡，塔比瑟，琳恩，耶尔与奥利弗，海尔法，玛尔洁，黎瑟，兰迪，西比尔，松露与榛子，奥特赛德，赛琪，达芙涅中自选一套角色形象。"
+        },
+        RESOURCE_DESC_GENERALSKIN_10 = {
+          TextMapContent = "使用后可从芙罗拉，苏乙，伊薇，扶疏，希尔妲，法露茜，卡米拉，止流，黎瑟·浴火，煜明中自选一套角色形象。"
         },
         RESOURCE_DESC_GENERALSKIN_2 = {
           TextMapContent = "使用后可从贝蕾妮卡，幻景，莉兹贝尔，妮弗尔夫人，刻舟，菲娜，丽蓓卡，塔比瑟，扶疏，琳恩，耶尔与奥利弗，海尔法，玛尔洁，黎瑟，兰迪，西比尔，松露与榛子，奥特赛德，赛琪，达芙涅中自选一套角色形象。"
@@ -35774,6 +37049,9 @@ local Data = {
         RESOURCE_DESC_VOUCHER_1 = {
           TextMapContent = "商品满680月石晶胚减300月石晶胚"
         },
+        RESOURCE_DESC_VOUCHER_120009 = {
+          TextMapContent = "持有此券，即可以优惠的价格，购买“汽笛为谁而鸣”及过往版本的头部装饰与躯体装饰。"
+        },
         RESOURCE_DESC_VOUCHER_2 = {
           TextMapContent = "商品满480月石晶胚减300月石晶胚"
         },
@@ -35787,7 +37065,7 @@ local Data = {
           TextMapContent = "商品满480月石晶胚减360月石晶胚"
         },
         RESOURCE_DESC_VOUCHER_6 = {
-          TextMapContent = "商品满1280月石晶胚减300月石晶胚"
+          TextMapContent = "持有此券，即可以优惠的价格，购买碧霄吟系列的武器形象。"
         },
         RESOURCE_DESC_WEAPONPIECE = {
           TextMapContent = "力量本归同源，工具是，兵器亦是。正如镰刀本该用于劳作，枪支本应是场烟花。\n通过特殊途径获取，可用于灾厄武器熔炼。"
@@ -35945,7 +37223,15 @@ local Data = {
         },
         RESOURCE_FUNCTION_20510 = {
           TextMapContent = "可用于探索隐藏道具"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_FUNCTION_20511",
+    MaxKey = "RESOURCE_NAME_1011502",
+    Loader = function()
+      return {
         RESOURCE_FUNCTION_20511 = {
           TextMapContent = "可用于探索隐藏道具"
         },
@@ -35979,11 +37265,32 @@ local Data = {
         RESOURCE_FUNCTION_40015 = {
           TextMapContent = "回复神智值，可在[战术背包]中装备后在[奉香群英试][寻珍演练]玩法中使用"
         },
+        RESOURCE_FUNCTION_5001 = {
+          TextMapContent = "开启梦魇迷境宝箱的钥匙"
+        },
         RESOURCE_FUNCTION_6000002 = {
           TextMapContent = "活动道具"
         },
         RESOURCE_FUNCTION_6000005 = {
           TextMapContent = "用于进入特邀赛的入场道具"
+        },
+        RESOURCE_FUNCTION_7000101 = {
+          TextMapContent = "基础货币"
+        },
+        RESOURCE_FUNCTION_7000102 = {
+          TextMapContent = "可通过分解升华装备获得"
+        },
+        RESOURCE_FUNCTION_7000103 = {
+          TextMapContent = "可通过分解升华装备获得"
+        },
+        RESOURCE_FUNCTION_7000104 = {
+          TextMapContent = "可用于精锻升华装备"
+        },
+        RESOURCE_FUNCTION_7000105 = {
+          TextMapContent = "可用于精锻升华装备"
+        },
+        RESOURCE_FUNCTION_7000106 = {
+          TextMapContent = "可为升华装备添加镶孔"
         },
         RESOURCE_FUNCTION_ACTION = {
           TextMapContent = "可在[展示动作]中装配使用"
@@ -36041,15 +37348,7 @@ local Data = {
         },
         RESOURCE_FUNCTION_COIN = {
           TextMapContent = "普通货币"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_FUNCTION_COMEBACKEVENTEXP",
-    MaxKey = "RESOURCE_NAME_1021501",
-    Loader = function()
-      return {
+        },
         RESOURCE_FUNCTION_COMEBACKEVENTEXP = {
           TextMapContent = "回归活跃积分"
         },
@@ -36058,6 +37357,9 @@ local Data = {
         },
         RESOURCE_FUNCTION_DYE = {
           TextMapContent = "可用于染色"
+        },
+        RESOURCE_FUNCTION_EQUIP_PREVIEW = {
+          TextMapContent = "随机升华装备"
         },
         RESOURCE_FUNCTION_EXPLORE = {
           TextMapContent = "探索道具"
@@ -36195,11 +37497,29 @@ local Data = {
         RESOURCE_FUNCTION_ReputationExp = {
           TextMapContent = "供与他人播散的传闻，可用于提升区域声名。"
         },
+        RESOURCE_FUNCTION_SEASONBUFFUPDATE = {
+          TextMapContent = "可用于旅程增益的升级"
+        },
+        RESOURCE_FUNCTION_SEASONEXP = {
+          TextMapContent = "可用于提升升华等级"
+        },
+        RESOURCE_FUNCTION_SEASONGEM = {
+          TextMapContent = "材料兑换商店中购买"
+        },
+        RESOURCE_FUNCTION_SEASONGEM0 = {
+          TextMapContent = "可通过分解宝石获得"
+        },
         RESOURCE_FUNCTION_SKILL = {
           TextMapContent = "角色技能升级材料"
         },
         RESOURCE_FUNCTION_SKINUPGRADE = {
           TextMapContent = "可用于角色形象进阶"
+        },
+        RESOURCE_FUNCTION_TALENTPOINT = {
+          TextMapContent = "可用于激活升华天赋节点"
+        },
+        RESOURCE_FUNCTION_TALENTPOINTLEVEL = {
+          TextMapContent = "可用于升级升华天赋节点"
         },
         RESOURCE_FUNCTION_TASK = {
           TextMapContent = "任务道具"
@@ -36209,6 +37529,9 @@ local Data = {
         },
         RESOURCE_FUNCTION_TIANFUCOIN = {
           TextMapContent = "可在[迷津-检视提灯]处修复提灯"
+        },
+        RESOURCE_FUNCTION_UNIEQUIP_PREVIEW = {
+          TextMapContent = "暗金升华装备"
         },
         RESOURCE_FUNCTION_VOUCHER_1 = {
           TextMapContent = "持有此券，即可以优惠的价格，购买父辈余荫系列的武器形象。"
@@ -36490,7 +37813,15 @@ local Data = {
         },
         RESOURCE_NAME_1011502 = {
           TextMapContent = "印记·妮弗尔夫人"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_1011503",
+    MaxKey = "RESOURCE_NAME_12053",
+    Loader = function()
+      return {
         RESOURCE_NAME_1011503 = {
           TextMapContent = "印记·刻舟"
         },
@@ -36631,15 +37962,7 @@ local Data = {
         },
         RESOURCE_NAME_1021501 = {
           TextMapContent = "凝合思绪·莉兹贝尔"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_1022101",
-    MaxKey = "RESOURCE_NAME_12102",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_1022101 = {
           TextMapContent = "凝合思绪·丽蓓卡"
         },
@@ -36863,6 +38186,12 @@ local Data = {
         RESOURCE_NAME_110077 = {
           TextMapContent = "自选形象礼箱·守护·二"
         },
+        RESOURCE_NAME_110078 = {
+          TextMapContent = "自选形象礼箱·星芒·二"
+        },
+        RESOURCE_NAME_110079 = {
+          TextMapContent = "晶块自选礼箱·其五"
+        },
         RESOURCE_NAME_11008 = {
           TextMapContent = "中级武器部件·饰物"
         },
@@ -36928,6 +38257,9 @@ local Data = {
         },
         RESOURCE_NAME_120008 = {
           TextMapContent = "碧霄吟代金券"
+        },
+        RESOURCE_NAME_120009 = {
+          TextMapContent = "汽笛为谁而鸣代金券"
         },
         RESOURCE_NAME_12001 = {
           TextMapContent = "慧谋的攻守的握柄"
@@ -37087,7 +38419,15 @@ local Data = {
         },
         RESOURCE_NAME_12053 = {
           TextMapContent = "希冀的丰稔的握柄"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_12054",
+    MaxKey = "RESOURCE_NAME_20013",
+    Loader = function()
+      return {
         RESOURCE_NAME_12054 = {
           TextMapContent = "希冀的丰稔的刀刃"
         },
@@ -37237,15 +38577,7 @@ local Data = {
         },
         RESOURCE_NAME_12102 = {
           TextMapContent = "圣裁日的枪管"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_12103",
-    MaxKey = "RESOURCE_NAME_211",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_12103 = {
           TextMapContent = "裂魂的弓弦"
         },
@@ -37480,6 +38812,24 @@ local Data = {
         RESOURCE_NAME_12180 = {
           TextMapContent = "活着的重量的枪管"
         },
+        RESOURCE_NAME_12181 = {
+          TextMapContent = "天才的狂想的枪机"
+        },
+        RESOURCE_NAME_12182 = {
+          TextMapContent = "天才的狂想的枪身"
+        },
+        RESOURCE_NAME_12183 = {
+          TextMapContent = "天才的狂想的枪管"
+        },
+        RESOURCE_NAME_12184 = {
+          TextMapContent = "融火于铁的枪机"
+        },
+        RESOURCE_NAME_12185 = {
+          TextMapContent = "融火于铁的枪身"
+        },
+        RESOURCE_NAME_12186 = {
+          TextMapContent = "融火于铁的枪管"
+        },
         RESOURCE_NAME_122 = {
           TextMapContent = "侍者皎皎的月度订单#2"
         },
@@ -37511,7 +38861,7 @@ local Data = {
           TextMapContent = "夜寐·鞭刃的原型【待包装】"
         },
         RESOURCE_NAME_15008 = {
-          TextMapContent = "夜寐·太刀的原型【待包装】"
+          TextMapContent = "限界无明的原型"
         },
         RESOURCE_NAME_15009 = {
           TextMapContent = "夜寐·榴炮的原型【待包装】"
@@ -37673,7 +39023,15 @@ local Data = {
         RESOURCE_NAME_20012 = {TextMapContent = "锁链"},
         RESOURCE_NAME_20013 = {
           TextMapContent = "皎皎之民的信物"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_20014",
+    MaxKey = "RESOURCE_NAME_31009005",
+    Loader = function()
+      return {
         RESOURCE_NAME_20014 = {
           TextMapContent = "待雪鸟尾羽"
         },
@@ -37823,15 +39181,7 @@ local Data = {
         },
         RESOURCE_NAME_211 = {
           TextMapContent = "委托密函线索"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_214",
-    MaxKey = "RESOURCE_NAME_40003",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_214 = {
           TextMapContent = "剧目票根"
         },
@@ -38247,7 +39597,15 @@ local Data = {
         },
         RESOURCE_NAME_31009005 = {
           TextMapContent = "《那高悬如灯塔的》"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_31009006",
+    MaxKey = "RESOURCE_NAME_49995",
+    Loader = function()
+      return {
         RESOURCE_NAME_31009006 = {
           TextMapContent = "《救赎》"
         },
@@ -38407,6 +39765,42 @@ local Data = {
         RESOURCE_NAME_3101411 = {
           TextMapContent = "《涉过雾海》"
         },
+        RESOURCE_NAME_3101501 = {
+          TextMapContent = "《致友人的书信》"
+        },
+        RESOURCE_NAME_3101502 = {
+          TextMapContent = "《本质之下》"
+        },
+        RESOURCE_NAME_3101503 = {
+          TextMapContent = "《群山深处》"
+        },
+        RESOURCE_NAME_3101504 = {
+          TextMapContent = "《调查》"
+        },
+        RESOURCE_NAME_3101505 = {
+          TextMapContent = "《遗失前路》"
+        },
+        RESOURCE_NAME_3101506 = {
+          TextMapContent = "《无尽迷途》"
+        },
+        RESOURCE_NAME_3101507 = {
+          TextMapContent = "《废墟游乐场》"
+        },
+        RESOURCE_NAME_3101508 = {
+          TextMapContent = "《殷红的白兔》"
+        },
+        RESOURCE_NAME_3101509 = {
+          TextMapContent = "《钢铁尸骸》"
+        },
+        RESOURCE_NAME_3101510 = {
+          TextMapContent = "《战栗的回音》"
+        },
+        RESOURCE_NAME_3101511 = {
+          TextMapContent = "《被抛弃者》"
+        },
+        RESOURCE_NAME_3101512 = {
+          TextMapContent = "《乐园不再》"
+        },
         RESOURCE_NAME_40001 = {
           TextMapContent = "嗅盐·一"
         },
@@ -38415,15 +39809,7 @@ local Data = {
         },
         RESOURCE_NAME_40003 = {
           TextMapContent = "弹药补给箱·一"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_4001",
-    MaxKey = "RESOURCE_NAME_5025030",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_4001 = {
           TextMapContent = "个人活跃"
         },
@@ -38753,7 +40139,15 @@ local Data = {
         },
         RESOURCE_NAME_49995 = {
           TextMapContent = "太虚游·铅灰"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_49996",
+    MaxKey = "RESOURCE_NAME_7000105",
+    Loader = function()
+      return {
         RESOURCE_NAME_49996 = {
           TextMapContent = "榛子冲冲冲"
         },
@@ -38768,6 +40162,15 @@ local Data = {
         },
         RESOURCE_NAME_5000000 = {
           TextMapContent = "魔之楔·瑰宝"
+        },
+        RESOURCE_NAME_5001 = {
+          TextMapContent = "普通钥匙"
+        },
+        RESOURCE_NAME_5002 = {
+          TextMapContent = "优质钥匙"
+        },
+        RESOURCE_NAME_5003 = {
+          TextMapContent = "豪华钥匙"
         },
         RESOURCE_NAME_5011010 = {TextMapContent = "洄游鱼"},
         RESOURCE_NAME_5011011 = {
@@ -38925,15 +40328,7 @@ local Data = {
         },
         RESOURCE_NAME_5025030 = {
           TextMapContent = "水中骷髅"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_5025031",
-    MaxKey = "RESOURCE_TEXT_121",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_5025031 = {
           TextMapContent = "水中骷髅·异种"
         },
@@ -39182,6 +40577,9 @@ local Data = {
         RESOURCE_NAME_5210400 = {
           TextMapContent = "好翅爱吃"
         },
+        RESOURCE_NAME_5210500 = {
+          TextMapContent = "万鱼臣服"
+        },
         RESOURCE_NAME_6000001 = {
           TextMapContent = "春泽玄宝"
         },
@@ -39208,6 +40606,164 @@ local Data = {
         RESOURCE_NAME_6000005 = {TextMapContent = "邀请函"},
         RESOURCE_NAME_6100122 = {
           TextMapContent = "对局积分"
+        },
+        RESOURCE_NAME_7000000 = {
+          TextMapContent = "升华经验"
+        },
+        RESOURCE_NAME_7000001 = {
+          TextMapContent = "天赋秘钥"
+        },
+        RESOURCE_NAME_7000002 = {
+          TextMapContent = "升级秘钥·一"
+        },
+        RESOURCE_NAME_7000003 = {
+          TextMapContent = "升级秘钥·二"
+        },
+        RESOURCE_NAME_7000004 = {
+          TextMapContent = "升级秘钥·三"
+        },
+        RESOURCE_NAME_7000005 = {
+          TextMapContent = "旅程记录"
+        },
+        RESOURCE_NAME_7000101 = {
+          TextMapContent = "迷境古币"
+        },
+        RESOURCE_NAME_7000102 = {
+          TextMapContent = "升华金属"
+        },
+        RESOURCE_NAME_7000103 = {
+          TextMapContent = "升华水晶"
+        },
+        RESOURCE_NAME_7000104 = {
+          TextMapContent = "精锻原石"
+        },
+        RESOURCE_NAME_7000105 = {
+          TextMapContent = "精锻水晶"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_7000106",
+    MaxKey = "RESOURCE_TEXT_3000023",
+    Loader = function()
+      return {
+        RESOURCE_NAME_7000106 = {
+          TextMapContent = "流光之楔"
+        },
+        RESOURCE_NAME_7001001 = {
+          TextMapContent = "宝石碎片"
+        },
+        RESOURCE_NAME_7001002 = {
+          TextMapContent = "升华装备"
+        },
+        RESOURCE_NAME_7001003 = {
+          TextMapContent = "蚀刻涡流之戒"
+        },
+        RESOURCE_NAME_7001004 = {
+          TextMapContent = "蚀刻烙印之戒"
+        },
+        RESOURCE_NAME_7001005 = {
+          TextMapContent = "蚀刻风暴之戒"
+        },
+        RESOURCE_NAME_7001006 = {
+          TextMapContent = "蚀刻轰鸣之戒"
+        },
+        RESOURCE_NAME_7001007 = {
+          TextMapContent = "蚀刻光耀之戒"
+        },
+        RESOURCE_NAME_7001008 = {
+          TextMapContent = "蚀刻暗喻之戒"
+        },
+        RESOURCE_NAME_7001101 = {
+          TextMapContent = "一级红宝石"
+        },
+        RESOURCE_NAME_7001102 = {
+          TextMapContent = "二级红宝石"
+        },
+        RESOURCE_NAME_7001103 = {
+          TextMapContent = "三级红宝石"
+        },
+        RESOURCE_NAME_7001104 = {
+          TextMapContent = "四级红宝石"
+        },
+        RESOURCE_NAME_7001105 = {
+          TextMapContent = "五级红宝石"
+        },
+        RESOURCE_NAME_7001201 = {
+          TextMapContent = "一级蓝宝石"
+        },
+        RESOURCE_NAME_7001202 = {
+          TextMapContent = "二级蓝宝石"
+        },
+        RESOURCE_NAME_7001203 = {
+          TextMapContent = "三级蓝宝石"
+        },
+        RESOURCE_NAME_7001204 = {
+          TextMapContent = "四级蓝宝石"
+        },
+        RESOURCE_NAME_7001205 = {
+          TextMapContent = "五级蓝宝石"
+        },
+        RESOURCE_NAME_7001301 = {
+          TextMapContent = "一级绿宝石"
+        },
+        RESOURCE_NAME_7001302 = {
+          TextMapContent = "二级绿宝石"
+        },
+        RESOURCE_NAME_7001303 = {
+          TextMapContent = "三级绿宝石"
+        },
+        RESOURCE_NAME_7001304 = {
+          TextMapContent = "四级绿宝石"
+        },
+        RESOURCE_NAME_7001305 = {
+          TextMapContent = "五级绿宝石"
+        },
+        RESOURCE_NAME_7001401 = {
+          TextMapContent = "一级紫宝石"
+        },
+        RESOURCE_NAME_7001402 = {
+          TextMapContent = "二级紫宝石"
+        },
+        RESOURCE_NAME_7001403 = {
+          TextMapContent = "三级紫宝石"
+        },
+        RESOURCE_NAME_7001404 = {
+          TextMapContent = "四级紫宝石"
+        },
+        RESOURCE_NAME_7001405 = {
+          TextMapContent = "五级紫宝石"
+        },
+        RESOURCE_NAME_7001501 = {
+          TextMapContent = "一级黄宝石"
+        },
+        RESOURCE_NAME_7001502 = {
+          TextMapContent = "二级黄宝石"
+        },
+        RESOURCE_NAME_7001503 = {
+          TextMapContent = "三级黄宝石"
+        },
+        RESOURCE_NAME_7001504 = {
+          TextMapContent = "四级黄宝石"
+        },
+        RESOURCE_NAME_7001505 = {
+          TextMapContent = "五级黄宝石"
+        },
+        RESOURCE_NAME_7001601 = {
+          TextMapContent = "一级黑宝石"
+        },
+        RESOURCE_NAME_7001602 = {
+          TextMapContent = "二级黑宝石"
+        },
+        RESOURCE_NAME_7001603 = {
+          TextMapContent = "三级黑宝石"
+        },
+        RESOURCE_NAME_7001604 = {
+          TextMapContent = "四级黑宝石"
+        },
+        RESOURCE_NAME_7001605 = {
+          TextMapContent = "五级黑宝石"
         },
         RESOURCE_NAME_99 = {
           TextMapContent = "月石晶胚"
@@ -39457,15 +41013,7 @@ local Data = {
         },
         RESOURCE_TEXT_121 = {
           TextMapContent = "“订单……成立，记得每天来领哦。我先继续……睡了ZZZZZZZZZZ……”\n\n——侍者皎皎"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_122",
-    MaxKey = "RESOURCE_TEXT_5027040",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_122 = {
           TextMapContent = "“订单……成立，记得每天来领哦。我先继续……睡了ZZZZZZZZZZ……”\n\n——侍者皎皎"
         },
@@ -39699,7 +41247,15 @@ local Data = {
         },
         RESOURCE_TEXT_3000023 = {
           TextMapContent = "理应装满私酒的酒壶，但是现在里面空空如也，只剩外壳。也不知道里面的酒最终进了谁的肚子里。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_3000024",
+    MaxKey = "RLArchive_EventSubtitle",
+    Loader = function()
+      return {
         RESOURCE_TEXT_3000024 = {
           TextMapContent = "很多人都知道的一个常识是——棉花极其易燃，是爆炸物的原料。"
         },
@@ -40065,15 +41621,7 @@ local Data = {
         },
         RESOURCE_TEXT_5027040 = {
           TextMapContent = "“传说中，飏行狩于华胥境内，诛杀了二十一凶兽使得天下太平。其中有一凶兽，是只七彩羽翼的巨鸟，总是盘桓天际，难以擒获，于是飏命匠人造巨型箭矢飓风镝，又赐座下臣僚铦以巨弓，铦连射九箭，箭箭命中。巨鸟身死，全身彩羽凋零飘下，落在地上的变成了凤凰花，落在水里的则成了鲜艳夺目的凤凰鱼。”\n\n——华胥民俗学家 秋辞，《稗说了》"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_5027050",
-    MaxKey = "RLBlessing_Desc_507",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_5027050 = {
           TextMapContent = "“钓到帝王之征的推荐处理方式是叫上尽可能多的人，最好三百人，其中二十人负责帮你把鱼拖拽上岸；二十人负责不停往它身上浇水并记录长度；再有二十人负责把它推回水里放生。至于剩下的二百四十人，是为了帮你作证你并没有吹牛。\n实话说，笔者至今也并未钓上过这种鱼，但如果钓上了，就一定会做出上文所述的举动。”\n\n——《华胥垂钓指南》"
         },
@@ -40215,6 +41763,9 @@ local Data = {
         RESOURCE_TEXT_5210400 = {
           TextMapContent = "快撤！是打窝仙人！\n\n——某望风而逃的钓鱼高手"
         },
+        RESOURCE_TEXT_5210500 = {
+          TextMapContent = "钓鱼客绝不空军，这是一种信念，一种高手的自矜。鱼护可以空，心不能空。心若满了，风是鱼，月是鱼，竿影也可以是鱼。\n\n——某以渔入道的钓鱼高手"
+        },
         RESOURCE_TEXT_99 = {
           TextMapContent = "“那些天之树以它月亮般的果实照耀着南国的高塔，人类最早的信仰于此诞生……千年之后，那些致力于发掘天之树秘密的研究者又从中提炼出月髓，阿特拉西亚自此进入‘蓝色黄金’与齿轮的时代。这是人类的又一场巨大变革……阿特拉西亚大陆的一切历史，都是天之树的历史。”\n\n——艾利西安历史学家 塔奇图斯，《编年史》"
         },
@@ -40300,7 +41851,15 @@ local Data = {
         RLArchive_BlessingUnlockToast = {
           TextMapContent = "烛芯尚未解锁"
         },
-        RLArchive_EventSubtitle = {TextMapContent = "奇遇·%s"},
+        RLArchive_EventSubtitle = {TextMapContent = "奇遇·%s"}
+      }
+    end
+  },
+  {
+    MinKey = "RLArchive_EventTitle",
+    MaxKey = "RLBlessing_Name_309",
+    Loader = function()
+      return {
         RLArchive_EventTitle = {
           TextMapContent = "奇遇一览"
         },
@@ -40645,15 +42204,7 @@ local Data = {
         },
         RLBlessing_Desc_507 = {
           TextMapContent = "下落攻击的伤害提高<Highlight>$1</>。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_Desc_508",
-    MaxKey = "RLBlessing_SimpleDesc_411",
-    Loader = function()
-      return {
+        },
         RLBlessing_Desc_508 = {
           TextMapContent = "近战攻击范围提高<Highlight>#1</>。"
         },
@@ -40884,7 +42435,15 @@ local Data = {
         },
         RLBlessing_Name_309 = {
           TextMapContent = "凝神荧光"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_Name_310",
+    MaxKey = "RLBlessing_UnlockCon_305",
+    Loader = function()
+      return {
         RLBlessing_Name_310 = {
           TextMapContent = "辉煌折影"
         },
@@ -41253,15 +42812,7 @@ local Data = {
         },
         RLBlessing_SimpleDesc_411 = {
           TextMapContent = "召唤召唤物时，对召唤位置附近的敌人造成战姿削减效果。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_SimpleDesc_412",
-    MaxKey = "RLTalent_Name_103",
-    Loader = function()
-      return {
+        },
         RLBlessing_SimpleDesc_412 = {
           TextMapContent = "自身周围召唤物越多，自身造成的伤害越高。"
         },
@@ -41492,7 +43043,15 @@ local Data = {
         },
         RLBlessing_UnlockCon_305 = {
           TextMapContent = "烛芯尚未解锁"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_UnlockCon_306",
+    MaxKey = "RLTreasure_Desc_10301",
+    Loader = function()
+      return {
         RLBlessing_UnlockCon_306 = {
           TextMapContent = "烛芯尚未解锁"
         },
@@ -41857,15 +43416,7 @@ local Data = {
         },
         RLTalent_Name_103 = {
           TextMapContent = "技能范围提高"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTalent_Name_104",
-    MaxKey = "RLTreasure_Name_10212",
-    Loader = function()
-      return {
+        },
         RLTalent_Name_104 = {
           TextMapContent = "技能耐久提高"
         },
@@ -42094,7 +43645,15 @@ local Data = {
         },
         RLTreasure_Desc_10301 = {
           TextMapContent = "获得<Highlight>2</>个随机[烛芯]，品质为<Highlight>紫色</>或<Highlight>金色</>。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_Desc_10302",
+    MaxKey = "RLTreasure_SimpleDesc_10303",
+    Loader = function()
+      return {
         RLTreasure_Desc_10302 = {
           TextMapContent = "获得<Highlight>2</>个随机[遗物]，品质为<Highlight>紫色</>或<Highlight>金色</>。"
         },
@@ -42463,15 +44022,7 @@ local Data = {
         },
         RLTreasure_Name_10212 = {
           TextMapContent = "圣树学者的教诲·联想"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTreasure_Name_10213",
-    MaxKey = "RL_Event327_Select_2",
-    Loader = function()
-      return {
+        },
         RLTreasure_Name_10213 = {
           TextMapContent = "护烛司祭的召唤术·炉心炎"
         },
@@ -42702,7 +44253,15 @@ local Data = {
         },
         RLTreasure_SimpleDesc_10303 = {
           TextMapContent = "神智自然恢复量提高。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_SimpleDesc_10304",
+    MaxKey = "RaidDungeon_Rank_Tier",
+    Loader = function()
+      return {
         RLTreasure_SimpleDesc_10304 = {
           TextMapContent = "所有烛芯替换为随机烛芯，根据持有烛芯数获得余烬。"
         },
@@ -43059,15 +44618,7 @@ local Data = {
         },
         RL_Event327_Select_2 = {
           TextMapContent = "进入战斗，胜利后获得一个随机<Highlight>金色</>[烛芯]。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RL_Event328_Select_1",
-    MaxKey = "RegionReputation_EntrustTitle05",
-    Loader = function()
-      return {
+        },
         RL_Event328_Select_1 = {
           TextMapContent = "选取一个极为稀有的[遗物]。"
         },
@@ -43270,7 +44821,15 @@ local Data = {
         RaidDungeon_Rank_Task = {
           TextMapContent = "活动奖励"
         },
-        RaidDungeon_Rank_Tier = {TextMapContent = "分组"},
+        RaidDungeon_Rank_Tier = {TextMapContent = "分组"}
+      }
+    end
+  },
+  {
+    MinKey = "RaidDungeon_Rank_Time",
+    MaxKey = "Repu_Name_100402",
+    Loader = function()
+      return {
         RaidDungeon_Rank_Time = {TextMapContent = "日期"},
         RaidDungeon_Shop_Locked = {
           TextMapContent = "排名积分达到%d后可购买"
@@ -43304,6 +44863,9 @@ local Data = {
         },
         Raid_Buff_17 = {
           TextMapContent = "角色技能速度大于#1时，每超过#2，全属性穿透提高#3，最多提高#4。\n角色消耗紊乱时，获得造成技能伤害时无视目标#5防御效果，持续#6秒。"
+        },
+        Raid_Buff_18 = {
+          TextMapContent = "远程武器多重射击大于#1时，每超过#2，全属性穿透提高#3，最多提高#4。\n角色附加自属性紊乱时，获得造成技能伤害时无视目标#5防御效果，持续#6秒，最多叠加#7层。"
         },
         Raid_Season_Floor_Enter = {TextMapContent = "前往"},
         Raid_Season_Floor_Finish_Floor = {
@@ -43367,6 +44929,18 @@ local Data = {
         Raid_Season_Floor_UI_Floor = {TextMapContent = "第 %d 层"},
         Raid_Season_Floor_Unlock_Floor = {
           TextMapContent = "已解锁后续 %d 层挑战"
+        },
+        Raid_Season_Rift_Lost_Tips1 = {
+          TextMapContent = "提升角色武器等级"
+        },
+        Raid_Season_Rift_Lost_Tips2 = {
+          TextMapContent = "优化魔之楔搭配"
+        },
+        Raid_Season_Rift_Lost_Tips3 = {
+          TextMapContent = "选择适合关卡效果的角色"
+        },
+        Raid_Season_Rift_Lost_Tips4 = {
+          TextMapContent = "获取强力升华装备"
         },
         Ranged = {TextMapContent = "远程"},
         Reading_Content_101223 = {
@@ -43619,15 +45193,7 @@ local Data = {
         },
         RegionReputation_EntrustTitle05 = {
           TextMapContent = "素材收集"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RegionReputation_EntrustTitle06",
-    MaxKey = "RougeLike_LoseBlessing",
-    Loader = function()
-      return {
+        },
         RegionReputation_EntrustTitle06 = {
           TextMapContent = "采集物收集"
         },
@@ -43817,7 +45383,15 @@ local Data = {
         },
         Repu_Name_100402 = {
           TextMapContent = "历经主线任务<H>铁道线上的阴谋</>"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Repu_Name_100403",
+    MaxKey = "RougeLike_RoomName_401",
+    Loader = function()
+      return {
         Repu_Name_100403 = {
           TextMapContent = "历经主线任务<H>爆炸案研究</>"
         },
@@ -44181,15 +45755,7 @@ local Data = {
         },
         RougeLike_LoseBlessing = {
           TextMapContent = "失去烛芯！"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RougeLike_LoseTreasure",
-    MaxKey = "SKILL_10603_DESC",
-    Loader = function()
-      return {
+        },
         RougeLike_LoseTreasure = {
           TextMapContent = "失去遗物！"
         },
@@ -44391,7 +45957,15 @@ local Data = {
         },
         RougeLike_RoomName_401 = {
           TextMapContent = "深渊行商"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RougeLike_RoomName_501",
+    MaxKey = "SKILL_150104_NAME",
+    Loader = function()
+      return {
         RougeLike_RoomName_501 = {
           TextMapContent = "至暗幽影"
         },
@@ -44462,6 +46036,18 @@ local Data = {
         },
         Rule_Describe = {
           TextMapContent = "优先备选武器占用中，协战伙伴将使用其他武器"
+        },
+        S01_110201_DESC = {
+          TextMapContent = "<H>芙罗拉</>的[重奏]大于{int}#1层时，每#2秒获得1层[交响]；[交响]的伤害效果命中时，如果目标数量少于{int}#3，额外获得{int}#4点连击点数；<H>第一根源</>效果变化为每消耗1层[交响]，获得1层[花刺]。"
+        },
+        S01_1801_Skill01 = {
+          TextMapContent = "<H>菲娜</>的[“在一个暖和的午后”]效果变化：消耗相等于远程武器[最大弹药量]#1的弹夹弹药（上限{int}#6发），对前方范围内的敌人造成[消耗量×#2]光属性伤害，视为远程武器伤害，并使此次技能造成的伤害提高#4（独立），最多叠加{int}#5次。随后[夜莺]留在原地，每#3秒重复上述效果，长按释放此技能或弹夹内剩余弹药为0时结束并重置伤害提高效果。"
+        },
+        S01_1801_Skill02 = {
+          TextMapContent = "<H>菲娜</>的[喧闹下午茶]效果强化：[夜莺][猎犬][独角兽][蝴蝶]同时出场，为自身和队友附加4种对应属性的#3追加伤害（单一增益），每#1秒对领域内敌人造成#2对应属性伤害各1次，视为远程武器伤害，并触发1次[“故事还没有结束”]（需解锁）。领域持续期间，受到伤害时不会产生僵直，取消领域切换及[“在一个暖和的午后”]的变化效果。"
+        },
+        S01_4201_HeavyAttack01 = {
+          TextMapContent = "<H>煜明</>释放[疑星落]及[星河寥落]时，需消耗{int}#1点神智，并在释放后回到空中，视为释放了1次[玉山崩]。\n连击等级S释放[星河寥落]时，造成的伤害无视目标#2防御，并消耗所有连击点数。"
         },
         SCEREAD_NAME_1000001 = {TextMapContent = " "},
         SCEREAD_NAME_1000002 = {TextMapContent = " "},
@@ -44595,7 +46181,7 @@ local Data = {
           TextMapContent = "无止·凯旋"
         },
         SKILL_10299_03_DESC = {
-          TextMapContent = "召唤物造成伤害时，自身获得获得<H>#1</>点灾厄值。"
+          TextMapContent = "召唤物造成伤害时，自身获得<H>#1</>点灾厄值。"
         },
         SKILL_10299_03_Name = {
           TextMapContent = "无止·溃败"
@@ -44743,17 +46329,63 @@ local Data = {
         },
         SKILL_10603_DESC = {
           TextMapContent = "角色攻击+<H>#1</>。使用此武器进行蓄力攻击时，获得暴击伤害提高<H>#2</>，持续<H>#3</>秒。切换至其他武器时，失去效果。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_10604_DESC",
-    MaxKey = "SKILL_240101_DESC",
-    Loader = function()
-      return {
+        },
         SKILL_10604_DESC = {
           TextMapContent = "攻击范围+<H>#1</>。连击等级提高时，获得1层普通攻击伤害提高<H>#2</>，持续<H>#3</>秒，最多叠加<H>#4</>层。切换至其他武器时，失去效果。"
+        },
+        SKILL_10699_01_DESC = {
+          TextMapContent = "使用此武器造成伤害时，获得<H>#1</>点灾厄值。灾厄值上限为100点。\n灾厄值达到100时，消耗100点灾厄值，自身获得<H>#2</>层[磨砺]：最多5层，远程武器造成的伤害提高<H>#3</>，持续10秒，获得时刷新持续时间。"
+        },
+        SKILL_10699_01_Name = {
+          TextMapContent = "限界·盲目"
+        },
+        SKILL_10699_02_DESC = {
+          TextMapContent = "远程武器造成的伤害暴击时，获得<H>#1</>点灾厄值。"
+        },
+        SKILL_10699_02_Name = {
+          TextMapContent = "限界·波动"
+        },
+        SKILL_10699_03_DESC = {
+          TextMapContent = "远程武器造成的伤害触发时，获得<H>#1</>点灾厄值。"
+        },
+        SKILL_10699_03_Name = {
+          TextMapContent = "无明·冥想"
+        },
+        SKILL_10699_04_DESC = {
+          TextMapContent = "[磨砺]额外获得效果：层数上限+5。且远程武器爆炸范围增加<H>#1</>。"
+        },
+        SKILL_10699_04_Name = {
+          TextMapContent = "限界·感知"
+        },
+        SKILL_10699_05_DESC = {
+          TextMapContent = "[磨砺]额外获得效果：层数上限+5。且普通远程武器射线长度增加<H>#1</>。"
+        },
+        SKILL_10699_05_Name = {
+          TextMapContent = "无明·搏杀"
+        },
+        SKILL_10699_06_DESC = {
+          TextMapContent = "每次获得[磨砺]时，填充弹匣，并生成一个弹药箱；\n[磨砺]层数达到5层时，普通远程武器攻击力提高（不包含同律武器），提高值为限界无明的对应属性的<H>#1</>；\n[磨砺]层数达到10层时，普通远程武器的暴击伤害提高，提高值为限界无明的对应属性的<H>#2</>；\n[磨砺]层数达到15层时，普通远程武器的暴击率提高，提高值为限界无明的对应属性的<H>#3</>。"
+        },
+        SKILL_10699_06_Name = {
+          TextMapContent = "限界·边界"
+        },
+        SKILL_10699_07_DESC = {
+          TextMapContent = "角色攻击+#1"
+        },
+        SKILL_10699_07_Name = {
+          TextMapContent = "无明·破限"
+        },
+        SKILL_10699_08_DESC = {
+          TextMapContent = "自属性追加伤害+#1"
+        },
+        SKILL_10699_08_Name = {
+          TextMapContent = "限界·追斩"
+        },
+        SKILL_10699_09_Name = {
+          TextMapContent = "无明·奋勇"
+        },
+        SKILL_10699_10_Name = {
+          TextMapContent = "限界·心眼"
         },
         SKILL_110001_DESC = {
           TextMapContent = "<H>[仅在作为协战同伴登场时生效]</>\n自身和暗属性队友攻击提高。"
@@ -44877,7 +46509,15 @@ local Data = {
         },
         SKILL_150104_NAME = {
           TextMapContent = "越想越气！！！"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_150105_DESC",
+    MaxKey = "SKILL_320102_DESC",
+    Loader = function()
+      return {
         SKILL_150105_DESC = {
           TextMapContent = "[萨麦尔]蓄力攻击消耗连击点数时，会回复消耗量的#5。\n连击等级S释放[萨麦尔]蓄力攻击后，获得1层[冲动]，持续#1秒，最多叠加#2层，叠加时刷新剩余时间。\n每层[冲动]使自身技能威力提高#3，全属性穿透提高#4。"
         },
@@ -45003,6 +46643,9 @@ local Data = {
         SKILL_20104_DESC = {
           TextMapContent = "暴击伤害+<H>#1</>。使用此武器击败目标时，获得1层暴击率提高<H>#2</>，持续<H>#3</>秒，最多叠加<H>#4</>层。切换至其他武器时，失去效果。"
         },
+        SKILL_20105_DESC = {
+          TextMapContent = "多重射击+<H>#1</>。火属性角色使用此武器射击时，基于该武器触发概率，额外发射1枚子弹，不消耗备弹，命中时造成此武器攻击<H>#2</>的范围伤害。触发此效果时自身和队友获得1层多重射击提高<H>#3</>，持续<H>#4</>秒，最多叠加<H>#5</>层。"
+        },
         SKILL_20201_DESC = {
           TextMapContent = "技能威力+<H>#1</>。"
         },
@@ -45080,6 +46723,9 @@ local Data = {
         },
         SKILL_20306_DESC = {
           TextMapContent = "暴击伤害+<H>#1</>。雷属性角色射击时，自身获得技能威力提高<H>#2</>，退出射击或远程武器蓄力时清除。"
+        },
+        SKILL_20307_DESC = {
+          TextMapContent = "暴击率+<H>#1</>。使用此武器造成的伤害暴击时，有<H>#2</>概率获得1层远程武器伤害提高<H>#3</>，持续<H>#4</>秒，最多叠加<H>#5</>层。切换至其他武器时，失去效果。"
         },
         SKILL_20401_DESC = {
           TextMapContent = "技能耐久+<H>#1</>。"
@@ -45309,15 +46955,7 @@ local Data = {
         },
         SKILL_240101_DESC = {
           TextMapContent = "召唤1个[召唤物·云螭]。[召唤物·云螭]同时最多存在2个。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_240101_NAME",
-    MaxKey = "SKILL_DESC_1103MaxAtk",
-    Loader = function()
-      return {
+        },
         SKILL_240101_NAME = {
           TextMapContent = "提挈浮沉"
         },
@@ -45455,7 +47093,15 @@ local Data = {
         },
         SKILL_320102_DESC = {
           TextMapContent = "对自身周围敌人造成火属性伤害并嘲讽目标。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_320102_NAME",
+    MaxKey = "SKILL_DESC_1502Skill02Radius1",
+    Loader = function()
+      return {
         SKILL_320102_NAME = {
           TextMapContent = "绝望牢笼"
         },
@@ -45506,6 +47152,30 @@ local Data = {
         },
         SKILL_320291_NAME = {
           TextMapContent = "瑰色裙裾"
+        },
+        SKILL_320301_DESC = {
+          TextMapContent = "向前方投掷1颗炸弹，炸弹会在弹跳1次后爆炸。对路径上的敌人造成火属性伤害，且每次弹跳或爆炸时造成火属性伤害。\n当[猫猫头炮台]存在且距离卡嘉超过20米时，释放[今日惊喜！]会在卡嘉当前位置重新创造[猫猫头炮台]。"
+        },
+        SKILL_320301_NAME = {
+          TextMapContent = "今日惊喜！"
+        },
+        SKILL_320302_DESC = {
+          TextMapContent = "在前方创造3个小型[猫猫头炮台]协助作战。\n[猫猫头炮台]存在时持续消耗神智与[毁灭灵感]。神智下降为0或长按终结技可召回[猫猫头炮台]。\n[毁灭灵感]不为0时为[猫猫头炮台]提供伤害提升效果。\n[猫猫头炮台]拥有[速射模式]、[贯穿模式]、[轰炸模式]三种攻击模式，可短按终结技切换攻击模式。在不同攻击模式下对卡嘉自身及友方单位提供不同的增益效果。"
+        },
+        SKILL_320302_NAME = {
+          TextMapContent = "猫猫头出击！"
+        },
+        SKILL_320303_DESC = {
+          TextMapContent = "卡嘉可拥有最多600点的[毁灭灵感]，每次释放[今日惊喜！]时，可获得30点[毁灭灵感]。\n卡嘉的[猫猫头炮台]对敌人造成伤害时，会对其施加1个[灰烬标记]。携带[灰烬标记]的敌人受到来自卡嘉友方的火属性伤害时，会触发[灰烬标记]并受到1次来自卡嘉的伤害。[灰烬标记]触发后2秒内不可再次被施加[灰烬标记]。"
+        },
+        SKILL_320303_NAME = {
+          TextMapContent = "心动印记！"
+        },
+        SKILL_320304_DESC = {
+          TextMapContent = "卡嘉的技能造成伤害时，会基于远程武器的触发概率，对敌人施加火属性额外效果。"
+        },
+        SKILL_320304_NAME = {
+          TextMapContent = "燃起来了！"
         },
         SKILL_330101_DESC = {
           TextMapContent = "攻击自身周围范围内的多名敌人，造成火属性伤害并附加眩晕效果。长按时，持续释放。"
@@ -45891,15 +47561,7 @@ local Data = {
         },
         SKILL_DESC_1103MaxAtk = {
           TextMapContent = "攻击提高上限"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_1103RayDamage",
-    MaxKey = "SKILL_DESC_4103Skill02_Buff02",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_1103RayDamage = {
           TextMapContent = "[悲恸的鸣啸]射线伤害"
         },
@@ -46011,7 +47673,15 @@ local Data = {
         },
         SKILL_DESC_1502Skill02Radius1 = {
           TextMapContent = "强化[日食]伤害半径"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_1502Skill02Radius2",
+    MaxKey = "SKILL_DESC_4301Skill01SecondEnergy",
+    Loader = function()
+      return {
         SKILL_DESC_1502Skill02Radius2 = {
           TextMapContent = "强化[月猎]伤害半径"
         },
@@ -46345,6 +48015,54 @@ local Data = {
         SKILL_DESC_3202Skill02Speed = {
           TextMapContent = "[开酒刀]击飞飞行速度"
         },
+        SKILL_DESC_3203Skill01Explore01Damage = {
+          TextMapContent = "弹跳伤害"
+        },
+        SKILL_DESC_3203Skill01Explore01Range = {
+          TextMapContent = "弹跳伤害范围"
+        },
+        SKILL_DESC_3203Skill01Explore02Damage = {
+          TextMapContent = "爆炸伤害"
+        },
+        SKILL_DESC_3203Skill01Explore02Range = {
+          TextMapContent = "爆炸伤害范围"
+        },
+        SKILL_DESC_3203Skill01Touch03Damage = {
+          TextMapContent = "碰撞伤害"
+        },
+        SKILL_DESC_3203Skill02DamageUpRate = {
+          TextMapContent = "[毁灭灵感]提供伤害提升"
+        },
+        SKILL_DESC_3203Skill02Mod01Buff = {
+          TextMapContent = "[速射模式]技能速度提高"
+        },
+        SKILL_DESC_3203Skill02Mod01Damage = {
+          TextMapContent = "[速射模式]伤害"
+        },
+        SKILL_DESC_3203Skill02Mod02Buff = {
+          TextMapContent = "[贯穿模式]攻击速度提高"
+        },
+        SKILL_DESC_3203Skill02Mod02Damage = {
+          TextMapContent = "[贯穿模式]伤害"
+        },
+        SKILL_DESC_3203Skill02Mod03Buff = {
+          TextMapContent = "[轰炸模式]火属性伤害提升"
+        },
+        SKILL_DESC_3203Skill02Mod03Damage = {
+          TextMapContent = "[轰炸模式]伤害"
+        },
+        SKILL_DESC_3203Skill02Mod03Range = {
+          TextMapContent = "[轰炸模式]伤害范围"
+        },
+        SKILL_DESC_3203Skill02SecSpChangeScd = {
+          TextMapContent = "每秒[毁灭灵感]消耗"
+        },
+        SKILL_DESC_3203Skill03Damage = {
+          TextMapContent = "[灰烬标记]触发伤害"
+        },
+        SKILL_DESC_3203Skill04Rate = {
+          TextMapContent = "效果概率"
+        },
         SKILL_DESC_3301Skill01Num = {
           TextMapContent = "最大攻击目标数量"
         },
@@ -46485,15 +48203,7 @@ local Data = {
         },
         SKILL_DESC_4103Skill02_Buff02 = {
           TextMapContent = "每层[专注][狙击枪]射击神智消耗降低"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_4103Skill02_Button01",
-    MaxKey = "SKILL_DESC_SkillSpeedUpLayer",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_4103Skill02_Button01 = {TextMapContent = "射击"},
         SKILL_DESC_4103Skill02_Button02 = {TextMapContent = "关镜"},
         SKILL_DESC_4103Skill02_CostSp = {
@@ -46559,7 +48269,15 @@ local Data = {
         },
         SKILL_DESC_4301Skill01SecondEnergy = {
           TextMapContent = "[万钧之势]消耗"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_4301Skill02DamageRate",
+    MaxKey = "SKILL_ICON_Damage",
+    Loader = function()
+      return {
         SKILL_DESC_4301Skill02DamageRate = {
           TextMapContent = "伤害传递比例"
         },
@@ -47067,15 +48785,7 @@ local Data = {
         },
         SKILL_DESC_SkillSpeedUpLayer = {
           TextMapContent = "每层技能速度提高"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_SkillSpeedUpTime",
-    MaxKey = "StoryEvent11_Char01",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_SkillSpeedUpTime = {
           TextMapContent = "技能速度提高效果持续时间"
         },
@@ -47145,7 +48855,15 @@ local Data = {
         SKILL_DESC_TriggerProbUpLayer = {
           TextMapContent = "每层触发概率提高"
         },
-        SKILL_ICON_Damage = {TextMapContent = "伤害"},
+        SKILL_ICON_Damage = {TextMapContent = "伤害"}
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_ICON_Defence",
+    MaxKey = "StoryEventName_32",
+    Loader = function()
+      return {
         SKILL_ICON_Defence = {TextMapContent = "防御"},
         SKILL_ICON_Enhance = {TextMapContent = "增益"},
         SKILL_ICON_ExtraFire = {TextMapContent = "散射弹"},
@@ -47259,6 +48977,18 @@ local Data = {
         SearchChannel = {
           TextMapContent = "搜索频道"
         },
+        SeasonBuff_EquipMaterial = {
+          TextMapContent = "装备材料及流光之楔获取量提升"
+        },
+        SeasonBuff_GemPiece = {
+          TextMapContent = "宝石碎片获取量提升"
+        },
+        SeasonBuff_SeasonCoin = {
+          TextMapContent = "迷境古币获取量提升"
+        },
+        SeasonBuff_SeasonExp = {
+          TextMapContent = "升华经验获取量提升"
+        },
         Semicolon = {TextMapContent = "；"},
         Seven = {TextMapContent = "7"},
         SideLine = {
@@ -47307,6 +49037,9 @@ local Data = {
         SkinGacha_Name_Special_8 = {
           TextMapContent = "牵丝织故梦"
         },
+        SkinGacha_Name_Special_9 = {
+          TextMapContent = "诡笑惊魂夜"
+        },
         SkinGacha_Warning_Normal = {
           TextMapContent = "<Title>必定获取金色品质道具</>\n正在进行的寻觅 <highlight>%d</>/90\n\n<Title>常驻万华概率说明</>\n经由寻觅获取金色品质道具的基础概率为<highlight>0.3%%</>，综合概率（含保底）为<highlight>1.42%%</>，至多<highlight>90</>次寻觅必定获取金色品质道具，其中各道具概率如下：\n踏浪舞曲：<highlight>0.427%%</>\n唤日急板：<highlight>0.427%%</>\n纱幕与耳语：<highlight>0.285%%</>\n阳光磨坊：<highlight>0.285%%</>\n经由寻觅获取紫色品质道具的基础概率为<highlight>5.1%%</>，综合概率（含保底）为<highlight>12.46%%</>，至多<highlight>10</>次寻觅必定获取紫色品质道具；\n通过保底获取紫色品质道具的概率为<highlight>99.7%%</>，获取金色品质道具的概率为<highlight>0.3%%</>。\n当触发概率提升、保底等情况时的概率，请以具体规则为准。\n\n<Title>重复获取说明</>\n如果重复获取已拥有的外观，将转化为水色棱镜；重复金色品质角色形象将转化为水色棱镜*<highlight>60</>，重复金色品质武器形象将转化为水色棱镜*<highlight>40</>，重复紫色品质外观将转化为水色棱镜*<highlight>4</>，重复蓝色品质外观将转化为水色棱镜*<highlight>1</>。\n\n<Title>万华继承说明</>\n在<highlight>星光回旋曲</>中的寻觅次数将独立计算，不与其他活动万华合并计算。"
         },
@@ -47334,6 +49067,9 @@ local Data = {
         SkinGacha_Warning_Special_8 = {
           TextMapContent = "<Title>必定获取金色品质道具</>\n正在进行的寻觅 <highlight>%d</>/90\n\n<Title>活动限定万华概率说明</>\n经由寻觅获取金色品质道具的基础概率为<highlight>0.3%%</>，综合概率（含保底）为<highlight>1.42%%</>，至多<highlight>90</>次寻觅必定获取金色品质道具，其中各道具概率如下：\n结丝夜行：<highlight>0.641%%</>\n虹色棱镜*25：<highlight>0.641%%</>\n虹色棱镜*50：<highlight>0.142%%</>\n经由寻觅获取紫色品质道具的基础概率为<highlight>5.1%%</>，综合概率（含保底）为<highlight>12.46%%</>，至多<highlight>10</>次寻觅必定获取紫色品质道具；\n通过保底获取紫色品质道具的概率为<highlight>99.7%%</>，获取金色品质道具的概率为<highlight>0.3%%</>。\n当触发概率提升、保底等情况时的概率，请以具体规则为准。\n\n<Title>重复获取说明</>\n如果重复获取金色品质形象结丝夜行，将转化为虹色棱镜*<highlight>25</>。\n如果重复获取其余已拥有的外观，将转化为水色棱镜；重复紫色品质外观将转化为水色棱镜*<highlight>4</>，重复蓝色品质外观将转化为水色棱镜*<highlight>1</>。\n\n<Title>万华继承说明</>\n在<highlight>牵丝织故梦</>中的寻觅次数将独立计算，不与其他活动万华合并计算。"
         },
+        SkinGacha_Warning_Special_9 = {
+          TextMapContent = "<Title>必定获取金色品质道具</>\n正在进行的寻觅 <highlight>%d</>/90\n\n<Title>活动限定万华概率说明</>\n经由寻觅获取金色品质道具的基础概率为<highlight>0.3%%</>，综合概率（含保底）为<highlight>1.42%%</>，至多<highlight>90</>次寻觅必定获取金色品质道具，其中各道具概率如下：\n恶作剧天使：<highlight>0.641%%</>\n虹色棱镜*25：<highlight>0.641%%</>\n虹色棱镜*50：<highlight>0.142%%</>\n经由寻觅获取紫色品质道具的基础概率为<highlight>5.1%%</>，综合概率（含保底）为<highlight>12.46%%</>，至多<highlight>10</>次寻觅必定获取紫色品质道具；\n通过保底获取紫色品质道具的概率为<highlight>99.7%%</>，获取金色品质道具的概率为<highlight>0.3%%</>。\n当触发概率提升、保底等情况时的概率，请以具体规则为准。\n\n<Title>重复获取说明</>\n如果重复获取金色品质形象恶作剧天使，将转化为虹色棱镜*<highlight>25</>。\n如果重复获取其余已拥有的外观，将转化为水色棱镜；重复紫色品质外观将转化为水色棱镜*<highlight>4</>，重复蓝色品质外观将转化为水色棱镜*<highlight>1</>。\n\n<Title>万华继承说明</>\n在<highlight>诡笑惊魂夜</>中的寻觅次数将独立计算，不与其他活动万华合并计算。"
+        },
         SkinTrialEvent_Des_210101 = {
           TextMapContent = "携手漫舞，让此刻凝为永恒。"
         },
@@ -47345,6 +49081,9 @@ local Data = {
         },
         SkinTrialEvent_Des_Fuluo = {
           TextMapContent = "涉过荆棘遍布的苦海，去往光的彼岸。"
+        },
+        SkinTrialEvent_Des_Kajia = {
+          TextMapContent = "谁能接下这个甜蜜又危险的玩笑呢？"
         },
         SkinTrialEvent_Des_SpLise = {
           TextMapContent = "彻夜的歌谣声中，猎手开始了她的狩猎。"
@@ -47369,6 +49108,9 @@ local Data = {
         },
         SkinTrialEvent_Title_Fushu = {
           TextMapContent = "水色吐息"
+        },
+        SkinTrialEvent_Title_Kajia = {
+          TextMapContent = "恶作剧行动"
         },
         SkinTrialEvent_Title_Saiqi = {
           TextMapContent = "绮梦入夜"
@@ -47599,15 +49341,7 @@ local Data = {
         StoryDungeon05_Title = {
           TextMapContent = "皓京西郊"
         },
-        StoryEvent11_Char01 = {TextMapContent = "凯希"}
-      }
-    end
-  },
-  {
-    MinKey = "StoryEvent11_Char02",
-    MaxKey = "TARGET_DUNGEON_TRAINING_102",
-    Loader = function()
-      return {
+        StoryEvent11_Char01 = {TextMapContent = "凯希"},
         StoryEvent11_Char02 = {TextMapContent = "弗林"},
         StoryEvent11_Char03 = {TextMapContent = "米尔顿"},
         StoryEvent11_Char04 = {
@@ -47643,7 +49377,15 @@ local Data = {
         },
         StoryEventName_32 = {
           TextMapContent = "素羽浸染血色·其一"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "StoryEventName_33",
+    MaxKey = "TERMEXP_1503_Skill02_01",
+    Loader = function()
+      return {
         StoryEventName_33 = {
           TextMapContent = "素羽浸染血色·其二"
         },
@@ -48121,15 +49863,7 @@ local Data = {
         TARGET_DUNGEON_TRAINING_101 = {TextMapContent = "训练"},
         TARGET_DUNGEON_TRAINING_102 = {
           TextMapContent = "消灭所有敌人"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TARGET_DUNGEON_Trial_100",
-    MaxKey = "TERM_5402_Split",
-    Loader = function()
-      return {
+        },
         TARGET_DUNGEON_Trial_100 = {
           TextMapContent = "开启战斗"
         },
@@ -48177,7 +49911,15 @@ local Data = {
         },
         TERMEXP_1503_Skill02_01 = {
           TextMapContent = "继承自身近战武器的属性值，攻击范围提高。[剑非剑]拥有单手剑、重剑、长柄和双刀的攻击模式。使用[剑非剑]进行最后一段普通攻击后，切换至随机的攻击模式并发射自身持有的所有[羽非羽]。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TERMEXP_1503_Skill02_02",
+    MaxKey = "TERM_Rou_10102_SeaborneMoon",
+    Loader = function()
+      return {
         TERMEXP_1503_Skill02_02 = {
           TextMapContent = "最多持有7把。发射后选取随机敌人作为目标，围绕目标飞行并不断飞向目标进行攻击，对路径上的敌人造成光属性伤害，对目标造成3次伤害后消失。造成伤害时基于自身近战武器触发概率以一定倍率结算目标的光属性额外效果的持续伤害。"
         },
@@ -48291,6 +50033,15 @@ local Data = {
         },
         TERMEXP_3202_Skill02 = {
           TextMapContent = "[开酒刀]环绕角色飞行时，对路径上的敌人造成伤害。\n[开酒刀]被击飞后，飞行一定距离后返回，往返途中均能对路径上的敌人造成伤害。\n返回途中如果被[猩红欢宴]的攻击命中，将其向周围的随机目标再次击飞。"
+        },
+        TERMEXP_3203_Skill02_01 = {
+          TextMapContent = "连续发射小型子弹，对命中敌人造成伤害。此模式下提供技能速度提高效果。"
+        },
+        TERMEXP_3203_Skill02_02 = {
+          TextMapContent = "发射1枚贯穿子弹，子弹会穿透命中的敌人并造成伤害。此模式下提供攻击速度提高效果。"
+        },
+        TERMEXP_3203_Skill02_03 = {
+          TextMapContent = "发射1枚炸弹，子弹命中敌人或地面时会发生爆炸并对周围敌人造成伤害。此模式下提供火属性伤害提升效果。"
         },
         TERMEXP_4101_Skill02_01 = {
           TextMapContent = "自身和队友移动速度提高。每秒随机选取自身周围范围内的1名敌人造成雷属性伤害，并轮流附加[正电荷]和[负电荷]，优先选取没有[电荷]的敌人。"
@@ -48571,6 +50322,15 @@ local Data = {
         TERM_3202_Passive01 = {TextMapContent = "酒红伤"},
         TERM_3202_Skill01 = {TextMapContent = "微醺"},
         TERM_3202_Skill02 = {TextMapContent = "开酒刀"},
+        TERM_3203_Skill02_01 = {
+          TextMapContent = "速射模式"
+        },
+        TERM_3203_Skill02_02 = {
+          TextMapContent = "贯穿模式"
+        },
+        TERM_3203_Skill02_03 = {
+          TextMapContent = "轰炸模式"
+        },
         TERM_4101_Skill02_01 = {
           TextMapContent = "电场爆发"
         },
@@ -48647,15 +50407,7 @@ local Data = {
         },
         TERM_5402_Split = {
           TextMapContent = "交织之诗(待包装)"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TERM_Common_AdditionalDmg",
-    MaxKey = "TextMap_AnswerName_120708",
-    Loader = function()
-      return {
+        },
         TERM_Common_AdditionalDmg = {
           TextMapContent = "追加伤害"
         },
@@ -48675,7 +50427,15 @@ local Data = {
           TextMapContent = "微型浮海月"
         },
         TERM_Rou_10102_PhantomDrift = {TextMapContent = "幽浮"},
-        TERM_Rou_10102_SeaborneMoon = {TextMapContent = "浮海月"},
+        TERM_Rou_10102_SeaborneMoon = {TextMapContent = "浮海月"}
+      }
+    end
+  },
+  {
+    MinKey = "TERM_Rou_10102_Stinger",
+    MaxKey = "TextMap_AnswerName_200201",
+    Loader = function()
+      return {
         TERM_Rou_10102_Stinger = {TextMapContent = "蛰刺"},
         TERM_Rou_10102_VeiledMoon = {TextMapContent = "幽月"},
         TERM_Rou_10103_Emission = {TextMapContent = "放射"},
@@ -49195,15 +50955,7 @@ local Data = {
         },
         TextMap_AnswerName_120708 = {
           TextMapContent = "蕾伊的暗杀计划与姐姐的不幸遭遇有关"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TextMap_AnswerName_120709",
-    MaxKey = "Title_10012",
-    Loader = function()
-      return {
+        },
         TextMap_AnswerName_120709 = {
           TextMapContent = "蕾伊寻找约翰森中校的真实目的是报仇"
         },
@@ -49233,7 +50985,15 @@ local Data = {
         },
         TextMap_AnswerName_200201 = {
           TextMapContent = "十六年前的绑架案"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TextMap_AnswerName_200202",
+    MaxKey = "Title_10011",
+    Loader = function()
+      return {
         TextMap_AnswerName_200202 = {
           TextMapContent = "十六年前吉赛尔从卫戍部队离职"
         },
@@ -49477,8 +51237,26 @@ local Data = {
         Text_Same = {
           TextMapContent = "消耗素材"
         },
+        Text_SeasonAbyss = {
+          TextMapContent = "螺旋迷境（「步入梦乡」活动）"
+        },
+        Text_SeasonDepute = {
+          TextMapContent = "委托（「步入梦乡」活动）"
+        },
+        Text_SeasonEquipBreakdown = {
+          TextMapContent = "分解升华装备"
+        },
+        Text_SeasonNestBoss = {
+          TextMapContent = "梦魇迷境（「步入梦乡」活动）"
+        },
+        Text_SeasonQuest = {
+          TextMapContent = "完成旅程任务获取"
+        },
         Text_SellWeapon = {
           TextMapContent = "背包分解特定类型武器获得"
+        },
+        Text_TopLevel = {
+          TextMapContent = "提升升华等级获取"
         },
         Text_WeeklyDungeon = {
           TextMapContent = "通过悬赏委托获得"
@@ -49745,6 +51523,21 @@ local Data = {
         TitleFrame_10059 = {
           TextMapContent = "B级狩月人·7"
         },
+        TitleFrame_10060 = {
+          TextMapContent = "SSS级狩月人·8"
+        },
+        TitleFrame_10061 = {
+          TextMapContent = "SS级狩月人·8"
+        },
+        TitleFrame_10062 = {
+          TextMapContent = "S级狩月人·8"
+        },
+        TitleFrame_10063 = {
+          TextMapContent = "A级狩月人·8"
+        },
+        TitleFrame_10064 = {
+          TextMapContent = "B级狩月人·8"
+        },
         TitleFrame_Des = {
           TextMapContent = "可在称号样式中佩戴"
         },
@@ -49758,18 +51551,18 @@ local Data = {
         Title_10008 = {TextMapContent = "觉醒的"},
         Title_10009 = {TextMapContent = "勤奋的"},
         Title_10010 = {TextMapContent = "野兽的"},
-        Title_10011 = {TextMapContent = "相逢的"},
-        Title_10012 = {
-          TextMapContent = "闪闪发亮的"
-        }
+        Title_10011 = {TextMapContent = "相逢的"}
       }
     end
   },
   {
-    MinKey = "Title_10013",
-    MaxKey = "Title_20082",
+    MinKey = "Title_10012",
+    MaxKey = "Title_20081",
     Loader = function()
       return {
+        Title_10012 = {
+          TextMapContent = "闪闪发亮的"
+        },
         Title_10013 = {
           TextMapContent = "魔灵们的"
         },
@@ -50098,16 +51891,16 @@ local Data = {
         Title_20078 = {TextMapContent = "塔比瑟"},
         Title_20079 = {TextMapContent = "扶疏"},
         Title_20080 = {TextMapContent = "琳恩"},
-        Title_20081 = {TextMapContent = "希尔妲"},
-        Title_20082 = {TextMapContent = "耶尔"}
+        Title_20081 = {TextMapContent = "希尔妲"}
       }
     end
   },
   {
-    MinKey = "Title_20083",
-    MaxKey = "UIGuide_HardBoss_02",
+    MinKey = "Title_20082",
+    MaxKey = "Title_Talent_100167",
     Loader = function()
       return {
+        Title_20082 = {TextMapContent = "耶尔"},
         Title_20083 = {TextMapContent = "奥利弗"},
         Title_20084 = {TextMapContent = "海尔法"},
         Title_20085 = {TextMapContent = "卡米拉"},
@@ -50144,7 +51937,850 @@ local Data = {
           TextMapContent = "可在称号中佩戴"
         },
         Title_Des_Limited = {
-          TextMapContent = "可在称号中佩戴（2026-12-30 05:00:00 到期）"
+          TextMapContent = "可在称号中佩戴（2027-02-10 05:00:00 到期）"
+        },
+        Title_TalentType_1 = {
+          TextMapContent = "普通节点"
+        },
+        Title_TalentType_2 = {
+          TextMapContent = "低级节点"
+        },
+        Title_TalentType_3 = {
+          TextMapContent = "中级节点"
+        },
+        Title_TalentType_4 = {
+          TextMapContent = "高级节点"
+        },
+        Title_Talent_100001 = {TextMapContent = "攻击"},
+        Title_Talent_100002 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100003 = {TextMapContent = "防御"},
+        Title_Talent_100004 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100005 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100006 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100007 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100008 = {
+          TextMapContent = "技能威力"
+        },
+        Title_Talent_100009 = {
+          TextMapContent = "技能效益"
+        },
+        Title_Talent_100010 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100011 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100012 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100013 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100014 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100015 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100016 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100017 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100018 = {
+          TextMapContent = "技能持续"
+        },
+        Title_Talent_100019 = {
+          TextMapContent = "技能范围"
+        },
+        Title_Talent_100020 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100021 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100022 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100023 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100024 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100025 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100026 = {TextMapContent = "攻击"},
+        Title_Talent_100027 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100028 = {TextMapContent = "背水"},
+        Title_Talent_100029 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100030 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100031 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100032 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100033 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100034 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100035 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100036 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100037 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100038 = {TextMapContent = "昂扬"},
+        Title_Talent_100039 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100040 = {TextMapContent = "攻击"},
+        Title_Talent_100041 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100042 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100043 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100044 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100045 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100046 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100047 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100048 = {
+          TextMapContent = "充盈威力"
+        },
+        Title_Talent_100049 = {
+          TextMapContent = "技能持续"
+        },
+        Title_Talent_100050 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100051 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100052 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100053 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100054 = {TextMapContent = "攻击"},
+        Title_Talent_100055 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100056 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100057 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100058 = {TextMapContent = "背水"},
+        Title_Talent_100059 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100060 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100061 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100062 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100063 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100064 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100065 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100066 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100067 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100068 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100069 = {
+          TextMapContent = "充盈威力"
+        },
+        Title_Talent_100070 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100071 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100072 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100073 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100074 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100075 = {TextMapContent = "攻击"},
+        Title_Talent_100076 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100077 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100078 = {
+          TextMapContent = "技能持续"
+        },
+        Title_Talent_100079 = {TextMapContent = "背水"},
+        Title_Talent_100080 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100081 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100082 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100083 = {TextMapContent = "攻击"},
+        Title_Talent_100084 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100085 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100086 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100087 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100088 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100089 = {
+          TextMapContent = "充盈威力"
+        },
+        Title_Talent_100090 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100091 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100092 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100093 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100094 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100095 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100096 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100097 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100098 = {
+          TextMapContent = "技能持续"
+        },
+        Title_Talent_100099 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100100 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100101 = {TextMapContent = "攻击"},
+        Title_Talent_100102 = {TextMapContent = "防御"},
+        Title_Talent_100103 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100104 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100105 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100106 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100107 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100108 = {
+          TextMapContent = "技能威力"
+        },
+        Title_Talent_100109 = {
+          TextMapContent = "技能效益"
+        },
+        Title_Talent_100110 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100111 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100112 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100113 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100114 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100115 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100116 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100117 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100118 = {
+          TextMapContent = "技能持续"
+        },
+        Title_Talent_100119 = {
+          TextMapContent = "技能范围"
+        },
+        Title_Talent_100120 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100121 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100122 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100123 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100124 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100125 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100126 = {TextMapContent = "攻击"},
+        Title_Talent_100127 = {TextMapContent = "防御"},
+        Title_Talent_100128 = {TextMapContent = "昂扬"},
+        Title_Talent_100129 = {TextMapContent = "背水"},
+        Title_Talent_100130 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100131 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100132 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100133 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100134 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100135 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100136 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100137 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100138 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100139 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100140 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100141 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100142 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100143 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100144 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100145 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100146 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100147 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100148 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100149 = {
+          TextMapContent = "充盈威力"
+        },
+        Title_Talent_100150 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100151 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100152 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100153 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100154 = {TextMapContent = "攻击"},
+        Title_Talent_100155 = {TextMapContent = "防御"},
+        Title_Talent_100156 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100157 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100158 = {
+          TextMapContent = "技能效益"
+        },
+        Title_Talent_100159 = {
+          TextMapContent = "技能范围"
+        },
+        Title_Talent_100160 = {TextMapContent = "攻击"},
+        Title_Talent_100161 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100162 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100163 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100164 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100165 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100166 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100167 = {
+          TextMapContent = "武器触发概率"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Title_Talent_100168",
+    MaxKey = "UIGuide_BattleWheel_2_Phone",
+    Loader = function()
+      return {
+        Title_Talent_100168 = {TextMapContent = "背水"},
+        Title_Talent_100169 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100170 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100171 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100172 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100173 = {TextMapContent = "攻击"},
+        Title_Talent_100174 = {TextMapContent = "防御"},
+        Title_Talent_100175 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100176 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100177 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100178 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100179 = {
+          TextMapContent = "充盈威力"
+        },
+        Title_Talent_100180 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100181 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100182 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100183 = {TextMapContent = "攻击"},
+        Title_Talent_100184 = {TextMapContent = "防御"},
+        Title_Talent_100185 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100186 = {TextMapContent = "防御"},
+        Title_Talent_100187 = {TextMapContent = "防御"},
+        Title_Talent_100188 = {
+          TextMapContent = "技能效益"
+        },
+        Title_Talent_100189 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100190 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100191 = {TextMapContent = "防御"},
+        Title_Talent_100192 = {TextMapContent = "防御"},
+        Title_Talent_100193 = {TextMapContent = "防御"},
+        Title_Talent_100194 = {TextMapContent = "防御"},
+        Title_Talent_100195 = {TextMapContent = "防御"},
+        Title_Talent_100196 = {TextMapContent = "防御"},
+        Title_Talent_100197 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100198 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100199 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100200 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100201 = {TextMapContent = "攻击"},
+        Title_Talent_100202 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100203 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100204 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100205 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100206 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100207 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100208 = {
+          TextMapContent = "技能威力"
+        },
+        Title_Talent_100209 = {
+          TextMapContent = "技能效益"
+        },
+        Title_Talent_100210 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100211 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100212 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100213 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100214 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100215 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100216 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100217 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100218 = {
+          TextMapContent = "技能范围"
+        },
+        Title_Talent_100219 = {TextMapContent = "昂扬"},
+        Title_Talent_100220 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100221 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100222 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100223 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100224 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100225 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100226 = {TextMapContent = "攻击"},
+        Title_Talent_100227 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100228 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100229 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100230 = {TextMapContent = "攻击"},
+        Title_Talent_100231 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100232 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100233 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100234 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100235 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100236 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100237 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100238 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100239 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100240 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100241 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100242 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100243 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100244 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100245 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100246 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100247 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100248 = {
+          TextMapContent = "充盈威力"
+        },
+        Title_Talent_100249 = {
+          TextMapContent = "技能威力"
+        },
+        Title_Talent_100250 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100251 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100252 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100253 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100254 = {TextMapContent = "攻击"},
+        Title_Talent_100255 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100256 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100257 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100258 = {
+          TextMapContent = "技能范围"
+        },
+        Title_Talent_100259 = {TextMapContent = "昂扬"},
+        Title_Talent_100260 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100261 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100262 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100263 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100264 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100265 = {
+          TextMapContent = "武器暴击伤害"
+        },
+        Title_Talent_100266 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100267 = {
+          TextMapContent = "武器攻击力"
+        },
+        Title_Talent_100268 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100269 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100270 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100271 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100272 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100273 = {TextMapContent = "攻击"},
+        Title_Talent_100274 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100275 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100276 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100277 = {
+          TextMapContent = "武器触发概率"
+        },
+        Title_Talent_100278 = {
+          TextMapContent = "技能威力"
+        },
+        Title_Talent_100279 = {TextMapContent = "昂扬"},
+        Title_Talent_100280 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100281 = {TextMapContent = "攻击"},
+        Title_Talent_100282 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100283 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100284 = {TextMapContent = "攻击"},
+        Title_Talent_100285 = {
+          TextMapContent = "最大生命"
+        },
+        Title_Talent_100286 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100287 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100288 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100289 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100290 = {
+          TextMapContent = "武器暴击率"
+        },
+        Title_Talent_100291 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100292 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100293 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100294 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100295 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100296 = {
+          TextMapContent = "最大护盾"
+        },
+        Title_Talent_100297 = {
+          TextMapContent = "最大神智"
+        },
+        Title_Talent_100298 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100299 = {
+          TextMapContent = "造成伤害"
+        },
+        Title_Talent_100300 = {
+          TextMapContent = "最大生命"
+        },
+        Title_TopLevel_1 = {
+          TextMapContent = "升华阶段·一"
+        },
+        Title_TopLevel_2 = {
+          TextMapContent = "升华阶段·二"
+        },
+        Title_TopLevel_3 = {
+          TextMapContent = "升华阶段·三"
         },
         Toast_Access_HardBossUnlock = {
           TextMapContent = "未解锁当前难度的梦魇残声"
@@ -50333,7 +52969,15 @@ local Data = {
         },
         UIGuide_BattleWheel_2_Phone = {
           TextMapContent = "点击按钮即可呼唤同伴。同伴会跟随当前操控角色，与其共同战斗。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Biography",
+    MaxKey = "UIGuide_QueXie_2_Phone",
+    Loader = function()
+      return {
         UIGuide_Biography = {
           TextMapContent = "人物小传详细记述了世界各地人物的生平。当你深入了解他们，便能解锁这些人物的小传。"
         },
@@ -50657,15 +53301,7 @@ local Data = {
         },
         UIGuide_HardBoss_02 = {
           TextMapContent = "梦魇残声挑战中的首领敌人拥有更强大的战斗力，<H>每周</>共可从梦魇残声挑战中获得<H>5次</>奖励。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_Hook_PC",
-    MaxKey = "UIGuide_Title_ImpressionSystem_2",
-    Loader = function()
-      return {
+        },
         UIGuide_Hook_PC = {
           TextMapContent = "世界各处分布着钩索锚点。按&Interactive&使用钩索，快速移动。"
         },
@@ -50941,7 +53577,15 @@ local Data = {
         },
         UIGuide_QueXie_2_Phone = {
           TextMapContent = "召唤牵机方枢·却邪后，按按钮可以发射激光，与特定的机关产生交互。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Reading",
+    MaxKey = "UIGuide_WangXi_2",
+    Loader = function()
+      return {
         UIGuide_Reading = {
           TextMapContent = "散落在各处的书籍、手记、信件等，可阅读。"
         },
@@ -50992,6 +53636,60 @@ local Data = {
         },
         UIGuide_Saiqi_2_Phone = {
           TextMapContent = "点击按钮，赛琪进入[破茧]状态，获得飞行能力。[破茧]状态中只能使用技能和进行射击。[破茧]状态中，[抽茧成梦]被替换为[逐光]：向前突进，发射[浮光鳞粉]，自动锁定随机敌人，命中造成风属性伤害。"
+        },
+        UIGuide_SeasonAbyss_1 = {
+          TextMapContent = "螺旋迷境分为获取资源的<H>丰饶的迷境</>和排行竞速的<H>荣耀的迷境</>。\n通关任意迷境可解锁更高层数，剩余时间越多，解锁的层数越多，最高可挑战<H>250层</>。"
+        },
+        UIGuide_SeasonAbyss_2 = {
+          TextMapContent = "完成丰饶的迷境中的局内挑战，可获得额外掉落加成。\n击败怪物可获得积分，达到指定积分后解锁下一区域。\n累计积分达到进度槽要求值后会出现首领，击败首领即可完成本层挑战。"
+        },
+        UIGuide_SeasonAbyss_3 = {
+          TextMapContent = "完成荣耀的迷境，可获得排行成绩。\n单人挑战可参与总榜，并根据使用角色参与角色分组排名；多人挑战可参与多人排名。\n总榜和角色A组榜的玩家，还有机会获得周期奖励。"
+        },
+        UIGuide_SeasonBag_1 = {
+          TextMapContent = "旅程中获得的装备与道具均存放于背包中"
+        },
+        UIGuide_SeasonBag_2 = {
+          TextMapContent = "背包容量有上限，超过上限的物品存放于临时背包中"
+        },
+        UIGuide_SeasonBoss_1 = {
+          TextMapContent = "点击左下角难度按钮切换挑战难度，难度越高，首领越强，宝箱奖励越好。"
+        },
+        UIGuide_SeasonBoss_2 = {
+          TextMapContent = "击败首领后会出现对应宝箱。\n请在倒计时结束前，消耗对应钥匙开启宝箱，领取奖励。"
+        },
+        UIGuide_SeasonEquipment_1 = {
+          TextMapContent = "选中装备查看详细信息"
+        },
+        UIGuide_SeasonEquipment_2 = {
+          TextMapContent = "可在装备改造界面中提升装备"
+        },
+        UIGuide_SeasonEquipment_4 = {
+          TextMapContent = "回收——可以分解物品获得材料，或出售物品获得资源"
+        },
+        UIGuide_SeasonEquipment_5 = {
+          TextMapContent = "镶嵌——可为放入的装备添加镶孔、镶嵌宝石、拆取镶嵌的宝石"
+        },
+        UIGuide_SeasonEquipment_6 = {
+          TextMapContent = "精锻——提升物品的词缀数值"
+        },
+        UIGuide_SeasonEquipment_7 = {
+          TextMapContent = "附魔——用新的词缀替换一条已有的词缀"
+        },
+        UIGuide_SeasonEquipment_8 = {
+          TextMapContent = "淬炼——为装备新增一条词缀"
+        },
+        UIGuide_SeasonQuest_1 = {
+          TextMapContent = "完成旅程关键任务并领取奖励，以解锁下一阶段任务"
+        },
+        UIGuide_SeasonQuest_2 = {
+          TextMapContent = "旅程增益可通过完成旅程任务获得的旅程记录升级，以提升各类物品的获取量"
+        },
+        UIGuide_SeasonTalent_1 = {
+          TextMapContent = "完成委托、螺旋迷境、梦魇迷境可获得升华经验，提升升华等级，可获得天赋密钥，以解锁天赋，获得大量属性加成"
+        },
+        UIGuide_SeasonTalent_2 = {
+          TextMapContent = "激活高级节点后，可使用螺旋迷境获得的升级密钥升级节点。节点达到特定等级后，可解锁额外属性加成"
         },
         UIGuide_Shadow_1 = {
           TextMapContent = "使用<H>协战印记</>可呼唤同伴协助战斗。在呼唤同伴之前，需要在整备界面进入战术背包配置，将对应角色的协战印记拖拽进战术背包中。"
@@ -51253,15 +53951,7 @@ local Data = {
         UIGuide_Title_ImpressionSystem_1 = {TextMapContent = "印象"},
         UIGuide_Title_ImpressionSystem_2 = {
           TextMapContent = "印象五维"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_Title_ImpressionSystem_3",
-    MaxKey = "UI_Accessory_Desc_10105",
-    Loader = function()
-      return {
+        },
         UIGuide_Title_ImpressionSystem_3 = {TextMapContent = "蛋皎"},
         UIGuide_Title_LayeredMap_1 = {
           TextMapContent = "分层地图"
@@ -51336,6 +54026,21 @@ local Data = {
           TextMapContent = "髓动轮的自动复原"
         },
         UIGuide_Title_Run = {TextMapContent = "冲刺"},
+        UIGuide_Title_SeasonAbyss_2 = {
+          TextMapContent = "丰饶的迷境"
+        },
+        UIGuide_Title_SeasonAbyss_3 = {
+          TextMapContent = "荣耀的迷境"
+        },
+        UIGuide_Title_SeasonBag = {
+          TextMapContent = "赛季背包"
+        },
+        UIGuide_Title_SeasonBoss_2 = {
+          TextMapContent = "宝箱奖励"
+        },
+        UIGuide_Title_SeasonEquipment = {
+          TextMapContent = "赛季装备"
+        },
         UIGuide_Title_Shadow_1 = {
           TextMapContent = "协战同伴"
         },
@@ -51452,7 +54157,15 @@ local Data = {
         },
         UIGuide_WangXi_2 = {
           TextMapContent = "往隙中遍布着忘川水。若是沾染了忘川水，生命值流逝速度会大幅加快。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_WangXi_3",
+    MaxKey = "UI_Accessory_Desc_12138",
+    Loader = function()
+      return {
         UIGuide_WangXi_3 = {
           TextMapContent = "合理利用灯花形成的安全区域，是走出往隙的关键。"
         },
@@ -51827,15 +54540,7 @@ local Data = {
         },
         UI_Accessory_Desc_10105 = {
           TextMapContent = "这就是真正的猫咪音乐。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Desc_10106",
-    MaxKey = "UI_Accessory_Desc_90003",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Desc_10106 = {
           TextMapContent = "神将躯体弃于人间，化作不息的余温。"
         },
@@ -51914,11 +54619,20 @@ local Data = {
         UI_Accessory_Desc_10131 = {
           TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在猫耳的面前都会显得黯淡无光，这就是猫耳那让人无法拒绝的魔力。"
         },
+        UI_Accessory_Desc_10145 = {
+          TextMapContent = "祝福的拖尾划过地面，勾勒出一条通往幸福的道路。"
+        },
         UI_Accessory_Desc_10155 = {
           TextMapContent = "即使面对未知的猎物，猎人也能从它身上取下属于自己的战利品。"
         },
         UI_Accessory_Desc_10159 = {
           TextMapContent = "提起木偶，不断舞动。"
+        },
+        UI_Accessory_Desc_10166 = {
+          TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在兔耳朵的面前都会显得黯淡无光，这就是兔耳朵那让人无法拒绝的魔力……这台词总感觉在哪里说过，应该是错觉吧。"
+        },
+        UI_Accessory_Desc_10170 = {
+          TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在熊耳朵的面前都会显得黯淡无光，这就是熊耳朵那让人无法拒绝的魔力……这台词总感觉在哪里说过，应该是错觉吧。"
         },
         UI_Accessory_Desc_11002 = {
           TextMapContent = "盛放的烟花载着我的灵魂，沉入孤独的星海。"
@@ -51943,6 +54657,9 @@ local Data = {
         },
         UI_Accessory_Desc_11010 = {
           TextMapContent = "于亡骸中绽放。"
+        },
+        UI_Accessory_Desc_11011 = {
+          TextMapContent = "盛放在毁灭的尽头。"
         },
         UI_Accessory_Desc_12001 = {
           TextMapContent = "这青蓝的茶盏，装的是半生风雨，端的是一顶山河。"
@@ -52030,7 +54747,15 @@ local Data = {
         },
         UI_Accessory_Desc_12138 = {
           TextMapContent = "仅用装饰，不可食用。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Desc_13005",
+    MaxKey = "UI_Accessory_Name_10021",
+    Loader = function()
+      return {
         UI_Accessory_Desc_13005 = {
           TextMapContent = "以夜色为面，敛尽江湖烟雨。"
         },
@@ -52042,6 +54767,9 @@ local Data = {
         },
         UI_Accessory_Desc_13057 = {
           TextMapContent = "聆听发条的回响。"
+        },
+        UI_Accessory_Desc_13064 = {
+          TextMapContent = "灵动、可爱、活泼、美丽……世上一切对美好的形容词在狐狸尾巴的面前都会显得黯淡无光，这就是狐狸尾巴那让人无法拒绝的魔力……这台词总感觉在哪里说过，应该是错觉吧。"
         },
         UI_Accessory_Desc_20001 = {
           TextMapContent = "智慧的圆嵌进精准的框，无限放大着佩戴者睿智的气息。"
@@ -52136,6 +54864,9 @@ local Data = {
         UI_Accessory_Desc_20082 = {
           TextMapContent = "连夜色也会为面纱之后的浅笑倾倒。"
         },
+        UI_Accessory_Desc_20099 = {
+          TextMapContent = "松软可口的面包，注意不要掉到地上。"
+        },
         UI_Accessory_Desc_20102 = {
           TextMapContent = "迎接沉默的告别。"
         },
@@ -52144,6 +54875,12 @@ local Data = {
         },
         UI_Accessory_Desc_20110 = {
           TextMapContent = "穿行于死亡的时代。"
+        },
+        UI_Accessory_Desc_20113 = {
+          TextMapContent = "扑通扑通，这是恶作剧得逞之后兴奋的脉动。"
+        },
+        UI_Accessory_Desc_20117 = {
+          TextMapContent = "可爱的面容也藏不住眼底的狡黠。"
         },
         UI_Accessory_Desc_21002 = {
           TextMapContent = "在群星间穿行，聆听亘古的呢喃。"
@@ -52186,6 +54923,18 @@ local Data = {
         },
         UI_Accessory_Desc_21020 = {
           TextMapContent = "蛛丝在空中摇曳，勾勒出猎手的轮廓。"
+        },
+        UI_Accessory_Desc_21021 = {
+          TextMapContent = "在敌人的心头，刻入自己的轨迹。"
+        },
+        UI_Accessory_Desc_21022 = {
+          TextMapContent = "身后洒落的星尘与飞羽，是信仰播散人间时留下的余烬。"
+        },
+        UI_Accessory_Desc_21023 = {
+          TextMapContent = "在敌人的心头，刻入自己的轨迹。"
+        },
+        UI_Accessory_Desc_21024 = {
+          TextMapContent = "身后洒落的星尘与飞羽，是信仰播散人间时留下的余烬。"
         },
         UI_Accessory_Desc_30001 = {
           TextMapContent = "一盏提灯，将光明带在身边，让安心常伴旅途。"
@@ -52240,6 +54989,9 @@ local Data = {
         },
         UI_Accessory_Desc_30033 = {
           TextMapContent = "不可对人使用！"
+        },
+        UI_Accessory_Desc_30066 = {
+          TextMapContent = "典雅精致的小包，装着玫瑰之下的秘密。"
         },
         UI_Accessory_Desc_31001 = {
           TextMapContent = "可变更胜利动作。"
@@ -52340,6 +55092,9 @@ local Data = {
         UI_Accessory_Desc_40094 = {
           TextMapContent = "不要回头，就在你身后。"
         },
+        UI_Accessory_Desc_40101 = {
+          TextMapContent = "捣蛋的心就是你的魔法。"
+        },
         UI_Accessory_Desc_50004 = {TextMapContent = " "},
         UI_Accessory_Desc_60001 = {TextMapContent = " "},
         UI_Accessory_Desc_60002 = {
@@ -52390,6 +55145,18 @@ local Data = {
         UI_Accessory_Desc_70087 = {
           TextMapContent = "丝线编织的花朵，引渡着迷失在夜色中的亡灵。"
         },
+        UI_Accessory_Desc_70088 = {
+          TextMapContent = "新的邪恶计划，总是一步一步想出来的。"
+        },
+        UI_Accessory_Desc_70089 = {
+          TextMapContent = "新的邪恶计划，总是一步一步想出来的。"
+        },
+        UI_Accessory_Desc_70090 = {
+          TextMapContent = "新的邪恶计划，总是一步一步想出来的。"
+        },
+        UI_Accessory_Desc_70091 = {
+          TextMapContent = "新的邪恶计划，总是一步一步想出来的。"
+        },
         UI_Accessory_Desc_80001 = {
           TextMapContent = "蝴蝶衔着三色堇，等待着主人翁的到来，奏响舞会的序章。"
         },
@@ -52423,6 +55190,9 @@ local Data = {
         UI_Accessory_Desc_80070 = {
           TextMapContent = "即使化为白骨，也请不要忘记飞翔。"
         },
+        UI_Accessory_Desc_80074 = {
+          TextMapContent = "与本喵签订契约吧喵。"
+        },
         UI_Accessory_Desc_90001 = {
           TextMapContent = "贝蕾妮卡喜爱的披风。当海风吹来，它便会猎猎作响，如海鸟在静默中张开羽翼。"
         },
@@ -52431,15 +55201,7 @@ local Data = {
         },
         UI_Accessory_Desc_90003 = {
           TextMapContent = "背部的腕足是女孩臂展的延伸，是大盗灵巧的帮手。它陪伴着女孩，在每一座城市的夜幕下恣意嬉闹。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Desc_90004",
-    MaxKey = "UI_Accessory_Name_12004",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Desc_90004 = {
           TextMapContent = "交织的皮革如同锁链，背负它们，去惩戒所有罪恶吧。"
         },
@@ -52583,7 +55345,15 @@ local Data = {
         },
         UI_Accessory_Name_10021 = {
           TextMapContent = "开天英魂·鎏金"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_10022",
+    MaxKey = "UI_Accessory_Name_12135",
+    Loader = function()
+      return {
         UI_Accessory_Name_10022 = {
           TextMapContent = "开天英魂·铅灰"
         },
@@ -52986,6 +55756,27 @@ local Data = {
         UI_Accessory_Name_10161 = {
           TextMapContent = "提线人偶·铅灰"
         },
+        UI_Accessory_Name_10166 = {
+          TextMapContent = "兔兔发饰·锈红"
+        },
+        UI_Accessory_Name_10167 = {
+          TextMapContent = "兔兔发饰·绛紫"
+        },
+        UI_Accessory_Name_10168 = {
+          TextMapContent = "兔兔发饰·黛蓝"
+        },
+        UI_Accessory_Name_10169 = {
+          TextMapContent = "兔兔发饰·杏黄"
+        },
+        UI_Accessory_Name_10170 = {
+          TextMapContent = "熊熊发饰·焦糖"
+        },
+        UI_Accessory_Name_10171 = {
+          TextMapContent = "熊熊发饰·涅白"
+        },
+        UI_Accessory_Name_10172 = {
+          TextMapContent = "熊熊发饰·墨玉"
+        },
         UI_Accessory_Name_11002 = {
           TextMapContent = "星河盛放"
         },
@@ -53010,6 +55801,9 @@ local Data = {
         UI_Accessory_Name_11010 = {
           TextMapContent = "骨冢爆破·黛蓝"
         },
+        UI_Accessory_Name_11011 = {
+          TextMapContent = "邪魅心跳"
+        },
         UI_Accessory_Name_12001 = {TextMapContent = "釉色铭"},
         UI_Accessory_Name_12002 = {TextMapContent = "雨中行"},
         UI_Accessory_Name_12003 = {
@@ -53017,15 +55811,7 @@ local Data = {
         },
         UI_Accessory_Name_12004 = {
           TextMapContent = "柔风吹拂"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_12005",
-    MaxKey = "UI_Accessory_Name_20106",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_12005 = {
           TextMapContent = "晨间致候"
         },
@@ -53139,7 +55925,15 @@ local Data = {
         },
         UI_Accessory_Name_12135 = {
           TextMapContent = "捣蛋南瓜·杏黄"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_12136",
+    MaxKey = "UI_Accessory_Name_21018",
+    Loader = function()
+      return {
         UI_Accessory_Name_12136 = {
           TextMapContent = "捣蛋南瓜·锈红"
         },
@@ -53264,7 +56058,7 @@ local Data = {
           TextMapContent = "暮色梦魇·白樱"
         },
         UI_Accessory_Name_13039 = {
-          TextMapContent = "修女主题配饰.红（待包装）"
+          TextMapContent = "圣洁遗骸·锈红"
         },
         UI_Accessory_Name_13040 = {
           TextMapContent = "圣洁遗骸·涅白"
@@ -53280,6 +56074,18 @@ local Data = {
         },
         UI_Accessory_Name_13044 = {
           TextMapContent = "野性尾巴·铅灰"
+        },
+        UI_Accessory_Name_13045 = {
+          TextMapContent = "誓约拖尾·涅白"
+        },
+        UI_Accessory_Name_13046 = {
+          TextMapContent = "誓约拖尾·黛蓝"
+        },
+        UI_Accessory_Name_13047 = {
+          TextMapContent = "誓约拖尾·锈红"
+        },
+        UI_Accessory_Name_13048 = {
+          TextMapContent = "誓约拖尾·墨玉"
         },
         UI_Accessory_Name_13050 = {
           TextMapContent = "碧波尾巴·涅白"
@@ -53310,6 +56116,27 @@ local Data = {
         },
         UI_Accessory_Name_13059 = {
           TextMapContent = "魔法发条·铅灰"
+        },
+        UI_Accessory_Name_13060 = {
+          TextMapContent = "衔光飞羽腰饰·铅灰"
+        },
+        UI_Accessory_Name_13061 = {
+          TextMapContent = "衔光飞羽腰饰·白樱"
+        },
+        UI_Accessory_Name_13062 = {
+          TextMapContent = "衔光飞羽腰饰·鎏金"
+        },
+        UI_Accessory_Name_13063 = {
+          TextMapContent = "衔光飞羽腰饰·绛紫"
+        },
+        UI_Accessory_Name_13064 = {
+          TextMapContent = "灵狐绒尾·涅白"
+        },
+        UI_Accessory_Name_13065 = {
+          TextMapContent = "灵狐绒尾·锈红"
+        },
+        UI_Accessory_Name_13066 = {
+          TextMapContent = "灵狐绒尾·墨玉"
         },
         UI_Accessory_Name_20001 = {
           TextMapContent = "圆框眼镜·本色"
@@ -53476,6 +56303,9 @@ local Data = {
         UI_Accessory_Name_20056 = {
           TextMapContent = "风师护目·墨玉"
         },
+        UI_Accessory_Name_20057 = {
+          TextMapContent = "早餐面包·涅白"
+        },
         UI_Accessory_Name_20058 = {
           TextMapContent = "风师护目·黛蓝"
         },
@@ -53558,7 +56388,7 @@ local Data = {
           TextMapContent = "圣洁光辉·晴蓝"
         },
         UI_Accessory_Name_20085 = {
-          TextMapContent = "修女-脸部-红（待包装）"
+          TextMapContent = "圣洁光辉·锈红"
         },
         UI_Accessory_Name_20086 = {
           TextMapContent = "轻语面纱·墨玉"
@@ -53599,6 +56429,15 @@ local Data = {
         UI_Accessory_Name_20098 = {
           TextMapContent = "惑夜轻纱·白樱"
         },
+        UI_Accessory_Name_20099 = {
+          TextMapContent = "早餐面包·薄荷"
+        },
+        UI_Accessory_Name_20100 = {
+          TextMapContent = "早餐面包·焦糖"
+        },
+        UI_Accessory_Name_20101 = {
+          TextMapContent = "早餐面包·白樱"
+        },
         UI_Accessory_Name_20102 = {
           TextMapContent = "缄默覆面·黛蓝"
         },
@@ -53613,15 +56452,7 @@ local Data = {
         },
         UI_Accessory_Name_20106 = {
           TextMapContent = "骨冢花·涅白"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_20107",
-    MaxKey = "UI_Accessory_Name_70005",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_20107 = {
           TextMapContent = "骨冢花·绛紫"
         },
@@ -53639,6 +56470,27 @@ local Data = {
         },
         UI_Accessory_Name_20112 = {
           TextMapContent = "瘟疫行者·涅白"
+        },
+        UI_Accessory_Name_20113 = {
+          TextMapContent = "恶作剧脉动·白樱"
+        },
+        UI_Accessory_Name_20114 = {
+          TextMapContent = "恶作剧脉动·黛蓝"
+        },
+        UI_Accessory_Name_20115 = {
+          TextMapContent = "恶作剧脉动·鎏金"
+        },
+        UI_Accessory_Name_20116 = {
+          TextMapContent = "恶作剧脉动·涅白"
+        },
+        UI_Accessory_Name_20117 = {
+          TextMapContent = "灵狐覆面·涅白"
+        },
+        UI_Accessory_Name_20118 = {
+          TextMapContent = "灵狐覆面·锈红"
+        },
+        UI_Accessory_Name_20119 = {
+          TextMapContent = "灵狐覆面·鎏金"
         },
         UI_Accessory_Name_21002 = {
           TextMapContent = "星间飞行"
@@ -53681,12 +56533,32 @@ local Data = {
         },
         UI_Accessory_Name_21018 = {
           TextMapContent = "捣蛋幽灵·鎏金"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_21019",
+    MaxKey = "UI_Accessory_Name_70011",
+    Loader = function()
+      return {
         UI_Accessory_Name_21019 = {
           TextMapContent = "诡道符箓·绛紫"
         },
         UI_Accessory_Name_21020 = {
           TextMapContent = "悬丝曳影·黛蓝"
+        },
+        UI_Accessory_Name_21021 = {
+          TextMapContent = "邪魅轨迹"
+        },
+        UI_Accessory_Name_21022 = {
+          TextMapContent = "圣洁轨迹·涅白"
+        },
+        UI_Accessory_Name_21023 = {
+          TextMapContent = "邪魅轨迹"
+        },
+        UI_Accessory_Name_21024 = {
+          TextMapContent = "圣洁轨迹·涅白"
         },
         UI_Accessory_Name_30001 = {TextMapContent = "提灯"},
         UI_Accessory_Name_30002 = {
@@ -53859,6 +56731,18 @@ local Data = {
         UI_Accessory_Name_30065 = {
           TextMapContent = "暮色配枪·白樱"
         },
+        UI_Accessory_Name_30066 = {
+          TextMapContent = "玫瑰挎包·涅白"
+        },
+        UI_Accessory_Name_30067 = {
+          TextMapContent = "玫瑰挎包·黛蓝"
+        },
+        UI_Accessory_Name_30068 = {
+          TextMapContent = "玫瑰挎包·锈红"
+        },
+        UI_Accessory_Name_30069 = {
+          TextMapContent = "玫瑰挎包·墨玉"
+        },
         UI_Accessory_Name_30070 = {TextMapContent = "长明穗"},
         UI_Accessory_Name_31001 = {
           TextMapContent = "胜利·悠游水岸"
@@ -53990,7 +56874,7 @@ local Data = {
           TextMapContent = "诡道陈兵·锈红"
         },
         UI_Accessory_Name_40036 = {
-          TextMapContent = "僵尸主题背饰3【远期待包装】"
+          TextMapContent = "诡道陈兵·黛蓝"
         },
         UI_Accessory_Name_40037 = {
           TextMapContent = "诡道陈兵·绛紫"
@@ -54170,6 +57054,30 @@ local Data = {
         UI_Accessory_Name_40096 = {
           TextMapContent = "捣蛋笑魇·涅白"
         },
+        UI_Accessory_Name_40097 = {
+          TextMapContent = "衔光飞羽背饰·铅灰"
+        },
+        UI_Accessory_Name_40098 = {
+          TextMapContent = "衔光飞羽背饰·白樱"
+        },
+        UI_Accessory_Name_40099 = {
+          TextMapContent = "衔光飞羽背饰·鎏金"
+        },
+        UI_Accessory_Name_40100 = {
+          TextMapContent = "衔光飞羽背饰·绛紫"
+        },
+        UI_Accessory_Name_40101 = {
+          TextMapContent = "恶作剧手杖·白樱"
+        },
+        UI_Accessory_Name_40102 = {
+          TextMapContent = "恶作剧手杖·黛蓝"
+        },
+        UI_Accessory_Name_40103 = {
+          TextMapContent = "恶作剧手杖·鎏金"
+        },
+        UI_Accessory_Name_40104 = {
+          TextMapContent = "恶作剧手杖·锈红"
+        },
         UI_Accessory_Name_50003 = {
           TextMapContent = "银烛玩偶"
         },
@@ -54199,15 +57107,7 @@ local Data = {
         },
         UI_Accessory_Name_70005 = {
           TextMapContent = "永恒花束·绛紫"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_70006",
-    MaxKey = "UI_Achievement_Des_1500103",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_70006 = {
           TextMapContent = "惑夜迷踪·白樱"
         },
@@ -54219,7 +57119,15 @@ local Data = {
         },
         UI_Accessory_Name_70011 = {
           TextMapContent = "摇曳轨迹·锈红"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_70012",
+    MaxKey = "UI_Achievement_Des_1400301",
+    Loader = function()
+      return {
         UI_Accessory_Name_70012 = {
           TextMapContent = "摇曳轨迹·墨玉"
         },
@@ -54303,6 +57211,18 @@ local Data = {
         },
         UI_Accessory_Name_70087 = {
           TextMapContent = "花影悬丝·锈红"
+        },
+        UI_Accessory_Name_70088 = {
+          TextMapContent = "邪魅足迹·白樱"
+        },
+        UI_Accessory_Name_70089 = {
+          TextMapContent = "邪魅足迹·鎏金"
+        },
+        UI_Accessory_Name_70090 = {
+          TextMapContent = "邪魅足迹·黛蓝"
+        },
+        UI_Accessory_Name_70091 = {
+          TextMapContent = "邪魅足迹·薄荷"
         },
         UI_Accessory_Name_80001 = {
           TextMapContent = "夏夜邀约"
@@ -54411,6 +57331,18 @@ local Data = {
         },
         UI_Accessory_Name_80073 = {
           TextMapContent = "骨冢蝶·锈红"
+        },
+        UI_Accessory_Name_80074 = {
+          TextMapContent = "邪恶同伙·白樱"
+        },
+        UI_Accessory_Name_80075 = {
+          TextMapContent = "邪恶同伙·鎏金"
+        },
+        UI_Accessory_Name_80076 = {
+          TextMapContent = "邪恶同伙·黛蓝"
+        },
+        UI_Accessory_Name_80077 = {
+          TextMapContent = "邪恶同伙·薄荷"
         },
         UI_Accessory_Name_90001 = {
           TextMapContent = "漆黑之翼"
@@ -54545,6 +57477,9 @@ local Data = {
         },
         UI_Accessory_Unlock_RegionReputation = {
           TextMapContent = "通过声名升级奖励获得"
+        },
+        UI_Accessory_Unlock_RiftRank = {
+          TextMapContent = "螺旋迷境排行奖励获得"
         },
         UI_Accessory_Unlock_Shop = {
           TextMapContent = "通过商店获得"
@@ -54780,7 +57715,15 @@ local Data = {
         },
         UI_Achievement_Des_1400301 = {
           TextMapContent = "持有<highlight>1</>只突破至<highlight>3</>阶的魔灵"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_1400302",
+    MaxKey = "UI_Achievement_Des_5045",
+    Loader = function()
+      return {
         UI_Achievement_Des_1400302 = {
           TextMapContent = "同时持有<highlight>5</>只突破至<highlight>3</>阶的魔灵"
         },
@@ -54795,15 +57738,7 @@ local Data = {
         },
         UI_Achievement_Des_1500103 = {
           TextMapContent = "连续<highlight>2</>期完成“沉浸式戏剧”中所有的“热映剧目”"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_1500104",
-    MaxKey = "UI_Achievement_Des_505005",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_1500104 = {
           TextMapContent = "连续<highlight>3</>期完成“沉浸式戏剧”中所有的“热映剧目”"
         },
@@ -55388,7 +58323,15 @@ local Data = {
         },
         UI_Achievement_Des_5045 = {
           TextMapContent = "取得1次“梦魇残声·雪国的野兽”的胜利"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_505001",
+    MaxKey = "UI_Achievement_Fishing_Des_3002",
+    Loader = function()
+      return {
         UI_Achievement_Des_505001 = {
           TextMapContent = "在“净界岛”找到<highlight>#1</>个遗落的纸张上所记录的宝藏"
         },
@@ -55403,15 +58346,7 @@ local Data = {
         },
         UI_Achievement_Des_505005 = {
           TextMapContent = "在“龙莎要塞”找到<highlight>#1</>个遗落的纸张上所记录的宝藏"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_505006",
-    MaxKey = "UI_Achievement_Fishing_Des_3007",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_505006 = {
           TextMapContent = "呼唤梦中的灵鸟记录<highlight>#1</>个“净界岛”的地点"
         },
@@ -55996,7 +58931,15 @@ local Data = {
         },
         UI_Achievement_Fishing_Des_3002 = {
           TextMapContent = "解锁全部冰湖特色鱼图鉴"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Fishing_Des_3003",
+    MaxKey = "UI_Achievement_Name_20010101",
+    Loader = function()
+      return {
         UI_Achievement_Fishing_Des_3003 = {
           TextMapContent = "解锁全部下水道特色鱼图鉴"
         },
@@ -56011,15 +58954,7 @@ local Data = {
         },
         UI_Achievement_Fishing_Des_3007 = {
           TextMapContent = "解锁全部枯荣阁特色鱼图鉴"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Fishing_Des_3008",
-    MaxKey = "UI_Achievement_Name_200201",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Fishing_Des_3008 = {
           TextMapContent = "解锁全部潮声岩穴特色鱼图鉴"
         },
@@ -56602,7 +59537,15 @@ local Data = {
         },
         UI_Achievement_Name_20010101 = {
           TextMapContent = "灌铅骰子Ⅰ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_20010102",
+    MaxKey = "UI_Achievement_Name_50100101",
+    Loader = function()
+      return {
         UI_Achievement_Name_20010102 = {
           TextMapContent = "灌铅骰子Ⅱ"
         },
@@ -56617,15 +59560,7 @@ local Data = {
         },
         UI_Achievement_Name_200201 = {
           TextMapContent = "海伯利亚之敌Ⅰ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_200202",
-    MaxKey = "UI_Achievement_Name_501101",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_200202 = {
           TextMapContent = "海伯利亚之敌Ⅱ"
         },
@@ -57210,7 +60145,15 @@ local Data = {
         },
         UI_Achievement_Name_50100101 = {
           TextMapContent = "迫近的风暴"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_50100201",
+    MaxKey = "UI_Achievement_Name_7015001",
+    Loader = function()
+      return {
         UI_Achievement_Name_50100201 = {TextMapContent = "信仰"},
         UI_Achievement_Name_50100301 = {
           TextMapContent = "“山”——冰湖城"
@@ -57223,15 +60166,7 @@ local Data = {
         },
         UI_Achievement_Name_501101 = {
           TextMapContent = "梦魇终结·孤行：西比尔"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_5011901",
-    MaxKey = "UI_Achievement_Name_7015901",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_5011901 = {
           TextMapContent = "黄金矿工"
         },
@@ -57798,7 +60733,15 @@ local Data = {
         UI_Achievement_Name_7014901 = {
           TextMapContent = "当时明月在"
         },
-        UI_Achievement_Name_7015001 = {TextMapContent = "卦中人"},
+        UI_Achievement_Name_7015001 = {TextMapContent = "卦中人"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_7015501",
+    MaxKey = "UI_AppearanceScore_RankList",
+    Loader = function()
+      return {
         UI_Achievement_Name_7015501 = {
           TextMapContent = "万法归一"
         },
@@ -57813,15 +60756,7 @@ local Data = {
         },
         UI_Achievement_Name_7015901 = {
           TextMapContent = "荣归故里？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_7016001",
-    MaxKey = "UI_AppearanceScore_RewardGet",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_7016001 = {
           TextMapContent = "白兔的乐园"
         },
@@ -58159,20 +61094,12 @@ local Data = {
           TextMapContent = "专注射击方案"
         },
         UI_AimPlan_KeyAim = {TextMapContent = "瞄准"},
-        UI_AimPlan_KeyCombatSkill = {
-          TextMapContent = "战技调整"
-        },
+        UI_AimPlan_KeyCombatSkill = {TextMapContent = "战技"},
         UI_AimPlan_KeyFire = {TextMapContent = "射击"},
-        UI_AimPlan_KeyFireChanged = {
-          TextMapContent = "射击调整"
-        },
+        UI_AimPlan_KeyFireChanged = {TextMapContent = "射击"},
         UI_AimPlan_KeyMelee = {TextMapContent = "近战"},
-        UI_AimPlan_KeyMeleeChanged = {
-          TextMapContent = "近战调整"
-        },
-        UI_AimPlan_KeyUltimateSkill = {
-          TextMapContent = "终结技调整"
-        },
+        UI_AimPlan_KeyMeleeChanged = {TextMapContent = "近战"},
+        UI_AimPlan_KeyUltimateSkill = {TextMapContent = "终结技"},
         UI_AimPlan_NormalPlan_Desc1 = {
           TextMapContent = "仅新增瞄准，保留现有操作按键习惯"
         },
@@ -58340,7 +61267,15 @@ local Data = {
         },
         UI_AppearanceScore_RankList = {
           TextMapContent = "华彩排行"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AppearanceScore_Replace",
+    MaxKey = "UI_AsyncCombat_ContributionBonus",
+    Loader = function()
+      return {
         UI_AppearanceScore_Replace = {TextMapContent = "替换"},
         UI_AppearanceScore_RewardCompleted = {TextMapContent = "已完成"},
         UI_AppearanceScore_RewardCondition = {
@@ -58349,15 +61284,7 @@ local Data = {
         UI_AppearanceScore_RewardDes = {
           TextMapContent = "%d华彩值奖励"
         },
-        UI_AppearanceScore_RewardGet = {TextMapContent = "领取"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_AppearanceScore_RewardGetAll",
-    MaxKey = "UI_AsyncCombat_CoolDown",
-    Loader = function()
-      return {
+        UI_AppearanceScore_RewardGet = {TextMapContent = "领取"},
         UI_AppearanceScore_RewardGetAll = {
           TextMapContent = "全部领取"
         },
@@ -58848,7 +61775,15 @@ local Data = {
         UI_AsyncCombat_Contribution = {TextMapContent = "贡献度"},
         UI_AsyncCombat_ContributionBonus = {
           TextMapContent = "贡献度奖励："
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AsyncCombat_ContributionNotEnough",
+    MaxKey = "UI_AutoChess_ExtraBuffDesc_30",
+    Loader = function()
+      return {
         UI_AsyncCombat_ContributionNotEnough = {
           TextMapContent = "未达到贡献度奖励要求，请再接再厉！"
         },
@@ -58861,15 +61796,7 @@ local Data = {
         UI_AsyncCombat_ContributionRequirement = {
           TextMapContent = "需要贡献度达到<H>%d%%</>"
         },
-        UI_AsyncCombat_CoolDown = {TextMapContent = "冷却中"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_AsyncCombat_CreateRoom",
-    MaxKey = "UI_AutoChess_ExtraBuffDesc_35",
-    Loader = function()
-      return {
+        UI_AsyncCombat_CoolDown = {TextMapContent = "冷却中"},
         UI_AsyncCombat_CreateRoom = {
           TextMapContent = "创建舞台"
         },
@@ -59372,7 +62299,15 @@ local Data = {
         },
         UI_AutoChess_ExtraBuffDesc_30 = {
           TextMapContent = "<Title>词条效果:</> 造成治疗效果时，目标获得持续治疗效果，每秒回复<H>#1</>最大生命值，持续<H>#2</>秒。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AutoChess_ExtraBuffDesc_31",
+    MaxKey = "UI_BPTitle_100008",
+    Loader = function()
+      return {
         UI_AutoChess_ExtraBuffDesc_31 = {
           TextMapContent = "<Title>词条效果:</> 所有机傀每秒受到最大护盾值一定百分比的水属性伤害。"
         },
@@ -59387,15 +62322,7 @@ local Data = {
         },
         UI_AutoChess_ExtraBuffDesc_35 = {
           TextMapContent = "<Title>词条效果:</> 水属性机傀伤害提升，火属性机傀伤害降低。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AutoChess_ExtraBuffDesc_36",
-    MaxKey = "UI_BPTitle_100013",
-    Loader = function()
-      return {
+        },
         UI_AutoChess_ExtraBuffDesc_36 = {
           TextMapContent = "<Title>词条效果:</> 风属性机傀伤害提升。雷属性机傀伤害降低。"
         },
@@ -59820,7 +62747,7 @@ local Data = {
           TextMapContent = "无尽类型委托和部分非无尽类型委托可启用自动轮次功能，且仅在单机游玩时生效。\n自动轮次生效期间的具体规则如下：\n1.在投票时会自动选择继续\n2.尽可能使用进入委托时选择的委托手册/委托密函，委托中途手动更改后，后续轮次以手动更改的选择为准\n3.密函奖励始终会选择第一个奖励，倒计时结束前手动更改后，以手动更改的奖励为准"
         },
         UI_Auto_Round_Tips_NotEndless = {
-          TextMapContent = "无尽类型委托和部分非无尽类型委托可启用自动轮次功能，且仅在单机游玩时生效。\n自动轮次生效期间的具体规则如下：\n1.在投票时会自动选择继续\n2.尽可能使用进入委托时选择的委托手册/委托密函，委托中途手动更改后，后续轮次以手动更改的选择为准\n3.密函奖励始终会选择第一个奖励，倒计时结束前手动更改后，以手动更改的奖励为准（待包装）"
+          TextMapContent = "无尽类型委托和部分非无尽类型委托可启用自动轮次功能，且仅在单机游玩时生效。\n自动轮次生效期间的具体规则如下：\n1.在投票时会自动选择继续\n2.尽可能使用进入委托时选择的委托手册/委托密函，委托中途手动更改后，后续轮次以手动更改的选择为准\n3.密函奖励始终会选择第一个奖励，倒计时结束前手动更改后，以手动更改的奖励为准"
         },
         UI_Auto_Round_Title = {
           TextMapContent = "自动轮次"
@@ -59904,7 +62831,15 @@ local Data = {
         },
         UI_BPTitle_100008 = {
           TextMapContent = "吟游诗集：午夜摇滚Ⅱ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_BPTitle_100009",
+    MaxKey = "UI_BattlePass_QuestRewardClaim",
+    Loader = function()
+      return {
         UI_BPTitle_100009 = {
           TextMapContent = "吟游诗集：暗巷爵士"
         },
@@ -59919,15 +62854,10 @@ local Data = {
         },
         UI_BPTitle_100013 = {
           TextMapContent = "吟游诗集：深空旋律"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_BTN_AGREE",
-    MaxKey = "UI_BattlePass_UnlockGoldRank",
-    Loader = function()
-      return {
+        },
+        UI_BPTitle_100014 = {
+          TextMapContent = "吟游诗集：青铜徽音"
+        },
         UI_BTN_AGREE = {TextMapContent = "同意"},
         UI_BTN_Got_It = {
           TextMapContent = "我知道了"
@@ -59973,6 +62903,12 @@ local Data = {
         },
         UI_Background_Name_6 = {
           TextMapContent = "忘川夜话"
+        },
+        UI_Background_Name_7 = {
+          TextMapContent = "摘星祈月"
+        },
+        UI_Background_Name_8 = {
+          TextMapContent = "祷音回廊"
         },
         UI_Background_Owned = {TextMapContent = "已拥有"},
         UI_Background_Profile = {
@@ -60174,6 +63110,12 @@ local Data = {
         UI_Banner_Get_17_2 = {
           TextMapContent = "忘川夜话活动获取"
         },
+        UI_Banner_Get_18_1 = {
+          TextMapContent = "摘星祈月活动获取"
+        },
+        UI_Banner_Get_18_2 = {
+          TextMapContent = "祷音回廊活动获取"
+        },
         UI_Banner_MonthlyCard = {
           TextMapContent = "月度订单"
         },
@@ -60217,6 +63159,9 @@ local Data = {
         UI_Banner_SubMachinegun = {
           TextMapContent = "突击枪武器形象"
         },
+        UI_Banner_SubPistol = {
+          TextMapContent = "手枪武器形象"
+        },
         UI_Banner_SubSword = {
           TextMapContent = "单手剑武器形象"
         },
@@ -60226,6 +63171,7 @@ local Data = {
         UI_Banner_SwitchWeapon = {
           TextMapContent = "武器切换"
         },
+        UI_Banner_Tab_HotSale = {TextMapContent = "热销"},
         UI_Banner_Tab_New = {
           TextMapContent = "限时上新"
         },
@@ -60255,6 +63201,9 @@ local Data = {
         },
         UI_Banner_Tab_ReGacha = {
           TextMapContent = "活动限定万华复刻"
+        },
+        UI_Banner_Tab_ReNew = {
+          TextMapContent = "限时返场"
         },
         UI_Banner_Tab_Sale111 = {
           TextMapContent = "限时0.8折特惠"
@@ -60422,7 +63371,15 @@ local Data = {
         },
         UI_BattlePass_QuestFinished = {TextMapContent = "已完成"},
         UI_BattlePass_QuestJump = {TextMapContent = "前往"},
-        UI_BattlePass_QuestRewardClaim = {TextMapContent = "领取"},
+        UI_BattlePass_QuestRewardClaim = {TextMapContent = "领取"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_BattlePass_QuestToBeFinish",
+    MaxKey = "UI_CHAR_DATA_TEXT_15040101",
+    Loader = function()
+      return {
         UI_BattlePass_QuestToBeFinish = {TextMapContent = "待完成"},
         UI_BattlePass_RefreshReminder = {
           TextMapContent = "未领取的见闻任务奖励已自动补领"
@@ -60449,15 +63406,7 @@ local Data = {
         UI_BattlePass_ToBeExpand = {TextMapContent = "待扩展"},
         UI_BattlePass_UnlockGoldRank = {
           TextMapContent = "解锁精装诗集"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_BattlePass_UnlockPlatinumRank",
-    MaxKey = "UI_CHAR_DATA_TEXT_15040305",
-    Loader = function()
-      return {
+        },
         UI_BattlePass_UnlockPlatinumRank = {
           TextMapContent = "升级典藏诗集"
         },
@@ -60595,6 +63544,9 @@ local Data = {
           TextMapContent = "海伯利亚帝国"
         },
         UI_CHAR_BIRTH_3202 = {
+          TextMapContent = "海伯利亚帝国"
+        },
+        UI_CHAR_BIRTH_3203 = {
           TextMapContent = "海伯利亚帝国"
         },
         UI_CHAR_BIRTH_3301 = {
@@ -60864,7 +63816,7 @@ local Data = {
           TextMapContent = "敬请期待"
         },
         UI_CHAR_DATA_TEXT_15010401 = {
-          TextMapContent = "莉兹贝尔闹出过一项轰动整个艾利西安的大新闻——她年仅十二岁便拔出了无主圣剑萨麦尔。就像蚌壳吐出珍珠，砂石中淘出黄金，莉兹贝尔不再是一位普通的贵族小姐，她拥有了成为“七美德”的资格。她将执起权柄，站在这个古老的神之国度的顶峰。\n\n在莉兹贝尔身边的大人们看来，这并不是值得稀奇的事。“坚忍”的冠冕早已在埃万杰利诺斯这一古老而荣耀的家族手中流传多年，或早或迟，它都将归于莉兹贝尔这个唯一的继承人。但年幼的莉兹贝尔尚不理解这一切。在她拔出圣剑的第二天，她照常坐在餐桌前，睡眼惺忪地用勺子瞧着碗沿。她有一些小孩子常见的挑食，她不喜欢吃藜麦，不喜欢吃肉馅饼，不喜欢鲟鱼和梭子鱼。但是老管家为了她的身体健康，还是会固执地将这些放进她的碗盘。\n\n她没办法对他发火，只能用这样违反礼仪的举动表示自己的不开心。今天实在不是一个愉快的早晨……她硬是塞完了一顿早餐，根据父母的嘱托，饭后是雷打不动的阅读时间。她踮起脚尖，从四个她那么高的的书柜中抽出一叠报纸，《圣塔的晨钟》——这是近些年来自北方国度的新鲜物件，也是相对不那么令她昏昏欲睡的读物。莉兹贝尔揉着眼睛打开报纸——她身材娇小，坐在椅子上双脚不着地地摇晃，打开的报纸几乎和她的臂展一样长。\n\n小女孩费劲儿地展开这些发黄无趣的纸张，“哗”的一声——她和自己打了个照面。\n\n“啊——？！”她发出了大声的，困惑的，非常不符合大小姐身份的巨大声音，她花了一点时间接受这个消息，很快，整个宅邸几乎都能听到她的喊声：“管家爷爷！管家爷爷！我怎么上报纸了？！”她结结实实大吃一惊，拖着报纸的一角在宅邸里奔跑，她还不太理解具体发生了什么，但万能的胡子老头一定会给她答案。\n\n而管家几乎彻夜未眠。\n\n作为艾利西安的子民，埃万杰利诺斯家族忠诚的仆人，他相信，报纸上这被神明所青睐的少女必是空悬已久的“坚忍”大人无疑。他向着九神祈祷，希望时光倒流，希望他能拉住脱缰而出的小小姐，至少……至少再晚几年也不迟呀？神明也好，家主也好，如果他们希望小小姐必将成为“七美德”，为何不能更加宽容，更加耐心，至少等到她度过完整的童年，等到她渐渐明白事理，等到她学会收敛对世道的困惑与不满，等到她忘记那无处安放的同情与慈悲……学会接受与忍耐九神赐予每个人的命运。\n\n莉兹贝尔的喊叫与脚步声越来越近，老管家心知肚明，小主人很快就会推开会客室的大门。\n\n他刚刚送走牧首的使者，此刻正捧着传颂会所赐予的黄金花冠与召唤莉兹贝尔前往觐见的敕令。简薄的重量对他来说重逾千斤，他难以想象自己要将这些重担交给小小的莉兹贝尔。\n\n啊，小小姐的步伐一如既往地轻快，那是身无负累者的特权，他侧耳聆听着，直到莉兹贝尔推开大门，捏着皱皱巴巴的报纸问他：“管家爷爷，你拿的是什么呀？”\n\n他知道，从现在起，属于小小姐的轻快结束了。"
+          TextMapContent = "莉兹贝尔闹出过一项轰动整个艾利西安的大新闻——她年仅十二岁便拔出了无主圣剑萨麦尔。就像蚌壳吐出珍珠，砂石中淘出黄金，莉兹贝尔不再是一位普通的贵族小姐，她拥有了成为“七美德”的资格。她将执起权柄，站在这个古老的神之国度的顶峰。\n\n在莉兹贝尔身边的大人们看来，这并不是值得稀奇的事。“坚忍”的冠冕早已在埃万杰利诺斯这一古老而荣耀的家族手中流传多年，或早或迟，它都将归于莉兹贝尔这个唯一的继承人。但年幼的莉兹贝尔尚不理解这一切。在她拔出圣剑的第二天，她照常坐在餐桌前，睡眼惺忪地用勺子敲着碗沿。她有一些小孩子常见的挑食，她不喜欢吃藜麦，不喜欢吃肉馅饼，不喜欢鲟鱼和梭子鱼。但是老管家为了她的身体健康，还是会固执地将这些放进她的碗盘。\n\n她没办法对他发火，只能用这样违反礼仪的举动表示自己的不开心。今天实在不是一个愉快的早晨……她硬是塞完了一顿早餐，根据父母的嘱托，饭后是雷打不动的阅读时间。她踮起脚尖，从四个她那么高的的书柜中抽出一叠报纸，《圣塔的晨钟》——这是近些年来自北方国度的新鲜物件，也是相对不那么令她昏昏欲睡的读物。莉兹贝尔揉着眼睛打开报纸——她身材娇小，坐在椅子上双脚不着地地摇晃，打开的报纸几乎和她的臂展一样长。\n\n小女孩费劲儿地展开这些发黄无趣的纸张，“哗”的一声——她和自己打了个照面。\n\n“啊——？！”她发出了大声的，困惑的，非常不符合大小姐身份的巨大声音，她花了一点时间接受这个消息，很快，整个宅邸几乎都能听到她的喊声：“管家爷爷！管家爷爷！我怎么上报纸了？！”她结结实实大吃一惊，拖着报纸的一角在宅邸里奔跑，她还不太理解具体发生了什么，但万能的胡子老头一定会给她答案。\n\n而管家几乎彻夜未眠。\n\n作为艾利西安的子民，埃万杰利诺斯家族忠诚的仆人，他相信，报纸上这被神明所青睐的少女必是空悬已久的“坚忍”大人无疑。他向着九神祈祷，希望时光倒流，希望他能拉住脱缰而出的小小姐，至少……至少再晚几年也不迟呀？神明也好，家主也好，如果他们希望小小姐必将成为“七美德”，为何不能更加宽容，更加耐心，至少等到她度过完整的童年，等到她渐渐明白事理，等到她学会收敛对世道的困惑与不满，等到她忘记那无处安放的同情与慈悲……学会接受与忍耐九神赐予每个人的命运。\n\n莉兹贝尔的喊叫与脚步声越来越近，老管家心知肚明，小主人很快就会推开会客室的大门。\n\n他刚刚送走牧首的使者，此刻正捧着传颂会所赐予的黄金花冠与召唤莉兹贝尔前往觐见的敕令。简薄的重量对他来说重逾千斤，他难以想象自己要将这些重担交给小小的莉兹贝尔。\n\n啊，小小姐的步伐一如既往地轻快，那是身无负累者的特权，他侧耳聆听着，直到莉兹贝尔推开大门，捏着皱皱巴巴的报纸问他：“管家爷爷，你拿的是什么呀？”\n\n他知道，从现在起，属于小小姐的轻快结束了。"
         },
         UI_CHAR_DATA_TEXT_15010402 = {
           TextMapContent = "敬请期待"
@@ -60985,7 +63937,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_15040101 = {
           TextMapContent = "某位飘零人向你分享了一个秘密：当你向苏乙持续输出夸赞之词时，苏乙会有三个阶段的变化。\n第一阶段：骄傲抬头，点头附和“没错没错”。\n第二阶段：耳根泛红，声音卡顿，伴有“也没那么厉害啦……”的小声喃喃。\n第三阶段：别开脸，音调抬高：“好了，可以了！别说啦！”\n“此时有什么要求可以趁早提出，只要不伤天害理，我们小苏啊基本都会答应。”飘零人伸出一根手指，洋洋得意地晃了晃。\n容易害羞，是苏乙最为显著的弱点。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_15040102",
+    MaxKey = "UI_CHAR_DATA_TEXT_32010403",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_15040102 = {
           TextMapContent = "苏乙随身携带一种自研的折叠工具箱，只有一个巴掌大小，里面放有基础的工具和零件。这既能方便她随时检修山外山的机枢设施，也能方便她在灵感到来之时，随时随地开始研究。\n虽然体积得以压缩，但重量并没有改变，苏乙为其安装了悬浮模块，又改造了其外形，加入了火力系统……最终，引霄巡枢诞生了。"
         },
@@ -61027,15 +63987,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_15040305 = {
           TextMapContent = "苏乙没有说过这过于庞大的野心——她想让自己的机枢遍布四海，不只是华胥。\n她听说外面的世界还有很多人正在备受煎熬，有角的“有龙氏”或是“卡戎”也好，没有角的“抟土氏”或是“索拉”也好，人们都有走出家门的权利，天空本属于每一个抬头仰望的生灵，自由应该是触手可及的东西，而不是奢侈品。也许短时间内，她没有办法彻底改变所有的地方，但是哪怕只有一份微弱的力量……她也会努力地传递出去。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_15040401",
-    MaxKey = "UI_CHAR_DATA_TEXT_32020304",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_15040401 = {
           TextMapContent = "晨光熹微，苏乙还没有睡着。索性不睡了，起身下床。\n苏乙到山外山刚满一个月，这里的大多事物她已经适应了，只是认床的习惯一时半会儿还改不了。\n时间还早，整个山外山静悄悄的，流露着一种自由而闲适的气息。这是因为山外山的机枢派弟子有很多都是昼伏夜出的习性——有的时候一个灵感不立刻捉住，就再也找不到了。\n“一个个都是夜猫子。”苏暮鹧在信件中，如此评价道。\n苏乙此前从未踏足过山外山，但对于这个地界，她如同来过了千万次一样熟稔。姑姑在她再三央求下寄来的几封密信，里面的每一个字，她都倒背如流。在那些与姑姑分离的日子里，她靠着这份想象支撑着自己。\n如今这份想象终于成为了现实，但姑姑已经不在身旁。苏乙拿着一张地图，慢慢地走，尽可能地放轻脚步，避免吵醒其他人。地图是她根据姑姑的描述，一点点画出来的。擅长机枢构造的匠人，往往具备较强的空间意识，凭着苏暮鹧留下的只言片语，苏乙的地图画得有五六分像。\n\n苏乙一边走，一边将旧地图涂涂改改，修订成正确的样子。每走一步，见到那与日记相称的景观，苏乙就会稍稍驻足。仿佛有一个透明的影子，牵着她的手，用带笑的声音向她介绍这里的一草一木。\n“山外山多陡峭窄道，要想修路，只能仰仗机枢派的匠人了。怎么钉钉子才能受力牢固呢……”\n苏乙抬起头，一道悠长而曲折的窄道，浮现在她面前，远处云雾缭绕，看不到尽头。这里的路，看来已经修好了。\n“什么都不多，就石头最多！我看干脆拿石头当机傀材料算了，就没有延展性好的石头吗？”\n她伸出手，轻轻按在崖石上，坚硬，粗粝。这能当做机傀材料吗？……忽然，苏乙注意到，这山石的夹缝里长着青苔，挣扎出一只细弱的草叶。她摸了摸毛茸茸的青苔，又对着草叶吹了一口气，心想，还是算了吧，你们好不容易长在这里。\n苏乙继续往前走，走到了山外山入口的地方。\n“刚进山门那里，有一处空地，每次睡不着的时候都在这里看日出。”\n苏乙盘腿坐下，手撑着身体向后仰躺下来，看向天空。\n时候正好，太阳从山间升起，日光还不太炽亮，朦胧得像一层纱。\n苏乙瞪着眼睛看姑姑曾经看过的那一轮朝日，直到日光喷涌而出，刺痛了她的双眼。受刺激的眼泪无知觉地从眼眶中滑落而下，直至此刻，苏乙才收回了目光。"
         },
@@ -61593,7 +64545,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_32010403 = {
           TextMapContent = "在担任典狱长的生涯中，海尔法审讯过数不清的罪犯，但她没想到有朝一日会在刑讯室中见到自己的副官艾尔汀·诺恩。\n艾尔汀与海尔法不同。他待人温和，哪怕对待罪犯也并非残忍冷酷，他甚至会记住每个令他同情的犯人的名字，向他们服刑的监狱寄去物资。这位副官在工作上没出现过任何纰漏，海尔法放心追捕罪犯的背后，向来是艾尔汀缜密的信息支持。\n如果证据不是自己亲手调查到的，海尔法无论如何也不会相信，收受贿赂私放罪犯的内鬼，会是这位自己曾经如此信任的同僚。\n“不用这么看着我，海尔法。”昔日的同僚没有躲闪，而是挺直了后背，正对上海尔法失望和愤怒的目光：“我早已对这份职责深恶痛绝了，这种不见天日的阴沟令人作呕……你看到了吗？大家同样手上沾着血，那些在外面打仗的是海伯利亚的荣耀，我们是什么？军团豢养的狗！贵族老爷羞辱我们，犯人憎恨我们，外面的平民辱骂我们，没有人觉得我们做的这些脏活有价值！我受够了，我得去个有光的地方！”\n海尔法无法出言责备——因为获取情报时不慎暴露，艾尔汀的左耳至今没能恢复听力。\n海尔法知道，不是所有人都像自己一样早已习惯被当作怪物对待。她整理了艾尔汀在职期间的功绩，以供法官酌情判决。\n帝国的军事监狱中像艾尔汀这样的人从来不是少数，人们崇望在光明之处守护秩序，却鲜少有人甘愿在黑暗之处剔除朽烂。而海尔法正是那注定要被夜幕笼罩之人，她不害怕恶名，也不害怕黑夜。若这充满罪孽的夜晚必须由她的炼狱之火才能通往光明，海尔法甘之如饴。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_32010404",
+    MaxKey = "UI_CHAR_DATA_TEXT_51020404",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_32010404 = {
           TextMapContent = "海尔法的典狱长生涯中，那唯一一次失败，正是海尔法犯下的唯一一个错误。\n她替一个罪人瞒下了罪行，撕毁了罪证，允许她远走他乡。然而罪人却辜负了海尔法的期望，她又一次轻盈地踏上海伯利亚的土地，带着甜美的笑容，耍着惯常的计俩，一次次犯下不可原谅的罪行。海尔法不明白——为何她唯一一次打破原则，唯一一次予人改过的机会，换来的不是重生，而是谎言、欺瞒，以及背叛？\n“你怎么会这么认为呢？”她仿佛看到罪人在缭绕的香薰间嗤笑，“我欣赏你的刚正不阿，可你却为我践踏了自己的公平与正义，真是令人失望。”\n海尔法吞下令她痛苦万分的嘲讽与背叛，心中滋生的是仇恨、憎恶，以及必将修正“唯一错误”的决意——她必须让那罪人得到应有的惩罚，亲手让子弹贯穿她的头颅。"
         },
@@ -61635,15 +64595,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_32020304 = {
           TextMapContent = "卡米拉脸上的伤疤是母亲用家族徽章划伤的，而年幼的卡米拉只是觉得那个徽章亮晶晶的，并不知道它对母亲意味着什么。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_32020305",
-    MaxKey = "UI_CHAR_DATA_TEXT_54010304",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_32020305 = {
           TextMapContent = "卡米拉曾想拉着母亲一起结束生命，却在最后关头退却了。后来母亲去世，最为母亲的死悲痛的是卡米拉，而最为开心的，同样是她。"
         },
@@ -61658,6 +64610,66 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_32020404 = {
           TextMapContent = "冰湖城的长夜冻得人发颤，耳朵被凛冽的风割得通红，嘴角因为僵硬而无法发出准确的音节，吸入的每一口气都凉得让人头昏脑胀，小卡米拉快坚持不下去了。\n只要母亲少喝一些酒，或许母女两人就有厚外套穿，或许卡米拉就能少被打骂几次，或许就不会赊账过活，不会发愁下一餐究竟如何解决。\n只是不喝酒就可以吗？小卡米拉苦笑着，酒只是她们不幸的一部分，一切的根源在于母亲无法解决的痛苦，就像此时此刻母亲宿醉的身躯一样，压得卡米拉喘不过气，也只能咬牙扶着她回家。寒风越刮越大了，用力扶住母亲的手指，已经僵硬得无法活动，挂在手上的提酒绳，伴随走路的晃动磨着手腕，手腕上因母亲造成的旧伤正一点点被绳子咬开，而此刻罪魁祸首的母亲正半睡半醒着，仿佛卡米拉的这一切伤痛都与她无关。\n卡米拉再也忍受不了这种生活。\n她带着神志不清的母亲走向湖边，湖面的冰化开了些，足够吞食掉两个瘦小的女人。\n她甚至浑身充满了干劲，走得飞快，仿佛前方不是绝路，而是救赎。\n到达湖边的那一刻，母亲清醒了一下。\n“……冷了？”母亲半阖着眼睛，胡乱抓起了自己的外套，摇晃着将衣服压在了卡米拉的头上。“回家给你生点火。”她嘟囔完便又睡去了。\n是啊，现在沉进湖里太冷了。\n或许，回家生点火，等到暖和点的时候，再说吧。\n风雪变小了，正柔和地包裹着她们，将她们带往家的方向。"
+        },
+        UI_CHAR_DATA_TEXT_32030101 = {
+          TextMapContent = "爆炸的火光和声响总是让卡嘉感到兴奋。为了让这种兴奋持续更久，卡嘉不惜在任何合适的位点布置上炸弹——即使它位于自己的退路上。\n“有什么好怕呢，反正总会有出路的。”卡嘉这样说。\n而幸运之神确实每次都眷顾，让她总能全身而退。她也因为这样疯狂的“丰功伟绩”在神弃者同盟里一路高升。\n"
+        },
+        UI_CHAR_DATA_TEXT_32030102 = {
+          TextMapContent = "能被这位“牲王”选中究竟是幸运还是不幸呢？有人满心期盼成为她的副手——近距离欣赏爆炸可是件难得美事，而本身就以幸运著称的卡嘉大人自然能保全副手无虞；有人则战战兢兢——计划里总要成为炮灰的人，卡嘉的计划里似乎炮灰尤其多，谁知道自己会不会是下一个呢？\n“软弱的善人可成不了事。”卡嘉是这样说的。"
+        },
+        UI_CHAR_DATA_TEXT_32030103 = {
+          TextMapContent = "卡嘉是行骗的好手，如果有需要，她可以伪装成世上任何一种人。不过，她最擅长的还是扮演“可怜人”：无家可归的孩子，身负巨债的女孩，或是行动不便的残疾劳工。这一招不仅对富有同情心的敌人有奇效，就连深谙卡嘉冷酷面孔的同伴也时常被她以假乱真的表演骗过。\n只是，世上真的有人能仅凭演技而不掺一丝真情地，就完成如此戏码吗？"
+        },
+        UI_CHAR_DATA_TEXT_32030104 = {
+          TextMapContent = "有时神弃者同盟的成员会在深夜偶遇卡嘉。她坐在亮着灯的屋子里，似乎在和谁讨论着什么。再走近了听，就会听见诸如“理想”、“新世界”一类的字眼。\n“卡嘉，你在说什么呢？”有次一个同盟成员大着胆子问道。\n“啊，被你听到了啊。”这时的卡嘉就会从屋子里探出半个身子，笑得异常夸张，“我正在构思一个宏伟的计划，把海伯利亚那群令人作呕的草包一次性轰个稀巴烂。”\n“是，是吗？”\n同盟成员很快就后悔向卡嘉发问了。因为他发现，卡嘉身后的屋子里，除了堆满的杂乱机械外，一个人也没有。"
+        },
+        UI_CHAR_DATA_TEXT_32030105 = {
+          TextMapContent = "和卡嘉一起行动是什么样的体验？\n“很痛快。”一名被卡嘉从爆炸中救下的残疾同盟成员如是说，“只要你尝过仇恨的滋味，就会爱上复仇的感觉。”\n这名成员艰难地挪动了一下自己的身躯。他的一侧身体已经几乎完全瘫痪了，一半是因为上次行动中的爆炸，还有一半——他曾是海伯利亚挖掘矿石的劳工之一，该死的外骨骼装置震坏了他的腿。\n“海伯利亚的罪人毁了我一辈子，反而是卡嘉大人还愿意为我拼装一副义肢。”他坐在轮椅上，给那副灵活的机械关节涂上油脂，“卡嘉大人还说，反正我的人生已经毫无价值了，不如把仅剩的一点也献给工程炼金院，让他们尝尝死人的厉害。”\n“我会永远追随卡嘉大人。”"
+        },
+        UI_CHAR_DATA_TEXT_32030201 = {
+          TextMapContent = "作为神弃者同盟的最高级成员、雾影会的七信使之一，卡嘉堪称神出鬼没。如果想打听那位负责执行秘密行动的“牲王”大人又到哪里去了，大概得不到什么具体的回答——除非，你被她选中成为计划的一部分。"
+        },
+        UI_CHAR_DATA_TEXT_32030202 = {
+          TextMapContent = "神弃者同盟里一度流传着有帝国密探混入的传言。卡嘉首当其冲遭到怀疑——她在神弃者同盟内的一切资料来源均为自行口述，甚至有人公开质疑卡嘉当年是刻意扮成劳工潜伏于龙莎要塞，专门等着同盟到来“解救”。但不久后公开的一份从龙莎要塞里带出来的伤员救治记录打消了不少人的顾虑：\n“外伤、意识丧失数小时。\n……右小腿可见开放性骨折，断端外露。右侧胸廓凹陷，左侧胸廓起伏不明显……\n诊断：1、全身多发伤；2、外伤性气胸；3、失血性休克……”\n帝国的密探里，应该不会有拼了命也要想要把自己送进来的疯子吧？"
+        },
+        UI_CHAR_DATA_TEXT_32030203 = {
+          TextMapContent = "卡嘉身上实在是藏了太多秘密。尽管神弃者同盟的资料显示，卡嘉在加入前曾是一名专门制造取暖设备的工程师，但她对机械的擅长程度似乎远超于此。亲眼见过卡嘉布置机关的人都会感叹，她的手艺绝对能和工程炼金院的人相媲美。也有人以“讨教”为由旁敲侧击地询问她和工程炼金院之间的联系，卡嘉却矢口否认。\n“你真的觉得，工程炼金院里那群蝇营狗苟、唯利是图的酒囊饭袋，能和我相提并论？”\n尽管如此，卡嘉还是在多次行动中，表现出了对炼金院令人讶异的熟悉程度——仿佛她也曾是那些人中的一员。\n不过这怎么可能呢，高贵的海伯利亚工程炼金院，伟大帝国发展的枢纽之一，只有忠诚无比的桂冠卡戎才勉强配得上它，又怎会和卡嘉这样的人扯上关系。"
+        },
+        UI_CHAR_DATA_TEXT_32030204 = {
+          TextMapContent = "神弃者同盟的成员因为各种各样的仇恨而聚集到一起，偏偏卡嘉的仇恨有些令人捉摸不透：她自称在数年前就看清了帝国的邪恶真面目，但幼年的她生活幸福美满，双亲都是收入可观又令人尊敬的桂冠卡戎。有人猜是她被抓去龙莎要塞做劳工的十个月里发生了什么，还有人猜她根本就是用假资料骗过了同盟的高层，实际的双亲早已死于帝国之手。不过所有的猜测都毫无凭据，毕竟仇恨有时不需要太具体的根源——也许她真就像自己说的那样，只是个见不惯帝国恶行的大善人罢了。"
+        },
+        UI_CHAR_DATA_TEXT_32030205 = {
+          TextMapContent = "神弃者同盟曾经安排过一场针对迪斯玛尼亚第五工程炼金院的破坏行动，目标是炸毁全部和军备机械制作有关的实验室。这项关键任务自然落到了同盟最优秀的执行者——卡嘉的头上。然而向来成功率极高的卡嘉竟意外失手了。卡嘉罕见地受到了高层的惩罚，具体的行动过程也被禁止提起。但卡嘉本人似乎对此不甚在意，依旧对外宣称这次行动取得了“预料般的成功”。至于究竟成功在了什么地方——谁知道呢，总不能是那间被纳入了摧毁计划，却毫发无损的实验室吧。"
+        },
+        UI_CHAR_DATA_TEXT_32030301 = {
+          TextMapContent = "卡嘉喜欢一切漂亮的东西：漂亮的计划，漂亮的行动……当然，还有漂亮的衣服和炸弹。她会认真地将自己的粉色长发绑成双马尾，再在手臂上、身上和脖颈处系上小猫玩偶。小猫是一种很漂亮的生物，如果是粉色的就更漂亮了——所以，就连炸弹的外壳也会被精心做成粉色小猫的模样。即使是面对敌人，卡嘉也会想给对方一个漂亮的结局。"
+        },
+        UI_CHAR_DATA_TEXT_32030302 = {
+          TextMapContent = "卡嘉房间的最深处有一本被撕成两半的《机械工程入门》，书脊断裂处隐约残留着胶水痕迹，翻开内页只见字迹不一的斑驳笔记，以及遍布书页的狂乱“去死”字样。"
+        },
+        UI_CHAR_DATA_TEXT_32030303 = {
+          TextMapContent = "卡嘉手上有很多茧和细小的伤痕，甚至还有几处被火燎过的痕迹。"
+        },
+        UI_CHAR_DATA_TEXT_32030304 = {
+          TextMapContent = "卡嘉有一本保存得很好的旧手稿，里面凌乱地记载了各种事项，包括几种与现役制式不同的外骨骼草稿，零零碎碎的账单和欠款记录。这本手稿的原主人显然不是卡嘉，她既没有这般齐整且刻板的字迹，身上也没有背负欠款。"
+        },
+        UI_CHAR_DATA_TEXT_32030305 = {
+          TextMapContent = "卡嘉的计划从不失败，即使遭遇了最坏的境况，她也总能碰上奇迹般的转机。只有那次针对工程炼金院的行动是个意外：两枚被秘密安放在某机械实验室里的炸弹变成了哑炮，直接导致了摧毁计划的失败。尽管大家都说是卡嘉的好运气用光了，但只有卡嘉自己知道，幸运之神这次是真的眷顾了她。又或者说，这是她自己给自己亲手创造的“幸运”——没办法留住老师，那就留住老师热爱过的事物吧，即使只是一间实验室。"
+        },
+        UI_CHAR_DATA_TEXT_32030401 = {
+          TextMapContent = "卡嘉永远不会忘记自己十岁前生活过的街巷——那是由污黑的臭水沟、馊掉的老鼠尸体、以及比人还高的垃圾堆组成的地狱。她和同为孤儿的同伴们在这地狱里流窜，偷窃、抢夺、行骗，最原始的，名叫“生存”的欲望驱使着他们无所不为。饥饿感如影随形，像一片赶不走又抓不到的阴霾，笼罩了她的整个童年。\n幼时的卡嘉个子小力气弱，连跑也跑不快，但聪明的头脑让她很快发现了行骗的秘诀：越是善良的人越容易上钩。因此，流浪儿里那个总是低声细语的孩子出现时，毫无疑问成为了卡嘉的头号猎物。\n弱者时常拔刀刺向更弱者，而善良的弱者更加好骗，甚至用不上“骗”这样高级的话术。卡嘉躺在地上，捂着腹部，故意有气无力地告诉他，自己已经整整两天没有找到吃的东西了，肚子痛得像是有一团火在烧。那孩子犹豫了很久，但最后还是从怀中摸出一块面包，小心翼翼地掰开，把递给卡嘉。\n“这是一个好心的太太给我的，”他说，“分你一半，肚子就不会痛了。”\n那孩子叫什么名字？卡嘉不记得了，也许她也从未过问。没有意义的，善良没办法在贫民窟里活下来，而死人的名字注定被遗忘。不过那个冬天，卡嘉还是给他分享了一些用作保暖的旧报纸，以及一个她自己拼装的自发热手炉。\n那孩子最后饿死在了一个深夜。他的尸体甚至还不如一个流浪汉的有价值，那些喝醉酒冻死在街头的流浪汉们，身上往往还能摸出几个铜币。\n他什么也没有。\n卡嘉忍不住笑出来。看吧看吧，善人总是落得同一个结局。可笑着笑着，她却不小心被北风迷了眼睛。卡嘉揉了揉眼睛，掌心一片湿漉漉的。"
+        },
+        UI_CHAR_DATA_TEXT_32030402 = {
+          TextMapContent = "街区对面有一台大型月髓引擎装置，每隔一个多月，总会有从炼金院来的工程师拎着箱子出现。这些人——几乎都是索拉之民——他们目不斜视，步履匆匆，但也是极佳的下手目标：有钱，赶时间，不屑为了一点钱财与贫民窟的孩子们纠缠。对于习惯了小偷小摸的卡嘉来说，他们简直是最好的下手对象。\n卡嘉原以为自己会一直这样活着：在藏污纳垢的暗巷里打滚、行骗，看着各式各样的善人们被耍得团团转而自己哈哈大笑，看着周围不断有人死去又有人涌入，最后自己也变成腐烂尸体的一员。\n直到她遇见了那个女人。那是又一个冬天的早晨，空气很冷。中年女工程师提着检修引擎的行李箱，裹在厚厚的大衣里。卡嘉看不清女人的脸，只从围巾上的两处突起判断，这是一个卡戎之民。\n卡嘉有一丝小惊讶，但这并没有影响她的计划。她从角落里跑出来，熟练地撞了女人一个趔趄，从女人口中掏出钱袋——卡嘉稍微长大了一些，已经不像幼时那般孱弱，可以穿梭在街头巷尾偷窃了。\n这一天的偷窃以女人追了卡嘉两条街，最终把她堵在自己的“临时秘密基地”告终。女人夺回钱袋，敲了两下卡嘉的脑壳以示惩戒。卡嘉嘟囔了两声，正要还嘴，女人的絮叨却突然停止了——她的视线落在房间一角，那里横七竖八地躺着很多小型机械。\n“这些……”女人的声音似乎有些惊讶，“都是你做的吗？”\n这些确实都是卡嘉做的。她向来喜欢在垃圾堆里翻这些鸡零狗碎的东西，然后组装成新的，足够吓人一跳的机械小玩意儿。\n出乎意料的询问让卡嘉有一瞬的失神——那些衣着光鲜的人们向来只会向她吐出恶毒的辱骂，从未有人关注过她的“发明”。一时间，用了几百遍的行骗话术竟然无法说出口。她只得涨红了脸，点点头。\n女人从卡嘉的金属杂物里拈起一条断了半截的机械手，饶有兴致地看了起来。\n“你有一双灵巧的手。”她对卡嘉说，一边熟练地拼装着机器，“这样的一双手，应该用来创造那些会给人类带来福祉的事物。而不应该用来偷东西。”她顿了顿，“小姑娘，你识字吗？”\n“认识……一点点。”\n“这就够了。拿着它。假以时日，或许你有机会成为一名优秀的工程师。”\n卡嘉从她手里接过修好的机械手，还有一本半新不旧的《机械工程入门》。她最终也不知道女人长什么样子，但女人的话语却像魔咒一样刻在卡嘉的脑海中。\n我也可以成为一名工程师。卡嘉想，我也可以成为一个靠自己的双手获得幸福，可以堂堂正正走在阳光之下的人。"
+        },
+        UI_CHAR_DATA_TEXT_32030403 = {
+          TextMapContent = "从人堕为野兽只需要一个冬天——这一点，卡嘉已经见过了——可从野兽变成人，又需要多久呢？卡嘉不知道。但自从遇见了那个卡戎工程师后，她就开始了永无止境的尝试。\n第一次，她给自己制定了细致的计划，缩在“家里”将那本《机械工程入门》翻得几乎掉页。她要制作出世界上最伟大的机械，这些机械可以源源不断地生产食物、产出月髓液，还可以炸飞欺负她的人……\n“快跑吧，治安署的条子来了！”同伴提醒她。于是还沉浸在美梦里的卡嘉不得不甩了书开始奔逃，又不得不在治安署的高墙里假情假意地忏悔。直到卡嘉终于被释放，再次回到自己的“家”，才发现那本珍藏的书被撕成了两半。谁干的呢？卡嘉一点头绪也没有。谁都有可能——每个人都在嘲笑她，说她是妄想做天鹅的蠢鸭子。曾经她不以为然，可现在她看清了：精湛的手艺毫无用处，她还要更多。\n第二次，十六岁的卡嘉去参加海伯利亚军事学院的入学选拔。她特意换上最干净的衣服，把脊背挺得笔直，就像那些有着漂亮脖颈的小姐一样。那一天格外晴朗，耀眼的阳光让她有那么一瞬间，产生了自己真的是个体面人的幻觉。\n“那边那个粉头发的卡戎，从队伍里滚出来。”\n“士兵先生！”她试图抗辩，“就算是卡戎之民，也有为帝国效命的机会——”\n“效命？你？你是不是忘了，三年前就是你这个贱坯子偷了我的钱，还把炉灰浇在我头上！”\n她体面的幻觉没有持续太久。五大三粗的士兵粗暴地揪住她的头发，将她按在地上一顿毒打。干净的衣服很快便肮脏不堪。“贱民”和“罪犯”的咒骂声此起彼伏，还有一个人站在一旁宣读她曾在治安署留下过的斑斑劣迹：行骗、偷窃、敲诈……卡嘉已经记不清自己后来是怎么离开的了。她只记得自己把衣服脱下来洗了又洗，可尘土和污血渗进布料里怎么也洗不干净，就像一旦沾上就再难挣脱的案底。她终于明白，自己需要的不只是衣服，她还要更多。\n第三次，十七岁的卡嘉终于找到了诀窍。她花光这些年偷骗来的全部积蓄，从黑市商人那里买来了一枚“桂冠卡戎”的徽章，并造了一张假通行证。不知是黑市的造假能力太过优秀，还是卡嘉的骗术太过娴熟，她竟然幸运地骗过了工程炼金院的审查，在选拔中脱颖而出。她穿过街巷时，一声声“女士”从平民们口中传来；笑脸和逢迎络绎不绝。原来成为人要这样久，久到春去秋来过了好几遭；而要成为人也这样快，只要披好了人皮，一夜之间便能天翻地覆。卡嘉享受着这一切——她要一直风光，一直高高在上。所以当她在工程院的顶头上司，出身卡戎之民的工程师克拉拉·布伦特发出应当专注于技术本身的劝诫时，卡嘉嗤之以鼻。\n“你所谓的‘技术’在身份面前根本不值一提。”卡嘉不屑地把玩着一枚银币，“承认吧，如果我不是桂冠卡戎，你会让我通过炼金院的选拔吗？”\n“我会的。因为你在测验中完成得那样出色。”克拉拉很认真地看着她，“并且，我早就知道你不是什么桂冠卡戎。”\n“还记得吗？”她柔和地笑了，“我们见过面的，那时我送了你一本书——《机械工程入门》。”\n"
+        },
+        UI_CHAR_DATA_TEXT_32030404 = {
+          TextMapContent = "在工程炼金院里，卡嘉最喜欢做的事有两件，一件是研究机械，还有一件是研究自己的顶头上司克拉拉·布伦特。她翻出了这位向她倾囊相授的老师的手稿，在后面的空白页里新开了一栏，叫做“老太婆观察日记”。\n“六月三日，老太婆被扣了三分之一的薪水，因为她忘了给那位大人的侄子做玩具模型。”\n“八月十四日，新的晋升名单出来了，没有老太婆。列奥那个废物的名字倒是在上面。”\n“十一月二十一日，我问老太婆锅炉里的燃料什么时候能补充，她说过几天。开玩笑，分明是我们实验室的经费被克扣了，老太婆还什么都不说。”\n“十一月二十六日，锅炉里的燃料终于补足了，实验继续……看到了她的欠条，居然借钱来补经费的窟窿吗，脑子和锅炉一起烧坏掉了吧……”\n卡嘉知道自己写的东西会被克拉拉看到，不过没关系，自己就是写给她看的。十二月的一天，卡嘉在观察日记里看到了克拉拉的批注：来办公室找我一下。\n卡嘉去到时，克拉拉正坐在桌前，桌上平铺着一张巨大的设计图。卡嘉在手稿里见过这个设计的雏形，是一种挖掘矿石的外骨骼装置。她不明所以地在克拉拉对面坐下。\n“卡嘉，我觉得你最近的心思没有放在机械上。”克拉拉说，“你和那些官员走得太近，往来太频繁了。茶会、沙龙……你每周都要去好几趟，但是你负责的那个新型月髓引擎的进展还不太理想。”\n“那难道像你一样，闷头在实验室里，就能出成果？”卡嘉说，“醒醒吧，那些老爷们给你下的绊子还少吗？他们抢了你多少成果，难道你……”\n“卡嘉，创造的意义从不在于个人名利。我们要做的，是用机械把人从劳作中解放出来。”\n“这是我新设计的挖掘月石用的外骨骼。你看，这三个辅助结构能把压力分散，再加上这里的减震装置，可以极大程度上保护其中的操作者。这项技术一旦投入使用，人们有了工具辅助，就不用再以血肉之躯承受采矿的艰辛，帝国的采矿效率也能得到极大提升。”\n“只要我们能发明更多、更多这样的技术，最终所有人就都可以衣食无忧。”\n那是一个平平无奇的午后，窗外的风吹动了帝国的旌旗。卡嘉在克拉拉平缓悠长的语调中走神了，她的目光越过窗棱，她看到群山中，一辆火车呼啸而过。它搭载着最新的月髓引擎，载着人们的笑语欢声，奔向名叫“未来”的远方。\n——那幅图景真的会实现吗？仅仅靠着机械的力量，能够带来这样大的变革吗？\n“想什么呢。”克拉拉轻轻捏了下她的手臂，“图纸也给你一份，你有空也可以一起看看还能不能改进。”\n卡嘉回过神来，收起了桌上的图纸：“知道了，老太婆。”\n她一点儿也不相信克拉拉所描述的美好未来能实现。人都是坏的，只是有的人坏得少一些，有的人坏得多一些。可是……卡嘉忘不掉克拉拉的眼睛，她从没见过那样充满希冀的，闪着光的眼神。\n那便试试吧，或许会好呢？就算……就算没有作用，反正这个世界也烂透了，还能再坏到哪里去呢。\n"
+        },
+        UI_CHAR_DATA_TEXT_32030405 = {
+          TextMapContent = "时光拨回到更早——那是卡嘉还未曾加入神弃者同盟时的事了。\n如果真的拥有时光倒流的能力，卡嘉希望自己能回到与克拉拉对谈的那个午后。她会撕碎桌上的图纸，唾弃老太婆不切实际的美梦，再把那个害众多劳工落下残疾，害克拉拉身败名裂、服下毒药的恶棍列奥炸成碎片。\n可如今说什么都迟了，列奥早已步步高升，成了龙莎要塞的主工程师。于是卡嘉有了更明晰，也更容易实现的目标——毁掉龙莎要塞这个鬼地方。\n她已经成功潜入这里做了十个月的劳工，动力室、中央控制室……每一处最小的机关她都深谙于心；她还有一个完美无缺的计划：先切断所有通讯联络装置，再利用假警报将海伯利亚的走狗们引诱到一起通通炸掉……只可惜，自己也会随着这个计划一起牺牲，以后就再也没机会去毁掉更多了。\n卡嘉带着小小的遗憾朝一名士兵走去。\n“长官……”她夹起嗓子，习惯性地换上楚楚可怜的表情，“刚刚的警报声……是出什么事了吗？我——”\n所有人的头顶忽然传来一声巨响，整个龙莎要塞如遇地震般晃动起来，吞没了卡嘉的软语柔声。\n卡嘉重重地摔在地上，那枚小小的引爆装置从手心里飞出去，还没来得及按下。\n闯进来又和士兵缠斗在一起的那些，是什么人呢？他们并没有穿着士兵的制服，或者说，他们穿成什么样的都有——劳工的模样、平民的模样……地底的震动持续着，卡嘉被一块落石砸断右腿，眼睛里进了尘土。她软绵绵地趴在地上，隐约听见有人说，是神弃者同盟来了。\n神弃者同盟……来做什么的？也是来把这里毁掉吗？\n卡嘉已经快要无法思考了。她的每次呼吸都像在漏着风，喉咙痛得发苦——人在快要死的时候，都是这么疼的吗？她又想到了克拉拉·布伦特，那个愚蠢的老太婆竟因为觉得自己的外骨骼设计害死了人，就这么自杀了。太软弱，太可悲，太……\n太疼了。\n几位陌生的同盟成员向她走来。她的视线越来越模糊，大脑也开始不听使唤。她只记得意识消失前的那一刻，她面对着不知是敌是友的陌生人，突然放声大笑起来。她从未如此畅快地笑过。\n如果能活下去——她想，那就一起把这个糟透了的世界炸个稀巴烂吧。"
         },
         UI_CHAR_DATA_TEXT_33010101 = {
           TextMapContent = "你与她相识于“水仙平原”，相较老板娘的气定神闲，少女焦急而狼狈，显然，她亟需帮助。\n也许她丢失了一天的收入，今晚将在饥肠辘辘中挣扎入睡；也许她刚刚与人结束了一场没有结果的争执，迫切希望能找个人为她出头；又或许她也是个误入此地的外乡人，和你一样不知前路。\n那时的你并未料到，陌生少女确实丢失了一笔巨款，确实陷入麻烦，也确实是个和你一样的外乡人，但她并非是为自己的私事奔走，而在切实为一群“与她无关”的，“陌生人”的生活琐事而着急。"
@@ -62141,7 +65153,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_51020404 = {
           TextMapContent = "留着血痂只会引起担心，记忆中不止一次不止一人曾因此关注过他，所以奥特赛德从小就养成了抠掉它们的习惯。\n随着这群人逐一离开奥特赛德，伤疤不再是被担心的理由，而是虚弱的象征。人们畏惧他的鲜血，撕咬他的伤口，一道伤疤蔓延成无数道伤疤，直到菲娜冰冷的手掌覆上，这无止尽的蔓延才得以终止，看着菲娜担忧的眼神，奥特赛德才猛然惊觉，原来那承载着痛苦、屈辱、呐喊与抗争的血淋淋的伤疤，已在此刻找回了最初拥有过的含义。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_53010101",
+    MaxKey = "UI_CMName_Name_AotePhantom",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_53010101 = {
           TextMapContent = "第一次见面的时候，赛琪便敏锐地看出你笑容背后的不安与悲伤。很久之后你方才明白，这并非因为你的“演技”过于稚拙，也并非因为这个女孩有着超乎常人的洞察力。你们只是都承受了不同的重负，却又不约而同地将伤口掩藏起来。"
         },
@@ -62243,15 +65263,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_54010304 = {
           TextMapContent = "昔日在炼金院学习的时候，达芙涅总对战事有着异乎寻常的敏感。每有一场战役爆发，她都会托人弄来阵亡士兵的名单。\n她总是紧张地在其中搜寻某个名字，而后浅浅地松一口气。\n但现在，她已经不再需要做这件事了。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_54010305",
-    MaxKey = "UI_CMName_Name_ZhongNianNan",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_54010305 = {
           TextMapContent = "达芙涅的世界曾经非常简单——自己能感知到的一切都遵循着逻辑与因果。只需一步步地拆解、推演、实验，即使是再复杂的问题也会像猫咪拆毛线团一样迎刃而解。也正因于此，她曾认为人类无所不能。\n但后来她才明白，即使是伟大到足以为星空立法的头脑，也会被一粒再微小不过的子弹，一块再寻常不过的砖石轻易夺去。\n达芙涅·赛奥多尔理想仍存。但她已寻不到通向那座巨塔的路。"
         },
@@ -62344,6 +65356,9 @@ local Data = {
           TextMapContent = "皇家军事监狱"
         },
         UI_CHAR_FORCE_3202 = {TextMapContent = "无"},
+        UI_CHAR_FORCE_3203 = {
+          TextMapContent = "神弃者同盟"
+        },
         UI_CHAR_FORCE_3301 = {TextMapContent = "无"},
         UI_CHAR_FORCE_4101 = {
           TextMapContent = "第六军团"
@@ -62568,7 +65583,7 @@ local Data = {
           TextMapContent = "赤影佳酿"
         },
         UI_CHAR_SUBTITLE_3203 = {
-          TextMapContent = "（待包装）"
+          TextMapContent = "群氓的牲王"
         },
         UI_CHAR_SUBTITLE_3301 = {
           TextMapContent = "城市漫游者"
@@ -62602,7 +65617,15 @@ local Data = {
         },
         UI_CMName_Name_AotePhantom = {
           TextMapContent = "奥特赛德的幻影"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMName_Name_BaiPhantom",
+    MaxKey = "UI_CMNpc_Name_GuiZu200401",
+    Loader = function()
+      return {
         UI_CMName_Name_BaiPhantom = {
           TextMapContent = "白的幻影"
         },
@@ -62691,15 +65714,7 @@ local Data = {
         },
         UI_CMName_Name_ZhongNianNan = {
           TextMapContent = "中年男子"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMName_Name_ZhongRen",
-    MaxKey = "UI_CMNpc_Name_Kaerma",
-    Loader = function()
-      return {
+        },
         UI_CMName_Name_ZhongRen = {TextMapContent = "众人"},
         UI_CMName_Name_ZhuYing = {TextMapContent = "烛阴"},
         UI_CMNpc_CheckStele = {
@@ -63026,7 +66041,15 @@ local Data = {
         UI_CMNpc_Name_GuiHuaLi = {TextMapContent = "桂花李"},
         UI_CMNpc_Name_GuiZu200401 = {
           TextMapContent = "年轻的贵族"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Name_HaSheng",
+    MaxKey = "UI_CMNpc_Yanjindu_Name_SaMi",
+    Loader = function()
+      return {
         UI_CMNpc_Name_HaSheng = {TextMapContent = "哈生"},
         UI_CMNpc_Name_HaiZi200401 = {
           TextMapContent = "贵族孩子"
@@ -63095,15 +66118,7 @@ local Data = {
         UI_CMNpc_Name_KLL = {TextMapContent = "克拉拉"},
         UI_CMNpc_Name_Kaerma = {
           TextMapContent = "「命运之轮」卡尔玛"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMNpc_Name_Kaiselin",
-    MaxKey = "UI_COMMONPOP_TEXT_100007",
-    Loader = function()
-      return {
+        },
         UI_CMNpc_Name_Kaiselin = {TextMapContent = "凯瑟琳"},
         UI_CMNpc_Name_Kate = {TextMapContent = "卡特"},
         UI_CMNpc_Name_KeLuoGe = {TextMapContent = "克罗格"},
@@ -63414,7 +66429,15 @@ local Data = {
         },
         UI_CMNpc_Yanjindu_Name_QingQing = {TextMapContent = "青青"},
         UI_CMNpc_Yanjindu_Name_QuanDoutong = {TextMapContent = "权都通"},
-        UI_CMNpc_Yanjindu_Name_SaMi = {TextMapContent = "萨米"},
+        UI_CMNpc_Yanjindu_Name_SaMi = {TextMapContent = "萨米"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Yanjindu_Name_WangNan",
+    MaxKey = "UI_CONFIRM_90204",
+    Loader = function()
+      return {
         UI_CMNpc_Yanjindu_Name_WangNan = {TextMapContent = "望南"},
         UI_CMNpc_Yanjindu_Name_WuYe = {TextMapContent = "吴也"},
         UI_CMNpc_Yanjindu_Name_XiaoYun = {TextMapContent = "筱云"},
@@ -63497,15 +66520,7 @@ local Data = {
         },
         UI_COMMONPOP_TEXT_100007 = {
           TextMapContent = "是否下载非强制更新？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_COMMONPOP_TEXT_100008",
-    MaxKey = "UI_CTL_CheckProperty",
-    Loader = function()
-      return {
+        },
         UI_COMMONPOP_TEXT_100008 = {
           TextMapContent = "是否退出游戏，回到登录界面？"
         },
@@ -63978,7 +66993,15 @@ local Data = {
         UI_CONFIRM_90203 = {TextMapContent = "休整"},
         UI_CONFIRM_90204 = {
           TextMapContent = "奇遇·深渊回声"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CONFIRM_90205",
+    MaxKey = "UI_CameraSystem_RequireTimePause",
+    Loader = function()
+      return {
         UI_CONFIRM_90205 = {
           TextMapContent = "凝视火焰"
         },
@@ -64067,15 +67090,7 @@ local Data = {
         },
         UI_CTL_CheckProperty = {
           TextMapContent = "查看属性"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CTL_CheckRumor",
-    MaxKey = "UI_ChapterName_00",
-    Loader = function()
-      return {
+        },
         UI_CTL_CheckRumor = {
           TextMapContent = "查看流言"
         },
@@ -64452,7 +67467,15 @@ local Data = {
         },
         UI_CameraSystem_RequireTimePause = {
           TextMapContent = "该功能需要开启时停"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CameraSystem_RequireTimeResume",
+    MaxKey = "UI_Chat_Imagine6",
+    Loader = function()
+      return {
         UI_CameraSystem_RequireTimeResume = {
           TextMapContent = "该功能需要关闭时停"
         },
@@ -64533,15 +67556,7 @@ local Data = {
         UI_ChapterIntro_GaChaDialogue = {
           TextMapContent = "？？？：这些砂砾是你我二人的，连接着过去、现在、与未来的“记忆”。"
         },
-        UI_ChapterName_00 = {TextMapContent = "序幕"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_ChapterName_01",
-    MaxKey = "UI_Chat_Imagine91",
-    Loader = function()
-      return {
+        UI_ChapterName_00 = {TextMapContent = "序幕"},
         UI_ChapterName_01 = {TextMapContent = "夜航篇"},
         UI_ChapterName_02 = {TextMapContent = "泊暮篇"},
         UI_ChapterName_E0 = {
@@ -64818,7 +67833,15 @@ local Data = {
         UI_Chat_Imagine57 = {TextMapContent = "笑"},
         UI_Chat_Imagine58 = {TextMapContent = "买单"},
         UI_Chat_Imagine59 = {TextMapContent = "不服"},
-        UI_Chat_Imagine6 = {TextMapContent = "行"},
+        UI_Chat_Imagine6 = {TextMapContent = "行"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Chat_Imagine60",
+    MaxKey = "UI_ClueName_110304",
+    Loader = function()
+      return {
         UI_Chat_Imagine60 = {TextMapContent = "看剑"},
         UI_Chat_Imagine61 = {TextMapContent = "来"},
         UI_Chat_Imagine62 = {TextMapContent = "叛逆"},
@@ -64873,15 +67896,7 @@ local Data = {
         UI_Chat_Imagine89 = {TextMapContent = "上香"},
         UI_Chat_Imagine9 = {TextMapContent = "好耶"},
         UI_Chat_Imagine90 = {TextMapContent = "修理"},
-        UI_Chat_Imagine91 = {TextMapContent = "晕"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Chat_Imagine92",
-    MaxKey = "UI_ComebackEvent_InviteWebJumpTitle",
-    Loader = function()
-      return {
+        UI_Chat_Imagine91 = {TextMapContent = "晕"},
         UI_Chat_Imagine92 = {TextMapContent = "炸毛"},
         UI_Chat_Imagine93 = {TextMapContent = "俯视"},
         UI_Chat_Imagine94 = {TextMapContent = "举杯"},
@@ -64987,6 +68002,21 @@ local Data = {
         UI_Chat_Yesterday = {TextMapContent = "昨天"},
         UI_Chat_You = {TextMapContent = "你"},
         UI_Chat_YouTo = {TextMapContent = "你对"},
+        UI_Cinematic_ChapterName_01 = {
+          TextMapContent = "夜航篇 第一章"
+        },
+        UI_Cinematic_ChapterName_02 = {
+          TextMapContent = "夜航篇 第二章"
+        },
+        UI_Cinematic_ChapterName_03 = {
+          TextMapContent = "夜航篇 第三章"
+        },
+        UI_Cinematic_ChapterName_EX01 = {
+          TextMapContent = "泊暮篇 第一章"
+        },
+        UI_Cinematic_ChapterName_EX02 = {
+          TextMapContent = "泊暮篇 第二章"
+        },
         UI_ClearModFilter = {
           TextMapContent = "清除筛选"
         },
@@ -65319,7 +68349,15 @@ local Data = {
         },
         UI_ClueName_110302 = {TextMapContent = "乐园镇"},
         UI_ClueName_110303 = {TextMapContent = "仓库"},
-        UI_ClueName_110304 = {TextMapContent = "酣梦池"},
+        UI_ClueName_110304 = {TextMapContent = "酣梦池"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_ClueName_110305",
+    MaxKey = "UI_CustomLayout_WidgetName30",
+    Loader = function()
+      return {
         UI_ClueName_110305 = {
           TextMapContent = "山林的发现"
         },
@@ -65435,15 +68473,7 @@ local Data = {
         },
         UI_ComebackEvent_InviteWebJumpTitle = {
           TextMapContent = "回归邀请"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ComebackEvent_Toast_InvitePageLock",
-    MaxKey = "UI_DUNGEON_AUTOCHESS_101",
-    Loader = function()
-      return {
+        },
         UI_ComebackEvent_Toast_InvitePageLock = {
           TextMapContent = "暂未开放，敬请期待"
         },
@@ -65672,6 +68702,9 @@ local Data = {
           TextMapContent = "关闭玩家信息"
         },
         UI_Controller_Go = {TextMapContent = "前往"},
+        UI_Controller_HideDetails = {
+          TextMapContent = "关闭详情"
+        },
         UI_Controller_Introduction = {
           TextMapContent = "查看介绍"
         },
@@ -65862,7 +68895,15 @@ local Data = {
           TextMapContent = "魔灵支援"
         },
         UI_CustomLayout_WidgetName29 = {TextMapContent = "锁定"},
-        UI_CustomLayout_WidgetName30 = {TextMapContent = "技能"},
+        UI_CustomLayout_WidgetName30 = {TextMapContent = "技能"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CustomLayout_WidgetName31",
+    MaxKey = "UI_DUNGEONMOD",
+    Loader = function()
+      return {
         UI_CustomLayout_WidgetName31 = {TextMapContent = "跳跃"},
         UI_CustomLayout_WidgetName32 = {TextMapContent = "滑行"},
         UI_CustomLayout_WidgetName33 = {TextMapContent = "滑砍"},
@@ -65938,6 +68979,410 @@ local Data = {
         UI_DGNpc_Name_bodyguard = {
           TextMapContent = "看起来像保镖的人"
         },
+        UI_DNASEASONDUNGEON_TYPE_DEFENCE = {
+          TextMapContent = "扼守/更多迷境古币"
+        },
+        UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE = {
+          TextMapContent = "驱离/更多升华装备"
+        },
+        UI_DNASEASONDUNGEON_TYPE_SURVIVAL = {
+          TextMapContent = "探险/更多升华经验"
+        },
+        UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO = {
+          TextMapContent = "避险/更多精锻材料"
+        },
+        UI_DNASeasonActivity_Shop = {
+          TextMapContent = "材料兑换"
+        },
+        UI_DNASeasonEquipBaseName_1001 = {
+          TextMapContent = "海蚀头盔"
+        },
+        UI_DNASeasonEquipBaseName_1002 = {
+          TextMapContent = "海雾头盔"
+        },
+        UI_DNASeasonEquipBaseName_1003 = {
+          TextMapContent = "海妖头盔"
+        },
+        UI_DNASeasonEquipBaseName_1004 = {
+          TextMapContent = "海蚀护胸"
+        },
+        UI_DNASeasonEquipBaseName_1005 = {
+          TextMapContent = "海雾护胸"
+        },
+        UI_DNASeasonEquipBaseName_1006 = {
+          TextMapContent = "海妖护胸"
+        },
+        UI_DNASeasonEquipBaseName_1007 = {
+          TextMapContent = "海蚀手套"
+        },
+        UI_DNASeasonEquipBaseName_1008 = {
+          TextMapContent = "海雾手套"
+        },
+        UI_DNASeasonEquipBaseName_1009 = {
+          TextMapContent = "海妖手套"
+        },
+        UI_DNASeasonEquipBaseName_1010 = {
+          TextMapContent = "海蚀靴子"
+        },
+        UI_DNASeasonEquipBaseName_1011 = {
+          TextMapContent = "海雾靴子"
+        },
+        UI_DNASeasonEquipBaseName_1012 = {
+          TextMapContent = "海妖靴子"
+        },
+        UI_DNASeasonEquipBaseName_1013 = {
+          TextMapContent = "海蚀项链"
+        },
+        UI_DNASeasonEquipBaseName_1014 = {
+          TextMapContent = "海雾项链"
+        },
+        UI_DNASeasonEquipBaseName_1015 = {
+          TextMapContent = "海妖项链"
+        },
+        UI_DNASeasonEquipBaseName_1016 = {
+          TextMapContent = "海蚀戒指"
+        },
+        UI_DNASeasonEquipBaseName_1017 = {
+          TextMapContent = "海雾戒指"
+        },
+        UI_DNASeasonEquipBaseName_1018 = {
+          TextMapContent = "海妖戒指"
+        },
+        UI_DNASeasonEquipBaseName_1019 = {
+          TextMapContent = "海蚀耳环"
+        },
+        UI_DNASeasonEquipBaseName_1020 = {
+          TextMapContent = "海雾耳环"
+        },
+        UI_DNASeasonEquipBaseName_1021 = {
+          TextMapContent = "海妖耳环"
+        },
+        UI_DNASeasonEquipBaseName_1022 = {
+          TextMapContent = "海蚀印章"
+        },
+        UI_DNASeasonEquipBaseName_1023 = {
+          TextMapContent = "海雾印章"
+        },
+        UI_DNASeasonEquipBaseName_1024 = {
+          TextMapContent = "海妖印章"
+        },
+        UI_DNASeasonEquipBaseName_1025 = {
+          TextMapContent = "海蚀护符"
+        },
+        UI_DNASeasonEquipBaseName_1026 = {
+          TextMapContent = "海雾护符"
+        },
+        UI_DNASeasonEquipBaseName_1027 = {
+          TextMapContent = "海妖护符"
+        },
+        UI_DNASeasonEquipBaseName_1028 = {
+          TextMapContent = "海蚀纹饰"
+        },
+        UI_DNASeasonEquipBaseName_1029 = {
+          TextMapContent = "海雾纹饰"
+        },
+        UI_DNASeasonEquipBaseName_1030 = {
+          TextMapContent = "海妖纹饰"
+        },
+        UI_DNASeasonEquipBaseName_1031 = {
+          TextMapContent = "海蚀典籍"
+        },
+        UI_DNASeasonEquipBaseName_1032 = {
+          TextMapContent = "海雾典籍"
+        },
+        UI_DNASeasonEquipBaseName_1033 = {
+          TextMapContent = "海妖典籍"
+        },
+        UI_DNASeasonEquipName_1001 = {TextMapContent = "强力"},
+        UI_DNASeasonEquipName_1002 = {TextMapContent = "精致"},
+        UI_DNASeasonEquipName_1003 = {TextMapContent = "耐磨"},
+        UI_DNASeasonEquipName_1004 = {TextMapContent = "锋利"},
+        UI_DNASeasonEquipName_1005 = {TextMapContent = "完美"},
+        UI_DNASeasonEquipName_1006 = {TextMapContent = "尊贵"},
+        UI_DNASeasonEquipName_1007 = {TextMapContent = "古老"},
+        UI_DNASeasonEquipName_1008 = {TextMapContent = "卓越"},
+        UI_DNASeasonEquipName_1009 = {TextMapContent = "厚重"},
+        UI_DNASeasonEquipName_1010 = {TextMapContent = "神秘"},
+        UI_DNASeasonEquipName_SP1001 = {
+          TextMapContent = "泽被万物护符"
+        },
+        UI_DNASeasonEquipName_SP1002 = {
+          TextMapContent = "古术之握"
+        },
+        UI_DNASeasonEquipName_SP1003 = {
+          TextMapContent = "同辉链接吊坠"
+        },
+        UI_DNASeasonEquipName_SP1004 = {
+          TextMapContent = "枪火玫瑰宝冠"
+        },
+        UI_DNASeasonEquipName_SP1005 = {
+          TextMapContent = "不息装填戒指"
+        },
+        UI_DNASeasonEquipName_SP1006 = {
+          TextMapContent = "掌握之手"
+        },
+        UI_DNASeasonEquipName_SP1007 = {
+          TextMapContent = "晦月契约耳环"
+        },
+        UI_DNASeasonEquipName_SP1008 = {
+          TextMapContent = "涉过黎明之链"
+        },
+        UI_DNASeasonEquipName_SP1009 = {
+          TextMapContent = "月光咒灵护胸"
+        },
+        UI_DNASeasonEquipName_SP1010 = {
+          TextMapContent = "烈阳咒灵护胸"
+        },
+        UI_DNASeasonEquipName_SP1011 = {
+          TextMapContent = "漂流海螺头盔"
+        },
+        UI_DNASeasonEquipName_SP1012 = {
+          TextMapContent = "终章舞曲项链"
+        },
+        UI_DNASeasonEquipName_SP1013 = {
+          TextMapContent = "晦暗研磨项链"
+        },
+        UI_DNASeasonEquipName_SP1014 = {
+          TextMapContent = "猩红盈满头盔"
+        },
+        UI_DNASeasonEquipName_SP1015 = {
+          TextMapContent = "摘星战靴"
+        },
+        UI_DNASeasonEquipName_SP1016 = {
+          TextMapContent = "刀锋漫步者"
+        },
+        UI_DNASeasonEquipName_SP1017 = {
+          TextMapContent = "界限反转耳环·技能耐久"
+        },
+        UI_DNASeasonEquipName_SP1018 = {
+          TextMapContent = "界限反转耳环·技能范围"
+        },
+        UI_DNASeasonEquipName_SP1019 = {
+          TextMapContent = "界限反转耳环·技能效益"
+        },
+        UI_DNASeasonEquipName_SP1020 = {
+          TextMapContent = "智者遗骸戒指"
+        },
+        UI_DNASeasonEquipName_SP1021 = {
+          TextMapContent = "蚀刻涡流之戒"
+        },
+        UI_DNASeasonEquipName_SP1022 = {
+          TextMapContent = "蚀刻烙印之戒"
+        },
+        UI_DNASeasonEquipName_SP1023 = {
+          TextMapContent = "蚀刻风暴之戒"
+        },
+        UI_DNASeasonEquipName_SP1024 = {
+          TextMapContent = "蚀刻轰鸣之戒"
+        },
+        UI_DNASeasonEquipName_SP1025 = {
+          TextMapContent = "蚀刻光耀之戒"
+        },
+        UI_DNASeasonEquipName_SP1026 = {
+          TextMapContent = "蚀刻暗喻之戒"
+        },
+        UI_DNASeasonEquipName_SP1027 = {
+          TextMapContent = "绚影辉煌手套"
+        },
+        UI_DNASeasonEquipName_SP1028 = {
+          TextMapContent = "不动领域护胸"
+        },
+        UI_DNASeasonEquipName_SP1029 = {
+          TextMapContent = "奇妙占卜戒指"
+        },
+        UI_DNASeasonEquipName_SP110003 = {
+          TextMapContent = "水雾增压护额"
+        },
+        UI_DNASeasonEquipName_SP120003 = {
+          TextMapContent = "星落梯云战甲"
+        },
+        UI_DNASeasonEquipName_SP140001 = {
+          TextMapContent = "爆破天才战靴"
+        },
+        UI_DNASeasonEquipName_SP160003 = {
+          TextMapContent = "变奏乐章项链"
+        },
+        UI_DNASeasonEquipName_SP160004 = {
+          TextMapContent = "爆破天才项链"
+        },
+        UI_DNASeasonEquipName_SP210002 = {
+          TextMapContent = "净化涤荡护符"
+        },
+        UI_DNASeasonEquipName_SP210003 = {
+          TextMapContent = "激昂号令护符"
+        },
+        UI_DNASeasonEquip_CrossSeason = {
+          TextMapContent = "活动已结束：无法打造或分解，售价为0"
+        },
+        UI_DNASeasonEquip_EmptyGroove = {TextMapContent = "镶孔"},
+        UI_DNASeasonEquip_Equip = {TextMapContent = "装备"},
+        UI_DNASeasonEquip_EquipTypeName = {TextMapContent = "装备"},
+        UI_DNASeasonEquip_FilterToast = {
+          TextMapContent = "筛选已应用"
+        },
+        UI_DNASeasonEquip_Location_Bag = {TextMapContent = "背包"},
+        UI_DNASeasonEquip_Location_Equipped = {TextMapContent = "装备中"},
+        UI_DNASeasonEquip_Location_Stash = {TextMapContent = "仓库"},
+        UI_DNASeasonEquip_Lock = {TextMapContent = "收藏"},
+        UI_DNASeasonEquip_Masterwork = {
+          TextMapContent = "精锻 %d级"
+        },
+        UI_DNASeasonEquip_Power_Default = {TextMapContent = "强度 %d"},
+        UI_DNASeasonEquip_Rarity1 = {
+          TextMapContent = "白色品质"
+        },
+        UI_DNASeasonEquip_Rarity10 = {
+          TextMapContent = "暗金品质"
+        },
+        UI_DNASeasonEquip_Rarity3 = {
+          TextMapContent = "蓝色品质"
+        },
+        UI_DNASeasonEquip_Rarity5 = {
+          TextMapContent = "金色品质"
+        },
+        UI_DNASeasonEquip_Season = {
+          TextMapContent = "升华装备.%s"
+        },
+        UI_DNASeasonEquip_SeasonUniqupeEquip = {
+          TextMapContent = "暗金装备.%s"
+        },
+        UI_DNASeasonEquip_SellPrice = {TextMapContent = "售价 %d"},
+        UI_DNASeasonEquip_Slot_Amulet = {TextMapContent = "护符"},
+        UI_DNASeasonEquip_Slot_Chest = {TextMapContent = "护胸"},
+        UI_DNASeasonEquip_Slot_CrystalBall = {TextMapContent = "印章"},
+        UI_DNASeasonEquip_Slot_Feet = {TextMapContent = "靴子"},
+        UI_DNASeasonEquip_Slot_Hands = {TextMapContent = "手套"},
+        UI_DNASeasonEquip_Slot_Head = {TextMapContent = "头盔"},
+        UI_DNASeasonEquip_Slot_Necklace = {TextMapContent = "项链"},
+        UI_DNASeasonEquip_Slot_Ring = {TextMapContent = "戒指"},
+        UI_DNASeasonEquip_Slot_Shield = {TextMapContent = "纹饰"},
+        UI_DNASeasonEquip_Slot_SpellBook = {TextMapContent = "典籍"},
+        UI_DNASeasonEquip_Slot_Unknown = {TextMapContent = "部位 %s"},
+        UI_DNASeasonEquip_Slot_Waist = {TextMapContent = "耳环"},
+        UI_DNASeasonEquip_SwitchTip = {
+          TextMapContent = "切换对比"
+        },
+        UI_DNASeasonQuest_BuffDetails = {TextMapContent = "详情"},
+        UI_DNASeasonQuest_BuffMax = {
+          TextMapContent = "已达上限"
+        },
+        UI_DNASeasonQuest_BuffTitle = {
+          TextMapContent = "旅程增益"
+        },
+        UI_DNASeasonQuest_BuffUpgrade = {TextMapContent = "升级"},
+        UI_DNASeasonQuest_CoreQuestTip = {
+          TextMapContent = "领取当前任务奖励以解锁下一阶段"
+        },
+        UI_DNASeasonQuest_Shop = {
+          TextMapContent = "旅程商店"
+        },
+        UI_DNASeasonQuest_Title = {
+          TextMapContent = "旅程任务"
+        },
+        UI_DNASeasonTier_Close = {TextMapContent = "取消"},
+        UI_DNASeasonTier_Confirm = {
+          TextMapContent = "确定修改"
+        },
+        UI_DNASeasonTier_LockedTip = {
+          TextMapContent = "该难度尚未解锁"
+        },
+        UI_DNASeasonTier_Name_1 = {TextMapContent = "简单"},
+        UI_DNASeasonTier_Name_2 = {TextMapContent = "普通"},
+        UI_DNASeasonTier_Name_3 = {TextMapContent = "困难"},
+        UI_DNASeasonTier_Name_4 = {TextMapContent = "挑战"},
+        UI_DNASeasonTier_SeasonNotReady = {
+          TextMapContent = "该难度暂未开启"
+        },
+        UI_DNASeasonTier_Tips_1 = {
+          TextMapContent = "·获取升华装备强度上限 <Highlight>5</>"
+        },
+        UI_DNASeasonTier_Tips_10 = {
+          TextMapContent = "极其富有挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+280%</>\n·迷境古币获取量 <Highlight>+210%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+140%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_11 = {
+          TextMapContent = "极其富有挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+320%</>\n·迷境古币获取量 <Highlight>+240%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+160%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_12 = {
+          TextMapContent = "几乎无法挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n推荐拥有数件<Qua0>升华词缀装备</>后尝试\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+360%</>\n·迷境古币获取量 <Highlight>+270%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+180%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_13 = {
+          TextMapContent = "完全无法挑战的难度，推荐对升华装备进行<Qua0>「淬炼」、最终「精锻」</>和<Qua0>「镶嵌」</>\n推荐完整升级升华天赋中的<Qua0>高级节点</>\n推荐拥有数件<Qua0>升华词缀装备</>后尝试\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+400%</>\n·迷境古币获取量 <Highlight>+300%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+200%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_1_2 = {
+          TextMapContent = "·获取升华装备强度上限 <Highlight>10</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_2 = {
+          TextMapContent = "·获取升华装备强度上限 <Highlight>15</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_2_2 = {
+          TextMapContent = "·获取升华装备强度上限 <Highlight>25</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_3 = {
+          TextMapContent = "·获取升华装备强度上限 <Highlight>35</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_3_2 = {
+          TextMapContent = "·获取升华装备强度上限 <Highlight>45</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_4 = {
+          TextMapContent = "·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+40%</>\n·迷境古币获取量 <Highlight>+30%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+20%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_5 = {
+          TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+80%</>\n·迷境古币获取量 <Highlight>+60%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+40%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_6 = {
+          TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+120%</>\n·迷境古币获取量 <Highlight>+90%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+60%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_7 = {
+          TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+160%</>\n·迷境古币获取量 <Highlight>+120%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+80%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_8 = {
+          TextMapContent = "富有挑战的难度，推荐对升华装备进行<Qua0>「精锻」</>\n推荐开始升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+200%</>\n·迷境古币获取量 <Highlight>+150%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+100%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_Tips_9 = {
+          TextMapContent = "极其富有挑战的难度，推荐对升华装备进行<Qua0>「淬炼」「精锻」</>和<Qua0>「镶嵌」</>\n推荐进一步升级升华天赋中的<Qua0>高级节点</>\n·获取升华装备强度上限 <Highlight>50</>\n·升华经验获取量 <Highlight>+240%</>\n·迷境古币获取量 <Highlight>+180%</>\n·升华材料、精锻材料及流光之楔获取量 <Highlight>+120%</>\n·<Qua2>高品质装备</>掉落几率提升"
+        },
+        UI_DNASeasonTier_TitleCondition = {
+          TextMapContent = "解锁条件"
+        },
+        UI_DNASeasonTier_TitleDetail = {
+          TextMapContent = "难度详情"
+        },
+        UI_DNASeasonTier_UnlockConditionText_10 = {
+          TextMapContent = "·历练等级打到60级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_11 = {
+          TextMapContent = "·历练等级打到65级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_12 = {
+          TextMapContent = "·历练等级打到65级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_13 = {
+          TextMapContent = "·历练等级打到65级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_4 = {
+          TextMapContent = "·历练等级打到30级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_5 = {
+          TextMapContent = "·历练等级打到35级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_6 = {
+          TextMapContent = "·历练等级打到40级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_7 = {
+          TextMapContent = "·历练等级打到45级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_8 = {
+          TextMapContent = "·历练等级打到50级（测试用条件）"
+        },
+        UI_DNASeasonTier_UnlockConditionText_9 = {
+          TextMapContent = "·历练等级打到55级（测试用条件）"
+        },
+        UI_DNASeason_GemShop_1 = {TextMapContent = "红宝石"},
+        UI_DNASeason_GemShop_2 = {TextMapContent = "蓝宝石"},
+        UI_DNASeason_GemShop_3 = {TextMapContent = "绿宝石"},
+        UI_DNASeason_GemShop_4 = {TextMapContent = "紫宝石"},
+        UI_DNASeason_GemShop_5 = {TextMapContent = "黄宝石"},
+        UI_DNASeason_GemShop_6 = {TextMapContent = "黑宝石"},
         UI_DO_NOT_PASS_CONDITION = {
           TextMapContent = "当前状态无法使用"
         },
@@ -65946,7 +69391,15 @@ local Data = {
         },
         UI_DUNGEONMOD = {
           TextMapContent = "夜航手册"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEONWALNUT",
+    MaxKey = "UI_DUNGEON_DES_RESCUE_10",
+    Loader = function()
+      return {
         UI_DUNGEONWALNUT = {
           TextMapContent = "委托密函"
         },
@@ -65961,15 +69414,7 @@ local Data = {
         },
         UI_DUNGEON_AUTOCHESS_101 = {
           TextMapContent = "无尽棋局081"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_AUTOCHESS_102",
-    MaxKey = "UI_DUNGEON_DES_RESCUE_6",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_AUTOCHESS_102 = {
           TextMapContent = "无尽棋局082"
         },
@@ -66552,7 +69997,15 @@ local Data = {
         },
         UI_DUNGEON_DES_RESCUE_10 = {
           TextMapContent = "目标已倒下，委托失败"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_DES_RESCUE_2",
+    MaxKey = "UI_Disabled_Des_Achievement",
+    Loader = function()
+      return {
         UI_DUNGEON_DES_RESCUE_2 = {
           TextMapContent = "已进入目标被困区域，请谨慎行动！"
         },
@@ -66567,15 +70020,7 @@ local Data = {
         },
         UI_DUNGEON_DES_RESCUE_6 = {
           TextMapContent = "目标身受重伤，请前往救助！"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_DES_RESCUE_7",
-    MaxKey = "UI_Disabled_Des_BattleWheel",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_DES_RESCUE_7 = {
           TextMapContent = "目标救助时限"
         },
@@ -66988,6 +70433,9 @@ local Data = {
         UI_DailyPack_RuleDes_11 = {
           TextMapContent = "购买后可立即获得月石晶胚*<highlight>150</>、玩具气锤*<highlight>5</>；\n购买当日起，每日登录可在邮件中领取黎瑟·浴火的思绪片段*<highlight>1</>、玩具气锤*<highlight>1</>，持续5天；\n交织的思绪限购6次，重复购买将累加领取时间；\n商品下架不影响持续时间"
         },
+        UI_DailyPack_RuleDes_12 = {
+          TextMapContent = "购买后可立即获得月石晶胚*<highlight>150</>、玩具气锤*<highlight>5</>；\n购买当日起，每日登录可在邮件中领取卡嘉的思绪片段*<highlight>1</>、玩具气锤*<highlight>1</>，持续5天；\n交织的思绪限购6次，重复购买将累加领取时间；\n商品下架不影响持续时间"
+        },
         UI_DailyPack_RuleDes_2 = {
           TextMapContent = "购买后可立即获得月石晶胚*<highlight>150</>、玩具气锤*<highlight>5</>；\n购买当日起，每日登录可在邮件中领取刻舟的思绪片段*<highlight>1</>、玩具气锤*<highlight>1</>，持续5天；\n交织的思绪限购6次，重复购买将累加领取时间"
         },
@@ -67077,7 +70525,15 @@ local Data = {
         },
         UI_Disabled_Des_Achievement = {
           TextMapContent = "成就暂不可用"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Disabled_Des_AppearanceScore",
+    MaxKey = "UI_Drop_Tuimen",
+    Loader = function()
+      return {
         UI_Disabled_Des_AppearanceScore = {
           TextMapContent = "外观暂不可用"
         },
@@ -67095,15 +70551,7 @@ local Data = {
         },
         UI_Disabled_Des_BattleWheel = {
           TextMapContent = "战术背包暂不可用"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Disabled_Des_Chat",
-    MaxKey = "UI_Drop_XiangnangC",
-    Loader = function()
-      return {
+        },
         UI_Disabled_Des_Chat = {
           TextMapContent = "聊天暂不可用"
         },
@@ -67605,7 +71053,15 @@ local Data = {
         },
         UI_Drop_Tuimen = {
           TextMapContent = "解救刻舟"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Drop_TurnInYanliao",
+    MaxKey = "UI_EquipCraft_TemperDesc",
+    Loader = function()
+      return {
         UI_Drop_TurnInYanliao = {
           TextMapContent = "提交颜料"
         },
@@ -67615,15 +71071,7 @@ local Data = {
         UI_Drop_Wait = {TextMapContent = "等待"},
         UI_Drop_XiangnangA = {TextMapContent = "香囊"},
         UI_Drop_XiangnangB = {TextMapContent = "香囊"},
-        UI_Drop_XiangnangC = {TextMapContent = "香囊"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Drop_Xuedongzuo",
-    MaxKey = "UI_Event_MidTerm_Settled",
-    Loader = function()
-      return {
+        UI_Drop_XiangnangC = {TextMapContent = "香囊"},
         UI_Drop_Xuedongzuo = {TextMapContent = "学动作"},
         UI_Drop_ZhuiZong = {TextMapContent = "追踪"},
         UI_Drop_Zouta = {
@@ -67931,6 +71379,199 @@ local Data = {
         UI_Entrust_Submit = {TextMapContent = "提交"},
         UI_Entrust_Submitted = {TextMapContent = "已提交"},
         UI_Entry = {TextMapContent = "增益"},
+        UI_EquipCraft_ConfirmCraft1 = {
+          TextMapContent = "确认精锻"
+        },
+        UI_EquipCraft_ConfirmCraft2 = {
+          TextMapContent = "确认最终精锻"
+        },
+        UI_EquipCraft_ConfirmCraft3 = {
+          TextMapContent = "确认淬炼"
+        },
+        UI_EquipCraft_ConfirmCraft4 = {
+          TextMapContent = "确认附魔"
+        },
+        UI_EquipCraft_ConfirmCraft5 = {
+          TextMapContent = "确认添加镶孔"
+        },
+        UI_EquipCraft_ConfirmCraft6 = {
+          TextMapContent = "确认镶嵌"
+        },
+        UI_EquipCraft_ConfirmCraft7 = {
+          TextMapContent = "确认拆取"
+        },
+        UI_EquipCraft_ConfirmEnhance = {
+          TextMapContent = "确认强化"
+        },
+        UI_EquipCraft_EnchantConfirmPrompt = {
+          TextMapContent = "每件装备只能选择一条词缀进行替换，是否确认附魔？"
+        },
+        UI_EquipCraft_EnchantCurrentAffix = {
+          TextMapContent = "当前附魔词缀"
+        },
+        UI_EquipCraft_EnchantDesc = {
+          TextMapContent = "附魔会用新的词缀替换一条已有的词缀"
+        },
+        UI_EquipCraft_EnchantNoChange = {
+          TextMapContent = "保持原状（不返还消耗）"
+        },
+        UI_EquipCraft_EnchantPlaceHolder = {
+          TextMapContent = "请放入要附魔的装备"
+        },
+        UI_EquipCraft_EnchantReplaceDesc = {
+          TextMapContent = "替换为另一个随机词缀"
+        },
+        UI_EquipCraft_EnchantReplacedAffix = {
+          TextMapContent = "被替换的词缀"
+        },
+        UI_EquipCraft_EnchantSelectAffixHint = {
+          TextMapContent = "请选择要附魔的词缀"
+        },
+        UI_EquipCraft_EnchantSelectAffixTitle = {
+          TextMapContent = "选择附魔词缀"
+        },
+        UI_EquipCraft_EnchantSelectTip = {
+          TextMapContent = "选择一条新的词缀"
+        },
+        UI_EquipCraft_EnchantTitle = {TextMapContent = "附魔"},
+        UI_EquipCraft_EquipPanelTitle = {TextMapContent = "装备"},
+        UI_EquipCraft_MaterialNeeded = {
+          TextMapContent = "所需材料"
+        },
+        UI_EquipCraft_RecycleConfirm = {
+          TextMapContent = "确定分解"
+        },
+        UI_EquipCraft_RecycleConfirm2 = {
+          TextMapContent = "确定出售"
+        },
+        UI_EquipCraft_RecycleDecompose = {TextMapContent = "分解"},
+        UI_EquipCraft_RecycleGainMaterial = {
+          TextMapContent = "获得材料"
+        },
+        UI_EquipCraft_RecycleGainResource = {
+          TextMapContent = "获得资源"
+        },
+        UI_EquipCraft_RecycleSelectMethod = {
+          TextMapContent = "选择回收方式"
+        },
+        UI_EquipCraft_RecycleSelectedCount = {
+          TextMapContent = "已选择数量"
+        },
+        UI_EquipCraft_RecycleSell = {TextMapContent = "出售"},
+        UI_EquipCraft_RecycleSellAutoSelect = {
+          TextMapContent = "一键选择"
+        },
+        UI_EquipCraft_RecycleSellAutoSelectTip = {
+          TextMapContent = "自动选择当前背包中所有未收藏的物品"
+        },
+        UI_EquipCraft_RecycleSellHolder = {
+          TextMapContent = "请选择要回收的物品"
+        },
+        UI_EquipCraft_RecycleTitle = {TextMapContent = "回收"},
+        UI_EquipCraft_RefineChangeAffixTitle = {
+          TextMapContent = "更改精锻强化的词缀"
+        },
+        UI_EquipCraft_RefineCurrentAffix = {
+          TextMapContent = "当前词缀"
+        },
+        UI_EquipCraft_RefineDesc = {
+          TextMapContent = "精锻会提升物品的词缀数值"
+        },
+        UI_EquipCraft_RefineFinalDesc = {
+          TextMapContent = "最终精锻：随机强化一个已有词缀"
+        },
+        UI_EquipCraft_RefinePlaceHolder = {
+          TextMapContent = "请放入要精锻的装备"
+        },
+        UI_EquipCraft_RefineProgress = {
+          TextMapContent = "%s/%s精锻"
+        },
+        UI_EquipCraft_RefineResultPreview = {
+          TextMapContent = "结果预览"
+        },
+        UI_EquipCraft_RefineTitle = {TextMapContent = "精锻"},
+        UI_EquipCraft_SocketAddConfirm = {
+          TextMapContent = "确认添加"
+        },
+        UI_EquipCraft_SocketAddCount = {
+          TextMapContent = "镶孔数量+1 [%s/%s]"
+        },
+        UI_EquipCraft_SocketDesc = {
+          TextMapContent = "可为放入的装备添加镶孔、镶嵌宝石、拆取镶嵌的宝石"
+        },
+        UI_EquipCraft_SocketDetachConfirm = {
+          TextMapContent = "全部拆取"
+        },
+        UI_EquipCraft_SocketDetachTip = {
+          TextMapContent = "宝石镶嵌"
+        },
+        UI_EquipCraft_SocketInlayAvailable = {TextMapContent = "可镶嵌"},
+        UI_EquipCraft_SocketInlayConfirm = {
+          TextMapContent = "确认镶嵌"
+        },
+        UI_EquipCraft_SocketInlayPlaceHolder = {
+          TextMapContent = "请放入镶嵌的宝石"
+        },
+        UI_EquipCraft_SocketInlayUnavailable = {TextMapContent = "未镶嵌"},
+        UI_EquipCraft_SocketPlaceHolder = {
+          TextMapContent = "请放入要处理的装备"
+        },
+        UI_EquipCraft_SocketTabAdd = {TextMapContent = "添加"},
+        UI_EquipCraft_SocketTabInlay = {TextMapContent = "镶嵌"},
+        UI_EquipCraft_SocketTabRemove = {TextMapContent = "拆取"},
+        UI_EquipCraft_SocketTitle = {TextMapContent = "镶嵌"},
+        UI_EquipCraft_TabWarehouse = {TextMapContent = "仓库"},
+        UI_EquipCraft_TabWorkbench = {
+          TextMapContent = "装备改造"
+        },
+        UI_EquipCraft_TemperCurrent = {
+          TextMapContent = "当前：%s"
+        },
+        UI_EquipCraft_TemperDesc = {
+          TextMapContent = "淬炼可为装备新增一条词缀"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_EquipCraft_TemperNew",
+    MaxKey = "UI_Explore_Yanque_SpeedUp",
+    Loader = function()
+      return {
+        UI_EquipCraft_TemperNew = {
+          TextMapContent = "新增：%s"
+        },
+        UI_EquipCraft_TemperPlaceHolder = {
+          TextMapContent = "请放入要淬炼的装备"
+        },
+        UI_EquipCraft_TemperRecipeGroup = {
+          TextMapContent = "词缀配方组"
+        },
+        UI_EquipCraft_TemperRecipeHint = {
+          TextMapContent = "请从配方中选择期望的词缀"
+        },
+        UI_EquipCraft_TemperRecipePreview = {
+          TextMapContent = "词缀配方组预览"
+        },
+        UI_EquipCraft_TemperReplace = {
+          TextMapContent = "更换：%s"
+        },
+        UI_EquipCraft_TemperSelectAffixHint = {
+          TextMapContent = "请选择目标词缀"
+        },
+        UI_EquipCraft_TemperSelectedAffix = {
+          TextMapContent = "已选择词缀"
+        },
+        UI_EquipCraft_TemperTabAttack = {TextMapContent = "进攻"},
+        UI_EquipCraft_TemperTabDefense = {TextMapContent = "防御"},
+        UI_EquipCraft_TemperTabGeneral = {TextMapContent = "技巧"},
+        UI_EquipCraft_TemperTabResource = {TextMapContent = "治愈"},
+        UI_EquipCraft_TemperTabSupport = {TextMapContent = "协战"},
+        UI_EquipCraft_TemperTabWeapon = {TextMapContent = "战术"},
+        UI_EquipCraft_TemperTitle = {TextMapContent = "淬炼"},
+        UI_EquipCraft_Title = {
+          TextMapContent = "仓库/改造"
+        },
         UI_Esc_Challenge = {
           TextMapContent = "放弃挑战"
         },
@@ -68095,15 +71736,7 @@ local Data = {
         },
         UI_Event_MidTerm_Settled = {
           TextMapContent = "昨日积分已兑换为以下珍藏"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Event_MidTerm_Settled_End",
-    MaxKey = "UI_Extraction_TreasureScore",
-    Loader = function()
-      return {
+        },
         UI_Event_MidTerm_Settled_End = {
           TextMapContent = "积分已兑换为以下珍藏"
         },
@@ -68297,6 +71930,9 @@ local Data = {
         UI_Event_Reward = {
           TextMapContent = "活动奖励"
         },
+        UI_Event_Season_Rule = {
+          TextMapContent = "1、升华装备仅在当前活动玩法中生效，活动结束后所有升华装备将会消失。\n2、升华天赋仅在当前活动玩法中生效。\n3、活动中获取的专属材料、镶嵌物、消耗品等，活动结束后将会消失。\n4、旅程任务中获取的非活动专属奖励，活动结束后将会保留。"
+        },
         UI_Event_Title_InProgress = {TextMapContent = "进行中"},
         UI_Event_Title_TimeOver = {TextMapContent = "已结束"},
         UI_Event_Title_ToBegin = {TextMapContent = "待开启"},
@@ -68425,7 +72061,15 @@ local Data = {
         },
         UI_Explore_Yanque_SpeedUp = {
           TextMapContent = "回收加速机枢，偃雀加速飞行中"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Explore_Yanque_Start",
+    MaxKey = "UI_Fishing_AutoOff_Tips",
+    Loader = function()
+      return {
         UI_Explore_Yanque_Start = {
           TextMapContent = "开始放飞偃雀，请用牵机方枢·却邪回收机枢"
         },
@@ -68629,15 +72273,7 @@ local Data = {
         UI_Extraction_TreasureInfo = {
           TextMapContent = "宝物信息"
         },
-        UI_Extraction_TreasureScore = {TextMapContent = "文筹"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Extraction_TreasureScoreDescription",
-    MaxKey = "UI_Friend_RecentEmpty",
-    Loader = function()
-      return {
+        UI_Extraction_TreasureScore = {TextMapContent = "文筹"},
         UI_Extraction_TreasureScoreDescription = {
           TextMapContent = "收集宝物兑换的文筹，无法在比赛中使用。"
         },
@@ -68911,7 +72547,15 @@ local Data = {
         },
         UI_Fishing_AutoOff_Tips = {
           TextMapContent = "自动连续钓鱼模式已关闭"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Fishing_AutoOn_Tips",
+    MaxKey = "UI_GridDisplay",
+    Loader = function()
+      return {
         UI_Fishing_AutoOn_Tips = {
           TextMapContent = "自动连续钓鱼模式已开启"
         },
@@ -69125,15 +72769,7 @@ local Data = {
         },
         UI_Friend_RecentEmpty = {
           TextMapContent = "暂无最近匹配玩家"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Friend_RecentMatch",
-    MaxKey = "UI_GuildDetails",
-    Loader = function()
-      return {
+        },
         UI_Friend_RecentMatch = {
           TextMapContent = "最近匹配"
         },
@@ -69409,7 +73045,15 @@ local Data = {
         },
         UI_GridDisplay = {
           TextMapContent = "网格显示(待包装）"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_GridMove",
+    MaxKey = "UI_HardBoss_Difficulty_Des_1051",
+    Loader = function()
+      return {
         UI_GridMove = {
           TextMapContent = "网格移动(待包装）"
         },
@@ -69521,9 +73165,7 @@ local Data = {
         UI_GuildBoss_LeaveTeamFirst = {
           TextMapContent = "请先离开队伍"
         },
-        UI_GuildBoss_NewRecord = {
-          TextMapContent = "新纪录！"
-        },
+        UI_GuildBoss_NewRecord = {TextMapContent = "新纪录"},
         UI_GuildBoss_NoAssisters = {
           TextMapContent = "暂无协助玩家"
         },
@@ -69639,15 +73281,7 @@ local Data = {
         },
         UI_GuildDetails = {
           TextMapContent = "协会详情"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_GuildDissolvedSuccessfully",
-    MaxKey = "UI_HeadFrame_Des_10041",
-    Loader = function()
-      return {
+        },
         UI_GuildDissolvedSuccessfully = {
           TextMapContent = "已解散协会"
         },
@@ -69967,7 +73601,15 @@ local Data = {
         },
         UI_HardBoss_Difficulty_Des_1051 = {
           TextMapContent = "魂兮归来，遗忘之心。悠悠皓苍，失途之理。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_HardBoss_Difficulty_Des_1061",
+    MaxKey = "UI_ImpressionShop_LockToast",
+    Loader = function()
+      return {
         UI_HardBoss_Difficulty_Des_1061 = {
           TextMapContent = "列车车头搭载的月髓动力炮。\n口径210毫米，滑膛炮，穿甲能力佳。\n配合列车搭载的其他武器可以消灭视线内一切敌人。"
         },
@@ -70165,17 +73807,12 @@ local Data = {
         },
         UI_HeadFrame_Des_10041 = {
           TextMapContent = "欢迎步入，华彩殿堂。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_HeadFrame_Des_10042",
-    MaxKey = "UI_ItemInsufficient_2",
-    Loader = function()
-      return {
+        },
         UI_HeadFrame_Des_10042 = {
           TextMapContent = "嘎啊—————"
+        },
+        UI_HeadFrame_Des_10054 = {
+          TextMapContent = "有效期至下次排行榜结算。"
         },
         UI_HeadFrame_Des_Common = {
           TextMapContent = "适用于头像框。"
@@ -70313,6 +73950,19 @@ local Data = {
         UI_HeadFrame_Name_10053 = {
           TextMapContent = "糖霜满屋·墨玉"
         },
+        UI_HeadFrame_Name_10054 = {
+          TextMapContent = "螺旋迷境（限时）"
+        },
+        UI_HeadFrame_Name_10055 = {
+          TextMapContent = "摘星祈月·白樱"
+        },
+        UI_HeadFrame_Name_10056 = {
+          TextMapContent = "摘星祈月·绛紫"
+        },
+        UI_HeadFrame_Name_10057 = {
+          TextMapContent = "狂想足迹"
+        },
+        UI_HeadFrame_Name_10058 = {TextMapContent = "星芒"},
         UI_HeadFrame_None = {
           TextMapContent = "暂无头像框"
         },
@@ -70447,7 +74097,15 @@ local Data = {
         },
         UI_ImpressionShop_LockToast = {
           TextMapContent = "达成解锁条件后可进行检定"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ImpressionShop_ShopName",
+    MaxKey = "UI_LevelFinish_HL_Destroy",
+    Loader = function()
+      return {
         UI_ImpressionShop_ShopName = {
           TextMapContent = "蛋皎的印象商店"
         },
@@ -70669,15 +74327,7 @@ local Data = {
         },
         UI_ItemInsufficient_2 = {
           TextMapContent = "代币不足(待包装）"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_JingLi_NoCost",
-    MaxKey = "UI_Locked_Des_4030022",
-    Loader = function()
-      return {
+        },
         UI_JingLi_NoCost = {
           TextMapContent = "无需消耗精力"
         },
@@ -70961,7 +74611,15 @@ local Data = {
         },
         UI_LevelFinish_HL_Destroy = {
           TextMapContent = "击碎破坏物"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_LevelFinish_HL_Heal",
+    MaxKey = "UI_LotteryDescription_3017",
+    Loader = function()
+      return {
         UI_LevelFinish_HL_Heal = {
           TextMapContent = "治疗效果"
         },
@@ -70995,6 +74653,9 @@ local Data = {
         },
         UI_LimitedPrizePool_Background17_2 = {
           TextMapContent = "忘川夜话活动获取"
+        },
+        UI_LimitedPrizePool_Background18_1 = {
+          TextMapContent = "摘星祈月活动获取"
         },
         UI_LimitedPrizePool_BeginCheck = {
           TextMapContent = "开始本轮编织后，将无法再次更换所选奖励，是否确认开始编织？"
@@ -71207,15 +74868,7 @@ local Data = {
         },
         UI_Locked_Des_4030022 = {
           TextMapContent = "获得所有呐喊武器形象"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Locked_Des_4030031",
-    MaxKey = "UI_MECHANISM_10617",
-    Loader = function()
-      return {
+        },
         UI_Locked_Des_4030031 = {
           TextMapContent = "获得初雪小夜曲·晴蓝"
         },
@@ -71538,7 +75191,15 @@ local Data = {
         },
         UI_LotteryDescription_3017 = {
           TextMapContent = "本局[藏品类]物资的价值*2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_LotteryDescription_3018",
+    MaxKey = "UI_MECHANISM_ClockInter",
+    Loader = function()
+      return {
         UI_LotteryDescription_3018 = {
           TextMapContent = "本局[藏品类]物资的价值*3"
         },
@@ -71753,15 +75414,7 @@ local Data = {
         },
         UI_MECHANISM_10617 = {
           TextMapContent = "发光植物"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_MECHANISM_10618",
-    MaxKey = "UI_Map_Title_Region",
-    Loader = function()
-      return {
+        },
         UI_MECHANISM_10618 = {TextMapContent = "沉船"},
         UI_MECHANISM_10619 = {
           TextMapContent = "千枢狩阵·核心"
@@ -72052,7 +75705,15 @@ local Data = {
         UI_MECHANISM_CleanAsh = {TextMapContent = "清扫"},
         UI_MECHANISM_ClockInter = {
           TextMapContent = "关闭照明"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_MECHANISM_DISHANGCHEZHAN_ENTER",
+    MaxKey = "UI_ModGuideBook_Task_Update",
+    Loader = function()
+      return {
         UI_MECHANISM_DISHANGCHEZHAN_ENTER = {
           TextMapContent = "前往百花车站"
         },
@@ -72303,15 +75964,7 @@ local Data = {
         },
         UI_Map_Title_Region = {
           TextMapContent = "区域地图"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Map_Title_World",
-    MaxKey = "UI_NPC_Name_Bainianchungongzuorenyuan_Sce",
-    Loader = function()
-      return {
+        },
         UI_Map_Title_World = {
           TextMapContent = "世界地图"
         },
@@ -72632,7 +76285,15 @@ local Data = {
         },
         UI_ModGuideBook_Task_Update = {
           TextMapContent = "任务更新"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ModGuideBook_Unlock_New",
+    MaxKey = "UI_NPC_Name_liangdabo_Sce",
+    Loader = function()
+      return {
         UI_ModGuideBook_Unlock_New = {
           TextMapContent = "以下魔之楔已解锁"
         },
@@ -72865,15 +76526,7 @@ local Data = {
         UI_NPC_Name_Atu_Sce = {TextMapContent = "阿兔"},
         UI_NPC_Name_Bainianchungongzuorenyuan_Sce = {
           TextMapContent = "百年春工作人员"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_Baiwen_Sce",
-    MaxKey = "UI_NPC_Name_wenbo_Sce",
-    Loader = function()
-      return {
+        },
         UI_NPC_Name_Baiwen_Sce = {TextMapContent = "白文"},
         UI_NPC_Name_Chawengong_Sce = {TextMapContent = "茶温公"},
         UI_NPC_Name_Chizhatian_Sce = {TextMapContent = "叱咤天"},
@@ -73014,7 +76667,15 @@ local Data = {
         UI_NPC_Name_latagui_Sce = {TextMapContent = "邋遢鬼"},
         UI_NPC_Name_leigu_Sce = {TextMapContent = "汩谷"},
         UI_NPC_Name_liangcang_Sce = {TextMapContent = "凉苍"},
-        UI_NPC_Name_liangdabo_Sce = {TextMapContent = "梁达博"},
+        UI_NPC_Name_liangdabo_Sce = {TextMapContent = "梁达博"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_liangge_Sce",
+    MaxKey = "UI_Name_Memory_1004_1004010",
+    Loader = function()
+      return {
         UI_NPC_Name_liangge_Sce = {TextMapContent = "亮哥"},
         UI_NPC_Name_liangping_Sce = {TextMapContent = "梁平"},
         UI_NPC_Name_liangsiyuan_Sce = {TextMapContent = "梁思远"},
@@ -73107,15 +76768,7 @@ local Data = {
         UI_NPC_Name_weipu_Sce = {TextMapContent = "魏蒲"},
         UI_NPC_Name_weiqinge_Sce = {TextMapContent = "魏青娥"},
         UI_NPC_Name_wenbing_Sce = {TextMapContent = "文彬"},
-        UI_NPC_Name_wenbo_Sce = {TextMapContent = "文博"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_wenjingchuan_Sce",
-    MaxKey = "UI_Name_Memory_1202_1202019",
-    Loader = function()
-      return {
+        UI_NPC_Name_wenbo_Sce = {TextMapContent = "文博"},
         UI_NPC_Name_wenjingchuan_Sce = {TextMapContent = "温景川"},
         UI_NPC_Name_wenqi_Sce = {TextMapContent = "文琪"},
         UI_NPC_Name_wenyusheng_Sce = {TextMapContent = "温玉笙"},
@@ -73292,7 +76945,15 @@ local Data = {
         },
         UI_Name_Memory_1004_1004010 = {
           TextMapContent = "以芙罗蒂娅之名"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Memory_1004_1004012",
+    MaxKey = "UI_Name_Walnut_151746",
+    Loader = function()
+      return {
         UI_Name_Memory_1004_1004012 = {
           TextMapContent = "追及问题的解"
         },
@@ -73495,15 +77156,7 @@ local Data = {
         },
         UI_Name_Memory_1202_1202019 = {
           TextMapContent = "黑白交融"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Memory_1202_1202020",
-    MaxKey = "UI_Name_Walnut_2026",
-    Loader = function()
-      return {
+        },
         UI_Name_Memory_1202_1202020 = {
           TextMapContent = "她的笑颜"
         },
@@ -73513,6 +77166,12 @@ local Data = {
         },
         UI_Name_Memory_1203_1203003 = {TextMapContent = "枢变"},
         UI_Name_Memory_1203_1203004 = {TextMapContent = "奉香"},
+        UI_Name_Memory_1207_1207001 = {
+          TextMapContent = "少女的冲动"
+        },
+        UI_Name_Memory_1207_1207002 = {
+          TextMapContent = "寻访之路"
+        },
         UI_Name_Walnut_1000 = {
           TextMapContent = "密函：贝蕾妮卡"
         },
@@ -73599,6 +77258,9 @@ local Data = {
         },
         UI_Name_Walnut_1028 = {
           TextMapContent = "密函：黎瑟·浴火"
+        },
+        UI_Name_Walnut_1029 = {
+          TextMapContent = "密函：卡嘉"
         },
         UI_Name_Walnut_151317 = {
           TextMapContent = "密函：人面狮之充盈·巧力"
@@ -73801,6 +77463,9 @@ local Data = {
         UI_Name_Walnut_151738 = {
           TextMapContent = "密函：契约者之涅槃·决断"
         },
+        UI_Name_Walnut_151739 = {
+          TextMapContent = "密函：契约者之炽灼·精炼"
+        },
         UI_Name_Walnut_151741 = {
           TextMapContent = "密函：契约者之炽灼·涅槃"
         },
@@ -73818,7 +77483,15 @@ local Data = {
         },
         UI_Name_Walnut_151746 = {
           TextMapContent = "密函：羽蛇之决断"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Walnut_151747",
+    MaxKey = "UI_Npc_KarongGirl",
+    Loader = function()
+      return {
         UI_Name_Walnut_151747 = {
           TextMapContent = "密函：契约者之昂扬·精炼"
         },
@@ -73872,6 +77545,9 @@ local Data = {
         },
         UI_Name_Walnut_151768 = {
           TextMapContent = "密函：契约者之炽灼·决断"
+        },
+        UI_Name_Walnut_151769 = {
+          TextMapContent = "密函：契约者之炽灼·攻势"
         },
         UI_Name_Walnut_151911 = {
           TextMapContent = "密函：审判者之虚妄献祭"
@@ -73928,7 +77604,7 @@ local Data = {
           TextMapContent = "密函：囚狼之缠缚·满溢"
         },
         UI_Name_Walnut_152802 = {
-          TextMapContent = "密函：囚狼之缠缚·瓦解"
+          TextMapContent = "密函：囚狼之瓦解"
         },
         UI_Name_Walnut_153011 = {
           TextMapContent = "密函：夜魔之叠影·灵巧"
@@ -74097,15 +77773,7 @@ local Data = {
         },
         UI_Name_Walnut_2026 = {
           TextMapContent = "密函：孤子的缚锁"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Walnut_2027",
-    MaxKey = "UI_Npc_Name_250016",
-    Loader = function()
-      return {
+        },
         UI_Name_Walnut_2027 = {
           TextMapContent = "密函：流浪的蔷薇"
         },
@@ -74232,11 +77900,69 @@ local Data = {
         UI_Name_Walnut_2068 = {
           TextMapContent = "密函：活着的重量"
         },
+        UI_Name_Walnut_2069 = {
+          TextMapContent = "密函：天才的狂想"
+        },
+        UI_Name_Walnut_2070 = {
+          TextMapContent = "密函：融火于铁"
+        },
         UI_NeedApproval = {
           TextMapContent = "需要审核"
         },
         UI_Need_Preceding_Node = {
           TextMapContent = "需要点亮上一级节点"
+        },
+        UI_NestBoss_AssistSummon = {
+          TextMapContent = "协战同伴辅助召唤"
+        },
+        UI_NestBoss_BoxCost = {
+          TextMapContent = "打开宝箱消耗："
+        },
+        UI_NestBoss_BoxCost_2 = {
+          TextMapContent = "打开宝箱消耗："
+        },
+        UI_NestBoss_Difficulty = {
+          TextMapContent = "难度：%s"
+        },
+        UI_NestBoss_GoTo = {TextMapContent = "前往"},
+        UI_NestBoss_KeyNotEnough = {
+          TextMapContent = "当前钥匙不足，无法打开宝箱获取奖励"
+        },
+        UI_NestBoss_KillEliteTip = {
+          TextMapContent = "击败梦魇迷境高危敌人"
+        },
+        UI_NestBoss_ModeName = {
+          TextMapContent = "梦魇迷境"
+        },
+        UI_NestBoss_Name_Aida = {
+          TextMapContent = "梦魇迷境·「审判」兔妈妈"
+        },
+        UI_NestBoss_Name_Haier = {
+          TextMapContent = "梦魇迷境·炼火的典狱长"
+        },
+        UI_NestBoss_Name_Linen = {
+          TextMapContent = "梦魇迷境·雪国的野兽"
+        },
+        UI_NestBoss_Name_Saiqi = {
+          TextMapContent = "梦魇迷境·羽化者"
+        },
+        UI_NestBoss_Name_Tuosi = {
+          TextMapContent = "梦魇迷境·神秘怪物"
+        },
+        UI_NestBoss_Name_Xibi = {
+          TextMapContent = "梦魇迷境·西比尔"
+        },
+        UI_NestBoss_RewardPreview = {
+          TextMapContent = "奖励预览"
+        },
+        UI_NestBoss_TeamPrepare = {
+          TextMapContent = "整备阵容"
+        },
+        UI_NestBoss_Title = {
+          TextMapContent = "梦魇迷境"
+        },
+        UI_NestBoss_Title2 = {
+          TextMapContent = "梦魇迷境"
         },
         UI_NewWalnut_Unlock = {
           TextMapContent = "新增委托密函"
@@ -74347,7 +78073,15 @@ local Data = {
         },
         UI_Npc_KarongGirl = {
           TextMapContent = "恳切的卡戎少女"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_MechVoice",
+    MaxKey = "UI_Npc_Name_270012",
+    Loader = function()
+      return {
         UI_Npc_MechVoice = {TextMapContent = "机械音"},
         UI_Npc_Mess = {
           TextMapContent = "（杂乱）"
@@ -74559,15 +78293,7 @@ local Data = {
         UI_Npc_Name_250015 = {TextMapContent = "怀远"},
         UI_Npc_Name_250016 = {
           TextMapContent = "男子的同伴"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_250017",
-    MaxKey = "UI_Npc_Name_FindSaiqiNpc8",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_250017 = {TextMapContent = "小安"},
         UI_Npc_Name_250018 = {TextMapContent = "潇湘"},
         UI_Npc_Name_250019 = {TextMapContent = "路人A"},
@@ -74743,7 +78469,15 @@ local Data = {
         },
         UI_Npc_Name_270012 = {
           TextMapContent = "认真的卫兵"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_270013",
+    MaxKey = "UI_Npc_Name_Man_11",
+    Loader = function()
+      return {
         UI_Npc_Name_270013 = {
           TextMapContent = "远处的士兵"
         },
@@ -74995,15 +78729,7 @@ local Data = {
         },
         UI_Npc_Name_FindSaiqiNpc8 = {
           TextMapContent = "愤怒的平民"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_FindSaiqiNpc9",
-    MaxKey = "UI_Npc_Name_Wanzu1",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_FindSaiqiNpc9 = {
           TextMapContent = "强作镇定的士兵"
         },
@@ -75195,7 +78921,15 @@ local Data = {
         UI_Npc_Name_Man_10 = {
           TextMapContent = "线索NPC2号"
         },
-        UI_Npc_Name_Man_11 = {TextMapContent = "小偷"},
+        UI_Npc_Name_Man_11 = {TextMapContent = "小偷"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_Man_12",
+    MaxKey = "UI_Npc_Voice",
+    Loader = function()
+      return {
         UI_Npc_Name_Man_12 = {
           TextMapContent = "可疑的青年"
         },
@@ -75479,15 +79213,7 @@ local Data = {
         UI_Npc_Name_Waisongjiaojiao = {
           TextMapContent = "外送皎皎"
         },
-        UI_Npc_Name_Wanzu1 = {TextMapContent = "腕足1号"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_Wanzu2",
-    MaxKey = "UI_OPTION_Language_Downloaded",
-    Loader = function()
-      return {
+        UI_Npc_Name_Wanzu1 = {TextMapContent = "腕足1号"},
         UI_Npc_Name_Wanzu2 = {TextMapContent = "腕足2号"},
         UI_Npc_Name_Wanzu3 = {TextMapContent = "腕足3号"},
         UI_Npc_Name_Wanzu4 = {TextMapContent = "腕足4号"},
@@ -75669,7 +79395,15 @@ local Data = {
         },
         UI_Npc_Voice = {
           TextMapContent = "焦急的声音"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_VoiceIn",
+    MaxKey = "UI_OPTION_Swicth_OpenOnSkill",
+    Loader = function()
+      return {
         UI_Npc_VoiceIn = {
           TextMapContent = "（无线电接入）"
         },
@@ -75732,6 +79466,9 @@ local Data = {
         },
         UI_OPTION_AutoJoin = {
           TextMapContent = "自动进入区域联机"
+        },
+        UI_OPTION_AutoOpenAFKSupport = {
+          TextMapContent = "登录自动启动小小狩月人"
         },
         UI_OPTION_AutoRepair = {
           TextMapContent = "自动修复"
@@ -75918,6 +79655,15 @@ local Data = {
         UI_OPTION_Keyboard = {
           TextMapContent = "键盘及鼠标"
         },
+        UI_OPTION_KeyboardPreset = {
+          TextMapContent = "按键方案"
+        },
+        UI_OPTION_Keyboard_Preset1 = {
+          TextMapContent = "常规方案"
+        },
+        UI_OPTION_Keyboard_Preset2 = {
+          TextMapContent = "专注射击方案"
+        },
         UI_OPTION_LANGUAGE = {TextMapContent = "语言"},
         UI_OPTION_Language_Download = {TextMapContent = "下载"},
         UI_OPTION_Language_Download_Confirm = {
@@ -75929,15 +79675,7 @@ local Data = {
         UI_OPTION_Language_Download_Pausing = {
           TextMapContent = "已暂停下载"
         },
-        UI_OPTION_Language_Downloaded = {TextMapContent = "已下载"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_OPTION_Language_Downloading",
-    MaxKey = "UI_PARTY_70101",
-    Loader = function()
-      return {
+        UI_OPTION_Language_Downloaded = {TextMapContent = "已下载"},
         UI_OPTION_Language_Downloading = {TextMapContent = "下载中"},
         UI_OPTION_Language_Manage = {
           TextMapContent = "语音资源管理"
@@ -76151,7 +79889,15 @@ local Data = {
         UI_OPTION_Swicth_Open = {TextMapContent = "开启"},
         UI_OPTION_Swicth_OpenOnSkill = {
           TextMapContent = "攻击时开启"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_OPTION_SwitchTwoKey_1",
+    MaxKey = "UI_PersonInfo_Held",
+    Loader = function()
+      return {
         UI_OPTION_SwitchTwoKey_1 = {
           TextMapContent = "已被 <Highlight>%s </>占用,确认后原"
         },
@@ -76321,6 +80067,11 @@ local Data = {
         },
         UI_Option_Dropdown_1 = {TextMapContent = "全屏"},
         UI_Option_Dropdown_10 = {TextMapContent = "1.1"},
+        UI_Option_Dropdown_101 = {TextMapContent = "HDR"},
+        UI_Option_Dropdown_102 = {TextMapContent = "TAA"},
+        UI_Option_Dropdown_103 = {
+          TextMapContent = "屏幕泛光"
+        },
         UI_Option_Dropdown_11 = {TextMapContent = "1.2"},
         UI_Option_Dropdown_12 = {TextMapContent = "1.3"},
         UI_Option_Dropdown_13 = {TextMapContent = "1.4"},
@@ -76397,15 +80148,7 @@ local Data = {
         },
         UI_PARTY_70101 = {
           TextMapContent = "在限定时间内到达撤离点"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PARTY_DES_70101",
-    MaxKey = "UI_PersonalPage_Sticker_54",
-    Loader = function()
-      return {
+        },
         UI_PARTY_DES_70101 = {
           TextMapContent = "观察机关运动规律前进，触碰道具可以获得额外效果"
         },
@@ -76618,7 +80361,15 @@ local Data = {
         UI_PersonInfo_Detail_Weapon = {
           TextMapContent = "武器详情"
         },
-        UI_PersonInfo_Held = {TextMapContent = "已获得"},
+        UI_PersonInfo_Held = {TextMapContent = "已获得"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_PersonInfo_Name",
+    MaxKey = "UI_PhotoEvent_Goto",
+    Loader = function()
+      return {
         UI_PersonInfo_Name = {
           TextMapContent = "个人主页"
         },
@@ -76837,15 +80588,7 @@ local Data = {
         UI_PersonalPage_Sticker_51 = {TextMapContent = "占位"},
         UI_PersonalPage_Sticker_52 = {TextMapContent = "占位"},
         UI_PersonalPage_Sticker_53 = {TextMapContent = "占位"},
-        UI_PersonalPage_Sticker_54 = {TextMapContent = "占位"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_PersonalPage_Sticker_55",
-    MaxKey = "UI_PlayerHead_Name_30005",
-    Loader = function()
-      return {
+        UI_PersonalPage_Sticker_54 = {TextMapContent = "占位"},
         UI_PersonalPage_Sticker_55 = {TextMapContent = "占位"},
         UI_PersonalPage_Sticker_56 = {TextMapContent = "占位"},
         UI_PersonalPage_Title_Change = {
@@ -77000,7 +80743,15 @@ local Data = {
         },
         UI_PhotoEvent_Goto = {
           TextMapContent = "前往拍照"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PhotoEvent_Progress",
+    MaxKey = "UI_PlayerHead_Name_30079",
+    Loader = function()
+      return {
         UI_PhotoEvent_Progress = {
           TextMapContent = "拍摄进度"
         },
@@ -77180,6 +80931,9 @@ local Data = {
         UI_PlayerHead_Des_10033 = {
           TextMapContent = "可将头像更换为法露茜的形象。"
         },
+        UI_PlayerHead_Des_10034 = {
+          TextMapContent = "可将头像更换为卡嘉的形象。"
+        },
         UI_PlayerHead_Des_20001 = {
           TextMapContent = "可将头像更换为\"梦中的舞会\"的形象。"
         },
@@ -77291,6 +81045,9 @@ local Data = {
         UI_PlayerHead_Name_10033 = {
           TextMapContent = "复仇者的肖像"
         },
+        UI_PlayerHead_Name_10034 = {
+          TextMapContent = "狂想工程师的肖像"
+        },
         UI_PlayerHead_Name_20001 = {
           TextMapContent = "播种之人的肖像·仲夏"
         },
@@ -77339,19 +81096,20 @@ local Data = {
         UI_PlayerHead_Name_20016 = {
           TextMapContent = "谋爱之人的肖像·誓约"
         },
+        UI_PlayerHead_Name_20017 = {
+          TextMapContent = "狂想工程师的肖像·天使"
+        },
+        UI_PlayerHead_Name_20018 = {
+          TextMapContent = "华胥药师的肖像·月华"
+        },
+        UI_PlayerHead_Name_20019 = {
+          TextMapContent = "完美女仆的肖像·月华"
+        },
         UI_PlayerHead_Name_30001 = {TextMapContent = "恍惚"},
         UI_PlayerHead_Name_30002 = {TextMapContent = "恍惚"},
         UI_PlayerHead_Name_30003 = {TextMapContent = "战栗"},
         UI_PlayerHead_Name_30004 = {TextMapContent = "战栗"},
-        UI_PlayerHead_Name_30005 = {TextMapContent = "死神"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_PlayerHead_Name_30006",
-    MaxKey = "UI_PopupText_PlayerAttrChanged",
-    Loader = function()
-      return {
+        UI_PlayerHead_Name_30005 = {TextMapContent = "死神"},
         UI_PlayerHead_Name_30006 = {TextMapContent = "死神"},
         UI_PlayerHead_Name_30007 = {TextMapContent = "禁果I"},
         UI_PlayerHead_Name_30008 = {TextMapContent = "禁果II"},
@@ -77563,7 +81321,15 @@ local Data = {
         },
         UI_PlayerHead_Name_30079 = {
           TextMapContent = "松露·阵亡"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PlayerHead_Name_30080",
+    MaxKey = "UI_QuestReview_07",
+    Loader = function()
+      return {
         UI_PlayerHead_Name_30080 = {
           TextMapContent = "松露·协战"
         },
@@ -77873,6 +81639,9 @@ local Data = {
         UI_PlayerHead_Name_30191 = {
           TextMapContent = "逐灯者的肖像·夜行"
         },
+        UI_PlayerHead_Name_30192 = {
+          TextMapContent = "粉红猫猫头"
+        },
         UI_PlayerHead_Name_40001 = {
           TextMapContent = "诡异的光·闪烁"
         },
@@ -77907,23 +81676,30 @@ local Data = {
         UI_PleaseInput_2 = {
           TextMapContent = "请输入协会名称或协会ID"
         },
+        UI_PopUpTitle_NestBoss_NoKeys = {
+          TextMapContent = "钥匙不足（待包装）"
+        },
+        UI_PopUpTitle_TempBag_Full = {
+          TextMapContent = "重要提醒"
+        },
         UI_PopUp_ExtraExcelWeapon_ResourceConsume = {
           TextMapContent = "是否消耗以下材料解锁<H>%s</>的额外精通武器：<H>%s</>"
+        },
+        UI_PopUp_NestBoss_NoKeys = {
+          TextMapContent = "当前持有的钥匙数量不足，完成挑战将无法获取奖励，是否继续？（待包装）"
+        },
+        UI_PopUp_TempBag_Full = {
+          TextMapContent = "请优先清理临时背包中的物品，否则本次挑战将无法获取同类奖励！"
+        },
+        UI_PopUp_TempBag_Full_Popup = {
+          TextMapContent = " <Highlight>本次挑战将无法获取部分奖励！请优先清理临时背包中未领取的物品</>"
         },
         UI_PopupPack_Bubble = {
           TextMapContent = "限时礼箱即将到期"
         },
         UI_PopupText_PlayerAttrChanged = {
           TextMapContent = "{nickname}属性已变更"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PowerSeat",
-    MaxKey = "UI_Raid_Boss_Detail",
-    Loader = function()
-      return {
+        },
         UI_PowerSeat = {TextMapContent = "坐上"},
         UI_PretextTask2ReceiveToast_200227 = {
           TextMapContent = "于冰湖城盖雷亚剧院前接取"
@@ -78111,7 +81887,15 @@ local Data = {
         },
         UI_QuestReview_07 = {
           TextMapContent = "终止回溯将失去已完成进度，是否确认终止回溯 %s 【待包装】"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_QuestReview_08",
+    MaxKey = "UI_RegionOnline_NoApplication",
+    Loader = function()
+      return {
         UI_QuestReview_08 = {
           TextMapContent = "完成前置任务解锁【待包装】"
         },
@@ -78423,15 +82207,7 @@ local Data = {
         },
         UI_Raid_Boss_Detail = {
           TextMapContent = "时限内击败高危敌人"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Raid_Boss_KillCount",
-    MaxKey = "UI_RougeLike_RefreshSelect",
-    Loader = function()
-      return {
+        },
         UI_Raid_Boss_KillCount = {
           TextMapContent = "已击败非高危敌人："
         },
@@ -78609,7 +82385,15 @@ local Data = {
         UI_RegionOnline_Invited = {TextMapContent = "已邀请"},
         UI_RegionOnline_NoApplication = {
           TextMapContent = "暂无申请"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_RegionOnline_NoInvitation",
+    MaxKey = "UI_RougeLike_Blessing_Upgraded",
+    Loader = function()
+      return {
         UI_RegionOnline_NoInvitation = {
           TextMapContent = "暂无邀请"
         },
@@ -78862,6 +82646,228 @@ local Data = {
         UI_Reward_Walnut_Select_Warning = {
           TextMapContent = "未使用密函，无法选择密函报酬"
         },
+        UI_Rift_AllUnlocked = {
+          TextMapContent = "已全部解锁"
+        },
+        UI_Rift_BossAppearTip = {
+          TextMapContent = "首领出现，快去前往击杀"
+        },
+        UI_Rift_DataTitle = {
+          TextMapContent = "探索数据"
+        },
+        UI_Rift_DeathCount = {
+          TextMapContent = "死亡次数"
+        },
+        UI_Rift_DropBonusTip = {
+          TextMapContent = "掉落物数量增加30%"
+        },
+        UI_Rift_FastGo = {
+          TextMapContent = "快速前往"
+        },
+        UI_Rift_FastMove = {
+          TextMapContent = "长按X快速移动"
+        },
+        UI_Rift_GoNextArea = {
+          TextMapContent = "前往下一区域"
+        },
+        UI_Rift_GroupCountTip = {TextMapContent = "%s组"},
+        UI_Rift_GroupDetailTitle = {
+          TextMapContent = "角色分组详情"
+        },
+        UI_Rift_KillEnemy = {
+          TextMapContent = "击败敌人"
+        },
+        UI_Rift_KillVeteran = {
+          TextMapContent = "击败历战者"
+        },
+        UI_Rift_ListOnline = {
+          TextMapContent = "联机排行榜-%s"
+        },
+        UI_Rift_ListRoleGroup = {
+          TextMapContent = "角色分组排行榜-%s组"
+        },
+        UI_Rift_ListTotal = {
+          TextMapContent = "赛季总榜"
+        },
+        UI_Rift_MainControlRoleGroup = {
+          TextMapContent = "当前主控角色属于%s组"
+        },
+        UI_Rift_MaterialRiftDesc = {
+          TextMapContent = "逐层探索迷境，通关获取养成材料，解锁更高难度。过程中完成额外挑战，还可赢取更多材料奖励，快速提升。"
+        },
+        UI_Rift_MaterialRiftName = {
+          TextMapContent = "丰饶的迷境"
+        },
+        UI_Rift_MaterialRiftName_2 = {
+          TextMapContent = "丰饶的迷境 - %d层"
+        },
+        UI_Rift_NextAreaUnlock = {
+          TextMapContent = "解锁下一区域"
+        },
+        UI_Rift_OnlySelf = {
+          TextMapContent = "仅自己可见"
+        },
+        UI_Rift_PenaltyTime = {
+          TextMapContent = "惩罚时间"
+        },
+        UI_Rift_RankCategory = {
+          TextMapContent = "排名类别"
+        },
+        UI_Rift_RankColName = {TextMapContent = "昵称"},
+        UI_Rift_RankColRank = {TextMapContent = "排名"},
+        UI_Rift_RankColRank_2 = {TextMapContent = "排名"},
+        UI_Rift_RankColScore = {TextMapContent = "成绩"},
+        UI_Rift_RankColScore_2 = {TextMapContent = "成绩"},
+        UI_Rift_RankColTeam = {TextMapContent = "阵容"},
+        UI_Rift_RankOverview = {
+          TextMapContent = "排行总览"
+        },
+        UI_Rift_RankRewardMailTip = {
+          TextMapContent = "奖励会以邮件形式发放"
+        },
+        UI_Rift_RankRewardPreviewDesc = {
+          TextMapContent = "总上榜前%s名/角色A组%s名获得限时头像框"
+        },
+        UI_Rift_RankRiftDesc = {
+          TextMapContent = "提升实力不断挑战强敌，刷新成绩，角逐赛季排行与荣耀。荣耀迷境不设通关奖励，排行榜周期结算时将发放限时荣耀类奖励。"
+        },
+        UI_Rift_RankRiftName = {
+          TextMapContent = "荣耀的迷境"
+        },
+        UI_Rift_RankRiftName_2 = {
+          TextMapContent = "荣耀的迷境 - %d层"
+        },
+        UI_Rift_RankTitle = {TextMapContent = "排行榜"},
+        UI_Rift_ResetTimeTip = {
+          TextMapContent = "重置时间：%s"
+        },
+        UI_Rift_RetryChallenge = {
+          TextMapContent = "再次挑战"
+        },
+        UI_Rift_RewardOverview = {
+          TextMapContent = "奖励总览"
+        },
+        UI_Rift_RoleGroupRankLabel = {
+          TextMapContent = "角色分组排名"
+        },
+        UI_Rift_ScoreRate = {TextMapContent = "得分率"},
+        UI_Rift_SeasonBag = {
+          TextMapContent = "赛季背包"
+        },
+        UI_Rift_Settlement_DataTitle = {
+          TextMapContent = "通关数据"
+        },
+        UI_Rift_Settlement_RankRoleGroup = {
+          TextMapContent = "角色分组名次"
+        },
+        UI_Rift_Settlement_RankTeamFour = {
+          TextMapContent = "四人榜名次"
+        },
+        UI_Rift_Settlement_RankTeamThree = {
+          TextMapContent = "三人榜名次"
+        },
+        UI_Rift_Settlement_RankTeamTwo = {
+          TextMapContent = "二人榜名次"
+        },
+        UI_Rift_Settlement_RankTitle = {
+          TextMapContent = "成绩排名"
+        },
+        UI_Rift_Settlement_RankTotal = {
+          TextMapContent = "总榜名次"
+        },
+        UI_Rift_Settlement_RewardTitle = {
+          TextMapContent = "通关奖励"
+        },
+        UI_Rift_Settlement_StatDeath = {
+          TextMapContent = "死亡次数"
+        },
+        UI_Rift_Settlement_StatKill = {
+          TextMapContent = "总消灭数"
+        },
+        UI_Rift_Settlement_StatScorePerSec = {
+          TextMapContent = "每秒得分"
+        },
+        UI_Rift_Settlement_TrialTitle = {
+          TextMapContent = "试炼挑战"
+        },
+        UI_Rift_ShowTeam = {
+          TextMapContent = "公开阵容"
+        },
+        UI_Rift_StartChallenge = {
+          TextMapContent = "开始探索"
+        },
+        UI_Rift_SurvivalTrialDesc = {
+          TextMapContent = "探索全程保持存活"
+        },
+        UI_Rift_SurvivalTrialNoDeathTip = {
+          TextMapContent = "全程无死亡"
+        },
+        UI_Rift_SurvivalTrialTip = {TextMapContent = "死亡0次"},
+        UI_Rift_SurvivalTrialTitle = {
+          TextMapContent = "生存挑战"
+        },
+        UI_Rift_SwiftTrialDesc = {
+          TextMapContent = "%s秒内完成探索"
+        },
+        UI_Rift_SwiftTrialTip = {
+          TextMapContent = "%s完成探索"
+        },
+        UI_Rift_SwiftTrialTitle = {
+          TextMapContent = "敏捷挑战"
+        },
+        UI_Rift_Tab1 = {
+          TextMapContent = "挑战详情"
+        },
+        UI_Rift_Tab2 = {
+          TextMapContent = "关卡信息"
+        },
+        UI_Rift_Tab3 = {
+          TextMapContent = "通关奖励"
+        },
+        UI_Rift_TabOnline = {TextMapContent = "联机"},
+        UI_Rift_TabRoleGroup = {
+          TextMapContent = "角色分组"
+        },
+        UI_Rift_TabSeasonRank = {
+          TextMapContent = "赛季排行榜"
+        },
+        UI_Rift_TabTeamFour = {TextMapContent = "四人"},
+        UI_Rift_TabTeamThree = {TextMapContent = "三人"},
+        UI_Rift_TabTeamTwo = {TextMapContent = "双人"},
+        UI_Rift_TabTotalRank = {TextMapContent = "总榜"},
+        UI_Rift_TeamDetailTitle = {
+          TextMapContent = "阵容详情"
+        },
+        UI_Rift_Title = {
+          TextMapContent = "螺旋迷境"
+        },
+        UI_Rift_TotalRankLabel = {
+          TextMapContent = "总榜排名"
+        },
+        UI_Rift_TrialChallenge = {
+          TextMapContent = "迷境挑战"
+        },
+        UI_Rift_TrialRewardLabel = {
+          TextMapContent = "达成奖励"
+        },
+        UI_Rift_TrialSettleTip = {
+          TextMapContent = "部分挑战结果需结算后确认"
+        },
+        UI_Rift_TrialTitle = {
+          TextMapContent = "迷境挑战"
+        },
+        UI_Rift_Trial_Desc_1 = {
+          TextMapContent = "宝石碎片掉落提升30%"
+        },
+        UI_Rift_Trial_Desc_2 = {
+          TextMapContent = "宝石碎片掉落提升20%"
+        },
+        UI_Rift_UnlockFloorsTip = {
+          TextMapContent = "已解锁后续%s层挑战"
+        },
+        UI_Rift_UnlockNextAreaProgress = {
+          TextMapContent = "解锁下一区域进度%s"
+        },
         UI_RoleAdjustedSuccessfully = {
           TextMapContent = "职位调整成功"
         },
@@ -78931,7 +82937,15 @@ local Data = {
           TextMapContent = "烛芯升级"
         },
         UI_RougeLike_Blessing_CanUpgrade = {TextMapContent = "升级"},
-        UI_RougeLike_Blessing_Upgraded = {TextMapContent = "已升级"},
+        UI_RougeLike_Blessing_Upgraded = {TextMapContent = "已升级"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_RougeLike_ClickEmptyContinue",
+    MaxKey = "UI_STAT_KILL_MINION",
+    Loader = function()
+      return {
         UI_RougeLike_ClickEmptyContinue = {
           TextMapContent = "点击空白处继续"
         },
@@ -78963,15 +82977,7 @@ local Data = {
         UI_RougeLike_GiveUpSelect_Tip = {
           TextMapContent = "放弃本次选择机会可<Highlight>获取%d余烬</>,是否放弃？"
         },
-        UI_RougeLike_RefreshSelect = {TextMapContent = "刷新"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_RougeLike_SelectBlessing",
-    MaxKey = "UI_STAT_Online_P4",
-    Loader = function()
-      return {
+        UI_RougeLike_RefreshSelect = {TextMapContent = "刷新"},
         UI_RougeLike_SelectBlessing = {
           TextMapContent = "选择1枚烛芯"
         },
@@ -79391,7 +83397,15 @@ local Data = {
         },
         UI_STAT_KILL_MINION = {
           TextMapContent = "召唤物击败"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_STAT_KILL_Pet",
+    MaxKey = "UI_SeasonBag_Tip_Busy",
+    Loader = function()
+      return {
         UI_STAT_KILL_Pet = {
           TextMapContent = "魔灵击败"
         },
@@ -79413,15 +83427,7 @@ local Data = {
         UI_STAT_Online_P1 = {TextMapContent = "1P"},
         UI_STAT_Online_P2 = {TextMapContent = "2P"},
         UI_STAT_Online_P3 = {TextMapContent = "3P"},
-        UI_STAT_Online_P4 = {TextMapContent = "4P"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_STAT_Other",
-    MaxKey = "UI_SendGift_SendTimes",
-    Loader = function()
-      return {
+        UI_STAT_Online_P4 = {TextMapContent = "4P"},
         UI_STAT_Other = {TextMapContent = "其他"},
         UI_STAT_SUFFER = {
           TextMapContent = "承受伤害"
@@ -79717,6 +83723,312 @@ local Data = {
         UI_SearchGuildByNameOrID_2 = {
           TextMapContent = "搜索协会名称或协会ID"
         },
+        UI_SeasonAbyss_Title = {
+          TextMapContent = "螺旋迷境"
+        },
+        UI_SeasonBag_Craft = {
+          TextMapContent = "装备改造"
+        },
+        UI_SeasonBag_CraftToast_FeatureUnavailable = {
+          TextMapContent = "装备改造配置有误"
+        },
+        UI_SeasonBag_CraftToast_Limit_PunchAdd = {
+          TextMapContent = "当前装备已达镶孔上限"
+        },
+        UI_SeasonBag_CraftToast_NoDetachableInlay = {
+          TextMapContent = "当前没有可拆取的宝石"
+        },
+        UI_SeasonBag_CraftToast_NoEmptySocket = {
+          TextMapContent = "当前没有可镶嵌的镶孔"
+        },
+        UI_SeasonBag_CraftToast_NotEquip_CannotRecycle = {
+          TextMapContent = "该道具不可回收"
+        },
+        UI_SeasonBag_CraftToast_OldSeason_CannotBreakdown = {
+          TextMapContent = "旧升华装备不可分解"
+        },
+        UI_SeasonBag_CraftToast_OldSeason_CannotCraft = {
+          TextMapContent = "旧升华装备不可进行当前打造"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Enchant = {
+          TextMapContent = "请先选择要附魔的装备"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Masterwork = {
+          TextMapContent = "请先选择要精锻的装备"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Recycle = {
+          TextMapContent = "请先选择要回收的装备"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Temper = {
+          TextMapContent = "请先选择要淬炼的装备"
+        },
+        UI_SeasonBag_CraftToast_Select_EnchantAffix = {
+          TextMapContent = "请选择要附魔的词缀"
+        },
+        UI_SeasonBag_CraftToast_Select_EnchantCandidate = {
+          TextMapContent = "请选择附魔替换结果"
+        },
+        UI_SeasonBag_CraftToast_Select_TemperAffix = {
+          TextMapContent = "请选择淬炼词缀"
+        },
+        UI_SeasonBag_CraftToast_Success_Breakdown = {
+          TextMapContent = "分解成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Enchant = {
+          TextMapContent = "附魔成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Masterwork = {
+          TextMapContent = "精锻成功"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchAdd = {
+          TextMapContent = "添加镶孔成功"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchDetach = {
+          TextMapContent = "拆取成功"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchInlay = {
+          TextMapContent = "镶嵌成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Sell = {
+          TextMapContent = "出售成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Temper = {
+          TextMapContent = "淬炼成功"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Enchant = {
+          TextMapContent = "目标装备不支持附魔"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Masterwork = {
+          TextMapContent = "目标装备不支持精锻"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_PunchInlay = {
+          TextMapContent = "目标装备不支持镶嵌打造"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Temper = {
+          TextMapContent = "目标装备不支持淬炼"
+        },
+        UI_SeasonBag_Deposit = {TextMapContent = "放入"},
+        UI_SeasonBag_DungeonRecycle = {TextMapContent = "回收"},
+        UI_SeasonBag_EquipBuff_Empty = {
+          TextMapContent = "暂无装备增益"
+        },
+        UI_SeasonBag_Equipping_AssistPartner = {
+          TextMapContent = "协战同伴"
+        },
+        UI_SeasonBag_Equipping_MainRole = {
+          TextMapContent = "出战角色"
+        },
+        UI_SeasonBag_Material = {TextMapContent = "材料"},
+        UI_SeasonBag_Material_Basic = {
+          TextMapContent = "基础材料"
+        },
+        UI_SeasonBag_Material_Refine = {
+          TextMapContent = "精锻材料"
+        },
+        UI_SeasonBag_Material_Socket = {
+          TextMapContent = "镶嵌物材料"
+        },
+        UI_SeasonBag_PhantomEquip = {
+          TextMapContent = "协战升华装备"
+        },
+        UI_SeasonBag_Power = {TextMapContent = "韧性"},
+        UI_SeasonBag_Select = {TextMapContent = "选择"},
+        UI_SeasonBag_Sort = {TextMapContent = "整理"},
+        UI_SeasonBag_Stash = {TextMapContent = "仓库"},
+        UI_SeasonBag_StashNoMore = {
+          TextMapContent = "仓库暂未解锁"
+        },
+        UI_SeasonBag_Stash_Tab = {TextMapContent = "仓库 "},
+        UI_SeasonBag_TabName_01 = {
+          TextMapContent = "升华装备"
+        },
+        UI_SeasonBag_TabName_02 = {
+          TextMapContent = "协战升华装备"
+        },
+        UI_SeasonBag_TabName_03 = {TextMapContent = "镶嵌物"},
+        UI_SeasonBag_TabName_04 = {TextMapContent = "消耗品"},
+        UI_SeasonBag_Tab_CharAttr = {
+          TextMapContent = "角色属性"
+        },
+        UI_SeasonBag_Tab_EquipBuff = {
+          TextMapContent = "装备增益"
+        },
+        UI_SeasonBag_Tab_EquipGroup01 = {
+          TextMapContent = "协战装备组01"
+        },
+        UI_SeasonBag_Tab_EquipGroup02 = {
+          TextMapContent = "协战装备组02"
+        },
+        UI_SeasonBag_TakeAll = {
+          TextMapContent = "全部取出"
+        },
+        UI_SeasonBag_TempBagEmpty = {
+          TextMapContent = "暂无物品"
+        },
+        UI_SeasonBag_Temporary = {
+          TextMapContent = "临时背包"
+        },
+        UI_SeasonBag_Tip_BagFull = {
+          TextMapContent = "背包已满"
+        },
+        UI_SeasonBag_Tip_Busy = {
+          TextMapContent = "操作处理中，请稍候"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SeasonBag_Tip_FavoriteProtected",
+    MaxKey = "UI_SkinDisplay_Suffix",
+    Loader = function()
+      return {
+        UI_SeasonBag_Tip_FavoriteProtected = {
+          TextMapContent = "已收藏，无法操作"
+        },
+        UI_SeasonBag_Tip_InvalidTarget = {
+          TextMapContent = "无法对该目标操作"
+        },
+        UI_SeasonBag_Tip_LimitReached = {
+          TextMapContent = "已达上限"
+        },
+        UI_SeasonBag_Tip_NotEnoughResource = {
+          TextMapContent = "材料不足"
+        },
+        UI_SeasonBag_Tip_StashFull = {
+          TextMapContent = "仓库已满"
+        },
+        UI_SeasonBag_Tip_StashLocked = {
+          TextMapContent = "仓库暂未解锁"
+        },
+        UI_SeasonBag_Toast_BagFull_01 = {
+          TextMapContent = "升华装备已满"
+        },
+        UI_SeasonBag_Toast_BagFull_02 = {
+          TextMapContent = "协战升华装备已满"
+        },
+        UI_SeasonBag_Toast_BagFull_03 = {
+          TextMapContent = "镶嵌物已满"
+        },
+        UI_SeasonBag_Toast_BagFull_04 = {
+          TextMapContent = "消耗品已满"
+        },
+        UI_SeasonBag_Toast_EmptyBagSort = {
+          TextMapContent = "仓库中暂无物品，无法排序"
+        },
+        UI_SeasonBag_Toast_Sort1 = {
+          TextMapContent = "以装备强度排序完成"
+        },
+        UI_SeasonBag_Toast_Sort2 = {
+          TextMapContent = "以装备稀有度排序完成"
+        },
+        UI_SeasonBag_UnlockStash = {
+          TextMapContent = "解锁仓库"
+        },
+        UI_SeasonBag_Unselect = {
+          TextMapContent = "取消选择"
+        },
+        UI_SeasonBag_Withdraw = {TextMapContent = "取出"},
+        UI_SeasonExpSource_Dungeon_Des = {
+          TextMapContent = "完成旅程相关挑战可获取升华经验奖励（数值为<H>未受到加成</>的基础经验值）。"
+        },
+        UI_SeasonExpSource_Dungeon_Title = {
+          TextMapContent = "旅程挑战来源"
+        },
+        UI_SeasonExpSource_Quest_Des = {
+          TextMapContent = "完成旅程任务可获取升华经验奖励。"
+        },
+        UI_SeasonExpSource_Quest_Title = {
+          TextMapContent = "旅程任务来源"
+        },
+        UI_SeasonQuest_Toast_BuffResourceLack = {
+          TextMapContent = "素材不足，无法升级增益"
+        },
+        UI_SeasonTalent_ActivateSuccess = {
+          TextMapContent = "节点解锁成功"
+        },
+        UI_SeasonTalent_BonusEmpty = {
+          TextMapContent = "暂无解锁增益"
+        },
+        UI_SeasonTalent_InBattle = {
+          TextMapContent = "战斗中无法更改天赋"
+        },
+        UI_SeasonTalent_Level = {
+          TextMapContent = "升华等级"
+        },
+        UI_SeasonTalent_MaterialNotEnough = {
+          TextMapContent = "所需材料不足"
+        },
+        UI_SeasonTalent_NodeType_Advanced = {
+          TextMapContent = "高级节点"
+        },
+        UI_SeasonTalent_NodeType_Low = {
+          TextMapContent = "低级节点"
+        },
+        UI_SeasonTalent_NodeType_Middle = {
+          TextMapContent = "中级节点"
+        },
+        UI_SeasonTalent_NodeType_Normal = {
+          TextMapContent = "普通节点"
+        },
+        UI_SeasonTalent_NodeUpdateResource = {
+          TextMapContent = "消耗材料"
+        },
+        UI_SeasonTalent_PreNodeLocked = {
+          TextMapContent = "前置节点未解锁"
+        },
+        UI_SeasonTalent_PreStageIncomplete = {
+          TextMapContent = "解锁上一阶段所有天赋节点后解锁"
+        },
+        UI_SeasonTalent_RequestBusy = {
+          TextMapContent = "操作处理中，请稍候"
+        },
+        UI_SeasonTalent_RequestTimeout = {
+          TextMapContent = "操作结果确认中，请稍后查看"
+        },
+        UI_SeasonTalent_StageLocked = {
+          TextMapContent = "解锁上一阶段所有天赋节点后解锁"
+        },
+        UI_SeasonTalent_Title = {
+          TextMapContent = "升华天赋"
+        },
+        UI_SeasonTalent_UnlockWhenActivated = {
+          TextMapContent = "解锁后生效"
+        },
+        UI_SeasonTalent_UnlockWhenActivatedAndGrow = {
+          TextMapContent = "解锁后生效并随节点等级增长"
+        },
+        UI_SeasonTalent_UnlockWhenLv1 = {
+          TextMapContent = "解锁后生效"
+        },
+        UI_SeasonTalent_UnlockWhenLv15 = {
+          TextMapContent = "节点升级Lv.15后生效"
+        },
+        UI_SeasonTalent_UnlockWhenLv25 = {
+          TextMapContent = "节点升级Lv.25后生效"
+        },
+        UI_SeasonTalent_UnlockWhenLv30 = {
+          TextMapContent = "节点升级Lv.30后生效"
+        },
+        UI_SeasonTalent_UpgradeSuccess = {
+          TextMapContent = "节点升级成功"
+        },
+        UI_SeasonTopLevel_ExpSource_NestBoss = {
+          TextMapContent = "梦魇迷境"
+        },
+        UI_SeasonTopLevel_ExpSource_ResourceAbyss = {
+          TextMapContent = "螺旋迷境-丰饶的迷境"
+        },
+        UI_SeasonTopLevel_ExpSource_TopAbyss = {
+          TextMapContent = "螺旋迷境-荣耀的迷境"
+        },
+        UI_Season_Bag_Title = {TextMapContent = "背包"},
+        UI_Season_Depute_Title = {TextMapContent = "委托"},
+        UI_Season_Main_Phase = {
+          TextMapContent = "第%s阶段"
+        },
+        UI_Season_Talent_Title = {
+          TextMapContent = "升华天赋"
+        },
         UI_SecPwd_ConfirmSetButton = {TextMapContent = "开启"},
         UI_SecPwd_ConfirmTurnoffButton = {TextMapContent = "关闭"},
         UI_SecPwd_ForgetPwd = {
@@ -79903,15 +84215,7 @@ local Data = {
         },
         UI_SendGift_SendTimes = {
           TextMapContent = "本月剩余赠礼次数"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SendGift_SendTo",
-    MaxKey = "UI_Skin_Des_530102",
-    Loader = function()
-      return {
+        },
         UI_SendGift_SendTo = {TextMapContent = "赠给："},
         UI_SendGift_SensitiveToast = {
           TextMapContent = "赠言包含敏感词，请重新输入"
@@ -80077,7 +84381,15 @@ local Data = {
         UI_SkillTree_NeedSkill = {
           TextMapContent = "角色需升级<H>%s</>技能至%d"
         },
-        UI_SkinDisplay_Suffix = {TextMapContent = "·形象"},
+        UI_SkinDisplay_Suffix = {TextMapContent = "·形象"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_SkinGacha_Again_One",
+    MaxKey = "UI_Skin_Name_5401",
+    Loader = function()
+      return {
         UI_SkinGacha_Again_One = {
           TextMapContent = "再次寻觅"
         },
@@ -80337,6 +84649,9 @@ local Data = {
         UI_Skin_Des_240101 = {
           TextMapContent = "易水涤尘，白浪静心。"
         },
+        UI_Skin_Des_240102 = {
+          TextMapContent = "月下回眸，倾心倾城。"
+        },
         UI_Skin_Des_3101 = {
           TextMapContent = "哑光制服上的火药余温，在热血的鼓动下久久无法消散。"
         },
@@ -80348,6 +84663,9 @@ local Data = {
         },
         UI_Skin_Des_310201 = {
           TextMapContent = "月华作幕，魅影为妆。"
+        },
+        UI_Skin_Des_310202 = {
+          TextMapContent = "月下回眸，倾心倾城。"
         },
         UI_Skin_Des_3103 = {
           TextMapContent = "燃烧的红与白，深锁了一位疯子的爆炸狂想，缝合出一位少年的无瑕梦乡。"
@@ -80366,6 +84684,12 @@ local Data = {
         },
         UI_Skin_Des_320201 = {
           TextMapContent = "月华作幕，魅影为妆。"
+        },
+        UI_Skin_Des_3203 = {
+          TextMapContent = "少女身上的钟表与齿轮，记录流逝过往的同时，也在细数着距离毁灭的倒计时。"
+        },
+        UI_Skin_Des_320301 = {
+          TextMapContent = "把世界，揉成一段甜美而危险的童话吧。"
         },
         UI_Skin_Des_3301 = {
           TextMapContent = "由一口锅子制成的多功能头盔，是拾荒少女坚硬的甲胄。"
@@ -80417,15 +84741,7 @@ local Data = {
         },
         UI_Skin_Des_530102 = {
           TextMapContent = "舞者不断旋转，舞会永不落幕。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Skin_Des_5401",
-    MaxKey = "UI_SpeakName_Zhongren2",
-    Loader = function()
-      return {
+        },
         UI_Skin_Des_5401 = {
           TextMapContent = "自硝烟尘灰下生长的翠绿，如野草般轻，如野草般不息。"
         },
@@ -80538,6 +84854,9 @@ local Data = {
         UI_Skin_Name_240101 = {
           TextMapContent = "素浪濯心"
         },
+        UI_Skin_Name_240102 = {
+          TextMapContent = "月华夭夭"
+        },
         UI_Skin_Name_3101 = {
           TextMapContent = "琳恩的衣饰"
         },
@@ -80549,6 +84868,9 @@ local Data = {
         },
         UI_Skin_Name_310201 = {
           TextMapContent = "惑夜伶人·希尔妲"
+        },
+        UI_Skin_Name_310202 = {
+          TextMapContent = "月华夭夭"
         },
         UI_Skin_Name_3103 = {
           TextMapContent = "耶尔与奥利弗的衣饰"
@@ -80567,6 +84889,12 @@ local Data = {
         },
         UI_Skin_Name_320201 = {
           TextMapContent = "惑夜伶人·卡米拉"
+        },
+        UI_Skin_Name_3203 = {
+          TextMapContent = "卡嘉的衣饰"
+        },
+        UI_Skin_Name_320301 = {
+          TextMapContent = "恶作剧天使"
         },
         UI_Skin_Name_3301 = {
           TextMapContent = "玛尔洁的衣饰"
@@ -80621,7 +84949,15 @@ local Data = {
         },
         UI_Skin_Name_5401 = {
           TextMapContent = "达芙涅的衣饰"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Skin_NoChar",
+    MaxKey = "UI_SwitchedToGuildChannel",
+    Loader = function()
+      return {
         UI_Skin_NoChar = {
           TextMapContent = "未拥有角色"
         },
@@ -80973,15 +85309,7 @@ local Data = {
         },
         UI_SpeakName_Zhongren2 = {
           TextMapContent = "裁缝苏珊娜"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SpeakName_Zhongren3",
-    MaxKey = "UI_TEMPLE_46",
-    Loader = function()
-      return {
+        },
         UI_SpeakName_Zhongren3 = {
           TextMapContent = "邋遢的勒庞大叔"
         },
@@ -81167,7 +85495,15 @@ local Data = {
         },
         UI_SwitchedToGuildChannel = {
           TextMapContent = "已切换至 [%s] 的驻地频道"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SystemNotice_TestContent",
+    MaxKey = "UI_TEMPLE_BLANK",
+    Loader = function()
+      return {
         UI_SystemNotice_TestContent = {
           TextMapContent = "<Title>【测试公告balabala】</> \n            Text <Warning>展示文本balabala</> Text Block<a href=\"www.bilibili.com\" color=\"#998811ff\" underline=\"true\">\"Text Block超链接到bilibili....\"</> \n            Text Block。<Highlight>23333333333333333333333333balabala</> 然后是一堆无意义文字然后是一堆无意义文字\n            然后是一堆无意义文字然后是一堆无意义文字然后是一堆无意义文字然后是一堆无意义文字\n            然后是一堆无意义文字\n            然后是一堆无意义文字\n            然后是一堆无意义文字\n            然后是一堆无意义文字\n            <Warning>然后是一堆无意义文字</>"
         },
@@ -81493,15 +85829,7 @@ local Data = {
         },
         UI_TEMPLE_46 = {
           TextMapContent = "在剩余时间归零前到达撤离点，被敌人发现将会重置到上个进度点"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TEMPLE_80101",
-    MaxKey = "UI_TeamMyTeam",
-    Loader = function()
-      return {
+        },
         UI_TEMPLE_80101 = {
           TextMapContent = "收集金币获得积分，并在限定时间内到达撤离点"
         },
@@ -81523,13 +85851,25 @@ local Data = {
         UI_TEMPLE_80401 = {
           TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
         },
+        UI_TEMPLE_8040101 = {
+          TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
+        },
         UI_TEMPLE_80402 = {
+          TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
+        },
+        UI_TEMPLE_8040201 = {
           TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
         },
         UI_TEMPLE_80403 = {
           TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
         },
+        UI_TEMPLE_8040301 = {
+          TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
+        },
         UI_TEMPLE_80404 = {
+          TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
+        },
+        UI_TEMPLE_8040401 = {
           TextMapContent = "远程攻击破坏机关获得积分，注意不要击中红色机关"
         },
         UI_TEMPLE_80501 = {
@@ -81565,13 +85905,25 @@ local Data = {
         UI_TEMPLE_80801 = {
           TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
         },
+        UI_TEMPLE_8080101 = {
+          TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
+        },
         UI_TEMPLE_80802 = {
+          TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
+        },
+        UI_TEMPLE_8080201 = {
           TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
         },
         UI_TEMPLE_80803 = {
           TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
         },
+        UI_TEMPLE_8080301 = {
+          TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
+        },
         UI_TEMPLE_80804 = {
+          TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
+        },
+        UI_TEMPLE_8080401 = {
           TextMapContent = "使用弹珠炸弹消灭敌人获得积分"
         },
         UI_TEMPLE_80901 = {
@@ -81607,13 +85959,25 @@ local Data = {
         UI_TEMPLE_81201 = {
           TextMapContent = "消灭敌人获得积分"
         },
+        UI_TEMPLE_8120101 = {
+          TextMapContent = "消灭敌人获得积分"
+        },
         UI_TEMPLE_81202 = {
+          TextMapContent = "消灭敌人获得积分"
+        },
+        UI_TEMPLE_8120201 = {
           TextMapContent = "消灭敌人获得积分"
         },
         UI_TEMPLE_81203 = {
           TextMapContent = "消灭敌人获得积分"
         },
+        UI_TEMPLE_8120301 = {
+          TextMapContent = "消灭敌人获得积分"
+        },
         UI_TEMPLE_81204 = {
+          TextMapContent = "消灭敌人获得积分"
+        },
+        UI_TEMPLE_8120401 = {
           TextMapContent = "消灭敌人获得积分"
         },
         UI_TEMPLE_81301 = {
@@ -81667,7 +86031,15 @@ local Data = {
         UI_TEMPLE_81903 = {
           TextMapContent = "收集金币，变身逃脱【远期待包装】"
         },
-        UI_TEMPLE_BLANK = {TextMapContent = "◆ "},
+        UI_TEMPLE_BLANK = {TextMapContent = "◆ "}
+      }
+    end
+  },
+  {
+    MinKey = "UI_TEMPLE_BLOCK_RELEASE",
+    MaxKey = "UI_Team_JoinSent",
+    Loader = function()
+      return {
         UI_TEMPLE_BLOCK_RELEASE = {
           TextMapContent = "卡扣已解锁，障碍物即将落下【远期待包装】"
         },
@@ -81728,13 +86100,25 @@ local Data = {
         UI_TEMPLE_DES_80401 = {
           TextMapContent = "推荐使用发射子弹的非榴炮类远程武器"
         },
+        UI_TEMPLE_DES_8040101 = {
+          TextMapContent = "推荐使用发射子弹的非榴炮类远程武器"
+        },
         UI_TEMPLE_DES_80402 = {
+          TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，站在特定位置可以更轻松地破坏机关"
+        },
+        UI_TEMPLE_DES_8040201 = {
           TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，站在特定位置可以更轻松地破坏机关"
         },
         UI_TEMPLE_DES_80403 = {
           TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化规律"
         },
+        UI_TEMPLE_DES_8040301 = {
+          TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化规律"
+        },
         UI_TEMPLE_DES_80404 = {
+          TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化与移动规律"
+        },
+        UI_TEMPLE_DES_8040401 = {
           TextMapContent = "推荐使用发射子弹的非榴炮类远程武器，注意观察机关的变化与移动规律"
         },
         UI_TEMPLE_DES_80501 = {
@@ -81770,13 +86154,25 @@ local Data = {
         UI_TEMPLE_DES_80801 = {
           TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
         },
+        UI_TEMPLE_DES_8080101 = {
+          TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
+        },
         UI_TEMPLE_DES_80802 = {
+          TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
+        },
+        UI_TEMPLE_DES_8080201 = {
           TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
         },
         UI_TEMPLE_DES_80803 = {
           TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
         },
+        UI_TEMPLE_DES_8080301 = {
+          TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
+        },
         UI_TEMPLE_DES_80804 = {
+          TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
+        },
+        UI_TEMPLE_DES_8080401 = {
           TextMapContent = "阻止敌人接近终点，敌人到达终点时会降低积分"
         },
         UI_TEMPLE_DES_80901 = {
@@ -81806,13 +86202,25 @@ local Data = {
         UI_TEMPLE_DES_81201 = {
           TextMapContent = "被敌人击中会减少积分，尽量规避"
         },
+        UI_TEMPLE_DES_8120101 = {
+          TextMapContent = "被敌人击中会减少积分，尽量规避"
+        },
         UI_TEMPLE_DES_81202 = {
+          TextMapContent = "被敌人击中会减少积分，尽量规避"
+        },
+        UI_TEMPLE_DES_8120201 = {
           TextMapContent = "被敌人击中会减少积分，尽量规避"
         },
         UI_TEMPLE_DES_81203 = {
           TextMapContent = "被敌人击中会减少积分，尽量规避"
         },
+        UI_TEMPLE_DES_8120301 = {
+          TextMapContent = "被敌人击中会减少积分，尽量规避"
+        },
         UI_TEMPLE_DES_81204 = {
+          TextMapContent = "被敌人击中会减少积分，尽量规避"
+        },
+        UI_TEMPLE_DES_8120401 = {
           TextMapContent = "被敌人击中会减少积分，尽量规避"
         },
         UI_TEMPLE_DES_81301 = {
@@ -82069,15 +86477,7 @@ local Data = {
         },
         UI_TeamMyTeam = {
           TextMapContent = "我的队伍"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TeamNoCustomTagCreated",
-    MaxKey = "UI_TopDownCamera",
-    Loader = function()
-      return {
+        },
         UI_TeamNoCustomTagCreated = {
           TextMapContent = "未创建自定义标签"
         },
@@ -82191,7 +86591,15 @@ local Data = {
         },
         UI_Team_JoinSent = {
           TextMapContent = "已发送入队申请"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Team_Kick",
+    MaxKey = "UI_UnlockQuestAdvance_Button",
+    Loader = function()
+      return {
         UI_Team_Kick = {
           TextMapContent = "请离队伍"
         },
@@ -82460,6 +86868,18 @@ local Data = {
           TextMapContent = "点击悬浮按钮随时进行录屏，可移动悬浮按钮到任意位置"
         },
         UI_Title_SaiqiBossWarning = {TextMapContent = "提示"},
+        UI_Title_SeasonBagAttribute = {
+          TextMapContent = "属性详情"
+        },
+        UI_Title_SeasonBagPhantomAttribute = {
+          TextMapContent = "协战装备增益"
+        },
+        UI_Title_SeasonExpSource = {
+          TextMapContent = "经验来源"
+        },
+        UI_Title_SeasonLevelBuff = {
+          TextMapContent = "增益一览"
+        },
         UI_Title_Third = {
           TextMapContent = "\"本章节故事在时间顺序上，发生于世界纪游·华胥篇《烟津掠影蔽香尘》和《大风起处问皓苍》的故事之后。 先游玩上述章节，可获得更连续的故事体验。选择确认可直接开始本章节剧情。\""
         },
@@ -82619,15 +87039,7 @@ local Data = {
         UI_Today = {TextMapContent = "今日"},
         UI_TopDownCamera = {
           TextMapContent = "俯视角(待包装）"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Tosat_Changes_Saved",
-    MaxKey = "UI_WEAPON_NAME_10208",
-    Loader = function()
-      return {
+        },
         UI_Tosat_Changes_Saved = {
           TextMapContent = "保存成功，改动将在重新启动后生效"
         },
@@ -82727,7 +87139,15 @@ local Data = {
         },
         UI_UnlockQuestAdvance_Button = {
           TextMapContent = "提前解锁"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_UnlockQuestAdvance_Content",
+    MaxKey = "UI_WEAPON_NAME_10301",
+    Loader = function()
+      return {
         UI_UnlockQuestAdvance_Content = {
           TextMapContent = "<H>注意事项：</>\n1、将提前接取主线任务，可以体验最新的主线剧情\n2、提前解锁主线任务会在一定程度上影响剧情体验，推荐先完成前置主线任务"
         },
@@ -82751,6 +87171,108 @@ local Data = {
         },
         UI_Unlock_Des_HardbossEvent = {
           TextMapContent = "完成前置难度后解锁"
+        },
+        UI_Unlock_Des_NestBoss = {
+          TextMapContent = "通关螺旋迷境30层开启梦魇迷境"
+        },
+        UI_Unlock_Des_RiftLayers_1 = {
+          TextMapContent = "通关任意螺旋迷镜5层"
+        },
+        UI_Unlock_Des_RiftLayers_10 = {
+          TextMapContent = "通关任意螺旋迷镜50层"
+        },
+        UI_Unlock_Des_RiftLayers_11 = {
+          TextMapContent = "通关任意螺旋迷镜55层"
+        },
+        UI_Unlock_Des_RiftLayers_12 = {
+          TextMapContent = "通关任意螺旋迷镜60层"
+        },
+        UI_Unlock_Des_RiftLayers_13 = {
+          TextMapContent = "通关任意螺旋迷镜65层"
+        },
+        UI_Unlock_Des_RiftLayers_14 = {
+          TextMapContent = "通关任意螺旋迷镜70层"
+        },
+        UI_Unlock_Des_RiftLayers_15 = {
+          TextMapContent = "通关任意螺旋迷镜75层"
+        },
+        UI_Unlock_Des_RiftLayers_16 = {
+          TextMapContent = "通关任意螺旋迷镜80层"
+        },
+        UI_Unlock_Des_RiftLayers_18 = {
+          TextMapContent = "通关任意螺旋迷镜90层"
+        },
+        UI_Unlock_Des_RiftLayers_2 = {
+          TextMapContent = "通关任意螺旋迷镜10层"
+        },
+        UI_Unlock_Des_RiftLayers_20 = {
+          TextMapContent = "通关任意螺旋迷镜100层"
+        },
+        UI_Unlock_Des_RiftLayers_21 = {
+          TextMapContent = "通关任意螺旋迷镜105层"
+        },
+        UI_Unlock_Des_RiftLayers_23 = {
+          TextMapContent = "通关任意螺旋迷镜115层"
+        },
+        UI_Unlock_Des_RiftLayers_24 = {
+          TextMapContent = "通关任意螺旋迷镜104层"
+        },
+        UI_Unlock_Des_RiftLayers_25 = {
+          TextMapContent = "通关任意螺旋迷镜125层"
+        },
+        UI_Unlock_Des_RiftLayers_26 = {
+          TextMapContent = "通关任意螺旋迷镜108层"
+        },
+        UI_Unlock_Des_RiftLayers_28 = {
+          TextMapContent = "通关任意螺旋迷镜112层"
+        },
+        UI_Unlock_Des_RiftLayers_29 = {
+          TextMapContent = "通关任意螺旋迷镜145层"
+        },
+        UI_Unlock_Des_RiftLayers_3 = {
+          TextMapContent = "通关任意螺旋迷镜15层"
+        },
+        UI_Unlock_Des_RiftLayers_30 = {
+          TextMapContent = "通关任意螺旋迷镜116层"
+        },
+        UI_Unlock_Des_RiftLayers_31 = {
+          TextMapContent = "通关任意螺旋迷镜155层"
+        },
+        UI_Unlock_Des_RiftLayers_32 = {
+          TextMapContent = "通关任意螺旋迷镜120层"
+        },
+        UI_Unlock_Des_RiftLayers_34 = {
+          TextMapContent = "通关任意螺旋迷镜124层"
+        },
+        UI_Unlock_Des_RiftLayers_35 = {
+          TextMapContent = "通关任意螺旋迷镜175层"
+        },
+        UI_Unlock_Des_RiftLayers_36 = {
+          TextMapContent = "通关任意螺旋迷镜128层"
+        },
+        UI_Unlock_Des_RiftLayers_38 = {
+          TextMapContent = "通关任意螺旋迷镜132层"
+        },
+        UI_Unlock_Des_RiftLayers_4 = {
+          TextMapContent = "通关任意螺旋迷镜20层"
+        },
+        UI_Unlock_Des_RiftLayers_40 = {
+          TextMapContent = "通关任意螺旋迷镜136层"
+        },
+        UI_Unlock_Des_RiftLayers_5 = {
+          TextMapContent = "通关任意螺旋迷镜25层"
+        },
+        UI_Unlock_Des_RiftLayers_6 = {
+          TextMapContent = "通关任意螺旋迷镜30层"
+        },
+        UI_Unlock_Des_RiftLayers_7 = {
+          TextMapContent = "通关任意螺旋迷镜35层"
+        },
+        UI_Unlock_Des_RiftLayers_8 = {
+          TextMapContent = "通关任意螺旋迷镜40层"
+        },
+        UI_Unlock_Des_RiftLayers_9 = {
+          TextMapContent = "通关任意螺旋迷镜45层"
         },
         UI_Unlock_Reward = {
           TextMapContent = "解锁奖励"
@@ -82982,7 +87504,7 @@ local Data = {
           TextMapContent = "应用了最新表面处理工艺制造而成的太刀，是孤独的行者们惯用的武器。"
         },
         UI_WEAPON_DESC_10699 = {
-          TextMapContent = "寻常的太刀。用最廉价的金属制作而成，即使用坏也不心疼。"
+          TextMapContent = "获得武器的其中一人是名盲人，父神嘉奖他的痴迷。他沉醉于追求力量的极限。锻炼、搏杀、冥想，他穷尽所有能想到的手段突破自身，将自己与手中的刀都打磨到极致。\n但过于锋利的刀也是过于易折的刀，在战争面前，他意识到个人力量的极限。他只身奔赴枪炮轰鸣的战场，待硝烟散去，人们已找不到这位强大的盲人，只看到一把折成两段的刀。"
         },
         UI_WEAPON_DESC_110101 = {
           TextMapContent = "“零”。原初。一切的起点。"
@@ -83001,6 +87523,9 @@ local Data = {
         },
         UI_WEAPON_DESC_20104 = {
           TextMapContent = "热血终会干涸，信念永不磨灭。"
+        },
+        UI_WEAPON_DESC_20105 = {
+          TextMapContent = "为世界带来变革的进步有时出自天才的灵光一现，有时出自疯子的奇思妙想。"
         },
         UI_WEAPON_DESC_20198 = {
           TextMapContent = "应用了最新表面处理工艺制造而成的手枪，是自由的牧马者们惯用的武器。"
@@ -83043,6 +87568,9 @@ local Data = {
         },
         UI_WEAPON_DESC_20306 = {
           TextMapContent = "活下去，是生者需要背负的祝福。"
+        },
+        UI_WEAPON_DESC_20307 = {
+          TextMapContent = "铁水流淌于枪膛，奏响熊熊燃烧的战歌。"
         },
         UI_WEAPON_DESC_20398 = {
           TextMapContent = "应用了最新表面处理工艺制造而成的榴炮，是勇猛的破城者们惯用的武器。"
@@ -83181,15 +87709,7 @@ local Data = {
         },
         UI_WEAPON_NAME_10208 = {
           TextMapContent = "未来之鸽"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WEAPON_NAME_10209",
-    MaxKey = "UI_WeaponAccessory_Desc_10037",
-    Loader = function()
-      return {
+        },
         UI_WEAPON_NAME_10209 = {
           TextMapContent = "锥心黑曜镰"
         },
@@ -83201,7 +87721,15 @@ local Data = {
         },
         UI_WEAPON_NAME_10301 = {
           TextMapContent = "惩戒的炼火"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_NAME_10302",
+    MaxKey = "UI_WeaponAccessory_Desc_10038",
+    Loader = function()
+      return {
         UI_WEAPON_NAME_10302 = {TextMapContent = "铸铁者"},
         UI_WEAPON_NAME_10303 = {TextMapContent = "焦渴"},
         UI_WEAPON_NAME_10304 = {
@@ -83264,7 +87792,7 @@ local Data = {
           TextMapContent = "独行者太刀"
         },
         UI_WEAPON_NAME_10699 = {
-          TextMapContent = "金属太刀"
+          TextMapContent = "限界无明"
         },
         UI_WEAPON_NAME_110101 = {TextMapContent = "伊弥尔"},
         UI_WEAPON_NAME_150101 = {TextMapContent = "萨麦尔"},
@@ -83277,6 +87805,9 @@ local Data = {
         },
         UI_WEAPON_NAME_20104 = {
           TextMapContent = "圣血·手枪"
+        },
+        UI_WEAPON_NAME_20105 = {
+          TextMapContent = "天才的狂想"
         },
         UI_WEAPON_NAME_20198 = {
           TextMapContent = "牧马人手枪"
@@ -83315,6 +87846,9 @@ local Data = {
         },
         UI_WEAPON_NAME_20306 = {
           TextMapContent = "活着的重量"
+        },
+        UI_WEAPON_NAME_20307 = {
+          TextMapContent = "融火于铁"
         },
         UI_WEAPON_NAME_20398 = {
           TextMapContent = "破城者榴炮"
@@ -83678,6 +88212,9 @@ local Data = {
         UI_Warning_CharLevel_Low = {
           TextMapContent = "当前角色等级过低"
         },
+        UI_Warning_TempBag_Full = {
+          TextMapContent = "本次挑战将无法获取部分奖励！"
+        },
         UI_Watch_Quit_Alert = {
           TextMapContent = "结束后已收集到的信息将不会被记录"
         },
@@ -83731,18 +88268,18 @@ local Data = {
         },
         UI_WeaponAccessory_Desc_10037 = {
           TextMapContent = "圣洁的光辉，包裹着凝结的悲悯。"
+        },
+        UI_WeaponAccessory_Desc_10038 = {
+          TextMapContent = "芳华终是刹那，死亡才是永恒。"
         }
       }
     end
   },
   {
-    MinKey = "UI_WeaponAccessory_Desc_10038",
-    MaxKey = "UI_WeaponSkin_Name_3011002",
+    MinKey = "UI_WeaponAccessory_Desc_10039",
+    MaxKey = "UI_WeaponSkin_Name_3011001",
     Loader = function()
       return {
-        UI_WeaponAccessory_Desc_10038 = {
-          TextMapContent = "芳华终是刹那，死亡才是永恒。"
-        },
         UI_WeaponAccessory_Desc_10039 = {
           TextMapContent = "咻——嘎！！！"
         },
@@ -84104,6 +88641,9 @@ local Data = {
           TextMapContent = "疾书凝玄甲，谈笑烬千军。"
         },
         UI_WeaponSkin_Des_3011101 = {TextMapContent = "喵。"},
+        UI_WeaponSkin_Des_3011104 = {
+          TextMapContent = "喵呜——砰！"
+        },
         UI_WeaponSkin_Des_3011201 = {TextMapContent = "喵喵。"},
         UI_WeaponSkin_Des_3011207 = {
           TextMapContent = "初雪融化之前，请不要忘记它原本的模样。"
@@ -84113,6 +88653,9 @@ local Data = {
         },
         UI_WeaponSkin_Desc_3010905 = {
           TextMapContent = "承载死亡的枯骨，亦能绽放出坚强的生命。"
+        },
+        UI_WeaponSkin_Desc_3011204 = {
+          TextMapContent = "喵呜——砰！"
         },
         UI_WeaponSkin_Name_3010101 = {
           TextMapContent = "空军一号"
@@ -84314,18 +88857,18 @@ local Data = {
         },
         UI_WeaponSkin_Name_3011001 = {
           TextMapContent = "电橘他二号"
-        },
-        UI_WeaponSkin_Name_3011002 = {
-          TextMapContent = "火力全开"
         }
       }
     end
   },
   {
-    MinKey = "UI_WeaponSkin_Name_3011003",
-    MaxKey = "VoiceDes006",
+    MinKey = "UI_WeaponSkin_Name_3011002",
+    MaxKey = "VoiceDes003",
     Loader = function()
       return {
+        UI_WeaponSkin_Name_3011002 = {
+          TextMapContent = "火力全开"
+        },
         UI_WeaponSkin_Name_3011003 = {
           TextMapContent = "碧霄吟·霰弹枪"
         },
@@ -84341,12 +88884,14 @@ local Data = {
         UI_WeaponSkin_Name_3011103 = {
           TextMapContent = "呐喊·手枪"
         },
+        UI_WeaponSkin_Name_3011104 = {TextMapContent = "德古喵"},
         UI_WeaponSkin_Name_3011201 = {
           TextMapContent = "猫饼二号"
         },
         UI_WeaponSkin_Name_3011202 = {
           TextMapContent = "碧霄吟·双枪"
         },
+        UI_WeaponSkin_Name_3011204 = {TextMapContent = "德古喵"},
         UI_WeaponSkin_Name_3011205 = {
           TextMapContent = "呐喊·双枪"
         },
@@ -84822,22 +89367,22 @@ local Data = {
         ViceGuildMaster = {TextMapContent = "副会长"},
         VoiceDes001 = {TextMapContent = "闲谈·"},
         VoiceDes002 = {TextMapContent = "初见"},
-        VoiceDes003 = {TextMapContent = "致候"},
+        VoiceDes003 = {TextMapContent = "致候"}
+      }
+    end
+  },
+  {
+    MinKey = "VoiceDes004",
+    MaxKey = "WeaponType_Sword",
+    Loader = function()
+      return {
         VoiceDes004 = {TextMapContent = "独白"},
         VoiceDes005 = {
           TextMapContent = "生日祝福"
         },
         VoiceDes006 = {
           TextMapContent = "准备就绪"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "VoiceDes007",
-    MaxKey = "WeaponVerify_DungeonName06",
-    Loader = function()
-      return {
+        },
         VoiceDes007 = {TextMapContent = "精进"},
         VoiceDes008 = {
           TextMapContent = "战斗开始"
@@ -85309,6 +89854,18 @@ local Data = {
         VoiceDes179 = {
           TextMapContent = "关于复仇"
         },
+        VoiceDes180 = {
+          TextMapContent = "关于机械"
+        },
+        VoiceDes181 = {
+          TextMapContent = "关于海伯利亚"
+        },
+        VoiceDes182 = {
+          TextMapContent = "关于过去"
+        },
+        VoiceDes183 = {
+          TextMapContent = "关于老师"
+        },
         VoiceDesTest1 = {TextMapContent = "黑桃1"},
         VoiceDesTest2 = {TextMapContent = "黑桃2"},
         VoiceDesTest3 = {TextMapContent = "黑桃3"},
@@ -85350,7 +89907,15 @@ local Data = {
         WeaponType_Pistol = {TextMapContent = "手枪"},
         WeaponType_Polearm = {TextMapContent = "长柄"},
         WeaponType_Shotgun = {TextMapContent = "霰弹枪"},
-        WeaponType_Sword = {TextMapContent = "单手剑"},
+        WeaponType_Sword = {TextMapContent = "单手剑"}
+      }
+    end
+  },
+  {
+    MinKey = "WeaponType_Swordwhip",
+    MaxKey = "WikiText_30300301",
+    Loader = function()
+      return {
         WeaponType_Swordwhip = {TextMapContent = "鞭刃"},
         WeaponVerify_DungeonName01 = {TextMapContent = "知其行I"},
         WeaponVerify_DungeonName02 = {
@@ -85365,15 +89930,7 @@ local Data = {
         WeaponVerify_DungeonName05 = {TextMapContent = "观其术I"},
         WeaponVerify_DungeonName06 = {
           TextMapContent = "观其术II"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WeaponVerify_DungeonName07",
-    MaxKey = "WikiText_30300801",
-    Loader = function()
-      return {
+        },
         WeaponVerify_DungeonName07 = {
           TextMapContent = "观其术III"
         },
@@ -85622,6 +90179,9 @@ local Data = {
         WikiText_20101504 = {
           TextMapContent = "目前担任神弃者同盟雾影会的“牲王”。劫持列车的真实目的似乎是希望点燃天之树，更深层的动机则不得而知。"
         },
+        WikiText_20101505 = {
+          TextMapContent = "在加入神弃者同盟前，卡嘉曾伪造“桂冠卡戎”的头衔，以此混入帝国工程炼金院。她出现于龙莎要塞并非偶然，而是与个人私仇有关。"
+        },
         WikiText_20101601 = {
           TextMapContent = "海伯利亚十三军团士兵，富尔维斯的副官。"
         },
@@ -85747,6 +90307,12 @@ local Data = {
         },
         WikiText_20103701 = {
           TextMapContent = "蕾伊·斯洛安，其姐姐达西是第六军团秘密实验的受害者之一。蕾伊拥有能够在梦中窥见姐姐记忆的特殊魔法能力，因此发现了姐姐被害的部分真相。悲愤交加的她为了向军团报仇，将曾在征兵现场负责维持秩序的约翰森中校视作目标，在暗中谋划刺杀行动。\n机缘巧合之下，她的计划被黎瑟发现并阻止。最终在黎瑟的开导下，她放弃了莽撞的复仇，决定带着和姐姐之间珍贵的回忆好好活下去。"
+        },
+        WikiText_20103801 = {
+          TextMapContent = "克拉拉·布伦特。帝国工程炼金院的工程师，卡嘉曾经的导师兼上司。怀抱着技术理想主义，认为机械技术应以人的存在为目的。其研究出的外骨骼采矿装置被列奥研究员窃取并篡改，导致矿工群体中大批量出现伤残截肢。克拉拉因此陷入自责，理想破灭后服药自杀。"
+        },
+        WikiText_20103901 = {
+          TextMapContent = "百花车站地下锻铁厂高级技工。曾是有前途的工程师，因性格迂腐、不善逢迎，长期被同僚排挤，屈居锻铁厂近二十年。为了改进外骨骼采矿装置，他急需资金，陷入经济困境，从而被神弃者联盟盯上。其改进方案被帝国官员看中，但官员只图暴利，背弃承诺，试图将他灭口。此事令卡诺对帝国彻底失望，此后自愿协助神弃者同盟，策划了百花车站爆炸案。"
         },
         WikiText_20300101 = {
           TextMapContent = "来自华胥的神秘富商，身为卡戎之民却身居高位。在盖雷亚剧院为{nickname}出手解围，二人因此相识。"
@@ -85915,7 +90481,15 @@ local Data = {
         },
         WikiText_30300301 = {
           TextMapContent = "长着特殊的角和脊椎的人类，通常拥有比普通人类（即通称为索拉之民的族群）更强健的身体素质，对严寒和暑热的适应性均高于索拉之民。\n“卡戎”这一词语来源于该种族自古流传的创世神话，意为将新生的生命送往尘世的渡船。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_30300302",
+    MaxKey = "WuyoushengEvent_Pet604_SkillDesLv_3",
+    Loader = function()
+      return {
         WikiText_30300302 = {
           TextMapContent = "在海伯利亚帝国，卡戎之民的人口约占总人口20%左右。他们被认为流淌着邪恶的血液，也因此被称为“恶魔的孩子”，无法享有与索拉之民相同的基本权利。"
         },
@@ -85945,15 +90519,7 @@ local Data = {
         },
         WikiText_30300801 = {
           TextMapContent = "民间称为“白龙神君”，华胥人崇拜的神灵，“天道”——也就是大风九章意志的化身。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_30300901",
-    MaxKey = "ZhiLiuEntrust_Jump_Tips",
-    Loader = function()
-      return {
+        },
         WikiText_30300901 = {
           TextMapContent = "华胥的守护者，同时也是执法者，遵从大风九章的意志。外形为白身金角，狼首兽身的神兽。\n每当触犯诫律者出现时，狴犴就会及时赶来，对其进行惩戒。华胥境内通过这种方式达成了长久的和平。"
         },
@@ -86130,6 +90696,9 @@ local Data = {
         },
         WikiText_40301401 = {
           TextMapContent = "列车车头搭载的月髓动力炮，威力强大，可以击毁视线范围内一切敌人。列车最早是作为军用装备被研发的，既可以运输物资，本身也是搭载武器的平台，如同钢铁巨兽一般爬行在帝国的铁轨上。"
+        },
+        WikiText_40301501 = {
+          TextMapContent = "由克拉拉·布伦特发明，用以减轻矿工负担的技术装置。该技术被列奥研究员窃取，优化了其中的减震装置以降低成本，从而造成了大批量的矿工伤残。该技术因其提升的采矿效率而在全国范围内大加推广。数年之后，卡诺根据资料库中偶然获得的笔记想重新改良外骨骼采矿装置的安全性，从而改善工人操作环境，该尝试最终以失败告终。"
         },
         WikiText_40400101 = {
           TextMapContent = "曾在海伯利亚各地巡回演出的历史悠久的歌剧团，现任团长为普奇女士，成员包括当红的歌剧明星薇奥莱塔。近些年，魔笛剧团一直驻留在冰湖城的盖雷亚剧院，有小道消息称，这是出于薇奥莱塔的意愿。"
@@ -86461,6 +91030,9 @@ local Data = {
         WikiText_40901001 = {
           TextMapContent = "“是啊……好好活下去，也许就足够了。”\n编剧：小绿\n监修：豌豆\n\n经历卡戎狩猎事件后，黎瑟离开了军团。至亲的离世、信仰的崩塌让她一时迷失了人生的方向，只能依靠不停地打工来麻痹自己，直到某一天，她在布鲁斯的遗物中偶然发现了当年第六军团的录取名单——看着那些与弟弟一样遭遇了悲剧的名字，黎瑟决定去拜访他们的家人，力所能及地提供帮助。\n在与形形色色的受害者家庭接触的过程中，她见证了人性的冷漠与温暖，看到了似曾相识的仇恨与痛苦，自身的心境也在不知不觉中发生了转变……"
         },
+        WikiText_40901101 = {
+          TextMapContent = "“与其眼睁睁地看着你勾勒的未来被他们蛀空，不如……让毁灭来得更彻底一点吧。”\n编剧：豌豆\n\n抱着救出贝蕾妮卡的决心，{nickname}潜入了百花车站，却意外卷入了神弃者同盟精心策划的爆炸案和劫车案当中。尽管在帝国公主芙洛拉和列车上众人的协力帮助下，{nickname}阻止了神弃者同盟的部分阴谋，但{性别：他|她}本人也因此落入水中，下落不明。\n时间倒退到爆炸案发生的数日之前，神弃者同盟的“信使”卡嘉带着下属哈洛吉来到了百花车站地下锻铁厂。二人为行将发生的巨大阴谋开始了前期筹备……"
+        },
         Wiki_RewardList_Content = {
           TextMapContent = "累计解锁词条进度"
         },
@@ -86515,7 +91087,15 @@ local Data = {
         },
         WuyoushengEvent_Pet604_SkillDesLv_3 = {
           TextMapContent = "支援技能冷却时间减少50%"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WuyoushengEvent_Pet604_SkillDesLv_4",
+    MaxKey = "voice_ch_char_Eve_vo_companio_03",
+    Loader = function()
+      return {
         WuyoushengEvent_Pet604_SkillDesLv_4 = {
           TextMapContent = "自身的召唤物造成的伤害提高500%"
         },
@@ -86549,15 +91129,7 @@ local Data = {
         },
         ZhiLiuEntrust_Jump_Tips = {
           TextMapContent = "是否立即传送至止流身边"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "ZhiLiuEntrust_Lock_PretextTasks",
-    MaxKey = "voice_ch_char_Eve_vo_skill02_r02",
-    Loader = function()
-      return {
+        },
         ZhiLiuEntrust_Lock_PretextTasks = {
           TextMapContent = "完成第%s日的委托后解锁"
         },
@@ -87109,7 +91681,15 @@ local Data = {
         },
         voice_ch_char_Eve_vo_companio_03 = {
           TextMapContent = "咿呜，小猫咪你去哪里了呀，我和{nickname2}都很想你哦，快回来吧~"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Eve_vo_die_r01",
+    MaxKey = "voice_ch_char_Haier_vo_topic_03_3",
+    Loader = function()
+      return {
         voice_ch_char_Eve_vo_die_r01 = {
           TextMapContent = "对不起，明明约好了……"
         },
@@ -87145,15 +91725,7 @@ local Data = {
         },
         voice_ch_char_Eve_vo_skill02_r02 = {
           TextMapContent = "我们一起，出发吧！"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Eve_vo_skill02_r03",
-    MaxKey = "voice_ch_char_Heitao_vo_companio_01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Eve_vo_skill02_r03 = {
           TextMapContent = "我会勇敢地做出选择——"
         },
@@ -87703,7 +92275,15 @@ local Data = {
         },
         voice_ch_char_Haier_vo_topic_03_3 = {
           TextMapContent = "确实有学者设想过没有罪犯的世界。如果真的有那天，我也将不复存在，因为正是罪恶造就了典狱长。但是在那之前，我会尽力维护好现存的秩序。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Haier_vo_topic_04_1",
+    MaxKey = "voice_ch_char_Landi_vo_topic_04_2",
+    Loader = function()
+      return {
         voice_ch_char_Haier_vo_topic_04_1 = {
           TextMapContent = "正义？正义就是权力约束欲望，力量桎梏罪孽，强者鞭挞恶徒。"
         },
@@ -87737,15 +92317,7 @@ local Data = {
         },
         voice_ch_char_Heitao_vo_companio_01 = {
           TextMapContent = "这些年来，我有好好照顾{性别:他|她}，也有好好保重自己，就像我答应你的……你可以像我小时候那样，摸摸我的头，夸夸我吗？还有，这一次，再也不要离开我们了……好吗？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Heitao_vo_companio_02_1",
-    MaxKey = "voice_ch_char_Lise_vo_topic_01_3",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Heitao_vo_companio_02_1 = {
           TextMapContent = "松露小姐，你的……猪，我可以摸一摸吗？摸一下就好。请你帮我按住它，我怕它跑远了，小动物看到我总会跑得远远的。"
         },
@@ -87834,6 +92406,153 @@ local Data = {
         },
         voice_ch_char_Heitao_vo_welcome = {
           TextMapContent = "你回来了。今天打算做什么？还是在家休息？"
+        },
+        voice_ch_char_Kajia01_vo_appear = {
+          TextMapContent = "别逃，我的共犯——接下来可是我们的狩猎时间哦。"
+        },
+        voice_ch_char_Kajia01_vo_battlestart = {
+          TextMapContent = "夜幕降临，开启罪恶的狩猎吧～"
+        },
+        voice_ch_char_Kajia01_vo_gain = {
+          TextMapContent = "亲爱的，你有着洁白的、令人着迷的脖颈……让我咬一口吧，看看你究竟是我的共犯，还是我的猎物？"
+        },
+        voice_ch_char_Kajia01_vo_skill02_r01 = {
+          TextMapContent = "让这场血宴开席吧——"
+        },
+        voice_ch_char_Kajia01_vo_skill02_r02 = {
+          TextMapContent = "嘘，猎物来了……"
+        },
+        voice_ch_char_Kajia01_vo_skill02_r03 = {
+          TextMapContent = "乖乖献上你的全部吧。"
+        },
+        voice_ch_char_Kajia_vo_appear = {
+          TextMapContent = "想起我了？人家好感动！"
+        },
+        voice_ch_char_Kajia_vo_battleidle = {
+          TextMapContent = "喂喂，别发呆呀！时间就是用来制造混乱的！"
+        },
+        voice_ch_char_Kajia_vo_battlestart = {
+          TextMapContent = "嗯嗯，准~备~好~啦☆"
+        },
+        voice_ch_char_Kajia_vo_be_hit_heavy_r01 = {
+          TextMapContent = "弄疼人家了！"
+        },
+        voice_ch_char_Kajia_vo_be_hit_heavy_r02 = {
+          TextMapContent = "来真的？"
+        },
+        voice_ch_char_Kajia_vo_birthday = {
+          TextMapContent = "生日快乐！作为给你的奖励，今天人家破例承诺不搞任何破坏——至少在你吹完蜡烛之前！你说吹完蜡烛会发生什么？嘻嘻，猜猜看呀，猜中了有更好的奖励哟，保证让你印象深刻～"
+        },
+        voice_ch_char_Kajia_vo_companio_01 = {
+          TextMapContent = "瞧，一位爆炸的行家，帝国忠心的猎犬！要不是时机不对，真想和你打一场赌，看看谁的爆炸技艺更加高超……就以你家大小姐的安危为赌注，如何？"
+        },
+        voice_ch_char_Kajia_vo_companio_02_1 = {
+          TextMapContent = "帝国的明珠，尊贵的芙罗蒂娅殿下……你真的甘愿被你的叔父圈养起来，一直做笼子里的金丝雀吗？"
+        },
+        voice_ch_char_Kajia_vo_companio_02_2 = {
+          TextMapContent = "不如加入我们神弃者同盟吧。同盟会亲手清扫海伯利亚那腐朽蛀空的躯壳，然后再将你送上王座，这个提议能不能让你心动？"
+        },
+        voice_ch_char_Kajia_vo_companio_03 = {
+          TextMapContent = "可以给我调一杯酒吗……喂，不要用这种提防的眼神看着人家啦！既然我被邀请到这里来，就不会对这里做什么破坏，这点做客的礼仪我还是明白的！"
+        },
+        voice_ch_char_Kajia_vo_die_r01 = {
+          TextMapContent = "不小心……玩脱了呢……"
+        },
+        voice_ch_char_Kajia_vo_die_r02 = {
+          TextMapContent = "竟然阴沟里翻船了……"
+        },
+        voice_ch_char_Kajia_vo_fail = {
+          TextMapContent = "我错了嘛，投降投降——才怪！"
+        },
+        voice_ch_char_Kajia_vo_gain = {
+          TextMapContent = "哎呀，被你捉到了？真可惜，我还没玩够呢……"
+        },
+        voice_ch_char_Kajia_vo_idle = {
+          TextMapContent = "嗯……总觉得今天少了点什么。啊，对了，是硝烟美妙的气味！没有爆炸声的一天是不完整的！"
+        },
+        voice_ch_char_Kajia_vo_lvup = {
+          TextMapContent = "感谢赞助！这下我的小玩具们又可以升级了～"
+        },
+        voice_ch_char_Kajia_vo_revive = {
+          TextMapContent = "人家又回来啦！惊不惊喜？"
+        },
+        voice_ch_char_Kajia_vo_skill01_r01 = {
+          TextMapContent = "喜欢吗？"
+        },
+        voice_ch_char_Kajia_vo_skill01_r02 = {
+          TextMapContent = "尝尝这个！"
+        },
+        voice_ch_char_Kajia_vo_skill02_r01 = {
+          TextMapContent = "让烟花来得更盛大一点吧！"
+        },
+        voice_ch_char_Kajia_vo_skill02_r02 = {
+          TextMapContent = "为这场好戏献上礼炮！"
+        },
+        voice_ch_char_Kajia_vo_skill02_r03 = {
+          TextMapContent = "喜欢这个礼物吗？"
+        },
+        voice_ch_char_Kajia_vo_topic_01_1 = {
+          TextMapContent = "怎么？吃醋啦？"
+        },
+        voice_ch_char_Kajia_vo_topic_01_2 = {
+          TextMapContent = "哎，别走别走，人家正无聊呢。"
+        },
+        voice_ch_char_Kajia_vo_topic_01_3 = {
+          TextMapContent = "你知道吗？机械比人类可爱多了。人类会撒谎，会背叛，会出卖自己的亲朋好友，但机械不会。你给它一颗螺丝，它的动力心脏就永远为你转动。"
+        },
+        voice_ch_char_Kajia_vo_topic_01_4 = {
+          TextMapContent = "只可惜——再可爱再无害的机械，也会被你们这些家伙改造成杀人的工具啊。"
+        },
+        voice_ch_char_Kajia_vo_topic_01_5 = {
+          TextMapContent = "所以我只好亲自动手，让它们变回“纯洁”的样子了——比如，轰地一下！"
+        },
+        voice_ch_char_Kajia_vo_topic_02_1 = {
+          TextMapContent = "你这样概括有点狭隘了哦～要说爱恨交加才对嘛，这才符合我们成年人复杂的心境！"
+        },
+        voice_ch_char_Kajia_vo_topic_02_2 = {
+          TextMapContent = "当然是……爱它无奇不有，让人家大开眼界啦！"
+        },
+        voice_ch_char_Kajia_vo_topic_02_3 = {
+          TextMapContent = "你知道卡戎的孩子在街边乞讨时，路过的那些大人们会怎么做吗？他们会让你在地上咚咚地磕头，直到逗到他们哈哈大笑，才愿意扔给你一枚铜板。"
+        },
+        voice_ch_char_Kajia_vo_topic_02_4 = {
+          TextMapContent = "仅仅是手里多了一枚铜板，这些大人就以为自己有了天大的权力，可以随便践踏别人的尊严……这就是海伯利亚，有意思吗？"
+        },
+        voice_ch_char_Kajia_vo_topic_02_5 = {
+          TextMapContent = "至于恨，当然是恨这样一个地方居然到现在还没被我挫骨扬灰，燃成灰烬！等到火光烧遍帝国的那一天，你一定会欣赏我制造出来的绝美的景象，对吗？"
+        },
+        voice_ch_char_Kajia_vo_topic_03_1 = {
+          TextMapContent = "哎呀，打听淑女的过去可是很失礼的。"
+        },
+        voice_ch_char_Kajia_vo_topic_03_2 = {
+          TextMapContent = "不过……如果你真的想知道，我倒是可以编一个又感人又悲惨的故事给你听，保证让你哭出来哦！"
+        },
+        voice_ch_char_Kajia_vo_topic_03_3 = {
+          TextMapContent = "比如说……很久很久以前，有一个衣衫褴褛的小女孩，她每天拖着快冻僵的双脚徘徊在贫民窟里，只能靠卖火柴来挣取一点可怜的面包钱……"
+        },
+        voice_ch_char_Kajia_vo_topic_03_4 = {
+          TextMapContent = "呜呜，这么没耐心，可是得不到女孩子的心的哦！"
+        },
+        voice_ch_char_Kajia_vo_topic_04_1 = {
+          TextMapContent = "嗯？你难不成说的是……老太婆？算是吧，人特烦，天天唠叨，但……还不算坏吧。"
+        },
+        voice_ch_char_Kajia_vo_topic_04_2 = {
+          TextMapContent = "她教过我一些东西，包括怎么画机械图纸，怎么拆解月髓装置的核心结构……怎么突然问这个？"
+        },
+        voice_ch_char_Kajia_vo_topic_04_3 = {
+          TextMapContent = "……死啦。服药过度走了。走的时候嘴唇都紫了，涎水流了一脸，很不体面。"
+        },
+        voice_ch_char_Kajia_vo_topic_04_4 = {
+          TextMapContent = "没关系呀，你道歉什么？她又不是你害死的。那个老太婆是被自己相信的东西害死的，她相信技术能改变世界，相信人性的善意能压倒恶意，你说傻不傻？"
+        },
+        voice_ch_char_Kajia_vo_topic_04_5 = {
+          TextMapContent = "我？我相信……一场绚烂的爆炸后，这个世界可以变得简单很多。"
+        },
+        voice_ch_char_Kajia_vo_victory = {
+          TextMapContent = "这就结束了？人家才刚刚热身完呢。"
+        },
+        voice_ch_char_Kajia_vo_welcome = {
+          TextMapContent = "欢迎回来，我亲爱的共犯！这么美好的一天，想不想和我一起制造一场盛大的“烟花”助助兴？"
         },
         voice_ch_char_Kami_vo_appear = {
           TextMapContent = "水仙平原又要添置些新酒了。"
@@ -88156,7 +92875,15 @@ local Data = {
         },
         voice_ch_char_Landi_vo_topic_04_2 = {
           TextMapContent = "怎么样，是不是感觉浑身充满力量？等我把它做出来……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Landi_vo_topic_04_3",
+    MaxKey = "voice_ch_char_Nifu_vo_topic_04_9",
+    Loader = function()
+      return {
         voice_ch_char_Landi_vo_topic_04_3 = {
           TextMapContent = "喂喂，别走啊，图纸可是我瞒着西比尔长官，用宝贵的休息时间画的——"
         },
@@ -88327,15 +93054,7 @@ local Data = {
         },
         voice_ch_char_Lise_vo_topic_01_3 = {
           TextMapContent = "不过，每当我太过紧张或者太过开心的时候，总会暗暗握住它，这能让我想到很多我确信的事，反而能够让我冷静一些。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Lise_vo_topic_01_4",
-    MaxKey = "voice_ch_char_Saiqi_vo_topic_02_1",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Lise_vo_topic_01_4 = {
           TextMapContent = "我的许多同僚会因为压力而去找医生，需要镇定或者兴奋。我不需要那些，心跳快一拍也好慢一拍也罢，口琴会帮找回正常的节拍。"
         },
@@ -88746,7 +93465,15 @@ local Data = {
         },
         voice_ch_char_Nifu_vo_topic_04_9 = {
           TextMapContent = "当然，历史不是英雄传说。即使是聪慧如莱克西斯，也有学不会的事。他一直练习到手心被磨出血，艾瑞卡为他包上麻布，也没能射中靶心。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Nifu_vo_victory",
+    MaxKey = "voice_ch_char_SpLise_vo_topic_01_3",
+    Loader = function()
+      return {
         voice_ch_char_Nifu_vo_victory = {
           TextMapContent = "流向雾海的灵魂，将在她的怀抱中，乘着新生的雨，汇入下一条不息的河。"
         },
@@ -88919,15 +93646,7 @@ local Data = {
         },
         voice_ch_char_Saiqi_vo_topic_02_1 = {
           TextMapContent = "是的，据说几百年来一直都是这个样子。人们看到我们总像看到老鼠一样，我自己也被人追着骂过很难听的话。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Saiqi_vo_topic_02_2",
-    MaxKey = "voice_ch_char_Suyi_vo_topic_03_6",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Saiqi_vo_topic_02_2 = {
           TextMapContent = "或许吧。“魔法是最邪恶的东西”，大家总是这么说。历史书上也写着，卡戎之民的先祖在一千多年前，曾经凭借魔法支配卡戎之民，做出了很多恶事。"
         },
@@ -89336,7 +94055,15 @@ local Data = {
         },
         voice_ch_char_SpLise_vo_topic_01_3 = {
           TextMapContent = "嗯，谢谢你。对我个人而言，我也需要一些变化来提醒自己，我已经不再是过去的我了。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_SpLise_vo_topic_01_4",
+    MaxKey = "voice_ch_char_Xier_vo_fail",
+    Loader = function()
+      return {
         voice_ch_char_SpLise_vo_topic_01_4 = {
           TextMapContent = "……的确。尽管我说过很多次我已经辞职了，但冰湖城的许多人，仍然会习惯性地称呼我为“黎瑟长官”。"
         },
@@ -89513,15 +94240,7 @@ local Data = {
         },
         voice_ch_char_Suyi_vo_topic_03_6 = {
           TextMapContent = "有些动物适合伴人左右，但云翎鸥显然不在此列。它尖尖的喙，长长的尾，适应风阻的双翼，足以证明——它属于天空，而并非某人的掌心。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Suyi_vo_topic_04_1",
-    MaxKey = "voice_ch_char_Yeer_vo_topic_03_2",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Suyi_vo_topic_04_1 = {
           TextMapContent = "山外山啊……嗯，好问题。"
         },
@@ -89934,7 +94653,15 @@ local Data = {
         },
         voice_ch_char_Xier_vo_fail = {
           TextMapContent = "抱歉......是我太小看这些污物了，看来我得找些更加顺手的清扫工具......"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Xier_vo_gain",
+    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
+    Loader = function()
+      return {
         voice_ch_char_Xier_vo_gain = {
           TextMapContent = "希尔妲，一介卑微女仆。负责雇主的日常起居、营养搭配、服饰剪裁、接待来客等事务——当然，也能在休息时帮雇主消灭些敌人，驱逐些觊觎者作为调剂。"
         },
@@ -90115,15 +94842,7 @@ local Data = {
         },
         voice_ch_char_Yeer_vo_topic_03_2 = {
           TextMapContent = "耶尔：还、还好，有时候奥利弗会帮我说......而且，旁边没有人的时候，奥利弗总会把我想说的话听完的。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Yeer_vo_topic_04_1",
-    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Yeer_vo_topic_04_1 = {
           TextMapContent = "耶尔：我没有“小时候”……我从记事的时候，就在这个大孩子的身体里了。奥利弗也许有吧。"
         },

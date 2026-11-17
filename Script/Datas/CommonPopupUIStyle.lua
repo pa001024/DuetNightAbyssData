@@ -47,14 +47,10 @@ T.RT_15 = {
   [1] = "Shop_BuySinglePart"
 }
 T.RT_16 = {
-  [1] = "Item_Currency",
-  [2] = "Item_Tip3"
-}
-T.RT_17 = {
   [1] = "Short_Text",
   [2] = "WBP_Task_Dialog_Ticket_Content"
 }
-T.RT_18 = {
+T.RT_17 = {
   [1] = "Item_Tip3",
   [2] = "Item_Tip2",
   [3] = "Item_Tip1"
@@ -353,6 +349,14 @@ return ReadOnly("CommonPopupUIStyle", {
       [1] = "Common_Reward2"
     },
     StyleId = "Common_Reward_Dialog2"
+  },
+  DNASeasonQuest_BuffDialog = {
+    BigSize = true,
+    ShowBG = "DNASeasonQuest_BuffEffectBG",
+    ShowContent = {
+      [1] = "WBP_Season_Quest_DialogBuff"
+    },
+    StyleId = "DNASeasonQuest_BuffDialog"
   },
   DailyDetailDialog = {
     ShowContent = T.RT_6,
@@ -733,6 +737,26 @@ return ReadOnly("CommonPopupUIStyle", {
     ShowRightButton = 1,
     StyleId = "Raid_Reward"
   },
+  Ranking_Dialog_Grouping = {
+    BigSize = false,
+    ShowContent = {
+      [1] = "Ranking_Dialog_Grouping"
+    },
+    StyleId = "Ranking_Dialog_Grouping"
+  },
+  Ranking_Dialog_PlayerTeam = {
+    BigSize = true,
+    ShowContent = {
+      [1] = "Ranking_Dialog_PlayerTeam"
+    },
+    StyleId = "Ranking_Dialog_PlayerTeam"
+  },
+  Ranking_RewardPreview = {
+    ShowContent = {
+      [1] = "Ranking_RewardPreview_Content"
+    },
+    StyleId = "Ranking_RewardPreview"
+  },
   ResourceUseConfirm = {
     ShowContent = T.RT_4,
     ShowLeftButton = 1,
@@ -753,6 +777,73 @@ return ReadOnly("CommonPopupUIStyle", {
   Reward_RandomBox_Preview = {
     ShowContent = T.RT_12,
     StyleId = "Reward_RandomBox_Preview"
+  },
+  Season_Bag_DialogPreview = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogPreview"
+    },
+    StyleId = "Season_Bag_DialogPreview"
+  },
+  Season_Bag_DialogReplaceEntry = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogReplaceEntry"
+    },
+    ShowRightButton = 1,
+    StyleId = "Season_Bag_DialogReplaceEntry"
+  },
+  Season_Bag_Dialog_Attribute = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogAttribute"
+    },
+    StyleId = "Season_Bag_Dialog_Attribute"
+  },
+  Season_Bag_Dialog_Material = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogMaterial"
+    },
+    StyleId = "Season_Bag_Dialog_Material"
+  },
+  Season_Bag_Dialog_PhantomAttribute = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogPhantomAttribute"
+    },
+    StyleId = "Season_Bag_Dialog_PhantomAttribute"
+  },
+  Season_Bag_Dialog_SelectEntry_01 = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogSelectEntry_01"
+    },
+    ShowLeftButton = 1,
+    ShowRightButton = 1,
+    StyleId = "Season_Bag_Dialog_SelectEntry_01"
+  },
+  Season_Bag_Dialog_SelectEntry_02 = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogSelectEntry_02"
+    },
+    ShowLeftButton = 1,
+    ShowRightButton = 1,
+    StyleId = "Season_Bag_Dialog_SelectEntry_02"
+  },
+  Season_Bag_Dialog_Temporary = {
+    ShowContent = {
+      [1] = "WBP_Season_Bag_DialogTemporaryBackpack"
+    },
+    ShowRightButton = 1,
+    StyleId = "Season_Bag_Dialog_Temporary"
+  },
+  Season_TalentTree_Dialog_Detail = {
+    ShowContent = {
+      [1] = "WBP_Season_TalentTree_Dialog_Detail"
+    },
+    StyleId = "Season_TalentTree_Dialog_Detail"
+  },
+  Season_TalentTree_Dialog_Experience = {
+    BigSize = true,
+    ShowContent = {
+      [1] = "WBP_Season_TalentTree_Dialog_Experience"
+    },
+    StyleId = "Season_TalentTree_Dialog_Experience"
   },
   SettingChangeKey = {
     ShowContent = T.RT_13,
@@ -840,7 +931,10 @@ return ReadOnly("CommonPopupUIStyle", {
     },
     ShowLeftButton = 1,
     ShowRightButton = 1,
-    ShowTip = T.RT_16,
+    ShowTip = {
+      [1] = "Item_Currency",
+      [2] = "Item_Tip3"
+    },
     StyleId = "Shop_ExchangePart_Dialog"
   },
   ShortTextComfirm = {
@@ -972,24 +1066,6 @@ return ReadOnly("CommonPopupUIStyle", {
     },
     StyleId = "WBP_Guild_Boss_DialogAssistPlayer"
   },
-  WBP_Guild_Construct_BuyPart = {
-    ShowContent = {
-      [1] = "WBP_Guild_Construct_BuyPart_Content"
-    },
-    ShowLeftButton = 1,
-    ShowRightButton = 1,
-    ShowTip = T.RT_5,
-    StyleId = "WBP_Guild_Construct_BuyPart"
-  },
-  WBP_Guild_Construct_ExchangePart = {
-    ShowContent = {
-      [1] = "WBP_Guild_Construct_ExchangePart_Content"
-    },
-    ShowLeftButton = 1,
-    ShowRightButton = 1,
-    ShowTip = T.RT_16,
-    StyleId = "WBP_Guild_Construct_ExchangePart"
-  },
   WBP_Guild_DialogDetails = {
     ShowContent = {
       [1] = "WBP_Guild_DialogDetails_Content"
@@ -1058,14 +1134,14 @@ return ReadOnly("CommonPopupUIStyle", {
     StyleId = "WBP_Task_Conflict"
   },
   WBP_Task_Dialog_Ticket_1 = {
-    ShowContent = T.RT_17,
+    ShowContent = T.RT_16,
     ShowLeftButton = 1,
     ShowRightButton = 1,
     ShowTip = T.RT_3,
     StyleId = "WBP_Task_Dialog_Ticket_1"
   },
   WBP_Task_Dialog_Ticket_2 = {
-    ShowContent = T.RT_17,
+    ShowContent = T.RT_16,
     ShowRightButton = 1,
     StyleId = "WBP_Task_Dialog_Ticket_2"
   },
@@ -1097,14 +1173,14 @@ return ReadOnly("CommonPopupUIStyle", {
     ShowContent = T.RT_10,
     ShowLeftButton = 1,
     ShowRightButton = 2,
-    ShowTip = T.RT_18,
+    ShowTip = T.RT_17,
     StyleId = "common_dialog_input"
   },
   common_dialog_input_LayoutCustom = {
     ShowContent = T.RT_10,
     ShowLeftButton = 1,
     ShowRightButton = 2,
-    ShowTip = T.RT_18,
+    ShowTip = T.RT_17,
     StyleId = "common_dialog_input_LayoutCustom"
   },
   common_dialog_input_red = {

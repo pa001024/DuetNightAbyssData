@@ -29,7 +29,7 @@ end
 
 function QuestBacktrackNodeData:Data()
   local EndId = self:GetEndId()
-  return DataMgr.QuestReview[EndId]
+  return DataMgr.QuestEnd[EndId]
 end
 
 function QuestBacktrackNodeData:GetEndId()

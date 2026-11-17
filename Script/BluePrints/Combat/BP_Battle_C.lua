@@ -117,6 +117,7 @@ end
 
 function BP_Battle_C:GetServerClientBothNetMulticastFunction_Lua()
   return {
+    "CreatePointEvent",
     "CreateSkillCreature",
     "CreateRayCreature",
     "RemoveRayCreature",
@@ -137,6 +138,14 @@ end
 
 function BP_Battle_C:GetLuaOverrideFunction_Lua()
   return {}
+end
+
+function BP_Battle_C:GetKeyboardPlanIndex_Lua()
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar then
+    return 0
+  end
+  return Avatar:GetCurrentKeyboardPlanIndex()
 end
 
 function BP_Battle_C:TriggerGameModeBattleInit()
@@ -252,7 +261,14 @@ function BP_Battle_C:ShowDetails(DamageEvent)
   local Player = UE4.UGameplayStatics.GetPlayerCharacter(self, 0)
   local ATK = Player:GetAttr("ATK")
   local ATK_Char = Player:GetAttr("ATK_Char")
+  local Weapon = Player:GetCurrentWeapon()
   local ATK_Wepon = ATK - ATK_Char
+  if Weapon then
+    ATK_Wepon = 0
+    for Element, _ in pairs(DataMgr.Attribute) do
+      ATK_Wepon = ATK_Wepon + (Weapon:GetAttr("ATK_" .. Element) or 0)
+    end
+  end
   local SkillIntensity = Player:GetAttr("SkillIntensity")
   local SkillSustain = Player:GetAttr("SkillSustain")
   local SkillRange = Player:GetAttr("SkillRange")
@@ -263,7 +279,6 @@ function BP_Battle_C:ShowDetails(DamageEvent)
   AttrStr = AttrStr .. " 背水：" .. (Player:GetAttr("EnmityValue") or 0)
   DebugPrint("昂扬：" .. StrongValue .. "%")
   AttrStr = AttrStr .. " 昂扬：" .. (Player:GetAttr("StrongValue") or 0)
-  local Weapon = Player:GetCurrentWeapon()
   if Weapon then
     local CRI = string.format("%.3f", Weapon:GetAttr("CRI") * 100)
     local CRD = string.format("%.3f", Weapon:GetAttr("CRD") * 100)

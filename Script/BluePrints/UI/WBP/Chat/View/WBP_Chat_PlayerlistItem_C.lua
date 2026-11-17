@@ -2,6 +2,8 @@ require("UnLua")
 local ChatController = require("BluePrints.UI.WBP.Chat.ChatController")
 local ChatModel = ChatController:GetModel()
 local ChatCommon = require("BluePrints.UI.WBP.Chat.ChatCommon")
+local PlayerMenuActionRegistry = require("BluePrints.UI.WBP.Chat.View.PlayerMenuActionRegistry")
+local GuildBaseInfo = require("BluePrints.UI.WBP.Guild.Common.GuildBaseInfo")
 local EMCache = require("EMCache.EMCache")
 local M = Class("BluePrints.UI.BP_EMUserWidget_C")
 M._components = {
@@ -15,11 +17,124 @@ function M:Construct()
   self.Button_Area.OnPressed:Add(self, self.BtnAreaOnPressed)
   self.WBP_Com_ItemHead:BindOnClickEvent(function()
     if self._bSetUpEvent then
-      self.Head_Anchor:Open(true)
+      self:OpenPlayerHeadMenu()
     else
       DebugPrint(LXYTag, WarningTag, "副本中途加入的人，没有AvatarInfo，无法做更多操作")
     end
   end)
+end
+
+function M:_InvalidateGuildHeadQuery()
+  self._GuildHeadQueryToken = (self._GuildHeadQueryToken or 0) + 1
+  self._GuildHeadQueryPending = false
+  self._GuildHeadQueryUid = nil
+end
+
+function M:OpenPlayerHeadMenu()
+  if not self._bSetUpEvent or not self.Head_Anchor then
+    return
+  end
+  if not self.Content or not self.Content.IsGuild then
+    self.Head_Anchor:Open(true)
+    return
+  end
+  if self._GuildHeadQueryPending then
+    return
+  end
+  local Content, OldInfo = self.Content, self._AvatarInfo
+  local Uid = OldInfo and tonumber(OldInfo.Uid or OldInfo.Uuid)
+  local Avatar = ChatController:GetAvatar()
+  if not Uid or Uid <= 0 or not Avatar then
+    return
+  end
+  self:_InvalidateGuildHeadQuery()
+  local Token = self._GuildHeadQueryToken
+  self._GuildHeadQueryPending = true
+  self._GuildHeadQueryUid = Uid
+  
+  local function IsCurrent()
+    if not IsValid(self) then
+      return false
+    end
+    local CurrentInfo = self._AvatarInfo
+    return self._GuildHeadQueryToken == Token and self._GuildHeadQueryUid == Uid and self.Content == Content and Content.IsGuild and Content.Data and tonumber(Content.Data.Uid) == Uid and CurrentInfo and tonumber(CurrentInfo.Uid or CurrentInfo.Uuid) == Uid and self._bSetUpEvent and ChatController:GetAvatar() == Avatar
+  end
+  
+  local function Fail(Ret)
+    if not IsCurrent() then
+      return
+    end
+    self:_InvalidateGuildHeadQuery()
+    UIManager(self):ShowError(Ret or ErrorCode.RET_FAIL, 1.0, "CommonToastMain")
+  end
+  
+  Avatar:QueryGuildMemberInfo(function(Ret, MemberInfos)
+    if not IsCurrent() then
+      return
+    end
+    if Ret ~= ErrorCode.RET_SUCCESS then
+      Fail(Ret)
+      return
+    end
+    local MemberInfo = type(MemberInfos) == "table" and (MemberInfos[Uid] or MemberInfos[tostring(Uid)])
+    local GuildId = type(MemberInfo) == "table" and tonumber(MemberInfo.GuildId)
+    local MemberUid = type(MemberInfo) == "table" and tonumber(MemberInfo.Uid)
+    if not GuildId or GuildId < 0 or MemberUid and MemberUid ~= Uid then
+      Fail(ErrorCode.RET_FAIL)
+      return
+    end
+    
+    local function OpenMenu(GuildSimpleInfo)
+      if not IsCurrent() then
+        return
+      end
+      local CurrentInfo = self._AvatarInfo
+      self:_InvalidateGuildHeadQuery()
+      local Info = {}
+      for Key, Value in pairs(MemberInfo) do
+        Info[Key] = Value
+      end
+      for Key, Value in pairs(CurrentInfo) do
+        Info[Key] = Value
+      end
+      Info.Uid = Uid
+      Info.GuildId = GuildId
+      Info.GuildSimpleInfo = GuildSimpleInfo
+      Info.GuildName, Info.GuildLogoInfo, Info.GuildLogo = nil, nil, nil
+      self._AvatarInfo = Info
+      self:SetGuildFullInfo(nil, true, true)
+      if GuildId > 0 then
+        self._MenuConfig = {
+          VisibleActionIds = PlayerMenuActionRegistry:BuildDefaultActionIds({AvatarInfo = Info, bIncludeGuildAction = false})
+        }
+      else
+        self._MenuConfig = nil
+      end
+      self.Head_Anchor:Open(true)
+    end
+    
+    if 0 == GuildId then
+      OpenMenu(nil)
+      return
+    end
+    Avatar:GetGuildSimpleInfo(function(SimpleRet, ServerInfo)
+      if not IsCurrent() then
+        return
+      end
+      if SimpleRet ~= ErrorCode.RET_SUCCESS then
+        Fail(SimpleRet)
+        return
+      end
+      local ResultGuildId = type(ServerInfo) == "table" and tonumber(ServerInfo.GuildId)
+      if type(ServerInfo) ~= "table" or ServerInfo.GuildId ~= nil and ResultGuildId ~= GuildId or type(ServerInfo.Name) ~= "string" or ServerInfo.Name == "" then
+        Fail(ErrorCode.RET_FAIL)
+        return
+      end
+      local GuildSimpleInfo = GuildBaseInfo.New(ServerInfo)
+      GuildSimpleInfo.GuildId = GuildId
+      OpenMenu(GuildSimpleInfo)
+    end, GuildId, true)
+  end, {Uid}, true)
 end
 
 function M:_UpdateHeadClickableState()
@@ -39,6 +154,7 @@ function M:_UpdateHeadClickableState()
 end
 
 function M:Destruct()
+  self:_InvalidateGuildHeadQuery()
   self.Button_Area.OnHovered:Remove(self, self.BtnAreaOnHovered)
   self.Button_Area.OnUnhovered:Remove(self, self.BtnAreaOnUnhovered)
   self.Button_Area.OnClicked:Remove(self, self.BtnAreaOnClicked)
@@ -48,6 +164,10 @@ function M:Destruct()
 end
 
 function M:BP_OnEntryReleased()
+  self:_InvalidateGuildHeadQuery()
+  if IsValid(self.Season_Level) then
+    self.Season_Level:SetLevelInfo(nil)
+  end
   self:CleanUpAnchor()
 end
 
@@ -181,6 +301,14 @@ function M:Select(bSkipInputAreaState)
 end
 
 function M:OnListItemObjectSet(Content)
+  local Info = Content.Data and Content.Data.Info
+  local bSamePendingPeer = self._GuildHeadQueryPending and self.Content == Content and Content.IsGuild and Content.Data and tonumber(Content.Data.Uid) == self._GuildHeadQueryUid and type(Info) == "table" and Info.HeadIconId and tonumber(Info.Uid or Info.Uuid) == self._GuildHeadQueryUid
+  if not bSamePendingPeer then
+    self:_InvalidateGuildHeadQuery()
+  end
+  if IsValid(self.Season_Level) then
+    self.Season_Level:SetLevelInfo(nil)
+  end
   Content.UI = self
   self.Owner = Content.Owner
   self.Content = Content
@@ -273,6 +401,7 @@ function M:OnListItemObjectSet_Friend()
 end
 
 function M:OnListItemObjectSet_Guild()
+  self:CleanUpAnchor()
   local Data = self.Content.Data or {}
   local Uid = Data.Uid
   local Info = Data.Info
@@ -442,7 +571,7 @@ function M:OnGamePadDown(InKeyName)
       self:SetFocus()
     end
   elseif InKeyName == Const.GamepadFaceButtonDown and not self.IsOpen and self._bSetUpEvent then
-    self.Head_Anchor:Open(true)
+    self:OpenPlayerHeadMenu()
     self.WBP_Com_ItemHead:BtnAreaOnHovered()
     IsEventHandled = true
   end

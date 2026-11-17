@@ -502,8 +502,6 @@ function WBP_DungeonCapture_C:PlaySound(LeftTime, TurnRedTime)
     self.LastLeftTimeInteger = math.max(0, math.ceil(LeftTime))
   end
   local LeftTimeInteger = math.max(0, math.ceil(LeftTime))
-  DebugPrint("WBP_DungeonCapture_C:PlaySound LeftTime: ", LeftTime, " LeftTimeInteger: ", LeftTimeInteger, " TurnRedTime: ", TurnRedTime)
-  DebugPrint("WBP_DungeonCapture_C:PlaySound self.LastLeftTimeInteger: ", self.LastLeftTimeInteger, " self.LastPlaySoundTime_Start: ", self.LastPlaySoundTime_Start)
   if TurnRedTime >= LeftTimeInteger then
     if LeftTimeInteger < self.LastLeftTimeInteger then
       DebugPrint("WBP_DungeonCapture_C:PlaySound TurnRedSound")

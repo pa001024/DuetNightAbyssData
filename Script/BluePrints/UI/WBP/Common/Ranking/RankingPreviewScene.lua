@@ -16,7 +16,7 @@ function M:New(ViewUI, Config)
   return Obj
 end
 
-function M:Init(OnReady)
+function M:Init()
   if self._bInited then
     return true
   end
@@ -26,42 +26,23 @@ function M:Init(OnReady)
     EPreviewSceneType = self.Config.EPreviewSceneType or CommonConst.EPreviewSceneType.PreviewCommon,
     PreviewInstanceKey = self.Config.PreviewInstanceKey or "RankingPreview",
     SkyBoxIndex = self.Config.SkyBoxIndex,
-    SkipInitialDraftLoad = true
+    SkipInitialDraftLoad = true,
+    DeferredEntityRebuild = true
   })
   self.Controller.UIName = self.Config.UIName or self.ViewUI and self.ViewUI.GetUIConfigName and self.ViewUI:GetUIConfigName() or "RankingPreview"
-  if OnReady then
-    local bReadyFired = false
-    
-    local function FireOnReady()
-      if bReadyFired then
-        return
-      end
-      bReadyFired = true
-      if IsValid(self.ViewUI) and self.ViewUI._bRankingShown ~= true then
-        OnReady()
-      end
-    end
-    
-    self.Controller.OnFirstBecomeViewTarget = FireOnReady
-  end
   EventManager:FireEvent(EventID.OnExternalPreviewAcquired)
   self.Controller:OnOpened()
   self._bInited = true
-  if self.Controller.OnFirstBecomeViewTarget and self.Controller.IsControlled then
-    local Callback = self.Controller.OnFirstBecomeViewTarget
-    self.Controller.OnFirstBecomeViewTarget = nil
-    Callback()
-  end
   return true
 end
 
 function M:Show(Draft)
-  self.LastDraft = Draft
   if self.bStackCovered then
+    self.LastDraft = Draft
     return true
   end
   if not self._bInited then
-    self:Init(nil)
+    self:Init()
   end
   if not self.Controller then
     DebugPrint(TAG .. " Show aborted: no controller")
@@ -78,6 +59,9 @@ function M:Show(Draft)
     PreviewLevelHandoffMask.Hide(self.ViewUI)
     return false
   end
+  if self.Controller.IsPreviewSuspended then
+    self.Controller:ResumePreviewControl()
+  end
   local Runtime = self.Controller.PreviewCameraRuntime
   if Runtime and Runtime.OriginalFOV then
     Runtime:SetFOV(Runtime.OriginalFOV)
@@ -88,7 +72,15 @@ function M:Show(Draft)
   if Draft.Camera then
     self.Controller:ApplyDraftCamera(Draft.Camera)
   end
+  self.LastDraft = Draft
   return true
+end
+
+function M:SuspendView()
+  self.LastDraft = nil
+  if self.Controller and self.Controller.SuspendPreviewControl then
+    self.Controller:SuspendPreviewControl()
+  end
 end
 
 function M:ReleaseLevelForStack()
@@ -101,8 +93,14 @@ end
 
 function M:RestoreLevelForStack()
   self.bStackCovered = nil
-  if self.LastDraft then
-    self:Show(self.LastDraft)
+  if not self.LastDraft then
+    return
+  end
+  self:Show(self.LastDraft)
+  local ViewUI = self.ViewUI
+  if ViewUI and ViewUI.ApplyRankingStickerPreview then
+    local Sticker = self.LastDraft.Other and self.LastDraft.Other.Sticker
+    ViewUI:ApplyRankingStickerPreview(Sticker)
   end
 end
 
@@ -111,7 +109,6 @@ function M:Destroy()
   if not self.Controller then
     return
   end
-  self.Controller.OnFirstBecomeViewTarget = nil
   self.Controller:OnClosed()
   self.Controller:OnDestruct()
   self.Controller = nil

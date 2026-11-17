@@ -1,9 +1,9 @@
 local T = {}
-T.RT_1 = {9998, 9999}
-T.RT_2 = {10850}
-T.RT_3 = {55, 60}
-T.RT_4 = {108141}
-T.RT_5 = {0, 5}
+T.RT_1 = {0, 5}
+T.RT_2 = {9998, 9999}
+T.RT_3 = {10850}
+T.RT_4 = {55, 60}
+T.RT_5 = {108141}
 T.RT_6 = {9998, 10001}
 T.RT_7 = {10804}
 T.RT_8 = {9998, 10002}
@@ -24,61 +24,69 @@ local ReadOnly = (DataMgr or {}).ReadOnly or function(n, x)
   return x
 end
 return ReadOnly("ExtermPro", {
+  [24103] = {
+    DungeonId = 24103,
+    EliteSpawnOnlyRelation = false,
+    NormalSpawnOnlyRelation = false,
+    OnInitSpawnRule = {88805001},
+    PetSpawnRange = T.RT_1,
+    TargetNum = 250
+  },
   [31001] = {
     DungeonId = 31001,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10850,
-    OnInitSpawnRule = T.RT_2,
+    OnInitSpawnRule = T.RT_3,
     TargetNum = 100
   },
   [31002] = {
     DungeonId = 31002,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10850,
-    OnInitSpawnRule = T.RT_2,
+    OnInitSpawnRule = T.RT_3,
     TargetNum = 100
   },
   [31003] = {
     DungeonId = 31003,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10850,
-    OnInitSpawnRule = T.RT_2,
+    OnInitSpawnRule = T.RT_3,
     TargetNum = 100
   },
   [31004] = {
     DungeonId = 31004,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91136,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
-    OnInitSpawnRule = T.RT_4,
-    PetSpawnRange = T.RT_5,
+    OnInitSpawnRule = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [31005] = {
     DungeonId = 31005,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91136,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
-    OnInitSpawnRule = T.RT_4,
-    PetSpawnRange = T.RT_5,
+    OnInitSpawnRule = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [61101] = {
@@ -86,11 +94,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_6,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10804,
     OnInitSpawnRule = T.RT_7,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [61102] = {
@@ -98,11 +106,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_8,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10805,
     OnInitSpawnRule = T.RT_9,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [63101] = {
@@ -110,11 +118,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_6,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10804,
     OnInitSpawnRule = T.RT_7,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [63102] = {
@@ -122,11 +130,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_8,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10805,
     OnInitSpawnRule = T.RT_9,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [65101] = {
@@ -134,11 +142,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_6,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10804,
     OnInitSpawnRule = T.RT_7,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [65102] = {
@@ -146,23 +154,23 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_8,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10805,
     OnInitSpawnRule = T.RT_9,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91001] = {
     DungeonId = 91001,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10810,
     OnInitSpawnRule = T.RT_10,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91002] = {
@@ -170,11 +178,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = {9998, 10000},
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10811,
     OnInitSpawnRule = {10811},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91003] = {
@@ -182,11 +190,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_6,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = T.RT_11,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91004] = {
@@ -194,11 +202,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_8,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = T.RT_12,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91005] = {
@@ -206,11 +214,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = {9998, 10003},
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = T.RT_13,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91006] = {
@@ -218,11 +226,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = {9998, 10004},
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = T.RT_14,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91007] = {
@@ -230,11 +238,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_15,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = T.RT_16,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91008] = {
@@ -242,11 +250,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_15,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10827,
     OnInitSpawnRule = {10827},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 150
   },
   [91009] = {
@@ -254,11 +262,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_15,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10829,
     OnInitSpawnRule = {10829},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 175
   },
   [91010] = {
@@ -266,11 +274,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_15,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10831,
     OnInitSpawnRule = {10831},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91011] = {
@@ -278,35 +286,35 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_15,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 10801,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10833,
     OnInitSpawnRule = {10833},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 250
   },
   [91091] = {
     DungeonId = 91091,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91113,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {10840},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91092] = {
     DungeonId = 91092,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91114,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {10841},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91101] = {
@@ -314,11 +322,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_17,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91101,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = T.RT_18,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 50
   },
   [91102] = {
@@ -326,11 +334,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_17,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91102,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = T.RT_18,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 50
   },
   [91103] = {
@@ -338,11 +346,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_17,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91103,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = T.RT_18,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 50
   },
   [91104] = {
@@ -350,11 +358,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_17,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91104,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = T.RT_18,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 50
   },
   [91105] = {
@@ -362,11 +370,11 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_17,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91105,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10810,
     OnInitSpawnRule = T.RT_10,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 50
   },
   [91106] = {
@@ -374,391 +382,391 @@ return ReadOnly("ExtermPro", {
     EliteRange = T.RT_17,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91106,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10810,
     OnInitSpawnRule = T.RT_10,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 50
   },
   [91107] = {
     DungeonId = 91107,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91107,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = T.RT_11,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91108] = {
     DungeonId = 91108,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91108,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = T.RT_11,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91109] = {
     DungeonId = 91109,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91109,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = T.RT_11,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91110] = {
     DungeonId = 91110,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91110,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = T.RT_11,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91111] = {
     DungeonId = 91111,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91111,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = T.RT_11,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91112] = {
     DungeonId = 91112,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91112,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = T.RT_12,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91113] = {
     DungeonId = 91113,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91113,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = T.RT_12,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91114] = {
     DungeonId = 91114,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91114,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = T.RT_12,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91115] = {
     DungeonId = 91115,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91115,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = T.RT_12,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91116] = {
     DungeonId = 91116,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91116,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = T.RT_12,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91117] = {
     DungeonId = 91117,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91117,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = T.RT_12,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91118] = {
     DungeonId = 91118,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91118,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = T.RT_13,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91119] = {
     DungeonId = 91119,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91119,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = T.RT_13,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91120] = {
     DungeonId = 91120,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91120,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = T.RT_13,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91121] = {
     DungeonId = 91121,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91121,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = T.RT_13,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91122] = {
     DungeonId = 91122,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91122,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = T.RT_13,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91123] = {
     DungeonId = 91123,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91123,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = T.RT_13,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91124] = {
     DungeonId = 91124,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91124,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
     OnInitSpawnRule = {108141, 91124},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91125] = {
     DungeonId = 91125,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91125,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
     OnInitSpawnRule = {108141, 91125},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91126] = {
     DungeonId = 91126,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91126,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
     OnInitSpawnRule = {108141, 91126},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91127] = {
     DungeonId = 91127,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91127,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
     OnInitSpawnRule = {108141, 91127},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91128] = {
     DungeonId = 91128,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91128,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
     OnInitSpawnRule = {108141, 91128},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91129] = {
     DungeonId = 91129,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91129,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
     OnInitSpawnRule = {108141, 91129},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91136] = {
     DungeonId = 91136,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91136,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 108141,
-    OnInitSpawnRule = T.RT_4,
-    PetSpawnRange = T.RT_5,
+    OnInitSpawnRule = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91137] = {
     DungeonId = 91137,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91137,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = T.RT_14,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91138] = {
     DungeonId = 91138,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91138,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = T.RT_14,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91139] = {
     DungeonId = 91139,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91139,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = T.RT_14,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91140] = {
     DungeonId = 91140,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91140,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = T.RT_14,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91141] = {
     DungeonId = 91141,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91141,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = T.RT_14,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91142] = {
     DungeonId = 91142,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91142,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = T.RT_14,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91143] = {
     DungeonId = 91143,
-    EliteRange = T.RT_3,
+    EliteRange = T.RT_4,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = T.RT_16,
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [91151] = {
     DungeonId = 91151,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91101,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = {
@@ -766,15 +774,15 @@ return ReadOnly("ExtermPro", {
       91151,
       911510
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91152] = {
     DungeonId = 91152,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91102,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = {
@@ -782,15 +790,15 @@ return ReadOnly("ExtermPro", {
       91152,
       911520
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91153] = {
     DungeonId = 91153,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91103,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = {
@@ -798,15 +806,15 @@ return ReadOnly("ExtermPro", {
       91153,
       911530
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91154] = {
     DungeonId = 91154,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91104,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10809,
     OnInitSpawnRule = {
@@ -814,15 +822,15 @@ return ReadOnly("ExtermPro", {
       91154,
       911540
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91155] = {
     DungeonId = 91155,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91105,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10810,
     OnInitSpawnRule = {
@@ -830,15 +838,15 @@ return ReadOnly("ExtermPro", {
       91155,
       911550
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91156] = {
     DungeonId = 91156,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91106,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10810,
     OnInitSpawnRule = {
@@ -846,15 +854,15 @@ return ReadOnly("ExtermPro", {
       91156,
       911560
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91157] = {
     DungeonId = 91157,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91107,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = {
@@ -862,15 +870,15 @@ return ReadOnly("ExtermPro", {
       91157,
       911570
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91158] = {
     DungeonId = 91158,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91108,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = {
@@ -878,15 +886,15 @@ return ReadOnly("ExtermPro", {
       91158,
       911580
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91159] = {
     DungeonId = 91159,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91109,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = {
@@ -894,15 +902,15 @@ return ReadOnly("ExtermPro", {
       91159,
       911590
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91160] = {
     DungeonId = 91160,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91110,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = {
@@ -910,15 +918,15 @@ return ReadOnly("ExtermPro", {
       91160,
       911600
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91161] = {
     DungeonId = 91161,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91111,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10812,
     OnInitSpawnRule = {
@@ -926,15 +934,15 @@ return ReadOnly("ExtermPro", {
       91161,
       911610
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91162] = {
     DungeonId = 91162,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91112,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {
@@ -942,15 +950,15 @@ return ReadOnly("ExtermPro", {
       91162,
       911620
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91163] = {
     DungeonId = 91163,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91113,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {
@@ -958,15 +966,15 @@ return ReadOnly("ExtermPro", {
       91163,
       911630
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91164] = {
     DungeonId = 91164,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91114,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {
@@ -974,15 +982,15 @@ return ReadOnly("ExtermPro", {
       91164,
       911640
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91165] = {
     DungeonId = 91165,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91115,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {
@@ -990,15 +998,15 @@ return ReadOnly("ExtermPro", {
       91165,
       911650
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91166] = {
     DungeonId = 91166,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91116,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {
@@ -1006,15 +1014,15 @@ return ReadOnly("ExtermPro", {
       91166,
       911660
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91167] = {
     DungeonId = 91167,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91117,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10813,
     OnInitSpawnRule = {
@@ -1022,15 +1030,15 @@ return ReadOnly("ExtermPro", {
       91167,
       911670
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91168] = {
     DungeonId = 91168,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91118,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {
@@ -1038,15 +1046,15 @@ return ReadOnly("ExtermPro", {
       91168,
       911680
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91169] = {
     DungeonId = 91169,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91119,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {
@@ -1054,15 +1062,15 @@ return ReadOnly("ExtermPro", {
       91169,
       911690
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91170] = {
     DungeonId = 91170,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91120,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {
@@ -1070,15 +1078,15 @@ return ReadOnly("ExtermPro", {
       91170,
       911700
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91171] = {
     DungeonId = 91171,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91121,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {
@@ -1086,15 +1094,15 @@ return ReadOnly("ExtermPro", {
       91171,
       911710
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91172] = {
     DungeonId = 91172,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91122,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {
@@ -1102,15 +1110,15 @@ return ReadOnly("ExtermPro", {
       91172,
       911720
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91173] = {
     DungeonId = 91173,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91123,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {
@@ -1118,15 +1126,15 @@ return ReadOnly("ExtermPro", {
       91173,
       911730
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91174] = {
     DungeonId = 91174,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91137,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = {
@@ -1134,15 +1142,15 @@ return ReadOnly("ExtermPro", {
       91174,
       911740
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91175] = {
     DungeonId = 91175,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91138,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = {
@@ -1150,15 +1158,15 @@ return ReadOnly("ExtermPro", {
       91175,
       911750
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91176] = {
     DungeonId = 91176,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91139,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = {
@@ -1166,15 +1174,15 @@ return ReadOnly("ExtermPro", {
       91176,
       911760
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91177] = {
     DungeonId = 91177,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91140,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = {
@@ -1182,15 +1190,15 @@ return ReadOnly("ExtermPro", {
       91177,
       911770
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91178] = {
     DungeonId = 91178,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91141,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = {
@@ -1198,15 +1206,15 @@ return ReadOnly("ExtermPro", {
       91178,
       911780
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91179] = {
     DungeonId = 91179,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91142,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10815,
     OnInitSpawnRule = {
@@ -1214,15 +1222,15 @@ return ReadOnly("ExtermPro", {
       91179,
       911790
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91180] = {
     DungeonId = 91180,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1230,15 +1238,15 @@ return ReadOnly("ExtermPro", {
       91180,
       911800
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91185] = {
     DungeonId = 91185,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1246,15 +1254,15 @@ return ReadOnly("ExtermPro", {
       91185,
       911850
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91186] = {
     DungeonId = 91186,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1262,15 +1270,15 @@ return ReadOnly("ExtermPro", {
       91186,
       911860
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91203] = {
     DungeonId = 91203,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1278,15 +1286,15 @@ return ReadOnly("ExtermPro", {
       91203,
       912030
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91204] = {
     DungeonId = 91204,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1294,15 +1302,15 @@ return ReadOnly("ExtermPro", {
       91204,
       912040
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91205] = {
     DungeonId = 91205,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1310,15 +1318,15 @@ return ReadOnly("ExtermPro", {
       91205,
       912050
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91221] = {
     DungeonId = 91221,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1326,15 +1334,15 @@ return ReadOnly("ExtermPro", {
       91221,
       912210
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [91222] = {
     DungeonId = 91222,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 91143,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1342,51 +1350,51 @@ return ReadOnly("ExtermPro", {
       91222,
       912220
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [614002] = {
     DungeonId = 614002,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 614002,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 614002},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [614003] = {
     DungeonId = 614003,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 614003,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 614003},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [614004] = {
     DungeonId = 614004,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 614004,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 614004},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [614102] = {
     DungeonId = 614102,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 614102,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1394,15 +1402,15 @@ return ReadOnly("ExtermPro", {
       614102,
       6141020
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [614103] = {
     DungeonId = 614103,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 614103,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1410,15 +1418,15 @@ return ReadOnly("ExtermPro", {
       614103,
       6141030
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [614104] = {
     DungeonId = 614104,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 614104,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1426,39 +1434,39 @@ return ReadOnly("ExtermPro", {
       614104,
       6141040
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [615001] = {
     DungeonId = 615001,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 615001,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 615001},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [615002] = {
     DungeonId = 615002,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 615002,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 615002},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [615101] = {
     DungeonId = 615101,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 615101,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1466,15 +1474,15 @@ return ReadOnly("ExtermPro", {
       615101,
       6151010
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [615102] = {
     DungeonId = 615102,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 615102,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1482,75 +1490,75 @@ return ReadOnly("ExtermPro", {
       615102,
       6151020
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [616001] = {
     DungeonId = 616001,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616001,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 616001},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [616002] = {
     DungeonId = 616002,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616002,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 616002},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [616003] = {
     DungeonId = 616003,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616003,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 616003},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [616004] = {
     DungeonId = 616004,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616004,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 616004},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [616005] = {
     DungeonId = 616005,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616005,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10814,
     OnInitSpawnRule = {108142, 616005},
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 100
   },
   [616101] = {
     DungeonId = 616101,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616101,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1558,15 +1566,15 @@ return ReadOnly("ExtermPro", {
       616101,
       6161010
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [616102] = {
     DungeonId = 616102,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616102,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1574,15 +1582,15 @@ return ReadOnly("ExtermPro", {
       616102,
       6161020
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [616103] = {
     DungeonId = 616103,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616103,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1590,15 +1598,15 @@ return ReadOnly("ExtermPro", {
       616103,
       6161030
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [616104] = {
     DungeonId = 616104,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616104,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1606,15 +1614,15 @@ return ReadOnly("ExtermPro", {
       616104,
       6161040
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   },
   [616105] = {
     DungeonId = 616105,
-    EliteRange = T.RT_1,
+    EliteRange = T.RT_2,
     EliteSpawnOnlyRelation = false,
     EliteSpawnRule = 616105,
-    NormalRange = T.RT_1,
+    NormalRange = T.RT_2,
     NormalSpawnOnlyRelation = false,
     NormalSpawnRule = 10816,
     OnInitSpawnRule = {
@@ -1622,7 +1630,7 @@ return ReadOnly("ExtermPro", {
       616105,
       6161050
     },
-    PetSpawnRange = T.RT_5,
+    PetSpawnRange = T.RT_1,
     TargetNum = 200
   }
 })

@@ -430,8 +430,8 @@ function AvatarUtils:GetAbyssBattleInfo(Avatar, Char, MeleeWeapon, RangedWeapon,
     Info.RangedWeaponModSuit = Info.RangedWeapon.ModSuitIndex
   end
   AvatarBattleInfo.CharacterInfo = BattleDumpUtils:GetBattleInfoByInfo(Avatar, Info)
-  AvatarBattleInfo.PhantomInfo1 = self:GetPhantomBattleInfo(Avatar, PhantomChar1, PhantomWeapon1, Pet)
-  AvatarBattleInfo.PhantomInfo2 = self:GetPhantomBattleInfo(Avatar, PhantomChar2, PhantomWeapon2, Pet)
+  AvatarBattleInfo.PhantomInfo1 = self:GetPhantomBattleInfo(Avatar, PhantomChar1, PhantomWeapon1, Pet, nil, nil, nil)
+  AvatarBattleInfo.PhantomInfo2 = self:GetPhantomBattleInfo(Avatar, PhantomChar2, PhantomWeapon2, Pet, nil, nil, nil)
   return AvatarBattleInfo
 end
 

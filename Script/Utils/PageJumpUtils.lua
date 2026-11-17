@@ -1699,6 +1699,55 @@ function PageJumpUtils:JumpToAbyssLevelInfoPage(AbyssId, AbyssLevelId, AbyssDung
   }, false, AbyssId, AbyssLevelId, AbyssDungeonIndex)
 end
 
+local function GetEventTabIdByEventId(EventId)
+  for EventTabId, EventTabInfo in pairs(DataMgr.EventTab or {}) do
+    local EventIds = EventTabInfo.EventId
+    if type(EventIds) ~= "table" then
+      EventIds = {EventIds}
+    end
+    for _, TabEventId in ipairs(EventIds) do
+      if TabEventId == EventId then
+        return EventTabId
+      end
+    end
+  end
+  return nil
+end
+
+function PageJumpUtils:JumpToDNASeasonDepute(DungeonId)
+  local Avatar = GWorld:GetAvatar()
+  local SeasonId = Avatar and Avatar.DNASeasonSeasonId
+  local SeasonConfig = SeasonId and DataMgr.DNASeasonQuestMain and DataMgr.DNASeasonQuestMain[SeasonId]
+  local EventId = SeasonConfig and SeasonConfig.RelatedEventId
+  local EventTabId = EventId and GetEventTabIdByEventId(EventId)
+  if not EventId or not EventTabId then
+    DebugPrint("JumpToDNASeasonDepute failed, season activity config missing:", "SeasonId=", SeasonId, "EventId=", EventId)
+    return false
+  end
+  if not ActivityUtils.CheckEventIsOpen(EventId, nil, false) then
+    return false
+  end
+  local GameInstance = GWorld.GameInstance
+  local UIManager = GameInstance:GetGameUIManager()
+  GameFlowUtils:AddFlow("OpenSystemUI", {
+    GameInstance,
+    function(_, Flow)
+      local ActivityMain = UIManager:LoadUINew("ActivityMain", nil, EventTabId, EventId)
+      if not IsValid(ActivityMain) then
+        GameFlowUtils:RemoveFlow(Flow)
+        return
+      end
+      UIManager:AddToJumpPageDeque(ActivityMain)
+      local DeputePage = UIManager:LoadUINew("DNASeasonDepute", {DungeonId = DungeonId})
+      if IsValid(DeputePage) then
+        UIManager:AddToJumpPageDeque(DeputePage)
+      end
+      UIManager:AddFlow("ActivityMain", Flow)
+    end
+  })
+  return true
+end
+
 function PageJumpUtils:JumpToTryOut(CurTabIndex, ActivityId, CurSelectIndex)
   if not ActivityUtils.CheckEventIsOpen(ActivityId, nil, false) then
     return
@@ -1751,7 +1800,7 @@ function PageJumpUtils:JumpToFeinaEvent(CurTabIndex)
   })
 end
 
-function PageJumpUtils:JumpToTempleSolo(CurTabIndex)
+function PageJumpUtils:JumpToTempleSolo(CurTabIndex, EventId)
   local GameInstance = GWorld.GameInstance
   local UIManager = GameInstance:GetGameUIManager()
   GameFlowUtils:AddFlow("OpenSystemUI", {
@@ -1759,10 +1808,14 @@ function PageJumpUtils:JumpToTempleSolo(CurTabIndex)
     function(_, Flow)
       local ActivityMain = UIManager:LoadUINew("ActivityMain", nil, CurTabIndex)
       UIManager:AddToJumpPageDeque(ActivityMain)
-      local ActivityId = 108001
-      local PageConfigData = DataMgr.EventPortal[ActivityId]
-      if PageConfigData.JumpUIId then
-        PageJumpUtils:JumpToTargetPageByJumpId(PageConfigData.JumpUIId)
+      local ActivityId = EventId
+      if not ActivityId then
+        local Avatar = GWorld:GetAvatar()
+        ActivityId = Avatar and Avatar:GetTempleEventId(true)
+      end
+      local PageConfigData = ActivityId and DataMgr.EventPortal[ActivityId]
+      if PageConfigData and PageConfigData.JumpUIId then
+        PageJumpUtils:JumpToTargetPageByJumpId(PageConfigData.JumpUIId, ActivityId)
       end
       UIManager:AddFlow("ActivityMain", Flow)
     end
@@ -2254,6 +2307,71 @@ function PageJumpUtils:JumpToRougeMain(JumpType, bSkipCheck)
       WidgetUI:InitTable(JumpType)
     end
   end
+end
+
+local function OpenSeasonActivityPage(UIName, Params, OnReuse)
+  if not JumpToPageCheck(UIName) then
+    return false
+  end
+  local Avatar = GWorld:GetAvatar()
+  local SeasonId = Avatar and Avatar.DNASeasonSeasonId
+  local SeasonConfig = SeasonId and DataMgr.DNASeasonQuestMain and DataMgr.DNASeasonQuestMain[SeasonId]
+  local EventId = SeasonConfig and SeasonConfig.RelatedEventId
+  local EventTabId = EventId and GetEventTabIdByEventId(EventId)
+  if not EventId or not EventTabId then
+    DebugPrint("OpenSeasonActivityPage failed, season activity config missing:", "UIName=", UIName, "SeasonId=", SeasonId, "EventId=", EventId)
+    return false
+  end
+  if not ActivityUtils.CheckEventIsOpen(EventId, nil, false) then
+    return false
+  end
+  local GameInstance = GWorld.GameInstance
+  local UIManager = GameInstance:GetGameUIManager()
+  PageJumpUtils:CloseFrontDialog()
+  GameFlowUtils:AddFlow("OpenSystemUI", {
+    GameInstance,
+    function(_, Flow)
+      local ActivityMain = UIManager:GetUIObj("ActivityMain")
+      if not ActivityMain then
+        ActivityMain = UIManager:LoadUINew("ActivityMain", nil, EventTabId, EventId)
+        if not IsValid(ActivityMain) then
+          GameFlowUtils:RemoveFlow(Flow)
+          return
+        end
+        UIManager:AddToJumpPageDeque(ActivityMain)
+      else
+        UIManager:PlaceJumpUIToTop(ActivityMain, "ActivityMain")
+        ActivityMain:JumpToTargetTabByEventTabId(EventTabId)
+      end
+      local TargetPage = UIManager:GetUIObj(UIName)
+      if not TargetPage then
+        TargetPage = UIManager:LoadUINew(UIName, Params)
+        if not IsValid(TargetPage) then
+          GameFlowUtils:RemoveFlow(Flow)
+          return
+        end
+        UIManager:AddToJumpPageDeque(TargetPage)
+      else
+        if OnReuse then
+          OnReuse(TargetPage)
+        end
+        UIManager:PlaceJumpUIToTop(TargetPage, UIName)
+      end
+      UIManager:AddFlow("ActivityMain", Flow)
+    end
+  })
+  return true
+end
+
+function PageJumpUtils:JumpToRiftMain(bFromSettlementExit)
+  local Params = {bFromSettlementExit = bFromSettlementExit}
+  return OpenSeasonActivityPage("SeasonAbyss", Params, function(RiftMain)
+    RiftMain:ApplyOpeningSelection(Params)
+  end)
+end
+
+function PageJumpUtils:JumpToNestBoss()
+  return OpenSeasonActivityPage("NestBossPage")
 end
 
 function PageJumpUtils:JumpToStyleOfPlaySubUI(SubUIName, ...)

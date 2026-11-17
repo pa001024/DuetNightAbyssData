@@ -5,12 +5,21 @@ local PropUtils = require("BluePrints.Client.PropUtils")
 local table = _ENV.table
 local rawset = _ENV.rawset
 local rawget = _ENV.rawget
+
+local function PropPathNode(Key, ChildPath)
+  return {k = Key, v = ChildPath}
+end
+
 local CustomType = Class("CustomType", BaseTypes.BaseType)
 CustomType.IsBaseType = false
 CustomType.IsCustomType = true
 
 function CustomType:GetDefault()
   return self()
+end
+
+function CustomType:UsePathBubbleReplicated()
+  return false
 end
 
 function CustomType.SetOwnerInfo(value, owner, prop)
@@ -231,7 +240,28 @@ function CustomAttr:_NotifyOwnerAttrChange(prop, value)
   end
 end
 
+function CustomAttr:OnPathPropChanged(prop, child_path)
+  if not prop then
+    return
+  end
+  local dict_owner = self:GetDictOwner()
+  local key_id = self:GetKeyId()
+  if dict_owner and nil ~= key_id and dict_owner.OnPathPropChanged then
+    dict_owner:OnPathPropChanged(key_id, PropPathNode(prop.name, child_path))
+    return
+  end
+  local owner = rawget(self, "__Owner")
+  local owner_prop = rawget(self, "__Prop")
+  if owner and owner_prop and owner.OnPathPropChanged then
+    owner:OnPathPropChanged(owner_prop, PropPathNode(prop.name, child_path))
+  end
+end
+
 function CustomAttr:_OnPropChange(prop, value)
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged(prop)
+    return
+  end
   local dict_owner = self:GetDictOwner()
   local key_id = self:GetKeyId()
   if prop.client and dict_owner and key_id then
@@ -242,14 +272,26 @@ function CustomAttr:_OnPropChange(prop, value)
 end
 
 function CustomAttr:_OnPropSet(prop, key, value)
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged(prop, PropPathNode(key))
+    return
+  end
   self:_NotifyOwnerAttrChange(prop, value)
 end
 
 function CustomAttr:_OnPropDictChange(prop, key_id, prop_name, attr_client)
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged(prop, PropPathNode(key_id, PropPathNode(prop_name)))
+    return
+  end
   self:_NotifyOwnerAttrChange(prop, attr_client)
 end
 
 function CustomAttr:_OnAttrPropChange(owner_prop, child_prop, value)
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged(owner_prop, child_prop and PropPathNode(child_prop.name))
+    return
+  end
   self:_NotifyOwnerAttrChange(owner_prop, value)
 end
 
@@ -653,17 +695,40 @@ function CustomDict:IsEmpty()
   return 0 == self:Length()
 end
 
+function CustomDict:OnPathPropChanged(key, child_path)
+  local owner = rawget(self, "__Owner")
+  local owner_prop = rawget(self, "__Prop")
+  if not (owner and owner_prop) or not owner.OnPathPropChanged then
+    return
+  end
+  if nil == key then
+    owner:OnPathPropChanged(owner_prop)
+    return
+  end
+  local Path = child_path and PropPathNode(key, child_path) or PropPathNode(key)
+  owner:OnPathPropChanged(owner_prop, Path)
+end
+
 function CustomDict:AddValue(key, value)
   local _key = self.KeyType:convert(key)
   local _value = self.ValueType:convert(value)
   self:_SetCollectionValueOwnerInfo(_key, _value)
   self._inner[_key] = _value
-  self:_OnCollectionChange()
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged(_key)
+  else
+    self:_OnCollectionChange()
+  end
 end
 
 function CustomDict:RemoveValue(key)
-  self._inner[self.KeyType:convert(key)] = nil
-  self:_OnCollectionChange()
+  local _key = self.KeyType:convert(key)
+  self._inner[_key] = nil
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged(_key)
+  else
+    self:_OnCollectionChange()
+  end
 end
 
 function CustomDict:Clear()
@@ -673,6 +738,10 @@ end
 
 function CustomDict:_OnDictValueChange(key_id, prop_name, attr_client)
   local owner = rawget(self, "__Owner")
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged(key_id, PropPathNode(prop_name))
+    return
+  end
   if owner and owner._OnPropDictChange then
     owner:_OnPropDictChange(rawget(self, "__Prop"), key_id, prop_name, attr_client)
   end
@@ -681,6 +750,10 @@ end
 function CustomDict:_OnCollectionChange()
   local owner = rawget(self, "__Owner")
   local owner_prop = rawget(self, "__Prop")
+  if self:UsePathBubbleReplicated() then
+    self:OnPathPropChanged()
+    return
+  end
   if owner and owner_prop and owner._OnAttrPropChange then
     owner:_OnAttrPropChange(owner_prop, nil, self._inner)
   end
@@ -689,6 +762,14 @@ end
 local CustomList = Class("CustomList", CustomDict)
 CustomList.KeyType = BaseTypes.Int
 CustomList.ValueType = nil
+
+function CustomList:OnPathPropChanged()
+  local owner = rawget(self, "__Owner")
+  local owner_prop = rawget(self, "__Prop")
+  if owner and owner_prop and owner.OnPathPropChanged then
+    owner:OnPathPropChanged(owner_prop)
+  end
+end
 
 function CustomList:Length()
   return #self._inner

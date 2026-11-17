@@ -274,12 +274,24 @@ function BP_WeaponBase_C:AddWeaponSkill()
   if self.Owner.FromOtherWorld then
     return
   end
+  local BattleWeaponSubSkills
+  local WeaponData = self.Data
+  if WeaponData and WeaponData.InheritSkillId and 0 ~= WeaponData.InheritSkillId and WeaponData.WeaponSkillList then
+    BattleWeaponSubSkills = {}
+    for _, SkillId in ipairs(WeaponData.WeaponSkillList) do
+      BattleWeaponSubSkills[SkillId] = true
+    end
+  end
   if self.SkillInfos then
     for SkillId, SkillInfo in pairs(self.SkillInfos) do
       local SkillLevel = SkillInfo.Level or Const.DefaultSkillLevel
       local SkillGrade = SkillInfo.Grade or Const.DefaultSkillGrade
       if self.Owner.SkillsComponent then
-        self.Owner.SkillsComponent:ServerAddSkillInfo(SkillId, SkillLevel, SkillGrade, 0, self)
+        if BattleWeaponSubSkills and BattleWeaponSubSkills[SkillId] then
+          self.Owner.SkillsComponent:ServerAddSkillInfo(SkillId, SkillLevel, SkillGrade, 0, self, true, UE.ESubSkillType.BattleWeapon)
+        else
+          self.Owner.SkillsComponent:ServerAddSkillInfo(SkillId, SkillLevel, SkillGrade, 0, self)
+        end
       end
     end
   else
@@ -296,7 +308,11 @@ function BP_WeaponBase_C:AddWeaponSkill()
     if nil ~= SkillList then
       for _, SkillId in ipairs(SkillList) do
         if self.Owner.SkillsComponent then
-          self.Owner.SkillsComponent:ServerAddSkillInfo(SkillId, SkillLevel, SkillGrade, 0, self)
+          if BattleWeaponSubSkills and BattleWeaponSubSkills[SkillId] then
+            self.Owner.SkillsComponent:ServerAddSkillInfo(SkillId, SkillLevel, SkillGrade, 0, self, true, UE.ESubSkillType.BattleWeapon)
+          else
+            self.Owner.SkillsComponent:ServerAddSkillInfo(SkillId, SkillLevel, SkillGrade, 0, self)
+          end
         end
       end
     end

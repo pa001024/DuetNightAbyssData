@@ -43,8 +43,16 @@ T.RT_14 = {
   AttrName = "SkillIntensity",
   Rate = 0.12
 }
-T.RT_15 = {AttrName = "MaxHp", Rate = 0.2}
-T.RT_16 = {AttrName = "MaxHp", Rate = 0.3}
+T.RT_15 = {
+  AttrName = "MultiShootModifierRate",
+  Value = 0.15
+}
+T.RT_16 = {
+  AttrName = "MultiShootModifierRate",
+  Value = 0.225
+}
+T.RT_17 = {AttrName = "MaxHp", Rate = 0.2}
+T.RT_18 = {AttrName = "MaxHp", Rate = 0.3}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -449,19 +457,13 @@ return ReadOnly("CharAddonAttr", {
     Name = "ADDONATTR_310202_NAME"
   },
   [310203] = {
-    AddAttrs = {
-      AttrName = "MultiShootModifierRate",
-      Value = 0.15
-    },
+    AddAttrs = T.RT_15,
     AttrId = 310203,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_06",
     Name = "ADDONATTR_310203_NAME"
   },
   [310204] = {
-    AddAttrs = {
-      AttrName = "MultiShootModifierRate",
-      Value = 0.225
-    },
+    AddAttrs = T.RT_16,
     AttrId = 310204,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_06",
     Name = "ADDONATTR_310204_NAME"
@@ -491,13 +493,13 @@ return ReadOnly("CharAddonAttr", {
     Name = "ADDONATTR_310304_NAME"
   },
   [310401] = {
-    AddAttrs = T.RT_15,
+    AddAttrs = T.RT_17,
     AttrId = 310401,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_310401_NAME"
   },
   [310402] = {
-    AddAttrs = T.RT_16,
+    AddAttrs = T.RT_18,
     AttrId = 310402,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_310402_NAME"
@@ -515,13 +517,13 @@ return ReadOnly("CharAddonAttr", {
     Name = "ADDONATTR_310404_NAME"
   },
   [320101] = {
-    AddAttrs = T.RT_15,
+    AddAttrs = T.RT_17,
     AttrId = 320101,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_320101_NAME"
   },
   [320102] = {
-    AddAttrs = T.RT_16,
+    AddAttrs = T.RT_18,
     AttrId = 320102,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_320102_NAME"
@@ -561,6 +563,30 @@ return ReadOnly("CharAddonAttr", {
     AttrId = 320204,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_12",
     Name = "ADDONATTR_320204_NAME"
+  },
+  [320301] = {
+    AddAttrs = T.RT_1,
+    AttrId = 320301,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_08",
+    Name = "ADDONATTR_320301_NAME"
+  },
+  [320302] = {
+    AddAttrs = T.RT_2,
+    AttrId = 320302,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_08",
+    Name = "ADDONATTR_320302_NAME"
+  },
+  [320303] = {
+    AddAttrs = T.RT_15,
+    AttrId = 320303,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_06",
+    Name = "ADDONATTR_320303_NAME"
+  },
+  [320304] = {
+    AddAttrs = T.RT_16,
+    AttrId = 320304,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_06",
+    Name = "ADDONATTR_320304_NAME"
   },
   [330101] = {
     AddAttrs = T.RT_1,
@@ -707,13 +733,13 @@ return ReadOnly("CharAddonAttr", {
     Name = "ADDONATTR_420204_NAME"
   },
   [430101] = {
-    AddAttrs = T.RT_15,
+    AddAttrs = T.RT_17,
     AttrId = 430101,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_430101_NAME"
   },
   [430102] = {
-    AddAttrs = T.RT_16,
+    AddAttrs = T.RT_18,
     AttrId = 430102,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_430102_NAME"
@@ -731,13 +757,13 @@ return ReadOnly("CharAddonAttr", {
     Name = "ADDONATTR_430104_NAME"
   },
   [510101] = {
-    AddAttrs = T.RT_15,
+    AddAttrs = T.RT_17,
     AttrId = 510101,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_510101_NAME"
   },
   [510102] = {
-    AddAttrs = T.RT_16,
+    AddAttrs = T.RT_18,
     AttrId = 510102,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Skill/T_SkillTalent_14",
     Name = "ADDONATTR_510102_NAME"

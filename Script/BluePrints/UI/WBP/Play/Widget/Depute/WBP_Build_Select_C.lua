@@ -28,8 +28,14 @@ function M:Construct()
   self.Key_Controller_Show:SetVisibility(UE4.ESlateVisibility.Collapsed)
 end
 
-function M:OnCheckStateChanged(IsChecked)
-  self.Avatar:SwitchSquadAutoPhantom(IsChecked)
+function M:OnCheckStateChanged(Obj, IsChecked)
+  if type(Obj) == "boolean" then
+    IsChecked = Obj
+  end
+  if not self.Avatar then
+    return
+  end
+  self.Avatar:SwitchSquadAutoPhantom(true == IsChecked)
 end
 
 function M:Destruct()
@@ -61,13 +67,16 @@ function M:InitSquadData(Parent, bDisablePhantom, CurrentSquad)
   self.bDisablePhantom = bDisablePhantom
   self.WS_Type:SetActiveWidgetIndex(0 == CurrentSquad and 1 or 0)
   if self.Parent.Btn_Close:GetVisibility() == ESlateVisibility.Collapsed then
-    self:PlayAnimationReverse(self.ArrowFlip, 5)
+    self:PlayAnimation(self.ArrowFlip)
+    self:SetAnimationCurrentTime(self.ArrowFlip, 0)
+    self:PauseAnimation(self.ArrowFlip)
     self.IsExpand = false
     self.Parent.Panel_List:SetVisibility(ESlateVisibility.Collapsed)
   else
     self.IsExpand = true
     self.Parent.Panel_List:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
   end
+  self.Parent.IsShow = self.IsExpand
   if not self or not self.Panel_Summon then
     return
   end

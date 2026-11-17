@@ -247,6 +247,14 @@ return ReadOnly("NpcGossipTrigger", {
     RelatedTalks = 910129,
     TriggerArea = 500
   },
+  [910130] = {
+    BubbleWaitTime = 10,
+    GossipPoint = T.RT_1,
+    NpcCombination = {83203},
+    NpcGossipId = 910130,
+    RelatedTalks = 910130,
+    TriggerArea = 500
+  },
   [920101] = {
     BubbleWaitTime = 10,
     GossipPoint = T.RT_2,
@@ -959,6 +967,30 @@ return ReadOnly("NpcGossipTrigger", {
     NpcCombination = {84103, 85102},
     NpcGossipId = 920206,
     RelatedTalks = 920206,
+    TriggerArea = 500
+  },
+  [920207] = {
+    BubbleWaitTime = 10,
+    GossipPoint = T.RT_2,
+    NpcCombination = {83203, 83102},
+    NpcGossipId = 920207,
+    RelatedTalks = 920207,
+    TriggerArea = 500
+  },
+  [920208] = {
+    BubbleWaitTime = 10,
+    GossipPoint = T.RT_2,
+    NpcCombination = {83203, 81102},
+    NpcGossipId = 920208,
+    RelatedTalks = 920208,
+    TriggerArea = 500
+  },
+  [920209] = {
+    BubbleWaitTime = 10,
+    GossipPoint = T.RT_2,
+    NpcCombination = {83203, 83202},
+    NpcGossipId = 920209,
+    RelatedTalks = 920209,
     TriggerArea = 500
   }
 })

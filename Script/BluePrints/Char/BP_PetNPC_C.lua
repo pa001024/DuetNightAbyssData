@@ -174,7 +174,7 @@ function BP_PetNPC_C:OnEMActorDestroy_Lua(DestroyReason)
   self:CommonOnEMActorDestroy(DestroyReason)
   if DestroyReason == EDestroyReason.LevelUnloadedSaveGame and not self.AfterInteractive then
     local GameMode = UGameplayStatics.GetGameMode(self)
-    if GameMode then
+    if GameMode and URuntimeCommonFunctionLibrary.IsWorldCompositionEnabled(self) then
       GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, DestroyReason)
     end
   end
@@ -185,7 +185,7 @@ end
 
 function BP_PetNPC_C:AfterCaptureChangeClientRegionData(ErrCode)
   local GameMode = UGameplayStatics.GetGameMode(self)
-  if GameMode and GameMode:IsInRegion() and (ErrCode == ErrorCode.RET_PET_CAPTURE_FAILED or ErrCode == ErrorCode.RET_SUCCESS) then
+  if GameMode and GameMode:IsInRegion() and URuntimeCommonFunctionLibrary.IsWorldCompositionEnabled(self) and (ErrCode == ErrorCode.RET_PET_CAPTURE_FAILED or ErrCode == ErrorCode.RET_SUCCESS) then
     GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, EDestroyReason.PetAfterInteractive)
     self.AfterInteractive = true
   end

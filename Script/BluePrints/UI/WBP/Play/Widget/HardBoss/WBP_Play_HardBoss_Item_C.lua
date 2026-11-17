@@ -64,14 +64,16 @@ function WBP_Play_HardBoss_Item_C:SelectCell(IsFirstTime, DoNotPlaySound)
   if not DoNotPlaySound then
     AudioManager(self):PlayUISound(self, "event:/ui/common/click_btn_large", nil, nil)
   end
-  if not ReddotManager.GetTreeNode("HardBossItem") then
-    ReddotManager.AddNode("HardBossItem")
-  end
-  local CacheDetail = ReddotManager.GetLeafNodeCacheDetail("HardBossItem")
-  if CacheDetail[self.Content.Id] then
-    CacheDetail[self.Content.Id] = nil
-    ReddotManager.DecreaseLeafNodeCount("HardBossItem")
-    self.New:SetVisibility(UE4.ESlateVisibility.Collapsed)
+  if not self.Content.IgnoreHardBossReddot then
+    if not ReddotManager.GetTreeNode("HardBossItem") then
+      ReddotManager.AddNode("HardBossItem")
+    end
+    local CacheDetail = ReddotManager.GetLeafNodeCacheDetail("HardBossItem")
+    if CacheDetail[self.Content.Id] then
+      CacheDetail[self.Content.Id] = nil
+      ReddotManager.DecreaseLeafNodeCount("HardBossItem")
+      self.New:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    end
   end
   if not self:IsAnimationPlaying(self.Click) then
     self.Content.IsSelect = true
@@ -117,6 +119,12 @@ function WBP_Play_HardBoss_Item_C:OnCellReleased()
 end
 
 function WBP_Play_HardBoss_Item_C:UpdateReddot()
+  if self.Content and self.Content.IgnoreHardBossReddot then
+    if self.New then
+      self.New:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    end
+    return
+  end
   if not ReddotManager.GetTreeNode("HardBossItem") then
     ReddotManager.AddNode("HardBossItem")
   end

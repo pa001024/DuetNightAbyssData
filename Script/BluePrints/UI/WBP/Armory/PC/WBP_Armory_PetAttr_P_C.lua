@@ -23,6 +23,7 @@ end
 function M:Init(Params)
   self.bFromOptRewardPreview = Params.bFromOptRewardPreview == true
   M.Super.Init(self, Params)
+  self:RefreshHidePetVisibility()
   self._OnAddedToFocusPath = Params.OnAddedToFocusPath
   self._OnRemovedFromFocusPath = Params.OnRemovedFromFocusPath
   self:InitNavigationRules()
@@ -35,6 +36,11 @@ function M:Init(Params)
     self.Panel_Invisible:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
   self:UpdateGamepadKeyStyle()
+end
+
+function M:RefreshHidePetVisibility()
+  local bHide = self.IsPreviewMode or self.bFromOptRewardPreview or self.Parent.IsListExpanded
+  self.CheckBox_HidePet:SetVisibility(bHide and UIConst.VisibilityOp.Collapsed or UIConst.VisibilityOp.SelfHitTestInvisible)
 end
 
 function M:UpdateButtonStyle(CurPet, Pet)

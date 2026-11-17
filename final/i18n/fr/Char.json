@@ -1646,6 +1646,14 @@
         "cd": 3,
         "实体": [
           {
+            "id": 110302,
+            "形状": {
+              "类型": "Sphere",
+              "Radius": 1000
+            },
+            "时长": 3
+          },
+          {
             "id": 110301,
             "形状": {
               "类型": "Sphere",
@@ -1797,7 +1805,7 @@
             "格式": "{}m"
           },
           {
-            "名称": "Dégâts du rayon d’énergie de [Hurlement funèbre]",
+            "名称": "Dégâts du rayon de [Hurlement funèbre]",
             "影响": "技能威力",
             "值": [
               4.28,
@@ -1822,7 +1830,7 @@
             "Boss削韧": 17
           },
           {
-            "名称": "Longueur du rayon d’énergie de [Hurlement funèbre]",
+            "名称": "Longueur du rayon de [Hurlement funèbre]",
             "影响": "技能范围",
             "值": 20,
             "格式": "{}m"
@@ -1925,8 +1933,25 @@
             "类型": "Bonus",
             "icon": "Tuosi02_Off",
             "cd": 3,
-            "行为": "执行[ChangeModel];移除增益(110302)[每1秒消耗30神智, 每1秒执行技能效果(110323), 激活技能, 召唤武器, 禁用[重击, 滑行攻击]];移除增益(110303)[攻击上限315, 移动速度+0.5, Vitesse de saut+10%];移除增益(110331)[攻击上限315, 技能速度+30%];触发被动功能[解除变身](被动效果110301·BP_Tuosi_Passive)",
+            "行为": "执行[ChangeModel];移除增益(110302)[每1秒消耗30神智, 每1秒执行技能效果(110323), 激活技能, 召唤武器, 禁用[重击, 滑行攻击]];移除增益(110303)[攻击上限315, Vitesse de déplacement+50%, Vitesse de saut+10%];移除增益(110331)[攻击上限315, 技能速度+30%, 激活技能];触发被动功能[解除变身](被动效果110301·BP_Tuosi_Passive)",
             "名称": "Duo"
+          },
+          {
+            "id": 110322,
+            "类型": "Dégâts",
+            "icon": "Tuosi01_2",
+            "实体": [
+              {
+                "id": 110302,
+                "形状": {
+                  "类型": "Sphere",
+                  "Radius": 1000
+                },
+                "时长": 3
+              }
+            ],
+            "行为": "召唤实体(110302)",
+            "名称": "Fermata"
           }
         ],
         "行为": "执行[ChangeModel];附加增益(110302)[每1秒消耗30神智, 每1秒执行技能效果(110323), 激活技能, 召唤武器, 禁用[重击, 滑行攻击]];触发被动功能[变身增益](被动效果110301·BP_Tuosi_Passive);削减战姿30;Boss削韧1"
@@ -2066,7 +2091,7 @@
         "术语解释": {
           "Fureur bestiale : Dévotion": "Pendant l’état [Fureur bestiale : Dévotion], consomme continuellement la [Fusion] au lieu de la Lucidité pour maintenir la forme bestiale.\nAugmente la Vitesse de compétence et l’ATQ proportionnellement à la Lucidité max du personnage.\nTant que cet état est actif, empêche la régénération de [Fusion] normalement obtenue en maintenant la forme bestiale."
         },
-        "行为": "被动效果(110301)(BP_Tuosi_Passive);增益(110304)[减伤25%];增益(110303)[攻击上限315, 移动速度+0.5, Vitesse de saut+10%];增益(110331)[攻击上限315, 技能速度+30%]"
+        "行为": "被动效果(110301)(BP_Tuosi_Passive);增益(110304)[减伤25%];增益(110303)[攻击上限315, Vitesse de déplacement+50%, Vitesse de saut+10%];增益(110331)[攻击上限315, 技能速度+30%, 激活技能]"
       },
       {
         "id": 110304,
@@ -5270,11 +5295,11 @@
             "类型": "Bonus",
             "icon": "Suyi02_Off",
             "cd": 2,
-            "行为": "移除增益(150401)[移动速度+0.3, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];移除增益(150424)[激活技能];执行[ExecuteClientPassiveFunction];移除增益(150402);移除增益(150421);召唤实体(150421);召唤实体(150422)",
+            "行为": "移除增益(150401)[Vitesse de déplacement+30%, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];移除增益(150424)[激活技能];执行[ExecuteClientPassiveFunction];移除增益(150402);移除增益(150421);召唤实体(150421);召唤实体(150422)",
             "名称": "Errance céleste"
           }
         ],
-        "行为": "附加增益(150401)[移动速度+0.3, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];执行[AddBullet];执行[ChargeBullet];移除增益(150410);附加增益(150410)"
+        "行为": "附加增益(150401)[Vitesse de déplacement+30%, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];执行[AddBullet];执行[ChargeBullet];移除增益(150410);附加增益(150410)"
       },
       {
         "id": 150403,
@@ -5800,7 +5825,7 @@
         "术语解释": {
           "Incandescence": "Augmente les DGT d’arme."
         },
-        "行为": "附加增益(160101)[Dégâts infligés+#1](持续12秒);获得护盾;附加增益(160104)[Taux CRIT (Arme)+54%, Dégâts infligés+#1, 驱散增益(160101)](持续12秒);造成角色攻击702.0%的伤害(技能/终结技);削减战姿150;召唤实体(160103)"
+        "行为": "附加增益(160101)[DGT d’arme infligés+#1](持续12秒);获得护盾;附加增益(160104)[Taux CRIT (Arme)+54%, DGT d’arme infligés+#1, 驱散增益(160101)](持续12秒);造成角色攻击702.0%的伤害(技能/终结技);削减战姿150;召唤实体(160103)"
       },
       {
         "id": 160103,
@@ -6045,7 +6070,7 @@
         "id": 180101,
         "名称": "« Par une belle journée »",
         "类型": "Dégâts",
-        "描述": "Inflige des Dégâts Lumino aux ennemis devant vous et réduit leur Vitesse de déplacement.\nSi la compétence est utilisée pendant [Goûter endiablé], le champ est déplacé à votre position, sa portée devient celle de [Goûter endiablé], et ses dégâts sont augmentés.",
+        "描述": "Inflige des Dégâts Lumino aux ennemis devant vous et réduit leur Vitesse de déplacement.\nSi la compétence est utilisée pendant [Goûter endiablé], le champ est déplacé à votre position, la zone d’effet de la compétence devient celle de [Goûter endiablé], et ses dégâts augmentent.",
         "icon": "Feina01",
         "字段": [
           {
@@ -6187,7 +6212,7 @@
         "id": 180102,
         "名称": "« C’est l’heure du goûter »",
         "类型": "Bonus",
-        "描述": "Crée une zone de [Goûter endiablé] devant Fina. La zone consomme continuellement de la Lucidité et se dissipe si la Lucidité atteint 0 ou si la compétence est maintenue.\nPendant [Goûter endiablé], réutiliser la compétence change l’effet actif de la zone dans l’ordre suivant : [Rossignol] → [Limier] → [Licorne] → [Papillon].\nSi la compétence est utilisée à l’extérieur de la zone, celle-ci se déplace à la position actuelle de Fina.",
+        "描述": "Déploie un champ de [Goûter endiablé] devant Fina. Le champ consomme continuellement de la Lucidité et se dissipe si la Lucidité atteint 0 ou si la compétence est maintenue.\nPendant [Goûter endiablé], réutiliser la compétence change l’effet du champ dans l’ordre suivant : [Rossignol] → [Limier] → [Licorne] → [Papillon].\nSi la compétence est réutilisée en dehors du champ, celui-ci se déplace à la position actuelle de Fina.",
         "icon": "Feina02_On",
         "cd": 2.5,
         "字段": [
@@ -6608,6 +6633,7 @@
             "tag": [
               "技能",
               "ShuimuSummonAttack",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15,
@@ -7093,6 +7119,7 @@
             ],
             "tag": [
               "技能",
+              "Summon",
               "召唤物"
             ],
             "削韧": 5
@@ -7128,6 +7155,7 @@
             ],
             "tag": [
               "技能",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15
@@ -7260,6 +7288,7 @@
             ],
             "tag": [
               "技能",
+              "Summon",
               "召唤物"
             ],
             "削韧": 120,
@@ -7444,7 +7473,8 @@
             "影响": "技能威力",
             "值": 9.52,
             "tag": [
-              "技能"
+              "技能",
+              "Summon"
             ],
             "削韧": 100
           },
@@ -8258,6 +8288,7 @@
             "tag": [
               "技能",
               "Zhangyu",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15,
@@ -8373,6 +8404,7 @@
             "tag": [
               "技能",
               "Zhangyu",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15,
@@ -8900,7 +8932,7 @@
           }
         ],
         "术语解释": {
-          "Thérapie des neuf aiguilles": "Augmente la Puissance de compétence en fonction d’un pourcentage des Dégâts de compétence de Fushu."
+          "Thérapie des neuf aiguilles": "Augmente la Puissance de compétence en fonction d’un pourcentage de la Puissance de compétence de Fushu."
         },
         "行为": "获得护盾;触发被动功能[附加技能威力增益](被动效果240101·BP_Baiheng_Passive);附加增益(240123)[攻速加成+#1](持续12秒);附加增益(240124)[攻速加成+#1, 追加伤害+2.2](持续12秒);造成角色攻击524.0%的伤害(技能/终结技);削减战姿100"
       },
@@ -10889,7 +10921,7 @@
             "类型": "Bonus",
             "icon": "Falu01_Off",
             "cd": 2,
-            "行为": "移除增益(310411)[移动速度+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];造成目标最大生命55%的火属性伤害(技能/战技);削减战姿35",
+            "行为": "移除增益(310411)[Vitesse de déplacement+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];造成目标最大生命55%的火属性伤害(技能/战技);削减战姿35",
             "名称": "Embuscade"
           },
           {
@@ -10899,7 +10931,7 @@
             "行为": "召唤实体(310411);移除实体(310411)"
           }
         ],
-        "行为": "附加增益(310411)[移动速度+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];触发被动功能[法露茜战技开启](被动效果310401·BP_Falu_Passive)"
+        "行为": "附加增益(310411)[Vitesse de déplacement+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];触发被动功能[法露茜战技开启](被动效果310401·BP_Falu_Passive)"
       },
       {
         "id": 310402,
@@ -12307,12 +12339,30 @@
     "icon": "Kajia",
     "名称": "Katya",
     "版本": "1.8",
-    "别名": "（待包装）",
+    "别名": "Roi des Bêtes de la Plèbe",
+    "出生地": "Empire Hyperboréen",
+    "势力": "Les Déchus",
+    "生日": "12-08",
+    "中文CV": "闫夜桥",
+    "日文CV": "長谷川育美",
+    "英文CV": "Holly Earl",
+    "韩文CV": "민아",
     "阵营": "Les Déchus",
     "属性": "火",
     "精通": [
-      "Espadon",
-      "Doubles pistolets"
+      "Épée-fouet",
+      "Pistolet"
+    ],
+    "额外精通": [
+      "Épée",
+      "Arme d’hast",
+      "Doubles lames",
+      "Katana"
+    ],
+    "标签": [
+      "DPS",
+      "Dégâts de compétence",
+      "Soutien"
     ],
     "特质": [
       {
@@ -12337,16 +12387,53 @@
         ]
       }
     ],
-    "基础攻击": 21,
-    "基础生命": 83,
-    "基础防御": 264,
-    "基础护盾": 83,
-    "基础神智": 160,
-    "突破": [],
+    "基础攻击": 26,
+    "基础生命": 80,
+    "基础防御": 265,
+    "基础护盾": 80,
+    "基础神智": 200,
+    "加成": {
+      "ATQ": 0.5,
+      "Tir multiple (Arme)": 0.375
+    },
+    "突破": [
+      {
+        "Pièce": 4160,
+        "Sel volatil endommagé": 10,
+        "Écaille de lézard flamboyant": 5
+      },
+      {
+        "Pièce": 8320,
+        "Réactif inflammable": 5,
+        "Flamme éternelle": 7
+      },
+      {
+        "Pièce": 13040,
+        "Réactif inflammable": 10,
+        "Flamme éternelle": 15
+      },
+      {
+        "Pièce": 27760,
+        "Réactif inflammable": 20,
+        "Chaînes embrasées": 6
+      },
+      {
+        "Pièce": 65280,
+        "Réactif inflammable": 40,
+        "Chaînes embrasées": 12
+      },
+      {
+        "Pièce": 194400,
+        "Réactif inflammable": 80,
+        "Chaînes embrasées": 25
+      }
+    ],
     "技能": [
       {
         "id": 320301,
+        "名称": "Surprise du jour !",
         "类型": "Dégâts",
+        "描述": "Lance 1 bombe vers l’avant. Elle explose après avoir rebondi une fois. Elle inflige des Dégâts Pyro aux ennemis sur sa trajectoire, ainsi qu’à chaque rebond ou lors de l’explosion.\nLorsque les [Tourelles félines] sont présentes à plus de 20 m de Katya, l’utilisation de [Surprise du jour !] les recrée à l’emplacement actuel de Katya.",
         "icon": "Kajia01",
         "实体": [
           {
@@ -12358,38 +12445,529 @@
             "时长": 4
           }
         ],
-        "行为": "召唤实体(320301)"
-      },
-      {
-        "id": 320311,
-        "类型": "Dégâts",
-        "icon": "Kajia01",
-        "实体": [
+        "字段": [
           {
-            "id": 320301,
-            "形状": {
-              "类型": "Sphere",
-              "Radius": 10
-            },
-            "时长": 4
+            "名称": "Coût en Lucidité",
+            "影响": "技能效益",
+            "值": 24,
+            "格式": "{}"
+          },
+          {
+            "名称": "Dégâts de rebond",
+            "影响": "技能威力",
+            "值": [
+              0.991,
+              1.212,
+              1.433,
+              1.654,
+              1.875,
+              2.096,
+              2.317,
+              2.538,
+              2.759,
+              2.98,
+              3.201,
+              3.422
+            ],
+            "tag": [
+              "技能",
+              "战技"
+            ],
+            "削韧": 100,
+            "Boss削韧": 5
+          },
+          {
+            "名称": "Zone d’effet du rebond",
+            "影响": "技能范围",
+            "值": 3,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Dégâts d’explosion",
+            "影响": "技能威力",
+            "值": [
+              3.974,
+              4.858,
+              5.742,
+              6.626,
+              7.51,
+              8.394,
+              9.278,
+              10.162,
+              11.046,
+              11.93,
+              12.814,
+              13.698
+            ],
+            "tag": [
+              "技能",
+              "战技"
+            ],
+            "削韧": 100,
+            "Boss削韧": 15
+          },
+          {
+            "名称": "Zone d’effet de l’explosion",
+            "影响": "技能范围",
+            "值": 6,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Dégâts de collision",
+            "影响": "技能威力",
+            "值": [
+              0.206,
+              0.252,
+              0.298,
+              0.344,
+              0.39,
+              0.436,
+              0.482,
+              0.528,
+              0.574,
+              0.62,
+              0.666,
+              0.712
+            ],
+            "tag": [
+              "技能",
+              "战技"
+            ],
+            "削韧": 5
+          }
+        ],
+        "升级": [
+          {
+            "Pièce": 1400,
+            "Sel volatil endommagé": 3,
+            "Réactif inflammable": 1
+          },
+          {
+            "Pièce": 2600,
+            "Sel volatil endommagé": 6,
+            "Réactif inflammable": 2
+          },
+          {
+            "Pièce": 3200,
+            "Sel volatil endommagé": 9,
+            "Réactif inflammable": 3,
+            "Souvenir des Lunariens": 4
+          },
+          {
+            "Pièce": 7300,
+            "Sel volatil endommagé": 15,
+            "Réactif inflammable": 5,
+            "Souvenir des Lunariens": 6
+          },
+          {
+            "Pièce": 9000,
+            "Sel volatil endommagé": 30,
+            "Réactif inflammable": 10,
+            "Souvenir des Lunariens": 8
+          },
+          {
+            "Pièce": 30000,
+            "Souvenir des Lunariens": 10,
+            "Bougie sacrée": 6,
+            "Anneau de la libération": 1
+          },
+          {
+            "Pièce": 47000,
+            "Souvenir des Lunariens": 10,
+            "Bougie sacrée": 8,
+            "Anneau de la libération": 1
+          },
+          {
+            "Pièce": 90000,
+            "Injecteur de sérum": 1,
+            "Anneau de la libération": 2,
+            "Trace du crépuscule": 1
+          },
+          {
+            "Pièce": 170000,
+            "Injecteur de sérum": 2,
+            "Anneau de la libération": 2,
+            "Trace du crépuscule": 1
           }
         ],
         "行为": "召唤实体(320301)"
       },
       {
         "id": 320302,
+        "名称": "Tourelles félines, à l’attaque !",
         "类型": "Dégâts",
-        "icon": "",
-        "行为": "触发被动功能[SaveSummonLoc](被动效果320301·BP_Kajia_Passive);召唤单位(320301)"
+        "描述": "Crée 3 petites [Tourelles félines] devant vous pour combattre à vos côtés.\nTant que les [Tourelles félines] sont présentes, elles consomment continuellement de la Lucidité et de l’[Inspiration destructrice]. Les [Tourelles félines] sont rappelées lorsque la Lucidité tombe à 0 ou si vous maintenez la touche de Compétence ultime.\nTant que l’[Inspiration destructrice] est supérieure à 0, les [Tourelles félines] bénéficient d’un bonus de dégâts.\nLes [Tourelles félines] disposent de trois modes d’attaque : [Mode tir rapide], [Mode perforant] et [Mode bombardement]. Appuyez brièvement sur la touche de Compétence ultime pour changer de mode. Chaque mode vous confère, ainsi qu’aux alliés, des bonus différents.",
+        "icon": "Kajia02_On",
+        "cd": 2,
+        "字段": [
+          {
+            "名称": "Coût en Lucidité",
+            "影响": "技能效益",
+            "值": 20,
+            "格式": "{}"
+          },
+          {
+            "名称": "Coût en Lucidité par seconde",
+            "影响": "技能效益,技能耐久",
+            "值": 20,
+            "格式": "{}"
+          },
+          {
+            "名称": "Coût d’[Inspiration destructrice] par seconde",
+            "值": 20,
+            "格式": "{}"
+          },
+          {
+            "名称": "Dégâts du [Mode tir rapide]",
+            "影响": "技能威力",
+            "值": [
+              2.057,
+              2.514,
+              2.971,
+              3.428,
+              3.885,
+              4.342,
+              4.799,
+              5.256,
+              5.713,
+              6.17,
+              6.627,
+              7.084
+            ],
+            "tag": [
+              "技能",
+              "终结技",
+              "KajiaPaotai"
+            ],
+            "削韧": 3
+          },
+          {
+            "名称": "Bonus de Vitesse de compétence en [Mode tir rapide]",
+            "值": [
+              0.206,
+              0.252,
+              0.298,
+              0.344,
+              0.39,
+              0.436,
+              0.482,
+              0.528,
+              0.574,
+              0.62,
+              0.666,
+              0.712
+            ]
+          },
+          {
+            "名称": "Dégâts du [Mode perforant]",
+            "影响": "技能威力",
+            "值": [
+              6.288,
+              7.686,
+              9.084,
+              10.482,
+              11.88,
+              13.278,
+              14.676,
+              16.074,
+              17.472,
+              18.87,
+              20.268,
+              21.666
+            ],
+            "tag": [
+              "技能",
+              "终结技",
+              "KajiaPaotai"
+            ],
+            "削韧": 100,
+            "Boss削韧": 15
+          },
+          {
+            "名称": "Bonus de Vitesse d’attaque en [Mode perforant]",
+            "值": [
+              0.348,
+              0.426,
+              0.504,
+              0.582,
+              0.66,
+              0.738,
+              0.816,
+              0.894,
+              0.972,
+              1.05,
+              1.128,
+              1.206
+            ]
+          },
+          {
+            "名称": "Dégâts du [Mode bombardement]",
+            "影响": "技能威力",
+            "值": [
+              3.818,
+              4.666,
+              5.514,
+              6.362,
+              7.21,
+              8.058,
+              8.906,
+              9.754,
+              10.602,
+              11.45,
+              12.298,
+              13.146
+            ],
+            "tag": [
+              "技能",
+              "终结技",
+              "KajiaPaotai"
+            ],
+            "削韧": 100,
+            "Boss削韧": 12
+          },
+          {
+            "名称": "Zone d’effet du [Mode bombardement]",
+            "影响": "技能范围",
+            "值": 6,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Bonus de Dégâts Pyro en [Mode bombardement]",
+            "值": [
+              0.318,
+              0.336,
+              0.354,
+              0.372,
+              0.39,
+              0.408,
+              0.426,
+              0.444,
+              0.462,
+              0.48,
+              0.498,
+              0.516
+            ]
+          },
+          {
+            "名称": "Bonus de dégâts conféré par [Inspiration destructrice]",
+            "值": [
+              0.204,
+              0.248,
+              0.292,
+              0.336,
+              0.38,
+              0.424,
+              0.468,
+              0.512,
+              0.556,
+              0.6,
+              0.644,
+              0.688
+            ]
+          }
+        ],
+        "升级": [
+          {
+            "Pièce": 1400,
+            "Sel volatil endommagé": 3,
+            "Réactif inflammable": 1
+          },
+          {
+            "Pièce": 2600,
+            "Sel volatil endommagé": 6,
+            "Réactif inflammable": 2
+          },
+          {
+            "Pièce": 3200,
+            "Sel volatil endommagé": 9,
+            "Réactif inflammable": 3,
+            "Souvenir des Lunariens": 4
+          },
+          {
+            "Pièce": 7300,
+            "Sel volatil endommagé": 15,
+            "Réactif inflammable": 5,
+            "Souvenir des Lunariens": 6
+          },
+          {
+            "Pièce": 9000,
+            "Sel volatil endommagé": 30,
+            "Réactif inflammable": 10,
+            "Souvenir des Lunariens": 8
+          },
+          {
+            "Pièce": 30000,
+            "Souvenir des Lunariens": 10,
+            "Bougie sacrée": 6,
+            "Anneau de la libération": 1
+          },
+          {
+            "Pièce": 47000,
+            "Souvenir des Lunariens": 10,
+            "Bougie sacrée": 8,
+            "Anneau de la libération": 1
+          },
+          {
+            "Pièce": 90000,
+            "Injecteur de sérum": 1,
+            "Anneau de la libération": 2,
+            "Trace du crépuscule": 1
+          },
+          {
+            "Pièce": 170000,
+            "Injecteur de sérum": 2,
+            "Anneau de la libération": 2,
+            "Trace du crépuscule": 1
+          }
+        ],
+        "术语解释": {
+          "Mode tir rapide": "Tire en continu de petits projectiles qui infligent des dégâts aux ennemis touchés. Ce mode augmente la Vitesse de compétence.",
+          "Mode perforant": "Tire 1 projectile perforant qui traverse les ennemis touchés et leur inflige des dégâts. Ce mode augmente la Vitesse d’attaque.",
+          "Mode bombardement": "Tire 1 bombe qui explose au contact d’un ennemi ou du sol et inflige des dégâts aux ennemis proches. Ce mode augmente les Dégâts Pyro."
+        },
+        "子技能": [
+          {
+            "id": 320352,
+            "类型": "",
+            "icon": "",
+            "cd": 2,
+            "名称": "Mode tir rapide"
+          },
+          {
+            "id": 320362,
+            "类型": "Dégâts",
+            "icon": "Kajia02_Off",
+            "cd": 0.5,
+            "名称": "Mode perforant"
+          }
+        ],
+        "行为": "触发被动功能[SaveSummonLoc](被动效果320301·BP_Kajia_Passive);召唤单位(320301);召唤单位(320302);附加增益(320301)[每1秒消耗20神智, 每1秒消耗20神智, 激活技能];附加增益(320351)[驱散增益(320353, 320355)]"
       },
       {
         "id": 320303,
+        "名称": "Marque palpitante !",
         "类型": "Passive",
-        "icon": "ExtraPassive",
+        "描述": "Katya peut cumuler jusqu’à 600 points d’[Inspiration destructrice]. Chaque utilisation de [Surprise du jour !] lui confère 30 points d’[Inspiration destructrice].\nLorsqu’une [Tourelle féline] inflige des dégâts à un ennemi, elle lui applique une [Marque de cendres]. Lorsqu’un ennemi portant [Marque de cendres] subit des Dégâts Pyro infligés par un allié de Katya, [Marque de cendres] se déclenche et Katya lui inflige des dégâts. Après son déclenchement, [Marque de cendres] ne peut pas être appliquée de nouveau pendant 2 s.",
+        "icon": "Kajia03",
+        "字段": [
+          {
+            "名称": "Dégâts de déclenchement de [Marque de cendres]",
+            "影响": "技能威力",
+            "值": [
+              5.029,
+              6.148,
+              7.267,
+              8.386,
+              9.505,
+              10.624,
+              11.743,
+              12.862,
+              13.981,
+              15.1,
+              16.219,
+              17.338
+            ],
+            "tag": [
+              "技能"
+            ],
+            "削韧": 20
+          }
+        ],
+        "升级": [
+          {
+            "Pièce": 1400,
+            "Sel volatil endommagé": 3,
+            "Réactif inflammable": 1
+          },
+          {
+            "Pièce": 2600,
+            "Sel volatil endommagé": 6,
+            "Réactif inflammable": 2
+          },
+          {
+            "Pièce": 3200,
+            "Sel volatil endommagé": 9,
+            "Réactif inflammable": 3,
+            "Souvenir des Lunariens": 4
+          },
+          {
+            "Pièce": 7300,
+            "Sel volatil endommagé": 15,
+            "Réactif inflammable": 5,
+            "Souvenir des Lunariens": 6
+          },
+          {
+            "Pièce": 9000,
+            "Sel volatil endommagé": 30,
+            "Réactif inflammable": 10,
+            "Souvenir des Lunariens": 8
+          },
+          {
+            "Pièce": 30000,
+            "Souvenir des Lunariens": 10,
+            "Bougie sacrée": 6,
+            "Anneau de la libération": 1
+          },
+          {
+            "Pièce": 47000,
+            "Souvenir des Lunariens": 10,
+            "Bougie sacrée": 8,
+            "Anneau de la libération": 1
+          },
+          {
+            "Pièce": 90000,
+            "Injecteur de sérum": 1,
+            "Anneau de la libération": 2,
+            "Trace du crépuscule": 1
+          },
+          {
+            "Pièce": 170000,
+            "Injecteur de sérum": 2,
+            "Anneau de la libération": 2,
+            "Trace du crépuscule": 1
+          }
+        ],
         "行为": "被动效果(320301)(BP_Kajia_Passive)"
+      },
+      {
+        "id": 320304,
+        "名称": "Ça chauffe !",
+        "类型": "Support",
+        "描述": "Lorsque les compétences de Katya infligent des dégâts, elles peuvent appliquer aux ennemis un Effet supplémentaire Pyro en fonction de la Chance de déclenchement de l’arme à distance.",
+        "icon": "ExtraPassive",
+        "字段": [
+          {
+            "名称": "Chance d’activation de l’effet",
+            "值": 1,
+            "格式": "{%}Chance de déclenchement d’arme à distance"
+          }
+        ]
+      },
+      {
+        "id": 100004,
+        "名称": "Art prodigieux",
+        "类型": "Support",
+        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente les Dégâts de compétence du personnage et des alliés.",
+        "icon": "PhantomPassive",
+        "字段": [
+          {
+            "名称": "Augmentation des Dégâts de compétence",
+            "值": 0.1
+          }
+        ],
+        "行为": "被动效果(100004)(BP_Common_PhantomPassive)"
       }
     ],
-    "碎片": 1003203
+    "溯源": [
+      "Vous commencez avec 300 points d’[Inspiration destructrice]. Lorsqu’une attaque d’arme déclenche un Effet supplémentaire élémentaire, vous obtenez 2 points d’[Inspiration destructrice].",
+      "Vos Dégâts de compétence augmentent de [Tir multiple] × 6% (bonus indépendant), jusqu’à un maximum de 30%.",
+      "[Surprise du jour !] niveau +2 ; [Marque palpitante !] niveau +1.",
+      "Lorsque [Marque de cendres] se déclenche, la cible portant [Marque de cendres] reçoit 1 cumul de [Désordre Pyro].",
+      "[Tourelles félines, à l’attaque !] niveau +2 ; [Marque palpitante !] niveau +1.",
+      "Lorsque vous avez plus de 300 points d’[Inspiration destructrice], vous obtenez 50% de Pénétration de tous les attributs."
+    ],
+    "碎片": 1003203,
+    "专武": 20105
   },
   {
     "id": 3301,
@@ -12665,7 +13243,7 @@
             "Boss削韧": 60
           },
           {
-            "名称": "Rayon de l’explosion",
+            "名称": "Portée d’explosion",
             "影响": "技能范围",
             "值": 6,
             "格式": "{}m"
@@ -13358,7 +13936,7 @@
             "名称": "Surtension"
           }
         ],
-        "行为": "附加增益(410111)[每1秒消耗20神智, 激活技能];附加增益(410123)[移动速度+0.25, 滑移速度+0.25, Vitesse de bond cyclonique+25%, Vitesse de saut+25%];造成角色攻击413.0%的伤害(技能/终结技);削减战姿90"
+        "行为": "附加增益(410111)[每1秒消耗20神智, 激活技能];附加增益(410123)[Vitesse de déplacement+25%, 滑移速度+0.25, Vitesse de bond cyclonique+25%, Vitesse de saut+25%];造成角色攻击413.0%的伤害(技能/终结技);削减战姿90"
       },
       {
         "id": 410103,
@@ -14656,18 +15234,18 @@
             "id": 410325,
             "类型": "",
             "icon": "SPLise02_Off",
-            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 替换动作, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
+            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347, 410372)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
             "名称": "Mode sniper"
           },
           {
             "id": 410326,
             "类型": "",
             "icon": "SPLise02_Off",
-            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 替换动作, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
+            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347, 410372)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
             "名称": "Concentration"
           }
         ],
-        "行为": "附加增益(410321)[激活技能, 召唤武器];附加增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];附加增益(410323)[激活技能, 替换动作, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347)]"
+        "行为": "附加增益(410321)[激活技能, 召唤武器];附加增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];附加增益(410323)[激活技能, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347, 410372)]"
       },
       {
         "id": 410303,
@@ -15082,7 +15660,7 @@
           "Nuées du dragon": "Fait apparaître des [Tonnerres impétueux] sur les cibles touchées par [Fracas étoilé] ou [Fracas astral], infligeant des DGT Électro de zone.\nMaximum : 5 cibles affectées.",
           "Fracas astral": "Consomme toutes les [Écailles inversées] et augmente les dégâts infligés par le personnage.\nSe projette ensuite au sol à grande vitesse, infligeant des Dégâts Électro de zone à l’impact.\nCette attaque est considérée comme une Attaque plongeante d’arme de mêlée.\nSous l’état [Éveil de Xuanjiao], déclenche également [Nuées du dragon]."
         },
-        "行为": "附加增益(420111)[激活技能];附加2层增益(420114);削减战姿33;Boss削韧30"
+        "行为": "附加增益(420111)[激活技能];附加增益(420114);削减战姿33;Boss削韧30"
       },
       {
         "id": 420102,
@@ -19111,10 +19689,11 @@
             "id": 540222,
             "类型": "",
             "icon": "",
+            "行为": "触发被动功能[RealOnStage](被动效果540201)",
             "名称": "齐颂之诗(待包装)"
           }
         ],
-        "行为": "移除;延迟3秒后附加增益(540221)[激活技能, 移除时执行技能效果(540228)](持续16秒);延迟0.5秒后附加增益(540201)[每1秒消耗10神智, 激活技能, 替换动作, 启用飞行, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击, 普攻]]"
+        "行为": "移除;延迟1.8秒后附加增益(540221)[激活技能, 移除时执行技能效果(540228)](持续16秒);移除增益(540201)[每1秒消耗10神智, 激活技能, 替换动作, 启用飞行, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击, 普攻]];延迟0.5秒后附加增益(540201)[每1秒消耗10神智, 激活技能, 替换动作, 启用飞行, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击, 普攻]]"
       },
       {
         "id": 540203,

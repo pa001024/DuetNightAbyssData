@@ -103,7 +103,7 @@ function TalkTaskFactory:AttachCompsToTask(TalkTask, TalkTaskData, TalkType)
     self:AttachCompToTask(TalkTask, TalkComp_HideElseCharacter)
   end
   if TalkTaskData.bDisableGameInput then
-    local SoundEffect = TalkComps.TalkComp_SoundEffect_C.New(TalkTaskData.TalkContext)
+    local SoundEffect = TalkComps.TalkComp_SoundEffect_C.New(TalkTaskData.TalkContext, TalkTask.UnitKey)
     self:AttachCompToTask(TalkTask, SoundEffect)
   end
   if TalkTaskData.bHideNpcHeadUI then

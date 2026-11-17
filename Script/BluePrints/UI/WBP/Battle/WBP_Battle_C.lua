@@ -60,6 +60,10 @@ function WBP_Battle_C:OnLoaded(...)
     self,
     self.OpenBag
   })
+  self:ListenForInputAction("OpenDNASeasonBag", EInputEvent.IE_Pressed, false, {
+    self,
+    self.OpenDNASeasonBag
+  })
   self:ListenForInputAction("OpenPlay", EInputEvent.IE_Pressed, false, {
     self,
     self.OpenPlay
@@ -250,6 +254,7 @@ end
 
 function WBP_Battle_C:CloseOpenBagListening()
   self:StopListeningForInputAction("OpenBag", EInputEvent.IE_Pressed)
+  self:StopListeningForInputAction("OpenDNASeasonBag", EInputEvent.IE_Pressed)
 end
 
 function WBP_Battle_C:CloseOpenGuideMainListening()
@@ -776,6 +781,7 @@ function WBP_Battle_C:AddTrainingRightKeyListeners()
   self:StopListeningForInputAction("OpenBattlePass", EInputEvent.IE_Pressed)
   self:StopListeningForInputAction("OpenGacha", EInputEvent.IE_Pressed)
   self:StopListeningForInputAction("OpenBag", EInputEvent.IE_Pressed)
+  self:StopListeningForInputAction("OpenDNASeasonBag", EInputEvent.IE_Pressed)
   self:StopListeningForInputAction("OpenPlay", EInputEvent.IE_Pressed)
   self.IsInTraining = true
 end
@@ -805,6 +811,10 @@ function WBP_Battle_C:RemoveTrainingRightKeyListeners()
   self:ListenForInputAction("OpenBag", EInputEvent.IE_Pressed, false, {
     self,
     self.OpenBag
+  })
+  self:ListenForInputAction("OpenDNASeasonBag", EInputEvent.IE_Pressed, false, {
+    self,
+    self.OpenDNASeasonBag
   })
   self:ListenForInputAction("OpenPlay", EInputEvent.IE_Pressed, false, {
     self,
@@ -1236,6 +1246,14 @@ function WBP_Battle_C:OpenBag()
   end
 end
 
+function WBP_Battle_C:OpenDNASeasonBag()
+  local GameState = UE4.UGameplayStatics.GetGameState(self)
+  if not (IsValid(GameState) and GameState.IsDNASeasonDungeon) or not GameState:IsDNASeasonDungeon() then
+    return
+  end
+  self:OpenSystemByAction("OpenDNASeasonBag")
+end
+
 function WBP_Battle_C:OpenPlay()
   self:OpenSystemByAction("OpenPlay")
 end
@@ -1367,6 +1385,14 @@ function WBP_Battle_C:OpenSystemByAction(ActionName, bEscMenu, ...)
   if (self:IsPlayingAnimation(self.Out) or self:IsPlayingAnimation(self.In)) and not Player.IsImmersionModel then
     return
   end
+  if "OpenDNASeasonBag" == ActionName then
+    local SeasonBagController = require("BluePrints.UI.WBP.DNASeasonBag.Controller.DNASeasonBagController")
+    local View, Reason = SeasonBagController:OpenBag({}, self)
+    if not View then
+      DebugPrint("[SeasonBag] 打开失败:", Reason)
+    end
+    return
+  end
   local SystemId
   for EnterId, SystemData in pairs(DataMgr.MainUI) do
     local SystemAction = SystemData.ActionName
@@ -1451,7 +1477,7 @@ function WBP_Battle_C:RemoveTeammateUI(Eid, TeammateBloodBarUI)
   if self:RemoveBattleTeamBloodBar(Eid) then
     return
   end
-  if not TeammateBloodBarUI then
+  if not IsValid(TeammateBloodBarUI) then
     return
   end
   TeammateBloodBarUI:BindToAnimationFinished(TeammateBloodBarUI.Out, {
@@ -1757,47 +1783,84 @@ function WBP_Battle_C:TriggerSignBoardNpc()
   self:SetSignBoardNpcIdle()
 end
 
-local NpcLogType = UE.EStoryLogType.NPC
-
 function WBP_Battle_C:SetSignBoardNpcIdle()
   local Avatar = GWorld:GetAvatar()
   if nil == Avatar then
     return
   end
-  local GameState = UE4.UGameplayStatics.GetGameState(self)
+  self.PendingSignBoardNpc = {}
   for key, value in pairs(Avatar.SignBoardNpc) do
     if value ~= CommonConst.SignBoardUnset then
       local NpcInfo = DataMgr.Npc[value]
       if NpcInfo and NpcInfo.ShowAnimationId then
-        local ShowAnimation = NpcInfo.ShowAnimationId
-        local ShowAnimationId = ShowAnimation[key]
-        GameState:GetNpcInfoAsync(value, function(Npc)
-          if not IsValid(Npc) then
-            UStoryLogUtils.PrintToFeiShu(GWorld.GameInstance, NpcLogType, "看板娘Npc加载失败", string.format("NpcId: %d 加载失败，确认下是该看板娘被删除或者其他原因", value or -1))
-            return
-          end
-          Npc:InitNpcAccessories(NpcInfo.CharId)
-          if "Sit" == ShowAnimationId and key ~= CommonConst.SignBoardThird then
-            Npc:SetSitPoseInteractive()
-          else
-            Npc:SetIdlePose(false)
-          end
-          local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
-          if IsValid(GameInstance) then
-            local Tag = GameInstance:GetGlobalGameUITag()
-            if not Tag or "" == Tag then
-              Tag = "None"
-            end
-            GameInstance:TriggerAllNpcPauseAndHide(Tag)
-          end
-        end)
+        local Npc = self:GetSignBoardNpc(value)
+        if IsValid(Npc) then
+          DebugPrint("看板娘Npc已就绪", value, key)
+          self:ApplySignBoardNpcIdle(Npc, NpcInfo, key)
+        else
+          DebugPrint("看板娘Npc未创建，等 NpcLoaded", value, key)
+          self.PendingSignBoardNpc[value] = {Key = key, NpcInfo = NpcInfo}
+        end
       end
     end
+  end
+  if nil ~= next(self.PendingSignBoardNpc) then
+    self:AddDispatcher(EventID.NpcLoaded, self, self.OnSignBoardNpcLoaded)
+  else
+    self.PendingSignBoardNpc = nil
   end
   local SignBoardController = require("BluePrints.UI.WBP.SignBoardBubble.SignBoardBubbleTalkController")
   SignBoardBubbleTalkModel.bSignBoardNpcLoadComplete = true
   if SignBoardController then
     SignBoardController:StartHomeBase()
+  end
+end
+
+function WBP_Battle_C:GetSignBoardNpc(NpcId)
+  local GameState = UE4.UGameplayStatics.GetGameState(self)
+  if not GameState then
+    return nil
+  end
+  return GameState:GetNpcInfo(NpcId)
+end
+
+function WBP_Battle_C:ApplySignBoardNpcIdle(Npc, NpcInfo, key)
+  Npc:InitNpcAccessories(NpcInfo.CharId)
+  local ShowAnimationId = NpcInfo.ShowAnimationId[key]
+  if "Sit" == ShowAnimationId and key ~= CommonConst.SignBoardThird then
+    Npc:SetSitPoseInteractive()
+  else
+    Npc:SetIdlePose(false)
+  end
+  local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
+  if IsValid(GameInstance) then
+    local Tag = GameInstance:GetGlobalGameUITag()
+    if not Tag or "" == Tag then
+      Tag = "None"
+    end
+    GameInstance:TriggerAllNpcPauseAndHide(Tag)
+  end
+end
+
+function WBP_Battle_C:OnSignBoardNpcLoaded(NpcId)
+  local Pending = self.PendingSignBoardNpc
+  if not Pending then
+    return
+  end
+  local Info = Pending[NpcId]
+  if not Info then
+    return
+  end
+  local Npc = self:GetSignBoardNpc(NpcId)
+  if not IsValid(Npc) then
+    return
+  end
+  Pending[NpcId] = nil
+  DebugPrint("看板娘Npc已就绪", NpcId, Info.Key)
+  self:ApplySignBoardNpcIdle(Npc, Info.NpcInfo, Info.Key)
+  if nil == next(Pending) then
+    self.PendingSignBoardNpc = nil
+    self:RemoveDispatcher(EventID.NpcLoaded)
   end
 end
 
@@ -3008,6 +3071,10 @@ function WBP_Battle_C:TheaterPerformGameStart(EventId, PerformList, ReStart)
 end
 
 function WBP_Battle_C:TeleportReady(IsEnd)
+  local GameStateObj = GameState(self)
+  if GameStateObj and GameStateObj.GameModeType == "Rift" then
+    return
+  end
   local TaskBar = TaskUtils:GetTaskBarWidget()
   if TaskBar then
     if IsEnd and true == IsEnd then
@@ -3897,16 +3964,6 @@ function WBP_Battle_C:GetGuildInfoWidget()
   return Child
 end
 
-function WBP_Battle_C:CreateGuildInfoWidget()
-  local BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/WBP_Guild_Construct_Hud_GuildInfo.WBP_Guild_Construct_Hud_GuildInfo'"
-  local GuildInfoWidget = UIManager(self):CreateWidget(BPPath)
-  if not GuildInfoWidget then
-    DebugPrint("WBP_Battle_C:CreateGuildInfoWidget 创建WBP_Guild_Construct_Hud_GuildInfo失败")
-    return
-  end
-  return GuildInfoWidget
-end
-
 function WBP_Battle_C:RefreshGuildLeftTopCorner()
   self.Btn_Esc:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   self.SizeBox_Map:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
@@ -3918,10 +3975,6 @@ function WBP_Battle_C:InitGuildInfo(Info)
     return
   end
   self.Pos_GuildInfo:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
-  local GuildInfoWidget = self:GetGuildInfoWidget()
-  GuildInfoWidget = GuildInfoWidget or self:CreateGuildInfoWidget()
-  self.Pos_GuildInfo:AddChild(GuildInfoWidget)
-  GuildInfoWidget:InitializeGuildInfo(Info.Name, Info.LogoInfo)
 end
 
 function WBP_Battle_C:InitGuildEntrance()
@@ -4105,6 +4158,92 @@ function WBP_Battle_C:PetRaceHideOrShowBattleUI(IsHide, HideUITable)
     end
     self.bNotReShowTaskBar = nil
   end
+end
+
+local ENABLE_COUNTDOWN_AUTO_LAYOUT = true
+local COUNTDOWN_EMPTY_GAP = 4
+local BOSS_BAR_BLOCK_HEIGHT = 21
+local STATE_ROW_HEIGHT = 28
+local COUNTDOWN_RELAYOUT_DELAY = 0.03
+
+function WBP_Battle_C:IsCountdownAutoLayoutEnabled()
+  if self.bEnableCountdownAutoLayout == nil then
+    self.bEnableCountdownAutoLayout = ENABLE_COUNTDOWN_AUTO_LAYOUT
+  end
+  return self.bEnableCountdownAutoLayout
+end
+
+function WBP_Battle_C:GetCountdownDesignY(CanvasSlot)
+  if self.CountdownDesignY == nil then
+    self.CountdownDesignY = CanvasSlot:GetPosition().Y
+  end
+  return self.CountdownDesignY
+end
+
+function WBP_Battle_C:GetBossLifebarBaseY()
+  local DefaultY = 80
+  local CanvasSlot = self.Pos_Boss_Lifebar and UE4.UWidgetLayoutLibrary.SlotAsCanvasSlot(self.Pos_Boss_Lifebar)
+  if not CanvasSlot then
+    return DefaultY
+  end
+  local Y = CanvasSlot:GetPosition().Y
+  if not Y or Y <= 0 then
+    return DefaultY
+  end
+  return Y
+end
+
+function WBP_Battle_C:RefreshAbyssCountDownPos()
+  if not self:IsCountdownAutoLayoutEnabled() then
+    return
+  end
+  local CanvasSlot = self.Pos_Abyss_CountDown and UE4.UWidgetLayoutLibrary.SlotAsCanvasSlot(self.Pos_Abyss_CountDown)
+  if not CanvasSlot then
+    return
+  end
+  local DesignY = self:GetCountdownDesignY(CanvasSlot)
+  local TargetY = DesignY
+  local Rows
+  local UIMgr = UIManager(self)
+  local BossBloodUI = UIMgr and UIMgr:GetUIObj("BossBlood")
+  if BossBloodUI and BossBloodUI.GetHudStateRowCount then
+    Rows = BossBloodUI:GetHudStateRowCount()
+    if Rows < 0 then
+      return
+    end
+    TargetY = self:GetBossLifebarBaseY() + BOSS_BAR_BLOCK_HEIGHT + COUNTDOWN_EMPTY_GAP + Rows * STATE_ROW_HEIGHT
+  end
+  local Pos = CanvasSlot:GetPosition()
+  if math.abs(Pos.Y - TargetY) < 0.5 then
+    return
+  end
+  DebugPrint("WBP_Battle_C:RefreshAbyssCountDownPos", Pos.Y, "->", TargetY, "Rows:", Rows)
+  CanvasSlot:SetPosition(FVector2D(Pos.X, TargetY))
+end
+
+function WBP_Battle_C:RequestAbyssCountDownRelayout()
+  if not self:IsCountdownAutoLayoutEnabled() then
+    return
+  end
+  if self:IsExistTimer("AbyssCountDownRelayout") then
+    self:RemoveTimer("AbyssCountDownRelayout")
+  end
+  self:AddTimer(COUNTDOWN_RELAYOUT_DELAY, function()
+    self:RefreshAbyssCountDownPos()
+  end, false, 0, "AbyssCountDownRelayout")
+end
+
+function WBP_Battle_C:ResetAbyssCountDownPos()
+  local CanvasSlot = self.Pos_Abyss_CountDown and UE4.UWidgetLayoutLibrary.SlotAsCanvasSlot(self.Pos_Abyss_CountDown)
+  if not CanvasSlot then
+    return
+  end
+  local Pos = CanvasSlot:GetPosition()
+  local DesignY = self:GetCountdownDesignY(CanvasSlot)
+  if math.abs(Pos.Y - DesignY) < 0.5 then
+    return
+  end
+  CanvasSlot:SetPosition(FVector2D(Pos.X, DesignY))
 end
 
 AssembleComponents(WBP_Battle_C)

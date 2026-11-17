@@ -5476,7 +5476,7 @@ return ReadOnly("TeleportPoint", {
   [1805] = {
     Id = 1805,
     IsDefault = 1,
-    MechanismPos = {-10719, -497},
+    MechanismPos = {-12139, -444},
     MechanismStateId = 901002,
     StaticId = 292910036,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_108101_1",
@@ -5486,7 +5486,7 @@ return ReadOnly("TeleportPoint", {
   },
   [1806] = {
     Id = 1806,
-    MechanismPos = {-2739, -587},
+    MechanismPos = {-908, -3949},
     MechanismStateId = 901002,
     StaticId = 292910037,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_108101_2",
@@ -5496,7 +5496,7 @@ return ReadOnly("TeleportPoint", {
   },
   [1807] = {
     Id = 1807,
-    MechanismPos = {12136, 512},
+    MechanismPos = {12136, 513},
     MechanismStateId = 901002,
     StaticId = 292910038,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_108101_3",
@@ -5506,7 +5506,7 @@ return ReadOnly("TeleportPoint", {
   },
   [1808] = {
     Id = 1808,
-    MechanismPos = {18154, -5460},
+    MechanismPos = {12551, -5129},
     MechanismStateId = 901002,
     StaticId = 292910039,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_108101_4",
@@ -5516,7 +5516,7 @@ return ReadOnly("TeleportPoint", {
   },
   [1809] = {
     Id = 1809,
-    MechanismPos = {13750, -11427},
+    MechanismPos = {13213, -11449},
     MechanismStateId = 901002,
     StaticId = 292910040,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_108101_5",

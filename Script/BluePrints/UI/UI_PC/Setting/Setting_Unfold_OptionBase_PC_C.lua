@@ -28,6 +28,9 @@ function S:Init(Parent, CacheName, CacheInfo)
   rawset(self, "CacheInfo", CacheInfo)
   rawset(self, "IsListOpen", false)
   rawset(self, "HasBeenForbidden", false)
+  self.Button_Area:SetIsEnabled(true)
+  self.Bg_Set.Button_Base:SetIsEnabled(true)
+  self:SetRenderOpacity(1.0)
   rawset(self, "UnFoldTextList", CacheInfo.UnFoldText)
   rawset(self, "DefaultValue", CacheInfo.DefaultValue)
   rawset(self, "SubListOffset", 15)
@@ -68,6 +71,19 @@ function S:SetHoverVisibility()
   else
     self.Bg_Set.Bg_Hover:SetVisibility(UE4.ESlateVisibility.Collapsed)
     self.Bg_Set.Bg_Outline:SetVisibility(UE4.ESlateVisibility.Collapsed)
+  end
+end
+
+function S:RefreshForbiddenState(bForbidden)
+  if self.HasBeenForbidden == bForbidden then
+    return
+  end
+  self.HasBeenForbidden = bForbidden
+  self.Button_Area:SetIsEnabled(not bForbidden)
+  self.Bg_Set.Button_Base:SetIsEnabled(not bForbidden)
+  self:SetRenderOpacity(bForbidden and 0.5 or 1.0)
+  if bForbidden and self.IsListOpen then
+    self:OnClickLeftMouseButton()
   end
 end
 
@@ -130,6 +146,9 @@ function S:SetOldOptionId(List, NowSet, IsTable)
 end
 
 function S:OnClickSubOptionList()
+  if self.HasBeenForbidden then
+    return
+  end
   if self:IsAnimationPlaying(self.Openlist) then
     return
   end
@@ -196,6 +215,9 @@ end
 
 function S:CheckUnFoldItemIsValid(Index)
   if self.CacheName == "UpscalingMethod" then
+    if not SettingUtils.IsSuperResolutionManagerReady() then
+      return 1 == Index
+    end
     if UIUtils.IsMobileInput() then
       if string.find(self.UnFoldTextList[Index], "MFSR") then
         return USRMBlueprintLibrary.IsSRTypeAvailable(ESuperResolutionType.MobileFSR)
@@ -216,20 +238,8 @@ function S:CheckUnFoldItemIsValid(Index)
 end
 
 function S:RefreshOptionOnClick(SelectOptionId)
-  if self.CacheName == "AntiAliasing" then
-    local BlockAASwitch = false
-    if URuntimeCommonFunctionLibrary.IsDLSSSupported() and UDLSSLibrary and 0 ~= UDLSSLibrary.GetDLSSMode() then
-      BlockAASwitch = true
-    end
-    if USRMBlueprintLibrary and USRMBlueprintLibrary.GetActiveSRTypeAndQualityMode then
-      local ActiveSRType = USRMBlueprintLibrary.GetActiveSRTypeAndQualityMode()
-      if ActiveSRType == ESuperResolutionType.XeSS then
-        BlockAASwitch = true
-      end
-    end
-    if BlockAASwitch then
-      return
-    end
+  if self.CacheName == "AntiAliasing" and SettingUtils.IsSuperResolutionActive() then
+    return
   end
   local IsNeedSave = false
   if self.NowOptionId ~= SelectOptionId then
@@ -245,6 +255,9 @@ function S:RefreshOptionOnClick(SelectOptionId)
 end
 
 function S:OnClickChangeSubOption(SelectOptionId)
+  if self.IsAntiAliasingQualityLocked and self:IsAntiAliasingQualityLocked() then
+    return
+  end
   local Res = self:CheckOnClickChangeSubOption(SelectOptionId)
   if not Res then
     return
@@ -301,8 +314,13 @@ function S:RestoreDefaultOptionSet()
 end
 
 function S:SaveOptionSetting()
+  if SettingUtils.IsMobileGraphicsPlatform(self) and (self.CacheName == "UpscalingMethod" or self.CacheName == "QualityMode") then
+    self["Save" .. self.CacheName .. "OptionSetting"](self)
+    self.OldOptionId = self.NowOptionId
+    return
+  end
   if self["Save" .. self.CacheName .. "OptionSetting"] then
-    if self.EMCacheName == "GameUserSettings" or self.EMCacheName == "ConsoleVariable" or self.EMCacheName == "AntiAliasing" or self.EMCacheName == "ContentPerformance" or self.CacheName == "MobileResolution" or self.CacheName == "WaterQuality" or self.CacheName == "PlantEnhance" or self.CacheName == "UpscalingMethod" or self.CacheName == "QualityMode" then
+    if self.EMCacheName == "GameUserSettings" or self.EMCacheName == "ConsoleVariable" or self.EMCacheName == "AntiAliasing" or self.EMCacheName == "ContentPerformance" or self.CacheName == "MobileResolution" or self.CacheName == "WaterQuality" or self.CacheName == "PlantEnhance" or self.CacheName == "Rendering" or self.CacheName == "UpscalingMethod" or self.CacheName == "QualityMode" then
       SettingUtils.EnterCustomTier()
       if self.Parent.OverallPreset then
         self.Parent.OverallPreset:RefreshOverallPreset()
@@ -496,8 +514,8 @@ function S:SaveOverallPresetOptionSetting(IsRestore)
   else
     SettingUtils.SaveEMCache(self.EMCacheName, self.EMCacheKey, self.OptionCache)
     SettingUtils.SetPlatformPerformanceLevel(self.OptionCache, true)
-    SettingUtils.InitAntiAliasingCache(self.OptionCache)
     SettingUtils.InitMobileResolution(self.OptionCache)
+    SettingUtils.InitAntiAliasingCache(self.OptionCache)
     if not IsRestore then
       self.Parent:OnTabSelected(self.Parent.CurrentWidget, true)
     end
@@ -519,15 +537,9 @@ function S:RefreshOverallPreset()
 end
 
 function S:SetContentPerformanceOldOptionId()
-  self.ContentPerformanceList = {
-    [1] = 0,
-    [2] = 1,
-    [3] = 2,
-    [4] = 3,
-    [5] = 4
-  }
+  self.ContentPerformanceList = SettingUtils.ContentPerformanceList
   local CacheIndex = EMCache:Get(self.CacheName)
-  if self.IsOverallPerformanceCustom and nil ~= CacheIndex then
+  if self.IsOverallPerformanceCustom and self.ContentPerformanceList[CacheIndex] ~= nil then
     self.OldOptionId = CacheIndex
   else
     local NowContentPerformance = GWorld.GameInstance:GetGameplayScalabilityLevel()
@@ -541,7 +553,9 @@ end
 
 function S:SaveContentPerformanceOptionSetting()
   self.OptionCache = self.ContentPerformanceList[self.NowOptionId]
-  SettingUtils.SaveEMCache(self.EMCacheName, self.EMCacheKey, self.OptionCache)
+  if self.OptionCache == nil then
+    return
+  end
   SettingUtils.SaveEMCache(self.CacheName, nil, self.NowOptionId)
   GWorld.GameInstance.SetGameplayScalabilityLevel(self.OptionCache)
 end
@@ -682,11 +696,13 @@ function S:SetAntiAliasingOldOptionId()
   end
   local NowAntiAliasing = URuntimeCommonFunctionLibrary.GetAntiAliasingMethodType()
   self.OldOptionId = self:SetOldOptionId(self.AntiAliasingList, NowAntiAliasing)
+  self:RefreshForbiddenState(SettingUtils.IsSuperResolutionActive() == true)
   EventManager:RemoveEvent(EventID.OnSwitchUpscalingMethod, self)
   EventManager:AddEvent(EventID.OnSwitchUpscalingMethod, self, self.UpdateOptionOnSwitchUpscalingMethod)
 end
 
 function S:UpdateOptionOnSwitchUpscalingMethod(OptionId)
+  self:RefreshForbiddenState(1 ~= OptionId)
   if 1 == OptionId then
     return
   elseif 2 == self.NowOptionId then
@@ -1020,6 +1036,45 @@ function S:RestoreOldGamepadPresetInLocal()
   self:SaveGamepadPreset()
 end
 
+function S:SetKeyboardPresetOldOptionId()
+  self.OldOptionId = self.Parent.KeyboardPlanIndex or 1
+  self.Parent.KeyboardPresetOption = self
+end
+
+function S:CheckKeyboardPresetOptionSetting(SelectOptionId)
+  if SelectOptionId == self.NowOptionId or not self.Parent:HasUnsavedKeyEdits() then
+    return true
+  end
+  self:OnClickSubOptionList()
+  
+  local function SwitchPlan()
+    self:ShowKeyboardPreset(SelectOptionId)
+    self:SaveOptionSetting()
+  end
+  
+  local Params = {}
+  Params.LeftCallbackObj = self
+  Params.LeftCallbackFunction = SwitchPlan
+  Params.RightCallbackObj = self
+  
+  function Params.RightCallbackFunction()
+    self.Parent:SaveAllSetting()
+    SwitchPlan()
+  end
+  
+  UIManager(self):ShowCommonPopupUI(100010, Params, self.Parent)
+  return false
+end
+
+function S:SaveKeyboardPresetOptionSetting()
+  self.Parent:PreviewKeyboardPlan(self.NowOptionId)
+end
+
+function S:ShowKeyboardPreset(PlanIndex)
+  self.NowOptionId = PlanIndex
+  self.Text_Current:SetText(GText(self.UnFoldTextList[PlanIndex]))
+end
+
 function S:SetFpsOldOptionId()
   self.FpsList = {
     [1] = 30,
@@ -1066,7 +1121,7 @@ function S:Gamepad_SetHovered(bIsHovered)
 end
 
 function S:OnMainBtnClicked()
-  if UIUtils.IsGamepadInput() then
+  if UIUtils.IsGamepadInput() and not self.HasBeenForbidden then
     self:OnClickSubOptionList()
   end
 end
@@ -1450,6 +1505,15 @@ function S:RayReboot()
 end
 
 function S:SetUpscalingMethodOldOptionId()
+  if not SettingUtils.IsSuperResolutionManagerReady() then
+    self.OptionId2SuperResolutionType = {
+      [1] = 0
+    }
+    self.UpscalingMethod = 0
+    self.OldOptionId = 1
+    self.OptionContent:SetVisibility(UE4.ESlateVisibility.Collapsed)
+    return
+  end
   if CommonUtils.GetDeviceTypeByPlatformName(self) == "Mobile" then
     self.OptionId2SuperResolutionType = {
       ESuperResolutionType.MinValue,
@@ -1464,17 +1528,28 @@ function S:SetUpscalingMethodOldOptionId()
       ESuperResolutionType.XeSS
     }
   end
-  local OptionId = SettingUtils.GetEMCache(self.CacheName, self.EMCacheKey, tonumber(self.DefaultValue))
-  local ScreenPercentage = UE4.UKismetSystemLibrary.GetConsoleVariableFloatValue("r.ScreenPercentage")
-  if 100 ~= ScreenPercentage and CommonUtils.GetDeviceTypeByPlatformName(self) ~= "Mobile" then
-    OptionId = 1
+  local ScreenPercentage = 100
+  if SettingUtils.IsMobileGraphicsPlatform(self) then
+    local OptionId, UpscalingMethod = SettingUtils.GetMobileUpscalingSettings()
+    self.UpscalingMethod, self.OldOptionId = UpscalingMethod, OptionId
+  else
+    local OptionId = SettingUtils.GetEMCache(self.CacheName, self.EMCacheKey, tonumber(self.DefaultValue))
+    ScreenPercentage = UE4.UKismetSystemLibrary.GetConsoleVariableFloatValue("r.ScreenPercentage")
+    if 100 ~= ScreenPercentage and CommonUtils.GetDeviceTypeByPlatformName(self) ~= "Mobile" then
+      OptionId = 1
+    end
+    local UpscalingMethod = self:GetUpscalingMethodByOptionId(OptionId)
+    self.UpscalingMethod, self.OldOptionId = self:GetCanSetOptionId(UpscalingMethod, OptionId)
   end
-  local UpscalingMethod = self:GetUpscalingMethodByOptionId(OptionId)
-  self.UpscalingMethod, self.OldOptionId = self:GetCanSetOptionId(UpscalingMethod, OptionId)
+  self:RefreshForbiddenState(100 ~= ScreenPercentage and CommonUtils.GetDeviceTypeByPlatformName(self) ~= "Mobile")
   EventManager:RemoveEvent(EventID.OnSwitchAntiAliasing, self)
   EventManager:AddEvent(EventID.OnSwitchAntiAliasing, self, self.UpdateOptionOnSwitchAntiAliasing)
   EventManager:RemoveEvent(EventID.OnSwitchRendering, self)
   EventManager:AddEvent(EventID.OnSwitchRendering, self, self.UpdateOptionOnOnSwitchRendering)
+  if SettingUtils.IsMobileGraphicsPlatform(self) then
+    self:RefreshMobileUpscalingOption(false)
+    return
+  end
   local NowAntiAliasing = URuntimeCommonFunctionLibrary.GetAntiAliasingMethodType()
   if 2 ~= NowAntiAliasing then
     self.OptionContent:SetVisibility(UE4.ESlateVisibility.Collapsed)
@@ -1483,7 +1558,48 @@ function S:SetUpscalingMethodOldOptionId()
   end
 end
 
+function S:RefreshMobileUpscalingOption(bRefreshSuboptions)
+  if self.CacheName ~= "UpscalingMethod" or not SettingUtils.IsMobileGraphicsPlatform(self) then
+    return
+  end
+  local OptionContent = self.OptionContent
+  if not OptionContent then
+    return
+  end
+  if OptionContent.GetActiveOptionWidget and ("UpscalingMethod" ~= OptionContent.Cache or OptionContent:GetActiveOptionWidget() ~= self) then
+    return
+  end
+  local OptionId, UpscalingMethod = SettingUtils.GetMobileUpscalingSettings()
+  self.UpscalingMethod = UpscalingMethod
+  self.OldOptionId, self.NowOptionId = OptionId, OptionId
+  self.Text_Current:SetText(GText(self.UnFoldTextList[OptionId]))
+  local bVisible = SettingUtils.IsMobileTAAEnabled()
+  if not bVisible then
+    self:OnClickLeftMouseButton()
+    if OptionContent.MobileUpscalingPreviousVisibility == nil then
+      OptionContent.MobileUpscalingPreviousVisibility = OptionContent:GetVisibility()
+    end
+    OptionContent:SetVisibility(UE4.ESlateVisibility.Collapsed)
+  else
+    local Visibility = OptionContent.MobileUpscalingPreviousVisibility or UE4.ESlateVisibility.Visible
+    OptionContent.MobileUpscalingPreviousVisibility = nil
+    OptionContent:SetVisibility(Visibility)
+  end
+  if false ~= bRefreshSuboptions and self.VB_Suboption then
+    for Index = 0, self.VB_Suboption:GetChildrenCount() - 1 do
+      local Child = self.VB_Suboption:GetChildAt(Index)
+      if Child.CacheName == "QualityMode" then
+        Child:RefreshSubOptionList(OptionId)
+      end
+    end
+  end
+end
+
 function S:UpdateOptionOnSwitchAntiAliasing(AntiAliasingType)
+  if SettingUtils.IsMobileGraphicsPlatform(self) then
+    self:RefreshMobileUpscalingOption()
+    return
+  end
   if 2 == AntiAliasingType then
     self.OptionContent:SetVisibility(UE4.ESlateVisibility.Visible)
     return
@@ -1495,14 +1611,33 @@ function S:UpdateOptionOnSwitchAntiAliasing(AntiAliasingType)
 end
 
 function S:UpdateOptionOnOnSwitchRendering(RenderingOptionId)
-  if 2 ~= RenderingOptionId and 1 ~= self.NowOptionId then
-    self.RefreshByEvent = true
-    self:RestoreDefaultOptionSet()
-    self.RefreshByEvent = false
+  if 2 ~= RenderingOptionId then
+    if SettingUtils.IsSuperResolutionActive() then
+      SettingUtils.DisableSuperResolution("RenderingChanged")
+    end
+    self:RefreshForbiddenState(true)
+    if 1 ~= self.NowOptionId then
+      self.RefreshByEvent = true
+      self.NowOptionId = 1
+      self.OldOptionId = 1
+      self.UpscalingMethod = ESuperResolutionType and ESuperResolutionType.Default or 0
+      self.Text_Current:SetText(GText(self.UnFoldTextList[self.NowOptionId]))
+      if self.RefreshSubOptionList then
+        self:RefreshSubOptionList()
+      end
+      self.RefreshByEvent = false
+    end
+  else
+    self:RefreshForbiddenState(false)
   end
 end
 
 function S:RestoreDefaultUpscalingMethod()
+  if SettingUtils.IsMobileGraphicsPlatform(self) then
+    SettingUtils.ResetMobileUpscalingSettings(self)
+    self:RefreshMobileUpscalingOption(false)
+    return
+  end
   local NowAntiAliasing = URuntimeCommonFunctionLibrary.GetAntiAliasingMethodType()
   if 2 ~= NowAntiAliasing and 1 ~= self.NowOptionId then
     self:RefreshOptionOnClick(1)
@@ -1511,11 +1646,35 @@ function S:RestoreDefaultUpscalingMethod()
   end
 end
 
+function S:SaveMobileGraphicsOption()
+  local bChanged = SettingUtils.SaveMobileGraphicsOption(self, self.CacheName, self.NowOptionId)
+  if bChanged and self.Parent.OverallPreset then
+    self.Parent.OverallPreset:RefreshOverallPreset()
+  end
+  return bChanged
+end
+
 function S:SaveUpscalingMethodOptionSetting()
+  if not SettingUtils.IsSuperResolutionManagerReady() then
+    return
+  end
+  if SettingUtils.IsMobileGraphicsPlatform(self) then
+    local bChanged = self:SaveMobileGraphicsOption()
+    self:RefreshMobileUpscalingOption(false)
+    if bChanged then
+      EventManager:FireEvent(EventID.OnSwitchUpscalingMethod, self.NowOptionId)
+    end
+    return
+  end
   local UpscalingMethod = self:GetUpscalingMethodByOptionId(self.NowOptionId)
   self.UpscalingMethod, self.NowOptionId = self:GetCanSetOptionId(UpscalingMethod, self.NowOptionId)
+  if 1 == self.NowOptionId then
+    SettingUtils.DisableSuperResolution("SaveUpscalingMethod:Off")
+  else
+    SettingUtils.ResetRenderingForSuperResolution("SaveUpscalingMethod:Enable")
+  end
   SettingUtils.SaveEMCache(self.CacheName, self.EMCacheKey, self.NowOptionId)
-  SettingUtils.SaveEMCache("UpscalingMethodValue", nil, UpscalingMethod)
+  SettingUtils.SaveEMCache("UpscalingMethodValue", nil, self.UpscalingMethod)
   if not self.RefreshByEvent then
     EventManager:FireEvent(EventID.OnSwitchUpscalingMethod, self.NowOptionId)
   end
@@ -1609,29 +1768,35 @@ function S:SetRenderingOldOptionId()
     110,
     120
   }
-  local SRTypeAndQualityMode = USRMBlueprintLibrary.GetActiveSRTypeAndQualityMode()
-  if 0 == SRTypeAndQualityMode.SRType then
+  if not SettingUtils.IsSuperResolutionActive() then
     self.OldOptionId = SettingUtils.GetEMCache(self.CacheName, self.EMCacheKey, tonumber(self.DefaultValue))
+    self:RefreshForbiddenState(false)
   else
+    SettingUtils.ResetRenderingForSuperResolution("SetRenderingOldOptionId:ActiveSR")
     self.OldOptionId = 2
+    self:RefreshForbiddenState(true)
   end
   EventManager:RemoveEvent(EventID.OnSwitchUpscalingMethod, self)
   EventManager:AddEvent(EventID.OnSwitchUpscalingMethod, self, self.UpdateRenderingOptionSetting)
 end
 
 function S:RestoreDefaultRendering()
-  local SRTypeAndQualityMode = USRMBlueprintLibrary.GetActiveSRTypeAndQualityMode()
-  if 0 ~= SRTypeAndQualityMode.SRType and 2 ~= self.NowOptionId then
-    self:RefreshOptionOnClick(2)
-  else
-    self:SaveRenderingOptionSetting()
+  if self.HasBeenForbidden then
+    return
   end
+  self:SaveRenderingOptionSetting()
 end
 
 function S:SaveRenderingOptionSetting()
   local RenderingValue = self.RenderingOptionList[self.NowOptionId]
   if not RenderingValue then
     return
+  end
+  if self.HasBeenForbidden then
+    return
+  end
+  if 100 ~= RenderingValue then
+    SettingUtils.DisableSuperResolution("SaveRenderingOption:" .. tostring(RenderingValue))
   end
   UKismetSystemLibrary.ExecuteConsoleCommand(self, "r.ScreenPercentage " .. RenderingValue)
   SettingUtils.SaveEMCache(self.CacheName, self.EMCacheKey, self.NowOptionId)
@@ -1642,10 +1807,14 @@ function S:SaveRenderingOptionSetting()
 end
 
 function S:UpdateRenderingOptionSetting(OptionId)
-  if 1 ~= OptionId and 2 ~= self.NowOptionId then
-    self.RefreshByEvent = true
-    self:RefreshOptionOnClick(2)
-    self.RefreshByEvent = false
+  if 1 ~= OptionId then
+    SettingUtils.ResetRenderingForSuperResolution("UpscalingMethodChanged")
+    self.NowOptionId = 2
+    self.OldOptionId = 2
+    self.Text_Current:SetText(GText(self.UnFoldTextList[self.NowOptionId]))
+    self:RefreshForbiddenState(true)
+  else
+    self:RefreshForbiddenState(false)
   end
 end
 

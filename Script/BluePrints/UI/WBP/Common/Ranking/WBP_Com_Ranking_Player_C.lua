@@ -103,7 +103,7 @@ function M:OnListItemObjectSet(Content)
   self.MenuOpenCallback = Content.MenuOpenCallback
   self.NameColumnWidget = nil
   if self.WS_Type then
-    self.WS_Type:SetActiveWidgetIndex(0)
+    self.WS_Type:SetActiveWidgetIndex(Content.Empty and 1 or 0)
   end
   self:InitColumns(Content.Columns)
   if Content.Empty then
@@ -138,7 +138,7 @@ function M:InitColumns(Columns)
   local bCanReuse = ChildCount == #Columns
   if bCanReuse then
     for Index, Column in ipairs(Columns) do
-      local Child = self.HBox_Info:GetChildAt(Index - 1)
+      local Child = self:GetColumnWidget(Index)
       if not Child or Child._RankingColumnType ~= Column.Type then
         bCanReuse = false
         break
@@ -159,14 +159,27 @@ function M:InitColumns(Columns)
         end
       end
     end
+    self:HideFirstColumnLine()
     return
   end
   self.NameColumnWidget = nil
   for Index, Column in ipairs(Columns) do
-    local Child = self.HBox_Info:GetChildAt(Index - 1)
+    local Child = self:GetColumnWidget(Index)
     if Child then
       self:ApplyColumnInit(Child, Column)
     end
+  end
+  self:HideFirstColumnLine()
+end
+
+function M:GetColumnWidget(Index)
+  return self.HBox_Info:GetChildAt(Index - 1)
+end
+
+function M:HideFirstColumnLine()
+  local FirstColumn = self:GetColumnWidget(1)
+  if FirstColumn and FirstColumn.Line then
+    FirstColumn.Line:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
 end
 
@@ -181,12 +194,28 @@ function M:ApplyColumnInit(ColumnWidget, Column)
         self:ForwardHeadMenuOpenChanged(bOpen)
       end
       
-      function Column.OnHeadClicked()
-        self:OnButtonClicked()
+      if self:IsMyselfBar() then
+        Column.OnHeadClicked = nil
+      else
+        function Column.OnHeadClicked()
+          self:OnButtonClicked()
+        end
       end
       
       function Column.OpenHeadMenuDeferred()
         self:OpenHeadMenu()
+      end
+    end
+  elseif Column.Type == "PlayerTeam" then
+    if self.Content and self.Content.Empty then
+      Column.OnCheckClicked = nil
+    else
+      function Column.OnCheckClicked()
+        local Panel = not self.ParentWidget and self.Content and self.Content.ParentWidget
+        
+        if Panel and Panel.OnPlayerTeamCheckClicked then
+          Panel:OnPlayerTeamCheckClicked(self.Content)
+        end
       end
     end
   end
@@ -204,6 +233,9 @@ function M:OpenHeadMenu()
     return false
   end
   local Panel = self.ParentWidget
+  if Panel and Panel.CancelRankingTransientInput then
+    Panel:CancelRankingTransientInput()
+  end
   if Panel and Panel.CloseOpenedRankHeadMenus then
     Panel:CloseOpenedRankHeadMenus(self)
   end

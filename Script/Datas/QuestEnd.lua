@@ -10,5 +10,24 @@ return ReadOnly("QuestEnd", {
     EndType = 0,
     RedoQuestId = 13010103
   },
-  [13010102] = {EndId = 13010102, EndType = 1}
+  [13010102] = {
+    EndId = 13010102,
+    EndType = 0,
+    RedoQuestId = 13010115
+  },
+  [13010103] = {
+    EndId = 13010103,
+    EndType = 0,
+    RedoQuestId = 13010119
+  },
+  [13010104] = {
+    EndId = 13010104,
+    EndType = 0,
+    RedoQuestId = 13010132
+  },
+  [13010105] = {
+    EndId = 13010105,
+    EndType = 1,
+    RedoQuestId = 13010132
+  }
 })

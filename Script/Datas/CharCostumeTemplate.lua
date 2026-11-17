@@ -12,6 +12,7 @@ return ReadOnly("CharCostumeTemplate", {
   [210201] = {CharCostumeId = 210201, SkinId = 210201},
   [240101] = {CharCostumeId = 240101, SkinId = 240101},
   [310401] = {CharCostumeId = 310401, SkinId = 310401},
+  [320301] = {CharCostumeId = 320301, SkinId = 320301},
   [410201] = {CharCostumeId = 410201, SkinId = 410201},
   [410301] = {CharCostumeId = 410301, SkinId = 410301},
   [510101] = {CharCostumeId = 510101, SkinId = 510101},

@@ -340,7 +340,7 @@ function M:UpdateTabs(Tabs)
   end
   if self.ShowSquadBuildBtn then
     self.Entrance_Build:SetVisibility(ESlateVisibility.Visibility)
-    self.Entrance_Build:InitUI()
+    self.Entrance_Build:InitUI(true)
   end
 end
 

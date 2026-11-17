@@ -138538,6 +138538,4500 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
     ContentTC = "沒關係，只要他平安就好……我相信我們一定還有機會再見面的！",
     GUID = "1E37C34A"
   },
+  ["1E3DB300"] = {
+    Content = "“极光号”列车劫案发生前144小时，在神弃者同盟潜伏于暗处的獠牙露出之前——",
+    GUID = "1E3DB300"
+  },
+  ["1E3DB32A"] = {
+    Content = "地下锻铁厂，杰克的牌局上，场内的气氛已至高点。",
+    ContentEN = "Deep in the Ironworks, the crowd around one of Jack's card tables is in a frenzy.",
+    ContentFR = "Aux Installations de forge, autour de la table de jeu de Monsieur Jack, l’ambiance était à son comble.",
+    ContentJP = "地下鍛鉄工場。ジャックゲームの卓は、最高潮の盛り上がりを見せていた。",
+    ContentKR = "지하 제철소. 잭의 도박판은 한창 달아오르고 있었다.",
+    ContentTC = "地下鍛鐵廠，傑克的牌局上，場內的氣氛已至高點。",
+    GUID = "1E3DB32A"
+  },
+  ["1E3DC368"] = {
+    Content = "加注啊，卡诺师傅，这把牌不错！",
+    ContentEN = "Raise, Carnot! You've got a good hand!",
+    ContentFR = "Relancez, maître Carnot ! Vous avez une sacrée bonne main !",
+    ContentJP = "賭け金を上げろよ、カルノー親方！その手ならいけるって！",
+    ContentKR = "더 걸어 봐, 카르노 씨! 이번엔 해볼 만하잖아!",
+    ContentTC = "加注啊，卡諾師傅，這把牌不錯！",
+    GUID = "1E3DC368"
+  },
+  ["1E3DC392"] = {
+    Content = "铁砧上可敲不出金币，就算你把那修理锤抡生风了，能抡出三俩个铜板吗？这可是顺风翻盘的大好机会！",
+    ContentEN = "You're not getting rich at an anvil! Swing that hammer all you want — what's it gonna get you? A few coppers? Come on, this is your shot!",
+    ContentFR = "Ce n’est pas sur une enclume que tu vas forger des pièces ! Tu peux bien agiter ton marteau de réparation jusqu’à t’en arracher le bras, ça ne fera pas tomber trois sous ! Là, t’as une occasion en or de renverser la partie !",
+    ContentJP = "金床を叩いたって金貨は出てこねえぞ。修理用のハンマーをどれだけ振り回しても、せいぜい銅貨が2、3枚だ！ここで一気に取り返せ！",
+    ContentKR = "수리 일만 해선 돈 못 벌어. 아무리 죽어라 일해 봐야 몇 푼이나 벌겠어? 지금이 제대로 인생 역전할 기회라고!",
+    ContentTC = "鐵砧上可敲不出金幣，就算你把那修理錘掄生風了，能掄出三倆個銅板嗎？這可是順風翻盤的大好機會！",
+    GUID = "1E3DC392"
+  },
+  ["1E3DC3BC"] = {
+    Content = "就是啊，现在不赶快抓住机会，下半生还得继续当牛做马！",
+    ContentEN = "That's right! Pass this up and you'll spend the rest of your life working like a dog!",
+    ContentFR = "Exactement ! Si tu ne saisis pas ta chance maintenant, tu passeras le restant de tes jours à trimer comme une bête !",
+    ContentJP = "そうだそうだ！ここで勝負に出なきゃ、死ぬまでこき使われるだけだぞ！",
+    ContentKR = "맞는 말이야! 이 기회를 놓치면 평생 또 죽어라 일만 해야 한다니까!",
+    ContentTC = "就是啊，現在不趕快抓住機會，下半生還得繼續當牛做馬！",
+    GUID = "1E3DC3BC"
+  },
+  ["1E3DC3E6"] = {
+    Content = "能安静点吗……你们这样，让我没法集中精神思考……",
+    ContentEN = "Could you keep it down...? I can't think with all this noise...",
+    ContentFR = "Vous pourriez vous taire un peu... ? Avec tout ce bruit, je n’arrive pas à réfléchir...",
+    ContentJP = "す、少し静かにしてくれないか……そんなに騒がれたら、考えられないよ……",
+    ContentKR = "조금 조용히 해 주시면 안 될까요... 옆에서 자꾸 그러시니까 집중이 안 돼요...",
+    ContentTC = "能安靜點嗎……你們這樣，讓我沒法集中精神思考……",
+    GUID = "1E3DC3E6"
+  },
+  ["1E3DC410"] = {
+    Content = "急死我了，还在等什么啊，这可是一张J和一张K，绝佳的赢面，赶紧把你的筹码全推上前！",
+    ContentEN = "Come on, what are you waiting for? A jack and a king! That's a great hand! Go all in!",
+    ContentFR = "Tu vas me rendre dingue ! Qu’est-ce que t’attends encore ? Un valet et un roi, t’as toutes les chances de gagner ! Allez, pousse tous tes jetons !",
+    ContentJP = "じれったいな！何を待ってるんだよ！JとKだぞ、勝ち目は十分だ！さっさとチップを全部突っ込め！",
+    ContentKR = "답답해 죽겠네! 뭘 우물쭈물대는 거야! J에 K면 확실하다니까. 그냥 있는 칩 싹 다 걸면 된다고!",
+    ContentTC = "急死我了，還在等什麼啊，這可是一張J和一張K，絕佳的贏面，趕緊把你的籌碼全推上前！",
+    GUID = "1E3DC410"
+  },
+  ["1E3DC43A"] = {
+    Content = "……",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "……",
+    ContentKR = "......",
+    ContentTC = "……",
+    GUID = "1E3DC43A"
+  },
+  ["1E3DC464"] = {
+    Content = "我、我不跟了……",
+    ContentEN = "I... I fold...",
+    ContentFR = "J-Je me couche...",
+    ContentJP = "お、降りるよ……",
+    ContentKR = "저, 전 이번 판 포기할게요...",
+    ContentTC = "我、我不跟了……",
+    GUID = "1E3DC464"
+  },
+  ["1E3DC48E"] = {
+    Content = "嘘————",
+    ContentEN = "Boooo!",
+    ContentFR = "Bouh——",
+    ContentJP = "ええーっ！",
+    ContentKR = "에라이——",
+    ContentTC = "噓————",
+    GUID = "1E3DC48E"
+  },
+  ["1E3DC4B8"] = {
+    Content = "打了一晚上牌，铜板没出几个，怕这怕那的，搁这儿浪费你爷爷时间呢！缺钱还不敢赌，那就别来我们的牌局啊！",
+    ContentEN = "You've been here all night and barely put down a few coppers! What, scared to bet? Quit wasting our time. Grow a spine and put some money down — or give up your seat!",
+    ContentFR = "Ça fait toute la nuit qu’on joue et t’as presque rien misé ! T’as peur de tout, tu nous fais perdre notre temps ! Si t’as besoin d’argent mais pas les tripes pour parier, viens pas jouer avec nous !",
+    ContentJP = "一晩中付き合ってやったのに、出した銅貨は雀の涙。びくびくして、俺たちの時間を無駄にしやがって！金が欲しいくせに賭ける度胸もねえなら、最初から混ざるんじゃねえ！",
+    ContentKR = "밤새 푼돈 가지고 도박해 놓고는, 겁만 내다가 시간만 잡아먹고 뭐 하는 짓이야! 돈도 없고 겁도 많으면 애초에 우리 판엔 끼지 말든가!",
+    ContentTC = "打了一晚上牌，銅板沒出幾個，怕這怕那的，擱這兒浪費你爺爺時間呢！缺錢還不敢賭，那就別來我們的牌局啊！",
+    GUID = "1E3DC4B8"
+  },
+  ["1E3DC4E2"] = {
+    Content = "锻铁厂的工人连这点血性都没有，活该怂一辈子。没劲，散了散了。",
+    ContentEN = "And you call yourself an ironworker? No guts. You'll never get anywhere. What a joke. Come on, let's go.",
+    ContentFR = "Même les ouvriers des Installations de forge n’ont pas plus de cran que ça ? Pas étonnant que tu restes un trouillard toute ta vie. Allez, ça suffit, on se tire.",
+    ContentJP = "鍛鉄工場の工員が、こんなに腑抜け揃いとはな。死ぬまで腰抜けでいろ。つまらねえ、解散だ！",
+    ContentKR = "제철소에서 일하는 놈이 그 정도 배짱도 없어? 그러니 평생 그 모양 그 꼴이지. 김 팍 샜네. 어휴, 다들 가자고.",
+    ContentTC = "鍛鐵廠的工人連這點血性都沒有，活該慫一輩子。沒勁，散了散了。",
+    GUID = "1E3DC4E2"
+  },
+  ["1E3DC50C"] = {
+    Content = "好无聊的做局手法，也就是这些冰湖城的乡巴佬还会上当受骗。唉，都把我看困了～",
+    ContentEN = "What a tired old scam. Only the mugs around here would fall for it. Ahh... I'm getting sleepy just watching.",
+    ContentFR = "Quelle arnaque grossière... Il n’y a vraiment que ces péquenauds de Givrelac pour tomber dans le panneau. Pff... rien que de regarder, ça me donne envie de dormir~",
+    ContentJP = "雑なイカサマね。こんなのに引っかかるのは、アイスレイク城の田舎者くらいよ。はあ、見ていたら眠くなってきちゃった～",
+    ContentKR = "뻔한 수법이네. 저런 사기에 넘어가는 건 아이스레이크 시티의 촌뜨기들뿐이겠지. 하암, 따분해서 하품까지 나올 정도야.",
+    ContentTC = "好無聊的做局手法，也就是這些冰湖城的鄉巴佬還會上當受騙。唉，都把我看困了～",
+    GUID = "1E3DC50C"
+  },
+  ["1E3DC536"] = {
+    Content = "喏，目标就是这个人，卡诺，在地下锻铁厂干了二十年的老师傅。",
+    ContentEN = "There. That's our man — Carnot. Twenty years at the Ironworks.",
+    ContentFR = "Là. Notre cible, c’est lui : Carnot. Un ouvrier chevronné qui travaille aux Installations de forge depuis vingt ans.",
+    ContentJP = "ほら、あいつが標的のカルノーだ。地下鍛鉄工場で20年働いている熟練工だよ。",
+    ContentKR = "자, 목표는 저 녀석이야. 카르노라고, 지하 제철소에서 20년째 일하고 있는 베테랑 기술자지.",
+    ContentTC = "喏，目標就是這個人，卡諾，在地下鍛鐵廠幹了二十年的老師傅。",
+    GUID = "1E3DC536"
+  },
+  ["1E3DC560"] = {
+    Content = "根据先前探子打探到的消息，他是个老实人，最近急需一大笔钱，适合发展成我们的合作对象。",
+    ContentEN = "Our people looked into him. He's simple, straightforward, and desperate for money. He could be useful to us.",
+    ContentFR = "D’après ce que nos éclaireurs ont appris, c’est un homme honnête qui a besoin de toute urgence d’une grosse somme d’argent. Il ferait un bon collaborateur.",
+    ContentJP = "先に探らせたところ、根は真面目で、最近まとまった金が必要らしい。こちらへ引き込むにはうってつけだ。",
+    ContentKR = "사람을 좀 시켜서 알아 봤는데, 원래는 착실한 인간인데 얼마 전부터 목돈이 필요하다더라고. 우리 협력자로 삼기 딱 좋아.",
+    ContentTC = "根據先前探子打探到的訊息，他是個老實人，最近急需一大筆錢，適合發展成我們的合作對象。",
+    GUID = "1E3DC560"
+  },
+  ["1E3DC58A"] = {
+    Content = "不过也有些小缺点，工人们都说他人有点迂腐，做事不知道变通。你怎么看？",
+    ContentEN = "One small snag, though. The other workers say he's pretty set in his ways and not exactly adaptable. What do you think?",
+    ContentFR = "Il a quand même quelques défauts. Les ouvriers disent qu’il est plutôt rigide et incapable de s’adapter. T’en penses quoi ?",
+    ContentJP = "ただし欠点もある。工員たちによれば、少々頭が固くて融通が利かないそうだ。どう見る？",
+    ContentKR = "인부들이 말로는 좀 고리타분하고 융통성이 없단 것만 빼면 괜찮다는데, 네 생각은 어때?",
+    ContentTC = "不過也有些小缺點，工人們都說他人有點迂腐，做事不知道變通。你怎麼看？",
+    GUID = "1E3DC58A"
+  },
+  ["1E3DC5B4"] = {
+    Content = "呵呵，典型的老好人，没什么胆量。这种人我见得多了。",
+    ContentEN = "Heh. A spineless little doormat. I've met plenty like him.",
+    ContentFR = "Héhé... Le brave type par excellence, sans le moindre cran. J’en ai vu des tas comme lui.",
+    ContentJP = "ふふ、典型的なお人好しね。おまけに度胸もない。ああいう人なら、いくらでも見てきたわ。",
+    ContentKR = "후후, 배짱도 없으면서 착하기만 한 인간이네. 저런 인간들은 숱하게 봐 왔지만.",
+    ContentTC = "呵呵，典型的老好人，沒什麼膽量。這種人我見得多了。",
+    GUID = "1E3DC5B4"
+  },
+  ["1E3DC5DE"] = {
+    Content = "他们呀，只会跪在那些索拉老爷脚下摇着尾巴，从老爷的手指缝里讨一点面包屑吃，被踹了都闷着嘴巴听不到半句汪声，成不了大事。",
+    ContentEN = "They kneel at their Solarian masters' feet, wagging their tails just for a few crumbs. Kick them and they won't even whimper — pathetic things that'll never amount to anything.",
+    ContentFR = "Tout ce qu’ils savent faire, c’est ramper aux pieds de leurs maîtres Solariens en remuant la queue, dans l’espoir de récupérer quelques miettes tombées de leur table. Même quand on leur donne un coup de pied, ils encaissent sans laisser échapper le moindre jappement. Avec ça, ils n’accompliront jamais rien de grand.",
+    ContentJP = "ああいう連中はね、ソラのお偉方の足元で尻尾を振って、指の隙間から落ちるパンくずを待つだけ。蹴られたって、キャンとも言えない。大きなことなんてできやしないわ。",
+    ContentKR = "저런 부류들은 솔라 귀족들이 떨어뜨리는 빵 부스러기나 받아 먹겠다고, 발밑에 납작 엎드려 꼬리나 흔들거리지. 걷어 차여도 낑 소리 하나 못 내는 족속들이, 무슨 큰일을 하겠어.",
+    ContentTC = "他們呀，只會跪在那些索拉老爺腳下搖著尾巴，從老爺的手指縫裡討一點麵包屑吃，被踹了都悶著嘴巴聽不到半句汪聲，成不了大事。",
+    GUID = "1E3DC5DE"
+  },
+  ["1E3DC608"] = {
+    Content = "那也没办法。这百花车站能出入管理区的高级技工没几个，穷得揭不开锅的更是只有他一个。",
+    ContentEN = "We don't have much choice. Only a handful of senior technicians can get into the restricted area at Bloomfield Station, and he's the only one desperate enough for cash.",
+    ContentFR = "On n’a pas vraiment le choix. À la Gare des Cent-Fleurs, il n’y a pas beaucoup de techniciens qualifiés autorisés à entrer et sortir de la zone sous contrôle. Et parmi eux, c’est le seul qui soit dans la dèche à ce point.",
+    ContentJP = "仕方ないだろ。フラワー駅の管理区画に出入りできる上級技師はごくわずかだ。そのうえ、明日の食事にも困るほど貧しいのはあいつだけだ。",
+    ContentKR = "그래도 어쩔 수 없잖아. 이 블룸필드역에서 관리 구역을 드나들 수 있는 고급 기술자는 몇 없고, 그중에 끼니 걱정할 만큼 가난한 건 저 녀석뿐이라고.",
+    ContentTC = "那也沒辦法。這百花車站能出入管理區的高級技工沒幾個，窮得揭不開鍋的更是只有他一個。",
+    GUID = "1E3DC608"
+  },
+  ["1E3DC632"] = {
+    Content = "别挑三拣四了，我的姑奶奶，任务时间有限，我们还有别的事情要打探呢。",
+    ContentEN = "Come on, Your Highness. We can't afford to be picky. We're on the clock, and we've still got plenty of intel to gather.",
+    ContentFR = "Arrête de faire la difficile. On n’a pas beaucoup de temps pour cette mission et il nous reste encore d’autres renseignements à obtenir.",
+    ContentJP = "選り好みしている場合か。時間は限られている。ほかにも探ることがあるんだぞ。",
+    ContentKR = "상전도 이런 상전이 없네. 타박 좀 그만해. 시간도 빠듯한데, 아직 알아볼 게 많잖아.",
+    ContentTC = "別挑三揀四了，我的姑奶奶，任務時間有限，我們還有別的事情要打探呢。",
+    GUID = "1E3DC632"
+  },
+  ["1E3DC65C"] = {
+    Content = "别误会，我好像没说不行吧？",
+    ContentEN = "Don't get me wrong. I didn't say no, did I?",
+    ContentFR = "Ne va pas te faire des idées. Je n’ai jamais dit qu’il ne ferait pas l’affaire, si ?",
+    ContentJP = "勘違いしないで。私、駄目だなんて言ったかしら？",
+    ContentKR = "오해하지 마. 내가 언제 다른 사람 구하랬어?",
+    ContentTC = "別誤會，我好像沒說不行吧？",
+    GUID = "1E3DC65C"
+  },
+  ["1E3DC686"] = {
+    Content = "我呀，最喜欢和这些“好人”打交道了～",
+    ContentEN = "Oh, I do love pushovers.",
+    ContentFR = "Moi, j’adore traiter avec ce genre de « braves gens »~",
+    ContentJP = "私ね、こういう「善人」と付き合うのが大好きなの～",
+    ContentKR = "난 말이지, 저런 '착한 사람' 상대하는 게 제일 좋아.",
+    ContentTC = "我呀，最喜歡和這些「好人」打交道了～",
+    GUID = "1E3DC686"
+  },
+  ["1E3DC6B0"] = {
+    Content = "虽然他们软弱的膝盖总是一次次地跪下，给我们的同胞带来苦难。但另一方面，只要掌握住了这些好人的软肋，他们又能成为最亲切、最不会背叛你的帮手。",
+    ContentEN = "They spend their whole lives grovelling to the Solarians, and the rest of us pay for it. But figure out where to push, and they'll bend over backwards to help you. Best of all, they'll never turn on you.",
+    ContentFR = "Leurs genoux trop mous finissent toujours par plier, encore et encore, et ce sont nos frères qui en paient le prix. Mais d’un autre côté... une fois qu’on tient le point faible de ces braves gens, ils deviennent les alliés les plus dociles et les moins susceptibles de vous trahir.",
+    ContentJP = "ああいう人は、何度でも膝をついて、そのたびに私たちの同胞を苦しめる。でも裏を返せば、弱みさえ握ってしまえば、これほど扱いやすくて、裏切る心配のない協力者もいないのよ。",
+    ContentKR = "뭐, 툭하면 무릎부터 꿇어서 우리 동포들을 고생시키는 인간들이긴 해도, 약점만 잡아두면 얘기가 달라져. 누구보다 고분고분하고, 배신도 안 하는 일꾼이 되어 주거든.",
+    ContentTC = "雖然他們軟弱的膝蓋總是一次次地跪下，給我們的同胞帶來苦難。但另一方面，只要掌握住了這些好人的軟肋，他們又能成為最親切、最不會背叛你的幫手。",
+    GUID = "1E3DC6B0"
+  },
+  ["1E3DC6DA"] = {
+    Content = "只要我们花点时间，打探出他的软肋是什么～",
+    ContentEN = "We just need to take a little time to find his weak spot...",
+    ContentFR = "Il suffit donc de prendre un peu de temps pour découvrir où se trouve son point faible~",
+    ContentJP = "だから少し時間をかけて、彼の弱みを探り出しましょう～",
+    ContentKR = "조금만 시간을 들여서, 약점이 뭔지 캐내면 돼.",
+    ContentTC = "只要我們花點時間，打探出他的軟肋是什麼～",
+    GUID = "1E3DC6DA"
+  },
+  ["1E3DC704"] = {
+    Content = "……差不多得了吧，你确定我们要在这种单手就能摁死的小角色身上浪费时间吗？",
+    ContentEN = "...You're overthinking it. Are we really going to waste this much time on some nobody we could crush with one hand?",
+    ContentFR = "... Tu vas pas un peu loin ? Tu veux vraiment qu’on perde notre temps sur un minable qu’on pourrait écraser d’une seule main ?",
+    ContentJP = "……もういいだろ。片手でひねり潰せるような小物に、そこまで時間をかける必要があるのか？",
+    ContentKR = "...적당히 좀 해. 저런 파리 목숨이나 다름없는 인간한테 굳이 시간을 들여야겠어?",
+    ContentTC = "……差不多得了吧，你確定我們要在這種單手就能摁死的小角色身上浪費時間嗎？",
+    GUID = "1E3DC704"
+  },
+  ["1E3DC72E"] = {
+    Content = "哈洛吉，出来之前，我好像交代过不要贸然行事吧？不要让我说第二遍。",
+    ContentEN = "Halogi. I told you before we left: no rash moves. Don't make me say it again.",
+    ContentFR = "Halogi. Avant de venir ici, il me semble t’avoir dit de ne rien faire d’irréfléchi, non ? Ne m’oblige pas à le répéter.",
+    ContentJP = "ハロギ。勝手な真似はするなと言ったはずよ。二度も言わせないで。",
+    ContentKR = "하로기, 이번 일 시작하기 전에 내가 앞뒤 안 재고 일 벌이지 말라고 했지? 두 번 말하게 하지 마.",
+    ContentTC = "哈洛吉，出來之前，我好像交代過不要貿然行事吧？不要讓我說第二遍。",
+    GUID = "1E3DC72E"
+  },
+  ["1E3DC758"] = {
+    Content = "需要我提醒你吗？前几天大摇大摆潜入车站惊动帝国的狗官员，害得我们只能乔装打扮挤在这阴沟里的罪魁祸首，可是你的手下。",
+    ContentEN = "Need I remind you? Your men waltzed into the station a few days ago and put those Imperial lackeys on alert. That's why we're stuck in disguise, skulking around in some filthy back corner.",
+    ContentFR = "Besoin que je te rafraîchisse la mémoire ? Ceux qui ont infiltré la gare sans la moindre discrétion il y a quelques jours, alerté les chiens de l’Empire et nous ont forcés à nous déguiser pour nous entasser dans ce trou à rats... c’étaient tes hommes.",
+    ContentJP = "思い出させてあげましょうか？数日前、堂々と駅へ忍び込んで帝国の犬どもを警戒させ、私たちが変装してこんな掃き溜めに潜る羽目になったのは――あなたの部下のせいよ。",
+    ContentKR = "기억력이 나쁜 건가? 우리가 이런 시궁창에 처박혀 있는 건, 며칠 전 네 부하가 버젓이 역에 잠입했다가 제국 관료 놈들한테 제대로 걸렸기 때문인데.",
+    ContentTC = "需要我提醒你嗎？前幾天大搖大擺潛入車站驚動帝國的狗官員，害得我們只能喬裝打扮擠在這陰溝裡的罪魁禍首，可是你的手下。",
+    GUID = "1E3DC758"
+  },
+  ["1E3DC782"] = {
+    Content = "前些日子还有个蠢货，贸然跑去和连底细都摸不清楚的炼金院改造体合作，结果被对方反过来下套，害得同盟在科赛托斯省的布局元气大伤———好巧哦！怎么也是你的手下。",
+    ContentEN = "And not long ago, some idiot cut a deal with an augmented subject from the Alchemy Academy without even knowing who they were dealing with. Walked straight into a trap and left our operations in Cocytus in tatters. And wouldn't you know it? Another one of your men.",
+    ContentFR = "Et il n’y a pas si longtemps, un autre imbécile est allé proposer une coopération à un sujet modifié par l’Académie d’Alchimie sans même savoir à qui il avait affaire. Résultat : il s’est fait piéger à son tour et a porté un coup terrible à tout le dispositif des Déchus dans la Région de Cocytus— Quelle coïncidence ! Lui aussi était sous tes ordres.",
+    ContentJP = "この前も、素性すらつかめていない錬金院の改造体と勝手に手を組み、逆に罠にはめられた馬鹿がいたわね。おかげでコキュートス領の計画は大打撃――あら偶然。そいつもあなたの部下だったわ。",
+    ContentKR = "얼마 전에는 또 어떤 멍청이가 정체도 모르는 연금원의 개조체랑 덜컥 손잡았다가 역으로 당해서, 우리가 코퀴투스 성에서 준비해 온 계획에 큰 타격을 입었었지. 그런데 어머나...! 그 녀석도 네 부하였네?",
+    ContentTC = "前些日子還有個蠢貨，貿然跑去和連底細都摸不清楚的煉金院改造體合作，結果被對方反過來下套，害得同盟在科賽托斯省的布局元氣大傷———好巧哦！怎麼也是你的手下。",
+    GUID = "1E3DC782"
+  },
+  ["1E3DC7AC"] = {
+    Content = "长长记性吧，伙计。这次的事再搞砸，你怕是要没职可降了！",
+    ContentEN = "Learn from it. Botch this one and they'll run out of ranks to demote you to!",
+    ContentFR = "Tâche de retenir la leçon, mon cher. Si tu rates encore cette opération, il ne te restera bientôt même plus de grade à perdre !",
+    ContentJP = "いい加減、学びなさい。今度も失敗したら、もう降格させられる役職すら残らないわよ！",
+    ContentKR = "배우는 게 좀 있어야지, 파트너. 이번 일까지 망쳐 버리면, 동맹에서 네 지위가 아주 바닥을 길 테니까!",
+    ContentTC = "長長記性吧，夥計。這次的事再搞砸，你怕是要沒職可降了！",
+    GUID = "1E3DC7AC"
+  },
+  ["1E3DC7D6"] = {
+    Content = "南方那边捷报连连，结果到北方来，堂堂一位“信使”和一名“渡鸦”连件炸火车站的小事都做不好。上头会怎么想？",
+    ContentEN = "Down south, it's one victory after another. Meanwhile, up here, a Messenger and a Raven can't even blow up a train station. What are the higher-ups supposed to think?",
+    ContentFR = "Le Sud enchaîne les victoires, et pendant ce temps, ici, dans le Nord, un « Messager » et un « Corvin » ne sont même pas fichus de faire sauter une gare. À ton avis, qu’est-ce que les supérieurs vont en penser ?",
+    ContentJP = "南では勝報が続いているのに、北ではご立派な「伝令」と「レイブン」が、駅ひとつ爆破できない。上はどう思うでしょうね？",
+    ContentKR = "남쪽에선 줄줄이 승전보가 들려오는데, 북쪽에선 한 가닥 한다는 '연락책'이랑 '레이븐'이 기차역 폭파 하나 제대로 못 하고 있으니, 윗선에서 뭐라고 생각하겠어?",
+    ContentTC = "南方那邊捷報連連，結果到北方來，堂堂一位「信使」和一名「渡鴉」連件炸火車站的小事都做不好。上頭會怎麼想？",
+    GUID = "1E3DC7D6"
+  },
+  ["1E3DC800"] = {
+    Content = "啊，真是令人烦躁！帝国那些无能狂吠的官员，还有那些秃鹫一样挥之不去的守卫，迟早有一天，我要把他们通通杀光！",
+    ContentEN = "Argh, I've had enough! Those useless Imperial lackeys and the station guards, always sniffing around... One day, I'll kill every last one of them!",
+    ContentFR = "Ah, ça me rend dingue ! Ces incapables de fonctionnaires impériaux qui ne savent qu’aboyer, et ces gardes qui nous collent aux basques comme des vautours... Un jour, je les massacrerai tous jusqu’au dernier !",
+    ContentJP = "ああ、忌々しい！無能なくせに吠える帝国の役人も、ハゲタカのようにつきまとう衛兵も、いつか必ず皆殺しにしてやる！",
+    ContentKR = "아, 짜증 나 죽겠네! 무능한 주제에 큰소리만 치는 제국 관료 놈들도, 지겹게 따라붙는 경비병 놈들도 언젠간 모조리 죽여버리겠어!",
+    ContentTC = "啊，真是令人煩躁！帝國那些無能狂吠的官員，還有那些禿鷲一樣揮之不去的守衛，遲早有一天，我要把他們通通殺光！",
+    GUID = "1E3DC800"
+  },
+  ["1E3DC82A"] = {
+    Content = "收收你那疯狗性子。走吧，我们现在还需要更多情报。",
+    ContentEN = "Stop acting like a rabid dog. We've still got more intel to gather.",
+    ContentFR = "Calme un peu tes instincts de chien enragé. Viens. Il nous faut encore davantage de renseignements.",
+    ContentJP = "その狂犬じみた気性を抑えなさい。行くわよ。まだ情報が足りないもの。",
+    ContentKR = "그 버럭하는 성질 좀 죽여. 자, 가자. 지금은 정보가 더 필요해.",
+    ContentTC = "收收你那瘋狗性子。走吧，我們現在還需要更多情報。",
+    GUID = "1E3DC82A"
+  },
+  ["1E3DD3D0"] = {
+    Content = "开始调查，对吧？所以计划是什么？",
+    ContentEN = "All right. What's the plan?",
+    ContentFR = "On commence l’enquête, c’est ça ? Alors, c’est quoi le plan ?",
+    ContentJP = "調査を始めるんだろう？それで、どんな手はずだ？",
+    ContentKR = "이제 조사 시작하는 거지? 그래서 계획은?",
+    ContentTC = "開始調查，對吧？所以計劃是什麼？",
+    GUID = "1E3DD3D0"
+  },
+  ["1E3DD3FA"] = {
+    Content = "跟着我来就对了～",
+    ContentEN = "Just follow my lead.",
+    ContentFR = "Contente-toi de me suivre~",
+    ContentJP = "黙ってついてくればいいの～",
+    ContentKR = "나만 따라와.",
+    ContentTC = "跟著我來就對了～",
+    GUID = "1E3DD3FA"
+  },
+  ["1E3DD424"] = {
+    Content = "喂，等等，你在往哪个方向走！",
+    ContentEN = "Hey, wait! Where do you think you're going?",
+    ContentFR = "Hé, attends ! Mais où est-ce que tu vas ?!",
+    ContentJP = "おい、待て！どこへ行くつもりだ！",
+    ContentKR = "어이, 잠깐만, 대체 어디로 가는 거야!",
+    ContentTC = "喂，等等，你在往哪個方向走！",
+    GUID = "1E3DD424"
+  },
+  ["1E3DE438"] = {
+    Content = "这位先生，您的安全检查通过了，请拿好随身行李。感谢您的配合。",
+    ContentEN = "You're clear, sir. Please collect your belongings. Thank you for your cooperation.",
+    ContentFR = "Monsieur, votre contrôle de sécurité est terminé. N’oubliez pas vos bagages. Merci de votre coopération.",
+    ContentJP = "お客様、安全検査は終了いたしました。お手回り品をお忘れなく。ご協力ありがとうございます。",
+    ContentKR = "보안 검색은 모두 끝났습니다. 이제 소지품 챙겨서 들어가셔도 됩니다. 협조해 주셔서 감사합니다.",
+    ContentTC = "這位先生，您的安全檢查通過了，請拿好隨身行李。感謝您的配合。",
+    GUID = "1E3DE438"
+  },
+  ["1E3DE462"] = {
+    Content = "祝您度过愉快的旅途时光。",
+    ContentEN = "Have a pleasant journey.",
+    ContentFR = "Nous vous souhaitons un agréable voyage.",
+    ContentJP = "どうぞ、よい旅を。",
+    ContentKR = "즐거운 여행 되시길 바랍니다.",
+    ContentTC = "祝您度過愉快的旅途時光。",
+    GUID = "1E3DE462"
+  },
+  ["1E3DE48C"] = {
+    Content = "后面的旅客，麻烦排好队，发车时间临近的旅客可以排在左边的快速队伍，不用心急。",
+    ContentEN = "Passengers, please form an orderly queue. If your train is leaving soon, please use the express lane on the left. No need to rush — we'll make sure you get through in time.",
+    ContentFR = "Les voyageurs suivants, veuillez rester dans la file. Ceux dont le départ est imminent peuvent emprunter la file rapide sur la gauche. Inutile de vous presser.",
+    ContentJP = "後ろのお客様は列を詰めてください。発車時刻が迫っている方は、左側の優先列へどうぞ。慌てなくても大丈夫です。",
+    ContentKR = "여러분, 차례대로 줄을 서 주십시오. 출발 시간이 임박한 분들은 왼쪽 빠른 입장 줄을 이용하시면 늦지 않게 탑승하실 수 있으니, 서두르지 않으셔도 됩니다.",
+    ContentTC = "後面的旅客，麻煩排好隊，發車時間臨近的旅客可以排在左邊的快速隊伍，不用心急。",
+    GUID = "1E3DE48C"
+  },
+  ["1E3DE4B6"] = {
+    Content = "配合安全检查是每一个帝国公民应尽的义务，请安心。百花车站会保障你们按时、安稳地踏上旅途。",
+    ContentEN = "All Imperial citizens are required to cooperate with security checks. These measures are in place for everyone's safety.",
+    ContentFR = "Se soumettre au contrôle de sécurité est le devoir de tout citoyen de l’Empire. Soyez tranquilles : la Gare des Cent-Fleurs veillera à ce que vous puissiez entreprendre votre voyage à l’heure et en toute sécurité.",
+    ContentJP = "安全検査への協力は、帝国市民の務めです。どうぞご安心ください。フラワー駅は、皆様が定刻どおり安全にご出発できるよう努めております。",
+    ContentKR = "여러분의 안전한 정시 출발은 이 블룸필드역이 책임지겠으니, 부디 안심하시고 제국 시민의 의무인 보안 검색에 협조해 주십시오.",
+    ContentTC = "配合安全檢查是每一個帝國公民應盡的義務，請安心。百花車站會保障你們按時、安穩地踏上旅途。",
+    GUID = "1E3DE4B6"
+  },
+  ["1E3DE4E0"] = {
+    Content = "你疯了吗？我们真就这样明目张胆走进站厅吗？",
+    ContentEN = "Are you out of your mind? We're just going to stroll into the station in plain sight?",
+    ContentFR = "T’es devenue folle ?! On va vraiment entrer dans le hall de la gare comme ça, au vu et au su de tout le monde ?",
+    ContentJP = "正気か？こんなに堂々と駅構内へ入るつもりなのか？",
+    ContentKR = "정신 나갔어? 이렇게 대놓고 대합실에 들어가겠다고?",
+    ContentTC = "你瘋了嗎？我們真就這樣明目張胆走進站廳嗎？",
+    GUID = "1E3DE4E0"
+  },
+  ["1E3DE50A"] = {
+    Content = "你自己亲口说的“不要贸然行事”……原来只是双标吗？！",
+    ContentEN = "\"No rash moves.\" Your own words... Or does that only apply to me?",
+    ContentFR = "C’est toi qui m’as dit de « ne rien faire d’irréfléchi »... Ah, donc c’est deux poids, deux mesures ?!",
+    ContentJP = "「勝手な真似をするな」と言ったのはお前だろう……自分だけは別ってことか！？",
+    ContentKR = "\"앞뒤 안 재고 일 벌이지 말라\"더니... 지금 뭐 하는 짓인데?!",
+    ContentTC = "你自己親口說的「不要貿然行事」……原來只是雙標嗎？！",
+    GUID = "1E3DE50A"
+  },
+  ["1E3DE534"] = {
+    Content = "闭上你的嘴巴，跟着我走。",
+    ContentEN = "Shut up and follow me.",
+    ContentFR = "Ferme-la et suis-moi.",
+    ContentJP = "黙って私についてきなさい。",
+    ContentKR = "잔말 말고 따라오기나 해.",
+    ContentTC = "閉上你的嘴巴，跟著我走。",
+    GUID = "1E3DE534"
+  },
+  ["1E3DE55E"] = {
+    Content = "这位女士，还有随行的先生，请留步。",
+    ContentEN = "A moment, please, ma'am. And you too, sir.",
+    ContentFR = "Madame, ainsi que le monsieur qui vous accompagne, veuillez vous arrêter.",
+    ContentJP = "そちらのお二方、少々お待ちください。",
+    ContentKR = "실례합니다만, 거기 두 분. 잠시 멈춰 주십시오.",
+    ContentTC = "這位女士，還有隨行的先生，請留步。",
+    GUID = "1E3DE55E"
+  },
+  ["1E3DE588"] = {
+    Content = "您好——听到我说话了吗？请不要自顾自地往前走。",
+    ContentEN = "Ma'am? Excuse me, ma'am! You need to stop here.",
+    ContentFR = "Madame ? Vous m’entendez ? Je vous prie de ne pas continuer votre chemin comme si de rien n’était.",
+    ContentJP = "お客様――聞こえていますか？止まってください。",
+    ContentKR = "거기 두 분... 제 말 들으셨습니까? 그대로 입장하실 수는 없습니다.",
+    ContentTC = "您好——聽到我說話了嗎？請不要自顧自地往前走。",
+    GUID = "1E3DE588"
+  },
+  ["1E3DE5B2"] = {
+    Content = "您随身携带的行李箱超过规格了，请配合安全检查。",
+    ContentEN = "Your case is over the size limit. We'll need to inspect it.",
+    ContentFR = "Votre mallette dépasse les dimensions autorisées. Veuillez vous soumettre au contrôle de sécurité.",
+    ContentJP = "お持ちのトランクは規定サイズを超えています。安全検査にご協力ください。",
+    ContentKR = "가방 크기가 허용 규격을 초과했습니다. 보안 검색에 협조해 주십시오.",
+    ContentTC = "您隨身攜帶的行李箱超過規格了，請配合安全檢查。",
+    GUID = "1E3DE5B2"
+  },
+  ["1E3DE5DC"] = {
+    Content = "（糟糕……）",
+    ContentEN = "(Damn it...)",
+    ContentFR = "<I>Merde...</>",
+    ContentJP = "（まずい……）",
+    ContentKR = "(젠장...)",
+    ContentTC = "（糟糕……）",
+    GUID = "1E3DE5DC"
+  },
+  ["1E3DE606"] = {
+    Content = "（“牲王”……！你到底在想什么？！）",
+    ContentEN = "(What the hell are you thinking, Beast-King!?)",
+    ContentFR = "<I>« Roi des Bêtes »... ! Mais qu’est-ce qui te passe par la tête ?!</>",
+    ContentJP = "（「獣王」……！いったい何を考えている！？）",
+    ContentKR = "('야수왕'...! 대체 무슨 생각인 거야?!)",
+    ContentTC = "（「牲王」……！你到底在想什麼？！）",
+    GUID = "1E3DE606"
+  },
+  ["1E3DE630"] = {
+    Content = "啊抱歉抱歉，看我这记性，光想着接下来要干哪些活好早点收工了，忘了安全检查这一环。",
+    ContentEN = "Oh! Sorry, sorry. I was just figuring out how fast I could get this job done and get off early. Completely forgot about the security check!",
+    ContentFR = "Ah, pardon, pardon ! Quelle tête en l’air... J’étais tellement occupée à penser à tout ce qu’il me restait à faire avant de pouvoir finir ma journée que j’en ai oublié le contrôle de sécurité.",
+    ContentJP = "あら、ごめんなさい。早く仕事を片づけることばかり考えていて、安全検査をすっかり忘れていたわ。",
+    ContentKR = "어머나, 내 정신 좀 봐. 빨리 일 끝내고 퇴근할 생각에 보안 검색을 받아야 한다는 걸 깜빡했네요.",
+    ContentTC = "啊抱歉抱歉，看我這記性，光想著接下來要幹哪些活好早點收工了，忘了安全檢查這一環。",
+    GUID = "1E3DE630"
+  },
+  ["1E3DE65A"] = {
+    Content = "小哥，你是最近新来的吧？好像有点面生，没怎么见过你。",
+    ContentEN = "You're new here, aren't you? I don't think I've seen you before.",
+    ContentFR = "Dites-moi, jeune homme, vous êtes nouveau, pas vrai ? Votre visage ne me dit pas grand-chose. Je ne crois pas vous avoir souvent vu par ici.",
+    ContentJP = "あなた、最近入ったばかりでしょう？見ない顔だもの。",
+    ContentKR = "그런데, 새로 오신 분인가요? 전에는 못 뵀던 분 같아서요.",
+    ContentTC = "小哥，你是最近新來的吧？好像有點面生，沒怎麼見過你。",
+    GUID = "1E3DE65A"
+  },
+  ["1E3DE684"] = {
+    Content = "报告，我确实是最近两个月刚刚入伍，成为海伯利亚军团光荣的一员。请问你是……？",
+    ContentEN = "Yes, ma'am! I only enlisted a couple of months ago. Proud to serve in the Hyperborean Legion! And you are...?",
+    ContentFR = "En effet ! J’ai rejoint l’armée il y a seulement deux mois et suis récemment devenu un fier membre de la Légion Hyperboréenne. Puis-je savoir qui vous êtes... ?",
+    ContentJP = "はい。2か月前に入隊し、栄えあるヒュペリア帝国軍の一員となりました。失礼ですが、あなたは……？",
+    ContentKR = "네, 이제 막 휘페르보레아 제국의 자랑스러운 군인으로 복무한 지 2개월 차입니다만, 누구신지...?",
+    ContentTC = "報告，我確實是最近兩個月剛剛入伍，成為海伯利亞軍團光榮的一員。請問你是……？",
+    GUID = "1E3DE684"
+  },
+  ["1E3DE6AE"] = {
+    Content = "喏，我是上头派来检修月髓引擎的工程师，这里是我的证件。",
+    ContentEN = "I'm an engineer. The higher-ups sent me to service the Phoxichor engines. Here are my papers.",
+    ContentFR = "Voilà. Je suis l’ingénieure envoyée par mes supérieurs pour inspecter le Moteur Phoxichor. Voici mes papiers.",
+    ContentJP = "私は上から派遣された、イコルエンジンの整備技師よ。これが身分証。",
+    ContentKR = "아, 저는 여기 윗분들이 폭시코르 엔진을 점검하라고 보낸 기술자예요. 여기, 신분증이요.",
+    ContentTC = "喏，我是上頭派來檢修月髓引擎的工程師，這裡是我的證件。",
+    GUID = "1E3DE6AE"
+  },
+  ["1E3DE6D8"] = {
+    Content = "那个臭着一张脸的家伙是我的助手，负责帮我搬搬重物什么的。毕竟我可不想让机油毁了我的一身好衣服。",
+    ContentEN = "This sour-faced fellow is my assistant. He handles the heavy lifting. Can't have engine oil all over a nice outfit like this, can I?",
+    ContentFR = "Et le type qui tire cette tête d’enterrement, c’est mon assistant. Il est surtout là pour porter les trucs lourds. Je n’ai quand même pas envie de ruiner une si belle tenue avec de l’huile de moteur.",
+    ContentJP = "あの仏頂面は私の助手。重い物を運ばせるために連れてきたの。せっかくの服を機械油で汚したくないもの。",
+    ContentKR = "저기 표정 구기고 있는 친구는 제 조수인데, 무거운 짐은 다 저 친구가 들어요. 이렇게 좋은 옷에 기름때 묻히긴 좀 그렇잖아요",
+    ContentTC = "那個臭著一張臉的傢伙是我的助手，負責幫我搬搬重物什麼的。畢竟我可不想讓機油毀了我的一身好衣服。",
+    GUID = "1E3DE6D8"
+  },
+  ["1E3DE702"] = {
+    Content = "证件核验通过，谢谢您，女士，请收好。",
+    ContentEN = "Your papers are in order. Here you are, ma'am. Thank you.",
+    ContentFR = "Vos papiers sont en règle. Merci, madame. Veuillez les reprendre.",
+    ContentJP = "身分証を確認いたしました。ありがとうございます。お返しいたします。",
+    ContentKR = "신분증 확인됐습니다. 자, 받으세요.",
+    ContentTC = "證件核驗通過，謝謝您，女士，請收好。",
+    GUID = "1E3DE702"
+  },
+  ["1E3DE72C"] = {
+    Content = "连一位普通卫兵也如此认真负责，看来百花车站管得不错。小哥，记得让艾森巴恩多给你涨涨薪水。",
+    ContentEN = "If everyone here takes their job this seriously, no wonder Bloomfield Station runs like clockwork. Make sure Eisenbahn gives you a raise.",
+    ContentFR = "Même un simple garde prend son travail autant au sérieux... La Gare des Cent-Fleurs est donc plutôt bien tenue. Jeune homme, pensez à demander une augmentation à Eisenbahn.",
+    ContentJP = "一介の衛兵まで、ずいぶん仕事熱心なのね。フラワー駅はしっかり管理されているようだわ。アイゼンバーンに、給料を上げてもらいなさいな。",
+    ContentKR = "경비병 씨, 아이젠반 역장님께 급여를 올려 달라고 해 봐요. 이렇게까지 책임감 있게 일하시는 걸 보면, 블룸필드역은 관리가 꽤 잘되고 있는 것 같거든요.",
+    ContentTC = "連一位普通衛兵也如此認真負責，看來百花車站管得不錯。小哥，記得讓艾森巴恩多給你漲漲薪水。",
+    GUID = "1E3DE72C"
+  },
+  ["1E3DE756"] = {
+    Content = "来，这是我的工具箱。认真点对待，别摔着了，里面的东西都价值不菲呢。",
+    ContentEN = "Here — my tool case. Careful with it, will you? Those tools aren't cheap.",
+    ContentFR = "Tenez, voici ma boîte à outils. Manipulez-la avec soin et ne la laissez surtout pas tomber. Ce qu’elle contient vaut une petite fortune.",
+    ContentJP = "ほら、私の工具箱よ。丁寧に扱って。落としたりしないでね。中身はどれも高価なんだから。",
+    ContentKR = "자, 제 공구함이에요. 안에 비싼 장비들이 들어 있으니까, 떨어뜨리지 말고 조심히 다뤄 주세요.",
+    ContentTC = "來，這是我的工具箱。認真點對待，別摔著了，裡面的東西都價值不菲呢。",
+    GUID = "1E3DE756"
+  },
+  ["1E3DE780"] = {
+    Content = "一番查验后，二人顺利通过了安全检查，进入了候车大厅。",
+    ContentEN = "After the inspection, the two pass through security without incident and enter the concourse.",
+    ContentFR = "Après une série de vérifications, tous deux passèrent le contrôle de sécurité sans encombre et pénétrèrent dans la salle d’attente.",
+    ContentJP = "ひととおり検査を受け、2人は無事に安全検査場を抜け、待合ホールへ入った。",
+    ContentKR = "검사를 마친 후, 두 사람은 무사히 보안 검색을 통과해 대합실로 들어갔다.",
+    ContentTC = "一番查驗後，二人順利通過了安全檢查，進入了候車大廳。",
+    GUID = "1E3DE780"
+  },
+  ["1E3DE7AA"] = {
+    Content = "耍我很好玩吗？！既然早有准备，你干嘛瞒着不说！",
+    ContentEN = "Do you get a kick out of watching me sweat!? If you had all that ready to go, why didn't you tell me?",
+    ContentFR = "Ça t’amuse tant que ça de te foutre de moi ?! Si t’avais tout prévu depuis le début, pourquoi tu ne m’as rien dit ?!",
+    ContentJP = "俺をからかうのが、そんなに楽しいか！？準備していたなら、なぜ黙っていた！",
+    ContentKR = "나 놀려먹는 게 그렇게 재밌냐? 계획이 있었으면, 말을 해야 할 거 아니냐고!",
+    ContentTC = "耍我很好玩嗎？！既然早有準備，你幹嘛瞞著不說！",
+    GUID = "1E3DE7AA"
+  },
+  ["1E3DE7D4"] = {
+    Content = "你想听真话吗？",
+    ContentEN = "You really want to know why?",
+    ContentFR = "Tu veux vraiment entendre la vérité ?",
+    ContentJP = "本当のことが聞きたい？",
+    ContentKR = "내가 왜 그랬는지 알고 싶어?",
+    ContentTC = "你想聽真話嗎？",
+    GUID = "1E3DE7D4"
+  },
+  ["1E3DE7FE"] = {
+    Content = "真话就是——就是很好玩呀！看你一戳一蹦跶的样子，马戏团的小丑都没你好玩。",
+    ContentEN = "Because — it's hilarious. All it takes is one little poke and off you go. You're more entertaining than a circus clown.",
+    ContentFR = "La vérité, c’est que— oui, c’est très amusant ! Il suffit de te piquer un peu pour te voir bondir dans tous les sens. Même les clowns d’un cirque sont moins divertissants que toi.",
+    ContentJP = "答えは――とっても楽しいから！ちょっと突つくだけで飛び上がるんだもの。サーカスのピエロより面白いわ。",
+    ContentKR = "그건 말이지... 재미있잖아! 살짝만 건드리면 발끈하는 네가 서커스 광대보다 훨씬 웃기거든.",
+    ContentTC = "真話就是——就是很好玩呀！看你一戳一蹦躂的樣子，馬戲團的小丑都沒你好玩。",
+    GUID = "1E3DE7FE"
+  },
+  ["1E3DE828"] = {
+    Content = "你——",
+    ContentEN = "You—!",
+    ContentFR = "Toi—",
+    ContentJP = "お前――",
+    ContentKR = "이게 진짜...",
+    ContentTC = "你——",
+    GUID = "1E3DE828"
+  },
+  ["1E3DE852"] = {
+    Content = "不过呢，这也是临时起意啦。我手上的证件是我以前处置过一个工程师，从他身上顺过来的。",
+    ContentEN = "Not that I planned any of it. I only came up with that just now. Those papers belonged to an engineer I disposed of a while back. I helped myself to them.",
+    ContentFR = "Cela dit, ça m’est venu au dernier moment. Ces papiers appartenaient à un ingénieur dont je me suis débarrassée autrefois. Je les lui ai subtilisés au passage.",
+    ContentJP = "まあ、ただの思いつきだったけど。この身分証は、昔始末した技師から拝借したものよ。",
+    ContentKR = "사실, 그냥 즉석에서 생각난 아이디어야. 이 신분증은 예전에 기술자를 하나 처리했을 때, 그놈한테서 슬쩍해 둔 거고.",
+    ContentTC = "不過呢，這也是臨時起意啦。我手上的證件是我以前處置過一個工程師，從他身上順過來的。",
+    GUID = "1E3DE852"
+  },
+  ["1E3DE87C"] = {
+    Content = "没想到在这里能废物利用，让它发挥最后的价值。那家伙也算是死得有点用处了。",
+    ContentEN = "Who'd have thought they'd come in handy? One last favour from their former owner. At least he's finally good for something.",
+    ContentFR = "Je ne pensais pas pouvoir leur trouver une dernière utilité ici. Finalement, ce type ne sera pas mort pour rien.",
+    ContentJP = "ここで再利用できるなんてね。最後くらい役に立てて、あの男も本望でしょう。",
+    ContentKR = "이렇게 써먹을 데가 생길 줄은 몰랐지만. 어쨌든 죽어 준 덕분에 도움이 되긴 했네.",
+    ContentTC = "沒想到在這裡能廢物利用，讓它發揮最後的價值。那傢伙也算是死得有點用處了。",
+    GUID = "1E3DE87C"
+  },
+  ["1E3DE8A6"] = {
+    Content = "好了好了，时间容不得我们慢悠悠的聊天。今天过来三件事，还记得吗？",
+    ContentEN = "All right, enough chatter. Three things today, remember? Come on — let's hear them.",
+    ContentFR = "Bon, bon. On n’a pas le temps de bavarder tranquillement. On est venus pour trois choses aujourd’hui. Tu t’en souviens ?",
+    ContentJP = "はいはい、のんびりおしゃべりしている暇はないわ。今日の目的は3つ。覚えている？",
+    ContentKR = "자자, 한가하게 노닥거릴 시간 없어. 오늘 여기서 해야 할 일 3가지, 아직 기억하지?",
+    ContentTC = "好了好了，時間容不得我們慢悠悠的聊天。今天過來三件事，還記得嗎？",
+    GUID = "1E3DE8A6"
+  },
+  ["1E3DE8D0"] = {
+    Content = "你可别用那种老师鼓励弱智学生的语气向我提问，怪恶心的。",
+    ContentEN = "Don't talk to me like I'm some dumb kid. It makes my skin crawl.",
+    ContentFR = "Arrête de me poser des questions avec cette voix de prof qui félicite l’idiot de la classe. C’est franchement écœurant.",
+    ContentJP = "出来の悪い生徒を励ます教師みたいな口を利くな。反吐が出る。",
+    ContentKR = "띨띨한 학생 기 살려주는 선생처럼 말하지 마. 속이 다 뒤집어질 것 같으니까.",
+    ContentTC = "你可別用那種老師鼓勵弱智學生的語氣向我提問，怪噁心的。",
+    GUID = "1E3DE8D0"
+  },
+  ["1E3DE8FA"] = {
+    Content = "不就是提前踩点，确认那个工程师缺钱的原因，以及核对帝国公主被关押在百花车站的情报吗？",
+    ContentEN = "Case the station, find out why that engineer's so desperate for money, and verify the intel about an Imperial princess being held here. There. Happy?",
+    ContentFR = "On doit repérer les lieux à l’avance, découvrir pourquoi cet ingénieur a besoin d’autant d’argent et vérifier l’information selon laquelle la princesse impériale serait détenue à la Gare des Cent-Fleurs. C’est tout, non ?",
+    ContentJP = "事前の下見、あの技師が金に困っている理由の確認、それから帝国の皇女がフラワー駅に囚われているという情報の裏取りだろう？",
+    ContentKR = "어차피 미리 현장도 좀 둘러보고, 그 기술자 양반이 왜 돈이 궁해진 건지, 그리고 제국의 공주가 블룸필드역에 갇혀 있다는 정보가 사실인지 확인하는 거잖아?",
+    ContentTC = "不就是提前踩點，確認那個工程師缺錢的原因，以及核對帝國公主被關押在百花車站的情報嗎？",
+    GUID = "1E3DE8FA"
+  },
+  ["1E3DE924"] = {
+    Content = "真棒！哈洛吉，我为你感到骄傲！",
+    ContentEN = "Gold star for Halogi! I'm so proud.",
+    ContentFR = "Bravo ! Halogi, je suis tellement fière de toi !",
+    ContentJP = "よくできました！ハロギ、あなたを誇りに思うわ！",
+    ContentKR = "참 잘했어, 하로기! 장하다, 장해!",
+    ContentTC = "真棒！哈洛吉，我為你感到驕傲！",
+    GUID = "1E3DE924"
+  },
+  ["1E3DE94E"] = {
+    Content = "我说过了，别再阴阳怪气地说话！！",
+    ContentEN = "Oh, knock it off! I told you not to talk to me like that!",
+    ContentFR = "Je viens de te dire d’arrêter avec ce ton sarcastique !",
+    ContentJP = "だから、その嫌味ったらしい言い方をやめろと言ってるんだ！！",
+    ContentKR = "그딴 식으로 비꼬지 말라고 했지!!",
+    ContentTC = "我說過了，別再陰陽怪氣地說話！！",
+    GUID = "1E3DE94E"
+  },
+  ["1E3DE978"] = {
+    Content = "车站里总会有那种闲来嚼舌的好事之徒，向他们打听情报是最方便的来源，让我们一起找找看吧。",
+    ContentEN = "Every station's got its share of busybodies. Easiest way to learn what we need. Let's see who's feeling talkative.",
+    ContentFR = "Dans une gare, il y a toujours des fouineurs désœuvrés qui adorent colporter des ragots. C’est auprès d’eux qu’il est le plus facile de glaner des renseignements. Allons voir si on en trouve.",
+    ContentJP = "駅には、暇さえあれば噂話をしている物好きが必ずいるわ。情報集めなら、そういう人に聞くのが一番手っ取り早い。探してみましょう。",
+    ContentKR = "역에는 할 일 없이 남 얘기나 떠드는 인간들이 있어서, 정보를 캐려면 그런 놈들을 찾는 게 제일 빨라. 같이 찾아보자.",
+    ContentTC = "車站裡總會有那種閒來嚼舌的好事之徒，向他們打聽情報是最方便的來源，讓我們一起找找看吧。",
+    GUID = "1E3DE978"
+  },
+  ["1E3DF4A0"] = {
+    Content = "家庭的是非，亲人的隔阂，心底的遗憾，悱恻的故事，任何事情都可以和我畅聊。",
+    ContentEN = "Family drama, estranged relatives, old regrets, heartbreak... Tell me everything. I'm all ears!",
+    ContentFR = "Querelles de famille, brouilles entre proches, regrets enfouis, histoires déchirantes... Vous pouvez absolument tout me raconter.",
+    ContentJP = "家庭のいざこざ、身内との不仲、胸にしまった後悔、誰にも言えない恋の悩み――どんなことでも、私にお話しください。",
+    ContentKR = "집안일, 가족과의 갈등, 마음에 남은 후회, 애절한 사연... 뭐든 편하게 털어놓으세요.",
+    ContentTC = "家庭的是非，親人的隔閡，心底的遺憾，悱惻的故事，任何事情都可以和我暢聊。",
+    GUID = "1E3DF4A0"
+  },
+  ["1E3DF4CA"] = {
+    Content = "家庭的是非，亲人的隔阂，心底的遗憾，悱恻的故事，任何事情都可以和我畅聊。离下工还有两个钟头，过时不候哦～",
+    ContentEN = "Family drama, estranged relatives, old regrets, heartbreak... Tell me everything. I'm all ears! Two hours till I clock off — catch me while you can!",
+    ContentFR = "Querelles de famille, brouilles entre proches, regrets enfouis, histoires déchirantes... Vous pouvez absolument tout me raconter. Il me reste encore deux heures avant la fin de mon service. Après ça, l’offre expire~",
+    ContentJP = "家庭のいざこざ、身内との不仲、胸にしまった後悔、誰にも言えない恋の悩み――どんなことでも、私にお話しください。退勤まであと2時間。時間を過ぎたら受け付けませんよ～",
+    ContentKR = "집안일, 가족과의 갈등, 마음에 남은 후회, 애절한 사연... 뭐든 편하게 털어놓으세요. 퇴근까지 2시간 남았으니까, 그때까진 들어 드릴게요.",
+    ContentTC = "家庭的是非，親人的隔閡，心底的遺憾，悱惻的故事，任何事情都可以和我暢聊。離下工還有兩個鐘頭，過時不候哦～",
+    GUID = "1E3DF4CA"
+  },
+  ["1E3DF4F4"] = {
+    Content = "这位美丽的小姐，你刚刚是不是把目光投射在我身上了，你有什么事吗？",
+    ContentEN = "Well, hello there, lovely lady. Did I catch you looking my way? Something you wanted to ask?",
+    ContentFR = "Mademoiselle, ravissante créature... n’auriez-vous pas posé votre regard sur moi à l’instant ? Auriez-vous quelque chose à me demander ?",
+    ContentJP = "そちらの美しいお嬢さん。今、私のことを見ていましたよね？何かご用ですか？",
+    ContentKR = "아까부터 아리따운 아가씨의 시선이 느껴지던데, 혹시 제게 뭔가 볼일이 있는 건가요?",
+    ContentTC = "這位美麗的小姐，你剛剛是不是把目光投射在我身上了，你有什麼事嗎？",
+    GUID = "1E3DF4F4"
+  },
+  ["1E3DF51E"] = {
+    Content = "我想找您打听一个人的事情……",
+    ContentEN = "I was hoping you could tell me about someone—",
+    ContentFR = "J’aimerais vous poser quelques questions au sujet de quelqu’un...",
+    ContentJP = "ある人について、少し伺いたいことがありまして……",
+    ContentKR = "실은, 누구에 대해 좀 여쭤보고 싶은 게 있어요...",
+    ContentTC = "我想找您打聽一個人的事情……",
+    GUID = "1E3DF51E"
+  },
+  ["1E3DF548"] = {
+    Content = "对，这就对了！",
+    ContentEN = "Yes! Now you're talking!",
+    ContentFR = "Oui ! Voilà qui devient intéressant !",
+    ContentJP = "そう、それですよ！",
+    ContentKR = "그래요, 바로 그런 질문을 기다렸어요!",
+    ContentTC = "對，這就對了！",
+    GUID = "1E3DF548"
+  },
+  ["1E3DF572"] = {
+    Content = "你可能不知道，这百花车站每每到了下午，人来人往，空气格外浑浊，叫人昏昏欲睡，简直不是人类生存的土壤。",
+    ContentEN = "Afternoons at Bloomfield Station are unbearable, you know. All those people, all that stale air — it gets so stuffy in here you can barely keep your eyes open. Honestly, it's no place for a civilised person!",
+    ContentFR = "Vous l’ignorez peut-être, mais tous les après-midi, les gens vont et viennent sans arrêt dans la Gare des Cent-Fleurs. L’air devient irrespirable, les paupières s’alourdissent... On se demande comment un être humain peut survivre là-dedans.",
+    ContentJP = "ご存じないでしょうが、フラワー駅は午後になると人でごった返し、空気まで濁って眠くなる。あれじゃ、まともに息もできませんよ。",
+    ContentKR = "잘 모르시겠지만, 블룸필드역은 오후만 되면 사람들로 붐벼서 공기도 탁하고 금세 나른해져 버리거든요. 정말 사람 있을 곳이 못 된다니까요.",
+    ContentTC = "你可能不知道，這百花車站每每到了下午，人來人往，空氣格外渾濁，叫人昏昏欲睡，簡直不是人類生存的土壤。",
+    GUID = "1E3DF572"
+  },
+  ["1E3DF59C"] = {
+    Content = "这时候啊，来了你这么一句，比什么都提神！",
+    ContentEN = "Then you come along with a little mystery, and suddenly I'm wide awake!",
+    ContentFR = "Et là, vous arrivez avec une question pareille... Rien de tel pour me réveiller !",
+    ContentJP = "そんなときに、あなたのその一言！どんな薬より目が覚めました！",
+    ContentKR = "안 그래도 나른하던 참인데, 덕분에 잠이 싹 달아나네요!",
+    ContentTC = "這時候啊，來了你這麼一句，比什麼都提神！",
+    GUID = "1E3DF59C"
+  },
+  ["1E3DF5C6"] = {
+    Content = "你想知道什么尽管问。只要是我能答上来的，我一定知无不言！",
+    ContentEN = "Ask away. If I know anything about it, you'll hear every last detail!",
+    ContentFR = "Demandez-moi tout ce que vous voulez. Tant que je connais la réponse, je vous dirai absolument tout !",
+    ContentJP = "聞きたいことがあれば、何でもどうぞ。私に答えられることなら、包み隠さずお話しします！",
+    ContentKR = "편하게 물어보세요. 제가 아는 거라면 얼마든 대답해 드릴게요!",
+    ContentTC = "你想知道什麼儘管問。只要是我能答上來的，我一定知無不言！",
+    GUID = "1E3DF5C6"
+  },
+  ["1E3DF5F0"] = {
+    Content = "嘻嘻，您可真靠谱，看来我是找对人了。",
+    ContentEN = "Hehe, knew I picked the right person.",
+    ContentFR = "Hihi, vous avez l’air drôlement fiable. Je crois bien que je suis tombée sur la bonne personne.",
+    ContentJP = "ふふ、本当に頼りになる方。あなたに声をかけて正解でした。",
+    ContentKR = "후후, 정말 든든하네요. 제가 사람 하나는 제대로 골랐나 봐요.",
+    ContentTC = "嘻嘻，您可真靠譜，看來我是找對人了。",
+    GUID = "1E3DF5F0"
+  },
+  ["1E3DF61A"] = {
+    Content = "那，请问你知道一个叫卡诺的人吗？",
+    ContentEN = "Do you happen to know a man named Carnot?",
+    ContentFR = "Alors... est-ce que vous connaissez un homme nommé Carnot ?",
+    ContentJP = "では、カルノーという人をご存じですか？",
+    ContentKR = "그럼, 혹시 카르노라는 사람 아세요?",
+    ContentTC = "那，請問你知道一個叫卡諾的人嗎？",
+    GUID = "1E3DF61A"
+  },
+  ["1E3DF644"] = {
+    Content = "卡诺？当然知道了。他在我们这儿待了快十年了。这车站内啊，大伙儿天天抬头不见低头见，关系那就和穿同一条裤子长大一样。",
+    ContentEN = "Carnot? Of course! He's been here nearly ten years. We see each other practically every day. Feels like I've known him forever!",
+    ContentFR = "Carnot ? Évidemment que je le connais ! Ça fait presque dix ans qu’il est ici. Dans cette gare, on se croise du matin au soir. À force, c’est comme si on avait grandi ensemble !",
+    ContentJP = "カルノー？もちろんです。ここで働き始めて、もう10年近くになります。駅じゃ毎日顔を合わせますからね。もう兄弟みたいなものですよ。",
+    ContentKR = "카르노요? 모를 리가 있나요. 이 역에서 일한 지 한 10년 정도 된 사람인데, 매일같이 얼굴 보고 지내서 그런지, 이젠 거의 한식구나 마찬가지예요.",
+    ContentTC = "卡諾？當然知道了。他在我們這兒待了快十年了。這車站內啊，大伙兒天天抬頭不見低頭見，關係那就和穿同一條褲子長大一樣。",
+    GUID = "1E3DF644"
+  },
+  ["1E3DF66E"] = {
+    Content = "你想问什么？他儿子刚出生的时候啼哭了几声？他的袜子上打了几个补丁？这些我全都能答上来！",
+    ContentEN = "What do you want to know? How loud his boy cried when he was born? How many patches he's got on his socks? I can tell you the lot!",
+    ContentFR = "Qu’est-ce que vous voulez savoir ? Combien de fois son fils a pleuré à sa naissance ? Combien de pièces il a cousues sur ses chaussettes ? Je peux répondre à tout !",
+    ContentJP = "何を知りたいんです？息子が生まれたとき何回泣いたか？靴下に継ぎがいくつあるか？何でもお答えしますよ！",
+    ContentKR = "어떤 걸 알고 싶으세요? 저는 그 집 포크 개수가 몇 개인지, 그 집에서 식사로 뭘 먹는지도 훤히 꿰고 있답니다!",
+    ContentTC = "你想問什麼？他兒子剛出生的時候啼哭了幾聲？他的襪子上打了幾個補丁？這些我全都能答上來！",
+    GUID = "1E3DF66E"
+  },
+  ["1E3DF698"] = {
+    Content = "对了，你为什么要打听他来着？这个能说吗？要是不能说的话当我没问，我一定守口如瓶，你就放一万个心！",
+    ContentEN = "Actually... why are you asking about him? Can you tell me? If not, never mind. Not a word leaves this counter, I swear. You can trust me!",
+    ContentFR = "Au fait, pourquoi est-ce que vous vous renseignez sur lui ? Vous pouvez me le dire ? Enfin, si c’est indiscret, oubliez que j’ai demandé. Je sais parfaitement garder un secret, vous pouvez dormir sur vos deux oreilles !",
+    ContentJP = "ところで、どうして彼のことを？話せないなら忘れてください。私は絶対に口外しませんから、どうぞご安心を！",
+    ContentKR = "참, 그 친구 얘기가 궁금한 이유는 뭐예요? 혹시 남한테 얘기하기 좀 그래요? 그러면 굳이 얘기 안 해도 돼요. 전 입이 굉장히 무거우니까 안심해도 돼요!",
+    ContentTC = "對了，你為什麼要打聽他來著？這個能說嗎？要是不能說的話當我沒問，我一定守口如瓶，你就放一萬個心！",
+    GUID = "1E3DF698"
+  },
+  ["1E3DF6C2"] = {
+    Content = "其实啊……他是我姐姐十几年前的初恋对象，被家里强行拆散了。",
+    ContentEN = "Well... he was my sister's first love, over ten years ago. Our family forced them apart.",
+    ContentFR = "En fait... Carnot était le premier amour de ma sœur, il y a plus de dix ans. Mais ma famille les a séparés de force.",
+    ContentJP = "実は……彼、姉の初恋の相手なんです。10年以上前、家族に無理やり引き離されてしまって。",
+    ContentKR = "그 사람은... 저희 언니 첫사랑이었는데, 10년 전에 집안에서 억지로 헤어지게 만들었어요.",
+    ContentTC = "其實啊……他是我姐姐十幾年前的初戀對象，被家裡強行拆散了。",
+    GUID = "1E3DF6C2"
+  },
+  ["1E3DF6EC"] = {
+    Content = "……！！！",
+    ContentEN = "...!!!",
+    ContentFR = "... !",
+    ContentJP = "……！！！",
+    ContentKR = "......!!!",
+    ContentTC = "……！！！",
+    GUID = "1E3DF6EC"
+  },
+  ["1E3DF716"] = {
+    Content = "他性子傲，自那之后就和我姐断了联系。但人呢，反而是越得不到什么，就越念想着什么。",
+    ContentEN = "He's a proud man. Cut her off completely after that. And somehow that only made things worse for my sister — the more out of reach he was, the harder she found it to let go.",
+    ContentFR = "Il était très fier et, après ça, il a complètement coupé les ponts avec elle. Mais vous savez ce que c’est... plus une chose nous échappe, plus on s’y accroche.",
+    ContentJP = "彼は意地っ張りで、それ以来、姉とは連絡を絶ったそうです。でも人って、手に入らなかったものほど忘れられないでしょう？",
+    ContentKR = "워낙 자존심이 센 사람이라 그 길로 언니와 연락을 딱 끊어버렸죠. 하지만 사람 마음이란 게, 가질 수 없을수록 더 미련이 남는 법이잖아요.",
+    ContentTC = "他性子傲，自那之後就和我姐斷了聯繫。但人呢，反而是越得不到什麼，就越念想著什麼。",
+    GUID = "1E3DF716"
+  },
+  ["1E3DF740"] = {
+    Content = "这么多年过去了，我姐对他念念不忘，和家里的关系都因此闹僵了。所以我这回来冰湖城背负着一个艰巨的任务，就是打听下他这些年过得怎么样。",
+    ContentEN = "All these years later, she still hasn't got over him. It's driven a wedge between her and the family. So here I am in Icelake on a rather delicate family errand — to find out how he's doing these days.",
+    ContentFR = "Toutes ces années ont passé, mais ma sœur n’a jamais réussi à l’oublier. Elle s’est même brouillée avec notre famille à cause de lui. Alors cette fois, en venant à Givrelac, j’ai une mission extrêmement importante : découvrir ce qu’il est devenu pendant toutes ces années.",
+    ContentJP = "何年たっても、姉は彼を忘れられず、そのせいで家族とも折り合いが悪くなってしまって。だから私は、彼が今どう暮らしているか調べるという大役を背負って、アイスレイク城まで来たんです。",
+    ContentKR = "오랜 세월이 흘렀는데도 언니는 그 사람을 잊지 못했고, 결국 가족들하고도 사이가 안 좋아졌어요. 그래서 제가 심각한 임무를 맡아 아이스레이크 시티까지 오게 된 거예요. 그 사람이 그동안 어떻게 살았는지 알아보는 거죠.",
+    ContentTC = "這麼多年過去了，我姐對他念念不忘，和家裡的關係都因此鬧僵了。所以我這回來冰湖城背負著一個艱巨的任務，就是打聽下他這些年過得怎麼樣。",
+    GUID = "1E3DF740"
+  },
+  ["1E3DF76A"] = {
+    Content = "咳咳，最好是一些真实的内容，越劝退越好，你懂的，我爸妈就等着这些。要是有用，肯定有重酬答谢你！",
+    ContentEN = "Ahem. The truth, preferably. The less flattering, the better, if you catch my drift. That's what my parents are hoping for. And if you can give me something useful, I'll make it worth your while.",
+    ContentFR = "Hum hum... De préférence, des choses vraies. Et plus ça peut lui passer l’envie, mieux c’est. Vous voyez ce que je veux dire ? Mes parents n’attendent que ça. Si vos informations leur sont utiles, vous serez généreusement récompensé !",
+    ContentJP = "こほん。できれば、ありのままの話を。姉が幻滅するような内容なら、なお助かります。両親もそれを待っていて……役に立つ情報には、必ずたっぷりお礼をします！",
+    ContentKR = "크흠, 사실이면서도, 들으면 정이 확 떨어질 만한 내용이면 좋겠어요. 그게, 부모님께서 딱 그런 얘기를 바라고 계시거든요. 영양가 있는 정보라면, 사례는 제대로 할게요!",
+    ContentTC = "咳咳，最好是一些真實的內容，越勸退越好，你懂的，我爸媽就等著這些。要是有用，肯定有重酬答謝你！",
+    GUID = "1E3DF76A"
+  },
+  ["1E3DF794"] = {
+    Content = "天呐——没想到那其貌不扬的家伙年轻时候撞过这种桃花运！",
+    ContentEN = "Good heavens! A man like Carnot had a rich girl in love with him? Him!?",
+    ContentFR = "Bon sang— Dire que ce type à l’allure si banale a eu une telle chance avec les femmes quand il était jeune !",
+    ContentJP = "いやはや――あの冴えない男にも、若い頃そんな色恋沙汰があったとは！",
+    ContentKR = "어머나! 그 후줄근한 양반이 젊었을 때는 불꽃같은 연애를 했었나 보네요!",
+    ContentTC = "天吶——沒想到那其貌不揚的傢伙年輕時候撞過這種桃花運！",
+    GUID = "1E3DF794"
+  },
+  ["1E3DF7BE"] = {
+    Content = "咳咳，你问我算是问对人了。不是为了钱的事啊，纯粹出于一颗熊熊之心的正义感！我跟你说啊，你姐姐当初没跟着他过，那肯定是命运眷顾了她呀！",
+    ContentEN = "Ahem! Well, you've certainly come to the right person. It's not about the money, mind you. I'm only doing this for your poor sister! Fate did her a favour when she didn't end up with him.",
+    ContentFR = "Hum hum... Vous avez vraiment frappé à la bonne porte ! Et je précise que ce n’est absolument pas une question d’argent. Je fais ça uniquement par pur sens de la justice ! La flamme de la justice brûle en moi ! Je vous le dis : si votre sœur ne l’a pas suivi à l’époque, c’est que le destin veillait sur elle !",
+    ContentJP = "こほん。私に聞いたのは大正解ですよ。お金のためではありません。燃え盛る正義の心ゆえです！いいですか、お姉さんが彼と結ばれなかったのは、間違いなく運命のご加護ですよ！",
+    ContentKR = "크흠, 어쨌든 번지수를 제대로 찾아오셨어요. 돈 때문이 아니고, 활활 타오르는 이 정의감 때문에 말씀드리는 건데, 언니분이 그 친구하고 헤어진 건 정말 조상이 도운 거예요!",
+    ContentTC = "咳咳，你問我算是問對人了。不是為了錢的事啊，純粹出於一顆熊熊之心的正義感！我跟你說啊，你姐姐當初沒跟著他過，那肯定是命運眷顧了她呀！",
+    GUID = "1E3DF7BE"
+  },
+  ["1E3DF7E8"] = {
+    Content = "哦？意思是他这些年过得不太好吗？",
+    ContentEN = "Oh? Things haven't gone well for him, then?",
+    ContentFR = "Oh ? Vous voulez dire que les choses ne se sont pas très bien passées pour lui ?",
+    ContentJP = "まあ。では、あまり順調な人生ではなかったんですか？",
+    ContentKR = "음? 그동안 사는 게 많이 팍팍했나 봐요?",
+    ContentTC = "哦？意思是他這些年過得不太好嗎？",
+    GUID = "1E3DF7E8"
+  },
+  ["1E3DF812"] = {
+    Content = "他呀，刚来我们这边的时候还算个小有前途的人物，毕竟是读过书的，懂技术的，和那些大字不识的人不一样，你说对吧？",
+    ContentEN = "When he first came here, he showed promise. Had an education, knew his trade. A cut above the ones who could barely read, if you ask me.",
+    ContentFR = "Quand il est arrivé ici, il avait pourtant un certain avenir devant lui. Il avait étudié, il connaissait son métier. Rien à voir avec tous ceux qui savaient à peine lire. Vous voyez ce que je veux dire ?",
+    ContentJP = "彼も、ここへ来たばかりの頃は将来を嘱望されていたんですよ。何しろ学校を出て技術もある。字も読めない連中とは違いますから。そう思うでしょう？",
+    ContentKR = "여기 처음 왔을 때만 해도, 앞길이 제법 창창했었어요. 가방끈도 나름 길고, 제대로 된 기술까지 가지고 있는데, 당연히 까막눈들하곤 출발선이 다르잖아요?",
+    ContentTC = "他呀，剛來我們這邊的時候還算個小有前途的人物，畢竟是讀過書的，懂技術的，和那些大字不識的人不一樣，你說對吧？",
+    GUID = "1E3DF812"
+  },
+  ["1E3DF83C"] = {
+    Content = "结果呢，俗话都说水往低处流，人往高处走。他却反过来。",
+    ContentEN = "But you know how most people try to climb the ladder? He went the other way.",
+    ContentFR = "Mais bon, normalement, tout le monde cherche à gravir les échelons. Lui, il a réussi à faire exactement l’inverse.",
+    ContentJP = "普通は誰だって、少しでも上を目指すものです。ところが彼だけは、まるで逆だった。",
+    ContentKR = "그런데 말이죠. 남들은 어떻게든 위로 올라가려고 기를 쓰는데, 그 친구는 정반대로 내리막길만 타더라고요.",
+    ContentTC = "結果呢，俗話都說水往低處流，人往高處走。他卻反過來。",
+    GUID = "1E3DF83C"
+  },
+  ["1E3DF866"] = {
+    Content = "和他同时期进来的人呢，一个个高升了。他倒好，现在沦落到锻铁厂当个不起眼的工人。原因呢，也很简单，死脑筋呗。",
+    ContentEN = "Everyone he started with has moved up. Carnot? He actually went backwards. Got himself knocked back down to an ordinary ironworker. The reason's simple: too stubborn for his own good.",
+    ContentFR = "Tous ceux qui sont arrivés en même temps que lui ont fini par monter en grade. Lui ? Il a dégringolé jusqu’à devenir un simple ouvrier sans importance aux Installations de forge. Pourquoi ? C’est très simple : il a la tête dure.",
+    ContentJP = "同じ頃に入った連中は、みんな出世したというのに、彼はいまや鍛鉄工場の名もない工員です。理由は簡単。頭が固すぎたんですよ。",
+    ContentKR = "같이 들어온 동기들은 다들 승진해서 한자리씩 꿰찼는데, 그 친구는 제철소 말단 인부 신세로 곤두박질쳤죠. 딱히 별 이유는 아니고, 사람이 워낙 꽉 막혀서요.",
+    ContentTC = "和他同時期進來的人呢，一個個高升了。他倒好，現在淪落到鍛鐵廠當個不起眼的工人。原因呢，也很簡單，死腦筋唄。",
+    GUID = "1E3DF866"
+  },
+  ["1E3DF890"] = {
+    Content = "他刚来的时候就是典型的那种假清高，总是把大话放在嘴边，搞得自己跟个道德标兵似的，一点都不切实际。什么是实际？很简单——钱呗。",
+    ContentEN = "From day one, it was principles this, principles that. Always acting like he was better than the rest of us. Never understood how things really work around here. Money. Simple as that.",
+    ContentFR = "À son arrivée, c’était déjà le genre à jouer les saints. Toujours à débiter de grands principes, comme s’il était la vertu incarnée, sans jamais avoir les pieds sur terre. Et la réalité, c’est quoi ? Très simple : l’argent.",
+    ContentJP = "入ったばかりの頃から、いかにもお高くとまった潔癖屋でね。大層な理想ばかり口にして、まるで道徳のお手本にでもなったつもり。現実がまるで見えていないんです。現実とは何か？簡単ですよ――金です。",
+    ContentKR = "처음 들어올 때부터 혼자 고상한 척, 잘난 척은 다 떨면서 인격자 행세를 해놓고, 세상 물정은 전혀 몰랐던 거예요. 현실에서 중요한 게 뭔가요? 바로, 돈. 돈이잖아요?",
+    ContentTC = "他剛來的時候就是典型的那種假清高，總是把大話放在嘴邊，搞得自己跟個道德標兵似的，一點都不切實際。什麼是實際？很簡單——錢唄。",
+    GUID = "1E3DF890"
+  },
+  ["1E3DF8BA"] = {
+    Content = "死工资哪养活得了人。为了一家老小能滋润地活，大伙多多少少都得找点灰色收入。结果任何事碰上他都会被搞黄，上面受不了，就只能把他发配得远远的。",
+    ContentEN = "Around here, wages alone aren't enough to give your family a decent life. You need a little something on the side. Doesn't have to be strictly above board — everyone here does it. But Carnot kept getting in the way, so eventually the bosses had enough and packed him off somewhere out of sight.",
+    ContentFR = "Un salaire normal, ça ne suffit pas pour faire vivre toute une famille correctement. Alors tout le monde se débrouille pour gagner quelques revenus à côté, plus ou moins propres. Mais dès que Carnot mettait le nez dans une affaire, il la faisait capoter. À la fin, les supérieurs n’en pouvaient plus et l’ont envoyé travailler le plus loin possible.",
+    ContentJP = "安月給だけで家族を食わせられるものですか。少しでもいい暮らしをさせようと思えば、誰だって多少は裏で稼いでいる。なのに、彼が関わると全部ご破算だ。上も愛想を尽かして、遠くへ追いやったというわけです。",
+    ContentKR = "월급 가지곤 살림이 팍팍한 게 당연하고, 다들 좀 번듯하게 살아 보겠다고 눈치껏 뒷돈이라도 챙기는데, 그 친구는 거기다 족족 초를 쳐내니까, 결국 윗선 눈밖에 나서 멀리 내쳐 버렸죠.",
+    ContentTC = "死工資哪養活得了人。為了一家老小能滋潤地活，大夥多多少少都得找點灰色收入。結果任何事碰上他都會被搞黃，上面受不了，就只能把他發配得遠遠的。",
+    GUID = "1E3DF8BA"
+  },
+  ["1E3DF8E4"] = {
+    Content = "啊真是的……十几年前听我姐形容他就是这个性格，没想到这么多年都改不了。",
+    ContentEN = "Oh, honestly... That's exactly how my sister described him all those years ago. He hasn't changed a bit.",
+    ContentFR = "Ah là là... Ma sœur me disait déjà qu’il était comme ça il y a plus de dix ans. Dire qu’il n’a pas changé d’un poil depuis tout ce temps.",
+    ContentJP = "もう……姉から聞いた10年以上前の彼そのまま。何年たっても変わらないのね。",
+    ContentKR = "어휴... 세월이 지나서 좀 달라졌을까 싶었는데, 10년 전에 언니한테 들었던 그 성격 그대로네요.",
+    ContentTC = "啊真是的……十幾年前聽我姐形容他就是這個性格，沒想到這麼多年都改不了。",
+    GUID = "1E3DF8E4"
+  },
+  ["1E3DF90E"] = {
+    Content = "有个纺织女工跟了他，得了病没钱治，早早去世了。留下他和他儿子，他儿子也是倒霉催的，小小年纪就得去擦钢架。",
+    ContentEN = "He ended up marrying a woman from the textile mill. She fell ill, and they couldn't afford the treatment. Died young, leaving him with their boy. Poor little lad — already out there scrubbing steel girders at his age.",
+    ContentFR = "Une ouvrière du textile s’est mise avec lui. Elle est tombée malade, mais ils n’avaient pas de quoi payer les soins, alors elle est morte jeune. Elle l’a laissé seul avec leur fils. Et le pauvre gosse n’a pas eu plus de chance : il a dû se mettre à nettoyer des structures d’acier alors qu’il était encore tout petit.",
+    ContentJP = "その後、紡績工の女性と所帯を持ったんですが、彼女は病気になっても治療費が払えず、早くに亡くなりました。残されたのは彼と息子だけ。その息子も気の毒なもので、幼い頃から鉄骨磨きで稼ぐ羽目になって。",
+    ContentKR = "방직 공장 다니는 여자랑 가정을 꾸렸지만, 여자가 병에 걸렸고, 결국 약값이 없어서 카르노랑 아들만 남기고 세상을 떠났어요. 그런데 그 아들도 참 박복해서, 그 나이에 돈 때문에 철골을 닦고 있죠.",
+    ContentTC = "有個紡織女工跟了他，得了病沒錢治，早早去世了。留下他和他兒子，他兒子也是倒霉催的，小小年紀就得去擦鋼架。",
+    GUID = "1E3DF90E"
+  },
+  ["1E3DF938"] = {
+    Content = "我听说他最近缺一大笔钱，和这件事情有关吗？",
+    ContentEN = "I heard he's desperate for money at the moment. Do you know what that's about?",
+    ContentFR = "J’ai entendu dire qu’il avait récemment besoin d’une grosse somme d’argent. Ça aurait un rapport avec tout ça ?",
+    ContentJP = "彼が最近、大金を必要としていると聞きました。それも関係があるんですか？",
+    ContentKR = "방금 말씀하신 집안 사정 때문에, 그 사람이 요즘 들어 목돈을 마련하려고 하는 건가요?",
+    ContentTC = "我聽說他最近缺一大筆錢，和這件事情有關嗎？",
+    GUID = "1E3DF938"
+  },
+  ["1E3DF962"] = {
+    Content = "是有这回事，不过具体我就不太清楚了。",
+    ContentEN = "He is, yeah. No idea what for, though.",
+    ContentFR = "Oui, j’en ai entendu parler. Mais je ne connais pas vraiment les détails.",
+    ContentJP = "そうらしいですが、詳しいことまでは知りませんね。",
+    ContentKR = "여기저기 손 벌리고 다니는 건 맞는데, 뭐 때문인지는 저도 잘 모르겠어요.",
+    ContentTC = "是有這回事，不過具體我就不太清楚了。",
+    GUID = "1E3DF962"
+  },
+  ["1E3DF98C"] = {
+    Content = "借钱嘛，都知道是一件有去无回的事情，所以我最近离他躲得远远的，怕被他缠上了不好拒绝。",
+    ContentEN = "We all know how it goes — lend someone money and you never see it again. I've been giving him a wide berth lately. If he corners me and asks, it'd be hard to say no.",
+    ContentFR = "Vous savez ce qu’on dit des prêts : l’argent part, mais il ne revient jamais. Alors ces derniers temps, j’évite soigneusement Carnot. J’ai pas envie qu’il me tombe dessus pour me demander de l’argent et de me retrouver incapable de lui dire non.",
+    ContentJP = "金を貸しても、戻ってこないのは目に見えています。だから最近は、絡まれて断れなくなる前に、なるべく近づかないようにしているんです。",
+    ContentKR = "돈은, 빌려 주면 받을 생각을 말아야 한다고들 하잖아요. 괜히 엮여서 돈 빌려 달라고 매달리면 거절하기도 난감하니까, 요즘은 아예 멀찍이 피해다녀요.",
+    ContentTC = "借錢嘛，都知道是一件有去無回的事情，所以我最近離他躲得遠遠的，怕被他纏上了不好拒絕。",
+    GUID = "1E3DF98C"
+  },
+  ["1E3DF9B6"] = {
+    Content = "毕竟大家还是抬头不见低头见的关系，伤了和气也不好嘛。你说对吧？",
+    ContentEN = "We still see each other every day, after all. No point making things awkward between us. You know what I mean?",
+    ContentFR = "Après tout, on continue à se croiser tous les jours. Ce serait dommage de gâcher nos bonnes relations, non ?",
+    ContentJP = "毎日顔を合わせる仲ですから、気まずくなるのも困りますしね。そうでしょう？",
+    ContentKR = "매일 오며 가며 얼굴 보고 지내는 사이인데, 감정 상해서 껄끄러워지면 서로 좋을 게 뭐 있겠어요. 안 그래요?",
+    ContentTC = "畢竟大家還是抬頭不見低頭見的關係，傷了和氣也不好嘛。你說對吧？",
+    GUID = "1E3DF9B6"
+  },
+  ["1E3DF9E0"] = {
+    Content = "我了解得差不多了，谢啦，朋友。",
+    ContentEN = "That tells me plenty. Thanks. You've been a huge help.",
+    ContentFR = "Je crois que j’en sais suffisamment. Merci, mon ami.",
+    ContentJP = "だいたい分かったわ。ありがとう。",
+    ContentKR = "이제 어느 정도 감이 잡히네요, 감사해요.",
+    ContentTC = "我了解得差不多了，謝啦，朋友。",
+    GUID = "1E3DF9E0"
+  },
+  ["1E3DFA0A"] = {
+    Content = "哪里哪里！你带我吃了这口惊天大瓜，我谢谢你还来不及呢！",
+    ContentEN = "Not at all! I should be thanking you for a story that juicy!",
+    ContentFR = "Mais de rien ! Après le potin monumental que vous venez de m’offrir, c’est plutôt moi qui devrais vous remercier !",
+    ContentJP = "とんでもない！こんな特大の噂話を聞かせてもらったんです。お礼を言うのは私のほうですよ！",
+    ContentKR = "천만에요! 안 그래도 심심하던 참에 이런 기막힌 이야깃거리를 알려 주셨는데, 오히려 제가 더 감사하죠!",
+    ContentTC = "哪裡哪裡！你帶我吃了這口驚天大瓜，我謝謝你還來不及呢！",
+    GUID = "1E3DFA0A"
+  },
+  ["1E3DFA34"] = {
+    Content = "年轻时有个富家小姐对象……被家里拆散……嘿嘿嘿……真是人不可貌相……",
+    ContentEN = "A rich girl in love with him when he was young... Her family forced them apart... Hehehe... You really can't judge a book by its cover...",
+    ContentFR = "Une fille de bonne famille quand il était jeune... séparés de force par les parents... Héhéhé... Comme quoi, il ne faut vraiment pas se fier aux apparences...",
+    ContentJP = "若い頃は、裕福なお嬢様と恋仲で……家族に引き裂かれた……ふふふ……人は見かけによらないものですねえ……",
+    ContentKR = "한창 때 부잣집 아가씨랑 연애를 했는데... 집안에서 억지로 헤어지게 만들었단 거지... 후후후... 역시 사람은 겉만 봐선 모른다니까...",
+    ContentTC = "年輕時有個富家小姐對象……被家裡拆散……嘿嘿嘿……真是人不可貌相……",
+    GUID = "1E3DFA34"
+  },
+  ["1E3E0508"] = {
+    Content = "怎么样，他的经历了解得差不多了吧？",
+    ContentEN = "Well? Got his life story figured out?",
+    ContentFR = "Alors, ça y est ? On sait à peu près tout sur lui ?",
+    ContentJP = "どうだ？あいつの身の上は、だいたいつかめたんだろう？",
+    ContentKR = "어때, 그 녀석 사정은 대충 다 알아봤어?",
+    ContentTC = "怎麼樣，他的經歷了解得差不多了吧？",
+    GUID = "1E3E0508"
+  },
+  ["1E3E0532"] = {
+    Content = "大差不差。除了一点，他赌钱的原因。",
+    ContentEN = "More or less. Except for one thing: why he started gambling.",
+    ContentFR = "À peu près. Il reste juste un point : pourquoi il s’est mis à jouer.",
+    ContentJP = "だいたいね。あとひとつ、彼が賭けに手を出した理由だけ。",
+    ContentKR = "대충 어떻게 된 건지는 알겠어. 어쩌다 도박에 손을 대기 시작한 건지만 빼고.",
+    ContentTC = "大差不差。除了一點，他賭錢的原因。",
+    GUID = "1E3E0532"
+  },
+  ["1E3E055C"] = {
+    Content = "这是个老实人，近期也没摊上什么事，为什么突然赌钱？搞清楚这点，就差不多了。",
+    ContentEN = "He's always played it straight, and nothing's changed lately that would explain this. So why start gambling now? Figure that out, and we should have what we need.",
+    ContentFR = "C’est un homme honnête, et il ne lui est rien arrivé de particulier récemment. Alors pourquoi se mettre soudain à jouer ? Une fois qu’on aura compris ça, on aura fait le tour.",
+    ContentJP = "あれほど真面目で、最近とくに災難があったわけでもない人が、なぜ急に賭け事を？そこまで分かれば十分よ。",
+    ContentKR = "꽉 막혔다고 할 만큼 성실한 사람인 데다가, 요즘 딱히 별일도 없었다는데, 왜 뜬금없이 도박에 손을 댔을까? 그 이유만 알아내면 거의 다 끝나.",
+    ContentTC = "這是個老實人，近期也沒攤上什麼事，為什麼突然賭錢？搞清楚這點，就差不多了。",
+    GUID = "1E3E055C"
+  },
+  ["1E3E0586"] = {
+    Content = "这得上哪问去！我说，凡事都要刨根问底也是一种毛病。",
+    ContentEN = "And how exactly are we supposed to find that out? Do you have some kind of condition that won't let you leave anything alone?",
+    ContentFR = "Et tu veux qu’on aille demander ça où ? Je te jure, vouloir tout savoir dans les moindres détails, ça devient une maladie.",
+    ContentJP = "そんなこと、誰に聞けっていうんだ！何でも根掘り葉掘り調べるのも悪い癖だぞ。",
+    ContentKR = "그걸 어디 가서 알아내겠단 거야! 참나, 꼭 뭐 하나 그냥 넘어가는 법이 없냐?",
+    ContentTC = "這得上哪問去！我說，凡事都要刨根問底也是一種毛病。",
+    GUID = "1E3E0586"
+  },
+  ["1E3E05B0"] = {
+    Content = "让我看看……啊，有了。那个人昨晚在赌场出现过。",
+    ContentEN = "Let's see... Ah. See him over there? He was at the game last night.",
+    ContentFR = "Laisse-moi voir... Ah, trouvé. Cet homme était au casino hier soir.",
+    ContentJP = "そうね……あ、いた。昨夜、賭場にいた男よ。",
+    ContentKR = "어디 보자... 아, 맞다. 저 사람, 어제 도박하는 데 있었어.",
+    ContentTC = "讓我看看……啊，有了。那個人昨晚在賭場出現過。",
+    GUID = "1E3E05B0"
+  },
+  ["1E3E05DA"] = {
+    Content = "别人的眼睛都直直盯着赌桌，只有他抱着双手一脸严肃，打量着四周，一看就是庄家手底下的打手。",
+    ContentEN = "Everyone else had their eyes glued to the table. He just stood there with his arms folded, keeping an eye on the room. He's clearly their muscle.",
+    ContentFR = "Tous les autres avaient les yeux rivés sur la table. Lui, il était le seul à rester les bras croisés, l’air sérieux, à surveiller les alentours. Ça crève les yeux que c’est un homme de main du patron.",
+    ContentJP = "みんなが卓に釘づけになる中、あの男だけは腕を組んで険しい顔をしながら、辺りを見張っていた。どう見ても胴元の用心棒ね。",
+    ContentKR = "다들 테이블에 정신이 팔려 있는데, 저 사람 혼자만 팔짱 딱 끼고 주변을 감시하고 있지. 즉, 도박장 관리자 밑에서 일하는 주먹이야.",
+    ContentTC = "別人的眼睛都直直盯著賭桌，只有他抱著雙手一臉嚴肅，打量著四周，一看就是莊家手底下的打手。",
+    GUID = "1E3E05DA"
+  },
+  ["1E3E0604"] = {
+    Content = "不过嘛，这种硬骨头，撬开他的嘴有点费时费力。",
+    ContentEN = "Doesn't look like much of a talker, though. Could take all day to get anything out of him.",
+    ContentFR = "Mais bon... Avec ce genre de dur à cuire, ça prend du temps de lui délier la langue.",
+    ContentJP = "でも、ああいう強情そうな男の口を割らせるには、少し骨が折れそう。",
+    ContentKR = "닳고 닳은 인간일 테니까, 입 열게 만들려면 여러모로 힘들겠네.",
+    ContentTC = "不過嘛，這種硬骨頭，撬開他的嘴有點費時費力。",
+    GUID = "1E3E0604"
+  },
+  ["1E3E062E"] = {
+    Content = "为了提高效率，让我们略施手段，加快一点调查进度吧～",
+    ContentEN = "Might have to speed things along with a little \"encouragement\".",
+    ContentFR = "Alors, pour gagner du temps, employons une petite méthode pour faire avancer l’enquête plus vite~",
+    ContentJP = "時間を無駄にしないよう、ちょっとした工夫で調査を早めましょうか～",
+    ContentKR = "효율도 올릴 겸, 살짝 요령을 부려 볼까나~",
+    ContentTC = "為了提高效率，讓我們略施手段，加快一點調查進度吧～",
+    GUID = "1E3E062E"
+  },
+  ["1E3E1570"] = {
+    Content = "擦身而过的瞬间，卡嘉在斗篷底下将扳钳轻轻抵在了男人的腰上。",
+    ContentEN = "As Katya brushes past the man, she presses her wrench into his side beneath the cover of her cloak.",
+    ContentFR = "Au moment où ils se croisèrent, Katya glissa discrètement une pince sous sa cape et la posa contre la taille de l’homme.",
+    ContentJP = "すれ違いざま、カーチャはマントの下からパイプレンチを伸ばし、男の脇腹へそっと押し当てた。",
+    ContentKR = "스쳐 지나가는 순간, 카지아는 망토 자락 밑에서 렌치를 꺼내 남자의 옆구리에 지그시 밀어 넣었다.",
+    ContentTC = "擦身而過的瞬間，卡嘉在斗篷底下將扳鉗輕輕抵在了男人的腰上。",
+    GUID = "1E3E1570"
+  },
+  ["1E3E159A"] = {
+    Content = "这是人家特制的扳钳，钳口可是很锋利的哟，轻轻松松就能在你的身体上开一个对穿的大洞。",
+    ContentEN = "Custom-made wrench. Feel those jaws? Nice and sharp, aren't they? One squeeze and they'll bite right in.",
+    ContentFR = "C’est une pince spécialement conçue pour moi. Ses mâchoires sont très tranchantes, tu sais~ Il suffirait d’un rien pour te percer de part en part.",
+    ContentJP = "私の特注品よ。この挟み口はとっても鋭くてね、あなたの体くらいなら簡単に風穴を開けられるの。",
+    ContentKR = "당신 옆구리에 이거, 내가 날을 아주 날카롭게 벼려 놓은 렌치거든? 슥 밀어넣으면 당신 몸에 바람 구멍 생기는 건 일도 아니야.",
+    ContentTC = "這是人家特製的扳鉗，鉗口可是很鋒利的喲，輕輕鬆鬆就能在你的身體上開一個對穿的大洞。",
+    GUID = "1E3E159A"
+  },
+  ["1E3E15C4"] = {
+    Content = "所以嘛，为了我们双方的便利，配合一点，不要出声。好不好？",
+    ContentEN = "So let's make this easy for both of us. Cooperate, keep your voice down, and we won't have a problem. All right?",
+    ContentFR = "Alors, pour nous faciliter les choses à tous les deux, sois gentil, coopère et ne fais pas de bruit. D’accord ?",
+    ContentJP = "だから、お互い面倒を避けるためにも協力して。声は出さないでね。いい子にできる？",
+    ContentKR = "그러니까, 서로 좋은 게 좋은 거니까 조용히 하고 순순히 협조해, 알겠지?",
+    ContentTC = "所以嘛，為了我們雙方的便利，配合一點，不要出聲。好不好？",
+    GUID = "1E3E15C4"
+  },
+  ["1E3E15EE"] = {
+    Content = "——你是谁？",
+    ContentEN = "...Who are you?",
+    ContentFR = "Qui es-tu ?",
+    ContentJP = "――何者だ？",
+    ContentKR = "...뭐 하는 녀석이냐?",
+    ContentTC = "——你是誰？",
+    GUID = "1E3E15EE"
+  },
+  ["1E3E1618"] = {
+    Content = "同行，讨债的。",
+    ContentEN = "Same business, more or less. I collect debts.",
+    ContentFR = "Même milieu que toi. Je viens recouvrer une dette.",
+    ContentJP = "同業者よ。借金の取り立て。",
+    ContentKR = "당신이랑 똑같아. 추심꾼이지, 뭐.",
+    ContentTC = "同行，討債的。",
+    GUID = "1E3E1618"
+  },
+  ["1E3E1642"] = {
+    Content = "放心，我们没什么利益冲突，我问完几个问题就走。",
+    ContentEN = "Relax. I'm not here to step on your toes. Just a few questions, then I'll be on my way.",
+    ContentFR = "Rassure-toi, nos intérêts ne sont pas en conflit. Je te pose quelques questions et je m’en vais.",
+    ContentJP = "安心して。あなたたちと争うつもりはないわ。いくつか質問に答えてくれたら、すぐに消えるから。",
+    ContentKR = "너희랑 밥그릇 싸움할 생각은 없으니까 긴장 풀어. 대답 몇 개만 해 주면 바로 사라져 줄게.",
+    ContentTC = "放心，我們沒什麼利益衝突，我問完幾個問題就走。",
+    GUID = "1E3E1642"
+  },
+  ["1E3E166C"] = {
+    Content = "你问吧。",
+    ContentEN = "Ask.",
+    ContentFR = "Vas-y.",
+    ContentJP = "聞け。",
+    ContentKR = "좋다.",
+    ContentTC = "你問吧。",
+    GUID = "1E3E166C"
+  },
+  ["1E3E1696"] = {
+    Content = "卡诺，这个男人，你知道吧？",
+    ContentEN = "Carnot. You know him?",
+    ContentFR = "Carnot. Tu connais cet homme, pas vrai ?",
+    ContentJP = "カルノーという男、知っているでしょう？",
+    ContentKR = "카르노라는 녀석, 알지?",
+    ContentTC = "卡諾，這個男人，你知道吧？",
+    GUID = "1E3E1696"
+  },
+  ["1E3E16C0"] = {
+    Content = "他借了我们家主人一大笔钱，到期不还，让我们家主人很是恼火。",
+    ContentEN = "He owes my boss a sizeable sum. Payment's overdue, and my boss is losing patience.",
+    ContentFR = "Il a emprunté une grosse somme à notre patron et n’a pas remboursé à l’échéance. Autant te dire que notre patron n’est pas ravi.",
+    ContentJP = "あの男は、私たちの主人から大金を借りたまま返さない。主人はたいそうご立腹なの。",
+    ContentKR = "내가 모시는 분한테 돈을 잔뜩 빌려가 놓곤 갚을 생각을 안 하니까, 그분 심기가 아주 불편해지셨어.",
+    ContentTC = "他借了我們家主人一大筆錢，到期不還，讓我們家主人很是惱火。",
+    GUID = "1E3E16C0"
+  },
+  ["1E3E16EA"] = {
+    Content = "他昨天出现在了你们的赌场，我们家主人非常需要知道他把这笔钱花到哪去了，好做下一步打算。把你知道的信息一五一十地告诉我。",
+    ContentEN = "He was at your game yesterday. Before we decide what to do with him, we need to know where his money's been going. Tell me everything you know.",
+    ContentFR = "Il s’est présenté dans votre casino hier. Notre patron tient vraiment à savoir où est passé son argent avant de décider de la suite. Alors raconte-moi tout ce que tu sais, dans les moindres détails.",
+    ContentJP = "昨日、あなたたちの賭場に現れたそうね。金を何に使ったのか、主人は次の手を考えるために知りたがっている。知っていることを、残らず話しなさい。",
+    ContentKR = "그런데 녀석이 어제 너희 도박장에 나타났단 말이지. 여기서 돈을 다 날려 먹었는지, 딴 주머니를 찬 건지 알아야 이쪽도 뭘 할 거 아니겠어? 뜸 들이지 말고 아는 대로 말해.",
+    ContentTC = "他昨天出現在了你們的賭場，我們家主人非常需要知道他把這筆錢花到哪去了，好做下一步打算。把你知道的資訊一五一十地告訴我。",
+    GUID = "1E3E16EA"
+  },
+  ["1E3E1714"] = {
+    Content = "那你可能要失望了。他前两天才出现在赌局上，是个新客。",
+    ContentEN = "Then you've come to the wrong place. He's only been coming around for two nights. New face.",
+    ContentFR = "Alors tu risques d’être déçue. Il n’a commencé à venir jouer qu’il y a deux jours. C’est un nouveau.",
+    ContentJP = "期待には沿えそうにない。あの男が賭場へ来たのは、つい2日前だ。新顔だよ。",
+    ContentKR = "그렇다면 실망이 크겠군. 그 녀석은 겨우 이틀 전부터 여기 얼씬거리기 시작한 뜨내기 손님이거든.",
+    ContentTC = "那你可能要失望了。他前兩天才出現在賭局上，是個新客。",
+    GUID = "1E3E1714"
+  },
+  ["1E3E173E"] = {
+    Content = "过去的两个晚上，他几乎没怎么跟注，也拒绝了我们提供的放款。",
+    ContentEN = "Hardly put any money down either night. Wouldn't take the credit we offered him, for that matter.",
+    ContentFR = "Ces deux dernières nuits, il n’a presque jamais suivi les mises et il a refusé le crédit qu’on lui proposait.",
+    ContentJP = "この2晩、ほとんど賭けに乗らず、こちらが持ちかけた貸し付けも断った。",
+    ContentKR = "그런데 이틀 동안 돈도 별로 안 걸고, 꽁짓돈을 대주겠다고 해도 딱 잘라 거절하더군.",
+    ContentTC = "過去的兩個晚上，他幾乎沒怎麼跟注，也拒絕了我們提供的放款。",
+    GUID = "1E3E173E"
+  },
+  ["1E3E1768"] = {
+    Content = "老板已经下了逐客令，要是今晚他依然这样行事，就要我们把他赶出去，不要干扰了赌场的正常运营。",
+    ContentEN = "Boss has already given the word. If it's the same story tonight, he's out. Can't have him taking up a seat and barely playing.",
+    ContentFR = "Le patron a déjà donné ses ordres. S’il recommence ce soir, on le met dehors. Pas question qu’il perturbe les affaires du casino.",
+    ContentJP = "もう胴元から追い出せと命じられている。今夜も同じなら、商売の邪魔になる前に放り出すつもりだ。",
+    ContentKR = "우리 사장이, 오늘 밤에도 녀석이 같은 짓을 한다면, 물 흐리기 전에 당장 쫓아내라고 엄포까지 놨지.",
+    ContentTC = "老闆已經下了逐客令，要是今晚他依然這樣行事，就要我們把他趕出去，不要干擾了賭場的正常運營。",
+    GUID = "1E3E1768"
+  },
+  ["1E3E1792"] = {
+    Content = "我能提供的信息只有这么多了。虽然不知道他把你老板的那笔钱花在了哪里，但肯定与我们赌场无关。",
+    ContentEN = "That's all I can tell you. Don't know where your boss's money went, but it didn't end up in our pockets.",
+    ContentFR = "C’est tout ce que je peux te dire. Je ne sais pas où est passé l’argent qu’il doit à ton patron, mais une chose est sûre : notre casino n’a rien à voir là-dedans.",
+    ContentJP = "話せるのはそれだけだ。お前たちの主人から借りた金をどこへ使ったかは知らないが、うちの賭場とは無関係だ。",
+    ContentKR = "내가 말해 줄 수 있는 건 여기까지다. 녀석이 너희 사장 돈을 어디다 썼는지 모르겠지만, 우리하곤 아무 관계도 없어.",
+    ContentTC = "我能提供的資訊只有這麼多了。雖然不知道他把你老闆的那筆錢花在了哪裡，但肯定與我們賭場無關。",
+    GUID = "1E3E1792"
+  },
+  ["1E3E17BC"] = {
+    Content = "原来如此原来如此，冒犯你真是不好意思啦。",
+    ContentEN = "I see. Sorry to trouble you.",
+    ContentFR = "Je vois, je vois~ Désolée pour ce petit dérangement.",
+    ContentJP = "なるほど、よく分かったわ。脅かしてごめんなさいね。",
+    ContentKR = "어머나, 그랬구나. 이런 짓 해서 미안해.",
+    ContentTC = "原來如此原來如此，冒犯你真是不好意思啦。",
+    GUID = "1E3E17BC"
+  },
+  ["1E3E17E6"] = {
+    Content = "不过呢，你在我们离开后也不要做什么出格的事情，不然我不介意炸掉你们的地盘，给你看点痛快的。",
+    ContentEN = "One more thing. Let's keep this little chat between us. If word gets around, I might have to blow that lovely little gambling den of yours sky-high. And that would be such a shame.",
+    ContentFR = "Par contre, une fois qu’on sera partis, évite de faire quoi que ce soit de stupide. Sinon, je n’aurai aucun scrupule à faire sauter votre repaire. Ça te donnera quelque chose d’intéressant à regarder.",
+    ContentJP = "ただし、私たちが去ったあとも余計な真似はしないこと。さもないと、あなたたちの縄張りごと吹き飛ばして、派手な花火を見せてあげるわ。",
+    ContentKR = "그런데, 너희 구역이 시원하게 날아가는 걸 보고 싶은 게 아니라면, 우리 가고 나서 허튼 짓 하지 마.",
+    ContentTC = "不過呢，你在我們離開後也不要做什麼出格的事情，不然我不介意炸掉你們的地盤，給你看點痛快的。",
+    GUID = "1E3E17E6"
+  },
+  ["1E3E1810"] = {
+    Content = "大家都是同行，这点规矩还是懂得吧？",
+    ContentEN = "Professional courtesy. You know how this works.",
+    ContentFR = "On est du même milieu. Tu connais les règles, pas vrai ?",
+    ContentJP = "同業者なら、それくらいの作法は分かるでしょう？",
+    ContentKR = "너나 나나, 이 동네 규칙은 잘 알잖아?",
+    ContentTC = "大家都是同行，這點規矩還是懂得吧？",
+    GUID = "1E3E1810"
+  },
+  ["1E3E183A"] = {
+    Content = "男人沉默地点了点头，任由二人走出了视线。",
+    ContentEN = "The man gives a silent nod and watches the two disappear into the crowd.",
+    ContentFR = "L’homme acquiesça en silence et les regarda s’éloigner sans rien faire.",
+    ContentJP = "男は黙ってうなずき、2人が視界から消えるまで見送った。",
+    ContentKR = "남자는 조용히 고개를 끄덕이며, 시야에서 완전히 사라질 때까지 두 사람의 뒷모습을 응시했다.",
+    ContentTC = "男人沉默地點了點頭，任由二人走出了視線。",
+    GUID = "1E3E183A"
+  },
+  ["1E3E25D8"] = {
+    Content = "该打听的消息都已经差不多了，回去找我们的大工程师吧～",
+    ContentEN = "We've got just about everything we need. Time to pay our dear engineer another visit.",
+    ContentFR = "On a presque tout ce qu’il nous faut. Retournons voir notre cher ingénieur~",
+    ContentJP = "必要な情報は、ほとんど集まったわ。戻って、例の大技師さんに会いましょう～",
+    ContentKR = "필요한 정보는 거의 다 알아냈으니까, 이제 그 대단하신 기술자님을 만나러 가 보자.",
+    ContentTC = "該打聽的訊息都已經差不多了，回去找我們的大工程師吧～",
+    GUID = "1E3E25D8"
+  },
+  ["1E3E2602"] = {
+    Content = "这就够了吗？！关于那家伙赌钱的理由，还什么都没问出来呢！",
+    ContentEN = "That's it? But we still don't know why he started gambling!",
+    ContentFR = "C’est tout ?! On ne sait toujours pas pourquoi ce type s’est mis à jouer !",
+    ContentJP = "こんなんでいいのか！？あいつが賭け事を始めた理由は、何ひとつ分かっていないぞ！",
+    ContentKR = "이걸로 끝이라고?! 녀석이 왜 도박판에 기웃거리기 시작했는지는 아직 쥐뿔도 못 알아냈잖아!",
+    ContentTC = "這就夠了嗎？！關於那傢伙賭錢的理由，還什麼都沒問出來呢！",
+    GUID = "1E3E2602"
+  },
+  ["1E3E262C"] = {
+    Content = "怎么，你还不满足？胃口真大呢～",
+    ContentEN = "Oh? Still not satisfied? My, look who's suddenly obsessed with the details...",
+    ContentFR = "Quoi, ça ne te suffit toujours pas ? Quel appétit~",
+    ContentJP = "まだ足りないの？ずいぶん欲張りなのね～",
+    ContentKR = "어라, 아직도 성에 안 차? 욕심도 참 많네.",
+    ContentTC = "怎麼，你還不滿足？胃口真大呢～",
+    GUID = "1E3E262C"
+  },
+  ["1E3E2656"] = {
+    Content = "不不不，你还是饶了我吧。",
+    ContentEN = "All right, all right. Don't start.",
+    ContentFR = "Non, non, oublie. Épargne-moi ça.",
+    ContentJP = "いやいや、もう勘弁してくれ。",
+    ContentKR = "아니, 관두자. 이제 나 좀 그만 들볶아.",
+    ContentTC = "不不不，你還是饒了我吧。",
+    GUID = "1E3E2656"
+  },
+  ["1E3E3640"] = {
+    Content = "啊，你们是上头派来检视新型列车开发进度的吗？",
+    ContentEN = "Oh. Are you here to check how the new locomotive's coming along?",
+    ContentFR = "Ah, vous êtes envoyés par la hiérarchie pour voir où en est le développement du nouveau train ?",
+    ContentJP = "あの、上から新型列車の開発状況を確認しに来た方々ですか？",
+    ContentKR = "아, 혹시 윗분들이 신형 열차 개발 진행 상황 확인차 보내신 분들인가요?",
+    ContentTC = "啊，你們是上頭派來檢視新型列車開發進度的嗎？",
+    GUID = "1E3E3640"
+  },
+  ["1E3E366A"] = {
+    Content = "哟，挺机灵嘛，卡诺师傅，省得我们自我介绍了。",
+    ContentEN = "Well, aren't you sharp, Carnot? Saves us the trouble of explaining ourselves.",
+    ContentFR = "Oh, pas mal, maître Carnot. Vous nous épargnez les présentations.",
+    ContentJP = "あら、察しがいいわね、カルノー親方。自己紹介の手間が省けたわ。",
+    ContentKR = "어라, 눈치가 빠른걸, 카르노 씨. 덕분에 번거롭게 자기소개는 안 해도 되겠어.",
+    ContentTC = "喲，挺機靈嘛，卡諾師傅，省得我們自我介紹了。",
+    GUID = "1E3E366A"
+  },
+  ["1E3E3694"] = {
+    Content = "不好意思，我这里东西有点乱，让我收拾一下……",
+    ContentEN = "Sorry, it's a bit of a mess in here. Let me tidy up...",
+    ContentFR = "Désolé, c’est un peu en désordre ici. Laissez-moi ranger un peu...",
+    ContentJP = "すみません、散らかっていて……すぐに片づけます……",
+    ContentKR = "주변이 워낙 어수선해서 죄송해요. 얼른 제가 좀 치울...",
+    ContentTC = "不好意思，我這裡東西有點亂，讓我收拾一下……",
+    GUID = "1E3E3694"
+  },
+  ["1E3E36BE"] = {
+    Content = "……对了。那个，工头通知近期有身份不明的人员混迹在百花车站内，让大家都提高警惕。不好意思，虽然可能有点麻烦，但是请你们出示一下证件。",
+    ContentEN = "...Oh, one thing. The foreman said there've been some strangers hanging around Bloomfield Station. Told us all to keep our eyes open. Sorry to trouble you, but could I see your papers?",
+    ContentFR = "... Ah, au fait. Le contremaître nous a prévenus que des individus non identifiés rôdaient récemment dans la Gare des Cent-Fleurs et nous a demandé de rester sur nos gardes. Désolé de vous embêter avec ça, mais pourriez-vous me montrer vos papiers ?",
+    ContentJP = "……そうだ。最近、身元不明の者がフラワー駅に紛れ込んでいるから、警戒するよう現場監督に言われていまして。お手数ですが、身分証を見せていただけますか？",
+    ContentKR = "...참, 그게, 작업반장님이 요즘 역 안에 수상한 사람이 돌아다니니까 다들 정신 똑바로 차리라고 하셔서 그런데, 번거로우시겠지만 신분증 좀 보여주실 수 있을까요?",
+    ContentTC = "……對了。那個，工頭通知近期有身份不明的人員混跡在百花車站內，讓大家都提高警惕。不好意思，雖然可能有點麻煩，但是請你們出示一下證件。",
+    GUID = "1E3E36BE"
+  },
+  ["1E3E36E8"] = {
+    Content = "理解理解，按规章制度办事嘛，有点警惕心是好事。让我看看证件放在哪了……",
+    ContentEN = "Of course. Rules are rules. Good to see you're being careful. Now, where did I put them...?",
+    ContentFR = "Je comprends, je comprends. Le règlement, c’est le règlement. Un peu de prudence ne fait jamais de mal. Voyons voir où j’ai mis mes papiers...",
+    ContentJP = "ええ、もちろん。規則どおりに仕事をするのは大切だもの。身分証は、どこへ入れたかしら……",
+    ContentKR = "물론이지, 이해해. 다 규정대로 하자는 건데, 뭐 조심해서 나쁠 건 없지. 어디 보자, 신분증을 어디 뒀더라...",
+    ContentTC = "理解理解，按規章制度辦事嘛，有點警惕心是好事。讓我看看證件放在哪了……",
+    GUID = "1E3E36E8"
+  },
+  ["1E3E3712"] = {
+    Content = "不用麻烦了，卡诺师傅，我们不是帝国派来的人。恰恰相反，我很清楚你怎么被他们对待、利用——以及抛弃。",
+    ContentEN = "Don't bother. Carnot, we're not with the Empire. Far from it. We know what they did to you — used you, then tossed you aside.",
+    ContentFR = "Pas la peine, maître Carnot. Nous ne sommes pas envoyés par l’Empire. Bien au contraire, je sais parfaitement comment ils vous ont traité, exploité... puis abandonné.",
+    ContentJP = "その必要はありません、カルノー親方。我々は帝国の者ではない。むしろ、連中があなたをどう扱い、利用し、そして捨てたか――よく知る者です。",
+    ContentKR = "이럴 필요 없어, 카르노 씨. 우리는 제국에서 보낸 놈들이 아니거든. 오히려 녀석들이 널 어떻게 부려먹고, 이용하고... 끝내 내팽개쳤는지 아주 잘 알고 있어.",
+    ContentTC = "不用麻煩了，卡諾師傅，我們不是帝國派來的人。恰恰相反，我很清楚你怎麼被他們對待、利用——以及拋棄。",
+    GUID = "1E3E3712"
+  },
+  ["1E3E373C"] = {
+    Content = "我们这次特意来找你，是为了给你一次改变命运、挑战命运的机会。",
+    ContentEN = "We're here to offer you a way out. You don't have to spend the rest of your life like this.",
+    ContentFR = "Si nous sommes venus vous voir aujourd’hui, c’est pour vous offrir une chance de changer votre destin... et de défier le sort.",
+    ContentJP = "我々がわざわざ訪ねてきたのは、あなたに運命へ抗う機会を差し上げるためです。",
+    ContentKR = "우리가 굳이 널 찾아온 건, 운명을 바꾸고 그 운명에 맞설 기회를 주기 위해서야.",
+    ContentTC = "我們這次特意來找你，是為了給你一次改變命運、挑戰命運的機會。",
+    GUID = "1E3E373C"
+  },
+  ["1E3E3766"] = {
+    Content = "你……你们是……什么人？难不成是……神弃者同盟？",
+    ContentEN = "You... Who are you people? Are you... the Forsakens?",
+    ContentFR = "Vous... vous êtes... qui ? Ne me dites pas que vous êtes... les Déchus ?",
+    ContentJP = "あ、あなたたちは……いったい……まさか、フォーセイクン同盟……？",
+    ContentKR = "다, 당신들은... 대체 누구죠? 설마... 포세이큰 동맹?",
+    ContentTC = "你……你們是……什麼人？難不成是……神棄者同盟？",
+    GUID = "1E3E3766"
+  },
+  ["1E3E3790"] = {
+    Content = "很荣幸你听过我们的名声。",
+    ContentEN = "Glad to know our name gets around.",
+    ContentFR = "C’est un honneur de voir que notre réputation nous précède.",
+    ContentJP = "我々の名をご存じとは光栄です。",
+    ContentKR = "벌써 우리를 알고 있다니 영광인데.",
+    ContentTC = "很榮幸你聽過我們的名聲。",
+    GUID = "1E3E3790"
+  },
+  ["1E3E37BA"] = {
+    Content = "我、我只是百花车站一个不起眼的小职工，给不了你们什么，你们找错人了吧……",
+    ContentEN = "I... I'm just a worker here. I've got nothing you could possibly want. You must have the wrong man...",
+    ContentFR = "J-Je ne suis qu’un petit employé sans importance de la Gare des Cent-Fleurs. Je n’ai rien à vous offrir... Vous devez vous tromper de personne...",
+    ContentJP = "ぼ、僕はフラワー駅の名もない職員です。あなたたちに差し出せるものなんてありません。人違いでは……",
+    ContentKR = "저, 전 블룸필드역의 보잘것없는 말단 직원일 뿐이에요. 드릴 수 있는 것도 없고요. 사람을 잘못 찾아오신 게...",
+    ContentTC = "我、我只是百花車站一個不起眼的小職工，給不了你們什麼，你們找錯人了吧……",
+    GUID = "1E3E37BA"
+  },
+  ["1E3E37E4"] = {
+    Content = "不起眼？不不不，卡诺师傅，您不用这么贬低自己。",
+    ContentEN = "Just a worker? Don't sell yourself short, Carnot.",
+    ContentFR = "Sans importance ? Non, non, maître Carnot. Ne vous rabaissez pas comme ça.",
+    ContentJP = "とんでもない、カルノー親方。どうか、ご自分をそこまで卑下なさらないでください。",
+    ContentKR = "보잘것없다고? 아니지, 그러면 안 돼, 카르노 씨. 자신감을 좀 갖도록 해.",
+    ContentTC = "不起眼？不不不，卡諾師傅，您不用這麼貶低自己。",
+    GUID = "1E3E37E4"
+  },
+  ["1E3E380E"] = {
+    Content = "您曾经也是一个才华横溢的工程师，带着理想和抱负走出学校。但自从来到这里后，您的构想被别人打压，您被排挤、边缘化，以至于只能屈才在这个满是灰尘的角落。",
+    ContentEN = "You were once a brilliant engineer, fresh out of school and full of dreams and ambition. But after you came here, they shut you down, pushed you aside, and left you to rot in this dusty corner.",
+    ContentFR = "Vous étiez autrefois un ingénieur talentueux, sorti de l’école avec des idéaux et de grandes ambitions. Mais depuis votre arrivée ici, vos idées ont été étouffées, on vous a mis à l’écart, marginalisé... jusqu’à vous forcer à gâcher votre talent dans ce coin couvert de poussière.",
+    ContentJP = "あなたはかつて、理想と志を胸に学び舎を出た、才能あふれる技師だった。ところがここへ来てから、構想を握り潰され、疎まれ、隅へ追いやられた。そして今では、ほこりまみれの片隅で、その才を持て余している。",
+    ContentKR = "예전엔 꿈과 포부를 안고 학교를 졸업한 촉망받는 기술자였잖아. 그런데 여기에 오고 나서부턴 아이디어를 낼 때마다 번번이 묵살당하고, 사람들 사이에서 겉돌다가, 결국엔 이런 먼지투성이 구석에서 재능을 썩히는 신세가 됐고.",
+    ContentTC = "您曾經也是一個才華橫溢的工程師，帶著理想和抱負走出學校。但自從來到這裡後，您的構想被別人打壓，您被排擠、邊緣化，以至於只能屈才在這個滿是灰塵的角落。",
+    GUID = "1E3E380E"
+  },
+  ["1E3E3838"] = {
+    Content = "您薪水微薄，又不愿意像同僚一样吃回扣，于是你的妻子甚至没钱治病，早早去世了。",
+    ContentEN = "They pay you next to nothing. You wouldn't take kickbacks like everyone else, so when your wife fell ill, you couldn't even afford the treatment she needed. She died before her time.",
+    ContentFR = "Votre salaire est dérisoire et, contrairement à vos collègues, vous refusez les pots-de-vin. Résultat : vous n’aviez même pas les moyens de faire soigner votre femme, et elle est morte bien trop jeune.",
+    ContentJP = "給金はわずか。それでも同僚のように賄賂へ手を出さなかった。そのせいで、奥様は治療も受けられず、若くして亡くなった。",
+    ContentKR = "월급은 쥐꼬리만 한 데다 동료들처럼 뒷돈 챙길 생각도 안 해서, 네 아내는 치료비 때문에 손 한번 못 써 보고 일찍 세상을 떠났지.",
+    ContentTC = "您薪水微薄，又不願意像同僚一樣吃回扣，於是你的妻子甚至沒錢治病，早早去世了。",
+    GUID = "1E3E3838"
+  },
+  ["1E3E3862"] = {
+    Content = "您的孩子年纪轻轻就不得不做钢架清理工，冒着生命危险挣那五铜币一天的工钱。",
+    ContentEN = "And now your boy's already scrubbing steel girders at his age, risking his neck for five coppers a day.",
+    ContentFR = "Votre fils, lui, doit travailler comme nettoyeur des structures métalliques malgré son jeune âge, risquant sa vie pour cinq pièces de cuivre par jour.",
+    ContentJP = "あなたの息子は、幼くして鉄骨清掃の仕事に就かざるを得なかった。命を危険にさらして、日給5銅貨を稼ぐために。",
+    ContentKR = "네 어린 자식은 하루 5쿠퍼 벌겠다고 목숨 걸고 철골 청소부 일이나 하고 있고.",
+    ContentTC = "您的孩子年紀輕輕就不得不做鋼架清理工，冒著生命危險掙那五銅幣一天的工錢。",
+    GUID = "1E3E3862"
+  },
+  ["1E3E388C"] = {
+    Content = "这些我们都打听得很清楚了——但这一切真的公平吗？",
+    ContentEN = "We've done our homework, Carnot. We know what happened. Tell me — does any of that sound fair to you?",
+    ContentFR = "Nous nous sommes renseignés sur tout ça en détail... Mais est-ce vraiment juste ?",
+    ContentJP = "ですが、こんな仕打ちが本当に公平だと思いますか？",
+    ContentKR = "네 형편이야 이미 훤히 꿰고 있어. 그런데 말이야... 이런 상황이 정말 공평하다고 생각해?",
+    ContentTC = "這些我們都打聽得很清楚了——但這一切真的公平嗎？",
+    GUID = "1E3E388C"
+  },
+  ["1E3E38B6"] = {
+    Content = "那些学识不如您的人坐在高位指手画脚，那些贪婪的同僚动动食指就能有大把银币入账。而你呢？你固守着自己可笑的道德标准，但这又让你获得了什么？",
+    ContentEN = "Men who know half as much as you do get to give you orders. Your colleagues line their pockets on the side. And you? You clung to those precious principles of yours. What did they get you?",
+    ContentFR = "Des gens bien moins instruits que vous occupent de hautes fonctions et donnent des ordres à tout le monde. Vos collègues cupides, eux, n’ont qu’à lever le petit doigt pour empocher des poignées de pièces d’argent. Et vous ? Vous vous accrochez à vos ridicules principes moraux. Qu’est-ce que ça vous a apporté ?",
+    ContentJP = "あなたより学のない者が高い椅子から命令し、強欲な同僚は指先ひとつで銀貨を山ほど懐へ入れる。では、あなたは？滑稽なほど潔白であり続けた結果、何を手にしました？",
+    ContentKR = "너보다 배운 것도 없는 놈들은 윗자리에 앉아 거들먹거리고, 탐욕스러운 동료들은 하는 일도 없이 실버를 쓸어 담는데, 넌 뭐야? 그 같잖은 도덕을 따져서 대체 뭘 얻었냐고.",
+    ContentTC = "那些學識不如您的人坐在高位指手畫腳，那些貪婪的同僚動動食指就能有大把銀幣入帳。而你呢？你固守著自己可笑的道德標準，但這又讓你獲得了什麼？",
+    GUID = "1E3E38B6"
+  },
+  ["1E3E38E0"] = {
+    Content = "在这个颠倒是非的世界里，你空有一身才华却只能屈居人下。卡诺师傅，难道没有一些瞬间让你觉得，这个世界的不公是需要某些人去予以纠正的吗？",
+    ContentEN = "This place rewards crooks and punishes men like you. After all these years, you're still taking orders from people who don't deserve to give them. Doesn't that make you angry? Haven't you ever wanted to do something about it?",
+    ContentFR = "Dans ce monde où tout marche à l’envers, vous avez du talent à revendre et pourtant, vous êtes condamné à rester sous les ordres des autres. Maître Carnot... vous n’avez jamais pensé, ne serait-ce qu’un instant, que quelqu’un devait corriger toute cette injustice ?",
+    ContentJP = "善悪が逆さまになったこの世界で、才能がありながら人の下に押し込められている。カルノー親方、この不公平を正す者が必要だと、一度でも思ったことはありませんか？",
+    ContentKR = "옳고 그름이 뒤집힌 세상에서, 넌 그 뛰어난 재능을 썩히며 평생 남 밑에서 굽실거려야만 해. 카르노 씨, 단 한 번이라도... 누군가는 이 세상의 부조리를 바로잡아야 한다고 느낀 적 없어?",
+    ContentTC = "在這個顛倒是非的世界裡，你空有一身才華卻只能屈居人下。卡諾師傅，難道沒有一些瞬間讓你覺得，這個世界的不公是需要某些人去予以糾正的嗎？",
+    GUID = "1E3E38E0"
+  },
+  ["1E3E390A"] = {
+    Content = "你、你不用把我捧得那么高。",
+    ContentEN = "You... you're making me sound better than I am.",
+    ContentFR = "V-Vous n’avez pas besoin de me faire passer pour quelqu’un d’aussi exceptionnel.",
+    ContentJP = "そ、そんなに僕を持ち上げないでください。",
+    ContentKR = "저, 전 그렇게까지 대단한 사람이 아니에요.",
+    ContentTC = "你、你不用把我捧得那麼高。",
+    GUID = "1E3E390A"
+  },
+  ["1E3E3934"] = {
+    Content = "是我不会灵活做事，不会和上面的人打交道，还性子执拗，怨不得别人。",
+    ContentEN = "I'm stubborn. I don't know when to let things slide or how to play along with the people above me. I have no one to blame but myself.",
+    ContentFR = "Je ne sais pas m’adapter, je ne sais pas m’y prendre avec les gens d’en haut, et je suis trop obstiné. Je ne peux m’en prendre qu’à moi-même.",
+    ContentJP = "僕が要領よく立ち回れず、上の人とうまく付き合えないうえ、意地まで張っただけです。誰かを恨む筋合いはありません。",
+    ContentKR = "남 때문이 아니라, 제가 융통성도 없고, 윗사람들과 잘 어울리지도 못하는데, 고집까지 세서 그런 거니까요.",
+    ContentTC = "是我不會靈活做事，不會和上面的人打交道，還性子執拗，怨不得別人。",
+    GUID = "1E3E3934"
+  },
+  ["1E3E395E"] = {
+    Content = "我没有你说的那么有才华，我的技术放在这百花车站里，也就是不值一提的水平罢了。这点自知之明我还是有的。",
+    ContentEN = "And I'm not nearly as talented as you make me sound. Around here, I'm nothing special. I know that much.",
+    ContentFR = "Je ne suis pas aussi talentueux que vous le dites. Ici, à la Gare des Cent-Fleurs, mes compétences n’ont vraiment rien d’exceptionnel. J’en ai au moins conscience.",
+    ContentJP = "あなたが言うほどの才能もありません。僕の腕なんて、フラワー駅では取るに足らないものです。それくらいは、自分でも分かっています。",
+    ContentKR = "말씀하신 것처럼 재능이 그렇게 뛰어나지도 않고요. 이 블룸필드역에는 저보다 더 대단하신 분들이 많은걸요. 그 정도는 저도 알아요.",
+    ContentTC = "我沒有你說的那麼有才華，我的技術放在這百花車站裡，也就是不值一提的水平罷了。這點自知之明我還是有的。",
+    GUID = "1E3E395E"
+  },
+  ["1E3E3988"] = {
+    Content = "就算你觉得我过得可悲，我认了。但那也不代表我会帮你们做有悖良心的事……",
+    ContentEN = "You can pity me if you like. That doesn't mean I'll help you do something I know is wrong...",
+    ContentFR = "Même si vous trouvez ma vie pitoyable, je l’accepte. Mais ça ne veut pas dire que je ferai quelque chose contre ma conscience pour vous aider...",
+    ContentJP = "暮らしが惨めに見えても、それで構いません。でも、だからといって良心に背くことまで手伝うつもりは……",
+    ContentKR = "절 비참하게 보신대도 할 말은 없지만, 그렇다고 양심에 떳떳하지 못한 일을 도울 순 없어요...",
+    ContentTC = "就算你覺得我過得可悲，我認了。但那也不代表我會幫你們做有悖良心的事……",
+    GUID = "1E3E3988"
+  },
+  ["1E3E39B2"] = {
+    Content = "唉，卡诺师傅啊，卡诺师傅，工人们都说你做事不知变通，他们说得还真没错。",
+    ContentEN = "Ah, there it is. That stubborn streak. They weren't wrong about you.",
+    ContentFR = "Ah, maître Carnot, maître Carnot... Les ouvriers disent que vous manquez de souplesse. Ils n’avaient vraiment pas tort.",
+    ContentJP = "ああ、カルノー親方。融通が利かないと工員たちが言っていましたが、まったくそのとおりだ。",
+    ContentKR = "아이고, 우리 카르노 씨, 융통성이라곤 없는 꽉 막힌 인간이라더니, 아주 정확한 표현이었네.",
+    ContentTC = "唉，卡諾師傅啊，卡諾師傅，工人們都說你做事不知變通，他們說得還真沒錯。",
+    GUID = "1E3E39B2"
+  },
+  ["1E3E39DC"] = {
+    Content = "那让我们换个话题吧——你急缺一大笔钱，对吧？这是众人皆知的事情。",
+    ContentEN = "Fine. Let's talk about something else. You're desperate for money. A lot of it. That's hardly a secret, is it?",
+    ContentFR = "Alors changeons de sujet. Vous avez besoin de toute urgence d’une grosse somme d’argent, pas vrai ? Tout le monde est au courant.",
+    ContentJP = "では話を変えましょう――あなたは今、まとまった金を必要としている。誰もが知っていることです。",
+    ContentKR = "그렇다면 화제를 바꿔 보자고. 목돈이 필요하잖아, 안 그래? 모르는 사람이 없던데.",
+    ContentTC = "那讓我們換個話題吧——你急缺一大筆錢，對吧？這是眾人皆知的事情。",
+    GUID = "1E3E39DC"
+  },
+  ["1E3E3A06"] = {
+    Content = "只要你协助我们做一件小小的事情，作为回报，一大把闪亮的银币就会进入你的口袋。这个条件足以让你心动吗？",
+    ContentEN = "Do one little job for us, and you'll walk away with enough silver to solve whatever problem's got you this desperate. Interested?",
+    ContentFR = "Il vous suffit de nous rendre un tout petit service. En échange, une belle poignée de pièces d’argent brillantes finira dans votre poche. Est-ce que cette proposition suffit à vous tenter ?",
+    ContentJP = "ほんの小さな仕事に手を貸していただければ、見返りに銀貨をたっぷりお支払いします。この条件なら、心が動きませんか？",
+    ContentKR = "우리랑 같이 일 하나만 하자. 아주 간단한 일이고, 그 대가로 번쩍이는 실버를 당신 주머니에 두둑이 찔러 넣어 줄게. 이 정도면 솔깃하지 않아?",
+    ContentTC = "只要你協助我們做一件小小的事情，作為回報，一大把閃亮的銀幣就會進入你的口袋。這個條件足以讓你心動嗎？",
+    GUID = "1E3E3A06"
+  },
+  ["1E3E3A30"] = {
+    Content = "……你们到底想要做什么？",
+    ContentEN = "...What exactly do you want me to do?",
+    ContentFR = "... Qu’est-ce que vous voulez exactement ?",
+    ContentJP = "……いったい、僕に何をさせるつもりですか？",
+    ContentKR = "...대체 무슨 짓을 하려는 거죠?",
+    ContentTC = "……你們到底想要做什麼？",
+    GUID = "1E3E3A30"
+  },
+  ["1E3E3A5A"] = {
+    Content = "放心，不是什么大不了的事情。",
+    ContentEN = "Relax. It's nothing much.",
+    ContentFR = "Rassurez-vous, rien de bien méchant.",
+    ContentJP = "ご安心を。大したことではありません。",
+    ContentKR = "걱정 마, 뭐 대단한 일도 아니니까.",
+    ContentTC = "放心，不是什麼大不了的事情。",
+    GUID = "1E3E3A5A"
+  },
+  ["1E3E3A84"] = {
+    Content = "我们只需要你在七天后往百花车站里放置一枚炸弹，然后“砰”地一声将它引爆。",
+    ContentEN = "We just need you to plant a bomb in Bloomfield Station a week from now. Then set it off. Boom.",
+    ContentFR = "On a seulement besoin que, dans sept jours, vous placiez une bombe dans la Gare des Cent-Fleurs... puis que vous la fassiez exploser avec un joli « boum ».",
+    ContentJP = "7日後、フラワー駅に爆弾をひとつ仕掛け、「ドカン」と爆発させていただくだけです。",
+    ContentKR = "일주일 뒤에 이 블룸필드역에 폭탄을 하나 설치해서 '쾅' 터뜨려 주기만 하면 돼.",
+    ContentTC = "我們只需要你在七天後往百花車站裡放置一枚炸彈，然後「砰」地一聲將它引爆。",
+    GUID = "1E3E3A84"
+  },
+  ["1E3E3AAE"] = {
+    Content = "你可以将这视为来自同盟的一个小小恶作剧，或者是一封挑战信。给腐朽的帝国一点颜色看看，也让那些身居高位的人看看你的愤怒。怎么样？",
+    ContentEN = "Think of it as a little prank from the Forsakens. A message to this rotten Empire. Let the men at the top know exactly how you feel. Well?",
+    ContentFR = "Vous pouvez voir ça comme une petite plaisanterie des Déchus... ou comme une lettre de défi. De quoi donner une petite leçon à cet Empire pourri et montrer à tous ceux qui trônent au sommet à quel point vous êtes en colère. Alors ?",
+    ContentJP = "同盟からのささやかな悪戯、あるいは挑戦状だとお考えください。腐りきった帝国に一泡吹かせ、上に座る連中へあなたの怒りを見せつける。いかがです？",
+    ContentKR = "우리 동맹의 깜찍한 장난, 아니면 일종의 선전포고라고 생각하면 돼. 썩어빠진 제국 놈들에게 본때를 보여 주고, 거들먹거리는 윗분들한테 네 분노를 각인시킬 기회인 거지, 어때?",
+    ContentTC = "你可以將這視為來自同盟的一個小小惡作劇，或者是一封挑戰信。給腐朽的帝國一點顏色看看，也讓那些身居高位的人看看你的憤怒。怎麼樣？",
+    GUID = "1E3E3AAE"
+  },
+  ["1E3E3AD8"] = {
+    Content = "不、不可能，我做不到的……",
+    ContentEN = "No... I can't.",
+    ContentFR = "N-Non... Impossible. Je ne peux pas faire ça...",
+    ContentJP = "む、無理です。僕にはできない……",
+    ContentKR = "마, 말도 안 돼요. 전 그런 짓 못해요...",
+    ContentTC = "不、不可能，我做不到的……",
+    GUID = "1E3E3AD8"
+  },
+  ["1E3E3B02"] = {
+    Content = "再怎么说，我也不会和你们这些杀人犯同流合污的！",
+    ContentEN = "No matter what you offer me, I won't help you murder innocent people!",
+    ContentFR = "Quoi qu’il arrive, je ne m’associerai jamais à des meurtriers comme vous !",
+    ContentJP = "どんなに困っていても、人殺しの仲間にはなれません！",
+    ContentKR = "아무리 그래도, 살인자들과 한패가 될 순 없어요!",
+    ContentTC = "再怎麼說，我也不會和你們這些殺人犯同流合污的！",
+    GUID = "1E3E3B02"
+  },
+  ["1E3E3B2C"] = {
+    Content = "……看来，你需要一点时间再好好考虑考虑我们的提议。",
+    ContentEN = "...Looks like you need a little more time to think it over.",
+    ContentFR = "... On dirait qu’il vous faut encore un peu de temps pour réfléchir sérieusement à notre proposition.",
+    ContentJP = "……どうやら、我々の提案をじっくり考える時間が必要なようですね。",
+    ContentKR = "...카르노 씨한테, 우리 제안을 차분히 다시 생각해 볼 시간이 필요한 모양인데.",
+    ContentTC = "……看來，你需要一點時間再好好考慮考慮我們的提議。",
+    GUID = "1E3E3B2C"
+  },
+  ["1E3E3B56"] = {
+    Content = "爸爸，你在这里吗——你出门的时候忘记带上面包和冷汤了——",
+    ContentEN = "Dad! Are you in there? You forgot your bread and cold soup!",
+    ContentFR = "Papa, tu es là ? Tu as oublié ton pain et ta soupe froide en partant—",
+    ContentJP = "父さん、いるの――？出かけるとき、パンとスープを忘れていったよ――",
+    ContentKR = "아빠, 어디 계세요? 아까 빵이랑 수프 챙겨 가는 거 깜빡하셨어요!",
+    ContentTC = "爸爸，你在這裡嗎——你出門的時候忘記帶上麵包和冷湯了——",
+    GUID = "1E3E3B56"
+  },
+  ["1E3E3B80"] = {
+    Content = "……抱歉，我儿子要来了，不能再说了。",
+    ContentEN = "...I'm sorry. My son's coming. We can't keep talking.",
+    ContentFR = "... Désolé, mon fils arrive. On ne peut plus continuer cette conversation.",
+    ContentJP = "……すみません、息子が来ます。もう話せません。",
+    ContentKR = "...죄송해요. 아들이 이쪽으로 올 거니까, 대화는 이쯤에서 마무리하죠.",
+    ContentTC = "……抱歉，我兒子要來了，不能再說了。",
+    GUID = "1E3E3B80"
+  },
+  ["1E3E3BAA"] = {
+    Content = "我不会答应你们的。你们现在走，我还能装作没见过你们……再不离开，我、我就只好叫帝国卫兵了……",
+    ContentEN = "My answer is no. Leave now, and I'll pretend I never saw you. Otherwise, I'll... I'll call the guards...",
+    ContentFR = "Je ne vous aiderai pas. Partez maintenant, et je pourrai encore faire comme si je ne vous avais jamais vus... Si vous restez, j-je n’aurai pas d’autre choix que d’appeler les gardes impériaux...",
+    ContentJP = "あなたたちの要求には応じません。今すぐ帰るなら、何も聞かなかったことにします……それでも立ち去らないなら、て、帝国の衛兵を呼ぶしか……",
+    ContentKR = "지금 떠나시면 모른 척해 드릴 수 있지만, 방금 그 제안은 받아들일 수 없어요... 계속 여기 계시겠다면, 겨, 경비병을 부르겠어요...",
+    ContentTC = "我不會答應你們的。你們現在走，我還能裝作沒見過你們……再不離開，我、我就只好叫帝國衛兵了……",
+    GUID = "1E3E3BAA"
+  },
+  ["1E3E3BD4"] = {
+    Content = "……是吗？那可真是不凑巧。",
+    ContentEN = "...Is that so? That's a shame.",
+    ContentFR = "... Vraiment ? Quel dommage.",
+    ContentJP = "……そうですか。それは残念です。",
+    ContentKR = "...그래? 그거 참 아쉽게 됐네.",
+    ContentTC = "……是嗎？那可真是不湊巧。",
+    GUID = "1E3E3BD4"
+  },
+  ["1E3E3BFE"] = {
+    Content = "我为你浅薄的认知感到悲哀，很遗憾我们不得不走到如今这一步……",
+    ContentEN = "I was hoping you'd see sense. Looks like you won't. A pity it had to come to this...",
+    ContentFR = "Votre vision des choses est tristement limitée. Je regrette sincèrement qu’on soit obligés d’en arriver là...",
+    ContentJP = "あなたの浅はかな認識には、哀れみすら覚えます。まさか、こんな結末を選ばざるを得ないとは……",
+    ContentKR = "그 얄팍한 생각이 참 딱하군. 유감스럽지만, 그렇다면 우리도 이럴 수밖에...",
+    ContentTC = "我為你淺薄的認知感到悲哀，很遺憾我們不得不走到如今這一步……",
+    GUID = "1E3E3BFE"
+  },
+  ["1E3E3C28"] = {
+    Content = "哈洛吉的手缓缓伸向了腰间。在他拔出武器前的一瞬间，卡嘉突然按住了他。",
+    ContentEN = "Halogi slowly reaches for the weapon at his waist. Before he can draw it, Katya catches his wrist.",
+    ContentFR = "La main de Halogi glissa lentement vers sa taille. Une fraction de seconde avant qu’il ne dégaine son arme, Katya l’arrêta brusquement.",
+    ContentJP = "ハロギの手が、ゆっくりと腰元へ伸びる。だが武器を抜く寸前、カーチャがその手を押さえた。",
+    ContentKR = "하로기가 천천히 허리춤으로 손을 가져가 무기를 뽑으려는 순간, 카지아가 덥석 그의 손을 붙잡았다.",
+    ContentTC = "哈洛吉的手緩緩伸向了腰間。在他拔出武器前的一瞬間，卡嘉突然按住了他。",
+    GUID = "1E3E3C28"
+  },
+  ["1E3E3C52"] = {
+    Content = "哈洛吉，别这样，容易引起误会。你会吓到我们的工程师朋友的。",
+    ContentEN = "No, Halogi. We wouldn't want to frighten our engineer friend, would we?",
+    ContentFR = "Halogi, ne fais pas ça. Ça pourrait être mal interprété. Tu vas effrayer notre ami ingénieur.",
+    ContentJP = "ハロギ、やめなさい。誤解を招くわ。技師さんを怖がらせてしまうでしょう？",
+    ContentKR = "하로기, 그쯤 해 둬. 오해 사기 딱 좋잖아. 너 때문에 우리 기술자 씨가 겁먹겠어.",
+    ContentTC = "哈洛吉，別這樣，容易引起誤會。你會嚇到我們的工程師朋友的。",
+    GUID = "1E3E3C52"
+  },
+  ["1E3E3C7C"] = {
+    Content = "……你干嘛？！",
+    ContentEN = "...What are you doing!?",
+    ContentFR = "... Qu’est-ce que tu fais ?!",
+    ContentJP = "……何をする！？",
+    ContentKR = "...지금 뭐 하는 짓이야?!",
+    ContentTC = "……你幹嘛？！",
+    GUID = "1E3E3C7C"
+  },
+  ["1E3E3CA6"] = {
+    Content = "爸爸，原来你在这里呢！他们是……？",
+    ContentEN = "Dad, there you are! Who are they?",
+    ContentFR = "Papa, te voilà ! Et eux, ce sont... ?",
+    ContentJP = "父さん、やっぱりここにいたんだ！その人たちは……？",
+    ContentKR = "아빠, 여기 계셨네요! 이분들은...?",
+    ContentTC = "爸爸，原來你在這裡呢！他們是……？",
+    GUID = "1E3E3CA6"
+  },
+  ["1E3E3CD0"] = {
+    Content = "啊，小家伙，你好呀。我们是你爸爸以前的同事，今天恰好路过，来找他叙叙旧。",
+    ContentEN = "Oh, hello there, little one. We used to work with your dad. We were in the area, so we thought we'd drop by and say hello.",
+    ContentFR = "Ah, bonjour, petit bonhomme~ Nous sommes d’anciens collègues de ton père. On passait justement dans le coin, alors on est venus lui dire bonjour.",
+    ContentJP = "あら、坊や。こんにちは。私たちは、お父さんの昔の同僚よ。たまたま近くまで来たから、昔話をしに寄ったの。",
+    ContentKR = "안녕, 꼬마야. 우리는 네 아빠랑 동료였던 사람들인데, 오늘 마침 여기 지나갈 일이 생겨서 잠깐 들러 옛날 얘기 좀 하고 있었어.",
+    ContentTC = "啊，小傢伙，你好呀。我們是你爸爸以前的同事，今天恰好路過，來找他敘敘舊。",
+    GUID = "1E3E3CD0"
+  },
+  ["1E3E3CFA"] = {
+    Content = "原来是这样。很高兴认识你，大姐姐，还有这位大哥哥！",
+    ContentEN = "Oh! Nice to meet you, miss. And you too, mister!",
+    ContentFR = "Ah, d’accord ! Ravi de vous rencontrer, mademoiselle ! Et vous aussi, monsieur !",
+    ContentJP = "そうなんだ。初めまして、お姉さん。それから、お兄さんも！",
+    ContentKR = "그랬구나. 만나서 반가워요, 누나! 형도요!",
+    ContentTC = "原來是這樣。很高興認識你，大姐姐，還有這位大哥哥！",
+    GUID = "1E3E3CFA"
+  },
+  ["1E3E3D24"] = {
+    Content = "正好我们这里也聊完了。享受你们的午餐吧，我就不打扰你们啦，拜拜。",
+    ContentEN = "We were just leaving. Enjoy your lunch. We'll leave you two to it. Bye-bye!",
+    ContentFR = "Justement, on avait fini de discuter. Profitez bien de votre déjeuner, je ne vais pas vous déranger plus longtemps. Bye-bye~",
+    ContentJP = "ちょうど話も終わったところよ。2人で昼食を楽しんで。私たちはお邪魔しないよう、これで失礼するわ。じゃあね。",
+    ContentKR = "마침 얘기도 다 끝났으니까, 우린 이제 가 볼게. 아빠랑 점심 맛있게 먹어! 다음에 또 보자.",
+    ContentTC = "正好我們這裡也聊完了。享受你們的午餐吧，我就不打擾你們啦，拜拜。",
+    GUID = "1E3E3D24"
+  },
+  ["1E3E3D4E"] = {
+    Content = "你刚刚为什么要阻止我？！",
+    ContentEN = "Why did you stop me!?",
+    ContentFR = "Pourquoi tu m’as arrêté tout à l’heure ?!",
+    ContentJP = "さっき、なぜ俺を止めた！？",
+    ContentKR = "방금 왜 말린 거야?!",
+    ContentTC = "你剛剛為什麼要阻止我？！",
+    GUID = "1E3E3D4E"
+  },
+  ["1E3E3D78"] = {
+    Content = "再大声点。不行啊，现在的音量还不够——",
+    ContentEN = "Go on, shout a little louder. I don't think they heard you.",
+    ContentFR = "Plus fort. Non, non, ce n’est pas encore assez—",
+    ContentJP = "もっと大きな声で。駄目ね、それじゃまだ足りないわ――",
+    ContentKR = "더 크게 소리 질러 봐. 에이, 이 정도론 안 되지.",
+    ContentTC = "再大聲點。不行啊，現在的音量還不夠——",
+    GUID = "1E3E3D78"
+  },
+  ["1E3E3DA2"] = {
+    Content = "喂喂，那边的士兵大哥，这个人有话要对你说～",
+    ContentEN = "Hello! You there, soldier! This gentleman has something to tell you!",
+    ContentFR = "Hé, monsieur le soldat, là-bas ! Cet homme a quelque chose à vous dire~",
+    ContentJP = "ねえ、そこの兵隊さん！この人が何かお話ししたいそうよ～",
+    ContentKR = "저기요, 거기 계신 병사 아저씨. 이 사람이 할 말 있대요.",
+    ContentTC = "喂喂，那邊的士兵大哥，這個人有話要對你說～",
+    GUID = "1E3E3DA2"
+  },
+  ["1E3E3DCC"] = {
+    Content = "你、你干什么？！轻点声！",
+    ContentEN = "Wh—What are you doing!? Keep your voice down!",
+    ContentFR = "M-Mais qu’est-ce que tu fais ?! Moins fort !",
+    ContentJP = "な、何をする！？声を落とせ！",
+    ContentKR = "뭐, 뭐 하자는 거야?! 조용히 못 해!",
+    ContentTC = "你、你幹什麼？！輕點聲！",
+    GUID = "1E3E3DCC"
+  },
+  ["1E3E3DF6"] = {
+    Content = "……？",
+    ContentEN = "...?",
+    ContentFR = "... ?",
+    ContentJP = "……？",
+    ContentKR = "......?",
+    ContentTC = "……？",
+    GUID = "1E3E3DF6"
+  },
+  ["1E3E3E20"] = {
+    Content = "哎？难道说，你刚刚吼这么响亮不是想把帝国士兵叫过来？不好意思不好意思，误解你啦，真是对不起。",
+    ContentEN = "Oh? I thought you were trying to get their attention. You were doing such a good job of it. My mistake.",
+    ContentFR = "Oh ? Tu ne criais pas aussi fort parce que tu voulais attirer les soldats de l’Empire ? Pardon, pardon, j’avais mal compris. Vraiment désolée~",
+    ContentJP = "あら？あんなに大声で怒鳴っていたから、帝国兵を呼びたいのかと思ったわ。ごめんなさいね。私の勘違いだったみたい。",
+    ContentKR = "어라? 제국 병사들을 다 여기 끌어모으려고 쩌렁쩌렁 소리친 건 줄 알았는데, 아니었어? 오해해서 미안! 이거 미안해서 어쩌나?",
+    ContentTC = "哎？難道說，你剛剛吼這麼響亮不是想把帝國士兵叫過來？不好意思不好意思，誤解你啦，真是對不起。",
+    GUID = "1E3E3E20"
+  },
+  ["1E3E3E4A"] = {
+    Content = "那么，既然你不想惹起士兵的警戒，那就麻烦你控制好自己的脾气，轻声细语，安分点。",
+    ContentEN = "Now get a grip. One more scene like that, and we'll have every soldier in the station on our backs.",
+    ContentFR = "Alors, puisque tu ne veux pas mettre les soldats sur leurs gardes, fais-moi le plaisir de maîtriser ton caractère, de parler doucement et de te tenir tranquille.",
+    ContentJP = "兵士に怪しまれたくないのなら、少しは癇癪を抑えなさい。声を落として、おとなしくしていて。",
+    ContentKR = "있잖아. 괜히 병사들 경계심 자극하고 싶지 않으면, 그 성질머리 좀 죽이고 조용조용 얌전히 굴어.",
+    ContentTC = "那麼，既然你不想惹起士兵的警戒，那就麻煩你控制好自己的脾氣，輕聲細語，安分點。",
+    GUID = "1E3E3E4A"
+  },
+  ["1E3E3E74"] = {
+    Content = "…………",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "…………",
+    ContentKR = "......",
+    ContentTC = "…………",
+    GUID = "1E3E3E74"
+  },
+  ["1E3E3E9E"] = {
+    Content = "好啦，在你试图平心静气的这段时间内呢，我再去和那个工程师私下里谈谈。你在这儿等着我，我去去就回。",
+    ContentEN = "All right. You stay here and cool off. I'll go and have another word with our engineer. I won't be long.",
+    ContentFR = "Bon. Pendant que tu essaies de retrouver ton calme, je vais retourner parler un peu avec notre ingénieur en privé. Attends-moi ici, je reviens tout de suite.",
+    ContentJP = "さあ、あなたが頭を冷やしている間に、私はあの技師と2人で話してくるわ。ここで待っていて。すぐ戻るから。",
+    ContentKR = "잘했어. 네가 머리 좀 식히는 동안, 난 아까 그 기술자 씨랑 단둘이 얘기 좀 나누고 올게. 금방 올 테니까, 여기서 기다리고 있어.",
+    ContentTC = "好啦，在你試圖平心靜氣的這段時間內呢，我再去和那個工程師私下裡談談。你在這兒等著我，我去去就回。",
+    GUID = "1E3E3E9E"
+  },
+  ["1E3E46A8"] = {
+    Content = "粉头发的大姐姐，又见面啦～",
+    ContentEN = "Oh, it's you, pink-haired lady! Hello again!",
+    ContentFR = "Mademoiselle aux cheveux roses, vous revoilà~",
+    ContentJP = "桃色の髪のお姉さん、また会ったね～",
+    ContentKR = "또 만났네요! 분홍 머리 누나!",
+    ContentTC = "粉頭髮的大姐姐，又見面啦～",
+    GUID = "1E3E46A8"
+  },
+  ["1E3E46D2"] = {
+    Content = "你、你怎么回来了……",
+    ContentEN = "It's you... Why are you back?",
+    ContentFR = "V-Vous êtes revenue...",
+    ContentJP = "ど、どうして戻ってきたんです……",
+    ContentKR = "왜, 왜 다시 오신 거예요...?",
+    ContentTC = "你、你怎麼回來了……",
+    GUID = "1E3E46D2"
+  },
+  ["1E3E46FC"] = {
+    Content = "我已经说过了，就算你们给再多的钱，我也不会同意的……所以，不要再白费工夫了，我不会和你们多讲一个字……",
+    ContentEN = "I told you, I'm not doing it, no matter how much you offer me. So please, stop wasting your time. I've got nothing else to say...",
+    ContentFR = "Je vous l’ai déjà dit. Vous aurez beau m’offrir tout l’argent du monde, je ne changerai pas d’avis... Alors inutile d’insister. Je ne vous dirai pas un mot de plus...",
+    ContentJP = "もう言ったでしょう。いくら積まれても、引き受けません……だから、これ以上は無駄です。あなたたちとは、もう一言も話しません……",
+    ContentKR = "돈을 아무리 많이 주셔도 안 한다니까요.... 그러니까 헛수고하지 마시라니까요. 이제 진짜 대답도 안 할 거니까요...",
+    ContentTC = "我已經說過了，就算你們給再多的錢，我也不會同意的……所以，不要再白費工夫了，我不會和你們多講一個字……",
+    GUID = "1E3E46FC"
+  },
+  ["1E3E4726"] = {
+    Content = "……爸爸，你的语气怎么怪怪的？发生什么事情了吗？",
+    ContentEN = "...Dad, why are you talking like that? Did something happen?",
+    ContentFR = "... Papa, pourquoi tu parles comme ça ? Il s’est passé quelque chose ?",
+    ContentJP = "……父さん？何かあったの？",
+    ContentKR = "...아빠, 왜 자꾸 니까요 니까요 해요? 무슨 일 있어요?",
+    ContentTC = "……爸爸，你的語氣怎麼怪怪的？發生什麼事情了嗎？",
+    GUID = "1E3E4726"
+  },
+  ["1E3E4750"] = {
+    Content = "放轻松点，笑一笑嘛。唉，说到底，为什么大家说话要带着一股火药味呢，都是我那搭档害的。",
+    ContentEN = "Oh, relax. You can stop glaring at me. That partner of mine made quite a mess of things.",
+    ContentFR = "Détendez-vous un peu, souriez~ Franchement, pourquoi faut-il toujours que les gens parlent avec autant d’agressivité ? Tout ça, c’est la faute de mon partenaire.",
+    ContentJP = "そんなに身構えないで。ほら、笑って。まったく、どうしてみんな喧嘩腰で話すのかしら。全部、うちのバカな相棒のせいね。",
+    ContentKR = "긴장 풀고 좀 웃어 봐. 하아, 대체 왜 다들 톡톡 쏘아붙이는 건지 모르겠네. 이게 다 그 파트너 녀석 때문이야.",
+    ContentTC = "放輕鬆點，笑一笑嘛。唉，說到底，為什麼大家說話要帶著一股火藥味呢，都是我那搭檔害的。",
+    GUID = "1E3E4750"
+  },
+  ["1E3E477A"] = {
+    Content = "我来找你是来谈些别的事情。你脚边的这些零件不是你工作上需要用到的吧？",
+    ContentEN = "I'm here about something else. Those parts by your feet aren't for the locomotive, are they?",
+    ContentFR = "Je suis revenue pour parler d’autre chose. Ces pièces à vos pieds... elles ne servent pas à votre travail habituel, pas vrai ?",
+    ContentJP = "今度は別の話をしに来たの。足元にある部品、駅の仕事で使うものではないでしょう？",
+    ContentKR = "아무튼 난 다른 얘기하러 온 거야. 거기 발치에 있는 부품들, 일할 때 쓰는 건 아니지?",
+    ContentTC = "我來找你是來談些別的事情。你腳邊的這些零件不是你工作上需要用到的吧？",
+    GUID = "1E3E477A"
+  },
+  ["1E3E47A4"] = {
+    Content = "让我猜猜……它们是从那些采矿的外骨骼装置上拆下来的，你想改进它的减震装置，对不对？",
+    ContentEN = "Let me guess... Components from mining exoskeletons. You're trying to improve the shock absorbers.",
+    ContentFR = "Laissez-moi deviner... Elles viennent de ces exosquelettes utilisés dans les mines. Vous essayez d’améliorer leur système d’amortissement, c’est ça ?",
+    ContentJP = "当ててあげましょうか……採鉱用の外骨格から外した部品ね。衝撃吸収機構を改良しようとしている。違う？",
+    ContentKR = "어디 보자... 채굴용 외골격 장치에서 뜯어낸 부품이네. 충격 흡수 장치를 개량해 보려는 거구나, 맞지?",
+    ContentTC = "讓我猜猜……它們是從那些採礦的外骨骼裝置上拆下來的，你想改進它的減震裝置，對不對？",
+    GUID = "1E3E47A4"
+  },
+  ["1E3E47CE"] = {
+    Content = "……你怎么知道的？",
+    ContentEN = "...How did you know?",
+    ContentFR = "... Comment vous le savez ?",
+    ContentJP = "……なぜ分かったんです？",
+    ContentKR = "...어떻게 아셨어요?",
+    ContentTC = "……你怎麼知道的？",
+    GUID = "1E3E47CE"
+  },
+  ["1E3E47F8"] = {
+    Content = "喏，扫一眼就能看出来了，列车引擎可用不到这么精细的组件。更不用说，你测试失败的报废件还都扔在这附近呢。",
+    ContentEN = "One look was enough. A locomotive engine would never need components machined this finely. And you've got the failed parts from your test runs scattered all over the floor.",
+    ContentFR = "Oh, ça se voit au premier coup d’œil. Un moteur de train n’utilise pas de composants aussi sophistiqués. Sans compter toutes les pièces bonnes pour la casse laissées par vos essais ratés juste à côté.",
+    ContentJP = "見れば分かるわ。列車のエンジンに、そこまで精巧な部品は使わないもの。それに、試験に失敗した廃材が、そこらじゅうに転がっているしね。",
+    ContentKR = "그야, 보면 바로 알지. 열차 엔진엔 그렇게 정밀한 부품이 안 들어가는걸. 게다가 이 주변엔 테스트하다 실패해서 망가진 부품들도 잔뜩 굴러다니고.",
+    ContentTC = "喏，掃一眼就能看出來了，列車引擎可用不到這麼精細的組件。更不用說，你測試失敗的報廢件還都扔在這附近呢。",
+    GUID = "1E3E47F8"
+  },
+  ["1E3E4822"] = {
+    Content = "卡诺师傅，你在百花车站老老实实干了这么多年活，突然急缺一大笔钱。他们都以为你是沾上了什么瘾——但他们猜错了。",
+    ContentEN = "You've spent years scraping by without complaint. Then suddenly you're desperate for money. Everyone assumes you've picked up some expensive habit. They're wrong.",
+    ContentFR = "Maître Carnot, vous avez travaillé honnêtement à la Gare des Cent-Fleurs pendant toutes ces années, puis soudain, vous avez eu besoin d’une grosse somme d’argent. Tout le monde pense que vous êtes devenu accro à quelque chose... mais ils se trompent.",
+    ContentJP = "カルノー親方。あなたはフラワー駅で何年も黙々と働いてきた。それが急に大金を必要としたものだから、みんなは何か悪いものにでも手を出したと思っている――でも、見当違いよ。",
+    ContentKR = "카르노 씨, 사람들은 블룸필드역에서 오랫동안 성실하게 일만 하던 당신에게 갑자기 큰돈이 필요해진 걸 전부 못된 버릇이 들어서 그런 줄 알지만... 다들 단단히 착각한 거야.",
+    ContentTC = "卡諾師傅，你在百花車站老老實實幹了這麼多年活，突然急缺一大筆錢。他們都以為你是沾上了什麼癮——但他們猜錯了。",
+    GUID = "1E3E4822"
+  },
+  ["1E3E484C"] = {
+    Content = "毕竟，过了这么多年的清贫生活，一般人早就被驯化了，遇到什么难处都能咬咬牙忍过去。",
+    ContentEN = "If the money were for yourself, you'd have found a way to go without.",
+    ContentFR = "Après tant d’années à vivre dans la pauvreté, la plupart des gens auraient déjà été bien dressés : peu importe ce qui leur tombe dessus, ils serrent les dents et encaissent.",
+    ContentJP = "これだけ長く貧しい暮らしに耐えてきた人なら、とっくに飼い慣らされているもの。どんな苦労も、歯を食いしばってやり過ごせるはずだものね。",
+    ContentKR = "그도 그럴 게, 하루 이틀 그렇게 산 사람도 아니라 없이 사는 데 익숙해져서, 웬만한 고생은 이 악물고 버텼겠지.",
+    ContentTC = "畢竟，過了這麼多年的清貧生活，一般人早就被馴化了，遇到什麼難處都能咬咬牙忍過去。",
+    GUID = "1E3E484C"
+  },
+  ["1E3E4876"] = {
+    Content = "你其实是急需大量的测试材料，来找到这种外骨骼采矿装置的改进方案，我的答案对不对？",
+    ContentEN = "But this? Materials, prototypes, test after test — it all costs money. That's what you're desperate for, isn't it?",
+    ContentFR = "En réalité, vous avez besoin d’une grande quantité de matériaux pour vos essais, afin de trouver comment améliorer ces exosquelettes miniers. J’ai bon ?",
+    ContentJP = "本当は、この採鉱用外骨格を改良するため、大量の試験材料が必要なんでしょう？当たり？",
+    ContentKR = "그러니까 사실은 이 외골격 채굴 장치를 개량할 방법을 마련하려고, 테스트에 쓸 부품이 대량으로 필요해진 거겠지. 내 말이 틀려?",
+    ContentTC = "你其實是急需大量的測試材料，來找到這種外骨骼採礦裝置的改進方案，我的答案對不對？",
+    GUID = "1E3E4876"
+  },
+  ["1E3E48A0"] = {
+    Content = "大姐姐，你好厉害，猜得好准！",
+    ContentEN = "Wow, miss! You're amazing! That's exactly what Dad's been doing!",
+    ContentFR = "Mademoiselle, vous êtes trop forte ! Vous avez tout deviné !",
+    ContentJP = "お姉さん、すごい！大当たりだよ！",
+    ContentKR = "누나, 진짜 대단하네요! 딱 맞혔어요!",
+    ContentTC = "大姐姐，你好厲害，猜得好准！",
+    GUID = "1E3E48A0"
+  },
+  ["1E3E48CA"] = {
+    Content = "爸爸这阵子都在埋头苦干，每天研究这个厉害的机器人，连饭都顾不上吃呢！",
+    ContentEN = "Dad's been working really hard on this amazing robot every day. Sometimes he doesn't even stop to eat!",
+    ContentFR = "Papa travaille dessus comme un fou en ce moment. Il passe ses journées à étudier ce super robot, au point d’oublier de manger !",
+    ContentJP = "父さん、最近ずっとこれにかかりきりなんだ。毎日このすごいロボットを研究して、ご飯を食べるのも忘れちゃうんだよ！",
+    ContentKR = "아빠는 요즘 밥도 제대로 못 챙겨 드시고, 이 엄청난 로봇을 연구 중이시거든요!",
+    ContentTC = "爸爸這陣子都在埋頭苦幹，每天研究這個厲害的機器人，連飯都顧不上吃呢！",
+    GUID = "1E3E48CA"
+  },
+  ["1E3E48F4"] = {
+    Content = "咳咳，史蒂芬，少说两句。",
+    ContentEN = "Ahem. That's enough, Stéphane.",
+    ContentFR = "Hum hum... Stéphane, ça suffit.",
+    ContentJP = "こほん。ステファン、もうそのくらいにしなさい。",
+    ContentKR = "크흠, 스테판, 어른 말씀하시는 데 끼어드는 거 아니야.",
+    ContentTC = "咳咳，史蒂芬，少說兩句。",
+    GUID = "1E3E48F4"
+  },
+  ["1E3E491E"] = {
+    Content = "史蒂芬，爸爸有重要的事情要和这位姐姐谈，你先走远点，去做自己的事情。听话。",
+    ContentEN = "I need a word with this lady. Go play over there for a bit, all right? Be good.",
+    ContentFR = "Stéphane, papa doit parler de quelque chose d’important avec cette dame. Va t’occuper un peu plus loin. Sois sage.",
+    ContentJP = "ステファン。父さんは、このお姉さんと大事な話がある。少し離れて、ひとりで遊んでてくれるか？",
+    ContentKR = "아빠는 이 누나랑 중요한 얘기를 해야 하니까, 넌 저기 가서 네가 할 거 하고 있으렴, 착하지?",
+    ContentTC = "史蒂芬，爸爸有重要的事情要和這位姐姐談，你先走遠點，去做自己的事情。聽話。",
+    GUID = "1E3E491E"
+  },
+  ["1E3E4948"] = {
+    Content = "……没意思，爸爸总是把我当小孩，重要的事情都不让我一起参与！",
+    ContentEN = "...No fair! You always treat me like a little kid. You never let me help with anything important!",
+    ContentFR = "... C’est nul. Papa me traite toujours comme un enfant ! Il ne me laisse jamais participer quand c’est important !",
+    ContentJP = "……つまらないの。父さんはいつも僕を子供扱いして、大事な話には入れてくれない！",
+    ContentKR = "...치, 아빠는 맨날 날 어린애 취급하고, 중요한 일엔 끼워주지도 않네요!",
+    ContentTC = "……沒意思，爸爸總是把我當小孩，重要的事情都不讓我一起參與！",
+    GUID = "1E3E4948"
+  },
+  ["1E3E4972"] = {
+    Content = "——好了，快走！",
+    ContentEN = "Stéphane. That's enough. Go.",
+    ContentFR = "Ça suffit, va-t’en maintenant !",
+    ContentJP = "――いいから、早く行きなさい！",
+    ContentKR = "——얼른 가라고 했지!",
+    ContentTC = "——好了，快走！",
+    GUID = "1E3E4972"
+  },
+  ["1E3E499C"] = {
+    Content = "史蒂芬嘟囔着嘴跑远了。卡诺直到确认他彻底离开自己的视线后，才把脸又转向回来，他的脸色铁青，拳头无意识地微微攥紧。",
+    ContentEN = "Stéphane runs off, muttering under his breath. Carnot waits until his son is out of sight, then turns back to Katya. His expression hardens, his hands tightening almost imperceptibly at his sides.",
+    ContentFR = "Stéphane s’éloigna en boudant. Carnot attendit qu’il ait complètement disparu de son champ de vision avant de se tourner de nouveau vers Katya. Son visage était livide et ses poings se serrèrent légèrement sans même qu’il s’en rende compte.",
+    ContentJP = "ステファンは口を尖らせ、ぶつぶつ言いながら走り去った。カルノーは息子の姿が完全に見えなくなるまで見届けてから、ようやく振り返る。顔は青ざめ、無意識に拳を固く握っていた。",
+    ContentKR = "입을 비쭉거리며 저 멀리 뛰어가는 스테판의 모습이 시야에서 완전히 사라진 뒤에야, 새파랗게 질린 카르노는 무의식중에 주먹을 꽉 쥔 채 고개를 돌렸다.",
+    ContentTC = "史蒂芬嘟囔著嘴跑遠了。卡諾直到確認他徹底離開自己的視線後，才把臉又轉向回來，他的臉色鐵青，拳頭無意識地微微攥緊。",
+    GUID = "1E3E499C"
+  },
+  ["1E3E49C6"] = {
+    Content = "……好了，你到底想说什么。就算是你说的那样，那又关你什么事。",
+    ContentEN = "...All right. What do you want? So what if you're right? What's it to you?",
+    ContentFR = "... Bon. Qu’est-ce que vous voulez vraiment dire ? Même si vous avez raison, en quoi ça vous concerne ?",
+    ContentJP = "……それで、何が言いたいんです。あなたの見立てどおりだとしても、あなたには関係ないでしょう。",
+    ContentKR = "...좋아요. 대체 무슨 말을 하고 싶은 거죠? 제가 연구 개발 때문에 목돈이 필요하다고 쳐도, 그게 그쪽하고 무슨 상관인가요.",
+    ContentTC = "……好了，你到底想說什麼。就算是你說的那樣，那又關你什麼事。",
+    GUID = "1E3E49C6"
+  },
+  ["1E3E49F0"] = {
+    Content = "真是无情～人家猜的这么准，好歹也给人家一些夸赞嘛。",
+    ContentEN = "Aw, don't be like that. I got it right, didn't I? You could at least pretend to be impressed.",
+    ContentFR = "Quelle froideur~ Moi qui avais si bien deviné, vous pourriez au moins me faire un petit compliment.",
+    ContentJP = "冷たいのね～。こんなに見事に言い当てたんだから、少しくらい褒めてくれてもいいでしょう？",
+    ContentKR = "쌀쌀맞긴. 이렇게까지 콕 집어 맞혔으면 칭찬 한 마디쯤은 해 줘도 되잖아.",
+    ContentTC = "真是無情～人家猜的這麼准，好歹也給人家一些誇讚嘛。",
+    GUID = "1E3E49F0"
+  },
+  ["1E3E4A1A"] = {
+    Content = "没办法，谁让我是一个人美心善的大好人呢。看好了，我只示范一遍。",
+    ContentEN = "Oh well. What can I say? I'm as kind as I am beautiful. Watch closely — I'm only showing you once.",
+    ContentFR = "Que voulez-vous, je suis aussi gentille que jolie. Regardez bien, je ne vais vous le montrer qu’une fois.",
+    ContentJP = "仕方ないわね。美人で心優しい私が、手本を見せてあげる。よく見ていて。一度しかやらないわよ。",
+    ContentKR = "뭐, 얼굴도 예쁘고 마음씨도 고운 내가 참아야지. 딱 한 번만 보여 줄 거니까, 똑똑히 잘 봐.",
+    ContentTC = "沒辦法，誰讓我是一個人美心善的大好人呢。看好了，我只示範一遍。",
+    GUID = "1E3E4A1A"
+  },
+  ["1E3E5710"] = {
+    Content = "卡嘉灵巧地将地上的零件以眼花缭乱的速度组装在了一起。卡诺看着卡嘉的操作过程，逐渐呆在了原地，陷入了久久的沉思。",
+    ContentEN = "Katya deftly reworks the parts scattered across the floor, her hands moving with practised ease. As Carnot watches, the anger drains from his face, replaced by intense concentration.",
+    ContentFR = "Avec une dextérité impressionnante, Katya assembla les pièces éparpillées au sol à une vitesse vertigineuse. Carnot suivit chacun de ses gestes, puis resta peu à peu figé sur place, plongé dans une longue réflexion.",
+    ContentJP = "カーチャは地面の部品を拾い上げると、目にも留まらぬ手つきで組み上げていった。カルノーはその手元に見入り、やがて呆然と立ち尽くしたまま、深く考え込んだ。",
+    ContentKR = "카지아는 바닥에 흩어진 부품들을 능숙한 솜씨로 순식간에 조립했고, 그 과정을 지켜보던 카르노는 그 자리에 굳은 채 한참 동안 생각에 잠겼다.",
+    ContentTC = "卡嘉靈巧地將地上的零件以眼花繚亂的速度組裝在了一起。卡諾看著卡嘉的操作過程，逐漸呆在了原地，陷入了久久的沉思。",
+    GUID = "1E3E5710"
+  },
+  ["1E3E573A"] = {
+    Content = "原来是这样……把压力分散到三个辅助结构上，再用环状循环来冷却……我之前怎么就没想到……",
+    ContentEN = "So that's it... Spread the load across three auxiliary supports, then run a cooling loop through them... Why didn't I think of that?",
+    ContentFR = "Alors c’était ça... Répartir la pression sur trois structures auxiliaires, puis utiliser un circuit annulaire pour refroidir l’ensemble... Comment est-ce que je n’y ai pas pensé plus tôt... ?",
+    ContentJP = "そういうことか……負荷を3つの補助構造へ分散させ、環状回路で冷却する……どうして今まで思いつかなかったんだ……",
+    ContentKR = "이렇게구나... 3개의 보조 구조로 압력을 분산하고, 순환 냉각 시스템을... 난 왜 진작 이 생각을 못 했지...",
+    ContentTC = "原來是這樣……把壓力分散到三個輔助結構上，再用環狀循環來冷卻……我之前怎麼就沒想到……",
+    GUID = "1E3E573A"
+  },
+  ["1E3E5764"] = {
+    Content = "这样一来，就算降低外装甲的材料强度，减震装置也能保护其中的操作者不受伤害……",
+    ContentEN = "That way, even with lower-strength armour plating, the shock absorbers could still keep the operator safe...",
+    ContentFR = "Avec ça, même en réduisant la résistance du blindage extérieur, le système d’amortissement pourrait empêcher l’opérateur d’être blessé...",
+    ContentJP = "これなら外装甲の強度を落としても、衝撃吸収機構が中の操縦者を守ってくれる……",
+    ContentKR = "이러면 외장갑의 강도를 낮춰도, 완충 장치 덕분에 안에 있는 작업자가 다칠 일이 없어...",
+    ContentTC = "這樣一來，就算降低外裝甲的材料強度，減震裝置也能保護其中的操作者不受傷害……",
+    GUID = "1E3E5764"
+  },
+  ["1E3E578E"] = {
+    Content = "要是把外装甲换成次一点的钢……不，再大胆一点，换成铜！那样的话，省下来的制造成本就能达到要求了！",
+    ContentEN = "If I switched to lower-grade steel for the plating... Wait. Why use steel at all? Copper! That could bring the cost down enough!",
+    ContentFR = "Si je remplaçais le blindage extérieur par un acier de qualité inférieure... Non, autant aller plus loin : du cuivre ! Là, le coût de fabrication respecterait enfin les exigences !",
+    ContentJP = "外装甲を質の劣る鋼に替えれば……いや、もっと思い切って銅に！そうすれば製造費を目標まで下げられる！",
+    ContentKR = "외장갑을 품질이 한 단계 낮은 철... 아니, 더 과감하게 구리로 바꾸는 거야! 그러면 제작비를 아껴서 조건을 맞출 수 있겠어!",
+    ContentTC = "要是把外裝甲換成次一點的鋼……不，再大膽一點，換成銅！那樣的話，省下來的製造成本就能達到要求了！",
+    GUID = "1E3E578E"
+  },
+  ["1E3E57B8"] = {
+    Content = "能行吗？必须赶紧再做一次实验……",
+    ContentEN = "Could it work? I need to test it. Right away...",
+    ContentFR = "Ça pourrait marcher ? Il faut absolument que je refasse un essai au plus vite...",
+    ContentJP = "本当にいけるか？すぐにもう一度、試験しないと……",
+    ContentKR = "과연 될까? 당장 다시 실험해 봐야겠어...",
+    ContentTC = "能行嗎？必須趕緊再做一次實驗……",
+    GUID = "1E3E57B8"
+  },
+  ["1E3E57E2"] = {
+    Content = "喂喂——还在吗？你们读书读多了的呆子都这么擅长无视别人的吗？",
+    ContentEN = "Hello? Still with me? Spend too long buried in your work and you just tune everyone out, is that it?",
+    ContentFR = "Hé ho— Je suis toujours là, vous savez ? Vous autres intellos, vous êtes tous aussi doués pour ignorer les gens ?",
+    ContentJP = "もしもーし。聞こえてる？本ばかり読んでる堅物って、みんなそんなに人を無視するのが上手なのかしら？",
+    ContentKR = "저기요? 내 말 듣고 있어? 원래 책 속에 파묻혀 산 샌님들은 다들 사람 무시하는 게 특기인가?",
+    ContentTC = "喂喂——還在嗎？你們讀書讀多了的呆子都這麼擅長無視別人的嗎？",
+    GUID = "1E3E57E2"
+  },
+  ["1E3E580C"] = {
+    Content = "不好意思。我卡了几年的难题，竟然就这么被你随手解出来了。太让我震惊了，一时间没顾得上别的……",
+    ContentEN = "Sorry. I've been stuck on this for years, and you solved it just like that. I got so caught up in it, I lost track of everything else...",
+    ContentFR = "Désolé. Ça fait des années que je bloque sur ce problème, et vous venez de le résoudre comme si de rien n’était. J’étais tellement stupéfait que j’en ai complètement oublié le reste...",
+    ContentJP = "すみません。何年も解けなかった問題を、あなたがいとも簡単に解いてしまったので、驚いてほかのことが目に入らなくなって……",
+    ContentKR = "죄송해요. 제가 몇 년 동안 해결 못 하고 제자리걸음이던 문제를 이렇게 쉽게 해결하실 줄 몰랐거든요. 너무 놀라서 잠깐 넋이 나갔었네요...",
+    ContentTC = "不好意思。我卡了幾年的難題，竟然就這麼被你隨手解出來了。太讓我震驚了，一時間沒顧得上別的……",
+    GUID = "1E3E580C"
+  },
+  ["1E3E5836"] = {
+    Content = "嗯嗯，好的，知道了。然后呢？",
+    ContentEN = "Mm-hm. And?",
+    ContentFR = "Hmm hmm, d’accord, j’ai compris. Et ensuite ?",
+    ContentJP = "うんうん、分かったわ。それで？",
+    ContentKR = "그래, 그건 알겠는데, 그래서?",
+    ContentTC = "嗯嗯，好的，知道了。然後呢？",
+    GUID = "1E3E5836"
+  },
+  ["1E3E5860"] = {
+    Content = "…………",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "...",
+    ContentKR = "......",
+    ContentTC = "…………",
+    GUID = "1E3E5860"
+  },
+  ["1E3E588A"] = {
+    Content = "抱歉，虽然这是天大的恩惠，但我还是不能做出违反原则的事情。",
+    ContentEN = "I know you've done me a huge favour. But my answer hasn't changed. I still can't go against my principles.",
+    ContentFR = "Désolé. Même si ce que vous venez de faire pour moi est inestimable, je ne peux toujours pas aller à l’encontre de mes principes.",
+    ContentJP = "すみません。これほどの恩を受けても、やはり僕は信念に背くことはできません。",
+    ContentKR = "죄송해요. 정말 큰 도움을 주신 건 맞지만, 그래도 원칙에 어긋나는 일은 할 수 없어요.",
+    ContentTC = "抱歉，雖然這是天大的恩惠，但我還是不能做出違反原則的事情。",
+    GUID = "1E3E588A"
+  },
+  ["1E3E58B4"] = {
+    Content = "但是，尽管听起来很厚脸皮，我恳请你把这个技术让给我！你简直不知道这对很多人来说意味着什么！",
+    ContentEN = "And I know I have no right to ask this after turning you down, but... please. Let me use this design. You have no idea how many people it could help.",
+    ContentFR = "Mais... même si c’est terriblement effronté de ma part, je vous en supplie : cédez-moi cette technologie ! Vous n’imaginez pas ce que cela représenterait pour tant de gens !",
+    ContentJP = "ですが、厚かましいお願いだとは承知しています。この技術を、どうか僕に譲ってください！これがどれほど多くの人を救うか……どうか分かってください！",
+    ContentKR = "염치없는 소리란 건 알지만, 이 기술을 제게 양도해 주세요! 잘 모르시겠지만, 이 기술은 수많은 사람에게 정말 큰 도움이 될 거예요!",
+    ContentTC = "但是，儘管聽起來很厚臉皮，我懇請你把這個技術讓給我！你簡直不知道這對很多人來說意味著什麼！",
+    GUID = "1E3E58B4"
+  },
+  ["1E3E58DE"] = {
+    Content = "要是减震装置可以普及，那些矿洞里的劳工就不用再以身躯直接承受机器运作的压力，也不用再因为脊椎受损而后半生瘫痪在床……",
+    ContentEN = "If we could fit these shock absorbers to mining exoskeletons everywhere, miners wouldn't have to absorb every jolt through their own bodies. It could prevent the spinal injuries that leave so many of them paralysed and bedridden for life...",
+    ContentFR = "Si ce système d’amortissement pouvait être généralisé, les ouvriers des mines n’auraient plus à encaisser directement dans leur corps les contraintes produites par les machines. Ils ne finiraient plus paralysés à vie à cause de blessures à la colonne vertébrale",
+    ContentJP = "この衝撃吸収機構が普及すれば、坑道の労働者が機械の負荷を生身で受ける必要はなくなる。脊椎を痛めて、一生寝たきりになる人もいなくなるんです……",
+    ContentKR = "완충 장치가 보급된다면, 광갱에서 일하는 사람들이 기계가 작동할 때 생기는 압력을 맨몸으로 견디지 않아도 되니까, 척추가 망가져서 침대 신세를 지게 될 일도 없겠죠...",
+    ContentTC = "要是減震裝置可以普及，那些礦洞裡的勞工就不用再以身軀直接承受機器運作的壓力，也不用再因為脊椎受損而後半生癱瘓在床……",
+    GUID = "1E3E58DE"
+  },
+  ["1E3E5908"] = {
+    Content = "我是不是漏听了一句谢谢？",
+    ContentEN = "Did I miss a thank-you somewhere?",
+    ContentFR = "Il me semble que j’ai raté un petit « merci », non ?",
+    ContentJP = "「ありがとう」の一言が聞こえなかった気がするけれど？",
+    ContentKR = "'고맙다'는 인사 정도는 해 줬으면 좋겠네?",
+    ContentTC = "我是不是漏聽了一句謝謝？",
+    GUID = "1E3E5908"
+  },
+  ["1E3E5932"] = {
+    Content = "……啊？你说什么？",
+    ContentEN = "...Huh?",
+    ContentFR = "... Hein ? Qu’est-ce que vous avez dit ?",
+    ContentJP = "……え？何ですか？",
+    ContentKR = "...네? 방금 뭐라고...?",
+    ContentTC = "……啊？你說什麼？",
+    GUID = "1E3E5932"
+  },
+  ["1E3E595C"] = {
+    Content = "呜呜，我们神弃者同盟也是会扶老奶奶过马路的，要是被你误会成青面獠牙的怪兽，人家会很伤心的呢。",
+    ContentEN = "Aw... We Forsakens help little old ladies cross the street too, you know. You'll hurt my feelings if you think we're all fanged monsters.",
+    ContentFR = "Bouhou... Vous savez, même les Déchus aident parfois les petites grand-mères à traverser la rue. Si vous nous prenez pour des monstres aux crocs acérés, vous allez me briser le cœur.",
+    ContentJP = "しくしく。フォーセイクン同盟だって、おばあさんが道を渡るのを手伝うくらいするのよ。牙を剥いた化け物だなんて誤解されたら、私、傷ついちゃうわ。",
+    ContentKR = "흑흑, 우리 포세이큰 동맹을 무슨 피도 눈물도 없는 괴물 취급하면, 나 너무 상처받아. 우리도 길 건너는 할머니 부축해 드리고 그래.",
+    ContentTC = "嗚嗚，我們神棄者同盟也是會扶老奶奶過馬路的，要是被你誤會成青面獠牙的怪獸，人家會很傷心的呢。",
+    GUID = "1E3E595C"
+  },
+  ["1E3E5986"] = {
+    Content = "这、这样吗……对不起，谢谢…………",
+    ContentEN = "Y—You do...? I'm sorry... Thank you.",
+    ContentFR = "C-C’est vrai... ? Désolé. Merci...",
+    ContentJP = "そ、そうなんですか……すみません。ありがとうございます…………",
+    ContentKR = "그, 그렇군요... 죄송합니다. 그리고, 감사해요...",
+    ContentTC = "這、這樣嗎……對不起，謝謝…………",
+    GUID = "1E3E5986"
+  },
+  ["1E3E59B0"] = {
+    Content = "哈哈哈哈哈，你可真容易上当，当然是骗你的！",
+    ContentEN = "Hahaha! You actually bought that?",
+    ContentFR = "Hahahaha ! Vous êtes vraiment facile à avoir ! Évidemment que je vous mentais !",
+    ContentJP = "あはははは！本当に騙されやすいのね。もちろん嘘よ！",
+    ContentKR = "하하하하하! 진짜 잘 속아 넘어가는구나! 당연히 거짓말인데!",
+    ContentTC = "哈哈哈哈哈，你可真容易上當，當然是騙你的！",
+    GUID = "1E3E59B0"
+  },
+  ["1E3E59DA"] = {
+    Content = "你想的没错，神弃者同盟的人大多数都是你眼中杀人放火的疯子。我呢，也不是大发善心。单纯是你那技术太烂了，让人看着碍眼。",
+    ContentEN = "You had us pegged the first time. Most of us are lunatics who kill people and burn things down. The design's yours to use. But don't mistake that for charity — I only fixed it because that design of yours was so awful I couldn't bear to look at it.",
+    ContentFR = "Vous aviez raison depuis le début. La plupart des Déchus sont exactement le genre de fous meurtriers et incendiaires que vous imaginez. Et moi non plus, je ne fais pas ça par bonté d’âme. Votre technique était simplement tellement mauvaise que ça me faisait mal aux yeux.",
+    ContentJP = "あなたの思ったとおり、フォーセイクン同盟の大半は、あなたから見れば殺人も放火もいとわない狂人よ。私だって、善意で助けたわけじゃない。あなたの設計があまりにもひどくて、見ていられなかっただけ。",
+    ContentKR = "네 생각대로 우리 동맹원 중 대부분은 사람 죽이고 불이나 지르고 다니는 미치광이들이거든. 나도 딱히 선심 쓴 건 아니고, 그냥 네 기술이 너무 형편없길래 눈에 거슬렸던 거야.",
+    ContentTC = "你想的沒錯，神棄者同盟的人大多數都是你眼中殺人放火的瘋子。我呢，也不是大發善心。單純是你那技術太爛了，讓人看著礙眼。",
+    GUID = "1E3E59DA"
+  },
+  ["1E3E5A04"] = {
+    Content = "别多想，举手之劳而已。",
+    ContentEN = "Don't make a big thing of it.",
+    ContentFR = "N’allez pas vous faire des idées. Ça ne m’a demandé aucun effort.",
+    ContentJP = "深く考えないで。私には朝飯前だったもの。",
+    ContentKR = "별로 힘든 일도 아니니까, 오해하지 말라고.",
+    ContentTC = "別多想，舉手之勞而已。",
+    GUID = "1E3E5A04"
+  },
+  ["1E3E5A2E"] = {
+    Content = "…………",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "...",
+    ContentKR = "......",
+    ContentTC = "…………",
+    GUID = "1E3E5A2E"
+  },
+  ["1E3E5A58"] = {
+    Content = "好啦。想必和一个恐怖分子交谈这么久，你一定浑身不自在，那我差不多也该告辞啦。",
+    ContentEN = "Well, you've probably spent enough time with a terrorist for one day. I'd better be off.",
+    ContentFR = "Bon. Après avoir discuté aussi longtemps avec une terroriste, vous devez être terriblement mal à l’aise. Je crois qu’il est temps pour moi de prendre congé.",
+    ContentJP = "さて。テロリストと長話をして、さぞ居心地が悪かったでしょう。そろそろ失礼するわ。",
+    ContentKR = "자, 테러리스트랑 한참 떠드느라 꽤나 불편했을 텐데, 나도 이만 가 볼게.",
+    ContentTC = "好啦。想必和一個恐怖分子交談這麼久，你一定渾身不自在，那我差不多也該告辭啦。",
+    GUID = "1E3E5A58"
+  },
+  ["1E3E5A82"] = {
+    Content = "哦对了，顺带一提，之前的改进思路是你自己想出来的吗？",
+    ContentEN = "Oh, one more thing. That idea you were working from — was it yours?",
+    ContentFR = "Ah, au fait. Cette idée d’amélioration que vous aviez avant... vous l’avez trouvée vous-même ?",
+    ContentJP = "あ、そうだ。ついでにひとつ。さっきまで考えていた改良案は、あなた自身が思いついたの？",
+    ContentKR = "참, 그건 그렇고 하나만 물어볼게. 아까 그 아이디어, 네가 혼자 생각해 낸 거야?",
+    ContentTC = "哦對了，順帶一提，之前的改進思路是你自己想出來的嗎？",
+    GUID = "1E3E5A82"
+  },
+  ["1E3E5AAC"] = {
+    Content = "不，我不能冒领别人的发明，这是我从一本机械制造笔记里看来的。",
+    ContentEN = "No. I can't take credit for someone else's work. I found it in an old engineering notebook.",
+    ContentFR = "Non. Je ne peux pas m’attribuer l’invention de quelqu’un d’autre. Je l’ai découverte dans un carnet consacré à la conception mécanique.",
+    ContentJP = "いいえ。他人の発明を横取りするつもりはありません。あれは、機械製造の覚え書きで読んだものです。",
+    ContentKR = "아니요, 그 개선안은 어떤 기계 제작 노트에서 본 아이디어예요. 남이 발명한 걸 제가 했다고 할 순 없죠.",
+    ContentTC = "不，我不能冒領別人的發明，這是我從一本機械製造筆記裡看來的。",
+    GUID = "1E3E5AAC"
+  },
+  ["1E3E5AD6"] = {
+    Content = "那本笔记的所有者名字被划掉了，所以我没法告诉你这个技术的来历。如果有一天我找到了那个人的名字，我一定会原原本本地将他的功劳公之于众。",
+    ContentEN = "The name on it had been crossed out, so I have no idea who wrote it. If I ever find out, I'll make sure the credit goes where it belongs.",
+    ContentFR = "Le nom de son propriétaire avait été rayé, alors je ne peux pas vous dire d’où vient cette technique. Mais si je découvre un jour qui il était, je ferai connaître son mérite au grand jour, sans rien m’attribuer.",
+    ContentJP = "持ち主の名前は塗りつぶされていて、技術の出どころは分かりません。いつかその人の名前が判明したら、功績は余すところなく世に公表するつもりです。",
+    ContentKR = "그렇지만 주인 이름이 지워져 있어서, 어느 분의 기술인지는 알려드릴 방법이 없네요. 그래도 언젠가 알아내게 되면, 그분의 공로라고 세상에 알릴 생각이에요.",
+    ContentTC = "那本筆記的所有者名字被劃掉了，所以我沒法告訴你這個技術的來歷。如果有一天我找到了那個人的名字，我一定會原原本本地將他的功勞公之於眾。",
+    GUID = "1E3E5AD6"
+  },
+  ["1E3E5B00"] = {
+    Content = "笔记？哪来的？",
+    ContentEN = "A notebook? Where did you find it?",
+    ContentFR = "Un carnet ? Vous l’avez trouvé où ?",
+    ContentJP = "覚え書き？どこで手に入れたの？",
+    ContentKR = "노트? 어디서 난 건데?",
+    ContentTC = "筆記？哪來的？",
+    GUID = "1E3E5B00"
+  },
+  ["1E3E5B2A"] = {
+    Content = "……意外获得它的时候，我还只是个不得志的车间修理工。某天我闲来没事想着打发时间，于是随手翻开了资料库角落里一本破破烂烂的笔记。",
+    ContentEN = "...Back when I was still stuck doing workshop repairs, I came across it in a forgotten corner of the archives.",
+    ContentFR = "... Quand je suis tombé dessus par hasard, je n’étais encore qu’un réparateur d’atelier sans avenir. Un jour, alors que je cherchais simplement de quoi tuer le temps, j’ai ouvert au hasard un vieux carnet tout abîmé qui traînait dans un coin des archives.",
+    ContentJP = "……あれを偶然見つけた頃、僕はまだ芽の出ない工房の修理工でした。ある日、暇つぶしに資料庫の隅にあった、ぼろぼろの覚え書きを何気なく開いたんです。",
+    ContentKR = "...그 노트를 우연히 발견했을 때, 전 만년 말단인 열차 정비사에 불과했어요. 어느 날, 시간이나 때울 생각으로 자료실 구석에 있던 낡고 너덜너덜한 노트를 펼쳐봤죠.",
+    ContentTC = "……意外獲得它的時候，我還只是個不得志的車間修理工。某天我閒來沒事想著打發時間，於是隨手翻開了資料庫角落裡一本破破爛爛的筆記。",
+    GUID = "1E3E5B2A"
+  },
+  ["1E3E5B54"] = {
+    Content = "一开始，我只是带着可有可无的心情随便翻一翻。但看了几页后，我就不知不觉地坐直了。",
+    ContentEN = "I only picked it up to pass the time. I wasn't expecting much. But a few pages in, I was completely absorbed.",
+    ContentFR = "Au début, je le feuilletais sans vraiment y prêter attention. Mais après quelques pages, je me suis retrouvé à me redresser sur ma chaise sans même m’en rendre compte.",
+    ContentJP = "初めは、大した期待もせずに読み流していました。でも数ページ進むうち、いつの間にか背筋を伸ばして読みふけっていた。",
+    ContentKR = "처음에는 그냥 건성으로 훑어봤는데, 몇 장 읽어 보니까, 저도 모르게 자세를 고쳐 앉고 진지하게 읽게 되더라고요.",
+    ContentTC = "一開始，我只是帶著可有可無的心情隨便翻一翻。但看了幾頁後，我就不知不覺地坐直了。",
+    GUID = "1E3E5B54"
+  },
+  ["1E3E5B7E"] = {
+    Content = "那本笔记里记录了很多前瞻性的想法，能解决帝国当前运作中机械的很多痛点，我不知道这样建设性的内容为什么会被塞在这种小角落里不见天日。",
+    ContentEN = "It was full of ideas far ahead of anything we were using then. Even now, some of them could solve problems we still have with machinery across the Empire. I couldn't understand why something so valuable had been left there to gather dust.",
+    ContentFR = "Ce carnet contenait quantité d’idées en avance sur leur temps, capables de résoudre beaucoup des problèmes que rencontrent actuellement les machines de l’Empire. Je ne comprenais pas pourquoi quelque chose d’aussi utile avait été abandonné dans un coin, condamné à ne jamais voir la lumière du jour.",
+    ContentJP = "そこには、帝国で使われる機械の問題を解決できる、先見性に富んだ発想が数多く記されていました。あれほど有益な内容が、なぜあんな片隅で埋もれていたのか、今でも分かりません。",
+    ContentKR = "그 노트엔 지금 제국에서 사용 중인 기계들의 고질적인 문제를 해결할 수 있는, 시대를 앞선 아이디어들이 빼곡히 적혀 있었죠. 그런 훌륭한 내용이 왜 세상 빛을 못 보고 그런 곳에 있었는지 이해가 안 될 지경이었어요.",
+    ContentTC = "那本筆記裡記錄了很多前瞻性的想法，能解決帝國當前運作中機械的很多痛點，我不知道這樣建設性的內容為什麼會被塞在這種小角落裡不見天日。",
+    GUID = "1E3E5B7E"
+  },
+  ["1E3E5BA8"] = {
+    Content = "但内容还是其次的。那本笔记的扉页上写了几句话，看到的瞬间，那些文字像闪电一样击中了我……算了，说出来你肯定会笑话我。",
+    ContentEN = "But the designs weren't what stayed with me most. There were a few lines written on the opening page. The moment I read them, something about them just... got to me. ...Um, never mind. You'd only laugh at something like that.",
+    ContentFR = "Mais au fond, le contenu lui-même était presque secondaire. Sur la première page, quelques phrases étaient écrites. Dès que je les ai lues, elles m’ont frappé comme la foudre... Enfin, laissez tomber. Si je vous raconte ça, vous allez sûrement vous moquer de moi.",
+    ContentJP = "ですが、内容以上に心を奪われたものがあります。扉に記された、いくつかの言葉です。目にした瞬間、雷に打たれたような衝撃を受けて……やめましょう。話したら、きっと笑われます。",
+    ContentKR = "그런데 정작 제게 엄청난 충격을 안겨 준 건, 속표지에 적혀 있던 몇 마디 글귀였어요... 음, 말해도 절 비웃으실 테니까, 뭔지 말씀드리진 않을래요.",
+    ContentTC = "但內容還是其次的。那本筆記的扉頁上寫了幾句話，看到的瞬間，那些文字像閃電一樣擊中了我……算了，說出來你肯定會笑話我。",
+    GUID = "1E3E5BA8"
+  },
+  ["1E3E5BD2"] = {
+    Content = "怎么？感谢我的时候千恩万谢，人家没有利用价值了就半句话都不愿意多说？好势利哦！",
+    ContentEN = "Oh? So you'll take my help, but you won't give me one little thing in return? How ungrateful.",
+    ContentFR = "Oh ? Tout à l’heure, vous ne saviez plus comment me remercier, et maintenant que je ne vous suis plus utile, vous refusez même de m’accorder quelques mots ? Quel opportuniste~",
+    ContentJP = "助けてもらったときは、あんなに感謝していたのに。私に利用価値がなくなった途端、もう何も話してくれないの？ずいぶん現金ね！",
+    ContentKR = "왜? 사람이 화장실 들어갈 때 마음이랑 나올 때 마음이 다르다더니, 더는 말 섞지 말자 이거지? 완전 속물이 따로 없네!",
+    ContentTC = "怎麼？感謝我的時候千恩萬謝，人家沒有利用價值了就半句話都不願意多說？好勢利哦！",
+    GUID = "1E3E5BD2"
+  },
+  ["1E3E5BFC"] = {
+    Content = "……我说就是了。",
+    ContentEN = "...All right. I'll tell you.",
+    ContentFR = "... Très bien, je vais vous les dire.",
+    ContentJP = "……分かりました。話します。",
+    ContentKR = "...말씀드리면 되잖아요.",
+    ContentTC = "……我說就是了。",
+    GUID = "1E3E5BFC"
+  },
+  ["1E3E5C26"] = {
+    Content = "“铁轨铺向远方，不是为了将人桎梏在工厂之中，而是为了让那些腿脚不便的人，也能抵达他们本该抵达的远方。”",
+    ContentEN = "\"We lay tracks not to bind people to factories, but to carry those who cannot walk far toward horizons they deserve to reach.\"",
+    ContentFR = "« Si les rails s’étendent vers l’horizon, ce n’est pas pour enfermer les hommes dans les usines, mais pour permettre à ceux qui marchent difficilement d’atteindre eux aussi les lieux auxquels ils devraient pouvoir accéder. »",
+    ContentJP = "「線路が遠くへ延びるのは、人を工場につなぎ止めるためではない。足の不自由な人にも、行くべき場所へたどり着いてもらうためだ」",
+    ContentKR = "\"철길을 아득히 먼 곳까지 잇는 이유는, 사람을 공장에 옭아매기 위함이 아니라, 다리가 불편한 사람일지라도 마땅히 닿아야 할 곳에 향할 수 있게 해 주기 위함이다.\"",
+    ContentTC = "「鐵軌鋪向遠方，不是為了將人桎梏在工廠之中，而是為了讓那些腿腳不便的人，也能抵達他們本該抵達的遠方。」",
+    GUID = "1E3E5C26"
+  },
+  ["1E3E5C50"] = {
+    Content = "“齿轮咬合的方式有千百种，但其转动的目的永远只有一个——那便是人的存在。”",
+    ContentEN = "\"Gears may mesh in a thousand different ways, but they all turn for the same reason: to serve people.\"",
+    ContentFR = "« Il existe mille façons d’emboîter des engrenages, mais ils ne tournent jamais que pour une seule raison : l’être humain. »",
+    ContentJP = "「歯車の噛み合わせ方は幾千通りあれど、回り続ける目的はただひとつ――人のためにある」",
+    ContentKR = "\"톱니바퀴가 맞물리는 방식은 수천수만 가지에 달하지만, 모든 톱니바퀴는 영원히... 사람이라는 존재를 위해 회전한다.\"",
+    ContentTC = "「齒輪咬合的方式有千百種，但其轉動的目的永遠只有一個——那便是人的存在。」",
+    GUID = "1E3E5C50"
+  },
+  ["1E3E5C7A"] = {
+    Content = "“机械技术的伟大之处，从来不在于它的产物有多么精密高效，而在于它愿意为谁而转动。”",
+    ContentEN = "\"The greatness of engineering lies not in precision or efficiency, but in what it does for people.\"",
+    ContentFR = "« La grandeur de la mécanique ne réside pas dans la précision ou l’efficacité de ce qu’elle produit, mais dans ceux pour qui elle se met en mouvement. »",
+    ContentJP = "「機械技術の偉大さは、どれほど精密で効率的な物を作れるかではない。誰のために動くかにこそ、その真価がある」",
+    ContentKR = "\"기계 기술의 위대함은 결코 그 결과물이 얼마나 정밀하고 효율적인가에 있지 않으며, 기계가 누구를 위해 움직이는가에 달려 있을 뿐이다.\"",
+    ContentTC = "「機械技術的偉大之處，從來不在於它的產物有多麼精密高效，而在於它願意為誰而轉動。」",
+    GUID = "1E3E5C7A"
+  },
+  ["1E3E5CA4"] = {
+    Content = "“如果有一天，你设计的机械让活生生的人也变成了机器，那么你就悖离了这门学问的初心。”",
+    ContentEN = "\"If the machines you build ever turn people into machines, then you have betrayed the very purpose of your craft.\"",
+    ContentFR = "« Si un jour les machines que tu conçois transforment à leur tour des êtres vivants en machines, alors tu auras trahi la raison même pour laquelle cette discipline existe. »",
+    ContentJP = "「いつか自らの機械が、生きた人間まで機械に変えてしまうのなら、君はこの学問の初心を見失ったのだ」",
+    ContentKR = "\"언젠가 네가 설계한 기계 탓에 살아 숨 쉬는 사람마저 기계로 전락해 버린다면, 그건 이 학문의 초심을 저버린 것이나 다름없다.\"",
+    ContentTC = "「如果有一天，你設計的機械讓活生生的人也變成了機器，那麼你就悖離了這門學問的初心。」",
+    GUID = "1E3E5CA4"
+  },
+  ["1E3E5CCE"] = {
+    Content = "读到这几句话的时候，我坐在资料库的角落里，四周静悄悄的，没有人。我反复读了好几遍……我没法解释为什么，但是那一刻，我感觉我并不是独自一人在坚持。",
+    ContentEN = "I was by myself in a quiet corner of the archives when I first read those words. I read them over and over. I can't quite explain it, but... for the first time, I didn't feel so alone.",
+    ContentFR = "Quand j’ai lu ces phrases, j’étais assis seul dans un coin des archives. Tout était silencieux autour de moi. Je les ai relues encore et encore... Je ne saurais pas expliquer pourquoi, mais à cet instant, j’ai eu l’impression de ne plus être seul à m’accrocher à ces convictions.",
+    ContentJP = "その言葉を読んだとき、資料庫の隅には僕以外、誰もいませんでした。何度も繰り返し読みました……理由はうまく説明できません。でもあの瞬間、自分だけが信念を守ろうとしているわけではないと感じたんです。",
+    ContentKR = "아무도 없는 조용한 자료실 구석에 앉아, 혼자서 몇 번이고 곱씹듯 그 글귀들을 읽고 또 읽었어요... 이유는 설명하기 어렵지만, 그 순간만큼은 이런 길을 걷는 게 저 혼자만이 아니라는 느낌이 들었죠.",
+    ContentTC = "讀到這幾句話的時候，我坐在資料庫的角落裡，四周靜悄悄的，沒有人。我反覆讀了好幾遍……我沒法解釋為什麼，但是那一刻，我感覺我並不是獨自一人在堅持。",
+    GUID = "1E3E5CCE"
+  },
+  ["1E3E5CF8"] = {
+    Content = "哦……是吗？是挺好笑的。",
+    ContentEN = "Oh... Hah. You're right. That's ridiculously sentimental.",
+    ContentFR = "Oh... vraiment ? C’est plutôt drôle, oui.",
+    ContentJP = "ああ……そう。確かに、笑えるわね。",
+    ContentKR = "아... 그래? 되게 웃기긴 하네.",
+    ContentTC = "哦……是嗎？是挺好笑的。",
+    GUID = "1E3E5CF8"
+  },
+  ["1E3E5D22"] = {
+    Content = "你不会感兴趣的，我早就说过。",
+    ContentEN = "I told you it wouldn't interest you.",
+    ContentFR = "Je vous avais bien dit que ça ne vous intéresserait pas.",
+    ContentJP = "興味なんてないでしょう。だから言ったんです。",
+    ContentKR = "그래서 관심 없으실 거라고 말씀드렸잖아요.",
+    ContentTC = "你不會感興趣的，我早就說過。",
+    GUID = "1E3E5D22"
+  },
+  ["1E3E5D4C"] = {
+    Content = "真是个无趣的故事，耽误了我宝贵的时间。那么再见啦。",
+    ContentEN = "Mm. Painfully dull. And to think I wasted all that precious time listening to it. Well then. See you around.",
+    ContentFR = "Quelle histoire ennuyeuse. Vous venez de me faire perdre un temps précieux. Sur ce, au revoir~",
+    ContentJP = "本当につまらない話。私の貴重な時間を無駄にしたわ。それじゃ、さようなら。",
+    ContentKR = "그런 따분한 얘기 때문에 괜히 내 귀한 시간만 낭비했어. 그럼 다음에 또 봐.",
+    ContentTC = "真是個無趣的故事，耽誤了我寶貴的時間。那麼再見啦。",
+    GUID = "1E3E5D4C"
+  },
+  ["1E3E5D76"] = {
+    Content = "还是说——再也不见，这是不是你更想听到的？",
+    ContentEN = "Or should I say... see you never? Would that make you happier?",
+    ContentFR = "Ou alors— « adieu pour toujours », c’est plutôt ça que vous aviez envie d’entendre ?",
+    ContentJP = "それとも――二度と会わない、と言ったほうが嬉しい？",
+    ContentKR = "아니면... 다시는 보지 말자는 얘기가 더 듣고 싶으려나?",
+    ContentTC = "還是說——再也不見，這是不是你更想聽到的？",
+    GUID = "1E3E5D76"
+  },
+  ["1E3E5DA0"] = {
+    Content = "嘻嘻，你呆若木鸡的表情真好笑，总之呢，拜拜了，大工程师！",
+    ContentEN = "Hehe. Look at you — you actually froze up. Relax. I'm kidding. Bye-bye, genius.",
+    ContentFR = "Hihi, cette tête ahurie est vraiment trop drôle. Bref, bye-bye, grand ingénieur !",
+    ContentJP = "ふふ、呆けた顔がおかしい。とにかく、じゃあね――大技師さん！",
+    ContentKR = "후후, 그 얼빠진 표정 진짜 볼만하네. 아무튼 안녕, 기술자 씨!",
+    ContentTC = "嘻嘻，你呆若木雞的表情真好笑，總之呢，拜拜了，大工程師！",
+    GUID = "1E3E5DA0"
+  },
+  ["1E3E6778"] = {
+    Content = "回来了？现在四处没人，我总算能说话了吧？",
+    ContentEN = "You're back. No one's around now. Am I allowed to speak?",
+    ContentFR = "Te revoilà ? Il n’y a personne autour, maintenant. J’ai enfin le droit de parler ?",
+    ContentJP = "戻ったか。ここなら誰もいない。今度こそ話してもいいんだろうな？",
+    ContentKR = "드디어 오셨군? 이 주변엔 사람 없으니까, 나도 말 좀 해도 되겠지?",
+    ContentTC = "回來了？現在四處沒人，我總算能說話了吧？",
+    GUID = "1E3E6778"
+  },
+  ["1E3E67A2"] = {
+    Content = "唉，拿你没办法，说吧说吧——",
+    ContentEN = "Oh, I don't think anyone could stop you. Go on, then.",
+    ContentFR = "<I>Pff...</> Qu’est-ce que je vais faire de toi ? Vas-y, parle—",
+    ContentJP = "はあ、仕方ないわね。どうぞ、ご自由に――",
+    ContentKR = "하아, 어쩔 수 없네. 그래, 해...",
+    ContentTC = "唉，拿你沒辦法，說吧說吧——",
+    GUID = "1E3E67A2"
+  },
+  ["1E3E67CC"] = {
+    Content = "这就是你的计划是吗？你狗***的计划！放跑了一个知情人，等着他向帝国告密！",
+    ContentEN = "So this is your damn brilliant plan!? Let a man who knows who we are and what we're planning walk away, then just sit around waiting for him to turn us in!?",
+    ContentFR = "C’était ça, ton plan ? Ton plan de merde ?! Laisser repartir quelqu’un qui sait tout et attendre tranquillement qu’il aille nous dénoncer à l’Empire ?!",
+    ContentJP = "これがお前の作戦か？こんなクソみたいなものが！事情を知った奴を逃がして、帝国へ密告されるのを待つつもりか！",
+    ContentKR = "네 잘난 계획이 겨우 그거야? 그딴 거지 발싸개 같은 계획이라고?! 제국에 밀고라도 하라고, 우리 계획을 아는 놈을 가만히 내버려 둬?!",
+    ContentTC = "這就是你的計劃是嗎？你狗***的計劃！放跑了一個知情人，等著他向帝國告密！",
+    GUID = "1E3E67CC"
+  },
+  ["1E3E67F6"] = {
+    Content = "搞什么，你疯了吗？！看到一个和你一样打心里爱修那些破铜烂铁的同行，大发善心了？",
+    ContentEN = "What the hell is wrong with you!? You meet one engineer who likes tinkering with scrap as much as you do, and suddenly you've gone soft?",
+    ContentFR = "Mais qu’est-ce qui te prend ? T’es devenue folle ?! T’as vu un type qui adore bricoler la ferraille autant que toi et ton cœur s’est soudain mis à fondre ?",
+    ContentJP = "何を考えてる、頭がおかしくなったのか！？お前と同じように、がらくた修理が心底好きな技師を見て、急に善人ぶりたくなったとでも？",
+    ContentKR = "뭐 하는 짓거리야! 정신 나갔어? 너처럼 고철 덩어리나 만지작거리는 녀석을 만나니까, 갑자기 막 자비심이 솟구치나 보지?",
+    ContentTC = "搞什麼，你瘋了嗎？！看到一個和你一樣打心裡愛修那些破銅爛鐵的同行，大發善心了？",
+    GUID = "1E3E67F6"
+  },
+  ["1E3E6820"] = {
+    Content = "认识你这么久，我怎么不知道你有善心这种东西了，嗯？",
+    ContentEN = "All this time I've known you, and only now do I find out you've got a soft spot. Who'd have thought?",
+    ContentFR = "Ça fait tout ce temps qu’on se connaît, et j’ignorais encore que tu avais un cœur, figure-toi.",
+    ContentJP = "長い付き合いだが、お前に善意なんてものがあったとは知らなかったな。ええ？",
+    ContentKR = "지금까지 너랑 알고 지내면서, 너한테 그딴 마음이 있는 줄 몰랐네, 엉?",
+    ContentTC = "認識你這麼久，我怎麼不知道你有善心這種東西了，嗯？",
+    GUID = "1E3E6820"
+  },
+  ["1E3E684A"] = {
+    Content = "呜哇，你好凶哦，人家怕怕的。",
+    ContentEN = "Ooh, scary. I'm shaking.",
+    ContentFR = "Ouh là là, qu’est-ce que tu peux être méchant~ J’ai peur, moi.",
+    ContentJP = "きゃあ、怖い。私、震えちゃう。",
+    ContentKR = "우와, 무시무시해라. 자꾸 그러면 나 무서워.",
+    ContentTC = "嗚哇，你好兇哦，人家怕怕的。",
+    GUID = "1E3E684A"
+  },
+  ["1E3E6874"] = {
+    Content = "别想和我装傻。刚刚为什么要阻止我灭口那个人？你最好给我一个说得过去的解释。",
+    ContentEN = "Don't give me that. Why did you stop me from silencing him? You'd better have a damn good reason.",
+    ContentFR = "Arrête de faire l’idiote. Pourquoi tu m’as empêché de le faire taire définitivement ? T’as intérêt à me donner une explication qui tienne debout.",
+    ContentJP = "とぼけても無駄だ。なぜあの男を口封じさせなかった？納得のいく説明をしてもらおう。",
+    ContentKR = "시치미 뗄 생각 마. 아까 왜 그놈 숨통 끊는 걸 막아선 건데? 내가 납득할 만한 설명을 해 보라고.",
+    ContentTC = "別想和我裝傻。剛剛為什麼要阻止我滅口那個人？你最好給我一個說得過去的解釋。",
+    GUID = "1E3E6874"
+  },
+  ["1E3E689E"] = {
+    Content = "回去我就向同盟一五一十汇报这次行动的细节，要是搞砸了，责任全都算在你头上！",
+    ContentEN = "When we get back, every detail of this is going in my report. If this blows up in our faces, it's on you.",
+    ContentFR = "À notre retour, je raconterai tout dans les moindres détails aux Déchus. Si cette opération tourne mal, tu porteras toute la responsabilité !",
+    ContentJP = "戻ったら、今回の行動を細部まで同盟に報告する。失敗したら、責任はすべてお前に取らせるからな！",
+    ContentKR = "돌아가면 이번 작전에서 뭐가 어떻게 된 건지 낱낱이 보고할 거니까, 일이 잘못되면 전부 네 책임인 줄 알아!",
+    ContentTC = "回去我就向同盟一五一十匯報這次行動的細節，要是搞砸了，責任全都算在你頭上！",
+    GUID = "1E3E689E"
+  },
+  ["1E3E68C8"] = {
+    Content = "唉……你该不会以为你那些拙劣的威胁和诱惑管用吧？你听过北风和太阳的故事吗？",
+    ContentEN = "Honestly, Halogi. You really thought you could threaten or bribe a man like that into helping us? Ever heard the story of the North Wind and the Sun?",
+    ContentFR = "<I>Pff...</> Tu crois vraiment que tes menaces grossières et tes belles promesses allaient fonctionner ? Tu connais l’histoire du Vent du Nord et du Soleil ?",
+    ContentJP = "はあ……まさか、あんな稚拙な脅しと誘惑が通じると思っていたの？「北風と太陽」の話は知っている？",
+    ContentKR = "하아... 나한테 그딴 저질 협박이랑 회유가 통할 거라고 생각한 거야? 너, 북풍과 태양이란 얘기 들어본 적 있어?",
+    ContentTC = "唉……你該不會以為你那些拙劣的威脅和誘惑管用吧？你聽過北風和太陽的故事嗎？",
+    GUID = "1E3E68C8"
+  },
+  ["1E3E68F2"] = {
+    Content = "听过。然后呢？你想说什么？",
+    ContentEN = "Yes. So?",
+    ContentFR = "Oui. Et alors ? Où tu veux en venir ?",
+    ContentJP = "知っている。それで？何が言いたい？",
+    ContentKR = "있는데, 뭐? 무슨 소리를 하려는 건데?",
+    ContentTC = "聽過。然後呢？你想說什麼？",
+    GUID = "1E3E68F2"
+  },
+  ["1E3E691C"] = {
+    Content = "我是那穷凶极恶的北风，你想当那温声细语的太阳？",
+    ContentEN = "I'm the nasty North Wind, and you're the sweet, gentle Sun? Is that it?",
+    ContentFR = "Moi, je serais le terrible Vent du Nord, et toi, tu veux jouer le gentil Soleil ?",
+    ContentJP = "俺が凶暴な北風で、お前は優しく語りかける太陽にでもなるつもりか？",
+    ContentKR = "내가 그 악랄한 북풍 역할이고, 넌 뭐 그 나긋나긋한 태양 노릇을 하겠다, 이거야?",
+    ContentTC = "我是那窮兇極惡的北風，你想當那溫聲細語的太陽？",
+    GUID = "1E3E691C"
+  },
+  ["1E3E6946"] = {
+    Content = "也没见那工程师对你敞开心怀啊，人不是照样拒绝了你，嗤，惹人发笑。",
+    ContentEN = "Didn't look like he was warming to you. He still said no. So much for the Sun.",
+    ContentFR = "Ton ingénieur ne t’a pas ouvert son cœur pour autant. Il t’a refusée exactement comme moi. <I>Pff...</> Ridicule.",
+    ContentJP = "あの技師は、お前にも心を開かなかった。結局、断られたじゃないか。ふん、笑わせる。",
+    ContentKR = "그 기술자 녀석이 너한테 마음을 연 것 같지도 않던데? 너나 나나 퇴짜 맞아 놓고 무슨. 쳇, 웃기지도 않아.",
+    ContentTC = "也沒見那工程師對你敞開心懷啊，人不是照樣拒絕了你，嗤，惹人發笑。",
+    GUID = "1E3E6946"
+  },
+  ["1E3E6970"] = {
+    Content = "省省吧。我可没想说帝国间谍的那套理论。",
+    ContentEN = "I'm not talking about that little lesson the Empire drills into its spies.",
+    ContentFR = "Épargne-moi ça. Ce n’est pas cette théorie d’espion impérial que j’essaie de te servir.",
+    ContentJP = "やめて。帝国の間諜が好む理屈を聞かせたいわけじゃないの。",
+    ContentKR = "헛다리 짚지 마. 제국 첩자 녀석들이나 써먹는 그딴 수작 얘기 할 생각 없으니까.",
+    ContentTC = "省省吧。我可沒想說帝國間諜的那套理論。",
+    GUID = "1E3E6970"
+  },
+  ["1E3E699A"] = {
+    Content = "在那些畏手畏脚的卡戎同胞看来，我们神弃者同盟可能确实是凶猛的北风，吹打着他们破烂的庇护所。但他们忘了一点，海伯利亚帝国，可是一直高悬于他们头上的烈日。",
+    ContentEN = "A man like Carnot sees the Forsakens as the North Wind — violent, dangerous, ready to tear away whatever little security he has left. But the Empire? That's the scorching sun that's been hanging over Charons like him their whole lives.",
+    ContentFR = "Aux yeux de nos frères Charons, trop effrayés pour agir, les Déchus ressemblent peut-être effectivement à un Vent du Nord violent qui malmène leurs abris délabrés. Mais ils oublient une chose : l’Empire Hyperboréen, lui, est le soleil brûlant qui reste suspendu en permanence au-dessus de leur tête.",
+    ContentJP = "臆病なカロンの同胞にとって、私たちフォーセイクン同盟は、ぼろぼろの住処を吹きすさぶ荒々しい北風なのかもしれない。でも、みんな忘れているわ。ヒュペリア帝国こそ、頭上に居座り続ける灼熱の太陽だということを。",
+    ContentKR = "잔뜩 몸을 사리는 카론 동포들 입장에선, 우리 포세이큰 동맹은 자기들의 비루한 안식처에 사정없이 불어닥치는 북풍으로 보일지도 몰라. 그렇지만 다들 휘페르보레아 제국이야말로, 줄곧 자기들 머리 위에 떠 있는 뙤약볕이란 사실을 까맣게 잊고 살지.",
+    ContentTC = "在那些畏手畏腳的卡戎同胞看來，我們神棄者同盟可能確實是兇猛的北風，吹打著他們破爛的庇護所。但他們忘了一點，海伯利亞帝國，可是一直高懸於他們頭上的烈日。",
+    GUID = "1E3E699A"
+  },
+  ["1E3E69C4"] = {
+    Content = "它啊，不分时间，不分地点，永恒地散发出酷热的光芒，烤干大地上每一滴水分，剥削走每一个活物的生机，不顾它们的死活。自千年前以来从未有过更改。",
+    ContentEN = "It beats down on them wherever they go, day after day. It scorches the ground beneath their feet, dries up whatever little they manage to build, and burns anyone too weak to endure it. A thousand years, and the heat has never let up.",
+    ContentFR = "Peu importe l’heure, peu importe l’endroit, il déverse sans cesse sa chaleur écrasante. Il assèche chaque goutte d’eau sur cette terre et arrache jusqu’à la dernière parcelle de vie à tout ce qui respire, sans jamais se soucier de savoir qui survivra. Et depuis mille ans, rien n’a changé.",
+    ContentJP = "時も場所も選ばず、永遠に焼けつく光を放ち続ける。大地の水分を一滴残らず奪い、あらゆる命から生気を搾り取り、死のうが構わない。1000年前から、何ひとつ変わらずにね。",
+    ContentKR = "그 태양은 말이지, 때와 장소를 가리지 않고 끝없이 지독한 열기를 뿜어내. 이 땅의 생명들이 죽든 말든, 물 한 방울조차 말라 버리도록 살아 있는 모든 생명을 악착같이 쥐어짜지. 천 년 전부터 한결같이 말이야.",
+    ContentTC = "它啊，不分時間，不分地點，永恆地散發出酷熱的光芒，烤乾大地上每一滴水分，剝削走每一個活物的生機，不顧它們的死活。自千年前以來從未有過更改。",
+    GUID = "1E3E69C4"
+  },
+  ["1E3E69EE"] = {
+    Content = "这种时候，“北风”什么都不用做，只要让我们的卡戎同胞看到烈日毫无遮挡的暴晒，你猜怎么样？那炽热歹毒的光辉自然会让他们改变心意。",
+    ContentEN = "So why should the North Wind waste its breath? Let the sun keep beating down, just as it always has. We don't need to change their minds. Sooner or later, the Empire will do that for us.",
+    ContentFR = "Dans ce cas, le « Vent du Nord » n’a même pas besoin de faire quoi que ce soit. Il suffit de laisser nos frères Charons sentir le soleil les brûler sans le moindre abri. Et tu sais ce qui se passera ? Cette lumière cruelle et brûlante finira naturellement par leur faire changer d’avis.",
+    ContentJP = "そんなとき、「北風」は何もしなくていい。ただカロンの同胞に、遮るもののない炎天下を見せてやればいいの。どうなると思う？毒のように照りつける日差しが、おのずと彼らの心を変えるわ。",
+    ContentKR = "그럴 때 '북풍'은 그냥 아무것도 하지 않고, 카론 동포들이 내리쬐는 뙤약볕을 그대로 받게 놔두기만 하면 돼. 그러면 어떻게 될까? 저 이글거리는 빛줄기가 동포들의 마음을 돌려놓아 줄 거야.",
+    ContentTC = "這種時候，「北風」什麼都不用做，只要讓我們的卡戎同胞看到烈日毫無遮擋的暴曬，你猜怎麼樣？那熾熱歹毒的光輝自然會讓他們改變心意。",
+    GUID = "1E3E69EE"
+  },
+  ["1E3E6A18"] = {
+    Content = "你是说……",
+    ContentEN = "You mean...",
+    ContentFR = "Tu veux dire que...",
+    ContentJP = "つまり、お前は……",
+    ContentKR = "그러니까...",
+    ContentTC = "你是說……",
+    GUID = "1E3E6A18"
+  },
+  ["1E3E6A42"] = {
+    Content = "等着瞧吧，事情顺利进行着呢，很快你就能明白了。",
+    ContentEN = "Wait and see. Everything's falling into place. The Empire will make my case for me.",
+    ContentFR = "Attends un peu et regarde. Tout se déroule comme prévu. Tu comprendras très bientôt.",
+    ContentJP = "見ていなさい。すべて順調よ。すぐに分かるわ。",
+    ContentKR = "두고 보면 알아. 일은 순조롭게 진행되는 중이고, 너도 곧 알게 될 거야.",
+    ContentTC = "等著瞧吧，事情順利進行著呢，很快你就能明白了。",
+    GUID = "1E3E6A42"
+  },
+  ["1E3E77E0"] = {
+    Content = "老太婆，你怎么还在这闷头做研究呢。",
+    ContentEN = "Seriously, old lady? You're still buried in your research?",
+    ContentFR = "La vieille, t’es encore là à t’enterrer dans tes recherches ?",
+    ContentJP = "クララ、まだ研究にかじりついているの？",
+    ContentKR = "할망구, 왜 아직까지 여기서 연구만 하고 있어?",
+    ContentTC = "老太婆，你怎麼還在這悶頭做研究呢。",
+    GUID = "1E3E77E0"
+  },
+  ["1E3E780A"] = {
+    Content = "列奥研究员最近天天去院长面前刷脸汇报，忙前忙后，再不上上心，你的研究成果都要被他抢走啦。",
+    ContentEN = "Leo's practically living in the dean's office these days — filing reports, running errands, making sure all the right people know his face. Keep your head down much longer and he'll walk away with the credit for all your work.",
+    ContentFR = "Ces derniers temps, le chercheur Leo va tous les jours se montrer devant le directeur pour lui faire ses rapports. Il court partout pour se faire remarquer. Si tu continues à t’en moquer, il va finir par te voler tous les mérites de tes recherches.",
+    ContentJP = "レオ研究員は最近、毎日のように院長へ報告に通って、せっせと顔を売っているわ。このままじゃ、あなたの成果まで横取りされるわよ。",
+    ContentKR = "레오 녀석은 요즘 매일같이 발에 땀이 나게 원장한테 눈도장 찍고 알랑거리던데, 이대로 넋 놓고 있으면 연구 성과를 고스란히 녀석한테 뺏길걸.",
+    ContentTC = "列奧研究員最近天天去院長面前刷臉匯報，忙前忙後，再不上上心，你的研究成果都要被他搶走啦。",
+    GUID = "1E3E780A"
+  },
+  ["1E3E7834"] = {
+    Content = "列奥研究员想要那些虚名，那让给他就好。都是些无关紧要的小事。",
+    ContentEN = "If Leo wants the titles and applause, let him have them. They mean very little to me.",
+    ContentFR = "Si Leo tient tant à ces honneurs sans importance, qu’il les prenne. Ce ne sont que des détails.",
+    ContentJP = "レオ研究員が名誉を欲しがるのなら、譲ればいいでしょう。取るに足らないことです。",
+    ContentKR = "레오가 그런 허울뿐인 명예를 바란다면, 그냥 내어주면 그만이야. 그게 뭐 그리 대수로운 일이겠니.",
+    ContentTC = "列奧研究員想要那些虛名，那讓給他就好。都是些無關緊要的小事。",
+    GUID = "1E3E7834"
+  },
+  ["1E3E785E"] = {
+    Content = "唉，真不知道你怎么保持这么好的心态的……",
+    ContentEN = "Honestly, I don't know how you can be so calm about this...",
+    ContentFR = "<I>Pff...</> Je ne sais vraiment pas comment tu fais pour rester aussi tranquille...",
+    ContentJP = "はあ。どうして、いつもそんなに達観していられるのかしら……",
+    ContentKR = "하아, 어떻게 모든 일에 그렇게 긍정적인 건지 도무지 알 수가 없네...",
+    ContentTC = "唉，真不知道你怎麼保持這麼好的心態的……",
+    GUID = "1E3E785E"
+  },
+  ["1E3E7888"] = {
+    Content = "中年女性工程师停下了手上的工作，转向了卡嘉。",
+    ContentEN = "The middle-aged engineer sets down her work and turns to Katya.",
+    ContentFR = "L’ingénieure d’âge mûr interrompit son travail et se tourna vers Katya.",
+    ContentJP = "さえない風貌の中年女性技師が手を止め、カーチャへ振り向いた。",
+    ContentKR = "중년의 여성 기술자는 하던 일을 멈추고 카지아를 돌아보았다.",
+    ContentTC = "中年女性工程師停下了手上的工作，轉向了卡嘉。",
+    GUID = "1E3E7888"
+  },
+  ["1E3E78B2"] = {
+    Content = "卡嘉，你有想过，人类文明最大的恩赐是什么吗？",
+    ContentEN = "Katya, what do you think are humanity's greatest gifts?",
+    ContentFR = "Katya, t’es-tu déjà demandé quel était le plus grand don dont bénéficie la civilisation humaine ?",
+    ContentJP = "カーチャ。人類文明が得た、最大の恩恵は何だと思いますか？",
+    ContentKR = "카지아, 인류의 문명이 받은 가장 큰 축복이 뭔지 생각해 본 적 있니?",
+    ContentTC = "卡嘉，你有想過，人類文明最大的恩賜是什麼嗎？",
+    GUID = "1E3E78B2"
+  },
+  ["1E3E78DC"] = {
+    Content = "恩赐？哈哈哈……这是什么词，好滑稽！",
+    ContentEN = "Gifts? Hah. Funny word.",
+    ContentFR = "Un don ? Hahahaha... C’est quoi, ce mot ? Ça sonne tellement ridicule !",
+    ContentJP = "恩恵？あはは……何よ、その言葉。おかしくて笑っちゃう！",
+    ContentKR = "축복? 하하하... 너무 거창해서 웃음이 다 나오네!",
+    ContentTC = "恩賜？哈哈哈……這是什麼詞，好滑稽！",
+    GUID = "1E3E78DC"
+  },
+  ["1E3E7906"] = {
+    Content = "要是走在路上，有个人愿意平白无故送我五百万，那大概能算得上吧。或者能升官加禄也不错～可惜呢，这等好事是从来没发生过。",
+    ContentEN = "If some stranger stopped me in the street and handed me five million silver, now that I'd call a gift. A promotion and a pay rise wouldn't hurt either. Funny how things like that never happen to me.",
+    ContentFR = "Si quelqu’un me croisait dans la rue et décidait de me donner cinq millions sans aucune raison, là, peut-être que je pourrais appeler ça un don. Une promotion avec une belle augmentation, ça m’irait aussi~ Dommage que ce genre de miracle ne me soit jamais arrivé.",
+    ContentJP = "道を歩いていたら、誰かがただで500万くれるとか？それなら恩恵と呼べるかも。昇進して給料が上がるのも悪くないわね～。残念ながら、そんな幸運は一度もなかったけれど。",
+    ContentKR = "길 가다 생판 모르는 남이 나한테 500만 실버라도 쥐여 줘야 축복 소리가 나오겠지. 아니면 승진해서 급여라도 팍팍 오르든가. 아쉽게도 내 인생에 그런 횡재 따윈 단 한 번도 없었지만.",
+    ContentTC = "要是走在路上，有個人願意平白無故送我五百萬，那大概能算得上吧。或者能升官加祿也不錯～可惜呢，這等好事是從來沒發生過。",
+    GUID = "1E3E7906"
+  },
+  ["1E3E7930"] = {
+    Content = "你要说“诅咒”这个词，我熟。卡戎的角是诅咒，活着是一种诅咒，所有倒霉事统统都是诅咒。",
+    ContentEN = "Curses, though? Those I understand. These horns are a curse. Being alive's a curse. Every rotten thing that happens to me? Just another one.",
+    ContentFR = "Par contre, « malédiction », ça, je connais. Les cornes des Charons sont une malédiction, être en vie est une malédiction... Dès qu’il arrive quelque chose de mauvais, hop, c’est encore une malédiction.",
+    ContentJP = "「呪い」なら、よく知っているわ。カロンの角は呪い、生きることも呪い、不幸なことは全部、呪いのせい。",
+    ContentKR = "'저주'라면 몰라도. 그건 내가 잘 알거든. 카론의 뿔도 저주고, 이딴 세상에 태어난 것도 저주고, 재수 없는 모든 건 전부 다 저주야.",
+    ContentTC = "你要說「詛咒」這個詞，我熟。卡戎的角是詛咒，活著是一種詛咒，所有倒霉事統統都是詛咒。",
+    GUID = "1E3E7930"
+  },
+  ["1E3E795A"] = {
+    Content = "毕竟嘛，坏事总比好事多，而那狗屁恩赐从来没有降临过，对不对？",
+    ContentEN = "Gifts? Never had one of those.",
+    ContentFR = "Après tout, les mauvaises choses arrivent bien plus souvent que les bonnes, tandis que ces foutus « dons », eux, ne tombent jamais sur personne. Pas vrai ?",
+    ContentJP = "だって、いいことより悪いことのほうが多いし、くだらない恩恵とやらが降ってきたことなんてない。そうでしょう？",
+    ContentKR = "어차피, 세상엔 좋은 일보다 거지 같은 일이 훨씬 많고, 그 얼어 죽을 축복 따윈 평생 코빼기도 안 비치는걸, 내 말이 틀려?",
+    ContentTC = "畢竟嘛，壞事總比好事多，而那狗屁恩賜從來沒有降臨過，對不對？",
+    GUID = "1E3E795A"
+  },
+  ["1E3E7984"] = {
+    Content = "……不，卡嘉。太阳和知识，这是世界上最无私的两种恩赐。",
+    ContentEN = "...No, Katya. Sunlight and knowledge. To me, those are humanity's greatest gifts.",
+    ContentFR = "... Non, Katya. Le soleil et la connaissance sont les deux dons les plus désintéressés qui soient.",
+    ContentJP = "……いいえ、カーチャ。太陽と知識。この2つこそ、世界で最も分け隔てのない恩恵です。",
+    ContentKR = "...그렇지 않아, 카지아. 태양과 지식이야말로, 이 세상이 가장 아낌없이 베푸는 축복이란다.",
+    ContentTC = "……不，卡嘉。太陽和知識，這是世界上最無私的兩種恩賜。",
+    GUID = "1E3E7984"
+  },
+  ["1E3E79AE"] = {
+    Content = "太阳的光辉每日清晨准时降临，普照大地。无论贫贵富贱，那光芒会一视同仁地洒落在每个人的屋前，让植物生长出果实，喂养生灵万物，使它们得以存续。",
+    ContentEN = "Every morning, without fail, the sun rises and lights the earth. Rich or poor, highborn or lowborn, the same light falls on every doorstep. It nourishes the fields and sustains every living thing.",
+    ContentFR = "Chaque matin, la lumière du soleil revient sans faute et illumine la terre entière. Riche ou pauvre, puissant ou humble, ses rayons atteignent le seuil de chacun sans faire de distinction. Elle fait pousser les plantes, mûrir les fruits et nourrit tous les êtres vivants afin qu’ils puissent continuer d’exister.",
+    ContentJP = "太陽は毎朝、決まった時刻に昇り、大地を照らします。貧しい者にも富める者にも、その光は等しく戸口へ降り注ぎ、植物に実りをもたらし、あらゆる命を養い、つないでゆく。",
+    ContentKR = "아침이 되면 찾아오는 햇살은 단 하루도 거르는 법 없이 온 세상을 구석구석 비춘단다. 부유하든 가난하든, 지위가 높든 낮든 상관없이 누구에게나 차별 없이 골고루 볕을 쬐어 주지. 그렇게 땅에 싹을 틔워 탐스러운 열매를 맺게 하고, 숨 쉬는 온갖 생명을 품어 살리며 저마다의 삶을 이어가게 만들어 주는 거란다.",
+    ContentTC = "太陽的光輝每日清晨準時降臨，普照大地。無論貧貴富賤，那光芒會一視同仁地灑落在每個人的屋前，讓植物生長出果實，餵養生靈萬物，使它們得以存續。",
+    GUID = "1E3E79AE"
+  },
+  ["1E3E79D8"] = {
+    Content = "知识也是一样。它可以在任何人的心中播下种子，也是最有可能让人类走出黑夜的原动力。知识可以带来科技的进步，能够在不久的将来终结一切苦难和饥饿。",
+    ContentEN = "Knowledge ought to be much the same. It can take root in anyone. With it, we can find our way out of the dark and create things that move us forward. Perhaps one day,we may even put an end to hunger and suffering.",
+    ContentFR = "Il en va de même pour la connaissance. Elle peut semer une graine dans l’esprit de n’importe qui, et c’est peut-être la force qui a le plus de chances de conduire l’humanité hors de la nuit. La connaissance permet au progrès technologique d’avancer et pourrait, dans un avenir proche, mettre fin à la souffrance et à la faim.",
+    ContentJP = "知識も同じです。どんな人の心にも種をまき、人類を闇から連れ出す、何より大きな原動力になる。知識は技術を進歩させ、遠くない未来に、すべての苦しみと飢えを終わらせることができます。",
+    ContentKR = "지식도 마찬가지야. 차별 없이 모두의 마음속에 새로운 씨앗을 뿌려, 어둠 속을 헤매는 사람들을 이끌어 주는 힘이 되어 주거든. 그렇게 자라난 지식의 싹이 기술로 피어난다면, 머지않은 미래에 이 땅의 모든 고통과 굶주림은 사라질 수 있을 거야.",
+    ContentTC = "知識也是一樣。它可以在任何人的心中播下種子，也是最有可能讓人類走出黑夜的原動力。知識可以帶來科技的進步，能夠在不久的將來終結一切苦難和飢餓。",
+    GUID = "1E3E79D8"
+  },
+  ["1E3E7A02"] = {
+    Content = "既然拥有了这样珍贵的恩赐，我们就不必汲汲于眼前的得失——",
+    ContentEN = "When we have gifts like these to share, why should it matter who gets the credit, or what any one of us stands to gain or lose along the way—",
+    ContentFR = "Puisque nous avons reçu un don aussi précieux, nous n’avons pas à nous préoccuper sans cesse de ce que nous gagnons ou perdons aujourd’hui—",
+    ContentJP = "これほど尊い恩恵を得たのですから、目先の損得に執着する必要はありません――",
+    ContentKR = "이처럼 값진 축복이 있는데, 눈앞의 이익과 손해에 연연할 필요는...",
+    ContentTC = "既然擁有了這樣珍貴的恩賜，我們就不必汲汲於眼前的得失——",
+    GUID = "1E3E7A02"
+  },
+  ["1E3E7A2C"] = {
+    Content = "停停停，老太婆，你要是说教瘾犯了，我的建议呢是自己生一个孩子去教养。再不济呢，还有福利院里没上过学的孤儿们嗷嗷待哺地等着你，绝对让你一次性满足个够。",
+    ContentEN = "Oh, spare me! Old lady, if you're that desperate to lecture someone, go have a child of your own. Or take your lectures to an orphanage. Plenty of kids there have never had a proper education. I'm sure they'd hang on your every word. That ought to keep you happy.",
+    ContentFR = "Stop, stop, stop. La vieille, si ton envie de faire la morale te démange à ce point, mon conseil, c’est de faire un enfant et de lui apprendre la vie. Et au pire, il y a plein d’orphelins qui n’ont jamais mis les pieds à l’école et qui n’attendent que toi. Là, tu pourras te défouler autant que tu veux.",
+    ContentJP = "はいはい、そこまで。お説教がしたいなら、自分で子供を産んで育てたら？それが無理でも、養護院には学べずにいる孤児が大勢いるわ。思う存分、教えてあげられるわよ。",
+    ContentKR = "그만, 그만해. 할망구, 또 설교하고 싶은 거면 자식을 낳든가, 정 안 되면 보육원에 학교 문턱도 못 밟아본 고아들이 잔뜩 기다리고 있을 테니까, 거기 가서 원 없이 늘어놔.",
+    ContentTC = "停停停，老太婆，你要是說教癮犯了，我的建議呢是自己生一個孩子去教養。再不濟呢，還有福利院裡沒上過學的孤兒們嗷嗷待哺地等著你，絕對讓你一次性滿足個夠。",
+    GUID = "1E3E7A2C"
+  },
+  ["1E3E7A56"] = {
+    Content = "其貌不扬的中年女性工程师沉默了，失望的神色从她脸上一闪而过。",
+    ContentEN = "The plain-looking middle-aged engineer falls silent. A flicker of disappointment crosses her face.",
+    ContentFR = "L’ingénieure d’âge mûr à l’apparence quelconque se tut. Une lueur de déception traversa brièvement son visage.",
+    ContentJP = "飾り気のない中年の女性技師は、口をつぐんだ。落胆の色が、ほんの一瞬だけその顔をよぎる。",
+    ContentKR = "얼굴에 언뜻 번진 실망감을 미처 감추지 못한 채, 수수한 차림의 중년 여성 기술자는 조용히 입을 다물었다.",
+    ContentTC = "其貌不揚的中年女性工程師沉默了，失望的神色從她臉上一閃而過。",
+    GUID = "1E3E7A56"
+  },
+  ["1E3E7A80"] = {
+    Content = "看到了她的表情，卡嘉顿住了。",
+    ContentEN = "Katya catches the look and falters.",
+    ContentFR = "En voyant son expression, Katya s’interrompit.",
+    ContentJP = "その表情を見て、カーチャは言葉を止めた。",
+    ContentKR = "그 표정을 본 카지아는 순간적으로 말문이 막혔다.",
+    ContentTC = "看到了她的表情，卡嘉頓住了。",
+    GUID = "1E3E7A80"
+  },
+  ["1E3E7AAA"] = {
+    Content = "算了算了，你想说，说就是了——当然啦，听不听是我的事。",
+    ContentEN = "Oh, all right. Say what you want. Doesn't mean I have to agree with it.",
+    ContentFR = "Bon, bon... Si tu veux parler, parle— Mais après, que je t’écoute ou pas, c’est mon affaire.",
+    ContentJP = "分かった、分かったわよ。言いたいなら、最後まで言えば――もちろん、聞くかどうかは私の勝手だけど。",
+    ContentKR = "에이, 하고 싶은 말 있으면 그냥 해 봐. 물론, 들을지 말지는 내 마음대로지만.",
+    ContentTC = "算了算了，你想說，說就是了——當然啦，聽不聽是我的事。",
+    GUID = "1E3E7AAA"
+  },
+  ["1E3E7AD4"] = {
+    Content = "……卡嘉，你是我见过在机械方面最有天赋的人。",
+    ContentEN = "...Katya, I've never met anyone with more talent for engineering than you.",
+    ContentFR = "... Katya, tu es la personne la plus douée en mécanique que j’aie jamais rencontrée.",
+    ContentJP = "……カーチャ。あなたほど機械の才能に恵まれた人を、私はほかに知りません。",
+    ContentKR = "...카지아, 넌 내가 만나 본 사람 중에 기계에 가장 뛰어난 재능을 가진 사람이야.",
+    ContentTC = "……卡嘉，你是我見過在機械方面最有天賦的人。",
+    GUID = "1E3E7AD4"
+  },
+  ["1E3E7AFE"] = {
+    Content = "很多人，比如列奥研究员，他们仅仅将机械知识视作为一种工具和手段。但你不一样，你的天赋还能创造出更多的东西。",
+    ContentEN = "People like Leo see engineering as a means to their own ends. You don't. With your talent, you could build things that genuinely change people's lives.",
+    ContentFR = "Beaucoup de gens, comme Leo, considèrent la mécanique comme un simple outil, un moyen d’obtenir quelque chose. Mais toi, tu es différente. Ton talent pourrait servir à créer bien davantage.",
+    ContentJP = "レオ研究員をはじめ、多くの者は機械の知識を、ただの道具や手段としか見ていない。ですが、あなたは違います。その才能は、もっと多くのものを生み出せる。",
+    ContentKR = "레오 같은 연구원은 기계와 관련된 지식을 단순히 목적을 이루기 위한 도구로만 여기지만, 넌 달라. 네 재능이라면 훨씬 더 많은 걸 이룰 수 있어.",
+    ContentTC = "很多人，比如列奧研究員，他們僅僅將機械知識視作為一種工具和手段。但你不一樣，你的天賦還能創造出更多的東西。",
+    GUID = "1E3E7AFE"
+  },
+  ["1E3E7B28"] = {
+    Content = "比如说——一个幸福的社会。",
+    ContentEN = "You could help build a world where everyone has a chance at a better life.",
+    ContentFR = "Par exemple... une société où les gens seraient heureux.",
+    ContentJP = "たとえば――誰もが幸せに暮らせる社会を。",
+    ContentKR = "예를 들면... 모두가 행복한 사회를 말이지.",
+    ContentTC = "比如說——一個幸福的社會。",
+    GUID = "1E3E7B28"
+  },
+  ["1E3E7B52"] = {
+    Content = "如今我们所生活的时代，钢铁的洪流和铁路线将帝国的各个角落连接在一起，荒原中的孤镇能够获得远方运来的煤炭和食物，生病的孩子被送到城市中得到医治。",
+    ContentEN = "Look at the railways. They reach places that were once almost cut off from the rest of the Empire. They bring coal and food to settlements in the wastelands. They carry sick children to cities where doctors can treat them.",
+    ContentFR = "À notre époque, les flots d’acier et les voies ferrées relient désormais tous les recoins de l’Empire. Des bourgades isolées au milieu des terres désolées peuvent recevoir du charbon et de la nourriture venus de très loin. Des enfants malades peuvent être conduits jusqu’aux villes pour y être soignés.",
+    ContentJP = "私たちが生きるこの時代、鋼鉄の奔流と線路が、帝国の隅々を結んでいます。荒野に孤立した町へも、遠くから石炭や食料が届き、病気の子供は都市へ運ばれて治療を受けられる。",
+    ContentKR = "지금 우리가 사는 이 시대는 열차와 철길이 제국 구석구석을 잇고 있어. 덕분에 황무지 외딴 마을까지 석탄과 식량이 운반되고, 아픈 아이는 도시로 가서 치료를 받을 수 있게 됐지.",
+    ContentTC = "如今我們所生活的時代，鋼鐵的洪流和鐵路線將帝國的各個角落連接在一起，荒原中的孤鎮能夠獲得遠方運來的煤炭和食物，生病的孩子被送到城市中得到醫治。",
+    GUID = "1E3E7B52"
+  },
+  ["1E3E7B7C"] = {
+    Content = "这些都是科技进步的力量——但还远远不够。",
+    ContentEN = "That's what engineering can do. And yet we're nowhere near doing enough.",
+    ContentFR = "Voilà ce que permet le progrès technologique— Mais nous sommes encore très loin d’en avoir fait assez.",
+    ContentJP = "これが技術の進歩がもたらした力です――けれど、まだ十分ではありません。",
+    ContentKR = "이게 바로 기술이 발전하면서 만들어낸 힘이지만... 아직은 턱없이 부족해.",
+    ContentTC = "這些都是科技進步的力量——但還遠遠不夠。",
+    GUID = "1E3E7B7C"
+  },
+  ["1E3E7BA6"] = {
+    Content = "工人们还不得不在矿洞底层出卖劳力，飞扬的月石粉尘戕害着他们的肺部。天灾频频毁坏河堤和田地，制造饥不果腹的荒年。这些是我们能够解决的课题。",
+    ContentEN = "Miners still spend their lives underground breathing Phoxene dust until their lungs give out. Floods still wash away embankments and ruin fields, leaving entire communities hungry for years. None of that is inevitable, Katya. Those are problems we can solve.",
+    ContentFR = "Les ouvriers sont toujours contraints de vendre leur force au fond des mines, tandis que la poussière de Phoxène ravage leurs poumons. Les catastrophes naturelles détruisent encore régulièrement les digues et les champs, provoquant des années de famine. Ce sont pourtant des problèmes que nous pouvons résoudre.",
+    ContentJP = "工員たちは今も坑道の底で命を削って働き、舞い散る月ノ石の粉じんに肺をむしばまれている。天災は幾度も堤防と畑を壊し、人々が飢える凶作の年を生む。けれど、どれも私たちの手で解決できる課題です。",
+    ContentKR = "일꾼들은 여전히 깊은 갱도에서 몸을 혹사하며 일하고 있고, 흩날리는 월석 가루 때문에 폐가 망가지고 있어. 잦은 재해로 둑이 무너지고 논밭이 망가져 사람들이 굶주림에 허덕이는 흉년이 반복되지. 바로 이런 문제들을, 우리가 해결할 수 있는 거야.",
+    ContentTC = "工人們還不得不在礦洞底層出賣勞力，飛揚的月石粉塵戕害著他們的肺部。天災頻頻毀壞河堤和田地，製造飢不果腹的荒年。這些是我們能夠解決的課題。",
+    GUID = "1E3E7BA6"
+  },
+  ["1E3E7BD0"] = {
+    Content = "等到每个人都能用上干净的水和明亮的灯的那一天，索拉也好，卡戎也好，人人都能过上吃得饱、穿得暖的日子。不必再为了争夺资源相互仇恨。",
+    ContentEN = "One day, every home could have clean water and light. Solarian or Charon, every family could have enough food on the table and warm clothes in winter. If people no longer had to fight over scraps just to survive, perhaps they would have fewer reasons to hate one another.",
+    ContentFR = "Le jour où chacun aura accès à de l’eau propre et à un bon éclairage, qu’il soit Sola ou Charon, tous pourront manger à leur faim et se vêtir chaudement. Plus personne n’aura besoin de haïr son voisin pour quelques ressources.",
+    ContentJP = "誰もが清らかな水と明るい灯りを使える日が来れば、ソラもカロンも関係なく、誰もが腹いっぱい食べ、暖かな服を着て暮らせます。資源を奪い合い、憎み合う必要もなくなる。",
+    ContentKR = "누구나 깨끗한 물을 마시고, 환한 빛 아래서 살 수 있는 날이 오게 되면, 솔라든 카론이든 다들 배불리 먹고 추위에 떨지 않아도 돼. 자원을 차지하려고 서로를 증오할 필요도 없어지겠지.",
+    ContentTC = "等到每個人都能用上乾淨的水和明亮的燈的那一天，索拉也好，卡戎也好，人人都能過上吃得飽、穿得暖的日子。不必再為了爭奪資源相互仇恨。",
+    GUID = "1E3E7BD0"
+  },
+  ["1E3E7BFA"] = {
+    Content = "到那时候，卡嘉，千千万万个像你这样的年轻人，都可以走进学校，拿起扳手和尺规，堂堂正正地追寻自己的梦想……这就是我想要的未来。",
+    ContentEN = "And then, Katya, thousands of young people like you could go to school. They could pick up a wrench, sit down at a drafting table, and decide for themselves what sort of life they wanted. That's the future I want to help build.",
+    ContentFR = "Et ce jour-là, Katya, des milliers et des milliers de jeunes comme toi pourront entrer dans une école, prendre une clé et un compas entre leurs mains et poursuivre leurs rêves la tête haute... Voilà le futur que j’aimerais voir.",
+    ContentJP = "そのときには、カーチャ、あなたのような若者が何千、何万と学校へ通い、レンチや定規、コンパスを手に、胸を張って夢を追える……それが、私の望む未来です。",
+    ContentKR = "그때가 오면, 카지아, 너 같은 수많은 젊은이들이 학교에서 렌치와 자를 쥐고 당당하게 자기 꿈을 펼칠 수 있을 거야... 그게 바로 내가 꿈꾸는 미래란다.",
+    ContentTC = "到那時候，卡嘉，千千萬萬個像你這樣的年輕人，都可以走進學校，拿起扳手和尺規，堂堂正正地追尋自己的夢想……這就是我想要的未來。",
+    GUID = "1E3E7BFA"
+  },
+  ["1E3E7C24"] = {
+    Content = "你说完了？我能发言了吗？",
+    ContentEN = "Are you done? Can I speak now?",
+    ContentFR = "Tu as fini ? J’ai le droit de parler, maintenant ?",
+    ContentJP = "もう終わり？私もしゃべっていい？",
+    ContentKR = "설교 다 끝났어? 이제 나도 한마디 해도 되지?",
+    ContentTC = "你說完了？我能發言了嗎？",
+    GUID = "1E3E7C24"
+  },
+  ["1E3E7C4E"] = {
+    Content = "卡嘉，你有什么想说的，随时都可以说出来。",
+    ContentEN = "You never need permission to speak your mind with me, Katya.",
+    ContentFR = "Katya, si tu as quelque chose à dire, tu peux toujours me le dire.",
+    ContentJP = "カーチャ。言いたいことがあるなら、いつでも話していいのですよ。",
+    ContentKR = "하고 싶은 말이 있다면 언제든 말하렴, 카지아.",
+    ContentTC = "卡嘉，你有什麼想說的，隨時都可以說出來。",
+    GUID = "1E3E7C4E"
+  },
+  ["1E3E7C78"] = {
+    Content = "都是些理想主义的狗屁言论。你是不是太久没到外面的世界看过了？",
+    ContentEN = "Pretty words. That's all they are. The real world doesn't work that way. When was the last time you actually looked outside this place?",
+    ContentFR = "Tout ça, c’est du baratin idéaliste. Ça fait combien de temps que t’as pas mis les pieds dehors ?",
+    ContentJP = "理想ばかりのくだらない話ね。長い間、外の世界を見ていないんじゃない？",
+    ContentKR = "죄다 뜬구름 잡는 헛소리잖아. 연구실에 너무 오래 틀어박혀 있던 거 아니야?",
+    ContentTC = "都是些理想主義的狗屁言論。你是不是太久沒到外面的世界看過了？",
+    GUID = "1E3E7C78"
+  },
+  ["1E3E7CA2"] = {
+    Content = "一张最次的火车票两百多银币，哪个穷人买得起。科技发展得再好，那也是贵族老爷的事。",
+    ContentEN = "Even the cheapest train ticket costs more than two hundred silver. People at the bottom don't have that kind of money. All these marvels of engineering you're talking about? They're luxuries for the rich.",
+    ContentFR = "Même le billet de train le moins cher coûte plus de deux cents pièces d’argent. Quel pauvre peut se permettre ça ? La technologie peut bien progresser autant qu’elle veut, ça restera toujours une affaire de nobles.",
+    ContentJP = "一番安い乗車券だって200銀貨以上よ。そんなもの、どこの貧乏人が買えるの？どれだけ技術が進歩したって、恩恵を受けるのは貴族のお偉方だけ。",
+    ContentKR = "가장 싼 기차표만 해도 한 장에 200실버가 넘는데, 그걸 살 수 있는 가난뱅이가 어디 있겠어? 기술이 아무리 발전해 봤자, 결국 귀족들만 좋은 일이잖아.",
+    ContentTC = "一張最次的火車票兩百多銀幣，哪個窮人買得起。科技發展得再好，那也是貴族老爺的事。",
+    GUID = "1E3E7CA2"
+  },
+  ["1E3E7CCC"] = {
+    Content = "……那是因为火车的制造成本还太过高昂，无法惠及到每一个人。",
+    ContentEN = "...Railways are still expensive to build and maintain. We haven't found a way to bring fares down yet. But we will.",
+    ContentFR = "... C’est parce que le coût de fabrication des trains reste encore trop élevé pour que tout le monde puisse en profiter.",
+    ContentJP = "……それは、列車の製造費がまだ高すぎて、すべての人へ行き渡らせることができないからです。",
+    ContentKR = "...그건 아직 열차를 만드는 데 돈이 너무 많이 들어서, 모든 사람에게 혜택이 돌아가지 못해서 그래.",
+    ContentTC = "……那是因為火車的製造成本還太過高昂，無法惠及到每一個人。",
+    GUID = "1E3E7CCC"
+  },
+  ["1E3E7CF6"] = {
+    Content = "不不不，外面的世界，总是事与愿违的——相信我，我见得多了。至于我们底层人，只会越来越烂，越来越活不起。",
+    ContentEN = "Save it. I've seen enough of the world outside to know better. Things don't magically get better just because someone invents something clever. For people like us, life just keeps getting harder.",
+    ContentFR = "Non, non. Dans le monde réel, les choses ne se passent jamais comme on l’espère— Crois-moi, j’en ai assez vu. Et pour ceux d’entre nous qui sont tout en bas, ça ne fera qu’empirer. Vivre deviendra toujours plus difficile.",
+    ContentJP = "違う、違う。外の世界じゃ、何もかも思いどおりにならないの――私を信じて。嫌というほど見てきたわ。底辺にいる私たちは、ますます惨めになって、生きることさえ難しくなるだけよ。",
+    ContentKR = "아니, 틀렸어. 연구실 밖 세상은 언제나 뜻대로 굴러가 주지 않거든. 난 그런 거 많이 봤으니까, 내 말 믿어. 우리 같은 밑바닥 인간들은, 갈수록 비참해지고, 살기 버거워져.",
+    ContentTC = "不不不，外面的世界，總是事與願違的——相信我，我見得多了。至於我們底層人，只會越來越爛，越來越活不起。",
+    GUID = "1E3E7CF6"
+  },
+  ["1E3E7D20"] = {
+    Content = "到时候，要是看到想象中的景象完全落空，你可不要哭鼻子才是。",
+    ContentEN = "So when that beautiful future of yours never comes, try not to take it too hard.",
+    ContentFR = "Alors, le jour où tu verras que tout ce que tu imaginais ne s’est jamais réalisé... viens pas pleurer.",
+    ContentJP = "夢見た未来が、影も形もなく消えてしまっても、泣いたりしないことね。",
+    ContentKR = "나중에 할망구 당신이 꿈꾸던 환상이 산산조각 나더라도, 그때 가서 질질 짜지나 마.",
+    ContentTC = "到時候，要是看到想像中的景象完全落空，你可不要哭鼻子才是。",
+    GUID = "1E3E7D20"
+  },
+  ["1E3E8848"] = {
+    Content = "跟我来。车站内暂时不太安全，我们从锻铁厂抄一条捷径过去。",
+    ContentEN = "Follow me. Going through the station's too risky right now. We'll take the back way in, through Ironworks.",
+    ContentFR = "Suis-moi. La gare n’est pas très sûre pour le moment. On va prendre un raccourci par les Installations de forge.",
+    ContentJP = "ついてきて。今は駅の中が少し危険よ。鍛鉄工場から近道を抜けましょう。",
+    ContentKR = "따라와. 역 안은 지금 위험하니까, 제철소 쪽 지름길로 빠져나갈 거야.",
+    ContentTC = "跟我來。車站內暫時不太安全，我們從鍛鐵廠抄一條捷徑過去。",
+    GUID = "1E3E8848"
+  },
+  ["1E3E8872"] = {
+    Content = "“牲王”，从昨天开始，你的脑子就像被驴踢过一样不太正常，现在还笑嘻嘻的，到底是在搞什么鬼勾当。",
+    ContentEN = "Beast-King, did you hit your head or something? You've been acting weird since yesterday, and now you can't stop grinning. What the hell are you up to?",
+    ContentFR = "« Roi des Bêtes », depuis hier, on dirait qu’un âne t’a donné un coup de sabot dans le crâne. T’es plus bizarre que d’habitude, et maintenant tu souris toute seule... Qu’est-ce que tu mijotes encore ?",
+    ContentJP = "「獣王」。昨日から、まるでロバに頭を蹴られたみたいに様子がおかしいぞ。そのにやけ顔で、いったい何を企んでいる？",
+    ContentKR = "'야수왕' 어제부터 뭐 잘못 먹었는지 이상하게 굴더니, 이젠 실실 웃기까지 하네? 대체 뭔 생각이야?",
+    ContentTC = "「牲王」，從昨天開始，你的腦子就像被驢踢過一樣不太正常，現在還笑嘻嘻的，到底是在搞什麼鬼勾當。",
+    GUID = "1E3E8872"
+  },
+  ["1E3E889C"] = {
+    Content = "你要带我去哪，至少这点得说清楚吧？",
+    ContentEN = "And where are we even going? You can at least tell me that much.",
+    ContentFR = "Tu pourrais au moins me dire où tu m’emmènes, non ?",
+    ContentJP = "どこへ連れていくのか、それくらいは言え。",
+    ContentKR = "날 어디로 데려가는 건지, 그 정돈 얘기해 줘야 할 거 아냐?",
+    ContentTC = "你要帶我去哪，至少這點得說清楚吧？",
+    GUID = "1E3E889C"
+  },
+  ["1E3E88C6"] = {
+    Content = "闭上你的臭嘴，还有别叫我那个名字。我的忍耐是有限度的。",
+    ContentEN = "Oh, shut it. And don't call me that. You're really testing my patience.",
+    ContentFR = "Ferme ta sale bouche. Et arrête de m’appeler comme ça. Ma patience a ses limites.",
+    ContentJP = "その汚い口を閉じなさい。それと、その名で呼ばないで。私にも我慢の限界があるわ。",
+    ContentKR = "그 입부터 다물고, 날 그딴 이름으로 부르지 마. 내 인내심 바닥나기 전에.",
+    ContentTC = "閉上你的臭嘴，還有別叫我那個名字。我的忍耐是有限度的。",
+    GUID = "1E3E88C6"
+  },
+  ["1E3E88F0"] = {
+    Content = "你——",
+    ContentEN = "You—!",
+    ContentFR = "T-Toi...",
+    ContentKR = "이게 진짜...",
+    ContentTC = "你——",
+    GUID = "1E3E88F0"
+  },
+  ["1E3E891A"] = {
+    Content = "好啦好啦，要是你能做到安分一会儿，我就奖励你看一场好戏。怎么样，期待吗～",
+    ContentEN = "All right, all right. Be good for a little longer and I'll treat you to a show. Something you'll enjoy.",
+    ContentFR = "Bon, bon~ Si tu arrives à te tenir tranquille un petit moment, je te récompenserai avec un joli spectacle. Alors, impatient de voir ça ?",
+    ContentJP = "はいはい。少しの間おとなしくできたら、ご褒美に面白い芝居を見せてあげる。どう、楽しみでしょう～？",
+    ContentKR = "자, 조금만 얌전히 굴면 상으로 재미있는 구경을 시켜 줄게. 어때, 기대되지 않아?",
+    ContentTC = "好啦好啦，要是你能做到安分一會兒，我就獎勵你看一場好戲。怎麼樣，期待嗎～",
+    GUID = "1E3E891A"
+  },
+  ["1E3E8944"] = {
+    Content = "别磨磨蹭蹭啦，快跟我来！",
+    ContentEN = "Now quit dragging your feet. Come on!",
+    ContentFR = "Allez, arrête de traîner et suis-moi !",
+    ContentJP = "ぐずぐずしないで。早くついてきて！",
+    ContentKR = "그러니까 꾸물대지 말고 빨리 따라오기나 해!",
+    ContentTC = "別磨磨蹭蹭啦，快跟我來！",
+    GUID = "1E3E8944"
+  },
+  ["1E3E98B0"] = {
+    Content = "兜了这么一大圈，害得我一身的好衣服都蹭上了煤灰。卡嘉，现在该说了吧，你到底想带我看什么？",
+    ContentEN = "You dragged me all the way through Ironworks, and now my decent clothes are covered in coal dust. Are you finally going to tell me what this is all about?",
+    ContentFR = "On a fait tout ce détour et maintenant mes beaux vêtements sont couverts de suie... Katya, tu peux enfin me dire ce que tu voulais me montrer ?",
+    ContentJP = "こんなに遠回りしたせいで、上等な服が石炭のすすだらけだ。カーチャ、そろそろ話せ。いったい何を見せるつもりだ？",
+    ContentKR = "뺑뺑 돌아오느라 옷에 석탄가루만 잔뜩 묻었잖아. 카지아, 이제 슬슬 말 좀 하지? 대체 뭘 보여주겠단 건데?",
+    ContentTC = "兜了這麼一大圈，害得我一身的好衣服都蹭上了煤灰。卡嘉，現在該說了吧，你到底想帶我看什麼？",
+    GUID = "1E3E98B0"
+  },
+  ["1E3E98DA"] = {
+    Content = "嘘——来得正好，主演刚好就位了，听。",
+    ContentEN = "Shh. Right on cue. Our star's taken the stage. Listen.",
+    ContentFR = "Chut— On arrive juste à temps. L’acteur principal vient d’entrer en scène. Écoute.",
+    ContentJP = "しっ――ちょうどいいところね。主役が舞台に上がったわ。聞いて。",
+    ContentKR = "쉿—— 마침 딱 맞춰 왔네. 주연 배우가 등장했거든. 잘 봐.",
+    ContentTC = "噓——來得正好，主演剛好就位了，聽。",
+    GUID = "1E3E98DA"
+  },
+  ["1E3EA918"] = {
+    Content = "怎么又是你？我不是说过，在有新的进展之前不要来找我吗？",
+    ContentEN = "You again? Didn't I tell you not to come back until you'd made some progress?",
+    ContentFR = "Encore toi ? Je t’avais pourtant dit de ne plus venir me voir avant d’avoir fait de nouveaux progrès.",
+    ContentJP = "また君か？新しい進展があるまで、私のところへ来るなと言ったはずだが？",
+    ContentKR = "뭐야, 또 너냐? 새로운 성과가 있을 때까진 얼씬도 하지 말라고 했을 텐데?",
+    ContentTC = "怎麼又是你？我不是說過，在有新的進展之前不要來找我嗎？",
+    GUID = "1E3EA918"
+  },
+  ["1E3EA942"] = {
+    Content = "你知道我的时间有多宝贵吗？每一秒换算成银币，都够你一个月的工钱了，现在我本来应该在审批南区的军需单！你当我是你车间的工头，随叫随到？",
+    ContentEN = "Do you have any idea what my time is worth? A second of it is worth more than you make in a month. I should be approving military requisitions for the southern district, not sitting here listening to you. Do I look like your foreman?",
+    ContentFR = "Tu sais combien mon temps est précieux ? Chaque seconde que tu me fais perdre vaut à elle seule un mois de ton salaire ! À l’heure qu’il est, je devrais être en train d’approuver les réquisitions militaires du secteur sud ! Tu me prends pour ton contremaître d’atelier, disponible dès que tu claques des doigts ?",
+    ContentJP = "私の時間がどれほど貴重か、分かっているのか？私の1秒は、君のひと月分の給金より重いんだぞ。今頃は南区の軍需申請を決裁しているはずだった！私を君の工房の現場監督とでも思っているのか？呼べばすぐ来ると？",
+    ContentKR = "내 시간이 얼마나 귀한 줄 알아? 내 1초를 실버로 환산하면, 네 월급이다. 지금 남부 군수품 주문서 결재하기도 바쁜 사람이라고! 내가 네 공장 작업반장인 줄 알아, 오라면 오고 가라면 가게?",
+    ContentTC = "你知道我的時間有多寶貴嗎？每一秒換算成銀幣，都夠你一個月的工錢了，現在我本來應該在審批南區的軍需單！你當我是你車間的工頭，隨叫隨到？",
+    GUID = "1E3EA942"
+  },
+  ["1E3EA96C"] = {
+    Content = "大人！您上次提出来的那个问题，我解决了！",
+    ContentEN = "Sir! I found a way to bring the cost down!",
+    ContentFR = "Monsieur ! J’ai résolu le problème que vous m’aviez soumis la dernière fois !",
+    ContentJP = "閣下！以前いただいた課題を、解決できました！",
+    ContentKR = "지난번에 말씀하셨던 그 문제를, 드디어 해결했어요!",
+    ContentTC = "大人！您上次提出來的那個問題，我解決了！",
+    GUID = "1E3EA96C"
+  },
+  ["1E3EA996"] = {
+    Content = "更别提一早上耗在这里……你说什么？",
+    ContentEN = "I don't have all morning to— ...What did you say?",
+    ContentFR = "Et en plus, voilà que je perds toute ma matinée ici... Qu’est-ce que tu viens de dire ?",
+    ContentJP = "朝からずっと、こんなところで時間を……何だと？",
+    ContentKR = "아침부터 여기서 낭비한 시간만 해도... 방금 뭐라고?",
+    ContentTC = "更別提一早上耗在這裡……你說什麼？",
+    GUID = "1E3EA996"
+  },
+  ["1E3EA9C0"] = {
+    Content = "您上次说过，我要是能把制造成本压低到通用规格的八成内，才有资格再来找您。",
+    ContentEN = "You told me not to come back until I'd brought the manufacturing cost down to eighty per cent of the standard model or less.",
+    ContentFR = "La dernière fois, vous m’avez dit que je ne pourrais revenir vous voir que si je réduisais le coût de fabrication à moins de 80 % de la norme habituelle.",
+    ContentJP = "以前、製造費を標準仕様の8割以下に抑えられたら、改めて話を聞くとおっしゃいました。",
+    ContentKR = "지난번에 제조 단가를 표준 단가의 80% 안쪽으로 맞추고 나면, 그때 다시 찾아오라고 하셨잖아요.",
+    ContentTC = "您上次說過，我要是能把製造成本壓低到通用規格的八成內，才有資格再來找您。",
+    GUID = "1E3EA9C0"
+  },
+  ["1E3EA9EA"] = {
+    Content = "嗯哼，继续。",
+    ContentEN = "Mm-hm. Go on.",
+    ContentFR = "Hmm. Continue.",
+    ContentJP = "ふむ。続けたまえ。",
+    ContentKR = "흐음, 계속 설명해 봐.",
+    ContentTC = "嗯哼，繼續。",
+    GUID = "1E3EA9EA"
+  },
+  ["1E3EAA14"] = {
+    Content = "我回去自己琢磨了下，把整个传动结构重新设计了一遍，之前的方案卡住是因为压力分配不均衡，我改成了三路分流，再加上环装循环冷却结构……",
+    ContentEN = "I went back over the design and reworked the shock-absorption system from the ground up. The old version failed because the load wasn't being distributed evenly. I spread it across three auxiliary supports and added a cooling loop...",
+    ContentFR = "J’y ai réfléchi de mon côté et j’ai entièrement repensé la transmission. Le problème de l’ancien modèle venait d’une mauvaise répartition de la pression. Je l’ai donc divisée entre trois structures auxiliaires, puis j’ai ajouté un circuit annulaire de refroidissement...",
+    ContentJP = "戻ってから考え直し、動力伝達機構をすべて設計し直しました。前の案が行き詰まった原因は、負荷の偏りです。そこで3系統に分散させ、さらに環状循環式の冷却構造を加えて……",
+    ContentKR = "돌아가서 고민하다가, 동력 전달 구조를 전부 재설계했습니다. 기존 방식에서 문제가 생겼던 부분은 압력 분배가 불균형해서였는데, 그걸 3방 제어 방식으로 바꾸고 순환 냉각 시스템을 추가했죠...",
+    ContentTC = "我回去自己琢磨了下，把整個傳動結構重新設計了一遍，之前的方案卡住是因為壓力分配不均衡，我改成了三路分流，再加上環裝循環冷卻結構……",
+    GUID = "1E3EAA14"
+  },
+  ["1E3EAA3E"] = {
+    Content = "实验数据都写在这份研究资料上了，不好意思，这是我连夜整理出来的，家里的煤灯没油了，字迹可能有点草率。",
+    ContentEN = "All the test data's in this report. Sorry about the handwriting. I put it together overnight, and my lamp ran out of oil...",
+    ContentFR = "Toutes les données expérimentales sont dans ce dossier. Désolé pour l’écriture, j’ai tout compilé cette nuit et ma lampe n’avait plus d’huile...",
+    ContentJP = "試験データは、この研究資料にまとめました。徹夜で書き上げたものです。家のランプの油が切れてしまって、少し字が乱れているかもしれません。",
+    ContentKR = "실험 데이터는 전부 이 연구 자료에 정리해 뒀습니다. 다만 잠도 안 자고 기름마저 떨어지는 바람에, 컴컴한 방에서 작성하다 보니 필체가 좀 엉망일 수 있습니다. 양해 부탁드립니다.",
+    ContentTC = "實驗數據都寫在這份研究資料上了，不好意思，這是我連夜整理出來的，家裡的煤燈沒油了，字跡可能有點草率。",
+    GUID = "1E3EAA3E"
+  },
+  ["1E3EAA68"] = {
+    Content = "这样一来，外装甲就算换成普通的铜材料，强度也可以合规，这样就能节约很多成本，算是堪堪能达到您的要求吧……",
+    ContentEN = "Even with ordinary copper for the armour plating, it still meets the required strength specifications. That brings the manufacturing cost down far enough to meet your target.",
+    ContentFR = "Grâce à ça, même en remplaçant le blindage extérieur par du cuivre ordinaire, sa résistance reste conforme aux normes. On économise énormément sur les coûts... Ça devrait tout juste répondre à vos exigences.",
+    ContentJP = "これなら外装甲を一般的な銅材に替えても、強度基準を満たせます。製造費も大きく抑えられ、どうにか閣下の条件へ届くはずです……",
+    ContentKR = "이렇게 하면 외부 장갑을 보편적인 소재인 구리로 바꿔도 요구 강도를 맞출 수 있고 비용도 많이 절감될 테니까, 말씀하셨던 조건을 아슬아슬하게 충족한 셈이죠...",
+    ContentTC = "這樣一來，外裝甲就算換成普通的銅材料，強度也可以合規，這樣就能節約很多成本，算是堪堪能達到您的要求吧……",
+    GUID = "1E3EAA68"
+  },
+  ["1E3EAA92"] = {
+    Content = "停停停——没人对你那些婆婆妈妈的技术细节感兴趣，这里台面上谈的可都是生意。",
+    ContentEN = "Stop. Spare me the technical lecture. I just need the numbers.",
+    ContentFR = "Stop, stop, stop— Personne ne s’intéresse à tous ces détails techniques interminables. Ici, on parle affaires.",
+    ContentJP = "待て、待て、待て――そんな細々とした技術の話に、興味のある者はいない。ここで話しているのは商売だ。",
+    ContentKR = "그만, 그만! 그런 시시콜콜한 기술 이야기 따위엔 관심 없어. 우리는 지금 사업 이야기를 하는 거라고.",
+    ContentTC = "停停停——沒人對你那些婆婆媽媽的技術細節感興趣，這裡台面上談的可都是生意。",
+    GUID = "1E3EAA92"
+  },
+  ["1E3EAABC"] = {
+    Content = "我再确认一遍，你把原材料从一银币一千克的炼镀精钢，换成了七十三银币一吨的铜，但造出来的外骨骼采矿装置依然能扛重量，能跑，是吗？",
+    ContentEN = "So let me get this straight. You've replaced alchemically plated steel at a thousand silver per tonne with copper at seventy-three, and the mining exoskeleton still meets its load and mobility requirements. Correct?",
+    ContentFR = "Je vais te le redemander une fois : tu as remplacé l’acier raffiné, qui coûte une pièce d’argent le kilo, par du cuivre à soixante-treize pièces d’argent la tonne, et malgré ça, ton exosquelette minier peut toujours supporter sa charge et fonctionner normalement. C’est bien ça ?",
+    ContentJP = "もう一度確認するぞ。1キログラム1銀貨の精錬鋼を、1トン73銀貨の銅へ替えた。それでも完成した採鉱用外骨格は、荷重に耐えて動かせる。そうだな？",
+    ContentKR = "확실하게 짚고 넘어가지. 1kg당 1실버짜리 고강도 특수 강철이 아니라, 1t당 73실버짜리 구리를 써도, 그 외골격 채굴 장치가 무게도 버티고, 작동도 된다 그건가?",
+    ContentTC = "我再確認一遍，你把原材料從一銀幣一千克的煉鍍精鋼，換成了七十三銀幣一噸的銅，但造出來的外骨骼採礦裝置依然能扛重量，能跑，是嗎？",
+    GUID = "1E3EAABC"
+  },
+  ["1E3EAAE6"] = {
+    Content = "是的，是这个意思……",
+    ContentEN = "Yes. That's right...",
+    ContentFR = "Oui... c’est bien ça.",
+    ContentJP = "はい、そのとおりです……",
+    ContentKR = "네, 그렇습니다...",
+    ContentTC = "是的，是這個意思……",
+    GUID = "1E3EAAE6"
+  },
+  ["1E3EAB10"] = {
+    Content = "你叫卡——卡什么来着，卡维师傅，您可真是个被埋没的机械天才！还好我慧眼识珠，看出了你的天赋。从第一眼见到你开始，我就知道你是个能成大事的人！",
+    ContentEN = "You're Car... Car— what was it? Carvey! Yes, of course! A brilliant engineer, right under our noses all this time! Good thing I know talent when I see it. I knew you had potential from the moment we met!",
+    ContentFR = "Tu t’appelles Car... Carvin, c’est ça ? Maître Carvin, vous êtes un véritable génie de la mécanique resté dans l’ombre ! Heureusement que j’ai su reconnaître votre talent. Dès notre première rencontre, j’ai compris que vous étiez destiné à accomplir de grandes choses !",
+    ContentJP = "君はカル……何だったか。カヴィ親方、あなたは埋もれていた機械工学の天才だ！幸い、私には才能を見抜く目がある。初めて会ったときから、大仕事を成し遂げる男だと思っていましたよ！",
+    ContentKR = "자네 이름이 카... 카 뭐였더라? 그래, 카비! 자네는 정말 숨은 진주 같은 천재군! 자네 같이 재능 있는 기술자를 알아봐 준 내가 있어서 참 다행이지. 처음 본 순간부터, 난 자네가 큰일을 해낼 인물인 걸 알았어!",
+    ContentTC = "你叫卡——卡什麼來著，卡維師傅，您可真是個被埋沒的機械天才！還好我慧眼識珠，看出了你的天賦。從第一眼見到你開始，我就知道你是個能成大事的人！",
+    GUID = "1E3EAB10"
+  },
+  ["1E3EAB3A"] = {
+    Content = "你知道这划时代的发明意味着什么吗？每台外骨骼采矿装置要用到两吨炼镀精钢，这成本一直叫我们大为头疼。你改进了它的原材料，这就给我们每台省下了……",
+    ContentEN = "Do you realise what this means? Every mining exoskeleton uses two tonnes of alchemically plated steel. The cost of that steel has been a constant headache. But with your redesign... that's more than eighteen hundred silver saved on every machine!",
+    ContentFR = "Vous comprenez ce que représente une invention aussi révolutionnaire ? Chaque exosquelette minier nécessite deux tonnes d’acier raffiné. Son coût nous a toujours posé un énorme problème. En remplaçant le matériau utilisé, vous nous faites économiser sur chaque machine...",
+    ContentJP = "この画期的な発明が、何を意味するか分かりますか？採鉱用外骨格は1台につき、精錬鋼を2トンも使う。その費用が、我々の悩みの種だった。材料を変えたことで、1台当たり……",
+    ContentKR = "이 획기적인 발명이 뭘 의미하는지 아나? 외골격 채굴 장치 한 대마다 고강도 특수 강철이 2t씩이나 들어가서 원가 때문에 골머리를 앓았거든. 그런데 자네가 원자재를 개량해 준 덕분에, 대당...",
+    ContentTC = "你知道這劃時代的發明意味著什麼嗎？每台外骨骼採礦裝置要用到兩噸煉鍍精鋼，這成本一直叫我們大為頭疼。你改進了它的原材料，這就給我們每台省下了……",
+    GUID = "1E3EAB3A"
+  },
+  ["1E3EAB64"] = {
+    Content = "对，足足一千八百多个银币！卖出两台，就能挣三千六百个银币。要是能卖出几千台，光靠专利费，您和我可就都是数钱数到手软的百万富翁了！",
+    ContentEN = "Two machines, over thirty-six hundred. A thousand machines... Ha! Think of the profit! And your royalties, Carvey — you'd be rich beyond your wildest dreams.",
+    ContentFR = "Oui, plus de mille huit cents pièces d’argent ! Deux machines vendues, et ce sont déjà trois mille six cents pièces de bénéfice. Et si nous en vendons plusieurs milliers... rien qu’avec les droits de brevet, vous et moi deviendrons millionnaires à force de compter notre argent !",
+    ContentJP = "そう、1800銀貨以上も浮く！2台売れば3600銀貨。何千台も売れた日には、特許料だけで、あなたも私も数えきれないほどの金を手にした大富豪だ！",
+    ContentKR = "그래, 무려 1,800실버나 아낄 수 있게 된 거야! 두 대만 팔아도 3,600실버가 남고, 몇천 대를 팔면 특허료만으로도 자네와 난 돈벼락을 맞은 백만장자가 되는 거라고!",
+    ContentTC = "對，足足一千八百多個銀幣！賣出兩台，就能掙三千六百個銀幣。要是能賣出幾千台，光靠專利費，您和我可就都是數錢數到手軟的百萬富翁了！",
+    GUID = "1E3EAB64"
+  },
+  ["1E3EAB8E"] = {
+    Content = "不妨畅想一下，要是海伯利亚从南到北所有矿洞的采集装置都换成我们提供的机器，我们就能发大财了！",
+    ContentEN = "Just imagine it — every mine across Hyperborea replacing its old equipment with our machines. We'd make an absolute fortune!",
+    ContentFR = "Imaginez un peu : si toutes les mines d’Hyperborea, du nord au sud, remplaçaient leurs équipements par nos machines... nous serions riches !",
+    ContentJP = "考えてもみなさい。ヒュペリアの南から北まで、すべての坑道で我々の機械が使われたら――莫大な富が転がり込むぞ！",
+    ContentKR = "상상해 보게! 휘페르보레아 곳곳의 채굴 장치를 우리가 납품하는 기계로 갈아치운다면, 우린 그야말로 돈방석에 앉는 거야!",
+    ContentTC = "不妨暢想一下，要是海伯利亞從南到北所有礦洞的採集裝置都換成我們提供的機器，我們就能發大財了！",
+    GUID = "1E3EAB8E"
+  },
+  ["1E3EABB8"] = {
+    Content = "不，大人，您还漏算了减震装置的成本……那玩意儿工艺有点复杂， 可能省不出几个银币。",
+    ContentEN = "No, sir. You're forgetting the shock absorbers... They're quite complicated to manufacture. Once you factor those in, we may only save a few silver per machine.",
+    ContentFR = "Non, monsieur, vous avez oublié le coût du système d’amortissement... Sa fabrication est assez complexe. Au final, on n’économiserait probablement que quelques pièces d’argent.",
+    ContentJP = "いえ、閣下。衝撃吸収機構の費用が抜けています……製造工程が複雑なので、実際には銀貨をほとんど節約できないかもしれません。",
+    ContentKR = "그렇지는 않을 거예요. 완충 장치 단가를 빼놓고 계산하셨으니까요... 그쪽은 공정이 워낙 까다로워서, 원가를 줄일 수가 없거든요.",
+    ContentTC = "不，大人，您還漏算了減震裝置的成本……那玩意兒工藝有點複雜， 可能省不出幾個銀幣。",
+    GUID = "1E3EABB8"
+  },
+  ["1E3EABE2"] = {
+    Content = "您忘了吗，当初就是您觉得减震装置过于昂贵，才让我自己回去琢磨下怎么在其他地方节省成本，让我有了方案再来找您。",
+    ContentEN = "Don't you remember? You said the shock absorbers were too expensive. You told me to cut costs elsewhere so we could afford to use them.",
+    ContentFR = "Vous avez oublié ? C’est justement parce que vous trouviez ce système trop coûteux que vous m’avez demandé de chercher comment économiser ailleurs et de revenir vous voir quand j’aurais une solution.",
+    ContentJP = "お忘れですか？初めに閣下が、衝撃吸収機構は高価すぎるとおっしゃったんです。だから僕は、ほかの部分で費用を削る方法を考え、案ができたら持ってくるようにと。",
+    ContentKR = "기억 안 나세요? 완충 장치가 너무 비싸니까, 저한테 다른 부품에서 원가를 줄일 방법을 찾아오라고 하셨잖아요.",
+    ContentTC = "您忘了嗎，當初就是您覺得減震裝置過於昂貴，才讓我自己回去琢磨下怎麼在其他地方節省成本，讓我有了方案再來找您。",
+    GUID = "1E3EABE2"
+  },
+  ["1E3EAC0C"] = {
+    Content = "那你说的这个减震装置，它的作用是……？",
+    ContentEN = "These shock absorbers... what exactly do they do?",
+    ContentFR = "Et ce système d’amortissement... à quoi sert-il exactement ?",
+    ContentJP = "その衝撃吸収機構というのは、何のためにある？",
+    ContentKR = "그 완충 장치라는 게, 대체 무슨 쓸모가 있다는 거지...?",
+    ContentTC = "那你說的這個減震裝置，它的作用是……？",
+    GUID = "1E3EAC0C"
+  },
+  ["1E3EAC36"] = {
+    Content = "呃，要是没有它，工人操作机器的风险会大大增加……如果出了意外，可能会重伤甚至残疾……",
+    ContentEN = "Well... without them, the machines are much more dangerous to operate. If something goes wrong, the operator could be seriously injured, or even permanently disabled...",
+    ContentFR = "Eh bien... sans lui, utiliser la machine devient beaucoup plus dangereux pour les ouvriers. En cas d’accident, ils pourraient être grièvement blessés, voire devenir invalides...",
+    ContentJP = "ええと、これがないと、工員が機械を扱う危険が大きく増します……事故が起きれば、重傷を負ったり、障害が残ったりする可能性も……",
+    ContentKR = "음, 그게 없으면 기계를 다룰 때 사고 위험이 너무 커지고... 어쩌다 사고라도 나면, 중상을 입거나 평생 불구가 될 수도 있어요...",
+    ContentTC = "呃，要是沒有它，工人操作機器的風險會大大增加……如果出了意外，可能會重傷甚至殘疾……",
+    GUID = "1E3EAC36"
+  },
+  ["1E3EAC60"] = {
+    Content = "那有什么大不了的，随便赔几百银币不就解决了？还不到一千八百银币的零头，他们还得谢谢你呢！",
+    ContentEN = "So what? If one of them gets crippled, pay a few hundred silver and be done with it. That's nothing next to eighteen hundred. They'd probably thank you for it.",
+    ContentFR = "Et alors ? Quelques centaines de pièces d’indemnisation et le problème est réglé. Ce n’est même pas une fraction des mille huit cents pièces économisées ! Ils devraient presque nous remercier !",
+    ContentJP = "そんなことか。銀貨を数百枚も渡せば済むだろう？1800銀貨の端金にもならん。むしろ感謝されるさ！",
+    ContentKR = "그게 뭐 대수라고! 대충 몇백 실버 쥐여 줘서 합의 보면 끝날 일 아닌가? 1,800실버에 비하면 푼돈도 안 되지만, 어쨌든 챙겨 주는 걸 감사히 여겨야지!",
+    ContentTC = "那有什麼大不了的，隨便賠幾百銀幣不就解決了？還不到一千八百銀幣的零頭，他們還得謝謝你呢！",
+    GUID = "1E3EAC60"
+  },
+  ["1E3EAC8A"] = {
+    Content = "再说了，那些下矿的大多是卡戎贱民，他们活着本身就是一种罪孽了。咳咳……当然，这里说的是那些毫无价值的工人，您和他们不一样，卡维师傅。",
+    ContentEN = "Besides, most miners are Charon rabble. Their very existence is a sin— Ahem. Not you, of course, Carvey. You're different.",
+    ContentFR = "Et puis, ceux qui descendent dans les mines sont pour la plupart de misérables Charons. Leur simple existence est déjà un péché. Hum hum... Bien sûr, je parle de ces ouvriers sans aucune valeur. Vous, vous êtes différent, maître Carvin.",
+    ContentJP = "それに、坑道へ下りるのは、ほとんどがカロンの下民だ。生きていること自体が罪のような連中だよ。こほん……もちろん、何の価値もない工員の話です。あなたは違いますよ、カヴィ親方。",
+    ContentKR = "게다가, 채굴하러 들어가는 녀석들은 거의 다 태어난 것 자체가 죄인 천한 카론들 아닌가. 크흠... 물론, 그거야 아무짝에도 쓸모없는 일꾼들 얘기고, 우리 기술자 양반은 그런 것들하곤 다르지.",
+    ContentTC = "再說了，那些下礦的大多是卡戎賤民，他們活著本身就是一種罪孽了。咳咳……當然，這裡說的是那些毫無價值的工人，您和他們不一樣，卡維師傅。",
+    GUID = "1E3EAC8A"
+  },
+  ["1E3EACB4"] = {
+    Content = "但、但是，呃，这和我们说好的不一样……您之前承诺的是，我要是能解决成本问题，您就帮我推广这个减震技术……",
+    ContentEN = "B—But... that isn't what we agreed. You promised that if I found a way to bring the cost down, you'd help get the shock absorbers approved for use...",
+    ContentFR = "M-Mais... ce n’est pas ce qui était convenu. Vous m’aviez promis que si je trouvais un moyen de réduire les coûts, vous m’aideriez à généraliser cette technologie d’amortissement...",
+    ContentJP = "で、ですが、話が違います……費用の問題を解決すれば、この衝撃吸収技術を普及させると約束してくださったはずです……",
+    ContentKR = "하, 하지만, 음, 이야기가 다르시잖습니까... 원가 문제만 해결하면, 완충 장치도 같이 보급해 주시겠다고 약속하셨을 텐데요...",
+    ContentTC = "但、但是，呃，這和我們說好的不一樣……您之前承諾的是，我要是能解決成本問題，您就幫我推廣這個減震技術……",
+    GUID = "1E3EACB4"
+  },
+  ["1E3EACDE"] = {
+    Content = "要是您不兑现这个承诺，我宁愿收回这个改良方案，也不愿意放它出去害人。",
+    ContentEN = "If you won't keep your word, I'd rather withdraw the design completely than let it be used to hurt people.",
+    ContentFR = "Si vous ne tenez pas cette promesse, je préfère retirer mon projet plutôt que de le laisser servir à blesser des gens.",
+    ContentJP = "約束を守っていただけないのなら、この改良案は取り下げます。人を傷つけるために使われるくらいなら、世に出さないほうがいい。",
+    ContentKR = "그 약속을 지키지 않으실 거라면, 이 개량안은 없던 일로 하겠습니다. 사람 잡는 기계를 만들 순 없으니까요.",
+    ContentTC = "要是您不兌現這個承諾，我寧願收回這個改良方案，也不願意放它出去害人。",
+    GUID = "1E3EACDE"
+  },
+  ["1E3EAD08"] = {
+    Content = "卡维啊卡维，你清醒一下。唾手可得的荣华富贵，和那点没必要的坚持，究竟哪个更重要？",
+    ContentEN = "Carvey, Carvey. Wake up. Wealth and status are yours for the taking, and you're going to throw it all away over those pointless principles of yours?",
+    ContentFR = "Carvin, Carvin... ouvre donc les yeux. Entre une fortune qui te tend les bras et quelques principes inutiles, qu’est-ce qui compte vraiment ?",
+    ContentJP = "おいおい、カヴィよ。目を覚ましたまえ。手を伸ばせば届く富と栄華と、何の役にも立たないこだわり。どちらが大切だ？",
+    ContentKR = "카비, 이 양반아, 제발 정신 좀 차리게. 왜 그깟 쓸데없는 고집을 부려서 눈앞에 굴러들어온 호박을 차버리려 하는 건가?",
+    ContentTC = "卡維啊卡維，你清醒一下。唾手可得的榮華富貴，和那點沒必要的堅持，究竟哪個更重要？",
+    GUID = "1E3EAD08"
+  },
+  ["1E3EAD32"] = {
+    Content = "大人，我说过了，我不干了。另外……我不叫卡维，我的名字是卡诺。",
+    ContentEN = "No, sir. My answer is still no. I won't be part of this. And... my name isn't Carvey. It's Carnot.",
+    ContentFR = "Monsieur, je vous l’ai dit : j’abandonne. Et puis... je ne m’appelle pas Carvin. Mon nom est Carnot.",
+    ContentJP = "閣下、申し上げたとおり、この話は降ります。それから……僕はカヴィではありません。カルノーです。",
+    ContentKR = "저는 분명히 안 하겠다고 말씀드렸습니다. 그리고... 전 카비가 아니라, 카르노입니다.",
+    ContentTC = "大人，我說過了，我不幹了。另外……我不叫卡維，我的名字是卡諾。",
+    GUID = "1E3EAD32"
+  },
+  ["1E3EAD5C"] = {
+    Content = "卡维……卡诺……有什么区别吗，都是卡戎贱种才会有的名字！",
+    ContentEN = "Carvey, Carnot — why should I care what a Charon calls himself? You're all the same to me.",
+    ContentFR = "Carvin... Carnot... quelle différence ? Ce sont tous des noms de vermine Charon !",
+    ContentJP = "カヴィ……カルノー……何が違う？どちらもカロンの連中らしい名前だろう！",
+    ContentKR = "카비든... 카르노든... 뭐가 다르다는 거지! 어차피 천하디 천한 카론이 쓰는 이름인데!",
+    ContentTC = "卡維……卡諾……有什麼區別嗎，都是卡戎賤種才會有的名字！",
+    GUID = "1E3EAD5C"
+  },
+  ["1E3EAD86"] = {
+    Content = "你们这种人我见多了，就好像同一个模子印出来的。清高，眼高于顶，不想和这个肮脏的世道同流合污。你现在一定觉得我就是个见钱眼开的傻*，对不对？！",
+    ContentEN = "I've met plenty of your sort. Always banging on about principles, acting like you're better than everyone else. Too damn pure to get your hands dirty. You think I'm nothing but a greedy bastard, don't you?",
+    ContentFR = "Des gens comme toi, j’en ai vu des tas. On dirait que vous sortez tous du même moule : arrogants, convaincus d’être au-dessus des autres, refusant de vous salir les mains avec ce monde pourri. Là, tu dois sûrement me prendre pour un abruti qui ne pense qu’au fric, pas vrai ?!",
+    ContentJP = "君のような人間は、いくらでも見てきた。まるで同じ型から抜いたようにな。気位が高く、自分だけは汚れた世間に染まるまいと、他人を見下している。今も私を、金に目がくらんだ愚か者だと思っているんだろう！？",
+    ContentKR = "너 같은 족속은 아주 지겹도록 봤어. 죄다 판에 박은 듯 똑같지. 고결한 척 콧대만 높아서는, 이딴 더러운 세상에 물들기 싫다 이거지? 지금 날 돈에 눈먼 머저리 취급하고 있잖아, 응?!",
+    ContentTC = "你們這種人我見多了，就好像同一個模子印出來的。清高，眼高於頂，不想和這個骯髒的世道同流合污。你現在一定覺得我就是個見錢眼開的傻*，對不對？！",
+    GUID = "1E3EAD86"
+  },
+  ["1E3EADB0"] = {
+    Content = "……大人，恕我直言，您难道不是吗？",
+    ContentEN = "...Sir, with respect... aren't you?",
+    ContentFR = "... Monsieur, avec tout le respect que je vous dois... ce n’est pas exactement ce que vous êtes ?",
+    ContentJP = "……閣下。失礼を承知で申し上げますが、違うのですか？",
+    ContentKR = "...솔직히 말씀드리면, 틀린 말은 아니지 않나요?",
+    ContentTC = "……大人，恕我直言，您難道不是嗎？",
+    GUID = "1E3EADB0"
+  },
+  ["1E3EADDA"] = {
+    Content = "对，我是见钱眼开，但这可不仅仅是我个人的意志，这是资本的意志！资本就是见钱眼开的！",
+    ContentEN = "Yes, I'm greedy! But you think this is just about me? Profit comes first. That's how this world works!",
+    ContentFR = "Oui, je ne pense qu’au fric ! Mais ce n’est pas simplement ma volonté : c’est celle du capital ! Le capital ne vit que pour le profit !",
+    ContentJP = "ああ、私は金に目がない！だが、これは私個人の意思ではない。資本の意思だ！資本とは、金を求めるものなのだ！",
+    ContentKR = "그래, 난 돈독 올랐다! 하지만 나만 이러는 게 아니라, 이게 바로 자본의 논리야! 자본은 원래 돈을 밝히게 되어 있는 법이라고!",
+    ContentTC = "對，我是見錢眼開，但這可不僅僅是我個人的意志，這是資本的意志！資本就是見錢眼開的！",
+    GUID = "1E3EADDA"
+  },
+  ["1E3EAE04"] = {
+    Content = "我们这个技术公开后，暴利能持续多久？别的贵族和工厂主很快就会像嗅到肉味的野狗一样跟上来，想方设法地抄走我们的技术，也把他们的炼镀精钢换成铜。",
+    ContentEN = "The moment word of this gets out, every noble and factory owner who smells money will pile in. They'll copy our technology, switch to copper and start churning out cheaper machines of their own.",
+    ContentFR = "Une fois cette technologie rendue publique, combien de temps crois-tu que ces profits dureront ? Les autres nobles et propriétaires d’usines rappliqueront comme des chiens sauvages ayant senti la viande. Ils trouveront tous les moyens possibles de copier notre technologie et remplaceront eux aussi leur acier raffiné par du cuivre.",
+    ContentJP = "この技術を公開したあと、暴利を独占できる期間がどれだけある？ほかの貴族や工場主は、肉の匂いを嗅ぎつけた野犬のように群がり、あらゆる手で技術を盗み、精錬鋼を銅へ替えるだろう。",
+    ContentKR = "이 기술이 공개되고 나서, 돈을 벌어 봐야 얼마나 오래 벌 수 있을 것 같아? 다른 귀족과 공장주들도 개떼처럼 달려들어서 어떻게든 기술을 베낄 테고, 그러면 녀석들도 외부 장갑에 구리를 쓰겠지.",
+    ContentTC = "我們這個技術公開後，暴利能持續多久？別的貴族和工廠主很快就會像嗅到肉味的野狗一樣跟上來，想方設法地抄走我們的技術，也把他們的煉鍍精鋼換成銅。",
+    GUID = "1E3EAE04"
+  },
+  ["1E3EAE2E"] = {
+    Content = "到时候，别人偷工减料，凭借价格优势获得了大笔订单。只有我们还在坚守这可笑的减震装置，抱着空空如也的饭碗饿死在工厂角落——有什么用？",
+    ContentEN = "They'll cut every corner they can and undercut our prices. We'll be the only fools still paying for your precious shock absorbers. They'll take the orders, and my factory will go under.",
+    ContentFR = "À ce moment-là, les autres rogneront sur tout et rafleront les commandes grâce à leurs prix plus bas. Et nous, on sera les seuls idiots à nous accrocher à ce ridicule système d’amortissement, condamnés à mourir de faim dans un coin de l’usine avec notre gamelle vide entre les mains. À quoi ça servirait ?",
+    ContentJP = "やがて連中は材料を削り、安値を武器に大量の受注を奪う。我々だけが、この滑稽な衝撃吸収機構に固執し、空の器を抱えて工場の隅で飢え死にする――それに何の意味がある？",
+    ContentKR = "그때가 되면 남들은 대충 만들어서 헐값으로 주문을 싹쓸이할 텐데, 우리만 그 같잖은 완충 장치를 붙들고 있다가, 빈털터리가 돼서 공장 구석에서 굶어 죽으면... 그게 무슨 소용이야?",
+    ContentTC = "到時候，別人偷工減料，憑藉價格優勢獲得了大筆訂單。只有我們還在堅守這可笑的減震裝置，抱著空空如也的飯碗餓死在工廠角落——有什麼用？",
+    GUID = "1E3EAE2E"
+  },
+  ["1E3EAE58"] = {
+    Content = "世界照样在运行，你在乎的那些卡戎贱民照样会因为别人的装置落个半身不遂，什么都不会改变。",
+    ContentEN = "And for what? Those Charon wretches you're so determined to protect will still end up crippled — just in someone else's machines instead of ours. Nothing changes.",
+    ContentFR = "Le monde continuera de tourner exactement pareil. Et les misérables Charons qui te préoccupent tant finiront quand même paralysés à cause des machines des autres. Rien ne changera.",
+    ContentJP = "世界は何事もなく回り続ける。君が気にかけるカロンの下民は、ほかの機械で半身不随になる。結局、何も変わらない。",
+    ContentKR = "세상은 아무 일 없다는 듯 굴러갈 테고, 네놈이 그렇게 신경 쓰는 천한 카론 놈들도 남들이 만든 장비 때문에 앉은뱅이 신세가 되겠지! 결국 바뀌는 건 아무것도 없어.",
+    ContentTC = "世界照樣在運行，你在乎的那些卡戎賤民照樣會因為別人的裝置落個半身不遂，什麼都不會改變。",
+    GUID = "1E3EAE58"
+  },
+  ["1E3EAE82"] = {
+    Content = "只有逐利才是这世上永恒的真理，其余一切都会被它裹挟进去，明白吗？",
+    ContentEN = "Profit. That's what this world revolves around. Everything else bends to it. Understand?",
+    ContentFR = "La recherche du profit est la seule vérité éternelle de ce monde. Tout le reste finit entraîné dans son sillage. Tu comprends ?",
+    ContentJP = "利益を追うことだけが、この世の永遠の真理だ。ほかのすべては、その流れに呑み込まれる。分かったか？",
+    ContentKR = "이 세상에서 변하지 않는 진리는, 돈을 버는 거야. 그 이외는 전부 없어도 그만인 것들이라고, 알아들어?",
+    ContentTC = "只有逐利才是這世上永恆的真理，其餘一切都會被它裹挾進去，明白嗎？",
+    GUID = "1E3EAE82"
+  },
+  ["1E3EAEAC"] = {
+    Content = "……大人，您说的或许有道理。那么我选择收回这份方案，我回去把它撕掉，撕成纸片，扔进马桶里，再也不让它流进市面上。",
+    ContentEN = "...Sir, perhaps you're right. Then I'll withdraw the design. I'll tear up every drawing and burn every note myself. Whatever it takes, I'll make sure this design never sees the light of day.",
+    ContentFR = "... Monsieur, vous avez peut-être raison. Dans ce cas, je retire mon projet. Je vais rentrer chez moi, le déchirer en morceaux, jeter les bouts dans les toilettes et faire en sorte qu’il n’arrive jamais sur le marché.",
+    ContentJP = "……閣下のおっしゃることにも、一理あるのかもしれません。なら僕は、この案を取り下げます。持ち帰って破り、細かくちぎって便器へ捨てます。二度と世に出しません。",
+    ContentKR = "...어쩌면 그럴 수도 있겠군요. 그렇다면 저는 돌아가서 이 자료가 시중에 풀리지 못하게, 갈가리 찢어 변기에 넣고 버리도록 하겠습니다. 개량안은 없던 일로 해 주세요.",
+    ContentTC = "……大人，您說的或許有道理。那麼我選擇收回這份方案，我回去把它撕掉，撕成紙片，扔進馬桶裡，再也不讓它流進市面上。",
+    GUID = "1E3EAEAC"
+  },
+  ["1E3EAED6"] = {
+    Content = "你该不会是来诳我的吧？这明明是我改进出来的方案，和你有什么关系？",
+    ContentEN = "Your design? Don't make me laugh. Those improvements are mine. I designed them. You had nothing to do with any of it.",
+    ContentFR = "Tu te moques de moi ? C’est moi qui ai mis au point ce projet. Qu’est-ce que ça a à voir avec toi ?",
+    ContentJP = "まさか、私を騙しに来たのか？これは私が改良した案だ。君に何の関係がある？",
+    ContentKR = "감히 날 가지고 놀아? 그 개량안은 네깟 놈이 아니라, 내가 고안한 거야.",
+    ContentTC = "你該不會是來誑我的吧？這明明是我改進出來的方案，和你有什麼關係？",
+    GUID = "1E3EAED6"
+  },
+  ["1E3EAF00"] = {
+    Content = "啊？你在说什么？",
+    ContentEN = "What...? What are you talking about?",
+    ContentFR = "Hein ? Qu’est-ce que vous racontez ?",
+    ContentJP = "え？何を言っているんです？",
+    ContentKR = "네? 지금 무슨 말씀을 하시는 겁니까?",
+    ContentTC = "啊？你在說什麼？",
+    GUID = "1E3EAF00"
+  },
+  ["1E3EAF2A"] = {
+    Content = "来人，把这个不识抬举的穷鬼给我赶出去！",
+    ContentEN = "Someone get this ungrateful wretch out of my sight!",
+    ContentFR = "Gardes ! Foutez-moi dehors ce pauvre imbécile qui ne sait pas reconnaître sa chance !",
+    ContentJP = "誰か、この身の程知らずの貧乏人をつまみ出せ！",
+    ContentKR = "경비! 자기 주제도 모르는 이 녀석을 당장 밖으로 끌어내!",
+    ContentTC = "來人，把這個不識抬舉的窮鬼給我趕出去！",
+    GUID = "1E3EAF2A"
+  },
+  ["1E3EAF54"] = {
+    Content = "——是！",
+    ContentEN = "Yes, sir!",
+    ContentFR = "À vos ordres !",
+    ContentJP = "――はっ！",
+    ContentKR = "——예!",
+    ContentTC = "——是！",
+    GUID = "1E3EAF54"
+  },
+  ["1E3EAF7E"] = {
+    Content = "还有，给我买一张今天开去迪斯玛尼亚的头等车厢票，越快越好。",
+    ContentEN = "And book me a first-class ticket to Dismania. Today — the earliest train you can find.",
+    ContentFR = "Et achetez-moi un billet en wagon de première classe pour Dismania aujourd’hui. Le plus tôt possible.",
+    ContentJP = "それから、今日ディスマニアへ向かう一等車の切符を取れ。早い便ほどいい。",
+    ContentKR = "그리고, 지금 당장 오늘 디즈마니아로 출발하는 일등석 표를 구해 와! 가장 빠른 시간으로!",
+    ContentTC = "還有，給我買一張今天開去迪斯馬尼亞的頭等車廂票，越快越好。",
+    GUID = "1E3EAF7E"
+  },
+  ["1E3EAFA8"] = {
+    Content = "我现在就要赶去皇都，抢在巴塞男爵之前拿出新方案，谈下这笔炼金院的大生意，挫一挫他的气焰。",
+    ContentEN = "I'm going straight to the capital. I'll take this design to the Alchemy Academy and beat Baron Basse to the punch. Once they see these numbers, that contract is as good as mine. That'll wipe the smug look off his face.",
+    ContentFR = "Je pars immédiatement pour la capitale impériale. Je dois présenter ce nouveau projet avant le baron Basse, décrocher ce gros contrat avec l’Académie d’Alchimie et lui clouer un peu le bec.",
+    ContentJP = "今すぐ帝都へ向かい、バッセ男爵より先に新案を提出する。錬金院との大口契約を取りつけ、あの男の鼻を明かしてやる。",
+    ContentKR = "지금 당장 황성으로 출발해 바르셀 남작보다 먼저 연금원에 이 개량안을 제시해야겠어. 큰 거래를 성사시켜서, 기를 팍 꺾어놓을 테다.",
+    ContentTC = "我現在就要趕去皇都，搶在巴塞男爵之前拿出新方案，談下這筆煉金院的大生意，挫一挫他的氣焰。",
+    GUID = "1E3EAFA8"
+  },
+  ["1E3EAFD2"] = {
+    Content = "至于这家伙……你们看着办吧，别让他生事。",
+    ContentEN = "As for this one... deal with him. I don't want any trouble later.",
+    ContentFR = "Quant à ce type... faites-en ce que vous voulez. Assurez-vous seulement qu’il ne cause aucun problème.",
+    ContentJP = "こいつは……適当に片づけろ。騒ぎを起こさせるな。",
+    ContentKR = "저 녀석은... 허튼짓 하지 못하게, 너희가 알아서 처리해.",
+    ContentTC = "至於這傢伙……你們看著辦吧，別讓他生事。",
+    GUID = "1E3EAFD2"
+  },
+  ["1E3EB980"] = {
+    Content = "啧，又是一个没眼力的家伙。",
+    ContentEN = "Tch. Another fool who doesn't know his place.",
+    ContentFR = "<I>Tss...</> Encore un type qui ne sait pas quand il faut baisser les yeux.",
+    ContentJP = "ちっ。また空気の読めない奴か。",
+    ContentKR = "쳇, 저 인간도 주제 파악이 안 되는군.",
+    ContentTC = "嘖，又是一個沒眼力的傢伙。",
+    GUID = "1E3EB980"
+  },
+  ["1E3EB9AA"] = {
+    Content = "你们……要干什么？！",
+    ContentEN = "What... what are you doing!?",
+    ContentFR = "Vous... qu’est-ce que vous allez faire ?!",
+    ContentJP = "あなたたち……何をするつもりです！？",
+    ContentKR = "지금... 무슨 짓을 하려는 거죠?!",
+    ContentTC = "你們……要幹什麼？！",
+    GUID = "1E3EB9AA"
+  },
+  ["1E3EB9D4"] = {
+    Content = "要怪就怪你那条不会说话的舌头吧。",
+    ContentEN = "Should've kept your head down. You brought this on yourself.",
+    ContentFR = "T’avais qu’à apprendre à tenir ta langue.",
+    ContentJP = "恨むなら、言葉を選べない自分の舌を恨むんだな。",
+    ContentKR = "그러길래 말을 할 땐 잘 생각하고 했어야지.",
+    ContentTC = "要怪就怪你那條不會說話的舌頭吧。",
+    GUID = "1E3EB9D4"
+  },
+  ["1E3EB9FE"] = {
+    Content = "——什么人？！",
+    ContentEN = "Who's there!?",
+    ContentFR = "Qui va là ?!",
+    ContentJP = "――何者だ！？",
+    ContentKR = "——누구냐?!",
+    ContentTC = "——什麼人？！",
+    GUID = "1E3EB9FE"
+  },
+  ["1E3EC9E8"] = {
+    Content = "……是你们救了我。",
+    ContentEN = "...You saved me.",
+    ContentFR = "... C’est vous qui m’avez sauvé.",
+    ContentJP = "……助けてくれたんですね。",
+    ContentKR = "...두 분이 절 구해주셨군요.",
+    ContentTC = "……是你們救了我。",
+    GUID = "1E3EC9E8"
+  },
+  ["1E3ECA12"] = {
+    Content = "你们……早就料到了是不是？她就是故意把那个方法交给我的……对吧？",
+    ContentEN = "You... you knew this would happen, didn't you? She gave me that solution because she knew how this would end... didn't she?",
+    ContentFR = "Vous... vous aviez prévu tout ça depuis le début, pas vrai ? Elle m’a donné cette solution exprès... c’est ça ?",
+    ContentJP = "あなたたちは……初めから分かっていたんですか？こうなると知っていて、あの方法を僕に教えた……そうなんでしょう？",
+    ContentKR = "처음부터... 다 알고 계셨던 거죠? 그래서 일부러 저한테 그 기술을 넘긴 거고요... 아닌가요?",
+    ContentTC = "你們……早就料到了是不是？她就是故意把那個方法交給我的……對吧？",
+    GUID = "1E3ECA12"
+  },
+  ["1E3ECA3C"] = {
+    Content = "你怎么还在问这种蠢问题。故不故意的，这重要吗？事到如今，你难道还没有看清他们的嘴脸吗？",
+    ContentEN = "You're seriously still asking that? What does it matter whether she planned it? After what you just saw, how can you still not see the Empire for what it is?",
+    ContentFR = "Tu poses encore ce genre de question stupide ? Qu’elle l’ait fait exprès ou non, qu’est-ce que ça change ? Après tout ça, t’as toujours pas vu leur vrai visage ?",
+    ContentJP = "まだ、そんな馬鹿げたことを聞くのか。わざとかどうかなど、重要か？ここまでされても、まだ連中の本性が見えないのか？",
+    ContentKR = "아직도 그딴 한심한 소리나 하고 있네. 일부러든 아니든 그게 뭐가 중요한데? 이 지경이 됐는데도, 아직 녀석들이 어떤 인간인지 모르겠어?",
+    ContentTC = "你怎麼還在問這種蠢問題。故不故意的，這重要嗎？事到如今，你難道還沒有看清他們的嘴臉嗎？",
+    GUID = "1E3ECA3C"
+  },
+  ["1E3ECA66"] = {
+    Content = "看清了……是啊，看清了……原来我之前那么久的坚持，都像小丑一样……",
+    ContentEN = "I see it... Yes. I see it now. All these years, holding on to my principles... What a fool I've been.",
+    ContentFR = "Si... Je l’ai vu. Oui... je l’ai enfin vu. Toutes ces années où je me suis accroché à mes principes... j’avais l’air d’un clown.",
+    ContentJP = "見えました……ええ、よく分かりました……今までの自分の意地なんて、道化そのものだったんだ……",
+    ContentKR = "아뇨... 아주 잘 알겠어요... 지금까지 지켜온 제 고집이, 그저 광대짓에 불과했단 걸요...",
+    ContentTC = "看清了……是啊，看清了……原來我之前那麼久的堅持，都像小丑一樣……",
+    GUID = "1E3ECA66"
+  },
+  ["1E3ECA90"] = {
+    Content = "那位大人……他这是打算把我灭口吗……要是发现我还活着，他会不会继续动手——或者，他们会不会拿史蒂芬要挟我？",
+    ContentEN = "He... he really was going to have me killed, wasn't he? If he finds out I'm still alive, will he try again? What if they use Stéphane to get to me...?",
+    ContentFR = "Cet homme... il comptait me faire disparaître, pas vrai ? S’il apprend que je suis encore vivant, est-ce qu’il recommencera ? Ou alors... est-ce qu’ils pourraient s’en prendre à Stéphane pour me faire céder ?",
+    ContentJP = "閣下は……僕を口封じするつもりだったんでしょうか……僕が生きていると分かったら、また手を出すのか――それとも、ステファンを人質に……？",
+    ContentKR = "저를 없애서... 입막음을 하려던 거겠죠... 그런데 제가 살아있단 걸 알면, 저를 또... 아니면, 스테판을 인질로 잡아 절 협박하려 들까요?",
+    ContentTC = "那位大人……他這是打算把我滅口嗎……要是發現我還活著，他會不會繼續動手——或者，他們會不會拿史蒂芬要挾我？",
+    GUID = "1E3ECA90"
+  },
+  ["1E3ECABA"] = {
+    Content = "史蒂芬跟我吃了那么多苦，如果连累了这孩子，我……",
+    ContentEN = "My boy's already had to go without so much because of me. If they drag him into this too, I...",
+    ContentFR = "Stéphane a déjà tellement souffert à cause de moi... S’il lui arrivait quelque chose par ma faute, je...",
+    ContentJP = "あの子には、もう十分苦労をさせた。ステファンまで巻き込んだら、僕は……",
+    ContentKR = "아들은 절 만나서 죽도록 고생만 했는데, 그 아이까지 이런 일에 휘말리게 되면...",
+    ContentTC = "史蒂芬跟我吃了那麼多苦，如果連累了這孩子，我……",
+    GUID = "1E3ECABA"
+  },
+  ["1E3ECAE4"] = {
+    Content = "卡诺啊卡诺，你可真走运，帝国的人想让你重重摔个粉身碎骨，我们神弃者同盟还在悬崖底下不离不弃地接着你——之前的提议依然有效。",
+    ContentEN = "Oh, Carnot. Lucky for you, the Forsakens aren't the Empire. When the Empire throws you over the edge and leaves you to die, we're the ones waiting below to break your fall. Our offer still stands.",
+    ContentFR = "Carnot, Carnot... T’as vraiment de la chance. L’Empire cherche à te pousser du haut de la falaise pour te voir t’écraser en bas, et les Déchus sont encore là pour te rattraper au pied du précipice. Notre proposition tient toujours.",
+    ContentJP = "カルノー、君は本当に運がいい。帝国が君を崖から突き落とし、粉々にしようとしても、フォーセイクン同盟は谷底で見捨てず受け止めている――先ほどの提案は、まだ有効ですよ。",
+    ContentKR = "카르노, 넌 운이 정말 좋아. 제국 놈들은 널 죽으라고 벼랑 끝으로 밀어 버리려고 했는데, 그런 널 우리 포세이큰 동맹이 구해 줬잖아? 전에 했던 제안 말이야... 아직 유효해.",
+    ContentTC = "卡諾啊卡諾，你可真走運，帝國的人想讓你重重摔個粉身碎骨，我們神棄者同盟還在懸崖底下不離不棄地接著你——之前的提議依然有效。",
+    GUID = "1E3ECAE4"
+  },
+  ["1E3ECB0E"] = {
+    Content = "现在醒悟还不晚，怎么样，是不是该回心转意投向同盟的怀抱了？",
+    ContentEN = "It's not too late to come to your senses. Well? Changed your mind?",
+    ContentFR = "Il n’est pas trop tard pour ouvrir les yeux. Alors ? Il serait peut-être temps de changer d’avis et de rejoindre les bras grands ouverts des Déchus, non ?",
+    ContentJP = "今なら、目を覚ますのも遅くない。どうです？心を改めて、同盟の懐へ飛び込む気になりましたか？",
+    ContentKR = "이제라도 정신 차렸으니까 늦진 않았어. 어때, 슬슬 마음 고쳐먹고 우리 쪽에 붙지 않겠어?",
+    ContentTC = "現在醒悟還不晚，怎麼樣，是不是該回心轉意投向同盟的懷抱了？",
+    GUID = "1E3ECB0E"
+  },
+  ["1E3ECB38"] = {
+    Content = "……我答应你，我只有一个要求。",
+    ContentEN = "...All right. I'll do it. But I have one request.",
+    ContentFR = "... J’accepte. Mais je n’ai qu’une seule demande.",
+    ContentJP = "……引き受けます。ただし、ひとつ条件があります。",
+    ContentKR = "...좋아요. 대신 조건이 하나 있어요.",
+    ContentTC = "……我答應你，我只有一個要求。",
+    GUID = "1E3ECB38"
+  },
+  ["1E3ECB62"] = {
+    Content = "卡诺师傅，你好像没有认清自己的处境，提要求不是有求于人的态度吧。",
+    ContentEN = "A request? You're the one who needs us, Carnot. You're not exactly in a position to bargain.",
+    ContentFR = "Maître Carnot, j’ai l’impression que vous n’avez pas encore bien compris votre situation. Quand on demande une faveur, on n’est pas vraiment en position de poser ses conditions.",
+    ContentJP = "カルノー親方、ご自分の立場がお分かりでないようだ。今のあなたは、条件を出せる立場ではないでしょう。",
+    ContentKR = "카르노 씨, 당신은 지금 찬밥 더운밥 가릴 처지가 아니야. 아쉬워서 매달리는 쪽이 조건을 거는 건 이상하지.",
+    ContentTC = "卡諾師傅，你好像沒有認清自己的處境，提要求不是有求於人的態度吧。",
+    GUID = "1E3ECB62"
+  },
+  ["1E3ECB8C"] = {
+    Content = "哈洛吉，让他说吧。",
+    ContentEN = "Halogi. Let him finish.",
+    ContentFR = "Halogi. Laisse-le parler.",
+    ContentJP = "ハロギ。最後まで聞きましょう。",
+    ContentKR = "하로기, 일단 얘기나 들어보자.",
+    ContentTC = "哈洛吉，讓他說吧。",
+    GUID = "1E3ECB8C"
+  },
+  ["1E3ECBB6"] = {
+    Content = "……谢谢你。",
+    ContentEN = "...Thank you.",
+    ContentFR = "... Merci.",
+    ContentJP = "……ありがとう。",
+    ContentKR = "...감사합니다.",
+    ContentTC = "……謝謝你。",
+    GUID = "1E3ECBB6"
+  },
+  ["1E3ECBE0"] = {
+    Content = "我想让你们准备两张去迪斯玛尼亚的车票……对了，要“极光号”的。史蒂芬他一直想坐一次极光号火车。",
+    ContentEN = "I'd like two tickets to Dismania... on the Aurora Express, please. Stéphane's always wanted to ride it.",
+    ContentFR = "J’aimerais que vous prépariez deux billets pour Dismania... Ah, et pour l’Express Aurora. Stéphane rêve depuis toujours de monter à bord de l’Express Aurora.",
+    ContentJP = "ディスマニア行きの切符を2枚、用意してください……そうだ、「オーロラ号」の切符を。ステファンは、ずっと一度でいいからオーロラ号に乗りたがっていたんです。",
+    ContentKR = "디즈마니아행 열차표를 2장 구해 주세요... '오로라호'로요. 스테판이 늘 타보고 싶다고 했었던 열차라서요.",
+    ContentTC = "我想讓你們準備兩張去迪斯馬尼亞的車票……對了，要「極光號」的。史蒂芬他一直想坐一次極光號火車。",
+    GUID = "1E3ECBE0"
+  },
+  ["1E3ECC0A"] = {
+    Content = "这孩子从小就没过过什么好日子，早早就懂事了，从来没和我提过什么要过分的要求。哪怕一次也好，让他能完成他的心愿吧……",
+    ContentEN = "I've never been able to give him much. He's had to grow up far too soon, and he hardly ever asks me for anything. Just this once... I want to give him something he's always wanted.",
+    ContentFR = "Ce garçon n’a jamais vraiment eu une vie facile. Il a dû grandir trop vite et ne m’a jamais rien demandé d’excessif. Même si ce n’est qu’une seule fois... j’aimerais qu’il puisse réaliser ce souhait.",
+    ContentJP = "あの子は幼い頃から苦労ばかりで、すっかり大人びた子に育ってしまった。わがままなんて、ひとつも言ったことがない。せめて一度だけでも、願いを叶えてやりたいんです……",
+    ContentKR = "어릴 때부터 고생만 하느라 일찍 철이 들어서, 저한테 소소한 부탁 말고는 한 적이 없는 아이거든요. 단 한 번만이라도 좋으니까, 우리 아들 소원만큼은 꼭 이뤄주고 싶어요...",
+    ContentTC = "這孩子從小就沒過過什麼好日子，早早就懂事了，從來沒和我提過什麼要過分的要求。哪怕一次也好，讓他能完成他的心願吧……",
+    GUID = "1E3ECC0A"
+  },
+  ["1E3ECC34"] = {
+    Content = "没问题。事成之后，这也是你的酬劳之一。",
+    ContentEN = "Done. Once the job's finished, consider the tickets part of your payment.",
+    ContentFR = "Pas de problème. Une fois le travail terminé, ce sera l’une de tes récompenses.",
+    ContentJP = "いいわ。成功したら、それも報酬に含めましょう。",
+    ContentKR = "좋아. 일이 끝나면, 보수로 열차표도 줄게.",
+    ContentTC = "沒問題。事成之後，這也是你的酬勞之一。",
+    GUID = "1E3ECC34"
+  },
+  ["1E3ECC5E"] = {
+    Content = "你们的计划具体是什么？要在百花车站里制造一场爆炸案，是吗？",
+    ContentEN = "...What exactly are you planning? You want an explosion at Bloomfield Station. Is that it?",
+    ContentFR = "Quel est exactement votre plan ? Vous voulez provoquer une explosion à l’intérieur de la Gare des Cent-Fleurs, c’est bien ça ?",
+    ContentJP = "具体的には、どんな計画なんです？フラワー駅で爆発を起こすんですか？",
+    ContentKR = "구체적으로 어떤 계획이죠? 블룸필드역에 폭발물 테러라도 하겠단 건가요?",
+    ContentTC = "你們的計劃具體是什麼？要在百花車站裡製造一場爆炸案，是嗎？",
+    GUID = "1E3ECC5E"
+  },
+  ["1E3ECC88"] = {
+    Content = "没错，卡诺师傅。你只要想方设法将一枚炸弹运进百花车站，让它在固定时间爆炸，剩下的事情，我们来操作。",
+    ContentEN = "That's right. Find a way to get a bomb into the station and make sure it goes off at the agreed time. We'll handle the rest.",
+    ContentFR = "Exactement, maître Carnot. Vous avez seulement besoin de trouver un moyen de faire entrer une bombe dans la Gare des Cent-Fleurs et de la faire exploser à l’heure prévue. Nous nous occuperons du reste.",
+    ContentJP = "そのとおりです、カルノー親方。爆弾をひとつ、何とかしてフラワー駅へ運び込み、決まった時刻に爆発させてください。あとのことは、こちらで進めます。",
+    ContentKR = "정답이야, 카르노 씨. 어떻게 해서든 블룸필드역 내부에 폭탄을 가지고 들어가서, 정해진 시간에 터지게 세팅해 둬. 그다음은 우리가 다 알아서 할게.",
+    ContentTC = "沒錯，卡諾師傅。你只要想方設法將一枚炸彈運進百花車站，讓它在固定時間爆炸，剩下的事情，我們來操作。",
+    GUID = "1E3ECC88"
+  },
+  ["1E3ECCB2"] = {
+    Content = "你的想法行不通。艾森巴恩是个很有手段的男人，这几年在他的管控下，百花车站的安检非常严格。几乎所有爆炸相关的物品都会被立马筛查出来。",
+    ContentEN = "That won't work. Eisenbahn doesn't leave much to chance. Security at Bloomfield has been airtight for years. Anything even remotely suspicious gets stopped at inspection.",
+    ContentFR = "Votre idée ne fonctionnera pas. Eisenbahn sait parfaitement ce qu’il fait. Depuis qu’il dirige la gare, les contrôles de sécurité sont extrêmement stricts. Presque tout ce qui a un rapport avec des explosifs est immédiatement détecté.",
+    ContentJP = "その案では無理です。アイゼンバーンは抜け目のない男だ。ここ数年、彼の管理でフラワー駅の安全検査は非常に厳しくなった。爆発物に関係する品は、ほぼすべてその場で見つかります。",
+    ContentKR = "그건 어려울 거예요. 아이젠반은 굉장히 유능한 역장이라, 지난 몇 년 동안 블룸필드역은 보안 쪽으로 빈틈이 없었거든요. 폭발물과 관련된 물건은 거의 다 반입이 불가능하다고 보시면 돼요.",
+    ContentTC = "你的想法行不通。艾森巴恩是個很有手段的男人，這幾年在他的管控下，百花車站的安檢非常嚴格。幾乎所有爆炸相關的物品都會被立馬篩查出來。",
+    GUID = "1E3ECCB2"
+  },
+  ["1E3ECCDC"] = {
+    Content = "……但是我有办法……",
+    ContentEN = "...But there may be a way around that.",
+    ContentFR = "... Mais j’ai peut-être une solution...",
+    ContentJP = "……ですが、方法はあります……",
+    ContentKR = "...방법이 아예 없는 건 아니지만요...",
+    ContentTC = "……但是我有辦法……",
+    GUID = "1E3ECCDC"
+  },
+  ["1E3ECD06"] = {
+    Content = "如果把炸弹的制作过程拆解成几个步骤，分别将材料运进去，或许能瞒过他的眼睛……",
+    ContentEN = "If the components were brought in separately, then assembled once they were inside the station... the individual parts might make it through inspection.",
+    ContentFR = "Si on décompose la fabrication de la bombe en plusieurs étapes et qu’on fait entrer les matériaux séparément... on pourrait peut-être passer entre les mailles de ses contrôles.",
+    ContentJP = "爆弾の製造工程をいくつかに分け、材料を別々に運び込めば、検査の目を欺けるかもしれません……",
+    ContentKR = "폭탄을 만들 수 있는 재료들을 하나씩 따로따로 역에 들고 들어가면, 가능할지도 몰라요...",
+    ContentTC = "如果把炸彈的製作過程拆解成幾個步驟，分別將材料運進去，或許能瞞過他的眼睛……",
+    GUID = "1E3ECD06"
+  },
+  ["1E3ECD30"] = {
+    Content = "哟～看来我们还真是找对行家了！",
+    ContentEN = "Well, well. Looks like we found the right man after all.",
+    ContentFR = "Oh~ On dirait bien qu’on a trouvé notre expert !",
+    ContentJP = "おお、さすが本職だ！どうやら本当に、適任者を見つけたようですね！",
+    ContentKR = "이야, 우리가 제대로 된 전문가를 찾은 모양인데!",
+    ContentTC = "喲～看來我們還真是找對行家了！",
+    GUID = "1E3ECD30"
+  },
+  ["1E3ECD5A"] = {
+    Content = "……好了，让我先静一静吧……",
+    ContentEN = "...Please. I need a moment alone.",
+    ContentFR = "... Ça suffit. Laissez-moi un peu seul maintenant...",
+    ContentJP = "……もういいでしょう。少し、1人にしてください……",
+    ContentKR = "...이제 됐으니까, 머리 좀 식히게 혼자 있도록 해 주세요...",
+    ContentTC = "……好了，讓我先靜一靜吧……",
+    GUID = "1E3ECD5A"
+  },
+  ["1E3ECD84"] = {
+    Content = "如今我们都是一条船上的蚂蚱了，你们想必也没什么不放心的……",
+    ContentEN = "I'm in this with you now. You don't need to keep an eye on me...",
+    ContentFR = "Nous sommes tous dans le même bateau désormais. Vous n’avez sûrement plus aucune raison de vous méfier de moi...",
+    ContentJP = "今はもう、同じ船に乗った身です。あなたたちも、僕を疑う理由はないでしょう……",
+    ContentKR = "이젠 저도 두 분과 한 배를 탄 입장이니까, 절 의심하실 필요는 없잖아요...",
+    ContentTC = "如今我們都是一條船上的螞蚱了，你們想必也沒什麼不放心的……",
+    GUID = "1E3ECD84"
+  },
+  ["1E3ECDAE"] = {
+    Content = "卡诺不再说话了。他缓缓站了起来，像是一个被掏空的木偶，摇摇晃晃地走出了二人的视线。",
+    ContentEN = "Carnot falls silent. Slowly, he gets to his feet and staggers away, his expression vacant, every movement stiff and mechanical.",
+    ContentFR = "Carnot ne dit plus rien. Il se releva lentement puis, tel un pantin vidé de l’intérieur, s’éloigna d’un pas chancelant jusqu’à disparaître de leur vue.",
+    ContentJP = "カルノーは、それきり口を閉ざした。ゆっくり立ち上がると、中身を抜かれた操り人形のようにふらつきながら、2人の視界から消えていった。",
+    ContentKR = "카르노는 입을 꾹 닫더니, 영혼이 빠져나간 꼭두각시처럼 느릿하게 자리에서 일어나, 휘청거리며 두 사람의 시야에서 멀어져 갔다.",
+    ContentTC = "卡諾不再說話了。他緩緩站了起來，像是一個被掏空的木偶，搖搖晃晃地走出了二人的視線。",
+    GUID = "1E3ECDAE"
+  },
+  ["1E3EDA50"] = {
+    Content = "（口哨声）有点手段啊，老伙计！",
+    ContentEN = "*whistles* Well, well. That was something, partner.",
+    ContentFR = "<I>Fiuu~</> Pas mal du tout, partenaire !",
+    ContentJP = "ヒュ～！やるじゃないか、相棒！",
+    ContentKR = "(휘익—) 솜씨 제법인데, 파트너!",
+    ContentTC = "（口哨聲）有點手段啊，老夥計！",
+    GUID = "1E3EDA50"
+  },
+  ["1E3EDA7A"] = {
+    Content = "你看到了他刚刚脸上的表情吗，那副万念俱灰的模样简直是太精彩了，看多少次都不过瘾！",
+    ContentEN = "Did you see his face? Completely crushed. Beautiful. I could watch that all day.",
+    ContentFR = "T’as vu la tête qu’il faisait ? Ce regard complètement désespéré... C’était magnifique ! Je pourrais voir ça cent fois sans m’en lasser !",
+    ContentJP = "さっきの顔を見たか？すべてを失った、あの絶望しきった表情！あれは何度見ても飽きないな！",
+    ContentKR = "방금 그 녀석 얼굴 봤어? 하늘이 무너진 표정을 하고 있더라니까. 아무리 봐도 질리지 않을 만큼 최고였어!",
+    ContentTC = "你看到了他剛剛臉上的表情嗎，那副萬念俱灰的模樣簡直是太精彩了，看多少次都不過癮！",
+    GUID = "1E3EDA7A"
+  },
+  ["1E3EDAA4"] = {
+    Content = "现在我不得不承认了，你这套手段确实比我高明。先让人看到希望，再让他高高摔个粉身碎骨，简直能称得上是一门艺术！",
+    ContentEN = "I have to hand it to you — you've got a finer touch than I do. Give a man a little hope, then snatch it away at just the right moment... That's an art.",
+    ContentFR = "Je dois bien l’admettre : ta méthode est largement meilleure que la mienne. D’abord lui montrer l’espoir, puis le laisser tomber de tout en haut pour qu’il se brise en mille morceaux... Ça relève presque de l’art !",
+    ContentJP = "今は認めざるを得ない。お前のやり方は、確かに俺より上だ。希望を見せてから、奈落へ突き落として粉々にする。まさに芸術だな！",
+    ContentKR = "내가 졌다, 졌어. 희망을 갖게 해 주고, 저 꼭대기까지 올라갔을 때 확 떨어뜨려 버리다니, 진짜 예술이다, 예술!",
+    ContentTC = "現在我不得不承認了，你這套手段確實比我高明。先讓人看到希望，再讓他高高摔個粉身碎骨，簡直能稱得上是一門藝術！",
+    GUID = "1E3EDAA4"
+  },
+  ["1E3EDACE"] = {
+    Content = "他要是迫于威逼和我们合作，可能还含着什么倒打一耙的小心思。如今他也算是认清了帝国的真面目，大家的利益捆绑在一起，他就只能死心塌地协助我们了。",
+    ContentEN = "If we'd forced him to work with us, he'd have spent the whole time looking for a chance to turn on us. But now the Empire's shattered whatever faith he had left in it. He's got nowhere left to go but with us. He'll see this through.",
+    ContentFR = "S’il avait accepté de travailler avec nous uniquement sous la menace, il aurait toujours pu chercher un moyen de nous poignarder dans le dos. Mais maintenant qu’il a enfin vu le vrai visage de l’Empire et que nos intérêts sont liés, il ne lui reste plus qu’à nous aider jusqu’au bout.",
+    ContentJP = "脅されて協力しただけなら、隙を見て裏切ろうと考えたかもしれない。だが今は帝国の本性を知り、俺たちと利害を同じくした。もう腹を決めて協力するほかない。",
+    ContentKR = "협박 때문에 억지로 협력하게 만들었다면, 어떻게든 뒤통수 칠 궁리나 했겠지만, 제국의 더러운 민낯을 봐 버렸잖아. 거기다 이젠 우리랑 한 배를 탔으니까, 좋든 싫든 우릴 도울 수밖에 없어.",
+    ContentTC = "他要是迫於威逼和我們合作，可能還含著什麼倒打一耙的小心思。如今他也算是認清了帝國的真面目，大家的利益捆綁在一起，他就只能死心塌地協助我們了。",
+    GUID = "1E3EDACE"
+  },
+  ["1E3EDAF8"] = {
+    Content = "拷打酷刑我算得上是行家，但论到玩弄人心这方面的品味，还远远比不上你……喂，你怎么不说话？",
+    ContentEN = "Torture I understand. But getting inside someone's head and steering them exactly where you want them? That's your specialty. I can't compete. Hey. You even listening?",
+    ContentFR = "La torture et les interrogatoires, ça, c’est mon domaine. Mais pour ce qui est de l’art de jouer avec l’esprit des gens, je suis encore loin de t’arriver à la cheville... Hé, pourquoi tu dis rien ?",
+    ContentJP = "拷問なら俺も専門家だが、人の心を弄ぶ趣味の良さでは、お前に遠く及ばない……おい、なぜ黙っている？",
+    ContentKR = "고문이야 내가 한 가닥 한다지만, 사람 갖고 노는 솜씨는 역시 네가 한 수 위야... 어이, 왜 말이 없어?",
+    ContentTC = "拷打酷刑我算得上是行家，但論到玩弄人心這方面的品味，還遠遠比不上你……喂，你怎麼不說話？",
+    GUID = "1E3EDAF8"
+  },
+  ["1E3EDB22"] = {
+    Content = "你这样显得我一个人自言自语很滑稽！！",
+    ContentEN = "Don't leave me standing here talking to myself. You're making me look like an idiot.",
+    ContentFR = "Tu me fais passer pour un idiot qui parle tout seul !",
+    ContentJP = "お前が黙っていたら、俺が1人でしゃべり続ける間抜けに見えるだろう！！",
+    ContentKR = "나만 떠들고 있으니까 꼴이 우습잖아!",
+    ContentTC = "你這樣顯得我一個人自言自語很滑稽！！",
+    GUID = "1E3EDB22"
+  },
+  ["1E3EDB4C"] = {
+    Content = "啊？嗯，就没什么好说的呀～",
+    ContentEN = "Hm? Oh. What is there to say?",
+    ContentFR = "Hein ? Hmm... Il n’y a juste pas grand-chose à dire~",
+    ContentJP = "え？うん。別に、言うことなんてないもの～",
+    ContentKR = "어? 음, 그야 딱히 할 말이 없으니까 그렇지.",
+    ContentTC = "啊？嗯，就沒什麼好說的呀～",
+    GUID = "1E3EDB4C"
+  },
+  ["1E3EDB76"] = {
+    Content = "早和你说过了，一切都在预料之中。只是你这家伙不愿意相信，总是在一旁大呼小叫地质疑人家，害得人家很伤心呢。",
+    ContentEN = "I told you it'd work. You were the one yelling in my ear and second-guessing me every step of the way. Honestly, I'm hurt.",
+    ContentFR = "Je te l’avais bien dit : tout se déroulait comme prévu. C’est toi qui refusais de me croire et qui passais ton temps à crier dans tous les sens en remettant tout ce que je faisais en question. Tu m’as vraiment brisé le cœur~",
+    ContentJP = "最初から、すべて予想どおりだと言ったでしょう？それなのに、あなたが信じず、横で大声を上げて疑ってばかり。私、とっても傷ついたわ。",
+    ContentKR = "내가 다 계획대로라고 했는데도, 넌 옆에서 고래고래 소리나 지르면서 날 의심했잖아. 나, 그거 진짜 상처였거든.",
+    ContentTC = "早和你說過了，一切都在預料之中。只是你這傢伙不願意相信，總是在一旁大呼小叫地質疑人家，害得人家很傷心呢。",
+    GUID = "1E3EDB76"
+  },
+  ["1E3EDBA0"] = {
+    Content = "现在一切算是解决啦，可谓是可喜可贺，皆大欢喜～鼓掌鼓掌。",
+    ContentEN = "And now it's done. Everyone got what they wanted. What a happy ending. Go on, then. Give us a round of applause.",
+    ContentFR = "Maintenant, tout est réglé. Quelle merveilleuse nouvelle, tout le monde est content~ Allez, applaudissons.",
+    ContentJP = "これで全部解決。めでたし、めでたし。みんな幸せ～。はい、拍手。",
+    ContentKR = "이제 다 해결됐으니까, 잘됐지 뭐. 모두가 행복한 결말이네, 박수박수!",
+    ContentTC = "現在一切算是解決啦，可謂是可喜可賀，皆大歡喜～鼓掌鼓掌。",
+    GUID = "1E3EDBA0"
+  },
+  ["1E3EDBCA"] = {
+    Content = "……怎么感觉你好像兴致不高的样子？",
+    ContentEN = "...You don't sound very happy about it.",
+    ContentFR = "... Pourquoi j’ai l’impression que t’as pas l’air très enthousiaste ?",
+    ContentJP = "……何だか、あまり機嫌がよくないように見えるが？",
+    ContentKR = "...어째 별로 신이 안 나 보인다?",
+    ContentTC = "……怎麼感覺你好像興致不高的樣子？",
+    GUID = "1E3EDBCA"
+  },
+  ["1E3EDBF4"] = {
+    Content = "是吗？可能是最近几天老是和你这种动不动喊打喊杀的低智力儿童待在一起，稍微有点反胃了吧。",
+    ContentEN = "Don't I? Spend a few days babysitting a thick-skulled idiot who thinks murder solves everything and see what it does to your mood.",
+    ContentFR = "Ah bon ? C’est peut-être parce que ça fait plusieurs jours que je traîne avec un gamin à deux neurones qui veut tuer quelqu’un dès qu’il ouvre la bouche. Ça commence à me donner un peu la nausée.",
+    ContentJP = "そう？この数日、何かあるたび殺すだの何だのと騒ぐ頭の弱い子供と一緒だったから、少し胸焼けしているのかも。",
+    ContentKR = "그래? 며칠 동안 툭하면 죽인다 살린다 하면서 날뛰는 멍청이랑 붙어 다니니까, 슬슬 헛구역질이 올라와서 그런가 봐.",
+    ContentTC = "是嗎？可能是最近幾天老是和你這種動不動喊打喊殺的低智力兒童待在一起，稍微有點反胃了吧。",
+    GUID = "1E3EDBF4"
+  },
+  ["1E3EDC1E"] = {
+    Content = "——你。我好心好意关心你，你非要反过来呛我一下，不然不舒服，是吧？",
+    ContentEN = "You—! I'm trying to be nice here! Do you have to bite my head off every time I open my mouth?",
+    ContentFR = "Toi... Je m’inquiète gentiment pour toi et il faut quand même que tu trouves un moyen de m’envoyer une pique, sinon tu te sens mal, c’est ça ?",
+    ContentJP = "――お前な。せっかく気にかけてやったのに、嫌味で返さないと気が済まないのか？",
+    ContentKR = "——이게 진짜. 사람이 걱정해 주는데, 꼭 말을 그런 식으로 해야 속이 시원하냐?",
+    ContentTC = "——你。我好心好意關心你，你非要反過來嗆我一下，不然不舒服，是吧？",
+    GUID = "1E3EDC1E"
+  },
+  ["1E3EDC48"] = {
+    Content = "抱歉抱歉，不小心一下子把真心话说出来了。",
+    ContentEN = "Oops. Guess the truth slipped out. Sorry.",
+    ContentFR = "Pardon, pardon~ J’ai laissé échapper ce que je pensais vraiment.",
+    ContentJP = "ごめんなさい。つい本音が口から出てしまったわ。",
+    ContentKR = "미안, 실수로 속마음을 말해 버렸지 뭐야.",
+    ContentTC = "抱歉抱歉，不小心一下子把真心話說出來了。",
+    GUID = "1E3EDC48"
+  },
+  ["1E3EDC72"] = {
+    Content = "人家虽然不是什么娇生惯养的美少女，但也需要自己的私人时间呢。不然啊，皮肤和心情都会一起凋零。",
+    ContentEN = "I'm no pampered little princess, but a girl still needs a little time to herself. Otherwise, it's bad for the complexion and the mood.",
+    ContentFR = "Je ne suis peut-être pas une petite beauté qu’on a toujours choyée, mais j’ai quand même besoin d’un peu de temps pour moi. Sinon, ma peau et mon humeur vont finir par faner ensemble.",
+    ContentJP = "私だって、甘やかされて育った美少女ではないけれど、1人の時間くらい必要なの。そうしないと、肌も心も一緒に枯れてしまうわ。",
+    ContentKR = "내가 곱게 자란 온실 속 아가씨는 아니지만, 혼자만의 시간은 필요하거든. 안 그러면 피부도 푸석해지고, 기분도 팍 상해 버려.",
+    ContentTC = "人家雖然不是什麼嬌生慣養的美少女，但也需要自己的私人時間呢。不然啊，皮膚和心情都會一起凋零。",
+    GUID = "1E3EDC72"
+  },
+  ["1E3EDC9C"] = {
+    Content = "那么，恕我失陪一会会儿啦。我有一点小小的个人私事需要处理，待会见～",
+    ContentEN = "Anyway, I've got something personal to take care of. See you in a bit.",
+    ContentFR = "Sur ce, veuillez m’excuser un petit moment~ J’ai une toute petite affaire personnelle à régler. À tout à l’heure~",
+    ContentJP = "というわけで、少し失礼するわね。ほんの小さな私用を片づけてくるから。またあとで～",
+    ContentKR = "그럼 난 사소한 개인 사정이 있어서, 잠깐 실례할게. 이따 봐!",
+    ContentTC = "那麼，恕我失陪一會會兒啦。我有一點小小的個人私事需要處理，待會見～",
+    GUID = "1E3EDC9C"
+  },
+  ["1E3EDCC6"] = {
+    Content = "……老太婆，你在吗？快回答我！",
+    ContentEN = "...Old lady? Can you hear me? Talk to me!",
+    ContentFR = "... La vieille, t’es là ? Réponds-moi, vite !",
+    ContentJP = "……クララ、いるの？返事をして！",
+    ContentKR = "...할망구, 안에 있어? 대답 좀 해 봐!",
+    ContentTC = "……老太婆，你在嗎？快回答我！",
+    GUID = "1E3EDCC6"
+  },
+  ["1E3EDCF0"] = {
+    Content = "…………",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "...",
+    ContentKR = "......",
+    ContentTC = "…………",
+    GUID = "1E3EDCF0"
+  },
+  ["1E3EDD1A"] = {
+    Content = "你疯了吗，怎么把一整瓶药都吃下去了？！你这样会死的，赶紧吐出来！！来，我扶你起来……",
+    ContentEN = "You took a whole bottle of pills!? Are you out of your mind!? We have to get them out of you... Come on... let me get you up...",
+    ContentFR = "T’es devenue folle ?! Pourquoi t’as avalé tout le flacon ?! Tu vas mourir à ce rythme ! Vite, recrache tout ! Viens, je vais t’aider à te relever...",
+    ContentJP = "正気なの！？どうして薬をひと瓶、全部飲んだのよ！このままじゃ死んじゃう。早く吐き出して！！ほら、起こしてあげるから……",
+    ContentKR = "제정신이야?! 약 한 병을 전부 다 털어 넣으면 어떡해?! 그러면 죽어! 얼른 토해내! 자, 내가 부축해 줄 테니까...",
+    ContentTC = "你瘋了嗎，怎麼把一整瓶藥都吃下去了？！你這樣會死的，趕緊吐出來！！來，我扶你起來……",
+    GUID = "1E3EDD1A"
+  },
+  ["1E3EDD44"] = {
+    Content = "没、咳咳、没事的，卡嘉，不用了……",
+    ContentEN = "I... *coughs* Don't, Katya...",
+    ContentFR = "C-C’est bon... <I>kof kof...</> Katya, laisse tomber...",
+    ContentJP = "だ、大丈夫……ごほっ……大丈夫です、カーチャ。もう、いいの……",
+    ContentKR = "괜, 쿨럭, 괜찮아, 카지아. 이럴 필요 없어...",
+    ContentTC = "沒、咳咳、沒事的，卡嘉，不用了……",
+    GUID = "1E3EDD44"
+  },
+  ["1E3EDD6E"] = {
+    Content = "药效已经发挥作用了，现在做什么都晚了……",
+    ContentEN = "They're already taking effect. It's too late...",
+    ContentFR = "Le médicament fait déjà effet. Maintenant, quoi qu’on fasse... il est trop tard...",
+    ContentJP = "もう薬が効いています。今さら何をしても、手遅れです……",
+    ContentKR = "이미 약기운이 퍼져서, 이젠 뭘 해도 늦었으니까...",
+    ContentTC = "藥效已經發揮作用了，現在做什麼都晚了……",
+    GUID = "1E3EDD6E"
+  },
+  ["1E3EDD98"] = {
+    Content = "别再抢救了，那样反而会让我死得难堪。在我生命的最后时刻，和我说说话吧，卡嘉……",
+    ContentEN = "Don't try to save me. Let me keep a little dignity... Just stay with me. Talk to me, Katya... for as long as I have left.",
+    ContentFR = "N’essaie plus de me sauver. Ça ne ferait que rendre ma mort plus misérable... Pour mes derniers instants, reste simplement avec moi et parle-moi, Katya...",
+    ContentJP = "助けようとしないで。かえって苦しい最期になるだけです。命が尽きる前に、少し話をしましょう、カーチャ……",
+    ContentKR = "내 마지막 모습만 추해질 뿐이니까, 애쓰지 말아 줘. 그냥, 마지막 순간까지 나랑 이야기나 나눠 주렴, 카지아...",
+    ContentTC = "別再搶救了，那樣反而會讓我死得難堪。在我生命的最後時刻，和我說說話吧，卡嘉……",
+    GUID = "1E3EDD98"
+  },
+  ["1E3EDDC2"] = {
+    Content = "你——老太婆，你到底为什么要走上绝路？就因为列奥那个贱人侵占了你的发明吗？我去替你杀了他！！",
+    ContentEN = "You... Why would you do this!? Is this because of Leo? Because that bastard stole your invention!? I'll kill him!!!",
+    ContentFR = "La vieille... pourquoi t’as fait ça ?! C’est parce que cette ordure de Leo t’a volé ton invention ?! Je vais le tuer pour toi !",
+    ContentJP = "――クララ、どうして自分から死のうとしたの？あのクズ……レオに発明を奪われたから？なら私が、あいつを殺してくる！！",
+    ContentKR = "대체 왜... 할망구, 왜 죽으려는 건데? 그 빌어먹을 레오 녀석이 발명품을 가로채서 그런 거야? 그러면 내가 대신 가서 죽여 줄게!",
+    ContentTC = "你——老太婆，你到底為什麼要走上絕路？就因為列奧那個賤人侵占了你的發明嗎？我去替你殺了他！！",
+    GUID = "1E3EDDC2"
+  },
+  ["1E3EDDEC"] = {
+    Content = "…………不，不是这样……",
+    ContentEN = "...No. It isn't that.",
+    ContentFR = "... Non, ce n’est pas ça...",
+    ContentJP = "…………いいえ、違うの……",
+    ContentKR = "...아니, 그런 게 아니야.",
+    ContentTC = "…………不，不是這樣……",
+    GUID = "1E3EDDEC"
+  },
+  ["1E3EDE16"] = {
+    Content = "我一闭眼，就看到那些截肢的工人，看到他们怨恨的眼神，看到他们血淋淋的伤口……都是我造成的孽果……",
+    ContentEN = "Every time I close my eyes, I see them. The miners who lost their limbs. The hatred in their eyes... the blood, the wounds... I did that to them, Katya.",
+    ContentFR = "Dès que je ferme les yeux, je revois ces ouvriers amputés... leurs regards pleins de haine, leurs plaies couvertes de sang... Tout ça est arrivé à cause de moi...",
+    ContentJP = "目を閉じるたび、手足を失った工員たちが見える。私を恨む目も、血に濡れた傷も……すべて、私が招いた報いです……",
+    ContentKR = "눈만 감으면 팔다리를 잃은 사람들이 보여. 날 원망하는 눈빛도, 피투성이가 된 상처들도... 전부 다 내가 저지른 잘못 때문이니까...",
+    ContentTC = "我一閉眼，就看到那些截肢的工人，看到他們怨恨的眼神，看到他們血淋淋的傷口……都是我造成的孽果……",
+    GUID = "1E3EDE16"
+  },
+  ["1E3EDE40"] = {
+    Content = "还有他们瘦骨嶙峋的孩子们，以泪洗面的妻子们，我没有勇气再去面对那些眼神……我无颜再活在这个世界上啊，卡嘉……",
+    ContentEN = "I see their children, all skin and bone... their wives in tears... I can't face them any more. I can't live with the guilt...",
+    ContentFR = "Et leurs enfants qui n’ont plus que la peau sur les os... leurs femmes qui passent leurs journées à pleurer... Je n’ai plus le courage d’affronter ces regards. Je n’ai plus le droit de continuer à vivre dans ce monde, Katya...",
+    ContentJP = "やせ細った子供たち、泣き暮らす妻たち。もう、あの目に向き合う勇気がありません……この世界で生き続ける資格など、私にはないのです、カーチャ……",
+    ContentKR = "앙상하게 마른 아이들과 눈물로 밤을 지새우는 아내들의 눈빛을... 더는 마주할 용기가 없어... 내가 무슨 낯으로 이 세상에서 살아가겠니, 카지아...",
+    ContentTC = "還有他們瘦骨嶙峋的孩子們，以淚洗面的妻子們，我沒有勇氣再去面對那些眼神……我無顏再活在這個世界上啊，卡嘉……",
+    GUID = "1E3EDE40"
+  },
+  ["1E3EDE6A"] = {
+    Content = "那一切都不是你的本意，是列奥自作主张改了你的外骨骼采矿装置的图纸才造成的。",
+    ContentEN = "You never wanted any of this! Leo changed your exoskeleton design behind your back. He's the one who did this to them!",
+    ContentFR = "Mais tu n’as jamais voulu que ça arrive ! C’est Leo qui a modifié de son propre chef les plans de ton exosquelette minier !",
+    ContentJP = "あなたは、そんなことを望んでいなかった。レオが勝手に、採鉱用外骨格の設計図を書き換えたせいでしょう。",
+    ContentKR = "그건 할망구가 아니라 레오 그 자식이 멋대로 외골격 채굴 장치 설계도를 뜯어고쳐서 벌어진 일이잖아.",
+    ContentTC = "那一切都不是你的本意，是列奧自作主張改了你的外骨骼採礦裝置的圖紙才造成的。",
+    GUID = "1E3EDE6A"
+  },
+  ["1E3EDE94"] = {
+    Content = "他还活得好好的，甚至靠这个升了官，成天春风得意的，你反而在这儿快不行了。世界上哪有这种道理？",
+    ContentEN = "And now that bastard's walking around like nothing happened! He got promoted for it, and you're the one lying here dying! How is that fair!?",
+    ContentFR = "Lui, il est toujours bien vivant. Il a même été promu grâce à ça et parade partout avec le sourire, pendant que toi, t’es ici en train de mourir. Depuis quand le monde fonctionne comme ça ?!",
+    ContentJP = "あいつは今も、ぴんぴんしている。それどころか、これで昇進して、毎日ご機嫌よ。なのに、あなたのほうが死にかけている。そんな道理がどこにあるの？",
+    ContentKR = "그 자식은 그걸로 출세까지 하고 떵떵거리면서 잘 살고 있는데, 정작 왜 할망구가 여기서 이러고 있는 건데! 세상에 이딴 법이 어디 있어?!",
+    ContentTC = "他還活得好好的，甚至靠這個升了官，成天春風得意的，你反而在這兒快不行了。世界上哪有這種道理？",
+    GUID = "1E3EDE94"
+  },
+  ["1E3EDEBE"] = {
+    Content = "就算没有这个外骨骼技术，也会有别的什么乱七八糟的技术。矿难、新的生产机器、哪一样带不走卡戎劳工的命，我都见惯了。",
+    ContentEN = "And if it hadn't been your machine, it would've been something else. A cave-in, some other piece of machinery... Charon miners die all the time. I've seen it happen over and over!",
+    ContentFR = "Et même sans cette technologie d’exosquelette, il y en aurait eu une autre, puis une autre encore. Les accidents dans les mines, les nouvelles machines... Combien de vies de travailleurs Charons tout ça a déjà emportées ? J’en ai vu tellement que j’ai arrêté de compter.",
+    ContentJP = "あの外骨格がなくたって、どうせ別のろくでもない技術が現れるわ。落盤事故、新しい生産機械……どれもカロンの工員の命を奪ってきた。嫌というほど見てきたもの。",
+    ContentKR = "외골격 기술이 아니었더라도, 온갖 이상한 기술들이 발명됐을 거야. 광산 사고든, 새로 발명된 기계든 카론 일꾼들은 다 그러다 죽어. 난 질리도록 봐 왔다고.",
+    ContentTC = "就算沒有這個外骨骼技術，也會有別的什麼亂七八糟的技術。礦難、新的生產機器、哪一樣帶不走卡戎勞工的命，我都見慣了。",
+    GUID = "1E3EDEBE"
+  },
+  ["1E3EDEE8"] = {
+    Content = "当初不是你告诉我的吗？什么“不要汲汲于眼前的名利”！他抢了你的研究成果，你不在意。就算那个贱人用你的发明去做了坏事，恶果也是他一个人承担，关你什么事？",
+    ContentEN = "You were the one who told me credit didn't matter. You let him take your work because you thought what mattered was what it could do for people. So if that bastard took your invention and twisted it into something that hurt them, that's on him, not you! Why are you the one paying for what he did!?",
+    ContentFR = "C’est pas toi qui me disais de ne pas « courir après les gains et les honneurs du moment » ?! Il t’a volé tes recherches et tu t’en fichais. Alors même si cette ordure s’est servie de ton invention pour faire du mal, c’est à lui d’en porter les conséquences ! Qu’est-ce que ça a à voir avec toi ?!",
+    ContentJP = "あなたが言ったんでしょう？「目先の名誉や利益に執着するな」って！研究を奪われても気にしなかったじゃない。あの卑怯者が発明を悪用したなら、罪を背負うのはあいつよ。あなたに何の関係があるの？",
+    ContentKR = "나한테 그랬잖아. '눈앞의 이익에 눈 멀지 말라'고! 연구 성과를 빼앗겼을 때도 멀쩡했고! 그 망할 자식이 할망구 발명품을 가지고 몹쓸 짓을 했다고 쳐. 그러면 그 죗값은 그 자식이 짊어져야지, 왜 여기서 이러고 있는데!",
+    ContentTC = "當初不是你告訴我的嗎？什麼「不要汲汲於眼前的名利」！他搶了你的研究成果，你不在意。就算那個賤人用你的發明去做了壞事，惡果也是他一個人承擔，關你什麼事？",
+    GUID = "1E3EDEE8"
+  },
+  ["1E3EDF12"] = {
+    Content = "不……那是我的发明，这个责任，我逃脱不了……",
+    ContentEN = "No... It was still my invention. Whatever Leo did to it, I can't pretend I'm not responsible.",
+    ContentFR = "Non... C’était mon invention. Je ne peux pas fuir cette responsabilité...",
+    ContentJP = "いいえ……あれは私の発明です。この責任から、逃れることはできません……",
+    ContentKR = "아니야... 그건 내 발명품이고, 나는 그 책임에서 벗어날 수 없어...",
+    ContentTC = "不……那是我的發明，這個責任，我逃脫不了……",
+    GUID = "1E3EDF12"
+  },
+  ["1E3EDF3C"] = {
+    Content = "克拉拉·布伦特。他们也只会记住是这个名字的主人发明出来的技术，害他们走上了绝路。",
+    ContentEN = "Clara Brent. That's the name they'll remember. The woman whose invention ruined their lives.",
+    ContentFR = "Clara Brent. C’est ce nom qu’ils retiendront. Celui de la personne dont l’invention les a conduits à leur perte.",
+    ContentJP = "クララ・ブレント。あの人たちが覚えているのは、この名の持ち主が生み出した技術に、人生を壊されたということだけです。",
+    ContentKR = "클라라 브렌트. 사람들은 그 이름을 가진 사람이 만든 기술이 자기들을 벼랑 끝으로 몰아넣었다고 기억하겠지.",
+    ContentTC = "克拉拉·布倫特。他們也只會記住是這個名字的主人發明出來的技術，害他們走上了絕路。",
+    GUID = "1E3EDF3C"
+  },
+  ["1E3EDF66"] = {
+    Content = "老太婆，你和我说过的那些狗屁言论，什么技术能创造幸福的未来，你忘光了吗？！这点小事就打倒你了，你撂挑子两眼一闭走了，还有谁去干？",
+    ContentEN = "All that talk about engineering building a better future — have you forgotten your own words!? You're really going to let this break you? You're just going to give up and die!? If you're gone, who's supposed to build that future!?",
+    ContentFR = "La vieille, toutes ces conneries que tu me racontais... La technologie qui devait créer un avenir heureux et tout le reste, t’as déjà tout oublié ?! Une chose pareille suffit à t’abattre ? Si tu laisses tout tomber, que tu fermes les yeux et que tu t’en vas, qui va continuer à faire tout ça à ta place ?!",
+    ContentJP = "クララ！技術が幸せな未来を作るとか、私に話していたくだらない理想は、全部忘れたの！？こんなことで倒れて、何もかも放り出して目を閉じたら、誰が続きをやるのよ！",
+    ContentKR = "할망구, 나한테 맨날 그랬었잖아. 기술로 행복한 미래를 만들 수 있다며? 자기가 말해 놓고 다 잊어버렸어?! 이딴 일에 무너져서 가 버리면, 그 일은 대체 누가 하란 건데?",
+    ContentTC = "老太婆，你和我說過的那些狗屁言論，什麼技術能創造幸福的未來，你忘光了嗎？！這點小事就打倒你了，你撂挑子兩眼一閉走了，還有誰去幹？",
+    GUID = "1E3EDF66"
+  },
+  ["1E3EDF90"] = {
+    Content = "…………",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "...",
+    ContentKR = "......",
+    ContentTC = "…………",
+    GUID = "1E3EDF90"
+  },
+  ["1E3EDFBA"] = {
+    Content = "卡嘉，我唯一放心不下的就是你……",
+    ContentEN = "Katya... you're the only one I still worry about.",
+    ContentFR = "Katya... La seule chose qui m’empêche de partir l’esprit tranquille, c’est toi...",
+    ContentJP = "カーチャ。私がただひとつ、心残りなのは……あなたのことです……",
+    ContentKR = "카지아, 내가 딱 하나 눈에 밟히는 게 있다면, 그건 너뿐이란다...",
+    ContentTC = "卡嘉，我唯一放心不下的就是你……",
+    GUID = "1E3EDFBA"
+  },
+  ["1E3EDFE4"] = {
+    Content = "别自以为是了！谁稀罕天天听你那些破道理啊，没你我反而过得更滋润了。",
+    ContentEN = "Don't flatter yourself! As if I want to sit through your stupid lectures every day. I'll be better off without you!",
+    ContentFR = "Arrête de te donner autant d’importance ! Qui a envie de t’écouter débiter tes grands principes tous les jours ? Sans toi, je m’en porterai même mieux !",
+    ContentJP = "思い上がらないで！誰が毎日、あんな退屈な理屈を聞きたいって言ったのよ。あなたがいないほうが、ずっとせいせいするわ。",
+    ContentKR = "잘난 척 좀 하지 마! 누가 맨날 그딴 시답잖은 소리 듣고 싶대? 할망구만 없으면, 난 오히려 훨씬 더 잘 먹고 잘 살 거라고.",
+    ContentTC = "別自以為是了！誰稀罕天天聽你那些破道理啊，沒你我反而過得更滋潤了。",
+    GUID = "1E3EDFE4"
+  },
+  ["1E3EE00E"] = {
+    Content = "呵呵……那就好……",
+    ContentEN = "Heh... Good. That's good...",
+    ContentFR = "Héhé... Tant mieux, alors...",
+    ContentJP = "ふふ……それなら、よかった……",
+    ContentKR = "후후... 그러면 다행이야...",
+    ContentTC = "呵呵……那就好……",
+    GUID = "1E3EE00E"
+  },
+  ["1E3EE038"] = {
+    Content = "卡嘉，我曾经和你说过的那些话，忘了它们吧……",
+    ContentEN = "Katya... everything I taught you... forget it.",
+    ContentFR = "Katya... Tout ce que je t’ai dit autrefois... oublie-le.",
+    ContentJP = "カーチャ。私があなたに話したことは、すべて忘れてください……",
+    ContentKR = "카지아, 내가 해 줬던 말들은... 다 잊어 줘...",
+    ContentTC = "卡嘉，我曾經和你說過的那些話，忘了它們吧……",
+    GUID = "1E3EE038"
+  },
+  ["1E3EE062"] = {
+    Content = "在这个海伯利亚帝国，良心只会拖累自己，也拖累别人……太好了，你不会遇到这种烦恼……",
+    ContentEN = "In Hyperborea... having a conscience only makes life harder. For you... and for everyone around you. Good thing... you've never had much of one...",
+    ContentFR = "Dans cet Empire Hyperboréen, avoir une conscience ne fait que nous compliquer la vie... et compliquer celle des autres. Tant mieux... toi, au moins, tu n’auras jamais à connaître ce genre de tourment...",
+    ContentJP = "このヒュペリア帝国では、良心は自分だけでなく、周りの人まで苦しめる重荷にしかならない……よかった。あなたは、こんな苦しみを背負わずに済む……",
+    ContentKR = "이 휘페르보레아 제국에서는 양심을 가져 봐야 남도, 자기 자신도 힘들어질 뿐이야... 너는 이런 일로 괴로워하지 않아도 돼서, 참 다행이야...",
+    ContentTC = "在這個海伯利亞帝國，良心只會拖累自己，也拖累別人……太好了，你不會遇到這種煩惱……",
+    GUID = "1E3EE062"
+  },
+  ["1E3EE08C"] = {
+    Content = "忘了我说过的话……这样你才能好好活下去……",
+    ContentEN = "Forget all those things I taught you. It's the only way you'll survive in a place like this...",
+    ContentFR = "Oublie tout ce que je t’ai dit... C’est comme ça que tu pourras continuer à vivre...",
+    ContentJP = "私の言葉は忘れて……そうすれば、あなたは強く生きていける……",
+    ContentKR = "내가 했던 말들은 다 잊어야 해... 그래야 네가 잘 살아갈 수 있을 테니까...",
+    ContentTC = "忘了我說過的話……這樣你才能好好活下去……",
+    GUID = "1E3EE08C"
+  },
+  ["1E3EEAB8"] = {
+    Content = "（啧，怎么又想起那时候的事了……）",
+    ContentEN = "(Tch. Why am I thinking about that now...?)",
+    ContentFR = "<I>Tss... Pourquoi est-ce que je repense encore à tout ça...</>",
+    ContentJP = "（ちっ。どうして、今さらあのときのことを……）",
+    ContentKR = "(쳇, 왜 또 그때 일이 떠오르고 난리야...)",
+    ContentTC = "（嘖，怎麼又想起那時候的事了……）",
+    GUID = "1E3EEAB8"
+  },
+  ["1E3EEAE2"] = {
+    Content = "（让我看看……还差三十五分钟，时候不早了，赶紧前往郊外吧。）",
+    ContentEN = "(Thirty-five minutes to go... Better get to the outskirts.)",
+    ContentFR = "<I>Voyons voir... Plus que trente-cinq minutes. Il commence à se faire tard, mieux vaut rejoindre les environs de la ville au plus vite.</>",
+    ContentJP = "（ええと……あと35分。もう時間がない。急いで郊外へ行かないと）",
+    ContentKR = "(어디 보자... 35분 남았네. 시간도 별로 없으니까, 얼른 교외로 가야겠어.)",
+    ContentTC = "（讓我看看……還差三十五分鐘，時候不早了，趕緊前往郊外吧。）",
+    GUID = "1E3EEAE2"
+  },
+  ["1E3EFB20"] = {
+    Content = "哈，被我猜中了。",
+    ContentEN = "Hah. Knew it.",
+    ContentFR = "Ha ! J’avais vu juste.",
+    ContentJP = "はっ。やはり、俺の読みどおりだ。",
+    ContentKR = "하, 내 예상이 정확했네.",
+    ContentTC = "哈，被我猜中了。",
+    GUID = "1E3EFB20"
+  },
+  ["1E3EFB4A"] = {
+    Content = "……",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "...",
+    ContentKR = "......",
+    ContentTC = "……",
+    GUID = "1E3EFB4A"
+  },
+  ["1E3EFB74"] = {
+    Content = "十七分钟后，今日从冰湖城前往迪斯玛尼亚的最后一班快车即将发车。驶出百花车站后，列车将在这附近的道岔前稍作停留，接着驶向帝国南境。",
+    ContentEN = "Seventeen minutes from now, the last express from Icelake to Dismania leaves Bloomfield Station. It'll stop briefly at the switch near here before heading south.",
+    ContentFR = "Dans dix-sept minutes, le dernier express de la journée pour Dismania quittera Givrelac. Après avoir quitté la Gare des Cent-Fleurs, il fera une courte halte près de l’aiguillage, juste à côté d’ici, avant de poursuivre vers le sud de l’Empire.",
+    ContentJP = "あと17分で、アイスレイク城発ディスマニア行き、本日最後の急行列車が発車する。フラワー駅を出たあと、この近くの分岐器で一度停車し、それから帝国南部へ向かう。",
+    ContentKR = "17분 뒤면 아이스레이크 시티에서 디즈마니아로 향하는 오늘 마지막 급행열차가 출발해. 블룸필드역을 빠져나온 열차는 이 근처 분기기 앞에서 잠깐 멈췄다가 제국 남부로 내려가게 돼 있거든.",
+    ContentTC = "十七分鐘後，今日從冰湖城前往迪斯馬尼亞的最後一班快車即將發車。駛出百花車站後，列車將在這附近的道岔前稍作停留，接著駛向帝國南境。",
+    GUID = "1E3EFB74"
+  },
+  ["1E3EFB9E"] = {
+    Content = "至于你为什么出现在这里呢……让我猜猜，你该不会是想趁这个机会偷偷溜上车，去会一会我们有过一面之缘的那位官员吧？",
+    ContentEN = "And here you are. Right on cue. Let me guess. You're planning to slip aboard and pay that thieving official a visit, aren't you?",
+    ContentFR = "Quant à savoir ce que tu fais ici... laisse-moi deviner. Tu comptes profiter de l’occasion pour monter discrètement à bord et aller rendre une petite visite à ce fonctionnaire qu’on a déjà croisé, pas vrai ?",
+    ContentJP = "なぜお前がここにいるか……当ててやろう。この隙に列車へ忍び込み、一度顔を合わせたあの役人に会いに行くつもりだな？",
+    ContentKR = "그런데 네가 왜 여기 나타났을까... 어디 맞혀볼까? 설마 이 틈을 타 몰래 열차에 기어올라, 전에 안면 튼 그 관료 나으리라도 만나려는 건 아니겠지?",
+    ContentTC = "至於你為什麼出現在這裡呢……讓我猜猜，你該不會是想趁這個機會偷偷溜上車，去會一會我們有過一面之緣的那位官員吧？",
+    GUID = "1E3EFB9E"
+  },
+  ["1E3EFBC8"] = {
+    Content = "哈洛吉，我好像说过，我要处理的是我的私事吧？",
+    ContentEN = "Halogi. I told you I had something personal to take care of.",
+    ContentFR = "Halogi, il me semble t’avoir dit que j’avais une affaire personnelle à régler.",
+    ContentJP = "ハロギ。私が片づけるのは、私用だと言ったはずよ。",
+    ContentKR = "하로기, 이건 개인적인 일이라고 내가 말해 주지 않았었나?",
+    ContentTC = "哈洛吉，我好像說過，我要處理的是我的私事吧？",
+    GUID = "1E3EFBC8"
+  },
+  ["1E3EFBF2"] = {
+    Content = "以防你听不懂，我再解释一遍，“私事”这个词的意思就是与你无关。",
+    ContentEN = "\"Personal\" means none of your business. That's all you need to know.",
+    ContentFR = "Et au cas où tu ne comprendrais pas, je vais te l’expliquer : « personnelle », ça veut dire que ça ne te regarde pas.",
+    ContentJP = "分からなかったようだから、もう一度説明してあげる。「私用」とは、あなたには関係ない用事という意味よ。",
+    ContentKR = "못 알아들었을까 봐 다시 설명해 줄게. '개인적'이라는 건, 너하고는 아무 상관도 없다는 뜻이야.",
+    ContentTC = "以防你聽不懂，我再解釋一遍，「私事」這個詞的意思就是與你無關。",
+    GUID = "1E3EFBF2"
+  },
+  ["1E3EFC1C"] = {
+    Content = "呵，私事……",
+    ContentEN = "Hah. \"Personal\".",
+    ContentFR = "Ha... Une affaire personnelle...",
+    ContentJP = "ふん、私用か……",
+    ContentKR = "어이구, 개인적인 일이라...",
+    ContentTC = "呵，私事……",
+    GUID = "1E3EFC1C"
+  },
+  ["1E3EFC46"] = {
+    Content = "同盟让我们劫一辆火车烧天之树，结果你猜怎么着？百花车站驶出的火车提前出事了！高贵的索拉贵族的尸体被发现在沿途的轨道上！",
+    ContentEN = "Our orders are to hijack a train and burn the Heaventree. And you want to start trouble on a train out of Bloomfield before we've even made our move? Say some high-and-mighty Solarian official turns up dead by the tracks. What do you think happens next?",
+    ContentFR = "Les Déchus nous ordonnent de détourner un train pour incendier l’Arbre Céleste, et devine ce qui se passe ? Un train parti de la Gare des Cent-Fleurs a un accident avant même qu’on passe à l’action ! On retrouve le cadavre d’un noble Sola sur les rails !",
+    ContentJP = "同盟は列車を奪い、天上樹を焼けと命じた。だが、もしフラワー駅を出た列車が、その前に事故を起こしたらどうなる？高貴なソラ貴族の遺体が、線路沿いで見つかるんだぞ！",
+    ContentKR = "우리 역할은 열차를 장악해서 천국의 나무를 불태우는 거야. 그런데 네가 이래 버리면 어떻게 될까? 블룸필드역에서 출발한 열차에 예정보다 일찍 사고가 생기고, 선로에 고귀하신 솔라 귀족 시체가 나뒹굴게 되겠지!",
+    ContentTC = "同盟讓我們劫一輛火車燒天之樹，結果你猜怎麼著？百花車站駛出的火車提前出事了！高貴的索拉貴族的屍體被發現在沿途的軌道上！",
+    GUID = "1E3EFC46"
+  },
+  ["1E3EFC70"] = {
+    Content = "那位阴险的站长……他叫什么来着，对，艾森巴恩，蛇一样的名字，他如临大敌，火车站的安保层层增加，水滴不漏，我们的计划只好告吹！",
+    ContentEN = "That slippery stationmaster... what was his name again? Eisenbahn. Right. Even his name has a hiss to it. He'd lock the whole station down. More patrols, tighter inspections, every entrance watched. And there goes our whole damn plan.",
+    ContentFR = "Et ce sournois de chef de gare... comment il s’appelle déjà ? Ah oui, Eisenbahn. Même son nom sonne comme celui d’un serpent. Il se met en état d’alerte, renforce la sécurité partout dans la gare jusqu’à ne plus laisser passer une mouche... et tout notre plan tombe à l’eau !",
+    ContentJP = "あの陰険な駅長……何という名だったか。そう、アイゼンバーンだ。蛇のような名の男め。奴は厳戒態勢を敷き、駅の警備は蟻一匹通さないほどになる。そうなれば、俺たちの計画は中止だ！",
+    ContentKR = "그 음흉한 역장 녀석... 이름이 뭐였더라? 엄청 길었는데? 그래, 아이젠반. 녀석이 죽기 살기로 기차역 경비를 강화하겠지. 그러면 우리 계획은 끝장이라고!",
+    ContentTC = "那位陰險的站長……他叫什麼來著，對，艾森巴恩，蛇一樣的名字，他如臨大敵，火車站的安保層層增加，水滴不漏，我們的計劃只好告吹！",
+    GUID = "1E3EFC70"
+  },
+  ["1E3EFC9A"] = {
+    Content = "你想看到事情这样发生吗？嗯？回答我！",
+    ContentEN = "Is that what you want? Hm? Answer me!",
+    ContentFR = "C’est ça que tu veux ? Hein ? Réponds-moi !",
+    ContentJP = "そんな結果を望むのか？ええ？答えろ！",
+    ContentKR = "일이 그렇게 꼬여 버리면 좋겠어? 응? 대답해!",
+    ContentTC = "你想看到事情這樣發生嗎？嗯？回答我！",
+    GUID = "1E3EFC9A"
+  },
+  ["1E3EFCC4"] = {
+    Content = "我会把痕迹做干净的，用不着你操心。",
+    ContentEN = "I'll make sure it doesn't interfere with the operation. Leave it at that.",
+    ContentFR = "Je ne laisserai aucune trace. Pas besoin de t’en mêler.",
+    ContentJP = "痕跡は残さないわ。あなたが心配することじゃない。",
+    ContentKR = "뒤처리는 깔끔하게 해 둘 거니까, 넌 신경 쓸 필요 없어.",
+    ContentTC = "我會把痕跡做乾淨的，用不著你操心。",
+    GUID = "1E3EFCC4"
+  },
+  ["1E3EFCEE"] = {
+    Content = "没这么简单，别想着这么轻易就能打发我。",
+    ContentEN = "No. You don't get to brush me off.",
+    ContentFR = "Ça ne suffira pas. Tu ne vas pas te débarrasser de moi aussi facilement.",
+    ContentJP = "そう簡単にはいかない。そんな言葉で、俺を追い払えると思うな。",
+    ContentKR = "말이야 쉽지. 그런다고 내가 순순히 물러설 거라고 생각하지 마.",
+    ContentTC = "沒這麼簡單，別想著這麼輕易就能打發我。",
+    GUID = "1E3EFCEE"
+  },
+  ["1E3EFD18"] = {
+    Content = "这一路上，你一直奚落我、挤兑我，叫我非常不爽……更重要的是，你那突然大发的善心让我感到恶心！我不能容许你用这种毫无来由的理由搞砸我们的行动。",
+    ContentEN = "You've spent this whole job needling me, and I've put up with it. But this sudden attack of conscience? That I can't stomach. I'm not letting you wreck the operation just because you've suddenly found one.",
+    ContentFR = "Depuis le début, tu passes ton temps à te foutre de moi et à me provoquer, et ça me tape sérieusement sur les nerfs... Mais surtout, cette soudaine poussée de bonté me donne envie de vomir ! Je ne te laisserai pas compromettre notre opération pour une raison aussi absurde.",
+    ContentJP = "ここまでずっと、お前は俺を小馬鹿にして、嫌味ばかり浴びせてきた。心底、気に入らない……だが何より、その唐突な善意が反吐が出るほど不愉快だ！そんなわけの分からない理由で、任務を台なしにさせるものか。",
+    ContentKR = "같이 행동하는 동안 계속 사람 속을 긁어 놓길래 아주 기분 더러웠는데... 더 역거운 건 네 그 알량한 양심이야! 그딴 말도 안 되는 이유로 우리 작전을 말아먹는 꼴은 절대 못 봐줘.",
+    ContentTC = "這一路上，你一直奚落我、擠兌我，叫我非常不爽……更重要的是，你那突然大發的善心讓我感到噁心！我不能容許你用這種毫無來由的理由搞砸我們的行動。",
+    GUID = "1E3EFD18"
+  },
+  ["1E3EFD42"] = {
+    Content = "我不过是突然手痒，想去教训一两个猪猡一样的官员，好像还谈不上什么大发善心吧？",
+    ContentEN = "I just felt like making a couple of Imperial pigs squeal. Since when does that count as having a conscience?",
+    ContentFR = "J’avais juste les mains qui me démangeaient, alors j’ai eu envie d’aller corriger un ou deux porcs de fonctionnaires. J’appellerais pas vraiment ça une « poussée de bonté ».",
+    ContentJP = "ただ急に腕がうずいて、豚みたいな役人を1人か2人、懲らしめたくなっただけよ。善意と呼ぶほどのものではないでしょう？",
+    ContentKR = "난 그저 손이 근질거려서 돼지 같은 관료 놈 한둘 손봐주려는 것뿐인데, 그게 선심씩이나 들먹일 일이야?",
+    ContentTC = "我不過是突然手癢，想去教訓一兩個豬玀一樣的官員，好像還談不上什麼大發善心吧？",
+    GUID = "1E3EFD42"
+  },
+  ["1E3EFD6C"] = {
+    Content = "还在假惺惺地掩饰……我搞到过你的档案。",
+    ContentEN = "Still pretending? Fine. I did some digging into your background.",
+    ContentFR = "Continue de faire semblant... J’ai réussi à mettre la main sur ton dossier.",
+    ContentJP = "まだ白々しく隠すつもりか……お前の記録を手に入れた。",
+    ContentKR = "내가 네 신상 기록을 구해서 읽어 봤는데... 끝까지 시치미 떼기는.",
+    ContentTC = "還在假惺惺地掩飾……我搞到過你的檔案。",
+    GUID = "1E3EFD6C"
+  },
+  ["1E3EFD96"] = {
+    Content = "什么所谓的双亲健在、叛逆离家出走中产大小姐，那些都是你随口扯的谎。",
+    ContentEN = "Parents alive. Comfortable middle-class family. Nice young lady who ran away from home to play at being a rebel. That's the story in there.",
+    ContentFR = "Tes prétendus parents encore en vie, cette histoire de petite bourgeoise rebelle qui aurait fugué... Tout ça, c’était des conneries que t’avais inventées.",
+    ContentJP = "両親は健在、中流家庭の反抗的な令嬢で、家出中――全部、口から出まかせだった。",
+    ContentKR = "부모 둘 다 멀쩡히 살아있고, 반항심에 가출한 중산층 아가씨라는 거, 죄다 거짓말이잖아.",
+    ContentTC = "什麼所謂的雙親健在、叛逆離家出走中產大小姐，那些都是你隨口扯的謊。",
+    GUID = "1E3EFD96"
+  },
+  ["1E3EFDC0"] = {
+    Content = "虽然不知道同盟上层为什么愿意帮你掩饰，但你当初的笔录里就没有一个字是真的。",
+    ContentEN = "I don't know why the higher-ups signed off on it, because not a word of it is true.",
+    ContentFR = "J’ignore pourquoi les dirigeants des Déchus ont accepté de couvrir ton histoire, mais dans ta déposition de l’époque, il n’y avait pas un seul mot de vrai.",
+    ContentJP = "なぜ同盟の上層部がお前の素性を隠すのかは知らない。だが最初の供述には、本当のことなど一文字もなかった。",
+    ContentKR = "윗분들이 뭐 때문에 네 뒤를 봐줬는지는 몰라도, 네 기록에서 사실이라곤 단 하나도 없었어.",
+    ContentTC = "雖然不知道同盟上層為什麼願意幫你掩飾，但你當初的筆錄裡就沒有一個字是真的。",
+    GUID = "1E3EFDC0"
+  },
+  ["1E3EFDEA"] = {
+    Content = "你和我们一样，都是街头摸爬滚打出来的小畜生，满口谎言，无恶不作，成天和下水道里的疯老鼠打交道，连自己的亲妈都没见过。",
+    ContentEN = "You grew up in the gutter, same as the rest of us. Lying, stealing, scamming people, taking whatever dirty jobs came your way, dealing with every lunatic you came across in back alleys and dark corners. You never even knew your own mother.",
+    ContentFR = "T’es comme nous. Une petite ordure qui a grandi dans la rue, à mentir comme elle respire, prête à toutes les saloperies, entourée jour après jour de rats fous sortis des égouts... T’as même jamais vu le visage de ta propre mère.",
+    ContentJP = "お前も俺たちと同じ、路地裏を這い回って育った悪ガキだ。嘘ばかりつき、悪事に手を染め、下水道の狂ったネズミを相手に暮らし、実の母親の顔すら知らない。",
+    ContentKR = "너도 우리처럼 뒷골목에서 구르던 짐승 새끼잖아. 입만 열면 거짓말에, 나쁜 짓이란 나쁜 짓은 다 하고, 친엄마 얼굴도 모르고 시궁창 쥐새끼들하고 부대끼고 살았으면서.",
+    ContentTC = "你和我們一樣，都是街頭摸爬滾打出來的小畜生，滿口謊言，無惡不作，成天和下水道裡的瘋老鼠打交道，連自己的親媽都沒見過。",
+    GUID = "1E3EFDEA"
+  },
+  ["1E3EFE14"] = {
+    Content = "你找了点门路混到了一个桂冠卡戎的假头衔，进了工程炼金院，然后，遇到了你生命中的贵人——那个叫克拉拉的工程师，是不是？",
+    ContentEN = "Then you pulled a few strings, got yourself a bogus Laurelled Charon title, and made it into the Aeolipile. And that's where you met Clara. The woman who took a gutter rat like you seriously and gave you a way out. Isn't that right?",
+    ContentFR = "T’as trouvé quelques combines pour te faire passer pour une Charon Couronnée et entrer aux Éolipyliens. Et là, t’as rencontré la personne qui allait changer ta vie : cette ingénieure appelée Clara. Pas vrai ?",
+    ContentJP = "つてを使って桂冠カロン族の偽の肩書きを手に入れ、工学錬金院へ潜り込んだ。そして人生の恩人――クララという技師に出会った。違うか？",
+    ContentKR = "그러다 뭐 어떻게 줄이 닿았는지 계관카론 행세를 공학원에 들어가서, 네 삶의 은인이라고 할 수 있는... 클라라라는 기술자를 만났지, 안 그래?",
+    ContentTC = "你找了點門路混到了一個桂冠卡戎的假頭銜，進了工程院，然後，遇到了你生命中的貴人——那個叫克拉拉的工程師，是不是？",
+    GUID = "1E3EFE14"
+  },
+  ["1E3EFE3E"] = {
+    Content = "结果，她受了些小打击，吞药自杀了。你生命中的光消失了。你疯了，所以你要报复龙莎要塞那位刚刚高升的工程院长，报复全世界！",
+    ContentEN = "Then things went wrong. She took a bottle of pills and died. And with her, the light in your life was gone. You lost it. So you went after the newly promoted dean of the Aeolipile — the bastard from Lonza Fortress. But one man wasn't enough. Then it was the Empire. Then the whole damn world.",
+    ContentFR = "Puis elle a pris un petit coup dur et s’est suicidée en avalant des médicaments. La lumière de ta vie s’est éteinte. T’as perdu la tête, alors t’as voulu te venger du directeur des Éolipyliens de la Forteresse de Lonza, qui venait juste d’être promu... et te venger du monde entier !",
+    ContentJP = "その女は、少し挫折したくらいで薬を飲んで自ら命を絶った。お前の人生を照らす光は消えた。お前は壊れた。だから、ロンザ要塞で昇進したばかりの錬金院長へ復讐し、世界中へ仕返ししようとしている！",
+    ContentKR = "그런데 그 여자가 고작 충격 몇 번 받았다고 약을 먹고 죽어버린 거야. 네 인생의 빛이 꺼져버린 거지. 넌 미쳐버렸고, 그래서 출세해서 론샤 요새로 간 공학원 원장 놈과 온 세상에 복수하려는 거고!",
+    ContentTC = "結果，她受了些小打擊，吞藥自殺了。你生命中的光消失了。你瘋了，所以你要報復龍莎要塞那位剛剛高升的工程院長，報復全世界！",
+    GUID = "1E3EFE3E"
+  },
+  ["1E3EFE68"] = {
+    Content = "现在，多巧呀，又出现了一个懦弱、老实的工程师，唤起了你的雏鸟情结，你那令人作呕的畸形迷恋。",
+    ContentEN = "And now, what a coincidence. Along comes another painfully honest engineer who can't seem to look after himself. And there you go again. One glimpse of Clara in someone else, and suddenly you have to step in and save him.",
+    ContentFR = "Et maintenant, quelle coïncidence ! Un autre ingénieur faible et honnête apparaît devant toi et réveille ton petit complexe d’oisillon, cette obsession tordue et écœurante.",
+    ContentJP = "そこへ都合よく、気弱で真面目な技師が現れた。またひな鳥気分がぶり返し、あの気色の悪い執着が疼き出した。",
+    ContentKR = "그런데 어떻게 또 네가 오리 새끼마냥 따르던 그 여자처럼 나약하고 고지식한 기술자가 나타나서 네 그 뒤틀린 미련을 자극한 거야.",
+    ContentTC = "現在，多巧呀，又出現了一個懦弱、老實的工程師，喚起了你的雛鳥情結，你那令人作嘔的畸形迷戀。",
+    GUID = "1E3EFE68"
+  },
+  ["1E3EFE92"] = {
+    Content = "所以你忍不住又开始行善，为了抓住那个人的影子。这就是今天这一切的解释，严丝合缝，对吧？我早就看穿了！",
+    ContentEN = "You just can't help yourself, can you? Playing the saviour, chasing after whatever scraps of Clara you think you can still find. That's what all this was about. See? It all adds up. I had you figured out all along!",
+    ContentFR = "Alors t’as pas pu t’empêcher de recommencer à jouer les bonnes âmes, juste pour retrouver en lui l’ombre de cette femme. Voilà l’explication de tout ce qui s’est passé aujourd’hui. Tout colle parfaitement, pas vrai ?! Je t’ai percée à jour depuis longtemps !",
+    ContentJP = "だから、あの女の面影をつなぎ止めるため、また善人ぶらずにはいられなかった。今日の出来事は、すべてこれで説明がつく。完璧だろう？俺には最初からお見通しだった！",
+    ContentKR = "그래서 그 여자 그림자라도 잡아 보겠다고 착한 짓을 해 보려는 거고. 이러면 왜 오늘 같은 일이 생겼는지 딱 들어맞지, 안 그래? 난 진작 이럴 줄 알았어!",
+    ContentTC = "所以你忍不住又開始行善，為了抓住那個人的影子。這就是今天這一切的解釋，嚴絲合縫，對吧？我早就看穿了！",
+    GUID = "1E3EFE92"
+  },
+  ["1E3EFEBC"] = {
+    Content = "哈哈……哈哈哈哈哈……这是我今天听到的最好笑的笑话！！",
+    ContentEN = "Haha... Hahahahaha! Oh, that's rich. Best joke I've heard all day.",
+    ContentFR = "Haha... Hahahaha... C’est la meilleure blague que j’ai entendue de toute la journée !",
+    ContentJP = "あは……あははははは……今日一番の傑作だわ！！",
+    ContentKR = "하하... 하하하하하... 내가 오늘 들은 농담 중에 제일 웃긴 얘기였어!",
+    ContentTC = "哈哈……哈哈哈哈哈……這是我今天聽到的最好笑的笑話！！",
+    GUID = "1E3EFEBC"
+  },
+  ["1E3EFEE6"] = {
+    Content = "你笑什么？！",
+    ContentEN = "What the hell's so funny!?",
+    ContentFR = "Qu’est-ce qui te fait rire ?!",
+    ContentJP = "何がおかしい！？",
+    ContentKR = "뭐가 웃기단 거야?!",
+    ContentTC = "你笑什麼？！",
+    GUID = "1E3EFEE6"
+  },
+  ["1E3EFF10"] = {
+    Content = "别搞笑了，那个叫克拉拉的工程师？我从第一眼见到她开始就知道她一脸死相，她成天念叨的那些空话没一句能成真的。",
+    ContentEN = "Clara? Please. I knew from day one that woman was a hopeless fool. All those pretty little ideals she kept droning on about? Not one of them had a chance in hell.",
+    ContentFR = "Arrête un peu. Cette ingénieure appelée Clara ? Dès le premier regard, j’ai su qu’elle avait la mort écrite sur le visage. Aucune des belles paroles qu’elle répétait à longueur de journée n’avait la moindre chance de devenir réalité.",
+    ContentJP = "笑わせないで。クララとかいう技師？初めて会ったときから、死相が出ていたわ。毎日唱えていた空っぽの理想なんて、ひとつも実現するはずがなかった。",
+    ContentKR = "장난하지 마. 클라라라는 기술자? 처음 봤을 때부터 오래는 못 살겠구나 했으니까. 맨날 입에 달고 살던 말들도 죄다 이루어질 일 없는 헛소리들이었어.",
+    ContentTC = "別搞笑了，那個叫克拉拉的工程師？我從第一眼見到她開始就知道她一臉死相，她成天念叨的那些空話沒一句能成真的。",
+    GUID = "1E3EFF10"
+  },
+  ["1E3EFF3A"] = {
+    Content = "我记挂她？你还不如编排我对宰相家的狗产生了多余的感情，可能信的人还更多些。",
+    ContentEN = "You think Clara meant something to me? Don't make me laugh. You'd have better luck convincing people I'd taken a fancy to the Chief Minister's dog.",
+    ContentFR = "Moi, penser encore à elle ? Tu pourrais tout aussi bien raconter que j’ai développé des sentiments pour le chien du chancelier, il y aurait probablement davantage de gens pour te croire.",
+    ContentJP = "私が、あの女を気にかけている？宰相の飼い犬に情が移ったとでも言うほうが、まだ信じる人は多いでしょうね。",
+    ContentKR = "내가 그 여자한테 미련이 남았다고? 차라리 남의 집 개한테 정 붙였단 소리를 하는 게 더 신빙성 있을걸.",
+    ContentTC = "我記掛她？你還不如編排我對宰相家的狗產生了多餘的感情，可能信的人還更多些。",
+    GUID = "1E3EFF3A"
+  },
+  ["1E3EFF64"] = {
+    Content = "别搞错了，我只不过是想杀人而已。",
+    ContentEN = "So don't go getting sentimental on my behalf. I'm just in the mood to kill someone.",
+    ContentFR = "Ne te fais pas d’idées. J’ai simplement envie de tuer quelqu’un.",
+    ContentJP = "勘違いしないで。私はただ、人を殺したいだけよ。",
+    ContentKR = "착각하지 마. 난 그냥 사람을 죽이고 싶은 거야.",
+    ContentTC = "別搞錯了，我只不過是想殺人而已。",
+    GUID = "1E3EFF64"
+  },
+  ["1E3EFF8E"] = {
+    Content = "而你，可别忘了，现在的你只是个“渡鸦”。你凭什么对上司的行动指手画脚？",
+    ContentEN = "And remember your place. You're only a Raven. Since when does a Raven get to tell a Messenger what she can and can't do?",
+    ContentFR = "Et toi, n’oublie pas qu’en ce moment, tu n’es qu’un « Corvin ». Depuis quand tu te permets de dicter sa conduite à ta supérieure ?",
+    ContentJP = "それに、忘れたの？今のあなたは、ただの「レイブン」。上官の行動に口を挟む権利があると思って？",
+    ContentKR = "그리고, 넌 고작 '레이븐'이라는 걸 잊지 말아야지. 네가 무슨 자격으로 상관이 하는 일에 참견이야?",
+    ContentTC = "而你，可別忘了，現在的你只是個「渡鴉」。你憑什麼對上司的行動指手畫腳？",
+    GUID = "1E3EFF8E"
+  },
+  ["1E3EFFB8"] = {
+    Content = "呵，光用头衔压人可不够，同盟向来以实力为尊，你挥刀的速度最好还能配得上你“信使”的身份。",
+    ContentEN = "Hah. Don't hide behind your rank. The Forsakens respect strength, not titles. Still think you deserve to call yourself a Messenger?",
+    ContentFR = "Ha ! Me balancer ton titre à la figure ne suffira pas. Chez les Déchus, c’est la force qui fait loi. Alors j’espère que ta lame est encore assez rapide pour mériter ton titre de « Messager ».",
+    ContentJP = "ふん。肩書きで押さえつけるだけでは足りないぞ。同盟は実力がすべてだ。その剣さばきが、「伝令」の名にふさわしいか見せてもらおう。",
+    ContentKR = "하하, 고작 지위로 찍어 누를 생각하지 마. 동맹은 원래 실력 우선이야. 네가 '연락책' 수준에 맞는 칼솜씨를 가지고 있길 바라지.",
+    ContentTC = "呵，光用頭銜壓人可不夠，同盟向來以實力為尊，你揮刀的速度最好還能配得上你「信使」的身份。",
+    GUID = "1E3EFFB8"
+  },
+  ["1E3EFFE2"] = {
+    Content = "证明给我看！证明你的良心没使你变得软弱！",
+    ContentEN = "Then prove it. Prove this new little conscience of yours hasn't made you soft!",
+    ContentFR = "Prouve-le-moi ! Prouve-moi que ta conscience ne t’a pas rendue faible !",
+    ContentJP = "証明してみろ！良心なんかに、お前を弱くさせてはいないとな！",
+    ContentKR = "네가 그 양심 때문에 약해지지 않았다는 걸 어디 증명해 보라고!",
+    ContentTC = "證明給我看！證明你的良心沒使你變得軟弱！",
+    GUID = "1E3EFFE2"
+  },
+  ["1E3F000C"] = {
+    Content = "唉，看来不教训你一顿，你是不会乖乖老实下来。那人家也只好满足你的心愿了。",
+    ContentEN = "Ugh. You really won't behave until I've taught you a lesson, will you? Fine. If you're that desperate for a demonstration, I'd hate to disappoint you.",
+    ContentFR = "<I>Pff...</> On dirait que tant que je t’aurai pas donné une bonne leçon, tu ne sauras pas te tenir tranquille. Alors je vais devoir exaucer ton souhait.",
+    ContentJP = "はあ。どうやら一度お仕置きしないと、おとなしくしてくれないようね。仕方ないから、望みを叶えてあげる。",
+    ContentKR = "하아, 너는 좀 혼나야 고분고분해지겠구나. 그 소원, 기꺼이 들어줄게.",
+    ContentTC = "唉，看來不教訓你一頓，你是不會乖乖老實下來。那人家也只好滿足你的心願了。",
+    GUID = "1E3F000C"
+  },
+  ["1E3F0B88"] = {
+    Content = "怎么样，心服口服了吗？",
+    ContentEN = "Well? Had enough?",
+    ContentFR = "Alors ? Tu t’avoues vaincu, maintenant ?",
+    ContentJP = "どう？これで心から負けを認めた？",
+    ContentKR = "어때, 이제 군소리 없이 인정하겠어?",
+    ContentTC = "怎麼樣，心服口服了嗎？",
+    GUID = "1E3F0B88"
+  },
+  ["1E3F0BB2"] = {
+    Content = "哼……败在你这些下三滥的招数里，意味不了什么。别以为这样你就能骑在我头上了。",
+    ContentEN = "Hmph. You only won because you fought dirty. Don't think that means you get to boss me around from now on.",
+    ContentFR = "Hmpf... Perdre contre tes coups bas ne prouve rien. Va pas croire que ça t’autorise à me marcher dessus.",
+    ContentJP = "ふん……卑怯な手に負けたところで、何の証明にもならない。これで俺の上に立ったつもりになるなよ。",
+    ContentKR = "쳇... 비열한 수법으로 이긴 주제에 무슨. 이걸로 날 쥐고 흔들 수 있을 거란 생각은 안 하는 게 좋을 거야.",
+    ContentTC = "哼……敗在你這些下三濫的招數裡，意味不了什麼。別以為這樣你就能騎在我頭上了。",
+    GUID = "1E3F0BB2"
+  },
+  ["1E3F0BDC"] = {
+    Content = "不过，看到你依然这么心狠手辣，我就放心了。",
+    ContentEN = "Still... you're every bit as vicious as ever. Good. That's all I wanted to know.",
+    ContentFR = "Mais bon... Maintenant que je vois que t’es toujours aussi impitoyable, je suis rassuré.",
+    ContentJP = "だが、お前が相変わらず冷酷で安心した。",
+    ContentKR = "그래도, 여전히 독하고 가차 없는 걸 보니까 안심이 좀 되긴 하네.",
+    ContentTC = "不過，看到你依然這麼心狠手辣，我就放心了。",
+    GUID = "1E3F0BDC"
+  },
+  ["1E3F0C06"] = {
+    Content = "早和你说过了，我只是想杀人，是你不愿意相信而已，自顾自沉浸在自己编织出的那套恶心理论里。",
+    ContentEN = "I told you. I just felt like killing someone. You're the one who wouldn't listen, too busy getting carried away with that twisted little theory of yours.",
+    ContentFR = "Je te l’avais dit depuis le début : j’ai juste envie de tuer quelqu’un. C’est toi qui refusais de me croire et qui t’es perdu tout seul dans cette théorie dégoûtante que tu t’étais inventée.",
+    ContentJP = "最初から、人を殺したいだけだと言ったでしょう。信じなかったのはあなたよ。自分で作った気味の悪い筋書きに、勝手に酔っていただけ。",
+    ContentKR = "아까부터 말했었잖아. 난 그냥 사람을 죽이고 싶은 거라니까. 네 쪽에서 믿기 싫으니까 멋대로 역겨운 망상에 빠져든 거라고.",
+    ContentTC = "早和你說過了，我只是想殺人，是你不願意相信而已，自顧自沉浸在自己編織出的那套噁心理論裡。",
+    GUID = "1E3F0C06"
+  },
+  ["1E3F0C30"] = {
+    Content = "既然你已经是我的手下败将，现在没理由再阻止我了吧。",
+    ContentEN = "Anyway, I won. So I take it you're done standing in my way?",
+    ContentFR = "Maintenant que je t’ai battu, t’as plus aucune raison de m’arrêter, pas vrai ?",
+    ContentJP = "私に負けた以上、もう邪魔をする理由はないでしょう？",
+    ContentKR = "나한테 졌으니까, 이젠 날 가로막을 명분도 없겠지.",
+    ContentTC = "既然你已經是我的手下敗將，現在沒理由再阻止我了吧。",
+    GUID = "1E3F0C30"
+  },
+  ["1E3F0C5A"] = {
+    Content = "呵，你要做掉那个官员是吧？赶紧动手，早去早回。",
+    ContentEN = "Hah. You want that bastard dead? Fine. Go on, then. Have your fun.",
+    ContentFR = "Ha. Tu veux te débarrasser de ce fonctionnaire, c’est ça ? Alors vas-y. Plus vite tu pars, plus vite tu reviens.",
+    ContentJP = "ふん。あの役人を始末するんだろう？さっさと行ってこい。",
+    ContentKR = "흥, 그 관료 놈 목을 따시겠다? 얼른 해치우고 잽싸게 돌아오기나 해.",
+    ContentTC = "呵，你要做掉那個官員是吧？趕緊動手，早去早回。",
+    GUID = "1E3F0C5A"
+  },
+  ["1E3F0C84"] = {
+    Content = "要是赶不回来吃今天的晚饭，我会狠狠嘲笑你的。",
+    ContentEN = "Just don't take all night. If you're late for dinner, I'm not saving you a seat.",
+    ContentFR = "Et si t’es pas revenue à temps pour le dîner, je vais bien me foutre de toi.",
+    ContentJP = "今日の夕食までに戻れなかったら、存分に笑ってやる。",
+    ContentKR = "오늘 저녁 먹을 때까지 못 돌아오면, 아주 제대로 비웃어 주겠어.",
+    ContentTC = "要是趕不回來吃今天的晚飯，我會狠狠嘲笑你的。",
+    GUID = "1E3F0C84"
+  },
+  ["1E3F0CAE"] = {
+    Content = "痕迹做干净点。哦对了，还有最重要的——一定要让那个肥猪死得痛苦些，让他惨死前响彻天际的哀嚎给我们的行动助助兴。",
+    ContentEN = "And don't leave a mess behind. Oh — and make that fat pig suffer. Let him scream his lungs out before he dies. Might make a nice soundtrack for the operation.",
+    ContentFR = "Efface bien toutes les traces. Ah, et surtout— fais souffrir ce gros porc autant que possible. Que ses hurlements avant de crever résonnent jusqu’au ciel et mettent un peu d’ambiance pour notre opération.",
+    ContentJP = "痕跡はきれいに消せ。それと、一番大事なことだ――あの豚には、たっぷり苦しんでもらえ。最期の悲鳴で、俺たちの任務を盛り上げてもらおうじゃないか。",
+    ContentKR = "뒤처리는 깔끔하게 해 두고. 참, 제일 중요한 걸 깜빡했네... 그 돼지 놈은 고통스럽게 죽여 줘. 우리 작전에 흥이나 실컷 돋게 끔찍한 비명을 지르도록 말이야.",
+    ContentTC = "痕跡做乾淨點。哦對了，還有最重要的——一定要讓那個肥豬死得痛苦些，讓他慘死前響徹天際的哀嚎給我們的行動助助興。",
+    GUID = "1E3F0CAE"
+  },
+  ["1E3F0CD8"] = {
+    Content = "当然，还用你说。",
+    ContentEN = "Of course. As if you needed to ask.",
+    ContentFR = "Évidemment. Pas besoin de me le dire.",
+    ContentJP = "もちろん。言われるまでもないわ。",
+    ContentKR = "두말하면 잔소리지.",
+    ContentTC = "當然，還用你說。",
+    GUID = "1E3F0CD8"
+  },
+  ["1E3F1BF0"] = {
+    Content = "（敲门声。）",
+    ContentEN = "(A knock sounds at the door.)",
+    ContentFR = "On frappe à la porte.",
+    ContentJP = "扉を叩く音。",
+    ContentKR = "(똑똑.)",
+    ContentTC = "（敲門聲。）",
+    GUID = "1E3F1BF0"
+  },
+  ["1E3F1C1A"] = {
+    Content = "——求求你了——求求——大人，发发善心吧——",
+    ContentEN = "Please... sir... have pity on me...",
+    ContentFR = "— Je vous en supplie— S’il vous plaît— Monsieur, ayez pitié de moi—",
+    ContentJP = "――お願いします――どうか――旦那様、お慈悲を――",
+    ContentKR = "제발... 제발요... 자비를 베풀어 주세요...",
+    ContentTC = "——求求你了——求求——大人，發發善心吧——",
+    GUID = "1E3F1C1A"
+  },
+  ["1E3F1C44"] = {
+    Content = "外面什么声音这么聒噪？",
+    ContentEN = "What is that infernal racket out there?",
+    ContentFR = "Qu’est-ce que c’est encore que tout ce vacarme dehors ?",
+    ContentJP = "外がやけに騒がしいな。何の音だ？",
+    ContentKR = "대체 무슨 일로 이렇게 소란인 거야?",
+    ContentTC = "外面什麼聲音這麼聒噪？",
+    GUID = "1E3F1C44"
+  },
+  ["1E3F1C6E"] = {
+    Content = "原来帝国的贵族车厢竟然沦为菜市场了吗，这种事情为什么不提前通知我？",
+    ContentEN = "Since when did the first-class carriage turn into a marketplace? A little warning would have been appreciated.",
+    ContentFR = "Depuis quand les wagons réservés aux nobles de l’Empire sont devenus des marchés ? Pourquoi personne ne m’a prévenu ?",
+    ContentJP = "帝国の貴族車両は、いつから市場に成り下がった？なぜ、こんなことを事前に報告しなかった？",
+    ContentKR = "제국 귀족이 탑승하는 열차칸이 언제부터 시장통이 됐지? 이런 소란이 있으면 진작에 와서 알렸어야 하는 게 아닌가?",
+    ContentTC = "原來帝國的貴族車廂竟然淪為菜市場了嗎，這種事情為什麼不提前通知我？",
+    GUID = "1E3F1C6E"
+  },
+  ["1E3F1C98"] = {
+    Content = "抱歉，大人。这个少女的母亲去世了。她混上了这辆列车，想要卖身好给她的母亲买一口棺材，我们这就把她撵走。",
+    ContentEN = "My apologies, sir. The girl's mother has died. She slipped aboard hoping to sell herself for enough to pay for her mother's coffin. We'll have her removed at once.",
+    ContentFR = "Veuillez nous excuser, monsieur. La mère de cette jeune fille vient de mourir. Elle s’est glissée clandestinement à bord du train dans l’espoir de se vendre pour pouvoir acheter un cercueil à sa mère. Nous allions justement la chasser.",
+    ContentJP = "申し訳ございません、閣下。この娘は母親を亡くし、棺を買うため身を売ろうと列車へ忍び込んだそうです。ただちに追い出します。",
+    ContentKR = "죄송합니다. 자기 어머니가 세상을 떠났는데, 관을 살 돈을 마련할 수만 있다면 뭐든 하겠다고 소란을 피우더군요. 지금 바로 끌어내겠습니다.",
+    ContentTC = "抱歉，大人。這個少女的母親去世了。她混上了這輛列車，想要賣身好給她的母親買一口棺材，我們這就把她攆走。",
+    GUID = "1E3F1C98"
+  },
+  ["1E3F1CC2"] = {
+    Content = "这些卡戎平民真是越来越精明了，知道贵族车厢里有大人物，能把自己卖出个好价钱，于是忙不迭地凑上来，赶都赶不走……让您听到这些喧闹是我们的失职。",
+    ContentEN = "These Charon commoners grow bolder by the day. They know there are wealthy gentlemen in this carriage willing to pay handsomely for a pretty face, so they keep trying their luck. We can barely keep them away. Please forgive the disturbance, sir.",
+    ContentFR = "Ces civils Charons deviennent vraiment de plus en plus rusés. Ils savent qu’il y a des personnages importants dans les wagons des nobles et qu’ils pourront s’y vendre plus cher, alors ils se précipitent ici dès qu’ils en ont l’occasion, et impossible de les faire partir... C’est notre faute si ce vacarme vous a dérangé.",
+    ContentJP = "最近のカロン平民は、ずいぶん抜け目がなくなりました。貴族車両には大人物がいて、高値で身を買ってもらえると知って、次から次へと寄ってくるのです。追っても追ってもきりがなく……お耳を煩わせたのは、我々の不手際です。",
+    ContentKR = "카론들도 점점 더 영악해져서, 귀족분들이 계신 객차라면 급여를 후하게 받을 수 있다는 걸 알고 득달같이 달려와서는 버티더군요... 상황을 빠르게 정리하지 못해 죄송합니다.",
+    ContentTC = "這些卡戎平民真是越來越精明了，知道貴族車廂裡有大人物，能把自己賣出個好價錢，於是忙不迭地湊上來，趕都趕不走……讓您聽到這些喧鬧是我們的失職。",
+    GUID = "1E3F1CC2"
+  },
+  ["1E3F1CEC"] = {
+    Content = "呵，卡戎贱民毕竟是下等人。心思都活络在这种地方了，成不了大事。",
+    ContentEN = "Hmph. Charon rabble. Inferior stock, after all. Whatever wits they have, they waste on petty schemes like this. No wonder they never amount to much.",
+    ContentFR = "Ha. Les misérables Charons restent des êtres inférieurs. Ils ne savent faire preuve d’intelligence que pour ce genre de choses. Avec ça, ils n’accompliront jamais rien de grand.",
+    ContentJP = "ふん。カロンの下民は、所詮その程度だ。そんなことにばかり頭を働かせているから、大成できんのだ。",
+    ContentKR = "하하, 카론은 원래 천한 것들이지. 잔머리를 굴린다는 게 기껏해야 그런 수준이어서야, 큰일은 꿈도 못 꾸겠군.",
+    ContentTC = "呵，卡戎賤民畢竟是下等人。心思都活絡在這種地方了，成不了大事。",
+    GUID = "1E3F1CEC"
+  },
+  ["1E3F1D16"] = {
+    Content = "不过，算她今天走运，我今天心情很好。",
+    ContentEN = "Still... the girl is fortunate. I'm feeling generous today.",
+    ContentFR = "Mais bon... elle a de la chance aujourd’hui. Je suis d’excellente humeur.",
+    ContentJP = "だが、今日は運がいい。私は今、とても機嫌がいいからな。",
+    ContentKR = "그렇지만, 오늘만큼은 저 여자도 운이 꽤 좋구나. 마침 내가 기분이 좋아서 말이야.",
+    ContentTC = "不過，算她今天走運，我今天心情很好。",
+    GUID = "1E3F1D16"
+  },
+  ["1E3F1D40"] = {
+    Content = "海伯利亚的贵族之所以配得上这身勋章，不正是因为我们在勤勉尽责之余，懂得垂怜那些匍匐在脚下的可怜人吗？",
+    ContentEN = "What do you suppose these medals represent? Duty, certainly. But compassion too. A nobleman has obligations to those less fortunate than himself. Wouldn't you agree?",
+    ContentFR = "Après tout, si les nobles d’Hyperborea méritent leurs décorations, n’est-ce pas justement parce qu’en plus d’accomplir consciencieusement leur devoir, nous savons aussi prendre en pitié les malheureux qui rampent à nos pieds ?",
+    ContentJP = "ヒュペリアの貴族が勲章にふさわしいのは、勤勉に責務を果たすだけでなく、足元にひれ伏す哀れな者へ慈悲を垂れることを知っているからではないか？",
+    ContentKR = "휘페르보레아 제국의 귀족이 이런 훈장을 달 자격이 있는 건, 소임을 다하면서도 발밑에 엎드려 기는 불쌍한 것들을 굽어살필 줄 알기 때문이지 않겠나?",
+    ContentTC = "海伯利亞的貴族之所以配得上這身勳章，不正是因為我們在勤勉盡責之餘，懂得垂憐那些匍匐在腳下的可憐人嗎？",
+    GUID = "1E3F1D40"
+  },
+  ["1E3F1D6A"] = {
+    Content = "……大人，有您这样固守荣誉的贵族存在，简直是那些底层贫民一生中能遇到最大的幸事。",
+    ContentEN = "...Of course, sir. To poor souls like her, the mercy of a nobleman such as yourself must seem like a gift from heaven.",
+    ContentFR = "... Monsieur, pour ces pauvres gens des bas-fonds, rencontrer dans leur vie un noble aussi attaché à l’honneur que vous est sans doute la plus grande des bénédictions.",
+    ContentJP = "……閣下のように名誉を重んじる貴族がおられることこそ、底辺に生きる貧民が一生で得られる、何よりの幸運でございます。",
+    ContentKR = "...이토록 명예를 지킬 줄 아는 귀족이 계신다는 사실 자체가, 저 밑바닥 하층민들에게는 생에 가장 큰 행운일지도 모릅니다.",
+    ContentTC = "……大人，有您這樣固守榮譽的貴族存在，簡直是那些底層貧民一生中能遇到最大的幸事。",
+    GUID = "1E3F1D6A"
+  },
+  ["1E3F1D94"] = {
+    Content = "嗯……她姿色怎么样？",
+    ContentEN = "Mm. And the girl — is she pretty?",
+    ContentFR = "Hmm... Elle est jolie ?",
+    ContentJP = "ふむ……見た目はどうだ？",
+    ContentKR = "흐음... 인물은 좀 반반하던가?",
+    ContentTC = "嗯……她姿色怎麼樣？",
+    GUID = "1E3F1D94"
+  },
+  ["1E3F1DBE"] = {
+    Content = "瞧着还挺清秀的，大人，您可以亲自过目。",
+    ContentEN = "Quite, sir. You may judge for yourself.",
+    ContentFR = "Plutôt charmante, monsieur. Vous pouvez en juger vous-même.",
+    ContentJP = "なかなか整った顔立ちです、閣下。ご自分の目でお確かめください。",
+    ContentKR = "이목구비가 제법 곱상해 보였습니다. 직접 확인해 보시죠.",
+    ContentTC = "瞧著還挺清秀的，大人，您可以親自過目。",
+    GUID = "1E3F1DBE"
+  },
+  ["1E3F1DE8"] = {
+    Content = "将她带过来吧。",
+    ContentEN = "Bring her in.",
+    ContentFR = "Amenez-la-moi.",
+    ContentJP = "ここへ連れてこい。",
+    ContentKR = "이리로 데려와라.",
+    ContentTC = "將她帶過來吧。",
+    GUID = "1E3F1DE8"
+  },
+  ["1E3F1E12"] = {
+    Content = "放恭敬点，大人难得发善心，别说错话了。",
+    ContentEN = "Mind your manners. His Lordship has been kind enough to receive you, so watch your tongue.",
+    ContentFR = "Un peu de respect. Monsieur est rarement aussi généreux. Ne va pas gâcher ça en disant quelque chose qu’il ne faut pas.",
+    ContentJP = "礼儀をわきまえろ。閣下がせっかく情けをかけてくださるんだ。余計なことを言うなよ。",
+    ContentKR = "공손히 굴어라. 모처럼 베푸시는 자비니까, 허튼소리 마.",
+    ContentTC = "放恭敬點，大人難得發善心，別說錯話了。",
+    GUID = "1E3F1E12"
+  },
+  ["1E3F1E3C"] = {
+    Content = "大人，谢谢您的好心，真的谢谢您……",
+    ContentEN = "Thank you, sir... Thank you so much...",
+    ContentFR = "Monsieur... merci pour votre bonté. Merci, vraiment...",
+    ContentJP = "旦那様、お情けをありがとうございます。本当に、ありがとうございます……",
+    ContentKR = "이렇게 은혜를 베풀어 주셔서 정말 감사해요...",
+    ContentTC = "大人，謝謝您的好心，真的謝謝您……",
+    GUID = "1E3F1E3C"
+  },
+  ["1E3F1E66"] = {
+    Content = "这样一来我的母亲终于能够安息，她的尸体不用再躺在稻草棚里发臭了……天气快变得炎热起来了……我不知道应该怎么感谢您……",
+    ContentEN = "Now my mother can finally be laid to rest. Her body won't have to lie there rotting in that little thatched hut... not with the weather getting warmer... I... I don't know how I can ever thank you...",
+    ContentFR = "Grâce à vous, ma mère pourra enfin reposer en paix. Son corps n’aura plus à pourrir dans une cabane de paille... Il commence à faire de plus en plus chaud... Je ne sais vraiment pas comment vous remercier...",
+    ContentJP = "これで母を、ようやく安らかに眠らせてあげられます。遺体を藁小屋に置いたまま、腐らせずに済みます……もうすぐ、暑い季節になるのに……何とお礼を申し上げれば……",
+    ContentKR = "덕분에 저희 어머니도 움막이 아니라, 관에 누워 편히 쉬실 수 있을 거예요... 날씨도 더워지는데, 계속 움막에 계셨다간 썩기 시작하셨을 테니까요... 이 은혜를 어떻게 갚아야 할지...",
+    ContentTC = "這樣一來我的母親終於能夠安息，她的屍體不用再躺在稻草棚裡發臭了……天氣快變得炎熱起來了……我不知道應該怎麼感謝您……",
+    GUID = "1E3F1E66"
+  },
+  ["1E3F1E90"] = {
+    Content = "喂！刚刚提点过你，怎么就满口晦气话？你可别冲撞了大人的好心情！",
+    ContentEN = "Enough! I warned you to watch your tongue. Have you no sense, talking about rotting corpses in front of His Lordship?",
+    ContentFR = "Hé ! Je viens de te prévenir ! Pourquoi tu débites des choses aussi sinistres ? Ne va pas gâcher la bonne humeur de monsieur !",
+    ContentJP = "おい！今、気をつけろと言ったばかりだろう！縁起でもない話で、閣下のご機嫌を損ねるんじゃない！",
+    ContentKR = "방금 전에 분명히 주의를 줬을 텐데! 기분 상하시게 어디서 그런 불길한 소리만 늘어놓는 거지!",
+    ContentTC = "喂！剛剛提點過你，怎麼就滿口晦氣話？你可別衝撞了大人的好心情！",
+    GUID = "1E3F1E90"
+  },
+  ["1E3F1EBA"] = {
+    Content = "无妨，抬起头来让我看看。",
+    ContentEN = "No matter. Lift your head. Let me look at you.",
+    ContentFR = "Ce n’est rien. Relève la tête, que je te regarde.",
+    ContentJP = "構わん。顔を上げて、よく見せろ。",
+    ContentKR = "상관없다. 얼굴이나 좀 보게 고개를 들어 봐라.",
+    ContentTC = "無妨，抬起頭來讓我看看。",
+    GUID = "1E3F1EBA"
+  },
+  ["1E3F1EE4"] = {
+    Content = "……嗯，勉强过关，这些钱拿去吧。向你的家人传达我的哀悼之意。",
+    ContentEN = "...Hm. You'll do. Here. Take the money. My condolences to your family.",
+    ContentFR = "... Hmm. Ça peut aller. Prends cet argent. Transmets mes condoléances à ta famille.",
+    ContentJP = "……ふむ。まあ、及第点だ。この金を持っていけ。家族には、私から哀悼の意を伝えておけ。",
+    ContentKR = "...흠, 그럭저럭 봐줄 만하구나. 이 돈을 가져가고, 네 가족에게 내 애도의 뜻을 전해라.",
+    ContentTC = "……嗯，勉強過關，這些錢拿去吧。向你的家人傳達我的哀悼之意。",
+    GUID = "1E3F1EE4"
+  },
+  ["1E3F1F0E"] = {
+    Content = "我已经没有家人了。母亲一个人拉扯我长大，她病逝后，我们家只剩我一个人孤零零地活在这世上。",
+    ContentEN = "There isn't anyone else, sir. It was just the two of us. My mother raised me on her own. Then she fell ill, and... now I'm all alone.",
+    ContentFR = "Je n’ai plus de famille. Ma mère m’a élevée toute seule. Depuis qu’elle est morte de maladie, je suis la seule qui reste... toute seule au monde.",
+    ContentJP = "家族は、もういません。母が1人で私を育ててくれました。母を亡くした今、家には私しか残っていません。この世で、たった1人なんです。",
+    ContentKR = "다른 가족은 없어요. 어머니와 단둘이 살았는데, 병으로 돌아가신 뒤론 이 세상에 쓸쓸히 저 혼자 남았죠.",
+    ContentTC = "我已經沒有家人了。母親一個人拉扯我長大，她病逝後，我們家只剩我一個人孤零零地活在這世上。",
+    GUID = "1E3F1F0E"
+  },
+  ["1E3F1F38"] = {
+    Content = "够了，无关的废话少说点。既然已经被我买下来了，接下来该怎么做，明白吗？",
+    ContentEN = "Enough. Spare me the sob story. I've bought you. You know what comes next, don't you?",
+    ContentFR = "Ça suffit. Épargne-moi les détails inutiles. Maintenant que je t’ai achetée, tu sais ce que tu dois faire, pas vrai ?",
+    ContentJP = "もういい。関係のない話は慎め。私に買われた以上、これから何をするべきか分かっているな？",
+    ContentKR = "그만. 넋두리는 그쯤 해 둬라. 돈을 받을 수 있다면 뭐든 하겠다고 했으니, 이제 뭘 해야 할지 알겠지?",
+    ContentTC = "夠了，無關的廢話少說點。既然已經被我買下來了，接下來該怎麼做，明白嗎？",
+    GUID = "1E3F1F38"
+  },
+  ["1E3F1F62"] = {
+    Content = "…………我，我明白了……",
+    ContentEN = "...Y—Yes, sir.",
+    ContentFR = "O-Oui... je comprends...",
+    ContentJP = "…………は、はい……",
+    ContentKR = "...아, 알고 있어요...",
+    ContentTC = "…………我，我明白了……",
+    GUID = "1E3F1F62"
+  },
+  ["1E3F1F8C"] = {
+    Content = "大人，我只有一个请求，让旁人都离开吧，就当做给我留的最后一丝尊严。",
+    ContentEN = "But... may I ask one thing? Please... send the others away. Let me keep a little dignity, at least.",
+    ContentFR = "Monsieur... je n’ai qu’une seule demande. Faites sortir les autres. Laissez-moi au moins préserver ce qu’il me reste de dignité.",
+    ContentJP = "旦那様、ひとつだけお願いがございます。ほかの方を、外へ出していただけませんか。せめて最後に、わずかな尊厳だけはお残しください。",
+    ContentKR = "딱 하나만 부탁드릴게요. 제게 남은 마지막 자존심이라고 생각하시고, 다른 사람들은 전부 물러가게 해 주세요.",
+    ContentTC = "大人，我只有一個請求，讓旁人都離開吧，就當做給我留的最後一絲尊嚴。",
+    GUID = "1E3F1F8C"
+  },
+  ["1E3F1FB6"] = {
+    Content = "官员挥挥手，示意周围的仆人退下。",
+    ContentEN = "The official waves the servants away.",
+    ContentFR = "Le fonctionnaire fit un geste de la main et ordonna aux serviteurs de se retirer.",
+    ContentJP = "役人は手を振り、周囲の召使いたちへ退出を命じた。",
+    ContentKR = "관료는 거만하게 손을 내저으며, 주변에 늘어선 하인들에게 모두 물러가라는 손짓을 보냈다.",
+    ContentTC = "官員揮揮手，示意周圍的僕人退下。",
+    GUID = "1E3F1FB6"
+  },
+  ["1E3F1FE0"] = {
+    Content = "等到包厢中只剩下二人之时，卡嘉电光火石般出手，打晕了官员。",
+    ContentEN = "The moment the door closes, Katya moves. Before he can react, she knocks him unconscious.",
+    ContentFR = "Dès qu’ils furent seuls dans le compartiment, Katya passa à l’action en un éclair et assomma le fonctionnaire.",
+    ContentJP = "個室に2人きりになった瞬間、カーチャは電光石火の一撃を放ち、役人を気絶させた。",
+    ContentKR = "객실 문이 닫히고 단둘만 남은 그 순간, 카지아는 번개처럼 쇄도해 단숨에 관료를 쳐 기절시켰다.",
+    ContentTC = "等到包廂中只剩下二人之時，卡嘉電光火石般出手，打暈了官員。",
+    GUID = "1E3F1FE0"
+  },
+  ["1E3F2C58"] = {
+    Content = "又消灭了一只水蛭……这些家伙死前的哀嚎还真是惊人的一致。",
+    ContentEN = "Another parasite gone. Funny. They all scream the same when they're dying.",
+    ContentFR = "Encore une sangsue de moins... C’est fou comme ils poussent tous exactement les mêmes hurlements avant de mourir.",
+    ContentJP = "また一匹、ヒルを駆除したわ……死に際の悲鳴まで、どいつも驚くほど同じね。",
+    ContentKR = "또 거머리를 한 마리 해치웠네... 이런 놈들은 죽기 전에 지르는 비명도 다 똑같더라.",
+    ContentTC = "又消滅了一隻水蛭……這些傢伙死前的哀嚎還真是驚人的一致。",
+    GUID = "1E3F2C58"
+  },
+  ["1E3F2C82"] = {
+    Content = "看到了吗，老太婆，就是这样的一只只水蛭，吸附在帝国庞大臃肿的身躯之上，直到将它吸成一段空心发霉的朽木。",
+    ContentEN = "See, old lady? Men like him cling to this bloated Empire and feed on it until there's nothing left but rot.",
+    ContentFR = "Tu vois ça, la vieille ? Ce sont des sangsues comme lui qui s’accrochent au corps immense et boursouflé de l’Empire, le vidant peu à peu jusqu’à n’en laisser qu’un morceau de bois creux, moisi de l’intérieur.",
+    ContentJP = "見えた？クララ。こういうヒルが、一匹ずつ帝国のぶくぶく太った巨体に吸いつき、やがて中身のない、かびた朽ち木になるまで血を吸い続けるのよ。",
+    ContentKR = "보고 있어, 할망구? 바로 이런 거머리들이 제국이라는 커다란 몸뚱이에 달라붙어서, 속까지 썩어 문들어진 나무가 될 때까지 피를 빨아먹는 거야.",
+    ContentTC = "看到了嗎，老太婆，就是這樣的一隻隻水蛭，吸附在帝國龐大臃腫的身軀之上，直到將它吸成一段空心發霉的朽木。",
+    GUID = "1E3F2C82"
+  },
+  ["1E3F2CAC"] = {
+    Content = "海伯利亚……从根子上就烂透了，早就无可救药了。",
+    ContentEN = "Hyperborea's rotten through. There's no saving it.",
+    ContentFR = "Hyperborea... est pourrie jusqu’à la racine. Il n’y a plus rien à sauver.",
+    ContentJP = "ヒュペリアは……根の先まで腐りきっている。とっくに手遅れよ。",
+    ContentKR = "휘페르보레아는... 뿌리부터 완전히 썩어서, 진작에 손쓸 방법조차 없었다고.",
+    ContentTC = "海伯利亞……從根子上就爛透了，早就無可救藥了。",
+    GUID = "1E3F2CAC"
+  },
+  ["1E3F2CD6"] = {
+    Content = "“铁轨铺向远方，不是为了将人桎梏在工厂之中，而是为了让那些腿脚不便的人，也能抵达他们本该抵达的远方。”",
+    ContentEN = "\"We lay tracks not to bind people to factories, but to carry those who cannot walk far toward horizons they deserve to reach.\"",
+    ContentFR = "« Si les rails s’étendent vers l’horizon, ce n’est pas pour enfermer les hommes dans les usines, mais pour permettre à ceux qui marchent difficilement d’atteindre eux aussi les lieux auxquels ils devraient pouvoir accéder. »",
+    ContentJP = "「線路が遠くへ延びるのは、人を工場につなぎ止めるためではない。足の不自由な人にも、行くべき場所へたどり着いてもらうためだ」",
+    ContentKR = "\"철길을 아득히 먼 곳까지 잇는 이유는, 사람을 공장에 옭아매기 위함이 아니라, 다리가 불편한 사람일지라도 마땅히 닿아야 할 곳에 향할 수 있게 해 주기 위함이다.\"",
+    ContentTC = "「鐵軌鋪向遠方，不是為了將人桎梏在工廠之中，而是為了讓那些腿腳不便的人，也能抵達他們本該抵達的遠方。」",
+    GUID = "1E3F2CD6"
+  },
+  ["1E3F2D00"] = {
+    Content = "“齿轮咬合的方式有千百种，但其转动的目的永远只有一个——那便是人的存在。”",
+    ContentEN = "\"Gears may mesh in a thousand different ways, but they all turn for the same reason: to serve people.\"",
+    ContentFR = "« Il existe mille façons d’emboîter des engrenages, mais ils ne tournent jamais que pour une seule raison : l’être humain. »",
+    ContentJP = "「歯車の噛み合わせ方は幾千通りあれど、回り続ける目的はただひとつ――人のためにある」",
+    ContentKR = "\"톱니바퀴가 맞물리는 방식은 수천수만 가지에 달하지만, 모든 톱니바퀴는 영원히... 사람이라는 존재를 위해 회전한다.\"",
+    ContentTC = "「齒輪咬合的方式有千百種，但其轉動的目的永遠只有一個——那便是人的存在。」",
+    GUID = "1E3F2D00"
+  },
+  ["1E3F2D2A"] = {
+    Content = "“机械技术的伟大之处，从来不在于它的产物有多么精密高效，而在于它愿意为谁而转动。”",
+    ContentEN = "\"The greatness of engineering lies not in precision or efficiency, but in what it does for people.\"",
+    ContentFR = "« La grandeur de la mécanique ne réside pas dans la précision ou l’efficacité de ce qu’elle produit, mais dans ceux pour qui elle se met en mouvement. »",
+    ContentJP = "「機械技術の偉大さは、どれほど精密で効率的な物を作れるかではない。誰のために動くかにこそ、その真価がある」",
+    ContentKR = "\"기계 기술의 위대함은 결코 그 결과물이 얼마나 정밀하고 효율적인가에 있지 않으며, 기계가 누구를 위해 움직이는가에 달려 있을 뿐이다.\"",
+    ContentTC = "「機械技術的偉大之處，從來不在於它的產物有多麼精密高效，而在於它願意為誰而轉動。」",
+    GUID = "1E3F2D2A"
+  },
+  ["1E3F2D54"] = {
+    Content = "“如果有一天，你设计的机械让活生生的人也变成了机器，那么你就悖离了这门学问的初心。”",
+    ContentEN = "\"If the machines you build ever turn people into machines, then you have betrayed the very purpose of your craft.\"",
+    ContentFR = "« Si un jour les machines que tu conçois transforment à leur tour des êtres vivants en machines, alors tu auras trahi la raison même pour laquelle cette discipline existe. »",
+    ContentJP = "「いつか自らの機械が、生きた人間まで機械に変えてしまうのなら、君はこの学問の初心を見失ったのだ」",
+    ContentKR = "\"언젠가 네가 설계한 기계 탓에 살아 숨 쉬는 사람마저 기계로 전락해 버린다면, 그건 이 학문의 초심을 저버린 것이나 다름없다.\"",
+    ContentTC = "「如果有一天，你設計的機械讓活生生的人也變成了機器，那麼你就悖離了這門學問的初心。」",
+    GUID = "1E3F2D54"
+  },
+  ["1E3F2D7E"] = {
+    Content = "…………",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "...",
+    ContentKR = "......",
+    ContentTC = "…………",
+    GUID = "1E3F2D7E"
+  },
+  ["1E3F2DA8"] = {
+    Content = "……老太婆，你留下来的东西可真不少。",
+    ContentEN = "...Old lady. You really did leave a lot behind.",
+    ContentFR = "... La vieille, t’en as laissé des choses derrière toi.",
+    ContentJP = "……クララ。本当に、たくさん残していったのね。",
+    ContentKR = "...남겨두고 간 게 참 많기도 하네.",
+    ContentTC = "……老太婆，你留下來的東西可真不少。",
+    GUID = "1E3F2DA8"
+  },
+  ["1E3F2DD2"] = {
+    Content = "你平时可不是把笔记乱糟糟地放得到处都是的那种人，连我的手稿杂乱了点，你都要说教我两句……虽然我也不会听。",
+    ContentEN = "Look at this mess... You never used to leave your notes scattered around like this. You'd lecture me if mine were even slightly out of order... Not that I ever listened.",
+    ContentFR = "T’étais pourtant pas du genre à laisser traîner tes carnets partout. Il suffisait que mes brouillons soient un peu en désordre pour que tu me fasses déjà la morale... Même si je t’écoutais jamais.",
+    ContentJP = "あなたは、覚え書きをあちこちへ散らかす人じゃなかった。私の原稿が少し乱れているだけで、すぐ小言を言ったでしょう……どうせ、聞きはしなかったけれど。",
+    ContentKR = "평소엔 내가 적은 문서들이 조금만 흐트러져 있어도, 잔소리를 할 만큼 노트 같은 걸 사방에 어질러 놓을 성격도 아니었으면서... 뭐, 잔소리한다고 난 듣는 성격은 아니지만.",
+    ContentTC = "你平時可不是把筆記亂糟糟地放得到處都是的那種人，連我的手稿雜亂了點，你都要說教我兩句……雖然我也不會聽。",
+    GUID = "1E3F2DD2"
+  },
+  ["1E3F2DFC"] = {
+    Content = "看来你死前，真的什么都顾不上了。",
+    ContentEN = "I suppose you stopped caring about things like that by the end.",
+    ContentFR = "On dirait qu’avant de mourir... t’avais vraiment plus la tête à rien.",
+    ContentJP = "死ぬ前は、本当に何も気にする余裕がなかったのね。",
+    ContentKR = "죽기 전엔, 정말 아무것도 신경 쓸 겨를이 없었나 보네.",
+    ContentTC = "看來你死前，真的什麼都顧不上了。",
+    GUID = "1E3F2DFC"
+  },
+  ["1E3F2E26"] = {
+    Content = "你总是写这些话，说这些大道理，说的次数多了，连自己都信了。",
+    ContentEN = "All those lofty words. All those lectures. You said them so often, you must've convinced yourself they were true.",
+    ContentFR = "Tu passais ton temps à écrire ce genre de choses, à débiter tous ces grands principes... À force de les répéter, t’avais fini par y croire toi-même.",
+    ContentJP = "いつも、こんな言葉を書いて、大層な理屈を語っていた。何度も繰り返すうちに、自分でも信じ込んでしまったのね。",
+    ContentKR = "맨날 이런 글귀나 끄적이고, 그럴싸한 말이나 해 대다 보니까, 자기도 철석같이 믿어버린 거겠지만.",
+    ContentTC = "你總是寫這些話，說這些大道理，說的次數多了，連自己都信了。",
+    GUID = "1E3F2E26"
+  },
+  ["1E3F2E50"] = {
+    Content = "可你忘了一件事……如果那些掌控技术的人本身就是蛀虫，再好的技术也会被他们的贪婪所扭曲，脱离原本的愿景。",
+    ContentEN = "You thought building something good was enough. It isn't. The moment men like him get their greedy hands on it, they'll gut it for profit until there's nothing left of what you built it for.",
+    ContentFR = "Mais t’as oublié une chose... Si ceux qui contrôlent la technologie sont eux-mêmes des parasites, même la meilleure des inventions finira déformée par leur cupidité, jusqu’à trahir le rêve qui l’a fait naître.",
+    ContentJP = "でも、ひとつ忘れていた……技術を握る人間そのものが害虫なら、どんなに優れた技術も、欲望にねじ曲げられ、初めの理想から引き離されてしまう。",
+    ContentKR = "그런데 이걸 알았어야지... 기술을 틀어쥔 인간들이 좀벌레면, 아무리 좋은 기술이라고 해도 녀석들의 탐욕 때문에 본래의 이상에서 뒤틀려 버린다는 걸.",
+    ContentTC = "可你忘了一件事……如果那些掌控技術的人本身就是蛀蟲，再好的技術也會被他們的貪婪所扭曲，脫離原本的願景。",
+    GUID = "1E3F2E50"
+  },
+  ["1E3F2E7A"] = {
+    Content = "所以——与其眼睁睁地看着你勾勒的未来被他们蛀空，不如……",
+    ContentEN = "So if this rotten Empire is only going to devour the future you dreamed of...",
+    ContentFR = "Alors— plutôt que de rester là à regarder le futur que t’avais imaginé se faire ronger de l’intérieur par ces parasites... autant...",
+    ContentJP = "だから――あなたが描いた未来を、あいつらに内側から食い荒らされるくらいなら……",
+    ContentKR = "그러니까... 그렇게 피를 토해 가며 그렸던 미래가 녀석들에게 갉아먹혀 텅 빈 껍데기가 되는 꼴을 지켜보느니...",
+    ContentTC = "所以——與其眼睜睜地看著你勾勒的未來被他們蛀空，不如……",
+    GUID = "1E3F2E7A"
+  },
+  ["1E3F2EA4"] = {
+    Content = "——不如让毁灭来得更彻底一点吧。",
+    ContentEN = "...I'll tear it all down first.",
+    ContentFR = "—autant que la destruction soit totale.",
+    ContentJP = "――いっそ、何もかも徹底的に壊してしまいましょう。",
+    ContentKR = "...차라리 제대로 망가뜨려버리는 게 낫겠어.",
+    ContentTC = "——不如讓毀滅來得更徹底一點吧。",
+    GUID = "1E3F2EA4"
+  },
+  ["1E3F3CEA"] = {
+    Content = "翌日",
+    ContentEN = "The next day",
+    ContentFR = "Le lendemain",
+    ContentJP = "翌日",
+    ContentKR = "다음 날",
+    ContentTC = "翌日",
+    GUID = "1E3F3CEA"
+  },
   ["2000050601"] = {
     Content = "抱歉，前辈……",
     ContentEN = "I regret what I said and offer my sincere apologies.",
@@ -324749,6 +329243,1332 @@ A flash of steel cuts through the biting wind. From the shadows, a dark figure m
     ContentTC = "等著我，{nickname2}。",
     GUID = "C8F93466"
   },
+  C8FF7288 = {
+    Content = "不如放弃做狩月人，加入我们弃暗投明吧！",
+    GUID = "C8FF7288"
+  },
+  C8FF72B2 = {
+    Content = "还不错嘛。你的宅子、调酒台、这里的一切陈设……比我想象中的豪华多了。",
+    ContentEN = "Not bad. Your place, the bar, all of it... Much fancier than I expected.",
+    ContentFR = "Pas mal du tout. Ta demeure, ton bar, toute la déco... C’est bien plus luxueux que je l’imaginais.",
+    ContentJP = "お帰りぃ。いいおうちね。お酒はあるし、椅子はふかふかだし。想像してたよりずっと豪華なのねぇ。",
+    ContentKR = "나름 괜찮네. 저택에 홈바, 그리고 이런저런 물건들까지... 생각보다 훨씬 호화로운걸.",
+    ContentTC = "還不錯嘛。你的宅子、調酒台、這裡的一切陳設……比我想像中的豪華多了。",
+    GUID = "C8FF72B2"
+  },
+  C8FF72DC = {
+    Content = "唔——朗姆酒搭配了橙皮和杏仁糖浆，品味也不错……不过可惜了，天冷的时候，要是能有杯热饮就更好了。",
+    ContentEN = "Mmm... Rum, orange peel, almond syrup. You've got good taste, too... Though in this weather, something hot would be even better.",
+    ContentFR = "Hmm... Du rhum avec des zestes d’orange et du sirop d’amande. Tu as plutôt bon goût... Dommage, par ce froid, une boisson chaude aurait été encore meilleure.",
+    ContentJP = "ん……ラムにオレンジピール、アーモンドシロップ。お酒の趣味も悪くないわね。ただ、惜しいなぁ。この寒さだもの、あったかいのならもっとよかったのに。",
+    ContentKR = "음, 럼에 오렌지 껍질이랑 아몬드 시럽이라. 취향도 나쁘지 않네... 날도 쌀쌀한데 따끈한 술이 없단 건 살짝 아쉽지만.",
+    ContentTC = "唔——朗姆酒搭配了橙皮和杏仁糖漿，品味也不錯……不過可惜了，天冷的時候，要是能有杯熱飲就更好了。",
+    GUID = "C8FF72DC"
+  },
+  C8FF7306 = {
+    Content = "我好像没有邀请过你……",
+    ContentEN = "I don't remember inviting you...",
+    ContentFR = "Je ne me souviens pas t’avoir invitée...",
+    ContentJP = "招待した覚えはないんだけど……",
+    ContentKR = "널 초대한 기억은 없는데...",
+    ContentTC = "我好像沒有邀請過你……",
+    GUID = "C8FF7306"
+  },
+  C8FF7330 = {
+    Content = "呀，怎么露出这样的表情。我进来了，你也没有拒绝，这不就是邀请吗？",
+    ContentEN = "Oh, what's that look for? I walked in and you didn't turn me away. Sounds like an invitation to me.",
+    ContentFR = "Oh, pourquoi cette tête ? Je suis entrée et tu ne m’as pas mise dehors. Ça compte comme une invitation, non ?",
+    ContentJP = "あぁら、どうしてそんな顔するの？入ってきても追い返さなかったでしょ。それって、お招きしてくれたのと同じじゃなぁい。",
+    ContentKR = "어머나, 왜 그런 표정이야? 내가 여기 들어올 때 가만히 있었잖아. 그러면 초대한 거나 마찬가지 아닌가?",
+    ContentTC = "呀，怎麼露出這樣的表情。我進來了，你也沒有拒絕，這不就是邀請嗎？",
+    GUID = "C8FF7330"
+  },
+  C8FF735A = {
+    Content = "你是怎么进来的？",
+    ContentEN = "How did you get in?",
+    ContentFR = "Comment t’es entrée ?",
+    ContentJP = "どうやって入ってきた？",
+    ContentKR = "여긴 어떻게 들어온 거야?",
+    ContentTC = "你是怎麼進來的？",
+    GUID = "C8FF735A"
+  },
+  C8FF7384 = {
+    Content = "你、是、怎、么、进、来、的——",
+    ContentEN = "\"How. Did. You. Get. In?\"",
+    ContentFR = "Com-ment... t’es... en-trée...",
+    ContentJP = "「どーやって、入ってきたー？」",
+    ContentKR = "여, 긴, 어, 떻, 게, 들, 어, 온, 거, 야——",
+    ContentTC = "你、是、怎、麼、進、來、的——",
+    GUID = "C8FF7384"
+  },
+  C8FF73AE = {
+    Content = "话说得也太无情了，你这样可是会把天聊死的。",
+    ContentEN = "That's cold. You really know how to kill a conversation.",
+    ContentFR = "C’est d’un froid... Avec toi, une conversation meurt avant même d’avoir commencé.",
+    ContentJP = "冷たい聞き方ねぇ。それじゃ、おしゃべりも続かないじゃない。",
+    ContentKR = "그런 식이면 대화가 안 이어지잖아. 조금 더 붙임성 있으면 좀 좋아.",
+    ContentTC = "話說得也太無情了，你這樣可是會把天聊死的。",
+    GUID = "C8FF73AE"
+  },
+  C8FF73D8 = {
+    Content = "……",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "……",
+    ContentKR = "......",
+    ContentTC = "……",
+    GUID = "C8FF73D8"
+  },
+  C8FF7402 = {
+    Content = "好了好了，气氛别那么僵硬嘛。我这次可不是空手来的，还给你准备了见面礼呢。",
+    ContentEN = "All right, all right. Don't be so tense. I didn't come empty-handed. I brought you a gift.",
+    ContentFR = "Allez, allez, ne plombe pas l’ambiance comme ça. Je ne suis pas venue les mains vides cette fois, je t’ai même préparé un petit cadeau.",
+    ContentJP = "はいはい、そんなにピリピリしなぁいの。今日は手ぶらじゃないのよ？ご挨拶代わりのプレゼント、ちゃんと用意してきたんだから。",
+    ContentKR = "그래, 잘 알겠으니까 분위기 좀 풀자. 나 이번엔 빈손 아니고, 이렇게 만난 기념으로 선물까지 챙겨 왔단 말이야.",
+    ContentTC = "好了好了，氣氛別那麼僵硬嘛。我這次可不是空手來的，還給你準備了見面禮呢。",
+    GUID = "C8FF7402"
+  },
+  C8FF742C = {
+    Content = "喏，你看。",
+    ContentEN = "Here. Check this out.",
+    ContentFR = "Tiens, regarde.",
+    ContentJP = "ほぉら、これ。",
+    ContentKR = "짜잔, 이거 봐.",
+    ContentTC = "喏，你看。",
+    GUID = "C8FF742C"
+  },
+  C8FF7456 = {
+    Content = "卡嘉取出一个拇指大小的“磁暴机”。磁暴机滋滋响了两下。",
+    ContentEN = "Katya pulls out a thumb-sized Magnetix Drone. It crackles twice.",
+    ContentFR = "Katya sort un « drone magnétique » de la taille d’un pouce. L’appareil grésille deux fois.",
+    ContentJP = "カーチャが、掌に収まる小さな磁気ドローンを差し出した。金属の隙間で、青い火花がぱちりと弾ける。",
+    ContentKR = "카지아가 꺼낸 엄지손가락만 한 '자기 폭풍 드론'이 잠깐이지만 지직거리는 소리를 냈다.",
+    ContentTC = "卡嘉取出一個拇指大小的「磁暴機」。磁暴機滋滋響了兩下。",
+    GUID = "C8FF7456"
+  },
+  C8FF7480 = {
+    Content = "送我的？谢啦，小东西还挺别致的。",
+    ContentEN = "For me? Thanks. It's a neat little thing.",
+    ContentFR = "C’est pour moi ? Merci. Il est plutôt original, ce petit truc.",
+    ContentJP = "くれるの？ありがとう。小さいのに、凝った作りだね。",
+    ContentKR = "나 주려고? 고마워. 조그만 게 꽤 독특하게 생겼네.",
+    ContentTC = "送我的？謝啦，小東西還挺別致的。",
+    GUID = "C8FF7480"
+  },
+  C8FF74AA = {
+    Content = "你就没有其他想说的？",
+    ContentEN = "Is that all you have to say?",
+    ContentFR = "C’est tout ce que tu trouves à dire ?",
+    ContentJP = "ねぇ、ほかに言うこと、なぁい？",
+    ContentKR = "할 말이 그거밖에 없어?",
+    ContentTC = "你就沒有其他想說的？",
+    GUID = "C8FF74AA"
+  },
+  C8FF74D4 = {
+    Content = "……？",
+    ContentEN = "...?",
+    ContentFR = "... ?",
+    ContentJP = "……？",
+    ContentKR = "......?",
+    ContentTC = "……？",
+    GUID = "C8FF74D4"
+  },
+  C8FF74FE = {
+    Content = "这可是我精心准备的礼物啊——别看它只有这~么一点大，但可足以把你，连同这栋漂亮的大房子一起噼里啪啦炸成碎片呢！",
+    ContentEN = "I went to a lot of trouble for this gift, you know! It may be tiny, but it could blow you to bits and take this lovely big house of yours with you. Crackle, bang, boom!",
+    ContentFR = "Et pourtant, je l’ai préparé avec tellement de soin... Ne te fie pas à sa taille : il est tout petit comme ça, mais largement assez puissant pour te faire exploser en mille morceaux, toi et cette jolie grande maison !",
+    ContentJP = "これね、あんたのためにわざわざ用意したの。こぉんなに小さくても、このご立派なおうちをあんたごと……ばぁん、って粉々にできちゃうのよ？",
+    ContentKR = "내가 엄청 공들여 준비한 선물이거든? 크기만 보면 애걔 싶겠지만, 너랑 이 예쁜 집을 통째로 콰아앙 날려 버리기엔 충분하다니까!",
+    ContentTC = "這可是我精心準備的禮物啊——別看它只有這~麼一點大，但可足以把你，連同這棟漂亮的大房子一起噼里啪啦炸成碎片呢！",
+    GUID = "C8FF74FE"
+  },
+  C8FF7528 = {
+    Content = "那就请你加油吧，卡嘉女士！我为你鼓掌。",
+    ContentEN = "Go ahead, then. I'll even clap for you.",
+    ContentFR = "Eh bien, vas-y, Mademoiselle Katya. Je demande à voir.",
+    ContentJP = "それで、一緒に吹っ飛ぶために来たの？",
+    ContentKR = "열심히 해 보세요, 카지아 씨! 옆에서 박수라도 쳐 드릴게요.",
+    ContentTC = "那就請你加油吧，卡嘉女士！我為你鼓掌。",
+    GUID = "C8FF7528"
+  },
+  C8FF7552 = {
+    Content = "……",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentKR = "......",
+    ContentTC = "……",
+    GUID = "C8FF7552"
+  },
+  C8FF757C = {
+    Content = "哎呀，没吓到你呢，真是太遗憾了。",
+    ContentEN = "Aww, not even a little scared? How disappointing.",
+    ContentFR = "Oh là là... même pas peur. Quel dommage.",
+    ContentJP = "あぁあ、ちっとも怖がってくれないのね。ざぁんねん。",
+    ContentKR = "이런, 놀라는 척도 안 하는구나. 엄청 아쉬운걸.",
+    ContentTC = "哎呀，沒嚇到你呢，真是太遺憾了。",
+    GUID = "C8FF757C"
+  },
+  C8FF75A6 = {
+    Content = "在百花车站和极光号，你做事总是另有预谋。所以，我想你不至于在这里毫无意义地杀戮。",
+    ContentEN = "At Bloomfield Station and on the Aurora Express, everything you did had a purpose. Blowing me up here gets you nothing.",
+    ContentFR = "À la Gare des Cent-Fleurs comme à bord de l’Express Aurora, tu avais toujours une autre idée derrière la tête. Alors je doute que tu sois venue me tuer ici sans raison.",
+    ContentJP = "百花駅でもオーロラ号でも、いつも裏に別の狙いがあった。ここで意味もなく人を殺すとは思えない。",
+    ContentKR = "넌 블룸필드역에서도, 그리고 오로라호에서도 항상 다른 속셈이 있었으니까, 여기서 아무 의미도 없이 사람을 죽이진 않을 거라고 생각했어.",
+    ContentTC = "在百花車站和極光號，你做事總是另有預謀。所以，我想你不至於在這裡毫無意義地殺戮。",
+    GUID = "C8FF75A6"
+  },
+  C8FF75D0 = {
+    Content = "哦~？你怎么就能笃定，你的死亡没有这个价值呢？",
+    ContentEN = "Oh? What makes you so sure your death wouldn't serve a purpose?",
+    ContentFR = "Oh~ ? Et qu’est-ce qui te fait croire que ta mort n’en vaudrait pas la peine ?",
+    ContentJP = "あぁら。あんたを殺すことに意味がないって、どうして言い切れるのかしら？",
+    ContentKR = "어머나? 그런데 널 죽이는 게 정말 아무 의미도 없을 거라고 어떻게 장담해?",
+    ContentTC = "哦~？你怎麼就能篤定，你的死亡沒有這個價值呢？",
+    GUID = "C8FF75D0"
+  },
+  C8FF75FA = {
+    Content = "……？",
+    ContentEN = "...?",
+    ContentFR = "... ?",
+    ContentJP = "話をそらしたね。",
+    ContentKR = "......?",
+    ContentTC = "……？",
+    GUID = "C8FF75FA"
+  },
+  C8FF7624 = {
+    Content = "哎呀，开个玩笑。我说来给你送见面礼的，当然就真的是送见面礼喽。",
+    ContentEN = "Come on, I'm teasing you. I said I brought you a gift, and I meant it. It really is just a gift.",
+    ContentFR = "Oh, je plaisante. J’ai dit que j’étais venue t’apporter un cadeau, alors évidemment que c’est vraiment un cadeau.",
+    ContentJP = "あら、ばれちゃった。じゃあ種明かし。グラス、ひとつ貸して。",
+    ContentKR = "에이, 농담 좀 해 봤어. 아까 내가 너한테 선물 주러 온 거라고 했잖아. 당연히 진짜 선물을 주는 거지.",
+    ContentTC = "哎呀，開個玩笑。我說來給你送見面禮的，當然就真的是送見面禮嘍。",
+    GUID = "C8FF7624"
+  },
+  C8FF764E = {
+    Content = "再给我调一杯吧……唔，喝些什么好呢？还是要朗姆酒吧，搭配黄油、糖浆，要是能有肉桂就好了……",
+    ContentEN = "Make me another one. Hmm... what shall I have? Rum again. With butter and syrup. Some cinnamon would be nice, if you have it...",
+    ContentFR = "Prépare-moi encore un verre... Hmm, qu’est-ce que je pourrais prendre ? Restons sur du rhum, avec du beurre et du sirop... Et s’il y avait un peu de cannelle, ce serait parfait...",
+    ContentJP = "何にしようかしら……やっぱりラムね。バターとシロップを入れて……シナモンもあるといいんだけど。",
+    ContentKR = "술 한 잔만 더 만들어 주라... 음, 뭐가 좋으려나? 역시 럼이 좋겠어. 버터랑 시럽을 넣고, 시나몬까지 있으면 딱인데...",
+    ContentTC = "再給我調一杯吧……唔，喝些什麼好呢？還是要朗姆酒吧，搭配黃油、糖漿，要是能有肉桂就好了……",
+    GUID = "C8FF764E"
+  },
+  C8FF7678 = {
+    Content = "等等等等，还是我自己来吧，一杯美妙的鸡尾酒，除了合适的材料，一定还要有完美的配比。今天让你来见识一下我的手艺。",
+    ContentEN = "You know what? I'll do it myself. The trick to a good drink is getting everything just right. Let me show you how it's done.",
+    ContentFR = "Attends, attends, attends. Finalement, je vais le faire moi-même. Pour réussir un bon cocktail, les bons ingrédients ne suffisent pas : il faut aussi des proportions parfaites. Aujourd’hui, je vais te montrer ce que je sais faire.",
+    ContentJP = "あ、待って待って。やっぱり私が作るわ。いい材料をそろえただけじゃ、おいしいカクテルにはならないの。何をどれだけ入れるかが肝心なんだから。私の腕前、見せてあげる。",
+    ContentKR = "아니, 잠깐, 그냥 내가 직접 만들게. 훌륭한 칵테일은 재료도 잘 써야 하지만, 비율도 완벽해야 하거든. 오늘 내 솜씨를 제대로 한 번 보여 줄게.",
+    ContentTC = "等等等等，還是我自己來吧，一杯美妙的雞尾酒，除了合適的材料，一定還要有完美的配比。今天讓你來見識一下我的手藝。",
+    GUID = "C8FF7678"
+  },
+  C8FF76A2 = {
+    Content = "卡嘉在吧台找齐食材，自己调了一杯酒。",
+    ContentEN = "Katya gathers the ingredients at the bar and mixes herself a drink.",
+    ContentFR = "Katya rassemble les ingrédients au bar et se prépare un verre.",
+    ContentJP = "カーチャはカウンターの内側へ回ると、瓶を選び、手際よくグラスに注いでいく。",
+    ContentKR = "카지아가 바에서 재료를 찾아 직접 칵테일을 한 잔 만들었다.",
+    ContentTC = "卡嘉在吧台找齊食材，自己調了一杯酒。",
+    GUID = "C8FF76A2"
+  },
+  C8FF76CC = {
+    Content = "看好了，我给你变个魔术。",
+    ContentEN = "Watch this. Here's the fun part.",
+    ContentFR = "Regarde bien, je vais te faire un tour de magie.",
+    ContentJP = "よぉく見ててね。一回しかやらないから。",
+    ContentKR = "내가 마술 하나 보여줄 테니까, 잘 봐.",
+    ContentTC = "看好了，我給你變個魔術。",
+    GUID = "C8FF76CC"
+  },
+  C8FF76F6 = {
+    Content = "卡嘉把微型“磁暴机”放进杯子，酒液滋一声冒出热气，香味弥散开来。",
+    ContentEN = "Katya places the miniature Magnetix Drone in the drink. With a hiss, steam rises from it, carrying its aroma fills the air.",
+    ContentFR = "Katya plonge le « drone magnétique » miniature dans le verre. Le liquide grésille aussitôt, de la vapeur s’en élève et son parfum se répand dans l’air.",
+    ContentJP = "磁気ドローンがグラスの底に沈む。ぱち、と音がして、バターと香辛料の甘い湯気が立ちのぼった。",
+    ContentKR = "카지아가 초소형 '자기 폭풍 드론'을 잔에 넣자, 치익 하는 소리와 함께 은은한 향기를 띤 김이 모락모락 피어오른다.",
+    ContentTC = "卡嘉把微型「磁暴機」放進杯子，酒液滋一聲冒出熱氣，香味彌散開來。",
+    GUID = "C8FF76F6"
+  },
+  C8FF7720 = {
+    Content = "暖呼呼的热黄油朗姆酒做好了。尝尝？",
+    ContentEN = "There. Hot buttered rum. Nice and warm. Want a sip?",
+    ContentFR = "Et voilà, un bon rhum chaud au beurre bien réconfortant. Tu goûtes ?",
+    ContentJP = "ほぉら、あったかいホットバタードラムのできあがり。ひと口、どう？",
+    ContentKR = "따끈따끈 핫 버터드 럼 완성. 마셔 볼래?",
+    ContentTC = "暖呼呼的熱黃油朗姆酒做好了。嘗嘗？",
+    GUID = "C8FF7720"
+  },
+  C8FF774A = {
+    Content = "尝一小口",
+    ContentEN = "Take a sip",
+    ContentFR = "Goûter une petite gorgée",
+    ContentJP = "飲んでみる",
+    ContentKR = "한 모금 맛본다.",
+    ContentTC = "嘗一小口",
+    GUID = "C8FF774A"
+  },
+  C8FF7774 = {
+    Content = "怎么样，味道不错吧。是不是比那些冷得发苦的酒要好多了？",
+    ContentEN = "Well? Good, isn't it? Much better than all that bitter, ice-cold stuff.",
+    ContentFR = "Alors ? C’est bon, pas vrai ? C’est quand même bien meilleur que tous ces alcools froids et amers, non ?",
+    ContentJP = "どう？おいしいでしょ。冷たくて苦ぁいお酒より、こっちのほうがずっといいと思わなぁい？",
+    ContentKR = "어때? 맛 괜찮지? 너무 차가워서 이게 쓴 건지 차가운 건지 구분이 안 되는 술보다 훨씬 낫지 않아?",
+    ContentTC = "怎麼樣，味道不錯吧。是不是比那些冷得發苦的酒要好多了？",
+    GUID = "C8FF7774"
+  },
+  C8FF779E = {
+    Content = "不过真想不到，我还以为你不会喝我的酒呢……你这人还蛮有意思的嘛。",
+    ContentEN = "You know, I didn't think you'd actually drink it... You're full of surprises.",
+    ContentFR = "Mais je dois dire que je suis surprise. Je pensais que tu refuserais de boire ce que je t’avais préparé... Tu es plutôt {性别:intéressant|intéressante}, finalement.",
+    ContentJP = "……でも、ちょっと意外。私の作ったお酒なんて、飲まないと思ってたのに。あんた、なかなか面白いわねぇ。",
+    ContentKR = "그런데 내가 만들어 주는 건 안 마실 줄 알았는데, 의외네... 너, 생각보다 되게 재미있는 녀석이구나.",
+    ContentTC = "不過真想不到，我還以為你不會喝我的酒呢……你這人還蠻有意思的嘛。",
+    GUID = "C8FF779E"
+  },
+  C8FF77C8 = {
+    Content = "拒绝",
+    ContentEN = "Decline the drink",
+    ContentFR = "Refuser",
+    ContentJP = "グラスを置く",
+    ContentKR = "거절한다.",
+    ContentTC = "拒絕",
+    GUID = "C8FF77C8"
+  },
+  C8FF77F2 = {
+    Content = "不喝吗？是觉得喝了神弃者同盟的酒，让你有失身份，还是担心我在酒里下毒？",
+    ContentEN = "No? What, a drink from the Forsakens is beneath you? Or are you afraid I've poisoned it?",
+    ContentFR = "Tu n’en veux pas ? Boire un verre préparé par les Déchus serait indigne de ton rang ? Ou alors tu as peur que j’aie mis du poison dedans ?",
+    ContentJP = "飲まないの？フォーセイクン同盟の酒なんか飲めるか、って？それとも……毒でも入ってると思ったぁ？",
+    ContentKR = "안 마셔? 아~ 사람이 체면이 있잖아. 포세이큰 동맹 녀석이 만든 건 못 마시겠단 걸까? 아니면 내가 술에 독이라도 탔을까 봐 그래?",
+    ContentTC = "不喝嗎？是覺得喝了神棄者同盟的酒，讓你有失身份，還是擔心我在酒裡下毒？",
+    GUID = "C8FF77F2"
+  },
+  C8FF781C = {
+    Content = "不，我只是在好奇，你这么大费周章地忙了一通，是为什么呢？",
+    ContentEN = "No. I'm just wondering why you've gone to all this trouble.",
+    ContentFR = "Non. Je me demande juste pourquoi tu t’es donné tant de mal pour tout ça.",
+    ContentJP = "いや、どうしてここまで手間をかけるのか、気になっただけ。",
+    ContentKR = "아니, 그냥 궁금해서 그래. 대체 뭐 때문에 나한테 이렇게까지 공을 들이는 거야?",
+    ContentTC = "不，我只是在好奇，你這麼大費周章地忙了一通，是為什麼呢？",
+    GUID = "C8FF781C"
+  },
+  C8FF7846 = {
+    Content = "好吧，看来你更喜欢开门见山的说话方式。",
+    ContentEN = "Ah. You want me to get to the point.",
+    ContentFR = "D’accord. On dirait que tu préfères qu’on aille droit au but.",
+    ContentJP = "はいはい。回りくどいのはお嫌い、ってわけね。",
+    ContentKR = "알겠어. 넌 빙빙 돌려 말하는 걸 별로 안 좋아하는 모양이구나.",
+    ContentTC = "好吧，看來你更喜歡開門見山的說話方式。",
+    GUID = "C8FF7846"
+  },
+  C8FF7870 = {
+    Content = "那我就直说了，你愿不愿意加入神弃者同盟，和我们成为并肩作战的同伴？",
+    ContentEN = "Then here it is. Will you join the Forsakens and fight alongside us?",
+    ContentFR = "Alors je vais être directe : ça te dirait de rejoindre les Déchus et de combattre à nos côtés ?",
+    ContentJP = "じゃあ、はっきり聞くわ。フォーセイクン同盟に入らなぁい？私たちと一緒に戦う仲間になってほしいの。",
+    ContentKR = "그러면 물어볼게. 너 말이야, 포세이큰 동맹에 들어와서, 우리랑 힘을 합쳐 싸우는 동료가 되지 않을래?",
+    ContentTC = "那我就直說了，你願不願意加入神棄者同盟，和我們成為並肩作戰的同伴？",
+    GUID = "C8FF7870"
+  },
+  C8FF789A = {
+    Content = "太幼稚了，我可不是会被一个玩具随随便便骗走的小孩子。",
+    ContentEN = "Please. I'm not a kid you can win over with a toy.",
+    ContentFR = "C’est vraiment puéril. Je ne suis pas du genre à me laisser amadouer par un simple jouet.",
+    ContentJP = "酒とおもちゃで釣れるほど、安くないよ。",
+    ContentKR = "어린애 같은 제안이네. 그런데 난 장난감 하나에 쉽게 넘어갈 꼬마는 아니거든.",
+    ContentTC = "太幼稚了，我可不是會被一個玩具隨隨便便騙走的小孩子。",
+    GUID = "C8FF789A"
+  },
+  C8FF78C4 = {
+    Content = "哈哈哈，我还从来没听过有人把磁暴机称作“玩具”的呢。一般人光是看到就已经害怕得开始发抖，或者抱头鼠窜了。这样看来，你和我果然很合得来。",
+    ContentEN = "Ha! You call a Magnetix Drone a \"toy\"? That's a first. Most people take one look and either start shaking or run for their lives. Mm. I knew we'd get along.",
+    ContentFR = "Hahaha ! C’est bien la première fois que j’entends quelqu’un traiter un drone magnétique de « jouet ». La plupart des gens se mettent à trembler rien qu’en le voyant ou prennent leurs jambes à leur cou. Décidément, toi et moi, on est vraiment {性别:faits|faites} pour s’entendre.",
+    ContentJP = "アハハ！ソレを「おもちゃ」だなんて、初めて聞いたわ。普通は見ただけで震え上がるか、尻尾を巻いて逃げ出すのに。やっぱり私たち、気が合うじゃなぁい。",
+    ContentKR = "하하하, 자기 폭풍 드론을 '장난감'이라고 부르는 사람은 네가 처음이야. 보통은 보기만 해도 벌벌 떨거나 꽁지가 빠지게 도망치거든. 이런 걸 보면, 너랑 난 역시 되게 잘 맞아.",
+    ContentTC = "哈哈哈，我還從來沒聽過有人把磁暴機稱作「玩具」的呢。一般人光是看到就已經害怕得開始發抖，或者抱頭鼠竄了。這樣看來，你和我果然很合得來。",
+    GUID = "C8FF78C4"
+  },
+  C8FF78EE = {
+    Content = "这个小家伙和磁暴机是一个原理造出来的，但只能用来加热饮品。",
+    ContentEN = "This little thing uses the same tech as a Magnetix Drone. All it does is heat drinks, though.",
+    ContentFR = "Ce petit appareil repose sur le même principe qu’un drone magnétique, sauf qu’il ne peut servir qu’à réchauffer des boissons.",
+    ContentJP = "ね、そのドローン、捨てないでよね。お酒だけじゃなくて、お茶でもミルクでも、あっためられるから。",
+    ContentKR = "이 조그만 녀석도 자기 폭풍 드론하고 똑같은 원리로 만들어졌지만, 얘로는 마실 거 좀 데우는 게 고작이야.",
+    ContentTC = "這個小傢伙和磁暴機是一個原理造出來的，但只能用來加熱飲品。",
+    GUID = "C8FF78EE"
+  },
+  C8FF7918 = {
+    Content = "不得不说，海伯利亚炼金院里还勉强有几个不那么草包的家伙。",
+    ContentEN = "I have to admit, there are a few people at the Alchemy Academy of Hyperborea who aren't complete idiots.",
+    ContentFR = "Je dois bien reconnaître qu’à l’Académie d’Alchimie d’Hyperborea, il reste encore quelques types qui ne sont pas complètement bons à rien.",
+    ContentJP = "ヒュペリア錬金院にも、少しは頭の使えるやつがいるのよねぇ。",
+    ContentKR = "솔직히, 휘페르보레아의 연금원에 죄다 얼간이들만 모여 있는 건 아니더라고.",
+    ContentTC = "不得不說，海伯利亞煉金院裡還勉強有幾個不那麼草包的傢伙。",
+    GUID = "C8FF7918"
+  },
+  C8FF7942 = {
+    Content = "可惜他们把仅存的脑容量都用在发明战争机器上了……你看，只要稍稍调转方向，磁暴机马上就能变成造福可怜人的好东西。",
+    ContentEN = "Shame they waste all that brainpower on weapons... Put the same tech to better use, and you can make handy little gadgets like this that actually make life easier.",
+    ContentFR = "Dommage qu’ils aient consacré le peu de cervelle qu’ils avaient à inventer des machines de guerre... Tu vois ? Il suffit de changer un peu la façon de s’en servir pour transformer un drone magnétique en quelque chose qui améliore vraiment la vie des gens.",
+    ContentJP = "もっとも、その乏しいおつむを、戦争の道具を作ることにしか使わないんだから。ほら、ちょっと発想を変えるだけで、磁気ドローンだって恵まれない人たちの役に立つのに。",
+    ContentKR = "그나마 좀 돌아가는 머리를 전쟁 기계 발명하는 데 써 버렸다는 게 문제지만... 이거 봐. 발상만 조금 바꾸면, 자기 폭풍 드론도 사람들 생활에 도움이 되는 물건이 되잖아.",
+    ContentTC = "可惜他們把僅存的腦容量都用在發明戰爭機器上了……你看，只要稍稍調轉方向，磁暴機馬上就能變成造福可憐人的好東西。",
+    GUID = "C8FF7942"
+  },
+  C8FF796C = {
+    Content = "谁不想在冬天喝上一杯暖和的呢，你说是不是？",
+    ContentEN = "Hard to say no to a hot drink on a day like this, right?",
+    ContentFR = "Qui refuserait une boisson bien chaude en plein hiver, hein ?",
+    ContentJP = "寒い冬には、誰だってあったかいものを飲みたいでしょ？あんただって、そうじゃない。",
+    ContentKR = "겨울에 따끈따끈한 음료 마시는 걸 싫어할 사람이 어디 있겠어? 안 그래?",
+    ContentTC = "誰不想在冬天喝上一杯暖和的呢，你說是不是？",
+    GUID = "C8FF796C"
+  },
+  C8FF7996 = {
+    Content = "哎呀呀，是时候该走了。这个小东西就留给你吧，这样你每次喝到热饮就总会想起我——神弃者同盟期待你的加入。",
+    ContentEN = "Anyway, I'd better get going. Keep it. Next time you use it, you can think of me. And while you're at it, give my offer some thought. We could use someone like you.",
+    ContentFR = "Oh là là, il est déjà temps que j’y aille. Je te laisse ce petit appareil. Comme ça, chaque fois que tu boiras quelque chose de chaud, tu penseras à moi... Les Déchus attendent toujours que tu nous rejoignes.",
+    ContentJP = "あぁら、もうこんな時間。この子は置いていくわね。これで、あったかいものを飲むたびに私を思い出すでしょ？同盟で、あんたが来るのを待ってるわね。",
+    ContentKR = "어머나, 이제 슬슬 가야겠네. 따뜻한 걸 마실 때마다 나 생각나라고, 이 조그만 건 여기 두고 갈게... 포세이큰 동맹은, 언제나 널 환영한다는 거 잊지 마.",
+    ContentTC = "哎呀呀，是時候該走了。這個小東西就留給你吧，這樣你每次喝到熱飲就總會想起我——神棄者同盟期待你的加入。",
+    GUID = "C8FF7996"
+  },
+  C8FF79C0 = {
+    Content = "对了，希望我们下次见面时，你能向我问好，而不是说“你是怎么进来的”这种让人伤心的话。",
+    ContentEN = "Oh, and when I drop by again, just say hello. Spare me another hurtful \"How did you get in?\"",
+    ContentFR = "Ah, et j’espère que la prochaine fois qu’on se verra, tu penseras à me dire bonjour au lieu de m’accueillir avec un cruel « Comment t’es entrée ? ».",
+    ContentJP = "あ、次に会ったら、ちゃんとご挨拶してよね。「どうやって入ってきた？」なんて、傷つくこと言わないで。",
+    ContentKR = "참, 다음에 만날 때는 \"여긴 어떻게 들어온 거야?\" 같은 서운한 소리 말고, 살갑게 인사라도 해 줬으면 좋겠어.",
+    ContentTC = "對了，希望我們下次見面時，你能向我問好，而不是說「你是怎麼進來的」這種讓人傷心的話。",
+    GUID = "C8FF79C0"
+  },
+  C8FF831A = {
+    Content = "又见面了。最近过得怎么样，有没有什么新鲜事？",
+    ContentEN = "Well, hello again. How've you been? Anything new?",
+    ContentFR = "On se retrouve. Alors, comment ça va ces derniers temps ? Du nouveau ?",
+    ContentJP = "あぁら、今日は追い出さないの？それとも、追い出す台詞を考え中？",
+    ContentKR = "또 만났네. 요즘엔 어떻게 지내? 재미있는 일이라도 있었어?",
+    ContentTC = "又見面了。最近過得怎麼樣，有沒有什麼新鮮事？",
+    GUID = "C8FF831A"
+  },
+  C8FF8344 = {
+    Content = "你又来干什么？",
+    ContentEN = "What do you want this time?",
+    ContentFR = "Qu’est-ce que tu viens encore faire ici ?",
+    ContentJP = "まず、用件を聞こうと思って。",
+    ContentKR = "또 뭐 하러 온 거야?",
+    ContentTC = "你又來幹什麼？",
+    GUID = "C8FF8344"
+  },
+  C8FF836E = {
+    Content = "唔，只是碰巧路过，想着你这里的酒不错，以及看看你有没有回心转意。",
+    ContentEN = "Oh, I was in the neighbourhood, and then I remembered the drinks here were pretty good... figured I'd drop by and see if you'd changed your mind.",
+    ContentFR = "Hmm, je passais simplement dans le coin. Je me suis dit que tu servais de bons alcools... et je voulais voir si tu avais changé d’avis.",
+    ContentJP = "たまたま近くを通ったの。ここのお酒、おいしかったなぁって。それに、そろそろ気が変わったかなと思ってね。",
+    ContentKR = "음, 마침 지나가던 길에 여기 술 생각도 나고, 혹시 네 마음이 바뀌었나 보려고 왔지.",
+    ContentTC = "唔，只是碰巧路過，想著你這裡的酒不錯，以及看看你有沒有回心轉意。",
+    GUID = "C8FF836E"
+  },
+  C8FF8398 = {
+    Content = "如果你有这个意愿，我可以代表神弃者同盟向你发出正式的邀约。",
+    ContentEN = "If you're interested, I can make you a formal offer on behalf of the Forsakens.",
+    ContentFR = "Si c’est le cas, je peux t’adresser une invitation officielle au nom des Déchus.",
+    ContentJP = "その気があるなら、フォーセイクン同盟を代表して、正式にお誘いしてあげるわよ。",
+    ContentKR = "네가 우리 동료가 되겠다고 마음만 먹으면, 내가 포세이큰 동맹을 대표해서 너한테 정식으로 제안을 보낼 수도 있어.",
+    ContentTC = "如果你有這個意願，我可以代表神棄者同盟向你發出正式的邀約。",
+    GUID = "C8FF8398"
+  },
+  C8FF83C2 = {
+    Content = "没有这个必要。",
+    ContentEN = "That won't be necessary.",
+    ContentFR = "Pas la peine.",
+    ContentJP = "返事は変わらない。",
+    ContentKR = "그럴 필요 없어.",
+    ContentTC = "沒有這個必要。",
+    GUID = "C8FF83C2"
+  },
+  C8FF83EC = {
+    Content = "这么抗拒吗，比起我们，我以为你会更讨厌帝国十三军团。",
+    ContentEN = "We're that bad, huh? I thought you hated the Empire's 13th Legion more than us.",
+    ContentFR = "À ce point-là ? Je pensais pourtant que tu détestais encore plus la XIIIᵉ Légion que nous.",
+    ContentJP = "ふぅん？私たちより、第十三軍団のほうがお嫌いだと思ってたけど。",
+    ContentKR = "그렇게까지 싫어? 난 네가 우리보단 제국 제13군단을 더 싫어하는 줄 알았거든.",
+    ContentTC = "這麼抗拒嗎，比起我們，我以為你會更討厭帝國十三軍團。",
+    GUID = "C8FF83EC"
+  },
+  C8FF8416 = {
+    Content = "毕竟世上恶人千千万，可不是个个都顶着神弃者同盟的名号的，你说对不对？",
+    ContentEN = "Come on. There are plenty of worse people out there. We're hardly the only villains around.",
+    ContentFR = "Après tout, le monde ne manque pas de salauds, et ils ne se réclament pas tous des Déchus, tu ne crois pas ?",
+    ContentJP = "悪党なんて、世の中にいくらでもいるもの。みんながみんな、同盟の看板を背負ってるわけじゃないでしょ？",
+    ContentKR = "세상에 나쁜 놈들이 얼마나 많은데, 녀석들이 죄다 우리 포세이큰 동맹 소속인 건 아니잖아? 내 말이 틀려?",
+    ContentTC = "畢竟世上惡人千千萬，可不是個個都頂著神棄者同盟的名號的，你說對不對？",
+    GUID = "C8FF8416"
+  },
+  C8FF8440 = {
+    Content = "比起我，我以为你们会更愿意把注意力放到帝国军团身上。",
+    ContentEN = "I'd have thought you'd be more concerned with the Empire's Legions.",
+    ContentFR = "Je pensais que les légions impériales méritaient davantage votre attention que moi.",
+    ContentJP = "お誘いより、帝国軍でも見張ってた方がいいんじゃないの？",
+    ContentKR = "내가 아니라 제국의 군단에 신경을 더 많이 쓸 줄 알았는데, 아니네.",
+    ContentTC = "比起我，我以為你們會更願意把注意力放到帝國軍團身上。",
+    GUID = "C8FF8440"
+  },
+  C8FF846A = {
+    Content = "哦，仇敌永远不会比伙伴更值得关注，更何况是一位像你这样……勇敢仗义、敢想敢做的同伴。",
+    ContentEN = "Oh? Enemies are never as interesting as allies. Especially someone like you... brave, loyal, with ideals of your own and the nerve to act on them.",
+    ContentFR = "Oh ? Un ennemi ne mérite jamais autant d’attention qu’un allié. Surtout {性别:un allié|une alliée} comme toi... {性别:courageux, loyal et toujours prêt|courageuse, loyale et toujours prête} à passer à l’action.",
+    ContentJP = "あぁら？敵のことより、お仲間のほうが大事でしょ。勇気があって、義理も通して、やるとなったら大胆で……あんたみたいな人なら、なおさらねぇ。",
+    ContentKR = "어? 적보단 동료가 훨씬 더 신경 쓸 가치가 있는 법인걸. 게다가 너처럼... 용감하고, 의리 있고, 행동력 좋은 동료라면 더더욱.",
+    ContentTC = "哦，仇敵永遠不會比夥伴更值得關注，更何況是一位像你這樣……勇敢仗義、敢想敢做的同伴。",
+    GUID = "C8FF846A"
+  },
+  C8FF8494 = {
+    Content = "卡嘉捧起酒喝了一口。",
+    ContentEN = "Katya lifts her glass and takes a sip.",
+    ContentFR = "Katya porte son verre à ses lèvres et en boit une gorgée.",
+    ContentJP = "カーチャはグラスを持ち上げ、酒をひと口含んだ。",
+    ContentKR = "카지아가 잔을 들고 술을 한 모금 마셨다.",
+    ContentTC = "卡嘉捧起酒喝了一口。",
+    GUID = "C8FF8494"
+  },
+  C8FF84BE = {
+    Content = "{nickname}，在你眼里，我是什么样的人呢？",
+    ContentEN = "{nickname}, what kind of person do you think I am?",
+    ContentFR = "{nickname}, à tes yeux, quel genre de personne suis-je ?",
+    ContentJP = "ねぇ。あんたから見て、私はどんな人？",
+    ContentKR = "{nickname}, 네가 보기에 난 어떤 사람이야?",
+    ContentTC = "{nickname}，在你眼裡，我是什麼樣的人呢？",
+    GUID = "C8FF84BE"
+  },
+  C8FF84E8 = {
+    Content = "反正不是好人。",
+    ContentEN = "Not a good one, that's for sure.",
+    ContentFR = "En tout cas, pas quelqu’un de bien.",
+    ContentJP = "少なくとも、いい人ではない。",
+    ContentKR = "일단 착한 사람은 아니야.",
+    ContentTC = "反正不是好人。",
+    GUID = "C8FF84E8"
+  },
+  C8FF8512 = {
+    Content = "唔，虽然我确实称不上好人，但从你这里听到，还真是有些令人失望。上次我们聊得挺愉快的，我以为你会有些更积极的评价呢。",
+    ContentEN = "Hmm... I won't pretend I'm a good person, but that's still a little disappointing. After our lovely chat last time, I thought you might have something nicer to say.",
+    ContentFR = "Hmm... C’est vrai que je ne suis pas vraiment quelqu’un de bien, mais l’entendre de ta bouche, c’est tout de même un peu décevant. On avait pourtant passé un bon moment la dernière fois. Je pensais que tu aurais quelque chose d’un peu plus flatteur à dire sur moi.",
+    ContentJP = "アハ、言うねぇ。でも、少し落ちこむなぁ。前はあんなに楽しくおしゃべりしたのに、もう少し褒めてくれてもよくなぁい？",
+    ContentKR = "음, 나도 같은 생각이긴 하지만, 너한테서 그런 얘기를 들으니까 역시 많이 섭섭하네. 저번에 제법 즐겁게 대화를 나눴으니까, 조금 더 나은 평가를 기대했는데 말이지.",
+    ContentTC = "唔，雖然我確實稱不上好人，但從你這裡聽到，還真是有些令人失望。上次我們聊得挺愉快的，我以為你會有些更積極的評價呢。",
+    GUID = "C8FF8512"
+  },
+  C8FF853C = {
+    Content = "不如这样，我们来玩个小游戏，看看我和你，究竟谁更像好人。",
+    ContentEN = "Let's play a little game, then. Let's see which one of us is really the good person here.",
+    ContentFR = "Et si on faisait un petit jeu ? Histoire de voir qui de nous deux ressemble le plus à quelqu’un de bien.",
+    ContentJP = "ちょっと付き合って。つまらない正解はなしね。あんたならどうするか、それが聞きたいの。",
+    ContentKR = "있잖아. 나랑 간단히 게임 하나 해서, 너랑 나 중에 누가 더 착한 사람인지 확인해 보자.",
+    ContentTC = "不如這樣，我們來玩個小遊戲，看看我和你，究竟誰更像好人。",
+    GUID = "C8FF853C"
+  },
+  C8FF8566 = {
+    Content = "听着，如果我出五千银币，用来换你的一条腿，你会怎么选？",
+    ContentEN = "Say I offered you five thousand silver coins for one of your legs. Would you take the deal?",
+    ContentFR = "Écoute. Si je t’offrais cinq mille pièces d’argent en échange d’une de tes jambes, tu choisirais quoi ?",
+    ContentJP = "目の前で、小さな子がパンを盗んだ。店のおじさんはかんかん。あんたなら、まずどうする？",
+    ContentKR = "만약에, 내가 너한테 5,000실버를 줄 테니까 네 다리를 하나 달라고 한다면, 어떡할 거야?",
+    ContentTC = "聽著，如果我出五千銀幣，用來換你的一條腿，你會怎麼選？",
+    GUID = "C8FF8566"
+  },
+  C8FF8590 = {
+    Content = "我要腿。",
+    ContentEN = "I'll keep my leg.",
+    ContentFR = "Je garde ma jambe.",
+    ContentJP = "自分が代金を払う。",
+    ContentKR = "돈 안 받고, 다리 안 줄래.",
+    ContentTC = "我要腿。",
+    GUID = "C8FF8590"
+  },
+  C8FF85BA = {
+    Content = "五千银币可不是一个小数目哦，只是用一条腿换，还是很划算的吧。",
+    ContentEN = "Five thousand silver coins is a lot of money, you know. For one leg? That's not a bad deal.",
+    ContentFR = "Cinq mille pièces d’argent, ce n’est pas rien. Pour une seule jambe, c’est plutôt une bonne affaire, non ?",
+    ContentJP = "あぁ、優しぃ。お財布を開けば、どっちも笑顔。あんたも気分がいい。いいことずくめね。",
+    ContentKR = "5,000실버는 꽤 큰 돈이잖아. 다리 하나에 그 정도면, 상당히 괜찮은 거래일 텐데.",
+    ContentTC = "五千銀幣可不是一個小數目哦，只是用一條腿換，還是很划算的吧。",
+    GUID = "C8FF85BA"
+  },
+  C8FF85E4 = {
+    Content = "我要银币。",
+    ContentEN = "I'll take the money.",
+    ContentFR = "Je prends les pièces.",
+    ContentJP = "子どもを逃がす。",
+    ContentKR = "그 정도 돈이면 다리는 줄게.",
+    ContentTC = "我要銀幣。",
+    GUID = "C8FF85E4"
+  },
+  C8FF860E = {
+    Content = "真的吗？我这儿刚好有五千银币，你准备用哪条腿来换呢？",
+    ContentEN = "Really? I've got five thousand right here. So... which leg do I get?",
+    ContentFR = "Vraiment ? Ça tombe bien, j’ai justement cinq mille pièces d’argent sur moi. Alors, tu comptes me donner laquelle ?",
+    ContentJP = "アハ。今、さらっと泥棒の味方したわね。いいの？私と気が合っちゃうけど。",
+    ContentKR = "정말? 마침 나한테 딱 5,000실버가 있는데, 그럼 어느 쪽 다리를 줄래?",
+    ContentTC = "真的嗎？我這兒剛好有五千銀幣，你準備用哪條腿來換呢？",
+    GUID = "C8FF860E"
+  },
+  C8FF8638 = {
+    Content = "好吧好吧，下一个问题。如果给你五千银币，让你砍下别人的一条腿，你会不会去做呢？",
+    ContentEN = "All right. Next question. Would you cut off someone else's leg for five thousand silver coins?",
+    ContentFR = "D’accord, d’accord. Question suivante. Si je te donnais cinq mille pièces d’argent pour couper une jambe à quelqu’un d’autre, tu le ferais ?",
+    ContentJP = "じゃあ、続きを。子どもが盗んだのは、腹ペコだったから。雇い主が、約束のお給金を払ってくれないの。",
+    ContentKR = "좋아, 알겠어. 그러면 다음 질문으로 넘어가자. 너한테 5,000실버를 줄 테니까 다른 사람 다리를 자르라고 하면, 어떡할래?",
+    ContentTC = "好吧好吧，下一個問題。如果給你五千銀幣，讓你砍下別人的一條腿，你會不會去做呢？",
+    GUID = "C8FF8638"
+  },
+  C8FF8662 = {
+    Content = "你不该做这种假设。",
+    ContentEN = "You shouldn't even be asking that.",
+    ContentFR = "Tu ne devrais même pas poser ce genre de question.",
+    ContentJP = "だったら、雇い主から取り返す。",
+    ContentKR = "그런 가정부터가 잘못된 거야.",
+    ContentTC = "你不該做這種假設。",
+    GUID = "C8FF8662"
+  },
+  C8FF868C = {
+    Content = "啊——无聊透顶！只是和你玩个游戏而已。更何况，我们在这里说破天了也不会真的有人少一条腿，不是吗。",
+    ContentEN = "Oh, you're no fun. It's only a game. We can talk about it all day. No one's actually losing a leg.",
+    ContentFR = "Aah... tu es d’un ennui ! Ce n’est qu’un jeu. Et puis, on aura beau en discuter pendant des heures, personne ne perdra vraiment une jambe ici, pas vrai ?",
+    ContentJP = "うん、うん。悪いやつから、返してもらわなきゃ。ここまでは話が早くて助かるわ。",
+    ContentKR = "어휴! 따분하기는! 우린 그냥 게임 중인 거야. 여기서 아무리 이런 얘기를 해 봤자, 실제로 다리 하나 없어지는 사람이 나오는 것도 아니잖아?",
+    ContentTC = "啊——無聊透頂！只是和你玩個遊戲而已。更何況，我們在這裡說破天了也不會真的有人少一條腿，不是嗎。",
+    GUID = "C8FF868C"
+  },
+  C8FF86B6 = {
+    Content = "唔，那么再稍微变化一下条件吧。如果你愿意砍下他一条腿，不仅你能得到这笔钱，他也能赚五百银币，这时你会怎么选呢？",
+    ContentEN = "Hmm... Let's tweak the deal. You cut off their leg, you get your five thousand, and they get five hundred too. How about that?",
+    ContentFR = "Hmm... Alors changeons encore un peu les conditions. Si tu acceptes de lui couper une jambe, non seulement tu toucheras les cinq mille pièces, mais lui aussi en recevra cinq cents. Et là, tu choisis quoi ?",
+    ContentJP = "ところがその旦那様、毎週、貧しい人にパンを山ほど配ってるの。みんな大好きな、慈善家さん。",
+    ContentKR = "음, 그러면 조건을 살짝만 바꿔 보자. 네가 그 사람 다리를 자르면, 넌 네 몫을, 그 사람은 500실버를 벌 수 있다고 가정해 봐. 그땐 어떻게 할 건데?",
+    ContentTC = "唔，那麼再稍微變化一下條件吧。如果你願意砍下他一條腿，不僅你能得到這筆錢，他也能賺五百銀幣，這時你會怎麼選呢？",
+    GUID = "C8FF86B6"
+  },
+  C8FF86E0 = {
+    Content = "这两者之间一点儿区别也没有。",
+    ContentEN = "That doesn't change anything.",
+    ContentFR = "Ça ne change absolument rien.",
+    ContentJP = "寄付をしていても、払うものは払うべきだ。",
+    ContentKR = "아까 얘기했던 조건이랑 별반 다를 게 없잖아.",
+    ContentTC = "這兩者之間一點兒區別也沒有。",
+    GUID = "C8FF86E0"
+  },
+  C8FF870A = {
+    Content = "没区别吗？这当然不一样。这个人愿意赚这五百银币，他可不在意这条腿。",
+    ContentEN = "Doesn't it? It makes a difference to them. They want the money, and they're willing to give up a leg for it.",
+    ContentFR = "Ça ne change rien ? Bien sûr que si. Lui, il veut ces cinq cents pièces. Sa jambe, il s’en fiche.",
+    ContentJP = "でしょ？ところが、子どもがそう言ったら、今度は「恩知らず」。パンを恵んでもらって、まだ欲張るのかって。",
+    ContentKR = "다를 게 없다고? 전혀 달라. 그 사람은 다리 따윈 어떻게 되든, 500실버가 너무나도 간절한 사람이니까.",
+    ContentTC = "沒區別嗎？這當然不一樣。這個人願意賺這五百銀幣，他可不在意這條腿。",
+    GUID = "C8FF870A"
+  },
+  C8FF8734 = {
+    Content = "所以现在决定权完全在你了。世间最善良的狩月人啊，你愿不愿意施舍他一个机会，让他得到梦寐以求的五百银币呢？",
+    ContentEN = "So now it's your call. As the kindest Phoxhunter in the world, surely you wouldn't deny them the five hundred they want so badly, would you?",
+    ContentFR = "Alors maintenant, la décision t’appartient entièrement. Ô {性别:Chasseur de Phoxène|Chasseuse de Phoxène} au grand cœur, daigneras-tu lui accorder cette chance de gagner les cinq cents pièces dont il rêve tant ?",
+    ContentJP = "そこへ兵隊さんのご到着。さて、捕まったのは？優しい旦那様？それとも、あの子？",
+    ContentKR = "그러니까 결국엔 네 선택에 달려 있단 거지. 이 세상에서 제일 착한 월석 사냥꾼, 500실버가 간절한 사람한테 그 돈을 벌 수 있는 기회를 쥐여 주겠어?",
+    ContentTC = "所以現在決定權完全在你了。世間最善良的狩月人啊，你願不願意施捨他一個機會，讓他得到夢寐以求的五百銀幣呢？",
+    GUID = "C8FF8734"
+  },
+  C8FF875E = {
+    Content = "不会有这样的人。",
+    ContentEN = "No one would give up a leg for five hundred silver coins.",
+    ContentFR = "Personne n’accepterait ça.",
+    ContentJP = "……子どものほう？",
+    ContentKR = "그런 사람이 어디 있다고 그래.",
+    ContentTC = "不會有這樣的人。",
+    GUID = "C8FF875E"
+  },
+  C8FF8788 = {
+    Content = "啊，与其说没有这样的人，不如说是你还没遇见过吧。",
+    ContentEN = "Oh, you'd be surprised. You just haven't met anyone desperate enough yet.",
+    ContentFR = "Ah, ce n’est pas qu’il n’y en a pas. C’est simplement que tu n’en as encore jamais rencontré.",
+    ContentJP = "ぴんぽぉん。あら、ちゃんとわかってるじゃない。あんた、実はこのお話、知ってた？",
+    ContentKR = "아, 없는 게 아니야. 네가 아직 그런 사람을 못 만나 본 거지.",
+    ContentTC = "啊，與其說沒有這樣的人，不如說是你還沒遇見過吧。",
+    GUID = "C8FF8788"
+  },
+  C8FF87B2 = {
+    Content = "这样的人在海伯利亚帝国可不少见。别说五百银币了，即使是五枚银币也有人会愿意献出自己一条腿的。",
+    ContentEN = "Plenty of people in the Hyperborean Empire would. Forget five hundred. Some would give up a leg for five.",
+    ContentFR = "Des gens comme ça, il y en a beaucoup dans l’Empire Hyperboréen. Cinq cents pièces ? Certains seraient prêts à sacrifier une jambe pour seulement cinq pièces d’argent.",
+    ContentJP = "ヒュペリアじゃ、珍しくもないお話よ。盗んだパンは一つ。踏み倒されたお給金で買えるパンは、いくつでしょうねぇ。",
+    ContentKR = "휘페르보레아 제국에 널리고 널린 게 그런 사람들인걸. 500실버는 무슨, 고작 5실버만 줘도 자기 다리를 하나 내놓단 사람이 있단 거야.",
+    ContentTC = "這樣的人在海伯利亞帝國可不少見。別說五百銀幣了，即使是五枚銀幣也有人會願意獻出自己一條腿的。",
+    GUID = "C8FF87B2"
+  },
+  C8FF87DC = {
+    Content = "看来你自己也还从没有落到这样的境地里过，真是幸运啊。能赚到钱活下去，一条腿又算什么呢。",
+    ContentEN = "Sounds like you've never been that desperate yourself. Lucky you. When five hundred silver coins could keep you alive, losing a leg can start to seem like a price worth paying.",
+    ContentFR = "On dirait que toi non plus, tu n’as jamais eu à vivre ce genre de situation. Quelle chance. Quand cet argent peut te permettre de rester en vie, qu’est-ce qu’une jambe, au fond ?",
+    ContentJP = "旦那様は何をしたと思う？捕まった子にもパンを一つくださったの。「これで反省しなさい」って。",
+    ContentKR = "넌 운이 좋아서, 아직 그런 처지가 돼 본 적은 없나 보네. 돈을 벌어서 먹고살아야 하는데, 다리 하나쯤이야 뭐가 대수겠어.",
+    ContentTC = "看來你自己也還從沒有落到這樣的境地裡過，真是幸運啊。能賺到錢活下去，一條腿又算什麼呢。",
+    GUID = "C8FF87DC"
+  },
+  C8FF8806 = {
+    Content = "好了，现在来回答我的问题吧。你愿不愿意做一回大善人，满足他们赚到钱，然后活下去的心愿呢？",
+    ContentEN = "So, what's your answer? Will you do the decent thing when selling that leg might be their only way to stay alive?",
+    ContentFR = "Bien. Maintenant, réponds-moi. Tu accepterais de jouer {性别:le grand bienfaiteur|la grande bienfaitrice} et de leur permettre de gagner de quoi continuer à vivre ?",
+    ContentJP = "ね、立派な善人でしょ？あんたも一緒に褒めてあげる？「お優しいですねぇ」って。",
+    ContentKR = "자, 이제 내 질문에 대답해 봐. 아주아주 착한 사람 노릇 한번 해 볼래? 먹고살기 위해 돈을 벌고 싶단 그 사람들의 소원을 들어주는 거야.",
+    ContentTC = "好了，現在來回答我的問題吧。你願不願意做一回大善人，滿足他們賺到錢，然後活下去的心願呢？",
+    GUID = "C8FF8806"
+  },
+  C8FF8830 = {
+    Content = "（拒绝。）",
+    ContentEN = "No.",
+    ContentFR = "Refuser",
+    ContentJP = "それを善意とは呼びたくない。",
+    ContentKR = "(소원을 들어주지 않는다.)",
+    ContentTC = "（拒絕。）",
+    GUID = "C8FF8830"
+  },
+  C8FF885A = {
+    Content = "真是出乎意料的回答，我开始有点欣赏你了。看来你和我一样，都做不成善良人。",
+    ContentEN = "Well, I wasn't expecting that. I'm starting to admire you. Maybe neither of us is all that kind after all.",
+    ContentFR = "Voilà une réponse à laquelle je ne m’attendais pas. Je commence presque à t’apprécier. On dirait que toi et moi, on ne sera jamais des gens de bien.",
+    ContentJP = "フフ。そんな顔しちゃって。じゃ、あんたもあの街じゃ悪いやつだ。善人の評判、傷つけちゃったもの。",
+    ContentKR = "이런 대답이 나올 줄은 정말 몰랐는데. 나 슬슬 네가 마음에 들기 시작했어. 너도 나처럼 착한 사람은 못 하겠구나.",
+    ContentTC = "真是出乎意料的回答，我開始有點欣賞你了。看來你和我一樣，都做不成善良人。",
+    GUID = "C8FF885A"
+  },
+  C8FF8884 = {
+    Content = "来吧，让我们一起干了这杯，敬这个世上的恶棍！",
+    ContentEN = "Bottoms up. Here's to all the villains in the world!",
+    ContentFR = "Allez, vidons ce verre ensemble. À tous les salauds de ce monde !",
+    ContentJP = "乾杯。私とあんたと、お行儀の悪い子どもたちに。",
+    ContentKR = "자, 같이 건배하자. 이 세상의 악당들을 위하여!",
+    ContentTC = "來吧，讓我們一起乾了這杯，敬這個世上的惡棍！",
+    GUID = "C8FF8884"
+  },
+  C8FF88AE = {
+    Content = "（同意。）",
+    ContentEN = "Yes.",
+    ContentFR = "Accepter",
+    ContentJP = "それでも、パンで助かる人はいる。",
+    ContentKR = "(소원을 들어준다.)",
+    ContentTC = "（同意。）",
+    GUID = "C8FF88AE"
+  },
+  C8FF88D8 = {
+    Content = "真是出乎意料的回答，简直让人刮目相看呢。看来你和海伯利亚的官员老爷们一样，都是大善人。",
+    ContentEN = "Well, now. I wasn't expecting that. A kind soul after all, aren't you? Just like those ever-so-charitable Imperial officials.",
+    ContentFR = "Voilà une réponse à laquelle je ne m’attendais pas. Tu me surprends, vraiment. On dirait que tu es comme ces messieurs les fonctionnaires de l’Empire Hyperboréen : {性别:un grand bienfaiteur|une grande bienfaitrice}.",
+    ContentJP = "……そうね。ごもっとも。今日のパンがなくちゃ、明日まで怒っていられないものね。",
+    ContentKR = "이런 대답을 할 줄은 몰랐네. 사람이 확 달라 보이는걸. 너도 휘페르보레아 제국의 높으신 분들처럼 착해빠진 사람이었구나.",
+    ContentTC = "真是出乎意料的回答，簡直讓人刮目相看呢。看來你和海伯利亞的官員老爺們一樣，都是大善人。",
+    GUID = "C8FF88D8"
+  },
+  C8FF8902 = {
+    Content = "这杯酒还是我自己干了吧，想来大善人也看不上我的这点东西。",
+    ContentEN = "I'll finish this one myself, then. Surely a kind soul like you wouldn't care for anything I have to offer.",
+    ContentFR = "Je vais donc finir ce verre toute seule. {性别:Un grand bienfaiteur|Une grande bienfaitrice} comme toi n’a sûrement que faire de ce que j’ai à offrir.",
+    ContentJP = "でも私は、あの子に「ありがとう」なんて言わせたくないわ。この一杯は、その子の分。",
+    ContentKR = "이 술은 나 혼자 마셔야겠다. 그렇게나 착하신 분은 내 술 따윈 눈에 차지도 않을 테니까.",
+    ContentTC = "這杯酒還是我自己乾了吧，想來大善人也看不上我的這點東西。",
+    GUID = "C8FF8902"
+  },
+  C8FF9382 = {
+    Content = "好久不见。这次我就不客气了，你要不要也来一杯？",
+    ContentEN = "Been a while, huh? Thought I'd help myself this time. Want one?",
+    ContentFR = "Ça faisait longtemps. Cette fois, je ne vais pas me gêner. Tu en veux un aussi ?",
+    ContentJP = "久しぶりぃ。今日は遠慮なくいただいてるわよ。あんたも一杯、どう？",
+    ContentKR = "오랜만이네. 이번엔 사양 안 하고 마실게. 너도 한잔할래?",
+    ContentTC = "好久不見。這次我就不客氣了，你要不要也來一杯？",
+    GUID = "C8FF9382"
+  },
+  C8FF93AC = {
+    Content = "……你还真是锲而不舍啊。",
+    ContentEN = "...You really don't know when to quit, do you?",
+    ContentFR = "... Tu ne lâches vraiment jamais l’affaire.",
+    ContentJP = "……しぶといね。",
+    ContentKR = "...넌 정말 포기를 모르는구나.",
+    ContentTC = "……你還真是鍥而不捨啊。",
+    GUID = "C8FF93AC"
+  },
+  C8FF93D6 = {
+    Content = "你不也是吗？这段时间我想了想，你不愿意来，也许是因为我的价码还开得不够高。",
+    ContentEN = "You're one to talk. I've been thinking... Maybe I just haven't made you the right offer yet.",
+    ContentFR = "Toi non plus, non ? J’y ai réfléchi ces derniers temps... Si tu refuses toujours de venir, c’est peut-être simplement que mon offre n’était pas assez alléchante.",
+    ContentJP = "あんただって、なかなか折れないじゃない。考えてたんだけどね、来てくれないのは……まだ見返りが足りなかったのかしら？",
+    ContentKR = "너도 만만치 않잖아? 그동안 생각 좀 해 봤는데, 내가 제시한 조건이 영 별로라서 네가 안 넘어오는 건가 싶더라고.",
+    ContentTC = "你不也是嗎？這段時間我想了想，你不願意來，也許是因為我的價碼還開得不夠高。",
+    GUID = "C8FF93D6"
+  },
+  C8FF9400 = {
+    Content = "让我帮你的宅子做个全屋改造怎么样？我可以给你安装全自动升降酒柜，快速制冰加热一体机，还有……你还想要点什么？",
+    ContentEN = "How about I give this place an upgrade? A drinks cabinet that pops up when you need it, a heater and instant ice maker in one... What else? Name it.",
+    ContentFR = "Et si je refaisais entièrement ta demeure ? Je pourrais t’installer une cave à vin escamotable entièrement automatisée, une machine tout-en-un capable de faire des glaçons ou de chauffer en un instant... Qu’est-ce que tu voudrais d’autre ?",
+    ContentJP = "このおうち、丸ごと私に改造させてみなぁい？ 酒棚は全自動の昇降式。氷作りも飲み物の温めも、あっという間にできる機械を置いて……ほかには？ 何が欲しい？",
+    ContentKR = "내가 네 저택을 통째로 개조해 주면 어떨까? 전자동 승강식 술장에 초고속으로 얼음도 만들어 주고 물도 끓일 수 있는 일체형 기계까지 설치해 줄게. 그리고 또... 뭐 필요한 거 있어?",
+    ContentTC = "讓我幫你的宅子做個全屋改造怎麼樣？我可以給你安裝全自動升降酒櫃，快速製冰加熱一體機，還有……你還想要點什麼？",
+    GUID = "C8FF9400"
+  },
+  C8FF942A = {
+    Content = "或者，我还有一个你绝对感兴趣的东西……",
+    ContentEN = "Or... maybe I've got something you really do want.",
+    ContentFR = "Ou alors... j’ai encore quelque chose qui devrait vraiment t’intéresser...",
+    ContentJP = "それとも……あんたが絶対に食いつく、とっておきのものもあるわよ。",
+    ContentKR = "아니면, 네가 무조건 솔깃해할 만한 것도 하나 있긴 한데...",
+    ContentTC = "或者，我還有一個你絕對感興趣的東西……",
+    GUID = "C8FF942A"
+  },
+  C8FF9454 = {
+    Content = "“秘密”。你究竟是谁，你的双亲又是谁……你难道不好奇吗？",
+    ContentEN = "Answers. The truth about who you are. Who your parents are... Aren't you curious?",
+    ContentFR = "Un « secret ». Qui tu es vraiment, qui sont tes parents... Ça ne t’intrigue pas ?",
+    ContentJP = "「秘密」よ。あんたは何者で、両親は誰なのか……気にならなぁい？",
+    ContentKR = "바로 '비밀'이야. 네가 대체 누구인지, 네 부모님은 누구인지... 궁금하지 않아?",
+    ContentTC = "「秘密」。你究竟是誰，你的雙親又是誰……你難道不好奇嗎？",
+    GUID = "C8FF9454"
+  },
+  C8FF947E = {
+    Content = "……我的事，你知道些什么？",
+    ContentEN = "...What do you know about me?",
+    ContentFR = "... Qu’est-ce que tu sais sur moi ?",
+    ContentJP = "何を知ってる？",
+    ContentKR = "...나에 대해, 뭘 얼마나 알고 있는 거야?",
+    ContentTC = "……我的事，你知道些什麼？",
+    GUID = "C8FF947E"
+  },
+  C8FF94A8 = {
+    Content = "哼哼~这个消息在神弃者同盟里也是绝密哦。价码恐怕高得超出你想象——",
+    ContentEN = "Heh... That's classified even within the Forsakens. And the price? More than you could ever afford.",
+    ContentFR = "Héhé~ Même au sein des Déchus, c’est un secret absolu. J’ai bien peur que son prix dépasse tout ce que tu imagines...",
+    ContentJP = "あぁ、やっとこっち向いた。……でも、その話を聞きたいなら、高くつくわよ。",
+    ContentKR = "후훗, 이건 포세이큰 동맹 내부에서도 극비 정보라서, 알고 싶다면 네가 상상도 못 할 만큼 어마어마한 대가를 치러야 할걸...",
+    ContentTC = "哼哼~這個訊息在神棄者同盟裡也是絕密哦。價碼恐怕高得超出你想像——",
+    GUID = "C8FF94A8"
+  },
+  C8FF94D2 = {
+    Content = "但~是~呢！现在加入神弃者同盟您马上就可以得到您想要的一切无论是金钱还是秘密还是实现理想的手段心动的话就马上联系您面前的卡嘉小姐吧！",
+    ContentEN = "Unless, of course... you join us! Money, answers, whatever you need to make your dreams come true — all yours! Interested? Excellent! Just speak to Miss Katya, your ever-helpful Forsakens representative... conveniently standing right in front of you!",
+    ContentFR = "Maiiis~ ! Rejoignez les Déchus dès maintenant et vous obtiendrez aussitôt tout ce que vous désirez, que ce soit de l’argent, des secrets ou les moyens de réaliser vos idéaux, alors si l’offre vous tente, adressez-vous sans plus attendre à Mademoiselle Katya, juste devant vous !",
+    ContentJP = "と・こ・ろ・が！今ならフォーセイクン同盟に入るだけ！お金も秘密も理想をかなえる手段も、欲しいものぜーんぶ手に入っちゃうんです！気になった方は、目の前のカーチャさんまで今すぐお申し込みを！",
+    ContentKR = "그! 렇! 지! 만! 지금 바로 포세이큰 동맹에 가입하시면 돈, 비밀, 이상을 실현할 수단 등등 바라는 모든 걸 손에 넣을 수 있답니다! 혹하셨다면 지금 바로 눈앞의 카지아 님에게 연락 주세요!",
+    ContentTC = "但~是~呢！現在加入神棄者同盟您馬上就可以得到您想要的一切無論是金錢還是秘密還是實現理想的手段心動的話就馬上聯繫您面前的卡嘉小姐吧！",
+    GUID = "C8FF94D2"
+  },
+  C8FF94FC = {
+    Content = "好的，现在你可以走了。下次记得直说。",
+    ContentEN = "All right. You can leave now. Next time, just get to the point.",
+    ContentFR = "Très bien. Maintenant, tu peux partir. La prochaine fois, va droit au but.",
+    ContentJP = "用件はわかった。もう帰っていいよ。",
+    ContentKR = "그래, 알겠으니까 이제 가도 돼. 다음부턴 그냥 본론부터 말하고.",
+    ContentTC = "好的，現在你可以走了。下次記得直說。",
+    GUID = "C8FF94FC"
+  },
+  C8FF9526 = {
+    Content = "又是这样无聊透顶的回答。不过你现在拒绝也晚了，刚才我进来之后，已经趁你不注意在这里布置了三处炸弹哦。",
+    ContentEN = "Pff. Still no fun, I see. What a shame. Bit late to throw me out now — I planted three bombs around the place while you weren't looking.",
+    ContentFR = "Encore une réponse d’un ennui mortel. Mais il est un peu tard pour refuser : quand je suis entrée tout à l’heure, j’ai profité d’un moment d’inattention pour cacher trois bombes ici.",
+    ContentJP = "……フフ。そういう可愛くないことを言う子のために、別の特典も用意してあるの。おうちのどこかに、爆弾が三つ。",
+    ContentKR = "또 이렇게 재미없는 대답을 하네. 그런데 이제 와서 거절해 봤자 늦었어. 아까 여기 오고 나서, 너 몰래 세 군데에다가 폭탄을 설치해 뒀거든.",
+    ContentTC = "又是這樣無聊透頂的回答。不過你現在拒絕也晚了，剛才我進來之後，已經趁你不注意在這裡布置了三處炸彈哦。",
+    GUID = "C8FF9526"
+  },
+  C8FF9550 = {
+    Content = "怎么样，找找看？哦对了，顺带一提，这些炸弹可都是设置了倒计时的，如果太久没找出来，这里马上就会被夷为平地。",
+    ContentEN = "Want to try finding them? Oh, and they're on timers. Take too long and this whole place comes down.",
+    ContentFR = "Alors ? Essaie de les trouver. Ah, et tant que j’y pense : elles ont toutes un compte à rebours. Si tu mets trop de temps, cet endroit sera bientôt rasé jusqu’aux fondations.",
+    ContentJP = "探してもいいけど、時限式だから急いでね。ちく、たく……あ、いま喋ってる間にも、ちょっと減っちゃった。",
+    ContentKR = "어때? 찾아볼래? 참, 참고로 그 폭탄들은 전부 타이머가 맞춰져 있어서, 빨리 찾지 않으면 여기가 순식간에 흔적도 없이 날아가 버릴 거야.",
+    ContentTC = "怎麼樣，找找看？哦對了，順帶一提，這些炸彈可都是設置了倒計時的，如果太久沒找出來，這裡馬上就會被夷為平地。",
+    GUID = "C8FF9550"
+  },
+  C8FF957A = {
+    Content = "你这个强盗！",
+    ContentEN = "You maniac!",
+    ContentFR = "Quelle crapule !",
+    ContentJP = "やってることは強盗じゃないか！",
+    ContentKR = "이 날강도 같은 녀석!",
+    ContentTC = "你這個強盜！",
+    GUID = "C8FF957A"
+  },
+  C8FF95A4 = {
+    Content = "我可是先礼后兵的哦。谁叫你不乖乖听话~",
+    ContentEN = "Hey, I asked nicely first. You should've just said yes.",
+    ContentFR = "J’ai commencé par la manière douce. C’est toi qui n’as pas voulu être sage~",
+    ContentJP = "最初はちゃぁんと、お願いしたでしょ？あんたが素直にうんって言わないから、こうなるの。",
+    ContentKR = "사람이 좋게 말할 때, 순순히 말 좀 듣지 그랬어.",
+    ContentTC = "我可是先禮後兵的哦。誰叫你不乖乖聽話~",
+    GUID = "C8FF95A4"
+  },
+  C8FF95CE = {
+    Content = "不过嘛，对未来的同伴当然要更宽容些。如果你愿意和我玩一个游戏，说不定我就大发慈悲直接把炸弹帮你拆掉了哦。",
+    ContentEN = "Still, I suppose I can go easy on a future ally. Play a little game with me, and I might even defuse them for you.",
+    ContentFR = "Mais bon, je peux bien me montrer un peu plus indulgente avec quelqu’un qui finira peut-être par nous rejoindre. Si tu acceptes de jouer à un petit jeu avec moi, je pourrais même, dans un élan de bonté, désamorcer les bombes pour toi.",
+    ContentJP = "でも、未来のお仲間には優しくしないとね。私とゲームをしてくれるなら……私が爆弾を外してあげてもいいかもねぇ。",
+    ContentKR = "그래도, 넌 앞으로 우리 동료가 될지도 모르니까 너무 야박하게 굴 순 없지. 나랑 게임 하나만 해 주면, 내가 특별히 선심 써서 폭탄을 바로 해체해 줄 수도 있어.",
+    ContentTC = "不過嘛，對未來的同伴當然要更寬容些。如果你願意和我玩一個遊戲，說不定我就大發慈悲直接把炸彈幫你拆掉了哦。",
+    GUID = "C8FF95CE"
+  },
+  C8FF95F8 = {
+    Content = "什么游戏？",
+    ContentEN = "What game?",
+    ContentFR = "Quel genre de jeu ?",
+    ContentJP = "何に付き合えばいい？",
+    ContentKR = "무슨 게임인데?",
+    ContentTC = "什麼遊戲？",
+    GUID = "C8FF95F8"
+  },
+  C8FF9622 = {
+    Content = "我提问，你回答，只要回答得让我满意就算过关。怎么样，简单吧？",
+    ContentEN = "I ask the questions. You give me the answers. Say something I like, and you win. Simple enough, right?",
+    ContentFR = "Je pose les questions, tu réponds. Tant que tes réponses me satisfont, tu as gagné. Facile, non ?",
+    ContentJP = "花を選んでもらうの。深く考えなくていいわよ。あんたが、これって思ったのをひとつ。",
+    ContentKR = "내가 질문할 테니까, 넌 대답해. 내 마음에 드는 대답을 하면 통과야. 어때, 간단하지?",
+    ContentTC = "我提問，你回答，只要回答得讓我滿意就算過關。怎麼樣，簡單吧？",
+    GUID = "C8FF9622"
+  },
+  C8FF964C = {
+    Content = "第一个问题，如果你要给一位德高望重的前辈送花，你会选什么样的花？",
+    ContentEN = "First question. What flowers would you give someone you look up to?",
+    ContentFR = "Première question. Si tu devais offrir des fleurs à un aîné que tu respectes profondément, lesquelles choisirais-tu ?",
+    ContentJP = "じゃ、最初の質問。みんなから尊敬されてるような、立派な先輩に花を贈るなら、何を選ぶ？",
+    ContentKR = "첫 번째 질문이야. 모두에게 존경받는 선배에게 꽃을 선물한다면, 넌 어떤 꽃을 선물할래?",
+    ContentTC = "第一個問題，如果你要給一位德高望重的前輩送花，你會選什麼樣的花？",
+    GUID = "C8FF964C"
+  },
+  C8FF9676 = {
+    Content = "康乃馨。",
+    ContentEN = "Carnations.",
+    ContentFR = "Des œillets.",
+    ContentJP = "カーネーション。",
+    ContentKR = "카네이션을 드릴래.",
+    ContentTC = "康乃馨。",
+    GUID = "C8FF9676"
+  },
+  C8FF96A0 = {
+    Content = "红玫瑰。",
+    ContentEN = "Red roses.",
+    ContentFR = "Des roses rouges.",
+    ContentJP = "赤いバラ。",
+    ContentKR = "빨간 장미가 좋겠지.",
+    ContentTC = "紅玫瑰。",
+    GUID = "C8FF96A0"
+  },
+  C8FF96CA = {
+    Content = "铃兰。",
+    ContentEN = "Lilies of the valley.",
+    ContentFR = "Du muguet.",
+    ContentJP = "スズラン。",
+    ContentKR = "은방울꽃이지 않을까.",
+    ContentTC = "鈴蘭。",
+    GUID = "C8FF96CA"
+  },
+  C8FF96F4 = {
+    Content = "第二个问题，如果你要给关系很好的朋友送花，你又会送什么样的花呢？",
+    ContentEN = "Second question. What flowers would you give a close friend?",
+    ContentFR = "Deuxième question. Si tu voulais offrir des fleurs à quelqu’un dont tu es très proche, lesquelles choisirais-tu ?",
+    ContentJP = "二つ目。今度は、仲のいい友達にあげるなら？どんな花にする？",
+    ContentKR = "두 번째 질문이야. 아주아주 친한 친구에게 꽃을 선물한다면, 이번에는 어떤 꽃을 줄래?",
+    ContentTC = "第二個問題，如果你要給關係很好的朋友送花，你又會送什麼樣的花呢？",
+    GUID = "C8FF96F4"
+  },
+  C8FF971E = {
+    Content = "雏菊。",
+    ContentEN = "Daisies.",
+    ContentFR = "Des pâquerettes.",
+    ContentJP = "ヒナギク。",
+    ContentKR = "데이지를 줄 거야.",
+    ContentTC = "雛菊。",
+    GUID = "C8FF971E"
+  },
+  C8FF9748 = {
+    Content = "银莲花。",
+    ContentEN = "Anemones.",
+    ContentFR = "Des anémones.",
+    ContentJP = "アネモネ。",
+    ContentKR = "아네모네를 주지 않을까.",
+    ContentTC = "銀蓮花。",
+    GUID = "C8FF9748"
+  },
+  C8FF9772 = {
+    Content = "百里香。",
+    ContentEN = "Thyme.",
+    ContentFR = "Du thym.",
+    ContentJP = "タイム。",
+    ContentKR = "백리향이 좋겠지.",
+    ContentTC = "百里香。",
+    GUID = "C8FF9772"
+  },
+  C8FF979C = {
+    Content = "哎呀，你今天这么乖乖地回答问题还真有点让人不习惯呢。",
+    ContentEN = "Aww, look at you, answering my questions so nicely for once. I hardly know what to do with you.",
+    ContentFR = "Oh là là... Te voir répondre si sagement à mes questions aujourd’hui, ça me fait presque tout drôle.",
+    ContentJP = "あぁら、今日はずいぶん素直なのねぇ。こんなにおとなしく答えてくれると、調子が狂っちゃう。",
+    ContentKR = "어라? 오늘은 내가 다 적응이 안 될 만큼 웬일로 얌전히 대답을 잘해 주네.",
+    ContentTC = "哎呀，你今天這麼乖乖地回答問題還真有點讓人不習慣呢。",
+    GUID = "C8FF979C"
+  },
+  C8FF97C6 = {
+    Content = "最后一个问题了。如果要把花送给讨厌的人，你会怎么选？",
+    ContentEN = "Last question. What flowers would you give someone you hate?",
+    ContentFR = "Dernière question. Si tu devais offrir des fleurs à quelqu’un que tu détestes, tu choisirais quoi ?",
+    ContentJP = "じゃあ、最後。嫌いな相手に贈るなら、どんな花を選ぶ？",
+    ContentKR = "마지막 질문이야. 싫어하는 사람한테 꽃을 줘야 한다면, 어떤 걸 줄 거야?",
+    ContentTC = "最後一個問題了。如果要把花送給討厭的人，你會怎麼選？",
+    GUID = "C8FF97C6"
+  },
+  C8FF97F0 = {
+    Content = "为什么给讨厌的人送花？",
+    ContentEN = "Why would I give flowers to someone I hate?",
+    ContentFR = "Pourquoi offrir des fleurs à quelqu’un qu’on déteste ?",
+    ContentJP = "嫌いな相手に、どうして花を贈るの？",
+    ContentKR = "싫어하는데 왜 꽃을 줘?",
+    ContentTC = "為什麼給討厭的人送花？",
+    GUID = "C8FF97F0"
+  },
+  C8FF981A = {
+    Content = "当然是因为，鲜花和炸弹是非常相衬的搭配呀。你想想，娇艳欲滴的瓣叶里藏着足以致死的危险品，多迷人……",
+    ContentEN = "Because flowers and bombs make such a lovely pair. Soft petals, pretty colours... and underneath it all, something that could blow you to pieces. Beautiful, don't you think?",
+    ContentFR = "Parce que les fleurs et les bombes vont merveilleusement bien ensemble, évidemment. Imagine un peu... Parmi de magnifiques pétales se cache un engin capable de tuer. C’est fascinant...",
+    ContentJP = "だって、花と爆弾って相性ぴったりじゃない。艶やかな花の陰に、命を奪うものが隠れてる……ほら、ぞくぞくするでしょ？",
+    ContentKR = "그야 생화랑 폭탄은 아주 잘 어울리는 조합이거든. 당장이라도 이슬이 맺힐 것처럼 싱싱한 꽃잎들 사이에 목숨을 앗아갈 만큼 위험한 물건이 숨겨져 있다는 건, 정말 매혹적이지...",
+    ContentTC = "當然是因為，鮮花和炸彈是非常相襯的搭配呀。你想想，嬌艷欲滴的瓣葉裡藏著足以致死的危險品，多迷人……",
+    GUID = "C8FF981A"
+  },
+  C8FF9844 = {
+    Content = "再来一杯酒吧！为爆炸干杯！",
+    ContentEN = "Another drink! Come on... Here's to things that go boom!",
+    ContentFR = "Allez, encore un verre ! Aux explosions !",
+    ContentJP = "もう一杯いきましょ！爆発に、乾杯！",
+    ContentKR = "자, 건배 한 번 더 하자! 폭발을 위하여!",
+    ContentTC = "再來一杯酒吧！為爆炸乾杯！",
+    GUID = "C8FF9844"
+  },
+  C8FF986E = {
+    Content = "卡嘉似乎醉了，说话也开始变得不连贯。",
+    ContentEN = "Katya seems to be getting drunk, her speech growing increasingly uneven.",
+    ContentFR = "Katya semble ivre. Ses propos commencent à devenir décousus.",
+    ContentJP = "カーチャは笑いながらグラスを傾けた。声が少し甘くもつれ、頬に赤みがさしている。",
+    ContentKR = "카지아는 취한 모양인지, 점점 종잡을 수 없는 이야기를 하기 시작했다.",
+    ContentTC = "卡嘉似乎醉了，說話也開始變得不連貫。",
+    GUID = "C8FF986E"
+  },
+  C8FF9898 = {
+    Content = "为什么要问这个问题？",
+    ContentEN = "Why are you asking me this?",
+    ContentFR = "Pourquoi tu m’as posé toutes ces questions ?",
+    ContentJP = "どうして、そんなことを聞くの？",
+    ContentKR = "왜 그런 질문을 한 거야?",
+    ContentTC = "為什麼要問這個問題？",
+    GUID = "C8FF9898"
+  },
+  C8FF98C2 = {
+    Content = "当然是想知道……你会喜欢……什么样的花……",
+    ContentEN = "Because I want to know... what flowers you like...",
+    ContentFR = "Évidemment que c’était pour savoir... quelles fleurs... tu aimerais...",
+    ContentJP = "だってぇ……あんたの……好きな花、知りたかったのよ……",
+    ContentKR = "그건 네가... 어떤 꽃을 좋아하는지... 궁금하니까...",
+    ContentTC = "當然是想知道……你會喜歡……什麼樣的花……",
+    GUID = "C8FF98C2"
+  },
+  C8FF98EC = {
+    Content = "如果……我愿意每天带给你鲜花……而不是炸弹的话……你会不会就会考虑加入同盟了呢？",
+    ContentEN = "If I brought you flowers every day... instead of bombs... would you at least think about joining us?",
+    ContentFR = "Si... je t’apportais des fleurs tous les jours... au lieu de bombes... est-ce que tu envisagerais enfin... de nous rejoindre ?",
+    ContentJP = "爆弾じゃなくて……毎日、お花を持ってきたら……同盟に来ることも……考えてくれるのぉ……？",
+    ContentKR = "내가... 매일매일 폭탄 같은 게 아니라... 예쁜 꽃을 가져다주면... 너도 우리 동료가 되는 걸 생각해 보지 않을래?",
+    ContentTC = "如果……我願意每天帶給你鮮花……而不是炸彈的話……你會不會就會考慮加入同盟了呢？",
+    GUID = "C8FF98EC"
+  },
+  C8FF9916 = {
+    Content = "你这个……铁石心肠的家伙……",
+    ContentEN = "You... you're heartless...",
+    ContentFR = "T’as vraiment... un cœur de pierre...",
+    ContentJP = "あんたって……ほんと、血も涙もないのね……",
+    ContentKR = "너는... 피도 눈물도 없냐...",
+    ContentTC = "你這個……鐵石心腸的傢伙……",
+    GUID = "C8FF9916"
+  },
+  C8FF9940 = {
+    Content = "…………",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "……カーチャ。",
+    ContentKR = "......",
+    ContentTC = "…………",
+    GUID = "C8FF9940"
+  },
+  C8FF996A = {
+    Content = "为什么你就不肯睁开眼睛……看看……我们的愿景……",
+    ContentEN = "Why won't you just open your eyes...? Why can't you see what we're fighting for...?",
+    ContentFR = "Pourquoi tu refuses d’ouvrir les yeux... de voir... ce qu’on essaie de bâtir...",
+    ContentJP = "どうして、目をそらすの……私たちが、どんな世界を……作ろうとしてるか……ちゃんと見てよ……",
+    ContentKR = "우리가 꿈꾸는 세상을... 한 번이라도... 제대로 봐 달란 말이야...",
+    ContentTC = "為什麼你就不肯睜開眼睛……看看……我們的願景……",
+    GUID = "C8FF996A"
+  },
+  C8FF9994 = {
+    Content = "这片该死的土地上，到处都是，为了几枚铜币工作到精疲力竭的劳工，因为饥饿，四处乞讨的孩子……",
+    ContentEN = "This damn country... Everywhere you look, people are breaking their backs for a few coppers... Kids go hungry... end up begging in the streets just to survive another day...",
+    ContentFR = "Sur cette terre maudite, il y a partout des ouvriers qui s’épuisent pour quelques pièces de cuivre... des enfants qui mendient parce qu’ils ont faim...",
+    ContentJP = "このクソみたいな国じゃ……たった数枚の銅貨のために、ボロボロになるまで働く人も……腹を空かせて、物乞いしてる子どもも……そこらじゅうにいるってのに……",
+    ContentKR = "이 얼어 죽을 땅엔, 돈 몇 푼 벌겠다고 지쳐 쓰러질 때까지 일하는 노동자들이 있고, 배가 고파서 여기저기 구걸하러 다니는 아이들이 잔뜩 있어...",
+    ContentTC = "這片該死的土地上，到處都是，為了幾枚銅幣工作到精疲力竭的勞工，因為飢餓，四處乞討的孩子……",
+    GUID = "C8FF9994"
+  },
+  C8FF99BE = {
+    Content = "但是那帮帝国的走狗们都视而不见！",
+    ContentEN = "And those Imperial lapdogs just turn a blind eye and do nothing!",
+    ContentFR = "Et tous ces chiens de l’Empire ferment les yeux !",
+    ContentJP = "なのに、帝国の飼い犬どもは……見て見ぬふりしやがって！",
+    ContentKR = "그런데 제국의 앞잡이 놈들은 전부 나 몰라라만 하고 있다고!",
+    ContentTC = "但是那幫帝國的走狗們都視而不見！",
+    GUID = "C8FF99BE"
+  },
+  C8FF99E8 = {
+    Content = "卡嘉的身体摇摇晃晃的，脸也愈发通红。",
+    ContentEN = "Katya sways on her feet, her face growing redder by the second.",
+    ContentFR = "Katya chancelle, le visage de plus en plus rouge.",
+    ContentJP = "カーチャの体がふらつき、頬はいっそう赤みを増していた。",
+    ContentKR = "휘청거리는 카지아의 얼굴이 점점 붉게 달아오른다.",
+    ContentTC = "卡嘉的身體搖搖晃晃的，臉也愈發通紅。",
+    GUID = "C8FF99E8"
+  },
+  C8FF9A12 = {
+    Content = "你喝醉了。",
+    ContentEN = "You're drunk.",
+    ContentFR = "Tu es ivre.",
+    ContentJP = "……水、持ってくる。",
+    ContentKR = "너, 취했어.",
+    ContentTC = "你喝醉了。",
+    GUID = "C8FF9A12"
+  },
+  C8FF9A3C = {
+    Content = "——只有我们！我，和你，还有同盟……只有我们能看到那些在帝国的暗角挣扎着求生的人们！",
+    ContentEN = "But we don't! We see them! I see them... the Forsakens see them... and so do you! All those people barely scraping by while the Empire keeps grinding them down...",
+    ContentFR = "Il n’y a que nous ! Moi, toi, les Déchus... Nous seuls voyons ceux qui se débattent pour survivre dans les recoins sombres de l’Empire !",
+    ContentJP = "私たちだけなのよ！私と……あんたと、同盟だけ……帝国の陰で、必死に生きてる人たちに……目を向けてるのは……！",
+    ContentKR = "...우리뿐이야! 제국의 그늘진 구석에서 살아남으려고 발버둥치는 사람들을 제대로 봐 주고 있는 건... 나, 너, 그리고 동맹밖에 없다고!",
+    ContentTC = "——只有我們！我，和你，還有同盟……只有我們能看到那些在帝國的暗角掙扎著求生的人們！",
+    GUID = "C8FF9A3C"
+  },
+  C8FF9A66 = {
+    Content = "我们一直想创造一个新的世界……一个将正义还给卡戎之民的世界！",
+    ContentEN = "All we've ever wanted... is a world that's better than this. A world where the Charon are finally treated like people!",
+    ContentFR = "Nous avons toujours voulu bâtir un monde nouveau... un monde où justice sera enfin rendue aux Charons !",
+    ContentJP = "ずっと、そう願ってきたの……カロンの民が、正義を取り戻せる……新しい世界を作ろうって……！",
+    ContentKR = "우리는 줄곧 새로운 세상을... 우리 카론이 빼앗긴 정의를 되찾아 주는 그런 세상을 만들려고 해 왔단 말이야!",
+    ContentTC = "我們一直想創造一個新的世界……一個將正義還給卡戎之民的世界！",
+    GUID = "C8FF9A66"
+  },
+  C8FF9A90 = {
+    Content = "如果不是目睹过你们的所作所为，我或许就信了。",
+    ContentEN = "If I hadn't seen what you've done, I might actually believe you.",
+    ContentFR = "Si je n’avais pas vu de mes propres yeux ce que vous faites, je pourrais presque te croire.",
+    ContentJP = "君たちのしたことを、この目で見ていなければ……信じたかもしれない。",
+    ContentKR = "너희가 저지른 짓을 직접 보지 않았더라면, 나도 그 얘기를 믿었을지도 모르지.",
+    ContentTC = "如果不是目睹過你們的所作所為，我或許就信了。",
+    GUID = "C8FF9A90"
+  },
+  C8FF9ABA = {
+    Content = "所作所为——？那你觉得，我们应该怎么做呢？像“泪湖之夜”那些善良而愚蠢的先辈那样，为敌人送上鲜花美酒吗？",
+    ContentEN = "What we've done? What, you think we should play nice instead? Bring them flowers and fine wine, and wait for them to grow a conscience? Our people tried that once, on the Night of Lamenting Lake. Look how well that turned out.",
+    ContentFR = "Ce qu’on fait... ? Alors, selon toi, qu’est-ce qu’on devrait faire ? Faire comme ces prédécesseurs de la Nuit du Lac du Deuil, aussi bienveillants que stupides, et offrir des fleurs et du bon vin à nos ennemis ?",
+    ContentJP = "したことぉ……？じゃあ、どうしろっていうの？「ダクリ湖の夜」の、あの優しくておバカな先人たちみたいに……敵に花とお酒でも差し出せばよかったわけ？",
+    ContentKR = "우리가 저지른 짓...? 우리가 뭘 어떻게 했어야 하는데? '눈물의 호수의 밤' 때의 착하기만 했던 아둔한 선조들처럼, 적한테 꽃이랑 술이라도 가져다 바치란 거야?",
+    ContentTC = "所作所為——？那你覺得，我們應該怎麼做呢？像「淚湖之夜」那些善良而愚蠢的先輩那樣，為敵人送上鮮花美酒嗎？",
+    GUID = "C8FF9ABA"
+  },
+  C8FF9AE4 = {
+    Content = "还是像老太婆那个傻瓜一样，天真地觉得靠自己就能改变所有，最后把自己的性命赔上？",
+    ContentEN = "And look at the old lady. She thought she could change the world on her own. Noble idea. Got her killed.",
+    ContentFR = "Ou faire comme cette vieille idiote, assez naïve pour croire qu’elle pourrait tout changer toute seule... et finir par y laisser sa peau ?",
+    ContentJP = "それとも、あのバカなばあさんの真似でもする？自分ひとりで全部変えられるって……無邪気に信じて、挙げ句に命まで落として……",
+    ContentKR = "아니면 그 바보 같은 할망구처럼, 순진하게 자기 혼자서 모든 걸 바꿀 수 있다고 믿다가, 끝내 제 목숨까지 가져다 바쳤어야 해?",
+    ContentTC = "還是像老太婆那個傻瓜一樣，天真地覺得靠自己就能改變所有，最後把自己的性命賠上？",
+    GUID = "C8FF9AE4"
+  },
+  C8FF9B0E = {
+    Content = "根本行不通的……用善意对待恶人，就像把血肉捧给豺狼……你会被吃干抹净，最后剩下一堆烂肉碎骨……",
+    ContentEN = "It doesn't work... Show people like that kindness, and all they smell is weakness. You may as well throw yourself to the wolves. They'll tear you to pieces until there's nothing left but scraps of flesh and broken bone...",
+    ContentFR = "Ça ne marche pas... Traiter les salauds avec bonté, c’est comme tendre sa propre chair à des chacals... Ils te dévoreront jusqu’à l’os, et il ne restera de toi qu’un tas de chair pourrie et d’os brisés...",
+    ContentJP = "無理なのよ……そんなの。悪党に優しくするなんて……飢えた獣に、自分の身を差し出すようなものよ。食い荒らされて……最後に残るのは、ずたずたの肉と、骨のかけらだけ……",
+    ContentKR = "그런 방식은 안 통해... 악인에게 선의를 베푸는 건, 늑대 무리한테 자기 살을 바치는 꼴이란 말이야... 결국엔 뼈도 제대로 못 추릴 만큼 죄다 뜯어먹히고 만다고...",
+    ContentTC = "根本行不通的……用善意對待惡人，就像把血肉捧給豺狼……你會被吃乾抹淨，最後剩下一堆爛肉碎骨……",
+    GUID = "C8FF9B0E"
+  },
+  C8FF9B38 = {
+    Content = "况且……你没有同伴……是没办法一个人……对抗帝国的……",
+    ContentEN = "And if no one's standing with you... what chance do you have against the Empire...?",
+    ContentFR = "Et puis... sans personne à tes côtés... tu ne peux pas affronter l’Empire...",
+    ContentJP = "それに……仲間もいないで……あんたひとりじゃ、帝国に……立ち向かえないのよ……",
+    ContentKR = "게다가... 넌 혼자잖아... 동료 없이는... 제국에 맞설 수 없어...",
+    ContentTC = "況且……你沒有同伴……是沒辦法一個人……對抗帝國的……",
+    GUID = "C8FF9B38"
+  },
+  C8FF9B62 = {
+    Content = "我们会做你最坚实的依靠……一起……实现……",
+    ContentEN = "But you can count on us... Together... we could make that world real...",
+    ContentFR = "Nous serons là pour te soutenir... Ensemble... on pourra accomplir...",
+    ContentJP = "私たちが……あんたを、しっかり支えるから……一緒に……理想を……かなえて…",
+    ContentKR = "우리가 네 든든한 버팀목이 되어 줄 테니까... 함께... 이루는 거야...",
+    ContentTC = "我們會做你最堅實的依靠……一起……實現……",
+    GUID = "C8FF9B62"
+  },
+  C8FF9B8C = {
+    Content = "再来……再来一杯……为了理想……干杯……我们……",
+    ContentEN = "Another... another drink... To our dreams... Cheers... We will...",
+    ContentFR = "Encore... encore un verre... À nos idéaux... Santé... Nous...",
+    ContentJP = "もう一杯……もう一杯、ちょうだい……理想に……乾杯……",
+    ContentKR = "한 잔... 한 잔만 더... 우리의 이상을 위해... 건배하자... 우리의...",
+    ContentTC = "再來……再來一杯……為了理想……乾杯……我們……",
+    GUID = "C8FF9B8C"
+  },
+  C8FF9BB6 = {
+    Content = "卡嘉话还没说完，很快醉倒在了桌面上。",
+    ContentEN = "Before she can finish, Katya slumps over the table.",
+    ContentFR = "Katya n’a pas le temps de finir sa phrase qu’elle s’effondre sur la table.",
+    ContentJP = "カーチャの声がふっと途切れた。グラスを抱えたまま腕に頬を預け、動かなくなる。",
+    ContentKR = "카지아는 말이 다 끝나기도 전에, 술에 취해 테이블 위로 푹 쓰러졌다.",
+    ContentTC = "卡嘉話還沒說完，很快醉倒在了桌面上。",
+    GUID = "C8FF9BB6"
+  },
+  C8FF9BE0 = {
+    Content = "喂，醒醒。",
+    ContentEN = "Hey. Wake up.",
+    ContentFR = "Hé, réveille-toi.",
+    ContentJP = "……寝た？",
+    ContentKR = "일어나 봐.",
+    ContentTC = "喂，醒醒。",
+    GUID = "C8FF9BE0"
+  },
+  C8FF9C0A = {
+    Content = "……",
+    ContentEN = "...",
+    ContentFR = "...",
+    ContentJP = "……すぅ……",
+    ContentKR = "......",
+    ContentTC = "……",
+    GUID = "C8FF9C0A"
+  },
+  C8FF9C34 = {
+    Content = "别装醉了。",
+    ContentEN = "Cut the act. You're not drunk.",
+    ContentFR = "Arrête de faire semblant d’être ivre.",
+    ContentJP = "寝たふりでも、グラスは離さないんだね。",
+    ContentKR = "취한 척하지 말고.",
+    ContentTC = "別裝醉了。",
+    GUID = "C8FF9C34"
+  },
+  C8FF9C5E = {
+    Content = "唉，被看出来了呀~",
+    ContentEN = "Aww... you saw through me.",
+    ContentFR = "Ah, tu m’as démasquée~",
+    ContentJP = "……フフ。やぁね。もうちょっと、可愛く寝かせてくれてもいいじゃない。",
+    ContentKR = "에이, 들켜 버렸네.",
+    ContentTC = "唉，被看出來了呀~",
+    GUID = "C8FF9C5E"
+  },
+  C8FF9C88 = {
+    Content = "人家还以为说些理想啊，正义啊什么的，就能把你打动得热泪盈眶，直接跟我走呢~",
+    ContentEN = "I thought getting all sentimental about dreams and a better world might get you misty-eyed... maybe even convince you to come with me.",
+    ContentFR = "Moi qui pensais qu’en te parlant d’idéal, de justice et tout ça, j’allais t’émouvoir aux larmes et que tu me suivrais sur-le-champ~",
+    ContentJP = "理想とか、正義とか……そういう話をしたら、感動して涙ぐんで、そのまま私についてきてくれるかと思ったのにぃ。",
+    ContentKR = "이상이니 정의니 같은 소리를 좀 하면, 감동해서 눈물까지 글썽이면서 바로 동맹에 들어오겠다고 할 줄 알았는데.",
+    ContentTC = "人家還以為說些理想啊，正義啊什麼的，就能把你打動得熱淚盈眶，直接跟我走呢~",
+    GUID = "C8FF9C88"
+  },
+  C8FF9CB2 = {
+    Content = "无聊~算了算了，下次再说吧。",
+    ContentEN = "You're impossible, you know that? Oh well. I'll win you over one of these days.",
+    ContentFR = "Quel ennui~ Bon, laisse tomber. On reprendra ça une autre fois.",
+    ContentJP = "ま、今日はここまで。泣き落としも効かないってわかったし。次は、何にしよっかなぁ。",
+    ContentKR = "재미없어~ 관두자, 관둬. 다음에 또 얘기하자.",
+    ContentTC = "無聊~算了算了，下次再說吧。",
+    GUID = "C8FF9CB2"
+  },
+  C8FF9CDC = {
+    Content = "等等，你刚才说的三枚炸弹呢？",
+    ContentEN = "Wait. What about those three bombs?",
+    ContentFR = "Attends. Et les trois bombes dont tu parlais ?",
+    ContentJP = "帰る前に、爆弾を片づけて。三つとも。",
+    ContentKR = "잠깐, 아까 말한 폭탄 3개는?",
+    ContentTC = "等等，你剛才說的三枚炸彈呢？",
+    GUID = "C8FF9CDC"
+  },
+  C8FF9D06 = {
+    Content = "嗯？什么炸弹？",
+    ContentEN = "Hmm? What bombs?",
+    ContentFR = "Hmm ? Quelles bombes ?",
+    ContentJP = "……爆弾？あぁ。",
+    ContentKR = "응? 무슨 폭탄?",
+    ContentTC = "嗯？什麼炸彈？",
+    GUID = "C8FF9D06"
+  },
+  C8FF9D30 = {
+    Content = "啊，你说那个啊。我随便说的，其实这里根本没有炸弹。你怎么这么可爱，什么都相信。",
+    ContentEN = "Oh, those? There were never any bombs. You're awfully gullible for someone who's always so wary of me. Adorable.",
+    ContentFR = "Ah, ça. J’ai tout inventé. Il n’y a jamais eu la moindre bombe ici. Qu’est-ce que tu peux être adorable, toi... Tu crois vraiment tout ce qu’on te raconte.",
+    ContentJP = "うっそぉ。まさか信じちゃったの？あるわけないじゃない。せっかく見つけたお気に入りの酒場、私が壊すと思う？",
+    ContentKR = "아, 그거? 그냥 해 본 소리였지. 사실 여기엔 폭탄 같은 거 없어. 내가 무슨 말을 하든 곧이곧대로 믿는 게, 너 되게 귀엽는데.",
+    ContentTC = "啊，你說那個啊。我隨便說的，其實這裡根本沒有炸彈。你怎麼這麼可愛，什麼都相信。",
+    GUID = "C8FF9D30"
+  },
+  C8FF9D5A = {
+    Content = "而且我每次来，你都是一副冷冰冰的样子。要是我不说有炸弹，你会和我聊天吗？",
+    ContentEN = "Besides, you barely give me the time of day whenever I come by. Would you really have sat here and talked to me for this long if I hadn't made up the whole bomb thing?",
+    ContentFR = "Et puis, chaque fois que je viens, tu m’accueilles avec cet air glacial. Si je n’avais pas parlé de bombes, tu aurais vraiment discuté avec moi ?",
+    ContentJP = "だって、来るたびに冷たくするんだもの。爆弾があるって言わなかったら、あんた、私とおしゃべりしてくれた？",
+    ContentKR = "그리고 내가 여기 찾아올 때마다 너 엄청 쌀쌀맞잖아. 폭탄 얘기라도 안 했으면, 네가 나랑 말이라도 섞어 줬겠어?",
+    ContentTC = "而且我每次來，你都是一副冷冰冰的樣子。要是我不說有炸彈，你會和我聊天嗎？",
+    GUID = "C8FF9D5A"
+  },
+  C8FF9D84 = {
+    Content = "没有炸弹的话，兴许我会更愿意聊天。",
+    ContentEN = "I might be more inclined to talk if you stopped threatening to blow up my house.",
+    ContentFR = "Sans les bombes, j’aurais peut-être eu davantage envie de discuter.",
+    ContentJP = "次は、そう言ってみたら？",
+    ContentKR = "폭탄만 없었으면, 오히려 더 대화할 마음이 들었을걸.",
+    ContentTC = "沒有炸彈的話，興許我會更願意聊天。",
+    GUID = "C8FF9D84"
+  },
+  C8FF9DAE = {
+    Content = "……假惺惺。既然你这么喜欢炸弹，下次我一定给你带几个真的。到时候你可别被吓得哭鼻子。",
+    ContentEN = "...Oh, spare me. Fine. Since you like bombs so much, next time I'll bring you a few real ones. Just don't come crying to me then.",
+    ContentFR = "... Quelle mauvaise foi. Puisque tu aimes tellement les bombes, la prochaine fois, je t’en apporterai de vraies. Et ne va pas te mettre à pleurnicher de peur.",
+    ContentJP = "……フフ。その言葉、忘れないでね。私、都合のいいことだけは、よぉく覚えてるの。",
+    ContentKR = "...가식은. 폭탄이 그렇게 좋으면, 다음엔 진짜로 몇 개 가져다줄게. 그때 가서 무섭다고 훌쩍거리지나 마.",
+    ContentTC = "……假惺惺。既然你這麼喜歡炸彈，下次我一定給你帶幾個真的。到時候你可別被嚇得哭鼻子。",
+    GUID = "C8FF9DAE"
+  },
+  C8FF9DD8 = {
+    Content = "……亲爱的，继续在你选择的道路上走下去吧。",
+    ContentEN = "...All right, then. Stay just the way you are, darling.",
+    ContentFR = "... {性别:Mon cher|Ma chère}, continue donc d’avancer sur la voie que tu as choisie.",
+    ContentJP = "……私の親愛なる月狩り人様。どうぞ、そのまま。あんたが選んだ道を、歩いていきなさい。",
+    ContentKR = "...네가 선택한 길을, 어디 계속 걸어가 보도록 해.",
+    ContentTC = "……親愛的，繼續在你選擇的道路上走下去吧。",
+    GUID = "C8FF9DD8"
+  },
+  C8FF9E02 = {
+    Content = "……我会一直等着，看你那颗善良而愚蠢的心，将如何被我们的海伯利亚一寸寸剜下血肉。",
+    ContentEN = "I'll be waiting. Let's see how long that sweet, foolish heart of yours lasts in this fine country of ours.",
+    ContentFR = "... J’attendrai de voir comment notre chère Hyperborea arrachera, lambeau après lambeau, la chair de ce cœur si bon et si stupide.",
+    ContentJP = "待っていてあげるわ。その優しくて、愚かな心が……私たちのヒュペリアに、少しずつ抉られていくのを。ええ、最後まで見届けてあげる。",
+    ContentKR = "...나는 우리의 휘페르보레아가, 네 그 착하고 어리숙한 마음을 조금씩 도려내는 모습을 끝까지 지켜보며 기다릴 거야.",
+    ContentTC = "……我會一直等著，看你那顆善良而愚蠢的心，將如何被我們的海伯利亞一寸寸剜下血肉。",
+    GUID = "C8FF9E02"
+  },
+  C8FF9E2C = {
+    Content = "总有一天，你会真正地明白，我今天所说的一切。",
+    ContentEN = "One day, you'll truly understand what I've been trying to tell you.",
+    ContentFR = "Un jour, tu comprendras vraiment tout ce que je t’ai dit aujourd’hui.",
+    ContentJP = "いつか、身にしみてわかるわよ。今日、私が話したことが……全部ね。",
+    ContentKR = "언젠가는, 너도 오늘 내가 한 모든 말을 제대로 이해하게 될 테니까.",
+    ContentTC = "總有一天，你會真正地明白，我今天所說的一切。",
+    GUID = "C8FF9E2C"
+  },
   CDC7F4EA = {GUID = "CDC7F4EA"},
   CDC7F514 = {
     Content = "世间千万事流转，我且遍游自逍遥～",
@@ -332435,5 +338255,325 @@ To be surrounded at all hours, hands kissed, blessings murmured with reverence, 
     ContentKR = "그 정보의 아가씨는 베레니카 씨가 아니었던 건가요... {nickname} 씨가 포세이큰 동맹의 음모에 휘말리게 해서 미안해요. 제가 그분의 행방을 찾을 수 있게 최선을 다해 도울게요.",
     ContentTC = "原來情報裡的女孩不是貝蕾妮卡小姐嗎……抱歉，害{nickname}捲入了神棄者同盟的陰謀。我會全力協助你們尋找{性别：他|她}的下落。",
     GUID = "E24E97E8"
+  },
+  E28EA840 = {
+    Content = "嗯……总觉得今天少了点什么。啊，对了，是硝烟美妙的气味！没有爆炸声的一天是不完整的！",
+    ContentEN = "Hmm... something's missing today. Oh, right. The smell of gunpowder. A day without an explosion is just incomplete!",
+    ContentFR = "Hm... J’ai l’impression qu’il manque quelque chose aujourd’hui. Ah, oui ! C’est l’odeur merveilleuse de la poudre et de la fumée ! Une journée sans explosion n’est pas une vraie journée !",
+    ContentJP = "ん～……なんか足りないと思ったら、火薬の匂いか。爆発のひとつもない一日って、どうしてこんなに退屈なのかしら。",
+    ContentKR = "음... 오늘은 뭔가 좀 허전한걸. 아, 그거다. 황홀한 화약 냄새가 안 나네! 폭발음이 들리지 않는 하루는 역시 뭔가 빠진 것 같다니까!",
+    ContentTC = "嗯……總覺得今天少了點什麼。啊，對了，是硝煙美妙的氣味！沒有爆炸聲的一天是不完整的！",
+    GUID = "E28EA840"
+  },
+  E28EA86A = {
+    Content = "欢迎回来，我亲爱的共犯！这么美好的一天，想不想和我一起制造一场盛大的“烟花”助助兴？",
+    ContentEN = "Welcome back, my dear accomplice! Beautiful day, isn't it? Fancy making some \"fireworks\" with me?",
+    ContentFR = "Bienvenue à nouveau, mon cher complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?",
+    ContentJP = "おかえり、私の親愛なる共犯者さん！ねぇ、こんな素敵な日はさぁ……ド派手な「花火」でも打ち上げて、景気よくいかない？",
+    ContentKR = "어서 와, 나의 공범자 씨! 날도 좋은데, 기분도 낼 겸 나랑 같이 화려한 '불꽃놀이'라도 해 볼래?",
+    ContentTC = "歡迎回來，我親愛的共犯！這麼美好的一天，想不想和我一起製造一場盛大的「煙花」助助興？",
+    GUID = "E28EA86A"
+  },
+  E28EA894 = {
+    Content = "聊点别的",
+    GUID = "E28EA894"
+  },
+  E28EA8BE = {Content = "再见", GUID = "E28EA8BE"},
+  E28EA8E8 = {
+    Content = "你为什么这么喜欢摆弄机械？",
+    ContentEN = "Why do you like tinkering with machines?",
+    ContentFR = "Pourquoi aimes-tu autant bricoler des machines ?",
+    ContentJP = "どうしてそんなに機械いじりが好きなの？",
+    ContentKR = "기계 만지는 걸 왜 그렇게 좋아하는 거야?",
+    ContentTC = "你為什麼這麼喜歡擺弄機械？",
+    GUID = "E28EA8E8"
+  },
+  E28EA912 = {
+    Content = "怎么？吃醋啦？",
+    ContentEN = "Oh? Are you jealous of a machine?",
+    ContentFR = "Quoi ? Tu serais {性别:jaloux|jalouse} ?",
+    ContentJP = "あぁら、妬いてるの？",
+    ContentKR = "왜? 질투 나?",
+    ContentTC = "怎麼？吃醋啦？",
+    GUID = "E28EA912"
+  },
+  E28EA93C = {
+    Content = "……你不愿意回答就算了。",
+    ContentEN = "Fine. Don't answer if you don't want to.",
+    ContentFR = "... Si tu ne veux pas répondre, tant pis.",
+    ContentJP = "……答えたくないなら、別にいい。",
+    ContentKR = "...대답하기 싫으면 관둬.",
+    ContentTC = "……你不願意回答就算了。",
+    GUID = "E28EA93C"
+  },
+  E28EA966 = {
+    Content = "哎，别走别走，人家正无聊呢。",
+    ContentEN = "Hey, don't go! I was just getting started.",
+    ContentFR = "Hé, ne pars pas ! Je m’ennuie, moi.",
+    ContentJP = "あっ、待って待ってぇ。私、退屈してるのよぉ？",
+    ContentKR = "에이, 가지 마. 나 지금 심심하단 말이야.",
+    ContentTC = "哎，別走別走，人家正無聊呢。",
+    GUID = "E28EA966"
+  },
+  E28EA990 = {
+    Content = "你知道吗？机械比人类可爱多了。人类会撒谎，会背叛，会出卖自己的亲朋好友，但机械不会。你给它一颗螺丝，它的动力心脏就永远为你转动。",
+    ContentEN = "You know what I think? Machines are so much cuter than people. People lie, they stab you in the back, they'd sell out their own mother for a coin. But machines? Give them a gear, and they'll keep ticking for you forever. No questions asked.",
+    ContentFR = "Tu sais ? Les machines sont bien plus adorables que les humains. Les humains mentent, trahissent, vendent même leurs proches... mais pas les machines. Donne-lui simplement une vis, et son cœur mécanique tournera pour toi éternellement.",
+    ContentJP = "知ってる？機械って、人間なんかよりずぅっと可愛いの。人間は嘘をつくし、裏切るし、親しい相手だって平気で売る。でも機械は違う。ネジを一本くれてやれば、その心臓はずっとあんたのために回り続けるのよ。",
+    ContentKR = "그거 알아? 사람보단 기계가 훨씬 더 귀엽다는 거? 사람은 속이고, 배신하고, 자기 친구까지 팔아먹지만, 기계는 안 그러거든. 네가 나사 하나만 조여 줘도, 동력의 심장은 영원히 널 위해 뛰어.",
+    ContentTC = "你知道嗎？機械比人類可愛多了。人類會撒謊，會背叛，會出賣自己的親朋好友，但機械不會。你給它一顆螺絲，它的動力心臟就永遠為你轉動。",
+    GUID = "E28EA990"
+  },
+  E28EA9BA = {
+    Content = "只可惜——再可爱再无害的机械，也会被你们这些家伙改造成杀人的工具啊。",
+    ContentEN = "Pity, really. No matter how harmless a machine looks, you people always find a way to turn it into a weapon.",
+    ContentFR = "Dommage que même les machines les plus adorables et inoffensives puissent être transformées par des gens comme vous en outils pour tuer.",
+    ContentJP = "ま、それだけ可愛くて無害な機械も――あんたたちみたいなのにかかれば、人殺しの道具にされちゃうんだけど。",
+    ContentKR = "너무나 안타까운 사실은—— 아무리 귀엽고, 순진한 기계라도 너희 손에 들어가면 사람의 목숨을 빼앗는 도구가 되어 버린다는 거야.",
+    ContentTC = "只可惜——再可愛再無害的機械，也會被你們這些傢伙改造成殺人的工具啊。",
+    GUID = "E28EA9BA"
+  },
+  E28EA9E4 = {
+    Content = "所以我只好亲自动手，让它们变回“纯洁”的样子了——比如，轰地一下！",
+    ContentEN = "So I have to do it myself. I have to make them innocent again. Like — boom!",
+    ContentFR = "Alors je dois m’en charger moi-même, pour leur rendre leur apparence « pure »... Par exemple, avec une belle explosion !",
+    ContentJP = "だから私が直々に、「綺麗」な姿に戻してあげるの。たとえば――ドカンッ！ってね。",
+    ContentKR = "그러니까 어쩔 수 없이 내가 직접 그 친구들이 '순진무구'한 모습을 되찾게 해 줘야 하는 거지... 콰쾅! 하고 말이야.",
+    ContentTC = "所以我只好親自動手，讓它們變回「純潔」的樣子了——比如，轟地一下！",
+    GUID = "E28EA9E4"
+  },
+  E28EAA0E = {
+    Content = "你为什么这么恨海伯利亚帝国？",
+    ContentEN = "Why do you hate the Empire so much?",
+    ContentFR = "Pourquoi détestes-tu autant l’Empire Hyperboréen ?",
+    ContentJP = "どうしてそんなにヒュペリア帝国を憎んでるの？",
+    ContentKR = "그렇게까지 휘페르보레아 제국을 증오하는 이유가 뭐야?",
+    ContentTC = "你為什麼這麼恨海伯利亞帝國？",
+    GUID = "E28EAA0E"
+  },
+  E28EAA38 = {
+    Content = "你这样概括有点狭隘了哦～要说爱恨交加才对嘛，这才符合我们成年人复杂的心境！",
+    ContentEN = "Only hate? That's a bit narrow, don't you think? Call it love and hate. That's the complicated heart of a grown-up like me.",
+    ContentFR = "Tu réduis un peu trop les choses, tu ne trouves pas~ ? Il faudrait plutôt parler d’amour et de haine entremêlés. Après tout, c’est ça qui rend les sentiments des adultes si compliqués !",
+    ContentJP = "あぁら、その言い方じゃ片手落ちね。愛憎入り混じってる、が正解。大人の心って複雑なのよぉ？",
+    ContentKR = "그렇게 단순히 표현하면 섭섭하지~ 애증의 관계라고 해 줘. 그래야 어른들의 복잡 미묘한 감정이 잘 드러날 거 아냐!",
+    ContentTC = "你這樣概括有點狹隘了哦～要說愛恨交加才對嘛，這才符合我們成年人複雜的心境！",
+    GUID = "E28EAA38"
+  },
+  E28EAA62 = {
+    Content = "还有爱的部分？",
+    ContentEN = "There's love in it?",
+    ContentFR = "Il y aurait donc une part d’amour ?",
+    ContentJP = "愛もあるの？",
+    ContentKR = "어딜 사랑한다는 거야?",
+    ContentTC = "還有愛的部分？",
+    GUID = "E28EAA62"
+  },
+  E28EAA8C = {
+    Content = "当然是……爱它无奇不有，让人家大开眼界啦！",
+    ContentEN = "Of course. Love the peculiar little scenes, always something to keep me amused.",
+    ContentFR = "Bien sûr que oui... J’aime surtout le fait qu’il soit rempli de choses inattendues, au point de me faire découvrir tant de merveilles !",
+    ContentJP = "もちろん。あそこって本当に何でもありで、私をいっつも驚かせてくれるんだもの。",
+    ContentKR = "그야 물론... 사람 눈을 휘둥그레지게 만드는 기상천외한 부분들이지!",
+    ContentTC = "當然是……愛它無奇不有，讓人家大開眼界啦！",
+    GUID = "E28EAA8C"
+  },
+  E28EAAB6 = {
+    Content = "你知道卡戎的孩子在街边乞讨时，路过的那些大人们会怎么做吗？他们会让你在地上咚咚地磕头，直到逗到他们哈哈大笑，才愿意扔给你一枚铜板。",
+    ContentEN = "You know what they do to Charon kids when they beg on the streets? The adults make them knock their heads on the ground, over and over, until they're amused enough to toss a single coin.",
+    ContentFR = "Tu sais ce que font ces adultes lorsqu’ils voient un enfant Charon mendier dans la rue ? Ils le forcent à se prosterner encore et encore, jusqu’à ce que leurs rires retentissent... et seulement alors ils acceptent de lui jeter une pièce de cuivre.",
+    ContentJP = "カロンの子供が道端で物乞いしてるとき、通りすがりの「お偉いさん」が何するか知ってる？地面に額をゴンゴン打ちつけさせるの。自分たちが笑い飽きるまでね。で、ようやく銅貨を一枚、ぽいっ。",
+    ContentKR = "카론 아이들이 길거리에서 구걸할 때, 지나가는 귀족이란 작자들이 어떻게 하는지 알아? 땅바닥에 머리를 쿵쿵 찧으면서 절하게 만들어. 자기들이 깔깔 웃을 때까지 말이야. 그러고 나서야 동전 한 닢을 던져 주지.",
+    ContentTC = "你知道卡戎的孩子在街邊乞討時，路過的那些大人們會怎麼做嗎？他們會讓你在地上咚咚地磕頭，直到逗到他們哈哈大笑，才願意扔給你一枚銅板。",
+    GUID = "E28EAAB6"
+  },
+  E28EAAE0 = {
+    Content = "仅仅是手里多了一枚铜板，这些大人就以为自己有了天大的权力，可以随便践踏别人的尊严……这就是海伯利亚，有意思吗？",
+    ContentEN = "All it takes is one coin, and they think they own the right to walk all over someone. That's Hyperborea for you. Fascinating, isn't it?",
+    ContentFR = "Avec une simple pièce de cuivre de plus dans leur main, ces adultes pensent avoir acquis un pouvoir immense et se permettent d’écraser la dignité des autres... Voilà ce qu’est l’Empire Hyperboréen. Fascinant, non ?",
+    ContentJP = "たった一枚の銅貨を持ってるだけで、自分には人の尊厳を踏みにじる権利まであるって思い込める。――それがヒュペリア。ねぇ、面白いでしょう？",
+    ContentKR = "고작 손에 동전 한 닢 더 가지고 있다고, 그 인간들은 자기한테 남의 존엄을 마음대로 짓밟아도 되는 엄청난 권력이라도 생긴 줄 안다니까... 그게 바로 휘페르보레아야. 재미있지?",
+    ContentTC = "僅僅是手裡多了一枚銅板，這些大人就以為自己有了天大的權力，可以隨便踐踏別人的尊嚴……這就是海伯利亞，有意思嗎？",
+    GUID = "E28EAAE0"
+  },
+  E28EAB0A = {
+    Content = "至于恨，当然是恨这样一个地方居然到现在还没被我挫骨扬灰，燃成灰烬！等到火光烧遍帝国的那一天，你一定会欣赏我制造出来的绝美的景象，对吗？",
+    ContentEN = "As for hate? I hate that it's still standing, that it's not ashes yet. But when the flames finally reach the Empire, I'm sure you'll appreciate the view I've been working on. Don't you think?",
+    ContentFR = "Quant à la haine... Bien sûr que je hais le fait qu’un endroit pareil existe encore, sans que je l’aie réduit en cendres ! Le jour où les flammes consumeront tout l’Empire, tu admireras sûrement le spectacle magnifique que j’aurai créé, n’est-ce pas ?",
+    ContentJP = "で、嫌いなところは……そんな場所が今の今まで骨も残らず灰になってないことよ！帝国じゅうが真っ赤に燃え上がる日には、私の最高傑作、ちゃぁんと見届けてよね？",
+    ContentKR = "증오하는 이유야 당연히, 아직도 그딴 곳을 싹 불태워 잿더미로 만들지 못했으니까! 나중에 제국 전체가 불길에 휩싸이는 날이 오면, 너도 내가 만들어 낸 아름다운 광경을 감상해 줄 거지?",
+    ContentTC = "至於恨，當然是恨這樣一個地方居然到現在還沒被我挫骨揚灰，燃成灰燼！等到火光燒遍帝國的那一天，你一定會欣賞我製造出來的絕美的景象，對嗎？",
+    GUID = "E28EAB0A"
+  },
+  E28EAB34 = {
+    Content = "你小时候的生活是什么样的？",
+    ContentEN = "What was your childhood like?",
+    ContentFR = "Quel genre de vie avais-tu quand tu étais enfant ?",
+    ContentJP = "子供の頃は、どんな暮らしをしてたの？",
+    ContentKR = "어릴 땐 어떻게 지냈어?",
+    ContentTC = "你小時候的生活是什麼樣的？",
+    GUID = "E28EAB34"
+  },
+  E28EAB5E = {
+    Content = "哎呀，打听淑女的过去可是很失礼的。",
+    ContentEN = "Oh, dear. Asking a lady about her past. That's quite forward of you.",
+    ContentFR = "Oh là là... Demander à une dame de parler de son passé, c’est très impoli.",
+    ContentJP = "あらぁ、レディの過去を詮索するなんて失礼じゃない？",
+    ContentKR = "어머, 숙녀의 과거를 묻는 건 예의가 아닌데.",
+    ContentTC = "哎呀，打聽淑女的過去可是很失禮的。",
+    GUID = "E28EAB5E"
+  },
+  E28EAB88 = {
+    Content = "不过……如果你真的想知道，我倒是可以编一个又感人又悲惨的故事给你听，保证让你哭出来哦！",
+    ContentEN = "But... if you really are curious, I could make up a nice, tragic little story for you. Heartbreaking, I promise. Might even make you cry.",
+    ContentFR = "Mais... si tu veux vraiment savoir, je peux toujours t’inventer une histoire triste et émouvante. Je te garantis que tu en pleureras !",
+    ContentJP = "でも……そんなに知りたいなら、胸が潰れそうなくらい悲惨で感動的なお話、ひとつ作ってあげてもいいわよ？絶対泣かせてあげる。",
+    ContentKR = "그래도... 정 알고 싶다면, 감동적이면서도 비참한 이야기를 하나 지어내 줄게. 듣고 나면 펑펑 울게 될걸!",
+    ContentTC = "不過……如果你真的想知道，我倒是可以編一個又感人又悲慘的故事給你聽，保證讓你哭出來哦！",
+    GUID = "E28EAB88"
+  },
+  E28EABB2 = {
+    Content = "比如说……很久很久以前，有一个衣衫褴褛的小女孩，她每天拖着快冻僵的双脚徘徊在贫民窟里，只能靠卖火柴来挣取一点可怜的面包钱……",
+    ContentEN = "Once upon a time, there was a ragged little girl who wandered the slums with frozen feet, selling matches just to afford a scrap of bread...",
+    ContentFR = "Par exemple... Il était une fois une petite fille pauvre, vêtue de haillons, qui errait chaque jour dans les bas-fonds avec les pieds presque gelés... Elle ne pouvait survivre qu’en vendant des allumettes pour gagner quelques maigres pièces de pain...",
+    ContentJP = "たとえばぁ……むかぁしむかし、ぼろぼろの服を着た女の子がいました。凍えそうな足を引きずって貧民街をさまよい、マッチを売って、ほんの少しのパン代を――",
+    ContentKR = "예를 들면... 옛날 옛날에 누더기나 입고 다니는 한 소녀가 있었어. 매일 꽁꽁 언 발을 끌고 빈민가를 헤매면서, 성냥을 팔아 겨우 빵 살 푼돈을 벌었지...",
+    ContentTC = "比如說……很久很久以前，有一個衣衫襤褸的小女孩，她每天拖著快凍僵的雙腳徘徊在貧民窟里，只能靠賣火柴來掙取一點可憐的麵包錢……",
+    GUID = "E28EABB2"
+  },
+  E28EABDC = {
+    Content = "不用了，我不想听编出来的故事。",
+    ContentEN = "That's enough. I don't want to hear a made-up story.",
+    ContentFR = "Laisse tomber. Je n’ai pas envie d’écouter une histoire inventée.",
+    ContentJP = "作り話なら遠慮するよ。",
+    ContentKR = "됐어. 지어낸 이야기는 듣고 싶지 않아.",
+    ContentTC = "不用了，我不想聽編出來的故事。",
+    GUID = "E28EABDC"
+  },
+  E28EAC06 = {
+    Content = "呜呜，这么没耐心，可是得不到女孩子的心的哦！",
+    ContentEN = "Aww, so impatient. That's not how you win my heart, you know.",
+    ContentFR = "Bouhou... Avec si peu de patience, tu n’arriveras jamais à gagner le cœur d’une fille !",
+    ContentJP = "えぇ～、つれないなぁ。そんなにせっかちじゃ、{性别：女の子|私}のハートなんて掴めないわよぉ？",
+    ContentKR = "흑흑, 소녀의 마음을 얻으려면 참을성이 있어야 하는 법이야!",
+    ContentTC = "嗚嗚，這麼沒耐心，可是得不到女孩子的心的哦！",
+    GUID = "E28EAC06"
+  },
+  E28EAC30 = {
+    Content = "我听说你在工程炼金院时有一位老师。",
+    ContentEN = "I heard you had a teacher at the Aeolipile.",
+    ContentFR = "J’ai entendu dire que, lorsque tu étais aux Éolipyliens, tu avais un professeur.",
+    ContentJP = "錬金院にいた頃、先生がいたって聞いた。",
+    ContentKR = "공학 연금원에 몸담았을 때, 스승님이 한 분 계셨다고 들었어.",
+    ContentTC = "我聽說你在工程煉金院時有一位老師。",
+    GUID = "E28EAC30"
+  },
+  E28EAC5A = {
+    Content = "嗯？你难不成说的是……老太婆？算是吧，人特烦，天天唠叨，但……还不算坏吧。",
+    ContentEN = "Huh? You mean the old lady? Maybe. Annoying as hell, always nagging. But... she wasn't bad, I guess.",
+    ContentFR = "Hm ? Tu veux parler de... la vieille dame ? On peut dire ça. Elle était insupportable, toujours à me faire la morale... mais bon, elle n’était pas si mauvaise.",
+    ContentJP = "ん？ああ……あのババアのこと？まぁ、先生っちゃ先生ね。うるさいし、毎日ぐちぐち説教するし。でも……悪いヤツじゃなかったわ。",
+    ContentKR = "응? 설마... 그 할망구 말하는 거야? 뭐, 만날 잔소리해대는 귀찮은 인간이었지만... 나쁘진 않았어.",
+    ContentTC = "嗯？你難不成說的是……老太婆？算是吧，人特煩，天天嘮叨，但……還不算壞吧。",
+    GUID = "E28EAC5A"
+  },
+  E28EAC84 = {
+    Content = "她教过我一些东西，包括怎么画机械图纸，怎么拆解月髓装置的核心结构……怎么突然问这个？",
+    ContentEN = "She taught me a few things. How to read blueprints, how to take apart the core of a Phoxichor device. Why the sudden interest?",
+    ContentFR = "Elle m’a appris beaucoup de choses : comment dessiner des plans mécaniques, comment démonter la structure interne d’un dispositif en Phoxichor... Pourquoi cette question soudaine ?",
+    ContentJP = "機械図面の描き方とか、イコル装置のコアをどうバラすかとか……いろいろ教わった。――で？急にどうしたの。",
+    ContentKR = "기계 도면 그리는 법이랑 폭시코르에 장착된 코어 해체하는 법 같은 걸 가르쳐 주긴 했는데... 그 할망구 얘긴 갑자기 왜 물어보는 거야?",
+    ContentTC = "她教過我一些東西，包括怎麼畫機械圖紙，怎麼拆解月髓裝置的核心結構……怎麼突然問這個？",
+    GUID = "E28EAC84"
+  },
+  E28EACAE = {
+    Content = "听起来是个很不错的人。她现在在哪里？",
+    ContentEN = "Sounds like a good person. Where is she now?",
+    ContentFR = "Elle avait l’air d’être quelqu’un de bien. Où est-elle maintenant ?",
+    ContentJP = "いい先生だったんだね。今はどこに？",
+    ContentKR = "좋은 사람이었나 보네. 그 사람은 지금 어디 있어?",
+    ContentTC = "聽起來是個很不錯的人。她現在在哪裡？",
+    GUID = "E28EACAE"
+  },
+  E28EACD8 = {
+    Content = "……死啦。服药过度走了。走的时候嘴唇都紫了，涎水流了一脸，很不体面。",
+    ContentEN = "Ah... Dead. Overdosed on something. Lips went blue, drool running down her face. Not a pretty way to go.",
+    ContentFR = "... Morte. Elle est partie après avoir trop pris de médicaments. Ses lèvres étaient violettes, et elle avait de la bave partout sur le visage... Une fin vraiment peu élégante.",
+    ContentJP = "……死んだわ。薬で身体を悪くして、そのままね。最後は唇まで紫になって、ひどい顔してた。……あのババアらしくない、みっともない最期だったわ。",
+    ContentKR = "...죽었지. 약을 너무 많이 먹어서. 갈 때는 입술은 새파랗게 변하고, 침까지 질질 흘려서, 썩 보기 좋은 모습은 아니었어.",
+    ContentTC = "……死啦。服藥過度走了。走的時候嘴唇都紫了，涎水流了一臉，很不體面。",
+    GUID = "E28EACD8"
+  },
+  E28EAD02 = {
+    Content = "抱歉，我不该提的。",
+    ContentEN = "Sorry. I shouldn't have asked.",
+    ContentFR = "{性别:Désolé|Désolée}, je n’aurais pas dû en parler.",
+    ContentJP = "……ごめん。聞くべきじゃなかった。",
+    ContentKR = "미안. 내가 괜한 얘기를 꺼냈네.",
+    ContentTC = "抱歉，我不該提的。",
+    GUID = "E28EAD02"
+  },
+  E28EAD2C = {
+    Content = "没关系呀，你道歉什么？她又不是你害死的。那个老太婆是被自己相信的东西害死的，她相信技术能改变世界，相信人性的善意能压倒恶意，你说傻不傻？",
+    ContentEN = "Why the sorry? You didn't kill her. That old fool was done in by the things she believed in. She thought technology could save the world, that people were fundamentally good. How stupid.",
+    ContentFR = "Ce n’est rien. Pourquoi tu t’excuses ? Ce n’est pas toi qui l’as tuée. Cette vieille dame a été détruite par ce en quoi elle croyait. Elle pensait que la technologie pouvait changer le monde. Elle pensait que la bonté humaine pouvait vaincre la malveillance. Tu ne trouves pas ça naïf ?",
+    ContentJP = "別に。なんであんたが謝るの？あんたのせいじゃないでしょ。あのババアは、自分が信じたものに裏切られただけ。技術で世界は変えられる、人の善意は悪意に勝てる……ねぇ、馬鹿みたいだと思わない？",
+    ContentKR = "괜찮아. 사과는 왜 해? 네가 죽인 것도 아닌데. 그 할망구는 자기 신념 때문에 죽은 거야. 기술이 이 세상을 바꾸고, 인간의 선한 마음이 악한 마음을 이길 수 있다고 믿었거든. 바보 같지 않아?",
+    ContentTC = "沒關係呀，你道歉什麼？她又不是你害死的。那個老太婆是被自己相信的東西害死的，她相信技術能改變世界，相信人性的善意能壓倒惡意，你說傻不傻？",
+    GUID = "E28EAD2C"
+  },
+  E28EAD56 = {
+    Content = "那你呢，你相信什么？",
+    ContentEN = "And you? What do you believe in?",
+    ContentFR = "Et toi ? En quoi crois-tu ?",
+    ContentJP = "じゃあ、カーチャは何を信じてる？",
+    ContentKR = "그러면 넌? 넌 뭘 믿어?",
+    ContentTC = "那你呢，你相信什麼？",
+    GUID = "E28EAD56"
+  },
+  E28EAD80 = {
+    Content = "我？我相信……一场绚烂的爆炸后，这个世界可以变得简单很多。",
+    ContentEN = "Me? I believe in one good, beautiful explosion — and the world getting a lot simpler afterwards.",
+    ContentFR = "Moi ? Je crois que... après une explosion éclatante, ce monde pourrait devenir beaucoup plus simple.",
+    ContentJP = "私？そうねぇ……派手に一発吹き飛ばせば、面倒なことってだいたい単純になる。そこだけは信じてる♪",
+    ContentKR = "나? 나는... 화려한 폭발이 한 번 휩쓸고 지나가면, 이 세상이 훨씬 단순해질 거라고 믿어.",
+    ContentTC = "我？我相信……一場絢爛的爆炸後，這個世界可以變得簡單很多。",
+    GUID = "E28EAD80"
+  },
+  E28EADAA = {
+    Content = "瞧，一位爆炸的行家，帝国忠心的猎犬！要不是时机不对，真想和你打一场赌，看看谁爆炸的技艺更加高超……就以你家大小姐的安危为赌注，如何？",
+    ContentEN = "Well, well. A connoisseur of explosions, and the Empire's loyal hound. If only the timing were right, I'd love to make a little bet with you. See whose art burns brighter. How about we stake it on your dear princess's safety?",
+    ContentFR = "Oh, regardez-moi ça... Une experte en explosions, le fidèle chien de chasse de l’Empire ! Si le moment était mieux choisi, je te proposerais bien un pari pour voir lequel de nous deux maîtrise le mieux l’art des explosions... Avec la vie de ta chère maîtresse comme enjeu. Qu’en dis-tu ?",
+    ContentJP = "あら、爆破の専門家にして、帝国の忠犬さん。こんな状況じゃなきゃ、どっちの腕が上か賭けてみたかったんだけど……そうねぇ、あんたのお嬢様を賭け金にするのはどう？",
+    ContentKR = "어머나? 폭발 전문가에 제국의 충실한 사냥개라니! 상황이 이렇지만 않았어도, 너하고 나 중에서 누가 더 화끈하게 터뜨리나 내기라도 하는 건데... 네 아가씨의 안전을 걸고 말이지. 어때?",
+    ContentTC = "瞧，一位爆炸的行家，帝國忠心的獵犬！要不是時機不對，真想和你打一場賭，看看誰爆炸的技藝更加高超……就以你家大小姐的安危為賭注，如何？",
+    GUID = "E28EADAA"
+  },
+  E28EADD4 = {
+    Content = "帝国的明珠，尊贵的芙罗蒂娅殿下……你真的甘愿被你的叔父圈养起来，一直做笼子里的金丝雀吗？",
+    ContentEN = "Oh, jewel of the Empire, Her Highness Flodia... Are you truly content to be kept in a gilded cage by your own uncle?",
+    ContentFR = "La perle de l’Empire, la noble princesse Flodia... Tu acceptes vraiment de rester enfermée par ton oncle, à vivre éternellement comme un oiseau doré dans une cage ?",
+    ContentJP = "帝国の至宝、フロレンティア殿下……本当に、叔父様に飼われたまま、一生鳥籠の中で歌ってるつもり？",
+    ContentKR = "제국의 빛나는 진주이자 고귀하신 플로렌티아 전하... 계속 숙부 뜻대로 움직이면서, 새장 속 카나리아로 살 생각이야?",
+    ContentTC = "帝國的明珠，尊貴的芙羅蒂婭殿下……你真的甘願被你的叔父圈養起來，一直做籠子裡的金絲雀嗎？",
+    GUID = "E28EADD4"
+  },
+  E28EADFE = {
+    Content = "不如加入我们神弃者同盟吧。同盟会亲手清扫海伯利亚那腐朽蛀空的躯壳，然后再将你送上王座，这个提议能不能让你心动？",
+    ContentEN = "Why not join the Forsakens instead? We'll sweep away the rotten shell of Hyperborea, and set you right on the throne. Does that sound tempting?",
+    ContentFR = "Pourquoi ne pas rejoindre les Déchus ? Nous réduirons nous-mêmes en poussière la carcasse pourrie et rongée de l’Empire Hyperboréen... puis nous te placerons sur le trône. Cette proposition ne te tente pas ?",
+    ContentJP = "いっそフォーセイクン同盟にいらっしゃいな。ヒュペリアの腐ったところは、私たちが綺麗に片づけてあげる。そのあとは、あなたを王座まで送り届けてあげる。――少しくらい、心が揺れたんじゃない？",
+    ContentKR = "차라리 우리 포세이큰 동맹에 들어와. 우리 손으로 썩어 빠진 휘페르보레아 제국을 갈아엎고, 널 왕좌에 앉혀 줄게. 이 정도면, 꽤 솔깃하지 않아?",
+    ContentTC = "不如加入我們神棄者同盟吧。同盟會親手清掃海伯利亞那腐朽蛀空的軀殼，然後再將你送上王座，這個提議能不能讓你心動？",
+    GUID = "E28EADFE"
+  },
+  E28EAE28 = {
+    Content = "可以给我调一杯酒吗……喂，不要用这种提防的眼神看着人家啦！既然我被邀请到这里来，就不会对这里做什么破坏，这点做客的礼仪我还是明白的！",
+    ContentEN = "Could you make me a drink? Oh, don't look at me like that. I know how to behave as a guest. I'm not going to blow anything up.",
+    ContentFR = "Tu pourrais me préparer un verre... ? Hé, ne me regarde pas comme ça ! Puisque j’ai été invitée ici, je ne vais rien détruire. Je connais quand même les bonnes manières lorsqu’on est reçue chez quelqu’un !",
+    ContentJP = "ねぇ、一杯作ってくれない？ ……ちょっと、その警戒丸出しの目は何よぉ。招かれて来たんだから、ここで暴れたりしないって。客としての礼儀くらい、私だってわきまえてるわ。",
+    ContentKR = "술 한 잔 만들어 줄래? ...저기, 그렇게 경계심 가득한 눈으로 보지 말아 줄래! 초대받아서 온 거니까, 여기서만큼은 얌전히 있을 거야. 나도 손님의 예의 정도는 알거든?!",
+    ContentTC = "可以給我調一杯酒嗎……喂，不要用這種提防的眼神看著人家啦！既然我被邀請到這裡來，就不會對這裡做什麼破壞，這點做客的禮儀我還是明白的！",
+    GUID = "E28EAE28"
   }
 })

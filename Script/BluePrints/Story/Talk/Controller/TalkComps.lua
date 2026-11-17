@@ -268,9 +268,10 @@ end
 
 local TalkComp_SoundEffect_C = CreateTalkComp()
 
-function TalkComp_SoundEffect_C.New(TalkContext)
+function TalkComp_SoundEffect_C.New(TalkContext, UnitKey)
   local Obj = setmetatable({}, {__index = TalkComp_SoundEffect_C})
   Obj.TalkContext = TalkContext
+  Obj.SnapshotKey = "Talk_Stage_Snapshot_" .. UnitKey
   return Obj
 end
 
@@ -279,11 +280,11 @@ function TalkComp_SoundEffect_C:GetType()
 end
 
 function TalkComp_SoundEffect_C:Execute()
-  AudioManager(self.TalkContext):PlayUISound(nil, "event:/snapshot/ui/filter_talk_stage", "Talk_Stage_Snapshot", nil)
+  AudioManager(self.TalkContext):PlayUISound(nil, "event:/snapshot/ui/filter_talk_stage", self.SnapshotKey, nil)
 end
 
 function TalkComp_SoundEffect_C:Resume()
-  AudioManager(self.TalkContext):SetEventSoundParam(nil, "Talk_Stage_Snapshot", {ToEnd = 1})
+  AudioManager(self.TalkContext):SetEventSoundParam(nil, self.SnapshotKey, {ToEnd = 1})
 end
 
 local TalkComp_HideNpcHeadUI_C = CreateTalkComp()

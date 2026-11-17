@@ -70,6 +70,11 @@
     "icon": "T_Piano_Music14"
   },
   {
+    "id": 1015,
+    "name": "失乐园",
+    "icon": "T_Piano_Music15"
+  },
+  {
     "id": 9001,
     "name": "MusicScoreName_9001",
     "icon": "T_Piano_Music01"

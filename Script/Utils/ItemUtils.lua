@@ -385,7 +385,10 @@ function ItemUtils.IsGreatProduct(TableName, ItemId)
   return nil ~= IdMap and true == IdMap[ItemId]
 end
 
-function ItemUtils.TrySendTaskbarReward(TableName, ItemId, Count)
+function ItemUtils.TrySendTaskbarReward(TableName, ItemId, Count, AdditionalParam)
+  if "RandomEquip" == TableName then
+    return ItemUtils.TrySendSeasonEquipTaskbarReward(AdditionalParam, Count)
+  end
   if not ItemUtils.IsGreatProduct(TableName, ItemId) then
     return false
   end
@@ -396,6 +399,33 @@ function ItemUtils.TrySendTaskbarReward(TableName, ItemId, Count)
   local ItemRarity = ItemUtils.GetItemRarity(ItemId, TableName)
   local bOk, Err = pcall(function()
     UE4.UEMTaskbarRewardLibrary.SendTaskbarReward(ItemName, ItemRarity, Count or 1, ItemId)
+  end)
+  if not bOk then
+    DebugPrint("SendTaskbarReward failed:", Err)
+  end
+  return bOk
+end
+
+function ItemUtils.TrySendSeasonEquipTaskbarReward(AdditionalParam, Count)
+  local DropInstance = AdditionalParam and AdditionalParam.DropInstance
+  local EquipData = DropInstance and DropInstance.Data
+  if not EquipData then
+    return false
+  end
+  local RarityConf = EquipData.RarityId and DataMgr.DNASeasonEquipRarity[EquipData.RarityId]
+  local ShowRarityId = RarityConf and RarityConf.ShowRarityId
+  if 10 ~= ShowRarityId then
+    return false
+  end
+  local UniqueEquipId = EquipData.UniqueEquipId
+  local EquipConf = UniqueEquipId and DataMgr.DNASeasonUniqueEquip[UniqueEquipId]
+  local EquipName = EquipConf and EquipConf.EquipName
+  if IsNilOrEmpty(EquipName) then
+    DebugPrint("TrySendSeasonEquipTaskbarReward: 赛季唯一装备名称未配置，UniqueEquipId=", tostring(UniqueEquipId))
+    return false
+  end
+  local bOk, Err = pcall(function()
+    UE4.UEMTaskbarRewardLibrary.SendTaskbarReward(GText(EquipName), ShowRarityId, Count or 1, UniqueEquipId)
   end)
   if not bOk then
     DebugPrint("SendTaskbarReward failed:", Err)

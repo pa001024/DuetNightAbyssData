@@ -2067,5 +2067,237 @@ return ReadOnly("AbyssRewardList", {
     Level = 62,
     Reward = 48068,
     RewardAddOn = 2
+  },
+  [180000] = {
+    ItemID = 180000,
+    Level = 252,
+    Reward = 48073,
+    RewardAddOn = 2
+  },
+  [180201] = {
+    ItemID = 180201,
+    Level = 2,
+    Reward = 46241,
+    WalnutOrResourceReward = true
+  },
+  [180202] = {
+    ItemID = 180202,
+    Level = 4,
+    Reward = 46242,
+    WalnutOrResourceReward = true
+  },
+  [180203] = {
+    ItemID = 180203,
+    Level = 6,
+    Reward = 46243,
+    WalnutOrResourceReward = true
+  },
+  [180204] = {
+    ItemID = 180204,
+    Level = 8,
+    Reward = 46244,
+    WalnutOrResourceReward = true
+  },
+  [180205] = {
+    ItemID = 180205,
+    Level = 10,
+    Reward = 46245,
+    WalnutOrResourceReward = true
+  },
+  [180206] = {
+    ItemID = 180206,
+    Level = 12,
+    Reward = 46246,
+    WalnutOrResourceReward = true
+  },
+  [180207] = {
+    ItemID = 180207,
+    Level = 14,
+    Reward = 46247,
+    WalnutOrResourceReward = true
+  },
+  [180208] = {
+    ItemID = 180208,
+    Level = 16,
+    Reward = 46248,
+    WalnutOrResourceReward = true
+  },
+  [180209] = {
+    ItemID = 180209,
+    Level = 18,
+    Reward = 46249,
+    WalnutOrResourceReward = true
+  },
+  [180210] = {
+    ItemID = 180210,
+    Level = 20,
+    Reward = 46250,
+    WalnutOrResourceReward = true
+  },
+  [180211] = {
+    ItemID = 180211,
+    Level = 22,
+    Reward = 46251,
+    WalnutOrResourceReward = true
+  },
+  [180212] = {
+    ItemID = 180212,
+    Level = 24,
+    Reward = 46252,
+    WalnutOrResourceReward = true
+  },
+  [180213] = {
+    ItemID = 180213,
+    Level = 26,
+    Reward = 46253,
+    WalnutOrResourceReward = true
+  },
+  [180214] = {
+    ItemID = 180214,
+    Level = 28,
+    Reward = 46254,
+    WalnutOrResourceReward = true
+  },
+  [180215] = {
+    ItemID = 180215,
+    Level = 30,
+    Reward = 46255,
+    WalnutOrResourceReward = true
+  },
+  [180301] = {
+    ItemID = 180301,
+    Level = 10,
+    Reward = 48070,
+    RewardAddOn = 10,
+    WalnutOrResourceReward = true
+  },
+  [180302] = {
+    ItemID = 180302,
+    Level = 35,
+    Reward = 48071,
+    RewardAddOn = 5,
+    WalnutOrResourceReward = true
+  },
+  [180303] = {
+    ItemID = 180303,
+    Level = 62,
+    Reward = 48072,
+    RewardAddOn = 2
+  },
+  [181000] = {
+    ItemID = 181000,
+    Level = 252,
+    Reward = 48077,
+    RewardAddOn = 2
+  },
+  [181201] = {
+    ItemID = 181201,
+    Level = 2,
+    Reward = 46256,
+    WalnutOrResourceReward = true
+  },
+  [181202] = {
+    ItemID = 181202,
+    Level = 4,
+    Reward = 46257,
+    WalnutOrResourceReward = true
+  },
+  [181203] = {
+    ItemID = 181203,
+    Level = 6,
+    Reward = 46258,
+    WalnutOrResourceReward = true
+  },
+  [181204] = {
+    ItemID = 181204,
+    Level = 8,
+    Reward = 46259,
+    WalnutOrResourceReward = true
+  },
+  [181205] = {
+    ItemID = 181205,
+    Level = 10,
+    Reward = 46260,
+    WalnutOrResourceReward = true
+  },
+  [181206] = {
+    ItemID = 181206,
+    Level = 12,
+    Reward = 46261,
+    WalnutOrResourceReward = true
+  },
+  [181207] = {
+    ItemID = 181207,
+    Level = 14,
+    Reward = 46262,
+    WalnutOrResourceReward = true
+  },
+  [181208] = {
+    ItemID = 181208,
+    Level = 16,
+    Reward = 46263,
+    WalnutOrResourceReward = true
+  },
+  [181209] = {
+    ItemID = 181209,
+    Level = 18,
+    Reward = 46264,
+    WalnutOrResourceReward = true
+  },
+  [181210] = {
+    ItemID = 181210,
+    Level = 20,
+    Reward = 46265,
+    WalnutOrResourceReward = true
+  },
+  [181211] = {
+    ItemID = 181211,
+    Level = 22,
+    Reward = 46266,
+    WalnutOrResourceReward = true
+  },
+  [181212] = {
+    ItemID = 181212,
+    Level = 24,
+    Reward = 46267,
+    WalnutOrResourceReward = true
+  },
+  [181213] = {
+    ItemID = 181213,
+    Level = 26,
+    Reward = 46268,
+    WalnutOrResourceReward = true
+  },
+  [181214] = {
+    ItemID = 181214,
+    Level = 28,
+    Reward = 46269,
+    WalnutOrResourceReward = true
+  },
+  [181215] = {
+    ItemID = 181215,
+    Level = 30,
+    Reward = 46270,
+    WalnutOrResourceReward = true
+  },
+  [181301] = {
+    ItemID = 181301,
+    Level = 10,
+    Reward = 48074,
+    RewardAddOn = 10,
+    WalnutOrResourceReward = true
+  },
+  [181302] = {
+    ItemID = 181302,
+    Level = 35,
+    Reward = 48075,
+    RewardAddOn = 5,
+    WalnutOrResourceReward = true
+  },
+  [181303] = {
+    ItemID = 181303,
+    Level = 62,
+    Reward = 48076,
+    RewardAddOn = 2
   }
 })

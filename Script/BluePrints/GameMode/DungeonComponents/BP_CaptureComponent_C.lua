@@ -59,6 +59,26 @@ function BP_CaptureComponent_C:ActiveCaptureMonster()
   self.GameMode:TriggerActiveStaticCreator(CpatureArray, "CaptureMonster")
 end
 
+function BP_CaptureComponent_C:InitCaptureMonsterBBInfo(Monster, GameMode)
+  if not Monster then
+    return
+  end
+  local BlackboardComp = Monster:GetOwnBlackBoardComponent()
+  if not BlackboardComp then
+    return
+  end
+  local EscapeLoc = self.EscapeLoc
+  self.CaptureMonster = Monster
+  if self.PostEventCaptureTargetSpawnEnable then
+    self.PostEventCaptureTargetSpawnEnable = false
+    GameMode:PostCustomEvent("CaptureTargetSpawn")
+  end
+  if not EscapeLoc then
+    return
+  end
+  BlackboardComp:SetValueAsVector("EscapeLoc", EscapeLoc)
+end
+
 function BP_CaptureComponent_C:OnStaticCreatorEvent(EventName, Eid, UnitId, UnitType, CreatorId)
   if "CaptureMonster" == EventName then
     self.CaptureMonsterEid = Eid

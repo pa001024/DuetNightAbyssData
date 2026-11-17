@@ -1,5 +1,62 @@
 require("UnLua")
-local AimPlanData = require("BluePrints.UI.WBP.Battle.WBP_Battle_AimPlan_P_Data")
+local AimPlanData = {
+  TitleKey = "UI_AimPlan_Title",
+  SettingsTipKey = "UI_AimPlan_SettingsTip",
+  ApplyKey = "UI_AimPlan_Apply",
+  RecommendKey = "UI_Server_Recommend",
+  Plans = {
+    [1] = {
+      TitleKey = "UI_AimPlan_NormalPlan_Title",
+      DescKey = "UI_AimPlan_NormalPlan_Desc1",
+      KeyRows = {
+        {
+          TagKey = "UI_AimPlan_TagNew",
+          KeyTextKey = "UI_AimPlan_KeyAim",
+          ActionName = "PreAim"
+        },
+        {
+          KeyTextKey = "UI_AimPlan_KeyFire",
+          ActionName = "Fire"
+        },
+        {
+          KeyTextKey = "UI_AimPlan_KeyMelee",
+          ActionName = "Attack"
+        }
+      }
+    },
+    [2] = {
+      TitleKey = "UI_AimPlan_FocusFirePlan_Title",
+      DescKey = "UI_AimPlan_NormalPlan_Desc2",
+      KeyRows = {
+        {
+          TagKey = "UI_AimPlan_TagNew",
+          KeyTextKey = "UI_AimPlan_KeyAim",
+          ActionName = "PreAim"
+        },
+        {
+          TagKey = "UI_AimPlan_TagChanged",
+          KeyTextKey = "UI_AimPlan_KeyFireChanged",
+          ActionName = "Fire"
+        },
+        {
+          TagKey = "UI_AimPlan_TagChanged",
+          KeyTextKey = "UI_AimPlan_KeyMeleeChanged",
+          ActionName = "Attack"
+        },
+        {
+          TagKey = "UI_AimPlan_TagChanged",
+          KeyTextKey = "UI_AimPlan_KeyCombatSkill",
+          ActionName = "Skill1"
+        },
+        {
+          TagKey = "UI_AimPlan_TagChanged",
+          KeyTextKey = "UI_AimPlan_KeyUltimateSkill",
+          ActionName = "Skill2"
+        }
+      }
+    }
+  }
+}
 local M = Class({
   "BluePrints.UI.BP_UIState_C"
 })
@@ -153,6 +210,7 @@ end
 
 function M:OnGamepadConfirmLongPressEnd()
   if not self.IsClosing and self.CurSelectIndex and not self.Btn_Confirm.IsForbidden then
+    AudioManager(self):PlayUISound(self.Layout_01, "event:/ui/common/special_content_01_click", nil, nil)
     self:OnClickConfirm()
   end
 end
@@ -162,181 +220,34 @@ function M:InitText()
   SetText(self.Text_Desc, AimPlanData.SettingsTipKey)
   SetText(self.Btn_Confirm and self.Btn_Confirm.Text_Button, AimPlanData.ApplyKey)
   if self.Layout_01 and self.Layout_01.Init then
-    self.Layout_01:Init(self, 1, self:GetCurrentKeyboardKeyMap(1))
+    local Avatar = GWorld:GetAvatar()
+    self.Layout_01:Init(self, 1, AimPlanData.Plans[1], Avatar and Avatar:GetKeyboardPlanMapping(1))
   end
   if self.Layout_02 and self.Layout_02.Init then
-    self.Layout_02:Init(self, 2)
+    local Avatar = GWorld:GetAvatar()
+    self.Layout_02:Init(self, 2, AimPlanData.Plans[2], Avatar and Avatar:GetKeyboardPlanMapping(2))
   end
-end
-
-function M:GetCurrentKeyboardKeyMap(PlanIndex)
-  local CurrentKeyMap = {}
-  local PlanData = AimPlanData.Plans[PlanIndex]
-  for _, Row in ipairs(PlanData and PlanData.KeyRows or {}) do
-    local ActionName = Row.ActionName
-    local ActionData = DataMgr.KeyboardMap[ActionName]
-    if ActionName then
-      CurrentKeyMap[ActionName] = ActionData and ActionData.Key or ""
-    end
-  end
-  local InputSetting = UE4.UInputSettings.GetInputSettings()
-  if not InputSetting then
-    return CurrentKeyMap
-  end
-  for _, ActionMapping in ipairs(InputSetting.ActionMappings:ToTable()) do
-    local ActionName = ActionMapping.ActionName
-    local KeyName = ActionMapping.Key and ActionMapping.Key.KeyName
-    if CurrentKeyMap[ActionName] and KeyName and not string.find(KeyName, "Gamepad") then
-      CurrentKeyMap[ActionName] = KeyName
-    end
-  end
-  return CurrentKeyMap
-end
-
-function M:ApplyAimPlanActionMapping(PlanIndex)
-  local PlanData = AimPlanData.Plans[PlanIndex]
-  if not PlanData then
-    return false
-  end
-  local TargetMappings = PlanData.ActionKeyMappings
-  if not TargetMappings or not next(TargetMappings) then
-    return true
-  end
-  local InputSetting = UE4.UInputSettings.GetInputSettings()
-  if not InputSetting then
-    return false
-  end
-  local MappingByAction = {}
-  local MappingByKey = {}
-  for _, ActionMapping in ipairs(InputSetting.ActionMappings:ToTable()) do
-    local ActionName = ActionMapping.ActionName
-    local KeyName = ActionMapping.Key and ActionMapping.Key.KeyName
-    local KeyData = DataMgr.KeyboardMap[ActionName]
-    if KeyData and KeyData.IsShowInSetting and KeyName and not string.find(KeyName, "Gamepad") then
-      MappingByAction[ActionName] = ActionMapping
-      MappingByKey[KeyName] = ActionMapping
-    end
-  end
-  local TargetKeySet = {}
-  for ActionName, KeyName in pairs(TargetMappings) do
-    if not UE4.EKeys[KeyName] or TargetKeySet[KeyName] then
-      return false
-    end
-    TargetKeySet[KeyName] = true
-  end
-  local FinalKeyByAction = {}
-  local HasIncomingTargetAction = {}
-  for ActionName, KeyName in pairs(TargetMappings) do
-    local OwnerMapping = MappingByKey[KeyName]
-    local OwnerActionName = OwnerMapping and OwnerMapping.ActionName
-    if OwnerActionName and TargetMappings[OwnerActionName] then
-      HasIncomingTargetAction[OwnerActionName] = true
-    end
-  end
-  
-  local function ResolveSwapChain(RootActionName)
-    local RootMapping = MappingByAction[RootActionName]
-    if not RootMapping then
-      FinalKeyByAction[RootActionName] = TargetMappings[RootActionName]
-      return
-    end
-    local RootKeyName = RootMapping.Key.KeyName
-    local VisitedActions = {}
-    local ActionName = RootActionName
-    while ActionName and not VisitedActions[ActionName] do
-      VisitedActions[ActionName] = true
-      local TargetKeyName = TargetMappings[ActionName]
-      FinalKeyByAction[ActionName] = TargetKeyName
-      local OwnerMapping = MappingByKey[TargetKeyName]
-      local OwnerActionName = OwnerMapping and OwnerMapping.ActionName
-      if not OwnerActionName then
-        return
-      end
-      if not TargetMappings[OwnerActionName] then
-        FinalKeyByAction[OwnerActionName] = RootKeyName
-        return
-      end
-      ActionName = OwnerActionName
-    end
-  end
-  
-  for ActionName in pairs(TargetMappings) do
-    if not HasIncomingTargetAction[ActionName] then
-      ResolveSwapChain(ActionName)
-    end
-  end
-  for ActionName in pairs(TargetMappings) do
-    if not FinalKeyByAction[ActionName] then
-      ResolveSwapChain(ActionName)
-    end
-  end
-  local ChangedMappings = {}
-  for ActionName, KeyName in pairs(FinalKeyByAction) do
-    local ActionMapping = MappingByAction[ActionName]
-    if not ActionMapping then
-      table.insert(ChangedMappings, {ActionName = ActionName, KeyName = KeyName})
-    elseif ActionMapping.Key.KeyName == KeyName then
-      goto lbl_164
-    else
-      table.insert(ChangedMappings, {
-        ActionName = ActionName,
-        KeyName = KeyName,
-        Mapping = ActionMapping
-      })
-    end
-    ::lbl_164::
-  end
-  for _, Change in ipairs(ChangedMappings) do
-    if Change.Mapping then
-      InputSetting:RemoveActionMapping(Change.Mapping)
-    end
-  end
-  for _, Change in ipairs(ChangedMappings) do
-    local ActionMapping = Change.Mapping
-    if not ActionMapping then
-      ActionMapping = UE4.FInputActionKeyMapping()
-      ActionMapping.ActionName = Change.ActionName
-    end
-    ActionMapping.Key = UE4.EKeys[Change.KeyName]
-    InputSetting:AddActionMapping(ActionMapping)
-  end
-  InputSetting:SaveKeyMappings()
-  local AvatarMappings = {}
-  for ActionName, KeyName in pairs(FinalKeyByAction) do
-    if DataMgr.KeyboardMap[ActionName] then
-      AvatarMappings[ActionName] = KeyName
-    end
-  end
-  local Avatar = GWorld:GetAvatar()
-  if Avatar and next(AvatarMappings) then
-    Avatar:UpdateActionMapping(AvatarMappings, function(Ret)
-      if ErrorCode:Check(Ret) then
-        EventManager:FireEvent(EventID.OnChangeKeyBoardSet)
-      end
-    end)
-  else
-    EventManager:FireEvent(EventID.OnChangeKeyBoardSet)
-  end
-  return true
 end
 
 function M:OnClickPlan1()
+  AudioManager(self):PlayUISound(self.Layout_01, "event:/ui/common/special_content_01_click", nil, nil)
   self:SelectPlan(1, self.Layout_01)
 end
 
 function M:OnClickPlan2()
+  AudioManager(self):PlayUISound(self.Layout_02, "event:/ui/common/special_content_01_click", nil, nil)
   self:SelectPlan(2, self.Layout_02)
 end
 
 function M:SelectPlan(PlanIndex, PlanWidget)
   for _, Widget in ipairs(self.PlanWidgets) do
     if Widget ~= PlanWidget and Widget.LayoutState == UIConst.ButtonState.Click then
-      Widget:PlayAnimation(Widget.Normal)
+      Widget:SafePlayAnimation(Widget.Normal)
       Widget.LayoutState = UIConst.ButtonState.None
     end
   end
   if PlanWidget.LayoutState ~= UIConst.ButtonState.Click then
-    PlanWidget:PlayAnimation(PlanWidget.Click)
+    PlanWidget:SafePlayAnimation(PlanWidget.Click)
   end
   PlanWidget.LayoutState = UIConst.ButtonState.Click
   self.Btn_Confirm:ForbidBtn(false)
@@ -347,14 +258,17 @@ function M:OnClickConfirm()
   if self.IsClosing or not self.CurSelectIndex then
     return
   end
-  if not self:ApplyAimPlanActionMapping(self.CurSelectIndex) then
-    return
-  end
   local Avatar = GWorld:GetAvatar()
   if Avatar then
+    local PlanIndex = self.CurSelectIndex
+    local Mapping = Avatar:GetKeyboardPlanMapping(PlanIndex)
+    local UIManagerObj = UIManager(self)
+    Avatar:SaveKeyboardPlan(PlanIndex, Mapping, function(Ret)
+      local TipKey = ErrorCode:Check(Ret) and "UI_OPTION_ChangeKeySuccess" or "UI_OPTION_ChangeKeyFail"
+      UIManagerObj:ShowUITip("CommonToastMain", GText(TipKey))
+    end)
     Avatar:SetPreviewShow()
   end
-  self.IsClosing = true
   self:CloseSelf()
   AudioManager(self):PlayUISound(self, "event:/ui/common/click_btn_confirm", nil, nil)
 end

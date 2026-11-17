@@ -953,6 +953,29 @@ function M:StopAutoEquip()
   self.ModListForAutoEquip = nil
 end
 
+function M:SortAutoEquipPendingList(ModPendingList)
+  local TempSortType = self.SortType
+  self.SortType = 2
+  table.sort(ModPendingList, function(Mod1, Mod2)
+    if self.ModRankRawData then
+      local Rank1 = self.ModRankRawData[Mod1.ModId] or 0
+      local Rank2 = self.ModRankRawData[Mod2.ModId] or 0
+      if Rank1 ~= Rank2 then
+        return Rank1 > Rank2
+      end
+      if Mod1.ModId ~= Mod2.ModId then
+        return Mod1.ModId < Mod2.ModId
+      end
+      if Mod1.Level ~= Mod2.Level then
+        return Mod1.Level > Mod2.Level
+      end
+      return tostring(Mod1.Uuid) < tostring(Mod2.Uuid)
+    end
+    return self.ModSortFunc[2](Mod1, Mod2)
+  end)
+  self.SortType = TempSortType
+end
+
 function M:PickSuitableModForSlot(SlotUIData, bAllSlotPolarized)
   local FilteredList = self:_FilterListOfPolarity(SlotUIData:GetPolarity(), false, SlotUIData)
   local ModPendingList = {}
@@ -973,23 +996,14 @@ function M:PickSuitableModForSlot(SlotUIData, bAllSlotPolarized)
   if 0 == #ModPendingList then
     return 0
   end
-  local TempSortType = self.SortType
-  self.SortType = 2
-  table.sort(ModPendingList, function(Mod1, Mod2)
-    if self.ModRankRawData then
-      local Rank1 = self.ModRankRawData[Mod1.ModId] or 0
-      local Rank2 = self.ModRankRawData[Mod2.ModId] or 0
-      return Rank1 > Rank2
-    end
-    return self.ModSortFunc[2](Mod1, Mod2)
-  end)
-  self.SortType = TempSortType
+  self:SortAutoEquipPendingList(ModPendingList)
   local Mod = self:_PickSuitableModInPendingList(ModPendingList, SlotUIData)
   if Mod then
     return Mod
   end
   if bNeedOneMore then
     local OneMorePendingList = self:_FilterListOfPolarity(CommonConst.NonePolarity, true, SlotUIData)
+    self:SortAutoEquipPendingList(OneMorePendingList)
     Mod = self:_PickSuitableModInPendingList(OneMorePendingList, SlotUIData)
     if Mod then
       return Mod

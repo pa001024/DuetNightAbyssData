@@ -10625,6 +10625,675 @@ return ReadOnly("CharVoice", {
       VoiceType = 2
     }
   },
+  [3203] = {
+    [11192] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceChar = "Kajia01",
+      VoiceDes = T.RT_57,
+      VoiceId = 11192,
+      VoiceRes = T.RT_2,
+      VoiceText = {
+        "voice_ch_char_Kajia01_vo_gain"
+      },
+      VoiceType = 1
+    },
+    [11193] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceChar = "Kajia01",
+      VoiceDes = T.RT_58,
+      VoiceId = 11193,
+      VoiceRes = T.RT_30,
+      VoiceText = {
+        "voice_ch_char_Kajia01_vo_appear"
+      },
+      VoiceType = 2
+    },
+    [11194] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceChar = "Kajia01",
+      VoiceDes = T.RT_59,
+      VoiceId = 11194,
+      VoiceRes = T.RT_34,
+      VoiceText = {
+        "voice_ch_char_Kajia01_vo_battlestart"
+      },
+      VoiceType = 2
+    },
+    [11195] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceChar = "Kajia01",
+      VoiceDes = T.RT_60,
+      VoiceId = 11195,
+      VoiceRes = T.RT_42,
+      VoiceText = {
+        "voice_ch_char_Kajia01_vo_skill02_r01"
+      },
+      VoiceType = 2
+    },
+    [11196] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceChar = "Kajia01",
+      VoiceDes = T.RT_61,
+      VoiceId = 11196,
+      VoiceRes = T.RT_44,
+      VoiceText = {
+        "voice_ch_char_Kajia01_vo_skill02_r02"
+      },
+      VoiceType = 2
+    },
+    [11197] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceChar = "Kajia01",
+      VoiceDes = T.RT_62,
+      VoiceId = 11197,
+      VoiceRes = T.RT_46,
+      VoiceText = {
+        "voice_ch_char_Kajia01_vo_skill02_r03"
+      },
+      VoiceType = 2
+    },
+    [11198] = {
+      CharId = 3203,
+      GachaVoicePart = 1,
+      UnitId = 83203,
+      VoiceDes = T.RT_63,
+      VoiceId = 11198,
+      VoiceRes = T.RT_2,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_gain"
+      },
+      VoiceType = 1
+    },
+    [11199] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_3,
+      VoiceId = 11199,
+      VoiceRes = T.RT_4,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_welcome"
+      },
+      VoiceType = 1
+    },
+    [11200] = {
+      CharId = 3203,
+      Dialogue = 90500004,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500005,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes180",
+        "VoiceDes031"
+      },
+      VoiceId = 11200,
+      VoiceRes = T.RT_5,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_01_1"
+      },
+      VoiceType = 1
+    },
+    [11201] = {
+      CharId = 3203,
+      Dialogue = 90500006,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500007,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes180",
+        "VoiceDes032"
+      },
+      VoiceId = 11201,
+      VoiceRes = T.RT_6,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_01_2"
+      },
+      VoiceType = 1
+    },
+    [11202] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500008,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes180",
+        "VoiceDes033"
+      },
+      VoiceId = 11202,
+      VoiceRes = T.RT_67,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_01_3"
+      },
+      VoiceType = 1
+    },
+    [11203] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500009,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes180",
+        "VoiceDes034"
+      },
+      VoiceId = 11203,
+      VoiceRes = T.RT_68,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_01_4"
+      },
+      VoiceType = 1
+    },
+    [11204] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500010,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes180",
+        "VoiceDes035"
+      },
+      VoiceId = 11204,
+      VoiceRes = T.RT_69,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_01_5"
+      },
+      VoiceType = 1
+    },
+    [11205] = {
+      CharId = 3203,
+      Dialogue = 90500011,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500012,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes181",
+        "VoiceDes031"
+      },
+      VoiceId = 11205,
+      VoiceRes = T.RT_8,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_02_1"
+      },
+      VoiceType = 1
+    },
+    [11206] = {
+      CharId = 3203,
+      Dialogue = 90500013,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500014,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes181",
+        "VoiceDes032"
+      },
+      VoiceId = 11206,
+      VoiceRes = T.RT_10,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_02_2"
+      },
+      VoiceType = 1
+    },
+    [11207] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500015,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes181",
+        "VoiceDes033"
+      },
+      VoiceId = 11207,
+      VoiceRes = T.RT_70,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_02_3"
+      },
+      VoiceType = 1
+    },
+    [11208] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500016,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes181",
+        "VoiceDes034"
+      },
+      VoiceId = 11208,
+      VoiceRes = T.RT_81,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_02_4"
+      },
+      VoiceType = 1
+    },
+    [11209] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500017,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes181",
+        "VoiceDes035"
+      },
+      VoiceId = 11209,
+      VoiceRes = T.RT_99,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_02_5"
+      },
+      VoiceType = 1
+    },
+    [11210] = {
+      CharId = 3203,
+      Dialogue = 90500018,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500019,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes182",
+        "VoiceDes031"
+      },
+      VoiceId = 11210,
+      VoiceRes = T.RT_11,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_03_1"
+      },
+      VoiceType = 1
+    },
+    [11211] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500020,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes182",
+        "VoiceDes032"
+      },
+      VoiceId = 11211,
+      VoiceRes = T.RT_12,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_03_2"
+      },
+      VoiceType = 1
+    },
+    [11212] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500021,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes182",
+        "VoiceDes033"
+      },
+      VoiceId = 11212,
+      VoiceRes = T.RT_84,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_03_3"
+      },
+      VoiceType = 1
+    },
+    [11213] = {
+      CharId = 3203,
+      Dialogue = 90500022,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500023,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes182",
+        "VoiceDes034"
+      },
+      VoiceId = 11213,
+      VoiceRes = T.RT_86,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_03_4"
+      },
+      VoiceType = 1
+    },
+    [11214] = {
+      CharId = 3203,
+      Dialogue = 90500024,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500025,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes183",
+        "VoiceDes031"
+      },
+      VoiceId = 11214,
+      VoiceRes = T.RT_13,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_04_1"
+      },
+      VoiceType = 1
+    },
+    [11215] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500026,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes183",
+        "VoiceDes032"
+      },
+      VoiceId = 11215,
+      VoiceRes = T.RT_14,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_04_2"
+      },
+      VoiceType = 1
+    },
+    [11216] = {
+      CharId = 3203,
+      Dialogue = 90500027,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500028,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes183",
+        "VoiceDes033"
+      },
+      VoiceId = 11216,
+      VoiceRes = T.RT_15,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_04_3"
+      },
+      VoiceType = 1
+    },
+    [11217] = {
+      CharId = 3203,
+      Dialogue = 90500029,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500030,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes183",
+        "VoiceDes034"
+      },
+      VoiceId = 11217,
+      VoiceRes = T.RT_71,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_04_4"
+      },
+      VoiceType = 1
+    },
+    [11218] = {
+      CharId = 3203,
+      Dialogue = 90500031,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500032,
+      VoiceDes = {
+        "VoiceDes001",
+        "VoiceDes183",
+        "VoiceDes035"
+      },
+      VoiceId = 11218,
+      VoiceRes = T.RT_72,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_topic_04_5"
+      },
+      VoiceType = 1
+    },
+    [11219] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_19,
+      VoiceId = 11219,
+      VoiceRes = T.RT_20,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_idle"
+      },
+      VoiceType = 1
+    },
+    [11220] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500033,
+      VoiceDes = T.RT_21,
+      VoiceId = 11220,
+      VoiceRes = T.RT_75,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_companio_01"
+      },
+      VoiceType = 1
+    },
+    [11221] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500034,
+      VoiceDes = T.RT_24,
+      VoiceId = 11221,
+      VoiceRes = T.RT_22,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_companio_02_1"
+      },
+      VoiceType = 1
+    },
+    [11222] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500035,
+      VoiceDes = T.RT_24,
+      VoiceId = 11222,
+      VoiceRes = T.RT_23,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_companio_02_2"
+      },
+      VoiceType = 1
+    },
+    [11223] = {
+      CharId = 3203,
+      LockedDes = "VoiceLocked_Dialogue",
+      UnitId = 83203,
+      UnlockDialogue = 90500036,
+      VoiceDes = T.RT_26,
+      VoiceId = 11223,
+      VoiceRes = T.RT_25,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_companio_03"
+      },
+      VoiceType = 1
+    },
+    [11224] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_29,
+      VoiceId = 11224,
+      VoiceRes = T.RT_30,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_appear"
+      },
+      VoiceType = 2
+    },
+    [11225] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_31,
+      VoiceId = 11225,
+      VoiceRes = T.RT_32,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_lvup"
+      },
+      VoiceType = 2
+    },
+    [11226] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_33,
+      VoiceId = 11226,
+      VoiceRes = T.RT_34,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_battlestart"
+      },
+      VoiceType = 2
+    },
+    [11227] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_35,
+      VoiceId = 11227,
+      VoiceRes = T.RT_36,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_battleidle"
+      },
+      VoiceType = 2
+    },
+    [11228] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_77,
+      VoiceId = 11228,
+      VoiceRes = T.RT_79,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_be_hit_heavy_r01"
+      },
+      VoiceType = 2
+    },
+    [11229] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_78,
+      VoiceId = 11229,
+      VoiceRes = T.RT_94,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_be_hit_heavy_r02"
+      },
+      VoiceType = 2
+    },
+    [11230] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_37,
+      VoiceId = 11230,
+      VoiceRes = T.RT_38,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_skill01_r01"
+      },
+      VoiceType = 2
+    },
+    [11231] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_39,
+      VoiceId = 11231,
+      VoiceRes = T.RT_40,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_skill01_r02"
+      },
+      VoiceType = 2
+    },
+    [11232] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_41,
+      VoiceId = 11232,
+      VoiceRes = T.RT_42,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_skill02_r01"
+      },
+      VoiceType = 2
+    },
+    [11233] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_43,
+      VoiceId = 11233,
+      VoiceRes = T.RT_44,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_skill02_r02"
+      },
+      VoiceType = 2
+    },
+    [11234] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_45,
+      VoiceId = 11234,
+      VoiceRes = T.RT_46,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_skill02_r03"
+      },
+      VoiceType = 2
+    },
+    [11235] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_47,
+      VoiceId = 11235,
+      VoiceRes = T.RT_48,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_die_r01"
+      },
+      VoiceType = 2
+    },
+    [11236] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_49,
+      VoiceId = 11236,
+      VoiceRes = T.RT_50,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_die_r02"
+      },
+      VoiceType = 2
+    },
+    [11237] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_51,
+      VoiceId = 11237,
+      VoiceRes = T.RT_52,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_revive"
+      },
+      VoiceType = 2
+    },
+    [11238] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_53,
+      VoiceId = 11238,
+      VoiceRes = T.RT_54,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_victory"
+      },
+      VoiceType = 2
+    },
+    [11239] = {
+      CharId = 3203,
+      UnitId = 83203,
+      VoiceDes = T.RT_55,
+      VoiceId = 11239,
+      VoiceRes = T.RT_56,
+      VoiceText = {
+        "voice_ch_char_Kajia_vo_fail"
+      },
+      VoiceType = 2
+    }
+  },
   [3301] = {
     [10409] = {
       CharId = 3301,

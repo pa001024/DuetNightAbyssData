@@ -119,8 +119,10 @@ function M:SetWeaponEnhanceLevel(EnhanceLevel, MaxEnhanceLevel)
     local StarWidget = self.ParentWidget[str]
     if StarWidget then
       if i <= EnhanceLevel then
+        StarWidget:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
         StarWidget:SetActiveWidgetIndex(0)
       elseif i <= MaxEnhanceLevel then
+        StarWidget:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
         StarWidget:SetActiveWidgetIndex(1)
       else
         StarWidget:SetVisibility(ESlateVisibility.Collapsed)

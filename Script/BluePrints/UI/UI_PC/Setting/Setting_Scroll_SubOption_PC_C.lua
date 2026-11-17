@@ -78,6 +78,10 @@ function M:RefreshSubOptionState()
 end
 
 function M:SetSharpenOldValue()
+  if not SettingUtils.IsSuperResolutionManagerReady() then
+    self.OldValue = 0
+    return
+  end
   local UpscalingMethod = self.UpOption.UpscalingMethod
   if UpscalingMethod == ESuperResolutionType.DLSS then
     self.OldValue = SettingUtils.GetEMCache(self.EMCacheName, self.EMCacheKey, self.SlideDefaultValue / self.ScrollMappingScale) * self.ScrollMappingScale
@@ -89,6 +93,9 @@ function M:SetSharpenOldValue()
 end
 
 function M:SaveSharpenOptionSetting()
+  if not SettingUtils.IsSuperResolutionManagerReady() then
+    return
+  end
   if self.UpOption.UpscalingMethod == ESuperResolutionType.DLSS then
     USRMBlueprintLibrary.SetSharpnessForSRType(ESuperResolutionType.DLSS, self.NowValue / self.ScrollMappingScale)
     SettingUtils.SaveEMCache(self.EMCacheName, self.EMCacheKey, self.NowValue / self.ScrollMappingScale)

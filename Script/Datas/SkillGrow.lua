@@ -4600,6 +4600,62 @@ return ReadOnly("SkillGrow", {
         }
       }
     },
+    [20105] = {
+      [1] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 1,
+          Type = "BattleWeapon",
+          Value = 0.375
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 2,
+          Type = "BattleWeapon",
+          Value = 0.45
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 3,
+          Type = "BattleWeapon",
+          Value = 0.525
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 4,
+          Type = "BattleWeapon",
+          Value = 0.6
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 5,
+          Type = "BattleWeapon",
+          Value = 0.675
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 6,
+          Type = "BattleWeapon",
+          Value = 0.75
+        }
+      }
+    },
     [20201] = {
       [1] = {
         [1] = {
@@ -5157,6 +5213,62 @@ return ReadOnly("SkillGrow", {
           Level = 6,
           Type = "BattleWeapon",
           Value = 1.25
+        }
+      }
+    },
+    [20307] = {
+      [1] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 1,
+          Type = "BattleWeapon",
+          Value = 0.5
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 2,
+          Type = "BattleWeapon",
+          Value = 0.6
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 3,
+          Type = "BattleWeapon",
+          Value = 0.7
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 4,
+          Type = "BattleWeapon",
+          Value = 0.8
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 5,
+          Type = "BattleWeapon",
+          Value = 0.9
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 6,
+          Type = "BattleWeapon",
+          Value = 1
         }
       }
     },
@@ -13814,6 +13926,62 @@ return ReadOnly("SkillGrow", {
         }
       }
     },
+    [20105] = {
+      [1] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 1,
+          Type = "Buff",
+          Value = 0.0625
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 2,
+          Type = "Buff",
+          Value = 0.075
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 3,
+          Type = "Buff",
+          Value = 0.0875
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 4,
+          Type = "Buff",
+          Value = 0.1
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 5,
+          Type = "Buff",
+          Value = 0.1125
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 20105,
+          Index = 1,
+          Level = 6,
+          Type = "Buff",
+          Value = 0.125
+        }
+      }
+    },
     [20201] = {
       [1] = {
         [1] = {
@@ -14259,6 +14427,62 @@ return ReadOnly("SkillGrow", {
           Level = 6,
           Type = "Buff",
           Value = 1.5
+        }
+      }
+    },
+    [20307] = {
+      [1] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 1,
+          Type = "Buff",
+          Value = 0.1
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 2,
+          Type = "Buff",
+          Value = 0.12
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 3,
+          Type = "Buff",
+          Value = 0.14
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 4,
+          Type = "Buff",
+          Value = 0.16
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 5,
+          Type = "Buff",
+          Value = 0.18
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 20307,
+          Index = 1,
+          Level = 6,
+          Type = "Buff",
+          Value = 0.2
         }
       }
     },
@@ -14946,6 +15170,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 1.2
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.4
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.55
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.6
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110303,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.7
+        }
       }
     },
     [110331] = {
@@ -15127,6 +15441,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 1.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.4
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.55
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.6
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.7
         }
       }
     },
@@ -15310,6 +15714,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.45
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.47
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.49
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.51
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.53
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.57
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.59
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.61
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.63
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 120102,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.65
+        }
       }
     },
     [150101] = {
@@ -15491,6 +15985,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.9
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.94
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.98
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.02
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.06
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.1
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.14
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.18
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.22
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.26
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.3
         }
       }
     },
@@ -15814,6 +16398,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.031
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
+        },
+        [2] = {
+          ID = 150301,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
+        }
       }
     },
     [150302] = {
@@ -16135,6 +16879,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.031
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150302,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
+        },
+        [2] = {
+          ID = 150302,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
         }
       }
     },
@@ -16458,6 +17362,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.038
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150307,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        },
+        [2] = {
+          ID = 150307,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        }
       }
     },
     [150308] = {
@@ -16780,6 +17844,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.038
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150308,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        },
+        [2] = {
+          ID = 150308,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        }
       }
     },
     [150311] = {
@@ -16962,6 +18186,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 1.35
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.41
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.47
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.53
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.59
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.71
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.77
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.83
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.89
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150311,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.95
+        }
       }
     },
     [150312] = {
@@ -17143,6 +18457,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 1.35
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.41
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.47
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.53
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.59
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.71
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.77
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.83
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.89
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.95
         }
       }
     },
@@ -17466,6 +18870,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.031
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
+        },
+        [2] = {
+          ID = 150371,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
+        }
       }
     },
     [150372] = {
@@ -17787,6 +19351,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.031
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0323
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0336
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0349
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0362
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0375
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0388
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0401
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0414
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0427
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150372,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
+        },
+        [2] = {
+          ID = 150372,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.044
         }
       }
     },
@@ -18110,6 +19834,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.038
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        },
+        [2] = {
+          ID = 150373,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        }
       }
     },
     [150374] = {
@@ -18432,6 +20316,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.038
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0393
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0406
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0419
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0432
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0445
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0458
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0471
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0484
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0497
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150374,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        },
+        [2] = {
+          ID = 150374,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.051
+        }
       }
     },
     [160101] = {
@@ -18613,6 +20657,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.91
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.95
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.03
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.07
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.11
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.15
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.19
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.23
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.27
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 160101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.31
         }
       }
     },
@@ -18796,6 +20930,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.91
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.95
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.03
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.07
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.11
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.15
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.19
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.23
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.27
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 160104,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.31
+        }
       }
     },
     [180101] = {
@@ -18977,6 +21201,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.25
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.26
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.27
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.28
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.29
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.3
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.31
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.32
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.33
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.34
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.35
         }
       }
     },
@@ -19160,6 +21474,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.017
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0177
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0184
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0191
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0198
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0205
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0212
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0219
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0226
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0233
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.024
+        }
       }
     },
     [180112] = {
@@ -19341,6 +21745,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.017
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0177
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0184
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0191
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0198
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0205
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0212
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0219
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0226
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0233
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180112,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.024
         }
       }
     },
@@ -19524,6 +22018,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.017
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0177
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0184
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0191
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0198
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.0205
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0212
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0219
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0226
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0233
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.024
+        }
       }
     },
     [180122] = {
@@ -19705,6 +22289,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 18.5
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 19.29
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 20.08
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 20.87
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 21.66
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 22.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 23.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 24.03
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 24.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 25.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180122,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 26.4
         }
       }
     },
@@ -19888,6 +22562,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 18.5
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 19.29
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 20.08
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 20.87
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 21.66
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 22.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 23.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 24.03
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 24.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 25.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180124,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 26.4
+        }
       }
     },
     [180126] = {
@@ -20069,6 +22833,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 18.5
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 19.29
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 20.08
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 20.87
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 21.66
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 22.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 23.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 24.03
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 24.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 25.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180126,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 26.4
         }
       }
     },
@@ -20252,6 +23106,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 18.5
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 19.29
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 20.08
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 20.87
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 21.66
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 22.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 23.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 24.03
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 24.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 25.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180128,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 26.4
+        }
       }
     },
     [180131] = {
@@ -20433,6 +23377,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.26
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180131,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
         }
       }
     },
@@ -20616,6 +23650,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180132,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
+        }
       }
     },
     [180133] = {
@@ -20797,6 +23921,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.26
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180133,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
         }
       }
     },
@@ -20980,6 +24194,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180134,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
+        }
       }
     },
     [180135] = {
@@ -21161,6 +24465,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.26
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180135,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
         }
       }
     },
@@ -21344,6 +24738,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180136,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
+        }
       }
     },
     [180137] = {
@@ -21525,6 +25009,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.26
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180137,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
         }
       }
     },
@@ -21708,6 +25282,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180138,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.37
+        }
       }
     },
     [210101] = {
@@ -21890,6 +25554,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 3.94
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 4.11
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 4.28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 4.45
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 4.62
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 4.79
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 4.96
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 5.13
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 5.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 5.47
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 5.64
+        }
       }
     },
     [210103] = {
@@ -22071,6 +25825,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 3.94
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 4.11
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 4.28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 4.45
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 4.62
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 4.79
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 4.96
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 5.13
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 5.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 5.47
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210103,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 5.64
         }
       }
     },
@@ -22394,6 +26238,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.05
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.026
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.052
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.027
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.054
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.028
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.056
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.029
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.058
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.03
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.06
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.031
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.062
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.032
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.064
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.033
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.066
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.034
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.068
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 220112,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.035
+        },
+        [2] = {
+          ID = 220112,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.07
+        }
       }
     },
     [220113] = {
@@ -22575,6 +26579,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.25
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.26
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.27
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.28
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.29
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.3
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.31
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.32
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.33
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.34
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.35
         }
       }
     },
@@ -22758,6 +26852,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.14
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.146
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.152
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.158
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.164
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.17
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.176
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.182
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.188
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.194
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 220121,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.2
+        }
       }
     },
     [220122] = {
@@ -22939,6 +27123,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.14
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.146
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.152
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.158
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.164
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.17
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.176
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.182
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.188
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.194
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 220122,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.2
         }
       }
     },
@@ -23122,6 +27396,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.92
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.96
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.04
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.08
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.12
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.16
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.2
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.24
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.28
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.32
+        }
       }
     },
     [240123] = {
@@ -23303,6 +27667,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 1.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.4
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.55
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.6
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.7
         }
       }
     },
@@ -23486,6 +27940,640 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 1.2
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.4
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.55
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.6
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.7
+        }
+      }
+    },
+    [240127] = {
+      [1] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 1,
+          Type = "Buff",
+          Value = 0.25
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 2,
+          Type = "Buff",
+          Value = 0.3
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 3,
+          Type = "Buff",
+          Value = 0.35
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 4,
+          Type = "Buff",
+          Value = 0.4
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 5,
+          Type = "Buff",
+          Value = 0.45
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 6,
+          Type = "Buff",
+          Value = 0.5
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 7,
+          Type = "Buff",
+          Value = 0.55
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 8,
+          Type = "Buff",
+          Value = 0.6
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 9,
+          Type = "Buff",
+          Value = 0.65
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 10,
+          Type = "Buff",
+          Value = 0.7
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 11,
+          Type = "Buff",
+          Value = 0.75
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 12,
+          Type = "Buff",
+          Value = 0.8
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 13,
+          Type = "Buff",
+          Value = 0.85
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 14,
+          Type = "Buff",
+          Value = 0.9
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 15,
+          Type = "Buff",
+          Value = 0.95
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 16,
+          Type = "Buff",
+          Value = 1
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 17,
+          Type = "Buff",
+          Value = 1.05
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 18,
+          Type = "Buff",
+          Value = 1.1
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 19,
+          Type = "Buff",
+          Value = 1.15
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 20,
+          Type = "Buff",
+          Value = 1.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.4
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.55
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.6
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240127,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.7
+        }
+      }
+    },
+    [240128] = {
+      [1] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 1,
+          Type = "Buff",
+          Value = 0.25
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 2,
+          Type = "Buff",
+          Value = 0.3
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 3,
+          Type = "Buff",
+          Value = 0.35
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 4,
+          Type = "Buff",
+          Value = 0.4
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 5,
+          Type = "Buff",
+          Value = 0.45
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 6,
+          Type = "Buff",
+          Value = 0.5
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 7,
+          Type = "Buff",
+          Value = 0.55
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 8,
+          Type = "Buff",
+          Value = 0.6
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 9,
+          Type = "Buff",
+          Value = 0.65
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 10,
+          Type = "Buff",
+          Value = 0.7
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 11,
+          Type = "Buff",
+          Value = 0.75
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 12,
+          Type = "Buff",
+          Value = 0.8
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 13,
+          Type = "Buff",
+          Value = 0.85
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 14,
+          Type = "Buff",
+          Value = 0.9
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 15,
+          Type = "Buff",
+          Value = 0.95
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 16,
+          Type = "Buff",
+          Value = 1
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 17,
+          Type = "Buff",
+          Value = 1.05
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 18,
+          Type = "Buff",
+          Value = 1.1
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 19,
+          Type = "Buff",
+          Value = 1.15
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 20,
+          Type = "Buff",
+          Value = 1.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.4
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.55
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.6
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.65
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240128,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.7
+        }
       }
     },
     [240133] = {
@@ -23667,6 +28755,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.21
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.219
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.228
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.237
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.246
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.255
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.264
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.273
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.291
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240133,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.3
         }
       }
     },
@@ -23850,6 +29028,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.21
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.219
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.228
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.237
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.246
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.255
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.264
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.273
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.282
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.291
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240134,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.3
+        }
       }
     },
     [310212] = {
@@ -24031,6 +29299,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.7
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.73
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.76
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.79
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.82
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.85
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.88
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.94
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.97
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1
         }
       }
     },
@@ -24214,6 +29572,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 1
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.03
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.06
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.09
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.12
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.15
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.18
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.21
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.24
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.27
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310213,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.3
+        }
       }
     },
     [310411] = {
@@ -24395,6 +29843,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.5
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.52
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.54
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.56
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.58
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.6
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.62
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.64
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.66
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.68
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310411,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.7
         }
       }
     },
@@ -24578,6 +30116,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.45
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.47
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.49
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.51
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.53
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.57
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.59
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.61
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.63
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310423,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.65
+        }
       }
     },
     [320100] = {
@@ -24759,6 +30387,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 2.1
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 2.19
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 2.28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 2.37
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 2.46
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 2.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 2.64
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 2.73
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 2.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 2.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320100,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 3
         }
       }
     },
@@ -24942,6 +30660,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 2.1
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 2.19
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 2.28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 2.37
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 2.46
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 2.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 2.64
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 2.73
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 2.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 2.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 3
+        }
       }
     },
     [320112] = {
@@ -25123,6 +30931,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 1
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.04
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.08
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.12
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.2
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.28
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.32
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.36
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.4
         }
       }
     },
@@ -25306,6 +31204,912 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.08
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.082
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.084
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.086
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.088
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.09
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.092
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.094
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.096
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.098
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320203,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.1
+        }
+      }
+    },
+    [320352] = {
+      [1] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 1,
+          Type = "Buff",
+          Value = 0.206
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 2,
+          Type = "Buff",
+          Value = 0.252
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 3,
+          Type = "Buff",
+          Value = 0.298
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 4,
+          Type = "Buff",
+          Value = 0.344
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 5,
+          Type = "Buff",
+          Value = 0.39
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 6,
+          Type = "Buff",
+          Value = 0.436
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 7,
+          Type = "Buff",
+          Value = 0.482
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 8,
+          Type = "Buff",
+          Value = 0.528
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 9,
+          Type = "Buff",
+          Value = 0.574
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 10,
+          Type = "Buff",
+          Value = 0.62
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 11,
+          Type = "Buff",
+          Value = 0.666
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 12,
+          Type = "Buff",
+          Value = 0.712
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 13,
+          Type = "Buff",
+          Value = 0.758
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 14,
+          Type = "Buff",
+          Value = 0.804
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 15,
+          Type = "Buff",
+          Value = 0.85
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 16,
+          Type = "Buff",
+          Value = 0.896
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 17,
+          Type = "Buff",
+          Value = 0.942
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 18,
+          Type = "Buff",
+          Value = 0.988
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 19,
+          Type = "Buff",
+          Value = 1.034
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 20,
+          Type = "Buff",
+          Value = 1.08
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.126
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.172
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.218
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.264
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.356
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.402
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.448
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.494
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320352,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.54
+        }
+      }
+    },
+    [320354] = {
+      [1] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 1,
+          Type = "Buff",
+          Value = 0.348
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 2,
+          Type = "Buff",
+          Value = 0.426
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 3,
+          Type = "Buff",
+          Value = 0.504
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 4,
+          Type = "Buff",
+          Value = 0.582
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 5,
+          Type = "Buff",
+          Value = 0.66
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 6,
+          Type = "Buff",
+          Value = 0.738
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 7,
+          Type = "Buff",
+          Value = 0.816
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 8,
+          Type = "Buff",
+          Value = 0.894
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 9,
+          Type = "Buff",
+          Value = 0.972
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 10,
+          Type = "Buff",
+          Value = 1.05
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 11,
+          Type = "Buff",
+          Value = 1.128
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 12,
+          Type = "Buff",
+          Value = 1.206
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 13,
+          Type = "Buff",
+          Value = 1.284
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 14,
+          Type = "Buff",
+          Value = 1.362
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 15,
+          Type = "Buff",
+          Value = 1.44
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 16,
+          Type = "Buff",
+          Value = 1.518
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 17,
+          Type = "Buff",
+          Value = 1.596
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 18,
+          Type = "Buff",
+          Value = 1.674
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 19,
+          Type = "Buff",
+          Value = 1.752
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 20,
+          Type = "Buff",
+          Value = 1.83
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.908
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.986
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 2.064
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 2.142
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 2.22
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 2.298
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 2.376
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 2.454
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 2.532
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320354,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 2.61
+        }
+      }
+    },
+    [320356] = {
+      [1] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 1,
+          Type = "Buff",
+          Value = 0.318
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 2,
+          Type = "Buff",
+          Value = 0.336
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 3,
+          Type = "Buff",
+          Value = 0.354
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 4,
+          Type = "Buff",
+          Value = 0.372
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 5,
+          Type = "Buff",
+          Value = 0.39
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 6,
+          Type = "Buff",
+          Value = 0.408
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 7,
+          Type = "Buff",
+          Value = 0.426
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 8,
+          Type = "Buff",
+          Value = 0.444
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 9,
+          Type = "Buff",
+          Value = 0.462
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 10,
+          Type = "Buff",
+          Value = 0.48
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 11,
+          Type = "Buff",
+          Value = 0.498
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 12,
+          Type = "Buff",
+          Value = 0.516
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 13,
+          Type = "Buff",
+          Value = 0.534
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 14,
+          Type = "Buff",
+          Value = 0.552
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 15,
+          Type = "Buff",
+          Value = 0.57
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 16,
+          Type = "Buff",
+          Value = 0.588
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 17,
+          Type = "Buff",
+          Value = 0.606
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 18,
+          Type = "Buff",
+          Value = 0.624
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 19,
+          Type = "Buff",
+          Value = 0.642
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 20,
+          Type = "Buff",
+          Value = 0.66
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.678
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.696
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.714
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.732
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.75
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.768
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.786
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.804
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.822
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320356,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.84
+        }
       }
     },
     [330101] = {
@@ -25487,6 +32291,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.1
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.104
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.108
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.112
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.116
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.12
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.124
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.128
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.132
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.136
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.14
         }
       }
     },
@@ -25670,6 +32564,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 1.6
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.67
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.74
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.81
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.88
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 2.02
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 2.09
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 2.16
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 2.23
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410231,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 2.3
+        }
       }
     },
     [410301] = {
@@ -25851,6 +32835,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.28
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.292
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.316
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.328
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.34
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.352
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.364
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.376
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.388
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410301,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.4
         }
       }
     },
@@ -26034,6 +33108,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.9
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.94
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.98
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.02
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.06
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.1
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.14
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.18
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.22
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.26
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420112,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.3
+        }
       }
     },
     [420124] = {
@@ -26215,6 +33379,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 1.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.272
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.324
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.376
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.428
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.48
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.532
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.584
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.636
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.688
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.74
         }
       }
     },
@@ -26398,6 +33652,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.28
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.292
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.304
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.316
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.328
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.34
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.352
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.364
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.376
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.388
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.4
+        }
       }
     },
     [420213] = {
@@ -26580,6 +33924,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 1.37
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.49
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.55
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.61
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.67
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 1.73
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 1.79
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 1.85
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420213,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.97
+        }
       }
     },
     [510101] = {
@@ -26761,6 +34195,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 1.59
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.66
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.73
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.8
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.87
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 1.94
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 2.01
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 2.08
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 2.15
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 2.22
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 2.29
         }
       }
     },
@@ -27084,6 +34608,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = -0.035
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.177
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = -0.0365
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.184
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = -0.038
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.191
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = -0.0395
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.198
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = -0.041
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.205
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = -0.0425
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.212
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = -0.044
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.219
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = -0.0455
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.226
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = -0.047
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.233
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = -0.0485
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510103,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.24
+        },
+        [2] = {
+          ID = 510103,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = -0.05
+        }
       }
     },
     [510131] = {
@@ -27405,6 +35089,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = -0.035
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.177
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = -0.0365
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.184
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = -0.038
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.191
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = -0.0395
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.198
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = -0.041
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.205
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = -0.0425
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.212
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = -0.044
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.219
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = -0.0455
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.226
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = -0.047
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.233
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = -0.0485
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510131,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.24
+        },
+        [2] = {
+          ID = 510131,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = -0.05
         }
       }
     },
@@ -27829,6 +35673,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.28
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.78
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.29
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.81
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.84
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.31
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.87
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.32
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.9
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.33
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.93
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.34
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.96
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.35
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.99
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.02
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.37
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510221,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.05
+        },
+        [2] = {
+          ID = 510221,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.38
+        }
       }
     },
     [510222] = {
@@ -28151,6 +36155,166 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.28
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.78
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.29
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.81
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.84
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.31
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.87
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.32
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.9
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.33
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.93
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.34
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.96
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.35
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.99
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 1.02
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.37
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510222,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 1.05
+        },
+        [2] = {
+          ID = 510222,
+          Index = 2,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.38
+        }
       }
     },
     [530131] = {
@@ -28332,6 +36496,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.17
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.177
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.184
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.191
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.198
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.205
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.212
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.219
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.226
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.233
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530131,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.24
         }
       }
     },
@@ -28515,6 +36769,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.44
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.459
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.478
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.497
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.516
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.535
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.554
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.573
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.592
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.611
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530132,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.63
+        }
       }
     },
     [530133] = {
@@ -28696,6 +37040,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.44
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.459
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.478
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.497
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.516
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.535
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.554
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.573
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.592
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.611
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530133,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.63
         }
       }
     },
@@ -28879,6 +37313,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 2.33
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 2.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 2.53
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 2.63
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 2.73
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 2.83
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 2.93
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 3.03
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 3.13
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 3.23
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540102,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 3.33
+        }
       }
     },
     [540103] = {
@@ -29060,6 +37584,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 1.7
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 1.77
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 1.84
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 1.91
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 1.98
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 2.05
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 2.12
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 2.19
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 2.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 2.33
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540103,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 2.4
         }
       }
     },
@@ -29243,6 +37857,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.01
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0104
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0108
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0112
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0116
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.012
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0124
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0128
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0132
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0136
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540111,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.014
+        }
       }
     },
     [540114] = {
@@ -29424,6 +38128,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.01
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.0104
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.0108
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.0112
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.0116
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.012
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.0124
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.0128
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.0132
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.0136
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540114,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.014
         }
       }
     },
@@ -29607,6 +38401,96 @@ return ReadOnly("SkillGrow", {
           Type = "Buff",
           Value = 0.37
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.386
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.402
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.418
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.434
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.466
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.482
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.498
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.514
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.53
+        }
       }
     },
     [540122] = {
@@ -29788,6 +38672,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "Buff",
           Value = 0.37
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 21,
+          Type = "Buff",
+          Value = 0.386
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 22,
+          Type = "Buff",
+          Value = 0.402
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 23,
+          Type = "Buff",
+          Value = 0.418
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 24,
+          Type = "Buff",
+          Value = 0.434
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 25,
+          Type = "Buff",
+          Value = 0.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 26,
+          Type = "Buff",
+          Value = 0.466
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 27,
+          Type = "Buff",
+          Value = 0.482
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 28,
+          Type = "Buff",
+          Value = 0.498
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 29,
+          Type = "Buff",
+          Value = 0.514
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540122,
+          Index = 1,
+          Level = 30,
+          Type = "Buff",
+          Value = 0.53
         }
       }
     },
@@ -59031,6 +68005,104 @@ return ReadOnly("SkillGrow", {
         }
       }
     },
+    [41739] = {
+      [0] = {
+        [1] = {
+          ID = 41739,
+          Index = 1,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.12
+        },
+        [2] = {
+          ID = 41739,
+          Index = 2,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.03
+        }
+      },
+      [1] = {
+        [1] = {
+          ID = 41739,
+          Index = 1,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.24
+        },
+        [2] = {
+          ID = 41739,
+          Index = 2,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.06
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 41739,
+          Index = 1,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.36
+        },
+        [2] = {
+          ID = 41739,
+          Index = 2,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.09
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 41739,
+          Index = 1,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.48
+        },
+        [2] = {
+          ID = 41739,
+          Index = 2,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.12
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 41739,
+          Index = 1,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.6
+        },
+        [2] = {
+          ID = 41739,
+          Index = 2,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.15
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 41739,
+          Index = 1,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.72
+        },
+        [2] = {
+          ID = 41739,
+          Index = 2,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.18
+        }
+      }
+    },
     [41741] = {
       [0] = {
         [1] = {
@@ -61086,6 +70158,104 @@ return ReadOnly("SkillGrow", {
           Level = 5,
           Type = "Mod",
           Value = 0.3
+        }
+      }
+    },
+    [41769] = {
+      [0] = {
+        [1] = {
+          ID = 41769,
+          Index = 1,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.12
+        },
+        [2] = {
+          ID = 41769,
+          Index = 2,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.03
+        }
+      },
+      [1] = {
+        [1] = {
+          ID = 41769,
+          Index = 1,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.24
+        },
+        [2] = {
+          ID = 41769,
+          Index = 2,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.06
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 41769,
+          Index = 1,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.36
+        },
+        [2] = {
+          ID = 41769,
+          Index = 2,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.09
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 41769,
+          Index = 1,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.48
+        },
+        [2] = {
+          ID = 41769,
+          Index = 2,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.12
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 41769,
+          Index = 1,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.6
+        },
+        [2] = {
+          ID = 41769,
+          Index = 2,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.15
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 41769,
+          Index = 1,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.72
+        },
+        [2] = {
+          ID = 41769,
+          Index = 2,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.18
         }
       }
     },
@@ -85009,6 +94179,184 @@ return ReadOnly("SkillGrow", {
         }
       }
     },
+    [51739] = {
+      [0] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.12
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.03
+        }
+      },
+      [1] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.3
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.075
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.468
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.117
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.624
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.156
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.768
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.192
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.9
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.225
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 6,
+          Type = "Mod",
+          Value = 1.008
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 6,
+          Type = "Mod",
+          Value = 0.252
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 7,
+          Type = "Mod",
+          Value = 1.104
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 7,
+          Type = "Mod",
+          Value = 0.276
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 8,
+          Type = "Mod",
+          Value = 1.188
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 8,
+          Type = "Mod",
+          Value = 0.297
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 9,
+          Type = "Mod",
+          Value = 1.26
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 9,
+          Type = "Mod",
+          Value = 0.315
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 51739,
+          Index = 1,
+          Level = 10,
+          Type = "Mod",
+          Value = 1.32
+        },
+        [2] = {
+          ID = 51739,
+          Index = 2,
+          Level = 10,
+          Type = "Mod",
+          Value = 0.33
+        }
+      }
+    },
     [51741] = {
       [0] = {
         [1] = {
@@ -88739,6 +98087,184 @@ return ReadOnly("SkillGrow", {
           Level = 10,
           Type = "Mod",
           Value = 0.55
+        }
+      }
+    },
+    [51769] = {
+      [0] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.12
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 0,
+          Type = "Mod",
+          Value = 0.03
+        }
+      },
+      [1] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.3
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 1,
+          Type = "Mod",
+          Value = 0.075
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.468
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 2,
+          Type = "Mod",
+          Value = 0.117
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.624
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 3,
+          Type = "Mod",
+          Value = 0.156
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.768
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 4,
+          Type = "Mod",
+          Value = 0.192
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.9
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 5,
+          Type = "Mod",
+          Value = 0.225
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 6,
+          Type = "Mod",
+          Value = 1.008
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 6,
+          Type = "Mod",
+          Value = 0.252
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 7,
+          Type = "Mod",
+          Value = 1.104
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 7,
+          Type = "Mod",
+          Value = 0.276
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 8,
+          Type = "Mod",
+          Value = 1.188
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 8,
+          Type = "Mod",
+          Value = 0.297
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 9,
+          Type = "Mod",
+          Value = 1.26
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 9,
+          Type = "Mod",
+          Value = 0.315
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 51769,
+          Index = 1,
+          Level = 10,
+          Type = "Mod",
+          Value = 1.32
+        },
+        [2] = {
+          ID = 51769,
+          Index = 2,
+          Level = 10,
+          Type = "Mod",
+          Value = 0.33
         }
       }
     },
@@ -107537,6 +117063,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 0.74
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.77
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.8
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.83
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.86
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.89
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.92
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.95
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.98
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110101,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 1
+        }
       }
     },
     [110201] = {
@@ -107719,6 +117335,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 0.26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.27
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.29
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.3
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.33
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.34
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.35
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110201,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.36
+        }
       }
     },
     [110301] = {
@@ -107900,6 +117606,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 4.9
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 5.11
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 5.32
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 5.53
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 5.74
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 5.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 6.16
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 6.37
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 6.58
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 6.79
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110301,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 7
         }
       }
     },
@@ -108223,6 +118019,166 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 118.4
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.94
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 123.44
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.98
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 128.48
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1.02
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 133.52
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1.06
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 138.56
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 1.1
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 143.6
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 1.14
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 148.64
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 1.18
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 153.68
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 1.22
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 158.72
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 1.26
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 163.76
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150201,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 1.3
+        },
+        [2] = {
+          ID = 150201,
+          Index = 2,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 168.8
+        }
       }
     },
     [150301] = {
@@ -108404,6 +118360,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 0.17
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.177
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.184
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.191
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.198
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.205
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.212
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.219
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.226
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.233
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150301,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.24
         }
       }
     },
@@ -108587,6 +118633,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 4.42
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 4.61
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 4.8
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 4.99
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 5.18
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 5.37
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 5.56
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 5.75
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 5.94
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 6.13
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150401,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 6.32
+        }
       }
     },
     [210101] = {
@@ -108769,6 +118905,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 18.78
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 19.58
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 20.38
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 21.18
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 21.98
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 22.78
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 23.58
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 24.38
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 25.18
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 25.98
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210101,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 26.78
+        }
       }
     },
     [210201] = {
@@ -108948,6 +119174,96 @@ return ReadOnly("SkillGrow", {
           ID = 210201,
           Index = 1,
           Level = 20,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210201,
+          Index = 1,
+          Level = 30,
           Type = "PassiveEffect",
           Value = 1
         }
@@ -109273,6 +119589,166 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 1.7
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.365
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 1.77
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.38
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 1.84
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.395
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1.91
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.41
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1.98
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.425
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 2.05
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.44
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 2.12
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.455
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 2.19
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.47
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 2.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.485
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 2.33
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 230101,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.5
+        },
+        [2] = {
+          ID = 230101,
+          Index = 2,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 2.4
+        }
       }
     },
     [240101] = {
@@ -109454,6 +119930,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 0.5
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.52
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.54
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.56
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.58
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.6
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.62
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.64
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.66
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.68
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240101,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.7
         }
       }
     },
@@ -109637,6 +120203,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 0.26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.271
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.282
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.293
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.304
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.315
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.326
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.337
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.348
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.359
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310101,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.37
+        }
       }
     },
     [310111] = {
@@ -109818,6 +120474,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 3.32
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 3.46
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 3.6
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 3.74
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 3.88
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 4.02
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 4.16
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 4.3
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 4.44
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 4.58
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 4.72
         }
       }
     },
@@ -110001,6 +120747,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 3.32
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 3.46
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 3.6
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 3.74
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 3.88
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 4.02
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 4.16
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 4.3
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 4.44
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 4.58
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310112,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 4.72
+        }
       }
     },
     [310201] = {
@@ -110182,6 +121018,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 0.7
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.73
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.76
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.79
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.82
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.85
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.88
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.94
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.97
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310201,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 1
         }
       }
     },
@@ -110365,6 +121291,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 14.56
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 15.18
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 15.8
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 16.42
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 17.04
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 17.66
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 18.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 18.9
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 19.52
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 20.14
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310301,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 20.76
+        }
       }
     },
     [310401] = {
@@ -110546,6 +121562,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 1
+        }
+      },
+      [21] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 1.04
+        }
+      },
+      [22] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 1.08
+        }
+      },
+      [23] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1.12
+        }
+      },
+      [24] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1.16
+        }
+      },
+      [25] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 1.2
+        }
+      },
+      [26] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 1.24
+        }
+      },
+      [27] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 1.28
+        }
+      },
+      [28] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 1.32
+        }
+      },
+      [29] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 1.36
+        }
+      },
+      [30] = {
+        [2] = {
+          ID = 310401,
+          Index = 2,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 1.4
         }
       }
     },
@@ -110729,6 +121835,368 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 0.55
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.565
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.58
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.595
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.61
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.625
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.64
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.655
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.67
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.685
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320201,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.7
+        }
+      }
+    },
+    [320301] = {
+      [1] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 1,
+          Type = "PassiveEffect",
+          Value = 0.204
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 2,
+          Type = "PassiveEffect",
+          Value = 0.248
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 3,
+          Type = "PassiveEffect",
+          Value = 0.292
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 4,
+          Type = "PassiveEffect",
+          Value = 0.336
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 5,
+          Type = "PassiveEffect",
+          Value = 0.38
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 6,
+          Type = "PassiveEffect",
+          Value = 0.424
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 7,
+          Type = "PassiveEffect",
+          Value = 0.468
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 8,
+          Type = "PassiveEffect",
+          Value = 0.512
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 9,
+          Type = "PassiveEffect",
+          Value = 0.556
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 10,
+          Type = "PassiveEffect",
+          Value = 0.6
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 11,
+          Type = "PassiveEffect",
+          Value = 0.644
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 12,
+          Type = "PassiveEffect",
+          Value = 0.688
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 13,
+          Type = "PassiveEffect",
+          Value = 0.732
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 14,
+          Type = "PassiveEffect",
+          Value = 0.776
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 15,
+          Type = "PassiveEffect",
+          Value = 0.82
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 16,
+          Type = "PassiveEffect",
+          Value = 0.864
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 17,
+          Type = "PassiveEffect",
+          Value = 0.908
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 18,
+          Type = "PassiveEffect",
+          Value = 0.952
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 19,
+          Type = "PassiveEffect",
+          Value = 0.996
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 20,
+          Type = "PassiveEffect",
+          Value = 1.04
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 1.084
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 1.128
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1.172
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1.216
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 1.26
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 1.304
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 1.348
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 1.392
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 1.436
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320301,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 1.48
+        }
       }
     },
     [410101] = {
@@ -110910,6 +122378,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 1.7
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 1.77
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 1.84
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1.91
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1.98
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 2.05
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 2.12
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 2.19
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 2.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 2.33
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410101,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 2.4
         }
       }
     },
@@ -111093,6 +122651,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 0.9
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.94
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.98
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410201,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 1
+        }
       }
     },
     [420201] = {
@@ -111274,6 +122922,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 0.017
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.0177
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.0184
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.0191
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.0198
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.0205
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.0212
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.0219
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.0226
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.0233
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420201,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.024
         }
       }
     },
@@ -111597,6 +123335,166 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 0.1
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 26
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 27
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 28
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 29
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 30
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 31
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 32
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 33
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 34
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430101,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 35
+        },
+        [2] = {
+          ID = 430101,
+          Index = 2,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.1
+        }
       }
     },
     [510201] = {
@@ -111779,6 +123677,96 @@ return ReadOnly("SkillGrow", {
           Type = "PassiveEffect",
           Value = 0.94
         }
+      },
+      [21] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.98
+        }
+      },
+      [22] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 1.02
+        }
+      },
+      [23] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 1.06
+        }
+      },
+      [24] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 1.1
+        }
+      },
+      [25] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 1.14
+        }
+      },
+      [26] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 1.18
+        }
+      },
+      [27] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 1.22
+        }
+      },
+      [28] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 1.26
+        }
+      },
+      [29] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 1.3
+        }
+      },
+      [30] = {
+        [2] = {
+          ID = 510201,
+          Index = 2,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 1.34
+        }
       }
     },
     [530102] = {
@@ -111960,6 +123948,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "PassiveEffect",
           Value = 0.05
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 21,
+          Type = "PassiveEffect",
+          Value = 0.052
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 22,
+          Type = "PassiveEffect",
+          Value = 0.054
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 23,
+          Type = "PassiveEffect",
+          Value = 0.056
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 24,
+          Type = "PassiveEffect",
+          Value = 0.058
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 25,
+          Type = "PassiveEffect",
+          Value = 0.06
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 26,
+          Type = "PassiveEffect",
+          Value = 0.062
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 27,
+          Type = "PassiveEffect",
+          Value = 0.064
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 28,
+          Type = "PassiveEffect",
+          Value = 0.066
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 29,
+          Type = "PassiveEffect",
+          Value = 0.068
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530102,
+          Index = 1,
+          Level = 30,
+          Type = "PassiveEffect",
+          Value = 0.07
         }
       }
     },
@@ -114818,6 +126896,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 18.1
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 18.87
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 19.64
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 20.41
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 21.18
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 21.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 22.72
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 23.49
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 24.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 25.03
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110111,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 25.8
+        }
       }
     },
     [110112] = {
@@ -114999,6 +127167,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 18.1
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 18.87
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 19.64
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 20.41
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 21.18
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 21.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 22.72
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 23.49
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 24.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 25.03
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110112,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 25.8
         }
       }
     },
@@ -115182,6 +127440,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 18.1
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 18.87
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 19.64
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 20.41
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 21.18
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 21.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 22.72
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 23.49
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 24.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 25.03
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 25.8
+        }
       }
     },
     [110114] = {
@@ -115363,6 +127711,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 18.1
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 18.87
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 19.64
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 20.41
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 21.18
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 21.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 22.72
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 23.49
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 24.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 25.03
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110114,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 25.8
         }
       }
     },
@@ -115546,6 +127984,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.57
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.59
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.61
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.63
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.65
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.67
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.69
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.71
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.73
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.75
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110141,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.77
+        }
       }
     },
     [110142] = {
@@ -115727,6 +128255,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.77
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.8
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.83
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.86
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.89
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.92
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.95
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.98
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.01
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.04
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110142,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.07
         }
       }
     },
@@ -115910,6 +128528,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.83
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.86
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.89
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.92
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.95
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.98
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.01
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.04
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.07
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110143,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.13
+        }
       }
     },
     [110144] = {
@@ -116091,6 +128799,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 1.11
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.15
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.19
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.23
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.27
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.35
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.39
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.43
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.47
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110144,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.51
         }
       }
     },
@@ -116274,6 +129072,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.18
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.22
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.26
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.3
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.34
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.38
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.42
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.46
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.5
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.54
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110145,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.58
+        }
       }
     },
     [110151] = {
@@ -116455,6 +129343,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 6.46
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.69
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.92
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.15
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.38
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.61
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.84
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.07
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.53
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110151,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 8.76
         }
       }
     },
@@ -116638,6 +129616,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 8.1
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.39
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.68
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 8.97
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 9.84
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.13
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 10.42
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 10.71
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110152,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11
+        }
       }
     },
     [110153] = {
@@ -116819,6 +129887,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 9.18
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 9.51
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 9.84
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 10.17
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 10.5
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 10.83
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 11.16
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 11.49
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 11.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 12.15
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110153,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 12.48
         }
       }
     },
@@ -117002,6 +130160,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 12.36
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 12.8
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 13.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 13.68
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 14.12
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 14.56
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 15
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 15.44
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 15.88
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 16.32
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110154,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 16.76
+        }
       }
     },
     [110155] = {
@@ -117183,6 +130431,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 13.46
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 13.94
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 14.42
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 14.9
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 15.38
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 15.86
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 16.34
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 16.82
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 17.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 17.78
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110155,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 18.26
         }
       }
     },
@@ -117506,6 +130844,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.38
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.44
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.44
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.5
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.5
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.56
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.56
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.62
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.62
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.68
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.68
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.74
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.74
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.8
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.8
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.86
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.86
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.92
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.92
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110211,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.98
+        },
+        [2] = {
+          ID = 110211,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.98
+        }
       }
     },
     [110212] = {
@@ -117687,6 +131185,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 1.38
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.44
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.5
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.56
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.62
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.68
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.74
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.8
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.86
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.92
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110212,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.98
         }
       }
     },
@@ -117870,6 +131458,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.13
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.18
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.23
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.28
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.33
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.38
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.43
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.48
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.53
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.58
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110216,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.63
+        }
       }
     },
     [110242] = {
@@ -118051,6 +131729,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 8.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.55
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.9
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.6
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.3
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.65
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 11
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 11.35
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110242,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11.7
         }
       }
     },
@@ -118234,6 +132002,368 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 4.98
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 5.19
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 5.4
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 5.61
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 5.82
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 6.03
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 6.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 6.45
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 6.66
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 6.87
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110251,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 7.08
+        }
+      }
+    },
+    [110264] = {
+      [1] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 0.18
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 0.33
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 0.38
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 0.43
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 0.48
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 0.53
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 0.58
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 0.63
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 0.68
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 0.73
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 0.78
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 0.83
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 0.88
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 0.93
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 0.98
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 1.03
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 1.08
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 1.13
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.18
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.23
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.28
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.33
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.38
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.43
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.48
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.53
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.58
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110264,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.63
+        }
       }
     },
     [110311] = {
@@ -118415,6 +132545,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 8.29
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.64
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.34
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.69
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 10.04
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.39
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.74
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 11.09
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 11.44
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110311,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11.79
         }
       }
     },
@@ -118598,6 +132818,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 13.13
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 13.69
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 14.25
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 14.81
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 15.37
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 15.93
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 16.49
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 17.05
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 17.61
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 18.17
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110314,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 18.73
+        }
       }
     },
     [110331] = {
@@ -118779,6 +133089,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 37.84
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 39.45
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 41.06
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 42.67
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 44.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 45.89
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 47.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 49.11
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 50.72
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 52.33
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110331,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 53.94
         }
       }
     },
@@ -118962,6 +133362,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 37.84
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 39.45
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 41.06
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 42.67
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 44.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 45.89
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 47.5
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 49.11
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 50.72
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 52.33
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110332,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 53.94
+        }
       }
     },
     [110333] = {
@@ -119143,6 +133633,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 25.19
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 26.26
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 27.33
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 28.4
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 29.47
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 30.54
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 31.61
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 32.68
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 33.75
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 34.82
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110333,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 35.89
         }
       }
     },
@@ -119326,6 +133906,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 97.76
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 101.92
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 106.08
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 110.24
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 114.4
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 118.56
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 122.72
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 126.88
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 131.04
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 135.2
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110334,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 139.36
+        }
       }
     },
     [110342] = {
@@ -119507,6 +134177,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 100.86
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 105.15
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 109.44
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 113.73
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 118.02
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 122.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 126.6
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 130.89
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 135.18
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 139.47
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110342,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 143.76
         }
       }
     },
@@ -119690,6 +134450,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 22.14
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 23.08
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 24.02
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 24.96
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 25.9
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 26.84
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 27.78
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 28.72
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 29.66
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 30.6
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 110355,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 31.54
+        }
       }
     },
     [120111] = {
@@ -119871,6 +134721,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 18.8
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 19.6
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 20.4
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 21.2
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 22
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 22.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 23.6
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 24.4
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 25.2
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 26
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 120111,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 26.8
         }
       }
     },
@@ -120054,6 +134994,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 47
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 49
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 51
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 53
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 55
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 57
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 59
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 61
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 63
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 65
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 120113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 67
+        }
       }
     },
     [120123] = {
@@ -120235,6 +135265,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 37.6
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 39.2
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 40.8
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 42.4
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 44
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 45.6
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 47.2
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 48.8
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 50.4
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 52
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 120123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 53.6
         }
       }
     },
@@ -120418,6 +135538,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 95
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 99.04
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 103.08
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 107.12
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 111.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 115.2
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 119.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 123.28
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 127.32
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 131.36
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 120128,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 135.4
+        }
       }
     },
     [120134] = {
@@ -120599,6 +135809,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 12.03
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 12.54
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 13.05
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 13.56
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 14.07
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 14.58
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 15.09
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 15.6
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 16.11
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 16.62
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 120134,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 17.13
         }
       }
     },
@@ -120782,6 +136082,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 14.14
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 14.74
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 15.34
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 15.94
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 16.54
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 17.14
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 17.74
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 18.34
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 18.94
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 19.54
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150111,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 20.14
+        }
       }
     },
     [150112] = {
@@ -120963,6 +136353,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 34.79
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 36.27
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 37.75
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 39.23
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 40.71
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 42.19
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 43.67
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 45.15
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 46.63
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 48.11
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150112,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 49.59
         }
       }
     },
@@ -121146,6 +136626,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 24.95
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 26.01
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 27.07
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 28.13
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 29.19
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 30.25
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 31.31
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 32.37
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 33.43
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 34.49
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 35.55
+        }
       }
     },
     [150131] = {
@@ -121327,6 +136897,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 10.87
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 11.26
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 11.65
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 12.04
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 12.43
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 12.82
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 13.21
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 13.6
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 13.99
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 14.38
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150131,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 14.77
         }
       }
     },
@@ -121510,6 +137170,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 12.64
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 13.09
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 13.54
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 13.99
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 14.44
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 14.89
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 15.34
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 15.79
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 16.24
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 16.69
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150132,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 17.14
+        }
       }
     },
     [150133] = {
@@ -121691,6 +137441,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 6.37
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.6
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.83
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.06
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.29
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.52
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.75
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 7.98
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.21
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.44
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150133,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 8.67
         }
       }
     },
@@ -121874,6 +137714,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 5.88
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.09
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.3
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 6.51
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 6.72
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 6.93
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.14
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 7.35
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 7.56
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 7.77
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150134,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 7.98
+        }
       }
     },
     [150135] = {
@@ -122055,6 +137985,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 17.63
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 18.26
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 18.89
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 19.52
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 20.15
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 20.78
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 21.41
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 22.04
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 22.67
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 23.3
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150135,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 23.93
         }
       }
     },
@@ -122238,6 +138258,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 26.53
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 27.48
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 28.43
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 29.38
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 30.33
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 31.28
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 32.23
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 33.18
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 34.13
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 35.08
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150141,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 36.03
+        }
       }
     },
     [150145] = {
@@ -122419,6 +138529,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 5.59
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 5.79
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 5.99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 6.19
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 6.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 6.59
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 6.79
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 6.99
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 7.19
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 7.39
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150145,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 7.59
         }
       }
     },
@@ -122602,6 +138802,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 10.4
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 10.84
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 11.28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 11.72
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 12.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 12.6
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 13.04
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 13.48
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 13.92
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 14.36
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150151,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 14.8
+        }
       }
     },
     [150213] = {
@@ -122783,6 +139073,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 59.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 61.72
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 64.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 66.76
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 69.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 71.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 74.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 76.84
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 79.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 81.88
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150213,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 84.4
         }
       }
     },
@@ -122966,6 +139346,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 59.2
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 61.72
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 64.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 66.76
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 69.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 71.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 74.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 76.84
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 79.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 81.88
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150214,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 84.4
+        }
       }
     },
     [150224] = {
@@ -123148,6 +139618,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 59.2
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 61.72
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 64.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 66.76
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 69.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 71.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 74.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 76.84
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 79.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 81.88
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150224,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 84.4
+        }
       }
     },
     [150225] = {
@@ -123329,6 +139889,1184 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 59.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 61.72
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 64.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 66.76
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 69.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 71.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 74.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 76.84
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 79.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 81.88
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150225,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 84.4
+        }
+      }
+    },
+    [150245] = {
+      [1] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 11.32
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 13.84
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 16.36
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 18.88
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 21.4
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 23.92
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 26.44
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 28.96
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 31.48
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 34
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 36.52
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 39.04
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 41.56
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 44.08
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 46.6
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 49.12
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 51.64
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 54.16
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 56.68
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 59.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 61.72
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 64.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 66.76
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 69.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 71.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 74.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 76.84
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 79.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 81.88
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150245,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 84.4
+        }
+      }
+    },
+    [150246] = {
+      [1] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 28.3
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 34.6
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 40.9
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 47.2
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 53.5
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 59.8
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 66.1
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 72.4
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 78.7
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 85
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 91.3
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 97.6
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 103.9
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 110.2
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 116.5
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 122.8
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 129.1
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 135.4
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 141.7
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 148
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 154.3
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 160.6
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 166.9
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 173.2
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 179.5
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 185.8
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 192.1
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 198.4
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 204.7
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150246,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 211
+        }
+      }
+    },
+    [150247] = {
+      [1] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 11.32
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 13.84
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 16.36
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 18.88
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 21.4
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 23.92
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 26.44
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 28.96
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 31.48
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 34
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 36.52
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 39.04
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 41.56
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 44.08
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 46.6
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 49.12
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 51.64
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 54.16
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 56.68
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 59.2
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 61.72
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 64.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 66.76
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 69.28
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 71.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 74.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 76.84
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 79.36
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 81.88
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150247,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 84.4
+        }
+      }
+    },
+    [150248] = {
+      [1] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 28.3
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 34.6
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 40.9
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 47.2
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 53.5
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 59.8
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 66.1
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 72.4
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 78.7
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 85
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 91.3
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 97.6
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 103.9
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 110.2
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 116.5
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 122.8
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 129.1
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 135.4
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 141.7
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 148
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 154.3
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 160.6
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 166.9
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 173.2
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 179.5
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 185.8
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 192.1
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 198.4
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 204.7
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150248,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 211
         }
       }
     },
@@ -123792,6 +141530,236 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 2.82
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.94
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.94
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.94
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.06
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.06
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.06
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.18
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.18
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.18
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.3
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.3
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.3
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.42
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.42
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.42
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.54
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.54
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.54
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 3.66
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 3.66
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 3.66
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 3.78
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 3.78
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 3.78
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 3.9
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 3.9
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 3.9
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150312,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.02
+        },
+        [2] = {
+          ID = 150312,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.02
+        },
+        [3] = {
+          ID = 150312,
+          Index = 3,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.02
+        }
       }
     },
     [150326] = {
@@ -123973,6 +141941,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 19.45
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 20.28
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 21.11
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 21.94
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 22.77
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 23.6
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 24.43
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 25.26
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 26.09
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 26.92
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150326,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 27.75
         }
       }
     },
@@ -124156,6 +142214,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 19.45
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 20.28
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 21.11
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 21.94
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 22.77
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 23.6
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 24.43
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 25.26
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 26.09
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 26.92
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150327,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 27.75
+        }
       }
     },
     [150335] = {
@@ -124337,6 +142485,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 6.6
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.88
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.16
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.44
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.72
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.56
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.84
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.12
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150335,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.4
         }
       }
     },
@@ -124520,6 +142758,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 6.6
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.88
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.16
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.44
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.72
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.56
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.84
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.12
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150336,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.4
+        }
       }
     },
     [150337] = {
@@ -124701,6 +143029,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 6.6
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.88
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.16
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.44
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.72
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.56
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.84
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.12
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150337,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.4
         }
       }
     },
@@ -124884,6 +143302,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 6.6
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.88
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.16
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.44
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.72
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.56
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.84
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.12
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150338,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.4
+        }
       }
     },
     [150343] = {
@@ -125065,6 +143573,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 36.67
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 38.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 39.79
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 41.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 42.91
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 44.47
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 46.03
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 47.59
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 49.15
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 50.71
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150343,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 52.27
         }
       }
     },
@@ -125248,6 +143846,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.35
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.49
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.63
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.77
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.91
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.05
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.19
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.33
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.47
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150345,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.75
+        }
       }
     },
     [150351] = {
@@ -125429,6 +144117,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.11
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.37
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.5
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.63
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.76
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.89
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.02
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.15
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.28
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150351,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.41
         }
       }
     },
@@ -125612,6 +144390,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.11
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.37
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.5
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.63
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.76
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.89
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.02
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.15
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.28
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150352,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.41
+        }
       }
     },
     [150353] = {
@@ -125793,6 +144661,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.11
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.37
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.5
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.63
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.76
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.89
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.02
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.15
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.28
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150353,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.41
         }
       }
     },
@@ -125976,6 +144934,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.11
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.37
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.5
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.63
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.76
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.89
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.02
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.15
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.28
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150355,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.41
+        }
       }
     },
     [150356] = {
@@ -126157,6 +145205,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150356,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -126340,6 +145478,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150358,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
       }
     },
     [150359] = {
@@ -126521,6 +145749,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150359,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -126704,6 +146022,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.56
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.86
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.01
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.46
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.61
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.76
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150361,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.06
+        }
       }
     },
     [150362] = {
@@ -126885,6 +146293,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.56
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.86
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.01
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.46
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.61
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.76
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150362,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.06
         }
       }
     },
@@ -127068,6 +146566,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.56
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.86
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.01
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.46
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.61
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.76
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150364,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.06
+        }
       }
     },
     [150365] = {
@@ -127249,6 +146837,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.56
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.86
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.01
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.46
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.61
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.76
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150365,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.06
         }
       }
     },
@@ -127432,6 +147110,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.56
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.86
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.01
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.46
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.61
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.76
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150366,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.06
+        }
       }
     },
     [150368] = {
@@ -127613,6 +147381,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150368,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -127796,6 +147654,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150370,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
       }
     },
     [150371] = {
@@ -127977,6 +147925,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150371,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -128160,6 +148198,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150373,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
       }
     },
     [150381] = {
@@ -128341,6 +148469,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.29
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.57
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.85
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.99
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.13
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.27
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.41
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.55
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150381,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.69
         }
       }
     },
@@ -128524,6 +148742,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.29
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.57
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.85
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.99
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.13
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.27
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.41
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.55
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150382,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.69
+        }
       }
     },
     [150383] = {
@@ -128705,6 +149013,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.29
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.57
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.85
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.99
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.13
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.27
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.41
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.55
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150383,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.69
         }
       }
     },
@@ -128888,6 +149286,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.29
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.57
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.71
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.85
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.99
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.13
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.27
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.41
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.55
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150384,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.69
+        }
       }
     },
     [150385] = {
@@ -129069,6 +149557,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150385,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -129252,6 +149830,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150386,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
       }
     },
     [150388] = {
@@ -129433,6 +150101,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150388,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -129616,6 +150374,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150389,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
       }
     },
     [150391] = {
@@ -129797,6 +150645,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 1.89
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.97
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.05
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.13
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.21
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.29
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.37
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.45
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.53
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150391,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.69
         }
       }
     },
@@ -129980,6 +150918,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.89
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.97
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.05
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.13
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.21
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.29
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.37
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.45
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.53
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150392,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.69
+        }
       }
     },
     [150393] = {
@@ -130161,6 +151189,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 1.89
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.97
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.05
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.13
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.21
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.29
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.37
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.45
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.53
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150393,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.69
         }
       }
     },
@@ -130344,6 +151462,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.89
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.97
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.05
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.13
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.21
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.29
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.37
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.45
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.53
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.61
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150394,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.69
+        }
       }
     },
     [150395] = {
@@ -130525,6 +151733,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150395,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -130708,6 +152006,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150396,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
       }
     },
     [150398] = {
@@ -130889,6 +152277,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150398,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
         }
       }
     },
@@ -131072,6 +152550,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.23
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150399,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
       }
     },
     [150414] = {
@@ -131253,6 +152821,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 44.85
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 46.76
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 48.67
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 50.58
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 52.49
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 54.4
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 56.31
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 58.22
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 60.13
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 62.04
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150414,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 63.95
         }
       }
     },
@@ -131436,6 +153094,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 109.26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 113.91
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 118.56
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 123.21
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 127.86
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 132.51
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 137.16
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 141.81
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 146.46
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 151.11
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150427,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 155.76
+        }
       }
     },
     [150428] = {
@@ -131617,6 +153365,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 109.26
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 113.91
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 118.56
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 123.21
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 127.86
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 132.51
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 137.16
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 141.81
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 146.46
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 151.11
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150428,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 155.76
         }
       }
     },
@@ -131800,6 +153638,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 20.38
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 21.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 22.12
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 22.99
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 23.86
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 24.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 25.6
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 26.47
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 27.34
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 28.21
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150434,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 29.08
+        }
       }
     },
     [150435] = {
@@ -131981,6 +153909,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 20.38
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 21.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 22.12
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 22.99
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 23.86
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 24.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 25.6
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 26.47
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 27.34
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 28.21
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150435,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 29.08
         }
       }
     },
@@ -132164,6 +154182,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 16.24
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 16.93
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 17.62
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 18.31
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 19
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 19.69
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 20.38
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 21.07
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 21.76
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 22.45
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150445,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 23.14
+        }
       }
     },
     [150455] = {
@@ -132345,6 +154453,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 218.53
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 227.83
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 237.13
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 246.43
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 255.73
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 265.03
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 274.33
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 283.63
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 292.93
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 302.23
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150455,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 311.53
         }
       }
     },
@@ -132528,6 +154726,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 218.53
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 227.83
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 237.13
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 246.43
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 255.73
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 265.03
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 274.33
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 283.63
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 292.93
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 302.23
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 150456,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 311.53
+        }
       }
     },
     [160113] = {
@@ -132709,6 +154997,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 25.09
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 26.16
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 27.23
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 28.3
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 29.37
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 30.44
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 31.51
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 32.58
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 33.65
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 34.72
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 160113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 35.79
         }
       }
     },
@@ -132892,6 +155270,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 36.85
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 38.42
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 39.99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 41.56
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 43.13
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 44.7
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 46.27
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 47.84
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 49.41
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 50.98
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 160122,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 52.55
+        }
       }
     },
     [160132] = {
@@ -133073,6 +155541,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 12.65
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 13.21
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 13.77
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 14.33
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 14.89
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 15.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 16.01
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 16.57
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 17.13
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 17.69
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 160132,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 18.25
         }
       }
     },
@@ -133256,6 +155814,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 2.16
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.25
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.34
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.43
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.52
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.61
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.7
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.79
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.88
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.97
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180111,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 3.06
+        }
       }
     },
     [180113] = {
@@ -133437,6 +156085,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.25
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.39
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.53
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.67
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.81
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.09
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.23
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.37
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.51
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.65
         }
       }
     },
@@ -133620,6 +156358,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.25
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.39
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.53
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.67
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.81
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.09
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.23
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.37
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.51
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180114,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.65
+        }
       }
     },
     [180115] = {
@@ -133801,6 +156629,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.25
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.39
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.53
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.67
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.81
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.09
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.23
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.37
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.51
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180115,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.65
         }
       }
     },
@@ -133984,6 +156902,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.25
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.39
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.53
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.67
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.81
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.09
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.23
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.37
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.51
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 180116,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.65
+        }
       }
     },
     [210112] = {
@@ -134165,6 +157173,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 40.18
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 41.89
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 43.6
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 45.31
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 47.02
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 48.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 50.44
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 52.15
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 53.86
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 55.57
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210112,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 57.28
         }
       }
     },
@@ -134348,6 +157446,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 40.18
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 41.89
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 43.6
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 45.31
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 47.02
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 48.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 50.44
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 52.15
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 53.86
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 55.57
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210114,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 57.28
+        }
       }
     },
     [210121] = {
@@ -134529,6 +157717,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 48.19
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 50.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 52.29
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 54.34
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 56.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 58.44
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 60.49
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 62.54
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 64.59
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 66.64
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210121,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 68.69
         }
       }
     },
@@ -134712,6 +157990,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 48.19
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 50.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 52.29
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 54.34
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 56.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 58.44
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 60.49
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 62.54
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 64.59
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 66.64
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210122,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 68.69
+        }
       }
     },
     [210123] = {
@@ -134893,6 +158261,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 48.19
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 50.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 52.29
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 54.34
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 56.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 58.44
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 60.49
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 62.54
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 64.59
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 66.64
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 68.69
         }
       }
     },
@@ -135076,6 +158534,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 6.87
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 7.16
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.45
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.74
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 8.03
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8.32
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.61
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.9
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 9.19
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.48
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210221,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.77
+        }
       }
     },
     [210222] = {
@@ -135257,6 +158805,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 6.87
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 7.16
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.45
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.74
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 8.03
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8.32
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.61
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.9
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 9.19
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.48
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210222,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.77
         }
       }
     },
@@ -135440,6 +159078,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 27.67
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 28.85
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 30.03
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 31.21
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 32.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 33.57
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 34.75
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 35.93
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 37.11
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 38.29
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210232,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 39.47
+        }
       }
     },
     [210253] = {
@@ -135621,6 +159349,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 276.17
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 287.92
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 299.67
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 311.42
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 323.17
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 334.92
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 346.67
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 358.42
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 370.17
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 381.92
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 210253,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 393.67
         }
       }
     },
@@ -135804,6 +159622,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 23.06
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 24.04
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 25.02
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 26
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 26.98
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 27.96
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 28.94
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 29.92
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 30.9
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 31.88
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 220113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 32.86
+        }
       }
     },
     [220124] = {
@@ -135985,6 +159893,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 183.72
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 191.54
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 199.36
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 207.18
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 215
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 222.82
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 230.64
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 238.46
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 246.28
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 254.1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 220124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 261.92
         }
       }
     },
@@ -136168,6 +160166,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 30.58
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 31.88
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 33.18
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 34.48
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 35.78
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 37.08
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 38.38
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 39.68
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 40.98
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 42.28
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 220131,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 43.58
+        }
       }
     },
     [230133] = {
@@ -136349,6 +160437,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.13
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.26
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.39
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.52
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.65
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.78
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 3.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.04
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.17
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 230133,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.3
         }
       }
     },
@@ -136532,6 +160710,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.13
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.26
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.39
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.52
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.65
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.78
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 3.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.04
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.17
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 230135,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.3
+        }
       }
     },
     [240103] = {
@@ -136713,6 +160981,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.025
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.026
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.027
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.028
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.029
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.03
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.031
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.032
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.033
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.034
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240103,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.035
         }
       }
     },
@@ -136896,6 +161254,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.141
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.147
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.153
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.159
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.165
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.171
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.177
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.183
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.189
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.195
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240121,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.201
+        }
       }
     },
     [240122] = {
@@ -137077,6 +161525,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.141
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.147
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.153
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.159
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.165
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.171
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.177
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.183
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.189
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.195
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240122,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.201
         }
       }
     },
@@ -137260,6 +161798,368 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 27.28
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 28.44
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 29.6
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 30.76
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 31.92
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 33.08
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 34.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 35.4
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 36.56
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 37.72
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 38.88
+        }
+      }
+    },
+    [240124] = {
+      [1] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 0.027
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 0.033
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 0.039
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 0.045
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 0.051
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 0.057
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 0.063
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 0.069
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 0.075
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 0.081
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 0.087
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 0.093
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 0.099
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 0.105
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 0.111
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 0.117
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 0.123
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 0.129
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 0.135
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 0.141
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.147
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.153
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.159
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.165
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.171
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.177
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.183
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.189
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.195
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.201
+        }
       }
     },
     [240141] = {
@@ -137441,6 +162341,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 11.57
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 12.06
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 12.55
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 13.04
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 13.53
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 14.02
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 14.51
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 15
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 15.49
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 15.98
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 240141,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 16.47
         }
       }
     },
@@ -137624,6 +162614,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 10.13
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 10.56
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 10.99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 11.42
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 11.85
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 12.28
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 12.71
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 13.14
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 13.57
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 14
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310111,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 14.43
+        }
       }
     },
     [310131] = {
@@ -137805,6 +162885,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.93
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 4.07
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 4.21
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.49
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.63
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.77
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 5.05
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 5.19
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310131,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.33
         }
       }
     },
@@ -137988,6 +163158,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.93
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 4.07
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 4.21
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.49
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.63
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.77
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 5.05
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 5.19
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310132,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.33
+        }
       }
     },
     [310133] = {
@@ -138169,6 +163429,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 3.93
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 4.07
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 4.21
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.49
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.63
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.77
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 5.05
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 5.19
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310133,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.33
         }
       }
     },
@@ -138352,6 +163702,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.93
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 4.07
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 4.21
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.35
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.49
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.63
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.77
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.91
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 5.05
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 5.19
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310134,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.33
+        }
       }
     },
     [310203] = {
@@ -138533,6 +163973,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 53.36
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 55.63
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 57.9
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 60.17
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 62.44
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 64.71
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 66.98
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 69.25
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 71.52
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 73.79
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310203,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 76.06
         }
       }
     },
@@ -138716,6 +164246,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 47.18
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 49.19
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 51.2
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 53.21
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 55.22
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 57.23
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 59.24
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 61.25
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 63.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 65.27
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310212,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 67.28
+        }
       }
     },
     [310216] = {
@@ -138896,7 +164516,97 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 20,
           Type = "SkillEffects",
-          Value = 8.68
+          Value = 15.22
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 15.87
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 16.52
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 17.17
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 17.82
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 18.47
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 19.12
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 19.77
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 20.42
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 21.07
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310216,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 21.72
         }
       }
     },
@@ -139080,6 +164790,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 30.52
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 31.82
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 33.12
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 34.42
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 35.72
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 37.02
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 38.32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 39.62
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 40.92
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 42.22
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310218,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 43.52
+        }
       }
     },
     [310313] = {
@@ -139261,6 +165061,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 26.3
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 27.42
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 28.54
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 29.66
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 30.78
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 31.9
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 33.02
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 34.14
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 35.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 36.38
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310313,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 37.5
         }
       }
     },
@@ -139444,6 +165334,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 43.7
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 45.56
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 47.42
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 49.28
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 51.14
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 53
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 54.86
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 56.72
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 58.58
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 60.44
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310315,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 62.3
+        }
       }
     },
     [310322] = {
@@ -139625,6 +165605,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 36.4
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 37.95
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 39.5
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 41.05
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 42.6
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 44.15
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 45.7
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 47.25
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 48.8
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 50.35
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310322,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 51.9
         }
       }
     },
@@ -139808,6 +165878,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 10.87
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 11.33
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 11.79
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 12.25
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 12.71
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 13.17
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 13.63
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 14.09
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 14.55
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 15.01
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310331,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 15.47
+        }
       }
     },
     [310341] = {
@@ -139989,6 +166149,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 43.7
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 45.56
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 47.42
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 49.28
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 51.14
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 53
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 54.86
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 56.72
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 58.58
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 60.44
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310341,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 62.3
         }
       }
     },
@@ -140172,6 +166422,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 11.24
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 11.72
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 12.2
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 12.68
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 13.16
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 13.64
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 14.12
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 14.6
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 15.08
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 15.56
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310414,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 16.04
+        }
       }
     },
     [310419] = {
@@ -140353,6 +166693,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 2.83
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.95
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.07
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.19
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 3.31
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 3.43
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 3.55
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 3.67
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 3.79
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 3.91
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310419,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 4.03
         }
       }
     },
@@ -140536,6 +166966,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 5.65
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 5.89
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.13
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 6.37
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 6.61
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 6.85
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.09
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 7.33
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 7.57
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 7.81
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310421,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 8.05
+        }
       }
     },
     [310426] = {
@@ -140717,6 +167237,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.73
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.76
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.79
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.82
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.85
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.88
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.91
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.94
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.97
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310426,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.03
         }
       }
     },
@@ -140900,6 +167510,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.23
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.24
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.25
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.26
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.27
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.28
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.29
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.3
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.31
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.32
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310427,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.33
+        }
       }
     },
     [310433] = {
@@ -141081,6 +167781,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 33.63
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 35.06
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 36.49
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 37.92
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 39.35
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 40.78
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 42.21
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 43.64
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 45.07
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 46.5
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 310433,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 47.93
         }
       }
     },
@@ -141404,6 +168194,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 641
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.16
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 668
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.25
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 695
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.34
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 722
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.43
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 749
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.52
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 776
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.61
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 803
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.7
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 830
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.79
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 857
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.88
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 884
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320112,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.97
+        },
+        [2] = {
+          ID = 320112,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 911
+        }
       }
     },
     [320113] = {
@@ -141725,6 +168675,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 641
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.16
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 668
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.25
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 695
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.34
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 722
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.43
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 749
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.52
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 776
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.61
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 803
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.7
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 830
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.79
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 857
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.88
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 884
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.97
+        },
+        [2] = {
+          ID = 320113,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 911
         }
       }
     },
@@ -142048,6 +169158,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 547
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.67
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 570
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.82
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 593
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.97
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 616
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.12
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 639
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.27
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 662
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.42
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 685
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.57
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 708
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.72
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 731
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.87
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 754
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.02
+        },
+        [2] = {
+          ID = 320123,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 777
+        }
       }
     },
     [320124] = {
@@ -142370,6 +169640,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 547
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.67
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 570
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.82
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 593
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 3.97
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 616
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.12
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 639
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.27
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 662
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.42
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 685
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.57
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 708
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.72
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 731
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.87
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 754
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.02
+        },
+        [2] = {
+          ID = 320124,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 777
+        }
       }
     },
     [320215] = {
@@ -142551,6 +169981,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 8.7
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 9.07
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 9.44
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.81
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 10.18
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 10.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.92
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 11.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 11.66
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 12.03
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320215,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 12.4
         }
       }
     },
@@ -142734,6 +170254,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.27
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.32
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.37
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.42
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.47
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.52
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.57
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.62
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.67
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320236,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.72
+        }
       }
     },
     [320242] = {
@@ -142915,6 +170525,2816 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 1.38
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.44
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.5
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.56
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.62
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.68
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.74
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.8
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.86
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.92
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320242,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.98
+        }
+      }
+    },
+    [320312] = {
+      [1] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 0.991
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 1.212
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 1.433
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 1.654
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 1.875
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 2.096
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 2.317
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 2.538
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 2.759
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 2.98
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 3.201
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 3.422
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 3.643
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 3.864
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 4.085
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 4.306
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 4.527
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 4.748
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 4.969
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 5.19
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 5.411
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 5.632
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 5.853
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 6.074
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 6.295
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 6.516
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 6.737
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 6.958
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 7.179
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320312,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 7.4
+        }
+      }
+    },
+    [320313] = {
+      [1] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 3.974
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 4.858
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 5.742
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 6.626
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 7.51
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 8.394
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 9.278
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 10.162
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 11.046
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 11.93
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 12.814
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 13.698
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 14.582
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 15.466
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 16.35
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 17.234
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 18.118
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 19.002
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 19.886
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 20.77
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 21.654
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 22.538
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 23.422
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 24.306
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 25.19
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 26.074
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 26.958
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 27.842
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 28.726
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320313,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 29.61
+        }
+      }
+    },
+    [320314] = {
+      [1] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 0.206
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 0.252
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 0.298
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 0.344
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 0.39
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 0.436
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 0.482
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 0.528
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 0.574
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 0.62
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 0.666
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 0.712
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 0.758
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 0.804
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 0.85
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 0.896
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 0.942
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 0.988
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 1.034
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 1.08
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.126
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.172
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.218
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.264
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.356
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.402
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.448
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.494
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320314,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.54
+        }
+      }
+    },
+    [320332] = {
+      [1] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 2.057
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 2.514
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 2.971
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 3.428
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 3.885
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 4.342
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 4.799
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 5.256
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 5.713
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 6.17
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 6.627
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 7.084
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 7.541
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 7.998
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 8.455
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 8.912
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 9.369
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 9.826
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 10.283
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 10.74
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 11.197
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 11.654
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 12.111
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 12.568
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 13.025
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 13.482
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 13.939
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 14.396
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 14.853
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320332,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 15.31
+        }
+      }
+    },
+    [320334] = {
+      [1] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 6.288
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 7.686
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 9.084
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 10.482
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 11.88
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 13.278
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 14.676
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 16.074
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 17.472
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 18.87
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 20.268
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 21.666
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 23.064
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 24.462
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 25.86
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 27.258
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 28.656
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 30.054
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 31.452
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 32.85
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 34.248
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 35.646
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 37.044
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 38.442
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 39.84
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 41.238
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 42.636
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 44.034
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 45.432
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320334,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 46.83
+        }
+      }
+    },
+    [320336] = {
+      [1] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 3.818
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 4.666
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 5.514
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 6.362
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 7.21
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 8.058
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 8.906
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 9.754
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 10.602
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 11.45
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 12.298
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 13.146
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 13.994
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 14.842
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 15.69
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 16.538
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 17.386
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 18.234
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 19.082
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 19.93
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 20.778
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 21.626
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 22.474
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 23.322
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 24.17
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 25.018
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 25.866
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 26.714
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 27.562
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320336,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 28.41
+        }
+      }
+    },
+    [320364] = {
+      [1] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 7.4434
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 9.097
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 10.7507
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 12.4044
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 14.0581
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 15.7117
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 17.3654
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 19.0191
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 20.6728
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 22.3265
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 23.9801
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 25.6338
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 27.2875
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 28.9412
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 30.5948
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 32.2485
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 33.9022
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 35.5559
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 37.2095
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 38.8632
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 40.5169
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 42.1706
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 43.8243
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 45.4779
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 47.1316
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 48.7853
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 50.439
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 52.0926
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 53.7463
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320364,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 55.4
+        }
+      }
+    },
+    [320365] = {
+      [1] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 27.5662
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 33.695
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 39.8237
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 45.9525
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 52.0812
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 58.21
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 64.3387
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 70.4675
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 76.5962
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 82.725
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 88.8537
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 94.9825
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 101.1112
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 107.24
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 113.3687
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 119.4975
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 125.6262
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 131.755
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 137.8837
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 144.0125
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 150.1412
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 156.27
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 162.3987
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 168.5275
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 174.6562
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 180.785
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 186.9137
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 193.0425
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 199.1712
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320365,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 205.3
+        }
+      }
+    },
+    [320366] = {
+      [1] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 19.9568
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 24.3893
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 28.8219
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 33.2544
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 37.6869
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 42.1194
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 46.552
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 50.9845
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 55.417
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 59.8495
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 64.282
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 68.7146
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 73.1471
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 77.5796
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 82.0121
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 86.4447
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 90.8772
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 95.3097
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 99.7422
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 104.1748
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 108.6073
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 113.0398
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 117.4723
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 121.9049
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 126.3374
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 130.7699
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 135.2024
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 139.635
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 144.0675
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320366,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 148.5
+        }
+      }
+    },
+    [320381] = {
+      [1] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 5.029
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 6.148
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 7.267
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 8.386
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 9.505
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 10.624
+        }
+      },
+      [7] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 7,
+          Type = "SkillEffects",
+          Value = 11.743
+        }
+      },
+      [8] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 8,
+          Type = "SkillEffects",
+          Value = 12.862
+        }
+      },
+      [9] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 9,
+          Type = "SkillEffects",
+          Value = 13.981
+        }
+      },
+      [10] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 10,
+          Type = "SkillEffects",
+          Value = 15.1
+        }
+      },
+      [11] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 11,
+          Type = "SkillEffects",
+          Value = 16.219
+        }
+      },
+      [12] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 12,
+          Type = "SkillEffects",
+          Value = 17.338
+        }
+      },
+      [13] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 13,
+          Type = "SkillEffects",
+          Value = 18.457
+        }
+      },
+      [14] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 14,
+          Type = "SkillEffects",
+          Value = 19.576
+        }
+      },
+      [15] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 15,
+          Type = "SkillEffects",
+          Value = 20.695
+        }
+      },
+      [16] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 16,
+          Type = "SkillEffects",
+          Value = 21.814
+        }
+      },
+      [17] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 17,
+          Type = "SkillEffects",
+          Value = 22.933
+        }
+      },
+      [18] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 18,
+          Type = "SkillEffects",
+          Value = 24.052
+        }
+      },
+      [19] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 19,
+          Type = "SkillEffects",
+          Value = 25.171
+        }
+      },
+      [20] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 20,
+          Type = "SkillEffects",
+          Value = 26.29
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 27.409
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 28.528
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 29.647
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 30.766
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 31.885
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 33.004
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 34.123
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 35.242
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 36.361
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 320381,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 37.48
         }
       }
     },
@@ -143098,6 +173518,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 8.03
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.37
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.71
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.05
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.07
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.41
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 10.75
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 11.09
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330111,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11.43
+        }
       }
     },
     [330112] = {
@@ -143279,6 +173789,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 8.03
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.37
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.71
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.05
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.07
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.41
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 10.75
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 11.09
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330112,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11.43
         }
       }
     },
@@ -143462,6 +174062,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 8.03
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.37
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.71
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.05
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.07
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.41
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 10.75
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 11.09
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330114,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11.43
+        }
       }
     },
     [330115] = {
@@ -143643,6 +174333,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 8.03
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.37
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.71
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.05
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.73
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.07
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.41
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 10.75
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 11.09
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330115,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11.43
         }
       }
     },
@@ -143826,6 +174606,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 6.58
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.86
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.14
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.42
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.7
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.98
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.26
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.54
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.82
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.1
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.38
+        }
       }
     },
     [330124] = {
@@ -144007,6 +174877,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 9.66
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 10.07
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 10.48
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 10.89
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 11.3
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 11.71
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 12.12
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 12.53
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 12.94
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 13.35
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 13.76
         }
       }
     },
@@ -144190,6 +175150,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 2.39
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.49
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.59
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.69
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.79
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.89
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.99
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 3.09
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 3.19
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 3.29
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330125,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 3.39
+        }
       }
     },
     [330126] = {
@@ -144371,6 +175421,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 6.4
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.67
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.94
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.21
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.48
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.75
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.02
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.56
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.83
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 330126,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.1
         }
       }
     },
@@ -144554,6 +175694,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 20.22
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 21.08
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 21.94
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 22.8
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 23.66
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 24.52
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 25.38
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 26.24
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 27.1
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 27.96
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410114,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 28.82
+        }
       }
     },
     [410115] = {
@@ -144735,6 +175965,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 33.67
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 35.1
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 36.53
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 37.96
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 39.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 40.82
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 42.25
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 43.68
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 45.11
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 46.54
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410115,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 47.97
         }
       }
     },
@@ -144918,6 +176238,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 6.77
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 7.06
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.35
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.64
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.93
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8.22
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.51
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.8
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 9.09
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.38
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410122,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.67
+        }
       }
     },
     [410123] = {
@@ -145099,6 +176509,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 6.77
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 7.06
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.35
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.64
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.93
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8.22
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.51
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.8
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 9.09
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.38
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.67
         }
       }
     },
@@ -145282,6 +176782,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 6.77
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 7.06
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.35
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.64
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.93
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8.22
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.51
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.8
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 9.09
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.38
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.67
+        }
       }
     },
     [410125] = {
@@ -145463,6 +177053,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 64.68
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 67.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 70.18
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 72.93
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 75.68
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 78.43
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 81.18
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 83.93
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 86.68
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 89.43
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410125,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 92.18
         }
       }
     },
@@ -145646,6 +177326,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 21.8
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 22.73
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 23.66
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 24.59
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 25.52
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 26.45
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 27.38
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 28.31
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 29.24
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 30.17
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410126,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 31.1
+        }
       }
     },
     [410141] = {
@@ -145827,6 +177597,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 64.68
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 67.43
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 70.18
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 72.93
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 75.68
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 78.43
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 81.18
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 83.93
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 86.68
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 89.43
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410141,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 92.18
         }
       }
     },
@@ -146010,6 +177870,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 10.84
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 11.3
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 11.76
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 12.22
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 12.68
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 13.14
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 13.6
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 14.06
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 14.52
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 14.98
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410213,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 15.44
+        }
       }
     },
     [410214] = {
@@ -146191,6 +178141,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 18.1
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 18.87
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 19.64
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 20.41
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 21.18
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 21.95
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 22.72
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 23.49
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 24.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 25.03
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410214,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 25.8
         }
       }
     },
@@ -146374,6 +178414,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 26.49
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 27.62
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 28.75
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 29.88
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 31.01
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 32.14
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 33.27
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 34.4
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 35.53
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 36.66
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410222,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 37.79
+        }
       }
     },
     [410225] = {
@@ -146555,6 +178685,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 38.02
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 39.64
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 41.26
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 42.88
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 44.5
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 46.12
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 47.74
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 49.36
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 50.98
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 52.6
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410225,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 54.22
         }
       }
     },
@@ -146738,6 +178958,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 85.08
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 88.7
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 92.32
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 95.94
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 99.56
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 103.18
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 106.8
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 110.42
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 114.04
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 117.66
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410232,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 121.28
+        }
       }
     },
     [410243] = {
@@ -146919,6 +179229,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 24.68
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 25.73
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 26.78
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 27.83
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 28.88
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 29.93
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 30.98
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 32.03
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 33.08
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 34.13
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410243,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 35.18
         }
       }
     },
@@ -147102,6 +179502,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 74.05
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 77.2
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 80.35
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 83.5
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 86.65
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 89.8
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 92.95
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 96.1
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 99.25
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 102.4
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410245,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 105.55
+        }
       }
     },
     [410248] = {
@@ -147283,6 +179773,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 34.14
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 35.59
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 37.04
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 38.49
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 39.94
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 41.39
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 42.84
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 44.29
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 45.74
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 47.19
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410248,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 48.64
         }
       }
     },
@@ -147466,6 +180046,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 20.484
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 21.354
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 22.224
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 23.094
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 23.964
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 24.834
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 25.704
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 26.574
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 27.444
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 28.314
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410250,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 29.184
+        }
       }
     },
     [410311] = {
@@ -147647,6 +180317,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.607
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.633
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.659
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.685
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.711
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.737
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.763
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.789
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.815
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.841
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410311,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.867
         }
       }
     },
@@ -147830,6 +180590,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.607
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.633
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.659
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.685
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.711
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.737
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.763
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.789
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.815
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.841
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410313,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.867
+        }
       }
     },
     [410333] = {
@@ -148011,6 +180861,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.239
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.249
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.259
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.269
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.279
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.289
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.299
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.309
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.319
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.329
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410333,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.339
         }
       }
     },
@@ -148194,6 +181134,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.814
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.891
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.968
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.045
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.122
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.199
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.276
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.353
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.43
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.507
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410334,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.584
+        }
       }
     },
     [410335] = {
@@ -148375,6 +181405,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.239
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.249
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.259
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.269
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.279
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.289
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.299
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.309
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.319
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.329
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410335,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.339
         }
       }
     },
@@ -148558,6 +181678,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 1.814
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.891
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.968
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.045
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.122
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.199
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.276
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.353
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.43
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.507
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 410336,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.584
+        }
       }
     },
     [420121] = {
@@ -148739,6 +181949,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 1.7
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.77
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.84
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.91
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.98
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.05
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.12
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.19
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.26
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.33
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420121,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.4
         }
       }
     },
@@ -148922,6 +182222,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 89.5
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 93.31
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 97.12
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 100.93
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 104.74
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 108.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 112.36
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 116.17
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 119.98
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 123.79
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420122,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 127.6
+        }
       }
     },
     [420123] = {
@@ -149103,6 +182493,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 50.75
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 52.91
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 55.07
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 57.23
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 59.39
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 61.55
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 63.71
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 65.87
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 68.03
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 70.19
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 72.35
         }
       }
     },
@@ -149286,6 +182766,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 81.2
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 84.656
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 88.112
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 91.568
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 95.024
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 98.48
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 101.936
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 105.392
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 108.848
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 112.304
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 115.76
+        }
       }
     },
     [420131] = {
@@ -149467,6 +183037,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 7.49
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 7.81
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.13
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 8.45
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 8.77
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.09
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 9.41
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 9.73
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 10.05
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 10.37
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420131,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 10.69
         }
       }
     },
@@ -149790,6 +183450,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 34.79
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.53
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 36.27
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.76
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 37.75
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 6.99
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 39.23
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.22
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 40.71
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.45
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 42.19
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.68
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 43.67
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 7.91
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 45.15
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.14
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 46.63
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.37
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 48.11
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420144,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 8.6
+        },
+        [2] = {
+          ID = 420144,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 49.59
+        }
       }
     },
     [420145] = {
@@ -149971,6 +183791,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 105.56
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 110.0528
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 114.5456
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 119.0384
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 123.5312
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 128.024
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 132.5168
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 137.0096
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 141.5024
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 145.9952
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420145,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 150.488
         }
       }
     },
@@ -150294,6 +184204,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 112
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.02
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 117
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.1
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 122
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.18
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 127
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.26
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 132
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.34
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 137
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.42
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 142
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.5
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 147
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.58
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 152
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.66
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 157
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420214,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.74
+        },
+        [2] = {
+          ID = 420214,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 162
+        }
       }
     },
     [420222] = {
@@ -150475,6 +184545,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.017
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.0177
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.0184
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.0191
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.0198
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.0205
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.0212
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.0219
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.0226
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.0233
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420222,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.024
         }
       }
     },
@@ -150798,6 +184958,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 163
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.19
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 170
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.44
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 177
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 6.69
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 184
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 6.94
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 191
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.19
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 198
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.44
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 205
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 7.69
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 212
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 7.94
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 219
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.19
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 226
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420223,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 8.44
+        },
+        [2] = {
+          ID = 420223,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 233
+        }
       }
     },
     [420224] = {
@@ -151119,6 +185439,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 163
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.19
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 170
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.44
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 177
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 6.69
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 184
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 6.94
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 191
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.19
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 198
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.44
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 205
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 7.69
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 212
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 7.94
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 219
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.19
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 226
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 420224,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 8.44
+        },
+        [2] = {
+          ID = 420224,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 233
         }
       }
     },
@@ -151442,6 +185922,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 185
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.69
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 193
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.76
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 201
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.83
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 209
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.9
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 217
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.97
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 225
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.04
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 233
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.11
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 241
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.18
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 249
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.25
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 257
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.32
+        },
+        [2] = {
+          ID = 430113,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 265
+        }
       }
     },
     [430115] = {
@@ -151763,6 +186403,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 140
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.26
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 146
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.31
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 152
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.36
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 158
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.41
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 164
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.46
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 170
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.51
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 176
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.56
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 182
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.61
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 188
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.66
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 194
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430115,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.71
+        },
+        [2] = {
+          ID = 430115,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 200
         }
       }
     },
@@ -152086,6 +186886,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 140
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.26
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 146
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.31
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 152
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.36
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 158
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.41
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 164
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.46
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 170
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.51
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 176
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.56
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 182
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.61
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 188
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.66
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 194
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430119,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.71
+        },
+        [2] = {
+          ID = 430119,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 200
+        }
       }
     },
     [430122] = {
@@ -152399,7 +187359,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 20,
           Type = "SkillEffects",
-          Value = 0.1
+          Value = 0.12
         },
         [2] = {
           ID = 430122,
@@ -152407,6 +187367,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 25
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.125
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 26
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.13
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 27
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.135
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 28
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.14
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 29
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.145
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 30
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.15
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 31
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.155
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 32
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.16
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 33
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.165
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 34
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430122,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.17
+        },
+        [2] = {
+          ID = 430122,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 35
         }
       }
     },
@@ -152730,6 +187850,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 325
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 1.46
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 339
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 1.52
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 353
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.58
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 367
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.64
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 381
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.7
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 395
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.76
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 409
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.82
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 423
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.88
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 437
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.94
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 451
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430123,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2
+        },
+        [2] = {
+          ID = 430123,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 465
+        }
       }
     },
     [430125] = {
@@ -153051,6 +188331,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 65
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.271
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 68
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.282
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 71
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.293
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 74
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.304
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 77
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.315
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 80
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.326
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 83
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.337
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 86
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.348
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 89
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.359
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 92
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430125,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.37
+        },
+        [2] = {
+          ID = 430125,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 95
         }
       }
     },
@@ -153374,6 +188814,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 700
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.3
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 730
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.55
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 760
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 6.8
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 790
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.05
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 820
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.3
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 850
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.55
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 880
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 7.8
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 910
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.05
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 940
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.3
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 970
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 430155,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 8.55
+        },
+        [2] = {
+          ID = 430155,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1000
+        }
       }
     },
     [510101] = {
@@ -153695,6 +189295,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 91
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.94
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 95
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.98
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.02
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 103
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.06
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 107
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.1
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 111
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.14
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 115
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.18
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 119
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.22
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 123
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.26
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 127
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510101,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.3
+        },
+        [2] = {
+          ID = 510101,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 131
         }
       }
     },
@@ -154018,6 +189778,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 91
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.94
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 95
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.98
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 99
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 1.02
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 103
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 1.06
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 107
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1.1
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 111
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1.14
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 115
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1.18
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 119
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1.22
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 123
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1.26
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 127
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510102,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1.3
+        },
+        [2] = {
+          ID = 510102,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 131
+        }
       }
     },
     [510113] = {
@@ -154339,6 +190259,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 638
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.59
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 665
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.86
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 692
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.13
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 719
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.4
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 746
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.67
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 773
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.94
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 800
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.21
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 827
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.48
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 854
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.75
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 881
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510113,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.02
+        },
+        [2] = {
+          ID = 510113,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 908
         }
       }
     },
@@ -154662,6 +190742,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 638
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.59
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 665
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 6.86
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 692
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.13
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 719
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.4
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 746
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.67
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 773
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 7.94
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 800
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.21
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 827
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.48
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 854
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 8.75
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 881
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510126,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.02
+        },
+        [2] = {
+          ID = 510126,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 908
+        }
       }
     },
     [510141] = {
@@ -154983,6 +191223,166 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 683
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 7.06
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 712
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.35
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 741
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.64
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 770
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.93
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 799
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 8.22
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 828
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.51
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 857
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.8
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 886
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 9.09
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 915
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.38
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 944
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510141,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.67
+        },
+        [2] = {
+          ID = 510141,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 973
         }
       }
     },
@@ -155306,6 +191706,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 840
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 8.58
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 876
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 8.93
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 912
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 9.28
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 948
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 9.63
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 984
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 9.98
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 1020
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 10.33
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 1056
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 10.68
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 1092
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 11.03
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 1128
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 11.38
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 1164
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510142,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 11.73
+        },
+        [2] = {
+          ID = 510142,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 1200
+        }
       }
     },
     [510152] = {
@@ -155628,6 +192188,166 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 660
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 6.82
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 688
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 7.1
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 716
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 7.38
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 744
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 7.66
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 772
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 7.94
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 800
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 8.22
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 828
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 8.5
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 856
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 8.78
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 884
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 9.06
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 912
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510152,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 9.34
+        },
+        [2] = {
+          ID = 510152,
+          Index = 2,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 940
+        }
       }
     },
     [510211] = {
@@ -155809,6 +192529,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 26
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 27
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 29
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 30
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 33
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 34
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 35
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510211,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 36
         }
       }
     },
@@ -155992,6 +192802,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 26
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 27
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 28
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 29
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 30
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 31
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 32
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 33
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 34
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 35
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510213,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 36
+        }
       }
     },
     [510233] = {
@@ -156173,6 +193073,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 35.06
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 36.55
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 38.04
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 39.53
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 41.02
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 42.51
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 44
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 45.49
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 46.98
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 48.47
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 510233,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 49.96
         }
       }
     },
@@ -156356,6 +193346,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 3.55
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 3.701
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 3.852
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 4.003
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 4.154
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 4.305
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 4.456
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 4.607
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 4.758
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 4.909
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530114,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 5.06
+        }
       }
     },
     [530115] = {
@@ -156537,6 +193617,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 2.21
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.304
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.398
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.492
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.586
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.68
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.774
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.868
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.962
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 3.056
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530115,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 3.15
         }
       }
     },
@@ -156720,6 +193890,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.64
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.667
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.694
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.721
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.748
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.775
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.802
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.829
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.856
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.883
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530116,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.91
+        }
       }
     },
     [530124] = {
@@ -156901,6 +194161,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 2.07
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.144
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.218
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.292
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.366
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.44
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.514
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.588
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.662
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.736
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.81
         }
       }
     },
@@ -157084,6 +194434,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 2.07
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 2.144
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 2.218
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 2.292
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 2.366
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 2.44
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 2.514
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 2.588
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 2.662
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 2.736
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 530125,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 2.81
+        }
       }
     },
     [540121] = {
@@ -157266,6 +194706,96 @@ return ReadOnly("SkillGrow", {
           Type = "SkillEffects",
           Value = 0.12
         }
+      },
+      [21] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.125
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.13
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.135
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.14
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.145
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.15
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.155
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.16
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.165
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540121,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.17
+        }
       }
     },
     [540124] = {
@@ -157447,6 +194977,96 @@ return ReadOnly("SkillGrow", {
           Level = 20,
           Type = "SkillEffects",
           Value = 0.12
+        }
+      },
+      [21] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 21,
+          Type = "SkillEffects",
+          Value = 0.125
+        }
+      },
+      [22] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 22,
+          Type = "SkillEffects",
+          Value = 0.13
+        }
+      },
+      [23] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 23,
+          Type = "SkillEffects",
+          Value = 0.135
+        }
+      },
+      [24] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 24,
+          Type = "SkillEffects",
+          Value = 0.14
+        }
+      },
+      [25] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 25,
+          Type = "SkillEffects",
+          Value = 0.145
+        }
+      },
+      [26] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 26,
+          Type = "SkillEffects",
+          Value = 0.15
+        }
+      },
+      [27] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 27,
+          Type = "SkillEffects",
+          Value = 0.155
+        }
+      },
+      [28] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 28,
+          Type = "SkillEffects",
+          Value = 0.16
+        }
+      },
+      [29] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 29,
+          Type = "SkillEffects",
+          Value = 0.165
+        }
+      },
+      [30] = {
+        [1] = {
+          ID = 540124,
+          Index = 1,
+          Level = 30,
+          Type = "SkillEffects",
+          Value = 0.17
         }
       }
     },
@@ -159780,6 +197400,174 @@ return ReadOnly("SkillGrow", {
           Level = 6,
           Type = "SkillEffects",
           Value = 1
+        }
+      }
+    },
+    [2010514] = {
+      [1] = {
+        [1] = {
+          ID = 2010514,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 0.35
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 2010514,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 0.42
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 2010514,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 0.49
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 2010514,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 0.56
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 2010514,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 0.63
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 2010514,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 0.7
+        }
+      }
+    },
+    [2010515] = {
+      [1] = {
+        [1] = {
+          ID = 2010515,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 0.35
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 2010515,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 0.42
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 2010515,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 0.49
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 2010515,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 0.56
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 2010515,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 0.63
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 2010515,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 0.7
+        }
+      }
+    },
+    [2010531] = {
+      [1] = {
+        [1] = {
+          ID = 2010531,
+          Index = 1,
+          Level = 1,
+          Type = "SkillEffects",
+          Value = 10
+        }
+      },
+      [2] = {
+        [1] = {
+          ID = 2010531,
+          Index = 1,
+          Level = 2,
+          Type = "SkillEffects",
+          Value = 10
+        }
+      },
+      [3] = {
+        [1] = {
+          ID = 2010531,
+          Index = 1,
+          Level = 3,
+          Type = "SkillEffects",
+          Value = 10
+        }
+      },
+      [4] = {
+        [1] = {
+          ID = 2010531,
+          Index = 1,
+          Level = 4,
+          Type = "SkillEffects",
+          Value = 10
+        }
+      },
+      [5] = {
+        [1] = {
+          ID = 2010531,
+          Index = 1,
+          Level = 5,
+          Type = "SkillEffects",
+          Value = 10
+        }
+      },
+      [6] = {
+        [1] = {
+          ID = 2010531,
+          Index = 1,
+          Level = 6,
+          Type = "SkillEffects",
+          Value = 10
         }
       }
     },

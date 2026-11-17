@@ -178,9 +178,11 @@ function Component:TeamBattleEvent_StartVote(DungeonId, bMatch, EventParams)
     Avatar:VoteStartBattle(false, 0)
     return
   end
+  local SeasonTierId = EventParams and EventParams.TierId or nil
   local Model = TeamController and TeamController.GetModel and TeamController:GetModel() or nil
   if Model and Model.bPressedMulti then
     TeamController:RecvTeamOnVoteStart(DungeonId)
+    self:RefreshTimingBarSeasonTierId(DungeonId, SeasonTierId)
     return
   end
   local bIsInTeam = Avatar:IsInTeam()
@@ -201,10 +203,27 @@ function Component:TeamBattleEvent_StartVote(DungeonId, bMatch, EventParams)
       UIManager(self):UnLoadUINew("DungeonMatchTimingBar")
     end
     local ticketLevel = EventParams and EventParams.IronTicketLevel or 0
-    UIManager(self):LoadUINew("DungeonMatchTimingBar", DungeonId, Const.DUNGEON_MATCH_BAR_STATE.TEAMMATE_CONFIRMING, bMatch, 0 ~= ticketLevel and ticketLevel or nil)
+    UIManager(self):LoadUINew("DungeonMatchTimingBar", DungeonId, Const.DUNGEON_MATCH_BAR_STATE.TEAMMATE_CONFIRMING, bMatch, 0 ~= ticketLevel and ticketLevel or nil, SeasonTierId)
     TeamController:RecvTeamOnVoteStart(DungeonId)
   else
     assert(false, "Not in team")
+  end
+end
+
+function Component:RefreshTimingBarSeasonTierId(DungeonId, SeasonTierId)
+  if type(SeasonTierId) ~= "number" or SeasonTierId <= 0 then
+    return
+  end
+  local Panel = UIManager(self):GetUI("DungeonMatchTimingBar")
+  if not IsValid(Panel) then
+    return
+  end
+  if Panel.DungeonId and DungeonId and Panel.DungeonId ~= DungeonId then
+    return
+  end
+  Panel.SeasonTierId = SeasonTierId
+  if Panel.RefreshSeasonTierId then
+    Panel:RefreshSeasonTierId(SeasonTierId)
   end
 end
 

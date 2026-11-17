@@ -1,5 +1,6 @@
 local ETalkNodeFinishType = require("StoryCreator.StoryLogic.StorylineUtils").ETalkNodeFinishType
 local TalkUtils = require("BluePrints.Story.Talk.View.TalkUtils")
+local TalkFlowUtils = require("BluePrints.Story.Talk.TalkFlow.TalkFlowUtils")
 local Timeutils = require("Utils.TimeUtils")
 local EBubblePlayType = {
   Once = "Once",
@@ -33,6 +34,7 @@ function M:Clear()
   self:ClearWaitTag()
   self:ClearAudio()
   self:ClearAllTimers()
+  self:StopBubbleSpeechFlow()
   self.TalkActionManager:StopAllLookAt(self)
   EventManager:RemoveEvent(EventID.InLoading, self)
 end
@@ -112,6 +114,43 @@ function M:CreateBubbleUINode(SubFlow, Params)
     self:EnableBubbleUI(DialogueData)
   end)
   return UINode
+end
+
+function M:PlayDialogue(bPauseResume, bSkipping)
+  if self.SpeechFlow then
+    DebugPrint("NewBubbleTalkTask:PlayDialogue 上一句未结束", self.SpeechFlow.DialogueId)
+    return
+  end
+  local Dialogue = self.TalkFlowController and self.TalkFlowController:GetDialogue()
+  if not Dialogue then
+    DebugPrint("NewBubbleTalkTask:PlayDialogue 当前句为空", self:GetTalkFlowType())
+    return
+  end
+  local SpeechFlow = TalkFlowUtils:CreateFlow(Dialogue.DialogueId, self:GetTalkFlowType(), self, function()
+    self:OnBubbleSpeechFinished()
+  end)
+  if not SpeechFlow then
+    DebugPrint("NewBubbleTalkTask:PlayDialogue 句流创建失败", Dialogue.DialogueId, self:GetTalkFlowType())
+    return
+  end
+  self.SpeechFlow = SpeechFlow
+  SpeechFlow:Start()
+end
+
+function M:OnBubbleSpeechFinished()
+  self.SpeechFlow = nil
+  if self.bCleared then
+    return
+  end
+  self.TalkFlowController:Iterate()
+end
+
+function M:StopBubbleSpeechFlow()
+  local SpeechFlow = self.SpeechFlow
+  self.SpeechFlow = nil
+  if SpeechFlow then
+    SpeechFlow:Stop()
+  end
 end
 
 function M:GetAudioConfig(DialogueData)

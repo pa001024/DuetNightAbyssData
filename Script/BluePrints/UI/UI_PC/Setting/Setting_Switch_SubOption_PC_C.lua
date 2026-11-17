@@ -9,6 +9,9 @@ function M:InitSubOption(Parent, CacheName, CacheInfo, UpOption)
   rawset(self, "HasBeenForbidden", false)
   rawset(self, "UpOptionValue", UpOption:GetDefaultValue())
   rawset(self, "DefaultValue", 2 == self:GetValue())
+  if UpOption.CacheName == "MobileHDR" then
+    rawset(self, "DefaultValue", CacheInfo.DefaultValueM or CacheInfo.DefaultValue)
+  end
   rawset(self, "SubListOffset", 15)
   rawset(self, "NowValue", true)
   rawset(self, "OldValue", true)
@@ -71,6 +74,17 @@ end
 
 function M:RefreshSubOptionList(UpOptionValue)
   self.UpOptionValue = UpOptionValue
+  if self.UpOption.CacheName == "MobileHDR" then
+    local Settings = SettingUtils.GetMobileGraphicsSettings()
+    local bChanged = self.NowValue ~= Settings[self.CacheName]
+    self.OldValue = Settings[self.CacheName]
+    self.NowValue = self.OldValue
+    if bChanged then
+      self:PlaySwitchAnimation(self.NowValue)
+    end
+    self:RefreshSubOptionState()
+    return
+  end
   self:RestoreDefaultOptionSet()
   self:RefreshSubOptionState()
 end

@@ -187,6 +187,9 @@ end
 
 function M:OnRodItemClicked(Content)
   print(_G.LogTag, "LXZ OnRodItemClicked", Content, self.SelectRodContent)
+  if not Content or not Content.RodOrLureId then
+    return
+  end
   if Content == self.SelectRodContent then
     return
   end
@@ -210,6 +213,9 @@ end
 
 function M:OnLureItemClicked(Content)
   print(_G.LogTag, "LXZ OnLureItemClicked", Content, self.SelectLureContent)
+  if not Content or not Content.RodOrLureId then
+    return
+  end
   if Content == self.SelectLureContent then
     return
   end
@@ -378,6 +384,9 @@ end
 function M:OnItemSelectionChanged(Content, bIsSelected)
   print(_G.LogTag, "LXZ OnItemSelectionChanged", bIsSelected)
   if not bIsSelected then
+    return
+  end
+  if not Content or not Content.RodOrLureId then
     return
   end
   local GameInputModeSubsystem = UGameInputModeSubsystem.GetGameInputModeSubsystem(self)

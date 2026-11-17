@@ -1,10 +1,26 @@
 require("UnLua")
 local UIUtils = require("Utils.UIUtils")
 local CommonConst = require("CommonConst")
+local Json = require("rapidjson")
 local PickupUseComponent = require("BluePrints.Item.Pickups.PickupUseComponent")
 local BP_PickupBase_C = Class({
   "BluePrints.Item.SceneItemBase"
 })
+
+local function InitDropInstance(self, Info)
+  local DropInstance = Info:GetLuaTable("DropInstance")
+  local DropInstanceData = not DropInstance and Info.StrParams:Find("DropInstanceData") or nil
+  if not DropInstance and DropInstanceData and "" ~= DropInstanceData then
+    local Ok, DecodedDropInstance = pcall(Json.decode, DropInstanceData, {key2number = true})
+    if Ok and type(DecodedDropInstance) == "table" then
+      DropInstance = DecodedDropInstance
+    else
+      DebugPrint("BP_PickupBase_C:InitDropInstance decode failed", DecodedDropInstance)
+    end
+  end
+  self.DropInstance = DropInstance
+  self.DropInstanceUniqueId = DropInstance and DropInstance.UniqueId or nil
+end
 
 function BP_PickupBase_C:AuthorityInitInfo(Info)
   self.MoveSpeed = 3000
@@ -44,6 +60,12 @@ function BP_PickupBase_C:CheckRarity(TargetRarity)
 end
 
 function BP_PickupBase_C:ClientInitInfo(Info)
+  if self.Data and self.Data.UseEffectType == CommonConst.DropUseEffectType.GetRandomEquip then
+    InitDropInstance(self, Info)
+  else
+    self.DropInstance = nil
+    self.DropInstanceUniqueId = nil
+  end
   self.MoveSpeed = 3000
 end
 
@@ -210,6 +232,15 @@ function BP_PickupBase_C:HandleGetMod()
   self.Rarity = DataMgr.Mod[self.UseParam].Rarity
 end
 
+function BP_PickupBase_C:HandleGetRandomEquip()
+  local DropData = self.DropInstance and self.DropInstance.Data
+  local RarityId = DropData and DropData.RarityId
+  local RarityData = RarityId and DataMgr.DNASeasonEquipRarity[RarityId]
+  if RarityData and RarityData.ShowRarityId then
+    self.Rarity = RarityData.ShowRarityId
+  end
+end
+
 function BP_PickupBase_C:AddPickupBaseToCache_Lua()
   if self.PickUpInteractiveComponent:IsLastingInteract() then
     self.PickUpInteractiveComponent:ResetInteractive()
@@ -222,7 +253,7 @@ function BP_PickupBase_C:OnEMActorDestroy(DestroyReason)
     return
   end
   EventManager:RemoveEvent(EventID.OnPlayerGetResource, self)
-  if self.UseEffectType == "GetResource" or self.UseEffectType == "GetMod" or self.UseEffectType == "GetWeapon" then
+  if self.UseEffectType == "GetResource" or self.UseEffectType == "GetMod" or self.UseEffectType == "GetWeapon" or self.UseEffectType == "GetRandomEquip" then
     return
   end
   local GameMode = UE4.UGameplayStatics.GetGameMode(self)
@@ -260,20 +291,22 @@ function BP_PickupBase_C:WCOnEMActorDestroy(DestroyReason, GameMode)
   if not IsValid(WCSubSystem) then
     return
   end
-  if self.BpBorn and (not self:CheckManuItemRegionStorage() or DestroyReason == EDestroyReason.RecoverSubRegionDataCacheButBpBornHasAlreadyDead) then
-    return
-  end
-  if self.WorldRegionEid == "" then
-    if self.Data then
-      GWorld.logger.errorlog("Error : Actor在Destroy时没有赋值WorldRegionEid", self.UnitId, self.UnitType, self.Eid)
+  if URuntimeCommonFunctionLibrary.IsWorldCompositionEnabled(self) then
+    if self.BpBorn and (not self:CheckManuItemRegionStorage() or DestroyReason == EDestroyReason.RecoverSubRegionDataCacheButBpBornHasAlreadyDead) then
+      return
     end
-  elseif not WCSubSystem.IsInDungeon and self.UseEffectType == "GetResource" then
-    local Avatar = GWorld:GetAvatar()
-    if Avatar then
-      Avatar:RegionActorDead(self, DestroyReason, self.SubRegionId, self.LevelName, true)
+    if self.WorldRegionEid == "" then
+      if self.Data then
+        GWorld.logger.errorlog("Error : Actor在Destroy时没有赋值WorldRegionEid", self.UnitId, self.UnitType, self.Eid)
+      end
+    elseif not WCSubSystem.IsInDungeon and self.UseEffectType == "GetResource" then
+      local Avatar = GWorld:GetAvatar()
+      if Avatar then
+        Avatar:RegionActorDead(self, DestroyReason, self.SubRegionId, self.LevelName, true)
+      end
+    else
+      GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, DestroyReason)
     end
-  else
-    GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, DestroyReason)
   end
   WCSubSystem:UnregisterEntryToWorldComposition(self)
 end

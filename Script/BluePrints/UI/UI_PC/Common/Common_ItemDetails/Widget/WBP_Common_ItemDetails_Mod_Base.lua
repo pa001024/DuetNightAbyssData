@@ -67,9 +67,16 @@ function M:InitItemInfo(ItemType, ItemId, UnitId)
     UResourceLibrary.LoadObjectAsync(self, MatPath, {
       self,
       function(self, Mat)
-        self.Text_Level.Font.FontMaterial = Mat
+        if not IsValid(Mat) then
+          return
+        end
+        local FontLevel = self.Text_Level.Font
+        FontLevel.FontMaterial = Mat
+        self.Text_Level:SetFont(FontLevel)
         self.Text_Level:SetColorAndOpacity(UUIFunctionLibrary.StringToSlateColor("FFFFFFFF"))
-        self.Text_Plus.Font.FontMaterial = Mat
+        local FontPlus = self.Text_Plus.Font
+        FontPlus.FontMaterial = Mat
+        self.Text_Plus:SetFont(FontPlus)
         self.Text_Plus:SetColorAndOpacity(UUIFunctionLibrary.StringToSlateColor("FFFFFFFF"))
       end
     })
@@ -154,9 +161,16 @@ function M:InitItemInfoInBag(ItemType, ItemId, UnitId)
     UResourceLibrary.LoadObjectAsync(self, MatPath, {
       self,
       function(self, Mat)
-        self.Text_Level.Font.FontMaterial = Mat
+        if not IsValid(Mat) then
+          return
+        end
+        local FontLevel = self.Text_Level.Font
+        FontLevel.FontMaterial = Mat
+        self.Text_Level:SetFont(FontLevel)
         self.Text_Level:SetColorAndOpacity(UUIFunctionLibrary.StringToSlateColor("FFFFFFFF"))
-        self.Text_Plus.Font.FontMaterial = Mat
+        local FontPlus = self.Text_Plus.Font
+        FontPlus.FontMaterial = Mat
+        self.Text_Plus:SetFont(FontPlus)
         self.Text_Plus:SetColorAndOpacity(UUIFunctionLibrary.StringToSlateColor("FFFFFFFF"))
       end
     })

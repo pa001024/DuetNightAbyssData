@@ -46,5 +46,11 @@ return ReadOnly("EventId2RaidSeason", {
     EventId = 111007,
     EventStartTime = LocalTimeProxy(1794967200),
     RaidSeasonId = 1007
+  },
+  [111008] = {
+    EventEndTime = LocalTimeProxy(1800090000),
+    EventId = 111008,
+    EventStartTime = LocalTimeProxy(1798596000),
+    RaidSeasonId = 1008
   }
 })

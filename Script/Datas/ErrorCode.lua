@@ -13057,6 +13057,26 @@ return ReadOnly("ErrorCode", {
     ErrorCodeContent = "招募信息已失效",
     ErrorCodeId = 120011
   },
+  [121017] = {
+    ErrorCodeContent = "参数错误",
+    ErrorCodeId = 121017
+  },
+  [122011] = {
+    ErrorCodeContent = "尚未到宝箱开启阶段",
+    ErrorCodeId = 122011
+  },
+  [122012] = {
+    ErrorCodeContent = "宝箱开启时间已结束",
+    ErrorCodeId = 122012
+  },
+  [122013] = {
+    ErrorCodeContent = "本局宝箱奖励已领取",
+    ErrorCodeId = 122013
+  },
+  [122014] = {
+    ErrorCodeContent = "当前副本内无法更换升华装备",
+    ErrorCodeId = 122014
+  },
   [131001] = {
     ErrorCodeContent = "不在活动时间内",
     ErrorCodeId = 131001

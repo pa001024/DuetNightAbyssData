@@ -56,6 +56,15 @@ return ReadOnly("HitMontageData", {
     HitMontageId = "BossFuer",
     LightHitMontage = T.RT_8
   },
+  BossHengchang = {
+    DeadDissolveTime = 1,
+    DeadMontage = T.RT_2,
+    HitAddtiveCoolDown = 0.5,
+    HitAddtiveDuration = 0.3,
+    HitMontageId = "BossHengchang",
+    LightHitMontage = T.RT_6,
+    NotRotateWhenHit = true
+  },
   BossHengmeng = {
     DeadDissolveTime = 1,
     DeadMontage = T.RT_2,

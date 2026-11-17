@@ -88,6 +88,24 @@ return ReadOnly("LevelUpEffectCreature", {
     Level = T.RT_3,
     SkinID = 310401
   },
+  [320391] = {
+    EffectCreatureId = 320391,
+    IsAttach = true,
+    Level = T.RT_2,
+    SkinID = 320301
+  },
+  [320392] = {
+    EffectCreatureId = 320392,
+    IsAttach = true,
+    Level = T.RT_1,
+    SkinID = 320301
+  },
+  [320393] = {
+    EffectCreatureId = 320393,
+    IsAttach = true,
+    Level = T.RT_1,
+    SkinID = 320301
+  },
   [410397] = {
     EffectCreatureId = 410397,
     IsAttach = true,
@@ -99,5 +117,17 @@ return ReadOnly("LevelUpEffectCreature", {
     IsAttach = true,
     Level = T.RT_1,
     SkinID = 410301
+  },
+  [540298] = {
+    EffectCreatureId = 540298,
+    IsAttach = true,
+    Level = T.RT_2,
+    SkinID = 540201
+  },
+  [540299] = {
+    EffectCreatureId = 540299,
+    IsAttach = true,
+    Level = T.RT_1,
+    SkinID = 540201
   }
 })

@@ -399,6 +399,22 @@ return ReadOnly("WikiMain", {
     MainType = 2,
     SubType = 201
   },
+  [201038] = {
+    AssociatedEntry1 = 201015,
+    EntryId = 201038,
+    EntryTitle = "EntryTitle_201038",
+    MainType = 2,
+    SubType = 201
+  },
+  [201039] = {
+    AssociatedEntry1 = 101004,
+    AssociatedEntry2 = 409011,
+    AssociatedEntry3 = 409008,
+    EntryId = 201039,
+    EntryTitle = "EntryTitle_201039",
+    MainType = 2,
+    SubType = 201
+  },
   [203001] = {
     AssociatedEntry1 = 407005,
     EntryId = 203001,
@@ -957,6 +973,15 @@ return ReadOnly("WikiMain", {
     AssociatedEntry1 = 403010,
     EntryId = 403014,
     EntryTitle = "EntryTitle_403014",
+    MainType = 4,
+    SubType = 403
+  },
+  [403015] = {
+    AssociatedEntry1 = 201038,
+    AssociatedEntry2 = 201039,
+    AssociatedEntry3 = 101007,
+    EntryId = 403015,
+    EntryTitle = "EntryTitle_403015",
     MainType = 4,
     SubType = 403
   },
@@ -1647,6 +1672,15 @@ return ReadOnly("WikiMain", {
     AssociatedEntry4 = 409003,
     EntryId = 409010,
     EntryTitle = "EntryTitle_409010",
+    MainType = 4,
+    SubType = 409
+  },
+  [409011] = {
+    AssociatedEntry1 = 201015,
+    AssociatedEntry2 = 201039,
+    AssociatedEntry3 = 201038,
+    EntryId = 409011,
+    EntryTitle = "EntryTitle_409011",
     MainType = 4,
     SubType = 409
   }

@@ -91,5 +91,92 @@ return ReadOnly("TempleEventReward", {
     RewardId = 110312,
     StarRequired = 9,
     TempleRewardId = 10800112
+  },
+  [10800201] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800201,
+    StarRequired = 3,
+    TempleRewardId = 10800201
+  },
+  [10800202] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800202,
+    StarRequired = 6,
+    TempleRewardId = 10800202
+  },
+  [10800203] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800203,
+    StarRequired = 9,
+    TempleRewardId = 10800203
+  },
+  [10800204] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800204,
+    StarRequired = 12,
+    TempleRewardId = 10800204
+  },
+  [10800205] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800205,
+    StarRequired = 15,
+    TempleRewardId = 10800205
+  },
+  [10800206] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800206,
+    StarRequired = 18,
+    TempleRewardId = 10800206
+  },
+  [10800207] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800207,
+    StarRequired = 21,
+    TempleRewardId = 10800207
+  },
+  [10800208] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800208,
+    StarRequired = 24,
+    TempleRewardId = 10800208
+  },
+  [10800209] = {
+    EventId = 108002,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800209,
+    StarRequired = 27,
+    TempleRewardId = 10800209
+  },
+  [10800210] = {
+    EventId = 108002,
+    IsHardMode = true,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800210,
+    StarRequired = 3,
+    TempleRewardId = 10800210
+  },
+  [10800211] = {
+    EventId = 108002,
+    IsHardMode = true,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800211,
+    StarRequired = 6,
+    TempleRewardId = 10800211
+  },
+  [10800212] = {
+    EventId = 108002,
+    IsHardMode = true,
+    LevelDes = "UI_TempleEvent_RewardDes",
+    RewardId = 10800212,
+    StarRequired = 9,
+    TempleRewardId = 10800212
   }
 })

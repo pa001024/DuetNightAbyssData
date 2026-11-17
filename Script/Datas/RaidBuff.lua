@@ -93,6 +93,19 @@ return ReadOnly("RaidBuff", {
       [6] = "$#GlobalPassiveData[30107].Vars.LastTime$"
     }
   },
+  [18] = {
+    RaidBuffDes = "Raid_Buff_18",
+    RaidBuffID = 18,
+    RaidBuffParameter = {
+      [1] = "$#GlobalPassiveData[30108].Vars.BaseValue$",
+      [2] = "$#GlobalPassiveData[30108].Vars.Divider$",
+      [3] = "$#GlobalPassiveData[30108].Vars.Penetration*100$%",
+      [4] = "$#GlobalPassiveData[30108].Vars.MaxRate*100$%",
+      [5] = "$#Buff[3010018].AddAttrs[1].Value*100$%",
+      [6] = "$#GlobalPassiveData[30108].Vars.LastTime$",
+      [7] = "$#Buff[3010018].MaxLayer$"
+    }
+  },
   [1001] = {
     RaidBuffDes = "HardBossEvent_Buff_1",
     RaidBuffID = 1001,

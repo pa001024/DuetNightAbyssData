@@ -356,6 +356,14 @@ GMCommandConfig.commands["常用"].commands = {
 }
 GMCommandConfig.commands["战斗"].commands = {
   {
+    text = "属性调试器",
+    mode = "button",
+    callback = "ExecConsoleCommand",
+    parameters = {
+      "gm AttributeDebugger"
+    }
+  },
+  {
     text = "神",
     mode = "button",
     callback = "ExecConsoleCommand",
@@ -967,6 +975,17 @@ GMCommandConfig.commands.UI.commands = {
     text = "整备预览模式",
     mode = "button",
     callback = "OpenPreviewArmory"
+  },
+  {
+    text = "赛季旅程入口",
+    mode = "button",
+    callback = "OpenDNASeasonQuest",
+    close_gm = true
+  },
+  {
+    text = "赛季难度入口",
+    mode = "button",
+    callback = "OpenDNASeasonTier"
   },
   {
     text = "成就系统",

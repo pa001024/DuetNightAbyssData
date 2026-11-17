@@ -1318,6 +1318,14 @@ return ReadOnly("Cutoff", {
     CutoffStartTime = LocalTimeProxy(1792461600),
     ItemId = 10000522
   },
+  [172] = {
+    CutoffEndTime = LocalTimeProxy(1800219600),
+    CutoffId = 172,
+    CutoffPrice = 35,
+    CutoffShow = 87,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 140616
+  },
   [173] = {
     CutoffEndTime = LocalTimeProxy(1785142800),
     CutoffId = 173,
@@ -3321,5 +3329,497 @@ return ReadOnly("Cutoff", {
     CutoffShow = 76,
     CutoffStartTime = LocalTimeProxy(1792375200),
     ItemId = 120186
+  },
+  [173001] = {
+    CutoffEndTime = LocalTimeProxy(1800219600),
+    CutoffId = 173001,
+    CutoffPrice = 1,
+    CutoffShow = 16,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 140619
+  },
+  [173002] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173002,
+    CutoffPrice = 980,
+    CutoffShow = 76,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120485
+  },
+  [173003] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173003,
+    CutoffPrice = 980,
+    CutoffShow = 76,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120486
+  },
+  [173004] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173004,
+    CutoffPrice = 980,
+    CutoffShow = 76,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120487
+  },
+  [173005] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173005,
+    CutoffPrice = 480,
+    CutoffShow = 70,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120489
+  },
+  [173006] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173006,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120490
+  },
+  [173007] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173007,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120491
+  },
+  [173008] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173008,
+    CutoffPrice = 60,
+    CutoffShow = 20,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120492
+  },
+  [173009] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173009,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120493
+  },
+  [173010] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173010,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120494
+  },
+  [173011] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173011,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120495
+  },
+  [173012] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173012,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120496
+  },
+  [173013] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173013,
+    CutoffPrice = 180,
+    CutoffShow = 60,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120497
+  },
+  [173014] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173014,
+    CutoffPrice = 180,
+    CutoffShow = 60,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120498
+  },
+  [173023] = {
+    CutoffId = 173023,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1210005
+  },
+  [173024] = {
+    CutoffId = 173024,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1210006
+  },
+  [173025] = {
+    CutoffId = 173025,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1210007
+  },
+  [173026] = {
+    CutoffId = 173026,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1210008
+  },
+  [173027] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173027,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120473
+  },
+  [173028] = {
+    CutoffId = 173028,
+    CutoffPrice = 180,
+    CutoffShow = 60,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120249
+  },
+  [173029] = {
+    CutoffId = 173029,
+    CutoffPrice = 680,
+    CutoffShow = 69,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120551
+  },
+  [173030] = {
+    CutoffId = 173030,
+    CutoffPrice = 680,
+    CutoffShow = 69,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120552
+  },
+  [173031] = {
+    CutoffId = 173031,
+    CutoffPrice = 680,
+    CutoffShow = 69,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120553
+  },
+  [173032] = {
+    CutoffId = 173032,
+    CutoffPrice = 980,
+    CutoffShow = 58,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1208014
+  },
+  [173033] = {
+    CutoffId = 173033,
+    CutoffPrice = 980,
+    CutoffShow = 58,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1208015
+  },
+  [173034] = {
+    CutoffId = 173034,
+    CutoffPrice = 980,
+    CutoffShow = 58,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1208016
+  },
+  [173035] = {
+    CutoffId = 173035,
+    CutoffPrice = 680,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1208017
+  },
+  [173036] = {
+    CutoffEndTime = LocalTimeProxy(1704963600),
+    CutoffId = 173036,
+    CutoffPrice = 180,
+    CutoffShow = 37,
+    CutoffStartTime = LocalTimeProxy(1701309600),
+    ItemId = 120477
+  },
+  [173037] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173037,
+    CutoffPrice = 180,
+    CutoffShow = 37,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120478
+  },
+  [173038] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173038,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1211034
+  },
+  [173039] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173039,
+    CutoffPrice = 480,
+    CutoffShow = 70,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 1211035
+  },
+  [173040] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173040,
+    CutoffPrice = 60,
+    CutoffShow = 12,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120481
+  },
+  [173041] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173041,
+    CutoffPrice = 60,
+    CutoffShow = 20,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120257
+  },
+  [173042] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173042,
+    CutoffPrice = 780,
+    CutoffShow = 60,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120193
+  },
+  [173043] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173043,
+    CutoffPrice = 980,
+    CutoffShow = 76,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120194
+  },
+  [173044] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173044,
+    CutoffPrice = 980,
+    CutoffShow = 76,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120555
+  },
+  [173045] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173045,
+    CutoffPrice = 980,
+    CutoffShow = 76,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120556
+  },
+  [173046] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173046,
+    CutoffPrice = 980,
+    CutoffShow = 76,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120557
+  },
+  [173047] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173047,
+    CutoffPrice = 480,
+    CutoffShow = 70,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120558
+  },
+  [173048] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173048,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120559
+  },
+  [173049] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173049,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120560
+  },
+  [173050] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173050,
+    CutoffPrice = 60,
+    CutoffShow = 20,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120561
+  },
+  [173051] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173051,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120562
+  },
+  [173052] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173052,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120563
+  },
+  [173053] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173053,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120564
+  },
+  [173054] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173054,
+    CutoffPrice = 120,
+    CutoffShow = 40,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120565
+  },
+  [173055] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173055,
+    CutoffPrice = 180,
+    CutoffShow = 60,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120566
+  },
+  [173056] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173056,
+    CutoffPrice = 180,
+    CutoffShow = 60,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120567
+  },
+  [173057] = {
+    CutoffId = 173057,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120586
+  },
+  [173058] = {
+    CutoffId = 173058,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120587
+  },
+  [173059] = {
+    CutoffId = 173059,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120588
+  },
+  [173060] = {
+    CutoffId = 173060,
+    CutoffPrice = 120,
+    CutoffShow = 25,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120589
+  },
+  [173061] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173061,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120593
+  },
+  [173062] = {
+    CutoffId = 173062,
+    CutoffPrice = 180,
+    CutoffShow = 60,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120597
+  },
+  [173063] = {
+    CutoffId = 173063,
+    CutoffPrice = 680,
+    CutoffShow = 69,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120600
+  },
+  [173064] = {
+    CutoffId = 173064,
+    CutoffPrice = 680,
+    CutoffShow = 69,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120601
+  },
+  [173065] = {
+    CutoffId = 173065,
+    CutoffPrice = 680,
+    CutoffShow = 69,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120602
+  },
+  [173066] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173066,
+    CutoffPrice = 180,
+    CutoffShow = 37,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120500
+  },
+  [173067] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173067,
+    CutoffPrice = 180,
+    CutoffShow = 37,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120603
+  },
+  [173068] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173068,
+    CutoffPrice = 180,
+    CutoffShow = 37,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120604
+  },
+  [173069] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173069,
+    CutoffPrice = 300,
+    CutoffShow = 44,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120607
+  },
+  [173070] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173070,
+    CutoffPrice = 480,
+    CutoffShow = 70,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120608
+  },
+  [173071] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173071,
+    CutoffPrice = 60,
+    CutoffShow = 12,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120613
+  },
+  [173072] = {
+    CutoffEndTime = LocalTimeProxy(1799658000),
+    CutoffId = 173072,
+    CutoffPrice = 60,
+    CutoffShow = 20,
+    CutoffStartTime = LocalTimeProxy(1796004000),
+    ItemId = 120615
   }
 })

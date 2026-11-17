@@ -94,8 +94,12 @@ T.RT_53 = {
   SkillEffectId2 = 600001402,
   SkillEffectId3 = 600001403
 }
-T.RT_54 = {SkillEffectId1 = 600001501, SkillEffectId2 = 600001502}
-T.RT_55 = {SkillEffectId = 600001601}
+T.RT_54 = {
+  SkillEffectId1 = 600001501,
+  SkillEffectId2 = 600001502,
+  Time = 10
+}
+T.RT_55 = {SkillEffectId = 600001601, Time = 10}
 T.RT_56 = {
   SkillEffectId = 600000201,
   Time = 5,
@@ -882,6 +886,122 @@ return ReadOnly("PassiveEffect", {
       CompareBase = 2
     }
   },
+  [9001] = {
+    ID = 9001,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C01_HelixLeapPlungeBoost",
+    UniquePassive = 1,
+    Vars = {
+      AttrTag = "HelixLeapPlungeBoost",
+      FallAttackRateAdd = 5
+    }
+  },
+  [9002] = {
+    ID = 9002,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C02_CombatCritCombo",
+    UniquePassive = 1,
+    Vars = {
+      ComboThreshold = 120,
+      CritRateAdd = 1,
+      DoubleProb = 0.32,
+      DoubleRate = 2,
+      HpThreshold = 0.8
+    }
+  },
+  [9003] = {
+    ID = 9003,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C03_SpConsumeAmmoDrop",
+    UniquePassive = 1,
+    Vars = {
+      DropId = 1003,
+      DropOffsetX = 400,
+      SpCostPerDrop = 50
+    }
+  },
+  [9004] = {
+    ID = 9004,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C04_SelfBuff",
+    UniquePassive = 1,
+    Vars = {BuffId = 9004}
+  },
+  [9005] = {
+    ID = 9005,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C04_SelfBuff",
+    UniquePassive = 1,
+    Vars = {BuffId = 9005}
+  },
+  [9006] = {
+    ID = 9006,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C04_SelfBuff",
+    UniquePassive = 1,
+    Vars = {BuffId = 9006}
+  },
+  [9007] = {
+    ID = 9007,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C05_WaterSummonIgnoreDef",
+    UniquePassive = 1,
+    Vars = {IgnoreDefRate = 0.175}
+  },
+  [9008] = {
+    ID = 9008,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C06_FireSkillWeakness",
+    UniquePassive = 1,
+    Vars = {
+      WeakBuffId = 9008,
+      WeakProb = 0.25,
+      WeakRate = 0.54,
+      WeakTime = 8
+    }
+  },
+  [9009] = {
+    ID = 9009,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C07_WindWeaponOverload",
+    UniquePassive = 1,
+    Vars = {BaseSubtract = 1, BonusCoefficient = 0.111}
+  },
+  [9010] = {
+    ID = 9010,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C08_ThunderSkillRepeat",
+    UniquePassive = 1,
+    Vars = {
+      MaxRepeat = 1,
+      RepeatProb = 0.333,
+      RepeatTime = 0
+    }
+  },
+  [9011] = {
+    ID = 9011,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C09_LightDisorderSkillUp",
+    UniquePassive = 1,
+    Vars = {
+      MaxTrigger = 0,
+      SkillUpBuffId = 9011,
+      SkillUpTime = 10
+    }
+  },
+  [9012] = {
+    ID = 9012,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C10_DarkWeaponBonusDamage",
+    UniquePassive = 1,
+    Vars = {BonusProb = 0.25, BonusTime = 12}
+  },
+  [9013] = {
+    ID = 9013,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C13_DodgeMoveSpeed",
+    UniquePassive = 1,
+    Vars = {BuffId = 9013, Time = 5}
+  },
+  [9014] = {
+    ID = 9014,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C14_HealGrantPenetration",
+    UniquePassive = 1,
+    Vars = {BuffId = 9014, Time = 8}
+  },
+  [9015] = {
+    ID = 9015,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C15_UltimateMoraleToTeam",
+    UniquePassive = 1,
+    Vars = {BuffId = 9015, Time = -1}
+  },
   [10001] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Nvzhu.BP_Nvzhu",
     ID = 10001
@@ -1072,6 +1192,19 @@ return ReadOnly("PassiveEffect", {
     ID = 10604,
     Vars = T.RT_6
   },
+  [10699] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/MeleePassive/BP_Katana_10699.BP_Katana_10699",
+    ID = 10699,
+    Vars = {
+      AddBuffLayer = 1,
+      AddWeaponSP01 = 1,
+      AddWeaponSP02 = 1,
+      AddWeaponSP03 = 1,
+      EnhanceAttrRateATK = 0.5,
+      EnhanceAttrRateCRD = 0.25,
+      EnhanceAttrRateCRI = 0.25
+    }
+  },
   [18011] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Event/BP_Event_Feina.BP_Event_Feina",
     ID = 18011
@@ -1090,6 +1223,11 @@ return ReadOnly("PassiveEffect", {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Pistol_20104.BP_Pistol_20104",
     ID = 20104,
     Vars = T.RT_10
+  },
+  [20105] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Pistol_20105.BP_Pistol_20105",
+    ID = 20105,
+    Vars = {SkillEffectID = 2010517}
   },
   [20203] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Crossbow_20203.BP_Crossbow_20203",
@@ -1133,7 +1271,7 @@ return ReadOnly("PassiveEffect", {
   [20302] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Cannon_20302.BP_Cannon_20302",
     ID = 20302,
-    Vars = T.RT_10
+    Vars = {AnjinRate = 0.0584488560441114, LastTime = "#1"}
   },
   [20304] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Cannon_20304.BP_Cannon_20304",
@@ -1147,6 +1285,11 @@ return ReadOnly("PassiveEffect", {
   [20306] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Cannon_20306.BP_Cannon_20306",
     ID = 20306
+  },
+  [20307] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Cannon_20307.BP_Cannon_20307",
+    ID = 20307,
+    Vars = {LastTime = 6, TriggerProb = 0.5}
   },
   [20403] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Weapon/RangedPassive/BP_Shotgun_20403.BP_Shotgun_20403",
@@ -1587,6 +1730,7 @@ return ReadOnly("PassiveEffect", {
       AddSpPer = 1,
       Grade6DamagePer = 0.2,
       Skill02AttackBulletNum = 10,
+      Skill02AttackBulletNum_Seanson0101 = 3,
       Skill02BuffLastTime = 24,
       Skill02BulletNumPer = 0.5,
       Skill02Gradient = 30,
@@ -1601,6 +1745,11 @@ return ReadOnly("PassiveEffect", {
   [150403] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Suyi_ModPassive.BP_Suyi_ModPassive",
     ID = 150403
+  },
+  [150411] = {
+    ID = 150411,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C04_SelfBuff",
+    Vars = {BuffId = 150431}
   },
   [150501] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_SpBaonu_Passive.BP_SpBaonu_Passive",
@@ -1637,6 +1786,10 @@ return ReadOnly("PassiveEffect", {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Feina_Extra.BP_Feina_Extra",
     ID = 180103,
     Vars = {BuffLastTime = 12}
+  },
+  [180121] = {
+    ID = 180121,
+    LuaPath = "BluePrints.Combat.LuaPassive.FeinaSkill2Season01"
   },
   [180191] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Common_PhantomPassive.BP_Common_PhantomPassive",
@@ -1748,6 +1901,7 @@ return ReadOnly("PassiveEffect", {
     ID = 240101,
     VarSkillLevelSource = {Skill02Time = 240102, SkillIntensityRate = 240102},
     Vars = {
+      S0EquipRate = 0.0336,
       Skill01MaxTarget = 5,
       Skill02Time = 12,
       SkillIntensityRate = "#1"
@@ -1843,6 +1997,16 @@ return ReadOnly("PassiveEffect", {
       BaseValue = 0.2,
       MaxRate = 2
     }
+  },
+  [310211] = {
+    ID = 310211,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C04_SelfBuff",
+    Vars = {BuffId = 310221}
+  },
+  [310212] = {
+    ID = 310212,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C04_SelfBuff",
+    Vars = {BuffId = 310223}
   },
   [310301] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Yeer_Passive.BP_Yeer_Passive",
@@ -1952,7 +2116,33 @@ return ReadOnly("PassiveEffect", {
   },
   [320301] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Kajia_Passive.BP_Kajia_Passive",
-    ID = 320301
+    ID = 320301,
+    VarSkillLevelSource = {SecSpAddDamageRate = 320302},
+    Vars = {
+      AddSecondSp = 30,
+      DebuffCd = 2,
+      DebuffLastTime = -1,
+      Grade1AtkAddSecSp = 2,
+      Grade1InitAddSecSp = 300,
+      Grade2DmgRate = 0.06,
+      Grade6CheckSecSp = 300,
+      MaxGrade2DmgRate = 0.3,
+      SecSpAddDamageRate = "#1"
+    }
+  },
+  [320302] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Kajia_Passive2.BP_Kajia_Passive2",
+    ID = 320302,
+    Vars = {ExtraPassiveRate = 1}
+  },
+  [320303] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Kajia_Passive_Debuff.BP_Kajia_Passive_Debuff",
+    ID = 320303
+  },
+  [320311] = {
+    BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Kajia_Passive_Season01.BP_Kajia_Passive_Season01",
+    ID = 320311,
+    Vars = {CheckSecSp = 300, RemoveLayers = 1}
   },
   [330101] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Maer_Passive.BP_Maer_Passive",
@@ -2081,6 +2271,10 @@ return ReadOnly("PassiveEffect", {
     ID = 420105,
     LuaPath = "BluePrints.Combat.LuaPassive.YumingUltra",
     Vars = T.RT_6
+  },
+  [420111] = {
+    ID = 420111,
+    LuaPath = "BluePrints.Combat.LuaPassive.YumingSkill1Season01"
   },
   [420191] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Player/BP_Common_PhantomPassive.BP_Common_PhantomPassive",
@@ -2474,6 +2668,11 @@ return ReadOnly("PassiveEffect", {
     ID = 1961001,
     UniquePassive = 1,
     Vars = {BuffRate = "#1", BuffRateExtra = "#2"}
+  },
+  [2030201] = {
+    ID = 2030201,
+    LuaPath = "BluePrints.Combat.LuaPassive.S1_C04_SelfBuff",
+    Vars = {BuffId = 2030201}
   },
   [4010101] = {
     BPPath = "/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Monster/BP_Common_Addbuff.BP_Common_Addbuff",

@@ -221,6 +221,18 @@ return ReadOnly("CharacterData", {
     CvJPName = "CVName3024",
     CvKRName = "CVName4024"
   },
+  [3203] = {
+    CharBirth = "UI_CHAR_BIRTH_3203",
+    CharBirthday = "46364",
+    CharForce = "UI_CHAR_FORCE_3203",
+    CharId = 3203,
+    CharName = "UI_CHAR_NAME_3203",
+    CharSex = true,
+    CvCNName = "CVName1029",
+    CvENName = "CVName2029",
+    CvJPName = "CVName3029",
+    CvKRName = "CVName4029"
+  },
   [3301] = {
     CharBirth = "UI_CHAR_BIRTH_3301",
     CharBirthday = "45555",

@@ -40,25 +40,61 @@ function M:OnListItemObjectSet(Content)
   self:PlayAnimation(self.In)
 end
 
+function M:IsEmptyMissionContent()
+  return not self.Content or self.Content.IsEmpty == true
+end
+
 function M:OnBtnRewardClicked()
+  if self:IsEmptyMissionContent() then
+    return
+  end
   AudioManager(self):PlayUISound(self, "event:/ui/armory/click_crystal_btn_content", nil, nil)
   self.Content.Parent:GetMissionReward(self.Content.Type, self.Content.ID)
 end
 
 function M:OnBtnGotoClicked()
-  AudioManager(self):PlayUISound(self, "event:/ui/common/click_level_03", nil, nil)
+  if self:IsEmptyMissionContent() then
+    return
+  end
   local TaskInfo = DataMgr.BattlePassTask[self.Content.ID]
+  if not TaskInfo or not TaskInfo.JumpUIId then
+    return
+  end
+  AudioManager(self):PlayUISound(self, "event:/ui/common/click_level_03", nil, nil)
   self.Content.Parent:JumptoOtherUI(TaskInfo.JumpUIId)
 end
 
 function M:Refresh()
-  if self.Content.IsEmpty then
-    self.WidgetSwitcher_State:SetActiveWidgetIndex(1)
-    return
-  else
-    self.WidgetSwitcher_State:SetActiveWidgetIndex(0)
+  local TaskInfo
+  if not self:IsEmptyMissionContent() then
+    TaskInfo = DataMgr.BattlePassTask[self.Content.ID]
   end
-  local TaskInfo = DataMgr.BattlePassTask[self.Content.ID]
+  if not TaskInfo then
+    self.bIsFocusable = false
+    if self.SetNavigationRuleBase then
+      self:SetNavigationRuleBase(EUINavigation.Up, EUINavigationRule.Stop)
+      self:SetNavigationRuleBase(EUINavigation.Down, EUINavigationRule.Stop)
+      self:SetNavigationRuleBase(EUINavigation.Left, EUINavigationRule.Stop)
+      self:SetNavigationRuleBase(EUINavigation.Right, EUINavigationRule.Stop)
+      self.MissionNavLocked = true
+    end
+    self.WidgetSwitcher_State:SetActiveWidgetIndex(1)
+    if IsValid(self.WB_Item) then
+      self.WB_Item:ClearChildren()
+    end
+    self.WidgetSwitcher_Btn:SetActiveWidgetIndex(2)
+    self:StopHover(true)
+    return
+  end
+  self.bIsFocusable = true
+  if self.MissionNavLocked and self.SetNavigationRuleBase then
+    self:SetNavigationRuleBase(EUINavigation.Up, EUINavigationRule.Escape)
+    self:SetNavigationRuleBase(EUINavigation.Down, EUINavigationRule.Escape)
+    self:SetNavigationRuleBase(EUINavigation.Left, EUINavigationRule.Escape)
+    self:SetNavigationRuleBase(EUINavigation.Right, EUINavigationRule.Escape)
+    self.MissionNavLocked = false
+  end
+  self.WidgetSwitcher_State:SetActiveWidgetIndex(0)
   self.Text_Mission:SetText(GText(TaskInfo.BattlePassTaskDes))
   self.Num_Now:SetText(self.Content.Progress)
   self.Num_Total:SetText(self.Content.Target)
@@ -69,7 +105,7 @@ function M:Refresh()
     self.Panel_Time:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
   self.WB_Item:ClearChildren()
-  for _, RewardId in pairs(TaskInfo.QuestReward) do
+  for _, RewardId in pairs(TaskInfo.QuestReward or {}) do
     local RewardInfo = DataMgr.Reward[RewardId]
     if RewardInfo then
       local Ids = RewardInfo.Id or {}
@@ -111,6 +147,9 @@ function M:Refresh()
 end
 
 function M:ClickMissionList()
+  if self:IsEmptyMissionContent() then
+    return
+  end
   local Index = self.WidgetSwitcher_Btn:GetActiveWidgetIndex()
   if 0 == Index then
     self:OnBtnRewardClicked()
@@ -164,13 +203,19 @@ function M:InitWidgetInfoInGamePad()
 end
 
 function M:OnKeyDown(MyGeometry, InKeyEvent)
+  if self:IsEmptyMissionContent() then
+    return UE4.UWidgetBlueprintLibrary.UnHandled()
+  end
   local InKey = UE4.UKismetInputLibrary.GetKey(InKeyEvent)
   local InKeyName = UE4.UFormulaFunctionLibrary.Key_GetFName(InKey)
   local IsEventHandled = false
   if UE4.UKismetInputLibrary.Key_IsGamepadKey(InKey) then
     if "Gamepad_LeftThumbstick" == InKeyName then
-      IsEventHandled = true
-      self.Content.Parent:TryEnterSelectMode(self)
+      local Reward = IsValid(self.WB_Item) and self.WB_Item:GetChildAt(0) or nil
+      if IsValid(Reward) then
+        IsEventHandled = true
+        self.Content.Parent:TryEnterSelectMode(self)
+      end
     elseif "Gamepad_FaceButton_Right" == InKeyName then
       IsEventHandled = true
       self.Content.Parent:TryLeaveSelectMode(self)
@@ -184,8 +229,14 @@ function M:OnKeyDown(MyGeometry, InKeyEvent)
 end
 
 function M:EnterSelectMode()
+  if self:IsEmptyMissionContent() then
+    return
+  end
+  local Reward = IsValid(self.WB_Item) and self.WB_Item:GetChildAt(0) or nil
+  if not IsValid(Reward) then
+    return
+  end
   self:UpdateUIStyle(false)
-  local Reward = self.WB_Item:GetChildAt(0)
   Reward:SetFocus()
 end
 
@@ -195,10 +246,21 @@ function M:LeaveSelectMode()
 end
 
 function M:BP_GetDesiredFocusTarget()
+  if self:IsEmptyMissionContent() then
+    local Parent = self.Content and self.Content.Parent
+    if IsValid(Parent) and Parent.CurFocusedMissionList == self then
+      self:StopHover()
+      Parent.CurFocusedMissionList = nil
+    end
+    return nil
+  end
   self.Content.Parent:TryChangeCurFocusedMissionList(self)
   self:BeginHover()
   if self.Content.Parent.InSelectMode then
     local Reward = self.WB_Item:GetChildAt(0)
+    if not IsValid(Reward) then
+      return self
+    end
     self:UpdateUIStyle(false)
     return Reward
   else

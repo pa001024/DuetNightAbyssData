@@ -165,8 +165,9 @@ function CommonTalkTask:Finish(TalkNodeFinishType, OptionIndex)
       self.UI:PostExitTalkTask(self, self.TalkTaskData)
       self:SetViewTargetToPlayer(function()
         self:TravelPlayer(self.TalkTaskData.EndTargetPoint, function()
-          if self.TalkTaskData.CameraLookAtTartgetPoint then
-            UE4.UAsyncCameraLookToTargetAction.CameraLookToNewTargetPoint(self.TalkContext, self.TalkTaskData.CameraLookAtTartgetPoint, 0, nil, false)
+          local CameraLookAtPoint = self.TalkTaskData.CameraLookAtTartgetPoint
+          if CameraLookAtPoint and "" ~= CameraLookAtPoint then
+            UE4.UAsyncCameraLookToTargetAction.CameraLookToNewTargetPoint(self.TalkContext, CameraLookAtPoint, 0, nil, false)
           end
           self:FadeOutBlack(self.TalkTaskData.BasicTalkType ~= "Cinematic" and self.TalkTaskData.BlendOutType == "FadeOut", self.TalkTaskData.BlendOutTime, function()
             self:End(self.FinishType, self.FinishOptionIndex)
@@ -187,7 +188,15 @@ function CommonTalkTask:End(TalkNodeFinishType, OptionIndex)
   if self.TalkTaskData.bLockHighestLOD then
     UE4.URuntimeCommonFunctionLibrary.SetConsoleVariableFloatValue("r.StaticMeshLODDistanceScale", self.NativeStaticMeshLODDistanceScale)
     UE4.URuntimeCommonFunctionLibrary.SetConsoleVariableFloatValue("r.HLodMinDrawDistanceScale", self.NativeHLodMinDrawDistanceScale)
-    UE4.URuntimeCommonFunctionLibrary.SetConsoleVariableFloatValue("r.HLOD.DistanceOverride", self.NativeHLODDistanceOverride)
+    local SubSystem
+    if not EMLuaConst.bOverrideHLODDistance then
+      SubSystem = UE4.USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UPerformanceSubSystem:StaticClass())
+    end
+    if SubSystem then
+      SubSystem:ReapplyHLODDistanceOverride()
+    else
+      UE4.URuntimeCommonFunctionLibrary.SetConsoleVariableFloatValue("r.HLOD.DistanceOverride", self.NativeHLODDistanceOverride)
+    end
   end
   local TalkSubsystem = UE4.USubsystemBlueprintLibrary.GetWorldSubsystem(self.TalkContext, UE4.UTalkSubsystem)
   if IsValid(TalkSubsystem) then
@@ -1101,7 +1110,7 @@ end
 
 function CommonTalkTask:CreateSoundEffectComponent()
   if self.TalkTaskData.bDisableGameInput then
-    self.SoundEffectComponent = FSoundEffectComponent:New()
+    self.SoundEffectComponent = FSoundEffectComponent:New(self.UnitKey)
   end
 end
 

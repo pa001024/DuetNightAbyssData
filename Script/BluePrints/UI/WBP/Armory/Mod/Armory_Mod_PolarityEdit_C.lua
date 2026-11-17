@@ -105,6 +105,7 @@ function M:SetUpFirstInit()
 end
 
 function M:CheckIsAnySlotDirty()
+  self:SetCostNum()
   local bDirty = 0 ~= ModModel.PolarityEditModeData:GetDirtyCount()
   DebugPrint(LXYTag, "Mod_PolarityEdit:CheckIsAnySlotDirty", bDirty)
   if bDirty then
@@ -118,7 +119,6 @@ function M:CheckIsAnySlotDirty()
     self.Button_Purchase:ForbidBtn(true)
     self.Btn_Reset:ForbidBtn(true)
   end
-  self:SetCostNum()
 end
 
 function M:SetCostNum()
@@ -169,15 +169,12 @@ function M:SetUpWhenSelectSlot(SelectedStuff)
     Widget:InitSelectedState()
   end
   self.Text_Num:SetText(SlotUIData:GetSlotIdStr())
-  local SlotPolarity = SlotUIData:GetPolarity()
+  local SlotPolarity = SlotUIData:GetEditUIPolarity()
   local SelectedIndex = 0
-  if SlotPolarity ~= CommonConst.NonePolarity then
-    local Displayed = self.List_Polarity:GetDisplayedEntryWidgets()
-    for i = 1, Displayed:Num() do
-      if Displayed:GetRef(i).Content.Polarity == SlotPolarity then
-        SelectedIndex = i - 1
-        break
-      end
+  for i, Conf in ipairs(ModModel:GetSortedSlotPolarityConfs()) do
+    if Conf.Id == SlotPolarity then
+      SelectedIndex = i - 1
+      break
     end
   end
   self.List_Polarity:SetSelectedIndex(SelectedIndex)
@@ -262,7 +259,7 @@ end
 
 function M:SetUpPolarityList()
   local SortedConfs = ModModel:GetSortedSlotPolarityConfs()
-  for _, Conf in pairs(SortedConfs) do
+  for _, Conf in ipairs(SortedConfs) do
     local Obj = NewObject(UIUtils.GetCommonItemContentClass())
     Obj.Polarity = Conf.Id
     Obj.bSelected = false

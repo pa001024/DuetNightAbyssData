@@ -37,6 +37,8 @@ return ReadOnly("ShopMainTab2ShopType", {
   [10013] = "IronModeShop",
   [10014] = "MonsterDuelShop",
   [10015] = "AccessoryDropShop2",
+  [10016] = "DNASeasonQuestShop",
+  [10017] = "DNASeasonActivityShop",
   [90001] = "GiftShop",
   [90003] = "GiftShop",
   [90004] = "GiftShop",

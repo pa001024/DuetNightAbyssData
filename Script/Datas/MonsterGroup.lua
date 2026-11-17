@@ -18,42 +18,41 @@ T.RT_16 = {UnitId = 6015001, UnitProb = 0.2}
 T.RT_17 = {UnitId = 6014001, UnitProb = 1}
 T.RT_18 = {UnitId = 6002601, UnitProb = 1}
 T.RT_19 = {UnitId = 6012601, UnitProb = 1}
-T.RT_20 = {UnitId = 6003601, UnitProb = 1}
+T.RT_20 = {UnitId = 6013601, UnitProb = 1}
 T.RT_21 = {UnitId = 6014601, UnitProb = 1}
 T.RT_22 = {UnitId = 6011601, UnitProb = 1}
-T.RT_23 = {UnitId = 6013601, UnitProb = 1}
-T.RT_24 = {UnitId = 7012001, UnitProb = 1}
-T.RT_25 = {UnitId = 7009001, UnitProb = 1}
-T.RT_26 = {UnitId = 7015001, UnitProb = 1}
-T.RT_27 = {UnitId = 7004001, UnitProb = 0.5}
-T.RT_28 = {UnitId = 7014001, UnitProb = 0.3}
-T.RT_29 = {UnitId = 7011001, UnitProb = 1}
-T.RT_30 = {UnitId = 7013001, UnitProb = 1}
-T.RT_31 = {UnitId = 7015001, UnitProb = 0.2}
-T.RT_32 = {UnitId = 7010001, UnitProb = 1}
-T.RT_33 = {UnitId = 7012601, UnitProb = 1}
-T.RT_34 = {UnitId = 7002601, UnitProb = 1}
-T.RT_35 = {UnitId = 7012601, UnitProb = 0.5}
-T.RT_36 = {UnitId = 7004601, UnitProb = 0.5}
-T.RT_37 = {
-  [1] = T.RT_33,
-  [2] = T.RT_34,
-  [3] = T.RT_34,
-  [4] = T.RT_35,
-  [5] = T.RT_36
+T.RT_23 = {UnitId = 7012001, UnitProb = 1}
+T.RT_24 = {UnitId = 7009001, UnitProb = 1}
+T.RT_25 = {UnitId = 7015001, UnitProb = 1}
+T.RT_26 = {UnitId = 7004001, UnitProb = 0.5}
+T.RT_27 = {UnitId = 7014001, UnitProb = 0.3}
+T.RT_28 = {UnitId = 7011001, UnitProb = 1}
+T.RT_29 = {UnitId = 7013001, UnitProb = 1}
+T.RT_30 = {UnitId = 7015001, UnitProb = 0.2}
+T.RT_31 = {UnitId = 7010001, UnitProb = 1}
+T.RT_32 = {UnitId = 7012601, UnitProb = 1}
+T.RT_33 = {UnitId = 7002601, UnitProb = 1}
+T.RT_34 = {UnitId = 7012601, UnitProb = 0.5}
+T.RT_35 = {UnitId = 7004601, UnitProb = 0.5}
+T.RT_36 = {
+  [1] = T.RT_32,
+  [2] = T.RT_33,
+  [3] = T.RT_33,
+  [4] = T.RT_34,
+  [5] = T.RT_35
 }
-T.RT_38 = {UnitId = 8002001, UnitProb = 1}
-T.RT_39 = {UnitId = 8001001, UnitProb = 1}
-T.RT_40 = {UnitId = 8003001, UnitProb = 1}
-T.RT_41 = {UnitId = 8002601, UnitProb = 1}
-T.RT_42 = {UnitId = 8001601, UnitProb = 1}
-T.RT_43 = {UnitId = 8003601, UnitProb = 1}
-T.RT_44 = {UnitId = 9001001, UnitProb = 1}
-T.RT_45 = {UnitId = 9002001, UnitProb = 1}
-T.RT_46 = {UnitId = 9007001, UnitProb = 1}
-T.RT_47 = {UnitId = 9001601, UnitProb = 1}
-T.RT_48 = {UnitId = 9002601, UnitProb = 1}
-T.RT_49 = {UnitId = 9007601, UnitProb = 1}
+T.RT_37 = {UnitId = 8002001, UnitProb = 1}
+T.RT_38 = {UnitId = 8001001, UnitProb = 1}
+T.RT_39 = {UnitId = 8003001, UnitProb = 1}
+T.RT_40 = {UnitId = 8002601, UnitProb = 1}
+T.RT_41 = {UnitId = 8001601, UnitProb = 1}
+T.RT_42 = {UnitId = 8003601, UnitProb = 1}
+T.RT_43 = {UnitId = 9001001, UnitProb = 1}
+T.RT_44 = {UnitId = 9002001, UnitProb = 1}
+T.RT_45 = {UnitId = 9007001, UnitProb = 1}
+T.RT_46 = {UnitId = 9001601, UnitProb = 1}
+T.RT_47 = {UnitId = 9002601, UnitProb = 1}
+T.RT_48 = {UnitId = 9007601, UnitProb = 1}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -232,7 +231,7 @@ return ReadOnly("MonsterGroup", {
       [2] = T.RT_22,
       [3] = T.RT_18,
       [4] = T.RT_19,
-      [5] = T.RT_23,
+      [5] = T.RT_20,
       [6] = T.RT_20
     }
   },
@@ -242,8 +241,8 @@ return ReadOnly("MonsterGroup", {
       [1] = T.RT_21,
       [2] = T.RT_22,
       [3] = T.RT_19,
-      [4] = T.RT_23,
-      [5] = T.RT_23,
+      [4] = T.RT_20,
+      [5] = T.RT_20,
       [6] = T.RT_20
     }
   },
@@ -252,7 +251,7 @@ return ReadOnly("MonsterGroup", {
     MemberSpawnProb = {
       [1] = T.RT_1,
       [2] = T.RT_1,
-      [3] = T.RT_24,
+      [3] = T.RT_23,
       [4] = T.RT_1,
       [5] = T.RT_2
     }
@@ -260,20 +259,20 @@ return ReadOnly("MonsterGroup", {
   [7011] = {
     GroupId = 7011,
     MemberSpawnProb = {
-      [1] = T.RT_25,
-      [2] = T.RT_26,
+      [1] = T.RT_24,
+      [2] = T.RT_25,
       [3] = T.RT_1,
       [4] = {UnitId = 7012001, UnitProb = 0.5},
-      [5] = T.RT_27
+      [5] = T.RT_26
     }
   },
   [7012] = {
     GroupId = 7012,
     MemberSpawnProb = {
       [1] = T.RT_1,
-      [2] = T.RT_24,
+      [2] = T.RT_23,
       [3] = T.RT_2,
-      [4] = T.RT_28,
+      [4] = T.RT_27,
       [5] = {UnitId = 7009001, UnitProb = 0.3}
     }
   },
@@ -282,16 +281,16 @@ return ReadOnly("MonsterGroup", {
     MemberSpawnProb = {
       [1] = T.RT_3,
       [2] = T.RT_4,
-      [3] = T.RT_29,
-      [4] = T.RT_30,
-      [5] = T.RT_28
+      [3] = T.RT_28,
+      [4] = T.RT_29,
+      [5] = T.RT_27
     }
   },
   [7021] = {
     GroupId = 7021,
     MemberSpawnProb = {
       [1] = {UnitId = 7008001, UnitProb = 1},
-      [2] = T.RT_26,
+      [2] = T.RT_25,
       [3] = {UnitId = 7001001, UnitProb = 0.5},
       [4] = {UnitId = 7011001, UnitProb = 0.5},
       [5] = {UnitId = 7003001, UnitProb = 0.5}
@@ -305,71 +304,71 @@ return ReadOnly("MonsterGroup", {
       [3] = T.RT_1,
       [4] = T.RT_4,
       [5] = {UnitId = 7010001, UnitProb = 0.5},
-      [6] = T.RT_31
+      [6] = T.RT_30
     }
   },
   [7023] = {
     GroupId = 7023,
     MemberSpawnProb = {
       [1] = T.RT_3,
-      [2] = T.RT_29,
+      [2] = T.RT_28,
       [3] = T.RT_4,
-      [4] = T.RT_30,
-      [5] = T.RT_31
+      [4] = T.RT_29,
+      [5] = T.RT_30
     }
   },
   [7024] = {
     GroupId = 7024,
     MemberSpawnProb = {
-      [1] = T.RT_32
+      [1] = T.RT_31
     }
   },
   [7040] = {
     GroupId = 7040,
     MemberSpawnProb = {
       [1] = T.RT_1,
-      [2] = T.RT_24,
+      [2] = T.RT_23,
       [3] = T.RT_3,
       [4] = T.RT_4,
-      [5] = T.RT_27
+      [5] = T.RT_26
     }
   },
   [7041] = {
     GroupId = 7041,
     MemberSpawnProb = {
-      [1] = T.RT_24,
-      [2] = T.RT_24,
-      [3] = T.RT_29,
-      [4] = T.RT_30,
+      [1] = T.RT_23,
+      [2] = T.RT_23,
+      [3] = T.RT_28,
+      [4] = T.RT_29,
       [5] = {UnitId = 7014001, UnitProb = 0.5}
     }
   },
   [7042] = {
     GroupId = 7042,
     MemberSpawnProb = {
-      [1] = T.RT_25,
-      [2] = T.RT_24,
-      [3] = T.RT_29,
-      [4] = T.RT_30
+      [1] = T.RT_24,
+      [2] = T.RT_23,
+      [3] = T.RT_28,
+      [4] = T.RT_29
     }
   },
   [7044] = {
     GroupId = 7044,
     MemberSpawnProb = {
-      [1] = T.RT_32,
-      [2] = T.RT_24,
+      [1] = T.RT_31,
+      [2] = T.RT_23,
       [3] = {UnitId = 7014001, UnitProb = 1},
-      [4] = T.RT_29,
-      [5] = T.RT_26
+      [4] = T.RT_28,
+      [5] = T.RT_25
     }
   },
   [7050] = {
     GroupId = 7050,
-    MemberSpawnProb = T.RT_37
+    MemberSpawnProb = T.RT_36
   },
   [7051] = {
     GroupId = 7051,
-    MemberSpawnProb = T.RT_37
+    MemberSpawnProb = T.RT_36
   },
   [7052] = {
     GroupId = 7052,
@@ -377,8 +376,8 @@ return ReadOnly("MonsterGroup", {
       [1] = {UnitId = 7009601, UnitProb = 1},
       [2] = {UnitId = 7003601, UnitProb = 1},
       [3] = {UnitId = 7013601, UnitProb = 1},
-      [4] = T.RT_34,
-      [5] = T.RT_33
+      [4] = T.RT_33,
+      [5] = T.RT_32
     }
   },
   [7053] = {
@@ -404,121 +403,121 @@ return ReadOnly("MonsterGroup", {
   [8010] = {
     GroupId = 8010,
     MemberSpawnProb = {
-      [1] = T.RT_38,
-      [2] = T.RT_38,
-      [3] = T.RT_38,
-      [4] = T.RT_39
+      [1] = T.RT_37,
+      [2] = T.RT_37,
+      [3] = T.RT_37,
+      [4] = T.RT_38
     }
   },
   [8011] = {
     GroupId = 8011,
     MemberSpawnProb = {
-      [1] = T.RT_38,
-      [2] = T.RT_38,
-      [3] = T.RT_38
+      [1] = T.RT_37,
+      [2] = T.RT_37,
+      [3] = T.RT_37
     }
   },
   [8020] = {
     GroupId = 8020,
     MemberSpawnProb = {
-      [1] = T.RT_39,
-      [2] = T.RT_39,
-      [3] = T.RT_38,
-      [4] = T.RT_40
+      [1] = T.RT_38,
+      [2] = T.RT_38,
+      [3] = T.RT_37,
+      [4] = T.RT_39
     }
   },
   [8021] = {
     GroupId = 8021,
     MemberSpawnProb = {
-      [1] = T.RT_39,
-      [2] = T.RT_39,
-      [3] = T.RT_39,
-      [4] = T.RT_39
+      [1] = T.RT_38,
+      [2] = T.RT_38,
+      [3] = T.RT_38,
+      [4] = T.RT_38
     }
   },
   [8022] = {
     GroupId = 8022,
     MemberSpawnProb = {
-      [1] = T.RT_40
+      [1] = T.RT_39
     }
   },
   [8040] = {
     GroupId = 8040,
     MemberSpawnProb = {
-      [1] = T.RT_38,
-      [2] = T.RT_38,
-      [3] = T.RT_39,
-      [4] = T.RT_39,
-      [5] = T.RT_40,
+      [1] = T.RT_37,
+      [2] = T.RT_37,
+      [3] = T.RT_38,
+      [4] = T.RT_38,
+      [5] = T.RT_39,
       [6] = {UnitId = 8003001, UnitProb = 0.5}
     }
   },
   [8050] = {
     GroupId = 8050,
     MemberSpawnProb = {
-      [1] = T.RT_41,
-      [2] = T.RT_41,
-      [3] = T.RT_42,
-      [4] = T.RT_42,
-      [5] = T.RT_43,
-      [6] = T.RT_43
+      [1] = T.RT_40,
+      [2] = T.RT_40,
+      [3] = T.RT_41,
+      [4] = T.RT_41,
+      [5] = T.RT_42,
+      [6] = T.RT_42
     }
   },
   [9010] = {
     GroupId = 9010,
     MemberSpawnProb = {
-      [1] = T.RT_44,
-      [2] = T.RT_44,
-      [3] = T.RT_45,
-      [4] = T.RT_46
+      [1] = T.RT_43,
+      [2] = T.RT_43,
+      [3] = T.RT_44,
+      [4] = T.RT_45
     }
   },
   [9011] = {
     GroupId = 9011,
     MemberSpawnProb = {
-      [1] = T.RT_44,
-      [2] = T.RT_44,
-      [3] = T.RT_44
+      [1] = T.RT_43,
+      [2] = T.RT_43,
+      [3] = T.RT_43
     }
   },
   [9020] = {
     GroupId = 9020,
     MemberSpawnProb = {
-      [1] = T.RT_45,
-      [2] = T.RT_45,
-      [3] = T.RT_44,
-      [4] = T.RT_46
+      [1] = T.RT_44,
+      [2] = T.RT_44,
+      [3] = T.RT_43,
+      [4] = T.RT_45
     }
   },
   [9021] = {
     GroupId = 9021,
     MemberSpawnProb = {
-      [1] = T.RT_45,
-      [2] = T.RT_45,
-      [3] = T.RT_45,
-      [4] = T.RT_46
+      [1] = T.RT_44,
+      [2] = T.RT_44,
+      [3] = T.RT_44,
+      [4] = T.RT_45
     }
   },
   [9040] = {
     GroupId = 9040,
     MemberSpawnProb = {
-      [1] = T.RT_44,
-      [2] = T.RT_44,
-      [3] = T.RT_45,
-      [4] = T.RT_45,
-      [5] = T.RT_46,
+      [1] = T.RT_43,
+      [2] = T.RT_43,
+      [3] = T.RT_44,
+      [4] = T.RT_44,
+      [5] = T.RT_45,
       [6] = {UnitId = 9007001, UnitProb = 0.5}
     }
   },
   [9050] = {
     GroupId = 9050,
     MemberSpawnProb = {
-      [1] = T.RT_47,
-      [2] = T.RT_47,
-      [3] = T.RT_48,
-      [4] = T.RT_48,
-      [5] = T.RT_49,
-      [6] = T.RT_49
+      [1] = T.RT_46,
+      [2] = T.RT_46,
+      [3] = T.RT_47,
+      [4] = T.RT_47,
+      [5] = T.RT_48,
+      [6] = T.RT_48
     }
   },
   [6001012] = {
@@ -549,6 +548,12 @@ return ReadOnly("MonsterGroup", {
     GroupId = 6001701,
     MemberSpawnProb = {
       [1] = {UnitId = 6001701, UnitProb = 1}
+    }
+  },
+  [6001702] = {
+    GroupId = 6001702,
+    MemberSpawnProb = {
+      [1] = {UnitId = 6001702, UnitProb = 1}
     }
   },
   [6002011] = {
@@ -585,6 +590,12 @@ return ReadOnly("MonsterGroup", {
     GroupId = 6002701,
     MemberSpawnProb = {
       [1] = {UnitId = 6002701, UnitProb = 1}
+    }
+  },
+  [6002702] = {
+    GroupId = 6002702,
+    MemberSpawnProb = {
+      [1] = {UnitId = 6002702, UnitProb = 1}
     }
   },
   [6004013] = {
@@ -983,10 +994,22 @@ return ReadOnly("MonsterGroup", {
       [1] = {UnitId = 7018701, UnitProb = 1}
     }
   },
+  [7018702] = {
+    GroupId = 7018702,
+    MemberSpawnProb = {
+      [1] = {UnitId = 7018702, UnitProb = 1}
+    }
+  },
   [7019701] = {
     GroupId = 7019701,
     MemberSpawnProb = {
       [1] = {UnitId = 7019701, UnitProb = 1}
+    }
+  },
+  [7019702] = {
+    GroupId = 7019702,
+    MemberSpawnProb = {
+      [1] = {UnitId = 7019702, UnitProb = 1}
     }
   },
   [8001011] = {
@@ -1139,6 +1162,12 @@ return ReadOnly("MonsterGroup", {
       [1] = {UnitId = 8002704, UnitProb = 1}
     }
   },
+  [8002705] = {
+    GroupId = 8002705,
+    MemberSpawnProb = {
+      [1] = {UnitId = 8002705, UnitProb = 1}
+    }
+  },
   [8003011] = {
     GroupId = 8003011,
     MemberSpawnProb = {
@@ -1223,6 +1252,12 @@ return ReadOnly("MonsterGroup", {
       [1] = {UnitId = 8003704, UnitProb = 1}
     }
   },
+  [8003705] = {
+    GroupId = 8003705,
+    MemberSpawnProb = {
+      [1] = {UnitId = 8003705, UnitProb = 1}
+    }
+  },
   [9001011] = {
     GroupId = 9001011,
     MemberSpawnProb = {
@@ -1301,6 +1336,12 @@ return ReadOnly("MonsterGroup", {
       [1] = {UnitId = 9001702, UnitProb = 1}
     }
   },
+  [9001703] = {
+    GroupId = 9001703,
+    MemberSpawnProb = {
+      [1] = {UnitId = 9001703, UnitProb = 1}
+    }
+  },
   [9002011] = {
     GroupId = 9002011,
     MemberSpawnProb = {
@@ -1371,6 +1412,12 @@ return ReadOnly("MonsterGroup", {
     GroupId = 9002702,
     MemberSpawnProb = {
       [1] = {UnitId = 9002702, UnitProb = 1}
+    }
+  },
+  [9002703] = {
+    GroupId = 9002703,
+    MemberSpawnProb = {
+      [1] = {UnitId = 9002703, UnitProb = 1}
     }
   },
   [9003601] = {

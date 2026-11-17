@@ -64,7 +64,9 @@ end
 
 function M:OnRefreshListEnd()
   self:RefreshNavigationRule()
-  self.MyListView:SetFocus()
+  if self:HasAnyFocus() or not FriendController:IsGamepad() then
+    self.MyListView:SetFocus()
+  end
 end
 
 return M

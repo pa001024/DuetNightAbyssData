@@ -1361,14 +1361,18 @@ function M:OpenLockConditionPopup(ShopItemData)
 end
 
 function M:IsShoppingCartAvailable()
-  if CommonUtils.GetDeviceTypeByPlatformName() ~= "PC" then
+  if not HeroUSDKSubsystem():IsHeroSDKEnable() then
+    return true
+  end
+  local Platform = CommonUtils.GetDeviceTypeByPlatformName()
+  local bIsPC = "PC" == Platform
+  local bIsAndroid = UE.UGameplayStatics.GetPlatformName() == "Android"
+  local bIsCloudGame = UE.UUCloudGameInstanceSubsystem and UE.UUCloudGameInstanceSubsystem.IsCloudGame()
+  if not bIsPC and not bIsAndroid and not bIsCloudGame then
     return false
   end
-  if UE.UUCloudGameInstanceSubsystem and UE.UUCloudGameInstanceSubsystem.IsCloudGame() then
-    return false
-  end
-  local Channel = UE.UUsdkSettings:GetDefaultObject().Channel
-  return Channel == UE.EHeroUSDKChannel.Mainland or Channel == UE.EHeroUSDKChannel.Overseas or Channel == UE.EHeroUSDKChannel.Hero_TapTap
+  local ChannelId = HeroUSDKSubsystem():GetChannelId()
+  return 18 == ChannelId or 237 == ChannelId or 240 == ChannelId or 300 == ChannelId
 end
 
 function M:IsShoppingCartSupported(ShopItemId)

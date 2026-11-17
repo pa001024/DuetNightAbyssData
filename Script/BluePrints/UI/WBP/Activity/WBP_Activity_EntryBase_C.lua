@@ -212,6 +212,7 @@ function M:ActivityItemClick(TabWidget)
   end
   if nil ~= self.NeedJumpToActivityId then
     ActivityId = self.NeedJumpToActivityId
+    self.NeedJumpToActivityId = nil
   end
   if nil == ActivityId then
     DebugPrint("ActivityItemClick error ActivityId is nil!!!")
@@ -397,6 +398,13 @@ function M:RefreshUIStyleAfterPageChange()
   end
 end
 
+function M:OnSeasonMainBackToTab()
+  local Page = self.AllCurrentActivityPage and self.AllCurrentActivityPage[self.CurTabId]
+  if IsValid(Page) and Page.ReturnGamepadFocusToTab then
+    Page:ReturnGamepadFocusToTab()
+  end
+end
+
 function M:OnReturnKeyDown()
   if not self:CheckIsCanCloseSelf() then
     return
@@ -571,6 +579,26 @@ function M:UpdateActivityKeyTips(FocusTypeName, FocusWidgetItem)
             Type = "Img",
             ImgShortPath = "B",
             ClickCallback = self.OnReturnKeyDown,
+            Owner = self
+          }
+        },
+        Desc = GText("UI_Tips_Close")
+      }
+    }
+  elseif "SeasonMainView" == FocusTypeName then
+    BottomKeyInfo = {
+      {
+        KeyInfoList = {
+          {Type = "Img", ImgShortPath = "A"}
+        },
+        Desc = GText("UI_Tips_Ensure")
+      },
+      {
+        KeyInfoList = {
+          {
+            Type = "Img",
+            ImgShortPath = "B",
+            ClickCallback = self.OnSeasonMainBackToTab,
             Owner = self
           }
         },
@@ -901,6 +929,17 @@ function M:GetTopTabInfoByActivityId(ActivityId)
   local CoinBarInfo = self:GetActivityCoinBarInfoByActivityId(ActivityId)
   if CoinBarInfo then
     TopTabInfo.OverridenTopResouces = CoinBarInfo
+  end
+  local EventConfig = ActivityId and DataMgr.EventMain[ActivityId]
+  if EventConfig and EventConfig.IsShowSiftButton == true then
+    local ActivityPage = self.AllCurrentActivityPage and self.AllCurrentActivityPage[self.CurTabId]
+    TopTabInfo.SiftInfo = {
+      bVisible = true,
+      TextMapKey = IsValid(ActivityPage) and type(ActivityPage.GetSiftTextMapKey) == "function" and ActivityPage:GetSiftTextMapKey() or nil,
+      bActive = IsValid(ActivityPage) and "function" == type(ActivityPage.GetSiftActive) and ActivityPage:GetSiftActive() or false,
+      Owner = self,
+      OnClicked = self.OnActivitySiftClicked
+    }
   end
   return TopTabInfo
 end

@@ -110,25 +110,40 @@ function M:InitItemInfo(ItemType, ItemId, UnitId, Content)
     self.Pet_AttTips_List02.SkillCD:SetVisibility(ESlateVisibility.Collapsed)
     self.Pet_AttTips_List02.SkillCD_Num:SetVisibility(ESlateVisibility.Collapsed)
   end
-  self.HB_Tag:ClearChildren()
-  if PetServerData then
-    for _, v in pairs(PetServerData.Entry) do
-      local Widget = UIManager(self):_CreateWidgetNew("PetEntryItemDetails")
-      if DataMgr.PetEntry[v] then
-        assert(DataMgr.PetEntry[v].IconS, "未配置宠物天赋IconS", v)
-        Widget.Icon_Entry:SetBrushResourceObject(LoadObject(DataMgr.PetEntry[v].IconS))
-        Widget.Text_Entry:SetText(GText(DataMgr.PetEntry[v].PetEntryName))
-        if 3 == DataMgr.PetEntry[v].Rarity then
+  local EntryWidgets = {
+    self.Tag_1,
+    self.Tag_2,
+    self.Tag_3,
+    self.Tag_4
+  }
+  for _, Widget in ipairs(EntryWidgets) do
+    Widget:SetVisibility(ESlateVisibility.Collapsed)
+  end
+  local EntryCount = 0
+  if PetServerData and PetServerData.Entry then
+    for _, EntryId in ipairs(PetServerData.Entry) do
+      local EntryData = DataMgr.PetEntry[EntryId]
+      if EntryData then
+        assert(EntryData.IconS, "未配置宠物天赋IconS", EntryId)
+        EntryCount = EntryCount + 1
+        local Widget = EntryWidgets[EntryCount]
+        Widget.Icon_Entry:SetBrushResourceObject(LoadObject(EntryData.IconS))
+        Widget.Text_Entry:SetText(GText(EntryData.PetEntryName))
+        if 3 == EntryData.Rarity then
           Widget.Icon_Entry:SetColorAndOpacity(Widget.Blue)
-        elseif 4 == DataMgr.PetEntry[v].Rarity then
+        elseif 4 == EntryData.Rarity then
           Widget.Icon_Entry:SetColorAndOpacity(Widget.Purple)
-        elseif 5 == DataMgr.PetEntry[v].Rarity then
+        elseif 5 == EntryData.Rarity then
           Widget.Icon_Entry:SetColorAndOpacity(Widget.Yellow)
         end
-        self.HB_Tag:AddChild(Widget)
+        Widget:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
+        if EntryCount == #EntryWidgets then
+          break
+        end
       end
     end
   end
+  self.HB_Tag:SetVisibility(EntryCount > 0 and ESlateVisibility.SelfHitTestInvisible or ESlateVisibility.Collapsed)
   self.Text_Pet_Describe:SetText(GText(PetData.IpDes))
   local GameInputModeSubsystem = UGameInputModeSubsystem.GetGameInputModeSubsystem(GWorld.GameInstance)
   self:OnUpdateUIStyleByInputTypeChange(GameInputModeSubsystem:GetCurrentInputType(), GameInputModeSubsystem:GetCurrentGamepadName())
@@ -140,8 +155,10 @@ function M:SetPetEnhanceLevel(EnhanceLevel, MaxEnhanceLevel)
     local StarWidget = self.ParentWidget[str]
     if StarWidget then
       if i <= EnhanceLevel then
+        StarWidget:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
         StarWidget:SetActiveWidgetIndex(0)
       elseif i <= MaxEnhanceLevel then
+        StarWidget:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
         StarWidget:SetActiveWidgetIndex(1)
       else
         StarWidget:SetVisibility(ESlateVisibility.Collapsed)
@@ -182,6 +199,7 @@ function M:OnUpdateUIStyleByInputTypeChange(CurInputDevice, CurGamepadName)
     end
   else
     local Text
+    self.Pet_AttTips_List01.Skill_Key.Key:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
     if UIUtils.UtilsGetCurrentInputType() == ECommonInputType.Touch then
       self.Pet_AttTips_List01.Skill_Key.Key:SetVisibility(ESlateVisibility.Collapsed)
     else

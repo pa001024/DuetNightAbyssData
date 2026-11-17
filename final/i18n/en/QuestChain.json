@@ -5554,6 +5554,74 @@
     ]
   },
   {
+    "id": 120801,
+    "name": "Where the Whistle Calls",
+    "chapterName": "Journey Across the Lands",
+    "chapterNumber": "Hyperborea",
+    "episode": "Where the Whistle Calls",
+    "type": 6,
+    "reward": [
+      50671
+    ],
+    "unlock": 120801,
+    "startTime": 1776909600,
+    "quests": [
+      {
+        "id": 12080100,
+        "sr": 106301,
+        "next": {
+          "Success": 12080101
+        }
+      },
+      {
+        "id": 12080101,
+        "sr": 106301,
+        "next": {
+          "Success": 12080102
+        }
+      },
+      {
+        "id": 12080102,
+        "sr": 106001,
+        "next": {
+          "Success": 12080103
+        }
+      },
+      {
+        "id": 12080103,
+        "sr": 106301,
+        "next": {
+          "Success": 12080104
+        }
+      },
+      {
+        "id": 12080104,
+        "sr": 106301,
+        "next": {
+          "Success": 12080105
+        }
+      },
+      {
+        "id": 12080105,
+        "sr": 106001,
+        "next": {
+          "Success": 12080106
+        }
+      },
+      {
+        "id": 12080106,
+        "sr": 106001,
+        "next": {
+          "Success": 12080107
+        }
+      },
+      {
+        "id": 12080107,
+        "sr": 106101
+      }
+    ]
+  },
+  {
     "id": 200101,
     "name": "The Wandering Luno",
     "chapterName": "Chapter Noctoyager",

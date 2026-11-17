@@ -28,14 +28,21 @@ function M:Construct()
 end
 
 function M:Destruct()
+  self._MeasurementTitleFrameId = nil
+  self._MeasurementTitleFrameWidget = nil
   self:CloseHeadMenu()
+  if IsValid(self.HeadMenuWidget) then
+    self.HeadMenuWidget.DoShowRecordAction = nil
+    self.HeadMenuWidget.TriggerFirstMenuAction = nil
+  end
+  self.HeadMenuWidget = nil
   if self.Head_Anchor then
     self.Head_Anchor.OnGetMenuContentEvent:Unbind()
     self.Head_Anchor.OnMenuOpenChanged:Remove(self, self.HeadMenuOpenChanged)
   end
 end
 
-function M:Init(Data)
+function M:Init(Data, bMeasurementOnly)
   self:CloseHeadMenu()
   Data = Data or {}
   local RankInfo = Data.RankInfo
@@ -53,7 +60,7 @@ function M:Init(Data)
   if self.WS_Type then
     self.WS_Type:SetActiveWidgetIndex(0)
   end
-  if self.Head_Player then
+  if self.Head_Player and not bMeasurementOnly then
     self.Head_Player:SetHeadIconById(RankInfo.HeadIconId)
     local HeadFrameId = RankInfo.HeadFrameId
     if not HeadFrameId or 0 == HeadFrameId then
@@ -83,11 +90,23 @@ function M:Init(Data)
     TitleFrame = 10001
   end
   if self.Overlay_Title then
+    if bMeasurementOnly and self._MeasurementTitleFrameId == TitleFrame and self._MeasurementTitleFrameWidget then
+      self._MeasurementTitleFrameWidget:SetTitleContent(RankInfo.TitleBefore, RankInfo.TitleAfter)
+      return
+    end
+    if bMeasurementOnly then
+      self._MeasurementTitleFrameId = nil
+      self._MeasurementTitleFrameWidget = nil
+    end
     self.Overlay_Title:ClearChildren()
     local TitleFrameWidget = UIManager(self):LoadTitleFrameWidget(TitleFrame)
     if TitleFrameWidget then
       self.Overlay_Title:AddChildToOverlay(TitleFrameWidget)
       TitleFrameWidget:SetTitleContent(RankInfo.TitleBefore, RankInfo.TitleAfter)
+      if bMeasurementOnly then
+        self._MeasurementTitleFrameId = TitleFrame
+        self._MeasurementTitleFrameWidget = TitleFrameWidget
+      end
     end
   end
 end
@@ -111,6 +130,8 @@ function M:OnAnchorGetUserMenuContent()
     end
   end
   
+  local ShowRecordCallback
+  
   local function InitShowRecordBtn(Content, AvatarInfo)
     Content.Text = GText("UI_Chat_ShowRecord")
     
@@ -125,6 +146,8 @@ function M:OnAnchorGetUserMenuContent()
         GWorld:GetAvatar():CheckOtherPlayerPersonallInfo(AvatarInfo.Uid, nil, AvatarInfo)
       end
     end
+    
+    ShowRecordCallback = Content.Callback
   end
   
   local Switch = {AddFriend, InitShowRecordBtn}
@@ -132,6 +155,18 @@ function M:OnAnchorGetUserMenuContent()
     Switch = {InitShowRecordBtn}
   end
   self.HeadMenuWidget = ChatController:OpenPlayerBtnList(self, self.HeadMenuRankInfo or self.RankInfo, Switch, self.HeadMenuGuildInfo)
+  if self.HeadMenuWidget then
+    function self.HeadMenuWidget.DoShowRecordAction()
+      if ShowRecordCallback then
+        ShowRecordCallback()
+        
+        return UE4.UWidgetBlueprintLibrary.Handled()
+      end
+      return UE4.UWidgetBlueprintLibrary.UnHandled()
+    end
+    
+    self.HeadMenuWidget.TriggerFirstMenuAction = self.HeadMenuWidget.DoShowRecordAction
+  end
   return self.HeadMenuWidget
 end
 
@@ -142,6 +177,10 @@ function M:HeadMenuOpenChanged(bOpen)
   end
   if false == bOpen then
     self._HeadMenuGuildRequest = nil
+    if IsValid(self.HeadMenuWidget) then
+      self.HeadMenuWidget.DoShowRecordAction = nil
+      self.HeadMenuWidget.TriggerFirstMenuAction = nil
+    end
     self.HeadMenuWidget = nil
     self:SetFocus()
   end

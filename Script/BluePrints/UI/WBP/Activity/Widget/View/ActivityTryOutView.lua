@@ -122,11 +122,9 @@ function M:RefreshPageStaticView(ActivityConfigData, PageConfigData, PageServerD
   if PageConfigData.GachaTabId then
     self.Group_Gacha:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     self.Group_BtnBuy:SetVisibility(UIConst.VisibilityOp.Collapsed)
-    self.Btn_Gacha:SetText(GText("UI_GameEvent_GachaPortal"))
   elseif PageConfigData.InterfaceJumpId and not UE.AHotUpdateGameMode.IsGlobalPak() then
     self.Group_Gacha:SetVisibility(UIConst.VisibilityOp.Collapsed)
     self.Group_BtnBuy:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
-    self.Btn_Gacha:SetText(GText("UI_SkinTrial_JumptoShop"))
   else
     self.Group_Gacha:SetVisibility(UIConst.VisibilityOp.Collapsed)
     self.Group_BtnBuy:SetVisibility(UIConst.VisibilityOp.Collapsed)
@@ -145,7 +143,11 @@ function M:RefreshPageStaticView(ActivityConfigData, PageConfigData, PageServerD
       end
     end
   end
-  self.Btn_Gacha:SetGamePadImg("X")
+  self.Btn_Gacha.Key_Shop:CreateCommonKey({
+    KeyInfoList = {
+      {Type = "Img", ImgShortPath = "X"}
+    }
+  })
   self.Btn_Buy.Key_Shop:CreateCommonKey({
     KeyInfoList = {
       {Type = "Img", ImgShortPath = "X"}

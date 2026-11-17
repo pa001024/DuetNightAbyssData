@@ -1,6 +1,15 @@
 require("UnLua")
 local WBP_ModArchive_UpdateTips_C = Class("BluePrints.UI.BP_UIState_C")
 
+function WBP_ModArchive_UpdateTips_C:Initialize(Initializer)
+  self.Super.Initialize(self, Initializer)
+  self.bIsTipsOpen = false
+end
+
+function WBP_ModArchive_UpdateTips_C:Destruct()
+  self.bIsTipsOpen = nil
+end
+
 function WBP_ModArchive_UpdateTips_C:Construct()
   local PlayerController = UE4.UGameplayStatics.GetPlayerController(self, 0)
   self.GameInputModeSubsystem = UGameInputModeSubsystem.GetGameInputModeSubsystem(PlayerController)
@@ -36,6 +45,7 @@ function WBP_ModArchive_UpdateTips_C:OnLoaded(...)
     }
   }
   self.Com_MidKeyTips:UpdateKeyInfo(KeyInfo)
+  self.bIsTipsOpen = false
   self:UpdateOnInputDeviceTypeChange()
   self:InitModUnlock()
   self:InitModShow()
@@ -137,16 +147,8 @@ function WBP_ModArchive_UpdateTips_C:RealOnClose()
 end
 
 function WBP_ModArchive_UpdateTips_C:OnTipsOpenChanged(bIsOpen)
-  if self.CurInputDeviceType ~= ECommonInputType.GamePad then
-    return
-  end
-  if bIsOpen then
-    self.WS_Tips:SetVisibility(ESlateVisibility.Hidden)
-    self.WS_Tips:SetVisibility(ESlateVisibility.Hidden)
-  else
-    self.WS_Tips:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
-    self.WS_Tips:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
-  end
+  self.bIsTipsOpen = bIsOpen
+  self:UpdateOnInputDeviceTypeChange()
 end
 
 function WBP_ModArchive_UpdateTips_C:OnKeyDown(MyGeometry, InKeyEvent)
@@ -200,6 +202,11 @@ function WBP_ModArchive_UpdateTips_C:UpdateOnInputDeviceTypeChange()
     self.WS_Tips:SetActiveWidgetIndex(1)
   elseif self.CurInputDeviceType == ECommonInputType.MouseAndKeyboard then
     self.WS_Tips:SetActiveWidgetIndex(0)
+  end
+  if self.CurInputDeviceType == ECommonInputType.Gamepad and self.bIsTipsOpen then
+    self.WS_Tips:SetVisibility(UIConst.VisibilityOp.Hidden)
+  else
+    self.WS_Tips:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   end
 end
 

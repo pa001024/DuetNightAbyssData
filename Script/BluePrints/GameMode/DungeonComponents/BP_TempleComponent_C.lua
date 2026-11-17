@@ -401,9 +401,11 @@ end
 function BP_TempleComponent_C:MovePlatform(ManualItemIds)
   for i, v in pairs(ManualItemIds:ToTable()) do
     local PlatForm = self.GameMode.EMGameState.ManualActiveCombat:Find(v)
-    if PlatForm.IsActive then
-      PlatForm:StartMove()
+    if not PlatForm.IsActive then
+      DebugPrint("[MovePlatform] 平台未激活，补激活后继续下降 ManualItemId:", v)
+      PlatForm:ActiveCombat(true)
     end
+    PlatForm:StartMove()
   end
 end
 

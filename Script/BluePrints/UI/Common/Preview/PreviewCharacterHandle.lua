@@ -401,6 +401,17 @@ local function ApplyCharacterPreviewState(TargetActor)
     TargetActor.PlayerAnimInstance:SetKawiiLayerState(EKawaiiLayerState.EKLS_Armory)
   end
   ResetPreviewAnimationState(TargetActor)
+  local Mesh = TargetActor.Mesh
+  if Mesh and IsValid(Mesh) then
+    local bOkAnimTickOption = pcall(function()
+      Mesh.VisibilityBasedAnimTickOption = UE4.EVisibilityBasedAnimTickOption.AlwaysTickPoseAndRefreshBones
+    end)
+    if not bOkAnimTickOption then
+      pcall(function()
+        Mesh.VisibilityBasedAnimTickOption = 0
+      end)
+    end
+  end
 end
 
 local function EnableActorSelectionCollision(TargetActor)

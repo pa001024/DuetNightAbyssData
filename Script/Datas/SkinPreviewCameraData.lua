@@ -290,7 +290,7 @@ T.RT_58 = {
 T.RT_59 = {
   0,
   -10,
-  -90
+  90
 }
 T.RT_60 = {
   70,
@@ -404,395 +404,400 @@ T.RT_81 = {
 }
 T.RT_82 = {
   0,
-  180,
-  135
+  -10,
+  -90
 }
 T.RT_83 = {
   0,
   180,
-  105
+  135
 }
 T.RT_84 = {
   0,
-  210,
-  148
+  180,
+  105
 }
 T.RT_85 = {
   0,
   210,
-  140
+  148
 }
 T.RT_86 = {
+  0,
+  210,
+  140
+}
+T.RT_87 = {
   116,
   1650,
   153
 }
-T.RT_87 = {
+T.RT_88 = {
   25,
   773,
   120
 }
-T.RT_88 = {
+T.RT_89 = {
   55,
   1400,
   148
 }
-T.RT_89 = {
+T.RT_90 = {
   17,
   30,
   15
 }
-T.RT_90 = {
+T.RT_91 = {
   17,
   30,
   8
 }
-T.RT_91 = {
-  [10016] = T.RT_89,
-  [10017] = T.RT_89,
-  [10018] = T.RT_89,
-  [10019] = T.RT_90,
-  [10037] = T.RT_90,
-  [10038] = T.RT_90,
-  [10039] = T.RT_90,
-  [10040] = T.RT_90,
-  [10041] = T.RT_90,
-  [10042] = T.RT_90,
-  [10043] = T.RT_90,
-  [10044] = T.RT_90,
-  [10045] = T.RT_90
-}
 T.RT_92 = {
+  [10016] = T.RT_90,
+  [10017] = T.RT_90,
+  [10018] = T.RT_90,
+  [10019] = T.RT_91,
+  [10037] = T.RT_91,
+  [10038] = T.RT_91,
+  [10039] = T.RT_91,
+  [10040] = T.RT_91,
+  [10041] = T.RT_91,
+  [10042] = T.RT_91,
+  [10043] = T.RT_91,
+  [10044] = T.RT_91,
+  [10045] = T.RT_91
+}
+T.RT_93 = {
   252,
   340,
   90
 }
-T.RT_93 = {
+T.RT_94 = {
   51,
   70,
   156
 }
-T.RT_94 = {
+T.RT_95 = {
   92,
   125,
   153
 }
-T.RT_95 = {
+T.RT_96 = {
   0,
   0,
   -120
 }
-T.RT_96 = {
+T.RT_97 = {
   223,
   296,
   85
 }
-T.RT_97 = {
+T.RT_98 = {
   48,
   65,
   156
 }
-T.RT_98 = {
+T.RT_99 = {
   86,
   117,
   145
 }
-T.RT_99 = {
+T.RT_100 = {
   200,
   265,
   75
 }
-T.RT_100 = {
+T.RT_101 = {
   43,
   60,
   125
 }
-T.RT_101 = {
+T.RT_102 = {
   86,
   117,
   120
 }
-T.RT_102 = {
+T.RT_103 = {
   268,
   362,
   100
 }
-T.RT_103 = {
+T.RT_104 = {
   57.5,
   80,
   180
 }
-T.RT_104 = {
+T.RT_105 = {
   90,
   120,
   179
 }
-T.RT_105 = {
+T.RT_106 = {
   235,
   310,
   102
 }
-T.RT_106 = {
+T.RT_107 = {
   41,
   55,
   172
 }
-T.RT_107 = {
+T.RT_108 = {
   82,
   112,
   161
 }
-T.RT_108 = {
+T.RT_109 = {
   350,
   475,
   165
 }
-T.RT_109 = {
+T.RT_110 = {
   250,
   337,
   120
 }
-T.RT_110 = {
+T.RT_111 = {
   312,
   420,
   140
 }
-T.RT_111 = {
+T.RT_112 = {
   312,
   411,
   150
 }
-T.RT_112 = {
+T.RT_113 = {
   32,
   1000,
   335
 }
-T.RT_113 = {
+T.RT_114 = {
   32,
   860,
   292
 }
-T.RT_114 = {
+T.RT_115 = {
   335,
   450,
   130
 }
-T.RT_115 = {
+T.RT_116 = {
   180,
   260,
   130
 }
-T.RT_116 = {
+T.RT_117 = {
   240,
   330,
   130
 }
-T.RT_117 = {
+T.RT_118 = {
   0,
   -4,
   -125
 }
-T.RT_118 = {
+T.RT_119 = {
   330,
   350,
   90
 }
-T.RT_119 = {
+T.RT_120 = {
   220,
   200,
   100
 }
-T.RT_120 = {
+T.RT_121 = {
   370,
   415,
   200
 }
-T.RT_121 = {
+T.RT_122 = {
   258,
   270,
   195
 }
-T.RT_122 = {
+T.RT_123 = {
   330,
   368,
   200
 }
-T.RT_123 = {
+T.RT_124 = {
   75,
   850,
   240
 }
-T.RT_124 = {
+T.RT_125 = {
   26,
   252,
   160
 }
-T.RT_125 = {
+T.RT_126 = {
   48,
   480,
   162
 }
-T.RT_126 = {
+T.RT_127 = {
   0,
   0,
   -35
 }
-T.RT_127 = {
+T.RT_128 = {
   530,
   -210,
   280
 }
-T.RT_128 = {
+T.RT_129 = {
   340,
   -90,
   185
 }
-T.RT_129 = {
+T.RT_130 = {
   434,
   -177,
   240
 }
-T.RT_130 = {
+T.RT_131 = {
   0,
   -20,
   -200
 }
-T.RT_131 = {
+T.RT_132 = {
   57,
   1700,
   134
 }
-T.RT_132 = {
+T.RT_133 = {
   57,
   900,
   270
 }
-T.RT_133 = {
+T.RT_134 = {
   57,
   1584,
   134
 }
-T.RT_134 = {
+T.RT_135 = {
   0,
   1,
   -90
 }
-T.RT_135 = {
+T.RT_136 = {
   0,
   0,
   -60
 }
-T.RT_136 = {
+T.RT_137 = {
   -10,
   230,
   130
 }
-T.RT_137 = {
+T.RT_138 = {
   -5,
   140,
   145
 }
-T.RT_138 = {
+T.RT_139 = {
   -10,
   250,
   120
 }
-T.RT_139 = {
+T.RT_140 = {
   0,
   0,
   -80
 }
-T.RT_140 = {
+T.RT_141 = {
   -17,
   250,
   115
 }
-T.RT_141 = {
+T.RT_142 = {
   -10.5,
   135,
   135
 }
-T.RT_142 = {
+T.RT_143 = {
   -14,
   205,
   120
 }
-T.RT_143 = {
+T.RT_144 = {
   -23,
   255,
   83
 }
-T.RT_144 = {
+T.RT_145 = {
   -18,
   130,
   100
 }
-T.RT_145 = {
+T.RT_146 = {
   -21,
   191,
   90
 }
-T.RT_146 = {
+T.RT_147 = {
   -30,
   325,
   136
 }
-T.RT_147 = {
+T.RT_148 = {
   -13,
   166,
   166
 }
-T.RT_148 = {
+T.RT_149 = {
   -28,
   250,
   150
 }
-T.RT_149 = {
+T.RT_150 = {
   -24,
   288,
   123
 }
-T.RT_150 = {
+T.RT_151 = {
   -12,
   116,
   148
 }
-T.RT_151 = {
+T.RT_152 = {
   -21.5,
   230,
   135
 }
-T.RT_152 = {
+T.RT_153 = {
   41.5,
   350,
   90
 }
-T.RT_153 = {
+T.RT_154 = {
   20,
   155,
   100
 }
-T.RT_154 = {
+T.RT_155 = {
   31,
   260,
   105
 }
-T.RT_155 = {
+T.RT_156 = {
   45.5,
   350,
   80
 }
-T.RT_156 = {
+T.RT_157 = {
   22.5,
   145,
   95
 }
-T.RT_157 = {
+T.RT_158 = {
   31.5,
   260,
   100
 }
-T.RT_158 = {
+T.RT_159 = {
   30,
   280,
   95
@@ -1905,21 +1910,21 @@ return ReadOnly("SkinPreviewCameraData", {
   },
   Char_FX_PlungingATK_Boy = {
     BackwardLocation = {
-      73,
-      450,
+      -73,
+      -450,
       163
     },
     CameraFocal = 24,
     CameraName = "Char_FX_PlungingATK_Boy",
     Ease = 14,
     ForwardLocation = {
-      73,
-      350,
+      -73,
+      -350,
       163
     },
     Location = {
-      73,
-      400,
+      -73,
+      -400,
       163
     },
     Rotation = T.RT_59,
@@ -1927,21 +1932,21 @@ return ReadOnly("SkinPreviewCameraData", {
   },
   Char_FX_PlungingATK_Girl = {
     BackwardLocation = {
-      60,
-      450,
+      -60,
+      -450,
       163
     },
     CameraFocal = 24,
     CameraName = "Char_FX_PlungingATK_Girl",
     Ease = 14,
     ForwardLocation = {
-      60,
-      315,
+      -60,
+      -315,
       163
     },
     Location = {
-      60,
-      400,
+      -60,
+      -400,
       163
     },
     Rotation = T.RT_59,
@@ -1949,21 +1954,21 @@ return ReadOnly("SkinPreviewCameraData", {
   },
   Char_FX_PlungingATK_Loli = {
     BackwardLocation = {
-      65,
-      400,
+      -65,
+      -400,
       153
     },
     CameraFocal = 24,
     CameraName = "Char_FX_PlungingATK_Loli",
     Ease = 14,
     ForwardLocation = {
-      65,
-      300,
+      -65,
+      -300,
       153
     },
     Location = {
-      65,
-      350,
+      -65,
+      -350,
       153
     },
     Rotation = T.RT_59,
@@ -1971,21 +1976,21 @@ return ReadOnly("SkinPreviewCameraData", {
   },
   Char_FX_PlungingATK_Man = {
     BackwardLocation = {
-      81,
-      460,
+      -81,
+      -460,
       183
     },
     CameraFocal = 24,
     CameraName = "Char_FX_PlungingATK_Man",
     Ease = 14,
     ForwardLocation = {
-      81,
-      360,
+      -81,
+      -360,
       183
     },
     Location = {
-      81,
-      420,
+      -81,
+      -420,
       183
     },
     Rotation = T.RT_59,
@@ -1993,21 +1998,21 @@ return ReadOnly("SkinPreviewCameraData", {
   },
   Char_FX_PlungingATK_Woman = {
     BackwardLocation = {
-      77,
-      450,
+      -77,
+      -450,
       183
     },
     CameraFocal = 24,
     CameraName = "Char_FX_PlungingATK_Woman",
     Ease = 14,
     ForwardLocation = {
-      77,
-      350,
+      -77,
+      -350,
       183
     },
     Location = {
-      77,
-      400,
+      -77,
+      -400,
       183
     },
     Rotation = T.RT_59,
@@ -2272,7 +2277,7 @@ return ReadOnly("SkinPreviewCameraData", {
     Ease = 14,
     ForwardLocation = T.RT_80,
     Location = T.RT_81,
-    Rotation = T.RT_59,
+    Rotation = T.RT_82,
     Time = 1.2
   },
   Char_Fuluo_Girl = {
@@ -2282,7 +2287,7 @@ return ReadOnly("SkinPreviewCameraData", {
     Ease = 14,
     ForwardLocation = T.RT_80,
     Location = T.RT_81,
-    Rotation = T.RT_59,
+    Rotation = T.RT_82,
     Time = 1.2
   },
   Char_Fuluo_Loli = {
@@ -2292,7 +2297,7 @@ return ReadOnly("SkinPreviewCameraData", {
     Ease = 14,
     ForwardLocation = T.RT_80,
     Location = T.RT_81,
-    Rotation = T.RT_59,
+    Rotation = T.RT_82,
     Time = 1.2
   },
   Char_Fuluo_Man = {
@@ -2302,7 +2307,7 @@ return ReadOnly("SkinPreviewCameraData", {
     Ease = 14,
     ForwardLocation = T.RT_80,
     Location = T.RT_81,
-    Rotation = T.RT_59,
+    Rotation = T.RT_82,
     Time = 1.2
   },
   Char_Fuluo_Woman = {
@@ -2312,14 +2317,14 @@ return ReadOnly("SkinPreviewCameraData", {
     Ease = 14,
     ForwardLocation = T.RT_80,
     Location = T.RT_81,
-    Rotation = T.RT_59,
+    Rotation = T.RT_82,
     Time = 1.2
   },
   Char_Fx_Boy = {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Boy",
     Ease = 14,
-    Location = T.RT_82,
+    Location = T.RT_83,
     LocationOffset = T.RT_7,
     Rotation = T.RT_25,
     Time = 1.2
@@ -2341,7 +2346,7 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Loli",
     Ease = 14,
-    Location = T.RT_83,
+    Location = T.RT_84,
     Rotation = T.RT_25,
     Time = 1.2
   },
@@ -2349,7 +2354,7 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Man",
     Ease = 14,
-    Location = T.RT_84,
+    Location = T.RT_85,
     Rotation = T.RT_25,
     Time = 1.2
   },
@@ -2357,7 +2362,7 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Switch_Boy",
     Ease = 14,
-    Location = T.RT_82,
+    Location = T.RT_83,
     Rotation = T.RT_25,
     Time = 1.2
   },
@@ -2378,7 +2383,7 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Switch_Loli",
     Ease = 14,
-    Location = T.RT_83,
+    Location = T.RT_84,
     Rotation = T.RT_25,
     Time = 1.2
   },
@@ -2386,7 +2391,7 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Switch_Man",
     Ease = 14,
-    Location = T.RT_84,
+    Location = T.RT_85,
     Rotation = T.RT_25,
     Time = 1.2
   },
@@ -2394,7 +2399,7 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Switch_Woman",
     Ease = 14,
-    Location = T.RT_85,
+    Location = T.RT_86,
     Rotation = T.RT_25,
     Time = 1.2
   },
@@ -2402,57 +2407,57 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Fx_Woman",
     Ease = 14,
-    Location = T.RT_85,
+    Location = T.RT_86,
     Rotation = T.RT_25,
     Time = 1.2
   },
   Char_Gaoda_Boy = {
-    BackwardLocation = T.RT_86,
+    BackwardLocation = T.RT_87,
     CameraFocal = 38.6,
     CameraName = "Char_Gaoda_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_87,
-    Location = T.RT_88,
+    ForwardLocation = T.RT_88,
+    Location = T.RT_89,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_Gaoda_Girl = {
-    BackwardLocation = T.RT_86,
+    BackwardLocation = T.RT_87,
     CameraFocal = 38.6,
     CameraName = "Char_Gaoda_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_87,
-    Location = T.RT_88,
+    ForwardLocation = T.RT_88,
+    Location = T.RT_89,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_Gaoda_Loli = {
-    BackwardLocation = T.RT_86,
+    BackwardLocation = T.RT_87,
     CameraFocal = 38.6,
     CameraName = "Char_Gaoda_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_87,
-    Location = T.RT_88,
+    ForwardLocation = T.RT_88,
+    Location = T.RT_89,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_Gaoda_Man = {
-    BackwardLocation = T.RT_86,
+    BackwardLocation = T.RT_87,
     CameraFocal = 38.6,
     CameraName = "Char_Gaoda_Man",
     Ease = 14,
-    ForwardLocation = T.RT_87,
-    Location = T.RT_88,
+    ForwardLocation = T.RT_88,
+    Location = T.RT_89,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_Gaoda_Woman = {
-    BackwardLocation = T.RT_86,
+    BackwardLocation = T.RT_87,
     CameraFocal = 38.6,
     CameraName = "Char_Gaoda_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_87,
-    Location = T.RT_88,
+    ForwardLocation = T.RT_88,
+    Location = T.RT_89,
     Rotation = T.RT_53,
     Time = 1.2
   },
@@ -2643,127 +2648,127 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Hat_Boy = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_92,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_93,
     CameraFocal = 38.6,
     CameraName = "Char_Hat_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_93,
-    Location = T.RT_94,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_94,
+    Location = T.RT_95,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Hat_Girl = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_96,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_97,
     CameraFocal = 38.6,
     CameraName = "Char_Hat_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_97,
-    Location = T.RT_98,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_98,
+    Location = T.RT_99,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Hat_Loli = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_99,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_100,
     CameraFocal = 38.6,
     CameraName = "Char_Hat_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_100,
-    Location = T.RT_101,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_101,
+    Location = T.RT_102,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Hat_Man = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_102,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_103,
     CameraFocal = 38.6,
     CameraName = "Char_Hat_Man",
     Ease = 14,
-    ForwardLocation = T.RT_103,
-    Location = T.RT_104,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_104,
+    Location = T.RT_105,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Hat_Woman = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_105,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_106,
     CameraFocal = 38.6,
     CameraName = "Char_Hat_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_106,
-    Location = T.RT_107,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_107,
+    Location = T.RT_108,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Head_Boy = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_92,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_93,
     CameraFocal = 38.6,
     CameraName = "Char_Head_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_93,
-    Location = T.RT_94,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_94,
+    Location = T.RT_95,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Head_Girl = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_96,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_97,
     CameraFocal = 38.6,
     CameraName = "Char_Head_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_97,
-    Location = T.RT_98,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_98,
+    Location = T.RT_99,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Head_Loli = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_99,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_100,
     CameraFocal = 38.6,
     CameraName = "Char_Head_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_100,
-    Location = T.RT_101,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_101,
+    Location = T.RT_102,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Head_Man = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_102,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_103,
     CameraFocal = 38.6,
     CameraName = "Char_Head_Man",
     Ease = 14,
-    ForwardLocation = T.RT_103,
-    Location = T.RT_104,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_104,
+    Location = T.RT_105,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Head_Woman = {
-    AccessoryLocationOffset = T.RT_91,
-    BackwardLocation = T.RT_105,
+    AccessoryLocationOffset = T.RT_92,
+    BackwardLocation = T.RT_106,
     CameraFocal = 38.6,
     CameraName = "Char_Head_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_106,
-    Location = T.RT_107,
-    Rotation = T.RT_95,
+    ForwardLocation = T.RT_107,
+    Location = T.RT_108,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Kaorou_Boy = {
-    BackwardLocation = T.RT_108,
+    BackwardLocation = T.RT_109,
     CameraFocal = 38.6,
     CameraName = "Char_Kaorou_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_109,
-    Location = T.RT_110,
+    ForwardLocation = T.RT_110,
+    Location = T.RT_111,
     Rotation = T.RT_78,
     Time = 1.2
   },
   Char_Kaorou_Girl = {
-    BackwardLocation = T.RT_108,
+    BackwardLocation = T.RT_109,
     CameraFocal = 38.6,
     CameraName = "Char_Kaorou_Girl",
     Ease = 14,
@@ -2772,7 +2777,7 @@ return ReadOnly("SkinPreviewCameraData", {
       337,
       135
     },
-    Location = T.RT_110,
+    Location = T.RT_111,
     Rotation = T.RT_78,
     Time = 1.2
   },
@@ -2785,7 +2790,7 @@ return ReadOnly("SkinPreviewCameraData", {
     CameraFocal = 38.6,
     CameraName = "Char_Kaorou_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_109,
+    ForwardLocation = T.RT_110,
     Location = {
       235,
       330,
@@ -2795,17 +2800,17 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Kaorou_Man = {
-    BackwardLocation = T.RT_108,
+    BackwardLocation = T.RT_109,
     CameraFocal = 38.6,
     CameraName = "Char_Kaorou_Man",
     Ease = 14,
-    ForwardLocation = T.RT_109,
-    Location = T.RT_111,
+    ForwardLocation = T.RT_110,
+    Location = T.RT_112,
     Rotation = T.RT_78,
     Time = 1.2
   },
   Char_Kaorou_Woman = {
-    BackwardLocation = T.RT_108,
+    BackwardLocation = T.RT_109,
     CameraFocal = 38.6,
     CameraName = "Char_Kaorou_Woman",
     Ease = 14,
@@ -2814,7 +2819,7 @@ return ReadOnly("SkinPreviewCameraData", {
       337,
       125
     },
-    Location = T.RT_111,
+    Location = T.RT_112,
     Rotation = T.RT_78,
     Time = 1.2
   },
@@ -2879,32 +2884,32 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Longyi_Boy = {
-    BackwardLocation = T.RT_112,
+    BackwardLocation = T.RT_113,
     CameraFocal = 38.6,
     CameraName = "Char_Longyi_Boy",
     Ease = 14,
     ForwardLocation = T.RT_47,
-    Location = T.RT_113,
+    Location = T.RT_114,
     Rotation = T.RT_49,
     Time = 1.2
   },
   Char_Longyi_Girl = {
-    BackwardLocation = T.RT_112,
+    BackwardLocation = T.RT_113,
     CameraFocal = 38.6,
     CameraName = "Char_Longyi_Girl",
     Ease = 14,
     ForwardLocation = T.RT_47,
-    Location = T.RT_113,
+    Location = T.RT_114,
     Rotation = T.RT_49,
     Time = 1.2
   },
   Char_Longyi_Loli = {
-    BackwardLocation = T.RT_112,
+    BackwardLocation = T.RT_113,
     CameraFocal = 38.6,
     CameraName = "Char_Longyi_Loli",
     Ease = 14,
     ForwardLocation = T.RT_47,
-    Location = T.RT_113,
+    Location = T.RT_114,
     Rotation = T.RT_49,
     Time = 1.2
   },
@@ -2927,12 +2932,12 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Longyi_Woman = {
-    BackwardLocation = T.RT_112,
+    BackwardLocation = T.RT_113,
     CameraFocal = 38.6,
     CameraName = "Char_Longyi_Woman",
     Ease = 14,
     ForwardLocation = T.RT_47,
-    Location = T.RT_113,
+    Location = T.RT_114,
     Rotation = T.RT_49,
     Time = 1.2
   },
@@ -3057,453 +3062,453 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Mount_Bian_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Bian_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Bian_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Bian_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Bian_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Bian_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Bian_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Bian_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Bian_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Bian_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Chensi_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Chensi_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Chensi_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Chensi_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Chensi_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Chensi_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Chensi_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Chensi_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Chensi_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Chensi_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_HeiLong_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_HeiLong_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_HeiLong_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_HeiLong_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_HeiLong_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_HeiLong_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_HeiLong_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_HeiLong_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_HeiLong_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_HeiLong_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Motor_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Motor_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Motor_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Motor_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Motor_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Motor_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Motor_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Motor_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Motor_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Motor_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Shiru_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Shiru_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Shiru_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Shiru_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Shiru_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Shiru_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Shiru_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Shiru_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Shiru_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Shiru_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Taixu_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Taixu_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Taixu_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Taixu_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Taixu_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Taixu_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Taixu_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Taixu_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Taixu_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Taixu_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Yewei_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Yewei_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Yewei_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Yewei_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Yewei_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Yewei_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Yewei_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Yewei_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_Yewei_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_Yewei_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhenZi_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhenZi_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhenZi_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhenZi_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhenZi_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhenZi_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhenZi_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhenZi_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhenZi_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhenZi_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhuYin_Boy = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhuYin_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhuYin_Girl = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhuYin_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhuYin_Loli = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhuYin_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhuYin_Man = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhuYin_Man",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_Mount_ZhuYin_Woman = {
-    BackwardLocation = T.RT_114,
+    BackwardLocation = T.RT_115,
     CameraFocal = 38.6,
     CameraName = "Char_Mount_ZhuYin_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_115,
-    Location = T.RT_116,
-    Rotation = T.RT_117,
+    ForwardLocation = T.RT_116,
+    Location = T.RT_117,
+    Rotation = T.RT_118,
     Time = 1.2
   },
   Char_RangeWeapon_Boy = {
@@ -3557,17 +3562,17 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Saoba_Boy = {
-    BackwardLocation = T.RT_118,
+    BackwardLocation = T.RT_119,
     CameraFocal = 38.6,
     CameraName = "Char_Saoba_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_119,
+    ForwardLocation = T.RT_120,
     Location = {
       260,
       255,
       86
     },
-    Rotation = T.RT_95,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Saoba_Girl = {
@@ -3593,36 +3598,36 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Saoba_Loli = {
-    BackwardLocation = T.RT_118,
+    BackwardLocation = T.RT_119,
     CameraFocal = 38.6,
     CameraName = "Char_Saoba_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_119,
+    ForwardLocation = T.RT_120,
     Location = {
       260,
       255,
       82
     },
-    Rotation = T.RT_95,
+    Rotation = T.RT_96,
     Time = 1.2
   },
   Char_Saoba_Man = {
-    BackwardLocation = T.RT_120,
+    BackwardLocation = T.RT_121,
     CameraFocal = 38.6,
     CameraName = "Char_Saoba_Man",
     Ease = 14,
-    ForwardLocation = T.RT_121,
-    Location = T.RT_122,
+    ForwardLocation = T.RT_122,
+    Location = T.RT_123,
     Rotation = T.RT_78,
     Time = 1.2
   },
   Char_Saoba_Woman = {
-    BackwardLocation = T.RT_120,
+    BackwardLocation = T.RT_121,
     CameraFocal = 38.6,
     CameraName = "Char_Saoba_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_121,
-    Location = T.RT_122,
+    ForwardLocation = T.RT_122,
+    Location = T.RT_123,
     Rotation = T.RT_78,
     Time = 1.2
   },
@@ -3677,22 +3682,22 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Shu_Boy = {
-    BackwardLocation = T.RT_123,
+    BackwardLocation = T.RT_124,
     CameraFocal = 38.6,
     CameraName = "Char_Shu_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_124,
-    Location = T.RT_125,
+    ForwardLocation = T.RT_125,
+    Location = T.RT_126,
     Rotation = T.RT_49,
     Time = 1.2
   },
   Char_Shu_Girl = {
-    BackwardLocation = T.RT_123,
+    BackwardLocation = T.RT_124,
     CameraFocal = 38.6,
     CameraName = "Char_Shu_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_124,
-    Location = T.RT_125,
+    ForwardLocation = T.RT_125,
+    Location = T.RT_126,
     Rotation = T.RT_49,
     Time = 1.2
   },
@@ -3719,22 +3724,22 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Shu_Man = {
-    BackwardLocation = T.RT_123,
+    BackwardLocation = T.RT_124,
     CameraFocal = 38.6,
     CameraName = "Char_Shu_Man",
     Ease = 14,
-    ForwardLocation = T.RT_124,
-    Location = T.RT_125,
+    ForwardLocation = T.RT_125,
+    Location = T.RT_126,
     Rotation = T.RT_49,
     Time = 1.2
   },
   Char_Shu_Woman = {
-    BackwardLocation = T.RT_123,
+    BackwardLocation = T.RT_124,
     CameraFocal = 38.6,
     CameraName = "Char_Shu_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_124,
-    Location = T.RT_125,
+    ForwardLocation = T.RT_125,
+    Location = T.RT_126,
     Rotation = T.RT_49,
     Time = 1.2
   },
@@ -3978,7 +3983,7 @@ return ReadOnly("SkinPreviewCameraData", {
       110,
       90
     },
-    Rotation = T.RT_126,
+    Rotation = T.RT_127,
     Time = 1.2
   },
   Char_Waist_Girl = {
@@ -4001,7 +4006,7 @@ return ReadOnly("SkinPreviewCameraData", {
       95
     },
     LocationOffset = T.RT_7,
-    Rotation = T.RT_126,
+    Rotation = T.RT_127,
     Time = 1.2
   },
   Char_Waist_Loli = {
@@ -4023,7 +4028,7 @@ return ReadOnly("SkinPreviewCameraData", {
       87,
       75
     },
-    Rotation = T.RT_126,
+    Rotation = T.RT_127,
     Time = 1.2
   },
   Char_Waist_Man = {
@@ -4045,7 +4050,7 @@ return ReadOnly("SkinPreviewCameraData", {
       105,
       115
     },
-    Rotation = T.RT_126,
+    Rotation = T.RT_127,
     Time = 1.2
   },
   Char_Waist_Woman = {
@@ -4067,7 +4072,7 @@ return ReadOnly("SkinPreviewCameraData", {
       105,
       115
     },
-    Rotation = T.RT_126,
+    Rotation = T.RT_127,
     Time = 1.2
   },
   Char_Woman = {
@@ -4081,33 +4086,33 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Char_Yaoren_Boy = {
-    BackwardLocation = T.RT_127,
+    BackwardLocation = T.RT_128,
     CameraFocal = 38.6,
     CameraName = "Char_Yaoren_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_128,
-    Location = T.RT_129,
-    Rotation = T.RT_130,
+    ForwardLocation = T.RT_129,
+    Location = T.RT_130,
+    Rotation = T.RT_131,
     Time = 1.2
   },
   Char_Yaoren_Girl = {
-    BackwardLocation = T.RT_127,
+    BackwardLocation = T.RT_128,
     CameraFocal = 38.6,
     CameraName = "Char_Yaoren_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_128,
-    Location = T.RT_129,
-    Rotation = T.RT_130,
+    ForwardLocation = T.RT_129,
+    Location = T.RT_130,
+    Rotation = T.RT_131,
     Time = 1.2
   },
   Char_Yaoren_Loli = {
-    BackwardLocation = T.RT_127,
+    BackwardLocation = T.RT_128,
     CameraFocal = 38.6,
     CameraName = "Char_Yaoren_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_128,
-    Location = T.RT_129,
-    Rotation = T.RT_130,
+    ForwardLocation = T.RT_129,
+    Location = T.RT_130,
+    Rotation = T.RT_131,
     Time = 1.2
   },
   Char_Yaoren_Man = {
@@ -4124,67 +4129,67 @@ return ReadOnly("SkinPreviewCameraData", {
       -100,
       185
     },
-    Location = T.RT_129,
-    Rotation = T.RT_130,
+    Location = T.RT_130,
+    Rotation = T.RT_131,
     Time = 1.2
   },
   Char_Yaoren_Woman = {
-    BackwardLocation = T.RT_127,
+    BackwardLocation = T.RT_128,
     CameraFocal = 38.6,
     CameraName = "Char_Yaoren_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_128,
-    Location = T.RT_129,
-    Rotation = T.RT_130,
+    ForwardLocation = T.RT_129,
+    Location = T.RT_130,
+    Rotation = T.RT_131,
     Time = 1.2
   },
   Char_YueShao_Boy = {
-    BackwardLocation = T.RT_131,
+    BackwardLocation = T.RT_132,
     CameraFocal = 38.6,
     CameraName = "Char_YueShao_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_132,
-    Location = T.RT_133,
+    ForwardLocation = T.RT_133,
+    Location = T.RT_134,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_YueShao_Girl = {
-    BackwardLocation = T.RT_131,
+    BackwardLocation = T.RT_132,
     CameraFocal = 38.6,
     CameraName = "Char_YueShao_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_132,
-    Location = T.RT_133,
+    ForwardLocation = T.RT_133,
+    Location = T.RT_134,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_YueShao_Loli = {
-    BackwardLocation = T.RT_131,
+    BackwardLocation = T.RT_132,
     CameraFocal = 38.6,
     CameraName = "Char_YueShao_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_132,
-    Location = T.RT_133,
+    ForwardLocation = T.RT_133,
+    Location = T.RT_134,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_YueShao_Man = {
-    BackwardLocation = T.RT_131,
+    BackwardLocation = T.RT_132,
     CameraFocal = 38.6,
     CameraName = "Char_YueShao_Man",
     Ease = 14,
-    ForwardLocation = T.RT_132,
-    Location = T.RT_133,
+    ForwardLocation = T.RT_133,
+    Location = T.RT_134,
     Rotation = T.RT_53,
     Time = 1.2
   },
   Char_YueShao_Woman = {
-    BackwardLocation = T.RT_131,
+    BackwardLocation = T.RT_132,
     CameraFocal = 38.6,
     CameraName = "Char_YueShao_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_132,
-    Location = T.RT_133,
+    ForwardLocation = T.RT_133,
+    Location = T.RT_134,
     Rotation = T.RT_53,
     Time = 1.2
   },
@@ -4373,7 +4378,7 @@ return ReadOnly("SkinPreviewCameraData", {
       300,
       100
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Bow_Girl = {
@@ -4396,7 +4401,7 @@ return ReadOnly("SkinPreviewCameraData", {
       100
     },
     LocationOffset = T.RT_7,
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Bow_Loli = {
@@ -4418,7 +4423,7 @@ return ReadOnly("SkinPreviewCameraData", {
       240,
       80
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Bow_Man = {
@@ -4440,7 +4445,7 @@ return ReadOnly("SkinPreviewCameraData", {
       290,
       125
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Bow_Woman = {
@@ -4462,7 +4467,7 @@ return ReadOnly("SkinPreviewCameraData", {
       265,
       120
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Cannon_Boy = {
@@ -4484,7 +4489,7 @@ return ReadOnly("SkinPreviewCameraData", {
       265,
       100
     },
-    Rotation = T.RT_135,
+    Rotation = T.RT_136,
     Time = 1.2
   },
   Weapon_Cannon_Girl = {
@@ -4507,7 +4512,7 @@ return ReadOnly("SkinPreviewCameraData", {
       102
     },
     LocationOffset = T.RT_7,
-    Rotation = T.RT_135,
+    Rotation = T.RT_136,
     Time = 1.2
   },
   Weapon_Cannon_Loli = {
@@ -4529,7 +4534,7 @@ return ReadOnly("SkinPreviewCameraData", {
       226.5,
       77
     },
-    Rotation = T.RT_135,
+    Rotation = T.RT_136,
     Time = 1.2
   },
   Weapon_Cannon_Man = {
@@ -4551,7 +4556,7 @@ return ReadOnly("SkinPreviewCameraData", {
       260,
       107
     },
-    Rotation = T.RT_135,
+    Rotation = T.RT_136,
     Time = 1.2
   },
   Weapon_Cannon_Woman = {
@@ -4573,7 +4578,7 @@ return ReadOnly("SkinPreviewCameraData", {
       255,
       110
     },
-    Rotation = T.RT_135,
+    Rotation = T.RT_136,
     Time = 1.2
   },
   Weapon_Claymore_Boy = {
@@ -4689,53 +4694,53 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Weapon_Crossbow_Boy = {
-    BackwardLocation = T.RT_136,
+    BackwardLocation = T.RT_137,
     CameraFocal = 38.6,
     CameraName = "Weapon_Crossbow_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_137,
-    Location = T.RT_138,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_138,
+    Location = T.RT_139,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Crossbow_Girl = {
-    BackwardLocation = T.RT_140,
+    BackwardLocation = T.RT_141,
     CameraFocal = 38.6,
     CameraName = "Weapon_Crossbow_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_141,
-    Location = T.RT_142,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_142,
+    Location = T.RT_143,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Crossbow_Loli = {
-    BackwardLocation = T.RT_143,
+    BackwardLocation = T.RT_144,
     CameraFocal = 38.6,
     CameraName = "Weapon_Crossbow_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_144,
-    Location = T.RT_145,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_145,
+    Location = T.RT_146,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Crossbow_Man = {
-    BackwardLocation = T.RT_146,
+    BackwardLocation = T.RT_147,
     CameraFocal = 38.6,
     CameraName = "Weapon_Crossbow_Man",
     Ease = 14,
-    ForwardLocation = T.RT_147,
-    Location = T.RT_148,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_148,
+    Location = T.RT_149,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Crossbow_Woman = {
-    BackwardLocation = T.RT_149,
+    BackwardLocation = T.RT_150,
     CameraFocal = 38.6,
     CameraName = "Weapon_Crossbow_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_150,
-    Location = T.RT_151,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_151,
+    Location = T.RT_152,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Dualblade_Boy = {
@@ -4752,8 +4757,8 @@ return ReadOnly("SkinPreviewCameraData", {
       158,
       95
     },
-    Location = T.RT_138,
-    Rotation = T.RT_139,
+    Location = T.RT_139,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Dualblade_Girl = {
@@ -4775,7 +4780,7 @@ return ReadOnly("SkinPreviewCameraData", {
       232,
       112
     },
-    Rotation = T.RT_139,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Dualblade_Loli = {
@@ -4797,7 +4802,7 @@ return ReadOnly("SkinPreviewCameraData", {
       200,
       92
     },
-    Rotation = T.RT_139,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Dualblade_Man = {
@@ -4819,7 +4824,7 @@ return ReadOnly("SkinPreviewCameraData", {
       315,
       135
     },
-    Rotation = T.RT_139,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Dualblade_Woman = {
@@ -4841,7 +4846,7 @@ return ReadOnly("SkinPreviewCameraData", {
       256,
       135
     },
-    Rotation = T.RT_139,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Katana_Boy = {
@@ -4962,24 +4967,24 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Weapon_Machinegun_Boy = {
-    BackwardLocation = T.RT_152,
+    BackwardLocation = T.RT_153,
     CameraFocal = 38.6,
     CameraName = "Weapon_Machinegun_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_153,
-    Location = T.RT_154,
-    Rotation = T.RT_134,
+    ForwardLocation = T.RT_154,
+    Location = T.RT_155,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Machinegun_Girl = {
-    BackwardLocation = T.RT_155,
+    BackwardLocation = T.RT_156,
     CameraFocal = 38.6,
     CameraName = "Weapon_Machinegun_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_156,
-    Location = T.RT_157,
+    ForwardLocation = T.RT_157,
+    Location = T.RT_158,
     LocationOffset = T.RT_7,
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Machinegun_Loli = {
@@ -5001,7 +5006,7 @@ return ReadOnly("SkinPreviewCameraData", {
       228,
       80
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Machinegun_Man = {
@@ -5023,7 +5028,7 @@ return ReadOnly("SkinPreviewCameraData", {
       285,
       133
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Machinegun_Woman = {
@@ -5045,57 +5050,57 @@ return ReadOnly("SkinPreviewCameraData", {
       227,
       130
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Pistol_Boy = {
-    BackwardLocation = T.RT_136,
+    BackwardLocation = T.RT_137,
     CameraFocal = 38.6,
     CameraName = "Weapon_Pistol_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_137,
-    Location = T.RT_138,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_138,
+    Location = T.RT_139,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Pistol_Girl = {
-    BackwardLocation = T.RT_140,
+    BackwardLocation = T.RT_141,
     CameraFocal = 38.6,
     CameraName = "Weapon_Pistol_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_141,
-    Location = T.RT_142,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_142,
+    Location = T.RT_143,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Pistol_Loli = {
-    BackwardLocation = T.RT_143,
+    BackwardLocation = T.RT_144,
     CameraFocal = 38.6,
     CameraName = "Weapon_Pistol_Loli",
     Ease = 14,
-    ForwardLocation = T.RT_144,
-    Location = T.RT_145,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_145,
+    Location = T.RT_146,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Pistol_Man = {
-    BackwardLocation = T.RT_146,
+    BackwardLocation = T.RT_147,
     CameraFocal = 38.6,
     CameraName = "Weapon_Pistol_Man",
     Ease = 14,
-    ForwardLocation = T.RT_147,
-    Location = T.RT_148,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_148,
+    Location = T.RT_149,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Pistol_Woman = {
-    BackwardLocation = T.RT_149,
+    BackwardLocation = T.RT_150,
     CameraFocal = 38.6,
     CameraName = "Weapon_Pistol_Woman",
     Ease = 14,
-    ForwardLocation = T.RT_150,
-    Location = T.RT_151,
-    Rotation = T.RT_139,
+    ForwardLocation = T.RT_151,
+    Location = T.RT_152,
+    Rotation = T.RT_140,
     Time = 1.2
   },
   Weapon_Polearm_Boy = {
@@ -5209,24 +5214,24 @@ return ReadOnly("SkinPreviewCameraData", {
     Time = 1.2
   },
   Weapon_Shotgun_Boy = {
-    BackwardLocation = T.RT_152,
+    BackwardLocation = T.RT_153,
     CameraFocal = 38.6,
     CameraName = "Weapon_Shotgun_Boy",
     Ease = 14,
-    ForwardLocation = T.RT_153,
-    Location = T.RT_154,
-    Rotation = T.RT_134,
+    ForwardLocation = T.RT_154,
+    Location = T.RT_155,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Shotgun_Girl = {
-    BackwardLocation = T.RT_155,
+    BackwardLocation = T.RT_156,
     CameraFocal = 38.6,
     CameraName = "Weapon_Shotgun_Girl",
     Ease = 14,
-    ForwardLocation = T.RT_156,
-    Location = T.RT_157,
+    ForwardLocation = T.RT_157,
+    Location = T.RT_158,
     LocationOffset = T.RT_7,
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Shotgun_Loli = {
@@ -5248,7 +5253,7 @@ return ReadOnly("SkinPreviewCameraData", {
       260,
       80
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Shotgun_Man = {
@@ -5270,7 +5275,7 @@ return ReadOnly("SkinPreviewCameraData", {
       260,
       128
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Shotgun_Woman = {
@@ -5292,7 +5297,7 @@ return ReadOnly("SkinPreviewCameraData", {
       270,
       127
     },
-    Rotation = T.RT_134,
+    Rotation = T.RT_135,
     Time = 1.2
   },
   Weapon_Sword_Boy = {
@@ -5309,7 +5314,7 @@ return ReadOnly("SkinPreviewCameraData", {
       230,
       115
     },
-    Location = T.RT_158,
+    Location = T.RT_159,
     Rotation = T.RT_25,
     Time = 1.2
   },
@@ -5327,7 +5332,7 @@ return ReadOnly("SkinPreviewCameraData", {
       210,
       105
     },
-    Location = T.RT_158,
+    Location = T.RT_159,
     Rotation = T.RT_25,
     Time = 1.2
   },

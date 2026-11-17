@@ -3,6 +3,9 @@ local Component = {}
 
 function Component:PrepareToBattleSingleDungeon(DungeonId, AvatarBattleInfo, CustomPreInitInfo)
   self.logger.debug("PrepareToBattle", DungeonId)
+  self.SeasonDungeonRun = CustomPreInitInfo and CustomPreInitInfo.SeasonDungeon or nil
+  self.SeasonDungeonSettlement = nil
+  self:CaptureDNASeasonTopLevel(self.SeasonDungeonRun, DungeonId)
   self.AvatarBattleInfo = AvatarBattleInfo
   GWorld.GameInstance:PreInitGameMode(CustomPreInitInfo)
   local GameMode = UE4.UGameplayStatics.GetGameMode(GWorld.GameInstance)
@@ -15,11 +18,14 @@ function Component:PrepareToBattleSingleDungeon(DungeonId, AvatarBattleInfo, Cus
 end
 
 function Component:PrepareToBattleMultiDungeon(DungeonId, AvatarBattleInfo)
+  self.SeasonDungeonRun = nil
+  self:CaptureDNASeasonTopLevel(nil, DungeonId)
   self.AvatarBattleInfo = AvatarBattleInfo
   WorldTravelSubsystem():ChangeDungeonByDungeonId(DungeonId, CommonConst.DungeonNetMode.ListenServer)
 end
 
 function Component:PrepareToBattleRegion(RegionId, StartIndex, EnterRegionType, DungeonNetMode, ForLogin, AvatarBattleInfo)
+  self.SeasonDungeonRun = nil
   print(_G.LogTag, "ZJT_ PrepareToBattleRegion ", self.CurrentRegionId, RegionId, EnterRegionType, self.StartIndex)
   self.AvatarBattleInfo = AvatarBattleInfo
   local MainReginonId = DataMgr.SubRegion[RegionId].RegionId
@@ -45,7 +51,7 @@ function Component:PrepareToBattleRegion(RegionId, StartIndex, EnterRegionType, 
   self.StartIndex = tonumber(StartIndex)
   self.EnterRegionType = EnterRegionType
   if GWorld.GameInstance then
-    GWorld.GameInstance:NotifyTBHRegionChanged(RegionId)
+    GWorld.GameInstance:NotifyAFKRegionChanged(RegionId)
   end
   self:ClearCacheByPrepareRegion()
   local SubSystem = UE4.USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, URegionDataMgrSubsystem:StaticClass())
@@ -95,6 +101,10 @@ function Component:BattleFinish(IsWin, bInterrupt)
   local CombatStatistics = PlayerController:GetCombatStatistics()
   local MaxEid = GameMode:GetBattleEid()
   local CustomInfo = GameMode:TriggerDungeonComponentFun("CustomFinishInfo", nil, IsWin) or {}
+  if self.SeasonDungeonRun then
+    CustomInfo.RunId = self.SeasonDungeonRun.RunId
+    CustomInfo.DNASeasonId = self.SeasonDungeonRun.DNASeasonId
+  end
   GameMode:FlushRewards()
   self:CallServerMethod("FinishDungeon", IsWin, TotalDamage, PlayerTime, GameTime, MaxEid, CombatStatistics, CustomInfo)
 end

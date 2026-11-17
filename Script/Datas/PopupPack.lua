@@ -114,5 +114,35 @@ return ReadOnly("PopupPack", {
     PopupPackId = 11,
     ShopItemId = 990011,
     TabId = 9
+  },
+  [12] = {
+    Desc = "Pack_Desc_PopupPack10",
+    DisplayPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/SingleIcon/T_Gacha_GiftPop_JJ01.T_Gacha_GiftPop_JJ01'",
+    Duration = 120,
+    MaxTrigger = 3,
+    Name = "Pack_Name_PopupPack1",
+    PopupPackId = 12,
+    ShopItemId = 990012,
+    TabId = 10
+  },
+  [13] = {
+    Desc = "Pack_Desc_PopupPack11",
+    DisplayPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/SingleIcon/T_Gacha_GiftPop_JJ03.T_Gacha_GiftPop_JJ03'",
+    Duration = 120,
+    MaxTrigger = 3,
+    Name = "Pack_Name_PopupPack2",
+    PopupPackId = 13,
+    ShopItemId = 990013,
+    TabId = 10
+  },
+  [14] = {
+    Desc = "Pack_Desc_PopupPack12",
+    DisplayPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/SingleIcon/T_Gacha_GiftPop_JJ04.T_Gacha_GiftPop_JJ04'",
+    Duration = 120,
+    MaxTrigger = 3,
+    Name = "Pack_Name_PopupPack3",
+    PopupPackId = 14,
+    ShopItemId = 990014,
+    TabId = 10
   }
 })

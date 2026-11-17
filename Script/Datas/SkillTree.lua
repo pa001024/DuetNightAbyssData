@@ -74,8 +74,9 @@ T.RT_37 = {
 }
 T.RT_38 = {Skill = 310003}
 T.RT_39 = {Skill = 310001}
-T.RT_40 = {Skill = 410003}
-T.RT_41 = {Skill = 510191}
+T.RT_40 = {Skill = 100004}
+T.RT_41 = {Skill = 410003}
+T.RT_42 = {Skill = 510191}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -386,7 +387,7 @@ return ReadOnly("SkillTree", {
     Skill3 = {
       [1] = {Skill = 310403},
       [2] = {Skill = 310404},
-      [3] = {Skill = 100004}
+      [3] = T.RT_40
     }
   },
   [3201] = {
@@ -423,6 +424,24 @@ return ReadOnly("SkillTree", {
       [1] = {Skill = 320203},
       [2] = {Skill = 320204},
       [3] = {Skill = 320291}
+    }
+  },
+  [3203] = {
+    CharID = 3203,
+    Skill1 = {
+      [1] = {Skill = 320301},
+      [2] = {Attr = 320301},
+      [3] = {Attr = 320302}
+    },
+    Skill2 = {
+      [1] = {Skill = 320302},
+      [2] = {Attr = 320303},
+      [3] = {Attr = 320304}
+    },
+    Skill3 = {
+      [1] = {Skill = 320303},
+      [2] = {Skill = 320304},
+      [3] = T.RT_40
     }
   },
   [3301] = {
@@ -476,7 +495,7 @@ return ReadOnly("SkillTree", {
     Skill3 = {
       [1] = {Skill = 410203},
       [2] = {Skill = 410204},
-      [3] = T.RT_40
+      [3] = T.RT_41
     }
   },
   [4103] = {
@@ -494,7 +513,7 @@ return ReadOnly("SkillTree", {
     Skill3 = {
       [1] = {Skill = 410303},
       [2] = {Skill = 410304},
-      [3] = T.RT_40
+      [3] = T.RT_41
     }
   },
   [4201] = {
@@ -548,7 +567,7 @@ return ReadOnly("SkillTree", {
     Skill3 = {
       [1] = {Skill = 430103},
       [2] = {Skill = 430104},
-      [3] = T.RT_40
+      [3] = T.RT_41
     }
   },
   [5101] = {
@@ -566,7 +585,7 @@ return ReadOnly("SkillTree", {
     Skill3 = {
       [1] = {Skill = 510103},
       [2] = {Skill = 510106},
-      [3] = T.RT_41
+      [3] = T.RT_42
     }
   },
   [5102] = {
@@ -638,7 +657,7 @@ return ReadOnly("SkillTree", {
     Skill3 = {
       [1] = {Skill = 540203},
       [2] = {Skill = 540204},
-      [3] = T.RT_41
+      [3] = T.RT_42
     }
   },
   [120101] = {

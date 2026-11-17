@@ -90,15 +90,17 @@ function SceneItemBase:WCOnEMActorDestroy(DestroyReason, GameMode)
   if not IsValid(WCSubSystem) then
     return
   end
-  if self.BpBorn and (not self:CheckManuItemRegionStorage() or DestroyReason == EDestroyReason.RecoverSubRegionDataCacheButBpBornHasAlreadyDead) then
-    return
-  end
-  if self.WorldRegionEid == "" then
-    if self.Data then
-      GWorld.logger.errorlog("Error : Actor在Destroy时没有赋值WorldRegionEid", self.UnitId, self.UnitType, self.Eid)
+  if URuntimeCommonFunctionLibrary.IsWorldCompositionEnabled(self) then
+    if self.BpBorn and (not self:CheckManuItemRegionStorage() or DestroyReason == EDestroyReason.RecoverSubRegionDataCacheButBpBornHasAlreadyDead) then
+      return
     end
-  else
-    GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, DestroyReason)
+    if self.WorldRegionEid == "" then
+      if self.Data then
+        GWorld.logger.errorlog("Error : Actor在Destroy时没有赋值WorldRegionEid", self.UnitId, self.UnitType, self.Eid)
+      end
+    else
+      GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, DestroyReason)
+    end
   end
   WCSubSystem:UnregisterEntryToWorldComposition(self)
 end

@@ -118,6 +118,12 @@ return ReadOnly("LimitedTimeResource", {
         ItemType = "Resource",
         LimitedTimeId = 7,
         ResourceId = 220
+      },
+      [8] = {
+        EndTime = LocalTimeProxy(1800090000),
+        ItemType = "Resource",
+        LimitedTimeId = 8,
+        ResourceId = 220
       }
     },
     [222] = {
@@ -157,6 +163,12 @@ return ReadOnly("LimitedTimeResource", {
         EndTime = LocalTimeProxy(1791752400),
         ItemType = "Resource",
         LimitedTimeId = 3,
+        ResourceId = 223
+      },
+      [4] = {
+        EndTime = LocalTimeProxy(1798448400),
+        ItemType = "Resource",
+        LimitedTimeId = 4,
         ResourceId = 223
       }
     },
@@ -322,6 +334,16 @@ return ReadOnly("LimitedTimeResource", {
         TransCount = 1,
         TransResourceId = 1001,
         TransType = "Rare"
+      },
+      [15] = {
+        EndTime = LocalTimeProxy(1799658000),
+        ItemType = "Resource",
+        LimitedTimeId = 15,
+        MailRemindId = 10009,
+        ResourceId = 1004,
+        TransCount = 1,
+        TransResourceId = 1001,
+        TransType = "Rare"
       }
     },
     [120001] = {
@@ -408,6 +430,22 @@ return ReadOnly("LimitedTimeResource", {
         LimitedTimeId = 1,
         MailRemindId = 10077,
         ResourceId = 120008
+      },
+      [2] = {
+        EndTime = LocalTimeProxy(1799658000),
+        ItemType = "Resource",
+        LimitedTimeId = 2,
+        MailRemindId = 10077,
+        ResourceId = 120008
+      }
+    },
+    [120009] = {
+      [1] = {
+        EndTime = LocalTimeProxy(1799658000),
+        ItemType = "Resource",
+        LimitedTimeId = 1,
+        MailRemindId = 10077,
+        ResourceId = 120009
       }
     },
     [6000002] = {
@@ -436,6 +474,12 @@ return ReadOnly("LimitedTimeResource", {
         ItemType = "Resource",
         LimitedTimeId = 3,
         ResourceId = 6000006
+      },
+      [4] = {
+        EndTime = LocalTimeProxy(1799701200),
+        ItemType = "Resource",
+        LimitedTimeId = 4,
+        ResourceId = 6000006
       }
     },
     [6000007] = {
@@ -456,6 +500,12 @@ return ReadOnly("LimitedTimeResource", {
         ItemType = "Resource",
         LimitedTimeId = 3,
         ResourceId = 6000007
+      },
+      [4] = {
+        EndTime = LocalTimeProxy(1799701200),
+        ItemType = "Resource",
+        LimitedTimeId = 4,
+        ResourceId = 6000007
       }
     }
   },
@@ -466,6 +516,12 @@ return ReadOnly("LimitedTimeResource", {
         ItemType = "Title",
         LimitedTimeId = 1,
         ResourceId = 10121
+      },
+      [2] = {
+        EndTime = LocalTimeProxy(1802206800),
+        ItemType = "Title",
+        LimitedTimeId = 2,
+        ResourceId = 10121
       }
     },
     [10122] = {
@@ -474,6 +530,12 @@ return ReadOnly("LimitedTimeResource", {
         ItemType = "Title",
         LimitedTimeId = 1,
         ResourceId = 10122
+      },
+      [2] = {
+        EndTime = LocalTimeProxy(1802206800),
+        ItemType = "Title",
+        LimitedTimeId = 2,
+        ResourceId = 10122
       }
     },
     [10123] = {
@@ -481,6 +543,12 @@ return ReadOnly("LimitedTimeResource", {
         EndTime = LocalTimeProxy(1798578000),
         ItemType = "Title",
         LimitedTimeId = 1,
+        ResourceId = 10123
+      },
+      [2] = {
+        EndTime = LocalTimeProxy(1802206800),
+        ItemType = "Title",
+        LimitedTimeId = 2,
         ResourceId = 10123
       }
     }

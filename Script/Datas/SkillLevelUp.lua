@@ -4344,6 +4344,201 @@ return ReadOnly("SkillLevelUp", {
       SkillLevel = 9
     }
   },
+  [320301] = {
+    [1] = {
+      CharBreakLevel = 1,
+      ItemId = T.RT_29,
+      ItemNum = T.RT_14,
+      SkillId = 320301,
+      SkillLevel = 1
+    },
+    [2] = {
+      CharBreakLevel = 2,
+      ItemId = T.RT_29,
+      ItemNum = T.RT_15,
+      SkillId = 320301,
+      SkillLevel = 2
+    },
+    [3] = {
+      CharBreakLevel = 3,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_16,
+      SkillId = 320301,
+      SkillLevel = 3
+    },
+    [4] = {
+      CharBreakLevel = 4,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_17,
+      SkillId = 320301,
+      SkillLevel = 4
+    },
+    [5] = {
+      CharBreakLevel = 4,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_18,
+      SkillId = 320301,
+      SkillLevel = 5
+    },
+    [6] = {
+      CharBreakLevel = 5,
+      ItemId = T.RT_37,
+      ItemNum = T.RT_19,
+      SkillId = 320301,
+      SkillLevel = 6
+    },
+    [7] = {
+      CharBreakLevel = 5,
+      ItemId = T.RT_37,
+      ItemNum = T.RT_20,
+      SkillId = 320301,
+      SkillLevel = 7
+    },
+    [8] = {
+      CharBreakLevel = 6,
+      ItemId = T.RT_38,
+      ItemNum = T.RT_21,
+      SkillId = 320301,
+      SkillLevel = 8
+    },
+    [9] = {
+      CharBreakLevel = 6,
+      ItemId = T.RT_38,
+      ItemNum = T.RT_22,
+      SkillId = 320301,
+      SkillLevel = 9
+    }
+  },
+  [320302] = {
+    [1] = {
+      CharBreakLevel = 1,
+      ItemId = T.RT_29,
+      ItemNum = T.RT_14,
+      SkillId = 320302,
+      SkillLevel = 1
+    },
+    [2] = {
+      CharBreakLevel = 2,
+      ItemId = T.RT_29,
+      ItemNum = T.RT_15,
+      SkillId = 320302,
+      SkillLevel = 2
+    },
+    [3] = {
+      CharBreakLevel = 3,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_16,
+      SkillId = 320302,
+      SkillLevel = 3
+    },
+    [4] = {
+      CharBreakLevel = 4,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_17,
+      SkillId = 320302,
+      SkillLevel = 4
+    },
+    [5] = {
+      CharBreakLevel = 4,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_18,
+      SkillId = 320302,
+      SkillLevel = 5
+    },
+    [6] = {
+      CharBreakLevel = 5,
+      ItemId = T.RT_37,
+      ItemNum = T.RT_19,
+      SkillId = 320302,
+      SkillLevel = 6
+    },
+    [7] = {
+      CharBreakLevel = 5,
+      ItemId = T.RT_37,
+      ItemNum = T.RT_20,
+      SkillId = 320302,
+      SkillLevel = 7
+    },
+    [8] = {
+      CharBreakLevel = 6,
+      ItemId = T.RT_38,
+      ItemNum = T.RT_21,
+      SkillId = 320302,
+      SkillLevel = 8
+    },
+    [9] = {
+      CharBreakLevel = 6,
+      ItemId = T.RT_38,
+      ItemNum = T.RT_22,
+      SkillId = 320302,
+      SkillLevel = 9
+    }
+  },
+  [320303] = {
+    [1] = {
+      CharBreakLevel = 1,
+      ItemId = T.RT_29,
+      ItemNum = T.RT_14,
+      SkillId = 320303,
+      SkillLevel = 1
+    },
+    [2] = {
+      CharBreakLevel = 2,
+      ItemId = T.RT_29,
+      ItemNum = T.RT_15,
+      SkillId = 320303,
+      SkillLevel = 2
+    },
+    [3] = {
+      CharBreakLevel = 3,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_16,
+      SkillId = 320303,
+      SkillLevel = 3
+    },
+    [4] = {
+      CharBreakLevel = 4,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_17,
+      SkillId = 320303,
+      SkillLevel = 4
+    },
+    [5] = {
+      CharBreakLevel = 4,
+      ItemId = T.RT_30,
+      ItemNum = T.RT_18,
+      SkillId = 320303,
+      SkillLevel = 5
+    },
+    [6] = {
+      CharBreakLevel = 5,
+      ItemId = T.RT_37,
+      ItemNum = T.RT_19,
+      SkillId = 320303,
+      SkillLevel = 6
+    },
+    [7] = {
+      CharBreakLevel = 5,
+      ItemId = T.RT_37,
+      ItemNum = T.RT_20,
+      SkillId = 320303,
+      SkillLevel = 7
+    },
+    [8] = {
+      CharBreakLevel = 6,
+      ItemId = T.RT_38,
+      ItemNum = T.RT_21,
+      SkillId = 320303,
+      SkillLevel = 8
+    },
+    [9] = {
+      CharBreakLevel = 6,
+      ItemId = T.RT_38,
+      ItemNum = T.RT_22,
+      SkillId = 320303,
+      SkillLevel = 9
+    }
+  },
   [330101] = {
     [1] = {
       CharBreakLevel = 1,

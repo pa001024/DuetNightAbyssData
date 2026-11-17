@@ -50,10 +50,14 @@ function M:Construct()
     bNeedPasteBtn = true,
     PasteKeyName = "RS",
     Events = {
+      OnTextComposing = function(self, Text)
+        self:_TrackChatInputComposition()
+      end,
       OnTextChanged = function(self, Text)
+        self:_TrackChatInputText(Text)
         if "" == Text then
           self.Btn_Sent:SetForbidden()
-        elseif self.Btn_Sent:IsChatBtnForbidden() and not ChatController:IsSendCDTimerExist(self.CurrChannel) then
+        elseif self.Btn_Sent:IsChatBtnForbidden() and not self:_IsChatValidationPending() and not ChatController:IsSendCDTimerExist(self.CurrChannel) then
           self.Btn_Sent:SetNormal()
         end
         if self.Com_Input:Utf8StrLen(Text) > self.Com_Input.TextLimit then
@@ -99,7 +103,7 @@ function M:Construct()
         self:_HandleRefreshGuildInPrivateChannel(Uid)
       end
     elseif EventId == ChatCommon.EventID.ResetSendBtn then
-      self:_HandleChatSendFailed()
+      self:_HandleChatSendFailed(...)
     elseif EventId == ChatCommon.EventID.GuildPrivateTargetDisabled then
       local Uid, TimeWrap, MsgWrap, bNeedRebuild = ...
       self:_HandleGuildPrivateTargetDisabled(Uid, TimeWrap, MsgWrap, bNeedRebuild)
@@ -259,11 +263,18 @@ function M:BtnResetOnClicked()
 end
 
 function M:OnTabSelected(TabWidget, TabItemInfo)
+  if self.CurrChannel ~= TabItemInfo.ChannelType then
+    self._PendingChatValidation = nil
+  end
+  if self.CurrChannel == ChatCommon.ChannelDef.Friend then
+    self:_PreparePrivateChatListRefresh()
+  end
   self:ResetUI()
-  if ChatModel:GetCurrentChannel() ~= TabItemInfo.ChannelType then
+  if ChatModel:GetCurrentChannel() ~= TabItemInfo.ChannelType and self.CurrChannel ~= ChatCommon.ChannelDef.Friend then
     ChatModel:SetChannelMsgCache(self.Com_Input:GetText())
   end
   self.CurrChannel = TabItemInfo.ChannelType
+  self._ChatInputNoSelection = self.CurrChannel == ChatCommon.ChannelDef.Friend or nil
   if not self._bSelectedPlayerToChat then
     ChatModel:SetCurrentFriendUid(nil)
   end
@@ -438,7 +449,8 @@ function M:OnPreviewKeyDown(MyGeo, InKeyEvent)
       [UIConst.GamePadKey.DPadDown] = function()
         if self.Group_Permission and self.Group_Permission:IsVisible() and self.SwitchCheckBox_Permission then
           local bNew = not self.SwitchCheckBox_Permission:GetChecked()
-          self.SwitchCheckBox_Permission:SetChecked(bNew, true)
+          self.SwitchCheckBox_Permission:SetChecked(bNew, false)
+          self.SwitchCheckBox_Permission:NotifyCheckStateChanged()
           return true
         end
         if self.Group_NewMessage:IsVisible() then

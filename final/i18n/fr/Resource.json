@@ -2394,7 +2394,7 @@
     "icon": "T_Resource_GachaTicket_02",
     "rarity": 5,
     "desc": "Un sablier renfermant le temps et les souvenirs. Mille éclats y scintillent, témoins des splendeurs et des âges révolus.",
-    "desc2": "« Ô fuseau du destin !\nCe que tu files n’est que sable, corde de verre et de poussière —\nSeule elle connaît ni commencement ni fin. »\n— Extrait du <I>Fuseau de la Déesse du Destin</>, poème d’un auteur anonyme"
+    "desc2": "« Ô fuseau du destin !\nCe que tu files n’est que sable, corde de verre et de poussière —\nSeule elle connaît ni commencement ni fin. »\n\n— Extrait du <I>Fuseau de la Déesse du Destin</>, poème d’un auteur anonyme"
   },
   {
     "id": 1004,
@@ -2402,7 +2402,7 @@
     "icon": "T_Resource_GachaTicket_03",
     "rarity": 5,
     "desc": "Un sablier renfermant le temps et les souvenirs. Mille éclats y scintillent, témoins des splendeurs et des âges révolus.",
-    "desc2": "« Ô fuseau du destin !\nCe que tu files n’est que sable, corde de verre et de poussière —\nSeule elle connaît ni commencement ni fin. »\n— Extrait du <I>Fuseau de la Déesse du Destin</>, poème d’un auteur anonyme"
+    "desc2": "« Ô fuseau du destin !\nCe que tu files n’est que sable, corde de verre et de poussière —\nSeule elle connaît ni commencement ni fin. »\n\n— Extrait du <I>Fuseau de la Déesse du Destin</>, poème d’un auteur anonyme"
   },
   {
     "id": 1006,
@@ -6365,6 +6365,27 @@
     ]
   },
   {
+    "id": 5001,
+    "name": "Clé standard",
+    "icon": "T_Resource_Season_Key01",
+    "rarity": 3,
+    "desc": "Permet d’ouvrir les coffres standards de la Faille cauchemardesque"
+  },
+  {
+    "id": 5002,
+    "name": "Clé supérieure",
+    "icon": "T_Resource_Season_Key02",
+    "rarity": 4,
+    "desc": "Permet d’ouvrir les coffres supérieurs de la Faille cauchemardesque"
+  },
+  {
+    "id": 5003,
+    "name": "Clé de prestige",
+    "icon": "T_Resource_Season_Key03",
+    "rarity": 5,
+    "desc": "Permet d’ouvrir les coffres de prestige de la Faille cauchemardesque"
+  },
+  {
     "id": 10001,
     "name": "Branche desséchée",
     "icon": "T_BreakRes_Wind02",
@@ -8097,10 +8118,10 @@
   {
     "id": 12103,
     "name": "Déchire-âme : Corde d’arc",
-    "icon": "T_Range_Weapon_Part02",
+    "icon": "T_Melee_Weapon_Part03",
     "rarity": 5,
     "desc": "Assemblé selon les plans du Déchire-âme, ce mécanisme tendu comme un ressort libère, d’un souffle, toute l’énergie retenue — comme une âme rompant ses chaînes.",
-    "desc2": "« Le dispositif de mise à feu — pour l’utilisateur, c’est la pièce la plus essentielle de toute arme mécanique. Peu importe la finesse du mécanisme interne : s’il ne fonctionne pas, ce n’est qu’un tas de ferraille.\nMême en tant que concepteur, je dois l’admettre... Ne me demandez pas comment je le sais, mais si ce jour-là le feu ne s’était pas déclenché, je ne serais plus là pour en parler. »\n\n— Un voyageur chevronné demeuré anonyme",
+    "desc2": "« Assez solide, avec juste ce qu’il faut de souplesse. Dans les mains d’un assassin, cela ferait une arme d’un chic... redoutable. »\n\n— Un romancier anonyme en quête d’inspiration",
     "access": [
       "Reforge"
     ]
@@ -8108,10 +8129,10 @@
   {
     "id": 12104,
     "name": "Déchire-âme : Bras d’arc supérieur",
-    "icon": "T_Range_Weapon_Part03",
+    "icon": "T_Melee_Weapon_Part01",
     "rarity": 5,
     "desc": "Conçu selon les plans du Déchire-âme, son corps courbe concentre la force avec une élégance disciplinée — une tension parfaite entre rupture et maîtrise.",
-    "desc2": "« D’accord, la Légion nous autorise à modifier nos armes dans certaines limites, mais repeindre mes armes en rose ? Là, faut pas pousser !\nQue tu sois ma sœur n’y change rien — c’est non.\nEt le petit pendentif ourson ? Lui non plus, il dégage ! »\n\n— Lynn, officière de la Légion Hyperboréenne",
+    "desc2": "« Souple, mais robuste — exactement ce qu’il faut pour fabriquer un bon arc. »\n\n— Luno, la forgeronne",
     "access": [
       "Reforge"
     ]
@@ -8119,10 +8140,10 @@
   {
     "id": 12105,
     "name": "Déchire-âme : Bras d’arc inférieur",
-    "icon": "T_Range_Weapon_Part01",
+    "icon": "T_Melee_Weapon_Part01",
     "rarity": 5,
     "desc": "Forgé selon les plans du Déchire-âme, ce conduit transporte l’élan avec une précision fluide — une flèche invisible guidée par l’instinct.",
-    "desc2": "« Je sais bien que vous aimez tous vous prendre pour des artistes, mais soyons honnêtes : vous êtes une belle bande d’idiots. L’alchimie, c’est l’alchimie ; les potions, les potions ; les croquis, les croquis. À quoi bon vous torturer avec le sens de la vie ou les conséquences de vos travaux ?\nRegardez plutôt mon nouveau fusil — pas mal, hein ? »\n\n— Nisaya, Maître d’armes des Éolipyliens",
+    "desc2": "« Souple, mais robuste — exactement ce qu’il faut pour fabriquer un bon arc. »\n\n— Luno, la forgeronne",
     "access": [
       "Reforge"
     ]
@@ -8953,6 +8974,72 @@
     ]
   },
   {
+    "id": 12181,
+    "name": "Rhapsodie d’un génie : Verrou",
+    "icon": "T_Range_Weapon_Part02",
+    "rarity": 5,
+    "desc": "Assemblé selon les plans de la Rhapsodie d’un génie, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme l’éclair d’une idée de génie devenue irrévocable.",
+    "desc2": "« Le dispositif de mise à feu — pour l’utilisateur, c’est la pièce la plus essentielle de toute arme mécanique. Peu importe la finesse du mécanisme interne : s’il ne fonctionne pas, ce n’est qu’un tas de ferraille.\nMême en tant que concepteur, je dois l’admettre... Ne me demandez pas comment je le sais, mais si ce jour-là le feu ne s’était pas déclenché, je ne serais plus là pour en parler. »\n\n— Un voyageur chevronné demeuré anonyme",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12182,
+    "name": "Rhapsodie d’un génie : Armature",
+    "icon": "T_Range_Weapon_Part03",
+    "rarity": 5,
+    "desc": "Forgée selon les plans de la Rhapsodie d’un génie, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — le génie consiste aussi à savoir improviser.",
+    "desc2": "« D’accord, la Légion nous autorise à modifier nos armes dans certaines limites, mais repeindre mes armes en rose ? Là, faut pas pousser !\nQue tu sois ma sœur n’y change rien — c’est non.\nEt le petit pendentif ourson ? Lui non plus, il dégage ! »\n\n— Lynn, officière de la Légion Hyperboréenne",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12183,
+    "name": "Rhapsodie d’un génie : Canon",
+    "icon": "T_Range_Weapon_Part01",
+    "rarity": 5,
+    "desc": "Conçu selon les plans de la Rhapsodie d’un génie, ce canon déverse les balles en rafale ; à chaque tir, le métal et le cœur du combattant s’échauffent à l’unisson, emportés par la même fièvre.",
+    "desc2": "« Je sais bien que vous aimez tous vous prendre pour des artistes, mais soyons honnêtes : vous êtes une belle bande d’idiots. L’alchimie, c’est l’alchimie ; les potions, les potions ; les croquis, les croquis. À quoi bon vous torturer avec le sens de la vie ou les conséquences de vos travaux ?\nRegardez plutôt mon nouveau fusil — pas mal, hein ? »\n\n— Nisaya, Maître d’armes des Éolipyliens",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12184,
+    "name": "Brasier d’acier : Verrou",
+    "icon": "T_Range_Weapon_Part02",
+    "rarity": 5,
+    "desc": "Assemblé selon les plans du Brasier d’acier, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme une résolution forgée au feu.",
+    "desc2": "« Le dispositif de mise à feu — pour l’utilisateur, c’est la pièce la plus essentielle de toute arme mécanique. Peu importe la finesse du mécanisme interne : s’il ne fonctionne pas, ce n’est qu’un tas de ferraille.\nMême en tant que concepteur, je dois l’admettre... Ne me demandez pas comment je le sais, mais si ce jour-là le feu ne s’était pas déclenché, je ne serais plus là pour en parler. »\n\n— Un voyageur chevronné demeuré anonyme",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12185,
+    "name": "Brasier d’acier : Armature",
+    "icon": "T_Range_Weapon_Part03",
+    "rarity": 5,
+    "desc": "Forgée selon les plans du Brasier d’acier, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — même sans balles, l’acier conserve tout son poids.",
+    "desc2": "« D’accord, la Légion nous autorise à modifier nos armes dans certaines limites, mais repeindre mes armes en rose ? Là, faut pas pousser !\nQue tu sois ma sœur n’y change rien — c’est non.\nEt le petit pendentif ourson ? Lui non plus, il dégage ! »\n\n— Lynn, officière de la Légion Hyperboréenne",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12186,
+    "name": "Brasier d’acier : Canon",
+    "icon": "T_Range_Weapon_Part01",
+    "rarity": 5,
+    "desc": "Conçu selon les plans du Brasier d’acier, ce canon déverse les balles dans une rafale brûlante — à chaque tir, le métal et le cœur du combattant s’embrasent d’un même feu.",
+    "desc2": "« Je sais bien que vous aimez tous vous prendre pour des artistes, mais soyons honnêtes : vous êtes une belle bande d’idiots. L’alchimie, c’est l’alchimie ; les potions, les potions ; les croquis, les croquis. À quoi bon vous torturer avec le sens de la vie ou les conséquences de vos travaux ?\nRegardez plutôt mon nouveau fusil — pas mal, hein ? »\n\n— Nisaya, Maître d’armes des Éolipyliens",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
     "id": 15001,
     "name": "Utilisé pour fabriquer et améliorer les Armes de calamité",
     "icon": "T_Range_Weapon_Part03",
@@ -9038,8 +9125,8 @@
   },
   {
     "id": 15008,
-    "name": "Prototype : Nocturne – Katana",
-    "icon": "T_Range_Weapon_Part01",
+    "name": "Prototype : Ignorance des limites",
+    "icon": "T_Weapon_Katana_Zaie",
     "rarity": 5,
     "desc": "L’un des prototypes légendaires à l’origine des Armes de calamité.\nSon destin fut amer comme l’absinthe, acéré comme une épée à double tranchant.\nObtenu par des moyens spéciaux. Peut servir à la fusion des Armes de calamité.",
     "desc2": "Le Père Ask déclara : « Regardez ces êtres que vous avez créés, ceux à qui le cycle des renaissances fut refusé. Ils ne peuvent triompher de la souffrance. Leurs larmes les aveuglent. Ils dérivent sur les eaux salées, chancellent dans les rues comme au cœur des cités.\nJe n’ai fait que les aider à lever la main. Vous ne les avez ni plaints, ni aimés, ni protégés. Alors je l’ai fait à votre place. En quoi ai-je eu tort ? »\n \n— Légende tribale d’Askard",
@@ -13675,8 +13762,8 @@
             -30690
           ],
           [
-            -19460,
-            -78480
+            -19405,
+            -78585
           ],
           [
             1530,
@@ -14299,7 +14386,7 @@
     "id": 41027,
     "name": "Acclamer",
     "icon": "T_Resource_Gesture_WellDone",
-    "rarity": 4,
+    "rarity": 5,
     "desc": "Un geste du quotidien servant à acclamer."
   },
   {
@@ -14653,6 +14740,20 @@
     "desc": "RESOURCE_DESC_41077"
   },
   {
+    "id": 41078,
+    "name": "RESOURCE_NAME_41078",
+    "icon": "",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_41078"
+  },
+  {
+    "id": 41079,
+    "name": "RESOURCE_NAME_41079",
+    "icon": "",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_41079"
+  },
+  {
     "id": 42001,
     "name": "Nexus mécanique : Fléau des Souillures",
     "icon": "T_Icon_CentralSquare_Equip01",
@@ -14667,6 +14768,13 @@
     "rarity": 4,
     "desc": "Un dispositif mécanique quadrangulaire d’une conception aussi complexe que raffinée, forgé selon des techniques perdues de la Secte Jishu.\nSon cœur énergétique libère une puissante aspiration capable de dissiper les désastres de la Poussière-corrompue engendrés par le Fléau de Zhuyin.",
     "desc2": "« Taixu naquit aux origines du chaos primordial, sans forme ni couleur, emplissant les six directions de toute chose. Lorsque le Fléau de Zhuyin le souilla, ses impuretés se figèrent et s’abattirent, donnant naissance à la Poussière-corrompue...\nComment ? Tu voudrais que je passe les principes et que j’aille directement au mode d’emploi ? Quelle impatience... vraiment, la jeunesse manque de constance. »\n\n— Maître Gongshang, mécanicien de la Secte Jishu"
+  },
+  {
+    "id": 49982,
+    "name": "RESOURCE_NAME_49982",
+    "icon": "T_Mounts_Gesture_0603",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_49982"
   },
   {
     "id": 49983,
@@ -15331,6 +15439,22 @@
     "select": 5011
   },
   {
+    "id": 110078,
+    "name": "Coffret de sélection d’apparence – Lueur astrale II",
+    "icon": "T_Pack_Christmas03",
+    "rarity": 5,
+    "desc": "Permet de choisir une apparence parmi les personnages suivants : Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm – Née des flammes ou Yuming.",
+    "select": 5012
+  },
+  {
+    "id": 110079,
+    "name": "Coffret de sélection de cristaux V",
+    "icon": "T_Pack_ZaieRes03",
+    "rarity": 5,
+    "desc": "Après utilisation, permet de choisir un matériau parmi Cristal Anémo, Cristal Électro, Cristal Pyro, Cristal Lumino, Cristal Hydro et Cristal Umbro.",
+    "select": 4011
+  },
+  {
     "id": 120001,
     "name": "Bon d’Héritage paternel",
     "icon": "T_Resource_DiscountTicket_01",
@@ -15385,6 +15509,13 @@
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
     "desc": "Réduction de 300 Gemmes de Phoxène pour tout achat d’au moins 1 280 Gemmes de Phoxène"
+  },
+  {
+    "id": 120009,
+    "name": "RESOURCE_NAME_120009",
+    "icon": "T_Resource_DiscountTicket_01",
+    "rarity": 5,
+    "desc": "Réduction de 360 Gemmes de Phoxène pour tout achat d’au moins 480 Gemmes de Phoxène"
   },
   {
     "id": 1001101,
@@ -18434,8 +18565,8 @@
         "srId": 107001,
         "pos": [
           [
-            -3893,
-            -20848
+            140,
+            141
           ]
         ]
       }
@@ -18453,8 +18584,8 @@
         "srId": 107001,
         "pos": [
           [
-            -3651,
-            -20930
+            -12,
+            -9
           ]
         ]
       }
@@ -18472,8 +18603,8 @@
         "srId": 107001,
         "pos": [
           [
-            -3468,
-            -20820
+            -3888,
+            -20843
           ]
         ]
       }
@@ -18491,8 +18622,8 @@
         "srId": 107001,
         "pos": [
           [
-            -2886,
-            -19034
+            -2912,
+            -19099
           ]
         ]
       }
@@ -18510,8 +18641,46 @@
         "srId": 107001,
         "pos": [
           [
-            -3798,
-            -18787
+            -3771,
+            -18783
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2000140,
+    "name": "Hymne aux Neuf Dieux (extrait)",
+    "icon": "T_Read_01",
+    "rarity": 3,
+    "desc": "《九神颂歌·节选》描述，【待包装】",
+    "desc2": "Des racines d’or enlacent la terre, Saeculum écrit le chapitre de l’éternité,\nLa vie bourgeonne au bout des branches, et le Dieu primordial veille sur la première lumière de toute chose.\n \nLe feu écarlate éclaire les chemins encore à venir, Aegis proclame le manifeste du futur,\nVeillant au bout du temps, le Dieu de l’Avenir ouvre la porte de demain.\n \nSous le voile nocturne d’un bleu profond tourne une mer d’étoiles, Meteoron consigne les lois du firmament,\nIl transmet les enseignements de la nature et de la philosophie, et le Dieu des Étoiles légifère au cœur de l’espace profond.\n \nLes eaux turquoise lavent la douleur, Pneuma chasse l’ombre de la mort,\nLes flots de consolation et de guérison s’écoulent, et la Déesse de la Santé veille sur la paix des mortels.\n \nLe soleil blanc trône au-dessus du monde, Adytum guide la foi et la morale,\nLa lumière pénètre les vallées obscures du cœur, et le Dieu de la Lumière montre la voie aux égarés.\n \nL’ombre orangée traverse rues et ruelles, Drachma fixe la mesure de la prospérité,\nLe commerce circule sous les lumières des villes, et le Dieu des Richesses fait prospérer les rues et les foyers.\n \nLe vent vert tourne les pages du monde, Logos y inscrit l’étincelle de l’inspiration,\nLes arts et la création croissent au gré du vent, et le Dieu de la Connaissance change la voix du cœur en chant.\n \nLa foudre violette trempe le marteau d’acier, Dioptra forge l’ossature des machines,\nLes coups des artisans grondent comme le tonnerre, et la Déesse des Artisans fait chanter ensemble les rouages et les étoiles.\n \nLa lune d’argent trône dans le ciel et contemple le monde, Fusa tisse les fils du destin,\n<H>Première à se révéler, dernière à se manifester, elle veille sur tous les êtres, et la Déesse du Destin empêche la vie de se perdre dans les brumes.</>\n \nÔ Neuf Dieux, puissent vos noms être chantés durant mille milliards d’années,\nPuissions-nous ne jamais perdre notre chemin dans le monde des mortels.",
+    "source": [
+      {
+        "srId": 108101,
+        "pos": [
+          [
+            14320,
+            -6540
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2000141,
+    "name": "Traité du rituel de tissage des rêves — Chapitre I",
+    "icon": "T_Read_01",
+    "rarity": 3,
+    "desc": "《筑梦仪式通论·第一章》描述，【待包装】",
+    "desc2": "Le rituel de tissage des rêves est le rituel fondamental par lequel les tisseurs de rêves d’Élysium, avec l’autorisation de Fusa, divinité du Destin, utilisent la mélodie ou le chant comme médium afin de pénétrer dans le royaume des rêves et d’y exercer la magie onirique.\n \nLes pratiquants doivent retenir ceci : la mélodie et le chant ne sont pas de simples accompagnements, mais le fil conducteur par lequel la volonté et la magie du tisseur de rêves pénètrent dans le rêve. La réussite du rituel dépend de sa maîtrise de la mélodie, de sa sensibilité aux rêves et de la stabilité de son âme.\n \nSelon le degré de maîtrise du tisseur de rêves, le rituel se divise en trois degrés.\n \nPremier degré du rituel de tissage des rêves : Observation du rêve.\n \nCe rituel permet au tisseur de rêves d’entrer dans le rêve d’autrui afin de l’observer. À ce degré, le principe fondamental est « entrer dans le rêve sans le troubler » : le pratiquant ne peut qu’observer les scènes et l’évolution du rêve, sans interagir avec les personnes présentes ni intervenir dans les événements qui s’y déroulent. Les apprentis doivent d’abord apprendre à stabiliser leur propre mélodie afin de ne pas se perdre dans les images oniriques d’autrui.\n \nDeuxième degré du rituel de tissage des rêves : Tissage du rêve.\n \nCe rituel permet au tisseur de rêves de tisser un rêve pour autrui et d’en modifier le contenu. À ce degré, il est capable de guider les images oniriques par la mélodie et de remodeler la structure du rêve, mais doit toujours respecter scrupuleusement l’éthique des rêves et les limites du rituel. <H>Ceux qui maîtrisent le deuxième degré du rituel de tissage des rêves remplissent les conditions pour devenir des prêtres spéciaux appelés « Chantres ».</> Le titre de Chantre n’est pas seulement un rang parmi les tisseurs de rêves : il désigne également la charge d’écouter, de guider et de protéger les rêves.\n \nTroisième degré du rituel de tissage des rêves : Rêve partagé et oracle.\n \nCe rituel permet au tisseur de rêves de tisser simultanément un même rêve pour plusieurs personnes, reliant les âmes de tous les participants au sein d’un rêve commun afin qu’ils puissent entendre les enseignements et les révélations des dieux. Ce degré exige une maîtrise exceptionnelle de la magie mélodique ainsi qu’une âme capable d’en supporter le poids, et seuls de très rares tisseurs de rêves sont aptes à le diriger. Les pratiquants ne doivent jamais tenter ce rituel de leur propre initiative ; tout rituel de troisième degré doit faire l’objet d’un examen rigoureux et d’une supervision stricte.\n \nEn somme, le rituel de tissage des rêves progresse de l’observation au tissage, puis du tissage au rêve partagé. Ces trois degrés se succèdent et chacun possède ses propres prérogatives. Les apprentis doivent progresser dans l’ordre et ne jamais pratiquer un rituel d’un degré supérieur au leur.",
+    "source": [
+      {
+        "srId": 108101,
+        "pos": [
+          [
+            13940,
+            -5160
           ]
         ]
       }
@@ -18906,6 +19075,102 @@
   {
     "id": 3101411,
     "name": "Traversée de la Mer du Silence",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101501,
+    "name": "Lettre à un ami",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101502,
+    "name": "Sous l’essence",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101503,
+    "name": "Au cœur des montagnes",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101504,
+    "name": "Enquête",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101505,
+    "name": "La voie perdue",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101506,
+    "name": "Errance sans fin",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101507,
+    "name": "Parc d’attractions en ruines",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101508,
+    "name": "Le Lapin blanc écarlate",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101509,
+    "name": "Carcasse d’acier",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101510,
+    "name": "Écho frémissant",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101511,
+    "name": "Les abandonnés",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+    "desc2": "« Lorsque vos doigts effleurent les touches, les notes s’éveillent — chuchotement du vent, soupir du temps, bruissement secret des pousses nouvelles sous la terre.\nElles donnent voix aux histoires anciennes, aux vœux inachevés des héros, aux récits jamais confiés au papier.\nElles témoignent de tout ce qui a un jour existé sur cette terre. »\n\n— Lirico, la ménestrelle"
+  },
+  {
+    "id": 3101512,
+    "name": "Le Paradis n’est plus",
     "icon": "T_Piano_Shop2",
     "rarity": 2,
     "desc": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
@@ -26848,6 +27113,14 @@
     "desc2": "« Fuyez ! C’est le Maître de l’Amorce ! »\n\n— Un pêcheur chevronné prenant ses jambes à son cou"
   },
   {
+    "id": 5210500,
+    "name": "Pour les pêcher tous",
+    "icon": "T_FishingLure_Special_4",
+    "rarity": 4,
+    "desc": "Appât légendaire qui, lors de la pêche automatique, garantit une pêche réussie quel que soit le niveau. Un outil dont rêve tout pêcheur.",
+    "desc2": "« Un pêcheur ne rentre jamais bredouille. C’est une conviction, une fierté de maître. La bourriche peut être vide, mais pas le cœur. Si le cœur est plein, alors le vent est poisson, la lune est poisson, et même l’ombre de la canne peut en être un. »\n \n— Un maître pêcheur ayant atteint la Voie par la pêche"
+  },
+  {
     "id": 6000001,
     "name": "Bon de Printemps éternel",
     "icon": "T_Coin_ActivityZhiliu01",
@@ -27473,6 +27746,506 @@
     "rarity": 1,
     "access": [
       "Quêtes"
+    ]
+  },
+  {
+    "id": 7000000,
+    "name": "EXP de transcendance",
+    "icon": "T_Resource_Season_Exp02",
+    "rarity": 5,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7000001,
+    "name": "Clé de talent",
+    "icon": "T_Resource_Season_TalentKey04",
+    "rarity": 5,
+    "access": [
+      "Augmenter le niveau de transcendance"
+    ]
+  },
+  {
+    "id": 7000002,
+    "name": "Clé d’amélioration I",
+    "icon": "T_Resource_Season_TalentKey01",
+    "rarity": 3,
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7000003,
+    "name": "Clé d’amélioration II",
+    "icon": "T_Resource_Season_TalentKey02",
+    "rarity": 4,
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7000004,
+    "name": "Clé d’amélioration III",
+    "icon": "T_Resource_Season_TalentKey03",
+    "rarity": 5,
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7000005,
+    "name": "Carnet de voyage",
+    "icon": "T_Resource_Season_Exp01",
+    "rarity": 5,
+    "desc": "Consigne les différentes activités du Chasseur de Phoxène au fil de son voyage. Peut être utilisé pour améliorer les bonus de voyage.",
+    "access": [
+      "Accomplir des quêtes de voyage"
+    ]
+  },
+  {
+    "id": 7000101,
+    "name": "Pièce de la Faille",
+    "icon": "T_Resource_Season_Coin01",
+    "rarity": 3,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Accomplir des quêtes de voyage"
+    ]
+  },
+  {
+    "id": 7000102,
+    "name": "Métal de transcendance",
+    "icon": "T_Resource_Season_Sell01",
+    "rarity": 3,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Démanteler l’équipement transcendant"
+    ]
+  },
+  {
+    "id": 7000103,
+    "name": "Cristal de transcendance",
+    "icon": "T_Resource_Season_Sell02",
+    "rarity": 4,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Démanteler l’équipement transcendant"
+    ]
+  },
+  {
+    "id": 7000104,
+    "name": "Pierre brute de perfectionnement",
+    "icon": "T_Resource_Season_Refine01",
+    "rarity": 5,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Accomplir des quêtes de voyage"
+    ]
+  },
+  {
+    "id": 7000105,
+    "name": "Cristal de perfectionnement",
+    "icon": "T_Resource_Season_Refine02",
+    "rarity": 10,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Accomplir des quêtes de voyage"
+    ]
+  },
+  {
+    "id": 7000106,
+    "name": "Sceau iridescent",
+    "icon": "T_Resource_Season_Socket01",
+    "rarity": 10,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Accomplir des quêtes de voyage"
+    ]
+  },
+  {
+    "id": 7001001,
+    "name": "RESOURCE_NAME_7001001",
+    "icon": "T_Season_Gem_Piece01",
+    "rarity": 1
+  },
+  {
+    "id": 7001002,
+    "name": "RESOURCE_NAME_7001002",
+    "icon": "T_Season_General",
+    "rarity": 5,
+    "access": [
+      "Missions (« Au pays des rêves »)",
+      "Faille en spirale (« Au pays des rêves »)",
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001003,
+    "name": "RESOURCE_NAME_7001003",
+    "icon": "T_Season_DG_0703_06",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001003",
+    "access": [
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001004,
+    "name": "RESOURCE_NAME_7001004",
+    "icon": "T_Season_DG_0703_05",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001004",
+    "access": [
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001005,
+    "name": "RESOURCE_NAME_7001005",
+    "icon": "T_Season_DG_0703_02",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001005",
+    "access": [
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001006,
+    "name": "RESOURCE_NAME_7001006",
+    "icon": "T_Season_DG_0703_04",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001006",
+    "access": [
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001007,
+    "name": "RESOURCE_NAME_7001007",
+    "icon": "T_Season_DG_0703_03",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001007",
+    "access": [
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001008,
+    "name": "RESOURCE_NAME_7001008",
+    "icon": "T_Season_DG_0703_01",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001008",
+    "access": [
+      "Faille cauchemardesque (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001101,
+    "name": "RESOURCE_NAME_7001101",
+    "icon": "T_Season_Gem_Red01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001101",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001102,
+    "name": "RESOURCE_NAME_7001102",
+    "icon": "T_Season_Gem_Red02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001102",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001103,
+    "name": "RESOURCE_NAME_7001103",
+    "icon": "T_Season_Gem_Red03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001103",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001104,
+    "name": "RESOURCE_NAME_7001104",
+    "icon": "T_Season_Gem_Red04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001104",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001105,
+    "name": "RESOURCE_NAME_7001105",
+    "icon": "T_Season_Gem_Red05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001105",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001201,
+    "name": "RESOURCE_NAME_7001201",
+    "icon": "T_Season_Gem_Blue01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001201",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001202,
+    "name": "RESOURCE_NAME_7001202",
+    "icon": "T_Season_Gem_Blue02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001202",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001203,
+    "name": "RESOURCE_NAME_7001203",
+    "icon": "T_Season_Gem_Blue03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001203",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001204,
+    "name": "RESOURCE_NAME_7001204",
+    "icon": "T_Season_Gem_Blue04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001204",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001205,
+    "name": "RESOURCE_NAME_7001205",
+    "icon": "T_Season_Gem_Blue05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001205",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001301,
+    "name": "RESOURCE_NAME_7001301",
+    "icon": "T_Season_Gem_Green01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001301",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001302,
+    "name": "RESOURCE_NAME_7001302",
+    "icon": "T_Season_Gem_Green02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001302",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001303,
+    "name": "RESOURCE_NAME_7001303",
+    "icon": "T_Season_Gem_Green03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001303",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001304,
+    "name": "RESOURCE_NAME_7001304",
+    "icon": "T_Season_Gem_Green04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001304",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001305,
+    "name": "RESOURCE_NAME_7001305",
+    "icon": "T_Season_Gem_Green05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001305",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001401,
+    "name": "RESOURCE_NAME_7001401",
+    "icon": "T_Season_Gem_Purple01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001401",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001402,
+    "name": "RESOURCE_NAME_7001402",
+    "icon": "T_Season_Gem_Purple02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001402",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001403,
+    "name": "RESOURCE_NAME_7001403",
+    "icon": "T_Season_Gem_Purple03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001403",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001404,
+    "name": "RESOURCE_NAME_7001404",
+    "icon": "T_Season_Gem_Purple04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001404",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001405,
+    "name": "RESOURCE_NAME_7001405",
+    "icon": "T_Season_Gem_Purple05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001405",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001501,
+    "name": "RESOURCE_NAME_7001501",
+    "icon": "T_Season_Gem_Yellow01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001501",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001502,
+    "name": "RESOURCE_NAME_7001502",
+    "icon": "T_Season_Gem_Yellow02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001502",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001503,
+    "name": "RESOURCE_NAME_7001503",
+    "icon": "T_Season_Gem_Yellow03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001503",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001504,
+    "name": "RESOURCE_NAME_7001504",
+    "icon": "T_Season_Gem_Yellow04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001504",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001505,
+    "name": "RESOURCE_NAME_7001505",
+    "icon": "T_Season_Gem_Yellow05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001505",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001601,
+    "name": "RESOURCE_NAME_7001601",
+    "icon": "T_Season_Gem_Black01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001601",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001602,
+    "name": "RESOURCE_NAME_7001602",
+    "icon": "T_Season_Gem_Black02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001602",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001603,
+    "name": "RESOURCE_NAME_7001603",
+    "icon": "T_Season_Gem_Black03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001603",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001604,
+    "name": "RESOURCE_NAME_7001604",
+    "icon": "T_Season_Gem_Black04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001604",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
+    ]
+  },
+  {
+    "id": 7001605,
+    "name": "RESOURCE_NAME_7001605",
+    "icon": "T_Season_Gem_Black05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001605",
+    "access": [
+      "Faille en spirale (« Au pays des rêves »)"
     ]
   },
   {

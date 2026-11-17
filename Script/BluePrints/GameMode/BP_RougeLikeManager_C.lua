@@ -16,6 +16,7 @@ function BP_RougeLikeManager_C:ReceiveBeginPlay()
   local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
   GameInstance:SetRougeLikeManager(self)
   GWorld.RougeLikeManager = self
+  self.HasRequestedExit = false
   self.IsLoading = true
   self:RefreshRougeInfo()
   local LevelLoaderClass = LoadClass("/Game/BluePrints/Common/Level/BP_Rougelike_LevelLoader.BP_Rougelike_LevelLoader_C")
@@ -325,10 +326,17 @@ function BP_RougeLikeManager_C:SpawnRoomShops()
 end
 
 function BP_RougeLikeManager_C:HalfWayOut()
-  local Avatar = GWorld:GetAvatar()
-  if Avatar then
-    Avatar:ExitDungeon()
+  if self.HasRequestedExit then
+    return
   end
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar then
+    return
+  end
+  self.HasRequestedExit = true
+  local DungeonId = GWorld.GameInstance and GWorld.GameInstance:GetCurrentDungeonId() or 0
+  Avatar:SendTaskbarDungeonFinish(DungeonId)
+  Avatar:ExitDungeon()
 end
 
 function BP_RougeLikeManager_C:ShowRougeLikeError(Text)

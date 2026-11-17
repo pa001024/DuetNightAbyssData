@@ -65,85 +65,86 @@ T.RT_31 = {"Blink"}
 T.RT_32 = {101401}
 T.RT_33 = {500041}
 T.RT_34 = {510019, 5100192}
-T.RT_35 = {
+T.RT_35 = {Forge = 100003}
+T.RT_36 = {
   "BossSaiqi_Story_Die"
 }
-T.RT_36 = {"Close"}
-T.RT_37 = {
+T.RT_37 = {"Close"}
+T.RT_38 = {
   "Idle",
   "Yuming_Story_Rest_Loop",
   "Yuming_Story_Weak_Loop",
   "Onground01_Loop"
 }
-T.RT_38 = {
+T.RT_39 = {
   "Idle_Speak01_fu"
 }
-T.RT_39 = {
+T.RT_40 = {
   "Feina_Story_Lieidle"
 }
-T.RT_40 = {"None"}
-T.RT_41 = {
+T.RT_41 = {"None"}
+T.RT_42 = {
   "Sit_Talk03_Loop"
 }
-T.RT_42 = {
+T.RT_43 = {
   "sit_Complacent_Loop"
 }
-T.RT_43 = {500016}
-T.RT_44 = {
+T.RT_44 = {500016}
+T.RT_45 = {
   "Idle_Speak01"
 }
-T.RT_45 = {
+T.RT_46 = {
   "Talk01_Loop"
 }
-T.RT_46 = {
+T.RT_47 = {
   "Angry01_Loop"
 }
-T.RT_47 = {101201}
-T.RT_48 = {500027}
-T.RT_49 = {102401}
-T.RT_50 = {"Beg_Loop"}
-T.RT_51 = {
+T.RT_48 = {101201}
+T.RT_49 = {500027}
+T.RT_50 = {102401}
+T.RT_51 = {"Beg_Loop"}
+T.RT_52 = {
   "Lilikou_Story_Playlyre_Loop"
 }
-T.RT_52 = {"Pray_Loop"}
-T.RT_53 = {
+T.RT_53 = {"Pray_Loop"}
+T.RT_54 = {
   "Salute_Loop"
 }
-T.RT_54 = {
+T.RT_55 = {
   "WuYou_Atp_Idle",
   "Wuyou_Atp_random1",
   "Wuyou_Atp_random2",
   "Wuyou_Atp_Born02",
   "Wuyou_Atp_Afraid"
 }
-T.RT_55 = {513014}
-T.RT_56 = {
+T.RT_56 = {513014}
+T.RT_57 = {
   "Tentacle_Idle01"
 }
-T.RT_57 = {
+T.RT_58 = {
   "Tentacle_Idle02"
 }
-T.RT_58 = {
+T.RT_59 = {
   "Nvzhu_Story_LieDown"
 }
-T.RT_59 = {
+T.RT_60 = {
   "Sit",
   "Sit",
   "Pose"
 }
-T.RT_60 = {903001}
-T.RT_61 = {903101}
-T.RT_62 = {"Shop"}
-T.RT_63 = {ExploreBadgeShop = 100002}
-T.RT_64 = {ImpressionShop = 100002}
-T.RT_65 = {FishingShop = 100002}
-T.RT_66 = {TheaDonate = 100040, TheaOnline = 50004}
-T.RT_67 = {"Bai_Idle"}
-T.RT_68 = {RLBShop = 60000, RLTShop = 60001}
-T.RT_69 = {
+T.RT_61 = {903001}
+T.RT_62 = {903101}
+T.RT_63 = {"Shop"}
+T.RT_64 = {ExploreBadgeShop = 100002}
+T.RT_65 = {ImpressionShop = 100002}
+T.RT_66 = {FishingShop = 100002}
+T.RT_67 = {TheaDonate = 100040, TheaOnline = 50004}
+T.RT_68 = {"Bai_Idle"}
+T.RT_69 = {RLBShop = 60000, RLTShop = 60001}
+T.RT_70 = {
   "Entertainment"
 }
-T.RT_70 = {"Sit03_Idle"}
+T.RT_71 = {"Sit03_Idle"}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -217,7 +218,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10003",
     NpcType = "Show",
     RelatedTalks = {900301},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Heitao/BP_NPC_Heitao",
     UnitId = 81101,
@@ -233,7 +234,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10034",
     NpcType = "Show",
     RelatedTalks = {903201},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Fuluo/BP_NPC_Fuluo",
     UnitId = 81102,
@@ -249,7 +250,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10027",
     NpcType = "Show",
     RelatedTalks = {9023012, 9023011},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Tuosi/BP_NPC_Tuosi01",
     UnitId = 81103,
@@ -265,7 +266,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10008",
     NpcType = "Show",
     RelatedTalks = {902901},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Baonu/BP_NPC_Baonu",
     UnitId = 81501,
@@ -281,7 +282,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10030",
     NpcType = "Show",
     RelatedTalks = {902501},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Nifu/BP_NPC_Nifu",
     UnitId = 81502,
@@ -297,7 +298,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10026",
     NpcType = "Show",
     RelatedTalks = {902701},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kezhou/BP_NPC_Kezhou",
     UnitId = 81503,
     UnitName = "UI_CHAR_NAME_1503"
@@ -311,8 +312,8 @@ return ReadOnly("Npc", {
     ModelId = 1504,
     MouthProfile = "LipSync_10033",
     NpcType = "Show",
-    RelatedTalks = T.RT_60,
-    ShowAnimationId = T.RT_59,
+    RelatedTalks = T.RT_61,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Suyi/BP_NPC_Suyi",
     UnitId = 81504,
@@ -328,7 +329,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10010",
     NpcType = "Show",
     RelatedTalks = {901501},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Feena/BP_NPC_Feina",
     UnitId = 81801,
@@ -344,7 +345,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10011",
     NpcType = "Show",
     RelatedTalks = {900401},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Shuimu/BP_NPC_Shuimu",
     UnitId = 82101,
@@ -359,7 +360,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10008",
     NpcType = "Show",
     RelatedTalks = {903301},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Eve/BP_NPC_Eve",
     UnitId = 82102,
@@ -375,7 +376,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10012",
     NpcType = "Show",
     RelatedTalks = {900501},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhangyu/BP_NPC_Zhangyu",
     UnitId = 82301,
@@ -391,7 +392,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10023",
     NpcType = "Show",
     RelatedTalks = {901101},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Baiheng/BP_NPC_Baiheng",
     UnitId = 82401,
@@ -407,7 +408,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10013",
     NpcType = "Show",
     RelatedTalks = {901301},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Linen/BP_NPC_Linen",
     UnitId = 83101,
@@ -423,7 +424,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10014",
     NpcType = "Show",
     RelatedTalks = {901401},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Xier/BP_NPC_Xier",
     UnitId = 83102,
@@ -439,7 +440,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10028",
     NpcType = "Show",
     RelatedTalks = {901801},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Yeer/BP_NPC_Yeer",
     UnitId = 83103,
@@ -455,7 +456,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10008",
     NpcType = "Show",
     RelatedTalks = {903401},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Falu/BP_NPC_FaluNew",
     UnitId = 83104,
@@ -471,7 +472,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10019",
     NpcType = "Show",
     RelatedTalks = {900601},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Haier/BP_NPC_Haier",
     UnitId = 83201,
     UnitName = "UI_CHAR_NAME_3201"
@@ -485,12 +486,27 @@ return ReadOnly("Npc", {
     ModelId = 3202,
     MouthProfile = "LipSync_10007",
     NpcType = "Show",
-    RelatedTalks = T.RT_61,
-    ShowAnimationId = T.RT_59,
+    RelatedTalks = T.RT_62,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kamila/BP_NPC_KamiNew",
     UnitId = 83202,
     UnitName = "UI_CHAR_NAME_3202"
+  },
+  [83203] = {
+    Camp = "NPC",
+    CharId = 3203,
+    CollisionLevel = 999,
+    MailSender = "卡嘉（看板娘）",
+    ModelId = 3203,
+    MouthProfile = "LipSync_10008",
+    NpcType = "Show",
+    RelatedTalks = {903203},
+    ShowAnimationId = T.RT_60,
+    SpecialSit = "Sit02",
+    UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kajia/BP_NPC_Kajia",
+    UnitId = 83203,
+    UnitName = "UI_CHAR_NAME_3203"
   },
   [83301] = {
     Camp = "NPC",
@@ -502,7 +518,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10029",
     NpcType = "Show",
     RelatedTalks = {901701},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Maerjie/BP_NPC_Maer",
     UnitId = 83301,
@@ -518,7 +534,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10022",
     NpcType = "Show",
     RelatedTalks = {9024012, 9024011},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Lise/BP_NPC_Lise",
     UnitId = 84101,
@@ -534,7 +550,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10024",
     NpcType = "Show",
     RelatedTalks = {902601},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhiliu/BP_NPC_Zhiliu",
     UnitId = 84102,
@@ -546,10 +562,10 @@ return ReadOnly("Npc", {
     CollisionLevel = 999,
     MailSender = "sp黎瑟（看板娘）",
     ModelId = 4103,
-    MouthProfile = "LipSync_10022",
+    MouthProfile = "LipSync_10008",
     NpcType = "Show",
     RelatedTalks = {904103},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Lise01/BP_NPC_SPLise",
     UnitId = 84103,
@@ -565,7 +581,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10025",
     NpcType = "Show",
     RelatedTalks = {900701},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Yuming/BP_NPC_Yuming",
     UnitId = 84201,
@@ -581,7 +597,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10005",
     NpcType = "Show",
     RelatedTalks = {900801},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Landi/BP_NPC_Landi",
     UnitId = 84202,
@@ -598,7 +614,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10004",
     NpcType = "Show",
     RelatedTalks = {900901},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Xibi/BP_NPC_Xibi",
     UnitId = 84301,
@@ -614,7 +630,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10017",
     NpcType = "Show",
     RelatedTalks = {901201},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Songlu/BP_NPC_Songlu",
     UnitId = 85101,
     UnitName = "UI_Npc_Name_Songlu"
@@ -629,7 +645,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10009",
     NpcType = "Show",
     RelatedTalks = {901601},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/OutSide/BP_NPC_Aote",
     UnitId = 85102,
@@ -645,7 +661,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10008",
     NpcType = "Show",
     RelatedTalks = {901001},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Saiqi/BP_NPC_Saiqi",
     UnitId = 85301,
@@ -661,7 +677,7 @@ return ReadOnly("Npc", {
     MouthProfile = "LipSync_10021",
     NpcType = "Show",
     RelatedTalks = {9022012, 9022011},
-    ShowAnimationId = T.RT_59,
+    ShowAnimationId = T.RT_60,
     SpecialSit = "Sit02",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Dafu/BP_NPC_Dafu",
     UnitId = 85401,
@@ -672,7 +688,7 @@ return ReadOnly("Npc", {
     CharId = 1101,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 51101,
     MouthProfile = "LipSync_10003",
     NpcType = "Normal",
@@ -685,7 +701,7 @@ return ReadOnly("Npc", {
     CharId = 1102,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 1102,
     MouthProfile = "LipSync_10003",
     NpcType = "Normal",
@@ -698,7 +714,7 @@ return ReadOnly("Npc", {
     CharId = 1103,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 51103,
     MouthProfile = "LipSync_10027",
     NpcType = "Normal",
@@ -711,7 +727,7 @@ return ReadOnly("Npc", {
     CharId = 1501,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81501,
     MouthProfile = "LipSync_10008",
     NpcType = "Normal",
@@ -724,7 +740,7 @@ return ReadOnly("Npc", {
     CharId = 1502,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81502,
     MouthProfile = "LipSync_10030",
     NpcType = "Normal",
@@ -737,7 +753,7 @@ return ReadOnly("Npc", {
     CharId = 1503,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81503,
     MouthProfile = "LipSync_10026",
     NpcType = "Normal",
@@ -750,12 +766,12 @@ return ReadOnly("Npc", {
     CharId = 1504,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Suyi.T_Head_Suyi'",
     ModelId = 1504,
     MouthProfile = "LipSync_10033",
     NpcType = "Normal",
-    RelatedTalks = T.RT_60,
+    RelatedTalks = T.RT_61,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Suyi/BP_NPC_Suyi",
     UnitId = 91504,
     UnitName = "UI_CHAR_NAME_1504"
@@ -765,7 +781,7 @@ return ReadOnly("Npc", {
     CharId = 1801,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81801,
     MouthProfile = "LipSync_10010",
     NpcType = "Normal",
@@ -778,7 +794,7 @@ return ReadOnly("Npc", {
     CharId = 2101,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 52101,
     MouthProfile = "LipSync_10011",
     NpcType = "Normal",
@@ -791,7 +807,7 @@ return ReadOnly("Npc", {
     CharId = 2102,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 2102,
     MouthProfile = "LipSync_10011",
     NpcType = "Normal",
@@ -804,7 +820,7 @@ return ReadOnly("Npc", {
     CharId = 2301,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 82301,
     MouthProfile = "LipSync_10012",
     NpcType = "Normal",
@@ -817,7 +833,7 @@ return ReadOnly("Npc", {
     CharId = 2401,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 82401,
     MouthProfile = "LipSync_10023",
     NpcType = "Normal",
@@ -830,7 +846,7 @@ return ReadOnly("Npc", {
     CharId = 3101,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83101,
     MouthProfile = "LipSync_10013",
     NpcType = "Normal",
@@ -843,7 +859,7 @@ return ReadOnly("Npc", {
     CharId = 3102,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83102,
     MouthProfile = "LipSync_10014",
     NpcType = "Normal",
@@ -856,7 +872,7 @@ return ReadOnly("Npc", {
     CharId = 3103,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83103,
     MouthProfile = "LipSync_10028",
     NpcType = "Normal",
@@ -869,7 +885,7 @@ return ReadOnly("Npc", {
     CharId = 3104,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 3104,
     MouthProfile = "LipSync_10008",
     NpcType = "Normal",
@@ -882,7 +898,7 @@ return ReadOnly("Npc", {
     CharId = 3201,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 53201,
     MouthProfile = "LipSync_10019",
     NpcType = "Normal",
@@ -895,12 +911,12 @@ return ReadOnly("Npc", {
     CharId = 3202,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kami.T_Head_Kami'",
     ModelId = 3202,
     MouthProfile = "LipSync_10007",
     NpcType = "Normal",
-    RelatedTalks = T.RT_61,
+    RelatedTalks = T.RT_62,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kamila/BP_NPC_KamiNew",
     UnitId = 93202,
     UnitName = "UI_CHAR_NAME_3202"
@@ -910,7 +926,7 @@ return ReadOnly("Npc", {
     CharId = 3203,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 3203,
     MouthProfile = "LipSync_10031",
     NpcType = "Normal",
@@ -923,7 +939,7 @@ return ReadOnly("Npc", {
     CharId = 3301,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83301,
     MouthProfile = "LipSync_10029",
     NpcType = "Normal",
@@ -936,7 +952,7 @@ return ReadOnly("Npc", {
     CharId = 4101,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 84101,
     MouthProfile = "LipSync_10022",
     NpcType = "Normal",
@@ -949,7 +965,7 @@ return ReadOnly("Npc", {
     CharId = 4102,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 54102,
     MouthProfile = "LipSync_10024",
     NpcType = "Normal",
@@ -962,7 +978,7 @@ return ReadOnly("Npc", {
     CharId = 4201,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 84201,
     MouthProfile = "LipSync_10025",
     NpcType = "Normal",
@@ -975,7 +991,7 @@ return ReadOnly("Npc", {
     CharId = 4202,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 84202,
     MouthProfile = "LipSync_10005",
     NpcType = "Normal",
@@ -988,7 +1004,7 @@ return ReadOnly("Npc", {
     CharId = 4301,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     GuideHeadId = "Xibi_Idle",
     ModelId = 84301,
     MouthProfile = "LipSync_10004",
@@ -1002,7 +1018,7 @@ return ReadOnly("Npc", {
     CharId = 5101,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 85101,
     MouthProfile = "LipSync_10017",
     NpcType = "Normal",
@@ -1015,7 +1031,7 @@ return ReadOnly("Npc", {
     CharId = 5102,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 55102,
     MouthProfile = "LipSync_10009",
     NpcType = "Normal",
@@ -1028,7 +1044,7 @@ return ReadOnly("Npc", {
     CharId = 5301,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 85301,
     MouthProfile = "LipSync_10008",
     NpcType = "Normal",
@@ -1041,7 +1057,7 @@ return ReadOnly("Npc", {
     CharId = 5401,
     CollisionLevel = 999,
     DefaultAction = T.RT_22,
-    GlobalGameUITagList = T.RT_69,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 55401,
     MouthProfile = "LipSync_10021",
     NpcType = "Normal",
@@ -4774,6 +4790,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     GuideHeadId = "Tiejiang_Idle",
+    InteractiveInfo = T.RT_35,
     ModelId = 10011,
     MouthProfile = "LipSync_10006",
     NpcType = "Normal",
@@ -5534,7 +5551,7 @@ return ReadOnly("Npc", {
   [210007] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_37,
+    DefaultAction = T.RT_38,
     DefaultExpression = T.RT_25,
     GuideHeadId = "Yuming_Idle",
     ModelId = 10091,
@@ -6594,7 +6611,7 @@ return ReadOnly("Npc", {
   [210112] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_38,
+    DefaultAction = T.RT_39,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
     MouthProfile = "LipSync_10009",
@@ -6607,7 +6624,7 @@ return ReadOnly("Npc", {
   [210113] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_38,
+    DefaultAction = T.RT_39,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
     MouthProfile = "LipSync_10009",
@@ -6657,7 +6674,7 @@ return ReadOnly("Npc", {
   [210117] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_37,
+    DefaultAction = T.RT_38,
     DefaultExpression = T.RT_25,
     ModelId = 10091,
     MouthProfile = "LipSync_10025",
@@ -7075,8 +7092,8 @@ return ReadOnly("Npc", {
   [211023] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_39,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_40,
+    DefaultExpression = T.RT_41,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     ModelId = 10010,
@@ -7089,8 +7106,8 @@ return ReadOnly("Npc", {
   [211024] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_39,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_40,
+    DefaultExpression = T.RT_41,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     ModelId = 10010,
@@ -7549,7 +7566,7 @@ return ReadOnly("Npc", {
   [220040] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_41,
+    DefaultAction = T.RT_42,
     ModelId = 10052,
     MouthProfile = "LipSync_10024",
     NpcType = "Normal",
@@ -8765,7 +8782,7 @@ return ReadOnly("Npc", {
     BT = "/Game/AssetDesign/AI/Npc/Zhiliu/BT_Npc_Zhiliu",
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_41,
+    DefaultAction = T.RT_42,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     ModelId = 10052,
@@ -8860,7 +8877,7 @@ return ReadOnly("Npc", {
   [240113] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_42,
+    DefaultAction = T.RT_43,
     ForbidenMoveComp = true,
     GuideHeadId = "Bai_Idle",
     IgnoreFixLocation = true,
@@ -9289,7 +9306,8 @@ return ReadOnly("Npc", {
     ModelId = 30009,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Aike_D.BP_Aike_D'",
-    UnitId = 250037
+    UnitId = 250037,
+    UnitName = "UI_Npc_Name_250037"
   },
   [250038] = {
     Camp = "NPC",
@@ -9297,7 +9315,8 @@ return ReadOnly("Npc", {
     ModelId = 30009,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Aike.BP_Aike'",
-    UnitId = 250038
+    UnitId = 250038,
+    UnitName = "UI_Npc_Name_250038"
   },
   [250039] = {
     Camp = "NPC",
@@ -9305,7 +9324,8 @@ return ReadOnly("Npc", {
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Aikemom.BP_Aikemom'",
-    UnitId = 250039
+    UnitId = 250039,
+    UnitName = "UI_Npc_Name_250039"
   },
   [250040] = {
     Camp = "NPC",
@@ -9313,7 +9333,8 @@ return ReadOnly("Npc", {
     ModelId = 30008,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Haitong_A.BP_Haitong_A'",
-    UnitId = 250040
+    UnitId = 250040,
+    UnitName = "UI_Npc_Name_250040"
   },
   [250041] = {
     Camp = "NPC",
@@ -9321,7 +9342,8 @@ return ReadOnly("Npc", {
     ModelId = 30003,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Laifeidiya_L.BP_Laifeidiya_L'",
-    UnitId = 250041
+    UnitId = 250041,
+    UnitName = "UI_Npc_Name_250041"
   },
   [250042] = {
     Camp = "NPC",
@@ -9329,7 +9351,8 @@ return ReadOnly("Npc", {
     ModelId = 30007,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Laifeidiya_Q.BP_Laifeidiya_Q'",
-    UnitId = 250042
+    UnitId = 250042,
+    UnitName = "UI_Npc_Name_250042"
   },
   [250043] = {
     Camp = "NPC",
@@ -9337,13 +9360,15 @@ return ReadOnly("Npc", {
     ModelId = 30006,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Shaonian_A.BP_Shaonian_A'",
-    UnitId = 250043
+    UnitId = 250043,
+    UnitName = "UI_Npc_Name_250043"
   },
   [250044] = {
     Camp = "NPC",
     CollisionLevel = 999,
     NpcType = "Normal",
-    UnitId = 250044
+    UnitId = 250044,
+    UnitName = "UI_Npc_Name_250044"
   },
   [250045] = {
     Camp = "NPC",
@@ -9351,7 +9376,8 @@ return ReadOnly("Npc", {
     ModelId = 30064,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/Book_SLF/BP_Npc_Book_SLF.BP_Npc_Book_SLF'",
-    UnitId = 250045
+    UnitId = 250045,
+    UnitName = "UI_Npc_Name_250045"
   },
   [250046] = {
     Camp = "NPC",
@@ -9359,7 +9385,8 @@ return ReadOnly("Npc", {
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Leisuonasi.BP_Leisuonasi'",
-    UnitId = 250046
+    UnitId = 250046,
+    UnitName = "UI_Npc_Name_250046"
   },
   [250047] = {
     Camp = "NPC",
@@ -9367,7 +9394,8 @@ return ReadOnly("Npc", {
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Leisuonasi.BP_Leisuonasi'",
-    UnitId = 250047
+    UnitId = 250047,
+    UnitName = "UI_Npc_Name_250047"
   },
   [250048] = {
     Camp = "NPC",
@@ -9375,7 +9403,8 @@ return ReadOnly("Npc", {
     ModelId = 30065,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/TalkMonster/Abyss01/BP_NPC_JH_Zhishi.BP_NPC_JH_Zhishi'",
-    UnitId = 250048
+    UnitId = 250048,
+    UnitName = "UI_Npc_Name_250048"
   },
   [250049] = {
     Camp = "NPC",
@@ -9383,7 +9412,8 @@ return ReadOnly("Npc", {
     ModelId = 30066,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/TalkMonster/Abyss01/BP_NPC_Boss_Jishi.BP_NPC_Boss_Jishi'",
-    UnitId = 250049
+    UnitId = 250049,
+    UnitName = "UI_Npc_Name_250049"
   },
   [250050] = {
     Camp = "NPC",
@@ -9391,7 +9421,8 @@ return ReadOnly("Npc", {
     ModelId = 30007,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Duoluoxi.BP_Duoluoxi'",
-    UnitId = 250050
+    UnitId = 250050,
+    UnitName = "UI_Npc_Name_250050"
   },
   [250051] = {
     Camp = "NPC",
@@ -9399,7 +9430,8 @@ return ReadOnly("Npc", {
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Walaili.BP_Walaili'",
-    UnitId = 250051
+    UnitId = 250051,
+    UnitName = "UI_Npc_Name_250051"
   },
   [250052] = {
     Camp = "NPC",
@@ -9407,7 +9439,8 @@ return ReadOnly("Npc", {
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Tangmi.BP_Tangmi'",
-    UnitId = 250052
+    UnitId = 250052,
+    UnitName = "UI_Npc_Name_250052"
   },
   [250053] = {
     Camp = "NPC",
@@ -9415,7 +9448,8 @@ return ReadOnly("Npc", {
     ModelId = 30008,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Kaiyi.BP_Kaiyi'",
-    UnitId = 250053
+    UnitId = 250053,
+    UnitName = "UI_Npc_Name_250053"
   },
   [250054] = {
     Camp = "NPC",
@@ -9423,7 +9457,8 @@ return ReadOnly("Npc", {
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Abigaier.BP_Abigaier'",
-    UnitId = 250054
+    UnitId = 250054,
+    UnitName = "UI_Npc_Name_250054"
   },
   [250055] = {
     Camp = "NPC",
@@ -9431,7 +9466,8 @@ return ReadOnly("Npc", {
     ModelId = 30006,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Shuanglang.BP_Shuanglang'",
-    UnitId = 250055
+    UnitId = 250055,
+    UnitName = "UI_Npc_Name_250055"
   },
   [250056] = {
     Camp = "NPC",
@@ -9439,7 +9475,8 @@ return ReadOnly("Npc", {
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Jingti.BP_Jingti'",
-    UnitId = 250056
+    UnitId = 250056,
+    UnitName = "UI_Npc_Name_250056"
   },
   [250057] = {
     Camp = "NPC",
@@ -9447,7 +9484,8 @@ return ReadOnly("Npc", {
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Jinshen.BP_Jinshen'",
-    UnitId = 250057
+    UnitId = 250057,
+    UnitName = "UI_Npc_Name_250057"
   },
   [250058] = {
     Camp = "NPC",
@@ -9455,7 +9493,8 @@ return ReadOnly("Npc", {
     ModelId = 30006,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Qidai.BP_Qidai'",
-    UnitId = 250058
+    UnitId = 250058,
+    UnitName = "UI_Npc_Name_250058"
   },
   [250059] = {
     Camp = "NPC",
@@ -9463,7 +9502,8 @@ return ReadOnly("Npc", {
     ModelId = 30009,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Xingfen.BP_Xingfen'",
-    UnitId = 250059
+    UnitId = 250059,
+    UnitName = "UI_Npc_Name_250059"
   },
   [250060] = {
     Camp = "NPC",
@@ -9471,7 +9511,8 @@ return ReadOnly("Npc", {
     ModelId = 30008,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Kunhuo.BP_Kunhuo'",
-    UnitId = 250060
+    UnitId = 250060,
+    UnitName = "UI_Npc_Name_250060"
   },
   [250061] = {
     Camp = "NPC",
@@ -9479,7 +9520,8 @@ return ReadOnly("Npc", {
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Beishang.BP_Beishang'",
-    UnitId = 250061
+    UnitId = 250061,
+    UnitName = "UI_Npc_Name_250061"
   },
   [250062] = {
     Camp = "NPC",
@@ -9487,7 +9529,193 @@ return ReadOnly("Npc", {
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "Blueprint'/Game/AssetDesign/Char/Npc/Custom/Abyss01/BP_Ninan.BP_Ninan'",
-    UnitId = 250062
+    UnitId = 250062,
+    UnitName = "UI_Npc_Name_250062"
+  },
+  [250063] = {
+    Camp = "NPC",
+    CollisionLevel = 999,
+    DefaultExpression = T.RT_37,
+    ForbidenMoveComp = true,
+    IgnoreFixLocation = true,
+    ModelId = 30030,
+    NpcType = "Normal",
+    UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Lilikou/BP_NPC_Lilikou_NoCollision.BP_NPC_Lilikou_NoCollision",
+    UnitId = 250063
+  },
+  [250064] = {
+    Camp = "NPC",
+    CollisionLevel = 999,
+    ModelId = 10012,
+    MouthProfile = "LipSync_10007",
+    NpcType = "Normal",
+    UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kamila/BP_NPC_Kami",
+    UnitId = 250064,
+    UnitName = "UI_Npc_Name_Kamila"
+  },
+  [250065] = {
+    UnitId = 250065,
+    UnitName = "UI_Npc_Name_250065"
+  },
+  [250066] = {
+    UnitId = 250066,
+    UnitName = "UI_Npc_Name_250066"
+  },
+  [250067] = {
+    UnitId = 250067,
+    UnitName = "UI_Npc_Name_250067"
+  },
+  [250068] = {
+    UnitId = 250068,
+    UnitName = "UI_Npc_Name_250068"
+  },
+  [250069] = {
+    UnitId = 250069,
+    UnitName = "UI_Npc_Name_250069"
+  },
+  [250070] = {
+    UnitId = 250070,
+    UnitName = "UI_Npc_Name_250070"
+  },
+  [250071] = {
+    UnitId = 250071,
+    UnitName = "UI_Npc_Name_250071"
+  },
+  [250072] = {
+    UnitId = 250072,
+    UnitName = "UI_Npc_Name_250072"
+  },
+  [250073] = {
+    UnitId = 250073,
+    UnitName = "UI_Npc_Name_250073"
+  },
+  [250074] = {
+    UnitId = 250074,
+    UnitName = "UI_Npc_Name_250074"
+  },
+  [250075] = {
+    UnitId = 250075,
+    UnitName = "UI_Npc_Name_250075"
+  },
+  [250076] = {
+    UnitId = 250076,
+    UnitName = "UI_Npc_Name_250076"
+  },
+  [250077] = {
+    UnitId = 250077,
+    UnitName = "UI_Npc_Name_250077"
+  },
+  [250078] = {
+    UnitId = 250078,
+    UnitName = "UI_Npc_Name_250078"
+  },
+  [250079] = {
+    UnitId = 250079,
+    UnitName = "UI_Npc_Name_250079"
+  },
+  [250080] = {
+    UnitId = 250080,
+    UnitName = "UI_Npc_Name_250080"
+  },
+  [250081] = {
+    UnitId = 250081,
+    UnitName = "UI_Npc_Name_250081"
+  },
+  [250082] = {
+    UnitId = 250082,
+    UnitName = "UI_Npc_Name_250082"
+  },
+  [250083] = {
+    UnitId = 250083,
+    UnitName = "UI_Npc_Name_250083"
+  },
+  [250084] = {
+    UnitId = 250084,
+    UnitName = "UI_Npc_Name_250084"
+  },
+  [250085] = {
+    UnitId = 250085,
+    UnitName = "UI_Npc_Name_250085"
+  },
+  [250086] = {
+    UnitId = 250086,
+    UnitName = "UI_Npc_Name_250086"
+  },
+  [250087] = {
+    UnitId = 250087,
+    UnitName = "UI_Npc_Name_250087"
+  },
+  [250088] = {
+    UnitId = 250088,
+    UnitName = "UI_Npc_Name_250088"
+  },
+  [250089] = {
+    UnitId = 250089,
+    UnitName = "UI_Npc_Name_250089"
+  },
+  [250090] = {
+    UnitId = 250090,
+    UnitName = "UI_Npc_Name_250090"
+  },
+  [250091] = {
+    UnitId = 250091,
+    UnitName = "UI_Npc_Name_250091"
+  },
+  [250092] = {
+    UnitId = 250092,
+    UnitName = "UI_Npc_Name_250092"
+  },
+  [250093] = {
+    UnitId = 250093,
+    UnitName = "UI_Npc_Name_250093"
+  },
+  [250094] = {
+    UnitId = 250094,
+    UnitName = "UI_Npc_Name_250094"
+  },
+  [250095] = {
+    UnitId = 250095,
+    UnitName = "UI_Npc_Name_250095"
+  },
+  [250096] = {
+    UnitId = 250096,
+    UnitName = "UI_Npc_Name_250096"
+  },
+  [250097] = {
+    UnitId = 250097,
+    UnitName = "UI_Npc_Name_250097"
+  },
+  [250098] = {
+    UnitId = 250098,
+    UnitName = "UI_Npc_Name_250098"
+  },
+  [250099] = {
+    UnitId = 250099,
+    UnitName = "UI_Npc_Name_250099"
+  },
+  [250100] = {
+    UnitId = 250100,
+    UnitName = "UI_Npc_Name_250100"
+  },
+  [250101] = {
+    UnitId = 250101,
+    UnitName = "UI_Npc_Name_250101"
+  },
+  [250102] = {
+    UnitId = 250102,
+    UnitName = "UI_Npc_Name_250102"
+  },
+  [250103] = {
+    UnitId = 250103,
+    UnitName = "UI_Npc_Name_250103"
+  },
+  [250104] = {
+    UnitId = 250104,
+    UnitName = "UI_Npc_Name_250104"
+  },
+  [250105] = {
+    UnitId = 250105,
+    UnitName = "UI_Npc_Name_250105"
   },
   [260001] = {
     Camp = "NPC",
@@ -9704,7 +9932,7 @@ return ReadOnly("Npc", {
     UnitName = "UI_Npc_Name_260021"
   },
   [260022] = {
-    BT = "Game/AssetDesign/AI/Npc/Johnson_1207/BT_Npc_Johnson.BT_Npc_Johnson",
+    BT = "/Game/AssetDesign/AI/Npc/Johnson_1207/BT_Npc_Johnson.BT_Npc_Johnson",
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultExpression = T.RT_3,
@@ -9789,7 +10017,7 @@ return ReadOnly("Npc", {
     UnitName = "UI_Npc_Name_260029"
   },
   [260030] = {
-    BT = "Game/AssetDesign/AI/Npc/FollowA_1207/BT_Npc_FollowA.BT_Npc_FollowA",
+    BT = "/Game/AssetDesign/AI/Npc/FollowA_1207/BT_Npc_FollowA.BT_Npc_FollowA",
     Camp = "NPC",
     CollisionLevel = 999,
     ModelId = 30012,
@@ -9798,7 +10026,7 @@ return ReadOnly("Npc", {
     UnitId = 260030
   },
   [260031] = {
-    BT = "Game/AssetDesign/AI/Npc/FollowB_1207/BT_Npc_FollowB.BT_Npc_FollowB",
+    BT = "/Game/AssetDesign/AI/Npc/FollowB_1207/BT_Npc_FollowB.BT_Npc_FollowB",
     Camp = "NPC",
     CollisionLevel = 999,
     ModelId = 30012,
@@ -9857,7 +10085,8 @@ return ReadOnly("Npc", {
   [270001] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    ModelId = 10036,
+    GuideHeadId = "KajiaNew_Idle",
+    ModelId = 3203,
     MouthProfile = "LipSync_10031",
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kajia/BP_NPC_Kajia",
@@ -9867,6 +10096,12 @@ return ReadOnly("Npc", {
   [270002] = {
     Camp = "NPC",
     CollisionLevel = 999,
+    DefaultAction = {
+      "Idle",
+      "Angry01_Loop",
+      "Talk03_Loop"
+    },
+    GuideHeadId = "Haluoji_Idle",
     ModelId = 30040,
     MouthProfile = "LipSync_10009",
     NpcType = "Normal",
@@ -9877,6 +10112,12 @@ return ReadOnly("Npc", {
   [270003] = {
     Camp = "NPC",
     CollisionLevel = 999,
+    DefaultAction = {
+      "Idle",
+      "Think_Loop",
+      "Avoid"
+    },
+    GuideHeadId = "Kanuo_Afraid",
     ModelId = 30059,
     MouthProfile = "LipSync_10009",
     NpcType = "Normal",
@@ -9897,6 +10138,10 @@ return ReadOnly("Npc", {
   [270005] = {
     Camp = "NPC",
     CollisionLevel = 999,
+    DefaultAction = {
+      "Idle",
+      "Confident_Loop"
+    },
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/KajiaActivity/BP_aomanZNM.BP_aomanZNM",
@@ -9915,8 +10160,10 @@ return ReadOnly("Npc", {
   [270007] = {
     Camp = "NPC",
     CollisionLevel = 999,
+    DefaultAction = T.RT_6,
     ModelId = 30004,
     NpcType = "Normal",
+    RelatedBubble = {12080400},
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/KajiaActivity/BP_jimeiZNM.BP_jimeiZNM",
     UnitId = 270007,
     UnitName = "UI_Npc_Name_270007"
@@ -9961,10 +10208,10 @@ return ReadOnly("Npc", {
   [270012] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    ModelId = 30042,
+    ModelId = 30044,
     MouthProfile = "LipSync_10008",
     NpcType = "Normal",
-    UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/MainStory03/BP_ZNF_Hongshan.BP_ZNF_Hongshan",
+    UnitBPPath = "/Game/AssetDesign/Char/Npc/TalkMonster/Chapter03/BP_NPC_RenzhenPolice.BP_NPC_RenzhenPolice",
     UnitId = 270012,
     UnitName = "UI_Npc_Name_270012"
   },
@@ -9981,6 +10228,9 @@ return ReadOnly("Npc", {
   [270014] = {
     Camp = "NPC",
     CollisionLevel = 999,
+    DefaultAction = T.RT_22,
+    ForbidenMoveComp = true,
+    IgnoreFixLocation = true,
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/KajiaActivity/BP_chengmoZNM.BP_chengmoZNM",
@@ -9996,6 +10246,39 @@ return ReadOnly("Npc", {
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kajia2/BP_NPC_Kajia2.BP_NPC_Kajia2",
     UnitId = 270015,
     UnitName = "UI_Npc_Name_270001"
+  },
+  [270016] = {
+    BT = "/Game/AssetDesign/AI/Npc/Active_Kajia/kanuo_talk.kanuo_talk",
+    Camp = "NPC",
+    CollisionLevel = 999,
+    GuideHeadId = "Kanuo_Afraid",
+    ModelId = 30059,
+    MouthProfile = "LipSync_10009",
+    NpcType = "Normal",
+    UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/MainStory03/BP_ZNM_Kanuo.BP_ZNM_Kanuo",
+    UnitId = 270016,
+    UnitName = "UI_Npc_Name_270003"
+  },
+  [270017] = {
+    BT = "/Game/AssetDesign/AI/Npc/Active_Kajia/kanuo_afrad.kanuo_afrad",
+    Camp = "NPC",
+    CollisionLevel = 999,
+    GuideHeadId = "Kanuo_Afraid",
+    ModelId = 30059,
+    MouthProfile = "LipSync_10009",
+    NpcType = "Normal",
+    UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/MainStory03/BP_ZNM_Kanuo.BP_ZNM_Kanuo",
+    UnitId = 270017,
+    UnitName = "UI_Npc_Name_270003"
+  },
+  [270018] = {
+    Camp = "NPC",
+    CollisionLevel = 999,
+    ModelId = 30003,
+    NpcType = "Normal",
+    UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/KajiaActivity/BP_kelala_soul.BP_kelala_soul",
+    UnitId = 270018,
+    UnitName = "UI_Npc_Name_270006"
   },
   [700002] = {
     Camp = "NPC",
@@ -10132,7 +10415,7 @@ return ReadOnly("Npc", {
     DefaultExpression = T.RT_3,
     ModelId = 30005,
     NpcType = "Normal",
-    RelatedBubble = T.RT_43,
+    RelatedBubble = T.RT_44,
     RelatedTalks = {510050},
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/IceLakeCity/People/BP_Laina.BP_Laina",
     UnitId = 700013,
@@ -10267,7 +10550,7 @@ return ReadOnly("Npc", {
   [700024] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_44,
+    DefaultAction = T.RT_45,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
     NpcType = "Normal",
@@ -10443,7 +10726,7 @@ return ReadOnly("Npc", {
   [700041] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_45,
+    DefaultAction = T.RT_46,
     DefaultExpression = T.RT_3,
     ModelId = 30006,
     NpcType = "Normal",
@@ -10483,7 +10766,7 @@ return ReadOnly("Npc", {
   [700045] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_46,
+    DefaultAction = T.RT_47,
     DefaultExpression = T.RT_3,
     ModelId = 30006,
     NpcType = "Normal",
@@ -10493,7 +10776,7 @@ return ReadOnly("Npc", {
   [700046] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_45,
+    DefaultAction = T.RT_46,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
     NpcType = "Normal",
@@ -10738,9 +11021,9 @@ return ReadOnly("Npc", {
     CollisionLevel = 999,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
-    NpcBiographyId = T.RT_47,
+    NpcBiographyId = T.RT_48,
     NpcType = "Normal",
-    RelatedBubble = T.RT_48,
+    RelatedBubble = T.RT_49,
     RelatedTalks = {500058},
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/IceLakeCity/People/BP_Dadun",
     UnitId = 700069,
@@ -11067,7 +11350,7 @@ return ReadOnly("Npc", {
     ModelId = 30005,
     NpcBiographyId = {101901},
     NpcType = "Normal",
-    RelatedBubble = T.RT_43,
+    RelatedBubble = T.RT_44,
     RelatedTalks = {5100501},
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/IceLakeCity/People/BP_Laina.BP_Laina",
     UnitId = 700099,
@@ -11248,7 +11531,7 @@ return ReadOnly("Npc", {
     CollisionLevel = 999,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
-    NpcBiographyId = T.RT_49,
+    NpcBiographyId = T.RT_50,
     NpcType = "Normal",
     RelatedBubble = {500049},
     RelatedTalks = {5100531},
@@ -11261,7 +11544,7 @@ return ReadOnly("Npc", {
     CollisionLevel = 999,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
-    NpcBiographyId = T.RT_49,
+    NpcBiographyId = T.RT_50,
     NpcType = "Normal",
     RelatedTalks = {5100551},
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/IceLakeCity/People/BP_Makusi",
@@ -11301,7 +11584,7 @@ return ReadOnly("Npc", {
     DefaultExpression = T.RT_3,
     IsSit = 1,
     ModelId = 30004,
-    NpcBiographyId = T.RT_49,
+    NpcBiographyId = T.RT_50,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/IceLakeCity/People/BP_Makusi",
     UnitId = 700121,
@@ -11505,7 +11788,7 @@ return ReadOnly("Npc", {
   [700141] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_45,
+    DefaultAction = T.RT_46,
     DefaultExpression = T.RT_3,
     ModelId = 30006,
     NpcType = "Normal",
@@ -11672,9 +11955,9 @@ return ReadOnly("Npc", {
     CollisionLevel = 999,
     DefaultExpression = T.RT_3,
     ModelId = 30004,
-    NpcBiographyId = T.RT_47,
+    NpcBiographyId = T.RT_48,
     NpcType = "Normal",
-    RelatedBubble = T.RT_48,
+    RelatedBubble = T.RT_49,
     RelatedTalks = {510080},
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/IceLakeCity/People/BP_Dadun",
     UnitId = 700192,
@@ -12262,7 +12545,7 @@ return ReadOnly("Npc", {
   [700260] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_50,
+    DefaultAction = T.RT_51,
     DefaultExpression = T.RT_3,
     ModelId = 30002,
     NpcType = "Normal",
@@ -12595,7 +12878,7 @@ return ReadOnly("Npc", {
   [700330] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultExpression = T.RT_40,
+    DefaultExpression = T.RT_41,
     ModelId = 82401,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Baiheng/BP_NPC_Baiheng",
@@ -12730,7 +13013,7 @@ return ReadOnly("Npc", {
     AccessoryIds = T.RT_12,
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_51,
+    DefaultAction = T.RT_52,
     IsSit = 3,
     ModelId = 30030,
     MouthProfile = "LipSync_10008",
@@ -12777,7 +13060,7 @@ return ReadOnly("Npc", {
     AccessoryIds = T.RT_12,
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_51,
+    DefaultAction = T.RT_52,
     IsSit = 2,
     ModelId = 30030,
     MouthProfile = "LipSync_10008",
@@ -13787,7 +14070,7 @@ return ReadOnly("Npc", {
   [700452] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_42,
+    DefaultAction = T.RT_43,
     IsSit = 3,
     ModelId = 10006,
     MouthProfile = "LipSync_10006",
@@ -13922,7 +14205,7 @@ return ReadOnly("Npc", {
   },
   [700467] = {
     CollisionLevel = 999,
-    DefaultAction = T.RT_45,
+    DefaultAction = T.RT_46,
     ModelId = 30006,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/MainStory03/Side/200407/BP_QNM_Kangyi",
@@ -15066,7 +15349,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_ZNF_Aila",
@@ -15076,7 +15359,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_ZNF_Natasha",
@@ -15086,7 +15369,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30006,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_QNM_Philip",
@@ -15096,7 +15379,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30007,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_QNF_Luppy",
@@ -15106,7 +15389,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30006,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_QNM_Peli",
@@ -15116,7 +15399,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30006,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_QNM_Skula",
@@ -15126,7 +15409,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_ZNF_Glace",
@@ -15136,7 +15419,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_ZNF_Puren",
@@ -15146,7 +15429,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_ZNM_Leimy",
@@ -15156,7 +15439,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_ZNM_Noah",
@@ -15166,7 +15449,7 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     DefaultAction = T.RT_30,
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 30004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/Chapter03/Sceshow/BP_ZNM_Dominic",
@@ -15178,7 +15461,7 @@ return ReadOnly("Npc", {
     DefaultAction = {
       "Eve_Story_Liedown"
     },
-    DefaultExpression = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 10101,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Eve/BP_NPC_Eve",
@@ -15528,7 +15811,7 @@ return ReadOnly("Npc", {
   [701034] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_45,
+    DefaultAction = T.RT_46,
     ModelId = 30004,
     NpcType = "Normal",
     RelatedTalks = {511252},
@@ -15650,7 +15933,7 @@ return ReadOnly("Npc", {
   [701045] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_52,
+    DefaultAction = T.RT_53,
     ModelId = 30009,
     NpcType = "Normal",
     RelatedBubble = {501040},
@@ -15662,7 +15945,7 @@ return ReadOnly("Npc", {
   [701046] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_46,
+    DefaultAction = T.RT_47,
     ModelId = 30006,
     NpcType = "Normal",
     RelatedBubble = {501041},
@@ -15696,7 +15979,7 @@ return ReadOnly("Npc", {
   [701049] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_45,
+    DefaultAction = T.RT_46,
     ModelId = 30008,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/East01/Show/BP_East01_Agui_Sce",
@@ -15742,7 +16025,7 @@ return ReadOnly("Npc", {
   [701053] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_45,
+    DefaultAction = T.RT_46,
     ModelId = 30005,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/East01/Show/BP_East01_Qiaofeng_Sce",
@@ -15763,7 +16046,7 @@ return ReadOnly("Npc", {
   [701055] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_53,
+    DefaultAction = T.RT_54,
     ModelId = 30002,
     NpcType = "Normal",
     RelatedBubble = {501059},
@@ -15775,7 +16058,7 @@ return ReadOnly("Npc", {
   [701056] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_53,
+    DefaultAction = T.RT_54,
     ModelId = 30002,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/East01/Show/BP_East01_Longlaoban_Sce",
@@ -15785,7 +16068,7 @@ return ReadOnly("Npc", {
   [701057] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_46,
+    DefaultAction = T.RT_47,
     ModelId = 30004,
     NpcType = "Normal",
     RelatedBubble = {501047},
@@ -15818,7 +16101,7 @@ return ReadOnly("Npc", {
   [701060] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_52,
+    DefaultAction = T.RT_53,
     ModelId = 30005,
     NpcType = "Normal",
     RelatedBubble = {501049},
@@ -15830,7 +16113,7 @@ return ReadOnly("Npc", {
   [701061] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_52,
+    DefaultAction = T.RT_53,
     ModelId = 30006,
     NpcType = "Normal",
     RelatedBubble = {501050},
@@ -15958,7 +16241,7 @@ return ReadOnly("Npc", {
   [701072] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_46,
+    DefaultAction = T.RT_47,
     ModelId = 30007,
     NpcType = "Normal",
     RelatedBubble = {501056},
@@ -15970,7 +16253,7 @@ return ReadOnly("Npc", {
   [701073] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_52,
+    DefaultAction = T.RT_53,
     ModelId = 30006,
     NpcType = "Normal",
     RelatedBubble = {501057},
@@ -16002,7 +16285,7 @@ return ReadOnly("Npc", {
   [701076] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_54,
+    DefaultAction = T.RT_55,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     IsRepeatable = 1,
@@ -16014,7 +16297,7 @@ return ReadOnly("Npc", {
   [701077] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_54,
+    DefaultAction = T.RT_55,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     IsRepeatable = 1,
@@ -16026,7 +16309,7 @@ return ReadOnly("Npc", {
   [701078] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_54,
+    DefaultAction = T.RT_55,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     IsRepeatable = 1,
@@ -16038,7 +16321,7 @@ return ReadOnly("Npc", {
   [701079] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_54,
+    DefaultAction = T.RT_55,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     IsRepeatable = 1,
@@ -16050,7 +16333,7 @@ return ReadOnly("Npc", {
   [701080] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_54,
+    DefaultAction = T.RT_55,
     ForbidenMoveComp = true,
     IgnoreFixLocation = true,
     IsRepeatable = 1,
@@ -16191,7 +16474,7 @@ return ReadOnly("Npc", {
   [701095] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_44,
+    DefaultAction = T.RT_45,
     ModelId = 30004,
     NpcType = "Normal",
     RelatedBubble = {511550},
@@ -18741,7 +19024,7 @@ return ReadOnly("Npc", {
     IsRepeatable = 1,
     ModelId = 30002,
     NpcType = "Normal",
-    RelatedTalks = T.RT_55,
+    RelatedTalks = T.RT_56,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/EX02/BP_Yameng",
     UnitId = 703129,
     UnitName = "UI_CMNpc_Name_Yameng"
@@ -18774,7 +19057,7 @@ return ReadOnly("Npc", {
     IsRepeatable = 1,
     ModelId = 30006,
     NpcType = "Normal",
-    RelatedTalks = T.RT_55,
+    RelatedTalks = T.RT_56,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/Custom/EX02/BP_Anbixiu",
     UnitId = 703132,
     UnitName = "UI_CMNpc_Name_Anbixiu"
@@ -19350,8 +19633,8 @@ return ReadOnly("Npc", {
   [790046] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_56,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_57,
+    DefaultExpression = T.RT_41,
     ModelId = 230101,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhangyu/BP_NPC_Zhangyu_Summoned",
@@ -19361,8 +19644,8 @@ return ReadOnly("Npc", {
   [790047] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_57,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_58,
+    DefaultExpression = T.RT_41,
     ModelId = 230101,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhangyu/BP_NPC_Zhangyu_Summoned",
@@ -19375,7 +19658,7 @@ return ReadOnly("Npc", {
     DefaultAction = {
       "Tentacle_Idle03"
     },
-    DefaultExpression = T.RT_40,
+    DefaultExpression = T.RT_41,
     ModelId = 230101,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhangyu/BP_NPC_Zhangyu_Summoned",
@@ -19388,7 +19671,7 @@ return ReadOnly("Npc", {
     DefaultAction = {
       "Tentacle_Idle04"
     },
-    DefaultExpression = T.RT_40,
+    DefaultExpression = T.RT_41,
     ModelId = 230101,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhangyu/BP_NPC_Zhangyu_Summoned",
@@ -19398,8 +19681,8 @@ return ReadOnly("Npc", {
   [790050] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_56,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_57,
+    DefaultExpression = T.RT_41,
     ModelId = 230101,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhangyu/BP_NPC_Zhangyu_Summoned",
@@ -19409,8 +19692,8 @@ return ReadOnly("Npc", {
   [790051] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_57,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_58,
+    DefaultExpression = T.RT_41,
     ModelId = 230101,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Zhangyu/BP_NPC_Zhangyu_Summoned",
@@ -19420,7 +19703,7 @@ return ReadOnly("Npc", {
   [790052] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultExpression = T.RT_40,
+    DefaultExpression = T.RT_41,
     ModelId = 10012,
     MouthProfile = "LipSync_10007",
     NpcType = "Normal",
@@ -19550,8 +19833,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1601,
     CollisionLevel = 999,
-    DefaultAction = T.RT_58,
-    DefaultExpression = T.RT_36,
+    DefaultAction = T.RT_59,
+    DefaultExpression = T.RT_37,
     ForbidenMoveComp = true,
     Gender = 1,
     IgnoreFixLocation = true,
@@ -19561,7 +19844,7 @@ return ReadOnly("Npc", {
     PlayerInfo = true,
     RelateNpcId = 7900641,
     RelatePlayerIdInfo = T.RT_1,
-    ShowAnimationId = T.RT_58,
+    ShowAnimationId = T.RT_59,
     SwitchPlayer = "Player",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/ZhujueNpc/Nvzhu/BP_Nvzhu",
     UnitId = 790064,
@@ -20877,7 +21160,7 @@ return ReadOnly("Npc", {
   [818091] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_50,
+    DefaultAction = T.RT_51,
     IsRepeatable = 1,
     ModelId = 30002,
     NpcType = "Normal",
@@ -21006,7 +21289,7 @@ return ReadOnly("Npc", {
     GlobalGameUITagList = {"Forge"},
     GuideHeadId = "Tiejiang_Idle",
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Forging",
-    InteractiveInfo = {Forge = 100003},
+    InteractiveInfo = T.RT_35,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_TieJiangJJ.T_Head_TieJiangJJ'",
     MailSender = "铁匠皎皎",
     ModelId = 90001,
@@ -21024,7 +21307,7 @@ return ReadOnly("Npc", {
     },
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
     InteractiveInfo = {Shop = 100002},
     ModelId = 90002,
@@ -21081,10 +21364,10 @@ return ReadOnly("Npc", {
   [900007] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     GuideHeadId = "Beibao_Idle",
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
-    InteractiveInfo = T.RT_63,
+    InteractiveInfo = T.RT_64,
     ModelId = 90004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/BaiNpc/Bai_Beibao/BP_NPC_SSS_BaiBB",
@@ -21094,9 +21377,9 @@ return ReadOnly("Npc", {
   [900008] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
-    InteractiveInfo = T.RT_64,
+    InteractiveInfo = T.RT_65,
     ModelId = 30010,
     NpcType = "Normal",
     RelatedBubble = {500040},
@@ -21107,9 +21390,9 @@ return ReadOnly("Npc", {
   [900010] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
-    InteractiveInfo = T.RT_65,
+    InteractiveInfo = T.RT_66,
     ModelId = 30019,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/BaiNpc/BaiJT/BP_BaiJT",
@@ -21120,10 +21403,10 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CollisionLevel = 999,
     ForbidenMoveComp = true,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
     IgnoreFixLocation = true,
-    InteractiveInfo = T.RT_64,
+    InteractiveInfo = T.RT_65,
     ModelId = 30010,
     NpcType = "Normal",
     RelatedTalks = {511514},
@@ -21134,7 +21417,7 @@ return ReadOnly("Npc", {
   [900012] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     GuideHeadId = "Beibao_Idle",
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
     InteractiveInfo = {HuaxuExploreShop = 100002},
@@ -21151,7 +21434,7 @@ return ReadOnly("Npc", {
     CollisionLevel = 999,
     DefaultExpression = T.RT_3,
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_TheaterOnline",
-    InteractiveInfo = T.RT_66,
+    InteractiveInfo = T.RT_67,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_Theater.T_Head_Theater'",
     ModelId = 30003,
     NpcType = "Normal",
@@ -21162,8 +21445,8 @@ return ReadOnly("Npc", {
   [900014] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_68,
+    DefaultExpression = T.RT_41,
     ModelId = 10006,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/BaiNpc/BaiTX/BP_BaiTX",
@@ -21173,8 +21456,8 @@ return ReadOnly("Npc", {
   [900015] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_68,
+    DefaultExpression = T.RT_41,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_ShizheJJ.T_Head_ShizheJJ'",
     ModelId = 30033,
     NpcType = "Normal",
@@ -21185,8 +21468,8 @@ return ReadOnly("Npc", {
   [900016] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_68,
+    DefaultExpression = T.RT_41,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_TieJiangJJ.T_Head_TieJiangJJ'",
     ModelId = 10011,
     NpcType = "Normal",
@@ -21197,8 +21480,8 @@ return ReadOnly("Npc", {
   [900017] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_68,
+    DefaultExpression = T.RT_41,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_SadJJ.T_Head_SadJJ'",
     ModelId = 30019,
     NpcType = "Normal",
@@ -21209,8 +21492,8 @@ return ReadOnly("Npc", {
   [900018] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_68,
+    DefaultExpression = T.RT_41,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_TanxianJJ.T_Head_TanxianJJ'",
     ModelId = 90004,
     NpcType = "Normal",
@@ -21221,8 +21504,8 @@ return ReadOnly("Npc", {
   [900019] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
-    DefaultExpression = T.RT_40,
+    DefaultAction = T.RT_68,
+    DefaultExpression = T.RT_41,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_FangzhiJJ.T_Head_FangzhiJJ'",
     ModelId = 10088,
     NpcType = "Normal",
@@ -21474,9 +21757,9 @@ return ReadOnly("Npc", {
     AddonInteract = 802,
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
-    InteractiveInfo = T.RT_65,
+    InteractiveInfo = T.RT_66,
     ModelId = 10088,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/BaiNpc/BaiHX/BP_BaiHX.BP_BaiHX",
@@ -21487,10 +21770,10 @@ return ReadOnly("Npc", {
     AddonInteract = 704,
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     GuideHeadId = "Beibao_Idle",
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
-    InteractiveInfo = T.RT_63,
+    InteractiveInfo = T.RT_64,
     ModelId = 90004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/BaiNpc/Bai_Beibao/BP_NPC_SSS_BaiBB",
@@ -21501,10 +21784,10 @@ return ReadOnly("Npc", {
     AddonInteract = 705,
     Camp = "NPC",
     CollisionLevel = 999,
-    GlobalGameUITagList = T.RT_62,
+    GlobalGameUITagList = T.RT_63,
     GuideHeadId = "Beibao_Idle",
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Shop",
-    InteractiveInfo = T.RT_63,
+    InteractiveInfo = T.RT_64,
     ModelId = 90004,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/BaiNpc/Bai_Beibao/BP_NPC_SSS_BaiBB",
@@ -21514,9 +21797,9 @@ return ReadOnly("Npc", {
   [900053] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
+    DefaultAction = T.RT_68,
     HeadIconPath = "/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_TheaterOnline",
-    InteractiveInfo = T.RT_66,
+    InteractiveInfo = T.RT_67,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_Theater01.T_Head_Theater01'",
     ModelId = 30046,
     NpcType = "Normal",
@@ -21527,7 +21810,7 @@ return ReadOnly("Npc", {
   [900054] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_67,
+    DefaultAction = T.RT_68,
     HeadIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/GuidePoint/T_Gp_Racing.T_Gp_Racing'",
     InteractiveInfo = {RaceLottery = 100082},
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_Theater01.T_Head_Theater01'",
@@ -21596,7 +21879,7 @@ return ReadOnly("Npc", {
   [910101] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    InteractiveInfo = T.RT_68,
+    InteractiveInfo = T.RT_69,
     ModelId = 30029,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/NPC_Shali/BP_NPC_Shali.BP_NPC_Shali",
@@ -21606,7 +21889,7 @@ return ReadOnly("Npc", {
   [910102] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    InteractiveInfo = T.RT_68,
+    InteractiveInfo = T.RT_69,
     ModelId = 30029,
     NpcType = "Normal",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/NPC_Shali/BP_NPC_Shali.BP_NPC_Shali",
@@ -21794,8 +22077,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1101,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 51101,
     MouthProfile = "LipSync_10003",
     NpcType = "Normal",
@@ -21807,8 +22090,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1102,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 1102,
     MouthProfile = "LipSync_10003",
     NpcType = "Normal",
@@ -21820,8 +22103,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1103,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 51103,
     MouthProfile = "LipSync_10027",
     NpcType = "Normal",
@@ -21833,8 +22116,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1501,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81501,
     MouthProfile = "LipSync_10030",
     NpcType = "Normal",
@@ -21846,8 +22129,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1502,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81502,
     MouthProfile = "LipSync_10030",
     NpcType = "Normal",
@@ -21859,8 +22142,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1503,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81503,
     MouthProfile = "LipSync_10026",
     NpcType = "Normal",
@@ -21872,13 +22155,13 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1504,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Suyi.T_Head_Suyi'",
     ModelId = 1504,
     MouthProfile = "LipSync_10033",
     NpcType = "Normal",
-    RelatedTalks = T.RT_60,
+    RelatedTalks = T.RT_61,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Suyi/BP_NPC_Suyi",
     UnitId = 991504,
     UnitName = "UI_CHAR_NAME_1504"
@@ -21887,8 +22170,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1801,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 81801,
     MouthProfile = "LipSync_10010",
     NpcType = "Normal",
@@ -21900,8 +22183,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 2101,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 52101,
     MouthProfile = "LipSync_10011",
     NpcType = "Normal",
@@ -21913,8 +22196,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 2102,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 2102,
     MouthProfile = "LipSync_10011",
     NpcType = "Normal",
@@ -21926,8 +22209,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 2301,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 82301,
     MouthProfile = "LipSync_10012",
     NpcType = "Normal",
@@ -21939,8 +22222,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 2401,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 82401,
     MouthProfile = "LipSync_10023",
     NpcType = "Normal",
@@ -21952,8 +22235,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3101,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83101,
     MouthProfile = "LipSync_10013",
     NpcType = "Normal",
@@ -21965,8 +22248,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3102,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83102,
     MouthProfile = "LipSync_10014",
     NpcType = "Normal",
@@ -21978,8 +22261,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3103,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83103,
     MouthProfile = "LipSync_10028",
     NpcType = "Normal",
@@ -21991,8 +22274,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3104,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 3104,
     MouthProfile = "LipSync_10008",
     NpcType = "Normal",
@@ -22004,8 +22287,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3201,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 53201,
     MouthProfile = "LipSync_10019",
     NpcType = "Normal",
@@ -22017,13 +22300,13 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3202,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     MailHead = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kami.T_Head_Kami'",
     ModelId = 3202,
     MouthProfile = "LipSync_10007",
     NpcType = "Normal",
-    RelatedTalks = T.RT_61,
+    RelatedTalks = T.RT_62,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Kamila/BP_NPC_KamiNew",
     UnitId = 993202,
     UnitName = "UI_CHAR_NAME_3202"
@@ -22032,8 +22315,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3203,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 3203,
     MouthProfile = "LipSync_10031",
     NpcType = "Normal",
@@ -22045,8 +22328,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 3301,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 83301,
     MouthProfile = "LipSync_10029",
     NpcType = "Normal",
@@ -22058,8 +22341,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 4101,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 84101,
     MouthProfile = "LipSync_10022",
     NpcType = "Normal",
@@ -22071,8 +22354,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 4102,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 54102,
     MouthProfile = "LipSync_10024",
     NpcType = "Normal",
@@ -22084,8 +22367,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 4201,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 84201,
     MouthProfile = "LipSync_10025",
     NpcType = "Normal",
@@ -22097,8 +22380,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 4202,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 84202,
     MouthProfile = "LipSync_10005",
     NpcType = "Normal",
@@ -22110,8 +22393,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 4301,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     GuideHeadId = "Xibi_Idle",
     ModelId = 84301,
     MouthProfile = "LipSync_10004",
@@ -22124,8 +22407,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 5101,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 85101,
     MouthProfile = "LipSync_10017",
     NpcType = "Normal",
@@ -22137,8 +22420,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 5102,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 55102,
     MouthProfile = "LipSync_10009",
     NpcType = "Normal",
@@ -22150,8 +22433,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 5301,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 85301,
     MouthProfile = "LipSync_10008",
     NpcType = "Normal",
@@ -22163,8 +22446,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 5401,
     CollisionLevel = 999,
-    DefaultAction = T.RT_70,
-    GlobalGameUITagList = T.RT_69,
+    DefaultAction = T.RT_71,
+    GlobalGameUITagList = T.RT_70,
     ModelId = 55401,
     MouthProfile = "LipSync_10021",
     NpcType = "Normal",
@@ -22362,12 +22645,12 @@ return ReadOnly("Npc", {
   [2000581] = {
     Camp = "NPC",
     CollisionLevel = 999,
-    DefaultAction = T.RT_35,
-    DefaultExpression = T.RT_36,
+    DefaultAction = T.RT_36,
+    DefaultExpression = T.RT_37,
     ModelId = 10042,
     MouthProfile = "LipSync_10008",
     NpcType = "Normal",
-    ShowAnimationId = T.RT_35,
+    ShowAnimationId = T.RT_36,
     UnitBPPath = "/Game/AssetDesign/Char/Npc/CharacterNpc/Saiqi/BP_NPC_saiqiboss2.BP_NPC_saiqiboss2",
     UnitId = 2000581,
     UnitName = "UI_Npc_Name_Saiqi"
@@ -22571,8 +22854,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 160101,
     CollisionLevel = 999,
-    DefaultAction = T.RT_58,
-    DefaultExpression = T.RT_36,
+    DefaultAction = T.RT_59,
+    DefaultExpression = T.RT_37,
     ForbidenMoveComp = true,
     Gender = 0,
     IgnoreFixLocation = true,
@@ -22582,7 +22865,7 @@ return ReadOnly("Npc", {
     PlayerInfo = true,
     RelateNpcId = 790064,
     RelatePlayerIdInfo = T.RT_2,
-    ShowAnimationId = T.RT_58,
+    ShowAnimationId = T.RT_59,
     SwitchPlayer = "Player",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/ZhujueNpc/Nanzhu/BP_NPC_Nanzhu",
     UnitId = 7900641,
@@ -22592,8 +22875,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 1201,
     CollisionLevel = 999,
-    DefaultAction = T.RT_58,
-    DefaultExpression = T.RT_36,
+    DefaultAction = T.RT_59,
+    DefaultExpression = T.RT_37,
     ForbidenMoveComp = true,
     Gender = 1,
     IgnoreFixLocation = true,
@@ -22603,7 +22886,7 @@ return ReadOnly("Npc", {
     PlayerInfo = true,
     RelateNpcId = 7900641,
     RelatePlayerIdInfo = T.RT_1,
-    ShowAnimationId = T.RT_58,
+    ShowAnimationId = T.RT_59,
     SwitchPlayer = "Player",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/ZhujueNpc/Nvzhu/BP_Nvzhu",
     UnitId = 7900642,
@@ -22613,8 +22896,8 @@ return ReadOnly("Npc", {
     Camp = "NPC",
     CharId = 120101,
     CollisionLevel = 999,
-    DefaultAction = T.RT_58,
-    DefaultExpression = T.RT_36,
+    DefaultAction = T.RT_59,
+    DefaultExpression = T.RT_37,
     ForbidenMoveComp = true,
     Gender = 0,
     IgnoreFixLocation = true,
@@ -22624,7 +22907,7 @@ return ReadOnly("Npc", {
     PlayerInfo = true,
     RelateNpcId = 790064,
     RelatePlayerIdInfo = T.RT_2,
-    ShowAnimationId = T.RT_58,
+    ShowAnimationId = T.RT_59,
     SwitchPlayer = "Player",
     UnitBPPath = "/Game/AssetDesign/Char/Npc/ZhujueNpc/Nanzhu/BP_NPC_Nanzhu",
     UnitId = 7900643,

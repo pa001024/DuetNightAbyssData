@@ -88,6 +88,102 @@
     "music": "/bgm/1_4/musicbox/0173_story_main_theme_choir"
   },
   {
+    "id": 101501,
+    "name": "For Vergilius 致友人的書信",
+    "desc": "當你看到這封書信時，我已踏上前路。",
+    "scoreId": 1015,
+    "rId": 3101501,
+    "music": "/bgm/1_6/musicbox/0180_cs_intro_loop_ver"
+  },
+  {
+    "id": 101502,
+    "name": "Arcana 本質之下",
+    "desc": "小鎮的每個人，都因本質而生。",
+    "scoreId": 1015,
+    "rId": 3101502,
+    "music": "/bgm/1_6/musicbox/0185_scene_aerkanuo_town"
+  },
+  {
+    "id": 101503,
+    "name": "Deep Within the Mountains 群山深處",
+    "desc": "秘密藏於群山之間。",
+    "scoreId": 1015,
+    "rId": 3101503,
+    "music": "/bgm/1_6/musicbox/0181_scene_aerkanuo_mountain"
+  },
+  {
+    "id": 101504,
+    "name": "The Investigation 調查",
+    "desc": "探尋一座已經成為廢墟的城鎮。",
+    "scoreId": 1015,
+    "rId": 3101504,
+    "music": "/bgm/1_6/musicbox/0177_story_investigate"
+  },
+  {
+    "id": 101505,
+    "name": "The Lost Path 遺失前路",
+    "desc": "迷失於模糊的記憶殘片。",
+    "scoreId": 1015,
+    "rId": 3101505,
+    "music": "/bgm/1_6/musicbox/0178_story_mysterious"
+  },
+  {
+    "id": 101506,
+    "name": "Endless Wanderings 無盡迷途",
+    "desc": "記憶的迷宮將我殺害。",
+    "scoreId": 1015,
+    "rId": 3101506,
+    "music": "/bgm/1_6/musicbox/0176_story_horror"
+  },
+  {
+    "id": 101507,
+    "name": "Where Laughter Lies in Ruins 廢墟遊樂場",
+    "desc": "昔日的笑語歡歌，已沉眠於廢墟之下。",
+    "scoreId": 1015,
+    "rId": 3101507,
+    "music": "/bgm/1_6/musicbox/0183_scene_park"
+  },
+  {
+    "id": 101508,
+    "name": "Mother Bunny 殷紅的白兔",
+    "desc": "兔媽媽的慈愛，我們一日也不可忘卻。",
+    "scoreId": 1015,
+    "rId": 3101508,
+    "music": "/bgm/1_6/musicbox/0192_boss_aida_stage_full"
+  },
+  {
+    "id": 101509,
+    "name": "Iron Bones 鋼鐵屍骸",
+    "desc": "鋼鐵的屍骸轟鳴著，宣告著樂園的末日。",
+    "scoreId": 1015,
+    "rId": 3101509,
+    "music": "/bgm/1_6/musicbox/0187_boss_fuerweisi"
+  },
+  {
+    "id": 101510,
+    "name": "The Shuddering Echo 戰慄的迴音",
+    "desc": "一切因恐懼而生的安寧，都將因恐懼終結。",
+    "scoreId": 1015,
+    "rId": 3101510,
+    "music": "/bgm/1_6/musicbox/0184_story_curse_echoes"
+  },
+  {
+    "id": 101511,
+    "name": "The Left Behind 被拋棄者",
+    "desc": "若昔日的罪已無可挽回，又為何要打開那扇門，喚我入內？",
+    "scoreId": 1015,
+    "rId": 3101511,
+    "music": "/bgm/1_6/musicbox/0193_story_regret"
+  },
+  {
+    "id": 101512,
+    "name": "Paradise No More 樂園不再",
+    "desc": "她的樂園，在更早之前就不復存在了。",
+    "scoreId": 1015,
+    "rId": 3101512,
+    "music": "/bgm/1_6/musicbox/0186_scene_aerkanuo_town_gentle_ver"
+  },
+  {
     "id": 1001001,
     "name": "Duet Night Abyss Main Theme 二重螺旋",
     "desc": "曆經暮色的浸洗，駛過無垠的黑夜，而後，一起去往明天。",

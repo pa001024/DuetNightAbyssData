@@ -88,6 +88,102 @@
     "music": "/bgm/1_4/musicbox/0173_story_main_theme_choir"
   },
   {
+    "id": 101501,
+    "name": "For Vergilius 벗에게 보내는 편지",
+    "desc": "이 편지를 읽고 계실 때쯤이면, 저는 이미 길을 나섰겠죠.",
+    "scoreId": 1015,
+    "rId": 3101501,
+    "music": "/bgm/1_6/musicbox/0180_cs_intro_loop_ver"
+  },
+  {
+    "id": 101502,
+    "name": "Arcana 본질 아래",
+    "desc": "마을의 모두는 본질로부터 태어났다.",
+    "scoreId": 1015,
+    "rId": 3101502,
+    "music": "/bgm/1_6/musicbox/0185_scene_aerkanuo_town"
+  },
+  {
+    "id": 101503,
+    "name": "Deep Within the Mountains 깊은 산속",
+    "desc": "첩첩산중에 감춰진 비밀.",
+    "scoreId": 1015,
+    "rId": 3101503,
+    "music": "/bgm/1_6/musicbox/0181_scene_aerkanuo_mountain"
+  },
+  {
+    "id": 101504,
+    "name": "The Investigation 조사",
+    "desc": "폐허로 변한 마을을 조사한다.",
+    "scoreId": 1015,
+    "rId": 3101504,
+    "music": "/bgm/1_6/musicbox/0177_story_investigate"
+  },
+  {
+    "id": 101505,
+    "name": "he Lost Path 사라진 앞길",
+    "desc": "희미한 기억의 파편 속에서 길을 잃는다.",
+    "scoreId": 1015,
+    "rId": 3101505,
+    "music": "/bgm/1_6/musicbox/0178_story_mysterious"
+  },
+  {
+    "id": 101506,
+    "name": "Endless Wanderings 끝없는 방황",
+    "desc": "기억의 미로가 나의 목숨을 빼앗겠지.",
+    "scoreId": 1015,
+    "rId": 3101506,
+    "music": "/bgm/1_6/musicbox/0176_story_horror"
+  },
+  {
+    "id": 101507,
+    "name": "Where Laughter Lies in Ruins 버려진 놀이공원",
+    "desc": "한때 울려 퍼지던 웃음과 노래는 이제 폐허 아래 잠들어 있다.",
+    "scoreId": 1015,
+    "rId": 3101507,
+    "music": "/bgm/1_6/musicbox/0183_scene_park"
+  },
+  {
+    "id": 101508,
+    "name": "Mother Bunny 진홍빛 하얀 토끼",
+    "desc": "우리는 단 하루도 엄마 토끼의 너그러운 사랑을 잊어서는 안 된다.",
+    "scoreId": 1015,
+    "rId": 3101508,
+    "music": "/bgm/1_6/musicbox/0192_boss_aida_stage_full"
+  },
+  {
+    "id": 101509,
+    "name": "Iron Bones 강철 주검",
+    "desc": "강철 주검이 굉음과 함께 낙원의 종말을 알린다.",
+    "scoreId": 1015,
+    "rId": 3101509,
+    "music": "/bgm/1_6/musicbox/0187_boss_fuerweisi"
+  },
+  {
+    "id": 101510,
+    "name": "The Shuddering Echo 전율의 메아리",
+    "desc": "두려움에서 비롯된 평온은 결국 두려움으로 무너지는 법.",
+    "scoreId": 1015,
+    "rId": 3101510,
+    "music": "/bgm/1_6/musicbox/0184_story_curse_echoes"
+  },
+  {
+    "id": 101511,
+    "name": "The Left Behind 버려진 자",
+    "desc": "지난날의 죄를 돌이킬 수 없다면, 대체 왜 그 문을 열어 나를 불러들인 거지?",
+    "scoreId": 1015,
+    "rId": 3101511,
+    "music": "/bgm/1_6/musicbox/0193_story_regret"
+  },
+  {
+    "id": 101512,
+    "name": "Paradise No More 사라진 낙원",
+    "desc": "그녀의 낙원은, 이미 오래전에 사라져 있었다.",
+    "scoreId": 1015,
+    "rId": 3101512,
+    "music": "/bgm/1_6/musicbox/0186_scene_aerkanuo_town_gentle_ver"
+  },
+  {
     "id": 1001001,
     "name": "듀엣 나이트 어비스 Duet Night Abyss Main Theme",
     "desc": "황혼에 젖어, 끝없는 밤을 가로질러 함께 내일로 나아간다.",

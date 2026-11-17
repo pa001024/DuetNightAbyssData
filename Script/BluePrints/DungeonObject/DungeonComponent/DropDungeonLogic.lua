@@ -11,10 +11,12 @@ function DropDungeonLogic:EndPlay()
   self.DropMap = {}
 end
 
-function DropDungeonLogic:CreateDrop(UnitId)
+function DropDungeonLogic:CreateDrop(UnitId, DropInstance)
   local _DropInfo = DropInfo()
   _DropInfo.UnitId = UnitId
   _DropInfo.UniqueId = self:GenUniqueId()
+  _DropInfo.DropInstance = DropInstance
+  _DropInfo.DropInstanceUniqueId = DropInstance and DropInstance.UniqueId or nil
   self.DropMap[_DropInfo.UniqueId] = _DropInfo
   return _DropInfo
 end
@@ -32,12 +34,17 @@ function DropDungeonLogic:NotifyGameModeCreatDrop(DropRes)
 end
 
 function DropDungeonLogic:OnNotifyServerDungeonEvent_TriggerPickupRewardEvent(UnitId, RewardReason, ExtraInfo)
-  if ExtraInfo.UniqueId and self.DropMap[ExtraInfo.UniqueId] and self.DropMap[ExtraInfo.UniqueId].UnitId == UnitId then
+  local LocalUniqueId = ExtraInfo.UniqueId
+  local CurrentDrop = LocalUniqueId and self.DropMap[LocalUniqueId]
+  if CurrentDrop and CurrentDrop.UnitId == UnitId then
+    if CurrentDrop.DropInstanceUniqueId then
+      ExtraInfo.UniqueId = CurrentDrop.DropInstanceUniqueId
+    end
     self:TriggerRewardEvent(UnitId, RewardReason, ExtraInfo, function()
     end)
-    self.DropMap[ExtraInfo.UniqueId] = nil
+    self.DropMap[LocalUniqueId] = nil
   else
-    print("TriggerPickupRewardEvent Failure", UnitId, RewardReason, ExtraInfo.UniqueId)
+    print("TriggerPickupRewardEvent Failure", UnitId, RewardReason, LocalUniqueId)
   end
 end
 

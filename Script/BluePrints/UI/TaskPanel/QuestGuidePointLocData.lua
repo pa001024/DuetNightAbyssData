@@ -387,13 +387,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_100103_1"
   },
   BP_HardBoss_PlayerStart = {
-    X = 20570.0,
-    Y = 2980.0,
-    Z = -37320.0,
+    X = 256540.453125,
+    Y = -11249.549805,
+    Z = 856.75,
     R = 0.0,
-    SubRegionId = 101901,
+    SubRegionId = 106101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101901_1"
+    TeleportPointName = ""
   },
   QuestPoint10504 = {
     X = 22284.402344,
@@ -675,22 +675,22 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   BP_StaticCreateActor = {
-    X = 4210.0,
-    Y = -3650.0,
-    Z = -22268.048828,
+    X = -19760.0,
+    Y = 12670.0,
+    Z = -10400.0,
     R = 0.0,
-    SubRegionId = 101104,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
   },
   BP_StaticCreateActor3 = {
-    X = 4830.0,
-    Y = -5660.0,
-    Z = -22080.0,
+    X = 8.0,
+    Y = 2498.0,
+    Z = 0.0,
     R = 0.0,
-    SubRegionId = 101104,
+    SubRegionId = 210101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+    TeleportPointName = ""
   },
   BP_StaticCreateActor35 = {
     X = 29814.226562,
@@ -1476,13 +1476,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_100101_1"
   },
   BP_StaticCreateActor2 = {
-    X = 4200.0,
-    Y = -3350.0,
-    Z = -22268.044922,
+    X = -17690.0,
+    Y = 12190.0,
+    Z = -7210.0,
     R = 0.0,
-    SubRegionId = 101104,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+    SubRegionId = 106301,
+    FloorId = -1,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
   },
   Monster34 = {
     X = 7419.763184,
@@ -2007,13 +2007,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_3"
   },
   Point2 = {
-    X = 20430.0,
-    Y = -290.0,
-    Z = -37165.0,
+    X = -38557.699219,
+    Y = 25005.988281,
+    Z = -15440.610352,
     R = 0.0,
-    SubRegionId = 101901,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101901_1"
+    SubRegionId = 101103,
+    FloorId = -1,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101103_1"
   },
   Npc_100138Kamila_1180023 = {
     X = -16141.498047,
@@ -2637,13 +2637,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_2"
   },
   TeleportMechanism2 = {
-    X = -34886.0,
-    Y = 6415.004883,
-    Z = -6168.0,
+    X = -3274.820068,
+    Y = 10937.150391,
+    Z = -2415.52002,
     R = 0.0,
-    SubRegionId = 101103,
+    SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_3"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
   },
   Npc_10013002Bai_1180090 = {
     X = -34598.398438,
@@ -2920,36 +2920,36 @@ local QuestGuidePointLoc = {
     Y = 160.0,
     Z = -20023.0,
     R = 0.0,
-    SubRegionId = 101107,
+    SubRegionId = 101104,
     FloorId = 0,
-    TeleportPointName = ""
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100160Heitao_1220025 = {
     X = 534.0,
     Y = 530.75,
     Z = -20023.0,
     R = 0.0,
-    SubRegionId = 101107,
+    SubRegionId = 101104,
     FloorId = 0,
-    TeleportPointName = ""
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100160Bai_1220024 = {
     X = 395.059998,
     Y = 438.059998,
     Z = -20023.0,
     R = 0.0,
-    SubRegionId = 101107,
+    SubRegionId = 101104,
     FloorId = 0,
-    TeleportPointName = ""
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100160Nuzhu_1220027 = {
     X = 444.059998,
     Y = 536.619995,
     Z = -20023.0,
     R = 0.0,
-    SubRegionId = 101107,
+    SubRegionId = 101104,
     FloorId = 0,
-    TeleportPointName = ""
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100169Wells_1220009 = {
     X = 2099.879883,
@@ -3127,9 +3127,9 @@ local QuestGuidePointLoc = {
     Y = 470.0,
     Z = -19878.0,
     R = 0.0,
-    SubRegionId = 101107,
+    SubRegionId = 101104,
     FloorId = 0,
-    TeleportPointName = ""
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100170Youyu_1220012 = {
     X = 2118.5,
@@ -4875,7 +4875,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100141Bai_1190026 = {
     X = -2398.525635,
@@ -5208,7 +5208,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Aier_1190083 = {
     X = -492.799988,
@@ -5226,7 +5226,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Halan_1190085 = {
     X = -5233.089844,
@@ -5253,7 +5253,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Xilin_1190094 = {
     X = -6564.27002,
@@ -5379,7 +5379,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_P105_1190110 = {
     X = -9567.55957,
@@ -5388,7 +5388,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_P101_1190111 = {
     X = -5449.399902,
@@ -5406,7 +5406,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Mading_1190115 = {
     X = -9273.013672,
@@ -5424,7 +5424,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1190121 = {
     X = -10140.0,
@@ -5676,7 +5676,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_10020047Nvzhu_1190154 = {
     X = -2424.0,
@@ -5739,7 +5739,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_QNM01Sit01_1190186 = {
     X = -8675.139648,
@@ -5748,7 +5748,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_QNF01Sit01_1190187 = {
     X = -8506.469727,
@@ -5757,7 +5757,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_ZNM03Sit01_1190184 = {
     X = -6152.509766,
@@ -6567,7 +6567,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Sana = {
     X = -2553.0,
@@ -6738,7 +6738,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_NPC_Aoerduo_1190262 = {
     X = 270.0,
@@ -6810,7 +6810,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10101105Nvzhu = {
     X = -2367.050049,
@@ -6828,7 +6828,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105801Bai = {
     X = -10366.810547,
@@ -6837,7 +6837,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105801Saiqi = {
     X = -10247.760742,
@@ -6846,7 +6846,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105817 = {
     X = -9529.209961,
@@ -6855,7 +6855,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105807 = {
     X = -10168.880859,
@@ -6864,7 +6864,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105802 = {
     X = -10139.780273,
@@ -6873,7 +6873,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P101044Bai = {
     X = -11910.339844,
@@ -6882,7 +6882,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P101044Nvzhu = {
     X = -11916.980469,
@@ -6891,7 +6891,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P101044Saiqi = {
     X = -11814.330078,
@@ -6900,7 +6900,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101058Enlike_1190266 = {
     X = -10095.900391,
@@ -6909,7 +6909,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101058Saiqi_1190269 = {
     X = -10621.110352,
@@ -6918,7 +6918,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101058Bai_1190268 = {
     X = -10868.09082,
@@ -6927,7 +6927,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101058Nvzhu_1190267 = {
     X = -10659.320312,
@@ -6936,7 +6936,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101063Aote_1190272 = {
     X = -1797.890015,
@@ -6999,7 +6999,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101044Saiqi_1190242 = {
     X = -11245.429688,
@@ -7008,7 +7008,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101044Nvzhu_1190240 = {
     X = -11866.980469,
@@ -7017,7 +7017,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101008Nvzhu_1190218 = {
     X = -10985.080078,
@@ -7026,7 +7026,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101008Bai_1190216 = {
     X = -10809.080078,
@@ -7035,7 +7035,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101008Kami_1190217 = {
     X = -10809.080078,
@@ -7044,7 +7044,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_101011Nvzhu_1190219 = {
     X = -2297.600098,
@@ -8160,7 +8160,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Gun02_1180132 = {
     X = -12676.849609,
@@ -8169,7 +8169,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Tuji02_1180134 = {
     X = -12944.132812,
@@ -9276,7 +9276,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_1190387 = {
     X = -939.390015,
@@ -9582,7 +9582,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Clue01_1190402 = {
     X = -8770.0,
@@ -9600,7 +9600,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_DynTrigger_1190404 = {
     X = -7859.0,
@@ -9780,7 +9780,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_200207 = {
     X = 4890.0,
@@ -9969,7 +9969,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_LaliChangzhu_1190520 = {
     X = -8661.55957,
@@ -9978,7 +9978,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_KaiwenChangzhu_1190512 = {
     X = -12380.0,
@@ -9987,7 +9987,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Makusi_1240127 = {
     X = -31884.224609,
@@ -10032,7 +10032,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   BP_TalkMechanism3 = {
     X = -3996.298828,
@@ -12138,7 +12138,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_1190433 = {
     X = -2369.969971,
@@ -12210,7 +12210,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1190468 = {
     X = -9574.629883,
@@ -12219,7 +12219,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_DynTrigger_1190452 = {
     X = -1899.97998,
@@ -12237,7 +12237,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100301Clue2_1190463 = {
     X = -9972.790039,
@@ -12246,7 +12246,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100301Clue3_1190464 = {
     X = -9893.730469,
@@ -12255,7 +12255,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100301Clue4_1190465 = {
     X = -10378.530273,
@@ -12264,7 +12264,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100301Clue5_1190466 = {
     X = -8798.030273,
@@ -12273,7 +12273,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Monster_Bully1_1190473 = {
     X = -4792.810059,
@@ -12327,7 +12327,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_DynQuest_Trigger_Gaokong_1190490 = {
     X = -7140.0,
@@ -12498,7 +12498,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_1190519 = {
     X = -8936.889648,
@@ -12507,7 +12507,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Gather_1190526 = {
     X = -14890.0,
@@ -12912,7 +12912,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10100601 = {
     X = -13391.833984,
@@ -12966,7 +12966,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10101201 = {
     X = -2029.25,
@@ -12984,7 +12984,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105801Enlike = {
     X = -10095.900391,
@@ -12993,7 +12993,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105801Nvzhu2 = {
     X = -10496.320312,
@@ -13002,7 +13002,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105801Saiqi2 = {
     X = -10369.830078,
@@ -13011,7 +13011,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105801Saiqi3 = {
     X = -10211.770508,
@@ -13020,7 +13020,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10108601 = {
     X = -15482.507812,
@@ -13113,7 +13113,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Haer_1190443 = {
-    X = -497.308594,
+    X = -497.301758,
     Y = -8105.219727,
     Z = -2711.640137,
     R = 0.0,
@@ -13317,7 +13317,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Kaiwen_1190515 = {
     X = -9026.199219,
@@ -13326,7 +13326,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Lali_1190516 = {
     X = -8722.929688,
@@ -13335,7 +13335,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Kaiwen_1190517 = {
     X = -8956.299805,
@@ -13344,7 +13344,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_1190521 = {
     X = -9087.639648,
@@ -13353,7 +13353,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_1190522 = {
     X = -8869.339844,
@@ -13362,7 +13362,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_1190524 = {
     X = -3240.0,
@@ -14598,13 +14598,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_102101_3"
   },
   BP_NewTargetPoint = {
-    X = 20430.0,
-    Y = -220.0,
-    Z = -37165.0,
+    X = -4660.0,
+    Y = -11770.0,
+    Z = -5080.0,
     R = 0.0,
-    SubRegionId = 101901,
+    SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101901_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_LizhanBossBattle = {
     X = 33537.019531,
@@ -16182,9 +16182,9 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101103_3"
   },
   BP_NewTargetPoint4 = {
-    X = 1950.0,
+    X = 1990.0,
     Y = -420.0,
-    Z = -3330.0,
+    Z = -3380.0,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
@@ -18222,7 +18222,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1190645 = {
     X = -8321.94043,
@@ -18411,7 +18411,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Ptaopao2 = {
     X = -9919.139648,
@@ -18420,7 +18420,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Ptaopao3 = {
     X = -9927.410156,
@@ -18429,7 +18429,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_10108704Nvzhu_1190649 = {
     X = -15578.108398,
@@ -21426,7 +21426,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Sanxiongdi = {
     X = -26884.449219,
@@ -21750,7 +21750,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_PetGuide_1190736 = {
     X = -6215.700195,
@@ -21795,7 +21795,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_EnterSan = {
     X = -2372.370117,
@@ -21894,7 +21894,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Feina_Invite_1190742 = {
     X = -10857.0,
@@ -21903,7 +21903,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   ["180103P"] = {
     X = -10856.0,
@@ -21912,7 +21912,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P101105Aote = {
     X = -1075.400024,
@@ -21993,7 +21993,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Bai_1190745 = {
     X = -9996.080078,
@@ -22002,7 +22002,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Aote_1190746 = {
     X = -9950.44043,
@@ -22011,7 +22011,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P200031Nvzhu = {
     X = -11990.5,
@@ -22020,7 +22020,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P200031Aote = {
     X = -11883.620117,
@@ -22029,7 +22029,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P200031Bai = {
     X = -11929.730469,
@@ -22038,7 +22038,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P200031Nvzhu2 = {
     X = -11084.620117,
@@ -22047,7 +22047,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P200031Bai2 = {
     X = -10995.490234,
@@ -22056,7 +22056,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P200031Aote2 = {
     X = -11041.490234,
@@ -22065,7 +22065,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_20021001 = {
     X = -17469.873047,
@@ -23199,7 +23199,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Dyn_1190778 = {
     X = -8172.180176,
@@ -23253,7 +23253,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190780 = {
     X = -8910.0,
@@ -23262,7 +23262,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190781 = {
     X = -10800.0,
@@ -23298,7 +23298,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Dyn_1190779 = {
     X = -9394.830078,
@@ -23307,7 +23307,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Dyn_1190783 = {
     X = -4515.859863,
@@ -23325,7 +23325,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_NPC_Dadun1_1190264 = {
     X = -8567.950195,
@@ -23388,7 +23388,7 @@ local QuestGuidePointLoc = {
     R = 4800.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Point200203_Alice = {
     X = -670.0,
@@ -23433,7 +23433,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Xueli_510076 = {
     X = -10800.0,
@@ -23631,7 +23631,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Dyn_1190800 = {
     X = -2254.570068,
@@ -23685,7 +23685,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Dyn_1190797 = {
     X = -7373.299805,
@@ -25038,7 +25038,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190825 = {
-    X = -156.232651,
+    X = -156.232712,
     Y = -692.916504,
     Z = -3822.579834,
     R = 0.0,
@@ -27294,7 +27294,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_CheckWoodBox2 = {
     X = -4480.490234,
@@ -33243,7 +33243,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190845 = {
     X = -11430.0,
@@ -33252,7 +33252,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190846 = {
     X = -11450.0,
@@ -33261,7 +33261,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190847 = {
     X = -11390.0,
@@ -33270,7 +33270,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190848 = {
     X = -11520.0,
@@ -33279,7 +33279,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Monster_Dyn_1240341 = {
     X = -53480.167969,
@@ -33328,7 +33328,7 @@ local QuestGuidePointLoc = {
   },
   Npc_1960077 = {
     X = 18230.0,
-    Y = -410.064636,
+    Y = -410.064514,
     Z = -37165.722656,
     R = 0.0,
     SubRegionId = 101901,
@@ -33337,7 +33337,7 @@ local QuestGuidePointLoc = {
   },
   Npc_1960078 = {
     X = 18240.0,
-    Y = -709.935974,
+    Y = -709.936096,
     Z = -37165.722656,
     R = 0.0,
     SubRegionId = 101901,
@@ -35619,7 +35619,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_CP2_AirWall_1190877 = {
     X = -10200.0,
@@ -35628,7 +35628,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_CP2_AirWall_1190878 = {
     X = -9017.089844,
@@ -35637,7 +35637,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Dyn_1190852 = {
     X = -5928.821777,
@@ -35979,7 +35979,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Mec01_1190850 = {
     X = 720.0,
@@ -38268,8 +38268,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
   },
   P_1190910 = {
-    X = -1799.140869,
-    Y = 7488.551758,
+    X = -1799.141235,
+    Y = 7488.552246,
     Z = -2644.98999,
     R = 0.0,
     SubRegionId = 101101,
@@ -38292,7 +38292,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1190914 = {
     X = -8613.320312,
@@ -38301,7 +38301,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1190915 = {
     X = -4768.740234,
@@ -38341,7 +38341,7 @@ local QuestGuidePointLoc = {
   },
   P_1190912 = {
     X = -1200.54248,
-    Y = 567.787354,
+    Y = 567.797607,
     Z = -3631.75,
     R = 0.0,
     SubRegionId = 101101,
@@ -39291,7 +39291,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QusetCheck_1190919 = {
     X = -1862.196899,
@@ -39327,7 +39327,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Boy_1190928 = {
     X = -8384.770508,
@@ -39336,7 +39336,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_1190929 = {
     X = -8634.430664,
@@ -39345,7 +39345,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_SaiqiMother_1190931 = {
     X = -7993.209961,
@@ -39354,7 +39354,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_100170GeLangDe_1220105 = {
     X = 149.940002,
@@ -39426,7 +39426,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190961 = {
     X = -9260.0,
@@ -39435,7 +39435,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190962 = {
     X = -9327.849609,
@@ -39444,7 +39444,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190963 = {
     X = -9319.700195,
@@ -39453,7 +39453,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Dyn_1190959 = {
     X = -5030.25,
@@ -39727,7 +39727,7 @@ local QuestGuidePointLoc = {
   },
   Npc_1960138 = {
     X = 24025.253906,
-    Y = -1187.278809,
+    Y = -1187.278687,
     Z = -37081.179688,
     R = 0.0,
     SubRegionId = 101901,
@@ -39736,7 +39736,7 @@ local QuestGuidePointLoc = {
   },
   Npc_1960139 = {
     X = 24082.617188,
-    Y = -1125.872559,
+    Y = -1125.872437,
     Z = -37114.179688,
     R = 0.0,
     SubRegionId = 101901,
@@ -39745,7 +39745,7 @@ local QuestGuidePointLoc = {
   },
   Npc_1960140 = {
     X = 24132.617188,
-    Y = -1135.872437,
+    Y = -1135.872314,
     Z = -37081.179688,
     R = 0.0,
     SubRegionId = 101901,
@@ -40398,7 +40398,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190967 = {
     X = -9485.959961,
@@ -40407,7 +40407,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190968 = {
     X = -9555.950195,
@@ -40416,7 +40416,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1190969 = {
     X = -9585.950195,
@@ -40425,7 +40425,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   TheaObsv03 = {
     X = 23305.0,
@@ -46545,7 +46545,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   ZhiliuTake_12000208 = {
     X = -622.655334,
@@ -47016,22 +47016,22 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
   },
   NewTargetPoint12000201jingli = {
-    X = 20485.0,
-    Y = 8478.0,
-    Z = -37399.0,
+    X = -1340.310059,
+    Y = 5930.009766,
+    Z = -2841.02002,
     R = 0.0,
-    SubRegionId = 101901,
+    SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101901_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
   },
   NewTargetPoint12000201zhiliu = {
-    X = 20378.027344,
-    Y = 9102.598633,
-    Z = -37386.070312,
+    X = -1340.310059,
+    Y = 6027.319824,
+    Z = -2841.02002,
     R = 0.0,
-    SubRegionId = 101901,
+    SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101901_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
   },
   Monster_120002041 = {
     X = 20619.568359,
@@ -47994,7 +47994,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P100203Bai3 = {
     X = -29905.478516,
@@ -48561,7 +48561,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Fence_1_1191090 = {
     X = -9368.490234,
@@ -48570,7 +48570,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Fence_1_1191091 = {
     X = -9568.490234,
@@ -48579,7 +48579,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Fence_1_1191092 = {
     X = -9768.490234,
@@ -48588,7 +48588,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Fence_1_1191093 = {
     X = -9968.490234,
@@ -48597,7 +48597,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Fence_1_1191094 = {
     X = -10168.490234,
@@ -48606,7 +48606,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TruckBattleAirWall_1180576 = {
     X = -28247.0625,
@@ -48624,7 +48624,7 @@ local QuestGuidePointLoc = {
     R = 2000.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_1240485 = {
     X = -42453.625,
@@ -49407,7 +49407,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Barrel_1220118 = {
     X = 922.460022,
@@ -49677,7 +49677,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191110 = {
     X = -9553.580078,
@@ -49686,7 +49686,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191111 = {
     X = -9353.580078,
@@ -49695,7 +49695,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191112 = {
     X = -9006.230469,
@@ -49704,7 +49704,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191114 = {
     X = -9352.639648,
@@ -49713,7 +49713,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191115 = {
     X = -9525.839844,
@@ -49722,7 +49722,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191116 = {
     X = -9699.049805,
@@ -49731,7 +49731,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191120 = {
     X = -9686.257812,
@@ -49830,7 +49830,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191113 = {
     X = -9179.429688,
@@ -49839,7 +49839,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Cordon_1191117 = {
     X = -9086.257812,
@@ -49902,7 +49902,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Monster_Cordon_NPC_1191126 = {
     X = -8932.169922,
@@ -49911,7 +49911,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Monster_Cordon_NPC_1191127 = {
     X = -9432.169922,
@@ -49920,7 +49920,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Monster_Cordon_NPC_1191128 = {
     X = -7517.200195,
@@ -49947,7 +49947,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   NewTargetPoint12000307StealthStart = {
     X = -5298.540039,
@@ -50334,7 +50334,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_12000305shib1_1191144 = {
     X = -9745.910156,
@@ -50343,7 +50343,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_12000305shib2_1191145 = {
     X = -9745.629883,
@@ -50352,7 +50352,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_12000305shib3_1191146 = {
     X = -9535.589844,
@@ -50361,7 +50361,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_12000305shib4_1191147 = {
     X = -9473.009766,
@@ -50370,7 +50370,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   NewTargetPoint12000207Nvzhu = {
     X = -895.690002,
@@ -50433,7 +50433,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   point12000305shib2 = {
     X = -8746.230469,
@@ -50442,7 +50442,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   point12000305shib3 = {
     X = -8893.299805,
@@ -50451,7 +50451,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   point12000305shib4 = {
     X = -8970.269531,
@@ -50460,7 +50460,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1960172 = {
     X = 20505.652344,
@@ -50559,7 +50559,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_steathendbox_1191158 = {
     X = -9568.110352,
@@ -50568,7 +50568,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_SSS_BakeDrunk_1191152 = {
     X = -1130.189941,
@@ -50649,7 +50649,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   NewTargetPointnewsteathstart5 = {
     X = -9384.480469,
@@ -50658,7 +50658,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestArea_200206_1 = {
     X = -1675.27002,
@@ -50676,7 +50676,7 @@ local QuestGuidePointLoc = {
     R = 1000.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_1191162 = {
     X = -8955.269531,
@@ -50685,7 +50685,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_SSS_EmptyNPC_1191163 = {
     X = -1130.189941,
@@ -50757,7 +50757,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1240557 = {
     X = -14692.417969,
@@ -53988,7 +53988,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191215 = {
     X = -8750.370117,
@@ -53997,7 +53997,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191216 = {
     X = -8750.370117,
@@ -54006,7 +54006,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191217 = {
     X = -8750.370117,
@@ -54015,7 +54015,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191218 = {
     X = -8610.719727,
@@ -54024,7 +54024,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191219 = {
     X = -8610.719727,
@@ -54033,7 +54033,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191220 = {
     X = -8610.719727,
@@ -54042,7 +54042,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191221 = {
     X = -8610.719727,
@@ -54051,7 +54051,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191225 = {
     X = -8619.169922,
@@ -54060,7 +54060,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191226 = {
     X = -8619.169922,
@@ -54069,7 +54069,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191227 = {
     X = -8619.169922,
@@ -54078,7 +54078,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191228 = {
     X = -8619.169922,
@@ -54087,7 +54087,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_Coin_1191232 = {
     X = -6570.580078,
@@ -54780,7 +54780,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Pan720011_1191263 = {
     X = -6775.083008,
@@ -55986,7 +55986,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_10108337Aote_1180621 = {
     X = -31407.566406,
@@ -56094,7 +56094,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   pbai = {
     X = -9683.469727,
@@ -56103,7 +56103,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   plise = {
     X = -9564.290039,
@@ -56112,7 +56112,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   pnvzhu = {
     X = -9438.19043,
@@ -56121,7 +56121,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1191293 = {
     X = -1794.630005,
@@ -56238,7 +56238,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Sushan_Invite_1191285 = {
     X = -6043.720215,
@@ -56283,7 +56283,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P1190935 = {
     X = -4207.750977,
@@ -56967,7 +56967,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P10105801Nvzhu3 = {
     X = -10265.480469,
@@ -56976,7 +56976,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_IcelakeFlower_1240659 = {
     X = -32742.560547,
@@ -57525,7 +57525,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_SSS_1191323 = {
     X = -5030.350098,
@@ -57687,7 +57687,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191332 = {
     X = -11475.189453,
@@ -57696,7 +57696,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191333 = {
     X = -11494.639648,
@@ -57705,7 +57705,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191334 = {
     X = -11384.330078,
@@ -57714,7 +57714,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Almit_SSS_1191330 = {
     X = -5429.609863,
@@ -58415,7 +58415,7 @@ local QuestGuidePointLoc = {
     Z = -5288.0,
     R = 0.0,
     SubRegionId = 101101,
-    FloorId = -1,
+    FloorId = 0,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
   },
   Mechanism_FireWork_1191338 = {
@@ -59829,7 +59829,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_1940030 = {
     X = 37842.789062,
@@ -60373,7 +60373,7 @@ local QuestGuidePointLoc = {
   },
   Npc_Invite_Paxi_1969809 = {
     X = 24094.550781,
-    Y = -451.980591,
+    Y = -451.980286,
     Z = -37167.800781,
     R = 0.0,
     SubRegionId = 101901,
@@ -60579,13 +60579,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101901_1"
   },
   Point01 = {
-    X = 19850.0,
-    Y = 840.0,
-    Z = -37166.0,
+    X = 4430.0,
+    Y = 710.0,
+    Z = -19056.0,
     R = 0.0,
-    SubRegionId = 101901,
+    SubRegionId = 101110,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101901_1"
+    TeleportPointName = ""
   },
   Point02 = {
     X = 37810.0,
@@ -60643,7 +60643,7 @@ local QuestGuidePointLoc = {
   },
   SetPoint_PaxiHide = {
     X = 24150.949219,
-    Y = -498.029968,
+    Y = -498.029114,
     Z = -37167.800781,
     R = 0.0,
     SubRegionId = 101901,
@@ -61056,8 +61056,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191371 = {
-    X = 228.288147,
-    Y = -497.02359,
+    X = 228.288345,
+    Y = -497.023132,
     Z = -3821.530029,
     R = 0.0,
     SubRegionId = 101101,
@@ -61065,7 +61065,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191372 = {
-    X = 359.694702,
+    X = 359.695557,
     Y = -670.652832,
     Z = -3819.23999,
     R = 0.0,
@@ -61074,7 +61074,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191373 = {
-    X = 295.307068,
+    X = 295.307587,
     Y = -586.42395,
     Z = -3821.449951,
     R = 0.0,
@@ -61083,7 +61083,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191374 = {
-    X = 220.630768,
+    X = 220.630814,
     Y = -644.148438,
     Z = -3819.849854,
     R = 0.0,
@@ -61092,7 +61092,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_1191375 = {
-    X = -54.020706,
+    X = -54.021454,
     Y = -719.842407,
     Z = -3834.359863,
     R = 0.0,
@@ -61101,9 +61101,9 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   aoge_48_location = {
-    X = -7306.063965,
-    Y = -6216.993164,
-    Z = -4112.592285,
+    X = -7306.060059,
+    Y = -6216.990234,
+    Z = -4112.589844,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
@@ -61119,9 +61119,9 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_3"
   },
   lise_48_location = {
-    X = -7215.043945,
-    Y = -6223.999023,
-    Z = -4112.594238,
+    X = -7215.040039,
+    Y = -6224.0,
+    Z = -4112.589844,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
@@ -61137,9 +61137,9 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_3"
   },
   nvzhu_48_location = {
-    X = -7083.386719,
-    Y = -6090.70459,
-    Z = -4112.561035,
+    X = -7083.390137,
+    Y = -6090.700195,
+    Z = -4112.560059,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
@@ -61170,7 +61170,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   TargetPoint_cp2fixsimple47_aoteHide = {
     X = -7282.021484,
@@ -63420,7 +63420,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   ["cp2fixsimple25-26Point03"] = {
     X = -11495.0,
@@ -63429,7 +63429,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   ["cp2fixsimple25-26Point04"] = {
     X = -11420.0,
@@ -63438,7 +63438,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   ["cp2fixsimple25-26Point05"] = {
     X = -11160.0,
@@ -63447,7 +63447,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   cp2fixsimple34_aoteMove = {
     X = 272.359558,
@@ -63807,7 +63807,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_2002300501Soilder_1191515 = {
     X = -9570.0,
@@ -63816,7 +63816,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Minigame_SSS_1191512 = {
     X = -9185.0,
@@ -63825,7 +63825,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TriggerBox_Feina01_1191468 = {
     X = -4703.339844,
@@ -63861,7 +63861,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_AnimalAote_Feina01_1191467 = {
     X = -3885.003418,
@@ -64266,7 +64266,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_SSS_1191513 = {
     X = -9265.0,
@@ -64275,7 +64275,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_SSS_1191518 = {
     X = -7860.0,
@@ -64293,7 +64293,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Soilder200230_SSS_1191514 = {
     X = -9265.009766,
@@ -64302,7 +64302,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Violetta_SSS_1191508 = {
     X = -7658.970215,
@@ -64329,7 +64329,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Fane_2002300701 = {
     X = -7597.299805,
@@ -64356,7 +64356,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Questpoint_Player_20023005 = {
     X = -9415.0,
@@ -64365,7 +64365,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Questpoint_Soilder_20023002 = {
     X = -9415.0,
@@ -64374,7 +64374,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   TargetPoint_12011104TP_Feina01 = {
     X = -5070.0,
@@ -64410,7 +64410,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Pho_SSS_1191521 = {
     X = -9185.003906,
@@ -65751,7 +65751,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_AnimalNvzhu_Feina02_1191590 = {
     X = -4636.393555,
@@ -65796,7 +65796,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_AshBin03_1191591 = {
     X = -6392.496094,
@@ -65841,7 +65841,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Feina_Feina02_1191581 = {
     X = -9572.499023,
@@ -65850,7 +65850,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Feina_Feina02_1191587 = {
     X = -5145.970215,
@@ -65871,7 +65871,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Feina_Feina02_1191595 = {
-    X = -1282.49231,
+    X = -1282.492676,
     Y = -7468.53418,
     Z = -4970.0,
     R = 0.0,
@@ -65917,7 +65917,7 @@ local QuestGuidePointLoc = {
   },
   Mechanism_Footprint_Feina03_1191621 = {
     X = -8040.0,
-    Y = 99.968948,
+    Y = 99.969803,
     Z = -3920.0,
     R = 0.0,
     SubRegionId = 101101,
@@ -65970,8 +65970,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Footprint_Feina03_1191630 = {
-    X = -3830.303711,
-    Y = 730.280823,
+    X = -3830.303223,
+    Y = 730.277954,
     Z = -3863.159912,
     R = 0.0,
     SubRegionId = 101101,
@@ -65979,8 +65979,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Footprint_Feina03_1191631 = {
-    X = -3275.342529,
-    Y = 146.360474,
+    X = -3275.340088,
+    Y = 146.358521,
     Z = -3858.129883,
     R = 0.0,
     SubRegionId = 101101,
@@ -66192,7 +66192,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_David_Feina04_1191666 = {
     X = -1738.158936,
@@ -66309,7 +66309,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Feina_Feina04_1191678 = {
     X = -9593.978516,
@@ -66318,7 +66318,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Freida_Feina04_1191664 = {
     X = -1774.988892,
@@ -66453,7 +66453,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_Feina04_1191679 = {
     X = -9733.983398,
@@ -66462,7 +66462,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_Feina04_1191655 = {
     X = -1840.000977,
@@ -66498,7 +66498,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Phantom_Nvzhu_Feina03_1191635 = {
     X = -8170.0,
@@ -66516,7 +66516,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   MagnusFPoint_20023205 = {
     X = -3640.0,
@@ -72837,7 +72837,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Mechanism_TriggerBox_Feina01_1191779 = {
-    X = 23.479383,
+    X = 23.479643,
     Y = -11616.145508,
     Z = -4800.0,
     R = 0.0,
@@ -72981,7 +72981,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_David_Feina01_1191728 = {
-    X = -247.560791,
+    X = -247.560669,
     Y = -9751.612305,
     Z = -4900.0,
     R = 0.0,
@@ -73131,7 +73131,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TriggerBox_Feina04_1191794 = {
     X = -5300.0,
@@ -73158,7 +73158,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TriggerBox_Feina04_1191801 = {
     X = -4280.0,
@@ -73221,7 +73221,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Saiqi_Feina04_1191804 = {
     X = -4550.0,
@@ -75723,7 +75723,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Aote_Feina01_1191859 = {
     X = -969.659973,
@@ -75768,7 +75768,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Maer_Feina02_1191850 = {
     X = 230.719818,
@@ -80790,7 +80790,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TriggerBox_Feina02_1191879 = {
     X = -5320.0,
@@ -83985,10 +83985,10 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvzhu_Feina02_1191890 = {
-    X = -922.495361,
+    X = -922.495483,
     Y = -7548.532715,
     Z = -4990.0,
     R = 0.0,
@@ -84012,7 +84012,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_AshBin03_1191899 = {
     X = -4717.221191,
@@ -84039,7 +84039,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Feina03Catch = {
     X = -8179.729492,
@@ -84075,7 +84075,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Feina02fx14a = {
     X = -9904.701172,
@@ -84084,7 +84084,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Feina02fx16 = {
     X = -4719.629883,
@@ -84345,11 +84345,11 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Footprint_Feina03_1191911 = {
     X = -7970.840332,
-    Y = 687.963135,
+    Y = 687.976807,
     Z = -3920.959961,
     R = 0.0,
     SubRegionId = 101101,
@@ -84358,7 +84358,7 @@ local QuestGuidePointLoc = {
   },
   Mechanism_Footprint_Feina03_1191910 = {
     X = -8040.02002,
-    Y = -750.576294,
+    Y = -750.603638,
     Z = -4044.419922,
     R = 0.0,
     SubRegionId = 101101,
@@ -84390,7 +84390,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   P1190930Boy1 = {
     X = -8484.920898,
@@ -84399,7 +84399,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Shazhongjian_1600102 = {
     X = -64990.660156,
@@ -84462,7 +84462,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Feina04BackCity02 = {
     X = -10973.951172,
@@ -84471,7 +84471,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   QuestPoint_Feina04Walk02 = {
     X = -1037.219971,
@@ -84489,7 +84489,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Feinafx33moveto01 = {
     X = -4638.966797,
@@ -86235,7 +86235,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Feina_Feina04_1191926 = {
     X = -2147.172363,
@@ -87864,7 +87864,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_AnimalAote_Feina01_1191962 = {
     X = -5599.959961,
@@ -88047,7 +88047,7 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TriggerBox_Feina01_1191984 = {
-    X = 23.479383,
+    X = 23.479643,
     Y = -11616.145508,
     Z = -4800.0,
     R = 0.0,
@@ -89268,7 +89268,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_FeinaBook02_1192008 = {
     X = -4662.600098,
@@ -89358,7 +89358,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_AnimalNvzhu_Feina02_1192040 = {
     X = -2114.699951,
@@ -89394,7 +89394,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_FeinaBook01_1191940 = {
     X = -1753.25,
@@ -89421,7 +89421,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Drop_FeinaBook02_1192007 = {
     X = -4662.600098,
@@ -89493,7 +89493,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TriggerBox_Feina02_1192013 = {
     X = -6465.930176,
@@ -89529,7 +89529,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_TriggerBox_Feina02_1192041 = {
     X = -2114.69458,
@@ -89601,7 +89601,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_BaiTX_400111_1192054 = {
     X = -10230.0,
@@ -89610,7 +89610,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Jiaoji_400111_1192055 = {
     X = -10080.0,
@@ -89619,7 +89619,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nanhai_400111_1192056 = {
     X = -10230.0,
@@ -89628,7 +89628,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Nvhai_400111_1192057 = {
     X = -10230.0,
@@ -89637,7 +89637,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_SSS_Kamila_1220201 = {
     X = 1356.439941,
@@ -89745,7 +89745,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   SavePoint_FeinaBook02 = {
     X = -4662.600098,
@@ -89781,7 +89781,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_12000201zunguide220046_1969991 = {
     X = 20590.0,
@@ -111741,7 +111741,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_Hook_1192003 = {
     X = -7224.0,
@@ -111777,7 +111777,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Dyn_291192061 = {
     X = -6134.069824,
@@ -124884,13 +124884,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
   },
   BP_ZLPoint01 = {
-    X = -40890.449219,
-    Y = 5547.22998,
-    Z = -8996.870117,
+    X = -36940.0,
+    Y = 40.0,
+    Z = -19452.210938,
     R = 0.0,
-    SubRegionId = 106001,
+    SubRegionId = 106301,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
   },
   Mechanism_DongguoCharge_Mo_162440023 = {
     X = 33003.0,
@@ -130005,13 +130005,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
   },
   BP_ZZZEnd = {
-    X = -38560.0,
-    Y = -6600.0,
-    Z = 2120.0,
+    X = -38250.0,
+    Y = -6680.0,
+    Z = -3840.0,
     R = 0.0,
-    SubRegionId = 106001,
+    SubRegionId = 106301,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
   },
   BP_ZZZstart = {
     X = -17710.0,
@@ -131584,9 +131584,9 @@ local QuestGuidePointLoc = {
     Y = 18513.640625,
     Z = 425.119995,
     R = 0.0,
-    SubRegionId = 106001,
+    SubRegionId = 106301,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
   },
   yt_gongren43 = {
     X = -35916.179688,
@@ -134118,17 +134118,17 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai2_172640095 = {
-    X = 261558.015625,
-    Y = 17007.919922,
-    Z = 3579.350098,
+    X = 260647.546875,
+    Y = 14166.660156,
+    Z = 3209.350098,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640096 = {
-    X = 262724.65625,
-    Y = 17337.130859,
+    X = 260710.90625,
+    Y = 16261.099609,
     Z = 2404.969971,
     R = 0.0,
     SubRegionId = 106101,
@@ -134136,8 +134136,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai2_172640097 = {
-    X = 262530.46875,
-    Y = 17541.599609,
+    X = 260516.71875,
+    Y = 16465.570312,
     Z = 2256.669922,
     R = 0.0,
     SubRegionId = 106101,
@@ -134145,17 +134145,17 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai2_172640098 = {
-    X = 261645.390625,
-    Y = 16601.390625,
-    Z = 3579.350098,
+    X = 260734.921875,
+    Y = 13760.129883,
+    Z = 3209.350098,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640099 = {
-    X = 262535.09375,
-    Y = 17819.210938,
+    X = 260521.34375,
+    Y = 16743.179688,
     Z = 2259.5,
     R = 0.0,
     SubRegionId = 106101,
@@ -134163,107 +134163,107 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai2_172640100 = {
-    X = 262387.28125,
-    Y = 17225.619141,
-    Z = 2211.22998,
+    X = 260373.53125,
+    Y = 16149.589844,
+    Z = 2281.22998,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640101 = {
-    X = 262368.40625,
-    Y = 17478.599609,
-    Z = 2185.110107,
+    X = 260354.65625,
+    Y = 16402.570312,
+    Z = 2245.110107,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640102 = {
-    X = 262127.875,
-    Y = 16254.929688,
-    Z = 3763.719971,
+    X = 261217.40625,
+    Y = 13413.669922,
+    Z = 3393.719971,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640103 = {
-    X = 262285.59375,
-    Y = 18037.199219,
-    Z = 2200.060059,
+    X = 260271.84375,
+    Y = 16961.169922,
+    Z = 2250.060059,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640104 = {
-    X = 262132.359375,
-    Y = 16532.519531,
-    Z = 3736.530029,
+    X = 261221.890625,
+    Y = 13691.259766,
+    Z = 3366.530029,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640105 = {
-    X = 261956.234375,
-    Y = 16098.799805,
-    Z = 3726.51001,
+    X = 261045.765625,
+    Y = 13257.540039,
+    Z = 3356.51001,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640106 = {
-    X = 262464.90625,
-    Y = 17916.720703,
-    Z = 2218.780029,
+    X = 260451.15625,
+    Y = 16840.689453,
+    Z = 2268.780029,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640107 = {
-    X = 262062.15625,
-    Y = 16630.019531,
-    Z = 3722.330078,
+    X = 261151.6875,
+    Y = 13788.759766,
+    Z = 3352.330078,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640108 = {
-    X = 262066.640625,
-    Y = 16907.589844,
-    Z = 3660.040039,
+    X = 261156.171875,
+    Y = 14066.330078,
+    Z = 3290.040039,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai2_172640109 = {
-    X = 261918.609375,
-    Y = 16313.980469,
-    Z = 3633.100098,
+    X = 261008.140625,
+    Y = 13472.719727,
+    Z = 3263.100098,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640125 = {
-    X = 261357.453125,
-    Y = 10034.44043,
-    Z = 2936.969971,
+    X = 259331.5,
+    Y = 8682.089844,
+    Z = 2106.969971,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640126 = {
-    X = 262145.4375,
-    Y = 17638.390625,
+    X = 260131.6875,
+    Y = 16562.359375,
     Z = 2342.139893,
     R = 0.0,
     SubRegionId = 106101,
@@ -134271,8 +134271,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai3_172640127 = {
-    X = 261951.109375,
-    Y = 17842.859375,
+    X = 259937.359375,
+    Y = 16766.830078,
     Z = 2303.189941,
     R = 0.0,
     SubRegionId = 106101,
@@ -134280,17 +134280,17 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai3_172640128 = {
-    X = 261936.953125,
-    Y = 17665.490234,
-    Z = 2077.5,
+    X = 259923.203125,
+    Y = 16589.460938,
+    Z = 2257.5,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640129 = {
-    X = 261955.734375,
-    Y = 18120.460938,
+    X = 259941.984375,
+    Y = 17044.429688,
     Z = 2302.5,
     R = 0.0,
     SubRegionId = 106101,
@@ -134298,8 +134298,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai3_172640130 = {
-    X = 261808.109375,
-    Y = 17526.910156,
+    X = 259794.359375,
+    Y = 16450.880859,
     Z = 2276.459961,
     R = 0.0,
     SubRegionId = 106101,
@@ -134307,225 +134307,225 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Monster_Paotai3_172640131 = {
-    X = 262242.1875,
-    Y = 8934.160156,
-    Z = 3179.860107,
+    X = 259700.1875,
+    Y = 8607.799805,
+    Z = 2349.860107,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640132 = {
-    X = 261817.453125,
-    Y = 8754.370117,
-    Z = 3136.530029,
+    X = 259275.453125,
+    Y = 8428.009766,
+    Z = 2306.530029,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640133 = {
-    X = 262329.4375,
-    Y = 8527.629883,
-    Z = 3229.350098,
+    X = 259787.4375,
+    Y = 8201.269531,
+    Z = 2399.350098,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640134 = {
-    X = 261821.96875,
-    Y = 9031.959961,
-    Z = 3109.340088,
+    X = 259279.96875,
+    Y = 8705.599609,
+    Z = 2279.340088,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640135 = {
-    X = 261645.796875,
-    Y = 8598.25,
-    Z = 3099.320068,
+    X = 259103.796875,
+    Y = 8271.889648,
+    Z = 2269.320068,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640136 = {
-    X = 262338.375,
-    Y = 9372.25,
-    Z = 3209.820068,
+    X = 259796.375,
+    Y = 9045.889648,
+    Z = 2379.820068,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640137 = {
-    X = 261751.703125,
-    Y = 9129.459961,
-    Z = 3095.139893,
+    X = 259209.703125,
+    Y = 8803.099609,
+    Z = 2265.139893,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640138 = {
-    X = 261756.203125,
-    Y = 9407.030273,
-    Z = 3032.850098,
+    X = 259214.203125,
+    Y = 9080.669922,
+    Z = 2272.850098,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai3_172640139 = {
-    X = 261608.140625,
-    Y = 8813.429688,
-    Z = 3005.909912,
+    X = 259066.140625,
+    Y = 8487.070312,
+    Z = 2285.909912,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640079 = {
-    X = 262715.40625,
-    Y = 12660.639648,
-    Z = 3821.909912,
+    X = 260033.734375,
+    Y = 11801.929688,
+    Z = 3051.909912,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640080 = {
-    X = 262702.40625,
-    Y = 13111.209961,
-    Z = 4030.22998,
+    X = 260020.734375,
+    Y = 12252.5,
+    Z = 3260.22998,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640081 = {
-    X = 264000.9375,
-    Y = 12691.959961,
-    Z = 4085.850098,
+    X = 261319.265625,
+    Y = 11833.25,
+    Z = 3315.850098,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640082 = {
-    X = 263807.0,
-    Y = 12896.480469,
-    Z = 4025.780029,
+    X = 261125.34375,
+    Y = 12037.769531,
+    Z = 3325.780029,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640083 = {
-    X = 262789.78125,
-    Y = 12704.679688,
-    Z = 4030.22998,
+    X = 260108.109375,
+    Y = 11845.969727,
+    Z = 3260.22998,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640084 = {
-    X = 263811.375,
-    Y = 13174.030273,
-    Z = 4061.550049,
+    X = 261129.71875,
+    Y = 12315.320312,
+    Z = 3291.550049,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640085 = {
-    X = 263663.5625,
-    Y = 12580.450195,
-    Z = 4002.449951,
+    X = 260981.90625,
+    Y = 11721.740234,
+    Z = 3232.449951,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640086 = {
-    X = 263644.6875,
-    Y = 12833.44043,
-    Z = 3982.840088,
+    X = 260963.015625,
+    Y = 11974.730469,
+    Z = 3282.840088,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640087 = {
-    X = 263414.0,
-    Y = 12449.160156,
-    Z = 3938.459961,
+    X = 260732.328125,
+    Y = 11590.450195,
+    Z = 3168.459961,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640088 = {
-    X = 263220.03125,
-    Y = 12653.669922,
-    Z = 3878.389893,
+    X = 260538.34375,
+    Y = 11794.959961,
+    Z = 3108.389893,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640089 = {
-    X = 263732.0625,
-    Y = 12426.910156,
-    Z = 3994.550049,
+    X = 261050.40625,
+    Y = 11568.200195,
+    Z = 3224.550049,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640090 = {
-    X = 263224.46875,
-    Y = 12931.230469,
-    Z = 3914.169922,
+    X = 260542.78125,
+    Y = 12072.519531,
+    Z = 3144.169922,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640091 = {
-    X = 263076.5625,
-    Y = 12337.650391,
-    Z = 3855.050049,
+    X = 260394.875,
+    Y = 11478.94043,
+    Z = 3085.050049,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640092 = {
-    X = 263741.1875,
-    Y = 13271.549805,
-    Z = 3992.610107,
+    X = 261059.53125,
+    Y = 12412.839844,
+    Z = 3272.610107,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640093 = {
-    X = 263154.28125,
-    Y = 13028.75,
-    Z = 3845.22998,
+    X = 260472.59375,
+    Y = 12170.040039,
+    Z = 3155.22998,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
     TeleportPointName = ""
   },
   Monster_Paotai_172640094 = {
-    X = 263158.65625,
-    Y = 13306.30957,
-    Z = 3881.01001,
+    X = 260476.96875,
+    Y = 12447.599609,
+    Z = 3141.01001,
     R = 0.0,
     SubRegionId = 106101,
     FloorId = 0,
@@ -148581,26 +148581,26 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   },
   Mechanism_PhotoGoto_2890220 = {
-    X = -13352.140625,
-    Y = 8169.263184,
-    Z = -12610.000977,
+    X = -13352.139648,
+    Y = 8169.259766,
+    Z = -12610.0,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
   },
   Mechanism_TakePhoto_2890221 = {
-    X = -13366.542969,
-    Y = 8034.518066,
-    Z = -12610.000977,
+    X = -13366.540039,
+    Y = 8034.52002,
+    Z = -12610.0,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
   },
   BP_PhotoTarget_400132 = {
-    X = -14410.87207,
-    Y = 7206.466797,
+    X = -14410.870117,
+    Y = 7206.470215,
     Z = -12411.339844,
     R = 0.0,
     SubRegionId = 106301,
@@ -150783,7 +150783,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_351192087 = {
     X = -4384.839844,
@@ -150801,7 +150801,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_351192101 = {
     X = -3400.330078,
@@ -150855,7 +150855,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_351192108 = {
     X = -10092.009766,
@@ -150864,7 +150864,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Mechanism_QuestTrigger_351192118 = {
     X = -5552.990234,
@@ -150894,22 +150894,22 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_FollowA120703_AI_351192110 = {
-    X = -11314.239258,
-    Y = -5441.308594,
-    Z = -4416.243652,
+    X = -11314.240234,
+    Y = -5441.310059,
+    Z = -4416.240234,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_FollowB120703_AI_351192111 = {
     X = -11197.919922,
-    Y = -5325.745117,
-    Z = -4410.037109,
+    Y = -5325.75,
+    Z = -4410.040039,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Fryda120704_351192100 = {
     X = -3335.379883,
@@ -150921,31 +150921,31 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_GateCitizenA120703_351192115 = {
-    X = -11211.975586,
-    Y = -5726.265625,
-    Z = -4417.000977,
+    X = -11211.980469,
+    Y = -5726.27002,
+    Z = -4417.0,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_GateCitizenB120703_351192116 = {
     X = -11254.929688,
-    Y = -5573.829102,
+    Y = -5573.830078,
     Z = -4415.549805,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_GateCitizenC120703_351192117 = {
-    X = -11239.427734,
-    Y = -5662.151855,
+    X = -11239.429688,
+    Y = -5662.149902,
     Z = -4420.850098,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_GateSodierA120703_351192112 = {
     X = -11115.099609,
@@ -150954,7 +150954,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_GateSodierB120703_351192113 = {
     X = -11115.099609,
@@ -150963,16 +150963,16 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Johnson120703_AI_351192109 = {
-    X = -11190.321289,
-    Y = -5462.449707,
-    Z = -4412.679688,
+    X = -11190.320312,
+    Y = -5462.450195,
+    Z = -4412.680176,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Kailang120703_351192089 = {
     X = -10034.099609,
@@ -150981,7 +150981,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Kerei120705_351192104 = {
     X = -3162.310059,
@@ -150993,13 +150993,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_NervousSodier120703_351192114 = {
-    X = -11024.216797,
-    Y = -5557.709473,
+    X = -11024.219727,
+    Y = -5557.709961,
     Z = -4413.540039,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_ReyOut120703_351192099 = {
     X = -3571.52002,
@@ -151029,54 +151029,54 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Johnson120703_AI2_351192121 = {
-    X = -4810.710938,
-    Y = -5121.266602,
-    Z = -3850.908203,
+    X = -4810.709961,
+    Y = -5121.27002,
+    Z = -3850.909912,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_FollowA120703_AI2_351192122 = {
-    X = -4820.548828,
-    Y = -5278.538086,
-    Z = -3848.587646,
+    X = -4820.549805,
+    Y = -5278.540039,
+    Z = -3848.590088,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_FollowB120703_AI2_351192123 = {
-    X = -4972.54834,
-    Y = -5121.936523,
-    Z = -3849.934082,
+    X = -4972.549805,
+    Y = -5121.939941,
+    Z = -3849.929932,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_Johnson120703_AI3_351192124 = {
-    X = -665.563965,
-    Y = 255.523254,
-    Z = -3824.634766,
+    X = -665.559998,
+    Y = 255.520004,
+    Z = -3824.629883,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_FollowA120703_AI3_351192125 = {
-    X = -678.397461,
-    Y = 104.72834,
-    Z = -3826.508301,
+    X = -678.400024,
+    Y = 104.730003,
+    Z = -3826.51001,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Npc_FollowB120703_AI3_351192126 = {
-    X = -746.963928,
-    Y = 398.155945,
-    Z = -3830.181396,
+    X = -746.960022,
+    Y = 398.160004,
+    Z = -3830.179932,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
@@ -151323,7 +151323,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Target_Street_1207 = {
     X = -10147.110352,
@@ -151332,7 +151332,7 @@ local QuestGuidePointLoc = {
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
   },
   Target_StreetEnd_1207 = {
     X = -4976.310059,
@@ -151560,8 +151560,8 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
   },
   Target_Station_1207 = {
-    X = 3797.8125,
-    Y = 9.999817,
+    X = 3797.810059,
+    Y = 10.0,
     Z = -404.459991,
     R = 0.0,
     SubRegionId = 106001,
@@ -151587,54 +151587,54 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
   },
   Mechanism_QuestTrigger_352890222 = {
-    X = -10695.867188,
-    Y = 7290.5625,
-    Z = -11434.0625,
+    X = -10695.870117,
+    Y = 7290.560059,
+    Z = -11434.05957,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
   },
   Mechanism_QuestTrigger_352890223 = {
-    X = -15541.914062,
-    Y = 7578.637695,
-    Z = -12426.09668,
+    X = -15541.910156,
+    Y = 7578.640137,
+    Z = -12426.099609,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
   },
   Npc_Daoji120702_352890224 = {
-    X = -16075.931641,
-    Y = 7101.268066,
-    Z = -12610.000977,
+    X = -16075.929688,
+    Y = 7101.27002,
+    Z = -12610.0,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
   },
   Monster_Cuizhai120702_352890225 = {
-    X = -15670.602539,
-    Y = 6938.809082,
-    Z = -12610.001953,
+    X = -15670.599609,
+    Y = 6938.810059,
+    Z = -12610.0,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
   },
   Target_Fatory_1207 = {
-    X = -10702.6875,
-    Y = 7312.241211,
-    Z = -11605.000977,
+    X = -10702.69043,
+    Y = 7312.240234,
+    Z = -11605.0,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
   },
   Target_FactoryBattle_1207 = {
-    X = -15785.585938,
-    Y = 7185.483398,
-    Z = -12610.001953,
+    X = -15785.589844,
+    Y = 7185.47998,
+    Z = -12610.0,
     R = 0.0,
     SubRegionId = 106301,
     FloorId = -3,
@@ -151714,7 +151714,7 @@ local QuestGuidePointLoc = {
   },
   Target_Theater1_1207 = {
     X = 20501.810547,
-    Y = 11722.870117,
+    Y = 10843.485352,
     Z = -37777.929688,
     R = 0.0,
     SubRegionId = 101901,
@@ -151831,7 +151831,7 @@ local QuestGuidePointLoc = {
   },
   Mechanism_QuestTrigger_351740138 = {
     X = -5501.952148,
-    Y = -2783.862305,
+    Y = -2970.470947,
     Z = -1298.282104,
     R = 0.0,
     SubRegionId = 101703,
@@ -151920,9 +151920,9 @@ local QuestGuidePointLoc = {
     TeleportPointName = ""
   },
   Target_OutBar_1207 = {
-    X = -3781.977783,
-    Y = -5309.752441,
-    Z = -3826.125732,
+    X = -3340.0,
+    Y = -5360.0,
+    Z = -3826.129883,
     R = 0.0,
     SubRegionId = 101101,
     FloorId = 0,
@@ -154664,6 +154664,789 @@ local QuestGuidePointLoc = {
     FloorId = 0,
     TeleportPointName = "UI_TELEPORTPOINT_NAME_107001_3"
   },
+  Drop_Kajia_queststart_142480723 = {
+    X = 2816.280029,
+    Y = 2.88,
+    Z = -355.980011,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
+  },
+  Mechanism_Kajia_goto_anjianchu_142480724 = {
+    X = -14269.110352,
+    Y = 167.889999,
+    Z = 559.700012,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
+  },
+  Mechanism_Kajia_goto_guide_142480725 = {
+    X = -818.210022,
+    Y = -71.379997,
+    Z = 301.01001,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
+  },
+  NewTargetPoint_Kajia_rebirth1 = {
+    X = -15108.580078,
+    Y = -133.880005,
+    Z = 419.690002,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
+  },
+  Npc_Kajia_npc_jimei_142480726 = {
+    X = -28905.580078,
+    Y = 4470.859863,
+    Z = 718.859985,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
+  },
+  Npc_Kajia_npc_heluoji_142480727 = {
+    X = -38125.585938,
+    Y = 4486.850098,
+    Z = 2112.259766,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Npc_Kajia_npc_chengmo_142480728 = {
+    X = -38380.261719,
+    Y = 9531.919922,
+    Z = 2211.530029,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_Kajia_goto_seat_142480729 = {
+    X = -38492.699219,
+    Y = 9542.620117,
+    Z = 2839.080078,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_Kajia_goto_dixia_142480730 = {
+    X = -38427.78125,
+    Y = -6877.529785,
+    Z = 2234.429932,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  NewTargetPoint_kajia_tansuo = {
+    X = -38492.699219,
+    Y = 9542.620117,
+    Z = 2169.959961,
+    R = 935.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Drop_Kajia_drop_lingjian_142890230 = {
+    X = -16404.240234,
+    Y = 9884.179688,
+    Z = -10425.290039,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Drop_Kajia_entry12080104_142890234 = {
+    X = -11815.110352,
+    Y = 8231.990234,
+    Z = -11517.719727,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Drop_Kajia_seekkanuo_142890226 = {
+    X = -18477.730469,
+    Y = 12752.299805,
+    Z = -10251.589844,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Mechanism_Kajia_goto_enterstation_142890235 = {
+    X = -4736.459961,
+    Y = 6486.009766,
+    Z = -11370.509766,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Mechanism_Kajia_goto_start_142890226 = {
+    X = -33799.171875,
+    Y = 5176.649902,
+    Z = -3488.179932,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Mechanism_Kajia_Mechanism_01_142890232 = {
+    X = -16527.400391,
+    Y = 9864.75,
+    Z = -10431.089844,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Mechanism_Kajia_Mechanism_02_142890231 = {
+    X = -16225.719727,
+    Y = 9860.519531,
+    Z = -10385.169922,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Npc_Kajia_Npc_haluoji_train_142890229 = {
+    X = -18258.0,
+    Y = 7989.879883,
+    Z = -10250.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Npc_Kajia_Npc_kanuo_train_142890227 = {
+    X = -16271.849609,
+    Y = 10123.070312,
+    Z = -10455.450195,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Npc_Kajia_Npc_shidifen_train_142890228 = {
+    X = -16420.380859,
+    Y = 10122.230469,
+    Z = -10455.450195,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  NewTargetPoint_rebirth04 = {
+    X = -12157.070312,
+    Y = 8215.69043,
+    Z = -11590.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  NewTargetpoint_rebirth3 = {
+    X = -19021.580078,
+    Y = 12754.900391,
+    Z = -10370.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Mechanism_Kajia_goto_enterstation1_142890236 = {
+    X = -10710.0,
+    Y = 7726.390137,
+    Z = -11427.790039,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Mechanism_Kajia_goto_enterstation2_142890237 = {
+    X = -10018.589844,
+    Y = 6406.049805,
+    Z = -11409.879883,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Mechanism_Kajia_goto_enterstation3_142890238 = {
+    X = -4765.450195,
+    Y = 6468.859863,
+    Z = -11278.650391,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinF1_142890246 = {
+    X = -8894.679688,
+    Y = 6696.060059,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinM1_142890245 = {
+    X = -8841.519531,
+    Y = 6409.879883,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinF1_142890247 = {
+    X = -8458.700195,
+    Y = 6477.060059,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinF1_142890249 = {
+    X = -7878.790039,
+    Y = 6326.870117,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinF1_142890252 = {
+    X = -7498.160156,
+    Y = 6619.799805,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinM1_142890244 = {
+    X = -9225.009766,
+    Y = 6519.879883,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinM1_142890243 = {
+    X = -9486.839844,
+    Y = 6433.310059,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinM1_142890251 = {
+    X = -7728.779785,
+    Y = 6702.72998,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinM1_142890253 = {
+    X = -7313.870117,
+    Y = 6427.240234,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Mechanism_Kajia_Monster_airwall_142890241 = {
+    X = -10255.469727,
+    Y = 6419.649902,
+    Z = -11583.320312,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Mechanism_Kajia_Monster_airwall_142890242 = {
+    X = -6177.939941,
+    Y = 6494.990234,
+    Z = -11409.620117,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinF1_142890248 = {
+    X = -8174.439941,
+    Y = 6516.72998,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Monster_Kajia_Monster_weibinF1_142890250 = {
+    X = -7776.089844,
+    Y = 6556.310059,
+    Z = -11605.0,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -3,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_2"
+  },
+  Drop_Kajia_drop_enter12080105_142480731 = {
+    X = -38434.910156,
+    Y = -6344.680176,
+    Z = 2210.129883,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Drop_Kajia_drop_observe_142480732 = {
+    X = -32317.580078,
+    Y = -5549.339844,
+    Z = 2210.129883,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_Kajia_airwall_savekanuo_142480747 = {
+    X = -32182.960938,
+    Y = -5850.47998,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_Kajia_boss_airwallhaluoji_142480749 = {
+    X = -88617.4375,
+    Y = -11891.700195,
+    Z = -440.209991,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_Kajia_goto_observeguide_142480733 = {
+    X = -31175.210938,
+    Y = -6498.839844,
+    Z = 2210.129883,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
+  },
+  Monster_Kajia_monster_shibin_142480736 = {
+    X = -31830.0,
+    Y = -7299.319824,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480737 = {
+    X = -31830.0,
+    Y = -6796.950195,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480738 = {
+    X = -31830.0,
+    Y = -6311.810059,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480744 = {
+    X = -32527.419922,
+    Y = -6686.97998,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480745 = {
+    X = -32440.039062,
+    Y = -7052.390137,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480746 = {
+    X = -32440.039062,
+    Y = -7594.660156,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480739 = {
+    X = -31984.740234,
+    Y = -6288.140137,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480740 = {
+    X = -31984.740234,
+    Y = -6809.609863,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480741 = {
+    X = -32216.300781,
+    Y = -6686.97998,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480742 = {
+    X = -32255.109375,
+    Y = -6288.140137,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_monster_shibin_142480743 = {
+    X = -32440.039062,
+    Y = -6195.040039,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Npc_Kajia_npc_guanyuan_142480734 = {
+    X = -32183.730469,
+    Y = -7299.319824,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Npc_Kajia_npc_haluoji_142480748 = {
+    X = -32102.25,
+    Y = -6933.509766,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Npc_Kajia_npc_kanuo_142480735 = {
+    X = -32182.960938,
+    Y = -7088.279785,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Monster_Kajia_Jingying_haluoji_142480750 = {
+    X = -88483.226562,
+    Y = -11976.740234,
+    Z = -430.630005,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_Kajia_goto_battle_142480751 = {
+    X = -88044.0,
+    Y = -11522.179688,
+    Z = -342.410004,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_Kajia_goto_observe_142480752 = {
+    X = -32600.509766,
+    Y = -5365.459961,
+    Z = 2210.129883,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Npc_Kajia_Npc_haluoji_142480753 = {
+    X = -88483.226562,
+    Y = -11976.740234,
+    Z = -440.609985,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Drop_Kajia_drop_enter12080106_142480754 = {
+    X = -87937.046875,
+    Y = -11559.19043,
+    Z = -341.040009,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  NewTargetPoint_rebirth05 = {
+    X = -38438.699219,
+    Y = -6644.080078,
+    Z = 2115.0,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Drop_Kajia_drop_enter12080107_142480755 = {
+    X = -91104.84375,
+    Y = -11702.55957,
+    Z = -341.040009,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Drop_Kajia_drop_Knock_142640159 = {
+    X = 256684.75,
+    Y = 2105.0,
+    Z = 1006.0,
+    R = 0.0,
+    SubRegionId = 106101,
+    FloorId = 0,
+    TeleportPointName = ""
+  },
+  NewTargetPoint_kajia_rebirth07 = {
+    X = 255529.109375,
+    Y = 25849.119141,
+    Z = 888.429993,
+    R = 0.0,
+    SubRegionId = 106101,
+    FloorId = 0,
+    TeleportPointName = ""
+  },
+  FromBHtoCZ = {
+    X = 1910.0,
+    Y = -386.0,
+    Z = -3353.0,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+  },
+  Mechanism_Kajia_goto_seatsit_142480756 = {
+    X = -38492.789062,
+    Y = 9536.910156,
+    Z = 2171.149902,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Drop_Kajia_seekkanuo_142890254 = {
+    X = -18477.730469,
+    Y = 12752.299805,
+    Z = -10251.589844,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  NewTargetPoint_jimei = {
+    X = -28905.580078,
+    Y = 4470.859863,
+    Z = 920.77002,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
+  },
+  Drop_Kajia_drop_lingjian_repair_142890255 = {
+    X = -16421.769531,
+    Y = 9824.639648,
+    Z = -10425.290039,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Drop_Kajia_drop_nuodong_142480757 = {
+    X = -31988.25,
+    Y = -5838.72998,
+    Z = 2210.129883,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  Mechanism_QuestTrigger_351192127 = {
+    X = -3849.629883,
+    Y = -5319.180176,
+    Z = -3826.129883,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+  },
+  Mechanism_QuestTrigger_351940053 = {
+    X = 37123.226562,
+    Y = 13127.381836,
+    Z = -30317.789062,
+    R = 0.0,
+    SubRegionId = 101108,
+    FloorId = 0,
+    TeleportPointName = ""
+  },
+  Target_CityRestart_1207 = {
+    X = -2976.689941,
+    Y = -4950.609863,
+    Z = -3826.129883,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+  },
+  Target_WolvesRestart_1207 = {
+    X = -11731.910156,
+    Y = -5551.02002,
+    Z = -4421.790039,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+  },
+  Target_ScerRestart_1207 = {
+    X = 37125.5625,
+    Y = 13127.19043,
+    Z = -30442.457031,
+    R = 0.0,
+    SubRegionId = 101108,
+    FloorId = 0,
+    TeleportPointName = ""
+  },
+  Target_LiseReset_1207 = {
+    X = 38874.480469,
+    Y = 10215.607422,
+    Z = -30943.03125,
+    R = 0.0,
+    SubRegionId = 101108,
+    FloorId = 0,
+    TeleportPointName = ""
+  },
+  Target_BarRestart_1207 = {
+    X = 95.696899,
+    Y = -9802.280273,
+    Z = -20000.0,
+    R = 0.0,
+    SubRegionId = 101107,
+    FloorId = 0,
+    TeleportPointName = ""
+  },
+  Npc_Kajia_npc_kanuo_afraid_142480758 = {
+    X = -32182.960938,
+    Y = -7061.049805,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
+  ["200006Nvzhu_1220010103"] = {
+    X = -3828.577148,
+    Y = 4965.628418,
+    Z = -3053.921631,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
+  },
+  ["200006Bai_1220010102"] = {
+    X = -3881.008545,
+    Y = 4908.462402,
+    Z = -3054.264648,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
+  },
+  Npc_200006tiejiang_1210052 = {
+    X = -3751.067383,
+    Y = 4871.840332,
+    Z = -3052.230225,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
+  },
+  QuestPoint_20010105 = {
+    X = -3751.780029,
+    Y = 4871.430176,
+    Z = -2893.050049,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_3"
+  },
+  Npc_130101aikedream_331192128 = {
+    X = -6381.0,
+    Y = -10218.0,
+    Z = -5197.481445,
+    R = 0.0,
+    SubRegionId = 101101,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+  },
+  NewTargetPoint_kajia_rebirth = {
+    X = -16485.990234,
+    Y = 10129.210938,
+    Z = -10465.344727,
+    R = 0.0,
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+  },
+  Mechanism_Kajia_foot_142480759 = {
+    X = -31871.730469,
+    Y = -6001.700195,
+    Z = 2115.120117,
+    R = 0.0,
+    SubRegionId = 106001,
+    FloorId = 0,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
+  },
   Mechanism_Change2_141210133 = {
     X = 1120.0,
     Y = 3760.0,
@@ -154682,113 +155465,50 @@ local QuestGuidePointLoc = {
     FloorId = 0,
     TeleportPointName = ""
   },
-  FromBHtoCZ = {
-    X = 1920.0,
-    Y = -260.0,
-    Z = -3300.0,
+  EntrySeatPoint_Kajia = {
+    X = 560.329163,
+    Y = 2149.792236,
+    Z = 95.458527,
     R = 0.0,
-    SubRegionId = 101101,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
-  },
-  Mechanism_QuestTrigger_351192127 = {
-    X = -3849.625977,
-    Y = -5319.178223,
-    Z = -3826.125732,
-    R = 0.0,
-    SubRegionId = 101101,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
-  },
-  Mechanism_QuestTrigger_351940053 = {
-    X = 37123.226562,
-    Y = 13127.381836,
-    Z = -30317.789062,
-    R = 0.0,
-    SubRegionId = 101108,
+    SubRegionId = 210101,
     FloorId = 0,
     TeleportPointName = ""
   },
-  Target_CityRestart_1207 = {
-    X = -2976.686035,
-    Y = -4950.607422,
-    Z = -3826.125732,
+  NewTargetPoint_kajia_lookat = {
+    X = -32188.015625,
+    Y = -7048.553223,
+    Z = 2231.937012,
     R = 0.0,
-    SubRegionId = 101101,
+    SubRegionId = 106001,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101101_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   },
-  Target_WolvesRestart_1207 = {
-    X = -11731.907227,
-    Y = -5551.018066,
-    Z = -4421.789551,
+  NewTargetPoint_kajia_rebirth05_1 = {
+    X = -67803.90625,
+    Y = -1748.795898,
+    Z = 435.7612,
     R = 0.0,
-    SubRegionId = 101101,
+    SubRegionId = 106001,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101102_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   },
-  Target_ScerRestart_1207 = {
-    X = 37125.5625,
-    Y = 13127.19043,
-    Z = -30442.457031,
+  Drop_Kajia_seekkanuo_142890256 = {
+    X = -18477.730469,
+    Y = 12752.299805,
+    Z = -10251.589844,
     R = 0.0,
-    SubRegionId = 101108,
-    FloorId = 0,
-    TeleportPointName = ""
+    SubRegionId = 106301,
+    FloorId = -2,
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
   },
-  Target_BarRestart_1207 = {
-    X = 95.696899,
-    Y = -9802.280273,
-    Z = -20000.0,
+  NewTargetPoint_kajia_stealth = {
+    X = -31946.822266,
+    Y = -5971.861328,
+    Z = 2115.119873,
     R = 0.0,
-    SubRegionId = 101107,
+    SubRegionId = 106001,
     FloorId = 0,
-    TeleportPointName = ""
-  },
-  Target_LiseReset_1207 = {
-    X = 38874.480469,
-    Y = 10215.607422,
-    Z = -30943.03125,
-    R = 0.0,
-    SubRegionId = 101108,
-    FloorId = 0,
-    TeleportPointName = ""
-  },
-  Mechanism_Feetprint05_351720786 = {
-    X = -4111.364258,
-    Y = 3116.795654,
-    Z = -1984.430664,
-    R = 0.0,
-    SubRegionId = 101701,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101701_1"
-  },
-  Mechanism_Feetprint06_351720787 = {
-    X = -6576.419434,
-    Y = 3417.225342,
-    Z = -1599.5,
-    R = 0.0,
-    SubRegionId = 101701,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101701_1"
-  },
-  Mechanism_Feetprint07_351720788 = {
-    X = -10511.456055,
-    Y = 3327.670654,
-    Z = -1392.241699,
-    R = 0.0,
-    SubRegionId = 101701,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101701_1"
-  },
-  Mechanism_Feetprint08_351720789 = {
-    X = -13937.228516,
-    Y = 6385.665527,
-    Z = -1475.621582,
-    R = 0.0,
-    SubRegionId = 101701,
-    FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_101702_1"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   }
 }
 return QuestGuidePointLoc

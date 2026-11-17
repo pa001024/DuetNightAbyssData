@@ -339,7 +339,20 @@ function M:_EnsureShootTargetInteractiveComponents()
   end
   for i = 1, #Options do
     local Component = ExistingComponents[i]
-    Component = Component or self:AddComponentByClass(ComponentClass, false, FTransform(), false)
+    local bNewComponent = false
+    if not Component then
+      Component = self:AddComponentByClass(ComponentClass, false, FTransform(), true)
+      bNewComponent = true
+    end
+    if bNewComponent then
+      if self.DefaultInteractiveComponent and Component.SetSphereRadius and self.DefaultInteractiveComponent.GetUnscaledSphereRadius then
+        local Radius = self.DefaultInteractiveComponent:GetUnscaledSphereRadius()
+        if Radius and Radius > 0 then
+          Component:SetSphereRadius(Radius, false)
+        end
+      end
+      self:FinishAddComponent(Component, false, FTransform())
+    end
     self.ShootTargetInteractiveComponents[i] = Component
     Component.bCanUsed = bInteractionEnabled
     Component.Owner = self

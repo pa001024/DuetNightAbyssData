@@ -140,8 +140,10 @@ function M:OnImportSquadResponse(Squad)
   if not (Avatar and Avatar.AutoChess) or not Avatar.AutoChess.SharedSquads then
     return
   end
-  Avatar.AutoChess.SharedSquads[TargetIdx] = Squad
   Avatar:AutoChessSetSharedSquad(function()
+    if Avatar.AutoChess and Avatar.AutoChess.SharedSquads then
+      Avatar.AutoChess.SharedSquads[TargetIdx] = Squad
+    end
     OwnerPanel:RefreshAll()
     UIManager(self):ShowUITip(UIConst.Tip_CommonToast, GText("UI_AutoChess_ImportSuccess"))
   end, TargetIdx, Squad.Squad, Squad.Buffs, Squad.Equips)
@@ -158,12 +160,11 @@ function M:OnChallengeClicked()
   end
   local SquadIdx = OwnerPanel.SelectedSquadIdx
   local Squad = Avatar.AutoChess.SharedSquads[SquadIdx]
-  local Cost = Squad.Cost
-  local CostLimit = Squad.BattleCost
   if not Squad or not Squad.Squad then
     UIManager(self):ShowUITip(UIConst.Tip_CommonToast, GText("UI_AutoChess_NoSquadData_Temp"))
     return
   end
+  local CostLimit = Squad.BattleCost
   local bHasMonster = false
   for _, CombatChessId in pairs(Squad.Squad) do
     if CombatChessId and 0 ~= CombatChessId then

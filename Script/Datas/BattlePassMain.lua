@@ -370,5 +370,31 @@ return ReadOnly("BattlePassMain", {
     SkyBoxColor = T.RT_4,
     WeaponSkinId = 3010210,
     WeeklyMaxExp = 8000
+  },
+  [100014] = {
+    BPRewardTemplateID = 100014,
+    BPRewardTyppe = "WeaponSkin",
+    BattlePassEndTime = LocalTimeProxy(1799658000),
+    BattlePassId = 100014,
+    BattlePassStartTime = LocalTimeProxy(1796029201),
+    BattlePassTitle = "UI_BPTitle_100014",
+    LevelExp = 500,
+    LevelLimit = 1000,
+    LoopFreeRewardId = T.RT_5,
+    LoopPaidRewardId = T.RT_6,
+    LoopRewardPeriod = 5,
+    MilestoneInterval = 5,
+    PetClaimLevel = 30,
+    PetId = T.RT_1,
+    Rank2GoodsId = "com.hero.dna.Pay_BattlePassRank2",
+    Rank2RewardView = 10001468,
+    Rank2to3GoodsId = "com.hero.dna.Pay_BattlePassRank2to3",
+    Rank3GoodsId = "com.hero.dna.Pay_BattlePassRank3",
+    Rank3Reward = 100014,
+    Rank3RewardView = 100014,
+    RewardMailId = 100401,
+    SkyBoxColor = T.RT_4,
+    WeaponSkinId = 3011102,
+    WeeklyMaxExp = 8000
   }
 })

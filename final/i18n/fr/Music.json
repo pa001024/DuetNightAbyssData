@@ -88,6 +88,102 @@
     "music": "/bgm/1_4/musicbox/0173_story_main_theme_choir"
   },
   {
+    "id": 101501,
+    "name": "For Vergilius — Lettre à un ami",
+    "desc": "Lorsque tu liras cette lettre, j’aurai déjà repris la route.",
+    "scoreId": 1015,
+    "rId": 3101501,
+    "music": "/bgm/1_6/musicbox/0180_cs_intro_loop_ver"
+  },
+  {
+    "id": 101502,
+    "name": "Arcana — Sous l’essence",
+    "desc": "Dans cette petite ville, chacun est né de son essence.",
+    "scoreId": 1015,
+    "rId": 3101502,
+    "music": "/bgm/1_6/musicbox/0185_scene_aerkanuo_town"
+  },
+  {
+    "id": 101503,
+    "name": "Deep Within the Mountains — Au cœur des montagnes",
+    "desc": "Le secret se cache au cœur des montagnes.",
+    "scoreId": 1015,
+    "rId": 3101503,
+    "music": "/bgm/1_6/musicbox/0181_scene_aerkanuo_mountain"
+  },
+  {
+    "id": 101504,
+    "name": "The Investigation — Enquête",
+    "desc": "Partir à la découverte d’une ville désormais en ruines.",
+    "scoreId": 1015,
+    "rId": 3101504,
+    "music": "/bgm/1_6/musicbox/0177_story_investigate"
+  },
+  {
+    "id": 101505,
+    "name": "The Lost Path — La voie perdue",
+    "desc": "Se perdre dans les fragments indistincts d’une mémoire.",
+    "scoreId": 1015,
+    "rId": 3101505,
+    "music": "/bgm/1_6/musicbox/0178_story_mysterious"
+  },
+  {
+    "id": 101506,
+    "name": "Endless Wanderings — Errance sans fin",
+    "desc": "Le labyrinthe des souvenirs m’a tué.",
+    "scoreId": 1015,
+    "rId": 3101506,
+    "music": "/bgm/1_6/musicbox/0176_story_horror"
+  },
+  {
+    "id": 101507,
+    "name": "Where Laughter Lies in Ruins — Parc d’attractions en ruines",
+    "desc": "Les rires et les chants d’autrefois dorment désormais sous les ruines.",
+    "scoreId": 1015,
+    "rId": 3101507,
+    "music": "/bgm/1_6/musicbox/0183_scene_park"
+  },
+  {
+    "id": 101508,
+    "name": "Mother Bunny — Le Lapin blanc écarlate",
+    "desc": "Jamais nous ne devons oublier la tendresse de Maman Lapin.",
+    "scoreId": 1015,
+    "rId": 3101508,
+    "music": "/bgm/1_6/musicbox/0192_boss_aida_stage_full"
+  },
+  {
+    "id": 101509,
+    "name": "Iron Bones — Carcasse d’acier",
+    "desc": "La carcasse d’acier gronde, annonçant la fin du Paradis.",
+    "scoreId": 1015,
+    "rId": 3101509,
+    "music": "/bgm/1_6/musicbox/0187_boss_fuerweisi"
+  },
+  {
+    "id": 101510,
+    "name": "The Shuddering Echo — Écho frémissant",
+    "desc": "Toute paix née de la peur finira par périr par la peur.",
+    "scoreId": 1015,
+    "rId": 3101510,
+    "music": "/bgm/1_6/musicbox/0184_story_curse_echoes"
+  },
+  {
+    "id": 101511,
+    "name": "The Left Behind — Les abandonnés",
+    "desc": "Si les péchés du passé sont irréparables, pourquoi donc ouvrir cette porte et m’inviter à entrer ?",
+    "scoreId": 1015,
+    "rId": 3101511,
+    "music": "/bgm/1_6/musicbox/0193_story_regret"
+  },
+  {
+    "id": 101512,
+    "name": "Paradise No More — Le Paradis n’est plus",
+    "desc": "Son Paradis avait déjà disparu bien avant cela.",
+    "scoreId": 1015,
+    "rId": 3101512,
+    "music": "/bgm/1_6/musicbox/0186_scene_aerkanuo_town_gentle_ver"
+  },
+  {
     "id": 1001001,
     "name": "Duet Night Abyss Main Theme — Thème principal",
     "desc": "Baignés par le crépuscule, nous avons traversé la nuit sans fin — ensemble, toujours en marche vers l’aube.",

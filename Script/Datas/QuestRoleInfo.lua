@@ -336,6 +336,12 @@ return ReadOnly("QuestRoleInfo", {
     QuestRoleId = 310401,
     RangedWeaponRuleId = 7020201
   },
+  [320301] = {
+    CharTemplateRuleId = 70320301,
+    MeleeWeaponRuleId = 7010206,
+    QuestRoleId = 320301,
+    RangedWeaponRuleId = 7020105
+  },
   [410201] = {
     CharTemplateRuleId = 70410201,
     MeleeWeaponRuleId = 701030401,
@@ -488,6 +494,12 @@ return ReadOnly("QuestRoleInfo", {
     MeleeWeaponRuleId = 10405001,
     QuestRoleId = 31040101,
     RangedWeaponRuleId = 20201001
+  },
+  [32030101] = {
+    CharTemplateRuleId = 320301,
+    MeleeWeaponRuleId = 10505001,
+    QuestRoleId = 32030101,
+    RangedWeaponRuleId = 20105001
   },
   [33010101] = {CharTemplateRuleId = 330101, QuestRoleId = 33010101},
   [41020101] = {

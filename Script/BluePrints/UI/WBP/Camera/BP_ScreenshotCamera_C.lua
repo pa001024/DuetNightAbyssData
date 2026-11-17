@@ -5,25 +5,38 @@ function M:Initialize(Initializer)
 end
 
 function M:ReceiveEndPlay(...)
-  UE4.UKismetSystemLibrary.ExecuteConsoleCommand(self, "r.SeparateTranslucency 1", nil)
+  self:SetSeparateTranslucencyEnabled(true)
 end
 
 function M:K2_OnEndViewTarget(PC)
-  UE4.UKismetSystemLibrary.ExecuteConsoleCommand(self, "r.SeparateTranslucency 1", nil)
-end
-
-function M:K2_OnBecomeViewTarget(PC)
-  UE4.UKismetSystemLibrary.ExecuteConsoleCommand(self, "r.SeparateTranslucency 0", nil)
+  self:SetSeparateTranslucencyEnabled(true)
 end
 
 function M:EnableFocusMethod(bEnable)
   local Camera = self:GetActiveCamera()
   Camera.FocusSettings.FocusMethod = bEnable and ECameraFocusMethod.Manual or ECameraFocusMethod.Disable
+  self:ApplySeparateTranslucencyForFocus()
 end
 
 function M:IsFocusMethodEnabled()
   local Camera = self:GetActiveCamera()
   return Camera.FocusSettings.FocusMethod ~= ECameraFocusMethod.Disable
+end
+
+function M:SetSeparateTranslucencyEnabled(bSeparateTranslucencyEnabled)
+  local DesiredValue = 1
+  if not bSeparateTranslucencyEnabled then
+    DesiredValue = 0
+  end
+  local CurrentValue = UE4.UKismetSystemLibrary.GetConsoleVariableIntValue("r.SeparateTranslucency")
+  if CurrentValue == DesiredValue then
+    return
+  end
+  UE4.UKismetSystemLibrary.ExecuteConsoleCommand(self, "r.SeparateTranslucency " .. DesiredValue, nil)
+end
+
+function M:ApplySeparateTranslucencyForFocus()
+  self:SetSeparateTranslucencyEnabled(not self:IsFocusMethodEnabled())
 end
 
 function M:GetFocusDistance()

@@ -255,7 +255,7 @@ T.RT_53 = {
 T.RT_54 = {
   0,
   -10,
-  -90
+  90
 }
 T.RT_55 = {
   5,
@@ -1258,8 +1258,8 @@ return ReadOnly("BattlePassCameraData", {
     CameraName = "Char_FX_PlungingATK_Boy",
     Ease = 14,
     Location = {
-      5,
-      400,
+      -5,
+      -400,
       163
     },
     Rotation = T.RT_54,
@@ -1270,8 +1270,8 @@ return ReadOnly("BattlePassCameraData", {
     CameraName = "Char_FX_PlungingATK_Girl",
     Ease = 14,
     Location = {
-      -10,
-      400,
+      10,
+      -400,
       163
     },
     Rotation = T.RT_54,
@@ -1282,8 +1282,8 @@ return ReadOnly("BattlePassCameraData", {
     CameraName = "Char_FX_PlungingATK_Loli",
     Ease = 14,
     Location = {
-      5,
-      350,
+      -5,
+      -350,
       153
     },
     Rotation = T.RT_54,
@@ -1294,8 +1294,8 @@ return ReadOnly("BattlePassCameraData", {
     CameraName = "Char_FX_PlungingATK_Man",
     Ease = 14,
     Location = {
-      5,
-      420,
+      -5,
+      -420,
       183
     },
     Rotation = T.RT_54,
@@ -1307,7 +1307,7 @@ return ReadOnly("BattlePassCameraData", {
     Ease = 14,
     Location = {
       0,
-      400,
+      -400,
       183
     },
     Rotation = T.RT_54,

@@ -85,6 +85,22 @@ return ReadOnly("SkinUpgrade", {
       UnlockCurrency = 1010
     }
   },
+  [320301] = {
+    [2] = {
+      ScoreAddValue = 200,
+      SkinID = 320301,
+      Step = 2,
+      UnlockAmount = 54,
+      UnlockCurrency = 1010
+    },
+    [3] = {
+      ScoreAddValue = 300,
+      SkinID = 320301,
+      Step = 3,
+      UnlockAmount = 72,
+      UnlockCurrency = 1010
+    }
+  },
   [410301] = {
     [2] = {
       ScoreAddValue = 200,
@@ -96,6 +112,22 @@ return ReadOnly("SkinUpgrade", {
     [3] = {
       ScoreAddValue = 300,
       SkinID = 410301,
+      Step = 3,
+      UnlockAmount = 72,
+      UnlockCurrency = 1010
+    }
+  },
+  [540201] = {
+    [2] = {
+      ScoreAddValue = 200,
+      SkinID = 540201,
+      Step = 2,
+      UnlockAmount = 54,
+      UnlockCurrency = 1010
+    },
+    [3] = {
+      ScoreAddValue = 300,
+      SkinID = 540201,
       Step = 3,
       UnlockAmount = 72,
       UnlockCurrency = 1010

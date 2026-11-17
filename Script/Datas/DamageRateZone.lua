@@ -17,6 +17,9 @@ return ReadOnly("DamageRateZone", {
   Normal = {RateZone = "Normal"},
   Phantom = {RateZone = "Phantom"},
   Rouge = {RateZone = "Rouge"},
+  S0DamageRate = {
+    RateZone = "S0DamageRate"
+  },
   Skill1 = {RateZone = "Skill1"},
   Skill2 = {RateZone = "Skill2"},
   SkillSpeed = {RateZone = "SkillSpeed"},

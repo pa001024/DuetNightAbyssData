@@ -1416,6 +1416,34 @@ return ReadOnly("CharTemplate", {
     SkillLevel = 8,
     SkillTreeUnlock = T.RT_19
   },
+  [320301] = {
+    CharId = 3203,
+    CharLevel = 80,
+    Grade = 4,
+    ModId = {
+      [1] = 56134,
+      [2] = 51333,
+      [3] = 51431,
+      [4] = 51931,
+      [5] = 51737,
+      [6] = 51737,
+      [7] = 51737,
+      [8] = 31204
+    },
+    ModLevel = {
+      [1] = 10,
+      [2] = 8,
+      [3] = 8,
+      [4] = 8,
+      [5] = 10,
+      [6] = 10,
+      [7] = 10,
+      [8] = 5
+    },
+    RuleId = 320301,
+    SkillLevel = 8,
+    SkillTreeUnlock = T.RT_19
+  },
   [330101] = {
     CharId = 3301,
     CharLevel = 1,
@@ -4150,6 +4178,16 @@ return ReadOnly("CharTemplate", {
     ModId = T.RT_82,
     ModLevel = T.RT_1,
     RuleId = 70310401,
+    SkillLevel = 8,
+    SkillTreeUnlock = T.RT_19
+  },
+  [70320301] = {
+    CharCostumeId = 320301,
+    CharId = 3203,
+    CharLevel = 70,
+    ModId = T.RT_82,
+    ModLevel = T.RT_1,
+    RuleId = 70320301,
     SkillLevel = 8,
     SkillTreeUnlock = T.RT_19
   },

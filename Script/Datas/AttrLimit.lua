@@ -95,6 +95,11 @@ return ReadOnly("AttrLimit", {
     AttrName = "MaxJumpVelocityModifier",
     LimitValue = 3
   },
+  MaxMultiShoot = {
+    AttachAttrName = "MultiShoot",
+    AttrName = "MaxMultiShoot",
+    LimitValue = 7
+  },
   MaxSkillEfficiency = {
     AttachAttrName = "SkillEfficiency",
     AttrName = "MaxSkillEfficiency",

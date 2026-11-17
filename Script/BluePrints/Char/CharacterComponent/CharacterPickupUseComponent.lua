@@ -106,20 +106,31 @@ function Component:PickupToGetMod(PickUpCount, ModId, UnitId, Transform, PickUpE
   self:PickupTriggerRewardEvent(UnitId, Transform, PickUpEid, bExtra, true)
 end
 
+function Component:PickupToGetRandomEquip(PickUpCount, UseFunctionParam, UnitId, Transform, PickUpEid, bExtra)
+  self:PickupTriggerRewardEvent(UnitId, Transform, PickUpEid, bExtra, true)
+end
+
 function Component:PickupTriggerRewardEvent(UnitId, Transform, PickUpEid, bExtra, bNeedCallback)
   local GameMode = UE4.UGameplayStatics.GetGameMode(self)
   local Pickup = GameMode.EMGameState.CombatItemMap:Find(PickUpEid)
+  local ServerUniqueId
   if not Pickup then
-    return
+    if not IsDedicatedServer(self) then
+      return
+    end
+    ServerUniqueId = GameMode.EMGameState.PickupEid2ServerUniqueId:Find(PickUpEid)
+    if not ServerUniqueId then
+      return
+    end
   end
   local ExtraInfo = {
     UniqueSign = PickUpEid,
     DropId = UnitId,
     bExtra = bExtra,
     SourceEid = self.Eid,
-    WorldRegionEid = Pickup.WorldRegionEid,
-    RegionDataType = Pickup.RegionDataType,
-    UniqueId = Pickup.ServerUniqueId
+    WorldRegionEid = Pickup and Pickup.WorldRegionEid or nil,
+    RegionDataType = Pickup and Pickup.RegionDataType or nil,
+    UniqueId = Pickup and Pickup.ServerUniqueId or ServerUniqueId
   }
   local Callback = bNeedCallback and function()
     self:TriggerPickupSuccessCallback(UnitId)
@@ -128,6 +139,9 @@ function Component:PickupTriggerRewardEvent(UnitId, Transform, PickUpEid, bExtra
     GameMode:NotifyServerDungeonEventWithCallback(Callback, "TriggerPickupRewardEvent", UnitId, CommonConst.RewardReason.PickUp, ExtraInfo)
   else
     GameMode:TriggerRewardEvent(UnitId, CommonConst.RewardReason.PickUp, Transform, ExtraInfo, Callback)
+  end
+  if not Pickup then
+    GameMode.EMGameState.PickupEid2ServerUniqueId:Remove(PickUpEid)
   end
 end
 

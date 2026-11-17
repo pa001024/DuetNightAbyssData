@@ -6,18 +6,18 @@ function FDisableNpcPerformanceOptimizationComponent:New()
 end
 
 function FDisableNpcPerformanceOptimizationComponent:Execute()
-  local UnitBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitBudgetAllocatorSubsystem)
-  DebugPrint("Talk:关闭Npc优化", UnitBudgetMgr)
-  if UnitBudgetMgr then
-    UnitBudgetMgr:ShowAllNpcEnable(true)
+  local UnitHiddenMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitHiddenBudgetSubsystem)
+  DebugPrint("Talk:关闭Npc优化", UnitHiddenMgr)
+  if UnitHiddenMgr then
+    UnitHiddenMgr:ShowAllNpcEnable(true)
   end
 end
 
 function FDisableNpcPerformanceOptimizationComponent:Resume()
-  local UnitBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitBudgetAllocatorSubsystem)
-  DebugPrint("Talk:恢复Npc优化", UnitBudgetMgr)
-  if UnitBudgetMgr then
-    UnitBudgetMgr:ShowAllNpcEnable(false)
+  local UnitHiddenMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitHiddenBudgetSubsystem)
+  DebugPrint("Talk:恢复Npc优化", UnitHiddenMgr)
+  if UnitHiddenMgr then
+    UnitHiddenMgr:ShowAllNpcEnable(false)
   end
 end
 

@@ -1,6 +1,9 @@
 require("UnLua")
 local BattleUtils = require("Utils.BattleUtils")
 local Handled = UE4.UWidgetBlueprintLibrary.Handled()
+local POSITION_TOLERANCE_PX = 2
+local FALLBACK_BOTTOM_MARGIN = 24
+local POSITION_FIX_MAX_FRAMES = 30
 local M = Class({
   "BluePrints.UI.BP_UIState_C"
 })
@@ -21,7 +24,9 @@ function M:Construct()
   self.Text_Method:SetText(GText("UI_Tips_Obtining"))
   self.Line:SetVisibility(UIConst.VisibilityOp.Collapsed)
   self:AddInputMethodChangedListen()
-  self.Line.Text_Level.Font.FontMaterial = nil
+  local LevelFont = self.Line.Text_Level.Font
+  LevelFont.FontMaterial = nil
+  self.Line.Text_Level:SetFont(LevelFont)
   self.Panel_Describe:SetVisibility(ESlateVisibility.Collapsed)
   self.Btn02_Mod:SetVisibility(ESlateVisibility.Collapsed)
   self.Btn01_Mod:SetVisibility(ESlateVisibility.Collapsed)
@@ -34,11 +39,18 @@ function M:Construct()
   self._bFocusOnce = true
 end
 
+function M:ClearAccessFocus()
+  self.bFocusItem = false
+end
+
 function M:Destruct()
+  self:ClearAccessFocus()
   self.btn02_mod:UnBindEventOnClickedByObj(self)
   self.btn01_mod:UnBindEventOnClickedByObj(self)
   self.Btn_Locked:UnBindEventOnReleased(self, self._BtnLockedReleased)
   self.Btn_Locked:UnBindEventOnPressed(self, self._BtnLockedPressed)
+  self._PositionFixRunning = false
+  self._PositionFixToken = nil
   M.Super.Destruct(self)
 end
 
@@ -46,7 +58,9 @@ function M:InitItemBaseInfo(ItemInfo)
   self.Text_Hold01:SetText(GText("UI_Bag_Sellconfirm_Hold"))
   self.Panel_Hold:SetVisibility(ESlateVisibility.Collapsed)
   local FontMaterial = self.Text_ItemName:GetDynamicFontMaterial()
-  if 6 == ItemInfo.Rarity then
+  if 10 == ItemInfo.Rarity or 7 == ItemInfo.Rarity then
+    FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_7)
+  elseif 6 == ItemInfo.Rarity then
     FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_6)
   elseif 5 == ItemInfo.Rarity then
     FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_5)
@@ -66,6 +80,7 @@ end
 
 function M:RefreshItemInfo(Content, bNotFocus, bInitLockedEvent)
   self.Content = Content
+  self:ApplyPositionFix()
   if not Content.IsArmoryMod and not bNotFocus and self._bFocusOnce then
     self:SetFocus()
     self._bFocusOnce = false
@@ -82,11 +97,12 @@ function M:RefreshItemInfo(Content, bNotFocus, bInitLockedEvent)
     self.HandleKeyDown = true
   end
   self.KeyDownEvent = Content.ItemDetailKeyDownEvent or Content.KeyDownEvent
+  self.AccessFocusChangedEvent = Content.OnAccessFocusChanged
   self.OnAddedToFocusPathEvent = Content.OnItemDetailAddedToFocusPathEvent or Content.OnAddedToFocusPathEvent
   self.OnRemovedFromFocusPathEvent = Content.OnItemRemovedFromFocusPathEvent or Content.OnRemovedFromFocusPathEvent
   self.Content = Content
   self.JumpReturnCallBack = Content.JumpReturnCallBack
-  if self.Type ~= "Tips" and self.Type ~= "GuildConstruct" then
+  if self.Type ~= "Tips" then
     local ItemInfo
     if self.ItemId then
       ItemInfo = DataMgr[self.Type][self.ItemId]
@@ -104,7 +120,9 @@ function M:RefreshItemInfo(Content, bNotFocus, bInitLockedEvent)
     if not Rarity and ItemInfo and ItemInfo.TreasureRarity and DataMgr.ExtractionTreasureRarity[ItemInfo.TreasureRarity] and DataMgr.ExtractionTreasureRarity[ItemInfo.TreasureRarity].ShowRarity then
       Rarity = DataMgr.ExtractionTreasureRarity[ItemInfo.TreasureRarity].ShowRarity
     end
-    if 6 == Rarity then
+    if 10 == Rarity or 7 == Rarity then
+      self.OutLine_Quality:SetBrushFromTexture(self.Img_Line_7)
+    elseif 6 == Rarity then
       self.OutLine_Quality:SetBrushFromTexture(self.Img_Line_6)
     elseif 5 == Rarity then
       self.OutLine_Quality:SetBrushFromTexture(self.Img_Line_5)
@@ -120,7 +138,9 @@ function M:RefreshItemInfo(Content, bNotFocus, bInitLockedEvent)
       self.OutLine_Quality:SetBrushFromTexture(self.Img_Line_0)
     end
     local FontMaterial = self.Text_ItemName:GetDynamicFontMaterial()
-    if 6 == Rarity then
+    if 10 == Rarity or 7 == Rarity then
+      FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_7)
+    elseif 6 == Rarity then
       FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_6)
     elseif 5 == Rarity then
       FontMaterial:SetTextureParameterValue("IconTex", self.Img_Text_5)
@@ -172,6 +192,120 @@ end
 
 function M:OverrideSizeX(SizeX)
   self.SizeBox:SetWidthOverride(SizeX)
+end
+
+function M:GetCanvasSize()
+  local Scale = UWidgetLayoutLibrary.GetViewportScale(self)
+  if not Scale or Scale <= 0 then
+    return nil, nil
+  end
+  local Size = UWidgetLayoutLibrary.GetViewportSize(self)
+  if not Size or Size.X <= 1 or Size.Y <= 1 then
+    return nil, nil
+  end
+  return Size / Scale, Scale
+end
+
+function M:ResetPositionShift()
+  self._TipsPositionShiftY = 0
+  self._TipsAdjustResidual = nil
+  self:SetRenderTranslation(FVector2D(0, 0))
+end
+
+function M:ClampPositionToViewport()
+  if not self.SizeBox then
+    return
+  end
+  local Canvas, Scale = self:GetCanvasSize()
+  if not Canvas then
+    return
+  end
+  local Geo = self:GetCachedGeometry()
+  if not Geo then
+    return
+  end
+  local AbsSize = UE4.USlateBlueprintLibrary.GetAbsoluteSize(Geo)
+  local LocalSize = UE4.USlateBlueprintLibrary.GetLocalSize(Geo)
+  local AbsPos = UE4.USlateBlueprintLibrary.LocalToAbsolute(Geo, UE4.USlateBlueprintLibrary.GetLocalTopLeft(Geo))
+  if not (AbsSize and LocalSize and AbsPos) or LocalSize.Y <= 1 then
+    return
+  end
+  local UnitScale = AbsSize.Y / LocalSize.Y
+  local Margin = FALLBACK_BOTTOM_MARGIN
+  local Anchor = self.Content and self.Content.Parent
+  Anchor = Anchor or self.Parent
+  local AnchorPadding = Anchor and Anchor.ViewportPadding and Anchor.ViewportPadding.Bottom
+  if AnchorPadding and AnchorPadding > 0 then
+    Margin = AnchorPadding
+  end
+  local Bottom = AbsPos.Y + AbsSize.Y
+  local Limit = (Canvas.Y - Margin) * Scale
+  local Residual = Bottom - Limit
+  if not self._TipsFirstMeasure then
+    self._TipsFirstMeasure = true
+    DebugPrint(string.format("CommonItemDetails: 首次测量 高度=%.0f(画布%.0f) unitScale=%.2f viewScale=%.2f 残留=%.0fpx", AbsSize.Y / Scale, Canvas.Y, UnitScale, Scale, Residual))
+  end
+  if Residual <= POSITION_TOLERANCE_PX then
+    return
+  end
+  if self._TipsAdjustResidual and math.abs(Residual - self._TipsAdjustResidual) < 2 then
+    return
+  end
+  local Shift = self._TipsPositionShiftY or 0
+  local NewShift = math.min(0, Shift - Residual / UnitScale)
+  NewShift = math.max(NewShift, -Canvas.Y)
+  if math.abs(NewShift - Shift) < 1 then
+    return
+  end
+  self._TipsPositionShiftY = NewShift
+  self._TipsAdjustResidual = Residual
+  self:SetRenderTranslation(FVector2D(0, NewShift))
+  DebugPrint(string.format("CommonItemDetails: 上移 %.1f 单位 (残留 %.0fpx 高度=%.0f unitScale=%.2f)", -NewShift, Residual, AbsSize.Y, UnitScale))
+end
+
+function M:TickPositionFix(Token)
+  if Token ~= self._PositionFixToken then
+    return
+  end
+  local Frame = (self._PositionFixFrame or 0) + 1
+  self._PositionFixFrame = Frame
+  if Frame > POSITION_FIX_MAX_FRAMES then
+    self._PositionFixToken = nil
+    self._PositionFixRunning = false
+    return
+  end
+  if self.SizeBox then
+    self:ClampPositionToViewport()
+  end
+  self:AddDelayFrameFunc(function()
+    self:TickPositionFix(Token)
+  end, 1)
+end
+
+function M:ApplyPositionFix()
+  if CommonUtils.GetDeviceTypeByPlatformName(self) ~= "Mobile" then
+    return
+  end
+  local Anchor = self.Content and self.Content.Parent or self.Parent
+  if not Anchor or not Anchor.ViewportPadding then
+    if not self._TipsSkipLogged then
+      self._TipsSkipLogged = true
+      DebugPrint("CommonItemDetails: 非菜单锚场景，跳过位置兜底")
+    end
+    return
+  end
+  if not self._PositionFixRunning then
+    self:ResetPositionShift()
+  end
+  self._PositionFixRunning = true
+  self._PositionFixFrame = 0
+  self._TipsFirstMeasure = nil
+  local Token = (self._PositionFixTokenSeq or 0) + 1
+  self._PositionFixTokenSeq = Token
+  self._PositionFixToken = Token
+  self:AddDelayFrameFunc(function()
+    self:TickPositionFix(Token)
+  end, 1)
 end
 
 function M:InitItemDetails(ItemType, ItemId, Uuid)
@@ -241,9 +375,6 @@ function M:InitItemDetails(ItemType, ItemId, Uuid)
   elseif "ExtractionTreasure" == ItemType then
     self.Panel_Hold:SetVisibility(ESlateVisibility.Collapsed)
     ItemInfoWidget = self:CreateWidgetNew("ExtractionTreasureDetails")
-  elseif "GuildConstruct" == ItemType then
-    self.Panel_Hold:GetParent():SetVisibility(ESlateVisibility.Collapsed)
-    ItemInfoWidget = self:CreateWidgetNew("GuildConstructItemDetails")
   elseif self.Parent then
     self.Parent:Close()
     return
@@ -440,9 +571,40 @@ end
 function M:FocusJumpItem()
   local Item = self:GetFirstJumpItem()
   if Item then
+    self:LimitJumpItemNavigation()
     local GameInputSubsystem = UGameInputModeSubsystem.GetGameInputModeSubsystem(self)
     GameInputSubsystem:SetShowFocusedWidget(nil)
     Item.Btn_Click:SetFocus()
+  end
+end
+
+function M:LimitJumpItemNavigation()
+  local Buttons = {}
+  local Children = self.Method and self.Method.GetAllChildren and self.Method:GetAllChildren()
+  if not Children or not Children.ToTable then
+    return
+  end
+  for _, Item in pairs(Children:ToTable()) do
+    if Item and not Item.IsText and IsValid(Item.Btn_Click) then
+      Buttons[#Buttons + 1] = Item.Btn_Click
+    end
+  end
+  local Index = 1
+  while Buttons[Index] do
+    local Button = Buttons[Index]
+    Button:SetNavigationRuleBase(UE4.EUINavigation.Left, UE4.EUINavigationRule.Stop)
+    Button:SetNavigationRuleBase(UE4.EUINavigation.Right, UE4.EUINavigationRule.Stop)
+    if Buttons[Index - 1] then
+      Button:SetNavigationRuleExplicit(UE4.EUINavigation.Up, Buttons[Index - 1])
+    else
+      Button:SetNavigationRuleBase(UE4.EUINavigation.Up, UE4.EUINavigationRule.Stop)
+    end
+    if Buttons[Index + 1] then
+      Button:SetNavigationRuleExplicit(UE4.EUINavigation.Down, Buttons[Index + 1])
+    else
+      Button:SetNavigationRuleBase(UE4.EUINavigation.Down, UE4.EUINavigationRule.Stop)
+    end
+    Index = Index + 1
   end
 end
 
@@ -468,11 +630,24 @@ function M:OnKeyDown(MyGeometry, InKeyEvent)
   end
 end
 
+function M:NotifyAccessFocusChanged(bFocused)
+  local Handler = self.AccessFocusChangedEvent
+  if not Handler or not Handler.Callback then
+    return
+  end
+  if Handler.Obj and not IsValid(Handler.Obj) then
+    self.AccessFocusChangedEvent = nil
+    return
+  end
+  Handler.Callback(Handler.Obj, true == bFocused)
+end
+
 function M:TryGoToFirstItem()
   local Item = self:GetFirstJumpItem()
   if Item then
     self.bFocusItem = true
     self:FocusJumpItem()
+    self:NotifyAccessFocusChanged(true)
     return true
   end
   return false
@@ -480,11 +655,15 @@ end
 
 function M:OnGamePadDown(InKeyName)
   local IsEventHandled = self.HandleKeyDown
+  if self.bFocusItem and InKeyName ~= UIConst.GamePadKey.FaceButtonRight then
+    return true
+  end
   if InKeyName == UIConst.GamePadKey.FaceButtonRight then
     if self.OverrideDetailsBackEvent then
       self.OverrideDetailsBackEvent(self.OverrideDetailsBackObj)
     elseif self.bFocusItem then
       self.bFocusItem = false
+      self:NotifyAccessFocusChanged(false)
       self:SetFocus()
     elseif self.ParentWidget then
       self.ParentWidget:CloseItemDetailsWidget(true)

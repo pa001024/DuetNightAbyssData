@@ -111,6 +111,22 @@ T.RT_40 = {
   [7] = T.RT_8,
   [8] = T.RT_9
 }
+T.RT_41 = {240102, 310202}
+T.RT_42 = {20117, 20118}
+T.RT_43 = {13066, 13065}
+T.RT_44 = {10170, 10171}
+T.RT_45 = {10056, 10055}
+T.RT_46 = {20018, 20019}
+T.RT_47 = {
+  [1] = T.RT_41,
+  [2] = T.RT_42,
+  [3] = T.RT_43,
+  [4] = T.RT_44,
+  [5] = T.RT_45,
+  [6] = T.RT_46,
+  [7] = T.RT_8,
+  [8] = T.RT_9
+}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -195,6 +211,22 @@ return ReadOnly("LimitedPrizeItem", {
     Count = T.RT_1,
     Id = T.RT_40,
     LimitedPrizePoolId = 1010,
+    Probability = T.RT_11,
+    Type = T.RT_12
+  },
+  [1011] = {
+    CostRuleId = 1001,
+    Count = T.RT_1,
+    Id = T.RT_47,
+    LimitedPrizePoolId = 1011,
+    Probability = T.RT_11,
+    Type = T.RT_12
+  },
+  [1012] = {
+    CostRuleId = 1002,
+    Count = T.RT_1,
+    Id = T.RT_47,
+    LimitedPrizePoolId = 1012,
     Probability = T.RT_11,
     Type = T.RT_12
   }

@@ -55,5 +55,14 @@ return ReadOnly("SiftModel", {
       100603,
       100604
     }
+  },
+  [1007] = {
+    SiftModelId = 1007,
+    SiftModelName = "DNASeasonEquipSift",
+    SubId = {
+      100701,
+      100702,
+      100703
+    }
   }
 })

@@ -417,10 +417,10 @@
                 ]
               },
               {
-                "id": 1041072,
+                "id": 1041073,
                 "itemType": "Resource",
-                "typeId": 3101408,
-                "typeName": "〈왕관〉",
+                "typeId": 3101409,
+                "typeName": "〈죽음의 연회〉",
                 "price": 1,
                 "priceType": 3001,
                 "priceName": "십면 주사위",
@@ -435,10 +435,46 @@
                 ]
               },
               {
-                "id": 1041073,
+                "id": 1041085,
                 "itemType": "Resource",
-                "typeId": 3101409,
-                "typeName": "〈죽음의 연회〉",
+                "typeId": 3101510,
+                "typeName": "〈전율의 메아리〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1001,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Benefit",
+                  10
+                ]
+              },
+              {
+                "id": 1041086,
+                "itemType": "Resource",
+                "typeId": 3101511,
+                "typeName": "〈버려진 자〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1001,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Benefit",
+                  10
+                ]
+              },
+              {
+                "id": 1041087,
+                "itemType": "Resource",
+                "typeId": 3101512,
+                "typeName": "〈사라진 낙원〉",
                 "price": 1,
                 "priceType": 3001,
                 "priceName": "십면 주사위",
@@ -1054,6 +1090,60 @@
                 ]
               },
               {
+                "id": 1041076,
+                "itemType": "Resource",
+                "typeId": 3101501,
+                "typeName": "〈벗에게 보내는 편지〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1002,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Morality",
+                  10
+                ]
+              },
+              {
+                "id": 1041077,
+                "itemType": "Resource",
+                "typeId": 3101502,
+                "typeName": "〈본질 아래〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1002,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Morality",
+                  10
+                ]
+              },
+              {
+                "id": 1041078,
+                "itemType": "Resource",
+                "typeId": 3101503,
+                "typeName": "〈깊은 산속〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1002,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Morality",
+                  10
+                ]
+              },
+              {
                 "id": 1410008,
                 "itemType": "Resource",
                 "typeId": 31004007,
@@ -1569,6 +1659,60 @@
                 "itemType": "Resource",
                 "typeId": 3101405,
                 "typeName": "〈블룸필드 왈츠〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1003,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Wisdom",
+                  10
+                ]
+              },
+              {
+                "id": 1041079,
+                "itemType": "Resource",
+                "typeId": 3101504,
+                "typeName": "〈조사〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1003,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Wisdom",
+                  10
+                ]
+              },
+              {
+                "id": 1041080,
+                "itemType": "Resource",
+                "typeId": 3101505,
+                "typeName": "〈사라진 앞길〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1003,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Wisdom",
+                  10
+                ]
+              },
+              {
+                "id": 1041081,
+                "itemType": "Resource",
+                "typeId": 3101506,
+                "typeName": "〈끝없는 방황〉",
                 "price": 1,
                 "priceType": 3001,
                 "priceName": "십면 주사위",
@@ -2224,6 +2368,78 @@
                 "itemType": "Resource",
                 "typeId": 3101407,
                 "typeName": "〈플로라: 황금 새장 안의 죄수〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1004,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Empathy",
+                  10
+                ]
+              },
+              {
+                "id": 1041072,
+                "itemType": "Resource",
+                "typeId": 3101408,
+                "typeName": "〈왕관〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1004,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Benefit",
+                  10
+                ]
+              },
+              {
+                "id": 1041082,
+                "itemType": "Resource",
+                "typeId": 3101507,
+                "typeName": "〈버려진 놀이공원〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1004,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Empathy",
+                  10
+                ]
+              },
+              {
+                "id": 1041083,
+                "itemType": "Resource",
+                "typeId": 3101508,
+                "typeName": "〈진홍빛 하얀 토끼〉",
+                "price": 1,
+                "priceType": 3001,
+                "priceName": "십면 주사위",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1004,
+                "sequence": 1,
+                "unlock": [
+                  1011,
+                  "Empathy",
+                  10
+                ]
+              },
+              {
+                "id": 1041084,
+                "itemType": "Resource",
+                "typeId": 3101509,
+                "typeName": "〈강철 주검〉",
                 "price": 1,
                 "priceType": 3001,
                 "priceName": "십면 주사위",

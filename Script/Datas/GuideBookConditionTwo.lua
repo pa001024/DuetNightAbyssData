@@ -1057,6 +1057,26 @@ return ReadOnly("GuideBookConditionTwo", {
         RewardId = 7000
       }
     },
+    [10025] = {
+      [1] = {
+        CompleteUIGuideId = 10025,
+        GuideId = 10025,
+        GuideNoteId = 1031,
+        GuideNoteTab = 2,
+        MonsterId = 10025,
+        RewardId = 7000
+      }
+    },
+    [10026] = {
+      [1] = {
+        CompleteUIGuideId = 10026,
+        GuideId = 10026,
+        GuideNoteId = 1032,
+        GuideNoteTab = 2,
+        MonsterId = 10026,
+        RewardId = 7000
+      }
+    },
     [10100] = {
       [1] = {
         CompleteUIGuideId = 10100,

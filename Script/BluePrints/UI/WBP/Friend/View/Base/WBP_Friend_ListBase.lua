@@ -131,7 +131,7 @@ function M:BP_GetDesiredFocusTarget()
   end
 end
 
-function M:RefreshNavigationRule()
+function M:RefreshNavigationRule(bKeepFocus)
   if not FriendController:IsGamepad() then
     return
   end
@@ -148,7 +148,9 @@ function M:RefreshNavigationRule()
   if self.ListDatas == nil or 0 == #self.ListDatas then
     if self:HasAnyFocus() then
       self.GameInputModeSubsystem:SetNavigateWidgetOpacity(0)
-      self:SetFocus()
+      if not bKeepFocus then
+        self:SetFocus()
+      end
     end
     self.NavigateWidgetOpacity = 0
     self.IsMyListEmpty = true
@@ -159,7 +161,9 @@ function M:RefreshNavigationRule()
   else
     if self:HasAnyFocus() then
       self.GameInputModeSubsystem:SetNavigateWidgetOpacity(1)
-      self.MyListView:SetFocus()
+      if not bKeepFocus then
+        self.MyListView:SetFocus()
+      end
     end
     self.NavigateWidgetOpacity = 1
     self.IsMyListEmpty = false

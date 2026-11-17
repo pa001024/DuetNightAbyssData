@@ -34,6 +34,10 @@ function M:SetPointIconAsync(Path)
     function(_, Obj)
       if Obj and IsValid(self) and self.PendingIconPath == Path then
         self.Img_Point:SetBrushFromTexture(Obj, true)
+        local Parent = self.Parent
+        if IsValid(Parent) and Parent.OnPointIconLoaded then
+          Parent:OnPointIconLoaded(self, Obj)
+        end
       end
     end
   })

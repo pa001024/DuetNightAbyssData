@@ -350,5 +350,40 @@
     "desc": "Permet de modifier votre cadre d’avatar.",
     "icon": "T_Head_Frame49",
     "access": "Disponible via les événements"
+  },
+  {
+    "id": 10054,
+    "name": "Faille en spirale",
+    "desc": "UI_HeadFrame_Des_10054",
+    "icon": "",
+    "access": "Obtenu via le classement de la Faille en spirale"
+  },
+  {
+    "id": 10055,
+    "name": "Renard à neuf queues – Ombres fleuries",
+    "desc": "Permet de modifier votre cadre d’avatar.",
+    "icon": "T_Head_Frame50",
+    "access": "Disponible via les événements"
+  },
+  {
+    "id": 10056,
+    "name": "Renard à neuf queues – Feu follet",
+    "desc": "Permet de modifier votre cadre d’avatar.",
+    "icon": "T_Head_Frame51",
+    "access": "Disponible via les événements"
+  },
+  {
+    "id": 10057,
+    "name": "Katya – Éclat stellaire",
+    "desc": "Permet de modifier votre cadre d’avatar.",
+    "icon": "T_Head_Frame52",
+    "access": "Disponible via le Pass mensuel"
+  },
+  {
+    "id": 10058,
+    "name": "UI_HeadFrame_Name_10058",
+    "desc": "Permet de modifier votre cadre d’avatar.",
+    "icon": "T_Head_Frame54",
+    "access": "Disponible via le Pass mensuel"
   }
 ]

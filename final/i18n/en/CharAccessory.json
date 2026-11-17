@@ -280,8 +280,7 @@
     "desc": "Pitter-patter antler clatter!",
     "icon": "T_Fashion_Head05",
     "rarity": 5,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 10037,
@@ -1317,39 +1316,59 @@
   },
   {
     "id": 10166,
-    "name": "UI_Accessory_Name_10166",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "name": "Bunny Headpiece: Rust Red",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Head78_04",
+    "rarity": 4,
+    "unlock": "Available at Shop"
   },
   {
     "id": 10167,
-    "name": "UI_Accessory_Name_10167",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "name": "Bunny Headpiece: Violet",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Head78_02",
+    "rarity": 4,
+    "unlock": "Available at Shop"
   },
   {
     "id": 10168,
-    "name": "UI_Accessory_Name_10168",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "name": "Bunny Headpiece: Azure",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Head78_01",
+    "rarity": 4,
+    "unlock": "Available at Shop"
   },
   {
     "id": 10169,
-    "name": "UI_Accessory_Name_10169",
-    "desc": "UI_Accessory_Desc_10166",
-    "icon": "",
-    "rarity": 0,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "name": "Bunny Headpiece: Apricot",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Head78_03",
+    "rarity": 4,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 10170,
+    "name": "Teddy Headpiece: Caramel",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Head77_02",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 10171,
+    "name": "Teddy Headpiece: Opaque White",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Head77_04",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 10172,
+    "name": "Teddy Headpiece: Dark Jade",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Head77_03",
+    "rarity": 5,
+    "unlock": "Available at Shop"
   },
   {
     "id": 11001,
@@ -1429,6 +1448,14 @@
     "name": "Ivoryburst: Azure",
     "desc": "From the remains, life bursts into bloom.",
     "icon": "T_Fashion_Fx50",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 11011,
+    "name": "Devilish Beat",
+    "desc": "In full bloom at destruction's end.",
+    "icon": "T_Fashion_Fx59",
     "rarity": 5,
     "unlock": "Available through Prism Exchange"
   },
@@ -2070,12 +2097,11 @@
   },
   {
     "id": 13038,
-    "name": "修女主题配饰.红（待包装）",
+    "name": "Sacred Remains: Rust Red",
     "desc": "The divine form was left to the mortal world, a warmth beyond fading.",
-    "icon": "",
+    "icon": "T_Fashion_Waist33_03",
     "rarity": 5,
-    "unlock": "Available from events",
-    "hide": 1
+    "unlock": "Available from events"
   },
   {
     "id": 13039,
@@ -2128,39 +2154,35 @@
   },
   {
     "id": 13045,
-    "name": "UI_Accessory_Name_13045",
-    "desc": "",
-    "icon": "",
+    "name": "Train of Vows: Opaque White",
+    "desc": "Blessings trail across the ground, tracing a path to happiness.",
+    "icon": "T_Fashion_Back45_01",
     "rarity": 5,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 13046,
-    "name": "UI_Accessory_Name_13046",
-    "desc": "",
-    "icon": "",
+    "name": "Train of Vows: Azure",
+    "desc": "Blessings trail across the ground, tracing a path to happiness.",
+    "icon": "T_Fashion_Back45_04",
     "rarity": 5,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 13047,
-    "name": "UI_Accessory_Name_13047",
-    "desc": "",
-    "icon": "",
+    "name": "Train of Vows: Rust Red",
+    "desc": "Blessings trail across the ground, tracing a path to happiness.",
+    "icon": "T_Fashion_Back45_02",
     "rarity": 5,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 13048,
-    "name": "UI_Accessory_Name_13048",
-    "desc": "",
-    "icon": "",
+    "name": "Train of Vows: Dark Jade",
+    "desc": "Blessings trail across the ground, tracing a path to happiness.",
+    "icon": "T_Fashion_Back45_03",
     "rarity": 5,
-    "unlock": "Available at Shop",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 13049,
@@ -2249,6 +2271,62 @@
     "icon": "T_Fashion_Back56_03",
     "rarity": 5,
     "unlock": "Available from events"
+  },
+  {
+    "id": 13060,
+    "name": "Lightborne Plume Waistpiece: Leaden Grey",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back59_02",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 13061,
+    "name": "Lightborne Plume Waistpiece: White Sakura",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back59_01",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 13062,
+    "name": "Lightborne Plume Waistpiece: Gilt",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back59_03",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 13063,
+    "name": "Lightborne Plume Waistpiece: Violet",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back59_04",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 13064,
+    "name": "Elffox Tail: Opaque White",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Back60_02",
+    "rarity": 5,
+    "unlock": ""
+  },
+  {
+    "id": 13065,
+    "name": "Elffox Tail: Rust Red",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Back60_03",
+    "rarity": 5,
+    "unlock": ""
+  },
+  {
+    "id": 13066,
+    "name": "Elffox Tail: Dark Jade",
+    "desc": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+    "icon": "T_Fashion_Back60_01",
+    "rarity": 5,
+    "unlock": ""
   },
   {
     "id": 20001,
@@ -2930,12 +3008,11 @@
   },
   {
     "id": 20085,
-    "name": "修女-脸部-红（待包装）",
+    "name": "Sacred Radiance: Rust Red",
     "desc": "The deity casts its light among mortals, waiting for faith to answer.",
     "icon": "T_Fashion_Face26_01",
     "rarity": 5,
-    "unlock": "Available from events",
-    "hide": 1
+    "unlock": "Available from events"
   },
   {
     "id": 20086,
@@ -3037,39 +3114,35 @@
   },
   {
     "id": 20098,
-    "name": "",
-    "desc": "",
+    "name": "Toastie: Opaque White",
+    "desc": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
     "icon": "T_Fashion_Face28_03",
-    "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Available at Shop"
   },
   {
     "id": 20099,
-    "name": "",
-    "desc": "",
+    "name": "Toastie: Mint",
+    "desc": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
     "icon": "T_Fashion_Face28_02",
-    "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Available at Shop"
   },
   {
     "id": 20100,
-    "name": "",
-    "desc": "",
+    "name": "Toastie: Caramel",
+    "desc": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
     "icon": "T_Fashion_Face28_04",
-    "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Available at Shop"
   },
   {
     "id": 20101,
-    "name": "",
-    "desc": "",
+    "name": "Toastie: White Sakura",
+    "desc": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
     "icon": "T_Fashion_Face28_01",
-    "rarity": 0,
-    "unlock": "",
-    "hide": 1
+    "rarity": 4,
+    "unlock": "Available at Shop"
   },
   {
     "id": 20102,
@@ -3158,6 +3231,62 @@
     "icon": "T_Fashion_Face32_02",
     "rarity": 5,
     "unlock": "Available from events"
+  },
+  {
+    "id": 20113,
+    "name": "Devilish Pulse: White Sakura",
+    "desc": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+    "icon": "T_Fashion_Face33_03",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 20114,
+    "name": "Devilish Pulse: Azure",
+    "desc": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+    "icon": "T_Fashion_Face33_04",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 20115,
+    "name": "Devilish Pulse: Gilt",
+    "desc": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+    "icon": "T_Fashion_Face33_02",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 20116,
+    "name": "Devilish Pulse: Opaque White",
+    "desc": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+    "icon": "T_Fashion_Face33_01",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 20117,
+    "name": "Elffox Mask: Opaque White",
+    "desc": "That adorable face can't hide the cunning in those eyes.",
+    "icon": "T_Fashion_Face34_02",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 20118,
+    "name": "Elffox Mask: Rust Red",
+    "desc": "That adorable face can't hide the cunning in those eyes.",
+    "icon": "T_Fashion_Face34_03",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 20119,
+    "name": "Elffox Mask: Gilt",
+    "desc": "That adorable face can't hide the cunning in those eyes.",
+    "icon": "T_Fashion_Face34_01",
+    "rarity": 5,
+    "unlock": "Available at Shop"
   },
   {
     "id": 21001,
@@ -3319,6 +3448,22 @@
     "name": "Trailing Silks: Azure",
     "desc": "Silken threads dance in the air, tracing the silhouette of a hunter.",
     "icon": "T_Fashion_Fx49",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 21021,
+    "name": "UI_Accessory_Name_21021",
+    "desc": "UI_Accessory_Desc_21021",
+    "icon": "T_Fashion_Fx58",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 21022,
+    "name": "UI_Accessory_Name_21022",
+    "desc": "UI_Accessory_Desc_21022",
+    "icon": "T_Fashion_Fx60",
     "rarity": 5,
     "unlock": "Available through Prism Exchange"
   },
@@ -3868,39 +4013,35 @@
   },
   {
     "id": 30066,
-    "name": "UI_Accessory_Name_30066",
-    "desc": "",
-    "icon": "",
+    "name": "Rosette Letter: Opaque White",
+    "desc": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+    "icon": "T_Fashion_Back46_01",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 30067,
-    "name": "UI_Accessory_Name_30067",
-    "desc": "",
-    "icon": "",
+    "name": "Rosette Letter: Azure",
+    "desc": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+    "icon": "T_Fashion_Back46_04",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 30068,
-    "name": "UI_Accessory_Name_30068",
-    "desc": "",
-    "icon": "",
+    "name": "Rosette Letter: Rust Red",
+    "desc": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+    "icon": "T_Fashion_Back46_02",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 30069,
-    "name": "UI_Accessory_Name_30069",
-    "desc": "",
-    "icon": "",
+    "name": "Rosette Letter: Dark Jade",
+    "desc": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+    "icon": "T_Fashion_Back46_03",
     "rarity": 5,
-    "unlock": "",
-    "hide": 1
+    "unlock": "Available at Shop"
   },
   {
     "id": 30070,
@@ -3970,7 +4111,7 @@
     "id": 31008,
     "name": "",
     "desc": "",
-    "icon": "",
+    "icon": "T_Fashion_SettlementAction_07",
     "rarity": 0,
     "unlock": "Available through Prism Exchange",
     "hide": 1
@@ -4278,7 +4419,7 @@
   },
   {
     "id": 40036,
-    "name": "僵尸主题背饰3【远期待包装】",
+    "name": "Array of Designs: Azure",
     "desc": "By sacred words, evil is banished, the soul is nourished, and the spirits are sustained.",
     "icon": "",
     "rarity": 5,
@@ -4772,6 +4913,70 @@
     "unlock": "Available from events"
   },
   {
+    "id": 40097,
+    "name": "Lightborne Plume Backpiece: Leaden Grey",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back58_02",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 40098,
+    "name": "Lightborne Plume Backpiece: White Sakura",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back58_01",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 40099,
+    "name": "Lightborne Plume Backpiece: Gilt",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back58_03",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 40100,
+    "name": "Lightborne Plume Backpiece: Violet",
+    "desc": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+    "icon": "T_Fashion_Back58_04",
+    "rarity": 5,
+    "unlock": "Available at Shop"
+  },
+  {
+    "id": 40101,
+    "name": "Devilish Wand: White Sakura",
+    "desc": "Your mischievous heart is your magic.",
+    "icon": "T_Fashion_Back57_01",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 40102,
+    "name": "Devilish Wand: Azure",
+    "desc": "Your mischievous heart is your magic.",
+    "icon": "T_Fashion_Back57_02",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 40103,
+    "name": "Devilish Wand: Gilt",
+    "desc": "Your mischievous heart is your magic.",
+    "icon": "T_Fashion_Back57_03",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 40104,
+    "name": "Devilish Wand: Rust Red",
+    "desc": "Your mischievous heart is your magic.",
+    "icon": "T_Fashion_Back57_04",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
     "id": 49998,
     "name": "",
     "desc": "",
@@ -5144,6 +5349,38 @@
     "unlock": "Available through Prism Exchange"
   },
   {
+    "id": 70088,
+    "name": "Wicked Wanderings: White Sakura",
+    "desc": "Every wicked scheme takes shape one step at a time.",
+    "icon": "T_Fashion_Fx57_01",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 70089,
+    "name": "Wicked Wanderings: Gilt",
+    "desc": "Every wicked scheme takes shape one step at a time.",
+    "icon": "T_Fashion_Fx57_02",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 70090,
+    "name": "Wicked Wanderings: Azure",
+    "desc": "Every wicked scheme takes shape one step at a time.",
+    "icon": "T_Fashion_Fx57_03",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
+    "id": 70091,
+    "name": "Wicked Wanderings: Mint",
+    "desc": "Every wicked scheme takes shape one step at a time.",
+    "icon": "T_Fashion_Fx57_04",
+    "rarity": 5,
+    "unlock": "Available through Prism Exchange"
+  },
+  {
     "id": 80001,
     "name": "Midsummer Rendezvous",
     "desc": "Bearing pansies, butterflies await the star's arrival to begin the ball's grand overture.",
@@ -5461,38 +5698,34 @@
   },
   {
     "id": 80074,
-    "name": "UI_Accessory_Name_80074",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Purrfect Accomplice: White Sakura",
+    "desc": "Make a pact with me, meow.",
+    "icon": "T_Fashion_Fx56_01",
     "rarity": 5,
-    "unlock": "Available through Prism Exchange",
-    "hide": 1
+    "unlock": "Available through Prism Exchange"
   },
   {
     "id": 80075,
-    "name": "UI_Accessory_Name_80075",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Purrfect Accomplice: Gilt",
+    "desc": "Make a pact with me, meow.",
+    "icon": "T_Fashion_Fx56_02",
     "rarity": 5,
-    "unlock": "Available through Prism Exchange",
-    "hide": 1
+    "unlock": "Available through Prism Exchange"
   },
   {
     "id": 80076,
-    "name": "UI_Accessory_Name_80076",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Purrfect Accomplice: Azure",
+    "desc": "Make a pact with me, meow.",
+    "icon": "T_Fashion_Fx56_03",
     "rarity": 5,
-    "unlock": "Available through Prism Exchange",
-    "hide": 1
+    "unlock": "Available through Prism Exchange"
   },
   {
     "id": 80077,
-    "name": "UI_Accessory_Name_80077",
-    "desc": "UI_Accessory_Desc_80074",
-    "icon": "",
+    "name": "Purrfect Accomplice: Mint",
+    "desc": "Make a pact with me, meow.",
+    "icon": "T_Fashion_Fx56_04",
     "rarity": 5,
-    "unlock": "Available through Prism Exchange",
-    "hide": 1
+    "unlock": "Available through Prism Exchange"
   }
 ]

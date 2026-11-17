@@ -19,6 +19,14 @@ function M:NewPhantomInitComponent_OnCharacterReady_AuthorityInit(Owner, Context
   Owner:ServerSetUpWeapons(MeleeWeapon, RangedWeapon, UltraWeapons)
   Owner:InitAllWeaponModifier(ReplaceAttrs)
   Owner:InitAvatarBuffs()
+  local DNASeasonAffixes = Context:GetLuaTable("DNASeasonAffixes")
+  if DNASeasonAffixes then
+    local AssistSlot = Context.IntParams:Find("DNASeasonAssistSlotIndex")
+    local Affixes = AssistSlot and DNASeasonAffixes[AssistSlot]
+    if Affixes then
+      require("BluePrints.Combat.DNASeason.DNASeasonAffixLibrary").InitFromDump(Owner, Affixes)
+    end
+  end
 end
 
 function M:NewPhantomInitComponent_CallBlueprintCharacterReadyAndBeginPlay(Owner)

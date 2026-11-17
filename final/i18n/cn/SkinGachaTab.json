@@ -51,10 +51,10 @@
   },
   {
     "tabId": 6,
-    "name": "活动限定",
+    "name": "限时复刻",
     "icon": "T_Gacha_PoolBanner_Fuluo01",
-    "reddotNode": "Gacha_Special_5",
-    "sequence": 1,
+    "reddotNode": "Gacha_ReSpecial_5",
+    "sequence": 2,
     "gachaIds": [
       90021
     ]
@@ -87,6 +87,16 @@
     "sequence": 1,
     "gachaIds": [
       9009
+    ]
+  },
+  {
+    "tabId": 10,
+    "name": "活动限定",
+    "icon": "T_Gacha_PoolBanner_Kajia01",
+    "reddotNode": "Gacha_Special_9",
+    "sequence": 1,
+    "gachaIds": [
+      9010
     ]
   }
 ]

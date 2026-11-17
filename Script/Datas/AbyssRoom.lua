@@ -103,60 +103,65 @@ T.RT_65 = {2010113}
 T.RT_66 = {2010108}
 T.RT_67 = {60201, 6012021}
 T.RT_68 = {70201, 7003022}
-T.RT_69 = {2010116}
-T.RT_70 = {80201, 8002017}
-T.RT_71 = {70201, 7002020}
-T.RT_72 = {60203}
-T.RT_73 = {2010118}
-T.RT_74 = {60202}
-T.RT_75 = {2010117}
-T.RT_76 = {2010111}
-T.RT_77 = {80201, 8001011}
-T.RT_78 = {60203, 10005014}
-T.RT_79 = {60203, 6016022}
-T.RT_80 = {80201, 8002021}
-T.RT_81 = {60203, 6016019}
-T.RT_82 = {90201, 9001014}
-T.RT_83 = {90201, 9002017}
-T.RT_84 = {
+T.RT_69 = {
+  70201,
+  7002016,
+  7003015
+}
+T.RT_70 = {2010116}
+T.RT_71 = {80201, 8002017}
+T.RT_72 = {70201, 7002020}
+T.RT_73 = {60203}
+T.RT_74 = {2010118}
+T.RT_75 = {60202}
+T.RT_76 = {2010117}
+T.RT_77 = {2010111}
+T.RT_78 = {80201, 8001011}
+T.RT_79 = {60203, 10005014}
+T.RT_80 = {60203, 6016022}
+T.RT_81 = {80201, 8002021}
+T.RT_82 = {60203, 6016019}
+T.RT_83 = {90201, 9001014}
+T.RT_84 = {90201, 9002017}
+T.RT_85 = {
   90201,
   9001014,
   9002017
 }
-T.RT_85 = {90201, 9001020}
-T.RT_86 = {
+T.RT_86 = {90201, 9001020}
+T.RT_87 = {
   70201,
   7002024,
   7003016
 }
-T.RT_87 = {60203, 6016018}
-T.RT_88 = {70201, 7003024}
-T.RT_89 = {
+T.RT_88 = {60203, 6016018}
+T.RT_89 = {70201, 7003024}
+T.RT_90 = {
   80201,
   8002018,
   8001011
 }
-T.RT_90 = {
+T.RT_91 = {
   60203,
   10005016,
   6016022
 }
-T.RT_91 = {
+T.RT_92 = {
   70201,
   7002023,
   7001015
 }
-T.RT_92 = {
+T.RT_93 = {
   80201,
   8002012,
   8003023
 }
-T.RT_93 = {
+T.RT_94 = {
   60203,
   6017017,
   6016019
 }
-T.RT_94 = {
+T.RT_95 = {
   90201,
   9001020,
   9002024
@@ -2141,17 +2146,13 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = {
-      70201,
-      7002016,
-      7003015
-    }
+    UnitSpawnId = T.RT_69
   },
   [212625] = {
     ClearCondition = 50,
     RoomId = 212625,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_69,
+    StaticCreatorId = T.RT_70,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_39
@@ -2171,7 +2172,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_70
+    UnitSpawnId = T.RT_71
   },
   [213113] = {
     ClearCondition = 140,
@@ -2263,7 +2264,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_71
+    UnitSpawnId = T.RT_72
   },
   [213213] = {
     ClearCondition = 140,
@@ -2301,7 +2302,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [213222] = {
     ClearCondition = 120,
@@ -2335,10 +2336,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 213225,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [213311] = {
     ClearCondition = 100,
@@ -2347,7 +2348,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [213312] = {
     ClearCondition = 120,
@@ -2381,10 +2382,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 213315,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_75,
+    StaticCreatorId = T.RT_76,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [213321] = {
     ClearCondition = 100,
@@ -2473,7 +2474,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 213415,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_76,
+    StaticCreatorId = T.RT_77,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_30
@@ -2501,7 +2502,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_77
+    UnitSpawnId = T.RT_78
   },
   [213424] = {
     ClearCondition = 160,
@@ -2565,7 +2566,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 213515,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_36
@@ -2577,7 +2578,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [213522] = {
     ClearCondition = 120,
@@ -2585,7 +2586,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_78
+    UnitSpawnId = T.RT_79
   },
   [213523] = {
     ClearCondition = 140,
@@ -2593,7 +2594,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_79
+    UnitSpawnId = T.RT_80
   },
   [213524] = {
     ClearCondition = 160,
@@ -2611,10 +2612,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 213525,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_75,
+    StaticCreatorId = T.RT_76,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [213611] = {
     ClearCondition = 100,
@@ -2657,7 +2658,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 213615,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_69,
+    StaticCreatorId = T.RT_70,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_39
@@ -2723,7 +2724,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_80
+    UnitSpawnId = T.RT_81
   },
   [214113] = {
     ClearCondition = 140,
@@ -2731,7 +2732,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_77
+    UnitSpawnId = T.RT_78
   },
   [214114] = {
     ClearCondition = 160,
@@ -2807,7 +2808,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [214212] = {
     ClearCondition = 120,
@@ -2823,7 +2824,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_81
+    UnitSpawnId = T.RT_82
   },
   [214214] = {
     ClearCondition = 160,
@@ -2841,10 +2842,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 214215,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [214221] = {
     ClearCondition = 100,
@@ -2861,7 +2862,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_82
+    UnitSpawnId = T.RT_83
   },
   [214223] = {
     ClearCondition = 140,
@@ -2869,7 +2870,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_83
+    UnitSpawnId = T.RT_84
   },
   [214224] = {
     ClearCondition = 160,
@@ -2877,7 +2878,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_84
+    UnitSpawnId = T.RT_85
   },
   [214225] = {
     ClearCondition = 50,
@@ -2903,7 +2904,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_85
+    UnitSpawnId = T.RT_86
   },
   [214313] = {
     ClearCondition = 140,
@@ -2965,7 +2966,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_86
+    UnitSpawnId = T.RT_87
   },
   [214325] = {
     ClearCondition = 50,
@@ -2991,7 +2992,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_70
+    UnitSpawnId = T.RT_71
   },
   [214413] = {
     ClearCondition = 140,
@@ -3017,7 +3018,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 214415,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_76,
+    StaticCreatorId = T.RT_77,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_30
@@ -3075,7 +3076,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [214512] = {
     ClearCondition = 120,
@@ -3091,7 +3092,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_79
+    UnitSpawnId = T.RT_80
   },
   [214514] = {
     ClearCondition = 160,
@@ -3109,10 +3110,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 214515,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_75,
+    StaticCreatorId = T.RT_76,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [214521] = {
     ClearCondition = 100,
@@ -3121,7 +3122,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [214522] = {
     ClearCondition = 120,
@@ -3137,7 +3138,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_87
+    UnitSpawnId = T.RT_88
   },
   [214524] = {
     ClearCondition = 160,
@@ -3155,10 +3156,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 214525,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [214611] = {
     ClearCondition = 100,
@@ -3229,7 +3230,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_88
+    UnitSpawnId = T.RT_89
   },
   [214624] = {
     ClearCondition = 160,
@@ -3247,7 +3248,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 214625,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_69,
+    StaticCreatorId = T.RT_70,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_39
@@ -3321,7 +3322,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_77
+    UnitSpawnId = T.RT_78
   },
   [215124] = {
     ClearCondition = 160,
@@ -3329,7 +3330,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_89
+    UnitSpawnId = T.RT_90
   },
   [215125] = {
     ClearCondition = 50,
@@ -3355,7 +3356,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_82
+    UnitSpawnId = T.RT_83
   },
   [215213] = {
     ClearCondition = 140,
@@ -3363,7 +3364,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_83
+    UnitSpawnId = T.RT_84
   },
   [215214] = {
     ClearCondition = 160,
@@ -3371,7 +3372,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_84
+    UnitSpawnId = T.RT_85
   },
   [215215] = {
     ClearCondition = 50,
@@ -3389,7 +3390,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [215222] = {
     ClearCondition = 120,
@@ -3405,7 +3406,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_79
+    UnitSpawnId = T.RT_80
   },
   [215224] = {
     ClearCondition = 160,
@@ -3413,16 +3414,16 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_90
+    UnitSpawnId = T.RT_91
   },
   [215225] = {
     ClearCondition = 50,
     RoomId = 215225,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_75,
+    StaticCreatorId = T.RT_76,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [215311] = {
     ClearCondition = 100,
@@ -3439,7 +3440,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_71
+    UnitSpawnId = T.RT_72
   },
   [215313] = {
     ClearCondition = 140,
@@ -3447,7 +3448,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_88
+    UnitSpawnId = T.RT_89
   },
   [215314] = {
     ClearCondition = 160,
@@ -3465,7 +3466,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 215315,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_69,
+    StaticCreatorId = T.RT_70,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_39
@@ -3501,7 +3502,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_91
+    UnitSpawnId = T.RT_92
   },
   [215325] = {
     ClearCondition = 50,
@@ -3527,7 +3528,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_80
+    UnitSpawnId = T.RT_81
   },
   [215413] = {
     ClearCondition = 140,
@@ -3589,13 +3590,13 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_92
+    UnitSpawnId = T.RT_93
   },
   [215425] = {
     ClearCondition = 50,
     RoomId = 215425,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_76,
+    StaticCreatorId = T.RT_77,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_30
@@ -3607,7 +3608,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [215512] = {
     ClearCondition = 120,
@@ -3623,7 +3624,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_81
+    UnitSpawnId = T.RT_82
   },
   [215514] = {
     ClearCondition = 160,
@@ -3631,16 +3632,16 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_93
+    UnitSpawnId = T.RT_94
   },
   [215515] = {
     ClearCondition = 50,
     RoomId = 215515,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [215521] = {
     ClearCondition = 100,
@@ -3649,7 +3650,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [215522] = {
     ClearCondition = 120,
@@ -3657,7 +3658,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_78
+    UnitSpawnId = T.RT_79
   },
   [215523] = {
     ClearCondition = 140,
@@ -3665,7 +3666,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_87
+    UnitSpawnId = T.RT_88
   },
   [215524] = {
     ClearCondition = 160,
@@ -3683,10 +3684,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 215525,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_75,
+    StaticCreatorId = T.RT_76,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [215611] = {
     ClearCondition = 100,
@@ -3729,7 +3730,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 215615,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_69,
+    StaticCreatorId = T.RT_70,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_39
@@ -3749,7 +3750,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_85
+    UnitSpawnId = T.RT_86
   },
   [215623] = {
     ClearCondition = 140,
@@ -3765,7 +3766,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Default.BP_EMGameMode_Abyss_Default",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_94
+    UnitSpawnId = T.RT_95
   },
   [215625] = {
     ClearCondition = 50,
@@ -3813,7 +3814,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [216122] = {
     ClearCondition = 100,
@@ -3831,10 +3832,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 216123,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [216211] = {
     ClearCondition = 100,
@@ -3921,7 +3922,7 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 216313,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_69,
+    StaticCreatorId = T.RT_70,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_39
@@ -4023,7 +4024,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [216512] = {
     ClearCondition = 100,
@@ -4041,10 +4042,10 @@ return ReadOnly("AbyssRoom", {
     ClearCondition = 50,
     RoomId = 216513,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [216521] = {
     ClearCondition = 100,
@@ -4151,13 +4152,13 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_92
+    UnitSpawnId = T.RT_93
   },
   [217113] = {
     ClearCondition = 50,
     RoomId = 217113,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_76,
+    StaticCreatorId = T.RT_77,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_30
@@ -4169,7 +4170,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [217122] = {
     ClearCondition = 100,
@@ -4177,16 +4178,16 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_90
+    UnitSpawnId = T.RT_91
   },
   [217123] = {
     ClearCondition = 50,
     RoomId = 217123,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_75,
+    StaticCreatorId = T.RT_76,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [217211] = {
     ClearCondition = 100,
@@ -4203,7 +4204,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_86
+    UnitSpawnId = T.RT_87
   },
   [217213] = {
     ClearCondition = 50,
@@ -4229,7 +4230,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_94
+    UnitSpawnId = T.RT_95
   },
   [217223] = {
     ClearCondition = 50,
@@ -4255,7 +4256,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_91
+    UnitSpawnId = T.RT_92
   },
   [217313] = {
     ClearCondition = 50,
@@ -4281,7 +4282,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_84
+    UnitSpawnId = T.RT_85
   },
   [217323] = {
     ClearCondition = 50,
@@ -4307,7 +4308,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_89
+    UnitSpawnId = T.RT_90
   },
   [217413] = {
     ClearCondition = 50,
@@ -4333,13 +4334,13 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_92
+    UnitSpawnId = T.RT_93
   },
   [217423] = {
     ClearCondition = 50,
     RoomId = 217423,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_76,
+    StaticCreatorId = T.RT_77,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_30
@@ -4351,7 +4352,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [217512] = {
     ClearCondition = 100,
@@ -4359,16 +4360,16 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_90
+    UnitSpawnId = T.RT_91
   },
   [217513] = {
     ClearCondition = 50,
     RoomId = 217513,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_75,
+    StaticCreatorId = T.RT_76,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [217521] = {
     ClearCondition = 100,
@@ -4377,7 +4378,7 @@ return ReadOnly("AbyssRoom", {
     StaticCreatorId = T.RT_1,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_72
+    UnitSpawnId = T.RT_73
   },
   [217522] = {
     ClearCondition = 100,
@@ -4385,16 +4386,16 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_93
+    UnitSpawnId = T.RT_94
   },
   [217523] = {
     ClearCondition = 50,
     RoomId = 217523,
     RoomType = "Boss",
-    StaticCreatorId = T.RT_73,
+    StaticCreatorId = T.RT_74,
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
-    UnitSpawnId = T.RT_74
+    UnitSpawnId = T.RT_75
   },
   [217611] = {
     ClearCondition = 100,
@@ -4411,7 +4412,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_84
+    UnitSpawnId = T.RT_85
   },
   [217613] = {
     ClearCondition = 50,
@@ -4437,7 +4438,7 @@ return ReadOnly("AbyssRoom", {
     RoomType = "Default",
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
     TimeLimit = 90,
-    UnitSpawnId = T.RT_94
+    UnitSpawnId = T.RT_95
   },
   [217623] = {
     ClearCondition = 50,
@@ -4447,6 +4448,358 @@ return ReadOnly("AbyssRoom", {
     SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
     TimeLimit = 180,
     UnitSpawnId = T.RT_36
+  },
+  [218111] = {
+    ClearCondition = 100,
+    RoomId = 218111,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_27
+  },
+  [218112] = {
+    ClearCondition = 100,
+    RoomId = 218112,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      80201,
+      8002020,
+      8003011
+    }
+  },
+  [218113] = {
+    ClearCondition = 50,
+    RoomId = 218113,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_77,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_30
+  },
+  [218121] = {
+    ClearCondition = 100,
+    RoomId = 218121,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_31
+  },
+  [218122] = {
+    ClearCondition = 100,
+    RoomId = 218122,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      60201,
+      6017024,
+      6016017
+    }
+  },
+  [218123] = {
+    ClearCondition = 50,
+    RoomId = 218123,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_66,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_33
+  },
+  [218211] = {
+    ClearCondition = 100,
+    RoomId = 218211,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_73
+  },
+  [218212] = {
+    ClearCondition = 100,
+    RoomId = 218212,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      60203,
+      6017020,
+      6002016
+    }
+  },
+  [218213] = {
+    ClearCondition = 50,
+    RoomId = 218213,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_76,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_75
+  },
+  [218221] = {
+    ClearCondition = 100,
+    RoomId = 218221,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_34
+  },
+  [218222] = {
+    ClearCondition = 100,
+    RoomId = 218222,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_95
+  },
+  [218223] = {
+    ClearCondition = 50,
+    RoomId = 218223,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_65,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_36
+  },
+  [218311] = {
+    ClearCondition = 100,
+    RoomId = 218311,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_37
+  },
+  [218312] = {
+    ClearCondition = 100,
+    RoomId = 218312,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      70201,
+      7002021,
+      7003023
+    }
+  },
+  [218313] = {
+    ClearCondition = 50,
+    RoomId = 218313,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_63,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_39
+  },
+  [218321] = {
+    ClearCondition = 100,
+    RoomId = 218321,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_37
+  },
+  [218322] = {
+    ClearCondition = 100,
+    RoomId = 218322,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_69
+  },
+  [218323] = {
+    ClearCondition = 50,
+    RoomId = 218323,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_70,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_39
+  },
+  [218411] = {
+    ClearCondition = 100,
+    RoomId = 218411,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_27
+  },
+  [218412] = {
+    ClearCondition = 100,
+    RoomId = 218412,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      80201,
+      8002023,
+      8003703
+    }
+  },
+  [218413] = {
+    ClearCondition = 50,
+    RoomId = 218413,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_56,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_30
+  },
+  [218421] = {
+    ClearCondition = 100,
+    RoomId = 218421,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_73
+  },
+  [218422] = {
+    ClearCondition = 100,
+    RoomId = 218422,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      60203,
+      6017018,
+      6016013
+    }
+  },
+  [218423] = {
+    ClearCondition = 50,
+    RoomId = 218423,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_74,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_75
+  },
+  [218511] = {
+    ClearCondition = 100,
+    RoomId = 218511,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_37
+  },
+  [218512] = {
+    ClearCondition = 100,
+    RoomId = 218512,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      70201,
+      7002011,
+      7003018
+    }
+  },
+  [218513] = {
+    ClearCondition = 50,
+    RoomId = 218513,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_59,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_39
+  },
+  [218521] = {
+    ClearCondition = 100,
+    RoomId = 218521,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_73
+  },
+  [218522] = {
+    ClearCondition = 100,
+    RoomId = 218522,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      60203,
+      6011020,
+      6012021
+    }
+  },
+  [218523] = {
+    ClearCondition = 50,
+    RoomId = 218523,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_76,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_75
+  },
+  [218611] = {
+    ClearCondition = 100,
+    RoomId = 218611,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_37
+  },
+  [218612] = {
+    ClearCondition = 100,
+    RoomId = 218612,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      70201,
+      7002018,
+      7001024
+    }
+  },
+  [218613] = {
+    ClearCondition = 50,
+    RoomId = 218613,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_70,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_39
+  },
+  [218621] = {
+    ClearCondition = 100,
+    RoomId = 218621,
+    RoomType = "Default",
+    StaticCreatorId = T.RT_1,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_Start.BP_EMGameMode_Abyss_Start",
+    TimeLimit = 90,
+    UnitSpawnId = T.RT_37
+  },
+  [218622] = {
+    ClearCondition = 100,
+    RoomId = 218622,
+    RoomType = "Default",
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_DefaultNew.BP_EMGameMode_Abyss_DefaultNew",
+    TimeLimit = 90,
+    UnitSpawnId = {
+      70201,
+      7002011,
+      7003017
+    }
+  },
+  [218623] = {
+    ClearCondition = 50,
+    RoomId = 218623,
+    RoomType = "Boss",
+    StaticCreatorId = T.RT_63,
+    SubGamemode = "/Game/AssetDesign/GameMode/Abyss/BP_EMGameMode_Abyss_BossNew.BP_EMGameMode_Abyss_BossNew",
+    TimeLimit = 180,
+    UnitSpawnId = T.RT_39
   },
   [220111] = {
     ClearCondition = 100,

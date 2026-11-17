@@ -4,6 +4,7 @@ local UIUtils = require("Utils.UIUtils")
 local EMCache = require("EMCache.EMCache")
 local TimeUtils = require("Utils.TimeUtils")
 local TaskUtils = require("BluePrints.UI.TaskPanel.TaskUtils")
+local FQuestReviewDataManager = require("BluePrints.Managers.QuestReviewDataManager")
 local GuidePointLocData = require("BluePrints.UI.TaskPanel/QuestGuidePointLocData")
 local TABALL_ID = 99
 local QuestRealStateEnum = {
@@ -66,6 +67,7 @@ function WBP_Task_Main:OnLoaded(...)
   self.RootWidget.Btn_Jump:BindEventOnClicked(self, self.OnClickJumpBtn)
   self.RootWidget.Btn_Giveup:BindEventOnClicked(self, self.OnClickGiveUpBtn)
   self.RootWidget.Btn_Start:BindSingleEventOnClicked(self, self.OnClickStartBtn)
+  self.RootWidget.Btn_Review:BindEventOnClicked(self, self.OnClickDetailBackUpReview)
   local PlayerCharacter = UE4.UGameplayStatics.GetPlayerCharacter(self, 0)
   self.CurPlayerCharacterLevel = PlayerCharacter:GetAttr("Level")
   if self:IsAnimationPlaying(self.In) then
@@ -179,7 +181,8 @@ function WBP_Task_Main:InitQuestReviewEntrance()
 end
 
 function WBP_Task_Main:OnClickQuestReviewEntrance()
-  UIManager(self):LoadUINew("QuestReviewRoot")
+  local Chapters = FQuestReviewDataManager:GetQuestReviewData()
+  UIManager(self):LoadUINew("QuestReviewRoot", Chapters)
 end
 
 function WBP_Task_Main:GetTabEntranceNode()
@@ -395,7 +398,8 @@ function WBP_Task_Main:GetQuestData(TabId)
       if DataMgr.QuestChain[QuestChainId] then
         local QuestChainType = DataMgr.QuestChain[QuestChainId].QuestChainType
         local IsShowByCheck = self:CheckQuestIsShowByCheckState(QuestChainId, Data)
-        if 3 ~= Data.State and Data.CanShow and IsShowByCheck then
+        local FinishedFakeEndQuestId = self:GetNearFinishedFakeQuestId(QuestChainId)
+        if 3 ~= Data.State and Data.CanShow and IsShowByCheck or 3 == Data.State and FinishedFakeEndQuestId then
           local Type = DataMgr.QuestChain[QuestChainId].QuestChainType
           if 1 == Type or 6 == Type then
             self.HasToBeContinued = false
@@ -417,7 +421,8 @@ function WBP_Task_Main:GetQuestData(TabId)
       if DataMgr.QuestChain[QuestChainId] then
         local QuestChainType = DataMgr.QuestChain[QuestChainId].QuestChainType
         local IsShowByCheck = self:CheckQuestIsShowByCheckState(QuestChainId, Data)
-        if 3 ~= Data.State and Data.CanShow and IsShowByCheck then
+        local FinishedFakeEndQuestId = self:GetNearFinishedFakeQuestId(QuestChainId)
+        if 3 ~= Data.State and Data.CanShow and IsShowByCheck or 3 == Data.State and FinishedFakeEndQuestId then
           Result[QuestChainType] = Result[QuestChainType] or {}
           table.insert(Result[QuestChainType], Data)
         end
@@ -431,7 +436,8 @@ function WBP_Task_Main:GetQuestData(TabId)
       if DataMgr.QuestChain[QuestChainId] then
         local QuestChainType = DataMgr.QuestChain[QuestChainId].QuestChainType
         local IsShowByCheck = self:CheckQuestIsShowByCheckState(QuestChainId, Data)
-        if 3 ~= Data.State and Data.CanShow and QuestChainType == ChoiceQuestType and IsShowByCheck then
+        local FinishedFakeEndQuestId = self:GetNearFinishedFakeQuestId(QuestChainId)
+        if 3 ~= Data.State and Data.CanShow and QuestChainType == ChoiceQuestType and IsShowByCheck or 3 == Data.State and FinishedFakeEndQuestId and QuestChainType == ChoiceQuestType then
           Result[QuestChainType] = Result[QuestChainType] or {}
           table.insert(Result[QuestChainType], Data)
         end
@@ -456,6 +462,30 @@ function WBP_Task_Main:GetQuestData(TabId)
     end
   end
   return RetTable
+end
+
+function WBP_Task_Main:GetNearFinishedFakeQuestId(InQuestChainId)
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar or not InQuestChainId then
+    return nil
+  end
+  local QuestChain = Avatar.QuestChains and Avatar.QuestChains[InQuestChainId]
+  local CompleteQuestIds = QuestChain and QuestChain.CompleteQuestId
+  local STLQuestChain = DataMgr.STLExportQuestChain[InQuestChainId]
+  local STLQuests = STLQuestChain and STLQuestChain.Quests
+  if not CompleteQuestIds or not STLQuests then
+    return nil
+  end
+  for Index = CompleteQuestIds:Length(), 1, -1 do
+    local QuestId = CompleteQuestIds[Index]
+    local STLQuest = STLQuests[QuestId]
+    local EndingId = STLQuest and STLQuest.EndingId
+    local QuestEnd = EndingId and 0 ~= EndingId and DataMgr.QuestEnd[EndingId]
+    if QuestEnd and QuestEnd.EndType == CommonConst.QuestEndType.False then
+      return QuestId
+    end
+  end
+  return nil
 end
 
 function WBP_Task_Main:CheckQuestIsShowByCheckState(QuestChainId, QuestChainData)
@@ -848,6 +878,11 @@ function WBP_Task_Main:ShowQuestDetailInfo(QuestWidget)
     end
     self.IsForbiddenButton = false
     self:SetTrackButtonText(self.TrackingQuestId == QuestChainId)
+  end
+  if Avatar.QuestChains[QuestChainId]:IsFinish() then
+    self.RootWidget.WS_Btn:SetVisibility(UE4.ESlateVisibility.Collapsed)
+  else
+    self.RootWidget.WS_Btn:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
   end
   if self.TrackingQuestId == QuestChainId and not self.CurTrackingQuest then
     self.CurTrackingQuest = self.CurSelectQuest
@@ -2135,6 +2170,13 @@ function WBP_Task_Main:HandleConfirmGiveUpTask()
   end
   if self.RootWidget.Tab_Change then
     self.RootWidget:PlayAnimation(self.RootWidget.Tab_Change)
+  end
+end
+
+function WBP_Task_Main:OnClickDetailBackUpReview()
+  if self.CurSelectQuest and self.CurSelectQuest.QuestID then
+    local Chapters = FQuestReviewDataManager:GetQuestReviewData()
+    UIManager(self):LoadUINew("QuestReviewRoot", Chapters, self.CurSelectQuest.QuestID)
   end
 end
 

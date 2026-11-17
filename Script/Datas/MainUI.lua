@@ -427,5 +427,15 @@ return ReadOnly("MainUI", {
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_AFK.T_Entrance_AFK",
     Name = "MAIN_UI_TBSupport",
     Sequence = 200
+  },
+  [39] = {
+    ActionName = "OpenDNASeasonBag",
+    EnterId = 39,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Entrance/T_Entrance_Season_Bag.T_Entrance_Season_Bag",
+    Name = "UI_Season_Bag_Title",
+    Sequence = 200,
+    ShowCondition = {6029},
+    SystemUIName = "DNASeasonBag",
+    UIUnlockRuleName = "DNASeasonBag"
   }
 })

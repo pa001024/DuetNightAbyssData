@@ -160,6 +160,7 @@ end
 
 function M:OnEditUidTextChanged(Text)
   if "" == Text then
+    FriendController:GetAvatar():InvalidateFriendSearch()
     self.Button_Search:ForbidBtn(true)
     local OldSearchState = self.bSearchState
     self.bSearchState = false
@@ -237,8 +238,11 @@ function M:OnPreviewKeyDown(MyGeometry, InKeyEvent)
 end
 
 function M:OnRefreshListEnd()
-  self:RefreshNavigationRule()
-  self.MyListView:SetFocus()
+  local bInputFocused = self.Com_Input.Text_Input:HasAnyUserFocus()
+  self:RefreshNavigationRule(bInputFocused)
+  if not bInputFocused then
+    self.MyListView:SetFocus()
+  end
 end
 
 return M

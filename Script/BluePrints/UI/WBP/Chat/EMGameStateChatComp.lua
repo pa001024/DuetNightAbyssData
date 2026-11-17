@@ -5,7 +5,7 @@ function Component:MulticastChatMessage_Lua(Messages)
   local MyPlayer = GWorld:GetMainPlayer()
   for _, DsMessage in pairs(Messages) do
     if DsMessage.Eid == MyPlayer.Eid then
-      ChatController:RecvChatToTeam(DsMessage.Content)
+      ChatController:RecvDSChatToTeam(DsMessage.Content)
     else
       local OtherDs = self:GetPlayerState(DsMessage.Eid)
       local Message = {

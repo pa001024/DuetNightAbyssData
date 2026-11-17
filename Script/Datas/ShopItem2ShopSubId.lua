@@ -6,6 +6,8 @@ T.RT_2 = {
   AccessoryDropShop2 = T.RT_1,
   AppearenceShop = T.RT_1,
   AutoChessShop = T.RT_1,
+  DNASeasonActivityShop = T.RT_1,
+  DNASeasonQuestShop = T.RT_1,
   ExploreBadgeShop = T.RT_1,
   FishingShop = T.RT_1,
   GiftShop = T.RT_1,
@@ -69,6 +71,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 10006124, SubTabId = 100061}
       }
     },
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -113,7 +117,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 120217, SubTabId = 1210}
       },
       [10036] = {
-        [1] = {ShopItemId = 120225, SubTabId = 1210}
+        [1] = {ShopItemId = 120225, SubTabId = 1210},
+        [2] = {ShopItemId = 120257, SubTabId = 1210}
       },
       [10037] = {
         [1] = {ShopItemId = 120214, SubTabId = 1210}
@@ -152,7 +157,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 140108, SubTabId = 1403}
       },
       [10049] = {
-        [1] = {ShopItemId = 120224, SubTabId = 1210}
+        [1] = {ShopItemId = 120224, SubTabId = 1210},
+        [2] = {ShopItemId = 120256, SubTabId = 1210}
       },
       [10050] = {
         [1] = {ShopItemId = 120201, SubTabId = 1210}
@@ -236,7 +242,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 120231, SubTabId = 1210}
       },
       [10067] = {
-        [1] = {ShopItemId = 120233, SubTabId = 1210}
+        [1] = {ShopItemId = 120233, SubTabId = 1210},
+        [2] = {ShopItemId = 120248, SubTabId = 1210}
       },
       [10068] = {
         [1] = {
@@ -312,13 +319,16 @@ return ReadOnly("ShopItem2ShopSubId", {
         [2] = {ShopItemId = 120400, SubTabId = 1210}
       },
       [10080] = {
-        [1] = {ShopItemId = 120234, SubTabId = 1210}
+        [1] = {ShopItemId = 120234, SubTabId = 1210},
+        [2] = {ShopItemId = 120249, SubTabId = 1210}
       },
       [10081] = {
-        [1] = {ShopItemId = 120238, SubTabId = 1210}
+        [1] = {ShopItemId = 120238, SubTabId = 1210},
+        [2] = {ShopItemId = 120250, SubTabId = 1210}
       },
       [10082] = {
-        [1] = {ShopItemId = 120239, SubTabId = 1210}
+        [1] = {ShopItemId = 120239, SubTabId = 1210},
+        [2] = {ShopItemId = 120251, SubTabId = 1210}
       },
       [10083] = {
         [1] = {ShopItemId = 120243, SubTabId = 1210},
@@ -386,6 +396,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140381,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140633,
+          SubTabId = 1402
         }
       },
       [10115] = {
@@ -393,6 +408,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140379,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140631,
+          SubTabId = 1402
         }
       },
       [10116] = {
@@ -400,6 +420,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140378,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140630,
+          SubTabId = 1402
         }
       },
       [10117] = {
@@ -407,6 +432,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140380,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140632,
+          SubTabId = 1402
         }
       },
       [10118] = {
@@ -494,6 +524,18 @@ return ReadOnly("ShopItem2ShopSubId", {
       [10158] = {
         [1] = {ShopItemId = 120458, SubTabId = 1210}
       },
+      [10166] = {
+        [1] = {ShopItemId = 120496, SubTabId = 1210}
+      },
+      [10167] = {
+        [1] = {ShopItemId = 120497, SubTabId = 1210}
+      },
+      [10168] = {
+        [1] = {ShopItemId = 120498, SubTabId = 1210}
+      },
+      [10169] = {
+        [1] = {ShopItemId = 120499, SubTabId = 1210}
+      },
       [11002] = {
         [1] = {ShopItemId = 120702, SubTabId = 1213}
       },
@@ -538,6 +580,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140369,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140621,
+          SubTabId = 1402
         }
       },
       [11008] = {
@@ -561,17 +608,28 @@ return ReadOnly("ShopItem2ShopSubId", {
           SubTabId = 1401
         }
       },
+      [11011] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140603,
+          SubTabId = 1401
+        }
+      },
       [12001] = {
-        [1] = {ShopItemId = 1210001, SubTabId = 1210}
+        [1] = {ShopItemId = 1210001, SubTabId = 1210},
+        [2] = {ShopItemId = 1210005, SubTabId = 1210}
       },
       [12002] = {
-        [1] = {ShopItemId = 1210002, SubTabId = 1210}
+        [1] = {ShopItemId = 1210002, SubTabId = 1210},
+        [2] = {ShopItemId = 1210006, SubTabId = 1210}
       },
       [12003] = {
-        [1] = {ShopItemId = 1210003, SubTabId = 1210}
+        [1] = {ShopItemId = 1210003, SubTabId = 1210},
+        [2] = {ShopItemId = 1210007, SubTabId = 1210}
       },
       [12004] = {
-        [1] = {ShopItemId = 1210004, SubTabId = 1210}
+        [1] = {ShopItemId = 1210004, SubTabId = 1210},
+        [2] = {ShopItemId = 1210008, SubTabId = 1210}
       },
       [12005] = {
         [1] = {ShopItemId = 120343, SubTabId = 1210}
@@ -664,16 +722,20 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 1211003, SubTabId = 1211}
       },
       [13005] = {
-        [1] = {ShopItemId = 120416, SubTabId = 1211}
+        [1] = {ShopItemId = 120416, SubTabId = 1211},
+        [2] = {ShopItemId = 120473, SubTabId = 1211}
       },
       [13006] = {
-        [1] = {ShopItemId = 120417, SubTabId = 1211}
+        [1] = {ShopItemId = 120417, SubTabId = 1211},
+        [2] = {ShopItemId = 120474, SubTabId = 1211}
       },
       [13007] = {
-        [1] = {ShopItemId = 120418, SubTabId = 1211}
+        [1] = {ShopItemId = 120418, SubTabId = 1211},
+        [2] = {ShopItemId = 120475, SubTabId = 1211}
       },
       [13008] = {
-        [1] = {ShopItemId = 120419, SubTabId = 1211}
+        [1] = {ShopItemId = 120419, SubTabId = 1211},
+        [2] = {ShopItemId = 120476, SubTabId = 1211}
       },
       [13009] = {
         [1] = {ShopItemId = 140156, SubTabId = 1403}
@@ -713,13 +775,19 @@ return ReadOnly("ShopItem2ShopSubId", {
         [2] = {ShopItemId = 1211033, SubTabId = 1211}
       },
       [13021] = {
-        [1] = {ShopItemId = 1211012, SubTabId = 1211}
+        [1] = {ShopItemId = 1211012, SubTabId = 1211},
+        [2] = {ShopItemId = 1211034, SubTabId = 1211}
+      },
+      [13022] = {
+        [1] = {ShopItemId = 1211035, SubTabId = 1211}
       },
       [13023] = {
-        [1] = {ShopItemId = 1211013, SubTabId = 1211}
+        [1] = {ShopItemId = 1211013, SubTabId = 1211},
+        [2] = {ShopItemId = 1211036, SubTabId = 1211}
       },
       [13024] = {
-        [1] = {ShopItemId = 1211014, SubTabId = 1211}
+        [1] = {ShopItemId = 1211014, SubTabId = 1211},
+        [2] = {ShopItemId = 1211037, SubTabId = 1211}
       },
       [13025] = {
         [1] = {ShopItemId = 1211026, SubTabId = 1211}
@@ -766,6 +834,18 @@ return ReadOnly("ShopItem2ShopSubId", {
       [13044] = {
         [1] = {ShopItemId = 150003, SubTabId = 1211}
       },
+      [13045] = {
+        [1] = {ShopItemId = 120484, SubTabId = 1211}
+      },
+      [13046] = {
+        [1] = {ShopItemId = 120487, SubTabId = 1211}
+      },
+      [13047] = {
+        [1] = {ShopItemId = 120486, SubTabId = 1211}
+      },
+      [13048] = {
+        [1] = {ShopItemId = 120485, SubTabId = 1211}
+      },
       [13049] = {
         [1] = {ShopItemId = 150004, SubTabId = 1211}
       },
@@ -805,6 +885,18 @@ return ReadOnly("ShopItem2ShopSubId", {
           ShopItemId = 140472,
           SubTabId = 1401
         }
+      },
+      [13060] = {
+        [1] = {ShopItemId = 120583, SubTabId = 1211}
+      },
+      [13061] = {
+        [1] = {ShopItemId = 120571, SubTabId = 1211}
+      },
+      [13062] = {
+        [1] = {ShopItemId = 120579, SubTabId = 1211}
+      },
+      [13063] = {
+        [1] = {ShopItemId = 120575, SubTabId = 1211}
       },
       [20005] = {
         [1] = {ShopItemId = 120305, SubTabId = 1210}
@@ -891,7 +983,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 120307, SubTabId = 1210}
       },
       [20041] = {
-        [1] = {ShopItemId = 120311, SubTabId = 1210}
+        [1] = {ShopItemId = 120311, SubTabId = 1210},
+        [2] = {ShopItemId = 120483, SubTabId = 1210}
       },
       [20042] = {
         [1] = {ShopItemId = 120312, SubTabId = 1210}
@@ -967,13 +1060,20 @@ return ReadOnly("ShopItem2ShopSubId", {
         }
       },
       [20055] = {
-        [1] = {ShopItemId = 120336, SubTabId = 1210}
+        [1] = {ShopItemId = 120336, SubTabId = 1210},
+        [2] = {ShopItemId = 120478, SubTabId = 1210}
       },
       [20056] = {
-        [1] = {ShopItemId = 120337, SubTabId = 1210}
+        [1] = {ShopItemId = 120337, SubTabId = 1210},
+        [2] = {ShopItemId = 120479, SubTabId = 1210}
+      },
+      [20057] = {
+        [1] = {ShopItemId = 120477, SubTabId = 1210},
+        [2] = {ShopItemId = 120500, SubTabId = 1210}
       },
       [20058] = {
-        [1] = {ShopItemId = 120338, SubTabId = 1210}
+        [1] = {ShopItemId = 120338, SubTabId = 1210},
+        [2] = {ShopItemId = 120480, SubTabId = 1210}
       },
       [20063] = {
         [1] = {ShopItemId = 120325, SubTabId = 1210},
@@ -1061,6 +1161,18 @@ return ReadOnly("ShopItem2ShopSubId", {
       [20093] = {
         [1] = {ShopItemId = 140001, SubTabId = 1210}
       },
+      [20098] = {
+        [1] = {ShopItemId = 120492, SubTabId = 1210}
+      },
+      [20099] = {
+        [1] = {ShopItemId = 120493, SubTabId = 1210}
+      },
+      [20100] = {
+        [1] = {ShopItemId = 120494, SubTabId = 1210}
+      },
+      [20101] = {
+        [1] = {ShopItemId = 120495, SubTabId = 1210}
+      },
       [20103] = {
         [1] = {ShopItemId = 120460, SubTabId = 1210}
       },
@@ -1095,6 +1207,34 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {
           AccessOrder = 2,
           ShopItemId = 140525,
+          SubTabId = 1401
+        }
+      },
+      [20113] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140585,
+          SubTabId = 1401
+        }
+      },
+      [20114] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140586,
+          SubTabId = 1401
+        }
+      },
+      [20115] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140587,
+          SubTabId = 1401
+        }
+      },
+      [20116] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140588,
           SubTabId = 1401
         }
       },
@@ -1142,6 +1282,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140368,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140620,
+          SubTabId = 1402
         }
       },
       [21014] = {
@@ -1165,6 +1310,13 @@ return ReadOnly("ShopItem2ShopSubId", {
           SubTabId = 1401
         }
       },
+      [21021] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140602,
+          SubTabId = 1401
+        }
+      },
       [30002] = {
         [1] = {ShopItemId = 120401, SubTabId = 1211}
       },
@@ -1181,7 +1333,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 120407, SubTabId = 1211}
       },
       [30019] = {
-        [1] = {ShopItemId = 120412, SubTabId = 1211}
+        [1] = {ShopItemId = 120412, SubTabId = 1211},
+        [2] = {ShopItemId = 120482, SubTabId = 1211}
       },
       [30020] = {
         [1] = {ShopItemId = 120414, SubTabId = 1211},
@@ -1218,7 +1371,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [2] = {ShopItemId = 120464, SubTabId = 1211}
       },
       [30031] = {
-        [1] = {ShopItemId = 120415, SubTabId = 1211}
+        [1] = {ShopItemId = 120415, SubTabId = 1211},
+        [2] = {ShopItemId = 120472, SubTabId = 1211}
       },
       [30033] = {
         [1] = {ShopItemId = 1211015, SubTabId = 1211}
@@ -1292,6 +1446,18 @@ return ReadOnly("ShopItem2ShopSubId", {
       [30065] = {
         [1] = {ShopItemId = 120438, SubTabId = 1211}
       },
+      [30066] = {
+        [1] = {ShopItemId = 120488, SubTabId = 1211}
+      },
+      [30067] = {
+        [1] = {ShopItemId = 120491, SubTabId = 1211}
+      },
+      [30068] = {
+        [1] = {ShopItemId = 120490, SubTabId = 1211}
+      },
+      [30069] = {
+        [1] = {ShopItemId = 120489, SubTabId = 1211}
+      },
       [31001] = {
         [1] = {
           AccessOrder = 2,
@@ -1345,6 +1511,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140367,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140619,
+          SubTabId = 1402
         }
       },
       [31006] = {
@@ -1378,10 +1549,12 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 140118, SubTabId = 1403}
       },
       [40009] = {
-        [1] = {ShopItemId = 120509, SubTabId = 1211}
+        [1] = {ShopItemId = 120509, SubTabId = 1211},
+        [2] = {ShopItemId = 120554, SubTabId = 1211}
       },
       [40011] = {
-        [1] = {ShopItemId = 120411, SubTabId = 1211}
+        [1] = {ShopItemId = 120411, SubTabId = 1211},
+        [2] = {ShopItemId = 120481, SubTabId = 1211}
       },
       [40012] = {
         [1] = {ShopItemId = 120510, SubTabId = 1211}
@@ -1486,7 +1659,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [2] = {ShopItemId = 120549, SubTabId = 1211}
       },
       [40033] = {
-        [1] = {ShopItemId = 120518, SubTabId = 1211}
+        [1] = {ShopItemId = 120518, SubTabId = 1211},
+        [2] = {ShopItemId = 120550, SubTabId = 1211}
       },
       [40038] = {
         [1] = {ShopItemId = 120531, SubTabId = 1211}
@@ -1539,13 +1713,16 @@ return ReadOnly("ShopItem2ShopSubId", {
         [2] = {ShopItemId = 120542, SubTabId = 1211}
       },
       [40052] = {
-        [1] = {ShopItemId = 120519, SubTabId = 1211}
+        [1] = {ShopItemId = 120519, SubTabId = 1211},
+        [2] = {ShopItemId = 120551, SubTabId = 1211}
       },
       [40053] = {
-        [1] = {ShopItemId = 120523, SubTabId = 1211}
+        [1] = {ShopItemId = 120523, SubTabId = 1211},
+        [2] = {ShopItemId = 120552, SubTabId = 1211}
       },
       [40054] = {
-        [1] = {ShopItemId = 120524, SubTabId = 1211}
+        [1] = {ShopItemId = 120524, SubTabId = 1211},
+        [2] = {ShopItemId = 120553, SubTabId = 1211}
       },
       [40056] = {
         [1] = {ShopItemId = 1211018, SubTabId = 1211}
@@ -1673,6 +1850,46 @@ return ReadOnly("ShopItem2ShopSubId", {
           SubTabId = 1401
         }
       },
+      [40097] = {
+        [1] = {ShopItemId = 120581, SubTabId = 1211}
+      },
+      [40098] = {
+        [1] = {ShopItemId = 120569, SubTabId = 1211}
+      },
+      [40099] = {
+        [1] = {ShopItemId = 120577, SubTabId = 1211}
+      },
+      [40100] = {
+        [1] = {ShopItemId = 120573, SubTabId = 1211}
+      },
+      [40101] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140589,
+          SubTabId = 1401
+        }
+      },
+      [40102] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140590,
+          SubTabId = 1401
+        }
+      },
+      [40103] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140591,
+          SubTabId = 1401
+        }
+      },
+      [40104] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140592,
+          SubTabId = 1401
+        }
+      },
       [70001] = {
         [1] = {
           AccessOrder = 2,
@@ -1714,6 +1931,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140372,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140624,
+          SubTabId = 1402
         }
       },
       [70007] = {
@@ -1891,6 +2113,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140373,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140625,
+          SubTabId = 1402
         }
       },
       [70052] = {
@@ -1898,6 +2125,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140370,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140622,
+          SubTabId = 1402
         }
       },
       [70053] = {
@@ -1905,6 +2137,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140371,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140623,
+          SubTabId = 1402
         }
       },
       [70071] = {
@@ -1974,6 +2211,34 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {
           AccessOrder = 2,
           ShopItemId = 140533,
+          SubTabId = 1401
+        }
+      },
+      [70088] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140593,
+          SubTabId = 1401
+        }
+      },
+      [70089] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140594,
+          SubTabId = 1401
+        }
+      },
+      [70090] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140595,
+          SubTabId = 1401
+        }
+      },
+      [70091] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140596,
           SubTabId = 1401
         }
       },
@@ -2174,6 +2439,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140376,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140628,
+          SubTabId = 1402
         }
       },
       [80052] = {
@@ -2181,6 +2451,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140374,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140626,
+          SubTabId = 1402
         }
       },
       [80053] = {
@@ -2188,6 +2463,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140375,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140627,
+          SubTabId = 1402
         }
       },
       [80054] = {
@@ -2195,6 +2475,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140377,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140629,
+          SubTabId = 1402
         }
       },
       [80055] = {
@@ -2280,6 +2565,34 @@ return ReadOnly("ShopItem2ShopSubId", {
           ShopItemId = 140537,
           SubTabId = 1401
         }
+      },
+      [80074] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140597,
+          SubTabId = 1401
+        }
+      },
+      [80075] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140598,
+          SubTabId = 1401
+        }
+      },
+      [80076] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140599,
+          SubTabId = 1401
+        }
+      },
+      [80077] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140600,
+          SubTabId = 1401
+        }
       }
     },
     SoloTreasurePermShop = T.RT_1,
@@ -2294,6 +2607,7 @@ return ReadOnly("ShopItem2ShopSubId", {
   CustomItem = T.RT_2,
   CustomScene = T.RT_2,
   CustomStick = T.RT_2,
+  DNASeasonEquipGenerate = T.RT_2,
   Draft = {
     AbyssShop = {
       [910199] = {
@@ -2301,6 +2615,9 @@ return ReadOnly("ShopItem2ShopSubId", {
       },
       [910399] = {
         [1] = {ShopItemId = 10000509, SubTabId = 100001}
+      },
+      [910699] = {
+        [1] = {ShopItemId = 10000523, SubTabId = 100001}
       },
       [920298] = {
         [1] = {ShopItemId = 10000512, SubTabId = 100001}
@@ -2313,6 +2630,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -2568,6 +2887,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -2637,6 +2958,8 @@ return ReadOnly("ShopItem2ShopSubId", {
       }
     },
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -2692,6 +3015,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 10006145, SubTabId = 100061}
       }
     },
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = {
       [30095] = {
@@ -2746,13 +3071,16 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 10004211, SubTabId = 100041}
       },
       [30166] = {
-        [1] = {ShopItemId = 10004240, SubTabId = 100041}
+        [1] = {ShopItemId = 10004240, SubTabId = 100041},
+        [2] = {ShopItemId = 10004326, SubTabId = 100041}
       },
       [30167] = {
-        [1] = {ShopItemId = 10004241, SubTabId = 100041}
+        [1] = {ShopItemId = 10004241, SubTabId = 100041},
+        [2] = {ShopItemId = 10004327, SubTabId = 100041}
       },
       [30168] = {
-        [1] = {ShopItemId = 10004242, SubTabId = 100041}
+        [1] = {ShopItemId = 10004242, SubTabId = 100041},
+        [2] = {ShopItemId = 10004328, SubTabId = 100041}
       }
     },
     Rouge = T.RT_1,
@@ -2894,6 +3222,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140353,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140605,
+          SubTabId = 1402
         }
       },
       [30138] = {
@@ -2901,6 +3234,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140354,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140606,
+          SubTabId = 1402
         }
       },
       [30139] = {
@@ -2908,6 +3246,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140355,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140607,
+          SubTabId = 1402
         }
       },
       [30142] = {
@@ -2915,6 +3258,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140363,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140615,
+          SubTabId = 1402
         }
       },
       [30143] = {
@@ -2922,6 +3270,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140365,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140617,
+          SubTabId = 1402
         }
       },
       [30158] = {
@@ -3028,6 +3381,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = {
       [31502] = {
         [1] = {ShopItemId = 702007, SubTabId = 7020}
@@ -3314,6 +3669,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -3345,16 +3702,20 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 1208002, SubTabId = 1209}
       },
       [1004] = {
-        [1] = {ShopItemId = 1208003, SubTabId = 1209}
+        [1] = {ShopItemId = 1208003, SubTabId = 1209},
+        [2] = {ShopItemId = 1208014, SubTabId = 1209}
       },
       [1005] = {
-        [1] = {ShopItemId = 1208006, SubTabId = 1209}
+        [1] = {ShopItemId = 1208006, SubTabId = 1209},
+        [2] = {ShopItemId = 1208017, SubTabId = 1209}
       },
       [1006] = {
-        [1] = {ShopItemId = 1208004, SubTabId = 1209}
+        [1] = {ShopItemId = 1208004, SubTabId = 1209},
+        [2] = {ShopItemId = 1208015, SubTabId = 1209}
       },
       [1007] = {
-        [1] = {ShopItemId = 1208005, SubTabId = 1209}
+        [1] = {ShopItemId = 1208005, SubTabId = 1209},
+        [2] = {ShopItemId = 1208016, SubTabId = 1209}
       },
       [1008] = {
         [1] = {ShopItemId = 1208008, SubTabId = 1209}
@@ -3364,6 +3725,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140362,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140614,
+          SubTabId = 1402
         }
       },
       [1010] = {
@@ -3371,6 +3737,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140364,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140616,
+          SubTabId = 1402
         }
       },
       [1011] = {
@@ -3406,6 +3777,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = {
       [4942] = {
@@ -3428,7 +3801,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [2] = {ShopItemId = 10004192, SubTabId = 100041},
         [3] = {ShopItemId = 10004223, SubTabId = 100041},
         [4] = {ShopItemId = 10004254, SubTabId = 100041},
-        [5] = {ShopItemId = 10004285, SubTabId = 100041}
+        [5] = {ShopItemId = 10004285, SubTabId = 100041},
+        [6] = {ShopItemId = 10004309, SubTabId = 100041}
       }
     },
     Rouge = T.RT_1,
@@ -3488,6 +3862,9 @@ return ReadOnly("ShopItem2ShopSubId", {
       [15006] = {
         [1] = {ShopItemId = 10000510, SubTabId = 100001}
       },
+      [15008] = {
+        [1] = {ShopItemId = 10000524, SubTabId = 100001}
+      },
       [20027] = {
         [1] = {ShopItemId = 10000110, SubTabId = 100001},
         [2] = {ShopItemId = 10000608, SubTabId = 100001},
@@ -3531,32 +3908,38 @@ return ReadOnly("ShopItem2ShopSubId", {
       [101] = {
         [1] = {ShopItemId = 10008002, SubTabId = 100081},
         [2] = {ShopItemId = 10008008, SubTabId = 100081},
-        [3] = {ShopItemId = 10008014, SubTabId = 100081}
+        [3] = {ShopItemId = 10008014, SubTabId = 100081},
+        [4] = {ShopItemId = 10008026, SubTabId = 100081}
       },
       [102] = {
         [1] = {ShopItemId = 10008005, SubTabId = 100081},
         [2] = {ShopItemId = 10008011, SubTabId = 100081},
-        [3] = {ShopItemId = 10008017, SubTabId = 100081}
+        [3] = {ShopItemId = 10008017, SubTabId = 100081},
+        [4] = {ShopItemId = 10008029, SubTabId = 100081}
       },
       [211] = {
         [1] = {ShopItemId = 10008001, SubTabId = 100081},
         [2] = {ShopItemId = 10008007, SubTabId = 100081},
-        [3] = {ShopItemId = 10008013, SubTabId = 100081}
+        [3] = {ShopItemId = 10008013, SubTabId = 100081},
+        [4] = {ShopItemId = 10008025, SubTabId = 100081}
       },
       [2009] = {
         [1] = {ShopItemId = 10008004, SubTabId = 100081},
         [2] = {ShopItemId = 10008010, SubTabId = 100081},
-        [3] = {ShopItemId = 10008016, SubTabId = 100081}
+        [3] = {ShopItemId = 10008016, SubTabId = 100081},
+        [4] = {ShopItemId = 10008028, SubTabId = 100081}
       },
       [2013] = {
         [1] = {ShopItemId = 10008003, SubTabId = 100081},
         [2] = {ShopItemId = 10008009, SubTabId = 100081},
-        [3] = {ShopItemId = 10008015, SubTabId = 100081}
+        [3] = {ShopItemId = 10008015, SubTabId = 100081},
+        [4] = {ShopItemId = 10008027, SubTabId = 100081}
       },
       [20013] = {
         [1] = {ShopItemId = 10008006, SubTabId = 100081},
         [2] = {ShopItemId = 10008012, SubTabId = 100081},
-        [3] = {ShopItemId = 10008018, SubTabId = 100081}
+        [3] = {ShopItemId = 10008018, SubTabId = 100081},
+        [4] = {ShopItemId = 10008030, SubTabId = 100081}
       }
     },
     AccessoryDropShop2 = {
@@ -3665,6 +4048,109 @@ return ReadOnly("ShopItem2ShopSubId", {
       },
       [120001] = {
         [1] = {ShopItemId = 10006144, SubTabId = 100061}
+      }
+    },
+    DNASeasonActivityShop = {
+      [7001101] = {
+        [1] = {ShopItemId = 10017101, SubTabId = 100171}
+      },
+      [7001102] = {
+        [1] = {ShopItemId = 10017102, SubTabId = 100171}
+      },
+      [7001103] = {
+        [1] = {ShopItemId = 10017103, SubTabId = 100171}
+      },
+      [7001104] = {
+        [1] = {ShopItemId = 10017104, SubTabId = 100171}
+      },
+      [7001105] = {
+        [1] = {ShopItemId = 10017105, SubTabId = 100171}
+      },
+      [7001201] = {
+        [1] = {ShopItemId = 10017106, SubTabId = 100172}
+      },
+      [7001202] = {
+        [1] = {ShopItemId = 10017107, SubTabId = 100172}
+      },
+      [7001203] = {
+        [1] = {ShopItemId = 10017108, SubTabId = 100172}
+      },
+      [7001204] = {
+        [1] = {ShopItemId = 10017109, SubTabId = 100172}
+      },
+      [7001205] = {
+        [1] = {ShopItemId = 10017110, SubTabId = 100172}
+      },
+      [7001301] = {
+        [1] = {ShopItemId = 10017111, SubTabId = 100173}
+      },
+      [7001302] = {
+        [1] = {ShopItemId = 10017112, SubTabId = 100173}
+      },
+      [7001303] = {
+        [1] = {ShopItemId = 10017113, SubTabId = 100173}
+      },
+      [7001304] = {
+        [1] = {ShopItemId = 10017114, SubTabId = 100173}
+      },
+      [7001305] = {
+        [1] = {ShopItemId = 10017115, SubTabId = 100173}
+      },
+      [7001401] = {
+        [1] = {ShopItemId = 10017116, SubTabId = 100174}
+      },
+      [7001402] = {
+        [1] = {ShopItemId = 10017117, SubTabId = 100174}
+      },
+      [7001403] = {
+        [1] = {ShopItemId = 10017118, SubTabId = 100174}
+      },
+      [7001404] = {
+        [1] = {ShopItemId = 10017119, SubTabId = 100174}
+      },
+      [7001405] = {
+        [1] = {ShopItemId = 10017120, SubTabId = 100174}
+      },
+      [7001501] = {
+        [1] = {ShopItemId = 10017121, SubTabId = 100175}
+      },
+      [7001502] = {
+        [1] = {ShopItemId = 10017122, SubTabId = 100175}
+      },
+      [7001503] = {
+        [1] = {ShopItemId = 10017123, SubTabId = 100175}
+      },
+      [7001504] = {
+        [1] = {ShopItemId = 10017124, SubTabId = 100175}
+      },
+      [7001505] = {
+        [1] = {ShopItemId = 10017125, SubTabId = 100175}
+      },
+      [7001601] = {
+        [1] = {ShopItemId = 10017126, SubTabId = 100176}
+      },
+      [7001602] = {
+        [1] = {ShopItemId = 10017127, SubTabId = 100176}
+      },
+      [7001603] = {
+        [1] = {ShopItemId = 10017128, SubTabId = 100176}
+      },
+      [7001604] = {
+        [1] = {ShopItemId = 10017129, SubTabId = 100176}
+      },
+      [7001605] = {
+        [1] = {ShopItemId = 10017130, SubTabId = 100176}
+      }
+    },
+    DNASeasonQuestShop = {
+      [207] = {
+        [1] = {ShopItemId = 10016103, SubTabId = 100161}
+      },
+      [208] = {
+        [1] = {ShopItemId = 10016102, SubTabId = 100161}
+      },
+      [209] = {
+        [1] = {ShopItemId = 10016101, SubTabId = 100161}
       }
     },
     ExploreBadgeShop = {
@@ -3847,6 +4333,12 @@ return ReadOnly("ShopItem2ShopSubId", {
       [5210400] = {
         [1] = {ShopItemId = 801004, SubTabId = 8010},
         [2] = {ShopItemId = 802004, SubTabId = 8020}
+      },
+      [5210500] = {
+        [1] = {ShopItemId = 801009, SubTabId = 8010},
+        [2] = {ShopItemId = 801010, SubTabId = 8010},
+        [3] = {ShopItemId = 802010, SubTabId = 8020},
+        [4] = {ShopItemId = 802011, SubTabId = 8020}
       }
     },
     GiftShop = T.RT_1,
@@ -4054,7 +4546,9 @@ return ReadOnly("ShopItem2ShopSubId", {
         [11] = {ShopItemId = 10004259, SubTabId = 100041},
         [12] = {ShopItemId = 10004267, SubTabId = 100041},
         [13] = {ShopItemId = 10004290, SubTabId = 100041},
-        [14] = {ShopItemId = 10004298, SubTabId = 100041}
+        [14] = {ShopItemId = 10004298, SubTabId = 100041},
+        [15] = {ShopItemId = 10004314, SubTabId = 100041},
+        [16] = {ShopItemId = 10004322, SubTabId = 100041}
       },
       [102] = {
         [1] = {ShopItemId = 10004108, SubTabId = 100041},
@@ -4070,7 +4564,9 @@ return ReadOnly("ShopItem2ShopSubId", {
         [11] = {ShopItemId = 10004260, SubTabId = 100041},
         [12] = {ShopItemId = 10004268, SubTabId = 100041},
         [13] = {ShopItemId = 10004291, SubTabId = 100041},
-        [14] = {ShopItemId = 10004299, SubTabId = 100041}
+        [14] = {ShopItemId = 10004299, SubTabId = 100041},
+        [15] = {ShopItemId = 10004315, SubTabId = 100041},
+        [16] = {ShopItemId = 10004323, SubTabId = 100041}
       },
       [220] = {
         [1] = {ShopItemId = 10004153, SubTabId = 100041},
@@ -4101,7 +4597,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004191, SubTabId = 100041},
         [5] = {ShopItemId = 10004222, SubTabId = 100041},
         [6] = {ShopItemId = 10004253, SubTabId = 100041},
-        [7] = {ShopItemId = 10004284, SubTabId = 100041}
+        [7] = {ShopItemId = 10004284, SubTabId = 100041},
+        [8] = {ShopItemId = 10004308, SubTabId = 100041}
       },
       [2009] = {
         [1] = {ShopItemId = 10004118, SubTabId = 100041},
@@ -4110,7 +4607,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004208, SubTabId = 100041},
         [5] = {ShopItemId = 10004239, SubTabId = 100041},
         [6] = {ShopItemId = 10004270, SubTabId = 100041},
-        [7] = {ShopItemId = 10004301, SubTabId = 100041}
+        [7] = {ShopItemId = 10004301, SubTabId = 100041},
+        [8] = {ShopItemId = 10004325, SubTabId = 100041}
       },
       [2010] = {
         [1] = {ShopItemId = 10004110, SubTabId = 100041},
@@ -4119,7 +4617,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004200, SubTabId = 100041},
         [5] = {ShopItemId = 10004231, SubTabId = 100041},
         [6] = {ShopItemId = 10004262, SubTabId = 100041},
-        [7] = {ShopItemId = 10004293, SubTabId = 100041}
+        [7] = {ShopItemId = 10004293, SubTabId = 100041},
+        [8] = {ShopItemId = 10004317, SubTabId = 100041}
       },
       [2013] = {
         [1] = {ShopItemId = 10004117, SubTabId = 100041},
@@ -4128,7 +4627,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004207, SubTabId = 100041},
         [5] = {ShopItemId = 10004238, SubTabId = 100041},
         [6] = {ShopItemId = 10004269, SubTabId = 100041},
-        [7] = {ShopItemId = 10004300, SubTabId = 100041}
+        [7] = {ShopItemId = 10004300, SubTabId = 100041},
+        [8] = {ShopItemId = 10004324, SubTabId = 100041}
       },
       [2014] = {
         [1] = {ShopItemId = 10004109, SubTabId = 100041},
@@ -4137,7 +4637,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004199, SubTabId = 100041},
         [5] = {ShopItemId = 10004230, SubTabId = 100041},
         [6] = {ShopItemId = 10004261, SubTabId = 100041},
-        [7] = {ShopItemId = 10004292, SubTabId = 100041}
+        [7] = {ShopItemId = 10004292, SubTabId = 100041},
+        [8] = {ShopItemId = 10004316, SubTabId = 100041}
       },
       [3006] = {
         [1] = {ShopItemId = 10004112, SubTabId = 100041},
@@ -4146,7 +4647,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004202, SubTabId = 100041},
         [5] = {ShopItemId = 10004233, SubTabId = 100041},
         [6] = {ShopItemId = 10004264, SubTabId = 100041},
-        [7] = {ShopItemId = 10004295, SubTabId = 100041}
+        [7] = {ShopItemId = 10004295, SubTabId = 100041},
+        [8] = {ShopItemId = 10004319, SubTabId = 100041}
       },
       [3007] = {
         [1] = {ShopItemId = 10004104, SubTabId = 100041},
@@ -4155,7 +4657,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004194, SubTabId = 100041},
         [5] = {ShopItemId = 10004225, SubTabId = 100041},
         [6] = {ShopItemId = 10004256, SubTabId = 100041},
-        [7] = {ShopItemId = 10004287, SubTabId = 100041}
+        [7] = {ShopItemId = 10004287, SubTabId = 100041},
+        [8] = {ShopItemId = 10004311, SubTabId = 100041}
       },
       [3016] = {
         [1] = {ShopItemId = 10004101, SubTabId = 100041},
@@ -4178,7 +4681,10 @@ return ReadOnly("ShopItem2ShopSubId", {
         [18] = {ShopItemId = 10004252, SubTabId = 100041},
         [19] = {ShopItemId = 10004281, SubTabId = 100041},
         [20] = {ShopItemId = 10004282, SubTabId = 100041},
-        [21] = {ShopItemId = 10004283, SubTabId = 100041}
+        [21] = {ShopItemId = 10004283, SubTabId = 100041},
+        [22] = {ShopItemId = 10004305, SubTabId = 100041},
+        [23] = {ShopItemId = 10004306, SubTabId = 100041},
+        [24] = {ShopItemId = 10004307, SubTabId = 100041}
       },
       [10100] = {
         [1] = {ShopItemId = 10004103, SubTabId = 100041},
@@ -4187,7 +4693,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004193, SubTabId = 100041},
         [5] = {ShopItemId = 10004224, SubTabId = 100041},
         [6] = {ShopItemId = 10004255, SubTabId = 100041},
-        [7] = {ShopItemId = 10004286, SubTabId = 100041}
+        [7] = {ShopItemId = 10004286, SubTabId = 100041},
+        [8] = {ShopItemId = 10004310, SubTabId = 100041}
       },
       [20013] = {
         [1] = {ShopItemId = 10004111, SubTabId = 100041},
@@ -4196,7 +4703,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004201, SubTabId = 100041},
         [5] = {ShopItemId = 10004232, SubTabId = 100041},
         [6] = {ShopItemId = 10004263, SubTabId = 100041},
-        [7] = {ShopItemId = 10004294, SubTabId = 100041}
+        [7] = {ShopItemId = 10004294, SubTabId = 100041},
+        [8] = {ShopItemId = 10004318, SubTabId = 100041}
       },
       [20021] = {
         [1] = {ShopItemId = 10004114, SubTabId = 100041},
@@ -4205,7 +4713,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004204, SubTabId = 100041},
         [5] = {ShopItemId = 10004235, SubTabId = 100041},
         [6] = {ShopItemId = 10004266, SubTabId = 100041},
-        [7] = {ShopItemId = 10004297, SubTabId = 100041}
+        [7] = {ShopItemId = 10004297, SubTabId = 100041},
+        [8] = {ShopItemId = 10004321, SubTabId = 100041}
       },
       [20024] = {
         [1] = {ShopItemId = 10004113, SubTabId = 100041},
@@ -4214,7 +4723,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004203, SubTabId = 100041},
         [5] = {ShopItemId = 10004234, SubTabId = 100041},
         [6] = {ShopItemId = 10004265, SubTabId = 100041},
-        [7] = {ShopItemId = 10004296, SubTabId = 100041}
+        [7] = {ShopItemId = 10004296, SubTabId = 100041},
+        [8] = {ShopItemId = 10004320, SubTabId = 100041}
       },
       [20027] = {
         [1] = {ShopItemId = 10004105, SubTabId = 100041},
@@ -4223,7 +4733,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004195, SubTabId = 100041},
         [5] = {ShopItemId = 10004226, SubTabId = 100041},
         [6] = {ShopItemId = 10004257, SubTabId = 100041},
-        [7] = {ShopItemId = 10004288, SubTabId = 100041}
+        [7] = {ShopItemId = 10004288, SubTabId = 100041},
+        [8] = {ShopItemId = 10004312, SubTabId = 100041}
       },
       [20028] = {
         [1] = {ShopItemId = 10004106, SubTabId = 100041},
@@ -4232,7 +4743,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [4] = {ShopItemId = 10004196, SubTabId = 100041},
         [5] = {ShopItemId = 10004227, SubTabId = 100041},
         [6] = {ShopItemId = 10004258, SubTabId = 100041},
-        [7] = {ShopItemId = 10004289, SubTabId = 100041}
+        [7] = {ShopItemId = 10004289, SubTabId = 100041},
+        [8] = {ShopItemId = 10004313, SubTabId = 100041}
       }
     },
     Rouge = {
@@ -4338,21 +4850,26 @@ return ReadOnly("ShopItem2ShopSubId", {
           SubTabId = 1401
         },
         [2] = {
-          AccessOrder = 1,
-          ShopItemId = 140328,
+          AccessOrder = 2,
+          ShopItemId = 140604,
           SubTabId = 1401
         },
         [3] = {
           AccessOrder = 1,
-          ShopItemId = 140388,
+          ShopItemId = 140328,
           SubTabId = 1401
         },
         [4] = {
           AccessOrder = 1,
-          ShopItemId = 140420,
+          ShopItemId = 140388,
           SubTabId = 1401
         },
         [5] = {
+          AccessOrder = 1,
+          ShopItemId = 140420,
+          SubTabId = 1401
+        },
+        [6] = {
           AccessOrder = 1,
           ShopItemId = 140485,
           SubTabId = 1401
@@ -4412,6 +4929,13 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {
           AccessOrder = 2,
           ShopItemId = 159168,
+          SubTabId = 1503
+        }
+      },
+      [15008] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 159180,
           SubTabId = 1503
         }
       },
@@ -4787,6 +5311,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140356,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140608,
+          SubTabId = 1402
         }
       },
       [41062] = {
@@ -4794,6 +5323,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140357,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140609,
+          SubTabId = 1402
         }
       },
       [41063] = {
@@ -4801,6 +5335,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140358,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140610,
+          SubTabId = 1402
         }
       },
       [41064] = {
@@ -4911,6 +5450,11 @@ return ReadOnly("ShopItem2ShopSubId", {
         [2] = {ShopItemId = 120186, SubTabId = 1208},
         [3] = {ShopItemId = 120187, SubTabId = 1208}
       },
+      [110078] = {
+        [1] = {ShopItemId = 120193, SubTabId = 1208},
+        [2] = {ShopItemId = 120194, SubTabId = 1208},
+        [3] = {ShopItemId = 120195, SubTabId = 1208}
+      },
       [1001101] = {
         [1] = {ShopItemId = 150116, SubTabId = 1502}
       },
@@ -4965,6 +5509,9 @@ return ReadOnly("ShopItem2ShopSubId", {
       [1003202] = {
         [1] = {ShopItemId = 150130, SubTabId = 1502},
         [2] = {ShopItemId = 150141, SubTabId = 1502}
+      },
+      [1003203] = {
+        [1] = {ShopItemId = 150146, SubTabId = 1502}
       },
       [1003301] = {
         [1] = {ShopItemId = 150131, SubTabId = 1502}
@@ -5143,6 +5690,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -5475,7 +6024,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 160169, SubTabId = 1601},
         [2] = {ShopItemId = 1601011, SubTabId = 1601},
         [3] = {ShopItemId = 1601016, SubTabId = 1601},
-        [4] = {ShopItemId = 1601056, SubTabId = 1601}
+        [4] = {ShopItemId = 1601056, SubTabId = 1601},
+        [5] = {ShopItemId = 1601077, SubTabId = 1601}
       },
       [12181] = {
         [1] = {ShopItemId = 160170, SubTabId = 1601}
@@ -5536,19 +6086,22 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 160191, SubTabId = 1601},
         [2] = {ShopItemId = 1601007, SubTabId = 1601},
         [3] = {ShopItemId = 1601031, SubTabId = 1601},
-        [4] = {ShopItemId = 1601057, SubTabId = 1601}
+        [4] = {ShopItemId = 1601057, SubTabId = 1601},
+        [5] = {ShopItemId = 1601078, SubTabId = 1601}
       },
       [12201] = {
         [1] = {ShopItemId = 160192, SubTabId = 1601},
         [2] = {ShopItemId = 1601008, SubTabId = 1601},
         [3] = {ShopItemId = 1601032, SubTabId = 1601},
-        [4] = {ShopItemId = 1601058, SubTabId = 1601}
+        [4] = {ShopItemId = 1601058, SubTabId = 1601},
+        [5] = {ShopItemId = 1601079, SubTabId = 1601}
       },
       [12202] = {
         [1] = {ShopItemId = 160193, SubTabId = 1601},
         [2] = {ShopItemId = 1601009, SubTabId = 1601},
         [3] = {ShopItemId = 1601033, SubTabId = 1601},
-        [4] = {ShopItemId = 1601059, SubTabId = 1601}
+        [4] = {ShopItemId = 1601059, SubTabId = 1601},
+        [5] = {ShopItemId = 1601080, SubTabId = 1601}
       },
       [12206] = {
         [1] = {ShopItemId = 1601012, SubTabId = 1601},
@@ -5693,6 +6246,62 @@ return ReadOnly("ShopItem2ShopSubId", {
       },
       [12255] = {
         [1] = {ShopItemId = 1601055, SubTabId = 1601}
+      },
+      [12256] = {
+        [1] = {ShopItemId = 1601060, SubTabId = 1601}
+      },
+      [12257] = {
+        [1] = {ShopItemId = 1601061, SubTabId = 1601}
+      },
+      [12258] = {
+        [1] = {ShopItemId = 1601062, SubTabId = 1601}
+      },
+      [12259] = {
+        [1] = {ShopItemId = 1601063, SubTabId = 1601}
+      },
+      [12260] = {
+        [1] = {ShopItemId = 1601064, SubTabId = 1601}
+      },
+      [12261] = {
+        [1] = {ShopItemId = 1601065, SubTabId = 1601}
+      },
+      [12262] = {
+        [1] = {ShopItemId = 1601066, SubTabId = 1601}
+      },
+      [12263] = {
+        [1] = {ShopItemId = 1601067, SubTabId = 1601}
+      },
+      [12264] = {
+        [1] = {ShopItemId = 1601068, SubTabId = 1601}
+      },
+      [12265] = {
+        [1] = {ShopItemId = 1601084, SubTabId = 1601}
+      },
+      [12266] = {
+        [1] = {ShopItemId = 1601071, SubTabId = 1601},
+        [2] = {ShopItemId = 1601072, SubTabId = 1601},
+        [3] = {ShopItemId = 1601073, SubTabId = 1601}
+      },
+      [12268] = {
+        [1] = {ShopItemId = 1601074, SubTabId = 1601}
+      },
+      [12269] = {
+        [1] = {ShopItemId = 1601075, SubTabId = 1601}
+      },
+      [12270] = {
+        [1] = {ShopItemId = 1601076, SubTabId = 1601}
+      },
+      [12271] = {
+        [1] = {ShopItemId = 1601081, SubTabId = 1601}
+      },
+      [12272] = {
+        [1] = {ShopItemId = 1601082, SubTabId = 1601}
+      },
+      [12273] = {
+        [1] = {ShopItemId = 1601083, SubTabId = 1601}
+      },
+      [12274] = {
+        [1] = {ShopItemId = 1601085, SubTabId = 1601}
       }
     },
     SoloTreasurePermShop = T.RT_1,
@@ -5705,6 +6314,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -5722,6 +6333,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140359,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140611,
+          SubTabId = 1402
         }
       },
       [150401] = {
@@ -5741,6 +6357,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140360,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140612,
+          SubTabId = 1402
         }
       },
       [210201] = {
@@ -5766,6 +6387,13 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {
           AccessOrder = 2,
           ShopItemId = 140464,
+          SubTabId = 1401
+        }
+      },
+      [320301] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140601,
           SubTabId = 1401
         }
       },
@@ -5818,6 +6446,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 10006147, SubTabId = 100061}
       }
     },
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = {
       [10022] = {
@@ -5875,6 +6505,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -5904,6 +6536,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140366,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140618,
+          SubTabId = 1402
         }
       },
       [10054] = {
@@ -5972,12 +6609,18 @@ return ReadOnly("ShopItem2ShopSubId", {
       [2068] = {
         [1] = {ShopItemId = 10000141, SubTabId = 100001},
         [2] = {ShopItemId = 10000142, SubTabId = 100001}
+      },
+      [2069] = {
+        [1] = {ShopItemId = 10000143, SubTabId = 100001},
+        [2] = {ShopItemId = 10000144, SubTabId = 100001}
       }
     },
     AccessoryDropShop = T.RT_1,
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -6055,6 +6698,9 @@ return ReadOnly("ShopItem2ShopSubId", {
       },
       [1023] = {
         [1] = {ShopItemId = 151023, SubTabId = 1801}
+      },
+      [1024] = {
+        [1] = {ShopItemId = 151024, SubTabId = 1801}
       },
       [2001] = {
         [1] = {ShopItemId = 152001, SubTabId = 1802}
@@ -6203,8 +6849,29 @@ return ReadOnly("ShopItem2ShopSubId", {
       [2050] = {
         [1] = {ShopItemId = 152050, SubTabId = 1802}
       },
+      [2051] = {
+        [1] = {ShopItemId = 152062, SubTabId = 1802}
+      },
       [2052] = {
         [1] = {ShopItemId = 152055, SubTabId = 1802}
+      },
+      [2053] = {
+        [1] = {ShopItemId = 152058, SubTabId = 1802}
+      },
+      [2054] = {
+        [1] = {ShopItemId = 152059, SubTabId = 1802}
+      },
+      [2055] = {
+        [1] = {ShopItemId = 152061, SubTabId = 1802}
+      },
+      [2057] = {
+        [1] = {ShopItemId = 152057, SubTabId = 1802}
+      },
+      [2058] = {
+        [1] = {ShopItemId = 152060, SubTabId = 1802}
+      },
+      [2061] = {
+        [1] = {ShopItemId = 152056, SubTabId = 1802}
       },
       [151317] = {
         [1] = {ShopItemId = 651317, SubTabId = 1803}
@@ -6317,6 +6984,9 @@ return ReadOnly("ShopItem2ShopSubId", {
       [151738] = {
         [1] = {ShopItemId = 651738, SubTabId = 1803}
       },
+      [151739] = {
+        [1] = {ShopItemId = 651739, SubTabId = 1803}
+      },
       [151741] = {
         [1] = {ShopItemId = 651741, SubTabId = 1803}
       },
@@ -6388,6 +7058,9 @@ return ReadOnly("ShopItem2ShopSubId", {
       },
       [151768] = {
         [1] = {ShopItemId = 651768, SubTabId = 1803}
+      },
+      [151769] = {
+        [1] = {ShopItemId = 651769, SubTabId = 1803}
       },
       [151911] = {
         [1] = {ShopItemId = 651911, SubTabId = 1803}
@@ -6523,6 +7196,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -6787,6 +7462,13 @@ return ReadOnly("ShopItem2ShopSubId", {
           SubTabId = 1503
         }
       },
+      [20105] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 159178,
+          SubTabId = 1503
+        }
+      },
       [20201] = {
         [1] = {
           AccessOrder = 2,
@@ -6854,6 +7536,13 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {
           AccessOrder = 2,
           ShopItemId = 159175,
+          SubTabId = 1503
+        }
+      },
+      [20307] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 159179,
           SubTabId = 1503
         }
       },
@@ -7022,6 +7711,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = {
       [10017] = {
         [1] = {ShopItemId = 704004, SubTabId = 7040}
@@ -7359,6 +8050,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140382,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140634,
+          SubTabId = 1402
         }
       },
       [10046] = {
@@ -7366,6 +8062,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140384,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140636,
+          SubTabId = 1402
         }
       },
       [10047] = {
@@ -7373,6 +8074,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140383,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140635,
+          SubTabId = 1402
         }
       },
       [10048] = {
@@ -7380,6 +8086,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140385,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140637,
+          SubTabId = 1402
         }
       },
       [10049] = {
@@ -7387,6 +8098,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140387,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140639,
+          SubTabId = 1402
         }
       },
       [10050] = {
@@ -7394,6 +8110,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140386,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140638,
+          SubTabId = 1402
         }
       },
       [10051] = {
@@ -7504,6 +8225,8 @@ return ReadOnly("ShopItem2ShopSubId", {
     AccessoryDropShop2 = T.RT_1,
     AppearenceShop = T.RT_1,
     AutoChessShop = T.RT_1,
+    DNASeasonActivityShop = T.RT_1,
+    DNASeasonQuestShop = T.RT_1,
     ExploreBadgeShop = T.RT_1,
     FishingShop = T.RT_1,
     GiftShop = T.RT_1,
@@ -7575,6 +8298,11 @@ return ReadOnly("ShopItem2ShopSubId", {
           AccessOrder = 2,
           ShopItemId = 140361,
           SubTabId = 1401
+        },
+        [2] = {
+          AccessOrder = 2,
+          ShopItemId = 140613,
+          SubTabId = 1402
         }
       },
       [3010209] = {
@@ -7710,7 +8438,8 @@ return ReadOnly("ShopItem2ShopSubId", {
         [1] = {ShopItemId = 120140, SubTabId = 1208}
       },
       [3010805] = {
-        [1] = {ShopItemId = 120142, SubTabId = 1208}
+        [1] = {ShopItemId = 120142, SubTabId = 1208},
+        [2] = {ShopItemId = 120192, SubTabId = 1208}
       },
       [3010806] = {
         [1] = {ShopItemId = 160167, SubTabId = 1208}
@@ -7757,6 +8486,13 @@ return ReadOnly("ShopItem2ShopSubId", {
       },
       [3011103] = {
         [1] = {ShopItemId = 120163, SubTabId = 1208}
+      },
+      [3011104] = {
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140584,
+          SubTabId = 1401
+        }
       },
       [3011201] = {
         [1] = {ShopItemId = 120127, SubTabId = 1208}

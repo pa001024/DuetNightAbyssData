@@ -192,6 +192,12 @@
     "icon": "T_Head_Falu"
   },
   {
+    "id": 10034,
+    "name": "Portrait: Katya",
+    "desc": "Unlocks Katya as your avatar icon.",
+    "icon": "T_Head_Kajia"
+  },
+  {
     "id": 20001,
     "name": "Portrait: The Sower - Midsummer",
     "desc": "Unlocks \"Minuet Reverie\" as your avatar icon.",
@@ -286,6 +292,24 @@
     "name": "Portrait: The Love Seeker - Oath",
     "desc": "Used as an avatar.",
     "icon": "T_Head_Shuimu02"
+  },
+  {
+    "id": 20017,
+    "name": "Portrait: Katya – Finery",
+    "desc": "Used as an avatar.",
+    "icon": "T_Head_Kajia01"
+  },
+  {
+    "id": 20018,
+    "name": "UI_PlayerHead_Name_20018",
+    "desc": "Used as an avatar.",
+    "icon": "T_Head_Baiheng02"
+  },
+  {
+    "id": 20019,
+    "name": "UI_PlayerHead_Name_20019",
+    "desc": "Used as an avatar.",
+    "icon": "T_Head_Xier02"
   },
   {
     "id": 30001,
@@ -1432,6 +1456,12 @@
     "name": "Portrait: The Light Chaser – Nightwalk",
     "desc": "Used as an avatar.",
     "icon": "T_Head_SPLise01"
+  },
+  {
+    "id": 30192,
+    "name": "Kitty Stare",
+    "desc": "Used as an avatar.",
+    "icon": "T_Head_Art_0044"
   },
   {
     "id": 40001,

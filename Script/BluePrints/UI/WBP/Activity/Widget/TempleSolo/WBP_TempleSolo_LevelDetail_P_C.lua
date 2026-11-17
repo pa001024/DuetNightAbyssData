@@ -2,6 +2,20 @@ require("UnLua")
 local M = Class({
   "Blueprints.UI.BP_UIState_C"
 })
+local TempleTypeStyles = {
+  {
+    Color = "Red",
+    BGSound = "event:/ui/activity/lingniao_sub_anim_3"
+  },
+  {
+    Color = "Blue",
+    BGSound = "event:/ui/activity/lingniao_sub_anim_1"
+  },
+  {
+    Color = "Yellow",
+    BGSound = "event:/ui/activity/lingniao_sub_anim_2"
+  }
+}
 
 function M:Construct()
   self.TempleEventType = nil
@@ -10,12 +24,9 @@ function M:Construct()
   self.IsHardMode = false
   self.TempleId = nil
   self.CurrentSelectTabContent = nil
-  self.EventId = 108001
   self.TempleTypeId2Items = {}
   self.TempleId2Items = {}
   self:SetFocus()
-  self:InitCommonTab()
-  self:InitListTab()
   self:BindButtonPerformances()
   self:PlayAnimation(self.In)
   self.Reward:InitController()
@@ -30,6 +41,20 @@ function M:Construct()
     ReddotManager.AddNodeEx("TempleSoloEventReward")
   end
   ReddotManager.AddListenerEx("TempleSoloEventReward", self, self.RefreshReddot)
+end
+
+function M:OnLoaded(EventId)
+  self.Super.OnLoaded(self, EventId)
+  local Avatar = GWorld:GetAvatar()
+  self.EventId = EventId or Avatar and Avatar:GetTempleEventId(true)
+  self.ActivityConfigData = self.EventId and DataMgr.EventMain[self.EventId]
+  if not self.ActivityConfigData then
+    DebugPrint("Temple event config missing, EventId:", self.EventId)
+    return
+  end
+  self.Reward.EventId = self.EventId
+  self:InitCommonTab()
+  self:InitListTab()
 end
 
 function M:Destruct()
@@ -64,7 +89,7 @@ function M:InitCommonTab()
   self.Tab:Init({
     DynamicNode = {"Back", "BottomKey"},
     BottomKeyInfo = {},
-    TitleName = GText("Event_Title_108001"),
+    TitleName = GText(self.ActivityConfigData.EventName),
     StyleName = "Text",
     OwnerPanel = self,
     BottomKeyInfo = {
@@ -109,22 +134,29 @@ end
 function M:InitListTab()
   self.List_Tab:ClearListItems()
   self.List_Tab:DisableScroll(true)
-  local TempleEventType = DataMgr.TempleEventType
-  for i, v in pairs(TempleEventType) do
-    local Content = NewObject(UIUtils.GetCommonItemContentClass())
-    Content.TempleTypeId = i
-    Content.EventId = v.EventId
-    Content.TempleTypeName = v.TempleTypeName
-    Content.GUIPath = v.GUIPath
-    Content.Parent = self
-    Content.NormalStar, Content.MaxNormalStar, Content.HardStar, Content.MaxHardStar = self:GetTempleTypeFinished(i)
-    Content.ParentWidget = self
-    Content.Index = self.List_Tab:GetNumItems() + 1
-    self.List_Tab:AddItem(Content)
-    if not self.TextName then
-      self.TextName = v.TempleTypeName
+  local TempleLevelTypes = DataMgr.EventId2TempleLevelType[self.EventId] or {}
+  for TypeIndex, TempleTypeId in ipairs(TempleLevelTypes) do
+    local TempleTypeInfo = DataMgr.TempleEventType[TempleTypeId]
+    local Style = TempleTypeStyles[TypeIndex]
+    if TempleTypeInfo and Style then
+      local Content = NewObject(UIUtils.GetCommonItemContentClass())
+      Content.TempleTypeId = TempleTypeId
+      Content.EventId = self.EventId
+      Content.TempleTypeName = TempleTypeInfo.TempleTypeName
+      Content.GUIPath = TempleTypeInfo.GUIPath
+      Content.Parent = self
+      Content.NormalStar, Content.MaxNormalStar, Content.HardStar, Content.MaxHardStar = self:GetTempleTypeFinished(TempleTypeId)
+      Content.ParentWidget = self
+      Content.Index = TypeIndex
+      Content.TempleTypeColor = Style.Color
+      Content.BGIndex = TypeIndex - 1
+      Content.BGSound = Style.BGSound
+      self.List_Tab:AddItem(Content)
+      if not self.TextName then
+        self.TextName = TempleTypeInfo.TempleTypeName
+      end
+      self.TempleTypeId2Items[TempleTypeId] = Content
     end
-    self.TempleTypeId2Items[i] = Content
   end
   self:AddTimer(0.01, function()
     local TargetTypeId, TargetTempleId = self:GetFirstUnfinishedSubTabIndex()
@@ -153,6 +185,7 @@ function M:InitListSubTab(TargetTempleId)
     local Content = NewObject(UIUtils.GetCommonItemContentClass())
     Content.TempleId = temple.TempleId
     Content.TempleTypeId = temple.Data.TempleTypeId
+    Content.TempleTypeColor = self.CurrentSelectTabContent.TempleTypeColor
     Content.IsHardMode = temple.Data.IsHardMode
     Content.Level = Index
     Content.Parent = self
@@ -323,18 +356,10 @@ function M:OnTabItemClicked(Item, TargetTempleId)
   if self.BG then
     self.BG:PlayAnimation(self.BG.Out)
   end
-  if Item.TempleTypeId == 1080011 then
-    self.WS_BG:SetActiveWidgetIndex(0)
-    AudioManager(self):PlayUISound(self, "event:/ui/activity/lingniao_sub_anim_3", nil, nil)
-    self.BG = self.BG_01
-  elseif Item.TempleTypeId == 1080012 then
-    self.WS_BG:SetActiveWidgetIndex(1)
-    AudioManager(self):PlayUISound(self, "event:/ui/activity/lingniao_sub_anim_1", nil, nil)
-    self.BG = self.BG_02
-  elseif Item.TempleTypeId == 1080013 then
-    self.WS_BG:SetActiveWidgetIndex(2)
-    AudioManager(self):PlayUISound(self, "event:/ui/activity/lingniao_sub_anim_2", nil, nil)
-    self.BG = self.BG_03
+  if Item.BGIndex ~= nil then
+    self.WS_BG:SetActiveWidgetIndex(Item.BGIndex)
+    AudioManager(self):PlayUISound(self, Item.BGSound, nil, nil)
+    self.BG = self["BG_0" .. Item.Index]
   end
   self.TempleEventType = Item.TempleTypeId
   self.TextName = Item.TempleTypeName
@@ -384,11 +409,15 @@ function M:GoToTemple()
   if ActivityMain then
     CurTabIndex = ActivityMain.CurTabId
   end
-  local ExitDungeonInfo = {Type = "Temple", CurTabIndex = CurTabIndex}
+  local ExitDungeonInfo = {
+    Type = "Temple",
+    CurTabIndex = CurTabIndex,
+    EventId = self.EventId
+  }
   GWorld.GameInstance:SetExitDungeonData(ExitDungeonInfo)
   local Avatar = GWorld:GetAvatar()
   if Avatar then
-    Avatar:EnterEventDungeon(nil, self.TempleId, nil, 108001)
+    Avatar:EnterEventDungeon(nil, self.TempleId, nil, self.EventId)
   end
 end
 
@@ -458,11 +487,8 @@ function M:CheckPreDungeonPass(PreDungeon)
   if not Avatar then
     return false
   end
-  local Dungeon = Avatar.Dungeons[PreDungeon]
-  if not Dungeon then
-    return false
-  end
-  local Star = Avatar.Temple[self.EventId].FinishStars[PreDungeon]
+  local Temple = Avatar.Temple and Avatar.Temple[self.EventId]
+  local Star = Temple and Temple.FinishStars[PreDungeon] or 0
   return Star >= CommonConst.TemplePassNeedStar
 end
 
@@ -661,28 +687,32 @@ end
 
 function M:GetAllRewards(Content)
   local Avatar = GWorld:GetAvatar()
-  if Avatar then
-    local function CallBack(ErrCode, Ret)
-      local HaveReWardToGet = false
-      
-      for i = 0, Content.SelfWidget.List_Item:GetNumItems() - 1 do
-        local Item = Content.SelfWidget.List_Item:GetItemAt(i)
-        if Item.ConfigData.CanReceive == true then
-          Item.ConfigData.CanReceive = false
-          Item.ConfigData.RewardsGot = true
-        end
-        if Item.SelfWidget then
-          Item.SelfWidget:RefreshBtn(Item.ConfigData.RewardsGot)
-        end
-      end
-      Content.SelfWidget:RefreshBtnGetAll(Content.SelfWidget)
-      Content.SelfWidget:RefreshReddotInfo()
-      UIUtils.ShowGetItemPageAndOpenBagIfNeeded(nil, nil, nil, Ret, false, nil, nil, false)
-    end
-    
-    local IsHardMode = Content.IsHardMode
-    Avatar:TempleGetAllModeReward(108001, IsHardMode, CallBack)
+  if not Avatar or not Content.EventId then
+    return
   end
+  
+  local function CallBack(ErrCode, Ret)
+    if 0 ~= ErrCode then
+      Content.SelfWidget:RefreshButton(true)
+      return
+    end
+    for i = 0, Content.SelfWidget.List_Item:GetNumItems() - 1 do
+      local Item = Content.SelfWidget.List_Item:GetItemAt(i)
+      if Item.ConfigData.CanReceive == true then
+        Item.ConfigData.CanReceive = false
+        Item.ConfigData.RewardsGot = true
+      end
+      if Item.SelfWidget then
+        Item.SelfWidget:RefreshBtn(Item.ConfigData.RewardsGot)
+      end
+    end
+    Content.SelfWidget:RefreshBtnGetAll(Content.SelfWidget)
+    Content.SelfWidget:RefreshReddotInfo(Content.TabIndex)
+    UIUtils.ShowGetItemPageAndOpenBagIfNeeded(nil, nil, nil, Ret, false, nil, nil, false)
+  end
+  
+  local IsHardMode = Content.IsHardMode == true
+  Avatar:TempleGetAllModeReward(Content.EventId, IsHardMode, CallBack)
 end
 
 function M:RefreshReddot()

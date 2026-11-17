@@ -104,7 +104,12 @@ function BP_ChestInteractiveComponent_C:CheckInteractiveSucc(PlayerEid)
   local ConditionCheck = BP_ChestInteractiveComponent_C.Super.CheckInteractiveSucc(self, PlayerEid)
   local Player = Battle(self):GetEntity(PlayerEid)
   local TagCheck = self:CheckPlayerTag(Player)
-  return ConditionCheck and TagCheck
+  local Owner = self:GetOwner()
+  local ExtraCheck = true
+  if Owner and Owner.CheckExtraInteractiveCondition then
+    ExtraCheck = Owner:CheckExtraInteractiveCondition(Player)
+  end
+  return ConditionCheck and TagCheck and ExtraCheck
 end
 
 function BP_ChestInteractiveComponent_C:CheckPlayerTag(PlayerActor)

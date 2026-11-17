@@ -56,6 +56,7 @@ function View:InitUIInfo(Name, IsInUIMode, EventList, ...)
   self.TabItem03:SetShowText(GText("UI_AsyncCombat_Guild"))
   self.TabItem03:SetIconPath("/Game/UI/Texture/Dynamic/Atlas/Coop/T_Coop_Guild.T_Coop_Guild")
   CoopModel:Init()
+  self.SelectedItems = CoopModel:GetRoomFilterState()
   self.ActivityStartTime, self.ActivityEndTime = CoopModel:GetActivityStartEndTime(self.EventId)
   self:InitTable()
   self.Super.InitUIInfo(self, Name, IsInUIMode, EventList, ...)
@@ -174,7 +175,7 @@ function View:InitTable(TabId)
     end
     self.CurContent = nil
     self.CurFirstTabIdx = TabWidget.Idx
-    self:RefreshSiftMain(false)
+    self:RefreshSiftMain(nil ~= next(self.SelectedItems))
     self:RefreshSubTabs()
   end)
   self.WBP_Com_Tab:SelectTab(TabId or 1)
@@ -729,13 +730,7 @@ function View:OnRoomFilterClicked()
     end,
     ReselectionCallback = function(SiftBox)
       if self.IsSelected then
-        local items = self.SelectedItems
-        if items[1] and next(items[1]) then
-          for key, id in pairs(items[1]) do
-            items[1][key] = CoopModel:GetAsyncCombatRoomRewardIndex(id)
-          end
-        end
-        SiftBox:Reselection(items)
+        SiftBox:Reselection(CoopModel:GetRoomFilterState())
       end
     end
   }
@@ -881,8 +876,8 @@ end
 
 function View:OnSiftBoxConfirmed(ItemUI, SelectedItems, ItemDatas)
   local RoomList = self.RoomList
-  self.SelectedItems = SelectedItems
-  if not SelectedItems or next(SelectedItems) == nil then
+  self.SelectedItems = CoopModel:SetRoomFilterState(SelectedItems)
+  if next(self.SelectedItems) == nil then
     self:RefreshSiftMain(false)
     self:SelectInSecondTab(RoomList)
     return
@@ -1131,7 +1126,7 @@ end
 
 function View:SiftShowList(RoomList, IsAdd)
   if self.IsSelected == true then
-    self:OnSiftBoxConfirmed(nil, self.SelectedItems, nil)
+    self:RefreshShowList(self:SiftShowListByListData(RoomList), IsAdd)
   else
     self:RefreshSiftMain(false)
     self:RefreshShowList(RoomList)

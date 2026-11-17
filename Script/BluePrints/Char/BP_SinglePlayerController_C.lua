@@ -757,6 +757,7 @@ end
 
 function BP_SinglePlayerController_C:NotifyClientToCloseLoading_Lua(bInActivePlayer)
   print(_G.LogTag, "CloseLoading", bInActivePlayer)
+  self.bMapLoadingFinished = true
   local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
   
   local function EnterSuccessFunc()

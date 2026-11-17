@@ -350,5 +350,40 @@
     "desc": "프로필 프레임에 사용된다.",
     "icon": "T_Head_Frame49",
     "access": "이벤트를 통해 획득"
+  },
+  {
+    "id": 10054,
+    "name": "나선의 아공간",
+    "desc": "UI_HeadFrame_Des_10054",
+    "icon": "",
+    "access": "나선의 아공간 랭킹 보상으로 획득"
+  },
+  {
+    "id": 10055,
+    "name": "구미호·꽃 그림자",
+    "desc": "프로필 프레임에 사용된다.",
+    "icon": "T_Head_Frame50",
+    "access": "이벤트를 통해 획득"
+  },
+  {
+    "id": 10056,
+    "name": "구미호·여우불",
+    "desc": "프로필 프레임에 사용된다.",
+    "icon": "T_Head_Frame51",
+    "access": "이벤트를 통해 획득"
+  },
+  {
+    "id": 10057,
+    "name": "카지아·별빛",
+    "desc": "프로필 프레임에 사용된다.",
+    "icon": "T_Head_Frame52",
+    "access": "월간 주문을 통해 획득"
+  },
+  {
+    "id": 10058,
+    "name": "UI_HeadFrame_Name_10058",
+    "desc": "프로필 프레임에 사용된다.",
+    "icon": "T_Head_Frame54",
+    "access": "월간 주문을 통해 획득"
   }
 ]

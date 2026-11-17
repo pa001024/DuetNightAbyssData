@@ -245,11 +245,10 @@ function SystemGuideManager:InitSystemGuideState()
           Item.UIUnlockRule = true
         end
       end
-      if nil ~= Item.Data.OpenInterface then
+      if nil ~= Item.Data.OpenInterface and Item.Finished == false then
         local Interface = UIManager(GWorld.GameInstance):GetUIObj(Item.Data.OpenInterface)
-        if nil ~= Interface and false == Interface:IsHide() then
-          Item.FinishedOpenInterface = true
-        end
+        Item.OpenInterfaceUI = Interface
+        Item.FinishedOpenInterface = self:IsInterfaceReady(Interface)
       end
     end
   end
@@ -456,6 +455,33 @@ function SystemGuideManager:GetItemByConditionCheck(ConditionId)
   return GuideIds
 end
 
+function SystemGuideManager:IsInterfaceReady(Interface)
+  if not IsValid(Interface) or Interface.IsBeginToClose or Interface.IsMarkToRemove or Interface.IsDestroied then
+    return false
+  end
+  if type(Interface.IsReadyForSystemGuide) == "function" then
+    return Interface:IsReadyForSystemGuide()
+  end
+  return Interface:IsHide() == false
+end
+
+function SystemGuideManager:IsOpenInterfaceReady(Item)
+  if not Item then
+    return false
+  end
+  if Item.Data.OpenInterface == nil then
+    return true
+  end
+  if not Item.FinishedOpenInterface then
+    return false
+  end
+  local Interface = UIManager(GWorld.GameInstance):GetUIObj(Item.Data.OpenInterface)
+  if nil ~= Item.OpenInterfaceUI then
+    return Interface == Item.OpenInterfaceUI and self:IsInterfaceReady(Interface)
+  end
+  return nil == Interface and nil == DataMgr.SystemUI[Item.Data.OpenInterface] or self:IsInterfaceReady(Interface)
+end
+
 function SystemGuideManager:TryRunStoryByGuideId(Source, GuideId, IsDelay)
   if GuideId == self.RunningId then
     return
@@ -463,7 +489,7 @@ function SystemGuideManager:TryRunStoryByGuideId(Source, GuideId, IsDelay)
   if not self.Avatar then
     return
   end
-  if self.GuideDic[GuideId].Finished == false and self.GuideDic[GuideId].IsBroken ~= true and self.GuideDic[GuideId].FinishedPreSysGuide and self.GuideDic[GuideId].FinishedQuest and self.GuideDic[GuideId].FinishedQuestChain and self.GuideDic[GuideId].UIUnlockRule and self.GuideDic[GuideId].FinishedOpenInterface and self.GuideDic[GuideId].FinishedEnterDungeon and self.GuideDic[GuideId].FinishedEnterRegion and self.GuideDic[GuideId].FinishedPlayerInControl and self.GuideDic[GuideId].FinishedSpecialCondition and self.GuideDic[GuideId].FinishedOutTalkComp and self.GuideDic[GuideId].FinishedFirstSeenTag and self.GuideDic[GuideId].ConditionCheck and self.GuideDic[GuideId].FinishedSystemUnlockWorking and 0 == self.GuideDic[GuideId].GuideStart then
+  if self.GuideDic[GuideId].Finished == false and self.GuideDic[GuideId].IsBroken ~= true and self.GuideDic[GuideId].FinishedPreSysGuide and self.GuideDic[GuideId].FinishedQuest and self.GuideDic[GuideId].FinishedQuestChain and self.GuideDic[GuideId].UIUnlockRule and self:IsOpenInterfaceReady(self.GuideDic[GuideId]) and self.GuideDic[GuideId].FinishedEnterDungeon and self.GuideDic[GuideId].FinishedEnterRegion and self.GuideDic[GuideId].FinishedPlayerInControl and self.GuideDic[GuideId].FinishedSpecialCondition and self.GuideDic[GuideId].FinishedOutTalkComp and self.GuideDic[GuideId].FinishedFirstSeenTag and self.GuideDic[GuideId].ConditionCheck and self.GuideDic[GuideId].FinishedSystemUnlockWorking and 0 == self.GuideDic[GuideId].GuideStart then
     if self:HasSystemGuideBlockUI() then
       self:DelaySystemGuideByBlockUI(GuideId)
       return
@@ -474,7 +500,16 @@ function SystemGuideManager:TryRunStoryByGuideId(Source, GuideId, IsDelay)
       return
     end
     if true ~= IsDelay then
-      table.insert(self.GuideQueue, GuideId)
+      local IsQueued = false
+      for _, QueuedId in ipairs(self.GuideQueue) do
+        if QueuedId == GuideId then
+          IsQueued = true
+          break
+        end
+      end
+      if not IsQueued then
+        table.insert(self.GuideQueue, GuideId)
+      end
     end
     if false == self.IsGuideStoryRunning then
       self:RunStory(self.GuideDic[GuideId].Data)
@@ -586,13 +621,17 @@ function SystemGuideManager:LoadUIEvent(UIKey)
     self.SystemGuideBlockUIs = self.SystemGuideBlockUIs or {}
     self.SystemGuideBlockUIs[UIKey] = true
   end
-  self:ShowUIEvent(UIKey)
+  local Interface = UIManager(GWorld.GameInstance):GetUIObj(UIKey)
+  if IsValid(Interface) then
+    self:ShowUIEvent(UIKey, Interface)
+  end
 end
 
-function SystemGuideManager:ShowUIEvent(UIKey)
+function SystemGuideManager:ShowUIEvent(UIKey, ExpectedInterface)
   if self.Invalid then
     return
   end
+  ExpectedInterface = ExpectedInterface or UIManager(GWorld.GameInstance):GetUIObj(UIKey)
   DebugPrint("SystemGuide ShowUIEvent UIKey:", UIKey)
   local GuideIds = self:GetItemByUIKey(UIKey)
   if "BattleMain" == UIKey then
@@ -603,8 +642,13 @@ function SystemGuideManager:ShowUIEvent(UIKey)
   end
   if #GuideIds > 0 then
     for i = 1, #GuideIds do
-      self.GuideDic[GuideIds[i]].FinishedOpenInterface = true
-      self:TryRunStoryByGuideId("LoadUIEvent:" .. UIKey, GuideIds[i])
+      local Interface = UIManager(GWorld.GameInstance):GetUIObj(UIKey)
+      if (nil == ExpectedInterface or ExpectedInterface == Interface) and (nil == Interface and nil == ExpectedInterface and nil == DataMgr.SystemUI[UIKey] or self:IsInterfaceReady(Interface)) then
+        local Item = self.GuideDic[GuideIds[i]]
+        Item.OpenInterfaceUI = Interface
+        Item.FinishedOpenInterface = true
+        self:TryRunStoryByGuideId("LoadUIEvent:" .. UIKey, GuideIds[i])
+      end
     end
   end
 end
@@ -629,6 +673,7 @@ function SystemGuideManager:HideUIEvent(UIKey)
   if #GuideIds > 0 then
     for i = 1, #GuideIds do
       self.GuideDic[GuideIds[i]].FinishedOpenInterface = false
+      self.GuideDic[GuideIds[i]].OpenInterfaceUI = nil
       if #self.GuideQueue > 0 then
         for j = 1, #self.GuideQueue do
           if self.GuideQueue[j] == GuideIds[i] and self.RunningId ~= GuideIds[i] then
@@ -1011,6 +1056,10 @@ function SystemGuideManager:RunStory(Data)
   local StoryLinePath = Data.GuideStoryline
   local FinishGuideType = Data.GuideEnd
   local GuideId = Data.SysGuideId
+  local Item = self.GuideDic[GuideId]
+  if not self:IsOpenInterfaceReady(Item) or Item.PendingGuideStart then
+    return
+  end
   DebugPrint("RunStory,GuideId:" .. GuideId)
   if 1 == DataMgr.SystemGuide[GuideId].PlayerInControl then
     local CurMode = self:GetCurrentInputMode()
@@ -1042,11 +1091,26 @@ function SystemGuideManager:RunStory(Data)
     DebugPrint("lkkk引导重复触发", GuideId)
     return
   end
+  local PendingStart = {}
+  Item.PendingGuideStart = PendingStart
   local GameFlow = GameFlowUtils:AddFlow(GuideChannel, {
     GWorld.GameInstance,
     function(_, Flow)
+      if Item.PendingGuideStart ~= PendingStart then
+        return
+      end
+      if self.GuideDic[GuideId] ~= Item then
+        self:RemoveFlow(Flow)
+        return
+      end
+      if not self:IsOpenInterfaceReady(Item) then
+        self:RemoveGuideQueueOnly(GuideId, "OpenInterfaceNotReady")
+        self:RemoveFlow(Flow)
+        return
+      end
       local Avatar = GWorld:GetAvatar()
       if not Avatar then
+        self:RemoveFlow(Flow)
         return
       end
       if Avatar.SystemGuides:GetSystemGuide(GuideId):IsFinished() then
@@ -1056,6 +1120,7 @@ function SystemGuideManager:RunStory(Data)
       EventManager:FireEvent(EventID.OnGuideStart, GuideId)
       self.RunningId = GuideId
       self.IsGuideStoryRunning = true
+      Item.PendingGuideStart = nil
       if 0 == FinishGuideType then
         self:FinishSystemGuideEvent(GuideId)
         
@@ -1096,7 +1161,17 @@ function SystemGuideManager:RunStory(Data)
         DebugPrint("SystemGuideManagerRunStory", StoryLinePath, GuideId, FinishGuideType)
       end
     end
+  }, nil, {
+    GWorld.GameInstance,
+    function()
+      if Item.PendingGuideStart == PendingStart then
+        Item.PendingGuideStart = nil
+      end
+    end
   })
+  if (nil == GameFlow or -1 == GameFlow) and Item.PendingGuideStart == PendingStart then
+    Item.PendingGuideStart = nil
+  end
 end
 
 function SystemGuideManager:SetFocusOnGamepad()
@@ -1156,6 +1231,9 @@ function SystemGuideManager:GMEnforceFinishAllSysGuide()
 end
 
 function SystemGuideManager:RemoveFinishedItemById(Id)
+  if self.GuideDic[Id] then
+    self.GuideDic[Id].OpenInterfaceUI = nil
+  end
   for key, value in pairs(self.GuideUnfinishedDic) do
     if value.Data.SysGuideId == Id then
       self.GuideUnfinishedDic[key] = nil
@@ -1178,7 +1256,7 @@ function SystemGuideManager:RunGuideById(GuideId)
     if 0 == GuideStart then
       return
     end
-    if self.GuideDic[GuideId].Finished == false and self.GuideDic[GuideId].IsBroken ~= true and self.GuideDic[GuideId].FinishedPreSysGuide and self.GuideDic[GuideId].FinishedQuest and self.GuideDic[GuideId].FinishedQuestChain and self.GuideDic[GuideId].UIUnlockRule and self.GuideDic[GuideId].FinishedOpenInterface and self.GuideDic[GuideId].FinishedEnterDungeon and self.GuideDic[GuideId].FinishedEnterRegion and self.GuideDic[GuideId].FinishedPlayerInControl and self.GuideDic[GuideId].FinishedSpecialCondition and self.GuideDic[GuideId].FinishedOutTalkComp and self.GuideDic[GuideId].FinishedFirstSeenTag and self.GuideDic[GuideId].ConditionCheck and self.GuideDic[GuideId].FinishedSystemUnlockWorking then
+    if self.GuideDic[GuideId].Finished == false and self.GuideDic[GuideId].IsBroken ~= true and self.GuideDic[GuideId].FinishedPreSysGuide and self.GuideDic[GuideId].FinishedQuest and self.GuideDic[GuideId].FinishedQuestChain and self.GuideDic[GuideId].UIUnlockRule and self:IsOpenInterfaceReady(self.GuideDic[GuideId]) and self.GuideDic[GuideId].FinishedEnterDungeon and self.GuideDic[GuideId].FinishedEnterRegion and self.GuideDic[GuideId].FinishedPlayerInControl and self.GuideDic[GuideId].FinishedSpecialCondition and self.GuideDic[GuideId].FinishedOutTalkComp and self.GuideDic[GuideId].FinishedFirstSeenTag and self.GuideDic[GuideId].ConditionCheck and self.GuideDic[GuideId].FinishedSystemUnlockWorking then
       self:RunStory(self.GuideDic[GuideId].Data)
     elseif self.Platform == "PC" and self.bOpenDebug then
       PrintTable(self.GuideDic[GuideId], 3, "SystemGuide TryRunSourceFail")

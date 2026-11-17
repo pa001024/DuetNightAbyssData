@@ -1200,6 +1200,22 @@ return ReadOnly("WeaponFX", {
       WeaponFXId = 3000901,
       bTickEventWhenPaused = true
     },
+    FallAttack_Costume_09 = {
+      ChangeColorByChar = true,
+      EffectId = 1010132,
+      FXAsset = "/Game/Asset/Effect/Niagara/Costume/12ZD/NS_FallAttack_Kajia.NS_FallAttack_Kajia",
+      FXPriorityType = 90,
+      GroupName = "FallAttack_Costume_09",
+      LocalOffset = T.RT_13,
+      LocalRotation = T.RT_1,
+      NotBlocking = true,
+      PlayByChar = true,
+      Scale = T.RT_2,
+      SoundID = 3309,
+      WeaponBlueprintId = 101,
+      WeaponFXId = 3001001,
+      bTickEventWhenPaused = true
+    },
     HeavyAttack_End_01 = {
       ChangeColorByChar = true,
       EffectId = 1010222,
@@ -2112,6 +2128,22 @@ return ReadOnly("WeaponFX", {
       SoundID = 3308,
       WeaponBlueprintId = 102,
       WeaponFXId = 3000902,
+      bTickEventWhenPaused = true
+    },
+    FallAttack_Costume_09 = {
+      ChangeColorByChar = true,
+      EffectId = 1020132,
+      FXAsset = "/Game/Asset/Effect/Niagara/Costume/12ZD/NS_FallAttack_Kajia.NS_FallAttack_Kajia",
+      FXPriorityType = 90,
+      GroupName = "FallAttack_Costume_09",
+      LocalOffset = T.RT_28,
+      LocalRotation = T.RT_1,
+      NotBlocking = true,
+      PlayByChar = true,
+      Scale = T.RT_2,
+      SoundID = 3309,
+      WeaponBlueprintId = 102,
+      WeaponFXId = 3001002,
       bTickEventWhenPaused = true
     },
     HeavyAttack_1020302_Mod02_HeavyAttack_01 = {
@@ -3314,6 +3346,22 @@ return ReadOnly("WeaponFX", {
       SoundID = 3308,
       WeaponBlueprintId = 103,
       WeaponFXId = 3000903,
+      bTickEventWhenPaused = true
+    },
+    FallAttack_Costume_09 = {
+      ChangeColorByChar = true,
+      EffectId = 1030132,
+      FXAsset = "/Game/Asset/Effect/Niagara/Costume/12ZD/NS_FallAttack_Kajia.NS_FallAttack_Kajia",
+      FXPriorityType = 90,
+      GroupName = "FallAttack_Costume_09",
+      LocalOffset = T.RT_38,
+      LocalRotation = T.RT_1,
+      NotBlocking = true,
+      PlayByChar = true,
+      Scale = T.RT_2,
+      SoundID = 3309,
+      WeaponBlueprintId = 103,
+      WeaponFXId = 3001003,
       bTickEventWhenPaused = true
     },
     HeavyAttack_Cast = {
@@ -4984,6 +5032,22 @@ return ReadOnly("WeaponFX", {
       WeaponFXId = 3000904,
       bTickEventWhenPaused = true
     },
+    FallAttack_Costume_09 = {
+      ChangeColorByChar = true,
+      EffectId = 1040132,
+      FXAsset = "/Game/Asset/Effect/Niagara/Costume/12ZD/NS_FallAttack_Kajia.NS_FallAttack_Kajia",
+      FXPriorityType = 90,
+      GroupName = "FallAttack_Costume_09",
+      LocalOffset = T.RT_13,
+      LocalRotation = T.RT_1,
+      NotBlocking = true,
+      PlayByChar = true,
+      Scale = T.RT_2,
+      SoundID = 3309,
+      WeaponBlueprintId = 104,
+      WeaponFXId = 3001004,
+      bTickEventWhenPaused = true
+    },
     HeavyAttack_1040302_Mod02_HeavyAttack_GroundShouli = {
       Attach = true,
       DetachWhenSkillEnds = true,
@@ -6314,6 +6378,22 @@ return ReadOnly("WeaponFX", {
       WeaponFXId = 3000905,
       bTickEventWhenPaused = true
     },
+    FallAttack_Costume_09 = {
+      ChangeColorByChar = true,
+      EffectId = 1050132,
+      FXAsset = "/Game/Asset/Effect/Niagara/Costume/12ZD/NS_FallAttack_Kajia.NS_FallAttack_Kajia",
+      FXPriorityType = 90,
+      GroupName = "FallAttack_Costume_09",
+      LocalOffset = T.RT_13,
+      LocalRotation = T.RT_1,
+      NotBlocking = true,
+      PlayByChar = true,
+      Scale = T.RT_2,
+      SoundID = 3309,
+      WeaponBlueprintId = 105,
+      WeaponFXId = 3001005,
+      bTickEventWhenPaused = true
+    },
     HeavyAttack_1050202_Mod01_HeavyAttack_TengWan_001 = {
       Attach = true,
       ChangeColorByChar = true,
@@ -7285,6 +7365,22 @@ return ReadOnly("WeaponFX", {
       SoundID = 3308,
       WeaponBlueprintId = 106,
       WeaponFXId = 3000906,
+      bTickEventWhenPaused = true
+    },
+    FallAttack_Costume_09 = {
+      ChangeColorByChar = true,
+      EffectId = 1060132,
+      FXAsset = "/Game/Asset/Effect/Niagara/Costume/12ZD/NS_FallAttack_Kajia.NS_FallAttack_Kajia",
+      FXPriorityType = 90,
+      GroupName = "FallAttack_Costume_09",
+      LocalOffset = T.RT_13,
+      LocalRotation = T.RT_1,
+      NotBlocking = true,
+      PlayByChar = true,
+      Scale = T.RT_2,
+      SoundID = 3309,
+      WeaponBlueprintId = 106,
+      WeaponFXId = 3001006,
       bTickEventWhenPaused = true
     },
     HeavyAttack_Absorb = {

@@ -3,10 +3,19 @@ local RewardBox = require("BluePrints.Client.CustomTypes.SimpleRewardBox")
 local TimeUtils = require("Utils.TimeUtils")
 local MiscUtils = require("Utils.MiscUtils")
 local ActivityController = require("BluePrints.UI.WBP.Activity.ActivityController")
+local SeasonLevelData = require("BluePrints.UI.WBP.DNASeasonTopLevel.Model.DNASeasonTopLevelData")
+local DNASeasonUtils = require("Utils.DNASeasonUtils")
+local SeasonEquipPreview = require("BluePrints.UI.WBP.DNASeasonEquip.DNASeasonEquipPreview")
 local M = Class("BluePrints.UI.BP_UIState_C")
 M._components = {
-  "BluePrints.UI.Settlement.DungeonSettlementComponent"
+  "BluePrints.UI.Settlement.DungeonSettlementComponent",
+  "BluePrints.UI.Settlement.WBP_DungeonSettlement_SeasonComp_C"
 }
+
+function M:Initialize(Initializer)
+  M.Super.Initialize(self, Initializer)
+  self.SeasonSettlementRes = nil
+end
 
 function M:Construct()
   self.GamePadPressingKeys = {}
@@ -25,6 +34,7 @@ function M:InitUIInfo(Name, IsInUIMode, EventList, ...)
   local LogicServerInfo, _DungeonId, _CombatData = ...
   self.IsWin, self.BattleInfo, self.Rewards, self.SpRewards, self.PlayerTime, self.GameTime = table.unpack(LogicServerInfo, 1, LogicServerInfo.n)
   self.DungeonId = _DungeonId
+  self.SeasonSettlementRes = LogicServerInfo[7]
   self.CombatData = _CombatData
   if AIDeBugLog.IsEnabled() or self.CombatData and self.CombatData.AIDeBugFightAttrEnabled then
     local Frame = UE4.UKismetSystemLibrary.GetFrameCount()
@@ -34,6 +44,7 @@ function M:InitUIInfo(Name, IsInUIMode, EventList, ...)
   self.IntervalTime = 0.06666666666666667
   self.FirstDelayTime = 0.3333333333333333 - self.IntervalTime
   self:CheckIsHardBossMode()
+  self:CheckIsNestBossMode()
   self:CheckIsTempleMode()
   self:CheckIsPartyMode()
   self:CheckIsWalnutMode()
@@ -87,6 +98,7 @@ function M:OnLoaded(...)
 end
 
 function M:Destruct()
+  self.SeasonSettlementRes = nil
   AudioManager(self):ResumeAllBGM()
   M.Super.Destruct(self)
 end
@@ -117,18 +129,24 @@ function M:InitRewardPanel()
   self:RewardsAddToArray(self.RewardsArray, self.Rewards, false)
   self:SortRewardsArray(self.SpRewardsArray)
   self:SortRewardsArray(self.RewardsArray)
-  if self.IsHardBoss then
-    if #self.RewardsArray > 0 then
+  self.SpSeasonRewardsArray = {}
+  self.RewardsSeasonArray = {}
+  SeasonEquipPreview.Clear()
+  SeasonEquipPreview.AppendFromRewardBox(self.SpSeasonRewardsArray, self.SpRewards, {bExtra = true})
+  SeasonEquipPreview.AppendFromRewardBox(self.RewardsSeasonArray, self.Rewards, {bExtra = false})
+  DebugPrint("DungeonSettlement: 赛季装备条目", #self.SpSeasonRewardsArray, #self.RewardsSeasonArray)
+  if self.IsHardBoss or self.IsNestBoss then
+    if #self.RewardsArray > 0 or #self.RewardsSeasonArray > 0 then
       self.Panel_Reward:SetVisibility(ESlateVisibility.Collapsed)
       self.Text_PropTitle:SetVisibility(ESlateVisibility.Collapsed)
-    elseif #self.SpRewardsArray > 0 then
+    elseif #self.SpRewardsArray > 0 or #self.SpSeasonRewardsArray > 0 then
       self.Panel_Prop:SetVisibility(ESlateVisibility.Collapsed)
       self.Panel_Reward:SetVisibility(ESlateVisibility.Visible)
       self.Text_RewardTitle:SetVisibility(ESlateVisibility.Collapsed)
     else
       self.Switcher:SetActiveWidgetIndex(1)
     end
-  elseif #self.SpRewardsArray > 0 or #self.RewardsArray > 0 then
+  elseif self:HasAnyReward() then
     self.Panel_Reward:SetVisibility(ESlateVisibility.Visible)
     self.Text_RewardTitle:SetText(GText("UI_DUNGEON_ObtainType"))
     self.Panel_PropTitle:SetVisibility(ESlateVisibility.Visible)
@@ -233,7 +251,7 @@ function M:InitHeadline()
     if self.IsTemple or self.IsParty then
       HeadLineText_Win = GText("UI_TEMPLE_COMPLETE")
     end
-    if self.IsHardBoss then
+    if self.IsHardBoss or self.IsNestBoss then
       HeadLineText_Win = GText("UI_HARDBOSS_COMPLETE")
     end
     self.Text_HeadLine_Victory:SetText(HeadLineText_Win)
@@ -298,7 +316,9 @@ function M:InitDungeonName()
     error("Avatar is nil")
   end
   self.Describe = ""
-  if self.IsHardBoss then
+  if self.IsNestBoss then
+    self.Describe = self:GetNestBossName()
+  elseif self.IsHardBoss then
     if GameState(self):IsInRegion() then
       self.Describe = GText(DataMgr.HardBossMain[self.BattleInfo.HardBossId].HardBossName)
       self.Describe = self.Describe .. " " .. GText("UI_LEVEL_NAME")
@@ -397,6 +417,7 @@ function M:InitMainButtons()
   if self.Bar_Click then
     self.Bar_Click:SetVisibility(ESlateVisibility.Collapsed)
   end
+  self:RefreshSeasonTempBagHint()
 end
 
 function M:OnWalnutDungeonUpdate()
@@ -427,7 +448,7 @@ function M:InitActionPointInfo()
   else
     self.DungeonCost = RawDungeonCost
   end
-  if self.IsHardBoss or self.IsWeeklyDungeon then
+  if self.IsHardBoss or self.IsNestBoss or self.IsWeeklyDungeon then
     self.Cost:SetVisibility(ESlateVisibility.Collapsed)
     return
   end
@@ -453,6 +474,10 @@ function M:InitHardBossOrWeekyDungeonInfo()
     return
   end
   local RemainTimes, TotalTimes
+  if self.IsNestBoss then
+    self:ShowHardBossTimes(false)
+    return
+  end
   if self.IsHardBoss then
     if self.IsHardBossEvent then
       local DungeonCfg = DataMgr.HardBossEventDungeon[self.DungeonId]
@@ -811,6 +836,16 @@ function M:DefaultExit()
   EventManager:RemoveEvent(EventID.OnExitDungeon, self)
   self:BlockAllUIInput(false)
   self:OnCloseSettlementUI()
+  if self.IsNestBoss then
+    GWorld.GameInstance:SetExitDungeonData({Type = "NestBoss"})
+  end
+  if self:IsDNASeasonDepute() then
+    local ExitDungeonInfo = GWorld.GameInstance:GetExitDungeonData() or {}
+    ExitDungeonInfo.Type = "DNASeasonDepute"
+    ExitDungeonInfo.DungeonId = self.DungeonId
+    GWorld.GameInstance:SetExitDungeonData(ExitDungeonInfo)
+    return
+  end
   local _DeputeType = self:GetDeputeType()
   if _DeputeType then
     local ExitDungeonInfo = GWorld.GameInstance:GetExitDungeonData() or {}
@@ -838,6 +873,11 @@ function M:OnCloseSettlementUI()
   self:SetCharDirLight(false)
   ChatController:GetModel():ClearReddotCount(CommonConst.ChatChannel.SettlementOnline)
   self:Close()
+end
+
+function M:IsDNASeasonDepute()
+  local Commissions = DataMgr.DNASeasonCommissions
+  return self.DungeonId ~= nil and nil ~= Commissions and Commissions[self.DungeonId] ~= nil
 end
 
 function M:GetDeputeType()
@@ -885,9 +925,19 @@ function M:CalcRoleInfo(Avatar)
         Level = OldBattleInfo.Level
       }
     end
-    RoleItem.Widget:SetItem(OldBattleInfo, RoleName, IncrsExps[RoleName], false, CurBattleInfo, self.IsNoExpDungeon)
-    RoleItem.Widget:SetVisibility(ESlateVisibility.Visible)
-    RoleItem.Widget:PlayInAnimation()
+    local bReady
+    if "Player" == RoleName and DNASeasonUtils.IsDNASeasonDungeon(self.DungeonId) then
+      local Info = SeasonLevelData.ReadDungeonProgress(Avatar, self.DungeonId, self.SeasonSettlementRes, self.Rewards, self.SpRewards)
+      bReady = RoleItem.Widget:SetSeasonItem(Info)
+    else
+      bReady = RoleItem.Widget:SetItem(OldBattleInfo, RoleName, IncrsExps[RoleName], false, CurBattleInfo, self.IsNoExpDungeon)
+    end
+    if false ~= bReady then
+      RoleItem.Widget:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+      RoleItem.Widget:PlayInAnimation()
+    else
+      RoleItem.Widget:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    end
   end
 end
 
@@ -897,16 +947,29 @@ function M:PreInitPropInfo()
   end
   self.TileView_Reward:ClearListItems()
   self.TileView_Prop:ClearListItems()
+  self.TileView_Reward_Season:ClearListItems()
+  self.TileView_Prop_Season:ClearListItems()
 end
 
-function M:InitRewardsInfo(RewardArr, RewardViewWidget)
+function M:InitRewardsInfo(RewardArr, RewardViewWidget, SeasonArr)
   local DropItemNumEachRow, DropRowNum = UIUtils.GetTileViewContentMaxCount(RewardViewWidget, "XY", true)
   local RewardTotalNum = #RewardArr
-  if RewardTotalNum < 1 and 0 == #self.SpRewardsArray and 0 == #self.RewardsArray then
+  local ExtraRows = 0
+  if RewardTotalNum < 1 and not self:HasAnyReward() then
     self.Switcher:SetActiveWidgetIndex(1)
   else
-    if self.IsHardBoss then
+    if RewardTotalNum < 1 and #(SeasonArr or {}) > 0 then
+      RewardViewWidget:ClearListItems()
+      RewardViewWidget:SetVisibility(ESlateVisibility.Collapsed)
+      return ExtraRows, DropItemNumEachRow
+    end
+    if self.IsHardBoss or self.IsNestBoss then
       DropRowNum = math.max(self.EmptyLine or 0, DropRowNum)
+    end
+    if RewardTotalNum > 0 and #(SeasonArr or {}) > 0 and DropItemNumEachRow > 0 then
+      local CapacityRows = DropRowNum
+      DropRowNum = math.ceil(RewardTotalNum / DropItemNumEachRow)
+      ExtraRows = math.max(0, CapacityRows - DropRowNum)
     end
     local MaxItemNum = DropRowNum * DropItemNumEachRow
     if RewardTotalNum > MaxItemNum then
@@ -934,6 +997,65 @@ function M:InitRewardsInfo(RewardArr, RewardViewWidget)
     RewardViewWidget:SetVisibility(UIConst.VisibilityOp.HitTestInvisible)
     self:AddTimer(self.IntervalTime, AddProp, true, self.FirstDelayTime, AddPropKey, true)
   end
+  return ExtraRows, DropItemNumEachRow
+end
+
+function M:HasAnyReward()
+  return #(self.SpRewardsArray or {}) > 0 or #(self.RewardsArray or {}) > 0 or #(self.SpSeasonRewardsArray or {}) > 0 or #(self.RewardsSeasonArray or {}) > 0
+end
+
+function M:InitSeasonRewardsInfo(RewardArr, RewardViewWidget, ExtraRows, PerRow)
+  if not RewardViewWidget then
+    return
+  end
+  local Count = #(RewardArr or {})
+  if 0 == Count then
+    RewardViewWidget:ClearListItems()
+    RewardViewWidget:SetVisibility(ESlateVisibility.Collapsed)
+    return
+  end
+  PerRow = tonumber(PerRow) or 0
+  local ItemRows = PerRow > 0 and math.ceil(Count / PerRow) or 1
+  local MaxItemNum = PerRow > 0 and (ItemRows + (ExtraRows or 0)) * PerRow or Count
+  if Count > MaxItemNum then
+    MaxItemNum = Count
+  end
+  RewardViewWidget:DisableScroll(true)
+  RewardViewWidget:SetVisibility(UIConst.VisibilityOp.HitTestInvisible)
+  local AddPropKey = RewardViewWidget:GetName()
+  self.IsAllowPropInAnimation = true
+  local Index = 0
+  
+  local function AddProp()
+    Index = Index + 1
+    if Index <= MaxItemNum then
+      local Entry = Index <= Count and RewardArr[Index] or nil
+      local Content = Entry and self:NewSeasonPropContent(Entry) or self:NewSeasonEmptyContent()
+      if Content then
+        RewardViewWidget:AddItem(Content)
+      end
+    else
+      self:RemoveTimer(AddPropKey, true)
+      RewardViewWidget:SetVisibility(UIConst.VisibilityOp.Visible)
+      self.IsAllowPropInAnimation = false
+    end
+  end
+  
+  self:AddTimer(self.IntervalTime, AddProp, true, self.FirstDelayTime, AddPropKey, true)
+end
+
+function M:NewSeasonEmptyContent()
+  local Content = NewObject(UIUtils.GetCommonItemContentClass())
+  Content.ParentWidget = self
+  Content.IsShowDetails = false
+  return Content
+end
+
+function M:NewSeasonPropContent(Entry)
+  if not Entry then
+    return nil
+  end
+  return SeasonEquipPreview.BuildItemContent(Entry, self, {bHideLock = true})
 end
 
 function M:InitRefundInfo(UnCostItemsInfo)
@@ -969,8 +1091,10 @@ function M:CalcPropInfo()
   self.TileView_Reward:DisableScroll(true)
   self.TileView_Prop:DisableScroll(true)
   self:AddTimer(0.01, function()
-    self:InitRewardsInfo(self.SpRewardsArray, self.TileView_Reward)
-    self:InitRewardsInfo(self.RewardsArray, self.TileView_Prop)
+    local SpExtraRows, SpPerRow = self:InitRewardsInfo(self.SpRewardsArray, self.TileView_Reward, self.SpSeasonRewardsArray)
+    local DropExtraRows, DropPerRow = self:InitRewardsInfo(self.RewardsArray, self.TileView_Prop, self.RewardsSeasonArray)
+    self:InitSeasonRewardsInfo(self.SpSeasonRewardsArray, self.TileView_Reward_Season, SpExtraRows, SpPerRow)
+    self:InitSeasonRewardsInfo(self.RewardsSeasonArray, self.TileView_Prop_Season, DropExtraRows, DropPerRow)
     if not self.IsWin then
       if self.IsHardBoss then
         if GameState(self):IsInRegion() then
@@ -1703,10 +1827,7 @@ function M:GetMaxAutoProgress(DungeonId)
   if not Avatar then
     return 0
   end
-  if not Avatar.Dungeons[DungeonId] then
-    return 0
-  end
-  return Avatar.Dungeons[DungeonId].AutoProgress or 0
+  return Avatar:GetDungeonAutoProgress(DungeonId)
 end
 
 function M:CheckIsNoExpMode()
@@ -1724,7 +1845,7 @@ function M:CheckIsNoExpMode()
   end
   local Avatar = GWorld:GetAvatar()
   if Avatar then
-    if self.IsHardBoss then
+    if self.IsHardBoss or self.IsNestBoss then
       self.IsNoExpDungeon = true
     elseif Avatar:IsInRougeLike() then
       self.IsNoExpDungeon = true
@@ -1763,6 +1884,26 @@ function M:CheckIsHardBossMode()
       self.IsHardBossEvent = true
     end
   end
+end
+
+function M:CheckIsNestBossMode()
+  self.IsNestBoss = false
+  local DungeonInfo = DataMgr.Dungeon[self.DungeonId]
+  if DungeonInfo and DungeonInfo.DungeonType == "NestBoss" then
+    self.IsNestBoss = true
+  end
+end
+
+function M:GetNestBossName()
+  local DungeonId = self.DungeonId
+  if type(DungeonId) ~= "number" then
+    DungeonId = "number" == type(self.BattleInfo) and self.BattleInfo or nil
+  end
+  local Info = DungeonId and DataMgr.NestBossInfo and DataMgr.NestBossInfo[DungeonId]
+  if not Info or not Info.HardBossName then
+    return ""
+  end
+  return GText(Info.HardBossName)
 end
 
 function M:GetHardBossEventCfg(DungeonId)
@@ -2355,35 +2496,49 @@ function M:SetFocusInGamePad()
     end, false, 0.1)
     return
   end
-  if 0 == #self.SpRewardsArray then
-    if 0 ~= #self.RewardsArray then
-      if self.TileView_Prop:GetItemAt(0) and self.TileView_Prop:GetItemAt(0).SelfWidget then
-        self:SetFoucsOnTileView(self.TileView_Prop)
-      else
-        self:SetFocusOnTileViewDelay(self.TileView_Prop)
-      end
+  
+  local function FocusTileView(TileView)
+    if not TileView then
+      return
+    end
+    if TileView:GetItemAt(0) and TileView:GetItemAt(0).SelfWidget then
+      self:SetFoucsOnTileView(TileView)
+    else
+      self:SetFocusOnTileViewDelay(TileView)
+    end
+  end
+  
+  local bHasSp = #self.SpRewardsArray > 0
+  local bHasDrop = #self.RewardsArray > 0
+  local bHasSpSeason = #(self.SpSeasonRewardsArray or {}) > 0
+  local bHasDropSeason = #(self.RewardsSeasonArray or {}) > 0
+  if not bHasSp and not bHasSpSeason then
+    if bHasDrop then
+      FocusTileView(self.TileView_Prop)
+    elseif bHasDropSeason then
+      FocusTileView(self.TileView_Prop_Season)
     else
       self:SetFocus()
       self.GameInputModeSubsystem:UpdateCurrentFocusWidgetPos()
       self.NavigateWidget:SetVisibility(ESlateVisibility.Collapsed)
     end
   else
-    if self.TileView_Reward:GetItemAt(0) and self.TileView_Reward:GetItemAt(0).SelfWidget then
-      self:SetFoucsOnTileView(self.TileView_Reward)
+    if bHasSp then
+      FocusTileView(self.TileView_Reward)
     else
-      self:SetFocusOnTileViewDelay(self.TileView_Reward)
+      FocusTileView(self.TileView_Reward_Season)
     end
-    if 0 == #self.RewardsArray then
+    if not bHasDrop then
       self.TileView_Prop.bIsFocusable = true
     end
   end
   if self.IsCanAddFriend then
-    if 0 ~= #self.SpRewardsArray or 0 ~= #self.RewardsArray then
+    if self:HasAnyReward() then
       self:UpdateBottomTabsInfo(GText("UI_Friend_AddFriend"), GText("UI_Controller_CheckDetails"), true, true)
     else
       self:UpdateBottomTabsInfo(GText("UI_Friend_AddFriend"), nil, true)
     end
-  elseif 0 ~= #self.SpRewardsArray or 0 ~= #self.RewardsArray then
+  elseif self:HasAnyReward() then
     self:UpdateBottomTabsInfo(GText("UI_Controller_CheckDetails"))
   else
     self:UpdateBottomTabsInfo()
@@ -2523,7 +2678,7 @@ function M:UpdateMainUIWithGamePad()
   self.Panel_Controller:SetVisibility(ESlateVisibility.Visible)
   self.Panel_Key:SetVisibility(ESlateVisibility.Collapsed)
   if not self.IsTemple then
-    if #self.SpRewardsArray > 0 or #self.RewardsArray > 0 then
+    if self:HasAnyReward() then
       if self.IsCanAddFriend then
         self:UpdateBottomTabsInfo(GText("UI_Friend_AddFriend"), GText("UI_Controller_CheckDetails"), true, true)
       else
@@ -2655,7 +2810,7 @@ function M:SwitchMainUIPCToGamePad()
     self.Controller_FailTips:SetVisibility(ESlateVisibility.Collapsed)
   end
   if not self.IsTemple then
-    if #self.SpRewardsArray > 0 or #self.RewardsArray > 0 then
+    if self:HasAnyReward() then
       if self.IsCanAddFriend then
         self:UpdateBottomTabsInfo(GText("UI_Friend_AddFriend"), GText("UI_Controller_CheckDetails"), true, true)
       else
@@ -2942,6 +3097,9 @@ end
 
 function M:TryEnterDungeonAgain()
   DebugPrint("gmy@WBP_DungeonSettlement_C M:TryEnterDungeonAgain")
+  if self:CheckSeasonBeforeAgain() then
+    return
+  end
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return
@@ -3112,14 +3270,18 @@ function M:BP_GetDesiredFocusTarget()
     return self.WidgetRewards.List_Reward
   end
   if self.SpRewardsArray then
-    if 0 == #self.SpRewardsArray then
+    if 0 == #self.SpRewardsArray and 0 == #(self.SpSeasonRewardsArray or {}) then
       if 0 ~= #self.RewardsArray then
         return self.TileView_Prop
+      elseif 0 ~= #(self.RewardsSeasonArray or {}) and self.TileView_Prop_Season then
+        return self.TileView_Prop_Season
       else
         return self
       end
-    else
+    elseif 0 ~= #self.SpRewardsArray then
       return self.TileView_Reward
+    elseif self.TileView_Reward_Season then
+      return self.TileView_Reward_Season
     end
   end
 end

@@ -294,6 +294,7 @@ function M:OnTransformSliderValueChanged(AxisName, Value)
   local MaxValue = SliderConfig.Max or 1
   self.CurrentSceneLightEditData[SliderConfig.Field] = MinValue + (MaxValue - MinValue) * (Value or 0)
   self.CurrentSceneLightEditData.HasUserLight = true
+  self:_SyncOwnedSceneLightEditData(self.CurrentSceneLightEditData)
   if self.EditRootController and self.EditRootController.UpdateSceneLightData then
     self.EditRootController:UpdateSceneLightData(self.CurrentSceneLightEditData)
   end
@@ -457,6 +458,10 @@ function M:RefreshSceneLightFromDraft(SceneId, bRefreshUI)
   if not SceneId or not self.SceneLightEditDataMap then
     return
   end
+  local OwnedSceneIdList = self:_CollectOwnedSceneIdList()
+  for _, OwnedSceneId in ipairs(OwnedSceneIdList) do
+    self.SceneLightEditDataMap[OwnedSceneId] = nil
+  end
   self.SceneLightEditDataMap[SceneId] = nil
   if false ~= bRefreshUI then
     self:_RefreshSceneDetail(self:_FindSceneViewData(SceneId))
@@ -476,13 +481,94 @@ function M:_GetSceneLightSliderWidget(AxisName)
   return self.SceneLightSliderWidgetMap[AxisName]
 end
 
+function M:_CollectOwnedSceneIdList()
+  local SceneIdList = {}
+  local SeenSceneId = {}
+  local OwnedSceneIdList = PersonInfoModel:GetOwnedCustomDisplaySceneIdList() or {}
+  for _, SceneId in ipairs(OwnedSceneIdList) do
+    if type(SceneId) == "number" and not SeenSceneId[SceneId] then
+      SeenSceneId[SceneId] = true
+      SceneIdList[#SceneIdList + 1] = SceneId
+    end
+  end
+  if "number" == type(self.CurrentSceneId) and not SeenSceneId[self.CurrentSceneId] then
+    SceneIdList[#SceneIdList + 1] = self.CurrentSceneId
+  end
+  return SceneIdList
+end
+
+function M:_IsLightEditDataAtDefault(SceneId, LightEditData)
+  if not LightEditData then
+    return true
+  end
+  local InitialLightData = DisplayConfig:GetSceneLightInitialParams(SceneId)
+  local DefaultRef = InitialLightData or DEFAULT_SCENE_LIGHT_EDIT_DATA
+  return (LightEditData.Roll or 0) == (DefaultRef.Roll or 0) and (LightEditData.Pitch or 0) == (DefaultRef.Pitch or 0) and (LightEditData.Yaw or 0) == (DefaultRef.Yaw or 0) and (LightEditData.LightIntensity or 0) == (DefaultRef.LightIntensity or 0)
+end
+
+function M:_SyncOwnedSceneLightEditData(SourceLightEditData)
+  if type(SourceLightEditData) ~= "table" or not self.SceneLightEditDataMap then
+    return
+  end
+  local OwnedSceneIdList = self:_CollectOwnedSceneIdList()
+  for _, SceneId in ipairs(OwnedSceneIdList) do
+    local LightEditData = self.SceneLightEditDataMap[SceneId]
+    if not LightEditData then
+      LightEditData = {}
+      self.SceneLightEditDataMap[SceneId] = LightEditData
+    end
+    if LightEditData ~= SourceLightEditData then
+      LightEditData.Roll = SourceLightEditData.Roll or 0
+      LightEditData.Pitch = SourceLightEditData.Pitch or 0
+      LightEditData.Yaw = SourceLightEditData.Yaw or 0
+      LightEditData.LightIntensity = SourceLightEditData.LightIntensity or 0
+      LightEditData.HasUserLight = SourceLightEditData.HasUserLight == true
+    end
+  end
+end
+
+function M:_ResetOwnedSceneLightEditData()
+  if not self.SceneLightEditDataMap then
+    return
+  end
+  local OwnedSceneIdList = self:_CollectOwnedSceneIdList()
+  for _, SceneId in ipairs(OwnedSceneIdList) do
+    local InitialLightData = DisplayConfig:GetSceneLightInitialParams(SceneId)
+    local DefaultRef = InitialLightData or DEFAULT_SCENE_LIGHT_EDIT_DATA
+    local LightEditData = self.SceneLightEditDataMap[SceneId]
+    if not LightEditData then
+      LightEditData = {}
+      self.SceneLightEditDataMap[SceneId] = LightEditData
+    end
+    LightEditData.Roll = DefaultRef.Roll or 0
+    LightEditData.Pitch = DefaultRef.Pitch or 0
+    LightEditData.Yaw = DefaultRef.Yaw or 0
+    LightEditData.LightIntensity = DefaultRef.LightIntensity or 0
+    LightEditData.HasUserLight = false
+  end
+  if self.CurrentSceneId and self.SceneLightEditDataMap[self.CurrentSceneId] then
+    self.CurrentSceneLightEditData = self.SceneLightEditDataMap[self.CurrentSceneId]
+  end
+end
+
 function M:_IsSceneLightAtDefault()
   if not self.CurrentSceneLightEditData then
     return true
   end
-  local InitialLightData = DisplayConfig:GetSceneLightInitialParams(self.CurrentSceneId)
-  local DefaultRef = InitialLightData or DEFAULT_SCENE_LIGHT_EDIT_DATA
-  return (self.CurrentSceneLightEditData.Roll or 0) == (DefaultRef.Roll or 0) and (self.CurrentSceneLightEditData.Pitch or 0) == (DefaultRef.Pitch or 0) and (self.CurrentSceneLightEditData.Yaw or 0) == (DefaultRef.Yaw or 0) and (self.CurrentSceneLightEditData.LightIntensity or 0) == (DefaultRef.LightIntensity or 0)
+  if not self:_IsLightEditDataAtDefault(self.CurrentSceneId, self.CurrentSceneLightEditData) then
+    return false
+  end
+  if not self.SceneLightEditDataMap then
+    return true
+  end
+  local OwnedSceneIdList = self:_CollectOwnedSceneIdList()
+  for _, SceneId in ipairs(OwnedSceneIdList) do
+    local LightEditData = self.SceneLightEditDataMap[SceneId]
+    if LightEditData and not self:_IsLightEditDataAtDefault(SceneId, LightEditData) then
+      return false
+    end
+  end
+  return true
 end
 
 function M:ResetSceneLightToDefault()
@@ -492,13 +578,7 @@ function M:ResetSceneLightToDefault()
   if self:_IsSceneLightAtDefault() then
     return false
   end
-  local InitialLightData = DisplayConfig:GetSceneLightInitialParams(self.CurrentSceneId)
-  local DefaultRef = InitialLightData or DEFAULT_SCENE_LIGHT_EDIT_DATA
-  self.CurrentSceneLightEditData.Roll = DefaultRef.Roll or 0
-  self.CurrentSceneLightEditData.Pitch = DefaultRef.Pitch or 0
-  self.CurrentSceneLightEditData.Yaw = DefaultRef.Yaw or 0
-  self.CurrentSceneLightEditData.LightIntensity = DefaultRef.LightIntensity or 0
-  self.CurrentSceneLightEditData.HasUserLight = false
+  self:_ResetOwnedSceneLightEditData()
   if self.EditRootController and self.EditRootController.UpdateSceneLightData then
     self.EditRootController:UpdateSceneLightData(self.CurrentSceneLightEditData)
   end

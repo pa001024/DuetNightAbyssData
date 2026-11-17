@@ -2083,6 +2083,14 @@ return ReadOnly("WeaponTemplate", {
     WeaponId = 20103,
     WeaponLevel = 70
   },
+  [7020105] = {
+    ModId = T.RT_38,
+    ModLevel = T.RT_37,
+    RuleId = 7020105,
+    WeaponCostumeId = 3011104,
+    WeaponId = 20105,
+    WeaponLevel = 70
+  },
   [7020201] = {
     ModId = T.RT_38,
     ModLevel = T.RT_37,
@@ -3465,6 +3473,31 @@ return ReadOnly("WeaponTemplate", {
     WeaponId = 10502,
     WeaponLevel = 60
   },
+  [10505001] = {
+    ModId = {
+      [1] = 42002,
+      [2] = 42003,
+      [3] = 52001,
+      [4] = 52004,
+      [5] = 52005,
+      [6] = 52007,
+      [7] = 52008,
+      [8] = 105001
+    },
+    ModLevel = {
+      [1] = 5,
+      [2] = 5,
+      [3] = 10,
+      [4] = 10,
+      [5] = 10,
+      [6] = 10,
+      [7] = 10,
+      [8] = 5
+    },
+    RuleId = 10505001,
+    WeaponId = 10505,
+    WeaponLevel = 70
+  },
   [11010101] = {
     ModId = T.RT_1,
     ModLevel = T.RT_14,
@@ -4163,6 +4196,31 @@ return ReadOnly("WeaponTemplate", {
     ModLevel = T.RT_12,
     RuleId = 20102001,
     WeaponId = 20102,
+    WeaponLevel = 70
+  },
+  [20105001] = {
+    ModId = {
+      [1] = 53013,
+      [2] = 43003,
+      [3] = 53001,
+      [4] = 53004,
+      [5] = 53005,
+      [6] = 53007,
+      [7] = 53008,
+      [8] = 53009
+    },
+    ModLevel = {
+      [1] = 10,
+      [2] = 5,
+      [3] = 10,
+      [4] = 10,
+      [5] = 10,
+      [6] = 10,
+      [7] = 10,
+      [8] = 10
+    },
+    RuleId = 20105001,
+    WeaponId = 20105,
     WeaponLevel = 70
   },
   [20201001] = {

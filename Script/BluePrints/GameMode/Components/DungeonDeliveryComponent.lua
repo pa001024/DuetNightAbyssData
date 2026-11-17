@@ -28,12 +28,13 @@ function DungeonDeliveryComponent:GetSuffixByLevelName(DeliveryPointLevelName)
   return self.DeliveryPointLevelToSuffix[DeliveryPointLevelName]
 end
 
-function DungeonDeliveryComponent:ActiveDungeonDeliveryPoint(DeliveryPointId, PrivateEnable, DeliveryPointLevelName, NewDeliverDis)
+function DungeonDeliveryComponent:ActiveDungeonDeliveryPoint(DeliveryPointId, PrivateEnable, DeliveryPointLevelName, NewDeliverDis, bPlayTeleportAction)
   if not IsDedicatedServer(self) and self.EMGameState.GameModeType == "Synthesis" then
     return
   end
   local RealDeliveryPointId = self:GetRealDeliveryPointId(PrivateEnable, DeliveryPointId, DeliveryPointLevelName)
   self.ActivatedDeliveryPointId = RealDeliveryPointId
+  self.bDeliveryPlayTeleportAction = true == bPlayTeleportAction
   if -1 == NewDeliverDis then
     self.DeliverDis = DataMgr.GlobalConstant.TeleportMinDistance.ConstantValue
   else
@@ -47,6 +48,7 @@ end
 function DungeonDeliveryComponent:DeactiveDungeonDeliveryPoint()
   self.ActivatedDeliveryPointId = -1
   self.DeliverDis = 0
+  self.bDeliveryPlayTeleportAction = false
   local AllPlayers = self:GetAllPlayer()
   for _, Player in pairs(AllPlayers) do
     local PlayerState = Player.PlayerState
@@ -82,22 +84,52 @@ function DungeonDeliveryComponent:OnReceivePlayerDeliveryStart(PlayerEid)
     self.EMGameState:ShowDungeonError("尝试传送玩家失败！没有LevelLoader!", Const.DungeonErrorType.DungeonDelivery, Const.DungeonErrorTitle.FindObject)
     return
   end
+  if self.PendingTakeoffDeliveries and self.PendingTakeoffDeliveries[PlayerEid] then
+    DebugPrint("DungeonDeliveryComponent: 等待起飞动作回执中，忽略重复请求", PlayerEid)
+    return
+  end
   local TargetLocation, TargetRotation = DeliverPoint:GetDeliveryInfo(Player.Eid)
   if not TargetLocation then
     self.EMGameState:ShowDungeonError("尝试传送玩家失败！该点位有效位置已用完，请检查逻辑！Id:" .. self.ActivatedDeliveryPointId, Const.DungeonErrorType.DungeonDelivery, Const.DungeonErrorTitle.Process)
     return
   end
   self:SetPlayerInvincible(Player, true)
-  local IsSucc = LevelLoader:TeleportInDedicatedServer(Player, TargetLocation, TargetRotation, "DungeonDelivery")
+  local bCanEnterInteractive = true
+  if Player.CheckCanEnterTagType then
+    bCanEnterInteractive = Player:CheckCanEnterTagType("Interactive")
+  end
+  if self.bDeliveryPlayTeleportAction and bCanEnterInteractive then
+    self:StartDeliveryTakeoffPending(Player, TargetLocation, TargetRotation, "DungeonDelivery")
+  else
+    self:DoPlayerDeliveryTeleport(Player, TargetLocation, TargetRotation, "DungeonDelivery")
+  end
+end
+
+function DungeonDeliveryComponent:DoPlayerDeliveryTeleport(Player, TargetLocation, TargetRotation, TeleportTag)
+  if not IsValid(Player) then
+    return
+  end
+  local LevelLoader = self:GetLevelLoader()
+  if not LevelLoader then
+    self.EMGameState:ShowDungeonError("尝试传送玩家失败！没有LevelLoader!", Const.DungeonErrorType.DungeonDelivery, Const.DungeonErrorTitle.FindObject)
+    return
+  end
+  local IsSucc = LevelLoader:TeleportInDedicatedServer(Player, TargetLocation, TargetRotation, TeleportTag)
   GWorld:DSBLog("Info", "DungeonDeliveryComponent: Teleport player " .. Player.Eid .. ", IsSucc: " .. tostring(IsSucc), "GameMode")
   if not IsSucc then
-    self:OnDungeonPlayerDeliveryEnd(Player, "DungeonDelivery")
+    self:OnDungeonPlayerDeliveryEnd(Player, TeleportTag)
   end
 end
 
 function DungeonDeliveryComponent:OnDungeonPlayerDeliveryEnd(Player, TeleportTag)
   if not IsValid(Player) then
     return
+  end
+  self:ClearDeliveryTakeoffPending(Player.Eid)
+  if self.TakeoffBroadcastPlayers and self.TakeoffBroadcastPlayers[Player.Eid] then
+    self.TakeoffBroadcastPlayers[Player.Eid] = nil
+    DebugPrint("DungeonDeliveryComponent: MulticastPlayDeliveryLanding", Player.Eid, TeleportTag)
+    Player:MulticastPlayDeliveryLanding(TeleportTag)
   end
   local FunName = "OnDungeonPlayerDeliveryEnd_" .. TeleportTag
   if not self[FunName] then
@@ -115,8 +147,9 @@ function DungeonDeliveryComponent:OnDungeonPlayerDeliveryEnd_DungeonDelivery(Pla
   end
 end
 
-function DungeonDeliveryComponent:ActiveExitDelivery(StaticCreatorId, PrivateEnable)
+function DungeonDeliveryComponent:ActiveExitDelivery(StaticCreatorId, PrivateEnable, bPlayTeleportAction)
   self.EMGameState:SetIsExitDeliveryActive(true)
+  self.bExitPlayTeleportAction = true == bPlayTeleportAction
   self.LevelGameMode.ExitStaticCreatorId = StaticCreatorId
   self.LevelGameMode.ExitPrivateEnable = PrivateEnable
   self.LevelGameMode:ChangeBindAfterNotExecuteSkillDelegates(true)
@@ -153,13 +186,74 @@ function DungeonDeliveryComponent:OnReceiveExitDeliveryStart(PlayerEid)
   end
   local TargetLocation = ExitCreator:K2_GetActorLocation()
   local TargetRotation = ExitCreator:K2_GetActorRotation()
-  LevelLoader:TeleportInDedicatedServer(Player, TargetLocation, TargetRotation, "ExitDelivery")
+  if self.PendingTakeoffDeliveries and self.PendingTakeoffDeliveries[PlayerEid] then
+    DebugPrint("DungeonDeliveryComponent: 等待起飞动作回执中，忽略重复撤离请求", PlayerEid)
+    return
+  end
+  if self.bExitPlayTeleportAction then
+    self:StartDeliveryTakeoffPending(Player, TargetLocation, TargetRotation, "ExitDelivery")
+  else
+    LevelLoader:TeleportInDedicatedServer(Player, TargetLocation, TargetRotation, "ExitDelivery")
+  end
   DebugPrint("DungeonDeliveryComponent: ExitDeliveryStart", Player.Eid, TargetLocation)
   GWorld:DSBLog("Info", "DungeonDeliveryComponent: ExitDeliveryStart " .. Player.Eid, "GameMode")
 end
 
 function DungeonDeliveryComponent:OnDungeonPlayerDeliveryEnd_ExitDelivery(Player)
   DebugPrint("DungeonDeliveryComponent: OnDungeonPlayerDeliveryEnd_ExitDelivery", Player.Eid)
+end
+
+function DungeonDeliveryComponent:GetDeliveryTakeoffTimerHandle(PlayerEid)
+  return "DeliveryTakeoffReadyTimeout_" .. tostring(PlayerEid)
+end
+
+function DungeonDeliveryComponent:StartDeliveryTakeoffPending(Player, TargetLocation, TargetRotation, TeleportTag)
+  if not self.PendingTakeoffDeliveries then
+    self.PendingTakeoffDeliveries = {}
+  end
+  self.PendingTakeoffDeliveries[Player.Eid] = {
+    Player = Player,
+    TargetLocation = TargetLocation,
+    TargetRotation = TargetRotation,
+    TeleportTag = TeleportTag
+  }
+  Player.RPCComponent:ClientPlayDeliveryTakeoff(TeleportTag)
+  if not self.TakeoffBroadcastPlayers then
+    self.TakeoffBroadcastPlayers = {}
+  end
+  self.TakeoffBroadcastPlayers[Player.Eid] = TeleportTag
+  Player:MulticastPlayDeliveryTakeoff(TeleportTag)
+  self:AddTimer(Const.DeliveryTakeoffReadyTimeout, function()
+    self:OnDeliveryTakeoffReadyTimeout(Player.Eid)
+  end, false, 0, self:GetDeliveryTakeoffTimerHandle(Player.Eid))
+  GWorld:DSBLog("Info", "DungeonDeliveryComponent: StartDeliveryTakeoffPending " .. Player.Eid .. ", Tag: " .. TeleportTag, "GameMode")
+end
+
+function DungeonDeliveryComponent:OnReceiveDeliveryTakeoffReady(PlayerEid, TeleportTag)
+  local Pending = self.PendingTakeoffDeliveries and self.PendingTakeoffDeliveries[PlayerEid]
+  if not Pending or Pending.TeleportTag ~= TeleportTag then
+    return
+  end
+  self:ClearDeliveryTakeoffPending(PlayerEid)
+  self:DoPlayerDeliveryTeleport(Pending.Player, Pending.TargetLocation, Pending.TargetRotation, Pending.TeleportTag)
+end
+
+function DungeonDeliveryComponent:OnDeliveryTakeoffReadyTimeout(PlayerEid)
+  local Pending = self.PendingTakeoffDeliveries and self.PendingTakeoffDeliveries[PlayerEid]
+  if not Pending then
+    return
+  end
+  GWorld:DSBLog("Info", "DungeonDeliveryComponent: 起飞动作回执超时，强制传送 " .. PlayerEid, "GameMode")
+  self:ClearDeliveryTakeoffPending(PlayerEid)
+  self:DoPlayerDeliveryTeleport(Pending.Player, Pending.TargetLocation, Pending.TargetRotation, Pending.TeleportTag)
+end
+
+function DungeonDeliveryComponent:ClearDeliveryTakeoffPending(PlayerEid)
+  if not self.PendingTakeoffDeliveries or not self.PendingTakeoffDeliveries[PlayerEid] then
+    return
+  end
+  self.PendingTakeoffDeliveries[PlayerEid] = nil
+  self:RemoveTimer(self:GetDeliveryTakeoffTimerHandle(PlayerEid))
 end
 
 function DungeonDeliveryComponent:OnReceiveAfterNotExecuteSkill(Player, Skill)

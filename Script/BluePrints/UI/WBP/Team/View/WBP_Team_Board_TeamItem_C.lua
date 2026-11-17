@@ -175,6 +175,9 @@ function M:_SetupEmptyBoardHead(HeadUI)
   if not HeadUI or not HeadUI.Head_Team then
     return
   end
+  if HeadUI.ResetTeamHallHeadMenuRequest then
+    HeadUI:ResetTeamHallHeadMenuRequest()
+  end
   HeadUI.bBoardEmptyHead = true
   HeadUI:SetVisibility(UIConst.VisibilityOp.HitTestInvisible)
   self:_SetBoardHeadInteractable(HeadUI, false)

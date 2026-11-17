@@ -1,49 +1,51 @@
 local T = {}
-T.RT_1 = {"FuluoDoll"}
-T.RT_2 = {
+T.RT_1 = {"Head"}
+T.RT_2 = {"FuluoDoll"}
+T.RT_3 = {
   0,
   -200,
   60
 }
-T.RT_3 = {
-  -100,
-  -300,
-  -40
-}
 T.RT_4 = {
-  100,
+  -100,
   -300,
   -40
 }
 T.RT_5 = {
+  100,
+  -300,
+  -40
+}
+T.RT_6 = {
   -100,
   -200,
   -40
 }
-T.RT_6 = {
+T.RT_7 = {
   "LevelUpEffectCreature"
 }
-T.RT_7 = {"NvzhuDark"}
-T.RT_8 = {"Tail"}
-T.RT_9 = {"Face"}
-T.RT_10 = {"Waist"}
-T.RT_11 = {"Fish"}
-T.RT_12 = {"Back"}
-T.RT_13 = {DisAppear = 1}
-T.RT_14 = {"Prop"}
-T.RT_15 = {
+T.RT_8 = {"NvzhuDark"}
+T.RT_9 = {"Tail"}
+T.RT_10 = {"Face"}
+T.RT_11 = {"Waist"}
+T.RT_12 = {"Fish"}
+T.RT_13 = {"KajiaCat"}
+T.RT_14 = {
+  "KajiaPaotai"
+}
+T.RT_15 = {"Back"}
+T.RT_16 = {DisAppear = 1}
+T.RT_17 = {"Prop"}
+T.RT_18 = {
   0,
   0,
   -5
 }
-T.RT_16 = {"FX_Dead"}
-T.RT_17 = {
-  "LilikouSkill"
-}
-T.RT_18 = {
+T.RT_19 = {"FX_Dead"}
+T.RT_20 = {
   "FX_Footprint"
 }
-T.RT_19 = {"FX_Body"}
+T.RT_21 = {"FX_Body"}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -93,7 +95,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/NPC001_Nvzhu/Animation/Summon/Montage/Nvzhu_Dark_Summon_Montage.Nvzhu_Dark_Summon_Montage",
     EffectCreatureId = 121,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Nvzhu_Dark_Skill01.BP_EffectCreature_Nvzhu_Dark_Skill01",
-    EffectCreatureTag = T.RT_7,
+    EffectCreatureTag = T.RT_8,
     MeshResourceId = 120102,
     SocketName = "Root"
   },
@@ -482,7 +484,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureId = 4911,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Pet/BP_EffectCreature_BattlePet_New.BP_EffectCreature_BattlePet_New",
     MeshResourceId = 491,
-    ModelOffset = T.RT_15,
+    ModelOffset = T.RT_18,
     SocketName = "Root"
   },
   [4912] = {
@@ -490,7 +492,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureId = 4912,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Pet/BP_EffectCreature_BattlePet_New.BP_EffectCreature_BattlePet_New",
     MeshResourceId = 494,
-    ModelOffset = T.RT_15,
+    ModelOffset = T.RT_18,
     SocketName = "Root"
   },
   [4913] = {
@@ -498,7 +500,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureId = 4913,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Pet/BP_EffectCreature_BattlePet_New.BP_EffectCreature_BattlePet_New",
     MeshResourceId = 496,
-    ModelOffset = T.RT_15,
+    ModelOffset = T.RT_18,
     SocketName = "Root"
   },
   [4921] = {
@@ -595,7 +597,7 @@ return ReadOnly("EffectCreature", {
   [10098] = {
     EffectCreatureId = 10098,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Head_Part48.BP_EffectCreature_Head_Part48",
-    EffectCreatureTag = {"Head"}
+    EffectCreatureTag = T.RT_1
   },
   [10101] = {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/Part/Show/Animation/Montage/Show_Kaorou01_Girl_Montage.Show_Kaorou01_Girl_Montage",
@@ -608,6 +610,11 @@ return ReadOnly("EffectCreature", {
     EffectCreatureId = 10102,
     MeshResourceId = 302,
     SocketName = "Root"
+  },
+  [10170] = {
+    EffectCreatureId = 10170,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Head_Part77.BP_EffectCreature_Head_Part77",
+    EffectCreatureTag = T.RT_1
   },
   [10201] = {
     EffectCreatureId = 10201,
@@ -1437,7 +1444,12 @@ return ReadOnly("EffectCreature", {
   [13045] = {
     EffectCreatureId = 13045,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part40.BP_EffectCreature_Back_Part40",
-    EffectCreatureTag = T.RT_8
+    EffectCreatureTag = T.RT_9
+  },
+  [13060] = {
+    EffectCreatureId = 13060,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part20B.BP_EffectCreature_Back_Part20B",
+    EffectCreatureTag = T.RT_9
   },
   [13101] = {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/MVPShow/Jisu/Animation/Montages/Jisu_MVPShow_Part_01B_Girl_Montage.Jisu_MVPShow_Part_01B_Girl_Montage",
@@ -1494,6 +1506,12 @@ return ReadOnly("EffectCreature", {
   [13302] = {
     EffectCreatureId = 13302,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Custom/BP_EffectCreature_Teleport_05_End.BP_EffectCreature_Teleport_05_End",
+    SocketName = "root"
+  },
+  [13401] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/MVPShow/Tianti/Animation/Tianti_MVPShow.Tianti_MVPShow",
+    EffectCreatureId = 13401,
+    MeshResourceId = 325,
     SocketName = "root"
   },
   [14001] = {
@@ -1637,12 +1655,12 @@ return ReadOnly("EffectCreature", {
   [20082] = {
     EffectCreatureId = 20082,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Face_Part29.BP_EffectCreature_Face_Part29",
-    EffectCreatureTag = T.RT_9
+    EffectCreatureTag = T.RT_10
   },
   [20094] = {
     EffectCreatureId = 20094,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Face_Part30.BP_EffectCreature_Face_Part30",
-    EffectCreatureTag = T.RT_9
+    EffectCreatureTag = T.RT_10
   },
   [20101] = {
     EffectCreatureId = 20101,
@@ -1652,18 +1670,18 @@ return ReadOnly("EffectCreature", {
   [30020] = {
     EffectCreatureId = 30020,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Waist_Part17.BP_EffectCreature_Waist_Part17",
-    EffectCreatureTag = T.RT_10
+    EffectCreatureTag = T.RT_11
   },
   [30066] = {
     EffectCreatureId = 30066,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Waist_Part20.BP_EffectCreature_Waist_Part20",
-    EffectCreatureTag = T.RT_10
+    EffectCreatureTag = T.RT_11
   },
   [30101] = {
     DontResetAnim = true,
     EffectCreatureId = 30101,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Others/BP_EffectCreature_Fish.BP_EffectCreature_Fish",
-    EffectCreatureTag = T.RT_11,
+    EffectCreatureTag = T.RT_12,
     MeshResourceId = 299,
     ReplaceByFish = true,
     SocketName = "hook_arm_r"
@@ -1672,7 +1690,7 @@ return ReadOnly("EffectCreature", {
     DontResetAnim = true,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/Part/Show/Animation/Montage/Fish_Girl_Fishing_Start_Montage.Fish_Girl_Fishing_Start_Montage",
     EffectCreatureId = 30102,
-    EffectCreatureTag = T.RT_11,
+    EffectCreatureTag = T.RT_12,
     MeshResourceId = 299,
     SocketName = "hook_arm_r"
   },
@@ -1680,7 +1698,7 @@ return ReadOnly("EffectCreature", {
     DontResetAnim = true,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/Part/Show/Animation/Montage/Fish_Loli_Fishing_Start_Montage.Fish_Loli_Fishing_Start_Montage",
     EffectCreatureId = 30112,
-    EffectCreatureTag = T.RT_11,
+    EffectCreatureTag = T.RT_12,
     MeshResourceId = 299,
     SocketName = "hook_arm_r"
   },
@@ -1688,7 +1706,7 @@ return ReadOnly("EffectCreature", {
     DontResetAnim = true,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/Part/Show/Animation/Montage/Fish_Woman_Fishing_Start_Montage.Fish_Woman_Fishing_Start_Montage",
     EffectCreatureId = 30122,
-    EffectCreatureTag = T.RT_11,
+    EffectCreatureTag = T.RT_12,
     MeshResourceId = 299,
     SocketName = "hook_arm_r"
   },
@@ -1696,7 +1714,7 @@ return ReadOnly("EffectCreature", {
     DontResetAnim = true,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/Part/Show/Animation/Montage/Fish_Boy_Fishing_Start_Montage.Fish_Boy_Fishing_Start_Montage",
     EffectCreatureId = 30132,
-    EffectCreatureTag = T.RT_11,
+    EffectCreatureTag = T.RT_12,
     MeshResourceId = 299,
     SocketName = "hook_arm_r"
   },
@@ -1708,53 +1726,63 @@ return ReadOnly("EffectCreature", {
   [40014] = {
     EffectCreatureId = 40014,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part11.BP_EffectCreature_Back_Part11",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [40015] = {
     EffectCreatureId = 40015,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part20.BP_EffectCreature_Back_Part20",
-    EffectCreatureTag = T.RT_8
+    EffectCreatureTag = T.RT_9
   },
   [40029] = {
     EffectCreatureId = 40029,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part14.BP_EffectCreature_Back_Part14",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [40044] = {
     EffectCreatureId = 40044,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part16.BP_EffectCreature_Back_Part16",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [40060] = {
     EffectCreatureId = 40060,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part31.BP_EffectCreature_Back_Part31",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [40064] = {
     EffectCreatureId = 40064,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part36.BP_EffectCreature_Back_Part36",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [40080] = {
     EffectCreatureId = 40080,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part41.BP_EffectCreature_Back_Part41",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [40085] = {
     EffectCreatureId = 40085,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part49.BP_EffectCreature_Back_Part49",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [40090] = {
     EffectCreatureId = 40090,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part48.BP_EffectCreature_Back_Part48",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
+  },
+  [40097] = {
+    EffectCreatureId = 40097,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part11B.BP_EffectCreature_Back_Part11B",
+    EffectCreatureTag = T.RT_15
+  },
+  [40101] = {
+    EffectCreatureId = 40101,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_Back_Part52.BP_EffectCreature_Back_Part52",
+    EffectCreatureTag = T.RT_15
   },
   [42001] = {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/Pet/SPet001_Qianji/Animation/Montage/SPet_Qianji_Idle_Montage.SPet_Qianji_Idle_Montage",
     EffectCreatureId = 42001,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Pet/BP_EffectCreature_Prop_42001.BP_EffectCreature_Prop_42001_C",
-    EffectCreatureTag = T.RT_14,
+    EffectCreatureTag = T.RT_17,
     MeshResourceId = 42002,
     SocketName = "Root"
   },
@@ -1762,256 +1790,280 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Common/Pet/SPet001_Qianji/Animation/Montage/SPet_Qianji_Idle_Montage.SPet_Qianji_Idle_Montage",
     EffectCreatureId = 42002,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Pet/BP_EffectCreature_Prop_42002.BP_EffectCreature_Prop_42002",
-    EffectCreatureTag = T.RT_14,
+    EffectCreatureTag = T.RT_17,
     MeshResourceId = 42002,
     SocketName = "Root"
   },
   [49998] = {
     EffectCreatureId = 49998,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_PosePart.BP_EffectCreature_PosePart",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [49999] = {
     EffectCreatureId = 49999,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Part/BP_EffectCreature_PartBase.BP_EffectCreature_PartBase",
-    EffectCreatureTag = T.RT_12
+    EffectCreatureTag = T.RT_15
   },
   [50001] = {
     EffectCreatureId = 50001,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/DeadFx/BP_EffectCreature_Dead_Default.BP_EffectCreature_Dead_Default",
-    EffectCreatureTag = T.RT_16
+    EffectCreatureTag = T.RT_19
   },
   [50002] = {
     EffectCreatureId = 50002,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/DeadFx/BP_EffectCreature_Dead_01.BP_EffectCreature_Dead_01",
-    EffectCreatureTag = T.RT_16,
+    EffectCreatureTag = T.RT_19,
     SoundId = 3502
   },
   [50003] = {
     EffectCreatureId = 50003,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/DeadFx/BP_EffectCreature_Dead_02.BP_EffectCreature_Dead_02",
-    EffectCreatureTag = T.RT_16
+    EffectCreatureTag = T.RT_19
   },
   [50004] = {
     EffectCreatureId = 50004,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/DeadFx/BP_EffectCreature_Dead_03.BP_EffectCreature_Dead_03",
-    EffectCreatureTag = T.RT_16,
+    EffectCreatureTag = T.RT_19,
     SoundId = 3202
   },
   [70001] = {
     EffectCreatureId = 70001,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_01.BP_EffectCreature_FootFx_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70002] = {
     EffectCreatureId = 70002,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_02.BP_EffectCreature_FootFx_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70003] = {
     EffectCreatureId = 70003,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_03.BP_EffectCreature_FootFx_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70004] = {
     EffectCreatureId = 70004,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_04.BP_EffectCreature_FootFx_04",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70005] = {
     EffectCreatureId = 70005,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_05.BP_EffectCreature_FootFx_05",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70006] = {
     EffectCreatureId = 70006,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_06.BP_EffectCreature_FootFx_06",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70007] = {
     EffectCreatureId = 70007,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_07.BP_EffectCreature_FootFx_07",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70008] = {
     EffectCreatureId = 70008,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_08.BP_EffectCreature_FootFx_08",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70009] = {
     EffectCreatureId = 70009,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_09.BP_EffectCreature_FootFx_09",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
+    IsDestroyWithOwner = true
+  },
+  [70010] = {
+    EffectCreatureId = 70010,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_10.BP_EffectCreature_FootFx_10",
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70011] = {
     EffectCreatureId = 70011,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_01_01.BP_EffectCreature_FootFx_01_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70012] = {
     EffectCreatureId = 70012,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_01_02.BP_EffectCreature_FootFx_01_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70013] = {
     EffectCreatureId = 70013,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_01_03.BP_EffectCreature_FootFx_01_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70021] = {
     EffectCreatureId = 70021,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_02_01.BP_EffectCreature_FootFx_02_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70022] = {
     EffectCreatureId = 70022,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_02_02.BP_EffectCreature_FootFx_02_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70023] = {
     EffectCreatureId = 70023,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_02_03.BP_EffectCreature_FootFx_02_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70031] = {
     EffectCreatureId = 70031,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_03_01.BP_EffectCreature_FootFx_03_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70032] = {
     EffectCreatureId = 70032,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_03_02.BP_EffectCreature_FootFx_03_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70033] = {
     EffectCreatureId = 70033,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_03_03.BP_EffectCreature_FootFx_03_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70041] = {
     EffectCreatureId = 70041,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_04_01.BP_EffectCreature_FootFx_04_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70042] = {
     EffectCreatureId = 70042,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_04_02.BP_EffectCreature_FootFx_04_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70043] = {
     EffectCreatureId = 70043,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_04_03.BP_EffectCreature_FootFx_04_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70051] = {
     EffectCreatureId = 70051,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_05_01.BP_EffectCreature_FootFx_05_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70052] = {
     EffectCreatureId = 70052,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_05_02.BP_EffectCreature_FootFx_05_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70053] = {
     EffectCreatureId = 70053,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_05_03.BP_EffectCreature_FootFx_05_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70061] = {
     EffectCreatureId = 70061,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_06_01.BP_EffectCreature_FootFx_06_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70062] = {
     EffectCreatureId = 70062,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_06_02.BP_EffectCreature_FootFx_06_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70071] = {
     EffectCreatureId = 70071,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_07_01.BP_EffectCreature_FootFx_07_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70072] = {
     EffectCreatureId = 70072,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_07_02.BP_EffectCreature_FootFx_07_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70073] = {
     EffectCreatureId = 70073,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_07_03.BP_EffectCreature_FootFx_07_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70081] = {
     EffectCreatureId = 70081,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_08_01.BP_EffectCreature_FootFx_08_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70082] = {
     EffectCreatureId = 70082,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_08_02.BP_EffectCreature_FootFx_08_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70083] = {
     EffectCreatureId = 70083,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_08_03.BP_EffectCreature_FootFx_08_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70091] = {
     EffectCreatureId = 70091,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_09_01.BP_EffectCreature_FootFx_09_01",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70092] = {
     EffectCreatureId = 70092,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_09_02.BP_EffectCreature_FootFx_09_02",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [70093] = {
     EffectCreatureId = 70093,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_09_03.BP_EffectCreature_FootFx_09_03",
-    EffectCreatureTag = T.RT_18,
+    EffectCreatureTag = T.RT_20,
+    IsDestroyWithOwner = true
+  },
+  [70101] = {
+    EffectCreatureId = 70101,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_10_01.BP_EffectCreature_FootFx_10_01",
+    EffectCreatureTag = T.RT_20,
+    IsDestroyWithOwner = true
+  },
+  [70102] = {
+    EffectCreatureId = 70102,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_10_02.BP_EffectCreature_FootFx_10_02",
+    EffectCreatureTag = T.RT_20,
+    IsDestroyWithOwner = true
+  },
+  [70103] = {
+    EffectCreatureId = 70103,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/FootFx/BP_EffectCreature_FootFx_10_03.BP_EffectCreature_FootFx_10_03",
+    EffectCreatureTag = T.RT_20,
     IsDestroyWithOwner = true
   },
   [80051] = {
     EffectCreatureId = 80051,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Fuluo.BP_EffectCreature_BodyFx_Fuluo",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3105
@@ -2019,7 +2071,7 @@ return ReadOnly("EffectCreature", {
   [80052] = {
     EffectCreatureId = 80052,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Fuluo.BP_EffectCreature_BodyFx_Fuluo",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3105
@@ -2027,7 +2079,7 @@ return ReadOnly("EffectCreature", {
   [80053] = {
     EffectCreatureId = 80053,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Fuluo.BP_EffectCreature_BodyFx_Fuluo",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3105
@@ -2035,7 +2087,7 @@ return ReadOnly("EffectCreature", {
   [80054] = {
     EffectCreatureId = 80054,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Fuluo.BP_EffectCreature_BodyFx_Fuluo",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3105
@@ -2043,7 +2095,7 @@ return ReadOnly("EffectCreature", {
   [80070] = {
     EffectCreatureId = 80070,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_SpLise.BP_EffectCreature_BodyFx_SpLise",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3111
@@ -2051,7 +2103,7 @@ return ReadOnly("EffectCreature", {
   [80071] = {
     EffectCreatureId = 80071,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_SpLise.BP_EffectCreature_BodyFx_SpLise",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3111
@@ -2059,7 +2111,7 @@ return ReadOnly("EffectCreature", {
   [80072] = {
     EffectCreatureId = 80072,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_SpLise.BP_EffectCreature_BodyFx_SpLise",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3111
@@ -2067,7 +2119,7 @@ return ReadOnly("EffectCreature", {
   [80073] = {
     EffectCreatureId = 80073,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_SpLise.BP_EffectCreature_BodyFx_SpLise",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
     SocketName = "Root_Effect",
     SoundId = 3111
@@ -2075,30 +2127,34 @@ return ReadOnly("EffectCreature", {
   [80074] = {
     EffectCreatureId = 80074,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Kajia.BP_EffectCreature_BodyFx_Kajia",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
-    SocketName = "Root_Effect"
+    SocketName = "Root_Effect",
+    SoundId = 3112
   },
   [80075] = {
     EffectCreatureId = 80075,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Kajia.BP_EffectCreature_BodyFx_Kajia",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
-    SocketName = "Root_Effect"
+    SocketName = "Root_Effect",
+    SoundId = 3112
   },
   [80076] = {
     EffectCreatureId = 80076,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Kajia.BP_EffectCreature_BodyFx_Kajia",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
-    SocketName = "Root_Effect"
+    SocketName = "Root_Effect",
+    SoundId = 3112
   },
   [80077] = {
     EffectCreatureId = 80077,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/BodyFx/BP_EffectCreature_BodyFx_Kajia.BP_EffectCreature_BodyFx_Kajia",
-    EffectCreatureTag = T.RT_19,
+    EffectCreatureTag = T.RT_21,
     IsDestroyWithOwner = true,
-    SocketName = "Root_Effect"
+    SocketName = "Root_Effect",
+    SoundId = 3112
   },
   [110101] = {
     EffectCreatureId = 110101,
@@ -2137,7 +2193,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char016_Fuluo/Animation/Summon/Montage/Fuluo_Sum_Idle_Montage.Fuluo_Sum_Idle_Montage",
     EffectCreatureId = 110201,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Doll.BP_EffectCreature_Fuluo_Doll",
-    EffectCreatureTag = T.RT_1,
+    EffectCreatureTag = T.RT_2,
     EnterPool = true,
     ForbidAnimAccelerate = true,
     MeshResourceId = 110201,
@@ -2172,7 +2228,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char016_Fuluo/Animation/Summon/Montage/Fuluo_Sum_Idle_Montage.Fuluo_Sum_Idle_Montage",
     EffectCreatureId = 110207,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Doll.BP_EffectCreature_Fuluo_Doll",
-    EffectCreatureTag = T.RT_1,
+    EffectCreatureTag = T.RT_2,
     EnterPool = true,
     ForbidAnimAccelerate = true,
     MeshResourceId = 110298,
@@ -2218,7 +2274,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char016_Fuluo/Animation/Summon/Montage/Fuluo_Sum_Skill1_1_Montage.Fuluo_Sum_Skill1_1_Montage",
     EffectCreatureId = 110213,
     MeshResourceId = 110201,
-    ModelOffset = T.RT_2,
+    ModelOffset = T.RT_3,
     ReplaceBySkin = {
       [110299] = 110273
     },
@@ -2229,7 +2285,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char016_Fuluo/Animation/Summon/Montage/Fuluo_Sum_Skill1_2_Montage.Fuluo_Sum_Skill1_2_Montage",
     EffectCreatureId = 110214,
     MeshResourceId = 110201,
-    ModelOffset = T.RT_2,
+    ModelOffset = T.RT_3,
     ReplaceBySkin = {
       [110299] = 110274
     },
@@ -2242,7 +2298,7 @@ return ReadOnly("EffectCreature", {
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Skill01Extra.BP_EffectCreature_Fuluo_Skill01Extra",
     ForbidAnimAccelerate = true,
     MeshResourceId = 110201,
-    ModelOffset = T.RT_3,
+    ModelOffset = T.RT_4,
     ReplaceBySkin = {
       [110299] = 110275
     },
@@ -2255,7 +2311,7 @@ return ReadOnly("EffectCreature", {
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Skill01Extra.BP_EffectCreature_Fuluo_Skill01Extra",
     ForbidAnimAccelerate = true,
     MeshResourceId = 110201,
-    ModelOffset = T.RT_4,
+    ModelOffset = T.RT_5,
     ReplaceBySkin = {
       [110299] = 110276
     },
@@ -2268,7 +2324,7 @@ return ReadOnly("EffectCreature", {
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Skill01Extra.BP_EffectCreature_Fuluo_Skill01Extra",
     ForbidAnimAccelerate = true,
     MeshResourceId = 110201,
-    ModelOffset = T.RT_5,
+    ModelOffset = T.RT_6,
     ReplaceBySkin = {
       [110299] = 110277
     },
@@ -2373,7 +2429,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char016_Fuluo/Animation/Summon/Montage/Fuluo_Sum_Skill1_1_Montage.Fuluo_Sum_Skill1_1_Montage",
     EffectCreatureId = 110273,
     MeshResourceId = 110298,
-    ModelOffset = T.RT_2,
+    ModelOffset = T.RT_3,
     SocketName = "Root"
   },
   [110274] = {
@@ -2381,7 +2437,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char016_Fuluo/Animation/Summon/Montage/Fuluo_Sum_Skill1_2_Montage.Fuluo_Sum_Skill1_2_Montage",
     EffectCreatureId = 110274,
     MeshResourceId = 110298,
-    ModelOffset = T.RT_2,
+    ModelOffset = T.RT_3,
     SocketName = "Root"
   },
   [110275] = {
@@ -2391,7 +2447,7 @@ return ReadOnly("EffectCreature", {
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Skill01Extra.BP_EffectCreature_Fuluo_Skill01Extra",
     ForbidAnimAccelerate = true,
     MeshResourceId = 110298,
-    ModelOffset = T.RT_3,
+    ModelOffset = T.RT_4,
     SocketName = "Root"
   },
   [110276] = {
@@ -2401,7 +2457,7 @@ return ReadOnly("EffectCreature", {
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Skill01Extra.BP_EffectCreature_Fuluo_Skill01Extra",
     ForbidAnimAccelerate = true,
     MeshResourceId = 110298,
-    ModelOffset = T.RT_4,
+    ModelOffset = T.RT_5,
     SocketName = "Root"
   },
   [110277] = {
@@ -2411,7 +2467,7 @@ return ReadOnly("EffectCreature", {
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Fuluo_Skill01Extra.BP_EffectCreature_Fuluo_Skill01Extra",
     ForbidAnimAccelerate = true,
     MeshResourceId = 110298,
-    ModelOffset = T.RT_5,
+    ModelOffset = T.RT_6,
     SocketName = "Root"
   },
   [110281] = {
@@ -2481,7 +2537,7 @@ return ReadOnly("EffectCreature", {
     DelayDestroyTime = 1.9,
     EffectCreatureId = 110298,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Fuluo01_SkinGrade01.BP_EffectCreature_Fuluo01_SkinGrade01",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     MeshResourceId = 110296,
     SocketName = "Root_Effect02"
   },
@@ -2489,7 +2545,7 @@ return ReadOnly("EffectCreature", {
     DelayDestroyTime = 1.9,
     EffectCreatureId = 110299,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Fuluo01_SkinGrade01.BP_EffectCreature_Fuluo01_SkinGrade01",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     SocketName = "Root_Effect02"
   },
   [110301] = {
@@ -2511,7 +2567,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/NPC001_Nvzhu/Animation/Summon/Montage/Nvzhu_Dark_Summon_Montage.Nvzhu_Dark_Summon_Montage",
     EffectCreatureId = 120111,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Nvzhu_Dark_Skill01.BP_EffectCreature_Nvzhu_Dark_Skill01",
-    EffectCreatureTag = T.RT_7,
+    EffectCreatureTag = T.RT_8,
     ForbidAnimAccelerate = true,
     MeshResourceId = 120102,
     SocketName = "Root"
@@ -2773,7 +2829,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char032_Suyi/Animation/Part/Montage/Suyi_SkinGrade_Part_Montage.Suyi_SkinGrade_Part_Montage",
     EffectCreatureId = 150441,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Suyi01_SkinGrade01.BP_EffectCreature_Suyi01_SkinGrade01",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     MeshResourceId = 150496,
     SocketName = "Root_Effect02"
   },
@@ -2782,7 +2838,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char032_Suyi/Animation/Part/Montage/Suyi_SkinGrade_Part_Montage.Suyi_SkinGrade_Part_Montage",
     EffectCreatureId = 150443,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Suyi01_SkinGrade02.BP_EffectCreature_Suyi01_SkinGrade02",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     MeshResourceId = 150494,
     SocketName = "Root"
   },
@@ -2810,6 +2866,36 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char037_SpBaonu/Animation/Summon/Montage/SpBaonu_Sum_End02_Montage.SpBaonu_Sum_End02_Montage",
     EffectCreatureId = 150514,
     MeshResourceId = 150502
+  },
+  [150521] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char037_SpBaonu/Animation/Montage/Combat/Skill/SpBaonu_Copy01_Montage.SpBaonu_Copy01_Montage",
+    EffectCreatureId = 150521,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpBaonu_Copy.BP_EffectCreature_SpBaonu_Copy"
+  },
+  [150522] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char037_SpBaonu/Animation/Montage/Combat/Skill/SpBaonu_Copy02_Montage.SpBaonu_Copy02_Montage",
+    EffectCreatureId = 150522,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpBaonu_Copy.BP_EffectCreature_SpBaonu_Copy"
+  },
+  [150523] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char037_SpBaonu/Animation/Montage/Combat/Skill/SpBaonu_Copy03_Montage.SpBaonu_Copy03_Montage",
+    EffectCreatureId = 150523,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpBaonu_Copy.BP_EffectCreature_SpBaonu_Copy"
+  },
+  [150524] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char037_SpBaonu/Animation/Montage/Combat/Skill/SpBaonu_Copy01_Montage.SpBaonu_Copy01_Montage",
+    EffectCreatureId = 150524,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpBaonu_Copy.BP_EffectCreature_SpBaonu_Copy"
+  },
+  [150525] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char037_SpBaonu/Animation/Montage/Combat/Skill/SpBaonu_Copy02_Montage.SpBaonu_Copy02_Montage",
+    EffectCreatureId = 150525,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpBaonu_Copy.BP_EffectCreature_SpBaonu_Copy"
+  },
+  [150526] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char037_SpBaonu/Animation/Montage/Combat/Skill/SpBaonu_Copy03_Montage.SpBaonu_Copy03_Montage",
+    EffectCreatureId = 150526,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpBaonu_Copy.BP_EffectCreature_SpBaonu_Copy"
   },
   [160101] = {
     EffectCreatureId = 160101,
@@ -2854,6 +2940,19 @@ return ReadOnly("EffectCreature", {
     EffectCreatureId = 180112,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Feina_Skill1.BP_EffectCreature_Feina_Skill1"
   },
+  [180113] = {
+    DelayDestroyTime = 1,
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char019_Feina/Animation/Summon/Montage/Feina_Sum01_Skill1_Season01_Montage.Feina_Sum01_Skill1_Season01_Montage",
+    EffectCreatureId = 180113,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Feina_Seanson01_Skill01.BP_EffectCreature_Feina_Seanson01_Skill01",
+    ForbidAnimAccelerate = true,
+    MeshResourceId = 180121,
+    ModelOffset = {
+      0,
+      0,
+      -150
+    }
+  },
   [180121] = {
     EffectCreatureId = 180121,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Feina_Skill2.BP_EffectCreature_Feina_Skill2",
@@ -2887,10 +2986,17 @@ return ReadOnly("EffectCreature", {
     MeshResourceId = 180124,
     SocketName = "Root"
   },
+  [180126] = {
+    DelayDestroyTime = 1,
+    EffectCreatureId = 180126,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Season/BP_EffectCreature_Feina_Season01.BP_EffectCreature_Feina_Season01",
+    ForbidAnimAccelerate = true
+  },
   [180131] = {
     EffectCreatureId = 180131,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Armory/BP_EffectCreature_Feina_Armory.BP_EffectCreature_Feina_Armory"
   },
+  [180201] = {EffectCreatureId = 180201, MeshResourceId = 180211},
   [210101] = {
     EffectCreatureId = 210101,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/EmoIdle/BP_EffectCreature_ShuimuIdle.BP_EffectCreature_ShuimuIdle",
@@ -2933,7 +3039,7 @@ return ReadOnly("EffectCreature", {
   [210143] = {
     EffectCreatureId = 210143,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Shuimu01_SkinGrade.BP_EffectCreature_Shuimu01_SkinGrade",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     SocketName = "Root"
   },
   [210201] = {
@@ -2964,14 +3070,14 @@ return ReadOnly("EffectCreature", {
   [210221] = {
     EffectCreatureId = 210221,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Eve01_SkinGrade01.BP_EffectCreature_Eve01_SkinGrade01",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     MeshResourceId = 210298,
     SocketName = "Root_Effect02"
   },
   [210222] = {
     EffectCreatureId = 210222,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Eve01_SkinGrade02.BP_EffectCreature_Eve01_SkinGrade02",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     MeshResourceId = 210297,
     SocketName = "Root_Effect02",
     SoundId = 210214
@@ -2980,7 +3086,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char035_Eve/Animation/Part/Montage/Eve_SkinGrade_Part_Montage.Eve_SkinGrade_Part_Montage",
     EffectCreatureId = 210223,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Eve01_SkinGrade03.BP_EffectCreature_Eve01_SkinGrade03",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     MeshResourceId = 210296,
     SocketName = "Root_Effect02"
   },
@@ -3237,31 +3343,31 @@ return ReadOnly("EffectCreature", {
   [310441] = {
     EffectCreatureId = 310441,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Falu_01_SkinGrade.BP_EffectCreature_Falu_01_SkinGrade",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     SocketName = "Root_Effect02"
   },
   [310442] = {
     EffectCreatureId = 310442,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Falu_02_SkinGrade.BP_EffectCreature_Falu_02_SkinGrade",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     SocketName = "Root_Effect02"
   },
   [310443] = {
     EffectCreatureId = 310443,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Falu_03_SkinGrade.BP_EffectCreature_Falu_03_SkinGrade",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     SocketName = "Root_Effect02"
   },
   [310444] = {
     EffectCreatureId = 310444,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Falu_04_SkinGrade.BP_EffectCreature_Falu_04_SkinGrade",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     SocketName = "Root_Effect02"
   },
   [310445] = {
     EffectCreatureId = 310445,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Falu_05_SkinGrade.BP_EffectCreature_Falu_05_SkinGrade",
-    EffectCreatureTag = T.RT_6,
+    EffectCreatureTag = T.RT_7,
     SocketName = "Root"
   },
   [320201] = {
@@ -3320,12 +3426,18 @@ return ReadOnly("EffectCreature", {
   [320301] = {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Skill/Kajia_Skill01_Bomb_Montage.Kajia_Skill01_Bomb_Montage",
     EffectCreatureId = 320301,
-    MeshResourceId = 320303
+    MeshResourceId = 320303,
+    ReplaceBySkin = {
+      [320399] = 320341
+    }
   },
   [320321] = {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Sequence/Kajia_Skill02_Sum04.Kajia_Skill02_Sum04",
     EffectCreatureId = 320321,
     MeshResourceId = 320304,
+    ReplaceBySkin = {
+      [320399] = 320351
+    },
     SocketName = "Root"
   },
   [320322] = {
@@ -3334,18 +3446,131 @@ return ReadOnly("EffectCreature", {
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Kajia_Skill02_Sum_Paotai.BP_EffectCreature_Kajia_Skill02_Sum_Paotai",
     MeshResourceId = 320302,
     NotScaledByParent = true,
+    ReplaceBySkin = {
+      [320399] = 320352
+    },
+    SocketName = "Root"
+  },
+  [320323] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Skill/Kajia_Summon04_Montage.Kajia_Summon04_Montage",
+    EffectCreatureId = 320323,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Kajia_Skill02_Sum_Maomi.BP_EffectCreature_Kajia_Skill02_Sum_Maomi",
+    EffectCreatureTag = T.RT_13,
+    MeshResourceId = 320304,
+    NotScaledByParent = true,
+    ReplaceBySkin = {
+      [320396] = 320353,
+      [320397] = 320353
+    },
+    SocketName = "Root"
+  },
+  [320324] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Hit/Kajia_Summon04_Die_Montage.Kajia_Summon04_Die_Montage",
+    EffectCreatureId = 320324,
+    MeshResourceId = 320304,
+    ReplaceBySkin = {
+      [320396] = 320354,
+      [320397] = 320354
+    },
+    SocketName = "Root"
+  },
+  [320325] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Skill/Kajia_Skill02_Paotai_Montage.Kajia_Skill02_Paotai_Montage",
+    EffectCreatureId = 320325,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Kajia_Skill02_Paotai.BP_EffectCreature_Kajia_Skill02_Paotai",
+    EffectCreatureTag = T.RT_14,
+    MeshResourceId = 320301,
+    ReplaceBySkin = {
+      [320399] = 320355
+    },
     SocketName = "Root"
   },
   [320331] = {
     EffectCreatureId = 320331,
     MeshResourceId = 320305,
+    ReplaceBySkin = {
+      [320399] = 320361
+    },
     SocketName = "root_hook_arm_r"
   },
   [320332] = {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Sequence/Kajia_Emo_IdleShow_01_Sum03.Kajia_Emo_IdleShow_01_Sum03",
     EffectCreatureId = 320332,
     MeshResourceId = 320303,
+    ReplaceBySkin = {
+      [320399] = 320362
+    },
     SocketName = "root_hook_arm_r"
+  },
+  [320341] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Skill/Kajia_Skill01_Bomb_Montage.Kajia_Skill01_Bomb_Montage",
+    EffectCreatureId = 320341,
+    MeshResourceId = 320393
+  },
+  [320351] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Sequence/Kajia_Skill02_Sum04.Kajia_Skill02_Sum04",
+    EffectCreatureId = 320351,
+    MeshResourceId = 320394,
+    SocketName = "Root"
+  },
+  [320352] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Sequence/Kajia_Skill02_Sum02.Kajia_Skill02_Sum02",
+    EffectCreatureId = 320352,
+    MeshResourceId = 320392,
+    NotScaledByParent = true,
+    SocketName = "Root"
+  },
+  [320353] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Skill/Kajia_Summon04_Montage.Kajia_Summon04_Montage",
+    EffectCreatureId = 320353,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Kajia_Skill02_Sum_Maomi.BP_EffectCreature_Kajia_Skill02_Sum_Maomi",
+    EffectCreatureTag = T.RT_13,
+    MeshResourceId = 320394,
+    NotScaledByParent = true,
+    SocketName = "Root"
+  },
+  [320354] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Hit/Kajia_Summon04_Die_Montage.Kajia_Summon04_Die_Montage",
+    EffectCreatureId = 320354,
+    MeshResourceId = 320394,
+    SocketName = "Root"
+  },
+  [320355] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Montage/Combat/Skill/Kajia_Skill02_Paotai_Montage.Kajia_Skill02_Paotai_Montage",
+    EffectCreatureId = 320355,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Kajia_Skill02_Paotai.BP_EffectCreature_Kajia_Skill02_Paotai",
+    EffectCreatureTag = T.RT_14,
+    MeshResourceId = 320391,
+    SocketName = "Root"
+  },
+  [320361] = {
+    EffectCreatureId = 320361,
+    MeshResourceId = 320395,
+    SocketName = "root_hook_arm_r"
+  },
+  [320362] = {
+    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char028_Kajia/Animation/Summon/Sequence/Kajia_Emo_IdleShow_01_Sum03.Kajia_Emo_IdleShow_01_Sum03",
+    EffectCreatureId = 320362,
+    MeshResourceId = 320393,
+    SocketName = "root_hook_arm_r"
+  },
+  [320391] = {
+    EffectCreatureId = 320391,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Kajia01_SkinGrade01.BP_EffectCreature_Kajia01_SkinGrade01",
+    EffectCreatureTag = T.RT_7,
+    SocketName = "Root_Effect"
+  },
+  [320392] = {
+    EffectCreatureId = 320392,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Kajia01_SkinGrade02.BP_EffectCreature_Kajia01_SkinGrade02",
+    EffectCreatureTag = T.RT_7,
+    SocketName = "Root_Effect"
+  },
+  [320393] = {
+    EffectCreatureId = 320393,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Kajia01_SkinGrade03.BP_EffectCreature_Kajia01_SkinGrade03",
+    EffectCreatureTag = T.RT_7,
+    SocketName = "Root_Effect"
   },
   [330110] = {
     EffectCreatureId = 330110,
@@ -3468,7 +3693,7 @@ return ReadOnly("EffectCreature", {
     MeshResourceId = 410298
   },
   [410301] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill01_01_EffectCreature_Montage.SpLise_Skill01_01_EffectCreature_Montage",
     EffectCreatureId = 410301,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill01_L.BP_EffectCreature_SpLise_Skill01_L",
@@ -3479,7 +3704,7 @@ return ReadOnly("EffectCreature", {
     SocketName = "Root"
   },
   [410302] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill02_On_EffectCreature_Montage.SpLise_Skill02_On_EffectCreature_Montage",
     EffectCreatureId = 410302,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill02_R.BP_EffectCreature_SpLise_Skill02_R",
@@ -3490,7 +3715,7 @@ return ReadOnly("EffectCreature", {
     SocketName = "Root"
   },
   [410311] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill01_01_EffectCreature_Montage.SpLise_Skill01_01_EffectCreature_Montage",
     EffectCreatureId = 410311,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill01_R.BP_EffectCreature_SpLise_Skill01_R",
@@ -3521,7 +3746,7 @@ return ReadOnly("EffectCreature", {
     SocketName = "Root"
   },
   [410321] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill02_On_EffectCreature_Montage.SpLise_Skill02_On_EffectCreature_Montage",
     EffectCreatureId = 410321,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill02_L.BP_EffectCreature_SpLise_Skill02_L",
@@ -3623,7 +3848,7 @@ return ReadOnly("EffectCreature", {
     SocketName = "Root"
   },
   [410351] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill01_01_EffectCreature_Montage.SpLise_Skill01_01_EffectCreature_Montage",
     EffectCreatureId = 410351,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill01_L.BP_EffectCreature_SpLise_Skill01_L",
@@ -3631,7 +3856,7 @@ return ReadOnly("EffectCreature", {
     SocketName = "Root"
   },
   [410352] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill02_On_EffectCreature_Montage.SpLise_Skill02_On_EffectCreature_Montage",
     EffectCreatureId = 410352,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill02_R.BP_EffectCreature_SpLise_Skill02_R",
@@ -3639,7 +3864,7 @@ return ReadOnly("EffectCreature", {
     SocketName = "Root"
   },
   [410361] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill01_01_EffectCreature_Montage.SpLise_Skill01_01_EffectCreature_Montage",
     EffectCreatureId = 410361,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill01_R.BP_EffectCreature_SpLise_Skill01_R",
@@ -3661,7 +3886,7 @@ return ReadOnly("EffectCreature", {
     SocketName = "Root"
   },
   [410371] = {
-    BlueprintParams = T.RT_13,
+    BlueprintParams = T.RT_16,
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char039_SpLise/Animation/Montage/Combat/Skill/SpLise_Skill02_On_EffectCreature_Montage.SpLise_Skill02_On_EffectCreature_Montage",
     EffectCreatureId = 410371,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_SpLise_Skill02_L.BP_EffectCreature_SpLise_Skill02_L",
@@ -3756,6 +3981,7 @@ return ReadOnly("EffectCreature", {
     EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char008_Yuming/Animation/Summon/Montage/Combat/Skill/Yuming_Summon_Attack01_Montage.Yuming_Summon_Attack01_Montage",
     EffectCreatureId = 420112,
     EnterPool = true,
+    ForbidAnimAccelerate = true,
     MeshResourceId = 420101
   },
   [420113] = {
@@ -3957,29 +4183,44 @@ return ReadOnly("EffectCreature", {
     EffectCreatureId = 540101,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/EmoIdle/BP_EffectCreature_DafuIdle.BP_EffectCreature_DafuIdle"
   },
-  [540201] = {
-    EffectCreatureId = 540201,
-    EffectCreatureTag = T.RT_17,
-    MeshResourceId = 540201
-  },
   [540202] = {
+    DelayDestroyTime = 0.5,
     EffectCreatureId = 540202,
-    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Lilikou_Copy.BP_EffectCreature_Lilikou_Copy"
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Lilikou_Copy.BP_EffectCreature_Lilikou_Copy",
+    ReplaceBySkin = {
+      [540299] = 540229
+    }
   },
   [540203] = {
     EffectCreatureAnimPath = "AnimMontage'/Game/Asset/Char/Player/Char034_Lilikou/Animation/Part/Sequence/Lilikou_Part02_Armory_Montage.Lilikou_Part02_Armory_Montage'",
     EffectCreatureId = 540203,
-    MeshResourceId = 540202
+    EffectCreatureTag = T.RT_7,
+    MeshResourceId = 540201
   },
-  [540207] = {
-    EffectCreatureId = 540207,
+  [540229] = {
+    DelayDestroyTime = 0.5,
+    EffectCreatureId = 540229,
     EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Skill/BP_EffectCreature_Lilikou_Copy.BP_EffectCreature_Lilikou_Copy"
   },
-  [540221] = {
-    EffectCreatureAnimPath = "/Game/Asset/Char/Player/Char034_Lilikou/Animation/Part/Sequence/Lilikou_Part01_Skill02.Lilikou_Part01_Skill02",
-    EffectCreatureId = 540221,
-    EffectCreatureTag = T.RT_17,
-    MeshResourceId = 540201
+  [540298] = {
+    EffectCreatureId = 540298,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Lilikou_SkinGrade.BP_EffectCreature_Lilikou_SkinGrade",
+    EffectCreatureTag = T.RT_7,
+    SocketName = "Root_Effect02"
+  },
+  [540299] = {
+    EffectCreatureId = 540299,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/SkinGrade/BP_EffectCreature_Lilikou_SkinGrade.BP_EffectCreature_Lilikou_SkinGrade",
+    EffectCreatureTag = T.RT_7,
+    SocketName = "Root_Effect02"
+  },
+  [852501] = {
+    DelayDestroyTime = 1,
+    EffectCreatureAnimPath = "/Game/Asset/Char/Monster/Boss25_Yidai/Animation/Montage/Combat/Skill/Boss_Yidai_Skill04_Stun_Montage.Boss_Yidai_Skill04_Stun_Montage",
+    EffectCreatureId = 852501,
+    EffectCreaturePath = "/Game/BluePrints/Combat/EffectCreature/Monster/BP_EffectCreature_BossYidai_Skill04.BP_EffectCreature_BossYidai_Skill04",
+    MeshResourceId = 852502,
+    SocketName = "Root"
   },
   [900601] = {
     EffectCreatureId = 900601,

@@ -42,17 +42,17 @@ T.RT_9 = {
   [19008] = 10
 }
 T.RT_10 = {
+  [19001] = 2,
+  [19008] = 2
+}
+T.RT_11 = {
   [19002] = 5,
   [19003] = 5,
   [19004] = 5
 }
-T.RT_11 = {
+T.RT_12 = {
   [19002] = 8,
   [19007] = 8
-}
-T.RT_12 = {
-  [19001] = 2,
-  [19008] = 2
 }
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
@@ -918,6 +918,47 @@ return ReadOnly("PartyTopic", {
     PartyTopicReward = 7052,
     PartyTopicTalkId = "Invite/Kami_320203.story"
   },
+  [320301] = {
+    MemoryDescription = "PartyReward_Description_320301",
+    MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Kajia_1.T_Entertainment_Kajia_1'",
+    MemoryName = "PartyReward_Name_320301",
+    PartyTopicConsume = T.RT_10,
+    PartyTopicDescription = "PartyTopic_Description_320301",
+    PartyTopicId = 320301,
+    PartyTopicName = "PartyTopic_Name_320301",
+    PartyTopicReward = 7050,
+    PartyTopicTalkId = "Invite/Kajia_320301.story"
+  },
+  [320302] = {
+    MemoryDescription = "PartyReward_Description_320302",
+    MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Kajia_2.T_Entertainment_Kajia_2'",
+    MemoryName = "PartyReward_Name_320302",
+    PartyTopicConsume = {
+      [19002] = 5,
+      [19006] = 5,
+      [19007] = 5
+    },
+    PartyTopicDescription = "PartyTopic_Description_320302",
+    PartyTopicId = 320302,
+    PartyTopicName = "PartyTopic_Name_320302",
+    PartyTopicReward = 7051,
+    PartyTopicTalkId = "Invite/Kajia_320302.story"
+  },
+  [320303] = {
+    MemoryDescription = "PartyReward_Description_320303",
+    MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Kajia_3.T_Entertainment_Kajia_3'",
+    MemoryName = "PartyReward_Name_320303",
+    PartyTopicConsume = {
+      [19002] = 8,
+      [19004] = 8,
+      [19005] = 8
+    },
+    PartyTopicDescription = "PartyTopic_Description_320303",
+    PartyTopicId = 320303,
+    PartyTopicName = "PartyTopic_Name_320303",
+    PartyTopicReward = 7052,
+    PartyTopicTalkId = "Invite/Kajia_320303.story"
+  },
   [330101] = {
     ConditionId = 100203,
     MemoryDescription = "PartyReward_Description_330101",
@@ -1092,7 +1133,7 @@ return ReadOnly("PartyTopic", {
     MemoryDescription = "PartyReward_Description_420102",
     MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Yuming_2.T_Entertainment_Yuming_2'",
     MemoryName = "PartyReward_Name_420102",
-    PartyTopicConsume = T.RT_10,
+    PartyTopicConsume = T.RT_11,
     PartyTopicDescription = "PartyTopic_Description_420102",
     PartyTopicId = 420102,
     PartyTopicName = "PartyTopic_Name_420102",
@@ -1103,7 +1144,7 @@ return ReadOnly("PartyTopic", {
     MemoryDescription = "PartyReward_Description_420103",
     MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Yuming_3.T_Entertainment_Yuming_3'",
     MemoryName = "PartyReward_Name_420103",
-    PartyTopicConsume = T.RT_11,
+    PartyTopicConsume = T.RT_12,
     PartyTopicDescription = "PartyTopic_Description_420103",
     PartyTopicId = 420103,
     PartyTopicName = "PartyTopic_Name_420103",
@@ -1127,7 +1168,7 @@ return ReadOnly("PartyTopic", {
     MemoryDescription = "PartyReward_Description_420201",
     MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Landi_1.T_Entertainment_Landi_1'",
     MemoryName = "PartyReward_Name_420201",
-    PartyTopicConsume = T.RT_12,
+    PartyTopicConsume = T.RT_10,
     PartyTopicDescription = "PartyTopic_Description_420201",
     PartyTopicId = 420201,
     PartyTopicName = "PartyTopic_Name_420201",
@@ -1286,7 +1327,7 @@ return ReadOnly("PartyTopic", {
     MemoryDescription = "PartyReward_Description_510201",
     MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Aote_1.T_Entertainment_Aote_1'",
     MemoryName = "PartyReward_Name_510201",
-    PartyTopicConsume = T.RT_12,
+    PartyTopicConsume = T.RT_10,
     PartyTopicDescription = "PartyTopic_Description_510201",
     PartyTopicId = 510201,
     PartyTopicName = "PartyTopic_Name_510201",
@@ -1311,7 +1352,7 @@ return ReadOnly("PartyTopic", {
     MemoryDescription = "PartyReward_Description_510203",
     MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Aote_3.T_Entertainment_Aote_3'",
     MemoryName = "PartyReward_Name_510203",
-    PartyTopicConsume = T.RT_11,
+    PartyTopicConsume = T.RT_12,
     PartyTopicDescription = "PartyTopic_Description_510203",
     PartyTopicId = 510203,
     PartyTopicName = "PartyTopic_Name_510203",
@@ -1399,7 +1440,7 @@ return ReadOnly("PartyTopic", {
     MemoryDescription = "PartyReward_Description_540102",
     MemoryIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Entertainment/T_Entertainment_Dafu_2.T_Entertainment_Dafu_2'",
     MemoryName = "PartyReward_Name_540102",
-    PartyTopicConsume = T.RT_10,
+    PartyTopicConsume = T.RT_11,
     PartyTopicDescription = "PartyTopic_Description_540102",
     PartyTopicId = 540102,
     PartyTopicName = "PartyTopic_Name_540102",

@@ -7,6 +7,7 @@ local ClientEventUtils = require("BluePrints.Common.ClientEvent.ClientEventUtils
 local MiscUtils = require("Utils.MiscUtils")
 local DungeonObjectConst = require("BluePrints.DungeonObject.DungeonObjectConst")
 local CoroutineUtils = require("CoroutineUtils")
+local SettingUtils = require("Utils.SettingUtils")
 local BP_EMGameMode_C = Class({
   "BluePrints.Common.TimerMgr",
   "BluePrints.GameMode.Components.AIBattleMgr",
@@ -51,6 +52,9 @@ function BP_EMGameMode_C:InitGameModeInfo(DungeonId)
   end
   self.BattleAvatars = {}
   self.WorldTravelDelegate = nil
+  if not UE4.UKismetSystemLibrary.IsDedicatedServer(self) then
+    SettingUtils.InitPerformanceSetting()
+  end
 end
 
 function BP_EMGameMode_C:ShouldSkipDropByRule(DropId)
@@ -334,6 +338,13 @@ function BP_EMGameMode_C:InitDungeonBaseInfo()
   if not self:GetDungeonComponent() then
     return
   end
+  if IsStandAlone(self) then
+    local DungeonInfo = DataMgr.Dungeon[self.DungeonId]
+    local SeasonDungeon = self.PreInitInfo and self.PreInitInfo.SeasonDungeon
+    if SeasonDungeon and DungeonInfo and DungeonInfo.DungeonType ~= CommonConst.DungeonType.Rift then
+      self.EMGameState:ApplySeasonDungeonPreInitInfo(SeasonDungeon)
+    end
+  end
   local FunName = "Init" .. self.EMGameState.GameModeType .. "BaseInfo"
   if self:GetDungeonComponent() ~= nil and self:GetDungeonComponent()[FunName] ~= nil then
     self:GetDungeonComponent()[FunName](self:GetDungeonComponent())
@@ -355,9 +366,9 @@ function BP_EMGameMode_C:RegionOnInit()
     if self:GetNPCCreateSubSystem() then
       self:GetNPCCreateSubSystem():SetCurrentLevelName()
     end
-    local UnitBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitBudgetAllocatorSubsystem)
-    if UnitBudgetMgr and UnitBudgetMgr:CheckIsInSpecialLevel() then
-      UnitBudgetMgr.bEnableUnitHiddenOptimization = false
+    local UnitHiddenMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitHiddenBudgetSubsystem)
+    if UnitHiddenMgr then
+      UnitHiddenMgr.bEnableUnitHiddenOptimization = not UnitHiddenMgr:CheckIsInSpecialLevel()
     end
   end
 end
@@ -680,6 +691,7 @@ function BP_EMGameMode_C:OnTriggerAOIBase(TriggerEventId, TriggerBase, EMActorEi
   if not self:IsSubGameMode() then
     self:TriggerSTLEvent("OnTriggerAOIBase", TriggerEventId, TriggerBase, EMActorEid, TriggerType)
     self:TriggerDungeonObjectFunc("OnTriggerAOIBase", TriggerEventId, TriggerBase, EMActorEid, TriggerType)
+    self:TriggerDungeonComponentFun("OnTriggerAOIBase", TriggerEventId, TriggerBase, EMActorEid, TriggerType)
   end
   self.Overridden.OnTriggerAOIBase(self, TriggerEventId, TriggerBase, EMActorEid, TriggerType)
   self:TriggerBPGameModeEvent("OnTriggerAOIBase", TriggerEventId, TriggerBase, EMActorEid, TriggerType)
@@ -756,6 +768,197 @@ function BP_EMGameMode_C:BpGetRemainTime(TimerHandleName)
     return 0
   end
   return RemainTime
+end
+
+local FlexibleTimerTickKey = "BPFlexibleTimerTick"
+local FlexibleTimerTickInterval = 0.5
+
+function BP_EMGameMode_C:InitFlexibleTimerData()
+  if rawget(self, "FlexibleTimerData") == nil then
+    rawset(self, "FlexibleTimerData", {})
+  end
+end
+
+function BP_EMGameMode_C:GetFlexibleTimerData(Key)
+  if not Key then
+    return nil
+  end
+  self:InitFlexibleTimerData()
+  return self.FlexibleTimerData[Key]
+end
+
+function BP_EMGameMode_C:StartFlexibleTimerTick()
+  if self:IsExistTimer(FlexibleTimerTickKey) then
+    return
+  end
+  self:AddTimer(FlexibleTimerTickInterval, self.FlexibleTimersTick, true, 0, FlexibleTimerTickKey, true)
+end
+
+function BP_EMGameMode_C:StopFlexibleTimerTick()
+  self:RemoveTimer(FlexibleTimerTickKey, true)
+end
+
+function BP_EMGameMode_C:FlexibleTimersTick()
+  self:InitFlexibleTimerData()
+  local InvalidKeys
+  for Key, Data in pairs(self.FlexibleTimerData) do
+    local RemainTime = self:BPGetFlexibleTimerRemainTime(Key)
+    if RemainTime and RemainTime >= 0 then
+      self:UpdateFlexibleTimerState(Key, RemainTime, Data.bPaused)
+    else
+      InvalidKeys = InvalidKeys or {}
+      InvalidKeys[#InvalidKeys + 1] = Key
+    end
+  end
+  if InvalidKeys then
+    for _, Key in ipairs(InvalidKeys) do
+      self.FlexibleTimerData[Key] = nil
+      self:RemoveFlexibleTimer(Key)
+    end
+  end
+  if nil == next(self.FlexibleTimerData) then
+    self:StopFlexibleTimerTick()
+  end
+end
+
+function BP_EMGameMode_C:BPGetFlexibleTimerRemainTime(Key)
+  return self:GetTimerRemainingTime(Key)
+end
+
+function BP_EMGameMode_C:BPGetFlexibleTimerPassedTime(Key)
+  local Data = self:GetFlexibleTimerData(Key)
+  if not Data then
+    return -1
+  end
+  local RemainTime = self:BPGetFlexibleTimerRemainTime(Key)
+  if not RemainTime or RemainTime < 0 then
+    return -1
+  end
+  local PassedTime = Data.TotalTime - RemainTime
+  if PassedTime < 0 then
+    PassedTime = 0
+  end
+  return PassedTime
+end
+
+function BP_EMGameMode_C:BPAddFlexibleTimer(Key, TotalTime, IsRealTime)
+  DebugPrint("BpTimerDebug: BPAddFlexibleTimer", Key, TotalTime, IsRealTime)
+  if not (Key and TotalTime) or TotalTime <= 0 then
+    DebugPrint("BpTimerDebug: BPAddFlexibleTimer invalid params", Key, TotalTime)
+    return
+  end
+  self:InitFlexibleTimerData()
+  if self.FlexibleTimerData[Key] then
+    DebugPrint("BpTimerDebug: BPAddFlexibleTimer Key already exist, remove first", Key)
+    self:BPDelFlexibleTimer(Key)
+  end
+  self.FlexibleTimerData[Key] = {
+    IsRealTime = IsRealTime,
+    bPaused = false,
+    TotalTime = TotalTime
+  }
+  self:AddTimer(TotalTime, self.BPOnFlexibleTimerEnd, false, 0, Key, IsRealTime, Key)
+  self:StartFlexibleTimerTick()
+  self:AddFlexibleTimer(self, Key, TotalTime, IsRealTime, TotalTime, false)
+  self:AddDungeonEvent(Key)
+end
+
+function BP_EMGameMode_C:BPDelFlexibleTimer(Key)
+  DebugPrint("BpTimerDebug: BPDelFlexibleTimer", Key)
+  if not Key then
+    return
+  end
+  self:InitFlexibleTimerData()
+  local RemainTime = self:BPGetFlexibleTimerRemainTime(Key)
+  self:RemoveTimer(Key)
+  self.FlexibleTimerData[Key] = nil
+  self:RemoveFlexibleTimer(Key)
+  local FuncName = "BPOnFlexibleTimerDel_" .. Key
+  if self[FuncName] then
+    self[FuncName](self, RemainTime)
+  end
+  if self.LevelGameMode then
+    self.LevelGameMode:TriggerDungeonComponentFun(FuncName, RemainTime)
+  end
+  if not self.FlexibleTimerData[Key] then
+    self:RemoveDungeonEvent(Key)
+  end
+  if nil == next(self.FlexibleTimerData) then
+    self:StopFlexibleTimerTick()
+  end
+end
+
+function BP_EMGameMode_C:BPPauseFlexibleTimer(Key)
+  DebugPrint("BpTimerDebug: BPPauseFlexibleTimer", Key)
+  local Data = self:GetFlexibleTimerData(Key)
+  if not Data or Data.bPaused then
+    return
+  end
+  Data.bPaused = true
+  self:PauseTimer(Key)
+  local RemainTime = self:BPGetFlexibleTimerRemainTime(Key)
+  if RemainTime and RemainTime >= 0 then
+    self:UpdateFlexibleTimerState(Key, RemainTime, true)
+  end
+end
+
+function BP_EMGameMode_C:BPResumeFlexibleTimer(Key)
+  DebugPrint("BpTimerDebug: BPResumeFlexibleTimer", Key)
+  local Data = self:GetFlexibleTimerData(Key)
+  if not Data or not Data.bPaused then
+    return
+  end
+  self:UnPauseTimer(Key)
+  Data.bPaused = false
+  local RemainTime = self:BPGetFlexibleTimerRemainTime(Key)
+  if RemainTime and RemainTime >= 0 then
+    self:UpdateFlexibleTimerState(Key, RemainTime, false)
+  end
+end
+
+function BP_EMGameMode_C:BPModifyFlexibleTimerRemainTime(Key, RemainDelta)
+  DebugPrint("BpTimerDebug: BPModifyFlexibleTimerRemainTime", Key, RemainDelta)
+  local Data = self:GetFlexibleTimerData(Key)
+  if not Data or not RemainDelta then
+    return false
+  end
+  local CurRemainTime = self:BPGetFlexibleTimerRemainTime(Key)
+  if not CurRemainTime or CurRemainTime < 0 then
+    return false
+  end
+  local NewRemainTime = CurRemainTime + RemainDelta
+  local WasPaused = Data.bPaused
+  self:RemoveTimer(Key)
+  if NewRemainTime <= 0 then
+    self:BPOnFlexibleTimerEnd(Key)
+    return true
+  end
+  self:AddTimer(NewRemainTime, self.BPOnFlexibleTimerEnd, false, 0, Key, Data.IsRealTime, Key)
+  if WasPaused then
+    self:PauseTimer(Key)
+  end
+  self:UpdateFlexibleTimerState(Key, NewRemainTime, WasPaused)
+  return true
+end
+
+function BP_EMGameMode_C:BPOnFlexibleTimerEnd(Key)
+  DebugPrint("BpTimerDebug: BPOnFlexibleTimerEnd", Key)
+  self:InitFlexibleTimerData()
+  self.FlexibleTimerData[Key] = nil
+  self:RemoveFlexibleTimer(Key)
+  local FuncName = "BPOnFlexibleTimerEnd_" .. Key
+  if self[FuncName] then
+    self[FuncName](self)
+  end
+  if self.LevelGameMode then
+    self.LevelGameMode:TriggerDungeonComponentFun(FuncName)
+  end
+  if not self.FlexibleTimerData[Key] then
+    self:RemoveDungeonEvent(Key)
+  end
+  if nil == next(self.FlexibleTimerData) then
+    self:StopFlexibleTimerTick()
+  end
 end
 
 function BP_EMGameMode_C:SetClientDungeonUIState(DungeonUIState)
@@ -1285,6 +1488,43 @@ function BP_EMGameMode_C:OnTriggerMechanismManualItem(ManualCombatId, ComponentS
       end
     end
   end
+end
+
+local function FindManualItemsInMechanismMap(GameState, LevelLoader, LevelId, ManualItemId)
+  local Matches = {}
+  
+  local function CollectMatchedItem(Item)
+    if IsValid(Item) and Item.ManualItemId == ManualItemId and LevelLoader:GetLevelId(Item) == LevelId then
+      table.insert(Matches, Item)
+    end
+  end
+  
+  local _ = UE.FArray
+  for _, MechanismGroup in pairs(GameState.MechanismMap) do
+    for _, Item in pairs(MechanismGroup.Array:ToTable()) do
+      CollectMatchedItem(Item)
+    end
+  end
+  return Matches
+end
+
+function BP_EMGameMode_C:TriggerManualItemByLevel(LevelId, ManualItemId, StateId)
+  local LevelLoader = self:GetLevelLoader()
+  if not IsValid(LevelLoader) then
+    GWorld.logger.error("TriggerManualItemByLevel 找不到 LevelLoader, LevelId=" .. tostring(LevelId))
+    return
+  end
+  local Matches = FindManualItemsInMechanismMap(self.EMGameState, LevelLoader, LevelId, ManualItemId)
+  if 1 ~= #Matches then
+    GWorld.logger.error("TriggerManualItemByLevel 匹配机关数量异常, Count=" .. #Matches .. ", LevelId=" .. tostring(LevelId) .. ", ManualItemId=" .. tostring(ManualItemId) .. ", StateId=" .. tostring(StateId))
+    return
+  end
+  local TargetItem = Matches[1]
+  if not TargetItem.ChangeState then
+    GWorld.logger.error("TriggerManualItemByLevel 目标机关不支持 ChangeState, ManualItemId=" .. tostring(ManualItemId))
+    return
+  end
+  TargetItem:ChangeState("Manual", 0, StateId)
 end
 
 function BP_EMGameMode_C:OnTriggerMechanismMonsterNest(ManualId, MonsterNum, MonsterSpawnInterval, MonsterUnitIdArr, MonsterUnitType, MonsterPresetTarget, MonsterPresetTargetId)
@@ -3275,10 +3515,16 @@ function BP_EMGameMode_C:StartShootTargetGameByGameMode(GameId)
   return SessionId
 end
 
-function BP_EMGameMode_C:GetMonsterSpawnAirAlertLeadTime(SpawnKind)
+function BP_EMGameMode_C:GetMonsterSpawnAirAlertLeadTime(SpawnKind, bServerHosted)
   local EnableByKind = Const.MonsterSpawnAirAlertEnableByKind
   if nil == EnableByKind or true ~= EnableByKind[SpawnKind] then
     return 0
+  end
+  if bServerHosted then
+    local ServerEnableByKind = Const.MonsterSpawnAirAlertServerHostedEnableByKind
+    if nil == ServerEnableByKind or true ~= ServerEnableByKind[SpawnKind] then
+      return 0
+    end
   end
   return Const.MonsterSpawnAirAlertLeadTime or 0
 end

@@ -3,22 +3,22 @@ return {
   storyDescription = "",
   lineData = {
     {
-      startStory = "1789117771956570",
+      startStory = "17896304393001698866",
       startPort = "StoryStart",
-      endStory = "1789117772776604",
+      endStory = "17896304393001698868",
       endPort = "In"
     },
     {
-      startStory = "1789117772776604",
+      startStory = "17896304393001698868",
       startPort = "Success",
-      endStory = "1789117771956573",
+      endStory = "17896304393001698867",
       endPort = "StoryEnd"
     }
   },
   storyNodeData = {
-    ["1789117771956570"] = {
+    ["17896304393001698866"] = {
       isStoryNode = true,
-      key = "1789117771956570",
+      key = "17896304393001698866",
       type = "StoryStartNode",
       name = "StoryStart",
       pos = {x = 800, y = 300},
@@ -29,9 +29,9 @@ return {
         commentData = {}
       }
     },
-    ["1789117771956573"] = {
+    ["17896304393001698867"] = {
       isStoryNode = true,
-      key = "1789117771956573",
+      key = "17896304393001698867",
       type = "StoryEndNode",
       name = "StoryEnd",
       pos = {x = 2800, y = 300},
@@ -42,9 +42,9 @@ return {
         commentData = {}
       }
     },
-    ["1789117772776604"] = {
+    ["17896304393001698868"] = {
       isStoryNode = true,
-      key = "1789117772776604",
+      key = "17896304393001698868",
       type = "StoryNode",
       name = "任务节点",
       pos = {x = 1668, y = 312},
@@ -78,42 +78,42 @@ return {
       questNodeData = {
         lineData = {
           {
-            startQuest = "1789117772776609",
+            startQuest = "17896304393001698869",
             startPort = "QuestStart",
-            endQuest = "1789117772776612",
+            endQuest = "17896304393001698872",
             endPort = "In"
           },
           {
-            startQuest = "1789117772776612",
+            startQuest = "17896304393001698872",
             startPort = "Out",
-            endQuest = "1789117772776610",
+            endQuest = "17896304393001698870",
             endPort = "Success"
           }
         },
         nodeData = {
-          ["1789117772776609"] = {
-            key = "1789117772776609",
+          ["17896304393001698869"] = {
+            key = "17896304393001698869",
             type = "QuestStartNode",
             name = "QuestStart",
             pos = {x = 800, y = 300},
             propsData = {ModeType = 0}
           },
-          ["1789117772776610"] = {
-            key = "1789117772776610",
+          ["17896304393001698870"] = {
+            key = "17896304393001698870",
             type = "QuestSuccessNode",
             name = "QuestSuccess",
             pos = {x = 2800, y = 300},
             propsData = {ModeType = 0}
           },
-          ["1789117772776611"] = {
-            key = "1789117772776611",
+          ["17896304393001698871"] = {
+            key = "17896304393001698871",
             type = "QuestFailNode",
             name = "QuestFail",
             pos = {x = 2800, y = 700},
             propsData = {}
           },
-          ["1789117772776612"] = {
-            key = "1789117772776612",
+          ["17896304393001698872"] = {
+            key = "17896304393001698872",
             type = "TalkNode",
             name = "法露茜希尔妲",
             pos = {x = 1418, y = 374},

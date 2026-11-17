@@ -919,6 +919,13 @@ return ReadOnly("Message", {
     MessageId = 300511,
     MessageType = "Text"
   },
+  [300512] = {
+    MessageContentGamePad = "Message_Guide_Forge_12",
+    MessageContentPC = "Message_Guide_Forge_12",
+    MessageContentPhone = "Message_Guide_Forge_12",
+    MessageId = 300512,
+    MessageType = "Text"
+  },
   [300601] = {
     MessageContentGamePad = "Message_Guide_BattleBag_1",
     MessageContentPC = "Message_Guide_BattleBag_1",

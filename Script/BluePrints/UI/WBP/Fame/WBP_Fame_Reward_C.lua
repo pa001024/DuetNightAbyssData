@@ -92,10 +92,16 @@ function M:InitBigReward()
   end
   local EmptySlot = UWidgetLayoutLibrary.SlotAsCanvasSlot(self.BigReward_Img)
   local Offsets = EmptySlot:GetOffsets()
-  rawset(self, "OriginalBottomValue", Offsets.Bottom)
-  rawset(self, "OriginalRightValue", Offsets.Right)
-  Offsets.Bottom = Offsets.Bottom * TargetSize
-  Offsets.Right = Offsets.Right * TargetSize
+  local OriginalBottom = rawget(self, "OriginalBottomValue")
+  local OriginalRight = rawget(self, "OriginalRightValue")
+  if nil == OriginalBottom or nil == OriginalRight then
+    OriginalBottom = Offsets.Bottom
+    OriginalRight = Offsets.Right
+    rawset(self, "OriginalBottomValue", OriginalBottom)
+    rawset(self, "OriginalRightValue", OriginalRight)
+  end
+  Offsets.Bottom = OriginalBottom * TargetSize
+  Offsets.Right = OriginalRight * TargetSize
   EmptySlot:SetOffsets(Offsets)
   local BigRewardName = BigRewardData.CarouselTitle and BigRewardData.CarouselTitle or "未配表 临时名称"
   self.TextRewardName:SetText(GText(BigRewardName))

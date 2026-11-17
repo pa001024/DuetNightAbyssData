@@ -1,6 +1,13 @@
 local EffectResults = require("BluePrints.Combat.BattleLogic.EffectResults")
 local LuaConst = require("EMLuaConst")
 local MiscUtils = require("Utils.MiscUtils")
+
+local function DungeonPreloadLog(...)
+  if LuaConst.bDungeonPlayerPreloadDebug then
+    DebugPrint("DungeonPlayerPreload@", ...)
+  end
+end
+
 local Component = {}
 local AI_DEBUG_BATTLE_PET_HIDE = "AIDeBug_BattlePetHide"
 
@@ -15,19 +22,10 @@ function Component:OnRep_ServerBornInfo()
   self.BornInfo = EffectResults.UnpackEffectStruct(self.ServerBornInfo)
 end
 
-function Component:OnRep_ServerAppearanceSuit()
-  self.AppearanceSuit = EffectResults.UnpackEffectStruct(self.ServerAppearanceSuit)
-  if self.InfoForInit and not self.InfoForInit.AppearanceSuit then
-    self.InfoForInit.AppearanceSuit = self.AppearanceSuit
-  end
-  if self.ServerInitSuccess and self.InitSuccess and (self:IsPlayer() or self:IsPhantom()) then
-    self:InitAppearanceSuit(self.AppearanceSuit)
-  end
-end
-
 function Component:OnRep_ServerInitSuccessOld()
   if self.ServerInitSuccess == true then
     print(_G.LogTag, "OnRep_ServerInitSuccess")
+    self.AppearanceSuit = EffectResults.UnpackEffectStruct(self.ServerAppearanceSuit)
     self.InfoForInit = self:GetInfoForInit()
     if self.IsFromCache then
       self.InfoForInit.InitType = "FromCache"
@@ -204,8 +202,22 @@ function Component:InitCharacterInfo(Info)
     return
   end
   self.CacheInfo = Info
+  if Info.AppearanceSuit then
+    self.CurrentSkinId = Info.AppearanceSuit.SkinId
+  else
+    self.CurrentSkinId = Info.SkinId
+  end
+  self.ShadowModelId = Info.ShadowModelId or 0
   self:PreInitInfo(Info)
-  if not self.InitSuccess and IsEmptyTable(self.WaitInitTags) then
+  self:PrepareWaitInitTags()
+  local bStartDungeonPreload = false
+  if self:GetWaitInitTag(Const.CharWaitInitTag.AssetsLoading) and self:NeedDungeonPlayerPreload() then
+    bStartDungeonPreload = self:StartDungeonPlayerPreload()
+    if not bStartDungeonPreload then
+      self:SetWaitInitTag(false, Const.CharWaitInitTag.AssetsLoading)
+    end
+  end
+  if not bStartDungeonPreload and not self.InitSuccess and IsEmptyTable(self.WaitInitTags) then
     self:RealInitInfo(Info)
   end
   if self.FromArmory then
@@ -345,9 +357,91 @@ function Component:PrepareWaitInitTags()
   if not self.IsSimplePlayer and self:NeedPreloadAssets() then
     self:SetWaitInitTag(true, Const.CharWaitInitTag.AssetsLoading)
   end
+  if self:NeedDungeonPlayerPreload() then
+    self:SetWaitInitTag(true, Const.CharWaitInitTag.AssetsLoading)
+  end
   if not IsEmptyTable(self.WaitInitTags) then
     self:SetCharacterActive(false, "Init")
   end
+end
+
+function Component:NeedDungeonPlayerPreload()
+  if IsDedicatedServer(self) or self.IsSimplePlayer then
+    return false
+  end
+  if not self:IsPlayer() then
+    return false
+  end
+  if not LuaConst.EnablePIEDungeonPlayerPreload and UE4.URuntimeCommonFunctionLibrary.IsPlayInEditor(self) then
+    return false
+  end
+  if self.FromOtherWorld then
+    return false
+  end
+  if not GWorld or not GWorld:GetAvatar() then
+    return false
+  end
+  local GameInstance = GWorld.GameInstance
+  if GameInstance and GameInstance.IsInTempScene and GameInstance:IsInTempScene() then
+    return false
+  end
+  local Travel = WorldTravelSubsystem(self)
+  if not Travel or not Travel:IsDungeonWorld() then
+    return false
+  end
+  if self:IsMainPlayer() then
+    return LuaConst.EnableMainPlayerDungeonPreload == true
+  end
+  if IsClient(self) and self:GetLocalRole() == Const.ROLE_SimulatedProxy then
+    return true == LuaConst.EnableTeammateDungeonPreload
+  end
+  return false
+end
+
+function Component:GetDungeonPlayerPreloadElapsedMS()
+  if not self.DungeonPlayerPreloadStartTime then
+    return 0
+  end
+  return (UE4.UGameplayStatics.GetRealTimeSeconds(self) - self.DungeonPlayerPreloadStartTime) * 1000
+end
+
+function Component:StartDungeonPlayerPreload()
+  local PreloadSystem = UE4.USubsystemBlueprintLibrary.GetGameInstanceSubsystem(self, UE4.URolePreloadGameInstanceSubsystem)
+  if not PreloadSystem or not PreloadSystem:EnableOptimization() then
+    DungeonPreloadLog("预加载系统不可用(EnableOptimization=false)，跳过等待", self.Eid, self.CurrentRoleId)
+    return false
+  end
+  self.DungeonPlayerPreloadGen = (self.DungeonPlayerPreloadGen or 0) + 1
+  local Gen = self.DungeonPlayerPreloadGen
+  self.DungeonPlayerPreloadFinished = false
+  self.DungeonPlayerPreloadStartTime = UE4.UGameplayStatics.GetRealTimeSeconds(self)
+  local TimeOut = LuaConst.DungeonPlayerPreloadTimeOut or 10.0
+  DungeonPreloadLog("发起按玩家预加载", self.Eid, self.CurrentRoleId, "IsMain=" .. tostring(self:IsMainPlayer()), "超时=" .. tostring(TimeOut) .. "s")
+  self:AddTimer(TimeOut, function()
+    if self.DungeonPlayerPreloadGen ~= Gen or self.DungeonPlayerPreloadFinished then
+      return
+    end
+    self.DungeonPlayerPreloadFinished = true
+    DungeonPreloadLog(string.format("资产预加载超时放行 实际耗时 %.1f ms", self:GetDungeonPlayerPreloadElapsedMS()), self.Eid, self.CurrentRoleId)
+    self:SetWaitInitTag(false, Const.CharWaitInitTag.AssetsLoading)
+  end, false)
+  local Started = PreloadSystem:PreloadDungeonPlayerAssets(self, {
+    self,
+    function(_, bSuccess)
+      if self.DungeonPlayerPreloadGen ~= Gen or self.DungeonPlayerPreloadFinished then
+        return
+      end
+      self.DungeonPlayerPreloadFinished = true
+      DungeonPreloadLog(string.format("资产预加载完成 实际耗时 %.1f ms", self:GetDungeonPlayerPreloadElapsedMS()), self.Eid, self.CurrentRoleId, "bSuccess=" .. tostring(bSuccess))
+      self:SetWaitInitTag(false, Const.CharWaitInitTag.AssetsLoading)
+    end
+  })
+  if not Started then
+    self.DungeonPlayerPreloadFinished = true
+    DungeonPreloadLog("未发起(无路径或同 UnitId 已有缓存)，跳过等待", self.Eid, self.CurrentRoleId)
+    return false
+  end
+  return true
 end
 
 function Component:NeedPreloadAssets()
@@ -360,6 +454,9 @@ end
 function Component:NeedCacheLoadAssets()
   local IsPIE = UE4.URuntimeCommonFunctionLibrary.IsPlayInEditor(self)
   if IsPIE or IsDedicatedServer(self) then
+    return false
+  end
+  if self:NeedDungeonPlayerPreload() then
     return false
   end
   local Res = false
@@ -690,9 +787,6 @@ function Component:OnCharacterReady(Info)
     end
     return
   end
-  if self.CurrentRoleId == 1504 then
-    self:GetMovementComponent().LargeClientDashDistance = 1500
-  end
   self:GetBossDestructableComponent()
   local IsAut = IsAuthority(self)
   if IsAut then
@@ -723,6 +817,9 @@ function Component:OnCharacterReady(Info)
         self:ServerSetBattlePet(PetId, PetLevel, true, AffixList)
         self:HandleHidePet()
       end
+    end
+    if Info.DNASeasonAffixes then
+      require("BluePrints.Combat.DNASeason.DNASeasonAffixLibrary").InitFromDump(self, Info.DNASeasonAffixes)
     end
   elseif self.GetAccessories then
     for _, Accessory in pairs(self:GetAccessories()) do

@@ -1,4 +1,5 @@
 local PreviewLevelHandoffMask = require("BluePrints.UI.Common.Preview.PreviewLevelHandoffMask")
+local PreviewSceneService = require("BluePrints.UI.Common.Preview.PreviewSceneService")
 local M = {}
 
 function M:Init()
@@ -54,6 +55,14 @@ function M:GetPreviewSceneTrans()
   return self.PreviewSceneTrans
 end
 
+function M:GetPreviewLevelName()
+  local SafeKey = PreviewSceneService.SanitizePreviewInstanceKey(self.PreviewInstanceKey)
+  if SafeKey then
+    return "PreviewLevel" .. self.EPreviewSceneType .. "_" .. SafeKey
+  end
+  return "PreviewLevel" .. self.EPreviewSceneType
+end
+
 local function GetLevelScriptActor(WorldLoader, PreviewLevelName)
   local PreviewLevelStreaming = WorldLoader[PreviewLevelName]
   if not PreviewLevelStreaming then
@@ -74,6 +83,7 @@ function M:TryLoadPreviewScene(SceneType)
   end
   if not self.PreviewSceneLocation then
     local Loc = 180000 + self.EPreviewSceneType * 1000
+    Loc = Loc + PreviewSceneService.CalcPreviewInstanceLocationOffset(self.PreviewInstanceKey)
     self.PreviewSceneLocation = FVector(Loc, Loc, Loc)
   end
   local PreviewLevelLocation = self.PreviewSceneLocation
@@ -85,12 +95,12 @@ function M:TryLoadPreviewScene(SceneType)
     TargetTrans.Translation = PreviewLevelLocation
     TargetTrans.Rotation = FRotator(0, 0, 0):ToQuat()
     self.PreviewSceneTrans = TargetTrans
-    local PreviewLevelName = "PreviewLevel" .. self.EPreviewSceneType
+    local PreviewLevelName = self:GetPreviewLevelName()
     self.IsPreviewSceneLoading = true
-    local UnitBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitBudgetAllocatorSubsystem)
-    if UnitBudgetMgr then
-      self.EnableUnitHiddenOptimizationBeforeLoadScene = UnitBudgetMgr.bEnableUnitHiddenOptimization
-      UnitBudgetMgr.bEnableUnitHiddenOptimization = false
+    local UnitHiddenMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitHiddenBudgetSubsystem)
+    if UnitHiddenMgr then
+      self.EnableUnitHiddenOptimizationBeforeLoadScene = UnitHiddenMgr.bEnableUnitHiddenOptimization
+      UnitHiddenMgr.bEnableUnitHiddenOptimization = false
     end
     if not IsPreviewSceneHasRef(PreviewLevelName) then
       local bSuccess = WorldLoader:LoadPreviewLevel(PreviewLevelName, Path, function()
@@ -131,13 +141,13 @@ end
 
 function M:UnloadPreviewScene(bKeepWorldLoaded)
   if self.bPreviewSceneLoaded then
-    local PreviewLevelName = "PreviewLevel" .. self.EPreviewSceneType
+    local PreviewLevelName = self:GetPreviewLevelName()
     self.bPreviewSceneLoaded = false
     DecreasePreviewSceneRefCount(PreviewLevelName)
     if not IsPreviewSceneHasRef(PreviewLevelName) then
-      local UnitBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitBudgetAllocatorSubsystem)
-      if UnitBudgetMgr then
-        UnitBudgetMgr.bEnableUnitHiddenOptimization = self.EnableUnitHiddenOptimizationBeforeLoadScene
+      local UnitHiddenMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(GWorld.GameInstance, UE4.UUnitHiddenBudgetSubsystem)
+      if UnitHiddenMgr then
+        UnitHiddenMgr.bEnableUnitHiddenOptimization = self.EnableUnitHiddenOptimizationBeforeLoadScene
         self.EnableUnitHiddenOptimizationBeforeLoadScene = nil
       end
       local GameMode = UE4.UGameplayStatics.GetGameMode(self.ViewUI)
@@ -148,7 +158,7 @@ function M:UnloadPreviewScene(bKeepWorldLoaded)
         if Controller then
           UTalkSequenceFunctionLibrary.UpdatePlayerCameraManager(Controller)
         end
-        WorldLoader:UnloadPreviewLevel("PreviewLevel" .. self.EPreviewSceneType, bKeepWorldLoaded)
+        WorldLoader:UnloadPreviewLevel(PreviewLevelName, bKeepWorldLoaded)
         if IsValid(self.ArmoryHelper) then
           self.ArmoryHelper:SetPreviewLevelActor(nil)
           self.ArmoryHelper:OnPreviewSceneUnloaded()

@@ -96,7 +96,12 @@ function M:GoToTargetPageClick()
   end
   local PageConfigData = DataMgr.EventPortal[self.CurActivityId]
   if PageConfigData.JumpUIId then
-    PageJumpUtils:JumpToTargetPageByJumpId(PageConfigData.JumpUIId)
+    local ActivityConfigData = DataMgr.EventMain[self.CurActivityId]
+    if ActivityConfigData and ActivityConfigData.ServerEventType == "Temple" then
+      PageJumpUtils:JumpToTargetPageByJumpId(PageConfigData.JumpUIId, self.CurActivityId)
+    else
+      PageJumpUtils:JumpToTargetPageByJumpId(PageConfigData.JumpUIId)
+    end
   else
     local ActivityMain = UIManager(self):GetUIObj("ActivityMain")
     if ActivityMain then

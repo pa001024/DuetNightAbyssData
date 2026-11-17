@@ -88,7 +88,8 @@ return ReadOnly("Condition2System", {
   },
   [4220] = {
     [1] = "AdvertisingPopUp",
-    [2] = "GameEvent"
+    [2] = "DNASeasonBag",
+    [3] = "GameEvent"
   },
   [4230] = {
     [1] = "Party",

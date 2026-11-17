@@ -114,6 +114,24 @@ return ReadOnly("Access", {
     AccessText = "Access_Monster_HardNormal",
     UIUnlockRuleId = "ModDungeon"
   },
+  SeasonAbyss = {
+    AccessKey = "SeasonAbyss",
+    AccessParam = "169",
+    AccessRule = "InterfaceJump",
+    AccessText = "Text_SeasonAbyss"
+  },
+  SeasonDepute = {
+    AccessKey = "SeasonDepute",
+    AccessParam = "164",
+    AccessRule = "InterfaceJump",
+    AccessText = "Text_SeasonDepute"
+  },
+  SeasonNestBoss = {
+    AccessKey = "SeasonNestBoss",
+    AccessParam = "165",
+    AccessRule = "InterfaceJump",
+    AccessText = "Text_SeasonNestBoss"
+  },
   Shop_Abyss = {
     AccessKey = "Shop_Abyss",
     AccessParam = "AbyssShop",
@@ -134,6 +152,13 @@ return ReadOnly("Access", {
     AccessRule = "Return",
     AccessText = "UI_SHOP_Fishing",
     UIUnlockRuleId = "Shop"
+  },
+  Shop_Guild = {
+    AccessKey = "Shop_Guild",
+    AccessParam = "GuildShop",
+    AccessRule = "Return",
+    AccessText = "UI_GuildShop",
+    UIUnlockRuleId = "OpenGuild"
   },
   Shop_HuaxuEvent = {
     AccessKey = "Shop_HuaxuEvent",
@@ -388,6 +413,14 @@ return ReadOnly("Access", {
     AccessKey = "Text_SHOP_MAINTAB_GACHA",
     AccessText = "Text_SHOP_MAINTAB_GACHA"
   },
+  Text_SeasonEquipBreakdown = {
+    AccessKey = "Text_SeasonEquipBreakdown",
+    AccessText = "Text_SeasonEquipBreakdown"
+  },
+  Text_SeasonQuest = {
+    AccessKey = "Text_SeasonQuest",
+    AccessText = "Text_SeasonQuest"
+  },
   Text_SellWeapon = {
     AccessKey = "Text_SellWeapon",
     AccessText = "Text_SellWeapon"
@@ -403,6 +436,10 @@ return ReadOnly("Access", {
   Text_Task = {
     AccessKey = "Text_Task",
     AccessText = "MAIN_UI_QUEST"
+  },
+  Text_TopLevel = {
+    AccessKey = "Text_TopLevel",
+    AccessText = "Text_TopLevel"
   },
   Text_WeeklyDungeon = {
     AccessKey = "Text_WeeklyDungeon",

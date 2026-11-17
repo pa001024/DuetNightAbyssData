@@ -1537,6 +1537,126 @@ T.RT_206 = {
   219,
   17231
 }
+T.RT_207 = {
+  100,
+  18111,
+  217
+}
+T.RT_208 = {
+  218111,
+  218112,
+  218112,
+  218112,
+  218113
+}
+T.RT_209 = {
+  100,
+  18121,
+  217
+}
+T.RT_210 = {
+  218121,
+  218122,
+  218122,
+  218122,
+  218123
+}
+T.RT_211 = {
+  218211,
+  218212,
+  218212,
+  218212,
+  218213
+}
+T.RT_212 = {
+  218221,
+  218222,
+  218222,
+  218222,
+  218223
+}
+T.RT_213 = {
+  218311,
+  218312,
+  218312,
+  218312,
+  218313
+}
+T.RT_214 = {
+  218321,
+  218322,
+  218322,
+  218322,
+  218323
+}
+T.RT_215 = {
+  101,
+  100,
+  18111,
+  18121,
+  217,
+  18131
+}
+T.RT_216 = {
+  100,
+  18211,
+  217
+}
+T.RT_217 = {
+  218411,
+  218412,
+  218412,
+  218412,
+  218413
+}
+T.RT_218 = {
+  100,
+  18221,
+  219
+}
+T.RT_219 = {
+  218421,
+  218422,
+  218422,
+  218422,
+  218423
+}
+T.RT_220 = {
+  218511,
+  218512,
+  218512,
+  218512,
+  218513
+}
+T.RT_221 = {
+  218521,
+  218522,
+  218522,
+  218522,
+  218523
+}
+T.RT_222 = {
+  218611,
+  218612,
+  218612,
+  218612,
+  218613
+}
+T.RT_223 = {
+  218621,
+  218622,
+  218622,
+  218622,
+  218623
+}
+T.RT_224 = {
+  101,
+  100,
+  18211,
+  18221,
+  219,
+  211
+}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -3402,5 +3522,185 @@ return ReadOnly("AbyssDungeon", {
     DungeonId = 20303,
     DungeonMonsters = T.RT_120,
     RoomId = T.RT_205
+  },
+  [2181011] = {
+    AbyssBuffID = T.RT_207,
+    AbyssDungeonId = 2181011,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_72,
+    MonsterBuff = T.RT_90,
+    RoomId = T.RT_208
+  },
+  [2181012] = {
+    AbyssBuffID = T.RT_209,
+    AbyssDungeonId = 2181012,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_55,
+    MonsterBuff = T.RT_14,
+    RoomId = T.RT_210
+  },
+  [2181021] = {
+    AbyssBuffID = T.RT_207,
+    AbyssDungeonId = 2181021,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_118,
+    MonsterBuff = T.RT_90,
+    RoomId = T.RT_211
+  },
+  [2181022] = {
+    AbyssBuffID = T.RT_209,
+    AbyssDungeonId = 2181022,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_120,
+    MonsterBuff = T.RT_14,
+    RoomId = T.RT_212
+  },
+  [2181031] = {
+    AbyssBuffID = T.RT_207,
+    AbyssDungeonId = 2181031,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_96,
+    MonsterBuff = T.RT_90,
+    RoomId = T.RT_213
+  },
+  [2181032] = {
+    AbyssBuffID = T.RT_209,
+    AbyssDungeonId = 2181032,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_108,
+    MonsterBuff = T.RT_14,
+    RoomId = T.RT_214
+  },
+  [2182011] = {
+    AbyssBuffID = T.RT_215,
+    AbyssDungeonId = 2182011,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_72,
+    RoomId = T.RT_208
+  },
+  [2182021] = {
+    AbyssBuffID = T.RT_215,
+    AbyssDungeonId = 2182021,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_55,
+    RoomId = T.RT_210
+  },
+  [2182031] = {
+    AbyssBuffID = T.RT_215,
+    AbyssDungeonId = 2182031,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_118,
+    RoomId = T.RT_211
+  },
+  [2182041] = {
+    AbyssBuffID = T.RT_215,
+    AbyssDungeonId = 2182041,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_120,
+    RoomId = T.RT_212
+  },
+  [2182051] = {
+    AbyssBuffID = T.RT_215,
+    AbyssDungeonId = 2182051,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_96,
+    RoomId = T.RT_213
+  },
+  [2182061] = {
+    AbyssBuffID = T.RT_215,
+    AbyssDungeonId = 2182061,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_108,
+    RoomId = T.RT_214
+  },
+  [2183011] = {
+    AbyssBuffID = T.RT_216,
+    AbyssDungeonId = 2183011,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_53,
+    MonsterBuff = T.RT_14,
+    RoomId = T.RT_217
+  },
+  [2183012] = {
+    AbyssBuffID = T.RT_218,
+    AbyssDungeonId = 2183012,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_116,
+    MonsterBuff = T.RT_75,
+    RoomId = T.RT_219
+  },
+  [2183021] = {
+    AbyssBuffID = T.RT_216,
+    AbyssDungeonId = 2183021,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_63,
+    MonsterBuff = T.RT_14,
+    RoomId = T.RT_220
+  },
+  [2183022] = {
+    AbyssBuffID = T.RT_218,
+    AbyssDungeonId = 2183022,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_118,
+    MonsterBuff = T.RT_75,
+    RoomId = T.RT_221
+  },
+  [2183031] = {
+    AbyssBuffID = T.RT_216,
+    AbyssDungeonId = 2183031,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_108,
+    MonsterBuff = T.RT_14,
+    RoomId = T.RT_222
+  },
+  [2183032] = {
+    AbyssBuffID = T.RT_218,
+    AbyssDungeonId = 2183032,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_96,
+    MonsterBuff = T.RT_75,
+    RoomId = T.RT_223
+  },
+  [2184011] = {
+    AbyssBuffID = T.RT_224,
+    AbyssDungeonId = 2184011,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_53,
+    RoomId = T.RT_217
+  },
+  [2184021] = {
+    AbyssBuffID = T.RT_224,
+    AbyssDungeonId = 2184021,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_116,
+    RoomId = T.RT_219
+  },
+  [2184031] = {
+    AbyssBuffID = T.RT_224,
+    AbyssDungeonId = 2184031,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_63,
+    RoomId = T.RT_220
+  },
+  [2184041] = {
+    AbyssBuffID = T.RT_224,
+    AbyssDungeonId = 2184041,
+    DungeonId = 20301,
+    DungeonMonsters = T.RT_118,
+    RoomId = T.RT_221
+  },
+  [2184051] = {
+    AbyssBuffID = T.RT_224,
+    AbyssDungeonId = 2184051,
+    DungeonId = 20302,
+    DungeonMonsters = T.RT_108,
+    RoomId = T.RT_222
+  },
+  [2184061] = {
+    AbyssBuffID = T.RT_224,
+    AbyssDungeonId = 2184061,
+    DungeonId = 20303,
+    DungeonMonsters = T.RT_96,
+    RoomId = T.RT_223
   }
 })

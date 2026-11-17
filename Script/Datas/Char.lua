@@ -173,7 +173,8 @@ return ReadOnly("Char", {
       [2] = 110201,
       [3] = 11020141,
       [4] = 11020151,
-      [5] = 11020161
+      [5] = 11020161,
+      [6] = 11020181
     },
     SortPriority = 5009,
     Sound = "SOUND_ITEM_NORMAL",
@@ -441,7 +442,8 @@ return ReadOnly("Char", {
       [2] = 15030011,
       [3] = 15030121,
       [4] = 15030122,
-      [5] = 15030131
+      [5] = 15030131,
+      [6] = 15030181
     },
     SortPriority = 5012,
     Sound = "SOUND_ITEM_NORMAL",
@@ -494,7 +496,8 @@ return ReadOnly("Char", {
       [3] = 15040131,
       [4] = 15040141,
       [5] = 15040151,
-      [6] = 15040161
+      [6] = 15040161,
+      [7] = 15040181
     },
     SortPriority = 5013,
     Sound = "SOUND_ITEM_NORMAL",
@@ -701,7 +704,8 @@ return ReadOnly("Char", {
       [1] = 2102,
       [2] = 210201,
       [3] = 21020151,
-      [4] = 21020161
+      [4] = 21020161,
+      [5] = 21020181
     },
     SortPriority = 5005,
     Sound = "SOUND_ITEM_NORMAL",
@@ -744,7 +748,8 @@ return ReadOnly("Char", {
     ReleaseVersion = 160,
     RoleId = 2201,
     SkinId = {
-      [1] = 2201
+      [1] = 2201,
+      [2] = 22010181
     },
     SortPriority = 5008,
     Sound = "SOUND_ITEM_NORMAL",
@@ -843,13 +848,15 @@ return ReadOnly("Char", {
     SkinId = {
       [1] = 2401,
       [2] = 240101,
-      [3] = 24010011,
-      [4] = 24010121,
-      [5] = 24010122,
-      [6] = 24010131,
-      [7] = 24010141,
-      [8] = 24010151,
-      [9] = 24010161
+      [3] = 240102,
+      [4] = 24010011,
+      [5] = 24010121,
+      [6] = 24010122,
+      [7] = 24010131,
+      [8] = 24010141,
+      [9] = 24010151,
+      [10] = 24010161,
+      [11] = 24010181
     },
     SortPriority = 5007,
     Sound = "SOUND_ITEM_NORMAL",
@@ -955,9 +962,11 @@ return ReadOnly("Char", {
     SkinId = {
       [1] = 3102,
       [2] = 310201,
-      [3] = 31020141,
-      [4] = 31020151,
-      [5] = 31020161
+      [3] = 310202,
+      [4] = 31020141,
+      [5] = 31020151,
+      [6] = 31020161,
+      [7] = 31020181
     },
     SortPriority = 5005,
     Sound = "SOUND_ITEM_NORMAL",
@@ -1052,7 +1061,8 @@ return ReadOnly("Char", {
     SkinId = {
       [1] = 3104,
       [2] = 310401,
-      [3] = 31040161
+      [3] = 31040161,
+      [4] = 31040181
     },
     SortPriority = 4005,
     Sound = "SOUND_ITEM_NORMAL",
@@ -1160,7 +1170,8 @@ return ReadOnly("Char", {
       [3] = 32020131,
       [4] = 32020141,
       [5] = 32020151,
-      [6] = 32020161
+      [6] = 32020161,
+      [7] = 32020181
     },
     SortPriority = 4006,
     Sound = "SOUND_ITEM_NORMAL",
@@ -1201,9 +1212,16 @@ return ReadOnly("Char", {
     RegainCharItemNum = 30,
     ReleaseVersion = 180,
     RoleId = 3203,
+    SkinId = {
+      [1] = 3203,
+      [2] = 320301,
+      [3] = 32030181
+    },
     SortPriority = 5006,
     Sound = "SOUND_ITEM_NORMAL",
-    SpineBp = "WBP_Get_Avatar_WidgetKajia"
+    SpineBp = "WBP_Get_Avatar_WidgetKajia",
+    VideoBp = "WidgetBlueprint'/Game/UI/WBP/Get/Widget/Avatar/WBP_Get_Avatar_WidgetKajia.WBP_Get_Avatar_WidgetKajia'",
+    VideoLoopPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/Activity/Video_Activity_WarmUp_Splise_BG.Video_Activity_WarmUp_Splise_BG'"
   },
   [3301] = {
     ArmoryCameraPosition = T.RT_7,
@@ -1353,7 +1371,8 @@ return ReadOnly("Char", {
       [5] = 41020131,
       [6] = 41020141,
       [7] = 41020151,
-      [8] = 41020161
+      [8] = 41020161,
+      [9] = 41020181
     },
     SortPriority = 5001,
     Sound = "SOUND_ITEM_NORMAL",
@@ -1396,13 +1415,13 @@ return ReadOnly("Char", {
     RoleId = 4103,
     SkinId = {
       [1] = 4103,
-      [2] = 410301
+      [2] = 410301,
+      [3] = 41030181
     },
     SortPriority = 4001,
     Sound = "SOUND_ITEM_NORMAL",
     SpineBp = "WBP_Get_Avatar_WidgetSpLise",
     VideoBp = "WidgetBlueprint'/Game/UI/WBP/Get/Widget/Avatar/WBP_Get_Avatar_WidgetSpLise.WBP_Get_Avatar_WidgetSpLise'",
-    VideoInPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/Activity/Video_Splise_SevenDay_BG.Video_Splise_SevenDay_BG'",
     VideoLoopPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/Activity/Video_Splise_SevenDay_BG.Video_Splise_SevenDay_BG'"
   },
   [4201] = {
@@ -1448,7 +1467,8 @@ return ReadOnly("Char", {
       [1] = 4201,
       [2] = 42010121,
       [3] = 42010122,
-      [4] = 42010131
+      [4] = 42010131,
+      [5] = 42010181
     },
     SortPriority = 5002,
     Sound = "SOUND_ITEM_NORMAL",
@@ -1951,7 +1971,8 @@ return ReadOnly("Char", {
     ReleaseVersion = 160,
     RoleId = 220101,
     SkinId = {
-      [1] = 220101
+      [1] = 220101,
+      [2] = 22010281
     },
     SortPriority = 5008,
     Sound = "SOUND_ITEM_NORMAL",

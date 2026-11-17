@@ -16,7 +16,7 @@ end
 function M:Init()
   self.Btn_Close:Init("Close", self, self.OnBackKeyDown)
   self.SortType = CommonConst.DESC
-  self.SortSelection = 1
+  self.SortSelection = 3
   self.WBP_Armory_PetAchive = UIManager(self):CreateWidget(PetArchivePath)
   self.Group_Page:ClearChildren()
   self.Group_Page:AddChildToOverlay(self.WBP_Armory_PetAchive)
@@ -37,8 +37,12 @@ function M:Init()
   self.WBP_Armory_PetAchive.Com_EmptyBg_1.Text_Empty:SetText(GText("AvailablePet_Empty"))
   self.WBP_Armory_PetAchive.Pet_Sort:Init(self, {
     GText("UI_RARITY_NAME"),
-    GText("Pet_Affix_Type")
-  }, CommonConst.DESC)
+    GText("Pet_Affix_Type"),
+    GText("Pet_Affix")
+  }, CommonConst.DESC, {
+    SortBy = self.SortSelection
+  })
+  self.WBP_Armory_PetAchive.Pet_Sort:SelectItem(self.SortSelection)
   self.WBP_Armory_PetAchive.Pet_Sort:BindEventOnSelectionsChanged(self, self.OnSortSelectionChanged)
   self.WBP_Armory_PetAchive.Pet_Sort:BindEventOnSortTypeChanged(self, self.OnSortTypeChanged)
   self.WBP_Armory_PetAchive.Switcher_Lock:SetActiveWidgetIndex(1)
@@ -242,6 +246,7 @@ function M:OnSiftSelectionsChanged(SelectedItems, ItemDatas)
   self.SelectedSiftItems = SelectedItems
   self.SiftItemDatas = ItemDatas
   self.ContentArray = self:FilterPetContentArray(self:GetCurrntKindPet())
+  ArmoryUtils:SortEntryPets(self.ContentArray, self.SortSelection, self.SortType == CommonConst.DESC)
   self:FillListview()
 end
 

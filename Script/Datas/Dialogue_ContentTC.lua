@@ -174582,7 +174582,7 @@ LookAt{LookAtDescription{"250006:n(100001)"}}
   },
   {
     MinKey = 12070547,
-    MaxKey = 20000513,
+    MaxKey = 12080111,
     Loader = function()
       return {
         [12070547] = {
@@ -175979,6 +175979,4103 @@ LookAt{LookAtDescription{"250006:n(100001)"}}
           NextDialogue = 12070694,
           SpeakNpcId = 260028
         },
+        [12080000] = {
+          Content = "“极光号”列车劫案发生前144小时，在神弃者同盟潜伏于暗处的獠牙露出之前——",
+          DialogueId = 12080000,
+          GUID = "1E3DB300",
+          NextDialogue = 12080001
+        },
+        [12080001] = {
+          Content = "地下锻铁厂，杰克的牌局上，场内的气氛已至高点。",
+          ContentTC = "地下鍛鐵廠，傑克的牌局上，場內的氣氛已至高點。",
+          DialogueId = 12080001,
+          GUID = "1E3DB32A"
+        },
+        [12080100] = {
+          Content = "加注啊，卡诺师傅，这把牌不错！",
+          ContentTC = "加注啊，卡諾師傅，這把牌不錯！",
+          DialogueId = 12080100,
+          GUID = "1E3DC368",
+          NextDialogue = 12080101,
+          SpeakNpcId = 270009
+        },
+        [12080101] = {
+          Content = "铁砧上可敲不出金币，就算你把那修理锤抡生风了，能抡出三俩个铜板吗？这可是顺风翻盘的大好机会！",
+          ContentTC = "鐵砧上可敲不出金幣，就算你把那修理錘掄生風了，能掄出三倆個銅板嗎？這可是順風翻盤的大好機會！",
+          DialogueId = 12080101,
+          GUID = "1E3DC392",
+          NextDialogue = 12080102,
+          SpeakNpcId = 270010
+        },
+        [12080102] = {
+          Content = "就是啊，现在不赶快抓住机会，下半生还得继续当牛做马！",
+          ContentTC = "就是啊，現在不趕快抓住機會，下半生還得繼續當牛做馬！",
+          DialogueId = 12080102,
+          GUID = "1E3DC3BC",
+          NextDialogue = 12080103,
+          SpeakNpcId = 270009
+        },
+        [12080103] = {
+          Content = "能安静点吗……你们这样，让我没法集中精神思考……",
+          ContentTC = "能安靜點嗎……你們這樣，讓我沒法集中精神思考……",
+          DialogueId = 12080103,
+          GUID = "1E3DC3E6",
+          NextDialogue = 12080104,
+          SpeakNpcId = 270003
+        },
+        [12080104] = {
+          Content = "急死我了，还在等什么啊，这可是一张J和一张K，绝佳的赢面，赶紧把你的筹码全推上前！",
+          ContentTC = "急死我了，還在等什麼啊，這可是一張J和一張K，絕佳的贏面，趕緊把你的籌碼全推上前！",
+          DialogueId = 12080104,
+          GUID = "1E3DC410",
+          NextDialogue = 12080105,
+          SpeakNpcId = 270010
+        },
+        [12080105] = {
+          Content = "……",
+          ContentTC = "……",
+          DialogueId = 12080105,
+          GUID = "1E3DC43A",
+          NextDialogue = 12080106,
+          SpeakNpcId = 270003
+        },
+        [12080106] = {
+          Content = "我、我不跟了……",
+          ContentTC = "我、我不跟了……",
+          DialogueId = 12080106,
+          GUID = "1E3DC464",
+          NextDialogue = 12080107,
+          SpeakNpcId = 270003
+        },
+        [12080107] = {
+          Content = "嘘————",
+          ContentTC = "噓————",
+          DialogueId = 12080107,
+          GUID = "1E3DC48E",
+          NextDialogue = 12080108,
+          SpeakNpcName = "UI_Npc_Name_Gambler"
+        },
+        [12080108] = {
+          Content = "打了一晚上牌，铜板没出几个，怕这怕那的，搁这儿浪费你爷爷时间呢！缺钱还不敢赌，那就别来我们的牌局啊！",
+          ContentTC = "打了一晚上牌，銅板沒出幾個，怕這怕那的，擱這兒浪費你爺爺時間呢！缺錢還不敢賭，那就別來我們的牌局啊！",
+          DialogueId = 12080108,
+          GUID = "1E3DC4B8",
+          NextDialogue = 12080109,
+          SpeakNpcName = "UI_Npc_Name_Gambler"
+        },
+        [12080109] = {
+          Content = "锻铁厂的工人连这点血性都没有，活该怂一辈子。没劲，散了散了。",
+          ContentTC = "鍛鐵廠的工人連這點血性都沒有，活該慫一輩子。沒勁，散了散了。",
+          DialogueId = 12080109,
+          GUID = "1E3DC4E2",
+          NextDialogue = 12080110,
+          SpeakNpcName = "UI_Npc_Name_Gambler"
+        },
+        [12080110] = {
+          Content = "好无聊的做局手法，也就是这些冰湖城的乡巴佬还会上当受骗。唉，都把我看困了～",
+          ContentTC = "好無聊的做局手法，也就是這些冰湖城的鄉巴佬還會上當受騙。唉，都把我看困了～",
+          DialogueId = 12080110,
+          GUID = "1E3DC50C",
+          NextDialogue = 12080111,
+          SpeakNpcId = 270001
+        },
+        [12080111] = {
+          Content = "喏，目标就是这个人，卡诺，在地下锻铁厂干了二十年的老师傅。",
+          ContentTC = "喏，目標就是這個人，卡諾，在地下鍛鐵廠幹了二十年的老師傅。",
+          DialogueId = 12080111,
+          GUID = "1E3DC536",
+          NextDialogue = 12080112,
+          SpeakNpcId = 270002
+        }
+      }
+    end
+  },
+  {
+    MinKey = 12080112,
+    MaxKey = 12081006,
+    Loader = function()
+      return {
+        [12080112] = {
+          Content = "根据先前探子打探到的消息，他是个老实人，最近急需一大笔钱，适合发展成我们的合作对象。",
+          ContentTC = "根據先前探子打探到的訊息，他是個老實人，最近急需一大筆錢，適合發展成我們的合作對象。",
+          DialogueId = 12080112,
+          GUID = "1E3DC560",
+          NextDialogue = 12080113,
+          SpeakNpcId = 270002
+        },
+        [12080113] = {
+          Content = "不过也有些小缺点，工人们都说他人有点迂腐，做事不知道变通。你怎么看？",
+          ContentTC = "不過也有些小缺點，工人們都說他人有點迂腐，做事不知道變通。你怎麼看？",
+          DialogueId = 12080113,
+          GUID = "1E3DC58A",
+          NextDialogue = 12080114,
+          SpeakNpcId = 270002
+        },
+        [12080114] = {
+          Content = "呵呵，典型的老好人，没什么胆量。这种人我见得多了。",
+          ContentTC = "呵呵，典型的老好人，沒什麼膽量。這種人我見得多了。",
+          DialogueId = 12080114,
+          GUID = "1E3DC5B4",
+          NextDialogue = 12080115,
+          SpeakNpcId = 270001
+        },
+        [12080115] = {
+          Content = "他们呀，只会跪在那些索拉老爷脚下摇着尾巴，从老爷的手指缝里讨一点面包屑吃，被踹了都闷着嘴巴听不到半句汪声，成不了大事。",
+          ContentTC = "他們呀，只會跪在那些索拉老爺腳下搖著尾巴，從老爺的手指縫裡討一點麵包屑吃，被踹了都悶著嘴巴聽不到半句汪聲，成不了大事。",
+          DialogueId = 12080115,
+          GUID = "1E3DC5DE",
+          NextDialogue = 12080116,
+          SpeakNpcId = 270001
+        },
+        [12080116] = {
+          Content = "那也没办法。这百花车站能出入管理区的高级技工没几个，穷得揭不开锅的更是只有他一个。",
+          ContentTC = "那也沒辦法。這百花車站能出入管理區的高級技工沒幾個，窮得揭不開鍋的更是只有他一個。",
+          DialogueId = 12080116,
+          GUID = "1E3DC608",
+          NextDialogue = 12080117,
+          SpeakNpcId = 270002
+        },
+        [12080117] = {
+          Content = "别挑三拣四了，我的姑奶奶，任务时间有限，我们还有别的事情要打探呢。",
+          ContentTC = "別挑三揀四了，我的姑奶奶，任務時間有限，我們還有別的事情要打探呢。",
+          DialogueId = 12080117,
+          GUID = "1E3DC632",
+          NextDialogue = 12080118,
+          SpeakNpcId = 270002
+        },
+        [12080118] = {
+          Content = "别误会，我好像没说不行吧？",
+          ContentTC = "別誤會，我好像沒說不行吧？",
+          DialogueId = 12080118,
+          GUID = "1E3DC65C",
+          NextDialogue = 12080119,
+          SpeakNpcId = 270001
+        },
+        [12080119] = {
+          Content = "我呀，最喜欢和这些“好人”打交道了～",
+          ContentTC = "我呀，最喜歡和這些「好人」打交道了～",
+          DialogueId = 12080119,
+          GUID = "1E3DC686",
+          NextDialogue = 12080120,
+          SpeakNpcId = 270001
+        },
+        [12080120] = {
+          Content = "虽然他们软弱的膝盖总是一次次地跪下，给我们的同胞带来苦难。但另一方面，只要掌握住了这些好人的软肋，他们又能成为最亲切、最不会背叛你的帮手。",
+          ContentTC = "雖然他們軟弱的膝蓋總是一次次地跪下，給我們的同胞帶來苦難。但另一方面，只要掌握住了這些好人的軟肋，他們又能成為最親切、最不會背叛你的幫手。",
+          DialogueId = 12080120,
+          GUID = "1E3DC6B0",
+          NextDialogue = 12080121,
+          SpeakNpcId = 270001
+        },
+        [12080121] = {
+          Content = "只要我们花点时间，打探出他的软肋是什么～",
+          ContentTC = "只要我們花點時間，打探出他的軟肋是什麼～",
+          DialogueId = 12080121,
+          GUID = "1E3DC6DA",
+          NextDialogue = 12080122,
+          SpeakNpcId = 270001
+        },
+        [12080122] = {
+          Content = "……差不多得了吧，你确定我们要在这种单手就能摁死的小角色身上浪费时间吗？",
+          ContentTC = "……差不多得了吧，你確定我們要在這種單手就能摁死的小角色身上浪費時間嗎？",
+          DialogueId = 12080122,
+          GUID = "1E3DC704",
+          NextDialogue = 12080123,
+          SpeakNpcId = 270002
+        },
+        [12080123] = {
+          Content = "哈洛吉，出来之前，我好像交代过不要贸然行事吧？不要让我说第二遍。",
+          ContentTC = "哈洛吉，出來之前，我好像交代過不要貿然行事吧？不要讓我說第二遍。",
+          DialogueId = 12080123,
+          GUID = "1E3DC72E",
+          NextDialogue = 12080124,
+          SpeakNpcId = 270001
+        },
+        [12080124] = {
+          Content = "需要我提醒你吗？前几天大摇大摆潜入车站惊动帝国的狗官员，害得我们只能乔装打扮挤在这阴沟里的罪魁祸首，可是你的手下。",
+          ContentTC = "需要我提醒你嗎？前幾天大搖大擺潛入車站驚動帝國的狗官員，害得我們只能喬裝打扮擠在這陰溝裡的罪魁禍首，可是你的手下。",
+          DialogueId = 12080124,
+          GUID = "1E3DC758",
+          NextDialogue = 12080125,
+          SpeakNpcId = 270001
+        },
+        [12080125] = {
+          Content = "前些日子还有个蠢货，贸然跑去和连底细都摸不清楚的炼金院改造体合作，结果被对方反过来下套，害得同盟在科赛托斯省的布局元气大伤———好巧哦！怎么也是你的手下。",
+          ContentTC = "前些日子還有個蠢貨，貿然跑去和連底細都摸不清楚的煉金院改造體合作，結果被對方反過來下套，害得同盟在科賽托斯省的布局元氣大傷———好巧哦！怎麼也是你的手下。",
+          DialogueId = 12080125,
+          GUID = "1E3DC782",
+          NextDialogue = 12080126,
+          SpeakNpcId = 270001
+        },
+        [12080126] = {
+          Content = "长长记性吧，伙计。这次的事再搞砸，你怕是要没职可降了！",
+          ContentTC = "長長記性吧，夥計。這次的事再搞砸，你怕是要沒職可降了！",
+          DialogueId = 12080126,
+          GUID = "1E3DC7AC",
+          NextDialogue = 12080127,
+          SpeakNpcId = 270001
+        },
+        [12080127] = {
+          Content = "南方那边捷报连连，结果到北方来，堂堂一位“信使”和一名“渡鸦”连件炸火车站的小事都做不好。上头会怎么想？",
+          ContentTC = "南方那邊捷報連連，結果到北方來，堂堂一位「信使」和一名「渡鴉」連件炸火車站的小事都做不好。上頭會怎麼想？",
+          DialogueId = 12080127,
+          GUID = "1E3DC7D6",
+          NextDialogue = 12080128,
+          SpeakNpcId = 270001
+        },
+        [12080128] = {
+          Content = "啊，真是令人烦躁！帝国那些无能狂吠的官员，还有那些秃鹫一样挥之不去的守卫，迟早有一天，我要把他们通通杀光！",
+          ContentTC = "啊，真是令人煩躁！帝國那些無能狂吠的官員，還有那些禿鷲一樣揮之不去的守衛，遲早有一天，我要把他們通通殺光！",
+          DialogueId = 12080128,
+          GUID = "1E3DC800",
+          NextDialogue = 12080129,
+          SpeakNpcId = 270002
+        },
+        [12080129] = {
+          Content = "收收你那疯狗性子。走吧，我们现在还需要更多情报。",
+          ContentTC = "收收你那瘋狗性子。走吧，我們現在還需要更多情報。",
+          DialogueId = 12080129,
+          GUID = "1E3DC82A",
+          SpeakNpcId = 270001
+        },
+        [12080200] = {
+          Content = "开始调查，对吧？所以计划是什么？",
+          ContentTC = "開始調查，對吧？所以計劃是什麼？",
+          DialogueId = 12080200,
+          Duration = 5,
+          GUID = "1E3DD3D0",
+          HeadIconType = "Special",
+          NextDialogue = 12080201,
+          PortraitFacialType = "Haluoji_Angry",
+          SpeakNpcId = 270002
+        },
+        [12080201] = {
+          Content = "跟着我来就对了～",
+          ContentTC = "跟著我來就對了～",
+          DialogueId = 12080201,
+          Duration = 3,
+          GUID = "1E3DD3FA",
+          HeadIconType = "Special",
+          NextDialogue = 12080202,
+          PortraitFacialType = "KajiaNew_Happy",
+          SpeakNpcId = 270001
+        },
+        [12080202] = {
+          Content = "喂，等等，你在往哪个方向走！",
+          ContentTC = "喂，等等，你在往哪個方向走！",
+          DialogueId = 12080202,
+          Duration = 5,
+          GUID = "1E3DD424",
+          HeadIconType = "Special",
+          PortraitFacialType = "Haluoji_Shock",
+          SpeakNpcId = 270002
+        },
+        [12080300] = {
+          Content = "这位先生，您的安全检查通过了，请拿好随身行李。感谢您的配合。",
+          ContentTC = "這位先生，您的安全檢查通過了，請拿好隨身行李。感謝您的配合。",
+          DialogueId = 12080300,
+          GUID = "1E3DE438",
+          NextDialogue = 12080301,
+          SpeakNpcId = 270011
+        },
+        [12080301] = {
+          Content = "祝您度过愉快的旅途时光。",
+          ContentTC = "祝您度過愉快的旅途時光。",
+          DialogueId = 12080301,
+          GUID = "1E3DE462",
+          NextDialogue = 12080302,
+          SpeakNpcId = 270011
+        },
+        [12080302] = {
+          Content = "后面的旅客，麻烦排好队，发车时间临近的旅客可以排在左边的快速队伍，不用心急。",
+          ContentTC = "後面的旅客，麻煩排好隊，發車時間臨近的旅客可以排在左邊的快速隊伍，不用心急。",
+          DialogueId = 12080302,
+          GUID = "1E3DE48C",
+          NextDialogue = 12080303,
+          SpeakNpcId = 270012
+        },
+        [12080303] = {
+          Content = "配合安全检查是每一个帝国公民应尽的义务，请安心。百花车站会保障你们按时、安稳地踏上旅途。",
+          ContentTC = "配合安全檢查是每一個帝國公民應盡的義務，請安心。百花車站會保障你們按時、安穩地踏上旅途。",
+          DialogueId = 12080303,
+          GUID = "1E3DE4B6",
+          NextDialogue = 12080304,
+          SpeakNpcId = 270012
+        },
+        [12080304] = {
+          Content = "你疯了吗？我们真就这样明目张胆走进站厅吗？",
+          ContentTC = "你瘋了嗎？我們真就這樣明目張胆走進站廳嗎？",
+          DialogueId = 12080304,
+          GUID = "1E3DE4E0",
+          NextDialogue = 12080305,
+          SpeakNpcId = 270002
+        },
+        [12080305] = {
+          Content = "你自己亲口说的“不要贸然行事”……原来只是双标吗？！",
+          ContentTC = "你自己親口說的「不要貿然行事」……原來只是雙標嗎？！",
+          DialogueId = 12080305,
+          GUID = "1E3DE50A",
+          NextDialogue = 12080306,
+          SpeakNpcId = 270002
+        },
+        [12080306] = {
+          Content = "闭上你的嘴巴，跟着我走。",
+          ContentTC = "閉上你的嘴巴，跟著我走。",
+          DialogueId = 12080306,
+          GUID = "1E3DE534",
+          NextDialogue = 12080307,
+          SpeakNpcId = 270001
+        },
+        [12080307] = {
+          Content = "这位女士，还有随行的先生，请留步。",
+          ContentTC = "這位女士，還有隨行的先生，請留步。",
+          DialogueId = 12080307,
+          GUID = "1E3DE55E",
+          NextDialogue = 12080308,
+          SpeakNpcId = 270011
+        },
+        [12080308] = {
+          Content = "您好——听到我说话了吗？请不要自顾自地往前走。",
+          ContentTC = "您好——聽到我說話了嗎？請不要自顧自地往前走。",
+          DialogueId = 12080308,
+          GUID = "1E3DE588",
+          NextDialogue = 12080309,
+          SpeakNpcId = 270011
+        },
+        [12080309] = {
+          Content = "您随身携带的行李箱超过规格了，请配合安全检查。",
+          ContentTC = "您隨身攜帶的行李箱超過規格了，請配合安全檢查。",
+          DialogueId = 12080309,
+          GUID = "1E3DE5B2",
+          NextDialogue = 12080310,
+          SpeakNpcId = 270012
+        },
+        [12080310] = {
+          Content = "（糟糕……）",
+          ContentTC = "（糟糕……）",
+          DialogueId = 12080310,
+          GUID = "1E3DE5DC",
+          NextDialogue = 12080311,
+          SpeakNpcId = 270002
+        },
+        [12080311] = {
+          Content = "（“牲王”……！你到底在想什么？！）",
+          ContentTC = "（「牲王」……！你到底在想什麼？！）",
+          DialogueId = 12080311,
+          GUID = "1E3DE606",
+          NextDialogue = 12080312,
+          SpeakNpcId = 270002
+        },
+        [12080312] = {
+          Content = "啊抱歉抱歉，看我这记性，光想着接下来要干哪些活好早点收工了，忘了安全检查这一环。",
+          ContentTC = "啊抱歉抱歉，看我這記性，光想著接下來要幹哪些活好早點收工了，忘了安全檢查這一環。",
+          DialogueId = 12080312,
+          GUID = "1E3DE630",
+          NextDialogue = 12080313,
+          SpeakNpcId = 270001
+        },
+        [12080313] = {
+          Content = "小哥，你是最近新来的吧？好像有点面生，没怎么见过你。",
+          ContentTC = "小哥，你是最近新來的吧？好像有點面生，沒怎麼見過你。",
+          DialogueId = 12080313,
+          GUID = "1E3DE65A",
+          NextDialogue = 12080314,
+          SpeakNpcId = 270001
+        },
+        [12080314] = {
+          Content = "报告，我确实是最近两个月刚刚入伍，成为海伯利亚军团光荣的一员。请问你是……？",
+          ContentTC = "報告，我確實是最近兩個月剛剛入伍，成為海伯利亞軍團光榮的一員。請問你是……？",
+          DialogueId = 12080314,
+          GUID = "1E3DE684",
+          NextDialogue = 12080315,
+          SpeakNpcId = 270012
+        },
+        [12080315] = {
+          Content = "喏，我是上头派来检修月髓引擎的工程师，这里是我的证件。",
+          ContentTC = "喏，我是上頭派來檢修月髓引擎的工程師，這裡是我的證件。",
+          DialogueId = 12080315,
+          GUID = "1E3DE6AE",
+          NextDialogue = 12080316,
+          SpeakNpcId = 270001
+        },
+        [12080316] = {
+          Content = "那个臭着一张脸的家伙是我的助手，负责帮我搬搬重物什么的。毕竟我可不想让机油毁了我的一身好衣服。",
+          ContentTC = "那個臭著一張臉的傢伙是我的助手，負責幫我搬搬重物什麼的。畢竟我可不想讓機油毀了我的一身好衣服。",
+          DialogueId = 12080316,
+          GUID = "1E3DE6D8",
+          NextDialogue = 12080317,
+          SpeakNpcId = 270001
+        },
+        [12080317] = {
+          Content = "证件核验通过，谢谢您，女士，请收好。",
+          ContentTC = "證件核驗通過，謝謝您，女士，請收好。",
+          DialogueId = 12080317,
+          GUID = "1E3DE702",
+          NextDialogue = 12080318,
+          SpeakNpcId = 270011
+        },
+        [12080318] = {
+          Content = "连一位普通卫兵也如此认真负责，看来百花车站管得不错。小哥，记得让艾森巴恩多给你涨涨薪水。",
+          ContentTC = "連一位普通衛兵也如此認真負責，看來百花車站管得不錯。小哥，記得讓艾森巴恩多給你漲漲薪水。",
+          DialogueId = 12080318,
+          GUID = "1E3DE72C",
+          NextDialogue = 12080319,
+          SpeakNpcId = 270001
+        },
+        [12080319] = {
+          Content = "来，这是我的工具箱。认真点对待，别摔着了，里面的东西都价值不菲呢。",
+          ContentTC = "來，這是我的工具箱。認真點對待，別摔著了，裡面的東西都價值不菲呢。",
+          DialogueId = 12080319,
+          GUID = "1E3DE756",
+          NextDialogue = 12080320,
+          SpeakNpcId = 270001
+        },
+        [12080320] = {
+          Content = "一番查验后，二人顺利通过了安全检查，进入了候车大厅。",
+          ContentTC = "一番查驗後，二人順利通過了安全檢查，進入了候車大廳。",
+          DialogueId = 12080320,
+          GUID = "1E3DE780",
+          NextDialogue = 12080321
+        },
+        [12080321] = {
+          Content = "耍我很好玩吗？！既然早有准备，你干嘛瞒着不说！",
+          ContentTC = "耍我很好玩嗎？！既然早有準備，你幹嘛瞞著不說！",
+          DialogueId = 12080321,
+          GUID = "1E3DE7AA",
+          NextDialogue = 12080322,
+          SpeakNpcId = 270002
+        },
+        [12080322] = {
+          Content = "你想听真话吗？",
+          ContentTC = "你想聽真話嗎？",
+          DialogueId = 12080322,
+          GUID = "1E3DE7D4",
+          NextDialogue = 12080323,
+          SpeakNpcId = 270001
+        },
+        [12080323] = {
+          Content = "真话就是——就是很好玩呀！看你一戳一蹦跶的样子，马戏团的小丑都没你好玩。",
+          ContentTC = "真話就是——就是很好玩呀！看你一戳一蹦躂的樣子，馬戲團的小丑都沒你好玩。",
+          DialogueId = 12080323,
+          GUID = "1E3DE7FE",
+          NextDialogue = 12080324,
+          SpeakNpcId = 270001
+        },
+        [12080324] = {
+          Content = "你——",
+          ContentTC = "你——",
+          DialogueId = 12080324,
+          GUID = "1E3DE828",
+          NextDialogue = 12080325,
+          SpeakNpcId = 270002
+        },
+        [12080325] = {
+          Content = "不过呢，这也是临时起意啦。我手上的证件是我以前处置过一个工程师，从他身上顺过来的。",
+          ContentTC = "不過呢，這也是臨時起意啦。我手上的證件是我以前處置過一個工程師，從他身上順過來的。",
+          DialogueId = 12080325,
+          GUID = "1E3DE852",
+          NextDialogue = 12080326,
+          SpeakNpcId = 270001
+        },
+        [12080326] = {
+          Content = "没想到在这里能废物利用，让它发挥最后的价值。那家伙也算是死得有点用处了。",
+          ContentTC = "沒想到在這裡能廢物利用，讓它發揮最後的價值。那傢伙也算是死得有點用處了。",
+          DialogueId = 12080326,
+          GUID = "1E3DE87C",
+          NextDialogue = 12080327,
+          SpeakNpcId = 270001
+        },
+        [12080327] = {
+          Content = "好了好了，时间容不得我们慢悠悠的聊天。今天过来三件事，还记得吗？",
+          ContentTC = "好了好了，時間容不得我們慢悠悠的聊天。今天過來三件事，還記得嗎？",
+          DialogueId = 12080327,
+          GUID = "1E3DE8A6",
+          NextDialogue = 12080328,
+          SpeakNpcId = 270001
+        },
+        [12080328] = {
+          Content = "你可别用那种老师鼓励弱智学生的语气向我提问，怪恶心的。",
+          ContentTC = "你可別用那種老師鼓勵弱智學生的語氣向我提問，怪噁心的。",
+          DialogueId = 12080328,
+          GUID = "1E3DE8D0",
+          NextDialogue = 12080329,
+          SpeakNpcId = 270002
+        },
+        [12080329] = {
+          Content = "不就是提前踩点，确认那个工程师缺钱的原因，以及核对帝国公主被关押在百花车站的情报吗？",
+          ContentTC = "不就是提前踩點，確認那個工程師缺錢的原因，以及核對帝國公主被關押在百花車站的情報嗎？",
+          DialogueId = 12080329,
+          GUID = "1E3DE8FA",
+          NextDialogue = 12080330,
+          SpeakNpcId = 270002
+        },
+        [12080330] = {
+          Content = "真棒！哈洛吉，我为你感到骄傲！",
+          ContentTC = "真棒！哈洛吉，我為你感到驕傲！",
+          DialogueId = 12080330,
+          GUID = "1E3DE924",
+          NextDialogue = 12080331,
+          SpeakNpcId = 270001
+        },
+        [12080331] = {
+          Content = "我说过了，别再阴阳怪气地说话！！",
+          ContentTC = "我說過了，別再陰陽怪氣地說話！！",
+          DialogueId = 12080331,
+          GUID = "1E3DE94E",
+          NextDialogue = 12080332,
+          SpeakNpcId = 270002
+        },
+        [12080332] = {
+          Content = "车站里总会有那种闲来嚼舌的好事之徒，向他们打听情报是最方便的来源，让我们一起找找看吧。",
+          ContentTC = "車站裡總會有那種閒來嚼舌的好事之徒，向他們打聽情報是最方便的來源，讓我們一起找找看吧。",
+          DialogueId = 12080332,
+          GUID = "1E3DE978",
+          SpeakNpcId = 270001
+        },
+        [12080400] = {
+          Content = "家庭的是非，亲人的隔阂，心底的遗憾，悱恻的故事，任何事情都可以和我畅聊。",
+          ContentTC = "家庭的是非，親人的隔閡，心底的遺憾，悱惻的故事，任何事情都可以和我暢聊。",
+          DialogueId = 12080400,
+          Duration = 12,
+          GUID = "1E3DF4A0",
+          SpeakNpcId = 270007
+        },
+        [12080401] = {
+          Content = "家庭的是非，亲人的隔阂，心底的遗憾，悱恻的故事，任何事情都可以和我畅聊。离下工还有两个钟头，过时不候哦～",
+          ContentTC = "家庭的是非，親人的隔閡，心底的遺憾，悱惻的故事，任何事情都可以和我暢聊。離下工還有兩個鐘頭，過時不候哦～",
+          DialogueId = 12080401,
+          GUID = "1E3DF4CA",
+          NextDialogue = 12080402,
+          SpeakNpcId = 270007
+        },
+        [12080402] = {
+          Content = "这位美丽的小姐，你刚刚是不是把目光投射在我身上了，你有什么事吗？",
+          ContentTC = "這位美麗的小姐，你剛剛是不是把目光投射在我身上了，你有什麼事嗎？",
+          DialogueId = 12080402,
+          GUID = "1E3DF4F4",
+          NextDialogue = 12080403,
+          SpeakNpcId = 270007
+        },
+        [12080403] = {
+          Content = "我想找您打听一个人的事情……",
+          ContentTC = "我想找您打聽一個人的事情……",
+          DialogueId = 12080403,
+          GUID = "1E3DF51E",
+          NextDialogue = 12080404,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12080404] = {
+          Content = "对，这就对了！",
+          ContentTC = "對，這就對了！",
+          DialogueId = 12080404,
+          GUID = "1E3DF548",
+          NextDialogue = 12080405,
+          SpeakNpcId = 270007
+        },
+        [12080405] = {
+          Content = "你可能不知道，这百花车站每每到了下午，人来人往，空气格外浑浊，叫人昏昏欲睡，简直不是人类生存的土壤。",
+          ContentTC = "你可能不知道，這百花車站每每到了下午，人來人往，空氣格外渾濁，叫人昏昏欲睡，簡直不是人類生存的土壤。",
+          DialogueId = 12080405,
+          GUID = "1E3DF572",
+          NextDialogue = 12080406,
+          SpeakNpcId = 270007
+        },
+        [12080406] = {
+          Content = "这时候啊，来了你这么一句，比什么都提神！",
+          ContentTC = "這時候啊，來了你這麼一句，比什麼都提神！",
+          DialogueId = 12080406,
+          GUID = "1E3DF59C",
+          NextDialogue = 12080407,
+          SpeakNpcId = 270007
+        },
+        [12080407] = {
+          Content = "你想知道什么尽管问。只要是我能答上来的，我一定知无不言！",
+          ContentTC = "你想知道什麼儘管問。只要是我能答上來的，我一定知無不言！",
+          DialogueId = 12080407,
+          GUID = "1E3DF5C6",
+          NextDialogue = 12080408,
+          SpeakNpcId = 270007
+        },
+        [12080408] = {
+          Content = "嘻嘻，您可真靠谱，看来我是找对人了。",
+          ContentTC = "嘻嘻，您可真靠譜，看來我是找對人了。",
+          DialogueId = 12080408,
+          GUID = "1E3DF5F0",
+          NextDialogue = 12080409,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12080409] = {
+          Content = "那，请问你知道一个叫卡诺的人吗？",
+          ContentTC = "那，請問你知道一個叫卡諾的人嗎？",
+          DialogueId = 12080409,
+          GUID = "1E3DF61A",
+          NextDialogue = 12080410,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270001
+        },
+        [12080410] = {
+          Content = "卡诺？当然知道了。他在我们这儿待了快十年了。这车站内啊，大伙儿天天抬头不见低头见，关系那就和穿同一条裤子长大一样。",
+          ContentTC = "卡諾？當然知道了。他在我們這兒待了快十年了。這車站內啊，大伙兒天天抬頭不見低頭見，關係那就和穿同一條褲子長大一樣。",
+          DialogueId = 12080410,
+          GUID = "1E3DF644",
+          NextDialogue = 12080411,
+          SpeakNpcId = 270007
+        },
+        [12080411] = {
+          Content = "你想问什么？他儿子刚出生的时候啼哭了几声？他的袜子上打了几个补丁？这些我全都能答上来！",
+          ContentTC = "你想問什麼？他兒子剛出生的時候啼哭了幾聲？他的襪子上打了幾個補丁？這些我全都能答上來！",
+          DialogueId = 12080411,
+          GUID = "1E3DF66E",
+          NextDialogue = 12080412,
+          SpeakNpcId = 270007
+        },
+        [12080412] = {
+          Content = "对了，你为什么要打听他来着？这个能说吗？要是不能说的话当我没问，我一定守口如瓶，你就放一万个心！",
+          ContentTC = "對了，你為什麼要打聽他來著？這個能說嗎？要是不能說的話當我沒問，我一定守口如瓶，你就放一萬個心！",
+          DialogueId = 12080412,
+          GUID = "1E3DF698",
+          NextDialogue = 12080413,
+          SpeakNpcId = 270007
+        },
+        [12080413] = {
+          Content = "其实啊……他是我姐姐十几年前的初恋对象，被家里强行拆散了。",
+          ContentTC = "其實啊……他是我姐姐十幾年前的初戀對象，被家裡強行拆散了。",
+          DialogueId = 12080413,
+          GUID = "1E3DF6C2",
+          NextDialogue = 12080414,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080414] = {
+          Content = "……！！！",
+          ContentTC = "……！！！",
+          DialogueId = 12080414,
+          GUID = "1E3DF6EC",
+          NextDialogue = 12080415,
+          SpeakNpcId = 270007
+        },
+        [12080415] = {
+          Content = "他性子傲，自那之后就和我姐断了联系。但人呢，反而是越得不到什么，就越念想着什么。",
+          ContentTC = "他性子傲，自那之後就和我姐斷了聯繫。但人呢，反而是越得不到什麼，就越念想著什麼。",
+          DialogueId = 12080415,
+          GUID = "1E3DF716",
+          NextDialogue = 12080416,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080416] = {
+          Content = "这么多年过去了，我姐对他念念不忘，和家里的关系都因此闹僵了。所以我这回来冰湖城背负着一个艰巨的任务，就是打听下他这些年过得怎么样。",
+          ContentTC = "這麼多年過去了，我姐對他念念不忘，和家裡的關係都因此鬧僵了。所以我這回來冰湖城背負著一個艱巨的任務，就是打聽下他這些年過得怎麼樣。",
+          DialogueId = 12080416,
+          GUID = "1E3DF740",
+          NextDialogue = 12080417,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080417] = {
+          Content = "咳咳，最好是一些真实的内容，越劝退越好，你懂的，我爸妈就等着这些。要是有用，肯定有重酬答谢你！",
+          ContentTC = "咳咳，最好是一些真實的內容，越勸退越好，你懂的，我爸媽就等著這些。要是有用，肯定有重酬答謝你！",
+          DialogueId = 12080417,
+          GUID = "1E3DF76A",
+          NextDialogue = 12080418,
+          PortraitFacialType = "Sad",
+          SpeakNpcId = 270001
+        },
+        [12080418] = {
+          Content = "天呐——没想到那其貌不扬的家伙年轻时候撞过这种桃花运！",
+          ContentTC = "天吶——沒想到那其貌不揚的傢伙年輕時候撞過這種桃花運！",
+          DialogueId = 12080418,
+          GUID = "1E3DF794",
+          NextDialogue = 12080419,
+          SpeakNpcId = 270007
+        },
+        [12080419] = {
+          Content = "咳咳，你问我算是问对人了。不是为了钱的事啊，纯粹出于一颗熊熊之心的正义感！我跟你说啊，你姐姐当初没跟着他过，那肯定是命运眷顾了她呀！",
+          ContentTC = "咳咳，你問我算是問對人了。不是為了錢的事啊，純粹出於一顆熊熊之心的正義感！我跟你說啊，你姐姐當初沒跟著他過，那肯定是命運眷顧了她呀！",
+          DialogueId = 12080419,
+          GUID = "1E3DF7BE",
+          NextDialogue = 12080420,
+          SpeakNpcId = 270007
+        },
+        [12080420] = {
+          Content = "哦？意思是他这些年过得不太好吗？",
+          ContentTC = "哦？意思是他這些年過得不太好嗎？",
+          DialogueId = 12080420,
+          GUID = "1E3DF7E8",
+          NextDialogue = 12080421,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270001
+        },
+        [12080421] = {
+          Content = "他呀，刚来我们这边的时候还算个小有前途的人物，毕竟是读过书的，懂技术的，和那些大字不识的人不一样，你说对吧？",
+          ContentTC = "他呀，剛來我們這邊的時候還算個小有前途的人物，畢竟是讀過書的，懂技術的，和那些大字不識的人不一樣，你說對吧？",
+          DialogueId = 12080421,
+          GUID = "1E3DF812",
+          NextDialogue = 12080422,
+          SpeakNpcId = 270007
+        },
+        [12080422] = {
+          Content = "结果呢，俗话都说水往低处流，人往高处走。他却反过来。",
+          ContentTC = "結果呢，俗話都說水往低處流，人往高處走。他卻反過來。",
+          DialogueId = 12080422,
+          GUID = "1E3DF83C",
+          NextDialogue = 12080423,
+          SpeakNpcId = 270007
+        },
+        [12080423] = {
+          Content = "和他同时期进来的人呢，一个个高升了。他倒好，现在沦落到锻铁厂当个不起眼的工人。原因呢，也很简单，死脑筋呗。",
+          ContentTC = "和他同時期進來的人呢，一個個高升了。他倒好，現在淪落到鍛鐵廠當個不起眼的工人。原因呢，也很簡單，死腦筋唄。",
+          DialogueId = 12080423,
+          GUID = "1E3DF866",
+          NextDialogue = 12080424,
+          SpeakNpcId = 270007
+        },
+        [12080424] = {
+          Content = "他刚来的时候就是典型的那种假清高，总是把大话放在嘴边，搞得自己跟个道德标兵似的，一点都不切实际。什么是实际？很简单——钱呗。",
+          ContentTC = "他剛來的時候就是典型的那種假清高，總是把大話放在嘴邊，搞得自己跟個道德標兵似的，一點都不切實際。什麼是實際？很簡單——錢唄。",
+          DialogueId = 12080424,
+          GUID = "1E3DF890",
+          NextDialogue = 12080425,
+          SpeakNpcId = 270007
+        },
+        [12080425] = {
+          Content = "死工资哪养活得了人。为了一家老小能滋润地活，大伙多多少少都得找点灰色收入。结果任何事碰上他都会被搞黄，上面受不了，就只能把他发配得远远的。",
+          ContentTC = "死工資哪養活得了人。為了一家老小能滋潤地活，大夥多多少少都得找點灰色收入。結果任何事碰上他都會被搞黃，上面受不了，就只能把他發配得遠遠的。",
+          DialogueId = 12080425,
+          GUID = "1E3DF8BA",
+          NextDialogue = 12080426,
+          SpeakNpcId = 270007
+        },
+        [12080426] = {
+          Content = "啊真是的……十几年前听我姐形容他就是这个性格，没想到这么多年都改不了。",
+          ContentTC = "啊真是的……十幾年前聽我姐形容他就是這個性格，沒想到這麼多年都改不了。",
+          DialogueId = 12080426,
+          GUID = "1E3DF8E4",
+          NextDialogue = 12080427,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270001
+        },
+        [12080427] = {
+          Content = "有个纺织女工跟了他，得了病没钱治，早早去世了。留下他和他儿子，他儿子也是倒霉催的，小小年纪就得去擦钢架。",
+          ContentTC = "有個紡織女工跟了他，得了病沒錢治，早早去世了。留下他和他兒子，他兒子也是倒霉催的，小小年紀就得去擦鋼架。",
+          DialogueId = 12080427,
+          GUID = "1E3DF90E",
+          NextDialogue = 12080428,
+          SpeakNpcId = 270007
+        },
+        [12080428] = {
+          Content = "我听说他最近缺一大笔钱，和这件事情有关吗？",
+          ContentTC = "我聽說他最近缺一大筆錢，和這件事情有關嗎？",
+          DialogueId = 12080428,
+          GUID = "1E3DF938",
+          NextDialogue = 12080429,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270001
+        },
+        [12080429] = {
+          Content = "是有这回事，不过具体我就不太清楚了。",
+          ContentTC = "是有這回事，不過具體我就不太清楚了。",
+          DialogueId = 12080429,
+          GUID = "1E3DF962",
+          NextDialogue = 12080430,
+          SpeakNpcId = 270007
+        },
+        [12080430] = {
+          Content = "借钱嘛，都知道是一件有去无回的事情，所以我最近离他躲得远远的，怕被他缠上了不好拒绝。",
+          ContentTC = "借錢嘛，都知道是一件有去無回的事情，所以我最近離他躲得遠遠的，怕被他纏上了不好拒絕。",
+          DialogueId = 12080430,
+          GUID = "1E3DF98C",
+          NextDialogue = 12080431,
+          SpeakNpcId = 270007
+        },
+        [12080431] = {
+          Content = "毕竟大家还是抬头不见低头见的关系，伤了和气也不好嘛。你说对吧？",
+          ContentTC = "畢竟大家還是抬頭不見低頭見的關係，傷了和氣也不好嘛。你說對吧？",
+          DialogueId = 12080431,
+          GUID = "1E3DF9B6",
+          NextDialogue = 12080432,
+          SpeakNpcId = 270007
+        },
+        [12080432] = {
+          Content = "我了解得差不多了，谢啦，朋友。",
+          ContentTC = "我了解得差不多了，謝啦，朋友。",
+          DialogueId = 12080432,
+          GUID = "1E3DF9E0",
+          NextDialogue = 12080433,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270001
+        },
+        [12080433] = {
+          Content = "哪里哪里！你带我吃了这口惊天大瓜，我谢谢你还来不及呢！",
+          ContentTC = "哪裡哪裡！你帶我吃了這口驚天大瓜，我謝謝你還來不及呢！",
+          DialogueId = 12080433,
+          GUID = "1E3DFA0A",
+          NextDialogue = 12080434,
+          SpeakNpcId = 270007
+        },
+        [12080434] = {
+          Content = "年轻时有个富家小姐对象……被家里拆散……嘿嘿嘿……真是人不可貌相……",
+          ContentTC = "年輕時有個富家小姐對象……被家裡拆散……嘿嘿嘿……真是人不可貌相……",
+          DialogueId = 12080434,
+          GUID = "1E3DFA34",
+          SpeakNpcId = 270007
+        },
+        [12080500] = {
+          Content = "怎么样，他的经历了解得差不多了吧？",
+          ContentTC = "怎麼樣，他的經歷了解得差不多了吧？",
+          DialogueId = 12080500,
+          GUID = "1E3E0508",
+          NextDialogue = 12080501,
+          SpeakNpcId = 270002
+        },
+        [12080501] = {
+          Content = "大差不差。除了一点，他赌钱的原因。",
+          ContentTC = "大差不差。除了一點，他賭錢的原因。",
+          DialogueId = 12080501,
+          GUID = "1E3E0532",
+          NextDialogue = 12080502,
+          SpeakNpcId = 270001
+        },
+        [12080502] = {
+          Content = "这是个老实人，近期也没摊上什么事，为什么突然赌钱？搞清楚这点，就差不多了。",
+          ContentTC = "這是個老實人，近期也沒攤上什麼事，為什麼突然賭錢？搞清楚這點，就差不多了。",
+          DialogueId = 12080502,
+          GUID = "1E3E055C",
+          NextDialogue = 12080503,
+          SpeakNpcId = 270001
+        },
+        [12080503] = {
+          Content = "这得上哪问去！我说，凡事都要刨根问底也是一种毛病。",
+          ContentTC = "這得上哪問去！我說，凡事都要刨根問底也是一種毛病。",
+          DialogueId = 12080503,
+          GUID = "1E3E0586",
+          NextDialogue = 12080504,
+          SpeakNpcId = 270002
+        },
+        [12080504] = {
+          Content = "让我看看……啊，有了。那个人昨晚在赌场出现过。",
+          ContentTC = "讓我看看……啊，有了。那個人昨晚在賭場出現過。",
+          DialogueId = 12080504,
+          GUID = "1E3E05B0",
+          NextDialogue = 12080505,
+          SpeakNpcId = 270001
+        },
+        [12080505] = {
+          Content = "别人的眼睛都直直盯着赌桌，只有他抱着双手一脸严肃，打量着四周，一看就是庄家手底下的打手。",
+          ContentTC = "別人的眼睛都直直盯著賭桌，只有他抱著雙手一臉嚴肅，打量著四周，一看就是莊家手底下的打手。",
+          DialogueId = 12080505,
+          GUID = "1E3E05DA",
+          NextDialogue = 12080506,
+          SpeakNpcId = 270001
+        },
+        [12080506] = {
+          Content = "不过嘛，这种硬骨头，撬开他的嘴有点费时费力。",
+          ContentTC = "不過嘛，這種硬骨頭，撬開他的嘴有點費時費力。",
+          DialogueId = 12080506,
+          GUID = "1E3E0604",
+          NextDialogue = 12080507,
+          SpeakNpcId = 270001
+        },
+        [12080507] = {
+          Content = "为了提高效率，让我们略施手段，加快一点调查进度吧～",
+          ContentTC = "為了提高效率，讓我們略施手段，加快一點調查進度吧～",
+          DialogueId = 12080507,
+          GUID = "1E3E062E",
+          SpeakNpcId = 270001
+        },
+        [12080600] = {
+          Content = "擦身而过的瞬间，卡嘉在斗篷底下将扳钳轻轻抵在了男人的腰上。",
+          ContentTC = "擦身而過的瞬間，卡嘉在斗篷底下將扳鉗輕輕抵在了男人的腰上。",
+          DialogueId = 12080600,
+          GUID = "1E3E1570",
+          NextDialogue = 12080601
+        },
+        [12080601] = {
+          Content = "这是人家特制的扳钳，钳口可是很锋利的哟，轻轻松松就能在你的身体上开一个对穿的大洞。",
+          ContentTC = "這是人家特製的扳鉗，鉗口可是很鋒利的喲，輕輕鬆鬆就能在你的身體上開一個對穿的大洞。",
+          DialogueId = 12080601,
+          GUID = "1E3E159A",
+          NextDialogue = 12080602,
+          SpeakNpcId = 270001
+        },
+        [12080602] = {
+          Content = "所以嘛，为了我们双方的便利，配合一点，不要出声。好不好？",
+          ContentTC = "所以嘛，為了我們雙方的便利，配合一點，不要出聲。好不好？",
+          DialogueId = 12080602,
+          GUID = "1E3E15C4",
+          NextDialogue = 12080603,
+          SpeakNpcId = 270001
+        },
+        [12080603] = {
+          Content = "——你是谁？",
+          ContentTC = "——你是誰？",
+          DialogueId = 12080603,
+          GUID = "1E3E15EE",
+          NextDialogue = 12080604,
+          SpeakNpcId = 270014
+        },
+        [12080604] = {
+          Content = "同行，讨债的。",
+          ContentTC = "同行，討債的。",
+          DialogueId = 12080604,
+          GUID = "1E3E1618",
+          NextDialogue = 12080605,
+          SpeakNpcId = 270001
+        },
+        [12080605] = {
+          Content = "放心，我们没什么利益冲突，我问完几个问题就走。",
+          ContentTC = "放心，我們沒什麼利益衝突，我問完幾個問題就走。",
+          DialogueId = 12080605,
+          GUID = "1E3E1642",
+          NextDialogue = 12080606,
+          SpeakNpcId = 270001
+        },
+        [12080606] = {
+          Content = "你问吧。",
+          ContentTC = "你問吧。",
+          DialogueId = 12080606,
+          GUID = "1E3E166C",
+          NextDialogue = 12080607,
+          SpeakNpcId = 270014
+        },
+        [12080607] = {
+          Content = "卡诺，这个男人，你知道吧？",
+          ContentTC = "卡諾，這個男人，你知道吧？",
+          DialogueId = 12080607,
+          GUID = "1E3E1696",
+          NextDialogue = 12080608,
+          SpeakNpcId = 270001
+        },
+        [12080608] = {
+          Content = "他借了我们家主人一大笔钱，到期不还，让我们家主人很是恼火。",
+          ContentTC = "他借了我們家主人一大筆錢，到期不還，讓我們家主人很是惱火。",
+          DialogueId = 12080608,
+          GUID = "1E3E16C0",
+          NextDialogue = 12080609,
+          SpeakNpcId = 270001
+        },
+        [12080609] = {
+          Content = "他昨天出现在了你们的赌场，我们家主人非常需要知道他把这笔钱花到哪去了，好做下一步打算。把你知道的信息一五一十地告诉我。",
+          ContentTC = "他昨天出現在了你們的賭場，我們家主人非常需要知道他把這筆錢花到哪去了，好做下一步打算。把你知道的資訊一五一十地告訴我。",
+          DialogueId = 12080609,
+          GUID = "1E3E16EA",
+          NextDialogue = 12080610,
+          SpeakNpcId = 270001
+        },
+        [12080610] = {
+          Content = "那你可能要失望了。他前两天才出现在赌局上，是个新客。",
+          ContentTC = "那你可能要失望了。他前兩天才出現在賭局上，是個新客。",
+          DialogueId = 12080610,
+          GUID = "1E3E1714",
+          NextDialogue = 12080611,
+          SpeakNpcId = 270014
+        },
+        [12080611] = {
+          Content = "过去的两个晚上，他几乎没怎么跟注，也拒绝了我们提供的放款。",
+          ContentTC = "過去的兩個晚上，他幾乎沒怎麼跟注，也拒絕了我們提供的放款。",
+          DialogueId = 12080611,
+          GUID = "1E3E173E",
+          NextDialogue = 12080612,
+          SpeakNpcId = 270014
+        },
+        [12080612] = {
+          Content = "老板已经下了逐客令，要是今晚他依然这样行事，就要我们把他赶出去，不要干扰了赌场的正常运营。",
+          ContentTC = "老闆已經下了逐客令，要是今晚他依然這樣行事，就要我們把他趕出去，不要干擾了賭場的正常運營。",
+          DialogueId = 12080612,
+          GUID = "1E3E1768",
+          NextDialogue = 12080613,
+          SpeakNpcId = 270014
+        },
+        [12080613] = {
+          Content = "我能提供的信息只有这么多了。虽然不知道他把你老板的那笔钱花在了哪里，但肯定与我们赌场无关。",
+          ContentTC = "我能提供的資訊只有這麼多了。雖然不知道他把你老闆的那筆錢花在了哪裡，但肯定與我們賭場無關。",
+          DialogueId = 12080613,
+          GUID = "1E3E1792",
+          NextDialogue = 12080614,
+          SpeakNpcId = 270014
+        },
+        [12080614] = {
+          Content = "原来如此原来如此，冒犯你真是不好意思啦。",
+          ContentTC = "原來如此原來如此，冒犯你真是不好意思啦。",
+          DialogueId = 12080614,
+          GUID = "1E3E17BC",
+          NextDialogue = 12080615,
+          SpeakNpcId = 270001
+        },
+        [12080615] = {
+          Content = "不过呢，你在我们离开后也不要做什么出格的事情，不然我不介意炸掉你们的地盘，给你看点痛快的。",
+          ContentTC = "不過呢，你在我們離開後也不要做什麼出格的事情，不然我不介意炸掉你們的地盤，給你看點痛快的。",
+          DialogueId = 12080615,
+          GUID = "1E3E17E6",
+          NextDialogue = 12080616,
+          SpeakNpcId = 270001
+        },
+        [12080616] = {
+          Content = "大家都是同行，这点规矩还是懂得吧？",
+          ContentTC = "大家都是同行，這點規矩還是懂得吧？",
+          DialogueId = 12080616,
+          GUID = "1E3E1810",
+          NextDialogue = 12080617,
+          SpeakNpcId = 270001
+        },
+        [12080617] = {
+          Content = "男人沉默地点了点头，任由二人走出了视线。",
+          ContentTC = "男人沉默地點了點頭，任由二人走出了視線。",
+          DialogueId = 12080617,
+          GUID = "1E3E183A"
+        },
+        [12080700] = {
+          Content = "该打听的消息都已经差不多了，回去找我们的大工程师吧～",
+          ContentTC = "該打聽的訊息都已經差不多了，回去找我們的大工程師吧～",
+          DialogueId = 12080700,
+          Duration = 7,
+          GUID = "1E3E25D8",
+          GuideFacialId = "KajiaNew_Confident",
+          HeadIconType = "Special",
+          NextDialogue = 12080701,
+          SpeakNpcId = 270001
+        },
+        [12080701] = {
+          Content = "这就够了吗？！关于那家伙赌钱的理由，还什么都没问出来呢！",
+          ContentTC = "這就夠了嗎？！關於那傢伙賭錢的理由，還什麼都沒問出來呢！",
+          DialogueId = 12080701,
+          Duration = 7,
+          GUID = "1E3E2602",
+          GuideFacialId = "Haluoji_Shock",
+          HeadIconType = "Special",
+          NextDialogue = 12080702,
+          SpeakNpcId = 270002
+        },
+        [12080702] = {
+          Content = "怎么，你还不满足？胃口真大呢～",
+          ContentTC = "怎麼，你還不滿足？胃口真大呢～",
+          DialogueId = 12080702,
+          Duration = 5,
+          GUID = "1E3E262C",
+          GuideFacialId = "KajiaNew_Confident",
+          HeadIconType = "Special",
+          NextDialogue = 12080703,
+          SpeakNpcId = 270001
+        },
+        [12080703] = {
+          Content = "不不不，你还是饶了我吧。",
+          ContentTC = "不不不，你還是饒了我吧。",
+          DialogueId = 12080703,
+          Duration = 5,
+          GUID = "1E3E2656",
+          GuideFacialId = "Haluoji_Sad",
+          HeadIconType = "Special",
+          SpeakNpcId = 270002
+        },
+        [12080800] = {
+          Content = "啊，你们是上头派来检视新型列车开发进度的吗？",
+          ContentTC = "啊，你們是上頭派來檢視新型列車開發進度的嗎？",
+          DialogueId = 12080800,
+          GUID = "1E3E3640",
+          NextDialogue = 12080801,
+          SpeakNpcId = 270003
+        },
+        [12080801] = {
+          Content = "哟，挺机灵嘛，卡诺师傅，省得我们自我介绍了。",
+          ContentTC = "喲，挺機靈嘛，卡諾師傅，省得我們自我介紹了。",
+          DialogueId = 12080801,
+          GUID = "1E3E366A",
+          NextDialogue = 12080802,
+          SpeakNpcId = 270001
+        },
+        [12080802] = {
+          Content = "不好意思，我这里东西有点乱，让我收拾一下……",
+          ContentTC = "不好意思，我這裡東西有點亂，讓我收拾一下……",
+          DialogueId = 12080802,
+          GUID = "1E3E3694",
+          NextDialogue = 12080803,
+          SpeakNpcId = 270003
+        },
+        [12080803] = {
+          Content = "……对了。那个，工头通知近期有身份不明的人员混迹在百花车站内，让大家都提高警惕。不好意思，虽然可能有点麻烦，但是请你们出示一下证件。",
+          ContentTC = "……對了。那個，工頭通知近期有身份不明的人員混跡在百花車站內，讓大家都提高警惕。不好意思，雖然可能有點麻煩，但是請你們出示一下證件。",
+          DialogueId = 12080803,
+          GUID = "1E3E36BE",
+          NextDialogue = 12080804,
+          SpeakNpcId = 270003
+        },
+        [12080804] = {
+          Content = "理解理解，按规章制度办事嘛，有点警惕心是好事。让我看看证件放在哪了……",
+          ContentTC = "理解理解，按規章制度辦事嘛，有點警惕心是好事。讓我看看證件放在哪了……",
+          DialogueId = 12080804,
+          GUID = "1E3E36E8",
+          NextDialogue = 12080805,
+          SpeakNpcId = 270001
+        },
+        [12080805] = {
+          Content = "不用麻烦了，卡诺师傅，我们不是帝国派来的人。恰恰相反，我很清楚你怎么被他们对待、利用——以及抛弃。",
+          ContentTC = "不用麻煩了，卡諾師傅，我們不是帝國派來的人。恰恰相反，我很清楚你怎麼被他們對待、利用——以及拋棄。",
+          DialogueId = 12080805,
+          GUID = "1E3E3712",
+          NextDialogue = 12080806,
+          SpeakNpcId = 270002
+        },
+        [12080806] = {
+          Content = "我们这次特意来找你，是为了给你一次改变命运、挑战命运的机会。",
+          ContentTC = "我們這次特意來找你，是為了給你一次改變命運、挑戰命運的機會。",
+          DialogueId = 12080806,
+          GUID = "1E3E373C",
+          NextDialogue = 12080807,
+          SpeakNpcId = 270002
+        },
+        [12080807] = {
+          Content = "你……你们是……什么人？难不成是……神弃者同盟？",
+          ContentTC = "你……你們是……什麼人？難不成是……神棄者同盟？",
+          DialogueId = 12080807,
+          GUID = "1E3E3766",
+          NextDialogue = 12080808,
+          SpeakNpcId = 270003
+        },
+        [12080808] = {
+          Content = "很荣幸你听过我们的名声。",
+          ContentTC = "很榮幸你聽過我們的名聲。",
+          DialogueId = 12080808,
+          GUID = "1E3E3790",
+          NextDialogue = 12080809,
+          SpeakNpcId = 270002
+        },
+        [12080809] = {
+          Content = "我、我只是百花车站一个不起眼的小职工，给不了你们什么，你们找错人了吧……",
+          ContentTC = "我、我只是百花車站一個不起眼的小職工，給不了你們什麼，你們找錯人了吧……",
+          DialogueId = 12080809,
+          GUID = "1E3E37BA",
+          NextDialogue = 12080810,
+          SpeakNpcId = 270003
+        },
+        [12080810] = {
+          Content = "不起眼？不不不，卡诺师傅，您不用这么贬低自己。",
+          ContentTC = "不起眼？不不不，卡諾師傅，您不用這麼貶低自己。",
+          DialogueId = 12080810,
+          GUID = "1E3E37E4",
+          NextDialogue = 12080811,
+          SpeakNpcId = 270002
+        },
+        [12080811] = {
+          Content = "您曾经也是一个才华横溢的工程师，带着理想和抱负走出学校。但自从来到这里后，您的构想被别人打压，您被排挤、边缘化，以至于只能屈才在这个满是灰尘的角落。",
+          ContentTC = "您曾經也是一個才華橫溢的工程師，帶著理想和抱負走出學校。但自從來到這裡後，您的構想被別人打壓，您被排擠、邊緣化，以至於只能屈才在這個滿是灰塵的角落。",
+          DialogueId = 12080811,
+          GUID = "1E3E380E",
+          NextDialogue = 12080812,
+          SpeakNpcId = 270002
+        },
+        [12080812] = {
+          Content = "您薪水微薄，又不愿意像同僚一样吃回扣，于是你的妻子甚至没钱治病，早早去世了。",
+          ContentTC = "您薪水微薄，又不願意像同僚一樣吃回扣，於是你的妻子甚至沒錢治病，早早去世了。",
+          DialogueId = 12080812,
+          GUID = "1E3E3838",
+          NextDialogue = 12080813,
+          SpeakNpcId = 270002
+        },
+        [12080813] = {
+          Content = "您的孩子年纪轻轻就不得不做钢架清理工，冒着生命危险挣那五铜币一天的工钱。",
+          ContentTC = "您的孩子年紀輕輕就不得不做鋼架清理工，冒著生命危險掙那五銅幣一天的工錢。",
+          DialogueId = 12080813,
+          GUID = "1E3E3862",
+          NextDialogue = 12080814,
+          SpeakNpcId = 270002
+        },
+        [12080814] = {
+          Content = "这些我们都打听得很清楚了——但这一切真的公平吗？",
+          ContentTC = "這些我們都打聽得很清楚了——但這一切真的公平嗎？",
+          DialogueId = 12080814,
+          GUID = "1E3E388C",
+          NextDialogue = 12080815,
+          SpeakNpcId = 270002
+        },
+        [12080815] = {
+          Content = "那些学识不如您的人坐在高位指手画脚，那些贪婪的同僚动动食指就能有大把银币入账。而你呢？你固守着自己可笑的道德标准，但这又让你获得了什么？",
+          ContentTC = "那些學識不如您的人坐在高位指手畫腳，那些貪婪的同僚動動食指就能有大把銀幣入帳。而你呢？你固守著自己可笑的道德標準，但這又讓你獲得了什麼？",
+          DialogueId = 12080815,
+          GUID = "1E3E38B6",
+          NextDialogue = 12080816,
+          SpeakNpcId = 270002
+        },
+        [12080816] = {
+          Content = "在这个颠倒是非的世界里，你空有一身才华却只能屈居人下。卡诺师傅，难道没有一些瞬间让你觉得，这个世界的不公是需要某些人去予以纠正的吗？",
+          ContentTC = "在這個顛倒是非的世界裡，你空有一身才華卻只能屈居人下。卡諾師傅，難道沒有一些瞬間讓你覺得，這個世界的不公是需要某些人去予以糾正的嗎？",
+          DialogueId = 12080816,
+          GUID = "1E3E38E0",
+          NextDialogue = 12080817,
+          SpeakNpcId = 270002
+        },
+        [12080817] = {
+          Content = "你、你不用把我捧得那么高。",
+          ContentTC = "你、你不用把我捧得那麼高。",
+          DialogueId = 12080817,
+          GUID = "1E3E390A",
+          NextDialogue = 12080818,
+          SpeakNpcId = 270003
+        },
+        [12080818] = {
+          Content = "是我不会灵活做事，不会和上面的人打交道，还性子执拗，怨不得别人。",
+          ContentTC = "是我不會靈活做事，不會和上面的人打交道，還性子執拗，怨不得別人。",
+          DialogueId = 12080818,
+          GUID = "1E3E3934",
+          NextDialogue = 12080819,
+          SpeakNpcId = 270003
+        },
+        [12080819] = {
+          Content = "我没有你说的那么有才华，我的技术放在这百花车站里，也就是不值一提的水平罢了。这点自知之明我还是有的。",
+          ContentTC = "我沒有你說的那麼有才華，我的技術放在這百花車站裡，也就是不值一提的水平罷了。這點自知之明我還是有的。",
+          DialogueId = 12080819,
+          GUID = "1E3E395E",
+          NextDialogue = 12080820,
+          SpeakNpcId = 270003
+        },
+        [12080820] = {
+          Content = "就算你觉得我过得可悲，我认了。但那也不代表我会帮你们做有悖良心的事……",
+          ContentTC = "就算你覺得我過得可悲，我認了。但那也不代表我會幫你們做有悖良心的事……",
+          DialogueId = 12080820,
+          GUID = "1E3E3988",
+          NextDialogue = 12080821,
+          SpeakNpcId = 270003
+        },
+        [12080821] = {
+          Content = "唉，卡诺师傅啊，卡诺师傅，工人们都说你做事不知变通，他们说得还真没错。",
+          ContentTC = "唉，卡諾師傅啊，卡諾師傅，工人們都說你做事不知變通，他們說得還真沒錯。",
+          DialogueId = 12080821,
+          GUID = "1E3E39B2",
+          NextDialogue = 12080822,
+          SpeakNpcId = 270002
+        },
+        [12080822] = {
+          Content = "那让我们换个话题吧——你急缺一大笔钱，对吧？这是众人皆知的事情。",
+          ContentTC = "那讓我們換個話題吧——你急缺一大筆錢，對吧？這是眾人皆知的事情。",
+          DialogueId = 12080822,
+          GUID = "1E3E39DC",
+          NextDialogue = 12080823,
+          SpeakNpcId = 270002
+        },
+        [12080823] = {
+          Content = "只要你协助我们做一件小小的事情，作为回报，一大把闪亮的银币就会进入你的口袋。这个条件足以让你心动吗？",
+          ContentTC = "只要你協助我們做一件小小的事情，作為回報，一大把閃亮的銀幣就會進入你的口袋。這個條件足以讓你心動嗎？",
+          DialogueId = 12080823,
+          GUID = "1E3E3A06",
+          NextDialogue = 12080824,
+          SpeakNpcId = 270002
+        },
+        [12080824] = {
+          Content = "……你们到底想要做什么？",
+          ContentTC = "……你們到底想要做什麼？",
+          DialogueId = 12080824,
+          GUID = "1E3E3A30",
+          NextDialogue = 12080825,
+          SpeakNpcId = 270003
+        },
+        [12080825] = {
+          Content = "放心，不是什么大不了的事情。",
+          ContentTC = "放心，不是什麼大不了的事情。",
+          DialogueId = 12080825,
+          GUID = "1E3E3A5A",
+          NextDialogue = 12080826,
+          SpeakNpcId = 270002
+        },
+        [12080826] = {
+          Content = "我们只需要你在七天后往百花车站里放置一枚炸弹，然后“砰”地一声将它引爆。",
+          ContentTC = "我們只需要你在七天後往百花車站裡放置一枚炸彈，然後「砰」地一聲將它引爆。",
+          DialogueId = 12080826,
+          GUID = "1E3E3A84",
+          NextDialogue = 12080827,
+          SpeakNpcId = 270002
+        },
+        [12080827] = {
+          Content = "你可以将这视为来自同盟的一个小小恶作剧，或者是一封挑战信。给腐朽的帝国一点颜色看看，也让那些身居高位的人看看你的愤怒。怎么样？",
+          ContentTC = "你可以將這視為來自同盟的一個小小惡作劇，或者是一封挑戰信。給腐朽的帝國一點顏色看看，也讓那些身居高位的人看看你的憤怒。怎麼樣？",
+          DialogueId = 12080827,
+          GUID = "1E3E3AAE",
+          NextDialogue = 12080828,
+          SpeakNpcId = 270002
+        },
+        [12080828] = {
+          Content = "不、不可能，我做不到的……",
+          ContentTC = "不、不可能，我做不到的……",
+          DialogueId = 12080828,
+          GUID = "1E3E3AD8",
+          NextDialogue = 12080829,
+          SpeakNpcId = 270003
+        },
+        [12080829] = {
+          Content = "再怎么说，我也不会和你们这些杀人犯同流合污的！",
+          ContentTC = "再怎麼說，我也不會和你們這些殺人犯同流合污的！",
+          DialogueId = 12080829,
+          GUID = "1E3E3B02",
+          NextDialogue = 12080830,
+          SpeakNpcId = 270003
+        },
+        [12080830] = {
+          Content = "……看来，你需要一点时间再好好考虑考虑我们的提议。",
+          ContentTC = "……看來，你需要一點時間再好好考慮考慮我們的提議。",
+          DialogueId = 12080830,
+          GUID = "1E3E3B2C",
+          NextDialogue = 12080831,
+          SpeakNpcId = 270002
+        },
+        [12080831] = {
+          Content = "爸爸，你在这里吗——你出门的时候忘记带上面包和冷汤了——",
+          ContentTC = "爸爸，你在這裡嗎——你出門的時候忘記帶上麵包和冷湯了——",
+          DialogueId = 12080831,
+          GUID = "1E3E3B56",
+          NextDialogue = 12080832,
+          SpeakNpcId = 270004
+        },
+        [12080832] = {
+          Content = "……抱歉，我儿子要来了，不能再说了。",
+          ContentTC = "……抱歉，我兒子要來了，不能再說了。",
+          DialogueId = 12080832,
+          GUID = "1E3E3B80",
+          NextDialogue = 12080833,
+          SpeakNpcId = 270003
+        },
+        [12080833] = {
+          Content = "我不会答应你们的。你们现在走，我还能装作没见过你们……再不离开，我、我就只好叫帝国卫兵了……",
+          ContentTC = "我不會答應你們的。你們現在走，我還能裝作沒見過你們……再不離開，我、我就只好叫帝國衛兵了……",
+          DialogueId = 12080833,
+          GUID = "1E3E3BAA",
+          NextDialogue = 12080834,
+          SpeakNpcId = 270003
+        },
+        [12080834] = {
+          Content = "……是吗？那可真是不凑巧。",
+          ContentTC = "……是嗎？那可真是不湊巧。",
+          DialogueId = 12080834,
+          GUID = "1E3E3BD4",
+          NextDialogue = 12080835,
+          SpeakNpcId = 270002
+        },
+        [12080835] = {
+          Content = "我为你浅薄的认知感到悲哀，很遗憾我们不得不走到如今这一步……",
+          ContentTC = "我為你淺薄的認知感到悲哀，很遺憾我們不得不走到如今這一步……",
+          DialogueId = 12080835,
+          GUID = "1E3E3BFE",
+          NextDialogue = 12080836,
+          SpeakNpcId = 270002
+        },
+        [12080836] = {
+          Content = "哈洛吉的手缓缓伸向了腰间。在他拔出武器前的一瞬间，卡嘉突然按住了他。",
+          ContentTC = "哈洛吉的手緩緩伸向了腰間。在他拔出武器前的一瞬間，卡嘉突然按住了他。",
+          DialogueId = 12080836,
+          GUID = "1E3E3C28",
+          NextDialogue = 12080837
+        },
+        [12080837] = {
+          Content = "哈洛吉，别这样，容易引起误会。你会吓到我们的工程师朋友的。",
+          ContentTC = "哈洛吉，別這樣，容易引起誤會。你會嚇到我們的工程師朋友的。",
+          DialogueId = 12080837,
+          GUID = "1E3E3C52",
+          NextDialogue = 12080838,
+          SpeakNpcId = 270001
+        },
+        [12080838] = {
+          Content = "……你干嘛？！",
+          ContentTC = "……你幹嘛？！",
+          DialogueId = 12080838,
+          GUID = "1E3E3C7C",
+          NextDialogue = 12080839,
+          SpeakNpcId = 270002
+        },
+        [12080839] = {
+          Content = "爸爸，原来你在这里呢！他们是……？",
+          ContentTC = "爸爸，原來你在這裡呢！他們是……？",
+          DialogueId = 12080839,
+          GUID = "1E3E3CA6",
+          NextDialogue = 12080840,
+          SpeakNpcId = 270004
+        },
+        [12080840] = {
+          Content = "啊，小家伙，你好呀。我们是你爸爸以前的同事，今天恰好路过，来找他叙叙旧。",
+          ContentTC = "啊，小傢伙，你好呀。我們是你爸爸以前的同事，今天恰好路過，來找他敘敘舊。",
+          DialogueId = 12080840,
+          GUID = "1E3E3CD0",
+          NextDialogue = 12080841,
+          SpeakNpcId = 270001
+        },
+        [12080841] = {
+          Content = "原来是这样。很高兴认识你，大姐姐，还有这位大哥哥！",
+          ContentTC = "原來是這樣。很高興認識你，大姐姐，還有這位大哥哥！",
+          DialogueId = 12080841,
+          GUID = "1E3E3CFA",
+          NextDialogue = 12080842,
+          SpeakNpcId = 270004
+        },
+        [12080842] = {
+          Content = "正好我们这里也聊完了。享受你们的午餐吧，我就不打扰你们啦，拜拜。",
+          ContentTC = "正好我們這裡也聊完了。享受你們的午餐吧，我就不打擾你們啦，拜拜。",
+          DialogueId = 12080842,
+          GUID = "1E3E3D24",
+          SpeakNpcId = 270001
+        },
+        [12080843] = {
+          Content = "你刚刚为什么要阻止我？！",
+          ContentTC = "你剛剛為什麼要阻止我？！",
+          DialogueId = 12080843,
+          GUID = "1E3E3D4E",
+          NextDialogue = 12080844,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12080844] = {
+          Content = "再大声点。不行啊，现在的音量还不够——",
+          ContentTC = "再大聲點。不行啊，現在的音量還不夠——",
+          DialogueId = 12080844,
+          GUID = "1E3E3D78",
+          NextDialogue = 12080845,
+          PortraitFacialType = "Afraid",
+          SpeakNpcId = 270001
+        },
+        [12080845] = {
+          Content = "喂喂，那边的士兵大哥，这个人有话要对你说～",
+          ContentTC = "喂喂，那邊的士兵大哥，這個人有話要對你說～",
+          DialogueId = 12080845,
+          GUID = "1E3E3DA2",
+          NextDialogue = 12080846,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270001
+        },
+        [12080846] = {
+          Content = "你、你干什么？！轻点声！",
+          ContentTC = "你、你幹什麼？！輕點聲！",
+          DialogueId = 12080846,
+          GUID = "1E3E3DCC",
+          NextDialogue = 12080847,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12080847] = {
+          Content = "……？",
+          ContentTC = "……？",
+          DialogueId = 12080847,
+          GUID = "1E3E3DF6",
+          NextDialogue = 12080848,
+          SpeakNpcId = 270013
+        },
+        [12080848] = {
+          Content = "哎？难道说，你刚刚吼这么响亮不是想把帝国士兵叫过来？不好意思不好意思，误解你啦，真是对不起。",
+          ContentTC = "哎？難道說，你剛剛吼這麼響亮不是想把帝國士兵叫過來？不好意思不好意思，誤解你啦，真是對不起。",
+          DialogueId = 12080848,
+          GUID = "1E3E3E20",
+          NextDialogue = 12080849,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270001
+        },
+        [12080849] = {
+          Content = "那么，既然你不想惹起士兵的警戒，那就麻烦你控制好自己的脾气，轻声细语，安分点。",
+          ContentTC = "那麼，既然你不想惹起士兵的警戒，那就麻煩你控制好自己的脾氣，輕聲細語，安分點。",
+          DialogueId = 12080849,
+          GUID = "1E3E3E4A",
+          NextDialogue = 12080850,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270001
+        },
+        [12080850] = {
+          Content = "…………",
+          ContentTC = "…………",
+          DialogueId = 12080850,
+          GUID = "1E3E3E74",
+          NextDialogue = 12080851,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12080851] = {
+          Content = "好啦，在你试图平心静气的这段时间内呢，我再去和那个工程师私下里谈谈。你在这儿等着我，我去去就回。",
+          ContentTC = "好啦，在你試圖平心靜氣的這段時間內呢，我再去和那個工程師私下裡談談。你在這兒等著我，我去去就回。",
+          DialogueId = 12080851,
+          GUID = "1E3E3E9E",
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12080900] = {
+          Content = "粉头发的大姐姐，又见面啦～",
+          ContentTC = "粉頭髮的大姐姐，又見面啦～",
+          DialogueId = 12080900,
+          GUID = "1E3E46A8",
+          NextDialogue = 12080901,
+          SpeakNpcId = 270004
+        },
+        [12080901] = {
+          Content = "你、你怎么回来了……",
+          ContentTC = "你、你怎麼回來了……",
+          DialogueId = 12080901,
+          GUID = "1E3E46D2",
+          NextDialogue = 12080902,
+          SpeakNpcId = 270003
+        },
+        [12080902] = {
+          Content = "我已经说过了，就算你们给再多的钱，我也不会同意的……所以，不要再白费工夫了，我不会和你们多讲一个字……",
+          ContentTC = "我已經說過了，就算你們給再多的錢，我也不會同意的……所以，不要再白費工夫了，我不會和你們多講一個字……",
+          DialogueId = 12080902,
+          GUID = "1E3E46FC",
+          NextDialogue = 12080903,
+          SpeakNpcId = 270003
+        },
+        [12080903] = {
+          Content = "……爸爸，你的语气怎么怪怪的？发生什么事情了吗？",
+          ContentTC = "……爸爸，你的語氣怎麼怪怪的？發生什麼事情了嗎？",
+          DialogueId = 12080903,
+          GUID = "1E3E4726",
+          NextDialogue = 12080904,
+          SpeakNpcId = 270004
+        },
+        [12080904] = {
+          Content = "放轻松点，笑一笑嘛。唉，说到底，为什么大家说话要带着一股火药味呢，都是我那搭档害的。",
+          ContentTC = "放輕鬆點，笑一笑嘛。唉，說到底，為什麼大家說話要帶著一股火藥味呢，都是我那搭檔害的。",
+          DialogueId = 12080904,
+          GUID = "1E3E4750",
+          NextDialogue = 12080905,
+          SpeakNpcId = 270001
+        },
+        [12080905] = {
+          Content = "我来找你是来谈些别的事情。你脚边的这些零件不是你工作上需要用到的吧？",
+          ContentTC = "我來找你是來談些別的事情。你腳邊的這些零件不是你工作上需要用到的吧？",
+          DialogueId = 12080905,
+          GUID = "1E3E477A",
+          NextDialogue = 12080906,
+          SpeakNpcId = 270001
+        },
+        [12080906] = {
+          Content = "让我猜猜……它们是从那些采矿的外骨骼装置上拆下来的，你想改进它的减震装置，对不对？",
+          ContentTC = "讓我猜猜……它們是從那些採礦的外骨骼裝置上拆下來的，你想改進它的減震裝置，對不對？",
+          DialogueId = 12080906,
+          GUID = "1E3E47A4",
+          NextDialogue = 12080907,
+          SpeakNpcId = 270001
+        },
+        [12080907] = {
+          Content = "……你怎么知道的？",
+          ContentTC = "……你怎麼知道的？",
+          DialogueId = 12080907,
+          GUID = "1E3E47CE",
+          NextDialogue = 12080908,
+          SpeakNpcId = 270003
+        },
+        [12080908] = {
+          Content = "喏，扫一眼就能看出来了，列车引擎可用不到这么精细的组件。更不用说，你测试失败的报废件还都扔在这附近呢。",
+          ContentTC = "喏，掃一眼就能看出來了，列車引擎可用不到這麼精細的組件。更不用說，你測試失敗的報廢件還都扔在這附近呢。",
+          DialogueId = 12080908,
+          GUID = "1E3E47F8",
+          NextDialogue = 12080909,
+          SpeakNpcId = 270001
+        },
+        [12080909] = {
+          Content = "卡诺师傅，你在百花车站老老实实干了这么多年活，突然急缺一大笔钱。他们都以为你是沾上了什么瘾——但他们猜错了。",
+          ContentTC = "卡諾師傅，你在百花車站老老實實幹了這麼多年活，突然急缺一大筆錢。他們都以為你是沾上了什麼癮——但他們猜錯了。",
+          DialogueId = 12080909,
+          GUID = "1E3E4822",
+          NextDialogue = 12080910,
+          SpeakNpcId = 270001
+        },
+        [12080910] = {
+          Content = "毕竟，过了这么多年的清贫生活，一般人早就被驯化了，遇到什么难处都能咬咬牙忍过去。",
+          ContentTC = "畢竟，過了這麼多年的清貧生活，一般人早就被馴化了，遇到什麼難處都能咬咬牙忍過去。",
+          DialogueId = 12080910,
+          GUID = "1E3E484C",
+          NextDialogue = 12080911,
+          SpeakNpcId = 270001
+        },
+        [12080911] = {
+          Content = "你其实是急需大量的测试材料，来找到这种外骨骼采矿装置的改进方案，我的答案对不对？",
+          ContentTC = "你其實是急需大量的測試材料，來找到這種外骨骼採礦裝置的改進方案，我的答案對不對？",
+          DialogueId = 12080911,
+          GUID = "1E3E4876",
+          NextDialogue = 12080912,
+          SpeakNpcId = 270001
+        },
+        [12080912] = {
+          Content = "大姐姐，你好厉害，猜得好准！",
+          ContentTC = "大姐姐，你好厲害，猜得好准！",
+          DialogueId = 12080912,
+          GUID = "1E3E48A0",
+          NextDialogue = 12080913,
+          SpeakNpcId = 270004
+        },
+        [12080913] = {
+          Content = "爸爸这阵子都在埋头苦干，每天研究这个厉害的机器人，连饭都顾不上吃呢！",
+          ContentTC = "爸爸這陣子都在埋頭苦幹，每天研究這個厲害的機器人，連飯都顧不上吃呢！",
+          DialogueId = 12080913,
+          GUID = "1E3E48CA",
+          NextDialogue = 12080914,
+          SpeakNpcId = 270004
+        },
+        [12080914] = {
+          Content = "咳咳，史蒂芬，少说两句。",
+          ContentTC = "咳咳，史蒂芬，少說兩句。",
+          DialogueId = 12080914,
+          GUID = "1E3E48F4",
+          NextDialogue = 12080915,
+          SpeakNpcId = 270003
+        },
+        [12080915] = {
+          Content = "史蒂芬，爸爸有重要的事情要和这位姐姐谈，你先走远点，去做自己的事情。听话。",
+          ContentTC = "史蒂芬，爸爸有重要的事情要和這位姐姐談，你先走遠點，去做自己的事情。聽話。",
+          DialogueId = 12080915,
+          GUID = "1E3E491E",
+          NextDialogue = 12080916,
+          SpeakNpcId = 270003
+        },
+        [12080916] = {
+          Content = "……没意思，爸爸总是把我当小孩，重要的事情都不让我一起参与！",
+          ContentTC = "……沒意思，爸爸總是把我當小孩，重要的事情都不讓我一起參與！",
+          DialogueId = 12080916,
+          GUID = "1E3E4948",
+          NextDialogue = 12080917,
+          SpeakNpcId = 270004
+        },
+        [12080917] = {
+          Content = "——好了，快走！",
+          ContentTC = "——好了，快走！",
+          DialogueId = 12080917,
+          GUID = "1E3E4972",
+          NextDialogue = 12080918,
+          SpeakNpcId = 270003
+        },
+        [12080918] = {
+          Content = "史蒂芬嘟囔着嘴跑远了。卡诺直到确认他彻底离开自己的视线后，才把脸又转向回来，他的脸色铁青，拳头无意识地微微攥紧。",
+          ContentTC = "史蒂芬嘟囔著嘴跑遠了。卡諾直到確認他徹底離開自己的視線後，才把臉又轉向回來，他的臉色鐵青，拳頭無意識地微微攥緊。",
+          DialogueId = 12080918,
+          GUID = "1E3E499C",
+          NextDialogue = 12080919
+        },
+        [12080919] = {
+          Content = "……好了，你到底想说什么。就算是你说的那样，那又关你什么事。",
+          ContentTC = "……好了，你到底想說什麼。就算是你說的那樣，那又關你什麼事。",
+          DialogueId = 12080919,
+          GUID = "1E3E49C6",
+          NextDialogue = 12080920,
+          SpeakNpcId = 270003
+        },
+        [12080920] = {
+          Content = "真是无情～人家猜的这么准，好歹也给人家一些夸赞嘛。",
+          ContentTC = "真是無情～人家猜的這麼准，好歹也給人家一些誇讚嘛。",
+          DialogueId = 12080920,
+          GUID = "1E3E49F0",
+          NextDialogue = 12080921,
+          SpeakNpcId = 270001
+        },
+        [12080921] = {
+          Content = "没办法，谁让我是一个人美心善的大好人呢。看好了，我只示范一遍。",
+          ContentTC = "沒辦法，誰讓我是一個人美心善的大好人呢。看好了，我只示範一遍。",
+          DialogueId = 12080921,
+          GUID = "1E3E4A1A",
+          SpeakNpcId = 270001
+        },
+        [12081000] = {
+          Content = "卡嘉灵巧地将地上的零件以眼花缭乱的速度组装在了一起。卡诺看着卡嘉的操作过程，逐渐呆在了原地，陷入了久久的沉思。",
+          ContentTC = "卡嘉靈巧地將地上的零件以眼花繚亂的速度組裝在了一起。卡諾看著卡嘉的操作過程，逐漸呆在了原地，陷入了久久的沉思。",
+          DialogueId = 12081000,
+          GUID = "1E3E5710",
+          NextDialogue = 12081001
+        },
+        [12081001] = {
+          Content = "原来是这样……把压力分散到三个辅助结构上，再用环状循环来冷却……我之前怎么就没想到……",
+          ContentTC = "原來是這樣……把壓力分散到三個輔助結構上，再用環狀循環來冷卻……我之前怎麼就沒想到……",
+          DialogueId = 12081001,
+          GUID = "1E3E573A",
+          NextDialogue = 12081002,
+          SpeakNpcId = 270003
+        },
+        [12081002] = {
+          Content = "这样一来，就算降低外装甲的材料强度，减震装置也能保护其中的操作者不受伤害……",
+          ContentTC = "這樣一來，就算降低外裝甲的材料強度，減震裝置也能保護其中的操作者不受傷害……",
+          DialogueId = 12081002,
+          GUID = "1E3E5764",
+          NextDialogue = 12081003,
+          SpeakNpcId = 270003
+        },
+        [12081003] = {
+          Content = "要是把外装甲换成次一点的钢……不，再大胆一点，换成铜！那样的话，省下来的制造成本就能达到要求了！",
+          ContentTC = "要是把外裝甲換成次一點的鋼……不，再大膽一點，換成銅！那樣的話，省下來的製造成本就能達到要求了！",
+          DialogueId = 12081003,
+          GUID = "1E3E578E",
+          NextDialogue = 12081004,
+          SpeakNpcId = 270003
+        },
+        [12081004] = {
+          Content = "能行吗？必须赶紧再做一次实验……",
+          ContentTC = "能行嗎？必須趕緊再做一次實驗……",
+          DialogueId = 12081004,
+          GUID = "1E3E57B8",
+          NextDialogue = 12081005,
+          SpeakNpcId = 270003
+        },
+        [12081005] = {
+          Content = "喂喂——还在吗？你们读书读多了的呆子都这么擅长无视别人的吗？",
+          ContentTC = "喂喂——還在嗎？你們讀書讀多了的呆子都這麼擅長無視別人的嗎？",
+          DialogueId = 12081005,
+          GUID = "1E3E57E2",
+          NextDialogue = 12081006,
+          SpeakNpcId = 270001
+        },
+        [12081006] = {
+          Content = "不好意思。我卡了几年的难题，竟然就这么被你随手解出来了。太让我震惊了，一时间没顾得上别的……",
+          ContentTC = "不好意思。我卡了幾年的難題，竟然就這麼被你隨手解出來了。太讓我震驚了，一時間沒顧得上別的……",
+          DialogueId = 12081006,
+          GUID = "1E3E580C",
+          NextDialogue = 12081007,
+          SpeakNpcId = 270003
+        }
+      }
+    end
+  },
+  {
+    MinKey = 12081007,
+    MaxKey = 12081835,
+    Loader = function()
+      return {
+        [12081007] = {
+          Content = "嗯嗯，好的，知道了。然后呢？",
+          ContentTC = "嗯嗯，好的，知道了。然後呢？",
+          DialogueId = 12081007,
+          GUID = "1E3E5836",
+          NextDialogue = 12081008,
+          SpeakNpcId = 270001
+        },
+        [12081008] = {
+          Content = "…………",
+          ContentTC = "…………",
+          DialogueId = 12081008,
+          GUID = "1E3E5860",
+          NextDialogue = 12081009,
+          SpeakNpcId = 270003
+        },
+        [12081009] = {
+          Content = "抱歉，虽然这是天大的恩惠，但我还是不能做出违反原则的事情。",
+          ContentTC = "抱歉，雖然這是天大的恩惠，但我還是不能做出違反原則的事情。",
+          DialogueId = 12081009,
+          GUID = "1E3E588A",
+          NextDialogue = 12081010,
+          SpeakNpcId = 270003
+        },
+        [12081010] = {
+          Content = "但是，尽管听起来很厚脸皮，我恳请你把这个技术让给我！你简直不知道这对很多人来说意味着什么！",
+          ContentTC = "但是，儘管聽起來很厚臉皮，我懇請你把這個技術讓給我！你簡直不知道這對很多人來說意味著什麼！",
+          DialogueId = 12081010,
+          GUID = "1E3E58B4",
+          NextDialogue = 12081011,
+          SpeakNpcId = 270003
+        },
+        [12081011] = {
+          Content = "要是减震装置可以普及，那些矿洞里的劳工就不用再以身躯直接承受机器运作的压力，也不用再因为脊椎受损而后半生瘫痪在床……",
+          ContentTC = "要是減震裝置可以普及，那些礦洞裡的勞工就不用再以身軀直接承受機器運作的壓力，也不用再因為脊椎受損而後半生癱瘓在床……",
+          DialogueId = 12081011,
+          GUID = "1E3E58DE",
+          NextDialogue = 12081012,
+          SpeakNpcId = 270003
+        },
+        [12081012] = {
+          Content = "我是不是漏听了一句谢谢？",
+          ContentTC = "我是不是漏聽了一句謝謝？",
+          DialogueId = 12081012,
+          GUID = "1E3E5908",
+          NextDialogue = 12081013,
+          SpeakNpcId = 270001
+        },
+        [12081013] = {
+          Content = "……啊？你说什么？",
+          ContentTC = "……啊？你說什麼？",
+          DialogueId = 12081013,
+          GUID = "1E3E5932",
+          NextDialogue = 12081014,
+          SpeakNpcId = 270003
+        },
+        [12081014] = {
+          Content = "呜呜，我们神弃者同盟也是会扶老奶奶过马路的，要是被你误会成青面獠牙的怪兽，人家会很伤心的呢。",
+          ContentTC = "嗚嗚，我們神棄者同盟也是會扶老奶奶過馬路的，要是被你誤會成青面獠牙的怪獸，人家會很傷心的呢。",
+          DialogueId = 12081014,
+          GUID = "1E3E595C",
+          NextDialogue = 12081015,
+          SpeakNpcId = 270001
+        },
+        [12081015] = {
+          Content = "这、这样吗……对不起，谢谢…………",
+          ContentTC = "這、這樣嗎……對不起，謝謝…………",
+          DialogueId = 12081015,
+          GUID = "1E3E5986",
+          NextDialogue = 12081016,
+          SpeakNpcId = 270003
+        },
+        [12081016] = {
+          Content = "哈哈哈哈哈，你可真容易上当，当然是骗你的！",
+          ContentTC = "哈哈哈哈哈，你可真容易上當，當然是騙你的！",
+          DialogueId = 12081016,
+          GUID = "1E3E59B0",
+          NextDialogue = 12081017,
+          SpeakNpcId = 270001
+        },
+        [12081017] = {
+          Content = "你想的没错，神弃者同盟的人大多数都是你眼中杀人放火的疯子。我呢，也不是大发善心。单纯是你那技术太烂了，让人看着碍眼。",
+          ContentTC = "你想的沒錯，神棄者同盟的人大多數都是你眼中殺人放火的瘋子。我呢，也不是大發善心。單純是你那技術太爛了，讓人看著礙眼。",
+          DialogueId = 12081017,
+          GUID = "1E3E59DA",
+          NextDialogue = 12081018,
+          SpeakNpcId = 270001
+        },
+        [12081018] = {
+          Content = "别多想，举手之劳而已。",
+          ContentTC = "別多想，舉手之勞而已。",
+          DialogueId = 12081018,
+          GUID = "1E3E5A04",
+          NextDialogue = 12081019,
+          SpeakNpcId = 270001
+        },
+        [12081019] = {
+          Content = "…………",
+          ContentTC = "…………",
+          DialogueId = 12081019,
+          GUID = "1E3E5A2E",
+          NextDialogue = 12081020,
+          SpeakNpcId = 270003
+        },
+        [12081020] = {
+          Content = "好啦。想必和一个恐怖分子交谈这么久，你一定浑身不自在，那我差不多也该告辞啦。",
+          ContentTC = "好啦。想必和一個恐怖分子交談這麼久，你一定渾身不自在，那我差不多也該告辭啦。",
+          DialogueId = 12081020,
+          GUID = "1E3E5A58",
+          NextDialogue = 12081021,
+          SpeakNpcId = 270001
+        },
+        [12081021] = {
+          Content = "哦对了，顺带一提，之前的改进思路是你自己想出来的吗？",
+          ContentTC = "哦對了，順帶一提，之前的改進思路是你自己想出來的嗎？",
+          DialogueId = 12081021,
+          GUID = "1E3E5A82",
+          NextDialogue = 12081022,
+          SpeakNpcId = 270001
+        },
+        [12081022] = {
+          Content = "不，我不能冒领别人的发明，这是我从一本机械制造笔记里看来的。",
+          ContentTC = "不，我不能冒領別人的發明，這是我從一本機械製造筆記裡看來的。",
+          DialogueId = 12081022,
+          GUID = "1E3E5AAC",
+          NextDialogue = 12081023,
+          SpeakNpcId = 270003
+        },
+        [12081023] = {
+          Content = "那本笔记的所有者名字被划掉了，所以我没法告诉你这个技术的来历。如果有一天我找到了那个人的名字，我一定会原原本本地将他的功劳公之于众。",
+          ContentTC = "那本筆記的所有者名字被劃掉了，所以我沒法告訴你這個技術的來歷。如果有一天我找到了那個人的名字，我一定會原原本本地將他的功勞公之於眾。",
+          DialogueId = 12081023,
+          GUID = "1E3E5AD6",
+          NextDialogue = 12081024,
+          SpeakNpcId = 270003
+        },
+        [12081024] = {
+          Content = "笔记？哪来的？",
+          ContentTC = "筆記？哪來的？",
+          DialogueId = 12081024,
+          GUID = "1E3E5B00",
+          NextDialogue = 12081025,
+          SpeakNpcId = 270001
+        },
+        [12081025] = {
+          Content = "……意外获得它的时候，我还只是个不得志的车间修理工。某天我闲来没事想着打发时间，于是随手翻开了资料库角落里一本破破烂烂的笔记。",
+          ContentTC = "……意外獲得它的時候，我還只是個不得志的車間修理工。某天我閒來沒事想著打發時間，於是隨手翻開了資料庫角落裡一本破破爛爛的筆記。",
+          DialogueId = 12081025,
+          GUID = "1E3E5B2A",
+          NextDialogue = 12081026,
+          SpeakNpcId = 270003
+        },
+        [12081026] = {
+          Content = "一开始，我只是带着可有可无的心情随便翻一翻。但看了几页后，我就不知不觉地坐直了。",
+          ContentTC = "一開始，我只是帶著可有可無的心情隨便翻一翻。但看了幾頁後，我就不知不覺地坐直了。",
+          DialogueId = 12081026,
+          GUID = "1E3E5B54",
+          NextDialogue = 12081027,
+          SpeakNpcId = 270003
+        },
+        [12081027] = {
+          Content = "那本笔记里记录了很多前瞻性的想法，能解决帝国当前运作中机械的很多痛点，我不知道这样建设性的内容为什么会被塞在这种小角落里不见天日。",
+          ContentTC = "那本筆記裡記錄了很多前瞻性的想法，能解決帝國當前運作中機械的很多痛點，我不知道這樣建設性的內容為什麼會被塞在這種小角落裡不見天日。",
+          DialogueId = 12081027,
+          GUID = "1E3E5B7E",
+          NextDialogue = 12081028,
+          SpeakNpcId = 270003
+        },
+        [12081028] = {
+          Content = "但内容还是其次的。那本笔记的扉页上写了几句话，看到的瞬间，那些文字像闪电一样击中了我……算了，说出来你肯定会笑话我。",
+          ContentTC = "但內容還是其次的。那本筆記的扉頁上寫了幾句話，看到的瞬間，那些文字像閃電一樣擊中了我……算了，說出來你肯定會笑話我。",
+          DialogueId = 12081028,
+          GUID = "1E3E5BA8",
+          NextDialogue = 12081029,
+          SpeakNpcId = 270003
+        },
+        [12081029] = {
+          Content = "怎么？感谢我的时候千恩万谢，人家没有利用价值了就半句话都不愿意多说？好势利哦！",
+          ContentTC = "怎麼？感謝我的時候千恩萬謝，人家沒有利用價值了就半句話都不願意多說？好勢利哦！",
+          DialogueId = 12081029,
+          GUID = "1E3E5BD2",
+          NextDialogue = 12081030,
+          SpeakNpcId = 270001
+        },
+        [12081030] = {
+          Content = "……我说就是了。",
+          ContentTC = "……我說就是了。",
+          DialogueId = 12081030,
+          GUID = "1E3E5BFC",
+          NextDialogue = 12081031,
+          SpeakNpcId = 270003
+        },
+        [12081031] = {
+          Content = "“铁轨铺向远方，不是为了将人桎梏在工厂之中，而是为了让那些腿脚不便的人，也能抵达他们本该抵达的远方。”",
+          ContentTC = "「鐵軌鋪向遠方，不是為了將人桎梏在工廠之中，而是為了讓那些腿腳不便的人，也能抵達他們本該抵達的遠方。」",
+          DialogueId = 12081031,
+          GUID = "1E3E5C26",
+          NextDialogue = 12081032,
+          SpeakNpcId = 270003
+        },
+        [12081032] = {
+          Content = "“齿轮咬合的方式有千百种，但其转动的目的永远只有一个——那便是人的存在。”",
+          ContentTC = "「齒輪咬合的方式有千百種，但其轉動的目的永遠只有一個——那便是人的存在。」",
+          DialogueId = 12081032,
+          GUID = "1E3E5C50",
+          NextDialogue = 12081033,
+          SpeakNpcId = 270003
+        },
+        [12081033] = {
+          Content = "“机械技术的伟大之处，从来不在于它的产物有多么精密高效，而在于它愿意为谁而转动。”",
+          ContentTC = "「機械技術的偉大之處，從來不在於它的產物有多麼精密高效，而在於它願意為誰而轉動。」",
+          DialogueId = 12081033,
+          GUID = "1E3E5C7A",
+          NextDialogue = 12081034,
+          SpeakNpcId = 270003
+        },
+        [12081034] = {
+          Content = "“如果有一天，你设计的机械让活生生的人也变成了机器，那么你就悖离了这门学问的初心。”",
+          ContentTC = "「如果有一天，你設計的機械讓活生生的人也變成了機器，那麼你就悖離了這門學問的初心。」",
+          DialogueId = 12081034,
+          GUID = "1E3E5CA4",
+          NextDialogue = 12081035,
+          SpeakNpcId = 270003
+        },
+        [12081035] = {
+          Content = "读到这几句话的时候，我坐在资料库的角落里，四周静悄悄的，没有人。我反复读了好几遍……我没法解释为什么，但是那一刻，我感觉我并不是独自一人在坚持。",
+          ContentTC = "讀到這幾句話的時候，我坐在資料庫的角落裡，四周靜悄悄的，沒有人。我反覆讀了好幾遍……我沒法解釋為什麼，但是那一刻，我感覺我並不是獨自一人在堅持。",
+          DialogueId = 12081035,
+          GUID = "1E3E5CCE",
+          NextDialogue = 12081036,
+          SpeakNpcId = 270003
+        },
+        [12081036] = {
+          Content = "哦……是吗？是挺好笑的。",
+          ContentTC = "哦……是嗎？是挺好笑的。",
+          DialogueId = 12081036,
+          GUID = "1E3E5CF8",
+          NextDialogue = 12081037,
+          SpeakNpcId = 270001
+        },
+        [12081037] = {
+          Content = "你不会感兴趣的，我早就说过。",
+          ContentTC = "你不會感興趣的，我早就說過。",
+          DialogueId = 12081037,
+          GUID = "1E3E5D22",
+          NextDialogue = 12081038,
+          SpeakNpcId = 270003
+        },
+        [12081038] = {
+          Content = "真是个无趣的故事，耽误了我宝贵的时间。那么再见啦。",
+          ContentTC = "真是個無趣的故事，耽誤了我寶貴的時間。那麼再見啦。",
+          DialogueId = 12081038,
+          GUID = "1E3E5D4C",
+          NextDialogue = 12081039,
+          SpeakNpcId = 270001
+        },
+        [12081039] = {
+          Content = "还是说——再也不见，这是不是你更想听到的？",
+          ContentTC = "還是說——再也不見，這是不是你更想聽到的？",
+          DialogueId = 12081039,
+          GUID = "1E3E5D76",
+          NextDialogue = 12081040,
+          SpeakNpcId = 270001
+        },
+        [12081040] = {
+          Content = "嘻嘻，你呆若木鸡的表情真好笑，总之呢，拜拜了，大工程师！",
+          ContentTC = "嘻嘻，你呆若木雞的表情真好笑，總之呢，拜拜了，大工程師！",
+          DialogueId = 12081040,
+          GUID = "1E3E5DA0",
+          SpeakNpcId = 270001
+        },
+        [12081100] = {
+          Content = "回来了？现在四处没人，我总算能说话了吧？",
+          ContentTC = "回來了？現在四處沒人，我總算能說話了吧？",
+          DialogueId = 12081100,
+          GUID = "1E3E6778",
+          NextDialogue = 12081101,
+          SpeakNpcId = 270002
+        },
+        [12081101] = {
+          Content = "唉，拿你没办法，说吧说吧——",
+          ContentTC = "唉，拿你沒辦法，說吧說吧——",
+          DialogueId = 12081101,
+          GUID = "1E3E67A2",
+          NextDialogue = 12081102,
+          SpeakNpcId = 270001
+        },
+        [12081102] = {
+          Content = "这就是你的计划是吗？你狗***的计划！放跑了一个知情人，等着他向帝国告密！",
+          ContentTC = "這就是你的計劃是嗎？你狗***的計劃！放跑了一個知情人，等著他向帝國告密！",
+          DialogueId = 12081102,
+          GUID = "1E3E67CC",
+          NextDialogue = 12081103,
+          SpeakNpcId = 270002
+        },
+        [12081103] = {
+          Content = "搞什么，你疯了吗？！看到一个和你一样打心里爱修那些破铜烂铁的同行，大发善心了？",
+          ContentTC = "搞什麼，你瘋了嗎？！看到一個和你一樣打心裡愛修那些破銅爛鐵的同行，大發善心了？",
+          DialogueId = 12081103,
+          GUID = "1E3E67F6",
+          NextDialogue = 12081104,
+          SpeakNpcId = 270002
+        },
+        [12081104] = {
+          Content = "认识你这么久，我怎么不知道你有善心这种东西了，嗯？",
+          ContentTC = "認識你這麼久，我怎麼不知道你有善心這種東西了，嗯？",
+          DialogueId = 12081104,
+          GUID = "1E3E6820",
+          NextDialogue = 12081105,
+          SpeakNpcId = 270002
+        },
+        [12081105] = {
+          Content = "呜哇，你好凶哦，人家怕怕的。",
+          ContentTC = "嗚哇，你好兇哦，人家怕怕的。",
+          DialogueId = 12081105,
+          GUID = "1E3E684A",
+          NextDialogue = 12081106,
+          SpeakNpcId = 270001
+        },
+        [12081106] = {
+          Content = "别想和我装傻。刚刚为什么要阻止我灭口那个人？你最好给我一个说得过去的解释。",
+          ContentTC = "別想和我裝傻。剛剛為什麼要阻止我滅口那個人？你最好給我一個說得過去的解釋。",
+          DialogueId = 12081106,
+          GUID = "1E3E6874",
+          NextDialogue = 12081107,
+          SpeakNpcId = 270002
+        },
+        [12081107] = {
+          Content = "回去我就向同盟一五一十汇报这次行动的细节，要是搞砸了，责任全都算在你头上！",
+          ContentTC = "回去我就向同盟一五一十匯報這次行動的細節，要是搞砸了，責任全都算在你頭上！",
+          DialogueId = 12081107,
+          GUID = "1E3E689E",
+          NextDialogue = 12081108,
+          SpeakNpcId = 270002
+        },
+        [12081108] = {
+          Content = "唉……你该不会以为你那些拙劣的威胁和诱惑管用吧？你听过北风和太阳的故事吗？",
+          ContentTC = "唉……你該不會以為你那些拙劣的威脅和誘惑管用吧？你聽過北風和太陽的故事嗎？",
+          DialogueId = 12081108,
+          GUID = "1E3E68C8",
+          NextDialogue = 12081109,
+          SpeakNpcId = 270001
+        },
+        [12081109] = {
+          Content = "听过。然后呢？你想说什么？",
+          ContentTC = "聽過。然後呢？你想說什麼？",
+          DialogueId = 12081109,
+          GUID = "1E3E68F2",
+          NextDialogue = 12081110,
+          SpeakNpcId = 270002
+        },
+        [12081110] = {
+          Content = "我是那穷凶极恶的北风，你想当那温声细语的太阳？",
+          ContentTC = "我是那窮兇極惡的北風，你想當那溫聲細語的太陽？",
+          DialogueId = 12081110,
+          GUID = "1E3E691C",
+          NextDialogue = 12081111,
+          SpeakNpcId = 270002
+        },
+        [12081111] = {
+          Content = "也没见那工程师对你敞开心怀啊，人不是照样拒绝了你，嗤，惹人发笑。",
+          ContentTC = "也沒見那工程師對你敞開心懷啊，人不是照樣拒絕了你，嗤，惹人發笑。",
+          DialogueId = 12081111,
+          GUID = "1E3E6946",
+          NextDialogue = 12081112,
+          SpeakNpcId = 270002
+        },
+        [12081112] = {
+          Content = "省省吧。我可没想说帝国间谍的那套理论。",
+          ContentTC = "省省吧。我可沒想說帝國間諜的那套理論。",
+          DialogueId = 12081112,
+          GUID = "1E3E6970",
+          NextDialogue = 12081113,
+          SpeakNpcId = 270001
+        },
+        [12081113] = {
+          Content = "在那些畏手畏脚的卡戎同胞看来，我们神弃者同盟可能确实是凶猛的北风，吹打着他们破烂的庇护所。但他们忘了一点，海伯利亚帝国，可是一直高悬于他们头上的烈日。",
+          ContentTC = "在那些畏手畏腳的卡戎同胞看來，我們神棄者同盟可能確實是兇猛的北風，吹打著他們破爛的庇護所。但他們忘了一點，海伯利亞帝國，可是一直高懸於他們頭上的烈日。",
+          DialogueId = 12081113,
+          GUID = "1E3E699A",
+          NextDialogue = 12081114,
+          SpeakNpcId = 270001
+        },
+        [12081114] = {
+          Content = "它啊，不分时间，不分地点，永恒地散发出酷热的光芒，烤干大地上每一滴水分，剥削走每一个活物的生机，不顾它们的死活。自千年前以来从未有过更改。",
+          ContentTC = "它啊，不分時間，不分地點，永恆地散發出酷熱的光芒，烤乾大地上每一滴水分，剝削走每一個活物的生機，不顧它們的死活。自千年前以來從未有過更改。",
+          DialogueId = 12081114,
+          GUID = "1E3E69C4",
+          NextDialogue = 12081115,
+          SpeakNpcId = 270001
+        },
+        [12081115] = {
+          Content = "这种时候，“北风”什么都不用做，只要让我们的卡戎同胞看到烈日毫无遮挡的暴晒，你猜怎么样？那炽热歹毒的光辉自然会让他们改变心意。",
+          ContentTC = "這種時候，「北風」什麼都不用做，只要讓我們的卡戎同胞看到烈日毫無遮擋的暴曬，你猜怎麼樣？那熾熱歹毒的光輝自然會讓他們改變心意。",
+          DialogueId = 12081115,
+          GUID = "1E3E69EE",
+          NextDialogue = 12081116,
+          SpeakNpcId = 270001
+        },
+        [12081116] = {
+          Content = "你是说……",
+          ContentTC = "你是說……",
+          DialogueId = 12081116,
+          GUID = "1E3E6A18",
+          NextDialogue = 12081117,
+          SpeakNpcId = 270002
+        },
+        [12081117] = {
+          Content = "等着瞧吧，事情顺利进行着呢，很快你就能明白了。",
+          ContentTC = "等著瞧吧，事情順利進行著呢，很快你就能明白了。",
+          DialogueId = 12081117,
+          GUID = "1E3E6A42",
+          SpeakNpcId = 270001
+        },
+        [12081200] = {
+          Content = "老太婆，你怎么还在这闷头做研究呢。",
+          ContentTC = "老太婆，你怎麼還在這悶頭做研究呢。",
+          DialogueId = 12081200,
+          GUID = "1E3E77E0",
+          NextDialogue = 12081201,
+          SpeakNpcId = 270001
+        },
+        [12081201] = {
+          Content = "列奥研究员最近天天去院长面前刷脸汇报，忙前忙后，再不上上心，你的研究成果都要被他抢走啦。",
+          ContentTC = "列奧研究員最近天天去院長面前刷臉匯報，忙前忙後，再不上上心，你的研究成果都要被他搶走啦。",
+          DialogueId = 12081201,
+          GUID = "1E3E780A",
+          NextDialogue = 12081202,
+          SpeakNpcId = 270001
+        },
+        [12081202] = {
+          Content = "列奥研究员想要那些虚名，那让给他就好。都是些无关紧要的小事。",
+          ContentTC = "列奧研究員想要那些虛名，那讓給他就好。都是些無關緊要的小事。",
+          DialogueId = 12081202,
+          GUID = "1E3E7834",
+          NextDialogue = 12081203,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081203] = {
+          Content = "唉，真不知道你怎么保持这么好的心态的……",
+          ContentTC = "唉，真不知道你怎麼保持這麼好的心態的……",
+          DialogueId = 12081203,
+          GUID = "1E3E785E",
+          NextDialogue = 12081204,
+          SpeakNpcId = 270001
+        },
+        [12081204] = {
+          Content = "中年女性工程师停下了手上的工作，转向了卡嘉。",
+          ContentTC = "中年女性工程師停下了手上的工作，轉向了卡嘉。",
+          DialogueId = 12081204,
+          GUID = "1E3E7888",
+          NextDialogue = 12081205
+        },
+        [12081205] = {
+          Content = "卡嘉，你有想过，人类文明最大的恩赐是什么吗？",
+          ContentTC = "卡嘉，你有想過，人類文明最大的恩賜是什麼嗎？",
+          DialogueId = 12081205,
+          GUID = "1E3E78B2",
+          NextDialogue = 12081206,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081206] = {
+          Content = "恩赐？哈哈哈……这是什么词，好滑稽！",
+          ContentTC = "恩賜？哈哈哈……這是什麼詞，好滑稽！",
+          DialogueId = 12081206,
+          GUID = "1E3E78DC",
+          NextDialogue = 12081207,
+          SpeakNpcId = 270001
+        },
+        [12081207] = {
+          Content = "要是走在路上，有个人愿意平白无故送我五百万，那大概能算得上吧。或者能升官加禄也不错～可惜呢，这等好事是从来没发生过。",
+          ContentTC = "要是走在路上，有個人願意平白無故送我五百萬，那大概能算得上吧。或者能升官加祿也不錯～可惜呢，這等好事是從來沒發生過。",
+          DialogueId = 12081207,
+          GUID = "1E3E7906",
+          NextDialogue = 12081208,
+          SpeakNpcId = 270001
+        },
+        [12081208] = {
+          Content = "你要说“诅咒”这个词，我熟。卡戎的角是诅咒，活着是一种诅咒，所有倒霉事统统都是诅咒。",
+          ContentTC = "你要說「詛咒」這個詞，我熟。卡戎的角是詛咒，活著是一種詛咒，所有倒霉事統統都是詛咒。",
+          DialogueId = 12081208,
+          GUID = "1E3E7930",
+          NextDialogue = 12081209,
+          SpeakNpcId = 270001
+        },
+        [12081209] = {
+          Content = "毕竟嘛，坏事总比好事多，而那狗屁恩赐从来没有降临过，对不对？",
+          ContentTC = "畢竟嘛，壞事總比好事多，而那狗屁恩賜從來沒有降臨過，對不對？",
+          DialogueId = 12081209,
+          GUID = "1E3E795A",
+          NextDialogue = 12081210,
+          SpeakNpcId = 270001
+        },
+        [12081210] = {
+          Content = "……不，卡嘉。太阳和知识，这是世界上最无私的两种恩赐。",
+          ContentTC = "……不，卡嘉。太陽和知識，這是世界上最無私的兩種恩賜。",
+          DialogueId = 12081210,
+          GUID = "1E3E7984",
+          NextDialogue = 12081211,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081211] = {
+          Content = "太阳的光辉每日清晨准时降临，普照大地。无论贫贵富贱，那光芒会一视同仁地洒落在每个人的屋前，让植物生长出果实，喂养生灵万物，使它们得以存续。",
+          ContentTC = "太陽的光輝每日清晨準時降臨，普照大地。無論貧貴富賤，那光芒會一視同仁地灑落在每個人的屋前，讓植物生長出果實，餵養生靈萬物，使它們得以存續。",
+          DialogueId = 12081211,
+          GUID = "1E3E79AE",
+          NextDialogue = 12081212,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081212] = {
+          Content = "知识也是一样。它可以在任何人的心中播下种子，也是最有可能让人类走出黑夜的原动力。知识可以带来科技的进步，能够在不久的将来终结一切苦难和饥饿。",
+          ContentTC = "知識也是一樣。它可以在任何人的心中播下種子，也是最有可能讓人類走出黑夜的原動力。知識可以帶來科技的進步，能夠在不久的將來終結一切苦難和飢餓。",
+          DialogueId = 12081212,
+          GUID = "1E3E79D8",
+          NextDialogue = 12081213,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081213] = {
+          Content = "既然拥有了这样珍贵的恩赐，我们就不必汲汲于眼前的得失——",
+          ContentTC = "既然擁有了這樣珍貴的恩賜，我們就不必汲汲於眼前的得失——",
+          DialogueId = 12081213,
+          GUID = "1E3E7A02",
+          NextDialogue = 12081214,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081214] = {
+          Content = "停停停，老太婆，你要是说教瘾犯了，我的建议呢是自己生一个孩子去教养。再不济呢，还有福利院里没上过学的孤儿们嗷嗷待哺地等着你，绝对让你一次性满足个够。",
+          ContentTC = "停停停，老太婆，你要是說教癮犯了，我的建議呢是自己生一個孩子去教養。再不濟呢，還有福利院裡沒上過學的孤兒們嗷嗷待哺地等著你，絕對讓你一次性滿足個夠。",
+          DialogueId = 12081214,
+          GUID = "1E3E7A2C",
+          NextDialogue = 12081215,
+          SpeakNpcId = 270001
+        },
+        [12081215] = {
+          Content = "其貌不扬的中年女性工程师沉默了，失望的神色从她脸上一闪而过。",
+          ContentTC = "其貌不揚的中年女性工程師沉默了，失望的神色從她臉上一閃而過。",
+          DialogueId = 12081215,
+          GUID = "1E3E7A56",
+          NextDialogue = 12081216
+        },
+        [12081216] = {
+          Content = "看到了她的表情，卡嘉顿住了。",
+          ContentTC = "看到了她的表情，卡嘉頓住了。",
+          DialogueId = 12081216,
+          GUID = "1E3E7A80",
+          NextDialogue = 12081217
+        },
+        [12081217] = {
+          Content = "算了算了，你想说，说就是了——当然啦，听不听是我的事。",
+          ContentTC = "算了算了，你想說，說就是了——當然啦，聽不聽是我的事。",
+          DialogueId = 12081217,
+          GUID = "1E3E7AAA",
+          NextDialogue = 12081218,
+          SpeakNpcId = 270001
+        },
+        [12081218] = {
+          Content = "……卡嘉，你是我见过在机械方面最有天赋的人。",
+          ContentTC = "……卡嘉，你是我見過在機械方面最有天賦的人。",
+          DialogueId = 12081218,
+          GUID = "1E3E7AD4",
+          NextDialogue = 12081219,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081219] = {
+          Content = "很多人，比如列奥研究员，他们仅仅将机械知识视作为一种工具和手段。但你不一样，你的天赋还能创造出更多的东西。",
+          ContentTC = "很多人，比如列奧研究員，他們僅僅將機械知識視作為一種工具和手段。但你不一樣，你的天賦還能創造出更多的東西。",
+          DialogueId = 12081219,
+          GUID = "1E3E7AFE",
+          NextDialogue = 12081220,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081220] = {
+          Content = "比如说——一个幸福的社会。",
+          ContentTC = "比如說——一個幸福的社會。",
+          DialogueId = 12081220,
+          GUID = "1E3E7B28",
+          NextDialogue = 12081221,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081221] = {
+          Content = "如今我们所生活的时代，钢铁的洪流和铁路线将帝国的各个角落连接在一起，荒原中的孤镇能够获得远方运来的煤炭和食物，生病的孩子被送到城市中得到医治。",
+          ContentTC = "如今我們所生活的時代，鋼鐵的洪流和鐵路線將帝國的各個角落連接在一起，荒原中的孤鎮能夠獲得遠方運來的煤炭和食物，生病的孩子被送到城市中得到醫治。",
+          DialogueId = 12081221,
+          GUID = "1E3E7B52",
+          NextDialogue = 12081222,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081222] = {
+          Content = "这些都是科技进步的力量——但还远远不够。",
+          ContentTC = "這些都是科技進步的力量——但還遠遠不夠。",
+          DialogueId = 12081222,
+          GUID = "1E3E7B7C",
+          NextDialogue = 12081223,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081223] = {
+          Content = "工人们还不得不在矿洞底层出卖劳力，飞扬的月石粉尘戕害着他们的肺部。天灾频频毁坏河堤和田地，制造饥不果腹的荒年。这些是我们能够解决的课题。",
+          ContentTC = "工人們還不得不在礦洞底層出賣勞力，飛揚的月石粉塵戕害著他們的肺部。天災頻頻毀壞河堤和田地，製造飢不果腹的荒年。這些是我們能夠解決的課題。",
+          DialogueId = 12081223,
+          GUID = "1E3E7BA6",
+          NextDialogue = 12081224,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081224] = {
+          Content = "等到每个人都能用上干净的水和明亮的灯的那一天，索拉也好，卡戎也好，人人都能过上吃得饱、穿得暖的日子。不必再为了争夺资源相互仇恨。",
+          ContentTC = "等到每個人都能用上乾淨的水和明亮的燈的那一天，索拉也好，卡戎也好，人人都能過上吃得飽、穿得暖的日子。不必再為了爭奪資源相互仇恨。",
+          DialogueId = 12081224,
+          GUID = "1E3E7BD0",
+          NextDialogue = 12081225,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081225] = {
+          Content = "到那时候，卡嘉，千千万万个像你这样的年轻人，都可以走进学校，拿起扳手和尺规，堂堂正正地追寻自己的梦想……这就是我想要的未来。",
+          ContentTC = "到那時候，卡嘉，千千萬萬個像你這樣的年輕人，都可以走進學校，拿起扳手和尺規，堂堂正正地追尋自己的夢想……這就是我想要的未來。",
+          DialogueId = 12081225,
+          GUID = "1E3E7BFA",
+          NextDialogue = 12081226,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081226] = {
+          Content = "你说完了？我能发言了吗？",
+          ContentTC = "你說完了？我能發言了嗎？",
+          DialogueId = 12081226,
+          GUID = "1E3E7C24",
+          NextDialogue = 12081227,
+          SpeakNpcId = 270001
+        },
+        [12081227] = {
+          Content = "卡嘉，你有什么想说的，随时都可以说出来。",
+          ContentTC = "卡嘉，你有什麼想說的，隨時都可以說出來。",
+          DialogueId = 12081227,
+          GUID = "1E3E7C4E",
+          NextDialogue = 12081228,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081228] = {
+          Content = "都是些理想主义的狗屁言论。你是不是太久没到外面的世界看过了？",
+          ContentTC = "都是些理想主義的狗屁言論。你是不是太久沒到外面的世界看過了？",
+          DialogueId = 12081228,
+          GUID = "1E3E7C78",
+          NextDialogue = 12081229,
+          SpeakNpcId = 270001
+        },
+        [12081229] = {
+          Content = "一张最次的火车票两百多银币，哪个穷人买得起。科技发展得再好，那也是贵族老爷的事。",
+          ContentTC = "一張最次的火車票兩百多銀幣，哪個窮人買得起。科技發展得再好，那也是貴族老爺的事。",
+          DialogueId = 12081229,
+          GUID = "1E3E7CA2",
+          NextDialogue = 12081230,
+          SpeakNpcId = 270001
+        },
+        [12081230] = {
+          Content = "……那是因为火车的制造成本还太过高昂，无法惠及到每一个人。",
+          ContentTC = "……那是因為火車的製造成本還太過高昂，無法惠及到每一個人。",
+          DialogueId = 12081230,
+          GUID = "1E3E7CCC",
+          NextDialogue = 12081231,
+          SpeakNpcName = "UI_Npc_Name_Wenhao"
+        },
+        [12081231] = {
+          Content = "不不不，外面的世界，总是事与愿违的——相信我，我见得多了。至于我们底层人，只会越来越烂，越来越活不起。",
+          ContentTC = "不不不，外面的世界，總是事與願違的——相信我，我見得多了。至於我們底層人，只會越來越爛，越來越活不起。",
+          DialogueId = 12081231,
+          GUID = "1E3E7CF6",
+          NextDialogue = 12081232,
+          SpeakNpcId = 270001
+        },
+        [12081232] = {
+          Content = "到时候，要是看到想象中的景象完全落空，你可不要哭鼻子才是。",
+          ContentTC = "到時候，要是看到想像中的景象完全落空，你可不要哭鼻子才是。",
+          DialogueId = 12081232,
+          GUID = "1E3E7D20",
+          SpeakNpcId = 270001
+        },
+        [12081300] = {
+          Content = "跟我来。车站内暂时不太安全，我们从锻铁厂抄一条捷径过去。",
+          ContentTC = "跟我來。車站內暫時不太安全，我們從鍛鐵廠抄一條捷徑過去。",
+          DialogueId = 12081300,
+          Duration = 7,
+          GUID = "1E3E8848",
+          GuideFacialId = "KajiaNew_Shock",
+          HeadIconType = "Special",
+          NextDialogue = 12081301,
+          SpeakNpcId = 270001
+        },
+        [12081301] = {
+          Content = "“牲王”，从昨天开始，你的脑子就像被驴踢过一样不太正常，现在还笑嘻嘻的，到底是在搞什么鬼勾当。",
+          ContentTC = "「牲王」，從昨天開始，你的腦子就像被驢踢過一樣不太正常，現在還笑嘻嘻的，到底是在搞什麼鬼勾當。",
+          DialogueId = 12081301,
+          Duration = 9,
+          GUID = "1E3E8872",
+          GuideFacialId = "Haluoji_Afraid",
+          HeadIconType = "Special",
+          NextDialogue = 12081302,
+          SpeakNpcId = 270002
+        },
+        [12081302] = {
+          Content = "你要带我去哪，至少这点得说清楚吧？",
+          ContentTC = "你要帶我去哪，至少這點得說清楚吧？",
+          DialogueId = 12081302,
+          Duration = 5,
+          GUID = "1E3E889C",
+          GuideFacialId = "Haluoji_Afraid",
+          HeadIconType = "Special",
+          NextDialogue = 12081303,
+          SpeakNpcId = 270002
+        },
+        [12081303] = {
+          Content = "闭上你的臭嘴，还有别叫我那个名字。我的忍耐是有限度的。",
+          ContentTC = "閉上你的臭嘴，還有別叫我那個名字。我的忍耐是有限度的。",
+          DialogueId = 12081303,
+          Duration = 5,
+          GUID = "1E3E88C6",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081304,
+          SpeakNpcId = 270001
+        },
+        [12081304] = {
+          Content = "你——",
+          ContentTC = "你——",
+          DialogueId = 12081304,
+          Duration = 2,
+          GUID = "1E3E88F0",
+          GuideFacialId = "Haluoji_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081305,
+          SpeakNpcId = 270002
+        },
+        [12081305] = {
+          Content = "好啦好啦，要是你能做到安分一会儿，我就奖励你看一场好戏。怎么样，期待吗～",
+          ContentTC = "好啦好啦，要是你能做到安分一會兒，我就獎勵你看一場好戲。怎麼樣，期待嗎～",
+          DialogueId = 12081305,
+          Duration = 7,
+          GUID = "1E3E891A",
+          GuideFacialId = "KajiaNew_Smile",
+          HeadIconType = "Special",
+          NextDialogue = 12081306,
+          SpeakNpcId = 270001
+        },
+        [12081306] = {
+          Content = "别磨磨蹭蹭啦，快跟我来！",
+          ContentTC = "別磨磨蹭蹭啦，快跟我來！",
+          DialogueId = 12081306,
+          Duration = 4,
+          GUID = "1E3E8944",
+          GuideFacialId = "KajiaNew_Smile",
+          HeadIconType = "Special",
+          SpeakNpcId = 270001
+        },
+        [12081400] = {
+          Content = "兜了这么一大圈，害得我一身的好衣服都蹭上了煤灰。卡嘉，现在该说了吧，你到底想带我看什么？",
+          ContentTC = "兜了這麼一大圈，害得我一身的好衣服都蹭上了煤灰。卡嘉，現在該說了吧，你到底想帶我看什麼？",
+          DialogueId = 12081400,
+          Duration = 8,
+          GUID = "1E3E98B0",
+          GuideFacialId = "Haluoji_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081401,
+          SpeakNpcId = 270002
+        },
+        [12081401] = {
+          Content = "嘘——来得正好，主演刚好就位了，听。",
+          ContentTC = "噓——來得正好，主演剛好就位了，聽。",
+          DialogueId = 12081401,
+          Duration = 4,
+          GUID = "1E3E98DA",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          SpeakNpcId = 270001
+        },
+        [12081500] = {
+          Content = "怎么又是你？我不是说过，在有新的进展之前不要来找我吗？",
+          ContentTC = "怎麼又是你？我不是說過，在有新的進展之前不要來找我嗎？",
+          DialogueId = 12081500,
+          GUID = "1E3EA918",
+          NextDialogue = 12081501,
+          SpeakNpcId = 270005
+        },
+        [12081501] = {
+          Content = "你知道我的时间有多宝贵吗？每一秒换算成银币，都够你一个月的工钱了，现在我本来应该在审批南区的军需单！你当我是你车间的工头，随叫随到？",
+          ContentTC = "你知道我的時間有多寶貴嗎？每一秒換算成銀幣，都夠你一個月的工錢了，現在我本來應該在審批南區的軍需單！你當我是你車間的工頭，隨叫隨到？",
+          DialogueId = 12081501,
+          GUID = "1E3EA942",
+          NextDialogue = 12081502,
+          SpeakNpcId = 270005
+        },
+        [12081502] = {
+          Content = "大人！您上次提出来的那个问题，我解决了！",
+          ContentTC = "大人！您上次提出來的那個問題，我解決了！",
+          DialogueId = 12081502,
+          GUID = "1E3EA96C",
+          NextDialogue = 12081503,
+          SpeakNpcId = 270003
+        },
+        [12081503] = {
+          Content = "更别提一早上耗在这里……你说什么？",
+          ContentTC = "更別提一早上耗在這裡……你說什麼？",
+          DialogueId = 12081503,
+          GUID = "1E3EA996",
+          NextDialogue = 12081504,
+          SpeakNpcId = 270005
+        },
+        [12081504] = {
+          Content = "您上次说过，我要是能把制造成本压低到通用规格的八成内，才有资格再来找您。",
+          ContentTC = "您上次說過，我要是能把製造成本壓低到通用規格的八成內，才有資格再來找您。",
+          DialogueId = 12081504,
+          GUID = "1E3EA9C0",
+          NextDialogue = 12081505,
+          SpeakNpcId = 270003
+        },
+        [12081505] = {
+          Content = "嗯哼，继续。",
+          ContentTC = "嗯哼，繼續。",
+          DialogueId = 12081505,
+          GUID = "1E3EA9EA",
+          NextDialogue = 12081506,
+          SpeakNpcId = 270005
+        },
+        [12081506] = {
+          Content = "我回去自己琢磨了下，把整个传动结构重新设计了一遍，之前的方案卡住是因为压力分配不均衡，我改成了三路分流，再加上环装循环冷却结构……",
+          ContentTC = "我回去自己琢磨了下，把整個傳動結構重新設計了一遍，之前的方案卡住是因為壓力分配不均衡，我改成了三路分流，再加上環裝循環冷卻結構……",
+          DialogueId = 12081506,
+          GUID = "1E3EAA14",
+          NextDialogue = 12081507,
+          SpeakNpcId = 270003
+        },
+        [12081507] = {
+          Content = "实验数据都写在这份研究资料上了，不好意思，这是我连夜整理出来的，家里的煤灯没油了，字迹可能有点草率。",
+          ContentTC = "實驗數據都寫在這份研究資料上了，不好意思，這是我連夜整理出來的，家裡的煤燈沒油了，字跡可能有點草率。",
+          DialogueId = 12081507,
+          GUID = "1E3EAA3E",
+          NextDialogue = 12081508,
+          SpeakNpcId = 270003
+        },
+        [12081508] = {
+          Content = "这样一来，外装甲就算换成普通的铜材料，强度也可以合规，这样就能节约很多成本，算是堪堪能达到您的要求吧……",
+          ContentTC = "這樣一來，外裝甲就算換成普通的銅材料，強度也可以合規，這樣就能節約很多成本，算是堪堪能達到您的要求吧……",
+          DialogueId = 12081508,
+          GUID = "1E3EAA68",
+          NextDialogue = 12081509,
+          SpeakNpcId = 270003
+        },
+        [12081509] = {
+          Content = "停停停——没人对你那些婆婆妈妈的技术细节感兴趣，这里台面上谈的可都是生意。",
+          ContentTC = "停停停——沒人對你那些婆婆媽媽的技術細節感興趣，這裡台面上談的可都是生意。",
+          DialogueId = 12081509,
+          GUID = "1E3EAA92",
+          NextDialogue = 12081510,
+          SpeakNpcId = 270005
+        },
+        [12081510] = {
+          Content = "我再确认一遍，你把原材料从一银币一千克的炼镀精钢，换成了七十三银币一吨的铜，但造出来的外骨骼采矿装置依然能扛重量，能跑，是吗？",
+          ContentTC = "我再確認一遍，你把原材料從一銀幣一千克的煉鍍精鋼，換成了七十三銀幣一噸的銅，但造出來的外骨骼採礦裝置依然能扛重量，能跑，是嗎？",
+          DialogueId = 12081510,
+          GUID = "1E3EAABC",
+          NextDialogue = 12081511,
+          SpeakNpcId = 270005
+        },
+        [12081511] = {
+          Content = "是的，是这个意思……",
+          ContentTC = "是的，是這個意思……",
+          DialogueId = 12081511,
+          GUID = "1E3EAAE6",
+          NextDialogue = 12081512,
+          SpeakNpcId = 270003
+        },
+        [12081512] = {
+          Content = "你叫卡——卡什么来着，卡维师傅，您可真是个被埋没的机械天才！还好我慧眼识珠，看出了你的天赋。从第一眼见到你开始，我就知道你是个能成大事的人！",
+          ContentTC = "你叫卡——卡什麼來著，卡維師傅，您可真是個被埋沒的機械天才！還好我慧眼識珠，看出了你的天賦。從第一眼見到你開始，我就知道你是個能成大事的人！",
+          DialogueId = 12081512,
+          GUID = "1E3EAB10",
+          NextDialogue = 12081513,
+          SpeakNpcId = 270005
+        },
+        [12081513] = {
+          Content = "你知道这划时代的发明意味着什么吗？每台外骨骼采矿装置要用到两吨炼镀精钢，这成本一直叫我们大为头疼。你改进了它的原材料，这就给我们每台省下了……",
+          ContentTC = "你知道這劃時代的發明意味著什麼嗎？每台外骨骼採礦裝置要用到兩噸煉鍍精鋼，這成本一直叫我們大為頭疼。你改進了它的原材料，這就給我們每台省下了……",
+          DialogueId = 12081513,
+          GUID = "1E3EAB3A",
+          NextDialogue = 12081514,
+          SpeakNpcId = 270005
+        },
+        [12081514] = {
+          Content = "对，足足一千八百多个银币！卖出两台，就能挣三千六百个银币。要是能卖出几千台，光靠专利费，您和我可就都是数钱数到手软的百万富翁了！",
+          ContentTC = "對，足足一千八百多個銀幣！賣出兩台，就能掙三千六百個銀幣。要是能賣出幾千台，光靠專利費，您和我可就都是數錢數到手軟的百萬富翁了！",
+          DialogueId = 12081514,
+          GUID = "1E3EAB64",
+          NextDialogue = 12081515,
+          SpeakNpcId = 270005
+        },
+        [12081515] = {
+          Content = "不妨畅想一下，要是海伯利亚从南到北所有矿洞的采集装置都换成我们提供的机器，我们就能发大财了！",
+          ContentTC = "不妨暢想一下，要是海伯利亞從南到北所有礦洞的採集裝置都換成我們提供的機器，我們就能發大財了！",
+          DialogueId = 12081515,
+          GUID = "1E3EAB8E",
+          NextDialogue = 12081516,
+          SpeakNpcId = 270005
+        },
+        [12081516] = {
+          Content = "不，大人，您还漏算了减震装置的成本……那玩意儿工艺有点复杂， 可能省不出几个银币。",
+          ContentTC = "不，大人，您還漏算了減震裝置的成本……那玩意兒工藝有點複雜， 可能省不出幾個銀幣。",
+          DialogueId = 12081516,
+          GUID = "1E3EABB8",
+          NextDialogue = 12081517,
+          SpeakNpcId = 270003
+        },
+        [12081517] = {
+          Content = "您忘了吗，当初就是您觉得减震装置过于昂贵，才让我自己回去琢磨下怎么在其他地方节省成本，让我有了方案再来找您。",
+          ContentTC = "您忘了嗎，當初就是您覺得減震裝置過於昂貴，才讓我自己回去琢磨下怎麼在其他地方節省成本，讓我有了方案再來找您。",
+          DialogueId = 12081517,
+          GUID = "1E3EABE2",
+          NextDialogue = 12081518,
+          SpeakNpcId = 270003
+        },
+        [12081518] = {
+          Content = "那你说的这个减震装置，它的作用是……？",
+          ContentTC = "那你說的這個減震裝置，它的作用是……？",
+          DialogueId = 12081518,
+          GUID = "1E3EAC0C",
+          NextDialogue = 12081519,
+          SpeakNpcId = 270005
+        },
+        [12081519] = {
+          Content = "呃，要是没有它，工人操作机器的风险会大大增加……如果出了意外，可能会重伤甚至残疾……",
+          ContentTC = "呃，要是沒有它，工人操作機器的風險會大大增加……如果出了意外，可能會重傷甚至殘疾……",
+          DialogueId = 12081519,
+          GUID = "1E3EAC36",
+          NextDialogue = 12081520,
+          SpeakNpcId = 270003
+        },
+        [12081520] = {
+          Content = "那有什么大不了的，随便赔几百银币不就解决了？还不到一千八百银币的零头，他们还得谢谢你呢！",
+          ContentTC = "那有什麼大不了的，隨便賠幾百銀幣不就解決了？還不到一千八百銀幣的零頭，他們還得謝謝你呢！",
+          DialogueId = 12081520,
+          GUID = "1E3EAC60",
+          NextDialogue = 12081521,
+          SpeakNpcId = 270005
+        },
+        [12081521] = {
+          Content = "再说了，那些下矿的大多是卡戎贱民，他们活着本身就是一种罪孽了。咳咳……当然，这里说的是那些毫无价值的工人，您和他们不一样，卡维师傅。",
+          ContentTC = "再說了，那些下礦的大多是卡戎賤民，他們活著本身就是一種罪孽了。咳咳……當然，這裡說的是那些毫無價值的工人，您和他們不一樣，卡維師傅。",
+          DialogueId = 12081521,
+          GUID = "1E3EAC8A",
+          NextDialogue = 12081522,
+          SpeakNpcId = 270005
+        },
+        [12081522] = {
+          Content = "但、但是，呃，这和我们说好的不一样……您之前承诺的是，我要是能解决成本问题，您就帮我推广这个减震技术……",
+          ContentTC = "但、但是，呃，這和我們說好的不一樣……您之前承諾的是，我要是能解決成本問題，您就幫我推廣這個減震技術……",
+          DialogueId = 12081522,
+          GUID = "1E3EACB4",
+          NextDialogue = 12081523,
+          SpeakNpcId = 270003
+        },
+        [12081523] = {
+          Content = "要是您不兑现这个承诺，我宁愿收回这个改良方案，也不愿意放它出去害人。",
+          ContentTC = "要是您不兌現這個承諾，我寧願收回這個改良方案，也不願意放它出去害人。",
+          DialogueId = 12081523,
+          GUID = "1E3EACDE",
+          NextDialogue = 12081524,
+          SpeakNpcId = 270003
+        },
+        [12081524] = {
+          Content = "卡维啊卡维，你清醒一下。唾手可得的荣华富贵，和那点没必要的坚持，究竟哪个更重要？",
+          ContentTC = "卡維啊卡維，你清醒一下。唾手可得的榮華富貴，和那點沒必要的堅持，究竟哪個更重要？",
+          DialogueId = 12081524,
+          GUID = "1E3EAD08",
+          NextDialogue = 12081525,
+          SpeakNpcId = 270005
+        },
+        [12081525] = {
+          Content = "大人，我说过了，我不干了。另外……我不叫卡维，我的名字是卡诺。",
+          ContentTC = "大人，我說過了，我不幹了。另外……我不叫卡維，我的名字是卡諾。",
+          DialogueId = 12081525,
+          GUID = "1E3EAD32",
+          NextDialogue = 12081526,
+          SpeakNpcId = 270003
+        },
+        [12081526] = {
+          Content = "卡维……卡诺……有什么区别吗，都是卡戎贱种才会有的名字！",
+          ContentTC = "卡維……卡諾……有什麼區別嗎，都是卡戎賤種才會有的名字！",
+          DialogueId = 12081526,
+          GUID = "1E3EAD5C",
+          NextDialogue = 12081527,
+          SpeakNpcId = 270005
+        },
+        [12081527] = {
+          Content = "你们这种人我见多了，就好像同一个模子印出来的。清高，眼高于顶，不想和这个肮脏的世道同流合污。你现在一定觉得我就是个见钱眼开的傻*，对不对？！",
+          ContentTC = "你們這種人我見多了，就好像同一個模子印出來的。清高，眼高於頂，不想和這個骯髒的世道同流合污。你現在一定覺得我就是個見錢眼開的傻*，對不對？！",
+          DialogueId = 12081527,
+          GUID = "1E3EAD86",
+          NextDialogue = 12081528,
+          SpeakNpcId = 270005
+        },
+        [12081528] = {
+          Content = "……大人，恕我直言，您难道不是吗？",
+          ContentTC = "……大人，恕我直言，您難道不是嗎？",
+          DialogueId = 12081528,
+          GUID = "1E3EADB0",
+          NextDialogue = 12081529,
+          SpeakNpcId = 270003
+        },
+        [12081529] = {
+          Content = "对，我是见钱眼开，但这可不仅仅是我个人的意志，这是资本的意志！资本就是见钱眼开的！",
+          ContentTC = "對，我是見錢眼開，但這可不僅僅是我個人的意志，這是資本的意志！資本就是見錢眼開的！",
+          DialogueId = 12081529,
+          GUID = "1E3EADDA",
+          NextDialogue = 12081530,
+          SpeakNpcId = 270005
+        },
+        [12081530] = {
+          Content = "我们这个技术公开后，暴利能持续多久？别的贵族和工厂主很快就会像嗅到肉味的野狗一样跟上来，想方设法地抄走我们的技术，也把他们的炼镀精钢换成铜。",
+          ContentTC = "我們這個技術公開後，暴利能持續多久？別的貴族和工廠主很快就會像嗅到肉味的野狗一樣跟上來，想方設法地抄走我們的技術，也把他們的煉鍍精鋼換成銅。",
+          DialogueId = 12081530,
+          GUID = "1E3EAE04",
+          NextDialogue = 12081531,
+          SpeakNpcId = 270005
+        },
+        [12081531] = {
+          Content = "到时候，别人偷工减料，凭借价格优势获得了大笔订单。只有我们还在坚守这可笑的减震装置，抱着空空如也的饭碗饿死在工厂角落——有什么用？",
+          ContentTC = "到時候，別人偷工減料，憑藉價格優勢獲得了大筆訂單。只有我們還在堅守這可笑的減震裝置，抱著空空如也的飯碗餓死在工廠角落——有什麼用？",
+          DialogueId = 12081531,
+          GUID = "1E3EAE2E",
+          NextDialogue = 12081532,
+          SpeakNpcId = 270005
+        },
+        [12081532] = {
+          Content = "世界照样在运行，你在乎的那些卡戎贱民照样会因为别人的装置落个半身不遂，什么都不会改变。",
+          ContentTC = "世界照樣在運行，你在乎的那些卡戎賤民照樣會因為別人的裝置落個半身不遂，什麼都不會改變。",
+          DialogueId = 12081532,
+          GUID = "1E3EAE58",
+          NextDialogue = 12081533,
+          SpeakNpcId = 270005
+        },
+        [12081533] = {
+          Content = "只有逐利才是这世上永恒的真理，其余一切都会被它裹挟进去，明白吗？",
+          ContentTC = "只有逐利才是這世上永恆的真理，其餘一切都會被它裹挾進去，明白嗎？",
+          DialogueId = 12081533,
+          GUID = "1E3EAE82",
+          NextDialogue = 12081534,
+          SpeakNpcId = 270005
+        },
+        [12081534] = {
+          Content = "……大人，您说的或许有道理。那么我选择收回这份方案，我回去把它撕掉，撕成纸片，扔进马桶里，再也不让它流进市面上。",
+          ContentTC = "……大人，您說的或許有道理。那麼我選擇收回這份方案，我回去把它撕掉，撕成紙片，扔進馬桶裡，再也不讓它流進市面上。",
+          DialogueId = 12081534,
+          GUID = "1E3EAEAC",
+          NextDialogue = 12081535,
+          SpeakNpcId = 270003
+        },
+        [12081535] = {
+          Content = "你该不会是来诳我的吧？这明明是我改进出来的方案，和你有什么关系？",
+          ContentTC = "你該不會是來誑我的吧？這明明是我改進出來的方案，和你有什麼關係？",
+          DialogueId = 12081535,
+          GUID = "1E3EAED6",
+          NextDialogue = 12081536,
+          SpeakNpcId = 270005
+        },
+        [12081536] = {
+          Content = "啊？你在说什么？",
+          ContentTC = "啊？你在說什麼？",
+          DialogueId = 12081536,
+          GUID = "1E3EAF00",
+          NextDialogue = 12081537,
+          SpeakNpcId = 270003
+        },
+        [12081537] = {
+          Content = "来人，把这个不识抬举的穷鬼给我赶出去！",
+          ContentTC = "來人，把這個不識抬舉的窮鬼給我趕出去！",
+          DialogueId = 12081537,
+          GUID = "1E3EAF2A",
+          NextDialogue = 12081538,
+          SpeakNpcId = 270005
+        },
+        [12081538] = {
+          Content = "——是！",
+          ContentTC = "——是！",
+          DialogueId = 12081538,
+          GUID = "1E3EAF54",
+          NextDialogue = 12081539,
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081539] = {
+          Content = "还有，给我买一张今天开去迪斯玛尼亚的头等车厢票，越快越好。",
+          ContentTC = "還有，給我買一張今天開去迪斯馬尼亞的頭等車廂票，越快越好。",
+          DialogueId = 12081539,
+          GUID = "1E3EAF7E",
+          NextDialogue = 12081540,
+          SpeakNpcId = 270005
+        },
+        [12081540] = {
+          Content = "我现在就要赶去皇都，抢在巴塞男爵之前拿出新方案，谈下这笔炼金院的大生意，挫一挫他的气焰。",
+          ContentTC = "我現在就要趕去皇都，搶在巴塞男爵之前拿出新方案，談下這筆煉金院的大生意，挫一挫他的氣焰。",
+          DialogueId = 12081540,
+          GUID = "1E3EAFA8",
+          NextDialogue = 12081541,
+          SpeakNpcId = 270005
+        },
+        [12081541] = {
+          Content = "至于这家伙……你们看着办吧，别让他生事。",
+          ContentTC = "至於這傢伙……你們看著辦吧，別讓他生事。",
+          DialogueId = 12081541,
+          GUID = "1E3EAFD2",
+          SpeakNpcId = 270005
+        },
+        [12081600] = {
+          Content = "啧，又是一个没眼力的家伙。",
+          ContentTC = "嘖，又是一個沒眼力的傢伙。",
+          DialogueId = 12081600,
+          Duration = 4,
+          GUID = "1E3EB980",
+          GuideFacialId = "Juntuan_Idle",
+          HeadIconType = "Special",
+          NextDialogue = 12081601,
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081601] = {
+          Content = "你们……要干什么？！",
+          ContentTC = "你們……要幹什麼？！",
+          DialogueId = 12081601,
+          Duration = 4,
+          GUID = "1E3EB9AA",
+          NextDialogue = 12081602,
+          SpeakNpcId = 270003
+        },
+        [12081602] = {
+          Content = "要怪就怪你那条不会说话的舌头吧。",
+          ContentTC = "要怪就怪你那條不會說話的舌頭吧。",
+          DialogueId = 12081602,
+          Duration = 3,
+          GUID = "1E3EB9D4",
+          GuideFacialId = "Juntuan_Idle",
+          HeadIconType = "Special",
+          NextDialogue = 12081603,
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081603] = {
+          Content = "——什么人？！",
+          ContentTC = "——什麼人？！",
+          DialogueId = 12081603,
+          Duration = 3,
+          GUID = "1E3EB9FE",
+          GuideFacialId = "Juntuan_Idle",
+          HeadIconType = "Special",
+          SpeakNpcName = "UI_Npc_Name_Soldier_2"
+        },
+        [12081700] = {
+          Content = "……是你们救了我。",
+          ContentTC = "……是你們救了我。",
+          DialogueId = 12081700,
+          GUID = "1E3EC9E8",
+          NextDialogue = 12081701,
+          SpeakNpcId = 270003
+        },
+        [12081701] = {
+          Content = "你们……早就料到了是不是？她就是故意把那个方法交给我的……对吧？",
+          ContentTC = "你們……早就料到了是不是？她就是故意把那個方法交給我的……對吧？",
+          DialogueId = 12081701,
+          GUID = "1E3ECA12",
+          NextDialogue = 12081702,
+          SpeakNpcId = 270003
+        },
+        [12081702] = {
+          Content = "你怎么还在问这种蠢问题。故不故意的，这重要吗？事到如今，你难道还没有看清他们的嘴脸吗？",
+          ContentTC = "你怎麼還在問這種蠢問題。故不故意的，這重要嗎？事到如今，你難道還沒有看清他們的嘴臉嗎？",
+          DialogueId = 12081702,
+          GUID = "1E3ECA3C",
+          NextDialogue = 12081703,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12081703] = {
+          Content = "看清了……是啊，看清了……原来我之前那么久的坚持，都像小丑一样……",
+          ContentTC = "看清了……是啊，看清了……原來我之前那麼久的堅持，都像小丑一樣……",
+          DialogueId = 12081703,
+          GUID = "1E3ECA66",
+          NextDialogue = 12081704,
+          SpeakNpcId = 270003
+        },
+        [12081704] = {
+          Content = "那位大人……他这是打算把我灭口吗……要是发现我还活着，他会不会继续动手——或者，他们会不会拿史蒂芬要挟我？",
+          ContentTC = "那位大人……他這是打算把我滅口嗎……要是發現我還活著，他會不會繼續動手——或者，他們會不會拿史蒂芬要挾我？",
+          DialogueId = 12081704,
+          GUID = "1E3ECA90",
+          NextDialogue = 12081705,
+          SpeakNpcId = 270003
+        },
+        [12081705] = {
+          Content = "史蒂芬跟我吃了那么多苦，如果连累了这孩子，我……",
+          ContentTC = "史蒂芬跟我吃了那麼多苦，如果連累了這孩子，我……",
+          DialogueId = 12081705,
+          GUID = "1E3ECABA",
+          NextDialogue = 12081706,
+          SpeakNpcId = 270003
+        },
+        [12081706] = {
+          Content = "卡诺啊卡诺，你可真走运，帝国的人想让你重重摔个粉身碎骨，我们神弃者同盟还在悬崖底下不离不弃地接着你——之前的提议依然有效。",
+          ContentTC = "卡諾啊卡諾，你可真走運，帝國的人想讓你重重摔個粉身碎骨，我們神棄者同盟還在懸崖底下不離不棄地接著你——之前的提議依然有效。",
+          DialogueId = 12081706,
+          GUID = "1E3ECAE4",
+          NextDialogue = 12081707,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12081707] = {
+          Content = "现在醒悟还不晚，怎么样，是不是该回心转意投向同盟的怀抱了？",
+          ContentTC = "現在醒悟還不晚，怎麼樣，是不是該回心轉意投向同盟的懷抱了？",
+          DialogueId = 12081707,
+          GUID = "1E3ECB0E",
+          NextDialogue = 12081708,
+          PortraitFacialType = "Angry",
+          SpeakNpcId = 270002
+        },
+        [12081708] = {
+          Content = "……我答应你，我只有一个要求。",
+          ContentTC = "……我答應你，我只有一個要求。",
+          DialogueId = 12081708,
+          GUID = "1E3ECB38",
+          NextDialogue = 12081709,
+          SpeakNpcId = 270003
+        },
+        [12081709] = {
+          Content = "卡诺师傅，你好像没有认清自己的处境，提要求不是有求于人的态度吧。",
+          ContentTC = "卡諾師傅，你好像沒有認清自己的處境，提要求不是有求於人的態度吧。",
+          DialogueId = 12081709,
+          GUID = "1E3ECB62",
+          NextDialogue = 12081710,
+          PortraitFacialType = "Shock",
+          SpeakNpcId = 270002
+        },
+        [12081710] = {
+          Content = "哈洛吉，让他说吧。",
+          ContentTC = "哈洛吉，讓他說吧。",
+          DialogueId = 12081710,
+          GUID = "1E3ECB8C",
+          NextDialogue = 12081711,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12081711] = {
+          Content = "……谢谢你。",
+          ContentTC = "……謝謝你。",
+          DialogueId = 12081711,
+          GUID = "1E3ECBB6",
+          NextDialogue = 12081712,
+          SpeakNpcId = 270003
+        },
+        [12081712] = {
+          Content = "我想让你们准备两张去迪斯玛尼亚的车票……对了，要“极光号”的。史蒂芬他一直想坐一次极光号火车。",
+          ContentTC = "我想讓你們準備兩張去迪斯馬尼亞的車票……對了，要「極光號」的。史蒂芬他一直想坐一次極光號火車。",
+          DialogueId = 12081712,
+          GUID = "1E3ECBE0",
+          NextDialogue = 12081713,
+          SpeakNpcId = 270003
+        },
+        [12081713] = {
+          Content = "这孩子从小就没过过什么好日子，早早就懂事了，从来没和我提过什么要过分的要求。哪怕一次也好，让他能完成他的心愿吧……",
+          ContentTC = "這孩子從小就沒過過什麼好日子，早早就懂事了，從來沒和我提過什麼要過分的要求。哪怕一次也好，讓他能完成他的心願吧……",
+          DialogueId = 12081713,
+          GUID = "1E3ECC0A",
+          NextDialogue = 12081714,
+          SpeakNpcId = 270003
+        },
+        [12081714] = {
+          Content = "没问题。事成之后，这也是你的酬劳之一。",
+          ContentTC = "沒問題。事成之後，這也是你的酬勞之一。",
+          DialogueId = 12081714,
+          GUID = "1E3ECC34",
+          NextDialogue = 12081715,
+          PortraitFacialType = "Smile",
+          SpeakNpcId = 270001
+        },
+        [12081715] = {
+          Content = "你们的计划具体是什么？要在百花车站里制造一场爆炸案，是吗？",
+          ContentTC = "你們的計劃具體是什麼？要在百花車站裡製造一場爆炸案，是嗎？",
+          DialogueId = 12081715,
+          GUID = "1E3ECC5E",
+          NextDialogue = 12081716,
+          SpeakNpcId = 270003
+        },
+        [12081716] = {
+          Content = "没错，卡诺师傅。你只要想方设法将一枚炸弹运进百花车站，让它在固定时间爆炸，剩下的事情，我们来操作。",
+          ContentTC = "沒錯，卡諾師傅。你只要想方設法將一枚炸彈運進百花車站，讓它在固定時間爆炸，剩下的事情，我們來操作。",
+          DialogueId = 12081716,
+          GUID = "1E3ECC88",
+          NextDialogue = 12081717,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270002
+        },
+        [12081717] = {
+          Content = "你的想法行不通。艾森巴恩是个很有手段的男人，这几年在他的管控下，百花车站的安检非常严格。几乎所有爆炸相关的物品都会被立马筛查出来。",
+          ContentTC = "你的想法行不通。艾森巴恩是個很有手段的男人，這幾年在他的管控下，百花車站的安檢非常嚴格。幾乎所有爆炸相關的物品都會被立馬篩查出來。",
+          DialogueId = 12081717,
+          GUID = "1E3ECCB2",
+          NextDialogue = 12081718,
+          SpeakNpcId = 270003
+        },
+        [12081718] = {
+          Content = "……但是我有办法……",
+          ContentTC = "……但是我有辦法……",
+          DialogueId = 12081718,
+          GUID = "1E3ECCDC",
+          NextDialogue = 12081719,
+          SpeakNpcId = 270003
+        },
+        [12081719] = {
+          Content = "如果把炸弹的制作过程拆解成几个步骤，分别将材料运进去，或许能瞒过他的眼睛……",
+          ContentTC = "如果把炸彈的製作過程拆解成幾個步驟，分別將材料運進去，或許能瞞過他的眼睛……",
+          DialogueId = 12081719,
+          GUID = "1E3ECD06",
+          NextDialogue = 12081720,
+          SpeakNpcId = 270003
+        },
+        [12081720] = {
+          Content = "哟～看来我们还真是找对行家了！",
+          ContentTC = "喲～看來我們還真是找對行家了！",
+          DialogueId = 12081720,
+          GUID = "1E3ECD30",
+          NextDialogue = 12081721,
+          PortraitFacialType = "Happy",
+          SpeakNpcId = 270002
+        },
+        [12081721] = {
+          Content = "……好了，让我先静一静吧……",
+          ContentTC = "……好了，讓我先靜一靜吧……",
+          DialogueId = 12081721,
+          GUID = "1E3ECD5A",
+          NextDialogue = 12081722,
+          SpeakNpcId = 270003
+        },
+        [12081722] = {
+          Content = "如今我们都是一条船上的蚂蚱了，你们想必也没什么不放心的……",
+          ContentTC = "如今我們都是一條船上的螞蚱了，你們想必也沒什麼不放心的……",
+          DialogueId = 12081722,
+          GUID = "1E3ECD84",
+          NextDialogue = 12081723,
+          SpeakNpcId = 270003
+        },
+        [12081723] = {
+          Content = "卡诺不再说话了。他缓缓站了起来，像是一个被掏空的木偶，摇摇晃晃地走出了二人的视线。",
+          ContentTC = "卡諾不再說話了。他緩緩站了起來，像是一個被掏空的木偶，搖搖晃晃地走出了二人的視線。",
+          DialogueId = 12081723,
+          GUID = "1E3ECDAE",
+          IsBlack = 1,
+          RelatedWikiId = {
+            [1] = 201039
+          }
+        },
+        [12081800] = {
+          Content = "（口哨声）有点手段啊，老伙计！",
+          ContentTC = "（口哨聲）有點手段啊，老夥計！",
+          DialogueId = 12081800,
+          GUID = "1E3EDA50",
+          NextDialogue = 12081801,
+          SpeakNpcId = 270002
+        },
+        [12081801] = {
+          Content = "你看到了他刚刚脸上的表情吗，那副万念俱灰的模样简直是太精彩了，看多少次都不过瘾！",
+          ContentTC = "你看到了他剛剛臉上的表情嗎，那副萬念俱灰的模樣簡直是太精彩了，看多少次都不過癮！",
+          DialogueId = 12081801,
+          GUID = "1E3EDA7A",
+          NextDialogue = 12081802,
+          SpeakNpcId = 270002
+        },
+        [12081802] = {
+          Content = "现在我不得不承认了，你这套手段确实比我高明。先让人看到希望，再让他高高摔个粉身碎骨，简直能称得上是一门艺术！",
+          ContentTC = "現在我不得不承認了，你這套手段確實比我高明。先讓人看到希望，再讓他高高摔個粉身碎骨，簡直能稱得上是一門藝術！",
+          DialogueId = 12081802,
+          GUID = "1E3EDAA4",
+          NextDialogue = 12081803,
+          SpeakNpcId = 270002
+        },
+        [12081803] = {
+          Content = "他要是迫于威逼和我们合作，可能还含着什么倒打一耙的小心思。如今他也算是认清了帝国的真面目，大家的利益捆绑在一起，他就只能死心塌地协助我们了。",
+          ContentTC = "他要是迫於威逼和我們合作，可能還含著什麼倒打一耙的小心思。如今他也算是認清了帝國的真面目，大家的利益捆綁在一起，他就只能死心塌地協助我們了。",
+          DialogueId = 12081803,
+          GUID = "1E3EDACE",
+          NextDialogue = 12081804,
+          SpeakNpcId = 270002
+        },
+        [12081804] = {
+          Content = "拷打酷刑我算得上是行家，但论到玩弄人心这方面的品味，还远远比不上你……喂，你怎么不说话？",
+          ContentTC = "拷打酷刑我算得上是行家，但論到玩弄人心這方面的品味，還遠遠比不上你……喂，你怎麼不說話？",
+          DialogueId = 12081804,
+          GUID = "1E3EDAF8",
+          NextDialogue = 12081805,
+          SpeakNpcId = 270002
+        },
+        [12081805] = {
+          Content = "你这样显得我一个人自言自语很滑稽！！",
+          ContentTC = "你這樣顯得我一個人自言自語很滑稽！！",
+          DialogueId = 12081805,
+          GUID = "1E3EDB22",
+          NextDialogue = 12081806,
+          SpeakNpcId = 270002
+        },
+        [12081806] = {
+          Content = "啊？嗯，就没什么好说的呀～",
+          ContentTC = "啊？嗯，就沒什麼好說的呀～",
+          DialogueId = 12081806,
+          GUID = "1E3EDB4C",
+          NextDialogue = 12081807,
+          SpeakNpcId = 270001
+        },
+        [12081807] = {
+          Content = "早和你说过了，一切都在预料之中。只是你这家伙不愿意相信，总是在一旁大呼小叫地质疑人家，害得人家很伤心呢。",
+          ContentTC = "早和你說過了，一切都在預料之中。只是你這傢伙不願意相信，總是在一旁大呼小叫地質疑人家，害得人家很傷心呢。",
+          DialogueId = 12081807,
+          GUID = "1E3EDB76",
+          NextDialogue = 12081808,
+          SpeakNpcId = 270001
+        },
+        [12081808] = {
+          Content = "现在一切算是解决啦，可谓是可喜可贺，皆大欢喜～鼓掌鼓掌。",
+          ContentTC = "現在一切算是解決啦，可謂是可喜可賀，皆大歡喜～鼓掌鼓掌。",
+          DialogueId = 12081808,
+          GUID = "1E3EDBA0",
+          NextDialogue = 12081809,
+          SpeakNpcId = 270001
+        },
+        [12081809] = {
+          Content = "……怎么感觉你好像兴致不高的样子？",
+          ContentTC = "……怎麼感覺你好像興致不高的樣子？",
+          DialogueId = 12081809,
+          GUID = "1E3EDBCA",
+          NextDialogue = 12081810,
+          SpeakNpcId = 270002
+        },
+        [12081810] = {
+          Content = "是吗？可能是最近几天老是和你这种动不动喊打喊杀的低智力儿童待在一起，稍微有点反胃了吧。",
+          ContentTC = "是嗎？可能是最近幾天老是和你這種動不動喊打喊殺的低智力兒童待在一起，稍微有點反胃了吧。",
+          DialogueId = 12081810,
+          GUID = "1E3EDBF4",
+          NextDialogue = 12081811,
+          SpeakNpcId = 270001
+        },
+        [12081811] = {
+          Content = "——你。我好心好意关心你，你非要反过来呛我一下，不然不舒服，是吧？",
+          ContentTC = "——你。我好心好意關心你，你非要反過來嗆我一下，不然不舒服，是吧？",
+          DialogueId = 12081811,
+          GUID = "1E3EDC1E",
+          NextDialogue = 12081812,
+          SpeakNpcId = 270002
+        },
+        [12081812] = {
+          Content = "抱歉抱歉，不小心一下子把真心话说出来了。",
+          ContentTC = "抱歉抱歉，不小心一下子把真心話說出來了。",
+          DialogueId = 12081812,
+          GUID = "1E3EDC48",
+          NextDialogue = 12081813,
+          SpeakNpcId = 270001
+        },
+        [12081813] = {
+          Content = "人家虽然不是什么娇生惯养的美少女，但也需要自己的私人时间呢。不然啊，皮肤和心情都会一起凋零。",
+          ContentTC = "人家雖然不是什麼嬌生慣養的美少女，但也需要自己的私人時間呢。不然啊，皮膚和心情都會一起凋零。",
+          DialogueId = 12081813,
+          GUID = "1E3EDC72",
+          NextDialogue = 12081814,
+          SpeakNpcId = 270001
+        },
+        [12081814] = {
+          Content = "那么，恕我失陪一会会儿啦。我有一点小小的个人私事需要处理，待会见～",
+          ContentTC = "那麼，恕我失陪一會會兒啦。我有一點小小的個人私事需要處理，待會見～",
+          DialogueId = 12081814,
+          GUID = "1E3EDC9C",
+          NextDialogue = 12081815,
+          SpeakNpcId = 270001
+        },
+        [12081815] = {
+          Content = "……老太婆，你在吗？快回答我！",
+          ContentTC = "……老太婆，你在嗎？快回答我！",
+          DialogueId = 12081815,
+          GUID = "1E3EDCC6",
+          NextDialogue = 12081816,
+          SpeakNpcId = 270001
+        },
+        [12081816] = {
+          Content = "…………",
+          ContentTC = "…………",
+          DialogueId = 12081816,
+          GUID = "1E3EDCF0",
+          NextDialogue = 12081817,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081817] = {
+          Content = "你疯了吗，怎么把一整瓶药都吃下去了？！你这样会死的，赶紧吐出来！！来，我扶你起来……",
+          ContentTC = "你瘋了嗎，怎麼把一整瓶藥都吃下去了？！你這樣會死的，趕緊吐出來！！來，我扶你起來……",
+          DialogueId = 12081817,
+          GUID = "1E3EDD1A",
+          NextDialogue = 12081818,
+          SpeakNpcId = 270001
+        },
+        [12081818] = {
+          Content = "没、咳咳、没事的，卡嘉，不用了……",
+          ContentTC = "沒、咳咳、沒事的，卡嘉，不用了……",
+          DialogueId = 12081818,
+          GUID = "1E3EDD44",
+          NextDialogue = 12081819,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081819] = {
+          Content = "药效已经发挥作用了，现在做什么都晚了……",
+          ContentTC = "藥效已經發揮作用了，現在做什麼都晚了……",
+          DialogueId = 12081819,
+          GUID = "1E3EDD6E",
+          NextDialogue = 12081820,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081820] = {
+          Content = "别再抢救了，那样反而会让我死得难堪。在我生命的最后时刻，和我说说话吧，卡嘉……",
+          ContentTC = "別再搶救了，那樣反而會讓我死得難堪。在我生命的最後時刻，和我說說話吧，卡嘉……",
+          DialogueId = 12081820,
+          GUID = "1E3EDD98",
+          NextDialogue = 12081821,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081821] = {
+          Content = "你——老太婆，你到底为什么要走上绝路？就因为列奥那个贱人侵占了你的发明吗？我去替你杀了他！！",
+          ContentTC = "你——老太婆，你到底為什麼要走上絕路？就因為列奧那個賤人侵占了你的發明嗎？我去替你殺了他！！",
+          DialogueId = 12081821,
+          GUID = "1E3EDDC2",
+          NextDialogue = 12081822,
+          SpeakNpcId = 270001
+        },
+        [12081822] = {
+          Content = "…………不，不是这样……",
+          ContentTC = "…………不，不是這樣……",
+          DialogueId = 12081822,
+          GUID = "1E3EDDEC",
+          NextDialogue = 12081823,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081823] = {
+          Content = "我一闭眼，就看到那些截肢的工人，看到他们怨恨的眼神，看到他们血淋淋的伤口……都是我造成的孽果……",
+          ContentTC = "我一閉眼，就看到那些截肢的工人，看到他們怨恨的眼神，看到他們血淋淋的傷口……都是我造成的孽果……",
+          DialogueId = 12081823,
+          GUID = "1E3EDE16",
+          NextDialogue = 12081824,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081824] = {
+          Content = "还有他们瘦骨嶙峋的孩子们，以泪洗面的妻子们，我没有勇气再去面对那些眼神……我无颜再活在这个世界上啊，卡嘉……",
+          ContentTC = "還有他們瘦骨嶙峋的孩子們，以淚洗面的妻子們，我沒有勇氣再去面對那些眼神……我無顏再活在這個世界上啊，卡嘉……",
+          DialogueId = 12081824,
+          GUID = "1E3EDE40",
+          NextDialogue = 12081825,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081825] = {
+          Content = "那一切都不是你的本意，是列奥自作主张改了你的外骨骼采矿装置的图纸才造成的。",
+          ContentTC = "那一切都不是你的本意，是列奧自作主張改了你的外骨骼採礦裝置的圖紙才造成的。",
+          DialogueId = 12081825,
+          GUID = "1E3EDE6A",
+          NextDialogue = 12081826,
+          RelatedWikiId = {
+            [1] = 403015
+          },
+          SpeakNpcId = 270001
+        },
+        [12081826] = {
+          Content = "他还活得好好的，甚至靠这个升了官，成天春风得意的，你反而在这儿快不行了。世界上哪有这种道理？",
+          ContentTC = "他還活得好好的，甚至靠這個升了官，成天春風得意的，你反而在這兒快不行了。世界上哪有這種道理？",
+          DialogueId = 12081826,
+          GUID = "1E3EDE94",
+          NextDialogue = 12081827,
+          SpeakNpcId = 270001
+        },
+        [12081827] = {
+          Content = "就算没有这个外骨骼技术，也会有别的什么乱七八糟的技术。矿难、新的生产机器、哪一样带不走卡戎劳工的命，我都见惯了。",
+          ContentTC = "就算沒有這個外骨骼技術，也會有別的什麼亂七八糟的技術。礦難、新的生產機器、哪一樣帶不走卡戎勞工的命，我都見慣了。",
+          DialogueId = 12081827,
+          GUID = "1E3EDEBE",
+          NextDialogue = 12081828,
+          SpeakNpcId = 270001
+        },
+        [12081828] = {
+          Content = "当初不是你告诉我的吗？什么“不要汲汲于眼前的名利”！他抢了你的研究成果，你不在意。就算那个贱人用你的发明去做了坏事，恶果也是他一个人承担，关你什么事？",
+          ContentTC = "當初不是你告訴我的嗎？什麼「不要汲汲於眼前的名利」！他搶了你的研究成果，你不在意。就算那個賤人用你的發明去做了壞事，惡果也是他一個人承擔，關你什麼事？",
+          DialogueId = 12081828,
+          GUID = "1E3EDEE8",
+          NextDialogue = 12081829,
+          SpeakNpcId = 270001
+        },
+        [12081829] = {
+          Content = "不……那是我的发明，这个责任，我逃脱不了……",
+          ContentTC = "不……那是我的發明，這個責任，我逃脫不了……",
+          DialogueId = 12081829,
+          GUID = "1E3EDF12",
+          NextDialogue = 12081830,
+          SpeakNpcName = "UI_Npc_Name_Engineer"
+        },
+        [12081830] = {
+          Content = "克拉拉·布伦特。他们也只会记住是这个名字的主人发明出来的技术，害他们走上了绝路。",
+          ContentTC = "克拉拉·布倫特。他們也只會記住是這個名字的主人發明出來的技術，害他們走上了絕路。",
+          DialogueId = 12081830,
+          GUID = "1E3EDF3C",
+          NextDialogue = 12081831,
+          RelatedWikiId = {
+            [1] = 201038
+          },
+          SpeakNpcId = 270006
+        },
+        [12081831] = {
+          Content = "老太婆，你和我说过的那些狗屁言论，什么技术能创造幸福的未来，你忘光了吗？！这点小事就打倒你了，你撂挑子两眼一闭走了，还有谁去干？",
+          ContentTC = "老太婆，你和我說過的那些狗屁言論，什麼技術能創造幸福的未來，你忘光了嗎？！這點小事就打倒你了，你撂挑子兩眼一閉走了，還有誰去幹？",
+          DialogueId = 12081831,
+          GUID = "1E3EDF66",
+          NextDialogue = 12081832,
+          SpeakNpcId = 270001
+        },
+        [12081832] = {
+          Content = "…………",
+          ContentTC = "…………",
+          DialogueId = 12081832,
+          GUID = "1E3EDF90",
+          NextDialogue = 12081833,
+          SpeakNpcId = 270006
+        },
+        [12081833] = {
+          Content = "卡嘉，我唯一放心不下的就是你……",
+          ContentTC = "卡嘉，我唯一放心不下的就是你……",
+          DialogueId = 12081833,
+          GUID = "1E3EDFBA",
+          NextDialogue = 12081834,
+          SpeakNpcId = 270006
+        },
+        [12081834] = {
+          Content = "别自以为是了！谁稀罕天天听你那些破道理啊，没你我反而过得更滋润了。",
+          ContentTC = "別自以為是了！誰稀罕天天聽你那些破道理啊，沒你我反而過得更滋潤了。",
+          DialogueId = 12081834,
+          GUID = "1E3EDFE4",
+          NextDialogue = 12081835,
+          SpeakNpcId = 270001
+        },
+        [12081835] = {
+          Content = "呵呵……那就好……",
+          ContentTC = "呵呵……那就好……",
+          DialogueId = 12081835,
+          GUID = "1E3EE00E",
+          NextDialogue = 12081836,
+          SpeakNpcId = 270006
+        }
+      }
+    end
+  },
+  {
+    MinKey = 12081836,
+    MaxKey = 20000916,
+    Loader = function()
+      return {
+        [12081836] = {
+          Content = "卡嘉，我曾经和你说过的那些话，忘了它们吧……",
+          ContentTC = "卡嘉，我曾經和你說過的那些話，忘了它們吧……",
+          DialogueId = 12081836,
+          GUID = "1E3EE038",
+          NextDialogue = 12081837,
+          SpeakNpcId = 270006
+        },
+        [12081837] = {
+          Content = "在这个海伯利亚帝国，良心只会拖累自己，也拖累别人……太好了，你不会遇到这种烦恼……",
+          ContentTC = "在這個海伯利亞帝國，良心只會拖累自己，也拖累別人……太好了，你不會遇到這種煩惱……",
+          DialogueId = 12081837,
+          GUID = "1E3EE062",
+          NextDialogue = 12081838,
+          SpeakNpcId = 270006
+        },
+        [12081838] = {
+          Content = "忘了我说过的话……这样你才能好好活下去……",
+          ContentTC = "忘了我說過的話……這樣你才能好好活下去……",
+          DialogueId = 12081838,
+          GUID = "1E3EE08C",
+          SpeakNpcId = 270006
+        },
+        [12081900] = {
+          Content = "（啧，怎么又想起那时候的事了……）",
+          ContentTC = "（嘖，怎麼又想起那時候的事了……）",
+          DialogueId = 12081900,
+          Duration = 5,
+          GUID = "1E3EEAB8",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          NextDialogue = 12081901,
+          SpeakNpcId = 270001
+        },
+        [12081901] = {
+          Content = "（让我看看……还差三十五分钟，时候不早了，赶紧前往郊外吧。）",
+          ContentTC = "（讓我看看……還差三十五分鐘，時候不早了，趕緊前往郊外吧。）",
+          DialogueId = 12081901,
+          Duration = 7,
+          GUID = "1E3EEAE2",
+          GuideFacialId = "KajiaNew_Angry",
+          HeadIconType = "Special",
+          SpeakNpcId = 270001
+        },
+        [12082000] = {
+          Content = "哈，被我猜中了。",
+          ContentTC = "哈，被我猜中了。",
+          DialogueId = 12082000,
+          GUID = "1E3EFB20",
+          NextDialogue = 12082001,
+          SpeakNpcId = 270002
+        },
+        [12082001] = {
+          Content = "……",
+          ContentTC = "……",
+          DialogueId = 12082001,
+          GUID = "1E3EFB4A",
+          NextDialogue = 12082002,
+          SpeakNpcId = 270001
+        },
+        [12082002] = {
+          Content = "十七分钟后，今日从冰湖城前往迪斯玛尼亚的最后一班快车即将发车。驶出百花车站后，列车将在这附近的道岔前稍作停留，接着驶向帝国南境。",
+          ContentTC = "十七分鐘後，今日從冰湖城前往迪斯馬尼亞的最後一班快車即將發車。駛出百花車站後，列車將在這附近的道岔前稍作停留，接著駛向帝國南境。",
+          DialogueId = 12082002,
+          GUID = "1E3EFB74",
+          NextDialogue = 12082003,
+          SpeakNpcId = 270002
+        },
+        [12082003] = {
+          Content = "至于你为什么出现在这里呢……让我猜猜，你该不会是想趁这个机会偷偷溜上车，去会一会我们有过一面之缘的那位官员吧？",
+          ContentTC = "至於你為什麼出現在這裡呢……讓我猜猜，你該不會是想趁這個機會偷偷溜上車，去會一會我們有過一面之緣的那位官員吧？",
+          DialogueId = 12082003,
+          GUID = "1E3EFB9E",
+          NextDialogue = 12082004,
+          SpeakNpcId = 270002
+        },
+        [12082004] = {
+          Content = "哈洛吉，我好像说过，我要处理的是我的私事吧？",
+          ContentTC = "哈洛吉，我好像說過，我要處理的是我的私事吧？",
+          DialogueId = 12082004,
+          GUID = "1E3EFBC8",
+          NextDialogue = 12082005,
+          SpeakNpcId = 270001
+        },
+        [12082005] = {
+          Content = "以防你听不懂，我再解释一遍，“私事”这个词的意思就是与你无关。",
+          ContentTC = "以防你聽不懂，我再解釋一遍，「私事」這個詞的意思就是與你無關。",
+          DialogueId = 12082005,
+          GUID = "1E3EFBF2",
+          NextDialogue = 12082006,
+          SpeakNpcId = 270001
+        },
+        [12082006] = {
+          Content = "呵，私事……",
+          ContentTC = "呵，私事……",
+          DialogueId = 12082006,
+          GUID = "1E3EFC1C",
+          NextDialogue = 12082007,
+          SpeakNpcId = 270002
+        },
+        [12082007] = {
+          Content = "同盟让我们劫一辆火车烧天之树，结果你猜怎么着？百花车站驶出的火车提前出事了！高贵的索拉贵族的尸体被发现在沿途的轨道上！",
+          ContentTC = "同盟讓我們劫一輛火車燒天之樹，結果你猜怎麼著？百花車站駛出的火車提前出事了！高貴的索拉貴族的屍體被發現在沿途的軌道上！",
+          DialogueId = 12082007,
+          GUID = "1E3EFC46",
+          NextDialogue = 12082008,
+          SpeakNpcId = 270002
+        },
+        [12082008] = {
+          Content = "那位阴险的站长……他叫什么来着，对，艾森巴恩，蛇一样的名字，他如临大敌，火车站的安保层层增加，水滴不漏，我们的计划只好告吹！",
+          ContentTC = "那位陰險的站長……他叫什麼來著，對，艾森巴恩，蛇一樣的名字，他如臨大敵，火車站的安保層層增加，水滴不漏，我們的計劃只好告吹！",
+          DialogueId = 12082008,
+          GUID = "1E3EFC70",
+          NextDialogue = 12082009,
+          SpeakNpcId = 270002
+        },
+        [12082009] = {
+          Content = "你想看到事情这样发生吗？嗯？回答我！",
+          ContentTC = "你想看到事情這樣發生嗎？嗯？回答我！",
+          DialogueId = 12082009,
+          GUID = "1E3EFC9A",
+          NextDialogue = 12082010,
+          SpeakNpcId = 270002
+        },
+        [12082010] = {
+          Content = "我会把痕迹做干净的，用不着你操心。",
+          ContentTC = "我會把痕跡做乾淨的，用不著你操心。",
+          DialogueId = 12082010,
+          GUID = "1E3EFCC4",
+          NextDialogue = 12082011,
+          SpeakNpcId = 270001
+        },
+        [12082011] = {
+          Content = "没这么简单，别想着这么轻易就能打发我。",
+          ContentTC = "沒這麼簡單，別想著這麼輕易就能打發我。",
+          DialogueId = 12082011,
+          GUID = "1E3EFCEE",
+          NextDialogue = 12082012,
+          SpeakNpcId = 270002
+        },
+        [12082012] = {
+          Content = "这一路上，你一直奚落我、挤兑我，叫我非常不爽……更重要的是，你那突然大发的善心让我感到恶心！我不能容许你用这种毫无来由的理由搞砸我们的行动。",
+          ContentTC = "這一路上，你一直奚落我、擠兌我，叫我非常不爽……更重要的是，你那突然大發的善心讓我感到噁心！我不能容許你用這種毫無來由的理由搞砸我們的行動。",
+          DialogueId = 12082012,
+          GUID = "1E3EFD18",
+          NextDialogue = 12082013,
+          SpeakNpcId = 270002
+        },
+        [12082013] = {
+          Content = "我不过是突然手痒，想去教训一两个猪猡一样的官员，好像还谈不上什么大发善心吧？",
+          ContentTC = "我不過是突然手癢，想去教訓一兩個豬玀一樣的官員，好像還談不上什麼大發善心吧？",
+          DialogueId = 12082013,
+          GUID = "1E3EFD42",
+          NextDialogue = 12082014,
+          SpeakNpcId = 270001
+        },
+        [12082014] = {
+          Content = "还在假惺惺地掩饰……我搞到过你的档案。",
+          ContentTC = "還在假惺惺地掩飾……我搞到過你的檔案。",
+          DialogueId = 12082014,
+          GUID = "1E3EFD6C",
+          NextDialogue = 12082015,
+          SpeakNpcId = 270002
+        },
+        [12082015] = {
+          Content = "什么所谓的双亲健在、叛逆离家出走中产大小姐，那些都是你随口扯的谎。",
+          ContentTC = "什麼所謂的雙親健在、叛逆離家出走中產大小姐，那些都是你隨口扯的謊。",
+          DialogueId = 12082015,
+          GUID = "1E3EFD96",
+          NextDialogue = 12082016,
+          SpeakNpcId = 270002
+        },
+        [12082016] = {
+          Content = "虽然不知道同盟上层为什么愿意帮你掩饰，但你当初的笔录里就没有一个字是真的。",
+          ContentTC = "雖然不知道同盟上層為什麼願意幫你掩飾，但你當初的筆錄裡就沒有一個字是真的。",
+          DialogueId = 12082016,
+          GUID = "1E3EFDC0",
+          NextDialogue = 12082017,
+          SpeakNpcId = 270002
+        },
+        [12082017] = {
+          Content = "你和我们一样，都是街头摸爬滚打出来的小畜生，满口谎言，无恶不作，成天和下水道里的疯老鼠打交道，连自己的亲妈都没见过。",
+          ContentTC = "你和我們一樣，都是街頭摸爬滾打出來的小畜生，滿口謊言，無惡不作，成天和下水道裡的瘋老鼠打交道，連自己的親媽都沒見過。",
+          DialogueId = 12082017,
+          GUID = "1E3EFDEA",
+          NextDialogue = 12082018,
+          SpeakNpcId = 270002
+        },
+        [12082018] = {
+          Content = "你找了点门路混到了一个桂冠卡戎的假头衔，进了工程炼金院，然后，遇到了你生命中的贵人——那个叫克拉拉的工程师，是不是？",
+          ContentTC = "你找了點門路混到了一個桂冠卡戎的假頭銜，進了工程院，然後，遇到了你生命中的貴人——那個叫克拉拉的工程師，是不是？",
+          DialogueId = 12082018,
+          GUID = "1E3EFE14",
+          NextDialogue = 12082019,
+          SpeakNpcId = 270002
+        },
+        [12082019] = {
+          Content = "结果，她受了些小打击，吞药自杀了。你生命中的光消失了。你疯了，所以你要报复龙莎要塞那位刚刚高升的工程院长，报复全世界！",
+          ContentTC = "結果，她受了些小打擊，吞藥自殺了。你生命中的光消失了。你瘋了，所以你要報復龍莎要塞那位剛剛高升的工程院長，報復全世界！",
+          DialogueId = 12082019,
+          GUID = "1E3EFE3E",
+          NextDialogue = 12082020,
+          SpeakNpcId = 270002
+        },
+        [12082020] = {
+          Content = "现在，多巧呀，又出现了一个懦弱、老实的工程师，唤起了你的雏鸟情结，你那令人作呕的畸形迷恋。",
+          ContentTC = "現在，多巧呀，又出現了一個懦弱、老實的工程師，喚起了你的雛鳥情結，你那令人作嘔的畸形迷戀。",
+          DialogueId = 12082020,
+          GUID = "1E3EFE68",
+          NextDialogue = 12082021,
+          SpeakNpcId = 270002
+        },
+        [12082021] = {
+          Content = "所以你忍不住又开始行善，为了抓住那个人的影子。这就是今天这一切的解释，严丝合缝，对吧？我早就看穿了！",
+          ContentTC = "所以你忍不住又開始行善，為了抓住那個人的影子。這就是今天這一切的解釋，嚴絲合縫，對吧？我早就看穿了！",
+          DialogueId = 12082021,
+          GUID = "1E3EFE92",
+          NextDialogue = 12082022,
+          RelatedWikiId = {
+            [1] = 201015
+          },
+          SpeakNpcId = 270002
+        },
+        [12082022] = {
+          Content = "哈哈……哈哈哈哈哈……这是我今天听到的最好笑的笑话！！",
+          ContentTC = "哈哈……哈哈哈哈哈……這是我今天聽到的最好笑的笑話！！",
+          DialogueId = 12082022,
+          GUID = "1E3EFEBC",
+          NextDialogue = 12082023,
+          SpeakNpcId = 270001
+        },
+        [12082023] = {
+          Content = "你笑什么？！",
+          ContentTC = "你笑什麼？！",
+          DialogueId = 12082023,
+          GUID = "1E3EFEE6",
+          NextDialogue = 12082024,
+          SpeakNpcId = 270002
+        },
+        [12082024] = {
+          Content = "别搞笑了，那个叫克拉拉的工程师？我从第一眼见到她开始就知道她一脸死相，她成天念叨的那些空话没一句能成真的。",
+          ContentTC = "別搞笑了，那個叫克拉拉的工程師？我從第一眼見到她開始就知道她一臉死相，她成天念叨的那些空話沒一句能成真的。",
+          DialogueId = 12082024,
+          GUID = "1E3EFF10",
+          NextDialogue = 12082025,
+          SpeakNpcId = 270001
+        },
+        [12082025] = {
+          Content = "我记挂她？你还不如编排我对宰相家的狗产生了多余的感情，可能信的人还更多些。",
+          ContentTC = "我記掛她？你還不如編排我對宰相家的狗產生了多餘的感情，可能信的人還更多些。",
+          DialogueId = 12082025,
+          GUID = "1E3EFF3A",
+          NextDialogue = 12082026,
+          SpeakNpcId = 270001
+        },
+        [12082026] = {
+          Content = "别搞错了，我只不过是想杀人而已。",
+          ContentTC = "別搞錯了，我只不過是想殺人而已。",
+          DialogueId = 12082026,
+          GUID = "1E3EFF64",
+          NextDialogue = 12082027,
+          SpeakNpcId = 270001
+        },
+        [12082027] = {
+          Content = "而你，可别忘了，现在的你只是个“渡鸦”。你凭什么对上司的行动指手画脚？",
+          ContentTC = "而你，可別忘了，現在的你只是個「渡鴉」。你憑什麼對上司的行動指手畫腳？",
+          DialogueId = 12082027,
+          GUID = "1E3EFF8E",
+          NextDialogue = 12082028,
+          SpeakNpcId = 270001
+        },
+        [12082028] = {
+          Content = "呵，光用头衔压人可不够，同盟向来以实力为尊，你挥刀的速度最好还能配得上你“信使”的身份。",
+          ContentTC = "呵，光用頭銜壓人可不夠，同盟向來以實力為尊，你揮刀的速度最好還能配得上你「信使」的身份。",
+          DialogueId = 12082028,
+          GUID = "1E3EFFB8",
+          NextDialogue = 12082029,
+          SpeakNpcId = 270002
+        },
+        [12082029] = {
+          Content = "证明给我看！证明你的良心没使你变得软弱！",
+          ContentTC = "證明給我看！證明你的良心沒使你變得軟弱！",
+          DialogueId = 12082029,
+          GUID = "1E3EFFE2",
+          NextDialogue = 12082030,
+          SpeakNpcId = 270002
+        },
+        [12082030] = {
+          Content = "唉，看来不教训你一顿，你是不会乖乖老实下来。那人家也只好满足你的心愿了。",
+          ContentTC = "唉，看來不教訓你一頓，你是不會乖乖老實下來。那人家也只好滿足你的心願了。",
+          DialogueId = 12082030,
+          GUID = "1E3F000C",
+          SpeakNpcId = 270001
+        },
+        [12082100] = {
+          Content = "怎么样，心服口服了吗？",
+          ContentTC = "怎麼樣，心服口服了嗎？",
+          DialogueId = 12082100,
+          GUID = "1E3F0B88",
+          NextDialogue = 12082101,
+          SpeakNpcId = 270001
+        },
+        [12082101] = {
+          Content = "哼……败在你这些下三滥的招数里，意味不了什么。别以为这样你就能骑在我头上了。",
+          ContentTC = "哼……敗在你這些下三濫的招數裡，意味不了什麼。別以為這樣你就能騎在我頭上了。",
+          DialogueId = 12082101,
+          GUID = "1E3F0BB2",
+          NextDialogue = 12082102,
+          SpeakNpcId = 270002
+        },
+        [12082102] = {
+          Content = "不过，看到你依然这么心狠手辣，我就放心了。",
+          ContentTC = "不過，看到你依然這麼心狠手辣，我就放心了。",
+          DialogueId = 12082102,
+          GUID = "1E3F0BDC",
+          NextDialogue = 12082103,
+          SpeakNpcId = 270002
+        },
+        [12082103] = {
+          Content = "早和你说过了，我只是想杀人，是你不愿意相信而已，自顾自沉浸在自己编织出的那套恶心理论里。",
+          ContentTC = "早和你說過了，我只是想殺人，是你不願意相信而已，自顧自沉浸在自己編織出的那套噁心理論裡。",
+          DialogueId = 12082103,
+          GUID = "1E3F0C06",
+          NextDialogue = 12082104,
+          SpeakNpcId = 270001
+        },
+        [12082104] = {
+          Content = "既然你已经是我的手下败将，现在没理由再阻止我了吧。",
+          ContentTC = "既然你已經是我的手下敗將，現在沒理由再阻止我了吧。",
+          DialogueId = 12082104,
+          GUID = "1E3F0C30",
+          NextDialogue = 12082105,
+          SpeakNpcId = 270001
+        },
+        [12082105] = {
+          Content = "呵，你要做掉那个官员是吧？赶紧动手，早去早回。",
+          ContentTC = "呵，你要做掉那個官員是吧？趕緊動手，早去早回。",
+          DialogueId = 12082105,
+          GUID = "1E3F0C5A",
+          NextDialogue = 12082106,
+          SpeakNpcId = 270002
+        },
+        [12082106] = {
+          Content = "要是赶不回来吃今天的晚饭，我会狠狠嘲笑你的。",
+          ContentTC = "要是趕不回來吃今天的晚飯，我會狠狠嘲笑你的。",
+          DialogueId = 12082106,
+          GUID = "1E3F0C84",
+          NextDialogue = 12082107,
+          SpeakNpcId = 270002
+        },
+        [12082107] = {
+          Content = "痕迹做干净点。哦对了，还有最重要的——一定要让那个肥猪死得痛苦些，让他惨死前响彻天际的哀嚎给我们的行动助助兴。",
+          ContentTC = "痕跡做乾淨點。哦對了，還有最重要的——一定要讓那個肥豬死得痛苦些，讓他慘死前響徹天際的哀嚎給我們的行動助助興。",
+          DialogueId = 12082107,
+          GUID = "1E3F0CAE",
+          NextDialogue = 12082108,
+          SpeakNpcId = 270002
+        },
+        [12082108] = {
+          Content = "当然，还用你说。",
+          ContentTC = "當然，還用你說。",
+          DialogueId = 12082108,
+          GUID = "1E3F0CD8",
+          SpeakNpcId = 270001
+        },
+        [12082200] = {
+          Content = "（敲门声。）",
+          ContentTC = "（敲門聲。）",
+          DialogueId = 12082200,
+          GUID = "1E3F1BF0",
+          NextDialogue = 12082201
+        },
+        [12082201] = {
+          Content = "——求求你了——求求——大人，发发善心吧——",
+          ContentTC = "——求求你了——求求——大人，發發善心吧——",
+          DialogueId = 12082201,
+          GUID = "1E3F1C1A",
+          NextDialogue = 12082202,
+          SpeakNpcId = 270001,
+          SpeakNpcName = "UI_Npc_Name_VagueSound"
+        },
+        [12082202] = {
+          Content = "外面什么声音这么聒噪？",
+          ContentTC = "外面什麼聲音這麼聒噪？",
+          DialogueId = 12082202,
+          GUID = "1E3F1C44",
+          NextDialogue = 12082203,
+          SpeakNpcId = 270005
+        },
+        [12082203] = {
+          Content = "原来帝国的贵族车厢竟然沦为菜市场了吗，这种事情为什么不提前通知我？",
+          ContentTC = "原來帝國的貴族車廂竟然淪為菜市場了嗎，這種事情為什麼不提前通知我？",
+          DialogueId = 12082203,
+          GUID = "1E3F1C6E",
+          NextDialogue = 12082204,
+          SpeakNpcId = 270005
+        },
+        [12082204] = {
+          Content = "抱歉，大人。这个少女的母亲去世了。她混上了这辆列车，想要卖身好给她的母亲买一口棺材，我们这就把她撵走。",
+          ContentTC = "抱歉，大人。這個少女的母親去世了。她混上了這輛列車，想要賣身好給她的母親買一口棺材，我們這就把她攆走。",
+          DialogueId = 12082204,
+          GUID = "1E3F1C98",
+          NextDialogue = 12082205,
+          SpeakNpcId = 270008
+        },
+        [12082205] = {
+          Content = "这些卡戎平民真是越来越精明了，知道贵族车厢里有大人物，能把自己卖出个好价钱，于是忙不迭地凑上来，赶都赶不走……让您听到这些喧闹是我们的失职。",
+          ContentTC = "這些卡戎平民真是越來越精明了，知道貴族車廂裡有大人物，能把自己賣出個好價錢，於是忙不迭地湊上來，趕都趕不走……讓您聽到這些喧鬧是我們的失職。",
+          DialogueId = 12082205,
+          GUID = "1E3F1CC2",
+          NextDialogue = 12082206,
+          SpeakNpcId = 270008
+        },
+        [12082206] = {
+          Content = "呵，卡戎贱民毕竟是下等人。心思都活络在这种地方了，成不了大事。",
+          ContentTC = "呵，卡戎賤民畢竟是下等人。心思都活絡在這種地方了，成不了大事。",
+          DialogueId = 12082206,
+          GUID = "1E3F1CEC",
+          NextDialogue = 12082207,
+          SpeakNpcId = 270005
+        },
+        [12082207] = {
+          Content = "不过，算她今天走运，我今天心情很好。",
+          ContentTC = "不過，算她今天走運，我今天心情很好。",
+          DialogueId = 12082207,
+          GUID = "1E3F1D16",
+          NextDialogue = 12082208,
+          SpeakNpcId = 270005
+        },
+        [12082208] = {
+          Content = "海伯利亚的贵族之所以配得上这身勋章，不正是因为我们在勤勉尽责之余，懂得垂怜那些匍匐在脚下的可怜人吗？",
+          ContentTC = "海伯利亞的貴族之所以配得上這身勳章，不正是因為我們在勤勉盡責之餘，懂得垂憐那些匍匐在腳下的可憐人嗎？",
+          DialogueId = 12082208,
+          GUID = "1E3F1D40",
+          NextDialogue = 12082209,
+          SpeakNpcId = 270005
+        },
+        [12082209] = {
+          Content = "……大人，有您这样固守荣誉的贵族存在，简直是那些底层贫民一生中能遇到最大的幸事。",
+          ContentTC = "……大人，有您這樣固守榮譽的貴族存在，簡直是那些底層貧民一生中能遇到最大的幸事。",
+          DialogueId = 12082209,
+          GUID = "1E3F1D6A",
+          NextDialogue = 12082210,
+          SpeakNpcId = 270008
+        },
+        [12082210] = {
+          Content = "嗯……她姿色怎么样？",
+          ContentTC = "嗯……她姿色怎麼樣？",
+          DialogueId = 12082210,
+          GUID = "1E3F1D94",
+          NextDialogue = 12082211,
+          SpeakNpcId = 270005
+        },
+        [12082211] = {
+          Content = "瞧着还挺清秀的，大人，您可以亲自过目。",
+          ContentTC = "瞧著還挺清秀的，大人，您可以親自過目。",
+          DialogueId = 12082211,
+          GUID = "1E3F1DBE",
+          NextDialogue = 12082212,
+          SpeakNpcId = 270008
+        },
+        [12082212] = {
+          Content = "将她带过来吧。",
+          ContentTC = "將她帶過來吧。",
+          DialogueId = 12082212,
+          GUID = "1E3F1DE8",
+          NextDialogue = 12082213,
+          SpeakNpcId = 270005
+        },
+        [12082213] = {
+          Content = "放恭敬点，大人难得发善心，别说错话了。",
+          ContentTC = "放恭敬點，大人難得發善心，別說錯話了。",
+          DialogueId = 12082213,
+          GUID = "1E3F1E12",
+          NextDialogue = 12082214,
+          SpeakNpcId = 270008
+        },
+        [12082214] = {
+          Content = "大人，谢谢您的好心，真的谢谢您……",
+          ContentTC = "大人，謝謝您的好心，真的謝謝您……",
+          DialogueId = 12082214,
+          GUID = "1E3F1E3C",
+          NextDialogue = 12082215,
+          SpeakNpcId = 270001
+        },
+        [12082215] = {
+          Content = "这样一来我的母亲终于能够安息，她的尸体不用再躺在稻草棚里发臭了……天气快变得炎热起来了……我不知道应该怎么感谢您……",
+          ContentTC = "這樣一來我的母親終於能夠安息，她的屍體不用再躺在稻草棚裡發臭了……天氣快變得炎熱起來了……我不知道應該怎麼感謝您……",
+          DialogueId = 12082215,
+          GUID = "1E3F1E66",
+          NextDialogue = 12082216,
+          SpeakNpcId = 270001
+        },
+        [12082216] = {
+          Content = "喂！刚刚提点过你，怎么就满口晦气话？你可别冲撞了大人的好心情！",
+          ContentTC = "喂！剛剛提點過你，怎麼就滿口晦氣話？你可別衝撞了大人的好心情！",
+          DialogueId = 12082216,
+          GUID = "1E3F1E90",
+          NextDialogue = 12082217,
+          SpeakNpcId = 270008
+        },
+        [12082217] = {
+          Content = "无妨，抬起头来让我看看。",
+          ContentTC = "無妨，抬起頭來讓我看看。",
+          DialogueId = 12082217,
+          GUID = "1E3F1EBA",
+          NextDialogue = 12082218,
+          SpeakNpcId = 270005
+        },
+        [12082218] = {
+          Content = "……嗯，勉强过关，这些钱拿去吧。向你的家人传达我的哀悼之意。",
+          ContentTC = "……嗯，勉強過關，這些錢拿去吧。向你的家人傳達我的哀悼之意。",
+          DialogueId = 12082218,
+          GUID = "1E3F1EE4",
+          NextDialogue = 12082219,
+          SpeakNpcId = 270005
+        },
+        [12082219] = {
+          Content = "我已经没有家人了。母亲一个人拉扯我长大，她病逝后，我们家只剩我一个人孤零零地活在这世上。",
+          ContentTC = "我已經沒有家人了。母親一個人拉扯我長大，她病逝後，我們家只剩我一個人孤零零地活在這世上。",
+          DialogueId = 12082219,
+          GUID = "1E3F1F0E",
+          NextDialogue = 12082220,
+          SpeakNpcId = 270001
+        },
+        [12082220] = {
+          Content = "够了，无关的废话少说点。既然已经被我买下来了，接下来该怎么做，明白吗？",
+          ContentTC = "夠了，無關的廢話少說點。既然已經被我買下來了，接下來該怎麼做，明白嗎？",
+          DialogueId = 12082220,
+          GUID = "1E3F1F38",
+          NextDialogue = 12082221,
+          SpeakNpcId = 270005
+        },
+        [12082221] = {
+          Content = "…………我，我明白了……",
+          ContentTC = "…………我，我明白了……",
+          DialogueId = 12082221,
+          GUID = "1E3F1F62",
+          NextDialogue = 12082222,
+          SpeakNpcId = 270001
+        },
+        [12082222] = {
+          Content = "大人，我只有一个请求，让旁人都离开吧，就当做给我留的最后一丝尊严。",
+          ContentTC = "大人，我只有一個請求，讓旁人都離開吧，就當做給我留的最後一絲尊嚴。",
+          DialogueId = 12082222,
+          GUID = "1E3F1F8C",
+          NextDialogue = 12082223,
+          SpeakNpcId = 270001
+        },
+        [12082223] = {
+          Content = "官员挥挥手，示意周围的仆人退下。",
+          ContentTC = "官員揮揮手，示意周圍的僕人退下。",
+          DialogueId = 12082223,
+          GUID = "1E3F1FB6",
+          NextDialogue = 12082224
+        },
+        [12082224] = {
+          Content = "等到包厢中只剩下二人之时，卡嘉电光火石般出手，打晕了官员。",
+          ContentTC = "等到包廂中只剩下二人之時，卡嘉電光火石般出手，打暈了官員。",
+          DialogueId = 12082224,
+          GUID = "1E3F1FE0"
+        },
+        [12082300] = {
+          Content = "又消灭了一只水蛭……这些家伙死前的哀嚎还真是惊人的一致。",
+          ContentTC = "又消滅了一隻水蛭……這些傢伙死前的哀嚎還真是驚人的一致。",
+          DialogueId = 12082300,
+          GUID = "1E3F2C58",
+          NextDialogue = 12082301,
+          SpeakNpcId = 270001
+        },
+        [12082301] = {
+          Content = "看到了吗，老太婆，就是这样的一只只水蛭，吸附在帝国庞大臃肿的身躯之上，直到将它吸成一段空心发霉的朽木。",
+          ContentTC = "看到了嗎，老太婆，就是這樣的一隻隻水蛭，吸附在帝國龐大臃腫的身軀之上，直到將它吸成一段空心發霉的朽木。",
+          DialogueId = 12082301,
+          GUID = "1E3F2C82",
+          NextDialogue = 12082302,
+          SpeakNpcId = 270001
+        },
+        [12082302] = {
+          Content = "海伯利亚……从根子上就烂透了，早就无可救药了。",
+          ContentTC = "海伯利亞……從根子上就爛透了，早就無可救藥了。",
+          DialogueId = 12082302,
+          GUID = "1E3F2CAC",
+          NextDialogue = 12082303,
+          SpeakNpcId = 270001
+        },
+        [12082303] = {
+          Content = "“铁轨铺向远方，不是为了将人桎梏在工厂之中，而是为了让那些腿脚不便的人，也能抵达他们本该抵达的远方。”",
+          ContentTC = "「鐵軌鋪向遠方，不是為了將人桎梏在工廠之中，而是為了讓那些腿腳不便的人，也能抵達他們本該抵達的遠方。」",
+          DialogueId = 12082303,
+          GUID = "1E3F2CD6",
+          NextDialogue = 12082304
+        },
+        [12082304] = {
+          Content = "“齿轮咬合的方式有千百种，但其转动的目的永远只有一个——那便是人的存在。”",
+          ContentTC = "「齒輪咬合的方式有千百種，但其轉動的目的永遠只有一個——那便是人的存在。」",
+          DialogueId = 12082304,
+          GUID = "1E3F2D00",
+          NextDialogue = 12082305
+        },
+        [12082305] = {
+          Content = "“机械技术的伟大之处，从来不在于它的产物有多么精密高效，而在于它愿意为谁而转动。”",
+          ContentTC = "「機械技術的偉大之處，從來不在於它的產物有多麼精密高效，而在於它願意為誰而轉動。」",
+          DialogueId = 12082305,
+          GUID = "1E3F2D2A",
+          NextDialogue = 12082306
+        },
+        [12082306] = {
+          Content = "“如果有一天，你设计的机械让活生生的人也变成了机器，那么你就悖离了这门学问的初心。”",
+          ContentTC = "「如果有一天，你設計的機械讓活生生的人也變成了機器，那麼你就悖離了這門學問的初心。」",
+          DialogueId = 12082306,
+          GUID = "1E3F2D54",
+          NextDialogue = 12082307
+        },
+        [12082307] = {
+          Content = "…………",
+          ContentTC = "…………",
+          DialogueId = 12082307,
+          GUID = "1E3F2D7E",
+          NextDialogue = 12082308,
+          SpeakNpcId = 270001
+        },
+        [12082308] = {
+          Content = "……老太婆，你留下来的东西可真不少。",
+          ContentTC = "……老太婆，你留下來的東西可真不少。",
+          DialogueId = 12082308,
+          GUID = "1E3F2DA8",
+          NextDialogue = 12082309,
+          SpeakNpcId = 270001
+        },
+        [12082309] = {
+          Content = "你平时可不是把笔记乱糟糟地放得到处都是的那种人，连我的手稿杂乱了点，你都要说教我两句……虽然我也不会听。",
+          ContentTC = "你平時可不是把筆記亂糟糟地放得到處都是的那種人，連我的手稿雜亂了點，你都要說教我兩句……雖然我也不會聽。",
+          DialogueId = 12082309,
+          GUID = "1E3F2DD2",
+          NextDialogue = 12082310,
+          SpeakNpcId = 270001
+        },
+        [12082310] = {
+          Content = "看来你死前，真的什么都顾不上了。",
+          ContentTC = "看來你死前，真的什麼都顧不上了。",
+          DialogueId = 12082310,
+          GUID = "1E3F2DFC",
+          NextDialogue = 12082311,
+          SpeakNpcId = 270001
+        },
+        [12082311] = {
+          Content = "你总是写这些话，说这些大道理，说的次数多了，连自己都信了。",
+          ContentTC = "你總是寫這些話，說這些大道理，說的次數多了，連自己都信了。",
+          DialogueId = 12082311,
+          GUID = "1E3F2E26",
+          NextDialogue = 12082312,
+          SpeakNpcId = 270001
+        },
+        [12082312] = {
+          Content = "可你忘了一件事……如果那些掌控技术的人本身就是蛀虫，再好的技术也会被他们的贪婪所扭曲，脱离原本的愿景。",
+          ContentTC = "可你忘了一件事……如果那些掌控技術的人本身就是蛀蟲，再好的技術也會被他們的貪婪所扭曲，脫離原本的願景。",
+          DialogueId = 12082312,
+          GUID = "1E3F2E50",
+          NextDialogue = 12082313,
+          SpeakNpcId = 270001
+        },
+        [12082313] = {
+          Content = "所以——与其眼睁睁地看着你勾勒的未来被他们蛀空，不如……",
+          ContentTC = "所以——與其眼睜睜地看著你勾勒的未來被他們蛀空，不如……",
+          DialogueId = 12082313,
+          GUID = "1E3F2E7A",
+          NextDialogue = 12082314,
+          SpeakNpcId = 270001
+        },
+        [12082314] = {
+          Content = "——不如让毁灭来得更彻底一点吧。",
+          ContentTC = "——不如讓毀滅來得更徹底一點吧。",
+          DialogueId = 12082314,
+          GUID = "1E3F2EA4",
+          SpeakNpcId = 270001
+        },
+        [12082401] = {
+          Content = "翌日",
+          ContentTC = "翌日",
+          DialogueId = 12082401,
+          GUID = "1E3F3CEA"
+        },
+        [12082501] = {
+          Content = "房间入口用围栏围了起来，地上铺着地毯，应当可以悄悄挪动围栏不发出声响。",
+          DialogueId = 12082501,
+          GUID = "1E3F4D52"
+        },
+        [12082502] = {
+          Content = "房间中摆着高大的红木书柜，书柜后很适合藏身偷听。",
+          DialogueId = 12082502,
+          GUID = "1E3F4D7C"
+        },
+        [12082503] = {
+          Content = "卡诺在房间中央和某人交谈着，根据服饰细节判断，他对面的人士是一名有一定身份的海伯利亚官员。",
+          DialogueId = 12082503,
+          GUID = "1E3F4DA6"
+        },
         [20000401] = {
           Content = "喂。",
           ContentTC = "喂。",
@@ -176207,15 +180304,7 @@ CameraMoveTo{_delay{3.1},TargetPosition{"-91.685059,197.57959,64.746826,0.000323
             [1] = "100001:Give"
           },
           VoiceName = "voice/$Locale$/story/2001/200005/3211B62A"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 20000514,
-    MaxKey = 20005005,
-    Loader = function()
-      return {
+        },
         [20000514] = {
           Camera = "-77.902344,12.708496,47.934082,0.00031,5.598692,-20.219845,50.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……！",
@@ -177963,7 +182052,15 @@ PlayAnimation{ActorId{200027},AnimationId{"DisagreeHead"},Duration{1}}
             [1] = "200027:AgreeHead"
           },
           VoiceName = "voice/$Locale$/story/2001/200009/3211F848"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 20000917,
+    MaxKey = 20006001,
+    Loader = function()
+      return {
         [20000917] = {
           Camera = "125.382812,-36.4729,125.59375,-0.0,0.599998,-168.793137,25.0,147.010483,false,DoNotOverride,1.8,16:9 Digital Film",
           Content = "嗯……我明白，我也是这么想的。",
@@ -179185,15 +183282,7 @@ PlayAnimation{_delay{6.3},ActorId{700261},AnimationId{"Angry01_Start"},Duration{
           },
           ToFinalCameraBlendTime = 6,
           VoiceName = "voice/$Locale$/story/2001/200050/32149722"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 20005101,
-    MaxKey = 20006721,
-    Loader = function()
-      return {
+        },
         [20005101] = {
           Content = "来嘛来嘛，要是不是的话我们就回去。",
           ContentTC = "來嘛來嘛，要是不是的話我們就回去。",
@@ -180821,7 +184910,15 @@ PlayAnimation{_delay{4.1},ActorId{200074},AnimationId{"Confident_Start"}}
           SpeakNpcId = 100001,
           ToFinalCameraBlendTime = 10,
           VoiceName = "voice/$Locale$/story/2001/200060/32153A8A"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 20006002,
+    MaxKey = 50004601,
+    Loader = function()
+      return {
         [20006002] = {
           Camera = "-38.9104,-306.495117,391.232422,0.000209,-8.45895,-1.344757,35.000015,174.116943,false,Manual,12.0,16:9 Digital Film",
           Content = "嗯，这附近有很多水汽，而又没什么人，肯定会有魔灵出没的。",
@@ -182204,15 +186301,7 @@ PlayAnimation{_delay{2.1},ActorId{100001},AnimationId{"Talk02_Start"}}
             [1] = "200002:Confident_Start"
           },
           VoiceName = "voice/$Locale$/story/2001/200067/3215B0AA"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 20006722,
-    MaxKey = 50107023,
-    Loader = function()
-      return {
+        },
         [20006722] = {
           Content = "我也来帮忙！",
           ContentTC = "我也來幫忙！",
@@ -183317,7 +187406,15 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
             [1] = "700070:Sigh_Start"
           },
           VoiceName = "voice/$Locale$/env/700070/7D2E67DA"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 50004701,
+    MaxKey = 50107120,
+    Loader = function()
+      return {
         [50004701] = {
           Content = "宝藏情报，不可错过……",
           ContentTC = "寶藏情報，不可錯過……",
@@ -184108,15 +188205,7 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           DialogueId = 50107023,
           GUID = "7D700B76",
           VoiceName = "voice/$Locale$/env/Ver0102/7D702C46"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 50107024,
-    MaxKey = 50107265,
-    Loader = function()
-      return {
+        },
         [50107024] = {
           Content = "这皓京城的地形，怎么看怎么觉得邪乎呢……",
           ContentTC = "這皓京城的地形，怎麼看怎麼覺得邪乎呢……",
@@ -184800,7 +188889,15 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           DialogueId = 50107120,
           GUID = "7D701B60",
           VoiceName = "voice/$Locale$/env/Ver0102/7D703C30"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 50107121,
+    MaxKey = 51000002,
+    Loader = function()
+      return {
         [50107121] = {
           Content = "你这关节做的根本不行！偶人要做抬手、转腰的动作，反复受力下来，榫头迟早开裂！",
           ContentTC = "你這關節做的根本不行！偶人要做抬手、轉腰的動作，反復受力下來，榫頭遲早開裂！",
@@ -185586,15 +189683,7 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           GUID = "7D70332A",
           SpeakNpcId = 701178,
           VoiceName = "voice/$Locale$/env/Ver0102/7D70332A"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 50107266,
-    MaxKey = 51000790,
-    Loader = function()
-      return {
+        },
         [50107266] = {
           Content = "三百九十九？！",
           ContentTC = "三百九十九？！",
@@ -186340,7 +190429,15 @@ PlayAnimation{_delay{0.5},ActorId{700248},AnimationId{"Sigh_End"},Duration{1}}}]
           DialogueId = 51000002,
           GUID = "7FAC53D4",
           Scripts = "SetOutport{FinishType{\"Fail\"}}"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51000101,
+    MaxKey = 51001308,
+    Loader = function()
+      return {
         [51000101] = {
           Content = "嗯，今晚就煮奶油蘑菇浓汤吧……啊呀？可爱的孩子。",
           ContentTC = "嗯，今晚就煮奶油蘑菇濃湯吧…… 啊呀？可愛的孩子。",
@@ -187277,15 +191374,7 @@ MoveTo{ActorId{700006},TargetPoint{"Point_510005_Aier"},MoveSpeed{150},Visibilit
           GUID = "7FACD51C",
           NextDialogue = 51000791,
           SpeakNpcId = 700032
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51000791,
-    MaxKey = 51001707,
-    Loader = function()
-      return {
+        },
         [51000791] = {
           Content = "（你开始思索最近遇到的两个人——近乎疯癫地寻找女儿的爱尔莎夫人，以及失忆的少女。当然，还有少女口袋里那封写给母亲的信。）",
           ContentTC = "（你開始思索最近遇到的兩個人——近乎瘋癲地尋找女兒的愛爾莎夫人，以及失憶的少女。當然，還有少女口袋裡那封寫給母親的信。）",
@@ -188246,7 +192335,15 @@ MoveTo{ActorId{700006},TargetPoint{"Point_510005_Aier"},MoveSpeed{150},Visibilit
           TalkActionId = {
             [1] = "700014:Explain02_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51001309,
+    MaxKey = 51002109,
+    Loader = function()
+      return {
         [51001309] = {
           Content = "事实是，我的发酵饮品价格只有卡米拉的一半，而且口味几乎没有差别，我敢保证！只要在我这里尝试一次，就能体会到“实惠”的味道。",
           ContentTC = "事實是，我家的酒價錢只有卡蜜拉的一半，而且口味幾乎沒有差別，我敢保證！只要在我這裡嘗試一次，就能體會到「實惠」的味道。",
@@ -189320,15 +193417,7 @@ MoveTo{ActorId{700085},MoveSpeed{150},TargetPoint{"Point_Sangni_nearby_YNM01"},V
           TalkActionId = {
             [1] = "700069:Explain02_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51001708,
-    MaxKey = 51002808,
-    Loader = function()
-      return {
+        },
         [51001708] = {
           Content = "那时候我可有着不轻的洁癖呢，地砖缝但凡有一点灰尘都受不了......",
           ContentTC = "那時候我可有著不輕的潔癖呢，地磚縫但凡有一點灰塵都受不了......",
@@ -190329,7 +194418,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Sigh_End"},Duration{2}},
 PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
 }]],
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51002110,
+    MaxKey = 51003513,
+    Loader = function()
+      return {
         [51002110] = {
           Camera = "70.748047,32.113281,1751.04126,0.000001,-10.799894,-176.601151,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "后来……好像是和好了吧？我记得我们爬到屋顶上……",
@@ -191324,15 +195421,7 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TalkActionId = {
             [1] = "700112:Disagree"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51002809,
-    MaxKey = 51004107,
-    Loader = function()
-      return {
+        },
         [51002809] = {
           Camera = "-3.327148,-490.567383,115.4375,0.000011,0.0,94.803833,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "对了，还得例行公事一下。感谢{nickname}给卫戍部队提供的帮助，这些是协助的报酬。",
@@ -192343,7 +196432,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TalkActionId = {
             [1] = "700016:Explain02_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51003514,
+    MaxKey = 51004911,
+    Loader = function()
+      return {
         [51003514] = {
           Content = "我们本来约好了今天见面，可是学校临时增加了纪念活动，我只能爽约了，如果你有空，可不可以帮我把这个布娃娃带给她？",
           ContentTC = "我們本來約好了今天見面，可是學校臨時增加了紀念活動，我只能爽約了，如果你有空，可不可以幫我把這個布娃娃帶給她？",
@@ -193416,15 +197513,7 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           GUID = "7FAEF54E",
           NextDialogue = 51004108,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51004108,
-    MaxKey = 51005035,
-    Loader = function()
-      return {
+        },
         [51004108] = {
           Content = "……嗯！",
           ContentTC = "……嗯！",
@@ -194386,7 +198475,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TalkActionId = {
             [1] = "700010:Shock_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51004912,
+    MaxKey = 51005605,
+    Loader = function()
+      return {
         [51004912] = {
           Content = "这张纸如果落在其他人手里，你会惹上不小的麻烦吧？",
           ContentTC = "這張紙如果落在其他人手裡，你會惹上不小的麻煩吧？",
@@ -195281,15 +199378,7 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           DialogueId = 51005035,
           GUID = "7FAF8D8E",
           NextDialogue = 51005036
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51005036,
-    MaxKey = 51006012,
-    Loader = function()
-      return {
+        },
         [51005036] = {
           Camera = "-3490.197266,-340.706116,876.251953,0.000004,0.0,0.812196,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "“在我死后，本人名下的所有房屋产权将移交给莱娜·贝尔女士——”",
@@ -196288,7 +200377,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Explain02_Start"},Duration{2}}
           TurnTo = {
             [1] = "700117:n(0)"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51005606,
+    MaxKey = 51006807,
+    Loader = function()
+      return {
         [51005606] = {
           Content = "（马库斯不愿过多讨论自己的伤势，抬手将北风莓丢进锅里，搅拌均匀后舀出一勺汤汁轻抿了一口。）",
           ContentTC = "（馬庫斯不願過多討論自己的傷勢，擡手將北風莓丟進鍋裡，攪拌均勻後舀出一勺湯汁輕抿了一口。）",
@@ -197490,15 +201587,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           TalkActionId = {
             [1] = "700145:Talk03_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51006013,
-    MaxKey = 51007142,
-    Loader = function()
-      return {
+        },
         [51006013] = {
           Camera = "-262.660034,43.351562,185.205078,0.000012,-11.200007,-53.19593,33.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "你的小队名字是什么？",
@@ -198742,7 +202831,15 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           TurnTo = {
             [1] = "700133:n(100001)"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51006808,
+    MaxKey = 51007391,
+    Loader = function()
+      return {
         [51006808] = {
           Content = "我听见此处彷徨灵魂的絮语，因此前来指引“她”回归雾海。",
           ContentTC = "我聽見此處仿徨靈魂的絮語，因此前來指引「她」回歸霧海。",
@@ -199873,15 +203970,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           TalkActionId = {
             [1] = "700147:Explain02_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51007143,
-    MaxKey = 51007608,
-    Loader = function()
-      return {
+        },
         [51007143] = {
           Content = "（她又拆开了一颗星星，这张车票的颜色有些泛黄。车票背面写着“我想离开这里，追上你的脚步”。）",
           ContentTC = "（她又拆開了一顆星星，這張車票的顏色有些泛黃。車票背面寫著「我想離開這裡，追上你的腳步」。）",
@@ -200730,7 +204819,15 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           GUID = "7FB11016",
           NextDialogue = 51007392,
           SpeakNpcId = 700069
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51007392,
+    MaxKey = 51007707,
+    Loader = function()
+      return {
         [51007392] = {
           Content = "那时候我可有着不轻的洁癖呢，地砖缝但凡有一点灰尘都受不了......",
           ContentTC = "那時候我可有著不輕的潔癖呢，地磚縫但凡有一點灰塵都受不了......",
@@ -201640,15 +205737,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           GUID = "7FB133B0",
           NextDialogue = 51007609,
           SpeakNpcId = 700204
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51007609,
-    MaxKey = 51007907,
-    Loader = function()
-      return {
+        },
         [51007609] = {
           Content = "我是狩月人。",
           ContentTC = "我是狩月人。",
@@ -202534,7 +206623,15 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           GUID = "7FB143EE",
           NextDialogue = 51007708,
           SpeakNpcId = 700204
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51007708,
+    MaxKey = 51009110,
+    Loader = function()
+      return {
         [51007708] = {
           Content = "其他大人说的也都差不多。但是我越想越觉得奇怪呀！",
           ContentTC = "其他大人說的也都差不多。但是我越想越覺得奇怪呀！",
@@ -203365,15 +207462,7 @@ LookAt{_delay{2},LookAtDescription{"700126:n(700126)"}}
           DialogueId = 51007907,
           GUID = "7FB164BE",
           SpeakNpcId = 700069
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51007908,
-    MaxKey = 51009332,
-    Loader = function()
-      return {
+        },
         [51007908] = {
           Content = "你这项目靠谱吗……为什么我们一直在钻下水道。",
           ContentTC = "你這項目靠譜嗎……為什麼我們一直在鑽下水道。",
@@ -204258,7 +208347,15 @@ LookAt{_delay{1.5},LookAtDescription{"100001:n(230001)"}},
           Scripts = "PlayOrStopBGM{PlayType{\"Play\"},SoundPriority{\"StoryCustom\"},SoundType{\"SOUND_BGM\"},SoundUnitKey{\"sidestory_tiejiangjiaojiao\"},EventPath{\"event:/bgm/cbt02/0041_story_jiaojiao_tiejiang\"}}",
           SpeakNpcId = 230002,
           ToFinalCameraBlendTime = 10
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009111,
+    MaxKey = 51009452,
+    Loader = function()
+      return {
         [51009111] = {
           Camera = "-109.266235,212.040771,142.030579,0.000303,-12.201387,-63.418461,35.000011,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "哇——铁匠前辈，好厉害！",
@@ -205514,15 +209611,7 @@ PlayAnimation{ActorId{230003},AnimationId{"Think_End"},Duration{2}}
           GUID = "7FB24E88",
           NextDialogue = 51009337,
           SpeakNpcId = 700247
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51009333,
-    MaxKey = 51009642,
-    Loader = function()
-      return {
+        },
         [51009333] = {
           Content = "莫非你的朋友是风精灵吗？",
           ContentTC = "莫非你的朋友是風精靈嗎？",
@@ -206518,7 +210607,15 @@ PlayAnimation{ActorId{230003},AnimationId{"Think_End"},Duration{2}}
           DialogueId = 51009452,
           GUID = "7FB26238",
           NextDialogue = 51009453
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009453,
+    MaxKey = 51009739,
+    Loader = function()
+      return {
         [51009453] = {
           Content = "它坏掉了吗？",
           ContentTC = "它壞掉了嗎？",
@@ -207747,15 +211844,7 @@ TurnTo{TurnToDescription{"700306:n(700300)"}}
           TalkActionId = {
             [1] = "700301:Explain02_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51009643,
-    MaxKey = 51009853,
-    Loader = function()
-      return {
+        },
         [51009643] = {
           Camera = "-375.460938,260.694336,170.375488,0.000148,-11.001406,-38.598434,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "多谢你，年轻人……",
@@ -208850,7 +212939,15 @@ TurnTo{TurnToDescription{"100001:n(700309)"}}
           GUID = "7FB2914E",
           NextDialogue = 51009740,
           SpeakNpcId = 700309
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009740,
+    MaxKey = 51009950,
+    Loader = function()
+      return {
         [51009740] = {
           Content = "每个人都认为一只木箱不应该说话，就像他们记忆中那个只会响起回音的树洞一样。但是扪心自问，谁不想要一个会说话的木箱呢？",
           ContentTC = "每個人都認為一隻木箱不應該說話，就像他們記憶中那個只會響起回音的樹洞一樣。但是捫心自問，誰不想要一個會說話的木箱呢？",
@@ -209893,15 +213990,7 @@ TurnTo{TurnToDescription{"100001:n(700313)"}}
           GUID = "7FB2A402",
           NextDialogue = 51009854,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51009854,
-    MaxKey = 51010053,
-    Loader = function()
-      return {
+        },
         [51009854] = {
           Content = "（如果推断没错，现在吉赛尔应该已经见到薇奥莱塔了。）",
           ContentTC = "（如果推斷沒錯，現在吉賽爾應該已經見到薇奧萊塔了。）",
@@ -210919,7 +215008,15 @@ TurnTo{TurnToDescription{"100001:n(700313)"}}
           TalkActionId = {
             [1] = "700302:Agree"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51009951,
+    MaxKey = 51010207,
+    Loader = function()
+      return {
         [51009951] = {
           Camera = "-257.950684,511.992188,553.037598,0.000167,-36.995567,-61.979073,17.27956,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "这里已经重建了，但在我眼里，它的每一寸砖石都还是当年的样子。",
@@ -212038,15 +216135,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           NextDialogue = 51010054,
           SpeakNpcId = 700305,
           SpeakNpcName = "UI_CMNpc_Name_Rosalind02"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51010054,
-    MaxKey = 51010703,
-    Loader = function()
-      return {
+        },
         [51010054] = {
           Content = "我没事，下次注意就好。",
           ContentTC = "我沒事，下次注意就好。",
@@ -213119,7 +217208,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           NextDialogue = 51010208,
           SpeakNpcId = 700342,
           VoiceName = "voice/$Locale$/story/1002/510102/7FB2DE16"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51010208,
+    MaxKey = 51011031,
+    Loader = function()
+      return {
         [51010208] = {
           Content = "艾利西安的风是融化在晚祷里的乳香，卢卡的风是画室的松节油和咖啡店的焦糖，伊瑟尔的风是混着野薄荷的油墨……",
           ContentTC = "艾利西安的風是融化在晚禱裡的乳香，盧卡的風是畫室的鬆節油和咖啡店的焦糖，伊瑟爾的風是混著野薄荷的油墨……",
@@ -214029,15 +218126,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           DialogueId = 51010703,
           GUID = "7FB32F76",
           NextDialogue = 51010705
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51010704,
-    MaxKey = 51012307,
-    Loader = function()
-      return {
+        },
         [51010704] = {
           Content = "让她继续睡。",
           ContentTC = "讓她繼續睡。",
@@ -214821,7 +218910,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB36546",
           NextDialogue = 51011032,
           SpeakNpcId = 700008
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51011032,
+    MaxKey = 51014216,
+    Loader = function()
+      return {
         [51011032] = {
           Content = "不过最近这位先生的言辞不像往常那样直白，就像对一个捉摸不透的梦产生了犹豫……",
           ContentTC = "不過最近這位先生的言辭不像往常那樣直白，就像對一個捉摸不透的夢產生了猶豫……",
@@ -215629,15 +219726,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB4369E",
           NextDialogue = 51012308,
           SpeakNpcId = 700383
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51012308,
-    MaxKey = 51015000,
-    Loader = function()
-      return {
+        },
         [51012308] = {
           Content = "“摄影师”……就是专门拍照的人？原来世界上还有这种职业啊。你拍过很多照片吗？",
           ContentTC = "「攝影師」……就是專門拍照的人？原來世界上還有這種職業啊。你拍過很多照片嗎？",
@@ -216407,7 +220496,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB56FD0",
           NextDialogue = 51014217,
           SpeakNpcId = 701283
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51014217,
+    MaxKey = 51017038,
+    Loader = function()
+      return {
         [51014217] = {
           Content = "天知道外面多少人在觊觎这样的机会，我却连摇摇指头都不用，躺在家里就能第二天来报道上班，我自己都觉得自己太不知足……",
           ContentTC = "天知道外面多少人在覬覦這樣的機會，我卻連搖搖指頭都不用，躺在家裡就能第二天來報導上班，我自己都覺得自己太不知足……",
@@ -217393,15 +221490,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           DialogueId = 51015000,
           GUID = "7FB5F070",
           SpeakNpcId = 701286
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51015001,
-    MaxKey = 51100023,
-    Loader = function()
-      return {
+        },
         [51015001] = {
           Content = "昨天太倒霉了！一分钱没赢，还亏了一瓶酒，哎！我跟你说，我今天手气特别好，肯定能赢钱。",
           ContentTC = "昨天太倒霉了！一分錢沒贏，還虧了一瓶酒，哎！我跟你說，我今天手氣特別好，肯定能贏錢。",
@@ -218278,7 +222367,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FB73ECC",
           NextDialogue = 51017039,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51017039,
+    MaxKey = 51100125,
+    Loader = function()
+      return {
         [51017039] = {
           Content = "唉……确是如此，你的见解令我受益匪浅。",
           ContentTC = "唉……確是如此，你的見解令我受益匪淺。",
@@ -219225,15 +223322,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FEC6D86",
           ImprPlusId = 1209,
           NextDialogue = 51100024
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51100024,
-    MaxKey = 51101078,
-    Loader = function()
-      return {
+        },
         [51100024] = {
           Content = "没想到你年纪轻轻，却是个知心人。人生中，总有几件事是不能退缩的。",
           ContentTC = "沒想到你年紀輕輕，卻是個知心人。人生中，總有幾件事是不能退縮的。",
@@ -220222,7 +224311,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FEC7E42",
           ImprPlusId = 1208,
           NextDialogue = 51100126
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51100126,
+    MaxKey = 51103001,
+    Loader = function()
+      return {
         [51100126] = {
           Content = "老先生认为生死都是太皓的安排，那么被飘零人救下自然也是白龙神君的旨意，从这个角度想，你理应坦然接受救命恩人是法外狂徒。",
           ContentTC = "老先生認為生死都是太皓的安排，那麼被飄零人救下自然也是白龍神君的旨意，從這個角度想，你理應坦然接受救命恩人是法外狂徒。",
@@ -221043,15 +225140,7 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           GUID = "7FED1A9C",
           NextDialogue = 51101079,
           SpeakNpcId = 700321
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51101079,
-    MaxKey = 51104048,
-    Loader = function()
-      return {
+        },
         [51101079] = {
           Content = "唔嗯……",
           ContentTC = "唔嗯……",
@@ -222134,7 +226223,15 @@ PlayAnimation{ActorId{700305},AnimationId{"Explain02_Start"},Duration{1}}
           DialogueId = 51103001,
           GUID = "7FEE561A",
           NextDialogue = 51103002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51103002,
+    MaxKey = 51105016,
+    Loader = function()
+      return {
         [51103002] = {
           Camera = "-231.298828,240.494141,220.422852,0.000012,-20.813593,-48.089558,35.000008,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "小仆从，什么声音？是什么东西在震？！",
@@ -223334,15 +227431,7 @@ MoveTo{ActorId{700324},TargetPoint{"P51104031White"},MoveSpeed{80},Visibility{"S
             [1] = "700328:Sigh_End",
             [2] = "100001:Think_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51104049,
-    MaxKey = 51105119,
-    Loader = function()
-      return {
+        },
         [51104049] = {
           Content = "小孩嘛，能吃多少？送就送了。当初我举目无亲在这街头闲逛，要不是馋这一口桂花糕让老爷子注意到我，收留我做了个学徒，恐怕也……",
           ContentTC = "小孩嘛，能吃多少？送就送了。當初我舉目無親在這街頭閒逛，要不是饞這一口桂花糕讓老爺子注意到我，收留我做了個學徒，恐怕也……",
@@ -224436,7 +228525,15 @@ MoveTo{_delay{3},ActorId{700324},TargetPoint{"P51104118White"},MoveSpeed{80},Vis
           TalkActionId = {
             [1] = "700329:Think_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51105017,
+    MaxKey = 51105501,
+    Loader = function()
+      return {
         [51105017] = {
           Content = "你的家人呢？",
           ContentTC = "你的家人呢？",
@@ -225506,15 +229603,7 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
           GUID = "7FEF6EFA",
           ImprPlusId = 1208,
           NextDialogue = 51105120
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51105120,
-    MaxKey = 51105902,
-    Loader = function()
-      return {
+        },
         [51105120] = {
           Camera = "-49.523438,-67.03125,140.350586,0.000003,-9.599905,56.198746,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "灵灵是很害怕虫子，它有好多会乱动的腿，拿在手上刺挠挠的……但是想到这是太爷爷和奶奶的共同回忆，灵灵好像也没有那么害怕了。",
@@ -226667,7 +230756,15 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
             [1] = "700356:Avoid",
             [2] = "700357:Avoid"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51105502,
+    MaxKey = 51107006,
+    Loader = function()
+      return {
         [51105502] = {
           Camera = "913.757812,-865.021484,276.827148,0.00001,-4.399905,137.398376,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "没错，每当我来到这里，都觉得内心被治愈了一样，所以我相信其他人也一定能重新打起精神来的。",
@@ -227668,15 +231765,7 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
           TalkActionId = {
             [1] = "701005:Talk01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51105903,
-    MaxKey = 51109024,
-    Loader = function()
-      return {
+        },
         [51105903] = {
           Content = "嘶……等等，我懂了，前辈这是在考验我的心性！",
           ContentTC = "嘶……等等，我懂了，前輩這是在考驗我的心性！",
@@ -228546,7 +232635,15 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
           GUID = "7FF0E72C",
           ImprPlusId = 1209,
           NextDialogue = 51107007
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51107007,
+    MaxKey = 51113015,
+    Loader = function()
+      return {
         [51107007] = {
           Content = "你好？",
           ContentTC = "你好？",
@@ -229453,15 +233550,7 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
           TalkActionId = {
             [1] = "701009:Sigh_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51109025,
-    MaxKey = 51116000,
-    Loader = function()
-      return {
+        },
         [51109025] = {
           Content = "没事，哭一哭把情绪宣泄出来也好。",
           ContentTC = "沒事，哭一哭把情緒宣洩出來也好。",
@@ -230337,7 +234426,15 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
           TalkActionId = {
             [1] = "701014:Give"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51113016,
+    MaxKey = 51118012,
+    Loader = function()
+      return {
         [51113016] = {
           Content = "（男人从怀里取出一根香，点燃后递到你的面前。）",
           ContentTC = "（男人從懷裡取出一根香，點燃後遞到你的面前。）",
@@ -231466,15 +235563,7 @@ SetVisibility{ActorId{700331},Visibility{"Hide"}}
             [1] = 51116001
           },
           SpeakNpcId = 701020
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51116001,
-    MaxKey = 51120022,
-    Loader = function()
-      return {
+        },
         [51116001] = {
           Content = "什么事？",
           ContentTC = "什麼事？",
@@ -232499,7 +236588,15 @@ MoveTo{ActorId{701023},TargetPoint{"YuXian_Leave_Target"},MoveSpeed{100},Visibil
           TalkActionId = {
             [1] = "701024:Talk02_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51118013,
+    MaxKey = 51123014,
+    Loader = function()
+      return {
         [51118013] = {
           Content = "（想想该怎么帮助她。）",
           ContentTC = "（想想該怎麼幫助她。）",
@@ -233455,15 +237552,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FF93E9C",
           NextDialogue = 51120023,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51120023,
-    MaxKey = 51125065,
-    Loader = function()
-      return {
+        },
         [51120023] = {
           Content = "诶？不敢很懂，只敢略懂，客人，小药师我只是做着一些小本生意，勉强在这黑市混口饭吃而已。",
           ContentTC = "誒？不敢很懂，只敢略懂，客人，小藥師我只是做著一些小本生意，勉強在這黑市混口飯吃而已。",
@@ -234400,7 +238489,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           TalkActionId = {
             [1] = "701032:Talk01_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51123015,
+    MaxKey = 51125605,
+    Loader = function()
+      return {
         [51123015] = {
           Content = "对老农我来说啊，吟诗作对就是消遣罢了，和赏花看戏没什么区别。",
           ContentTC = "對老農我來說啊，吟詩作對就是消遣罷了，和賞花看戲沒什麼區別。",
@@ -235374,15 +239471,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFC79FA",
           NextDialogue = 51125066,
           SpeakNpcId = 700366
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51125066,
-    MaxKey = 51126025,
-    Loader = function()
-      return {
+        },
         [51125066] = {
           Content = "喂，喂，怎么就生气了！冷静一点！今天可是我们的最后期限啊！",
           ContentTC = "喂，喂，怎麼就生氣了！冷靜一點！今天可是我們的最後期限啊！",
@@ -236174,7 +240263,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFCD292",
           NextDialogue = 51125606,
           SpeakNpcId = 701040
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51125606,
+    MaxKey = 51126503,
+    Loader = function()
+      return {
         [51125606] = {
           Content = "等客人在华胥发了财，可别忘了来我这再挑挑，选些纪念品带给亲朋好友啊！",
           ContentTC = "等客人在華胥發了財，可別忘了來我這再挑挑，選些紀念品帶給親朋好友啊！",
@@ -237009,15 +241106,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFD177A",
           NextDialogue = 51126026,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51126026,
-    MaxKey = 51126919,
-    Loader = function()
-      return {
+        },
         [51126026] = {
           Content = "哼……这就对了嘛，成为有龙氏是我的梦想……",
           ContentTC = "哼……這就對了嘛，成為有龍氏是我的夢想……",
@@ -237784,7 +241873,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFD65E6",
           NextDialogue = 51126504,
           SpeakNpcId = 701053
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51126504,
+    MaxKey = 51127319,
+    Loader = function()
+      return {
         [51126504] = {
           Content = "可我也没背下来大风九章啊……",
           ContentTC = "可我也沒背下來大風九章啊……",
@@ -238612,15 +242709,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFDAA26",
           NextDialogue = 51126920,
           SpeakNpcId = 701059
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51126920,
-    MaxKey = 51127718,
-    Loader = function()
-      return {
+        },
         [51126920] = {
           Content = "所以我每次都会回来，无论走了多远，我都会回来，你说，这里会不会就是我的家，不然我为什么会有如此安心的感觉？",
           ContentTC = "所以我每次都會回來，無論走了多遠，我都會回來，你說，這裡會不會就是我的家，不然我為什麼會有如此安心的感覺？",
@@ -239404,7 +243493,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFDEBC6",
           NextDialogue = 51127320,
           SpeakNpcId = 701063
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51127320,
+    MaxKey = 51128211,
+    Loader = function()
+      return {
         [51127320] = {
           Content = "但在名字之外，我又听到了它自己的声音，它在和我们说……",
           ContentTC = "但在名字之外，我又聽到了它自己的聲音，它在和我們說……",
@@ -240222,15 +244319,7 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
           GUID = "7FFE2D3C",
           NextDialogue = 51127719,
           SpeakNpcId = 701068
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51127719,
-    MaxKey = 51140076,
-    Loader = function()
-      return {
+        },
         [51127719] = {
           Content = "傻子才做呢，哈哈！我看啊，要做的是先把这些不守规矩的家伙们全清空。",
           ContentTC = "傻子才做呢，哈哈！我看啊，要做的是先把這些不守規矩的傢伙們全清空。",
@@ -241013,7 +245102,15 @@ MoveTo{ActorId{701086},TargetPoint{"quandoutong_show6"},MoveSpeed{100},Visibilit
             [1] = 51128212
           },
           SpeakNpcId = 701073
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51128212,
+    MaxKey = 51151062,
+    Loader = function()
+      return {
         [51128212] = {
           Content = "我压根不用逃，直接击退玄色狴犴都可以。",
           ContentTC = "我壓根不用逃，直接擊退玄色狴犴都可以。",
@@ -242136,15 +246233,7 @@ SEQ{ MoveTo{ActorId{701075},MoveSpeed{150},TargetPoint{"Targetpoint_20030907"}},
           TalkActionId = {
             [1] = "100001:ConfidentLToExplain_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51140077,
-    MaxKey = 51151411,
-    Loader = function()
-      return {
+        },
         [51140077] = {
           Camera = "-24.294922,12.818359,82.566406,0.000001,0.0,-178.519165,18.36294,75.471931,false,Manual,2.8,16:9 Digital Film",
           Content = "……我明白了！扶疏的姐姐救治的那个病人，不是尾生的妻子，而是尾生自己！他的妻子早就过世了，而他得了心病，一直以为自己的妻子还在身边！",
@@ -243462,7 +247551,15 @@ SEQ{ TurnTo{TurnToDescription{"701075:p(-20)"}}, LookAt{LookAtDescription{"70107
             [1] = "100001:AgreeHead",
             [2] = "200002:Confident_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51151063,
+    MaxKey = 51153055,
+    Loader = function()
+      return {
         [51151063] = {
           Content = "勇气可嘉，不愧是我看中的人，我这就……咦？",
           ContentTC = "勇氣可嘉，不愧是我看中的人，我這就……咦？",
@@ -244625,15 +248722,7 @@ LookAt{_delay{1},LookAtDescription{"900012:n(100001)"}}
             [1] = 51151412
           },
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51151412,
-    MaxKey = 51155229,
-    Loader = function()
-      return {
+        },
         [51151412] = {
           Content = "那么，能打开蛋壳给我看看吗？",
           ContentTC = "那麼，能打開蛋殼給我看看嗎？",
@@ -245765,7 +249854,15 @@ PlayAnimation{ActorId{100001},AnimationId{"Wave02_End"}}
           GUID = "800E6A16",
           NextDialogue = 51153056,
           SpeakNpcId = 701092
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51153056,
+    MaxKey = 51156301,
+    Loader = function()
+      return {
         [51153056] = {
           Camera = "388.880859,100.010376,1.513672,0.00003,10.692913,-163.316513,38.0,306.638,false,Manual,2.8,16:9 Digital Film",
           Content = "我……我知道了！",
@@ -246716,15 +250813,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "800FCEC2",
           NextDialogue = 51155230,
           SpeakNpcId = 200002
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51155230,
-    MaxKey = 51157002,
-    Loader = function()
-      return {
+        },
         [51155230] = {
           Content = "那也不是非做这种生意不可吧……如果真有什么难处，也许我可以帮你？",
           ContentTC = "那也不是非做這種生意不可吧……如果真有什麼難處，也許我可以幫你？",
@@ -247513,7 +251602,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80107EA2",
           NextDialogue = 51156302,
           SpeakNpcId = 701117
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51156302,
+    MaxKey = 51158112,
+    Loader = function()
+      return {
         [51156302] = {
           Content = "我们只是在讨论此事，你别一副我已经错了的语气，我只是说我看见过，真有个小贼，那贼不一定是自己亲自偷的，可能有别的办法……",
           ContentTC = "我們只是在討論此事，你別一副我已經錯了的語氣，我只是說我看見過，真有個小賊，那賊不一定是自己親自偷的，可能有別的辦法……",
@@ -248349,15 +252446,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8010F1A4",
           NextDialogue = 51157003,
           SpeakNpcId = 701124
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51157003,
-    MaxKey = 51158805,
-    Loader = function()
-      return {
+        },
         [51157003] = {
           Content = "我一吃，连连哈气了好几下，那入口之味，先是辣，辣的心肝脾胃一齐起飞，再是咸，最直接的味觉刺激舌尖，最后才是食材原本之味。",
           ContentTC = "我一吃，連連哈氣了好幾下，那入口之味，先是辣，辣的心肝脾胃一齊起飛，再是咸，最直接的味覺刺激舌尖，最後才是食材原本之味。",
@@ -249133,7 +253222,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8011A5F1",
           NextDialogue = 51158101,
           SpeakNpcId = 701129
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51158201,
+    MaxKey = 51159323,
+    Loader = function()
+      return {
         [51158201] = {
           Content = "你居然没去凑那同福饭馆的热闹？哼，我就知道顾客的眼睛终究是雪亮的！那些凑热闹的人，说白了都是不会吃，不懂吃的。",
           ContentTC = "你居然沒去湊那同福飯館的熱鬧？哼，我就知道顧客的眼睛終究是雪亮的！那些湊熱鬧的人，說白了都是不會吃，不懂吃的。",
@@ -249969,15 +254066,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80121972",
           NextDialogue = 51158806,
           SpeakNpcId = 701135
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51158806,
-    MaxKey = 51159912,
-    Loader = function()
-      return {
+        },
         [51158806] = {
           Content = "为了画出更好的翠屏雀，我只能亲自到野外，去观察那些雀儿的一举一动，直到我真的画出了一只完美的雀儿。",
           ContentTC = "為了畫出更好的翠屏雀，我只能親自到野外，去觀察那些雀兒的一舉一動，直到我真的畫出了一隻完美的雀兒。",
@@ -250754,7 +254843,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80126E6E",
           NextDialogue = 51159324,
           SpeakNpcId = 701141
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51159324,
+    MaxKey = 51160510,
+    Loader = function()
+      return {
         [51159324] = {
           Content = "嘿！现在看起来像模像样的，倒是真有几分修仙方术的意思了！",
           ContentTC = "嘿！現在看起來像模像樣的，倒是真有幾分修仙方術的意思了！",
@@ -251589,15 +255686,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51159912,
           GUID = "8012CF10",
           NextDialogue = 51159913
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51159913,
-    MaxKey = 51161302,
-    Loader = function()
-      return {
+        },
         [51159913] = {
           Content = "我现在这样，只是因为我没办法自己沉浸在悲伤里。你也看到了，我娘因为爹走了，现在谁的话也听不进去。",
           ContentTC = "我現在這樣，只是因為我沒辦法自己沉浸在悲傷裡。你也看到了，我娘因為爹走了，現在誰的話也聽不進去。",
@@ -252375,7 +256464,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8013312C",
           NextDialogue = 51160511,
           SpeakNpcId = 701154
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51160511,
+    MaxKey = 51162101,
+    Loader = function()
+      return {
         [51160511] = {
           Content = "你什么意思？",
           ContentTC = "你什麼意思？",
@@ -253194,15 +257291,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51161302,
           GUID = "8013B31C",
           NextDialogue = 51161303
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51161303,
-    MaxKey = 51162615,
-    Loader = function()
-      return {
+        },
         [51161303] = {
           Content = "港口消防……港口消防就是消防呀，还能是什么工作？就像普通的消防工作一样，哪里有火就扑灭哪里。",
           ContentTC = "港口消防……港口消防就是消防呀，還能是什麼工作？就像普通的消防工作一樣，哪裡有火就撲滅哪裡。",
@@ -253965,7 +258054,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80143632",
           NextDialogue = 51162102,
           SpeakNpcId = 701169
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51162102,
+    MaxKey = 51165003,
+    Loader = function()
+      return {
         [51162102] = {
           Content = "虽说的确有些要在西郊筹备的事情，也通知了一部分居民，但这投诉信还是纷迭而来……",
           ContentTC = "雖說的確有些要在西郊籌備的事情，也通知了一部分居民，但這投訴信還是紛迭而來……",
@@ -254789,15 +258886,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80148A86",
           NextDialogue = 51162616,
           SpeakNpcId = 701175
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51162616,
-    MaxKey = 51165510,
-    Loader = function()
-      return {
+        },
         [51162616] = {
           Content = "锦云谷全年温和，降水频繁，空气湿润，也有冬暖夏凉的美称，不似皓京这般温差明显，我冬日里来过一趟，冰刀子一样的风冷冷往脸上划。",
           ContentTC = "錦雲穀全年溫和，降水頻繁，空氣濕潤，也有冬暖夏涼的美稱，不似皓京這般溫差明顯，我冬日裡來過一趟，冰刀子一樣的風冷冷往臉上劃。",
@@ -255553,7 +259642,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51165003,
           GUID = "8016124E",
           ImprPlusId = 1209
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51165004,
+    MaxKey = 51165903,
+    Loader = function()
+      return {
         [51165004] = {
           Content = "我再钓一下看看能不能钓上琴谱。",
           ContentTC = "我再釣一下看看能不能釣上琴譜。",
@@ -256271,15 +260368,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51165510,
           GUID = "8016657C",
           SpeakNpcId = 700386
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51165511,
-    MaxKey = 51167206,
-    Loader = function()
-      return {
+        },
         [51165511] = {
           Content = "小仆从！上证据！",
           ContentTC = "小僕從！上證據！",
@@ -256938,7 +261027,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51165903,
           GUID = "8016A5F6",
           SpeakNpcId = 200002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51165904,
+    MaxKey = 51167532,
+    Loader = function()
+      return {
         [51165904] = {
           Content = "这位皎皎之民对风水一说的确颇有造诣，那请二位稍等，我将师兄放下便来挖坑。",
           ContentTC = "這位皎皎之民對風水一說的確頗有造詣，那請二位稍等，我將師兄放下便來挖坑。",
@@ -257684,15 +261781,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80177BBC",
           NextDialogue = 51167207,
           SpeakNpcId = 701181
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51167207,
-    MaxKey = 51168206,
-    Loader = function()
-      return {
+        },
         [51167207] = {
           Content = "这说得就是咱们灭火用的水龙车啊。",
           ContentTC = "這說得就是咱們滅火用的水龍車啊。",
@@ -258476,7 +262565,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51167532,
           GUID = "8017B138",
           NextDialogue = 51167533
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51167533,
+    MaxKey = 51169401,
+    Loader = function()
+      return {
         [51167533] = {
           Content = "不不不，我亲眼看到的，他真的很厉害，他可以左脚踩右脚在空中跳两下，还能在飞起来的时候转圈圈！",
           ContentTC = "不不不，我親眼看到的，他真的很厲害，他可以左腳踩右腳在空中跳兩下，還能在飛起來的時候轉圈圈！",
@@ -259312,15 +263409,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80181FCC",
           NextDialogue = 51168207,
           SpeakNpcName = "UI_NPC_Name_honglei_Sce"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51168207,
-    MaxKey = 51169903,
-    Loader = function()
-      return {
+        },
         [51168207] = {
           Content = "哟~那在外面念书可贵了吧？一年得花不少？",
           ContentTC = "喲~那在外面念書可貴了吧？一年得花不少？",
@@ -260065,7 +264154,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8018E3DA",
           NextDialogue = 51169402,
           SpeakNpcId = 701196
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51169402,
+    MaxKey = 51170307,
+    Loader = function()
+      return {
         [51169402] = {
           Content = "阿娘，我的眼睛都要睁到落泪了……怎么还没看见神君呢？",
           ContentTC = "阿娘，我的眼睛都要睜到落淚了……怎麼還沒看見神君呢？",
@@ -260877,15 +264974,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80193636",
           NextDialogue = 51169904,
           SpeakNpcId = 701201
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51169904,
-    MaxKey = 51171014,
-    Loader = function()
-      return {
+        },
         [51169904] = {
           Content = "这有些消息啊，还是不能让他们听着了。",
           ContentTC = "這有些訊息啊，還是不能讓他們聽著了。",
@@ -261665,7 +265754,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51170307,
           GUID = "8019787E",
           NextDialogue = 51170308
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51170308,
+    MaxKey = 51171605,
+    Loader = function()
+      return {
         [51170308] = {
           Content = "你瞧瞧你，分明和我差不多岁数，怎得说话和夫子一样！说什么闹市在外，静心其中，我要真有如此造诣，我早就……",
           ContentTC = "你瞧瞧你，分明和我差不多歲數，怎得說話和夫子一樣！說什麼鬧市在外，靜心其中，我要真有如此造詣，我早就……",
@@ -262489,15 +266586,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8019EC7C",
           NextDialogue = 51171015,
           SpeakNpcId = 701213
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51171015,
-    MaxKey = 51172116,
-    Loader = function()
-      return {
+        },
         [51171015] = {
           Content = "这本身也是我自己的问题，在我尚未想出解决办法之前，盲目告诉别人，也只是会让他们徒增烦忧罢了。",
           ContentTC = "這本身也是我自己的問題，在我尚未想出解決辦法之前，盲目告訴別人，也只是會讓他們徒增煩憂罷了。",
@@ -263275,7 +267364,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
             [2] = 51171609
           },
           SpeakNpcId = 701219
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51171606,
+    MaxKey = 51172805,
+    Loader = function()
+      return {
         [51171606] = {
           Content = "你认错人了。",
           ContentTC = "你認錯人了。",
@@ -264101,15 +268198,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51172116,
           GUID = "801AA148",
           NextDialogue = 51172117
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51172117,
-    MaxKey = 51173418,
-    Loader = function()
-      return {
+        },
         [51172117] = {
           Content = "需要用一种专门的器材，我们叫它芬氲测量仪，那种东西小巧的很，大概只有两枚铜钱大？",
           ContentTC = "需要用一種專門的器材，我們叫它芬氳測量儀，那種東西小巧的很，大概只有兩枚銅錢大？",
@@ -264885,7 +268974,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51172805,
           GUID = "801B1252",
           NextDialogue = 51172806
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51172806,
+    MaxKey = 51174204,
+    Loader = function()
+      return {
         [51172806] = {
           Content = "喏，你看，从这里往下面看。那些地上走的水里游的天上飞的，是不是都是小小的一个黑点点？",
           ContentTC = "喏，你看，從這裡往下面看。那些地上走的水裡游的天上飛的，是不是都是小小的一個黑點點？",
@@ -265693,15 +269790,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51173418,
           GUID = "801B76E4",
           NextDialogue = 51173419
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51173419,
-    MaxKey = 51174923,
-    Loader = function()
-      return {
+        },
         [51173419] = {
           Content = "（你按自己的心意处理了香料。）",
           ContentTC = "（你按自己的心意處理了香料。）",
@@ -266470,7 +270559,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801BF7D8",
           NextDialogue = 51174205,
           SpeakNpcId = 701253
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51174205,
+    MaxKey = 51175312,
+    Loader = function()
+      return {
         [51174205] = {
           Content = "不是有哥哥就够了吗……",
           ContentTC = "不是有哥哥就夠了嗎……",
@@ -267289,15 +271386,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51174923,
           GUID = "801C6DCE",
           NextDialogue = 51174924
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51174924,
-    MaxKey = 51175528,
-    Loader = function()
-      return {
+        },
         [51174924] = {
           Content = "这是内行的事情，你问一个阁内的师傅比问我靠谱。",
           ContentTC = "這是內行的事情，你問一個閣內的師傅比問我靠譜。",
@@ -268066,7 +272155,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801CADA0",
           NextDialogue = 51175313,
           SpeakNpcId = 700392
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51175313,
+    MaxKey = 51175755,
+    Loader = function()
+      return {
         [51175313] = {
           Content = "…………",
           ContentTC = "…………",
@@ -268909,15 +273006,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801CD110",
           NextDialogue = 51175529,
           SpeakNpcId = 700392
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51175529,
-    MaxKey = 51175928,
-    Loader = function()
-      return {
+        },
         [51175529] = {
           Content = "不敢当。于药理一道，扶疏只是初学者。今后烦请你们指教了。",
           ContentTC = "不敢當。於藥理一道，扶疏只是初學者。今後煩請你們指教了。",
@@ -269785,7 +273874,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801CF64E",
           NextDialogue = 51175756,
           SpeakNpcId = 701268
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51175756,
+    MaxKey = 51178011,
+    Loader = function()
+      return {
         [51175756] = {
           Content = "好吧……也不是不行。",
           ContentTC = "好吧……也不是不行。",
@@ -270667,15 +274764,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801D12B0",
           NextDialogue = 51175929,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51175929,
-    MaxKey = 51178150,
-    Loader = function()
-      return {
+        },
         [51175929] = {
           Content = "那是自然！你也知道最近的奉香大典吧？其实早年有些说法，就是奉香大典前我们会组织一场去椒兰村制香的活动。",
           ContentTC = "那是自然！你也知道最近的奉香大典吧？其實早年有些說法，就是奉香大典前我們會組織一場去椒蘭村製香的活動。",
@@ -271540,7 +275629,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801E686E",
           NextDialogue = 51178012,
           SpeakNpcId = 701274
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51178012,
+    MaxKey = 51178415,
+    Loader = function()
+      return {
         [51178012] = {
           Content = "你说的这个辩论我不懂，之前也没学过。",
           ContentTC = "你說的這個辯論我不懂，之前也沒學過。",
@@ -272432,15 +276529,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801E7F3C",
           NextDialogue = 51178151,
           SpeakNpcId = 701276
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51178151,
-    MaxKey = 51178643,
-    Loader = function()
-      return {
+        },
         [51178151] = {
           Content = "说到底，都是因为狴犴大人它……",
           ContentTC = "說到底，都是因為狴犴大人它……",
@@ -273280,7 +277369,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801EAAB6",
           NextDialogue = 51178416,
           SpeakNpcId = 701279
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51178416,
+    MaxKey = 51180201,
+    Loader = function()
+      return {
         [51178416] = {
           Content = "反正无论怎么样努力都要被质疑……我早就习惯了……",
           ContentTC = "反正無論怎麼樣努力都要被質疑……我早就習慣了……",
@@ -274134,15 +278231,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "801ED01E",
           NextDialogue = 51178644,
           SpeakNpcId = 701281
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51178644,
-    MaxKey = 51200096,
-    Loader = function()
-      return {
+        },
         [51178644] = {
           Content = "至于为什么他点火就旺其他人不行，这自然是他自己的功夫，但他非要说是自己到处行善积德，一颗赤子之心的缘故。",
           ContentTC = "至於為什麼他點火就旺其他人不行，這自然是他自己的功夫，但他非要說是自己到處行善積德，一顆赤子之心的緣故。",
@@ -274748,7 +278837,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           ContentTC = "好想去華胥之外的地方看看巫師啊。",
           DialogueId = 51180201,
           GUID = "801FCFBA"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51180202,
+    MaxKey = 51200193,
+    Loader = function()
+      return {
         [51180202] = {
           Content = "听说在海伯利亚帝国，会魔法的有龙氏可以身披黑色的斗篷，坐着大大的扫帚在夜空中穿行。",
           ContentTC = "聽說在海伯利亞帝國，會魔法的有龍氏可以身披黑色的斗篷，坐著大大的掃帚在夜空中穿行。",
@@ -275571,15 +279668,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           NextDialogue = 51200097,
           SpeakNpcId = 700405,
           SpeakNpcName = "UI_CMNpc_Name_LengMoGongRen"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200097,
-    MaxKey = 51200457,
-    Loader = function()
-      return {
+        },
         [51200097] = {
           Content = "那些人全是发车时间临近的，他们来不及去找艾森巴恩。",
           ContentTC = "那些人全是發車時間臨近的，他們來不及去找艾森巴恩。",
@@ -276360,7 +280449,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802C9FAA",
           NextDialogue = 51200194,
           SpeakNpcId = 200002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51200194,
+    MaxKey = 51200554,
+    Loader = function()
+      return {
         [51200194] = {
           Content = "别这么凶嘛，我来只是为了传句话——螺丝刀行会的会长想见你们。",
           ContentTC = "別這麼凶嘛，我來只是為了傳句話——螺絲刀行會的會長想見你們。",
@@ -277259,15 +281356,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700395:Confident_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200458,
-    MaxKey = 51200657,
-    Loader = function()
-      return {
+        },
         [51200458] = {
           Content = "老板大气！一口价成交，我再送您些小物当添头。",
           ContentTC = "老闆大氣！一口價成交，我再送您些小物當添頭。",
@@ -278181,7 +282270,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802CDAE4",
           NextDialogue = 51200555,
           SpeakNpcId = 700395
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51200555,
+    MaxKey = 51200832,
+    Loader = function()
+      return {
         [51200555] = {
           Content = "呜呜……好多钱飞走了，白晚上一定会做噩梦的。",
           ContentTC = "嗚嗚……好多錢飛走了，白晚上一定會做噩夢的。",
@@ -279084,15 +283181,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802CEBCA",
           NextDialogue = 51200658,
           SpeakNpcId = 700398
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200658,
-    MaxKey = 51200935,
-    Loader = function()
-      return {
+        },
         [51200658] = {
           Content = "（托兰还在兴奋不已地拍照，你却留意到一行列兵走了过来。你快速收起了相机，但已经来不及阻止托兰了。）",
           ContentTC = "（托蘭還在興奮不已地拍照，你卻留意到一行列兵走了過來。你快速收起了相機，但已經來不及阻止托蘭了。）",
@@ -279874,7 +283963,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802D0880",
           NextDialogue = 51200833,
           SpeakNpcId = 700409
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51200833,
+    MaxKey = 51201215,
+    Loader = function()
+      return {
         [51200833] = {
           Content = "烟熏大角鹿腿。",
           ContentTC = "煙燻大角鹿腿。",
@@ -280689,15 +284786,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802D1966",
           NextDialogue = 51200936,
           SpeakNpcId = 700413
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51200936,
-    MaxKey = 51201501,
-    Loader = function()
-      return {
+        },
         [51200936] = {
           Content = "才知道……艾森巴恩站长可能不是什么好人，好像在打着自己的算盘。",
           ContentTC = "才知道……艾森巴恩站長可能不是什麼好人，好像在打著自己的算盤。",
@@ -281467,7 +285556,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802D4756",
           NextDialogue = 51201216,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51201216,
+    MaxKey = 51201922,
+    Loader = function()
+      return {
         [51201216] = {
           Content = "华……胥……有点耳熟，是不是什么织星客的故乡？好像是很远的地方呢……",
           ContentTC = "華……胥……有點耳熟，是不是什麼織星客的故鄉？好像是很遠的地方呢……",
@@ -282278,15 +286375,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51201501,
           GUID = "802D7642",
           SpeakNpcId = 700509
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51201502,
-    MaxKey = 51202231,
-    Loader = function()
-      return {
+        },
         [51201502] = {
           Content = "没了……什么都没有了，最后陪着我的，只剩酒和一张车票……",
           ContentTC = "沒了……什麼都沒有了，最後陪著我的，只剩酒和一張車票……",
@@ -283057,7 +287146,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802DBB54",
           NextDialogue = 51201923,
           SpeakNpcId = 700503
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51201923,
+    MaxKey = 51202512,
+    Loader = function()
+      return {
         [51201923] = {
           Content = "天呐！我撞大奖了吗，这样的好事居然能够轮得到我？",
           ContentTC = "天吶！我撞大獎了嗎，這樣的好事居然能夠輪得到我？",
@@ -283869,15 +287966,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802DEE06",
           NextDialogue = 51202232,
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51202232,
-    MaxKey = 51202912,
-    Loader = function()
-      return {
+        },
         [51202232] = {
           Content = "当然！乐意之至！我一定会把这封信写到所有人都对他恨之入骨，就像我现在一样！",
           ContentTC = "當然！樂意之至！我一定會把這封信寫到所有人都對他恨之入骨，就像我現在一樣！",
@@ -284647,7 +288736,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802E1C20",
           NextDialogue = 51202517,
           SpeakNpcId = 700524
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51202513,
+    MaxKey = 51203406,
+    Loader = function()
+      return {
         [51202513] = {
           Content = "凭什么给你钱？",
           ContentTC = "憑什麼給你錢？",
@@ -285424,15 +289521,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802E5DC0",
           NextDialogue = 51202913,
           SpeakNpcId = 700529
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51202913,
-    MaxKey = 51204007,
-    Loader = function()
-      return {
+        },
         [51202913] = {
           Content = "我看并非如此。",
           ContentTC = "我看並非如此。",
@@ -286197,7 +290286,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802EAECC",
           NextDialogue = 51203407,
           SpeakNpcId = 700537
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51203407,
+    MaxKey = 51204604,
+    Loader = function()
+      return {
         [51203407] = {
           Content = "要来一根吗？上次帮一位老爷扶行李后他丢给我的。",
           ContentTC = "要來一根嗎？上次幫一位老爺扶行李後他丟給我的。",
@@ -287017,15 +291114,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51204007,
           GUID = "802F1166",
           SpeakNpcId = 701296
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51204008,
-    MaxKey = 51205508,
-    Loader = function()
-      return {
+        },
         [51204008] = {
           Content = "（用平民的方式打招呼。）",
           ContentTC = "（用平民的方式打招呼。）",
@@ -287797,7 +291886,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "802F7358",
           NextDialogue = 51204605,
           SpeakNpcId = 701303
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51204605,
+    MaxKey = 51206202,
+    Loader = function()
+      return {
         [51204605] = {
           Content = "只是我手里还差点钱凑车票……",
           ContentTC = "只是我手裡還差點錢湊車票……",
@@ -288610,15 +292707,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51205508,
           GUID = "803007A8",
           NextDialogue = 51205509
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51205509,
-    MaxKey = 51206723,
-    Loader = function()
-      return {
+        },
         [51205509] = {
           Content = "（哦……也许它获取的不只是盐分，更是生命的延续、是劳动的意义。）",
           ContentTC = "（哦……也許它獲取的不只是鹽分，更是生命的延續、是勞動的意義。）",
@@ -289383,7 +293472,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80307984",
           NextDialogue = 51206203,
           SpeakNpcId = 701320
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51206203,
+    MaxKey = 51207202,
+    Loader = function()
+      return {
         [51206203] = {
           Content = "口口声声说着自己怎么怎么好，也不想想是谁帮的他。",
           ContentTC = "口口聲聲說著自己怎麼怎麼好，也不想想是誰幫的他。",
@@ -290204,15 +294301,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51206723,
           GUID = "8030CEFE",
           SpeakNpcId = 701325
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51206724,
-    MaxKey = 51207803,
-    Loader = function()
-      return {
+        },
         [51206724] = {
           Content = "你态度太差了，不给你了。",
           ContentTC = "你態度太差了，不給你了。",
@@ -291064,7 +295153,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80311D94",
           NextDialogue = 51207203,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51207203,
+    MaxKey = 51208715,
+    Loader = function()
+      return {
         [51207203] = {
           Content = "呜啊！小仆从！你可算出来了！我还以为那个笑起来眯眯眼的男人要把你卖了呢，本来准备数到2000就进去救你的！",
           ContentTC = "嗚啊！小僕從！你可算出來了！我還以為那個笑起來瞇瞇眼的男人要把你賣了呢，本來準備數到2000就進去救你的！",
@@ -291902,15 +295999,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700430:TilteHead_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51207804,
-    MaxKey = 51209518,
-    Loader = function()
-      return {
+        },
         [51207804] = {
           Content = "你好，初次见面。",
           ContentTC = "你好，初次見面。",
@@ -292699,7 +296788,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "803215CE",
           NextDialogue = 51208716,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51208716,
+    MaxKey = 51210024,
+    Loader = function()
+      return {
         [51208716] = {
           Content = "回忆罗文的话。",
           ContentTC = "回憶羅文的話。",
@@ -293559,15 +297656,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51209518,
           GUID = "8032998C",
           NextDialogue = 51209519
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51209519,
-    MaxKey = 51210520,
-    Loader = function()
-      return {
+        },
         [51209519] = {
           Content = "是7啊……",
           ContentTC = "是7啊……",
@@ -294385,7 +298474,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8032EC90",
           NextDialogue = 51210025,
           SpeakNpcId = 700428
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51210025,
+    MaxKey = 51210951,
+    Loader = function()
+      return {
         [51210025] = {
           Content = "我*？关我什么事？她在外面也学了！",
           ContentTC = "我*？關我什麼事？她在外面也學了！",
@@ -295206,15 +299303,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "80333DF0",
           NextDialogue = 51210521,
           SpeakNpcName = "UI_Npc_Name_1.5_gongtou"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51210521,
-    MaxKey = 51211813,
-    Loader = function()
-      return {
+        },
         [51210521] = {
           Content = "偷东西的贼？你是说休是偷东西的贼？",
           ContentTC = "偷東西的賊？你是說休是偷東西的賊？",
@@ -296052,7 +300141,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "803384A6",
           NextDialogue = 51210952,
           SpeakNpcId = 700444
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51210952,
+    MaxKey = 51213012,
+    Loader = function()
+      return {
         [51210952] = {
           Content = "我有个主意！",
           ContentTC = "我有個主意！",
@@ -297047,15 +301144,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700447:Explain01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51211814,
-    MaxKey = 51213126,
-    Loader = function()
-      return {
+        },
         [51211814] = {
           Content = "不客气啦~这点小忙本魔王简直是信手拈来~小仆从，我们也快点回去找克罗格和休吧~",
           ContentTC = "不客氣啦～這點小忙本魔王簡直是信手拈來～小僕從，我們也快點回去找克羅格和休吧～",
@@ -297828,7 +301917,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8034D6C8",
           NextDialogue = 51213013,
           SpeakNpcId = 700450
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51213013,
+    MaxKey = 51213229,
+    Loader = function()
+      return {
         [51213013] = {
           Content = "就是你会成为更好、更大、更强的魔王的意思。",
           ContentTC = "就是你會成為更好、更大、更強的魔王的意思。",
@@ -298755,15 +302852,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
             [2] = 51213129
           },
           SpeakNpcId = 700457
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51213127,
-    MaxKey = 51214096,
-    Loader = function()
-      return {
+        },
         [51213127] = {
           Content = "既然白喜欢，之后就买一台。",
           ContentTC = "既然白喜歡，之後就買一台。",
@@ -299647,7 +303736,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700460:Talk01_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51213230,
+    MaxKey = 51214193,
+    Loader = function()
+      return {
         [51213230] = {
           Content = "（西顿转身离开了休息室。在他推门出去前，似乎嘴里念叨着什么……但是你离得有些远，没听清楚。）",
           ContentTC = "（西頓轉身離開了休息室。在他推門出去前，似乎嘴裡唸叨著什麼……但你離得有些遠，沒聽清楚。）",
@@ -300432,15 +304529,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           TalkActionId = {
             [1] = "700467:Talk01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51214097,
-    MaxKey = 51215099,
-    Loader = function()
-      return {
+        },
         [51214097] = {
           Content = "他利用身份和人做生意，肯定是中饱私囊，赚了个盆满钵满。可是我们的锻铁工兄弟们呢？每天吃也吃不好，穿也穿不好。",
           ContentTC = "他利用身份和人做生意，肯定是在中飽私囊，賺得盆滿缽滿。可是我們的鍛鐵工兄弟們呢？每天吃也吃不好，穿也穿不好。",
@@ -301241,7 +305330,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "8035988A",
           NextDialogue = 51214194,
           SpeakNpcId = 700400
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51214194,
+    MaxKey = 51215196,
+    Loader = function()
+      return {
         [51214194] = {
           Content = "很高兴与你相识，新人……不，我的朋友。",
           ContentTC = "很高興與你相識，新人……不，我的朋友。",
@@ -301934,15 +306031,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51215099,
           GUID = "80362D2E",
           SpeakNpcId = 100402
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51215100,
-    MaxKey = 51215299,
-    Loader = function()
-      return {
+        },
         [51215100] = {DialogueId = 51215100, GUID = "80362D58"},
         [51215101] = {
           Content = "这里，这个声音好熟悉。",
@@ -302594,7 +306683,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51215196,
           GUID = "80363D18",
           SpeakNpcId = 100401
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51215197,
+    MaxKey = 51300401,
+    Loader = function()
+      return {
         [51215197] = {
           Content = "那么，我曾经亲爱的战友，艾森巴恩站长大人，为了庆祝您抵达百花车站任职十年，我们汽笛沙龙排练了一场戏剧，传播您的功绩，希望您能喜欢。",
           ContentTC = "那麼，我曾經親愛的戰友，艾森巴恩站長大人，為了慶祝您抵達百花車站任職十年，我們汽笛沙龍排練了一場戲劇，傳播您的功績，希望您能喜歡。",
@@ -303247,15 +307344,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 51215299,
           GUID = "80364DFE",
           SpeakNpcId = 100001
-        }
-      }
-    end
-  },
-  {
-    MinKey = 51215300,
-    MaxKey = 60060202,
-    Loader = function()
-      return {
+        },
         [51215300] = {
           Content = "狩月人，你们是不是一直在盯着天上的月亮，却忘记了一些基本的常识。没有人能够讨所有人喜欢。",
           ContentTC = "狩月人，你們是不是一直在盯著天上的月亮，卻忘記了一些基本的常識？沒有人能夠討所有人喜歡。",
@@ -303919,7 +308008,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           ContentTC = "傳頌會當年撤退時在附近埋下了不少地雷，搜尋時多注意腳下。",
           DialogueId = 51300401,
           GUID = "806CD80A"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 51300501,
+    MaxKey = 60149009,
+    Loader = function()
+      return {
         [51300501] = {
           Content = "这几个布娃娃还蛮新的，扔这多可惜啊，我给女儿带回去一个吧。",
           ContentTC = "這幾個布娃娃還蠻新的，扔這多可惜啊，我給女兒帶回去一個吧。",
@@ -304896,15 +308993,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           SpeakNpcId = 200002,
           VoiceName = "voice/$Locale$/story/0/600602/965ABAE4",
           bTurnOffVoice = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 60060203,
-    MaxKey = 70011101,
-    Loader = function()
-      return {
+        },
         [60060203] = {
           Content = "说起来，这个目标到底是什么人啊……值这么多钱又神神秘秘的，该不会是什么大人物吧？",
           ContentTC = "說起來，這個目標到底是什麽人啊……值這麽多錢又神神秘秘的，該不會是什麽大人物吧？",
@@ -305655,6 +309744,72 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "968E3218",
           VoiceName = "sfx/boss/Lianhuo/vo_$Locale$_skill03"
         },
+        [60140601] = {
+          DialogueId = 60140601,
+          Duration = 3,
+          GUID = "968E415A",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_BattleStart"
+        },
+        [60140602] = {
+          DialogueId = 60140602,
+          Duration = 3,
+          GUID = "968E4184",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_Condemn"
+        },
+        [60140603] = {
+          DialogueId = 60140603,
+          Duration = 3,
+          GUID = "968E41AE",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_BattleEnd"
+        },
+        [60140604] = {
+          DialogueId = 60140604,
+          Duration = 3,
+          GUID = "968E41D8",
+          VoiceName = "sfx/boss/Hengmeng/vo_$Locale$_Skill07"
+        },
+        [60140701] = {
+          Content = "我编织的摇篮里，摇曳着无可比拟的幸福。",
+          DialogueId = 60140701,
+          Duration = 5,
+          GUID = "968E51C2",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_BattleStart"
+        },
+        [60140702] = {
+          Content = "请别挣扎……我会永远、永远保护你们。",
+          DialogueId = 60140702,
+          Duration = 5,
+          GUID = "968E51EC",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_ChangeState"
+        },
+        [60140703] = {
+          Content = "为什么一定要走？",
+          DialogueId = 60140703,
+          Duration = 3,
+          GUID = "968E5216",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_Condemn"
+        },
+        [60140704] = {
+          Content = "别打碎……我的……摇篮……",
+          DialogueId = 60140704,
+          Duration = 4,
+          GUID = "968E5240",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_BattleEnd"
+        },
+        [60140705] = {
+          Content = "……晚安。",
+          DialogueId = 60140705,
+          Duration = 3,
+          GUID = "968E526A",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_Skill04"
+        },
+        [60140706] = {
+          Content = "我将献予你……幸福、宽恕与爱。",
+          DialogueId = 60140706,
+          Duration = 5,
+          GUID = "968E5294",
+          VoiceName = "sfx/boss/Yidai/vo_$Locale$_Skill10"
+        },
         [60149001] = {
           Content = "打打打打打劫，唔……这家伙看起来好猛，溜了溜了。",
           ContentTC = "打打打打打劫，唔……這傢伙看起來好猛，溜了溜了。",
@@ -305735,7 +309890,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "9693A4CA",
           SpeakNpcId = 920001,
           VoiceName = "voice/$Locale$/char/Dajiebai/vo_be_hit_heavy_r03"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 60149010,
+    MaxKey = 70016402,
+    Loader = function()
+      return {
         [60149010] = {
           Content = "笨笨笨蛋，追不上我吧，桀桀桀桀桀桀~",
           ContentTC = "笨笨笨蛋，追不上我吧，桀桀桀桀桀桀~",
@@ -306758,15 +310921,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           Duration = 5,
           GUID = "AF43F442",
           SpeakNpcId = 102021
-        }
-      }
-    end
-  },
-  {
-    MinKey = 70011201,
-    MaxKey = 71001202,
-    Loader = function()
-      return {
+        },
         [70011201] = {
           Camera = "460.416016,1822.310425,211.930038,0.000008,-4.800414,169.194534,35.0,100000.0,false,Manual,2.8,16:9 Digital Film",
           Content = "艾克的档案\n年龄：19\n症状：失明\n艾克是独自来修普诺斯之家的，不知道他的父母是不忍心看到孩子的结局，还是单纯的狠心。居然任由一个盲人独自来到冰湖城。\n……\n他说想看书，但我这里只有无趣冗长的医学典籍，即使这样他也没有嫌弃。我读着书，他坐在一旁听，就这样度过了一天。\n……\n我听到艾克在梦里呼唤他父亲的名字。\n……\n我在弗莱格桑行省找到了艾克的父亲，他没注意到我，只是专注地哼着摇篮曲，哄着他怀里的人族婴儿入睡。\n……\n我去买了些用盲文撰写的书，艾克开心地说谢谢父亲，我本想告诉他我不是，但最后只能艰难地嗯了一声然后匆匆离开了病房。\n……",
@@ -307471,7 +311626,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 70016402,
           Duration = 5,
           GUID = "AF4759F4"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 70016501,
+    MaxKey = 71002203,
+    Loader = function()
+      return {
         [70016501] = {
           Camera = "29.942383,-19.513672,525.364014,0.000019,28.799376,-80.196136,15.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "不见天日的潮声岩穴反而能催生出大型的发光植物，这就是生命对于光明的永恒向往吗？",
@@ -308323,15 +312486,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71001202,
           GUID = "B1BE7AB4",
           SpeakNpcId = 800006
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71001301,
-    MaxKey = 71004501,
-    Loader = function()
-      return {
+        },
         [71001301] = {
           Content = "依贝蕾所说，这里就是我们曾经的家，可我却一点印象都没有……",
           ContentTC = "依貝蕾所說，這裡就是我們曾經的家，可我卻一點印象都沒有……",
@@ -308999,7 +313154,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B1BF1EEE",
           NextDialogue = 71002204,
           SpeakNpcId = 100001
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 71002204,
+    MaxKey = 71005303,
+    Loader = function()
+      return {
         [71002204] = {
           Content = "需要，我非常需要一个人替我上工，不花钱的那种！唉……可惜根本没有这种好事！",
           ContentTC = "需要，我非常需要一個人替我上工，不花錢的那種！唉……可惜根本沒有這種好事！",
@@ -309830,15 +313993,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71004501,
           GUID = "B1C097F2",
           SpeakNpcId = 800006
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71004502,
-    MaxKey = 71006516,
-    Loader = function()
-      return {
+        },
         [71004502] = {
           Content = "（不详的化身终于降临于此，击败它后再回收物资吧。）",
           ContentTC = "（不詳的化身終於降臨於此，擊敗它後再回收物資吧。）",
@@ -310501,7 +314656,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71005303,
           GUID = "B1C11B86",
           SpeakNpcId = 818042
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 71005304,
+    MaxKey = 71007401,
+    Loader = function()
+      return {
         [71005304] = {
           Content = "内城的家伙一个比一个有钱啊，几个月不愁吃喝喽。",
           ContentTC = "內城的傢伙一個比一個有錢啊，幾個月不愁吃喝嘍。",
@@ -311406,15 +315569,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           },
           SpeakNpcId = 818060,
           bForbidSkipOptions = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71006517,
-    MaxKey = 71009102,
-    Loader = function()
-      return {
+        },
         [71006517] = {
           Content = "恭喜你答对了！这是为你准备的豪华奖品，请拿好～",
           ContentTC = "恭喜你答對了！這是為你準備的豪華獎品，請拿好～",
@@ -312111,7 +316266,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71007401,
           GUID = "B1C273BA",
           SpeakNpcId = 800006
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 71007501,
+    MaxKey = 72001901,
+    Loader = function()
+      return {
         [71007501] = {
           Content = "别抢了别抢了，都被你们抢完了我还卖什么啊！有没有人来帮帮我！",
           ContentTC = "別搶了別搶了，都被你們搶完了我還賣什麼啊！有沒有人來幫幫我！",
@@ -312977,15 +317140,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           DialogueId = 71009102,
           GUID = "B1C38ACC",
           SpeakNpcId = 800006
-        }
-      }
-    end
-  },
-  {
-    MinKey = 71009103,
-    MaxKey = 72004705,
-    Loader = function()
-      return {
+        },
         [71009103] = {
           Content = "（这里暂时安全了，趁现在解救魔灵吧。）",
           ContentTC = "（這裡暫時安全了，趁現在解救魔靈吧。）",
@@ -313922,7 +318077,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           NextDialogue = 72001902,
           Scripts = "PlayAnimation{Sync{true},Duration{1},ActorId{820000},AnimationId{\"Wuyou_Born\"}}",
           bAllowClickSkipScript = false
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 72001902,
+    MaxKey = 72006502,
+    Loader = function()
+      return {
         [72001902] = {
           Content = "哼哼，大家都坐在一起，只有它跑开了。",
           ContentTC = "哼哼，大家都坐在一起，面有它跑開了。",
@@ -315207,15 +319370,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B44197EA",
           Scripts = "PlayAnimation{ActorId{820000},AnimationId{\"Wuyou_Disappear\"}}",
           bAllowClickSkipScript = false
-        }
-      }
-    end
-  },
-  {
-    MinKey = 72004801,
-    MaxKey = 72101603,
-    Loader = function()
-      return {
+        },
         [72004801] = {
           Camera = "196.204834,-2.952148,87.243896,0.0,-7.999989,179.200043,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           ContentTC = "{空格}",
@@ -316290,7 +320445,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B442BEBC",
           NextDialogue = 72006503,
           SpeakNpcId = 820000
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 72006503,
+    MaxKey = 72202101,
+    Loader = function()
+      return {
         [72006503] = {
           Content = "乐园里好玩的东西真不少呀，我们下个地方见~",
           ContentTC = "樂園裡好玩的東西真不少呀，我們下個地方見~",
@@ -317413,15 +321576,7 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           Scripts = "PlayAnimation{ActorId{830001},AnimationId{\"Wuyou_Agree\"}}",
           SpeakNpcId = 830001,
           bAllowClickSkipScript = false
-        }
-      }
-    end
-  },
-  {
-    MinKey = 72101604,
-    MaxKey = 80004103,
-    Loader = function()
-      return {
+        },
         [72101604] = {
           DialogueId = 72101604,
           DialoguePanelType = "AllHide",
@@ -318155,7 +322310,15 @@ TurnTo{TurnToDescription{"701091:p(-180)"}},   PlayAnimation{ActorId{100001},Ani
           GUID = "B4C01932",
           NextDialogue = 72202102,
           Scripts = "PlayAnimation{Sync{true},Duration{1},ActorId{240110},AnimationId{\"Wuyou_Born\"}}"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 72202102,
+    MaxKey = 80010315,
+    Loader = function()
+      return {
         [72202102] = {
           Content = "世间千万事流转，我且遍游自逍遥～",
           ContentTC = "世間千萬事流轉，我且遍遊自逍遙～",
@@ -319361,15 +323524,7 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           NextDialogue = 80004104,
           SpeakNpcId = 700142,
           VoiceName = "voice/$Locale$/story/1201/120114/C8482926"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80004104,
-    MaxKey = 80020320,
-    Loader = function()
-      return {
+        },
         [80004104] = {
           Content = "等我给空白的部分涂上颜色，也许它就会动起来啦。",
           ContentTC = "等我給空白的部分塗上顏色，也許它就會動起來啦。",
@@ -320063,7 +324218,15 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           DialogueId = 80010315,
           GUID = "C84C244E",
           VoiceName = "voice/$Locale$/inv/Fuluo/003/C84C244E"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80010316,
+    MaxKey = 80030213,
+    Loader = function()
+      return {
         [80010316] = {
           Content = "到那天，我们就可以像这样，邀来最优秀的画师，来为我们画一幅家族肖像。像那些可爱的三口之家一样。",
           DialogueId = 80010316,
@@ -321016,15 +325179,7 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           },
           GUID = "C8528DC0",
           SpeakNpcId = 93102
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80020401,
-    MaxKey = 80040119,
-    Loader = function()
-      return {
+        },
         [80020401] = {
           Camera = "106.860352,-6.606262,134.715088,0.0,-0.99996,-137.196014,30.0,125.0,false,Manual,2.8,16:9 Digital Film",
           Content = "谢谢邀请，嗯，谢谢。",
@@ -321948,7 +326103,15 @@ PlayFacial{_delay{0.5},ActorId{211001},FacialId{"Smile01"}}
           TalkActionId = {
             [1] = "94202:Sit_Talk01_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80030214,
+    MaxKey = 80040415,
+    Loader = function()
+      return {
         [80030214] = {
           Content = "有爱，但不多。",
           ContentTC = "有愛，但不多。",
@@ -323197,15 +327360,7 @@ CameraMoveTo{TargetPosition{"-178.94751,-87.67041,150.519897,-0.000519,-4.804505
           SpeakNpcId = 790007,
           ToFinalCameraBlendTime = 10,
           VoiceName = "voice/$Locale$/inv/Heitao/001/C85F3E06"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80040120,
-    MaxKey = 80050308,
-    Loader = function()
-      return {
+        },
         [80040120] = {
           Camera = "-13.283691,10.45752,179.854492,-0.000762,-22.994616,-151.191467,40.0,306.072357,false,DoNotOverride,1.2,16:9 Digital Film",
           Content = "很小的时候有人教导我，食物仅仅是用来果腹的工具。美味的食物只会让人沉溺于无意义的享乐，而我不需要味觉这种东西。",
@@ -324683,7 +328838,15 @@ CameraMoveTo{TargetPosition{"-6.992676,87.786133,149.375549,0.002281,-24.6068,-1
 }]],
           SpeakNpcId = 790060,
           VoiceName = "voice/$Locale$/inv/Heitao/004/C85F6E96"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80040416,
+    MaxKey = 80050459,
+    Loader = function()
+      return {
         [80040416] = {
           Camera = "-225.149414,36.097168,86.482788,0.002315,-11.20821,41.174503,35.000008,373.138092,false,Manual,2.993798,16:9 Digital Film",
           Content = "我们没有真正的区别。为什么我总是下意识地保护你……就好像这是我的本能一样？",
@@ -326035,15 +330198,7 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
           NextDialogue = 80050311,
           SpeakNpcId = 790017,
           VoiceName = "voice/$Locale$/inv/Feina/003/C865C5A8"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80050309,
-    MaxKey = 80060328,
-    Loader = function()
-      return {
+        },
         [80050309] = {
           Content = "太阳——你好！",
           ContentTC = "太陽——你好！",
@@ -327042,7 +331197,15 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
             [1] = "790017:Explain02_Start"
           },
           VoiceName = "voice/$Locale$/inv/Feina/004/C865DE6E"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80050460,
+    MaxKey = 80070126,
+    Loader = function()
+      return {
         [80050460] = {
           Content = "原来……是这样啊……菲娜全都明白了。",
           ContentTC = "原來……是這樣啊……菲娜全都明白了。",
@@ -328397,15 +332560,7 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
           NextDialogue = 80060329,
           SpeakNpcId = 95101,
           VoiceName = "voice/$Locale$/inv/Songlu/003/C86C3190"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80060329,
-    MaxKey = 80080128,
-    Loader = function()
-      return {
+        },
         [80060329] = {
           Content = "世界上有那么多魔灵，帅气的，可爱的……为什么我的同伴非榛子不可呢？",
           ContentTC = "世界上有那麼多魔靈，帥氣的，可愛的……為什麼我的同伴非榛子不可呢？",
@@ -329483,7 +333638,15 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
             [1] = "790016:Disagree"
           },
           VoiceName = "voice/$Locale$/inv/Xibi/001/C872790C"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80070127,
+    MaxKey = 80080323,
+    Loader = function()
+      return {
         [80070127] = {
           Camera = "-5.173111,14.265663,123.404297,0.000001,4.199979,-175.594803,35.000008,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "我说的是，“运气好的人”哦。",
@@ -331014,15 +335177,7 @@ CameraMoveTo{TargetPosition{"-194.081055,279.682129,195.641724,0.00232,-16.00859
             [2] = "790004:Explain02_End"
           },
           VoiceName = "voice/$Locale$/inv/Saiqi/001/C878E200"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80080129,
-    MaxKey = 80090320,
-    Loader = function()
-      return {
+        },
         [80080129] = {
           Camera = "-330.722656,-239.585709,105.560547,0.000012,0.0,51.204903,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……你不觉得这很好笑，很残忍吗？",
@@ -332251,7 +336406,15 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           Scripts = "SEQ{LookAt{LookAtDescription{\"790004:n(790004)\"}},LookAt{_delay{2},LookAtDescription{\"790004:n(790005)\"}}}",
           SpeakNpcId = 790004,
           VoiceName = "voice/$Locale$/inv/Saiqi/003/C87901FE"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80080324,
+    MaxKey = 80100100,
+    Loader = function()
+      return {
         [80080324] = {
           Camera = "-96.466797,191.58667,114.650391,0.000046,4.999999,-93.795868,32.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……五成希望。",
@@ -333459,15 +337622,7 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           DialogueId = 80090320,
           GUID = "C87F6A20",
           NextDialogue = 80090321
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80090321,
-    MaxKey = 80110106,
-    Loader = function()
-      return {
+        },
         [80090321] = {
           Content = "怎么突然……救命，住口啊，尴尬死了！",
           ContentTC = "怎麼突然……救命，住口啊，尷尬死了！",
@@ -334306,7 +338461,15 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           DialogueId = 80100100,
           GUID = "C885AEA8",
           VoiceName = "voice/$Locale$/inv/Shuimu/001/C885AEA8"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80100101,
+    MaxKey = 80110324,
+    Loader = function()
+      return {
         [80100101] = {
           Camera = "106.860352,-6.606262,131.715088,0.0,-0.799959,-137.395889,30.0,125.0,false,Manual,2.8,16:9 Digital Film",
           Content = "终于收到了你的邀请，自从我到达这里已经过去许久，我原本还在想，你到底要让我这个漂泊的调香师等到什么时候。",
@@ -335831,15 +339994,7 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
           NextDialogue = 80110107,
           SpeakNpcId = 93101,
           VoiceName = "voice/$Locale$/inv/Linen/001/C88C1844"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80110107,
-    MaxKey = 80120331,
-    Loader = function()
-      return {
+        },
         [80110107] = {
           Content = "……我就知道，无事献殷勤，一定图谋不轨。",
           ContentTC = "……我就知道，無事獻殷勤，一定圖謀不軌。",
@@ -336982,7 +341137,15 @@ TurnTo{TurnToDescription{"790006:n(790004)"}}
             [1] = "93101:Sit_Talk03_End"
           },
           VoiceName = "voice/$Locale$/inv/Linen/003/C88C3C08"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80110325,
+    MaxKey = 80130110,
+    Loader = function()
+      return {
         [80110325] = {
           Content = "……直到她在冰湖城看到我时抖得像条畏畏缩缩的鹅，她喊我也从“琳恩”变成了“琳恩长官”，我就知道，她和我一样，都回不去了。",
           ContentTC = "……直到她在冰湖城看到我時抖得像條畏畏縮縮的鵝，她喊我也從「琳恩」變成了「琳恩長官」，我就知道，她和我一樣，都回不去了。",
@@ -338692,15 +342855,7 @@ LookAt{LookAtDescription{"790019:p(P33010202)"}},
             [1] = "93301:Sit_DisagreeHead"
           },
           VoiceName = "voice/$Locale$/inv/Maer/003/C892A5CE"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80120332,
-    MaxKey = 80130413,
-    Loader = function()
-      return {
+        },
         [80120332] = {
           Content = "而且你听出来没有，臭老头对自己的过去明明充满了怀念与自得，我总觉得他并不完全是讨厌老家的混乱才离开那里的。",
           ContentTC = "而且你聽出來沒有，臭老頭對自己的過去明明充滿了懷念與自得，我總覺得他並不完全是討厭老家的混亂才離開那裡的。",
@@ -339872,7 +344027,15 @@ LookAt{LookAtDescription{"790019:p(P33010202)"}},
             [1] = "93103:Sit_DisagreeHead"
           },
           VoiceName = "voice/$Locale$/inv/Yeer/001/C898EA2C"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80130111,
+    MaxKey = 80140158,
+    Loader = function()
+      return {
         [80130111] = {
           Content = "怕什么，你看{性别：他|她}又不吃人，像正常对待小朋友那样说话就好了。",
           ContentTC = "怕什麼，你看{性别:他|她}又不吃人，像正常對待小朋友那樣說話就好了。",
@@ -341474,15 +345637,7 @@ LookAt{LookAtDescription{"790019:p(P33010202)"}},
             [2] = "790023:n(790024)"
           },
           VoiceName = "voice/$Locale$/inv/Yeer/004/C8991BE2"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80130414,
-    MaxKey = 80140338,
-    Loader = function()
-      return {
+        },
         [80130414] = {
           Camera = "138.503418,-201.674438,112.0,0.000002,-2.799927,155.996429,35.0,100000.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "我没有什么憋在心里的，但是我觉得耶尔有。",
@@ -342739,7 +346894,15 @@ PlayAnimation{ActorId{790036},AnimationId{"Explain02_End"},Duration{1},_click{fa
           SpeakNpcId = 790034,
           SpeakNpcName = "UI_CMNpc_Name_UproarAudience",
           VoiceName = "voice/$Locale$/inv/Tuosi/001/C89F5AAC"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80140159,
+    MaxKey = 80150112,
+    Loader = function()
+      return {
         [80140159] = {
           Camera = "-1232.833984,-169.477966,838.933594,0.000135,49.99144,76.002792,15.0,100.0,false,Manual,2.8,16:9 Digital Film",
           Content = "不……我不是……",
@@ -344177,15 +348340,7 @@ PlayAnimation{_delay{2},ActorId{790041},AnimationId{"Think_End"},Duration{1},_cl
           SpeakNpcId = 100336,
           SpeakNpcName = "UI_Npc_Name_XiaoLianjin",
           VoiceName = "voice/$Locale$/inv/Tuosi/003/C89F7834"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80140339,
-    MaxKey = 80160118,
-    Loader = function()
-      return {
+        },
         [80140339] = {
           Camera = "-94.440186,-1.264404,77.296875,0.000404,36.399063,-23.382465,14.951323,125.0,false,DoNotOverride,2.8,16:9 Digital Film",
           Content = "……我知道。",
@@ -345294,7 +349449,15 @@ MoveTo{ActorId{790025},MoveSpeed{80},TargetPoint{"P790029"}}
           SpeakNpcId = 790044,
           ToFinalCameraBlendTime = 15,
           VoiceName = "voice/$Locale$/inv/Lise/001/C8A5BBC0"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80150113,
+    MaxKey = 80160341,
+    Loader = function()
+      return {
         [80150113] = {
           Camera = "-28.686066,121.959473,136.35405,0.000194,-1.994627,-75.695625,35.000008,189.677307,false,Manual,5.0,16:9 Digital Film",
           Content = "你一定从来没有迟到过吧。",
@@ -347082,15 +351245,7 @@ CameraMoveTo{TargetPosition{"-46.92395,-890.245117,476.808594,0.000113,-11.39855
           },
           ToFinalCameraBlendTime = 8,
           VoiceName = "voice/$Locale$/inv/Haier/001/C8AC255C"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80160119,
-    MaxKey = 80170154,
-    Loader = function()
-      return {
+        },
         [80160119] = {
           Camera = "-65.366943,-360.875,145.677734,0.000188,-1.99826,138.407349,28.136471,451.476898,false,DoNotOverride,10.496961,16:9 Digital Film",
           Content = "（海尔法意味深长地看了一眼酒吧大厅里的机械齿轮，很显然，她能够察觉到机械结构的另一端联结着被精心隐藏的秘密。）",
@@ -348073,7 +352228,15 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           NextDialogue = 80160342,
           SpeakNpcId = 93201,
           VoiceName = "voice/$Locale$/inv/Haier/003/C8AC49F2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80160342,
+    MaxKey = 80170343,
+    Loader = function()
+      return {
         [80160342] = {
           Content = "很不幸，我终究还是逐渐忘却了这只是一个狡猾调香师为我调配的幻觉，我习惯并且接受了——这就是我本来的生活。",
           ContentTC = "很不幸，我終究還是逐漸忘卻了這只是一個狡猾調香師為我調配的幻覺，我習慣並且接受了——這就是我本來的生活。",
@@ -349251,15 +353414,7 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           NextDialogue = 80170155,
           SpeakNpcId = 91502,
           VoiceName = "voice/$Locale$/inv/Nifu/001/C8B293E4"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80170155,
-    MaxKey = 80180220,
-    Loader = function()
-      return {
+        },
         [80170155] = {
           Content = "死亡对于生命而言，并不总是一位恶客。有时，它也是温柔的。就像植物开始结果时凋零的花瓣一般，终结是为了新的开始。",
           ContentTC = "死亡對於生命而言，並不總是一位惡客。有時，它也是溫柔的。就像植物開始結果時凋零的花瓣一般，終點是為了新的開始。",
@@ -350171,7 +354326,15 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
             [1] = "91502:Sit_AgreeHead"
           },
           VoiceName = "voice/$Locale$/inv/Nifu/003/C8B2B2E6"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80170344,
+    MaxKey = 80190001,
+    Loader = function()
+      return {
         [80170344] = {
           Content = "我们人类啊，只要活着，就总是会做出一些错误的选择。有时是因为目光短浅，有时是因为心存侥幸，有时则是明知故犯。",
           ContentTC = "我們人類啊，只要活著，就總是會做出一些錯誤的選擇。有時是因為目光短淺，有時是因為心存僥倖，有時則是明知故犯。",
@@ -351487,15 +355650,7 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           NextDialogue = 80180221,
           SpeakNpcId = 790045,
           VoiceName = "voice/$Locale$/inv/Dafu/002/C8B90758"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80180221,
-    MaxKey = 80200008,
-    Loader = function()
-      return {
+        },
         [80180221] = {
           Camera = "44.922852,-289.09082,141.619141,0.000184,-3.598758,107.796936,30.000002,298.325684,false,Manual,2.8,16:9 Digital Film",
           Content = "我拒绝，军团长。我拒绝按照院长的吩咐参加激化实验——因为，我不想成为第二个艾米莉亚·加斯顿。",
@@ -352673,7 +356828,15 @@ MoveTo{ActorId{790055},TargetPoint{"Move_H"},MoveSpeed{80},Visibility{"Show"}}
           ContentTC = "白吃白喝那我就不客氣啦，有便宜不佔純傻瓜嘛。",
           DialogueId = 80190001,
           GUID = "C8BF4C0A"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80190101,
+    MaxKey = 80200156,
+    Loader = function()
+      return {
         [80190101] = {
           Camera = "184.82782,72.338623,127.99707,0.000026,1.199654,-136.185898,35.0,125.0,false,Disable,2.8,16:9 Digital Film",
           DialogueId = 80190101,
@@ -353867,15 +358030,7 @@ PlayAnimation{_delay{11.5},ActorId{790053},AnimationId{"Baiheng_Story_Special03_
             [1] = "790053:Talk02_Start"
           },
           VoiceName = "voice/$Locale$/inv/Fushu/001/C8C5B5D0"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80200009,
-    MaxKey = 80210108,
-    Loader = function()
-      return {
+        },
         [80200009] = {
           Camera = "330.082214,-1013.532104,415.926758,0.000049,-15.199328,108.205627,45.0,1011.382263,false,DoNotOverride,1.2,16:9 Digital Film",
           Content = "正巧，我已读了半晌书，是该休息的时候了。",
@@ -355173,7 +359328,15 @@ CameraMoveTo{TargetPosition{"-551.471924,-865.434082,360.678711,0.000064,-15.199
           },
           ToFinalCameraBlendTime = 15,
           VoiceName = "voice/$Locale$/inv/Fushu/002/C8C5CE18"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80200157,
+    MaxKey = 80210301,
+    Loader = function()
+      return {
         [80200157] = {
           Content = "我在如今版本的《草木精要》中从未见过这样的记录，或许是抄写遗漏，倒是可以补录。",
           ContentTC = "我在如今版本的《草木精要》中從未見過這樣的記錄，或許是抄寫遺漏，倒是可以補錄。",
@@ -356974,15 +361137,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80210109,
           SpeakNpcId = 790066,
           VoiceName = "voice/$Locale$/inv/Kezhou/001/C8CC2ED8"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80210109,
-    MaxKey = 80210466,
-    Loader = function()
-      return {
+        },
         [80210109] = {
           Content = "你为什么要走？",
           ContentTC = "你為什麼要走？",
@@ -358168,7 +362323,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           Scripts = "PlayAnimation{ActorId{790071},AnimationId{\"Sit_Idle_Loop\"},Sync{true}}",
           ToFinalCameraBlendTime = 10,
           VoiceName = "voice/$Locale$/inv/Kezhou/003/C8CC4E82"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80210302,
+    MaxKey = 80220226,
+    Loader = function()
+      return {
         [80210302] = {
           Content = "至于酒食，更是极为精细。以至于提起侠客，总是感觉他们好酒，大块吃肉。而如果一个侠客明言不喝酒，就多少觉得他的剑意少了三分老辣。",
           ContentTC = "至於酒食，更是極為精細。以至於提起俠客，總是感覺他們好酒，大塊吃肉。而如果一個俠客明言不喝酒，就多少覺得他的劍意少了三分老辣。",
@@ -359491,15 +363654,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 80210466,
           GUID = "C8CC6994",
           VoiceName = "voice/$Locale$/inv/Kezhou/004/C8CC6994"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80210467,
-    MaxKey = 80220440,
-    Loader = function()
-      return {
+        },
         [80210467] = {
           DialogueId = 80210467,
           Duration = 1,
@@ -360275,7 +364430,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80220227,
           SpeakNpcName = "UI_Npc_Name_240024",
           VoiceName = "voice/$Locale$/inv/Yuming/002/C8D2AAD4"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80220227,
+    MaxKey = 80230240,
+    Loader = function()
+      return {
         [80220227] = {
           Content = "言尽于此，汝其慎思。",
           ContentTC = "言盡於此，汝其慎思。",
@@ -361283,15 +365446,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80220441,
           SpeakNpcId = 790072,
           VoiceName = "voice/$Locale$/inv/Yuming/004/C8D2CDF0"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80220441,
-    MaxKey = 80240114,
-    Loader = function()
-      return {
+        },
         [80220441] = {
           Content = "嗷呜！",
           ContentTC = "嗷嗚！",
@@ -362067,7 +366222,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80230241,
           SpeakNpcId = 790077,
           VoiceName = "voice/$Locale$/inv/Zhiliu/002/C8D915C0"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80230241,
+    MaxKey = 80240317,
+    Loader = function()
+      return {
         [80230241] = {
           Content = "要是没有救我的那位医师，我现在已经是黄土之下的一缕亡魂了。对死人来说，钱还能花到哪里去呢？",
           ContentTC = "要是沒有救我的那位醫師，我現在已經是黃土之下的一縷亡魂了。對死人來說，錢還能花到哪裡去呢？",
@@ -363056,15 +367219,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80240115,
           SpeakNpcId = 790082,
           VoiceName = "voice/$Locale$/inv/Suyi/001/C8DF69B4"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80240115,
-    MaxKey = 80250222,
-    Loader = function()
-      return {
+        },
         [80240115] = {
           Content = "小苏年年都要买，买了之后又不开心，唐叔都看在眼里，担心着呢。",
           ContentTC = "小蘇年年都要買，買了之後又不開心，唐叔都看在眼裡，擔心著呢。",
@@ -363843,7 +367998,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80240318,
           SpeakNpcId = 790085,
           VoiceName = "voice/$Locale$/inv/Suyi/003/C8DF8B02"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80240318,
+    MaxKey = 80250349,
+    Loader = function()
+      return {
         [80240318] = {
           Content = "……好吧！那你快点说，好不容易回来一趟，我真的赶时间。",
           ContentTC = "……好吧！那你快點說，好不容易回來一趟，我真的趕時間。",
@@ -364858,15 +369021,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80250223,
           SpeakNpcId = 790052,
           VoiceName = "voice/$Locale$/inv/Kami/002/14171DFC"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80250223,
-    MaxKey = 80260302,
-    Loader = function()
-      return {
+        },
         [80250223] = {
           Content = "姐姐，旅行？那是什么？姐姐也去吗？",
           ContentTC = "姐姐，旅行？那是什麼？姐姐也去嗎？",
@@ -365648,7 +369803,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80250350,
           SpeakNpcId = 790052,
           VoiceName = "voice/$Locale$/inv/Kami/003/141732D2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80250350,
+    MaxKey = 80270110,
+    Loader = function()
+      return {
         [80250350] = {
           Content = "我也没想到呢，当年的无心之举，竟然保下了一位未来的长官。",
           ContentTC = "我也沒想到呢，當年的無心之舉，竟然保下了一位未來的長官。",
@@ -366660,15 +370823,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 80260303,
           SpeakNpcId = 790088,
           VoiceName = "voice/$Locale$/inv/Fuluo/003/C8EC59CC"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80260303,
-    MaxKey = 80270325,
-    Loader = function()
-      return {
+        },
         [80260303] = {
           Content = "芙罗蒂娅殿下，日安。",
           ContentTC = "芙羅蒂婭殿下，日安。",
@@ -367433,7 +371588,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "C8F2A2EC",
           NextDialogue = 80270111,
           SpeakNpcId = 790093
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80270111,
+    MaxKey = 80280227,
+    Loader = function()
+      return {
         [80270111] = {
           Content = "小姑娘扑在花丛上，小心翼翼地张开双手，就在她张开手的瞬间，无数蝴蝶从周围的花丛中飞起，在空中组成了一片斑斓的画卷。",
           ContentTC = "小姑娘撲在花叢上，小心翼翼地張開雙手，就在她張開手的瞬間，無數蝴蝶從周圍的花叢中飛起，在空中組成了一片斑斕的畫卷。",
@@ -368341,15 +372504,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           IsBlack = 1,
           NextDialogue = 80270326,
           SpeakNpcName = "UI_Npc_Name_Aware"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80270326,
-    MaxKey = 80290132,
-    Loader = function()
-      return {
+        },
         [80270326] = {
           Content = "然而骑士的攻击太孱弱了，伤不到魔王分毫，很快便在对决中败下阵来。",
           ContentTC = "然而騎士的攻擊太孱弱了，傷不到魔王分毫，很快便在對決中敗下陣來。",
@@ -369048,7 +373203,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "C8F91EBE",
           NextDialogue = 80280228,
           SpeakNpcId = 790094
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80280228,
+    MaxKey = 80290338,
+    Loader = function()
+      return {
         [80280228] = {
           Content = "只是一些不值钱的东西而已，他的那些笔记和照片，除了我这个老头子，还有谁会稀罕？",
           ContentTC = "只是一些不值錢的東西而已，他的那些筆記和照片，除了我這個老頭子，還有誰會稀罕？",
@@ -369690,6 +373853,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290101] = {
           Content = "还不错嘛。你的宅子、调酒台、这里的一切陈设……比我想象中的豪华多了。",
+          ContentTC = "還不錯嘛。你的宅子、調酒台、這裡的一切陳設……比我想像中的豪華多了。",
           DialogueId = 80290101,
           GUID = "C8FF72B2",
           NextDialogue = 80290102,
@@ -369697,6 +373861,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290102] = {
           Content = "唔——朗姆酒搭配了橙皮和杏仁糖浆，品味也不错……不过可惜了，天冷的时候，要是能有杯热饮就更好了。",
+          ContentTC = "唔——朗姆酒搭配了橙皮和杏仁糖漿，品味也不錯……不過可惜了，天冷的時候，要是能有杯熱飲就更好了。",
           DialogueId = 80290102,
           GUID = "C8FF72DC",
           NextOptions = {
@@ -369707,12 +373872,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290103] = {
           Content = "我好像没有邀请过你……",
+          ContentTC = "我好像沒有邀請過你……",
           DialogueId = 80290103,
           GUID = "C8FF7306",
           NextDialogue = 80290104
         },
         [80290104] = {
           Content = "呀，怎么露出这样的表情。我进来了，你也没有拒绝，这不就是邀请吗？",
+          ContentTC = "呀，怎麼露出這樣的表情。我進來了，你也沒有拒絕，這不就是邀請嗎？",
           DialogueId = 80290104,
           GUID = "C8FF7330",
           NextDialogue = 80290108,
@@ -369720,12 +373887,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290105] = {
           Content = "你是怎么进来的？",
+          ContentTC = "你是怎麼進來的？",
           DialogueId = 80290105,
           GUID = "C8FF735A",
           NextDialogue = 80290106
         },
         [80290106] = {
           Content = "你、是、怎、么、进、来、的——",
+          ContentTC = "你、是、怎、麼、進、來、的——",
           DialogueId = 80290106,
           GUID = "C8FF7384",
           NextDialogue = 80290107,
@@ -369733,6 +373902,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290107] = {
           Content = "话说得也太无情了，你这样可是会把天聊死的。",
+          ContentTC = "話說得也太無情了，你這樣可是會把天聊死的。",
           DialogueId = 80290107,
           GUID = "C8FF73AE",
           NextDialogue = 80290108,
@@ -369740,6 +373910,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290108] = {
           Content = "……",
+          ContentTC = "……",
           DialogueId = 80290108,
           GUID = "C8FF73D8",
           NextDialogue = 80290109,
@@ -369747,6 +373918,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290109] = {
           Content = "好了好了，气氛别那么僵硬嘛。我这次可不是空手来的，还给你准备了见面礼呢。",
+          ContentTC = "好了好了，氣氛別那麼僵硬嘛。我這次可不是空手來的，還給你準備了見面禮呢。",
           DialogueId = 80290109,
           GUID = "C8FF7402",
           NextDialogue = 80290110,
@@ -369754,6 +373926,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290110] = {
           Content = "喏，你看。",
+          ContentTC = "喏，你看。",
           DialogueId = 80290110,
           GUID = "C8FF742C",
           NextDialogue = 80290111,
@@ -369761,12 +373934,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290111] = {
           Content = "卡嘉取出一个拇指大小的“磁暴机”。磁暴机滋滋响了两下。",
+          ContentTC = "卡嘉取出一個拇指大小的「磁暴機」。磁暴機滋滋響了兩下。",
           DialogueId = 80290111,
           GUID = "C8FF7456",
           NextDialogue = 80290112
         },
         [80290112] = {
           Content = "送我的？谢啦，小东西还挺别致的。",
+          ContentTC = "送我的？謝啦，小東西還挺別致的。",
           DialogueId = 80290112,
           GUID = "C8FF7480",
           NextDialogue = 80290113,
@@ -369774,6 +373949,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290113] = {
           Content = "你就没有其他想说的？",
+          ContentTC = "你就沒有其他想說的？",
           DialogueId = 80290113,
           GUID = "C8FF74AA",
           NextDialogue = 80290114,
@@ -369781,6 +373957,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290114] = {
           Content = "……？",
+          ContentTC = "……？",
           DialogueId = 80290114,
           GUID = "C8FF74D4",
           NextDialogue = 80290115,
@@ -369788,6 +373965,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290115] = {
           Content = "这可是我精心准备的礼物啊——别看它只有这~么一点大，但可足以把你，连同这栋漂亮的大房子一起噼里啪啦炸成碎片呢！",
+          ContentTC = "這可是我精心準備的禮物啊——別看它只有這~麼一點大，但可足以把你，連同這棟漂亮的大房子一起噼里啪啦炸成碎片呢！",
           DialogueId = 80290115,
           GUID = "C8FF74FE",
           NextDialogue = 80290116,
@@ -369795,6 +373973,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290116] = {
           Content = "那就请你加油吧，卡嘉女士！我为你鼓掌。",
+          ContentTC = "那就請你加油吧，卡嘉女士！我為你鼓掌。",
           DialogueId = 80290116,
           GUID = "C8FF7528",
           NextDialogue = 80290117,
@@ -369802,6 +373981,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290117] = {
           Content = "……",
+          ContentTC = "……",
           DialogueId = 80290117,
           GUID = "C8FF7552",
           NextDialogue = 80290118,
@@ -369809,6 +373989,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290118] = {
           Content = "哎呀，没吓到你呢，真是太遗憾了。",
+          ContentTC = "哎呀，沒嚇到你呢，真是太遺憾了。",
           DialogueId = 80290118,
           GUID = "C8FF757C",
           NextDialogue = 80290119,
@@ -369816,6 +373997,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290119] = {
           Content = "在百花车站和极光号，你做事总是另有预谋。所以，我想你不至于在这里毫无意义地杀戮。",
+          ContentTC = "在百花車站和極光號，你做事總是另有預謀。所以，我想你不至於在這裡毫無意義地殺戮。",
           DialogueId = 80290119,
           GUID = "C8FF75A6",
           NextDialogue = 80290120,
@@ -369823,6 +374005,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290120] = {
           Content = "哦~？你怎么就能笃定，你的死亡没有这个价值呢？",
+          ContentTC = "哦~？你怎麼就能篤定，你的死亡沒有這個價值呢？",
           DialogueId = 80290120,
           GUID = "C8FF75D0",
           NextDialogue = 80290121,
@@ -369830,6 +374013,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290121] = {
           Content = "……？",
+          ContentTC = "……？",
           DialogueId = 80290121,
           GUID = "C8FF75FA",
           NextDialogue = 80290122,
@@ -369837,6 +374021,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290122] = {
           Content = "哎呀，开个玩笑。我说来给你送见面礼的，当然就真的是送见面礼喽。",
+          ContentTC = "哎呀，開個玩笑。我說來給你送見面禮的，當然就真的是送見面禮嘍。",
           DialogueId = 80290122,
           GUID = "C8FF7624",
           NextDialogue = 80290123,
@@ -369844,6 +374029,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290123] = {
           Content = "再给我调一杯吧……唔，喝些什么好呢？还是要朗姆酒吧，搭配黄油、糖浆，要是能有肉桂就好了……",
+          ContentTC = "再給我調一杯吧……唔，喝些什麼好呢？還是要朗姆酒吧，搭配黃油、糖漿，要是能有肉桂就好了……",
           DialogueId = 80290123,
           GUID = "C8FF764E",
           NextDialogue = 80290124,
@@ -369851,6 +374037,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290124] = {
           Content = "等等等等，还是我自己来吧，一杯美妙的鸡尾酒，除了合适的材料，一定还要有完美的配比。今天让你来见识一下我的手艺。",
+          ContentTC = "等等等等，還是我自己來吧，一杯美妙的雞尾酒，除了合適的材料，一定還要有完美的配比。今天讓你來見識一下我的手藝。",
           DialogueId = 80290124,
           GUID = "C8FF7678",
           NextDialogue = 80290125,
@@ -369858,12 +374045,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290125] = {
           Content = "卡嘉在吧台找齐食材，自己调了一杯酒。",
+          ContentTC = "卡嘉在吧台找齊食材，自己調了一杯酒。",
           DialogueId = 80290125,
           GUID = "C8FF76A2",
           NextDialogue = 80290126
         },
         [80290126] = {
           Content = "看好了，我给你变个魔术。",
+          ContentTC = "看好了，我給你變個魔術。",
           DialogueId = 80290126,
           GUID = "C8FF76CC",
           NextDialogue = 80290127,
@@ -369871,12 +374060,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290127] = {
           Content = "卡嘉把微型“磁暴机”放进杯子，酒液滋一声冒出热气，香味弥散开来。",
+          ContentTC = "卡嘉把微型「磁暴機」放進杯子，酒液滋一聲冒出熱氣，香味彌散開來。",
           DialogueId = 80290127,
           GUID = "C8FF76F6",
           NextDialogue = 80290128
         },
         [80290128] = {
           Content = "暖呼呼的热黄油朗姆酒做好了。尝尝？",
+          ContentTC = "暖呼呼的熱黃油朗姆酒做好了。嘗嘗？",
           DialogueId = 80290128,
           GUID = "C8FF7720",
           NextOptions = {
@@ -369887,12 +374078,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290129] = {
           Content = "尝一小口",
+          ContentTC = "嘗一小口",
           DialogueId = 80290129,
           GUID = "C8FF774A",
           NextDialogue = 80290130
         },
         [80290130] = {
           Content = "怎么样，味道不错吧。是不是比那些冷得发苦的酒要好多了？",
+          ContentTC = "怎麼樣，味道不錯吧。是不是比那些冷得發苦的酒要好多了？",
           DialogueId = 80290130,
           GUID = "C8FF7774",
           NextDialogue = 80290131,
@@ -369900,6 +374093,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290131] = {
           Content = "不过真想不到，我还以为你不会喝我的酒呢……你这人还蛮有意思的嘛。",
+          ContentTC = "不過真想不到，我還以為你不會喝我的酒呢……你這人還蠻有意思的嘛。",
           DialogueId = 80290131,
           GUID = "C8FF779E",
           NextDialogue = 80290134,
@@ -369907,20 +374101,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290132] = {
           Content = "拒绝",
+          ContentTC = "拒絕",
           DialogueId = 80290132,
           GUID = "C8FF77C8",
           NextDialogue = 80290133
-        }
-      }
-    end
-  },
-  {
-    MinKey = 80290133,
-    MaxKey = 90050205,
-    Loader = function()
-      return {
+        },
         [80290133] = {
           Content = "不喝吗？是觉得喝了神弃者同盟的酒，让你有失身份，还是担心我在酒里下毒？",
+          ContentTC = "不喝嗎？是覺得喝了神棄者同盟的酒，讓你有失身份，還是擔心我在酒裡下毒？",
           DialogueId = 80290133,
           GUID = "C8FF77F2",
           NextDialogue = 80290134,
@@ -369928,6 +374116,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290134] = {
           Content = "不，我只是在好奇，你这么大费周章地忙了一通，是为什么呢？",
+          ContentTC = "不，我只是在好奇，你這麼大費周章地忙了一通，是為什麼呢？",
           DialogueId = 80290134,
           GUID = "C8FF781C",
           NextDialogue = 80290135,
@@ -369935,6 +374124,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290135] = {
           Content = "好吧，看来你更喜欢开门见山的说话方式。",
+          ContentTC = "好吧，看來你更喜歡開門見山的說話方式。",
           DialogueId = 80290135,
           GUID = "C8FF7846",
           NextDialogue = 80290136,
@@ -369942,6 +374132,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290136] = {
           Content = "那我就直说了，你愿不愿意加入神弃者同盟，和我们成为并肩作战的同伴？",
+          ContentTC = "那我就直說了，你願不願意加入神棄者同盟，和我們成為並肩作戰的同伴？",
           DialogueId = 80290136,
           GUID = "C8FF7870",
           NextDialogue = 80290137,
@@ -369949,6 +374140,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290137] = {
           Content = "太幼稚了，我可不是会被一个玩具随随便便骗走的小孩子。",
+          ContentTC = "太幼稚了，我可不是會被一個玩具隨隨便便騙走的小孩子。",
           DialogueId = 80290137,
           GUID = "C8FF789A",
           NextDialogue = 80290138,
@@ -369956,6 +374148,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290138] = {
           Content = "哈哈哈，我还从来没听过有人把磁暴机称作“玩具”的呢。一般人光是看到就已经害怕得开始发抖，或者抱头鼠窜了。这样看来，你和我果然很合得来。",
+          ContentTC = "哈哈哈，我還從來沒聽過有人把磁暴機稱作「玩具」的呢。一般人光是看到就已經害怕得開始發抖，或者抱頭鼠竄了。這樣看來，你和我果然很合得來。",
           DialogueId = 80290138,
           GUID = "C8FF78C4",
           NextDialogue = 80290139,
@@ -369963,6 +374156,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290139] = {
           Content = "这个小家伙和磁暴机是一个原理造出来的，但只能用来加热饮品。",
+          ContentTC = "這個小傢伙和磁暴機是一個原理造出來的，但只能用來加熱飲品。",
           DialogueId = 80290139,
           GUID = "C8FF78EE",
           NextDialogue = 80290140,
@@ -369970,6 +374164,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290140] = {
           Content = "不得不说，海伯利亚炼金院里还勉强有几个不那么草包的家伙。",
+          ContentTC = "不得不說，海伯利亞煉金院裡還勉強有幾個不那麼草包的傢伙。",
           DialogueId = 80290140,
           GUID = "C8FF7918",
           NextDialogue = 80290141,
@@ -369977,6 +374172,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290141] = {
           Content = "可惜他们把仅存的脑容量都用在发明战争机器上了……你看，只要稍稍调转方向，磁暴机马上就能变成造福可怜人的好东西。",
+          ContentTC = "可惜他們把僅存的腦容量都用在發明戰爭機器上了……你看，只要稍稍調轉方向，磁暴機馬上就能變成造福可憐人的好東西。",
           DialogueId = 80290141,
           GUID = "C8FF7942",
           NextDialogue = 80290142,
@@ -369984,6 +374180,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290142] = {
           Content = "谁不想在冬天喝上一杯暖和的呢，你说是不是？",
+          ContentTC = "誰不想在冬天喝上一杯暖和的呢，你說是不是？",
           DialogueId = 80290142,
           GUID = "C8FF796C",
           NextDialogue = 80290143,
@@ -369991,19 +374188,22 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290143] = {
           Content = "哎呀呀，是时候该走了。这个小东西就留给你吧，这样你每次喝到热饮就总会想起我——神弃者同盟期待你的加入。",
+          ContentTC = "哎呀呀，是時候該走了。這個小東西就留給你吧，這樣你每次喝到熱飲就總會想起我——神棄者同盟期待你的加入。",
           DialogueId = 80290143,
           GUID = "C8FF7996",
           NextDialogue = 80290144,
           SpeakNpcId = 793203
         },
         [80290144] = {
-          Content = "对了，希望我们下次见面时，你能向我问好，而不是说“你是怎么进来的”这种让人伤心的话。",
+          Content = "对了，希望我们下次见面时，你能向我问好，而不是说“我好像没有邀请过你”“你是怎么进来的”这种让人伤心的话。",
+          ContentTC = "對了，希望我們下次見面時，你能向我問好，而不是說「你是怎麼進來的」這種讓人傷心的話。",
           DialogueId = 80290144,
           GUID = "C8FF79C0",
           SpeakNpcId = 793203
         },
         [80290201] = {
           Content = "又见面了。最近过得怎么样，有没有什么新鲜事？",
+          ContentTC = "又見面了。最近過得怎麼樣，有沒有什麼新鮮事？",
           DialogueId = 80290201,
           GUID = "C8FF831A",
           NextDialogue = 80290202,
@@ -370011,6 +374211,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290202] = {
           Content = "你又来干什么？",
+          ContentTC = "你又來幹什麼？",
           DialogueId = 80290202,
           GUID = "C8FF8344",
           NextDialogue = 80290203,
@@ -370018,6 +374219,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290203] = {
           Content = "唔，只是碰巧路过，想着你这里的酒不错，以及看看你有没有回心转意。",
+          ContentTC = "唔，只是碰巧路過，想著你這裡的酒不錯，以及看看你有沒有回心轉意。",
           DialogueId = 80290203,
           GUID = "C8FF836E",
           NextDialogue = 80290204,
@@ -370025,6 +374227,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290204] = {
           Content = "如果你有这个意愿，我可以代表神弃者同盟向你发出正式的邀约。",
+          ContentTC = "如果你有這個意願，我可以代表神棄者同盟向你發出正式的邀約。",
           DialogueId = 80290204,
           GUID = "C8FF8398",
           NextOptions = {
@@ -370034,12 +374237,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290205] = {
           Content = "没有这个必要。",
+          ContentTC = "沒有這個必要。",
           DialogueId = 80290205,
           GUID = "C8FF83C2",
           NextDialogue = 80290206
         },
         [80290206] = {
           Content = "这么抗拒吗，比起我们，我以为你会更讨厌帝国十三军团。",
+          ContentTC = "這麼抗拒嗎，比起我們，我以為你會更討厭帝國十三軍團。",
           DialogueId = 80290206,
           GUID = "C8FF83EC",
           NextDialogue = 80290207,
@@ -370047,6 +374252,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290207] = {
           Content = "毕竟世上恶人千千万，可不是个个都顶着神弃者同盟的名号的，你说对不对？",
+          ContentTC = "畢竟世上惡人千千萬，可不是個個都頂著神棄者同盟的名號的，你說對不對？",
           DialogueId = 80290207,
           GUID = "C8FF8416",
           NextDialogue = 80290208,
@@ -370054,6 +374260,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290208] = {
           Content = "比起我，我以为你们会更愿意把注意力放到帝国军团身上。",
+          ContentTC = "比起我，我以為你們會更願意把注意力放到帝國軍團身上。",
           DialogueId = 80290208,
           GUID = "C8FF8440",
           NextDialogue = 80290209,
@@ -370061,6 +374268,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290209] = {
           Content = "哦，仇敌永远不会比伙伴更值得关注，更何况是一位像你这样……勇敢仗义、敢想敢做的同伴。",
+          ContentTC = "哦，仇敵永遠不會比夥伴更值得關注，更何況是一位像你這樣……勇敢仗義、敢想敢做的同伴。",
           DialogueId = 80290209,
           GUID = "C8FF846A",
           NextDialogue = 80290210,
@@ -370068,12 +374276,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290210] = {
           Content = "卡嘉捧起酒喝了一口。",
+          ContentTC = "卡嘉捧起酒喝了一口。",
           DialogueId = 80290210,
           GUID = "C8FF8494",
           NextDialogue = 80290211
         },
         [80290211] = {
           Content = "{nickname}，在你眼里，我是什么样的人呢？",
+          ContentTC = "{nickname}，在你眼裡，我是什麼樣的人呢？",
           DialogueId = 80290211,
           GUID = "C8FF84BE",
           NextOptions = {
@@ -370083,12 +374293,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290212] = {
           Content = "反正不是好人。",
+          ContentTC = "反正不是好人。",
           DialogueId = 80290212,
           GUID = "C8FF84E8",
           NextDialogue = 80290213
         },
         [80290213] = {
           Content = "唔，虽然我确实称不上好人，但从你这里听到，还真是有些令人失望。上次我们聊得挺愉快的，我以为你会有些更积极的评价呢。",
+          ContentTC = "唔，雖然我確實稱不上好人，但從你這裡聽到，還真是有些令人失望。上次我們聊得挺愉快的，我以為你會有些更積極的評價呢。",
           DialogueId = 80290213,
           GUID = "C8FF8512",
           NextDialogue = 80290214,
@@ -370096,6 +374308,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290214] = {
           Content = "不如这样，我们来玩个小游戏，看看我和你，究竟谁更像好人。",
+          ContentTC = "不如這樣，我們來玩個小遊戲，看看我和你，究竟誰更像好人。",
           DialogueId = 80290214,
           GUID = "C8FF853C",
           NextDialogue = 80290215,
@@ -370103,6 +374316,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290215] = {
           Content = "听着，如果我出五千银币，用来换你的一条腿，你会怎么选？",
+          ContentTC = "聽著，如果我出五千銀幣，用來換你的一條腿，你會怎麼選？",
           DialogueId = 80290215,
           GUID = "C8FF8566",
           NextOptions = {
@@ -370113,12 +374327,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290216] = {
           Content = "我要腿。",
+          ContentTC = "我要腿。",
           DialogueId = 80290216,
           GUID = "C8FF8590",
           NextDialogue = 80290217
         },
         [80290217] = {
           Content = "五千银币可不是一个小数目哦，只是用一条腿换，还是很划算的吧。",
+          ContentTC = "五千銀幣可不是一個小數目哦，只是用一條腿換，還是很划算的吧。",
           DialogueId = 80290217,
           GUID = "C8FF85BA",
           NextDialogue = 80290220,
@@ -370126,12 +374342,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290218] = {
           Content = "我要银币。",
+          ContentTC = "我要銀幣。",
           DialogueId = 80290218,
           GUID = "C8FF85E4",
           NextDialogue = 80290219
         },
         [80290219] = {
           Content = "真的吗？我这儿刚好有五千银币，你准备用哪条腿来换呢？",
+          ContentTC = "真的嗎？我這兒剛好有五千銀幣，你準備用哪條腿來換呢？",
           DialogueId = 80290219,
           GUID = "C8FF860E",
           NextDialogue = 80290220,
@@ -370139,6 +374357,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290220] = {
           Content = "好吧好吧，下一个问题。如果给你五千银币，让你砍下别人的一条腿，你会不会去做呢？",
+          ContentTC = "好吧好吧，下一個問題。如果給你五千銀幣，讓你砍下別人的一條腿，你會不會去做呢？",
           DialogueId = 80290220,
           GUID = "C8FF8638",
           NextOptions = {
@@ -370148,12 +374367,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290221] = {
           Content = "你不该做这种假设。",
+          ContentTC = "你不該做這種假設。",
           DialogueId = 80290221,
           GUID = "C8FF8662",
           NextDialogue = 80290222
         },
         [80290222] = {
           Content = "啊——无聊透顶！只是和你玩个游戏而已。更何况，我们在这里说破天了也不会真的有人少一条腿，不是吗。",
+          ContentTC = "啊——無聊透頂！只是和你玩個遊戲而已。更何況，我們在這裡說破天了也不會真的有人少一條腿，不是嗎。",
           DialogueId = 80290222,
           GUID = "C8FF868C",
           NextDialogue = 80290223,
@@ -370161,6 +374382,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290223] = {
           Content = "唔，那么再稍微变化一下条件吧。如果你愿意砍下他一条腿，不仅你能得到这笔钱，他也能赚五百银币，这时你会怎么选呢？",
+          ContentTC = "唔，那麼再稍微變化一下條件吧。如果你願意砍下他一條腿，不僅你能得到這筆錢，他也能賺五百銀幣，這時你會怎麼選呢？",
           DialogueId = 80290223,
           GUID = "C8FF86B6",
           NextDialogue = 80290224,
@@ -370168,6 +374390,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290224] = {
           Content = "这两者之间一点儿区别也没有。",
+          ContentTC = "這兩者之間一點兒區別也沒有。",
           DialogueId = 80290224,
           GUID = "C8FF86E0",
           NextDialogue = 80290225,
@@ -370175,6 +374398,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290225] = {
           Content = "没区别吗？这当然不一样。这个人愿意赚这五百银币，他可不在意这条腿。",
+          ContentTC = "沒區別嗎？這當然不一樣。這個人願意賺這五百銀幣，他可不在意這條腿。",
           DialogueId = 80290225,
           GUID = "C8FF870A",
           NextDialogue = 80290226,
@@ -370182,6 +374406,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290226] = {
           Content = "所以现在决定权完全在你了。世间最善良的狩月人啊，你愿不愿意施舍他一个机会，让他得到梦寐以求的五百银币呢？",
+          ContentTC = "所以現在決定權完全在你了。世間最善良的狩月人啊，你願不願意施捨他一個機會，讓他得到夢寐以求的五百銀幣呢？",
           DialogueId = 80290226,
           GUID = "C8FF8734",
           NextOptions = {
@@ -370191,12 +374416,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290227] = {
           Content = "不会有这样的人。",
+          ContentTC = "不會有這樣的人。",
           DialogueId = 80290227,
           GUID = "C8FF875E",
           NextDialogue = 80290228
         },
         [80290228] = {
           Content = "啊，与其说没有这样的人，不如说是你还没遇见过吧。",
+          ContentTC = "啊，與其說沒有這樣的人，不如說是你還沒遇見過吧。",
           DialogueId = 80290228,
           GUID = "C8FF8788",
           NextDialogue = 80290229,
@@ -370204,6 +374431,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290229] = {
           Content = "这样的人在海伯利亚帝国可不少见。别说五百银币了，即使是五枚银币也有人会愿意献出自己一条腿的。",
+          ContentTC = "這樣的人在海伯利亞帝國可不少見。別說五百銀幣了，即使是五枚銀幣也有人會願意獻出自己一條腿的。",
           DialogueId = 80290229,
           GUID = "C8FF87B2",
           NextDialogue = 80290230,
@@ -370211,6 +374439,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290230] = {
           Content = "看来你自己也还从没有落到这样的境地里过，真是幸运啊。能赚到钱活下去，一条腿又算什么呢。",
+          ContentTC = "看來你自己也還從沒有落到這樣的境地裡過，真是幸運啊。能賺到錢活下去，一條腿又算什麼呢。",
           DialogueId = 80290230,
           GUID = "C8FF87DC",
           NextDialogue = 80290231,
@@ -370218,6 +374447,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290231] = {
           Content = "好了，现在来回答我的问题吧。你愿不愿意做一回大善人，满足他们赚到钱，然后活下去的心愿呢？",
+          ContentTC = "好了，現在來回答我的問題吧。你願不願意做一回大善人，滿足他們賺到錢，然後活下去的心願呢？",
           DialogueId = 80290231,
           GUID = "C8FF8806",
           NextOptions = {
@@ -370228,12 +374458,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290232] = {
           Content = "（拒绝。）",
+          ContentTC = "（拒絕。）",
           DialogueId = 80290232,
           GUID = "C8FF8830",
           NextDialogue = 80290233
         },
         [80290233] = {
           Content = "真是出乎意料的回答，我开始有点欣赏你了。看来你和我一样，都做不成善良人。",
+          ContentTC = "真是出乎意料的回答，我開始有點欣賞你了。看來你和我一樣，都做不成善良人。",
           DialogueId = 80290233,
           GUID = "C8FF885A",
           NextDialogue = 80290234,
@@ -370241,18 +374473,21 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290234] = {
           Content = "来吧，让我们一起干了这杯，敬这个世上的恶棍！",
+          ContentTC = "來吧，讓我們一起乾了這杯，敬這個世上的惡棍！",
           DialogueId = 80290234,
           GUID = "C8FF8884",
           SpeakNpcId = 793203
         },
         [80290235] = {
           Content = "（同意。）",
+          ContentTC = "（同意。）",
           DialogueId = 80290235,
           GUID = "C8FF88AE",
           NextDialogue = 80290236
         },
         [80290236] = {
           Content = "真是出乎意料的回答，简直让人刮目相看呢。看来你和海伯利亚的官员老爷们一样，都是大善人。",
+          ContentTC = "真是出乎意料的回答，簡直讓人刮目相看呢。看來你和海伯利亞的官員老爺們一樣，都是大善人。",
           DialogueId = 80290236,
           GUID = "C8FF88D8",
           NextDialogue = 80290237,
@@ -370260,12 +374495,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290237] = {
           Content = "这杯酒还是我自己干了吧，想来大善人也看不上我的这点东西。",
+          ContentTC = "這杯酒還是我自己乾了吧，想來大善人也看不上我的這點東西。",
           DialogueId = 80290237,
           GUID = "C8FF8902",
           SpeakNpcId = 793203
         },
         [80290301] = {
           Content = "好久不见。这次我就不客气了，你要不要也来一杯？",
+          ContentTC = "好久不見。這次我就不客氣了，你要不要也來一杯？",
           DialogueId = 80290301,
           GUID = "C8FF9382",
           NextDialogue = 80290302,
@@ -370273,6 +374510,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290302] = {
           Content = "……你还真是锲而不舍啊。",
+          ContentTC = "……你還真是鍥而不捨啊。",
           DialogueId = 80290302,
           GUID = "C8FF93AC",
           NextDialogue = 80290303,
@@ -370280,6 +374518,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290303] = {
           Content = "你不也是吗？这段时间我想了想，你不愿意来，也许是因为我的价码还开得不够高。",
+          ContentTC = "你不也是嗎？這段時間我想了想，你不願意來，也許是因為我的價碼還開得不夠高。",
           DialogueId = 80290303,
           GUID = "C8FF93D6",
           NextDialogue = 80290304,
@@ -370287,6 +374526,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290304] = {
           Content = "让我帮你的宅子做个全屋改造怎么样？我可以给你安装全自动升降酒柜，快速制冰加热一体机，还有……你还想要点什么？",
+          ContentTC = "讓我幫你的宅子做個全屋改造怎麼樣？我可以給你安裝全自動升降酒櫃，快速製冰加熱一體機，還有……你還想要點什麼？",
           DialogueId = 80290304,
           GUID = "C8FF9400",
           NextDialogue = 80290305,
@@ -370294,6 +374534,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290305] = {
           Content = "或者，我还有一个你绝对感兴趣的东西……",
+          ContentTC = "或者，我還有一個你絕對感興趣的東西……",
           DialogueId = 80290305,
           GUID = "C8FF942A",
           NextDialogue = 80290306,
@@ -370301,6 +374542,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290306] = {
           Content = "“秘密”。你究竟是谁，你的双亲又是谁……你难道不好奇吗？",
+          ContentTC = "「秘密」。你究竟是誰，你的雙親又是誰……你難道不好奇嗎？",
           DialogueId = 80290306,
           GUID = "C8FF9454",
           NextDialogue = 80290307,
@@ -370308,6 +374550,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290307] = {
           Content = "……我的事，你知道些什么？",
+          ContentTC = "……我的事，你知道些什麼？",
           DialogueId = 80290307,
           GUID = "C8FF947E",
           NextDialogue = 80290308,
@@ -370315,6 +374558,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290308] = {
           Content = "哼哼~这个消息在神弃者同盟里也是绝密哦。价码恐怕高得超出你想象——",
+          ContentTC = "哼哼~這個訊息在神棄者同盟裡也是絕密哦。價碼恐怕高得超出你想像——",
           DialogueId = 80290308,
           GUID = "C8FF94A8",
           NextDialogue = 80290309,
@@ -370322,6 +374566,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290309] = {
           Content = "但~是~呢！现在加入神弃者同盟您马上就可以得到您想要的一切无论是金钱还是秘密还是实现理想的手段心动的话就马上联系您面前的卡嘉小姐吧！",
+          ContentTC = "但~是~呢！現在加入神棄者同盟您馬上就可以得到您想要的一切無論是金錢還是秘密還是實現理想的手段心動的話就馬上聯繫您面前的卡嘉小姐吧！",
           DialogueId = 80290309,
           GUID = "C8FF94D2",
           NextDialogue = 80290310,
@@ -370329,6 +374574,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290310] = {
           Content = "好的，现在你可以走了。下次记得直说。",
+          ContentTC = "好的，現在你可以走了。下次記得直說。",
           DialogueId = 80290310,
           GUID = "C8FF94FC",
           NextDialogue = 80290311,
@@ -370336,6 +374582,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290311] = {
           Content = "又是这样无聊透顶的回答。不过你现在拒绝也晚了，刚才我进来之后，已经趁你不注意在这里布置了三处炸弹哦。",
+          ContentTC = "又是這樣無聊透頂的回答。不過你現在拒絕也晚了，剛才我進來之後，已經趁你不注意在這裡布置了三處炸彈哦。",
           DialogueId = 80290311,
           GUID = "C8FF9526",
           NextDialogue = 80290312,
@@ -370343,6 +374590,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290312] = {
           Content = "怎么样，找找看？哦对了，顺带一提，这些炸弹可都是设置了倒计时的，如果太久没找出来，这里马上就会被夷为平地。",
+          ContentTC = "怎麼樣，找找看？哦對了，順帶一提，這些炸彈可都是設置了倒計時的，如果太久沒找出來，這裡馬上就會被夷為平地。",
           DialogueId = 80290312,
           GUID = "C8FF9550",
           NextDialogue = 80290313,
@@ -370350,6 +374598,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290313] = {
           Content = "你这个强盗！",
+          ContentTC = "你這個強盜！",
           DialogueId = 80290313,
           GUID = "C8FF957A",
           NextDialogue = 80290314,
@@ -370357,6 +374606,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290314] = {
           Content = "我可是先礼后兵的哦。谁叫你不乖乖听话~",
+          ContentTC = "我可是先禮後兵的哦。誰叫你不乖乖聽話~",
           DialogueId = 80290314,
           GUID = "C8FF95A4",
           NextDialogue = 80290315,
@@ -370364,6 +374614,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290315] = {
           Content = "不过嘛，对未来的同伴当然要更宽容些。如果你愿意和我玩一个游戏，说不定我就大发慈悲直接把炸弹帮你拆掉了哦。",
+          ContentTC = "不過嘛，對未來的同伴當然要更寬容些。如果你願意和我玩一個遊戲，說不定我就大發慈悲直接把炸彈幫你拆掉了哦。",
           DialogueId = 80290315,
           GUID = "C8FF95CE",
           NextOptions = {
@@ -370373,12 +374624,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290316] = {
           Content = "什么游戏？",
+          ContentTC = "什麼遊戲？",
           DialogueId = 80290316,
           GUID = "C8FF95F8",
           NextDialogue = 80290317
         },
         [80290317] = {
           Content = "我提问，你回答，只要回答得让我满意就算过关。怎么样，简单吧？",
+          ContentTC = "我提問，你回答，只要回答得讓我滿意就算過關。怎麼樣，簡單吧？",
           DialogueId = 80290317,
           GUID = "C8FF9622",
           NextDialogue = 80290318,
@@ -370386,6 +374639,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290318] = {
           Content = "第一个问题，如果你要给一位德高望重的前辈送花，你会选什么样的花？",
+          ContentTC = "第一個問題，如果你要給一位德高望重的前輩送花，你會選什麼樣的花？",
           DialogueId = 80290318,
           GUID = "C8FF964C",
           NextOptions = {
@@ -370397,24 +374651,28 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290319] = {
           Content = "康乃馨。",
+          ContentTC = "康乃馨。",
           DialogueId = 80290319,
           GUID = "C8FF9676",
           NextDialogue = 80290322
         },
         [80290320] = {
           Content = "红玫瑰。",
+          ContentTC = "紅玫瑰。",
           DialogueId = 80290320,
           GUID = "C8FF96A0",
           NextDialogue = 80290322
         },
         [80290321] = {
           Content = "铃兰。",
+          ContentTC = "鈴蘭。",
           DialogueId = 80290321,
           GUID = "C8FF96CA",
           NextDialogue = 80290322
         },
         [80290322] = {
           Content = "第二个问题，如果你要给关系很好的朋友送花，你又会送什么样的花呢？",
+          ContentTC = "第二個問題，如果你要給關係很好的朋友送花，你又會送什麼樣的花呢？",
           DialogueId = 80290322,
           GUID = "C8FF96F4",
           NextOptions = {
@@ -370426,24 +374684,28 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290323] = {
           Content = "雏菊。",
+          ContentTC = "雛菊。",
           DialogueId = 80290323,
           GUID = "C8FF971E",
           NextDialogue = 80290326
         },
         [80290324] = {
           Content = "银莲花。",
+          ContentTC = "銀蓮花。",
           DialogueId = 80290324,
           GUID = "C8FF9748",
           NextDialogue = 80290326
         },
         [80290325] = {
           Content = "百里香。",
+          ContentTC = "百里香。",
           DialogueId = 80290325,
           GUID = "C8FF9772",
           NextDialogue = 80290326
         },
         [80290326] = {
           Content = "哎呀，你今天这么乖乖地回答问题还真有点让人不习惯呢。",
+          ContentTC = "哎呀，你今天這麼乖乖地回答問題還真有點讓人不習慣呢。",
           DialogueId = 80290326,
           GUID = "C8FF979C",
           NextDialogue = 80290327,
@@ -370451,6 +374713,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290327] = {
           Content = "最后一个问题了。如果要把花送给讨厌的人，你会怎么选？",
+          ContentTC = "最後一個問題了。如果要把花送給討厭的人，你會怎麼選？",
           DialogueId = 80290327,
           GUID = "C8FF97C6",
           NextOptions = {
@@ -370460,12 +374723,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290328] = {
           Content = "为什么给讨厌的人送花？",
+          ContentTC = "為什麼給討厭的人送花？",
           DialogueId = 80290328,
           GUID = "C8FF97F0",
           NextDialogue = 80290329
         },
         [80290329] = {
           Content = "当然是因为，鲜花和炸弹是非常相衬的搭配呀。你想想，娇艳欲滴的瓣叶里藏着足以致死的危险品，多迷人……",
+          ContentTC = "當然是因為，鮮花和炸彈是非常相襯的搭配呀。你想想，嬌艷欲滴的瓣葉裡藏著足以致死的危險品，多迷人……",
           DialogueId = 80290329,
           GUID = "C8FF981A",
           NextDialogue = 80290330,
@@ -370473,6 +374738,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290330] = {
           Content = "再来一杯酒吧！为爆炸干杯！",
+          ContentTC = "再來一杯酒吧！為爆炸乾杯！",
           DialogueId = 80290330,
           GUID = "C8FF9844",
           NextDialogue = 80290331,
@@ -370480,12 +374746,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290331] = {
           Content = "卡嘉似乎醉了，说话也开始变得不连贯。",
+          ContentTC = "卡嘉似乎醉了，說話也開始變得不連貫。",
           DialogueId = 80290331,
           GUID = "C8FF986E",
           NextDialogue = 80290332
         },
         [80290332] = {
           Content = "为什么要问这个问题？",
+          ContentTC = "為什麼要問這個問題？",
           DialogueId = 80290332,
           GUID = "C8FF9898",
           NextDialogue = 80290333,
@@ -370493,6 +374761,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290333] = {
           Content = "当然是想知道……你会喜欢……什么样的花……",
+          ContentTC = "當然是想知道……你會喜歡……什麼樣的花……",
           DialogueId = 80290333,
           GUID = "C8FF98C2",
           NextDialogue = 80290334,
@@ -370500,6 +374769,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290334] = {
           Content = "如果……我愿意每天带给你鲜花……而不是炸弹的话……你会不会就会考虑加入同盟了呢？",
+          ContentTC = "如果……我願意每天帶給你鮮花……而不是炸彈的話……你會不會就會考慮加入同盟了呢？",
           DialogueId = 80290334,
           GUID = "C8FF98EC",
           NextDialogue = 80290335,
@@ -370507,6 +374777,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290335] = {
           Content = "你这个……铁石心肠的家伙……",
+          ContentTC = "你這個……鐵石心腸的傢伙……",
           DialogueId = 80290335,
           GUID = "C8FF9916",
           NextDialogue = 80290336,
@@ -370514,6 +374785,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290336] = {
           Content = "…………",
+          ContentTC = "…………",
           DialogueId = 80290336,
           GUID = "C8FF9940",
           NextDialogue = 80290337,
@@ -370521,6 +374793,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290337] = {
           Content = "为什么你就不肯睁开眼睛……看看……我们的愿景……",
+          ContentTC = "為什麼你就不肯睜開眼睛……看看……我們的願景……",
           DialogueId = 80290337,
           GUID = "C8FF996A",
           NextDialogue = 80290338,
@@ -370528,13 +374801,23 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290338] = {
           Content = "这片该死的土地上，到处都是，为了几枚铜币工作到精疲力竭的劳工，因为饥饿，四处乞讨的孩子……",
+          ContentTC = "這片該死的土地上，到處都是，為了幾枚銅幣工作到精疲力竭的勞工，因為飢餓，四處乞討的孩子……",
           DialogueId = 80290338,
           GUID = "C8FF9994",
           NextDialogue = 80290339,
           SpeakNpcId = 793203
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 80290339,
+    MaxKey = 90090201,
+    Loader = function()
+      return {
         [80290339] = {
           Content = "但是那帮帝国的走狗们都视而不见！",
+          ContentTC = "但是那幫帝國的走狗們都視而不見！",
           DialogueId = 80290339,
           GUID = "C8FF99BE",
           NextDialogue = 80290340,
@@ -370542,12 +374825,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290340] = {
           Content = "卡嘉的身体摇摇晃晃的，脸也愈发通红。",
+          ContentTC = "卡嘉的身體搖搖晃晃的，臉也愈發通紅。",
           DialogueId = 80290340,
           GUID = "C8FF99E8",
           NextDialogue = 80290341
         },
         [80290341] = {
           Content = "你喝醉了。",
+          ContentTC = "你喝醉了。",
           DialogueId = 80290341,
           GUID = "C8FF9A12",
           NextDialogue = 80290342,
@@ -370555,6 +374840,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290342] = {
           Content = "——只有我们！我，和你，还有同盟……只有我们能看到那些在帝国的暗角挣扎着求生的人们！",
+          ContentTC = "——只有我們！我，和你，還有同盟……只有我們能看到那些在帝國的暗角掙扎著求生的人們！",
           DialogueId = 80290342,
           GUID = "C8FF9A3C",
           NextDialogue = 80290343,
@@ -370562,6 +374848,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290343] = {
           Content = "我们一直想创造一个新的世界……一个将正义还给卡戎之民的世界！",
+          ContentTC = "我們一直想創造一個新的世界……一個將正義還給卡戎之民的世界！",
           DialogueId = 80290343,
           GUID = "C8FF9A66",
           NextDialogue = 80290344,
@@ -370569,6 +374856,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290344] = {
           Content = "如果不是目睹过你们的所作所为，我或许就信了。",
+          ContentTC = "如果不是目睹過你們的所作所為，我或許就信了。",
           DialogueId = 80290344,
           GUID = "C8FF9A90",
           NextDialogue = 80290345,
@@ -370576,6 +374864,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290345] = {
           Content = "所作所为——？那你觉得，我们应该怎么做呢？像“泪湖之夜”那些善良而愚蠢的先辈那样，为敌人送上鲜花美酒吗？",
+          ContentTC = "所作所為——？那你覺得，我們應該怎麼做呢？像「淚湖之夜」那些善良而愚蠢的先輩那樣，為敵人送上鮮花美酒嗎？",
           DialogueId = 80290345,
           GUID = "C8FF9ABA",
           NextDialogue = 80290346,
@@ -370583,6 +374872,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290346] = {
           Content = "还是像老太婆那个傻瓜一样，天真地觉得靠自己就能改变所有，最后把自己的性命赔上？",
+          ContentTC = "還是像老太婆那個傻瓜一樣，天真地覺得靠自己就能改變所有，最後把自己的性命賠上？",
           DialogueId = 80290346,
           GUID = "C8FF9AE4",
           NextDialogue = 80290347,
@@ -370590,6 +374880,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290347] = {
           Content = "根本行不通的……用善意对待恶人，就像把血肉捧给豺狼……你会被吃干抹净，最后剩下一堆烂肉碎骨……",
+          ContentTC = "根本行不通的……用善意對待惡人，就像把血肉捧給豺狼……你會被吃乾抹淨，最後剩下一堆爛肉碎骨……",
           DialogueId = 80290347,
           GUID = "C8FF9B0E",
           NextDialogue = 80290348,
@@ -370597,6 +374888,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290348] = {
           Content = "况且……你没有同伴……是没办法一个人……对抗帝国的……",
+          ContentTC = "況且……你沒有同伴……是沒辦法一個人……對抗帝國的……",
           DialogueId = 80290348,
           GUID = "C8FF9B38",
           NextDialogue = 80290349,
@@ -370604,6 +374896,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290349] = {
           Content = "我们会做你最坚实的依靠……一起……实现……",
+          ContentTC = "我們會做你最堅實的依靠……一起……實現……",
           DialogueId = 80290349,
           GUID = "C8FF9B62",
           NextDialogue = 80290350,
@@ -370611,6 +374904,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290350] = {
           Content = "再来……再来一杯……为了理想……干杯……我们……",
+          ContentTC = "再來……再來一杯……為了理想……乾杯……我們……",
           DialogueId = 80290350,
           GUID = "C8FF9B8C",
           NextDialogue = 80290351,
@@ -370618,12 +374912,14 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290351] = {
           Content = "卡嘉话还没说完，很快醉倒在了桌面上。",
+          ContentTC = "卡嘉話還沒說完，很快醉倒在了桌面上。",
           DialogueId = 80290351,
           GUID = "C8FF9BB6",
           NextDialogue = 80290352
         },
         [80290352] = {
           Content = "喂，醒醒。",
+          ContentTC = "喂，醒醒。",
           DialogueId = 80290352,
           GUID = "C8FF9BE0",
           NextDialogue = 80290353,
@@ -370631,6 +374927,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290353] = {
           Content = "……",
+          ContentTC = "……",
           DialogueId = 80290353,
           GUID = "C8FF9C0A",
           NextDialogue = 80290354,
@@ -370638,6 +374935,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290354] = {
           Content = "别装醉了。",
+          ContentTC = "別裝醉了。",
           DialogueId = 80290354,
           GUID = "C8FF9C34",
           NextDialogue = 80290355,
@@ -370645,6 +374943,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290355] = {
           Content = "唉，被看出来了呀~",
+          ContentTC = "唉，被看出來了呀~",
           DialogueId = 80290355,
           GUID = "C8FF9C5E",
           NextDialogue = 80290356,
@@ -370652,6 +374951,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290356] = {
           Content = "人家还以为说些理想啊，正义啊什么的，就能把你打动得热泪盈眶，直接跟我走呢~",
+          ContentTC = "人家還以為說些理想啊，正義啊什麼的，就能把你打動得熱淚盈眶，直接跟我走呢~",
           DialogueId = 80290356,
           GUID = "C8FF9C88",
           NextDialogue = 80290357,
@@ -370659,6 +374959,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290357] = {
           Content = "无聊~算了算了，下次再说吧。",
+          ContentTC = "無聊~算了算了，下次再說吧。",
           DialogueId = 80290357,
           GUID = "C8FF9CB2",
           NextDialogue = 80290358,
@@ -370666,6 +374967,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290358] = {
           Content = "等等，你刚才说的三枚炸弹呢？",
+          ContentTC = "等等，你剛才說的三枚炸彈呢？",
           DialogueId = 80290358,
           GUID = "C8FF9CDC",
           NextDialogue = 80290359,
@@ -370673,6 +374975,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290359] = {
           Content = "嗯？什么炸弹？",
+          ContentTC = "嗯？什麼炸彈？",
           DialogueId = 80290359,
           GUID = "C8FF9D06",
           NextDialogue = 80290360,
@@ -370680,6 +374983,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290360] = {
           Content = "啊，你说那个啊。我随便说的，其实这里根本没有炸弹。你怎么这么可爱，什么都相信。",
+          ContentTC = "啊，你說那個啊。我隨便說的，其實這裡根本沒有炸彈。你怎麼這麼可愛，什麼都相信。",
           DialogueId = 80290360,
           GUID = "C8FF9D30",
           NextDialogue = 80290361,
@@ -370687,6 +374991,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290361] = {
           Content = "而且我每次来，你都是一副冷冰冰的样子。要是我不说有炸弹，你会和我聊天吗？",
+          ContentTC = "而且我每次來，你都是一副冷冰冰的樣子。要是我不說有炸彈，你會和我聊天嗎？",
           DialogueId = 80290361,
           GUID = "C8FF9D5A",
           NextDialogue = 80290362,
@@ -370694,6 +374999,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290362] = {
           Content = "没有炸弹的话，兴许我会更愿意聊天。",
+          ContentTC = "沒有炸彈的話，興許我會更願意聊天。",
           DialogueId = 80290362,
           GUID = "C8FF9D84",
           NextDialogue = 80290363,
@@ -370701,6 +375007,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290363] = {
           Content = "……假惺惺。既然你这么喜欢炸弹，下次我一定给你带几个真的。到时候你可别被吓得哭鼻子。",
+          ContentTC = "……假惺惺。既然你這麼喜歡炸彈，下次我一定給你帶幾個真的。到時候你可別被嚇得哭鼻子。",
           DialogueId = 80290363,
           GUID = "C8FF9DAE",
           NextDialogue = 80290364,
@@ -370708,6 +375015,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290364] = {
           Content = "……亲爱的，继续在你选择的道路上走下去吧。",
+          ContentTC = "……親愛的，繼續在你選擇的道路上走下去吧。",
           DialogueId = 80290364,
           GUID = "C8FF9DD8",
           NextDialogue = 80290365,
@@ -370715,6 +375023,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290365] = {
           Content = "……我会一直等着，看你那颗善良而愚蠢的心，将如何被我们的海伯利亚一寸寸剜下血肉。",
+          ContentTC = "……我會一直等著，看你那顆善良而愚蠢的心，將如何被我們的海伯利亞一寸寸剜下血肉。",
           DialogueId = 80290365,
           GUID = "C8FF9E02",
           NextDialogue = 80290366,
@@ -370722,6 +375031,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
         },
         [80290366] = {
           Content = "总有一天，你会真正地明白，我今天所说的一切。",
+          ContentTC = "總有一天，你會真正地明白，我今天所說的一切。",
           DialogueId = 80290366,
           GUID = "C8FF9E2C",
           SpeakNpcId = 793203
@@ -371650,15 +375960,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           SpeakNpcId = 82301,
           VoiceName = "voice/$Locale$/char/Zhangyu/vo_topic_02_3",
           bForbidSkipOptions = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90050301,
-    MaxKey = 90130304,
-    Loader = function()
-      return {
+        },
         [90050301] = {
           Content = "喂喂喂——我可和那些什么都偷还一肚子坏水的家伙不一样！",
           ContentTC = "喂喂喂——我可和那些什麼都偷還一肚子壞水的傢伙不一樣！",
@@ -372716,7 +377018,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "84301:Disagree"
           },
           VoiceName = "voice/$Locale$/char/Xibi/vo_topic_02_1"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90090203,
+    MaxKey = 90160701,
+    Loader = function()
+      return {
         [90090203] = {
           Content = "你在诡辩。不管原因为何，你的所作所为就是为虎作伥。",
           ContentTC = "你在詭辯。不管原因為何，你的所作所為就是為虎作倀。",
@@ -374049,15 +378359,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           SpeakNpcId = 83101,
           VoiceName = "voice/$Locale$/char/Linen/vo_topic_03_2",
           bForbidSkipOptions = true
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90130401,
-    MaxKey = 90200105,
-    Loader = function()
-      return {
+        },
         [90130401] = {
           Content = "不工作就没饭吃，这个道理不懂吗？",
           ContentTC = "不工作就沒飯吃，這個道理不懂嗎？",
@@ -375016,7 +379318,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 90160702,
           SpeakNpcId = 85102,
           VoiceName = "voice/$Locale$/char/Aote/vo_companio_02_1"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90160702,
+    MaxKey = 90220302,
+    Loader = function()
+      return {
         [90160702] = {
           Content = "不用跟我客气，我家里也有个体弱多病的妹妹，早就习惯照顾人了……要是饿了、渴了，尽管跟我说，{nickname}的朋友就是我的朋友。",
           ContentTC = "不用跟我客氣，我家也有個體弱多病的妹妹，早就習慣照顧人了……要是餓了、渴了，儘管跟我說，{nickname}的朋友就是我的朋友。",
@@ -376307,15 +380617,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "81103:Talk02_End"
           },
           VoiceName = "voice/$Locale$/char/Tuosi/vo_topic_01_4"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90200106,
-    MaxKey = 90260102,
-    Loader = function()
-      return {
+        },
         [90200106] = {
           Content = "所以，你被他吸引，和他成为了朋友。",
           ContentTC = "所以，你被他吸引，和他成為了朋友。",
@@ -377260,7 +381562,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "81502:Talk01_End"
           },
           VoiceName = "voice/$Locale$/char/Nifu/vo_topic_03_2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90220303,
+    MaxKey = 90280403,
+    Loader = function()
+      return {
         [90220303] = {
           Content = "在旅途中，我也会时不时要与盘桓的兽群搏斗，它们也曾带给我爪痕，淤伤，甚至理当的死亡。",
           ContentTC = "在旅途中，我也會時不時要與盤桓的獸群搏鬥，它們也曾帶給我爪痕，淤傷，甚至理當的死亡。",
@@ -378487,15 +382797,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
             [1] = "81504:Talk01_End"
           },
           VoiceName = "voice/$Locale$/char/Suyi/vo_topic_01_2"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90260103,
-    MaxKey = 90400029,
-    Loader = function()
-      return {
+        },
         [90260103] = {
           Content = "一直工作不累吗？",
           ContentTC = "一直工作不累嗎？",
@@ -379329,7 +383631,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           NextDialogue = 90280404,
           SpeakNpcId = 81102,
           VoiceName = "voice/$Locale$/char/Fuluo/vo_topic_04_2"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 90280404,
+    MaxKey = 100499134,
+    Loader = function()
+      return {
         [90280404] = {
           Content = "但每当你希望和他们多谈一些什么的时候，他们就会谦卑地低下头，说自己不敢逾矩。",
           ContentTC = "但每當你希望和他們多談一些什麼的時候，他們就會謙卑地低下頭，說自己不敢逾矩。",
@@ -380359,15 +384669,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 90400029,
           GUID = "E24E96C2",
           NextDialogue = 90400030
-        }
-      }
-    end
-  },
-  {
-    MinKey = 90400030,
-    MaxKey = 101070171,
-    Loader = function()
-      return {
+        },
         [90400030] = {
           Content = "对。但你不用担心，我不会被仇恨冲昏头脑去以卵击石，也不会让仇恨成为生活的全部。",
           ContentTC = "對。但你不用擔心，我不會被仇恨沖昏頭腦去以卵擊石，也不會讓仇恨成為生活的全部。",
@@ -380431,6 +384733,338 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "E24E97E8",
           SpeakNpcId = 84103,
           VoiceName = "voice/$Locale$/char/SpLise/vo_companio_03"
+        },
+        [90500000] = {
+          Content = "嗯……总觉得今天少了点什么。啊，对了，是硝烟美妙的气味！没有爆炸声的一天是不完整的！",
+          ContentTC = "嗯……總覺得今天少了點什麼。啊，對了，是硝煙美妙的氣味！沒有爆炸聲的一天是不完整的！",
+          DialogueId = 90500000,
+          GUID = "E28EA840",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_idle"
+        },
+        [90500001] = {
+          Content = "欢迎回来，我亲爱的共犯！这么美好的一天，想不想和我一起制造一场盛大的“烟花”助助兴？",
+          ContentTC = "歡迎回來，我親愛的共犯！這麼美好的一天，想不想和我一起製造一場盛大的「煙花」助助興？",
+          DialogueId = 90500001,
+          GUID = "E28EA86A",
+          NextOptions = {
+            [1] = 90500004,
+            [2] = 90500011,
+            [3] = 90500018,
+            [4] = 90500024
+          },
+          RandomOptionNum = 3,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_welcome",
+          bForbidSkipOptions = true
+        },
+        [90500002] = {
+          Content = "聊点别的",
+          DialogueId = 90500002,
+          GUID = "E28EA894",
+          NextDialogue = 90500001
+        },
+        [90500003] = {
+          Content = "再见",
+          DialogueId = 90500003,
+          GUID = "E28EA8BE"
+        },
+        [90500004] = {
+          Content = "你为什么这么喜欢摆弄机械？",
+          ContentTC = "你為什麼這麼喜歡擺弄機械？",
+          DialogueId = 90500004,
+          GUID = "E28EA8E8",
+          NextDialogue = 90500005
+        },
+        [90500005] = {
+          Content = "怎么？吃醋啦？",
+          ContentTC = "怎麼？吃醋啦？",
+          DialogueId = 90500005,
+          GUID = "E28EA912",
+          NextOptions = {
+            [1] = 90500006
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_1"
+        },
+        [90500006] = {
+          Content = "……你不愿意回答就算了。",
+          ContentTC = "……你不願意回答就算了。",
+          DialogueId = 90500006,
+          GUID = "E28EA93C",
+          NextDialogue = 90500007
+        },
+        [90500007] = {
+          Content = "哎，别走别走，人家正无聊呢。",
+          ContentTC = "哎，別走別走，人家正無聊呢。",
+          DialogueId = 90500007,
+          GUID = "E28EA966",
+          NextDialogue = 90500008,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_2"
+        },
+        [90500008] = {
+          Content = "你知道吗？机械比人类可爱多了。人类会撒谎，会背叛，会出卖自己的亲朋好友，但机械不会。你给它一颗螺丝，它的动力心脏就永远为你转动。",
+          ContentTC = "你知道嗎？機械比人類可愛多了。人類會撒謊，會背叛，會出賣自己的親朋好友，但機械不會。你給它一顆螺絲，它的動力心臟就永遠為你轉動。",
+          DialogueId = 90500008,
+          GUID = "E28EA990",
+          NextDialogue = 90500009,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_3"
+        },
+        [90500009] = {
+          Content = "只可惜——再可爱再无害的机械，也会被你们这些家伙改造成杀人的工具啊。",
+          ContentTC = "只可惜——再可愛再無害的機械，也會被你們這些傢伙改造成殺人的工具啊。",
+          DialogueId = 90500009,
+          GUID = "E28EA9BA",
+          NextDialogue = 90500010,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_4"
+        },
+        [90500010] = {
+          Content = "所以我只好亲自动手，让它们变回“纯洁”的样子了——比如，轰地一下！",
+          ContentTC = "所以我只好親自動手，讓它們變回「純潔」的樣子了——比如，轟地一下！",
+          DialogueId = 90500010,
+          GUID = "E28EA9E4",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_01_5",
+          bForbidSkipOptions = true
+        },
+        [90500011] = {
+          Content = "你为什么这么恨海伯利亚帝国？",
+          ContentTC = "你為什麼這麼恨海伯利亞帝國？",
+          DialogueId = 90500011,
+          GUID = "E28EAA0E",
+          NextDialogue = 90500012
+        },
+        [90500012] = {
+          Content = "你这样概括有点狭隘了哦～要说爱恨交加才对嘛，这才符合我们成年人复杂的心境！",
+          ContentTC = "你這樣概括有點狹隘了哦～要說愛恨交加才對嘛，這才符合我們成年人複雜的心境！",
+          DialogueId = 90500012,
+          GUID = "E28EAA38",
+          NextDialogue = 90500013,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_1"
+        },
+        [90500013] = {
+          Content = "还有爱的部分？",
+          ContentTC = "還有愛的部分？",
+          DialogueId = 90500013,
+          GUID = "E28EAA62",
+          NextDialogue = 90500014,
+          SpeakNpcId = 100001
+        },
+        [90500014] = {
+          Content = "当然是……爱它无奇不有，让人家大开眼界啦！",
+          ContentTC = "當然是……愛它無奇不有，讓人家大開眼界啦！",
+          DialogueId = 90500014,
+          GUID = "E28EAA8C",
+          NextDialogue = 90500015,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_2"
+        },
+        [90500015] = {
+          Content = "你知道卡戎的孩子在街边乞讨时，路过的那些大人们会怎么做吗？他们会让你在地上咚咚地磕头，直到逗到他们哈哈大笑，才愿意扔给你一枚铜板。",
+          ContentTC = "你知道卡戎的孩子在街邊乞討時，路過的那些大人們會怎麼做嗎？他們會讓你在地上咚咚地磕頭，直到逗到他們哈哈大笑，才願意扔給你一枚銅板。",
+          DialogueId = 90500015,
+          GUID = "E28EAAB6",
+          NextDialogue = 90500016,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_3"
+        },
+        [90500016] = {
+          Content = "仅仅是手里多了一枚铜板，这些大人就以为自己有了天大的权力，可以随便践踏别人的尊严……这就是海伯利亚，有意思吗？",
+          ContentTC = "僅僅是手裡多了一枚銅板，這些大人就以為自己有了天大的權力，可以隨便踐踏別人的尊嚴……這就是海伯利亞，有意思嗎？",
+          DialogueId = 90500016,
+          GUID = "E28EAAE0",
+          NextDialogue = 90500017,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_4"
+        },
+        [90500017] = {
+          Content = "至于恨，当然是恨这样一个地方居然到现在还没被我挫骨扬灰，燃成灰烬！等到火光烧遍帝国的那一天，你一定会欣赏我制造出来的绝美的景象，对吗？",
+          ContentTC = "至於恨，當然是恨這樣一個地方居然到現在還沒被我挫骨揚灰，燃成灰燼！等到火光燒遍帝國的那一天，你一定會欣賞我製造出來的絕美的景象，對嗎？",
+          DialogueId = 90500017,
+          GUID = "E28EAB0A",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_02_5",
+          bForbidSkipOptions = true
+        },
+        [90500018] = {
+          Content = "你小时候的生活是什么样的？",
+          ContentTC = "你小時候的生活是什麼樣的？",
+          DialogueId = 90500018,
+          GUID = "E28EAB34",
+          NextDialogue = 90500019
+        },
+        [90500019] = {
+          Content = "哎呀，打听淑女的过去可是很失礼的。",
+          ContentTC = "哎呀，打聽淑女的過去可是很失禮的。",
+          DialogueId = 90500019,
+          GUID = "E28EAB5E",
+          NextDialogue = 90500020,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_1"
+        },
+        [90500020] = {
+          Content = "不过……如果你真的想知道，我倒是可以编一个又感人又悲惨的故事给你听，保证让你哭出来哦！",
+          ContentTC = "不過……如果你真的想知道，我倒是可以編一個又感人又悲慘的故事給你聽，保證讓你哭出來哦！",
+          DialogueId = 90500020,
+          GUID = "E28EAB88",
+          NextDialogue = 90500021,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_2"
+        },
+        [90500021] = {
+          Content = "比如说……很久很久以前，有一个衣衫褴褛的小女孩，她每天拖着快冻僵的双脚徘徊在贫民窟里，只能靠卖火柴来挣取一点可怜的面包钱……",
+          ContentTC = "比如說……很久很久以前，有一個衣衫襤褸的小女孩，她每天拖著快凍僵的雙腳徘徊在貧民窟里，只能靠賣火柴來掙取一點可憐的麵包錢……",
+          DialogueId = 90500021,
+          GUID = "E28EABB2",
+          NextDialogue = 90500022,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_3"
+        },
+        [90500022] = {
+          Content = "不用了，我不想听编出来的故事。",
+          ContentTC = "不用了，我不想聽編出來的故事。",
+          DialogueId = 90500022,
+          GUID = "E28EABDC",
+          NextDialogue = 90500023,
+          SpeakNpcId = 100001
+        },
+        [90500023] = {
+          Content = "呜呜，这么没耐心，可是得不到女孩子的心的哦！",
+          ContentTC = "嗚嗚，這麼沒耐心，可是得不到女孩子的心的哦！",
+          DialogueId = 90500023,
+          GUID = "E28EAC06",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_03_4",
+          bForbidSkipOptions = true
+        },
+        [90500024] = {
+          Content = "我听说你在工程炼金院时有一位老师。",
+          ContentTC = "我聽說你在工程煉金院時有一位老師。",
+          DialogueId = 90500024,
+          GUID = "E28EAC30",
+          NextDialogue = 90500025
+        },
+        [90500025] = {
+          Content = "嗯？你难不成说的是……老太婆？算是吧，人特烦，天天唠叨，但……还不算坏吧。",
+          ContentTC = "嗯？你難不成說的是……老太婆？算是吧，人特煩，天天嘮叨，但……還不算壞吧。",
+          DialogueId = 90500025,
+          GUID = "E28EAC5A",
+          NextDialogue = 90500026,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_1"
+        },
+        [90500026] = {
+          Content = "她教过我一些东西，包括怎么画机械图纸，怎么拆解月髓装置的核心结构……怎么突然问这个？",
+          ContentTC = "她教過我一些東西，包括怎麼畫機械圖紙，怎麼拆解月髓裝置的核心結構……怎麼突然問這個？",
+          DialogueId = 90500026,
+          GUID = "E28EAC84",
+          NextDialogue = 90500027,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_2"
+        },
+        [90500027] = {
+          Content = "听起来是个很不错的人。她现在在哪里？",
+          ContentTC = "聽起來是個很不錯的人。她現在在哪裡？",
+          DialogueId = 90500027,
+          GUID = "E28EACAE",
+          NextDialogue = 90500028,
+          SpeakNpcId = 100001
+        },
+        [90500028] = {
+          Content = "……死啦。服药过度走了。走的时候嘴唇都紫了，涎水流了一脸，很不体面。",
+          ContentTC = "……死啦。服藥過度走了。走的時候嘴唇都紫了，涎水流了一臉，很不體面。",
+          DialogueId = 90500028,
+          GUID = "E28EACD8",
+          NextDialogue = 90500029,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_3"
+        },
+        [90500029] = {
+          Content = "抱歉，我不该提的。",
+          ContentTC = "抱歉，我不該提的。",
+          DialogueId = 90500029,
+          GUID = "E28EAD02",
+          NextDialogue = 90500030,
+          SpeakNpcId = 100001
+        },
+        [90500030] = {
+          Content = "没关系呀，你道歉什么？她又不是你害死的。那个老太婆是被自己相信的东西害死的，她相信技术能改变世界，相信人性的善意能压倒恶意，你说傻不傻？",
+          ContentTC = "沒關係呀，你道歉什麼？她又不是你害死的。那個老太婆是被自己相信的東西害死的，她相信技術能改變世界，相信人性的善意能壓倒惡意，你說傻不傻？",
+          DialogueId = 90500030,
+          GUID = "E28EAD2C",
+          NextDialogue = 90500031,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_4"
+        },
+        [90500031] = {
+          Content = "那你呢，你相信什么？",
+          ContentTC = "那你呢，你相信什麼？",
+          DialogueId = 90500031,
+          GUID = "E28EAD56",
+          NextDialogue = 90500032,
+          SpeakNpcId = 100001
+        },
+        [90500032] = {
+          Content = "我？我相信……一场绚烂的爆炸后，这个世界可以变得简单很多。",
+          ContentTC = "我？我相信……一場絢爛的爆炸後，這個世界可以變得簡單很多。",
+          DialogueId = 90500032,
+          GUID = "E28EAD80",
+          NextOptions = {
+            [1] = 90500002,
+            [2] = 90500003
+          },
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_topic_04_5",
+          bForbidSkipOptions = true
+        },
+        [90500033] = {
+          Content = "瞧，一位爆炸的行家，帝国忠心的猎犬！要不是时机不对，真想和你打一场赌，看看谁爆炸的技艺更加高超……就以你家大小姐的安危为赌注，如何？",
+          ContentTC = "瞧，一位爆炸的行家，帝國忠心的獵犬！要不是時機不對，真想和你打一場賭，看看誰爆炸的技藝更加高超……就以你家大小姐的安危為賭注，如何？",
+          DialogueId = 90500033,
+          GUID = "E28EADAA",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_01"
+        },
+        [90500034] = {
+          Content = "帝国的明珠，尊贵的芙罗蒂娅殿下……你真的甘愿被你的叔父圈养起来，一直做笼子里的金丝雀吗？",
+          ContentTC = "帝國的明珠，尊貴的芙羅蒂婭殿下……你真的甘願被你的叔父圈養起來，一直做籠子裡的金絲雀嗎？",
+          DialogueId = 90500034,
+          GUID = "E28EADD4",
+          NextDialogue = 90500035,
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_02_1"
+        },
+        [90500035] = {
+          Content = "不如加入我们神弃者同盟吧。同盟会亲手清扫海伯利亚那腐朽蛀空的躯壳，然后再将你送上王座，这个提议能不能让你心动？",
+          ContentTC = "不如加入我們神棄者同盟吧。同盟會親手清掃海伯利亞那腐朽蛀空的軀殼，然後再將你送上王座，這個提議能不能讓你心動？",
+          DialogueId = 90500035,
+          GUID = "E28EADFE",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_02_2"
+        },
+        [90500036] = {
+          Content = "可以给我调一杯酒吗……喂，不要用这种提防的眼神看着人家啦！既然我被邀请到这里来，就不会对这里做什么破坏，这点做客的礼仪我还是明白的！",
+          ContentTC = "可以給我調一杯酒嗎……喂，不要用這種提防的眼神看著人家啦！既然我被邀請到這裡來，就不會對這裡做什麼破壞，這點做客的禮儀我還是明白的！",
+          DialogueId = 90500036,
+          GUID = "E28EAE28",
+          SpeakNpcId = 83203,
+          VoiceName = "voice/$Locale$/char/Kajia/vo_companio_03"
         },
         [100365691] = {
           DialogueId = 100365691,
@@ -380809,7 +385443,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           GUID = "100499134",
           SpeakNpcId = 100404,
           VoiceName = "voice/$Locale$/story/1004/100499/100499134"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 100499135,
+    MaxKey = 101287023,
+    Loader = function()
+      return {
         [100499135] = {
           Content = "对于他们来说，听这样的曲调，就意味着身份的尊贵。所以同样，他们也会讲究穿什么样的衣服，吃什么样的食物，才能彰显自己的身份。",
           ContentTC = "對於他們來說，聽這樣的曲調，就意味著身份的尊貴。所以同樣，他們也會講究穿什麼樣的衣服，吃什麼樣的食物，才能彰顯自己的身份。",
@@ -381827,15 +386469,7 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 101070171,
           GUID = "101070171",
           NextDialogue = 10107018
-        }
-      }
-    end
-  },
-  {
-    MinKey = 101070291,
-    MaxKey = 200055012,
-    Loader = function()
-      return {
+        },
         [101070291] = {
           Content = "谢谢你，是很漂亮的花。",
           ContentTC = "謝謝你，是很漂亮的花。",
@@ -382185,7 +386819,15 @@ PlayAnimation{_delay{8.1},ActorId{790053},AnimationId{"Explain01_End"},Duration{
           DialogueId = 101287023,
           GUID = "101287023",
           NextDialogue = 10128712
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 101287024,
+    MaxKey = 510009101,
+    Loader = function()
+      return {
         [101287024] = {
           Content = "再见。",
           ContentTC = "再見。",
@@ -383365,15 +388007,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 200055012,
           GUID = "200055012",
           NextDialogue = 20005504
-        }
-      }
-    end
-  },
-  {
-    MinKey = 200055013,
-    MaxKey = 510049022,
-    Loader = function()
-      return {
+        },
         [200055013] = {
           Content = "好的哦。",
           ContentTC = "好的哦。",
@@ -383783,7 +388417,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 510009101,
           GUID = "510009101",
           ImprPlusId = 1002
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 510009102,
+    MaxKey = 510054062,
+    Loader = function()
+      return {
         [510009102] = {
           Content = "你售卖情报，但你看起来不像个私家侦探，难道你有特别的情报来源？",
           ContentTC = "你售賣情報，但你看起來不像個私家偵探，難道你有特別的情報來源？",
@@ -384973,15 +389615,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 510049022,
           GUID = "510049022",
           NextDialogue = 51004905
-        }
-      }
-    end
-  },
-  {
-    MinKey = 510049023,
-    MaxKey = 710014042,
-    Loader = function()
-      return {
+        },
         [510049023] = {
           Content = "出示“旧钥匙”",
           ContentTC = "（出示「保險櫃鑰匙」）",
@@ -385374,7 +390008,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           GUID = "510054062",
           ImprPlusId = 1004,
           NextDialogue = 51005408
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 510054063,
+    MaxKey = 710052141,
+    Loader = function()
+      return {
         [510054063] = {
           Content = "如果我一分钟后就要饿死了，那么我宁愿去吃冰渣。",
           ContentTC = "如果我一分鐘後就要餓死了，那麽我寧願去吃冰渣。",
@@ -386504,15 +391146,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 710014042,
           GUID = "710014042",
           Scripts = "SetOutport{FinishType{2},OptionIdx{2}}"
-        }
-      }
-    end
-  },
-  {
-    MinKey = 710014051,
-    MaxKey = 741147026,
-    Loader = function()
-      return {
+        },
         [710014051] = {
           Content = "（卖给外地商人。）",
           ContentTC = "（賣給外地商人。）",
@@ -386843,7 +391477,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           ContentTC = "太神奇了，所有幸福硬幣我都要了！",
           DialogueId = 710052141,
           GUID = "710052071"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 710052142,
+    MaxKey = 741147076,
+    Loader = function()
+      return {
         [710052142] = {
           Content = "比起借助外物，我选择靠自己的双手来获得幸福。",
           ContentTC = "比起借助外物，我選擇靠自己的雙手來獲得幸福。",
@@ -388005,15 +392647,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114701:Think_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741147027,
-    MaxKey = 741147226,
-    Loader = function()
-      return {
+        },
         [741147027] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Think_End",
@@ -388511,7 +393145,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114703:Talk02_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741147077,
+    MaxKey = 741147276,
+    Loader = function()
+      return {
         [741147077] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Talk02_End",
@@ -390004,15 +394646,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114726:Talk01_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741147227,
-    MaxKey = 741147510,
-    Loader = function()
-      return {
+        },
         [741147227] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.20",
           Content = "Talk02_Start",
@@ -390509,7 +395143,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114729:Think_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741147277,
+    MaxKey = 741147705,
+    Loader = function()
+      return {
         [741147277] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Think_End",
@@ -391998,15 +396640,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114741:Disagree"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741147511,
-    MaxKey = 741148220,
-    Loader = function()
-      return {
+        },
         [741147511] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Explain01_Start",
@@ -392504,7 +397138,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114745:Agree"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741147706,
+    MaxKey = 741148412,
+    Loader = function()
+      return {
         [741147706] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Angry01_Start",
@@ -393999,15 +398641,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114755:Talk01_Start"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741148221,
-    MaxKey = 741149001,
-    Loader = function()
-      return {
+        },
         [741148221] = {
           Camera = "475.393555,129.051514,93.175293,0.000036,-0.99996,-164.797562,35.000008,100000.0,false,Disable,2.8",
           Content = "Talk01_End",
@@ -394489,7 +399123,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114761:Explain01_End"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741148413,
+    MaxKey = 741149124,
+    Loader = function()
+      return {
         [741148413] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "Explain02_Start",
@@ -395983,15 +400625,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TurnTo = {
             [1] = "74114771:p(90)"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741149002,
-    MaxKey = 741149712,
-    Loader = function()
-      return {
+        },
         [741149002] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "L180",
@@ -396490,7 +401124,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114773:Talk03_Start"
           }
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 741149125,
+    MaxKey = 750000904,
+    Loader = function()
+      return {
         [741149125] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "Talk03_End",
@@ -397984,15 +402626,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           TalkActionId = {
             [1] = "74114785:Explain01_End"
           }
-        }
-      }
-    end
-  },
-  {
-    MinKey = 741149713,
-    MaxKey = 801103032,
-    Loader = function()
-      return {
+        },
         [741149713] = {
           Camera = "562.100586,152.578491,110.129761,0.000036,-1.199948,-164.795944,35.000011,100000.0,false,Disable,2.17",
           Content = "Explain02_Start",
@@ -398439,7 +403073,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           },
           NextDialogue = 750000905,
           SpeakNpcId = 76000015
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 750000905,
+    MaxKey = 801204401,
+    Loader = function()
+      return {
         [750000905] = {
           Camera = "43.609863,-3.280762,142.0,0.0,-0.200008,179.000198,35.0,100000.0,false,DoNotOverride,2.8",
           Content = "CM_Sad01",
@@ -399613,15 +404255,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 801103032,
           GUID = "801103032",
           NextDialogue = 80110304
-        }
-      }
-    end
-  },
-  {
-    MinKey = 801103051,
-    MaxKey = 802000101,
-    Loader = function()
-      return {
+        },
         [801103051] = {
           Content = "打一下试试！",
           ContentTC = "打一下試試！",
@@ -399971,7 +404605,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 801204401,
           GUID = "801204401",
           NextDialogue = 80120441
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 801204471,
+    MaxKey = 900700012,
+    Loader = function()
+      return {
         [801204471] = {
           Content = "都长大了——指今天又哭着鼻子跑了过来？",
           ContentTC = "都長大了——指今天又哭著鼻子跑了過來？",
@@ -401020,15 +405662,7 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 802000101,
           GUID = "C8C5B64E",
           NextDialogue = 80200012
-        }
-      }
-    end
-  },
-  {
-    MinKey = 802000102,
-    MaxKey = 7411482302,
-    Loader = function()
-      return {
+        },
         [802000102] = {
           Content = "这点小事不用介意的。",
           ContentTC = "這點小事不用介意的。",
@@ -401376,7 +406010,15 @@ PlayFacial{ActorId{100001},FacialId{"None"}}
           DialogueId = 900700012,
           GUID = "900700012",
           NextDialogue = 90070201
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = 900700013,
+    MaxKey = 7411482302,
+    Loader = function()
+      return {
         [900700013] = {
           Content = "你似乎总是闷闷不乐，是不是最近有什么心事？",
           ContentTC = "你似乎總是悶悶不樂，是不是最近有什麼心事？",

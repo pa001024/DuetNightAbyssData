@@ -82,7 +82,7 @@ function M:InitialTempleAndPartyInfo(Temples, TelepointIcon, RegionIcon)
   for i = #Temples + 1, 3 do
     self["WBP_LevelMap_TempleConveyItem_" .. i]:SetVisibility(ESlateVisibility.Collapsed)
   end
-  self.Img_GuidePoint_Icon:SetBrushFromTexture(TelepointIcon)
+  self.Img_GuidePoint_Icon:SetBrushResourceObject(TelepointIcon)
   if RegionIcon then
     local Icon = LoadObject(RegionIcon)
     if Icon then

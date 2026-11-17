@@ -25,13 +25,13 @@ function M:UpdateGameStateOnRepInfo()
 end
 
 function M:OnRepBattleProgressInfo(BattleProgressInfo)
+  self.IsFlexibleTimer = BattleProgressInfo.IsFlexibleTimer or false
   local StyleName = EBattleProgressStyle:GetNameByValue(BattleProgressInfo.Style)
   local IsActive = StyleToVisibility[StyleName] or false
   self:SetWidgetActive(IsActive)
 end
 
 function M:InitUi()
-  self.CurTimerHandle = ""
   self:InitListenEvent()
   local Progress = 0
   self.Bar_Progress:SetPercent(Progress)
@@ -48,13 +48,20 @@ end
 
 function M:InitCountDown()
   self:InitUi()
-  self.CurTimerHandle = Const.BattleProgressTimerHandle
+  if not self.CurTimerHandle then
+    self.CurTimerHandle = Const.BattleProgressTimerHandle
+  end
   self:StopAnimation(self.Success)
   self:PlayAnimation(self.In)
 end
 
 function M:UpdateCountDownProgress()
-  local DisplayRemainTime = CommonUtils.GetClientTimerStructRemainTime(self.CurTimerHandle)
+  local DisplayRemainTime = 0
+  if self.IsFlexibleTimer then
+    DisplayRemainTime = CommonUtils.GetFlexibleTimerRemainTime(self.CurTimerHandle)
+  else
+    DisplayRemainTime = CommonUtils.GetClientTimerStructRemainTime(self.CurTimerHandle)
+  end
   if DisplayRemainTime < 0 then
     DisplayRemainTime = 0
   end
@@ -96,6 +103,9 @@ function M:OnRepBattleProgressNum(BattleProgressNum, MaxProgressNum)
   self.Icon_Enemy:SetRenderTranslation(FVector2D(IconEnemyX, 0))
   if MaxProgressNum <= BattleProgressNum then
     self.IsSuccess = true
+    if self.BlockSuccessAnimation then
+      return
+    end
     self:PlayAnimation(self.Success)
   end
 end
@@ -118,8 +128,12 @@ end
 
 function M:SetUpdateTimerActive(IsActive)
   if IsActive then
-    local Info = self.GameState.ClientTimerStruct:GetTimerInfo(self.CurTimerHandle)
-    self.TotalTime = Info.Time
+    if self.IsFlexibleTimer then
+      self.TotalTime = CommonUtils.GetFlexibleTimerTotalTime(self.CurTimerHandle)
+    else
+      local Info = self.GameState.ClientTimerStruct:GetTimerInfo(self.CurTimerHandle)
+      self.TotalTime = Info.Time
+    end
     self:AddTimer(0.1, self.UpdateCountDownProgress, true, 0, "UpdateCountDownProgress")
     AudioManager(self):PlayUISound(self, "event:/ui/activity/drama_challenge_progressbar_show", nil, nil)
   else

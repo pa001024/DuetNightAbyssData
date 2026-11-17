@@ -1,4 +1,5 @@
 local TalkUtils = require("BluePrints.Story.Talk.View.TalkUtils")
+local TalkFlowUtils = require("BluePrints.Story.Talk.TalkFlow.TalkFlowUtils")
 
 local function ShowUIDialoguePanel(UI)
   UI.Dialogue_Boss:SetVisibility(ESlateVisibility.SelfHitTestInvisible)
@@ -37,6 +38,7 @@ function M:Clear()
   self:ClearUI()
   self:ClearAudio()
   self:ClearAllTimers()
+  self:StopBossSpeechFlow()
   AudioManager(GWorld.GameInstance):RemoveAuANotifyForbidTag(self.UnitKey)
   EventManager:RemoveEvent(EventID.OnTeamRecoveryStateChange, self)
 end
@@ -68,6 +70,43 @@ function M:CreatePrepareDialogueNode(SubFlow, Params)
     })
   end)
   return PrepareNode
+end
+
+function M:PlayDialogue(bPauseResume, bSkipping)
+  if self.SpeechFlow then
+    DebugPrint("NewBossTalkTask:PlayDialogue 上一句未结束", self.SpeechFlow.DialogueId)
+    return
+  end
+  local Dialogue = self.TalkFlowController and self.TalkFlowController:GetDialogue()
+  if not Dialogue then
+    DebugPrint("NewBossTalkTask:PlayDialogue 当前句为空", self:GetTalkFlowType())
+    return
+  end
+  local SpeechFlow = TalkFlowUtils:CreateFlow(Dialogue.DialogueId, self:GetTalkFlowType(), self, function()
+    self:OnBossSpeechFinished()
+  end)
+  if not SpeechFlow then
+    DebugPrint("NewBossTalkTask:PlayDialogue 句流创建失败", Dialogue.DialogueId, self:GetTalkFlowType())
+    return
+  end
+  self.SpeechFlow = SpeechFlow
+  SpeechFlow:Start()
+end
+
+function M:OnBossSpeechFinished()
+  self.SpeechFlow = nil
+  if self.bCleared then
+    return
+  end
+  self.TalkFlowController:Iterate()
+end
+
+function M:StopBossSpeechFlow()
+  local SpeechFlow = self.SpeechFlow
+  self.SpeechFlow = nil
+  if SpeechFlow then
+    SpeechFlow:Stop()
+  end
 end
 
 function M:InitUI()

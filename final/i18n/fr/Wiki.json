@@ -235,7 +235,7 @@
   {
     "id": 2,
     "name": "Personnages",
-    "count": 55,
+    "count": 57,
     "subTypes": [
       {
         "id": 201,
@@ -701,6 +701,14 @@
                   10049302
                 ],
                 "unlock": 20101504
+              },
+              {
+                "id": 20101505,
+                "text": "Avant de rejoindre les Déchus, Katya usurpa le titre de « Charon Couronnée » afin d’infiltrer les Éolipyliens. Sa présence à la Forteresse de Lonza n’avait rien d’un hasard : elle était liée à une vengeance personnelle.",
+                "dialogues": [
+                  12082021
+                ],
+                "unlock": 20101505
               }
             ]
           },
@@ -1247,6 +1255,42 @@
                 "id": 20103701,
                 "text": "Rae Sloan est la sœur cadette de Darcy, l’une des victimes des expériences secrètes menées par la VIᵉ Légion.\n \nRae possède une capacité magique particulière qui lui permet d’entrevoir, dans ses rêves, certains souvenirs de sa sœur. C’est ainsi qu’elle découvrit une partie de la vérité sur ce qui lui était arrivé. Submergée par la douleur et la colère, elle chercha à se venger de la Légion et prit pour cible le lieutenant-colonel Johnson, qui avait été chargé de maintenir l’ordre sur le lieu d’enrôlement, préparant secrètement son assassinat.\n \nRhythm finit cependant par découvrir son projet et parvint à l’en empêcher. Grâce aux paroles de Rhythm, Rae renonça finalement à cette vengeance irréfléchie et décida de continuer à vivre en chérissant les précieux souvenirs qu’elle partageait avec sa sœur.",
                 "unlock": 20103701
+              }
+            ]
+          },
+          {
+            "id": 201038,
+            "title": "Clara",
+            "related": [
+              201015
+            ],
+            "texts": [
+              {
+                "id": 20103801,
+                "text": "Clara Brent. Ingénieure des Éolipyliens, elle fut autrefois la supérieure et la mentor de Katya. Animée par un profond idéalisme technologique, elle estimait que la mécanique devait être au service de l’être humain. L’Exosquelette minier qu’elle avait conçu fut volé puis altéré par le chercheur Leo, entraînant de nombreuses blessures invalidantes et amputations parmi les mineurs. Rongée par la culpabilité et voyant ses idéaux s’effondrer, Clara mit fin à ses jours en prenant des médicaments.",
+                "dialogues": [
+                  12081830
+                ],
+                "unlock": 20103801
+              }
+            ]
+          },
+          {
+            "id": 201039,
+            "title": "Carnot",
+            "related": [
+              101004,
+              409011,
+              409008
+            ],
+            "texts": [
+              {
+                "id": 20103901,
+                "text": "Technicien supérieur des Installations de forge souterraines de la Gare des Cent-Fleurs. Autrefois ingénieur prometteur, Carnot fut longtemps rejeté par ses collègues en raison de son caractère rigide et de son incapacité à flatter ses supérieurs, au point de rester relégué aux Installations de forge pendant près de vingt ans. Ayant désespérément besoin de fonds pour améliorer l’Exosquelette minier, il se retrouva en difficulté financière et attira ainsi l’attention des Déchus. Son projet d’amélioration suscita l’intérêt d’un fonctionnaire impérial, mais celui-ci, uniquement intéressé par le profit, trahit sa promesse et tenta de le faire éliminer. Totalement désillusionné par l’Empire, Carnot choisit dès lors d’aider les Déchus et participa à la préparation de l’attentat de la Gare des Cent-Fleurs.",
+                "dialogues": [
+                  12081723
+                ],
+                "unlock": 20103901
               }
             ]
           }
@@ -2478,7 +2522,7 @@
   {
     "id": 4,
     "name": "Civilisations",
-    "count": 107,
+    "count": 109,
     "subTypes": [
       {
         "id": 401,
@@ -2968,6 +3012,25 @@
                   10048506
                 ],
                 "unlock": 40301401
+              }
+            ]
+          },
+          {
+            "id": 403015,
+            "title": "Exosquelette minier",
+            "related": [
+              201038,
+              201039,
+              101007
+            ],
+            "texts": [
+              {
+                "id": 40301501,
+                "text": "Dispositif technique conçu par Clara Brent afin d’alléger la charge de travail des mineurs. La technologie fut volée par le chercheur Leo, qui modifia son système d’amortissement afin de réduire les coûts, provoquant de nombreuses blessures invalidantes parmi les mineurs. Son efficacité accrue permit néanmoins son déploiement à grande échelle dans tout le pays. Plusieurs années plus tard, Carnot découvrit par hasard des notes dans une base de données et tenta de s’en servir pour améliorer la sécurité de l’Exosquelette minier et les conditions de travail des ouvriers. Cette tentative se solda finalement par un échec.",
+                "dialogues": [
+                  12081825
+                ],
+                "unlock": 40301501
               }
             ]
           }
@@ -4677,6 +4740,22 @@
                 "id": 40901001,
                 "text": "« Oui... Peut-être que continuer à vivre du mieux que l’on peut suffit déjà. »\nScénario : Beryl\nSupervision : WANDOU\n \nAprès la Traque aux Charons, Rhythm quitta la Légion. La perte d’un être cher et l’effondrement de ses convictions lui firent momentanément perdre le cap. Elle ne trouva alors d’autre refuge que de multiplier les petits boulots pour s’engourdir l’esprit, jusqu’au jour où elle découvrit par hasard, dans les affaires personnelles de Blues, la liste d’admission de la VIᵉ Légion de l’époque. \nEn voyant les noms de personnes ayant connu une tragédie semblable à celle de son frère cadet, Rhythm décida de rendre visite à leurs familles et de leur apporter toute l’aide dont elle était capable. \nAu contact de familles de victimes aux parcours variés, elle découvrit la froideur comme la chaleur de l’être humain, et retrouva des haines et des souffrances qui lui semblaient familières. Sans même s’en rendre compte, son propre état d’esprit commença lui aussi à changer...",
                 "unlock": 40901001
+              }
+            ]
+          },
+          {
+            "id": 409011,
+            "title": "Pour qui retentit le sifflet ?",
+            "related": [
+              201015,
+              201039,
+              201038
+            ],
+            "texts": [
+              {
+                "id": 40901101,
+                "text": "« Plutôt que de rester là à regarder le futur que t’avais imaginé se faire ronger de l’intérieur par ces parasites... autant... pousser la destruction jusqu’au bout. »\nScénario : WANDOU\n \nDéterminé à sauver Berenica, {nickname} s’infiltra dans la Gare des Cent-Fleurs, mais se retrouva malgré {性别:lui|elle} au cœur d’un attentat et d’un détournement de train minutieusement orchestrés par les Déchus. Grâce à l’aide de la princesse impériale Flora et des autres passagers, {nickname} parvint à contrecarrer une partie de leur plan. Mais {性别:il|elle} finit par tomber dans l’eau et reste depuis introuvable.\nQuelques jours avant l’attentat, Katya, « Messager » des Déchus, arriva aux Installations de forge souterraines de la Gare des Cent-Fleurs avec son subordonné Halogi. Tous deux commencèrent alors les préparatifs d’un vaste complot...",
+                "unlock": 40901101
               }
             ]
           }

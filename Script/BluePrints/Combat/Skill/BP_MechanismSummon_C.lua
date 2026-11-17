@@ -78,7 +78,9 @@ function BP_MechanismSummon_C:OnDead(KillMineRoleEid, KillMineSkillId, DeathReas
   end
   self:OnMechanismSummonDead(KillMineRoleEid, KillMineSkillId, DeathReason)
   self:DestroyAllCreatures(ECreatureDeathWithCreator.Normal, EDeathReason.CreatureNotDelay)
-  if self.Data and self.Data.DelayDestroyTime then
+  if DeathReason == EDeathReason.ClearSummons then
+    self:EMActorDestroy(EDestroyReason.MechanismSummon)
+  elseif self.Data and self.Data.DelayDestroyTime then
     self.FXComponent:StopAllEffects(false)
     self:AddTimer_Combat(self.Data.DelayDestroyTime, function()
       self:EMActorDestroy(EDestroyReason.MechanismSummon)

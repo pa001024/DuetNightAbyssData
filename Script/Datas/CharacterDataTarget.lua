@@ -3818,6 +3818,228 @@ return ReadOnly("CharacterDataTarget", {
       CharText = "UI_CHAR_DATA_TEXT_32020404"
     }
   },
+  [3203] = {
+    [30001] = {
+      CharDataName = T.RT_1,
+      CharDataTarget = 30001,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_20",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 1,
+      CharDataUnlockLevel = 20,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030101"
+    },
+    [30002] = {
+      CharDataName = T.RT_2,
+      CharDataTarget = 30002,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_30",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 2,
+      CharDataUnlockLevel = 30,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030102"
+    },
+    [30003] = {
+      CharDataName = T.RT_3,
+      CharDataTarget = 30003,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_40",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 3,
+      CharDataUnlockLevel = 40,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030103"
+    },
+    [30004] = {
+      CharDataName = T.RT_4,
+      CharDataTarget = 30004,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_50",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 4,
+      CharDataUnlockLevel = 50,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030104"
+    },
+    [30005] = {
+      CharDataName = T.RT_5,
+      CharDataTarget = 30005,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_60",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 5,
+      CharDataUnlockLevel = 60,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030105"
+    },
+    [30006] = {
+      CharDataName = T.RT_6,
+      CharDataTarget = 30006,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_20",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 1,
+      CharDataUnlockLevel = 20,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030201"
+    },
+    [30007] = {
+      CharDataName = T.RT_7,
+      CharDataTarget = 30007,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_30",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 2,
+      CharDataUnlockLevel = 30,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030202"
+    },
+    [30008] = {
+      CharDataName = T.RT_8,
+      CharDataTarget = 30008,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_40",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 3,
+      CharDataUnlockLevel = 40,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030203"
+    },
+    [30009] = {
+      CharDataName = T.RT_9,
+      CharDataTarget = 30009,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_50",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 4,
+      CharDataUnlockLevel = 50,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030204"
+    },
+    [30010] = {
+      CharDataName = T.RT_10,
+      CharDataTarget = 30010,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_60",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 5,
+      CharDataUnlockLevel = 60,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030205"
+    },
+    [30011] = {
+      CharDataName = T.RT_11,
+      CharDataTarget = 30011,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_20",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 1,
+      CharDataUnlockLevel = 20,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030301"
+    },
+    [30012] = {
+      CharDataName = T.RT_12,
+      CharDataTarget = 30012,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_30",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 2,
+      CharDataUnlockLevel = 30,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030302"
+    },
+    [30013] = {
+      CharDataName = T.RT_13,
+      CharDataTarget = 30013,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_40",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 3,
+      CharDataUnlockLevel = 40,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030303"
+    },
+    [30014] = {
+      CharDataName = T.RT_14,
+      CharDataTarget = 30014,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_50",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 4,
+      CharDataUnlockLevel = 50,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030304"
+    },
+    [30015] = {
+      CharDataName = T.RT_15,
+      CharDataTarget = 30015,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_60",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 5,
+      CharDataUnlockLevel = 60,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030305"
+    },
+    [30016] = {
+      CharDataName = T.RT_16,
+      CharDataTarget = 30016,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_20",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 1,
+      CharDataUnlockLevel = 20,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030401"
+    },
+    [30017] = {
+      CharDataName = T.RT_17,
+      CharDataTarget = 30017,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_30",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 2,
+      CharDataUnlockLevel = 30,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030402"
+    },
+    [30018] = {
+      CharDataName = T.RT_18,
+      CharDataTarget = 30018,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_40",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 3,
+      CharDataUnlockLevel = 40,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030403"
+    },
+    [30019] = {
+      CharDataName = T.RT_19,
+      CharDataTarget = 30019,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_50",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 4,
+      CharDataUnlockLevel = 50,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030404"
+    },
+    [30020] = {
+      CharDataName = T.RT_20,
+      CharDataTarget = 30020,
+      CharDataTargetDescribe = "UI_CHAR_DATA_UNLOCK_60",
+      CharDataTargetParam = 1,
+      CharDataTargetType = 10101,
+      CharDataType = 5,
+      CharDataUnlockLevel = 60,
+      CharId = 3203,
+      CharText = "UI_CHAR_DATA_TEXT_32030405"
+    }
+  },
   [3301] = {
     [14001] = {
       CharDataName = T.RT_1,

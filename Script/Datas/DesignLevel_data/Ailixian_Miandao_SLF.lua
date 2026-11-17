@@ -13,17 +13,17 @@ return {
     ["2910017"] = {
       CreatorId = 2910017,
       UnitType = "Mechanism",
-      UnitId = 190020
+      UnitId = 190122
     },
-    ["2910018"] = {
-      CreatorId = 2910018,
-      UnitType = "Mechanism",
-      UnitId = 190021
+    ["2910044"] = {
+      CreatorId = 2910044,
+      UnitType = "Drop",
+      UnitId = 2000141
     },
-    ["2910019"] = {
-      CreatorId = 2910019,
-      UnitType = "Mechanism",
-      UnitId = 190021
+    ["2910045"] = {
+      CreatorId = 2910045,
+      UnitType = "Drop",
+      UnitId = 2000140
     },
     ["2910014"] = {
       CreatorId = 2910014,
@@ -76,42 +76,42 @@ return {
         ["2910028"] = {
           CreatorId = 2910028,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8005001
         },
         ["2910027"] = {
           CreatorId = 2910027,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8005001
         },
         ["2910026"] = {
           CreatorId = 2910026,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8004001
         },
         ["2910025"] = {
           CreatorId = 2910025,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8004001
         },
         ["2910029"] = {
           CreatorId = 2910029,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8005001
         },
         ["2910022"] = {
           CreatorId = 2910022,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8004001
         },
         ["2910023"] = {
           CreatorId = 2910023,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8005001
         },
         ["2910024"] = {
           CreatorId = 2910024,
           UnitType = "Monster",
-          UnitId = 6016001
+          UnitId = 8004019
         }
       },
       ManualItem = {}

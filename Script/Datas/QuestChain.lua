@@ -1437,6 +1437,22 @@ return ReadOnly("QuestChain", {
     StoryPath = "ActiveQuest/ActiveLise/120706.story",
     UnlockCondition = 120705
   },
+  [120801] = {
+    ChapterName = "UI_ChapterName_E0",
+    ChapterNumber = "UI_ChapterNumber_W0",
+    Episode = "Episode_Kajia",
+    EpisodeName = "Name_120801",
+    IfAutoStart = true,
+    MainStoryUnlockMessage = "Textmap_UnlockTitle",
+    QuestChainId = 120801,
+    QuestChainName = "Name_120801",
+    QuestChainReward = {50671},
+    QuestChainType = 6,
+    ShowCondition = 120801,
+    StartTime = LocalTimeProxy(1776909600),
+    StoryPath = "ActiveQuest/ActiveKajia/120801.story",
+    UnlockCondition = 120801
+  },
   [200101] = {
     ChapterName = "UI_ChapterName_01",
     Episode = "Name_200101",

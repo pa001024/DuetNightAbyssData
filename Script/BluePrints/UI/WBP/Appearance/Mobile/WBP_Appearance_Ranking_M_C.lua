@@ -32,7 +32,13 @@ end
 function M:OnKeyDown(MyGeometry, InKeyEvent)
   local InKey = UE4.UKismetInputLibrary.GetKey(InKeyEvent)
   local InKeyName = UE4.UFormulaFunctionLibrary.Key_GetFName(InKey)
-  if "Escape" == InKeyName then
+  if UE4.UKismetInputLibrary.Key_IsGamepadKey(InKey) then
+    if InKeyName == UIConst.GamePadKey.FaceButtonRight then
+      self:CloseSelf()
+    elseif InKeyName == UIConst.GamePadKey.LeftThumb then
+      self:OnMyselfButtonClicked()
+    end
+  elseif "Escape" == InKeyName then
     self:CloseSelf()
   end
   return UE4.UWidgetBlueprintLibrary.Handled()

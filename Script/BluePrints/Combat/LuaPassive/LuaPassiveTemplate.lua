@@ -243,4 +243,10 @@ end
 function M:RougeEnterNewRoom(Character)
 end
 
+function M:OnSeasonAffixAdded(Character, AffixId, Source)
+end
+
+function M:OnSeasonAffixRemoved(Character, AffixId, Source)
+end
+
 return M

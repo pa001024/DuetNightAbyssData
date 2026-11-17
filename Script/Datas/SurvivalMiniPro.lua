@@ -16,6 +16,13 @@ local ReadOnly = (DataMgr or {}).ReadOnly or function(n, x)
   return x
 end
 return ReadOnly("SurvivalMiniPro", {
+  [24104] = {
+    DungeonId = 24104,
+    IsCycleSpawn = false,
+    MonsterSpawnId = {88806001},
+    SpMonsterSpawnId = {88806003},
+    SpMonsterSpawnTime = 40
+  },
   [30601] = {
     DungeonId = 30601,
     MonsterSpawnId = T.RT_1,

@@ -232,5 +232,25 @@ return ReadOnly("DailyPack", {
     },
     RewardMailId = 10037,
     RewardPeriod = 5
+  },
+  [9012] = {
+    BannerCharId = 3203,
+    BannerId = 808,
+    BuyReward = 12165,
+    DailyPackId = 9012,
+    GoodsId = "com.hero.dna.Pay_DailyCharaShards_kajia",
+    LoginRequire = T.RT_1,
+    MainRewardCount = 1,
+    MainRewardId = 12267,
+    Name = "DailyPack_Name_1",
+    Reward = {
+      [1] = 12267,
+      [2] = 12267,
+      [3] = 12267,
+      [4] = 12267,
+      [5] = 12267
+    },
+    RewardMailId = 10037,
+    RewardPeriod = 5
   }
 })

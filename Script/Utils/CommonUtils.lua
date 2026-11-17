@@ -823,11 +823,11 @@ function CommonUtils:ToStringEx(value)
   if "table" == ValueType then
     return CommonUtils:TableToStr(value)
   elseif "string" == ValueType then
-    return "\"" .. value .. "\""
+    return (string.format("%q", value):gsub("\\\n", "\\n"))
   elseif "number" == ValueType or "boolean" == ValueType then
     return tostring(value)
   else
-    return "\"" .. tostring(value) .. "\""
+    return (string.format("%q", tostring(value)):gsub("\\\n", "\\n"))
   end
 end
 
@@ -940,8 +940,9 @@ end
 
 function CommonUtils:GetActionMappingKeyName(ActionName, IsGamepad)
   local Avatar = GWorld:GetAvatar()
-  if Avatar and Avatar.ActionMapping:Length() > 0 and Avatar.ActionMapping[ActionName] and not IsGamepad then
-    return Avatar.ActionMapping[ActionName]
+  local KeyMapping = Avatar and not IsGamepad and Avatar:GetCurrentKeyMapping()
+  if KeyMapping and KeyMapping[ActionName] then
+    return KeyMapping[ActionName]
   else
     local InputSetting = UE4.UInputSettings.GetInputSettings()
     local ActionKeys = UE4.TArray(UE4.FInputActionKeyMapping)
@@ -973,8 +974,9 @@ function CommonUtils:GetWASDKeyName(ActionName)
     return Ret
   end
   local Avatar = GWorld:GetAvatar()
-  if Avatar and Avatar.ActionMapping:Length() > 0 and Avatar.ActionMapping[ActionName] then
-    Ret = Avatar.ActionMapping[ActionName]
+  local KeyMapping = Avatar and Avatar:GetCurrentKeyMapping()
+  if KeyMapping and KeyMapping[ActionName] then
+    Ret = KeyMapping[ActionName]
   end
   return Ret
 end
@@ -1375,6 +1377,64 @@ function CommonUtils.HasClientTimerStruct(TimerHandle)
   return Info.Key ~= "None"
 end
 
+function CommonUtils.GetFlexibleTimerRemainTime(TimerHandle)
+  if not TimerHandle then
+    return 0
+  end
+  local GameState = UE4.UGameplayStatics.GetGameState(GWorld.GameInstance)
+  if not GameState then
+    return 0
+  end
+  local Info = GameState.FlexibleTimerStruct:GetTimerInfo(TimerHandle)
+  if Info.Key == "None" then
+    return 0
+  end
+  if Info.bPaused then
+    return Info.RemainTime
+  end
+  local ServerTimeNow = GameState:GetSyncedServerTimeSeconds(Info.IsRealTime)
+  local RemainTime = Info.RemainTime - (ServerTimeNow - Info.ServerTimeSeconds)
+  if RemainTime < 0 then
+    RemainTime = 0
+  end
+  return RemainTime
+end
+
+function CommonUtils.GetFlexibleTimerTotalTime(TimerHandle)
+  if not TimerHandle then
+    return 0
+  end
+  local GameState = UE4.UGameplayStatics.GetGameState(GWorld.GameInstance)
+  if not GameState then
+    return 0
+  end
+  local Info = GameState.FlexibleTimerStruct:GetTimerInfo(TimerHandle)
+  if Info.Key == "None" then
+    return 0
+  end
+  return Info.Time
+end
+
+function CommonUtils.GetFlexibleTimerPassedTime(TimerHandle)
+  local PassedTime = CommonUtils.GetFlexibleTimerTotalTime(TimerHandle) - CommonUtils.GetFlexibleTimerRemainTime(TimerHandle)
+  if PassedTime < 0 then
+    PassedTime = 0
+  end
+  return PassedTime
+end
+
+function CommonUtils.HasFlexibleTimer(TimerHandle)
+  if not TimerHandle then
+    return false
+  end
+  local GameState = UE4.UGameplayStatics.GetGameState(GWorld.GameInstance)
+  if not GameState then
+    return false
+  end
+  local Info = GameState.FlexibleTimerStruct:GetTimerInfo(TimerHandle)
+  return Info.Key ~= "None"
+end
+
 function CommonUtils.GetDungeonUIParams(UIName)
   local GameState = UE4.UGameplayStatics.GetGameState(GWorld.GameInstance)
   if not GameState:IsInRegion() then
@@ -1592,8 +1652,14 @@ function CommonUtils.TableToString3(tbl)
     return s:gsub("\\\n", "\\n"):gsub("\r", "")
   end
   
+  local LuaKeywords = {}
+  local KeywordList = "and break do else elseif end false for function goto if in local nil not or repeat return then true until while"
+  for Word in string.gmatch(KeywordList, "%a+") do
+    LuaKeywords[Word] = true
+  end
+  
   local function isValidLuaIdentifier(s)
-    return type(s) == "string" and s:match("^[a-zA-Z_][a-zA-Z0-9_]*$") ~= nil
+    return type(s) == "string" and s:match("^[a-zA-Z_][a-zA-Z0-9_]*$") ~= nil and not LuaKeywords[s]
   end
   
   local function getSortedKeys(t)
@@ -1758,19 +1824,19 @@ function CommonUtils.UnSerializeAccessoryCustomParams(CustomParams, AccessoryTyp
     local Data = DataMgr.CustomOffset[AccessoryType]
     if Data then
       if Data.LocationLimit then
-        math.clamp(Position.X, Data.LocationLimit[1], Data.LocationLimit[2])
-        math.clamp(Position.Y, Data.LocationLimit[1], Data.LocationLimit[2])
-        math.clamp(Position.Z, Data.LocationLimit[1], Data.LocationLimit[2])
+        Position.X = math.clamp(Position.X, Data.LocationLimit[1], Data.LocationLimit[2])
+        Position.Y = math.clamp(Position.Y, Data.LocationLimit[1], Data.LocationLimit[2])
+        Position.Z = math.clamp(Position.Z, Data.LocationLimit[1], Data.LocationLimit[2])
       end
       if Data.RotationLimit then
-        math.clamp(Rotation.Pitch, Data.RotationLimit[1], Data.RotationLimit[2])
-        math.clamp(Rotation.Pitch, Data.RotationLimit[1], Data.RotationLimit[2])
-        math.clamp(Rotation.Roll, Data.RotationLimit[1], Data.RotationLimit[2])
+        Rotation.Pitch = math.clamp(Rotation.Pitch, Data.RotationLimit[1], Data.RotationLimit[2])
+        Rotation.Yaw = math.clamp(Rotation.Yaw, Data.RotationLimit[1], Data.RotationLimit[2])
+        Rotation.Roll = math.clamp(Rotation.Roll, Data.RotationLimit[1], Data.RotationLimit[2])
       end
       if Data.ScaleLimit then
-        math.clamp(Scale.X, Data.ScaleLimit[1], Data.ScaleLimit[2])
-        math.clamp(Scale.Y, Data.ScaleLimit[1], Data.ScaleLimit[2])
-        math.clamp(Scale.Z, Data.ScaleLimit[1], Data.ScaleLimit[2])
+        Scale.X = math.clamp(Scale.X, Data.ScaleLimit[1], Data.ScaleLimit[2])
+        Scale.Y = math.clamp(Scale.Y, Data.ScaleLimit[1], Data.ScaleLimit[2])
+        Scale.Z = math.clamp(Scale.Z, Data.ScaleLimit[1], Data.ScaleLimit[2])
       end
     end
   end

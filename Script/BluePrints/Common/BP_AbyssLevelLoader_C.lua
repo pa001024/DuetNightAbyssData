@@ -18,6 +18,7 @@ function M:ReceiveBeginPlay()
   self.SceneCaptureComponent:SetComponentTickEnabled(false)
   self.SceneCaptureComponent.bCaptureEveryFrame = false
   self.SceneCaptureComponent.bCaptureOnMovement = false
+  self.LoadAllNextWhenReconnect = false
 end
 
 function M:ReceiveEndPlay(Reason)
@@ -74,6 +75,9 @@ function M:UnloadLevelByBPArrow(PlayerCharacter, BPArrow)
     return
   end
   local levelId = PlayerCharacter.CurrentLevelId:GetRef(1)
+  if PlayerCharacter.CurrentLevelId:Num() > 1 then
+    levelId = self:GetLevelIdByLocation(PlayerCharacter.CurrentLocation)
+  end
   if BPArrow.LevelId ~= levelId and BPArrow.OtherLevelId ~= levelId then
     print(_G.LogTag, "WARNING: character level id ERROR from BPArrow:" .. BPArrow.DisplayName .. "  LevelId:" .. BPArrow.LevelID .. "  Character level ID:" .. levelId)
     return

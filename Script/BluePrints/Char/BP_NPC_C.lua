@@ -1068,7 +1068,7 @@ function BP_NPC_C:OnEMActorDestroy_Lua(DestroyReason)
   if self.UnitId == 818054 then
     self:RemoveTimer("TempSetMoveMode")
   end
-  if GameMode then
+  if GameMode and URuntimeCommonFunctionLibrary.IsWorldCompositionEnabled(self) then
     GameMode:GetRegionDataMgrSubSystem():DeadRegionActorData(self, DestroyReason, GameMode:GetActorLevelName(self))
   end
   self:CommonOnEMActorDestroy(DestroyReason)

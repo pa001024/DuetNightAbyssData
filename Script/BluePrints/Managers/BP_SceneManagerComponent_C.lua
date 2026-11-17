@@ -656,27 +656,16 @@ end
 
 function BP_SceneManagerComponent_C:RemoveRegionOtherPlayerGuide(Eid)
   DebugPrint("RemoveRegionOtherPlayerGuide Eid: ", Eid)
-  local DeleteName = tostring(Eid)
-  CoroutineUtils.RunAsyncTask(self, "RemoveRegionOtherPlayerGuide_GetUIObjAsync" .. DeleteName, function(CoroutineObj)
-    local GameInstance = GWorld.GameInstance
-    local UIManager = GameInstance:GetGameUIManager()
-    if not UIManager then
-      return
-    end
-    local GuideIcon = UIManager:GetUIObjAsync(DeleteName, CoroutineObj)
-    local TargetActor
-    local BattleInstance = Battle(self)
-    if BattleInstance then
-      TargetActor = BattleInstance:GetEntity(Eid)
-    end
-    if GuideIcon then
-      if IsValid(TargetActor) then
-        self:UpdateSceneGuideIcon(Eid, TargetActor, nil, "Delete", true)
-      else
-        self:UpdateSceneGuideIcon(Eid, nil, nil, "Delete", true)
-      end
-    end
-  end)
+  local TargetActor
+  local BattleInstance = Battle(self)
+  if BattleInstance then
+    TargetActor = BattleInstance:GetEntity(Eid)
+  end
+  if IsValid(TargetActor) then
+    self:UpdateSceneGuideIcon(Eid, TargetActor, nil, "Delete", true)
+  else
+    self:UpdateSceneGuideIcon(Eid, nil, nil, "Delete", true)
+  end
 end
 
 function BP_SceneManagerComponent_C:UpdateSceneOtherPlayerGuide(Eid, OpType)
@@ -705,27 +694,16 @@ function BP_SceneManagerComponent_C:UpdateSceneOtherPlayerGuide(Eid, OpType)
       end
     end
   elseif "Exit" == OpType then
-    local DeleteName = tostring(Eid)
-    CoroutineUtils.RunAsyncTask(self, "UpdateSceneOtherPlayerGuide_GetUIObjAsync" .. DeleteName, function(CoroutineObj)
-      local GameInstance = GWorld.GameInstance
-      local UIManager = GameInstance:GetGameUIManager()
-      if not UIManager then
-        return
-      end
-      local GuideIcon = UIManager:GetUIObjAsync(DeleteName, CoroutineObj)
-      if GuideIcon then
-        local TargetActor
-        local BattleInstance = Battle(self)
-        if BattleInstance then
-          TargetActor = BattleInstance:GetEntity(Eid)
-        end
-        if IsValid(TargetActor) then
-          self:UpdateSceneGuideIcon(Eid, TargetActor, nil, "Delete", true)
-        else
-          self:UpdateSceneGuideIcon(Eid, nil, nil, "Delete", true)
-        end
-      end
-    end)
+    local TargetActor
+    local BattleInstance = Battle(self)
+    if BattleInstance then
+      TargetActor = BattleInstance:GetEntity(Eid)
+    end
+    if IsValid(TargetActor) then
+      self:UpdateSceneGuideIcon(Eid, TargetActor, nil, "Delete", true)
+    else
+      self:UpdateSceneGuideIcon(Eid, nil, nil, "Delete", true)
+    end
   end
 end
 
@@ -826,11 +804,10 @@ function BP_SceneManagerComponent_C:UpdateSceneGuideIcon(TargetEid, TargetActor,
         end
       end
       GuideName = GuideName .. tostring(TargetEid)
-      if "Monster" == GuideType and TargetActor.BlockTickLod_MoveComp then
-        if "Add" == OpType then
-          TargetActor:BlockTickLod_MoveComp(true, Const.BlockTickLodTag.SceneGuide)
-        elseif "Delete" == OpType then
-          TargetActor:BlockTickLod_MoveComp(false, Const.BlockTickLodTag.SceneGuide)
+      if "Delete" == OpType then
+        local IsMonsterUnit = TargetActor.UnitType == "Monster"
+        if IsMonsterUnit then
+          self:ReleaseGuideTickLodBlock(TargetActor)
         end
       end
     else

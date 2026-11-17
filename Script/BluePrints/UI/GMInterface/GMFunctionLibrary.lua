@@ -105,6 +105,18 @@ function GMFunctionLibrary.OpenTeamHallUI(WorldContext)
   UIManager:LoadUINew("TeamHall")
 end
 
+function GMFunctionLibrary.OpenDNASeasonQuest(WorldContext)
+  local DNASeasonQuestCommon = require("BluePrints.UI.WBP.DNASeasonQuest.Common.DNASeasonQuestCommon")
+  require("BluePrints.UI.WBP.DNASeasonQuest.Controller.DNASeasonQuestController")
+  DNASeasonQuestController:OpenView(WorldContext, DNASeasonQuestCommon.UIName)
+end
+
+function GMFunctionLibrary.OpenDNASeasonTier(WorldContext)
+  local DNASeasonTierCommon = require("BluePrints.UI.WBP.DNASeasonTier.Common.DNASeasonTierCommon")
+  require("BluePrints.UI.WBP.DNASeasonTier.Controller.DNASeasonTierController")
+  DNASeasonTierController:OpenView(WorldContext, DNASeasonTierCommon.UIName)
+end
+
 function GMFunctionLibrary.OpenTeamHallRecruitShare(WorldContext)
   TeamHallController:OpenRecruitShare(nil)
 end
@@ -365,10 +377,8 @@ function GMFunctionLibrary.SetTakeRecorderCapture(WorldContext, IsEnable)
   if FXPriorityManager then
     if IsEnable then
       FXPriorityManager.bEnableFXPool = false
-      FXPriorityManager.bEnableFXScalabilityOpt = false
     else
       FXPriorityManager.bEnableFXPool = true
-      FXPriorityManager.bEnableFXScalabilityOpt = true
     end
   end
   local NiagaraActor = UGameplayStatics.GetActorOfClass(WorldContext, ATakeRecorderNiagaraActor.StaticClass())
@@ -1133,7 +1143,7 @@ function GMFunctionLibrary.HideJumpWord()
 end
 
 function GMFunctionLibrary.SetShowLevelLoadingInfo(WorldContext, bEnabled)
-  _G.EnableShowLevelLoadingInfo = bEnabled
+  GMVariable.EnableShowLevelLoadingInfo = bEnabled
 end
 
 function GMFunctionLibrary.NetDelay(WorldContext, Delay)

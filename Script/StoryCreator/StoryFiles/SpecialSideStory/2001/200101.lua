@@ -45,7 +45,7 @@ return {
       key = "story_168500150638414",
       type = "StoryNode",
       name = "回据点",
-      pos = {x = 893.418893861095, y = 131.56860325525375},
+      pos = {x = 894.4533766197156, y = 130.3054453605169},
       propsData = {
         QuestId = 20010103,
         QuestDescriptionComment = "返回据点",
@@ -76,28 +76,16 @@ return {
       questNodeData = {
         lineData = {
           {
-            startQuest = "1719399822764159295",
-            startPort = "Out",
-            endQuest = "quest_168500150638420",
-            endPort = "Success"
+            startQuest = "quest_168500150638418",
+            startPort = "QuestStart",
+            endQuest = "17349427252613272",
+            endPort = "In"
           },
           {
             startQuest = "17349427252613272",
             startPort = "Out",
-            endQuest = "1719399822764159295",
-            endPort = "In"
-          },
-          {
-            startQuest = "quest_168500150638418",
-            startPort = "QuestStart",
-            endQuest = "17466889943015936",
-            endPort = "In"
-          },
-          {
-            startQuest = "17466889943015936",
-            startPort = "Out",
-            endQuest = "17349427252613272",
-            endPort = "In"
+            endQuest = "quest_168500150638420",
+            endPort = "Success"
           }
         },
         nodeData = {
@@ -105,28 +93,28 @@ return {
             key = "quest_168500150638418",
             type = "QuestStartNode",
             name = "QuestStart",
-            pos = {x = -11.111111111111128, y = 142.22222222222223},
+            pos = {x = 38.88888888888887, y = 306.22222222222223},
             propsData = {ModeType = 0}
           },
           quest_168500150638420 = {
             key = "quest_168500150638420",
             type = "QuestSuccessNode",
             name = "QuestSuccess",
-            pos = {x = 1500, y = 140},
+            pos = {x = 1128, y = 302},
             propsData = {ModeType = 0}
           },
           quest_168500150638422 = {
             key = "quest_168500150638422",
             type = "QuestFailNode",
             name = "QuestFail",
-            pos = {x = 1500, y = 340},
+            pos = {x = 1168, y = 536},
             propsData = {}
           },
           ["1719399822764159295"] = {
             key = "1719399822764159295",
             type = "ChangeStaticCreatorNode",
             name = "生成/销毁 NPC",
-            pos = {x = 847.0768410704843, y = 136.61938306089263},
+            pos = {x = 847.0768410704843, y = 134.61938306089263},
             propsData = {
               ActiveEnable = false,
               EnableBlackScreenSync = false,
@@ -140,7 +128,7 @@ return {
             key = "17349427252613272",
             type = "PlayOrStopBGMNode",
             name = "BGM节点",
-            pos = {x = 532.4444444444443, y = 138},
+            pos = {x = 522.4444444444443, y = 294},
             propsData = {
               SoundStateType = 3,
               SoundPriority = 2,
@@ -171,7 +159,7 @@ return {
       key = "story_1687149301525822",
       type = "StoryNode",
       name = "锻造后自动进对话完成（目前无锻造）",
-      pos = {x = 348.9795582478554, y = 325.6586878974306},
+      pos = {x = 347.9450754892347, y = 324.6242051388099},
       propsData = {
         QuestId = 20010104,
         QuestDescriptionComment = "去看看铁匠皎皎",
@@ -202,22 +190,10 @@ return {
       questNodeData = {
         lineData = {
           {
-            startQuest = "quest_168500150871928",
-            startPort = "QuestStart",
-            endQuest = "quest_1687149389274860",
-            endPort = "In"
-          },
-          {
             startQuest = "17482677101146042423",
             startPort = "Out",
             endQuest = "quest_168500150871930",
             endPort = "Success"
-          },
-          {
-            startQuest = "quest_1687149389274860",
-            startPort = "Out",
-            endQuest = "1753439904414348760",
-            endPort = "In"
           },
           {
             startQuest = "17536735624651001000",
@@ -284,6 +260,18 @@ return {
             startPort = "Out",
             endQuest = "17536735624651001000",
             endPort = "Branch_2"
+          },
+          {
+            startQuest = "quest_168500150871928",
+            startPort = "QuestStart",
+            endQuest = "17915371125041744537",
+            endPort = "In"
+          },
+          {
+            startQuest = "17915371125041744537",
+            startPort = "Out",
+            endQuest = "1753439904414348760",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -312,7 +300,7 @@ return {
             key = "quest_1687149389274860",
             type = "GoToRegionNode",
             name = "等待进入据点",
-            pos = {x = -235.7, y = 65.14999999999999},
+            pos = {x = -207.7, y = 371.15},
             propsData = {
               RegionType = 1,
               IsEnter = "Enter",
@@ -356,7 +344,7 @@ return {
             key = "1753439904414348760",
             type = "BranchQuestStartNode",
             name = "子任务开始节点",
-            pos = {x = 94.73064844434145, y = 59.076792336479514},
+            pos = {x = 94.73064844434145, y = 57.59531085499803},
             propsData = {
               AllQuestOptions = {
                 {
@@ -379,7 +367,7 @@ return {
             key = "1753442504350349957",
             type = "ResourceCollectNode",
             name = "获得Resource道具",
-            pos = {x = 729.1705354447898, y = -74.38000529852327},
+            pos = {x = 739.1705354447898, y = -78.38000529852327},
             propsData = {
               ResourceType = "Weapon",
               ResourceId = 20503,
@@ -387,14 +375,14 @@ return {
               bUseBagCount = true,
               bGuideUIEnable = true,
               GuideType = "P",
-              GuidePointName = "200006Point1"
+              GuidePointName = "QuestPoint_20010105"
             }
           },
           ["1753442514601350199"] = {
             key = "1753442514601350199",
             type = "ResourceCollectNode",
             name = "获得Resource道具",
-            pos = {x = 753.7181470639747, y = 243.2400191586911},
+            pos = {x = 755.7181470639747, y = 241.2400191586911},
             propsData = {
               ResourceType = "Resource",
               ResourceId = 40003,
@@ -403,14 +391,14 @@ return {
               bUseBagCount = true,
               bGuideUIEnable = true,
               GuideType = "P",
-              GuidePointName = "200006Point1"
+              GuidePointName = "QuestPoint_20010105"
             }
           },
           ["17536735624651001000"] = {
             key = "17536735624651001000",
             type = "CheckBranchQuestFinishedNode",
             name = "子任务结束节点",
-            pos = {x = 1408.5471046159275, y = 8.454268326324964},
+            pos = {x = 1405.5841416529645, y = 6.972786844843483},
             propsData = {
               InputBranchQuestNumber = 2,
               BranchQuestFinishOptions = {
@@ -461,10 +449,24 @@ return {
             key = "17536941800271007687",
             type = "SetVarNode",
             name = "设置变量值",
-            pos = {x = 1028.2501428656508, y = 245.21703899334557},
+            pos = {x = 1028.2501428656508, y = 243.21703899334557},
             propsData = {
               VarName = "ForgeDanyao",
               VarValue = 1
+            }
+          },
+          ["17915371125041744537"] = {
+            key = "17915371125041744537",
+            type = "GoToRegionNode",
+            name = "进入冰湖城",
+            pos = {x = -203.76451077943614, y = 46.51851851851852},
+            propsData = {
+              RegionType = 1,
+              IsEnter = "Enter",
+              RegionId = 101101,
+              bGuideUIEnable = true,
+              GuideType = "P",
+              GuideName = "QuestPoint_20010105"
             }
           }
         },
@@ -1068,7 +1070,7 @@ return {
       key = "17141991237123234484",
       type = "StoryNode",
       name = "门附近刷铁匠、播开车",
-      pos = {x = 352.35, y = 142.2},
+      pos = {x = 356.11175548589347, y = 139.80188087774292},
       propsData = {
         QuestId = 20010101,
         QuestDescriptionComment = "好像有什么人",
@@ -1140,7 +1142,7 @@ return {
             key = "quest_168507126927673",
             type = "TalkNode",
             name = "无头像开车200007",
-            pos = {x = 949.9665071770335, y = -41.014311712657545},
+            pos = {x = 949.9665071770335, y = -43.014311712657545},
             propsData = {
               IsNpcNode = false,
               FirstDialogueId = 20000401,
@@ -1190,7 +1192,7 @@ return {
             key = "17141991237123234488",
             type = "ChangeStaticCreatorNode",
             name = "生成/销毁 NPC",
-            pos = {x = 354.24362399053666, y = 168.6152284619033},
+            pos = {x = 354.24362399053666, y = 166.6152284619033},
             propsData = {
               ActiveEnable = true,
               EnableBlackScreenSync = false,
@@ -1204,7 +1206,7 @@ return {
             key = "17141991237123234489",
             type = "GoToRegionNode",
             name = "进入冰湖城",
-            pos = {x = 106.8, y = 164},
+            pos = {x = 106.8, y = 162},
             propsData = {
               RegionType = 1,
               IsEnter = "Enter",
@@ -1919,7 +1921,7 @@ return {
               RegionId = 101101,
               bGuideUIEnable = true,
               GuideType = "P",
-              GuideName = "TargetPoint_HomeBase"
+              GuideName = "QuestPoint_20010105"
             }
           }
         },
@@ -1962,28 +1964,46 @@ return {
       questNodeData = {
         lineData = {
           {
+            startQuest = "17194029896931769258",
+            startPort = "QuestStart",
+            endQuest = "17915368944755660",
+            endPort = "In"
+          },
+          {
+            startQuest = "17915368944755660",
+            startPort = "Out",
+            endQuest = "17194030419601770673",
+            endPort = "In"
+          },
+          {
             startQuest = "17421920869363642",
             startPort = "Out",
-            endQuest = "17194029896931769261",
-            endPort = "Success"
+            endQuest = "17915369419956672",
+            endPort = "In"
           },
           {
             startQuest = "17194030419601770673",
+            startPort = "Out",
+            endQuest = "17915370198288197",
+            endPort = "In"
+          },
+          {
+            startQuest = "17915370198288197",
             startPort = "Out",
             endQuest = "17421920869363642",
             endPort = "In"
           },
           {
-            startQuest = "17194029896931769258",
-            startPort = "QuestStart",
-            endQuest = "17466889052394173",
+            startQuest = "17915369419956672",
+            startPort = "Out",
+            endQuest = "17915369870037300",
             endPort = "In"
           },
           {
-            startQuest = "17466889052394173",
+            startQuest = "17915369870037300",
             startPort = "Out",
-            endQuest = "17194030419601770673",
-            endPort = "In"
+            endQuest = "17194029896931769261",
+            endPort = "Success"
           }
         },
         nodeData = {
@@ -1991,14 +2011,14 @@ return {
             key = "17194029896931769258",
             type = "QuestStartNode",
             name = "QuestStart",
-            pos = {x = 418, y = 306},
+            pos = {x = 508, y = 280},
             propsData = {ModeType = 0}
           },
           ["17194029896931769261"] = {
             key = "17194029896931769261",
             type = "QuestSuccessNode",
             name = "QuestSuccess",
-            pos = {x = 2104.285714285714, y = 295.7142857142857},
+            pos = {x = 2646.285714285714, y = 309.7142857142857},
             propsData = {ModeType = 0}
           },
           ["17194029896931769264"] = {
@@ -2012,7 +2032,7 @@ return {
             key = "17194030419601770673",
             type = "TalkNode",
             name = "对话节点",
-            pos = {x = 1330.4326675070556, y = 284.04082496090143},
+            pos = {x = 1328.4326675070556, y = 282.04082496090143},
             propsData = {
               IsNpcNode = false,
               FirstDialogueId = 20000601,
@@ -2020,7 +2040,7 @@ return {
               TalkType = "FixSimple",
               TalkStageName = "Stage_200006",
               BlendInTime = 0.3,
-              BlendOutTime = 0.5,
+              BlendOutTime = 0,
               InType = "FadeIn",
               OutType = "FadeOut",
               ShowFadeDetail = false,
@@ -2084,7 +2104,7 @@ return {
             key = "17421920869363642",
             type = "PlayOrStopBGMNode",
             name = "BGM节点",
-            pos = {x = 1837.7142857142853, y = 296.00000000000006},
+            pos = {x = 1865.7142857142853, y = 282.00000000000006},
             propsData = {
               SoundStateType = 3,
               SoundPriority = 2,
@@ -2096,7 +2116,7 @@ return {
             key = "17466889052394173",
             type = "GoToRegionNode",
             name = "等待进入据点",
-            pos = {x = 916.7214285714283, y = 286.0714285714286},
+            pos = {x = 888.7214285714283, y = 46.07142857142861},
             propsData = {
               RegionType = 1,
               IsEnter = "Enter",
@@ -2105,6 +2125,48 @@ return {
               GuideType = "P",
               GuideName = "200006Point1"
             }
+          },
+          ["17915368944755660"] = {
+            key = "17915368944755660",
+            type = "GoToRegionNode",
+            name = "进入冰湖城",
+            pos = {x = 882, y = 278},
+            propsData = {
+              RegionType = 1,
+              IsEnter = "Enter",
+              RegionId = 101101,
+              bGuideUIEnable = true,
+              GuideType = "P",
+              GuideName = "QuestPoint_20010105"
+            }
+          },
+          ["17915369419956672"] = {
+            key = "17915369419956672",
+            type = "ChangeStaticCreatorNode",
+            name = "生成/销毁 NPC",
+            pos = {x = 2116, y = 298},
+            propsData = {
+              ActiveEnable = false,
+              EnableBlackScreenSync = false,
+              EnableFadeIn = false,
+              EnableFadeOut = false,
+              NewTargetPointName = "",
+              StaticCreatorIdList = {1190151}
+            }
+          },
+          ["17915369870037300"] = {
+            key = "17915369870037300",
+            type = "CommonBlackFadeInOutNode",
+            name = "通用黑屏淡入淡出节点",
+            pos = {x = 2370, y = 296},
+            propsData = {FadeTime = 0.5, FadeType = "FadeOut"}
+          },
+          ["17915370198288197"] = {
+            key = "17915370198288197",
+            type = "CommonBlackFadeInOutNode",
+            name = "通用黑屏淡入淡出节点",
+            pos = {x = 1608, y = 262},
+            propsData = {FadeTime = 0, FadeType = "FadeIn"}
           }
         },
         commentData = {}

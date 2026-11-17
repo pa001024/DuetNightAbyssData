@@ -267,12 +267,7 @@ end
 
 function M:PetMain_SortItemContents()
   if self.PetItemContentsArray == self.ResourcePetItemContentsArray then
-    ArmoryUtils:SortItemContents(self.PetItemContentsArray, {
-      "_PetEntryRarity",
-      "_PetEntryId",
-      "SortPriority",
-      "UnitId"
-    }, CommonConst.DESC)
+    ArmoryUtils:SortEntryPets(self.PetItemContentsArray, 3, true)
   else
     ArmoryUtils:SortItemContents(self.PetItemContentsArray, {
       "LockType",
@@ -484,7 +479,6 @@ function M:OnPetDeleted(UniqueID)
 end
 
 function M:PetMain_OnStarTargetBtnClicked()
-  EMCache:Set("PetIsShowNew", false, true)
   local Avatar = GWorld:GetAvatar()
   local TargetType = CommonConst.DataType.Pet
   local TargetId = self.PetMain_CmpContent.UniqueId

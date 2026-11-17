@@ -2,12 +2,24 @@ require("UnLua")
 local ArmoryUtils = require("BluePrints.UI.WBP.Armory.ArmoryUtils")
 local WBP_Build_SquadEntrance_C = Class("BluePrints.UI.BP_UIState_C")
 
+function WBP_Build_SquadEntrance_C:Initialize(Initializer)
+  WBP_Build_SquadEntrance_C.Super.Initialize(self, Initializer)
+  self.bSquadInitialized = false
+  self.bAutoAssistReddotBound = false
+end
+
 function WBP_Build_SquadEntrance_C:Construct()
   self:InitDeviceInfo()
   self:InitListenEvent()
   self:EMShowReddot(false, EReddotType.New)
   self:InitBtn()
   self.Btn_Click.OnClicked:Add(self, self.EnterSquadMainUI)
+end
+
+function WBP_Build_SquadEntrance_C:InitSquad()
+  if self.bSquadInitialized then
+    return
+  end
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return
@@ -21,6 +33,7 @@ function WBP_Build_SquadEntrance_C:Construct()
     DebugPrint("thy   CheckSquadCondition false")
     return
   end
+  self.bSquadInitialized = true
   self:InitAutoAssistNewReddot()
   if Avatar.Weapons[Avatar.MeleeWeapon] and Avatar.Weapons[Avatar.RangedWeapon] then
     Avatar:TryCreateDefaultSquad()
@@ -29,7 +42,21 @@ function WBP_Build_SquadEntrance_C:Construct()
   end
 end
 
-function WBP_Build_SquadEntrance_C:InitUI()
+function WBP_Build_SquadEntrance_C:Destruct()
+  if self.bAutoAssistReddotBound then
+    ReddotManager.RemoveListener(ArmoryUtils.AutoAssistReddotNodeName.SquadEntranceNew, self)
+  end
+  self.bAutoAssistReddotBound = false
+  self.bSquadInitialized = false
+  if IsValid(self.GameInputModeSubsystem) then
+    self.GameInputModeSubsystem.OnInputMethodChanged:Remove(self, self.RefreshOpInfoByInputDevice)
+  end
+end
+
+function WBP_Build_SquadEntrance_C:InitUI(bInitSquad)
+  if bInitSquad then
+    self:InitSquad()
+  end
   self.Text_Build:SetText(GText("UI_Squad"))
   if self.CurInputDeviceType == ECommonInputType.Gamepad then
     local KeyInfo = {

@@ -133,6 +133,26 @@ function BP_CombatItemBase_C:SetActorHideTag(HideTag, Invisible)
   end
 end
 
+function BP_CombatItemBase_C:SetInteractiveEnabled(bEnabled)
+  local function ApplyComp(Comp)
+    if not Comp then
+      return
+    end
+    Comp.bCanUsed = bEnabled
+    if Comp.UpdateInteractiveUIState and (IsClient(self) or IsStandAlone(self)) then
+      Comp:UpdateInteractiveUIState()
+    end
+  end
+  
+  if self.InteractiveComponents and self.InteractiveComponents:Length() > 0 then
+    for i = 1, self.InteractiveComponents:Length() do
+      ApplyComp(self.InteractiveComponents:GetRef(i))
+    end
+    return
+  end
+  ApplyComp(self.ChestInteractiveComponent or self.DefaultInteractiveComponent)
+end
+
 function BP_CombatItemBase_C:HideMechanism(NeedCallBack, Reason, AlwaysShow)
   local CompArray = self:K2_GetComponentsByClass(UShapeComponent:StaticClass())
   for i, v in pairs(CompArray) do
@@ -148,6 +168,7 @@ function BP_CombatItemBase_C:HideMechanism(NeedCallBack, Reason, AlwaysShow)
   if NeedCallBack then
     EventManager:AddEvent(EventID.ConditionComplete, self, self.ShowMechanismWithCondition)
   end
+  self:SetInteractiveEnabled(false)
 end
 
 function BP_CombatItemBase_C:ShowMechanismWithCondition(ShowConditionId)
@@ -164,6 +185,7 @@ function BP_CombatItemBase_C:ShowMechanismWithCondition(ShowConditionId)
   end
   EventManager:RemoveEvent(EventID.ConditionComplete, self)
   self:SetActorHideTag("Condition", false)
+  self:SetInteractiveEnabled(true)
 end
 
 function BP_CombatItemBase_C:ShowMechanism(Reason)
@@ -176,6 +198,7 @@ function BP_CombatItemBase_C:ShowMechanism(Reason)
     v:SetCollisionEnabled(1)
   end
   self:SetActorHideTag(Reason, false)
+  self:SetInteractiveEnabled(true)
 end
 
 function BP_CombatItemBase_C:SetLifeTime(LifeTime, Reason)

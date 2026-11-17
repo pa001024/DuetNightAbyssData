@@ -236,6 +236,17 @@ return ReadOnly("CharVoice2Gacha", {
       }
     }
   },
+  [3203] = {
+    [1] = {
+      [1] = {
+        VoiceId = 11198,
+        VoiceRes = T.RT_1,
+        VoiceText = {
+          [1] = "voice_ch_char_Kajia_vo_gain"
+        }
+      }
+    }
+  },
   [3301] = {
     [1] = {
       [1] = {

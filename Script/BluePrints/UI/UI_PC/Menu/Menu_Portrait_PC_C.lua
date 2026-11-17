@@ -11,16 +11,12 @@ function Menu_Portrait_PC_C:OnLoaded(...)
 end
 
 function Menu_Portrait_PC_C:SetImage(Path, Id, IsHeadFrame, IsDynamic)
-  local Avatar = GWorld:GetAvatar()
   if -1 == Id or nil == Id then
-    if Avatar and Id == Avatar.HeadFrameId then
-      self:PlayAnimation(self.Select_Normal)
-      self.IsSelect = true
-    end
     self.Img_Item:SetVisibility(UIConst.VisibilityOp.Collapsed)
     self.Panel_DynamicFrame:SetVisibility(UIConst.VisibilityOp.Collapsed)
     self.DynamicHead:SetVisibility(UIConst.VisibilityOp.Collapsed)
     self.Icon_Empty:SetVisibility(UIConst.VisibilityOp.Visible)
+    self:RefreshWornAndPreviewMark(Id)
     return
   end
   if nil == Path then
@@ -43,30 +39,45 @@ function Menu_Portrait_PC_C:SetImage(Path, Id, IsHeadFrame, IsDynamic)
     if nil ~= ImageResource then
       self.Img_Item:SetVisibility(UIConst.VisibilityOp.Visible)
       local Material = self.Img_Item:GetDynamicMaterial()
-      if self.IsHeadFrame then
-        self.Img_Item:SetBrushResourceObject(ImageResource)
-      else
+      if Material then
         Material:SetTextureParameterValue("IconMap", ImageResource)
       end
     end
   end
   self.Icon_Empty:SetVisibility(UIConst.VisibilityOp.Collapsed)
-  self.IsSelect = false
+  self:RefreshWornAndPreviewMark(Id)
+end
+
+function Menu_Portrait_PC_C:RefreshWornAndPreviewMark(ItemId)
+  if nil == ItemId then
+    ItemId = self.PortraitId
+  end
+  local Avatar = GWorld:GetAvatar()
+  local WornId
   if Avatar then
-    if not IsHeadFrame then
-      if Id == Avatar.HeadIconId then
-        self:PlayAnimation(self.Select_Normal)
-        self.IsSelect = true
-      end
-    elseif Id == Avatar.HeadFrameId then
-      self:PlayAnimation(self.Select_Normal)
-      self.IsSelect = true
+    if self.IsHeadFrame then
+      WornId = Avatar.HeadFrameId
+    else
+      WornId = Avatar.HeadIconId
     end
   end
-  if self.IsSelect then
+  local PreviewId = WornId
+  local Owner = self.Owner
+  if Owner and nil ~= Owner.SelectId and Owner.IsHeadFrame == self.IsHeadFrame then
+    PreviewId = Owner.SelectId
+  end
+  local IsWorn = nil ~= WornId and ItemId == WornId
+  local IsPreview = nil ~= PreviewId and ItemId == PreviewId
+  if IsValid(self.Icon_Selected_mark) then
+    local MarkOpacity = 0
+    if IsWorn then
+      MarkOpacity = 1
+    end
+    self.Icon_Selected_mark:SetRenderOpacity(MarkOpacity)
+  end
+  self.IsSelect = IsPreview
+  if IsPreview then
     self:SetGamePadFocus()
-  else
-    self:PlayAnimation(self.UnSelect)
   end
 end
 
@@ -81,6 +92,7 @@ function Menu_Portrait_PC_C:OnListItemObjectSet(Content)
   self.GameInputModeSubsystem = UGameInputModeSubsystem.GetGameInputModeSubsystem(self)
   self.Owner = Content.Owner
   self.Content = Content
+  self:UnbindClick()
   self:StopAllAnimations()
   if not Content.IsEmpty and Content.IsLocked then
     self:PlayAnimation(self.HaveNot_Normal)
@@ -98,6 +110,7 @@ function Menu_Portrait_PC_C:OnListItemObjectSet(Content)
     Content.SelfWidget = self
     self:SetVisibility(UIConst.VisibilityOp.HitTestInvisible)
     self.Switch_Type:SetActiveWidgetIndex(1)
+    self:RefreshTimeLimit()
     return
   end
   self.Switch_Type:SetActiveWidgetIndex(0)
@@ -118,6 +131,38 @@ function Menu_Portrait_PC_C:OnListItemObjectSet(Content)
   self.Btn_Click.OnHovered:Add(self, self.OnHovered)
   self.Btn_Click.OnUnHovered:Add(self, self.OnUnHovered)
   self.Btn_Click.OnReleased:Add(self, self.OnBtnReleased)
+  self:RefreshTimeLimit()
+end
+
+function Menu_Portrait_PC_C:UnbindClick()
+  if not IsValid(self.Btn_Click) then
+    return
+  end
+  self.Btn_Click.OnClicked:Remove(self, self.OnClicked)
+  self.Btn_Click.OnPressed:Remove(self, self.OnPressed)
+  self.Btn_Click.OnHovered:Remove(self, self.OnHovered)
+  self.Btn_Click.OnUnHovered:Remove(self, self.OnUnHovered)
+  self.Btn_Click.OnReleased:Remove(self, self.OnBtnReleased)
+end
+
+function Menu_Portrait_PC_C:RefreshTimeLimit()
+  if not IsValid(self.TimeLimit) then
+    return
+  end
+  local Content = self.Content
+  local ShowLimitMark = false
+  if Content and Content.IsHeadFrame and not Content.IsEmpty then
+    local Avatar = GWorld:GetAvatar()
+    local FrameId = Content.PortraitId
+    if Avatar and Avatar:GetHeadFrameExpireTime(FrameId) then
+      ShowLimitMark = true
+    end
+  end
+  if ShowLimitMark then
+    self.TimeLimit:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  else
+    self.TimeLimit:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
 end
 
 function Menu_Portrait_PC_C:OnHovered()
@@ -230,6 +275,7 @@ function Menu_Portrait_PC_C:OnPortraitFrameReddotChange(Count)
 end
 
 function Menu_Portrait_PC_C:Destruct()
+  self:UnbindClick()
   self:PlayAnimation(self.UnSelect)
   self:PlayAnimation(self.Normal)
   if self.IsHeadFrame then

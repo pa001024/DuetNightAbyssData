@@ -204,6 +204,9 @@ function WBP_Build_Slot_P_C:SetItemRarity(Rarity)
 end
 
 function WBP_Build_Slot_P_C:CheckIsNeedLackState()
+  if not self.Owner then
+    return
+  end
   if self.Owner.IsInEditor or self.IsAddSquad then
     self.Panel_Lack_Phantom:SetVisibility(ESlateVisibility.Collapsed)
     self.Panel_Lack:SetVisibility(ESlateVisibility.Collapsed)

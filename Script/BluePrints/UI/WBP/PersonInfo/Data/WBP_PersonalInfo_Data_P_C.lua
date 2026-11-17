@@ -7,6 +7,9 @@ M._components = {
 }
 
 function M:Construct()
+  if self.Btn_Ranking then
+    self.Btn_Ranking:SetDefaultGamePadImg(UIConst.GamePadImgKey.FaceButtonLeft)
+  end
   self:AddTimer(0.2, function()
     self:InitTab()
     self:InitNormalBottonKey()
@@ -194,7 +197,7 @@ function M:OnGamePadDown(InKeyName)
   elseif InKeyName == UIConst.GamePadKey.LeftThumb then
     self:InitTabInSortDown()
   elseif InKeyName == UIConst.GamePadKey.FaceButtonLeft then
-    self:OnClickHistoryRank()
+    self:OnClickRanking()
   end
   return IsEventHandled
 end

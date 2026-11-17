@@ -71,6 +71,10 @@ return ReadOnly("AttributeType", {
     SlideAttack = {
       ID = "AttackSpeed",
       Type = "SlideAttack"
+    },
+    Ultra = {
+      ID = "AttackSpeed",
+      Type = "Ultra"
     }
   },
   AttackSpeedModifierRate = {
@@ -101,6 +105,10 @@ return ReadOnly("AttributeType", {
     SlideAttack = {
       ID = "AttackSpeedModifierRate",
       Type = "SlideAttack"
+    },
+    Ultra = {
+      ID = "AttackSpeedModifierRate",
+      Type = "Ultra"
     }
   },
   AttackSpeedModifierValue = {
@@ -131,6 +139,10 @@ return ReadOnly("AttributeType", {
     SlideAttack = {
       ID = "AttackSpeedModifierValue",
       Type = "SlideAttack"
+    },
+    Ultra = {
+      ID = "AttackSpeedModifierValue",
+      Type = "Ultra"
     }
   },
   BonusDamage = {
@@ -218,6 +230,18 @@ return ReadOnly("AttributeType", {
       Type = "Strong"
     }
   },
+  HyperTriggerModifierRate = {
+    Ultra = {
+      ID = "HyperTriggerModifierRate",
+      Type = "Ultra"
+    }
+  },
+  HyperTriggerModifierValue = {
+    Ultra = {
+      ID = "HyperTriggerModifierValue",
+      Type = "Ultra"
+    }
+  },
   MultiShootModifierRate = {
     Melee = {
       ID = "MultiShootModifierRate",
@@ -247,6 +271,14 @@ return ReadOnly("AttributeType", {
     }
   },
   TriggerProbModifierRate = {
+    CMelee = {
+      ID = "TriggerProbModifierRate",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "TriggerProbModifierRate",
+      Type = "CRanged"
+    },
     Melee = {
       ID = "TriggerProbModifierRate",
       Type = "Melee"
@@ -258,6 +290,14 @@ return ReadOnly("AttributeType", {
     Ranged = {
       ID = "TriggerProbModifierRate",
       Type = "Ranged"
+    },
+    UMelee = {
+      ID = "TriggerProbModifierRate",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "TriggerProbModifierRate",
+      Type = "URanged"
     },
     Ultra = {
       ID = "TriggerProbModifierRate",
@@ -265,6 +305,14 @@ return ReadOnly("AttributeType", {
     }
   },
   TriggerProbModifierValue = {
+    CMelee = {
+      ID = "TriggerProbModifierValue",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "TriggerProbModifierValue",
+      Type = "CRanged"
+    },
     Melee = {
       ID = "TriggerProbModifierValue",
       Type = "Melee"
@@ -276,13 +324,65 @@ return ReadOnly("AttributeType", {
     Ranged = {
       ID = "TriggerProbModifierValue",
       Type = "Ranged"
+    },
+    UMelee = {
+      ID = "TriggerProbModifierValue",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "TriggerProbModifierValue",
+      Type = "URanged"
     },
     Ultra = {
       ID = "TriggerProbModifierValue",
       Type = "Ultra"
     }
   },
+  WeaponATKModifierRate = {
+    CMelee = {
+      ID = "WeaponATKModifierRate",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "WeaponATKModifierRate",
+      Type = "CRanged"
+    },
+    UMelee = {
+      ID = "WeaponATKModifierRate",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "WeaponATKModifierRate",
+      Type = "URanged"
+    }
+  },
+  WeaponATKModifierValue = {
+    CMelee = {
+      ID = "WeaponATKModifierValue",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "WeaponATKModifierValue",
+      Type = "CRanged"
+    },
+    UMelee = {
+      ID = "WeaponATKModifierValue",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "WeaponATKModifierValue",
+      Type = "URanged"
+    }
+  },
   WeaponCRDModifierRate = {
+    CMelee = {
+      ID = "WeaponCRDModifierRate",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "WeaponCRDModifierRate",
+      Type = "CRanged"
+    },
     Melee = {
       ID = "WeaponCRDModifierRate",
       Type = "Melee"
@@ -294,6 +394,14 @@ return ReadOnly("AttributeType", {
     Ranged = {
       ID = "WeaponCRDModifierRate",
       Type = "Ranged"
+    },
+    UMelee = {
+      ID = "WeaponCRDModifierRate",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "WeaponCRDModifierRate",
+      Type = "URanged"
     },
     Ultra = {
       ID = "WeaponCRDModifierRate",
@@ -301,6 +409,14 @@ return ReadOnly("AttributeType", {
     }
   },
   WeaponCRDModifierValue = {
+    CMelee = {
+      ID = "WeaponCRDModifierValue",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "WeaponCRDModifierValue",
+      Type = "CRanged"
+    },
     Melee = {
       ID = "WeaponCRDModifierValue",
       Type = "Melee"
@@ -312,6 +428,14 @@ return ReadOnly("AttributeType", {
     Ranged = {
       ID = "WeaponCRDModifierValue",
       Type = "Ranged"
+    },
+    UMelee = {
+      ID = "WeaponCRDModifierValue",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "WeaponCRDModifierValue",
+      Type = "URanged"
     },
     Ultra = {
       ID = "WeaponCRDModifierValue",
@@ -319,6 +443,14 @@ return ReadOnly("AttributeType", {
     }
   },
   WeaponCRIModifierRate = {
+    CMelee = {
+      ID = "WeaponCRIModifierRate",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "WeaponCRIModifierRate",
+      Type = "CRanged"
+    },
     Melee = {
       ID = "WeaponCRIModifierRate",
       Type = "Melee"
@@ -330,6 +462,14 @@ return ReadOnly("AttributeType", {
     Ranged = {
       ID = "WeaponCRIModifierRate",
       Type = "Ranged"
+    },
+    UMelee = {
+      ID = "WeaponCRIModifierRate",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "WeaponCRIModifierRate",
+      Type = "URanged"
     },
     Ultra = {
       ID = "WeaponCRIModifierRate",
@@ -337,6 +477,14 @@ return ReadOnly("AttributeType", {
     }
   },
   WeaponCRIModifierValue = {
+    CMelee = {
+      ID = "WeaponCRIModifierValue",
+      Type = "CMelee"
+    },
+    CRanged = {
+      ID = "WeaponCRIModifierValue",
+      Type = "CRanged"
+    },
     Melee = {
       ID = "WeaponCRIModifierValue",
       Type = "Melee"
@@ -348,6 +496,14 @@ return ReadOnly("AttributeType", {
     Ranged = {
       ID = "WeaponCRIModifierValue",
       Type = "Ranged"
+    },
+    UMelee = {
+      ID = "WeaponCRIModifierValue",
+      Type = "UMelee"
+    },
+    URanged = {
+      ID = "WeaponCRIModifierValue",
+      Type = "URanged"
     },
     Ultra = {
       ID = "WeaponCRIModifierValue",

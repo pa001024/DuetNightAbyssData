@@ -47,6 +47,9 @@ local CommonConst = {
     PickUp = "PickUp",
     Repeated = "Repeated"
   },
+  DropUseEffectType = {
+    GetRandomEquip = "GetRandomEquip"
+  },
   DSType = {
     Root = 0,
     Child = 1,
@@ -66,6 +69,7 @@ local CommonConst = {
   },
   OnlineShowWeapon = {Melee = "Melee", Ranged = "Ranged"},
   ItemType = {
+    HeadFrame = "HeadFrame",
     Resource = "Resource",
     Material = "Material",
     GetThenUse = "GetThenUse"
@@ -123,19 +127,22 @@ local CommonConst = {
     CoDefence = "RegionCoDefenceProgress",
     HardBossDg = "Disable",
     HardBossEvent = "Disable",
+    NestBoss = "Disable",
     SoloRaid = "WidgetUI",
     MonsterRush = "WidgetUI",
     AutoChess = "Disable",
     SoloTreasure = "SoloTreasureCountDownTip",
     SynthesisII = "DungenonDefenseFloat",
-    WeaponVerify = "DungeonTempleFloat"
+    WeaponVerify = "DungeonTempleFloat",
+    Rift = "WidgetUI"
   },
   DungeonEMWidgetUINameMap = {
     SoloRaid = "SoloRaidScore",
     MonsterRush = {
       "WuyoushengProgressHud",
       "WuyoushengTopContent"
-    }
+    },
+    Rift = "DungeonRiftHud"
   },
   DungeonType = {
     Survival = "Survival",
@@ -157,7 +164,37 @@ local CommonConst = {
     AutoChess = "AutoChess",
     SoloTreasure = "SoloTreasure",
     AsyncCombat = "AsyncCombat",
-    WeaponVerify = "WeaponVerify"
+    WeaponVerify = "WeaponVerify",
+    Rift = "Rift",
+    NestBoss = "NestBoss"
+  },
+  DoorGuideDisabledDungeonTypes = {Rift = true},
+  DNARiftFloorType = {Material = 1, Ranking = 2},
+  DNARiftMonsterTag = {
+    Strong = "Mon.Strong",
+    Elite = "Mon.Elite",
+    Advanced = "Mon.Advanced"
+  },
+  DNARiftChallengeType = {Survival = 1, Speed = 2},
+  DNARiftChallengeState = {
+    Pending = 0,
+    Success = 1,
+    Failed = 2
+  },
+  SeasonDungeonResultSource = {
+    Client = "Client",
+    DedicatedServer = "DedicatedServer",
+    Server = "Server"
+  },
+  SeasonDungeonEndReason = {
+    Success = "Success",
+    Failure = "Failure",
+    Exit = "Exit"
+  },
+  DNASeasonPlayType = {
+    Commission = 1,
+    Rift = 2,
+    NestBoss = 3
   },
   HardBossEventType = {Reward = "Reward", Challenge = "Challenge"},
   HardBossEventPeriodRewardType = {Day = "Day", Week = "Week"},
@@ -533,7 +570,7 @@ local CommonConst = {
   TargetTypeTempleStarsGet = 22001,
   TargetTypeWYSStarsGet = 22002,
   TargetTypeCommonQuestFinish = 22004,
-  TargetTypeD4SeasonCommonQuestFinish = 22020,
+  TargetTypeDNASeasonCommonQuestFinish = 22020,
   TargetTypeCollectFeiNaCount = 22005,
   TargetTypeMidTermScoreGet = 22006,
   TargetTypeAutoChessRankLevel = 22013,
@@ -559,6 +596,15 @@ local CommonConst = {
   TargetTypeGuildRegionOnlineDuration = 22206,
   TargetTypeVisitGuildRegionOnline = 22207,
   TargetTypeWeeklyScoreMax = 23002,
+  TargetTypeDNASeasonTopLevel = 24001,
+  TargetTypeDNASeasonEquipRarityCount = 24002,
+  TargetTypeDNASeasonEquipBreakdown = 24003,
+  TargetTypeDNASeasonEquipInlay = 24004,
+  TargetTypeDNASeasonRiftPass = 24005,
+  TargetTypeDNASeasonEquipTemper = 24006,
+  TargetTypeDNASeasonEquipEnchant = 24007,
+  TargetTypeDNASeasonEquipMasterwork = 24008,
+  TargetTypeDNASeasonNestBossChest = 24009,
   MaxGradeLevel = 6,
   MailMaxDueTime = 9999,
   GMMailTimeLimit = 30,
@@ -580,6 +626,7 @@ local CommonConst = {
     10105,
     10305,
     10307,
+    24002,
     10501,
     10512,
     10606,
@@ -607,7 +654,9 @@ local CommonConst = {
     21002,
     22013,
     22206,
-    22207
+    22207,
+    24004,
+    24009
   },
   TargetCheckFirst = {
     10001,
@@ -655,7 +704,10 @@ local CommonConst = {
     14008,
     22204,
     22205,
-    10524
+    10524,
+    24003,
+    24006,
+    24007
   },
   TargetCheckFisrtAndLess = {10503, 10507},
   TargetCheckFisrtAndMore = {
@@ -666,7 +718,10 @@ local CommonConst = {
     10504,
     22002,
     10408,
-    10409
+    10409,
+    24001,
+    24005,
+    24008
   },
   TargetCheckLastAndMore = {
     12002,
@@ -1013,6 +1068,11 @@ local CommonConst = {
     Resource = 7,
     Weapon = 8
   },
+  AppearanceScoreFixDbCleared = {
+    First = "FixAppearanceScoreDbClearedV2",
+    Second = "FixAppearanceScoreSecondDbClearedV2",
+    Third = "FixAppearanceScoreThirdDbClearedV2"
+  },
   AppearanceScoreIndex = {
     Skin = "Skin",
     CharAccessory = "CharAccessory",
@@ -1035,7 +1095,8 @@ local CommonConst = {
   FishingLureEffect = {
     Hook = "AccelerateHook",
     Variant = "AddVariationProb",
-    Weight = "AddRareFishProb"
+    Weight = "AddRareFishProb",
+    Guaranteed = "GuaranteedAutoCatch"
   },
   ArmoryEnterId = 1,
   CommonSetId = 26,
@@ -1181,6 +1242,12 @@ local CommonConst = {
     NoneStart = 0,
     Doing = 1,
     Finish = 2
+  },
+  QuestBacktrackLineState = {Unlocked = 0, Locked = 1},
+  QuestBacktrackNodeProgress = {
+    Locked = 0,
+    Unlocked = 1,
+    Finished = 2
   },
   QuestEndType = {False = 0, True = 1},
   EventReviewState = {
@@ -1744,8 +1811,17 @@ CommonConst.TheaterPerformGameState = {
   Settle = 3
 }
 CommonConst.RankType = {
-  AccessoryRank = "AccessoryRank"
+  AccessoryRank = "AccessoryRank",
+  RiftSoloRank = "RiftSoloRank",
+  RiftRoleRank = "RiftRoleRank",
+  RiftTeamRank = "RiftTeamRank"
 }
+CommonConst.RiftRankType = {
+  Solo = 1,
+  Role = 2,
+  Team = 3
+}
+CommonConst.RiftRankRewardType = {Period = 1}
 CommonConst.RankSortOrder = {Desc = 1, Asc = 2}
 CommonConst.RaidRankType = {PreRaidRank = 1, RaidRank = 2}
 CommonConst.CommonQuestType = {
@@ -1783,6 +1859,7 @@ CommonConst.AsyncCombatRewardState = {
 }
 CommonConst.AsyncCombatExtraRoomState = {Open = 1, Close = 2}
 CommonConst.DungeonSyncMsg = {
+  RiftProgressUpdate = "RiftProgressUpdate",
   AsyncCombatBossDamage = "AsyncCombatBossDamage",
   AsyncCombatQueryState = "AsyncCombatQueryState",
   AsyncCombatBossDead = "AsyncCombatBossDead",
@@ -1822,13 +1899,26 @@ CommonConst.MirrorSwitchFailToast = {
   [CommonConst.MirrorSwitchFailReason.Switching] = "MirrorWorld_Toast_Switching",
   [CommonConst.MirrorSwitchFailReason.AreaInvalid] = "MirrorWorld_Toast_AreaInvalid"
 }
-CommonConst.D4SeasonItemContainerType = {
+CommonConst.DNASeasonDefaultTierId = 1
+CommonConst.DNASeasonNestBossChestDuration = 15
+CommonConst.DNASeasonDefaultTopStage = 1
+CommonConst.DNASeasonDefaultTopLevel = 1
+CommonConst.DNASeasonTopStageMax = 3
+CommonConst.DNASeasonTopLevelMax = 100
+CommonConst.DNASeasonTalentGrowType = "DNASeasonTalent"
+CommonConst.DNASeasonTalentType = {
+  Normal = 1,
+  Low = 2,
+  Middle = 3,
+  Advanced = 4
+}
+CommonConst.DNASeasonItemContainerType = {
   Equip = 1,
   Bag = 2,
-  Store = 3,
+  Stash = 3,
   Max = 3
 }
-CommonConst.D4SeasonEquipSlotType = {
+CommonConst.DNASeasonEquipSlotType = {
   Head = 1,
   Chest = 2,
   Hand = 3,
@@ -1841,7 +1931,7 @@ CommonConst.D4SeasonEquipSlotType = {
   MagicBook = 10,
   Shield = 11
 }
-CommonConst.D4SeasonEquipSlotIndex = {
+CommonConst.DNASeasonEquipSlotIndex = {
   MainHead = 1,
   MainChest = 2,
   MainHand = 3,
@@ -1860,44 +1950,53 @@ CommonConst.D4SeasonEquipSlotIndex = {
   Assist2Shield = 16,
   Max = 16
 }
-CommonConst.D4SeasonEquipRule = {
-  [CommonConst.D4SeasonEquipSlotType.Head] = {
-    CommonConst.D4SeasonEquipSlotIndex.MainHead
+CommonConst.DNASeasonEquipRule = {
+  [CommonConst.DNASeasonEquipSlotType.Head] = {
+    CommonConst.DNASeasonEquipSlotIndex.MainHead
   },
-  [CommonConst.D4SeasonEquipSlotType.Chest] = {
-    CommonConst.D4SeasonEquipSlotIndex.MainChest
+  [CommonConst.DNASeasonEquipSlotType.Chest] = {
+    CommonConst.DNASeasonEquipSlotIndex.MainChest
   },
-  [CommonConst.D4SeasonEquipSlotType.Hand] = {
-    CommonConst.D4SeasonEquipSlotIndex.MainHand
+  [CommonConst.DNASeasonEquipSlotType.Hand] = {
+    CommonConst.DNASeasonEquipSlotIndex.MainHand
   },
-  [CommonConst.D4SeasonEquipSlotType.Foot] = {
-    CommonConst.D4SeasonEquipSlotIndex.MainFoot
+  [CommonConst.DNASeasonEquipSlotType.Foot] = {
+    CommonConst.DNASeasonEquipSlotIndex.MainFoot
   },
-  [CommonConst.D4SeasonEquipSlotType.Belt] = {
-    CommonConst.D4SeasonEquipSlotIndex.MainBelt
+  [CommonConst.DNASeasonEquipSlotType.Belt] = {
+    CommonConst.DNASeasonEquipSlotIndex.MainBelt
   },
-  [CommonConst.D4SeasonEquipSlotType.Necklace] = {
-    CommonConst.D4SeasonEquipSlotIndex.MainNecklace
+  [CommonConst.DNASeasonEquipSlotType.Necklace] = {
+    CommonConst.DNASeasonEquipSlotIndex.MainNecklace
   },
-  [CommonConst.D4SeasonEquipSlotType.Ring] = {
-    CommonConst.D4SeasonEquipSlotIndex.MainRing1,
-    CommonConst.D4SeasonEquipSlotIndex.MainRing2
+  [CommonConst.DNASeasonEquipSlotType.Ring] = {
+    CommonConst.DNASeasonEquipSlotIndex.MainRing1,
+    CommonConst.DNASeasonEquipSlotIndex.MainRing2
   },
-  [CommonConst.D4SeasonEquipSlotType.Amulet] = {
-    CommonConst.D4SeasonEquipSlotIndex.Assist1Amulet,
-    CommonConst.D4SeasonEquipSlotIndex.Assist2Amulet
+  [CommonConst.DNASeasonEquipSlotType.Amulet] = {
+    CommonConst.DNASeasonEquipSlotIndex.Assist1Amulet,
+    CommonConst.DNASeasonEquipSlotIndex.Assist2Amulet
   },
-  [CommonConst.D4SeasonEquipSlotType.CrystalBall] = {
-    CommonConst.D4SeasonEquipSlotIndex.Assist1CrystalBall,
-    CommonConst.D4SeasonEquipSlotIndex.Assist2CrystalBall
+  [CommonConst.DNASeasonEquipSlotType.CrystalBall] = {
+    CommonConst.DNASeasonEquipSlotIndex.Assist1CrystalBall,
+    CommonConst.DNASeasonEquipSlotIndex.Assist2CrystalBall
   },
-  [CommonConst.D4SeasonEquipSlotType.MagicBook] = {
-    CommonConst.D4SeasonEquipSlotIndex.Assist1MagicBook,
-    CommonConst.D4SeasonEquipSlotIndex.Assist2MagicBook
+  [CommonConst.DNASeasonEquipSlotType.MagicBook] = {
+    CommonConst.DNASeasonEquipSlotIndex.Assist1MagicBook,
+    CommonConst.DNASeasonEquipSlotIndex.Assist2MagicBook
   },
-  [CommonConst.D4SeasonEquipSlotType.Shield] = {
-    CommonConst.D4SeasonEquipSlotIndex.Assist1Shield,
-    CommonConst.D4SeasonEquipSlotIndex.Assist2Shield
+  [CommonConst.DNASeasonEquipSlotType.Shield] = {
+    CommonConst.DNASeasonEquipSlotIndex.Assist1Shield,
+    CommonConst.DNASeasonEquipSlotIndex.Assist2Shield
   }
+}
+CommonConst.DNASeasonEquipCraftType = {
+  Masterwork = 1,
+  FinalMasterwork = 2,
+  Tempering = 3,
+  Enchant = 4,
+  CreateSocket = 5,
+  EquipInlay = 6,
+  UnEquipInlay = 7
 }
 return CommonConst

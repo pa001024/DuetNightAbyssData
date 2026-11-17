@@ -12,6 +12,7 @@ return ReadOnly("KeyboardMap", {
     CanChanged = true,
     IsShowInSetting = true,
     Key = "A",
+    Key2 = "A",
     Scale = "-1",
     SortId = 44
   },
@@ -22,6 +23,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "V",
+    Key2 = "V",
     SortId = 38
   },
   Attack = {
@@ -32,6 +34,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "LeftMouseButton",
+    Key2 = "E",
     SortId = 1
   },
   Avoid = {
@@ -41,6 +44,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "LeftShift",
+    Key2 = "LeftShift",
     SortId = 9
   },
   BulletJump = {
@@ -50,6 +54,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Four",
+    Key2 = "Four",
     SortId = 10
   },
   ChangeCameraLengthDown = {
@@ -57,6 +62,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "MouseScrollDown",
+    Key2 = "MouseScrollDown",
     SortId = 49
   },
   ChangeCameraLengthUp = {
@@ -64,6 +70,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "MouseScrollUp",
+    Key2 = "MouseScrollUp",
     SortId = 50
   },
   ChangeSlideMechLeft = {
@@ -71,6 +78,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "A",
+    Key2 = "A",
     SortId = 72
   },
   ChangeSlideMechRight = {
@@ -78,6 +86,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "D",
+    Key2 = "D",
     SortId = 73
   },
   ChargeBullet = {
@@ -87,6 +96,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "R",
+    Key2 = "R",
     SortId = 12
   },
   D = {
@@ -96,6 +106,7 @@ return ReadOnly("KeyboardMap", {
     CanChanged = true,
     IsShowInSetting = true,
     Key = "D",
+    Key2 = "D",
     Scale = "1",
     SortId = 46
   },
@@ -104,6 +115,7 @@ return ReadOnly("KeyboardMap", {
     ActionNameText = "UI_Keyboard_DownSelect",
     IsShowInSetting = true,
     Key = "MouseScrollDown",
+    Key2 = "MouseScrollDown",
     SortId = 48
   },
   Fire = {
@@ -113,6 +125,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "RightMouseButton",
+    Key2 = "LeftMouseButton",
     SortId = 2
   },
   Interactive = {
@@ -122,6 +135,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "F",
+    Key2 = "F",
     SortId = 13
   },
   ItemDetail = {
@@ -131,6 +145,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Tab",
+    Key2 = "Tab",
     SortId = 37
   },
   Jump = {
@@ -140,6 +155,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "SpaceBar",
+    Key2 = "SpaceBar",
     SortId = 7
   },
   LockMonster = {
@@ -149,6 +165,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "MiddleMouseButton",
+    Key2 = "MiddleMouseButton",
     SortId = 41
   },
   OpenAppearanceGestureGruop = {
@@ -157,6 +174,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "F6",
+    Key2 = "F6",
     SortId = 26
   },
   OpenArmory = {
@@ -166,6 +184,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "C",
+    Key2 = "C",
     SortId = 20
   },
   OpenBag = {
@@ -175,6 +194,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "B",
+    Key2 = "B",
     SortId = 15
   },
   OpenBattlePass = {
@@ -184,6 +204,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "F2",
+    Key2 = "F2",
     SortId = 23
   },
   OpenBattleWheel = {
@@ -193,6 +214,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "T",
+    Key2 = "T",
     SortId = 27
   },
   OpenCamera = {
@@ -202,6 +224,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "F5",
+    Key2 = "F5",
     SortId = 25
   },
   OpenChat = {
@@ -211,7 +234,18 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Enter",
+    Key2 = "Enter",
     SortId = 19
+  },
+  OpenDNASeasonBag = {
+    ActionName = "OpenDNASeasonBag",
+    ActionNameText = "UI_DNASeasonEquip_Location_Bag",
+    CanChanged = true,
+    IsActionMapping = true,
+    IsShowInSetting = true,
+    Key = "I",
+    Key2 = "I",
+    SortId = 76
   },
   OpenEvent = {
     ActionName = "OpenEvent",
@@ -220,6 +254,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "F1",
+    Key2 = "F1",
     SortId = 22
   },
   OpenForge = {
@@ -229,6 +264,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "H",
+    Key2 = "H",
     SortId = 21
   },
   OpenGacha = {
@@ -238,6 +274,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "F3",
+    Key2 = "F3",
     SortId = 24
   },
   OpenGuideBook = {
@@ -247,6 +284,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "G",
+    Key2 = "G",
     SortId = 36
   },
   OpenMap = {
@@ -256,6 +294,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "M",
+    Key2 = "M",
     SortId = 18
   },
   OpenMenu = {
@@ -264,6 +303,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Escape",
+    Key2 = "Escape",
     SortId = 42
   },
   OpenPlay = {
@@ -273,6 +313,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "L",
+    Key2 = "L",
     SortId = 16
   },
   OpenTask = {
@@ -282,6 +323,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "J",
+    Key2 = "J",
     SortId = 17
   },
   OpenTeamHall = {
@@ -291,6 +333,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "O",
+    Key2 = "O",
     SortId = 70
   },
   PreAim = {
@@ -300,6 +343,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "CapsLock",
+    Key2 = "RightMouseButton",
     SortId = 3
   },
   QuitChallenge = {
@@ -309,6 +353,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "P",
+    Key2 = "P",
     SortId = 39
   },
   Recovery = {
@@ -318,6 +363,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "X",
+    Key2 = "X",
     SortId = 11
   },
   S = {
@@ -327,6 +373,7 @@ return ReadOnly("KeyboardMap", {
     CanChanged = true,
     IsShowInSetting = true,
     Key = "S",
+    Key2 = "S",
     Scale = "-1",
     SortId = 45
   },
@@ -336,6 +383,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "LeftAlt",
+    Key2 = "LeftAlt",
     SortId = 40
   },
   ShowTeamInfo = {
@@ -344,6 +392,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F4",
+    Key2 = "F4",
     SortId = 57
   },
   Skill1 = {
@@ -353,6 +402,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "E",
+    Key2 = "One",
     SortId = 4
   },
   Skill2 = {
@@ -362,6 +412,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Q",
+    Key2 = "Two",
     SortId = 5
   },
   Skill3 = {
@@ -371,6 +422,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Z",
+    Key2 = "Z",
     SortId = 6
   },
   Slide = {
@@ -380,6 +432,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "LeftControl",
+    Key2 = "LeftControl",
     SortId = 8
   },
   SlideMechTurn = {
@@ -387,6 +440,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "V",
+    Key2 = "V",
     SortId = 71
   },
   StoryInteractive = {
@@ -394,6 +448,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F",
+    Key2 = "F",
     SortId = 63
   },
   StoryInteractiveClick = {
@@ -401,6 +456,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "SpaceBar",
+    Key2 = "SpaceBar",
     SortId = 62
   },
   StoryInteractiveClose = {
@@ -408,6 +464,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "Escape",
+    Key2 = "Escape",
     SortId = 61
   },
   SwitchMovement = {
@@ -415,6 +472,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "K",
+    Key2 = "K",
     SortId = 69
   },
   SwitchWalk = {
@@ -424,6 +482,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Tilde",
+    Key2 = "Tilde",
     SortId = 14
   },
   TalkAutoPlay = {
@@ -431,6 +490,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "Tab",
+    Key2 = "Tab",
     SortId = 51
   },
   TalkClick = {
@@ -438,6 +498,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "SpaceBar",
+    Key2 = "SpaceBar",
     SortId = 52
   },
   TalkDownSelect = {
@@ -445,6 +506,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "S",
+    Key2 = "S",
     SortId = 53
   },
   TalkExit = {
@@ -452,6 +514,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "Escape",
+    Key2 = "Escape",
     SortId = 60
   },
   TalkOption = {
@@ -459,6 +522,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F",
+    Key2 = "F",
     SortId = 54
   },
   TalkReview = {
@@ -466,6 +530,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "V",
+    Key2 = "V",
     SortId = 59
   },
   TalkSkip = {
@@ -473,6 +538,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "SpaceBar",
+    Key2 = "SpaceBar",
     SortId = 55
   },
   TalkUpSelect = {
@@ -480,6 +546,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "W",
+    Key2 = "W",
     SortId = 56
   },
   TalkWiki = {
@@ -487,6 +554,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "H",
+    Key2 = "H",
     SortId = 58
   },
   TrainingCharacterSkills = {
@@ -494,6 +562,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F2",
+    Key2 = "F2",
     SortId = 65
   },
   TrainingInvincible = {
@@ -501,6 +570,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F3",
+    Key2 = "F3",
     SortId = 66
   },
   TrainingKillMonsters = {
@@ -508,6 +578,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F4",
+    Key2 = "F4",
     SortId = 67
   },
   TrainingMonstersActive = {
@@ -515,6 +586,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F5",
+    Key2 = "F5",
     SortId = 68
   },
   TrainingOpenSetup = {
@@ -522,6 +594,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "F1",
+    Key2 = "F1",
     SortId = 64
   },
   UpSelect = {
@@ -529,6 +602,7 @@ return ReadOnly("KeyboardMap", {
     ActionNameText = "UI_Keyboard_UpSelect",
     IsShowInSetting = true,
     Key = "MouseScrollUp",
+    Key2 = "MouseScrollUp",
     SortId = 47
   },
   UseBattleWheelSlot1 = {
@@ -538,6 +612,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Five",
+    Key2 = "Five",
     SortId = 28
   },
   UseBattleWheelSlot2 = {
@@ -547,6 +622,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Six",
+    Key2 = "Six",
     SortId = 29
   },
   UseBattleWheelSlot3 = {
@@ -556,6 +632,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Seven",
+    Key2 = "Seven",
     SortId = 30
   },
   UseBattleWheelSlot4 = {
@@ -565,6 +642,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Eight",
+    Key2 = "Eight",
     SortId = 31
   },
   UseBattleWheelSlot5 = {
@@ -574,6 +652,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Nine",
+    Key2 = "Nine",
     SortId = 32
   },
   UseBattleWheelSlot6 = {
@@ -583,6 +662,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Zero",
+    Key2 = "Zero",
     SortId = 33
   },
   UseBattleWheelSlot7 = {
@@ -592,6 +672,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Hyphen",
+    Key2 = "Hyphen",
     SortId = 34
   },
   UseBattleWheelSlot8 = {
@@ -601,6 +682,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = true,
     Key = "Equals",
+    Key2 = "Equals",
     SortId = 35
   },
   W = {
@@ -610,6 +692,7 @@ return ReadOnly("KeyboardMap", {
     CanChanged = true,
     IsShowInSetting = true,
     Key = "W",
+    Key2 = "W",
     Scale = "1",
     SortId = 43
   },
@@ -618,6 +701,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "MouseScrollDown",
+    Key2 = "MouseScrollDown",
     SortId = 75
   },
   ZoomInputUp = {
@@ -625,6 +709,7 @@ return ReadOnly("KeyboardMap", {
     IsActionMapping = true,
     IsShowInSetting = false,
     Key = "MouseScrollUp",
+    Key2 = "MouseScrollUp",
     SortId = 74
   }
 })

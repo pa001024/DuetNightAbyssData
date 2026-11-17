@@ -8,6 +8,10 @@ local AppearanceShareModel = require("BluePrints.UI.WBP.Appearance.AppearanceSha
 local AutoChessShareModel = require("BluePrints.UI.AutoChess.AutoChessShareModel")
 local TeamHallRecruitShareModel = require("BluePrints.UI.WBP.TeamHall.TeamHallRecruitShareModel")
 local json = require("rapidjson")
+local pairs, ipairs = pairs, _ENV.ipairs
+local GuildPeerSuccessTTL = 2
+local GuildPeerRetryDelay = 2
+local GuildPeerQueryTimeout = 10
 local GuildDynamicMessageUidOrder = {
   ChangedDecl = {"EditorUid"},
   ChangedLogo = {"EditorUid"},
@@ -36,7 +40,7 @@ local GuildDynamicMessageFormatOrder = {
 
 local function NormalizeGuildDynamicUid(Value)
   local Uid = tonumber(Value) or 0
-  if Uid <= 0 then
+  if Uid ~= Uid or Uid <= 0 or Uid == math.huge or 0 ~= Uid % 1 then
     return 0
   end
   return math.floor(Uid)
@@ -68,6 +72,10 @@ local M = Class("BluePrints.Common.MVC.Controller")
 
 function M:Init()
   M.Super.Init(self)
+  self._GuildPeerQueriesDisabled = false
+  self._GuildPeerRemovedHandler = nil
+  self:_ResetGuildPeerQueries()
+  self:_EnsureGuildPeerQueries()
   EventManager:AddEvent(EventID.OnlineRegionChange, self, self.OnRegionChange)
   self.bTipIgnoreBattle = true
   if 0 == ChatModel:GetQuickMsgDatas():Length() then
@@ -76,6 +84,10 @@ function M:Init()
 end
 
 function M:Destory()
+  self._GuildPeerQueriesDisabled = true
+  self:_ResetGuildPeerQueries()
+  ChatModel._OnGuildPeerRemoved = nil
+  self._GuildPeerRemovedHandler = nil
   EventManager:RemoveEvent(EventID.OnlineRegionChange, self)
   for _, ChannelType in pairs(ChatCommon.ChannelDef) do
     local CdTimer = self:GetModel():GetChannelCDTimerKey(ChannelType)
@@ -136,7 +148,7 @@ function M:OverrideButtonSound(button, soundEvent, eventKey)
   end)
 end
 
-function M:SendChatToPlayer(Uid, ContentText)
+function M:SendChatToPlayer(Uid, ContentText, Complete)
   local ModContent = self:TryParseMyModSuitInfo(ContentText)
   if ModContent then
     ContentText = ModContent
@@ -165,7 +177,7 @@ function M:SendChatToPlayer(Uid, ContentText)
   if AutoChessShareContent and not GiftContent and not ModContent and not DyeShareContent and not AppearanceShareContent and not AsyncCombatRoomContent and not GuildRecruitContent then
     ContentText = AutoChessShareContent
   end
-  self:GetAvatar():ChatToPlayer(Uid, ContentText)
+  self:GetAvatar():ChatToPlayer(Uid, ContentText, Complete)
 end
 
 function M:RecvChatToPlayer(Uid, ContentText)
@@ -271,7 +283,7 @@ function M:RecvChatToWorld(ChannelType, ContentText)
   self:_AddMessage(FakeMessage, false)
 end
 
-function M:SendChatToTeam(ContentText)
+function M:SendChatToTeam(ContentText, Complete)
   local ModContent = self:TryParseMyModSuitInfo(ContentText)
   if ModContent then
     ContentText = ModContent
@@ -289,12 +301,37 @@ function M:SendChatToTeam(ContentText)
     if IsValid(PC) then
       local SinglePC = PC:Cast(UE4.ASinglePlayerController)
       if IsValid(SinglePC) then
+        if not self._DSTeamReceiptsUnsafe then
+          self._DSTeamReceipts = self._DSTeamReceipts or {}
+          if #self._DSTeamReceipts >= 64 then
+            self._DSTeamReceipts = nil
+            self._DSTeamReceiptsUnsafe = true
+          else
+            table.insert(self._DSTeamReceipts, {Content = ContentText, Complete = Complete})
+          end
+        end
         SinglePC:ChatAll(ContentText)
         return
       end
     end
   end
-  self:GetAvatar():ChatToTeam(ContentText)
+  self:GetAvatar():ChatToTeam(ContentText, Complete)
+end
+
+function M:RecvDSChatToTeam(ContentText)
+  local Receipts = self._DSTeamReceipts
+  if not self._DSTeamReceiptsUnsafe then
+    local Receipt = Receipts and Receipts[1]
+    if not Receipt then
+      self._DSTeamReceiptsUnsafe = true
+    else
+      table.remove(Receipts, 1)
+      if Receipt.Content == ContentText and Receipt.Complete then
+        Receipt.Complete(true)
+      end
+    end
+  end
+  self:RecvChatToTeam(ContentText)
 end
 
 function M:RecvChatToTeam(ContentText)
@@ -305,7 +342,7 @@ function M:RecvChatToTeam(ContentText)
   self:_AddMessage(FakeMessage, false)
 end
 
-function M:SendChatToSettlementOnline(ContentText)
+function M:SendChatToSettlementOnline(ContentText, Complete)
   local ModContent = self:TryParseMyModSuitInfo(ContentText)
   if ModContent then
     ContentText = ModContent
@@ -318,7 +355,7 @@ function M:SendChatToSettlementOnline(ContentText)
   if AutoChessShareContent and not ModContent and not DyeShareContent then
     ContentText = AutoChessShareContent
   end
-  self:GetAvatar():ChatToSettlementOnline(ContentText)
+  self:GetAvatar():ChatToSettlementOnline(ContentText, Complete)
 end
 
 function M:RecvChatToSettlementOnline(ContentText)
@@ -427,39 +464,42 @@ function M:_BuildGuildDynamicSourceKey(Msg)
 end
 
 function M:_ResolveGuildDynamicNickname(Uid)
+  if not self:_EnsureGuildPeerQueries() then
+    return nil
+  end
   Uid = NormalizeGuildDynamicUid(Uid)
   if Uid <= 0 then
     return nil
   end
   self._GuildDynamicNicknameCache = self._GuildDynamicNicknameCache or {}
   local Cached = self._GuildDynamicNicknameCache[Uid]
-  if nil ~= Cached then
-    return "" ~= Cached and Cached or nil
+  if type(Cached) == "string" and "" ~= Cached then
+    return Cached
   end
   local Avatar = self:GetAvatar()
   if Avatar and NormalizeGuildDynamicUid(Avatar.Uid) == Uid then
     local Nickname = Avatar.Nickname or ""
-    if "" ~= Nickname then
+    if type(Nickname) == "string" and "" ~= Nickname then
       self._GuildDynamicNicknameCache[Uid] = Nickname
       return Nickname
     end
   end
   local Member = GuildModel and GuildModel.GetCurrMember and GuildModel:GetCurrMember(Uid)
-  if Member and Member.Nickname and "" ~= Member.Nickname then
+  if type(Member) == "table" and "string" == type(Member.Nickname) and "" ~= Member.Nickname then
     self._GuildDynamicNicknameCache[Uid] = Member.Nickname
     return Member.Nickname
   end
   local GuildList = ChatModel and ChatModel.GetGuildUidList and ChatModel:GetGuildUidList() or nil
-  local GuildInfo = GuildList and GuildList[Uid]
-  if type(GuildInfo) == "table" and GuildInfo.Nickname and "" ~= GuildInfo.Nickname then
+  local GuildInfo = GuildList and (GuildList[Uid] or GuildList[tostring(Uid)])
+  if type(GuildInfo) == "table" and "string" == type(GuildInfo.Nickname) and "" ~= GuildInfo.Nickname then
     self._GuildDynamicNicknameCache[Uid] = GuildInfo.Nickname
     return GuildInfo.Nickname
   end
   local FriendModel = FriendController and FriendController.GetModel and FriendController:GetModel() or nil
   local FriendDict = FriendModel and FriendModel.GetFriendDict and FriendModel:GetFriendDict() or nil
   local FriendInfo = FriendDict and FriendDict[Uid]
-  local FriendNickname = FriendInfo and FriendInfo.Info and FriendInfo.Info.Nickname or nil
-  if FriendNickname and "" ~= FriendNickname then
+  local FriendNickname = type(FriendInfo) == "table" and "table" == type(FriendInfo.Info) and FriendInfo.Info.Nickname or nil
+  if type(FriendNickname) == "string" and "" ~= FriendNickname then
     self._GuildDynamicNicknameCache[Uid] = FriendNickname
     return FriendNickname
   end
@@ -478,48 +518,393 @@ function M:_ResolveGuildDynamicNickname(Uid)
       end
     end
   end
-  self:_RequestGuildDynamicNickname(Uid)
   return nil
 end
 
-function M:_RequestGuildDynamicNickname(Uid)
-  Uid = NormalizeGuildDynamicUid(Uid)
-  if Uid <= 0 then
+function M:_GuildPeerQueryNow()
+  local Seconds, PartialSeconds = UE4.UGameplayStatics.GetAccurateRealTime()
+  return Seconds + PartialSeconds
+end
+
+function M:_ResetGuildPeerQueries()
+  local Context = self._GuildPeerQueryContext
+  if Context then
+    Context.Done = true
+    if Context.Active then
+      self:StopTimer(Context.Active.Timer)
+    end
+  end
+  self:StopTimer(self._GuildPeerDispatchTimer)
+  self._GuildPeerDispatchTimer = nil
+  self._GuildPeerQueryContext = nil
+  self._GuildPeerAvatar = nil
+  self._GuildPeerGuildId = nil
+  self._GuildPeerQuerying = {}
+  self._GuildPeerRetryAt = {}
+  self._GuildPeerEntryRetryAt = nil
+  self._GuildDynamicNicknameCache = {}
+  self._GuildDynamicNicknameVersion = {}
+  self._GuildDynamicNicknameQuerying = self._GuildPeerQuerying
+  self._GuildDynamicNicknameRetryAt = {}
+end
+
+function M:_EnsureGuildPeerQueries()
+  if self._GuildPeerQueriesDisabled then
+    return false
+  end
+  local Avatar = self:GetAvatar()
+  local GuildId = tonumber(Avatar and Avatar.GuildId) or 0
+  if self._GuildPeerAvatar ~= Avatar or self._GuildPeerGuildId ~= GuildId then
+    self:_ResetGuildPeerQueries()
+    self._GuildPeerAvatar = Avatar
+    self._GuildPeerGuildId = GuildId
+  end
+  ChatModel:_EnsureGuildPeerSession()
+  if not self._GuildPeerRemovedHandler then
+    function self._GuildPeerRemovedHandler(Uid)
+      self:_CancelGuildPeerNeeds(Uid)
+    end
+  end
+  ChatModel._OnGuildPeerRemoved = self._GuildPeerRemovedHandler
+  return nil ~= Avatar and GuildId > 0
+end
+
+function M:_CancelGuildPeerNeeds(Uid)
+  if Uid then
+    self._GuildPeerRetryAt[Uid] = nil
+  else
+    self._GuildPeerRetryAt = {}
+  end
+  local Context = self._GuildPeerQueryContext
+  if not Context or Context.Done then
     return
   end
-  self._GuildDynamicNicknameQuerying = self._GuildDynamicNicknameQuerying or {}
-  self._GuildDynamicNicknameFailed = self._GuildDynamicNicknameFailed or {}
-  if self._GuildDynamicNicknameQuerying[Uid] or self._GuildDynamicNicknameFailed[Uid] then
+  local bHasNeeds = false
+  for PendingUid, Entry in pairs(self._GuildPeerQuerying) do
+    if nil == Uid or PendingUid == Uid then
+      Entry.Peer = nil
+      Entry.LocalPeer = nil
+      Entry.NextPeer = nil
+    end
+    if Entry.Peer or Entry.Nickname or Entry.NextPeer then
+      bHasNeeds = true
+    else
+      self._GuildPeerQuerying[PendingUid] = nil
+    end
+  end
+  if not bHasNeeds then
+    Context.Done = true
+    if Context.Active then
+      self:StopTimer(Context.Active.Timer)
+    end
+    self:StopTimer(self._GuildPeerDispatchTimer)
+    self._GuildPeerDispatchTimer = nil
+    self._GuildPeerQueryContext = nil
+  elseif Context.Active then
+    local Slice = Context.Active
+    local bSliceHasNeeds = false
+    for _, Entry in ipairs(Slice.Entries) do
+      if self._GuildPeerQuerying[Entry.Uid] == Entry and (Entry.Peer or Entry.Nickname) then
+        bSliceHasNeeds = true
+        break
+      end
+    end
+    if not bSliceHasNeeds then
+      Slice.Done = true
+      self:StopTimer(Slice.Timer)
+      Context.Active = nil
+      self:_SendGuildPeerQuerySlice(Context)
+    end
+  end
+end
+
+function M:RequestGuildPrivatePeerInfos(Uids, bMissingOnly)
+  self:_QueueGuildPeerInfos(Uids, false, bMissingOnly)
+end
+
+function M:_RequestGuildDynamicNicknames(Uids, GuildId)
+  if tonumber(self:GetAvatar() and self:GetAvatar().GuildId or 0) ~= tonumber(GuildId) then
+    return
+  end
+  self:_QueueGuildPeerInfos(Uids, true)
+end
+
+function M:_QueueGuildPeerInfos(Uids, bNickname, bMissingOnly)
+  if not self:_EnsureGuildPeerQueries() then
+    return
+  end
+  local Now = self:_GuildPeerQueryNow()
+  if self._GuildPeerEntryRetryAt and Now < self._GuildPeerEntryRetryAt then
     return
   end
   local Avatar = self:GetAvatar()
-  if not Avatar or not Avatar.GetOtherPlayerPersonallInfo then
-    self._GuildDynamicNicknameFailed[Uid] = true
+  if type(Avatar.QueryGuildMemberInfo) ~= "function" then
     return
   end
-  self._GuildDynamicNicknameQuerying[Uid] = true
-  Avatar:GetOtherPlayerPersonallInfo(Uid, {
-    Func = function(PlayerInfo)
-      if self._GuildDynamicNicknameQuerying then
-        self._GuildDynamicNicknameQuerying[Uid] = nil
-      end
-      if type(PlayerInfo) ~= "table" then
-        self._GuildDynamicNicknameFailed[Uid] = true
-        return
-      end
-      local Nickname = PlayerInfo.Nickname or PlayerInfo.Name or ""
-      if "" == Nickname then
-        self._GuildDynamicNicknameFailed[Uid] = true
-        return
-      end
-      self._GuildDynamicNicknameCache = self._GuildDynamicNicknameCache or {}
-      self._GuildDynamicNicknameCache[Uid] = Nickname
-      if ChatModel and ChatModel.RegisterGuildUid then
-        ChatModel:RegisterGuildUid(Uid, PlayerInfo)
-      end
-      self:_RefreshGuildDynamicSystemMessageContents()
+  local Context = self._GuildPeerQueryContext
+  for _, RawUid in ipairs(type(Uids) == "table" and Uids or {}) do
+    local Uid = ChatModel:NormalizeGuildPeerUid(RawUid)
+    local State = Uid and ChatModel:GetGuildPeerState(Uid)
+    local RetryAt = bNickname and self._GuildDynamicNicknameRetryAt or self._GuildPeerRetryAt
+    local bNeeded = nil ~= Uid and (not RetryAt[Uid] or Now >= RetryAt[Uid])
+    if bNeeded and bNickname then
+      bNeeded = nil == self:_ResolveGuildDynamicNickname(Uid)
+    elseif bNeeded then
+      local Info = ChatModel:GetGuildUidList()[Uid]
+      local bComplete = ChatModel:IsGuildPeerInfoComplete(Info)
+      bNeeded = nil ~= State and (not bComplete or not bMissingOnly and (not State.LastSuccessAt or Now - State.LastSuccessAt >= GuildPeerSuccessTTL))
     end
-  })
+    if bNeeded then
+      if not Context or Context.Done then
+        Context = {
+          Avatar = Avatar,
+          GuildId = self._GuildPeerGuildId,
+          Queue = {},
+          NextIndex = 1
+        }
+        self._GuildPeerQueryContext = Context
+      end
+      local Entry = self._GuildPeerQuerying[Uid]
+      if not Entry then
+        Entry = {Uid = Uid, Context = Context}
+        self._GuildPeerQuerying[Uid] = Entry
+        Context.Queue[#Context.Queue + 1] = Entry
+      end
+      if bNickname then
+        Entry.Nickname = true
+        if not Entry.Sent and State and not Entry.LocalPeer then
+          Entry.LocalPeer = {
+            Identity = State.Identity,
+            Version = State.Version
+          }
+        end
+      elseif not Entry.Peer then
+        if not Entry.Sent or Entry.LocalPeer and Entry.LocalPeer.Identity == State.Identity then
+          Entry.Peer = Entry.LocalPeer or {
+            Identity = State.Identity,
+            Version = State.Version
+          }
+          Entry.Peer.MissingOnly = true == bMissingOnly
+        elseif not Entry.NextPeer or Entry.NextPeer.Identity ~= State.Identity then
+          Entry.NextPeer = {
+            Identity = State.Identity,
+            Version = State.Version,
+            MissingOnly = true == bMissingOnly
+          }
+        elseif not bMissingOnly then
+          Entry.NextPeer.MissingOnly = false
+        end
+      elseif not bNickname and not bMissingOnly then
+        Entry.Peer.MissingOnly = false
+      end
+    end
+  end
+  if Context and not Context.Done and not Context.Active and not Context.Dispatching and not self._GuildPeerDispatchTimer then
+    self._GuildPeerDispatchTimer = self:AddTimer(0.01, function()
+      self._GuildPeerDispatchTimer = nil
+      self:_SendGuildPeerQuerySlice(Context)
+    end, false, nil, nil, true)
+    if not self._GuildPeerDispatchTimer then
+      self:_AbortGuildPeerQuery(Context, false)
+    end
+  end
+end
+
+function M:_IsGuildPeerQueryCurrent(Context)
+  return not self._GuildPeerQueriesDisabled and not Context.Done and self._GuildPeerQueryContext == Context and self:GetAvatar() == Context.Avatar and tonumber(Context.Avatar.GuildId) == Context.GuildId
+end
+
+function M:_AbortGuildPeerQuery(Context, bCooldown)
+  if Context.Done then
+    return
+  end
+  Context.Done = true
+  if Context.Active then
+    self:StopTimer(Context.Active.Timer)
+  end
+  local RetryAt = self:_GuildPeerQueryNow() + GuildPeerRetryDelay
+  for _, Entry in ipairs(Context.Queue) do
+    local Uid = Entry.Uid
+    if self._GuildPeerQuerying[Uid] == Entry then
+      self._GuildPeerQuerying[Uid] = nil
+      if bCooldown then
+        if Entry.Peer or Entry.NextPeer then
+          self._GuildPeerRetryAt[Uid] = RetryAt
+        end
+        if Entry.Nickname then
+          self._GuildDynamicNicknameRetryAt[Uid] = RetryAt
+        end
+      end
+    end
+  end
+  if self._GuildPeerQueryContext == Context then
+    self._GuildPeerQueryContext = nil
+  end
+end
+
+function M:_SendGuildPeerQuerySlice(Context)
+  if not self:_IsGuildPeerQueryCurrent(Context) then
+    self:_AbortGuildPeerQuery(Context, false)
+    return
+  end
+  if Context.Active then
+    return
+  end
+  if type(Context.Avatar.QueryGuildMemberInfo) ~= "function" then
+    self:_AbortGuildPeerQuery(Context, false)
+    return
+  end
+  local Slice = {
+    Entries = {},
+    Uids = {}
+  }
+  local Limit = math.max(1, math.floor(tonumber(CommonConst.GuildMemberInfoQueryMaxCount) or 50))
+  while Context.NextIndex <= #Context.Queue and Limit > #Slice.Uids do
+    local Entry = Context.Queue[Context.NextIndex]
+    Context.NextIndex = Context.NextIndex + 1
+    local Uid = Entry.Uid
+    if self._GuildPeerQuerying[Uid] == Entry then
+      local State = ChatModel:GetGuildPeerState(Uid)
+      if Entry.Peer then
+        if not State or State.Identity ~= Entry.Peer.Identity then
+          Entry.Peer = nil
+        elseif (Entry.Peer.MissingOnly or State.Version ~= Entry.Peer.Version) and ChatModel:IsGuildPeerInfoComplete(ChatModel:GetGuildUidList()[Uid]) then
+          Entry.Peer = nil
+        else
+          Entry.Peer.Version = State.Version
+        end
+      end
+      if Entry.Nickname and self:_ResolveGuildDynamicNickname(Uid) then
+        Entry.Nickname = nil
+      end
+      if Entry.Peer or Entry.Nickname then
+        Entry.Sent = true
+        Entry.NicknameVersion = self._GuildDynamicNicknameVersion[Uid] or 0
+        Slice.Entries[#Slice.Entries + 1] = Entry
+        Slice.Uids[#Slice.Uids + 1] = Uid
+      else
+        self._GuildPeerQuerying[Uid] = nil
+      end
+    end
+  end
+  if 0 == #Slice.Uids then
+    Context.Done = true
+    if self._GuildPeerQueryContext == Context then
+      self._GuildPeerQueryContext = nil
+    end
+    return
+  end
+  Context.Active = Slice
+  Slice.Timer = self:AddTimer(GuildPeerQueryTimeout, function()
+    self:_FinishGuildPeerQuerySlice(Context, Slice, nil, nil)
+  end, false, nil, nil, true)
+  if not Slice.Timer then
+    self:_AbortGuildPeerQuery(Context, false)
+    return
+  end
+  Context.Avatar:QueryGuildMemberInfo(function(Ret, Infos)
+    self:_FinishGuildPeerQuerySlice(Context, Slice, Ret, Infos)
+  end, Slice.Uids, true)
+end
+
+function M:_FinishGuildPeerQuerySlice(Context, Slice, Ret, Infos)
+  if Slice.Done or Context.Done or Context.Active ~= Slice then
+    return
+  end
+  if not self:_IsGuildPeerQueryCurrent(Context) then
+    self:_AbortGuildPeerQuery(Context, false)
+    return
+  end
+  Slice.Done = true
+  self:StopTimer(Slice.Timer)
+  Context.Active = nil
+  Context.Dispatching = true
+  local Now = self:_GuildPeerQueryNow()
+  local ChangedUids, bNeedRebuild, bNicknameChanged = {}, false, false
+  for _, Entry in ipairs(Slice.Entries) do
+    local Uid = Entry.Uid
+    if self._GuildPeerQuerying[Uid] == Entry then
+      self._GuildPeerQuerying[Uid] = nil
+      local Clean
+      if type(Infos) == "table" then
+        Clean = ChatModel:SanitizeGuildPeerInfo(Uid, Infos[Uid])
+        local Alternate = ChatModel:SanitizeGuildPeerInfo(Uid, Infos[tostring(Uid)])
+        if Alternate then
+          Clean = Clean or {}
+          for Key, Value in pairs(Alternate) do
+            if nil == Clean[Key] then
+              Clean[Key] = Value
+            end
+          end
+        end
+      end
+      local Peer = Entry.Peer or Entry.LocalPeer
+      local PeerState = Peer and ChatModel:GetGuildPeerState(Uid)
+      local bNewerPeer = PeerState and PeerState.Identity == Peer.Identity and PeerState.Version ~= Peer.Version or (self._GuildDynamicNicknameVersion[Uid] or 0) ~= Entry.NicknameVersion
+      if Clean and Clean.Nickname and not bNewerPeer then
+        self._GuildDynamicNicknameCache[Uid] = Clean.Nickname
+      end
+      if Entry.Nickname then
+        if bNewerPeer then
+          local Current = ChatModel:GetGuildUidList()[Uid]
+          if type(Current) == "table" and Current.Nickname then
+            self._GuildDynamicNicknameCache[Uid] = Current.Nickname
+          end
+        end
+        if self:_ResolveGuildDynamicNickname(Uid) then
+          self._GuildDynamicNicknameRetryAt[Uid] = nil
+          bNicknameChanged = true
+        else
+          self._GuildDynamicNicknameRetryAt[Uid] = Now + GuildPeerRetryDelay
+        end
+      end
+      if Peer then
+        local bChanged, bOnlineChanged, bSuccess = ChatModel:ApplyGuildPeerQuery(Uid, Clean, Peer.Identity, Peer.Version, Now)
+        local State = ChatModel:GetGuildPeerState(Uid)
+        if State and State.Identity == Peer.Identity then
+          if Entry.Peer then
+            self._GuildPeerRetryAt[Uid] = not bSuccess and Now + GuildPeerRetryDelay or nil
+          end
+          if bChanged then
+            ChangedUids[#ChangedUids + 1] = Uid
+          end
+          bNeedRebuild = bNeedRebuild or bOnlineChanged
+        end
+      end
+      if Entry.NextPeer then
+        local State = ChatModel:GetGuildPeerState(Uid)
+        if State and State.Identity == Entry.NextPeer.Identity then
+          local Pending = {
+            Uid = Uid,
+            Context = Context,
+            Peer = Entry.NextPeer
+          }
+          self._GuildPeerQuerying[Uid] = Pending
+          Context.Queue[#Context.Queue + 1] = Pending
+        end
+      end
+    end
+  end
+  if Ret ~= ErrorCode.RET_SUCCESS then
+    if Ret == ErrorCode.RET_CALL_TOO_FREQUENTLY then
+      self._GuildPeerEntryRetryAt = Now + GuildPeerRetryDelay
+    end
+    self:_AbortGuildPeerQuery(Context, true)
+  end
+  if bNicknameChanged then
+    self:_RefreshGuildDynamicSystemMessageContents()
+  end
+  if bNeedRebuild then
+    self:NotifyEvent(ChatCommon.EventID.RefreshGuildPlayerList)
+  else
+    for _, Uid in ipairs(ChangedUids) do
+      self:NotifyEvent(ChatCommon.EventID.RefreshGuildPlayerList, Uid)
+    end
+  end
+  Context.Dispatching = nil
+  if self:_IsGuildPeerQueryCurrent(Context) then
+    self:_SendGuildPeerQuerySlice(Context)
+  end
 end
 
 function M:_ClearGuildDynamicSystemMessageLoadState()
@@ -650,7 +1035,7 @@ function M:_RefreshGuildDynamicSystemMessageContents()
     return
   end
   if State and State.GuildId then
-    self:_RebuildGuildChannelSnapshot(State.GuildId)
+    self:_RebuildGuildChannelSnapshot(State.GuildId, true)
   else
     self:NotifyEvent(ChatCommon.EventID.GuildChannelSnapshotRefreshed, ChatCommon.ChannelDef.InGuild)
   end
@@ -788,6 +1173,17 @@ function M:_ResolveGuildDynamicSystemMessages(GuildMessages, GuildId, OnComplete
   else
     self:_InsertGuildDynamicSystemMessages(Entries, CurrGuildId)
   end
+  local MissingUids, SeenUids = {}, {}
+  for _, Entry in ipairs(Entries) do
+    for _, Key in ipairs(Entry.UidKeys) do
+      local Uid = NormalizeGuildDynamicUid(GetGuildDynamicFormatTextValue(Entry.FormatText, Key))
+      if Uid > 0 and not SeenUids[Uid] and not self:_ResolveGuildDynamicNickname(Uid) then
+        SeenUids[Uid] = true
+        MissingUids[#MissingUids + 1] = Uid
+      end
+    end
+  end
+  self:_RequestGuildDynamicNicknames(MissingUids, CurrGuildId)
 end
 
 function M:_GetGuildSnapshotState(GuildId)
@@ -902,7 +1298,7 @@ function M:_CollectCurrentGuildLiveMessages(ExistingKeyMap)
   return LiveMessages
 end
 
-function M:_RebuildGuildChannelSnapshot(GuildId)
+function M:_RebuildGuildChannelSnapshot(GuildId, bSkipPrivateRestore)
   GuildId = tonumber(GuildId or 0) or 0
   if GuildId <= 0 then
     return
@@ -944,7 +1340,7 @@ function M:_RebuildGuildChannelSnapshot(GuildId)
     List:AddMessage(Entry.Message, false)
   end
   self:NotifyEvent(ChatCommon.EventID.GuildChannelSnapshotRefreshed, ChatCommon.ChannelDef.InGuild)
-  if ChatModel and ChatModel.RestoreGuildUidListFromChatDatas and ChatModel:RestoreGuildUidListFromChatDatas() then
+  if not bSkipPrivateRestore and ChatModel and ChatModel.RestoreGuildUidListFromChatDatas and ChatModel:RestoreGuildUidListFromChatDatas() then
     self:NotifyEvent(ChatCommon.EventID.RefreshGuildPlayerList)
   end
 end
@@ -986,9 +1382,7 @@ function M:ClearGuildChatMessages()
   self:GetModel():ClearMessage(ChatCommon.ChannelDef.InGuild)
   self:ClearChannelReddot(ChatCommon.ChannelDef.InGuild)
   self:_ClearGuildDynamicSystemMessageLoadState()
-  self._GuildDynamicNicknameCache = {}
-  self._GuildDynamicNicknameQuerying = {}
-  self._GuildDynamicNicknameFailed = {}
+  self:_ResetGuildPeerQueries()
   self._GuildChannelSnapshotState = nil
   self:NotifyEvent(ChatCommon.EventID.GuildChannelSnapshotRefreshed, ChatCommon.ChannelDef.InGuild)
 end
@@ -1105,25 +1499,25 @@ function M:_AddGuildPrivateLocalSystemMessage(Uid, ContentText, TipFlag)
   return Message, TimeWrap, MsgWrap
 end
 
-function M:HandleGuildPrivateTargetDisabled(Uid, bResetSendBtn)
+function M:HandleGuildPrivateTargetDisabled(Uid, bResetSendBtn, SendContext)
   local DisabledText = self:_GetGuildPrivateLocalSystemTipText(ChatCommon.GuildPrivateDisabledTipFlag)
   local LeftGuildText = self:_GetGuildPrivateLocalSystemTipText(ChatCommon.GuildPrivateLeftGuildTipFlag)
   local bNeedRebuild = self:_ClearGuildPrivateLocalSystemTip(Uid, ChatCommon.GuildPrivateLeftGuildTipFlag, LeftGuildText)
   local _, TimeWrap, MsgWrap = self:_AddGuildPrivateLocalSystemMessage(Uid, DisabledText, ChatCommon.GuildPrivateDisabledTipFlag)
   self:NotifyEvent(ChatCommon.EventID.GuildPrivateTargetDisabled, Uid, TimeWrap, MsgWrap, bNeedRebuild)
   if bResetSendBtn then
-    self:NotifyEvent(ChatCommon.EventID.ResetSendBtn)
+    self:NotifyEvent(ChatCommon.EventID.ResetSendBtn, SendContext)
   end
 end
 
-function M:HandleGuildPrivateTargetLeftGuild(Uid, bResetSendBtn)
+function M:HandleGuildPrivateTargetLeftGuild(Uid, bResetSendBtn, SendContext)
   local DisabledText = self:_GetGuildPrivateLocalSystemTipText(ChatCommon.GuildPrivateDisabledTipFlag)
   local LeftGuildText = self:_GetGuildPrivateLocalSystemTipText(ChatCommon.GuildPrivateLeftGuildTipFlag)
   local bNeedRebuild = self:_ClearGuildPrivateLocalSystemTip(Uid, ChatCommon.GuildPrivateDisabledTipFlag, DisabledText)
   local _, TimeWrap, MsgWrap = self:_AddGuildPrivateLocalSystemMessage(Uid, LeftGuildText, ChatCommon.GuildPrivateLeftGuildTipFlag)
   self:NotifyEvent(ChatCommon.EventID.GuildPrivateTargetLeftGuild, Uid, TimeWrap, MsgWrap, bNeedRebuild)
   if bResetSendBtn then
-    self:NotifyEvent(ChatCommon.EventID.ResetSendBtn)
+    self:NotifyEvent(ChatCommon.EventID.ResetSendBtn, SendContext)
   end
 end
 
@@ -1190,8 +1584,21 @@ function M:CheckGuildPrivateTargetState(Uid, bResetSendBtn)
   self:CheckGuildPrivateTargetOpen(Uid)
 end
 
-function M:SendChatToGuildMember(Uid, ContentText)
+function M:SendChatToGuildMember(Uid, ContentText, SendContext, Complete)
+  local bCompleted = false
+  
+  local function CompleteOnce(bSuccess, Ret)
+    if bCompleted then
+      return
+    end
+    bCompleted = true
+    if Complete then
+      Complete(bSuccess, Ret)
+    end
+  end
+  
   if not Uid or not ContentText then
+    CompleteOnce(false, ErrorCode.RET_PARAM_ERROR)
     return
   end
   local ModContent = self:TryParseMyModSuitInfo(ContentText)
@@ -1207,39 +1614,52 @@ function M:SendChatToGuildMember(Uid, ContentText)
     ContentText = AppearanceShareContent
   end
   local Avatar = self:GetAvatar()
-  local OwnerUid = Avatar and Avatar.Uid or 0
+  if not Avatar then
+    CompleteOnce(false)
+    return
+  end
+  local OwnerUid = Avatar.Uid or 0
   if not GuildModel:IsInCurrGuild(Uid) then
-    self:HandleGuildPrivateTargetLeftGuild(Uid, true)
+    self:HandleGuildPrivateTargetLeftGuild(Uid, true, SendContext)
+    CompleteOnce(false)
     return
   end
   if Avatar.GuildChatOpen == false then
     UIManager(GWorld.GameInstance):ShowUITip(UIConst.Tip_CommonToast, GText("UI_PrivateChatDisabled"))
-    self:NotifyEvent(ChatCommon.EventID.ResetSendBtn)
+    self:NotifyEvent(ChatCommon.EventID.ResetSendBtn, SendContext)
+    CompleteOnce(false)
     return
   end
   Avatar:QueryGuildChatOpen(function(Ret, IsOpen)
     if Ret ~= ErrorCode.RET_SUCCESS then
       self:CheckError(Ret, true)
-      self:NotifyEvent(ChatCommon.EventID.ResetSendBtn)
+      self:NotifyEvent(ChatCommon.EventID.ResetSendBtn, SendContext)
+      CompleteOnce(false, Ret)
       return
     end
     local CurrAvatar = self:GetAvatar()
     if not CurrAvatar or CurrAvatar.Uid ~= OwnerUid then
+      CompleteOnce(false)
       return
     end
     if not GuildModel:IsInCurrGuild(Uid) then
-      self:HandleGuildPrivateTargetLeftGuild(Uid, true)
+      self:HandleGuildPrivateTargetLeftGuild(Uid, true, SendContext)
+      CompleteOnce(false)
       return
     end
     if not IsOpen then
-      self:HandleGuildPrivateTargetDisabled(Uid, true)
+      self:HandleGuildPrivateTargetDisabled(Uid, true, SendContext)
+      CompleteOnce(false)
       return
     end
     self:HandleGuildPrivateTargetEnabled(Uid, OwnerUid)
     Avatar:ChatToGuildMember(function(ErrCode)
       if not self:CheckError(ErrCode, true) then
-        self:NotifyEvent(ChatCommon.EventID.ResetSendBtn)
+        self:NotifyEvent(ChatCommon.EventID.ResetSendBtn, SendContext)
+        CompleteOnce(false, ErrCode)
+        return
       end
+      CompleteOnce(true, ErrCode)
     end, Uid, ContentText)
   end, Uid)
 end
@@ -1459,11 +1879,22 @@ function M:HandleChatMessage(Message)
     end
     local OtherUid = Message.Sender.Uid == GWorld:GetAvatar().Uid and Message.ReceiverUid or Message.Sender.Uid
     if Message.IsGuildPrivate then
+      ChatModel:_EnsureGuildPeerSession(OtherUid)
       local bGuildChatChanged
       if Message.Type == CommonConst.MESSAGE_TYPE_SELF then
-        bGuildChatChanged = ChatModel:RegisterGuildUid(OtherUid, nil)
+        local Avatar = self:GetAvatar()
+        local Chats = Avatar and Avatar.GuildChats
+        local Record = type(Chats) == "table" and (Chats[OtherUid] or Chats[tostring(OtherUid)])
+        bGuildChatChanged = ChatModel:RegisterGuildUid(OtherUid, type(Record) == "table" and Record.PlayerInfo or nil, true, "message")
       else
-        bGuildChatChanged = ChatModel:RegisterGuildUid(OtherUid, Message.Sender, true)
+        bGuildChatChanged = ChatModel:RegisterGuildUid(OtherUid, Message.Sender, true, "message")
+      end
+      local PeerInfo = ChatModel:GetGuildUidList()[OtherUid]
+      if type(PeerInfo) == "table" and PeerInfo.Nickname then
+        self._GuildDynamicNicknameCache = self._GuildDynamicNicknameCache or {}
+        self._GuildDynamicNicknameCache[OtherUid] = PeerInfo.Nickname
+        self._GuildDynamicNicknameVersion = self._GuildDynamicNicknameVersion or {}
+        self._GuildDynamicNicknameVersion[OtherUid] = (self._GuildDynamicNicknameVersion[OtherUid] or 0) + 1
       end
       if bGuildChatChanged then
         self:NotifyEvent(ChatCommon.EventID.RefreshGuildPlayerList, OtherUid)
@@ -1545,6 +1976,7 @@ function M:CreateFakeMsg(ContentText, MsgType, Channel, Time)
 end
 
 function M:SelectPlayerToChat(Uid)
+  self:GetModel():SetCurrentSubTab(ChatCommon.SubTabType.Friend)
   self:GetModel():SetCurrentFriendUid(Uid)
   self:NotifyEvent(ChatCommon.EventID.SelectPlayerToChat, Uid)
 end
@@ -1563,18 +1995,48 @@ function M:SelectGuildMemberToChat(Uid, AvatarInfo)
   self:CheckGuildPrivateTargetState(Uid)
 end
 
-function M:DeleteGuildChat(Uid)
+function M:DeleteGuildChat(Uid, LeaveSession)
   if not Uid then
     return
   end
-  self:GetAvatar():ClearGuildPrivateChat(function(Ret)
+  local Avatar = self:GetAvatar()
+  if not Avatar then
+    return
+  end
+  local Model = self:GetModel()
+  local GuildId = tonumber(Avatar.GuildId) or 0
+  local State = not LeaveSession and Model:GetGuildPeerState(Uid) or nil
+  local Chats = Avatar.GuildChats
+  local Record = type(Chats) == "table" and (Chats[Uid] or Chats[tostring(Uid)]) or nil
+  Avatar:ClearGuildPrivateChat(function(Ret)
+    if self:GetAvatar() ~= Avatar or (tonumber(Avatar.GuildId) or 0) ~= GuildId then
+      return
+    end
+    if LeaveSession then
+      if not Model:IsGuildLeaveSessionCurrent(LeaveSession, Uid) then
+        return
+      end
+      LeaveSession.Pending[Uid] = nil
+    else
+      if Model:GetGuildPeerState(Uid) ~= State then
+        return
+      end
+      local CurrentChats = Avatar.GuildChats
+      local CurrentRecord = type(CurrentChats) == "table" and (CurrentChats[Uid] or CurrentChats[tostring(Uid)]) or nil
+      if not State and CurrentRecord ~= Record then
+        return
+      end
+    end
     if not self:CheckError(Ret, true) then
       return
     end
     self:_RemoveLocalGuildPrivateChat(Uid)
-    local Model = self:GetModel()
-    Model:UnregisterGuildUid(Uid)
-    if Model:GetCurrentFriendUid() == Uid then
+    if LeaveSession then
+      Model:UnregisterGuildLeaveUid(LeaveSession, Uid)
+    else
+      Model:UnregisterGuildUid(Uid)
+    end
+    if Model:GetCurrentFriendUid() == Uid and not Model:IsGuildUid(Uid) then
       Model:SetCurrentFriendUid(nil)
     end
     self:NotifyEvent(ChatCommon.EventID.RefreshGuildPlayerList)
@@ -1582,12 +2044,19 @@ function M:DeleteGuildChat(Uid)
 end
 
 function M:OnGuildLeave()
+  local Model = self:GetModel()
+  local LeaveSession = Model:GetGuildLeaveSession()
   local Uids = {}
-  for Uid, _ in pairs(self:GetModel():GetGuildUidList()) do
-    Uids[#Uids + 1] = Uid
+  for Uid in pairs(LeaveSession and LeaveSession.Uids or Model:GetGuildUidList()) do
+    if not LeaveSession or not LeaveSession.Pending[Uid] then
+      Uids[#Uids + 1] = Uid
+    end
   end
   for _, Uid in ipairs(Uids) do
-    self:DeleteGuildChat(Uid)
+    if LeaveSession then
+      LeaveSession.Pending[Uid] = true
+    end
+    self:DeleteGuildChat(Uid, LeaveSession)
   end
 end
 
@@ -2084,7 +2553,7 @@ end
 
 local OldSendChatToTeam = M.SendChatToTeam
 
-function M:SendChatToTeam(ContentText)
+function M:SendChatToTeam(ContentText, Complete)
   local AppearanceShareContent = self:TryParseMyAppearancePlanInfo(ContentText)
   if AppearanceShareContent then
     ContentText = AppearanceShareContent
@@ -2093,12 +2562,12 @@ function M:SendChatToTeam(ContentText)
   if AutoChessShareContent and not AppearanceShareContent then
     ContentText = AutoChessShareContent
   end
-  return OldSendChatToTeam(self, ContentText)
+  return OldSendChatToTeam(self, ContentText, Complete)
 end
 
 local OldSendChatToSettlementOnline = M.SendChatToSettlementOnline
 
-function M:SendChatToSettlementOnline(ContentText)
+function M:SendChatToSettlementOnline(ContentText, Complete)
   local AppearanceShareContent = self:TryParseMyAppearancePlanInfo(ContentText)
   if AppearanceShareContent then
     ContentText = AppearanceShareContent
@@ -2107,7 +2576,7 @@ function M:SendChatToSettlementOnline(ContentText)
   if AutoChessShareContent and not AppearanceShareContent then
     ContentText = AutoChessShareContent
   end
-  return OldSendChatToSettlementOnline(self, ContentText)
+  return OldSendChatToSettlementOnline(self, ContentText, Complete)
 end
 
 local OldSendChatToGuild = M.SendChatToGuild

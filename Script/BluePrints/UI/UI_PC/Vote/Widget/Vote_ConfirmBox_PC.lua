@@ -1,4 +1,5 @@
 require("UnLua")
+local DNASeasonUtils = require("Utils.DNASeasonUtils")
 local M = Class("BluePrints.UI.BP_UIState_C")
 
 function M:Init(Type, RootPage)
@@ -119,6 +120,10 @@ function M:GetAllRewardsList(MaxProgress)
   end
   local Dungeon = DataMgr.Dungeon[DungeonId]
   local DungeonRewardArray = Dungeon.DungeonReward
+  local SeasonRewardIds = DNASeasonUtils.GetSeasonDungeonRewardIds(DungeonId)
+  if SeasonRewardIds then
+    DungeonRewardArray = SeasonRewardIds
+  end
   local Idx = 0
   self.Box_Continue:ClearListItems()
   self.Box_Leave:ClearListItems()

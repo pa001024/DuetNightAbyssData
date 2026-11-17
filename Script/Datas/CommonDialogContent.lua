@@ -232,6 +232,18 @@ return ReadOnly("CommonDialogContent", {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Bag/Widget/WBP_Bag_RandomBoxDialog.WBP_Bag_RandomBoxDialog'",
     ContentId = "RandomBox"
   },
+  Ranking_Dialog_Grouping = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Common/Ranking/Widget/Dailog/WBP_Com_Ranking_Dialog_Grouping.WBP_Com_Ranking_Dialog_Grouping'",
+    ContentId = "Ranking_Dialog_Grouping"
+  },
+  Ranking_Dialog_PlayerTeam = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Common/Ranking/Widget/Dailog/WBP_Com_Ranking_Dialog_PlayerTeam.WBP_Com_Ranking_Dialog_PlayerTeam'",
+    ContentId = "Ranking_Dialog_PlayerTeam"
+  },
+  Ranking_RewardPreview_Content = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Common/Ranking/Widget/Dailog/WBP_Com_Ranking_Dialog_RwardPreview.WBP_Com_Ranking_Dialog_RwardPreview'",
+    ContentId = "Ranking_RewardPreview_Content"
+  },
   RewardPack_Detail = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Map/Widget/Dispatch/WBP_Map_DialogDispatchPackDetail'",
     ContentId = "RewardPack_Detail"
@@ -419,14 +431,6 @@ return ReadOnly("CommonDialogContent", {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Boss/DialogAssist/WBP_Guild_Boss_DialogAssistPlayer.WBP_Guild_Boss_DialogAssistPlayer'",
     ContentId = "WBP_Guild_Boss_DialogAssistPlayer_Content"
   },
-  WBP_Guild_Construct_BuyPart_Content = {
-    BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/WBP_Guild_Construct_BuyPart.WBP_Guild_Construct_BuyPart'",
-    ContentId = "WBP_Guild_Construct_BuyPart_Content"
-  },
-  WBP_Guild_Construct_ExchangePart_Content = {
-    BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Construct/WBP_Guild_Construct_ExchangePart.WBP_Guild_Construct_ExchangePart'",
-    ContentId = "WBP_Guild_Construct_ExchangePart_Content"
-  },
   WBP_Guild_DialogApplyList = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Guild/Widget/Apply/WBP_Guild_DialogApplyList.WBP_Guild_DialogApplyList'",
     ContentId = "WBP_Guild_DialogApplyList"
@@ -462,6 +466,50 @@ return ReadOnly("CommonDialogContent", {
   WBP_Play_Task_RewardPreview = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Play/Widget/Task/WBP_Play_Task_RewardPreview.WBP_Play_Task_RewardPreview'",
     ContentId = "WBP_Play_Task_RewardPreview"
+  },
+  WBP_Season_Bag_DialogAttribute = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogAttribute.WBP_Season_Bag_DialogAttribute'",
+    ContentId = "WBP_Season_Bag_DialogAttribute"
+  },
+  WBP_Season_Bag_DialogMaterial = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogMaterial.WBP_Season_Bag_DialogMaterial'",
+    ContentId = "WBP_Season_Bag_DialogMaterial"
+  },
+  WBP_Season_Bag_DialogPhantomAttribute = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogPhantomAttribute.WBP_Season_Bag_DialogPhantomAttribute'",
+    ContentId = "WBP_Season_Bag_DialogPhantomAttribute"
+  },
+  WBP_Season_Bag_DialogPreview = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogPreview.WBP_Season_Bag_DialogPreview'",
+    ContentId = "WBP_Season_Bag_DialogPreview"
+  },
+  WBP_Season_Bag_DialogReplaceEntry = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogReplaceEntry.WBP_Season_Bag_DialogReplaceEntry'",
+    ContentId = "WBP_Season_Bag_DialogReplaceEntry"
+  },
+  WBP_Season_Bag_DialogSelectEntry_01 = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogSelectEntry_01.WBP_Season_Bag_DialogSelectEntry_01'",
+    ContentId = "WBP_Season_Bag_DialogSelectEntry_01"
+  },
+  WBP_Season_Bag_DialogSelectEntry_02 = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogSelectEntry_02.WBP_Season_Bag_DialogSelectEntry_02'",
+    ContentId = "WBP_Season_Bag_DialogSelectEntry_02"
+  },
+  WBP_Season_Bag_DialogTemporaryBackpack = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Bag/Dialog/WBP_Season_Bag_DialogTemporaryBackpack.WBP_Season_Bag_DialogTemporaryBackpack'",
+    ContentId = "WBP_Season_Bag_DialogTemporaryBackpack"
+  },
+  WBP_Season_Quest_DialogBuff = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/Quest/WBP_Season_Quest_DialogBuff.WBP_Season_Quest_DialogBuff'",
+    ContentId = "WBP_Season_Quest_DialogBuff"
+  },
+  WBP_Season_TalentTree_Dialog_Detail = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/TalentTree/WBP_Season_TalentTree_Dialog_Detail.WBP_Season_TalentTree_Dialog_Detail'",
+    ContentId = "WBP_Season_TalentTree_Dialog_Detail"
+  },
+  WBP_Season_TalentTree_Dialog_Experience = {
+    BPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/TalentTree/WBP_Season_TalentTree_Dialog_Experience.WBP_Season_TalentTree_Dialog_Experience'",
+    ContentId = "WBP_Season_TalentTree_Dialog_Experience"
   },
   WBP_Set_MultipleLangContent = {
     BPPath = "WidgetBlueprint'/Game/UI/WBP/Set/Widget/MultipleLang/WBP_Set_MultipleLangContent.WBP_Set_MultipleLangContent'",

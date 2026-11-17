@@ -72,6 +72,9 @@ function M:Close()
 end
 
 function M:Destruct()
+  if IsValid(self.Activity_Tab) and IsValid(self.Activity_Tab.WBP_Com_Tab_ResourceBar) then
+    self.Activity_Tab.WBP_Com_Tab_ResourceBar:InitSift(nil)
+  end
   self.WidgetBGAnchor:ClearChildren()
   self.Group_Anchor:ClearChildren()
   self.List_Tab.OnCreateEmptyContent:Unbind()
@@ -111,6 +114,16 @@ function M:GetTopTabInfo()
 end
 
 function M:UpdateUIStyleInPlatform(IsUseGamePad)
+end
+
+function M:OnActivitySiftClicked()
+  local ActivityPage = self.AllCurrentActivityPage and self.AllCurrentActivityPage[self.CurTabId]
+  if not IsValid(ActivityPage) then
+    return
+  end
+  if type(ActivityPage.OnFilterButtonClicked) == "function" then
+    ActivityPage:OnFilterButtonClicked()
+  end
 end
 
 function M:OnKeyDown(MyGeometry, InKeyEvent)

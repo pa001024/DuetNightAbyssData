@@ -2864,6 +2864,72 @@ return ReadOnly("SpecialQuestConfig", {
     TalkTriggerId = 1001,
     UniversalConfigId = 12070602
   },
+  [12080102] = {
+    BuffId = T.RT_1,
+    FailCustomEvent = "Fail",
+    QuestChainId = 120801,
+    QuestFailTalkTriggerId = 1002,
+    SpecialConfigId = 12080102,
+    StoryPath = "SpecialQuest\\ActiveKajia\\Kajia_enterstation.story",
+    SubRegionIds = T.RT_6,
+    TalkTriggerId = 1001,
+    UniversalConfigId = 12080102
+  },
+  [12080103] = {
+    BuffId = T.RT_1,
+    FailCustomEvent = "Fail",
+    QuestChainId = 120801,
+    QuestFailTalkTriggerId = 1002,
+    SpecialConfigId = 12080103,
+    StoryPath = "SpecialQuest\\ActiveKajia\\Kajia_persuadekanuo.story",
+    SubRegionIds = T.RT_5,
+    TalkTriggerId = 1001,
+    UniversalConfigId = 12080103
+  },
+  [12080104] = {
+    BuffId = T.RT_1,
+    FailCustomEvent = "Fail",
+    QuestChainId = 120801,
+    QuestFailTalkTriggerId = 1002,
+    SpecialConfigId = 12080104,
+    StoryPath = "SpecialQuest\\ActiveKajia\\Kajia_savekanuo.story",
+    SubRegionIds = T.RT_5,
+    TalkTriggerId = 1001,
+    UniversalConfigId = 12080104
+  },
+  [12080105] = {
+    BuffId = T.RT_1,
+    FailCustomEvent = "Fail",
+    QuestChainId = 120801,
+    QuestFailTalkTriggerId = 1002,
+    SpecialConfigId = 12080105,
+    StoryPath = "SpecialQuest\\ActiveKajia\\Kajia_savekanuo02.story",
+    SubRegionIds = T.RT_6,
+    TalkTriggerId = 1001,
+    UniversalConfigId = 12080105
+  },
+  [12080106] = {
+    BuffId = T.RT_1,
+    FailCustomEvent = "Fail",
+    QuestChainId = 120801,
+    QuestFailTalkTriggerId = 1002,
+    SpecialConfigId = 12080106,
+    StoryPath = "SpecialQuest\\ActiveKajia\\Kajia_haluojiboss.story",
+    SubRegionIds = T.RT_6,
+    TalkTriggerId = 1001,
+    UniversalConfigId = 12080106
+  },
+  [12080107] = {
+    BuffId = T.RT_1,
+    FailCustomEvent = "Fail",
+    QuestChainId = 120801,
+    QuestFailTalkTriggerId = 1002,
+    SpecialConfigId = 12080107,
+    StoryPath = "SpecialQuest\\ActiveKajia\\Kajia_train.story",
+    SubRegionIds = T.RT_7,
+    TalkTriggerId = 1001,
+    UniversalConfigId = 12080107
+  },
   [20020901] = {
     FailCustomEvent = "Fail",
     QuestChainId = 200209,

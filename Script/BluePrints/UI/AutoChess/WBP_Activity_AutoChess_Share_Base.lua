@@ -158,10 +158,10 @@ function M:ImportByShareCode(ShareCode)
       return
     end
     local TargetIdx = self.SelectedSquadIdx
-    if Avatar.AutoChess and Avatar.AutoChess.SharedSquads then
-      Avatar.AutoChess.SharedSquads[TargetIdx] = Squad
-    end
     Avatar:AutoChessSetSharedSquad(function()
+      if Avatar.AutoChess and Avatar.AutoChess.SharedSquads then
+        Avatar.AutoChess.SharedSquads[TargetIdx] = Squad
+      end
       self:RefreshAll()
       UIManager(self):ShowUITip(UIConst.Tip_CommonToast, GText("UI_AutoChess_ImportSuccess"))
     end, TargetIdx, Squad.Squad, Squad.Buffs, Squad.Equips)

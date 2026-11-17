@@ -5,7 +5,10 @@ T.RT_3 = {150}
 T.RT_4 = {160}
 T.RT_5 = {160, 170}
 T.RT_6 = {170}
-T.RT_7 = {130}
+T.RT_7 = {170, 180}
+T.RT_8 = {180}
+T.RT_9 = {180, 200}
+T.RT_10 = {130}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -56,7 +59,17 @@ return ReadOnly("LimitEventRewardCollection", {
   [101021] = {
     EventId = 101021,
     RewardId = 101015,
-    ShowVersion = {170, 180}
+    ShowVersion = T.RT_7
+  },
+  [101022] = {
+    EventId = 101022,
+    RewardId = 101012,
+    ShowVersion = T.RT_8
+  },
+  [101023] = {
+    EventId = 101023,
+    RewardId = 101015,
+    ShowVersion = T.RT_9
   },
   [102002] = {
     EventId = 102002,
@@ -78,25 +91,35 @@ return ReadOnly("LimitEventRewardCollection", {
     RewardId = 102005,
     ShowVersion = T.RT_6
   },
+  [102006] = {
+    EventId = 102006,
+    RewardId = 102006,
+    ShowVersion = T.RT_8
+  },
+  [102007] = {
+    EventId = 102007,
+    RewardId = 102007,
+    ShowVersion = T.RT_8
+  },
   [103014] = {
     EventId = 103014,
     RewardId = 10301401,
-    ShowVersion = T.RT_7
+    ShowVersion = T.RT_10
   },
   [103018] = {
     EventId = 103018,
     RewardId = 1030106,
-    ShowVersion = T.RT_7
+    ShowVersion = T.RT_10
   },
   [103019] = {
     EventId = 103019,
     RewardId = 1030112,
-    ShowVersion = T.RT_7
+    ShowVersion = T.RT_10
   },
   [103020] = {
     EventId = 103020,
     RewardId = 10302001,
-    ShowVersion = T.RT_7
+    ShowVersion = T.RT_10
   },
   [103021] = {
     EventId = 103021,
@@ -163,10 +186,20 @@ return ReadOnly("LimitEventRewardCollection", {
     RewardId = 103038,
     ShowVersion = T.RT_6
   },
+  [103039] = {
+    EventId = 103039,
+    RewardId = 103039,
+    ShowVersion = T.RT_8
+  },
   [107004] = {
     EventId = 107004,
     RewardId = 107004,
     ShowVersion = T.RT_6
+  },
+  [108002] = {
+    EventId = 108002,
+    RewardId = 108002,
+    ShowVersion = T.RT_8
   },
   [109003] = {
     EventId = 109003,
@@ -198,6 +231,11 @@ return ReadOnly("LimitEventRewardCollection", {
     RewardId = 1030083,
     ShowVersion = T.RT_6
   },
+  [111008] = {
+    EventId = 111008,
+    RewardId = 1030083,
+    ShowVersion = T.RT_8
+  },
   [112003] = {
     EventId = 112003,
     RewardId = 112003,
@@ -217,6 +255,11 @@ return ReadOnly("LimitEventRewardCollection", {
     EventId = 112006,
     RewardId = 112005,
     ShowVersion = T.RT_6
+  },
+  [112007] = {
+    EventId = 112007,
+    RewardId = 112007,
+    ShowVersion = T.RT_8
   },
   [113001] = {
     EventId = 113001,
@@ -239,15 +282,19 @@ return ReadOnly("LimitEventRewardCollection", {
     EventId = 121004,
     ShowVersion = T.RT_6
   },
+  [121005] = {
+    EventId = 121005,
+    ShowVersion = T.RT_8
+  },
   [1030025] = {
     EventId = 1030025,
     RewardId = 1030025,
-    ShowVersion = T.RT_7
+    ShowVersion = T.RT_10
   },
   [1030026] = {
     EventId = 1030026,
     RewardId = 1030026,
-    ShowVersion = T.RT_7
+    ShowVersion = T.RT_10
   },
   [1030029] = {
     EventId = 1030029,
@@ -299,6 +346,11 @@ return ReadOnly("LimitEventRewardCollection", {
     RewardId = 1030071,
     ShowVersion = T.RT_6
   },
+  [10300604] = {
+    EventId = 10300604,
+    RewardId = 1030071,
+    ShowVersion = T.RT_8
+  },
   [10301101] = {
     EventId = 10301101,
     RewardId = 1030100,
@@ -329,10 +381,15 @@ return ReadOnly("LimitEventRewardCollection", {
     RewardId = 10302005,
     ShowVersion = T.RT_6
   },
+  [10302005] = {
+    EventId = 10302005,
+    RewardId = 10302006,
+    ShowVersion = T.RT_8
+  },
   [10302101] = {
     EventId = 10302101,
     RewardId = 10302101,
-    ShowVersion = T.RT_1
+    ShowVersion = {140, 180}
   },
   [10302102] = {
     EventId = 10302102,
@@ -347,7 +404,12 @@ return ReadOnly("LimitEventRewardCollection", {
   [10302104] = {
     EventId = 10302104,
     RewardId = 10302104,
-    ShowVersion = T.RT_6
+    ShowVersion = T.RT_7
+  },
+  [10302105] = {
+    EventId = 10302105,
+    RewardId = 10302105,
+    ShowVersion = T.RT_9
   },
   [10302402] = {
     EventId = 10302402,
@@ -359,9 +421,14 @@ return ReadOnly("LimitEventRewardCollection", {
     RewardId = 10302403,
     ShowVersion = T.RT_6
   },
+  [10302404] = {
+    EventId = 10302404,
+    RewardId = 10302404,
+    ShowVersion = T.RT_8
+  },
   [103009002] = {
     EventId = 103009002,
-    ShowVersion = T.RT_7
+    ShowVersion = T.RT_10
   },
   [103009006] = {
     EventId = 103009006,
@@ -394,6 +461,14 @@ return ReadOnly("LimitEventRewardCollection", {
   [103009013] = {
     EventId = 103009013,
     ShowVersion = T.RT_6
+  },
+  [103009014] = {
+    EventId = 103009014,
+    ShowVersion = T.RT_8
+  },
+  [103009015] = {
+    EventId = 103009015,
+    ShowVersion = T.RT_8
   },
   [105101020] = {
     EventId = 105101020,
@@ -444,5 +519,10 @@ return ReadOnly("LimitEventRewardCollection", {
     EventId = 105102026,
     RewardId = 20000,
     ShowVersion = T.RT_6
+  },
+  [105102027] = {
+    EventId = 105102027,
+    RewardId = 20002,
+    ShowVersion = T.RT_8
   }
 })

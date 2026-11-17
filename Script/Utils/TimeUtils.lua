@@ -312,7 +312,7 @@ function TimeUtils.GetDaySec(Day)
 end
 
 function TimeUtils.ExcelTimestampToLuaData(time)
-  local d = os.date("*t", (time - 25569) * 3600 * 24)
+  local d = os.date("!*t", (time - 25569) * 3600 * 24)
   return d.year, d.month, d.day, d.hour, d.min, d.sec
 end
 

@@ -8152,6 +8152,345 @@
     "text": "Il nous reste une chance. Recommençons."
   },
   {
+    "id": 11192,
+    "charId": 3203,
+    "name": "Apparence de personnage : Première rencontre",
+    "res": "char_Kajia01_vo_gain",
+    "text": "Mon trésor, tu as un si joli cou, si blanc et fascinant... Laisse-moi y goûter, juste une fois. On verra bien si tu es vraiment mon complice... ou ma proie."
+  },
+  {
+    "id": 11193,
+    "charId": 3203,
+    "name": "Apparence de personnage : Prêt à l’action",
+    "res": "char_Kajia01_vo_appear",
+    "text": "Ne t’enfuis pas, mon complice... La chasse ne fait que commencer~"
+  },
+  {
+    "id": 11194,
+    "charId": 3203,
+    "name": "Apparence de personnage : Début du combat",
+    "res": "char_Kajia01_vo_battlestart",
+    "text": "La nuit tombe... Que commence cette chasse pécheresse~"
+  },
+  {
+    "id": 11195,
+    "charId": 3203,
+    "name": "Apparence de personnage : Compétence ultimeI",
+    "res": "char_Kajia01_vo_skill02_r01",
+    "text": "Que commence ce festin sanglant— !"
+  },
+  {
+    "id": 11196,
+    "charId": 3203,
+    "name": "Apparence de personnage : Compétence ultimeII",
+    "res": "char_Kajia01_vo_skill02_r02",
+    "text": "Chut... La proie approche..."
+  },
+  {
+    "id": 11197,
+    "charId": 3203,
+    "name": "Apparence de personnage : Compétence ultimeIII",
+    "res": "char_Kajia01_vo_skill02_r03",
+    "text": "Sois sage... et offre-moi tout ce que tu es."
+  },
+  {
+    "id": 11198,
+    "charId": 3203,
+    "name": "Première rencontre I",
+    "res": "char_Kajia_vo_gain",
+    "text": "Oh, tu m’as démasquée ? Quel dommage... Je n’ai pas encore assez joué..."
+  },
+  {
+    "id": 11199,
+    "charId": 3203,
+    "name": "Salutation",
+    "res": "char_Kajia_vo_welcome",
+    "text": "Bienvenue à nouveau, mon cher complice ! Une si belle journée... Ça te dirait de créer un magnifique « feu d’artifice » avec moi pour l’égayer ?"
+  },
+  {
+    "id": 11200,
+    "charId": 3203,
+    "name": "Discussion : À propos de la mécaniqueI",
+    "res": "char_Kajia_vo_topic_01_1",
+    "text": "Quoi ? Tu serais {性别:jaloux|jalouse} ?"
+  },
+  {
+    "id": 11201,
+    "charId": 3203,
+    "name": "Discussion : À propos de la mécaniqueII",
+    "res": "char_Kajia_vo_topic_01_2",
+    "text": "Hé, ne pars pas ! Je m’ennuie, moi."
+  },
+  {
+    "id": 11202,
+    "charId": 3203,
+    "name": "Discussion : À propos de la mécaniqueIII",
+    "res": "char_Kajia_vo_topic_01_3",
+    "text": "Tu sais ? Les machines sont bien plus adorables que les humains. Les humains mentent, trahissent, vendent même leurs proches... mais pas les machines. Donne-lui simplement une vis, et son cœur mécanique tournera pour toi éternellement."
+  },
+  {
+    "id": 11203,
+    "charId": 3203,
+    "name": "Discussion : À propos de la mécaniqueIV",
+    "res": "char_Kajia_vo_topic_01_4",
+    "text": "Dommage que même les machines les plus adorables et inoffensives puissent être transformées par des gens comme vous en outils pour tuer."
+  },
+  {
+    "id": 11204,
+    "charId": 3203,
+    "name": "Discussion : À propos de la mécaniqueV",
+    "res": "char_Kajia_vo_topic_01_5",
+    "text": "Alors je dois m’en charger moi-même, pour leur rendre leur apparence « pure »... Par exemple, avec une belle explosion !"
+  },
+  {
+    "id": 11205,
+    "charId": 3203,
+    "name": "Discussion : À propos d’HyperboreaI",
+    "res": "char_Kajia_vo_topic_02_1",
+    "text": "Tu réduis un peu trop les choses, tu ne trouves pas~ ? Il faudrait plutôt parler d’amour et de haine entremêlés. Après tout, c’est ça qui rend les sentiments des adultes si compliqués !"
+  },
+  {
+    "id": 11206,
+    "charId": 3203,
+    "name": "Discussion : À propos d’HyperboreaII",
+    "res": "char_Kajia_vo_topic_02_2",
+    "text": "Bien sûr que oui... J’aime surtout le fait qu’il soit rempli de choses inattendues, au point de me faire découvrir tant de merveilles !"
+  },
+  {
+    "id": 11207,
+    "charId": 3203,
+    "name": "Discussion : À propos d’HyperboreaIII",
+    "res": "char_Kajia_vo_topic_02_3",
+    "text": "Tu sais ce que font ces adultes lorsqu’ils voient un enfant Charon mendier dans la rue ? Ils le forcent à se prosterner encore et encore, jusqu’à ce que leurs rires retentissent... et seulement alors ils acceptent de lui jeter une pièce de cuivre."
+  },
+  {
+    "id": 11208,
+    "charId": 3203,
+    "name": "Discussion : À propos d’HyperboreaIV",
+    "res": "char_Kajia_vo_topic_02_4",
+    "text": "Avec une simple pièce de cuivre de plus dans leur main, ces adultes pensent avoir acquis un pouvoir immense et se permettent d’écraser la dignité des autres... Voilà ce qu’est l’Empire Hyperboréen. Fascinant, non ?"
+  },
+  {
+    "id": 11209,
+    "charId": 3203,
+    "name": "Discussion : À propos d’HyperboreaV",
+    "res": "char_Kajia_vo_topic_02_5",
+    "text": "Quant à la haine... Bien sûr que je hais le fait qu’un endroit pareil existe encore, sans que je l’aie réduit en cendres ! Le jour où les flammes consumeront tout l’Empire, tu admireras sûrement le spectacle magnifique que j’aurai créé, n’est-ce pas ?"
+  },
+  {
+    "id": 11210,
+    "charId": 3203,
+    "name": "Discussion : À propos du passéI",
+    "res": "char_Kajia_vo_topic_03_1",
+    "text": "Oh là là... Demander à une dame de parler de son passé, c’est très impoli."
+  },
+  {
+    "id": 11211,
+    "charId": 3203,
+    "name": "Discussion : À propos du passéII",
+    "res": "char_Kajia_vo_topic_03_2",
+    "text": "Mais... si tu veux vraiment savoir, je peux toujours t’inventer une histoire triste et émouvante. Je te garantis que tu en pleureras !"
+  },
+  {
+    "id": 11212,
+    "charId": 3203,
+    "name": "Discussion : À propos du passéIII",
+    "res": "char_Kajia_vo_topic_03_3",
+    "text": "Par exemple... Il était une fois une petite fille pauvre, vêtue de haillons, qui errait chaque jour dans les bas-fonds avec les pieds presque gelés... Elle ne pouvait survivre qu’en vendant des allumettes pour gagner quelques maigres pièces de pain..."
+  },
+  {
+    "id": 11213,
+    "charId": 3203,
+    "name": "Discussion : À propos du passéIV",
+    "res": "char_Kajia_vo_topic_03_4",
+    "text": "Bouhou... Avec si peu de patience, tu n’arriveras jamais à gagner le cœur d’une fille !"
+  },
+  {
+    "id": 11214,
+    "charId": 3203,
+    "name": "Discussion : À propos du professeurI",
+    "res": "char_Kajia_vo_topic_04_1",
+    "text": "Hm ? Tu veux parler de... la vieille dame ? On peut dire ça. Elle était insupportable, toujours à me faire la morale... mais bon, elle n’était pas si mauvaise."
+  },
+  {
+    "id": 11215,
+    "charId": 3203,
+    "name": "Discussion : À propos du professeurII",
+    "res": "char_Kajia_vo_topic_04_2",
+    "text": "Elle m’a appris beaucoup de choses : comment dessiner des plans mécaniques, comment démonter la structure interne d’un dispositif en Phoxichor... Pourquoi cette question soudaine ?"
+  },
+  {
+    "id": 11216,
+    "charId": 3203,
+    "name": "Discussion : À propos du professeurIII",
+    "res": "char_Kajia_vo_topic_04_3",
+    "text": "... Morte. Elle est partie après avoir trop pris de médicaments. Ses lèvres étaient violettes, et elle avait de la bave partout sur le visage... Une fin vraiment peu élégante."
+  },
+  {
+    "id": 11217,
+    "charId": 3203,
+    "name": "Discussion : À propos du professeurIV",
+    "res": "char_Kajia_vo_topic_04_4",
+    "text": "Ce n’est rien. Pourquoi tu t’excuses ? Ce n’est pas toi qui l’as tuée. Cette vieille dame a été détruite par ce en quoi elle croyait. Elle pensait que la technologie pouvait changer le monde. Elle pensait que la bonté humaine pouvait vaincre la malveillance. Tu ne trouves pas ça naïf ?"
+  },
+  {
+    "id": 11218,
+    "charId": 3203,
+    "name": "Discussion : À propos du professeurV",
+    "res": "char_Kajia_vo_topic_04_5",
+    "text": "Moi ? Je crois que... après une explosion éclatante, ce monde pourrait devenir beaucoup plus simple."
+  },
+  {
+    "id": 11219,
+    "charId": 3203,
+    "name": "Monologue",
+    "res": "char_Kajia_vo_idle",
+    "text": "Hm... J’ai l’impression qu’il manque quelque chose aujourd’hui. Ah, oui ! C’est l’odeur merveilleuse de la poudre et de la fumée ! Une journée sans explosion n’est pas une vraie journée !"
+  },
+  {
+    "id": 11220,
+    "charId": 3203,
+    "name": "Discussion : Rencontre aléatoire : I",
+    "res": "char_Kajia_vo_companio_01",
+    "text": "Oh, regardez-moi ça... Une experte en explosions, le fidèle chien de chasse de l’Empire ! Si le moment était mieux choisi, je te proposerais bien un pari pour voir lequel de nous deux maîtrise le mieux l’art des explosions... Avec la vie de ta chère maîtresse comme enjeu. Qu’en dis-tu ?",
+    "companioCharId": 3102
+  },
+  {
+    "id": 11221,
+    "charId": 3203,
+    "name": "Discussion : Rencontre aléatoire : II",
+    "res": "char_Kajia_vo_companio_02_1",
+    "text": "La perle de l’Empire, la noble princesse Flodia... Tu acceptes vraiment de rester enfermée par ton oncle, à vivre éternellement comme un oiseau doré dans une cage ?",
+    "companioCharId": 1102
+  },
+  {
+    "id": 11222,
+    "charId": 3203,
+    "name": "Discussion : Rencontre aléatoire : II",
+    "res": "char_Kajia_vo_companio_02_2",
+    "text": "Pourquoi ne pas rejoindre les Déchus ? Nous réduirons nous-mêmes en poussière la carcasse pourrie et rongée de l’Empire Hyperboréen... puis nous te placerons sur le trône. Cette proposition ne te tente pas ?"
+  },
+  {
+    "id": 11223,
+    "charId": 3203,
+    "name": "Discussion : Rencontre aléatoire : III",
+    "res": "char_Kajia_vo_companio_03",
+    "text": "Tu pourrais me préparer un verre... ? Hé, ne me regarde pas comme ça ! Puisque j’ai été invitée ici, je ne vais rien détruire. Je connais quand même les bonnes manières lorsqu’on est reçue chez quelqu’un !",
+    "companioCharId": 3202
+  },
+  {
+    "id": 11224,
+    "charId": 3203,
+    "name": "Prêt à l’action",
+    "res": "char_Kajia_vo_appear",
+    "text": "Tu pensais encore à moi ? Je suis tellement touchée !"
+  },
+  {
+    "id": 11225,
+    "charId": 3203,
+    "name": "Ascension",
+    "res": "char_Kajia_vo_lvup",
+    "text": "Merci pour le financement ! Mes petits jouets vont encore pouvoir être améliorés~"
+  },
+  {
+    "id": 11226,
+    "charId": 3203,
+    "name": "Début du combat",
+    "res": "char_Kajia_vo_battlestart",
+    "text": "Oui oui, je suis~ prête~☆"
+  },
+  {
+    "id": 11227,
+    "charId": 3203,
+    "name": "Repos",
+    "res": "char_Kajia_vo_battleidle",
+    "text": "Hé, hé ! Ne reste pas à rêvasser ! Le temps est fait pour semer le chaos !"
+  },
+  {
+    "id": 11228,
+    "charId": 3203,
+    "name": "Blessé : I",
+    "res": "char_Kajia_vo_be_hit_heavy_r01",
+    "text": "Tu m’as fait mal, là !"
+  },
+  {
+    "id": 11229,
+    "charId": 3203,
+    "name": "Blessé : II",
+    "res": "char_Kajia_vo_be_hit_heavy_r02",
+    "text": "Tu es sérieux ?"
+  },
+  {
+    "id": 11230,
+    "charId": 3203,
+    "name": "Compétence de combat : I",
+    "res": "char_Kajia_vo_skill01_r01",
+    "text": "Ça te plaît ?"
+  },
+  {
+    "id": 11231,
+    "charId": 3203,
+    "name": "Compétence de combat : II",
+    "res": "char_Kajia_vo_skill01_r02",
+    "text": "Goûte donc ça !"
+  },
+  {
+    "id": 11232,
+    "charId": 3203,
+    "name": "Compétence ultime : I",
+    "res": "char_Kajia_vo_skill02_r01",
+    "text": "Faisons un feu d’artifice encore plus grandiose !"
+  },
+  {
+    "id": 11233,
+    "charId": 3203,
+    "name": "Compétence ultime : II",
+    "res": "char_Kajia_vo_skill02_r02",
+    "text": "Un feu d’artifice pour ce magnifique spectacle !"
+  },
+  {
+    "id": 11234,
+    "charId": 3203,
+    "name": "Compétence ultime : III",
+    "res": "char_Kajia_vo_skill02_r03",
+    "text": "Tu aimes mon cadeau ?"
+  },
+  {
+    "id": 11235,
+    "charId": 3203,
+    "name": "Vaincu : I",
+    "res": "char_Kajia_vo_die_r01",
+    "text": "Oups... J’ai un peu trop joué..."
+  },
+  {
+    "id": 11236,
+    "charId": 3203,
+    "name": "Vaincu : II",
+    "res": "char_Kajia_vo_die_r02",
+    "text": "Je n’aurais jamais cru... tomber dans un piège pareil..."
+  },
+  {
+    "id": 11237,
+    "charId": 3203,
+    "name": "Ressuscité",
+    "res": "char_Kajia_vo_revive",
+    "text": "Me revoilà ! Surprise, hein ?"
+  },
+  {
+    "id": 11238,
+    "charId": 3203,
+    "name": "Victoire",
+    "res": "char_Kajia_vo_victory",
+    "text": "C’est déjà fini ? Je venais à peine de m’échauffer."
+  },
+  {
+    "id": 11239,
+    "charId": 3203,
+    "name": "Retraite",
+    "res": "char_Kajia_vo_fail",
+    "text": "D’accord, d’accord, c’est ma faute~ Je me rends, je me rends... Je plaisante !"
+  },
+  {
     "id": 16010001,
     "charId": 1601,
     "name": "Prêt à l’action",

@@ -3195,7 +3195,7 @@
             "id": 10299003,
             "名称": "Perpétuel – Déroute",
             "icon": "T_Rouge_Talent_Machinegun_Zaie",
-            "描述": "Lorsque les familiers infligent des dégâts, confère 1.0 points de calamité.",
+            "描述": "Lorsque les familiers infligent des dégâts, vous obtenez 1.0 points de calamité.",
             "解锁": {
               "Prototype : Conflit perpétuel": 30,
               "Cristal Hydro": 90,
@@ -7813,6 +7813,412 @@
     ]
   },
   {
+    "id": 10699,
+    "icon": "Katana_Yemei",
+    "名称": "Ignorance des limites",
+    "版本": "1.8",
+    "描述": "L’un des porteurs de cette arme était un homme aveugle. Père Ask récompensa son obsession. Il se consacrait corps et âme à la quête des limites de la puissance. Entraînement, combats à mort, méditation : il usa de tous les moyens imaginables pour dépasser ses propres limites, affûtant son corps et sa lame jusqu’à la perfection.\nMais une lame trop affûtée est aussi une lame trop fragile. Face à la guerre, il comprit les limites de la puissance individuelle. Seul, il se jeta sur un champ de bataille où tonnaient fusils et canons. Lorsque la fumée se dissipa, nul ne retrouva sa trace ; seule demeurait une lame brisée en deux.",
+    "类型": [
+      "近战",
+      "太刀"
+    ],
+    "伤害类型": "灾厄",
+    "攻击": 20,
+    "暴击": 0.22,
+    "暴伤": 2.2,
+    "触发": 0.25,
+    "加成": {
+      "充盈威力": 1.8,
+      "攻击": 0.9,
+      "昂扬": 0.6
+    },
+    "突破": [
+      {
+        "Pièce": 2800,
+        "Larme vermillon": 6,
+        "Composant d’arme basique : Poignée": 2
+      },
+      {
+        "Pièce": 6100,
+        "Chaîne": 3,
+        "Composant d’arme basique : Poignée": 4,
+        "Composant d’arme basique : Ornement": 2
+      },
+      {
+        "Pièce": 6900,
+        "Chaîne": 6,
+        "Composant d’arme intermédiaire : Poignée": 3,
+        "Composant d’arme intermédiaire : Ornement": 1
+      },
+      {
+        "Pièce": 17000,
+        "Chaîne": 12,
+        "Composant d’arme avancé : Poignée": 6,
+        "Composant d’arme avancé : Ornement": 2
+      },
+      {
+        "Pièce": 49000,
+        "Chaîne": 24,
+        "Composant d’arme avancé : Poignée": 10,
+        "Composant d’arme avancé : Ornement": 4
+      },
+      {
+        "Pièce": 180000,
+        "Chaîne": 48,
+        "Composant d’arme avancé : Poignée": 20,
+        "Composant d’arme avancé : Ornement": 8
+      }
+    ],
+    "熔炼": [
+      "Les Potentiels d’arme peuvent être débloqués grâce à la Fusion de calamité. Un Potentiel ne prend effet que si le type d’arme correspond à l’arme de prédilection du personnage."
+    ],
+    "熔炉": [
+      {
+        "lv": 0,
+        "技能": [
+          {
+            "id": 10699001,
+            "名称": "Limite – Aveuglement",
+            "icon": "T_Rouge_Talent_Katana_Zaie",
+            "描述": "Lorsque cette arme inflige des dégâts, vous obtenez 1.0 points de calamité. Le maximum de calamité est de 100 points.\nLorsque vous atteignez 100 points de calamité, 100 points sont consommés et vous obtenez 1.0 cumuls d’[Affûtage]. [Affûtage] est cumulable jusqu’à 5 fois et augmente les DGT d’arme à distance de 10.0% pendant 10 s. Obtenir de nouveaux cumuls réinitialise la durée."
+          }
+        ]
+      },
+      {
+        "lv": 1,
+        "解锁": {
+          "Prototype : Ignorance des limites": 36,
+          "Module de transfert d’affinité d’arme": 5,
+          "Insigne de force": 30,
+          "Insigne de foi": 30
+        },
+        "技能": [
+          {
+            "id": 10699002,
+            "名称": "Limite – Vibration",
+            "icon": "T_Rouge_Talent_Katana_Zaie",
+            "描述": "Lorsqu’une arme à distance inflige un coup critique, vous obtenez 1.0 points de calamité.",
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Module de transfert d’affinité d’arme": 2,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          },
+          {
+            "id": 10699003,
+            "名称": "Limite – Méditation",
+            "icon": "T_Rouge_Talent_Katana_Zaie",
+            "描述": "Lorsqu’un effet est déclenché par les dégâts d’une arme à distance, vous obtenez 1.0 points de calamité.",
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Module de transfert d’affinité d’arme": 2,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          }
+        ]
+      },
+      {
+        "lv": 2,
+        "解锁": {
+          "Prototype : Ignorance des limites": 42,
+          "Cristal Pyro": 20,
+          "Élixir d’aiguisage": 6,
+          "Insigne de force": 40,
+          "Insigne de foi": 40
+        },
+        "技能": [
+          {
+            "id": 10699004,
+            "名称": "Limite – Perception",
+            "icon": "T_Rouge_Talent_Chongying",
+            "加成": {
+              "Puissance de Surabondance": 1.8
+            },
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Élixir d’aiguisage": 4,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          },
+          {
+            "id": 10699005,
+            "名称": "Ignorance – Combat",
+            "icon": "T_Rouge_Talent_ATK",
+            "描述": "ATQ du personnage +90.0%",
+            "加成": {
+              "ATQ": 0.9
+            },
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Élixir d’aiguisage": 4,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          }
+        ]
+      },
+      {
+        "lv": 3,
+        "解锁": {
+          "Prototype : Ignorance des limites": 48,
+          "Cristal Pyro": 30,
+          "Cristal radieux": 5,
+          "Module de transfert d’affinité d’arme": 6,
+          "Insigne de force": 50,
+          "Insigne de foi": 50
+        },
+        "技能": [
+          {
+            "id": 10699006,
+            "名称": "Limite – Seuil",
+            "icon": "T_Rouge_Talent_Katana_Zaie",
+            "描述": "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Portée d’explosion des armes à distance +2.25.",
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Module de transfert d’affinité d’arme": 2,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          },
+          {
+            "id": 10699007,
+            "名称": "Ignorance – Dépassement",
+            "icon": "T_Rouge_Talent_Katana_Zaie",
+            "描述": "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Longueur du rayon des armes à distance +90.0%.",
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Module de transfert d’affinité d’arme": 2,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          }
+        ]
+      },
+      {
+        "lv": 4,
+        "解锁": {
+          "Prototype : Ignorance des limites": 54,
+          "Cristal Pyro": 50,
+          "Cristal radieux": 15,
+          "Élixir d’aiguisage": 6,
+          "Insigne de force": 60,
+          "Insigne de foi": 60
+        },
+        "技能": [
+          {
+            "id": 10699008,
+            "名称": "Limite – Traque",
+            "icon": "T_Rouge_Talent_BonusDamage",
+            "描述": "Dégâts supplémentaires de l’attribut +35.0%.",
+            "加成": {
+              "追加伤害": 0.35
+            },
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Élixir d’aiguisage": 4,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          },
+          {
+            "id": 10699009,
+            "名称": "Ignorance – Vaillance",
+            "icon": "T_Rouge_Talent_Morale",
+            "加成": {
+              "Vigueur": 0.6
+            },
+            "解锁": {
+              "Prototype : Ignorance des limites": 30,
+              "Cristal Pyro": 90,
+              "Cristal radieux": 15,
+              "Élixir d’aiguisage": 4,
+              "Insigne de force": 50,
+              "Insigne de foi": 50
+            }
+          }
+        ]
+      },
+      {
+        "lv": 5,
+        "解锁": {
+          "Prototype : Ignorance des limites": 100,
+          "Cristal Pyro": 90,
+          "Cristal radieux": 20,
+          "Moule de fusion": 1,
+          "Insigne de force": 100,
+          "Insigne de foi": 100
+        },
+        "技能": [
+          {
+            "id": 10699010,
+            "名称": "Limite – Œil intérieur",
+            "icon": "T_Rouge_Talent_Katana_Zaie",
+            "描述": "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance augmente (hors Arme de Consonance), d’une valeur correspondant à 50.0% de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les Dégâts CRIT des armes à distance augmentent d’une valeur correspondant à 25.0% de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance augmente d’une valeur correspondant à 25.0% de la stat correspondante d’Ignorance des limites."
+          }
+        ]
+      }
+    ],
+    "技能": [
+      {
+        "id": 1060101,
+        "名称": "Attaque normale",
+        "类型": "武器伤害",
+        "字段": [
+          {
+            "名称": "Dégâts du 1ᵉʳ coup",
+            "值": 0.6,
+            "格式": "{%}×3",
+            "削韧": 15,
+            "tag": [
+              "近战",
+              "武器",
+              "普攻"
+            ],
+            "取消": 0.4333,
+            "连段": 0.6333
+          },
+          {
+            "名称": "Dégâts du 2ᵉ coup",
+            "值": 0.9,
+            "格式": "{%}×4",
+            "削韧": 20,
+            "tag": [
+              "近战",
+              "武器",
+              "普攻"
+            ],
+            "取消": 0.4667,
+            "连段": 0.7667
+          },
+          {
+            "名称": "Dégâts du 3ᵉ coup",
+            "值": 1.2,
+            "值2": 1.35,
+            "格式": "{%}×2+{%}",
+            "削韧": 25,
+            "卡肉": 0.03,
+            "tag": [
+              "近战",
+              "武器",
+              "普攻"
+            ],
+            "取消": 0.3667,
+            "连段": 1.0667
+          },
+          {
+            "名称": "Dégâts du 4ᵉ coup",
+            "值": 2.55,
+            "削韧": 50,
+            "卡肉": 0.03,
+            "tag": [
+              "近战",
+              "武器",
+              "普攻"
+            ],
+            "取消": 0.4333,
+            "连段": 0.8
+          }
+        ]
+      },
+      {
+        "id": 1060102,
+        "名称": "Attaque chargée",
+        "类型": "武器伤害",
+        "字段": [
+          {
+            "名称": "Dégâts d’attaque chargée",
+            "值": 0.18,
+            "格式": "{%}×8",
+            "削韧": 8,
+            "卡肉": 0.03,
+            "tag": [
+              "近战",
+              "武器",
+              "蓄力攻击"
+            ],
+            "取消": 1.9
+          },
+          {
+            "名称": "Dégâts finaux d’attaque chargée",
+            "值": 0.7,
+            "削韧": 12,
+            "延迟": 0.441,
+            "卡肉": 0.03,
+            "tag": [
+              "近战",
+              "武器",
+              "蓄力攻击"
+            ],
+            "取消": 1.9
+          }
+        ],
+        "实体": [
+          {
+            "id": 1060121,
+            "时长": 0.9,
+            "Vars": {
+              "IsHeavyAttack": true
+            }
+          }
+        ]
+      },
+      {
+        "id": 1060103,
+        "名称": "Attaque plongeante",
+        "类型": "武器伤害",
+        "字段": [
+          {
+            "名称": "Dégâts d’attaque plongeante",
+            "值": 1.55,
+            "削韧": 33,
+            "tag": [
+              "近战",
+              "武器",
+              "下落攻击"
+            ],
+            "取消": 1.6667
+          }
+        ]
+      },
+      {
+        "id": 1060104,
+        "名称": "Attaque en glissade",
+        "类型": "武器伤害",
+        "字段": [
+          {
+            "名称": "Dégâts d’attaque en glissade",
+            "值": 1.55,
+            "削韧": 33,
+            "卡肉": 0.1,
+            "tag": [
+              "近战",
+              "武器",
+              "滑行攻击"
+            ],
+            "取消": 0.4535
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": 20101,
     "icon": "Pistol_Wuxu",
     "名称": "Singularité entropique",
@@ -8293,6 +8699,136 @@
     ],
     "装填": 0.5997,
     "射击间隔": 0.3744
+  },
+  {
+    "id": 20105,
+    "icon": "Pistol_Tiancai",
+    "名称": "Rhapsodie d’un génie",
+    "版本": "1.8",
+    "描述": "Les avancées qui changent le monde naissent parfois d’un éclair de génie, parfois des idées extravagantes d’un fou.",
+    "类型": [
+      "远程",
+      "手枪"
+    ],
+    "伤害类型": "切割",
+    "攻击": 21,
+    "暴击": 0.22,
+    "暴伤": 2.3,
+    "触发": 0.33,
+    "弹匣": 20,
+    "最大弹药": 150,
+    "弹药转化率": 0.4,
+    "最大射程": 2800,
+    "加成": {
+      "多重": 0.375
+    },
+    "突破": [
+      {
+        "Pièce": 2800,
+        "Larme vermillon": 6,
+        "Composant d’arme basique : Canon": 2
+      },
+      {
+        "Pièce": 6100,
+        "Chaîne": 3,
+        "Composant d’arme basique : Canon": 4,
+        "Composant d’arme basique : Armature": 2
+      },
+      {
+        "Pièce": 6900,
+        "Chaîne": 6,
+        "Composant d’arme intermédiaire : Canon": 3,
+        "Composant d’arme intermédiaire : Armature": 1
+      },
+      {
+        "Pièce": 17000,
+        "Chaîne": 12,
+        "Composant d’arme avancé : Canon": 6,
+        "Composant d’arme avancé : Armature": 2
+      },
+      {
+        "Pièce": 49000,
+        "Chaîne": 24,
+        "Composant d’arme avancé : Canon": 10,
+        "Composant d’arme avancé : Armature": 4
+      },
+      {
+        "Pièce": 180000,
+        "Chaîne": 48,
+        "Composant d’arme avancé : Canon": 20,
+        "Composant d’arme avancé : Armature": 8
+      }
+    ],
+    "熔炼": [
+      "Tir multiple +#1. Lorsqu’un personnage Pyro tire avec cette arme, chaque tir a une probabilité (selon sa Chance de déclenchement) de tirer un projectile supplémentaire sans consommer de munitions, infligeant à l’impact des Dégâts de zone équivalents à #2 de l’ATQ de cette arme. Lorsque cet effet se déclenche, vous et vos alliés gagnez 1 cumul conférant +#3 Tir multiple pendant 10.0 s, jusqu’à 10.0 cumuls.",
+      [
+        "37.5%",
+        "45.0%",
+        "52.5%",
+        "60.0%",
+        "67.5%",
+        "75.0%"
+      ],
+      [
+        "35.0%",
+        "42.0%",
+        "49.0%",
+        "56.0%",
+        "63.0%",
+        "70.0%"
+      ],
+      [
+        "6.2%",
+        "7.5%",
+        "8.8%",
+        "10.0%",
+        "11.2%",
+        "12.5%"
+      ]
+    ],
+    "技能": [
+      {
+        "id": 2010501,
+        "名称": "Tirer",
+        "类型": "武器伤害",
+        "字段": [
+          {
+            "名称": "Dégâts du projectile",
+            "值": 0.71,
+            "削韧": 12,
+            "tag": [
+              "远程",
+              "武器"
+            ],
+            "取消": 0.3667,
+            "连段": 0.5667
+          },
+          {
+            "名称": "Rayon d’explosion",
+            "值": 3,
+            "格式": "{}m"
+          }
+        ],
+        "实体": [
+          {
+            "id": 2010511,
+            "形状": {
+              "类型": "Box",
+              "BoxHeight": 5,
+              "BoxLength": 10,
+              "BoxWidth": 5
+            },
+            "时长": 3,
+            "速度": 13500,
+            "标签": [
+              "Bullet"
+            ]
+          }
+        ]
+      }
+    ],
+    "装填": 0.5997,
+    "射击间隔": 0.6667
   },
   {
     "id": 20201,
@@ -9187,7 +9723,7 @@
       }
     ],
     "熔炼": [
-      "Rayon de l’explosion +#1. À l’explosion, le projectile se divise en 6 projectiles supplémentaires qui explosent à leur tour. Vaincre un ennemi avec cette arme octroie 1 cumul augmentant les DGT CRIT de #2 pendant 15.0 s, jusqu’à 10.0 cumuls. Changer d’arme retire cet effet.",
+      "Portée d’explosion +#1. À l’explosion, le projectile se divise en 6 projectiles supplémentaires qui explosent à leur tour. Vaincre un ennemi avec cette arme octroie 1 cumul augmentant les DGT CRIT de #2 pendant 15.0 s, jusqu’à 10.0 cumuls. Changer d’arme retire cet effet.",
       [
         "0.2",
         "0.3",
@@ -9988,6 +10524,189 @@
       }
     ],
     "装填": 0.3352,
+    "射击间隔": 0.8333
+  },
+  {
+    "id": 20307,
+    "icon": "Cannon_Ronghuo",
+    "名称": "Brasier d’acier",
+    "版本": "1.8",
+    "描述": "Le métal en fusion coule dans le canon, faisant retentir un chant de guerre embrasé.",
+    "类型": [
+      "远程",
+      "榴炮"
+    ],
+    "伤害类型": "切割",
+    "攻击": 15,
+    "暴击": 0.22,
+    "暴伤": 2,
+    "触发": 0.15,
+    "弹匣": 15,
+    "最大弹药": 90,
+    "弹药转化率": 1,
+    "最大射程": 2800,
+    "加成": {
+      "暴击": 0.5
+    },
+    "突破": [
+      {
+        "Pièce": 2800,
+        "Larme vermillon": 6,
+        "Composant d’arme basique : Armature": 2
+      },
+      {
+        "Pièce": 6100,
+        "Chaîne": 3,
+        "Composant d’arme basique : Armature": 4,
+        "Composant d’arme basique : Verrou": 2
+      },
+      {
+        "Pièce": 6900,
+        "Chaîne": 6,
+        "Composant d’arme intermédiaire : Armature": 3,
+        "Composant d’arme intermédiaire : Verrou": 1
+      },
+      {
+        "Pièce": 17000,
+        "Chaîne": 12,
+        "Composant d’arme avancé : Armature": 6,
+        "Composant d’arme avancé : Verrou": 2
+      },
+      {
+        "Pièce": 49000,
+        "Chaîne": 24,
+        "Composant d’arme avancé : Armature": 10,
+        "Composant d’arme avancé : Verrou": 4
+      },
+      {
+        "Pièce": 180000,
+        "Chaîne": 48,
+        "Composant d’arme avancé : Armature": 20,
+        "Composant d’arme avancé : Verrou": 8
+      }
+    ],
+    "熔炼": [
+      "Taux CRIT +#1. Lorsqu’un coup critique est infligé avec cette arme, vous avez 0.5 de chances d’obtenir 1 cumul conférant +#2 DGT d’arme à distance pendant 6.0 s, jusqu’à 5.0 cumuls. L’effet est annulé lors du changement d’arme.",
+      [
+        "50.0%",
+        "60.0%",
+        "70.0%",
+        "80.0%",
+        "90.0%",
+        "100.0%"
+      ],
+      [
+        "10.0%",
+        "12.0%",
+        "14.0%",
+        "16.0%",
+        "18.0%",
+        "20.0%"
+      ]
+    ],
+    "技能": [
+      {
+        "id": 2030701,
+        "名称": "Tirer",
+        "类型": "武器伤害",
+        "字段": [
+          {
+            "名称": "Dégâts d’explosion",
+            "值": 0.155,
+            "削韧": 10,
+            "tag": [
+              "远程",
+              "武器",
+              "爆炸"
+            ],
+            "取消": 0.7692,
+            "连段": 0.7622
+          },
+          {
+            "名称": "Dégâts d’explosion — Phase 2",
+            "值": 0.155,
+            "tag": [
+              "远程",
+              "武器",
+              "爆炸"
+            ],
+            "取消": 0.7692,
+            "连段": 0.7622
+          },
+          {
+            "名称": "Dégâts d’explosion — Phase 3",
+            "值": 0.155,
+            "tag": [
+              "远程",
+              "武器",
+              "爆炸"
+            ],
+            "取消": 0.7692,
+            "连段": 0.7622
+          },
+          {
+            "名称": "Rayon d’explosion",
+            "值": 3,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Rayon d’explosion — Phase 2",
+            "值": 3,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Rayon d’explosion — Phase 3",
+            "值": 3,
+            "格式": "{}m"
+          }
+        ],
+        "实体": [
+          {
+            "id": 2030711,
+            "形状": {
+              "类型": "Box",
+              "BoxHeight": 5,
+              "BoxLength": 10,
+              "BoxWidth": 5
+            },
+            "时长": 5,
+            "速度": 7000,
+            "标签": [
+              "ExplodeBullet"
+            ]
+          },
+          {
+            "id": 2030712,
+            "形状": {
+              "类型": "Box",
+              "BoxHeight": 5,
+              "BoxLength": 10,
+              "BoxWidth": 5
+            },
+            "时长": 5,
+            "速度": 7000,
+            "标签": [
+              "ExplodeBullet"
+            ]
+          },
+          {
+            "id": 2030713,
+            "形状": {
+              "类型": "Box",
+              "BoxHeight": 5,
+              "BoxLength": 10,
+              "BoxWidth": 5
+            },
+            "时长": 5,
+            "速度": 7000,
+            "标签": [
+              "ExplodeBullet"
+            ]
+          }
+        ]
+      }
+    ],
+    "装填": 1.4941,
     "射击间隔": 0.8333
   },
   {
@@ -10880,7 +11599,7 @@
               "远程",
               "武器"
             ],
-            "取消": 0.1,
+            "取消": 0.0854,
             "连段": 0.1346
           },
           {
@@ -10996,7 +11715,7 @@
         "类型": "武器伤害",
         "字段": [
           {
-            "名称": "Dégâts du rayon d’énergie",
+            "名称": "Dégâts du rayon",
             "值": 0.176,
             "削韧": 4,
             "tag": [
@@ -11117,7 +11836,7 @@
         "类型": "武器伤害",
         "字段": [
           {
-            "名称": "Dégâts du rayon d’énergie",
+            "名称": "Dégâts du rayon",
             "值": 0.2,
             "削韧": 4,
             "tag": [
@@ -11224,7 +11943,7 @@
         "类型": "武器伤害",
         "字段": [
           {
-            "名称": "Dégâts du rayon d’énergie",
+            "名称": "Dégâts du rayon",
             "值": 0.12,
             "削韧": 3,
             "tag": [
@@ -11236,7 +11955,7 @@
             "连段": 1.8118
           },
           {
-            "名称": "Dégâts du rayon d’énergie — Phase 2",
+            "名称": "Dégâts du rayon — Phase 2",
             "值": 0.2,
             "削韧": 4,
             "tag": [
@@ -11248,7 +11967,7 @@
             "连段": 1.8118
           },
           {
-            "名称": "Dégâts du rayon d’énergie — Phase 3",
+            "名称": "Dégâts du rayon — Phase 3",
             "值": 0.37,
             "削韧": 5,
             "tag": [
@@ -11381,7 +12100,7 @@
         "类型": "武器伤害",
         "字段": [
           {
-            "名称": "Dégâts du rayon d’énergie",
+            "名称": "Dégâts du rayon",
             "值": 0.05,
             "tag": [
               "远程",
@@ -11630,7 +12349,7 @@
               "远程",
               "武器"
             ],
-            "取消": 0.1,
+            "取消": 0.0854,
             "连段": 0.1346
           },
           {
@@ -11746,7 +12465,7 @@
         "类型": "武器伤害",
         "字段": [
           {
-            "名称": "Dégâts du rayon d’énergie",
+            "名称": "Dégâts du rayon",
             "值": 0.2,
             "削韧": 4,
             "tag": [
@@ -11860,7 +12579,7 @@
               "远程",
               "武器"
             ],
-            "取消": 0.1,
+            "取消": 0.0854,
             "连段": 0.1346
           },
           {
@@ -11984,7 +12703,7 @@
               "武器",
               "爆炸"
             ],
-            "取消": 0.1,
+            "取消": 0.0854,
             "连段": 0.1346
           },
           {
@@ -12406,7 +13125,7 @@
               "远程",
               "武器"
             ],
-            "取消": 0.1,
+            "取消": 0.0854,
             "连段": 0.1346
           },
           {
@@ -13112,7 +13831,7 @@
       }
     ],
     "熔炼": [
-      "Vitesse d’attaque +#1. Tirer une flèche pendant la 3e phase de charge augmente le Rayon de l’explosion de #2 pendant 5.0 s.",
+      "Vitesse d’attaque +#1. Tirer une flèche pendant la 3e phase de charge augmente la Portée d’explosion de #2 pendant 5.0 s.",
       [
         "25.0%",
         "30.0%",

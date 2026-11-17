@@ -360,6 +360,9 @@ function WBP_Common_Dialog_PC_C:UpdateView(PopupStyleID, Params, PopupData)
     local BGWidget = UIManager(self):_CreateWidgetNew(PopupStyle.ShowBG)
     if BGWidget then
       self.Pos_BGEffect:AddChild(BGWidget)
+      local OverlaySlot = UE4.UWidgetLayoutLibrary.SlotAsOverlaySlot(BGWidget)
+      OverlaySlot:SetVerticalAlignment(EVerticalAlignment.VAlign_Fill)
+      OverlaySlot:SetHorizontalAlignment(EHorizontalAlignment.HAlign_Fill)
     else
       DebugPrint(LogTag.Error, "Tianyi@ 创建BG控件失败", PopupStyle.ShowBG)
     end
@@ -436,7 +439,7 @@ function WBP_Common_Dialog_PC_C:UpdateView(PopupStyleID, Params, PopupData)
     self:BroadcastDialogEvent(DialogEvent.HideDialogItem, Params)
   end
   self.CloseMask.OnClicked:Clear()
-  if PopupData.ShowQuitTip then
+  if PopupData.ShowQuitTip and (not Params or not Params.DisableMaskClose) then
     if PopupData.ShowQuitTip > 1 then
       self.Text_Tips:SetText(string.format(GText("UI_AutoClose"), self.NeedAutoCloseTime or PopupData.ShowQuitTip))
       if not self:IsExistTimer("AutoCloseTimer") then
@@ -517,7 +520,9 @@ function WBP_Common_Dialog_PC_C:AutofitDialog()
     self.Switcher_Light:SetActiveWidgetIndex(0)
     self.Size_Bg:SetMinDesiredHeight(DialogMinHeightWithButton)
   end
-  if self.PopupStyle.BigSize then
+  if self.Params and type(self.Params.DialogMinWidth) == "number" and self.Params.DialogMinWidth > 0 then
+    self.Size_Bg:SetMinDesiredWidth(self.Params.DialogMinWidth)
+  elseif self.PopupStyle.BigSize then
     self.Size_Bg:SetMinDesiredWidth(DialogMinWidthBig)
   else
     self.Size_Bg:SetMinDesiredWidth(DialogMinWidthNormal)
@@ -761,7 +766,7 @@ function WBP_Common_Dialog_PC_C:OnRightBtnClicked()
 end
 
 function WBP_Common_Dialog_PC_C:OnCloseMaskClicked()
-  if not self.PopupData.ShowQuitTip or UIManager(self):IsHaveMenuAnchorOpen() then
+  if not ((not self.Params or not self.Params.DisableMaskClose) and self.PopupData.ShowQuitTip) or UIManager(self):IsHaveMenuAnchorOpen() then
     return
   end
   self:OnCloseBtnClicked()
@@ -1032,6 +1037,13 @@ function WBP_Common_Dialog_PC_C:OnClose()
     return
   end
   self.IsClosing = true
+  if self.Contents then
+    for _, Content in pairs(self.Contents) do
+      if IsValid(Content) and Content.StopPanelOpenSound then
+        Content:StopPanelOpenSound()
+      end
+    end
+  end
   AudioManager(self):SetEventSoundParam(self, "CommonDialogIn", {ToEnd = 1})
   if self.DontPlayOutAnimation then
     self:OnAnimationFinished(self.Out)
@@ -1065,7 +1077,7 @@ function WBP_Common_Dialog_PC_C:UpdateResourceInfos(DialogContent, Res)
       table.insert(DialogContent.Params.ItemList, {
         ItemId = ResourceId,
         ItemType = CommonConst.ItemType.Resource,
-        ItemNum = Avatar.Resources[ResourceId] and Avatar.Resources[ResourceId].Count or 0,
+        ItemNum = Avatar:GetResourceNum(ResourceId),
         ItemNeed = ResourceUse.Count
       })
     end

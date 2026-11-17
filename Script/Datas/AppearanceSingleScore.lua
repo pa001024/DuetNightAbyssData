@@ -1366,5 +1366,209 @@ return ReadOnly("AppearanceSingleScore", {
     Score = 1200,
     SingleScoreId = 5020009,
     Type = "Resource"
+  },
+  [5020010] = {
+    Id = 240102,
+    Score = 160,
+    SingleScoreId = 5020010,
+    Type = "Skin"
+  },
+  [5020011] = {
+    Id = 310202,
+    Score = 160,
+    SingleScoreId = 5020011,
+    Type = "Skin"
+  },
+  [5020012] = {
+    Id = 20117,
+    Score = 100,
+    SingleScoreId = 5020012,
+    Type = "CharAccessory"
+  },
+  [5020013] = {
+    Id = 20118,
+    Score = 100,
+    SingleScoreId = 5020013,
+    Type = "CharAccessory"
+  },
+  [5020014] = {
+    Id = 20119,
+    Score = 100,
+    SingleScoreId = 5020014,
+    Type = "CharAccessory"
+  },
+  [5020015] = {
+    Id = 13066,
+    Score = 100,
+    SingleScoreId = 5020015,
+    Type = "CharAccessory"
+  },
+  [5020016] = {
+    Id = 13065,
+    Score = 100,
+    SingleScoreId = 5020016,
+    Type = "CharAccessory"
+  },
+  [5020017] = {
+    Id = 13064,
+    Score = 100,
+    SingleScoreId = 5020017,
+    Type = "CharAccessory"
+  },
+  [5020018] = {
+    Id = 10170,
+    Score = 100,
+    SingleScoreId = 5020018,
+    Type = "CharAccessory"
+  },
+  [5020019] = {
+    Id = 10171,
+    Score = 100,
+    SingleScoreId = 5020019,
+    Type = "CharAccessory"
+  },
+  [5020020] = {
+    Id = 10172,
+    Score = 100,
+    SingleScoreId = 5020020,
+    Type = "CharAccessory"
+  },
+  [5020021] = {
+    Id = 320301,
+    Score = 600,
+    SingleScoreId = 5020021,
+    Type = "Skin"
+  },
+  [5020022] = {
+    Id = 3011104,
+    Score = 400,
+    SingleScoreId = 5020022,
+    Type = "WeaponSkin"
+  },
+  [5020023] = {
+    Id = 20113,
+    Score = 100,
+    SingleScoreId = 5020023,
+    Type = "CharAccessory"
+  },
+  [5020024] = {
+    Id = 20114,
+    Score = 100,
+    SingleScoreId = 5020024,
+    Type = "CharAccessory"
+  },
+  [5020025] = {
+    Id = 20115,
+    Score = 100,
+    SingleScoreId = 5020025,
+    Type = "CharAccessory"
+  },
+  [5020026] = {
+    Id = 20116,
+    Score = 100,
+    SingleScoreId = 5020026,
+    Type = "CharAccessory"
+  },
+  [5020027] = {
+    Id = 40101,
+    Score = 100,
+    SingleScoreId = 5020027,
+    Type = "CharAccessory"
+  },
+  [5020028] = {
+    Id = 40102,
+    Score = 100,
+    SingleScoreId = 5020028,
+    Type = "CharAccessory"
+  },
+  [5020029] = {
+    Id = 40103,
+    Score = 100,
+    SingleScoreId = 5020029,
+    Type = "CharAccessory"
+  },
+  [5020030] = {
+    Id = 40104,
+    Score = 100,
+    SingleScoreId = 5020030,
+    Type = "CharAccessory"
+  },
+  [5020031] = {
+    Id = 80074,
+    Score = 100,
+    SingleScoreId = 5020031,
+    Type = "CharAccessory"
+  },
+  [5020032] = {
+    Id = 80075,
+    Score = 100,
+    SingleScoreId = 5020032,
+    Type = "CharAccessory"
+  },
+  [5020033] = {
+    Id = 80076,
+    Score = 100,
+    SingleScoreId = 5020033,
+    Type = "CharAccessory"
+  },
+  [5020034] = {
+    Id = 80077,
+    Score = 100,
+    SingleScoreId = 5020034,
+    Type = "CharAccessory"
+  },
+  [5020035] = {
+    Id = 70088,
+    Score = 100,
+    SingleScoreId = 5020035,
+    Type = "CharAccessory"
+  },
+  [5020036] = {
+    Id = 70089,
+    Score = 100,
+    SingleScoreId = 5020036,
+    Type = "CharAccessory"
+  },
+  [5020037] = {
+    Id = 70090,
+    Score = 100,
+    SingleScoreId = 5020037,
+    Type = "CharAccessory"
+  },
+  [5020038] = {
+    Id = 70091,
+    Score = 100,
+    SingleScoreId = 5020038,
+    Type = "CharAccessory"
+  },
+  [5020039] = {
+    Id = 21021,
+    Score = 100,
+    SingleScoreId = 5020039,
+    Type = "CharAccessory"
+  },
+  [5020040] = {
+    Id = 11011,
+    Score = 100,
+    SingleScoreId = 5020040,
+    Type = "CharAccessory"
+  },
+  [5020041] = {
+    Id = 13038,
+    Score = 100,
+    SingleScoreId = 5020041,
+    Type = "CharAccessory"
+  },
+  [5020042] = {
+    Id = 20085,
+    Score = 100,
+    SingleScoreId = 5020042,
+    Type = "CharAccessory"
+  },
+  [5020043] = {
+    Id = 21022,
+    Score = 100,
+    SingleScoreId = 5020043,
+    Type = "CharAccessory"
   }
 })

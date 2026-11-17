@@ -55,8 +55,8 @@ function M:ShowBloodUI()
   end
 end
 
-function M:ReceiveEndPlay()
-  M.Super.ReceiveEndPlay()
+function M:ReceiveEndPlay(Reason)
+  M.Super.ReceiveEndPlay(self, Reason)
   self:DeactiveGuide(-1)
 end
 

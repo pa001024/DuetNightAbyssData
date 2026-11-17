@@ -7,6 +7,8 @@ local BP_UIState_C = Class({
 local NEW_BlockAllUIInput = true
 
 function BP_UIState_C:Initialize(Initializer)
+  rawset(self, "bUIOnLoadedComplete", false)
+  rawset(self, "bUIConfigComplete", false)
   rawset(self, "IsInit", false)
   rawset(self, "IsUIPopUp", nil)
   rawset(self, "HideTags", {})
@@ -55,6 +57,7 @@ function BP_UIState_C:UpdateArgs(Args)
 end
 
 function BP_UIState_C:InitUIInfo(Name, IsInUIMode, EventList, ...)
+  self:ResetSystemGuideReady()
   DebugPrint("Hy@ UIState型界面打开 InitUIInfo，名称：", self:GetUIConfigName())
   self:SetBaseName(Name)
   self:BindInOutAnimationWithConfigParam()
@@ -164,6 +167,28 @@ function BP_UIState_C:UIOnLoaded(...)
   self:OnLoaded(...)
   if self.GameInputModeSubsystem then
     self:OnUpdateUIStyleByInputTypeChange(self.GameInputModeSubsystem:GetCurrentInputType(), self.GameInputModeSubsystem:GetCurrentGamepadName())
+  end
+  self.bUIOnLoadedComplete = true
+  self:NotifySystemGuideReady()
+end
+
+function BP_UIState_C:ResetSystemGuideReady()
+  self.bUIOnLoadedComplete = false
+  self.bUIConfigComplete = false
+end
+
+function BP_UIState_C:OnUIConfigLoaded()
+  self.bUIConfigComplete = true
+  self:NotifySystemGuideReady()
+end
+
+function BP_UIState_C:IsReadyForSystemGuide()
+  return self.bUIOnLoadedComplete == true and true == self.bUIConfigComplete and self.IsInit and not self.IsBeginToClose and not self.IsMarkToRemove and not self.IsDestroied and self:IsHide() == false and self:IsVisible()
+end
+
+function BP_UIState_C:NotifySystemGuideReady()
+  if IsValid(self) and self:IsReadyForSystemGuide() and SystemGuideManager then
+    SystemGuideManager:ShowUIEvent(self:GetUIConfigName(), self)
   end
 end
 
@@ -829,6 +854,7 @@ end
 
 function BP_UIState_C:EMDestruct()
   rawset(self, "IsInit", false)
+  self:ResetSystemGuideReady()
   if type(self.EMDestruct_CPP) == "function" then
     self:EMDestruct_CPP()
   else

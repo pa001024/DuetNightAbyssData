@@ -372,11 +372,168 @@ function M:BtnQuickReplyOnReleased()
   end
 end
 
+function M:_IsChatSendContextCurrent(Context)
+  if self.IsBeginToClose or self.CurrChannel ~= Context.Channel then
+    return false
+  end
+  if Context.Channel == ChatCommon.ChannelDef.Friend then
+    return ChatModel:GetCurrentFriendUid() == Context.FriendUid and ChatModel:GetCurrentSubTab() == Context.SubTab
+  end
+  return true
+end
+
+function M:_IsChatInputContextDisplayed(Context)
+  if self._ChatInputNoSelection or self.CurrChannel ~= Context.Channel then
+    return false
+  end
+  local Selected = self.CurrSelectPlayer
+  if Context.Channel == ChatCommon.ChannelDef.Friend and Selected then
+    return Selected.Data ~= nil and Selected.Data.Uid == Context.FriendUid and Selected.IsGuild == true == (Context.SubTab == ChatCommon.SubTabType.Guild)
+  end
+  return self:_IsChatSendContextCurrent(Context)
+end
+
+function M:_IsChatValidationContextCurrent(Context)
+  local ChannelGeneration, PrivateGeneration = ChatModel:GetChatSessionGeneration()
+  return self:_IsChatSendContextCurrent(Context) and Context.ChannelGeneration == ChannelGeneration and (Context.Channel ~= ChatCommon.ChannelDef.Friend or Context.PrivateGeneration == PrivateGeneration)
+end
+
+function M:_IsChatValidationPending()
+  local Context = self._PendingChatValidation
+  if Context and not self:_IsChatValidationContextCurrent(Context) then
+    self._PendingChatValidation = nil
+    return false
+  end
+  return nil ~= Context
+end
+
+function M:_GetChatInputState(Context)
+  if not Context then
+    if self._ChatInputNoSelection then
+      return nil
+    end
+    local SubTab = ChatModel:GetCurrentSubTab()
+    local FriendUid = ChatModel:GetCurrentFriendUid()
+    local Selected = self.CurrSelectPlayer
+    if self.CurrChannel == ChatCommon.ChannelDef.Friend and Selected and Selected.Data and Selected.Data.Uid then
+      FriendUid = Selected.Data.Uid
+      SubTab = Selected.IsGuild and ChatCommon.SubTabType.Guild or ChatCommon.SubTabType.Friend
+    end
+    Context = {
+      Channel = self.CurrChannel,
+      SubTab = SubTab,
+      FriendUid = FriendUid
+    }
+  end
+  if not Context.Channel then
+    return nil
+  end
+  ChatModel._ChatInputStates = ChatModel._ChatInputStates or {}
+  local States = ChatModel._ChatInputStates
+  if Context.Channel == ChatCommon.ChannelDef.Friend then
+    if not Context.SubTab or not Context.FriendUid then
+      return nil
+    end
+    States[Context.Channel] = States[Context.Channel] or {}
+    States[Context.Channel][Context.SubTab] = States[Context.Channel][Context.SubTab] or {}
+    States = States[Context.Channel][Context.SubTab]
+    States[Context.FriendUid] = States[Context.FriendUid] or {Revision = 0}
+    return States[Context.FriendUid]
+  end
+  States[Context.Channel] = States[Context.Channel] or {Revision = 0}
+  return States[Context.Channel]
+end
+
+function M:_TrackChatInputText(Text, Context)
+  local State = self:_GetChatInputState(Context)
+  if State and State.Text ~= Text then
+    State.Text = Text
+    State.Revision = State.Revision + 1
+  end
+  return State
+end
+
+function M:_TrackChatInputComposition()
+  local State = self:_GetChatInputState()
+  if State then
+    State.Revision = State.Revision + 1
+  end
+end
+
+function M:_RememberChatSend(Context, bPreserveInput)
+  Context.PreserveInput = bPreserveInput
+  local State = Context.InputState
+  if State then
+    State.SendGeneration = (State.SendGeneration or 0) + 1
+    Context.SendGeneration = State.SendGeneration
+  end
+end
+
+local function ClearSentChatDraft(Context)
+  local State = Context.InputState
+  if not (not Context.PreserveInput and State) or M._GetChatInputState(nil, Context) ~= State or State.SendGeneration ~= Context.SendGeneration or State.Revision ~= Context.InputRevision or State.Text ~= Context.InputText then
+    return
+  end
+  local CachedText
+  if Context.Channel == ChatCommon.ChannelDef.Friend then
+    CachedText = ChatModel:GetPrivateChatMsgCache(Context.FriendUid, Context.SubTab)
+  else
+    CachedText = ChatModel:GetChannelMsgCache(Context.Channel)
+  end
+  if CachedText ~= Context.InputText then
+    return
+  end
+  if Context.Channel == ChatCommon.ChannelDef.Friend then
+    ChatModel:SetPrivateChatMsgCache("", Context.FriendUid, Context.SubTab)
+  else
+    ChatModel:SetChannelMsgCache("", Context.Channel)
+  end
+  State.Text = ""
+  State.Revision = State.Revision + 1
+end
+
+function M:_CompleteChatSend(Context, bSuccess)
+  if not Context or Context.Completed then
+    return
+  end
+  Context.Completed = true
+  if not bSuccess then
+    if self:_IsChatInputContextDisplayed(Context) then
+      self:_SetUpBtnSentState()
+    end
+    return
+  end
+  local State = Context.InputState
+  if not (not Context.PreserveInput and State) or self:_GetChatInputState(Context) ~= State or State.SendGeneration ~= Context.SendGeneration then
+    return
+  end
+  if self:_IsChatInputContextDisplayed(Context) then
+    local CurrentText = self.Com_Input:GetText()
+    local CurrentState = self:_TrackChatInputText(CurrentText, Context)
+    if CurrentState == State and State.Revision == Context.InputRevision and CurrentText == Context.InputText then
+      ClearSentChatDraft(Context)
+      self.Com_Input:SetText("")
+      self:_TrackChatInputText(self.Com_Input:GetText(), Context)
+    end
+    return
+  end
+  ClearSentChatDraft(Context)
+end
+
 function M:BtnSendOnClicked(bSkipCheck)
+  if self:_IsChatValidationPending() then
+    return
+  end
   self.Com_Input:FocusInputField()
   if self.CurrChannel == ChatCommon.ChannelDef.Friend and not ChatModel:GetCurrentFriendUid() then
     ChatController:ShowToast(GText("UI_Chat_SelectAFriend"))
     return
+  end
+  if self.CurrChannel == ChatCommon.ChannelDef.Friend then
+    local Selected = self.CurrSelectPlayer
+    if self._ChatInputNoSelection or Selected and ((Selected.Data and Selected.Data.Uid) ~= ChatModel:GetCurrentFriendUid() or Selected.IsGuild == true ~= (ChatModel:GetCurrentSubTab() == ChatCommon.SubTabType.Guild)) then
+      return
+    end
   end
   if ChatModel:IsForbidChat() then
     ChatController:OpenForbidChatDialog()
@@ -386,7 +543,8 @@ function M:BtnSendOnClicked(bSkipCheck)
     ChatController:ShowToast(GText("UI_Chat_SendTooFast"))
     return
   end
-  if self.Com_Input:GetText() == "" then
+  local InputText = self.Com_Input:GetText()
+  if "" == InputText then
     self.Com_Input:ShowTips(GText("UI_Chat_NotEmptyText"), 2)
     return
   end
@@ -396,18 +554,50 @@ function M:BtnSendOnClicked(bSkipCheck)
   else
     return
   end
+  local InputState = self:_TrackChatInputText(InputText)
+  local ChannelGeneration, PrivateGeneration = ChatModel:GetChatSessionGeneration()
+  local SendContext = {
+    Channel = self.CurrChannel,
+    SubTab = ChatModel:GetCurrentSubTab(),
+    FriendUid = ChatModel:GetCurrentFriendUid(),
+    InputText = InputText,
+    ChannelGeneration = ChannelGeneration,
+    PrivateGeneration = PrivateGeneration,
+    InputState = InputState,
+    InputRevision = InputState and InputState.Revision
+  }
   if bSkipCheck then
-    self:_SendChatMsg(self.Com_Input:GetText())
+    self:_RememberChatSend(SendContext, true)
+    self:_SendChatMsg(InputText, SendContext)
     return
   end
-  ChatController:CheckTextValid(self.Com_Input:GetText(), function(bValid, MsgText)
-    if not bValid then
-      self.Btn_Sent:SetNormal()
+  self._PendingChatValidation = SendContext
+  ChatController:CheckTextValid(InputText, function(bValid, MsgText)
+    if not IsValid(self) or self._PendingChatValidation ~= SendContext then
       return
     end
-    self:_SendChatMsg(MsgText)
+    self._PendingChatValidation = nil
+    if not self:_IsChatValidationContextCurrent(SendContext) then
+      if not self.IsBeginToClose then
+        self:_SetUpBtnSentState()
+      end
+      return
+    end
+    if not bValid then
+      self:_SetUpBtnSentState()
+      return
+    end
+    self:_RememberChatSend(SendContext, false)
+    self:_SendChatMsg(MsgText, SendContext)
   end, function(bWarning, TipText)
+    if not IsValid(self) or self._PendingChatValidation ~= SendContext or not self:_IsChatValidationContextCurrent(SendContext) then
+      return
+    end
     self.Com_Input:ShowTips(TipText, bWarning and 2 or 1, bWarning and 1.5 or 0)
+    if bWarning then
+      self._PendingChatValidation = nil
+      self:_SetUpBtnSentState()
+    end
   end)
   if self.PanelAnchor:IsOpen() then
     self.PanelAnchor:Close()
@@ -418,6 +608,7 @@ function M:BtnSendOnClicked(bSkipCheck)
 end
 
 function M:InitUIInfo(Name, bInUIMode, EventList, ...)
+  self._ChatInputNoSelection = true
   M.Super.InitUIInfo(self, Name, bInUIMode, EventList, ...)
   local bBattle = (...)
   if type(bBattle) == "table" then
@@ -435,26 +626,47 @@ function M:InitUIInfo(Name, bInUIMode, EventList, ...)
   self:_SetUpBtnSentState()
 end
 
-function M:_SendChatMsg(MsgText)
+function M:_SendChatMsg(MsgText, SendContext)
+  local Owner = setmetatable({self}, {__mode = "v"})
+  local Avatar = ChatController:GetAvatar()
+  
+  local function OnComplete(bSuccess)
+    if ChatController:GetAvatar() ~= Avatar then
+      return
+    end
+    local View = Owner[1]
+    if not IsValid(View) or View.IsBeginToClose then
+      View = ChatController:GetView()
+    end
+    if IsValid(View) and not View.IsBeginToClose then
+      View:_CompleteChatSend(SendContext, bSuccess)
+    elseif not SendContext.Completed then
+      SendContext.Completed = true
+      if bSuccess then
+        ClearSentChatDraft(SendContext)
+      end
+    end
+  end
+  
   if self.CurrChannel == ChatCommon.ChannelDef.TeamUp then
-    ChatController:SendChatToWorld(self.CurrChannel, MsgText)
+    ChatController:SendChatToWorld(self.CurrChannel, MsgText, OnComplete)
   elseif self.CurrChannel == ChatCommon.ChannelDef.Public then
-    ChatController:SendChatToWorld(self.CurrChannel, MsgText)
+    ChatController:SendChatToWorld(self.CurrChannel, MsgText, OnComplete)
   elseif self.CurrChannel == ChatCommon.ChannelDef.Region then
-    ChatController:SendChatToWorld(self.CurrChannel, MsgText)
+    ChatController:SendChatToWorld(self.CurrChannel, MsgText, OnComplete)
   elseif self.CurrChannel == ChatCommon.ChannelDef.InGuild then
-    ChatController:SendChatToGuild(MsgText)
+    ChatController:SendChatToGuild(MsgText, OnComplete)
   elseif self.CurrChannel == ChatCommon.ChannelDef.InTeam then
-    ChatController:SendChatToTeam(MsgText)
+    ChatController:SendChatToTeam(MsgText, OnComplete)
   elseif self.CurrChannel == ChatCommon.ChannelDef.Friend then
     local ReceiverUid = ChatModel:GetCurrentFriendUid()
     if ChatModel:GetCurrentSubTab() == ChatCommon.SubTabType.Guild then
-      ChatController:SendChatToGuildMember(ReceiverUid, MsgText)
+      ChatController:SendChatToGuildMember(ReceiverUid, MsgText, SendContext, OnComplete)
     else
-      ChatController:SendChatToPlayer(ReceiverUid, MsgText)
+      ChatController:SendChatToPlayer(ReceiverUid, MsgText, OnComplete)
     end
   elseif self.CurrChannel == ChatCommon.ChannelDef.SettlementOnline then
-    ChatController:SendChatToSettlementOnline(MsgText)
+    ChatController:SendChatToSettlementOnline(MsgText, OnComplete)
   end
 end
 
@@ -720,6 +932,10 @@ function M:SetUpNewTipIndex(NewTipIndex)
 end
 
 function M:_SetUpBtnSentState()
+  if self:_IsChatValidationPending() then
+    self.Btn_Sent:SetForbidden()
+    return
+  end
   if ChatController:IsSendCDTimerExist(self.CurrChannel) then
     self.Btn_Sent:SetForbidden()
     self:HandleSendCDTimerUpdate(ChatModel:GetChannelCDReaminTime(self.CurrChannel))
@@ -731,9 +947,13 @@ function M:_SetUpBtnSentState()
   end
 end
 
-function M:_HandleChatSendFailed()
-  self.Com_Input:SetText("")
-  self:_SetUpBtnSentState()
+function M:_HandleChatSendFailed(SendContext)
+  if not SendContext then
+    self.Com_Input:SetText("")
+  end
+  if not SendContext or self:_IsChatInputContextDisplayed(SendContext) then
+    self:_SetUpBtnSentState()
+  end
 end
 
 function M:_RestoreDMInputArea()
@@ -854,6 +1074,41 @@ function M:_HandleGuildPrivateTargetEnabled(Uid)
   self:_SetUpChatMsgList()
 end
 
+function M:_SavePrivateChatDraft(Content)
+  local Uid = Content and Content.Data and Content.Data.Uid
+  if not Uid or not self.Com_Input then
+    return
+  end
+  local SubTab = Content.IsGuild and ChatCommon.SubTabType.Guild or ChatCommon.SubTabType.Friend
+  local DraftText = self.Com_Input:GetText()
+  self:_TrackChatInputText(DraftText, {
+    Channel = ChatCommon.ChannelDef.Friend,
+    SubTab = SubTab,
+    FriendUid = Uid
+  })
+  ChatModel:SetPrivateChatMsgCache(DraftText, Uid, SubTab)
+end
+
+function M:_SaveCurrentChatDraft()
+  if not self.CurrChannel or not self.Com_Input then
+    return
+  end
+  if self.CurrChannel == ChatCommon.ChannelDef.Friend then
+    self:_SavePrivateChatDraft(self.CurrSelectPlayer)
+  else
+    local DraftText = self.Com_Input:GetText()
+    self:_TrackChatInputText(DraftText)
+    ChatModel:SetChannelMsgCache(DraftText, self.CurrChannel)
+  end
+end
+
+function M:_PreparePrivateChatListRefresh()
+  self:_SaveCurrentChatDraft()
+  self._ChatInputNoSelection = true
+  self.CurrSelectPlayer = nil
+  self.Com_Input:SetText("")
+end
+
 function M:_SetUpMsgCache()
   local MsgCache = ChatModel:GetChannelMsgCache()
   self.Com_Input:SetText(MsgCache)
@@ -887,7 +1142,9 @@ function M:Close()
   if self:IsAnimationPlaying(self.Auto_In) then
     return
   end
-  ChatModel:SetChannelMsgCache(self.Com_Input:GetText())
+  self._PendingChatValidation = nil
+  self:_SaveCurrentChatDraft()
+  self._ChatInputNoSelection = nil
   ChatController:OnMainClose(self.bBattle)
   M.Super.Close(self)
 end
@@ -956,7 +1213,26 @@ function M:_ApplyChatMessageDelta(TimeWrap, MsgWrap, EvictedWraps)
   return true
 end
 
-function M:OnPlayerListUISelected(Content, bSkipInputAreaState)
+function M:OnPlayerListUISelected(Content, bSkipInputAreaState, bSkipGuildStateQuery)
+  local Items = self.List_Player and self.List_Player:GetListItems()
+  local bInCurrentList = false
+  if Items then
+    for Index = 1, Items:Num() do
+      if Items:Get(Index) == Content then
+        bInCurrentList = true
+        break
+      end
+    end
+  end
+  if not bInCurrentList then
+    return
+  end
+  if self.CurrChannel == ChatCommon.ChannelDef.Friend then
+    local bGuild = ChatModel:GetCurrentSubTab() == ChatCommon.SubTabType.Guild
+    if Content.IsGuild == true ~= bGuild then
+      return
+    end
+  end
   bSkipInputAreaState = bSkipInputAreaState or self._bGuildPrivateListRefreshing
   if self.CurrSelectPlayer and Content ~= self.CurrSelectPlayer then
     self.CurrSelectPlayer.bSelected = false
@@ -965,7 +1241,15 @@ function M:OnPlayerListUISelected(Content, bSkipInputAreaState)
     end
   end
   local OldSelectPlayer = self.CurrSelectPlayer
+  local Pending = self._PendingChatValidation
+  if Pending and Pending.Channel == ChatCommon.ChannelDef.Friend and (Pending.FriendUid ~= (Content.Data and Content.Data.Uid) or Pending.SubTab == ChatCommon.SubTabType.Guild ~= (Content.IsGuild == true)) then
+    self._PendingChatValidation = nil
+  end
+  if OldSelectPlayer ~= Content and self.CurrChannel == ChatCommon.ChannelDef.Friend then
+    self:_SavePrivateChatDraft(OldSelectPlayer)
+  end
   self.CurrSelectPlayer = Content
+  self._ChatInputNoSelection = nil
   local LastFriendUid = ChatModel:GetCurrentFriendUid()
   local bGuildPrivateTargetDisabled = false
   if self.CurrChannel == ChatCommon.ChannelDef.Friend and ChatModel:GetCurrentSubTab() == ChatCommon.SubTabType.Guild and Content.Data and Content.Data.Uid then
@@ -973,11 +1257,11 @@ function M:OnPlayerListUISelected(Content, bSkipInputAreaState)
     if not GuildModel:IsInCurrGuild(Uid) then
       bGuildPrivateTargetDisabled = true
     else
-      bGuildPrivateTargetDisabled = self:_GetGuildPrivateDisabledStateTipFlag(Uid) ~= nil
+      bGuildPrivateTargetDisabled = nil ~= self:_GetGuildPrivateDisabledStateTipFlag(Uid)
     end
   end
   if OldSelectPlayer ~= self.CurrSelectPlayer and self.CurrChannel ~= ChatCommon.ChannelDef.InTeam then
-    if LastFriendUid then
+    if LastFriendUid and self.CurrChannel ~= ChatCommon.ChannelDef.Friend then
       ChatModel:SetChannelMsgCache(self.Com_Input:GetText())
     end
     ChatModel:SetCurrentFriendUid(Content.Data.Uid)
@@ -996,7 +1280,7 @@ function M:OnPlayerListUISelected(Content, bSkipInputAreaState)
     end
   end
   if self.CurrChannel == ChatCommon.ChannelDef.Friend and ChatModel:GetCurrentSubTab() == ChatCommon.SubTabType.Guild and Content.Data and Content.Data.Uid then
-    local bInputEnabled = self:_ApplyGuildPrivateInputAreaState(Content.Data.Uid, true)
+    local bInputEnabled = self:_ApplyGuildPrivateInputAreaState(Content.Data.Uid, not bSkipGuildStateQuery)
     if not bInputEnabled and self.CurInputDeviceType ~= ECommonInputType.Gamepad then
       self.Com_Input.Text_Input:BP_SetClearKeyboardFocusOnCommit(false)
     elseif bSkipInputAreaState and self.CurInputDeviceType ~= ECommonInputType.Gamepad then
@@ -1022,9 +1306,6 @@ end
 
 function M:HandleChatMsgSent(TimeWrap, MsgWrap, EvictedWraps)
   ChatController:SetUpSendCDTimer(MsgWrap.Message.ChannelType)
-  if not MsgWrap:IsSticker() then
-    self.Com_Input:SetText("")
-  end
   AudioManager(self):PlayUISound(self, "event:/ui/common/team_msg_pop", nil, nil)
   self:_ApplyChatMessageDelta(TimeWrap, MsgWrap, EvictedWraps)
 end
@@ -1076,7 +1357,7 @@ function M:HandleSendCDTimerUpdate(RemainTime)
       self.Btn_Sent:StopAllAnimations()
       self.Btn_Sent:PlayAnimation(self.Btn_Sent.Forbidden)
     end
-    if "" ~= self.Com_Input:GetText() then
+    if "" ~= self.Com_Input:GetText() and not self:_IsChatValidationPending() then
       self.Btn_Sent:SetNormal()
     end
   else
@@ -1161,6 +1442,7 @@ function M:_UnInitDMSubTab()
 end
 
 function M:_HandleRefreshFriendInPrivateChannel()
+  self:_PreparePrivateChatListRefresh()
   local NowCount, TotalCount = 0, DataMgr.GlobalConstant.FriendHoldMax.ConstantValue
   FriendModel:SortFriends(3, CommonConst.DESC)
   local FriendList = FriendModel:GetFriendList()
@@ -1195,12 +1477,15 @@ function M:_HandleRefreshFriendInPrivateChannel()
   end
   self.SelectedPlayerIndex = SelectedPlayerIndex
   if SelectedPlayerIndex then
+    local SelectedContent = self.List_Player:GetListItems():Get(SelectedPlayerIndex + 1)
+    if SelectedContent and self.CurrSelectPlayer ~= SelectedContent then
+      self:OnPlayerListUISelected(SelectedContent)
+    end
     self.List_Player:ScrollIndexIntoView(SelectedPlayerIndex + 1)
   end
   if self.OnDMPlayerListItemsReady then
     self:OnDMPlayerListItemsReady()
   end
-  self.Com_Input:SetText("")
 end
 
 function M:_HandleRefreshFriendInOpenChannel()
@@ -1222,9 +1507,12 @@ function M:_UpdateGuildPrivatePlayerItem(Uid)
     return
   end
   local GuildList = ChatModel.GetGuildUidList and ChatModel:GetGuildUidList() or nil
+  if not ChatModel:IsGuildUid(Uid) then
+    return
+  end
   local RawInfo = GuildList and GuildList[Uid]
   local Info = self:_ResolveGuildPeerInfo(Uid, RawInfo)
-  if not Info then
+  if not ChatModel:IsGuildPeerInfoComplete(Info) then
     self:_QueryGuildPeerInfo(Uid)
   end
   local ItemList = self.List_Player:GetListItems()
@@ -1277,7 +1565,9 @@ function M:_UpdateGuildPrivatePlayerItem(Uid)
   end
   self.List_Player:AddItem(Content)
   if Content.bSelected then
-    self.CurrSelectPlayer = Content
+    if self.CurrSelectPlayer ~= Content then
+      self:OnPlayerListUISelected(Content, true)
+    end
     self:_ApplyGuildPrivateInputAreaState(Uid, false)
     self:_ScrollGuildPrivatePlayerItem(self.SelectedPlayerIndex + 1, Content)
     if not IsValid(Content.UI) then
@@ -1453,8 +1743,14 @@ function M:_OnGuildPermissionToggle(bChecked)
     ChatController:SetGuildChatPermission(false)
     return
   end
+  if self.SwitchCheckBox_Permission then
+    self.SwitchCheckBox_Permission:SetChecked(true, false)
+  end
   local Params = {
     RightCallbackFunction = function()
+      if self.SwitchCheckBox_Permission then
+        self.SwitchCheckBox_Permission:SetChecked(false, false)
+      end
       ChatController:SetGuildChatPermission(false)
     end,
     LeftCallbackFunction = function()
@@ -1673,6 +1969,7 @@ function M:OnSubTabClicked_Friend()
     return
   end
   self:_PlaySubTabClick(ChatCommon.SubTabType.Friend)
+  self:_PreparePrivateChatListRefresh()
   ChatModel:SetCurrentSubTab(ChatCommon.SubTabType.Friend)
   ChatModel:SetCurrentFriendUid(nil)
   self.CurrSelectPlayer = nil
@@ -1686,6 +1983,7 @@ function M:OnSubTabClicked_Guild()
     return
   end
   self:_PlaySubTabClick(ChatCommon.SubTabType.Guild)
+  self:_PreparePrivateChatListRefresh()
   ChatModel:SetCurrentSubTab(ChatCommon.SubTabType.Guild)
   ChatModel:SetCurrentFriendUid(nil)
   self.CurrSelectPlayer = nil
@@ -1698,6 +1996,7 @@ function M:_HandleRefreshGuildInPrivateChannel(Uid, bSkipPeerInfoRefresh)
     self:_UpdateGuildPrivatePlayerItem(Uid)
     return
   end
+  self:_PreparePrivateChatListRefresh()
   self.List_Player:ClearListItems()
   self.Btn_Sent:SetForbidden()
   local Avatar = GWorld:GetAvatar()
@@ -1775,7 +2074,10 @@ function M:_HandleRefreshGuildInPrivateChannel(Uid, bSkipPeerInfoRefresh)
   end
   self._bGuildPrivateListRefreshing = bOldGuildPrivateListRefreshing
   self.SelectedPlayerIndex = SelectedIdx - 1
-  self.Com_Input:SetText("")
+  local SelectedContent = self.List_Player:GetListItems():Get(SelectedIdx)
+  if SelectedContent and self.CurrSelectPlayer ~= SelectedContent then
+    self:OnPlayerListUISelected(SelectedContent, true, true)
+  end
   if SelectedUid then
     self:_ApplyGuildPrivateInputAreaState(SelectedUid, false)
   end
@@ -1840,133 +2142,12 @@ function M:_ResolveGuildPeerInfo(Uid, Raw)
   return nil
 end
 
-function M:_IsUsableGuildPeerInfo(Info)
-  return type(Info) == "table" and type(Info.Nickname) == "string" and Info.Nickname ~= "" and type(Info.Level) == "number" and Info.Level > 0 and "number" == type(Info.HeadIconId) and Info.HeadIconId > 0
-end
-
-function M:_IsValidGuildMemberQueryInfo(Info)
-  if type(Info) ~= "table" then
-    return false
-  end
-  local Nickname = Info.Nickname or Info.Name
-  if Nickname and "" ~= Nickname then
-    return true
-  end
-  if Info.Level and Info.Level > 0 then
-    return true
-  end
-  if Info.GuildId and Info.GuildId > 0 then
-    return true
-  end
-  return false
-end
-
 function M:_RefreshGuildPrivatePeerInfos(Uids)
-  if not Uids or 0 == #Uids then
-    return
-  end
-  local Avatar = ChatController:GetAvatar()
-  if not Avatar or not Avatar.QueryGuildMemberInfo then
-    for _, Uid in ipairs(Uids) do
-      self:_QueryGuildPeerInfo(Uid)
-    end
-    return
-  end
-  self._GuildPeerInfoBatchSerial = (self._GuildPeerInfoBatchSerial or 0) + 1
-  local BatchSerial = self._GuildPeerInfoBatchSerial
-  Avatar:QueryGuildMemberInfo(function(Ret, MemberInfos)
-    if not IsValid(self) or BatchSerial ~= self._GuildPeerInfoBatchSerial then
-      return
-    end
-    local FallbackUids = {}
-    local ChangedUids = {}
-    local bNeedRebuildList = false
-    local bSuccess = Ret == ErrorCode.RET_SUCCESS
-    if type(MemberInfos) == "table" then
-      for _, Uid in ipairs(Uids) do
-        local GuildList = ChatModel.GetGuildUidList and ChatModel:GetGuildUidList() or nil
-        local bCurrentUid = bSuccess or GuildList and (nil ~= GuildList[Uid] or nil ~= GuildList[tostring(Uid)])
-        local Info = MemberInfos[Uid] or MemberInfos[tostring(Uid)]
-        if not bSuccess and (not self:_IsUsableGuildPeerInfo(Info) or type(Info.IsOnline) ~= "boolean") then
-          Info = MemberInfos[tostring(Uid)]
-        end
-        local bValidInfo = bSuccess and self:_IsValidGuildMemberQueryInfo(Info) or not bSuccess and self:_IsUsableGuildPeerInfo(Info) and type(Info.IsOnline) == "boolean"
-        if bCurrentUid and bValidInfo then
-          local OldInfo = self:_ResolveGuildPeerInfo(Uid, GuildList and GuildList[Uid])
-          local bWasOnline = OldInfo and OldInfo.IsOnline == true or false
-          if ChatModel:RegisterGuildUid(Uid, Info) then
-            local NewGuildList = ChatModel.GetGuildUidList and ChatModel:GetGuildUidList() or nil
-            local NewInfo = self:_ResolveGuildPeerInfo(Uid, NewGuildList and NewGuildList[Uid])
-            local bIsOnline = NewInfo and NewInfo.IsOnline == true or false
-            if bWasOnline ~= bIsOnline then
-              bNeedRebuildList = true
-            else
-              ChangedUids[#ChangedUids + 1] = Uid
-            end
-          end
-        elseif bCurrentUid then
-          FallbackUids[#FallbackUids + 1] = Uid
-        end
-      end
-    else
-      FallbackUids = Uids
-    end
-    if self.CurrChannel == ChatCommon.ChannelDef.Friend and ChatModel:GetCurrentSubTab() == ChatCommon.SubTabType.Guild then
-      if bNeedRebuildList then
-        self:_HandleRefreshGuildInPrivateChannel(nil, true)
-      else
-        for _, Uid in ipairs(ChangedUids) do
-          self:_UpdateGuildPrivatePlayerItem(Uid)
-        end
-      end
-    end
-    for _, Uid in ipairs(FallbackUids) do
-      self:_QueryGuildPeerInfo(Uid)
-    end
-  end, Uids, true)
+  ChatController:RequestGuildPrivatePeerInfos(Uids)
 end
 
 function M:_QueryGuildPeerInfo(Uid)
-  if not Uid then
-    return
-  end
-  local GuildList = ChatModel.GetGuildUidList and ChatModel:GetGuildUidList() or nil
-  if GuildList and (self:_IsUsableGuildPeerInfo(GuildList[Uid]) or self:_IsUsableGuildPeerInfo(GuildList[tostring(Uid)])) then
-    return
-  end
-  self._GuildPeerInfoQuerying = self._GuildPeerInfoQuerying or {}
-  if self._GuildPeerInfoQuerying[Uid] then
-    return
-  end
-  local Avatar = ChatController:GetAvatar()
-  if not Avatar or not Avatar.GetOtherPlayerPersonallInfo then
-    return
-  end
-  self._GuildPeerInfoQuerying[Uid] = true
-  Avatar:GetOtherPlayerPersonallInfo(Uid, {
-    Func = function(PlayerInfo)
-      if self._GuildPeerInfoQuerying then
-        self._GuildPeerInfoQuerying[Uid] = nil
-      end
-      if not IsValid(self) or type(PlayerInfo) ~= "table" then
-        return
-      end
-      local GuildList = ChatModel.GetGuildUidList and ChatModel:GetGuildUidList() or nil
-      local OldInfo = self:_ResolveGuildPeerInfo(Uid, GuildList and GuildList[Uid])
-      local bWasOnline = OldInfo and OldInfo.IsOnline == true or false
-      local bChanged = ChatModel:RegisterGuildUid(Uid, PlayerInfo)
-      if self.CurrChannel == ChatCommon.ChannelDef.Friend and ChatModel:GetCurrentSubTab() == ChatCommon.SubTabType.Guild then
-        if bChanged then
-          local NewGuildList = ChatModel.GetGuildUidList and ChatModel:GetGuildUidList() or nil
-          local NewInfo = self:_ResolveGuildPeerInfo(Uid, NewGuildList and NewGuildList[Uid])
-          local bIsOnline = NewInfo and NewInfo.IsOnline == true or false
-          self:_HandleGuildPrivateInfoChanged(Uid, bWasOnline, bIsOnline)
-        else
-          self:_UpdateGuildPrivatePlayerItem(Uid)
-        end
-      end
-    end
-  })
+  ChatController:RequestGuildPrivatePeerInfos({Uid}, true)
 end
 
 function M:_ShowDMPlayerListEmpty(EmptyText, CTAType, DialogEmptyText)

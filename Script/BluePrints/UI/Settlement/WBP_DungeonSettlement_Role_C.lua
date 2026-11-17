@@ -1,6 +1,17 @@
 require("UnLua")
 local WBP_DungeonSettlement_Role_C = Class("BluePrints.UI.BP_EMDungeonWidget_C")
 
+function WBP_DungeonSettlement_Role_C:Initialize(Initializer)
+  WBP_DungeonSettlement_Role_C.Super.Initialize(self, Initializer)
+  self.SeasonProgress = nil
+end
+
+function WBP_DungeonSettlement_Role_C:Destruct()
+  self:RemoveTimer(self.UpdateExpKey_Bar, true)
+  self:RemoveTimer(self.UpdateExpKey_Audio, true)
+  self.SeasonProgress = nil
+end
+
 function WBP_DungeonSettlement_Role_C:Construct()
   self.Text_Level:SetText("")
   self.Text_Exp_Up:SetText("")
@@ -13,6 +24,15 @@ function WBP_DungeonSettlement_Role_C:Construct()
 end
 
 function WBP_DungeonSettlement_Role_C:SetItem(OldBattleInfo, RoleName, IncrsExp, IsDisplayCurInfo, CurInfo, IsShowTextWhenZero)
+  self:RemoveTimer(self.UpdateExpKey_Bar, true)
+  self:RemoveTimer(self.UpdateExpKey_Audio, true)
+  self.SeasonProgress = nil
+  if IsValid(self.WS_Level) then
+    self.WS_Level:SetActiveWidgetIndex(0)
+  end
+  if IsValid(self.Season_Level) then
+    self.Season_Level:SetLevelInfo(nil)
+  end
   local Avatar = GWorld:GetAvatar()
   if not Avatar then
     return
@@ -95,12 +115,100 @@ function WBP_DungeonSettlement_Role_C:SetItem(OldBattleInfo, RoleName, IncrsExp,
   return true
 end
 
+function WBP_DungeonSettlement_Role_C:RefreshSeasonLevel(Progress)
+  self.Season_Level:SetLevelInfo(Progress)
+  local SeasonId = not Progress.SeasonId and self.SeasonProgress and self.SeasonProgress.After.SeasonId
+  local Stages = DataMgr and DataMgr.TopStage and DataMgr.TopStage[SeasonId]
+  local Stage = Stages and Stages[Progress.StageId]
+  local Name = Stage and Stage.StageName and GText(Stage.StageName) or "--"
+  self.Text_Level:SetText(Name .. " " .. GText("UI_LEVEL_NAME") .. tostring(Progress.Level))
+end
+
+function WBP_DungeonSettlement_Role_C:SetSeasonItem(Info)
+  self:RemoveTimer(self.UpdateExpKey_Bar, true)
+  self:RemoveTimer(self.UpdateExpKey_Audio, true)
+  self.SeasonProgress = Info
+  self.RoleName = "Season"
+  if not (Info and IsValid(self.Season_Level)) or not IsValid(self.WS_Level) then
+    if IsValid(self.Season_Level) then
+      self.Season_Level:SetLevelInfo(nil)
+    end
+    return false
+  end
+  self.WS_Level:SetActiveWidget(self.Season_Level)
+  self:RefreshSeasonLevel(Info.Before)
+  self.Text_LevelNum:SetText("")
+  self.Text_Exp_Up:SetText(Info.RewardExp and "+" .. CommonUtils.GetCountStr(Info.RewardExp) or "--")
+  self.Switch_Exp:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  self:RefreshSeasonExpText(Info.Before)
+  if Info.IconPath then
+    local Material = self.Img_Role:GetDynamicMaterial()
+    if Material then
+      Material:SetTextureParameterValue("IconMap", LoadObject(Info.IconPath))
+    end
+  end
+  self:SetPercent_BarExp((Info.Before.bStageCapped or Info.Before.bCapped) and 1 or Info.Before.Exp / Info.Before.MaxExp)
+  return true
+end
+
+function WBP_DungeonSettlement_Role_C:RefreshSeasonExpText(Progress)
+  local bCapped = Progress.bCapped == true
+  self.Text_LevelMax:SetText(bCapped and GText("UI_Level_Max") or "")
+  self.Switch_Exp:SetActiveWidgetIndex(bCapped and 1 or 0)
+end
+
+function WBP_DungeonSettlement_Role_C:PlaySeasonExpAnim()
+  local Info = self.SeasonProgress
+  if not Info then
+    return
+  end
+  local Total = Info.AppliedExp
+  if not (not Info.Before.bCapped and Total) or Total <= 0 then
+    self:RefreshSeasonLevel(Info.After)
+    self:SetPercent_BarExp((Info.After.bStageCapped or Info.After.bCapped) and 1 or Info.After.Exp / Info.After.MaxExp)
+    self:RefreshSeasonExpText(Info.After)
+    return
+  end
+  local Displayed, LastStage, LastLevel = 0, Info.Before.StageId, Info.Before.Level
+  
+  local function Update()
+    Displayed = math.min(Total, Displayed + Total / 24)
+    local Remaining, Progress, Exp = Displayed, Info.After, Info.After.Exp
+    for _, Segment in ipairs(Info.Segments) do
+      if Remaining < Segment.Count then
+        Progress, Exp = Segment, Segment.FromExp + Remaining
+        break
+      end
+      Remaining = Remaining - Segment.Count
+    end
+    self:RefreshSeasonLevel(Progress)
+    self:SetPercent_BarExp((Progress.bStageCapped or Progress.bCapped) and 1 or Exp / Progress.MaxExp)
+    if LastStage ~= Progress.StageId or LastLevel ~= Progress.Level then
+      AudioManager(self):PlayUISound(self, "event:/ui/common/level_sucess_exp_grow_update", nil, nil)
+      LastStage, LastLevel = Progress.StageId, Progress.Level
+    end
+    if Displayed >= Total then
+      self:RefreshSeasonExpText(Info.After)
+      self:RemoveTimer(self.UpdateExpKey_Bar, true)
+    end
+  end
+  
+  self:AddTimer(0.041666666666666664, Update, true, 0, self.UpdateExpKey_Bar, true)
+end
+
 function WBP_DungeonSettlement_Role_C:PlayInAnimation()
   self:SetVisibility(ESlateVisibility.Visible)
   self:PlayAnimation(self.In)
 end
 
 function WBP_DungeonSettlement_Role_C:PlayExpAnim()
+  if self.SeasonProgress then
+    self:PlaySeasonExpAnim()
+    return
+  end
+  if self.RoleName == "Season" then
+    return
+  end
   if self.CachedLevel >= self.MaxLevel then
     return
   end
@@ -280,7 +388,7 @@ function WBP_DungeonSettlement_Role_C:GetRoleLevelMaxExp(Level)
 end
 
 function WBP_DungeonSettlement_Role_C:SetPercent_BarExp(percent)
-  if self.RoleName == "Player" then
+  if self.RoleName == "Player" or self.RoleName == "Season" then
     DebugPrint("thy     percent", percent)
     local ColorBarProgress = self.Bar:GetDynamicMaterial()
     DebugPrint("thy     ColorBarProgress", ColorBarProgress)

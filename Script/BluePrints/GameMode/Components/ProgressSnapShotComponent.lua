@@ -690,10 +690,12 @@ end
 function ProgressSnapShotComponent:AbyssRecordProgressData(AbyssInfo)
   DebugPrint("ProgressSnapShotComponent: AbyssRecordProgressData")
   local JsonName = UE4.URuntimeCommonFunctionLibrary.GetLevelLoadJsonName(self)
+  local Eid = self:GetBattleEid()
   local Player = UGameplayStatics.GetPlayerCharacter(self, 0)
   local PlayerTransform = CommonUtils:SerializeFTransform(Player:GetTransform())
   local ResData = {
     IsAbyss = true,
+    Eid = Eid,
     DungeonId = self.DungeonId,
     AbyssLogicServerInfo = self:GetDungeonComponent().AbyssLogicServerInfo,
     JsonName = JsonName,

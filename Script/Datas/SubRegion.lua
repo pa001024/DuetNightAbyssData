@@ -1015,7 +1015,7 @@ return ReadOnly("SubRegion", {
     FlyLicense = -1,
     RegionId = 1084,
     SubRegionId = 108401,
-    SubRegionLevel = "Ailixian_Miandao_Yyhf",
+    SubRegionLevel = "Ailixian_Miandao_YYHF",
     SubRegionType = "field",
     SwitchPlayer = "Player",
     SyncPlayerInfo = 1
@@ -1024,7 +1024,16 @@ return ReadOnly("SubRegion", {
     FlyLicense = -1,
     RegionId = 1085,
     SubRegionId = 108501,
-    SubRegionLevel = "Ailixian_Yidai_Boss",
+    SubRegionLevel = "Ailixian_Miandao_MJSC",
+    SubRegionType = "field",
+    SwitchPlayer = "Player",
+    SyncPlayerInfo = 1
+  },
+  [108601] = {
+    FlyLicense = -1,
+    RegionId = 1086,
+    SubRegionId = 108601,
+    SubRegionLevel = "Ailixian_Miandao_MM",
     SubRegionType = "field",
     SwitchPlayer = "Player",
     SyncPlayerInfo = 1

@@ -338,7 +338,8 @@ function Mod:GetTotalMaxLevel()
 end
 
 function Mod:CalcCurrentCost()
-  return math.max(0, self.OriginalCost + self.Level * (self.CostChange or 1))
+  local OriginalCost = self.OriginalCost or 0
+  return math.max(0, OriginalCost + self.Level * (self.CostChange or 1))
 end
 
 function Mod:SetLevel(Level)

@@ -32,6 +32,9 @@ function WBP_Build_Roulette_P_C:PlayRefreshAnimation()
 end
 
 function WBP_Build_Roulette_P_C:UpdateCurSquadInfo()
+  if not self.Owner then
+    return
+  end
   self.Owner:UpdateCurSquadInfo("WheelIndex", self.Id or 1)
 end
 

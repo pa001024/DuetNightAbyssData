@@ -167,9 +167,11 @@ function CommonTalkTaskData_C.New(TalkNodeData)
   Obj.bHideElseCharacter = TalkNodeData.HideElseCharacter
   Obj.BeginTargetPoint = GameState:GetTargetPoint(TalkNodeData.BeginNewTargetPointName)
   Obj.EndTargetPoint = GameState:GetTargetPoint(TalkNodeData.EndNewTargetPointName)
-  if TalkNodeData.CameraLookAtTartgetPoint and TalkNodeData.CameraLookAtTartgetPoint ~= "" then
-    Obj.CameraLookAtTartgetPoint = TalkNodeData.CameraLookAtTartgetPoint
+  local CameraLookAtPoint = TalkNodeData.CameraLookAtTartgetPoint
+  if nil == CameraLookAtPoint or "" == CameraLookAtPoint then
+    CameraLookAtPoint = false
   end
+  Obj.CameraLookAtTartgetPoint = CameraLookAtPoint
   Obj.Player = UE4.UGameplayStatics.GetPlayerCharacter(Obj.TalkContext, 0)
   Obj.PlayerController = UE4.UGameplayStatics.GetPlayerController(Obj.TalkContext, 0)
   Obj.ChapterId = 1001
@@ -196,21 +198,21 @@ function CommonTalkTaskData_C.New(TalkNodeData)
   Obj.PlayerSwitchEmoIdle = TalkNodeData.PlayerSwitchEmoIdle
   Obj.SequencePath = TalkNodeData.ShowFilePath
   if Obj.SequencePath and "" ~= Obj.SequencePath then
-    local World = Obj.TalkContext:GetWorld()
-    local LevelSequenceActorClass = Obj.TalkContext.LevelSequenceActorClass or UE4.LoadClass(Const.Talk_LevelSequenceActorPath)
-    local DefaultTrans = UE4.UKismetMathLibrary.MakeTransform(UE4.FVector(0, 0, 0), UE4.FRotator(0, 0, 0), UE4.FVector(1, 1, 1))
-    local SequenceActor = World:SpawnActor(LevelSequenceActorClass, DefaultTrans, UE4.ESpawnActorCollisionHandlingMethod.AlwaysSpawn)
     local Sequence = GetSequence(Obj.SequencePath)
     if not Sequence then
       local Message = "找不到Sequence资源" .. "\nSequence路径:" .. Obj.SequencePath .. "\n对话节点:" .. tostring(TalkNodeData.Name)
       UStoryLogUtils.PrintToFeiShu(GWorld.GameInstance, UE4.EStoryLogType.Talk, "Seqeuence资源缺失/配置错误", Message)
     else
+      local World = Obj.TalkContext:GetWorld()
+      local LevelSequenceActorClass = Obj.TalkContext.LevelSequenceActorClass or UE4.LoadClass(Const.Talk_LevelSequenceActorPath)
+      local DefaultTrans = UE4.UKismetMathLibrary.MakeTransform(UE4.FVector(0, 0, 0), UE4.FRotator(0, 0, 0), UE4.FVector(1, 1, 1))
+      local SequenceActor = World:SpawnActor(LevelSequenceActorClass, DefaultTrans, UE4.ESpawnActorCollisionHandlingMethod.AlwaysSpawn)
       UE4.UMovieSceneSequenceExtensions.SetClockSource(Sequence, UE4.EUpdateClockSource.Platform)
       SequenceActor:SetSequence(Sequence)
       Obj.Sequence = Sequence
+      Obj.SequenceActor = SequenceActor
+      Obj.SequencePlayer = SequenceActor.SequencePlayer
     end
-    Obj.SequenceActor = SequenceActor
-    Obj.SequencePlayer = Obj.SequenceActor.SequencePlayer
   end
   if TalkNodeData.FlowAssetPath and "" ~= TalkNodeData.FlowAssetPath then
     local TS = TalkSubsystem()

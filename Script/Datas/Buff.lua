@@ -86,17 +86,13 @@ T.RT_37 = {AttrName = "ATK", Rate = 0.3}
 T.RT_38 = {
   [1] = T.RT_37
 }
-T.RT_39 = {10103101}
+T.RT_39 = {AttrName = "SkillSpeed", Rate = "#1"}
 T.RT_40 = {
-  AttrName = "SkillIntensity",
-  Rate = "#1",
-  Stackable = 1
+  [1] = T.RT_39
 }
-T.RT_41 = {
-  [1] = T.RT_40
-}
+T.RT_41 = {10103101}
 T.RT_42 = {
-  AttrName = "ATK",
+  AttrName = "SkillIntensity",
   Rate = "#1",
   Stackable = 1
 }
@@ -104,22 +100,22 @@ T.RT_43 = {
   [1] = T.RT_42
 }
 T.RT_44 = {
-  AttrName = "WeaponCRIModifierRate",
-  Value = "#1"
+  AttrName = "ATK",
+  Rate = "#1",
+  Stackable = 1
 }
 T.RT_45 = {
   [1] = T.RT_44
 }
 T.RT_46 = {
   AttrName = "WeaponCRIModifierRate",
-  Type = "Ranged",
   Value = "#1"
 }
 T.RT_47 = {
   [1] = T.RT_46
 }
 T.RT_48 = {
-  AttrName = "WeaponCRDModifierRate",
+  AttrName = "WeaponCRIModifierRate",
   Type = "Ranged",
   Value = "#1"
 }
@@ -127,7 +123,7 @@ T.RT_49 = {
   [1] = T.RT_48
 }
 T.RT_50 = {
-  AttrName = "TriggerProbModifierRate",
+  AttrName = "WeaponCRDModifierRate",
   Type = "Ranged",
   Value = "#1"
 }
@@ -135,7 +131,7 @@ T.RT_51 = {
   [1] = T.RT_50
 }
 T.RT_52 = {
-  AttrName = "MultiShootModifierRate",
+  AttrName = "TriggerProbModifierRate",
   Type = "Ranged",
   Value = "#1"
 }
@@ -143,190 +139,190 @@ T.RT_53 = {
   [1] = T.RT_52
 }
 T.RT_54 = {
-  AttrName = "DamageRate",
-  RateZone = "Almighty",
+  AttrName = "MultiShootModifierRate",
+  Type = "Ranged",
   Value = "#1"
 }
 T.RT_55 = {
   [1] = T.RT_54
 }
 T.RT_56 = {
-  AttrName = "StrongValue",
+  AttrName = "DamageRate",
+  RateZone = "Almighty",
   Value = "#1"
 }
 T.RT_57 = {
   [1] = T.RT_56
 }
-T.RT_58 = {2012}
-T.RT_59 = {1007}
-T.RT_60 = {
-  Interval = 3,
-  Type = "SpChange",
+T.RT_58 = {
+  AttrName = "StrongValue",
   Value = "#1"
 }
-T.RT_61 = {
-  [1] = T.RT_60
+T.RT_59 = {
+  [1] = T.RT_58
 }
+T.RT_60 = {2012}
+T.RT_61 = {1007}
 T.RT_62 = {
-  AttrName = "TriggerProbModifierRate",
-  Type = "Melee",
+  Interval = 3,
+  Type = "SpChange",
   Value = "#1"
 }
 T.RT_63 = {
   [1] = T.RT_62
 }
 T.RT_64 = {
-  AttrName = "SkillIntensity",
-  Rate = "#1"
+  AttrName = "TriggerProbModifierRate",
+  Type = "Melee",
+  Value = "#1"
 }
 T.RT_65 = {
   [1] = T.RT_64
 }
 T.RT_66 = {
-  AttrName = "WeaponCRIModifierRate",
-  Type = "Melee",
-  Value = "#1"
+  AttrName = "SkillIntensity",
+  Rate = "#1"
 }
 T.RT_67 = {
   [1] = T.RT_66
 }
 T.RT_68 = {
-  AttrName = "WeaponCRDModifierRate",
+  AttrName = "WeaponCRIModifierRate",
   Type = "Melee",
   Value = "#1"
 }
 T.RT_69 = {
   [1] = T.RT_68
 }
-T.RT_70 = {"Hot"}
+T.RT_70 = {
+  AttrName = "WeaponCRDModifierRate",
+  Type = "Melee",
+  Value = "#1"
+}
 T.RT_71 = {
+  [1] = T.RT_70
+}
+T.RT_72 = {"Hot"}
+T.RT_73 = {
   BaseAttr = "MaxHp",
-  DamageTag = T.RT_70,
+  DamageTag = T.RT_72,
   Interval = 1,
   Rate = "#1",
   Type = "Hot"
 }
-T.RT_72 = {
-  [1] = T.RT_71
-}
-T.RT_73 = {600000502}
 T.RT_74 = {
+  [1] = T.RT_73
+}
+T.RT_75 = {600000502}
+T.RT_76 = {
   AttrName = "AttackSpeedModifierRate",
   Type = "Melee",
-  Value = "#1"
-}
-T.RT_75 = {
-  [1] = T.RT_74
-}
-T.RT_76 = {
-  AttrName = "EnmityValue",
   Value = "#1"
 }
 T.RT_77 = {
   [1] = T.RT_76
 }
-T.RT_78 = {10109102, 10109104}
+T.RT_78 = {
+  AttrName = "EnmityValue",
+  Value = "#1"
+}
 T.RT_79 = {
+  [1] = T.RT_78
+}
+T.RT_80 = {10109102, 10109104}
+T.RT_81 = {
   AttrName = "DamageRate",
   DamageTag = "Skill",
   RateZone = "Normal",
   Value = 0.9
 }
-T.RT_80 = {
-  [1] = T.RT_79
+T.RT_82 = {
+  [1] = T.RT_81
 }
-T.RT_81 = {
+T.RT_83 = {
   AttrName = "DamageIgnoreDefence",
   DamageTag = "Skill",
   Value = 0.3
 }
-T.RT_82 = {ParamType = "Water"}
-T.RT_83 = {
+T.RT_84 = {ParamType = "Water"}
+T.RT_85 = {
   AttrName = "AttackSpeedModifierRate",
   Stackable = 1,
   Value = "#1"
 }
-T.RT_84 = {
-  [1] = T.RT_83
+T.RT_86 = {
+  [1] = T.RT_85
 }
-T.RT_85 = {104}
-T.RT_86 = {1021}
-T.RT_87 = {
+T.RT_87 = {104}
+T.RT_88 = {1021}
+T.RT_89 = {
   "FallAttack",
   "HeavyAttack",
   "SlideAttack"
 }
-T.RT_88 = {
+T.RT_90 = {
   AttrName = "DamageRate",
   DamageTag = "Skill",
   RateZone = "Normal",
   Value = "#1"
 }
-T.RT_89 = {
-  [1] = T.RT_88
-}
-T.RT_90 = {1002}
 T.RT_91 = {
+  [1] = T.RT_90
+}
+T.RT_92 = {1002}
+T.RT_93 = {
   AttrName = "AttackSpeedModifierRate",
   Value = "#1"
 }
-T.RT_92 = {
+T.RT_94 = {
   AttrName = "EnmityValue",
   Value = "#2"
 }
-T.RT_93 = {
-  [1] = T.RT_91,
-  [2] = T.RT_92
-}
-T.RT_94 = {1008}
 T.RT_95 = {
+  [1] = T.RT_93,
+  [2] = T.RT_94
+}
+T.RT_96 = {1008}
+T.RT_97 = {
   AttrName = "SkillSpeed",
   Rate = 0.02,
   Stackable = 1
 }
-T.RT_96 = {
-  [1] = T.RT_95
-}
-T.RT_97 = {
-  AttrName = "TriggerProbModifierRate",
-  Value = 1
-}
 T.RT_98 = {
   [1] = T.RT_97
 }
-T.RT_99 = {ParamType = "Fire"}
+T.RT_99 = {
+  AttrName = "TriggerProbModifierRate",
+  Value = 1
+}
 T.RT_100 = {
+  [1] = T.RT_99
+}
+T.RT_101 = {ParamType = "Fire"}
+T.RT_102 = {
   AttrName = "MoveSpeedAddRate",
   Value = -0.4
 }
-T.RT_101 = {
-  [1] = T.RT_100
+T.RT_103 = {
+  [1] = T.RT_102
 }
-T.RT_102 = {
+T.RT_104 = {
   21,
   41,
   49,
   44
 }
-T.RT_103 = {
+T.RT_105 = {
   AttrName = "MoveSpeedAddRate",
   Value = 1
 }
-T.RT_104 = {
-  [1] = T.RT_103
-}
-T.RT_105 = {1003}
 T.RT_106 = {
-  AttrName = "BonusDamage",
-  Type = "Water",
-  Value = 0.35
+  [1] = T.RT_105
 }
-T.RT_107 = {
-  [1] = T.RT_106
-}
+T.RT_107 = {1003}
 T.RT_108 = {
   AttrName = "BonusDamage",
-  Type = "Fire",
+  Type = "Water",
   Value = 0.35
 }
 T.RT_109 = {
@@ -334,7 +330,7 @@ T.RT_109 = {
 }
 T.RT_110 = {
   AttrName = "BonusDamage",
-  Type = "Thunder",
+  Type = "Fire",
   Value = 0.35
 }
 T.RT_111 = {
@@ -342,7 +338,7 @@ T.RT_111 = {
 }
 T.RT_112 = {
   AttrName = "BonusDamage",
-  Type = "Wind",
+  Type = "Thunder",
   Value = 0.35
 }
 T.RT_113 = {
@@ -350,7 +346,7 @@ T.RT_113 = {
 }
 T.RT_114 = {
   AttrName = "BonusDamage",
-  Type = "Light",
+  Type = "Wind",
   Value = 0.35
 }
 T.RT_115 = {
@@ -358,201 +354,207 @@ T.RT_115 = {
 }
 T.RT_116 = {
   AttrName = "BonusDamage",
-  Type = "Dark",
+  Type = "Light",
   Value = 0.35
 }
 T.RT_117 = {
   [1] = T.RT_116
 }
 T.RT_118 = {
-  AttrName = "DamageRate",
-  RateZone = "Almighty",
-  Value = 0.2
+  AttrName = "BonusDamage",
+  Type = "Dark",
+  Value = 0.35
 }
 T.RT_119 = {
   [1] = T.RT_118
 }
-T.RT_120 = {ParamType = "Thunder"}
-T.RT_121 = {ParamType = "Wind"}
-T.RT_122 = {AttrName = "MaxHp", Rate = "#1"}
-T.RT_123 = {
-  [1] = T.RT_122
+T.RT_120 = {
+  AttrName = "DamageRate",
+  RateZone = "Almighty",
+  Value = 0.2
 }
-T.RT_124 = {
-  AttrName = "AttackRangeModifierValue",
-  Value = "#1"
+T.RT_121 = {
+  [1] = T.RT_120
 }
+T.RT_122 = {ParamType = "Thunder"}
+T.RT_123 = {ParamType = "Wind"}
+T.RT_124 = {AttrName = "MaxHp", Rate = "#1"}
 T.RT_125 = {
   [1] = T.RT_124
 }
-T.RT_126 = {10503}
-T.RT_127 = {10503001}
-T.RT_128 = {
+T.RT_126 = {
+  AttrName = "AttackRangeModifierValue",
+  Value = "#1"
+}
+T.RT_127 = {
+  [1] = T.RT_126
+}
+T.RT_128 = {10503}
+T.RT_129 = {10503001}
+T.RT_130 = {
   AttrName = "TriggerProbModifierRate",
   Value = "#1"
 }
-T.RT_129 = {
-  [1] = T.RT_128
-}
-T.RT_130 = {
-  [1] = T.RT_91
-}
 T.RT_131 = {
+  [1] = T.RT_130
+}
+T.RT_132 = {
+  [1] = T.RT_93
+}
+T.RT_133 = {
   AttrName = "WalkSpeedModifier",
   Value = "#1"
 }
-T.RT_132 = {
+T.RT_134 = {
   AttrName = "SlideVelocityModifier",
   Value = "#1"
 }
-T.RT_133 = {
+T.RT_135 = {
   AttrName = "BulletJumpVelocityModifier",
   Value = "#1"
 }
-T.RT_134 = {1031}
-T.RT_135 = {ParamType = "Light"}
-T.RT_136 = {
+T.RT_136 = {1031}
+T.RT_137 = {ParamType = "Light"}
+T.RT_138 = {
   AttrName = "WeaponCRDModifierRate",
   Value = "#1"
 }
-T.RT_137 = {
-  [1] = T.RT_136
+T.RT_139 = {
+  [1] = T.RT_138
 }
-T.RT_138 = {10, 12}
-T.RT_139 = {AttrName = "ATK", Rate = 0.5}
-T.RT_140 = {
-  [1] = T.RT_139
-}
-T.RT_141 = {70}
+T.RT_140 = {10, 12}
+T.RT_141 = {AttrName = "ATK", Rate = 0.5}
 T.RT_142 = {
+  [1] = T.RT_141
+}
+T.RT_143 = {70}
+T.RT_144 = {
   1,
   0,
   0,
   0
 }
-T.RT_143 = {Default = 0.5}
-T.RT_144 = {110129}
-T.RT_145 = {
+T.RT_145 = {Default = 0.5}
+T.RT_146 = {
   AttrName = "SkillEfficiency",
   Rate = 0.08
 }
-T.RT_146 = {
-  [1] = T.RT_145
-}
 T.RT_147 = {
+  [1] = T.RT_146
+}
+T.RT_148 = {
   AttrName = "ATK",
   Rate = 0.2,
   Stackable = 1
 }
-T.RT_148 = {
-  [1] = T.RT_147
+T.RT_149 = {
+  [1] = T.RT_148
 }
-T.RT_149 = {30}
-T.RT_150 = {110203}
-T.RT_151 = {HitFly = "HeavyHit"}
-T.RT_152 = {Value = -30}
-T.RT_153 = {110202}
-T.RT_154 = {
+T.RT_150 = {30}
+T.RT_151 = {110203}
+T.RT_152 = {HitFly = "HeavyHit"}
+T.RT_153 = {Value = -30}
+T.RT_154 = {110202}
+T.RT_155 = {
   AttrName = "DamageRate",
   RateZone = "Almighty",
   Value = 0.3
 }
-T.RT_155 = {
-  [1] = T.RT_154
+T.RT_156 = {
+  [1] = T.RT_155
 }
-T.RT_156 = {70, 72}
-T.RT_157 = {
+T.RT_157 = {70, 72}
+T.RT_158 = {
   "TuosiSkill02",
   "0.8",
   "50"
 }
-T.RT_158 = {
+T.RT_159 = {
   "EBulletJump"
 }
-T.RT_159 = {
+T.RT_160 = {
   AttrName = "ATK",
   BaseUseValue = 1,
   Rate = "#1",
   SupLimitValue = 315
 }
-T.RT_160 = {
+T.RT_161 = {
   AttrName = "WalkSpeedModifier",
   Value = 0.5
 }
-T.RT_161 = {
+T.RT_162 = {
   AttrName = "JumpVelocityModifier",
   Value = 0.1
 }
-T.RT_162 = {Value = -0.25}
-T.RT_163 = {AttrName = "SkillRange", Rate = 0.3}
-T.RT_164 = {1005}
-T.RT_165 = {AttrName = "SkillSpeed", Rate = 0.3}
-T.RT_166 = {
+T.RT_163 = {Value = -0.25}
+T.RT_164 = {AttrName = "SkillRange", Rate = 0.3}
+T.RT_165 = {1005}
+T.RT_166 = {AttrName = "SkillSpeed", Rate = 0.3}
+T.RT_167 = {
   AttrName = "StrongValue",
   Value = 0.9
 }
-T.RT_167 = {11, 110401}
-T.RT_168 = {160122}
-T.RT_169 = {1001}
-T.RT_170 = {Element = "Dark"}
-T.RT_171 = {20, 110}
-T.RT_172 = {Element = "Water"}
-T.RT_173 = {Element = "Fire"}
-T.RT_174 = {Element = "Thunder"}
-T.RT_175 = {Element = "Wind"}
-T.RT_176 = {Element = "Light"}
-T.RT_177 = {AttrName = "Def", Rate = "#1"}
-T.RT_178 = {
-  [1] = T.RT_177
-}
+T.RT_168 = {11, 110401}
+T.RT_169 = {160122}
+T.RT_170 = {1001}
+T.RT_171 = {Element = "Dark"}
+T.RT_172 = {20, 110}
+T.RT_173 = {Element = "Water"}
+T.RT_174 = {Element = "Fire"}
+T.RT_175 = {Element = "Thunder"}
+T.RT_176 = {Element = "Wind"}
+T.RT_177 = {Element = "Light"}
+T.RT_178 = {AttrName = "Def", Rate = "#1"}
 T.RT_179 = {
+  [1] = T.RT_178
+}
+T.RT_180 = {
   AttrName = "BonusDamage",
   Type = "Dark",
   Value = "#1"
 }
-T.RT_180 = {
-  [1] = T.RT_179
-}
 T.RT_181 = {
+  [1] = T.RT_180
+}
+T.RT_182 = {
   AttrName = "MoveSpeedAddRate",
   Value = -0.5
 }
-T.RT_182 = {
-  [1] = T.RT_181
+T.RT_183 = {
+  [1] = T.RT_182
 }
-T.RT_183 = {20, 42}
-T.RT_184 = {
+T.RT_184 = {20, 42}
+T.RT_185 = {
   AttrName = "DamageRate",
   RateZone = "Almighty",
   Value = 0.25
 }
-T.RT_185 = {
-  [1] = T.RT_184
+T.RT_186 = {
+  [1] = T.RT_185
 }
-T.RT_186 = {121}
-T.RT_187 = {122}
-T.RT_188 = {123}
-T.RT_189 = {124}
-T.RT_190 = {125}
-T.RT_191 = {126}
-T.RT_192 = {
+T.RT_187 = {121}
+T.RT_188 = {122}
+T.RT_189 = {123}
+T.RT_190 = {124}
+T.RT_191 = {125}
+T.RT_192 = {126}
+T.RT_193 = {
   AttrName = "DamageRate",
   RateZone = "Normal",
   Value = "#1"
 }
-T.RT_193 = {
-  [1] = T.RT_192
+T.RT_194 = {
+  [1] = T.RT_193
 }
-T.RT_194 = {6000206}
-T.RT_195 = {
+T.RT_195 = {6000206}
+T.RT_196 = {
   AttrName = "SkillSustain",
   Rate = "#1"
 }
-T.RT_196 = {
-  [1] = T.RT_195
+T.RT_197 = {
+  [1] = T.RT_196
 }
-T.RT_197 = {Value = -0.3}
-T.RT_198 = {150103}
+T.RT_198 = {Value = -0.3}
 T.RT_199 = {Default = 50}
 T.RT_200 = {AttrName = "ATK", Rate = 0.35}
 T.RT_201 = {
@@ -592,7 +594,7 @@ T.RT_209 = {
   [2] = T.RT_208
 }
 T.RT_210 = {
-  [150302] = T.RT_197
+  [150302] = T.RT_198
 }
 T.RT_211 = {
   [100] = 150305
@@ -615,7 +617,7 @@ T.RT_214 = {
   [2] = T.RT_213
 }
 T.RT_215 = {
-  [150321] = T.RT_197
+  [150321] = T.RT_198
 }
 T.RT_216 = {
   [100] = 150306
@@ -656,19 +658,21 @@ T.RT_228 = {
   [1] = T.RT_227
 }
 T.RT_229 = {
+  [10] = 150432
+}
+T.RT_230 = {
   Interval = 0.2,
   Type = "SecondSpChange",
   Value = -1
 }
-T.RT_230 = {
-  [1] = T.RT_229
-}
 T.RT_231 = {
+  [1] = T.RT_230
+}
+T.RT_232 = {
   "IncrementDefault",
   "0.5",
   "50"
 }
-T.RT_232 = {"Move", "Hit"}
 T.RT_233 = {Value = 1}
 T.RT_234 = {
   AttrName = "DamageRate",
@@ -682,51 +686,45 @@ T.RT_235 = {
 T.RT_236 = {160121}
 T.RT_237 = {160101}
 T.RT_238 = {
+  Interval = 1,
+  Type = "SpChange",
+  Value = -12
+}
+T.RT_239 = {180105}
+T.RT_240 = {
   AllowSkillIntensity = 1,
   AttrName = "BonusDamage",
   Stackable = 1,
   Type = "Light",
   Value = "#1"
 }
-T.RT_239 = {
-  [1] = T.RT_238
+T.RT_241 = {
+  [1] = T.RT_240
 }
-T.RT_240 = {180102}
-T.RT_241 = {11, 180101}
-T.RT_242 = {
+T.RT_242 = {180102}
+T.RT_243 = {11, 180101}
+T.RT_244 = {
   0.0068,
   0.0492,
   0.2,
   0
 }
-T.RT_243 = {Default = 0.4}
-T.RT_244 = {Default = 130}
-T.RT_245 = {
-  FresnelColor = T.RT_242,
-  FresnelColorRange = T.RT_243,
-  FresnelColorStrength = T.RT_244
+T.RT_245 = {Default = 0.4}
+T.RT_246 = {Default = 130}
+T.RT_247 = {
+  FresnelColor = T.RT_244,
+  FresnelColorRange = T.RT_245,
+  FresnelColorStrength = T.RT_246
 }
-T.RT_246 = {180101}
-T.RT_247 = {2031}
-T.RT_248 = {180120}
-T.RT_249 = {21, 180121}
-T.RT_250 = {"Dot", "Skill"}
-T.RT_251 = {
-  AllowSkillIntensity = 1,
-  DamageTag = T.RT_250,
-  DamageType = "Fire",
-  Immediately = 1,
-  Interval = 2,
-  Rate = "#1",
-  Type = "Dot"
-}
-T.RT_252 = {
-  [1] = T.RT_251
-}
+T.RT_248 = {180101}
+T.RT_249 = {2031}
+T.RT_250 = {180120}
+T.RT_251 = {21, 180121}
+T.RT_252 = {"Dot", "Skill"}
 T.RT_253 = {
   AllowSkillIntensity = 1,
-  DamageTag = T.RT_250,
-  DamageType = "Thunder",
+  DamageTag = T.RT_252,
+  DamageType = "Fire",
   Immediately = 1,
   Interval = 2,
   Rate = "#1",
@@ -737,8 +735,8 @@ T.RT_254 = {
 }
 T.RT_255 = {
   AllowSkillIntensity = 1,
-  DamageTag = T.RT_250,
-  DamageType = "Wind",
+  DamageTag = T.RT_252,
+  DamageType = "Thunder",
   Immediately = 1,
   Interval = 2,
   Rate = "#1",
@@ -748,276 +746,307 @@ T.RT_256 = {
   [1] = T.RT_255
 }
 T.RT_257 = {
+  AllowSkillIntensity = 1,
+  DamageTag = T.RT_252,
+  DamageType = "Wind",
+  Immediately = 1,
+  Interval = 2,
+  Rate = "#1",
+  Type = "Dot"
+}
+T.RT_258 = {
+  [1] = T.RT_257
+}
+T.RT_259 = {
   AttrName = "BonusDamage",
   Type = "Water",
   Value = "#1"
 }
-T.RT_258 = {1041}
-T.RT_259 = {
+T.RT_260 = {1041}
+T.RT_261 = {
   AttrName = "BonusDamage",
   Type = "Fire",
   Value = "#1"
 }
-T.RT_260 = {1042}
-T.RT_261 = {
+T.RT_262 = {1042}
+T.RT_263 = {
   AttrName = "BonusDamage",
   Type = "Thunder",
   Value = "#1"
 }
-T.RT_262 = {1044}
-T.RT_263 = {
+T.RT_264 = {1044}
+T.RT_265 = {
   AttrName = "BonusDamage",
   Type = "Wind",
   Value = "#1"
 }
-T.RT_264 = {
-  [1] = T.RT_263
-}
-T.RT_265 = {1043}
 T.RT_266 = {
+  [1] = T.RT_265
+}
+T.RT_267 = {1043}
+T.RT_268 = {
   AttrName = "DamageRate",
   RateZone = "Almighty",
   Value = 0.06
 }
-T.RT_267 = {10, 180130}
-T.RT_268 = {180131}
-T.RT_269 = {180132}
-T.RT_270 = {180133}
-T.RT_271 = {180134}
-T.RT_272 = {HeavyAttack = 180221}
-T.RT_273 = {
+T.RT_269 = {10, 180130}
+T.RT_270 = {180131}
+T.RT_271 = {180132}
+T.RT_272 = {180133}
+T.RT_273 = {180134}
+T.RT_274 = {
+  AttrName = "BonusDamage",
+  Type = "Wind",
+  Value = 0.2
+}
+T.RT_275 = {180130}
+T.RT_276 = {HeavyAttack = 180221}
+T.RT_277 = {
   20,
   41,
   49
 }
-T.RT_274 = {Rate = 0.5}
-T.RT_275 = {
+T.RT_278 = {Rate = 0.5}
+T.RT_279 = {
   1,
   0.2,
   0,
   0
 }
-T.RT_276 = {Default = 0.65}
-T.RT_277 = {Default = 20, FresnelColor = 20}
-T.RT_278 = {
-  FresnelColor = T.RT_275,
-  FresnelColorRange = T.RT_276,
-  FresnelColorStrength = T.RT_277
+T.RT_280 = {Default = 0.65}
+T.RT_281 = {Default = 20, FresnelColor = 20}
+T.RT_282 = {
+  FresnelColor = T.RT_279,
+  FresnelColorRange = T.RT_280,
+  FresnelColorStrength = T.RT_281
 }
-T.RT_279 = {"Invincible"}
-T.RT_280 = {
+T.RT_283 = {"Invincible"}
+T.RT_284 = {
   "InvincibleUI"
 }
-T.RT_281 = {
-  AttrName = "WaterDamagedRate",
-  Value = 4
-}
-T.RT_282 = {
-  AttrName = "FireDamagedRate",
-  Value = -0.5
-}
-T.RT_283 = {
-  AttrName = "ThunderDamagedRate",
-  Value = -0.5
-}
-T.RT_284 = {
-  AttrName = "WindDamagedRate",
-  Value = -0.5
-}
 T.RT_285 = {
-  AttrName = "FireDamagedRate",
+  AttrName = "WaterDamagedRate",
   Value = 4
 }
 T.RT_286 = {
-  AttrName = "WaterDamagedRate",
+  AttrName = "FireDamagedRate",
   Value = -0.5
 }
 T.RT_287 = {
   AttrName = "ThunderDamagedRate",
-  Value = 4
+  Value = -0.5
 }
 T.RT_288 = {
   AttrName = "WindDamagedRate",
-  Value = 4
+  Value = -0.5
 }
 T.RT_289 = {
-  AttrName = "LightDamagedRate",
+  AttrName = "FireDamagedRate",
   Value = 4
 }
 T.RT_290 = {
-  AttrName = "DarkDamagedRate",
+  AttrName = "WaterDamagedRate",
   Value = -0.5
 }
 T.RT_291 = {
-  AttrName = "DarkDamagedRate",
+  AttrName = "ThunderDamagedRate",
   Value = 4
 }
 T.RT_292 = {
+  AttrName = "WindDamagedRate",
+  Value = 4
+}
+T.RT_293 = {
+  AttrName = "LightDamagedRate",
+  Value = 4
+}
+T.RT_294 = {
+  AttrName = "DarkDamagedRate",
+  Value = -0.5
+}
+T.RT_295 = {
+  AttrName = "DarkDamagedRate",
+  Value = 4
+}
+T.RT_296 = {
   AttrName = "LightDamagedRate",
   Value = -0.5
 }
-T.RT_293 = {Value = -1}
-T.RT_294 = {
+T.RT_297 = {Value = -1}
+T.RT_298 = {
   AuraRange = 2000,
   BuffId = 2010102,
   Camp = "OtherFriend"
 }
-T.RT_295 = {
-  [1] = T.RT_294
-}
-T.RT_296 = {Value = -0.01}
-T.RT_297 = {Value = -0.02}
-T.RT_298 = {Value = -0.04}
 T.RT_299 = {
+  [1] = T.RT_298
+}
+T.RT_300 = {Value = -0.01}
+T.RT_301 = {Value = -0.02}
+T.RT_302 = {Value = -0.04}
+T.RT_303 = {
   BaseAttr = "MaxES",
   Condition = 2010211,
-  DamageTag = T.RT_70,
+  DamageTag = T.RT_72,
   Interval = 3,
   Rate = 0.3,
   Type = "AddShield"
 }
-T.RT_300 = {
-  [1] = T.RT_299
+T.RT_304 = {
+  [1] = T.RT_303
 }
-T.RT_301 = {
+T.RT_305 = {
   AttrName = "DamageRate",
   DamageTag = "Melee",
   RateZone = "Normal",
   Value = "#1"
 }
-T.RT_302 = {
-  [1] = T.RT_301
+T.RT_306 = {
+  [1] = T.RT_305
 }
-T.RT_303 = {
+T.RT_307 = {
+  AttrName = "SkillIntensity",
+  Rate = 0.3
+}
+T.RT_308 = {
+  [1] = T.RT_307
+}
+T.RT_309 = {
   [5] = 2010004
 }
-T.RT_304 = {
+T.RT_310 = {
   AttrName = "WeaponCRIModifierRate",
   Stackable = 1,
   Value = "#1"
 }
-T.RT_305 = {
-  [1] = T.RT_304
-}
-T.RT_306 = {Value = -0.1}
-T.RT_307 = {
-  AttrName = "WeaponCRDModifierRate",
-  Value = 1
-}
-T.RT_308 = {
-  AttrName = "SkillIntensity",
-  Rate = 1
-}
-T.RT_309 = {
-  AttrName = "DamageRate",
-  IndividualRateZone = 1,
-  Value = -0.12
-}
-T.RT_310 = {
-  AttrName = "WeaponCRIModifierRate",
-  Value = 1
-}
 T.RT_311 = {
-  AttrName = "DamageRate",
-  RateZone = "Abyss",
-  Value = 0.1
+  [1] = T.RT_310
 }
 T.RT_312 = {
-  [1] = T.RT_311
-}
-T.RT_313 = {
-  AttrName = "StrongValue",
-  Value = 0.15
-}
-T.RT_314 = {
-  [1] = T.RT_313
-}
-T.RT_315 = {
-  AttrName = "DamageRate",
-  RateZone = "Abyss",
-  Value = 0.5
-}
-T.RT_316 = {
-  [1] = T.RT_315
-}
-T.RT_317 = {AttrName = "ATK", Rate = -1.5}
-T.RT_318 = {AttrName = "ATK", Rate = 0.05}
-T.RT_319 = {
-  [1] = T.RT_318
-}
-T.RT_320 = {
-  AttrName = "DamageRate",
-  RateZone = "Rouge",
-  Value = 0.5
-}
-T.RT_321 = {
-  AttrName = "DamageRate",
-  RateZone = "Rouge",
-  Value = 0.75
-}
-T.RT_322 = {
-  [1] = T.RT_321
-}
-T.RT_323 = {
-  AttrName = "DamageRate",
-  RateZone = "Abyss",
-  Value = 0.05
-}
-T.RT_324 = {
-  [1] = T.RT_323
-}
-T.RT_325 = {
-  AttrName = "DamageRate",
-  RateZone = "Rouge",
-  Value = 1
-}
-T.RT_326 = {
-  AttrName = "SkillIntensity",
-  Rate = 1.5
-}
-T.RT_327 = {
-  [1] = T.RT_326
-}
-T.RT_328 = {
   AttrName = "MultiShootModifierRate",
   Stackable = 1,
   Value = "#1"
 }
-T.RT_329 = {
-  [1] = T.RT_328
+T.RT_313 = {
+  [1] = T.RT_312
 }
-T.RT_330 = {1023}
+T.RT_314 = {1023}
+T.RT_315 = {Value = -0.1}
+T.RT_316 = {
+  AttrName = "WeaponCRDModifierRate",
+  Value = 1
+}
+T.RT_317 = {
+  AttrName = "SkillIntensity",
+  Rate = 1
+}
+T.RT_318 = {
+  AttrName = "DamageRate",
+  IndividualRateZone = 1,
+  Value = -0.12
+}
+T.RT_319 = {
+  AttrName = "WeaponCRIModifierRate",
+  Value = 1
+}
+T.RT_320 = {
+  AttrName = "DamageRate",
+  RateZone = "Abyss",
+  Value = 0.1
+}
+T.RT_321 = {
+  [1] = T.RT_320
+}
+T.RT_322 = {
+  AttrName = "StrongValue",
+  Value = 0.15
+}
+T.RT_323 = {
+  [1] = T.RT_322
+}
+T.RT_324 = {
+  AttrName = "DamageRate",
+  RateZone = "Abyss",
+  Value = 0.5
+}
+T.RT_325 = {
+  [1] = T.RT_324
+}
+T.RT_326 = {AttrName = "ATK", Rate = -1.5}
+T.RT_327 = {AttrName = "ATK", Rate = 0.05}
+T.RT_328 = {
+  [1] = T.RT_327
+}
+T.RT_329 = {
+  AttrName = "DamageRate",
+  RateZone = "Rouge",
+  Value = 0.5
+}
+T.RT_330 = {
+  AttrName = "DamageRate",
+  RateZone = "Rouge",
+  Value = 0.75
+}
 T.RT_331 = {
+  [1] = T.RT_330
+}
+T.RT_332 = {
+  AttrName = "DamageRate",
+  RateZone = "Abyss",
+  Value = 0.05
+}
+T.RT_333 = {
+  [1] = T.RT_332
+}
+T.RT_334 = {
+  AttrName = "DamageRate",
+  RateZone = "Rouge",
+  Value = 1
+}
+T.RT_335 = {
+  AttrName = "SkillIntensity",
+  Rate = 1.5
+}
+T.RT_336 = {
+  [1] = T.RT_335
+}
+T.RT_337 = {
   AttrName = "SkillSpeed",
   Rate = 0.2,
   Stackable = 1
 }
-T.RT_332 = {
-  [1] = T.RT_331
+T.RT_338 = {
+  [1] = T.RT_337
 }
-T.RT_333 = {600012}
-T.RT_334 = {
+T.RT_339 = {600012}
+T.RT_340 = {
   AttrName = "DamageRate",
   DamageTag = "Skill",
   RateZone = "Normal",
   Stackable = 1,
   Value = "#1"
 }
-T.RT_335 = {
+T.RT_341 = {
+  [1] = T.RT_212
+}
+T.RT_342 = {
   AttrName = "SkillEfficiency",
   Rate = "#1"
 }
-T.RT_336 = {
-  [1] = T.RT_335
+T.RT_343 = {
+  [1] = T.RT_342
 }
-T.RT_337 = {1004}
-T.RT_338 = {20, 41}
-T.RT_339 = {20, 22}
-T.RT_340 = {210102}
-T.RT_341 = {20, 210101}
-T.RT_342 = {
+T.RT_344 = {1004}
+T.RT_345 = {
+  [1] = T.RT_206
+}
+T.RT_346 = {20, 41}
+T.RT_347 = {20, 22}
+T.RT_348 = {210102}
+T.RT_349 = {20, 210101}
+T.RT_350 = {
   AllowSkillIntensity = 1,
-  DamageTag = T.RT_250,
+  DamageTag = T.RT_252,
   DamageType = "Water",
   Immediately = 1,
   Interval = 2,
@@ -1026,168 +1055,186 @@ T.RT_342 = {
   Stackable = 1,
   Type = "Dot"
 }
-T.RT_343 = {
-  [1] = T.RT_342
+T.RT_351 = {
+  [1] = T.RT_350
 }
-T.RT_344 = {
+T.RT_352 = {
   ["210189"] = "ShuimuDot_210189",
   ParamType = "ShuimuDot"
 }
-T.RT_345 = {
-  [1] = T.RT_165
+T.RT_353 = {
+  [1] = T.RT_166
 }
-T.RT_346 = {
+T.RT_354 = {
   AttrName = "DamageRate",
   RateZone = "Almighty",
   Value = 0.4
 }
-T.RT_347 = {
-  [1] = T.RT_346
+T.RT_355 = {
+  [1] = T.RT_354
 }
-T.RT_348 = {
+T.RT_356 = {
   AttrName = "WalkSpeedModifier",
   Value = 0.2
 }
-T.RT_349 = {
+T.RT_357 = {
   AttrName = "SlideVelocityModifier",
   Value = 0.2
 }
-T.RT_350 = {
+T.RT_358 = {
   AttrName = "BulletJumpVelocityModifier",
   Value = 0.2
 }
-T.RT_351 = {
+T.RT_359 = {
   AttrName = "JumpVelocityModifier",
   Value = 0.2
 }
-T.RT_352 = {
-  [1] = T.RT_348,
-  [2] = T.RT_349,
-  [3] = T.RT_350,
-  [4] = T.RT_351
+T.RT_360 = {
+  [1] = T.RT_356,
+  [2] = T.RT_357,
+  [3] = T.RT_358,
+  [4] = T.RT_359
 }
-T.RT_353 = {AttrName = "FakeHpRate", Value = 0.01}
-T.RT_354 = {
+T.RT_361 = {AttrName = "FakeHpRate", Value = 0.01}
+T.RT_362 = {
   AttrName = "DamageRate",
   RateZone = "Rouge",
   Value = 0.2
 }
-T.RT_355 = {
-  [1] = T.RT_354
+T.RT_363 = {
+  [1] = T.RT_362
 }
-T.RT_356 = {11, 21103010}
-T.RT_357 = {220121}
-T.RT_358 = {
+T.RT_364 = {11, 21103010}
+T.RT_365 = {220121}
+T.RT_366 = {
   AttrName = "SkillSpeed",
   Rate = "#1",
   Stackable = 1
 }
-T.RT_359 = {1024}
-T.RT_360 = {Default = 30, FresnelColor = 30}
-T.RT_361 = {1022}
-T.RT_362 = {
-  [1] = T.RT_131
+T.RT_367 = {1024}
+T.RT_368 = {Default = 30, FresnelColor = 30}
+T.RT_369 = {21, 41}
+T.RT_370 = {1022}
+T.RT_371 = {
+  [1] = T.RT_133
 }
-T.RT_363 = {
+T.RT_372 = {
   AttrName = "SkillIntensity",
   RateUseValue = 1,
   SupLimitRate = 1.2
 }
-T.RT_364 = {240121}
-T.RT_365 = {
+T.RT_373 = {10, 240121}
+T.RT_374 = {240121}
+T.RT_375 = {
   0.7,
   0.95,
   1,
   1
 }
-T.RT_366 = {Default = 3, FresnelColor = 3}
-T.RT_367 = {
-  FresnelColor = T.RT_365,
-  FresnelColorRange = T.RT_143,
-  FresnelColorStrength = T.RT_366
+T.RT_376 = {Default = 3, FresnelColor = 3}
+T.RT_377 = {
+  FresnelColor = T.RT_375,
+  FresnelColorRange = T.RT_145,
+  FresnelColorStrength = T.RT_376
 }
-T.RT_368 = {
+T.RT_378 = {
   3001,
   240122,
   240123
 }
-T.RT_369 = {
-  [1] = T.RT_358
+T.RT_379 = {
+  [1] = T.RT_366
 }
-T.RT_370 = {240133}
-T.RT_371 = {11, 60}
-T.RT_372 = {41}
-T.RT_373 = {11, 61}
-T.RT_374 = {6000213}
-T.RT_375 = {11, 62}
-T.RT_376 = {30, 30401}
-T.RT_377 = {30402, 30407}
-T.RT_378 = {304000001}
-T.RT_379 = {30, 30402}
-T.RT_380 = {30401, 30407}
-T.RT_381 = {304000002}
-T.RT_382 = {30, 30407}
-T.RT_383 = {30401, 30402}
-T.RT_384 = {304000004}
-T.RT_385 = {Rate = 0.2}
-T.RT_386 = {
+T.RT_380 = {240133}
+T.RT_381 = {11, 60}
+T.RT_382 = {41}
+T.RT_383 = {11, 61}
+T.RT_384 = {6000213}
+T.RT_385 = {11, 62}
+T.RT_386 = {30, 30401}
+T.RT_387 = {30402, 30407}
+T.RT_388 = {304000001}
+T.RT_389 = {30, 30402}
+T.RT_390 = {30401, 30407}
+T.RT_391 = {304000002}
+T.RT_392 = {30, 30407}
+T.RT_393 = {30401, 30402}
+T.RT_394 = {304000004}
+T.RT_395 = {Rate = 0.2}
+T.RT_396 = {
   [1010101] = 1019801
 }
-T.RT_387 = {310111}
-T.RT_388 = {21, 310111}
-T.RT_389 = {310101}
-T.RT_390 = {
+T.RT_397 = {310111}
+T.RT_398 = {21, 310111}
+T.RT_399 = {310101}
+T.RT_400 = {
   [310101] = 310111,
   [310102] = 310121
 }
-T.RT_391 = {
+T.RT_401 = {
   "Attack",
   "FallAttack",
   "HeavyAttack",
   "SlideAttack"
 }
-T.RT_392 = {
+T.RT_402 = {
   DotDelay = 1.5,
   Interval = 1,
   Type = "SpChange",
   Value = -20
 }
-T.RT_393 = {
-  [1] = T.RT_392
+T.RT_403 = {
+  [1] = T.RT_402
 }
-T.RT_394 = {Attack = "Fire"}
-T.RT_395 = {
-  [310201] = 310211
+T.RT_404 = {"Move", "Hit"}
+T.RT_405 = {Attack = "Fire"}
+T.RT_406 = {
+  [310201] = 310211,
+  [310212] = 310211
 }
-T.RT_396 = {
+T.RT_407 = {
   DotDelay = 0.5,
   Interval = 1,
   Type = "SpChange",
   Value = -24
 }
-T.RT_397 = {
-  [1] = T.RT_396
+T.RT_408 = {
+  [1] = T.RT_407
 }
-T.RT_398 = {
+T.RT_409 = {
+  [1] = 310222
+}
+T.RT_410 = {
   AttrName = "DamageRate",
   RateZone = "Almighty",
   Value = 0.6
 }
-T.RT_399 = {
-  [1] = T.RT_398
+T.RT_411 = {
+  [1] = T.RT_410
 }
-T.RT_400 = {Default = 1.5, FresnelColor = 1.5}
-T.RT_401 = {
+T.RT_412 = {
+  [1] = 310224
+}
+T.RT_413 = {
+  AttrName = "DamageRate",
+  RateZone = "Normal",
+  Value = 2
+}
+T.RT_414 = {
+  [1] = T.RT_413
+}
+T.RT_415 = {Default = 1.5, FresnelColor = 1.5}
+T.RT_416 = {
   AttrName = "MoveSpeedAddRate",
   Value = -0.6
 }
-T.RT_402 = {
-  [1] = T.RT_401
+T.RT_417 = {
+  [1] = T.RT_416
 }
-T.RT_403 = {21, 42}
-T.RT_404 = {310321}
-T.RT_405 = {11, 70}
-T.RT_406 = {
+T.RT_418 = {21, 42}
+T.RT_419 = {310321}
+T.RT_420 = {11, 70}
+T.RT_421 = {
   "ESecondJump",
   "EWallJump",
   "EBulletJump",
@@ -1195,166 +1242,192 @@ T.RT_406 = {
   "EFlipEaves",
   "EFirstJumpOrImpending"
 }
-T.RT_407 = {"Stealth"}
-T.RT_408 = {"HotUI"}
-T.RT_409 = {320102}
-T.RT_410 = {Attack = "Skill1"}
-T.RT_411 = {AttrName = "ATK", Rate = 0.45}
-T.RT_412 = {
-  [1] = T.RT_411
+T.RT_422 = {"Stealth"}
+T.RT_423 = {"HotUI"}
+T.RT_424 = {320102}
+T.RT_425 = {Attack = "Skill1"}
+T.RT_426 = {
+  DotDelay = 2,
+  Interval = 1,
+  Type = "SpChange",
+  Value = -20
 }
-T.RT_413 = {
+T.RT_427 = {
+  [1] = T.RT_426
+}
+T.RT_428 = {
+  "LandHeavy",
+  "Hit",
+  "Crouch",
+  "Slide",
+  "Avoid",
+  "Interactive",
+  "Seating"
+}
+T.RT_429 = {
+  AttrName = "DamageRate",
+  RateZone = "Almighty",
+  Value = 0.5
+}
+T.RT_430 = {
+  [1] = T.RT_429
+}
+T.RT_431 = {AttrName = "ATK", Rate = 0.45}
+T.RT_432 = {
+  [1] = T.RT_431
+}
+T.RT_433 = {
   AttrName = "MultiShootModifierRate",
   Value = "#1"
 }
-T.RT_414 = {
-  [1] = T.RT_413
+T.RT_434 = {
+  [1] = T.RT_433
 }
-T.RT_415 = {AttrName = "SkillSpeed", Rate = 0.8}
-T.RT_416 = {
+T.RT_435 = {AttrName = "SkillSpeed", Rate = 0.8}
+T.RT_436 = {
   AttrName = "DamagedRate",
   RateZone = "Level",
   Value = 0.5
 }
-T.RT_417 = {
-  [1] = T.RT_416
+T.RT_437 = {
+  [1] = T.RT_436
 }
-T.RT_418 = {600000901}
-T.RT_419 = {
+T.RT_438 = {600000901}
+T.RT_439 = {
   AttrName = "MaxHp",
   Rate = 0.3,
   Stackable = 1
 }
-T.RT_420 = {
-  [1] = T.RT_419
+T.RT_440 = {
+  [1] = T.RT_439
 }
-T.RT_421 = {
+T.RT_441 = {
   AttrName = "DEF",
   Rate = 0.45,
   Stackable = 1
 }
-T.RT_422 = {
+T.RT_442 = {
   AttrName = "ATK",
   Rate = 0.3,
   Stackable = 1
 }
-T.RT_423 = {
-  [1] = T.RT_422
+T.RT_443 = {
+  [1] = T.RT_442
 }
-T.RT_424 = {
+T.RT_444 = {
   AttrName = "MaxES",
   Rate = 0.4,
   Stackable = 1
 }
-T.RT_425 = {6000101}
-T.RT_426 = {
+T.RT_445 = {6000101}
+T.RT_446 = {
   Char = "Mon_Strong_Single"
 }
-T.RT_427 = {6000102}
-T.RT_428 = {6000103}
-T.RT_429 = {6000104}
-T.RT_430 = {6000105}
-T.RT_431 = {6000106}
-T.RT_432 = {6000107}
-T.RT_433 = {6000108}
-T.RT_434 = {6000109}
-T.RT_435 = {6000110}
-T.RT_436 = {6000111}
-T.RT_437 = {6000112}
-T.RT_438 = {6000113}
-T.RT_439 = {
+T.RT_447 = {6000102}
+T.RT_448 = {6000103}
+T.RT_449 = {6000104}
+T.RT_450 = {6000105}
+T.RT_451 = {6000106}
+T.RT_452 = {6000107}
+T.RT_453 = {6000108}
+T.RT_454 = {6000109}
+T.RT_455 = {6000110}
+T.RT_456 = {6000111}
+T.RT_457 = {6000112}
+T.RT_458 = {6000113}
+T.RT_459 = {
   AttrName = "DEF",
   Rate = 0.25,
   Stackable = 1
 }
-T.RT_440 = {
+T.RT_460 = {
   AttrName = "ATK",
   Rate = 0.25,
   Stackable = 1
 }
-T.RT_441 = {
+T.RT_461 = {
   AttrName = "DEF",
   Rate = 0.2,
   Stackable = 1
 }
-T.RT_442 = {
-  [1] = T.RT_147,
-  [2] = T.RT_441
+T.RT_462 = {
+  [1] = T.RT_148,
+  [2] = T.RT_461
 }
-T.RT_443 = {
+T.RT_463 = {
   AttrName = "ATK",
   Rate = 0.45,
   Stackable = 1
 }
-T.RT_444 = {
-  [1] = T.RT_443
+T.RT_464 = {
+  [1] = T.RT_463
 }
-T.RT_445 = {
+T.RT_465 = {
   AttrName = "MaxHp",
   Rate = 0.9,
   Stackable = 1
 }
-T.RT_446 = {
-  [1] = T.RT_445
+T.RT_466 = {
+  [1] = T.RT_465
 }
-T.RT_447 = {
+T.RT_467 = {
   AttrName = "DEF",
   Rate = 0.3,
   Stackable = 1
 }
-T.RT_448 = {
+T.RT_468 = {
   AttrName = "ATK",
   Rate = 0.5,
   Stackable = 1
 }
-T.RT_449 = {
-  [1] = T.RT_448
+T.RT_469 = {
+  [1] = T.RT_468
 }
-T.RT_450 = {
+T.RT_470 = {
   AttrName = "ATK",
   Rate = 1,
   Stackable = 1
 }
-T.RT_451 = {
+T.RT_471 = {
   AttrName = "DEF",
   Rate = 1,
   Stackable = 1
 }
-T.RT_452 = {
+T.RT_472 = {
   AttrName = "MaxHp",
   Rate = 1,
   Stackable = 1
 }
-T.RT_453 = {
+T.RT_473 = {
   AttrName = "MaxES",
   Rate = 1,
   Stackable = 1
 }
-T.RT_454 = {
-  [1] = T.RT_450,
-  [2] = T.RT_451,
-  [3] = T.RT_452,
-  [4] = T.RT_453
+T.RT_474 = {
+  [1] = T.RT_470,
+  [2] = T.RT_471,
+  [3] = T.RT_472,
+  [4] = T.RT_473
 }
-T.RT_455 = {
+T.RT_475 = {
   AttrName = "ATK",
   Rate = 1.5,
   Stackable = 1
 }
-T.RT_456 = {
-  [1] = T.RT_455
+T.RT_476 = {
+  [1] = T.RT_475
 }
-T.RT_457 = {
+T.RT_477 = {
   AttrName = "MaxHp",
   Rate = 0.25,
   Stackable = 1
 }
-T.RT_458 = {
+T.RT_478 = {
   AttrName = "MaxES",
   Rate = 0.25,
   Stackable = 1
 }
-T.RT_459 = {
+T.RT_479 = {
   BaseAttr = "MaxHp",
   DamageTag = T.RT_13,
   DamageType = "TrueDamage",
@@ -1362,161 +1435,162 @@ T.RT_459 = {
   Rate = 0.1,
   Type = "Dot"
 }
-T.RT_460 = {
-  [1] = T.RT_459
+T.RT_480 = {
+  [1] = T.RT_479
 }
-T.RT_461 = {
+T.RT_481 = {
   AttrName = "DamageRate",
   RateZone = "Normal",
   Value = 0.15
 }
-T.RT_462 = {
-  [1] = T.RT_461
+T.RT_482 = {
+  [1] = T.RT_481
 }
-T.RT_463 = {
+T.RT_483 = {
   AttrName = "DamageRate",
   RateZone = "Normal",
   Value = -0.15
 }
-T.RT_464 = {
-  [1] = T.RT_463
+T.RT_484 = {
+  [1] = T.RT_483
 }
-T.RT_465 = {AttrName = "ATK", Rate = 0.1}
-T.RT_466 = {
-  [1] = T.RT_465
+T.RT_485 = {AttrName = "ATK", Rate = 0.1}
+T.RT_486 = {
+  [1] = T.RT_485
 }
-T.RT_467 = {4020118}
-T.RT_468 = {
+T.RT_487 = {4020118}
+T.RT_488 = {
   AttrName = "DamageRate",
   RateZone = "Normal",
   Value = 0.5
 }
-T.RT_469 = {
+T.RT_489 = {
   AttrName = "MoveSpeedAddRate",
   Value = 0.5
 }
-T.RT_470 = {40201001}
-T.RT_471 = {40201002}
-T.RT_472 = {40201009}
-T.RT_473 = {40201006}
-T.RT_474 = {
+T.RT_490 = {40201001}
+T.RT_491 = {40201002}
+T.RT_492 = {40201009}
+T.RT_493 = {40201006}
+T.RT_494 = {
   AttrName = "DamageRate",
   RateZone = "Normal",
   Stackable = 1,
   ValueUseValue = 1
 }
-T.RT_475 = {
-  [1] = T.RT_474
+T.RT_495 = {
+  [1] = T.RT_494
 }
-T.RT_476 = {
+T.RT_496 = {
   AttrName = "WalkSpeedModifier",
   Value = 0.25
 }
-T.RT_477 = {
+T.RT_497 = {
   AttrName = "SlideVelocityModifier",
   Value = 0.25
 }
-T.RT_478 = {
+T.RT_498 = {
   AttrName = "BulletJumpVelocityModifier",
   Value = 0.25
 }
-T.RT_479 = {
+T.RT_499 = {
   AttrName = "JumpVelocityModifier",
   Value = 0.25
 }
-T.RT_480 = {
-  [1] = T.RT_476,
-  [2] = T.RT_477,
-  [3] = T.RT_478,
-  [4] = T.RT_479
+T.RT_500 = {
+  [1] = T.RT_496,
+  [2] = T.RT_497,
+  [3] = T.RT_498,
+  [4] = T.RT_499
 }
-T.RT_481 = {
+T.RT_501 = {
   Interval = 1,
   Type = "SpChange",
   Value = -6
 }
-T.RT_482 = {
-  [1] = T.RT_481
+T.RT_502 = {
+  [1] = T.RT_501
 }
-T.RT_483 = {410324}
-T.RT_484 = {
+T.RT_503 = {410324}
+T.RT_504 = {
   AttrName = "SkillSpeed",
   Rate = 0.04,
   Stackable = 1
 }
-T.RT_485 = {
-  [410321] = T.RT_293
+T.RT_505 = {
+  [410321] = T.RT_297
 }
-T.RT_486 = {AttrName = "DEF", Rate = "#1"}
-T.RT_487 = {
-  [1] = T.RT_486
+T.RT_506 = {AttrName = "DEF", Rate = "#1"}
+T.RT_507 = {
+  [1] = T.RT_506
 }
-T.RT_488 = {420102}
-T.RT_489 = {
+T.RT_508 = {420111}
+T.RT_509 = {420102}
+T.RT_510 = {
   Interval = 3,
   Type = "SpChange",
   Value = 1
 }
-T.RT_490 = {
-  [1] = T.RT_489
+T.RT_511 = {
+  [1] = T.RT_510
 }
-T.RT_491 = {2000}
-T.RT_492 = {5000010}
-T.RT_493 = {Rate = 1}
-T.RT_494 = {2105}
-T.RT_495 = {"Controlled"}
-T.RT_496 = {
+T.RT_512 = {2000}
+T.RT_513 = {5000010}
+T.RT_514 = {Rate = 1}
+T.RT_515 = {2105}
+T.RT_516 = {"Controlled"}
+T.RT_517 = {
   "Dot",
   "PhantomAvoid"
 }
-T.RT_497 = {
-  DamageTag = T.RT_496,
+T.RT_518 = {
+  DamageTag = T.RT_517,
   Interval = 1,
   Rate = 0.8,
   Type = "Dot"
 }
-T.RT_498 = {
-  [1] = T.RT_497
+T.RT_519 = {
+  [1] = T.RT_518
 }
-T.RT_499 = {600503}
-T.RT_500 = {
+T.RT_520 = {600503}
+T.RT_521 = {
   AttrName = "SlideVelocityModifier",
   Value = 0.5
 }
-T.RT_501 = {
+T.RT_522 = {
   AttrName = "BulletJumpVelocityModifier",
   Value = 0.5
 }
-T.RT_502 = {
+T.RT_523 = {
   AttrName = "JumpVelocityModifier",
   Value = 0.5
 }
-T.RT_503 = {
-  [1] = T.RT_160,
-  [2] = T.RT_500,
-  [3] = T.RT_501,
-  [4] = T.RT_502
+T.RT_524 = {
+  [1] = T.RT_161,
+  [2] = T.RT_521,
+  [3] = T.RT_522,
+  [4] = T.RT_523
 }
-T.RT_504 = {6000}
-T.RT_505 = {
+T.RT_525 = {6000}
+T.RT_526 = {
   AttrName = "BulletJumpVelocityModifier",
   Value = 1.5
 }
-T.RT_506 = {
-  [1] = T.RT_160,
-  [2] = T.RT_500,
-  [3] = T.RT_505,
-  [4] = T.RT_502
+T.RT_527 = {
+  [1] = T.RT_161,
+  [2] = T.RT_521,
+  [3] = T.RT_526,
+  [4] = T.RT_523
 }
-T.RT_507 = {
+T.RT_528 = {
   40,
   41,
   42,
   43,
   44
 }
-T.RT_508 = {600000802}
-T.RT_509 = {
+T.RT_529 = {600000802}
+T.RT_530 = {
   "FallAttack",
   "HeavyAttack",
   "SlideAttack",
@@ -1527,44 +1601,44 @@ T.RT_509 = {
   "HeavyShooting",
   "Reload"
 }
-T.RT_510 = {
+T.RT_531 = {
   AttrName = "FlySpeedModifier",
   Value = -0.5
 }
-T.RT_511 = {
+T.RT_532 = {
   AttrName = "ATK",
   Rate = 0.1,
   Stackable = 1
 }
-T.RT_512 = {
+T.RT_533 = {
   AttrName = "MaxHp",
   Rate = 3.5,
   Stackable = 1
 }
-T.RT_513 = {
+T.RT_534 = {
   AttrName = "MaxES",
   Rate = 3.5,
   Stackable = 1
 }
-T.RT_514 = {
-  [1] = T.RT_511,
-  [2] = T.RT_512,
-  [3] = T.RT_513
+T.RT_535 = {
+  [1] = T.RT_532,
+  [2] = T.RT_533,
+  [3] = T.RT_534
 }
-T.RT_515 = {Value = "#2"}
-T.RT_516 = {10, 510103}
-T.RT_517 = {
+T.RT_536 = {Value = "#2"}
+T.RT_537 = {10, 510103}
+T.RT_538 = {
   10.88886,
   2.91666,
   20,
   0
 }
-T.RT_518 = {
-  FresnelColor = T.RT_517,
-  FresnelColorRange = T.RT_243,
-  FresnelColorStrength = T.RT_400
+T.RT_539 = {
+  FresnelColor = T.RT_538,
+  FresnelColorRange = T.RT_245,
+  FresnelColorStrength = T.RT_415
 }
-T.RT_519 = {
+T.RT_540 = {
   510106,
   510108,
   510109,
@@ -1572,42 +1646,42 @@ T.RT_519 = {
   510111,
   510112
 }
-T.RT_520 = {510102}
-T.RT_521 = {
+T.RT_541 = {510102}
+T.RT_542 = {
   "Stealth",
   "Translucency"
 }
-T.RT_522 = {10, 510221}
-T.RT_523 = {510201}
-T.RT_524 = {
+T.RT_543 = {10, 510221}
+T.RT_544 = {510201}
+T.RT_545 = {
   "FallAttack",
   "HeavyAttack",
   "SlideAttack",
   "Attack"
 }
-T.RT_525 = {530121}
-T.RT_526 = {530102}
-T.RT_527 = {11, 540101}
-T.RT_528 = {
+T.RT_546 = {530121}
+T.RT_547 = {530102}
+T.RT_548 = {11, 540101}
+T.RT_549 = {
   EffectId = 540112,
   Immediately = 1,
   Interval = 1,
   Type = "SkillEffect"
 }
-T.RT_529 = {
-  [1] = T.RT_528
+T.RT_550 = {
+  [1] = T.RT_549
 }
-T.RT_530 = {
+T.RT_551 = {
   AllowSkillRange = 1,
   AuraRange = 600,
   BuffId = 540112,
   Camp = "Enemy"
 }
-T.RT_531 = {540111}
-T.RT_532 = {
+T.RT_552 = {540111}
+T.RT_553 = {
   AllowSkillIntensity = 1,
   Condition = 2,
-  DamageTag = T.RT_70,
+  DamageTag = T.RT_72,
   DefaultHealFX = 1,
   Immediately = 1,
   Interval = 1,
@@ -1615,84 +1689,88 @@ T.RT_532 = {
   Type = "Hot",
   Value = 3
 }
-T.RT_533 = {
-  [1] = T.RT_532
+T.RT_554 = {
+  [1] = T.RT_553
 }
-T.RT_534 = {540121}
-T.RT_535 = {540123}
-T.RT_536 = {540201}
-T.RT_537 = {540202}
-T.RT_538 = {600000103}
-T.RT_539 = {600010}
-T.RT_540 = {AttrName = "SkillSpeed", Rate = 0.4}
-T.RT_541 = {
+T.RT_555 = {540121}
+T.RT_556 = {540123}
+T.RT_557 = {540201}
+T.RT_558 = {540202}
+T.RT_559 = {600000103}
+T.RT_560 = {600010}
+T.RT_561 = {AttrName = "SkillSpeed", Rate = 0.4}
+T.RT_562 = {
   Char = "Mon_Strong_Double"
 }
-T.RT_542 = {
+T.RT_563 = {
   Char = "Mon_Strong_Tripple"
 }
-T.RT_543 = {
+T.RT_564 = {
   AttrName = "DamagedRate",
   IndividualRateZone = 1,
   Value = 0.5
 }
-T.RT_544 = {
+T.RT_565 = {
   41,
   42,
   43,
   44
 }
-T.RT_545 = {44}
-T.RT_546 = {2102}
-T.RT_547 = {11, 1000}
-T.RT_548 = {41, 43}
-T.RT_549 = {
+T.RT_566 = {44}
+T.RT_567 = {2102}
+T.RT_568 = {11, 1000}
+T.RT_569 = {41, 43}
+T.RT_570 = {
   50,
   7.0434,
   2.06,
   1
 }
-T.RT_550 = {
-  DMMIColor = T.RT_549,
+T.RT_571 = {
+  DMMIColor = T.RT_570,
   DMMILineWidth = 0.5
 }
-T.RT_551 = {
+T.RT_572 = {
   ParamType = "Invisibility",
   Priority = 1
 }
-T.RT_552 = {800201}
-T.RT_553 = {AttrName = "MaxES", Rate = "#1"}
-T.RT_554 = {AttrName = "DEF", Rate = "#2"}
-T.RT_555 = {AttrName = "MaxHp", Rate = "#3"}
-T.RT_556 = {40, 41}
-T.RT_557 = {Rate = 0.01}
-T.RT_558 = {
+T.RT_573 = {800201}
+T.RT_574 = {AttrName = "MaxES", Rate = "#1"}
+T.RT_575 = {AttrName = "DEF", Rate = "#2"}
+T.RT_576 = {AttrName = "MaxHp", Rate = "#3"}
+T.RT_577 = {40, 41}
+T.RT_578 = {Rate = 0.01}
+T.RT_579 = {
   "BossMapSkill",
   "0.5",
   "999"
 }
-T.RT_559 = {
+T.RT_580 = {
   41,
   42,
   43
 }
-T.RT_560 = {
+T.RT_581 = {
   "BossLinenDefault",
   "0.5",
   "5"
 }
-T.RT_561 = {
+T.RT_582 = {
   "BossLiecheCannonSkill06",
   "0.5",
   "999"
 }
-T.RT_562 = {
+T.RT_583 = {
   "FallAttack",
   "HeavyAttack",
   "SlideAttack",
   "Skill1",
   "Skill2",
   "Reload"
+}
+T.RT_584 = {
+  AttrName = "MoveSpeedAddRate",
+  Value = 0.3
 }
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
@@ -1728,12 +1806,12 @@ return ReadOnly("Buff", {
         0.359142,
         0
       },
-      FresnelColorRange = T.RT_143,
+      FresnelColorRange = T.RT_145,
       FresnelColorStrength = T.RT_199
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [4] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_CommonBulletJump.BP_Buff_CommonBulletJump",
@@ -1743,7 +1821,7 @@ return ReadOnly("Buff", {
   },
   [5] = {
     AddAttrs = {
-      [1] = T.RT_160
+      [1] = T.RT_161
     },
     AddPassiveEffect = {1},
     BuffId = 5,
@@ -1782,34 +1860,34 @@ return ReadOnly("Buff", {
   [11] = {
     AddAttrs = T.RT_23,
     BuffId = 11,
-    BuffType = T.RT_138,
+    BuffType = T.RT_140,
     BuffTypeImgPath = "Atk_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [12] = {
-    AddAttrs = T.RT_178,
+    AddAttrs = T.RT_179,
     BuffId = 12,
-    BuffType = T.RT_138,
+    BuffType = T.RT_140,
     BuffTypeImgPath = "Def_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [13] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 13,
-    BuffType = T.RT_138,
+    BuffType = T.RT_140,
     BuffTypeImgPath = "Skill_Inten_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [14] = {
-    AddAttrs = T.RT_196,
+    AddAttrs = T.RT_197,
     BuffId = 14,
-    BuffType = T.RT_138,
+    BuffType = T.RT_140,
     BuffTypeImgPath = "Skill_Sustain_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -1818,16 +1896,16 @@ return ReadOnly("Buff", {
   [21] = {
     AddAttrs = T.RT_23,
     BuffId = 21,
-    BuffType = T.RT_339,
+    BuffType = T.RT_347,
     BuffTypeImgPath = "Atk_Down",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [22] = {
-    AddAttrs = T.RT_178,
+    AddAttrs = T.RT_179,
     BuffId = 22,
-    BuffType = T.RT_339,
+    BuffType = T.RT_347,
     BuffTypeImgPath = "Def_Down",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -1841,7 +1919,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 23,
-    BuffType = T.RT_339,
+    BuffType = T.RT_347,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -1877,7 +1955,7 @@ return ReadOnly("Buff", {
   },
   [52] = {
     BuffId = 52,
-    BuffType = T.RT_339,
+    BuffType = T.RT_347,
     BuffTypeImgPath = "Def_Down",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -1910,7 +1988,7 @@ return ReadOnly("Buff", {
       "Interactive",
       "Seating"
     },
-    ReplaceActions = T.RT_410,
+    ReplaceActions = T.RT_425,
     VisualEffects = {274}
   },
   [62] = {
@@ -1997,11 +2075,11 @@ return ReadOnly("Buff", {
     BuffId = 95,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_168
+    VisualEffects = T.RT_169
   },
   [96] = {
     AddAttrs = T.RT_38,
-    BuffDamagedRate = T.RT_197,
+    BuffDamagedRate = T.RT_198,
     BuffId = 96,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
@@ -2096,7 +2174,7 @@ return ReadOnly("Buff", {
       }
     },
     DotDeathSe = 152,
-    FXMID = T.RT_82,
+    FXMID = T.RT_84,
     IsShowInBillboard = true,
     MaxLayer = 6,
     MergeRule1 = "Global",
@@ -2125,7 +2203,7 @@ return ReadOnly("Buff", {
       }
     },
     DotDeathSe = 152,
-    FXMID = T.RT_99,
+    FXMID = T.RT_101,
     IsShowInBillboard = true,
     MaxLayer = 6,
     MergeRule1 = "Global",
@@ -2154,7 +2232,7 @@ return ReadOnly("Buff", {
       }
     },
     DotDeathSe = 152,
-    FXMID = T.RT_120,
+    FXMID = T.RT_122,
     IsShowInBillboard = true,
     MaxLayer = 6,
     MergeRule1 = "Global",
@@ -2183,7 +2261,7 @@ return ReadOnly("Buff", {
       }
     },
     DotDeathSe = 152,
-    FXMID = T.RT_121,
+    FXMID = T.RT_123,
     IsShowInBillboard = true,
     MaxLayer = 6,
     MergeRule1 = "Global",
@@ -2212,7 +2290,7 @@ return ReadOnly("Buff", {
       }
     },
     DotDeathSe = 152,
-    FXMID = T.RT_135,
+    FXMID = T.RT_137,
     IsShowInBillboard = true,
     MaxLayer = 6,
     MergeRule1 = "Global",
@@ -2221,9 +2299,9 @@ return ReadOnly("Buff", {
   },
   [111] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_TriggerMarks.BP_Buff_TriggerMarks",
-    BPVars = T.RT_170,
+    BPVars = T.RT_171,
     BuffId = 111,
-    BuffType = T.RT_171,
+    BuffType = T.RT_172,
     FXMID = T.RT_14,
     IsShowInBillboard = true,
     IsShowInNormalMonsterBillboard = true,
@@ -2234,10 +2312,10 @@ return ReadOnly("Buff", {
   },
   [112] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_TriggerMarks.BP_Buff_TriggerMarks",
-    BPVars = T.RT_172,
+    BPVars = T.RT_173,
     BuffId = 112,
-    BuffType = T.RT_171,
-    FXMID = T.RT_82,
+    BuffType = T.RT_172,
+    FXMID = T.RT_84,
     IsShowInBillboard = true,
     IsShowInNormalMonsterBillboard = true,
     MaxLayer = 6,
@@ -2247,10 +2325,10 @@ return ReadOnly("Buff", {
   },
   [113] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_TriggerMarks.BP_Buff_TriggerMarks",
-    BPVars = T.RT_173,
+    BPVars = T.RT_174,
     BuffId = 113,
-    BuffType = T.RT_171,
-    FXMID = T.RT_99,
+    BuffType = T.RT_172,
+    FXMID = T.RT_101,
     IsShowInBillboard = true,
     IsShowInNormalMonsterBillboard = true,
     MaxLayer = 6,
@@ -2260,10 +2338,10 @@ return ReadOnly("Buff", {
   },
   [114] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_TriggerMarks.BP_Buff_TriggerMarks",
-    BPVars = T.RT_174,
+    BPVars = T.RT_175,
     BuffId = 114,
-    BuffType = T.RT_171,
-    FXMID = T.RT_120,
+    BuffType = T.RT_172,
+    FXMID = T.RT_122,
     IsShowInBillboard = true,
     IsShowInNormalMonsterBillboard = true,
     MaxLayer = 6,
@@ -2273,10 +2351,10 @@ return ReadOnly("Buff", {
   },
   [115] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_TriggerMarks.BP_Buff_TriggerMarks",
-    BPVars = T.RT_175,
+    BPVars = T.RT_176,
     BuffId = 115,
-    BuffType = T.RT_171,
-    FXMID = T.RT_121,
+    BuffType = T.RT_172,
+    FXMID = T.RT_123,
     IsShowInBillboard = true,
     IsShowInNormalMonsterBillboard = true,
     MaxLayer = 6,
@@ -2286,10 +2364,10 @@ return ReadOnly("Buff", {
   },
   [116] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_TriggerMarks.BP_Buff_TriggerMarks",
-    BPVars = T.RT_176,
+    BPVars = T.RT_177,
     BuffId = 116,
-    BuffType = T.RT_171,
-    FXMID = T.RT_135,
+    BuffType = T.RT_172,
+    FXMID = T.RT_137,
     IsShowInBillboard = true,
     IsShowInNormalMonsterBillboard = true,
     MaxLayer = 6,
@@ -2299,61 +2377,61 @@ return ReadOnly("Buff", {
   },
   [121] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_HyperTrigger.BP_Buff_HyperTrigger",
-    BPVars = T.RT_170,
+    BPVars = T.RT_171,
     BuffId = 121,
-    BuffType = T.RT_186,
-    ForbidBuffType = T.RT_186,
-    MergeRule1 = "Global",
-    MergeRule2 = "Merge"
-  },
-  [122] = {
-    BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_HyperTrigger.BP_Buff_HyperTrigger",
-    BPVars = T.RT_172,
-    BuffId = 122,
     BuffType = T.RT_187,
     ForbidBuffType = T.RT_187,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
-  [123] = {
+  [122] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_HyperTrigger.BP_Buff_HyperTrigger",
     BPVars = T.RT_173,
-    BuffId = 123,
+    BuffId = 122,
     BuffType = T.RT_188,
     ForbidBuffType = T.RT_188,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
-  [124] = {
+  [123] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_HyperTrigger.BP_Buff_HyperTrigger",
     BPVars = T.RT_174,
-    BuffId = 124,
+    BuffId = 123,
     BuffType = T.RT_189,
     ForbidBuffType = T.RT_189,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
-  [125] = {
+  [124] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_HyperTrigger.BP_Buff_HyperTrigger",
     BPVars = T.RT_175,
-    BuffId = 125,
+    BuffId = 124,
     BuffType = T.RT_190,
     ForbidBuffType = T.RT_190,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
-  [126] = {
+  [125] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_HyperTrigger.BP_Buff_HyperTrigger",
     BPVars = T.RT_176,
-    BuffId = 126,
+    BuffId = 125,
     BuffType = T.RT_191,
     ForbidBuffType = T.RT_191,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
+  [126] = {
+    BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_HyperTrigger.BP_Buff_HyperTrigger",
+    BPVars = T.RT_177,
+    BuffId = 126,
+    BuffType = T.RT_192,
+    ForbidBuffType = T.RT_192,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
   [201] = {
     BuffId = 201,
-    BuffType = T.RT_273,
+    BuffType = T.RT_277,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -2363,7 +2441,7 @@ return ReadOnly("Buff", {
   },
   [202] = {
     BuffId = 202,
-    BuffType = T.RT_273,
+    BuffType = T.RT_277,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -2387,11 +2465,11 @@ return ReadOnly("Buff", {
     Priority = 100,
     SetCharacterTag = "Stun",
     StunType = "StunParalysis",
-    VisualEffects = T.RT_333
+    VisualEffects = T.RT_339
   },
   [204] = {
     BuffId = 204,
-    BuffType = T.RT_273,
+    BuffType = T.RT_277,
     BuffTypeImgPath = "Stun",
     EnterFloating = true,
     IsShowInBillboard = true,
@@ -2415,9 +2493,9 @@ return ReadOnly("Buff", {
         Value = -0.8
       }
     },
-    BuffEffects = T.RT_247,
+    BuffEffects = T.RT_249,
     BuffId = 206,
-    BuffType = T.RT_183,
+    BuffType = T.RT_184,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -2425,7 +2503,7 @@ return ReadOnly("Buff", {
   },
   [207] = {
     BuffId = 207,
-    BuffType = T.RT_338,
+    BuffType = T.RT_346,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -2435,21 +2513,21 @@ return ReadOnly("Buff", {
   },
   [301] = {
     BuffId = 301,
-    BuffType = T.RT_371,
+    BuffType = T.RT_381,
     BuffTypeImgPath = "Invincible",
-    ForbidBuffType = T.RT_372,
-    FresnelParams = T.RT_278,
+    ForbidBuffType = T.RT_382,
+    FresnelParams = T.RT_282,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
     Priority = 1000,
-    SpecialEffect = T.RT_279,
-    UISpecialEffect = T.RT_280
+    SpecialEffect = T.RT_283,
+    UISpecialEffect = T.RT_284
   },
   [302] = {
     BuffId = 302,
-    BuffType = T.RT_373,
+    BuffType = T.RT_383,
     BuffTypeImgPath = "Common_Buff",
     DMMIParams = {
       DMMIColor = {
@@ -2469,10 +2547,10 @@ return ReadOnly("Buff", {
     Priority = 1000
   },
   [303] = {
-    AddAttrs = T.RT_104,
+    AddAttrs = T.RT_106,
     BuffEffects = T.RT_224,
     BuffId = 303,
-    BuffType = T.RT_375,
+    BuffType = T.RT_385,
     BuffTypeImgPath = "Boost",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -2513,12 +2591,12 @@ return ReadOnly("Buff", {
   },
   [307] = {
     BuffId = 307,
-    BuffType = T.RT_371,
-    ForbidBuffType = T.RT_372,
+    BuffType = T.RT_381,
+    ForbidBuffType = T.RT_382,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [308] = {
     BuffId = 308,
@@ -2527,14 +2605,14 @@ return ReadOnly("Buff", {
       60,
       61
     },
-    ForbidBuffType = T.RT_372,
+    ForbidBuffType = T.RT_382,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
     SpecialEffect = {"Invincible", "Stealth"}
   },
   [309] = {
-    ActivateSkills = T.RT_386,
+    ActivateSkills = T.RT_396,
     BuffId = 309,
     DeadNotRemove = true,
     IsAvatarBuff = 1,
@@ -2542,7 +2620,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [310] = {
-    ActivateSkills = T.RT_386,
+    ActivateSkills = T.RT_396,
     BuffId = 310,
     DeadNotRemove = true,
     MergeRule1 = "Personal",
@@ -2560,7 +2638,7 @@ return ReadOnly("Buff", {
   },
   [312] = {
     BuffId = 312,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     HaloDatas = {
       [1] = {
         AuraRange = -1,
@@ -2605,13 +2683,13 @@ return ReadOnly("Buff", {
     BuffId = 409,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Hot_Up",
-    DotDatas = T.RT_72,
+    DotDatas = T.RT_74,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [411] = {
-    AddAttrs = T.RT_487,
+    AddAttrs = T.RT_507,
     BuffId = 411,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Def_Down",
@@ -2630,7 +2708,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [413] = {
-    AddAttrs = T.RT_196,
+    AddAttrs = T.RT_197,
     BuffId = 413,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Sustain_Up",
@@ -2639,7 +2717,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [415] = {
-    AddAttrs = T.RT_487,
+    AddAttrs = T.RT_507,
     BuffEffects = {4152},
     BuffId = 415,
     BuffType = T.RT_25,
@@ -2665,7 +2743,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [421] = {
-    AddAttrs = T.RT_57,
+    AddAttrs = T.RT_59,
     BuffEffects = {4212},
     BuffId = 421,
     BuffType = T.RT_25,
@@ -2693,7 +2771,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [423] = {
-    AddAttrs = T.RT_414,
+    AddAttrs = T.RT_434,
     BuffEffects = {4232},
     BuffId = 423,
     BuffType = T.RT_25,
@@ -2703,7 +2781,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [424] = {
-    AddAttrs = T.RT_89,
+    AddAttrs = T.RT_91,
     BuffEffects = {4242},
     BuffId = 424,
     BuffType = T.RT_25,
@@ -2713,7 +2791,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [425] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     BuffEffects = {4252},
     BuffId = 425,
     BuffType = T.RT_25,
@@ -2740,7 +2818,7 @@ return ReadOnly("Buff", {
   },
   [801] = {
     AddAttrs = {
-      [1] = T.RT_553
+      [1] = T.RT_574
     },
     BuffId = 801,
     CombatConditionId = 502,
@@ -2750,8 +2828,8 @@ return ReadOnly("Buff", {
   },
   [802] = {
     AddAttrs = {
-      [1] = T.RT_554,
-      [2] = T.RT_553
+      [1] = T.RT_575,
+      [2] = T.RT_574
     },
     BuffId = 802,
     CombatConditionId = 502,
@@ -2761,9 +2839,9 @@ return ReadOnly("Buff", {
   },
   [803] = {
     AddAttrs = {
-      [1] = T.RT_555,
-      [2] = T.RT_554,
-      [3] = T.RT_553
+      [1] = T.RT_576,
+      [2] = T.RT_575,
+      [3] = T.RT_574
     },
     BuffId = 803,
     CombatConditionId = 502,
@@ -2774,9 +2852,9 @@ return ReadOnly("Buff", {
   [804] = {
     AddAttrs = {
       [1] = {AttrName = "ATK", Rate = "#4"},
-      [2] = T.RT_555,
-      [3] = T.RT_554,
-      [4] = T.RT_553
+      [2] = T.RT_576,
+      [3] = T.RT_575,
+      [4] = T.RT_574
     },
     BuffId = 804,
     CombatConditionId = 502,
@@ -2811,7 +2889,7 @@ return ReadOnly("Buff", {
     SetCharacterTag = "Interactive"
   },
   [1311] = {
-    AddAttrs = T.RT_43,
+    AddAttrs = T.RT_45,
     BuffId = 1311,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
@@ -2821,7 +2899,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1312] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 1312,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -2830,7 +2908,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1313] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     BuffId = 1313,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -2839,7 +2917,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1314] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     BuffId = 1314,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -2857,12 +2935,12 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 1315,
-    BuffType = T.RT_194,
+    BuffType = T.RT_195,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [1316] = {
-    AddAttrs = T.RT_43,
+    AddAttrs = T.RT_45,
     BuffId = 1316,
     MaxLayer = 3,
     MergeRule1 = "Personal",
@@ -2913,14 +2991,14 @@ return ReadOnly("Buff", {
     NotEnterCharacterTagType = T.RT_33
   },
   [1800] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     BuffId = 1800,
     MaxLayer = 3,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree"
   },
   [1911] = {
-    AddAttrs = T.RT_45,
+    AddAttrs = T.RT_47,
     BuffId = 1911,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Cri_Up",
@@ -2964,7 +3042,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [1932] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     BuffId = 1932,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -2974,7 +3052,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [1941] = {
-    AddAttrs = T.RT_89,
+    AddAttrs = T.RT_91,
     BuffId = 1941,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -2984,7 +3062,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [1942] = {
-    AddAttrs = T.RT_41,
+    AddAttrs = T.RT_43,
     BuffId = 1942,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -2994,7 +3072,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1951] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 1951,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -3003,7 +3081,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1952] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     BuffId = 1952,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Berserk",
@@ -3036,9 +3114,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2301] = {
-    AddAttrs = T.RT_305,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_359,
+    AddAttrs = T.RT_311,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_367,
     BuffId = 2301,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Cri_Up",
@@ -3055,8 +3133,8 @@ return ReadOnly("Buff", {
         Value = "#1"
       }
     },
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_361,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_370,
     BuffId = 2302,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Trigger_Up",
@@ -3066,9 +3144,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2311] = {
-    AddAttrs = T.RT_130,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_86,
+    AddAttrs = T.RT_132,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_88,
     BuffId = 2311,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3078,7 +3156,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2312] = {
-    AddAttrs = T.RT_362,
+    AddAttrs = T.RT_371,
     BuffId = 2312,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Boost",
@@ -3087,8 +3165,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2321] = {
-    AddAttrs = T.RT_137,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_139,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = T.RT_24,
     BuffId = 2321,
     BuffType = T.RT_25,
@@ -3099,8 +3177,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2322] = {
-    AddAttrs = T.RT_125,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_127,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = {1026},
     BuffId = 2322,
     BuffType = T.RT_25,
@@ -3111,9 +3189,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [3301] = {
-    AddAttrs = T.RT_130,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_86,
+    AddAttrs = T.RT_132,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_88,
     BuffId = 3301,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3122,8 +3200,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [3311] = {
-    AddAttrs = T.RT_137,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_139,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = T.RT_24,
     BuffId = 3311,
     BuffType = T.RT_25,
@@ -3134,9 +3212,9 @@ return ReadOnly("Buff", {
   },
   [3312] = {
     AddAttrs = {
-      [1] = T.RT_131,
-      [2] = T.RT_132,
-      [3] = T.RT_133
+      [1] = T.RT_133,
+      [2] = T.RT_134,
+      [3] = T.RT_135
     },
     BuffId = 3312,
     BuffType = T.RT_25,
@@ -3146,9 +3224,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [3321] = {
-    AddAttrs = T.RT_129,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_361,
+    AddAttrs = T.RT_131,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_370,
     BuffId = 3321,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Trigger_Up",
@@ -3158,9 +3236,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [3331] = {
-    AddAttrs = T.RT_414,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_330,
+    AddAttrs = T.RT_434,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_314,
     BuffId = 3331,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Multishoot_Up",
@@ -3170,8 +3248,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [3342] = {
-    AddAttrs = T.RT_302,
-    BuffEffects = T.RT_90,
+    AddAttrs = T.RT_306,
+    BuffEffects = T.RT_92,
     BuffId = 3342,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -3188,7 +3266,7 @@ return ReadOnly("Buff", {
       3703
     },
     ForbidBuffType = {3703},
-    HitReplace = T.RT_151,
+    HitReplace = T.RT_152,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     SetCharacterTag = "StunFloat",
@@ -3201,7 +3279,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6111] = {
-    AddAttrs = T.RT_180,
+    AddAttrs = T.RT_181,
     BuffId = 6111,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -3219,7 +3297,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6114] = {
-    AddAttrs = T.RT_137,
+    AddAttrs = T.RT_139,
     BuffId = 6114,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -3238,7 +3316,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6122] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     BuffId = 6122,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -3256,13 +3334,13 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6124] = {
-    AddAttrs = T.RT_57,
+    AddAttrs = T.RT_59,
     BuffId = 6124,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [6131] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 6131,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -3280,13 +3358,13 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6134] = {
-    AddAttrs = T.RT_57,
+    AddAttrs = T.RT_59,
     BuffId = 6134,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [6141] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 6141,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -3304,13 +3382,13 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6144] = {
-    AddAttrs = T.RT_57,
+    AddAttrs = T.RT_59,
     BuffId = 6144,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [6151] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 6151,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -3328,13 +3406,13 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6154] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     BuffId = 6154,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [6161] = {
-    AddAttrs = T.RT_57,
+    AddAttrs = T.RT_59,
     BuffId = 6161,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -3352,9 +3430,124 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6164] = {
-    AddAttrs = T.RT_45,
+    AddAttrs = T.RT_47,
     BuffId = 6164,
     MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [9004] = {
+    BuffId = 9004,
+    BuffType = T.RT_3,
+    ExcessSourceAttr = {
+      ExcessRatio = 0.02373,
+      ExcessSourceAttr = "SkillSustain",
+      ExcessThreshold = 1
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [9005] = {
+    BuffId = 9005,
+    BuffType = T.RT_3,
+    ExcessSourceAttr = {
+      ExcessRatio = 0.04858,
+      ExcessSourceAttr = "SkillRange",
+      ExcessThreshold = 1
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [9006] = {
+    BuffId = 9006,
+    BuffType = T.RT_3,
+    ExcessSourceAttr = {
+      ExcessRatio = 0.056417,
+      ExcessSourceAttr = "SkillEfficiency",
+      ExcessThreshold = 1
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [9007] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageIgnoreDefence",
+        Value = 0.175
+      }
+    },
+    BuffId = 9007,
+    BuffType = T.RT_3,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [9008] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "FireDamagedRate",
+        Value = 0.54
+      }
+    },
+    BuffId = 9008,
+    BuffType = T.RT_3,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge",
+    WeaknessType = "Fire"
+  },
+  [9011] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        DamageTag = "Skill",
+        RateZone = "Normal",
+        Value = 5.15
+      }
+    },
+    BuffId = 9011,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "Damage_Up",
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [9013] = {
+    AddAttrs = {
+      [1] = T.RT_584
+    },
+    BuffId = 9013,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "Boost",
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [9014] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        RateZone = "Almighty",
+        Value = 0.75
+      }
+    },
+    BuffId = 9014,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "Damage_Ignore",
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [9015] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "StrongValue",
+        Value = 4.3
+      },
+      [2] = T.RT_435
+    },
+    BuffId = 9015,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "Morale",
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [10102] = {
@@ -3374,7 +3567,7 @@ return ReadOnly("Buff", {
         ValueUseValue = 1
       }
     },
-    BuffEffects = T.RT_59,
+    BuffEffects = T.RT_61,
     BuffId = 10107,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Morale",
@@ -3383,9 +3576,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10201] = {
-    AddAttrs = T.RT_84,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_86,
+    AddAttrs = T.RT_86,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_88,
     BuffId = 10201,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3395,8 +3588,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [10203] = {
-    AddAttrs = T.RT_89,
-    BuffEffects = T.RT_90,
+    AddAttrs = T.RT_91,
+    BuffEffects = T.RT_92,
     BuffId = 10203,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -3407,8 +3600,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [10204] = {
-    AddAttrs = T.RT_93,
-    BuffEffects = T.RT_94,
+    AddAttrs = T.RT_95,
+    BuffEffects = T.RT_96,
     BuffId = 10204,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Berserk",
@@ -3425,7 +3618,7 @@ return ReadOnly("Buff", {
         Value = "#1"
       }
     },
-    AddPassiveEffect = T.RT_85,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = T.RT_24,
     BuffId = 10209,
     BuffType = T.RT_25,
@@ -3453,9 +3646,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [10304] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 10304,
-    BuffInitEffects = T.RT_105,
+    BuffInitEffects = T.RT_107,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
     IsShowInBillboard = true,
@@ -3465,14 +3658,14 @@ return ReadOnly("Buff", {
   },
   [10305] = {
     AddAttrs = {
-      [1] = T.RT_91,
+      [1] = T.RT_93,
       [2] = {
         AttrName = "AttackSpeedModifierRate",
         Type = "HeavyAttack",
         Value = "#2"
       }
     },
-    AddPassiveEffect = T.RT_85,
+    AddPassiveEffect = T.RT_87,
     BuffId = 10305,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3481,7 +3674,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10405] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     BuffId = 10405,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Hp_Up",
@@ -3491,7 +3684,7 @@ return ReadOnly("Buff", {
     OverrideAttrs = {AttrName = "FakeHpRate", Value = 0.3}
   },
   [10501] = {
-    AddAttrs = T.RT_123,
+    AddAttrs = T.RT_125,
     BuffId = 10501,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Hp_Up",
@@ -3501,8 +3694,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [10502] = {
-    AddAttrs = T.RT_89,
-    BuffEffects = T.RT_90,
+    AddAttrs = T.RT_91,
+    BuffEffects = T.RT_92,
     BuffId = 10502,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -3511,17 +3704,17 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10503] = {
-    AddAttrs = T.RT_125,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_127,
+    AddPassiveEffect = T.RT_87,
     BuffId = 10503,
-    BuffType = T.RT_126,
-    DisperseBuffType = T.RT_127,
+    BuffType = T.RT_128,
+    DisperseBuffType = T.RT_129,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [10504] = {
-    AddAttrs = T.RT_130,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_132,
+    AddPassiveEffect = T.RT_87,
     BuffId = 10504,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3531,15 +3724,15 @@ return ReadOnly("Buff", {
   },
   [10505] = {
     AddAttrs = {
-      [1] = T.RT_131,
-      [2] = T.RT_132,
-      [3] = T.RT_133,
+      [1] = T.RT_133,
+      [2] = T.RT_134,
+      [3] = T.RT_135,
       [4] = {
         AttrName = "JumpVelocityModifier",
         Value = "#1"
       }
     },
-    BuffEffects = T.RT_134,
+    BuffEffects = T.RT_136,
     BuffId = 10505,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Boost",
@@ -3549,7 +3742,7 @@ return ReadOnly("Buff", {
   },
   [10602] = {
     AddAttrs = T.RT_23,
-    AddPassiveEffect = T.RT_85,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = T.RT_24,
     BuffId = 10602,
     BuffType = T.RT_25,
@@ -3560,8 +3753,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [10603] = {
-    AddAttrs = T.RT_137,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_139,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = T.RT_24,
     BuffId = 10603,
     BuffType = T.RT_25,
@@ -3580,8 +3773,8 @@ return ReadOnly("Buff", {
         Value = "#1"
       }
     },
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_90,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_92,
     BuffId = 10604,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -3591,8 +3784,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20103] = {
-    AddAttrs = T.RT_302,
-    BuffEffects = T.RT_90,
+    AddAttrs = T.RT_306,
+    BuffEffects = T.RT_92,
     BuffId = 20103,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -3601,8 +3794,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20104] = {
-    AddAttrs = T.RT_305,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_311,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = T.RT_24,
     BuffId = 20104,
     BuffType = T.RT_25,
@@ -3612,9 +3805,20 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree"
   },
+  [20105] = {
+    AddAttrs = T.RT_313,
+    BuffEffects = T.RT_314,
+    BuffId = 20105,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Weapon_Multishoot_Up",
+    IsShowInBillboard = true,
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "NewFree"
+  },
   [20201] = {
-    AddAttrs = T.RT_84,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_86,
+    AddPassiveEffect = T.RT_87,
     BuffId = 20201,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3632,9 +3836,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20205] = {
-    AddAttrs = T.RT_329,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_330,
+    AddAttrs = T.RT_313,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_314,
     BuffId = 20205,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Multishoot_Up",
@@ -3665,7 +3869,7 @@ return ReadOnly("Buff", {
         Value = "#1"
       }
     },
-    AddPassiveEffect = T.RT_85,
+    AddPassiveEffect = T.RT_87,
     BuffEffects = T.RT_24,
     BuffId = 20301,
     BuffType = T.RT_25,
@@ -3677,8 +3881,8 @@ return ReadOnly("Buff", {
   },
   [20302] = {
     AddAttrs = {
-      [1] = T.RT_334,
-      [2] = T.RT_328
+      [1] = T.RT_340,
+      [2] = T.RT_312
     },
     BuffId = 20302,
     BuffType = T.RT_25,
@@ -3689,9 +3893,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20303] = {
-    AddAttrs = T.RT_43,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_169,
+    AddAttrs = T.RT_45,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_170,
     BuffId = 20303,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
@@ -3701,9 +3905,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20304] = {
-    AddAttrs = T.RT_329,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_330,
+    AddAttrs = T.RT_313,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_314,
     BuffId = 20304,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Multishoot_Up",
@@ -3713,9 +3917,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20305] = {
-    AddAttrs = T.RT_84,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_86,
+    AddAttrs = T.RT_86,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_88,
     BuffId = 20305,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3725,7 +3929,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20306] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 20306,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -3733,9 +3937,21 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree"
   },
+  [20307] = {
+    AddAttrs = T.RT_341,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_92,
+    BuffId = 20307,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Damage_Up",
+    IsShowInBillboard = true,
+    MaxLayer = 5,
+    MergeRule1 = "Personal",
+    MergeRule2 = "NewFree"
+  },
   [20405] = {
-    AddAttrs = T.RT_336,
-    BuffEffects = T.RT_337,
+    AddAttrs = T.RT_343,
+    BuffEffects = T.RT_344,
     BuffId = 20405,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Effi_Up",
@@ -3744,10 +3960,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20407] = {
-    AddAttrs = {
-      [1] = T.RT_206
-    },
-    BuffEffects = T.RT_105,
+    AddAttrs = T.RT_345,
+    BuffEffects = T.RT_107,
     BuffId = 20407,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -3757,7 +3971,7 @@ return ReadOnly("Buff", {
   },
   [20502] = {
     AddAttrs = T.RT_235,
-    BuffEffects = T.RT_90,
+    BuffEffects = T.RT_92,
     BuffId = 20502,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -3766,11 +3980,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20505] = {
-    AddAttrs = {
-      [1] = T.RT_212
-    },
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_90,
+    AddAttrs = T.RT_341,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_92,
     BuffId = 20505,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -3780,9 +3992,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20506] = {
-    AddAttrs = T.RT_84,
-    AddPassiveEffect = T.RT_85,
-    BuffEffects = T.RT_86,
+    AddAttrs = T.RT_86,
+    AddPassiveEffect = T.RT_87,
+    BuffEffects = T.RT_88,
     BuffId = 20506,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -3792,8 +4004,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20509] = {
-    AddAttrs = T.RT_43,
-    BuffEffects = T.RT_169,
+    AddAttrs = T.RT_45,
+    BuffEffects = T.RT_170,
     BuffId = 20509,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
@@ -3803,8 +4015,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20510] = {
-    AddAttrs = T.RT_43,
-    BuffEffects = T.RT_169,
+    AddAttrs = T.RT_45,
+    BuffEffects = T.RT_170,
     BuffId = 20510,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
@@ -3821,9 +4033,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20512] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 20512,
-    BuffInitEffects = T.RT_105,
+    BuffInitEffects = T.RT_107,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
     IsShowInBillboard = true,
@@ -3832,8 +4044,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [20603] = {
-    AddAttrs = T.RT_89,
-    BuffEffects = T.RT_90,
+    AddAttrs = T.RT_91,
+    BuffEffects = T.RT_92,
     BuffId = 20603,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -4022,7 +4234,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [110004] = {
-    AddAttrs = T.RT_140,
+    AddAttrs = T.RT_142,
     BuffId = 110004,
     CombatConditionId = 1001,
     MaxLayer = 2,
@@ -4035,7 +4247,7 @@ return ReadOnly("Buff", {
     },
     AllowSkillSustainModify = true,
     BuffId = 110101,
-    BuffType = T.RT_141,
+    BuffType = T.RT_143,
     DisableSkills = {"FallAttack"},
     DotDatas = {
       [1] = {
@@ -4048,8 +4260,8 @@ return ReadOnly("Buff", {
     EmissiveIntensity = {Hair = 150},
     EyeStrength = 1500,
     FresnelParams = {
-      FresnelColor = T.RT_142,
-      FresnelColorRange = T.RT_143,
+      FresnelColor = T.RT_144,
+      FresnelColorRange = T.RT_145,
       FresnelColorStrength = {Default = 10, FresnelColor = 10}
     },
     MergeRule1 = "Personal",
@@ -4057,7 +4269,7 @@ return ReadOnly("Buff", {
     NotEnterCharacterTagType = T.RT_33,
     RemoveWhenSpZero = true,
     UseSummonWeapon = 1,
-    VisualEffects = T.RT_144
+    VisualEffects = {110129}
   },
   [110102] = {
     ActivateSkills = {
@@ -4100,7 +4312,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [110111] = {
-    AddAttrs = T.RT_146,
+    AddAttrs = T.RT_147,
     BuffId = 110111,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Effi_Up",
@@ -4110,7 +4322,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [110112] = {
-    AddAttrs = T.RT_148,
+    AddAttrs = T.RT_149,
     BuffId = 110112,
     MaxLayer = 4,
     MergeRule1 = "Personal",
@@ -4119,7 +4331,7 @@ return ReadOnly("Buff", {
   [110201] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_110201.BP_Buff_110201",
     BuffId = 110201,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     BuffTypeImgPath = "Rou_BG06_01",
     IsShowInBillboard = true,
     LayerExtraBuff = {
@@ -4168,7 +4380,7 @@ return ReadOnly("Buff", {
     VisualEffects = {110205}
   },
   [110203] = {
-    AddPassiveEffect = T.RT_150,
+    AddPassiveEffect = T.RT_151,
     AllowSkillSustainModify = true,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_110203.BP_Buff_110203",
     BuffEffects = {110201, 110202},
@@ -4180,8 +4392,8 @@ return ReadOnly("Buff", {
       110203
     },
     BuffTypeImgPath = "Stun",
-    ForbidBuffType = T.RT_150,
-    HitReplace = T.RT_151,
+    ForbidBuffType = T.RT_151,
+    HitReplace = T.RT_152,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
@@ -4203,15 +4415,15 @@ return ReadOnly("Buff", {
   [110212] = {
     BuffId = 110212,
     BuffSpModify = {
-      [110201] = T.RT_152,
-      [110211] = T.RT_152
+      [110201] = T.RT_153,
+      [110211] = T.RT_153
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [110221] = {
     BuffId = 110221,
-    BuffType = T.RT_153,
+    BuffType = T.RT_154,
     LayerExtraBuff = {
       [6] = 110222
     },
@@ -4222,21 +4434,38 @@ return ReadOnly("Buff", {
   [110222] = {
     ActivateSkills = {HeavyAttack = 110205},
     BuffId = 110222,
-    BuffType = T.RT_141,
+    BuffType = T.RT_143,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [110223] = {
-    AddAttrs = T.RT_155,
+    AddAttrs = T.RT_156,
     BuffId = 110223,
-    BuffType = T.RT_153,
+    BuffType = T.RT_154,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [110231] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_110201.BP_Buff_110201",
     BuffId = 110231,
+    LayerExtraBuff = {
+      [36] = 110232
+    },
     MaxLayer = 42,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [110232] = {
+    BuffId = 110232,
+    CombatConditionId = 110211,
+    DotDatas = {
+      [1] = {
+        EffectId = 110266,
+        Immediately = 1,
+        Interval = 0.5,
+        Type = "SkillEffect"
+      }
+    },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -4262,8 +4491,8 @@ return ReadOnly("Buff", {
     AttackOnPressedDown = true,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_110302.BP_Buff_110302",
     BuffId = 110302,
-    BuffType = T.RT_156,
-    CameraParam = T.RT_157,
+    BuffType = T.RT_157,
+    CameraParam = T.RT_158,
     ChangeModel = 110301,
     DisableEmoIdle = true,
     DisableSkills = {
@@ -4285,7 +4514,7 @@ return ReadOnly("Buff", {
         Type = "SkillEffect"
       }
     },
-    ForbidenJumpState = T.RT_158,
+    ForbidenJumpState = T.RT_159,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = {
@@ -4299,9 +4528,9 @@ return ReadOnly("Buff", {
   },
   [110303] = {
     AddAttrs = {
-      [1] = T.RT_159,
-      [2] = T.RT_160,
-      [3] = T.RT_161
+      [1] = T.RT_160,
+      [2] = T.RT_161,
+      [3] = T.RT_162
     },
     BuffId = 110303,
     BuffType = T.RT_3,
@@ -4309,18 +4538,18 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [110304] = {
-    BuffDamagedRate = T.RT_162,
+    BuffDamagedRate = T.RT_163,
     BuffId = 110304,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [110311] = {
     AddAttrs = {
-      [1] = T.RT_163
+      [1] = T.RT_164
     },
     AllowSkillSustainModify = true,
     BuffId = 110311,
-    BuffInitEffects = T.RT_164,
+    BuffInitEffects = T.RT_165,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Skill_Range_Up",
     ForbidCatch = true,
@@ -4337,9 +4566,10 @@ return ReadOnly("Buff", {
     VisualEffects = {110303}
   },
   [110331] = {
+    ActivateSkills = {Skill2 = 110322},
     AddAttrs = {
-      [1] = T.RT_159,
-      [2] = T.RT_165
+      [1] = T.RT_160,
+      [2] = T.RT_166
     },
     BuffEffects = {110302},
     BuffId = 110331,
@@ -4351,7 +4581,7 @@ return ReadOnly("Buff", {
         0.058806,
         0
       },
-      FresnelColorRange = T.RT_143,
+      FresnelColorRange = T.RT_145,
       FresnelColorStrength = {Default = 5}
     },
     MergeRule1 = "Personal",
@@ -4365,8 +4595,8 @@ return ReadOnly("Buff", {
   },
   [110341] = {
     AddAttrs = {
-      [1] = T.RT_163,
-      [2] = T.RT_166
+      [1] = T.RT_164,
+      [2] = T.RT_167
     },
     AllowSkillSustainModify = true,
     BuffId = 110341,
@@ -4380,19 +4610,19 @@ return ReadOnly("Buff", {
   },
   [110399] = {
     AddAttrs = {
-      [1] = T.RT_160,
-      [2] = T.RT_161
+      [1] = T.RT_161,
+      [2] = T.RT_162
     },
     BuffId = 110399,
-    BuffType = T.RT_156,
-    CameraParam = T.RT_157,
+    BuffType = T.RT_157,
+    CameraParam = T.RT_158,
     DisableEmoIdle = true,
     DisableSkills = {
       "HeavyAttack",
       "SlideAttack",
       "Skill2"
     },
-    ForbidenJumpState = T.RT_158,
+    ForbidenJumpState = T.RT_159,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = {
@@ -4407,7 +4637,7 @@ return ReadOnly("Buff", {
       [110401] = 110421
     },
     BuffId = 110401,
-    BuffType = T.RT_167,
+    BuffType = T.RT_168,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -4416,7 +4646,7 @@ return ReadOnly("Buff", {
       [110401] = 110441
     },
     BuffId = 110402,
-    BuffType = T.RT_167,
+    BuffType = T.RT_168,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -4427,10 +4657,10 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_168
+    VisualEffects = T.RT_169
   },
   [110412] = {
-    BuffEffects = T.RT_169,
+    BuffEffects = T.RT_170,
     BuffId = 110412,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
@@ -4448,7 +4678,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [110414] = {
-    BuffEffects = T.RT_134,
+    BuffEffects = T.RT_136,
     BuffId = 110414,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
@@ -4474,7 +4704,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [120102] = {
-    AddAttrs = T.RT_180,
+    AddAttrs = T.RT_181,
     AllowSkillSustainModify = true,
     BuffId = 120102,
     BuffType = T.RT_25,
@@ -4485,10 +4715,10 @@ return ReadOnly("Buff", {
     VisualEffects = {120113}
   },
   [120103] = {
-    AddAttrs = T.RT_182,
+    AddAttrs = T.RT_183,
     AllowSkillSustainModify = true,
     BuffId = 120103,
-    BuffType = T.RT_183,
+    BuffType = T.RT_184,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -4500,7 +4730,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [120112] = {
-    AddAttrs = T.RT_185,
+    AddAttrs = T.RT_186,
     BuffId = 120112,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Ignore",
@@ -4574,7 +4804,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [150004] = {
-    AddAttrs = T.RT_140,
+    AddAttrs = T.RT_142,
     BuffId = 150004,
     CombatConditionId = 1006,
     MaxLayer = 2,
@@ -4612,14 +4842,14 @@ return ReadOnly("Buff", {
     },
     AllowSkillSustainModify = true,
     BuffId = 150102,
-    BuffType = T.RT_141,
+    BuffType = T.RT_143,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     UseSummonWeapon = 1
   },
   [150103] = {
     AllowSkillSustainModify = true,
-    BuffDamagedRate = T.RT_197,
+    BuffDamagedRate = T.RT_198,
     BuffId = 150103,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Baonu",
@@ -4673,7 +4903,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     SetSeParam = {BaonuState = 1},
-    VisualEffects = T.RT_198
+    VisualEffects = {150103}
   },
   [150121] = {
     BuffId = 150121,
@@ -4736,7 +4966,7 @@ return ReadOnly("Buff", {
   [150214] = {
     AddAttrs = T.RT_203,
     BuffId = 150214,
-    BuffType = T.RT_183,
+    BuffType = T.RT_184,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -4773,7 +5003,7 @@ return ReadOnly("Buff", {
         0.980104,
         0
       },
-      FresnelColorRange = T.RT_143,
+      FresnelColorRange = T.RT_145,
       FresnelColorStrength = {Default = 15}
     },
     IsShowInBillboard = true,
@@ -4829,7 +5059,7 @@ return ReadOnly("Buff", {
   [150305] = {
     BuffId = 150305,
     BuffSpModify = {
-      [150302] = T.RT_152
+      [150302] = T.RT_153
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -4837,7 +5067,7 @@ return ReadOnly("Buff", {
   [150306] = {
     BuffId = 150306,
     BuffSpModify = {
-      [150321] = T.RT_152
+      [150321] = T.RT_153
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -4869,7 +5099,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [150312] = {
-    AddAttrs = T.RT_75,
+    AddAttrs = T.RT_77,
     BuffId = 150312,
     BuffType = T.RT_220,
     DisperseBuffType = T.RT_219,
@@ -4981,7 +5211,7 @@ return ReadOnly("Buff", {
   },
   [150326] = {
     AddAttrs = T.RT_223,
-    BuffEffects = T.RT_90,
+    BuffEffects = T.RT_92,
     BuffId = 150326,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -4990,7 +5220,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [150327] = {
-    BuffDamagedRate = T.RT_162,
+    BuffDamagedRate = T.RT_163,
     BuffId = 150327,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damaged_Down",
@@ -5236,8 +5466,8 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 150401,
-    BuffType = T.RT_141,
-    DisableSkills = T.RT_87,
+    BuffType = T.RT_143,
+    DisableSkills = T.RT_89,
     DotDatas = {
       [1] = {
         Condition = 72,
@@ -5271,6 +5501,7 @@ return ReadOnly("Buff", {
     BuffType = T.RT_25,
     BuffTypeImgPath = "Morale",
     IsShowInBillboard = true,
+    LayerExtraBuff = T.RT_229,
     MaxLayer = 10,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree"
@@ -5290,6 +5521,7 @@ return ReadOnly("Buff", {
     BuffType = T.RT_25,
     BuffTypeImgPath = "Morale",
     IsShowInBillboard = true,
+    LayerExtraBuff = T.RT_229,
     MaxLayer = 10,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree"
@@ -5318,7 +5550,7 @@ return ReadOnly("Buff", {
       "50"
     },
     DisperseBuffType = {150408, 150409},
-    DotDatas = T.RT_230,
+    DotDatas = T.RT_231,
     ExecSkillEffectWhenRemoved = T.RT_226,
     ForbidCatch = true,
     MergeRule1 = "Personal",
@@ -5337,7 +5569,7 @@ return ReadOnly("Buff", {
     BuffId = 150408,
     BuffType = {150408, 70},
     DisperseBuffType = {150407, 150409},
-    DotDatas = T.RT_230,
+    DotDatas = T.RT_231,
     ForbidenJumpState = T.RT_225,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
@@ -5386,52 +5618,135 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
+  [150431] = {
+    BuffId = 150431,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [150432] = {
+    AddAttrs = {
+      [1] = {AttrName = "SkillSpeed", Rate = 1.2}
+    },
+    BuffId = 150432,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Skill_Spd_Up",
+    CombatConditionId = 150411,
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
   [150501] = {
+    ActivateSkills = {
+      [150501] = 150513
+    },
+    AttackOnPressedDown = true,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_150501.BP_Buff_150501",
     BuffId = 150501,
-    BuffType = T.RT_141,
-    CameraParam = T.RT_231,
+    BuffType = T.RT_143,
+    CameraParam = T.RT_232,
+    DisableSkills = {
+      "HeavyAttack"
+    },
+    ForbidCatch = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_232,
+    NotEnterCharacterTagType = T.RT_33,
     SetIdleTag = "SkillIdle",
     UseSummonWeapon = 1
   },
   [150502] = {
     BuffId = 150502,
-    BuffTypeImgPath = "Damage_Up",
+    BuffTypeImgPath = "Common_Buff",
     IsShowInBillboard = true,
-    LayerExtraBuff = {
-      [12] = 150521
-    },
     MaxLayer = 12,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [150503] = {
-    AllowSkillSustainModify = true,
+    AddAttrs = {
+      [1] = {
+        AttrName = "HyperTriggerModifierRate",
+        BaseUseValue = 1,
+        Rate = 5,
+        Type = "Ultra"
+      },
+      [2] = {
+        AttrName = "WeaponCRIModifierValue",
+        BaseUseValue = 1,
+        Rate = -1,
+        Type = "Ultra"
+      }
+    },
     BuffId = 150503,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [150504] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "AttackSpeedModifierRate",
+        Type = "Ultra",
+        Value = 0.05
+      }
+    },
+    AllowSkillSustainModify = true,
+    BuffId = 150504,
+    BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
     IsShowInBillboard = true,
-    LayerExtraBuff = {
-      [2] = 150531
-    },
-    MaxLayer = 2,
+    MaxLayer = 12,
     MergeRule1 = "Personal",
-    MergeRule2 = "NewFree",
-    VisualEffects = T.RT_198
+    MergeRule2 = "NewFree"
+  },
+  [150511] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        DamageTag = "Skill1",
+        IndividualRateZone = 1,
+        Stackable = 1,
+        Value = 0.3
+      }
+    },
+    BuffId = 150511,
+    BuffSpModify = {
+      [150511] = {Value = 2}
+    },
+    BuffTypeImgPath = "Common_Buff",
+    IsShowInBillboard = true,
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [150512] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        DamageTag = "HeavyAttack",
+        IndividualRateZone = 1,
+        Stackable = 1,
+        Value = 0.2
+      }
+    },
+    BuffId = 150512,
+    MaxLayer = 5,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
   },
   [150521] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        DamageTag = "Skill2",
+        IndividualRateZone = 1,
+        Stackable = 1,
+        Value = 0.3
+      }
+    },
     BuffId = 150521,
+    MaxLayer = 6,
     MergeRule1 = "Personal",
-    MergeRule2 = "Merge",
-    VisualEffects = T.RT_168
-  },
-  [150531] = {
-    BuffId = 150531,
-    MergeRule1 = "Personal",
-    MergeRule2 = "Merge",
-    VisualEffects = T.RT_144
+    MergeRule2 = "Merge"
   },
   [160101] = {
     AddAttrs = T.RT_235,
@@ -5443,10 +5758,10 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_168
+    VisualEffects = T.RT_169
   },
   [160102] = {
-    AddAttrs = T.RT_182,
+    AddAttrs = T.RT_183,
     AllowSkillSustainModify = true,
     BuffId = 160102,
     BuffType = T.RT_204,
@@ -5490,10 +5805,10 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_168
+    VisualEffects = T.RT_169
   },
   [160105] = {
-    AddAttrs = T.RT_98,
+    AddAttrs = T.RT_100,
     AllowSkillSustainModify = true,
     BuffId = 160105,
     BuffType = T.RT_25,
@@ -5523,52 +5838,76 @@ return ReadOnly("Buff", {
     AllowSkillSustainModify = true,
     BuffId = 180102,
     DotDatas = {
-      [1] = {
-        Interval = 1,
-        Type = "SpChange",
-        Value = -12
-      }
+      [1] = T.RT_238
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     RemoveWhenSpZero = true
   },
+  [180105] = {
+    ActivateSkills = {Skill2 = 180124},
+    AllowSkillSustainModify = true,
+    BuffId = 180105,
+    BuffType = T.RT_239,
+    DotDatas = {
+      [1] = T.RT_238,
+      [2] = {
+        EffectId = 180144,
+        Interval = 1,
+        Type = "SkillEffect"
+      }
+    },
+    ExecSkillEffectWhenRemoved = {180142},
+    ForbidCatch = true,
+    HaloDatas = {
+      [1] = {
+        AuraRange = -1,
+        BuffId = 180151,
+        Camp = "Friend"
+      }
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    NotEnterCharacterTagType = T.RT_33,
+    RemoveWhenSpZero = true,
+    VisualEffects = {180121}
+  },
   [180111] = {
-    AddAttrs = T.RT_239,
+    AddAttrs = T.RT_241,
     AllowSkillSustainModify = true,
     BuffId = 180111,
-    BuffInitEffects = T.RT_240,
-    BuffType = T.RT_241,
+    BuffInitEffects = T.RT_242,
+    BuffType = T.RT_243,
     BuffTypeImgPath = "BonusDmg_Light",
-    FresnelParams = T.RT_245,
+    FresnelParams = T.RT_247,
     IconPriority = 8,
     IsShowInBillboard = true,
     MaxLayer = 30,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_246
+    VisualEffects = T.RT_248
   },
   [180112] = {
-    AddAttrs = T.RT_239,
+    AddAttrs = T.RT_241,
     AllowSkillSustainModify = true,
     BuffId = 180112,
-    BuffInitEffects = T.RT_240,
-    BuffType = T.RT_241,
+    BuffInitEffects = T.RT_242,
+    BuffType = T.RT_243,
     BuffTypeImgPath = "BonusDmg_Light",
-    FresnelParams = T.RT_245,
+    FresnelParams = T.RT_247,
     IconPriority = 8,
     IsShowInBillboard = true,
     MaxLayer = 45,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_246
+    VisualEffects = T.RT_248
   },
   [180113] = {
-    AddAttrs = T.RT_101,
+    AddAttrs = T.RT_103,
     AllowSkillSustainModify = true,
     BuffId = 180113,
-    BuffInitEffects = T.RT_247,
-    BuffType = T.RT_183,
+    BuffInitEffects = T.RT_249,
+    BuffType = T.RT_184,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -5576,7 +5915,7 @@ return ReadOnly("Buff", {
   },
   [180114] = {
     AddAttrs = {
-      [1] = T.RT_238,
+      [1] = T.RT_240,
       [2] = {
         AttrName = "SkillIntensity",
         Rate = 0.02,
@@ -5590,20 +5929,20 @@ return ReadOnly("Buff", {
     },
     AllowSkillSustainModify = true,
     BuffId = 180114,
-    BuffInitEffects = T.RT_240,
-    BuffType = T.RT_241,
+    BuffInitEffects = T.RT_242,
+    BuffType = T.RT_243,
     BuffTypeImgPath = "BonusDmg_Light",
-    FresnelParams = T.RT_245,
+    FresnelParams = T.RT_247,
     IconPriority = 8,
     IsShowInBillboard = true,
     MaxLayer = 45,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_246
+    VisualEffects = T.RT_248
   },
   [180121] = {
     BuffId = 180121,
-    BuffType = T.RT_248,
+    BuffType = T.RT_250,
     HaloDatas = {
       [1] = {
         AllowSkillRange = 1,
@@ -5617,12 +5956,12 @@ return ReadOnly("Buff", {
   },
   [180122] = {
     BuffId = 180122,
-    BuffType = T.RT_249,
+    BuffType = T.RT_251,
     BuffTypeImgPath = "Dot_Water",
     DotDatas = {
       [1] = {
         AllowSkillIntensity = 1,
-        DamageTag = T.RT_250,
+        DamageTag = T.RT_252,
         DamageType = "Water",
         Immediately = 1,
         Interval = 2,
@@ -5630,14 +5969,14 @@ return ReadOnly("Buff", {
         Type = "Dot"
       }
     },
-    FXMID = T.RT_82,
+    FXMID = T.RT_84,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [180123] = {
     BuffId = 180123,
-    BuffType = T.RT_248,
+    BuffType = T.RT_250,
     HaloDatas = {
       [1] = {
         AllowSkillRange = 1,
@@ -5651,17 +5990,17 @@ return ReadOnly("Buff", {
   },
   [180124] = {
     BuffId = 180124,
-    BuffType = T.RT_249,
+    BuffType = T.RT_251,
     BuffTypeImgPath = "Dot_Fire",
-    DotDatas = T.RT_252,
-    FXMID = T.RT_99,
+    DotDatas = T.RT_254,
+    FXMID = T.RT_101,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [180125] = {
     BuffId = 180125,
-    BuffType = T.RT_248,
+    BuffType = T.RT_250,
     HaloDatas = {
       [1] = {
         AllowSkillRange = 1,
@@ -5675,17 +6014,17 @@ return ReadOnly("Buff", {
   },
   [180126] = {
     BuffId = 180126,
-    BuffType = T.RT_249,
+    BuffType = T.RT_251,
     BuffTypeImgPath = "Dot_Thunder",
-    DotDatas = T.RT_254,
-    FXMID = T.RT_120,
+    DotDatas = T.RT_256,
+    FXMID = T.RT_122,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [180127] = {
     BuffId = 180127,
-    BuffType = T.RT_248,
+    BuffType = T.RT_250,
     HaloDatas = {
       [1] = {
         AllowSkillRange = 1,
@@ -5699,20 +6038,20 @@ return ReadOnly("Buff", {
   },
   [180128] = {
     BuffId = 180128,
-    BuffType = T.RT_249,
+    BuffType = T.RT_251,
     BuffTypeImgPath = "Dot_Wind",
-    DotDatas = T.RT_256,
-    FXMID = T.RT_121,
+    DotDatas = T.RT_258,
+    FXMID = T.RT_123,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [180131] = {
     AddAttrs = {
-      [1] = T.RT_257
+      [1] = T.RT_259
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_258,
+    BuffEffects = T.RT_260,
     BuffId = 180131,
     BuffType = {
       10,
@@ -5728,10 +6067,10 @@ return ReadOnly("Buff", {
   },
   [180132] = {
     AddAttrs = {
-      [1] = T.RT_259
+      [1] = T.RT_261
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_260,
+    BuffEffects = T.RT_262,
     BuffId = 180132,
     BuffType = {
       10,
@@ -5747,10 +6086,10 @@ return ReadOnly("Buff", {
   },
   [180133] = {
     AddAttrs = {
-      [1] = T.RT_261
+      [1] = T.RT_263
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_262,
+    BuffEffects = T.RT_264,
     BuffId = 180133,
     BuffType = {
       10,
@@ -5765,9 +6104,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [180134] = {
-    AddAttrs = T.RT_264,
+    AddAttrs = T.RT_266,
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_265,
+    BuffEffects = T.RT_267,
     BuffId = 180134,
     BuffType = {
       10,
@@ -5783,16 +6122,16 @@ return ReadOnly("Buff", {
   },
   [180135] = {
     AddAttrs = {
-      [1] = T.RT_257,
-      [2] = T.RT_266
+      [1] = T.RT_259,
+      [2] = T.RT_268
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_258,
+    BuffEffects = T.RT_260,
     BuffId = 180135,
-    BuffType = T.RT_267,
+    BuffType = T.RT_269,
     BuffTypeImgPath = "BonusDmg_Water",
-    DisperseBuffType = T.RT_268,
-    ForbidBuffType = T.RT_268,
+    DisperseBuffType = T.RT_270,
+    ForbidBuffType = T.RT_270,
     IconPriority = 23,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -5800,16 +6139,16 @@ return ReadOnly("Buff", {
   },
   [180136] = {
     AddAttrs = {
-      [1] = T.RT_259,
-      [2] = T.RT_266
+      [1] = T.RT_261,
+      [2] = T.RT_268
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_260,
+    BuffEffects = T.RT_262,
     BuffId = 180136,
-    BuffType = T.RT_267,
+    BuffType = T.RT_269,
     BuffTypeImgPath = "BonusDmg_Fire",
-    DisperseBuffType = T.RT_269,
-    ForbidBuffType = T.RT_269,
+    DisperseBuffType = T.RT_271,
+    ForbidBuffType = T.RT_271,
     IconPriority = 22,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -5817,16 +6156,16 @@ return ReadOnly("Buff", {
   },
   [180137] = {
     AddAttrs = {
-      [1] = T.RT_261,
-      [2] = T.RT_266
+      [1] = T.RT_263,
+      [2] = T.RT_268
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_262,
+    BuffEffects = T.RT_264,
     BuffId = 180137,
-    BuffType = T.RT_267,
+    BuffType = T.RT_269,
     BuffTypeImgPath = "BonusDmg_Thunder",
-    DisperseBuffType = T.RT_270,
-    ForbidBuffType = T.RT_270,
+    DisperseBuffType = T.RT_272,
+    ForbidBuffType = T.RT_272,
     IconPriority = 21,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -5834,16 +6173,16 @@ return ReadOnly("Buff", {
   },
   [180138] = {
     AddAttrs = {
-      [1] = T.RT_263,
-      [2] = T.RT_266
+      [1] = T.RT_265,
+      [2] = T.RT_268
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_265,
+    BuffEffects = T.RT_267,
     BuffId = 180138,
-    BuffType = T.RT_267,
+    BuffType = T.RT_269,
     BuffTypeImgPath = "BonusDmg_Wind",
-    DisperseBuffType = T.RT_271,
-    ForbidBuffType = T.RT_271,
+    DisperseBuffType = T.RT_273,
+    ForbidBuffType = T.RT_273,
     IconPriority = 20,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -5859,7 +6198,7 @@ return ReadOnly("Buff", {
       }
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_90,
+    BuffEffects = T.RT_92,
     BuffId = 180141,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -5867,6 +6206,76 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MaxLayer = 45,
     MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [180151] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "BonusDamage",
+        Type = "Water",
+        Value = 0.2
+      },
+      [2] = {
+        AttrName = "BonusDamage",
+        Type = "Fire",
+        Value = 0.2
+      },
+      [3] = {
+        AttrName = "BonusDamage",
+        Type = "Thunder",
+        Value = 0.2
+      },
+      [4] = T.RT_274
+    },
+    BuffId = 180151,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "BonusDmg_Common",
+    DisperseBuffType = T.RT_275,
+    ForbidBuffType = T.RT_275,
+    IconPriority = 24,
+    IsShowInBillboard = true,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [180152] = {
+    BuffId = 180152,
+    BuffType = T.RT_239,
+    CombatConditionId = 71,
+    HaloDatas = {
+      [1] = {
+        AuraRange = -1,
+        BuffId = 180153,
+        Camp = "Friend"
+      }
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    RemoveWhenSpZero = true
+  },
+  [180153] = {
+    AddAttrs = T.RT_156,
+    BuffId = 180153,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Damage_Ignore",
+    IconPriority = 24,
+    IsShowInBillboard = true,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [180154] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        DamageTag = "Skill1",
+        IndividualRateZone = 1,
+        Stackable = 1,
+        Value = 0.03
+      }
+    },
+    BuffId = 180154,
+    DisableSkills = {"Reload"},
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [180191] = {
@@ -5907,7 +6316,7 @@ return ReadOnly("Buff", {
     VisualEffects = {180201}
   },
   [180221] = {
-    ActivateSkills = T.RT_272,
+    ActivateSkills = T.RT_276,
     AllowSkillSustainModify = true,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_180221.BP_Buff_180221",
     BuffId = 180221,
@@ -5916,7 +6325,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [180222] = {
-    ActivateSkills = T.RT_272,
+    ActivateSkills = T.RT_276,
     BuffId = 180222,
     BuffType = T.RT_3,
     MaxLayer = 4,
@@ -5961,7 +6370,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 1,
         Interval = 1,
         Rate = 0.5,
@@ -5992,7 +6401,7 @@ return ReadOnly("Buff", {
         Type = "Dot"
       }
     },
-    FXMID = T.RT_99,
+    FXMID = T.RT_101,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -6030,7 +6439,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [210004] = {
-    AddAttrs = T.RT_140,
+    AddAttrs = T.RT_142,
     BuffId = 210004,
     CombatConditionId = 1002,
     MaxLayer = 2,
@@ -6038,36 +6447,36 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [210101] = {
-    AddPassiveEffect = T.RT_340,
+    AddPassiveEffect = T.RT_348,
     AllowSkillSustainModify = true,
     BuffId = 210101,
-    BuffType = T.RT_341,
+    BuffType = T.RT_349,
     BuffTypeImgPath = "Dot_Common",
-    DotDatas = T.RT_343,
+    DotDatas = T.RT_351,
     DotDeathSe = 210102,
-    FXMID = T.RT_344,
+    FXMID = T.RT_352,
     IsShowInBillboard = true,
     MaxLayer = 6,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree",
     Priority = 999,
-    VisualEffects = T.RT_340
+    VisualEffects = T.RT_348
   },
   [210103] = {
-    AddPassiveEffect = T.RT_340,
+    AddPassiveEffect = T.RT_348,
     AllowSkillSustainModify = true,
     BuffId = 210103,
-    BuffType = T.RT_341,
+    BuffType = T.RT_349,
     BuffTypeImgPath = "Dot_Common",
-    DotDatas = T.RT_343,
+    DotDatas = T.RT_351,
     DotDeathSe = 210102,
-    FXMID = T.RT_344,
+    FXMID = T.RT_352,
     IsShowInBillboard = true,
     MaxLayer = 8,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree",
     Priority = 999,
-    VisualEffects = T.RT_340
+    VisualEffects = T.RT_348
   },
   [210105] = {
     BuffId = 210105,
@@ -6218,7 +6627,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [210213] = {
-    AddAttrs = T.RT_345,
+    AddAttrs = T.RT_353,
     BuffId = 210213,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -6241,7 +6650,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [210215] = {
-    AddAttrs = T.RT_347,
+    AddAttrs = T.RT_355,
     BuffId = 210215,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -6284,7 +6693,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     RemoveWhenSpZero = true,
-    VisualEffects = T.RT_357
+    VisualEffects = T.RT_365
   },
   [220111] = {
     AllowSkillSustainModify = true,
@@ -6302,7 +6711,7 @@ return ReadOnly("Buff", {
   },
   [220112] = {
     AddAttrs = {
-      [1] = T.RT_358,
+      [1] = T.RT_366,
       [2] = {
         AttrName = "DamageRate",
         RateZone = "Normal",
@@ -6320,7 +6729,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [220113] = {
-    AddAttrs = T.RT_336,
+    AddAttrs = T.RT_343,
     BuffId = 220113,
     BuffTypeImgPath = "Skill_Effi_Up",
     MergeRule1 = "Global",
@@ -6353,8 +6762,8 @@ return ReadOnly("Buff", {
     BuffId = 220122,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Damaged_Water_Up",
-    DisperseBuffType = T.RT_357,
-    ForbidBuffType = T.RT_357,
+    DisperseBuffType = T.RT_365,
+    ForbidBuffType = T.RT_365,
     IsShowInBillboard = true,
     MaxLayer = 3,
     MergeRule1 = "Global",
@@ -6380,7 +6789,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [220141] = {
-    AddAttrs = T.RT_347,
+    AddAttrs = T.RT_355,
     BuffId = 220141,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -6389,7 +6798,7 @@ return ReadOnly("Buff", {
     AllowSkillSustainModify = true,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_230100.BP_Buff_230100",
     BuffId = 230100,
-    BuffType = T.RT_102,
+    BuffType = T.RT_104,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -6399,7 +6808,7 @@ return ReadOnly("Buff", {
     VisualEffects = {230104}
   },
   [230101] = {
-    AddAttrs = T.RT_89,
+    AddAttrs = T.RT_91,
     AllowSkillSustainModify = true,
     BuffId = 230101,
     BuffType = T.RT_25,
@@ -6419,8 +6828,8 @@ return ReadOnly("Buff", {
         0,
         1
       },
-      FresnelColorRange = T.RT_143,
-      FresnelColorStrength = T.RT_360
+      FresnelColorRange = T.RT_145,
+      FresnelColorStrength = T.RT_368
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -6434,7 +6843,7 @@ return ReadOnly("Buff", {
       }
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_359,
+    BuffEffects = T.RT_367,
     BuffId = 230103,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Cri_Up",
@@ -6457,7 +6866,7 @@ return ReadOnly("Buff", {
         Value = 0.02
       }
     },
-    BuffEffects = T.RT_359,
+    BuffEffects = T.RT_367,
     BuffId = 230121,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Cri_Up",
@@ -6468,10 +6877,10 @@ return ReadOnly("Buff", {
   },
   [230122] = {
     BuffId = 230122,
-    BuffType = {21, 41},
+    BuffType = T.RT_369,
     DotDatas = {
       [1] = {
-        DamageTag = T.RT_250,
+        DamageTag = T.RT_252,
         DamageType = "Water",
         Immediately = 1,
         Interval = 2,
@@ -6484,11 +6893,11 @@ return ReadOnly("Buff", {
   },
   [240121] = {
     AddAttrs = {
-      [1] = T.RT_363
+      [1] = T.RT_372
     },
     AllowSkillSustainModify = true,
     BuffId = 240121,
-    BuffType = {10, 240121},
+    BuffType = T.RT_373,
     BuffTypeImgPath = "Skill_Inten_Up",
     EffectCreatureID = 240118,
     IconPriority = 15,
@@ -6496,42 +6905,42 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     SpawnECOnlyPlayer = true,
-    VisualEffects = T.RT_364
+    VisualEffects = T.RT_374
   },
   [240122] = {
     AddAttrs = {
-      [1] = T.RT_363,
-      [2] = T.RT_81
+      [1] = T.RT_372,
+      [2] = T.RT_83
     },
     AllowSkillSustainModify = true,
     BuffId = 240122,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
-    DisperseBuffType = T.RT_364,
+    DisperseBuffType = T.RT_374,
     EffectCreatureID = 240118,
-    ForbidBuffType = T.RT_364,
+    ForbidBuffType = T.RT_374,
     IconPriority = 15,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     SpawnECOnlyPlayer = true,
-    VisualEffects = T.RT_364
+    VisualEffects = T.RT_374
   },
   [240123] = {
-    AddAttrs = T.RT_130,
+    AddAttrs = T.RT_132,
     AllowSkillSustainModify = true,
     BuffId = 240123,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
-    FresnelParams = T.RT_367,
+    FresnelParams = T.RT_377,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_368
+    VisualEffects = T.RT_378
   },
   [240124] = {
     AddAttrs = {
-      [1] = T.RT_91,
+      [1] = T.RT_93,
       [2] = {
         AttrName = "BonusDamage",
         Type = "Attack",
@@ -6542,11 +6951,106 @@ return ReadOnly("Buff", {
     BuffId = 240124,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Spd_Up",
-    FresnelParams = T.RT_367,
+    FresnelParams = T.RT_377,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_368
+    VisualEffects = T.RT_378
+  },
+  [240125] = {
+    AddAttrs = T.RT_345,
+    AllowSkillSustainModify = true,
+    BuffId = 240125,
+    BuffType = T.RT_373,
+    BuffTypeImgPath = "Skill_Inten_Up",
+    EffectCreatureID = 240118,
+    IconPriority = 15,
+    IsShowInBillboard = true,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge",
+    SpawnECOnlyPlayer = true,
+    VisualEffects = T.RT_374
+  },
+  [240126] = {
+    AddAttrs = {
+      [1] = T.RT_206,
+      [2] = T.RT_83
+    },
+    AllowSkillSustainModify = true,
+    BuffId = 240126,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Skill_Inten_Up",
+    DisperseBuffType = T.RT_374,
+    EffectCreatureID = 240118,
+    ForbidBuffType = T.RT_374,
+    IconPriority = 15,
+    IsShowInBillboard = true,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge",
+    SpawnECOnlyPlayer = true,
+    VisualEffects = T.RT_374
+  },
+  [240127] = {
+    AddAttrs = T.RT_132,
+    AllowSkillSustainModify = true,
+    BuffId = 240127,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Weapon_Spd_Up",
+    FresnelParams = T.RT_377,
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    VisualEffects = T.RT_378
+  },
+  [240128] = {
+    AddAttrs = {
+      [1] = T.RT_93,
+      [2] = {
+        AttrName = "BonusDamage",
+        Type = "Water",
+        Value = 1
+      },
+      [3] = {
+        AttrName = "BonusDamage",
+        Type = "Fire",
+        Value = 1
+      },
+      [4] = {
+        AttrName = "BonusDamage",
+        Type = "Wind",
+        Value = 1
+      },
+      [5] = {
+        AttrName = "BonusDamage",
+        Type = "Thunder",
+        Value = 1
+      }
+    },
+    AllowSkillSustainModify = true,
+    BuffId = 240128,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Weapon_Spd_Up",
+    FresnelParams = T.RT_377,
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    VisualEffects = T.RT_378
+  },
+  [240129] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        RateZone = "Almighty",
+        ValueUseValue = 1
+      }
+    },
+    AllowSkillSustainModify = true,
+    BuffId = 240129,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Damage_Up",
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
   },
   [240131] = {
     BuffId = 240131,
@@ -6567,7 +7071,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [240133] = {
-    AddAttrs = T.RT_369,
+    AddAttrs = T.RT_379,
     AllowSkillSustainModify = true,
     BuffId = 240133,
     BuffType = {10, 240133},
@@ -6579,7 +7083,7 @@ return ReadOnly("Buff", {
   },
   [240134] = {
     AddAttrs = {
-      [1] = T.RT_358,
+      [1] = T.RT_366,
       [2] = {
         AttrName = "StrongValue",
         Stackable = 1,
@@ -6590,8 +7094,8 @@ return ReadOnly("Buff", {
     BuffId = 240134,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Spd_Up",
-    DisperseBuffType = T.RT_370,
-    ForbidBuffType = T.RT_370,
+    DisperseBuffType = T.RT_380,
+    ForbidBuffType = T.RT_380,
     IsShowInBillboard = true,
     MaxLayer = 3,
     MergeRule1 = "Global",
@@ -6686,7 +7190,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [310004] = {
-    AddAttrs = T.RT_140,
+    AddAttrs = T.RT_142,
     BuffId = 310004,
     CombatConditionId = 1003,
     MaxLayer = 2,
@@ -6694,58 +7198,58 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [310111] = {
-    AddPassiveEffect = T.RT_387,
+    AddPassiveEffect = T.RT_397,
     BuffId = 310111,
-    BuffType = T.RT_388,
+    BuffType = T.RT_398,
     BuffTypeImgPath = "Char_Linen_02",
-    ForbidBuffType = T.RT_387,
+    ForbidBuffType = T.RT_397,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_389
+    VisualEffects = T.RT_399
   },
   [310112] = {
     AddPassiveEffect = {310112},
     BuffId = 310112,
-    BuffType = T.RT_388,
+    BuffType = T.RT_398,
     BuffTypeImgPath = "Char_Linen_02",
-    ForbidBuffType = T.RT_387,
+    ForbidBuffType = T.RT_397,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_389
+    VisualEffects = T.RT_399
   },
   [310120] = {
-    ActivateSkills = T.RT_390,
+    ActivateSkills = T.RT_400,
     AllowSkillSustainModify = true,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_310120.BP_Buff_310120",
     BuffId = 310120,
-    BuffType = T.RT_156,
-    CameraParam = T.RT_231,
-    DisableSkills = T.RT_391,
-    DotDatas = T.RT_393,
+    BuffType = T.RT_157,
+    CameraParam = T.RT_232,
+    DisableSkills = T.RT_401,
+    DotDatas = T.RT_403,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_232,
-    ReplaceActions = T.RT_394,
+    NotEnterCharacterTagType = T.RT_404,
+    ReplaceActions = T.RT_405,
     ReplaceMobileAttackButtonIcon = true,
     SetIdleTag = "SkillIdle",
     UseSummonWeapon = 1
   },
   [310121] = {
-    ActivateSkills = T.RT_390,
+    ActivateSkills = T.RT_400,
     AllowSkillSustainModify = true,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_310120.BP_Buff_310120",
-    BuffDamagedRate = T.RT_197,
+    BuffDamagedRate = T.RT_198,
     BuffId = 310121,
-    BuffType = T.RT_156,
-    CameraParam = T.RT_231,
-    DisableSkills = T.RT_391,
-    DotDatas = T.RT_393,
+    BuffType = T.RT_157,
+    CameraParam = T.RT_232,
+    DisableSkills = T.RT_401,
+    DotDatas = T.RT_403,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_232,
-    ReplaceActions = T.RT_394,
+    NotEnterCharacterTagType = T.RT_404,
+    ReplaceActions = T.RT_405,
     ReplaceMobileAttackButtonIcon = true,
     SetIdleTag = "SkillIdle",
     UseSummonWeapon = 1
@@ -6753,9 +7257,9 @@ return ReadOnly("Buff", {
   [310122] = {
     BuffId = 310122,
     FresnelParams = {
-      FresnelColor = T.RT_142,
-      FresnelColorRange = T.RT_143,
-      FresnelColorStrength = T.RT_360
+      FresnelColor = T.RT_144,
+      FresnelColorRange = T.RT_145,
+      FresnelColorStrength = T.RT_368
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
@@ -6823,7 +7327,7 @@ return ReadOnly("Buff", {
         Value = 0.35
       }
     },
-    BuffEffects = T.RT_59,
+    BuffEffects = T.RT_61,
     BuffId = 310141,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Morale",
@@ -6841,7 +7345,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 310203,
-    BuffInitEffects = T.RT_90,
+    BuffInitEffects = T.RT_92,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
@@ -6850,20 +7354,24 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [310204] = {
-    ActivateSkills = T.RT_395,
+    ActivateSkills = T.RT_406,
     AllowSkillSustainModify = true,
     BuffId = 310204,
-    DotDatas = T.RT_397,
+    DotDatas = T.RT_408,
+    LayerExtraBuff = T.RT_409,
+    MaxLayer = 1,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     RemoveWhenSpZero = true
   },
   [310206] = {
-    ActivateSkills = T.RT_395,
-    AddAttrs = T.RT_399,
+    ActivateSkills = T.RT_406,
+    AddAttrs = T.RT_411,
     AllowSkillSustainModify = true,
     BuffId = 310206,
-    DotDatas = T.RT_397,
+    DotDatas = T.RT_408,
+    LayerExtraBuff = T.RT_409,
+    MaxLayer = 1,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     RemoveWhenSpZero = true
@@ -6887,6 +7395,8 @@ return ReadOnly("Buff", {
     BuffType = T.RT_25,
     BuffTypeImgPath = "Xier",
     IsShowInBillboard = true,
+    LayerExtraBuff = T.RT_412,
+    MaxLayer = 1,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -6898,6 +7408,37 @@ return ReadOnly("Buff", {
     BuffType = T.RT_25,
     BuffTypeImgPath = "Xier",
     IsShowInBillboard = true,
+    LayerExtraBuff = T.RT_412,
+    MaxLayer = 1,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [310221] = {
+    ActivateSkills = {
+      [310201] = 310212
+    },
+    BuffId = 310221,
+    ExecSkillEffectWhenRemoved = {310232},
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [310222] = {
+    BuffId = 310222,
+    CombatConditionId = 310204,
+    ExecSkillEffectWhenRemoved = {310233},
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [310223] = {
+    BuffId = 310223,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [310224] = {
+    AddAttrs = T.RT_414,
+    AddPassiveEffect = {20600},
+    BuffId = 310224,
+    CombatConditionId = 310206,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -6915,8 +7456,8 @@ return ReadOnly("Buff", {
         0,
         0
       },
-      FresnelColorRange = T.RT_243,
-      FresnelColorStrength = T.RT_400
+      FresnelColorRange = T.RT_245,
+      FresnelColorStrength = T.RT_415
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
@@ -6943,10 +7484,10 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [310304] = {
-    AddAttrs = T.RT_146,
+    AddAttrs = T.RT_147,
     AllowSkillSustainModify = true,
     BuffId = 310304,
-    BuffInitEffects = T.RT_337,
+    BuffInitEffects = T.RT_344,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Effi_Up",
     IsShowInBillboard = true,
@@ -6979,9 +7520,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [310321] = {
-    AddAttrs = T.RT_101,
+    AddAttrs = T.RT_103,
     BuffId = 310321,
-    BuffInitEffects = T.RT_247,
+    BuffInitEffects = T.RT_249,
     BuffType = {
       21,
       42,
@@ -6993,13 +7534,13 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [310323] = {
-    AddAttrs = T.RT_402,
+    AddAttrs = T.RT_417,
     BuffId = 310323,
-    BuffInitEffects = T.RT_247,
-    BuffType = T.RT_403,
+    BuffInitEffects = T.RT_249,
+    BuffType = T.RT_418,
     BuffTypeImgPath = "Slowdown",
-    DisperseBuffType = T.RT_404,
-    ForbidBuffType = T.RT_404,
+    DisperseBuffType = T.RT_419,
+    ForbidBuffType = T.RT_419,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -7008,10 +7549,10 @@ return ReadOnly("Buff", {
     ActivateSkills = {
       [310401] = 310411
     },
-    AddAttrs = T.RT_362,
+    AddAttrs = T.RT_371,
     AllowSkillSustainModify = true,
     BuffId = 310411,
-    BuffType = T.RT_405,
+    BuffType = T.RT_420,
     BuffTypeImgPath = "Common_Buff",
     DisableSkills = {
       "Attack",
@@ -7031,7 +7572,7 @@ return ReadOnly("Buff", {
       }
     },
     EnableFreeRun = true,
-    ForbidenJumpState = T.RT_406,
+    ForbidenJumpState = T.RT_421,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
@@ -7045,7 +7586,7 @@ return ReadOnly("Buff", {
       "Avoid"
     },
     RemoveWhenSpZero = true,
-    SpecialEffect = T.RT_407
+    SpecialEffect = T.RT_422
   },
   [310421] = {
     ActivateSkills = {
@@ -7053,7 +7594,7 @@ return ReadOnly("Buff", {
     },
     AllowSkillSustainModify = true,
     BuffId = 310421,
-    BuffType = T.RT_405,
+    BuffType = T.RT_420,
     CannotBeHitted = true,
     ForbidCatch = true,
     MergeRule1 = "Personal",
@@ -7070,7 +7611,7 @@ return ReadOnly("Buff", {
     VisualEffects = {310403}
   },
   [310423] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     AllowSkillSustainModify = true,
     BuffId = 310423,
     BuffType = T.RT_25,
@@ -7115,7 +7656,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 310426,
-    BuffInitEffects = T.RT_94,
+    BuffInitEffects = T.RT_96,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Berserk",
     IsShowInBillboard = true,
@@ -7142,7 +7683,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [320100] = {
-    AddAttrs = T.RT_123,
+    AddAttrs = T.RT_125,
     BuffId = 320100,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Hot_Up",
@@ -7150,7 +7691,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         Condition = 2,
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 0,
         Interval = 1,
         Rate = 0.004,
@@ -7160,10 +7701,10 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    UISpecialEffect = T.RT_408
+    UISpecialEffect = T.RT_423
   },
   [320101] = {
-    AddAttrs = T.RT_123,
+    AddAttrs = T.RT_125,
     BuffId = 320101,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Hot_Up",
@@ -7171,7 +7712,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         Condition = 2,
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 0,
         Interval = 1,
         Rate = 0.003,
@@ -7181,7 +7722,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    UISpecialEffect = T.RT_408
+    UISpecialEffect = T.RT_423
   },
   [320102] = {
     BuffId = 320102,
@@ -7219,7 +7760,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [320111] = {
-    AddPassiveEffect = T.RT_409,
+    AddPassiveEffect = T.RT_424,
     AllowSkillSustainModify = true,
     BuffId = 320111,
     BuffTypeImgPath = "Common_Debuff_Aura",
@@ -7247,11 +7788,11 @@ return ReadOnly("Buff", {
     BuffId = 320112,
     BuffType = T.RT_17,
     BuffTypeImgPath = "Dot_Common",
-    DotDatas = T.RT_252,
+    DotDatas = T.RT_254,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_409
+    VisualEffects = T.RT_424
   },
   [320122] = {
     BuffId = 320122,
@@ -7271,7 +7812,7 @@ return ReadOnly("Buff", {
     VisualEffects = {320201}
   },
   [320203] = {
-    AddAttrs = T.RT_369,
+    AddAttrs = T.RT_379,
     BuffId = 320203,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Skill_Spd_Up",
@@ -7336,7 +7877,7 @@ return ReadOnly("Buff", {
         AttrName = "FireDamageRate",
         Value = 0.35
       },
-      [2] = T.RT_81
+      [2] = T.RT_83
     },
     BuffId = 320213,
     BuffTypeImgPath = "Damage_Up",
@@ -7348,7 +7889,7 @@ return ReadOnly("Buff", {
     BuffId = 320231,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    ReplaceActions = T.RT_410
+    ReplaceActions = T.RT_425
   },
   [320232] = {
     BuffId = 320232,
@@ -7368,15 +7909,154 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [320292] = {
-    AddAttrs = T.RT_314,
+    AddAttrs = T.RT_323,
     BuffId = 320292,
     CombatConditionId = 1003,
     MaxLayer = 2,
     MergeRule1 = "Global",
     MergeRule2 = "NewFree"
   },
+  [320301] = {
+    ActivateSkills = {
+      [320302] = 320362
+    },
+    AllowSkillSustainModify = true,
+    BuffId = 320301,
+    DotDatas = {
+      [1] = T.RT_426,
+      [2] = {
+        Interval = 1,
+        Type = "SecondSpChange",
+        Value = -20
+      }
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    RemoveWhenSpZero = true
+  },
+  [320321] = {
+    ActivateSkills = {
+      [320302] = 320372
+    },
+    BuffId = 320321,
+    DisableEmoIdle = true,
+    DisableSkills = {
+      "Attack",
+      "FallAttack",
+      "HeavyAttack",
+      "Reload",
+      "SlideAttack",
+      "HeavyShooting"
+    },
+    DotDatas = T.RT_427,
+    ForbidCatch = true,
+    ForbidenJumpState = T.RT_421,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    NotEnterCharacterTagType = T.RT_428,
+    RemoveWhenSpZero = true,
+    ReplaceActions = T.RT_405,
+    UseSummonWeapon = 1
+  },
+  [320331] = {
+    AddPassiveEffect = {320303},
+    AllowSkillSustainModify = true,
+    BuffId = 320331,
+    BuffType = T.RT_204,
+    CombatConditionId = 320306,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    VisualEffects = {320331}
+  },
+  [320332] = {
+    BuffId = 320332,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [320341] = {
+    AddAttrs = T.RT_430,
+    BuffId = 320341,
+    BuffTypeImgPath = "Damage_Ignore",
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [320351] = {
+    BuffId = 320351,
+    BuffType = {320351},
+    DisperseBuffType = {320353, 320355},
+    HaloDatas = {
+      [1] = {
+        AuraRange = -1,
+        BuffId = 320352,
+        Camp = "Friend"
+      }
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [320352] = {
+    AddAttrs = T.RT_40,
+    BuffId = 320352,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Skill_Spd_Up",
+    IsShowInBillboard = true,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [320353] = {
+    BuffId = 320353,
+    BuffType = {320353},
+    DisperseBuffType = {320351, 320355},
+    HaloDatas = {
+      [1] = {
+        AuraRange = -1,
+        BuffId = 320354,
+        Camp = "Friend"
+      }
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [320354] = {
+    AddAttrs = T.RT_132,
+    BuffId = 320354,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Weapon_Spd_Up",
+    IsShowInBillboard = true,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [320355] = {
+    BuffId = 320355,
+    BuffType = {320355},
+    DisperseBuffType = {320351, 320353},
+    HaloDatas = {
+      [1] = {
+        AuraRange = -1,
+        BuffId = 320356,
+        Camp = "Friend"
+      }
+    },
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [320356] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "FireDamageRate",
+        Value = "#1"
+      }
+    },
+    BuffId = 320356,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Damage_Up",
+    IsShowInBillboard = true,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
   [330101] = {
-    AddAttrs = T.RT_41,
+    AddAttrs = T.RT_43,
     BuffId = 330101,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -7388,7 +8068,7 @@ return ReadOnly("Buff", {
   },
   [330121] = {
     BuffId = 330121,
-    BuffInitEffects = T.RT_58,
+    BuffInitEffects = T.RT_60,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Damaged_Up",
     IsShowInBillboard = true,
@@ -7426,9 +8106,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [330142] = {
-    AddAttrs = T.RT_412,
+    AddAttrs = T.RT_432,
     BuffId = 330142,
-    BuffInitEffects = T.RT_169,
+    BuffInitEffects = T.RT_170,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
     IsShowInBillboard = true,
@@ -7468,7 +8148,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [410004] = {
-    AddAttrs = T.RT_140,
+    AddAttrs = T.RT_142,
     BuffId = 410004,
     CombatConditionId = 1004,
     MaxLayer = 2,
@@ -7483,7 +8163,7 @@ return ReadOnly("Buff", {
   [410102] = {
     AddAttrs = T.RT_223,
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_90,
+    BuffEffects = T.RT_92,
     BuffId = 410102,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -7498,14 +8178,7 @@ return ReadOnly("Buff", {
     AddPassiveEffect = {410103},
     AllowSkillSustainModify = true,
     BuffId = 410111,
-    DotDatas = {
-      [1] = {
-        DotDelay = 2,
-        Interval = 1,
-        Type = "SpChange",
-        Value = -20
-      }
-    },
+    DotDatas = T.RT_427,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     RemoveWhenSpZero = true
@@ -7543,7 +8216,7 @@ return ReadOnly("Buff", {
     VisualEffects = {410102}
   },
   [410123] = {
-    AddAttrs = T.RT_480,
+    AddAttrs = T.RT_500,
     BuffId = 410123,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Boost",
@@ -7571,7 +8244,7 @@ return ReadOnly("Buff", {
     VisualEffects = {410124, 410129}
   },
   [410124] = {
-    AddAttrs = T.RT_480,
+    AddAttrs = T.RT_500,
     BuffId = 410124,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Boost",
@@ -7582,7 +8255,7 @@ return ReadOnly("Buff", {
   },
   [410125] = {
     BuffId = 410125,
-    BuffType = T.RT_372,
+    BuffType = T.RT_382,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -7633,7 +8306,7 @@ return ReadOnly("Buff", {
       }
     },
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_59,
+    BuffEffects = T.RT_61,
     BuffId = 410214,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Morale",
@@ -7673,9 +8346,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [410231] = {
-    AddAttrs = T.RT_89,
+    AddAttrs = T.RT_91,
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_90,
+    BuffEffects = T.RT_92,
     BuffId = 410231,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -7691,7 +8364,7 @@ return ReadOnly("Buff", {
         Stackable = 1
       }
     },
-    BuffEffects = T.RT_169,
+    BuffEffects = T.RT_170,
     BuffId = 410241,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
@@ -7701,7 +8374,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [410242] = {
-    AddAttrs = T.RT_347,
+    AddAttrs = T.RT_355,
     BuffId = 410242,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -7709,7 +8382,7 @@ return ReadOnly("Buff", {
   [410243] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_410243.BP_Buff_410243",
     BuffId = 410243,
-    DotDatas = T.RT_482,
+    DotDatas = T.RT_502,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     RemoveWhenSpZero = true
@@ -7752,14 +8425,14 @@ return ReadOnly("Buff", {
     VisualEffects = {410203}
   },
   [410252] = {
-    AddAttrs = T.RT_402,
+    AddAttrs = T.RT_417,
     BuffId = 410252,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [410301] = {
     AddAttrs = {
-      [1] = T.RT_334
+      [1] = T.RT_340
     },
     AllowSkillSustainModify = true,
     BuffId = 410301,
@@ -7823,14 +8496,12 @@ return ReadOnly("Buff", {
       "HeavyShooting",
       "SlideAttack"
     },
-    DisperseBuffType = T.RT_483,
-    ExecSkillEffectWhenRemoved = {410347},
+    DisperseBuffType = T.RT_503,
+    ExecSkillEffectWhenRemoved = {410347, 410372},
     EyeStrength = 1500,
     ForbidCatch = true,
-    ForbidenJumpState = T.RT_406,
-    LayerExtraBuff = {
-      [1] = 410341
-    },
+    ForbidenJumpState = T.RT_421,
+    InitialEffect = {410371},
     MaxLayer = 1,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
@@ -7840,8 +8511,7 @@ return ReadOnly("Buff", {
       "Interactive",
       "Seating",
       "Slide"
-    },
-    ReplaceActions = {Attack = "Fire", Fire = "Attack"}
+    }
   },
   [410324] = {
     ActivateSkills = {
@@ -7850,20 +8520,24 @@ return ReadOnly("Buff", {
       [410322] = 410324
     },
     BuffId = 410324,
-    BuffType = T.RT_483,
+    BuffType = T.RT_503,
     DisableSkillByOwners = {
       Attack = "UltraWeapon"
     },
     DisperseBuffType = {410323, 410327},
+    LayerExtraBuff = {
+      [1] = 410333
+    },
+    MaxLayer = 1,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [410325] = {
     AddAttrs = {
-      [1] = T.RT_484
+      [1] = T.RT_504
     },
     BuffId = 410325,
-    BuffSpModify = T.RT_485,
+    BuffSpModify = T.RT_505,
     BuffTypeImgPath = "Skill_Spd_Up",
     IsShowInBillboard = true,
     MaxLayer = 30,
@@ -7872,14 +8546,14 @@ return ReadOnly("Buff", {
   },
   [410326] = {
     AddAttrs = {
-      [1] = T.RT_484,
+      [1] = T.RT_504,
       [2] = {
         AttrName = "StrongValue",
         Value = 0.03
       }
     },
     BuffId = 410326,
-    BuffSpModify = T.RT_485,
+    BuffSpModify = T.RT_505,
     BuffTypeImgPath = "Skill_Spd_Up",
     IsShowInBillboard = true,
     MaxLayer = 30,
@@ -7889,7 +8563,30 @@ return ReadOnly("Buff", {
   [410327] = {
     BuffId = 410327,
     BuffType = {410327},
-    ForbidenJumpState = T.RT_406
+    ForbidenJumpState = T.RT_421,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [410331] = {
+    BuffId = 410331,
+    CombatConditionId = 512,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge",
+    ReplaceActions = {Attack = "Fire", Fire = "Attack"}
+  },
+  [410332] = {
+    BuffId = 410332,
+    CombatConditionId = 511,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge",
+    ReplaceActions = {PreAim = "Attack"}
+  },
+  [410333] = {
+    BuffId = 410333,
+    CombatConditionId = 511,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge",
+    ReplaceActions = {Fire = "PreAim", PreAim = "Fire"}
   },
   [410341] = {
     BuffId = 410341,
@@ -7921,10 +8618,10 @@ return ReadOnly("Buff", {
     CombatConditionId = 410308,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    SpecialEffect = T.RT_407
+    SpecialEffect = T.RT_422
   },
   [410362] = {
-    AddAttrs = T.RT_399,
+    AddAttrs = T.RT_411,
     BuffId = 410362,
     CombatConditionId = 76,
     MergeRule1 = "Global",
@@ -7933,7 +8630,7 @@ return ReadOnly("Buff", {
   [410363] = {
     BuffId = 410363,
     FresnelParams = {
-      Color = T.RT_275
+      Color = T.RT_279
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
@@ -7986,14 +8683,15 @@ return ReadOnly("Buff", {
   [420111] = {
     ActivateSkills = {FallAttack = 420111},
     BuffId = 420111,
+    BuffType = T.RT_508,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_488
+    VisualEffects = T.RT_509
   },
   [420112] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_105,
+    BuffEffects = T.RT_107,
     BuffId = 420112,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -8003,13 +8701,13 @@ return ReadOnly("Buff", {
   },
   [420113] = {
     AddAttrs = {
-      [1] = T.RT_163,
+      [1] = T.RT_164,
       [2] = {
         AttrName = "AttackRangeModifierValue",
         Value = 60
       }
     },
-    BuffEffects = T.RT_164,
+    BuffEffects = T.RT_165,
     BuffId = 420113,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Range_Up",
@@ -8020,6 +8718,27 @@ return ReadOnly("Buff", {
   [420114] = {
     BuffId = 420114,
     MaxLayer = 6,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [420115] = {
+    ActivateSkills = {FallAttack = 420112},
+    BuffId = 420115,
+    BuffType = T.RT_508,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge",
+    VisualEffects = T.RT_509
+  },
+  [420116] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageIgnoreDefence",
+        DamageTag = "FallAttack",
+        Value = 1
+      }
+    },
+    BuffId = 420116,
+    BuffType = T.RT_508,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -8045,7 +8764,7 @@ return ReadOnly("Buff", {
   },
   [420123] = {
     BuffId = 420123,
-    BuffType = T.RT_488,
+    BuffType = T.RT_509,
     HaloDatas = {
       [1] = {
         AuraRange = -1,
@@ -8063,7 +8782,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [420124] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     AddPassiveEffect = {420103},
     BuffId = 420124,
     BuffTypeImgPath = "Damage_Thunder_Up",
@@ -8075,7 +8794,7 @@ return ReadOnly("Buff", {
   },
   [420131] = {
     BuffId = 420131,
-    BuffInitEffects = T.RT_58,
+    BuffInitEffects = T.RT_60,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Char_Yuming_01",
     IsShowInBillboard = true,
@@ -8083,14 +8802,14 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [420141] = {
-    AddAttrs = T.RT_185,
+    AddAttrs = T.RT_186,
     BuffId = 420141,
-    BuffType = T.RT_488,
+    BuffType = T.RT_509,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [420151] = {
-    AddAttrs = T.RT_119,
+    AddAttrs = T.RT_121,
     BuffId = 420151,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -8114,7 +8833,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [420192] = {
-    AddAttrs = T.RT_314,
+    AddAttrs = T.RT_323,
     BuffId = 420192,
     CombatConditionId = 1004,
     MaxLayer = 2,
@@ -8157,8 +8876,8 @@ return ReadOnly("Buff", {
     },
     AllowSkillSustainModify = true,
     BuffId = 420211,
-    BuffType = T.RT_156,
-    DisableSkills = T.RT_391,
+    BuffType = T.RT_157,
+    DisableSkills = T.RT_401,
     DotDatas = {
       [1] = {
         DotDelay = 2,
@@ -8189,7 +8908,7 @@ return ReadOnly("Buff", {
     BuffId = 420213,
     BuffType = T.RT_17,
     BuffTypeImgPath = "Dot_Thunder",
-    DotDatas = T.RT_254,
+    DotDatas = T.RT_256,
     IsShowInBillboard = true,
     MaxLayer = 2,
     MergeRule1 = "Personal",
@@ -8202,7 +8921,7 @@ return ReadOnly("Buff", {
       [1] = {
         BaseAttr = "MaxHp",
         Condition = 2,
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 0,
         Interval = 1,
         Rate = 0.1,
@@ -8252,7 +8971,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [510004] = {
-    AddAttrs = T.RT_140,
+    AddAttrs = T.RT_142,
     BuffId = 510004,
     CombatConditionId = 1005,
     MaxLayer = 2,
@@ -8260,9 +8979,9 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [510101] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_90,
+    BuffEffects = T.RT_92,
     BuffId = 510101,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -8273,23 +8992,23 @@ return ReadOnly("Buff", {
   [510102] = {
     BuffAnimInstance = "Ride",
     BuffId = 510102,
-    BuffType = T.RT_156,
+    BuffType = T.RT_157,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [510103] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     AllowSkillSustainModify = true,
-    BuffDamagedRate = T.RT_515,
+    BuffDamagedRate = T.RT_536,
     BuffId = 510103,
-    BuffType = T.RT_516,
+    BuffType = T.RT_537,
     BuffTypeImgPath = "Songlu",
-    FresnelParams = T.RT_518,
+    FresnelParams = T.RT_539,
     IsShowInBillboard = true,
     MaxLayer = 10,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_519
+    VisualEffects = T.RT_540
   },
   [510104] = {
     AddAttrs = {
@@ -8300,7 +9019,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 510104,
-    BuffInitEffects = T.RT_169,
+    BuffInitEffects = T.RT_170,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
     IsShowInBillboard = true,
@@ -8314,7 +9033,7 @@ return ReadOnly("Buff", {
         Rate = 0.45
       }
     },
-    BuffEffects = T.RT_90,
+    BuffEffects = T.RT_92,
     BuffId = 510105,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -8325,7 +9044,7 @@ return ReadOnly("Buff", {
   },
   [510106] = {
     BuffId = 510106,
-    BuffType = T.RT_520,
+    BuffType = T.RT_541,
     DotDatas = {
       [1] = {
         EffectId = 510161,
@@ -8359,7 +9078,7 @@ return ReadOnly("Buff", {
         Value = 0.3
       }
     },
-    AddPassiveEffect = T.RT_520,
+    AddPassiveEffect = T.RT_541,
     BuffId = 510121,
     BuffType = {
       70,
@@ -8381,22 +9100,14 @@ return ReadOnly("Buff", {
     ForbidenJumpState = T.RT_225,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = {
-      "LandHeavy",
-      "Hit",
-      "Crouch",
-      "Slide",
-      "Avoid",
-      "Interactive",
-      "Seating"
-    },
+    NotEnterCharacterTagType = T.RT_428,
     UseSummonWeapon = 1
   },
   [510122] = {
     BuffId = 510122,
-    BuffType = T.RT_156,
+    BuffType = T.RT_157,
     DisableSkills = {"Attack", "FallAttack"},
-    DotDatas = T.RT_482,
+    DotDatas = T.RT_502,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     VisualEffects = {
@@ -8406,21 +9117,21 @@ return ReadOnly("Buff", {
     }
   },
   [510131] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     AllowSkillSustainModify = true,
-    BuffDamagedRate = T.RT_515,
+    BuffDamagedRate = T.RT_536,
     BuffId = 510131,
-    BuffType = T.RT_516,
+    BuffType = T.RT_537,
     BuffTypeImgPath = "Songlu",
-    FresnelParams = T.RT_518,
+    FresnelParams = T.RT_539,
     IsShowInBillboard = true,
     MaxLayer = 20,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_519
+    VisualEffects = T.RT_540
   },
   [510161] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     BuffId = 510161,
     BuffTypeImgPath = "Berserk",
     IsShowInBillboard = true,
@@ -8465,7 +9176,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    SpecialEffect = T.RT_521
+    SpecialEffect = T.RT_542
   },
   [510212] = {
     AddAttrs = {
@@ -8494,7 +9205,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    SpecialEffect = T.RT_521
+    SpecialEffect = T.RT_542
   },
   [510213] = {
     AddAttrs = {
@@ -8511,10 +9222,10 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [510221] = {
-    AddAttrs = T.RT_93,
+    AddAttrs = T.RT_95,
     AllowSkillSustainModify = true,
     BuffId = 510221,
-    BuffType = T.RT_522,
+    BuffType = T.RT_543,
     BuffTypeImgPath = "Weapon_Spd_Up",
     CannotBeHitted = true,
     ForbidCatch = true,
@@ -8522,21 +9233,17 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
-    VisualEffects = T.RT_523
+    VisualEffects = T.RT_544
   },
   [510222] = {
     AddAttrs = {
-      [1] = T.RT_91,
-      [2] = T.RT_92,
-      [3] = {
-        AttrName = "BonusDamage",
-        Type = "Wind",
-        Value = 0.2
-      }
+      [1] = T.RT_93,
+      [2] = T.RT_94,
+      [3] = T.RT_274
     },
     AllowSkillSustainModify = true,
     BuffId = 510222,
-    BuffType = T.RT_522,
+    BuffType = T.RT_543,
     BuffTypeImgPath = "Weapon_Spd_Up",
     CannotBeHitted = true,
     ForbidCatch = true,
@@ -8544,7 +9251,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
-    VisualEffects = T.RT_523
+    VisualEffects = T.RT_544
   },
   [510231] = {
     AllowSkillSustainModify = true,
@@ -8564,8 +9271,8 @@ return ReadOnly("Buff", {
     AllowSkillSustainModify = true,
     BuffId = 530100,
     BuffType = {70, 530102},
-    CameraParam = T.RT_231,
-    DisableSkills = T.RT_524,
+    CameraParam = T.RT_232,
+    DisableSkills = T.RT_545,
     DotDatas = {
       [1] = {
         Condition = 530122,
@@ -8585,7 +9292,7 @@ return ReadOnly("Buff", {
     EnableFlight = 1,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    ReplaceActions = T.RT_394,
+    ReplaceActions = T.RT_405,
     ReplaceMobileAttackButtonIcon = true,
     UseSummonWeapon = 1
   },
@@ -8594,7 +9301,7 @@ return ReadOnly("Buff", {
     BuffId = 530101,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_525
+    VisualEffects = T.RT_546
   },
   [530102] = {
     AllowSkillSustainModify = true,
@@ -8615,7 +9322,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    OverrideAttrs = T.RT_353
+    OverrideAttrs = T.RT_361
   },
   [530111] = {
     BuffId = 530111,
@@ -8629,7 +9336,7 @@ return ReadOnly("Buff", {
         Value = 1500
       }
     },
-    BuffDamagedRate = T.RT_162,
+    BuffDamagedRate = T.RT_163,
     BuffId = 530112,
     BuffType = {11, 530102},
     BuffTypeImgPath = "Damaged_Down",
@@ -8641,15 +9348,9 @@ return ReadOnly("Buff", {
     NotEnterCharacterTagType = T.RT_33
   },
   [530113] = {
-    AddAttrs = {
-      [1] = {
-        AttrName = "DamageRate",
-        RateZone = "Almighty",
-        Value = 0.5
-      }
-    },
+    AddAttrs = T.RT_430,
     BuffId = 530113,
-    BuffType = T.RT_526,
+    BuffType = T.RT_547,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -8670,7 +9371,7 @@ return ReadOnly("Buff", {
   },
   [530122] = {
     BuffId = 530122,
-    BuffType = T.RT_526,
+    BuffType = T.RT_547,
     DotDatas = {
       [1] = {
         DotDelay = 2.7,
@@ -8683,10 +9384,10 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [530131] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     AllowSkillSustainModify = true,
     BuffId = 530131,
-    BuffInitEffects = T.RT_94,
+    BuffInitEffects = T.RT_96,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Berserk",
     IsShowInBillboard = true,
@@ -8697,7 +9398,7 @@ return ReadOnly("Buff", {
     AddAttrs = T.RT_23,
     AllowSkillSustainModify = true,
     BuffId = 530132,
-    BuffInitEffects = T.RT_169,
+    BuffInitEffects = T.RT_170,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Atk_Up",
     IsShowInBillboard = true,
@@ -8705,10 +9406,10 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [530133] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     AllowSkillSustainModify = true,
     BuffId = 530133,
-    BuffInitEffects = T.RT_105,
+    BuffInitEffects = T.RT_107,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
     IsShowInBillboard = true,
@@ -8732,22 +9433,22 @@ return ReadOnly("Buff", {
   [540101] = {
     AllowSkillSustainModify = true,
     BuffId = 540101,
-    BuffType = T.RT_527,
+    BuffType = T.RT_548,
     BuffTypeImgPath = "Common_Buff_Aura",
-    DotDatas = T.RT_529,
+    DotDatas = T.RT_550,
     HaloDatas = {
       [1] = {
         AuraRange = -1,
         BuffId = 540111,
         Camp = "Friend"
       },
-      [2] = T.RT_530
+      [2] = T.RT_551
     },
     IconPriority = 1,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_531
+    VisualEffects = T.RT_552
   },
   [540102] = {
     AddAttrs = {
@@ -8757,16 +9458,16 @@ return ReadOnly("Buff", {
     BuffId = 540102,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Atk_Down",
-    DotDatas = T.RT_256,
+    DotDatas = T.RT_258,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     VisualEffects = {540124}
   },
   [540103] = {
-    AddAttrs = T.RT_51,
+    AddAttrs = T.RT_53,
     BuffId = 540103,
-    BuffInitEffects = T.RT_361,
+    BuffInitEffects = T.RT_370,
     BuffTypeImgPath = "Weapon_Trigger_Up",
     IconPriority = 99,
     IsShowInBillboard = true,
@@ -8780,7 +9481,7 @@ return ReadOnly("Buff", {
         0.02,
         1
       },
-      FresnelColorRange = T.RT_143,
+      FresnelColorRange = T.RT_145,
       FresnelColorStrength = {Default = 0, Ranged = 8}
     }
   },
@@ -8788,7 +9489,7 @@ return ReadOnly("Buff", {
     BuffId = 540111,
     BuffType = {11, 540111},
     BuffTypeImgPath = "Hot_Up",
-    DotDatas = T.RT_533,
+    DotDatas = T.RT_554,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -8796,8 +9497,8 @@ return ReadOnly("Buff", {
   [540112] = {
     AddAttrs = T.RT_203,
     BuffId = 540112,
-    BuffInitEffects = T.RT_247,
-    BuffType = T.RT_403,
+    BuffInitEffects = T.RT_249,
+    BuffType = T.RT_418,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -8807,22 +9508,22 @@ return ReadOnly("Buff", {
   [540113] = {
     AllowSkillSustainModify = true,
     BuffId = 540113,
-    BuffType = T.RT_527,
+    BuffType = T.RT_548,
     BuffTypeImgPath = "Common_Buff_Aura",
-    DotDatas = T.RT_529,
+    DotDatas = T.RT_550,
     HaloDatas = {
       [1] = {
         AuraRange = -1,
         BuffId = 540114,
         Camp = "Friend"
       },
-      [2] = T.RT_530
+      [2] = T.RT_551
     },
     IconPriority = 1,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_531
+    VisualEffects = T.RT_552
   },
   [540114] = {
     AddAttrs = {
@@ -8835,39 +9536,39 @@ return ReadOnly("Buff", {
     BuffId = 540114,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Hot_Up",
-    DisperseBuffType = T.RT_531,
-    DotDatas = T.RT_533,
-    ForbidBuffType = T.RT_531,
+    DisperseBuffType = T.RT_552,
+    DotDatas = T.RT_554,
+    ForbidBuffType = T.RT_552,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [540121] = {
-    AddAttrs = T.RT_264,
+    AddAttrs = T.RT_266,
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_534,
+    BuffEffects = T.RT_555,
     BuffId = 540121,
     BuffType = {10, 540121},
     BuffTypeImgPath = "BonusDmg_Wind",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_535
+    VisualEffects = T.RT_556
   },
   [540122] = {
-    AddAttrs = T.RT_264,
+    AddAttrs = T.RT_266,
     AddPassiveEffect = {540102},
     AllowSkillSustainModify = true,
-    BuffEffects = T.RT_534,
+    BuffEffects = T.RT_555,
     BuffId = 540122,
     BuffType = T.RT_25,
     BuffTypeImgPath = "BonusDmg_Wind",
-    DisperseBuffType = T.RT_534,
-    ForbidBuffType = T.RT_534,
+    DisperseBuffType = T.RT_555,
+    ForbidBuffType = T.RT_555,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_535
+    VisualEffects = T.RT_556
   },
   [540123] = {
     AddAttrs = {
@@ -8878,7 +9579,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 540123,
-    BuffInitEffects = T.RT_90,
+    BuffInitEffects = T.RT_92,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
@@ -8889,7 +9590,7 @@ return ReadOnly("Buff", {
   [540124] = {
     AllowSkillSustainModify = true,
     BuffId = 540124,
-    BuffType = T.RT_273,
+    BuffType = T.RT_277,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -8913,7 +9614,7 @@ return ReadOnly("Buff", {
       "0.5",
       "30"
     },
-    DisableSkills = T.RT_524,
+    DisableSkills = T.RT_545,
     DotDatas = {
       [1] = {
         DotDelay = 3,
@@ -8923,7 +9624,7 @@ return ReadOnly("Buff", {
       }
     },
     EnableFlight = 1,
-    ForbidBuffType = T.RT_536,
+    ForbidBuffType = T.RT_557,
     HaloDatas = {
       [1] = {
         AuraRange = -1,
@@ -8933,16 +9634,17 @@ return ReadOnly("Buff", {
     },
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    ReplaceActions = T.RT_394,
+    ReplaceActions = T.RT_405,
     ReplaceMobileAttackButtonIcon = true,
-    UseSummonWeapon = 1
+    UseSummonWeapon = 1,
+    VisualEffects = T.RT_557
   },
   [540202] = {
     AddAttrs = {
-      [1] = T.RT_510,
-      [2] = T.RT_468
+      [1] = T.RT_531,
+      [2] = T.RT_488
     },
-    BuffDamagedRate = T.RT_197,
+    BuffDamagedRate = T.RT_198,
     BuffId = 540202,
     BuffType = {540221, 540202},
     CameraParam = {
@@ -9010,7 +9712,7 @@ return ReadOnly("Buff", {
     },
     AllowSkillSustainModify = true,
     BuffId = 540221,
-    BuffType = T.RT_537,
+    BuffType = T.RT_558,
     ExecSkillEffectWhenRemoved = {540228},
     InitialEffect = {540227},
     MergeRule1 = "Personal",
@@ -9046,7 +9748,7 @@ return ReadOnly("Buff", {
   },
   [540241] = {
     BuffId = 540241,
-    BuffType = T.RT_536,
+    BuffType = T.RT_557,
     HaloDatas = {
       [1] = {
         AuraRange = -1,
@@ -9059,7 +9761,7 @@ return ReadOnly("Buff", {
   },
   [540242] = {
     AddAttrs = {
-      [1] = T.RT_118,
+      [1] = T.RT_120,
       [2] = {
         AttrName = "DamageRate",
         DamageTag = "HyperTrigger",
@@ -9076,7 +9778,7 @@ return ReadOnly("Buff", {
   },
   [540243] = {
     BuffId = 540243,
-    BuffType = T.RT_537,
+    BuffType = T.RT_558,
     HaloDatas = {
       [1] = {
         AuraRange = -1,
@@ -9104,7 +9806,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [540245] = {
-    AddAttrs = T.RT_155,
+    AddAttrs = T.RT_156,
     BuffId = 540245,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Ignore",
@@ -9128,7 +9830,7 @@ return ReadOnly("Buff", {
   },
   [600101] = {
     BuffId = 600101,
-    BuffType = T.RT_403,
+    BuffType = T.RT_418,
     BuffTypeImgPath = "Weapon_Spd_Down",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -9139,11 +9841,11 @@ return ReadOnly("Buff", {
     BuffId = 600501,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Dot_Common",
-    DotDatas = T.RT_498,
+    DotDatas = T.RT_519,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_499
+    VisualEffects = T.RT_520
   },
   [600502] = {
     BuffId = 600502,
@@ -9152,17 +9854,17 @@ return ReadOnly("Buff", {
       60,
       600502
     },
-    ForbidBuffType = T.RT_372,
+    ForbidBuffType = T.RT_382,
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    SpecialEffect = T.RT_279,
+    SpecialEffect = T.RT_283,
     VisualEffects = {600505}
   },
   [700221] = {
     BuffId = 700221,
-    DisperseBuffType = T.RT_548,
-    ForbidBuffType = T.RT_548,
+    DisperseBuffType = T.RT_569,
+    ForbidBuffType = T.RT_569,
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -9176,8 +9878,8 @@ return ReadOnly("Buff", {
   },
   [700501] = {
     AddAttrs = {
-      [1] = T.RT_469,
-      [2] = T.RT_139,
+      [1] = T.RT_489,
+      [2] = T.RT_141,
       [3] = {
         AttrName = "DamagedRate",
         IndividualRateZone = 1,
@@ -9194,7 +9896,7 @@ return ReadOnly("Buff", {
   },
   [700502] = {
     BuffId = 700502,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     BuffTypeImgPath = "Team_Caster",
     HaloDatas = {
       [1] = {
@@ -9231,8 +9933,8 @@ return ReadOnly("Buff", {
   },
   [700602] = {
     AddAttrs = {
-      [1] = T.RT_469,
-      [2] = T.RT_139
+      [1] = T.RT_489,
+      [2] = T.RT_141
     },
     BuffId = 700602,
     BuffType = T.RT_3,
@@ -9240,7 +9942,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 0.2,
         Rate = 0.02,
         Type = "Hot"
@@ -9262,12 +9964,12 @@ return ReadOnly("Buff", {
     Priority = 100,
     SetCharacterTag = "Stun",
     StunType = "StunParalysis",
-    VisualEffects = T.RT_333
+    VisualEffects = T.RT_339
   },
   [700801] = {
     BuffId = 700801,
     BuffType = T.RT_3,
-    DMMIParams = T.RT_550,
+    DMMIParams = T.RT_571,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 100,
@@ -9279,7 +9981,7 @@ return ReadOnly("Buff", {
     BuffId = 701101,
     BuffType = {11, 302},
     BuffTypeImgPath = "Common_Buff",
-    FXMID = T.RT_551,
+    FXMID = T.RT_572,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -9295,11 +9997,11 @@ return ReadOnly("Buff", {
   [701501] = {
     BuffId = 701501,
     BuffType = T.RT_3,
-    DMMIParams = T.RT_550,
+    DMMIParams = T.RT_571,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 100,
-    VisualEffects = T.RT_552
+    VisualEffects = T.RT_573
   },
   [701601] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff.BP_Buff",
@@ -9324,7 +10026,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 1,
         Rate = 0.2,
         Type = "Hot"
@@ -9350,7 +10052,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 100,
-    VisualEffects = T.RT_552
+    VisualEffects = T.RT_573
   },
   [800202] = {
     BuffId = 800202,
@@ -9375,7 +10077,7 @@ return ReadOnly("Buff", {
     BuffTypeImgPath = "Hot_Up",
     DotDatas = {
       [1] = {
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 0,
         Interval = 1,
         Rate = 0.025,
@@ -9388,7 +10090,7 @@ return ReadOnly("Buff", {
   },
   [850001] = {
     BuffId = 850001,
-    LockHp = T.RT_274,
+    LockHp = T.RT_278,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9396,10 +10098,10 @@ return ReadOnly("Buff", {
     BuffId = 850002,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_556,
+    ForbidBuffType = T.RT_577,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [850201] = {
     BuffId = 850201,
@@ -9420,8 +10122,8 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [850204] = {
-    AddAttrs = T.RT_182,
-    BuffEffects = T.RT_247,
+    AddAttrs = T.RT_183,
+    BuffEffects = T.RT_249,
     BuffId = 850204,
     BuffType = {42},
     MergeRule1 = "Global",
@@ -9482,7 +10184,7 @@ return ReadOnly("Buff", {
   [850302] = {
     BuffId = 850302,
     ForbidBuffType = {40},
-    LockHp = T.RT_493,
+    LockHp = T.RT_514,
     LockHpUI = 1,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -9507,12 +10209,12 @@ return ReadOnly("Buff", {
   },
   [850306] = {
     BuffId = 850306,
-    LockHp = T.RT_493,
+    LockHp = T.RT_514,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [850307] = {
-    AddAttrs = T.RT_148,
+    AddAttrs = T.RT_149,
     BuffId = 850307,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
@@ -9532,12 +10234,12 @@ return ReadOnly("Buff", {
     BuffId = 850309,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_556,
-    LockHp = T.RT_493,
+    ForbidBuffType = T.RT_577,
+    LockHp = T.RT_514,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterTarget = true,
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [850310] = {
     BuffId = 850310,
@@ -9555,7 +10257,7 @@ return ReadOnly("Buff", {
     BuffId = 850311,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    LockHp = T.RT_557,
+    LockHp = T.RT_578,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9563,12 +10265,12 @@ return ReadOnly("Buff", {
     BuffId = 850312,
     BuffTypeImgPath = "Invincible",
     CannotBeCutTN = true,
-    ForbidBuffType = T.RT_372,
+    ForbidBuffType = T.RT_382,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     NotEnterTarget = true,
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [850313] = {
     BuffId = 850313,
@@ -9618,8 +10320,8 @@ return ReadOnly("Buff", {
     },
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_530101.BP_Buff_530101",
     BuffId = 850405,
-    CameraParam = T.RT_231,
-    DisableSkills = T.RT_524,
+    CameraParam = T.RT_232,
+    DisableSkills = T.RT_545,
     DotDatas = {
       [1] = {
         Interval = 1,
@@ -9630,9 +10332,9 @@ return ReadOnly("Buff", {
     EnableFlight = 1,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    ReplaceActions = T.RT_394,
+    ReplaceActions = T.RT_405,
     UseSummonWeapon = 1,
-    VisualEffects = T.RT_525
+    VisualEffects = T.RT_546
   },
   [850406] = {
     BuffId = 850406,
@@ -9640,7 +10342,7 @@ return ReadOnly("Buff", {
     BuffTypeImgPath = "Dot_Common",
     DotDatas = {
       [1] = {
-        DamageTag = T.RT_496,
+        DamageTag = T.RT_517,
         Interval = 0.5,
         Rate = 0.3,
         Type = "Dot"
@@ -9649,7 +10351,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_539
+    VisualEffects = T.RT_560
   },
   [850501] = {
     AddPassiveEffect = {850501},
@@ -9672,7 +10374,7 @@ return ReadOnly("Buff", {
     },
     BuffId = 850502,
     BuffType = T.RT_3,
-    CameraParam = T.RT_558,
+    CameraParam = T.RT_579,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9708,13 +10410,13 @@ return ReadOnly("Buff", {
   },
   [850901] = {
     BuffId = 850901,
-    LockHp = T.RT_274,
+    LockHp = T.RT_278,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [850902] = {
     BuffId = 850902,
-    LockHp = T.RT_557,
+    LockHp = T.RT_578,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9735,7 +10437,7 @@ return ReadOnly("Buff", {
     MaxLayer = 5,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_546
+    VisualEffects = T.RT_567
   },
   [851002] = {
     AllowSkillSustainModify = true,
@@ -9757,7 +10459,7 @@ return ReadOnly("Buff", {
     },
     BuffId = 851003,
     BuffType = T.RT_3,
-    CameraParam = T.RT_558,
+    CameraParam = T.RT_579,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9792,7 +10494,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     TimeDilation = 0.9,
-    VisualEffects = T.RT_538
+    VisualEffects = T.RT_559
   },
   [851201] = {
     BuffId = 851201,
@@ -9808,18 +10510,18 @@ return ReadOnly("Buff", {
     BuffType = T.RT_3,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_559,
+    ForbidBuffType = T.RT_580,
     ForbidCatch = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495
+    NotEnterCharacterTagType = T.RT_516
   },
   [851203] = {
     BuffId = 851203,
     BuffType = T.RT_3,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_556,
+    ForbidBuffType = T.RT_577,
     LockHp = {Rate = 0.61},
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -9847,14 +10549,14 @@ return ReadOnly("Buff", {
   [851207] = {
     BuffId = 851207,
     BuffType = T.RT_3,
-    CameraParam = T.RT_560,
+    CameraParam = T.RT_581,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [851208] = {
     BuffId = 851208,
     BuffType = T.RT_3,
-    CameraParam = T.RT_560,
+    CameraParam = T.RT_581,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9866,7 +10568,7 @@ return ReadOnly("Buff", {
   },
   [851210] = {
     BuffId = 851210,
-    LockHp = T.RT_385,
+    LockHp = T.RT_395,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9890,7 +10592,7 @@ return ReadOnly("Buff", {
     BuffType = T.RT_3,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_556,
+    ForbidBuffType = T.RT_577,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9899,11 +10601,11 @@ return ReadOnly("Buff", {
     BuffType = T.RT_3,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_556,
+    ForbidBuffType = T.RT_577,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterTarget = true,
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [851301] = {
     BuffId = 851301,
@@ -9922,8 +10624,8 @@ return ReadOnly("Buff", {
   },
   [851302] = {
     AddAttrs = {
-      [1] = T.RT_469,
-      [2] = T.RT_415,
+      [1] = T.RT_489,
+      [2] = T.RT_435,
       [3] = T.RT_11
     },
     BuffId = 851302,
@@ -9957,7 +10659,7 @@ return ReadOnly("Buff", {
   },
   [851701] = {
     BuffId = 851701,
-    LockHp = T.RT_274,
+    LockHp = T.RT_278,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -9974,7 +10676,7 @@ return ReadOnly("Buff", {
   },
   [851901] = {
     BuffId = 851901,
-    LockHp = T.RT_557,
+    LockHp = T.RT_578,
     LockHpUI = 1,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -10007,7 +10709,7 @@ return ReadOnly("Buff", {
     },
     BuffId = 851903,
     BuffType = T.RT_3,
-    CameraParam = T.RT_561,
+    CameraParam = T.RT_582,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -10021,7 +10723,7 @@ return ReadOnly("Buff", {
     },
     BuffId = 851904,
     BuffType = T.RT_3,
-    CameraParam = T.RT_561,
+    CameraParam = T.RT_582,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -10035,14 +10737,14 @@ return ReadOnly("Buff", {
     },
     BuffId = 851905,
     BuffType = T.RT_3,
-    CameraParam = T.RT_561,
+    CameraParam = T.RT_582,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [851906] = {
     BuffId = 851906,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     NextPassParams = {
@@ -10058,19 +10760,19 @@ return ReadOnly("Buff", {
   },
   [851908] = {
     BuffId = 851908,
-    BuffType = T.RT_371,
+    BuffType = T.RT_381,
     BuffTypeImgPath = "Invincible",
-    DisperseBuffType = T.RT_372,
-    ForbidBuffType = T.RT_372,
-    FresnelParams = T.RT_278,
+    DisperseBuffType = T.RT_382,
+    ForbidBuffType = T.RT_382,
+    FresnelParams = T.RT_282,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
     NotEnterTarget = true,
     Priority = 9999,
-    SpecialEffect = T.RT_279,
-    UISpecialEffect = T.RT_280
+    SpecialEffect = T.RT_283,
+    UISpecialEffect = T.RT_284
   },
   [852001] = {
     BossSpCamera = {
@@ -10128,19 +10830,19 @@ return ReadOnly("Buff", {
   },
   [852006] = {
     BuffId = 852006,
-    BuffType = T.RT_371,
+    BuffType = T.RT_381,
     BuffTypeImgPath = "Invincible",
-    DisperseBuffType = T.RT_372,
-    ForbidBuffType = T.RT_372,
-    FresnelParams = T.RT_278,
+    DisperseBuffType = T.RT_382,
+    ForbidBuffType = T.RT_382,
+    FresnelParams = T.RT_282,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
     NotEnterTarget = true,
     Priority = 9999,
-    SpecialEffect = T.RT_279,
-    UISpecialEffect = T.RT_280
+    SpecialEffect = T.RT_283,
+    UISpecialEffect = T.RT_284
   },
   [852007] = {
     BuffId = 852007,
@@ -10158,7 +10860,7 @@ return ReadOnly("Buff", {
   },
   [852201] = {
     BuffId = 852201,
-    BuffType = T.RT_338,
+    BuffType = T.RT_346,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -10169,21 +10871,13 @@ return ReadOnly("Buff", {
   },
   [852401] = {
     BuffId = 852401,
-    BuffType = T.RT_183,
-    BuffTypeImgPath = "Dot_Common",
-    DotDatas = {
-      [1] = {
-        DamageTag = T.RT_13,
-        Interval = 0.5,
-        Rate = 1,
-        Type = "Dot"
-      }
-    },
+    BuffType = T.RT_346,
+    BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
-    MergeRule1 = "Global",
+    MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    TimeDilation = 0.5,
-    VisualEffects = T.RT_418
+    SetCharacterTag = "Stun",
+    StunType = "StunCommon"
   },
   [852501] = {
     BuffId = 852501,
@@ -10205,11 +10899,11 @@ return ReadOnly("Buff", {
     BuffType = T.RT_3,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_556,
+    ForbidBuffType = T.RT_577,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterTarget = true,
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [852505] = {
     BuffId = 852505,
@@ -10223,10 +10917,10 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [852506] = {
+    BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_852506.BP_Buff_852506",
     BuffId = 852506,
-    BuffType = T.RT_338,
+    BuffType = T.RT_369,
     BuffTypeImgPath = "Stun",
-    ExecSkillEffectWhenRemoved = {852527},
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
@@ -10252,7 +10946,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [900003] = {
-    BuffEffects = T.RT_491,
+    BuffEffects = T.RT_512,
     BuffId = 900003,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Dot_Common",
@@ -10284,14 +10978,11 @@ return ReadOnly("Buff", {
   },
   [900302] = {
     AddAttrs = {
-      [1] = {
-        AttrName = "MoveSpeedAddRate",
-        Value = 0.3
-      },
-      [2] = T.RT_165
+      [1] = T.RT_584,
+      [2] = T.RT_166
     },
     BuffId = 900302,
-    BuffType = T.RT_375,
+    BuffType = T.RT_385,
     BuffTypeImgPath = "Boost",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -10318,9 +11009,9 @@ return ReadOnly("Buff", {
   },
   [900601] = {
     BuffId = 900601,
-    BuffType = T.RT_373,
+    BuffType = T.RT_383,
     EffectCreatureID = 900601,
-    FXMID = T.RT_551,
+    FXMID = T.RT_572,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     Priority = 1000
@@ -10345,17 +11036,113 @@ return ReadOnly("Buff", {
       },
       DMMILineWidth = 0.3
     },
-    FXMID = T.RT_551,
+    FXMID = T.RT_572,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     Priority = 1000
   },
+  [901201] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "BonusDamage",
+        Stackable = 1,
+        Type = "Dark",
+        Value = 0.064
+      }
+    },
+    BuffId = 901201,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "BonusDmg_Dark",
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [901202] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "BonusDamage",
+        Stackable = 1,
+        Type = "Water",
+        Value = 0.064
+      }
+    },
+    BuffId = 901202,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "BonusDmg_Water",
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [901203] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "BonusDamage",
+        Stackable = 1,
+        Type = "Fire",
+        Value = 0.064
+      }
+    },
+    BuffId = 901203,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "BonusDmg_Fire",
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [901204] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "BonusDamage",
+        Stackable = 1,
+        Type = "Thunder",
+        Value = 0.064
+      }
+    },
+    BuffId = 901204,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "BonusDmg_Thunder",
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [901205] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "BonusDamage",
+        Stackable = 1,
+        Type = "Wind",
+        Value = 0.064
+      }
+    },
+    BuffId = 901205,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "BonusDmg_Wind",
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [901206] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "BonusDamage",
+        Stackable = 1,
+        Type = "Light",
+        Value = 0.064
+      }
+    },
+    BuffId = 901206,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "BonusDmg_Light",
+    MaxLayer = 10,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
   [950001] = {
     AddAttrs = {
-      [1] = T.RT_469
+      [1] = T.RT_489
     },
     BuffId = 950001,
-    BuffType = T.RT_375,
+    BuffType = T.RT_385,
     BuffTypeImgPath = "Boost",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -10364,20 +11151,20 @@ return ReadOnly("Buff", {
   [950002] = {
     AddPassiveEffect = {950004},
     BuffId = 950002,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [950003] = {
     BuffId = 950003,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     VisualEffects = {950006}
   },
   [950101] = {
     AddAttrs = {
-      [1] = T.RT_540
+      [1] = T.RT_561
     },
     BuffId = 950101,
     BuffType = T.RT_3,
@@ -10386,7 +11173,7 @@ return ReadOnly("Buff", {
   },
   [950401] = {
     BuffId = 950401,
-    ForbidBuffType = T.RT_559,
+    ForbidBuffType = T.RT_580,
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -10403,7 +11190,7 @@ return ReadOnly("Buff", {
   },
   [950403] = {
     BuffId = 950403,
-    LockHp = T.RT_557,
+    LockHp = T.RT_578,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -10533,7 +11320,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1019931] = {
-    AddAttrs = T.RT_80,
+    AddAttrs = T.RT_82,
     BuffId = 1019931,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -10543,7 +11330,7 @@ return ReadOnly("Buff", {
   },
   [1019932] = {
     AddAttrs = {
-      [1] = T.RT_81
+      [1] = T.RT_83
     },
     BuffId = 1019932,
     BuffType = T.RT_25,
@@ -10559,7 +11346,7 @@ return ReadOnly("Buff", {
     },
     BuffId = 1020121,
     BuffType = {70, 71},
-    DisableSkills = T.RT_87,
+    DisableSkills = T.RT_89,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -10581,7 +11368,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1029902] = {
-    AddAttrs = T.RT_96,
+    AddAttrs = T.RT_98,
     BuffId = 1029902,
     BuffType = T.RT_25,
     MaxLayer = 20,
@@ -10616,7 +11403,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1029904] = {
-    AddAttrs = T.RT_96,
+    AddAttrs = T.RT_98,
     BuffId = 1029904,
     BuffType = T.RT_25,
     MaxLayer = 30,
@@ -10624,7 +11411,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1029905] = {
-    AddAttrs = T.RT_98,
+    AddAttrs = T.RT_100,
     BuffId = 1029905,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Weapon_Trigger_Up",
@@ -10654,7 +11441,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1030111] = {
-    AddAttrs = T.RT_101,
+    AddAttrs = T.RT_103,
     BuffId = 1030111,
     BuffType = T.RT_3,
     MergeRule1 = "Personal",
@@ -10663,7 +11450,7 @@ return ReadOnly("Buff", {
   [1030221] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_1030221.BP_Buff_1030221",
     BuffId = 1030221,
-    BuffType = T.RT_102,
+    BuffType = T.RT_104,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
@@ -10672,7 +11459,7 @@ return ReadOnly("Buff", {
     SetCharacterTag = "HitFly"
   },
   [1030222] = {
-    AddAttrs = T.RT_104,
+    AddAttrs = T.RT_106,
     BuffId = 1030222,
     BuffType = T.RT_3,
     MergeRule1 = "Personal",
@@ -10695,43 +11482,43 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1039902] = {
-    AddAttrs = T.RT_107,
+    AddAttrs = T.RT_109,
     BuffId = 1039902,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [1039903] = {
-    AddAttrs = T.RT_109,
+    AddAttrs = T.RT_111,
     BuffId = 1039903,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [1039904] = {
-    AddAttrs = T.RT_111,
+    AddAttrs = T.RT_113,
     BuffId = 1039904,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [1039905] = {
-    AddAttrs = T.RT_113,
+    AddAttrs = T.RT_115,
     BuffId = 1039905,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [1039906] = {
-    AddAttrs = T.RT_115,
+    AddAttrs = T.RT_117,
     BuffId = 1039906,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [1039907] = {
-    AddAttrs = T.RT_117,
+    AddAttrs = T.RT_119,
     BuffId = 1039907,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [1039908] = {
-    AddAttrs = T.RT_119,
+    AddAttrs = T.RT_121,
     BuffId = 1039908,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -10773,7 +11560,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1040141] = {
-    AddAttrs = T.RT_104,
+    AddAttrs = T.RT_106,
     BuffId = 1040141,
     BuffType = T.RT_3,
     MergeRule1 = "Personal",
@@ -10794,6 +11581,118 @@ return ReadOnly("Buff", {
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
+  [1069901] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageRate",
+        DamageTag = "Ranged",
+        RateZone = "Normal",
+        Stackable = 1,
+        Value = 0.1
+      }
+    },
+    BuffId = 1069901,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Damage_Up",
+    IsShowInBillboard = true,
+    MaxLayer = 5,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
+  [1069902] = {
+    AddAttrs = T.RT_109,
+    BuffId = 1069902,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069903] = {
+    AddAttrs = T.RT_111,
+    BuffId = 1069903,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069904] = {
+    AddAttrs = T.RT_113,
+    BuffId = 1069904,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069905] = {
+    AddAttrs = T.RT_115,
+    BuffId = 1069905,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069906] = {
+    AddAttrs = T.RT_117,
+    BuffId = 1069906,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069907] = {
+    AddAttrs = T.RT_119,
+    BuffId = 1069907,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069908] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "WeaponATKModifierValue",
+        Type = "CRanged",
+        ValueUseValue = 1
+      }
+    },
+    BuffId = 1069908,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069909] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "WeaponCRDModifierValue",
+        Type = "CRanged",
+        ValueUseValue = 1
+      }
+    },
+    BuffId = 1069909,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069910] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "WeaponCRIModifierValue",
+        Type = "CRanged",
+        ValueUseValue = 1
+      }
+    },
+    BuffId = 1069910,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069911] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "AttackRangeModifierValue_Bullet",
+        Value = 225
+      }
+    },
+    BuffId = 1069911,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
+  [1069912] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "RayLengthModifierRate_CRanged",
+        Value = 0.9
+      }
+    },
+    BuffId = 1069912,
+    MergeRule1 = "Global",
+    MergeRule2 = "Merge"
+  },
   [1311001] = {
     BuffDamagedRate = T.RT_29,
     BuffId = 1311001,
@@ -10812,7 +11711,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [1440001] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     BuffId = 1440001,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -10837,7 +11736,7 @@ return ReadOnly("Buff", {
   [2010001] = {
     BuffId = 2010001,
     BuffType = T.RT_3,
-    LockHp = T.RT_274,
+    LockHp = T.RT_278,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
@@ -10846,13 +11745,13 @@ return ReadOnly("Buff", {
     BuffType = T.RT_3,
     CannotBeCutTN = true,
     CannotBeHitted = true,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     NotEnterTarget = true,
     Priority = 1000,
-    SpecialEffect = T.RT_279,
-    UISpecialEffect = T.RT_280
+    SpecialEffect = T.RT_283,
+    UISpecialEffect = T.RT_284
   },
   [2010003] = {
     AddAttrs = {
@@ -10909,10 +11808,10 @@ return ReadOnly("Buff", {
   },
   [2010012] = {
     AddAttrs = {
-      [1] = T.RT_281,
-      [2] = T.RT_282,
-      [3] = T.RT_283,
-      [4] = T.RT_284
+      [1] = T.RT_285,
+      [2] = T.RT_286,
+      [3] = T.RT_287,
+      [4] = T.RT_288
     },
     BuffId = 2010012,
     BuffType = T.RT_17,
@@ -10922,10 +11821,10 @@ return ReadOnly("Buff", {
   },
   [2010013] = {
     AddAttrs = {
-      [1] = T.RT_285,
-      [2] = T.RT_286,
-      [3] = T.RT_283,
-      [4] = T.RT_284
+      [1] = T.RT_289,
+      [2] = T.RT_290,
+      [3] = T.RT_287,
+      [4] = T.RT_288
     },
     BuffId = 2010013,
     BuffType = T.RT_17,
@@ -10935,10 +11834,10 @@ return ReadOnly("Buff", {
   },
   [2010014] = {
     AddAttrs = {
-      [1] = T.RT_287,
-      [2] = T.RT_286,
-      [3] = T.RT_282,
-      [4] = T.RT_284
+      [1] = T.RT_291,
+      [2] = T.RT_290,
+      [3] = T.RT_286,
+      [4] = T.RT_288
     },
     BuffId = 2010014,
     BuffType = T.RT_17,
@@ -10948,10 +11847,10 @@ return ReadOnly("Buff", {
   },
   [2010015] = {
     AddAttrs = {
-      [1] = T.RT_288,
-      [2] = T.RT_286,
-      [3] = T.RT_282,
-      [4] = T.RT_283
+      [1] = T.RT_292,
+      [2] = T.RT_290,
+      [3] = T.RT_286,
+      [4] = T.RT_287
     },
     BuffId = 2010015,
     BuffType = T.RT_17,
@@ -10961,8 +11860,8 @@ return ReadOnly("Buff", {
   },
   [2010016] = {
     AddAttrs = {
-      [1] = T.RT_289,
-      [2] = T.RT_290
+      [1] = T.RT_293,
+      [2] = T.RT_294
     },
     BuffId = 2010016,
     BuffType = T.RT_17,
@@ -10972,8 +11871,8 @@ return ReadOnly("Buff", {
   },
   [2010017] = {
     AddAttrs = {
-      [1] = T.RT_291,
-      [2] = T.RT_292
+      [1] = T.RT_295,
+      [2] = T.RT_296
     },
     BuffId = 2010017,
     BuffType = T.RT_17,
@@ -10983,8 +11882,8 @@ return ReadOnly("Buff", {
   },
   [2010018] = {
     AddAttrs = {
-      [1] = T.RT_292,
-      [2] = T.RT_290
+      [1] = T.RT_296,
+      [2] = T.RT_294
     },
     BuffId = 2010018,
     BuffType = T.RT_17,
@@ -10993,10 +11892,10 @@ return ReadOnly("Buff", {
   },
   [2010019] = {
     AddAttrs = {
-      [1] = T.RT_286,
-      [2] = T.RT_282,
-      [3] = T.RT_283,
-      [4] = T.RT_284
+      [1] = T.RT_290,
+      [2] = T.RT_286,
+      [3] = T.RT_287,
+      [4] = T.RT_288
     },
     BuffId = 2010019,
     BuffType = T.RT_17,
@@ -11005,8 +11904,8 @@ return ReadOnly("Buff", {
   },
   [2010020] = {
     AddAttrs = {
-      [1] = T.RT_281,
-      [2] = T.RT_289
+      [1] = T.RT_285,
+      [2] = T.RT_293
     },
     BuffId = 2010020,
     BuffType = T.RT_17,
@@ -11015,8 +11914,8 @@ return ReadOnly("Buff", {
   },
   [2010025] = {
     AddAttrs = {
-      [1] = T.RT_281,
-      [2] = T.RT_288
+      [1] = T.RT_285,
+      [2] = T.RT_292
     },
     BuffId = 2010025,
     BuffType = T.RT_17,
@@ -11025,8 +11924,8 @@ return ReadOnly("Buff", {
   },
   [2010034] = {
     AddAttrs = {
-      [1] = T.RT_285,
-      [2] = T.RT_287
+      [1] = T.RT_289,
+      [2] = T.RT_291
     },
     BuffId = 2010034,
     BuffType = T.RT_17,
@@ -11035,8 +11934,8 @@ return ReadOnly("Buff", {
   },
   [2010035] = {
     AddAttrs = {
-      [1] = T.RT_285,
-      [2] = T.RT_288
+      [1] = T.RT_289,
+      [2] = T.RT_292
     },
     BuffId = 2010035,
     BuffType = T.RT_17,
@@ -11045,8 +11944,8 @@ return ReadOnly("Buff", {
   },
   [2010040] = {
     AddAttrs = {
-      [1] = T.RT_287,
-      [2] = T.RT_289
+      [1] = T.RT_291,
+      [2] = T.RT_293
     },
     BuffId = 2010040,
     BuffType = T.RT_17,
@@ -11055,8 +11954,8 @@ return ReadOnly("Buff", {
   },
   [2010051] = {
     AddAttrs = {
-      [1] = T.RT_288,
-      [2] = T.RT_291
+      [1] = T.RT_292,
+      [2] = T.RT_295
     },
     BuffId = 2010051,
     BuffType = T.RT_17,
@@ -11067,14 +11966,14 @@ return ReadOnly("Buff", {
     BuffId = 2010101,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Common_Buff_Aura",
-    HaloDatas = T.RT_295,
+    HaloDatas = T.RT_299,
     IconPriority = 1,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2010102] = {
-    BuffDamagedRate = T.RT_162,
+    BuffDamagedRate = T.RT_163,
     BuffId = 2010102,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Mon_Roused",
@@ -11083,7 +11982,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2010201] = {
-    BuffDamagedRate = T.RT_296,
+    BuffDamagedRate = T.RT_300,
     BuffId = 2010201,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -11094,7 +11993,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2010202] = {
-    BuffDamagedRate = T.RT_297,
+    BuffDamagedRate = T.RT_301,
     BuffId = 2010202,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -11105,7 +12004,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2010203] = {
-    BuffDamagedRate = T.RT_297,
+    BuffDamagedRate = T.RT_301,
     BuffId = 2010203,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -11116,7 +12015,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2010204] = {
-    BuffDamagedRate = T.RT_297,
+    BuffDamagedRate = T.RT_301,
     BuffId = 2010204,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -11127,7 +12026,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2010205] = {
-    BuffDamagedRate = T.RT_298,
+    BuffDamagedRate = T.RT_302,
     BuffId = 2010205,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -11149,7 +12048,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2010207] = {
-    BuffDamagedRate = T.RT_298,
+    BuffDamagedRate = T.RT_302,
     BuffId = 2010207,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -11163,17 +12062,17 @@ return ReadOnly("Buff", {
     BuffId = 2010211,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Hot_Es",
-    DotDatas = T.RT_300,
+    DotDatas = T.RT_304,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2010212] = {
-    BuffDamagedRate = T.RT_296,
+    BuffDamagedRate = T.RT_300,
     BuffId = 2010212,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
-    DotDatas = T.RT_300,
+    DotDatas = T.RT_304,
     IconPriority = 200,
     IsShowInBillboard = true,
     MaxLayer = 80,
@@ -11213,18 +12112,12 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2010304] = {
-    AddAttrs = {
-      [1] = {
-        AttrName = "SkillIntensity",
-        Rate = 0.2
-      }
-    },
-    BuffDamagedRate = T.RT_297,
+    AddAttrs = T.RT_308,
     BuffId = 2010304,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Skill_Inten_Up",
     IsShowInBillboard = true,
-    LayerExtraBuff = T.RT_303,
+    LayerExtraBuff = T.RT_309,
     MaxLayer = 5,
     MergeRule1 = "Global",
     MergeRule2 = "NewFree"
@@ -11260,11 +12153,11 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2011111] = {
-    BuffDamagedRate = T.RT_306,
+    BuffDamagedRate = T.RT_315,
     BuffId = 2011111,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
-    HaloDatas = T.RT_295,
+    HaloDatas = T.RT_299,
     IconPriority = 200,
     IsShowInBillboard = true,
     MaxLayer = 6,
@@ -11315,7 +12208,7 @@ return ReadOnly("Buff", {
         IndividualRateZone = 1,
         Value = -0.5
       },
-      [2] = T.RT_307
+      [2] = T.RT_316
     },
     BuffId = 2011122,
     MergeRule1 = "Global",
@@ -11323,7 +12216,7 @@ return ReadOnly("Buff", {
   },
   [2011211] = {
     AddAttrs = {
-      [1] = T.RT_308
+      [1] = T.RT_317
     },
     BuffId = 2011211,
     BuffType = T.RT_3,
@@ -11369,7 +12262,7 @@ return ReadOnly("Buff", {
     ForbidCatch = true,
     IconPriority = 1,
     IsShowInBillboard = true,
-    LayerExtraBuff = T.RT_303,
+    LayerExtraBuff = T.RT_309,
     MaxLayer = 5,
     MergeRule1 = "Global",
     MergeRule2 = "NewFree",
@@ -11377,8 +12270,8 @@ return ReadOnly("Buff", {
   },
   [2011222] = {
     AddAttrs = {
-      [1] = T.RT_309,
-      [2] = T.RT_310
+      [1] = T.RT_318,
+      [2] = T.RT_319
     },
     BuffId = 2011222,
     MergeRule1 = "Global",
@@ -11401,7 +12294,7 @@ return ReadOnly("Buff", {
   },
   [2012112] = {
     AddAttrs = {
-      [1] = T.RT_309,
+      [1] = T.RT_318,
       [2] = {
         AttrName = "DamageRate",
         DamageTag = "Weapon",
@@ -11450,7 +12343,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2012221] = {
-    AddAttrs = T.RT_312,
+    AddAttrs = T.RT_321,
     BuffId = 2012221,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Cri_Up",
@@ -11461,7 +12354,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2013111] = {
-    AddAttrs = T.RT_314,
+    AddAttrs = T.RT_323,
     BuffId = 2013111,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Morale",
@@ -11484,7 +12377,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2013121] = {
-    AddAttrs = T.RT_316,
+    AddAttrs = T.RT_325,
     BuffId = 2013121,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -11495,15 +12388,15 @@ return ReadOnly("Buff", {
   },
   [2013122] = {
     AddAttrs = {
-      [1] = T.RT_308,
-      [2] = T.RT_317
+      [1] = T.RT_317,
+      [2] = T.RT_326
     },
     BuffId = 2013122,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2013211] = {
-    AddAttrs = T.RT_316,
+    AddAttrs = T.RT_325,
     BuffId = 2013211,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -11543,16 +12436,16 @@ return ReadOnly("Buff", {
     AddAttrs = {
       [1] = {
         AttrName = "MultiShootModifierRate",
-        Value = 1.2
+        Value = 2
       },
-      [2] = T.RT_317
+      [2] = T.RT_326
     },
     BuffId = 2013222,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2014111] = {
-    AddAttrs = T.RT_319,
+    AddAttrs = T.RT_328,
     BuffId = 2014111,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
@@ -11563,7 +12456,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2014121] = {
-    AddAttrs = T.RT_312,
+    AddAttrs = T.RT_321,
     BuffId = 2014121,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -11575,15 +12468,15 @@ return ReadOnly("Buff", {
   },
   [2014122] = {
     AddAttrs = {
-      [1] = T.RT_310,
-      [2] = T.RT_317
+      [1] = T.RT_319,
+      [2] = T.RT_326
     },
     BuffId = 2014122,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2014211] = {
-    AddAttrs = T.RT_312,
+    AddAttrs = T.RT_321,
     BuffId = 2014211,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -11595,20 +12488,15 @@ return ReadOnly("Buff", {
   },
   [2014212] = {
     AddAttrs = {
-      [1] = T.RT_166,
-      [2] = T.RT_317
+      [1] = T.RT_167,
+      [2] = T.RT_326
     },
     BuffId = 2014212,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2014221] = {
-    AddAttrs = {
-      [1] = {
-        AttrName = "SkillIntensity",
-        Rate = 0.3
-      }
-    },
+    AddAttrs = T.RT_308,
     BuffId = 2014221,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -11658,7 +12546,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2015221] = {
-    AddAttrs = T.RT_324,
+    AddAttrs = T.RT_333,
     BuffId = 2015221,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -11669,7 +12557,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2016121] = {
-    AddAttrs = T.RT_324,
+    AddAttrs = T.RT_333,
     BuffId = 2016121,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -11696,7 +12584,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2016221] = {
-    AddAttrs = T.RT_324,
+    AddAttrs = T.RT_333,
     BuffId = 2016221,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -11707,7 +12595,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2017111] = {
-    AddAttrs = T.RT_324,
+    AddAttrs = T.RT_333,
     BuffId = 2017111,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -11718,7 +12606,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2017121] = {
-    AddAttrs = T.RT_327,
+    AddAttrs = T.RT_336,
     BuffId = 2017121,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -11742,12 +12630,12 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 2017131,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2017211] = {
-    AddAttrs = T.RT_312,
+    AddAttrs = T.RT_321,
     BuffId = 2017211,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
@@ -11778,14 +12666,14 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 2017231,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2020701] = {
-    AddAttrs = T.RT_193,
+    AddAttrs = T.RT_194,
     BuffId = 2020701,
-    BuffInitEffects = T.RT_90,
+    BuffInitEffects = T.RT_92,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
@@ -11794,7 +12682,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [2029901] = {
-    AddAttrs = T.RT_332,
+    AddAttrs = T.RT_338,
     BuffId = 2029901,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Skill_Spd_Up",
@@ -11817,6 +12705,12 @@ return ReadOnly("Buff", {
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
     MaxLayer = 3,
+    MergeRule1 = "Personal",
+    MergeRule2 = "NewFree"
+  },
+  [2030201] = {
+    BuffId = 2030201,
+    BuffType = T.RT_25,
     MergeRule1 = "Personal",
     MergeRule2 = "NewFree"
   },
@@ -11857,42 +12751,42 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [2059903] = {
-    AddAttrs = T.RT_107,
+    AddAttrs = T.RT_109,
     BuffId = 2059903,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2059904] = {
-    AddAttrs = T.RT_109,
+    AddAttrs = T.RT_111,
     BuffId = 2059904,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2059905] = {
-    AddAttrs = T.RT_111,
+    AddAttrs = T.RT_113,
     BuffId = 2059905,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2059906] = {
-    AddAttrs = T.RT_113,
+    AddAttrs = T.RT_115,
     BuffId = 2059906,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2059907] = {
-    AddAttrs = T.RT_115,
+    AddAttrs = T.RT_117,
     BuffId = 2059907,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [2059908] = {
-    AddAttrs = T.RT_117,
+    AddAttrs = T.RT_119,
     BuffId = 2059908,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -12001,8 +12895,8 @@ return ReadOnly("Buff", {
   },
   [3010001] = {
     AddAttrs = {
-      [1] = {AttrName = "MaxHp", Rate = 3},
-      [2] = {AttrName = "MaxES", Rate = 3}
+      [1] = {AttrName = "MaxHp", Rate = 1.5},
+      [2] = {AttrName = "MaxES", Rate = 1.5}
     },
     BuffId = 3010001,
     MergeRule1 = "Global",
@@ -12043,6 +12937,23 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
+  [3010018] = {
+    AddAttrs = {
+      [1] = {
+        AttrName = "DamageIgnoreDefence",
+        DamageTag = "Skill",
+        Value = 0.05
+      }
+    },
+    BuffId = 3010018,
+    BuffType = T.RT_25,
+    BuffTypeImgPath = "Damage_Ignore",
+    IconPriority = 99,
+    IsShowInBillboard = true,
+    MaxLayer = 6,
+    MergeRule1 = "Global",
+    MergeRule2 = "NewFree"
+  },
   [3021001] = {
     AddAttrs = {
       [1] = {AttrName = "DEF", Value = 3000}
@@ -12067,13 +12978,13 @@ return ReadOnly("Buff", {
   },
   [3021003] = {
     BuffId = 3021003,
-    DisperseBuffType = T.RT_374,
-    ForbidBuffType = T.RT_374,
+    DisperseBuffType = T.RT_384,
+    ForbidBuffType = T.RT_384,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [4010001] = {
-    AddAttrs = T.RT_327,
+    AddAttrs = T.RT_336,
     BuffId = 4010001,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -12083,7 +12994,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4010002] = {
-    AddAttrs = T.RT_80,
+    AddAttrs = T.RT_82,
     BuffId = 4010002,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -12229,7 +13140,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4010013] = {
-    AddAttrs = T.RT_345,
+    AddAttrs = T.RT_353,
     BuffId = 4010013,
     BuffType = T.RT_25,
     BuffTypeImgPath = "Hot_Energy",
@@ -12258,7 +13169,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    OverrideAttrs = T.RT_353
+    OverrideAttrs = T.RT_361
   },
   [4010015] = {
     AddAttrs = {
@@ -12286,7 +13197,7 @@ return ReadOnly("Buff", {
   },
   [4010016] = {
     AddAttrs = {
-      [1] = T.RT_415
+      [1] = T.RT_435
     },
     BuffEffects = {6042},
     BuffId = 4010016,
@@ -12297,7 +13208,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020101] = {
-    AddAttrs = T.RT_420,
+    AddAttrs = T.RT_440,
     BuffId = 4020101,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12306,7 +13217,7 @@ return ReadOnly("Buff", {
   },
   [4020102] = {
     AddAttrs = {
-      [1] = T.RT_421
+      [1] = T.RT_441
     },
     BuffId = 4020102,
     BuffType = T.RT_3,
@@ -12315,7 +13226,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020103] = {
-    AddAttrs = T.RT_423,
+    AddAttrs = T.RT_443,
     BuffId = 4020103,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12324,7 +13235,7 @@ return ReadOnly("Buff", {
   },
   [4020104] = {
     AddAttrs = {
-      [1] = T.RT_424
+      [1] = T.RT_444
     },
     BuffId = 4020104,
     BuffType = T.RT_3,
@@ -12334,8 +13245,8 @@ return ReadOnly("Buff", {
   },
   [4020105] = {
     AddAttrs = {
-      [1] = T.RT_419,
-      [2] = T.RT_421
+      [1] = T.RT_439,
+      [2] = T.RT_441
     },
     BuffId = 4020105,
     BuffType = T.RT_3,
@@ -12345,8 +13256,8 @@ return ReadOnly("Buff", {
   },
   [4020106] = {
     AddAttrs = {
-      [1] = T.RT_422,
-      [2] = T.RT_421
+      [1] = T.RT_442,
+      [2] = T.RT_441
     },
     BuffId = 4020106,
     BuffType = T.RT_3,
@@ -12356,8 +13267,8 @@ return ReadOnly("Buff", {
   },
   [4020107] = {
     AddAttrs = {
-      [1] = T.RT_422,
-      [2] = T.RT_419
+      [1] = T.RT_442,
+      [2] = T.RT_439
     },
     BuffId = 4020107,
     BuffType = T.RT_3,
@@ -12386,8 +13297,8 @@ return ReadOnly("Buff", {
   },
   [4020109] = {
     AddAttrs = {
-      [1] = T.RT_422,
-      [2] = T.RT_424
+      [1] = T.RT_442,
+      [2] = T.RT_444
     },
     BuffId = 4020109,
     BuffType = T.RT_3,
@@ -12515,121 +13426,121 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020301] = {
-    AddPassiveEffect = T.RT_425,
+    AddPassiveEffect = T.RT_445,
     BuffId = 4020301,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020302] = {
-    AddPassiveEffect = T.RT_427,
+    AddPassiveEffect = T.RT_447,
     BuffId = 4020302,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020303] = {
-    AddPassiveEffect = T.RT_428,
+    AddPassiveEffect = T.RT_448,
     BuffId = 4020303,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020304] = {
-    AddPassiveEffect = T.RT_429,
+    AddPassiveEffect = T.RT_449,
     BuffId = 4020304,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020305] = {
-    AddPassiveEffect = T.RT_430,
+    AddPassiveEffect = T.RT_450,
     BuffId = 4020305,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020306] = {
-    AddPassiveEffect = T.RT_431,
+    AddPassiveEffect = T.RT_451,
     BuffId = 4020306,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020307] = {
-    AddPassiveEffect = T.RT_432,
+    AddPassiveEffect = T.RT_452,
     BuffId = 4020307,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020308] = {
-    AddPassiveEffect = T.RT_433,
+    AddPassiveEffect = T.RT_453,
     BuffId = 4020308,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020309] = {
-    AddPassiveEffect = T.RT_434,
+    AddPassiveEffect = T.RT_454,
     BuffId = 4020309,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020310] = {
-    AddPassiveEffect = T.RT_435,
+    AddPassiveEffect = T.RT_455,
     BuffId = 4020310,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020311] = {
-    AddPassiveEffect = T.RT_436,
+    AddPassiveEffect = T.RT_456,
     BuffId = 4020311,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020312] = {
-    AddPassiveEffect = T.RT_437,
+    AddPassiveEffect = T.RT_457,
     BuffId = 4020312,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020313] = {
-    AddPassiveEffect = T.RT_438,
+    AddPassiveEffect = T.RT_458,
     BuffId = 4020313,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426
+    NextPassParams = T.RT_446
   },
   [4020401] = {
     AddAttrs = {
@@ -12658,7 +13569,7 @@ return ReadOnly("Buff", {
   },
   [4020403] = {
     AddAttrs = {
-      [1] = T.RT_439
+      [1] = T.RT_459
     },
     BuffId = 4020403,
     BuffType = T.RT_3,
@@ -12669,7 +13580,7 @@ return ReadOnly("Buff", {
   },
   [4020404] = {
     AddAttrs = {
-      [1] = T.RT_440
+      [1] = T.RT_460
     },
     BuffId = 4020404,
     BuffType = T.RT_3,
@@ -12697,7 +13608,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020407] = {
-    AddAttrs = T.RT_412,
+    AddAttrs = T.RT_432,
     BuffId = 4020407,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
@@ -12705,7 +13616,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020408] = {
-    AddAttrs = T.RT_442,
+    AddAttrs = T.RT_462,
     BuffId = 4020408,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
@@ -12714,7 +13625,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020409] = {
-    AddAttrs = T.RT_442,
+    AddAttrs = T.RT_462,
     BuffId = 4020409,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
@@ -12729,7 +13640,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 1,
         Interval = 1,
         Rate = 0.075,
@@ -12756,7 +13667,7 @@ return ReadOnly("Buff", {
   },
   [4020412] = {
     AddAttrs = {
-      [1] = T.RT_441
+      [1] = T.RT_461
     },
     BuffId = 4020412,
     BuffType = T.RT_3,
@@ -12766,7 +13677,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020413] = {
-    AddAttrs = T.RT_332,
+    AddAttrs = T.RT_338,
     BuffId = 4020413,
     BuffType = T.RT_3,
     MaxLayer = 5,
@@ -12796,7 +13707,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 1,
         Interval = 1,
         Rate = 0.035,
@@ -12807,7 +13718,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020501] = {
-    AddAttrs = T.RT_423,
+    AddAttrs = T.RT_443,
     BuffId = 4020501,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12815,7 +13726,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020502] = {
-    AddAttrs = T.RT_444,
+    AddAttrs = T.RT_464,
     BuffId = 4020502,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12823,7 +13734,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020503] = {
-    AddAttrs = T.RT_446,
+    AddAttrs = T.RT_466,
     BuffId = 4020503,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12845,7 +13756,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020505] = {
-    AddAttrs = T.RT_444,
+    AddAttrs = T.RT_464,
     BuffId = 4020505,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12853,7 +13764,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020506] = {
-    AddAttrs = T.RT_444,
+    AddAttrs = T.RT_464,
     BuffId = 4020506,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12861,7 +13772,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020507] = {
-    AddAttrs = T.RT_444,
+    AddAttrs = T.RT_464,
     BuffId = 4020507,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12870,7 +13781,7 @@ return ReadOnly("Buff", {
   },
   [4020508] = {
     AddAttrs = {
-      [1] = T.RT_447
+      [1] = T.RT_467
     },
     BuffId = 4020508,
     BuffType = T.RT_3,
@@ -12879,7 +13790,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020509] = {
-    AddAttrs = T.RT_148,
+    AddAttrs = T.RT_149,
     BuffId = 4020509,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12887,7 +13798,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020510] = {
-    AddAttrs = T.RT_446,
+    AddAttrs = T.RT_466,
     BuffId = 4020510,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12895,7 +13806,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020511] = {
-    AddAttrs = T.RT_446,
+    AddAttrs = T.RT_466,
     BuffId = 4020511,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12903,7 +13814,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020512] = {
-    AddAttrs = T.RT_446,
+    AddAttrs = T.RT_466,
     BuffId = 4020512,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12925,7 +13836,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020514] = {
-    AddAttrs = T.RT_449,
+    AddAttrs = T.RT_469,
     BuffId = 4020514,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12933,7 +13844,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020515] = {
-    AddAttrs = T.RT_449,
+    AddAttrs = T.RT_469,
     BuffId = 4020515,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12941,7 +13852,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020516] = {
-    AddAttrs = T.RT_449,
+    AddAttrs = T.RT_469,
     BuffId = 4020516,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12949,7 +13860,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020517] = {
-    AddAttrs = T.RT_449,
+    AddAttrs = T.RT_469,
     BuffId = 4020517,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12957,7 +13868,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020601] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020601,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12965,7 +13876,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020602] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020602,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -12974,7 +13885,7 @@ return ReadOnly("Buff", {
   },
   [4020603] = {
     AddAttrs = {
-      [1] = T.RT_448,
+      [1] = T.RT_468,
       [2] = {
         AttrName = "DEF",
         Rate = 0.5,
@@ -12998,7 +13909,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020604] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020604,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13006,7 +13917,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020605] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020605,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13014,7 +13925,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020606] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020606,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13023,9 +13934,9 @@ return ReadOnly("Buff", {
   },
   [4020607] = {
     AddAttrs = {
-      [1] = T.RT_422,
-      [2] = T.RT_447,
-      [3] = T.RT_419,
+      [1] = T.RT_442,
+      [2] = T.RT_467,
+      [3] = T.RT_439,
       [4] = {
         AttrName = "MaxES",
         Rate = 0.3,
@@ -13039,7 +13950,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020608] = {
-    AddAttrs = T.RT_456,
+    AddAttrs = T.RT_476,
     BuffId = 4020608,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13048,10 +13959,10 @@ return ReadOnly("Buff", {
   },
   [4020609] = {
     AddAttrs = {
-      [1] = T.RT_440,
-      [2] = T.RT_439,
-      [3] = T.RT_457,
-      [4] = T.RT_458
+      [1] = T.RT_460,
+      [2] = T.RT_459,
+      [3] = T.RT_477,
+      [4] = T.RT_478
     },
     BuffId = 4020609,
     BuffType = T.RT_3,
@@ -13060,7 +13971,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020610] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020610,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13068,7 +13979,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020611] = {
-    AddAttrs = T.RT_456,
+    AddAttrs = T.RT_476,
     BuffId = 4020611,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13076,7 +13987,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020612] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020612,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13084,7 +13995,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020613] = {
-    AddAttrs = T.RT_454,
+    AddAttrs = T.RT_474,
     BuffId = 4020613,
     BuffType = T.RT_3,
     MaxLayer = 2,
@@ -13095,7 +14006,7 @@ return ReadOnly("Buff", {
     BuffId = 4020701,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Dot_Common",
-    DotDatas = T.RT_460,
+    DotDatas = T.RT_480,
     MaxLayer = 2,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -13149,7 +14060,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020706] = {
-    AddAttrs = T.RT_462,
+    AddAttrs = T.RT_482,
     BuffId = 4020706,
     BuffType = T.RT_3,
     CombatConditionId = 4020707,
@@ -13157,7 +14068,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020707] = {
-    AddAttrs = T.RT_464,
+    AddAttrs = T.RT_484,
     BuffId = 4020707,
     BuffType = T.RT_3,
     CombatConditionId = 4020706,
@@ -13165,7 +14076,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020708] = {
-    AddAttrs = T.RT_462,
+    AddAttrs = T.RT_482,
     BuffId = 4020708,
     BuffType = T.RT_3,
     CombatConditionId = 4020706,
@@ -13173,7 +14084,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020709] = {
-    AddAttrs = T.RT_464,
+    AddAttrs = T.RT_484,
     BuffId = 4020709,
     BuffType = T.RT_3,
     CombatConditionId = 4020707,
@@ -13181,7 +14092,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020710] = {
-    AddAttrs = T.RT_462,
+    AddAttrs = T.RT_482,
     BuffId = 4020710,
     BuffType = T.RT_3,
     CombatConditionId = 4020708,
@@ -13189,7 +14100,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020711] = {
-    AddAttrs = T.RT_462,
+    AddAttrs = T.RT_482,
     BuffId = 4020711,
     BuffType = T.RT_3,
     CombatConditionId = 4020709,
@@ -13208,7 +14119,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020713] = {
-    AddAttrs = T.RT_319,
+    AddAttrs = T.RT_328,
     BuffId = 4020713,
     BuffType = T.RT_3,
     CombatConditionId = 4020711,
@@ -13216,7 +14127,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020714] = {
-    AddAttrs = T.RT_466,
+    AddAttrs = T.RT_486,
     BuffId = 4020714,
     BuffType = T.RT_3,
     CombatConditionId = 4020712,
@@ -13224,7 +14135,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020715] = {
-    AddAttrs = T.RT_466,
+    AddAttrs = T.RT_486,
     BuffId = 4020715,
     BuffType = T.RT_3,
     CombatConditionId = 4020713,
@@ -13232,7 +14143,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020716] = {
-    AddAttrs = T.RT_466,
+    AddAttrs = T.RT_486,
     BuffId = 4020716,
     BuffType = T.RT_3,
     CombatConditionId = 4020714,
@@ -13250,7 +14161,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020718] = {
-    AddPassiveEffect = T.RT_467,
+    AddPassiveEffect = T.RT_487,
     BuffId = 4020718,
     BuffType = T.RT_3,
     CombatConditionId = 4020714,
@@ -13288,7 +14199,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020722] = {
-    AddAttrs = T.RT_466,
+    AddAttrs = T.RT_486,
     BuffId = 4020722,
     BuffType = T.RT_3,
     CombatConditionId = 4020710,
@@ -13296,7 +14207,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020723] = {
-    AddPassiveEffect = T.RT_467,
+    AddPassiveEffect = T.RT_487,
     BuffId = 4020723,
     BuffType = T.RT_3,
     CombatConditionId = 4020716,
@@ -13332,7 +14243,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         DefaultHealFX = 1,
         Interval = 1,
         Rate = 0.03,
@@ -13344,7 +14255,7 @@ return ReadOnly("Buff", {
   },
   [4020727] = {
     AddAttrs = {
-      [1] = T.RT_468
+      [1] = T.RT_488
     },
     BuffId = 4020727,
     BuffType = T.RT_3,
@@ -13376,7 +14287,7 @@ return ReadOnly("Buff", {
         RateZone = "Normal",
         Value = 0.25
       },
-      [2] = T.RT_469
+      [2] = T.RT_489
     },
     BuffId = 4020728,
     BuffType = T.RT_3,
@@ -13384,7 +14295,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020729] = {
-    AddAttrs = T.RT_345,
+    AddAttrs = T.RT_353,
     BuffId = 4020729,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -13398,7 +14309,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020731] = {
-    AddAttrs = T.RT_464,
+    AddAttrs = T.RT_484,
     BuffId = 4020731,
     BuffType = T.RT_3,
     CombatConditionId = 4020709,
@@ -13406,7 +14317,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4020732] = {
-    AddAttrs = T.RT_464,
+    AddAttrs = T.RT_484,
     BuffId = 4020732,
     BuffType = T.RT_3,
     CombatConditionId = 4020708,
@@ -13458,7 +14369,7 @@ return ReadOnly("Buff", {
   },
   [4030004] = {
     AddAttrs = {
-      [1] = T.RT_450
+      [1] = T.RT_470
     },
     BuffId = 4030004,
     BuffType = T.RT_3,
@@ -13526,7 +14437,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4030101] = {
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030101,
     BuffType = {11, 4030101},
     BuffTypeImgPath = "ActivityWeapon_01",
@@ -13534,10 +14445,10 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_471
+    VisualEffects = T.RT_491
   },
   [4030201] = {
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030201,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_02",
@@ -13546,7 +14457,7 @@ return ReadOnly("Buff", {
     MaxLayer = 9999,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4030301] = {
     AddAttrs = {
@@ -13558,7 +14469,7 @@ return ReadOnly("Buff", {
         Value = 0.005
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030301,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_05",
@@ -13567,10 +14478,10 @@ return ReadOnly("Buff", {
     MaxLayer = 1000,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4030401] = {
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030401,
     BuffType = {11, 4030401},
     BuffTypeImgPath = "ActivityWeapon_04",
@@ -13579,10 +14490,10 @@ return ReadOnly("Buff", {
     MaxLayer = 10,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4030601] = {
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030601,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_06",
@@ -13601,7 +14512,7 @@ return ReadOnly("Buff", {
         Value = 1
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030602,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_14",
@@ -13609,7 +14520,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4030701] = {
     AddAttrs = {
@@ -13621,7 +14532,7 @@ return ReadOnly("Buff", {
         Value = 0.025
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030701,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -13630,7 +14541,7 @@ return ReadOnly("Buff", {
     MaxLayer = 40,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4030801] = {
     AddAttrs = {
@@ -13640,7 +14551,7 @@ return ReadOnly("Buff", {
         Value = 0.025
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030801,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_03",
@@ -13654,7 +14565,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4030802] = {
-    BuffEffects = T.RT_473,
+    BuffEffects = T.RT_493,
     BuffId = 4030802,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_13",
@@ -13674,7 +14585,7 @@ return ReadOnly("Buff", {
         Value = 0.001
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4030901,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_07",
@@ -13683,7 +14594,7 @@ return ReadOnly("Buff", {
     MaxLayer = 9999,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4031001] = {
     AddAttrs = {
@@ -13695,7 +14606,7 @@ return ReadOnly("Buff", {
         Value = 0.1
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4031001,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_08",
@@ -13704,7 +14615,7 @@ return ReadOnly("Buff", {
     MaxLayer = 9999,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4031101] = {
     AddAttrs = {
@@ -13715,7 +14626,7 @@ return ReadOnly("Buff", {
         Value = 1
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4031101,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_12",
@@ -13723,7 +14634,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_471
+    VisualEffects = T.RT_491
   },
   [4031201] = {
     AddAttrs = {
@@ -13735,7 +14646,7 @@ return ReadOnly("Buff", {
         Value = 0.03
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4031201,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_15",
@@ -13744,7 +14655,7 @@ return ReadOnly("Buff", {
     MaxLayer = 9999,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4031401] = {
     AddAttrs = {
@@ -13761,7 +14672,7 @@ return ReadOnly("Buff", {
         Value = 0.25
       }
     },
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4031401,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_10",
@@ -13770,10 +14681,10 @@ return ReadOnly("Buff", {
     MaxLayer = 4,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_472
+    VisualEffects = T.RT_492
   },
   [4031501] = {
-    BuffEffects = T.RT_470,
+    BuffEffects = T.RT_490,
     BuffId = 4031501,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_09",
@@ -13781,7 +14692,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_471
+    VisualEffects = T.RT_491
   },
   [4031502] = {
     AddAttrs = {
@@ -13793,7 +14704,7 @@ return ReadOnly("Buff", {
         Value = 1
       }
     },
-    BuffEffects = T.RT_473,
+    BuffEffects = T.RT_493,
     BuffId = 4031502,
     BuffType = T.RT_3,
     BuffTypeImgPath = "ActivityWeapon_13",
@@ -13839,7 +14750,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4040103] = {
-    AddAttrs = T.RT_475,
+    AddAttrs = T.RT_495,
     BuffId = 4040103,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -13898,7 +14809,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [4040203] = {
-    AddAttrs = T.RT_475,
+    AddAttrs = T.RT_495,
     BuffId = 4040203,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -13908,7 +14819,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [5000001] = {
-    BuffEffects = T.RT_247,
+    BuffEffects = T.RT_249,
     BuffId = 5000001,
     BuffTypeImgPath = "Weapon_Spd_Down",
     DeadNotRemove = true,
@@ -13925,7 +14836,7 @@ return ReadOnly("Buff", {
         Value = 0.2
       }
     },
-    BuffEffects = T.RT_359,
+    BuffEffects = T.RT_367,
     BuffId = 5000002,
     BuffTypeImgPath = "Cri_Up",
     DeadNotRemove = true,
@@ -13939,7 +14850,7 @@ return ReadOnly("Buff", {
     BuffId = 5000003,
     BuffTypeImgPath = "Hot_Energy",
     DeadNotRemove = true,
-    DotDatas = T.RT_490,
+    DotDatas = T.RT_511,
     IsShowInBillboard = true,
     MaxLayer = 5,
     MergeRule1 = "Global",
@@ -13953,7 +14864,7 @@ return ReadOnly("Buff", {
         Value = 0.5
       }
     },
-    BuffEffects = T.RT_86,
+    BuffEffects = T.RT_88,
     BuffId = 5000004,
     BuffTypeImgPath = "Weapon_Spd_Up",
     DeadNotRemove = true,
@@ -13963,7 +14874,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [5000005] = {
-    AddAttrs = T.RT_420,
+    AddAttrs = T.RT_440,
     BuffEffects = T.RT_224,
     BuffId = 5000005,
     BuffTypeImgPath = "Hot_Up",
@@ -13971,7 +14882,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 1,
         Rate = 0.03,
         Stackable = 1,
@@ -13983,7 +14894,7 @@ return ReadOnly("Buff", {
     MaxLayer = 10,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    UISpecialEffect = T.RT_408
+    UISpecialEffect = T.RT_423
   },
   [5000006] = {
     BuffId = 5000006,
@@ -14001,7 +14912,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [5000007] = {
-    BuffEffects = T.RT_491,
+    BuffEffects = T.RT_512,
     BuffId = 5000007,
     BuffTypeImgPath = "Dot_Common",
     DeadNotRemove = true,
@@ -14019,7 +14930,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [5000008] = {
-    BuffEffects = T.RT_491,
+    BuffEffects = T.RT_512,
     BuffId = 5000008,
     BuffTypeImgPath = "Dot_Common",
     DeadNotRemove = true,
@@ -14043,7 +14954,7 @@ return ReadOnly("Buff", {
         Value = 0.2
       }
     },
-    BuffEffects = T.RT_359,
+    BuffEffects = T.RT_367,
     BuffId = 5000011,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Cri_Up",
@@ -14054,7 +14965,7 @@ return ReadOnly("Buff", {
   },
   [5000012] = {
     BuffId = 5000012,
-    BuffType = T.RT_492,
+    BuffType = T.RT_513,
     HaloDatas = {
       [1] = {
         AuraRange = 4000,
@@ -14071,7 +14982,7 @@ return ReadOnly("Buff", {
     BuffId = 5000013,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Hot_Energy",
-    DotDatas = T.RT_490,
+    DotDatas = T.RT_511,
     IsShowInBillboard = true,
     MaxLayer = 5,
     MergeRule1 = "Global",
@@ -14079,7 +14990,7 @@ return ReadOnly("Buff", {
   },
   [5000014] = {
     BuffId = 5000014,
-    BuffType = T.RT_492,
+    BuffType = T.RT_513,
     HaloDatas = {
       [1] = {
         AuraRange = 4000,
@@ -14103,7 +15014,7 @@ return ReadOnly("Buff", {
   },
   [5000016] = {
     BuffId = 5000016,
-    BuffType = T.RT_492,
+    BuffType = T.RT_513,
     HaloDatas = {
       [1] = {
         AuraRange = 4000,
@@ -14117,7 +15028,7 @@ return ReadOnly("Buff", {
   },
   [5000017] = {
     BuffId = 5000017,
-    LockHp = T.RT_493,
+    LockHp = T.RT_514,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -14137,7 +15048,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_494
+    VisualEffects = T.RT_515
   },
   [5000019] = {
     BuffId = 5000019,
@@ -14155,7 +15066,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_494
+    VisualEffects = T.RT_515
   },
   [5000020] = {
     BuffId = 5000020,
@@ -14169,7 +15080,7 @@ return ReadOnly("Buff", {
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495,
+    NotEnterCharacterTagType = T.RT_516,
     VisualEffects = {900064}
   },
   [5000021] = {
@@ -14191,34 +15102,34 @@ return ReadOnly("Buff", {
     BuffId = 5000022,
     BuffType = T.RT_204,
     BuffTypeImgPath = "Dot_Common",
-    DotDatas = T.RT_498,
+    DotDatas = T.RT_519,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_499
+    VisualEffects = T.RT_520
   },
   [5000100] = {
-    AddAttrs = T.RT_503,
+    AddAttrs = T.RT_524,
     BuffId = 5000100,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Boost",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_504
+    VisualEffects = T.RT_525
   },
   [5000101] = {
-    AddAttrs = T.RT_506,
+    AddAttrs = T.RT_527,
     BuffId = 5000101,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Boost",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_504
+    VisualEffects = T.RT_525
   },
   [5000102] = {
-    AddAttrs = T.RT_506,
+    AddAttrs = T.RT_527,
     BuffEffects = {10301004},
     BuffId = 5000102,
     BuffType = T.RT_3,
@@ -14245,7 +15156,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_494
+    VisualEffects = T.RT_515
   },
   [5000104] = {
     AddAttrs = {
@@ -14255,18 +15166,18 @@ return ReadOnly("Buff", {
     BuffType = T.RT_25,
     BuffTypeImgPath = "Def_Up",
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_507,
+    ForbidBuffType = T.RT_528,
     ForbidCatch = true,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495,
-    VisualEffects = T.RT_508
+    NotEnterCharacterTagType = T.RT_516,
+    VisualEffects = T.RT_529
   },
   [5000105] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_5000105.BP_Buff_5000105",
     BuffId = 5000105,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     SetCharacterTag = "LightHit"
@@ -14292,7 +15203,7 @@ return ReadOnly("Buff", {
   [5000202] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_Paoku_Common.BP_Buff_Paoku_Common",
     BuffId = 5000202,
-    BuffType = T.RT_338,
+    BuffType = T.RT_346,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -14304,8 +15215,8 @@ return ReadOnly("Buff", {
   [5000203] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_5000203.BP_Buff_5000203",
     BuffId = 5000203,
-    BuffType = T.RT_156,
-    DisableSkills = T.RT_509,
+    BuffType = T.RT_157,
+    DisableSkills = T.RT_530,
     DotDatas = {
       [1] = {
         EffectId = 104,
@@ -14336,7 +15247,7 @@ return ReadOnly("Buff", {
   [5000205] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_Paoku_Common.BP_Buff_Paoku_Common",
     BuffId = 5000205,
-    BuffType = T.RT_338,
+    BuffType = T.RT_346,
     BuffTypeImgPath = "Stun",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -14346,7 +15257,7 @@ return ReadOnly("Buff", {
     StunType = "StunCommon"
   },
   [5000206] = {
-    AddAttrs = T.RT_503,
+    AddAttrs = T.RT_524,
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_Paoku_Common.BP_Buff_Paoku_Common",
     BuffId = 5000206,
     BuffType = T.RT_3,
@@ -14359,15 +15270,15 @@ return ReadOnly("Buff", {
   [5000207] = {
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_Paoku_Common.BP_Buff_Paoku_Common",
     BuffId = 5000207,
-    BuffType = T.RT_371,
+    BuffType = T.RT_381,
     BuffTypeImgPath = "Invincible",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = {"Hit", "Controlled"},
     Priority = 1000,
-    SpecialEffect = T.RT_279,
-    UISpecialEffect = T.RT_280,
+    SpecialEffect = T.RT_283,
+    UISpecialEffect = T.RT_284,
     VisualEffects = {245}
   },
   [5000208] = {
@@ -14397,18 +15308,18 @@ return ReadOnly("Buff", {
   },
   [5000210] = {
     AddAttrs = {
-      [1] = T.RT_510
+      [1] = T.RT_531
     },
     BPPath = "/Game/BluePrints/Combat/Buff/BPBuffs/BP_Buff_5000210.BP_Buff_5000210",
     BuffCapSize = 30,
     BuffId = 5000210,
-    BuffType = T.RT_156,
+    BuffType = T.RT_157,
     CameraParam = {
       "Temple01",
       "0.5",
       "50"
     },
-    DisableSkills = T.RT_509,
+    DisableSkills = T.RT_530,
     EnableFlight = 1,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
@@ -14424,14 +15335,14 @@ return ReadOnly("Buff", {
     },
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    ReplaceActions = T.RT_394
+    ReplaceActions = T.RT_405
   },
   [5000301] = {
     AddAttrs = {
-      [1] = T.RT_348,
-      [2] = T.RT_500,
-      [3] = T.RT_501,
-      [4] = T.RT_502
+      [1] = T.RT_356,
+      [2] = T.RT_521,
+      [3] = T.RT_522,
+      [4] = T.RT_523
     },
     BuffId = 5000301,
     BuffType = T.RT_3,
@@ -14466,13 +15377,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [5000304] = {
-    AddAttrs = {
-      [1] = {
-        AttrName = "DamageRate",
-        RateZone = "Normal",
-        Value = 2
-      }
-    },
+    AddAttrs = T.RT_414,
     AddPassiveEffect = {5000304},
     BuffId = 5000304,
     BuffType = T.RT_3,
@@ -14511,7 +15416,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [5010002] = {
-    AddAttrs = T.RT_514,
+    AddAttrs = T.RT_535,
     BuffId = 5010002,
     BuffType = T.RT_3,
     MaxLayer = 100,
@@ -14520,9 +15425,9 @@ return ReadOnly("Buff", {
   },
   [5010003] = {
     AddAttrs = {
-      [1] = T.RT_440,
-      [2] = T.RT_457,
-      [3] = T.RT_458
+      [1] = T.RT_460,
+      [2] = T.RT_477,
+      [3] = T.RT_478
     },
     BuffId = 5010003,
     BuffType = T.RT_3,
@@ -14532,7 +15437,7 @@ return ReadOnly("Buff", {
   },
   [5010004] = {
     AddAttrs = {
-      [1] = T.RT_511,
+      [1] = T.RT_532,
       [2] = {
         AttrName = "MaxHp",
         Rate = 2.5,
@@ -14551,7 +15456,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [5010005] = {
-    AddAttrs = T.RT_514,
+    AddAttrs = T.RT_535,
     BuffId = 5010005,
     BuffType = T.RT_3,
     MaxLayer = 100,
@@ -14589,7 +15494,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [6000004] = {
-    AddAttrs = T.RT_417,
+    AddAttrs = T.RT_437,
     BuffId = 6000004,
     BuffType = T.RT_17,
     BuffTypeImgPath = "Damaged_Up",
@@ -14659,7 +15564,7 @@ return ReadOnly("Buff", {
   },
   [6000011] = {
     AddAttrs = {
-      [1] = T.RT_286
+      [1] = T.RT_290
     },
     BuffId = 6000011,
     BuffType = T.RT_3,
@@ -14695,7 +15600,7 @@ return ReadOnly("Buff", {
   },
   [6000014] = {
     AddAttrs = {
-      [1] = T.RT_281
+      [1] = T.RT_285
     },
     BuffId = 6000014,
     BuffType = T.RT_17,
@@ -14705,7 +15610,7 @@ return ReadOnly("Buff", {
   },
   [6000021] = {
     AddAttrs = {
-      [1] = T.RT_282
+      [1] = T.RT_286
     },
     BuffId = 6000021,
     BuffType = T.RT_3,
@@ -14741,7 +15646,7 @@ return ReadOnly("Buff", {
   },
   [6000024] = {
     AddAttrs = {
-      [1] = T.RT_285
+      [1] = T.RT_289
     },
     BuffId = 6000024,
     BuffType = T.RT_17,
@@ -14751,7 +15656,7 @@ return ReadOnly("Buff", {
   },
   [6000031] = {
     AddAttrs = {
-      [1] = T.RT_283
+      [1] = T.RT_287
     },
     BuffId = 6000031,
     BuffType = T.RT_3,
@@ -14787,7 +15692,7 @@ return ReadOnly("Buff", {
   },
   [6000034] = {
     AddAttrs = {
-      [1] = T.RT_287
+      [1] = T.RT_291
     },
     BuffId = 6000034,
     BuffType = T.RT_17,
@@ -14797,7 +15702,7 @@ return ReadOnly("Buff", {
   },
   [6000041] = {
     AddAttrs = {
-      [1] = T.RT_284
+      [1] = T.RT_288
     },
     BuffId = 6000041,
     BuffType = T.RT_3,
@@ -14833,7 +15738,7 @@ return ReadOnly("Buff", {
   },
   [6000044] = {
     AddAttrs = {
-      [1] = T.RT_288
+      [1] = T.RT_292
     },
     BuffId = 6000044,
     BuffType = T.RT_17,
@@ -14843,7 +15748,7 @@ return ReadOnly("Buff", {
   },
   [6000051] = {
     AddAttrs = {
-      [1] = T.RT_290
+      [1] = T.RT_294
     },
     BuffId = 6000051,
     BuffType = T.RT_3,
@@ -14877,7 +15782,7 @@ return ReadOnly("Buff", {
   },
   [6000054] = {
     AddAttrs = {
-      [1] = T.RT_291
+      [1] = T.RT_295
     },
     BuffId = 6000054,
     BuffType = T.RT_17,
@@ -14887,7 +15792,7 @@ return ReadOnly("Buff", {
   },
   [6000061] = {
     AddAttrs = {
-      [1] = T.RT_292
+      [1] = T.RT_296
     },
     BuffId = 6000061,
     BuffType = T.RT_3,
@@ -14921,7 +15826,7 @@ return ReadOnly("Buff", {
   },
   [6000064] = {
     AddAttrs = {
-      [1] = T.RT_289
+      [1] = T.RT_293
     },
     BuffId = 6000064,
     BuffType = T.RT_17,
@@ -15003,14 +15908,14 @@ return ReadOnly("Buff", {
   },
   [6000102] = {
     BuffId = 6000102,
-    BuffType = T.RT_403,
+    BuffType = T.RT_418,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MaxLayer = 5,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     TimeDilation = 0.96,
-    VisualEffects = T.RT_538
+    VisualEffects = T.RT_559
   },
   [6000103] = {
     BuffId = 6000103,
@@ -15071,7 +15976,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_539
+    VisualEffects = T.RT_560
   },
   [6000111] = {
     BuffId = 6000111,
@@ -15088,13 +15993,13 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_73
+    VisualEffects = T.RT_75
   },
   [6000112] = {
     AddAttrs = {
       [1] = {AttrName = "DEF", Rate = 0.5},
-      [2] = T.RT_139,
-      [3] = T.RT_540,
+      [2] = T.RT_141,
+      [3] = T.RT_561,
       [4] = {
         AttrName = "MoveSpeedAddRate",
         Value = 0.4
@@ -15107,7 +16012,7 @@ return ReadOnly("Buff", {
     MaxLayer = 3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_508
+    VisualEffects = T.RT_529
   },
   [6000113] = {
     BuffId = 6000113,
@@ -15127,17 +16032,17 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     TimeDilation = 0.7,
-    VisualEffects = T.RT_333
+    VisualEffects = T.RT_339
   },
   [6000115] = {
     BuffId = 6000115,
-    BuffType = T.RT_183,
+    BuffType = T.RT_184,
     BuffTypeImgPath = "Slowdown",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     TimeDilation = 0.5,
-    VisualEffects = T.RT_418
+    VisualEffects = T.RT_438
   },
   [6000116] = {
     BuffId = 6000116,
@@ -15171,28 +16076,28 @@ return ReadOnly("Buff", {
   [6000118] = {
     BuffId = 6000118,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000119] = {
     BuffId = 6000119,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000120] = {
     BuffId = 6000120,
     BuffType = T.RT_3,
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000121] = {
@@ -15213,10 +16118,10 @@ return ReadOnly("Buff", {
   },
   [6000122] = {
     AddAttrs = {
-      [1] = T.RT_469,
-      [2] = T.RT_543,
+      [1] = T.RT_489,
+      [2] = T.RT_564,
       [3] = T.RT_11,
-      [4] = T.RT_415
+      [4] = T.RT_435
     },
     BuffId = 6000122,
     BuffType = T.RT_3,
@@ -15228,7 +16133,7 @@ return ReadOnly("Buff", {
   },
   [6000123] = {
     AddAttrs = {
-      [1] = T.RT_543
+      [1] = T.RT_564
     },
     BuffId = 6000123,
     BuffType = T.RT_3,
@@ -15240,23 +16145,23 @@ return ReadOnly("Buff", {
   },
   [6000200] = {
     BuffId = 6000200,
-    DisperseBuffType = T.RT_544,
-    ForbidBuffType = T.RT_544,
+    DisperseBuffType = T.RT_565,
+    ForbidBuffType = T.RT_565,
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495
+    NotEnterCharacterTagType = T.RT_516
   },
   [6000201] = {
     BuffId = 6000201,
     BuffTypeImgPath = "Common_Buff",
-    DisperseBuffType = T.RT_544,
-    ForbidBuffType = T.RT_544,
+    DisperseBuffType = T.RT_565,
+    ForbidBuffType = T.RT_565,
     ForbidCatch = true,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495
+    NotEnterCharacterTagType = T.RT_516
   },
   [6000202] = {
     BuffId = 6000202,
@@ -15265,7 +16170,7 @@ return ReadOnly("Buff", {
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495
+    NotEnterCharacterTagType = T.RT_516
   },
   [6000203] = {
     BuffId = 6000203,
@@ -15276,26 +16181,26 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495
+    NotEnterCharacterTagType = T.RT_516
   },
   [6000204] = {
     BuffId = 6000204,
     CannotBeCutTN = true,
-    ForbidBuffType = T.RT_372,
+    ForbidBuffType = T.RT_382,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [6000205] = {
     BuffId = 6000205,
     BuffTypeImgPath = "Invincible",
     CannotBeCutTN = true,
-    ForbidBuffType = T.RT_372,
+    ForbidBuffType = T.RT_382,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     NotEnterTarget = true,
-    SpecialEffect = T.RT_279
+    SpecialEffect = T.RT_283
   },
   [6000206] = {
     AddAttrs = {
@@ -15322,8 +16227,8 @@ return ReadOnly("Buff", {
   [6000208] = {
     BuffId = 6000208,
     BuffType = T.RT_3,
-    DisperseBuffType = T.RT_545,
-    ForbidBuffType = T.RT_545,
+    DisperseBuffType = T.RT_566,
+    ForbidBuffType = T.RT_566,
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
@@ -15338,11 +16243,11 @@ return ReadOnly("Buff", {
   [6000210] = {
     BuffId = 6000210,
     CannotBeHitted = true,
-    ForbidBuffType = T.RT_507,
+    ForbidBuffType = T.RT_528,
     ForbidCatch = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NotEnterCharacterTagType = T.RT_495
+    NotEnterCharacterTagType = T.RT_516
   },
   [6000211] = {
     BuffId = 6000211,
@@ -15352,23 +16257,23 @@ return ReadOnly("Buff", {
   },
   [6000212] = {
     BuffId = 6000212,
-    BuffType = T.RT_371,
+    BuffType = T.RT_381,
     BuffTypeImgPath = "Invincible",
-    DisperseBuffType = T.RT_372,
-    ForbidBuffType = T.RT_372,
-    FresnelParams = T.RT_278,
+    DisperseBuffType = T.RT_382,
+    ForbidBuffType = T.RT_382,
+    FresnelParams = T.RT_282,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
     NotEnterTarget = true,
     Priority = 1000,
-    SpecialEffect = T.RT_279,
-    UISpecialEffect = T.RT_280
+    SpecialEffect = T.RT_283,
+    UISpecialEffect = T.RT_284
   },
   [6000213] = {
     BuffId = 6000213,
-    BuffType = T.RT_374,
+    BuffType = T.RT_384,
     DisableSkills = {"MonSPSkill"},
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -15391,181 +16296,181 @@ return ReadOnly("Buff", {
     MaxLayer = 6,
     MergeRule1 = "Global",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_546
+    VisualEffects = T.RT_567
   },
   [6000401] = {
-    AddPassiveEffect = T.RT_425,
+    AddPassiveEffect = T.RT_445,
     BuffId = 6000401,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990102,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000402] = {
-    AddPassiveEffect = T.RT_427,
+    AddPassiveEffect = T.RT_447,
     BuffId = 6000402,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Burst",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990202,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000403] = {
-    AddPassiveEffect = T.RT_428,
+    AddPassiveEffect = T.RT_448,
     BuffId = 6000403,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Poison",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990402,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000404] = {
-    AddPassiveEffect = T.RT_429,
+    AddPassiveEffect = T.RT_449,
     BuffId = 6000404,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Thunder",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990501,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000405] = {
-    AddPassiveEffect = T.RT_430,
+    AddPassiveEffect = T.RT_450,
     BuffId = 6000405,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Blood",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990303,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000406] = {
-    AddPassiveEffect = T.RT_431,
+    AddPassiveEffect = T.RT_451,
     BuffId = 6000406,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Fade",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990302,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000407] = {
-    AddPassiveEffect = T.RT_432,
+    AddPassiveEffect = T.RT_452,
     BuffId = 6000407,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Shield",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990101,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000408] = {
-    AddPassiveEffect = T.RT_433,
+    AddPassiveEffect = T.RT_453,
     BuffId = 6000408,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Revenge",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990301,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000409] = {
-    AddPassiveEffect = T.RT_434,
+    AddPassiveEffect = T.RT_454,
     BuffId = 6000409,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_IceOrb",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990103,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000410] = {
-    AddPassiveEffect = T.RT_435,
+    AddPassiveEffect = T.RT_455,
     BuffId = 6000410,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Reflect",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990201,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000411] = {
-    AddPassiveEffect = T.RT_436,
+    AddPassiveEffect = T.RT_456,
     BuffId = 6000411,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Kamikaze",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990401,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000412] = {
-    AddPassiveEffect = T.RT_437,
+    AddPassiveEffect = T.RT_457,
     BuffId = 6000412,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_ThunderLaser",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990502,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000413] = {
-    AddPassiveEffect = T.RT_438,
+    AddPassiveEffect = T.RT_458,
     BuffId = 6000413,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Vampire",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990602,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000414] = {
     AddPassiveEffect = {6000114},
     BuffId = 6000414,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Threefold",
     IconPriority = 990601,
     IsShowInBillboard = true,
@@ -15576,202 +16481,202 @@ return ReadOnly("Buff", {
   [6000415] = {
     AddPassiveEffect = {6000115},
     BuffId = 6000415,
-    BuffType = T.RT_547,
-    BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    BuffType = T.RT_568,
+    BuffTypeImgPath = "Elite_Empower",
+    FresnelParams = T.RT_282,
     IconPriority = 990603,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000416] = {
     AddPassiveEffect = {6000116},
     BuffId = 6000416,
-    BuffType = T.RT_547,
-    BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    BuffType = T.RT_568,
+    BuffTypeImgPath = "Elite_Shred",
+    FresnelParams = T.RT_282,
     IconPriority = 990604,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_426,
+    NextPassParams = T.RT_446,
     Priority = 1000
   },
   [6000501] = {
     AddPassiveEffect = {6000201},
     BuffId = 6000501,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990102,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000502] = {
     AddPassiveEffect = {6000202},
     BuffId = 6000502,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Burst",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990202,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000503] = {
     AddPassiveEffect = {6000203},
     BuffId = 6000503,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Poison",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990402,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000504] = {
     AddPassiveEffect = {6000204},
     BuffId = 6000504,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Thunder",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990501,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000505] = {
     AddPassiveEffect = {6000205},
     BuffId = 6000505,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Blood",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990303,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000506] = {
-    AddPassiveEffect = T.RT_194,
+    AddPassiveEffect = T.RT_195,
     BuffId = 6000506,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Fade",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990302,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000507] = {
     AddPassiveEffect = {6000207},
     BuffId = 6000507,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Shield",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990101,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000508] = {
     AddPassiveEffect = {6000208},
     BuffId = 6000508,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Revenge",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990301,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000509] = {
     AddPassiveEffect = {6000209},
     BuffId = 6000509,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_IceOrb",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990103,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000510] = {
     AddPassiveEffect = {6000210},
     BuffId = 6000510,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Reflect",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990201,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000511] = {
     AddPassiveEffect = {6000211},
     BuffId = 6000511,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Kamikaze",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990401,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000512] = {
     AddPassiveEffect = {6000212},
     BuffId = 6000512,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_ThunderLaser",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990502,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000513] = {
-    AddPassiveEffect = T.RT_374,
+    AddPassiveEffect = T.RT_384,
     BuffId = 6000513,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Vampire",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990602,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000514] = {
     AddPassiveEffect = {6000214},
     BuffId = 6000514,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Threefold",
     IconPriority = 990601,
     IsShowInBillboard = true,
@@ -15782,202 +16687,202 @@ return ReadOnly("Buff", {
   [6000515] = {
     AddPassiveEffect = {6000215},
     BuffId = 6000515,
-    BuffType = T.RT_547,
-    BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    BuffType = T.RT_568,
+    BuffTypeImgPath = "Elite_Empower",
+    FresnelParams = T.RT_282,
     IconPriority = 990603,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000516] = {
     AddPassiveEffect = {6000216},
     BuffId = 6000516,
-    BuffType = T.RT_547,
-    BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    BuffType = T.RT_568,
+    BuffTypeImgPath = "Elite_Shred",
+    FresnelParams = T.RT_282,
     IconPriority = 990604,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_541,
+    NextPassParams = T.RT_562,
     Priority = 1000
   },
   [6000601] = {
     AddPassiveEffect = {6000301},
     BuffId = 6000601,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990102,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000602] = {
     AddPassiveEffect = {6000302},
     BuffId = 6000602,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Burst",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990202,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000603] = {
     AddPassiveEffect = {6000303},
     BuffId = 6000603,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Poison",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990402,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000604] = {
     AddPassiveEffect = {6000304},
     BuffId = 6000604,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Thunder",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990501,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000605] = {
     AddPassiveEffect = {6000305},
     BuffId = 6000605,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Blood",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990303,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000606] = {
     AddPassiveEffect = {6000306},
     BuffId = 6000606,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Fade",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990302,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000607] = {
     AddPassiveEffect = {6000307},
     BuffId = 6000607,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Shield",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990101,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000608] = {
     AddPassiveEffect = {6000308},
     BuffId = 6000608,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Revenge",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990301,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000609] = {
     AddPassiveEffect = {6000309},
     BuffId = 6000609,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_IceOrb",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990103,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000610] = {
     AddPassiveEffect = {6000310},
     BuffId = 6000610,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Reflect",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990201,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000611] = {
     AddPassiveEffect = {6000311},
     BuffId = 6000611,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Kamikaze",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990401,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000612] = {
     AddPassiveEffect = {6000312},
     BuffId = 6000612,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_ThunderLaser",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990502,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000613] = {
     AddPassiveEffect = {6000313},
     BuffId = 6000613,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Vampire",
-    FresnelParams = T.RT_278,
+    FresnelParams = T.RT_282,
     IconPriority = 990602,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000614] = {
     AddPassiveEffect = {6000314},
     BuffId = 6000614,
-    BuffType = T.RT_547,
+    BuffType = T.RT_568,
     BuffTypeImgPath = "Elite_Threefold",
     IconPriority = 990601,
     IsShowInBillboard = true,
@@ -15988,27 +16893,27 @@ return ReadOnly("Buff", {
   [6000615] = {
     AddPassiveEffect = {6000315},
     BuffId = 6000615,
-    BuffType = T.RT_547,
-    BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    BuffType = T.RT_568,
+    BuffTypeImgPath = "Elite_Empower",
+    FresnelParams = T.RT_282,
     IconPriority = 990603,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [6000616] = {
     AddPassiveEffect = {6000316},
     BuffId = 6000616,
-    BuffType = T.RT_547,
-    BuffTypeImgPath = "Elite_Frozen",
-    FresnelParams = T.RT_278,
+    BuffType = T.RT_568,
+    BuffTypeImgPath = "Elite_Shred",
+    FresnelParams = T.RT_282,
     IconPriority = 990604,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    NextPassParams = T.RT_542,
+    NextPassParams = T.RT_563,
     Priority = 1000
   },
   [9000101] = {
@@ -16018,8 +16923,8 @@ return ReadOnly("Buff", {
       Shooting = 90002
     },
     BuffId = 9000101,
-    BuffType = T.RT_156,
-    DisableSkills = T.RT_562,
+    BuffType = T.RT_157,
+    DisableSkills = T.RT_583,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -16030,8 +16935,8 @@ return ReadOnly("Buff", {
       Shooting = 90012
     },
     BuffId = 9000102,
-    BuffType = T.RT_156,
-    DisableSkills = T.RT_562,
+    BuffType = T.RT_157,
+    DisableSkills = T.RT_583,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -16042,8 +16947,8 @@ return ReadOnly("Buff", {
       Shooting = 4010101
     },
     BuffId = 9000103,
-    BuffType = T.RT_156,
-    DisableSkills = T.RT_562,
+    BuffType = T.RT_157,
+    DisableSkills = T.RT_583,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -16054,8 +16959,8 @@ return ReadOnly("Buff", {
       Shooting = 4010201
     },
     BuffId = 9000104,
-    BuffType = T.RT_156,
-    DisableSkills = T.RT_562,
+    BuffType = T.RT_157,
+    DisableSkills = T.RT_583,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
@@ -16066,15 +16971,15 @@ return ReadOnly("Buff", {
       Shooting = 90022
     },
     BuffId = 9000105,
-    BuffType = T.RT_156,
-    DisableSkills = T.RT_562,
+    BuffType = T.RT_157,
+    DisableSkills = T.RT_583,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [9000106] = {
     ActivateSkills = {Attack = 90031, Shooting = 90032},
     BuffId = 9000106,
-    BuffType = T.RT_156,
+    BuffType = T.RT_157,
     DisableSkills = {
       "FallAttack",
       "HeavyAttack",
@@ -16091,7 +16996,7 @@ return ReadOnly("Buff", {
     BuffId = 9000201,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Dot_Common",
-    DotDatas = T.RT_460,
+    DotDatas = T.RT_480,
     IsShowInBillboard = true,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
@@ -16293,9 +17198,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10103106] = {
-    AddAttrs = {
-      [1] = {AttrName = "SkillSpeed", Rate = "#1"}
-    },
+    AddAttrs = T.RT_40,
     BuffId = 10103106,
     BuffType = T.RT_3,
     DeadNotRemove = true,
@@ -16373,7 +17276,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_39
+    VisualEffects = T.RT_41
   },
   [10103904] = {
     AddAttrs = {
@@ -16390,7 +17293,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_39
+    VisualEffects = T.RT_41
   },
   [10103991] = {
     AddAttrs = {
@@ -16407,7 +17310,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10104102] = {
-    AddAttrs = T.RT_41,
+    AddAttrs = T.RT_43,
     BuffId = 10104102,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Skill_Inten_Up",
@@ -16417,7 +17320,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "NewFree"
   },
   [10104103] = {
-    AddAttrs = T.RT_43,
+    AddAttrs = T.RT_45,
     BuffId = 10104103,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Atk_Up",
@@ -16493,7 +17396,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10105303] = {
-    AddAttrs = T.RT_45,
+    AddAttrs = T.RT_47,
     BuffId = 10105303,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -16579,56 +17482,56 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10106101] = {
-    AddAttrs = T.RT_47,
+    AddAttrs = T.RT_49,
     BuffId = 10106101,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106102] = {
-    AddAttrs = T.RT_47,
+    AddAttrs = T.RT_49,
     BuffId = 10106102,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106103] = {
-    AddAttrs = T.RT_49,
+    AddAttrs = T.RT_51,
     BuffId = 10106103,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106104] = {
-    AddAttrs = T.RT_49,
+    AddAttrs = T.RT_51,
     BuffId = 10106104,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106105] = {
-    AddAttrs = T.RT_51,
+    AddAttrs = T.RT_53,
     BuffId = 10106105,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106106] = {
-    AddAttrs = T.RT_51,
+    AddAttrs = T.RT_53,
     BuffId = 10106106,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106107] = {
-    AddAttrs = T.RT_53,
+    AddAttrs = T.RT_55,
     BuffId = 10106107,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106108] = {
-    AddAttrs = T.RT_53,
+    AddAttrs = T.RT_55,
     BuffId = 10106108,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -16645,28 +17548,28 @@ return ReadOnly("Buff", {
     VisualEffects = T.RT_30
   },
   [10106110] = {
-    AddAttrs = T.RT_55,
+    AddAttrs = T.RT_57,
     BuffId = 10106110,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106111] = {
-    AddAttrs = T.RT_55,
+    AddAttrs = T.RT_57,
     BuffId = 10106111,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106112] = {
-    AddAttrs = T.RT_57,
+    AddAttrs = T.RT_59,
     BuffId = 10106112,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10106113] = {
-    AddAttrs = T.RT_57,
+    AddAttrs = T.RT_59,
     BuffId = 10106113,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -16687,7 +17590,7 @@ return ReadOnly("Buff", {
     MaxLayer = 5,
     MergeRule1 = "Global",
     MergeRule2 = "NewFree",
-    VisualEffects = T.RT_58
+    VisualEffects = T.RT_60
   },
   [10106991] = {
     AddAttrs = {
@@ -16706,26 +17609,26 @@ return ReadOnly("Buff", {
   [10107101] = {
     BuffId = 10107101,
     BuffType = T.RT_3,
-    DotDatas = T.RT_61,
+    DotDatas = T.RT_63,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107102] = {
     BuffId = 10107102,
     BuffType = T.RT_3,
-    DotDatas = T.RT_61,
+    DotDatas = T.RT_63,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107103] = {
-    AddAttrs = T.RT_63,
+    AddAttrs = T.RT_65,
     BuffId = 10107103,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107104] = {
-    AddAttrs = T.RT_63,
+    AddAttrs = T.RT_65,
     BuffId = 10107104,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -16742,42 +17645,42 @@ return ReadOnly("Buff", {
     VisualEffects = T.RT_28
   },
   [10107106] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 10107106,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107107] = {
-    AddAttrs = T.RT_65,
+    AddAttrs = T.RT_67,
     BuffId = 10107107,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107108] = {
-    AddAttrs = T.RT_67,
+    AddAttrs = T.RT_69,
     BuffId = 10107108,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107109] = {
-    AddAttrs = T.RT_67,
+    AddAttrs = T.RT_69,
     BuffId = 10107109,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107110] = {
-    AddAttrs = T.RT_69,
+    AddAttrs = T.RT_71,
     BuffId = 10107110,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107111] = {
-    AddAttrs = T.RT_69,
+    AddAttrs = T.RT_71,
     BuffId = 10107111,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -16787,35 +17690,35 @@ return ReadOnly("Buff", {
     BuffId = 10107112,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Hot_Up",
-    DotDatas = T.RT_72,
+    DotDatas = T.RT_74,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_73
+    VisualEffects = T.RT_75
   },
   [10107113] = {
-    AddAttrs = T.RT_75,
+    AddAttrs = T.RT_77,
     BuffId = 10107113,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107114] = {
-    AddAttrs = T.RT_75,
+    AddAttrs = T.RT_77,
     BuffId = 10107114,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107115] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     BuffId = 10107115,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [10107116] = {
-    AddAttrs = T.RT_77,
+    AddAttrs = T.RT_79,
     BuffId = 10107116,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -16841,7 +17744,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 1,
         Rate = 0.01,
         Type = "Hot"
@@ -16850,7 +17753,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_73
+    VisualEffects = T.RT_75
   },
   [10107119] = {
     BuffId = 10107119,
@@ -16859,7 +17762,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 1,
         Rate = 0.0134,
         Type = "Hot"
@@ -16868,7 +17771,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_73
+    VisualEffects = T.RT_75
   },
   [10107120] = {
     BuffId = 10107120,
@@ -16877,7 +17780,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 1,
         Rate = 0.0167,
         Type = "Hot"
@@ -16886,7 +17789,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_73
+    VisualEffects = T.RT_75
   },
   [10107121] = {
     BuffId = 10107121,
@@ -16895,7 +17798,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 1,
         Rate = 0.02,
         Type = "Hot"
@@ -16904,7 +17807,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_73
+    VisualEffects = T.RT_75
   },
   [10107122] = {
     AddAttrs = {
@@ -16916,7 +17819,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_78
+    VisualEffects = T.RT_80
   },
   [10107123] = {
     BuffId = 10107123,
@@ -16939,7 +17842,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     NotEnterCharacterTagType = T.RT_33,
-    VisualEffects = T.RT_78
+    VisualEffects = T.RT_80
   },
   [10107125] = {
     BuffId = 10107125,
@@ -16972,16 +17875,16 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [10503001] = {
-    AddAttrs = T.RT_129,
-    AddPassiveEffect = T.RT_85,
+    AddAttrs = T.RT_131,
+    AddPassiveEffect = T.RT_87,
     BuffId = 10503001,
-    BuffType = T.RT_127,
-    DisperseBuffType = T.RT_126,
+    BuffType = T.RT_129,
+    DisperseBuffType = T.RT_128,
     MergeRule1 = "Personal",
     MergeRule2 = "Merge"
   },
   [20101001] = {
-    BuffDamagedRate = T.RT_293,
+    BuffDamagedRate = T.RT_297,
     BuffId = 20101001,
     BuffType = T.RT_31,
     BuffTypeImgPath = "Endure",
@@ -16994,7 +17897,7 @@ return ReadOnly("Buff", {
     NotEnterCharacterTagType = T.RT_33
   },
   [20116001] = {
-    BuffDamagedRate = T.RT_197,
+    BuffDamagedRate = T.RT_198,
     BuffId = 20116001,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -17040,7 +17943,7 @@ return ReadOnly("Buff", {
         AttrName = "SkillEfficiency",
         Rate = -0.5
       },
-      [2] = T.RT_320
+      [2] = T.RT_329
     },
     BuffId = 20151001,
     BuffType = T.RT_34,
@@ -17049,7 +17952,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20152001] = {
-    AddAttrs = T.RT_322,
+    AddAttrs = T.RT_331,
     BuffId = 20152001,
     BuffType = T.RT_34,
     DeadNotRemove = true,
@@ -17057,7 +17960,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20153001] = {
-    AddAttrs = T.RT_322,
+    AddAttrs = T.RT_331,
     BuffId = 20153001,
     BuffType = T.RT_34,
     DeadNotRemove = true,
@@ -17071,7 +17974,7 @@ return ReadOnly("Buff", {
         RateZone = "Normal",
         Value = 0.5
       },
-      [2] = T.RT_325
+      [2] = T.RT_334
     },
     BuffId = 20154001,
     BuffType = T.RT_34,
@@ -17119,7 +18022,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [20161001] = {
-    BuffDamagedRate = T.RT_197,
+    BuffDamagedRate = T.RT_198,
     BuffId = 20161001,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damaged_Down",
@@ -17129,7 +18032,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [21101111] = {
-    AddAttrs = T.RT_352,
+    AddAttrs = T.RT_360,
     BuffId = 21101111,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Boost",
@@ -17169,7 +18072,7 @@ return ReadOnly("Buff", {
   },
   [21102063] = {
     AddAttrs = {
-      [1] = T.RT_307
+      [1] = T.RT_316
     },
     BuffId = 21102063,
     BuffType = T.RT_3,
@@ -17180,7 +18083,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [21102181] = {
-    AddAttrs = T.RT_119,
+    AddAttrs = T.RT_121,
     BuffId = 21102181,
     BuffType = T.RT_3,
     MergeRule1 = "Global",
@@ -17191,7 +18094,7 @@ return ReadOnly("Buff", {
     BuffType = T.RT_3,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    OverrideAttrs = T.RT_353
+    OverrideAttrs = T.RT_361
   },
   [21102201] = {
     AddAttrs = T.RT_16,
@@ -17205,9 +18108,9 @@ return ReadOnly("Buff", {
     VisualEffects = T.RT_18
   },
   [21103011] = {
-    AddAttrs = T.RT_355,
+    AddAttrs = T.RT_363,
     BuffId = 21103011,
-    BuffType = T.RT_356,
+    BuffType = T.RT_364,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -17222,7 +18125,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 21103012,
-    BuffType = T.RT_356,
+    BuffType = T.RT_364,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -17237,7 +18140,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 21103013,
-    BuffType = T.RT_356,
+    BuffType = T.RT_364,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -17252,7 +18155,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 21103014,
-    BuffType = T.RT_356,
+    BuffType = T.RT_364,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -17260,10 +18163,10 @@ return ReadOnly("Buff", {
   },
   [21103015] = {
     AddAttrs = {
-      [1] = T.RT_325
+      [1] = T.RT_334
     },
     BuffId = 21103015,
-    BuffType = T.RT_356,
+    BuffType = T.RT_364,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -17278,7 +18181,7 @@ return ReadOnly("Buff", {
       }
     },
     BuffId = 21103016,
-    BuffType = T.RT_356,
+    BuffType = T.RT_364,
     BuffTypeImgPath = "Damage_Up",
     IsShowInBillboard = true,
     MergeRule1 = "Global",
@@ -17311,9 +18214,9 @@ return ReadOnly("Buff", {
   },
   [21103061] = {
     AddAttrs = {
-      [1] = T.RT_320
+      [1] = T.RT_329
     },
-    BuffDamagedRate = T.RT_197,
+    BuffDamagedRate = T.RT_198,
     BuffId = 21103061,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -17341,7 +18244,7 @@ return ReadOnly("Buff", {
     DotDatas = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_70,
+        DamageTag = T.RT_72,
         Interval = 1,
         Rate = 0.05,
         Type = "Hot"
@@ -17350,7 +18253,7 @@ return ReadOnly("Buff", {
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
-    VisualEffects = T.RT_73
+    VisualEffects = T.RT_75
   },
   [30100001] = {
     AddPassiveEffect = {20130001},
@@ -17415,7 +18318,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [30102001] = {
-    AddAttrs = T.RT_123,
+    AddAttrs = T.RT_125,
     BuffId = 30102001,
     BuffType = T.RT_34,
     DeadNotRemove = true,
@@ -17433,9 +18336,9 @@ return ReadOnly("Buff", {
   [30400001] = {
     AddPassiveEffect = {30424},
     BuffId = 30400001,
-    BuffType = T.RT_376,
+    BuffType = T.RT_386,
     BuffTypeImgPath = "Elite_Threefold",
-    DisperseBuffType = T.RT_377,
+    DisperseBuffType = T.RT_387,
     EmissiveParams = {
       EmissiveColor = {
         0,
@@ -17450,14 +18353,14 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 1000,
-    VisualEffects = T.RT_378
+    VisualEffects = T.RT_388
   },
   [30400002] = {
     AddPassiveEffect = {30425},
     BuffId = 30400002,
-    BuffType = T.RT_379,
+    BuffType = T.RT_389,
     BuffTypeImgPath = "Elite_Vampire",
-    DisperseBuffType = T.RT_380,
+    DisperseBuffType = T.RT_390,
     EmissiveParams = {
       EmissiveColor = {
         9.8,
@@ -17472,7 +18375,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 1000,
-    VisualEffects = T.RT_381
+    VisualEffects = T.RT_391
   },
   [30400003] = {
     AddAttrs = {
@@ -17527,9 +18430,9 @@ return ReadOnly("Buff", {
   [30400007] = {
     AddPassiveEffect = {30426},
     BuffId = 30400007,
-    BuffType = T.RT_382,
+    BuffType = T.RT_392,
     BuffTypeImgPath = "Elite_Vampire",
-    DisperseBuffType = T.RT_383,
+    DisperseBuffType = T.RT_393,
     EmissiveParams = {
       EmissiveColor = {
         10,
@@ -17544,50 +18447,50 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 1000,
-    VisualEffects = T.RT_384
+    VisualEffects = T.RT_394
   },
   [30400008] = {
     BuffId = 30400008,
-    BuffType = T.RT_376,
+    BuffType = T.RT_386,
     BuffTypeImgPath = "Elite_Threefold",
     DeadNotRemove = true,
-    DisperseBuffType = T.RT_377,
+    DisperseBuffType = T.RT_387,
     IconPriority = 990301,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 1000,
-    VisualEffects = T.RT_378
+    VisualEffects = T.RT_388
   },
   [30400009] = {
     BuffId = 30400009,
-    BuffType = T.RT_379,
+    BuffType = T.RT_389,
     BuffTypeImgPath = "Elite_Vampire",
     DeadNotRemove = true,
-    DisperseBuffType = T.RT_380,
+    DisperseBuffType = T.RT_390,
     IconPriority = 990103,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 1000,
-    VisualEffects = T.RT_381
+    VisualEffects = T.RT_391
   },
   [30400010] = {
     BuffId = 30400010,
-    BuffType = T.RT_382,
+    BuffType = T.RT_392,
     BuffTypeImgPath = "Elite_Vampire",
     DeadNotRemove = true,
-    DisperseBuffType = T.RT_383,
+    DisperseBuffType = T.RT_393,
     IconPriority = 990201,
     IsShowInBillboard = true,
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     Priority = 1000,
-    VisualEffects = T.RT_384
+    VisualEffects = T.RT_394
   },
   [30400011] = {
     BuffId = 30400011,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     BuffTypeImgPath = "Elite_Vampire",
     EmissiveParams = {
       EmissiveColor = {
@@ -17606,7 +18509,7 @@ return ReadOnly("Buff", {
   },
   [30400012] = {
     BuffId = 30400012,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     BuffTypeImgPath = "Elite_Vampire",
     IconPriority = 990502,
     IsShowInBillboard = true,
@@ -17616,14 +18519,14 @@ return ReadOnly("Buff", {
   },
   [30400013] = {
     BuffId = 30400013,
-    LockHp = T.RT_385,
+    LockHp = T.RT_395,
     LockHpUI = 0,
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
   [30400014] = {
     BuffId = 30400014,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     BuffTypeImgPath = "Elite_Vampire",
     IconPriority = 990601,
     IsShowInBillboard = true,
@@ -17633,7 +18536,7 @@ return ReadOnly("Buff", {
   },
   [30400015] = {
     BuffId = 30400015,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     BuffTypeImgPath = "Elite_Vampire",
     IconPriority = 990102,
     IsShowInBillboard = true,
@@ -17643,7 +18546,7 @@ return ReadOnly("Buff", {
   },
   [30400016] = {
     BuffId = 30400016,
-    BuffType = T.RT_149,
+    BuffType = T.RT_150,
     BuffTypeImgPath = "Elite_Vampire",
     IconPriority = 990202,
     IsShowInBillboard = true,
@@ -17700,7 +18603,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [40101006] = {
-    AddAttrs = T.RT_417,
+    AddAttrs = T.RT_437,
     BuffId = 40101006,
     BuffType = T.RT_3,
     DeadNotRemove = true,
@@ -17779,7 +18682,7 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge",
     TimeDilation = 0.3,
-    VisualEffects = T.RT_418
+    VisualEffects = T.RT_438
   },
   [40101017] = {
     BuffDamagedRate = {Value = 0.15},
@@ -17814,7 +18717,7 @@ return ReadOnly("Buff", {
         Value = 0.1
       }
     },
-    BuffDamagedRate = T.RT_306,
+    BuffDamagedRate = T.RT_315,
     BuffId = 51000201,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Damage_Up",
@@ -17823,7 +18726,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [51000202] = {
-    AddAttrs = T.RT_355,
+    AddAttrs = T.RT_363,
     BuffDamagedRate = {Value = -0.2},
     BuffId = 51000202,
     BuffType = T.RT_3,
@@ -17833,7 +18736,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [51000401] = {
-    AddAttrs = T.RT_352,
+    AddAttrs = T.RT_360,
     BuffId = 51000401,
     BuffType = T.RT_3,
     BuffTypeImgPath = "Boost",
@@ -17842,7 +18745,7 @@ return ReadOnly("Buff", {
     MergeRule2 = "Merge"
   },
   [99999999] = {
-    AddAttrs = T.RT_182,
+    AddAttrs = T.RT_183,
     BuffId = 99999999,
     MaxLayer = 2,
     MergeRule1 = "Global",

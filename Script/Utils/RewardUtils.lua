@@ -7,6 +7,9 @@ function RewardUtils:GetRewards(RewardIds, Avatar)
   if not RewardIds then
     return Rewards
   end
+  if self.DNASeasonRewardRuleEffectOnce then
+    rawset(Rewards, "DNASeasonRewardBoxes", {})
+  end
   local OriginCount = 0
   RewardIds, OriginCount = self:RewardsModify(RewardIds, Avatar)
   for i = 1, OriginCount do
@@ -19,6 +22,13 @@ function RewardUtils:GetRewards(RewardIds, Avatar)
       self:GetRewardsById(Rewards, RewardIds[i], Avatar)
     end
     Rewards:RemoveTag(ExtraTag)
+  end
+  if self.DNASeasonRewardRuleEffectOnce then
+    self.DNASeasonRewardRuleEffectOnce(Rewards, false)
+    for _, SeasonRewards in ipairs(rawget(Rewards, "DNASeasonRewardBoxes")) do
+      Rewards:Merge(SeasonRewards)
+    end
+    rawset(Rewards, "DNASeasonRewardBoxes", nil)
   end
   return Rewards
 end
@@ -63,6 +73,20 @@ end
 function RewardUtils:GetRewardsById(Rewards, RewardId, Avatar)
   local RewardData = DataMgr.Reward[RewardId]
   if not RewardData then
+    return
+  end
+  if self.DNASeasonRewardRuleEffectOnce and RewardData.IsDNASeasonReward and not rawget(Rewards, "IsDNASeasonReward") then
+    local SeasonRewards = RewardBox:New()
+    rawset(SeasonRewards, "IsDNASeasonReward", true)
+    rawset(SeasonRewards, "Tags", CommonUtils.DeepCopy(rawget(Rewards, "Tags")))
+    self:GetRewardsById(SeasonRewards, RewardId, Avatar)
+    self.DNASeasonRewardRuleEffectOnce(SeasonRewards, true)
+    local SeasonBoxes = rawget(Rewards, "DNASeasonRewardBoxes")
+    if SeasonBoxes then
+      table.insert(SeasonBoxes, SeasonRewards)
+    else
+      Rewards:Merge(SeasonRewards)
+    end
     return
   end
   if RewardData.Mode == "Sequence" and not Avatar then
@@ -369,6 +393,26 @@ function RewardUtils:GetRewardViewInfoById(RewardViewId)
     end
   end
   return RewardInfo
+end
+
+function RewardUtils:SortByRarity(Rewards)
+  local Ordered = {}
+  for Index, Reward in ipairs(Rewards) do
+    Ordered[Index] = {
+      Reward = Reward,
+      Rarity = Reward.Rarity or 1,
+      Index = Index
+    }
+  end
+  table.sort(Ordered, function(A, B)
+    if A.Rarity ~= B.Rarity then
+      return A.Rarity > B.Rarity
+    end
+    return A.Index < B.Index
+  end)
+  for Index, Entry in ipairs(Ordered) do
+    Rewards[Index] = Entry.Reward
+  end
 end
 
 function RewardUtils:SplitBattleRewards(Rewards)

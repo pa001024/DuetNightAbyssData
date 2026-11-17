@@ -35,6 +35,10 @@ function S:CreateOptionWidget(ControlType)
 end
 
 function S:OnListItemObjectSet(Content)
+  if self.MobileUpscalingPreviousVisibility ~= nil then
+    self:SetVisibility(self.MobileUpscalingPreviousVisibility)
+    self.MobileUpscalingPreviousVisibility = nil
+  end
   self.Content = Content
   Content.SelfWidget = self
   self.Cache = Content.Cache
@@ -220,6 +224,17 @@ function S:SaveOptionSetting()
 end
 
 function S:BP_OnEntryReleased()
+  local ActiveOptionWidget = self.ActiveOptionWidget
+  if ActiveOptionWidget then
+    EventManager:RemoveEvent(EventID.OnSwitchAntiAliasing, ActiveOptionWidget)
+    EventManager:RemoveEvent(EventID.OnSwitchRendering, ActiveOptionWidget)
+    EventManager:RemoveEvent(EventID.OnSwitchUpscalingMethod, ActiveOptionWidget)
+    if ActiveOptionWidget.UnFoldSubOptionWidgetList then
+      for _, SubOptionWidget in pairs(ActiveOptionWidget.UnFoldSubOptionWidgetList) do
+        EventManager:RemoveEvent(EventID.OnSwitchUpscalingMethod, SubOptionWidget)
+      end
+    end
+  end
   if self.Content and self.Content.SelfWidget == self then
     self.Content.SelfWidget = nil
   end

@@ -65,6 +65,11 @@ Const.MonsterSpawnAirAlertEnableByKind = {
   [1] = true,
   [2] = false
 }
+Const.MonsterSpawnAirAlertServerHostedEnableByKind = {
+  [0] = false,
+  [1] = true,
+  [2] = false
+}
 Const.MonsterSpawnClusterFrontAngle = 180
 Const.MonsterSpawnClusterCenterDistMul = 2
 Const.MonsterSpawnDivSize = 10000
@@ -383,6 +388,7 @@ Const.ClientEventManagerClassPath = "/Game/AssetDesign/GameMode/ClientEventManag
 Const.BattleProgressTimerHandle = "BattleProgress"
 Const.DunegonDeliveryPointUpdateInterval = 5
 Const.DunegonDeliveryPointUpdateTimerHandle = "DunegonDeliveryPointUpdateTimerHandle"
+Const.DeliveryTakeoffReadyTimeout = 5
 Const.GameModeEventServer = 0
 Const.GameModeEventServerClient = 1
 Const.AimProtectYaw = 175
@@ -1241,6 +1247,8 @@ Const.PickupNiagaraPaths = {
   "/Game/Asset/Effect/Niagara/Item/NS_Item_Pick_Base_Pro.NS_Item_Pick_Base_Pro",
   "/Game/Asset/Effect/Niagara/Item/NS_Item_Base_Ultra.NS_Item_Base_Ultra",
   "/Game/Asset/Effect/Niagara/Item/NS_Item_Pick_Base_Ultra.NS_Item_Pick_Base_Ultra",
+  "/Game/Asset/Effect/Niagara/Item/NS_Item_Base_AG.NS_Item_Base_AG",
+  "/Game/Asset/Effect/Niagara/Item/NS_Item_Pick_Base_AG.NS_Item_Pick_Base_AG",
   "/Game/Asset/Effect/Niagara/Item/NS_Item_Base_Fly.NS_Item_Base_Fly"
 }
 Const.bForceOpenPay = false
@@ -1307,6 +1315,8 @@ Const.MobileScalabilityLevelNum = {
 Const.bTakePhotoAddWatermark = false
 Const.SynthesisCheckResetPointTime = 10
 Const.bEditorUnlockAllHyperWeaponSkills = false
+Const.bEditorUnlockAllDNASeasonTalent = false
+Const.EditorDNASeasonTalentLevels = {}
 Const.UseNewSettlementCamera = false
 Const.SettlementCameraPathPrefix = "/Game/Asset/Char/Player/Char001_Heitao_J/Animation/Sequence/Interactive/LevelFinish/"
 Const.PostProcessFunctionLibraryPath = "/Game/Asset/Effect/Blueprint/PostProcess/PostProcessFunctionLibrary.PostProcessFunctionLibrary"

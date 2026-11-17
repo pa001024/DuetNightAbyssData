@@ -75,6 +75,11 @@ return ReadOnly("CommonQuestPhase", {
     Index = 1,
     QuestPhaseId = 1206
   },
+  [1207] = {
+    EventId = 112007,
+    Index = 1,
+    QuestPhaseId = 1207
+  },
   [1301] = {
     EventId = 103014,
     Index = 1,
@@ -224,6 +229,18 @@ return ReadOnly("CommonQuestPhase", {
     EventId = 111007,
     Index = 2,
     QuestPhaseId = 2012,
+    QuestPhaseName = "RaidDungeon_PreRaid_Rank"
+  },
+  [2013] = {
+    EventId = 111008,
+    Index = 1,
+    QuestPhaseId = 2013,
+    QuestPhaseName = "RaidDungeon_Raid_Rank"
+  },
+  [2014] = {
+    EventId = 111008,
+    Index = 2,
+    QuestPhaseId = 2014,
     QuestPhaseName = "RaidDungeon_PreRaid_Rank"
   },
   [3001] = {
@@ -400,6 +417,52 @@ return ReadOnly("CommonQuestPhase", {
     Index = 2,
     QuestPhaseId = 1030381,
     QuestPhaseName = "UI_TreasureHunt_QuestPhase2"
+  },
+  [1030390] = {
+    EventId = 103039,
+    Index = 1,
+    QuestPhaseId = 1030390,
+    QuestPhaseName = "UI_TreasureHunt_QuestPhase1"
+  },
+  [1030391] = {
+    EventId = 103039,
+    Index = 2,
+    QuestPhaseId = 1030391,
+    QuestPhaseName = "UI_TreasureHunt_QuestPhase2"
+  },
+  [10200601] = {
+    EventId = 102006,
+    Index = 1,
+    QuestPhaseId = 10200601
+  },
+  [10200602] = {
+    EventId = 102006,
+    Index = 2,
+    QuestPhaseId = 10200602
+  },
+  [10200603] = {
+    EventId = 102006,
+    Index = 3,
+    QuestPhaseId = 10200603
+  },
+  [10200604] = {
+    EventId = 102006,
+    Index = 4,
+    QuestPhaseId = 10200604
+  },
+  [10200605] = {
+    EventId = 102006,
+    Index = 5,
+    QuestPhaseId = 10200605
+  },
+  [10200701] = {
+    EntranceIcon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Activity/WorldExplore/V14/T_Activity_WorldExplore_V14_IconMainStory.T_Activity_WorldExplore_V14_IconMainStory'",
+    EventId = 102007,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Tab/T_Tab_WorldExplore_V14_MainStory.T_Tab_WorldExplore_V14_MainStory'",
+    Index = 1,
+    QuestPhaseId = 10200701,
+    QuestPhaseName = "Event_102007_QuestName",
+    SplineBP = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/WorldExplore/V15/Spine/WBP_Activity_WorldExplore_V15_Spine_01.WBP_Activity_WorldExplore_V15_Spine_01'"
   },
   [103020021] = {
     EventId = 10302002,

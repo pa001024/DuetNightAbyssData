@@ -21,7 +21,7 @@ end
 function M:InitSelectedState()
   local SelectedStuff = ModModel:GetSelectStuff()
   local SlotUIData = ModModel:GetSlotUIData(SelectedStuff.SlotId)
-  if SlotUIData:GetPolarity() == self.Content.Polarity then
+  if SlotUIData:GetEditUIPolarity() == self.Content.Polarity then
     self.Content.bSelected = true
     self.ButtonArea:SetCheckedNoNotify(true)
     self.ButtonArea:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)

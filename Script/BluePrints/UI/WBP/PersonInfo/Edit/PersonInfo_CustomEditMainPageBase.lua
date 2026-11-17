@@ -2,7 +2,7 @@ require("UnLua")
 local UIUtils = require("Utils.UIUtils")
 local MiscUtils = require("Utils.MiscUtils")
 local GREY_TITLE_FONT_MATERIAL_PATH = "MaterialInstanceConstant'/Game/UI/WBP/Common/VX/Common/MI_Com_TagWord_Grey.MI_Com_TagWord_Grey'"
-local M = Class("BluePrints.UI.BP_EMUserWidget_C")
+local M = Class("BluePrints.UI.BP_UIState_C")
 local StickerPreviewHost = require("BluePrints.UI.WBP.PersonInfo.Edit.PersonInfo_CustomEditStickerPreviewHost")
 StickerPreviewHost.BindMethods(M)
 M._components = {

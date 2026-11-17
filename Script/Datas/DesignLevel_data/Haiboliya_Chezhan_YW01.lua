@@ -35,6 +35,11 @@ return {
       UnitType = "Drop",
       UnitId = 10076
     },
+    ["142640159"] = {
+      CreatorId = 142640159,
+      UnitType = "Drop",
+      UnitId = 12080109
+    },
     ["272640008"] = {
       CreatorId = 272640008,
       UnitType = "Drop",

@@ -37,6 +37,15 @@ return ReadOnly("ConditionText", {
     ConditionLogic = "S",
     ConditionType = "CurrentCharId"
   },
+  DNASeasonDifficulty = {
+    AutoTrigger = false,
+    ConditionLogic = "S",
+    ConditionType = "DNASeasonDifficulty"
+  },
+  DNASeasonEquipRarityCount = {
+    ConditionLogic = "S",
+    ConditionType = "DNASeasonEquipRarityCount"
+  },
   DailyFreeTicketAmount = {
     AutoTrigger = true,
     ConditionLogic = "S",
@@ -154,6 +163,10 @@ return ReadOnly("ConditionText", {
     ConditionLogic = "S",
     ConditionType = "InHardBossDifficulty"
   },
+  InSeasonDungeon = {
+    ConditionLogic = "S",
+    ConditionType = "InSeasonDungeon"
+  },
   InStoryMode = {
     AutoTrigger = true,
     ConditionLogic = "C",
@@ -246,6 +259,14 @@ return ReadOnly("ConditionText", {
   RegionCapturePet = {
     ConditionLogic = "S",
     ConditionType = "RegionCapturePet"
+  },
+  RiftNormalLayers = {
+    ConditionLogic = "S",
+    ConditionType = "RiftNormalLayers"
+  },
+  RiftRankLayers = {
+    ConditionLogic = "S",
+    ConditionType = "RiftRankLayers"
   },
   RougeLikeComplete = {
     AutoTrigger = true,

@@ -36,36 +36,61 @@ T.RT_8 = {
   4000
 }
 T.RT_9 = {
+  5000,
+  6500,
+  8000
+}
+T.RT_10 = {
+  4000,
+  5500,
+  7000
+}
+T.RT_11 = {
   0,
   60,
   120
 }
-T.RT_10 = {
+T.RT_12 = {
+  1000,
+  3000,
+  5000
+}
+T.RT_13 = {
   3000,
   5000,
   7000
 }
-T.RT_11 = {
+T.RT_14 = {
   10,
   20,
   40
 }
-T.RT_12 = {
+T.RT_15 = {
+  2000,
+  4000,
+  6000
+}
+T.RT_16 = {
+  1000,
+  2000,
+  4000
+}
+T.RT_17 = {
   30,
   50,
   80
 }
-T.RT_13 = {
+T.RT_18 = {
   7101,
   7102,
   7103
 }
-T.RT_14 = {
+T.RT_19 = {
   20,
   40,
   60
 }
-T.RT_15 = {
+T.RT_20 = {
   0,
   10,
   15
@@ -255,11 +280,7 @@ return ReadOnly("Temple", {
   },
   [80403] = {
     DungeonId = 80403,
-    RatingRange = {
-      5000,
-      6500,
-      8000
-    },
+    RatingRange = T.RT_9,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
@@ -267,11 +288,7 @@ return ReadOnly("Temple", {
   },
   [80404] = {
     DungeonId = 80404,
-    RatingRange = {
-      4000,
-      5500,
-      7000
-    },
+    RatingRange = T.RT_10,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
@@ -279,7 +296,7 @@ return ReadOnly("Temple", {
   },
   [80501] = {
     DungeonId = 80501,
-    RatingRange = T.RT_9,
+    RatingRange = T.RT_11,
     RewardId = T.RT_2,
     SucRule = "CountDown",
     UIHideCombo = 1
@@ -298,14 +315,14 @@ return ReadOnly("Temple", {
   },
   [80601] = {
     DungeonId = 80601,
-    RatingRange = T.RT_9,
+    RatingRange = T.RT_11,
     RewardId = T.RT_2,
     SucRule = "CountDown",
     UIHideCombo = 1
   },
   [80602] = {
     DungeonId = 80602,
-    RatingRange = T.RT_9,
+    RatingRange = T.RT_11,
     RewardId = T.RT_2,
     SucRule = "CountDown",
     UIHideCombo = 1
@@ -358,11 +375,7 @@ return ReadOnly("Temple", {
   },
   [80802] = {
     DungeonId = 80802,
-    RatingRange = {
-      1000,
-      3000,
-      5000
-    },
+    RatingRange = T.RT_12,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
@@ -370,7 +383,7 @@ return ReadOnly("Temple", {
   },
   [80803] = {
     DungeonId = 80803,
-    RatingRange = T.RT_10,
+    RatingRange = T.RT_13,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
@@ -378,7 +391,7 @@ return ReadOnly("Temple", {
   },
   [80804] = {
     DungeonId = 80804,
-    RatingRange = T.RT_10,
+    RatingRange = T.RT_13,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
@@ -386,7 +399,7 @@ return ReadOnly("Temple", {
   },
   [80901] = {
     DungeonId = 80901,
-    RatingRange = T.RT_11,
+    RatingRange = T.RT_14,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1
@@ -417,7 +430,7 @@ return ReadOnly("Temple", {
   },
   [80904] = {
     DungeonId = 80904,
-    RatingRange = T.RT_11,
+    RatingRange = T.RT_14,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1
@@ -495,11 +508,7 @@ return ReadOnly("Temple", {
   },
   [81203] = {
     DungeonId = 81203,
-    RatingRange = {
-      2000,
-      4000,
-      6000
-    },
+    RatingRange = T.RT_15,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
@@ -507,11 +516,7 @@ return ReadOnly("Temple", {
   },
   [81204] = {
     DungeonId = 81204,
-    RatingRange = {
-      1000,
-      2000,
-      4000
-    },
+    RatingRange = T.RT_16,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
@@ -519,35 +524,35 @@ return ReadOnly("Temple", {
   },
   [81301] = {
     DungeonId = 81301,
-    RatingRange = T.RT_12,
+    RatingRange = T.RT_17,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1
   },
   [81302] = {
     DungeonId = 81302,
-    RatingRange = T.RT_12,
+    RatingRange = T.RT_17,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1
   },
   [81401] = {
     DungeonId = 81401,
-    RatingRange = T.RT_12,
+    RatingRange = T.RT_17,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1
   },
   [81402] = {
     DungeonId = 81402,
-    RatingRange = T.RT_12,
+    RatingRange = T.RT_17,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1
   },
   [81403] = {
     DungeonId = 81403,
-    RatingRange = T.RT_12,
+    RatingRange = T.RT_17,
     RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1
@@ -559,7 +564,7 @@ return ReadOnly("Temple", {
       1500,
       2500
     },
-    RewardId = T.RT_13,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
@@ -571,7 +576,7 @@ return ReadOnly("Temple", {
       2500,
       4000
     },
-    RewardId = T.RT_13,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
@@ -583,7 +588,7 @@ return ReadOnly("Temple", {
       1000,
       2000
     },
-    RewardId = T.RT_13,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
@@ -591,23 +596,23 @@ return ReadOnly("Temple", {
   [81602] = {
     DungeonId = 81602,
     RatingRange = T.RT_7,
-    RewardId = T.RT_13,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
   },
   [81701] = {
     DungeonId = 81701,
-    RatingRange = T.RT_14,
-    RewardId = T.RT_13,
+    RatingRange = T.RT_19,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
   },
   [81702] = {
     DungeonId = 81702,
-    RatingRange = T.RT_14,
-    RewardId = T.RT_13,
+    RatingRange = T.RT_19,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
@@ -619,7 +624,7 @@ return ReadOnly("Temple", {
       50,
       90
     },
-    RewardId = T.RT_13,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
@@ -627,7 +632,7 @@ return ReadOnly("Temple", {
   [81801] = {
     DungeonId = 81801,
     RatingRange = T.RT_5,
-    RewardId = T.RT_13,
+    RewardId = T.RT_18,
     SucRule = "CountDown",
     UIHideCombo = 1,
     UIHideFailCond = 1
@@ -635,31 +640,127 @@ return ReadOnly("Temple", {
   [81802] = {
     DungeonId = 81802,
     RatingRange = T.RT_5,
-    RewardId = T.RT_13,
+    RewardId = T.RT_18,
     SucRule = "CountDown",
     UIHideCombo = 1,
     UIHideFailCond = 1
   },
   [81901] = {
     DungeonId = 81901,
-    RatingRange = T.RT_15,
-    RewardId = T.RT_13,
+    RatingRange = T.RT_20,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
   },
   [81902] = {
     DungeonId = 81902,
-    RatingRange = T.RT_15,
-    RewardId = T.RT_13,
+    RatingRange = T.RT_20,
+    RewardId = T.RT_18,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1
   },
   [81903] = {
     DungeonId = 81903,
+    RatingRange = T.RT_20,
+    RewardId = T.RT_18,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8040101] = {
+    DungeonId = 8040101,
+    RatingRange = T.RT_7,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8040201] = {
+    DungeonId = 8040201,
+    RatingRange = T.RT_8,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8040301] = {
+    DungeonId = 8040301,
+    RatingRange = T.RT_9,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8040401] = {
+    DungeonId = 8040401,
+    RatingRange = T.RT_10,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8080101] = {
+    DungeonId = 8080101,
+    RatingRange = T.RT_7,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8080201] = {
+    DungeonId = 8080201,
+    RatingRange = T.RT_12,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8080301] = {
+    DungeonId = 8080301,
+    RatingRange = T.RT_13,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8080401] = {
+    DungeonId = 8080401,
+    RatingRange = T.RT_13,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8120101] = {
+    DungeonId = 8120101,
+    RatingRange = T.RT_8,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8120201] = {
+    DungeonId = 8120201,
+    RatingRange = T.RT_8,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8120301] = {
+    DungeonId = 8120301,
     RatingRange = T.RT_15,
-    RewardId = T.RT_13,
+    RewardId = T.RT_2,
+    SucRule = "Score",
+    UIHideCombo = 1,
+    UIHideFailCond = 1
+  },
+  [8120401] = {
+    DungeonId = 8120401,
+    RatingRange = T.RT_16,
+    RewardId = T.RT_2,
     SucRule = "Score",
     UIHideCombo = 1,
     UIHideFailCond = 1

@@ -395,52 +395,64 @@ T.RT_89 = {
 T.RT_90 = {"Claymore", "Crossbow"}
 T.RT_91 = {1, 13}
 T.RT_92 = {
+  "ATK_Fire",
+  "SkillIntensity",
+  "SkillEfficiency",
+  "SkillSustain"
+}
+T.RT_93 = {
   "DPS",
   "SkillDPS",
   "WeaponDPS"
 }
-T.RT_93 = {
+T.RT_94 = {
   "ATK_Fire",
   "SkillIntensity",
   "SkillEfficiency",
   "SkillRange"
 }
-T.RT_94 = {"Dualblade", "Crossbow"}
-T.RT_95 = {
+T.RT_95 = {"Dualblade", "Crossbow"}
+T.RT_96 = {
   "Pistol",
   "Cannon",
   "Shotgun",
   "Machinegun"
 }
-T.RT_96 = {
+T.RT_97 = {
   "DPS",
   "HP",
   "SkillDPS"
 }
-T.RT_97 = {
+T.RT_98 = {
   "MaxHp",
   "SkillIntensity",
   "SkillEfficiency",
   "SkillSustain",
   "SkillRange"
 }
-T.RT_98 = {"Swordwhip", "Machinegun"}
-T.RT_99 = {
+T.RT_99 = {"Swordwhip", "Machinegun"}
+T.RT_100 = {
+  "DPS",
+  "SkillDPS",
+  "Support"
+}
+T.RT_101 = {"Swordwhip", "Pistol"}
+T.RT_102 = {
   "ATK_Thunder",
   "SkillIntensity",
   "SkillEfficiency",
   "SkillSustain",
   "SkillRange"
 }
-T.RT_100 = {"Polearm", "Machinegun"}
-T.RT_101 = {
+T.RT_103 = {"Polearm", "Machinegun"}
+T.RT_104 = {
   "Pistol",
   "Cannon",
   "Shotgun",
   "Bow"
 }
-T.RT_102 = {510101}
-T.RT_103 = {1, 15}
+T.RT_105 = {510101}
+T.RT_106 = {1, 15}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -1486,6 +1498,7 @@ return ReadOnly("BattleChar", {
     MaxSp = 180,
     ModApplicationType = T.RT_19,
     ModelId = 1505,
+    PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_SpBaonu_Client.BP_SpBaonu_Client'",
     Positioning = T.RT_6,
     RangedWeapon = 20201,
     RecommendAttr = T.RT_40,
@@ -1588,7 +1601,7 @@ return ReadOnly("BattleChar", {
     ModApplicationType = T.RT_19,
     ModelId = 1801,
     Positioning = T.RT_49,
-    RangedWeapon = 20201,
+    RangedWeapon = 20501,
     RecommendAttr = T.RT_59,
     RoleId = 1801,
     SkillList = {
@@ -2145,12 +2158,7 @@ return ReadOnly("BattleChar", {
     ModelId = 3101,
     Positioning = T.RT_6,
     RangedWeapon = 20201,
-    RecommendAttr = {
-      "ATK_Fire",
-      "SkillIntensity",
-      "SkillEfficiency",
-      "SkillSustain"
-    },
+    RecommendAttr = T.RT_92,
     RoleId = 3101,
     SkillList = {
       310101,
@@ -2234,7 +2242,7 @@ return ReadOnly("BattleChar", {
     ModApplicationType = T.RT_91,
     ModelId = 3102,
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Xier_Client.BP_Xier_Client'",
-    Positioning = T.RT_92,
+    Positioning = T.RT_93,
     RangedWeapon = 20201,
     RecommendAttr = {
       "ATK_Fire",
@@ -2332,7 +2340,7 @@ return ReadOnly("BattleChar", {
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Yeer_Client.BP_Yeer_Client'",
     Positioning = T.RT_14,
     RangedWeapon = 20201,
-    RecommendAttr = T.RT_93,
+    RecommendAttr = T.RT_94,
     RoleId = 3103,
     SkillList = {
       310301,
@@ -2402,8 +2410,8 @@ return ReadOnly("BattleChar", {
     DEF = 355,
     DEFLevelGrow = "DEFS",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_94,
-    ExcelWeaponTagsExpand = T.RT_95,
+    ExcelWeaponTags = T.RT_95,
+    ExcelWeaponTagsExpand = T.RT_96,
     GuideIconImg = "Mini_Falu",
     MaxES = 0,
     MaxESLevelGrow = "MaxESS",
@@ -2502,9 +2510,9 @@ return ReadOnly("BattleChar", {
     MaxSp = 120,
     ModApplicationType = T.RT_91,
     ModelId = 3201,
-    Positioning = T.RT_96,
+    Positioning = T.RT_97,
     RangedWeapon = 20201,
-    RecommendAttr = T.RT_97,
+    RecommendAttr = T.RT_98,
     RoleId = 3201,
     SkillList = {
       320101,
@@ -2577,7 +2585,7 @@ return ReadOnly("BattleChar", {
     DEF = 330,
     DEFLevelGrow = "DEFS",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_98,
+    ExcelWeaponTags = T.RT_99,
     ExcelWeaponTagsExpand = T.RT_12,
     GuideIconImg = "Mini_Kami",
     MaxES = 120,
@@ -2589,11 +2597,7 @@ return ReadOnly("BattleChar", {
     ModApplicationType = T.RT_91,
     ModelId = 3202,
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Kami_Client.BP_Kami_Client'",
-    Positioning = {
-      "DPS",
-      "SkillDPS",
-      "Support"
-    },
+    Positioning = T.RT_100,
     RangedWeapon = 20201,
     RecommendAttr = {
       "ATK_Fire",
@@ -2636,38 +2640,92 @@ return ReadOnly("BattleChar", {
     WeaponId = 10101
   },
   [3203] = {
-    ATK = 21,
+    ATK = 26,
     ATKLevelGrow = "ATKA",
     Attribute = "Fire",
     BTMotionParams = T.RT_1,
     BattleCharDetailTag = 0,
     BattleCharTag = T.RT_2,
     CapsuleInfo = T.RT_4,
-    CharName = "卡嘉",
+    CharAddonAttr = {
+      320301,
+      320302,
+      320303,
+      320304
+    },
+    CharGradeDescription = {
+      [1] = "GRADEUP_3203_01",
+      [2] = "GRADEUP_3203_02",
+      [3] = "GRADEUP_3203_03",
+      [4] = "GRADEUP_3203_04",
+      [5] = "GRADEUP_3203_05",
+      [6] = "GRADEUP_3203_06"
+    },
+    CharGradeParameter = {
+      [1] = "$#PassiveEffect[320301].Vars.Grade1InitAddSecSp$",
+      [2] = "$#PassiveEffect[320301].Vars.Grade1AtkAddSecSp$",
+      [3] = "$#PassiveEffect[320301].Vars.Grade2DmgRate*100$%",
+      [4] = "$#PassiveEffect[320301].Vars.MaxGrade2DmgRate*100$%",
+      [5] = "$#PassiveEffect[320301].Vars.Grade6CheckSecSp$",
+      [6] = "$#Buff[320341].AddAttrs[1].Value*100$%"
+    },
+    CharName = "UI_CHAR_NAME_3203",
+    CharUIId = 49,
     CondemnWeapon = 30,
-    DEF = 264,
+    DEF = 265,
     DEFLevelGrow = "DEFS",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_90,
+    ExcelWeaponTags = T.RT_101,
+    ExcelWeaponTagsExpand = T.RT_12,
     GuideIconImg = "Mini_Kajia",
-    MaxES = 83,
+    MaxES = 80,
     MaxESLevelGrow = "MaxESS",
     MaxExpandNum = 1,
-    MaxHp = 83,
+    MaxHp = 80,
     MaxHpLevelGrow = "MaxHpS",
-    MaxSp = 160,
+    MaxSecondSp = 600,
+    MaxSp = 200,
     ModApplicationType = T.RT_91,
     ModelId = 3203,
+    PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Kajia_Client.BP_Kajia_Client'",
+    Positioning = T.RT_100,
     RangedWeapon = 20201,
+    RecommendAttr = T.RT_92,
     RoleId = 3203,
+    SecondSp = 0,
     SkillList = {
       320301,
-      320311,
       320302,
-      320303
+      320303,
+      320304,
+      100004
     },
     Sp = -1,
+    SummonId = {320301, 320302},
+    UltraWeapon = {320301},
     UnitBPPath = "/Game/BluePrints/Char/BP_PlayerCharacter.BP_PlayerCharacter_C",
+    UpgradeSkillExtraLevel = {
+      {
+        ExtraLv = 2,
+        Grade = 3,
+        SkillId = 320301
+      },
+      {
+        ExtraLv = 2,
+        Grade = 5,
+        SkillId = 320302
+      },
+      {
+        ExtraLv = 1,
+        Grade = 3,
+        SkillId = 320303
+      },
+      {
+        ExtraLv = 1,
+        Grade = 5,
+        SkillId = 320303
+      }
+    },
     WeaponId = 10101
   },
   [3301] = {
@@ -2728,7 +2786,7 @@ return ReadOnly("BattleChar", {
       "SkillDPS"
     },
     RangedWeapon = 20201,
-    RecommendAttr = T.RT_93,
+    RecommendAttr = T.RT_94,
     RoleId = 3301,
     SkillList = {
       330101,
@@ -2801,7 +2859,7 @@ return ReadOnly("BattleChar", {
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_lise_Client.BP_lise_Client'",
     Positioning = T.RT_14,
     RangedWeapon = 20201,
-    RecommendAttr = T.RT_99,
+    RecommendAttr = T.RT_102,
     RoleId = 4101,
     SkillList = T.RT_65,
     Sp = -1,
@@ -2865,7 +2923,7 @@ return ReadOnly("BattleChar", {
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Zhiliu_Client.BP_Zhiliu_Client'",
     Positioning = T.RT_14,
     RangedWeapon = 20201,
-    RecommendAttr = T.RT_99,
+    RecommendAttr = T.RT_102,
     RoleId = 4102,
     SkillList = {
       410201,
@@ -3043,8 +3101,8 @@ return ReadOnly("BattleChar", {
     DEF = 300,
     DEFLevelGrow = "DEFS",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_100,
-    ExcelWeaponTagsExpand = T.RT_101,
+    ExcelWeaponTags = T.RT_103,
+    ExcelWeaponTagsExpand = T.RT_104,
     GuideIconImg = "Mini_Yuming",
     MaxES = 50,
     MaxESLevelGrow = "MaxESS",
@@ -3055,9 +3113,9 @@ return ReadOnly("BattleChar", {
     ModApplicationType = T.RT_64,
     ModelId = 4201,
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Yuming_Client.BP_Yuming_Client'",
-    Positioning = T.RT_92,
+    Positioning = T.RT_93,
     RangedWeapon = 20201,
-    RecommendAttr = T.RT_99,
+    RecommendAttr = T.RT_102,
     RoleId = 4201,
     SkillList = {
       420101,
@@ -3226,7 +3284,7 @@ return ReadOnly("BattleChar", {
     DEF = 345,
     DEFLevelGrow = "DEFS",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = {"Swordwhip", "Pistol"},
+    ExcelWeaponTags = T.RT_101,
     ExcelWeaponTagsExpand = {
       "Cannon",
       "Shotgun",
@@ -3242,9 +3300,9 @@ return ReadOnly("BattleChar", {
     MaxSp = 200,
     ModApplicationType = T.RT_64,
     ModelId = 4301,
-    Positioning = T.RT_96,
+    Positioning = T.RT_97,
     RangedWeapon = 20201,
-    RecommendAttr = T.RT_97,
+    RecommendAttr = T.RT_98,
     RoleId = 4301,
     SkillList = {
       430101,
@@ -3355,8 +3413,8 @@ return ReadOnly("BattleChar", {
       510191
     },
     Sp = -1,
-    SummonId = T.RT_102,
-    UltraWeapon = T.RT_102,
+    SummonId = T.RT_105,
+    UltraWeapon = T.RT_105,
     UnitBPPath = "/Game/BluePrints/Char/BP_PlayerCharacter.BP_PlayerCharacter_C",
     UpgradeSkillExtraLevel = {
       {
@@ -3418,8 +3476,8 @@ return ReadOnly("BattleChar", {
     DEF = 285,
     DEFLevelGrow = "DEFA",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_94,
-    ExcelWeaponTagsExpand = T.RT_95,
+    ExcelWeaponTags = T.RT_95,
+    ExcelWeaponTagsExpand = T.RT_96,
     GuideIconImg = "Mini_Aote",
     MaxES = 195,
     MaxESLevelGrow = "MaxESA",
@@ -3427,7 +3485,7 @@ return ReadOnly("BattleChar", {
     MaxHp = 85,
     MaxHpLevelGrow = "MaxHpA",
     MaxSp = 120,
-    ModApplicationType = T.RT_103,
+    ModApplicationType = T.RT_106,
     ModelId = 5102,
     Positioning = T.RT_8,
     RangedWeapon = 20201,
@@ -3510,8 +3568,8 @@ return ReadOnly("BattleChar", {
     DEF = 252,
     DEFLevelGrow = "DEFS",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_100,
-    ExcelWeaponTagsExpand = T.RT_101,
+    ExcelWeaponTags = T.RT_103,
+    ExcelWeaponTagsExpand = T.RT_104,
     GuideIconImg = "Mini_Saiqi",
     MaxES = 140,
     MaxESLevelGrow = "MaxESS",
@@ -3519,7 +3577,7 @@ return ReadOnly("BattleChar", {
     MaxHp = 70,
     MaxHpLevelGrow = "MaxHpS",
     MaxSp = 150,
-    ModApplicationType = T.RT_103,
+    ModApplicationType = T.RT_106,
     ModelId = 5301,
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Saiqi_Client.BP_Saiqi_Client'",
     Positioning = {
@@ -3608,7 +3666,7 @@ return ReadOnly("BattleChar", {
     DEF = 285,
     DEFLevelGrow = "DEFA",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_98,
+    ExcelWeaponTags = T.RT_99,
     ExcelWeaponTagsExpand = T.RT_12,
     GuideIconImg = "Mini_Dafu",
     MaxES = 100,
@@ -3617,7 +3675,7 @@ return ReadOnly("BattleChar", {
     MaxHp = 100,
     MaxHpLevelGrow = "MaxHpA",
     MaxSp = 160,
-    ModApplicationType = T.RT_103,
+    ModApplicationType = T.RT_106,
     ModelId = 5401,
     Positioning = {
       "Support",
@@ -3699,7 +3757,7 @@ return ReadOnly("BattleChar", {
     DEF = 252,
     DEFLevelGrow = "DEFS",
     ExcelWeaponRate = 0.2,
-    ExcelWeaponTags = T.RT_100,
+    ExcelWeaponTags = T.RT_103,
     GuideIconImg = "Mini_Lilikou",
     MaxES = 140,
     MaxESLevelGrow = "MaxESS",
@@ -3707,7 +3765,7 @@ return ReadOnly("BattleChar", {
     MaxHp = 70,
     MaxHpLevelGrow = "MaxHpS",
     MaxSp = 150,
-    ModApplicationType = T.RT_103,
+    ModApplicationType = T.RT_106,
     ModelId = 5402,
     PassiveEffectClient = "Blueprint'/Game/BluePrints/Combat/PassiveEffect/DesignerBP/Client/BP_Lilikou_Client.BP_Lilikou_Client'",
     RangedWeapon = 20201,

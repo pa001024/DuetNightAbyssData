@@ -40,6 +40,20 @@ return ReadOnly("Shop", {
     ShopUIName = "ShopActivity",
     SystemName = "AutoChessShop"
   },
+  DNASeasonActivityShop = {
+    MainTabId = {10017},
+    ShopBgBPPath = "WidgetBlueprint'/Game/UI/WBP/Shop/Widget/BG/WBP_Shop_BG_Normal.WBP_Shop_BG_Normal'",
+    ShopName = "UI_DNASeasonActivity_Shop",
+    ShopUIName = "ShopActivity",
+    SystemName = "DNASeasonActivityShop"
+  },
+  DNASeasonQuestShop = {
+    MainTabId = {10016},
+    ShopBgBPPath = "WidgetBlueprint'/Game/UI/WBP/Season/Widget/01/WBP_Season_01_ShopBG.WBP_Season_01_ShopBG'",
+    ShopName = "UI_DNASeasonQuest_Shop",
+    ShopUIName = "ShopActivity",
+    SystemName = "DNASeasonQuestShop"
+  },
   ExploreBadgeShop = {
     MainTabId = {
       701,

@@ -123,7 +123,7 @@ function Component:ShowMonsterStrongPanel(UnitGuideId, UnitId)
   end
   local Avatar = GWorld:GetAvatar()
   local DungeonId = GWorld.GameInstance:GetCurrentDungeonId()
-  if DungeonId and Avatar.Dungeons[DungeonId] and Avatar.Dungeons[DungeonId].AutoProgress > 0 then
+  if DungeonId and Avatar:GetDungeonAutoProgress(DungeonId) > 0 then
     return
   end
   Avatar:CheckStrongGuideFirstMonster(UnitGuideId, true)

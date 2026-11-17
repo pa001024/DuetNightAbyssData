@@ -21,6 +21,7 @@ function Menu_World_PC_C:Initialize(Initializer)
   self.CloudGameEntranceId = 30
   self.TBSupportEntranceId = 38
   self.TBSupportNewCacheKey = "TBSupportNewClicked"
+  self.ShownHeadFrameId = nil
 end
 
 function Menu_World_PC_C:OnLoaded(...)
@@ -55,6 +56,7 @@ function Menu_World_PC_C:OnLoaded(...)
   self:AddDispatcher(EventID.OnReceiveNewQuest, self, self.UpdateRedDotStates)
   self:AddDispatcher(EventID.OnGotTopicReward, self, self.UpdateRedDotStates)
   EventManager:AddEvent(EventID.OnPersonalInfoBgChanged, self, self.OnPersonalInfoBgChanged)
+  EventManager:AddEvent(EventID.OnHeadFrameDataChanged, self, self.OnHeadFrameDataChanged)
   local BattleMainUI = UIManager(self):GetUI("BattleMain")
   if nil ~= BattleMainUI then
     BattleMainUI:PlayOutAnim(nil, nil, self.WidgetName)
@@ -430,7 +432,8 @@ function Menu_World_PC_C:SetPlayerInfo()
     local CurrentLevel = Avatar.Level
     local CurrentExp = Avatar.Exp
     local HeadIconId = Avatar.HeadIconId
-    local HeadFrameId = Avatar.HeadFrameId
+    local HeadFrameId = Avatar:GetWornHeadFrameId()
+    self.ShownHeadFrameId = HeadFrameId
     local MaxExp
     local LevelInfo = DataMgr.PlayerLevelUp[CurrentLevel]
     local ExpName = GText("UI_Player_Level")
@@ -558,6 +561,21 @@ function Menu_World_PC_C:InitBg()
   end
 end
 
+function Menu_World_PC_C:OnHeadFrameDataChanged()
+  if not IsValid(self) then
+    return
+  end
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar or not Avatar.GetWornHeadFrameId then
+    return
+  end
+  local WornHeadFrameId = Avatar:GetWornHeadFrameId()
+  if self.ShownHeadFrameId == WornHeadFrameId then
+    return
+  end
+  self:SetPlayerInfo()
+end
+
 function Menu_World_PC_C:OnPersonalInfoBgChanged(BgType, BgId)
   if BgType ~= CommonConst.PersonalInfoBgType.Esc then
     return
@@ -622,7 +640,7 @@ function Menu_World_PC_C:InitSystemItem()
   for _, Value in pairs(self.SystemSortList) do
     local id = Value.Id
     if 20 == id and UIUtils.AmIInGuildScene() then
-    elseif id == self.TBSupportEntranceId and (CommonUtils.GetDeviceTypeByPlatformName(self) ~= "PC" or UE4.UUCloudGameInstanceSubsystem.IsCloudGame() or not GWorld.GameInstance:IsTBHWidgetAvailable()) then
+    elseif id == self.TBSupportEntranceId and (CommonUtils.GetDeviceTypeByPlatformName(self) ~= "PC" or UE4.UUCloudGameInstanceSubsystem.IsCloudGame() or not GWorld.GameInstance:IsAFKWidgetAvailable()) then
     else
       local MainUIConfig = DataMgr.MainUI[Value.Id]
       local bUnlocked = true
@@ -749,35 +767,22 @@ function Menu_World_PC_C:OnClickArmory()
 end
 
 function Menu_World_PC_C:OnClickTBSupport()
-  if not UE4.UEMTaskbarRewardLibrary then
-    DebugPrint("[TBH] UE4.UEMTaskbarRewardLibrary is nil, C++ module may not be compiled/loaded.")
-    return
-  end
-  local bOk, Result = pcall(function()
-    return UE4.UEMTaskbarRewardLibrary.LaunchTaskbarRewardWidget()
-  end)
-  if not bOk then
-    DebugPrint("[TBH] Launch failed (pcall error): " .. tostring(Result))
-    return
-  end
-  DebugPrint("[TBH] Launch result: " .. tostring(Result))
-  if Result then
-    EMCache:Set(self.TBSupportNewCacheKey, 1, false)
-    if self.TBSupportItem then
-      self.TBSupportItem:SetRedDot(false)
-    end
-    local USDK = HeroUSDKSubsystem(self)
-    if USDK then
-      DebugPrint("[TBH] UploadTrackLog called: event=tbsupport_use, login_use_count=1")
-      USDK:UploadTrackLog_Lua("tbsupport_use", {login_use_count = 1})
-    end
-  end
   local GameInstance = GWorld.GameInstance
-  if GameInstance and GameInstance:SyncTBHCharacterState() then
-    DebugPrint("[TBH] Synced character state to taskbar widget")
+  if not GameInstance or not GameInstance.LaunchAFKWidget then
+    DebugPrint("[AFK] GameInstance.LaunchAFKWidget not available")
+    return
   end
-  if GameInstance and GameInstance.SendTBHLang then
-    GameInstance:SendTBHLang()
+  if not GameInstance:LaunchAFKWidget() then
+    return
+  end
+  EMCache:Set(self.TBSupportNewCacheKey, 1, false)
+  if self.TBSupportItem then
+    self.TBSupportItem:SetRedDot(false)
+  end
+  local USDK = HeroUSDKSubsystem(self)
+  if USDK then
+    DebugPrint("[AFK] UploadTrackLog called: event=tbsupport_use, login_use_count=1")
+    USDK:UploadTrackLog_Lua("tbsupport_use", {login_use_count = 1})
   end
 end
 
@@ -852,6 +857,8 @@ function Menu_World_PC_C:Destruct()
   self:RemoveReddotListener("EditBtn", self.OnEditBtnReddotChange)
   self:RemoveReddotListener("ExperienceMain")
   EventManager:RemoveEvent(EventID.OnPersonalInfoBgChanged, self)
+  EventManager:RemoveEvent(EventID.OnHeadFrameDataChanged, self)
+  self.ShownHeadFrameId = nil
   self:RemoveInputMethodChangedListen()
   self.Super.Destruct(self)
 end

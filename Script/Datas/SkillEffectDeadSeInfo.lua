@@ -73,6 +73,7 @@ return ReadOnly("SkillEffectDeadSeInfo", {
   [160122] = T.RT_2,
   [180113] = T.RT_3,
   [180116] = T.RT_3,
+  [180147] = T.RT_1,
   [180232] = T.RT_1,
   [410115] = T.RT_1,
   [410126] = T.RT_1,
@@ -190,6 +191,7 @@ return ReadOnly("SkillEffectDeadSeInfo", {
   [1060251] = T.RT_3,
   [2010112] = T.RT_1,
   [2010412] = T.RT_2,
+  [2010512] = T.RT_1,
   [2019912] = T.RT_2,
   [2020113] = T.RT_2,
   [2030512] = T.RT_2,
@@ -206,6 +208,7 @@ return ReadOnly("SkillEffectDeadSeInfo", {
   [2060132] = T.RT_1,
   [2060213] = T.RT_1,
   [2060512] = T.RT_1,
+  [2060612] = T.RT_1,
   [2069912] = T.RT_1,
   [2069922] = T.RT_1
 })

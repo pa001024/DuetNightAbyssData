@@ -1,6 +1,9 @@
 require("UnLua")
 local DeputeDetail = require("BluePrints.UI.WBP.Play.Widget.Depute.WBP_Play_DeputeDetail_C")
 local M = Class("BluePrints.UI.BP_UIState_C")
+M._components = {
+  "BluePrints.UI.Dungeon.WBP_DungeonMatchTimingBar_SeasonComp_C"
+}
 local DUNGEON_MATCH_BAR_STATE = Const.DUNGEON_MATCH_BAR_STATE
 local STATE_SET_FUNCTOR = {}
 local SQUAD_PANEL_MAP = {}
@@ -43,8 +46,9 @@ function M:Initialize(Initializer)
 end
 
 function M:OnLoaded(...)
-  local DungeonId, EnterState, bIsMatch, CustomLevel = ...
+  local DungeonId, EnterState, bIsMatch, CustomLevel, SeasonTierId = ...
   self.DungeonId = DungeonId
+  self.SeasonTierId = SeasonTierId
   local DungeonData = DataMgr.Dungeon[self.DungeonId]
   assert(DungeonData, "副本ID错误" .. tostring(self.DungeonId))
   local TeleportId = self:GetTeleportIdByMultiplayerChallenge(DungeonId)
@@ -116,6 +120,8 @@ function M:OnLoaded(...)
     TypeLabel = GText("DUNGEON_WEEK")
   elseif DungeonData.DungeonType == "HardBossDg" then
     TypeLabel = GText("UI_HardBoss_TabName_1")
+  elseif DungeonData.DungeonType == "NestBoss" then
+    TypeLabel = GText("UI_NestBoss_ModeName")
   elseif DungeonData.DungeonType == "Party" then
     TypeLabel = GText("MAIN_UI_Temple")
   else
@@ -141,7 +147,13 @@ function M:OnLoaded(...)
   self:InitSquadPanel()
   self:InitWeekTip(DungeonId)
   self:InitQaControllerHint()
+  self:RefreshSeasonPanel()
   TeamController:SetTeamPopupBarOpen(true)
+end
+
+function M:RefreshSeasonTierId(TierId)
+  self.SeasonTierId = TierId
+  self:RefreshSeasonPanel()
 end
 
 function M:GetTeleportIdByMultiplayerChallenge(DungeonId)
@@ -807,8 +819,15 @@ function M:InSameDungeonType()
   return SelectedDungeonType == NowDungeonType
 end
 
+function M:SetDefaultListVisibility(Visibility)
+  self.DefaultList:SetVisibility(Visibility)
+  if self.Spacer_DefaultList then
+    self.Spacer_DefaultList:SetVisibility(Visibility)
+  end
+end
+
 function M:InitSquadPanel()
-  self.DefaultList:SetVisibility(ESlateVisibility.Visible)
+  self:SetDefaultListVisibility(ESlateVisibility.Visible)
   if self.NowState and self.DungeonId then
     local Avatar = GWorld:GetAvatar()
     if not Avatar then
@@ -823,14 +842,14 @@ function M:InitSquadPanel()
     local DungeonData = DataMgr.Dungeon[self.DungeonId]
     DebugPrint("gmy@WBP_DungeonMatchTimingBar_C M:InitSquadPanel", self.NowState, bShowSquadPanel, SquadId, SquadInfo.Props, bIsNowEquipSquad, bInSameDungeonType)
     local bHidden = not bShowSquadPanel or nil == SquadInfo or not bIsNowEquipSquad and SquadInfo.Props == nil or bInSameDungeonType or DungeonData and not DungeonData.Squad and DungeonData.DungeonType == "HardBossDg" or bIsSettlement
-    self.DefaultList:SetVisibility(bHidden and ESlateVisibility.Collapsed or ESlateVisibility.SelfHitTestInvisible)
+    self:SetDefaultListVisibility(bHidden and ESlateVisibility.Collapsed or ESlateVisibility.SelfHitTestInvisible)
     self:RefreshKeyClosePosition()
     if bHidden then
       return
     end
     self:RefreshSquadPanel(SquadId)
   else
-    self.DefaultList:SetVisibility(ESlateVisibility.Collapsed)
+    self:SetDefaultListVisibility(ESlateVisibility.Collapsed)
     self:RefreshKeyClosePosition()
   end
 end
@@ -910,4 +929,5 @@ function M:InitWeekTip(DungeonId)
   self.GroupWeekly:SetVisibility(ESlateVisibility.Collapsed)
 end
 
+AssembleComponents(M)
 return M

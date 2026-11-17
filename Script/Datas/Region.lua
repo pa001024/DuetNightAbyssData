@@ -11,7 +11,7 @@ local ReadOnly = (DataMgr or {}).ReadOnly or function(n, x)
 end
 return ReadOnly("Region", {
   [1001] = {
-    AFKSupportScene = "BG06",
+    AFKSupportScene = "BG08",
     AlertDisable = true,
     BgBlueprintPath = "WidgetBlueprint'/Game/UI/WBP/Map/Widget/MapBG/WBP_Map_BG_White.WBP_Map_BG_White'",
     IsRandom = {
@@ -547,9 +547,11 @@ return ReadOnly("Region", {
     RegionId = 1081,
     RegionMapFile = "/Game/Maps/Levels/Ailixian/Ailixian_Miandao_SLF/Ailixian_Miandao_SLF_Main",
     RegionMapId = 700,
-    RegionMapImage = "/Game/UI/WBP/Map/Widget/RegionMap/EX02/WBP_Map_Reg_EXChapter02_Lxzs01.WBP_Map_Reg_EXChapter02_Lxzs01",
-    RegionMapWheelScale = T.RT_1,
+    RegionMapImage = "/Game/UI/WBP/Map/Widget/RegionMap/Ailixian/WBP_Map_Reg_Ailixian_SLF.WBP_Map_Reg_Ailixian_SLF",
+    RegionMapImageCenter = {2392, -7480},
+    RegionMapWheelScale = {0.5, 9},
     RegionName = "艾利西安-塞拉菲修道院",
+    RegionRotation = 0,
     RegionType = "Main"
   },
   [1082] = {
@@ -590,6 +592,14 @@ return ReadOnly("Region", {
     RegionMapFile = "/Game/Maps/Levels/Ailixian/Ailixian_Yidai_Boss/Ailixian_Yidai_Boss_Main",
     RegionMapWheelScale = T.RT_1,
     RegionName = "艾利西安-伊黛Boss战",
+    RegionType = "Main"
+  },
+  [1086] = {
+    IsRandom = {108601},
+    RegionId = 1086,
+    RegionMapFile = "/Game/Maps/Levels/Ailixian/Ailixian_Miandao_MM/Ailixian_Miandao_MM_Main",
+    RegionMapWheelScale = T.RT_1,
+    RegionName = "艾利西安-美梦眠岛",
     RegionType = "Main"
   },
   [1090] = {

@@ -350,5 +350,40 @@
     "desc": "适用于头像框。",
     "icon": "T_Head_Frame49",
     "access": "通过活动获得"
+  },
+  {
+    "id": 10054,
+    "name": "螺旋迷境",
+    "desc": "UI_HeadFrame_Des_10054",
+    "icon": "",
+    "access": "螺旋迷境排行奖励获得"
+  },
+  {
+    "id": 10055,
+    "name": "九尾狐·花影",
+    "desc": "适用于头像框。",
+    "icon": "T_Head_Frame50",
+    "access": "通过活动获得"
+  },
+  {
+    "id": 10056,
+    "name": "九尾狐·狐火",
+    "desc": "适用于头像框。",
+    "icon": "T_Head_Frame51",
+    "access": "通过活动获得"
+  },
+  {
+    "id": 10057,
+    "name": "卡嘉·星光",
+    "desc": "适用于头像框。",
+    "icon": "T_Head_Frame52",
+    "access": "通过月度订单获得"
+  },
+  {
+    "id": 10058,
+    "name": "UI_HeadFrame_Name_10058",
+    "desc": "适用于头像框。",
+    "icon": "T_Head_Frame54",
+    "access": "通过月度订单获得"
   }
 ]

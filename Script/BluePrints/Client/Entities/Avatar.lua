@@ -95,8 +95,12 @@ Avatar.__Component__ = {
   "BluePrints.Client.Entities.Components.PaotaiGame",
   "BluePrints.Client.Entities.Components.LimitedResourceMgr",
   "BluePrints.Client.Entities.Components.CommonQuestActivity",
-  "BluePrints.Client.Entities.Components.D4SeasonQuest",
-  "BluePrints.Client.Entities.Components.D4SeasonItemComp",
+  "BluePrints.Client.Entities.Components.DNASeasonQuest",
+  "BluePrints.Client.Entities.Components.DNASeasonTierComp",
+  "BluePrints.Client.Entities.Components.DNASeasonTopLevel",
+  "BluePrints.Client.Entities.Components.DNASeasonItemComp",
+  "BluePrints.Client.Entities.Components.DNASeasonResourceMgr",
+  "BluePrints.Client.Entities.Components.RiftComp",
   "BluePrints.Client.Entities.Components.CommunityMgr",
   "BluePrints.Client.Entities.Components.TempleEventMgr",
   "BluePrints.Client.Entities.Components.MiscEnterWorldMgr",
@@ -392,20 +396,6 @@ function Avatar:_OnPropChangeWheels(keys)
 end
 
 function Avatar:ResetOnReconnect()
-end
-
-function Avatar:ClientTest(...)
-  self.logger.debug("ClientTest")
-  local t = TimeUtils.NowTime()
-  self.logger.debug(t)
-  self.logger.debug(TimeUtils.TimestampToData(t))
-  self.logger.debug(TimeUtils.TimeToStr(t))
-  
-  local function callback(result)
-    PrintTable({result = result}, 3)
-  end
-  
-  self:CallServer("ClientTest", callback)
 end
 
 function Avatar:CallbackTest()

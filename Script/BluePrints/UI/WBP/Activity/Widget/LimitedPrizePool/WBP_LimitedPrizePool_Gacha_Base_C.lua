@@ -146,6 +146,9 @@ function M:GetDrawSpeedByStep(Step, IntervalCount, ItemCount)
     local T = (DecelStep - MidFastEnd - 1) / Den
     return SmoothLerp(DrawCurveSpeed.MidFastEnd, DrawCurveSpeed.MidSlowEnd, T)
   end
+  if 1 == SlowLen then
+    return DrawCurveSpeed.SlowEnd
+  end
   local Den = math.max(SlowLen - 1, 1)
   local T = (DecelStep - MidSlowEnd - 1) / Den
   return SmoothLerp(DrawCurveSpeed.MidSlowEnd, DrawCurveSpeed.SlowEnd, T)

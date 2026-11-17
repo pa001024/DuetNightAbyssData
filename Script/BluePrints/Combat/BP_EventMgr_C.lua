@@ -841,6 +841,20 @@ function BP_EventMgr_C:CheckSpawnDrop(ItemId, Count)
   return true, ActorPath, Count
 end
 
+function BP_EventMgr_C:RealSpawnDropInstance_Normal(ItemId, Transform, Reason, ExtraInfo, bExtra, ServerUniqueId, DropInstance)
+  if not (ServerUniqueId and DropInstance) or not DropInstance.UniqueId then
+    return
+  end
+  local Res, ActorPath, UpdateCount = self:CheckSpawnDrop(ItemId, 1)
+  if not Res or UpdateCount <= 0 then
+    return
+  end
+  local Info = self:BuildDropInfo_Normal(ItemId, Transform, Reason, ExtraInfo, bExtra, ActorPath)
+  Info.StrParams:Add("ServerUniqueId", ServerUniqueId)
+  Info:AddLuaTable("DropInstance", DropInstance)
+  self:CreateUnitNew(Info, false)
+end
+
 function BP_EventMgr_C:CreateTalkObject(Info)
   local GameState = UE4.UGameplayStatics.GetGameState(self)
   if not GameState then

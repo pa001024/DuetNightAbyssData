@@ -266,7 +266,11 @@ function M:OnAnchorGetUserMenuContent()
   else
     Switch = {InviteTeam, InitShowRecordBtn}
   end
-  AddGuildAction(Switch, self.CardGuildFullInfo, self.PersonData)
+  local FriendChatAction = self.GetInviteFriendChatMenuAction and self:GetInviteFriendChatMenuAction()
+  if FriendChatAction then
+    table.insert(Switch, FriendChatAction)
+  end
+  AddGuildAction(Switch, self.CardGuildFullInfo, self.PersonData, nil ~= FriendChatAction)
   local BtnOption
   if self.Type == FriendCommon.FriendTabType.RecentMatch then
     BtnOption = {AllowReportWithoutMessageContent = true}
@@ -452,7 +456,11 @@ function M:_SetStar(bStar)
 end
 
 function M:_SetHeadIcon(AvatarInfo)
-  self.Head_Friend:SetHeadIconById(AvatarInfo.HeadIconId)
+  local HeadIconId = AvatarInfo.HeadIconId
+  if nil == HeadIconId or 0 == HeadIconId then
+    HeadIconId = 10001
+  end
+  self.Head_Friend:SetHeadIconById(HeadIconId)
   self.Head_Friend:SetHeadFrame(AvatarInfo.HeadFrameId)
   self.Head_Friend:SetHoldUp(true)
 end
@@ -883,7 +891,7 @@ function M:OnGetGuildFullInfo(Info)
   self:WaitCardGuildInfoCallback()
 end
 
-function AddGuildAction(Actions, GuildInfo, AvatarInfo)
+function AddGuildAction(Actions, GuildInfo, AvatarInfo, bHideGuildChat)
   local IsInGuild = GuildController:GetModel():IsInGuild()
   if not IsInGuild then
     return
@@ -903,7 +911,9 @@ function AddGuildAction(Actions, GuildInfo, AvatarInfo)
   end
   if GuildInfo.GuildId == SelfGuildInfo.GuildId then
     local ActionIds = {}
-    table.insert(ActionIds, MenuActionId.GuildSendPrivateChat)
+    if not bHideGuildChat then
+      table.insert(ActionIds, MenuActionId.GuildSendPrivateChat)
+    end
     local SelfMember = GuildController.GetGuildMember(SelfGuildInfo.Members, ChatController:GetAvatar().Uid)
     local CurMember = GuildController.GetGuildMember(GuildInfo.Members, AvatarInfo.Uuid or AvatarInfo.Uid)
     if not SelfMember or not CurMember then

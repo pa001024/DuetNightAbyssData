@@ -175,7 +175,11 @@ function M:UpdatePlayerHeadIcon(PhotoDoc)
   local PlayerInfo = PhotoDoc.AvatarInfo
   self.Head_Player:SetHeadIconEmpty(false)
   self.Group_Name:SetVisibility(ESlateVisibility.HitTestInvisible)
-  self.Head_Player:SetHeadIconById(PlayerInfo.HeadIconId)
+  local HeadIconId = PlayerInfo.HeadIconId
+  if nil == HeadIconId or 0 == HeadIconId then
+    HeadIconId = 10001
+  end
+  self.Head_Player:SetHeadIconById(HeadIconId)
   self.Head_Player:SetHeadFrame(PlayerInfo.HeadFrameId)
   self.Text_Name:SetText(PlayerInfo.Nickname)
   self.Group_Level:SetVisibility(ESlateVisibility.HitTestInvisible)

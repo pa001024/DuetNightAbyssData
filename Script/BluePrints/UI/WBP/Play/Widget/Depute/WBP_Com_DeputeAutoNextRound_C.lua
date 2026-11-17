@@ -35,7 +35,7 @@ function M:Init(DungeonData)
   if not Avatar then
     return
   end
-  self.CurrentCount = Avatar.Dungeons[DungeonData.DungeonID] and Avatar.Dungeons[DungeonData.DungeonID].AutoProgress or 0
+  self.CurrentCount = Avatar:GetDungeonAutoProgress(DungeonData.DungeonID)
   self.SelectCount = self.CurrentCount
   self:RefreshCommonWidget()
   local IsEndlessDungeon = DungeonData.DungeonWinMode == CommonConst.DungeonWinMode.Endless

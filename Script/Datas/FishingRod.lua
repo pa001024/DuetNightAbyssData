@@ -64,7 +64,7 @@ return ReadOnly("FishingRod", {
     FishingRodId = 105,
     FishingRodLevel = 20,
     Length = 180,
-    MaterialPath = "/Game/Asset/Char/Player/Common/Weapon/Common/Materials/MI_WPSkinCom01.MI_WPSkinCom01",
+    MaterialPath = "/Game/Asset/Char/Player/Common/Fishing/Materials/MI_WPSkinCom01.MI_WPSkinCom01",
     MeshResourceId = 601,
     ResourceId = 5110500
   },

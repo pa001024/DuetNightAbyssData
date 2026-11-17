@@ -4223,6 +4223,257 @@
     ]
   },
   {
+    "id": 83203,
+    "name": "Katya",
+    "camp": "NPC",
+    "charId": 3203,
+    "type": "Show",
+    "srId": 102102,
+    "pos": [
+      938,
+      7185
+    ],
+    "talks": [
+      {
+        "id": 90500001,
+        "content": "Welcome back, my dear accomplice! Beautiful day, isn't it? Fancy making some \"fireworks\" with me?",
+        "voice": "char/Kajia/vo_welcome",
+        "npc": 83203,
+        "options": [
+          {
+            "id": 90500004,
+            "content": "Why do you like tinkering with machines?",
+            "next": 90500005
+          },
+          {
+            "id": 90500011,
+            "content": "Why do you hate the Empire so much?",
+            "next": 90500012
+          },
+          {
+            "id": 90500018,
+            "content": "What was your childhood like?",
+            "next": 90500019
+          },
+          {
+            "id": 90500024,
+            "content": "I heard you had a teacher at the Aeolipile.",
+            "next": 90500025
+          }
+        ]
+      },
+      {
+        "id": 90500005,
+        "content": "Oh? Are you jealous of a machine?",
+        "voice": "char/Kajia/vo_topic_01_1",
+        "npc": 83203,
+        "options": [
+          {
+            "id": 90500006,
+            "content": "Fine. Don't answer if you don't want to.",
+            "next": 90500007
+          }
+        ]
+      },
+      {
+        "id": 90500012,
+        "content": "Only hate? That's a bit narrow, don't you think? Call it love and hate. That's the complicated heart of a grown-up like me.",
+        "voice": "char/Kajia/vo_topic_02_1",
+        "npc": 83203,
+        "next": 90500013
+      },
+      {
+        "id": 90500019,
+        "content": "Oh, dear. Asking a lady about her past. That's quite forward of you.",
+        "voice": "char/Kajia/vo_topic_03_1",
+        "npc": 83203,
+        "next": 90500020
+      },
+      {
+        "id": 90500025,
+        "content": "Huh? You mean the old lady? Maybe. Annoying as hell, always nagging. But... she wasn't bad, I guess.",
+        "voice": "char/Kajia/vo_topic_04_1",
+        "npc": 83203,
+        "next": 90500026
+      },
+      {
+        "id": 90500007,
+        "content": "Hey, don't go! I was just getting started.",
+        "voice": "char/Kajia/vo_topic_01_2",
+        "npc": 83203,
+        "next": 90500008
+      },
+      {
+        "id": 90500013,
+        "content": "There's love in it?",
+        "npc": 100001,
+        "next": 90500014
+      },
+      {
+        "id": 90500020,
+        "content": "But... if you really are curious, I could make up a nice, tragic little story for you. Heartbreaking, I promise. Might even make you cry.",
+        "voice": "char/Kajia/vo_topic_03_2",
+        "npc": 83203,
+        "next": 90500021
+      },
+      {
+        "id": 90500026,
+        "content": "She taught me a few things. How to read blueprints, how to take apart the core of a Phoxichor device. Why the sudden interest?",
+        "voice": "char/Kajia/vo_topic_04_2",
+        "npc": 83203,
+        "next": 90500027
+      },
+      {
+        "id": 90500008,
+        "content": "You know what I think? Machines are so much cuter than people. People lie, they stab you in the back, they'd sell out their own mother for a coin. But machines? Give them a gear, and they'll keep ticking for you forever. No questions asked.",
+        "voice": "char/Kajia/vo_topic_01_3",
+        "npc": 83203,
+        "next": 90500009
+      },
+      {
+        "id": 90500014,
+        "content": "Of course. Love the peculiar little scenes, always something to keep me amused.",
+        "voice": "char/Kajia/vo_topic_02_2",
+        "npc": 83203,
+        "next": 90500015
+      },
+      {
+        "id": 90500021,
+        "content": "Once upon a time, there was a ragged little girl who wandered the slums with frozen feet, selling matches just to afford a scrap of bread...",
+        "voice": "char/Kajia/vo_topic_03_3",
+        "npc": 83203,
+        "next": 90500022
+      },
+      {
+        "id": 90500027,
+        "content": "Sounds like a good person. Where is she now?",
+        "npc": 100001,
+        "next": 90500028
+      },
+      {
+        "id": 90500009,
+        "content": "Pity, really. No matter how harmless a machine looks, you people always find a way to turn it into a weapon.",
+        "voice": "char/Kajia/vo_topic_01_4",
+        "npc": 83203,
+        "next": 90500010
+      },
+      {
+        "id": 90500015,
+        "content": "You know what they do to Charon kids when they beg on the streets? The adults make them knock their heads on the ground, over and over, until they're amused enough to toss a single coin.",
+        "voice": "char/Kajia/vo_topic_02_3",
+        "npc": 83203,
+        "next": 90500016
+      },
+      {
+        "id": 90500022,
+        "content": "That's enough. I don't want to hear a made-up story.",
+        "npc": 100001,
+        "next": 90500023
+      },
+      {
+        "id": 90500028,
+        "content": "Ah... Dead. Overdosed on something. Lips went blue, drool running down her face. Not a pretty way to go.",
+        "voice": "char/Kajia/vo_topic_04_3",
+        "npc": 83203,
+        "next": 90500029
+      },
+      {
+        "id": 90500010,
+        "content": "So I have to do it myself. I have to make them innocent again. Like — boom!",
+        "voice": "char/Kajia/vo_topic_01_5",
+        "npc": 83203,
+        "options": [
+          {
+            "id": 90500002,
+            "content": "聊点别的",
+            "next": 90500001
+          },
+          {
+            "id": 90500003,
+            "content": "再见"
+          }
+        ]
+      },
+      {
+        "id": 90500016,
+        "content": "All it takes is one coin, and they think they own the right to walk all over someone. That's Hyperborea for you. Fascinating, isn't it?",
+        "voice": "char/Kajia/vo_topic_02_4",
+        "npc": 83203,
+        "next": 90500017
+      },
+      {
+        "id": 90500023,
+        "content": "Aww, so impatient. That's not how you win my heart, you know.",
+        "voice": "char/Kajia/vo_topic_03_4",
+        "npc": 83203,
+        "options": [
+          {
+            "id": 90500002,
+            "content": "聊点别的",
+            "next": 90500001
+          },
+          {
+            "id": 90500003,
+            "content": "再见"
+          }
+        ]
+      },
+      {
+        "id": 90500029,
+        "content": "Sorry. I shouldn't have asked.",
+        "npc": 100001,
+        "next": 90500030
+      },
+      {
+        "id": 90500017,
+        "content": "As for hate? I hate that it's still standing, that it's not ashes yet. But when the flames finally reach the Empire, I'm sure you'll appreciate the view I've been working on. Don't you think?",
+        "voice": "char/Kajia/vo_topic_02_5",
+        "npc": 83203,
+        "options": [
+          {
+            "id": 90500002,
+            "content": "聊点别的",
+            "next": 90500001
+          },
+          {
+            "id": 90500003,
+            "content": "再见"
+          }
+        ]
+      },
+      {
+        "id": 90500030,
+        "content": "Why the sorry? You didn't kill her. That old fool was done in by the things she believed in. She thought technology could save the world, that people were fundamentally good. How stupid.",
+        "voice": "char/Kajia/vo_topic_04_4",
+        "npc": 83203,
+        "next": 90500031
+      },
+      {
+        "id": 90500031,
+        "content": "And you? What do you believe in?",
+        "npc": 100001,
+        "next": 90500032
+      },
+      {
+        "id": 90500032,
+        "content": "Me? I believe in one good, beautiful explosion — and the world getting a lot simpler afterwards.",
+        "voice": "char/Kajia/vo_topic_04_5",
+        "npc": 83203,
+        "options": [
+          {
+            "id": 90500002,
+            "content": "聊点别的",
+            "next": 90500001
+          },
+          {
+            "id": 90500003,
+            "content": "再见"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": 83301,
     "name": "Margie",
     "camp": "NPC",
@@ -15848,133 +16099,334 @@
   },
   {
     "id": 250037,
+    "name": "Well-Dressed Girl",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250038,
+    "name": "Arcia",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250039,
+    "name": "Angry Young Man",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250040,
+    "name": "Resigned Young Man",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250041,
+    "name": "Kieran",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250042,
+    "name": "Levi",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250043,
+    "name": "Toran",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250044,
+    "name": "Disillusioned Young Man",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250045,
+    "name": "Sneering Woman",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250046,
+    "name": "Pensive Merchant",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250047,
+    "name": "Fervent Protester",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250048,
+    "name": "Maggie",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250049,
+    "name": "Lorent",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250050,
+    "name": "Resting Worker",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250051,
+    "name": "Chatting Worker",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250052,
+    "name": "Listless Worker",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250053,
+    "name": "Perked-Up Worker",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250054,
+    "name": "Station Guard",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250055,
+    "name": "Maggie's Voice",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250056,
+    "name": "Lorent's Voice",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250057,
+    "name": "Station Guard's Voice",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250058,
+    "name": "Coney",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250059,
+    "name": "Rowan",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250060,
+    "name": "Kroger",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250061,
+    "name": "Busy Doctor",
     "camp": "NPC",
     "type": "Normal"
   },
   {
     "id": 250062,
+    "name": "Eisenbahn",
     "camp": "NPC",
     "type": "Normal"
+  },
+  {
+    "id": 250063,
+    "camp": "NPC",
+    "type": "Normal"
+  },
+  {
+    "id": 250064,
+    "name": "Camilla",
+    "camp": "NPC",
+    "type": "Normal"
+  },
+  {
+    "id": 250065,
+    "name": "UI_Npc_Name_250065"
+  },
+  {
+    "id": 250066,
+    "name": "UI_Npc_Name_250066"
+  },
+  {
+    "id": 250067,
+    "name": "UI_Npc_Name_250067"
+  },
+  {
+    "id": 250068,
+    "name": "UI_Npc_Name_250068"
+  },
+  {
+    "id": 250069,
+    "name": "UI_Npc_Name_250069"
+  },
+  {
+    "id": 250070,
+    "name": "UI_Npc_Name_250070"
+  },
+  {
+    "id": 250071,
+    "name": "UI_Npc_Name_250071"
+  },
+  {
+    "id": 250072,
+    "name": "UI_Npc_Name_250072"
+  },
+  {
+    "id": 250073,
+    "name": "UI_Npc_Name_250073"
+  },
+  {
+    "id": 250074,
+    "name": "UI_Npc_Name_250074"
+  },
+  {
+    "id": 250075,
+    "name": "UI_Npc_Name_250075"
+  },
+  {
+    "id": 250076,
+    "name": "UI_Npc_Name_250076"
+  },
+  {
+    "id": 250077,
+    "name": "UI_Npc_Name_250077"
+  },
+  {
+    "id": 250078,
+    "name": "UI_Npc_Name_250078"
+  },
+  {
+    "id": 250079,
+    "name": "UI_Npc_Name_250079"
+  },
+  {
+    "id": 250080,
+    "name": "UI_Npc_Name_250080"
+  },
+  {
+    "id": 250081,
+    "name": "UI_Npc_Name_250081"
+  },
+  {
+    "id": 250082,
+    "name": "UI_Npc_Name_250082"
+  },
+  {
+    "id": 250083,
+    "name": "UI_Npc_Name_250083"
+  },
+  {
+    "id": 250084,
+    "name": "UI_Npc_Name_250084"
+  },
+  {
+    "id": 250085,
+    "name": "UI_Npc_Name_250085"
+  },
+  {
+    "id": 250086,
+    "name": "UI_Npc_Name_250086"
+  },
+  {
+    "id": 250087,
+    "name": "UI_Npc_Name_250087"
+  },
+  {
+    "id": 250088,
+    "name": "UI_Npc_Name_250088"
+  },
+  {
+    "id": 250089,
+    "name": "UI_Npc_Name_250089"
+  },
+  {
+    "id": 250090,
+    "name": "UI_Npc_Name_250090"
+  },
+  {
+    "id": 250091,
+    "name": "UI_Npc_Name_250091"
+  },
+  {
+    "id": 250092,
+    "name": "UI_Npc_Name_250092"
+  },
+  {
+    "id": 250093,
+    "name": "UI_Npc_Name_250093"
+  },
+  {
+    "id": 250094,
+    "name": "UI_Npc_Name_250094"
+  },
+  {
+    "id": 250095,
+    "name": "UI_Npc_Name_250095"
+  },
+  {
+    "id": 250096,
+    "name": "UI_Npc_Name_250096"
+  },
+  {
+    "id": 250097,
+    "name": "UI_Npc_Name_250097"
+  },
+  {
+    "id": 250098,
+    "name": "UI_Npc_Name_250098"
+  },
+  {
+    "id": 250099,
+    "name": "UI_Npc_Name_250099"
+  },
+  {
+    "id": 250100,
+    "name": "UI_Npc_Name_250100"
+  },
+  {
+    "id": 250101,
+    "name": "UI_Npc_Name_250101"
+  },
+  {
+    "id": 250102,
+    "name": "UI_Npc_Name_250102"
+  },
+  {
+    "id": 250103,
+    "name": "UI_Npc_Name_250103"
+  },
+  {
+    "id": 250104,
+    "name": "UI_Npc_Name_250104"
+  },
+  {
+    "id": 250105,
+    "name": "UI_Npc_Name_250105"
   },
   {
     "id": 260001,
@@ -16277,6 +16729,24 @@
   {
     "id": 270015,
     "name": "Katya",
+    "camp": "NPC",
+    "type": "Normal"
+  },
+  {
+    "id": 270016,
+    "name": "Carnot",
+    "camp": "NPC",
+    "type": "Normal"
+  },
+  {
+    "id": 270017,
+    "name": "Carnot",
+    "camp": "NPC",
+    "type": "Normal"
+  },
+  {
+    "id": 270018,
+    "name": "Clara",
     "camp": "NPC",
     "type": "Normal"
   },

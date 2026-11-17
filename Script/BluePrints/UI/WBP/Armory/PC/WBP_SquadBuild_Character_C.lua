@@ -134,6 +134,9 @@ function WBP_Build_Character_P_C:SetItemRarity()
 end
 
 function WBP_Build_Character_P_C:ChangeRoleModel()
+  if not self.Owner or not self.Owner.ActorController then
+    return
+  end
   if self.Id and self.Uuid then
     self.Owner.ActorController:ChangeCharModel({
       CharId = self.Id,

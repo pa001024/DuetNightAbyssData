@@ -330,6 +330,7 @@ return ReadOnly("Reward2MonsterDungeon", {
   CustomItem = T.RT_1,
   CustomScene = T.RT_1,
   CustomStick = T.RT_1,
+  DNASeasonEquipGenerate = T.RT_1,
   Draft = {
     [151002] = T.RT_64,
     [151003] = T.RT_64,

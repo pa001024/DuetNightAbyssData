@@ -25,8 +25,14 @@ function Component:InitSpecialView(ItemData, ...)
   end
   if ItemData.HaveCountNumber > 0 then
     self.Text_Hold:SetText(GText("UI_Consumable_HasGot"))
-    self.Icon_RootStar:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
-    self.Num_Hold:SetText(ItemData.Count)
+    if ItemData.bHideHoldCount then
+      self.Icon_RootStar:SetVisibility(UIConst.VisibilityOp.Collapsed)
+      self.Num_Hold:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    else
+      self.Icon_RootStar:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+      self.Num_Hold:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+      self.Num_Hold:SetText(ItemData.Count)
+    end
     self.WidgetSwitcher_Info:SetActiveWidgetIndex(0)
   else
     self.Text_NotHold:SetText(GText("UI_Consumable_NotOwned"))

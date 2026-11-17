@@ -14,7 +14,7 @@ function M:Init(Owner, InItem)
   self.ItemData = InItem
   self.Text_Title:SetText(GText(InItem.Title))
   self.Text_SelectAll:SetText(GText("ModFilter_SelectAll"))
-  if InItem.HasSelectAll then
+  if InItem.HasSelectAll and not self:IsSingleSelect() then
     self.Btn_SelectAll.OnClicked:Add(self, self.OnBtnSelectAllClicked)
     self.Btn_SelectAll.OnHovered:Add(self, self.OnBtnSelectAllHovered)
     self.Btn_SelectAll.OnUnhovered:Add(self, self.OnBtnSelectAllUnhovered)
@@ -66,6 +66,9 @@ function M:UpdateSelectionState()
 end
 
 function M:OnBtnSelectAllClicked()
+  if self:IsSingleSelect() then
+    return
+  end
   local isChecked = true
   if self.isSelectedAll then
     isChecked = false
@@ -86,6 +89,16 @@ end
 
 function M:OnSelectionItemChanged(CheckState, selectionUI)
   if CheckState then
+    if self:IsSingleSelect() then
+      local children = self.WBox_Selection:GetAllChildren()
+      for i = 1, children:Num() do
+        local child = children:Get(i)
+        if child ~= selectionUI and child.CheckBox_Selection and child.CheckBox_Selection:IsChecked() then
+          child.CheckBox_Selection:SetIsChecked(false, false)
+          child:OnItemSelectionChanged()
+        end
+      end
+    end
     self.Owner:AddSelection(self, selectionUI.Index, selectionUI.Name)
   else
     self.Owner:RemoveSelection(self, selectionUI.Index)
@@ -104,6 +117,10 @@ function M:OnSelectionItemChanged(CheckState, selectionUI)
     self.isSelectedAll = allSelected
     self:UpdateSelectionState()
   end
+end
+
+function M:IsSingleSelect()
+  return self.Owner and self.Owner.Params and self.Owner.Params.SingleSelect == true
 end
 
 function M:OnBtnSelectAllHovered()
@@ -148,7 +165,7 @@ function M:OnFocusReceived(MyGeometry, InFocusEvent)
 end
 
 function M:OnAddedToFocusPath(InFocusEvent)
-  if self.CurInputDevice == ECommonInputType.Gamepad then
+  if self.CurInputDevice == ECommonInputType.Gamepad and not self:IsSingleSelect() then
     self.Key_Controller:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   end
 end
@@ -163,7 +180,7 @@ function M:RefreshOpInfoByInputDevice(CurInputDevice, CurGamepadName)
   local IsUseKeyAndMouse = CurInputDevice == ECommonInputType.MouseAndKeyboard
   local IsUseGamepad = CurInputDevice == ECommonInputType.Gamepad
   local ActiveWidgetIndex = IsUseKeyAndMouse and 0 or 1
-  if IsUseGamepad then
+  if IsUseGamepad and not self:IsSingleSelect() then
     if self:HasAnyUserFocus() or self:HasFocusedDescendants() then
       self.Key_Controller:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     end

@@ -2,6 +2,7 @@ local function GetModModel()
   return ModController:GetModel()
 end
 
+local CommonSlotPolarity = 5
 local ModSlotUIData = Class()
 
 function ModSlotUIData.New()
@@ -121,6 +122,11 @@ function ModSlotUIData:GetPolarity()
     return self.EditPolarity
   end
   return self.UIPolarity
+end
+
+function ModSlotUIData:GetEditUIPolarity(Polarity)
+  Polarity = Polarity or self:GetPolarity()
+  return Polarity == CommonConst.NonePolarity and CommonConst.NonePolarity or CommonSlotPolarity
 end
 
 function ModSlotUIData:GetCost()
@@ -302,12 +308,12 @@ function PolarityEditModePayload:EditSlotPolarity(Polarity)
   if not SlotUIData then
     return
   end
-  if SlotUIData:GetPolarity() == Polarity then
+  if SlotUIData:GetEditUIPolarity() == SlotUIData:GetEditUIPolarity(Polarity) then
     return
   end
   try({
     exec = function()
-      if SlotUIData.UIPolarity == Polarity then
+      if SlotUIData:GetEditUIPolarity(SlotUIData.UIPolarity) == SlotUIData:GetEditUIPolarity(Polarity) then
         self:RevertSlotPolarity(SlotUIData, true)
         return
       end
@@ -319,8 +325,6 @@ function PolarityEditModePayload:EditSlotPolarity(Polarity)
       table.insert(self.DirtySlots, SlotUIData)
       self.SuitCost = self.SuitCost + SlotUIData:GetCostDiff()
       table.sort(self.DirtySlots, function(a, b)
-        a.bOverCost = false
-        b.bOverCost = false
         if a:GetCostDiff() ~= b:GetCostDiff() then
           return a:GetCostDiff() < b:GetCostDiff()
         end
@@ -328,6 +332,9 @@ function PolarityEditModePayload:EditSlotPolarity(Polarity)
       end)
     end,
     final = function()
+      for _, DirtySlot in ipairs(self.DirtySlots) do
+        DirtySlot.bOverCost = false
+      end
       local MaxCost = GetModModel():GetTargetMaxCost()
       if MaxCost < self.SuitCost then
         local TempSuitCost = self.SuitCost
@@ -354,6 +361,7 @@ end
 function PolarityEditModePayload:RevertSlotPolarity(SlotUIData, bRemoved)
   self.SuitCost = self.SuitCost - SlotUIData:GetCostDiff()
   SlotUIData:SetPolarity(SlotUIData.UIPolarity)
+  SlotUIData.bOverCost = false
   if bRemoved then
     self:RemoveDirtySlot(SlotUIData)
   end

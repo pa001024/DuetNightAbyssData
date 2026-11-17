@@ -32,11 +32,10 @@ function M:PlayInAnim()
 end
 
 function M:PlayOutAnim()
-  self:BindToAnimationFinished(self.Out, {
-    self,
-    self.Close
-  })
   self:PlayAnimation(self.Out)
+  self:AddTimer(self:GetOutCloseTime(), function()
+    self:Close()
+  end, false, 0, nil, true)
   if self.Func then
     self.Func()
   end
@@ -48,6 +47,14 @@ function M:Close()
   AudioManager(self):SetEventSoundParam(self, "TransClockToEnd", {ToEnd = 1})
   AudioManager(self):StopSound(self, "TransClockToEnd")
   M.Super.Close(self)
+end
+
+function M:GetOutCloseTime()
+  local OutAnim = self.Out
+  assert(OutAnim, "WBP_Chapter_Transition04_02: Out 动画不存在")
+  local EndTime = OutAnim:GetEndTime()
+  assert(EndTime and EndTime > 0, "WBP_Chapter_Transition04_02: Out 动画时长无效(" .. tostring(EndTime) .. ")")
+  return EndTime
 end
 
 return M

@@ -215,6 +215,26 @@
     ]
   },
   {
+    "id": 6001702,
+    "n": "Veloci Filthoid – Thunderbolt & Frostbite",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 32,
+    "def": 300,
+    "hp": 5000,
+    "tn": 600,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder.Double",
+      "Mon.Strong.Frozen.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 6002001,
     "n": "Guerrilla Filthoid",
     "f": 1,
@@ -394,6 +414,26 @@
     ]
   },
   {
+    "id": 6002702,
+    "n": "Guerrilla Filthoid – Icehell & Sovereignty",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 5000,
+    "tn": 600,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb.Double",
+      "Mon.Strong.Empower.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 6003001,
     "n": "Floating Filthoid",
     "f": 1,
@@ -456,7 +496,8 @@
     "tags": [
       "Mon.Gr",
       "Mon.Melee",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -471,7 +512,8 @@
     "tags": [
       "Mon.Gr",
       "Mon.Melee",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -638,7 +680,8 @@
     "tags": [
       "Mon.Gr",
       "Mon.Melee",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -1045,7 +1088,8 @@
       "Mon.Gr",
       "Mon.Melee",
       "Mon.Attribute.Fire",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -1082,7 +1126,8 @@
       "Mon.Gr",
       "Mon.Melee",
       "Mon.Attribute.Fire",
-      "Mon.Reward.D"
+      "Mon.Reward.D",
+      "Mon.Advanced"
     ]
   },
   {
@@ -1855,7 +1900,7 @@
   },
   {
     "id": 7002001,
-    "n": "Cleaving Private",
+    "n": "Cleaver Private",
     "f": 2,
     "atk": 10,
     "def": 130,
@@ -1871,7 +1916,7 @@
   },
   {
     "id": 7002005,
-    "n": "Cleaving Private – Battlewise",
+    "n": "Cleaver Private – Battlewise",
     "t": "Elite_Monster",
     "f": 2,
     "atk": 20,
@@ -1890,7 +1935,7 @@
   },
   {
     "id": 7002007,
-    "n": "Cleaving Private",
+    "n": "Cleaver Private",
     "f": 2,
     "atk": 10,
     "def": 130,
@@ -1906,7 +1951,7 @@
   },
   {
     "id": 7002011,
-    "n": "Cleaving Private – Frostbite",
+    "n": "Cleaver Private – Frostbite",
     "t": "Elite_Monster",
     "f": 2,
     "atk": 20,
@@ -1925,7 +1970,7 @@
   },
   {
     "id": 7002012,
-    "n": "Cleaving Private – Blast",
+    "n": "Cleaver Private – Blast",
     "t": "Elite_Monster",
     "f": 2,
     "atk": 20,
@@ -1944,7 +1989,7 @@
   },
   {
     "id": 7002014,
-    "n": "Cleaving Private – Thunderclap",
+    "n": "Cleaver Private – Thunderclap",
     "t": "Elite_Monster",
     "f": 2,
     "atk": 20,
@@ -1963,7 +2008,7 @@
   },
   {
     "id": 7002016,
-    "n": "Cleaving Private – Wither",
+    "n": "Cleaver Private – Wither",
     "t": "Elite_Monster",
     "f": 2,
     "atk": 20,
@@ -1982,7 +2027,7 @@
   },
   {
     "id": 7002018,
-    "n": "Cleaving Private – Revenge",
+    "n": "Cleaver Private – Revenge",
     "t": "Elite_Monster",
     "f": 2,
     "atk": 20,
@@ -2042,7 +2087,7 @@
   },
   {
     "id": 7002601,
-    "n": "Cleaving Private",
+    "n": "Cleaver Private",
     "f": 2,
     "atk": 10,
     "def": 300,
@@ -2256,7 +2301,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2310,7 +2356,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2470,7 +2517,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2570,7 +2618,8 @@
     "tags": [
       "Mon.Jt",
       "Mon.Melee",
-      "Mon.Reward.E"
+      "Mon.Reward.E",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2682,7 +2731,7 @@
   },
   {
     "id": 7012001,
-    "n": "Cleaving Private Ⅱ",
+    "n": "Cleaver Private Ⅱ",
     "f": 2,
     "atk": 10,
     "def": 130,
@@ -2699,7 +2748,7 @@
   },
   {
     "id": 7012005,
-    "n": "Cleaving Private Ⅱ",
+    "n": "Cleaver Private Ⅱ",
     "f": 2,
     "atk": 10,
     "def": 130,
@@ -2738,7 +2787,7 @@
   },
   {
     "id": 7012601,
-    "n": "Cleaving Private Ⅱ",
+    "n": "Cleaver Private Ⅱ",
     "f": 2,
     "atk": 10,
     "def": 300,
@@ -2823,7 +2872,8 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E",
-      "Mon.Attribute.Thunder"
+      "Mon.Attribute.Thunder",
+      "Mon.Advanced"
     ]
   },
   {
@@ -2840,7 +2890,8 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E",
-      "Mon.Attribute.Thunder"
+      "Mon.Attribute.Thunder",
+      "Mon.Advanced"
     ]
   },
   {
@@ -3030,6 +3081,27 @@
     ]
   },
   {
+    "id": 7018702,
+    "n": "Ironfist Sentinel – Sacrifice & Glimmer",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 32,
+    "def": 300,
+    "es": 5000,
+    "hp": 2500,
+    "tn": 150,
+    "icon": "JT_Tiequan",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze.Double",
+      "Mon.Strong.Reflect.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 7019001,
     "n": "Red-clad Sentinel",
     "f": 2,
@@ -3102,6 +3174,27 @@
       "Mon.Strong.Frozen.Double",
       "Mon.Reward.B",
       "Mon.Elite",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
+    "id": 7019702,
+    "n": "Red-clad Sentinel – Thunderstorm & Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 32,
+    "def": 300,
+    "es": 5000,
+    "hp": 2500,
+    "tn": 150,
+    "icon": "JT_Hongshan",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser.Double",
+      "Mon.Strong.Thunder.Double",
       "Mon.Strong.Double"
     ]
   },
@@ -3446,6 +3539,27 @@
     ]
   },
   {
+    "id": 8002705,
+    "n": "Blessed Vanguard – Blast & Revenge",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 32,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 150,
+    "icon": "Jh_Xianfeng",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst.Double",
+      "Mon.Strong.Revenge.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 8003001,
     "n": "Blessed Priest",
     "f": 4,
@@ -3634,6 +3748,27 @@
     ]
   },
   {
+    "id": 8003705,
+    "n": "Blessed Priest – Sacrifice & Frostbite",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 20,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 150,
+    "icon": "Jh_Shenfu",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze.Double",
+      "Mon.Strong.Frozen.Double",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
     "id": 8004001,
     "n": "Remnant Light",
     "f": 4,
@@ -3642,7 +3777,7 @@
     "es": 82,
     "hp": 14,
     "tn": 150,
-    "icon": "Empty",
+    "icon": "Jh_Zhutai",
     "tags": [
       "Mon.Jh",
       "Mon.Ranged",
@@ -3658,7 +3793,7 @@
     "es": 82,
     "hp": 14,
     "tn": 150,
-    "icon": "Empty",
+    "icon": "Jh_Shiji",
     "tags": [
       "Mon.Jh",
       "Mon.Melee",
@@ -3785,6 +3920,20 @@
     "def": 300,
     "hp": 240000,
     "tn": 2000,
+    "icon": "Boss_00_Xibi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8500802,
+    "n": "Sibylle",
+    "t": "Boss",
+    "atk": 15,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
     "icon": "Boss_00_Xibi",
     "tags": [
       "Mon.Boss",
@@ -4003,6 +4152,20 @@
     ]
   },
   {
+    "id": 8502802,
+    "n": "The Eclosioner",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_01_Saiqi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
     "id": 8503001,
     "n": "Crystalophile",
     "t": "Boss",
@@ -4188,6 +4351,20 @@
     ]
   },
   {
+    "id": 8505802,
+    "n": "The Warden of the Inferno",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_05_Lianhuo",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
     "id": 8509001,
     "n": "???",
     "t": "Boss",
@@ -4307,6 +4484,20 @@
     "def": 300,
     "hp": 60000,
     "tn": 6000,
+    "icon": "Boss_Tuosi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8509802,
+    "n": "Cryptid",
+    "t": "Boss",
+    "atk": 15,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
     "icon": "Boss_Tuosi",
     "tags": [
       "Mon.Boss",
@@ -4510,6 +4701,20 @@
     ]
   },
   {
+    "id": 8512802,
+    "n": "\"Beast From the Snowfield\"",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_Linen",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
     "id": 8513001,
     "n": "Blessed Ascetic",
     "t": "Boss",
@@ -4598,14 +4803,29 @@
     "n": "Blessed Ascetic – Thunderstorm",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 2000,
     "icon": "Boss_Kuxiu",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.ThunderLaser"
+    ]
+  },
+  {
+    "id": 8513702,
+    "n": "Blessed Ascetic – Sovereignty",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 2000,
+    "icon": "Boss_Kuxiu",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Empower"
     ]
   },
   {
@@ -4726,14 +4946,29 @@
     "n": "Blessed Arbiter – Thunderbolt",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 4500,
     "icon": "Boss_Shenpan",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Thunder"
+    ]
+  },
+  {
+    "id": 8514702,
+    "n": "Blessed Arbiter – Frostbite",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 4500,
+    "icon": "Boss_Shenpan",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Frozen"
     ]
   },
   {
@@ -4871,14 +5106,29 @@
     "n": "Emperor's Roar – Thunderstorm",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 1000,
     "icon": "Boss16_Fuer",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.ThunderLaser"
+    ]
+  },
+  {
+    "id": 8516702,
+    "n": "Emperor's Roar – Guard",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 1000,
+    "icon": "Boss16_Fuer",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Shield"
     ]
   },
   {
@@ -4928,14 +5178,29 @@
     "n": "Terracolossus – Thunderbolt",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 3000,
     "icon": "Boss_Juque",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Thunder"
+    ]
+  },
+  {
+    "id": 8518702,
+    "n": "Terracolossus – Glimmer",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 3000,
+    "icon": "Boss_Juque",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Reflect"
     ]
   },
   {
@@ -5014,6 +5279,20 @@
     "def": 300,
     "hp": 60000,
     "tn": 6000,
+    "icon": "Boss20_Aida",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8520802,
+    "n": "\"Judgement\" Mother Bunny",
+    "t": "Boss",
+    "atk": 25,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
     "icon": "Boss20_Aida",
     "tags": [
       "Mon.Boss",
@@ -5223,14 +5502,29 @@
     "n": "Eclosis – Frostbite",
     "t": "Boss",
     "atk": 60,
-    "def": 300,
-    "hp": 225000,
+    "def": 900,
+    "hp": 54000,
     "tn": 4500,
     "icon": "HX_Tuisheng",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Frozen"
+    ]
+  },
+  {
+    "id": 8522702,
+    "n": "Eclosis – Wither",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 4500,
+    "icon": "HX_Tuisheng",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Strong.Fade"
     ]
   },
   {
@@ -5253,8 +5547,8 @@
     "n": "Blessed Paladin – Wither",
     "t": "Boss",
     "atk": 60,
-    "def": 1200,
-    "hp": 43200,
+    "def": 900,
+    "hp": 54000,
     "tn": 2000,
     "icon": "Boss23_Jishi",
     "tags": [
@@ -5265,8 +5559,24 @@
     ]
   },
   {
+    "id": 8523702,
+    "n": "Blessed Paladin – Revenge",
+    "t": "Boss",
+    "atk": 60,
+    "def": 900,
+    "hp": 54000,
+    "tn": 2000,
+    "icon": "Boss23_Jishi",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.Corp",
+      "Mon.Strong.Revenge"
+    ]
+  },
+  {
     "id": 8524001,
-    "n": "恒梦咏叹调【远期待包装】",
+    "n": "Aria of Eternal Dreams",
     "t": "Boss",
     "atk": 24,
     "def": 0,
@@ -5280,13 +5590,13 @@
   },
   {
     "id": 8525001,
-    "n": "伊黛【远期待包装】",
+    "n": "Idylle",
     "t": "Boss",
     "atk": 200,
     "def": 300,
     "hp": 4500,
     "tn": 6000,
-    "icon": "Boss_Linen",
+    "icon": "Empty",
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
@@ -5304,6 +5614,21 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ]
+  },
+  {
+    "id": 8528001,
+    "n": "Mon_Name_8528001",
+    "t": "Boss",
+    "atk": 30,
+    "def": 160,
+    "hp": 6000,
+    "tn": 6000,
+    "icon": "Empty",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A",
+      "Mon.IgnoreSeekEnemy"
     ]
   },
   {
@@ -5533,6 +5858,27 @@
       "Mon.Strong.Burst.Double",
       "Mon.Reward.B",
       "Mon.Elite",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
+    "id": 9001703,
+    "n": "Wildswarm's Sword – Frostbite & Sovereignty",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 32,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 600,
+    "icon": "SQ_Yinxie",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen.Double",
+      "Mon.Strong.Empower.Double",
       "Mon.Strong.Double"
     ]
   },
@@ -5781,6 +6127,27 @@
       "Mon.Strong.Frozen.Double",
       "Mon.Reward.B",
       "Mon.Elite",
+      "Mon.Strong.Double"
+    ]
+  },
+  {
+    "id": 9002703,
+    "n": "Wildswarm's Arrow – Guard & Erosion",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 9500,
+    "hp": 250,
+    "tn": 600,
+    "icon": "SQ_Dufeng",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield.Double",
+      "Mon.Strong.Shred.Double",
       "Mon.Strong.Double"
     ]
   },

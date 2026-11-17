@@ -141,9 +141,14 @@ function M:ListOpenBtnClicked(bForce)
       self:OnListClosed()
     else
       self:StopAnimation(self.List_Out)
-      self:PlayAnimation(self.List_In)
-      self.Filter_List:SetVisibility(UIConst.VisibilityOp.Visible)
       self.IsListViewOpened = true
+      if self.List_In then
+        self:PlayAnimation(self.List_In)
+        self:AddTimer(self.List_In:GetEndTime() + 0.05, self.RestoreListHitTest, false, 0, "SortDownRestoreHit", true)
+      end
+      if not self.List_In or UIUtils.UtilsGetCurrentInputType() == ECommonInputType.Gamepad then
+        self.Filter_List:SetVisibility(UIConst.VisibilityOp.Visible)
+      end
       self:AddDelayFrameFunc(function()
         self:UpdateGamePadFocus()
       end, 3)
@@ -152,7 +157,29 @@ function M:ListOpenBtnClicked(bForce)
     self.Filter_List:SetVisibility(UIConst.VisibilityOp.Collapsed)
     self:UpdateGamePadFocus()
   end
-  self:SetFocus()
+  if UIUtils.UtilsGetCurrentInputType() == ECommonInputType.Gamepad then
+    self:SetFocus()
+  else
+    self.Btn_Filter_List:SetFocus()
+  end
+end
+
+function M:RestoreListHitTest()
+  if not self.IsListViewOpened then
+    return
+  end
+  local FilterList = self.Filter_List
+  if not FilterList then
+    return
+  end
+  FilterList:SetVisibility(UIConst.VisibilityOp.Visible)
+end
+
+function M:OnAnimationFinished(InAnim)
+  if InAnim == self.List_In then
+    self:RemoveTimer("SortDownRestoreHit")
+    self:RestoreListHitTest()
+  end
 end
 
 function M:OnListItemClicked(Content)
@@ -183,10 +210,11 @@ end
 function M:OnListClosed()
   if self.SortBy_List then
     if self.IsListViewOpened then
+      self.IsListViewOpened = false
+      self:RemoveTimer("SortDownRestoreHit")
       self:StopAnimation(self.List_In)
       self:PlayAnimation(self.List_Out)
       self.Filter_List:SetVisibility(UIConst.VisibilityOp.HitTestInvisible)
-      self.IsListViewOpened = false
     end
   else
     self.Filter_List:SetVisibility(UIConst.VisibilityOp.Collapsed)

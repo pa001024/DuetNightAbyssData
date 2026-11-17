@@ -753,6 +753,9 @@ function BP_UIManagerComponent_C:LoadUI(BPClassPath, UIName, ZOrder, ...)
         local NowUIMgrStateTag = self:CheckUIMgrIsInSpecialState()
         self:UpdateUIObjByConfig(UIObj, UIConfig, UIName, FinalName, Params, NowUIMgrStateTag, NormalStateSubTag, SpecialUINameList)
         self:OnUIObjLoadCompleted(UIName, UIConfig)
+        if IsValid(UIObj) and type(UIObj.OnUIConfigLoaded) == "function" then
+          UIObj:OnUIConfigLoaded()
+        end
       end
     end
     if not UMG_Class then
@@ -901,6 +904,9 @@ function BP_UIManagerComponent_C:SetUIConfig(BPClassPath, UIName, SystemUI)
 end
 
 function BP_UIManagerComponent_C:UpdateUIObjByConfig(UIObj, UIConfig, UIName, FinalName, Params, NowUIMgrStateTag, NormalStateSubState, SpecialUINameList)
+  if type(UIObj.ResetSystemGuideReady) == "function" then
+    UIObj:ResetSystemGuideReady()
+  end
   if UIConfig.popup == true then
     UIObj.IsUIPopUp = true
     self:CloseResidentUI(FinalName)
@@ -913,7 +919,7 @@ function BP_UIManagerComponent_C:UpdateUIObjByConfig(UIObj, UIConfig, UIName, Fi
     IsHideCurUIObj = self:HideUIByAllFlag(UIObj)
   end
   self:UpdateArgs(UIObj, UIConfig.ExtraArgs)
-  if type(UIObj.InitUIInfo) == "function" then
+  if "function" == type(UIObj.InitUIInfo) then
     UIObj:InitUIInfo(UIName, UIConfig.needuimode, UIConfig.eventlist, table.unpack(Params, 1, 15))
   end
   if UIConfig.StopWorldRender then
@@ -2308,6 +2314,9 @@ local function CreateArmoryPlayerActor(self, Char, InAvatar, CreateParams)
     end
     actor.Mesh:SetCollisionEnabled(ECollisionEnabled.NoCollision)
     actor.Mesh:SetTickableWhenPaused(true)
+    if actor.FXComponent and actor.FXComponent.SetTickableWhenPaused then
+      actor.FXComponent:SetTickableWhenPaused(true)
+    end
     actor.Mesh.bComponentUseFixedSkelBounds = false
     actor.DitherDisabled = true
     if CreateParams and CreateParams.bDisableFXComponent and actor.FXComponent then

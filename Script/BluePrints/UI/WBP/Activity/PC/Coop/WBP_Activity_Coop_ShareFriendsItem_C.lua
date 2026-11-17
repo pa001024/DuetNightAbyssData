@@ -84,7 +84,11 @@ function M:OnListItemObjectSet(Content)
 end
 
 function M:SetHeadIcon(AvatarInfo)
-  self.WBP_Com_ItemHead:SetHeadIconById(AvatarInfo.HeadIconId)
+  local HeadIconId = AvatarInfo.HeadIconId
+  if nil == HeadIconId or 0 == HeadIconId then
+    HeadIconId = 10001
+  end
+  self.WBP_Com_ItemHead:SetHeadIconById(HeadIconId)
   self.WBP_Com_ItemHead:SetHeadFrame(AvatarInfo.HeadFrameId)
 end
 

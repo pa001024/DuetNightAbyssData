@@ -88,6 +88,102 @@
     "music": "/bgm/1_4/musicbox/0173_story_main_theme_choir"
   },
   {
+    "id": 101501,
+    "name": "For Vergilius",
+    "desc": "By the time this letter reaches you, I should already be on my way.",
+    "scoreId": 1015,
+    "rId": 3101501,
+    "music": "/bgm/1_6/musicbox/0180_cs_intro_loop_ver"
+  },
+  {
+    "id": 101502,
+    "name": "Arcana",
+    "desc": "In this village, essence makes everyone who they are.",
+    "scoreId": 1015,
+    "rId": 3101502,
+    "music": "/bgm/1_6/musicbox/0185_scene_aerkanuo_town"
+  },
+  {
+    "id": 101503,
+    "name": "Deep Within the Mountains",
+    "desc": "Secrets lie hidden among the mountains.",
+    "scoreId": 1015,
+    "rId": 3101503,
+    "music": "/bgm/1_6/musicbox/0181_scene_aerkanuo_mountain"
+  },
+  {
+    "id": 101504,
+    "name": "The Investigation",
+    "desc": "Explore a village that now lies in ruins.",
+    "scoreId": 1015,
+    "rId": 3101504,
+    "music": "/bgm/1_6/musicbox/0177_story_investigate"
+  },
+  {
+    "id": 101505,
+    "name": "The Lost Path",
+    "desc": "Lost in hazy fragments of memory.",
+    "scoreId": 1015,
+    "rId": 3101505,
+    "music": "/bgm/1_6/musicbox/0178_story_mysterious"
+  },
+  {
+    "id": 101506,
+    "name": "Endless Wanderings",
+    "desc": "The labyrinth of memories claimed my life.",
+    "scoreId": 1015,
+    "rId": 3101506,
+    "music": "/bgm/1_6/musicbox/0176_story_horror"
+  },
+  {
+    "id": 101507,
+    "name": "Where Laughter Lies in Ruins",
+    "desc": "The laughter and song of days gone by now slumber beneath the ruins.",
+    "scoreId": 1015,
+    "rId": 3101507,
+    "music": "/bgm/1_6/musicbox/0183_scene_park"
+  },
+  {
+    "id": 101508,
+    "name": "Mother Bunny",
+    "desc": "We must never forget Mother Bunny's love, not even for a day.",
+    "scoreId": 1015,
+    "rId": 3101508,
+    "music": "/bgm/1_6/musicbox/0192_boss_aida_stage_full"
+  },
+  {
+    "id": 101509,
+    "name": "Iron Bones",
+    "desc": "The iron bones roar, heralding the end of paradise.",
+    "scoreId": 1015,
+    "rId": 3101509,
+    "music": "/bgm/1_6/musicbox/0187_boss_fuerweisi"
+  },
+  {
+    "id": 101510,
+    "name": "The Shuddering Echo",
+    "desc": "Any peace born of fear will end in fear.",
+    "scoreId": 1015,
+    "rId": 3101510,
+    "music": "/bgm/1_6/musicbox/0184_story_curse_echoes"
+  },
+  {
+    "id": 101511,
+    "name": "The Left Behind",
+    "desc": "If the sins of the past can no longer be undone, why open that door and call me in?",
+    "scoreId": 1015,
+    "rId": 3101511,
+    "music": "/bgm/1_6/musicbox/0193_story_regret"
+  },
+  {
+    "id": 101512,
+    "name": "Paradise No More",
+    "desc": "Her paradise was gone even before then.",
+    "scoreId": 1015,
+    "rId": 3101512,
+    "music": "/bgm/1_6/musicbox/0186_scene_aerkanuo_town_gentle_ver"
+  },
+  {
     "id": 1001001,
     "name": "Duet Night Abyss Main Theme",
     "desc": "Bathed in twilight, we sailed through the boundless dark — together, ever onward, toward the dawn.",

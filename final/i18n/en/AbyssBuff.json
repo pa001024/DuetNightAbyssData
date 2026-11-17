@@ -49,7 +49,7 @@
     "id": 112,
     "icon": "Exchange",
     "n": "Coordinated Adagio: Adrift in the Storm",
-    "d": "Reduces allies' ATK by 150% and increases their Multishot by 120%.",
+    "d": "Reduces allies' ATK by 150% and increases their Multishot by 200%.",
     "t": 2,
     "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
   },
@@ -217,7 +217,7 @@
     "id": 304,
     "icon": "Skill",
     "n": "Allegro Agitato: Rogue Archive",
-    "d": "For every 15 Sanity spent by all allies in total, grants 20% Skill Intensity Increase for 15s, stacking up to 5 times. At max stacks, grants immunity to Hitstun.",
+    "d": "For every 15 Sanity spent by all allies in total, grants 30% Skill Intensity Increase for 15s, stacking up to 5 times. At max stacks, grants immunity to Hitstun.",
     "t": 1,
     "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
   },
@@ -467,7 +467,7 @@
     "id": 13222,
     "icon": "Exchange",
     "n": "Coordinated Adagio: Adrift in the Storm",
-    "d": "Reduces allies' ATK by 150% and increases their Multishot by 120%.",
+    "d": "Reduces allies' ATK by 150% and increases their Multishot by 200%.",
     "t": 2,
     "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
   },
@@ -555,7 +555,7 @@
     "id": 16121,
     "icon": "Skill",
     "n": "Andante Furioso: The Courage to Defy",
-    "d": "For every 20 instances of Skill DMG dealt by any ally, grants 1 stack of +5% Damage Dealt for 10s, up to 10 stacks.",
+    "d": "For every 10 instances of Skill DMG dealt by any ally, grants 1 stack of +5% Damage Dealt for 10s, up to 10 stacks.",
     "t": 1,
     "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
   },
@@ -621,6 +621,46 @@
     "n": "Coordinated Adagio: Soul Insight",
     "d": "Allies lose 50% Weapon DMG. Skill Damage has a 100% chance to trigger an elemental bonus effect.",
     "t": 2,
+    "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
+  },
+  {
+    "id": 18111,
+    "icon": "Skill",
+    "n": "Allegro Agitato: Rogue Archive",
+    "d": "For every 15 Sanity spent by all allies in total, grants 30% Skill Intensity Increase for 15s, stacking up to 5 times. At max stacks, grants immunity to Hitstun.",
+    "t": 1,
+    "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
+  },
+  {
+    "id": 18121,
+    "icon": "Skill",
+    "n": "Andante Furioso: The Courage to Defy",
+    "d": "For every 10 instances of Skill DMG dealt by any ally, grants 1 stack of +5% Damage Dealt for 10s, up to 10 stacks.",
+    "t": 1,
+    "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
+  },
+  {
+    "id": 18131,
+    "icon": "Exchange",
+    "n": "Coordinated Adagio: Adrift in the Storm",
+    "d": "Reduces allies' ATK by 150% and increases their Multishot by 200%.",
+    "t": 2,
+    "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
+  },
+  {
+    "id": 18211,
+    "icon": "Skill",
+    "n": "Andante Furioso: Ingenuity's Boon",
+    "d": "Every 3 instances of damage dealt by any ally grant 1 stack of 3% Skill Intensity Increase, lasting 20 s and stacking up to 50 times.",
+    "t": 1,
+    "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
+  },
+  {
+    "id": 18221,
+    "icon": "Common",
+    "n": "Andante Furioso: Mana-Seeking Bird",
+    "d": "When an allied unit deals damage, that damage increases by 10% for each type of Element Disruption affecting the target, up to 5 types.",
+    "t": 1,
     "tip": "Takes effect when the Featured Repertoire Act Ⅱ challenge starts "
   }
 ]

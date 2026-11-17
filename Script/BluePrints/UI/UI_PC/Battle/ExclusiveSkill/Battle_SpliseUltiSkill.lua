@@ -16,6 +16,8 @@ function M:InitBattleCharUI(CharUIId, GradeLevel)
   self:RemoveTimer("OutAnimFinished")
   self:RemoveTimer("ScopeOutAnim")
   self:RemoveTimer("UpdateScopeDisplay")
+  self:RemoveTimer("RefreshShootKeyHints")
+  self.bShootKeyHintsRefreshPending = false
   self.MultiplierReleased = false
   self.FeedbackHandledFrameByType = {}
   local Request = {}
@@ -40,6 +42,7 @@ function M:InitBattleCharUI(CharUIId, GradeLevel)
   self.MultiplierUIName = self.SkinProfile.MultiplierUIName or Const.Multiplier.UIName
   self.bEnableKillFeedback = self.SkinProfile.EnableKillFeedback == true
   self.BuffId = CharUIInfo.TriggerBuffId or Const.Charge.UltBuffId
+  self:LoadUltimateBackground()
   self.bIsMobile = CommonUtils.GetDeviceTypeByPlatformName(self) ~= "PC"
   self.DialConfig = self.bIsMobile and Const.Multiplier.DialConfig.Mobile or Const.Multiplier.DialConfig.PC
   self:SetWeaponShootHintCovered(false)
@@ -60,7 +63,7 @@ function M:InitBattleCharUI(CharUIId, GradeLevel)
   if not self.bIsMobile and (self.WS_Key or self.WS_Shoot) then
     EventManager:RemoveEvent(EventID.OnChangeKeyBoardSet, self)
     if self.WS_Shoot then
-      EventManager:AddEvent(EventID.OnChangeKeyBoardSet, self, self.RefreshShootKeyHints)
+      EventManager:AddEvent(EventID.OnChangeKeyBoardSet, self, self.RequestShootKeyHintsRefresh)
     end
     EventManager:RemoveEvent(EventID.OnSwitchGamepadSet, self)
     EventManager:AddEvent(EventID.OnSwitchGamepadSet, self, self.RefreshPCKeyHints)
@@ -113,6 +116,42 @@ function M:InitBattleCharUI(CharUIId, GradeLevel)
     end
   end
   self:AddTimer(Const.Kill.UpdateInterval, self.UpdateKillCount, true, 0, "UpdateKillCount")
+end
+
+function M:LoadUltimateBackground()
+  self.bBackgroundRemoved = false
+  local UIName = self.SkinProfile.BackgroundUIName
+  self.BackgroundUIName = UIName
+  local UIMgr = UIManager(self)
+  
+  local function OnLoaded(UIObj)
+    if not IsValid(UIObj) then
+      return
+    end
+    if not IsValid(self) or self.bBackgroundRemoved then
+      UIMgr:UnLoadUI(UIName)
+      return
+    end
+    if self.BackgroundUI == UIObj then
+      return
+    end
+    self.BackgroundUI = UIObj
+    UIObj:StopAllAnimations()
+    if UIObj.In then
+      UIObj:PlayAnimation(UIObj.In)
+    end
+  end
+  
+  OnLoaded(UIMgr:LoadUIAsync(UIName, OnLoaded))
+end
+
+function M:UnloadUltimateBackground()
+  self.bBackgroundRemoved = true
+  if self.BackgroundUIName then
+    UIManager(self):UnLoadUI(self.BackgroundUIName)
+  end
+  self.BackgroundUI = nil
+  self.BackgroundUIName = nil
 end
 
 function M:BindSpliseUltiFeedback()
@@ -392,14 +431,58 @@ local function CreateActionKeyHint(Widget, ActionName, DescriptionKey, bGamepad)
   })
 end
 
+function M:GetKeyboardShootHintActions()
+  local Actions = Const.Input.Actions
+  local BuffManager = IsValid(self.OwnerPlayer) and self.OwnerPlayer.BuffManager
+  local ReplaceActions = IsValid(BuffManager) and BuffManager.ReplaceActionsMap
+  local PreAimAction, AttackAction, FireAction
+  if ReplaceActions then
+    for SourceAction, TargetAction in pairs(ReplaceActions) do
+      local SourceName = tostring(SourceAction)
+      if "PreAim" == SourceName then
+        PreAimAction = tostring(TargetAction)
+      elseif "Attack" == SourceName then
+        AttackAction = tostring(TargetAction)
+      elseif "Fire" == SourceName then
+        FireAction = tostring(TargetAction)
+      end
+    end
+  end
+  if "Attack" == PreAimAction and not FireAction then
+    return "Fire", "PreAim"
+  end
+  if "Fire" == AttackAction and "Attack" == FireAction then
+    return Actions.ShootKey, Actions.ExitKey
+  end
+end
+
+function M:RequestShootKeyHintsRefresh()
+  if not (not self.bIsMobile and self.WS_Shoot) or self.MultiplierReleased or self.bShootKeyHintsRefreshPending then
+    return
+  end
+  self.bShootKeyHintsRefreshPending = true
+  self:AddTimer(0.016, function()
+    if not IsValid(self) then
+      return
+    end
+    self.bShootKeyHintsRefreshPending = false
+    if not self.MultiplierReleased and IsValid(self.OwnerPlayer) then
+      self:RefreshShootKeyHints()
+    end
+  end, false, 0, "RefreshShootKeyHints")
+end
+
 function M:RefreshShootKeyHints()
   if not self.WS_Shoot then
     return
   end
   local Actions = Const.Input.Actions
   local Descriptions = Const.Input.Descriptions
-  CreateActionKeyHint(self.Key_Shoot, Actions.ShootKey, Descriptions.Shoot, false)
-  CreateActionKeyHint(self.Key_Exit, Actions.ExitKey, Descriptions.Exit, false)
+  local ShootAction, ExitAction = self:GetKeyboardShootHintActions()
+  if ShootAction and ExitAction then
+    CreateActionKeyHint(self.Key_Shoot, ShootAction, Descriptions.Shoot, false)
+    CreateActionKeyHint(self.Key_Exit, ExitAction, Descriptions.Exit, false)
+  end
   CreateActionKeyHint(self.Controller_Shoot, Actions.ShootKey, Descriptions.Shoot, true)
   CreateActionKeyHint(self.Controller_Exit, Actions.ExitKey, Descriptions.Exit, true)
 end
@@ -490,6 +573,7 @@ function M:ReceiveOnBuffsChanged()
     end, false, 0, "RefreshMobileAttackGuide")
   end
   self:RefreshChargeFullState(bScopeChanged)
+  self:RequestShootKeyHintsRefresh()
 end
 
 function M:SwitchCrossHairState(bScoping)
@@ -701,11 +785,14 @@ end
 
 function M:RemoveSelf()
   self.MultiplierReleased = true
+  self:UnloadUltimateBackground()
   self:UnbindSpliseUltiFeedback()
   self:StopSpliseUltiFeedback()
   self:StopChargeAnimations()
   self:RemoveTimer("WaitMultiplierLoad")
   self:RemoveTimer("RefreshMobileAttackGuide")
+  self:RemoveTimer("RefreshShootKeyHints")
+  self.bShootKeyHintsRefreshPending = false
   if self.Kill then
     self.Kill:StopKillAnimations()
   end
@@ -752,6 +839,11 @@ function M:RemoveSelf()
     self:SetWeaponShootHintCovered(false)
     self:Close()
   end
+end
+
+function M:EMDestruct()
+  self:UnloadUltimateBackground()
+  self.Super.EMDestruct(self)
 end
 
 return M

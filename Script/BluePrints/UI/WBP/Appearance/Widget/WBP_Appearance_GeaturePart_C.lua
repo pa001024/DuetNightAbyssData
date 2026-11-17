@@ -99,6 +99,7 @@ function M:InitGestureList()
     if ResourceData.ResourceSType == "GestureItem" and not ResourceData.ExcludeCollect then
       local GestureContent = self:CreateGestureContent(DataMgr.Resource[Id])
       if GestureContent then
+        GestureContent.bTouchDragHorizontalOnly = true
         if Avatar.Resources[GestureContent.Id] then
           GestureContent.IsOwned = true
           self.GestureOwnedContents[GestureContent.Id] = GestureContent

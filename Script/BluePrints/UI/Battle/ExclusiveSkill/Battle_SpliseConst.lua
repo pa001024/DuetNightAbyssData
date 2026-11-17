@@ -90,11 +90,13 @@ M.Skin = {
   Profiles = {
     Default = {
       EnableKillFeedback = false,
+      BackgroundUIName = "UISkillSpliseUlti_BG",
       MultiplierUIName = M.Multiplier.UIName,
       LeafSoundEvent = "event:/sfx/player/SpLise/skill02_kill"
     },
     SpLise01 = {
       EnableKillFeedback = true,
+      BackgroundUIName = "UISkillSpliseUlti01_BG",
       MultiplierUIName = "UISkillSpliseMultiplier01",
       LeafSoundEvent = "event:/sfx/player/SpLise01/skill02_kill"
     }

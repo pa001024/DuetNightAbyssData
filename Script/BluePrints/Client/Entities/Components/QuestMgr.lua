@@ -1366,11 +1366,8 @@ function Component:HandleQuestFinish(QuestChainId, Node, OutPortNames, Result)
     if Node.QuestId == QuestChainInfo.EndQuestId then
       local QuestChainCInfo = DataMgr.ConditionId2QuestChainId[QuestChainId]
       if QuestChainCInfo then
-        for QuestChainId, value in pairs(QuestChainCInfo) do
-          local QuestChain = self.QuestChains:GetQuestChain(QuestChainId)
-          if QuestChain.IfAutoStart then
-            table.insert(WaitingQuest, QuestChainId)
-          end
+        for NextQuestChainId, _ in pairs(QuestChainCInfo) do
+          table.insert(WaitingQuest, NextQuestChainId)
         end
       end
     else
@@ -1389,6 +1386,8 @@ end
 function Component:AddToWaitingRestartList(QuestChainId, QuestId)
   table.insert(self.QuestChainsNeedRestart, {QuestChainId = QuestChainId, QuestId = QuestId})
 end
+
+local BlackScreenOnSuccFallbackTime = 5
 
 function Component:AddStoryBlackScreen(ExtralInfo)
   local UIManager = GWorld.GameInstance:GetGameUIManager()
@@ -1447,23 +1446,18 @@ function Component:AddStoryBlackScreenOnSucc(WaitingQuest)
   if not self.WaitingQuest then
     self.WaitingQuest = {}
   end
-  local AddFlag = false
   for _, Id in pairs(WaitingQuest) do
-    if not self.WaitingQuest[Id] then
-      self.WaitingQuest[Id] = 1
-      AddFlag = true
-    end
+    self.WaitingQuest[Id] = 1
   end
-  if AddFlag then
-    local ExtralInfo = {
-      HandleName = "StoryBlackScreenOnSucc",
-      TimeOverCallback = {
-        Obj = self,
-        Func = self.RemoveWaitingQuest
-      }
+  local ExtralInfo = {
+    HandleName = "StoryBlackScreenOnSucc",
+    ContinueTime = BlackScreenOnSuccFallbackTime,
+    TimeOverCallback = {
+      Obj = self,
+      Func = self.RemoveWaitingQuest
     }
-    self:AddStoryBlackScreen(ExtralInfo)
-  end
+  }
+  self:AddStoryBlackScreen(ExtralInfo)
 end
 
 function Component:RemoveWaitingQuest()
@@ -1474,11 +1468,7 @@ function Component:TryRemoveStoryBlackScreenOnSucc(QuestChainId, QuestId)
   if not self.WaitingQuest or not self.WaitingQuest[QuestChainId] and not self.WaitingQuest[QuestId] then
     return
   end
-  self.WaitingQuest[QuestChainId] = nil
-  self.WaitingQuest[QuestId] = nil
-  if not next(self.WaitingQuest) then
-    self:RemoveStoryBlackScreenOnSucc()
-  end
+  self:RemoveStoryBlackScreenOnSucc()
 end
 
 function Component:RemoveStoryBlackScreenOnSucc()

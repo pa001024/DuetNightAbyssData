@@ -323,29 +323,6 @@ function BP_MonsterCharacter_C:TreasureMonsterInRougLikeOnDead()
   end
 end
 
-function BP_MonsterCharacter_C:AddHatredTargetByWaitRecover(TargetEid)
-  local Target = Battle(self):GetEntity(TargetEid)
-  if not Target:IsPlayer() and not Target:IsAIControlled() then
-    return
-  end
-  if not Target:IsDead() then
-    return
-  end
-  local PresetHatredValue = self:GetPresetHatredValue(Target, "ReasonWaitRecover")
-  if self.TargetHatred:Find(TargetEid) then
-    self:RemoveHatredTarget(TargetEid)
-    self:AddHatredTarget(TargetEid, PresetHatredValue, PresetHatredValue)
-  end
-end
-
-function BP_MonsterCharacter_C:ListenRecoverHatredEvent()
-  EventManager:AddEvent(EventID.CharDie, self, self.AddHatredTargetByWaitRecover)
-end
-
-function BP_MonsterCharacter_C:RemoveRecoverHatredEvent()
-  EventManager:RemoveEvent(EventID.CharDie, self)
-end
-
 function BP_MonsterCharacter_C:GetSplingAnim()
   if not self.IsCoverMontage then
     return
@@ -531,7 +508,11 @@ function BP_MonsterCharacter_C:OnTimeDilationChanged(TimeDilation, CurrentTimeDi
 end
 
 function BP_MonsterCharacter_C:SetTreasureMonsterTarget(TargetLocation)
-  self:GetOwnBlackBoardComponent():SetValueAsVector("ExtractionLoc", TargetLocation)
+  local BlackboardComp = self:GetOwnBlackBoardComponent()
+  if not BlackboardComp then
+    return
+  end
+  BlackboardComp:SetValueAsVector("ExtractionLoc", TargetLocation)
 end
 
 function BP_MonsterCharacter_C:GetManualItemId()
@@ -549,12 +530,6 @@ end
 function BP_MonsterCharacter_C:PhysStateErrorReset_Lua()
   Battle(self):ShowError_Monster_Inner_Lua("PhysStateErrorReset_Lua" .. self:GetName())
   self.Mesh:TermBodiesBelow("Root")
-end
-
-function BP_MonsterCharacter_C:OnClearDataStamp()
-  if self:IsInStun() then
-    self:ClearStunState()
-  end
 end
 
 function BP_MonsterCharacter_C:InitMonHudHealthBar_Lua(Owner)

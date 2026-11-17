@@ -27,6 +27,8 @@ return ReadOnly("WeaponTag", {
     WeaponTag = "Bow02",
     WeaponTagTextmap = "WeaponType_Bow02"
   },
+  CMelee = {WeaponTag = "CMelee"},
+  CRanged = {WeaponTag = "CRanged"},
   Cannon = {
     GachaIcon = "/Game/UI/Texture/Dynamic/Image/WeaponType/T_Gacha_WeaponType_Cannon.T_Gacha_WeaponType_Cannon",
     GachaSpine = "/Game/UI/WBP/Gacha/Widget/CampAni/WBP_Gacha_CampAni_Cannon.WBP_Gacha_CampAni_Cannon",
@@ -138,5 +140,7 @@ return ReadOnly("WeaponTag", {
     WeaponTagTextmap = "WeaponType_Swordwhip",
     WeaponTagfilter = "MeleeType"
   },
+  UMelee = {WeaponTag = "UMelee"},
+  URanged = {WeaponTag = "URanged"},
   Ultra = {WeaponTag = "Ultra"}
 })

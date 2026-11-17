@@ -49,8 +49,8 @@ function WBP_Battle_Fort_P_C:InitSkillButtonKey(Index)
   end
   local Avatar = GWorld:GetAvatar()
   local KeyName = ""
-  if Avatar and Avatar.ActionMapping ~= nil then
-    KeyName = Avatar.ActionMapping[SkillName] or DataMgr.KeyBoardMap[SkillName].Key
+  if Avatar then
+    KeyName = Avatar:GetCurrentKeyMapping()[SkillName] or DataMgr.KeyBoardMap[SkillName].Key
   else
     KeyName = DataMgr.KeyBoardMap[SkillName].Key
   end

@@ -6365,6 +6365,27 @@
     ]
   },
   {
+    "id": 5001,
+    "name": "Basic Key",
+    "icon": "T_Resource_Season_Key01",
+    "rarity": 3,
+    "desc": "Used to open Basic Chests in the Nocturnal Labyrinth"
+  },
+  {
+    "id": 5002,
+    "name": "Premium Key",
+    "icon": "T_Resource_Season_Key02",
+    "rarity": 4,
+    "desc": "Used to open Premium Chests in the Nocturnal Labyrinth"
+  },
+  {
+    "id": 5003,
+    "name": "Deluxe Key",
+    "icon": "T_Resource_Season_Key03",
+    "rarity": 5,
+    "desc": "Used to open Deluxe Chests in the Nocturnal Labyrinth"
+  },
+  {
     "id": 10001,
     "name": "Withered Bough",
     "icon": "T_BreakRes_Wind02",
@@ -8097,10 +8118,10 @@
   {
     "id": 12103,
     "name": "Soulrend: Bowstring",
-    "icon": "T_Range_Weapon_Part02",
+    "icon": "T_Melee_Weapon_Part03",
     "rarity": 5,
     "desc": "Crafted with precision from the blueprint of Soulrend. Like a tightly coiled spring, a mere touch on the string is enough to unleash a torrent of pent-up energy.",
-    "desc2": "\"The trigger is the most crucial part of any mechanical device. Even from a developer's perspective, I can tell you — no matter how intricate the internal workings are, it's just a piece of scrap if the trigger doesn't function properly. Trust me, I speak from experience — if my trigger had jammed back then, I wouldn't be here today.\"\n\n— An unnamed veteran traveller",
+    "desc2": "\"Sturdy, with just the right amount of give. I daresay it'd make quite the stylish weapon in the hands of an assassin.\"\n\n— An unnamed novelist in search of inspiration",
     "access": [
       "Reforge"
     ]
@@ -8108,10 +8129,10 @@
   {
     "id": 12104,
     "name": "Soulrend: Upper Limb",
-    "icon": "T_Range_Weapon_Part03",
+    "icon": "T_Melee_Weapon_Part01",
     "rarity": 5,
     "desc": "Crafted with precision from the blueprint of Soulrend. The graceful curve not only withstands immense stress but also enhances the bow's resilience, ensuring efficient and precise energy transfer.",
-    "desc2": "\"Sure, the legion gives us some freedom to customise our weapons, but painting my gun pink? That's where I draw the line! I don't care if you're my sister, that's still a no. And take that teddy bear charm off!\"\n\n— Lynn, an officer of the Hyperborean Legion",
+    "desc2": "\"Supple, yet strong — just what you need for a proper bow.\"\n\n— Lunosmith",
     "access": [
       "Reforge"
     ]
@@ -8119,10 +8140,10 @@
   {
     "id": 12105,
     "name": "Soulrend: Lower Limb",
-    "icon": "T_Range_Weapon_Part01",
+    "icon": "T_Melee_Weapon_Part01",
     "rarity": 5,
     "desc": "Crafted with precision from the blueprint of Soulrend. The graceful curve not only withstands immense stress but also enhances the bow's resilience, ensuring efficient and precise energy transfer.",
-    "desc2": "\"I know everyone here likes to think of themselves as artists, but seriously, you're all a bunch of morons. What you do is simply alchemy, medicine, or drawing. What's the point of obsessing over the meaning of life or the consequences of your work? Check out this new gun I made — awesome, right?\"\n\n— Nisaya, Weapon Master of The Aeolipile",
+    "desc2": "\"Supple, yet strong — just what you need for a proper bow.\"\n\n— Lunosmith",
     "access": [
       "Reforge"
     ]
@@ -8953,6 +8974,72 @@
     ]
   },
   {
+    "id": 12181,
+    "name": "The Genius's Rhapsody: Bolt",
+    "icon": "T_Range_Weapon_Part02",
+    "rarity": 5,
+    "desc": "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+    "desc2": "\"The trigger is the most crucial part of any mechanical device. Even from a developer's perspective, I can tell you — no matter how intricate the internal workings are, it's just a piece of scrap if the trigger doesn't function properly. Trust me, I speak from experience — if my trigger had jammed back then, I wouldn't be here today.\"\n\n— An unnamed veteran traveller",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12182,
+    "name": "The Genius's Rhapsody: Frame",
+    "icon": "T_Range_Weapon_Part03",
+    "rarity": 5,
+    "desc": "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+    "desc2": "\"Sure, the legion gives us some freedom to customise our weapons, but painting my gun pink? That's where I draw the line! I don't care if you're my sister, that's still a no. And take that teddy bear charm off!\"\n\n— Lynn, an officer of the Hyperborean Legion",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12183,
+    "name": "The Genius's Rhapsody: Barrel",
+    "icon": "T_Range_Weapon_Part01",
+    "rarity": 5,
+    "desc": "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+    "desc2": "\"I know everyone here likes to think of themselves as artists, but seriously, you're all a bunch of morons. What you do is simply alchemy, medicine, or drawing. What's the point of obsessing over the meaning of life or the consequences of your work? Check out this new gun I made — awesome, right?\"\n\n— Nisaya, Weapon Master of The Aeolipile",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12184,
+    "name": "Flame Within Iron: Bolt",
+    "icon": "T_Range_Weapon_Part02",
+    "rarity": 5,
+    "desc": "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+    "desc2": "\"The trigger is the most crucial part of any mechanical device. Even from a developer's perspective, I can tell you — no matter how intricate the internal workings are, it's just a piece of scrap if the trigger doesn't function properly. Trust me, I speak from experience — if my trigger had jammed back then, I wouldn't be here today.\"\n\n— An unnamed veteran traveller",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12185,
+    "name": "Flame Within Iron: Frame",
+    "icon": "T_Range_Weapon_Part03",
+    "rarity": 5,
+    "desc": "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+    "desc2": "\"Sure, the legion gives us some freedom to customise our weapons, but painting my gun pink? That's where I draw the line! I don't care if you're my sister, that's still a no. And take that teddy bear charm off!\"\n\n— Lynn, an officer of the Hyperborean Legion",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
+    "id": 12186,
+    "name": "Flame Within Iron: Barrel",
+    "icon": "T_Range_Weapon_Part01",
+    "rarity": 5,
+    "desc": "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+    "desc2": "\"I know everyone here likes to think of themselves as artists, but seriously, you're all a bunch of morons. What you do is simply alchemy, medicine, or drawing. What's the point of obsessing over the meaning of life or the consequences of your work? Check out this new gun I made — awesome, right?\"\n\n— Nisaya, Weapon Master of The Aeolipile",
+    "access": [
+      "Reforge"
+    ]
+  },
+  {
     "id": 15001,
     "name": "Used to craft and upgrade Calamity Weapons",
     "icon": "T_Range_Weapon_Part03",
@@ -9038,8 +9125,8 @@
   },
   {
     "id": 15008,
-    "name": "Prototype: Nocturne – Katana",
-    "icon": "T_Range_Weapon_Part01",
+    "name": "Prototype: Unfathomed Zenith",
+    "icon": "T_Weapon_Katana_Zaie",
     "rarity": 5,
     "desc": "One of the legendary prototypes said to have given rise to the Calamity Weapons.\nBut in the end he is bitter as wormwood, sharp as a two-edged sword.\nAcquired through special means. Can be used as smelting material for Calamity Weapons.",
     "desc2": "Father Ask said: \"Look upon those you created — those denied rebirth. They cannot rise above suffering. Their tears blind them. They are cast adrift upon the briny waters, reeling through streets and cities alike.\nI merely helped them raise their hands. You showed them no pity, no love, no care. So I did so in your stead. What, then, was wrong with that?\"\n\n— A tribal legend from Askard",
@@ -13675,8 +13762,8 @@
             -30690
           ],
           [
-            -19460,
-            -78480
+            -19405,
+            -78585
           ],
           [
             1530,
@@ -14299,7 +14386,7 @@
     "id": 41027,
     "name": "Cheer",
     "icon": "T_Resource_Gesture_WellDone",
-    "rarity": 4,
+    "rarity": 5,
     "desc": "An everyday gesture — cheer for them!"
   },
   {
@@ -14653,6 +14740,20 @@
     "desc": "RESOURCE_DESC_41077"
   },
   {
+    "id": 41078,
+    "name": "RESOURCE_NAME_41078",
+    "icon": "",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_41078"
+  },
+  {
+    "id": 41079,
+    "name": "RESOURCE_NAME_41079",
+    "icon": "",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_41079"
+  },
+  {
     "id": 42001,
     "name": "Mechanical Nexus: The Bane",
     "icon": "T_Icon_CentralSquare_Equip01",
@@ -14667,6 +14768,13 @@
     "rarity": 4,
     "desc": "An intricately designed square construct built using techniques long lost to the Jishu Sect. Its power core generates a powerful suction capable of clearing the Gritblight caused by the Scourge of Zhuyin.",
     "desc2": "Taixu arose from the primeval mists — formless, colourless, diffusing through all six directions. Later, when Zhuyin succumbed to corruption, its impurities settled and hardened, giving rise to the tangible substance we now call Gritblight... What's that — you'd rather I skip the principles and go straight to the instructions? Alas. Youngsters these days have no patience at all.\n \n— Master Gongshang, Mechanist of Jishu Sect"
+  },
+  {
+    "id": 49982,
+    "name": "RESOURCE_NAME_49982",
+    "icon": "T_Mounts_Gesture_0603",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_49982"
   },
   {
     "id": 49983,
@@ -15331,6 +15439,22 @@
     "select": 5011
   },
   {
+    "id": 110078,
+    "name": "Character Skin Selection – Starlit Ⅱ",
+    "icon": "T_Pack_Christmas03",
+    "rarity": 5,
+    "desc": "Grants a character skin for one of the following: Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm: Flamewrought, and Yuming.",
+    "select": 5012
+  },
+  {
+    "id": 110079,
+    "name": "Crystal Selection Chest Ⅴ",
+    "icon": "T_Pack_ZaieRes03",
+    "rarity": 5,
+    "desc": "Grants 1 of the following: Anemo Crystal, Electro Crystal, Pyro Crystal, Lumino Crystal, Hydro Crystal, or Umbro Crystal.",
+    "select": 4011
+  },
+  {
     "id": 120001,
     "name": "Tough Love Coupon",
     "icon": "T_Resource_DiscountTicket_01",
@@ -15385,6 +15509,13 @@
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
     "desc": "Spend 1280 Phoxene Plumules to save 300"
+  },
+  {
+    "id": 120009,
+    "name": "RESOURCE_NAME_120009",
+    "icon": "T_Resource_DiscountTicket_01",
+    "rarity": 5,
+    "desc": "Spend 480 Phoxene Plumules to save 360"
   },
   {
     "id": 1001101,
@@ -17111,7 +17242,7 @@
     "icon": "T_Read_02",
     "rarity": 3,
     "desc": "A hymn sung at the Silvercandle Carnival, recounting its legendary origin: Soranus, younger brother to Dis Ⅰ, first emperor of Hyperborea, was struck down by the Charon. Yet after conquest was won, Dis Ⅰ chose not vengeance but peace, and held a great feast.\n From that feast is said to descend the Silvercandle Carnival as it is known today.",
-    "desc2": "Ⅶ. The Proclamation of Vengeance\n \n Dis Galea returned into the snowbound wilderness.\n \n Words forsook him; darkness veiled his sight without end.\n \n In silence he recalled his brother's face.\n \n Had he yet trod the sacred halls of Elysium,\n \n He would have cried aloud the names of the Great Nine,\n \n Entreating the power that guides the fallen home.\n \n But blind faith was long renounced, the idols cast down,\n \n And death itself bore witness: the gods were gone.\n \n So the host kept silence, and with Dis Galea they mourned wordlessly.\n \n The soldiers, wrath bound in silence, awaited his command.\n \n The frozen earth trembled beneath his wrath.\n \n Three days and three nights his silence endured.\n \n The host waited, and waited still — for their lord to call forth vengeance, to cast the demons into dust.\n \n At last he spoke, slow and measured: \"Leave these snows. Let us bide our time.\n \n The Charon are indeed our foes; yet more loathsome still is our own frailty.\n \n The demons bear no Solarian virtue. They wield their strength in wanton excess.\n \n Then must we forge a strength redoubled, to cast them down and bind them fast in chains.\n \n Better to gather strength, to lie low in wait for a just vengeance,\n \n Than to squander rage to our common ruin.\"",
+    "desc2": "Ⅶ. The Proclamation of Vengeance\n \nDis Galea returned into the snowbound wilderness.\n \nWords forsook him; darkness veiled his sight without end.\n \nIn silence he recalled his brother's face.\n \nHad he yet trod the sacred halls of Elysium,\n \nHe would have cried aloud the names of the Great Nine,\n \nEntreating the power that guides the fallen home.\n \nBut blind faith was long renounced, the idols cast down,\n \nAnd death itself bore witness: the gods were gone.\n \nSo the host kept silence, and with Dis Galea they mourned wordlessly.\n \nThe soldiers, wrath bound in silence, awaited his command.\n \nThe frozen earth trembled beneath his wrath.\n \nThree days and three nights his silence endured.\n \nThe host waited, and waited still — for their lord to call forth vengeance, to cast the demons into dust.\n \nAt last he spoke, slow and measured: \"Leave these snows. Let us bide our time.\n \nThe Charon are indeed our foes; yet more loathsome still is our own frailty.\n \nThe demons bear no Solarian virtue. They wield their strength in wanton excess.\n \nThen must we forge a strength redoubled, to cast them down and bind them fast in chains.\n \nBetter to gather strength, to lie low in wait for a just vengeance,\n \nThan to squander rage to our common ruin.",
     "source": [
       {
         "srId": 101701,
@@ -18434,8 +18565,8 @@
         "srId": 107001,
         "pos": [
           [
-            -3893,
-            -20848
+            140,
+            141
           ]
         ]
       }
@@ -18453,8 +18584,8 @@
         "srId": 107001,
         "pos": [
           [
-            -3651,
-            -20930
+            -12,
+            -9
           ]
         ]
       }
@@ -18472,8 +18603,8 @@
         "srId": 107001,
         "pos": [
           [
-            -3468,
-            -20820
+            -3888,
+            -20843
           ]
         ]
       }
@@ -18491,8 +18622,8 @@
         "srId": 107001,
         "pos": [
           [
-            -2886,
-            -19034
+            -2912,
+            -19099
           ]
         ]
       }
@@ -18510,8 +18641,46 @@
         "srId": 107001,
         "pos": [
           [
-            -3798,
-            -18787
+            -3771,
+            -18783
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2000140,
+    "name": "Canticle of the Great Nine (Excerpt)",
+    "icon": "T_Read_01",
+    "rarity": 3,
+    "desc": "《九神颂歌·节选》描述，【待包装】",
+    "desc2": "Golden roots embrace the earth; Saeculum writes eternity's chronicle.\nLife buds upon the branches; the Primordial Deity watches over the first light of all things.\n\nRed flames light the road ahead; Aegis reads aloud a proclamation of the future.\nAt time's end, the Deity of the Future keeps vigil and bows in greeting to tomorrow.\n\nStars wheels beneath the deep-blue veil of night; Meteoron inscribes the laws of the heavens.\nTeaching the ways of nature and philosophy, the Deity of the Stars ordains laws in the celestial depths.\n\nBlue-green waters wash away pain; Pneuma bids the shadow of death farewell.\nWaters of comfort and healing flow; the Deity of Health keeps mortals safe and well.\n\nThe bright sun hangs high above the mortal world; Adytum guides us in morality and faith.\nLight floods the heart's shadowed valleys; the Deity of Light shows the lost their way.\n\nAn amber shadow passes through streets and lanes; Drachma sets the measure of prosperity.\nTrade flows beneath the town's lamps; the Deity of Wealth brings abundance to its lamplit streets.\n\nA green wind turns the pages of all things; Logos writes, kindling inspiration.\nArt and creation flourish with the wind; the Deity of Insight turns the heart's voice into verses.\n\nViolet lightning tempers a great steel hammer; Dioptra forges the bones of machines.\nArtisans' hammers ring like peals of thunder; the Deity of Craft makes gears and stars sing as one.\n\nHigh above the mortal world, the silver moon gazes down; Fusa weaves the threads of fate.\n<H>The last deity to manifest watches over all beings; the Deity of Fate lets none wander in confusion.</>\n\nO Great Nine, may your names be sung through ages untold,\nAnd may we never lose our way in this mortal world.",
+    "source": [
+      {
+        "srId": 108101,
+        "pos": [
+          [
+            14320,
+            -6540
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2000141,
+    "name": "A General Treatise on Dreamweaving Rituals: Chapter 1",
+    "icon": "T_Read_01",
+    "rarity": 3,
+    "desc": "《筑梦仪式通论·第一章》描述，【待包装】",
+    "desc2": "The dreamweaving ritual is the fundamental rite through which dreamweavers of Elysium enter the realm of dreams and practise dream magic. They do so using music or song, with the permission of Fusa, deity of fate.\nPractitioners must understand that music and song are more than mere accompaniment: they are the conduits that carry a dreamweaver's will and magic into dreams. The ritual's success or failure depends on the dreamweaver's command of music, their sensitivity to dreams and the stability of their own soul.\n\nDreamweaving rituals are divided into three tiers according to the dreamweaver's level of ability.\n\nBasic Dreamweaving Ritual: Dream Observation.\nThe basic ritual allows dreamweavers to enter and observe the dreams of others. At this tier, the guiding principle is to \"enter a dream without disturbing it\": practitioners may only watch its scenes unfold, without interfering with the people or events within it. Apprentices should first learn to keep their own music steady, lest they lose themselves in another person's dream visions.\n\nIntermediate Dreamweaving Ritual: Dream Weaving.\nThe intermediate ritual allows dreamweavers to weave and alter dreams for others. At this stage, dreamweavers can use music to guide dream imagery and reshape the structure of dreams, but must still adhere to the ethics of dreamweaving and remain within the limits prescribed for the ritual. <H>Those who master the intermediate dreamweaving ritual are eligible to become specialised priests known as \"Chanters\".</> The title of Chanter denotes not merely a dreamweaver's rank, but a duty to listen to, guide and guard dreams.\n\nAdvanced Dreamweaving Ritual: Shared Dreams and Divine Revelation.\nThe advanced ritual allows a dreamweaver to weave a single dream for several people at once, connecting all participants' souls within that shared dream so that they may hear divine teachings and revelations. This ritual places exceptional demands on a dreamweaver's musical magic and their soul's ability to bear the strain, and only a very few can preside over it. Practitioners must not attempt it without authorisation; any involvement in an advanced ritual requires rigorous screening and supervision.\n\nThus, dreamweaving rituals are organised into three tiers, progressing from observation to weaving and then to shared dreams. Each tier has its own permitted practices. Apprentices must progress through their training one tier at a time and never perform rituals above their tier.",
+    "source": [
+      {
+        "srId": 108101,
+        "pos": [
+          [
+            13940,
+            -5160
           ]
         ]
       }
@@ -18906,6 +19075,102 @@
   {
     "id": 3101411,
     "name": "Rebirth",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101501,
+    "name": "For Vergilius",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101502,
+    "name": "Arcana",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101503,
+    "name": "Deep Within the Mountains",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101504,
+    "name": "The Investigation",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101505,
+    "name": "The Lost Path",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101506,
+    "name": "Endless Wanderings",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101507,
+    "name": "Where Laughter Lies in Ruins",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101508,
+    "name": "Mother Bunny",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101509,
+    "name": "Iron Bones",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101510,
+    "name": "The Shuddering Echo",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101511,
+    "name": "The Left Behind",
+    "icon": "T_Piano_Shop2",
+    "rarity": 2,
+    "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+    "desc2": "\"When your fingers brush the keys, the notes awaken — the wind's whispers, time's soft sigh, the hush of new shoots breaking soil. They give voice to ancient histories, to heroes' unspoken vows, to tales never etched on any page. They stand as testament to all that has ever been upon this land.\"\n \n— Lirico, the Wandering Bard"
+  },
+  {
+    "id": 3101512,
+    "name": "Paradise No More",
     "icon": "T_Piano_Shop2",
     "rarity": 2,
     "desc": "A piece of sheet music — its notes trace a story like footprints in the sand.",
@@ -26848,6 +27113,14 @@
     "desc2": "\"Run! It's the Master of Chumming!\"\n\n— A veteran angler, fleeing for dear life"
   },
   {
+    "id": 5210500,
+    "name": "All Fish Shall Bow",
+    "icon": "T_FishingLure_Special_4",
+    "rarity": 4,
+    "desc": "This legendary bait is every angler's dream, guaranteeing a catch during Auto-Fishing regardless of your fishing level.",
+    "desc2": "An angler never goes home empty-handed. That's a matter of faith, a point of pride for a master. Your keepnet may be empty, but your heart must never be. When your heart is full, the wind is a fish, the moon is a fish, and even the shadow of your rod can be a fish.\n\n— A master angler who found enlightenment through fishing"
+  },
+  {
     "id": 6000001,
     "name": "EverSpring Voucher",
     "icon": "T_Coin_ActivityZhiliu01",
@@ -27473,6 +27746,506 @@
     "rarity": 1,
     "access": [
       "Quests"
+    ]
+  },
+  {
+    "id": 7000000,
+    "name": "Transcendence EXP",
+    "icon": "T_Resource_Season_Exp02",
+    "rarity": 5,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7000001,
+    "name": "Talent Key",
+    "icon": "T_Resource_Season_TalentKey04",
+    "rarity": 5,
+    "access": [
+      "Obtained by raising your Transcendence Level"
+    ]
+  },
+  {
+    "id": 7000002,
+    "name": "Upgrade Key Ⅰ",
+    "icon": "T_Resource_Season_TalentKey01",
+    "rarity": 3,
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7000003,
+    "name": "Upgrade Key Ⅱ",
+    "icon": "T_Resource_Season_TalentKey02",
+    "rarity": 4,
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7000004,
+    "name": "Upgrade Key Ⅲ",
+    "icon": "T_Resource_Season_TalentKey03",
+    "rarity": 5,
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7000005,
+    "name": "Journey Log",
+    "icon": "T_Resource_Season_Exp01",
+    "rarity": 5,
+    "desc": "A record of a Phoxhunter's activities throughout their journey. Can be used to upgrade Journey Buffs.",
+    "access": [
+      "Obtained by completing Journey Quests"
+    ]
+  },
+  {
+    "id": 7000101,
+    "name": "Labyrinth Coins",
+    "icon": "T_Resource_Season_Coin01",
+    "rarity": 3,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Obtained by completing Journey Quests"
+    ]
+  },
+  {
+    "id": 7000102,
+    "name": "Transcendence Metal",
+    "icon": "T_Resource_Season_Sell01",
+    "rarity": 3,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Disassemble Transcendence Gear"
+    ]
+  },
+  {
+    "id": 7000103,
+    "name": "Transcendence Crystal",
+    "icon": "T_Resource_Season_Sell02",
+    "rarity": 4,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Disassemble Transcendence Gear"
+    ]
+  },
+  {
+    "id": 7000104,
+    "name": "Masterworking Ore",
+    "icon": "T_Resource_Season_Refine01",
+    "rarity": 5,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Obtained by completing Journey Quests"
+    ]
+  },
+  {
+    "id": 7000105,
+    "name": "Masterworking Crystal",
+    "icon": "T_Resource_Season_Refine02",
+    "rarity": 10,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Obtained by completing Journey Quests"
+    ]
+  },
+  {
+    "id": 7000106,
+    "name": "Iridescent Wedge",
+    "icon": "T_Resource_Season_Socket01",
+    "rarity": 10,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Obtained by completing Journey Quests"
+    ]
+  },
+  {
+    "id": 7001001,
+    "name": "RESOURCE_NAME_7001001",
+    "icon": "T_Season_Gem_Piece01",
+    "rarity": 1
+  },
+  {
+    "id": 7001002,
+    "name": "RESOURCE_NAME_7001002",
+    "icon": "T_Season_General",
+    "rarity": 5,
+    "access": [
+      "Commissions (Event: [Into Slumber])",
+      "Helix Labyrinth (Event: [Into Slumber])",
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001003,
+    "name": "RESOURCE_NAME_7001003",
+    "icon": "T_Season_DG_0703_06",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001003",
+    "access": [
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001004,
+    "name": "RESOURCE_NAME_7001004",
+    "icon": "T_Season_DG_0703_05",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001004",
+    "access": [
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001005,
+    "name": "RESOURCE_NAME_7001005",
+    "icon": "T_Season_DG_0703_02",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001005",
+    "access": [
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001006,
+    "name": "RESOURCE_NAME_7001006",
+    "icon": "T_Season_DG_0703_04",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001006",
+    "access": [
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001007,
+    "name": "RESOURCE_NAME_7001007",
+    "icon": "T_Season_DG_0703_03",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001007",
+    "access": [
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001008,
+    "name": "RESOURCE_NAME_7001008",
+    "icon": "T_Season_DG_0703_01",
+    "rarity": 10,
+    "desc": "RESOURCE_DESC_7001008",
+    "access": [
+      "Nocturnal Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001101,
+    "name": "RESOURCE_NAME_7001101",
+    "icon": "T_Season_Gem_Red01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001101",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001102,
+    "name": "RESOURCE_NAME_7001102",
+    "icon": "T_Season_Gem_Red02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001102",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001103,
+    "name": "RESOURCE_NAME_7001103",
+    "icon": "T_Season_Gem_Red03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001103",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001104,
+    "name": "RESOURCE_NAME_7001104",
+    "icon": "T_Season_Gem_Red04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001104",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001105,
+    "name": "RESOURCE_NAME_7001105",
+    "icon": "T_Season_Gem_Red05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001105",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001201,
+    "name": "RESOURCE_NAME_7001201",
+    "icon": "T_Season_Gem_Blue01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001201",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001202,
+    "name": "RESOURCE_NAME_7001202",
+    "icon": "T_Season_Gem_Blue02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001202",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001203,
+    "name": "RESOURCE_NAME_7001203",
+    "icon": "T_Season_Gem_Blue03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001203",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001204,
+    "name": "RESOURCE_NAME_7001204",
+    "icon": "T_Season_Gem_Blue04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001204",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001205,
+    "name": "RESOURCE_NAME_7001205",
+    "icon": "T_Season_Gem_Blue05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001205",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001301,
+    "name": "RESOURCE_NAME_7001301",
+    "icon": "T_Season_Gem_Green01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001301",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001302,
+    "name": "RESOURCE_NAME_7001302",
+    "icon": "T_Season_Gem_Green02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001302",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001303,
+    "name": "RESOURCE_NAME_7001303",
+    "icon": "T_Season_Gem_Green03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001303",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001304,
+    "name": "RESOURCE_NAME_7001304",
+    "icon": "T_Season_Gem_Green04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001304",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001305,
+    "name": "RESOURCE_NAME_7001305",
+    "icon": "T_Season_Gem_Green05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001305",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001401,
+    "name": "RESOURCE_NAME_7001401",
+    "icon": "T_Season_Gem_Purple01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001401",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001402,
+    "name": "RESOURCE_NAME_7001402",
+    "icon": "T_Season_Gem_Purple02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001402",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001403,
+    "name": "RESOURCE_NAME_7001403",
+    "icon": "T_Season_Gem_Purple03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001403",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001404,
+    "name": "RESOURCE_NAME_7001404",
+    "icon": "T_Season_Gem_Purple04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001404",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001405,
+    "name": "RESOURCE_NAME_7001405",
+    "icon": "T_Season_Gem_Purple05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001405",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001501,
+    "name": "RESOURCE_NAME_7001501",
+    "icon": "T_Season_Gem_Yellow01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001501",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001502,
+    "name": "RESOURCE_NAME_7001502",
+    "icon": "T_Season_Gem_Yellow02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001502",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001503,
+    "name": "RESOURCE_NAME_7001503",
+    "icon": "T_Season_Gem_Yellow03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001503",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001504,
+    "name": "RESOURCE_NAME_7001504",
+    "icon": "T_Season_Gem_Yellow04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001504",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001505,
+    "name": "RESOURCE_NAME_7001505",
+    "icon": "T_Season_Gem_Yellow05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001505",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001601,
+    "name": "RESOURCE_NAME_7001601",
+    "icon": "T_Season_Gem_Black01",
+    "rarity": 2,
+    "desc": "RESOURCE_DESC_7001601",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001602,
+    "name": "RESOURCE_NAME_7001602",
+    "icon": "T_Season_Gem_Black02",
+    "rarity": 3,
+    "desc": "RESOURCE_DESC_7001602",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001603,
+    "name": "RESOURCE_NAME_7001603",
+    "icon": "T_Season_Gem_Black03",
+    "rarity": 4,
+    "desc": "RESOURCE_DESC_7001603",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001604,
+    "name": "RESOURCE_NAME_7001604",
+    "icon": "T_Season_Gem_Black04",
+    "rarity": 5,
+    "desc": "RESOURCE_DESC_7001604",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
+    ]
+  },
+  {
+    "id": 7001605,
+    "name": "RESOURCE_NAME_7001605",
+    "icon": "T_Season_Gem_Black05",
+    "rarity": 6,
+    "desc": "RESOURCE_DESC_7001605",
+    "access": [
+      "Helix Labyrinth (Event: [Into Slumber])"
     ]
   },
   {

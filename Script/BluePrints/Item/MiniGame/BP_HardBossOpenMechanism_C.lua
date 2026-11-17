@@ -53,6 +53,26 @@ function M:GetCanOpen(PlayerEid)
   self.CanOpen = not Avatar:IsInHardBoss()
 end
 
+function M:SetInteractiveEnabled(bEnabled)
+  local function ApplyComp(Comp)
+    if not Comp then
+      return
+    end
+    Comp.bCanUsed = bEnabled
+    if Comp.UpdateInteractiveUIState and (IsClient(self) or IsStandAlone(self)) then
+      Comp:UpdateInteractiveUIState()
+    end
+  end
+  
+  if self.InteractiveComponents and self.InteractiveComponents:Length() > 0 then
+    for i = 1, self.InteractiveComponents:Length() do
+      ApplyComp(self.InteractiveComponents:GetRef(i))
+    end
+    return
+  end
+  ApplyComp(self.ChestInteractiveComponent or self.DefaultInteractiveComponent)
+end
+
 function M:HideMechanism(NeedCallBack, Reason, AlwaysShow)
   local CompArray = self:K2_GetComponentsByClass(UShapeComponent:StaticClass())
   for i, v in pairs(CompArray) do
@@ -68,6 +88,7 @@ function M:HideMechanism(NeedCallBack, Reason, AlwaysShow)
   if NeedCallBack then
     EventManager:AddEvent(EventID.ConditionComplete, self, self.ShowMechanismWithCondition)
   end
+  self:SetInteractiveEnabled(false)
 end
 
 function M:ShowMechanismWithCondition(ShowConditionId)
@@ -84,6 +105,9 @@ function M:ShowMechanismWithCondition(ShowConditionId)
   end
   EventManager:RemoveEvent(EventID.ConditionComplete, self)
   self:SetActorHideTag("Condition", false)
+  if not self.HideTags or next(self.HideTags) == nil then
+    self:SetInteractiveEnabled(true)
+  end
 end
 
 function M:OnActorReady(Info)

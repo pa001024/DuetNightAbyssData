@@ -13,13 +13,20 @@ return ReadOnly("SkillSplitEval", {
     [150214] = true,
     [150224] = true,
     [150225] = true,
+    [150245] = true,
+    [150246] = true,
+    [150247] = true,
+    [150248] = true,
     [150421] = true,
+    [180147] = true,
+    [180148] = true,
     [210263] = true,
     [310111] = true,
     [310131] = true,
     [430113] = true,
     [430115] = true,
     [430119] = true,
+    [1069911] = true,
     [2050515] = true
   }
 })

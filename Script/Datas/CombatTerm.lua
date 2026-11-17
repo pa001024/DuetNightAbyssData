@@ -260,6 +260,21 @@ return ReadOnly("CombatTerm", {
     CombatTermExplaination = "TERMEXP_3202_Skill02",
     CombatTermId = "Term_3202_Skill02"
   },
+  Term_3203_Skill02_01 = {
+    CombatTerm = "TERM_3203_Skill02_01",
+    CombatTermExplaination = "TERMEXP_3203_Skill02_01",
+    CombatTermId = "Term_3203_Skill02_01"
+  },
+  Term_3203_Skill02_02 = {
+    CombatTerm = "TERM_3203_Skill02_02",
+    CombatTermExplaination = "TERMEXP_3203_Skill02_02",
+    CombatTermId = "Term_3203_Skill02_02"
+  },
+  Term_3203_Skill02_03 = {
+    CombatTerm = "TERM_3203_Skill02_03",
+    CombatTermExplaination = "TERMEXP_3203_Skill02_03",
+    CombatTermId = "Term_3203_Skill02_03"
+  },
   Term_4101_Skill02_01 = {
     CombatTerm = "TERM_4101_Skill02_01",
     CombatTermExplaination = "TERMEXP_4101_Skill02_01",

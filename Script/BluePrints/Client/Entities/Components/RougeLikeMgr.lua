@@ -225,9 +225,20 @@ function Component:OnRougeLikeEnd(IsWin, FinishDump, Score, TalentPoint, OuterSh
     local UIManager = GWorld.GameInstance:GetGameUIManager()
     local LogicServerInfo = table.pack(IsWin, FinishDump, Score, TalentPoint, OuterShopToken, self.RougeLike.ProgressingSeasonId)
     UIManager:LoadUINew("RougeSettlement", LogicServerInfo)
+    local SeasonInfo = DataMgr.RougeLikeSeason[self.RougeLike.ProgressingSeasonId]
+    local DungeonInfo = SeasonInfo and DataMgr.Dungeon[SeasonInfo.DungeonID]
+    local DungeonName = DungeonInfo and DungeonInfo.DungeonName and GText(DungeonInfo.DungeonName) or ""
+    UE4.UEMTaskbarRewardLibrary.SendTaskbarDungeonStatus(0, "complete", DungeonName)
+    if GWorld.GameInstance and GWorld.GameInstance.ClearAFKDeathState then
+      GWorld.GameInstance:ClearAFKDeathState()
+    end
   else
     self.FirstTimeRougeLikeReward = Reward
     GWorld.GameInstance:PushLogicServerCallbackInfo(IsWin, FinishDump, Score, TalentPoint, OuterShopToken, self.RougeLike.ProgressingSeasonId)
+    local DungeonId = GWorld.GameInstance and GWorld.GameInstance:GetCurrentDungeonId()
+    if DungeonId and DungeonId > 0 then
+      self:SendTaskbarDungeonFinish(DungeonId)
+    end
   end
 end
 

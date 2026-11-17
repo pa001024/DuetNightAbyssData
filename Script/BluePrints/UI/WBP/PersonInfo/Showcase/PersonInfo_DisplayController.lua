@@ -47,6 +47,7 @@ function M:Init(Params)
   self.InitialSceneId = Params.SceneId
   self.InitialDraft = Params.Draft
   self.SkipInitialDraftLoad = Params.SkipInitialDraftLoad == true
+  self.DeferredEntityRebuild = true == Params.DeferredEntityRebuild
   self.SceneService = PreviewSceneService:New({
     ViewUI = self.ViewUI,
     PreviewSceneType = Params.EPreviewSceneType or CommonConst.EPreviewSceneType.PreviewCommon,
@@ -279,6 +280,7 @@ function M:ApplySceneSwitch(Draft)
   end
   self:ApplySceneColor(SceneId)
   self:ApplyDraftSceneLight(Draft)
+  self:ApplyDraftCamera(Draft.Camera)
   return true
 end
 
@@ -408,7 +410,12 @@ function M:LoadScene(SceneSpec)
     self.SceneService:ClearUserLight()
   end
   self:ApplySceneColor(SceneId)
-  self:RebuildEntities(SceneSpec and SceneSpec.Entities or {})
+  local Entities = SceneSpec and SceneSpec.Entities or {}
+  if self.DeferredEntityRebuild then
+    self:RebuildEntitiesDeferred(Entities)
+  else
+    self:RebuildEntities(Entities)
+  end
   if SceneSpec and SceneSpec.FocusEntityId and self:GetEntityHandle(SceneSpec.FocusEntityId) then
     self:SetFocusEntity(SceneSpec.FocusEntityId, false)
   else
@@ -478,8 +485,10 @@ function M:RebuildEntities(EntitySpecs)
     local Source = EntitySpec and EntitySpec.Source or nil
     DebugPrint(string.format("PersonInfoDisplayController: RebuildEntities entity id=%s type=%s hasChar=%s hasPet=%s hasItem=%s", tostring(EntitySpec and EntitySpec.Id or nil), tostring(EntitySpec and EntitySpec.Type or nil), tostring(Source and Source.CharData ~= nil), tostring(Source and nil ~= Source.PetData), tostring(Source and nil ~= Source.ItemData)))
   end
+  local CharIndex = 0
   for _, EntitySpec in ipairs(OrderedEntitySpecs) do
     if EntitySpec.Type == DisplayTypes.EntityType.Char then
+      CharIndex = CharIndex + 1
       DebugPrint(string.format("PersonInfoDisplayController: RebuildEntities createChar entityId=%s charId=%s hasAppearance=%s hasWeapon=%s hasAnim=%s", tostring(EntitySpec.Id), tostring(EntitySpec.Source and EntitySpec.Source.CharData and EntitySpec.Source.CharData.CharId or nil), tostring(nil ~= EntitySpec.Appearance), tostring(EntitySpec.Source and nil ~= EntitySpec.Source.WeaponData), tostring(nil ~= EntitySpec.Anim)))
       local CharacterHandle = PreviewCharacterHandle:New({
         ViewUI = self.ViewUI,
@@ -499,6 +508,9 @@ function M:RebuildEntities(EntitySpecs)
       CharacterHandle.AppliedDisplayWeaponId = EntitySpec.Source and EntitySpec.Source.WeaponData and EntitySpec.Source.WeaponData.WeaponId or nil
       self.EntityHandles[EntitySpec.Id] = CharacterHandle
       DebugPrint(string.format("PersonInfoDisplayController: RebuildEntities createdChar entityId=%s actor=%s", tostring(EntitySpec.Id), GetObjectNameSafe(CharacterHandle.GetActor and CharacterHandle:GetActor() or nil)))
+      if self.DeferredEntityRebuild and coroutine.isyieldable() then
+        coroutine.yield()
+      end
     end
   end
   for _, EntitySpec in ipairs(OrderedEntitySpecs) do
@@ -523,6 +535,29 @@ function M:RebuildEntities(EntitySpecs)
     end
   end
   DebugPrint(string.format("PersonInfoDisplayController: RebuildEntities finished handleCount=%s", tostring(#OrderedEntitySpecs)))
+end
+
+function M:RebuildEntitiesDeferred(EntitySpecs)
+  local Co = coroutine.create(function()
+    self:RebuildEntities(EntitySpecs)
+  end)
+  local TimerKey = "PersonInfoDeferredEntityRebuild"
+  
+  local function Drive()
+    if not IsValid(self.ViewUI) then
+      return
+    end
+    local bOk, Err = coroutine.resume(Co)
+    if not bOk then
+      DebugPrint(string.format("PersonInfoDisplayController: RebuildEntitiesDeferred resume failed err=%s", tostring(Err)))
+      return
+    end
+    if coroutine.status(Co) ~= "dead" then
+      self.ViewUI:AddTimer(0.01, Drive, false, 0, TimerKey, true)
+    end
+  end
+  
+  Drive()
 end
 
 function M:GetEntityHandle(EntityId)
@@ -718,6 +753,13 @@ function M:_RefreshFocusedPetSlotHighlight(SlotIndex)
   local EntityId = self:_BuildPetEntityId(SlotIndex)
   if self.FocusEntityId ~= EntityId or not self.HighlightComponent then
     return
+  end
+  if not self:GetEntityHandle(EntityId) then
+    return
+  end
+  local HighlightState = self.HighlightComponent.HighlightedEntityState
+  if HighlightState then
+    HighlightState[EntityId] = false
   end
   self.HighlightComponent:CloseFocusHighlight()
   self.HighlightComponent:RefreshFocusHighlight(nil, EntityId)
@@ -946,6 +988,7 @@ function M:_CreatePetEntity(SlotIndex, PetData, Transform, OwnerEntityId)
   PetHandle:Create(PetData, OwnerHandle, {Transform = Transform})
   self.EntityHandles = self.EntityHandles or {}
   self.EntityHandles[EntityId] = PetHandle
+  self:_RefreshFocusedPetSlotHighlight(SlotIndex)
   return true == PetHandle:IsValid()
 end
 

@@ -1159,6 +1159,38 @@ return ReadOnly("StoryVariable", {
     IsGlobal = true,
     VarName = "jingweiduihua"
   },
+  kajia_12080102 = {
+    IsGlobal = true,
+    VarName = "kajia_12080102"
+  },
+  kajia_12080103 = {
+    IsGlobal = true,
+    VarName = "kajia_12080103"
+  },
+  kajia_12080104 = {
+    IsGlobal = true,
+    VarName = "kajia_12080104"
+  },
+  kajia_12080105 = {
+    IsGlobal = true,
+    VarName = "kajia_12080105"
+  },
+  kajia_12080106 = {
+    IsGlobal = true,
+    VarName = "kajia_12080106"
+  },
+  kajia_12080107 = {
+    IsGlobal = true,
+    VarName = "kajia_12080107"
+  },
+  kajia_12080108_hidenpc = {
+    IsGlobal = true,
+    VarName = "kajia_12080108_hidenpc"
+  },
+  kajia_haluojiboss = {
+    IsGlobal = true,
+    VarName = "kajia_haluojiboss"
+  },
   sew100303 = {IsGlobal = true, VarName = "sew100303"},
   thea100306 = {IsGlobal = true, VarName = "thea100306"},
   xiangge = {IsGlobal = true, VarName = "xiangge"}

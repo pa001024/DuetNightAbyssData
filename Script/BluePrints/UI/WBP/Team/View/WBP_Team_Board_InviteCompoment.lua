@@ -338,6 +338,7 @@ function M:_RenderInviteGuildList()
       local Content = NewObject(UIUtils.GetCommonItemContentClass())
       Content.Owner = self
       Content.Type = FriendCommon.FriendTabType.MyFriend
+      Content.bGuildInvite = true
       Content.Data = {Info = MemberInfo}
       self.List_MyFriend:AddItem(Content)
       bEmpty = false

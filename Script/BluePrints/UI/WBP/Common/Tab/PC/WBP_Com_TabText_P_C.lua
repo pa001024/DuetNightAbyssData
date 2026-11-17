@@ -13,12 +13,26 @@ function M:Update(Idx, Info)
   Info.UI = self
   self.Idx = Idx
   self.IsLocked = Info.IsLocked
-  if Info.IconPath then
+  if Info.IconPath and self.Img_TabIcon then
+    if self._DefaultTabIconVisibility == nil then
+      self._DefaultTabIconVisibility = self.Img_TabIcon:GetVisibility()
+    end
     local Icon = LoadObject(Info.IconPath)
     local Material = self.Img_TabIcon:GetDynamicMaterial()
-    Material:SetTextureParameterValue("Mask", Icon)
+    if Icon and Material then
+      Material:SetTextureParameterValue("Mask", Icon)
+    end
+    self.Img_TabIcon:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  elseif self._DefaultTabIconVisibility ~= nil and self.Img_TabIcon then
+    self.Img_TabIcon:SetVisibility(self._DefaultTabIconVisibility)
   end
-  self.Text_Name:SetText(Info.Text)
+  if Info.Text and Info.Text ~= "" then
+    self.Text_Name:SetText(Info.Text)
+    self.Text_Name:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  else
+    self.Text_Name:SetText("")
+    self.Text_Name:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
   if self.IsLocked then
     self:PlayAnimation(self.Lock)
   end

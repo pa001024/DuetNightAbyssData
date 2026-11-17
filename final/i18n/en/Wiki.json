@@ -235,7 +235,7 @@
   {
     "id": 2,
     "name": "Folks",
-    "count": 55,
+    "count": 57,
     "subTypes": [
       {
         "id": 201,
@@ -701,6 +701,14 @@
                   10049302
                 ],
                 "unlock": 20101504
+              },
+              {
+                "id": 20101505,
+                "text": "Before joining the Forsakens, Katya falsely claimed the title of Laurelled Charon to infiltrate the Aeolipile. Her presence at Lonza Fortress was no coincidence: it was tied to a personal vendetta.",
+                "dialogues": [
+                  12082021
+                ],
+                "unlock": 20101505
               }
             ]
           },
@@ -1247,6 +1255,42 @@
                 "id": 20103701,
                 "text": "Rae Sloan is the younger sister of Darcy Sloan, one of the victims of the 6th Legion's clandestine experiments. Rae possesses a rare magical ability that allows her to glimpse fragments of her sister's memories in dreams. Through those dreams, she uncovered part of the truth surrounding Darcy's death. Consumed by grief and rage, Rae sought revenge against the Legion, setting her sights on Lieutenant Colonel Johnson, who had been responsible for maintaining order at the recruitment site. She began plotting to assassinate him.\nRhythm uncovered the plot by chance and intervened before Rae could carry it out. With Rhythm's help, Rae eventually gave up her plans for revenge and chose instead to move forward with her life, carrying the memories of her sister with her.",
                 "unlock": 20103701
+              }
+            ]
+          },
+          {
+            "id": 201038,
+            "title": "Clara",
+            "related": [
+              201015
+            ],
+            "texts": [
+              {
+                "id": 20103801,
+                "text": "Clara Brent was an engineer at the Aeolipile and Katya's former mentor and supervisor. An idealist, she believed that mechanical technology should exist to serve people. A researcher named Leo stole and tampered with her mining exoskeleton design, causing widespread disabling injuries and amputations among miners. Clara was consumed by guilt. With her ideals shattered, she took her own life with a fatal dose of medication.",
+                "dialogues": [
+                  12081830
+                ],
+                "unlock": 20103801
+              }
+            ]
+          },
+          {
+            "id": 201039,
+            "title": "Carnot",
+            "related": [
+              101004,
+              409011,
+              409008
+            ],
+            "texts": [
+              {
+                "id": 20103901,
+                "text": "Carnot is a senior technician at the underground ironworks of Bloomfield Station. Once a promising engineer, he was ostracised by his colleagues for years because he was set in his ways and poor at currying favour. He spent nearly two decades languishing at the ironworks. He urgently needed funds to improve the mining exoskeleton, and his financial difficulties made him a target for the Forsakens. An imperial official took an interest in his proposed improvements, but cared only about making huge profits. The official broke their promise and tried to kill him to keep him silent. This left Carnot utterly disillusioned with the Empire. He subsequently chose to help the Forsakens carry out the Bloomfield Station bombing.",
+                "dialogues": [
+                  12081723
+                ],
+                "unlock": 20103901
               }
             ]
           }
@@ -2478,7 +2522,7 @@
   {
     "id": 4,
     "name": "Civilizations",
-    "count": 107,
+    "count": 109,
     "subTypes": [
       {
         "id": 401,
@@ -2968,6 +3012,25 @@
                   10048506
                 ],
                 "unlock": 40301401
+              }
+            ]
+          },
+          {
+            "id": 403015,
+            "title": "Mining Exoskeleton",
+            "related": [
+              201038,
+              201039,
+              101007
+            ],
+            "texts": [
+              {
+                "id": 40301501,
+                "text": "Clara Brent invented this device to ease the strain on miners. A researcher named Leo stole the technology and reworked its shock-absorbing system to cut costs, leaving large numbers of miners injured or disabled. The technology was heavily promoted nationwide because it increased mining efficiency. Years later, Carnot used notes he had come across in the archives to try to make the mining exoskeleton safer and improve working conditions for its operators. His attempt ultimately failed.",
+                "dialogues": [
+                  12081825
+                ],
+                "unlock": 40301501
               }
             ]
           }
@@ -4677,6 +4740,22 @@
                 "id": 40901001,
                 "text": "\"Maybe... for those left behind, finding a way to go on is enough.\"\n\nWritten by Beryl\nEdited by WANDOU\n\nAfter the Charon Hunt, Rhythm leaves the Legion behind. The loss of someone dear to her and the collapse of everything she once believed in leave her adrift, with no sense of where to go next. She throws herself into one job after another, hoping to keep her mind occupied — until one day, she happens upon an old 6th Legion recruitment list among Blues's belongings.\nSeeing the names of those who suffered much like Blues, Rhythm decides to seek out their families and offer whatever help she can.\nAs she meets these families, each bearing the scars of what happened, she witnesses both cruelty and kindness in human nature, and sees echoes of the hatred and pain she knows all too well. And somewhere along the way, almost without realizing it, something within her begins to change...",
                 "unlock": 40901001
+              }
+            ]
+          },
+          {
+            "id": 409011,
+            "title": "Where the Whistle Calls",
+            "related": [
+              201015,
+              201039,
+              201038
+            ],
+            "texts": [
+              {
+                "id": 40901101,
+                "text": "\"So if this rotten Empire is only going to devour the future you dreamed of... I'll tear it all down first.\"\nWritten by WANDOU\n\nDetermined to rescue Berenica, {nickname} infiltrates Bloomfield Station, only to be caught up in a bombing and train hijacking meticulously planned by the Forsakens. With help from Princess Flora and the others aboard the train, {nickname} manages to thwart part of the Forsakens' plot, but falls into the water as a result and goes missing.\nThe story rewinds to several days before the Bloomfield Station bombing. Katya, a Messenger of the Forsakens, arrives at the station's underground ironworks with her subordinate Halogi. Together, they begin laying the groundwork for a major plot soon to unfold...",
+                "unlock": 40901101
               }
             ]
           }

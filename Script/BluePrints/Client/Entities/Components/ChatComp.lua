@@ -152,25 +152,42 @@ function Component:WorldChatRequests(messages)
   end
 end
 
-function Component:ChatToPlayer(uid, content)
-  self.logger.debug("Sending content to player: " .. uid .. " content: " .. content)
+function Component:ChatToPlayer(uid, content, Complete)
+  self.logger.debug("Sending content to player: " .. tostring(uid) .. " content: " .. tostring(content))
   local ret = self:CheckChatToPlayer(uid, content)
   if not ChatController:CheckError(ret, true) then
+    if Complete then
+      Complete(false, ret)
+    end
     return
   end
+  local bCompleted = false
   
   local function callback(Ret)
+    if bCompleted then
+      return
+    end
+    bCompleted = true
     self.logger.debug("ChatToPlayer: ErrorCode: " .. Ret)
     if not ChatController:CheckError(Ret, true) then
+      if Complete then
+        Complete(false, Ret)
+      end
       return
     end
     ChatController:RecvChatToPlayer(uid, content)
+    if Complete then
+      Complete(true, Ret)
+    end
   end
   
   self:CallServer("ChatToPlayer", callback, uid, content)
 end
 
 function Component:CheckChatToPlayer(uid, content)
+  if not uid then
+    return ErrorCode.RET_PARAM_ERROR
+  end
   if not content then
     return ErrorCode.RET_CHAT_MESSAGE_EMPTY
   end
@@ -281,15 +298,26 @@ function Component:RemoveEmotion(emotion_id)
   self:CallServer("RemoveEmotion", callback, emotion_id)
 end
 
-function Component:ChatToTeam(content)
+function Component:ChatToTeam(content, Complete)
   self.logger.debug("ChatToTeam", content)
+  local bCompleted = false
   
   local function callback(Ret)
+    if bCompleted then
+      return
+    end
+    bCompleted = true
     self.logger.debug("ChatToTeam: ErrorCode: " .. Ret)
     if not ChatController:CheckError(Ret, true) then
+      if Complete then
+        Complete(false, Ret)
+      end
       return
     end
     ChatController:RecvChatToTeam(content)
+    if Complete then
+      Complete(true, Ret)
+    end
   end
   
   self:CallServer("ChatToTeam", callback, content)
@@ -299,15 +327,26 @@ function Component:TeamChatRequest(message)
   self:HandleChatRequest(message)
 end
 
-function Component:ChatToSettlementOnline(content)
+function Component:ChatToSettlementOnline(content, Complete)
   self.logger.debug("ChatToSettlementOnline", content)
+  local bCompleted = false
   
   local function callback(Ret)
+    if bCompleted then
+      return
+    end
+    bCompleted = true
     self.logger.debug("ChatToSettlementOnline: ErrorCode: " .. Ret)
     if not ChatController:CheckError(Ret, true) then
+      if Complete then
+        Complete(false, Ret)
+      end
       return
     end
     ChatController:RecvChatToSettlementOnline(content)
+    if Complete then
+      Complete(true, Ret)
+    end
   end
   
   self:CallServer("ChatToSettlementOnline", callback, content)

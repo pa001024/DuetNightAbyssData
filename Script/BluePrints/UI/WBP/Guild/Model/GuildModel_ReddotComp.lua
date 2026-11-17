@@ -65,6 +65,11 @@ function Component:InitGuildEditSignReddot()
     return
   end
   if not GuildPermissionUtils.GetEffectivePermission(CurrGuild.ClosedPermission, MemberInfo.Title, GUILD_EDIT_SIGN_PERMISSION) then
+    local CacheDetail = ReddotManager.GetLeafNodeCacheDetail(GUILD_EDIT_SIGN_REDDOT)
+    local LeafNode = ReddotManager.GetTreeNode(GUILD_EDIT_SIGN_REDDOT)
+    if CacheDetail and LeafNode and LeafNode.Count > 0 then
+      CacheDetail.SuspendedCount = LeafNode.Count
+    end
     ReddotManager.ClearLeafNodeCount(GUILD_EDIT_SIGN_REDDOT, false)
     return
   end
@@ -74,10 +79,21 @@ function Component:InitGuildEditSignReddot()
     return
   end
   local Detail = ReddotManager.GetLeafNodeCacheDetail(GUILD_EDIT_SIGN_REDDOT)
-  if Detail and Detail.HasCreated == nil then
+  if not Detail then
+    return
+  end
+  if Detail.HasCreated == nil then
     Detail.HasCreated = true
     ReddotManager.ClearLeafNodeCount(GUILD_EDIT_SIGN_REDDOT)
     ReddotManager.IncreaseLeafNodeCount(GUILD_EDIT_SIGN_REDDOT)
+  elseif Detail.SuspendedCount and Detail.SuspendedCount > 0 then
+    local LeafNode = ReddotManager.GetTreeNode(GUILD_EDIT_SIGN_REDDOT)
+    if LeafNode then
+      if 0 == LeafNode.Count then
+        ReddotManager.IncreaseLeafNodeCount(GUILD_EDIT_SIGN_REDDOT)
+      end
+      Detail.SuspendedCount = nil
+    end
   end
 end
 

@@ -1256,7 +1256,7 @@ function M:RecoverStalledPlayer(VideoPlayer, Mode)
   end
   if 2 == self.RecoverStep and VideoPlayer == self.ActiveLoopPlayer and self:PlayLoopOnPlayer(VideoPlayer, self.OnPingPongLoopEnd) then
     local Token = self.PlayToken
-    self:SetPlayerFramePresented(VideoPlayer, false)
+    SetPlayerFramePresented(VideoPlayer, false)
     self.bLoopSwapping = true
     if self.RemoveTimer then
       self:RemoveTimer(LoopTailTimerKey)
@@ -1454,7 +1454,7 @@ end
 
 function M:ReopenLoopAndSwitch(LoopPlayer, InPlayer, Token)
   self:StopWaitWindowCover()
-  self:SetPlayerFramePresented(LoopPlayer, false)
+  SetPlayerFramePresented(LoopPlayer, false)
   if not self:PlayLoopOnPlayer(LoopPlayer, self.OnPingPongLoopEnd) then
     if self.RemoveTimer then
       self:RemoveTimer(LoopSwapAbortTimerKey)
@@ -1919,7 +1919,7 @@ function M:SwapLoopFallback(Standby, Token)
     end)
     return
   end
-  self:SetPlayerFramePresented(Standby, false)
+  SetPlayerFramePresented(Standby, false)
   if not self:PlayLoopOnPlayer(Standby, self.OnPingPongLoopEnd) then
     if self.RemoveTimer then
       self:RemoveTimer(LoopSwapAbortTimerKey)

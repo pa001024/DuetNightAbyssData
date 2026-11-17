@@ -75,6 +75,11 @@ return ReadOnly("MusicScore", {
     MusicScoreName = "MusicScoreName_1014",
     MusicScorePic = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Piano/T_Piano_Music14.T_Piano_Music14'"
   },
+  [1015] = {
+    MusicScoreId = 1015,
+    MusicScoreName = "MusicScoreName_1015",
+    MusicScorePic = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Piano/T_Piano_Music15.T_Piano_Music15'"
+  },
   [9001] = {
     IsDungeon = true,
     MusicScoreId = 9001,

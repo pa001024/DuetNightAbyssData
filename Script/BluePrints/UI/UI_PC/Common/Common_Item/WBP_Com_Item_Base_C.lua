@@ -257,7 +257,10 @@ function M:SetRarity(Rarity)
   if not IsValid(DynamicMaterial) then
     DebugPrint("ZDX_DynamicMaterial不合法")
   end
-  if not Rarity or Rarity < 1 or Rarity > 6 then
+  if 10 == Rarity then
+    Rarity = 7
+  end
+  if not Rarity or Rarity < 1 or Rarity > 7 then
     DynamicMaterial:SetScalarParameterValue("Index", 0)
     return
   end
@@ -338,6 +341,16 @@ function M:OnMouseLeave(MyGeometry, MouseEvent)
   self.Item:PlayAnimation(self.Item.UnHover)
 end
 
+function M:OnPreviewMouseButtonDown(MyGeometry, MouseEvent)
+  local Event = self.Content and self.Content.OnRightMouseButtonDownEvent
+  local Button = UE4.UKismetInputLibrary.PointerEvent_GetEffectingButton(MouseEvent)
+  if Event and Event.Callback and not self.NotInteractive and Button.KeyName == "RightMouseButton" then
+    Event.Callback(Event.Obj, table.unpack(Event.Params or {}))
+    return UWidgetBlueprintLibrary.Handled()
+  end
+  return UWidgetBlueprintLibrary.Unhandled()
+end
+
 function M:OnMouseButtonDown(MyGeometry, MouseEvent)
   local HandleResult = UWidgetBlueprintLibrary.Unhandled()
   if self.HandleMouseDown then
@@ -370,10 +383,12 @@ function M:OnMouseButtonUp(MyGeometry, MouseEvent)
     return UWidgetBlueprintLibrary.Unhandled()
   end
   self.bMouseButtonDown = false
-  if self.ItemType == CommonConst.ArmoryType.Mod then
-    AudioManager(self):PlayItemSound(self, self.Content.UnitId or self.Id, "Click", self.ItemType)
-  else
-    AudioManager(self):PlayItemSound(self, self.Id, "Click", self.ItemType)
+  if self.ItemType ~= "DNASeasonEquip" then
+    if self.ItemType == CommonConst.ArmoryType.Mod then
+      AudioManager(self):PlayItemSound(self, self.Content.UnitId or self.Id, "Click", self.ItemType)
+    else
+      AudioManager(self):PlayItemSound(self, self.Id, "Click", self.ItemType)
+    end
   end
   if not self.bDisableCommonClick and not self.OwningList then
     if self.ItemType == "Walnut" then

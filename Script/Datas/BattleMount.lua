@@ -253,7 +253,7 @@ return ReadOnly("BattleMount", {
     CharMeshSocket = true,
     FroceRideFly = true,
     MonsterId = 1014,
-    MountDieSlotName = "MountDie09",
+    MountDieSlotName = "MountDie08",
     MountId = 1014,
     MountLayerTag = 8,
     MountPermanentVX = {
@@ -298,15 +298,13 @@ return ReadOnly("BattleMount", {
   [1017] = {
     CharAnimInstance = "ABP_Mount_",
     CharMeshSocket = true,
-    FollowCharScale = true,
+    FroceRideFly = true,
     MonsterId = 1017,
-    MountDieSlotName = "MountDie07",
+    MountDieSlotName = "MountDie08",
     MountId = 1017,
-    MountLayerTag = 5,
-    MountPermanentVX = {10076},
-    MountPrefix = "Mnt07",
-    MountTurnPrefix = "Mnt07",
-    RolePermanentVX = T.RT_2,
+    MountLayerTag = 9,
+    MountPrefix = "Mnt10",
+    MountTurnPrefix = "Mnt10",
     TurnSlotName = "DefaultSlot"
   }
 })

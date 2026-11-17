@@ -168,7 +168,10 @@ function BP_ElevatorMechanism_C:GetSelfChildActorState(SourceEid)
     return ElevatorMechanismState.ElevatorTop
   elseif SourceEid == self.ElevatorBottomChildActor.Eid then
     return ElevatorMechanismState.ElevatorBottom
+  elseif SourceEid == self.ElevatorInCharacter.Eid then
+    return ElevatorMechanismState.ElevatorIn
   end
+  print(_G.LogTag, "Warning: ElevatorMechanism GetSelfChildActorState unknown SourceEid", SourceEid)
   return ElevatorMechanismState.ElevatorIn
 end
 

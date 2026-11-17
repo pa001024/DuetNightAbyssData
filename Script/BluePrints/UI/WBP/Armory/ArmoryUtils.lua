@@ -272,8 +272,40 @@ function M.IsOwnedCmpFunc(a, b)
 end
 
 function M:SortEntryPets(Pets, SortKind, IsASC)
+  local IsAffixSort = 3 == SortKind
   SortKind = 2 == SortKind and 2 or 1
   IsASC = nil == IsASC and true or IsASC
+  local AffixSortData
+  if IsAffixSort then
+    AffixSortData = {}
+    local Avatar = self:GetAvatar()
+    for _, Content in ipairs(Pets) do
+      local UniqueId = Content.UniqueId or Content.Uuid
+      local Pet = Avatar and Avatar.Pets and UniqueId and Avatar.Pets[UniqueId]
+      local EntryCount, BestEntryId, BestEntryLevel = 0, 0, 0
+      for _, Id in pairs(Pet and Pet.Entry or Content.PetEntry or {}) do
+        if 0 ~= Id then
+          EntryCount = EntryCount + 1
+          local EntryData = DataMgr.PetEntry[Id]
+          if EntryData then
+            local BattlePetId = EntryData.BattlePetID or 0
+            local BattlePetLevel = EntryData.BattlePetLevel or 0
+            if BestEntryLevel < BattlePetLevel or BattlePetLevel == BestEntryLevel and BestEntryId < BattlePetId then
+              BestEntryId = BattlePetId
+              BestEntryLevel = BattlePetLevel
+            end
+          end
+        end
+      end
+      AffixSortData[Content] = {
+        EntryCount,
+        BestEntryId,
+        BestEntryLevel,
+        Content.Rarity or 0,
+        Pet and Pet.Level or Content.Level or 0
+      }
+    end
+  end
   
   local function getEntryId(pet)
     return pet.PetEntry and pet.PetEntry[1] or 0
@@ -293,10 +325,27 @@ function M:SortEntryPets(Pets, SortKind, IsASC)
     local aIsResource = not not a.IsResourcePet
     local bIsResource = not not b.IsResourcePet
     if aIsResource ~= bIsResource then
-      if IsASC then
+      if IsAffixSort or IsASC then
         return aIsResource
       else
         return bIsResource
+      end
+    end
+    if AffixSortData then
+      local aData, bData = AffixSortData[a], AffixSortData[b]
+      if aData[1] ~= bData[1] then
+        return aData[1] > bData[1]
+      end
+      if aData[1] > 0 then
+        for Idx = 2, 5 do
+          if aData[Idx] ~= bData[Idx] then
+            if IsASC then
+              return aData[Idx] > bData[Idx]
+            else
+              return aData[Idx] < bData[Idx]
+            end
+          end
+        end
       end
     end
     if aIsResource then

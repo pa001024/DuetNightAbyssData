@@ -607,6 +607,21 @@ return ReadOnly("Phantom", {
     UnitName = "卡米拉-魅影",
     WearRangedWeapon = 1
   },
+  [3203] = {
+    AutoRespawn = 5,
+    BT = {
+      [1] = "/Game/AssetDesign/AI/Player/Kajia/BT_Phantom_Kajia.BT_Phantom_Kajia"
+    },
+    BattleRoleId = 3203,
+    Camp = "Player",
+    GuideIconAni = "/Game/UI/UI_PC/Guide/Guide_Point/Guide_Icon_Phantom.Guide_Icon_Phantom",
+    HatredRatio = 0.5,
+    RespawnUI = 20001,
+    UnitBPPath = "/Game/BluePrints/Char/BP_Phantom/BP_PhantomCharacter.BP_PhantomCharacter",
+    UnitId = 3203,
+    UnitName = "卡嘉-魅影",
+    WearRangedWeapon = 1
+  },
   [3301] = {
     AutoRespawn = 5,
     BT = {

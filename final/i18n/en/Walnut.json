@@ -970,6 +970,7 @@
     "id": 1017,
     "名称": "Secret Letter: Yuming",
     "获取途径": [
+      "委托密函商店",
       "沉浸式戏剧"
     ],
     "奖励": [
@@ -1607,6 +1608,62 @@
         "type": "Resource",
         "count": 2,
         "name": "Thought: [Rhythm: Flamewrought]"
+      },
+      {
+        "id": 30001,
+        "type": "Resource",
+        "count": 1,
+        "name": "Essence Gelatin"
+      },
+      {
+        "id": 2012,
+        "type": "Resource",
+        "count": 1,
+        "name": "Combat Melody Ⅱ"
+      },
+      {
+        "id": 2008,
+        "type": "Resource",
+        "count": 1,
+        "name": "Weapon Manual Ⅱ"
+      },
+      {
+        "id": 211,
+        "type": "Resource",
+        "count": 1,
+        "name": "Secret Letter Clue"
+      }
+    ],
+    "稀有度": 5,
+    "模式": "SequenceCeiling",
+    "参数": [
+      1,
+      7,
+      10,
+      13,
+      13,
+      13
+    ],
+    "类型": 1
+  },
+  {
+    "id": 1029,
+    "名称": "Secret Letter: Katya",
+    "获取途径": [
+      "沉浸式戏剧"
+    ],
+    "奖励": [
+      {
+        "id": 1003203,
+        "type": "Resource",
+        "count": 10,
+        "name": "Thought: Katya"
+      },
+      {
+        "id": 1003203,
+        "type": "Resource",
+        "count": 2,
+        "name": "Thought: Katya"
       },
       {
         "id": 30001,
@@ -4156,7 +4213,9 @@
   {
     "id": 2045,
     "名称": "Secret Letter: Venial Sinscales",
-    "获取途径": [],
+    "获取途径": [
+      "委托密函商店"
+    ],
     "奖励": [
       {
         "id": 10203,
@@ -4549,7 +4608,9 @@
   {
     "id": 2052,
     "名称": "Secret Letter: Cloudveil Unfurl",
-    "获取途径": [],
+    "获取途径": [
+      "委托密函商店"
+    ],
     "奖励": [
       {
         "id": 20506,
@@ -4714,9 +4775,7 @@
   {
     "id": 2055,
     "名称": "Secret Letter: Fledgling's Gleam",
-    "获取途径": [
-      "梦魇残声"
-    ],
+    "获取途径": [],
     "奖励": [
       {
         "id": 20407,
@@ -5435,9 +5494,7 @@
   {
     "id": 2068,
     "名称": "Secret Letter: Blessed Burden",
-    "获取途径": [
-      "观剧纪念"
-    ],
+    "获取途径": [],
     "奖励": [
       {
         "id": 20306,
@@ -5469,6 +5526,118 @@
         "type": "Resource",
         "count": 1,
         "name": "Blessed Burden: Barrel"
+      },
+      {
+        "id": 211,
+        "type": "Resource",
+        "count": 1,
+        "name": "Secret Letter Clue"
+      }
+    ],
+    "稀有度": 5,
+    "模式": "SequenceCeiling",
+    "参数": [
+      1,
+      7,
+      10,
+      13,
+      13,
+      13
+    ],
+    "类型": 2
+  },
+  {
+    "id": 2069,
+    "名称": "Secret Letter: The Genius's Rhapsody",
+    "获取途径": [
+      "梦魇残声"
+    ],
+    "奖励": [
+      {
+        "id": 20105,
+        "type": "Weapon",
+        "count": 1,
+        "name": "The Genius's Rhapsody",
+        "d": 1
+      },
+      {
+        "id": 12181,
+        "type": "Resource",
+        "count": 1,
+        "name": "The Genius's Rhapsody: Bolt"
+      },
+      {
+        "id": 30002,
+        "type": "Resource",
+        "count": 1,
+        "name": "Precision Magnet"
+      },
+      {
+        "id": 12182,
+        "type": "Resource",
+        "count": 1,
+        "name": "The Genius's Rhapsody: Frame"
+      },
+      {
+        "id": 12183,
+        "type": "Resource",
+        "count": 1,
+        "name": "The Genius's Rhapsody: Barrel"
+      },
+      {
+        "id": 211,
+        "type": "Resource",
+        "count": 1,
+        "name": "Secret Letter Clue"
+      }
+    ],
+    "稀有度": 5,
+    "模式": "SequenceCeiling",
+    "参数": [
+      1,
+      7,
+      10,
+      13,
+      13,
+      13
+    ],
+    "类型": 2
+  },
+  {
+    "id": 2070,
+    "名称": "Secret Letter: Flame Within Iron",
+    "获取途径": [],
+    "奖励": [
+      {
+        "id": 20307,
+        "type": "Weapon",
+        "count": 1,
+        "name": "Flame Within Iron",
+        "d": 1
+      },
+      {
+        "id": 12184,
+        "type": "Resource",
+        "count": 1,
+        "name": "Flame Within Iron: Bolt"
+      },
+      {
+        "id": 30002,
+        "type": "Resource",
+        "count": 1,
+        "name": "Precision Magnet"
+      },
+      {
+        "id": 12185,
+        "type": "Resource",
+        "count": 1,
+        "name": "Flame Within Iron: Frame"
+      },
+      {
+        "id": 12186,
+        "type": "Resource",
+        "count": 1,
+        "name": "Flame Within Iron: Barrel"
       },
       {
         "id": 211,
@@ -9182,6 +9351,62 @@
     "类型": 3
   },
   {
+    "id": 151739,
+    "名称": "Secret Letter: Covenanter's Blaze – Refinement",
+    "获取途径": [
+      "委托密函商店"
+    ],
+    "奖励": [
+      {
+        "id": 51739,
+        "type": "Mod",
+        "count": 1
+      },
+      {
+        "id": 51739,
+        "type": "Mod",
+        "count": 1,
+        "name": "Blaze – Refinement",
+        "d": 1
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 100,
+        "name": "Carmine Globule"
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 50,
+        "name": "Carmine Globule"
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 30,
+        "name": "Carmine Globule"
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 20,
+        "name": "Carmine Globule"
+      }
+    ],
+    "稀有度": 5,
+    "模式": "SequenceCeiling",
+    "参数": [
+      1,
+      5,
+      36,
+      36,
+      36,
+      36
+    ],
+    "类型": 3
+  },
+  {
     "id": 151741,
     "名称": "Secret Letter: Covenanter's Blaze – Nirvana",
     "获取途径": [
@@ -10526,6 +10751,62 @@
     "类型": 3
   },
   {
+    "id": 151769,
+    "名称": "Secret Letter: Covenanter's Blaze – Impetus",
+    "获取途径": [
+      "委托密函商店"
+    ],
+    "奖励": [
+      {
+        "id": 51769,
+        "type": "Mod",
+        "count": 1
+      },
+      {
+        "id": 51769,
+        "type": "Mod",
+        "count": 1,
+        "name": "Blaze – Impetus",
+        "d": 1
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 100,
+        "name": "Carmine Globule"
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 50,
+        "name": "Carmine Globule"
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 30,
+        "name": "Carmine Globule"
+      },
+      {
+        "id": 102,
+        "type": "Resource",
+        "count": 20,
+        "name": "Carmine Globule"
+      }
+    ],
+    "稀有度": 5,
+    "模式": "SequenceCeiling",
+    "参数": [
+      1,
+      5,
+      36,
+      36,
+      36,
+      36
+    ],
+    "类型": 3
+  },
+  {
     "id": 151911,
     "名称": "Secret Letter: Arbiter's Illusionary Sacrifice",
     "获取途径": [
@@ -11311,7 +11592,7 @@
   },
   {
     "id": 152802,
-    "名称": "Secret Letter: Fenrir's Trammel – Dissolution",
+    "名称": "Secret Letter: Fenrir's Dissolution",
     "获取途径": [
       "委托密函商店"
     ],

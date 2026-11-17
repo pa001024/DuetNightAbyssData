@@ -8,6 +8,8 @@ end
 function DungeonSoloTreasure:OnNotifyServerDungeonEvent_OnInit()
   print("ljl@DungeonSoloTreasure OnInit DungeonId", self.DungeonId)
   self.CurStage = "Normal"
+  self.InDefenceGame = false
+  self.DefenceGameFinishedMap = {}
   local SoloTreasureInfo = DataMgr.SoloTreasure[self.DungeonId]
   if not SoloTreasureInfo then
     return
@@ -58,6 +60,11 @@ function DungeonSoloTreasure:OnNotifyServerDungeonEvent_DefenceGameBegin(Mechani
   if not DefenceGameInfo then
     return
   end
+  if self.DefenceGameFinishedMap[DefenceGamePlayId] then
+    print("ljl@DungeonSoloTreasure DefenceGameBegin rejected, DefenceGame already finished. GamePlayId:", DefenceGamePlayId, "MechanismStaticId:", MechanismStaticId)
+    self:NotifyGameModeDungeonEvent("DungeonComponentFun", "DefenceGameAlreadyFinished", DefenceGamePlayId)
+    return
+  end
   self.InDefenceGame = true
   self.DefenceContainerInfos = {}
   for _, ContainerId in pairs(DefenceGameInfo.Container or {}) do
@@ -82,6 +89,9 @@ function DungeonSoloTreasure:DefenceGameEnd(IsWin)
     return
   end
   self.InDefenceGame = false
+  if self.DefenceGamePlayId then
+    self.DefenceGameFinishedMap[self.DefenceGamePlayId] = true
+  end
   print("ljl@DungeonSoloTreasure DefenceGameEnd, IsWin: " .. tostring(IsWin))
   self:NotifyGameModeDungeonEvent("DungeonComponentFun", "DefenceGameEnd", IsWin)
   local DefenceGameInfo = DataMgr.SoloTreasureGamePlay[self.DefenceGamePlayId]

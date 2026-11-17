@@ -3,9 +3,10 @@ T.RT_1 = {210, 101}
 T.RT_2 = {215}
 T.RT_3 = {101}
 T.RT_4 = {99, 100}
-T.RT_5 = {111, 110}
-T.RT_6 = {99}
-T.RT_7 = {211}
+T.RT_5 = {7001001}
+T.RT_6 = {111, 110}
+T.RT_7 = {99}
+T.RT_8 = {211}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -73,7 +74,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Gacha_Higth",
     SubName = "UI_SHOP_SUBTAB_NAME_SPPrism",
     SubTabId = 1401,
-    TabCoin = T.RT_5,
+    TabCoin = T.RT_6,
     TabType = "Normal"
   },
   [1402] = {
@@ -81,7 +82,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Gacha_Mid",
     SubName = "UI_SHOP_SUBTAB_NAME_ReSPPrism",
     SubTabId = 1402,
-    TabCoin = T.RT_5,
+    TabCoin = T.RT_6,
     TabType = "Normal"
   },
   [1403] = {
@@ -97,7 +98,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Item_Yueshijingpei",
     SubName = "UI_SHOP_SUBTAB_NAME_YUESHIJINGPEI",
     SubTabId = 1500,
-    TabCoin = T.RT_6,
+    TabCoin = T.RT_7,
     TabType = "Normal"
   },
   [1501] = {
@@ -113,7 +114,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Item_CharPiece",
     SubName = "UI_SHOP_SUBTAB_NAME_CHARPIECE",
     SubTabId = 1502,
-    TabCoin = T.RT_6,
+    TabCoin = T.RT_7,
     TabType = "Normal"
   },
   [1503] = {
@@ -121,7 +122,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Item_Weapon",
     SubName = "UI_SHOP_SUBTAB_NAME_WEAPON",
     SubTabId = 1503,
-    TabCoin = T.RT_6,
+    TabCoin = T.RT_7,
     TabType = "Normal"
   },
   [1601] = {
@@ -169,7 +170,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Walnut_1",
     SubName = "UI_Armory_Char",
     SubTabId = 1801,
-    TabCoin = T.RT_7,
+    TabCoin = T.RT_8,
     TabType = "CharWalnut"
   },
   [1802] = {
@@ -178,7 +179,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Walnut_2",
     SubName = "UI_SHOP_SUBTAB_NAME_WEAPON",
     SubTabId = 1802,
-    TabCoin = T.RT_7,
+    TabCoin = T.RT_8,
     TabType = "WeaponWalnut"
   },
   [1803] = {
@@ -187,7 +188,7 @@ return ReadOnly("ShopTabSub", {
     ReddotNode = "Shop_Walnut_3",
     SubName = "UI_Armory_Mod",
     SubTabId = 1803,
-    TabCoin = T.RT_7,
+    TabCoin = T.RT_8,
     TabType = "ModWalnut"
   },
   [2001] = {
@@ -444,6 +445,55 @@ return ReadOnly("ShopTabSub", {
     SubName = "Event_FreeAppearance_tittle01",
     SubTabId = 100151,
     TabCoin = {224},
+    TabType = "Normal"
+  },
+  [100161] = {
+    MainTabId = 10016,
+    SubName = "UI_DNASeasonQuest_Shop",
+    SubTabId = 100161,
+    TabCoin = T.RT_4,
+    TabType = "Normal"
+  },
+  [100171] = {
+    MainTabId = 10017,
+    SubName = "UI_DNASeason_GemShop_1",
+    SubTabId = 100171,
+    TabCoin = T.RT_5,
+    TabType = "Normal"
+  },
+  [100172] = {
+    MainTabId = 10017,
+    SubName = "UI_DNASeason_GemShop_2",
+    SubTabId = 100172,
+    TabCoin = T.RT_5,
+    TabType = "Normal"
+  },
+  [100173] = {
+    MainTabId = 10017,
+    SubName = "UI_DNASeason_GemShop_3",
+    SubTabId = 100173,
+    TabCoin = T.RT_5,
+    TabType = "Normal"
+  },
+  [100174] = {
+    MainTabId = 10017,
+    SubName = "UI_DNASeason_GemShop_4",
+    SubTabId = 100174,
+    TabCoin = T.RT_5,
+    TabType = "Normal"
+  },
+  [100175] = {
+    MainTabId = 10017,
+    SubName = "UI_DNASeason_GemShop_5",
+    SubTabId = 100175,
+    TabCoin = T.RT_5,
+    TabType = "Normal"
+  },
+  [100176] = {
+    MainTabId = 10017,
+    SubName = "UI_DNASeason_GemShop_6",
+    SubTabId = 100176,
+    TabCoin = T.RT_5,
     TabType = "Normal"
   },
   [900011] = {

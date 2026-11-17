@@ -414,724 +414,740 @@ T.RT_176 = {
 }
 T.RT_177 = {14}
 T.RT_178 = {30}
-T.RT_179 = {510139, 1}
-T.RT_180 = {
-  T.RT_179
-}
+T.RT_179 = {100}
+T.RT_180 = {510139, 1}
 T.RT_181 = {
-  Impression = T.RT_180
+  T.RT_180
 }
-T.RT_182 = {15}
-T.RT_183 = {
-  PlayerLevelMin = T.RT_182
+T.RT_182 = {
+  Impression = T.RT_181
 }
+T.RT_183 = {15}
 T.RT_184 = {
+  PlayerLevelMin = T.RT_183
+}
+T.RT_185 = {16}
+T.RT_186 = {
   PlayerLevelMin = T.RT_48
 }
-T.RT_185 = {120002}
-T.RT_186 = {42}
-T.RT_187 = {120003}
-T.RT_188 = {
-  QuestChain = T.RT_187
+T.RT_187 = {120002}
+T.RT_188 = {42}
+T.RT_189 = {120003}
+T.RT_190 = {
+  QuestChain = T.RT_189
 }
-T.RT_189 = {12010101}
-T.RT_190 = {120102}
-T.RT_191 = {120103}
-T.RT_192 = {120105}
-T.RT_193 = {120104}
-T.RT_194 = {
-  QuestChain = T.RT_192
-}
-T.RT_195 = {120106}
+T.RT_191 = {12010101}
+T.RT_192 = {120102}
+T.RT_193 = {120103}
+T.RT_194 = {120105}
+T.RT_195 = {120104}
 T.RT_196 = {
-  QuestChain = T.RT_195
+  QuestChain = T.RT_194
 }
-T.RT_197 = {45}
-T.RT_198 = {120114}
-T.RT_199 = {
-  QuestChain = T.RT_198
+T.RT_197 = {120106}
+T.RT_198 = {
+  QuestChain = T.RT_197
 }
-T.RT_200 = {120202}
+T.RT_199 = {45}
+T.RT_200 = {120114}
 T.RT_201 = {
   QuestChain = T.RT_200
 }
-T.RT_202 = {12020210}
+T.RT_202 = {120202}
 T.RT_203 = {
-  Quest = T.RT_202
+  QuestChain = T.RT_202
 }
-T.RT_204 = {12020214}
+T.RT_204 = {12020210}
 T.RT_205 = {
   Quest = T.RT_204
 }
-T.RT_206 = {12020306}
+T.RT_206 = {12020214}
 T.RT_207 = {
   Quest = T.RT_206
 }
-T.RT_208 = {12020309}
+T.RT_208 = {12020306}
 T.RT_209 = {
   Quest = T.RT_208
 }
-T.RT_210 = {12020612}
+T.RT_210 = {12020309}
 T.RT_211 = {
   Quest = T.RT_210
 }
-T.RT_212 = {120302}
-T.RT_213 = {120303}
-T.RT_214 = {120305}
-T.RT_215 = {120306}
-T.RT_216 = {120307}
-T.RT_217 = {
-  QuestChain = T.RT_216
+T.RT_212 = {12020612}
+T.RT_213 = {
+  Quest = T.RT_212
 }
-T.RT_218 = {21}
-T.RT_219 = {25}
-T.RT_220 = {
-  PlayerLevelMin = T.RT_219
+T.RT_214 = {120302}
+T.RT_215 = {120303}
+T.RT_216 = {120305}
+T.RT_217 = {120306}
+T.RT_218 = {120307}
+T.RT_219 = {
+  QuestChain = T.RT_218
 }
+T.RT_220 = {120706}
 T.RT_221 = {
+  QuestChain = T.RT_220
+}
+T.RT_222 = {21}
+T.RT_223 = {25}
+T.RT_224 = {
+  PlayerLevelMin = T.RT_223
+}
+T.RT_225 = {
   PlayerLevelMin = T.RT_178
 }
-T.RT_222 = {35}
-T.RT_223 = {
-  PlayerLevelMin = T.RT_222
+T.RT_226 = {35}
+T.RT_227 = {
+  PlayerLevelMin = T.RT_226
 }
-T.RT_224 = {40}
-T.RT_225 = {
-  PlayerLevelMin = T.RT_224
+T.RT_228 = {40}
+T.RT_229 = {
+  PlayerLevelMin = T.RT_228
 }
-T.RT_226 = {
-  PlayerLevelMin = T.RT_197
-}
-T.RT_227 = {55}
-T.RT_228 = {
-  PlayerLevelMin = T.RT_227
-}
-T.RT_229 = {200104}
 T.RT_230 = {
-  QuestChain = T.RT_229
+  PlayerLevelMin = T.RT_199
 }
-T.RT_231 = {200101}
-T.RT_232 = {1001, 1}
-T.RT_233 = {20021301}
-T.RT_234 = {200215}
-T.RT_235 = {200225}
-T.RT_236 = {200237}
-T.RT_237 = {-1, 0}
-T.RT_238 = {
-  T.RT_237
+T.RT_231 = {55}
+T.RT_232 = {
+  PlayerLevelMin = T.RT_231
 }
-T.RT_239 = {200401}
-T.RT_240 = {
-  QuestChain = T.RT_239
+T.RT_233 = {200104}
+T.RT_234 = {
+  QuestChain = T.RT_233
 }
-T.RT_241 = {200402}
+T.RT_235 = {200101}
+T.RT_236 = {1001, 1}
+T.RT_237 = {20021301}
+T.RT_238 = {200215}
+T.RT_239 = {200225}
+T.RT_240 = {200237}
+T.RT_241 = {-1, 0}
 T.RT_242 = {
-  QuestChain = T.RT_241
+  T.RT_241
 }
-T.RT_243 = {"T"}
-T.RT_244 = {10010306}
-T.RT_245 = {20000601}
+T.RT_243 = {200401}
+T.RT_244 = {
+  QuestChain = T.RT_243
+}
+T.RT_245 = {200402}
 T.RT_246 = {
-  DialogueHasRead = T.RT_245
+  QuestChain = T.RT_245
 }
-T.RT_247 = {10110201}
-T.RT_248 = {
-  DialogueHasRead = T.RT_247
-}
-T.RT_249 = {10110801}
+T.RT_247 = {"T"}
+T.RT_248 = {10010306}
+T.RT_249 = {20000601}
 T.RT_250 = {
   DialogueHasRead = T.RT_249
 }
-T.RT_251 = {10101601}
+T.RT_251 = {10110201}
 T.RT_252 = {
   DialogueHasRead = T.RT_251
 }
-T.RT_253 = {10102601}
+T.RT_253 = {10110801}
 T.RT_254 = {
   DialogueHasRead = T.RT_253
 }
-T.RT_255 = {10105401}
+T.RT_255 = {10101601}
 T.RT_256 = {
   DialogueHasRead = T.RT_255
 }
-T.RT_257 = {12011414}
+T.RT_257 = {10102601}
 T.RT_258 = {
-  Quest = T.RT_257
+  DialogueHasRead = T.RT_257
 }
-T.RT_259 = {10033953}
+T.RT_259 = {10105401}
 T.RT_260 = {
   DialogueHasRead = T.RT_259
 }
-T.RT_261 = {120706}
+T.RT_261 = {12011414}
 T.RT_262 = {
-  QuestChain = T.RT_261
+  Quest = T.RT_261
 }
-T.RT_263 = {11012811}
+T.RT_263 = {10033953}
 T.RT_264 = {
   DialogueHasRead = T.RT_263
 }
-T.RT_265 = {11010904}
-T.RT_266 = {11010516}
-T.RT_267 = {10049302}
-T.RT_268 = {
-  DialogueHasRead = T.RT_267
+T.RT_265 = {11012811}
+T.RT_266 = {
+  DialogueHasRead = T.RT_265
 }
-T.RT_269 = {11017001}
-T.RT_270 = {11010906}
-T.RT_271 = {
-  DialogueHasRead = T.RT_269,
-  Quest = T.RT_270
+T.RT_267 = {11010904}
+T.RT_268 = {11010516}
+T.RT_269 = {10049302}
+T.RT_270 = {
+  DialogueHasRead = T.RT_269
 }
-T.RT_272 = {11015301}
+T.RT_271 = {11017001}
+T.RT_272 = {11010906}
 T.RT_273 = {
-  DialogueHasRead = T.RT_272
+  DialogueHasRead = T.RT_271,
+  Quest = T.RT_272
 }
-T.RT_274 = {11011501}
+T.RT_274 = {11015301}
 T.RT_275 = {
   DialogueHasRead = T.RT_274
 }
-T.RT_276 = {10033914}
+T.RT_276 = {11011501}
 T.RT_277 = {
   DialogueHasRead = T.RT_276
 }
-T.RT_278 = {10032101}
+T.RT_278 = {10033914}
 T.RT_279 = {
   DialogueHasRead = T.RT_278
 }
-T.RT_280 = {10036801}
+T.RT_280 = {10032101}
 T.RT_281 = {
   DialogueHasRead = T.RT_280
 }
-T.RT_282 = {10030512}
+T.RT_282 = {10036801}
 T.RT_283 = {
-  Quest = T.RT_282
+  DialogueHasRead = T.RT_282
 }
-T.RT_284 = {1011, 1}
-T.RT_285 = {1021, 1}
-T.RT_286 = {12000308}
-T.RT_287 = {
-  Quest = T.RT_286
+T.RT_284 = {10030512}
+T.RT_285 = {
+  Quest = T.RT_284
 }
-T.RT_288 = {12010801}
+T.RT_286 = {1011, 1}
+T.RT_287 = {1021, 1}
+T.RT_288 = {12000308}
 T.RT_289 = {
-  DialogueHasRead = T.RT_288
+  Quest = T.RT_288
 }
-T.RT_290 = {12010201}
+T.RT_290 = {12010801}
 T.RT_291 = {
   DialogueHasRead = T.RT_290
 }
-T.RT_292 = {12010429}
+T.RT_292 = {12010201}
 T.RT_293 = {
   DialogueHasRead = T.RT_292
 }
-T.RT_294 = {12012001}
+T.RT_294 = {12010429}
 T.RT_295 = {
   DialogueHasRead = T.RT_294
 }
-T.RT_296 = {12013501}
+T.RT_296 = {12012001}
 T.RT_297 = {
   DialogueHasRead = T.RT_296
 }
-T.RT_298 = {12013101}
+T.RT_298 = {12013501}
 T.RT_299 = {
   DialogueHasRead = T.RT_298
 }
-T.RT_300 = {1031, 1}
-T.RT_301 = {10010102}
-T.RT_302 = {
-  Quest = T.RT_301
+T.RT_300 = {12013101}
+T.RT_301 = {
+  DialogueHasRead = T.RT_300
 }
-T.RT_303 = {
-  Quest = T.RT_244
+T.RT_302 = {1031, 1}
+T.RT_303 = {10010102}
+T.RT_304 = {
+  Quest = T.RT_303
 }
-T.RT_304 = {11010101}
-T.RT_305 = {1041, 1}
-T.RT_306 = {1051, 1}
-T.RT_307 = {
+T.RT_305 = {
+  Quest = T.RT_248
+}
+T.RT_306 = {11010101}
+T.RT_307 = {1041, 1}
+T.RT_308 = {1051, 1}
+T.RT_309 = {
   QuestChain = T.RT_15
 }
-T.RT_308 = {
+T.RT_310 = {
+  RiftNormalLayers = T.RT_178,
+  RiftRankLayers = T.RT_178
+}
+T.RT_311 = {80}
+T.RT_312 = {104}
+T.RT_313 = {108}
+T.RT_314 = {112}
+T.RT_315 = {116}
+T.RT_316 = {120}
+T.RT_317 = {124}
+T.RT_318 = {128}
+T.RT_319 = {132}
+T.RT_320 = {136}
+T.RT_321 = {
   PlayerLevelMin = T.RT_64,
   QuestChain = T.RT_38
 }
-T.RT_309 = {
+T.RT_322 = {
   PlayerLevelMin = T.RT_64,
   QuestChain = T.RT_35
 }
-T.RT_310 = {10020305}
-T.RT_311 = {10100401}
-T.RT_312 = {
-  DialogueHasRead = T.RT_311
-}
-T.RT_313 = {10104001}
-T.RT_314 = {
-  DialogueHasRead = T.RT_313
-}
-T.RT_315 = {10020403}
-T.RT_316 = {12010310}
-T.RT_317 = {12014001}
-T.RT_318 = {
-  DialogueHasRead = T.RT_317
-}
-T.RT_319 = {
-  90103,
-  1,
-  1
-}
-T.RT_320 = {
-  T.RT_319
-}
-T.RT_321 = {
-  DungeonComplete = T.RT_320
-}
-T.RT_322 = {12010227}
-T.RT_323 = {
-  DialogueHasRead = T.RT_322
-}
-T.RT_324 = {12010401}
+T.RT_323 = {10020305}
+T.RT_324 = {10100401}
 T.RT_325 = {
   DialogueHasRead = T.RT_324
 }
-T.RT_326 = {12010508}
+T.RT_326 = {10104001}
 T.RT_327 = {
   DialogueHasRead = T.RT_326
 }
-T.RT_328 = {12010301}
-T.RT_329 = {
-  DialogueHasRead = T.RT_328
-}
-T.RT_330 = {12013201}
+T.RT_328 = {10020403}
+T.RT_329 = {12010310}
+T.RT_330 = {12014001}
 T.RT_331 = {
   DialogueHasRead = T.RT_330
 }
 T.RT_332 = {
-  90305,
+  90103,
   1,
   1
 }
 T.RT_333 = {
+  T.RT_332
+}
+T.RT_334 = {
+  DungeonComplete = T.RT_333
+}
+T.RT_335 = {12010227}
+T.RT_336 = {
+  DialogueHasRead = T.RT_335
+}
+T.RT_337 = {12010401}
+T.RT_338 = {
+  DialogueHasRead = T.RT_337
+}
+T.RT_339 = {12010508}
+T.RT_340 = {
+  DialogueHasRead = T.RT_339
+}
+T.RT_341 = {12010301}
+T.RT_342 = {
+  DialogueHasRead = T.RT_341
+}
+T.RT_343 = {12013201}
+T.RT_344 = {
+  DialogueHasRead = T.RT_343
+}
+T.RT_345 = {
+  90305,
+  1,
+  1
+}
+T.RT_346 = {
   90306,
   1,
   1
 }
-T.RT_334 = {
+T.RT_347 = {
   90307,
   1,
   1
 }
-T.RT_335 = {
+T.RT_348 = {
   ConstantBool = T.RT_4
 }
-T.RT_336 = {400128, 100208}
-T.RT_337 = {
-  QuestChain = T.RT_336
+T.RT_349 = {400128, 100208}
+T.RT_350 = {
+  QuestChain = T.RT_349
 }
-T.RT_338 = {400128, 100307}
-T.RT_339 = {
-  QuestChain = T.RT_338
+T.RT_351 = {400128, 100307}
+T.RT_352 = {
+  QuestChain = T.RT_351
 }
-T.RT_340 = {10010308}
-T.RT_341 = {10020101}
-T.RT_342 = {
+T.RT_353 = {10010308}
+T.RT_354 = {10020101}
+T.RT_355 = {
   PlayerLevelMin = T.RT_64,
-  Quest = T.RT_341
+  Quest = T.RT_354
 }
-T.RT_343 = {
+T.RT_356 = {
   "Resource",
   41014,
   1
 }
-T.RT_344 = {
+T.RT_357 = {
   "Resource",
   41017,
   1
 }
-T.RT_345 = {
+T.RT_358 = {
   "Resource",
   41018,
   1
 }
-T.RT_346 = {
+T.RT_359 = {
   "Resource",
   41020,
   1
 }
-T.RT_347 = {
+T.RT_360 = {
   "Resource",
   41021,
   1
 }
-T.RT_348 = {
+T.RT_361 = {
   "Resource",
   41022,
   1
 }
-T.RT_349 = {
+T.RT_362 = {
   "Resource",
   41032,
   1
 }
-T.RT_350 = {
+T.RT_363 = {
   "Resource",
   41040,
   1
 }
-T.RT_351 = {
+T.RT_364 = {
   "Resource",
   41041,
   1
 }
-T.RT_352 = {
-  T.RT_343,
-  T.RT_344,
-  T.RT_345,
-  T.RT_346,
-  T.RT_347,
-  T.RT_348,
-  T.RT_349,
-  T.RT_350,
-  T.RT_351
+T.RT_365 = {
+  T.RT_356,
+  T.RT_357,
+  T.RT_358,
+  T.RT_359,
+  T.RT_360,
+  T.RT_361,
+  T.RT_362,
+  T.RT_363,
+  T.RT_364
 }
-T.RT_353 = {
-  HaveItem = T.RT_352
+T.RT_366 = {
+  HaveItem = T.RT_365
 }
-T.RT_354 = {
+T.RT_367 = {
   "Resource",
   41051,
   1
 }
-T.RT_355 = {
+T.RT_368 = {
   "Resource",
   41054,
   1
 }
-T.RT_356 = {
+T.RT_369 = {
   "Resource",
   41055,
   1
 }
-T.RT_357 = {
+T.RT_370 = {
   "Resource",
   41058,
   1
 }
-T.RT_358 = {
+T.RT_371 = {
   "Resource",
   41062,
   1
 }
-T.RT_359 = {
+T.RT_372 = {
   "Resource",
   41063,
   1
 }
-T.RT_360 = {
+T.RT_373 = {
   "Resource",
   41064,
   1
 }
-T.RT_361 = {
+T.RT_374 = {
   "Resource",
   41067,
   1
 }
-T.RT_362 = {
+T.RT_375 = {
   "Resource",
   41068,
   1
 }
-T.RT_363 = {
+T.RT_376 = {
   "Resource",
   41069,
   1
 }
-T.RT_364 = {
+T.RT_377 = {
   "Resource",
   41070,
   1
 }
-T.RT_365 = {
+T.RT_378 = {
   "Resource",
   41071,
   1
 }
-T.RT_366 = {12010113}
-T.RT_367 = {
-  DialogueHasRead = T.RT_366
+T.RT_379 = {12010113}
+T.RT_380 = {
+  DialogueHasRead = T.RT_379
 }
-T.RT_368 = {12010601}
-T.RT_369 = {
-  DialogueHasRead = T.RT_368
+T.RT_381 = {12010601}
+T.RT_382 = {
+  DialogueHasRead = T.RT_381
 }
-T.RT_370 = {
+T.RT_383 = {
   "Resource",
   41072,
   1
 }
-T.RT_371 = {
+T.RT_384 = {
   "Resource",
   41073,
   1
 }
-T.RT_372 = {
+T.RT_385 = {
   "Resource",
   41074,
   1
 }
-T.RT_373 = {10010106}
-T.RT_374 = {
-  PlayerLevelMin = T.RT_64,
-  Quest = T.RT_373
-}
-T.RT_375 = {10020704}
-T.RT_376 = {10031210}
-T.RT_377 = {
-  DialogueHasRead = T.RT_376
-}
-T.RT_378 = {12010001}
-T.RT_379 = {
-  DialogueHasRead = T.RT_378
-}
-T.RT_380 = {10046513}
-T.RT_381 = {
-  DialogueHasRead = T.RT_380
-}
-T.RT_382 = {10020108}
-T.RT_383 = {
-  PlayerLevelMin = T.RT_64,
-  Quest = T.RT_382
-}
-T.RT_384 = {12040603}
-T.RT_385 = {
-  DialogueHasRead = T.RT_384
-}
-T.RT_386 = {11017101}
+T.RT_386 = {10010106}
 T.RT_387 = {
-  DialogueHasRead = T.RT_386
+  PlayerLevelMin = T.RT_64,
+  Quest = T.RT_386
 }
-T.RT_388 = {-1}
-T.RT_389 = {
-  EquipPetId = T.RT_388
-}
+T.RT_388 = {10020704}
+T.RT_389 = {10031210}
 T.RT_390 = {
+  DialogueHasRead = T.RT_389
+}
+T.RT_391 = {12010001}
+T.RT_392 = {
+  DialogueHasRead = T.RT_391
+}
+T.RT_393 = {10046513}
+T.RT_394 = {
+  DialogueHasRead = T.RT_393
+}
+T.RT_395 = {10020108}
+T.RT_396 = {
+  PlayerLevelMin = T.RT_64,
+  Quest = T.RT_395
+}
+T.RT_397 = {12040603}
+T.RT_398 = {
+  DialogueHasRead = T.RT_397
+}
+T.RT_399 = {11017101}
+T.RT_400 = {
+  DialogueHasRead = T.RT_399
+}
+T.RT_401 = {-1}
+T.RT_402 = {
+  EquipPetId = T.RT_401
+}
+T.RT_403 = {
   PlayerLevelMin = T.RT_134,
   QuestChain = T.RT_35
 }
-T.RT_391 = {0}
-T.RT_392 = {
+T.RT_404 = {0}
+T.RT_405 = {
   QuestChain = T.RT_44,
   SubRegionType = T.RT_3
 }
-T.RT_393 = {200236}
-T.RT_394 = {
+T.RT_406 = {200236}
+T.RT_407 = {
   PlayerLevelMin = T.RT_64,
-  QuestChain = T.RT_393
+  QuestChain = T.RT_406
 }
-T.RT_395 = {
+T.RT_408 = {
   PlayerLevelMin = T.RT_72,
-  QuestChain = T.RT_236
+  QuestChain = T.RT_240
 }
-T.RT_396 = {
+T.RT_409 = {
   "Blessing",
   2,
   3
 }
-T.RT_397 = {
-  T.RT_396
+T.RT_410 = {
+  T.RT_409
 }
-T.RT_398 = {
-  RougeLikeGroupMin = T.RT_397
+T.RT_411 = {
+  RougeLikeGroupMin = T.RT_410
 }
-T.RT_399 = {"Blessing", 602}
-T.RT_400 = {"Blessing", 603}
-T.RT_401 = {
+T.RT_412 = {"Blessing", 602}
+T.RT_413 = {"Blessing", 603}
+T.RT_414 = {
   "Blessing",
   6,
   3
 }
-T.RT_402 = {
+T.RT_415 = {
   "Blessing",
   4,
   3
 }
-T.RT_403 = {103, "T"}
-T.RT_404 = {
-  T.RT_403
+T.RT_416 = {103, "T"}
+T.RT_417 = {
+  T.RT_416
 }
-T.RT_405 = {104, "T"}
-T.RT_406 = {
-  T.RT_405
+T.RT_418 = {104, "T"}
+T.RT_419 = {
+  T.RT_418
 }
-T.RT_407 = {
+T.RT_420 = {
   RougeLikePassRoom = T.RT_90
 }
-T.RT_408 = {
+T.RT_421 = {
   "Blessing",
   1,
   3
 }
-T.RT_409 = {105, "T"}
-T.RT_410 = {
-  T.RT_409
+T.RT_422 = {105, "T"}
+T.RT_423 = {
+  T.RT_422
 }
-T.RT_411 = {101, "T"}
-T.RT_412 = {
-  T.RT_411
+T.RT_424 = {101, "T"}
+T.RT_425 = {
+  T.RT_424
 }
-T.RT_413 = {
-  RougeLikeDifficulty = T.RT_412
+T.RT_426 = {
+  RougeLikeDifficulty = T.RT_425
 }
-T.RT_414 = {102, "T"}
-T.RT_415 = {
+T.RT_427 = {102, "T"}
+T.RT_428 = {
   "Blessing",
   5,
   3
 }
-T.RT_416 = {
+T.RT_429 = {
   "Blessing",
   7,
   3
 }
-T.RT_417 = {
+T.RT_430 = {
   RougeLikePassRoom = T.RT_170
 }
-T.RT_418 = {
+T.RT_431 = {
   "Blessing",
   3,
   3
 }
-T.RT_419 = {101}
-T.RT_420 = {
-  RougeLikeComplete = T.RT_419
+T.RT_432 = {101}
+T.RT_433 = {
+  RougeLikeComplete = T.RT_432
 }
-T.RT_421 = {106, "T"}
-T.RT_422 = {
-  T.RT_421
+T.RT_434 = {106, "T"}
+T.RT_435 = {
+  T.RT_434
 }
-T.RT_423 = {106}
-T.RT_424 = {
-  RougeLikeComplete = T.RT_423
+T.RT_436 = {106}
+T.RT_437 = {
+  RougeLikeComplete = T.RT_436
 }
-T.RT_425 = {
-  RougeLikePreRoom = T.RT_419
+T.RT_438 = {
+  RougeLikePreRoom = T.RT_432
 }
-T.RT_426 = {
+T.RT_439 = {
   100004,
   20000101,
   "F"
 }
-T.RT_427 = {
-  T.RT_426
+T.RT_440 = {
+  T.RT_439
 }
-T.RT_428 = {
-  RougeLikeManual = T.RT_427
+T.RT_441 = {
+  RougeLikeManual = T.RT_440
 }
-T.RT_429 = {
+T.RT_442 = {
   RougeLikePassRoom = T.RT_127
 }
-T.RT_430 = {
+T.RT_443 = {
   RougeLikePassRoom = T.RT_173
 }
-T.RT_431 = {1101}
-T.RT_432 = {
-  CurrentCharId = T.RT_431
-}
-T.RT_433 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_29
-}
-T.RT_434 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_35
-}
-T.RT_435 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_38
-}
-T.RT_436 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_153
-}
-T.RT_437 = {100208, 200103}
-T.RT_438 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_437
-}
-T.RT_439 = {100103, 200103}
-T.RT_440 = {110109, 200103}
-T.RT_441 = {100203, 200103}
-T.RT_442 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_441
-}
-T.RT_443 = {100307, 200103}
-T.RT_444 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_234
-}
+T.RT_444 = {1101}
 T.RT_445 = {
-  PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_49
+  CurrentCharId = T.RT_444
 }
 T.RT_446 = {
   PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_195
+  QuestChain = T.RT_29
 }
 T.RT_447 = {
   PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_57
+  QuestChain = T.RT_35
 }
 T.RT_448 = {
   PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_60
+  QuestChain = T.RT_38
 }
 T.RT_449 = {
   PlayerLevelMin = T.RT_36,
-  QuestChain = T.RT_168
+  QuestChain = T.RT_153
 }
-T.RT_450 = {40011106}
+T.RT_450 = {100208, 200103}
 T.RT_451 = {
-  "2025-12-25 10:00:00"
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_450
 }
-T.RT_452 = {
-  "2026-01-20 05:00:00"
-}
-T.RT_453 = {400111}
-T.RT_454 = {
-  QuestChain = T.RT_453,
-  TimeArrived = T.RT_451
-}
+T.RT_452 = {100103, 200103}
+T.RT_453 = {110109, 200103}
+T.RT_454 = {100203, 200103}
 T.RT_455 = {
-  TimeArrived = T.RT_452
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_454
 }
-T.RT_456 = {
-  "2025-12-30 04:55:00"
-}
+T.RT_456 = {100307, 200103}
 T.RT_457 = {
-  "2026-01-04 04:55:00"
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_238
 }
 T.RT_458 = {
-  "2026-01-09 04:55:00"
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_49
 }
 T.RT_459 = {
-  "2026-01-14 04:55:00"
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_197
 }
 T.RT_460 = {
-  "2026-01-19 04:55:00"
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_57
 }
 T.RT_461 = {
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_60
+}
+T.RT_462 = {
+  PlayerLevelMin = T.RT_36,
+  QuestChain = T.RT_168
+}
+T.RT_463 = {40011106}
+T.RT_464 = {
+  "2025-12-25 10:00:00"
+}
+T.RT_465 = {
+  "2026-01-20 05:00:00"
+}
+T.RT_466 = {400111}
+T.RT_467 = {
+  QuestChain = T.RT_466,
+  TimeArrived = T.RT_464
+}
+T.RT_468 = {
+  TimeArrived = T.RT_465
+}
+T.RT_469 = {
+  "2025-12-30 04:55:00"
+}
+T.RT_470 = {
+  "2026-01-04 04:55:00"
+}
+T.RT_471 = {
+  "2026-01-09 04:55:00"
+}
+T.RT_472 = {
+  "2026-01-14 04:55:00"
+}
+T.RT_473 = {
+  "2026-01-19 04:55:00"
+}
+T.RT_474 = {
   1,
   2,
   3,
   4,
   5
 }
-T.RT_462 = {
-  ModArchiveReward = T.RT_461
+T.RT_475 = {
+  ModArchiveReward = T.RT_474
 }
-T.RT_463 = {1, 1}
-T.RT_464 = {
-  T.RT_463
+T.RT_476 = {1, 1}
+T.RT_477 = {
+  T.RT_476
 }
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
@@ -1185,7 +1201,7 @@ return ReadOnly("Condition", {
     ConditionId = 6,
     ConditionLogic = "AND",
     ConditionMap = {
-      InStoryMode = T.RT_243
+      InStoryMode = T.RT_247
     },
     Remark = "剧情模式显示"
   },
@@ -1237,7 +1253,7 @@ return ReadOnly("Condition", {
   [25] = {
     ConditionId = 25,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_307,
+    ConditionMap = T.RT_309,
     Remark = "区域地图回到据点按钮解锁条件"
   },
   [26] = {
@@ -1249,7 +1265,7 @@ return ReadOnly("Condition", {
   [27] = {
     ConditionId = 27,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_307,
+    ConditionMap = T.RT_309,
     Remark = "区域地图据点界面解锁"
   },
   [30] = {
@@ -1270,21 +1286,21 @@ return ReadOnly("Condition", {
   [33] = {
     ConditionId = 33,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_335,
+    ConditionMap = T.RT_348,
     Remark = "跳板解锁条件"
   },
   [98] = {
     ConditionId = 98,
     ConditionLogic = "AND",
     ConditionMap = {
-      ConstantBool = T.RT_243
+      ConstantBool = T.RT_247
     },
     Remark = "恒定真条件"
   },
   [99] = {
     ConditionId = 99,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_335,
+    ConditionMap = T.RT_348,
     Remark = "恒定假条件"
   },
   [101] = {
@@ -1410,7 +1426,7 @@ return ReadOnly("Condition", {
   [115] = {
     ConditionId = 115,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_183,
+    ConditionMap = T.RT_184,
     ConditionText = "Condition_Toast_PlayerLv_15",
     Remark = "解锁玩家等级15"
   },
@@ -1418,7 +1434,7 @@ return ReadOnly("Condition", {
     ConditionId = 116,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerLevelMin = {16}
+      PlayerLevelMin = T.RT_185
     },
     ConditionText = "Condition_Toast_PlayerLv_16",
     Remark = "解锁玩家等级16"
@@ -1453,7 +1469,7 @@ return ReadOnly("Condition", {
   [120] = {
     ConditionId = 120,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_184,
+    ConditionMap = T.RT_186,
     ConditionText = "Condition_Toast_PlayerLv_20",
     Remark = "解锁玩家等级20"
   },
@@ -1461,7 +1477,7 @@ return ReadOnly("Condition", {
     ConditionId = 121,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerLevelMin = T.RT_218
+      PlayerLevelMin = T.RT_222
     },
     ConditionText = "Condition_Toast_PlayerLv_21",
     Remark = "解锁玩家等级21"
@@ -1496,7 +1512,7 @@ return ReadOnly("Condition", {
   [125] = {
     ConditionId = 125,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_220,
+    ConditionMap = T.RT_224,
     ConditionText = "Condition_Toast_PlayerLv_25",
     Remark = "解锁玩家等级25"
   },
@@ -1539,7 +1555,7 @@ return ReadOnly("Condition", {
   [130] = {
     ConditionId = 130,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_221,
+    ConditionMap = T.RT_225,
     ConditionText = "Condition_Toast_PlayerLv_30",
     Remark = "解锁玩家等级30"
   },
@@ -1582,7 +1598,7 @@ return ReadOnly("Condition", {
   [135] = {
     ConditionId = 135,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_223,
+    ConditionMap = T.RT_227,
     ConditionText = "Condition_Toast_PlayerLv_35",
     Remark = "解锁玩家等级35"
   },
@@ -1625,7 +1641,7 @@ return ReadOnly("Condition", {
   [140] = {
     ConditionId = 140,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_225,
+    ConditionMap = T.RT_229,
     ConditionText = "Condition_Toast_PlayerLv_40",
     Remark = "解锁玩家等级40"
   },
@@ -1642,7 +1658,7 @@ return ReadOnly("Condition", {
     ConditionId = 142,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerLevelMin = T.RT_186
+      PlayerLevelMin = T.RT_188
     },
     ConditionText = "Condition_Toast_PlayerLv_42",
     Remark = "解锁玩家等级42"
@@ -1668,7 +1684,7 @@ return ReadOnly("Condition", {
   [145] = {
     ConditionId = 145,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_226,
+    ConditionMap = T.RT_230,
     ConditionText = "Condition_Toast_PlayerLv_45",
     Remark = "解锁玩家等级45"
   },
@@ -1756,7 +1772,7 @@ return ReadOnly("Condition", {
   [155] = {
     ConditionId = 155,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_228,
+    ConditionMap = T.RT_232,
     ConditionText = "Condition_Toast_PlayerLv_55",
     Remark = "解锁玩家等级55"
   },
@@ -1822,35 +1838,35 @@ return ReadOnly("Condition", {
   [220] = {
     ConditionId = 220,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_184,
+    ConditionMap = T.RT_186,
     ConditionText = "Condition_Toast_PlayerLv_ModGuideBook_20",
     Remark = "魔之楔手册揭晓等级20"
   },
   [225] = {
     ConditionId = 225,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_220,
+    ConditionMap = T.RT_224,
     ConditionText = "Condition_Toast_PlayerLv_ModGuideBook_25",
     Remark = "魔之楔手册揭晓等级25"
   },
   [230] = {
     ConditionId = 230,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_221,
+    ConditionMap = T.RT_225,
     ConditionText = "Condition_Toast_PlayerLv_ModGuideBook_30",
     Remark = "魔之楔手册揭晓等级30"
   },
   [235] = {
     ConditionId = 235,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_223,
+    ConditionMap = T.RT_227,
     ConditionText = "Condition_Toast_PlayerLv_ModGuideBook_35",
     Remark = "魔之楔手册揭晓等级35"
   },
   [240] = {
     ConditionId = 240,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_225,
+    ConditionMap = T.RT_229,
     ConditionText = "Condition_Toast_PlayerLv_ModGuideBook_40",
     Remark = "魔之楔手册揭晓等级40"
   },
@@ -1970,43 +1986,43 @@ return ReadOnly("Condition", {
   [325] = {
     ConditionId = 325,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_188,
+    ConditionMap = T.RT_190,
     Remark = "烟津渡解锁条件"
   },
   [326] = {
     ConditionId = 326,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_209,
+    ConditionMap = T.RT_211,
     Remark = "山外山解锁条件"
   },
   [327] = {
     ConditionId = 327,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_207,
+    ConditionMap = T.RT_209,
     Remark = "皓京主城解锁条件"
   },
   [328] = {
     ConditionId = 328,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_211,
+    ConditionMap = T.RT_213,
     Remark = "太虚陵解锁条件"
   },
   [329] = {
     ConditionId = 329,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_201,
+    ConditionMap = T.RT_203,
     Remark = "由来巷解锁条件"
   },
   [330] = {
     ConditionId = 330,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_205,
+    ConditionMap = T.RT_207,
     Remark = "执律阁内部解锁条件"
   },
   [331] = {
     ConditionId = 331,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_203,
+    ConditionMap = T.RT_205,
     Remark = "允许玩家从执律阁内出去条件"
   },
   [332] = {
@@ -3494,13 +3510,13 @@ return ReadOnly("Condition", {
   [1142] = {
     ConditionId = 1142,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_181,
+    ConditionMap = T.RT_182,
     Remark = "余下个人小传"
   },
   [1143] = {
     ConditionId = 1143,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_181,
+    ConditionMap = T.RT_182,
     Remark = "董筑个人小传"
   },
   [1144] = {
@@ -4038,7 +4054,7 @@ return ReadOnly("Condition", {
   [2001] = {
     ConditionId = 2001,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_230,
+    ConditionMap = T.RT_234,
     ConditionText = "Condition_Toast_HardBossUnlock",
     Remark = "梦魇残声-BossXibi难度1解锁"
   },
@@ -4054,7 +4070,7 @@ return ReadOnly("Condition", {
         }
       },
       HardBossComplete = {
-        T.RT_232
+        T.RT_236
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -4135,7 +4151,7 @@ return ReadOnly("Condition", {
   [2011] = {
     ConditionId = 2011,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_230,
+    ConditionMap = T.RT_234,
     ConditionText = "Condition_Toast_HardBossUnlock",
     Remark = "梦魇残声-BossShijingzhe难度1解锁"
   },
@@ -4151,7 +4167,7 @@ return ReadOnly("Condition", {
         }
       },
       HardBossComplete = {
-        T.RT_284
+        T.RT_286
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -4248,7 +4264,7 @@ return ReadOnly("Condition", {
         }
       },
       HardBossComplete = {
-        T.RT_285
+        T.RT_287
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -4352,7 +4368,7 @@ return ReadOnly("Condition", {
         }
       },
       HardBossComplete = {
-        T.RT_300
+        T.RT_302
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -4456,7 +4472,7 @@ return ReadOnly("Condition", {
         }
       },
       HardBossComplete = {
-        T.RT_305
+        T.RT_307
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -4546,12 +4562,12 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       HardBossComplete = {
-        T.RT_232,
-        T.RT_284,
-        T.RT_285,
-        T.RT_300,
-        T.RT_305,
-        T.RT_306
+        T.RT_236,
+        T.RT_286,
+        T.RT_287,
+        T.RT_302,
+        T.RT_307,
+        T.RT_308
       }
     },
     ConditionText = "UI_Locked_Des_HardBoss",
@@ -4576,7 +4592,7 @@ return ReadOnly("Condition", {
         }
       },
       HardBossComplete = {
-        T.RT_306
+        T.RT_308
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -4872,21 +4888,21 @@ return ReadOnly("Condition", {
   [3001] = {
     ConditionId = 3001,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_308,
+    ConditionMap = T.RT_321,
     ConditionText = "UI_COMMONPOP_TITLE_100058",
     Remark = "高级副本入口解锁条件"
   },
   [3002] = {
     ConditionId = 3002,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_308,
+    ConditionMap = T.RT_321,
     ConditionText = "UI_COMMONPOP_TITLE_100058",
     Remark = "中级副本入口解锁条件"
   },
   [3003] = {
     ConditionId = 3003,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_309,
+    ConditionMap = T.RT_322,
     ConditionText = "UI_COMMONPOP_TITLE_100058",
     Remark = "低级副本入口解锁条件"
   },
@@ -4994,7 +5010,7 @@ return ReadOnly("Condition", {
   [3021] = {
     ConditionId = 3021,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_321,
+    ConditionMap = T.RT_334,
     ConditionText = "Condition_Toast_HardBossUnlock",
     Remark = "副本-扼守50级解锁条件"
   },
@@ -5113,7 +5129,7 @@ return ReadOnly("Condition", {
           1,
           1
         },
-        T.RT_332
+        T.RT_345
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -5124,8 +5140,8 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DungeonComplete = {
-        T.RT_333,
-        T.RT_334
+        T.RT_346,
+        T.RT_347
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -5556,7 +5572,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       DungeonComplete = {
-        T.RT_332
+        T.RT_345
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -5567,7 +5583,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       DungeonComplete = {
-        T.RT_333
+        T.RT_346
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -5578,7 +5594,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       DungeonComplete = {
-        T.RT_334
+        T.RT_347
       }
     },
     ConditionText = "Condition_Toast_HardBossUnlock",
@@ -5647,7 +5663,7 @@ return ReadOnly("Condition", {
   [3111] = {
     ConditionId = 3111,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_321,
+    ConditionMap = T.RT_334,
     ConditionText = "Condition_Toast_HardBossUnlock",
     Remark = "副本-防御2时间-40级解锁条件"
   },
@@ -6086,7 +6102,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_64,
-      Quest = T.RT_340
+      Quest = T.RT_353
     },
     ConditionText = "UI_Locked_Des_Armory",
     Remark = "军械库解锁条件"
@@ -6103,34 +6119,34 @@ return ReadOnly("Condition", {
   [4030] = {
     ConditionId = 4030,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_342,
+    ConditionMap = T.RT_355,
     ConditionText = "UI_Locked_Des_Shop",
     Remark = "商城解锁条件"
   },
   [4040] = {
     ConditionId = 4040,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_342,
+    ConditionMap = T.RT_355,
     ConditionText = "UI_Locked_Des_Gacha",
     Remark = "抽卡系统解锁条件"
   },
   [4041] = {
     ConditionId = 4041,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_342,
+    ConditionMap = T.RT_355,
     Remark = "全部卡池解锁条件"
   },
   [4050] = {
     ConditionId = 4050,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_374,
+    ConditionMap = T.RT_387,
     ConditionText = "UI_Locked_Des_Map",
     Remark = "大地图与传送解锁条件"
   },
   [4060] = {
     ConditionId = 4060,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_Invite",
     Remark = "看板娘解锁条件"
   },
@@ -6154,28 +6170,28 @@ return ReadOnly("Condition", {
   [4090] = {
     ConditionId = 4090,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_389,
+    ConditionMap = T.RT_402,
     ConditionText = "UI_Locked_Des_SupportSkill",
     Remark = "宠物系统解锁条件"
   },
   [4100] = {
     ConditionId = 4100,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_Mail",
     Remark = "邮箱解锁条件"
   },
   [4110] = {
     ConditionId = 4110,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_Play",
     Remark = "玩法入口解锁条件"
   },
   [4120] = {
     ConditionId = 4120,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_230,
+    ConditionMap = T.RT_234,
     ConditionText = "UI_Locked_Des_HardBoss",
     Remark = "梦魇残声系统解锁-仅限前三个boss"
   },
@@ -6194,7 +6210,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_64,
-      QuestChain = T.RT_231
+      QuestChain = T.RT_235
     },
     ConditionText = "UI_Locked_Des_BattleWheel",
     Remark = "战斗轮盘解锁条件"
@@ -6202,14 +6218,14 @@ return ReadOnly("Condition", {
   [4150] = {
     ConditionId = 4150,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_Notice",
     Remark = "公告解锁条件"
   },
   [4160] = {
     ConditionId = 4160,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_390,
+    ConditionMap = T.RT_403,
     ConditionText = "UI_Locked_Des_Rouge",
     Remark = "MOD解锁条件"
   },
@@ -6222,7 +6238,7 @@ return ReadOnly("Condition", {
   [4180] = {
     ConditionId = 4180,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_374,
+    ConditionMap = T.RT_387,
     ConditionText = "UI_Locked_Des_GuideBook",
     Remark = "教学手册解锁条件"
   },
@@ -6247,7 +6263,7 @@ return ReadOnly("Condition", {
     ConditionId = 4192,
     ConditionLogic = "AND",
     ConditionMap = {
-      InGuild = T.RT_391
+      InGuild = T.RT_404
     },
     Remark = "玩家在公会中"
   },
@@ -6264,7 +6280,7 @@ return ReadOnly("Condition", {
     ConditionId = 4210,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerLevelMin = T.RT_219,
+      PlayerLevelMin = T.RT_223,
       QuestChain = T.RT_44
     },
     ConditionText = "UI_Locked_Des_Polarity",
@@ -6273,7 +6289,7 @@ return ReadOnly("Condition", {
   [4220] = {
     ConditionId = 4220,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_342,
+    ConditionMap = T.RT_355,
     ConditionText = "UI_Locked_Des_GameEvent",
     Remark = "活动系统解锁"
   },
@@ -6282,7 +6298,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_64,
-      Quest = T.RT_382,
+      Quest = T.RT_395,
       QuestChain = T.RT_47
     },
     Remark = "无由生打怪活动系统解锁"
@@ -6306,7 +6322,7 @@ return ReadOnly("Condition", {
   [4250] = {
     ConditionId = 4250,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_392,
+    ConditionMap = T.RT_405,
     ConditionText = "UI_Locked_Des_Entertainment",
     Remark = "邀约解锁条件"
   },
@@ -6327,14 +6343,14 @@ return ReadOnly("Condition", {
   [4270] = {
     ConditionId = 4270,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_389,
+    ConditionMap = T.RT_402,
     ConditionText = "UI_Locked_Des_SwitchMaster",
     Remark = "换主角解锁条件"
   },
   [4280] = {
     ConditionId = 4280,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_TOAST_FORGING_WARNING",
     Remark = "返回据点跳转功能解锁"
   },
@@ -6355,7 +6371,7 @@ return ReadOnly("Condition", {
   [4310] = {
     ConditionId = 4310,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_BattlePass",
     Remark = "战令解锁条件"
   },
@@ -6363,7 +6379,7 @@ return ReadOnly("Condition", {
     ConditionId = 4311,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerInBattlePass = T.RT_391
+      PlayerInBattlePass = T.RT_404
     },
     ConditionText = "UI_BattlePass_NotInPeriod",
     Remark = "是否在战令周期内"
@@ -6371,7 +6387,7 @@ return ReadOnly("Condition", {
   [4320] = {
     ConditionId = 4320,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_309,
+    ConditionMap = T.RT_322,
     ConditionText = "UI_Locked_Des_DailyGoal",
     Remark = "每日任务解锁条件"
   },
@@ -6397,31 +6413,31 @@ return ReadOnly("Condition", {
   [4341] = {
     ConditionId = 4341,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_394,
+    ConditionMap = T.RT_407,
     Remark = "委托密函分解系统解锁"
   },
   [4350] = {
     ConditionId = 4350,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_390,
+    ConditionMap = T.RT_403,
     Remark = "魔之楔手册解锁"
   },
   [4360] = {
     ConditionId = 4360,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_390,
+    ConditionMap = T.RT_403,
     Remark = "魔之楔委托/夜航手册解锁"
   },
   [4370] = {
     ConditionId = 4370,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     Remark = "新手任务解锁"
   },
   [4380] = {
     ConditionId = 4380,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_PlayTaskRoot",
     Remark = "今日行程解锁"
   },
@@ -6439,7 +6455,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_178,
-      QuestChain = T.RT_195
+      QuestChain = T.RT_197
     },
     Remark = "时间设置解锁"
   },
@@ -6447,7 +6463,7 @@ return ReadOnly("Condition", {
     ConditionId = 4410,
     ConditionLogic = "AND",
     ConditionMap = {
-      UnlockMountId = T.RT_388
+      UnlockMountId = T.RT_401
     },
     ConditionText = "UI_Locked_Des_Mount",
     Remark = "坐骑系统解锁条件"
@@ -6455,21 +6471,21 @@ return ReadOnly("Condition", {
   [4420] = {
     ConditionId = 4420,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_RegionReputation",
     Remark = "区域声望入口解锁条件"
   },
   [4430] = {
     ConditionId = 4430,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_395,
+    ConditionMap = T.RT_408,
     ConditionText = "UI_Locked_Des_HyperWeapon",
     Remark = "灵化武器解锁条件"
   },
   [4431] = {
     ConditionId = 4431,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_395,
+    ConditionMap = T.RT_408,
     ConditionText = "UI_Locked_Des_IronMode",
     Remark = "钢铁探险解锁条件"
   },
@@ -6477,14 +6493,14 @@ return ReadOnly("Condition", {
     ConditionId = 4432,
     ConditionLogic = "AND",
     ConditionMap = {
-      HyperCardLevel = T.RT_238
+      HyperCardLevel = T.RT_242
     },
     Remark = "灵化武器引导解锁条件"
   },
   [4440] = {
     ConditionId = 4440,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_383,
+    ConditionMap = T.RT_396,
     ConditionText = "UI_Locked_Des_AppearanceScore",
     Remark = "外观系统解锁条件"
   },
@@ -6502,21 +6518,21 @@ return ReadOnly("Condition", {
   [4460] = {
     ConditionId = 4460,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_342,
+    ConditionMap = T.RT_355,
     ConditionText = "UI_Locked_Des_MonthCheck",
     Remark = "月签到解锁"
   },
   [4470] = {
     ConditionId = 4470,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_392,
+    ConditionMap = T.RT_405,
     ConditionText = "UI_Locked_Des_Memory",
     Remark = "过场动画回顾解锁条件"
   },
   [4480] = {
     ConditionId = 4480,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_217,
+    ConditionMap = T.RT_219,
     ConditionText = "UI_Locked_Des_SoloTreasure",
     Remark = "常驻搜打撤解锁"
   },
@@ -6542,7 +6558,7 @@ return ReadOnly("Condition", {
   [5002] = {
     ConditionId = 5002,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_398,
+    ConditionMap = T.RT_411,
     Remark = "拥有祝福2组3枚"
   },
   [5003] = {
@@ -6551,8 +6567,8 @@ return ReadOnly("Condition", {
     ConditionMap = {
       RougeLikePreAward = {
         {"Blessing", 601},
-        T.RT_399,
-        T.RT_400
+        T.RT_412,
+        T.RT_413
       }
     },
     Remark = "拥有祝福601或602或603"
@@ -6562,7 +6578,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikePreAward = {
-        T.RT_399
+        T.RT_412
       }
     },
     Remark = "拥有祝福602"
@@ -6572,7 +6588,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikePreAward = {
-        T.RT_400
+        T.RT_413
       }
     },
     Remark = "拥有祝福603"
@@ -6582,7 +6598,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_401
+        T.RT_414
       }
     },
     Remark = "拥有祝福6组3枚"
@@ -6606,8 +6622,8 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_402,
-        T.RT_401
+        T.RT_415,
+        T.RT_414
       }
     },
     Remark = "4组或6组已拿到大于等于三个"
@@ -6635,7 +6651,7 @@ return ReadOnly("Condition", {
     ConditionId = 5010,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_404,
+      RougeLikeDifficulty = T.RT_417,
       RougeLikePassRoom = T.RT_110
     },
     Remark = "肉鸽难度3且大于等于4层"
@@ -6644,7 +6660,7 @@ return ReadOnly("Condition", {
     ConditionId = 5011,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_404,
+      RougeLikeDifficulty = T.RT_417,
       RougeLikePassRoom = T.RT_131
     },
     Remark = "肉鸽难度3且大于等于8层"
@@ -6653,7 +6669,7 @@ return ReadOnly("Condition", {
     ConditionId = 5012,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_406,
+      RougeLikeDifficulty = T.RT_419,
       RougeLikePassRoom = T.RT_110
     },
     Remark = "肉鸽难度4且大于等于4层"
@@ -6662,7 +6678,7 @@ return ReadOnly("Condition", {
     ConditionId = 5013,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_406,
+      RougeLikeDifficulty = T.RT_419,
       RougeLikePassRoom = T.RT_36
     },
     Remark = "肉鸽难度4且大于等于12层"
@@ -6670,7 +6686,7 @@ return ReadOnly("Condition", {
   [5014] = {
     ConditionId = 5014,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_407,
+    ConditionMap = T.RT_420,
     Remark = "肉鸽大于等于3层"
   },
   [5015] = {
@@ -6678,8 +6694,8 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_408,
-        T.RT_396
+        T.RT_421,
+        T.RT_409
       }
     },
     Remark = "1组或2组已拿到大于等于三个"
@@ -6707,7 +6723,7 @@ return ReadOnly("Condition", {
     ConditionId = 5017,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_410,
+      RougeLikeDifficulty = T.RT_423,
       RougeLikePassRoom = T.RT_110
     },
     Remark = "肉鸽难度5且大于等于4层"
@@ -6716,7 +6732,7 @@ return ReadOnly("Condition", {
     ConditionId = 5018,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_410,
+      RougeLikeDifficulty = T.RT_423,
       RougeLikePassRoom = T.RT_36
     },
     Remark = "肉鸽难度5且大于等于12层"
@@ -6724,7 +6740,7 @@ return ReadOnly("Condition", {
   [5019] = {
     ConditionId = 5019,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_413,
+    ConditionMap = T.RT_426,
     Remark = "肉鸽难度1"
   },
   [5020] = {
@@ -6732,7 +6748,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikeDifficulty = {
-        T.RT_414
+        T.RT_427
       }
     },
     Remark = "肉鸽难度2"
@@ -6741,7 +6757,7 @@ return ReadOnly("Condition", {
     ConditionId = 5021,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_404
+      RougeLikeDifficulty = T.RT_417
     },
     Remark = "肉鸽难度3"
   },
@@ -6749,7 +6765,7 @@ return ReadOnly("Condition", {
     ConditionId = 5022,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_406
+      RougeLikeDifficulty = T.RT_419
     },
     Remark = "肉鸽难度4"
   },
@@ -6757,7 +6773,7 @@ return ReadOnly("Condition", {
     ConditionId = 5023,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_410
+      RougeLikeDifficulty = T.RT_423
     },
     Remark = "肉鸽难度5"
   },
@@ -6766,7 +6782,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_408
+        T.RT_421
       }
     },
     Remark = "拥有祝福1组3枚"
@@ -6774,7 +6790,7 @@ return ReadOnly("Condition", {
   [5025] = {
     ConditionId = 5025,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_398,
+    ConditionMap = T.RT_411,
     Remark = "拥有祝福2组3枚"
   },
   [5026] = {
@@ -6782,7 +6798,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_415
+        T.RT_428
       }
     },
     Remark = "拥有祝福5组3枚"
@@ -6803,7 +6819,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_416
+        T.RT_429
       }
     },
     Remark = "拥有祝福7组3枚"
@@ -6835,7 +6851,7 @@ return ReadOnly("Condition", {
   [5032] = {
     ConditionId = 5032,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_417,
+    ConditionMap = T.RT_430,
     Remark = "肉鸽大于等于11层"
   },
   [5033] = {
@@ -6843,7 +6859,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_418
+        T.RT_431
       }
     },
     Remark = "拥有祝福3组3枚"
@@ -6881,7 +6897,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_402
+        T.RT_415
       }
     },
     Remark = "拥有祝福4组3枚"
@@ -7085,31 +7101,31 @@ return ReadOnly("Condition", {
   [5051] = {
     ConditionId = 5051,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_183,
+    ConditionMap = T.RT_184,
     Remark = "肉鸽解锁条件-达到历练15级"
   },
   [5052] = {
     ConditionId = 5052,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_220,
+    ConditionMap = T.RT_224,
     Remark = "肉鸽解锁条件-达到历练25级"
   },
   [5053] = {
     ConditionId = 5053,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_223,
+    ConditionMap = T.RT_227,
     Remark = "肉鸽解锁条件-达到历练35级"
   },
   [5054] = {
     ConditionId = 5054,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_226,
+    ConditionMap = T.RT_230,
     Remark = "肉鸽解锁条件-达到历练45级"
   },
   [5055] = {
     ConditionId = 5055,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_228,
+    ConditionMap = T.RT_232,
     Remark = "肉鸽解锁条件-达到历练55级"
   },
   [5056] = {
@@ -7121,7 +7137,7 @@ return ReadOnly("Condition", {
   [5057] = {
     ConditionId = 5057,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_420,
+    ConditionMap = T.RT_433,
     Remark = "肉鸽解锁条件-完成难度1"
   },
   [5058] = {
@@ -7144,7 +7160,7 @@ return ReadOnly("Condition", {
     ConditionId = 5060,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeComplete = {104}
+      RougeLikeComplete = T.RT_312
     },
     Remark = "肉鸽解锁条件-完成难度4"
   },
@@ -7187,7 +7203,7 @@ return ReadOnly("Condition", {
   [5064] = {
     ConditionId = 5064,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_413,
+    ConditionMap = T.RT_426,
     IsNot = true,
     Remark = "肉鸽难度大于1"
   },
@@ -7196,8 +7212,8 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       RougeLikeDifficulty = {
-        T.RT_411,
-        T.RT_414
+        T.RT_424,
+        T.RT_427
       }
     },
     IsNot = true,
@@ -7208,9 +7224,9 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       RougeLikeDifficulty = {
-        T.RT_411,
-        T.RT_414,
-        T.RT_403
+        T.RT_424,
+        T.RT_427,
+        T.RT_416
       }
     },
     IsNot = true,
@@ -7220,7 +7236,7 @@ return ReadOnly("Condition", {
     ConditionId = 5067,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_422,
+      RougeLikeDifficulty = T.RT_435,
       RougeLikePassRoom = T.RT_110
     },
     Remark = "肉鸽难度6且大于等于4层"
@@ -7229,7 +7245,7 @@ return ReadOnly("Condition", {
     ConditionId = 5068,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_422,
+      RougeLikeDifficulty = T.RT_435,
       RougeLikePassRoom = T.RT_36
     },
     Remark = "肉鸽难度6且大于等于12层"
@@ -7245,21 +7261,21 @@ return ReadOnly("Condition", {
   [5070] = {
     ConditionId = 5070,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_424,
+    ConditionMap = T.RT_437,
     Remark = "肉鸽解锁条件-完成难度6"
   },
   [5071] = {
     ConditionId = 5071,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikeDifficulty = T.RT_422
+      RougeLikeDifficulty = T.RT_435
     },
     Remark = "肉鸽难度6"
   },
   [5072] = {
     ConditionId = 5072,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_228,
+    ConditionMap = T.RT_232,
     Remark = "肉鸽解锁条件-达到历练55级"
   },
   [5073] = {
@@ -7267,9 +7283,9 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       RougeLikeGroupMin = {
-        T.RT_418,
-        T.RT_415,
-        T.RT_416
+        T.RT_431,
+        T.RT_428,
+        T.RT_429
       }
     },
     Remark = "3、5或7组已拿到大于等于三个"
@@ -7301,7 +7317,7 @@ return ReadOnly("Condition", {
   [5075] = {
     ConditionId = 5075,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_407,
+    ConditionMap = T.RT_420,
     IsNot = true,
     Remark = "（剧情事件用）肉鸽尚未通过第3层"
   },
@@ -7317,7 +7333,7 @@ return ReadOnly("Condition", {
   [5077] = {
     ConditionId = 5077,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_417,
+    ConditionMap = T.RT_430,
     IsNot = true,
     Remark = "（剧情事件用）肉鸽尚未通过第11层"
   },
@@ -7334,7 +7350,7 @@ return ReadOnly("Condition", {
     ConditionId = 5079,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikePassRoom = T.RT_182
+      RougeLikePassRoom = T.RT_183
     },
     IsNot = true,
     Remark = "（剧情事件用）肉鸽尚未通过第15层"
@@ -7352,7 +7368,7 @@ return ReadOnly("Condition", {
     ConditionId = 5081,
     ConditionLogic = "AND",
     ConditionMap = {
-      RougeLikePassRoom = T.RT_218
+      RougeLikePassRoom = T.RT_222
     },
     IsNot = true,
     Remark = "（剧情事件用）肉鸽尚未通过第21层"
@@ -7627,13 +7643,13 @@ return ReadOnly("Condition", {
   [5161] = {
     ConditionId = 5161,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_425,
+    ConditionMap = T.RT_438,
     Remark = "通过101房间后解锁"
   },
   [5162] = {
     ConditionId = 5162,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_425,
+    ConditionMap = T.RT_438,
     IsNot = true,
     Remark = "通过101房间后上锁"
   },
@@ -7691,38 +7707,38 @@ return ReadOnly("Condition", {
   [5167] = {
     ConditionId = 5167,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_428,
+    ConditionMap = T.RT_441,
     Remark = "未解锁赛季1初见"
   },
   [5168] = {
     ConditionId = 5168,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_428,
+    ConditionMap = T.RT_441,
     Remark = "未解锁赛季1新一局开始（暂废弃）"
   },
   [5169] = {
     ConditionId = 5169,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_429,
+    ConditionMap = T.RT_442,
     Remark = "刷怪2阶段-肉鸽已通过6层"
   },
   [5170] = {
     ConditionId = 5170,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_429,
+    ConditionMap = T.RT_442,
     IsNot = true,
     Remark = "刷怪2阶段-肉鸽未通过6层"
   },
   [5171] = {
     ConditionId = 5171,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_430,
+    ConditionMap = T.RT_443,
     Remark = "刷怪3阶段-肉鸽已通过13层"
   },
   [5172] = {
     ConditionId = 5172,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_430,
+    ConditionMap = T.RT_443,
     IsNot = true,
     Remark = "刷怪3阶段-肉鸽未通过13层"
   },
@@ -8124,7 +8140,7 @@ return ReadOnly("Condition", {
   [6001] = {
     ConditionId = 6001,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_309,
+    ConditionMap = T.RT_322,
     Remark = "MOD引导任务解锁条件"
   },
   [6002] = {
@@ -8304,13 +8320,13 @@ return ReadOnly("Condition", {
   [6019] = {
     ConditionId = 6019,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_424,
+    ConditionMap = T.RT_437,
     Remark = "小暴怒活动下架条件-完成难度6"
   },
   [6020] = {
     ConditionId = 6020,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_394,
+    ConditionMap = T.RT_407,
     Remark = "送松露活动下架条件"
   },
   [6021] = {
@@ -8382,9 +8398,17 @@ return ReadOnly("Condition", {
     ConditionId = 6028,
     ConditionLogic = "AND",
     ConditionMap = {
-      Quest = T.RT_304
+      Quest = T.RT_306
     },
     Remark = "提前解锁任务功能条件"
+  },
+  [6029] = {
+    ConditionId = 6029,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      InSeasonDungeon = T.RT_64
+    },
+    Remark = "在赛季副本中"
   },
   [7000] = {
     ConditionId = 7000,
@@ -8474,8 +8498,8 @@ return ReadOnly("Condition", {
     ConditionId = 8011,
     ConditionLogic = "AND",
     ConditionMap = {
-      Quest = T.RT_450,
-      TimeArrived = T.RT_451
+      Quest = T.RT_463,
+      TimeArrived = T.RT_464
     },
     Remark = "活动--剧院联机活动开启"
   },
@@ -8483,8 +8507,8 @@ return ReadOnly("Condition", {
     ConditionId = 8012,
     ConditionLogic = "AND",
     ConditionMap = {
-      Quest = T.RT_450,
-      TimeArrived = T.RT_452
+      Quest = T.RT_463,
+      TimeArrived = T.RT_465
     },
     Remark = "活动--剧院联机活动结束"
   },
@@ -8524,7 +8548,7 @@ return ReadOnly("Condition", {
     ConditionId = 8017,
     ConditionLogic = "AND",
     ConditionMap = {
-      FollowCommunityComplete = T.RT_388
+      FollowCommunityComplete = T.RT_401
     },
     Remark = "社区关注活动全部奖励领完"
   },
@@ -8540,26 +8564,26 @@ return ReadOnly("Condition", {
   [8029] = {
     ConditionId = 8029,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_454,
+    ConditionMap = T.RT_467,
     Remark = "活动--剧院联机活动匹配玩法报名NPC显示条件【临时】"
   },
   [8030] = {
     ConditionId = 8030,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_455,
+    ConditionMap = T.RT_468,
     Remark = "活动--剧院联机活动匹配玩法报名NPC隐藏条件【临时】"
   },
   [8031] = {
     ConditionId = 8031,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_454,
+    ConditionMap = T.RT_467,
     Remark = "活动--剧院联机活动匹配玩法表演NPC显示条件1【临时】"
   },
   [8032] = {
     ConditionId = 8032,
     ConditionLogic = "AND",
     ConditionMap = {
-      TimeArrived = T.RT_456
+      TimeArrived = T.RT_469
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC隐藏条件1【临时】"
   },
@@ -8567,8 +8591,8 @@ return ReadOnly("Condition", {
     ConditionId = 8033,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_453,
-      TimeArrived = T.RT_456
+      QuestChain = T.RT_466,
+      TimeArrived = T.RT_469
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC显示条件2【临时】"
   },
@@ -8576,7 +8600,7 @@ return ReadOnly("Condition", {
     ConditionId = 8034,
     ConditionLogic = "AND",
     ConditionMap = {
-      TimeArrived = T.RT_457
+      TimeArrived = T.RT_470
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC隐藏条件2【临时】"
   },
@@ -8584,8 +8608,8 @@ return ReadOnly("Condition", {
     ConditionId = 8035,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_453,
-      TimeArrived = T.RT_457
+      QuestChain = T.RT_466,
+      TimeArrived = T.RT_470
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC显示条件3【临时】"
   },
@@ -8593,7 +8617,7 @@ return ReadOnly("Condition", {
     ConditionId = 8036,
     ConditionLogic = "AND",
     ConditionMap = {
-      TimeArrived = T.RT_458
+      TimeArrived = T.RT_471
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC隐藏条件3【临时】"
   },
@@ -8601,8 +8625,8 @@ return ReadOnly("Condition", {
     ConditionId = 8037,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_453,
-      TimeArrived = T.RT_458
+      QuestChain = T.RT_466,
+      TimeArrived = T.RT_471
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC显示条件4【临时】"
   },
@@ -8610,7 +8634,7 @@ return ReadOnly("Condition", {
     ConditionId = 8038,
     ConditionLogic = "AND",
     ConditionMap = {
-      TimeArrived = T.RT_459
+      TimeArrived = T.RT_472
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC隐藏条件4【临时】"
   },
@@ -8618,8 +8642,8 @@ return ReadOnly("Condition", {
     ConditionId = 8039,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_453,
-      TimeArrived = T.RT_459
+      QuestChain = T.RT_466,
+      TimeArrived = T.RT_472
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC显示条件5【临时】"
   },
@@ -8627,7 +8651,7 @@ return ReadOnly("Condition", {
     ConditionId = 8040,
     ConditionLogic = "AND",
     ConditionMap = {
-      TimeArrived = T.RT_460
+      TimeArrived = T.RT_473
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC隐藏条件5【临时】"
   },
@@ -8635,15 +8659,15 @@ return ReadOnly("Condition", {
     ConditionId = 8041,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_453,
-      TimeArrived = T.RT_460
+      QuestChain = T.RT_466,
+      TimeArrived = T.RT_473
     },
     Remark = "活动--剧院联机活动匹配玩法表演NPC显示条件6【临时】"
   },
   [8042] = {
     ConditionId = 8042,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_455,
+    ConditionMap = T.RT_468,
     Remark = "活动--剧院联机活动匹配玩法表演NPC隐藏条件6【临时】"
   },
   [8043] = {
@@ -8693,14 +8717,14 @@ return ReadOnly("Condition", {
   [8047] = {
     ConditionId = 8047,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_462,
+    ConditionMap = T.RT_475,
     IsNot = true,
     Remark = "魔之楔手册任务1-5阶段奖励未领取完"
   },
   [8048] = {
     ConditionId = 8048,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_462,
+    ConditionMap = T.RT_475,
     Remark = "魔之楔手册任务1-5阶段奖励领取完"
   },
   [9001] = {
@@ -8788,6 +8812,489 @@ return ReadOnly("Condition", {
     ConditionText = "UI_Unlock_Des_HardbossEvent",
     Remark = "完成1.7梦魇活动高难"
   },
+  [29001] = {
+    ConditionId = 29001,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_126,
+      RiftRankLayers = T.RT_126
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_1",
+    Remark = "通关任意螺旋迷镜5层"
+  },
+  [29002] = {
+    ConditionId = 29002,
+    ConditionLogic = "OR",
+    ConditionMap = T.RT_310,
+    ConditionText = "UI_Unlock_Des_RiftLayers_6",
+    Remark = "通关任意螺旋迷镜30层"
+  },
+  [29003] = {
+    ConditionId = 29003,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_199,
+      RiftRankLayers = T.RT_199
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_9",
+    Remark = "通关任意螺旋迷镜45层"
+  },
+  [29004] = {
+    ConditionId = 29004,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_72,
+      RiftRankLayers = T.RT_72
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_12",
+    Remark = "通关任意螺旋迷镜60层"
+  },
+  [29005] = {
+    ConditionId = 29005,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_311,
+      RiftRankLayers = T.RT_311
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_16",
+    Remark = "通关任意螺旋迷镜80层"
+  },
+  [29006] = {
+    ConditionId = 29006,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_179,
+      RiftRankLayers = T.RT_179
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_20",
+    Remark = "通关任意螺旋迷镜100层"
+  },
+  [29007] = {
+    ConditionId = 29007,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_312,
+      RiftRankLayers = T.RT_312
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_24",
+    Remark = "通关任意螺旋迷镜104层"
+  },
+  [29008] = {
+    ConditionId = 29008,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_313,
+      RiftRankLayers = T.RT_313
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_26",
+    Remark = "通关任意螺旋迷镜108层"
+  },
+  [29009] = {
+    ConditionId = 29009,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_314,
+      RiftRankLayers = T.RT_314
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_28",
+    Remark = "通关任意螺旋迷镜112层"
+  },
+  [29010] = {
+    ConditionId = 29010,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_315,
+      RiftRankLayers = T.RT_315
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_30",
+    Remark = "通关任意螺旋迷镜116层"
+  },
+  [29011] = {
+    ConditionId = 29011,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_316,
+      RiftRankLayers = T.RT_316
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_32",
+    Remark = "通关任意螺旋迷镜120层"
+  },
+  [29012] = {
+    ConditionId = 29012,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_317,
+      RiftRankLayers = T.RT_317
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_34",
+    Remark = "通关任意螺旋迷镜124层"
+  },
+  [29013] = {
+    ConditionId = 29013,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_318,
+      RiftRankLayers = T.RT_318
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_36",
+    Remark = "通关任意螺旋迷镜128层"
+  },
+  [29014] = {
+    ConditionId = 29014,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_319,
+      RiftRankLayers = T.RT_319
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_38",
+    Remark = "通关任意螺旋迷镜132层"
+  },
+  [29015] = {
+    ConditionId = 29015,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      RiftNormalLayers = T.RT_320,
+      RiftRankLayers = T.RT_320
+    },
+    ConditionText = "UI_Unlock_Des_RiftLayers_40",
+    Remark = "通关任意螺旋迷镜136层"
+  },
+  [30001] = {
+    ConditionId = 30001,
+    ConditionLogic = "OR",
+    ConditionMap = T.RT_310,
+    ConditionText = "UI_Unlock_Des_NestBoss",
+    Remark = "解锁普通难度1（通关任意螺旋迷镜30层）"
+  },
+  [31065] = {
+    ConditionId = 31065,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonEquipRarityCount = {
+        {4, 5},
+        {5, 5}
+      }
+    },
+    Remark = "同时装备5件及以上金色的装备"
+  },
+  [31066] = {
+    ConditionId = 31066,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonEquipRarityCount = {
+        {2, 4},
+        {3, 4}
+      }
+    },
+    Remark = "同时装备4件及以上蓝色的装备"
+  },
+  [31067] = {
+    ConditionId = 31067,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonEquipRarityCount = {
+        {2, 7},
+        {3, 7}
+      }
+    },
+    Remark = "同时装备7件及以上蓝色的装备"
+  },
+  [31068] = {
+    ConditionId = 31068,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonEquipRarityCount = {
+        {4, 7},
+        {5, 7}
+      }
+    },
+    Remark = "同时装备7件及以上金色的装备"
+  },
+  [31069] = {
+    ConditionId = 31069,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonEquipRarityCount = {
+        {10, 1}
+      }
+    },
+    Remark = "同时装备1件及以上暗金的装备"
+  },
+  [32001] = {
+    ConditionId = 32001,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度1及以上"
+  },
+  [32002] = {
+    ConditionId = 32002,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度2及以上"
+  },
+  [32003] = {
+    ConditionId = 32003,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度3及以上"
+  },
+  [32004] = {
+    ConditionId = 32004,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度4及以上"
+  },
+  [32005] = {
+    ConditionId = 32005,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度5及以上"
+  },
+  [32006] = {
+    ConditionId = 32006,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度6及以上"
+  },
+  [32007] = {
+    ConditionId = 32007,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度7及以上"
+  },
+  [32008] = {
+    ConditionId = 32008,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度8及以上"
+  },
+  [32009] = {
+    ConditionId = 32009,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度9及以上"
+  },
+  [32010] = {
+    ConditionId = 32010,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度10及以上"
+  },
+  [32011] = {
+    ConditionId = 32011,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度11及以上"
+  },
+  [32012] = {
+    ConditionId = 32012,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        12,
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度12及以上"
+  },
+  [32013] = {
+    ConditionId = 32013,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        13,
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度13及以上"
+  },
+  [32014] = {
+    ConditionId = 32014,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {
+        14,
+        15,
+        16
+      }
+    },
+    Remark = "赛季难度14及以上"
+  },
+  [32015] = {
+    ConditionId = 32015,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = {15, 16}
+    },
+    Remark = "赛季难度15及以上"
+  },
+  [32016] = {
+    ConditionId = 32016,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DNASeasonDifficulty = T.RT_185
+    },
+    Remark = "赛季难度16及以上"
+  },
   [70000] = {
     ConditionId = 70000,
     ConditionLogic = "AND",
@@ -8831,43 +9338,43 @@ return ReadOnly("Condition", {
   [80001] = {
     ConditionId = 80001,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80002] = {
     ConditionId = 80002,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80003] = {
     ConditionId = 80003,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80004] = {
     ConditionId = 80004,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80005] = {
     ConditionId = 80005,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80006] = {
     ConditionId = 80006,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80007] = {
     ConditionId = 80007,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80008] = {
@@ -8882,19 +9389,19 @@ return ReadOnly("Condition", {
   [80009] = {
     ConditionId = 80009,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80010] = {
     ConditionId = 80010,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80011] = {
     ConditionId = 80011,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80012] = {
@@ -8909,61 +9416,61 @@ return ReadOnly("Condition", {
   [80013] = {
     ConditionId = 80013,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80014] = {
     ConditionId = 80014,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_435,
+    ConditionMap = T.RT_448,
     Remark = "动态事件解锁"
   },
   [80015] = {
     ConditionId = 80015,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80016] = {
     ConditionId = 80016,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80017] = {
     ConditionId = 80017,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80018] = {
     ConditionId = 80018,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80020] = {
     ConditionId = 80020,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80021] = {
     ConditionId = 80021,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80022] = {
     ConditionId = 80022,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80023] = {
     ConditionId = 80023,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80024] = {
@@ -8971,7 +9478,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_36,
-      QuestChain = T.RT_235
+      QuestChain = T.RT_239
     },
     Remark = "动态事件解锁"
   },
@@ -8987,127 +9494,127 @@ return ReadOnly("Condition", {
   [80026] = {
     ConditionId = 80026,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80027] = {
     ConditionId = 80027,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80028] = {
     ConditionId = 80028,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80029] = {
     ConditionId = 80029,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80030] = {
     ConditionId = 80030,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80031] = {
     ConditionId = 80031,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80032] = {
     ConditionId = 80032,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80033] = {
     ConditionId = 80033,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80034] = {
     ConditionId = 80034,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_436,
+    ConditionMap = T.RT_449,
     Remark = "动态事件解锁"
   },
   [80035] = {
     ConditionId = 80035,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_436,
+    ConditionMap = T.RT_449,
     Remark = "动态事件解锁"
   },
   [80037] = {
     ConditionId = 80037,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80038] = {
     ConditionId = 80038,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_438,
+    ConditionMap = T.RT_451,
     Remark = "动态事件解锁"
   },
   [80040] = {
     ConditionId = 80040,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80044] = {
     ConditionId = 80044,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80045] = {
     ConditionId = 80045,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80046] = {
     ConditionId = 80046,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_436,
+    ConditionMap = T.RT_449,
     Remark = "动态事件解锁"
   },
   [80047] = {
     ConditionId = 80047,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80048] = {
     ConditionId = 80048,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_436,
+    ConditionMap = T.RT_449,
     Remark = "动态事件解锁"
   },
   [80050] = {
     ConditionId = 80050,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80051] = {
     ConditionId = 80051,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80052] = {
     ConditionId = 80052,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80053] = {
@@ -9115,14 +9622,14 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_36,
-      QuestChain = T.RT_439
+      QuestChain = T.RT_452
     },
     Remark = "动态事件解锁"
   },
   [80054] = {
     ConditionId = 80054,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_433,
+    ConditionMap = T.RT_446,
     Remark = "动态事件解锁"
   },
   [80055] = {
@@ -9130,50 +9637,50 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_36,
-      QuestChain = T.RT_440
+      QuestChain = T.RT_453
     },
     Remark = "动态事件解锁"
   },
   [80056] = {
     ConditionId = 80056,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_436,
+    ConditionMap = T.RT_449,
     Remark = "动态事件解锁"
   },
   [80057] = {
     ConditionId = 80057,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_436,
+    ConditionMap = T.RT_449,
     Remark = "动态事件解锁"
   },
   [80058] = {
     ConditionId = 80058,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_436,
+    ConditionMap = T.RT_449,
     Remark = "动态事件解锁"
   },
   [80059] = {
     ConditionId = 80059,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80060] = {
     ConditionId = 80060,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80061] = {
     ConditionId = 80061,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_438,
+    ConditionMap = T.RT_451,
     Remark = "动态事件解锁"
   },
   [80062] = {
     ConditionId = 80062,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80063] = {
@@ -9188,25 +9695,25 @@ return ReadOnly("Condition", {
   [80064] = {
     ConditionId = 80064,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80065] = {
     ConditionId = 80065,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80066] = {
     ConditionId = 80066,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80067] = {
     ConditionId = 80067,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80068] = {
@@ -9221,37 +9728,37 @@ return ReadOnly("Condition", {
   [80069] = {
     ConditionId = 80069,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80070] = {
     ConditionId = 80070,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_434,
+    ConditionMap = T.RT_447,
     Remark = "动态事件解锁"
   },
   [80071] = {
     ConditionId = 80071,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_442,
+    ConditionMap = T.RT_455,
     Remark = "动态事件解锁"
   },
   [80072] = {
     ConditionId = 80072,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_435,
+    ConditionMap = T.RT_448,
     Remark = "动态事件解锁"
   },
   [80073] = {
     ConditionId = 80073,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_435,
+    ConditionMap = T.RT_448,
     Remark = "动态事件解锁"
   },
   [80074] = {
     ConditionId = 80074,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_442,
+    ConditionMap = T.RT_455,
     Remark = "动态事件解锁"
   },
   [80075] = {
@@ -9259,243 +9766,243 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       PlayerLevelMin = T.RT_36,
-      QuestChain = T.RT_443
+      QuestChain = T.RT_456
     },
     Remark = "动态事件解锁"
   },
   [80076] = {
     ConditionId = 80076,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_435,
+    ConditionMap = T.RT_448,
     Remark = "动态事件解锁"
   },
   [80077] = {
     ConditionId = 80077,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_444,
+    ConditionMap = T.RT_457,
     Remark = "动态事件解锁"
   },
   [80078] = {
     ConditionId = 80078,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_444,
+    ConditionMap = T.RT_457,
     Remark = "动态事件解锁"
   },
   [80079] = {
     ConditionId = 80079,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_445,
+    ConditionMap = T.RT_458,
     Remark = "动态事件解锁"
   },
   [80080] = {
     ConditionId = 80080,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_445,
+    ConditionMap = T.RT_458,
     Remark = "动态事件解锁"
   },
   [80081] = {
     ConditionId = 80081,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_445,
+    ConditionMap = T.RT_458,
     Remark = "动态事件解锁"
   },
   [80082] = {
     ConditionId = 80082,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80083] = {
     ConditionId = 80083,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80084] = {
     ConditionId = 80084,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80085] = {
     ConditionId = 80085,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80086] = {
     ConditionId = 80086,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80087] = {
     ConditionId = 80087,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80088] = {
     ConditionId = 80088,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80089] = {
     ConditionId = 80089,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80090] = {
     ConditionId = 80090,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80091] = {
     ConditionId = 80091,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80092] = {
     ConditionId = 80092,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80093] = {
     ConditionId = 80093,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80094] = {
     ConditionId = 80094,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80095] = {
     ConditionId = 80095,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80096] = {
     ConditionId = 80096,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80097] = {
     ConditionId = 80097,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80098] = {
     ConditionId = 80098,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80099] = {
     ConditionId = 80099,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80100] = {
     ConditionId = 80100,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80101] = {
     ConditionId = 80101,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_447,
+    ConditionMap = T.RT_460,
     Remark = "动态事件解锁"
   },
   [80102] = {
     ConditionId = 80102,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80103] = {
     ConditionId = 80103,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_446,
+    ConditionMap = T.RT_459,
     Remark = "动态事件解锁"
   },
   [80104] = {
     ConditionId = 80104,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_448,
+    ConditionMap = T.RT_461,
     Remark = "动态事件解锁"
   },
   [80105] = {
     ConditionId = 80105,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_448,
+    ConditionMap = T.RT_461,
     Remark = "动态事件解锁"
   },
   [80106] = {
     ConditionId = 80106,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_448,
+    ConditionMap = T.RT_461,
     Remark = "动态事件解锁"
   },
   [80107] = {
     ConditionId = 80107,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_448,
+    ConditionMap = T.RT_461,
     Remark = "动态事件解锁"
   },
   [80108] = {
     ConditionId = 80108,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_448,
+    ConditionMap = T.RT_461,
     Remark = "动态事件解锁"
   },
   [80109] = {
     ConditionId = 80109,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_449,
+    ConditionMap = T.RT_462,
     Remark = "动态事件解锁"
   },
   [80110] = {
     ConditionId = 80110,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_449,
+    ConditionMap = T.RT_462,
     Remark = "动态事件解锁"
   },
   [80111] = {
     ConditionId = 80111,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_449,
+    ConditionMap = T.RT_462,
     Remark = "动态事件解锁"
   },
   [80112] = {
     ConditionId = 80112,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_449,
+    ConditionMap = T.RT_462,
     Remark = "动态事件解锁"
   },
   [80113] = {
     ConditionId = 80113,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_449,
+    ConditionMap = T.RT_462,
     Remark = "动态事件解锁"
   },
   [81001] = {
     ConditionId = 81001,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_439
+      QuestChain = T.RT_452
     },
     Remark = "序章完成且宠物支线完成"
   },
@@ -9511,7 +10018,7 @@ return ReadOnly("Condition", {
     ConditionId = 81003,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_441
+      QuestChain = T.RT_454
     },
     Remark = "矿坑完成且宠物支线完成"
   },
@@ -9519,7 +10026,7 @@ return ReadOnly("Condition", {
     ConditionId = 81004,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_437
+      QuestChain = T.RT_450
     },
     Remark = "冰湖城第一章完成且宠物支线完成"
   },
@@ -9527,7 +10034,7 @@ return ReadOnly("Condition", {
     ConditionId = 81005,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_440
+      QuestChain = T.RT_453
     },
     Remark = "EX01完成且宠物支线完成"
   },
@@ -9535,7 +10042,7 @@ return ReadOnly("Condition", {
     ConditionId = 81006,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_443
+      QuestChain = T.RT_456
     },
     Remark = "第二章完成且宠物支线完成"
   },
@@ -9543,7 +10050,7 @@ return ReadOnly("Condition", {
     ConditionId = 82001,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_234
+      QuestChain = T.RT_238
     },
     Remark = "钓鱼支线完成"
   },
@@ -11019,6 +11526,22 @@ return ReadOnly("Condition", {
     },
     Remark = "预热签到1.7完成"
   },
+  [101022] = {
+    ConditionId = 101022,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      LoginEventFinish = {101022}
+    },
+    Remark = "签到活动（1.8卡嘉）完成"
+  },
+  [101023] = {
+    ConditionId = 101023,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      LoginEventFinish = {101023}
+    },
+    Remark = "预热签到1.8完成"
+  },
   [101103] = {
     ConditionId = 101103,
     ConditionLogic = "AND",
@@ -11260,20 +11783,20 @@ return ReadOnly("Condition", {
     ConditionId = 120002,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_185
+      QuestChain = T.RT_187
     },
     Remark = "东国引入任务2完成"
   },
   [120003] = {
     ConditionId = 120003,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_188,
+    ConditionMap = T.RT_190,
     Remark = "东国引入任务3完成"
   },
   [120100] = {
     ConditionId = 120100,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_188,
+    ConditionMap = T.RT_190,
     Remark = "东国一期的解锁条件"
   },
   [120101] = {
@@ -11288,7 +11811,7 @@ return ReadOnly("Condition", {
     ConditionId = 120102,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_190
+      QuestChain = T.RT_192
     },
     Remark = "东国一期任务完成"
   },
@@ -11296,7 +11819,7 @@ return ReadOnly("Condition", {
     ConditionId = 120103,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_191
+      QuestChain = T.RT_193
     },
     Remark = "东国一期任务完成"
   },
@@ -11304,20 +11827,20 @@ return ReadOnly("Condition", {
     ConditionId = 120104,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_193
+      QuestChain = T.RT_195
     },
     Remark = "东国一期任务完成"
   },
   [120105] = {
     ConditionId = 120105,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_194,
+    ConditionMap = T.RT_196,
     Remark = "东国一期任务完成"
   },
   [120106] = {
     ConditionId = 120106,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_196,
+    ConditionMap = T.RT_198,
     Remark = "东国一期任务全部完成"
   },
   [120110] = {
@@ -11353,7 +11876,7 @@ return ReadOnly("Condition", {
   [120114] = {
     ConditionId = 120114,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_199,
+    ConditionMap = T.RT_201,
     Remark = "菲娜活动任务4完成"
   },
   [120201] = {
@@ -11367,7 +11890,7 @@ return ReadOnly("Condition", {
   [120202] = {
     ConditionId = 120202,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_201,
+    ConditionMap = T.RT_203,
     Remark = "东国二期任务2完成"
   },
   [120203] = {
@@ -11412,7 +11935,7 @@ return ReadOnly("Condition", {
     ConditionId = 120302,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_212
+      QuestChain = T.RT_214
     },
     Remark = "奉香大典任务2完成"
   },
@@ -11420,7 +11943,7 @@ return ReadOnly("Condition", {
     ConditionId = 120303,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_213
+      QuestChain = T.RT_215
     },
     Remark = "奉香大典任务3完成"
   },
@@ -11436,7 +11959,7 @@ return ReadOnly("Condition", {
     ConditionId = 120305,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_214
+      QuestChain = T.RT_216
     },
     Remark = "奉香大典任务5完成"
   },
@@ -11444,14 +11967,14 @@ return ReadOnly("Condition", {
     ConditionId = 120306,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_215
+      QuestChain = T.RT_217
     },
     Remark = "奉香大典任务6完成"
   },
   [120307] = {
     ConditionId = 120307,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_217,
+    ConditionMap = T.RT_219,
     Remark = "奉香大典任务7完成"
   },
   [120308] = {
@@ -11502,6 +12025,12 @@ return ReadOnly("Condition", {
     },
     Remark = "黎瑟活动6-完成活动5"
   },
+  [120706] = {
+    ConditionId = 120706,
+    ConditionLogic = "AND",
+    ConditionMap = T.RT_221,
+    Remark = "黎瑟活动6-完成活动6"
+  },
   [120801] = {
     ConditionId = 120801,
     ConditionLogic = "AND",
@@ -11522,7 +12051,7 @@ return ReadOnly("Condition", {
     ConditionId = 200101,
     ConditionLogic = "AND",
     ConditionMap = {
-      TrueQuestChain = T.RT_231
+      TrueQuestChain = T.RT_235
     },
     Remark = "支线任务完成"
   },
@@ -11537,7 +12066,7 @@ return ReadOnly("Condition", {
   [200104] = {
     ConditionId = 200104,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_230,
+    ConditionMap = T.RT_234,
     Remark = "魔灵支线下完成"
   },
   [200202] = {
@@ -11582,7 +12111,7 @@ return ReadOnly("Condition", {
     ConditionId = 200215,
     ConditionLogic = "AND",
     ConditionMap = {
-      TrueQuestChain = T.RT_234
+      TrueQuestChain = T.RT_238
     },
     Remark = "马库斯任务完成"
   },
@@ -11614,7 +12143,7 @@ return ReadOnly("Condition", {
     ConditionId = 200225,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_235
+      QuestChain = T.RT_239
     },
     Remark = "小小研究者三阶段结束"
   },
@@ -11622,7 +12151,7 @@ return ReadOnly("Condition", {
     ConditionId = 200237,
     ConditionLogic = "AND",
     ConditionMap = {
-      QuestChain = T.RT_236
+      QuestChain = T.RT_240
     },
     Remark = "【灵化武器】任务一完成"
   },
@@ -11661,13 +12190,13 @@ return ReadOnly("Condition", {
   [200401] = {
     ConditionId = 200401,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_240,
+    ConditionMap = T.RT_244,
     Remark = "螺丝刀支线1解锁条件完成黑面包支线"
   },
   [200402] = {
     ConditionId = 200402,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_242,
+    ConditionMap = T.RT_246,
     Remark = "解锁条件"
   },
   [200404] = {
@@ -11698,7 +12227,7 @@ return ReadOnly("Condition", {
     ConditionId = 200700,
     ConditionLogic = "AND",
     ConditionMap = {
-      IsCurrentCharEquipMod = T.RT_243
+      IsCurrentCharEquipMod = T.RT_247
     },
     Remark = "当前角色装备了魔之楔"
   },
@@ -11776,7 +12305,7 @@ return ReadOnly("Condition", {
     ConditionId = 443000,
     ConditionLogic = "AND",
     ConditionMap = {
-      ForgeLevel = T.RT_391
+      ForgeLevel = T.RT_404
     },
     Remark = "灵化武器熔炉等级0"
   },
@@ -11893,7 +12422,7 @@ return ReadOnly("Condition", {
   [700001] = {
     ConditionId = 700001,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_432,
+    ConditionMap = T.RT_445,
     Remark = "【动态事件】黑桃的回忆"
   },
   [800061] = {
@@ -11950,7 +12479,7 @@ return ReadOnly("Condition", {
   [999992] = {
     ConditionId = 999992,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_432,
+    ConditionMap = T.RT_445,
     IsNot = true,
     Remark = "程序动态事件测试用"
   },
@@ -11968,14 +12497,14 @@ return ReadOnly("Condition", {
     ConditionId = 999994,
     ConditionLogic = "AND",
     ConditionMap = {
-      DynamicEventCompleteTimes = T.RT_464
+      DynamicEventCompleteTimes = T.RT_477
     },
     Remark = "程序动态事件测试用"
   },
   [999995] = {
     ConditionId = 999995,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_420,
+    ConditionMap = T.RT_433,
     Remark = "程序测试用"
   },
   [999996] = {
@@ -12001,7 +12530,7 @@ return ReadOnly("Condition", {
   [999998] = {
     ConditionId = 999998,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_425,
+    ConditionMap = T.RT_438,
     IsNot = true,
     Remark = "程序测试用"
   },
@@ -12013,7 +12542,7 @@ return ReadOnly("Condition", {
         {999, 999},
         {998, 998}
       },
-      Impression = T.RT_464,
+      Impression = T.RT_477,
       MechanismState = {
         {
           1,
@@ -12646,7 +13175,7 @@ return ReadOnly("Condition", {
       HaveGotSoloTreasureScore = {
         {103014, 20000}
       },
-      QuestChain = T.RT_212
+      QuestChain = T.RT_214
     },
     Remark = "奉香大典任务3解锁"
   },
@@ -12655,7 +13184,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveGotSoloTreasureScore = T.RT_101,
-      QuestChain = T.RT_213
+      QuestChain = T.RT_215
     },
     Remark = "奉香大典任务4解锁"
   },
@@ -12666,7 +13195,7 @@ return ReadOnly("Condition", {
       HaveGotSoloTreasureScore = {
         {103014, 80000}
       },
-      QuestChain = T.RT_214
+      QuestChain = T.RT_216
     },
     Remark = "奉香大典任务6解锁"
   },
@@ -12675,7 +13204,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveGotSoloTreasureScore = T.RT_103,
-      QuestChain = T.RT_215
+      QuestChain = T.RT_217
     },
     Remark = "奉香大典任务7解锁"
   },
@@ -12708,7 +13237,7 @@ return ReadOnly("Condition", {
   [4030003] = {
     ConditionId = 4030003,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_353,
+    ConditionMap = T.RT_366,
     ConditionText = "UI_Locked_Des_4030003",
     Remark = "获得截至1.2的任一红色轮盘动作"
   },
@@ -12782,9 +13311,9 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       HaveItem = {
-        T.RT_354,
-        T.RT_355,
-        T.RT_356
+        T.RT_367,
+        T.RT_368,
+        T.RT_369
       }
     },
     ConditionText = "UI_Locked_Des_4030006",
@@ -12795,7 +13324,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_354
+        T.RT_367
       }
     },
     ConditionText = "UI_Locked_Des_4030007",
@@ -12806,7 +13335,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_355
+        T.RT_368
       }
     },
     ConditionText = "UI_Locked_Des_4030008",
@@ -12817,7 +13346,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_356
+        T.RT_369
       }
     },
     ConditionText = "UI_Locked_Des_4030009",
@@ -12843,7 +13372,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_343
+        T.RT_356
       }
     },
     ConditionText = "UI_Locked_Des_4030011",
@@ -12854,7 +13383,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_345
+        T.RT_358
       }
     },
     ConditionText = "UI_Locked_Des_4030012",
@@ -12865,7 +13394,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_344
+        T.RT_357
       }
     },
     ConditionText = "UI_Locked_Des_4030013",
@@ -12876,7 +13405,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_357
+        T.RT_370
       }
     },
     ConditionText = "UI_Locked_Des_4030014",
@@ -12887,7 +13416,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_358
+        T.RT_371
       }
     },
     ConditionText = "UI_Locked_Des_4030015",
@@ -12898,7 +13427,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_359
+        T.RT_372
       }
     },
     ConditionText = "UI_Locked_Des_4030016",
@@ -12907,7 +13436,7 @@ return ReadOnly("Condition", {
   [4030017] = {
     ConditionId = 4030017,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_353,
+    ConditionMap = T.RT_366,
     ConditionText = "UI_Locked_Des_4030017",
     Remark = "获得赛琪、扶疏、止流任意红色轮盘动作"
   },
@@ -12916,9 +13445,9 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       HaveItem = {
-        T.RT_357,
-        T.RT_358,
-        T.RT_359
+        T.RT_370,
+        T.RT_371,
+        T.RT_372
       }
     },
     ConditionText = "UI_Locked_Des_4030018",
@@ -13099,7 +13628,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_360
+        T.RT_373
       }
     },
     ConditionText = "UI_Locked_Des_4030031",
@@ -13110,7 +13639,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_361
+        T.RT_374
       }
     },
     ConditionText = "UI_Locked_Des_4030032",
@@ -13121,7 +13650,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_362
+        T.RT_375
       }
     },
     ConditionText = "UI_Locked_Des_4030033",
@@ -13132,9 +13661,9 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       HaveItem = {
-        T.RT_360,
-        T.RT_361,
-        T.RT_362
+        T.RT_373,
+        T.RT_374,
+        T.RT_375
       }
     },
     ConditionText = "UI_Locked_Des_4030034",
@@ -13145,7 +13674,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_347
+        T.RT_360
       }
     },
     ConditionText = "UI_Locked_Des_4030035",
@@ -13156,7 +13685,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_346
+        T.RT_359
       }
     },
     ConditionText = "UI_Locked_Des_4030036",
@@ -13167,7 +13696,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_348
+        T.RT_361
       }
     },
     ConditionText = "UI_Locked_Des_4030037",
@@ -13192,7 +13721,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_363
+        T.RT_376
       }
     },
     ConditionText = "UI_Locked_Des_4030039",
@@ -13203,7 +13732,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_364
+        T.RT_377
       }
     },
     ConditionText = "UI_Locked_Des_4030040",
@@ -13214,7 +13743,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_365
+        T.RT_378
       }
     },
     ConditionText = "UI_Locked_Des_4030041",
@@ -13240,9 +13769,9 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       HaveItem = {
-        T.RT_363,
-        T.RT_364,
-        T.RT_365
+        T.RT_376,
+        T.RT_377,
+        T.RT_378
       }
     },
     ConditionText = "UI_Locked_Des_4030043",
@@ -13366,7 +13895,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_370
+        T.RT_383
       }
     },
     ConditionText = "UI_Locked_Des_4030051",
@@ -13377,7 +13906,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_371
+        T.RT_384
       }
     },
     ConditionText = "UI_Locked_Des_4030052",
@@ -13388,7 +13917,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       HaveItem = {
-        T.RT_372
+        T.RT_385
       }
     },
     ConditionText = "UI_Locked_Des_4030053",
@@ -13399,9 +13928,9 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       HaveItem = {
-        T.RT_370,
-        T.RT_371,
-        T.RT_372
+        T.RT_383,
+        T.RT_384,
+        T.RT_385
       }
     },
     ConditionText = "UI_Locked_Des_4030054",
@@ -13450,6 +13979,36 @@ return ReadOnly("Condition", {
       }
     },
     Remark = "获得SP黎瑟皮肤"
+  },
+  [4030059] = {
+    ConditionId = 4030059,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      GachaCount = {
+        {9010, 60}
+      }
+    },
+    Remark = "卡嘉抽卡60次"
+  },
+  [4030060] = {
+    ConditionId = 4030060,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      GachaCount = {
+        {9010, 120}
+      }
+    },
+    Remark = "卡嘉抽卡120次"
+  },
+  [4030061] = {
+    ConditionId = 4030061,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      GachaCount = {
+        {9010, 180}
+      }
+    },
+    Remark = "卡嘉抽卡180次"
   },
   [4040001] = {
     ConditionId = 4040001,
@@ -13540,6 +14099,96 @@ return ReadOnly("Condition", {
     },
     ConditionText = "UI_Locked_Des_4040006",
     Remark = "1.7公会战层数条件-6"
+  },
+  [4040011] = {
+    ConditionId = 4040011,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      RaidFloorMin = {
+        {
+          1008,
+          2,
+          1
+        }
+      }
+    },
+    ConditionText = "UI_Locked_Des_4040001",
+    Remark = "1.8公会战层数条件-1"
+  },
+  [4040012] = {
+    ConditionId = 4040012,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      RaidFloorMin = {
+        {
+          1008,
+          2,
+          5
+        }
+      }
+    },
+    ConditionText = "UI_Locked_Des_4040002",
+    Remark = "1.8公会战层数条件-2"
+  },
+  [4040013] = {
+    ConditionId = 4040013,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      RaidFloorMin = {
+        {
+          1008,
+          2,
+          10
+        }
+      }
+    },
+    ConditionText = "UI_Locked_Des_4040003",
+    Remark = "1.8公会战层数条件-3"
+  },
+  [4040014] = {
+    ConditionId = 4040014,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      RaidFloorMin = {
+        {
+          1008,
+          2,
+          15
+        }
+      }
+    },
+    ConditionText = "UI_Locked_Des_4040004",
+    Remark = "1.8公会战层数条件-4"
+  },
+  [4040015] = {
+    ConditionId = 4040015,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      RaidFloorMin = {
+        {
+          1008,
+          2,
+          30
+        }
+      }
+    },
+    ConditionText = "UI_Locked_Des_4040005",
+    Remark = "1.8公会战层数条件-5"
+  },
+  [4040016] = {
+    ConditionId = 4040016,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      RaidFloorMin = {
+        {
+          1008,
+          2,
+          60
+        }
+      }
+    },
+    ConditionText = "UI_Locked_Des_4040006",
+    Remark = "1.8公会战层数条件-6"
   },
   [7072038] = {
     ConditionId = 7072038,
@@ -14439,8 +15088,8 @@ return ReadOnly("Condition", {
     ConditionId = 12000201,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerLevelMin = T.RT_186,
-      QuestChain = T.RT_185
+      PlayerLevelMin = T.RT_188,
+      QuestChain = T.RT_187
     },
     Remark = "东国引入任务2完成+42级"
   },
@@ -14448,8 +15097,8 @@ return ReadOnly("Condition", {
     ConditionId = 12010001,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerLevelMin = T.RT_186,
-      QuestChain = T.RT_187
+      PlayerLevelMin = T.RT_188,
+      QuestChain = T.RT_189
     },
     Remark = "东国一期的解锁条件42级"
   },
@@ -14457,7 +15106,7 @@ return ReadOnly("Condition", {
     ConditionId = 12010101,
     ConditionLogic = "AND",
     ConditionMap = {
-      Quest = T.RT_189
+      Quest = T.RT_191
     },
     Remark = "东国印象商店解锁条件"
   },
@@ -14474,7 +15123,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       Quest = {12010317},
-      QuestChain = T.RT_192
+      QuestChain = T.RT_194
     },
     Remark = "东国一期（扶疏线）"
   },
@@ -14483,7 +15132,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       Quest = {12010318},
-      QuestChain = T.RT_193
+      QuestChain = T.RT_195
     },
     Remark = "东国一期（虬先生）"
   },
@@ -14492,7 +15141,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       Quest = {12010319},
-      QuestChain = T.RT_191
+      QuestChain = T.RT_193
     },
     Remark = "东国一期（煜明）"
   },
@@ -14532,8 +15181,8 @@ return ReadOnly("Condition", {
     ConditionId = 12010602,
     ConditionLogic = "AND",
     ConditionMap = {
-      PlayerLevelMin = T.RT_197,
-      QuestChain = T.RT_195
+      PlayerLevelMin = T.RT_199,
+      QuestChain = T.RT_197
     },
     Remark = "东国二期解锁条件-45+东一"
   },
@@ -14605,25 +15254,25 @@ return ReadOnly("Condition", {
   [12020210] = {
     ConditionId = 12020210,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_203,
+    ConditionMap = T.RT_205,
     Remark = "东国二期12020210任务完成"
   },
   [12020214] = {
     ConditionId = 12020214,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_205,
+    ConditionMap = T.RT_207,
     Remark = "东国二期12020214任务完成"
   },
   [12020306] = {
     ConditionId = 12020306,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_207,
+    ConditionMap = T.RT_209,
     Remark = "东国二期12020306任务完成"
   },
   [12020309] = {
     ConditionId = 12020309,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_209,
+    ConditionMap = T.RT_211,
     Remark = "东国二期12020309任务完成"
   },
   [12020406] = {
@@ -14669,7 +15318,7 @@ return ReadOnly("Condition", {
   [12020612] = {
     ConditionId = 12020612,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_211,
+    ConditionMap = T.RT_213,
     Remark = "东国二期12020612任务完成"
   },
   [12020619] = {
@@ -14742,7 +15391,7 @@ return ReadOnly("Condition", {
     ConditionId = 20020801,
     ConditionLogic = "AND",
     ConditionMap = {
-      Quest = T.RT_233,
+      Quest = T.RT_237,
       QuestChain = T.RT_44
     },
     Remark = "莱娜支线解锁条件"
@@ -14767,7 +15416,7 @@ return ReadOnly("Condition", {
     ConditionId = 20021301,
     ConditionLogic = "AND",
     ConditionMap = {
-      TrueQuest = T.RT_233
+      TrueQuest = T.RT_237
     },
     Remark = "玛尔洁支线任务一阶段完成"
   },
@@ -14827,7 +15476,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "AND",
     ConditionMap = {
       Quest = T.RT_108,
-      QuestChain = T.RT_190,
+      QuestChain = T.RT_192,
       TeleportIsUnlock = {1104}
     },
     Remark = "马库斯第一环任务完成且潮声岩穴传送点解锁，且完成主线120102（进钓鱼区域的机关门在主线里打开，防止没完成主线就传进去）"
@@ -15006,7 +15655,7 @@ return ReadOnly("Condition", {
     ConditionId = 20023801,
     ConditionLogic = "AND",
     ConditionMap = {
-      HyperCardLevel = T.RT_238,
+      HyperCardLevel = T.RT_242,
       PlayerLevelMin = T.RT_72
     },
     Remark = "【灵化武器】任务二解锁条件"
@@ -15036,7 +15685,7 @@ return ReadOnly("Condition", {
   [20030401] = {
     ConditionId = 20030401,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_194,
+    ConditionMap = T.RT_196,
     Remark = "煜明支线任务接取"
   },
   [20030803] = {
@@ -15076,7 +15725,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {10010204},
-      Quest = T.RT_244
+      Quest = T.RT_248
     },
     Remark = "西比尔"
   },
@@ -15103,7 +15752,7 @@ return ReadOnly("Condition", {
   [20100502] = {
     ConditionId = 20100502,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_246,
+    ConditionMap = T.RT_250,
     Remark = "白（追加1）"
   },
   [20100601] = {
@@ -15117,19 +15766,19 @@ return ReadOnly("Condition", {
   [20100602] = {
     ConditionId = 20100602,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_248,
+    ConditionMap = T.RT_252,
     Remark = "恩里克（追加1）"
   },
   [20100603] = {
     ConditionId = 20100603,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_250,
+    ConditionMap = T.RT_254,
     Remark = "恩里克（追加2）"
   },
   [20100701] = {
     ConditionId = 20100701,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_252,
+    ConditionMap = T.RT_256,
     Remark = "赛琪"
   },
   [20100702] = {
@@ -15151,13 +15800,13 @@ return ReadOnly("Condition", {
   [20100801] = {
     ConditionId = 20100801,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_254,
+    ConditionMap = T.RT_258,
     Remark = "玛尔洁"
   },
   [20100901] = {
     ConditionId = 20100901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_256,
+    ConditionMap = T.RT_260,
     Remark = "奥特赛德"
   },
   [20101001] = {
@@ -15171,7 +15820,7 @@ return ReadOnly("Condition", {
   [20101002] = {
     ConditionId = 20101002,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_258,
+    ConditionMap = T.RT_262,
     Remark = "菲娜（追加1）"
   },
   [20101101] = {
@@ -15194,7 +15843,7 @@ return ReadOnly("Condition", {
   [20101103] = {
     ConditionId = 20101103,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_260,
+    ConditionMap = T.RT_264,
     Remark = "黎瑟（追加2）"
   },
   [20101104] = {
@@ -15225,7 +15874,7 @@ return ReadOnly("Condition", {
   [20101107] = {
     ConditionId = 20101107,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_262,
+    ConditionMap = T.RT_221,
     Remark = "黎瑟（追加6）"
   },
   [20101201] = {
@@ -15256,7 +15905,7 @@ return ReadOnly("Condition", {
   [20101302] = {
     ConditionId = 20101302,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_264,
+    ConditionMap = T.RT_266,
     Remark = "阿瓦尔（追加1）"
   },
   [20101303] = {
@@ -15271,7 +15920,7 @@ return ReadOnly("Condition", {
     ConditionId = 20101304,
     ConditionLogic = "OR",
     ConditionMap = {
-      Quest = T.RT_265
+      Quest = T.RT_267
     },
     Remark = "阿瓦尔（追加3）"
   },
@@ -15346,7 +15995,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {11012427},
-      Quest = T.RT_266
+      Quest = T.RT_268
     },
     Remark = "卡嘉（追加1）"
   },
@@ -15361,8 +16010,16 @@ return ReadOnly("Condition", {
   [20101504] = {
     ConditionId = 20101504,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_268,
+    ConditionMap = T.RT_270,
     Remark = "卡嘉（追加3）"
+  },
+  [20101505] = {
+    ConditionId = 20101505,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DialogueHasRead = {12082021}
+    },
+    Remark = "卡嘉（追加4）"
   },
   [20101601] = {
     ConditionId = 20101601,
@@ -15373,7 +16030,7 @@ return ReadOnly("Condition", {
   [20101602] = {
     ConditionId = 20101602,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_271,
+    ConditionMap = T.RT_273,
     Remark = "法露茜（追加1）"
   },
   [20101603] = {
@@ -15417,7 +16074,7 @@ return ReadOnly("Condition", {
   [20101901] = {
     ConditionId = 20101901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_273,
+    ConditionMap = T.RT_275,
     Remark = "海尔法"
   },
   [20101902] = {
@@ -15433,14 +16090,14 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {11016701},
-      Quest = T.RT_265
+      Quest = T.RT_267
     },
     Remark = "海尔法（追加2）"
   },
   [20102001] = {
     ConditionId = 20102001,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_271,
+    ConditionMap = T.RT_273,
     Remark = "维吉尔"
   },
   [20102002] = {
@@ -15454,19 +16111,19 @@ return ReadOnly("Condition", {
   [20102101] = {
     ConditionId = 20102101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_275,
+    ConditionMap = T.RT_277,
     Remark = "迪斯一世"
   },
   [20102102] = {
     ConditionId = 20102102,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_277,
+    ConditionMap = T.RT_279,
     Remark = "迪斯一世（追加1）"
   },
   [20102201] = {
     ConditionId = 20102201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_279,
+    ConditionMap = T.RT_281,
     Remark = "普奇"
   },
   [20102301] = {
@@ -15488,13 +16145,13 @@ return ReadOnly("Condition", {
   [20102401] = {
     ConditionId = 20102401,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_260,
+    ConditionMap = T.RT_264,
     Remark = "布鲁斯"
   },
   [20102402] = {
     ConditionId = 20102402,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_281,
+    ConditionMap = T.RT_283,
     Remark = "布鲁斯（追加1）"
   },
   [20102501] = {
@@ -15508,25 +16165,25 @@ return ReadOnly("Condition", {
   [20102601] = {
     ConditionId = 20102601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_281,
+    ConditionMap = T.RT_283,
     Remark = "幻景"
   },
   [20102602] = {
     ConditionId = 20102602,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_283,
+    ConditionMap = T.RT_285,
     Remark = "幻景（追加1）"
   },
   [20102701] = {
     ConditionId = 20102701,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_258,
+    ConditionMap = T.RT_262,
     Remark = "卡珊德拉"
   },
   [20102801] = {
     ConditionId = 20102801,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_258,
+    ConditionMap = T.RT_262,
     Remark = "塞维欧"
   },
   [20102901] = {
@@ -15666,22 +16323,38 @@ return ReadOnly("Condition", {
   [20103701] = {
     ConditionId = 20103701,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_262,
+    ConditionMap = T.RT_221,
     Remark = "蕾伊"
+  },
+  [20103801] = {
+    ConditionId = 20103801,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DialogueHasRead = {12081830}
+    },
+    Remark = "克拉拉"
+  },
+  [20103901] = {
+    ConditionId = 20103901,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DialogueHasRead = {12081723}
+    },
+    Remark = "卡诺"
   },
   [20300101] = {
     ConditionId = 20300101,
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {12001123},
-      Quest = T.RT_286
+      Quest = T.RT_288
     },
     Remark = "止流"
   },
   [20300102] = {
     ConditionId = 20300102,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_287,
+    ConditionMap = T.RT_289,
     Remark = "止流（追加1）"
   },
   [20300103] = {
@@ -15696,7 +16369,7 @@ return ReadOnly("Condition", {
   [20300104] = {
     ConditionId = 20300104,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_289,
+    ConditionMap = T.RT_291,
     Remark = "止流（追加3）"
   },
   [20300105] = {
@@ -15734,13 +16407,13 @@ return ReadOnly("Condition", {
   [20300201] = {
     ConditionId = 20300201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_291,
+    ConditionMap = T.RT_293,
     Remark = "锦鲤皎皎"
   },
   [20300301] = {
     ConditionId = 20300301,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_293,
+    ConditionMap = T.RT_295,
     Remark = "飏"
   },
   [20300302] = {
@@ -15755,7 +16428,7 @@ return ReadOnly("Condition", {
   [20300401] = {
     ConditionId = 20300401,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_295,
+    ConditionMap = T.RT_297,
     Remark = "煜明"
   },
   [20300402] = {
@@ -15785,13 +16458,13 @@ return ReadOnly("Condition", {
   [20300502] = {
     ConditionId = 20300502,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_297,
+    ConditionMap = T.RT_299,
     Remark = "虬先生（追加1）"
   },
   [20300601] = {
     ConditionId = 20300601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_299,
+    ConditionMap = T.RT_301,
     Remark = "扶疏"
   },
   [20300602] = {
@@ -15911,27 +16584,27 @@ return ReadOnly("Condition", {
   [20400101] = {
     ConditionId = 20400101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_302,
+    ConditionMap = T.RT_304,
     Remark = "梦中的{性别2：少年|少女}"
   },
   [20400102] = {
     ConditionId = 20400102,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_303,
+    ConditionMap = T.RT_305,
     Remark = "梦中的{性别2：少年|少女}（追加1）"
   },
   [20400103] = {
     ConditionId = 20400103,
     ConditionLogic = "OR",
     ConditionMap = {
-      DialogueHasRead = T.RT_304
+      DialogueHasRead = T.RT_306
     },
     Remark = "梦中的{性别2：少年|少女}（追加2）"
   },
   [20400104] = {
     ConditionId = 20400104,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_275,
+    ConditionMap = T.RT_277,
     Remark = "梦中的{性别2：少年|少女}（追加3）"
   },
   [20400105] = {
@@ -15939,7 +16612,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {11012430},
-      Quest = T.RT_266
+      Quest = T.RT_268
     },
     Remark = "梦中的{性别2：少年|少女}（追加4）"
   },
@@ -15993,20 +16666,20 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {10104303},
-      Quest = T.RT_310
+      Quest = T.RT_323
     },
     Remark = "维德弗尼尔山脉"
   },
   [30100301] = {
     ConditionId = 30100301,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_312,
+    ConditionMap = T.RT_325,
     Remark = "天之树"
   },
   [30100401] = {
     ConditionId = 30100401,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_314,
+    ConditionMap = T.RT_327,
     Remark = "群星绮晶"
   },
   [30100402] = {
@@ -16014,7 +16687,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {10106310},
-      Quest = T.RT_315
+      Quest = T.RT_328
     },
     Remark = "群星绮晶（追加1）"
   },
@@ -16029,19 +16702,19 @@ return ReadOnly("Condition", {
   [30100501] = {
     ConditionId = 30100501,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_252,
+    ConditionMap = T.RT_256,
     Remark = "泪湖"
   },
   [30100601] = {
     ConditionId = 30100601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_312,
+    ConditionMap = T.RT_325,
     Remark = "月石"
   },
   [30100701] = {
     ConditionId = 30100701,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_289,
+    ConditionMap = T.RT_291,
     Remark = "尘漠石海"
   },
   [30100801] = {
@@ -16049,14 +16722,14 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {12013420},
-      Quest = T.RT_316
+      Quest = T.RT_329
     },
     Remark = "尘漠"
   },
   [30100901] = {
     ConditionId = 30100901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_318,
+    ConditionMap = T.RT_331,
     Remark = "忘忧草"
   },
   [30300101] = {
@@ -16076,7 +16749,7 @@ return ReadOnly("Condition", {
   [30300202] = {
     ConditionId = 30300202,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_246,
+    ConditionMap = T.RT_250,
     Remark = "皎皎之民（追加1）"
   },
   [30300301] = {
@@ -16094,19 +16767,19 @@ return ReadOnly("Condition", {
   [30300303] = {
     ConditionId = 30300303,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_256,
+    ConditionMap = T.RT_260,
     Remark = "卡戎之民（追加2）"
   },
   [30300304] = {
     ConditionId = 30300304,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_248,
+    ConditionMap = T.RT_252,
     Remark = "卡戎之民（追加3）"
   },
   [30300305] = {
     ConditionId = 30300305,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_277,
+    ConditionMap = T.RT_279,
     Remark = "卡戎之民（追加4）"
   },
   [30300401] = {
@@ -16130,13 +16803,13 @@ return ReadOnly("Condition", {
   [30300501] = {
     ConditionId = 30300501,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_256,
+    ConditionMap = T.RT_260,
     Remark = "骸"
   },
   [30300601] = {
     ConditionId = 30300601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_248,
+    ConditionMap = T.RT_252,
     Remark = "秽蚀"
   },
   [30300701] = {
@@ -16148,31 +16821,31 @@ return ReadOnly("Condition", {
   [30300801] = {
     ConditionId = 30300801,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_291,
+    ConditionMap = T.RT_293,
     Remark = "太皓"
   },
   [30300901] = {
     ConditionId = 30300901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_323,
+    ConditionMap = T.RT_336,
     Remark = "狴犴"
   },
   [30300902] = {
     ConditionId = 30300902,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_325,
+    ConditionMap = T.RT_338,
     Remark = "狴犴（追加1）"
   },
   [30301001] = {
     ConditionId = 30301001,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_327,
+    ConditionMap = T.RT_340,
     Remark = "玄色狴犴"
   },
   [30301101] = {
     ConditionId = 30301101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_289,
+    ConditionMap = T.RT_291,
     Remark = "烛阴"
   },
   [30301102] = {
@@ -16195,7 +16868,7 @@ return ReadOnly("Condition", {
   [30301201] = {
     ConditionId = 30301201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_318,
+    ConditionMap = T.RT_331,
     Remark = "无由生"
   },
   [30301202] = {
@@ -16209,13 +16882,13 @@ return ReadOnly("Condition", {
   [30400101] = {
     ConditionId = 30400101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_302,
+    ConditionMap = T.RT_304,
     Remark = "沙海之梦"
   },
   [30400201] = {
     ConditionId = 30400201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_303,
+    ConditionMap = T.RT_305,
     Remark = "和鸣之力"
   },
   [30400202] = {
@@ -16245,13 +16918,13 @@ return ReadOnly("Condition", {
   [30400301] = {
     ConditionId = 30400301,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_323,
+    ConditionMap = T.RT_336,
     Remark = "大风九章"
   },
   [30400302] = {
     ConditionId = 30400302,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_293,
+    ConditionMap = T.RT_295,
     Remark = "大风九章（追加1）"
   },
   [30400303] = {
@@ -16291,19 +16964,19 @@ return ReadOnly("Condition", {
   [30400401] = {
     ConditionId = 30400401,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_329,
+    ConditionMap = T.RT_342,
     Remark = "烛阴之灾"
   },
   [30400501] = {
     ConditionId = 30400501,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_299,
+    ConditionMap = T.RT_301,
     Remark = "枯荣之法"
   },
   [30400502] = {
     ConditionId = 30400502,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_331,
+    ConditionMap = T.RT_344,
     Remark = "枯荣之法（追加1）"
   },
   [30400601] = {
@@ -16311,7 +16984,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {12013418},
-      Quest = T.RT_316
+      Quest = T.RT_329
     },
     Remark = "太虚"
   },
@@ -16320,7 +16993,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {12013419},
-      Quest = T.RT_316
+      Quest = T.RT_329
     },
     Remark = "太虚符文"
   },
@@ -16351,25 +17024,25 @@ return ReadOnly("Condition", {
   [40012201] = {
     ConditionId = 40012201,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_337,
+    ConditionMap = T.RT_350,
     Remark = "1.3-拍照活动支线-Day2接取"
   },
   [40012301] = {
     ConditionId = 40012301,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_337,
+    ConditionMap = T.RT_350,
     Remark = "1.3-拍照活动支线-Day3接取"
   },
   [40012401] = {
     ConditionId = 40012401,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_339,
+    ConditionMap = T.RT_352,
     Remark = "1.3-拍照活动支线-Day4接取"
   },
   [40012501] = {
     ConditionId = 40012501,
     ConditionLogic = "AND",
-    ConditionMap = T.RT_339,
+    ConditionMap = T.RT_352,
     Remark = "1.3-拍照活动支线-Day5接取"
   },
   [40012601] = {
@@ -16465,7 +17138,7 @@ return ReadOnly("Condition", {
   [40100201] = {
     ConditionId = 40100201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_277,
+    ConditionMap = T.RT_279,
     Remark = "泪湖之夜"
   },
   [40100301] = {
@@ -16562,7 +17235,7 @@ return ReadOnly("Condition", {
   [40300201] = {
     ConditionId = 40300201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_250,
+    ConditionMap = T.RT_254,
     Remark = "恩里克的研究"
   },
   [40300301] = {
@@ -16606,19 +17279,19 @@ return ReadOnly("Condition", {
   [40300501] = {
     ConditionId = 40300501,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_367,
+    ConditionMap = T.RT_380,
     Remark = "香"
   },
   [40300502] = {
     ConditionId = 40300502,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_327,
+    ConditionMap = T.RT_340,
     Remark = "香（追加1）"
   },
   [40300503] = {
     ConditionId = 40300503,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_369,
+    ConditionMap = T.RT_382,
     Remark = "香（追加2）"
   },
   [40300601] = {
@@ -16709,10 +17382,18 @@ return ReadOnly("Condition", {
     },
     Remark = "列车主炮"
   },
+  [40301501] = {
+    ConditionId = 40301501,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      DialogueHasRead = {12081825}
+    },
+    Remark = "外骨骼采矿装置"
+  },
   [40400101] = {
     ConditionId = 40400101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_279,
+    ConditionMap = T.RT_281,
     Remark = "魔笛剧团"
   },
   [40400201] = {
@@ -16734,13 +17415,13 @@ return ReadOnly("Condition", {
   [40400203] = {
     ConditionId = 40400203,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_283,
+    ConditionMap = T.RT_285,
     Remark = "《雪国的孩子》（追加2）"
   },
   [40500101] = {
     ConditionId = 40500101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_252,
+    ConditionMap = T.RT_256,
     Remark = "休憩之所"
   },
   [40500201] = {
@@ -16754,7 +17435,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {10106314},
-      Quest = T.RT_315
+      Quest = T.RT_328
     },
     Remark = "修普诺斯之家（追加1）"
   },
@@ -16771,7 +17452,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {10110818},
-      Quest = T.RT_375
+      Quest = T.RT_388
     },
     Remark = "修普诺斯之家（追加3）"
   },
@@ -16779,7 +17460,7 @@ return ReadOnly("Condition", {
     ConditionId = 40500205,
     ConditionLogic = "OR",
     ConditionMap = {
-      Quest = T.RT_375
+      Quest = T.RT_388
     },
     Remark = "恩里克之死"
   },
@@ -16792,7 +17473,7 @@ return ReadOnly("Condition", {
   [40500401] = {
     ConditionId = 40500401,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_254,
+    ConditionMap = T.RT_258,
     Remark = "狩月人"
   },
   [40500501] = {
@@ -16838,67 +17519,67 @@ return ReadOnly("Condition", {
   [40500506] = {
     ConditionId = 40500506,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_283,
+    ConditionMap = T.RT_285,
     Remark = "卡戎狩猎（追加5）"
   },
   [40500601] = {
     ConditionId = 40500601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_377,
+    ConditionMap = T.RT_390,
     Remark = "银烛狂欢庆典"
   },
   [40500701] = {
     ConditionId = 40500701,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_379,
+    ConditionMap = T.RT_392,
     Remark = "织星客"
   },
   [40500801] = {
     ConditionId = 40500801,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_367,
+    ConditionMap = T.RT_380,
     Remark = "有龙氏"
   },
   [40500901] = {
     ConditionId = 40500901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_325,
+    ConditionMap = T.RT_338,
     Remark = "诫碑"
   },
   [40500902] = {
     ConditionId = 40500902,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_293,
+    ConditionMap = T.RT_295,
     Remark = "诫碑（追加1）"
   },
   [40501001] = {
     ConditionId = 40501001,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_325,
+    ConditionMap = T.RT_338,
     Remark = "应天尉"
   },
   [40501002] = {
     ConditionId = 40501002,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_295,
+    ConditionMap = T.RT_297,
     Remark = "应天尉（追加1）"
   },
   [40501101] = {
     ConditionId = 40501101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_327,
+    ConditionMap = T.RT_340,
     Remark = "白龙祠堂"
   },
   [40501201] = {
     ConditionId = 40501201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_299,
+    ConditionMap = T.RT_301,
     Remark = "祝由"
   },
   [40501301] = {
     ConditionId = 40501301,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_331,
+    ConditionMap = T.RT_344,
     Remark = "枯荣阁"
   },
   [40501401] = {
@@ -16952,25 +17633,25 @@ return ReadOnly("Condition", {
   [40501901] = {
     ConditionId = 40501901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_381,
+    ConditionMap = T.RT_394,
     Remark = "守卫车厢"
   },
   [40502001] = {
     ConditionId = 40502001,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_381,
+    ConditionMap = T.RT_394,
     Remark = "仆从车厢"
   },
   [40502101] = {
     ConditionId = 40502101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_381,
+    ConditionMap = T.RT_394,
     Remark = "头等车厢"
   },
   [40502201] = {
     ConditionId = 40502201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_242,
+    ConditionMap = T.RT_246,
     Remark = "汽笛沙龙"
   },
   [40502301] = {
@@ -17008,13 +17689,13 @@ return ReadOnly("Condition", {
   [40600101] = {
     ConditionId = 40600101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_314,
+    ConditionMap = T.RT_327,
     Remark = "格雷姆矿坑"
   },
   [40600201] = {
     ConditionId = 40600201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_377,
+    ConditionMap = T.RT_390,
     Remark = "盖雷亚剧院"
   },
   [40600301] = {
@@ -17028,13 +17709,13 @@ return ReadOnly("Condition", {
   [40600401] = {
     ConditionId = 40600401,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_329,
+    ConditionMap = T.RT_342,
     Remark = "百年春"
   },
   [40600501] = {
     ConditionId = 40600501,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_297,
+    ConditionMap = T.RT_299,
     Remark = "格林威治考古协会"
   },
   [40600601] = {
@@ -17064,7 +17745,7 @@ return ReadOnly("Condition", {
   [40600901] = {
     ConditionId = 40600901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_240,
+    ConditionMap = T.RT_244,
     Remark = "螺丝刀行会"
   },
   [40700101] = {
@@ -17079,13 +17760,13 @@ return ReadOnly("Condition", {
   [40700201] = {
     ConditionId = 40700201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_273,
+    ConditionMap = T.RT_275,
     Remark = "树刑"
   },
   [40700301] = {
     ConditionId = 40700301,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_264,
+    ConditionMap = T.RT_266,
     Remark = "桂冠卡戎"
   },
   [40700401] = {
@@ -17099,13 +17780,13 @@ return ReadOnly("Condition", {
   [40700501] = {
     ConditionId = 40700501,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_367,
+    ConditionMap = T.RT_380,
     Remark = "龙渊上卿"
   },
   [40700601] = {
     ConditionId = 40700601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_369,
+    ConditionMap = T.RT_382,
     Remark = "悬衡派"
   },
   [40700701] = {
@@ -17121,7 +17802,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {12013410},
-      Quest = T.RT_316
+      Quest = T.RT_329
     },
     Remark = "机枢派"
   },
@@ -17144,13 +17825,13 @@ return ReadOnly("Condition", {
   [40701101] = {
     ConditionId = 40701101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_385,
+    ConditionMap = T.RT_398,
     Remark = "祀烟阁"
   },
   [40701201] = {
     ConditionId = 40701201,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_385,
+    ConditionMap = T.RT_398,
     Remark = "匠矩阁"
   },
   [40701301] = {
@@ -17180,7 +17861,7 @@ return ReadOnly("Condition", {
   [40701601] = {
     ConditionId = 40701601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_268,
+    ConditionMap = T.RT_270,
     Remark = "“牲王”"
   },
   [40800101] = {
@@ -17196,7 +17877,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {10019401},
-      Quest = T.RT_340
+      Quest = T.RT_353
     },
     Remark = "科赛托斯行省"
   },
@@ -17210,7 +17891,7 @@ return ReadOnly("Condition", {
     ConditionId = 40800302,
     ConditionLogic = "OR",
     ConditionMap = {
-      Quest = T.RT_310
+      Quest = T.RT_323
     },
     Remark = "冰湖城（追加1）"
   },
@@ -17219,7 +17900,7 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {10106322},
-      Quest = T.RT_315
+      Quest = T.RT_328
     },
     Remark = "冰湖城（追加2）"
   },
@@ -17254,7 +17935,7 @@ return ReadOnly("Condition", {
   [40800601] = {
     ConditionId = 40800601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_248,
+    ConditionMap = T.RT_252,
     Remark = "红溪城"
   },
   [40800701] = {
@@ -17268,19 +17949,19 @@ return ReadOnly("Condition", {
   [40800801] = {
     ConditionId = 40800801,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_387,
+    ConditionMap = T.RT_400,
     Remark = "凯旋大道"
   },
   [40800901] = {
     ConditionId = 40800901,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_387,
+    ConditionMap = T.RT_400,
     Remark = "絮语河"
   },
   [40801001] = {
     ConditionId = 40801001,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_287,
+    ConditionMap = T.RT_289,
     Remark = "华胥"
   },
   [40801002] = {
@@ -17288,14 +17969,14 @@ return ReadOnly("Condition", {
     ConditionLogic = "OR",
     ConditionMap = {
       DialogueHasRead = {12010014},
-      Quest = T.RT_189
+      Quest = T.RT_191
     },
     Remark = "华胥（追加1）"
   },
   [40801101] = {
     ConditionId = 40801101,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_379,
+    ConditionMap = T.RT_392,
     Remark = "烟津渡"
   },
   [40801201] = {
@@ -17309,7 +17990,7 @@ return ReadOnly("Condition", {
   [40801301] = {
     ConditionId = 40801301,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_318,
+    ConditionMap = T.RT_331,
     Remark = "虞泉"
   },
   [40801401] = {
@@ -17339,7 +18020,7 @@ return ReadOnly("Condition", {
   [40801701] = {
     ConditionId = 40801701,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_385,
+    ConditionMap = T.RT_398,
     Remark = "参商港"
   },
   [40801801] = {
@@ -17457,13 +18138,13 @@ return ReadOnly("Condition", {
   [40900501] = {
     ConditionId = 40900501,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_199,
+    ConditionMap = T.RT_201,
     Remark = "夜莺飞往彩色的梦"
   },
   [40900601] = {
     ConditionId = 40900601,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_196,
+    ConditionMap = T.RT_198,
     Remark = "烟津掠影蔽香尘"
   },
   [40900701] = {
@@ -17487,8 +18168,16 @@ return ReadOnly("Condition", {
   [40901001] = {
     ConditionId = 40901001,
     ConditionLogic = "OR",
-    ConditionMap = T.RT_262,
+    ConditionMap = T.RT_221,
     Remark = "行于破晓"
+  },
+  [40901101] = {
+    ConditionId = 40901101,
+    ConditionLogic = "OR",
+    ConditionMap = {
+      QuestChain = {120801}
+    },
+    Remark = "汽笛为谁而鸣"
   },
   [51001601] = {
     ConditionId = 51001601,
@@ -17587,6 +18276,25 @@ return ReadOnly("Condition", {
       }
     },
     Remark = "有限奖池活动1.7的结束条件"
+  },
+  [103021006] = {
+    ConditionId = 103021006,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      HaveItem = {
+        {
+          "Skin",
+          240102,
+          1
+        },
+        {
+          "Skin",
+          310202,
+          1
+        }
+      }
+    },
+    Remark = "摘星祈月（有限池-九尾狐）"
   },
   [105101018] = {
     ConditionId = 105101018,
@@ -17692,6 +18400,14 @@ return ReadOnly("Condition", {
     },
     Remark = "Sp黎瑟皮肤试玩完成"
   },
+  [105102027] = {
+    ConditionId = 105102027,
+    ConditionLogic = "AND",
+    ConditionMap = {
+      TrialEventFinish = {105102027}
+    },
+    Remark = "卡嘉皮肤试玩完成"
+  },
   [110201024] = {
     ConditionId = 110201024,
     ConditionLogic = "AND",
@@ -17743,7 +18459,7 @@ return ReadOnly("Condition", {
     ConditionId = 114001100,
     ConditionLogic = "AND",
     ConditionMap = {
-      ComeBackEventScore = {100}
+      ComeBackEventScore = T.RT_179
     },
     Remark = "回归活动任务100点数"
   },

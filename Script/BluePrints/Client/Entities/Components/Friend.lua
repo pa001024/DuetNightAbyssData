@@ -129,10 +129,19 @@ function Component:FriendCancleStar(Uid, bStar)
   self:CallServer("FriendCancleStar", Cb, Uid)
 end
 
+function Component:InvalidateFriendSearch()
+  self.FriendSearchRequestId = (self.FriendSearchRequestId or 0) + 1
+end
+
 function Component:FriendSearch(Uid)
+  self:InvalidateFriendSearch()
+  local RequestId = self.FriendSearchRequestId
   self.logger.info("FriendSearch", Uid)
   
   local function Cb(ErrCode, AvatarInfo)
+    if RequestId ~= self.FriendSearchRequestId then
+      return
+    end
     DebugPrint("FriendSearch", ErrorCode:Name(ErrCode))
     PrintTable(AvatarInfo, 10, "FriendSearch")
     FriendController:RecvResponse(FriendCommon.EventId.Search, ErrCode, Uid, AvatarInfo)

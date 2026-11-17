@@ -2,6 +2,9 @@ require("UnLua")
 local M = Class({
   "BluePrints.UI.BP_UIState_C"
 })
+local FQuestReviewDataManager = require("BluePrints.Managers.QuestReviewDataManager")
+local RewardUtils = require("Utils.RewardUtils")
+local CommonConst = require("CommonConst")
 
 function M:Destruct()
   if self.Type == "BackUp" then
@@ -18,12 +21,16 @@ function M:OnLoaded(...)
   self.Text_SubTitle:SetTexT(GText(self.Info.ChapterName))
   self.Text_Title:SetTexT(GText(self.Info.CantoName))
   local IconDynaMaterial = self.Image_TitleIcon:GetDynamicMaterial()
-  if IconDynaMaterial then
-    IconDynaMaterial:SetTextureParameterValue("Mask2", LoadObject(self.Info.IconPath))
+  local IconObj
+  if self.Info.IconPath then
+    IconObj = LoadObject(self.Info.IconPath)
+  end
+  if IconDynaMaterial and IconObj then
+    IconDynaMaterial:SetTextureParameterValue("Mask2", IconObj)
   end
   local VXIconDynaMaterial = self.TitleIcon_VX:GetDynamicMaterial()
-  if VXIconDynaMaterial then
-    VXIconDynaMaterial:SetTextureParameterValue("Mask2", LoadObject(self.Info.IconPath))
+  if VXIconDynaMaterial and IconObj then
+    VXIconDynaMaterial:SetTextureParameterValue("Mask2", IconObj)
   end
   self.Text_Tips:SetTexT(GText("UI_GACHA_NEXT"))
   self:SetInputUIOnly(true)
@@ -56,6 +63,12 @@ function M:OnLoaded(...)
     self:PlayAnimation(self.End_In)
     if self.Type == "BackUp" then
       self:InitBackUpUI(self.EndingData)
+      self.End_In:BindToAnimationFinished(self, {
+        self,
+        function()
+          self.Group_Button:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+        end
+      })
     else
       self.Btn_FullClose.OnClicked:Add(self, self.OnClick)
     end
@@ -77,7 +90,6 @@ end
 function M:InitBackUpUI(EndingData)
   self.Text_SubTitle:SetVisibility(UE4.ESlateVisibility.Collapsed)
   self.EndImage:SetVisibility(UE4.ESlateVisibility.HitTestInvisible)
-  self.Group_Button:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
   self.Text_Tips:SetTexT(GText("UI_QuestEnd_1301_01"))
   self.Btn_1:SetText(GText("UI_QuestEnd_1301_02"))
   self.Btn_2:SetText(GText("UI_QuestEnd_1301_03"))
@@ -94,9 +106,17 @@ function M:OnBackUpClick()
     self,
     function()
       local UIManger = UIManager(self)
+      local EndingData = self.EndingData
       AudioManager(self):SetEventSoundParam(self, "Close", {ToEnd = 1})
       self:OnClose()
-      UIManger:LoadUINew("QuestReviewRoot")
+      local Chapters = FQuestReviewDataManager:GetQuestReviewData()
+      local QuestReviewRoot = UIManger:LoadUINew("QuestReviewRoot", Chapters, self.EndingData.RedoQuestId)
+      local RewardId = EndingData and EndingData.EndRewardId
+      local RewardData = RewardId and 0 ~= RewardId and DataMgr.Reward and DataMgr.Reward[RewardId]
+      if EndingData and EndingData.EndType == CommonConst.QuestEndType.False and RewardData then
+        local Rewards = RewardUtils:GetRewards(RewardId, nil)
+        UIUtils.ShowGetItemPageAndOpenBagIfNeeded(nil, nil, nil, Rewards, false, nil, QuestReviewRoot, true)
+      end
     end
   })
   self:PlayAnimation(self.Out)

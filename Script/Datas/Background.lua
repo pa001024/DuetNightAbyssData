@@ -59,5 +59,27 @@ return ReadOnly("Background", {
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_LiseFeina.T_Head_LiseFeina'",
     Name = "UI_Background_Name_6",
     PersonalInfoWidget = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_LiseFeina.T_Menu_LiseFeina'"
+  },
+  [1007] = {
+    AccessText = "UI_LimitedPrizePool_Background18_1",
+    BackgroundId = 1007,
+    BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_XierBaiheng.T_Menu_XierBaiheng'",
+    Des = "UI_Background_Des_1",
+    EscWidget = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_XierBaiheng.T_Menu_XierBaiheng'",
+    FriendWidget = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_XierBaiheng.T_Menu_XierBaiheng'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_XierBaiheng.T_Head_XierBaiheng'",
+    Name = "UI_Background_Name_7",
+    PersonalInfoWidget = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_XierBaiheng.T_Menu_XierBaiheng'"
+  },
+  [1008] = {
+    AccessText = "UI_Banner_Get_14",
+    BackgroundId = 1008,
+    BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_NifuLien.T_Menu_NifuLien'",
+    Des = "UI_Background_Des_1",
+    EscWidget = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_NifuLien.T_Menu_NifuLien'",
+    FriendWidget = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_NifuLien.T_Menu_NifuLien'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_NifuLinen.T_Head_NifuLinen'",
+    Name = "UI_Background_Name_8",
+    PersonalInfoWidget = "Texture2D'/Game/UI/Texture/Dynamic/Image/Menu/T_Menu_NifuLien.T_Menu_NifuLien'"
   }
 })

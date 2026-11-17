@@ -23,8 +23,14 @@ return ReadOnly("SkillSplitEvalFormulate", {
   ["$Source:GetRootSource():GetFloat('Xibi_Skill04_Rate')$"] = function(Source, SkillLevel, Target)
     return Source:GetRootSource():GetFloat("Xibi_Skill04_Rate")
   end,
+  ["$Source:GetInt('Katana10699Bullet')$"] = function(Source, SkillLevel, Target)
+    return Source:GetInt("Katana10699Bullet")
+  end,
   ["$Source:GetRootSource():GetInt('PassiveWaitingNum')$"] = function(Source, SkillLevel, Target)
     return Source:GetRootSource():GetInt("PassiveWaitingNum")
+  end,
+  ["$Source:GetFloat('LinenSkill02ShootRate')*Source:GetCurrentWeaponAttr('MultiShoot', 1)$"] = function(Source, SkillLevel, Target)
+    return Source:GetFloat("LinenSkill02ShootRate") * Source:GetCurrentWeaponAttr("MultiShoot", 1)
   end,
   ["$Source:GetInt('MagazineBulletNum_20505')$"] = function(Source, SkillLevel, Target)
     return Source:GetInt("MagazineBulletNum_20505")
@@ -41,7 +47,13 @@ return ReadOnly("SkillSplitEvalFormulate", {
   ["$Source:GetInt('AddSkill02BulletNum')$"] = function(Source, SkillLevel, Target)
     return Source:GetInt("AddSkill02BulletNum")
   end,
-  ["$Source:GetFloat('LinenSkill02ShootRate')*Source:GetCurrentWeaponAttr('MultiShoot', 1)$"] = function(Source, SkillLevel, Target)
-    return Source:GetFloat("LinenSkill02ShootRate") * Source:GetCurrentWeaponAttr("MultiShoot", 1)
+  ["$Source:GetFloat('FeinaSkill01DmgRate')*Source:GetFloat('FeinaSkill01ConsumeNum')$"] = function(Source, SkillLevel, Target)
+    return Source:GetFloat("FeinaSkill01DmgRate") * Source:GetFloat("FeinaSkill01ConsumeNum")
+  end,
+  ["$math.min(math.floor(Source.RangedWeapon:GetAttr('BulletMax')*Source:GetFloat('FeinaSkill01Consume')),Source:GetFloat('FeinaSkill01Max'),Source.RangedWeapon:GetAttr('MagazineBulletNum'))$"] = function(Source, SkillLevel, Target)
+    return math.min(math.floor(Source.RangedWeapon:GetAttr("BulletMax") * Source:GetFloat("FeinaSkill01Consume")), Source:GetFloat("FeinaSkill01Max"), Source.RangedWeapon:GetAttr("MagazineBulletNum"))
+  end,
+  ["$Source:GetFloat('FeinaSkill01ConsumeNum')$"] = function(Source, SkillLevel, Target)
+    return Source:GetFloat("FeinaSkill01ConsumeNum")
   end
 })

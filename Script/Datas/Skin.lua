@@ -42,46 +42,52 @@ T.RT_9 = {
   120160,
   120161
 }
-T.RT_10 = {160111}
-T.RT_11 = {160118}
-T.RT_12 = {
+T.RT_10 = {
+  120193,
+  120194,
+  120195
+}
+T.RT_11 = {1601084}
+T.RT_12 = {160118}
+T.RT_13 = {
   [12010121] = 1
 }
-T.RT_13 = {160318}
-T.RT_14 = {160319}
-T.RT_15 = {160156}
-T.RT_16 = {
+T.RT_14 = {160318}
+T.RT_15 = {160319}
+T.RT_16 = {160156}
+T.RT_17 = {
   [12010221] = 1
 }
-T.RT_17 = {
+T.RT_18 = {
   0.1,
   5,
   10
 }
-T.RT_18 = {
+T.RT_19 = {
   120178,
   120179,
   120180
 }
-T.RT_19 = {
+T.RT_20 = {
   [10014] = 1
 }
-T.RT_20 = {
-  HeadSculpture = T.RT_19,
-  Resource = T.RT_1
-}
 T.RT_21 = {
-  [10016] = 1
-}
-T.RT_22 = {
-  HeadSculpture = T.RT_21,
+  HeadSculpture = T.RT_20,
   Resource = T.RT_1
 }
+T.RT_22 = {1601085}
 T.RT_23 = {
-  [10013] = 1
+  [10016] = 1
 }
 T.RT_24 = {
   HeadSculpture = T.RT_23,
+  Resource = T.RT_1
+}
+T.RT_25 = {
+  [10013] = 1
+}
+T.RT_26 = {
+  HeadSculpture = T.RT_25,
   Resource = T.RT_1
 }
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
@@ -285,7 +291,7 @@ return ReadOnly("Skin", {
   },
   [1801] = {
     CharId = 1801,
-    DefaultItem = T.RT_20,
+    DefaultItem = T.RT_21,
     Des = "UI_Skin_Des_1801",
     ExcludeCollect = true,
     ExcludeCollectServer = true,
@@ -536,6 +542,28 @@ return ReadOnly("Skin", {
     SkinName = "UI_Skin_Name_3202",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [3203] = {
+    CharId = 3203,
+    DefaultItem = {
+      HeadSculpture = {
+        [10034] = 1
+      },
+      Resource = T.RT_1
+    },
+    Des = "UI_Skin_Des_3203",
+    ExcludeCollect = true,
+    ExcludeCollectServer = true,
+    Icon = "/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarKajia",
+    NpcSkinModelId = 3203,
+    Rarity = 5,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_3203",
+    SkinId = 3203,
+    SkinModelId = 3203,
+    SkinName = "UI_Skin_Name_3203",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [3301] = {
     CharId = 3301,
     DefaultItem = {
@@ -560,7 +588,7 @@ return ReadOnly("Skin", {
   },
   [4101] = {
     CharId = 4101,
-    DefaultItem = T.RT_22,
+    DefaultItem = T.RT_24,
     Des = "UI_Skin_Des_4101",
     ExcludeCollect = true,
     ExcludeCollectServer = true,
@@ -599,7 +627,7 @@ return ReadOnly("Skin", {
   },
   [4103] = {
     CharId = 4103,
-    DefaultItem = T.RT_22,
+    DefaultItem = T.RT_24,
     Des = "UI_Skin_Des_4103",
     ExcludeCollect = true,
     ExcludeCollectServer = true,
@@ -748,7 +776,7 @@ return ReadOnly("Skin", {
   },
   [5401] = {
     CharId = 5401,
-    DefaultItem = T.RT_24,
+    DefaultItem = T.RT_26,
     Des = "UI_Skin_Des_5401",
     ExcludeCollect = true,
     ExcludeCollectServer = true,
@@ -765,7 +793,7 @@ return ReadOnly("Skin", {
   },
   [5402] = {
     CharId = 5402,
-    DefaultItem = T.RT_24,
+    DefaultItem = T.RT_26,
     Des = "UI_Skin_Des_5402",
     ExcludeCollect = true,
     ExcludeCollectServer = true,
@@ -816,7 +844,7 @@ return ReadOnly("Skin", {
     DisplayPath = "FileMediaSource'/Game/Asset/UIVideo/Gacha/Gacha_GetSkin_Fuluo01.Gacha_GetSkin_Fuluo01'",
     GetDisplayType = 1,
     GetSoundPath = "event:/ui/btc/cg_fuluo_skin01",
-    GoShopTypeId = {140359},
+    GoShopTypeId = {140611},
     Icon = "/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Fuluo01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarFuluo01",
     MinInterval = 7.8,
@@ -921,7 +949,7 @@ return ReadOnly("Skin", {
     SkinSpine = "WidgetBlueprint'/Game/UI/WBP/GachaNew/Widget/GachaGet/WBP_GachaGet_Avatar_WidgetSuyi01.WBP_GachaGet_Avatar_WidgetSuyi01'",
     SkinTag = "Suyi01",
     Sound = "SOUND_ITEM_NORMAL",
-    TimerInterval = T.RT_17,
+    TimerInterval = T.RT_18,
     UIDisplayTime = 11.5,
     VideoCover = "Texture2D'/Game/UI/Texture/Dynamic/Image/SkinVideo/T_SkinVideo_Suyi.T_SkinVideo_Suyi'"
   },
@@ -949,7 +977,7 @@ return ReadOnly("Skin", {
   },
   [180101] = {
     CharId = 1801,
-    DefaultItem = T.RT_20,
+    DefaultItem = T.RT_21,
     Des = "UI_Skin_Des_180101",
     Icon = "/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Feina01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarFeina01",
@@ -981,7 +1009,7 @@ return ReadOnly("Skin", {
     Des = "UI_Skin_Des_210101",
     DisplayPath = "WidgetBlueprint'/Game/UI/WBP/Get/Widget/Avatar/WBP_Get_Avatar_WidgetShuimu02.WBP_Get_Avatar_WidgetShuimu02'",
     GetDisplayType = 2,
-    GoShopTypeId = {140360},
+    GoShopTypeId = {140612},
     Icon = "/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Shuimu02",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarShuimu02",
     MinInterval = 6,
@@ -997,7 +1025,7 @@ return ReadOnly("Skin", {
     SkinSpine = "WidgetBlueprint'/Game/UI/WBP/GachaNew/Widget/GachaGet/WBP_GachaGet_Avatar_WidgetShuimu01.WBP_GachaGet_Avatar_WidgetShuimu01'",
     SkinTag = "Shuimu02",
     Sound = "SOUND_ITEM_NORMAL",
-    TimerInterval = T.RT_17
+    TimerInterval = T.RT_18
   },
   [210102] = {
     BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Bust/Avatar/T_Bust_Shuimu01.T_Bust_Shuimu01'",
@@ -1119,6 +1147,21 @@ return ReadOnly("Skin", {
     UIDisplayTime = 14.5,
     VideoCover = "Texture2D'/Game/UI/Texture/Dynamic/Image/SkinVideo/T_SkinVideo_Baiheng.T_SkinVideo_Baiheng'"
   },
+  [240102] = {
+    CharId = 2401,
+    Des = "UI_Skin_Des_240102",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Baiheng02.T_Head_Baiheng02'",
+    LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarBaiheng02.T_Gacha_AvatarBaiheng02'",
+    NpcSkinModelId = 240189,
+    Rarity = 5,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_240102",
+    SkinId = 240102,
+    SkinModelId = 240189,
+    SkinName = "UI_Skin_Name_240102",
+    SkinTag = "Baiheng02",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [310101] = {
     BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Bust/Avatar/T_Bust_Linen01.T_Bust_Linen01'",
     CharId = 3101,
@@ -1150,8 +1193,26 @@ return ReadOnly("Skin", {
     SkinTag = "Xierda01",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [310202] = {
+    CharId = 3102,
+    Des = "UI_Skin_Des_310202",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Xier02.T_Head_Xier02'",
+    LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarXier02.T_Gacha_AvatarXier02'",
+    NpcSkinModelId = 310289,
+    Rarity = 5,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_310202",
+    SkinId = 310202,
+    SkinModelId = 310289,
+    SkinName = "UI_Skin_Name_310202",
+    SkinTag = "Xierda02",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [310401] = {
     AutoHair = 310491,
+    BattleCharUIMap = {
+      [51] = 52
+    },
     BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Bust/Avatar/T_Bust_Falu01.T_Bust_Falu01'",
     CharId = 3104,
     DefaultItem = {
@@ -1172,6 +1233,8 @@ return ReadOnly("Skin", {
     MinInterval = 12.5,
     NpcSkinModelId = 310499,
     Rarity = 5,
+    RegainItemId = 111,
+    RegainItemNum = 25,
     ReleaseVersion = 160,
     SkinDescribe = "UI_Skin_Des_310401",
     SkinId = 310401,
@@ -1202,9 +1265,42 @@ return ReadOnly("Skin", {
     SkinTag = "Kamila01",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [320301] = {
+    AutoHair = 320392,
+    BattleCharUIMap = {
+      [49] = 50
+    },
+    BigIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Bust/Avatar/T_Bust_Kajia01.T_Bust_Kajia01'",
+    CharId = 3203,
+    DefaultItem = {
+      Hair = {
+        [320392] = 1
+      },
+      HeadSculpture = {
+        [20017] = 1
+      }
+    },
+    Des = "UI_Skin_Des_320301",
+    GoShopTypeId = {140601},
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia01.T_Head_Kajia01'",
+    LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarKajia01.T_Gacha_AvatarKajia01'",
+    MinInterval = 5.5,
+    NpcSkinModelId = 320399,
+    Rarity = 5,
+    RegainItemId = 111,
+    RegainItemNum = 25,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_320301",
+    SkinId = 320301,
+    SkinModelId = 320399,
+    SkinName = "UI_Skin_Name_320301",
+    SkinTag = "Kajia01",
+    Sound = "SOUND_ITEM_NORMAL",
+    TimerInterval = T.RT_18
+  },
   [410101] = {
     CharId = 4101,
-    DefaultItem = T.RT_22,
+    DefaultItem = T.RT_24,
     Des = "UI_Skin_Des_410101",
     Icon = "/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Lise01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarLise01",
@@ -1290,7 +1386,7 @@ return ReadOnly("Skin", {
     SkinName = "UI_Skin_Name_410301",
     SkinTag = "SpLise01",
     Sound = "SOUND_ITEM_NORMAL",
-    TimerInterval = T.RT_17,
+    TimerInterval = T.RT_18,
     UIDisplayTime = 9.5,
     VideoCover = "Texture2D'/Game/UI/Texture/Dynamic/Image/SkinVideo/T_SkinVideo_SpLise.T_SkinVideo_SpLise'"
   },
@@ -1407,6 +1503,7 @@ return ReadOnly("Skin", {
     ExcludeCollect = true,
     Icon = "/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Saiqi01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarSaiqi01",
+    MinInterval = 7,
     NpcSkinModelId = 540299,
     Rarity = 5,
     ReleaseVersion = 200,
@@ -1414,7 +1511,8 @@ return ReadOnly("Skin", {
     SkinId = 540201,
     SkinModelId = 540299,
     SkinName = "UI_Skin_Name_540201",
-    Sound = "SOUND_ITEM_NORMAL"
+    Sound = "SOUND_ITEM_NORMAL",
+    TimerInterval = T.RT_18
   },
   [11010010] = {
     CharId = 1101,
@@ -1638,6 +1736,26 @@ return ReadOnly("Skin", {
     SkinSeries = "BP_07_1",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [11020181] = {
+    CharId = 1102,
+    CommonSkinSettingId = 1102,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 11020181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 11020181,
+    SkinModelId = 11020181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [11030010] = {
     CharId = 1103,
     CommonSkinSettingId = 1103,
@@ -1748,7 +1866,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 1201,
     Des = "UI_Skin_Des_0010",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_10,
+    GoShopTypeId = T.RT_11,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
     NpcSkinModelId = 12010010,
@@ -1768,7 +1886,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 1201,
     Des = "UI_Skin_Des_0011",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_11,
+    GoShopTypeId = T.RT_12,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP02",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP02",
     NpcSkinModelId = 12010011,
@@ -1788,7 +1906,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 120101,
     Des = "UI_Skin_Des_0010",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_10,
+    GoShopTypeId = T.RT_11,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP01",
     NpcSkinModelId = 12010110,
@@ -1808,7 +1926,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 120101,
     Des = "UI_Skin_Des_0011",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_11,
+    GoShopTypeId = T.RT_12,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP02",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP02",
     NpcSkinModelId = 12010111,
@@ -1827,11 +1945,11 @@ return ReadOnly("Skin", {
     CharId = 1201,
     CommonSkinSettingId = 1201,
     DefaultItem = {
-      Hair = T.RT_12
+      Hair = T.RT_13
     },
     Des = "UI_Skin_Des_0121",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_13,
+    GoShopTypeId = T.RT_14,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP03",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP03",
     NpcSkinModelId = 12010121,
@@ -1851,7 +1969,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 1201,
     Des = "UI_Skin_Des_0122",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_14,
+    GoShopTypeId = T.RT_15,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP04",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP04",
     NpcSkinModelId = 12010122,
@@ -1871,7 +1989,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 1201,
     Des = "UI_Skin_Des_0131",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_15,
+    GoShopTypeId = T.RT_16,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP05",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP05",
     NpcSkinModelId = 12010131,
@@ -1890,11 +2008,11 @@ return ReadOnly("Skin", {
     CharId = 120101,
     CommonSkinSettingId = 120101,
     DefaultItem = {
-      Hair = T.RT_16
+      Hair = T.RT_17
     },
     Des = "UI_Skin_Des_0121",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_13,
+    GoShopTypeId = T.RT_14,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP03",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP03",
     NpcSkinModelId = 12010221,
@@ -1914,7 +2032,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 120101,
     Des = "UI_Skin_Des_0122",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_14,
+    GoShopTypeId = T.RT_15,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP04",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP04",
     NpcSkinModelId = 12010222,
@@ -1934,7 +2052,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 120101,
     Des = "UI_Skin_Des_0131",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_15,
+    GoShopTypeId = T.RT_16,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP05",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP05",
     NpcSkinModelId = 12010231,
@@ -2303,6 +2421,25 @@ return ReadOnly("Skin", {
     SkinSeries = "BP_04",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [15030181] = {
+    CharId = 1503,
+    CommonSkinSettingId = 1503,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Christmas02.T_Pack_Christmas02'",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP01",
+    NpcSkinModelId = 15030181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 15030181,
+    SkinModelId = 15030181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_2",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [15040131] = {
     CharId = 1504,
     CommonSkinSettingId = 1504,
@@ -2368,7 +2505,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 1504,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 15040161,
@@ -2383,6 +2520,26 @@ return ReadOnly("Skin", {
     SkinSeries = "BP_07",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [15040181] = {
+    CharId = 1504,
+    CommonSkinSettingId = 1504,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 15040181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 15040181,
+    SkinModelId = 15040181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [16010010] = {
     CharId = 1601,
     CommonSkinSettingId = 101,
@@ -2393,7 +2550,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0010",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_10,
+    GoShopTypeId = T.RT_11,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
     NpcSkinModelId = 16010010,
@@ -2418,7 +2575,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0011",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_11,
+    GoShopTypeId = T.RT_12,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP02",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP02",
     NpcSkinModelId = 16010011,
@@ -2443,7 +2600,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0010",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_10,
+    GoShopTypeId = T.RT_11,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP01",
     NpcSkinModelId = 16010110,
@@ -2468,7 +2625,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0011",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_11,
+    GoShopTypeId = T.RT_12,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP02",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP02",
     NpcSkinModelId = 16010111,
@@ -2490,11 +2647,11 @@ return ReadOnly("Skin", {
       Hair = {
         [16010121] = 1
       },
-      Skin = T.RT_12
+      Skin = T.RT_13
     },
     Des = "UI_Skin_Des_0121",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_13,
+    GoShopTypeId = T.RT_14,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP03",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP03",
     NpcSkinModelId = 16010121,
@@ -2519,7 +2676,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0122",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_14,
+    GoShopTypeId = T.RT_15,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP04",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP04",
     NpcSkinModelId = 16010122,
@@ -2544,7 +2701,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0131",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_15,
+    GoShopTypeId = T.RT_16,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP05",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP05",
     NpcSkinModelId = 16010131,
@@ -2566,11 +2723,11 @@ return ReadOnly("Skin", {
       Hair = {
         [16010221] = 1
       },
-      Skin = T.RT_16
+      Skin = T.RT_17
     },
     Des = "UI_Skin_Des_0121",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_13,
+    GoShopTypeId = T.RT_14,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP03",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP03",
     NpcSkinModelId = 16010221,
@@ -2595,7 +2752,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0122",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_14,
+    GoShopTypeId = T.RT_15,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP04",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP04",
     NpcSkinModelId = 16010222,
@@ -2620,7 +2777,7 @@ return ReadOnly("Skin", {
     },
     Des = "UI_Skin_Des_0131",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_15,
+    GoShopTypeId = T.RT_16,
     Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP05",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP05",
     NpcSkinModelId = 16010231,
@@ -2784,7 +2941,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 1801,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 18010161,
@@ -2988,7 +3145,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 2102,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 21020161,
@@ -3001,6 +3158,66 @@ return ReadOnly("Skin", {
     SkinModelId = 21020161,
     SkinName = "UI_Skin_Name_0161",
     SkinSeries = "BP_07",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [21020181] = {
+    CharId = 2102,
+    CommonSkinSettingId = 2102,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 21020181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 21020181,
+    SkinModelId = 21020181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [22010181] = {
+    CharId = 2201,
+    CommonSkinSettingId = 2201,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_22,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 22010181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 22010181,
+    SkinModelId = 22010181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_2",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [22010281] = {
+    CharId = 220101,
+    CommonSkinSettingId = 220101,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_22,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP01",
+    NpcSkinModelId = 22010281,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 22010281,
+    SkinModelId = 22010281,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_2",
     Sound = "SOUND_ITEM_NORMAL"
   },
   [23010010] = {
@@ -3238,7 +3455,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 2401,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 24010161,
@@ -3251,6 +3468,26 @@ return ReadOnly("Skin", {
     SkinModelId = 24010161,
     SkinName = "UI_Skin_Name_0161",
     SkinSeries = "BP_07",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [24010181] = {
+    CharId = 2401,
+    CommonSkinSettingId = 2401,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 24010181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 24010181,
+    SkinModelId = 24010181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
     Sound = "SOUND_ITEM_NORMAL"
   },
   [31010010] = {
@@ -3403,7 +3640,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 3101,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 31010161,
@@ -3475,6 +3712,26 @@ return ReadOnly("Skin", {
     SkinModelId = 31020161,
     SkinName = "UI_Skin_Name_0161",
     SkinSeries = "BP_07_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [31020181] = {
+    CharId = 3102,
+    CommonSkinSettingId = 3102,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 31020181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 31020181,
+    SkinModelId = 31020181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
     Sound = "SOUND_ITEM_NORMAL"
   },
   [31030010] = {
@@ -3599,6 +3856,26 @@ return ReadOnly("Skin", {
     SkinModelId = 31040161,
     SkinName = "UI_Skin_Name_0161",
     SkinSeries = "BP_07_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [31040181] = {
+    CharId = 3104,
+    CommonSkinSettingId = 3104,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 31040181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 31040181,
+    SkinModelId = 31040181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
     Sound = "SOUND_ITEM_NORMAL"
   },
   [32010010] = {
@@ -3843,6 +4120,45 @@ return ReadOnly("Skin", {
     SkinSeries = "BP_07_2",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [32020181] = {
+    CharId = 3202,
+    CommonSkinSettingId = 3202,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 32020181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 32020181,
+    SkinModelId = 32020181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [32030181] = {
+    CharId = 3203,
+    CommonSkinSettingId = 3203,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 32030181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 32030181,
+    SkinModelId = 32030181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_2",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [33010010] = {
     CharId = 3301,
     CommonSkinSettingId = 3301,
@@ -3992,7 +4308,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 3301,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 33010161,
@@ -4157,7 +4473,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 4101,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 41010161,
@@ -4296,6 +4612,46 @@ return ReadOnly("Skin", {
     SkinSeries = "BP_07_1",
     Sound = "SOUND_ITEM_NORMAL"
   },
+  [41020181] = {
+    CharId = 4102,
+    CommonSkinSettingId = 4102,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 41020181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 41020181,
+    SkinModelId = 41020181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [41030181] = {
+    CharId = 4103,
+    CommonSkinSettingId = 4103,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP01",
+    NpcSkinModelId = 41030181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 41030181,
+    SkinModelId = 41030181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
   [42010121] = {
     CharId = 4201,
     CommonSkinSettingId = 4201,
@@ -4359,6 +4715,26 @@ return ReadOnly("Skin", {
     SkinModelId = 42010131,
     SkinName = "UI_Skin_Name_0131",
     SkinSeries = "BP_04",
+    Sound = "SOUND_ITEM_NORMAL"
+  },
+  [42010181] = {
+    CharId = 4201,
+    CommonSkinSettingId = 4201,
+    Des = "UI_Skin_Des_0010",
+    ExcludeCollect = true,
+    GoShopTypeId = T.RT_10,
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Prop/Skin/T_Skin_TP01",
+    LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nanzhu_TP01",
+    NpcSkinModelId = 42010181,
+    Rarity = 5,
+    RegainItemId = 110,
+    RegainItemNum = 30,
+    ReleaseVersion = 180,
+    SkinDescribe = "UI_Skin_Des_0010",
+    SkinId = 42010181,
+    SkinModelId = 42010181,
+    SkinName = "UI_Skin_Name_0010",
+    SkinSeries = "BP_01_1",
     Sound = "SOUND_ITEM_NORMAL"
   },
   [42020010] = {
@@ -4615,7 +4991,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 4301,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 43010161,
@@ -5154,7 +5530,7 @@ return ReadOnly("Skin", {
     CommonSkinSettingId = 5401,
     Des = "UI_Skin_Des_0161",
     ExcludeCollect = true,
-    GoShopTypeId = T.RT_18,
+    GoShopTypeId = T.RT_19,
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Police.T_Pack_Police'",
     LongIcon = "/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_Nvzhu_TP08",
     NpcSkinModelId = 54010161,

@@ -107,7 +107,7 @@ function BP_ElevatorInteractiveComponent_C:InteractiveImplement(PlayerId)
   local SelfParentActor = Battle(self):GetEntity(SelfActor.Eid)
   SelfActor.OpenState = true
   self:PlayInteractiveEffects()
-  SelfParentActor:MoveElevator(PlayerId, SelfParentActor.Eid, SelfActor.SelfElevatorState)
+  SelfParentActor:MoveElevator(PlayerId, SelfParentActor.Eid, SelfActor.Eid)
 end
 
 function BP_ElevatorInteractiveComponent_C:InteractiveSuccess()

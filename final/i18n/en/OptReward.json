@@ -681,6 +681,47 @@
     ]
   },
   {
+    "id": 4011,
+    "child": [
+      {
+        "id": 15033,
+        "t": "Resource",
+        "c": 1,
+        "n": "Anemo Crystal"
+      },
+      {
+        "id": 15034,
+        "t": "Resource",
+        "c": 1,
+        "n": "Electro Crystal"
+      },
+      {
+        "id": 15032,
+        "t": "Resource",
+        "c": 1,
+        "n": "Pyro Crystal"
+      },
+      {
+        "id": 15035,
+        "t": "Resource",
+        "c": 1,
+        "n": "Lumino Crystal"
+      },
+      {
+        "id": 15031,
+        "t": "Resource",
+        "c": 1,
+        "n": "Hydro Crystal"
+      },
+      {
+        "id": 15036,
+        "t": "Resource",
+        "c": 1,
+        "n": "Umbro Crystal"
+      }
+    ]
+  },
+  {
     "id": 5001,
     "child": [
       {
@@ -1608,6 +1649,71 @@
         "t": "Skin",
         "c": 1,
         "n": "Civic Ordinance"
+      }
+    ]
+  },
+  {
+    "id": 5012,
+    "child": [
+      {
+        "id": 11020181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 15040181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 21020181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 24010181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 31020181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 31040181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 32020181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 41020181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 41030181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
+      },
+      {
+        "id": 42010181,
+        "t": "Skin",
+        "c": 1,
+        "n": "Starry Hopes"
       }
     ]
   },

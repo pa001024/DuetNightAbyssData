@@ -14,7 +14,6 @@ end
 
 function M:DisableOptParams_TR()
   self.bEnableBalanceTickOpt = false
-  self.bEnableMeshLODBiasOpt = false
   self.bEnableNoneDynamicShadowNumOpt = false
   self.bEnableAnimBudget = true
   self.bIgnoreCompletionTimeMs = true
@@ -35,11 +34,6 @@ function M:InitOptParams()
     self.bEnableAnimBudget = true
   end
   self.bIgnoreCompletionTimeMs = true
-  if PlatformName == CommonConst.CHANNEL_OS.ANDROID or PlatformName == CommonConst.CHANNEL_OS.IOS then
-    self.bEnableMeshLODBiasOpt = true
-  else
-    self.bEnableMeshLODBiasOpt = false
-  end
   if PlatformName == CommonConst.CHANNEL_OS.ANDROID or PlatformName == CommonConst.CHANNEL_OS.IOS then
     self.bEnableNoneDynamicShadowNumOpt = false
   else
@@ -63,30 +57,10 @@ function M:InitOptParams()
   end
   self.bEnableRegionUseUnitBudget_StaticCreator = true
   self.StaticCreatorUnitBudgetControlDist = 3000
-  self.bEnableUnitHiddenOptimization = true
-  self.bAutoCheckPlayerHighMeshLOD = true
 end
 
 function M:SetEnableAnimCache(bEnable)
   self.bEnableAnimCache = bEnable
-end
-
-function M:GetPlayerHighMeshLODIDConfig()
-  return {
-    1502,
-    1503,
-    1504,
-    1801,
-    2101,
-    2401,
-    3101,
-    3102,
-    4102,
-    4201,
-    4301,
-    5101,
-    5301
-  }
 end
 
 return M

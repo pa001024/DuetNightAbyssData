@@ -1,3 +1,4 @@
+local DNASeasonUtils = require("BluePrints.Combat.DNASeason.DNASeasonUtils")
 local Component = {}
 
 function Component:GetTableAttrNames_Lua()
@@ -18,6 +19,10 @@ function Component:GetTableAttrNames_Lua()
     "SpRecoverRate",
     "SpRecoverValue",
     "SpRate",
+    "HpRecoverTime",
+    "HpRecoverRate",
+    "HpRecoverValue",
+    "HpRecoverValueModifierRate",
     "CollisionLevel",
     "SecondSp",
     "MaxSecondSp",
@@ -70,6 +75,7 @@ function Component:SetReplaceAttrs(ReplaceAttrs)
   end
   local ModModMultiplier = ReplaceAttrs.ModMultiplier or {}
   self:FillModMultipliers(ModModMultiplier)
+  DNASeasonUtils.ApplyDNASeasonTalentAttrs(self, ReplaceAttrs)
 end
 
 function Component:SetTableAttr(ReplaceAttrs)
@@ -81,11 +87,13 @@ function Component:SetTableAttr(ReplaceAttrs)
     self:SetReplaceAttrs(ReplaceAttrs)
   else
     self:FillLevelAttrs()
+    DNASeasonUtils.ApplyDNASeasonTalentAttrs(self, nil)
   end
   self:AfterSetTableAttr()
 end
 
 function Component:InitAllWeaponModifier(ReplaceAttrs)
+  DNASeasonUtils.PushDNASeasonTalentWeaponModifiers(self)
   if not ReplaceAttrs then
     return
   end

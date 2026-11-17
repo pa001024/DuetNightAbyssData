@@ -147,7 +147,6 @@ function BP_RegionOnlineInterComponent_C:GetInteractiveIcon(PlayerActor)
 end
 
 function BP_RegionOnlineInterComponent_C:GetInteractiveName()
-  local Avatar = GWorld:GetAvatar()
   local Name = ""
   if not self.CharObjId then
     return GText(Name)

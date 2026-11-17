@@ -259,5 +259,16 @@ return ReadOnly("CharTrialEvent", {
     SkinId = 410301,
     TrialReward = 20000,
     TrialType = "Skin"
+  },
+  [105102027] = {
+    CharId = 3203,
+    CharTrialId = 101036,
+    ColorVarName = "Type_Fire",
+    Eventld = 105102027,
+    GachaTabId = 10,
+    HideBPNode = T.RT_1,
+    SkinId = 320301,
+    TrialReward = 20002,
+    TrialType = "Skin"
   }
 })

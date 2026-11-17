@@ -4,6 +4,9 @@ T.RT_1 = {
   [2] = "SystemVoice",
   [3] = "VoiceResource"
 }
+T.RT_2 = {
+  [1] = "KeyboardPreset"
+}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -78,6 +81,8 @@ return ReadOnly("Option2Tag", {
     [28] = "ShowBuffFriend",
     [29] = "ForceFeedback"
   },
+  KeyMobile = T.RT_2,
+  KeyPC = T.RT_2,
   LanguageMobile = T.RT_1,
   LanguagePC = T.RT_1,
   OtherMobile = {
@@ -107,18 +112,19 @@ return ReadOnly("Option2Tag", {
     [3] = "SecondaryPassword",
     [4] = "AutoJoin",
     [5] = "HidePlayer",
-    [6] = "ChangeBGM",
-    [7] = "ReleaseStuck",
-    [8] = "CustomerService",
-    [9] = "ExchangeCode",
-    [10] = "TermsOfService",
-    [11] = "PrivacyPolicy",
-    [12] = "ChildPrivacy",
-    [13] = "ThirdPartySDK",
-    [14] = "UserPolicy",
-    [15] = "LogOffAccount",
-    [16] = "UserCentre",
-    [17] = "AutoRepair"
+    [6] = "AutoOpenAFKSupport",
+    [7] = "ChangeBGM",
+    [8] = "ReleaseStuck",
+    [9] = "CustomerService",
+    [10] = "ExchangeCode",
+    [11] = "TermsOfService",
+    [12] = "PrivacyPolicy",
+    [13] = "ChildPrivacy",
+    [14] = "ThirdPartySDK",
+    [15] = "UserPolicy",
+    [16] = "LogOffAccount",
+    [17] = "UserCentre",
+    [18] = "AutoRepair"
   },
   ViewMobile = {
     [1] = "OverallPreset",
@@ -131,19 +137,18 @@ return ReadOnly("Option2Tag", {
     [8] = "VerticalSync",
     [9] = "TeammateEffects",
     [10] = "ContentPerformance",
-    [11] = "AntiAliasingMobile",
+    [11] = "MobileHDR",
     [12] = "UpscalingMethod",
     [13] = "MaterialQuality",
     [14] = "MaterialFilter",
     [15] = "DynamicReflection",
-    [16] = "RealtimeSunlight",
-    [17] = "PlantEnhance",
-    [18] = "RefractiveQuality",
-    [19] = "AmbientOcclusion",
-    [20] = "VolumetricLight",
-    [21] = "DepthEffect",
-    [22] = "PostEffect",
-    [23] = "ScreenQuality"
+    [16] = "PlantEnhance",
+    [17] = "RefractiveQuality",
+    [18] = "AmbientOcclusion",
+    [19] = "VolumetricLight",
+    [20] = "DepthEffect",
+    [21] = "PostEffect",
+    [22] = "ScreenQuality"
   },
   ViewPC = {
     [1] = "OverallPreset",
@@ -166,17 +171,16 @@ return ReadOnly("Option2Tag", {
     [18] = "MaterialQuality",
     [19] = "MaterialFilter",
     [20] = "DynamicReflection",
-    [21] = "RealtimeSunlight",
-    [22] = "PlantEnhance",
-    [23] = "WaterQuality",
-    [24] = "RefractiveQuality",
-    [25] = "AmbientOcclusion",
-    [26] = "VolumetricLight",
-    [27] = "LocalWindDetail",
-    [28] = "DepthEffect",
-    [29] = "DepthQuality",
-    [30] = "PostEffect",
-    [31] = "ScreenQuality"
+    [21] = "PlantEnhance",
+    [22] = "WaterQuality",
+    [23] = "RefractiveQuality",
+    [24] = "AmbientOcclusion",
+    [25] = "VolumetricLight",
+    [26] = "LocalWindDetail",
+    [27] = "DepthEffect",
+    [28] = "DepthQuality",
+    [29] = "PostEffect",
+    [30] = "ScreenQuality"
   },
   VoiceMobile = {
     [1] = "TotalVolume",

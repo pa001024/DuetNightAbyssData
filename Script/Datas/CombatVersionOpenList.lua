@@ -12,5 +12,6 @@ return ReadOnly("CombatVersionOpenList", {
   [14] = true,
   [15] = true,
   [16] = true,
-  [17] = true
+  [17] = true,
+  [18] = true
 })

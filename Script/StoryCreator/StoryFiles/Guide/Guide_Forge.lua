@@ -78,12 +78,6 @@ return {
       questNodeData = {
         lineData = {
           {
-            startQuest = "170122472789036886",
-            startPort = "Out",
-            endQuest = "170123937762239131",
-            endPort = "In"
-          },
-          {
             startQuest = "170298365927930286",
             startPort = "Out",
             endQuest = "1715860845944829",
@@ -160,6 +154,54 @@ return {
             startPort = "Out",
             endQuest = "170122472789036886",
             endPort = "In"
+          },
+          {
+            startQuest = "17916016167903482359",
+            startPort = "Gamepad",
+            endQuest = "17916016167903482358",
+            endPort = "In"
+          },
+          {
+            startQuest = "17916016167903482359",
+            startPort = "Touch",
+            endQuest = "17916016167873482356",
+            endPort = "In"
+          },
+          {
+            startQuest = "17916016167903482359",
+            startPort = "MouseAndKeyboard",
+            endQuest = "17916016167903482357",
+            endPort = "In"
+          },
+          {
+            startQuest = "17916016167903482357",
+            startPort = "Out",
+            endQuest = "17916016167903482361",
+            endPort = "In"
+          },
+          {
+            startQuest = "17916016167903482358",
+            startPort = "Out",
+            endQuest = "17916016167903482361",
+            endPort = "In"
+          },
+          {
+            startQuest = "17916016167873482356",
+            startPort = "Out",
+            endQuest = "17916016167903482361",
+            endPort = "In"
+          },
+          {
+            startQuest = "170122472789036886",
+            startPort = "Out",
+            endQuest = "17916016167903482359",
+            endPort = "Input"
+          },
+          {
+            startQuest = "17916016167903482361",
+            startPort = "Out",
+            endQuest = "170123937762239131",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -167,7 +209,7 @@ return {
             key = "170122472249236374",
             type = "QuestStartNode",
             name = "QuestStart",
-            pos = {x = 525.8620713695476, y = 286.20689667268164},
+            pos = {x = -976.1379286304524, y = 272.20689667268164},
             propsData = {ModeType = 0}
           },
           ["170122472249236376"] = {
@@ -188,7 +230,7 @@ return {
             key = "170122472789036883",
             type = "ShowGuideButtonNode",
             name = "物品列表",
-            pos = {x = 1059.7655557940839, y = 92.68795315149694},
+            pos = {x = 1337.7655557940839, y = -263.3120468485031},
             propsData = {
               ShowEnable = true,
               MessageId = 300006,
@@ -281,11 +323,11 @@ return {
             key = "170122472789036886",
             type = "ShowGuideTextNode",
             name = "Text显示信息",
-            pos = {x = 1120.2584508504588, y = 298.3390285892075},
+            pos = {x = -363.74154914954124, y = 284.3390285892075},
             propsData = {
               MessageId = 300501,
-              MessageNote = "这里是铸造台，消耗一定的材料可以锻造各种武器、合成各种有用的道具。",
-              IsTimePause = false,
+              MessageNote = "铸造台已解锁。我们平时收集的材料，将在这里被铸造成各种武器和有用的道具！",
+              IsTimePause = true,
               IsResetPlayer = false,
               IsForbidInAnim = false,
               IsForbidOutAnim = true,
@@ -869,9 +911,134 @@ return {
             key = "17581023911991472",
             type = "MSDKUploadNode",
             name = "海外市场SDK埋点上报",
-            pos = {x = 830.5517285528799, y = 303.17241637857},
+            pos = {x = -653.4482714471201, y = 283.17241637857},
             propsData = {
               EventName = "forge_training"
+            }
+          },
+          ["17916016167873482356"] = {
+            key = "17916016167873482356",
+            type = "ShowGuideButtonNode",
+            name = "Button显示/隐藏信息",
+            pos = {x = 404.7121664387603, y = 453.3278657306762},
+            propsData = {
+              ShowEnable = true,
+              MessageId = 302905,
+              MessageNote = "打开菜单",
+              DelayTime = 0,
+              IsForceClick = true,
+              IsControlPlayer = false,
+              IsTimePause = true,
+              IsShowCursor = false,
+              HighLightUIPath = "BattleMain.Btn_Esc",
+              UICompName = "Btn_top",
+              GamePadWidgetName = "",
+              IsAutoClick = false,
+              IsAutoClickByGamepad = false,
+              IsFindByMainUI = false,
+              UIShape = "Square",
+              IsResetPlayer = false,
+              IsForbidInAnim = true,
+              IsForbidOutAnim = true,
+              UICompSizeOffset = {X = 0, Y = 0},
+              UICompLocOffset = {X = 0, Y = 0},
+              MessageParentLoc = "HighLightUI",
+              MessageLoc = "DownRight",
+              MessageLocOffset = {X = 0, Y = 0}
+            }
+          },
+          ["17916016167903482357"] = {
+            key = "17916016167903482357",
+            type = "ShowGuideButtonNode",
+            name = "Button显示/隐藏信息",
+            pos = {x = 414.219651952561, y = 86.6721342693238},
+            propsData = {
+              ShowEnable = true,
+              MessageId = 302905,
+              MessageNote = "打开菜单",
+              DelayTime = 0,
+              IsForceClick = true,
+              IsControlPlayer = false,
+              IsTimePause = true,
+              IsShowCursor = false,
+              HighLightUIPath = "BattleMain.Btn_Esc",
+              UICompName = "Btn_top",
+              GamePadWidgetName = "",
+              IsAutoClick = false,
+              IsAutoClickByGamepad = false,
+              IsFindByMainUI = false,
+              UIShape = "Square",
+              IsResetPlayer = false,
+              IsForbidInAnim = true,
+              IsForbidOutAnim = true,
+              UICompSizeOffset = {X = 0, Y = 0},
+              UICompLocOffset = {X = 0, Y = 0},
+              MessageParentLoc = "HighLightUI",
+              MessageLoc = "DownRight",
+              MessageLocOffset = {X = 0, Y = 0}
+            }
+          },
+          ["17916016167903482358"] = {
+            key = "17916016167903482358",
+            type = "ShowGuideNode",
+            name = "显示引导（支持执行操作后自动关闭/强制引导）",
+            pos = {x = 372.5235256298388, y = 310.16258802875745},
+            propsData = {
+              MessageId = 301611,
+              SkillNameList = {"OpenMenu"},
+              LastTime = -1,
+              bIsForceTouch = true,
+              bIsTimeDilation = true,
+              HighLightUIPath = "BattleMain.Btn_Esc",
+              UICompName = "Btn_top",
+              UIShape = "Square",
+              IsForbidInAnim = false,
+              IsForbidOutAnim = false,
+              ForbidSuccessAnim = true,
+              IsNotForceRelease = false,
+              UICompSizeOffset = {X = 0, Y = 0},
+              UICompLocOffset = {X = 0, Y = 0},
+              MessageParentLoc = "HighLightUI",
+              MessageLoc = "Left",
+              MessageLocOffset = {X = 0, Y = 0}
+            }
+          },
+          ["17916016167903482359"] = {
+            key = "17916016167903482359",
+            type = "InputDeviceBranchNode",
+            name = "输入设备分支",
+            pos = {x = -19.476474370161213, y = 292.16258802875745},
+            propsData = {}
+          },
+          ["17916016167903482361"] = {
+            key = "17916016167903482361",
+            type = "ShowGuideButtonNode",
+            name = "Button显示/隐藏信息",
+            pos = {x = 988, y = 266},
+            propsData = {
+              ShowEnable = true,
+              MessageId = 300512,
+              MessageNote = "点击铸造",
+              DelayTime = 0,
+              IsForceClick = true,
+              IsControlPlayer = false,
+              IsTimePause = true,
+              IsShowCursor = true,
+              HighLightUIPath = "MenuWorld.Panel_Function:6",
+              UICompName = "Button_Area",
+              GamePadWidgetName = "",
+              IsAutoClick = false,
+              IsAutoClickByGamepad = false,
+              IsFindByMainUI = true,
+              UIShape = "Square",
+              IsResetPlayer = false,
+              IsForbidInAnim = true,
+              IsForbidOutAnim = true,
+              UICompSizeOffset = {X = 0, Y = 0},
+              UICompLocOffset = {X = 0, Y = 0},
+              MessageParentLoc = "HighLightUI",
+              MessageLoc = "Up",
+              MessageLocOffset = {X = 0, Y = 0}
             }
           }
         },

@@ -3427,7 +3427,7 @@
           19351,
           -18648
         ],
-        "name": "영혼의 새의 메아리·퇴치 (고영각)",
+        "name": "영혼의 새의 메아리·격퇴 (고영각)",
         "icon": "T_Gp_AreaCoop"
       }
     ]
@@ -6876,15 +6876,15 @@
     "desc": "",
     "map": "Ailixian_Miandao_SLF",
     "pos": [
-      6116,
-      -3492
+      4971,
+      -4092
     ],
     "tp": [
       {
         "id": 1805,
         "pos": [
-          -10719,
-          -497
+          -12139,
+          -444
         ],
         "name": "UI_TELEPORTPOINT_NAME_108101_1",
         "icon": "T_Gp_Trans02"
@@ -6892,8 +6892,8 @@
       {
         "id": 1806,
         "pos": [
-          -2739,
-          -587
+          -908,
+          -3949
         ],
         "name": "UI_TELEPORTPOINT_NAME_108101_2",
         "icon": "T_Gp_Trans02"
@@ -6902,7 +6902,7 @@
         "id": 1807,
         "pos": [
           12136,
-          512
+          513
         ],
         "name": "UI_TELEPORTPOINT_NAME_108101_3",
         "icon": "T_Gp_Trans02"
@@ -6910,8 +6910,8 @@
       {
         "id": 1808,
         "pos": [
-          18154,
-          -5460
+          12551,
+          -5129
         ],
         "name": "UI_TELEPORTPOINT_NAME_108101_4",
         "icon": "T_Gp_Trans02"
@@ -6919,8 +6919,8 @@
       {
         "id": 1809,
         "pos": [
-          13750,
-          -11427
+          13213,
+          -11449
         ],
         "name": "UI_TELEPORTPOINT_NAME_108101_5",
         "icon": "T_Gp_Trans02"
@@ -7030,14 +7030,21 @@
     "rid": 1084,
     "name": "",
     "desc": "",
-    "map": "Ailixian_Miandao_Yyhf"
+    "map": "Ailixian_Miandao_YYHF"
   },
   {
     "id": 108501,
     "rid": 1085,
     "name": "",
     "desc": "",
-    "map": "Ailixian_Yidai_Boss"
+    "map": "Ailixian_Miandao_MJSC"
+  },
+  {
+    "id": 108601,
+    "rid": 1086,
+    "name": "",
+    "desc": "",
+    "map": "Ailixian_Miandao_MM"
   },
   {
     "id": 109001,
@@ -7061,17 +7068,7 @@
     "rid": 1091,
     "name": "",
     "desc": "",
-    "map": "Ailixian_Abyss_SDFX",
-    "range": {
-      "center": [
-        309570,
-        -57260
-      ],
-      "extent": [
-        110000,
-        55000
-      ]
-    }
+    "map": "Ailixian_Abyss_SDFX"
   },
   {
     "id": 109201,

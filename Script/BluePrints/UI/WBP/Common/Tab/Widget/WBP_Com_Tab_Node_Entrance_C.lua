@@ -8,10 +8,12 @@ function M:Initialize(Initializer)
   self.bInEntranceNavigation = false
   self.LastFocusWidgetBeforeEntrance = nil
   self.bHostAllowGamePadKey = true
+  self.bMenuKeyAllowed = true
   self.bInputListenBound = false
 end
 
 function M:Construct()
+  self.bMenuKeyAllowed = true
   if self.EntranceConfigList and #self.EntranceConfigList > 0 then
     self:ReconcileEntranceWidgets()
   end
@@ -40,9 +42,23 @@ function M:Destruct()
 end
 
 function M:InitMenuKey()
+  if self.bMenuKeyAllowed == false then
+    if IsValid(self.KeyImg_GamePad) then
+      self.KeyImg_GamePad:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    end
+    return
+  end
   if IsValid(self.KeyImg_GamePad) then
     self.KeyImg_GamePad:CreateGamepadKey("Menu")
   end
+end
+
+function M:SetMenuKeyAllowed(bAllow)
+  self.bMenuKeyAllowed = bAllow and true or false
+  if not self.bMenuKeyAllowed and IsValid(self.KeyImg_GamePad) then
+    self.KeyImg_GamePad:SetVisibility(UIConst.VisibilityOp.Collapsed)
+  end
+  self:RefreshMenuKeyByInputType()
 end
 
 function M:BindInputMethodChanged()
@@ -81,7 +97,7 @@ function M:RefreshMenuKeyByInputType(CurInputType)
   end
   local bGamepad = CurInputType == ECommonInputType.Gamepad
   local bHasEntrance = #self:GetVisibleEntranceOrderedList() > 0
-  local bShow = bGamepad and self.bHostAllowGamePadKey and bHasEntrance and not self.bInEntranceNavigation
+  local bShow = bGamepad and self.bHostAllowGamePadKey and self.bMenuKeyAllowed ~= false and bHasEntrance and not self.bInEntranceNavigation
   self.KeyImg_GamePad:SetVisibility(bShow and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
 end
 
@@ -276,6 +292,9 @@ function M:ReconcileEntranceWidgets()
           end
         end
         self:InvokeEntranceInitCallback(EntranceConfig, EntranceWidget)
+        if EntranceWidget.SetHostAllowGamePadKey then
+          EntranceWidget:SetHostAllowGamePadKey(self.bHostAllowGamePadKey ~= false)
+        end
       else
         DebugPrint(ErrorTag, "CreateEntranceWidgetInstance returned nil, NameTag=", EntranceConfig.NameTag, "UIConfig=", EntranceConfig.UIConfig)
       end

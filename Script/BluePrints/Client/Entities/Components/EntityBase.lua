@@ -1,4 +1,6 @@
 local pb = require("pb")
+local NestedPropValueKey = "__Value"
+local NestedPropDeleteKey = "__Delete"
 local Component = {}
 
 function Component:EnterWorld()
@@ -208,6 +210,58 @@ function Component:ClientPropDictChange(prop_name, key, second_prop_name, attr_v
   end
 end
 
+function Component:_ApplyNestedPropNode(Parent, Key, Node)
+  if rawget(Node, NestedPropDeleteKey) then
+    Parent[Key] = nil
+    return
+  end
+  local Value = rawget(Node, NestedPropValueKey)
+  if nil ~= Value then
+    Parent[Key] = Value
+    return
+  end
+  local Child = Parent[Key]
+  if type(Child) ~= "table" then
+    Child = {}
+    Parent[Key] = Child
+  end
+  for ChildKey, ChildNode in pairs(Node) do
+    self:_ApplyNestedPropNode(Child, ChildKey, ChildNode)
+  end
+end
+
+function Component:ClientNestedPropChanged(NestedPropChanged)
+  if type(NestedPropChanged) ~= "table" then
+    return
+  end
+  for Name, Node in pairs(NestedPropChanged) do
+    local Prop = self.__Class__.Props[Name]
+    if Prop then
+      local RootValue = rawget(Node, NestedPropDeleteKey)
+      if RootValue then
+        self:ClientPropChanged(Name, nil)
+      else
+        local Value = rawget(Node, NestedPropValueKey)
+        if nil ~= Value then
+          self:ClientPropChanged(Name, Value)
+        else
+          local RootDump = Prop:GetClientDump(self[Name]) or {}
+          for Key, ChildNode in pairs(Node) do
+            self:_ApplyNestedPropNode(RootDump, Key, ChildNode)
+          end
+          local TypeName = Prop:GetType().__Name__
+          if self.UseProtoAttr and self.AttrTypes[TypeName] then
+            local RootObject = Prop:GetTypeInstance(RootDump)
+            local ProtoRootDump = Prop:GetProtoClientDump(RootObject)
+            RootDump = pb.encode("." .. TypeName, ProtoRootDump)
+          end
+          self:ClientPropChanged(Name, RootDump)
+        end
+      end
+    end
+  end
+end
+
 function Component:ClientFlushSyncProp(CacheSyncProp)
   self.logger.info("ClientFlushSyncProp")
   if type(CacheSyncProp) ~= "table" then
@@ -243,6 +297,7 @@ function Component:ClientFlushSyncProp(CacheSyncProp)
         end
       end
     end
+    self:ClientNestedPropChanged(CacheSyncProp.NestedPropChanged)
   end
   
   local ok, err = xpcall(RealOnSyncProp, debug.traceback)

@@ -6,7 +6,6 @@ local FIRST_OPEN_LAYOUT_PLAN_03_KEY = "FirstOpenLayoutPlan03"
 local LAYOUT_PLAN_QUEST_CHAIN_ID = 100201
 local LAYOUT_PLAN_QUEST_ID = 10020101
 local AIM_PLAN_QUEST_ID = 10020104
-local AIM_PLAN_ENABLED = false
 
 local function IsBattleMainInVisible()
   local Player = GWorld:GetMainPlayer()
@@ -44,9 +43,6 @@ local function ShouldHoldForLayoutPlanQuestProgress()
 end
 
 local function ShouldHoldForAimPlanQuestProgress()
-  if not AIM_PLAN_ENABLED then
-    return false
-  end
   local Avatar = GWorld:GetAvatar()
   if not Avatar or UIUtils.IsMobileInput() then
     return false
@@ -171,6 +167,10 @@ StateImpl.JumpToRogueMain = State:New("JumpToRogueMain", {
             PageJumpUtils:JumpToAbyssLevelInfoPage(AbyssId, AbyssLevelId, AbyssDungeonIndex)
           elseif ExitDungeonInfo.Type == "Rouge" then
             PageJumpUtils:JumpToRougeMain("ExitFromRouge", true)
+          elseif ExitDungeonInfo.Type == "Rift" then
+            PageJumpUtils:JumpToRiftMain(ExitDungeonInfo.bFromSettlementExit)
+          elseif ExitDungeonInfo.Type == "NestBoss" then
+            PageJumpUtils:JumpToNestBoss()
           elseif ExitDungeonInfo.Type == "TryOut" then
             local CurTabIndex = ExitDungeonInfo.CurTabIndex
             local CurSelectIndex = ExitDungeonInfo.CurSelectIndex
@@ -183,6 +183,8 @@ StateImpl.JumpToRogueMain = State:New("JumpToRogueMain", {
           elseif ExitDungeonInfo.Type == "FeinaEvent" then
             local CurTabIndex = ExitDungeonInfo.CurTabIndex
             PageJumpUtils:JumpToFeinaEvent(CurTabIndex)
+          elseif ExitDungeonInfo.Type == "DNASeasonDepute" then
+            PageJumpUtils:JumpToDNASeasonDepute(ExitDungeonInfo.DungeonId)
           elseif ExitDungeonInfo.Type == "Depute" then
             if not ExitDungeonInfo.IsFromRegionMechanism then
               local DeputeType = ExitDungeonInfo.DeputeType
@@ -193,7 +195,7 @@ StateImpl.JumpToRogueMain = State:New("JumpToRogueMain", {
             PageJumpUtils:JumpToTargetPageByJumpId(JumpId, false, false, true, true)
           elseif ExitDungeonInfo.Type == "Temple" then
             local CurTabIndex = ExitDungeonInfo.CurTabIndex
-            PageJumpUtils:JumpToTempleSolo(CurTabIndex)
+            PageJumpUtils:JumpToTempleSolo(CurTabIndex, ExitDungeonInfo.EventId)
           elseif ExitDungeonInfo.Type == "MonsterRush" then
             local CurTabIndex = ExitDungeonInfo.CurTabIndex
             local EventId = ExitDungeonInfo.EventId
@@ -389,9 +391,6 @@ StateImpl.LayoutPlan = State:New("LayoutPlan", {
 })
 StateImpl.AimPlan = State:New("AimPlan", {
   OnEnter = function(AfterLoadingMgr)
-    if not AIM_PLAN_ENABLED then
-      return
-    end
     local Avatar = GWorld:GetAvatar()
     if not (not UIUtils.IsMobileInput() and Avatar) or Avatar:GetPreviewIsShow() or ShouldHoldForAimPlanQuestProgress() then
       return

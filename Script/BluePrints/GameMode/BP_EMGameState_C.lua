@@ -11,7 +11,8 @@ BP_EMGameState_C._components = {
   "BluePrints.Combat.BattleLogic.NavLinkGroupMgr",
   "BluePrints.GameMode.Components.ConditionTriggerComponent",
   "BluePrints.UI.WBP.Chat.EMGameStateChatComp",
-  "BluePrints.GameMode.GameStateComponents.HardBossDgComponent"
+  "BluePrints.GameMode.GameStateComponents.HardBossDgComponent",
+  "BluePrints.GameMode.GameStateComponents.DNASeasonComponent"
 }
 
 function BP_EMGameState_C:Initialize()
@@ -417,6 +418,23 @@ end
 function BP_EMGameState_C:OnRep_ExterminateKilledNum()
   DebugPrint("BP_EMGameState_C:OnRep_ExterminateKilledNum", self.ExterminateKilledNum)
   EventManager:FireEvent(EventID.OnRepExterminateKilledNum)
+end
+
+function BP_EMGameState_C:OnRep_RiftChallenges()
+  local List = {}
+  local Challenges = self.RiftChallenges
+  if Challenges then
+    for i = 1, Challenges:Num() do
+      local Info = Challenges[i]
+      List[Info.ChallengeId] = {
+        State = Info.State,
+        TimerKey = Info.TimerKey,
+        Count = Info.Count
+      }
+    end
+  end
+  DebugPrint("BP_EMGameState_C:OnRep_RiftChallenges 试炼数", #List)
+  EventManager:FireEvent(EventID.OnRepRiftChallenges, List)
 end
 
 function BP_EMGameState_C:OnRep_TrialKilledNum()

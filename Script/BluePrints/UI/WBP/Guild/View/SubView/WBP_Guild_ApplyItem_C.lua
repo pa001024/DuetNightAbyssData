@@ -94,7 +94,13 @@ function M:OnListItemObjectSet(Content)
 end
 
 function M:_SetHeadFromMemberInfo(info)
-  local h = info.HeadIconId or info.HeadId or 0
+  local h = info.HeadIconId
+  if nil == h or 0 == h then
+    h = info.HeadId
+  end
+  if nil == h or 0 == h then
+    h = 10001
+  end
   local f = info.HeadFrameId or 0
   self.Head_Friend:SetHeadIconById(h)
   self.Head_Friend:SetHeadFrame(f)

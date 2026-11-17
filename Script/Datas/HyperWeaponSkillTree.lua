@@ -67,6 +67,23 @@ T.RT_11 = {
   [6] = 15027
 }
 T.RT_12 = {
+  [1] = 15008,
+  [2] = 15032,
+  [3] = 15037,
+  [4] = 202,
+  [5] = 15026,
+  [6] = 15027
+}
+T.RT_13 = {10699001}
+T.RT_14 = {
+  [1] = 15008,
+  [2] = 15032,
+  [3] = 15037,
+  [4] = 20027,
+  [5] = 15026,
+  [6] = 15027
+}
+T.RT_15 = {
   [1] = 15004,
   [2] = 15032,
   [3] = 15037,
@@ -74,8 +91,8 @@ T.RT_12 = {
   [5] = 15030,
   [6] = 15029
 }
-T.RT_13 = {20299001}
-T.RT_14 = {
+T.RT_16 = {20299001}
+T.RT_17 = {
   [1] = 15004,
   [2] = 15032,
   [3] = 15037,
@@ -83,7 +100,7 @@ T.RT_14 = {
   [5] = 15030,
   [6] = 15029
 }
-T.RT_15 = {
+T.RT_18 = {
   [1] = 15003,
   [2] = 15036,
   [3] = 15037,
@@ -91,8 +108,8 @@ T.RT_15 = {
   [5] = 15028,
   [6] = 15029
 }
-T.RT_16 = {20599001}
-T.RT_17 = {
+T.RT_19 = {20599001}
+T.RT_20 = {
   [1] = 15003,
   [2] = 15036,
   [3] = 15037,
@@ -563,6 +580,147 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_10399_10_Name",
     bShowSecondaryResource = true
   },
+  [10699001] = {
+    SkillDescParameter = {
+      [1] = "$#PassiveEffect[10699].Vars.AddWeaponSP01$",
+      [2] = "$#PassiveEffect[10699].Vars.AddBuffLayer$",
+      [3] = "$#Buff[1069901].AddAttrs[1].Value*100$%"
+    },
+    SkillDescription = "SKILL_10699_01_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Katana_Zaie.T_Rouge_Talent_Katana_Zaie'",
+    SkillIndex = 1,
+    WeaponCardLevel = 0,
+    WeaponId = 10699,
+    WeaponSkillId = 10699001,
+    WeaponSkillName = "SKILL_10699_01_Name"
+  },
+  [10699002] = {
+    ResourceId = T.RT_12,
+    ResourceNum = T.RT_2,
+    SkillDescParameter = {
+      [1] = "$#PassiveEffect[10699].Vars.AddWeaponSP02$"
+    },
+    SkillDescription = "SKILL_10699_02_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Katana_Zaie.T_Rouge_Talent_Katana_Zaie'",
+    SkillIndex = 1,
+    UnlockCondition = T.RT_13,
+    WeaponCardLevel = 1,
+    WeaponId = 10699,
+    WeaponSkillId = 10699002,
+    WeaponSkillName = "SKILL_10699_02_Name"
+  },
+  [10699003] = {
+    ResourceId = T.RT_12,
+    ResourceNum = T.RT_2,
+    SkillDescParameter = {
+      [1] = "$#PassiveEffect[10699].Vars.AddWeaponSP03$"
+    },
+    SkillDescription = "SKILL_10699_03_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Katana_Zaie.T_Rouge_Talent_Katana_Zaie'",
+    SkillIndex = 2,
+    UnlockCondition = T.RT_13,
+    WeaponCardLevel = 1,
+    WeaponId = 10699,
+    WeaponSkillId = 10699003,
+    WeaponSkillName = "SKILL_10699_03_Name"
+  },
+  [10699004] = {
+    ResourceId = T.RT_14,
+    ResourceNum = T.RT_5,
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Chongying.T_Rouge_Talent_Chongying'",
+    SkillIndex = 1,
+    UnlockCondition = {10699002},
+    WeaponCardLevel = 2,
+    WeaponId = 10699,
+    WeaponSkillId = 10699004,
+    WeaponSkillName = "SKILL_10699_04_Name"
+  },
+  [10699005] = {
+    ResourceId = T.RT_14,
+    ResourceNum = T.RT_5,
+    SkillDescParameter = {
+      [1] = "$#BattleWeapon[10699].AddAttrs[2].Rate*100$%"
+    },
+    SkillDescription = "SKILL_10699_07_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_ATK.T_Rouge_Talent_ATK'",
+    SkillIndex = 2,
+    UnlockCondition = {10699003},
+    WeaponCardLevel = 2,
+    WeaponId = 10699,
+    WeaponSkillId = 10699005,
+    WeaponSkillName = "SKILL_10699_05_Name"
+  },
+  [10699006] = {
+    ResourceId = T.RT_12,
+    ResourceNum = T.RT_2,
+    SkillDescParameter = {
+      [1] = "$#Buff[1069911].AddAttrs[1].Value/100$"
+    },
+    SkillDescription = "SKILL_10699_04_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Katana_Zaie.T_Rouge_Talent_Katana_Zaie'",
+    SkillIndex = 1,
+    UnlockCondition = {10699004},
+    WeaponCardLevel = 3,
+    WeaponId = 10699,
+    WeaponSkillId = 10699006,
+    WeaponSkillName = "SKILL_10699_06_Name"
+  },
+  [10699007] = {
+    ResourceId = T.RT_12,
+    ResourceNum = T.RT_2,
+    SkillDescParameter = {
+      [1] = "$#Buff[1069912].AddAttrs[1].Value*100$%"
+    },
+    SkillDescription = "SKILL_10699_05_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Katana_Zaie.T_Rouge_Talent_Katana_Zaie'",
+    SkillIndex = 2,
+    UnlockCondition = {10699005},
+    WeaponCardLevel = 3,
+    WeaponId = 10699,
+    WeaponSkillId = 10699007,
+    WeaponSkillName = "SKILL_10699_07_Name"
+  },
+  [10699008] = {
+    ResourceId = T.RT_14,
+    ResourceNum = T.RT_5,
+    SkillDescParameter = {
+      [1] = "$#Buff[1069902].AddAttrs[1].Value*100$%"
+    },
+    SkillDescription = "SKILL_10699_08_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_BonusDamage.T_Rouge_Talent_BonusDamage'",
+    SkillIndex = 1,
+    UnlockCondition = {10699006},
+    WeaponCardLevel = 4,
+    WeaponId = 10699,
+    WeaponSkillId = 10699008,
+    WeaponSkillName = "SKILL_10699_08_Name"
+  },
+  [10699009] = {
+    ResourceId = T.RT_14,
+    ResourceNum = T.RT_5,
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Morale.T_Rouge_Talent_Morale'",
+    SkillIndex = 2,
+    UnlockCondition = {10699007},
+    WeaponCardLevel = 4,
+    WeaponId = 10699,
+    WeaponSkillId = 10699009,
+    WeaponSkillName = "SKILL_10699_09_Name"
+  },
+  [10699010] = {
+    SkillDescParameter = {
+      [1] = "$#PassiveEffect[10699].Vars.EnhanceAttrRateATK*100$%",
+      [2] = "$#PassiveEffect[10699].Vars.EnhanceAttrRateCRD*100$%",
+      [3] = "$#PassiveEffect[10699].Vars.EnhanceAttrRateCRI*100$%"
+    },
+    SkillDescription = "SKILL_10699_06_DESC",
+    SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Katana_Zaie.T_Rouge_Talent_Katana_Zaie'",
+    SkillIndex = 1,
+    UnlockCondition = {10699008, 10699009},
+    WeaponCardLevel = 5,
+    WeaponId = 10699,
+    WeaponSkillId = 10699010,
+    WeaponSkillName = "SKILL_10699_10_Name"
+  },
   [20299001] = {
     SkillDescParameter = {
       [1] = "$#PassiveEffect[20299].Vars.BaseAddSp$",
@@ -582,7 +740,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     bShowSecondaryResource = true
   },
   [20299002] = {
-    ResourceId = T.RT_12,
+    ResourceId = T.RT_15,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[20299].Vars.BaseBullet11$",
@@ -591,14 +749,14 @@ return ReadOnly("HyperWeaponSkillTree", {
     SkillDescription = "SKILL_20299_02_DESC",
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Crossbow_Zaie.T_Rouge_Talent_Crossbow_Zaie'",
     SkillIndex = 1,
-    UnlockCondition = T.RT_13,
+    UnlockCondition = T.RT_16,
     WeaponCardLevel = 1,
     WeaponId = 20298,
     WeaponSkillId = 20299002,
     WeaponSkillName = "SKILL_20299_02_Name"
   },
   [20299003] = {
-    ResourceId = T.RT_12,
+    ResourceId = T.RT_15,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[20299].Vars.AddSp12$",
@@ -608,14 +766,14 @@ return ReadOnly("HyperWeaponSkillTree", {
     SkillDescription = "SKILL_20299_03_DESC",
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Crossbow_Zaie.T_Rouge_Talent_Crossbow_Zaie'",
     SkillIndex = 2,
-    UnlockCondition = T.RT_13,
+    UnlockCondition = T.RT_16,
     WeaponCardLevel = 1,
     WeaponId = 20298,
     WeaponSkillId = 20299003,
     WeaponSkillName = "SKILL_20299_03_Name"
   },
   [20299004] = {
-    ResourceId = T.RT_14,
+    ResourceId = T.RT_17,
     ResourceNum = T.RT_5,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Qiege.T_Rouge_Talent_Qiege'",
     SkillIndex = 1,
@@ -626,7 +784,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20299_04_Name"
   },
   [20299005] = {
-    ResourceId = T.RT_14,
+    ResourceId = T.RT_17,
     ResourceNum = T.RT_5,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_DamageUp.T_Rouge_Talent_DamageUp'",
     SkillIndex = 2,
@@ -637,7 +795,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20299_05_Name"
   },
   [20299006] = {
-    ResourceId = T.RT_12,
+    ResourceId = T.RT_15,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#Buff[2029901].AddAttrs[1].Rate*100$%",
@@ -654,7 +812,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20299_06_Name"
   },
   [20299007] = {
-    ResourceId = T.RT_12,
+    ResourceId = T.RT_15,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#Buff[2029902].AddAttrs[1].Value*100$%",
@@ -671,7 +829,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20299_07_Name"
   },
   [20299008] = {
-    ResourceId = T.RT_14,
+    ResourceId = T.RT_17,
     ResourceNum = T.RT_5,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_AttrPenetration.T_Rouge_Talent_AttrPenetration'",
     SkillIndex = 1,
@@ -682,7 +840,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20299_08_Name"
   },
   [20299009] = {
-    ResourceId = T.RT_14,
+    ResourceId = T.RT_17,
     ResourceNum = T.RT_5,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Berserker.T_Rouge_Talent_Berserker'",
     SkillIndex = 2,
@@ -722,7 +880,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20599_01_Name"
   },
   [20599002] = {
-    ResourceId = T.RT_15,
+    ResourceId = T.RT_18,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[20599].Vars.Rate*100$%",
@@ -731,14 +889,14 @@ return ReadOnly("HyperWeaponSkillTree", {
     SkillDescription = "SKILL_20599_02_DESC",
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Polearm_Zaie.T_Rouge_Talent_Polearm_Zaie'",
     SkillIndex = 1,
-    UnlockCondition = T.RT_16,
+    UnlockCondition = T.RT_19,
     WeaponCardLevel = 1,
     WeaponId = 20599,
     WeaponSkillId = 20599002,
     WeaponSkillName = "SKILL_20599_02_Name"
   },
   [20599003] = {
-    ResourceId = T.RT_15,
+    ResourceId = T.RT_18,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[20599].Vars.AddWeaponSP02$",
@@ -747,14 +905,14 @@ return ReadOnly("HyperWeaponSkillTree", {
     SkillDescription = "SKILL_20599_03_DESC",
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Polearm_Zaie.T_Rouge_Talent_Polearm_Zaie'",
     SkillIndex = 2,
-    UnlockCondition = T.RT_16,
+    UnlockCondition = T.RT_19,
     WeaponCardLevel = 1,
     WeaponId = 20599,
     WeaponSkillId = 20599003,
     WeaponSkillName = "SKILL_20599_03_Name"
   },
   [20599004] = {
-    ResourceId = T.RT_17,
+    ResourceId = T.RT_20,
     ResourceNum = T.RT_5,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_SkillIntensityUP.T_Rouge_Talent_SkillIntensityUP'",
     SkillIndex = 1,
@@ -765,7 +923,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20599_04_Name"
   },
   [20599005] = {
-    ResourceId = T.RT_17,
+    ResourceId = T.RT_20,
     ResourceNum = T.RT_5,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_AttrPenetration.T_Rouge_Talent_AttrPenetration'",
     SkillIndex = 2,
@@ -776,7 +934,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20599_05_Name"
   },
   [20599006] = {
-    ResourceId = T.RT_15,
+    ResourceId = T.RT_18,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[20599].Vars.MaxComboCountUse$",
@@ -796,7 +954,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20599_06_Name"
   },
   [20599007] = {
-    ResourceId = T.RT_15,
+    ResourceId = T.RT_18,
     ResourceNum = T.RT_2,
     SkillDescParameter = {
       [1] = "$#TargetFilter[#SkillEffects[2059907].TargetFilter].LuaFilterParaments.Radius/100$"
@@ -811,7 +969,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20599_07_Name"
   },
   [20599008] = {
-    ResourceId = T.RT_17,
+    ResourceId = T.RT_20,
     ResourceNum = T.RT_5,
     SkillDescParameter = {
       [1] = "$#Buff[2059903].AddAttrs[1].Value*100$%"
@@ -826,7 +984,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponSkillName = "SKILL_20599_08_Name"
   },
   [20599009] = {
-    ResourceId = T.RT_17,
+    ResourceId = T.RT_20,
     ResourceNum = T.RT_5,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Morale.T_Rouge_Talent_Morale'",
     SkillIndex = 2,

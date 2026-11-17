@@ -169,7 +169,7 @@ function M:OnPreloadComplete()
       end
     end
   end
-  if self.enterNextLevelID then
+  if self.enterNextLevelID and self.LoadAllNextWhenReconnect then
     if not self.ConnectedLevel or not self.ConnectedLevel[self.enterNextLevelID] then
       self:GetConnectedLevel(self.enterNextLevelID)
     end
@@ -407,6 +407,9 @@ function M:TeleportInDedicatedServer(PlayerCharacter, TargetPosition, TargetRota
     PlayerCharacter:GetEMPlayerState():SetIsDedicatedServerTeleporting(true)
     DebugPrint("NewLevelLoader", "SetIsDedicatedServerTeleporting true")
   elseif IsClient(self) or IsStandAlone(self) then
+    if PlayerCharacter.DungeonDeliveryTakeoffTag and PlayerCharacter:IsExistTimer("DeliveryTakeoffRecover") then
+      PlayerCharacter:RemoveTimer("DeliveryTakeoffRecover")
+    end
     if IsStandAlone(self) then
       PlayerCharacter:GetEMPlayerState():SetIsDedicatedServerTeleporting(true)
       PlayerCharacter:GetMovementComponent():SetMovementMode(UE4.EMovementMode.Move_None)
@@ -467,6 +470,32 @@ function M:TeleportInDedicatedServer(PlayerCharacter, TargetPosition, TargetRota
           PlayerCharacter:UpdateCurrentLevelId()
           local MovementComponent = PlayerCharacter:GetMovementComponent()
           MovementComponent:SetMovementMode(MovementComponent.DefaultLandMovementMode)
+        end
+        if PlayerCharacter.DungeonDeliveryTakeoffTag then
+          PlayerCharacter.DungeonDeliveryTakeoffTag = nil
+          PlayerCharacter:RemoveDisableInputTag("DeliveryTakeoff")
+          PlayerCharacter:DisablePlayerInputInDeliver(false)
+          for _, Weapon in pairs(PlayerCharacter.Weapons or {}) do
+            Weapon:SetActorHideTag("Delivery", false)
+          end
+          local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
+          GameInstance.ShouldPlayDeliveryEndMontage = true
+          self:AddTimer(3, function()
+            if IsValid(PlayerCharacter) and GameInstance.ShouldPlayDeliveryEndMontage then
+              local AnimInstance = PlayerCharacter.Mesh and PlayerCharacter.Mesh:GetAnimInstance()
+              local PlayingMontage = PlayerCharacter:GetCurrentMontage()
+              if PlayingMontage and string.find(PlayingMontage:GetName(), "Teleport") then
+                return
+              end
+              GameInstance.ShouldPlayDeliveryEndMontage = false
+              PlayerCharacter:SetActorHideTag("DeliveryMontage", false)
+              PlayerCharacter:ResetIdle()
+              PlayerCharacter:PlayTeleportAction({}, false, true, false)
+              if AnimInstance then
+                AnimInstance:Montage_JumpToSection("End")
+              end
+            end
+          end, false, 0)
         end
         PlayerCharacter.RPCComponent:TeleportInDedicatedServerEnd(TeleportTag)
       end

@@ -19,6 +19,9 @@ function M:Construct()
   end
   self.Head_Player:BindOnClickEvent(function()
     self.Head_Anchor:Open(true)
+    if self.Content and self.Content.bIsSelfRow then
+      return
+    end
     self:OnButtonClicked()
   end)
   self.Head_Anchor.OnGetMenuContentEvent:Bind(self, self.OnAnchorGetUserMenuContent)
@@ -342,6 +345,9 @@ function M:OpenHeadMenu()
     return false
   end
   self.Head_Anchor:Open(true)
+  if self.Content and self.Content.bIsSelfRow then
+    return true
+  end
   if not self:IsStopProcessEvent() then
     self:OnButtonClicked()
   end

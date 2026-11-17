@@ -17,33 +17,30 @@ T.RT_15 = {SkillGrade = 6}
 T.RT_16 = {BuffId = 15}
 T.RT_17 = {BuffId = 150111}
 T.RT_18 = {
-  Int = 0,
-  Key = "Skill01Count2"
+  Int = 6,
+  Key = "Nifu_Skill02_Count"
 }
 T.RT_19 = {150206}
-T.RT_20 = {
-  Int = 0,
-  Key = "Skill01Count1"
-}
-T.RT_21 = {150205}
-T.RT_22 = {BuffId = 150221}
-T.RT_23 = {
+T.RT_20 = {150205}
+T.RT_21 = {BuffId = 150221}
+T.RT_22 = {
   Int = 50,
   Key = "OverheatLayer"
 }
-T.RT_24 = {
+T.RT_23 = {
   CompareBase = 1000,
   CompareBaseInt = 1,
   Key = "Default",
   SummonId = 180101
 }
-T.RT_25 = {
+T.RT_24 = {
   BuffId = 180222,
   CompareBaseInt = 4,
   CompareLogic = "NotLess"
 }
-T.RT_26 = {CompareBaseInt = 1, Int = 20405}
-T.RT_27 = {901}
+T.RT_25 = {CompareBaseInt = 1, Int = 20405}
+T.RT_26 = {901}
+T.RT_27 = {Prob = 0.3}
 T.RT_28 = {BuffId = 210202}
 T.RT_29 = {71}
 T.RT_30 = {CompareBaseInt = 0, CompareLogic = "Equal"}
@@ -57,33 +54,37 @@ T.RT_37 = {BuffId = 320113}
 T.RT_38 = {
   Key = "KamiUltraPassive"
 }
-T.RT_39 = {4020711}
-T.RT_40 = {GamePlayTag = "Mon.Ranged"}
-T.RT_41 = {BuffId = 410101}
-T.RT_42 = {
+T.RT_39 = {BuffId = 320321}
+T.RT_40 = {4020711}
+T.RT_41 = {GamePlayTag = "Mon.Ranged"}
+T.RT_42 = {BuffId = 410101}
+T.RT_43 = {
   Key = "SpliseScopeComplete"
 }
-T.RT_43 = {BuffId = 410301}
-T.RT_44 = {
+T.RT_44 = {BuffId = 410301}
+T.RT_45 = {BuffId = 420121}
+T.RT_46 = {
   Key = "SuperFallAttack"
 }
-T.RT_45 = {KeyName = "Hook"}
-T.RT_46 = {BuffId = 510106}
-T.RT_47 = {BuffId = 530100}
-T.RT_48 = {CompareBase = 0.15}
-T.RT_49 = {BuffId = 540202}
-T.RT_50 = {BuffId = 106}
-T.RT_51 = {HpPercent = 0.85}
-T.RT_52 = {PartId = 1}
-T.RT_53 = {PartId = 2}
-T.RT_54 = {PartId = 3}
-T.RT_55 = {PartId = 4}
-T.RT_56 = {RelativeAngle = 180}
-T.RT_57 = {
+T.RT_47 = {CompareBaseInt = 4}
+T.RT_48 = {KeyName = "Hook"}
+T.RT_49 = {BuffId = 510106}
+T.RT_50 = {KeyScheme = 2}
+T.RT_51 = {BuffId = 530100}
+T.RT_52 = {CompareBase = 0.15}
+T.RT_53 = {BuffId = 540202}
+T.RT_54 = {BuffId = 106}
+T.RT_55 = {HpPercent = 0.85}
+T.RT_56 = {PartId = 1}
+T.RT_57 = {PartId = 2}
+T.RT_58 = {PartId = 3}
+T.RT_59 = {PartId = 4}
+T.RT_60 = {RelativeAngle = 180}
+T.RT_61 = {
   KeyName = "PartIsAlive"
 }
-T.RT_58 = {KeyName = "IsInPhase2"}
-T.RT_59 = {RelativeDis = 2300}
+T.RT_62 = {RelativeDis = 800}
+T.RT_63 = {RelativeDis = 3000}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -215,7 +216,7 @@ return ReadOnly("CombatCondition", {
     FuncName = "Not_Shoot_Hold",
     Id = 32,
     Not = true,
-    Or = T.RT_27
+    Or = T.RT_26
   },
   [33] = {
     FuncName = "Has_Movement_Input",
@@ -236,13 +237,13 @@ return ReadOnly("CombatCondition", {
   [39] = {
     FuncName = "Press_AnyAttack",
     Id = 39,
-    Or = T.RT_27
+    Or = T.RT_26
   },
   [40] = {
     FuncName = "Not_Attack_Hold",
     Id = 40,
     Not = true,
-    Or = T.RT_27
+    Or = T.RT_26
   },
   [41] = {
     FuncName = "Magazine_Zero",
@@ -308,7 +309,7 @@ return ReadOnly("CombatCondition", {
     Id = 64
   },
   [65] = {
-    ConditionVars = T.RT_50,
+    ConditionVars = T.RT_54,
     FuncName = "Check_Buff",
     Id = 65
   },
@@ -561,12 +562,12 @@ return ReadOnly("CombatCondition", {
     Not = true
   },
   [505] = {
-    ConditionVars = T.RT_45,
+    ConditionVars = T.RT_48,
     FuncName = "Is_InCharacterTag",
     Id = 505
   },
   [506] = {
-    ConditionVars = T.RT_45,
+    ConditionVars = T.RT_48,
     FuncName = "Is_InCharacterTag",
     Id = 506,
     Not = true
@@ -586,14 +587,25 @@ return ReadOnly("CombatCondition", {
     FuncName = "IsWeaponAccessory",
     Id = 510
   },
+  [511] = {
+    ConditionVars = T.RT_50,
+    FuncName = "Check_KeyScheme",
+    Id = 511
+  },
+  [512] = {
+    ConditionVars = T.RT_50,
+    FuncName = "Check_KeyScheme",
+    Id = 512,
+    Not = true
+  },
   [900] = {
-    ConditionVars = T.RT_59,
+    ConditionVars = T.RT_63,
     FuncName = "Phantom_OwnerDis",
     Id = 900
   },
   [901] = {FuncName = "Is_Phantom", Id = 901},
   [902] = {
-    ConditionVars = T.RT_59,
+    ConditionVars = T.RT_63,
     FuncName = "Phantom_OwnerDis",
     Id = 902,
     Not = true
@@ -609,7 +621,7 @@ return ReadOnly("CombatCondition", {
     Id = 904
   },
   [905] = {
-    ConditionVars = {CompareBaseInt = 4},
+    ConditionVars = T.RT_47,
     FuncName = "Check_ComboLevel",
     Id = 905
   },
@@ -809,6 +821,16 @@ return ReadOnly("CombatCondition", {
     FuncName = "Check_Buff",
     Id = 110202
   },
+  [110211] = {
+    ConditionVars = {Int = 110201},
+    FuncName = "Check_Season_Affix",
+    Id = 110211
+  },
+  [110212] = {
+    ConditionVars = {CompareBaseInt = 3},
+    FuncName = "Check_Target_Num_Below",
+    Id = 110212
+  },
   [110299] = {
     ConditionVars = {CompareBaseInt = 110299},
     FuncName = "Check_Model",
@@ -921,35 +943,41 @@ return ReadOnly("CombatCondition", {
     Or = T.RT_19
   },
   [150202] = {
-    ConditionVars = T.RT_20,
+    ConditionVars = T.RT_18,
     FuncName = "Check_Key_Int",
     Id = 150202,
     Or = T.RT_19
   },
   [150203] = {
-    And = T.RT_21,
+    And = T.RT_20,
     ConditionVars = T.RT_18,
     FuncName = "Check_Key_Int",
     Id = 150203,
     Not = true
   },
   [150204] = {
-    And = T.RT_21,
-    ConditionVars = T.RT_20,
+    And = T.RT_20,
+    ConditionVars = T.RT_18,
     FuncName = "Check_Key_Int",
     Id = 150204,
     Not = true
   },
   [150205] = {
-    ConditionVars = T.RT_22,
+    ConditionVars = T.RT_21,
     FuncName = "Check_Buff",
     Id = 150205
   },
   [150206] = {
-    ConditionVars = T.RT_22,
+    ConditionVars = T.RT_21,
     FuncName = "Check_Buff",
     Id = 150206,
     Not = true
+  },
+  [150211] = {
+    And = T.RT_20,
+    ConditionVars = {Int = 150201},
+    FuncName = "Check_Season_Affix",
+    Id = 150211
   },
   [150301] = {
     ConditionVars = {BuffId = 150305},
@@ -967,7 +995,7 @@ return ReadOnly("CombatCondition", {
     Id = 150303
   },
   [150402] = {
-    ConditionVars = T.RT_23,
+    ConditionVars = T.RT_22,
     FuncName = "Check_Key_Int_NotLess",
     Id = 150402
   },
@@ -993,9 +1021,14 @@ return ReadOnly("CombatCondition", {
     FuncName = "Check_Key_Bool",
     Id = 150406
   },
+  [150411] = {
+    ConditionVars = {BuffId = 150431},
+    FuncName = "Check_Buff",
+    Id = 150411
+  },
   [150421] = {
     And = {76},
-    ConditionVars = T.RT_23,
+    ConditionVars = T.RT_22,
     FuncName = "Check_Key_Int_NotLess",
     Id = 150421
   },
@@ -1005,23 +1038,27 @@ return ReadOnly("CombatCondition", {
     Id = 150501
   },
   [150502] = {
-    ConditionVars = {BuffId = 150531},
-    FuncName = "Check_Buff",
+    ConditionVars = {
+      BuffId = 150502,
+      CompareBaseInt = 2,
+      CompareLogic = "NotLess"
+    },
+    FuncName = "Check_Buff_Layer",
     Id = 150502
   },
   [180101] = {
-    ConditionVars = T.RT_24,
+    ConditionVars = T.RT_23,
     FuncName = "SummonInRange",
     Id = 180101,
     Not = true
   },
   [180102] = {
-    ConditionVars = T.RT_24,
+    ConditionVars = T.RT_23,
     FuncName = "SummonInRange",
     Id = 180102
   },
   [180104] = {
-    ConditionVars = T.RT_24,
+    ConditionVars = T.RT_23,
     FuncName = "SummonInRange",
     Id = 180104
   },
@@ -1030,13 +1067,18 @@ return ReadOnly("CombatCondition", {
     FuncName = "Check_Buff",
     Id = 180111
   },
+  [180121] = {
+    ConditionVars = {BuffId = 180105},
+    FuncName = "Check_Buff",
+    Id = 180121
+  },
   [180201] = {
-    ConditionVars = T.RT_25,
+    ConditionVars = T.RT_24,
     FuncName = "Check_Buff_Layer",
     Id = 180201
   },
   [180202] = {
-    ConditionVars = T.RT_25,
+    ConditionVars = T.RT_24,
     FuncName = "Check_Buff_Layer",
     Id = 180202,
     Not = true
@@ -1059,6 +1101,17 @@ return ReadOnly("CombatCondition", {
     ConditionVars = {MonsterId = 210101, int = 2101},
     FuncName = "Check_Shuimu_Summon",
     Id = 210103
+  },
+  [210104] = {
+    And = {210105},
+    ConditionVars = T.RT_27,
+    FuncName = "Check_Prob",
+    Id = 210104
+  },
+  [210105] = {
+    ConditionVars = {Int = 210101},
+    FuncName = "Check_Season_Affix_Summoned",
+    Id = 210105
   },
   [210201] = {
     ConditionVars = {
@@ -1142,6 +1195,11 @@ return ReadOnly("CombatCondition", {
     FuncName = "Is_TeamHp_Below",
     Id = 240102
   },
+  [240199] = {
+    ConditionVars = {CompareBaseInt = 240199},
+    FuncName = "Check_Model",
+    Id = 240199
+  },
   [310120] = {
     ConditionVars = {BuffId = 310120},
     FuncName = "Check_Buff",
@@ -1199,6 +1257,21 @@ return ReadOnly("CombatCondition", {
     ConditionVars = {Height = 125},
     FuncName = "Is_HighEnough",
     Id = 310203
+  },
+  [310204] = {
+    ConditionVars = {BuffId = 310221},
+    FuncName = "Check_Buff",
+    Id = 310204
+  },
+  [310205] = {
+    ConditionVars = {BuffId = 310222},
+    FuncName = "Check_Buff",
+    Id = 310205
+  },
+  [310206] = {
+    ConditionVars = {BuffId = 310223},
+    FuncName = "Check_Buff",
+    Id = 310206
   },
   [310301] = {
     ConditionVars = T.RT_33,
@@ -1271,7 +1344,7 @@ return ReadOnly("CombatCondition", {
   },
   [320202] = {
     And = T.RT_29,
-    ConditionVars = {Prob = 0.3},
+    ConditionVars = T.RT_27,
     FuncName = "Check_Prob",
     Id = 320202
   },
@@ -1284,6 +1357,62 @@ return ReadOnly("CombatCondition", {
     ConditionVars = T.RT_38,
     FuncName = "Check_Key_Bool",
     Id = 320204,
+    Not = true
+  },
+  [320301] = {
+    ConditionVars = {BuffId = 320301},
+    FuncName = "Check_Buff",
+    Id = 320301
+  },
+  [320302] = {
+    ConditionVars = {
+      Int = 0,
+      Key = "KajiaShootingType"
+    },
+    FuncName = "Check_Key_Int",
+    Id = 320302,
+    Not = true
+  },
+  [320303] = {
+    ConditionVars = {
+      Int = 1,
+      Key = "KajiaShootingType"
+    },
+    FuncName = "Check_Key_Int",
+    Id = 320303,
+    Not = true
+  },
+  [320304] = {
+    ConditionVars = {
+      Int = 2,
+      Key = "KajiaShootingType"
+    },
+    FuncName = "Check_Key_Int",
+    Id = 320304,
+    Not = true
+  },
+  [320305] = {
+    ConditionVars = T.RT_39,
+    FuncName = "Check_Buff",
+    Id = 320305
+  },
+  [320306] = {
+    And = {320307},
+    ConditionVars = {BuffId = 320331},
+    FuncName = "Check_Buff",
+    Id = 320306,
+    Not = true
+  },
+  [320307] = {
+    ConditionVars = {BuffId = 320332},
+    FuncName = "Check_Buff",
+    Id = 320307,
+    Not = true
+  },
+  [320311] = {
+    ConditionVars = T.RT_39,
+    FuncName = "Check_Buff",
+    Id = 320311,
     Not = true
   },
   [330101] = {
@@ -1339,12 +1468,12 @@ return ReadOnly("CombatCondition", {
     Id = 410102
   },
   [410103] = {
-    ConditionVars = T.RT_41,
+    ConditionVars = T.RT_42,
     FuncName = "Check_Buff",
     Id = 410103
   },
   [410104] = {
-    ConditionVars = T.RT_41,
+    ConditionVars = T.RT_42,
     FuncName = "Check_Buff",
     Id = 410104,
     Not = true
@@ -1379,24 +1508,24 @@ return ReadOnly("CombatCondition", {
     Id = 410302
   },
   [410303] = {
-    ConditionVars = T.RT_42,
+    ConditionVars = T.RT_43,
     FuncName = "Check_Key_Bool",
     Id = 410303
   },
   [410304] = {
-    ConditionVars = T.RT_42,
+    ConditionVars = T.RT_43,
     FuncName = "Check_Key_Bool",
     Id = 410304,
     Not = true
   },
   [410305] = {
-    ConditionVars = T.RT_43,
+    ConditionVars = T.RT_44,
     FuncName = "Check_Buff",
     Id = 410305
   },
   [410306] = {
     And = {410305},
-    ConditionVars = T.RT_43,
+    ConditionVars = T.RT_44,
     FuncName = "Check_SpLise_Skill01",
     Id = 410306
   },
@@ -1411,19 +1540,31 @@ return ReadOnly("CombatCondition", {
     Not = true
   },
   [420102] = {
-    ConditionVars = {BuffId = 420121},
+    ConditionVars = T.RT_45,
     FuncName = "Check_Buff",
     Id = 420102
   },
   [420103] = {
-    ConditionVars = T.RT_44,
+    ConditionVars = T.RT_46,
     FuncName = "Check_Key_Bool",
     Id = 420103
   },
   [420104] = {
-    ConditionVars = T.RT_44,
+    ConditionVars = T.RT_46,
     FuncName = "Check_Key_Bool",
     Id = 420104,
+    Not = true
+  },
+  [420121] = {
+    And = T.RT_29,
+    ConditionVars = T.RT_45,
+    FuncName = "Check_Buff",
+    Id = 420121
+  },
+  [420141] = {
+    ConditionVars = T.RT_47,
+    FuncName = "Check_ComboLevel",
+    Id = 420141,
     Not = true
   },
   [420201] = {
@@ -1492,12 +1633,12 @@ return ReadOnly("CombatCondition", {
     Id = 430121
   },
   [510101] = {
-    ConditionVars = T.RT_46,
+    ConditionVars = T.RT_49,
     FuncName = "Check_Buff",
     Id = 510101
   },
   [510102] = {
-    ConditionVars = T.RT_46,
+    ConditionVars = T.RT_49,
     FuncName = "Summoner_Check_Buff",
     Id = 510102
   },
@@ -1518,25 +1659,25 @@ return ReadOnly("CombatCondition", {
     Id = 510105
   },
   [530102] = {
-    ConditionVars = T.RT_47,
+    ConditionVars = T.RT_51,
     FuncName = "Check_Buff",
     Id = 530102,
     Or = {530123}
   },
   [530121] = {
-    ConditionVars = T.RT_48,
+    ConditionVars = T.RT_52,
     FuncName = "Is_Hp_Above",
     Id = 530121
   },
   [530122] = {
-    ConditionVars = T.RT_48,
+    ConditionVars = T.RT_52,
     FuncName = "Is_Hp_Above",
     Id = 530122,
     Not = true
   },
   [530123] = {
     And = {530122},
-    ConditionVars = T.RT_47,
+    ConditionVars = T.RT_51,
     FuncName = "Check_Buff",
     Id = 530123
   },
@@ -1548,7 +1689,7 @@ return ReadOnly("CombatCondition", {
   [540202] = {
     ConditionVars = {
       CompareBaseInt = 1,
-      RelativeDis = 2000,
+      RelativeDis = 4000,
       SummonId = 540202
     },
     FuncName = "Check_SkillCreature",
@@ -1578,13 +1719,13 @@ return ReadOnly("CombatCondition", {
   },
   [540223] = {
     And = {33},
-    ConditionVars = T.RT_49,
+    ConditionVars = T.RT_53,
     FuncName = "Check_Buff",
     Id = 540223
   },
   [540224] = {
     And = {31},
-    ConditionVars = T.RT_49,
+    ConditionVars = T.RT_53,
     FuncName = "Check_Buff",
     Id = 540224
   },
@@ -1600,7 +1741,7 @@ return ReadOnly("CombatCondition", {
     Id = 600501
   },
   [600502] = {
-    ConditionVars = T.RT_50,
+    ConditionVars = T.RT_54,
     FuncName = "Check_Buff",
     Id = 600502,
     Or = {
@@ -1674,7 +1815,7 @@ return ReadOnly("CombatCondition", {
     Id = 850001
   },
   [850002] = {
-    ConditionVars = T.RT_51,
+    ConditionVars = T.RT_55,
     FuncName = "Check_Mon_HpPercentUnder",
     Id = 850002
   },
@@ -1715,46 +1856,46 @@ return ReadOnly("CombatCondition", {
     Id = 850081
   },
   [850201] = {
-    ConditionVars = T.RT_52,
+    ConditionVars = T.RT_56,
     FuncName = "PartIsBroken",
     Id = 850201,
     Not = true
   },
   [850202] = {
-    ConditionVars = T.RT_53,
+    ConditionVars = T.RT_57,
     FuncName = "PartIsBroken",
     Id = 850202,
     Not = true
   },
   [850203] = {
-    ConditionVars = T.RT_54,
+    ConditionVars = T.RT_58,
     FuncName = "PartIsBroken",
     Id = 850203,
     Not = true
   },
   [850204] = {
-    ConditionVars = T.RT_55,
+    ConditionVars = T.RT_59,
     FuncName = "PartIsBroken",
     Id = 850204,
     Not = true
   },
   [850205] = {
-    ConditionVars = T.RT_52,
+    ConditionVars = T.RT_56,
     FuncName = "BrokenPart",
     Id = 850205
   },
   [850206] = {
-    ConditionVars = T.RT_53,
+    ConditionVars = T.RT_57,
     FuncName = "BrokenPart",
     Id = 850206
   },
   [850207] = {
-    ConditionVars = T.RT_54,
+    ConditionVars = T.RT_58,
     FuncName = "BrokenPart",
     Id = 850207
   },
   [850208] = {
-    ConditionVars = T.RT_55,
+    ConditionVars = T.RT_59,
     FuncName = "BrokenPart",
     Id = 850208
   },
@@ -1796,22 +1937,22 @@ return ReadOnly("CombatCondition", {
     Id = 850213
   },
   [850301] = {
-    ConditionVars = T.RT_52,
+    ConditionVars = T.RT_56,
     FuncName = "BrokenPart",
     Id = 850301
   },
   [850302] = {
-    ConditionVars = T.RT_53,
+    ConditionVars = T.RT_57,
     FuncName = "BrokenPart",
     Id = 850302
   },
   [850303] = {
-    ConditionVars = T.RT_54,
+    ConditionVars = T.RT_58,
     FuncName = "BrokenPart",
     Id = 850303
   },
   [850304] = {
-    ConditionVars = T.RT_55,
+    ConditionVars = T.RT_59,
     FuncName = "BrokenPart",
     Id = 850304
   },
@@ -1846,7 +1987,7 @@ return ReadOnly("CombatCondition", {
     Not = true
   },
   [850902] = {
-    ConditionVars = T.RT_56,
+    ConditionVars = T.RT_60,
     FuncName = "Check_BTTargetAngle",
     Id = 850902,
     Not = true
@@ -1916,23 +2057,23 @@ return ReadOnly("CombatCondition", {
     Id = 851602
   },
   [851701] = {
-    ConditionVars = T.RT_57,
+    ConditionVars = T.RT_61,
     FuncName = "Check_Mon_BBValue",
     Id = 851701
   },
   [851702] = {
-    ConditionVars = T.RT_57,
+    ConditionVars = T.RT_61,
     FuncName = "Check_Mon_BBValue",
     Id = 851702,
     Not = true
   },
   [851801] = {
-    ConditionVars = T.RT_52,
+    ConditionVars = T.RT_56,
     FuncName = "BrokenPart",
     Id = 851801
   },
   [851802] = {
-    ConditionVars = T.RT_53,
+    ConditionVars = T.RT_57,
     FuncName = "BrokenPart",
     Id = 851802
   },
@@ -1949,7 +2090,7 @@ return ReadOnly("CombatCondition", {
     Id = 851903
   },
   [852001] = {
-    ConditionVars = T.RT_51,
+    ConditionVars = T.RT_55,
     FuncName = "Check_Mon_HpPercentUnder",
     Id = 852001
   },
@@ -2001,13 +2142,13 @@ return ReadOnly("CombatCondition", {
   },
   [852201] = {
     And = {852202},
-    ConditionVars = {RelativeDis = 800},
+    ConditionVars = T.RT_62,
     FuncName = "Check_BTTargetLoc",
     Id = 852201,
     Not = true
   },
   [852202] = {
-    ConditionVars = T.RT_56,
+    ConditionVars = T.RT_60,
     FuncName = "Check_BTTargetAngle",
     Id = 852202,
     Not = true
@@ -2039,15 +2180,35 @@ return ReadOnly("CombatCondition", {
     Id = 852301
   },
   [852401] = {
-    ConditionVars = T.RT_58,
-    FuncName = "Check_Mon_BBValue",
+    And = {852402},
+    ConditionVars = T.RT_62,
+    FuncName = "Check_BTTargetLoc",
     Id = 852401,
     Not = true
   },
   [852402] = {
-    ConditionVars = T.RT_58,
-    FuncName = "Check_Mon_BBValue",
-    Id = 852402
+    ConditionVars = T.RT_60,
+    FuncName = "Check_BTTargetAngle",
+    Id = 852402,
+    Not = true
+  },
+  [852403] = {
+    ConditionVars = {EffectId = 8524006},
+    FuncName = "Check_EffectTargetValid",
+    Id = 852403,
+    Not = true
+  },
+  [852404] = {
+    ConditionVars = {
+      Key = "BossHengmeng_JavelinHit"
+    },
+    FuncName = "Check_Key_Bool",
+    Id = 852404,
+    Not = true
+  },
+  [852501] = {
+    FuncName = "BossYidaiSkill10End",
+    Id = 852501
   },
   [859901] = {
     ConditionVars = {
@@ -2269,12 +2430,12 @@ return ReadOnly("CombatCondition", {
     Id = 2040204
   },
   [2040501] = {
-    ConditionVars = T.RT_26,
+    ConditionVars = T.RT_25,
     FuncName = "Check_HeavyCharge_Grade",
     Id = 2040501
   },
   [2040502] = {
-    ConditionVars = T.RT_26,
+    ConditionVars = T.RT_25,
     FuncName = "Check_HeavyCharge_Grade",
     Id = 2040502,
     Not = true
@@ -2330,7 +2491,7 @@ return ReadOnly("CombatCondition", {
     Id = 2060103
   },
   [2060111] = {
-    And = T.RT_27,
+    And = T.RT_26,
     FuncName = "Not_PerfectHeavyShooting",
     Id = 2060111
   },
@@ -2416,32 +2577,32 @@ return ReadOnly("CombatCondition", {
     Not = true
   },
   [4020712] = {
-    And = T.RT_39,
+    And = T.RT_40,
     ConditionVars = {GamePlayTag = "Mon.Gr"},
     FuncName = "Check_Mon_GameplayTag",
     Id = 4020712
   },
   [4020713] = {
-    And = T.RT_39,
+    And = T.RT_40,
     ConditionVars = {GamePlayTag = "Mon.Jt"},
     FuncName = "Check_Mon_GameplayTag",
     Id = 4020713
   },
   [4020714] = {
-    And = T.RT_39,
-    ConditionVars = T.RT_40,
+    And = T.RT_40,
+    ConditionVars = T.RT_41,
     FuncName = "Check_Mon_GameplayTag",
     Id = 4020714
   },
   [4020715] = {
-    And = T.RT_39,
+    And = T.RT_40,
     ConditionVars = {GamePlayTag = "Mon.Melee"},
     FuncName = "Check_Mon_GameplayTag",
     Id = 4020715
   },
   [4020716] = {
     And = {4020710},
-    ConditionVars = T.RT_40,
+    ConditionVars = T.RT_41,
     FuncName = "Check_Mon_GameplayTag",
     Id = 4020716
   },

@@ -7,7 +7,14 @@ local SquadModel = require("BluePrints.Common.MVC.Model.SquadModel")
 local HyperWeaponUtils = require("Utils.HyperWeaponUtils")
 require("UnLua")
 local WBP_SquadBuild_Main_P_C = Class("BluePrints.UI.BP_UIState_C")
+
+function WBP_SquadBuild_Main_P_C:Initialize(Initializer)
+  WBP_SquadBuild_Main_P_C.Super.Initialize(self, Initializer)
+  self.bOpenEditorOnSelect = false
+end
+
 local UnHandled = UE.UWidgetBlueprintLibrary.UnHandled()
+local SquadEditorWorldPlayerHideTag = "SquadEditorWorldPlayer"
 
 function WBP_SquadBuild_Main_P_C:Construct()
   local Avatar = GWorld:GetAvatar()
@@ -30,6 +37,9 @@ end
 
 function WBP_SquadBuild_Main_P_C:Destruct()
   self.bSquadBuildDestructing = true
+  self.bOpenEditorOnSelect = false
+  self:SetWorldPlayerHiddenForEditor(false)
+  self:StopWaitSquadDataTimer()
   if self.Btn_AutoAssist and self.Btn_AutoAssist.Btn_Click then
     self.Btn_AutoAssist.Btn_Click.OnClicked:Remove(self, self.OpenAutoAssistPanel)
   end
@@ -73,6 +83,9 @@ local EquipSoundPaths = {
   Weapon = "event:/ui/common/weapon_replace",
   Pet = "event:/ui/common/role_replace"
 }
+WBP_SquadBuild_Main_P_C.WaitSquadDataInterval = 0.2
+WBP_SquadBuild_Main_P_C.WaitSquadDataMaxTimes = 15
+WBP_SquadBuild_Main_P_C.WaitSquadDataTimerKey = "SquadBuildWaitSquadData"
 WBP_SquadBuild_Main_P_C.ESlotName = {
   Char = 1,
   MeleeWeapon = 2,
@@ -119,7 +132,8 @@ WBP_SquadBuild_Main_P_C.SlotName2TextMap = {
 
 function WBP_SquadBuild_Main_P_C:InitUIInfo(Name, IsInUIMode, EventList, ...)
   self.Super.InitUIInfo(self, Name, IsInUIMode, EventList, ...)
-  self.SelectIndex, self.IsOpenAddSquad = ...
+  self.SelectIndex, self.IsOpenAddSquad, self.bOpenEditorOnSelect = ...
+  self.bOpenEditorOnSelect = self.bOpenEditorOnSelect == true
   self.IsFromDungeonPage = self.SelectIndex or self.IsOpenAddSquad
   self:InitSquadData()
   self:UpdateGamepadIcon()
@@ -145,6 +159,9 @@ function WBP_SquadBuild_Main_P_C:InitRightDetailPanel()
     self.SquadInfo = self.SquadInfoList[self.CurSelectSquadIndex]
   end
   self:InitCurSquadInfo()
+  if not self.SquadInfo then
+    self.SquadInfo = self.CurSquadInfo
+  end
   self:UpdateRightDetailPanel()
 end
 
@@ -315,7 +332,9 @@ function WBP_SquadBuild_Main_P_C:JumpToAddSquad()
   self:AddSquad()
 end
 
-function WBP_SquadBuild_Main_P_C:JumpToEditSquadByIndex(CurIndex)
+function WBP_SquadBuild_Main_P_C:JumpToEditSquadByIndex(CurIndex, bOpenEditor)
+  self.SelectIndex = CurIndex
+  self.bOpenEditorOnSelect = true == bOpenEditor
   self.CurSelectSquadIndex = CurIndex
   self.IsFromDungeonPage = true
   self:SwitchToSquadList(true)
@@ -475,8 +494,21 @@ function WBP_SquadBuild_Main_P_C:RealDeleteSquad()
   UIManager(self):ShowUITip("CommonToastMain", GText("UI_Squad_DeleteSuccess"))
 end
 
+function WBP_SquadBuild_Main_P_C:SetWorldPlayerHiddenForEditor(bHide)
+  local Player = bHide and UE4.UGameplayStatics.GetPlayerCharacter(self, 0) or nil
+  local PreviousPlayer = self.HiddenWorldPlayer
+  if IsValid(PreviousPlayer) and PreviousPlayer ~= Player then
+    PreviousPlayer:SetActorHideTag(SquadEditorWorldPlayerHideTag, false)
+  end
+  self.HiddenWorldPlayer = Player
+  if IsValid(Player) then
+    Player:SetActorHideTag(SquadEditorWorldPlayerHideTag, true)
+  end
+end
+
 function WBP_SquadBuild_Main_P_C:EditorSquad()
   DebugPrint("Squad Edit")
+  self:SetWorldPlayerHiddenForEditor(true)
   self:UpdateBtnInfo(self.Btn_Save, GText("UI_RegionMap_Save"), self.SaveSquad)
   self:ResetAllSlotsClickState()
   self.Character:OnClickCallback()
@@ -561,6 +593,11 @@ function WBP_SquadBuild_Main_P_C:RealSaveSquad()
   end
   if self.IsOpenAddSquad then
     self.IsOpenAddSquad = false
+    self.IsFromDungeonPage = false
+    self:Close()
+    return
+  end
+  if self.IsFromDungeonPage then
     self.IsFromDungeonPage = false
     self:Close()
     return
@@ -676,10 +713,16 @@ function WBP_SquadBuild_Main_P_C:CreateActorController()
   if self.ActorController then
     return
   end
+  local SquadInfo = self.SquadInfoList and self.SquadInfoList[self.CurSelectSquadIndex]
+  local Avatar = self.Avatar or GWorld:GetAvatar()
+  local Char
+  if SquadInfo and SquadInfo.Char and Avatar and Avatar.Chars then
+    Char = Avatar.Chars[SquadInfo.Char]
+  end
   self.ActorController = ActorController:New({
     ViewUI = self,
     IsPreviewMode = true,
-    Char = self.Avatar.Chars[self.SquadInfoList[self.CurSelectSquadIndex].Char],
+    Char = Char,
     bNeedEndCamera = false
   })
   self.ActorController:OnOpened(0)
@@ -1208,10 +1251,19 @@ end
 function WBP_SquadBuild_Main_P_C:SwitchToSquadList(NeedAnimation)
   self:SwitchLeftWidgetByIndex(1)
   self.IsInEditor = false
+  self:SetWorldPlayerHiddenForEditor(false)
   self:UpdateSquadListInfo()
   self:UpdateSquadList()
   self:CheckSquadListArr()
   self:SwitchBtnPanel("SquadList")
+  if self.SquadListLen <= 0 then
+    self:EnterEmptySquadState(NeedAnimation)
+    return
+  end
+  self:StopWaitSquadDataTimer()
+  if self.CurSelectSquadIndex > self.SquadListLen then
+    self.CurSelectSquadIndex = self.SquadListLen
+  end
   self:CreateActorController()
   self:UpdateUpTabTitleName(GText("UI_Squad"))
   self:ResetAllSlotsClickState()
@@ -1235,6 +1287,9 @@ function WBP_SquadBuild_Main_P_C:SwitchToSquadList(NeedAnimation)
   end
   self.Text_Has:SetText(self.SquadListLen)
   self:AddDelayFrameFunc(function()
+    if self.IsInEditor then
+      return
+    end
     self:PlayAllSlotRefreshAnimation()
     if self.CurSelectSquadIndex > self.SquadListLen then
       self.CurSelectSquadIndex = self.SquadListLen
@@ -1267,15 +1322,76 @@ function WBP_SquadBuild_Main_P_C:InitSquadListUI()
   self.Btn_Delete:SetVisibility(ESlateVisibility.Visible)
 end
 
+function WBP_SquadBuild_Main_P_C:EnterEmptySquadState(NeedAnimation)
+  self.SquadInfo = nil
+  self.CurSelectSquadIndex = math.max(self.SelectIndex or 1, 1)
+  self:InitCurSquadInfo()
+  self:ResetAllSlotsClickState()
+  self:ClearAllSlots(false)
+  self:AllSlotPlayAnimation("Normal")
+  self:InitSquadListUI()
+  self.Text_DefaultName:SetText(self.CurSquadInfo and self.CurSquadInfo.Name or "")
+  self.Text_Has:SetText(0)
+  self:SwitchAddSquadItemVisibility(true)
+  self:StartWaitSquadDataTimer()
+  if NeedAnimation then
+    self:PlayAnimation(self.Auto_In)
+  end
+end
+
+function WBP_SquadBuild_Main_P_C:StartWaitSquadDataTimer()
+  if self.bWaitingSquadData then
+    return
+  end
+  self.bWaitingSquadData = true
+  self.WaitSquadDataTimes = 0
+  self:AddTimer(WBP_SquadBuild_Main_P_C.WaitSquadDataInterval, function()
+    if self.bSquadBuildDestructing or not self.bWaitingSquadData then
+      self:StopWaitSquadDataTimer()
+      return
+    end
+    self.WaitSquadDataTimes = (self.WaitSquadDataTimes or 0) + 1
+    local SquadList = SquadModel:GetProcessedSquadList()
+    if SquadList and next(SquadList) then
+      self:StopWaitSquadDataTimer()
+      self:SwitchToSquadList(false)
+      return
+    end
+    if self.WaitSquadDataTimes >= WBP_SquadBuild_Main_P_C.WaitSquadDataMaxTimes then
+      self:StopWaitSquadDataTimer()
+      GWorld.logger.error("WBP_SquadBuild_Main: 等待预设阵容数据超时，界面保持空态")
+    end
+  end, true, 0, WBP_SquadBuild_Main_P_C.WaitSquadDataTimerKey, true)
+end
+
+function WBP_SquadBuild_Main_P_C:StopWaitSquadDataTimer()
+  self.bWaitingSquadData = false
+  self.WaitSquadDataTimes = 0
+  if self.RemoveTimer then
+    self:RemoveTimer(WBP_SquadBuild_Main_P_C.WaitSquadDataTimerKey)
+  end
+end
+
 function WBP_SquadBuild_Main_P_C:SelectCurSquadInSquadList(ParmaIndex, IsOnlyPlayAnimation)
   self.CurSelectSquadIndex = ParmaIndex or self.CurSelectSquadIndex or 1
   self.NeedRemove = false
   self:AddTimer(0.1, function()
+    if self.IsBeginToClose or self.IsMarkToRemove then
+      self.bOpenEditorOnSelect = false
+      self:RemoveTimer("SelectCurSquad")
+      return
+    end
     if self:GetSquadWidgetInSquadList(self.CurSelectSquadIndex) and not self.NeedRemove then
       self.IsOnlyPlayAnimation = IsOnlyPlayAnimation
       self:SelectCurSquad(self.CurSelectSquadIndex)
       self.NeedRemove = true
       self:RemoveTimer("SelectCurSquad")
+      if self.bOpenEditorOnSelect then
+        self.bOpenEditorOnSelect = false
+        if not self.IsInEditor then
+          self:EditorSquad()
+        end
+      end
     end
   end, true, 0, "SelectCurSquad", true)
 end
@@ -1292,17 +1408,19 @@ function WBP_SquadBuild_Main_P_C:UpdateSquadListInfo()
     local SquadInfo = {}
     self.SquadListLen = self.SquadListLen + 1
     SquadInfo.SquadName = value.Name
-    for Name, Id in pairs(value.Props) do
+    local Chars = self.Avatar.Chars
+    local Weapons = self.Avatar.Weapons
+    for Name, Id in pairs(value.Props or {}) do
       if "Char" == Name or "Phantom1" == Name or "Phantom2" == Name then
-        if "" ~= Id and self.Avatar.Chars[Id] then
-          SquadInfo[Name .. "Id"] = self.Avatar.Chars[Id].CharId
+        if "" ~= Id and Chars and Chars[Id] then
+          SquadInfo[Name .. "Id"] = Chars[Id].CharId
           SquadInfo[Name] = Id
         end
       elseif self:IsSubstringContained(Name, "ModSuit") then
         SquadInfo[Name] = Id
       elseif self:IsSubstringContained(Name, "Weapon") then
-        if "" ~= Id and self.Avatar.Weapons[Id] and 0 ~= self.Avatar.Weapons[Id].WeaponId then
-          SquadInfo[Name .. "Id"] = self.Avatar.Weapons[Id].WeaponId
+        if "" ~= Id and Weapons and Weapons[Id] and 0 ~= Weapons[Id].WeaponId then
+          SquadInfo[Name .. "Id"] = Weapons[Id].WeaponId
           SquadInfo[Name] = Id
         end
       else
@@ -1426,6 +1544,11 @@ end
 
 function WBP_SquadBuild_Main_P_C:AddSquad()
   DebugPrint("Squad Add")
+  if not self.SquadListLen or self.SquadListLen <= 0 then
+    self.IsOpenAddSquad = true
+    return
+  end
+  self:SetWorldPlayerHiddenForEditor(true)
   self.SquadInfo = nil
   self.IsInEditor = true
   self:ClearAllSlots(true)
@@ -1446,7 +1569,9 @@ end
 
 function WBP_SquadBuild_Main_P_C:ClearAllSlots(IsAddSquad)
   for key, value in pairs(self.RightSlots) do
-    value:ClearSlot(IsAddSquad)
+    if value.Owner then
+      value:ClearSlot(IsAddSquad)
+    end
   end
 end
 
@@ -2860,6 +2985,9 @@ end
 function WBP_SquadBuild_Main_P_C:ReceiveEnterState(StackAction)
   self.Super.ReceiveEnterState(self, StackAction)
   if self.IsInEditor then
+    if 1 == StackAction then
+      self:SetWorldPlayerHiddenForEditor(true)
+    end
     if self.CurSlot and self.CurSlot.Type ~= "Roulette" and self.CurType then
       self:InitLeftListItemInfo()
       self:SwitchToSelectItemList(self.CurSlot, self.CurType)

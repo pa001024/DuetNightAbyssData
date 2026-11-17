@@ -809,6 +809,7 @@ function M:ChangeCamera(CameraIndex)
     }
     self.CurCameraIndex = CameraIndex
     self.Camera:SetActiveCamera(CameraIndex)
+    self.Camera:ApplySeparateTranslucencyForFocus()
     if not self.CameraTrans[CameraIndex + 1] then
       self:ResetCamera()
     else

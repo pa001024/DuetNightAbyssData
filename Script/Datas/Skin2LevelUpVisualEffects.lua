@@ -265,6 +265,99 @@ return ReadOnly("Skin2LevelUpVisualEffects", {
       VisualEffectId = 310459
     }
   },
+  [320301] = {
+    [320381] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_3,
+      SkinID = 320301,
+      VisualEffectId = 320381
+    },
+    [320382] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_1,
+      SkinID = 320301,
+      VisualEffectId = 320382
+    },
+    [320383] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_1,
+      SkinID = 320301,
+      VisualEffectId = 320383
+    },
+    [320384] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_3,
+      SkinID = 320301,
+      VisualEffectId = 320384
+    },
+    [320385] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_3,
+      SkinID = 320301,
+      VisualEffectId = 320385
+    },
+    [320386] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_3,
+      SkinID = 320301,
+      VisualEffectId = 320386
+    },
+    [320387] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_3,
+      SkinID = 320301,
+      VisualEffectId = 320387
+    },
+    [320388] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_1,
+      SkinID = 320301,
+      VisualEffectId = 320388
+    },
+    [320389] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_3,
+      SkinID = 320301,
+      VisualEffectId = 320389
+    },
+    [320390] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_3,
+      SkinID = 320301,
+      VisualEffectId = 320390
+    },
+    [320391] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_1,
+      SkinID = 320301,
+      VisualEffectId = 320391
+    },
+    [320392] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_4,
+      SkinID = 320301,
+      VisualEffectId = 320392
+    },
+    [320393] = {
+      IsAlways = true,
+      IsAttach = true,
+      Level = T.RT_1,
+      SkinID = 320301,
+      VisualEffectId = 320393
+    }
+  },
   [410301] = {
     [410391] = {
       IsAlways = true,

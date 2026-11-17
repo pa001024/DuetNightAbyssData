@@ -4246,6 +4246,16 @@ return ReadOnly("MechanismState", {
     },
     StateId = 104071
   },
+  [104170] = {
+    StateEvent = {
+      [1] = {
+        NextStateId = 104171,
+        TypeNextState = T.RT_4
+      }
+    },
+    StateId = 104170
+  },
+  [104171] = {StateId = 104171},
   [105010] = {
     StateEvent = {
       [1] = {
@@ -13583,6 +13593,43 @@ return ReadOnly("MechanismState", {
   [1901202] = {
     EventsCurrentState = T.RT_162,
     StateId = 1901202
+  },
+  [1999010] = {
+    EventsCurrentState = T.RT_2,
+    StateEvent = {
+      [1] = {
+        NextStateId = 1999011,
+        TypeNextState = T.RT_3
+      },
+      [2] = {
+        NextStateId = 1999012,
+        TypeNextState = T.RT_4
+      }
+    },
+    StateId = 1999010
+  },
+  [1999011] = {
+    StateEvent = {
+      [1] = {
+        NextStateId = 1999012,
+        TypeNextState = T.RT_8
+      },
+      [2] = {
+        NextStateId = 1999010,
+        TypeNextState = T.RT_7
+      }
+    },
+    StateId = 1999011
+  },
+  [1999012] = {
+    EventsCurrentState = T.RT_127,
+    StateEvent = {
+      [1] = {
+        NextStateId = 1999010,
+        TypeNextState = T.RT_4
+      }
+    },
+    StateId = 1999012
   },
   [3900111] = {
     EventsCurrentState = {

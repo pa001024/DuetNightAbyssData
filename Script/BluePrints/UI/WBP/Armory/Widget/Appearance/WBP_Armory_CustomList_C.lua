@@ -63,11 +63,11 @@ function M:InitNavigationRules()
 end
 
 function M:GetGroupWidget(GroupIndex)
-  return self.ScrollBox:GetChildAt(GroupIndex + 1)
+  return self.ScrollBox:GetChildAt(GroupIndex)
 end
 
 function M:GetItemWidget(GroupIndex, ItemIndex)
-  local Widget = self.ScrollBox:GetChildAt(GroupIndex + 1)
+  local Widget = self.ScrollBox:GetChildAt(GroupIndex)
   if Widget then
     return Widget:GetItemWidget(ItemIndex)
   end

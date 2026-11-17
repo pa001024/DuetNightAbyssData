@@ -43,6 +43,14 @@ function FSwitchToMasterComponent:Execute()
     MasterGender = Avatar.Sex
     MasterRoleId = Avatar.CharacterAttributeSwitch[MasterGender]
     RealMasterType = "PlayerLight"
+  elseif self.MasterType == "EXPlayer" then
+    MasterGender = Avatar.WeitaSex
+    local EXGroupId = 10 + (Avatar.WeitaSex or 0)
+    local SavedCharId = Avatar.CharacterAttributeSwitch and Avatar.CharacterAttributeSwitch[EXGroupId]
+    local SavedCfg = SavedCharId and DataMgr.CharacterAttributeSwitch[SavedCharId]
+    if SavedCfg and SavedCfg.CharGroupId == EXGroupId then
+      MasterRoleId = SavedCharId
+    end
   else
     MasterGender = Avatar.WeitaSex
   end
@@ -129,14 +137,14 @@ function FSwitchToMasterComponent:Resume()
     return
   end
   local Player = UGameplayStatics.GetPlayerCharacter(GWorld.GameInstance, 0)
-  if not Player.HeroTempInfo then
-    return
-  end
   if not IsValid(Player) then
     local Message = "FSwitchToMasterComponent:Resume(), 对话节点切换主角时，玩家PlayerCharacter无效\n"
     local Title = "PlayerCharacter无效"
     UStoryLogUtils.PrintToFeiShu(self, UE.EStoryLogType.Talk, Title, Message)
     DebugPrint("FSwitchToMasterComponent:Resume(), 玩家PlayerCharacter无效\n")
+    return
+  end
+  if not Player.HeroTempInfo then
     return
   end
   local Avatar = GWorld:GetAvatar()

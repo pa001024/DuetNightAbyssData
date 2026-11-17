@@ -567,6 +567,7 @@ return ReadOnly("Item2DraftIdMap", {
     [41736] = T.RT_1,
     [41737] = T.RT_1,
     [41738] = T.RT_1,
+    [41739] = T.RT_1,
     [41741] = T.RT_1,
     [41742] = T.RT_1,
     [41743] = T.RT_1,
@@ -591,6 +592,7 @@ return ReadOnly("Item2DraftIdMap", {
     [41766] = T.RT_1,
     [41767] = T.RT_1,
     [41768] = T.RT_1,
+    [41769] = T.RT_1,
     [41801] = T.RT_1,
     [41802] = T.RT_1,
     [41803] = T.RT_1,
@@ -1122,6 +1124,12 @@ return ReadOnly("Item2DraftIdMap", {
       },
       MaxLen = 2
     },
+    [51739] = {
+      DraftIds = {
+        [1] = 151739
+      },
+      MaxLen = 2
+    },
     [51741] = {
       DraftIds = {
         [1] = 151741
@@ -1263,6 +1271,12 @@ return ReadOnly("Item2DraftIdMap", {
     [51768] = {
       DraftIds = {
         [1] = 151768
+      },
+      MaxLen = 2
+    },
+    [51769] = {
+      DraftIds = {
+        [1] = 151769
       },
       MaxLen = 2
     },
@@ -2421,16 +2435,24 @@ return ReadOnly("Item2DraftIdMap", {
     [12178] = T.RT_1,
     [12179] = T.RT_1,
     [12180] = T.RT_1,
+    [12181] = T.RT_1,
+    [12182] = T.RT_1,
+    [12183] = T.RT_1,
+    [12184] = T.RT_1,
+    [12185] = T.RT_1,
+    [12186] = T.RT_1,
     [15002] = T.RT_1,
     [15003] = T.RT_1,
     [15004] = T.RT_1,
     [15005] = T.RT_1,
     [15006] = T.RT_1,
+    [15008] = T.RT_1,
     [15014] = T.RT_1,
     [15015] = T.RT_1,
     [15016] = T.RT_1,
     [15017] = T.RT_1,
     [15018] = T.RT_1,
+    [15020] = T.RT_1,
     [15040] = T.RT_1,
     [20002] = T.RT_1,
     [20005] = T.RT_1,
@@ -2770,6 +2792,12 @@ return ReadOnly("Item2DraftIdMap", {
       },
       MaxLen = 4
     },
+    [10699] = {
+      DraftIds = {
+        [1] = 910699
+      },
+      MaxLen = 2
+    },
     [20101] = {
       DraftIds = {
         [1] = 920101
@@ -2791,6 +2819,12 @@ return ReadOnly("Item2DraftIdMap", {
     [20104] = {
       DraftIds = {
         [1] = 920104
+      },
+      MaxLen = 4
+    },
+    [20105] = {
+      DraftIds = {
+        [1] = 920105
       },
       MaxLen = 4
     },
@@ -2857,6 +2891,12 @@ return ReadOnly("Item2DraftIdMap", {
     [20306] = {
       DraftIds = {
         [1] = 920306
+      },
+      MaxLen = 4
+    },
+    [20307] = {
+      DraftIds = {
+        [1] = 920307
       },
       MaxLen = 4
     },

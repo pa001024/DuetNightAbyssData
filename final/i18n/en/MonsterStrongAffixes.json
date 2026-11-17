@@ -76,9 +76,10 @@
   },
   {
     "id": "Mon.Strong.Empower",
-    "name": "Mon_Guide_Title_Strong_Empower",
-    "desc": "",
+    "name": "Primander – Conquest",
+    "desc": "Primanders are powerful hostile entities with unique Primander abilities.\nThe Primander – Conquest periodically applies [Empowering Aureole] to itself for 5 seconds, granting [Frenzy] to allied units within range: they deal and take more damage and have increased Movement Speed and ATK Speed.",
     "vars": {
+      "间隔时间": 10,
       "BUFF持续": 5,
       "加成": {
         "移动速度": 0.5,
@@ -297,9 +298,10 @@
   },
   {
     "id": "Mon.Strong.Shred",
-    "name": "Mon_Guide_Title_Strong_Shred",
-    "desc": "",
+    "name": "Primander – Vortex",
+    "desc": "Primanders are powerful hostile entities with unique Primander abilities.\nThe Primander – Vortex periodically creates a [Black Hole] beneath hostile targets. The black hole continuously pulls in targets within range, then explodes after 5 seconds. The explosion deals damage to hostile targets within range, knocks them into the air and temporarily increases the damage they take.",
     "vars": {
+      "间隔时间": 10,
       "飞行速度": 0,
       "持续时间": 5
     }

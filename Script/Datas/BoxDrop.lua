@@ -88,5 +88,17 @@ return ReadOnly("BoxDrop", {
       [1] = 114110,
       [2] = 114108
     }
+  },
+  [10302005] = {
+    BoxCoinId = 223,
+    BoxMaximum = 24,
+    BoxPerDay = 2,
+    CoinPerBox = 3,
+    EventId = 10302005,
+    RewardCount = T.RT_1,
+    RewardId = {
+      [1] = 114001008,
+      [2] = 114108
+    }
   }
 })

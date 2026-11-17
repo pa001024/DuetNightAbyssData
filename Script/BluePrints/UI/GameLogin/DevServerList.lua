@@ -1,185 +1,139 @@
-return {
+local ClientBranch = "1.8"
+local DevServerList = {
   [101] = {
     area = "China",
+    branch = "trunk",
     hostnum = 101,
-    ip = "10.18.200.101",
-    name = "开发服",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(trunk)开发服",
+    port = 6035
   },
   [102] = {
     area = "China",
+    branch = "1.8",
     hostnum = 102,
-    ip = "10.18.200.102",
-    name = "1.6分支国服",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(1.8)分支服",
+    port = 10000
   },
   [103] = {
     area = "China",
+    branch = "2.0",
     hostnum = 103,
-    ip = "10.18.200.113",
-    name = "1.7分支内网服",
-    port = 8000
-  },
-  [104] = {
-    area = "America",
-    hostnum = 104,
-    ip = "43.130.114.110",
-    name = "1.6分支美服",
-    port = 8000
-  },
-  [105] = {
-    area = "Europe",
-    hostnum = 105,
-    ip = "43.157.88.4",
-    name = "1.6分支欧服",
-    port = 8000
-  },
-  [106] = {
-    area = "China",
-    hostnum = 106,
-    ip = "47.97.73.114",
-    name = "1.2分支合服测试1",
-    port = 8000
-  },
-  [107] = {
-    area = "China",
-    hostnum = 107,
-    ip = "120.26.62.121",
-    name = "1.2分支合服测试2",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(2.0)分支服",
+    port = 10100
   },
   [108] = {
     area = "China",
+    branch = "1.8",
     hostnum = 108,
-    ip = "10.18.200.62",
-    name = "视频录制服",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(1.8)视频录制服",
+    port = 10200
   },
   [201] = {
     area = "China",
+    branch = "2.0",
     hostnum = 201,
-    ip = "47.98.148.238",
-    name = "1.7跑测服上",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(2.0)跑测服上",
+    port = 24000
   },
   [202] = {
     area = "China",
+    branch = "2.0",
     hostnum = 202,
-    ip = "112.124.67.119",
-    name = "1.7跑测服下",
-    port = 8000
-  },
-  [203] = {
-    area = "China",
-    hostnum = 203,
-    ip = "47.98.63.91",
-    name = "跑测服1.1下",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(2.0)跑测服下",
+    port = 24100
   },
   [204] = {
     area = "China",
+    branch = "1.8",
     hostnum = 204,
-    ip = "120.26.217.200",
-    name = "跑测服1.6上",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)跑测服(包体)上",
+    port = 24200
   },
   [205] = {
     area = "China",
+    branch = "1.8",
     hostnum = 205,
-    ip = "116.62.172.118",
-    name = "跑测服1.6下",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)跑测服(包体)下",
+    port = 24300
+  },
+  [206] = {
+    area = "China",
+    branch = "1.8",
+    hostnum = 206,
+    ip = "47.111.169.7",
+    name = "(1.8)跑测服(编辑器)上",
+    port = 25700
+  },
+  [207] = {
+    area = "China",
+    branch = "1.8",
+    hostnum = 207,
+    ip = "47.111.169.7",
+    name = "(1.8)跑测服(编辑器)下",
+    port = 25800
+  },
+  [208] = {
+    area = "China",
+    branch = "1.8",
+    hostnum = 208,
+    ip = "47.111.169.7",
+    name = "(1.8)跑测服(公会战可改时间)",
+    port = 25900
   },
   [303] = {
     area = "China",
+    branch = "1.8",
     hostnum = 303,
-    ip = "10.18.200.171",
-    name = "分支2服（QA用）",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(1.8)分支2服（QA用）",
+    port = 10300
   },
   [306] = {
     area = "China",
+    branch = "trunk",
     hostnum = 306,
-    ip = "10.18.7.153",
-    name = "QA服",
-    port = 8000
-  },
-  [307] = {
-    area = "China",
-    hostnum = 307,
-    ip = "10.18.8.171",
-    name = "雪月服（跨服）",
-    port = 8000
-  },
-  [308] = {
-    area = "China",
-    hostnum = 308,
     ip = "10.18.200.76",
-    name = "咕咕服",
-    port = 8000
-  },
-  [309] = {
-    area = "China",
-    hostnum = 309,
-    ip = "10.18.200.55",
-    name = "性能分析服",
-    port = 28000
-  },
-  [311] = {
-    area = "China",
-    hostnum = 311,
-    ip = "10.18.8.155",
-    name = "雪月服",
-    port = 18000
-  },
-  [312] = {
-    area = "China",
-    hostnum = 312,
-    ip = "10.18.8.245",
-    name = "咕咕物理服",
-    port = 8000
-  },
-  [313] = {
-    area = "China",
-    hostnum = 313,
-    ip = "10.18.200.6",
-    name = "内网http服",
-    port = 18000
+    name = "(trunk)QA服",
+    port = 10400
   },
   [314] = {
     area = "China",
+    branch = "trunk",
     hostnum = 314,
-    ip = "10.18.200.79",
-    name = "单元测试服",
-    port = 8000
-  },
-  [317] = {
-    area = "China",
-    hostnum = 317,
-    ip = "47.96.26.148",
-    name = "性能优化服",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(trunk)单元测试服",
+    port = 10500
   },
   [318] = {
     area = "China",
+    branch = "1.8",
     hostnum = 318,
-    ip = "10.18.200.64",
-    name = "自动化测试服",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(1.8)自动化测试服",
+    port = 10600
   },
   [319] = {
     area = "China",
+    branch = "trunk",
     hostnum = 319,
-    ip = "10.18.200.104",
-    name = "自动化测试2服",
-    port = 8000
+    ip = "10.18.200.76",
+    name = "(trunk)自动化测试2服",
+    port = 10700
   },
-  [333] = {
+  [396] = {
     area = "China",
-    hostnum = 333,
-    ip = "10.18.5.70",
-    name = "JuleszzZ服",
-    port = 8000
+    hostnum = 396,
+    ip = "127.0.0.1",
+    name = "本地私服3",
+    port = 18003
   },
   [397] = {
     area = "China",
@@ -204,856 +158,144 @@ return {
   },
   [401] = {
     area = "China",
+    branch = "trunk",
     hostnum = 401,
-    ip = "121.43.112.68",
-    name = "阿里云主干测试服1",
-    port = 8000
-  },
-  [402] = {
-    area = "China",
-    hostnum = 402,
-    ip = "47.98.37.215",
-    name = "阿里云主干测试服2",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(trunk)阿里云主干测试服1",
+    port = 24400
   },
   [403] = {
     area = "Asian",
+    branch = "trunk",
     hostnum = 403,
-    ip = "43.167.241.182",
-    name = "海外主干测试服",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(trunk)海外主干测试服",
+    port = 24500
   },
   [501] = {
     area = "China",
+    branch = "1.8",
     hostnum = 501,
-    ip = "116.62.27.7",
-    name = "OBT分支测试国服501",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)OBT分支测试国服501",
+    port = 24600
   },
   [502] = {
     area = "Asian",
+    branch = "1.8",
     hostnum = 502,
-    ip = "101.32.100.102",
-    name = "OBT分支测试外服502",
-    port = 8000
-  },
-  [511] = {
-    area = "Asian",
-    hostnum = 511,
-    ip = "47.99.75.94",
-    name = "1.5分支Group合服测试1",
-    port = 8000
-  },
-  [512] = {
-    area = "Asian",
-    hostnum = 512,
-    ip = "47.98.58.182",
-    name = "1.5分支Group合服测试2",
-    port = 8000
-  },
-  [513] = {
-    area = "SEA",
-    hostnum = 513,
-    ip = "47.99.81.252",
-    name = "1.5分支Group合服测试3",
-    port = 8000
-  },
-  [514] = {
-    area = "SEA",
-    hostnum = 514,
-    ip = "47.99.80.12",
-    name = "1.5分支Group合服测试4",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)OBT分支测试外服502",
+    port = 24700
   },
   [5001] = {
     area = "China",
+    branch = "1.8",
     hostnum = 5001,
-    ip = "121.199.19.146",
-    name = "官方提审服",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)官方提审服",
+    port = 24800
   },
   [5002] = {
     area = "China",
+    branch = "1.8",
     hostnum = 5002,
-    ip = "106.14.60.38",
-    name = "B站提审服",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)B站提审服",
+    port = 24900
   },
   [5003] = {
     area = "America",
+    branch = "1.8",
     hostnum = 5003,
-    ip = "43.130.139.32",
-    name = "海外提审服",
-    port = 8000
-  },
-  [5004] = {
-    area = "China",
-    hostnum = 5004,
-    ip = "118.178.142.105",
-    name = "国服推荐服",
-    port = 8000
-  },
-  [5005] = {
-    area = "America",
-    hostnum = 5005,
-    ip = "43.166.242.22",
-    name = "海外推荐服",
-    port = 8000
-  },
-  [6001] = {
-    area = "China",
-    hostnum = 6001,
-    ip = "118.31.114.54",
-    name = "云游戏服",
-    port = 8000
+    ip = "43.130.78.193",
+    name = "(1.8)海外提审服",
+    port = 25000
   },
   [7001] = {
     area = "China",
+    branch = "1.8",
     hostnum = 7001,
     ip = "120.55.186.129",
-    name = "1.6国内给力服",
+    name = "(1.8)国内给力服",
     port = 8000
   },
   [7002] = {
     area = "China",
+    branch = "1.7geili",
     hostnum = 7002,
     ip = "114.55.140.245",
-    name = "1.7国内给力服",
+    name = "(1.7geili)国内给力服",
     port = 8000
   },
   [8001] = {
     area = "Asian",
+    branch = "1.8",
     hostnum = 8001,
     ip = "43.156.48.165",
-    name = "1.6海外给力服",
+    name = "(1.8)海外给力服",
     port = 8000
   },
   [8002] = {
     area = "Asian",
+    branch = "1.7geili",
     hostnum = 8002,
     ip = "101.33.109.100",
-    name = "1.7海外给力服",
+    name = "(1.7geili)海外给力服",
     port = 8000
-  },
-  [8003] = {
-    area = "America",
-    hostnum = 8003,
-    ip = "43.166.239.174",
-    name = "1.2海外给力服(美服测试)",
-    port = 8000
-  },
-  [8004] = {
-    area = "Europe",
-    hostnum = 8004,
-    ip = "43.131.6.173",
-    name = "1.2海外给力服(欧服测试)",
-    port = 8000
-  },
-  [10001] = {
-    area = "China",
-    hostnum = 10001,
-    ip = "118.31.238.173",
-    name = "obt国服登录1",
-    port = 8000
-  },
-  [10002] = {
-    area = "China",
-    hostnum = 10002,
-    ip = "118.31.222.186",
-    name = "obt国服登录2",
-    port = 8000
-  },
-  [10003] = {
-    area = "China",
-    hostnum = 10003,
-    ip = "120.26.113.58",
-    name = "obt国服登录3",
-    port = 8000
-  },
-  [10004] = {
-    area = "China",
-    hostnum = 10004,
-    ip = "120.26.115.201",
-    name = "obt国服登录4",
-    port = 8000
-  },
-  [10005] = {
-    area = "China",
-    hostnum = 10005,
-    ip = "47.99.208.172",
-    name = "obt国服登录5",
-    port = 8000
-  },
-  [10006] = {
-    area = "China",
-    hostnum = 10006,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录6",
-    port = 8006
-  },
-  [10007] = {
-    area = "China",
-    hostnum = 10007,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录7",
-    port = 8007
-  },
-  [10008] = {
-    area = "China",
-    hostnum = 10008,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录8",
-    port = 8008
-  },
-  [10009] = {
-    area = "China",
-    hostnum = 10009,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录9",
-    port = 8009
-  },
-  [10010] = {
-    area = "China",
-    hostnum = 10010,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录10",
-    port = 8010
-  },
-  [10011] = {
-    area = "China",
-    hostnum = 10011,
-    ip = "120.55.7.205",
-    name = "obt国服登录11",
-    port = 8000
-  },
-  [10012] = {
-    area = "China",
-    hostnum = 10012,
-    ip = "47.99.192.245",
-    name = "obt国服登录12",
-    port = 8000
-  },
-  [10013] = {
-    area = "China",
-    hostnum = 10013,
-    ip = "120.26.147.212",
-    name = "obt国服登录13",
-    port = 8000
-  },
-  [10014] = {
-    area = "China",
-    hostnum = 10014,
-    ip = "121.43.24.85",
-    name = "obt国服登录14",
-    port = 8000
-  },
-  [10015] = {
-    area = "China",
-    hostnum = 10015,
-    ip = "121.43.24.213",
-    name = "obt国服登录15",
-    port = 8000
-  },
-  [10016] = {
-    area = "China",
-    hostnum = 10016,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录16",
-    port = 8016
-  },
-  [10017] = {
-    area = "China",
-    hostnum = 10017,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录17",
-    port = 8017
-  },
-  [10018] = {
-    area = "China",
-    hostnum = 10018,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录18",
-    port = 8018
-  },
-  [10019] = {
-    area = "China",
-    hostnum = 10019,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录19",
-    port = 8019
-  },
-  [10020] = {
-    area = "China",
-    hostnum = 10020,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录20",
-    port = 8020
-  },
-  [10021] = {
-    area = "China",
-    hostnum = 10021,
-    ip = "47.99.72.190",
-    name = "obt国服登录21",
-    port = 8000
-  },
-  [10022] = {
-    area = "China",
-    hostnum = 10022,
-    ip = "47.97.83.199",
-    name = "obt国服登录22",
-    port = 8000
-  },
-  [10023] = {
-    area = "China",
-    hostnum = 10023,
-    ip = "47.99.126.85",
-    name = "obt国服登录23",
-    port = 8000
-  },
-  [10024] = {
-    area = "China",
-    hostnum = 10024,
-    ip = "121.43.62.221",
-    name = "obt国服登录24",
-    port = 8000
-  },
-  [10025] = {
-    area = "China",
-    hostnum = 10025,
-    ip = "47.99.108.158",
-    name = "obt国服登录25",
-    port = 8000
-  },
-  [10026] = {
-    area = "China",
-    hostnum = 10026,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录26",
-    port = 8026
-  },
-  [10027] = {
-    area = "China",
-    hostnum = 10027,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录27",
-    port = 8027
-  },
-  [10028] = {
-    area = "China",
-    hostnum = 10028,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录28",
-    port = 8028
-  },
-  [10029] = {
-    area = "China",
-    hostnum = 10029,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录29",
-    port = 8029
-  },
-  [10030] = {
-    area = "China",
-    hostnum = 10030,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录30",
-    port = 8030
-  },
-  [10031] = {
-    area = "China",
-    hostnum = 10031,
-    ip = "115.29.194.107",
-    name = "obt国服登录31",
-    port = 8000
-  },
-  [10032] = {
-    area = "China",
-    hostnum = 10032,
-    ip = "115.29.192.207",
-    name = "obt国服登录32",
-    port = 8000
-  },
-  [10033] = {
-    area = "China",
-    hostnum = 10033,
-    ip = "112.124.106.175",
-    name = "obt国服登录33",
-    port = 8000
-  },
-  [10034] = {
-    area = "China",
-    hostnum = 10034,
-    ip = "115.29.229.72",
-    name = "obt国服登录34",
-    port = 8000
-  },
-  [10035] = {
-    area = "China",
-    hostnum = 10035,
-    ip = "120.26.29.95",
-    name = "obt国服登录35",
-    port = 8000
-  },
-  [10036] = {
-    area = "China",
-    hostnum = 10036,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录36",
-    port = 8036
-  },
-  [10037] = {
-    area = "China",
-    hostnum = 10037,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录37",
-    port = 8037
-  },
-  [10038] = {
-    area = "China",
-    hostnum = 10038,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录38",
-    port = 8038
-  },
-  [10039] = {
-    area = "China",
-    hostnum = 10039,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录39",
-    port = 8039
-  },
-  [10040] = {
-    area = "China",
-    hostnum = 10040,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录40",
-    port = 8040
-  },
-  [10041] = {
-    area = "China",
-    hostnum = 10041,
-    ip = "120.27.202.131",
-    name = "obt国服登录41",
-    port = 8000
-  },
-  [10042] = {
-    area = "China",
-    hostnum = 10042,
-    ip = "120.55.50.65",
-    name = "obt国服登录42",
-    port = 8000
-  },
-  [10043] = {
-    area = "China",
-    hostnum = 10043,
-    ip = "121.196.247.45",
-    name = "obt国服登录43",
-    port = 8000
-  },
-  [10044] = {
-    area = "China",
-    hostnum = 10044,
-    ip = "47.99.98.92",
-    name = "obt国服登录44",
-    port = 8000
-  },
-  [10045] = {
-    area = "China",
-    hostnum = 10045,
-    ip = "47.97.114.24",
-    name = "obt国服登录45",
-    port = 8000
-  },
-  [10046] = {
-    area = "China",
-    hostnum = 10046,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录46",
-    port = 8046
-  },
-  [10047] = {
-    area = "China",
-    hostnum = 10047,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录47",
-    port = 8047
-  },
-  [10048] = {
-    area = "China",
-    hostnum = 10048,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录48",
-    port = 8048
-  },
-  [10049] = {
-    area = "China",
-    hostnum = 10049,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录49",
-    port = 8049
-  },
-  [10050] = {
-    area = "China",
-    hostnum = 10050,
-    ip = "pan01-obtestchina.shyxhy.com",
-    name = "obt国服登录50",
-    port = 8050
-  },
-  [20001] = {
-    area = "Asian",
-    hostnum = 20001,
-    ip = "43.167.223.169",
-    name = "obt亚服登录1",
-    port = 8000
-  },
-  [20002] = {
-    area = "Asian",
-    hostnum = 20002,
-    ip = "43.133.190.127",
-    name = "obt亚服登录2",
-    port = 8000
-  },
-  [20003] = {
-    area = "Asian",
-    hostnum = 20003,
-    ip = "43.133.221.224",
-    name = "obt亚服登录3",
-    port = 8000
-  },
-  [20004] = {
-    area = "Asian",
-    hostnum = 20004,
-    ip = "43.133.190.76",
-    name = "obt亚服登录4",
-    port = 8000
-  },
-  [20005] = {
-    area = "Asian",
-    hostnum = 20005,
-    ip = "43.133.196.9",
-    name = "obt亚服登录5",
-    port = 8000
-  },
-  [20006] = {
-    area = "Asian",
-    hostnum = 20006,
-    ip = "43.167.232.80",
-    name = "obt亚服登录6",
-    port = 8000
-  },
-  [20007] = {
-    area = "Asian",
-    hostnum = 20007,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt亚服登录7",
-    port = 8207
-  },
-  [20008] = {
-    area = "Asian",
-    hostnum = 20008,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt亚服登录8",
-    port = 8208
-  },
-  [20009] = {
-    area = "Asian",
-    hostnum = 20009,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt亚服登录9",
-    port = 8209
-  },
-  [20010] = {
-    area = "Asian",
-    hostnum = 20010,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt亚服登录10",
-    port = 8210
-  },
-  [20011] = {
-    area = "Asian",
-    hostnum = 20011,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt亚服登录11",
-    port = 8211
-  },
-  [20012] = {
-    area = "Asian",
-    hostnum = 20012,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt亚服登录12",
-    port = 8212
-  },
-  [20013] = {
-    area = "Asian",
-    hostnum = 20013,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt亚服登录13",
-    port = 8213
-  },
-  [30001] = {
-    area = "America",
-    hostnum = 30001,
-    ip = "170.106.51.104",
-    name = "obt美服登录1",
-    port = 8000
-  },
-  [30002] = {
-    area = "America",
-    hostnum = 30002,
-    ip = "170.106.132.99",
-    name = "obt美服登录2",
-    port = 8000
-  },
-  [30003] = {
-    area = "America",
-    hostnum = 30003,
-    ip = "43.166.142.78",
-    name = "obt美服登录3",
-    port = 8000
-  },
-  [30004] = {
-    area = "America",
-    hostnum = 30004,
-    ip = "170.106.38.51",
-    name = "obt美服登录4",
-    port = 8000
-  },
-  [30005] = {
-    area = "America",
-    hostnum = 30005,
-    ip = "43.166.242.242",
-    name = "obt美服登录5",
-    port = 8000
-  },
-  [30006] = {
-    area = "America",
-    hostnum = 30006,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt美服登录6",
-    port = 8306
-  },
-  [30007] = {
-    area = "America",
-    hostnum = 30007,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt美服登录7",
-    port = 8307
-  },
-  [30008] = {
-    area = "America",
-    hostnum = 30008,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt美服登录8",
-    port = 8308
-  },
-  [30009] = {
-    area = "America",
-    hostnum = 30009,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt美服登录9",
-    port = 8309
-  },
-  [30010] = {
-    area = "America",
-    hostnum = 30010,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt美服登录10",
-    port = 8310
-  },
-  [30011] = {
-    area = "America",
-    hostnum = 30011,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt美服登录11",
-    port = 8311
-  },
-  [40001] = {
-    area = "Europe",
-    hostnum = 40001,
-    ip = "43.157.40.249",
-    name = "obt欧服登录1",
-    port = 8000
-  },
-  [40002] = {
-    area = "Europe",
-    hostnum = 40002,
-    ip = "49.51.136.147",
-    name = "obt欧服登录2",
-    port = 8000
-  },
-  [40003] = {
-    area = "Europe",
-    hostnum = 40003,
-    ip = "43.157.39.143",
-    name = "obt欧服登录3",
-    port = 8000
-  },
-  [40004] = {
-    area = "Europe",
-    hostnum = 40004,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt欧服登录4",
-    port = 8404
-  },
-  [40005] = {
-    area = "Europe",
-    hostnum = 40005,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt欧服登录5",
-    port = 8405
-  },
-  [40006] = {
-    area = "Europe",
-    hostnum = 40006,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt欧服登录6",
-    port = 8406
-  },
-  [50001] = {
-    area = "HMT",
-    hostnum = 50001,
-    ip = "43.167.217.7",
-    name = "obt港澳台服登录1",
-    port = 8000
-  },
-  [50002] = {
-    area = "HMT",
-    hostnum = 50002,
-    ip = "43.167.199.30",
-    name = "obt港澳台服登录2",
-    port = 8000
-  },
-  [50003] = {
-    area = "HMT",
-    hostnum = 50003,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt港澳台服登录3",
-    port = 8503
-  },
-  [50004] = {
-    area = "HMT",
-    hostnum = 50004,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt港澳台服登录4",
-    port = 8504
-  },
-  [50005] = {
-    area = "HMT",
-    hostnum = 50005,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt港澳台服登录5",
-    port = 8505
-  },
-  [60001] = {
-    area = "SEA",
-    hostnum = 60001,
-    ip = "43.167.24.251",
-    name = "obt东南亚服登录1",
-    port = 8000
-  },
-  [60002] = {
-    area = "SEA",
-    hostnum = 60002,
-    ip = "43.167.166.85",
-    name = "obt东南亚服登录2",
-    port = 8000
-  },
-  [60003] = {
-    area = "SEA",
-    hostnum = 60003,
-    ip = "43.167.214.146",
-    name = "obt东南亚服登录3",
-    port = 8000
-  },
-  [60004] = {
-    area = "SEA",
-    hostnum = 60004,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt东南亚服登录4",
-    port = 8604
-  },
-  [60005] = {
-    area = "SEA",
-    hostnum = 60005,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt东南亚服登录5",
-    port = 8605
-  },
-  [60006] = {
-    area = "SEA",
-    hostnum = 60006,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt东南亚服登录6",
-    port = 8606
-  },
-  [60007] = {
-    area = "SEA",
-    hostnum = 60007,
-    ip = "pan01-obtestov.dna-panstudio.com",
-    name = "obt东南亚服登录7",
-    port = 8607
   },
   [70001] = {
     area = "China",
+    branch = "1.8",
     hostnum = 70001,
-    ip = "47.97.48.105",
-    name = "先遣测试服",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)先遣测试服",
+    port = 25100
   },
   [70002] = {
     area = "Asian",
+    branch = "1.8",
     hostnum = 70002,
-    ip = "43.167.165.254",
-    name = "Asia",
-    port = 8000
+    ip = "101.32.100.102",
+    name = "(1.8)Asia",
+    port = 25200
   },
   [70003] = {
     area = "America",
+    branch = "1.8",
     hostnum = 70003,
-    ip = "43.166.138.254",
-    name = "America",
-    port = 8000
+    ip = "43.130.78.193",
+    name = "(1.8)America",
+    port = 25300
   },
   [80001] = {
     area = "China",
+    branch = "1.8",
     hostnum = 80001,
-    ip = "118.178.143.60",
-    name = "先遣测试服",
-    port = 8000
+    ip = "47.111.169.7",
+    name = "(1.8)先遣测试服",
+    port = 25400
   },
   [80002] = {
     area = "Asian",
+    branch = "1.8",
     hostnum = 80002,
-    ip = "43.130.229.251",
-    name = "Asia",
-    port = 8000
+    ip = "101.32.100.102",
+    name = "(1.8)Asia",
+    port = 25500
   },
   [80003] = {
     area = "America",
+    branch = "1.8",
     hostnum = 80003,
-    ip = "43.166.172.44",
-    name = "America",
-    port = 8000
-  },
-  [90001] = {
-    area = "China",
-    hostnum = 90001,
-    ip = "112.124.96.52",
-    name = "1.1压测登录服1",
-    port = 8000
-  },
-  [90003] = {
-    area = "China",
-    hostnum = 90003,
-    ip = "121.41.231.177",
-    name = "1.1压测登录服3",
-    port = 8000
-  },
-  [90005] = {
-    area = "China",
-    hostnum = 90005,
-    ip = "47.111.169.90",
-    name = "1.1压测登录服5",
-    port = 8000
+    ip = "43.130.78.193",
+    name = "(1.8)America",
+    port = 25600
   }
 }
+for Hostnum, Info in pairs(DevServerList) do
+  if Info.branch and not Info.branch:find(ClientBranch, 1, true) then
+    DevServerList[Hostnum] = nil
+  end
+end
+return DevServerList

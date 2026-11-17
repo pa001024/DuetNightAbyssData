@@ -1996,7 +1996,7 @@ return ReadOnly("CommonUIConfirm", {
   [93001] = {
     AutoRotate = true,
     ConfirmText = "UI_MECHANISM_93001",
-    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Mechanism",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Pick",
     Id = 93001,
     InteractiveRadius = 150
   },
@@ -2025,7 +2025,7 @@ return ReadOnly("CommonUIConfirm", {
   [93005] = {
     AutoRotate = true,
     ConfirmText = "UI_MECHANISM_93005",
-    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Mechanism",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Pick",
     Id = 93005,
     InteractiveRadius = 150
   },
@@ -3466,6 +3466,69 @@ return ReadOnly("CommonUIConfirm", {
     InteractiveFailMsg = "UI_INTERACTIVE_FAILMSG",
     InteractivePriority = 3,
     InteractiveRadius = 150
+  },
+  [12080101] = {
+    ConfirmText = "DROP_QUEST_12080101_ENTERSTATION",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080101,
+    InteractiveRadius = 300,
+    QuestInteractiveType = 1
+  },
+  [12080102] = {
+    ConfirmText = "DROP_QUEST_12080102_XUNZHAOKanuo",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080102,
+    InteractiveRadius = 300,
+    QuestInteractiveType = 1
+  },
+  [12080104] = {
+    ConfirmText = "DROP_QUEST_12080104_xunzhaoekanuo",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080104,
+    InteractiveRadius = 300,
+    QuestInteractiveType = 1
+  },
+  [12080105] = {
+    ConfirmText = "DROP_QUEST_12080105_xunzhaoekanuo02",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080105,
+    InteractiveRadius = 300,
+    QuestInteractiveType = 1
+  },
+  [12080106] = {
+    ConfirmText = "DROP_QUEST_12080106_observe",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080106,
+    InteractiveRadius = 300,
+    QuestInteractiveType = 1
+  },
+  [12080107] = {
+    ConfirmText = "DROP_QUEST_12080107_Boss",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080107,
+    InteractiveRadius = 300,
+    QuestInteractiveType = 1
+  },
+  [12080108] = {
+    ConfirmText = "DROP_QUEST_12080108_Punish",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080108,
+    InteractiveRadius = 300,
+    QuestInteractiveType = 1
+  },
+  [12080109] = {
+    ConfirmText = "DROP_QUEST_12080108_Knock",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080109,
+    InteractiveRadius = 80,
+    QuestInteractiveType = 1
+  },
+  [12080111] = {
+    ConfirmText = "DROP_QUEST_12080106_Transform",
+    Icon = "/Game/UI/Texture/Dynamic/Atlas/Interactive/T_Interactive_Survey",
+    Id = 12080111,
+    InteractiveRadius = 150,
+    QuestInteractiveType = 1
   },
   [20040507] = {
     ConfirmText = "UI_Drop_Trytofind01",

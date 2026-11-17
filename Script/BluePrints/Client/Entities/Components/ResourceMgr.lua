@@ -27,6 +27,9 @@ function Component:_OnPropChangeResources(Keys)
 end
 
 function Component:GetResourceNum(ResourceId)
+  if self:IsDNASeasonItemResource(ResourceId) then
+    return self:GetDNASeasonResourceNum(ResourceId)
+  end
   local Resource = self.Resources[ResourceId]
   if not Resource then
     return 0
@@ -36,12 +39,18 @@ end
 
 function Component:CheckEnough(Resources)
   for ResourceId, Count in pairs(Resources) do
-    local Resource = self.Resources[ResourceId]
-    if not Resource then
-      return false
-    end
-    if Count > Resource.Count then
-      return false
+    if self:IsDNASeasonItemResource(ResourceId) then
+      if Count > self:GetDNASeasonResourceNum(ResourceId) then
+        return false
+      end
+    else
+      local Resource = self.Resources[ResourceId]
+      if not Resource then
+        return false
+      end
+      if Count > Resource.Count then
+        return false
+      end
     end
   end
   return true

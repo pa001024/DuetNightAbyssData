@@ -1324,6 +1324,86 @@ return ReadOnly("InterfaceJump", {
     PortalUnlockCondition = T.RT_1,
     PortalUnlockTips = "UI_Locked_Des_GameEvent"
   },
+  [164] = {
+    InterfaceJumpId = 164,
+    JumpParameter1 = "DNASeasonDepute",
+    JumpType = "MereJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [165] = {
+    InterfaceJumpId = 165,
+    JumpParameter1 = "NestBossPage",
+    JumpType = "MereJump",
+    PortalUnlockCondition = {30001},
+    PortalUnlockTips = "UI_Unlock_Des_NestBoss"
+  },
+  [166] = {
+    InterfaceJumpId = 166,
+    JumpParameter1 = "DNASeasonQuest",
+    JumpType = "MereJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [167] = {
+    InterfaceJumpId = 167,
+    JumpParameter1 = "JumpToShopPage",
+    JumpParameter2 = "10017",
+    JumpParameter3 = "100171",
+    JumpParameter4 = "nil",
+    JumpParameter5 = "DNASeasonActivityShop",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [168] = {
+    InterfaceJumpId = 168,
+    JumpParameter1 = "JumpToShopPage",
+    JumpParameter2 = "10016",
+    JumpParameter3 = "100161",
+    JumpParameter4 = "nil",
+    JumpParameter5 = "DNASeasonQuestShop",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_Shop"
+  },
+  [169] = {
+    InterfaceJumpId = 169,
+    JumpParameter1 = "SeasonAbyss",
+    JumpType = "MereJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [170] = {
+    InterfaceJumpId = 170,
+    JumpParameter1 = "DNASeasonBag",
+    JumpType = "MereJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [171] = {
+    InterfaceJumpId = 171,
+    JumpParameter1 = "JumpToGachaPage",
+    JumpParameter2 = "6",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_4
+  },
+  [172] = {
+    InterfaceJumpId = 172,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "121006",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [173] = {
+    InterfaceJumpId = 173,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "95",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
   [1101] = {
     InterfaceJumpId = 1101,
     JumpParameter1 = "JumpToArmory",
@@ -2093,5 +2173,101 @@ return ReadOnly("InterfaceJump", {
     JumpType = "SelfDefinedJump",
     PortalUnlockCondition = T.RT_2,
     PortalUnlockTips = "UI_Locked_Des_Armory"
+  },
+  [160102] = {
+    InterfaceJumpId = 160102,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "121006",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160103] = {
+    InterfaceJumpId = 160103,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "121007",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160104] = {
+    InterfaceJumpId = 160104,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "121008",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160105] = {
+    InterfaceJumpId = 160105,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "152",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160106] = {
+    InterfaceJumpId = 160106,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "151",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160107] = {
+    InterfaceJumpId = 160107,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "121005",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160108] = {
+    InterfaceJumpId = 160108,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "153",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160109] = {
+    InterfaceJumpId = 160109,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "160",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160110] = {
+    InterfaceJumpId = 160110,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "156",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160111] = {
+    InterfaceJumpId = 160111,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "161",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160112] = {
+    InterfaceJumpId = 160112,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "159",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
+  },
+  [160113] = {
+    InterfaceJumpId = 160113,
+    JumpParameter1 = "JumpToEventPage",
+    JumpParameter2 = "111008",
+    JumpType = "SelfDefinedJump",
+    PortalUnlockCondition = T.RT_1,
+    PortalUnlockTips = "UI_Locked_Des_GameEvent"
   }
 })

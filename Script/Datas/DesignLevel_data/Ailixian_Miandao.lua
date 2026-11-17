@@ -39,16 +39,5 @@ return {
   ManualItem = {},
   Explore = {},
   RandomRule = {},
-  MissionGroup = {
-    BP_MissionGroup_Jydx02_MirrorPuzzle1_2 = {
-      QuestID = 0,
-      StaticCreator = {},
-      ManualItem = {}
-    },
-    BP_MissionGroup_Jydx02_MirrorPuzzle2_2 = {
-      QuestID = 0,
-      StaticCreator = {},
-      ManualItem = {}
-    }
-  }
+  MissionGroup = {}
 }

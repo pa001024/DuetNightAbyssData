@@ -70,6 +70,36 @@ return {
       UnitType = "Drop",
       UnitId = 10088
     },
+    ["142480731"] = {
+      CreatorId = 142480731,
+      UnitType = "Drop",
+      UnitId = 12080105
+    },
+    ["142480754"] = {
+      CreatorId = 142480754,
+      UnitType = "Drop",
+      UnitId = 12080107
+    },
+    ["142480755"] = {
+      CreatorId = 142480755,
+      UnitType = "Drop",
+      UnitId = 12080108
+    },
+    ["142480757"] = {
+      CreatorId = 142480757,
+      UnitType = "Drop",
+      UnitId = 12080111
+    },
+    ["142480732"] = {
+      CreatorId = 142480732,
+      UnitType = "Drop",
+      UnitId = 12080106
+    },
+    ["142480723"] = {
+      CreatorId = 142480723,
+      UnitType = "Drop",
+      UnitId = 12080101
+    },
     ["152480255"] = {
       CreatorId = 152480255,
       UnitType = "Drop",
@@ -464,6 +494,61 @@ return {
       CreatorId = 152480449,
       UnitType = "Mechanism",
       UnitId = 1
+    },
+    ["142480747"] = {
+      CreatorId = 142480747,
+      UnitType = "Mechanism",
+      UnitId = 11004
+    },
+    ["142480749"] = {
+      CreatorId = 142480749,
+      UnitType = "Mechanism",
+      UnitId = 11001
+    },
+    ["142480759"] = {
+      CreatorId = 142480759,
+      UnitType = "Mechanism",
+      UnitId = 10602
+    },
+    ["142480724"] = {
+      CreatorId = 142480724,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
+    ["142480751"] = {
+      CreatorId = 142480751,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
+    ["142480730"] = {
+      CreatorId = 142480730,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
+    ["142480725"] = {
+      CreatorId = 142480725,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
+    ["142480752"] = {
+      CreatorId = 142480752,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
+    ["142480733"] = {
+      CreatorId = 142480733,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
+    ["142480729"] = {
+      CreatorId = 142480729,
+      UnitType = "Mechanism",
+      UnitId = 1
+    },
+    ["142480756"] = {
+      CreatorId = 142480756,
+      UnitType = "Mechanism",
+      UnitId = 1901
     },
     ["2540002"] = {
       CreatorId = 2540002,
@@ -1150,6 +1235,66 @@ return {
       UnitType = "Monster",
       UnitId = 8521001
     },
+    ["142480750"] = {
+      CreatorId = 142480750,
+      UnitType = "Monster",
+      UnitId = 8521001
+    },
+    ["142480736"] = {
+      CreatorId = 142480736,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480737"] = {
+      CreatorId = 142480737,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480738"] = {
+      CreatorId = 142480738,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480744"] = {
+      CreatorId = 142480744,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480745"] = {
+      CreatorId = 142480745,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480746"] = {
+      CreatorId = 142480746,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480739"] = {
+      CreatorId = 142480739,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480740"] = {
+      CreatorId = 142480740,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480741"] = {
+      CreatorId = 142480741,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480742"] = {
+      CreatorId = 142480742,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
+    ["142480743"] = {
+      CreatorId = 142480743,
+      UnitType = "Monster",
+      UnitId = 7004001
+    },
     ["132480455"] = {
       CreatorId = 132480455,
       UnitType = "Monster",
@@ -1674,6 +1819,46 @@ return {
       CreatorId = 152480447,
       UnitType = "Npc",
       UnitId = 700461
+    },
+    ["142480728"] = {
+      CreatorId = 142480728,
+      UnitType = "Npc",
+      UnitId = 270014
+    },
+    ["142480734"] = {
+      CreatorId = 142480734,
+      UnitType = "Npc",
+      UnitId = 270005
+    },
+    ["142480748"] = {
+      CreatorId = 142480748,
+      UnitType = "Npc",
+      UnitId = 270002
+    },
+    ["142480753"] = {
+      CreatorId = 142480753,
+      UnitType = "Npc",
+      UnitId = 270002
+    },
+    ["142480727"] = {
+      CreatorId = 142480727,
+      UnitType = "Npc",
+      UnitId = 270002
+    },
+    ["142480726"] = {
+      CreatorId = 142480726,
+      UnitType = "Npc",
+      UnitId = 270007
+    },
+    ["142480735"] = {
+      CreatorId = 142480735,
+      UnitType = "Npc",
+      UnitId = 270016
+    },
+    ["142480758"] = {
+      CreatorId = 142480758,
+      UnitType = "Npc",
+      UnitId = 270017
     },
     ["132480454"] = {
       CreatorId = 132480454,

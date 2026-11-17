@@ -177,6 +177,10 @@ function Component:TriggerReEnterAbyss()
     GameMode:TriggerDungeonComponentFun("SetReEnteringAbyss")
     GameMode:FlushRewards()
   end
+  local DungeonId = GWorld.GameInstance and GWorld.GameInstance:GetCurrentDungeonId()
+  if DungeonId and DungeonId > 0 then
+    self:SendTaskbarDungeonFinish(DungeonId)
+  end
   
   local function Callback(Ret)
     self.logger.debug("TriggerReEnterAbyss Callback", Ret)

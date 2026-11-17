@@ -1,7 +1,15 @@
 require("Unlua")
 require("Const")
 local AssetPathTable = require("Utils.PreloadAssetPath")
+local LuaConst = require("EMLuaConst")
 local M = Class()
+
+local function DungeonPreloadLog(...)
+  if LuaConst.bDungeonPlayerPreloadDebug then
+    DebugPrint("DungeonPlayerPreload@", ...)
+  end
+end
+
 local PIELoadLimit = false
 local PIELoadLimitNum = 5
 local bUseAssetPathStaticData = true
@@ -45,14 +53,13 @@ function M:CommonPrepareMonSkillEffects(UnitId)
   if not PreloadEffects then
     return {}
   end
-  local MonsterData = DataMgr.Monster[UnitId]
-  if nil == MonsterData then
+  local BattleRoleId = UCharacterFunctionLibrary.ResolveMonsterBattleRoleId(self, UnitId)
+  if 0 == BattleRoleId then
     return {}
   end
-  UnitId = MonsterData.BattleRoleId
   local RetPathTable = {}
-  if PreloadEffects[UnitId] and not IsEmptyTable(PreloadEffects[UnitId]) then
-    for _, v in pairs(PreloadEffects[UnitId]) do
+  if PreloadEffects[BattleRoleId] and not IsEmptyTable(PreloadEffects[BattleRoleId]) then
+    for _, v in pairs(PreloadEffects[BattleRoleId]) do
       local EffectPath = DataMgr.VisualEffect[v]
       if EffectPath and EffectPath.EffectPath then
         table.insert(RetPathTable, FEMLoadPath(EffectPath.EffectPath))
@@ -62,16 +69,18 @@ function M:CommonPrepareMonSkillEffects(UnitId)
   return RetPathTable
 end
 
-function M:CommonPreparePlayerSkillEffects(PlayerCharacter, IsPrepareMainPlayer)
+function M:CommonPreparePlayerSkillEffectsExplicit(Data)
   local PreloadEffects = require("Utils.PlayerEffectsPath")
-  if not PreloadEffects or not PlayerCharacter then
+  if not PreloadEffects or not Data then
     return {}
   end
   local RetPathTable = {}
-  local UnitId = PlayerCharacter.CurrentRoleId
-  local ModelId = PlayerCharacter.ModelId
+  local ModelId = Data.ModelId
   if not ModelId or 0 == ModelId then
-    ModelId = UnitId
+    ModelId = Data.RoleId
+  end
+  if not ModelId or 0 == ModelId then
+    return RetPathTable
   end
   local ModelEffectsTable = PreloadEffects.PlayerEffects[ModelId]
   if ModelEffectsTable and not IsEmptyTable(ModelEffectsTable) then
@@ -79,60 +88,78 @@ function M:CommonPreparePlayerSkillEffects(PlayerCharacter, IsPrepareMainPlayer)
       table.insert(RetPathTable, FEMLoadPath(v))
     end
   end
-  local AccessoryType2Id = PlayerCharacter.CharacterFashion and PlayerCharacter.CharacterFashion.AccessoryType2Id
-  if AccessoryType2Id then
-    local AccessoryEffects = PreloadEffects.AccessoryEffects
-    for _, AccessoryId in pairs(AccessoryType2Id) do
-      local EffectsTable = AccessoryEffects and AccessoryEffects[AccessoryId]
-      if EffectsTable and not IsEmptyTable(EffectsTable) then
-        for _, v in ipairs(EffectsTable) do
-          table.insert(RetPathTable, FEMLoadPath(v))
-        end
+  local AccessoryIds = Data.AccessoryIds or {}
+  local AccessoryEffects = PreloadEffects.AccessoryEffects
+  for _, AccessoryId in pairs(AccessoryIds) do
+    local EffectsTable = AccessoryEffects and AccessoryEffects[AccessoryId]
+    if EffectsTable and not IsEmptyTable(EffectsTable) then
+      for _, v in ipairs(EffectsTable) do
+        table.insert(RetPathTable, FEMLoadPath(v))
       end
     end
-  else
-    AccessoryType2Id = {}
   end
-  if PlayerCharacter.Weapons then
-    local function _CommonPreparePlayerWeaponEffects(PreloadEffects, RetPathTable, AccessoryType2Id, WeaponId)
-      local AccessoryEffects = PreloadEffects.AccessoryEffects
-      
-      local AccessoryGroups = PreloadEffects.AccessoryGroups
-      local WeaponEffects = PreloadEffects.WeaponEffects
-      local EffectsTable = WeaponEffects and WeaponEffects[WeaponId]
-      if EffectsTable and not IsEmptyTable(EffectsTable) then
-        for _, v in ipairs(EffectsTable) do
-          table.insert(RetPathTable, FEMLoadPath(v))
-        end
+  local AccessoryGroups = PreloadEffects.AccessoryGroups
+  local WeaponEffects = PreloadEffects.WeaponEffects
+  for _, WeaponId in pairs(Data.WeaponIds or {}) do
+    local EffectsTable = WeaponEffects and WeaponEffects[WeaponId]
+    if EffectsTable and not IsEmptyTable(EffectsTable) then
+      for _, v in ipairs(EffectsTable) do
+        table.insert(RetPathTable, FEMLoadPath(v))
       end
-      for _, AccessoryId in pairs(AccessoryType2Id) do
-        local AccessoryGroupName = AccessoryGroups and AccessoryGroups[AccessoryId]
-        if AccessoryGroupName then
-          local WeaponBlueprintPath = DataMgr.BattleWeapon[WeaponId].WeaponBlueprint
-          local WeaponBlueprint = string.match(WeaponBlueprintPath, "([^%.]+)")
-          local BlueprintInfo = WeaponBlueprint and DataMgr.WeaponBlueprintId[WeaponBlueprint]
-          if BlueprintInfo and BlueprintInfo.WeaponBlueprintId then
-            local WeaponFx = DataMgr.WeaponFX[BlueprintInfo.WeaponBlueprintId]
-            local GroupEffect = WeaponFx and WeaponFx[AccessoryGroupName]
-            if GroupEffect and GroupEffect.FXAsset then
-              table.insert(RetPathTable, FEMLoadPath(GroupEffect.FXAsset))
-            end
+    end
+    for _, AccessoryId in pairs(AccessoryIds) do
+      local AccessoryGroupName = AccessoryGroups and AccessoryGroups[AccessoryId]
+      if AccessoryGroupName then
+        local WeaponData = DataMgr.BattleWeapon[WeaponId]
+        local WeaponBlueprint = WeaponData and string.match(WeaponData.WeaponBlueprint, "([^%.]+)")
+        local BlueprintInfo = WeaponBlueprint and DataMgr.WeaponBlueprintId[WeaponBlueprint]
+        if BlueprintInfo and BlueprintInfo.WeaponBlueprintId then
+          local WeaponFx = DataMgr.WeaponFX[BlueprintInfo.WeaponBlueprintId]
+          local GroupEffect = WeaponFx and WeaponFx[AccessoryGroupName]
+          if GroupEffect and GroupEffect.FXAsset then
+            table.insert(RetPathTable, FEMLoadPath(GroupEffect.FXAsset))
           end
         end
       end
     end
-    
-    for _, Weapon in pairs(PlayerCharacter.Weapons) do
-      _CommonPreparePlayerWeaponEffects(PreloadEffects, RetPathTable, AccessoryType2Id, Weapon.WeaponId)
-    end
   end
-  if IsPrepareMainPlayer then
+  if Data.IsMainPlayer then
     local MainPlayEffects = PreloadEffects.MainPlayEffects
     for _, v in ipairs(MainPlayEffects) do
       table.insert(RetPathTable, FEMLoadPath(v))
     end
   end
   return RetPathTable
+end
+
+function M:CommonPreparePlayerSkillEffects(PlayerCharacter, IsPrepareMainPlayer)
+  if not IsValid(PlayerCharacter) then
+    return {}
+  end
+  local ModelId = PlayerCharacter.ModelId
+  if not ModelId or 0 == ModelId then
+    ModelId = PlayerCharacter.CurrentRoleId
+  end
+  local AccessoryIds = {}
+  local AccessoryType2Id = PlayerCharacter.CharacterFashion and PlayerCharacter.CharacterFashion.AccessoryType2Id
+  if AccessoryType2Id then
+    for _, AccessoryId in pairs(AccessoryType2Id) do
+      table.insert(AccessoryIds, AccessoryId)
+    end
+  end
+  local WeaponIds = {}
+  if PlayerCharacter.Weapons then
+    for _, Weapon in pairs(PlayerCharacter.Weapons) do
+      table.insert(WeaponIds, Weapon.WeaponId)
+    end
+  end
+  return self:CommonPreparePlayerSkillEffectsExplicit({
+    ModelId = ModelId,
+    RoleId = PlayerCharacter.CurrentRoleId,
+    AccessoryIds = AccessoryIds,
+    WeaponIds = WeaponIds,
+    IsMainPlayer = IsPrepareMainPlayer
+  })
 end
 
 function M:CommonPreparePlayerFrontSightUI(PlayerCharacter)
@@ -169,6 +196,96 @@ function M:CommonPreparePlayerFrontSightUI(PlayerCharacter)
     end
   end
   return RetPathTable
+end
+
+function M:GetPlayerAppearanceAccessoryIds(PlayerCharacter)
+  local RetIds = {}
+  if not IsValid(PlayerCharacter) then
+    DungeonPreloadLog("获取外观配饰失败: 角色无效")
+    return RetIds
+  end
+  local Info = PlayerCharacter.InfoForInit
+  if not Info then
+    DungeonPreloadLog("获取外观配饰失败: InfoForInit 为空", PlayerCharacter.CurrentRoleId)
+    return RetIds
+  end
+  local Information = Info.AppearanceSuit
+  if not Information then
+    DungeonPreloadLog("获取外观配饰失败: AppearanceSuit 为空", PlayerCharacter.CurrentRoleId, PlayerCharacter.CurrentSkinId)
+    return RetIds
+  end
+  local SkinId = Information.SkinId or Info.SkinId
+  local PartMeshAccessoryId = 0
+  local CharPartMeshTable = DataMgr.CharPartMesh
+  if SkinId and SkinId > 0 and CharPartMeshTable then
+    for AccessoryId, CharPartMeshData in pairs(CharPartMeshTable) do
+      if CharPartMeshData and CharPartMeshData.PartName == "PartMesh" then
+        local SkinIds = CharPartMeshData.Skin or {}
+        for _, Id in pairs(SkinIds) do
+          if Id == SkinId then
+            PartMeshAccessoryId = AccessoryId
+            break
+          end
+        end
+      end
+    end
+  end
+  if PartMeshAccessoryId > 0 then
+    table.insert(RetIds, PartMeshAccessoryId)
+  end
+  local AccessorySuit = Information.AccessorySuit or {}
+  local CharPartType = DataMgr.CharPartType
+  for AccessoryType, AccessoryTypeIdx in pairs(CommonConst.NewCharAccessoryTypes) do
+    local AccessoryId = AccessorySuit[AccessoryTypeIdx]
+    if AccessoryId and AccessoryId > 0 and AccessoryId ~= PartMeshAccessoryId and (not CharPartType or not CharPartType[AccessoryType]) then
+      table.insert(RetIds, AccessoryId)
+      local AccessoryData = DataMgr.CharAccessory[AccessoryId]
+      if AccessoryData and AccessoryData.ChildAccessory then
+        for _, ChildId in ipairs(AccessoryData.ChildAccessory) do
+          if ChildId and ChildId > 0 then
+            table.insert(RetIds, ChildId)
+          end
+        end
+      end
+    end
+  end
+  return RetIds
+end
+
+function M:GetPlayerAppearancePartIds(PlayerCharacter)
+  local RetIds = {}
+  if not IsValid(PlayerCharacter) then
+    DungeonPreloadLog("获取外观部件失败: 角色无效")
+    return RetIds
+  end
+  local Info = PlayerCharacter.InfoForInit
+  if not Info then
+    DungeonPreloadLog("获取外观部件失败: InfoForInit 为空", PlayerCharacter.CurrentRoleId)
+    return RetIds
+  end
+  local Information = Info.AppearanceSuit
+  if not Information then
+    DungeonPreloadLog("获取外观部件失败: AppearanceSuit 为空", PlayerCharacter.CurrentRoleId, PlayerCharacter.CurrentSkinId)
+    return RetIds
+  end
+  local AccessorySuit = Information.AccessorySuit or {}
+  local CharPartType = DataMgr.CharPartType
+  if CharPartType then
+    for AccessoryType, AccessoryTypeIdx in pairs(CommonConst.NewCharAccessoryTypes) do
+      local AccessoryId = AccessorySuit[AccessoryTypeIdx]
+      if AccessoryId and AccessoryId > 0 and CharPartType[AccessoryType] then
+        table.insert(RetIds, AccessoryId)
+      end
+    end
+  end
+  local HairId = Information.HairId
+  if HairId and HairId > 0 then
+    local HairData = DataMgr.Hair and DataMgr.Hair[HairId]
+    if HairData and HairData.CharPartId then
+      table.insert(RetIds, HairData.CharPartId)
+    end
+  end
+  return RetIds
 end
 
 function M:CommonPrepareAllMontage(ObjType, UnitId)

@@ -74,32 +74,37 @@ T.RT_16 = {
   Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_ExploreMount_2.T_Guide_Img_ExploreMount_2'"
 }
 T.RT_17 = {
+  GamePad = "UIGuide_SeasonEquipment_2",
+  PC = "UIGuide_SeasonEquipment_2",
+  Phone = "UIGuide_SeasonEquipment_2"
+}
+T.RT_18 = {
   PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_Elevator_01.T_Guide_Img_Elevator_01'",
   Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_Shadow_01.T_Guide_Img_Shadow_01'"
 }
-T.RT_18 = {
+T.RT_19 = {
   PC = "UIGuide_SIDEWAYSJUMP",
   Phone = "UIGuide_SIDEWAYSJUMP"
 }
-T.RT_19 = {
+T.RT_20 = {
   PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/Level/T_Guide_Img_SidewayJump_01.T_Guide_Img_SidewayJump_01'",
   Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/Level/T_Guide_Img_SidewayJump_01.T_Guide_Img_SidewayJump_01'"
 }
-T.RT_20 = {
-  GuideContent = T.RT_18,
-  GuidePicture = T.RT_19
-}
 T.RT_21 = {
+  GuideContent = T.RT_19,
+  GuidePicture = T.RT_20
+}
+T.RT_22 = {
   GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_OnlineArea_02.T_Guide_Img_OnlineArea_02'",
   PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_OnlineArea_02.T_Guide_Img_OnlineArea_02'",
   Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_OnlineArea_02.T_Guide_Img_OnlineArea_02'"
 }
-T.RT_22 = {
+T.RT_23 = {
   GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_OnlineArea_03.T_Guide_Img_OnlineArea_03'",
   PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_OnlineArea_03.T_Guide_Img_OnlineArea_03'",
   Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_OnlineArea_03.T_Guide_Img_OnlineArea_03'"
 }
-T.RT_23 = {
+T.RT_24 = {
   PC = "Message_Guide_Badge_1",
   Phone = "Message_Guide_Badge_1"
 }
@@ -617,7 +622,7 @@ return ReadOnly("UIChildGuide", {
         PC = "UIGuide_Elevator",
         Phone = "UIGuide_Elevator"
       },
-      GuidePicture = T.RT_17
+      GuidePicture = T.RT_18
     },
     GuideTitle = "UIGuide_Title_Elevator",
     GuideType = "ImageText"
@@ -1721,7 +1726,7 @@ return ReadOnly("UIChildGuide", {
   },
   [7001] = {
     ChildGuideId = 7001,
-    GuideInfo1 = T.RT_20,
+    GuideInfo1 = T.RT_21,
     GuideTitle = "UIGUIDE_TITLE_SIDEWAYSJUMP",
     GuideType = "ImageText"
   },
@@ -1865,13 +1870,13 @@ return ReadOnly("UIChildGuide", {
   },
   [7401] = {
     ChildGuideId = 7401,
-    GuideInfo1 = T.RT_20,
+    GuideInfo1 = T.RT_21,
     GuideTitle = "UIGUIDE_TITLE_DailyGoalUI",
     GuideType = "ImageText"
   },
   [7501] = {
     ChildGuideId = 7501,
-    GuideInfo1 = T.RT_20,
+    GuideInfo1 = T.RT_21,
     GuideTitle = "UIGUIDE_TITLE_ModArchiveUI",
     GuideType = "ImageText"
   },
@@ -2173,7 +2178,7 @@ return ReadOnly("UIChildGuide", {
         PC = "Message_Guide_OnlineArea_2",
         Phone = "Message_Guide_OnlineArea_2"
       },
-      GuidePicture = T.RT_21
+      GuidePicture = T.RT_22
     },
     GuideTitle = "MAINUIGUIDE_TITLE_ONLINEAREA",
     GuideType = "ImageText"
@@ -2186,7 +2191,7 @@ return ReadOnly("UIChildGuide", {
         PC = "Message_Guide_OnlineArea_3",
         Phone = "Message_Guide_OnlineArea_3"
       },
-      GuidePicture = T.RT_22
+      GuidePicture = T.RT_23
     },
     GuideTitle = "MAINUIGUIDE_TITLE_ONLINEAREA",
     GuideType = "ImageText"
@@ -2209,7 +2214,7 @@ return ReadOnly("UIChildGuide", {
   [8201] = {
     ChildGuideId = 8201,
     GuideInfo1 = {
-      GuideContent = T.RT_23,
+      GuideContent = T.RT_24,
       GuidePicture = {
         GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_ExploreBadge_01.T_Guide_Img_ExploreBadge_01'",
         PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_ExploreBadge_01.T_Guide_Img_ExploreBadge_01'",
@@ -2222,7 +2227,7 @@ return ReadOnly("UIChildGuide", {
   [8202] = {
     ChildGuideId = 8202,
     GuideInfo1 = {
-      GuideContent = T.RT_23,
+      GuideContent = T.RT_24,
       GuidePicture = {
         GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_ExploreBadge_02.T_Guide_Img_ExploreBadge_02'",
         PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_ExploreBadge_02.T_Guide_Img_ExploreBadge_02'",
@@ -2403,7 +2408,7 @@ return ReadOnly("UIChildGuide", {
         PC = "Message_Guide_OnlineAreaPre_2",
         Phone = "Message_Guide_OnlineAreaPre_2"
       },
-      GuidePicture = T.RT_21
+      GuidePicture = T.RT_22
     },
     GuideTitle = "MAINUIGUIDE_TITLE_ONLINEAREAPRE_2",
     GuideType = "ImageText"
@@ -2416,7 +2421,7 @@ return ReadOnly("UIChildGuide", {
         PC = "Message_Guide_OnlineAreaPre_3",
         Phone = "Message_Guide_OnlineAreaPre_3"
       },
-      GuidePicture = T.RT_22
+      GuidePicture = T.RT_23
     },
     GuideTitle = "MAINUIGUIDE_TITLE_ONLINEAREAPRE_3",
     GuideType = "ImageText"
@@ -5323,6 +5328,321 @@ return ReadOnly("UIChildGuide", {
     GuideTitle = "MAINUIGUIDE_TITLE_DamageChongying_2",
     GuideType = "ImageText"
   },
+  [16501] = {
+    ChildGuideId = 16501,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonQuest_1",
+        PC = "UIGuide_SeasonQuest_1",
+        Phone = "UIGuide_SeasonQuest_1"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonQuest_1.T_Guide_Img_SeasonQuest_1'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonQuest_1.T_Guide_Img_SeasonQuest_1'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonQuest_1.T_Guide_Img_SeasonQuest_1'"
+      }
+    },
+    GuideTitle = "MAINUIGUIDE_TITLE_SeasonQuest",
+    GuideType = "ImageText"
+  },
+  [16502] = {
+    ChildGuideId = 16502,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonQuest_2",
+        PC = "UIGuide_SeasonQuest_2",
+        Phone = "UIGuide_SeasonQuest_2"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonQuest_2.T_Guide_Img_SeasonQuest_2'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonQuest_2.T_Guide_Img_SeasonQuest_2'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonQuest_2.T_Guide_Img_SeasonQuest_2'"
+      }
+    },
+    GuideTitle = "MAINUIGUIDE_TITLE_SeasonQuest",
+    GuideType = "ImageText"
+  },
+  [16601] = {
+    ChildGuideId = 16601,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonTalent_1",
+        PC = "UIGuide_SeasonTalent_1",
+        Phone = "UIGuide_SeasonTalent_1"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonTalent_1.T_Guide_Img_SeasonTalent_1'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonTalent_1.T_Guide_Img_SeasonTalent_1'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonTalent_1.T_Guide_Img_SeasonTalent_1'"
+      }
+    },
+    GuideTitle = "MAINUIGUIDE_TITLE_SeasonTalent",
+    GuideType = "ImageText"
+  },
+  [16602] = {
+    ChildGuideId = 16602,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonTalent_2",
+        PC = "UIGuide_SeasonTalent_2",
+        Phone = "UIGuide_SeasonTalent_2"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonTalent_2.T_Guide_Img_SeasonTalent_2'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonTalent_2.T_Guide_Img_SeasonTalent_2'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonTalent_2.T_Guide_Img_SeasonTalent_2'"
+      }
+    },
+    GuideTitle = "MAINUIGUIDE_TITLE_SeasonTalent",
+    GuideType = "ImageText"
+  },
+  [16901] = {
+    ChildGuideId = 16901,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonAbyss_1",
+        PC = "UIGuide_SeasonAbyss_1",
+        Phone = "UIGuide_SeasonAbyss_1"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_1.T_Guide_Img_SeasonAbyss_1'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_1.T_Guide_Img_SeasonAbyss_1'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_1.T_Guide_Img_SeasonAbyss_1'"
+      }
+    },
+    GuideTitle = "MAINUIGUIDE_TITLE_SeasonAbyss",
+    GuideType = "ImageText"
+  },
+  [16902] = {
+    ChildGuideId = 16902,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonAbyss_2",
+        PC = "UIGuide_SeasonAbyss_2",
+        Phone = "UIGuide_SeasonAbyss_2"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_2.T_Guide_Img_SeasonAbyss_2'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_2.T_Guide_Img_SeasonAbyss_2'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_2.T_Guide_Img_SeasonAbyss_2'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonAbyss_2",
+    GuideType = "ImageText"
+  },
+  [16903] = {
+    ChildGuideId = 16903,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonAbyss_3",
+        PC = "UIGuide_SeasonAbyss_3",
+        Phone = "UIGuide_SeasonAbyss_3"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_3.T_Guide_Img_SeasonAbyss_3'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_3.T_Guide_Img_SeasonAbyss_3'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonAbyss_3.T_Guide_Img_SeasonAbyss_3'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonAbyss_3",
+    GuideType = "ImageText"
+  },
+  [17001] = {
+    ChildGuideId = 17001,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonBoss_1",
+        PC = "UIGuide_SeasonBoss_1",
+        Phone = "UIGuide_SeasonBoss_1"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBoss_1.T_Guide_Img_SeasonBoss_1'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBoss_1.T_Guide_Img_SeasonBoss_1'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBoss_1.T_Guide_Img_SeasonBoss_1'"
+      }
+    },
+    GuideTitle = "MAINUIGUIDE_TITLE_SeasonBoss",
+    GuideType = "ImageText"
+  },
+  [17002] = {
+    ChildGuideId = 17002,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonBoss_2",
+        PC = "UIGuide_SeasonBoss_2",
+        Phone = "UIGuide_SeasonBoss_2"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBoss_2.T_Guide_Img_SeasonBoss_2'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBoss_2.T_Guide_Img_SeasonBoss_2'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBoss_2.T_Guide_Img_SeasonBoss_2'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonBoss_2",
+    GuideType = "ImageText"
+  },
+  [17101] = {
+    ChildGuideId = 17101,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonBag_1",
+        PC = "UIGuide_SeasonBag_1",
+        Phone = "UIGuide_SeasonBag_1"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBag_1.T_Guide_Img_SeasonBag_1'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBag_1.T_Guide_Img_SeasonBag_1'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBag_1.T_Guide_Img_SeasonBag_1'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonBag",
+    GuideType = "ImageText"
+  },
+  [17102] = {
+    ChildGuideId = 17102,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonBag_2",
+        PC = "UIGuide_SeasonBag_2",
+        Phone = "UIGuide_SeasonBag_2"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBag_2.T_Guide_Img_SeasonBag_2'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBag_2.T_Guide_Img_SeasonBag_2'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonBag_2.T_Guide_Img_SeasonBag_2'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonBag",
+    GuideType = "ImageText"
+  },
+  [17103] = {
+    ChildGuideId = 17103,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonEquipment_1",
+        PC = "UIGuide_SeasonEquipment_1",
+        Phone = "UIGuide_SeasonEquipment_1"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_2.T_Guide_Img_SeasonEquipment_2'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_2.T_Guide_Img_SeasonEquipment_2'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_2.T_Guide_Img_SeasonEquipment_2'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
+  [17104] = {
+    ChildGuideId = 17104,
+    GuideInfo1 = {
+      GuideContent = T.RT_17,
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_1.T_Guide_Img_SeasonEquipment_1'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_1.T_Guide_Img_SeasonEquipment_1'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_1.T_Guide_Img_SeasonEquipment_1'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
+  [17105] = {
+    ChildGuideId = 17105,
+    GuideInfo1 = {
+      GuideContent = T.RT_17,
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_3.T_Guide_Img_SeasonEquipment_3'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_3.T_Guide_Img_SeasonEquipment_3'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_3.T_Guide_Img_SeasonEquipment_3'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
+  [17106] = {
+    ChildGuideId = 17106,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonEquipment_4",
+        PC = "UIGuide_SeasonEquipment_4",
+        Phone = "UIGuide_SeasonEquipment_4"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_4.T_Guide_Img_SeasonEquipment_4'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_4.T_Guide_Img_SeasonEquipment_4'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_4.T_Guide_Img_SeasonEquipment_4'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
+  [17107] = {
+    ChildGuideId = 17107,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonEquipment_5",
+        PC = "UIGuide_SeasonEquipment_5",
+        Phone = "UIGuide_SeasonEquipment_5"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_5.T_Guide_Img_SeasonEquipment_5'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_5.T_Guide_Img_SeasonEquipment_5'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_5.T_Guide_Img_SeasonEquipment_5'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
+  [17108] = {
+    ChildGuideId = 17108,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonEquipment_6",
+        PC = "UIGuide_SeasonEquipment_6",
+        Phone = "UIGuide_SeasonEquipment_6"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_6.T_Guide_Img_SeasonEquipment_6'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_6.T_Guide_Img_SeasonEquipment_6'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_6.T_Guide_Img_SeasonEquipment_6'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
+  [17109] = {
+    ChildGuideId = 17109,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonEquipment_7",
+        PC = "UIGuide_SeasonEquipment_7",
+        Phone = "UIGuide_SeasonEquipment_7"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_7.T_Guide_Img_SeasonEquipment_7'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_7.T_Guide_Img_SeasonEquipment_7'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_7.T_Guide_Img_SeasonEquipment_7'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
+  [17110] = {
+    ChildGuideId = 17110,
+    GuideInfo1 = {
+      GuideContent = {
+        GamePad = "UIGuide_SeasonEquipment_8",
+        PC = "UIGuide_SeasonEquipment_8",
+        Phone = "UIGuide_SeasonEquipment_8"
+      },
+      GuidePicture = {
+        GamePad = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_8.T_Guide_Img_SeasonEquipment_8'",
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_8.T_Guide_Img_SeasonEquipment_8'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/System/T_Guide_Img_SeasonEquipment_8.T_Guide_Img_SeasonEquipment_8'"
+      }
+    },
+    GuideTitle = "UIGuide_Title_SeasonEquipment",
+    GuideType = "ImageText"
+  },
   [100101] = {
     ChildGuideId = 100101,
     GuideInfo1 = {
@@ -6273,7 +6593,7 @@ return ReadOnly("UIChildGuide", {
         PC = "UIGuide_content_203001",
         Phone = "UIGuide_content_203001"
       },
-      GuidePicture = T.RT_17
+      GuidePicture = T.RT_18
     },
     GuideTitle = "UIGuide_Title_203001",
     GuideType = "ImageText"
@@ -6285,7 +6605,7 @@ return ReadOnly("UIChildGuide", {
         PC = "UIGuide_content_203501",
         Phone = "UIGuide_content_203501"
       },
-      GuidePicture = T.RT_17
+      GuidePicture = T.RT_18
     },
     GuideTitle = "UIGuide_Title_203501",
     GuideType = "ImageText"
@@ -6297,7 +6617,7 @@ return ReadOnly("UIChildGuide", {
         PC = "UIGuide_content_203601",
         Phone = "UIGuide_content_203601"
       },
-      GuidePicture = T.RT_17,
+      GuidePicture = T.RT_18,
       GuideSubTitle = "UIGuide_Title_203601"
     },
     GuideInfo2 = {
@@ -6305,7 +6625,7 @@ return ReadOnly("UIChildGuide", {
         PC = "UIGuide_content_203602",
         Phone = "UIGuide_content_203602"
       },
-      GuidePicture = T.RT_17,
+      GuidePicture = T.RT_18,
       GuideSubTitle = "UIGuide_Title_203602"
     },
     GuideTitle = "UIGuide_Title_203601",
@@ -6563,6 +6883,42 @@ return ReadOnly("UIChildGuide", {
       }
     },
     GuideTitle = "Mon_Guide_Title_Strong_Threefold",
+    GuideType = "ImageText"
+  },
+  [1002501] = {
+    ChildGuideId = 1002501,
+    GuideInfo1 = {
+      GuideContent = {
+        PC = "Mon_Guide_Strong_Empower_01",
+        Phone = "Mon_Guide_Strong_Empower_01"
+      },
+      GuideDescValues = {
+        "$#SkillEffects[600001501].TaskEffects[1].LastTime$"
+      },
+      GuidePicture = {
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/Battle/T_Guide_Img_Mon_Strong_Empower_01.T_Guide_Img_Mon_Strong_Empower_01'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/Battle/T_Guide_Img_Mon_Strong_Empower_01.T_Guide_Img_Mon_Strong_Empower_01'"
+      }
+    },
+    GuideTitle = "Mon_Guide_Title_Strong_Empower",
+    GuideType = "ImageText"
+  },
+  [1002601] = {
+    ChildGuideId = 1002601,
+    GuideInfo1 = {
+      GuideContent = {
+        PC = "Mon_Guide_Strong_Shred_01",
+        Phone = "Mon_Guide_Strong_Shred_01"
+      },
+      GuideDescValues = {
+        "$#SkillCreature[600001601].Vars.TotalTime$"
+      },
+      GuidePicture = {
+        PC = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/Battle/T_Guide_Img_Mon_Strong_Shred_01.T_Guide_Img_Mon_Strong_Shred_01'",
+        Phone = "Texture2D'/Game/UI/Texture/Dynamic/Image/Guide/Battle/T_Guide_Img_Mon_Strong_Shred_01.T_Guide_Img_Mon_Strong_Shred_01'"
+      }
+    },
+    GuideTitle = "Mon_Guide_Title_Strong_Shred",
     GuideType = "ImageText"
   },
   [1010001] = {

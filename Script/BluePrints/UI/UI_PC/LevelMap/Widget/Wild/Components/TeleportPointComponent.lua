@@ -280,7 +280,7 @@ function Component:OnTeleportPointClick(Id)
     self.LevelMap_Convey_Widget_PC:PlayAnimation(self.LevelMap_Convey_Widget_PC.Auto_In)
     self.LevelMap_Convey_Widget_PC.Text_Name:SetText(GText(data.TeleportPointName))
     self.LevelMap_Convey_Widget_PC.Text_Describe:SetText(GText(data.TeleportPointDes))
-    self.LevelMap_Convey_Widget_PC.Img_GuidePoint_Icon:SetBrushFromTexture(self.CurrentSelectPoint.Img_Point.Brush.ResourceObject)
+    self.LevelMap_Convey_Widget_PC.Img_GuidePoint_Icon:SetBrushResourceObject(self.CurrentSelectPoint.Img_Point.Brush.ResourceObject)
     self.LevelMap_Convey_Widget_PC.Describe:SetVisibility(ESlateVisibility.Collapsed)
     if self.TeleportState[data.Id] or Const.UnlockRegionTeleport then
       self.LevelMap_Convey_Widget_PC.Lock:SetVisibility(ESlateVisibility.Collapsed)

@@ -48,10 +48,10 @@ return ReadOnly("SkinGachaTab", {
   [6] = {
     GachaId = {90021},
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/Banner/T_Gacha_PoolBanner_Fuluo01.T_Gacha_PoolBanner_Fuluo01'",
-    ReddotNode = "Gacha_Special_5",
-    Sequence = 1,
+    ReddotNode = "Gacha_ReSpecial_5",
+    Sequence = 2,
     TabId = 6,
-    TabName = "UI_SkinGacha_Special"
+    TabName = "UI_SkinGacha_ReSpecial"
   },
   [7] = {
     GachaId = {9007},
@@ -75,6 +75,14 @@ return ReadOnly("SkinGachaTab", {
     ReddotNode = "Gacha_Special_8",
     Sequence = 1,
     TabId = 9,
+    TabName = "UI_SkinGacha_Special"
+  },
+  [10] = {
+    GachaId = {9010},
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/Banner/T_Gacha_PoolBanner_Kajia01.T_Gacha_PoolBanner_Kajia01'",
+    ReddotNode = "Gacha_Special_9",
+    Sequence = 1,
+    TabId = 10,
     TabName = "UI_SkinGacha_Special"
   }
 })

@@ -76,9 +76,10 @@
   },
   {
     "id": "Mon.Strong.Empower",
-    "name": "Mon_Guide_Title_Strong_Empower",
-    "desc": "",
+    "name": "Ordonnateur — Conquête",
+    "desc": "Les Ordonnateurs sont des ennemis d’élite dotés de capacités d’Ordonnateur.\nL’Ordonnateur — Conquête s’octroie périodiquement une [Aura de renforcement] pendant 5 s. Les alliés dans la zone gagnent [Frénésie] : les dégâts infligés et subis augmentent, ainsi que la Vitesse de déplacement et la Vitesse d’attaque.",
     "vars": {
+      "间隔时间": 10,
       "BUFF持续": 5,
       "加成": {
         "移动速度": 0.5,
@@ -297,9 +298,10 @@
   },
   {
     "id": "Mon.Strong.Shred",
-    "name": "Mon_Guide_Title_Strong_Shred",
-    "desc": "",
+    "name": "Ordonnateur — Vortex",
+    "desc": "Les Ordonnateurs sont des ennemis d’élite dotés de capacités d’Ordonnateur.\nL’Ordonnateur — Vortex crée périodiquement un [Trou noir] sous les pieds d’une cible ennemie. Celui-ci attire continuellement les cibles dans sa zone, puis explose après 5 s, infligeant des dégâts et projetant les ennemis touchés. Ces derniers subissent ensuite davantage de dégâts pendant un certain temps.",
     "vars": {
+      "间隔时间": 10,
       "飞行速度": 0,
       "持续时间": 5
     }

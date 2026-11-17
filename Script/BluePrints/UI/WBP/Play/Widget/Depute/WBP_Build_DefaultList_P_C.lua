@@ -2,6 +2,23 @@ require("UnLua")
 local M = Class({
   "BluePrints.UI.BP_UIState_C"
 })
+M.SquadRefreshPollInterval = 0.5
+M.SquadRefreshPollMaxTick = 40
+M.SquadRefreshTimerKey = "BuildDefaultListSquadRefresh"
+
+function M:Initialize(Initializer)
+  M.Super.Initialize(self, Initializer)
+  self.bSquadButtonsBound = false
+  self.bSquadEventsBound = false
+  self.bSquadDataInitialized = false
+  self.bWaitingSquadRefresh = false
+  self.bCreatingSquad = false
+  self.SquadRefreshTick = 0
+  self.SquadPresetCountBeforeEdit = nil
+  self.LastSquadDataSignature = nil
+  self.bJumpingToSquadMain = false
+  self.bOpenEditorDirectly = false
+end
 
 function M:Construct()
   M.Super.Construct(self)
@@ -62,6 +79,36 @@ function M:OnSpecialRightUp()
   end
 end
 
+function M:Destruct()
+  self:StopWaitSquadRefresh()
+  self:RemoveTimer("BuildDefaultListJumpGuard")
+  self:RemoveDispatcher(EventID.UnLoadUI)
+  if self.bSquadButtonsBound then
+    if IsValid(self.Btn_Close) and IsValid(self.Preview) then
+      self.Btn_Close.OnClicked:Remove(self.Preview, self.Preview.OnClicked)
+    end
+    if IsValid(self.List_Default) then
+      self.List_Default.BP_OnItemClicked:Remove(self, self.OnListItemSelected)
+      self.List_Default.BP_OnItemIsHoveredChanged:Remove(self, self.OnItemIsHoverChanged)
+    end
+    if IsValid(self.Btn_Build) and IsValid(self.Btn_Build.Button_Area) then
+      self.Btn_Build.Button_Area.OnClicked:Remove(self, self.OnGoToSystem)
+    end
+  end
+  self.bSquadButtonsBound = false
+  self.bSquadEventsBound = false
+  self.bSquadDataInitialized = false
+  self.bJumpingToSquadMain = false
+  self.bOpenEditorDirectly = false
+  self.LastSquadDataSignature = nil
+  self.Parent = nil
+  self.Avatar = nil
+  self.SquadList = nil
+  self.SquadInfoList = nil
+  self.CurSelectContent = nil
+  M.Super.Destruct(self)
+end
+
 function M:OpeArmorynMenuAnchor()
   AudioManager(self):PlayUISound(self, "event:/ui/common/click_level_01", nil, nil)
 end
@@ -101,11 +148,13 @@ function M:OnMenuOpenChangedCallBack(bIsOpen)
   end
 end
 
-function M:Init(Parent, bDisablePhantom, Index, CurSelectedDungeonId, bGuildWar)
+function M:Init(Parent, bDisablePhantom, Index, CurSelectedDungeonId, bGuildWar, Options)
   self.Avatar = GWorld:GetAvatar()
   if not self.Avatar then
     return
   end
+  Options = Options or {}
+  self.bOpenEditorDirectly = Options.OpenEditorDirectly == true
   self.bGuildWar = bGuildWar
   self.CurSelectedDungeonId = CurSelectedDungeonId
   self.CurrentSquad = Index
@@ -115,13 +164,24 @@ function M:Init(Parent, bDisablePhantom, Index, CurSelectedDungeonId, bGuildWar)
   self.Panel_List:SetRenderOpacity(0)
   self.BackgroundBlur_59:SetRenderOpacity(0)
   self.Btn_Close:SetVisibility(ESlateVisibility.Collapsed)
-  self.Btn_Close.OnClicked:Add(self.Preview, self.Preview.OnClicked)
-  self.List_Default.BP_OnItemClicked:Add(self, self.OnListItemSelected)
-  self.List_Default.BP_OnItemIsHoveredChanged:Add(self, self.OnItemIsHoverChanged)
+  if not self.bSquadButtonsBound then
+    self.Btn_Close.OnClicked:Add(self.Preview, self.Preview.OnClicked)
+    self.List_Default.BP_OnItemClicked:Add(self, self.OnListItemSelected)
+    self.List_Default.BP_OnItemIsHoveredChanged:Add(self, self.OnItemIsHoverChanged)
+    self.Btn_Build.Button_Area.OnClicked:Add(self, self.OnGoToSystem)
+    self.bSquadButtonsBound = true
+  end
+  if not self.bSquadEventsBound then
+    self:AddDispatcher(EventID.UnLoadUI, self, self.OnSquadEditorUnloaded)
+    self.bSquadEventsBound = true
+  end
   self.Btn_Build:SetText(GText("UI_Squad_Edit"))
-  self.Btn_Build.Button_Area.OnClicked:Add(self, self.OnGoToSystem)
   self:InitWidgetInfoInGamePad()
   self:RefreshData()
+  self.bSquadDataInitialized = true
+  if 0 == self.Avatar.Squad:Length() then
+    self:StartWaitSquadRefresh()
+  end
   if CommonUtils.GetDeviceTypeByPlatformName() == "Mobile" then
     self.List_Default:SetControlScrollbarInside(false)
   else
@@ -138,21 +198,154 @@ function M:RefreshData()
   self:InitSquadList()
   self:UpdateCurrentDungeonSquad(self.CurrentSquad)
   self.Preview:InitSquadData(self, self.bDisablePhantom, self.CurrentSquad)
+  self.LastSquadDataSignature = self:BuildSquadDataSignature()
 end
 
-function M:OnGoToSystem()
-  AudioManager(self):PlayUISound(self, "event:/ui/common/click_btn_confirm", nil, nil)
-  if 0 == self.CurrentSquad then
+function M:RefreshSquadData(Index, CurSelectedDungeonId)
+  self.Avatar = GWorld:GetAvatar()
+  if not self.Avatar then
     return
+  end
+  if CurSelectedDungeonId then
+    self.CurSelectedDungeonId = CurSelectedDungeonId
+  end
+  self.CurSelectContent = nil
+  self.CurrentSquad = Index or self.CurrentSquad or 0
+  self.SquadList = self.Avatar.Squad
+  self:UpdateSquadListInfo()
+  self:InitSquadList()
+  self:UpdateCurrentDungeonSquad(self.CurrentSquad)
+  self.LastSquadDataSignature = self:BuildSquadDataSignature()
+end
+
+function M:BuildSquadDataSignature()
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar or not Avatar.Squad then
+    return nil
+  end
+  local Parts = {}
+  for Index, Squad in pairs(Avatar.Squad) do
+    local Slots = {
+      "name=" .. tostring(Squad.Name)
+    }
+    for SlotName, SlotId in pairs(Squad.Props or {}) do
+      Slots[#Slots + 1] = tostring(SlotName) .. "=" .. tostring(SlotId)
+    end
+    table.sort(Slots)
+    Parts[#Parts + 1] = tostring(Index) .. "#" .. table.concat(Slots, ",")
+  end
+  table.sort(Parts)
+  return table.concat(Parts, "|")
+end
+
+function M:TryRefreshSquadData()
+  if not self.bSquadDataInitialized then
+    return false, false
+  end
+  local Avatar = GWorld:GetAvatar()
+  local Squads = Avatar and Avatar.Squad
+  local Signature = self:BuildSquadDataSignature()
+  if not Squads or nil == Signature then
+    return false, false
+  end
+  local Count = Squads:Length()
+  local bCreated = nil ~= self.SquadPresetCountBeforeEdit and Count > self.SquadPresetCountBeforeEdit
+  if Signature == self.LastSquadDataSignature and not bCreated then
+    return false, false
+  end
+  local SelectedIndex = self.CurrentSquad or 0
+  if bCreated then
+    SelectedIndex = Count
+  end
+  self:RefreshSquadData(SelectedIndex, self.CurSelectedDungeonId)
+  return true, bCreated
+end
+
+function M:StartWaitSquadRefresh()
+  if self.bWaitingSquadRefresh then
+    return
+  end
+  self.bWaitingSquadRefresh = true
+  self.SquadRefreshTick = 0
+  self:AddTimer(M.SquadRefreshPollInterval, function()
+    if IsValid(self) then
+      self:CheckSquadRefresh()
+    end
+  end, true, 0, M.SquadRefreshTimerKey, true)
+end
+
+function M:StopWaitSquadRefresh()
+  self.bWaitingSquadRefresh = false
+  self.bCreatingSquad = false
+  self.SquadRefreshTick = 0
+  self.SquadPresetCountBeforeEdit = nil
+  self:RemoveTimer(M.SquadRefreshTimerKey)
+end
+
+function M:CheckSquadRefresh()
+  if not self.bWaitingSquadRefresh then
+    return
+  end
+  if not (self.bSquadDataInitialized and not self.IsBeginToClose and not self.IsMarkToRemove and IsValid(self.Parent)) or self.Parent.IsBeginToClose or self.Parent.IsMarkToRemove then
+    self:StopWaitSquadRefresh()
+    return
+  end
+  if IsValid(UIManager(self):GetUIObj("SquadMainUINew")) then
+    self.SquadRefreshTick = 0
+    return
+  end
+  self.SquadRefreshTick = self.SquadRefreshTick + 1
+  local bRefreshed, bCreated = self:TryRefreshSquadData()
+  if bRefreshed and (not self.bCreatingSquad or bCreated) or self.SquadRefreshTick >= M.SquadRefreshPollMaxTick then
+    self:StopWaitSquadRefresh()
+  end
+end
+
+function M:OnSquadEditorUnloaded(UIName)
+  if "SquadMainUINew" == UIName and self.bWaitingSquadRefresh then
+    self.SquadRefreshTick = 0
+    self:CheckSquadRefresh()
+  end
+end
+
+function M:OpenSquadEditor(bCreate)
+  if not (self.bSquadDataInitialized and not self.IsBeginToClose and not self.IsMarkToRemove and IsValid(self.Parent)) or self.Parent.IsBeginToClose or self.Parent.IsMarkToRemove then
+    return
+  end
+  if self.bJumpingToSquadMain or not bCreate and (not self.CurrentSquad or 0 == self.CurrentSquad) then
+    return
+  end
+  self.bJumpingToSquadMain = true
+  self:AddTimer(0.3, function()
+    self.bJumpingToSquadMain = false
+  end, false, 0, "BuildDefaultListJumpGuard", true)
+  local Avatar = GWorld:GetAvatar()
+  local Squads = Avatar and Avatar.Squad
+  self.SquadPresetCountBeforeEdit = Squads and Squads:Length() or nil
+  self.bCreatingSquad = true == bCreate
+  self:StartWaitSquadRefresh()
+  if IsValid(self.Preview) and self.Preview.IsExpand then
+    AudioManager(self.Preview):StopSound(self.Preview, "Play_Build_Select")
   end
   local SquadMainUI = UIManager(self):GetUIObj("SquadMainUINew")
   if SquadMainUI then
     SquadMainUI.IsFromDungeonPage = true
     PageJumpUtils:JumpToTargetPage("SquadMainUINew")
-    SquadMainUI:JumpToEditSquadByIndex(self.CurrentSquad)
+    if bCreate then
+      SquadMainUI:JumpToAddSquad()
+    else
+      SquadMainUI:JumpToEditSquadByIndex(self.CurrentSquad, self.bOpenEditorDirectly)
+    end
+  elseif bCreate then
+    PageJumpUtils:JumpToTargetPage("SquadMainUINew", nil, true)
   else
-    PageJumpUtils:JumpToTargetPage("SquadMainUINew", self.CurrentSquad)
+    PageJumpUtils:JumpToTargetPage("SquadMainUINew", self.CurrentSquad, false, self.bOpenEditorDirectly)
   end
+end
+
+function M:OnGoToSystem()
+  AudioManager(self):PlayUISound(self, "event:/ui/common/click_btn_confirm", nil, nil)
+  self:OpenSquadEditor(false)
 end
 
 function M:UpdateCurrentDungeonSquad(Index)
@@ -202,6 +395,9 @@ end
 
 function M:UpdateSquadListInfo()
   self.SquadInfoList = {}
+  local AvatarChars = self.Avatar.Chars or {}
+  local AvatarWeapons = self.Avatar.Weapons or {}
+  local AvatarPets = self.Avatar.Pets or {}
   local Index = 0
   for key, value in pairs(self.SquadList) do
     local SquadInfo = {}
@@ -214,20 +410,20 @@ function M:UpdateSquadListInfo()
     SquadInfo.Index = Index
     for Name, Id in pairs(value.Props) do
       if "Char" == Name or "Phantom1" == Name or "Phantom2" == Name then
-        if "" ~= Id and self.Avatar.Chars[Id] then
-          SquadInfo[Name .. "Id"] = self.Avatar.Chars[Id].CharId
-          SquadInfo[Name .. "Level"] = self.Avatar.Chars[Id].Level
+        if "" ~= Id and AvatarChars[Id] then
+          SquadInfo[Name .. "Id"] = AvatarChars[Id].CharId
+          SquadInfo[Name .. "Level"] = AvatarChars[Id].Level
         end
         SquadInfo[Name] = Id
       elseif "MeleeWeapon" == Name or "RangedWeapon" == Name or "PhantomWeapon1" == Name or "PhantomWeapon2" == Name then
-        if "" ~= Id and self.Avatar.Weapons[Id] and 0 ~= self.Avatar.Weapons[Id].WeaponId then
-          SquadInfo[Name .. "Id"] = self.Avatar.Weapons[Id].WeaponId
-          SquadInfo[Name .. "Level"] = self.Avatar.Weapons[Id].Level
+        if "" ~= Id and AvatarWeapons[Id] and 0 ~= AvatarWeapons[Id].WeaponId then
+          SquadInfo[Name .. "Id"] = AvatarWeapons[Id].WeaponId
+          SquadInfo[Name .. "Level"] = AvatarWeapons[Id].Level
         end
         SquadInfo[Name] = Id
-      elseif "Pet" == Name and self.Avatar.Pets[Id] then
-        SquadInfo[Name .. "Id"] = self.Avatar.Pets[Id].Props.PetId
-        SquadInfo[Name .. "Level"] = self.Avatar.Pets[Id].Level
+      elseif "Pet" == Name and AvatarPets[Id] then
+        SquadInfo[Name .. "Id"] = AvatarPets[Id].Props.PetId
+        SquadInfo[Name .. "Level"] = AvatarPets[Id].Level
         SquadInfo[Name] = Id
       else
         SquadInfo[Name] = Id
@@ -239,20 +435,20 @@ function M:UpdateSquadListInfo()
   self.SquadNewInfo = {}
   for Name, Id in pairs(TempSquad.Props) do
     if "Char" == Name or "Phantom1" == Name or "Phantom2" == Name then
-      if "" ~= Id and self.Avatar.Chars[Id] then
-        self.SquadNewInfo[Name .. "Id"] = self.Avatar.Chars[Id].CharId
-        self.SquadNewInfo[Name .. "Level"] = self.Avatar.Chars[Id].Level
+      if "" ~= Id and AvatarChars[Id] then
+        self.SquadNewInfo[Name .. "Id"] = AvatarChars[Id].CharId
+        self.SquadNewInfo[Name .. "Level"] = AvatarChars[Id].Level
       end
       self.SquadNewInfo[Name] = Id
     elseif "MeleeWeapon" == Name or "RangedWeapon" == Name or "PhantomWeapon1" == Name or "PhantomWeapon2" == Name then
-      if "" ~= Id and self.Avatar.Weapons[Id] and 0 ~= self.Avatar.Weapons[Id].WeaponId then
-        self.SquadNewInfo[Name .. "Id"] = self.Avatar.Weapons[Id].WeaponId
-        self.SquadNewInfo[Name .. "Level"] = self.Avatar.Weapons[Id].Level
+      if "" ~= Id and AvatarWeapons[Id] and 0 ~= AvatarWeapons[Id].WeaponId then
+        self.SquadNewInfo[Name .. "Id"] = AvatarWeapons[Id].WeaponId
+        self.SquadNewInfo[Name .. "Level"] = AvatarWeapons[Id].Level
       end
       self.SquadNewInfo[Name] = Id
-    elseif "Pet" == Name and self.Avatar.Pets[Id] then
-      self.SquadNewInfo[Name .. "Id"] = self.Avatar.Pets[Id].Props.PetId
-      self.SquadNewInfo[Name .. "Level"] = self.Avatar.Pets[Id].Level
+    elseif "Pet" == Name and AvatarPets[Id] then
+      self.SquadNewInfo[Name .. "Id"] = AvatarPets[Id].Props.PetId
+      self.SquadNewInfo[Name .. "Level"] = AvatarPets[Id].Level
       self.SquadNewInfo[Name] = Id
     else
       self.SquadNewInfo[Name] = Id
@@ -278,6 +474,7 @@ function M:InitSquadList()
   if SquadMax > #self.SquadInfoList then
     local Content = NewObject(UIUtils.GetCommonItemContentClass())
     Content.SquadInfo = nil
+    Content.Parent = self
     self.List_Default:AddItem(Content)
   end
   self.List_Default:SetNavigationRuleCustom(EUINavigation.Up, {
@@ -345,7 +542,11 @@ end
 function M:OnEntryReceiveEnterState(StackAction)
   if 1 == StackAction and self.IsShow then
     self:UpdatKeyDisplay("NotSelected")
-    self:RefreshData()
+    if self.bWaitingSquadRefresh then
+      self:CheckSquadRefresh()
+    else
+      self:TryRefreshSquadData()
+    end
     self.Team_Armory:SetFocus()
   end
 end
@@ -403,14 +604,20 @@ function M:InitWidgetInfoInGamePad()
         {Type = "Img", ImgShortPath = "Menu"}
       }
     })
-    self.Preview.Key_Controller_Summon:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
-    self.Preview.Key_Controller_Summon:CreateCommonKey({
+  end
+  local KeySummon = self.Preview and self.Preview.Key_Controller_Summon
+  if KeySummon then
+    KeySummon:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+    KeySummon:CreateCommonKey({
       KeyInfoList = {
         {Type = "Img", ImgShortPath = "Left"}
       }
     })
-    self.Preview.Key_Controller_Summon_Switch:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
-    self.Preview.Key_Controller_Summon_Switch:CreateCommonKey({
+  end
+  local KeySummonSwitch = self.Preview and self.Preview.Key_Controller_Summon_Switch
+  if KeySummonSwitch then
+    KeySummonSwitch:SetVisibility(UE4.ESlateVisibility.SelfHitTestInvisible)
+    KeySummonSwitch:CreateCommonKey({
       KeyInfoList = {
         {Type = "Img", ImgShortPath = "Right"}
       }

@@ -869,6 +869,10 @@ return ReadOnly("SoundEffect", {
     SoundId = 3009,
     SoundPath = "event:/sfx/common/player/action/footstep_costume_SpLise"
   },
+  [3010] = {
+    SoundId = 3010,
+    SoundPath = "event:/sfx/common/player/action/footstep_costume_Kajia"
+  },
   [3101] = {
     NumLimit = 5,
     SoundId = 3101,
@@ -916,6 +920,10 @@ return ReadOnly("SoundEffect", {
     SoundId = 3111,
     SoundPath = "event:/sfx/btc/lise/huanwen"
   },
+  [3112] = {
+    SoundId = 3112,
+    SoundPath = "event:/sfx/btc/kajia/huanwen"
+  },
   [3201] = {
     NumLimit = 5,
     SoundId = 3201,
@@ -956,6 +964,10 @@ return ReadOnly("SoundEffect", {
   [3308] = {
     SoundId = 3308,
     SoundPath = "event:/sfx/btc/lise/fallattack"
+  },
+  [3309] = {
+    SoundId = 3309,
+    SoundPath = "event:/sfx/btc/kajia/fallattack"
   },
   [3401] = {
     SoundId = 3401,
@@ -1028,6 +1040,14 @@ return ReadOnly("SoundEffect", {
   [3418] = {
     SoundId = 3418,
     SoundPath = "event:/sfx/btc/lise/bulletjump_ghost"
+  },
+  [3419] = {
+    SoundId = 3419,
+    SoundPath = "event:/sfx/btc/xiunv/bulletjump_xiunv04"
+  },
+  [3420] = {
+    SoundId = 3420,
+    SoundPath = "event:/sfx/btc/kajia/bulletjump_kajia"
   },
   [3502] = {
     NumLimit = 5,
@@ -1510,6 +1530,10 @@ return ReadOnly("SoundEffect", {
     SoundPath = "event:/sfx/common/player/hit/magic/windHit_normal_feina",
     SubSoundId = 53
   },
+  [180111] = {
+    SoundId = 180111,
+    SoundPath = "event:/sfx/player/Feina/anjin_skill02_hit"
+  },
   [201101] = {
     NumLimit = 5,
     SoundId = 201101,
@@ -1571,6 +1595,10 @@ return ReadOnly("SoundEffect", {
     },
     SoundId = 210105,
     SoundPath = "event:/sfx/common/player/hit/magic/waterSuck_normal"
+  },
+  [210111] = {
+    SoundId = 210111,
+    SoundPath = "event:/sfx/player/Shuimu/summon_skill02"
   },
   [210198] = {
     SoundId = 210198,
@@ -1757,6 +1785,22 @@ return ReadOnly("SoundEffect", {
     SoundId = 310205,
     SoundPath = "event:/sfx/common/player/hit/magic/explode_small_hit"
   },
+  [310211] = {
+    SoundId = 310211,
+    SoundPath = "event:/sfx/player/Xier/anjin_skill01_start"
+  },
+  [310212] = {
+    SoundId = 310212,
+    SoundPath = "event:/sfx/player/Xier/anjin_skill01_end"
+  },
+  [310213] = {
+    SoundId = 310213,
+    SoundPath = "event:/sfx/player/Xier/anjin_skill01_Shoot"
+  },
+  [310214] = {
+    SoundId = 310214,
+    SoundPath = "event:/sfx/player/Xier/anjin_skill01_hit"
+  },
   [310301] = {
     NumLimit = 1,
     SoundId = 310301,
@@ -1882,6 +1926,118 @@ return ReadOnly("SoundEffect", {
     NumLimit = 2,
     SoundId = 320210,
     SoundPath = "event:/sfx/player/Kami/skill01_shoot"
+  },
+  [320301] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/fx_skill01_exp"
+    },
+    SoundId = 320301,
+    SoundPath = "event:/sfx/player/Kajia/fx_skill01_exp"
+  },
+  [320302] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/fx_skill01_jump"
+    },
+    SoundId = 320302,
+    SoundPath = "event:/sfx/player/Kajia/fx_skill01_jump"
+  },
+  [320303] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/skill01_hit"
+    },
+    SoundId = 320303,
+    SoundPath = "event:/sfx/player/Kajia/skill01_hit"
+  },
+  [320304] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/fx_skill02_hongzha_exp"
+    },
+    SoundId = 320304,
+    SoundPath = "event:/sfx/player/Kajia/fx_skill02_hongzha_exp"
+  },
+  [320305] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/skill02_hongzha_hit"
+    },
+    SoundId = 320305,
+    SoundPath = "event:/sfx/player/Kajia/skill02_hongzha_hit"
+  },
+  [320306] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/skill02_sushe_hit"
+    },
+    SoundId = 320306,
+    SoundPath = "event:/sfx/player/Kajia/skill02_sushe_hit"
+  },
+  [320307] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/skill02_guanchuan_hit"
+    },
+    SoundId = 320307,
+    SoundPath = "event:/sfx/player/Kajia/skill02_guanchuan_hit"
+  },
+  [320308] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/skill02_switch"
+    },
+    SoundId = 320308,
+    SoundPath = "event:/sfx/player/Kajia/skill02_switch"
+  },
+  [320309] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/fx_skill02_passive_hit"
+    },
+    SoundId = 320309,
+    SoundPath = "event:/sfx/player/Kajia/fx_skill02_passive_hit"
+  },
+  [320311] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_guanchuan_shoot"
+    },
+    SoundId = 320311,
+    SoundPath = "event:/sfx/player/Kajia/anjin_guanchuan_shoot"
+  },
+  [320312] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_hongzha_shoot"
+    },
+    SoundId = 320312,
+    SoundPath = "event:/sfx/player/Kajia/anjin_hongzha_shoot"
+  },
+  [320313] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_sushe_shoot_loop"
+    },
+    SoundId = 320313,
+    SoundPath = "event:/sfx/player/Kajia/anjin_sushe_shoot_loop"
+  },
+  [320314] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_guanchuan_loop"
+    },
+    SoundId = 320314,
+    SoundPath = "event:/sfx/player/Kajia/anjin_guanchuan_loop"
+  },
+  [320315] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_hongzha_loop"
+    },
+    SoundId = 320315,
+    SoundPath = "event:/sfx/player/Kajia/anjin_hongzha_loop"
+  },
+  [320316] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_hongzha_exp"
+    },
+    SoundId = 320316,
+    SoundPath = "event:/sfx/player/Kajia/anjin_hongzha_exp"
+  },
+  [320317] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_sushe_loop"
+    },
+    SoundId = 320317,
+    SoundPath = "event:/sfx/player/Kajia/anjin_sushe_loop"
   },
   [330101] = {
     NumLimit = 5,
@@ -4648,6 +4804,26 @@ return ReadOnly("SoundEffect", {
     SoundId = 2010106,
     SoundPath = "event:/sfx/weapon/Pistol/Wuxu/hit_earth"
   },
+  [2010501] = {
+    SoundId = 2010501,
+    SoundPath = "event:/sfx/weapon/Pistol/Tiancai/explode"
+  },
+  [2010502] = {
+    SoundId = 2010502,
+    SoundPath = "event:/sfx/weapon/Pistol/Tiancai/shoot_fx"
+  },
+  [2010503] = {
+    SoundId = 2010503,
+    SoundPath = "event:/sfx/weapon/Shotgun/Baopo/stage1_hit"
+  },
+  [2010504] = {
+    SoundId = 2010504,
+    SoundPath = "event:/sfx/weapon/Pistol/Tiancai/hit_earth"
+  },
+  [2010505] = {
+    SoundId = 2010505,
+    SoundPath = "event:/sfx/weapon/Pistol/Tiancai/fx_loop"
+  },
   [2020301] = {
     NumLimit = 5,
     SoundId = 2020301,
@@ -4787,6 +4963,18 @@ return ReadOnly("SoundEffect", {
   [2030602] = {
     SoundId = 2030602,
     SoundPath = "event:/sfx/weapon/Cannon/Huozhe/shoot_hit_ground"
+  },
+  [2030701] = {
+    SoundId = 2030701,
+    SoundPath = "event:/sfx/weapon/Cannon/Ronghuo/shoot_hit_ground"
+  },
+  [2030702] = {
+    SoundId = 2030702,
+    SoundPath = "event:/sfx/weapon/Cannon/Ronghuo/sub_bullet_explode"
+  },
+  [2030703] = {
+    SoundId = 2030703,
+    SoundPath = "event:/sfx/weapon/Cannon/Ronghuo/hit"
   },
   [2040201] = {
     NumLimit = 5,
@@ -5532,6 +5720,22 @@ return ReadOnly("SoundEffect", {
     NumLimit = 5,
     SoundId = 600001401,
     SoundPath = "event:/sfx/common/enemy/buff/strong_threeFold"
+  },
+  [600001501] = {
+    SoundId = 600001501,
+    SoundPath = "event:/sfx/common/enemy/buff/strong_zhengzhan_bs"
+  },
+  [600001601] = {
+    SoundId = 600001601,
+    SoundPath = "event:/sfx/common/enemy/buff/strong_woliu_bs"
+  },
+  [600001602] = {
+    SoundId = 600001602,
+    SoundPath = "event:/sfx/common/enemy/buff/strong_woliu_as"
+  },
+  [600001603] = {
+    SoundId = 600001603,
+    SoundPath = "event:/sfx/common/enemy/hit/spearHit_heavy"
   },
   [900000001] = {
     SoundId = 900000001,

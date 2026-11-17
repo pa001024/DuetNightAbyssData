@@ -290,6 +290,15 @@ return ReadOnly("HeadSculpture", {
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Falu.T_Head_Falu'",
     Name = "UI_PlayerHead_Name_10033"
   },
+  [10034] = {
+    AccessText = "UI_Accessory_Unlock_Char",
+    CanPreView = true,
+    Des = "UI_PlayerHead_Des_10034",
+    HeadId = 10034,
+    HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia.T_Head_Kajia'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia.T_Head_Kajia'",
+    Name = "UI_PlayerHead_Name_10034"
+  },
   [20001] = {
     AccessText = "UI_Accessory_Unlock_Skin",
     CanPreView = true,
@@ -433,6 +442,33 @@ return ReadOnly("HeadSculpture", {
     HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Shuimu02.T_Head_Shuimu02'",
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Shuimu02.T_Head_Shuimu02'",
     Name = "UI_PlayerHead_Name_20016"
+  },
+  [20017] = {
+    AccessText = "UI_Accessory_Unlock_Skin",
+    CanPreView = true,
+    Des = "UI_PlayerHead_Des_Common",
+    HeadId = 20017,
+    HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia01.T_Head_Kajia01'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia01.T_Head_Kajia01'",
+    Name = "UI_PlayerHead_Name_20017"
+  },
+  [20018] = {
+    AccessText = "UI_Accessory_Unlock_Event",
+    CanPreView = true,
+    Des = "UI_PlayerHead_Des_Common",
+    HeadId = 20018,
+    HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Baiheng02.T_Head_Baiheng02'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Baiheng02.T_Head_Baiheng02'",
+    Name = "UI_PlayerHead_Name_20018"
+  },
+  [20019] = {
+    AccessText = "UI_Accessory_Unlock_Event",
+    CanPreView = true,
+    Des = "UI_PlayerHead_Des_Common",
+    HeadId = 20019,
+    HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Xier02.T_Head_Xier02'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Xier02.T_Head_Xier02'",
+    Name = "UI_PlayerHead_Name_20019"
   },
   [30001] = {
     AccessText = "UI_Accessory_Unlock_Impression",
@@ -1997,6 +2033,15 @@ return ReadOnly("HeadSculpture", {
     HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_SPLise01.T_Head_SPLise01'",
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_SPLise01.T_Head_SPLise01'",
     Name = "UI_PlayerHead_Name_30191"
+  },
+  [30192] = {
+    AccessText = "UI_Accessory_Unlock_BattlePass",
+    CanPreView = true,
+    Des = "UI_PlayerHead_Des_Common",
+    HeadId = 30192,
+    HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_Art_0044.T_Head_Art_0044'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Mail/T_Head_Art_0044.T_Head_Art_0044'",
+    Name = "UI_PlayerHead_Name_30192"
   },
   [40001] = {
     AccessText = "UI_Accessory_Unlock_Event",

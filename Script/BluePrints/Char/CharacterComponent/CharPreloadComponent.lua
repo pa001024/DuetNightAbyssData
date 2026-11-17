@@ -38,17 +38,12 @@ function M:GetDistructableBodyId()
   return MonsterData and MonsterData.DistructableId
 end
 
-function M:GetPlayerWeaponMontageTags()
-  if not self.Owner:IsPlayer() or not self.Owner.InitSuccess then
-    GWorld.logger.errorlog("主角预加载武器蒙太奇资源, 获取数据失败", self.Owner.CurrentRoleId, self.Owner.InitSuccess)
-    return {}
-  end
-  local TmpWeaponIds = {}
-  for _, Weapon in pairs(self.Owner.Weapons) do
-    table.insert(TmpWeaponIds, Weapon.WeaponId)
-  end
+function M:GetPlayerWeaponMontageTagsByWeaponIds(WeaponIds)
   local OutWeaponMontageTags = {}
-  for _, Id in pairs(TmpWeaponIds) do
+  if not WeaponIds then
+    return OutWeaponMontageTags
+  end
+  for _, Id in pairs(WeaponIds) do
     local WeaponData = DataMgr.BattleWeapon[Id]
     if WeaponData then
       for _, Tag in pairs(WeaponData.WeaponTag) do
@@ -59,6 +54,18 @@ function M:GetPlayerWeaponMontageTags()
     end
   end
   return OutWeaponMontageTags
+end
+
+function M:GetPlayerWeaponMontageTags()
+  if not self.Owner:IsPlayer() or not self.Owner.InitSuccess then
+    GWorld.logger.errorlog("主角预加载武器蒙太奇资源, 获取数据失败", self.Owner.CurrentRoleId, self.Owner.InitSuccess)
+    return {}
+  end
+  local TmpWeaponIds = {}
+  for _, Weapon in pairs(self.Owner.Weapons) do
+    table.insert(TmpWeaponIds, Weapon.WeaponId)
+  end
+  return self:GetPlayerWeaponMontageTagsByWeaponIds(TmpWeaponIds)
 end
 
 function M:GetPhantomWeaponIds()

@@ -45,14 +45,23 @@ function M:OnBtnReleased()
   end
 end
 
+function M:ExecuteJump()
+  if not self.JumpFunc then
+    return
+  end
+  if self.IsUnLock and self.Parent and self.Parent.ParentWidget and self.Parent.ParentWidget.Parent then
+    self.Parent.ParentWidget.Parent:Close()
+  end
+  local Parent = self.Parent
+  if IsValid(Parent) and Parent.TryGoToFirstItem then
+    Parent:ClearAccessFocus()
+  end
+  self.JumpFunc()
+end
+
 function M:OnAnimationFinished(InAnimation)
   if InAnimation == self.Click then
-    if self.JumpFunc then
-      if self.IsUnLock and self.Parent and self.Parent.ParentWidget and self.Parent.ParentWidget.Parent then
-        self.Parent.ParentWidget.Parent:Close()
-      end
-      self.JumpFunc()
-    end
+    self:ExecuteJump()
   elseif InAnimation == self.UnHover then
     self:PlayAnimation(self.Normal)
   end

@@ -21,7 +21,16 @@ function FollowingChar:SetTargetPosition()
     local UIObjs = MissionIndicatorManager:GetIndicatorUIObjByQuestChainIdWithType(Avatar.TrackingQuestChainId, "Task")
     if not IsEmptyTable(UIObjs) then
       for _, v in pairs(UIObjs) do
-        self.TaskTargetPosition = v.TargetPointPos
+        if v.GuideInfoCache.PointType == "NpcBubble" and v.GuideInfoCache.PointName then
+          local TargetNpc = v.GameState:GetNpcInfo(tonumber(v.GuideInfoCache.PointName))
+          if TargetNpc then
+            self.TaskTargetPosition = TargetNpc:K2_GetActorLocation()
+          else
+            self.TaskTargetPosition = v.TargetPointPos
+          end
+        else
+          self.TaskTargetPosition = v.TargetPointPos
+        end
         return
       end
     end

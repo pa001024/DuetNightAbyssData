@@ -199,6 +199,7 @@ function M:SetReddot(IsNew, Upgradeable, OtherReddot)
       self.Reddot:SetReddotStyle(1)
       self.Reddot:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     elseif Upgradeable then
+      self.Reddot:SetReddotStyle(0)
       self.Reddot:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     else
       self.Reddot:SetVisibility(UIConst.VisibilityOp.Collapsed)

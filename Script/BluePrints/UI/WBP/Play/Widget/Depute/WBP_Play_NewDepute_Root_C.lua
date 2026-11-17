@@ -159,8 +159,8 @@ function M:HandleKeyDown(MyGeometry, InKeyEvent)
 end
 
 function M:OnDungeonsUpdate()
-  if self.Depute_WalnutUI then
-    self:RefreshDepute(self.Depute_WalnutUI, "Depute_Walnut")
+  if IsValid(self.WalnutUI) then
+    self:RefreshDepute(self.WalnutUI, "WalnutUI")
   end
 end
 

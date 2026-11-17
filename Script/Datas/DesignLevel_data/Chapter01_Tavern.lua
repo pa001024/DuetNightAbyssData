@@ -125,6 +125,11 @@ return {
       UnitType = "Mechanism",
       UnitId = 1
     },
+    ["331220223"] = {
+      CreatorId = 331220223,
+      UnitType = "Npc",
+      UnitId = 250064
+    },
     ["1220161"] = {
       CreatorId = 1220161,
       UnitType = "Mechanism",

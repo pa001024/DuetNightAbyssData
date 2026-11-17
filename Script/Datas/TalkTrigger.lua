@@ -601,6 +601,56 @@ return ReadOnly("TalkTrigger", {
     TalkTriggerId = 21004,
     TalkType = "Boss"
   },
+  [22001] = {
+    DialogueId = 60140601,
+    TalkTriggerId = 22001,
+    TalkType = "Boss"
+  },
+  [22002] = {
+    DialogueId = 60140602,
+    TalkTriggerId = 22002,
+    TalkType = "Boss"
+  },
+  [22003] = {
+    DialogueId = 60140603,
+    TalkTriggerId = 22003,
+    TalkType = "Boss"
+  },
+  [22004] = {
+    DialogueId = 60140604,
+    TalkTriggerId = 22004,
+    TalkType = "Boss"
+  },
+  [23001] = {
+    DialogueId = 60140701,
+    TalkTriggerId = 23001,
+    TalkType = "Boss"
+  },
+  [23002] = {
+    DialogueId = 60140702,
+    TalkTriggerId = 23002,
+    TalkType = "Boss"
+  },
+  [23003] = {
+    DialogueId = 60140703,
+    TalkTriggerId = 23003,
+    TalkType = "Boss"
+  },
+  [23004] = {
+    DialogueId = 60140704,
+    TalkTriggerId = 23004,
+    TalkType = "Boss"
+  },
+  [23005] = {
+    DialogueId = 60140705,
+    TalkTriggerId = 23005,
+    TalkType = "Boss"
+  },
+  [23006] = {
+    DialogueId = 60140706,
+    TalkTriggerId = 23006,
+    TalkType = "Boss"
+  },
   [100125] = {
     StoryLinePath = "Common/100125.story",
     TalkId = 100125,
@@ -5504,6 +5554,11 @@ return ReadOnly("TalkTrigger", {
     TalkId = 903201,
     TalkTriggerId = 903201
   },
+  [903203] = {
+    StoryLinePath = "TalkGossip/903203_Kajia.story",
+    TalkId = 903203,
+    TalkTriggerId = 903203
+  },
   [903301] = {
     StoryLinePath = "TalkGossip/903301_Eve.story",
     TalkId = 903301,
@@ -5663,6 +5718,11 @@ return ReadOnly("TalkTrigger", {
     StoryLinePath = "TalkGossip/LongIdleBubble/SPLiseBubble.story",
     TalkId = 910129,
     TalkTriggerId = 910129
+  },
+  [910130] = {
+    StoryLinePath = "TalkGossip/LongIdleBubble/KajiaBubble.story",
+    TalkId = 910130,
+    TalkTriggerId = 910130
   },
   [920101] = {
     StoryLinePath = "TalkGossip/EasterEggBubble/HeitaoDafu.story",
@@ -6158,6 +6218,21 @@ return ReadOnly("TalkTrigger", {
     StoryLinePath = "TalkGossip/EasterEggBubble/SPLiseAote.story",
     TalkId = 920206,
     TalkTriggerId = 920206
+  },
+  [920207] = {
+    StoryLinePath = "TalkGossip/EasterEggBubble/KajiaXier.story",
+    TalkId = 920207,
+    TalkTriggerId = 920207
+  },
+  [920208] = {
+    StoryLinePath = "TalkGossip/EasterEggBubble/KajiaFuluo.story",
+    TalkId = 920208,
+    TalkTriggerId = 920208
+  },
+  [920209] = {
+    StoryLinePath = "TalkGossip/EasterEggBubble/KajiaKami.story",
+    TalkId = 920209,
+    TalkTriggerId = 920209
   },
   [5010713] = {
     StoryLinePath = "Impression\\East02\\Inn_Gossip\\501071_Bubble.story",
@@ -8105,6 +8180,11 @@ return ReadOnly("TalkTrigger", {
   [12070305] = {
     DialogueId = 12070305,
     TalkTriggerId = 12070305,
+    TalkType = "Bubble"
+  },
+  [12080400] = {
+    DialogueId = 12080400,
+    TalkTriggerId = 12080400,
     TalkType = "Bubble"
   },
   [51013201] = {

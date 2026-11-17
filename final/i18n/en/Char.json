@@ -1646,6 +1646,14 @@
         "cd": 3,
         "实体": [
           {
+            "id": 110302,
+            "形状": {
+              "类型": "Sphere",
+              "Radius": 1000
+            },
+            "时长": 3
+          },
+          {
             "id": 110301,
             "形状": {
               "类型": "Sphere",
@@ -1925,8 +1933,25 @@
             "类型": "Buff",
             "icon": "Tuosi02_Off",
             "cd": 3,
-            "行为": "执行[ChangeModel];移除增益(110302)[每1秒消耗30神智, 每1秒执行技能效果(110323), 激活技能, 召唤武器, 禁用[重击, 滑行攻击]];移除增益(110303)[攻击上限315, 移动速度+0.5, Jump Speed+10%];移除增益(110331)[攻击上限315, 技能速度+30%];触发被动功能[解除变身](被动效果110301·BP_Tuosi_Passive)",
+            "行为": "执行[ChangeModel];移除增益(110302)[每1秒消耗30神智, 每1秒执行技能效果(110323), 激活技能, 召唤武器, 禁用[重击, 滑行攻击]];移除增益(110303)[攻击上限315, Movement Speed+50%, Jump Speed+10%];移除增益(110331)[攻击上限315, 技能速度+30%, 激活技能];触发被动功能[解除变身](被动效果110301·BP_Tuosi_Passive)",
             "名称": "Duo"
+          },
+          {
+            "id": 110322,
+            "类型": "DMG",
+            "icon": "Tuosi01_2",
+            "实体": [
+              {
+                "id": 110302,
+                "形状": {
+                  "类型": "Sphere",
+                  "Radius": 1000
+                },
+                "时长": 3
+              }
+            ],
+            "行为": "召唤实体(110302)",
+            "名称": "Fermata"
           }
         ],
         "行为": "执行[ChangeModel];附加增益(110302)[每1秒消耗30神智, 每1秒执行技能效果(110323), 激活技能, 召唤武器, 禁用[重击, 滑行攻击]];触发被动功能[变身增益](被动效果110301·BP_Tuosi_Passive);削减战姿30;Boss削韧1"
@@ -2066,7 +2091,7 @@
         "术语解释": {
           "Bestial Fury: Devotion": "While under [Bestial Fury: Devotion], continuously drains [Immersion] instead of Sanity to maintain the state. Increases Skill Speed, and boosts ATK based on the user's Max Sanity. \nWhile active, [Bestial Fury: Devotion] prevents [Immersion] gain from sustaining Beast Form."
         },
-        "行为": "被动效果(110301)(BP_Tuosi_Passive);增益(110304)[减伤25%];增益(110303)[攻击上限315, 移动速度+0.5, Jump Speed+10%];增益(110331)[攻击上限315, 技能速度+30%]"
+        "行为": "被动效果(110301)(BP_Tuosi_Passive);增益(110304)[减伤25%];增益(110303)[攻击上限315, Movement Speed+50%, Jump Speed+10%];增益(110331)[攻击上限315, 技能速度+30%, 激活技能]"
       },
       {
         "id": 110304,
@@ -5270,11 +5295,11 @@
             "类型": "Buff",
             "icon": "Suyi02_Off",
             "cd": 2,
-            "行为": "移除增益(150401)[移动速度+0.3, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];移除增益(150424)[激活技能];执行[ExecuteClientPassiveFunction];移除增益(150402);移除增益(150421);召唤实体(150421);召唤实体(150422)",
+            "行为": "移除增益(150401)[Movement Speed+30%, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];移除增益(150424)[激活技能];执行[ExecuteClientPassiveFunction];移除增益(150402);移除增益(150421);召唤实体(150421);召唤实体(150422)",
             "名称": "Soar"
           }
         ],
-        "行为": "附加增益(150401)[移动速度+0.3, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];执行[AddBullet];执行[ChargeBullet];移除增益(150410);附加增益(150410)"
+        "行为": "附加增益(150401)[Movement Speed+30%, 每5秒执行技能效果(150472), 激活技能, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击], 霸体, 防抓取, 移除时执行技能效果(150423)];执行[AddBullet];执行[ChargeBullet];移除增益(150410);附加增益(150410)"
       },
       {
         "id": 150403,
@@ -5800,7 +5825,7 @@
         "术语解释": {
           "Incandescence": "Increases Weapon DMG."
         },
-        "行为": "附加增益(160101)[Damage Dealt+#1](持续12秒);获得护盾;附加增益(160104)[Weapon CRIT Chance+54%, Damage Dealt+#1, 驱散增益(160101)](持续12秒);造成角色攻击702.0%的伤害(技能/终结技);削减战姿150;召唤实体(160103)"
+        "行为": "附加增益(160101)[Weapon DMG Dealt+#1](持续12秒);获得护盾;附加增益(160104)[Weapon CRIT Chance+54%, Weapon DMG Dealt+#1, 驱散增益(160101)](持续12秒);造成角色攻击702.0%的伤害(技能/终结技);削减战姿150;召唤实体(160103)"
       },
       {
         "id": 160103,
@@ -6608,6 +6633,7 @@
             "tag": [
               "技能",
               "ShuimuSummonAttack",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15,
@@ -7093,6 +7119,7 @@
             ],
             "tag": [
               "技能",
+              "Summon",
               "召唤物"
             ],
             "削韧": 5
@@ -7128,6 +7155,7 @@
             ],
             "tag": [
               "技能",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15
@@ -7260,6 +7288,7 @@
             ],
             "tag": [
               "技能",
+              "Summon",
               "召唤物"
             ],
             "削韧": 120,
@@ -7444,7 +7473,8 @@
             "影响": "技能威力",
             "值": 9.52,
             "tag": [
-              "技能"
+              "技能",
+              "Summon"
             ],
             "削韧": 100
           },
@@ -8258,6 +8288,7 @@
             "tag": [
               "技能",
               "Zhangyu",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15,
@@ -8373,6 +8404,7 @@
             "tag": [
               "技能",
               "Zhangyu",
+              "Summon",
               "召唤物"
             ],
             "削韧": 15,
@@ -10889,7 +10921,7 @@
             "类型": "Buff",
             "icon": "Falu01_Off",
             "cd": 2,
-            "行为": "移除增益(310411)[移动速度+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];造成目标最大生命55%的火属性伤害(技能/战技);削减战姿35",
+            "行为": "移除增益(310411)[Movement Speed+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];造成目标最大生命55%的火属性伤害(技能/战技);削减战姿35",
             "名称": "Ambush"
           },
           {
@@ -10899,7 +10931,7 @@
             "行为": "召唤实体(310411);移除实体(310411)"
           }
         ],
-        "行为": "附加增益(310411)[移动速度+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];触发被动功能[法露茜战技开启](被动效果310401·BP_Falu_Passive)"
+        "行为": "附加增益(310411)[Movement Speed+#1, 每1秒消耗10神智, 激活技能, 禁用[普攻, 下落攻击, 重击, 射击, 蓄力射击, 装填, 滑行攻击], 霸体];触发被动功能[法露茜战技开启](被动效果310401·BP_Falu_Passive)"
       },
       {
         "id": 310402,
@@ -12307,12 +12339,30 @@
     "icon": "Kajia",
     "名称": "Katya",
     "版本": "1.8",
-    "别名": "（待包装）",
+    "别名": "Beast-King of the Rabble",
+    "出生地": "Hyperborean Empire",
+    "势力": "The Forsakens",
+    "生日": "12-08",
+    "中文CV": "闫夜桥",
+    "日文CV": "長谷川育美",
+    "英文CV": "Holly Earl",
+    "韩文CV": "민아",
     "阵营": "The Forsakens",
     "属性": "火",
     "精通": [
-      "Greatsword",
-      "Dual Pistols"
+      "Whipblade",
+      "Pistol"
+    ],
+    "额外精通": [
+      "Sword",
+      "Polearm",
+      "Dual Blades",
+      "Katana"
+    ],
+    "标签": [
+      "DPS",
+      "Skill DMG",
+      "Support"
     ],
     "特质": [
       {
@@ -12337,16 +12387,53 @@
         ]
       }
     ],
-    "基础攻击": 21,
-    "基础生命": 83,
-    "基础防御": 264,
-    "基础护盾": 83,
-    "基础神智": 160,
-    "突破": [],
+    "基础攻击": 26,
+    "基础生命": 80,
+    "基础防御": 265,
+    "基础护盾": 80,
+    "基础神智": 200,
+    "加成": {
+      "ATK": 0.5,
+      "Weapon Multishot": 0.375
+    },
+    "突破": [
+      {
+        "Coin": 4160,
+        "Damaged Sal Volatile": 10,
+        "Flame Lizard Scale": 5
+      },
+      {
+        "Coin": 8320,
+        "Fuel Reagent": 5,
+        "Everbright Flame": 7
+      },
+      {
+        "Coin": 13040,
+        "Fuel Reagent": 10,
+        "Everbright Flame": 15
+      },
+      {
+        "Coin": 27760,
+        "Fuel Reagent": 20,
+        "Fire-Tempered Shackles": 6
+      },
+      {
+        "Coin": 65280,
+        "Fuel Reagent": 40,
+        "Fire-Tempered Shackles": 12
+      },
+      {
+        "Coin": 194400,
+        "Fuel Reagent": 80,
+        "Fire-Tempered Shackles": 25
+      }
+    ],
     "技能": [
       {
         "id": 320301,
+        "名称": "Today's Surprise!",
         "类型": "DMG",
+        "描述": "Throws a bomb forward that bounces once before exploding. It deals Pyro Damage to enemies in its path and whenever it bounces or explodes.\nIf [Kitty Cannons] are active and more than 20 metres away from Katya, using [Today's Surprise!] recreates a [Kitty Cannon] at her current location.",
         "icon": "Kajia01",
         "实体": [
           {
@@ -12358,38 +12445,529 @@
             "时长": 4
           }
         ],
-        "行为": "召唤实体(320301)"
-      },
-      {
-        "id": 320311,
-        "类型": "DMG",
-        "icon": "Kajia01",
-        "实体": [
+        "字段": [
           {
-            "id": 320301,
-            "形状": {
-              "类型": "Sphere",
-              "Radius": 10
-            },
-            "时长": 4
+            "名称": "Sanity Cost",
+            "影响": "技能效益",
+            "值": 24,
+            "格式": "{}"
+          },
+          {
+            "名称": "Bounce DMG",
+            "影响": "技能威力",
+            "值": [
+              0.991,
+              1.212,
+              1.433,
+              1.654,
+              1.875,
+              2.096,
+              2.317,
+              2.538,
+              2.759,
+              2.98,
+              3.201,
+              3.422
+            ],
+            "tag": [
+              "技能",
+              "战技"
+            ],
+            "削韧": 100,
+            "Boss削韧": 5
+          },
+          {
+            "名称": "Bounce DMG Range",
+            "影响": "技能范围",
+            "值": 3,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Explosion DMG",
+            "影响": "技能威力",
+            "值": [
+              3.974,
+              4.858,
+              5.742,
+              6.626,
+              7.51,
+              8.394,
+              9.278,
+              10.162,
+              11.046,
+              11.93,
+              12.814,
+              13.698
+            ],
+            "tag": [
+              "技能",
+              "战技"
+            ],
+            "削韧": 100,
+            "Boss削韧": 15
+          },
+          {
+            "名称": "Explosion DMG Range",
+            "影响": "技能范围",
+            "值": 6,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Collision DMG",
+            "影响": "技能威力",
+            "值": [
+              0.206,
+              0.252,
+              0.298,
+              0.344,
+              0.39,
+              0.436,
+              0.482,
+              0.528,
+              0.574,
+              0.62,
+              0.666,
+              0.712
+            ],
+            "tag": [
+              "技能",
+              "战技"
+            ],
+            "削韧": 5
+          }
+        ],
+        "升级": [
+          {
+            "Coin": 1400,
+            "Damaged Sal Volatile": 3,
+            "Fuel Reagent": 1
+          },
+          {
+            "Coin": 2600,
+            "Damaged Sal Volatile": 6,
+            "Fuel Reagent": 2
+          },
+          {
+            "Coin": 3200,
+            "Damaged Sal Volatile": 9,
+            "Fuel Reagent": 3,
+            "Luno Memento": 4
+          },
+          {
+            "Coin": 7300,
+            "Damaged Sal Volatile": 15,
+            "Fuel Reagent": 5,
+            "Luno Memento": 6
+          },
+          {
+            "Coin": 9000,
+            "Damaged Sal Volatile": 30,
+            "Fuel Reagent": 10,
+            "Luno Memento": 8
+          },
+          {
+            "Coin": 30000,
+            "Luno Memento": 10,
+            "Sacred Candle": 6,
+            "Ring of Escaped Entropy": 1
+          },
+          {
+            "Coin": 47000,
+            "Luno Memento": 10,
+            "Sacred Candle": 8,
+            "Ring of Escaped Entropy": 1
+          },
+          {
+            "Coin": 90000,
+            "Serum Syringe": 1,
+            "Ring of Escaped Entropy": 2,
+            "Twilight Tread": 1
+          },
+          {
+            "Coin": 170000,
+            "Serum Syringe": 2,
+            "Ring of Escaped Entropy": 2,
+            "Twilight Tread": 1
           }
         ],
         "行为": "召唤实体(320301)"
       },
       {
         "id": 320302,
+        "名称": "Ready, Aim, Meow!",
         "类型": "DMG",
-        "icon": "",
-        "行为": "触发被动功能[SaveSummonLoc](被动效果320301·BP_Kajia_Passive);召唤单位(320301)"
+        "描述": "Summons 3 small [Kitty Cannons] in front of her to assist in combat.\n[Kitty Cannons] continuously consume Sanity and [Destructive Inspiration] while active. The [Kitty Cannons] are recalled when Sanity drops to 0 or when you press and hold the Ultimate Skill button.\nWhile [Destructive Inspiration] is above 0, [Kitty Cannons] gain a damage bonus.\n[Kitty Cannons] have three attack modes: [Rapid Fire Mode], [Piercing Mode], and [Bombardment Mode]. Press the Ultimate Skill button to switch between modes. Each mode grants different buffs to Katya and her allies.",
+        "icon": "Kajia02_On",
+        "cd": 2,
+        "字段": [
+          {
+            "名称": "Sanity Cost",
+            "影响": "技能效益",
+            "值": 20,
+            "格式": "{}"
+          },
+          {
+            "名称": "Sanity Cost per second",
+            "影响": "技能效益,技能耐久",
+            "值": 20,
+            "格式": "{}"
+          },
+          {
+            "名称": "[Destructive Inspiration] Cost per Second",
+            "值": 20,
+            "格式": "{}"
+          },
+          {
+            "名称": "[Rapid Fire Mode] DMG",
+            "影响": "技能威力",
+            "值": [
+              2.057,
+              2.514,
+              2.971,
+              3.428,
+              3.885,
+              4.342,
+              4.799,
+              5.256,
+              5.713,
+              6.17,
+              6.627,
+              7.084
+            ],
+            "tag": [
+              "技能",
+              "终结技",
+              "KajiaPaotai"
+            ],
+            "削韧": 3
+          },
+          {
+            "名称": "[Rapid Fire Mode] Skill SPD Boost",
+            "值": [
+              0.206,
+              0.252,
+              0.298,
+              0.344,
+              0.39,
+              0.436,
+              0.482,
+              0.528,
+              0.574,
+              0.62,
+              0.666,
+              0.712
+            ]
+          },
+          {
+            "名称": "[Piercing Mode] DMG",
+            "影响": "技能威力",
+            "值": [
+              6.288,
+              7.686,
+              9.084,
+              10.482,
+              11.88,
+              13.278,
+              14.676,
+              16.074,
+              17.472,
+              18.87,
+              20.268,
+              21.666
+            ],
+            "tag": [
+              "技能",
+              "终结技",
+              "KajiaPaotai"
+            ],
+            "削韧": 100,
+            "Boss削韧": 15
+          },
+          {
+            "名称": "[Rapid Fire Mode] ATK SPD Boost",
+            "值": [
+              0.348,
+              0.426,
+              0.504,
+              0.582,
+              0.66,
+              0.738,
+              0.816,
+              0.894,
+              0.972,
+              1.05,
+              1.128,
+              1.206
+            ]
+          },
+          {
+            "名称": "[Bombardment Mode] DMG",
+            "影响": "技能威力",
+            "值": [
+              3.818,
+              4.666,
+              5.514,
+              6.362,
+              7.21,
+              8.058,
+              8.906,
+              9.754,
+              10.602,
+              11.45,
+              12.298,
+              13.146
+            ],
+            "tag": [
+              "技能",
+              "终结技",
+              "KajiaPaotai"
+            ],
+            "削韧": 100,
+            "Boss削韧": 12
+          },
+          {
+            "名称": "[Bombardment Mode] DMG Range",
+            "影响": "技能范围",
+            "值": 6,
+            "格式": "{}m"
+          },
+          {
+            "名称": "Pyro DMG Boost from [Bombardment Mode] ",
+            "值": [
+              0.318,
+              0.336,
+              0.354,
+              0.372,
+              0.39,
+              0.408,
+              0.426,
+              0.444,
+              0.462,
+              0.48,
+              0.498,
+              0.516
+            ]
+          },
+          {
+            "名称": "DMG Boost from [Destructive Inspiration]",
+            "值": [
+              0.204,
+              0.248,
+              0.292,
+              0.336,
+              0.38,
+              0.424,
+              0.468,
+              0.512,
+              0.556,
+              0.6,
+              0.644,
+              0.688
+            ]
+          }
+        ],
+        "升级": [
+          {
+            "Coin": 1400,
+            "Damaged Sal Volatile": 3,
+            "Fuel Reagent": 1
+          },
+          {
+            "Coin": 2600,
+            "Damaged Sal Volatile": 6,
+            "Fuel Reagent": 2
+          },
+          {
+            "Coin": 3200,
+            "Damaged Sal Volatile": 9,
+            "Fuel Reagent": 3,
+            "Luno Memento": 4
+          },
+          {
+            "Coin": 7300,
+            "Damaged Sal Volatile": 15,
+            "Fuel Reagent": 5,
+            "Luno Memento": 6
+          },
+          {
+            "Coin": 9000,
+            "Damaged Sal Volatile": 30,
+            "Fuel Reagent": 10,
+            "Luno Memento": 8
+          },
+          {
+            "Coin": 30000,
+            "Luno Memento": 10,
+            "Sacred Candle": 6,
+            "Ring of Escaped Entropy": 1
+          },
+          {
+            "Coin": 47000,
+            "Luno Memento": 10,
+            "Sacred Candle": 8,
+            "Ring of Escaped Entropy": 1
+          },
+          {
+            "Coin": 90000,
+            "Serum Syringe": 1,
+            "Ring of Escaped Entropy": 2,
+            "Twilight Tread": 1
+          },
+          {
+            "Coin": 170000,
+            "Serum Syringe": 2,
+            "Ring of Escaped Entropy": 2,
+            "Twilight Tread": 1
+          }
+        ],
+        "术语解释": {
+          "Rapid Fire Mode": "Continuously fires small projectiles that deal damage to enemies hit. This mode grants a Skill SPD Boost.",
+          "Piercing Mode": "Fires 1 piercing projectile that passes through enemies hit, dealing DMG. This mode grants an ATK SPD Boost.",
+          "Bombardment Mode": "Fires 1 bomb that explodes upon hitting an enemy or the ground, dealing damage to nearby enemies. This mode grants a Pyro DMG Boost."
+        },
+        "子技能": [
+          {
+            "id": 320352,
+            "类型": "",
+            "icon": "",
+            "cd": 2,
+            "名称": "Rapid Fire Mode"
+          },
+          {
+            "id": 320362,
+            "类型": "DMG",
+            "icon": "Kajia02_Off",
+            "cd": 0.5,
+            "名称": "Piercing Mode"
+          }
+        ],
+        "行为": "触发被动功能[SaveSummonLoc](被动效果320301·BP_Kajia_Passive);召唤单位(320301);召唤单位(320302);附加增益(320301)[每1秒消耗20神智, 每1秒消耗20神智, 激活技能];附加增益(320351)[驱散增益(320353, 320355)]"
       },
       {
         "id": 320303,
+        "名称": "Love at First Mark!",
         "类型": "Passive",
-        "icon": "ExtraPassive",
+        "描述": "Katya can hold up to 600 [Destructive Inspiration]. Each use of [Today's Surprise!] grants 30 [Destructive Inspiration].\nWhen Katya's [Kitty Cannons] deal damage to enemies, they apply 1 [Ashen Mark] to the target. When enemies with [Ashen Mark] takes Pyro DMG from Katya's allies, [Ashen Mark] triggers, dealing 1 instance of DMG from Katya. After [Ashen Mark] is triggered, it cannot be reapplied to the same enemy for 2s.",
+        "icon": "Kajia03",
+        "字段": [
+          {
+            "名称": "[Ashen Mark] DMG",
+            "影响": "技能威力",
+            "值": [
+              5.029,
+              6.148,
+              7.267,
+              8.386,
+              9.505,
+              10.624,
+              11.743,
+              12.862,
+              13.981,
+              15.1,
+              16.219,
+              17.338
+            ],
+            "tag": [
+              "技能"
+            ],
+            "削韧": 20
+          }
+        ],
+        "升级": [
+          {
+            "Coin": 1400,
+            "Damaged Sal Volatile": 3,
+            "Fuel Reagent": 1
+          },
+          {
+            "Coin": 2600,
+            "Damaged Sal Volatile": 6,
+            "Fuel Reagent": 2
+          },
+          {
+            "Coin": 3200,
+            "Damaged Sal Volatile": 9,
+            "Fuel Reagent": 3,
+            "Luno Memento": 4
+          },
+          {
+            "Coin": 7300,
+            "Damaged Sal Volatile": 15,
+            "Fuel Reagent": 5,
+            "Luno Memento": 6
+          },
+          {
+            "Coin": 9000,
+            "Damaged Sal Volatile": 30,
+            "Fuel Reagent": 10,
+            "Luno Memento": 8
+          },
+          {
+            "Coin": 30000,
+            "Luno Memento": 10,
+            "Sacred Candle": 6,
+            "Ring of Escaped Entropy": 1
+          },
+          {
+            "Coin": 47000,
+            "Luno Memento": 10,
+            "Sacred Candle": 8,
+            "Ring of Escaped Entropy": 1
+          },
+          {
+            "Coin": 90000,
+            "Serum Syringe": 1,
+            "Ring of Escaped Entropy": 2,
+            "Twilight Tread": 1
+          },
+          {
+            "Coin": 170000,
+            "Serum Syringe": 2,
+            "Ring of Escaped Entropy": 2,
+            "Twilight Tread": 1
+          }
+        ],
         "行为": "被动效果(320301)(BP_Kajia_Passive)"
+      },
+      {
+        "id": 320304,
+        "名称": "It's on Fire!",
+        "类型": "Support",
+        "描述": "When Katya's skills deal damage, they have a chance to apply a Pyro bonus effect to the target based on the ranged weapon's trigger probability.",
+        "icon": "ExtraPassive",
+        "字段": [
+          {
+            "名称": "Effect Trigger Probability",
+            "值": 1,
+            "格式": "{%}Ranged Weapon Trigger Probability"
+          }
+        ]
+      },
+      {
+        "id": 100004,
+        "名称": "Novelty",
+        "类型": "Support",
+        "描述": "[Available only when deployed as a Combat Partner]\nIncreases Skill DMG for the user and allies.",
+        "icon": "PhantomPassive",
+        "字段": [
+          {
+            "名称": "Skill DMG Boost",
+            "值": 0.1
+          }
+        ],
+        "行为": "被动效果(100004)(BP_Common_PhantomPassive)"
       }
     ],
-    "碎片": 1003203
+    "溯源": [
+      "Starts with 300 [Destructive Inspiration]. When a weapon attack triggers an elemental bonus effect, gains 2 [Destructive Inspiration].",
+      "Increases Skill DMG by [Multishot] × 6% (independent), up to 30%.",
+      "[Today's Surprise!] Level +2; [Love at First Mark!] Level +1.",
+      "When [Ashen Mark] triggers, the marked target gains 1 stack of [Pyro Disruption].",
+      "[Ready, Aim, Meow!] Level +2; [Love at First Mark!] Level +1.",
+      "When [Destructive Inspiration] exceeds 300, Katya gains 50% PEN stats."
+    ],
+    "碎片": 1003203,
+    "专武": 20105
   },
   {
     "id": 3301,
@@ -13358,7 +13936,7 @@
             "名称": "Electro Surge"
           }
         ],
-        "行为": "附加增益(410111)[每1秒消耗20神智, 激活技能];附加增益(410123)[移动速度+0.25, 滑移速度+0.25, Helix Leap Speed+25%, Jump Speed+25%];造成角色攻击413.0%的伤害(技能/终结技);削减战姿90"
+        "行为": "附加增益(410111)[每1秒消耗20神智, 激活技能];附加增益(410123)[Movement Speed+25%, 滑移速度+0.25, Helix Leap Speed+25%, Jump Speed+25%];造成角色攻击413.0%的伤害(技能/终结技);削减战姿90"
       },
       {
         "id": 410103,
@@ -14656,18 +15234,18 @@
             "id": 410325,
             "类型": "",
             "icon": "SPLise02_Off",
-            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 替换动作, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
+            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347, 410372)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
             "名称": "Deadeye Domain"
           },
           {
             "id": 410326,
             "类型": "",
             "icon": "SPLise02_Off",
-            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 替换动作, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
+            "行为": "移除增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];移除增益(410321)[激活技能, 召唤武器];移除增益(410323)[激活技能, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347, 410372)];移除增益(410324)[激活技能, 驱散增益(410323, 410327)];移除增益(410327)",
             "名称": "Steady Aim"
           }
         ],
-        "行为": "附加增益(410321)[激活技能, 召唤武器];附加增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];附加增益(410323)[激活技能, 替换动作, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347)]"
+        "行为": "附加增益(410321)[激活技能, 召唤武器];附加增益(410322)[每0.2秒执行技能效果(410326), 移除时执行技能效果(410325, 410344)];附加增益(410323)[激活技能, 禁用[下落攻击, 重击, 蓄力射击, 滑行攻击], 霸体, 防抓取, 驱散增益(410324), 移除时执行技能效果(410347, 410372)]"
       },
       {
         "id": 410303,
@@ -15082,7 +15660,7 @@
           "Wyrmcall Clouds": "Spawns [Raging Thunders] at targets struck by [Starlight Descent] or [Starstorm Descent], dealing Electro AoE Damage. A maximum of 5 targets can be selected.",
           "Starstorm Descent": "Consumes all [Reverse Scales] to grant a Damage Dealt Increase to self.\n Then plunges at high speed, dealing Electro AoE Damage on impact. Counts as a Plunging Attack from a melee weapon. While in [Xuanjiao Manifest], also triggers [Wyrmcall Clouds]."
         },
-        "行为": "附加增益(420111)[激活技能];附加2层增益(420114);削减战姿33;Boss削韧30"
+        "行为": "附加增益(420111)[激活技能];附加增益(420114);削减战姿33;Boss削韧30"
       },
       {
         "id": 420102,
@@ -19111,10 +19689,11 @@
             "id": 540222,
             "类型": "",
             "icon": "",
+            "行为": "触发被动功能[RealOnStage](被动效果540201)",
             "名称": "齐颂之诗(待包装)"
           }
         ],
-        "行为": "移除;延迟3秒后附加增益(540221)[激活技能, 移除时执行技能效果(540228)](持续16秒);延迟0.5秒后附加增益(540201)[每1秒消耗10神智, 激活技能, 替换动作, 启用飞行, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击, 普攻]]"
+        "行为": "移除;延迟1.8秒后附加增益(540221)[激活技能, 移除时执行技能效果(540228)](持续16秒);移除增益(540201)[每1秒消耗10神智, 激活技能, 替换动作, 启用飞行, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击, 普攻]];延迟0.5秒后附加增益(540201)[每1秒消耗10神智, 激活技能, 替换动作, 启用飞行, 召唤武器, 禁用[下落攻击, 重击, 滑行攻击, 普攻]]"
       },
       {
         "id": 540203,

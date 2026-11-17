@@ -3,6 +3,8 @@ local BaseTypes = require("BluePrints.Client.CustomTypes.BaseTypes")
 local CustomTypes = require("BluePrints.Client.CustomTypes.CustomTypes")
 local prop = require("NetworkEngine.Common.Prop")
 local FormatProperties = require("NetworkEngine.Common.Assemble").FormatProperties
+local DNASeasonAffixDumpUtils = require("BluePrints.Client.DNASeasonAffixDumpUtils")
+local DNASeasonUtils = require("Utils.DNASeasonUtils")
 local Char = Class("Char", CustomTypes.CustomAttr)
 Char.__Props__ = {
   Uuid = prop.prop("ObjId", "client save"),
@@ -451,6 +453,7 @@ end
 function Char:BattleDump(Avatar, ExtraInfo)
   local ExtraInfo = ExtraInfo or {}
   AvatarUtils:InitModInfo(Avatar, ExtraInfo, self)
+  DNASeasonAffixDumpUtils.InitInfo(Avatar, ExtraInfo)
   local Result = {
     RoleId = self.RoleId,
     Level = self.Level,
@@ -461,6 +464,7 @@ function Char:BattleDump(Avatar, ExtraInfo)
     SkillInfos = self:DumpSkillInfos(Avatar, ExtraInfo),
     SkillTreeInfos = self:DumpSkillTreeInfos(Avatar, ExtraInfo),
     ModPassives = self:DumpPassiveEffects(Avatar, ExtraInfo),
+    DNASeasonAffixes = DNASeasonAffixDumpUtils.DumpAffixes(ExtraInfo),
     ReplaceAttrs = self:DumpBattleAttr(Avatar, ExtraInfo),
     AppearanceSuit = self:DumpAppearanceSuit(Avatar),
     ModData = AvatarUtils:DumpModData(ExtraInfo),
@@ -892,7 +896,8 @@ function Char:DumpBattleAttr(Avatar, ExtraInfo)
     ModRateValues = ModRateValues,
     ModAddValues = ModAddValues,
     ModMultiplier = ModMultiplier,
-    TotalValues = TotalValues
+    TotalValues = TotalValues,
+    DNASeasonTalent = DNASeasonUtils.DumpDNASeasonTalentAttrs(Avatar)
   }
   return BattleAttrs
 end

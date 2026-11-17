@@ -65,6 +65,8 @@ function Component:OnEnterHardBoss(HardBossId, DifficultyId)
   if IsStandAlone(GWorld.GameInstance) then
     local GameMode = UE.UGameplayStatics.GetGameMode(GWorld.GameInstance)
     GameMode.EMGameState:SetInHardBossValue(true)
+    local DungeonName = GText(DataMgr.HardBossMain[HardBossId].HardBossName)
+    UE4.UEMTaskbarRewardLibrary.SendTaskbarDungeonStatus(0, "enter", DungeonName)
     self:PreEnterHardBoss(GameMode)
     GameMode:InitHardBoss(HardBossId, DifficultyId)
   end
@@ -76,6 +78,8 @@ function Component:OnFinishHardBoss(CurrentHardBossInfo, IsWin, Rewards, CostTim
     local GameMode = UE.UGameplayStatics.GetGameMode(GWorld.GameInstance)
     if GameMode.QuitHardBoss then
       GameMode:QuitHardBoss()
+      local DungeonName = GText(DataMgr.HardBossMain[CurrentHardBossInfo.HardBossId].HardBossName)
+      UE4.UEMTaskbarRewardLibrary.SendTaskbarDungeonStatus(0, "complete", DungeonName)
       GWorld.GameInstance:PushLogicServerCallbackInfo(IsWin, CurrentHardBossInfo, Rewards, nil, CostTime)
     end
   end

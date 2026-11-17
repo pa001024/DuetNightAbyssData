@@ -371,5 +371,76 @@ return ReadOnly("SiftDimens", {
       "UI_PetEntry_Title30"
     },
     Title = "Pet_Filter_Title4"
+  },
+  [100701] = {
+    Id = 100701,
+    SelectionDatas = {
+      "1",
+      "2",
+      "4",
+      "10"
+    },
+    SelectionField = T.RT_2,
+    SelectionText = {
+      "UI_DNASeasonEquip_Rarity1",
+      "UI_DNASeasonEquip_Rarity3",
+      "UI_DNASeasonEquip_Rarity5",
+      "UI_DNASeasonEquip_Rarity10"
+    },
+    Title = "DNASeasonEquip_Filter_Title1"
+  },
+  [100702] = {
+    Id = 100702,
+    SelectionDatas = {
+      "5",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50"
+    },
+    SelectionField = {"EquipPower"},
+    SelectionText = {
+      "DNASeasonEquip_Filter_Data1",
+      "DNASeasonEquip_Filter_Data2",
+      "DNASeasonEquip_Filter_Data3",
+      "DNASeasonEquip_Filter_Data4",
+      "DNASeasonEquip_Filter_Data5",
+      "DNASeasonEquip_Filter_Data6",
+      "DNASeasonEquip_Filter_Data7",
+      "DNASeasonEquip_Filter_Data8",
+      "DNASeasonEquip_Filter_Data9",
+      "DNASeasonEquip_Filter_Data10"
+    },
+    Title = "DNASeasonEquip_Filter_Title3"
+  },
+  [100703] = {
+    IconPaths = {
+      "nil",
+      "/Game/UI/Texture/Static/Atlas/Season/Tips/T_Season_Tips_Point_02",
+      "/Game/UI/Texture/Static/Atlas/Season/Tips/T_Season_Tips_Point_02",
+      "/Game/UI/Texture/Static/Atlas/Season/Tips/T_Season_Tips_Point_02"
+    },
+    Id = 100703,
+    SelectionDatas = {
+      "1",
+      "2",
+      "3",
+      "4"
+    },
+    SelectionField = {
+      "AncientAffixCount"
+    },
+    SelectionText = {
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    },
+    Title = "DNASeasonEquip_Filter_Title2"
   }
 })

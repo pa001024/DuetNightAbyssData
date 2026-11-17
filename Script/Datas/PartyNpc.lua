@@ -394,12 +394,33 @@ return ReadOnly("PartyNpc", {
     UnitId = 993202,
     bEnableParty = true
   },
+  [3203] = {
+    AvatarIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar_Icon/T_Icon_Kajia.T_Icon_Kajia'",
+    CameraBlendCurve = "easeInOutQuad",
+    CharId = 3203,
+    MainCameraName = "Kajia_Main",
+    NpcSeatKey = "19",
+    PartyTopicList = {
+      320301,
+      320302,
+      320303
+    },
+    ReverseActionId = "Sit03_End",
+    SeatPointName = "EntrySeatPoint_Kajia",
+    SwitchCameraName = "Kajia_Main",
+    TalkActionId = "Sit03_Start",
+    TopicCameraName = "Kajia_Topic",
+    TopicSeatPointName = "SeatPoint_Girl",
+    TopicUnitId = 93203,
+    UnitId = 993203,
+    bEnableParty = true
+  },
   [3301] = {
     AvatarIconPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar_Icon/T_Icon_Maer.T_Icon_Maer'",
     CameraBlendCurve = "easeInOutQuad",
     CharId = 3301,
     MainCameraName = "Maer_Main",
-    NpcSeatKey = "19",
+    NpcSeatKey = "20",
     PartyTopicList = {
       330101,
       330102,
@@ -421,7 +442,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 4101,
     MainCameraName = "Lise_Main",
-    NpcSeatKey = "20",
+    NpcSeatKey = "21",
     PartyTopicList = {
       410101,
       410102,
@@ -442,7 +463,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 4102,
     MainCameraName = "Zhiliu_Main",
-    NpcSeatKey = "21",
+    NpcSeatKey = "22",
     PartyTopicList = {
       410201,
       410202,
@@ -464,7 +485,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 4201,
     MainCameraName = "Yuming_Main",
-    NpcSeatKey = "22",
+    NpcSeatKey = "23",
     PartyTopicList = {
       420101,
       420102,
@@ -486,7 +507,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 4202,
     MainCameraName = "Landi_Main",
-    NpcSeatKey = "23",
+    NpcSeatKey = "24",
     PartyTopicList = {
       420201,
       420202,
@@ -509,7 +530,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 4301,
     MainCameraName = "Xibi_Main",
-    NpcSeatKey = "24",
+    NpcSeatKey = "25",
     PartyTopicList = {
       430101,
       430102,
@@ -530,7 +551,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 5101,
     MainCameraName = "Songlu_Main",
-    NpcSeatKey = "28",
+    NpcSeatKey = "29",
     PartyTopicList = {
       510101,
       510102,
@@ -553,7 +574,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 5102,
     MainCameraName = "Aote_Main",
-    NpcSeatKey = "25",
+    NpcSeatKey = "26",
     PartyTopicList = {
       510201,
       510202,
@@ -575,7 +596,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 5301,
     MainCameraName = "Saiqi_Main",
-    NpcSeatKey = "26",
+    NpcSeatKey = "27",
     PartyTopicList = {
       530101,
       530102,
@@ -596,7 +617,7 @@ return ReadOnly("PartyNpc", {
     CameraBlendCurve = "easeInOutQuad",
     CharId = 5401,
     MainCameraName = "Dafu_Main",
-    NpcSeatKey = "27",
+    NpcSeatKey = "28",
     PartyTopicList = {
       540101,
       540102,

@@ -68,6 +68,12 @@ function BP_PassiveEffectBase_C:SetPassiveEffectsReady()
   self:CheckInitSuccess()
 end
 
+function BP_PassiveEffectBase_C:ReceiveEndPlay(EndPlayReason)
+  if self.PassiveLogic and type(self.PassiveLogic.EndPlay) == "function" then
+    self.PassiveLogic.EndPlay(self, EndPlayReason)
+  end
+end
+
 function BP_PassiveEffectBase_C:CheckInitSuccess()
   if not IsValid(self.SavedPassiveOwner) then
     return

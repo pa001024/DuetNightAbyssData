@@ -35,9 +35,10 @@ end
 
 function M:InitSquad()
   self:RequestCachedSquadInfo()
-  if not (not self.CachedSquadInfo or self:IsEmptySquadInfo(self.CachedSquadInfo[self.PresetIndex])) or self.IsSharedSquad then
+  local SquadInfo = self.CachedSquadInfo and self.CachedSquadInfo[self.PresetIndex]
+  if not (not self.CachedSquadInfo or self:IsEmptySquadInfo(SquadInfo)) or self.IsSharedSquad then
     self.WS_Type:SetActiveWidgetIndex(0)
-    self:RefreshList(self.CachedSquadInfo[self.PresetIndex], 1)
+    self:RefreshList(SquadInfo or {}, 1)
     if self.IsSharedSquad then
       if self.IsEditing then
         self.WS_Btn:SetActiveWidgetIndex(2)
@@ -100,13 +101,13 @@ function M:RequestCachedSquadInfo()
     return
   end
   if not self.IsSharedSquad then
-    if Avatar.AutoChess and Avatar.AutoChess.Squads == nil then
+    if not Avatar.AutoChess or Avatar.AutoChess.Squads == nil then
       DebugPrint("@@@AutoChessPreset no AutoChess GetSquadInfo")
       return
     end
     self.CachedSquadInfo = Avatar.AutoChess.Squads
   else
-    if Avatar.AutoChess and nil == Avatar.AutoChess.SharedSquads then
+    if not Avatar.AutoChess or nil == Avatar.AutoChess.SharedSquads then
       DebugPrint("@@@AutoChessPreset no AutoChess GetSharedSquadInfo")
       return
     end

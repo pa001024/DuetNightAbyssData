@@ -379,680 +379,700 @@ T.RT_94 = {
   Location = T.RT_93
 }
 T.RT_95 = {
+  Player_Part_Head = T.RT_94
+}
+T.RT_96 = {
   0,
   2,
   0.2
 }
-T.RT_96 = {
+T.RT_97 = {
   1,
   1.1,
   1.1
 }
-T.RT_97 = {
-  Location = T.RT_95,
-  scale = T.RT_96
-}
 T.RT_98 = {
-  Player_Part_Nose = T.RT_97
+  Location = T.RT_96,
+  scale = T.RT_97
 }
 T.RT_99 = {
+  Player_Part_Nose = T.RT_98
+}
+T.RT_100 = {
   0,
   1,
   0.5
 }
-T.RT_100 = {
+T.RT_101 = {
   2,
   2,
   0
 }
-T.RT_101 = {
-  Location = T.RT_100
-}
 T.RT_102 = {
-  Player_Part_Head_L = T.RT_101
+  Location = T.RT_101
 }
 T.RT_103 = {
+  Player_Part_Head_L = T.RT_102
+}
+T.RT_104 = {
   1,
   1,
   1
 }
-T.RT_104 = {
+T.RT_105 = {
   Player_Part_Head_Pair = T.RT_87
 }
-T.RT_105 = {
+T.RT_106 = {
   Location = T.RT_39
 }
-T.RT_106 = {
+T.RT_107 = {
   0,
   5,
   1.5
 }
-T.RT_107 = {
-  Location = T.RT_106
-}
 T.RT_108 = {
-  Player_Part_Head = T.RT_107
+  Location = T.RT_107
 }
 T.RT_109 = {
+  Player_Part_Head = T.RT_108
+}
+T.RT_110 = {
   1.1,
   1,
   1.1
 }
-T.RT_110 = {
-  Location = T.RT_58,
-  scale = T.RT_109
-}
 T.RT_111 = {
-  Player_Part_Face = T.RT_110
+  Location = T.RT_58,
+  scale = T.RT_110
 }
 T.RT_112 = {
+  Player_Part_Face = T.RT_111
+}
+T.RT_113 = {
   1.1,
   0.9,
   1
 }
-T.RT_113 = {
-  scale = T.RT_112
-}
 T.RT_114 = {
-  Player_Part_Nose = T.RT_113
+  scale = T.RT_113
 }
 T.RT_115 = {
+  Player_Part_Nose = T.RT_114
+}
+T.RT_116 = {
   -1,
   -0.5,
   0.2
 }
-T.RT_116 = {
+T.RT_117 = {
   5,
   0,
   5
 }
-T.RT_117 = {
-  Location = T.RT_115,
-  Rotation = T.RT_116
-}
 T.RT_118 = {
-  Player_Part_Eye_R = T.RT_117
+  Location = T.RT_116,
+  Rotation = T.RT_117
 }
 T.RT_119 = {
+  Player_Part_Eye_R = T.RT_118
+}
+T.RT_120 = {
   0.5,
   0.5,
   0.2
 }
-T.RT_120 = {
-  Location = T.RT_119
-}
 T.RT_121 = {
-  Player_Part_Eye_L = T.RT_120
+  Location = T.RT_120
 }
 T.RT_122 = {
+  Player_Part_Eye_L = T.RT_121
+}
+T.RT_123 = {
   2,
   3,
   0
 }
-T.RT_123 = {
-  Location = T.RT_122,
+T.RT_124 = {
+  Location = T.RT_123,
   Rotation = T.RT_69
 }
-T.RT_124 = {
-  Player_Part_Head_L = T.RT_123
-}
 T.RT_125 = {
-  Location = T.RT_50
+  Player_Part_Head_L = T.RT_124
 }
 T.RT_126 = {
-  Player_Part_Mouth = T.RT_125
+  Location = T.RT_50
 }
 T.RT_127 = {
+  Player_Part_Mouth = T.RT_126
+}
+T.RT_128 = {
   0,
   1,
   1.5
 }
-T.RT_128 = {
-  Location = T.RT_127,
+T.RT_129 = {
+  Location = T.RT_128,
   scale = T.RT_44
 }
-T.RT_129 = {
-  Player_Part_Head_Pair = T.RT_128
-}
 T.RT_130 = {
+  Player_Part_Head_Pair = T.RT_129
+}
+T.RT_131 = {
   0,
   -0.5,
   0
 }
-T.RT_131 = {
-  Location = T.RT_130
-}
 T.RT_132 = {
-  Player_Part_Head_B = T.RT_131
+  Location = T.RT_131
 }
 T.RT_133 = {
-  [1] = T.RT_108,
-  [2] = T.RT_114,
-  [3] = T.RT_118,
-  [4] = T.RT_121,
-  [5] = T.RT_49,
-  [6] = T.RT_124,
-  [7] = T.RT_126,
-  [8] = T.RT_129,
-  [9] = T.RT_132,
-  [10] = T.RT_111
+  Player_Part_Head_B = T.RT_132
 }
 T.RT_134 = {
+  [1] = T.RT_109,
+  [2] = T.RT_115,
+  [3] = T.RT_119,
+  [4] = T.RT_122,
+  [5] = T.RT_49,
+  [6] = T.RT_125,
+  [7] = T.RT_127,
+  [8] = T.RT_130,
+  [9] = T.RT_133,
+  [10] = T.RT_112
+}
+T.RT_135 = {
   0,
   0,
   2
 }
-T.RT_135 = {
-  Location = T.RT_134
-}
 T.RT_136 = {
-  Player_Part_Head = T.RT_135
+  Location = T.RT_135
 }
 T.RT_137 = {
+  Player_Part_Head = T.RT_136
+}
+T.RT_138 = {
   0,
   0,
   -1
 }
-T.RT_138 = {
-  Location = T.RT_137,
+T.RT_139 = {
+  Location = T.RT_138,
   Rotation = T.RT_13,
   scale = T.RT_44
 }
-T.RT_139 = {
-  Player_Part_Eye_R = T.RT_138
-}
 T.RT_140 = {
+  Player_Part_Eye_R = T.RT_139
+}
+T.RT_141 = {
   -0.5,
   1,
   -1
 }
-T.RT_141 = {
-  Location = T.RT_140
-}
 T.RT_142 = {
-  Player_Part_Eye_L = T.RT_141
+  Location = T.RT_141
 }
 T.RT_143 = {
+  Player_Part_Eye_L = T.RT_142
+}
+T.RT_144 = {
   0,
   -5,
   20
 }
-T.RT_144 = {
-  Location = T.RT_143
-}
 T.RT_145 = {
-  Player_Part_Head_Fx = T.RT_144
+  Location = T.RT_144
 }
 T.RT_146 = {
+  Player_Part_Head_Fx = T.RT_145
+}
+T.RT_147 = {
   1,
   0.9,
   0.9
 }
-T.RT_147 = {
+T.RT_148 = {
   25,
   0,
   0
 }
-T.RT_148 = {
-  Player_Part_Head_Pair = T.RT_135
-}
 T.RT_149 = {
+  Player_Part_Head_Pair = T.RT_136
+}
+T.RT_150 = {
   0,
   0,
   -0.8
 }
-T.RT_150 = {
+T.RT_151 = {
   Player_Part_Head_B = T.RT_87
 }
-T.RT_151 = {
+T.RT_152 = {
   0,
   0.5,
   0.5
 }
-T.RT_152 = {
-  Location = T.RT_151
-}
 T.RT_153 = {
+  Location = T.RT_152
+}
+T.RT_154 = {
   2,
   0,
   0
 }
-T.RT_154 = {
+T.RT_155 = {
   0,
   0,
   -1.2
 }
-T.RT_155 = {
+T.RT_156 = {
   0,
   -1,
   1.5
 }
-T.RT_156 = {
+T.RT_157 = {
   0,
   -3,
   0
 }
-T.RT_157 = {
+T.RT_158 = {
   0,
   5,
   0
 }
-T.RT_158 = {
+T.RT_159 = {
   10,
   0,
   0
 }
-T.RT_159 = {
-  Location = T.RT_157,
-  Rotation = T.RT_158
-}
 T.RT_160 = {
-  Player_Part_Head = T.RT_159
+  Location = T.RT_158,
+  Rotation = T.RT_159
 }
 T.RT_161 = {
+  Player_Part_Head = T.RT_160
+}
+T.RT_162 = {
   0,
   0,
   -1.8
 }
-T.RT_162 = {
+T.RT_163 = {
   10,
   0,
   10
 }
-T.RT_163 = {
+T.RT_164 = {
   0.85,
   0.85,
   0.85
 }
-T.RT_164 = {
-  Location = T.RT_161,
-  Rotation = T.RT_162,
-  scale = T.RT_163
-}
 T.RT_165 = {
-  Player_Part_Eye_R = T.RT_164
+  Location = T.RT_162,
+  Rotation = T.RT_163,
+  scale = T.RT_164
 }
 T.RT_166 = {
+  Player_Part_Eye_R = T.RT_165
+}
+T.RT_167 = {
   0,
   1,
   -1.8
 }
-T.RT_167 = {
-  Location = T.RT_166,
+T.RT_168 = {
+  Location = T.RT_167,
   scale = T.RT_44
 }
-T.RT_168 = {
-  Player_Part_Eye_L = T.RT_167
-}
 T.RT_169 = {
-  Location = T.RT_122,
-  Rotation = T.RT_13
+  Player_Part_Eye_L = T.RT_168
 }
 T.RT_170 = {
-  Player_Part_Head_L = T.RT_169
+  Location = T.RT_123,
+  Rotation = T.RT_13
 }
 T.RT_171 = {
+  Player_Part_Head_L = T.RT_170
+}
+T.RT_172 = {
   0,
   0,
   25
 }
-T.RT_172 = {
-  Location = T.RT_171
-}
 T.RT_173 = {
-  Player_Part_Head_Fx = T.RT_172
+  Location = T.RT_172
 }
 T.RT_174 = {
+  Player_Part_Head_Fx = T.RT_173
+}
+T.RT_175 = {
   0,
   0,
   -1.5
 }
-T.RT_175 = {
+T.RT_176 = {
   5,
   0,
   0
 }
-T.RT_176 = {
+T.RT_177 = {
   0,
   -0.5,
   -1.5
 }
-T.RT_177 = {
-  Location = T.RT_176,
+T.RT_178 = {
+  Location = T.RT_177,
   scale = T.RT_44
 }
-T.RT_178 = {
-  Player_Part_Mouth = T.RT_177
-}
 T.RT_179 = {
+  Player_Part_Mouth = T.RT_178
+}
+T.RT_180 = {
   0,
   1.5,
   -0.5
 }
-T.RT_180 = {
+T.RT_181 = {
   0,
   10,
   0
 }
-T.RT_181 = {
+T.RT_182 = {
   Player_Part_Head_Pair = T.RT_10
 }
-T.RT_182 = {
+T.RT_183 = {
   0.9,
   1,
   0.95
 }
-T.RT_183 = {
+T.RT_184 = {
   0.8,
   0.8,
   0.8
 }
-T.RT_184 = {
-  Location = T.RT_137
-}
 T.RT_185 = {
-  Player_Part_Eye_L = T.RT_184
+  Location = T.RT_138
 }
 T.RT_186 = {
+  Player_Part_Eye_L = T.RT_185
+}
+T.RT_187 = {
   0,
   -1,
   0
 }
-T.RT_187 = {
+T.RT_188 = {
   0,
   1,
   -1.5
 }
-T.RT_188 = {
-  Location = T.RT_187
-}
 T.RT_189 = {
-  Location = T.RT_77,
-  Rotation = T.RT_175
+  Location = T.RT_188
 }
 T.RT_190 = {
-  Player_Part_Head_B = T.RT_189
+  Location = T.RT_77,
+  Rotation = T.RT_176
 }
 T.RT_191 = {
+  Player_Part_Head_B = T.RT_190
+}
+T.RT_192 = {
   0.95,
   0.95,
   0.9
 }
-T.RT_192 = {
+T.RT_193 = {
   Location = T.RT_43
 }
-T.RT_193 = {
-  Player_Part_Head_Fx = T.RT_192
-}
 T.RT_194 = {
+  Player_Part_Head_Fx = T.RT_193
+}
+T.RT_195 = {
   0,
   0,
   7
 }
-T.RT_195 = {
+T.RT_196 = {
   3,
   0,
   8
 }
-T.RT_196 = {
+T.RT_197 = {
   0,
   0,
   1.5
 }
-T.RT_197 = {
-  Location = T.RT_196
-}
 T.RT_198 = {
-  Player_Part_Head = T.RT_197
+  Location = T.RT_197
 }
 T.RT_199 = {
+  Player_Part_Head = T.RT_198
+}
+T.RT_200 = {
   0,
   0,
   0.3
 }
-T.RT_200 = {
-  Location = T.RT_199
-}
 T.RT_201 = {
-  Player_Part_Nose = T.RT_200
+  Location = T.RT_200
 }
 T.RT_202 = {
+  Player_Part_Nose = T.RT_201
+}
+T.RT_203 = {
   0,
   -0.5,
   0.5
 }
-T.RT_203 = {
-  Location = T.RT_202
-}
 T.RT_204 = {
-  Player_Part_Mouth = T.RT_203
+  Location = T.RT_203
 }
 T.RT_205 = {
-  Player_Part_Head_Pair = T.RT_59
+  Player_Part_Mouth = T.RT_204
 }
 T.RT_206 = {
+  Player_Part_Head_Pair = T.RT_59
+}
+T.RT_207 = {
   0,
   0.5,
   -1
 }
-T.RT_207 = {
+T.RT_208 = {
   0,
   1,
   -0.5
 }
-T.RT_208 = {
+T.RT_209 = {
   0,
   0.2,
   -1.5
 }
-T.RT_209 = {
+T.RT_210 = {
   10,
   0,
   5
 }
-T.RT_210 = {
-  Player_Part_Eye_L = T.RT_188
-}
 T.RT_211 = {
+  Player_Part_Eye_L = T.RT_189
+}
+T.RT_212 = {
   0,
   -0.3,
   -1.5
 }
-T.RT_212 = {
-  Location = T.RT_137,
-  scale = T.RT_191
-}
 T.RT_213 = {
-  Player_Part_Nose = T.RT_212
+  Player_Part_Eye_R = T.RT_16
 }
 T.RT_214 = {
-  Location = T.RT_122,
-  Rotation = T.RT_209
+  Location = T.RT_5
 }
 T.RT_215 = {
-  Player_Part_Head_L = T.RT_214
+  Player_Part_Mouth = T.RT_214
 }
 T.RT_216 = {
-  Location = T.RT_137,
-  Rotation = T.RT_13
+  Player_Part_Head_B = T.RT_106
 }
 T.RT_217 = {
-  Player_Part_Eye_R = T.RT_216
+  0,
+  0.5,
+  1
 }
 T.RT_218 = {
-  Location = T.RT_69
+  Location = T.RT_138,
+  scale = T.RT_192
 }
 T.RT_219 = {
-  Player_Part_Head_Fx = T.RT_218
+  Player_Part_Nose = T.RT_218
 }
 T.RT_220 = {
+  Location = T.RT_123,
+  Rotation = T.RT_210
+}
+T.RT_221 = {
+  Player_Part_Head_L = T.RT_220
+}
+T.RT_222 = {
+  Location = T.RT_138,
+  Rotation = T.RT_13
+}
+T.RT_223 = {
+  Player_Part_Eye_R = T.RT_222
+}
+T.RT_224 = {
+  Location = T.RT_69
+}
+T.RT_225 = {
+  Player_Part_Head_Fx = T.RT_224
+}
+T.RT_226 = {
   0,
   -0.2,
   -0.5
 }
-T.RT_221 = {
-  Location = T.RT_220,
+T.RT_227 = {
+  Location = T.RT_226,
   scale = T.RT_51
 }
-T.RT_222 = {
-  Player_Part_Mouth = T.RT_221
+T.RT_228 = {
+  Player_Part_Mouth = T.RT_227
 }
-T.RT_223 = {
+T.RT_229 = {
   0,
   -1.5,
   -2.5
 }
-T.RT_224 = {
-  Location = T.RT_223
+T.RT_230 = {
+  Location = T.RT_229
 }
-T.RT_225 = {
-  Player_Part_Head_B = T.RT_224
+T.RT_231 = {
+  Player_Part_Head_B = T.RT_230
 }
-T.RT_226 = {
-  Location = T.RT_186
+T.RT_232 = {
+  Location = T.RT_187
 }
-T.RT_227 = {
-  Player_Part_Head = T.RT_226
+T.RT_233 = {
+  Player_Part_Head = T.RT_232
 }
-T.RT_228 = {
+T.RT_234 = {
   0.9,
   0.9,
   1
 }
-T.RT_229 = {
-  scale = T.RT_228
-}
-T.RT_230 = {
-  Player_Part_Head_Pair = T.RT_229
-}
-T.RT_231 = {
-  Location = T.RT_12,
-  scale = T.RT_6
-}
-T.RT_232 = {
-  Player_Part_Face = T.RT_231
-}
-T.RT_233 = {
-  [1] = T.RT_213,
-  [2] = T.RT_217,
-  [3] = T.RT_185,
-  [4] = T.RT_219,
-  [5] = T.RT_222,
-  [6] = T.RT_225,
-  [7] = T.RT_227,
-  [8] = T.RT_230,
-  [9] = T.RT_232,
-  [10] = T.RT_215
-}
-T.RT_234 = {
-  Location = T.RT_174
-}
 T.RT_235 = {
-  Player_Part_Head = T.RT_234
+  scale = T.RT_234
 }
 T.RT_236 = {
-  Player_Part_Nose = T.RT_184
+  Player_Part_Head_Pair = T.RT_235
 }
 T.RT_237 = {
-  Location = T.RT_154,
-  Rotation = T.RT_175,
-  scale = T.RT_51
+  Location = T.RT_12,
+  scale = T.RT_6
 }
 T.RT_238 = {
   Player_Part_Face = T.RT_237
 }
 T.RT_239 = {
-  Location = T.RT_174,
+  [1] = T.RT_219,
+  [2] = T.RT_223,
+  [3] = T.RT_186,
+  [4] = T.RT_225,
+  [5] = T.RT_228,
+  [6] = T.RT_231,
+  [7] = T.RT_233,
+  [8] = T.RT_236,
+  [9] = T.RT_238,
+  [10] = T.RT_221
+}
+T.RT_240 = {
+  Location = T.RT_175
+}
+T.RT_241 = {
+  Player_Part_Head = T.RT_240
+}
+T.RT_242 = {
+  Player_Part_Nose = T.RT_185
+}
+T.RT_243 = {
+  Location = T.RT_155,
+  Rotation = T.RT_176,
+  scale = T.RT_51
+}
+T.RT_244 = {
+  Player_Part_Face = T.RT_243
+}
+T.RT_245 = {
+  Location = T.RT_175,
   Rotation = T.RT_69,
   scale = T.RT_44
 }
-T.RT_240 = {
-  Player_Part_Eye_R = T.RT_239
+T.RT_246 = {
+  Player_Part_Eye_R = T.RT_245
 }
-T.RT_241 = {
+T.RT_247 = {
   2,
   2,
   1
 }
-T.RT_242 = {
-  Location = T.RT_241,
+T.RT_248 = {
+  Location = T.RT_247,
   Rotation = T.RT_13
 }
-T.RT_243 = {
-  Player_Part_Head_L = T.RT_242
+T.RT_249 = {
+  Player_Part_Head_L = T.RT_248
 }
-T.RT_244 = {
-  Location = T.RT_211,
+T.RT_250 = {
+  Location = T.RT_212,
   Rotation = T.RT_9,
   scale = T.RT_44
 }
-T.RT_245 = {
-  Player_Part_Mouth = T.RT_244
+T.RT_251 = {
+  Player_Part_Mouth = T.RT_250
 }
-T.RT_246 = {
+T.RT_252 = {
   Player_Part_Head_Pair = T.RT_92
 }
-T.RT_247 = {
+T.RT_253 = {
   3,
   2,
   0
 }
-T.RT_248 = {
-  Location = T.RT_206
+T.RT_254 = {
+  Location = T.RT_207
 }
-T.RT_249 = {
-  Player_Part_Eye_L = T.RT_248
+T.RT_255 = {
+  Player_Part_Eye_L = T.RT_254
 }
-T.RT_250 = {
+T.RT_256 = {
   0,
   -2,
   -2
 }
-T.RT_251 = {
+T.RT_257 = {
   -1,
   -2.2,
   -3
 }
-T.RT_252 = {
+T.RT_258 = {
   3,
   0,
   5
 }
-T.RT_253 = {
-  Location = T.RT_251,
-  Rotation = T.RT_252
+T.RT_259 = {
+  Location = T.RT_257,
+  Rotation = T.RT_258
 }
-T.RT_254 = {
-  Player_Part_Eye_R = T.RT_253
+T.RT_260 = {
+  Player_Part_Eye_R = T.RT_259
 }
-T.RT_255 = {
+T.RT_261 = {
   0,
   -1,
   -3
 }
-T.RT_256 = {
-  Location = T.RT_255
+T.RT_262 = {
+  Location = T.RT_261
 }
-T.RT_257 = {
-  Player_Part_Eye_L = T.RT_256
+T.RT_263 = {
+  Player_Part_Eye_L = T.RT_262
 }
-T.RT_258 = {
-  Location = T.RT_250
+T.RT_264 = {
+  Location = T.RT_256
 }
-T.RT_259 = {
+T.RT_265 = {
   0,
   0,
   8
 }
-T.RT_260 = {
-  Location = T.RT_137,
-  Rotation = T.RT_259,
-  scale = T.RT_183
+T.RT_266 = {
+  Location = T.RT_138,
+  Rotation = T.RT_265,
+  scale = T.RT_184
 }
-T.RT_261 = {
-  Player_Part_Eye_R = T.RT_260
+T.RT_267 = {
+  Player_Part_Eye_R = T.RT_266
 }
-T.RT_262 = {
+T.RT_268 = {
   0.95,
   0.9,
   0.95
@@ -1283,13 +1303,11 @@ return ReadOnly("CharAccessoryOffset", {
   [1503] = {
     OffsetId = 1503,
     OffsetParameter = {
-      [1] = {
-        Player_Part_Head = T.RT_94
-      },
-      [2] = T.RT_98,
+      [1] = T.RT_95,
+      [2] = T.RT_99,
       [3] = {
         Player_Part_Eye_R = {
-          Location = T.RT_99,
+          Location = T.RT_100,
           Rotation = T.RT_43,
           scale = T.RT_70
         }
@@ -1303,7 +1321,7 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [5] = T.RT_102,
+      [5] = T.RT_103,
       [6] = T.RT_75,
       [7] = {
         Player_Part_Face = {
@@ -1323,10 +1341,10 @@ return ReadOnly("CharAccessoryOffset", {
         Player_Part_Mouth = {
           Location = T.RT_25,
           Rotation = T.RT_9,
-          scale = T.RT_103
+          scale = T.RT_104
         }
       },
-      [9] = T.RT_104,
+      [9] = T.RT_105,
       [10] = {
         Player_Part_Head_B = T.RT_72
       }
@@ -1337,7 +1355,7 @@ return ReadOnly("CharAccessoryOffset", {
     OffsetParameter = {
       [1] = T.RT_60,
       [2] = {
-        Player_Part_Face = T.RT_105
+        Player_Part_Face = T.RT_106
       },
       [3] = {
         Player_Part_Eye_R = {
@@ -1376,15 +1394,15 @@ return ReadOnly("CharAccessoryOffset", {
   },
   [1801] = {
     OffsetId = 1801,
-    OffsetParameter = T.RT_133
+    OffsetParameter = T.RT_134
   },
   [2101] = {
     OffsetId = 2101,
     OffsetParameter = {
-      [1] = T.RT_136,
-      [2] = T.RT_139,
-      [3] = T.RT_142,
-      [4] = T.RT_145,
+      [1] = T.RT_137,
+      [2] = T.RT_140,
+      [3] = T.RT_143,
+      [4] = T.RT_146,
       [5] = {
         Player_Part_Face = {
           Location = {
@@ -1392,7 +1410,7 @@ return ReadOnly("CharAccessoryOffset", {
             -0.3,
             -0.3
           },
-          scale = T.RT_146
+          scale = T.RT_147
         }
       },
       [6] = {
@@ -1405,13 +1423,13 @@ return ReadOnly("CharAccessoryOffset", {
             -1,
             1
           },
-          Rotation = T.RT_147
+          Rotation = T.RT_148
         }
       },
-      [8] = T.RT_148,
+      [8] = T.RT_149,
       [9] = {
         Player_Part_Mouth = {
-          Location = T.RT_149
+          Location = T.RT_150
         }
       },
       [10] = {
@@ -1445,13 +1463,13 @@ return ReadOnly("CharAccessoryOffset", {
       [2] = T.RT_15,
       [3] = T.RT_17,
       [4] = T.RT_24,
-      [5] = T.RT_150,
+      [5] = T.RT_151,
       [6] = {
-        Player_Part_Head_Pair = T.RT_152
+        Player_Part_Head_Pair = T.RT_153
       },
       [7] = {
         Player_Part_Head_L = {
-          Location = T.RT_153
+          Location = T.RT_154
         }
       }
     }
@@ -1461,7 +1479,7 @@ return ReadOnly("CharAccessoryOffset", {
     OffsetParameter = {
       [1] = {
         Player_Part_Nose = {
-          Location = T.RT_154,
+          Location = T.RT_155,
           scale = {
             1.08,
             0.85,
@@ -1498,18 +1516,18 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [6] = {
         Player_Part_Head = {
-          Location = T.RT_155
+          Location = T.RT_156
         }
       },
       [7] = {
         Player_Part_Head_Pair = {
-          Location = T.RT_155,
+          Location = T.RT_156,
           scale = T.RT_44
         }
       },
       [8] = {
         Player_Part_Head_B = {
-          Location = T.RT_156
+          Location = T.RT_157
         }
       },
       [9] = {
@@ -1519,7 +1537,7 @@ return ReadOnly("CharAccessoryOffset", {
             -1.5,
             -2.2
           },
-          scale = T.RT_112
+          scale = T.RT_113
         }
       },
       [10] = {
@@ -1541,15 +1559,15 @@ return ReadOnly("CharAccessoryOffset", {
   [2401] = {
     OffsetId = 2401,
     OffsetParameter = {
-      [1] = T.RT_160,
-      [2] = T.RT_165,
-      [3] = T.RT_168,
-      [4] = T.RT_170,
-      [5] = T.RT_173,
+      [1] = T.RT_161,
+      [2] = T.RT_166,
+      [3] = T.RT_169,
+      [4] = T.RT_171,
+      [5] = T.RT_174,
       [6] = {
         Player_Part_Face = {
-          Location = T.RT_174,
-          Rotation = T.RT_175,
+          Location = T.RT_175,
+          Rotation = T.RT_176,
           scale = {
             1,
             0.95,
@@ -1557,14 +1575,14 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [7] = T.RT_178,
+      [7] = T.RT_179,
       [8] = {
         Player_Part_Head_B = {
           Location = T.RT_68,
-          Rotation = T.RT_158
+          Rotation = T.RT_159
         }
       },
-      [9] = T.RT_104
+      [9] = T.RT_105
     }
   },
   [3101] = {
@@ -1586,8 +1604,8 @@ return ReadOnly("CharAccessoryOffset", {
             0.5,
             -1.5
           },
-          Rotation = T.RT_175,
-          scale = T.RT_182
+          Rotation = T.RT_176,
+          scale = T.RT_183
         }
       },
       [3] = {
@@ -1598,21 +1616,21 @@ return ReadOnly("CharAccessoryOffset", {
             -1
           },
           Rotation = T.RT_88,
-          scale = T.RT_183
+          scale = T.RT_184
         }
       },
-      [4] = T.RT_185,
+      [4] = T.RT_186,
       [5] = {
         Player_Part_Head_L = {
           Location = T.RT_84,
-          Rotation = T.RT_171
+          Rotation = T.RT_172
         }
       },
       [6] = T.RT_91,
       [7] = {
         Player_Part_Face = {
           Location = T.RT_12,
-          Rotation = T.RT_175,
+          Rotation = T.RT_176,
           scale = {
             0.95,
             1,
@@ -1622,25 +1640,25 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [8] = {
         Player_Part_Mouth = {
-          Location = T.RT_137,
-          Rotation = T.RT_175,
-          scale = T.RT_182
+          Location = T.RT_138,
+          Rotation = T.RT_176,
+          scale = T.RT_183
         }
       },
       [9] = {
         Player_Part_Head_B = {
-          Location = T.RT_186,
-          Rotation = T.RT_158
+          Location = T.RT_187,
+          Rotation = T.RT_159
         }
       },
-      [10] = T.RT_181
+      [10] = T.RT_182
     }
   },
   [3102] = {
     OffsetId = 3102,
     OffsetParameter = {
       [1] = {
-        Player_Part_Head = T.RT_188
+        Player_Part_Head = T.RT_189
       },
       [2] = {
         Player_Part_Nose = {
@@ -1649,7 +1667,7 @@ return ReadOnly("CharAccessoryOffset", {
             0,
             -2
           },
-          scale = T.RT_191
+          scale = T.RT_192
         }
       },
       [3] = {
@@ -1659,8 +1677,8 @@ return ReadOnly("CharAccessoryOffset", {
             -0.5,
             -2
           },
-          Rotation = T.RT_116,
-          scale = T.RT_163
+          Rotation = T.RT_117,
+          scale = T.RT_164
         }
       },
       [4] = {
@@ -1680,7 +1698,7 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [6] = T.RT_193,
+      [6] = T.RT_194,
       [7] = {
         Player_Part_Waist = {
           Location = {
@@ -1688,8 +1706,8 @@ return ReadOnly("CharAccessoryOffset", {
             0,
             -5
           },
-          Rotation = T.RT_180,
-          scale = T.RT_103
+          Rotation = T.RT_181,
+          scale = T.RT_104
         }
       },
       [8] = {
@@ -1709,13 +1727,13 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [9] = {
         Player_Part_Mouth = {
-          Location = T.RT_174,
+          Location = T.RT_175,
           scale = T.RT_44
         }
       },
-      [10] = T.RT_190,
+      [10] = T.RT_191,
       [11] = {
-        Player_Part_Head_Pair = T.RT_184
+        Player_Part_Head_Pair = T.RT_185
       },
       [12] = {
         Player_Part_Cloak = {
@@ -1738,13 +1756,13 @@ return ReadOnly("CharAccessoryOffset", {
     OffsetParameter = {
       [1] = {
         Player_Part_Head = {
-          Location = T.RT_194
+          Location = T.RT_195
         }
       },
       [2] = {
         Player_Part_Nose = {
-          Location = T.RT_179,
-          scale = T.RT_112
+          Location = T.RT_180,
+          scale = T.RT_113
         }
       },
       [3] = {
@@ -1754,8 +1772,8 @@ return ReadOnly("CharAccessoryOffset", {
             1,
             -0.5
           },
-          Rotation = T.RT_195,
-          scale = T.RT_103
+          Rotation = T.RT_196,
+          scale = T.RT_104
         }
       },
       [4] = {
@@ -1813,7 +1831,7 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [10] = {
         Player_Part_Head_Pair = {
-          Location = T.RT_194,
+          Location = T.RT_195,
           scale = {
             1.1,
             1,
@@ -1826,7 +1844,7 @@ return ReadOnly("CharAccessoryOffset", {
   [3104] = {
     OffsetId = 3104,
     OffsetParameter = {
-      [1] = T.RT_198,
+      [1] = T.RT_199,
       [2] = {
         Player_Part_Head_L = {
           Location = {
@@ -1842,10 +1860,10 @@ return ReadOnly("CharAccessoryOffset", {
         }
       },
       [3] = {
-        Player_Part_Head_Pair = T.RT_197
+        Player_Part_Head_Pair = T.RT_198
       },
-      [4] = T.RT_201,
-      [5] = T.RT_204
+      [4] = T.RT_202,
+      [5] = T.RT_205
     }
   },
   [3201] = {
@@ -1862,7 +1880,7 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [2] = {
         Player_Part_Nose = {
-          Location = T.RT_187,
+          Location = T.RT_188,
           scale = {
             0.9,
             0.95,
@@ -1872,7 +1890,7 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [3] = {
         Player_Part_Eye_R = {
-          Location = T.RT_206,
+          Location = T.RT_207,
           Rotation = T.RT_88,
           scale = T.RT_44
         }
@@ -1886,12 +1904,12 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [5] = T.RT_145,
+      [5] = T.RT_146,
       [6] = {
         Player_Part_Face = {
-          Location = T.RT_207,
-          Rotation = T.RT_175,
-          scale = T.RT_191
+          Location = T.RT_208,
+          Rotation = T.RT_176,
+          scale = T.RT_192
         }
       },
       [7] = {
@@ -1910,12 +1928,12 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [8] = {
         Player_Part_Mouth = {
-          Location = T.RT_206,
-          Rotation = T.RT_175
+          Location = T.RT_207,
+          Rotation = T.RT_176
         }
       },
       [9] = T.RT_56,
-      [10] = T.RT_104
+      [10] = T.RT_105
     }
   },
   [3202] = {
@@ -1923,24 +1941,24 @@ return ReadOnly("CharAccessoryOffset", {
     OffsetParameter = {
       [1] = {
         Player_Part_Head = {
-          Location = T.RT_207
+          Location = T.RT_208
         }
       },
       [2] = {
         Player_Part_Face = {
-          Location = T.RT_208,
-          Rotation = T.RT_158,
+          Location = T.RT_209,
+          Rotation = T.RT_159,
           scale = T.RT_51
         }
       },
       [3] = {
         Player_Part_Eye_R = {
-          Location = T.RT_187,
-          Rotation = T.RT_209,
+          Location = T.RT_188,
+          Rotation = T.RT_210,
           scale = T.RT_44
         }
       },
-      [4] = T.RT_210,
+      [4] = T.RT_211,
       [5] = {
         Player_Part_Head_L = {
           Location = {
@@ -1955,26 +1973,42 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [6] = T.RT_193,
+      [6] = T.RT_194,
       [7] = {
         Player_Part_Mouth = {
-          Location = T.RT_211,
+          Location = T.RT_212,
           scale = T.RT_44
         }
       },
       [8] = {
         Player_Part_Head_B = {
           Location = T.RT_84,
-          Rotation = T.RT_175
+          Rotation = T.RT_176
         }
       },
       [9] = T.RT_78,
       [10] = {
         Player_Part_Nose = {
-          Location = T.RT_208,
-          Rotation = T.RT_175
+          Location = T.RT_209,
+          Rotation = T.RT_176
         }
       }
+    }
+  },
+  [3203] = {
+    OffsetId = 3203,
+    OffsetParameter = {
+      [1] = T.RT_95,
+      [2] = T.RT_213,
+      [3] = T.RT_17,
+      [4] = T.RT_215,
+      [5] = T.RT_216,
+      [6] = {
+        Player_Part_Head_Pair = {
+          Location = T.RT_217
+        }
+      },
+      [7] = T.RT_103
     }
   },
   [3301] = {
@@ -1983,7 +2017,7 @@ return ReadOnly("CharAccessoryOffset", {
       [1] = {
         Player_Part_Nose = {
           Location = T.RT_12,
-          scale = T.RT_146
+          scale = T.RT_147
         }
       },
       [2] = {
@@ -2007,7 +2041,7 @@ return ReadOnly("CharAccessoryOffset", {
         }
       },
       [4] = T.RT_49,
-      [5] = T.RT_126,
+      [5] = T.RT_127,
       [6] = {
         Player_Part_Head_B = T.RT_94
       },
@@ -2036,12 +2070,12 @@ return ReadOnly("CharAccessoryOffset", {
             3,
             4
           },
-          Rotation = T.RT_158
+          Rotation = T.RT_159
         }
       },
       [10] = {
         Player_Part_Face = {
-          Location = T.RT_130,
+          Location = T.RT_131,
           scale = T.RT_6
         }
       }
@@ -2049,37 +2083,37 @@ return ReadOnly("CharAccessoryOffset", {
   },
   [4101] = {
     OffsetId = 4101,
-    OffsetParameter = T.RT_233
+    OffsetParameter = T.RT_239
   },
   [4102] = {
     OffsetId = 4102,
     OffsetParameter = {
-      [1] = T.RT_235,
-      [2] = T.RT_238,
-      [3] = T.RT_240,
-      [4] = T.RT_210,
-      [5] = T.RT_243,
-      [6] = T.RT_193,
-      [7] = T.RT_245,
+      [1] = T.RT_241,
+      [2] = T.RT_244,
+      [3] = T.RT_246,
+      [4] = T.RT_211,
+      [5] = T.RT_249,
+      [6] = T.RT_194,
+      [7] = T.RT_251,
       [8] = {
         Player_Part_Head_B = {
           Location = T.RT_54,
-          Rotation = T.RT_175
+          Rotation = T.RT_176
         }
       },
-      [9] = T.RT_246,
-      [10] = T.RT_236
+      [9] = T.RT_252,
+      [10] = T.RT_242
     }
   },
   [4103] = {
     OffsetId = 4103,
     OffsetParameter = {
-      [1] = T.RT_219,
+      [1] = T.RT_225,
       [2] = {
-        Player_Part_Head_B = T.RT_226
+        Player_Part_Head_B = T.RT_232
       },
-      [3] = T.RT_136,
-      [4] = T.RT_148,
+      [3] = T.RT_137,
+      [4] = T.RT_149,
       [5] = {
         Player_Part_Head_L = {
           Location = {
@@ -2103,14 +2137,10 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [2] = T.RT_98,
+      [2] = T.RT_99,
       [3] = {
         Player_Part_Eye_R = {
-          Location = {
-            0,
-            0.5,
-            1
-          },
+          Location = T.RT_217,
           Rotation = T.RT_13,
           scale = T.RT_70
         }
@@ -2126,7 +2156,7 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [5] = {
         Player_Part_Head_L = {
-          Location = T.RT_247
+          Location = T.RT_253
         }
       },
       [6] = {
@@ -2161,15 +2191,15 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [9] = T.RT_150,
-      [10] = T.RT_205
+      [9] = T.RT_151,
+      [10] = T.RT_206
     }
   },
   [4202] = {
     OffsetId = 4202,
     OffsetParameter = {
-      [1] = T.RT_198,
-      [2] = T.RT_98,
+      [1] = T.RT_199,
+      [2] = T.RT_99,
       [3] = {
         Player_Part_Eye_R = {
           Location = T.RT_68,
@@ -2239,7 +2269,7 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [2] = {
         Player_Part_Nose = {
-          Location = T.RT_206,
+          Location = T.RT_207,
           scale = {
             0.9,
             0.9,
@@ -2249,15 +2279,15 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [3] = {
         Player_Part_Eye_R = {
-          Location = T.RT_137,
-          Rotation = T.RT_195,
-          scale = T.RT_183
+          Location = T.RT_138,
+          Rotation = T.RT_196,
+          scale = T.RT_184
         }
       },
-      [4] = T.RT_249,
+      [4] = T.RT_255,
       [5] = {
         Player_Part_Head_L = {
-          Location = T.RT_247,
+          Location = T.RT_253,
           Rotation = {
             15,
             -15,
@@ -2265,7 +2295,7 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [6] = T.RT_145,
+      [6] = T.RT_146,
       [7] = {
         Player_Part_Face = {
           Location = {
@@ -2273,7 +2303,7 @@ return ReadOnly("CharAccessoryOffset", {
             0.2,
             -0.2
           },
-          Rotation = T.RT_175,
+          Rotation = T.RT_176,
           scale = {
             0.95,
             1,
@@ -2283,13 +2313,13 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [8] = {
         Player_Part_Mouth = {
-          Location = T.RT_137,
-          Rotation = T.RT_175,
+          Location = T.RT_138,
+          Rotation = T.RT_176,
           scale = T.RT_44
         }
       },
       [9] = T.RT_56,
-      [10] = T.RT_181
+      [10] = T.RT_182
     }
   },
   [5101] = {
@@ -2297,7 +2327,7 @@ return ReadOnly("CharAccessoryOffset", {
     OffsetParameter = {
       [1] = {
         Player_Part_Nose = {
-          Location = T.RT_250,
+          Location = T.RT_256,
           scale = {
             1.02,
             0.9,
@@ -2305,11 +2335,11 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [2] = T.RT_254,
-      [3] = T.RT_257,
+      [2] = T.RT_260,
+      [3] = T.RT_263,
       [4] = T.RT_83,
       [5] = {
-        Player_Part_Mouth = T.RT_258
+        Player_Part_Mouth = T.RT_264
       },
       [6] = {
         Player_Part_Head = {
@@ -2336,7 +2366,7 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [8] = {
         Player_Part_Head_B = {
-          Location = T.RT_156,
+          Location = T.RT_157,
           Rotation = {
             20,
             0,
@@ -2346,7 +2376,7 @@ return ReadOnly("CharAccessoryOffset", {
       },
       [9] = {
         Player_Part_Face = {
-          Location = T.RT_223,
+          Location = T.RT_229,
           scale = {
             1.05,
             0.95,
@@ -2361,13 +2391,13 @@ return ReadOnly("CharAccessoryOffset", {
     OffsetParameter = {
       [1] = {
         Player_Part_Head = {
-          Location = T.RT_99
+          Location = T.RT_100
         }
       },
-      [2] = T.RT_98,
+      [2] = T.RT_99,
       [3] = {
         Player_Part_Eye_R = {
-          Location = T.RT_151,
+          Location = T.RT_152,
           Rotation = T.RT_13,
           scale = T.RT_70
         }
@@ -2390,7 +2420,7 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [6] = T.RT_102,
+      [6] = T.RT_103,
       [7] = {
         Player_Part_Mouth = {
           Location = {
@@ -2401,11 +2431,11 @@ return ReadOnly("CharAccessoryOffset", {
         }
       },
       [8] = {
-        Player_Part_Head_B = T.RT_258
+        Player_Part_Head_B = T.RT_264
       },
       [9] = {
         Player_Part_Face = {
-          Location = T.RT_127,
+          Location = T.RT_128,
           scale = {
             1,
             1.05,
@@ -2421,11 +2451,9 @@ return ReadOnly("CharAccessoryOffset", {
       [1] = {
         Player_Part_Nose = T.RT_92
       },
-      [2] = T.RT_261,
-      [3] = T.RT_249,
-      [4] = {
-        Player_Part_Head_B = T.RT_105
-      },
+      [2] = T.RT_267,
+      [3] = T.RT_255,
+      [4] = T.RT_216,
       [5] = {
         Player_Part_Mouth = {
           Location = {
@@ -2456,8 +2484,8 @@ return ReadOnly("CharAccessoryOffset", {
             -0.4,
             0
           },
-          Rotation = T.RT_175,
-          scale = T.RT_262
+          Rotation = T.RT_176,
+          scale = T.RT_268
         }
       }
     }
@@ -2475,33 +2503,33 @@ return ReadOnly("CharAccessoryOffset", {
             0.2,
             -1
           },
-          scale = T.RT_262
+          scale = T.RT_268
         }
       },
       [3] = {
         Player_Part_Eye_R = {
-          Location = T.RT_206,
-          Rotation = T.RT_116,
-          scale = T.RT_163
+          Location = T.RT_207,
+          Rotation = T.RT_117,
+          scale = T.RT_164
         }
       },
-      [4] = T.RT_249,
-      [5] = T.RT_102,
-      [6] = T.RT_193,
+      [4] = T.RT_255,
+      [5] = T.RT_103,
+      [6] = T.RT_194,
       [7] = {
         Player_Part_Mouth = {
-          Location = T.RT_149,
+          Location = T.RT_150,
           scale = T.RT_44
         }
       },
       [8] = {
         Player_Part_Head_B = T.RT_10
       },
-      [9] = T.RT_181,
+      [9] = T.RT_182,
       [10] = {
         Player_Part_Face = {
           Location = T.RT_85,
-          scale = T.RT_262
+          scale = T.RT_268
         }
       }
     }
@@ -2512,15 +2540,15 @@ return ReadOnly("CharAccessoryOffset", {
   },
   [180199] = {
     OffsetId = 180199,
-    OffsetParameter = T.RT_133
+    OffsetParameter = T.RT_134
   },
   [210199] = {
     OffsetId = 210199,
     OffsetParameter = {
-      [1] = T.RT_136,
-      [2] = T.RT_139,
-      [3] = T.RT_142,
-      [4] = T.RT_145,
+      [1] = T.RT_137,
+      [2] = T.RT_140,
+      [3] = T.RT_143,
+      [4] = T.RT_146,
       [5] = {
         Player_Part_Head_B = {
           Location = {
@@ -2528,17 +2556,17 @@ return ReadOnly("CharAccessoryOffset", {
             -2.5,
             1
           },
-          Rotation = T.RT_147
+          Rotation = T.RT_148
         }
       },
-      [6] = T.RT_148
+      [6] = T.RT_149
     }
   },
   [220101] = {
     OffsetId = 220101,
     OffsetParameter = {
       [1] = {
-        Player_Part_Nose = T.RT_152
+        Player_Part_Nose = T.RT_153
       },
       [2] = {
         Player_Part_Eye_R = {
@@ -2568,16 +2596,16 @@ return ReadOnly("CharAccessoryOffset", {
   [240199] = {
     OffsetId = 240199,
     OffsetParameter = {
-      [1] = T.RT_160,
-      [2] = T.RT_165,
-      [3] = T.RT_168,
-      [4] = T.RT_170,
-      [5] = T.RT_173,
+      [1] = T.RT_161,
+      [2] = T.RT_166,
+      [3] = T.RT_169,
+      [4] = T.RT_171,
+      [5] = T.RT_174,
       [6] = {
         Player_Part_Waist = {
-          Location = T.RT_153,
-          Rotation = T.RT_180,
-          scale = T.RT_103
+          Location = T.RT_154,
+          Rotation = T.RT_181,
+          scale = T.RT_104
         }
       },
       [7] = {
@@ -2589,16 +2617,16 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [8] = T.RT_178,
+      [8] = T.RT_179,
       [9] = {
         Player_Part_Head_B = {
           Location = T.RT_71,
-          Rotation = T.RT_158
+          Rotation = T.RT_159
         }
       },
       [10] = {
         Player_Part_Head_Pair = {
-          Location = T.RT_179
+          Location = T.RT_180
         }
       },
       [11] = {
@@ -2624,38 +2652,48 @@ return ReadOnly("CharAccessoryOffset", {
             5,
             1
           },
-          Rotation = T.RT_147
+          Rotation = T.RT_148
         }
       },
-      [3] = T.RT_205,
-      [4] = T.RT_201,
-      [5] = T.RT_204,
+      [3] = T.RT_206,
+      [4] = T.RT_202,
+      [5] = T.RT_205,
       [6] = T.RT_56
+    }
+  },
+  [320399] = {
+    OffsetId = 320399,
+    OffsetParameter = {
+      [1] = T.RT_213,
+      [2] = T.RT_17,
+      [3] = T.RT_215,
+      [4] = T.RT_216,
+      [5] = T.RT_103
     }
   },
   [410199] = {
     OffsetId = 410199,
-    OffsetParameter = T.RT_233
+    OffsetParameter = T.RT_239
   },
   [410299] = {
     OffsetId = 410299,
     OffsetParameter = {
-      [1] = T.RT_235,
-      [2] = T.RT_238,
-      [3] = T.RT_240,
-      [4] = T.RT_210,
-      [5] = T.RT_243,
-      [6] = T.RT_193,
-      [7] = T.RT_245,
-      [8] = T.RT_190,
-      [9] = T.RT_246,
-      [10] = T.RT_236
+      [1] = T.RT_241,
+      [2] = T.RT_244,
+      [3] = T.RT_246,
+      [4] = T.RT_211,
+      [5] = T.RT_249,
+      [6] = T.RT_194,
+      [7] = T.RT_251,
+      [8] = T.RT_191,
+      [9] = T.RT_252,
+      [10] = T.RT_242
     }
   },
   [410399] = {
     OffsetId = 410399,
     OffsetParameter = {
-      [1] = T.RT_219,
+      [1] = T.RT_225,
       [2] = {
         Player_Part_Waist = {
           Location = {
@@ -2665,8 +2703,8 @@ return ReadOnly("CharAccessoryOffset", {
           }
         }
       },
-      [3] = T.RT_136,
-      [4] = T.RT_148,
+      [3] = T.RT_137,
+      [4] = T.RT_149,
       [5] = {
         Player_Part_Head_L = {
           Location = {
@@ -2681,8 +2719,8 @@ return ReadOnly("CharAccessoryOffset", {
   [510199] = {
     OffsetId = 510199,
     OffsetParameter = {
-      [1] = T.RT_254,
-      [2] = T.RT_257,
+      [1] = T.RT_260,
+      [2] = T.RT_263,
       [3] = {
         Player_Part_Head_Fx = {
           Location = {
@@ -2697,8 +2735,8 @@ return ReadOnly("CharAccessoryOffset", {
   [530199] = {
     OffsetId = 530199,
     OffsetParameter = {
-      [1] = T.RT_261,
-      [2] = T.RT_249
+      [1] = T.RT_267,
+      [2] = T.RT_255
     }
   }
 })

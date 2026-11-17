@@ -1410,6 +1410,60 @@ return ReadOnly("SkillTreeUnlock", {
       Skill = T.RT_15
     }
   },
+  [3203] = {
+    [1] = {
+      Amount = T.RT_1,
+      CharID = 3203,
+      NeedSkill = {
+        [320301] = 4
+      },
+      Num = 1,
+      ResourceID = T.RT_2,
+      Skill = T.RT_3
+    },
+    [2] = {
+      Amount = T.RT_4,
+      CharID = 3203,
+      NeedBreak = 5,
+      Num = 2,
+      ResourceID = T.RT_48,
+      Skill = T.RT_6
+    },
+    [3] = {
+      Amount = T.RT_1,
+      CharID = 3203,
+      NeedSkill = {
+        [320302] = 4
+      },
+      Num = 3,
+      ResourceID = T.RT_2,
+      Skill = T.RT_7
+    },
+    [4] = {
+      Amount = T.RT_8,
+      CharID = 3203,
+      NeedLevel = 75,
+      Num = 4,
+      ResourceID = T.RT_48,
+      Skill = T.RT_9
+    },
+    [5] = {
+      Amount = T.RT_10,
+      CharID = 3203,
+      NeedBreak = 2,
+      Num = 5,
+      ResourceID = T.RT_49,
+      Skill = T.RT_12
+    },
+    [6] = {
+      Amount = T.RT_13,
+      CharID = 3203,
+      NeedBreak = 4,
+      Num = 6,
+      ResourceID = T.RT_50,
+      Skill = T.RT_15
+    }
+  },
   [3301] = {
     [1] = {
       Amount = T.RT_1,

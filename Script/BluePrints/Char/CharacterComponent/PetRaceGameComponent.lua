@@ -122,11 +122,11 @@ function M:SpawnRacePetSpeedBuff_Lua(RacePet, BuffId, IsDebuff)
   end
   if RacePet.FXComponent:IsFXPlay_Level("RaceBuffFX") then
     RacePet.FXComponent:StopFX_Level("RaceBuffFX")
-    if InGameModel:IsPetInLoopSound(PetId) then
-      local EventKey = PetId .. "PetBuffLoop"
-      AudioManager(self):StopSound(self, EventKey)
-      InGameModel:ClearPetLoopSound(PetId)
-    end
+  end
+  if InGameModel:IsPetInLoopSound(PetId) then
+    local EventKey = PetId .. "PetBuffLoop"
+    AudioManager(self):StopSound(RacePet, EventKey)
+    InGameModel:ClearPetLoopSound(PetId)
   end
   local Player = InGameModel:GetInGameCamera()
   local PetData = DataMgr.Pet[RacePet:GetPetUnitId()]

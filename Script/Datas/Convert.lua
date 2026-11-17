@@ -1176,6 +1176,34 @@ return ReadOnly("Convert", {
     },
     SortPriority = 923
   },
+  [1079] = {
+    ConvertCost = T.RT_2,
+    ConvertNum = 3,
+    CovertId = 1079,
+    ProductId = 12181,
+    ProductNum = 1,
+    ProductType = "Resource",
+    ReleaseVersion = 100,
+    Resource = {
+      [1] = 12182,
+      [2] = 12183
+    },
+    SortPriority = 922
+  },
+  [1080] = {
+    ConvertCost = T.RT_2,
+    ConvertNum = 3,
+    CovertId = 1080,
+    ProductId = 12184,
+    ProductNum = 1,
+    ProductType = "Resource",
+    ReleaseVersion = 100,
+    Resource = {
+      [1] = 12185,
+      [2] = 12186
+    },
+    SortPriority = 921
+  },
   [9998] = {
     ConvertCost = {
       [101] = 2000

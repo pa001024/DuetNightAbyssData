@@ -2,6 +2,7 @@ local RewardParse = require("BluePrints.GameMode.Components.GameModeRewardParseC
 local ItemUtils = require("Utils.ItemUtils")
 local CommonConst = require("CommonConst")
 local RewardBox = require("BluePrints.Client.CustomTypes.SimpleRewardBox")
+local Json = require("rapidjson")
 local MonsterSpawnRewardArray = TArray(0)
 local Component = {}
 local ForceLogicRewardReason = {
@@ -197,6 +198,7 @@ function Component:ResolveRewardsInBattle(Rewards, Reason, Transform, ExtraInfo,
   DebugPrint("ResolveRewardsInBattle", Reason, Transform)
   self:ResolveExpInBattle(Rewards, OtherParams)
   self:HandleRewardDrop(rawget(Rewards, "Drops"), Reason, Transform, ExtraInfo, OtherParams)
+  self:HandleDropInstances(rawget(Rewards, "DropInstances"), Reason, Transform, ExtraInfo, OtherParams)
 end
 
 function Component:ResolveExpInBattle(Rewards, OtherParams)
@@ -223,6 +225,50 @@ function Component:GetExpMap(Character, Rewards)
   self:SingleAddExpToMap(BattleEid, RewardBox:GetCount(Exps[CommonConst.CharExpItemId]), RewardBox:GetCount(Exps[CommonConst.MeleeWeaponExpItemId]), RewardBox:GetCount(Exps[CommonConst.RangedWeaponExpItemId]))
 end
 
+local function SerializeDropInstance(DropInstance)
+  local Ok, DropInstanceData = pcall(Json.encode, DropInstance)
+  if not Ok or type(DropInstanceData) ~= "string" then
+    DebugPrint("RewardGenComponent:HandleDropInstances serialize failed", DropInstanceData)
+    return ""
+  end
+  return DropInstanceData
+end
+
+function Component:HandleDropInstances(DropInstances, Reason, Transform, ExtraInfo, OtherParams)
+  if not DropInstances or not self:IsInDungeon() then
+    return
+  end
+  local EventMgr = self.EMGameState and self.EMGameState.EventMgr
+  if not EventMgr then
+    return
+  end
+  ExtraInfo = ExtraInfo or {}
+  OtherParams = OtherParams or {}
+  local bStandAlone = IsStandAlone(self)
+  local bDedicatedServer = IsDedicatedServer(self)
+  if not bStandAlone and not bDedicatedServer then
+    return
+  end
+  local LevelId = bDedicatedServer and self:GetItemLevelId(Transform.Translation) or nil
+  for _, DropInstance in pairs(DropInstances) do
+    local DropId = tonumber(DropInstance.DropId)
+    local DropData = DropId and DataMgr.Drop[DropId]
+    if DropData and DropData.UseEffectType == CommonConst.DropUseEffectType.GetRandomEquip and DropInstance.UniqueId and not DropInstance.AlreadyPickUp then
+      local Tag = tostring(DropInstance.Tag or RewardBox:GetTag("Normal"))
+      local bExtra = RewardBox:HasTag(Tag, RewardBox:GetTag("Extra"))
+      if bStandAlone or ItemUtils:IsServerCreate(DropId) then
+        EventMgr:RealSpawnDropInstance_Normal(DropId, Transform, Reason, ExtraInfo, bExtra, DropInstance.UniqueId, DropInstance)
+      else
+        local DropInstanceData = SerializeDropInstance(DropInstance)
+        self:PickupToSpecPlayer(DropId, 1, OtherParams.Avatar or "", Reason, Transform, LevelId, {
+          DropInstance.UniqueId
+        }, bExtra, 0, DropInstanceData)
+        self.bNeedNotifyClientCreateDrop = true
+      end
+    end
+  end
+end
+
 function Component:HandleRewardDrop(Drops, Reason, Transform, ExtraInfo, OtherParams)
   if not Drops then
     return
@@ -241,11 +287,14 @@ function Component:HandleRewardDrop(Drops, Reason, Transform, ExtraInfo, OtherPa
   local DropsArray = UE4.TArray(UE4.FDropEntry)
   for DropId, DropCountTable in pairs(Drops) do
     DropId = tonumber(DropId)
-    local Entry = UE4.FDropEntry()
-    Entry.DropId = DropId
-    Entry.ExtraCount = RewardBox:FindCountByTag(DropCountTable, "Extra")
-    Entry.NormalCount = RewardBox:FindCountByTag(DropCountTable, "Normal")
-    DropsArray:Add(Entry)
+    local DropData = DataMgr.Drop[DropId]
+    if not DropData or DropData.UseEffectType ~= CommonConst.DropUseEffectType.GetRandomEquip then
+      local Entry = UE4.FDropEntry()
+      Entry.DropId = DropId
+      Entry.ExtraCount = RewardBox:FindCountByTag(DropCountTable, "Extra")
+      Entry.NormalCount = RewardBox:FindCountByTag(DropCountTable, "Normal")
+      DropsArray:Add(Entry)
+    end
   end
   Params.Drops = DropsArray
   self.Overridden.HandleRewardDrop(self, Params)

@@ -7,10 +7,30 @@ local M = Class({
 function M:Construct()
   self.Item.ItemDetails_MenuAnchor:SetLastFocusWidget(self)
   self.Item.ItemDetails_MenuAnchor.ItemDetailsMenuAnchor.OnMenuOpenChanged:Add(self, self.OnMenuOpenChanged)
+  if self.Btn_Check then
+    self._BtnCheckDefaultVisibility = self.Btn_Check:GetVisibility()
+  end
 end
 
 function M:Destruct()
   self.Item.ItemDetails_MenuAnchor.ItemDetailsMenuAnchor.OnMenuOpenChanged:Remove(self, self.OnMenuOpenChanged)
+end
+
+function M:OnListItemObjectSet(Content)
+  if not Content then
+    return
+  end
+  local ItemType = Content.ItemType or Content.StuffType
+  if not ItemType then
+    return
+  end
+  if self.Button_Area then
+    self.Button_Area.OnClicked:Remove(self, self.OnBtnChooseClicked)
+  end
+  if self.Btn_Check and self.Btn_Check.UnBindEventOnClickedByObj then
+    self.Btn_Check:UnBindEventOnClickedByObj(self)
+  end
+  self:Init(ItemType, Content.ItemData or Content, Content.ChooseCallback, Content.ParentWidget)
 end
 
 function M:Init(ItemType, ItemData, ChooseCallback, ParentWidget, ...)
@@ -52,6 +72,12 @@ function M:Init(ItemType, ItemData, ChooseCallback, ParentWidget, ...)
   }
   self.Content = ItemData
   self:InitCommonView(ItemData)
+  if ItemData.bCanSelect == false then
+    self.IsSelected = false
+    if self.Item_Select then
+      self.Item_Select:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    end
+  end
   if ItemType == BagCommon.OptionalItemType.Weapon then
     self:InitSpecialView(ItemData, ...)
   elseif ItemType == BagCommon.OptionalItemType.Avatar then
@@ -97,7 +123,9 @@ function M:InitCommonView(ItemData)
   self:SetIcon(ItemData.StuffIcon)
   self:SetRarity(ItemData.Rarity)
   self:InitCheckState()
-  self.Button_Area.OnClicked:Add(self, self.OnBtnChooseClicked)
+  if ItemData.bCanSelect ~= false then
+    self.Button_Area.OnClicked:Add(self, self.OnBtnChooseClicked)
+  end
   self.Btn_Check.AudioEventPath = "event:/ui/common/click_btn_small"
 end
 
@@ -196,6 +224,15 @@ function M:CanCheckDetails()
 end
 
 function M:InitCheckState()
+  if self.Content and self.Content.bHideCheckBtn == true then
+    self.Btn_Check:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    return
+  end
+  local DefaultVisibility = self._BtnCheckDefaultVisibility
+  if nil == DefaultVisibility then
+    DefaultVisibility = UIConst.VisibilityOp.Visible
+  end
+  self.Btn_Check:SetVisibility(DefaultVisibility)
   if not self:CanCheckDetails() then
     self.Btn_Check:SetVisibility(UIConst.VisibilityOp.Collapsed)
     return
@@ -205,6 +242,11 @@ end
 
 function M:OnBtnCheckClicked()
   if not self:CanCheckDetails() then
+    return
+  end
+  local OnDetailClick = self.Content and self.Content.OnDetailClick
+  if type(OnDetailClick) == "function" then
+    OnDetailClick(self)
     return
   end
   local BagMainPage = UIManager(self):GetUIObj("BagMain")
@@ -339,6 +381,9 @@ function M:OnBtnChooseUnHovered()
 end
 
 function M:OnFocusReceived(MyGeometry, InFocusEvent)
+  if self.Content and self.Content.bCanSelect == false then
+    return true
+  end
   self:AddTimer(0, function()
     if UIUtils.IsGamepadInput() then
       self:OnBtnChooseClicked()

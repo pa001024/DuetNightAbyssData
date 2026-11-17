@@ -1,4 +1,5 @@
-local msgpack = require("msgpack_core")
+local RewardUtils = require("Utils.RewardUtils")
+local DNASeasonDropBonus = require("BluePrints.Client.CustomTypes.DNASeasonDropBonus")
 local Component = {}
 local RewardBox = require("BluePrints.Client.CustomTypes.SimpleRewardBox")
 
@@ -7,6 +8,7 @@ function Component:EnterWorld()
   self.PersistenceRewards = {}
   self.CacheRewards = {}
   self.CommonRewards = RewardBox:New()
+  self.AvatarDNASeasonDropBonus = {}
   local mt = {
     __index = function(t, k)
       rawset(t, k, RewardBox:New())
@@ -65,6 +67,62 @@ function Component:PickupToGetMod(PickUpCount, ModId, UnitId, Transform, AvatarE
   end
 end
 
+function Component:GetDNASeasonDropBonus(AvatarEid)
+  local DropBonus = self.AvatarDNASeasonDropBonus[AvatarEid]
+  if DropBonus then
+    return DropBonus
+  end
+  local AvatarInfo = self.AvatarInfos[AvatarEid]
+  local PlayerInfo = AvatarInfo and AvatarInfo.PlayerInfo
+  DropBonus = DNASeasonDropBonus:New(PlayerInfo and PlayerInfo.DNASeasonDropBonusMap)
+  self.logger.info("DNASeasonDropBonus New DropBonusMap", CommonUtils.TableToString3(DropBonus.DropBonusMap))
+  self.logger.debug("DNASeasonDropBonus New Effects", CommonUtils.TableToString3(DropBonus.DNASeasonDropBonusEffectForSpecialParamId), CommonUtils.TableToString3(DropBonus.DNASeasonDropBonusEffectForSubBonusType))
+  self.AvatarDNASeasonDropBonus[AvatarEid] = DropBonus
+  return DropBonus
+end
+
+function Component:GetDNASeasonDropBonusResources(Resources, AvatarEid)
+  if not self.SeasonRunContext then
+    return {}
+  end
+  local DropBonus = self:GetDNASeasonDropBonus(AvatarEid)
+  local ExtraResources = {}
+  for ResourceId, Count in pairs(Resources) do
+    local Rate = DropBonus:GetAddRate("ResourceId", ResourceId)
+    local ExtraCount = DropBonus:GetRewardDNASeasonDropBonusExtraCount(Count, Rate)
+    if ExtraCount > 0 then
+      ExtraResources[ResourceId] = ExtraCount
+    end
+  end
+  return ExtraResources
+end
+
+function Component:CachePickupResources(Resources, AvatarEid, InTag)
+  self:AddImmediateRes(Resources, AvatarEid)
+  if AvatarEid then
+    local ExtraResources = self:GetDNASeasonDropBonusResources(Resources, AvatarEid)
+    local Rewards = self.CacheRewards[AvatarEid]
+    Rewards:AddResource(Resources, nil, InTag)
+    Rewards:AddResource(ExtraResources, nil, Rewards:GetTag("Extra"))
+  else
+    self.CommonRewards:AddResource(Resources, nil, InTag)
+  end
+end
+
+function Component:GetCommonRewardsForAvatar(AvatarEid)
+  local Rewards = RewardBox:New()
+  Rewards:Merge(self.CommonRewards)
+  for _, Tag in ipairs(self.CommonRewards.Tags) do
+    Rewards:AppendTag(Tag)
+  end
+  local Resources = Rewards:Dump().Resources
+  if Resources then
+    local ExtraResources = self:GetDNASeasonDropBonusResources(Resources, AvatarEid)
+    Rewards:AddResource(ExtraResources, nil, Rewards:GetTag("Extra"))
+  end
+  return Rewards
+end
+
 function Component:PickupToGetResource(PickUpCount, ResourceId, DropId, Transform, AvatarEid, bExtra)
   if not RewardUtils:CheckResourceSources(DropId, ResourceId) then
     return
@@ -75,13 +133,10 @@ function Component:PickupToGetResource(PickUpCount, ResourceId, DropId, Transfor
   bExtra = bExtra or false
   local Tag = bExtra and "Extra" or "Normal"
   local InTag = RewardBox:GetTag(Tag)
+  self:CachePickupResources(Resources, AvatarEid, InTag)
   if AvatarEid then
-    self:AddImmediateRes(Resources, AvatarEid)
-    self.CacheRewards[AvatarEid]:AddResource(Resources, nil, InTag)
     GameMode.GameState:HandleAndNotifyDungeonPickUpReward(CommonConst.DataType.Resource, DropId, bExtra, AvatarEid, ResourceId)
   else
-    self:AddImmediateRes(Resources)
-    self.CommonRewards:AddResource(Resources, nil, InTag)
     GameMode.GameState:HandleAndNotifyDungeonPickUpReward(CommonConst.DataType.Resource, DropId, bExtra, "", ResourceId)
   end
 end
@@ -101,8 +156,24 @@ function Component:AddImmediateRes(Rewards, Eid)
     end
   end
   if 0 ~= CommonUtils.Size(ImmediateRes) then
-    self:CallServerMethod("ImmediateAddRes", ImmediateRes, Eid)
-    self:RecordImmediateResources(ImmediateRes, Eid)
+    local function AddForAvatar(AvatarEid)
+      local FinalResources = CommonUtils.DeepCopy(ImmediateRes)
+      
+      local ExtraResources = self:GetDNASeasonDropBonusResources(ImmediateRes, AvatarEid)
+      for ResourceId, Count in pairs(ExtraResources) do
+        FinalResources[ResourceId] = FinalResources[ResourceId] + Count
+      end
+      self:CallServerMethod("ImmediateAddRes", FinalResources, AvatarEid)
+      self:RecordImmediateResources(FinalResources, AvatarEid)
+    end
+    
+    if Eid then
+      AddForAvatar(Eid)
+    else
+      for AvatarEid in pairs(self.AvatarInfos) do
+        AddForAvatar(AvatarEid)
+      end
+    end
     for key, _ in pairs(ImmediateRes) do
       if Rewards.Resources then
         Rewards.Resources[key] = nil
@@ -118,7 +189,7 @@ function Component:RecordImmediateResources(ImmediateRes, AvatarEid)
     if AvatarEid then
       self:RecordImmediateResourcesInternal(AvatarEid, k, v)
     else
-      for Eid, _ in pairs(self.AvatarMailboxMap) do
+      for Eid, _ in pairs(self.AvatarInfos) do
         self:RecordImmediateResourcesInternal(Eid, k, v)
       end
     end

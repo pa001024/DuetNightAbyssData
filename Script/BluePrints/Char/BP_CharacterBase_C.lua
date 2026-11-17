@@ -450,7 +450,7 @@ function BP_CharacterBase_C:CheckBuffCanEnterIdleTag(Tag)
 end
 
 function BP_CharacterBase_C:SetIdleTag(Tag)
-  if not self.EMAnimInstance and not self.EMAnimInstance.SetIdleTag then
+  if not self.EMAnimInstance or not self.EMAnimInstance.SetIdleTag then
     return
   end
   self.EMAnimInstance:SetIdleTag(Tag)
@@ -628,9 +628,7 @@ end
 
 function BP_CharacterBase_C:ClearCharacterBattleInfo(NormalDeath, DeathReason)
   self.BornInfo = nil
-  self:DestroyActorOnDead_CPP(NormalDeath, DeathReason)
-  self:RemoveAllEffectCreature(NormalDeath)
-  self:CancelAFDTransform()
+  self:ClearCharacterBattleInfo_CPP(NormalDeath, DeathReason)
 end
 
 function BP_CharacterBase_C:StopFire(bStillHoldFire, OnlyReleaseFire)

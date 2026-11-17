@@ -1,3 +1,4 @@
+local GMCommandExtensions = require("BluePrints.Client.GMCommands.GMCommandLoader")
 local GM_Command = {}
 
 function GM_Command:Initialize(Initializer)
@@ -38,6 +39,8 @@ function GM_Command:Init_Command()
     ShowFlag = "ShowFlag",
     QualityLevel = "QualityLevel",
     OpenUI = "OpenUI",
+    OSB = "OpenDNASeasonBag",
+    CSB = "CloseDNASeasonBag",
     OpenAppearanceRank = "OpenAppearanceRank",
     OpenAppearanceImport = "OpenAppearanceImport",
     OAIP = "OpenAppearanceImport",
@@ -122,6 +125,7 @@ function GM_Command:Init_Command()
     YLY = "YLYTEST",
     TestEMSetActor = "TestEMSetActor",
     TestSuperCycle = "TestSuperCycle",
+    TestUnLuaSetMapType = "TestUnLuaSetMapType",
     PetRaceLottery = "PetRaceLottery",
     DungeonEventTest = "DungeonEventTest",
     WVActivate = "WVActivate",
@@ -172,6 +176,7 @@ function GM_Command:Init_Command()
     ControlAllMonsterBTTickEnable = "ControlAllMonsterBTTickEnable",
     TestTriggerAbyssOnEnd = "TestTriggerAbyssOnEnd",
     TestGraphTask = "TestGraphTask",
+    AttributeDebugger = "AttributeDebugger",
     ForbidDamage = "ForbidDamage",
     ForbidPlay = "ForbidPlay",
     TestBattle = "TestBattle",
@@ -300,6 +305,8 @@ function GM_Command:Init_Command()
     PrintSignBoardTalk = "PrintSignBoardTalk",
     DSBTL = "DisableSignBoardTalkLimit",
     DisableSignBoardTalkLimit = "DisableSignBoardTalkLimit",
+    PGT = "PlayGossipTalk",
+    PlayGossipTalk = "PlayGossipTalk",
     RemoveAllImpression = "RemoveAllImpression",
     CIS = "CompleteImpressionSystem",
     PlayTalk = "PlayTalk",
@@ -425,6 +432,7 @@ function GM_Command:Init_Command()
     STime = "ShowServerTime",
     RaidInfo = "ShowRaidSeasonInfo",
     EnterRaidFloor = "EnterRaidFloor",
+    EnterRiftFloor = "EnterRiftFloor",
     StartBattle = "StartBattle",
     LoadSmallObj = "LoadSmallObjects",
     SetPlayerDilation = "SetPlayerDilation",
@@ -630,11 +638,21 @@ function GM_Command:Init_Command()
     GuildInit = "GuildInit",
     GuildResource = "GuildResource",
     StartSlideFromPoint = "StartSlideFromPoint",
-    LaunchTBHWidget = "LaunchTBHWidget",
-    TBH = "LaunchTBHWidget",
-    SendTBHChatCount = "SendTBHChatCount",
-    SimulatePickup = "SimulatePickup"
+    LaunchAFKWidget = "LaunchAFKWidget",
+    AFK = "LaunchAFKWidget",
+    SendAFKChatCount = "SendAFKChatCount",
+    SimulatePickup = "SimulatePickup",
+    QuestReviewMock = "QuestReviewMock",
+    SeasonAbyssSettlementMock = "SeasonAbyssSettlementMock",
+    TDS = "TestDelegateSig"
   }
+  for CommandName, FunctionName in pairs(GMCommandExtensions.Commands) do
+    local UpperCommandName = string.upper(CommandName)
+    for ExistingCommandName in pairs(self.Commands) do
+      assert(string.upper(ExistingCommandName) ~= UpperCommandName, string.format("GM指令冲突: %s", CommandName))
+    end
+    self.Commands[CommandName] = FunctionName
+  end
 end
 
 function GM_Command:GuildResource()
@@ -1262,6 +1280,14 @@ function GM_Command:QualityLevel(Level)
   Const.ScalabilityUpdateTime = Const.ScalabilityUpdateTime + 1
 end
 
+function GM_Command:OpenDNASeasonBag()
+  return require("Test.DNASeasonBag.GMPreview"):Open(self:GetGameInstance())
+end
+
+function GM_Command:CloseDNASeasonBag()
+  return require("Test.DNASeasonBag.GMPreview"):Close()
+end
+
 function GM_Command:OpenUI(UIName, ...)
   local GameInstance = self:GetGameInstance()
   local UIManager = GameInstance:GetGameUIManager()
@@ -1275,6 +1301,83 @@ function GM_Command:OpenUI(UIName, ...)
     return
   end
   return UIManager:LoadUI(UIConfig.resource, UIName, UIConfig.zorder)
+end
+
+function GM_Command:QuestReviewMock(QuestId)
+  local GameInstance = self:GetGameInstance()
+  local UIManager = GameInstance and GameInstance:GetGameUIManager()
+  if not UIManager then
+    ScreenPrint("[QuestReviewMock] 找不到 UIManager，无法打开界面")
+    return
+  end
+  local Ok, CreateMockData = pcall(require, "Test.UI.QuestReviewMockData")
+  if not Ok then
+    ScreenPrint("[QuestReviewMock] 加载假数据失败（测试数据不随发行包走）：" .. tostring(CreateMockData))
+    return
+  end
+  local Chapters = CreateMockData()
+  local TargetQuestId = tonumber(QuestId)
+  if 0 == TargetQuestId then
+    TargetQuestId = nil
+  end
+  UIManager:LoadUINew("QuestReviewRoot", Chapters, TargetQuestId)
+  ScreenPrint(string.format("[QuestReviewMock] 已用假数据打开回溯界面：%d 个章节，一次性定位任务：%s", #Chapters, TargetQuestId and tostring(TargetQuestId) or "无"))
+end
+
+function GM_Command:SeasonAbyssSettlementMock(Index)
+  local GameInstance = self:GetGameInstance()
+  local UIManager = GameInstance and GameInstance:GetGameUIManager()
+  if not UIManager then
+    ScreenPrint("[SeasonAbyssSettlementMock] 找不到 UIManager，无法打开界面")
+    return
+  end
+  local Ok, CreateMock = pcall(require, "Test.UI.SeasonAbyssSettlementMockData")
+  if not Ok then
+    ScreenPrint("[SeasonAbyssSettlementMock] 加载假数据失败（测试数据不随发行包走）：" .. tostring(CreateMock))
+    return
+  end
+  local Cases = CreateMock()
+  local Idx = "list" == Index and 0 or tonumber(Index) or 1
+  if 0 == Idx then
+    ScreenPrint(string.format("[SeasonAbyssSettlementMock] 共 %d 个用例：", #Cases))
+    for i, Case in ipairs(Cases) do
+      ScreenPrint(string.format("  %d. %s —— %s", i, Case.Name, Case.Desc or ""))
+    end
+    ScreenPrint("用法：gm SeasonAbyssSettlementMock [序号|list]")
+    return
+  end
+  local Case = Cases[Idx]
+  if not Case then
+    ScreenPrint(string.format("[SeasonAbyssSettlementMock] 用例 %s 不存在（共 %d 个）", tostring(Idx), #Cases))
+    return
+  end
+  local Widget = UIManager:LoadUINew("SeasonAbyssSettlement", Case.Data)
+  if not Widget then
+    ScreenPrint("[SeasonAbyssSettlementMock] 界面没打开：检查 SystemUI 表的 SeasonAbyssSettlement 与蓝图路径是否一致")
+    return
+  end
+  Widget:BindEventOnExit(self, function()
+    ScreenPrint("[SeasonAbyssSettlementMock] 收到退出回调")
+  end)
+  Widget:BindEventOnRetry(self, function(_, Req)
+    ScreenPrint(string.format("[SeasonAbyssSettlementMock] 再次挑战：Floor=%s FloorId=%s", tostring(Req and Req.Floor), tostring(Req and Req.FloorId)))
+  end)
+  Widget:BindEventOnGotoFloor(self, function(_, Req)
+    ScreenPrint(string.format("[SeasonAbyssSettlementMock] 前往：Floor=%s FloorId=%s Index=%s", tostring(Req and Req.Floor), tostring(Req and Req.FloorId), tostring(Req and Req.Index)))
+  end)
+  Widget:BindEventOnQuickJumpChanged(self, function(_, bChecked)
+    ScreenPrint("[SeasonAbyssSettlementMock] 快速前往勾选：" .. tostring(bChecked))
+  end)
+  Widget:BindEventOnFloorSelected(self, function(_, Item, FloorIndex)
+    ScreenPrint(string.format("[SeasonAbyssSettlementMock] 选中层：Floor=%s Index=%s", tostring(Item and Item.Floor), tostring(FloorIndex)))
+  end)
+  Widget:BindEventOnClosed(self, function()
+    ScreenPrint("[SeasonAbyssSettlementMock] 界面已关闭")
+  end)
+  if Case.Ranking then
+    Widget:SetRankData(Case.Ranking)
+  end
+  ScreenPrint(string.format("[SeasonAbyssSettlementMock] 已打开用例 %d：%s", Idx, Case.Name))
 end
 
 local function BuildAppearanceRankMockData()
@@ -1886,6 +1989,15 @@ function GM_Command:ComboCountSyncProfile(ResultCount)
   self:ServerBattleCommand("ComboCountSyncProfile", self.Player.Eid, tonumber(ResultCount) or 1000)
 end
 
+function GM_Command:AttributeDebugger()
+  local WorldContext = not self.Player and GWorld and GWorld.GameInstance
+  if not WorldContext then
+    ScreenPrint("打开属性调试器失败：找不到 WorldContext")
+    return
+  end
+  UE4.UKismetSystemLibrary.ExecuteConsoleCommand(WorldContext, "em.AttributeDebugger", nil)
+end
+
 function GM_Command:GetOrSetPlayerAttr(AttrName, Value)
   if not AttrName then
     ScreenPrint(string.format("至少需要传入属性名才可进行查询操作"))
@@ -2466,6 +2578,32 @@ function GM_Command:TestSuperCycle(Type)
   else
     print("TestSuperCycle: 恢复验证调用异常: " .. tostring(VerifyErr))
   end
+end
+
+function GM_Command:TestUnLuaSetMapType()
+  local GameState = UE4.UGameplayStatics.GetGameState(self.Player)
+  if not IsValid(GameState) then
+    print("TestUnLuaSetMapType: no valid game state")
+    return
+  end
+  GameState.CustomNpcSet = UE4.TSet(UE4.ACustomNPC)
+  if 0 ~= GameState.CustomNpcSet:Num() then
+    print("TestUnLuaSetMapType: FAILED, valid TSet assignment broken")
+    return
+  end
+  GameState.CustomNpcSet = UE4.FVector(0, 0, 0)
+  if 0 ~= GameState.CustomNpcSet:Num() then
+    print("TestUnLuaSetMapType: FAILED, TSet property was modified by wrong-type userdata")
+    return
+  end
+  print("TestUnLuaSetMapType: OK，进程存活且属性未被修改（修复前此处崩溃，请同时确认日志有 UnLua Warning）")
+  local OldNum = GameState.DefBaseMap:Length()
+  GameState.DefBaseMap = UE4.FVector(0, 0, 0)
+  if GameState.DefBaseMap:Length() ~= OldNum then
+    print("TestUnLuaSetMapType: FAILED, TMap property was modified by wrong-type userdata")
+    return
+  end
+  print("TestUnLuaSetMapType: OK，进程存活且属性未被修改（修复前此处崩溃，请同时确认日志有 UnLua Warning）")
 end
 
 function GM_Command:YLYTEST(type, StaticCreatorId, Speed, TransTime, Arg5)
@@ -5001,6 +5139,32 @@ function GM_Command:DisableSignBoardTalkLimit()
   DebugPrint("[SignBoardTalk] DisableSignBoardTalkLimit = " .. tostring(GMVariable.DisableSignBoardTalkLimit))
 end
 
+function GM_Command:PlayGossipTalk(NpcGossipId)
+  local NpcGossipIdText = NpcGossipId
+  NpcGossipId = tonumber(NpcGossipId)
+  if not NpcGossipId then
+    return "NpcGossipId 非法:" .. tostring(NpcGossipIdText)
+  end
+  local SignBoardBubbleTalkModel = require("BluePrints.UI.WBP.SignBoardBubble.SignBoardBubbleTalkModel")
+  local TalkTriggerId = SignBoardBubbleTalkModel:GetTalkTriggerId(NpcGossipId)
+  if not TalkTriggerId then
+    return string.format("NpcGossipTrigger[%d] 不存在或未配置 RelatedTalks", NpcGossipId)
+  end
+  local TalkAsyncAction = UE4.UPlayTalkAsyncAction.PlayTalk(GWorld.GameInstance, TalkTriggerId, nil)
+  if not IsValid(TalkAsyncAction) then
+    return "播放失败：TalkSubsystem 无效"
+  end
+  local RelatedNPCIds = TArray(0)
+  local NpcIdText = {}
+  for _, NpcId in pairs(SignBoardBubbleTalkModel:GetNpcCombination(NpcGossipId) or {}) do
+    RelatedNPCIds:Add(NpcId)
+    table.insert(NpcIdText, NpcId)
+  end
+  TalkAsyncAction.RelatedNPCIds = RelatedNPCIds
+  TalkAsyncAction:Activate()
+  return string.format("PlayGossipTalk: NpcGossipId=%d RelatedTalks=%d NpcCombination=%s", NpcGossipId, TalkTriggerId, table.concat(NpcIdText, ","))
+end
+
 function GM_Command:RequireAndEnterDS(DungeonId, Reason)
   local Avatar = GWorld:GetAvatar()
   
@@ -5105,6 +5269,24 @@ function GM_Command:EnterRaidFloor(arg)
   local RaidFloorInfo = DataMgr.RaidFloor[FloorId]
   local RaidSeasonInfo = DataMgr.RaidSeason[RaidFloorInfo.RaidSeason]
   Avatar:EnterEventDungeon(nil, RaidFloorInfo.DungeonId, nil, RaidSeasonInfo.EventId, {FloorId = FloorId})
+end
+
+function GM_Command:EnterRiftFloor(arg)
+  local FloorId = tonumber(arg)
+  local Avatar = GWorld:GetAvatar()
+  if not Avatar then
+    DebugPrint("GM_Command:EnterRiftFloor Avatar is nil")
+    return
+  end
+  if not FloorId or not DataMgr.RiftFloor[FloorId] then
+    DebugPrint("GM_Command:EnterRiftFloor invalid FloorId:", tostring(arg))
+    return
+  end
+  Avatar:EnterRiftDungeon(FloorId, function(Ret)
+    if not ErrorCode:Check(Ret) then
+      DebugPrint("GM_Command:EnterRiftFloor failed. FloorId:", FloorId, "Ret:", Ret, ErrorCode:Name(Ret))
+    end
+  end)
 end
 
 function GM_Command:StartBattle()
@@ -5749,7 +5931,14 @@ function GM_Command:ShowRealAttr()
   self.Player = UE4.UGameplayStatics.GetPlayerCharacter(GameInstance, 0)
   local ATK = self.Player:GetAttr("ATK")
   local ATK_Char = self.Player:GetAttr("ATK_Char")
+  local Weapon = self.Player:GetCurrentWeapon()
   local ATK_Wepon = ATK - ATK_Char
+  if Weapon then
+    ATK_Wepon = 0
+    for Element, _ in pairs(DataMgr.Attribute) do
+      ATK_Wepon = ATK_Wepon + (Weapon:GetAttr("ATK_" .. Element) or 0)
+    end
+  end
   local SkillIntensity = self.Player:GetAttr("SkillIntensity")
   local SkillSustain = self.Player:GetAttr("SkillSustain")
   local SkillRange = self.Player:GetAttr("SkillRange")
@@ -5758,7 +5947,6 @@ function GM_Command:ShowRealAttr()
   local EnmityValue = string.format("%.2f", (1 + (self.Player:GetAttr("EnmityValue") or 0)) * 100)
   ScreenPrint("背水：" .. EnmityValue .. "%")
   ScreenPrint("昂扬：" .. StrongValue .. "%")
-  local Weapon = self.Player:GetCurrentWeapon()
   if Weapon then
     local CRI = string.format("%.2f", Weapon:GetAttr("CRI") * 100)
     local CRD = string.format("%.2f", Weapon:GetAttr("CRD") * 100)
@@ -7352,13 +7540,18 @@ function GM_Command:PrintDynamicEventInfo(Id)
 end
 
 function GM_Command:UseMobileUnitBudget(bEnable)
+  local bUse = 0 ~= tonumber(bEnable or 0)
   local UnitBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(self.Player, UUnitBudgetAllocatorSubsystem)
   if UnitBudgetMgr then
-    if 0 == tonumber(bEnable) then
-      UnitBudgetMgr.bUseMobile = false
-    else
-      UnitBudgetMgr.bUseMobile = true
-    end
+    UnitBudgetMgr.bUseMobile = bUse
+  end
+  local MeshLODBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(self.Player, UUnitMeshLODBudgetSubsystem)
+  if MeshLODBudgetMgr then
+    MeshLODBudgetMgr.bUseMobile = bUse
+  end
+  local HiddenBudgetMgr = USubsystemBlueprintLibrary.GetGameInstanceSubsystem(self.Player, UUnitHiddenBudgetSubsystem)
+  if HiddenBudgetMgr then
+    HiddenBudgetMgr.bUseMobile = bUse
   end
 end
 
@@ -10058,7 +10251,6 @@ function GM_Command:EnableShowLevelLoadingInfo(bEnabled)
   end
   local GMVariable = require("BluePrints.UI.GMInterface.GMVariable")
   GMVariable.EnableShowLevelLoadingInfo = bEnabled
-  _G.EnableShowLevelLoadingInfo = bEnabled
 end
 
 function GM_Command:ExportAllAssetPathFromModelData()
@@ -11154,28 +11346,26 @@ function GM_Command:_GetValidTeamHallDungeonLevelIndex(SecondType, DungeonLevel)
   return 1
 end
 
-function GM_Command:LaunchTBHWidget()
+function GM_Command:LaunchAFKWidget()
   if not UE4.UEMTaskbarRewardLibrary then
-    ScreenPrint("[TBH] UE4.UEMTaskbarRewardLibrary is nil, C++ module may not be compiled/loaded.")
+    ScreenPrint("[AFK] UE4.UEMTaskbarRewardLibrary is nil, C++ module may not be compiled/loaded.")
     return
   end
-  local bOk, Result = pcall(function()
-    return UE4.UEMTaskbarRewardLibrary.LaunchTaskbarRewardWidget()
-  end)
-  if not bOk then
-    ScreenPrint("[TBH] Launch failed (pcall error): " .. tostring(Result))
-    return
-  end
-  ScreenPrint("[TBH] Launch result: " .. tostring(Result))
   local GameInstance = GWorld.GameInstance
-  if GameInstance and GameInstance:SyncTBHCharacterState() then
-    ScreenPrint("[TBH] Synced character state to taskbar widget")
+  if not GameInstance or not GameInstance.LaunchAFKWidget then
+    ScreenPrint("[AFK] GameInstance.LaunchAFKWidget not available")
+    return
+  end
+  if GameInstance:LaunchAFKWidget() then
+    ScreenPrint("[AFK] Widget launched, account/character/char list synced")
+  else
+    ScreenPrint("[AFK] Launch failed")
   end
 end
 
-function GM_Command:SendTBHChatCount(Team, World, Party)
+function GM_Command:SendAFKChatCount(Team, World, Party)
   if not UE4.UEMTaskbarRewardLibrary then
-    ScreenPrint("[TBH] UE4.UEMTaskbarRewardLibrary is nil, C++ module may not be compiled/loaded.")
+    ScreenPrint("[AFK] UE4.UEMTaskbarRewardLibrary is nil, C++ module may not be compiled/loaded.")
     return
   end
   Team, World, Party = tonumber(Team) or 0, tonumber(World) or 0, tonumber(Party) or 0
@@ -11183,10 +11373,109 @@ function GM_Command:SendTBHChatCount(Team, World, Party)
     UE4.UEMTaskbarRewardLibrary.SendTaskbarChatCount(Team, World, Party)
   end)
   if not bOk then
-    ScreenPrint("[TBH] Send chat count failed: " .. tostring(Err))
+    ScreenPrint("[AFK] Send chat count failed: " .. tostring(Err))
     return
   end
-  ScreenPrint(string.format("[TBH] Sent chat unread: team=%d, world=%d, party=%d", Team, World, Party))
+  ScreenPrint(string.format("[AFK] Sent chat unread: team=%d, world=%d, party=%d", Team, World, Party))
 end
 
+function GM_Command:TestDelegateSig(Mode)
+  Mode = string.lower(tostring(Mode or "all"))
+  if "multi" ~= Mode and "timer" ~= Mode and "all" ~= Mode then
+    ScreenPrint("[TestDelegateSig] 用法: TestDelegateSig [multi|timer|all]")
+    return
+  end
+  local GameInstance = GWorld and GWorld.GameInstance
+  if not IsValid(GameInstance) then
+    ScreenPrint("[TestDelegateSig] GameInstance 无效，无法测试")
+    return
+  end
+  if "multi" == Mode or "all" == Mode then
+    self:TestDelegateSig_Multi(GameInstance)
+  end
+  if "timer" == Mode or "all" == Mode then
+    self:TestDelegateSig_Timer(GameInstance)
+  end
+end
+
+function GM_Command:GetTestDelegateSigInputSubsystem(GameInstance)
+  local GameUIManager = GameInstance:GetGameUIManager()
+  local InputSubsystem = GameUIManager and GameUIManager:GetGameInputModeSubsystem(GameInstance)
+  if not IsValid(InputSubsystem) then
+    ScreenPrint("[TestDelegateSig] GameInputModeSubsystem 无效，跳过带参多播委托相关用例")
+    return nil
+  end
+  return InputSubsystem
+end
+
+function GM_Command:TestDelegateSig_Multi(GameInstance)
+  local InputSubsystem = self:GetTestDelegateSigInputSubsystem(GameInstance)
+  if not InputSubsystem then
+    return
+  end
+  local State = {
+    CallCount = 0,
+    NoArgOk = false,
+    TwoArgOk = false
+  }
+  
+  local function Fn(Object, A, B)
+    State.CallCount = State.CallCount + 1
+    print("CallCount", State.CallCount, "A", A, "B", B)
+    if nil == A and nil == B then
+      State.NoArgOk = true
+    elseif A == UE4.ECommonInputType.Gamepad and "GMTest" == B then
+      State.TwoArgOk = true
+    end
+  end
+  
+  InputSubsystem.OnInputMethodChanged:Add(GameInstance, Fn)
+  GameInstance.ApplicationHasEnteredForegroundDelegate:Add(GameInstance, Fn)
+  GameInstance.ApplicationHasEnteredForegroundDelegate:Broadcast()
+  InputSubsystem.OnInputMethodChanged:Broadcast(UE4.ECommonInputType.Gamepad, "GMTest")
+  InputSubsystem.OnInputMethodChanged:Remove(GameInstance, Fn)
+  GameInstance.ApplicationHasEnteredForegroundDelegate:Remove(GameInstance, Fn)
+  local Pass = 2 == State.CallCount and State.NoArgOk and State.TwoArgOk
+  ScreenPrint(string.format("[TestDelegateSig][multi] %s (期望: 回调2次, 无参/带参各命中1次; 实际: %d 次, 无参=%s, 带参=%s)", Pass and "PASS" or "FAIL", State.CallCount, tostring(State.NoArgOk), tostring(State.TwoArgOk)))
+end
+
+function GM_Command:TestDelegateSig_Timer(GameInstance)
+  local InputSubsystem = self:GetTestDelegateSigInputSubsystem(GameInstance)
+  local State = {TimerFires = 0, MultiCalls = 0}
+  
+  local function Fn(Object, A, B)
+    if nil == A and nil == B then
+      State.TimerFires = State.TimerFires + 1
+    elseif A == UE4.ECommonInputType.Gamepad and "GMTest" == B then
+      State.MultiCalls = State.MultiCalls + 1
+    end
+  end
+  
+  local TimerHandle = UE4.UKismetSystemLibrary.K2_SetTimerDelegate({GameInstance, Fn}, 0.5, true, 0)
+  if InputSubsystem then
+    InputSubsystem.OnInputMethodChanged:Add(GameInstance, Fn)
+  end
+  GameInstance:RegisterLoopTimerHandler(Fn)
+  GameInstance:AddTimer(2.5, function()
+    local FiresBeforeStop = State.TimerFires
+    if InputSubsystem then
+      InputSubsystem.OnInputMethodChanged:Broadcast(UE4.ECommonInputType.Gamepad, "GMTest")
+      InputSubsystem.OnInputMethodChanged:Remove(GameInstance, Fn)
+    end
+    local Pass = State.TimerFires > 0 and State.MultiCalls > 0
+    ScreenPrint(string.format("[TestDelegateSig][timer] 触发校验 %s (定时器触发 %d 次, 多播命中=%s)", Pass and "PASS" or "FAIL", State.TimerFires, tostring(State.MultiCalls > 0)))
+    GameInstance:RemoveTimerHandler(Fn)
+    UE4.UKismetSystemLibrary.K2_ClearAndInvalidateTimerHandle(GameInstance, TimerHandle)
+    GameInstance:AddTimer(0.8, function()
+      local FiresAfterStop = State.TimerFires - FiresBeforeStop
+      ScreenPrint(string.format("[TestDelegateSig][timer] 停止校验 %s (停止后额外触发 %d 次)", 0 == FiresAfterStop and "PASS" or "FAIL", FiresAfterStop))
+    end, false, 0, "TestDelegateSig_StopCheck")
+  end, false, 0, "TestDelegateSig_Check")
+  ScreenPrint("[TestDelegateSig][timer] 已启动定时器测试，约 3.5 秒后输出 PASS/FAIL 结果")
+end
+
+for FunctionName, Function in pairs(GMCommandExtensions.Methods) do
+  assert(GM_Command[FunctionName] == nil, string.format("GM处理函数冲突: %s", FunctionName))
+  GM_Command[FunctionName] = Function
+end
 return GM_Command

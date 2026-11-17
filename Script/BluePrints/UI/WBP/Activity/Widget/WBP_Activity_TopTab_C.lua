@@ -28,6 +28,14 @@ function M:Init(Info)
   else
     self.WBP_Com_Tab_ResourceBar:SetVisibility(UIConst.VisibilityOp.Collapsed)
   end
+  self.WBP_Com_Tab_ResourceBar:InitSift(Info.SiftInfo)
+  if Info.SiftInfo and Info.SiftInfo.bVisible then
+    if not Info.OverridenTopResouces then
+      self.WBP_Com_Tab_ResourceBar:ClearChildren()
+      self.WBP_Com_Tab_ResourceBar:InitResourceBar(nil, false)
+    end
+    self.WBP_Com_Tab_ResourceBar:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
+  end
   self:InitVersionInfo()
 end
 

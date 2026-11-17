@@ -205,6 +205,9 @@ function M:Init(IsMiniMap, RegionID, MainMap, InitCompleteFunc)
     return
   end
   self.RegionData = DataMgr.Region[self.RegionID]
+  if not self.IsMiniMap and self.MainMap and self.MainMap.FamePreview then
+    self.MainMap.FamePreview:SetRegionName(self.MainMap)
+  end
   if self.RegionData.IsBlackBg then
     self:PlayAnimation(self.BlackBg)
   else
@@ -325,17 +328,18 @@ function M:InitCoroutine()
   elseif self.FloorWidgetTable and CommonUtils.IsEmpty(self.FloorWidgetTable) then
     self:OnScaleChange(self.CurrentPercent)
   end
-  self:InitTaskArea()
-  if self.InitCompleteFunc then
-    self.InitCompleteFunc()
-  end
-  self:InitDispatchCondition()
-  self.InitComplete = true
-  self.CoroutineInitObj = nil
-  if self.TrackTarget then
-    self:CreateTrackIndicator(self.TrackTarget)
-  end
-  self.ModeComp:PostInit(self)
+  self:InitTaskArea(function()
+    if self.InitCompleteFunc then
+      self.InitCompleteFunc()
+    end
+    self:InitDispatchCondition()
+    self.InitComplete = true
+    self.CoroutineInitObj = nil
+    if self.TrackTarget then
+      self:CreateTrackIndicator(self.TrackTarget)
+    end
+    self.ModeComp:PostInit(self)
+  end)
 end
 
 function M:InitCoroutineCheck(Index)
@@ -917,6 +921,27 @@ function M:NewPointAsync(Coroutine)
   Select.Slot:SetZOrder(10)
   self.ModeComp:RegisterPoint(self, Point)
   return Point, Select
+end
+
+function M:OnPointIconLoaded(Point, Icon)
+  local PageHost = self.ModeComp and self.ModeComp.GetPageHost and self.ModeComp:GetPageHost()
+  local SelectItems = {}
+  if IsValid(PageHost) and IsValid(PageHost.ScrollBox_Interactive) then
+    SelectItems = PageHost.ScrollBox_Interactive:GetAllChildren():ToTable()
+  end
+  for _, Item in pairs(SelectItems) do
+    if Item.SelectPoint == Point then
+      Item.Img_Icon:SetBrushFromTexture(Icon)
+    end
+  end
+  if Point ~= self.CurrentSelectPoint then
+    return
+  end
+  local ConveyWidget = self.LevelMap_Convey_Widget_PC
+  if not IsValid(ConveyWidget) or not ConveyWidget:IsVisible() then
+    return
+  end
+  ConveyWidget.Img_GuidePoint_Icon:SetBrushFromTexture(Icon, true)
 end
 
 function M:RemovePoint(Point)
@@ -1985,7 +2010,32 @@ function M:ChangeRegionForSmartIndicator(InTaskSubRegionId, TrackingQuestChainId
     return
   end
   local RegionId = DataMgr.SubRegion[InTaskSubRegionId].RegionId
-  if DataMgr.RegionGraph[Avatar.CurrentRegionId] and DataMgr.RegionGraph[Avatar.CurrentRegionId].RegionStart == nil and DataMgr.RegionGraph[InTaskSubRegionId] and DataMgr.RegionGraph[InTaskSubRegionId].RegionStart == nil then
+  if InTaskSubRegionId == Const.HomeBaseSubRegionId then
+    local TargetRegionId, Data = TaskUtils:TryGetSmartPointDataForRegionMap(Avatar.CurrentRegionId, InTaskSubRegionId)
+    if not (Data and Data[1]) or not Data[2] then
+      local HomeBaseSmartPointData = TryGetSmartPointDataForRegionMap(InTaskSubRegionId)
+      if HomeBaseSmartPointData then
+        local HomeBaseSubRegionData = DataMgr.SubRegion[HomeBaseSmartPointData.SubRegionId]
+        if HomeBaseSubRegionData then
+          TargetRegionId = HomeBaseSubRegionData.RegionId
+          Data = HomeBaseSmartPointData.Data
+        end
+      end
+    end
+    if Data and Data[1] and Data[2] then
+      if nil == TargetRegionId and DataMgr.SubRegion[Data[1]] then
+        TargetRegionId = DataMgr.SubRegion[Data[1]].RegionId
+      end
+      if TargetRegionId then
+        self:ChangeRegion(TargetRegionId, function()
+          self:AddMainTaskGuidePointToRegionMapForTrackingQuest(Data[2])
+          self:MoveMapToQuestTarget(TrackingQuestChainId)
+        end)
+        return
+      end
+    end
+  end
+  if DataMgr.RegionGraph[Avatar.CurrentRegionId] and nil == DataMgr.RegionGraph[Avatar.CurrentRegionId].RegionStart and DataMgr.RegionGraph[InTaskSubRegionId] and nil == DataMgr.RegionGraph[InTaskSubRegionId].RegionStart then
     local TargetRegionTargetDatas = DataMgr.RegionGraph[InTaskSubRegionId].SubRegionTarget.RegionTarget
     for _, IterData in pairs(TargetRegionTargetDatas) do
       if IterData and IterData[1] and IterData[2] then
@@ -1997,7 +2047,7 @@ function M:ChangeRegionForSmartIndicator(InTaskSubRegionId, TrackingQuestChainId
         return
       end
     end
-  elseif self:CheckIsAnyTeleporPointUnlock(InTaskSubRegionId, true) or DataMgr.RegionGraph[Avatar.CurrentRegionId] and DataMgr.RegionGraph[Avatar.CurrentRegionId].RegionStart == nil then
+  elseif self:CheckIsAnyTeleporPointUnlock(InTaskSubRegionId, true) or DataMgr.RegionGraph[Avatar.CurrentRegionId] and nil == DataMgr.RegionGraph[Avatar.CurrentRegionId].RegionStart then
     self:ChangeRegion(RegionId, function()
       self:ShowMissionIndicatorsInRegionMap()
       self:MoveMapToQuestTarget(TrackingQuestChainId)
@@ -2016,7 +2066,7 @@ function M:ChangeRegionForSmartIndicator(InTaskSubRegionId, TrackingQuestChainId
         self:MoveMapToQuestTarget(TrackingQuestChainId)
       end)
     else
-      if DataMgr.RegionGraph[InTaskSubRegionId] == nil or nil == DataMgr.RegionGraph[InTaskSubRegionId].SubRegionTarget or nil == DataMgr.RegionGraph[InTaskSubRegionId].SubRegionTarget.RegionTarget then
+      if nil == DataMgr.RegionGraph[InTaskSubRegionId] or nil == DataMgr.RegionGraph[InTaskSubRegionId].SubRegionTarget or nil == DataMgr.RegionGraph[InTaskSubRegionId].SubRegionTarget.RegionTarget then
         self:ChangeRegion(RegionId, function()
           self:ShowMissionIndicatorsInRegionMap()
           self:MoveMapToQuestTarget(TrackingQuestChainId)

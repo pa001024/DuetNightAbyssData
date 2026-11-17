@@ -69,930 +69,930 @@ T.RT_20 = {
   [1] = T.RT_19
 }
 T.RT_21 = {
-  0,
-  0,
-  -5
-}
-T.RT_22 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.5
 }
-T.RT_23 = {
+T.RT_22 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.87
 }
-T.RT_24 = {Function = "PlaySE", SEId = 10003001}
-T.RT_25 = {
-  [1] = T.RT_23,
+T.RT_23 = {Function = "PlaySE", SEId = 10003001}
+T.RT_24 = {
+  [1] = T.RT_22,
   [2] = T.RT_10,
-  [3] = T.RT_24
+  [3] = T.RT_23
 }
-T.RT_26 = {
+T.RT_25 = {
   FXId = 1000302,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_27 = {Function = "PlaySE", SEId = 10003008}
-T.RT_28 = {
+T.RT_26 = {Function = "PlaySE", SEId = 10003008}
+T.RT_27 = {
   [1] = T.RT_7,
   [2] = T.RT_18,
-  [3] = T.RT_26,
-  [4] = T.RT_27
+  [3] = T.RT_25,
+  [4] = T.RT_26
 }
-T.RT_29 = {
+T.RT_28 = {
   BuffId = 1000301,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_30 = {
-  [1] = T.RT_29
+T.RT_29 = {
+  [1] = T.RT_28
 }
-T.RT_31 = {
+T.RT_30 = {
   0,
   150,
   0
 }
-T.RT_32 = {
+T.RT_31 = {
   FXId = 1000402,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_33 = {
+T.RT_32 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.5
 }
-T.RT_34 = {FXId = 1000404, Function = "PlayFX"}
-T.RT_35 = {
+T.RT_33 = {FXId = 1000404, Function = "PlayFX"}
+T.RT_34 = {
   CauseHit = "HitFly_XY500Z1000",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_36 = {
+T.RT_35 = {
   0,
   0,
   100
 }
-T.RT_37 = {"MeleeWord"}
-T.RT_38 = {Function = "PlayFX", WeaponFXGroupName = "Hit1"}
-T.RT_39 = {
+T.RT_36 = {"MeleeWord"}
+T.RT_37 = {Function = "PlayFX", WeaponFXGroupName = "Hit1"}
+T.RT_38 = {
   CauseHit = "LightHit_50",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_40 = {"Skill", "Skill2"}
-T.RT_41 = {FXId = 25, Function = "PlayFX"}
-T.RT_42 = {
+T.RT_39 = {"Skill", "Skill2"}
+T.RT_40 = {FXId = 25, Function = "PlayFX"}
+T.RT_41 = {
   BaseAttr = "MaxHp",
   DamageType = "Default",
   Function = "Heal",
   Rate = "#1"
 }
-T.RT_43 = {
-  [1] = T.RT_42
+T.RT_42 = {
+  [1] = T.RT_41
 }
-T.RT_44 = {
+T.RT_43 = {
   "Melee",
   "Weapon",
   "Attack"
 }
-T.RT_45 = {
+T.RT_44 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 1.35
 }
-T.RT_46 = {
+T.RT_45 = {
   CauseHit = "LightHit_100_F",
   Function = "CutToughness",
   Value = 25
 }
-T.RT_47 = {
+T.RT_46 = {
   Condition = 100,
   Delay = 0.05,
   Dilation = 0,
   Duration = 0.03,
   Function = "HitStop"
 }
-T.RT_48 = {
+T.RT_47 = {
   Function = "PlaySE",
   MeleeHitLevel = "Normal",
   SEId = 104
 }
-T.RT_49 = {
+T.RT_48 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 1.5
 }
-T.RT_50 = {
+T.RT_49 = {
   60,
   90,
   0
 }
-T.RT_51 = {
+T.RT_50 = {
   Condition = 100,
   Delay = 0.1,
   Dilation = 0,
   Duration = 0.03,
   Function = "HitStop"
 }
-T.RT_52 = {
+T.RT_51 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 1.2
 }
-T.RT_53 = {
+T.RT_52 = {
   185,
   90,
   0
 }
-T.RT_54 = {
+T.RT_53 = {
   CauseHit = "LightHit_100_F",
   Delay = 0.05,
   Function = "CutToughness",
   Value = 30
 }
-T.RT_55 = {
+T.RT_54 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 2.46
 }
-T.RT_56 = {
+T.RT_55 = {
   90,
   90,
   0
 }
-T.RT_57 = {
+T.RT_56 = {
   Condition = 100,
   Delay = 0.05,
   Dilation = 0,
   Duration = 0.07,
   Function = "HitStop"
 }
-T.RT_58 = {
+T.RT_57 = {
   Function = "PlaySE",
   MeleeHitLevel = "Heavy",
   SEId = 104
 }
-T.RT_59 = {
+T.RT_58 = {
   200,
   90,
   0
 }
-T.RT_60 = {
+T.RT_59 = {
   "Melee",
   "Weapon",
   "HeavyAttack"
 }
-T.RT_61 = {
+T.RT_60 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "ClearComboCount",
   PassiveEffectId = 102
 }
-T.RT_62 = {
+T.RT_61 = {
   Function = "PlayFX",
   MaxHitFXNum = 5,
   WeaponFXGroupName = "Hit1"
 }
-T.RT_63 = {
+T.RT_62 = {
   CauseHit = "HitFly_XY800Z400_F",
   Function = "CutToughness",
   Value = 73
 }
-T.RT_64 = {
+T.RT_63 = {
   Condition = 100,
   Dilation = 0,
   Duration = 0.03,
   Function = "HitStop"
 }
-T.RT_65 = {FXId = 10101302, Function = "PlayFX"}
-T.RT_66 = {"Melee", "RouB101"}
-T.RT_67 = {
+T.RT_64 = {FXId = 10101302, Function = "PlayFX"}
+T.RT_65 = {"Melee", "RouB101"}
+T.RT_66 = {
   Acceleration = 35000,
   AccelerationTime = 0.25,
   Angle = 30,
   Function = "AddCameraSpeed"
 }
-T.RT_68 = {
-  [1] = T.RT_67
+T.RT_67 = {
+  [1] = T.RT_66
 }
-T.RT_69 = {
+T.RT_68 = {
   "Melee",
   "Weapon",
   "FallAttack"
 }
-T.RT_70 = {
+T.RT_69 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_69,
+  DamageTag = T.RT_68,
   Function = "Damage",
   Rate = 1.54
 }
-T.RT_71 = {
+T.RT_70 = {
   CauseHit = "HitFly_XY400Z600",
   Function = "CutToughness",
   Value = 33
 }
-T.RT_72 = {Function = "MakeSound", SoundSourceId = 7}
-T.RT_73 = {
+T.RT_71 = {Function = "MakeSound", SoundSourceId = 7}
+T.RT_72 = {
   "Melee",
   "Weapon",
   "SlideAttack"
 }
-T.RT_74 = {
+T.RT_73 = {
   0,
   90,
   0
 }
-T.RT_75 = {
+T.RT_74 = {
   Function = "PlayFX",
-  FxRotator = T.RT_74,
+  FxRotator = T.RT_73,
   IsFaceToChar = true,
   MaxHitFXNum = 3,
   WeaponFXGroupName = "Hit"
 }
-T.RT_76 = {
+T.RT_75 = {
   CauseHit = "HitFly_XY200Z300_F",
   Function = "CutToughness",
   Value = 33
 }
-T.RT_77 = {
+T.RT_76 = {
   Condition = 100,
   Dilation = 0,
   Duration = 0.1,
   Function = "HitStop"
 }
-T.RT_78 = {
+T.RT_77 = {
   ChargeAmount = 1,
   Function = "ChargeBullet"
 }
-T.RT_79 = {Function = "AddBullet", Value = 1}
-T.RT_80 = {
+T.RT_78 = {Function = "AddBullet", Value = 1}
+T.RT_79 = {
   Function = "AddEnergyShield",
   IsOverShield = 1,
   Rate = 0,
   Value = "#1"
 }
-T.RT_81 = {
-  [1] = T.RT_80
+T.RT_80 = {
+  [1] = T.RT_79
 }
-T.RT_82 = {ATK = 1}
-T.RT_83 = {
+T.RT_81 = {ATK = 1}
+T.RT_82 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_84 = {
+T.RT_83 = {
   CauseHit = "LightHit_100_F",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_85 = {
+T.RT_84 = {
   180,
   90,
   0
 }
-T.RT_86 = {
+T.RT_85 = {
   CauseHit = "HitFly_XY200Z300_F",
   Function = "CutToughness",
   Value = 25
 }
-T.RT_87 = {
+T.RT_86 = {
   Function = "PlayFX",
   MaxHitFXNum = 3,
   WeaponFXGroupName = "Hit1"
 }
-T.RT_88 = {
+T.RT_87 = {
   CauseHit = "HitFly_XY400Z300_F",
   Function = "CutToughness",
   Value = 40
 }
-T.RT_89 = {Function = "AddSp", SpChange = "#1"}
-T.RT_90 = {
-  [1] = T.RT_89
+T.RT_88 = {Function = "AddSp", SpChange = "#1"}
+T.RT_89 = {
+  [1] = T.RT_88
 }
-T.RT_91 = {
+T.RT_90 = {
   BaseChar = "Target",
   FXId = 6,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_92 = {
+T.RT_91 = {
   BaseChar = "Target",
   FXId = 7,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_93 = {
+T.RT_92 = {
   0,
   35,
   -5
 }
-T.RT_94 = {
+T.RT_93 = {
   0,
   0,
   50
 }
-T.RT_95 = {
+T.RT_94 = {
   AimSkeletal = "hit1",
   CreatureId = 1010201,
   Direction = "Camera",
   Function = "CreateSkillCreature",
-  Location = T.RT_93,
-  Rotation = T.RT_94
+  Location = T.RT_92,
+  Rotation = T.RT_93
 }
-T.RT_96 = {
+T.RT_95 = {
   Function = "AimDiffusion"
 }
-T.RT_97 = {"Ranged", "RouB102"}
-T.RT_98 = {
+T.RT_96 = {"Ranged", "RouB102"}
+T.RT_97 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_97,
+  DamageTag = T.RT_96,
   Function = "Damage",
   Rate = 2.7
 }
-T.RT_99 = {
+T.RT_98 = {
   FXId = 10102102,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_100 = {
+T.RT_99 = {
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 50
 }
-T.RT_101 = {
+T.RT_100 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 2000,
   ShakeClass = "BP_CS_Cannon_Hit"
 }
-T.RT_102 = {
-  [1] = T.RT_98,
-  [2] = T.RT_99,
-  [3] = T.RT_100,
-  [4] = T.RT_101
+T.RT_101 = {
+  [1] = T.RT_97,
+  [2] = T.RT_98,
+  [3] = T.RT_99,
+  [4] = T.RT_100
 }
-T.RT_103 = {"RouB104"}
-T.RT_104 = {
+T.RT_102 = {"RouB104"}
+T.RT_103 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 50
 }
-T.RT_105 = {FXId = 10104104, Function = "PlayFX"}
-T.RT_106 = {
+T.RT_104 = {FXId = 10104104, Function = "PlayFX"}
+T.RT_105 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_107 = {
+T.RT_106 = {
   CauseHit = "HitFly_XY200Z300_F",
   Function = "CutToughness",
   Value = 150
 }
-T.RT_108 = {
+T.RT_107 = {
   CreatureId = 10105102,
   Function = "CreateSkillCreature"
 }
-T.RT_109 = {"RouB105"}
-T.RT_110 = {
+T.RT_108 = {"RouB105"}
+T.RT_109 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_109,
+  DamageTag = T.RT_108,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_111 = {FXId = 10105103, Function = "PlayFX"}
-T.RT_112 = {"RouB106"}
-T.RT_113 = {
+T.RT_110 = {FXId = 10105103, Function = "PlayFX"}
+T.RT_111 = {"RouB106"}
+T.RT_112 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_112,
+  DamageTag = T.RT_111,
   Function = "Damage",
   Rate = 3
 }
-T.RT_114 = {
+T.RT_113 = {
   BodyAccessoryEffect = true,
   DieEffect = true,
   Function = "AdditionalHitFX"
 }
-T.RT_115 = {
+T.RT_114 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_116 = {FXId = 600005, Function = "PlayFX"}
-T.RT_117 = {
+T.RT_115 = {FXId = 600005, Function = "PlayFX"}
+T.RT_116 = {
   Function = "RemoveSkillCreature",
   Self = true
 }
-T.RT_118 = {FXId = 26, Function = "PlayFX"}
-T.RT_119 = {
+T.RT_117 = {FXId = 26, Function = "PlayFX"}
+T.RT_118 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_112,
+  DamageTag = T.RT_111,
   Function = "Damage",
   Rate = 7
 }
-T.RT_120 = {
+T.RT_119 = {
   BuffId = 10107123,
   Function = "AddBuff",
   LastTime = 1
 }
-T.RT_121 = {
+T.RT_120 = {
   0,
   0,
   45
 }
-T.RT_122 = {
+T.RT_121 = {
   0,
   0,
   -45
 }
-T.RT_123 = {"Skill"}
-T.RT_124 = {
+T.RT_122 = {"Skill"}
+T.RT_123 = {
   BossValue = 23,
   CauseHit = "HitFly_XY800Z400",
   Function = "CutToughness",
   Value = 40
 }
-T.RT_125 = {FXId = 160103, Function = "PlayFX"}
-T.RT_126 = {Function = "PlaySE", SEId = 160101}
-T.RT_127 = {FXId = 42, Function = "PlayFX"}
-T.RT_128 = {
+T.RT_124 = {FXId = 160103, Function = "PlayFX"}
+T.RT_125 = {Function = "PlaySE", SEId = 160101}
+T.RT_126 = {FXId = 42, Function = "PlayFX"}
+T.RT_127 = {
   CauseHit = "HitFly_XY0Z300",
   Function = "CutToughness",
   Value = 5
 }
-T.RT_129 = {
+T.RT_128 = {
   0,
   0,
   90
 }
-T.RT_130 = {
+T.RT_129 = {
   Function = "ChargeBullet"
 }
-T.RT_131 = {
-  [1] = T.RT_130
+T.RT_130 = {
+  [1] = T.RT_129
 }
-T.RT_132 = {
+T.RT_131 = {
   CauseHit = "HitFly_XY200Z300_F",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_133 = {
+T.RT_132 = {
   Condition = 100,
   Dilation = 0.1,
   Duration = 0.1,
   Function = "HitStop"
 }
-T.RT_134 = {
+T.RT_133 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 0.75
+}
+T.RT_134 = {
+  CauseHit = "LightHit_100_F",
+  Function = "CutToughness",
+  Value = 15
 }
 T.RT_135 = {
   CauseHit = "LightHit_100_F",
   Function = "CutToughness",
-  Value = 15
-}
-T.RT_136 = {
-  CauseHit = "LightHit_100_F",
-  Function = "CutToughness",
   Value = 35
 }
-T.RT_137 = {
+T.RT_136 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_60,
+  DamageTag = T.RT_59,
   Function = "Damage",
   Rate = 0.3
 }
-T.RT_138 = {
+T.RT_137 = {
   FXId = 47,
   Function = "PlayFX",
   MaxHitFXNum = 3
 }
-T.RT_139 = {
+T.RT_138 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 5
 }
+T.RT_139 = {
+  [1] = T.RT_136,
+  [2] = T.RT_137,
+  [3] = T.RT_138,
+  [4] = T.RT_47,
+  [5] = T.RT_113
+}
 T.RT_140 = {
-  [1] = T.RT_137,
-  [2] = T.RT_138,
-  [3] = T.RT_139,
-  [4] = T.RT_48,
-  [5] = T.RT_114
+  [1] = T.RT_82,
+  [2] = T.RT_86,
+  [3] = T.RT_85,
+  [4] = T.RT_63,
+  [5] = T.RT_47
 }
 T.RT_141 = {
-  [1] = T.RT_83,
-  [2] = T.RT_87,
-  [3] = T.RT_86,
-  [4] = T.RT_64,
-  [5] = T.RT_48
-}
-T.RT_142 = {
   CauseHit = "LightHit_50_F",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_143 = {
+T.RT_142 = {
   CauseHit = "HitFly_XY0Z500",
   Function = "CutToughness",
   Value = 150
 }
-T.RT_144 = {
+T.RT_143 = {
   0,
   -15,
   0
 }
-T.RT_145 = {
+T.RT_144 = {
   0,
   15,
   0
 }
-T.RT_146 = {
+T.RT_145 = {
   0,
   -30,
   0
 }
-T.RT_147 = {
+T.RT_146 = {
   0,
   30,
   0
 }
-T.RT_148 = {
+T.RT_147 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_60,
+  DamageTag = T.RT_59,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_149 = {
+T.RT_148 = {
   FXId = 1020202,
   Function = "PlayFX",
   MaxHitFXNum = 3
 }
-T.RT_150 = {
+T.RT_149 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_69,
+  DamageTag = T.RT_68,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_151 = {
+T.RT_150 = {
   CauseHit = "HitFly_XY200Z300",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_152 = {
+T.RT_151 = {
   0,
   0,
   -90
 }
-T.RT_153 = {FXId = 1020203, Function = "PlayFX"}
-T.RT_154 = {
+T.RT_152 = {FXId = 1020203, Function = "PlayFX"}
+T.RT_153 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 2000,
   ShakeClass = "BP_CameraShake_FallAttack"
 }
-T.RT_155 = {
-  [1] = T.RT_153,
-  [2] = T.RT_154
+T.RT_154 = {
+  [1] = T.RT_152,
+  [2] = T.RT_153
 }
-T.RT_156 = {
+T.RT_155 = {
   0,
   600,
   -90
 }
-T.RT_157 = {"Melee", "Weapon"}
-T.RT_158 = {FXId = 1029902, Function = "PlayFX"}
-T.RT_159 = {Function = "PlaySE", SEId = 1029902}
-T.RT_160 = {
+T.RT_156 = {"Melee", "Weapon"}
+T.RT_157 = {FXId = 1029902, Function = "PlayFX"}
+T.RT_158 = {Function = "PlaySE", SEId = 1029902}
+T.RT_159 = {
   Function = "PlayFX",
-  FxRotator = T.RT_59,
+  FxRotator = T.RT_58,
   IsFaceToChar = true,
   MaxHitFXNum = 3,
   WeaponFXGroupName = "Hit"
 }
-T.RT_161 = {
+T.RT_160 = {
   Condition = 100,
   Dilation = 0,
   Duration = 0.07,
   Function = "HitStop"
 }
-T.RT_162 = {
+T.RT_161 = {
   Function = "PlayFX",
-  FxRotator = T.RT_50,
+  FxRotator = T.RT_49,
   IsFaceToChar = true,
   MaxHitFXNum = 3,
   WeaponFXGroupName = "Hit"
 }
-T.RT_163 = {
+T.RT_162 = {
   CauseHit = "HitFly_XY400Z500_F",
   Function = "CutToughness",
   Value = 25
 }
-T.RT_164 = {
+T.RT_163 = {
   -20,
   90,
   0
 }
-T.RT_165 = {
+T.RT_164 = {
   Function = "PlayFX",
-  FxRotator = T.RT_164,
+  FxRotator = T.RT_163,
   IsFaceToChar = true,
   MaxHitFXNum = 3,
   WeaponFXGroupName = "Hit"
 }
-T.RT_166 = {
+T.RT_165 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 3.6
 }
-T.RT_167 = {
+T.RT_166 = {
   CauseHit = "HitFly_XY200Z300",
   Function = "CutToughness",
   Value = 35
 }
-T.RT_168 = {
+T.RT_167 = {
   10,
   90,
   0
 }
-T.RT_169 = {
+T.RT_168 = {
   Function = "PlayFX",
-  FxRotator = T.RT_168,
+  FxRotator = T.RT_167,
   IsFaceToChar = true,
   MaxHitFXNum = 3,
   WeaponFXGroupName = "Hit"
 }
-T.RT_170 = {
+T.RT_169 = {
   CauseHit = "HitFly_XY600Z400",
   Function = "CutToughness",
   Value = 150
 }
-T.RT_171 = {
+T.RT_170 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_69,
+  DamageTag = T.RT_68,
   Function = "Damage",
   Rate = 1.55
 }
-T.RT_172 = {
+T.RT_171 = {
   -10,
   90,
   0
 }
-T.RT_173 = {ComboCount = 120, Function = "HitCount"}
-T.RT_174 = {
-  [1] = T.RT_173
+T.RT_172 = {ComboCount = 120, Function = "HitCount"}
+T.RT_173 = {
+  [1] = T.RT_172
 }
-T.RT_175 = {
+T.RT_174 = {
   CreatureId = 1030221,
   Function = "RemoveSkillCreature"
 }
-T.RT_176 = {
+T.RT_175 = {
   CauseHit = "LightHit_50_F",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_177 = {
+T.RT_176 = {
   CauseHit = "HitFly_XY500Z300_F",
   Function = "CutToughness",
   Value = 25
 }
-T.RT_178 = {
+T.RT_177 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 0.6
 }
-T.RT_179 = {
+T.RT_178 = {
   Function = "PlaySE",
   MeleeHitLevel = "Light",
   SEId = 105
 }
-T.RT_180 = {
+T.RT_179 = {
   Function = "PlaySE",
   MeleeHitLevel = "Sp",
   SEId = 105
 }
-T.RT_181 = {
+T.RT_180 = {
   Function = "PlayFX",
-  FxRotator = T.RT_74,
+  FxRotator = T.RT_73,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_182 = {
+T.RT_181 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 12
 }
-T.RT_183 = {
+T.RT_182 = {
   Function = "PlaySE",
   MeleeHitLevel = "Combo",
   SEId = 105
 }
-T.RT_184 = {
+T.RT_183 = {
   Function = "PlayFX",
-  FxRotator = T.RT_168,
+  FxRotator = T.RT_167,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_185 = {
+T.RT_184 = {
   CauseHit = "HitFly_XY200Z300_F",
   Function = "CutToughness",
   Value = 12
 }
-T.RT_186 = {
+T.RT_185 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_44,
+  DamageTag = T.RT_43,
   Function = "Damage",
   Rate = 1.65
 }
-T.RT_187 = {
+T.RT_186 = {
   0,
   100,
   20
 }
-T.RT_188 = {
+T.RT_187 = {
   0,
   45,
   0
 }
-T.RT_189 = {Function = "MakeSound", SoundSourceId = 6}
-T.RT_190 = {
+T.RT_188 = {Function = "MakeSound", SoundSourceId = 6}
+T.RT_189 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_73,
+  DamageTag = T.RT_72,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_191 = {
+T.RT_190 = {
   FXId = 44,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_192 = {
+T.RT_191 = {
   CauseHit = "LightHit_50_F",
   Function = "CutToughness",
   Value = 30
 }
-T.RT_193 = {
+T.RT_192 = {
   5,
   90,
   0
 }
-T.RT_194 = {
+T.RT_193 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_60,
+  DamageTag = T.RT_59,
   Function = "Damage",
   Rate = 1
 }
-T.RT_195 = {
+T.RT_194 = {
   CauseHit = "HitFly_XY200Z300_F",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_196 = {
+T.RT_195 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 10
 }
-T.RT_197 = {"Skill", "Skill1"}
-T.RT_198 = {
+T.RT_196 = {"Skill", "Skill1"}
+T.RT_197 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_197,
+  DamageTag = T.RT_196,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_199 = {FXId = 110151, Function = "PlayFX"}
-T.RT_200 = {
+T.RT_198 = {FXId = 110151, Function = "PlayFX"}
+T.RT_199 = {
   BossValue = 29,
   CauseHit = "HitFly_XY800Z400_F",
   Function = "CutToughness",
   Value = 25
 }
-T.RT_201 = {Function = "PlaySE", SEId = 110101}
-T.RT_202 = {
-  [1] = T.RT_198,
-  [2] = T.RT_199,
-  [3] = T.RT_200,
-  [4] = T.RT_201
+T.RT_200 = {Function = "PlaySE", SEId = 110101}
+T.RT_201 = {
+  [1] = T.RT_197,
+  [2] = T.RT_198,
+  [3] = T.RT_199,
+  [4] = T.RT_200
 }
-T.RT_203 = {
+T.RT_202 = {
   0,
   0,
   30
 }
-T.RT_204 = {
+T.RT_203 = {
   "Melee",
   "Weapon",
   "Attack",
   "Ultra"
 }
-T.RT_205 = {
+T.RT_204 = {
   BaseAttr = "ATK_Ultra",
-  DamageTag = T.RT_204,
+  DamageTag = T.RT_203,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_206 = {
+T.RT_205 = {
   0,
   0,
   12
 }
-T.RT_207 = {
+T.RT_206 = {
   0,
   0,
   20
 }
-T.RT_208 = {
+T.RT_207 = {
   ATKBase = "ATK_Ultra",
   CreatureId = 110141,
   Function = "CreateSkillCreature",
-  Location = T.RT_206,
-  Rotation = T.RT_207
+  Location = T.RT_205,
+  Rotation = T.RT_206
 }
-T.RT_209 = {
+T.RT_208 = {
   0,
   0,
   0
 }
-T.RT_210 = {
+T.RT_209 = {
   0,
   0,
   59
 }
-T.RT_211 = {
+T.RT_210 = {
   ATKBase = "ATK_Ultra",
   CreatureId = 110142,
   Function = "CreateSkillCreature",
-  Location = T.RT_209,
-  Rotation = T.RT_210
+  Location = T.RT_208,
+  Rotation = T.RT_209
 }
-T.RT_212 = {
+T.RT_211 = {
   0,
   0,
   40
 }
-T.RT_213 = {
+T.RT_212 = {
   0,
   0,
   -8
 }
-T.RT_214 = {
+T.RT_213 = {
   ATKBase = "ATK_Ultra",
   CreatureId = 110143,
   Function = "CreateSkillCreature",
-  Location = T.RT_212,
-  Rotation = T.RT_213
+  Location = T.RT_211,
+  Rotation = T.RT_212
 }
-T.RT_215 = {
+T.RT_214 = {
   0,
   0,
   142
 }
-T.RT_216 = {
+T.RT_215 = {
   ATKBase = "ATK_Ultra",
   CreatureId = 110144,
   Function = "CreateSkillCreature",
-  Location = T.RT_203,
-  Rotation = T.RT_215
+  Location = T.RT_202,
+  Rotation = T.RT_214
 }
-T.RT_217 = {
+T.RT_216 = {
   ATKBase = "ATK_Ultra",
   CreatureId = 110145,
   Function = "CreateSkillCreature",
-  Location = T.RT_209,
-  Rotation = T.RT_129
+  Location = T.RT_208,
+  Rotation = T.RT_128
 }
-T.RT_218 = {FXId = 110152, Function = "PlayFX"}
-T.RT_219 = {Function = "PlaySE", SEId = 104}
-T.RT_220 = {"Weapon", "Melee"}
-T.RT_221 = {
+T.RT_217 = {FXId = 110152, Function = "PlayFX"}
+T.RT_218 = {Function = "PlaySE", SEId = 104}
+T.RT_219 = {"Weapon", "Melee"}
+T.RT_220 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_220,
+  DamageTag = T.RT_219,
   DamageType = "Dark",
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_222 = {Function = "PlaySE", SEId = 110204}
-T.RT_223 = {
+T.RT_221 = {Function = "PlaySE", SEId = 110204}
+T.RT_222 = {
   FXId = 110203,
   Function = "PlayFX",
   MaxHitFXNum = 3
 }
-T.RT_224 = {
+T.RT_223 = {
   0,
   250,
   80
+}
+T.RT_224 = {
+  CreatureId = 110201,
+  Function = "CreateSkillCreature",
+  Location = T.RT_223
 }
 T.RT_225 = {
   BuffId = 110231,
@@ -1001,136 +1001,251 @@ T.RT_225 = {
   LastTime = -1
 }
 T.RT_226 = {
+  CreatureId = 110211,
+  Function = "CreateSkillCreature",
+  Location = T.RT_223
+}
+T.RT_227 = {
   0,
   750,
   0
 }
-T.RT_227 = {
+T.RT_228 = {
   "Weapon",
   "Melee",
   "HeavyAttack"
 }
-T.RT_228 = {
+T.RT_229 = {
   Function = "PlayFX",
   MaxHitFXNum = 8,
   WeaponFXGroupName = "Hit1"
 }
-T.RT_229 = {FXId = 21, Function = "PlayFX"}
 T.RT_230 = {
+  Function = "ExecutePassiveFunction",
+  FunctionName = "ClearComboCount",
+  OnlyOwnerSkill = 1,
+  PassiveEffectId = 102
+}
+T.RT_231 = {
+  0,
+  300,
+  80
+}
+T.RT_232 = {
+  CreatureId = 110214,
+  Function = "CreateSkillCreature",
+  Location = T.RT_231,
+  Rotation = T.RT_208
+}
+T.RT_233 = {
+  176,
+  -242,
+  80
+}
+T.RT_234 = {
+  0,
+  144,
+  0
+}
+T.RT_235 = {
+  CreatureId = 110214,
+  Function = "CreateSkillCreature",
+  Location = T.RT_233,
+  Rotation = T.RT_234
+}
+T.RT_236 = {
+  -176,
+  -242,
+  80
+}
+T.RT_237 = {
+  0,
+  -144,
+  0
+}
+T.RT_238 = {
+  CreatureId = 110214,
+  Function = "CreateSkillCreature",
+  Location = T.RT_236,
+  Rotation = T.RT_237
+}
+T.RT_239 = {
+  285,
+  92,
+  80
+}
+T.RT_240 = {
+  0,
+  72,
+  0
+}
+T.RT_241 = {
+  CreatureId = 110214,
+  Function = "CreateSkillCreature",
+  Location = T.RT_239,
+  Rotation = T.RT_240
+}
+T.RT_242 = {
+  -285,
+  92,
+  80
+}
+T.RT_243 = {
+  0,
+  -72,
+  0
+}
+T.RT_244 = {
+  CreatureId = 110214,
+  Function = "CreateSkillCreature",
+  Location = T.RT_242,
+  Rotation = T.RT_243
+}
+T.RT_245 = {
+  Delay = 0.2,
+  FeedbackPath = "FE_Loop_Light",
+  Function = "PlayForceFeedback",
+  Tag = "Bonus"
+}
+T.RT_246 = {
+  BuffId = 110221,
+  Condition = 71,
+  Function = "AddBuff",
+  LastTime = -1
+}
+T.RT_247 = {FXId = 21, Function = "PlayFX"}
+T.RT_248 = {
   CreatureId = 110301,
   Function = "CreateSkillCreature"
 }
-T.RT_231 = {
+T.RT_249 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "Skill1AddMsp2",
   PassiveEffectId = 110301
 }
-T.RT_232 = {
+T.RT_250 = {
+  BossValue = 25,
+  CauseHit = "HitFly_XY1000Z300_F",
+  Function = "CutToughness",
+  Value = 25
+}
+T.RT_251 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_40,
+  DamageTag = T.RT_39,
+  Function = "Damage",
+  Rate = 1
+}
+T.RT_252 = {
+  CauseHit = "HitFly_Force_Common",
+  Function = "CutToughness",
+  Value = 25
+}
+T.RT_253 = {
+  BaseAttr = "ATK_Char",
+  DamageTag = T.RT_39,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_233 = {
+T.RT_254 = {
   BossValue = 21,
   CauseHit = "LightHit_Tuosi",
   Function = "CutToughness",
   Value = 25
 }
-T.RT_234 = {Function = "PlaySE", SEId = 110306}
-T.RT_235 = {
+T.RT_255 = {Function = "PlaySE", SEId = 110306}
+T.RT_256 = {
   "TuosiCombo",
   "Skill",
   "Skill2"
 }
-T.RT_236 = {
+T.RT_257 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_235,
+  DamageTag = T.RT_256,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_237 = {
+T.RT_258 = {
   FXId = 110341,
   Function = "PlayFX",
   MaxHitFXNum = 5
 }
-T.RT_238 = {
+T.RT_259 = {
   "TuosiFinish",
   "Skill",
   "Skill2"
 }
-T.RT_239 = {
+T.RT_260 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_238,
+  DamageTag = T.RT_259,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_240 = {"hit0"}
-T.RT_241 = {FXId = 110311, Function = "PlayFX"}
-T.RT_242 = {
+T.RT_261 = {"hit0"}
+T.RT_262 = {FXId = 110311, Function = "PlayFX"}
+T.RT_263 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_197,
+  DamageTag = T.RT_196,
   Function = "Damage",
   Rate = 1
 }
-T.RT_243 = {
-  [1] = T.RT_242
+T.RT_264 = {
+  [1] = T.RT_263
 }
-T.RT_244 = {BuffId = 110411, Function = "RemoveBuff"}
-T.RT_245 = {
+T.RT_265 = {BuffId = 110411, Function = "RemoveBuff"}
+T.RT_266 = {
   0,
   400,
   0
 }
-T.RT_246 = {
+T.RT_267 = {
   CreatureId = 110411,
   Function = "CreateSkillCreature",
-  Location = T.RT_245
+  Location = T.RT_266
 }
-T.RT_247 = {"Ranged", "Weapon"}
-T.RT_248 = {
+T.RT_268 = {"Ranged", "Weapon"}
+T.RT_269 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.3
 }
-T.RT_249 = {
+T.RT_270 = {
   FXId = 43,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_250 = {
+T.RT_271 = {
   CauseHit = "RangedWeapon_Shotgun",
   Function = "CutToughness",
   Value = 2
 }
-T.RT_251 = {Function = "PlaySE", SEId = 103}
-T.RT_252 = {
-  [1] = T.RT_248,
-  [2] = T.RT_249,
-  [3] = T.RT_250,
-  [4] = T.RT_251
+T.RT_272 = {Function = "PlaySE", SEId = 103}
+T.RT_273 = {
+  [1] = T.RT_269,
+  [2] = T.RT_270,
+  [3] = T.RT_271,
+  [4] = T.RT_272
 }
-T.RT_253 = {
+T.RT_274 = {
   Mud = 64,
   Sand = 63,
   Snow = 62,
   Water = 61
 }
-T.RT_254 = {
+T.RT_275 = {
   FXId = 53,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true,
-  ReplaceFXId = T.RT_253
+  ReplaceFXId = T.RT_274
 }
-T.RT_255 = {
+T.RT_276 = {
   Mud = 0,
   Sand = 0,
   Snow = 0,
   Water = 0
 }
-T.RT_256 = {
+T.RT_277 = {
   FXId = 2020106,
   Function = "PlayFX",
   IsAttached = true,
@@ -1138,1301 +1253,1501 @@ T.RT_256 = {
   NormalToHit = true,
   Overlap = true,
   RefinedOverlap = true,
-  ReplaceFXId = T.RT_255
+  ReplaceFXId = T.RT_276
 }
-T.RT_257 = {
+T.RT_278 = {
   Function = "PlaySE",
   SEId = 103,
   SceneSe = true
 }
-T.RT_258 = {
-  [1] = T.RT_254,
-  [2] = T.RT_256,
-  [3] = T.RT_257
+T.RT_279 = {
+  [1] = T.RT_275,
+  [2] = T.RT_277,
+  [3] = T.RT_278
 }
-T.RT_259 = {Function = "AddSp", SpChange = 25}
-T.RT_260 = {
-  [1] = T.RT_259,
-  [2] = T.RT_92
+T.RT_280 = {Function = "AddSp", SpChange = 25}
+T.RT_281 = {
+  [1] = T.RT_280,
+  [2] = T.RT_91
 }
-T.RT_261 = {Function = "PlaySE", SEId = 120101}
-T.RT_262 = {
+T.RT_282 = {Function = "PlaySE", SEId = 120101}
+T.RT_283 = {
   BuffId = 120102,
   Function = "AddBuff",
   LastTime = 16
 }
-T.RT_263 = {
+T.RT_284 = {
   "Weapon",
   "Melee",
   "Attack"
 }
-T.RT_264 = {120134}
-T.RT_265 = {Function = "PlaySE", SEId = 150106}
-T.RT_266 = {Function = "PlaySE", SEId = 150107}
-T.RT_267 = {
+T.RT_285 = {120134}
+T.RT_286 = {Function = "PlaySE", SEId = 150106}
+T.RT_287 = {Function = "PlaySE", SEId = 150107}
+T.RT_288 = {
   "Melee",
   "Weapon",
   "HeavyAttack",
   "Ultra"
 }
-T.RT_268 = {
+T.RT_289 = {
   BaseAttr = "ATK_Ultra",
-  DamageTag = T.RT_267,
+  DamageTag = T.RT_288,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_269 = {
+T.RT_290 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_123,
+  DamageTag = T.RT_122,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_270 = {
+T.RT_291 = {
   Delay = 0.15,
   FXId = 25,
   Function = "PlayFX"
 }
-T.RT_271 = {
+T.RT_292 = {
   Condition = 100,
   Delay = 0.15,
   Dilation = 0,
   Duration = 0.05,
   Function = "HitStop"
 }
-T.RT_272 = {"Mod"}
-T.RT_273 = {
+T.RT_293 = {"Mod"}
+T.RT_294 = {
   CauseHit = "HitFly_XY400Z600",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_274 = {
+T.RT_295 = {
   Delay = 0.05,
   FXId = 25,
   Function = "PlayFX"
 }
-T.RT_275 = {Function = "PlaySE", SEId = 850294}
-T.RT_276 = {
+T.RT_296 = {Function = "PlaySE", SEId = 850294}
+T.RT_297 = {
   0,
   1000,
   -90
 }
-T.RT_277 = {
+T.RT_298 = {
+  "Skill",
+  "Skill1",
+  "NifuLight"
+}
+T.RT_299 = {
+  BaseAttr = "ATK_Char",
+  DamageTag = T.RT_298,
+  DamageType = "Light",
+  Function = "Damage",
+  Rate = "#1",
+  TriggerProbability = "$Source:GetRootSource():GetFloat('Skill04TriggerRate')$"
+}
+T.RT_300 = {
   BossValue = 150,
   CauseHit = "HitDown",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_278 = {
+T.RT_301 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 2000,
   ShakeClass = "BP_CS_Xibi_Skill01"
 }
-T.RT_279 = {
+T.RT_302 = {
+  CanBeScaled = true,
+  FXId = 150201,
+  Function = "PlayFX"
+}
+T.RT_303 = {
   BuffId = 150211,
   Condition = 72,
   Function = "AddBuff",
   LastTime = 3
 }
-T.RT_280 = {
+T.RT_304 = {
   BuffId = 150215,
   Function = "AddBuff",
   LastTime = 3
 }
-T.RT_281 = {Function = "PlaySE", SEId = 150205}
-T.RT_282 = {
+T.RT_305 = {Function = "PlaySE", SEId = 150205}
+T.RT_306 = {
+  [1] = T.RT_299,
+  [2] = T.RT_300,
+  [3] = T.RT_301,
+  [4] = T.RT_302,
+  [5] = T.RT_303,
+  [6] = T.RT_304,
+  [7] = T.RT_305
+}
+T.RT_307 = {
   "Skill",
   "Skill1",
   "NifuDark"
 }
-T.RT_283 = {
+T.RT_308 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_282,
+  DamageTag = T.RT_307,
   DamageType = "Dark",
   Function = "Damage",
   Rate = "#1",
   TriggerProbability = "$Source:GetRootSource():GetFloat('Skill04TriggerRate')$"
 }
-T.RT_284 = {
+T.RT_309 = {
+  BossValue = 150,
+  CauseHit = "HitFly_XY0Z500",
+  Function = "CutToughness",
+  Value = 100
+}
+T.RT_310 = {
+  CanBeScaled = true,
+  FXId = 150202,
+  Function = "PlayFX"
+}
+T.RT_311 = {
   BuffId = 150212,
   Condition = 72,
   Function = "AddBuff",
   LastTime = 3
 }
-T.RT_285 = {
+T.RT_312 = {
   BuffId = 150214,
   Function = "AddBuff",
   LastTime = 3
 }
-T.RT_286 = {Function = "PlaySE", SEId = 401}
-T.RT_287 = {FXId = 150314, Function = "PlayFX"}
-T.RT_288 = {Function = "PlaySE", SEId = 150308}
-T.RT_289 = {
+T.RT_313 = {
+  [1] = T.RT_308,
+  [2] = T.RT_309,
+  [3] = T.RT_301,
+  [4] = T.RT_310,
+  [5] = T.RT_311,
+  [6] = T.RT_312,
+  [7] = T.RT_305
+}
+T.RT_314 = {
+  [150203] = 150249
+}
+T.RT_315 = {
+  [150202] = 150249
+}
+T.RT_316 = {
+  "Skill",
+  "Skill1",
+  "NifuLight",
+  "NifuSpLight"
+}
+T.RT_317 = {
+  BaseAttr = "ATK_Char",
+  DamageTag = T.RT_316,
+  DamageType = "Light",
+  Function = "Damage",
+  Rate = "#1",
+  TriggerProbability = "$Source:GetRootSource():GetFloat('Skill04TriggerRate')$"
+}
+T.RT_318 = {FXId = 150203, Function = "PlayFX"}
+T.RT_319 = {
+  [1] = T.RT_317,
+  [2] = T.RT_300,
+  [3] = T.RT_301,
+  [4] = T.RT_318,
+  [5] = T.RT_311,
+  [6] = T.RT_304,
+  [7] = T.RT_305
+}
+T.RT_320 = {
+  0,
+  0,
+  200
+}
+T.RT_321 = {
+  Function = "GatherTargets",
+  GatherSpeed = 2000,
+  LocationOffset = T.RT_320,
+  StopDistance = 50
+}
+T.RT_322 = {FXId = 150204, Function = "PlayFX"}
+T.RT_323 = {
+  [1] = T.RT_308,
+  [2] = T.RT_321,
+  [3] = T.RT_301,
+  [4] = T.RT_322,
+  [5] = T.RT_303,
+  [6] = T.RT_312,
+  [7] = T.RT_305
+}
+T.RT_324 = {
+  Function = "ExecutePassiveFunction",
+  FunctionName = "S0_Skill02",
+  PassiveEffectId = 150201
+}
+T.RT_325 = {Function = "PlaySE", SEId = 401}
+T.RT_326 = {FXId = 150314, Function = "PlayFX"}
+T.RT_327 = {Function = "PlaySE", SEId = 150308}
+T.RT_328 = {
   BuffId = 150327,
   Condition = 74,
   Function = "AddBuff",
   LastTime = 25
 }
-T.RT_290 = {
+T.RT_329 = {
   BuffId = 150320,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_291 = {
+T.RT_330 = {
   BossValue = 100,
   CauseHit = "HitFly_XY0Z500",
   Function = "CutToughness",
   Value = 30
 }
-T.RT_292 = {
+T.RT_331 = {
   Function = "PlaySE",
   MeleeHitLevel = "Light",
   SEId = 104
 }
-T.RT_293 = {
+T.RT_332 = {
   Condition = 100,
   Dilation = 0.1,
   Duration = 0.03,
   Function = "HitStop"
 }
-T.RT_294 = {
+T.RT_333 = {
   CauseHit = "LightHit_50_F",
   Function = "CutToughness",
   Value = 60
 }
-T.RT_295 = {
-  [1] = T.RT_83,
-  [2] = T.RT_293,
-  [3] = T.RT_294,
-  [4] = T.RT_48
+T.RT_334 = {
+  [1] = T.RT_82,
+  [2] = T.RT_332,
+  [3] = T.RT_333,
+  [4] = T.RT_47
 }
-T.RT_296 = {FXId = 1020202, Function = "PlayFX"}
-T.RT_297 = {
+T.RT_335 = {FXId = 1020202, Function = "PlayFX"}
+T.RT_336 = {
   CauseHit = "HitFly_XY400Z600",
   Function = "CutToughness",
   Value = 50
 }
-T.RT_298 = {
-  [1] = T.RT_150,
-  [2] = T.RT_38,
-  [3] = T.RT_297,
-  [4] = T.RT_58,
-  [5] = T.RT_72
+T.RT_337 = {
+  [1] = T.RT_149,
+  [2] = T.RT_37,
+  [3] = T.RT_336,
+  [4] = T.RT_57,
+  [5] = T.RT_71
 }
-T.RT_299 = {
-  [1] = T.RT_190,
-  [2] = T.RT_181,
-  [3] = T.RT_132,
-  [4] = T.RT_77,
-  [5] = T.RT_48
+T.RT_338 = {
+  [1] = T.RT_189,
+  [2] = T.RT_180,
+  [3] = T.RT_131,
+  [4] = T.RT_76,
+  [5] = T.RT_47
 }
-T.RT_300 = {
-  [1] = T.RT_83,
-  [2] = T.RT_38,
-  [3] = T.RT_46,
-  [4] = T.RT_292
+T.RT_339 = {
+  [1] = T.RT_82,
+  [2] = T.RT_37,
+  [3] = T.RT_45,
+  [4] = T.RT_331
 }
-T.RT_301 = {
+T.RT_340 = {
   -110,
   90,
   0
 }
-T.RT_302 = {
+T.RT_341 = {
   Function = "PlayFX",
-  FxRotator = T.RT_301,
+  FxRotator = T.RT_340,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_303 = {
+T.RT_342 = {
   170,
   90,
   0
 }
-T.RT_304 = {
+T.RT_343 = {
   Function = "PlayFX",
-  FxRotator = T.RT_303,
+  FxRotator = T.RT_342,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_305 = {
+T.RT_344 = {
   CauseHit = "HitFly_XY400Z300",
   Function = "CutToughness",
   Value = 80
 }
-T.RT_306 = {
+T.RT_345 = {
   Function = "PlayFX",
-  FxRotator = T.RT_172,
+  FxRotator = T.RT_171,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_307 = {
+T.RT_346 = {
+  CauseHit = "LightHit",
+  Function = "CutToughness",
+  Value = 15
+}
+T.RT_347 = {
   Function = "ExecuteClientPassiveFunction",
   FunctionName = "EndJetRush"
 }
-T.RT_308 = {
+T.RT_348 = {
   Condition = 100,
   Dilation = 0,
   Duration = 0.02,
   Function = "HitStop"
 }
-T.RT_309 = {1}
-T.RT_310 = {
+T.RT_349 = {1}
+T.RT_350 = {
   Function = "ExecuteClientPassiveFunction",
   FunctionName = "SwitchMontage"
 }
-T.RT_311 = {
+T.RT_351 = {
   ClientSkillLogicId = 150402,
   Function = "ExecuteClientSkillLogicFunction",
   FunctionName = "SetShootLoc"
 }
-T.RT_312 = {
+T.RT_352 = {
   "Skill",
   "Skill2",
   "SuyiWeapon"
 }
-T.RT_313 = {
+T.RT_353 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_312,
+  DamageTag = T.RT_352,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_314 = {
+T.RT_354 = {
   BossValue = 100,
   CauseHit = "HitFly_XY0Z500",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_315 = {
+T.RT_355 = {
   FXId = 2051005,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_316 = {
+T.RT_356 = {
   Function = "BeginAccumulate"
 }
-T.RT_317 = {
+T.RT_357 = {
   ClientSkillLogicId = 150401,
   Function = "ExecuteClientSkillLogicFunction",
   FunctionName = "EndShoot"
 }
-T.RT_318 = {
+T.RT_358 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "ConsumeSkill02AttackBullet",
   PassiveEffectId = 150401
 }
-T.RT_319 = {
-  [1] = T.RT_318
+T.RT_359 = {
+  [1] = T.RT_358
 }
-T.RT_320 = {Function = "PlaySE", SEId = 150415}
-T.RT_321 = {
+T.RT_360 = {Function = "PlaySE", SEId = 150415}
+T.RT_361 = {
   FXId = 54,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true,
-  ReplaceFXId = T.RT_253
+  ReplaceFXId = T.RT_274
 }
-T.RT_322 = {
+T.RT_362 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "GradeAutoShoot",
   PassiveEffectId = 150401
 }
-T.RT_323 = {
-  BaseAttr = "ATK_Ultra",
-  DamageTag = T.RT_44,
-  Function = "Damage",
-  Rate = 1
-}
-T.RT_324 = {
-  [1] = T.RT_323
-}
-T.RT_325 = {
-  CauseHit = "HitFly_XY500Z300",
-  Function = "CutToughness",
-  Value = 30
-}
-T.RT_326 = {
+T.RT_363 = {
   "Melee",
   "Weapon",
   "Attack",
-  "NoCombo"
+  "Ultra",
+  "Skill2"
 }
-T.RT_327 = {
+T.RT_364 = {
+  Function = "ExecutePassiveFunction",
+  FunctionName = "Skill2Buff",
+  PassiveEffectId = 150501
+}
+T.RT_365 = {"hit5"}
+T.RT_366 = {"hit6"}
+T.RT_367 = {"hit7"}
+T.RT_368 = {
   BaseAttr = "ATK_Ultra",
-  DamageTag = T.RT_326,
+  DamageTag = T.RT_203,
   Function = "Damage",
   Rate = 1
 }
-T.RT_328 = {
-  0,
-  300,
-  -90
+T.RT_369 = {
+  Function = "ExecutePassiveFunction",
+  FunctionName = "HeavyAttackBuff",
+  PassiveEffectId = 150501
 }
-T.RT_329 = {
-  [1] = T.RT_323,
-  [2] = T.RT_62
+T.RT_370 = {
+  BaseChar = "Target",
+  FXId = 160131,
+  Function = "PlayFX"
 }
-T.RT_330 = {
-  -5,
-  90,
-  0
+T.RT_371 = {
+  [1] = T.RT_370
 }
-T.RT_331 = {
-  Function = "PlayFX",
-  FxRotator = T.RT_330,
-  IsFaceToChar = true,
-  WeaponFXGroupName = "Hit"
-}
-T.RT_332 = {Function = "PlaySE", SEId = 850272}
-T.RT_333 = {
+T.RT_372 = {Function = "PlaySE", SEId = 850272}
+T.RT_373 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_272,
+  DamageTag = T.RT_293,
   DamageType = "Fire",
   Function = "Damage",
   Rate = 2.56
 }
-T.RT_334 = {
+T.RT_374 = {
   Delay = 0.05,
   FXId = 22,
   Function = "PlayFX"
 }
-T.RT_335 = {Function = "PlaySE", SEId = 850282}
-T.RT_336 = {Function = "PlaySE", SEId = 160104}
-T.RT_337 = {
+T.RT_375 = {Function = "PlaySE", SEId = 850282}
+T.RT_376 = {Function = "PlaySE", SEId = 160104}
+T.RT_377 = {
   BuffId = 180113,
   Function = "AddBuff",
   LastTime = 12
 }
-T.RT_338 = {
+T.RT_378 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "Skill1AddBuff",
   PassiveEffectId = 180101
 }
-T.RT_339 = {
+T.RT_379 = {
+  Delay = 0.1,
+  FXId = 25,
+  Function = "PlayFX"
+}
+T.RT_380 = {
   BossValue = 56,
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 65
 }
-T.RT_340 = {
+T.RT_381 = {Function = "PlaySE", SEId = 180110}
+T.RT_382 = {
   BaseChar = "Self",
   Function = "PlaySE",
   SEId = 18010
 }
-T.RT_341 = {
+T.RT_383 = {
   BuffType = 180130,
   Function = "ChangeBuffTypeLastTime",
   IsExpand = false,
   LastTimeValue = 12
 }
-T.RT_342 = {
+T.RT_384 = {
+  "Skill2",
+  "Weapon",
+  "Ranged"
+}
+T.RT_385 = {
+  Function = "ExecutePassiveFunction",
+  FunctionName = "Season01Skill1",
+  IgnoreTrace = 1,
+  PassiveEffectId = 180103
+}
+T.RT_386 = {
   "FeinaColorRed"
 }
-T.RT_343 = {
-  DamageTag = T.RT_342,
+T.RT_387 = {
+  DamageTag = T.RT_386,
   Function = "Damage",
   Value = 1
 }
-T.RT_344 = {
+T.RT_388 = {
   FXId = 10301031,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_345 = {
-  [1] = T.RT_343,
-  [2] = T.RT_344
+T.RT_389 = {
+  [1] = T.RT_387,
+  [2] = T.RT_388
 }
-T.RT_346 = {
+T.RT_390 = {
   "FeinaColorBlue"
 }
-T.RT_347 = {
-  DamageTag = T.RT_346,
+T.RT_391 = {
+  DamageTag = T.RT_390,
   Function = "Damage",
   Value = 1
 }
-T.RT_348 = {
+T.RT_392 = {
   FXId = 10301011,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_349 = {
-  [1] = T.RT_347,
-  [2] = T.RT_348
+T.RT_393 = {
+  [1] = T.RT_391,
+  [2] = T.RT_392
 }
-T.RT_350 = {
+T.RT_394 = {
   "FeinaColorGreen"
 }
-T.RT_351 = {
-  DamageTag = T.RT_350,
+T.RT_395 = {
+  DamageTag = T.RT_394,
   Function = "Damage",
   Value = 1
 }
-T.RT_352 = {
+T.RT_396 = {
   FXId = 10301021,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_353 = {
-  [1] = T.RT_351,
-  [2] = T.RT_352
+T.RT_397 = {
+  [1] = T.RT_395,
+  [2] = T.RT_396
 }
-T.RT_354 = {
+T.RT_398 = {
   0,
   -45,
   0
 }
-T.RT_355 = {
+T.RT_399 = {
   BaseChar = "Target",
   CreateWithoutTarget = false,
   CreatureId = 410226,
   Function = "CreateSkillCreature"
 }
-T.RT_356 = {
-  [1] = T.RT_355
+T.RT_400 = {
+  [1] = T.RT_399
 }
-T.RT_357 = {
+T.RT_401 = {
   "Weapon",
   "WVEventNotTrigger"
 }
-T.RT_358 = {
+T.RT_402 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_357,
+  DamageTag = T.RT_401,
   Function = "Damage",
   Rate = 1
 }
-T.RT_359 = {
+T.RT_403 = {
   BaseChar = "Target",
   FXId = 40201003,
   Function = "PlayFX"
 }
-T.RT_360 = {
-  [1] = T.RT_359
+T.RT_404 = {
+  [1] = T.RT_403
 }
-T.RT_361 = {
+T.RT_405 = {
   BaseAttr = "ATK_Melee",
-  DamageTag = T.RT_357,
+  DamageTag = T.RT_401,
   Function = "Damage",
   Rate = 1
 }
-T.RT_362 = {
+T.RT_406 = {
   0,
   0,
   205
 }
-T.RT_363 = {
+T.RT_407 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 80
 }
-T.RT_364 = {
+T.RT_408 = {
   Function = "SpawnDrop",
   UnitId = 1053,
   UnitType = "Drop"
 }
-T.RT_365 = {
-  [1] = T.RT_364
+T.RT_409 = {
+  [1] = T.RT_408
 }
-T.RT_366 = {
+T.RT_410 = {
+  0,
+  0,
+  10
+}
+T.RT_411 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.71
 }
-T.RT_367 = {
+T.RT_412 = {
   CauseHit = "RangedWeapon_Common",
   Function = "CutToughness",
   Value = 12
 }
-T.RT_368 = {
+T.RT_413 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_369 = {Function = "PlaySE", SEId = 2010104}
-T.RT_370 = {
+T.RT_414 = {
+  CauseHit = "HitFly_Force_Common",
+  Function = "CutToughness",
+  Value = 20
+}
+T.RT_415 = {Function = "PlaySE", SEId = 2010104}
+T.RT_416 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 1500,
   ShakeClass = "BP_CS_Wuxu_Hit"
 }
-T.RT_371 = {
+T.RT_417 = {
   Function = "PlaySE",
   SEId = 2010101,
   SceneSe = true
 }
-T.RT_372 = {
+T.RT_418 = {
   CauseHit = "RangedWeapon_Shotgun",
   Function = "CutToughness",
   Value = 10
 }
-T.RT_373 = {
+T.RT_419 = {
   0,
   0,
   -10
 }
-T.RT_374 = {Function = "AddSp", SpChange = 15}
-T.RT_375 = {
-  [1] = T.RT_374
+T.RT_420 = {Function = "AddSp", SpChange = 15}
+T.RT_421 = {
+  [1] = T.RT_420
 }
-T.RT_376 = {
+T.RT_422 = {
   FXId = 42,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_377 = {
+T.RT_423 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.2
 }
-T.RT_378 = {
+T.RT_424 = {Function = "PlaySE", SEId = 2010503}
+T.RT_425 = {
+  Function = "PlaySE",
+  SEId = 2010501,
+  SceneSe = true
+}
+T.RT_426 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 10
 }
-T.RT_379 = {
+T.RT_427 = {
   0,
   135,
   0
 }
-T.RT_380 = {
+T.RT_428 = {
   0,
   -135,
   0
 }
-T.RT_381 = {
+T.RT_429 = {
   CreatureId = 20132001,
   Delay = 0.05,
   Function = "CreateSkillCreature"
 }
-T.RT_382 = {
+T.RT_430 = {
   CreatureId = 20132001,
   Delay = 0.1,
   Function = "CreateSkillCreature"
 }
-T.RT_383 = {
-  [1] = T.RT_381,
-  [2] = T.RT_381,
-  [3] = T.RT_381,
-  [4] = T.RT_382,
-  [5] = T.RT_382,
-  [6] = T.RT_382
+T.RT_431 = {
+  [1] = T.RT_429,
+  [2] = T.RT_429,
+  [3] = T.RT_429,
+  [4] = T.RT_430,
+  [5] = T.RT_430,
+  [6] = T.RT_430
 }
-T.RT_384 = {FXId = 530103, Function = "PlayFX"}
-T.RT_385 = {Function = "AddSp", SpChange = 3}
-T.RT_386 = {
-  [1] = T.RT_385
+T.RT_432 = {FXId = 530103, Function = "PlayFX"}
+T.RT_433 = {FXId = 210121, Function = "PlayFX"}
+T.RT_434 = {Function = "AddSp", SpChange = 3}
+T.RT_435 = {
+  [1] = T.RT_434
 }
-T.RT_387 = {
+T.RT_436 = {
   BaseAttr = "MaxHp",
   Function = "AddEnergyShield",
   IsOverShield = 1,
   Rate = 0.1
 }
-T.RT_388 = {
-  [1] = T.RT_387
+T.RT_437 = {
+  [1] = T.RT_436
 }
-T.RT_389 = {"RouT103"}
-T.RT_390 = {
+T.RT_438 = {"RouT103"}
+T.RT_439 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_389,
+  DamageTag = T.RT_438,
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 1
 }
-T.RT_391 = {
-  [1] = T.RT_390
+T.RT_440 = {
+  [1] = T.RT_439
 }
-T.RT_392 = {
+T.RT_441 = {
   FXId = 52,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true,
-  ReplaceFXId = T.RT_253
+  ReplaceFXId = T.RT_274
 }
-T.RT_393 = {
-  [1] = T.RT_392,
-  [2] = T.RT_256,
-  [3] = T.RT_257
+T.RT_442 = {
+  [1] = T.RT_441,
+  [2] = T.RT_277,
+  [3] = T.RT_278
 }
-T.RT_394 = {
+T.RT_443 = {
   BaseChar = "Self",
   ConsumeAmount = 1,
   Function = "ConsumeBullet"
 }
-T.RT_395 = {
+T.RT_444 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.47
 }
-T.RT_396 = {
+T.RT_445 = {
   CauseHit = "RangedWeapon_Common",
   Function = "CutToughness",
   Value = 8
 }
-T.RT_397 = {
-  [1] = T.RT_395,
-  [2] = T.RT_191,
-  [3] = T.RT_396
+T.RT_446 = {
+  [1] = T.RT_444,
+  [2] = T.RT_190,
+  [3] = T.RT_445
 }
-T.RT_398 = {
+T.RT_447 = {
   FXId = 51,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true,
-  ReplaceFXId = T.RT_253
+  ReplaceFXId = T.RT_274
 }
-T.RT_399 = {
-  [1] = T.RT_398
+T.RT_448 = {
+  [1] = T.RT_447
 }
-T.RT_400 = {
+T.RT_449 = {
   CauseHit = "RangedWeapon_Common",
   Function = "CutToughness",
   Value = 1
 }
-T.RT_401 = {
+T.RT_450 = {
   80,
   0,
   0
 }
-T.RT_402 = {
+T.RT_451 = {
   -80,
   0,
   0
 }
-T.RT_403 = {
+T.RT_452 = {
   "Ranged",
   "Weapon",
   "Explode"
 }
-T.RT_404 = {
+T.RT_453 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = 0.95
 }
-T.RT_405 = {
+T.RT_454 = {
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 40
 }
-T.RT_406 = {
+T.RT_455 = {
   Falloff = 0.2,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 1500,
   ShakeClass = "BP_CS_Cannon_Hit"
 }
-T.RT_407 = {
-  [1] = T.RT_106
+T.RT_456 = {
+  [1] = T.RT_105
 }
-T.RT_408 = {
+T.RT_457 = {
   ChargeAmount = 2,
   Function = "ChargeBullet"
 }
-T.RT_409 = {
-  [1] = T.RT_408
+T.RT_458 = {
+  [1] = T.RT_457
 }
-T.RT_410 = {
+T.RT_459 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = 0.8
 }
-T.RT_411 = {
+T.RT_460 = {
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 30
 }
-T.RT_412 = {Function = "PlaySE", SEId = 2030204}
-T.RT_413 = {
+T.RT_461 = {Function = "PlaySE", SEId = 2030204}
+T.RT_462 = {
   Function = "PlaySE",
   SEId = 2030201,
   SceneSe = true
 }
-T.RT_414 = {
+T.RT_463 = {
   1,
   1,
   0
 }
-T.RT_415 = {-20, 20}
-T.RT_416 = {0, 20}
-T.RT_417 = {-400, 400}
-T.RT_418 = {750, 750}
-T.RT_419 = {
-  AttackRangeBulletModify = T.RT_414,
+T.RT_464 = {-20, 20}
+T.RT_465 = {0, 20}
+T.RT_466 = {-400, 400}
+T.RT_467 = {750, 750}
+T.RT_468 = {
+  AttackRangeBulletModify = T.RT_463,
   CreatureId = 2030212,
   Function = "CreateSkillCreature",
   Horizontally = true,
-  RandomOffsetX = T.RT_415,
-  RandomOffsetY = T.RT_415,
-  RandomOffsetZ = T.RT_416,
-  RandomVelocityX = T.RT_417,
-  RandomVelocityY = T.RT_417,
-  RandomVelocityZ = T.RT_418
+  RandomOffsetX = T.RT_464,
+  RandomOffsetY = T.RT_464,
+  RandomOffsetZ = T.RT_465,
+  RandomVelocityX = T.RT_466,
+  RandomVelocityY = T.RT_466,
+  RandomVelocityZ = T.RT_467
 }
-T.RT_420 = {
-  AttackRangeBulletModify = T.RT_414,
+T.RT_469 = {
+  AttackRangeBulletModify = T.RT_463,
   CreatureId = 2030212,
   Delay = 0.1,
   Function = "CreateSkillCreature",
   Horizontally = true,
-  RandomOffsetX = T.RT_415,
-  RandomOffsetY = T.RT_415,
-  RandomOffsetZ = T.RT_416,
-  RandomVelocityX = T.RT_417,
-  RandomVelocityY = T.RT_417,
-  RandomVelocityZ = T.RT_418
+  RandomOffsetX = T.RT_464,
+  RandomOffsetY = T.RT_464,
+  RandomOffsetZ = T.RT_465,
+  RandomVelocityX = T.RT_466,
+  RandomVelocityY = T.RT_466,
+  RandomVelocityZ = T.RT_467
 }
-T.RT_421 = {
+T.RT_470 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = 0.15
 }
-T.RT_422 = {
+T.RT_471 = {
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 8
 }
-T.RT_423 = {
+T.RT_472 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = 0.155
 }
-T.RT_424 = {
+T.RT_473 = {
   CauseHit = "LightHit_50",
   Function = "CutToughness",
   Value = 10
 }
-T.RT_425 = {Function = "PlaySE", SEId = 2030304}
-T.RT_426 = {
+T.RT_474 = {Function = "PlaySE", SEId = 2030304}
+T.RT_475 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 1500,
   ShakeClass = "BP_CS_Chiqiang_Hit"
 }
-T.RT_427 = {
+T.RT_476 = {
   Function = "PlaySE",
   SEId = 2030301,
   SceneSe = true
 }
-T.RT_428 = {
+T.RT_477 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Delay = 0.6,
   Function = "Damage",
   Rate = 0.155
 }
-T.RT_429 = {
+T.RT_478 = {
   Delay = 0.6,
   FXId = 2030302,
   Function = "PlayFX"
 }
-T.RT_430 = {
+T.RT_479 = {
   Delay = 0.6,
   Function = "PlaySE",
   SEId = 2030304
 }
-T.RT_431 = {
+T.RT_480 = {
   Delay = 0.6,
   Function = "PlaySE",
   SEId = 2030302,
   SceneSe = true
 }
-T.RT_432 = {
-  [1] = T.RT_428,
-  [2] = T.RT_429,
-  [3] = T.RT_430,
-  [4] = T.RT_431
+T.RT_481 = {
+  [1] = T.RT_477,
+  [2] = T.RT_478,
+  [3] = T.RT_479,
+  [4] = T.RT_480
 }
-T.RT_433 = {
+T.RT_482 = {
+  AimSkeletal = "hit1",
+  CreatureId = 2030312,
+  Direction = "Camera",
+  Function = "CreateSkillCreature",
+  Location = T.RT_92
+}
+T.RT_483 = {
+  AimSkeletal = "hit1",
+  CreatureId = 2030313,
+  Direction = "Camera",
+  Function = "CreateSkillCreature",
+  Location = T.RT_92
+}
+T.RT_484 = {
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 1
 }
-T.RT_434 = {Function = "PlaySE", SEId = 2030406}
-T.RT_435 = {2030511}
-T.RT_436 = {"hit5"}
-T.RT_437 = {
+T.RT_485 = {Function = "PlaySE", SEId = 2030406}
+T.RT_486 = {2030511}
+T.RT_487 = {Function = "PlaySE", SEId = 2030703}
+T.RT_488 = {
+  Function = "PlaySE",
+  SEId = 2030701,
+  SceneSe = true
+}
+T.RT_489 = {FXId = 2030704, Function = "PlayFX"}
+T.RT_490 = {
+  Delay = 0.6,
+  FXId = 2030702,
+  Function = "PlayFX"
+}
+T.RT_491 = {
+  Delay = 0.6,
+  Function = "PlaySE",
+  SEId = 2030703
+}
+T.RT_492 = {
+  Delay = 0.6,
+  Function = "PlaySE",
+  SEId = 2030702,
+  SceneSe = true
+}
+T.RT_493 = {
+  [1] = T.RT_477,
+  [2] = T.RT_490,
+  [3] = T.RT_491,
+  [4] = T.RT_492
+}
+T.RT_494 = {
   AimSkeletal = "hit1",
   CreatureId = 2040111,
   Direction = "Camera",
   ExtraRotation = 2,
   Function = "CreateSkillCreature"
 }
-T.RT_438 = {FXId = 2040203, Function = "PlayFX"}
-T.RT_439 = {Function = "PlaySE", SEId = 2040202}
-T.RT_440 = {
+T.RT_495 = {FXId = 2040203, Function = "PlayFX"}
+T.RT_496 = {Function = "PlaySE", SEId = 2040202}
+T.RT_497 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_441 = {
+T.RT_498 = {
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_442 = {
+T.RT_499 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = 1.39
 }
-T.RT_443 = {
-  CauseHit = "HitFly_Force_Common",
-  Function = "CutToughness",
-  Value = 25
-}
-T.RT_444 = {
+T.RT_500 = {
   FXId = 53,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_445 = {FXId = 23, Function = "PlayFX"}
-T.RT_446 = {FXId = 22, Function = "PlayFX"}
-T.RT_447 = {
+T.RT_501 = {FXId = 23, Function = "PlayFX"}
+T.RT_502 = {FXId = 22, Function = "PlayFX"}
+T.RT_503 = {
   "Ranged",
   "Weapon",
   "Shotgun20406"
 }
-T.RT_448 = {
+T.RT_504 = {FXId = 2040603, Function = "PlayFX"}
+T.RT_505 = {
   CauseHit = "RangedWeapon_Common",
   Function = "CutToughness",
   Value = 10
 }
-T.RT_449 = {
+T.RT_506 = {Function = "PlaySE", SEId = 2040602}
+T.RT_507 = {FXId = 2040403, Function = "PlayFX"}
+T.RT_508 = {
   CauseHit = "RangedWeapon_Common",
   Function = "CutToughness",
   Value = 5
 }
-T.RT_450 = {
+T.RT_509 = {Function = "PlaySE", SEId = 2040604}
+T.RT_510 = {FXId = 2040604, Function = "PlayFX"}
+T.RT_511 = {
+  [1] = T.RT_510
+}
+T.RT_512 = {
   0,
   20,
   0
 }
-T.RT_451 = {
+T.RT_513 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = 0.21
 }
-T.RT_452 = {
+T.RT_514 = {
   CauseHit = "HitFly_XY400Z300",
   Function = "CutToughness",
   Value = 10
 }
-T.RT_453 = {
-  [1] = T.RT_79
+T.RT_515 = {
+  [1] = T.RT_78
 }
-T.RT_454 = {
+T.RT_516 = {
   FXId = 2050102,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_455 = {
+T.RT_517 = {
   BaseChar = "Self",
   Function = "PlaySE",
   SEId = 109
 }
-T.RT_456 = {
+T.RT_518 = {
   CauseHit = "RangedWeapon_Common",
   Function = "CutToughness",
   Value = 4
 }
-T.RT_457 = {
+T.RT_519 = {
   "Ranged",
   "Weapon",
   "Ray",
   "Ranged20502"
 }
-T.RT_458 = {
+T.RT_520 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_457,
+  DamageTag = T.RT_519,
   Function = "Damage",
   Rate = 0.176
 }
-T.RT_459 = {FXId = 2050205, Function = "PlayFX"}
-T.RT_460 = {FXId = 2050206, Function = "PlayFX"}
-T.RT_461 = {
-  [1] = T.RT_460
+T.RT_521 = {FXId = 2050205, Function = "PlayFX"}
+T.RT_522 = {FXId = 2050206, Function = "PlayFX"}
+T.RT_523 = {
+  [1] = T.RT_522
 }
-T.RT_462 = {
+T.RT_524 = {
   "Ranged",
   "Weapon",
   "Ray"
 }
-T.RT_463 = {
+T.RT_525 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_462,
+  DamageTag = T.RT_524,
   Function = "Damage",
   Rate = 0.2
 }
-T.RT_464 = {
+T.RT_526 = {
   CreatureId = 2050411,
   Function = "RemoveRayCreature"
 }
-T.RT_465 = {
+T.RT_527 = {
   CreatureId = 2050412,
   Function = "RemoveRayCreature"
 }
-T.RT_466 = {
+T.RT_528 = {
   CauseHit = "RangedWeapon_Common",
   Function = "CutToughness",
   Value = 3
 }
-T.RT_467 = {
+T.RT_529 = {
   Function = "PlaySE",
   SEId = 2050404,
   SceneSe = true
 }
-T.RT_468 = {FXId = 2050503, Function = "PlayFX"}
-T.RT_469 = {
+T.RT_530 = {FXId = 2050503, Function = "PlayFX"}
+T.RT_531 = {
   Function = "EndLoopShoot",
   LoopShootId = 20505
 }
-T.RT_470 = {
+T.RT_532 = {
   BuffId = 203,
   Function = "AddBuff",
   LastTime = 2
 }
-T.RT_471 = {
+T.RT_533 = {
   -90,
   0,
   -90
 }
-T.RT_472 = {
+T.RT_534 = {
   AllowAttackSpeed = 1,
-  Rotate = T.RT_471,
+  Rotate = T.RT_533,
   Time = 1.5
 }
-T.RT_473 = {
+T.RT_535 = {
   90,
   0,
   90
 }
-T.RT_474 = {
+T.RT_536 = {
   CreatureId = 2050611,
   Direction = "Camera",
   Function = "CreateRayCreature",
-  InterpRotation = T.RT_472,
+  InterpRotation = T.RT_534,
   RayEndLoc = true,
-  Rotation = T.RT_473
+  Rotation = T.RT_535
 }
-T.RT_475 = {
+T.RT_537 = {
   AllowAttackSpeed = 1,
-  Rotate = T.RT_473,
+  Rotate = T.RT_535,
   Time = 1.5
 }
-T.RT_476 = {
+T.RT_538 = {
   CreatureId = 2050612,
   Direction = "Camera",
   Function = "CreateRayCreature",
-  InterpRotation = T.RT_475,
+  InterpRotation = T.RT_537,
   RayEndLoc = true,
-  Rotation = T.RT_471
+  Rotation = T.RT_533
 }
-T.RT_477 = {
+T.RT_539 = {
   FXId = 2050601,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_478 = {1.5}
-T.RT_479 = {
+T.RT_540 = {1.5}
+T.RT_541 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_462,
+  DamageTag = T.RT_524,
   Function = "Damage",
   Rate = 0.041
 }
-T.RT_480 = {FXId = 2050604, Function = "PlayFX"}
-T.RT_481 = {Function = "PlaySE", SEId = 2050603}
-T.RT_482 = {
+T.RT_542 = {FXId = 2050604, Function = "PlayFX"}
+T.RT_543 = {Function = "PlaySE", SEId = 2050603}
+T.RT_544 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.06
 }
-T.RT_483 = {Function = "PlaySE", SEId = 2050702}
-T.RT_484 = {
+T.RT_545 = {Function = "PlaySE", SEId = 2050702}
+T.RT_546 = {
   Function = "PlaySE",
   SEId = 2050703,
   SceneSe = true
 }
-T.RT_485 = {
+T.RT_547 = {
   CreatureId = 2051211,
   Direction = "Camera",
   Function = "CreateRayCreature",
-  InterpRotation = T.RT_472,
+  InterpRotation = T.RT_534,
   RayEndLoc = true,
-  Rotation = T.RT_473
+  Rotation = T.RT_535
 }
-T.RT_486 = {
+T.RT_548 = {
   CreatureId = 2051212,
   Direction = "Camera",
   Function = "CreateRayCreature",
-  InterpRotation = T.RT_475,
+  InterpRotation = T.RT_537,
   RayEndLoc = true,
-  Rotation = T.RT_471
+  Rotation = T.RT_533
 }
-T.RT_487 = {
+T.RT_549 = {
   FXId = 2051201,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_488 = {FXId = 2051204, Function = "PlayFX"}
-T.RT_489 = {FXId = 2059902, Function = "PlayFX"}
-T.RT_490 = {
+T.RT_550 = {FXId = 2051204, Function = "PlayFX"}
+T.RT_551 = {FXId = 2059902, Function = "PlayFX"}
+T.RT_552 = {
   Function = "GatherTargets",
   GatherSpeed = 1000,
-  LocationOffset = T.RT_36,
+  LocationOffset = T.RT_35,
   StopDistance = 100
 }
-T.RT_491 = {FXId = 2059903, Function = "PlayFX"}
-T.RT_492 = {
+T.RT_553 = {FXId = 2059903, Function = "PlayFX"}
+T.RT_554 = {
   FXId = 2060102,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_493 = {
+T.RT_555 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.35
 }
-T.RT_494 = {
+T.RT_556 = {
   FXId = 45,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_495 = {
+T.RT_557 = {
   10,
   16,
   10
 }
-T.RT_496 = {
+T.RT_558 = {
   AttachToMesh = true,
   BaseChar = "Target",
   DirectionByCreature = true,
   FXId = 46,
   Function = "PlayFX",
   Overlap = true,
-  RandomRotation = T.RT_495
+  RandomRotation = T.RT_557
 }
-T.RT_497 = {Function = "PlaySE", SEId = 112}
-T.RT_498 = {
-  [1] = T.RT_493,
-  [2] = T.RT_494,
-  [3] = T.RT_496,
-  [4] = T.RT_396,
-  [5] = T.RT_497
+T.RT_559 = {Function = "PlaySE", SEId = 112}
+T.RT_560 = {
+  [1] = T.RT_555,
+  [2] = T.RT_556,
+  [3] = T.RT_558,
+  [4] = T.RT_445,
+  [5] = T.RT_559
 }
-T.RT_499 = {
+T.RT_561 = {
   Function = "PlaySE",
   SEId = 112,
   SceneSe = true
 }
-T.RT_500 = {
+T.RT_562 = {
   5,
   5,
   5
 }
-T.RT_501 = {
+T.RT_563 = {
   DirectionByCreature = true,
   FXId = 46,
   Function = "PlayFX",
   Overlap = true,
-  RandomRotation = T.RT_500
+  RandomRotation = T.RT_562
 }
-T.RT_502 = {
-  [1] = T.RT_392,
-  [2] = T.RT_499,
-  [3] = T.RT_501
+T.RT_564 = {
+  [1] = T.RT_441,
+  [2] = T.RT_561,
+  [3] = T.RT_563
 }
-T.RT_503 = {
+T.RT_565 = {
   FXId = 2060103,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_504 = {
+T.RT_566 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.6
 }
-T.RT_505 = {
+T.RT_567 = {
   AttachToSkillCreature = true,
   Function = "GrabTarget",
   OnlyInPlayer = true
 }
-T.RT_506 = {
+T.RT_568 = {
   0.5,
   0.5,
   0.5
 }
-T.RT_507 = {
+T.RT_569 = {
   BaseChar = "Self",
   Condition = 44,
   ConsumeAmount = 1,
   Function = "ConsumeBullet",
   TotalBullet = 1
 }
-T.RT_508 = {
+T.RT_570 = {
   0,
   12,
   0
 }
-T.RT_509 = {
+T.RT_571 = {
   0,
   -12,
   0
 }
-T.RT_510 = {
+T.RT_572 = {
+  BaseAttr = "ATK_Ranged",
+  DamageTag = T.RT_268,
+  Function = "Damage",
+  Rate = 0.063
+}
+T.RT_573 = {
+  [1] = T.RT_572,
+  [2] = T.RT_556,
+  [3] = T.RT_558,
+  [4] = T.RT_528,
+  [5] = T.RT_559
+}
+T.RT_574 = {
   AimSkeletal = "hit1",
   CreatureId = 2060311,
   Direction = "Camera",
   Function = "CreateSkillCreature"
 }
-T.RT_511 = {
+T.RT_575 = {
   BaseChar = "Self",
   Function = "PlaySE",
   SEId = 2060308
 }
-T.RT_512 = {
+T.RT_576 = {
   ClientSkillLogicId = 2060301,
   Function = "ExecuteClientSkillLogicFunction",
   FunctionName = "EndShoot"
 }
-T.RT_513 = {
+T.RT_577 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.18
 }
-T.RT_514 = {
-  [1] = T.RT_392,
-  [2] = T.RT_499,
-  [3] = T.RT_501,
-  [4] = T.RT_117
+T.RT_578 = {
+  [1] = T.RT_441,
+  [2] = T.RT_561,
+  [3] = T.RT_563,
+  [4] = T.RT_116
 }
-T.RT_515 = {
+T.RT_579 = {
   0,
   -8,
   0
 }
-T.RT_516 = {
+T.RT_580 = {
   0,
   8,
   0
 }
-T.RT_517 = {
+T.RT_581 = {
   FXId = 2060502,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_518 = {
+T.RT_582 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_403,
+  DamageTag = T.RT_452,
   Function = "Damage",
   Rate = 1
 }
-T.RT_519 = {
+T.RT_583 = {
   CanBeScaled = true,
   FXId = 2060511,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_520 = {Function = "PlaySE", SEId = 2060502}
-T.RT_521 = {
+T.RT_584 = {Function = "PlaySE", SEId = 2060502}
+T.RT_585 = {
   CanBeScaled = true,
   FXId = 2060511,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_522 = {
+T.RT_586 = {
   "Skill",
-  "ShuimuSummonAttack"
+  "ShuimuSummonAttack",
+  "Summon"
 }
-T.RT_523 = {
+T.RT_587 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_522,
+  DamageTag = T.RT_586,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_524 = {
+T.RT_588 = {
   BossValue = 18,
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_525 = {Function = "PlaySE", SEId = 210101}
-T.RT_526 = {
-  [1] = T.RT_523,
-  [2] = T.RT_445,
-  [3] = T.RT_524,
-  [4] = T.RT_525
+T.RT_589 = {Function = "PlaySE", SEId = 210101}
+T.RT_590 = {
+  [1] = T.RT_587,
+  [2] = T.RT_501,
+  [3] = T.RT_588,
+  [4] = T.RT_589
 }
-T.RT_527 = {Function = "PlaySE", SEId = 210105}
-T.RT_528 = {IsEveAdditionalSummon = 1}
-T.RT_529 = {Function = "RemoveUnit", UnitId = 210204}
-T.RT_530 = {
+T.RT_591 = {
+  BossValue = 233,
+  CauseHit = "HitFly_XY300Z1000",
+  Function = "CutToughness",
+  Value = 100
+}
+T.RT_592 = {Function = "PlaySE", SEId = 210105}
+T.RT_593 = {"Skill", "Summon"}
+T.RT_594 = {IsEveAdditionalSummon = 1}
+T.RT_595 = {Function = "RemoveUnit", UnitId = 210204}
+T.RT_596 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "Skill02Off",
   PassiveEffectId = 210201
 }
-T.RT_531 = {
+T.RT_597 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_123,
+  DamageTag = T.RT_593,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_532 = {
+T.RT_598 = {
   BaseChar = "Target",
   Delay = 0.15,
   FXId = 7,
   Function = "PlayFX"
 }
-T.RT_533 = {"Melee"}
-T.RT_534 = {
+T.RT_599 = {"Melee"}
+T.RT_600 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_533,
+  DamageTag = T.RT_599,
   Function = "Damage",
   Rate = 5
 }
-T.RT_535 = {
+T.RT_601 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 25
 }
-T.RT_536 = {
+T.RT_602 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_389,
+  DamageTag = T.RT_438,
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 5
 }
-T.RT_537 = {
-  [1] = T.RT_536
+T.RT_603 = {
+  [1] = T.RT_602
 }
-T.RT_538 = {Function = "PlaySE", SEId = 220103}
-T.RT_539 = {"Skill", "Zhangyu"}
-T.RT_540 = {
+T.RT_604 = {Function = "PlaySE", SEId = 220103}
+T.RT_605 = {
+  "Skill",
+  "Zhangyu",
+  "Summon"
+}
+T.RT_606 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_539,
+  DamageTag = T.RT_605,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_541 = {
+T.RT_607 = {
   AllowSkillIntensity = 1,
   BaseAttr = "ATK_Char",
   DamageType = "Default",
@@ -2441,2514 +2756,2600 @@ T.RT_541 = {
   Rate = "#1",
   Value = 80
 }
-T.RT_542 = {
+T.RT_608 = {
   0,
   0,
   60
 }
-T.RT_543 = {
+T.RT_609 = {
   FXId = 700804,
   Function = "PlayFX",
   NormalToHit = true
 }
-T.RT_544 = {FXId = 900502, Function = "PlayFX"}
-T.RT_545 = {
+T.RT_610 = {FXId = 900502, Function = "PlayFX"}
+T.RT_611 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.2
 }
-T.RT_546 = {
+T.RT_612 = {
   [1] = T.RT_3,
   [2] = T.RT_10,
-  [3] = T.RT_544
+  [3] = T.RT_610
 }
-T.RT_547 = {
+T.RT_613 = {
   [1] = T.RT_3,
   [2] = T.RT_10
 }
-T.RT_548 = {
+T.RT_614 = {
   BaseAttr = "MaxHp",
   BaseChar = "Target",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 10
 }
-T.RT_549 = {
+T.RT_615 = {
   CreatureId = 30423,
   Function = "CreateSkillCreature"
 }
-T.RT_550 = {
+T.RT_616 = {
   BuffId = 30400015,
   Function = "AddBuff",
   LastTime = 6
 }
-T.RT_551 = {
-  [1] = T.RT_549,
-  [2] = T.RT_550
+T.RT_617 = {
+  [1] = T.RT_615,
+  [2] = T.RT_616
 }
-T.RT_552 = {
+T.RT_618 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.1
 }
-T.RT_553 = {
-  [1] = T.RT_552
+T.RT_619 = {
+  [1] = T.RT_618
 }
-T.RT_554 = {
-  [1] = T.RT_33
+T.RT_620 = {
+  [1] = T.RT_32
 }
-T.RT_555 = {"hit6"}
-T.RT_556 = {
+T.RT_621 = {
   FXId = 600009,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_557 = {
+T.RT_622 = {
   FXId = 600009,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_558 = {
-  [1] = T.RT_557
+T.RT_623 = {
+  [1] = T.RT_622
 }
-T.RT_559 = {"hit10"}
-T.RT_560 = {
+T.RT_624 = {"hit10"}
+T.RT_625 = {
   BuffId = 30400008,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_561 = {
-  [1] = T.RT_560
+T.RT_626 = {
+  [1] = T.RT_625
 }
-T.RT_562 = {
+T.RT_627 = {
   BuffId = 30400009,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_563 = {
-  [1] = T.RT_562
+T.RT_628 = {
+  [1] = T.RT_627
 }
-T.RT_564 = {
+T.RT_629 = {
   [1] = T.RT_3,
-  [2] = T.RT_544
+  [2] = T.RT_610
 }
-T.RT_565 = {
-  [1] = T.RT_545,
-  [2] = T.RT_544
+T.RT_630 = {
+  [1] = T.RT_611,
+  [2] = T.RT_610
 }
-T.RT_566 = {
+T.RT_631 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 10000
 }
-T.RT_567 = {FXId = 851511, Function = "PlayFX"}
-T.RT_568 = {FXId = 600302, Function = "PlayFX"}
-T.RT_569 = {
-  [1] = T.RT_33,
-  [2] = T.RT_544
+T.RT_632 = {FXId = 851511, Function = "PlayFX"}
+T.RT_633 = {FXId = 600302, Function = "PlayFX"}
+T.RT_634 = {
+  [1] = T.RT_32,
+  [2] = T.RT_610
 }
-T.RT_570 = {Function = "PlaySE", SEId = 310105}
-T.RT_571 = {"hit1", "hit2"}
-T.RT_572 = {
+T.RT_635 = {Function = "PlaySE", SEId = 310105}
+T.RT_636 = {"hit1", "hit2"}
+T.RT_637 = {
   "Ranged",
   "Weapon",
   "Ultra"
 }
-T.RT_573 = {
+T.RT_638 = {
   FXId = 310203,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_574 = {Function = "Disarm"}
-T.RT_575 = {Function = "PlaySE", SEId = 310205}
-T.RT_576 = {
+T.RT_639 = {Function = "Disarm"}
+T.RT_640 = {Function = "PlaySE", SEId = 310205}
+T.RT_641 = {
   BossValue = 8,
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 33
 }
-T.RT_577 = {
-  [1] = T.RT_269,
-  [2] = T.RT_576,
-  [3] = T.RT_575,
-  [4] = T.RT_114,
-  [5] = T.RT_446
+T.RT_642 = {
+  [1] = T.RT_290,
+  [2] = T.RT_641,
+  [3] = T.RT_640,
+  [4] = T.RT_113,
+  [5] = T.RT_502
 }
-T.RT_578 = {
+T.RT_643 = {
   FXId = 310204,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_579 = {
+T.RT_644 = {
+  ATKBase = "ATK",
+  CreatureId = 310203,
+  ExtraRotation = 2,
+  Function = "CreateSkillCreature",
+  RandomOffsetX = T.RT_464,
+  RandomOffsetY = T.RT_464,
+  RandomOffsetZ = T.RT_465
+}
+T.RT_645 = {
+  BaseChar = "Self",
+  Function = "PlaySE",
+  SEId = 310213
+}
+T.RT_646 = {
+  [1] = T.RT_644,
+  [2] = T.RT_645
+}
+T.RT_647 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 500,
   ShakeClass = "BP_Camera_Yeer_Explode_Light"
 }
-T.RT_580 = {Function = "PlaySE", SEId = 310405}
-T.RT_581 = {
+T.RT_648 = {Function = "PlaySE", SEId = 310405}
+T.RT_649 = {
   "Skill",
   "Skill2",
   "HyperTrigger"
 }
-T.RT_582 = {
+T.RT_650 = {
   CauseHit = "LightHit_50",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_583 = {
+T.RT_651 = {
   "Skill",
   "Skill2",
   "HaierUltra"
 }
-T.RT_584 = {
+T.RT_652 = {
   BaseAttr = "MaxHp",
-  DamageTag = T.RT_583,
+  DamageTag = T.RT_651,
   DamageType = "Fire",
   Function = "Damage",
   Rate = "#1",
   Value = "#2"
 }
-T.RT_585 = {
+T.RT_653 = {
   BossValue = 160,
   CauseHit = "HitFly_XY300Z800",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_586 = {
+T.RT_654 = {
   BuffId = 205,
   Function = "AddBuff",
   LastTime = 5
 }
-T.RT_587 = {Function = "PlaySE", SEId = 320105}
-T.RT_588 = {
+T.RT_655 = {Function = "PlaySE", SEId = 320105}
+T.RT_656 = {
   -40,
   0,
   70
 }
-T.RT_589 = {
+T.RT_657 = {
   AutoAttach = 1,
   CreatureId = 320202,
   Function = "CreateSkillCreature",
-  Location = T.RT_588
+  Location = T.RT_656
 }
-T.RT_590 = {
+T.RT_658 = {
   BuffId = 320213,
   Condition = 320203,
   Function = "AddBuff",
   LastTime = 10
 }
-T.RT_591 = {
-  CreatureId = 320301,
-  Function = "CreateSkillCreature"
+T.RT_659 = {Function = "PlaySE", SEId = 320303}
+T.RT_660 = {
+  BaseChar = "Self",
+  Function = "PlaySE",
+  SEId = 320308
 }
-T.RT_592 = {
-  [1] = T.RT_591
+T.RT_661 = {
+  FeedbackPath = "FE_Light_R_Big",
+  Function = "PlayForceFeedback",
+  Tag = "Switch"
 }
-T.RT_593 = {
+T.RT_662 = {
+  "Skill",
+  "Skill2",
+  "KajiaPaotai"
+}
+T.RT_663 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_197,
+  DamageTag = T.RT_662,
   Function = "Damage",
-  Rate = 99
+  Rate = "#1"
 }
-T.RT_594 = {
+T.RT_664 = {
+  CauseHit = "LightHit",
+  Function = "CutToughness",
+  Value = 3
+}
+T.RT_665 = {Function = "PlaySE", SEId = 320306}
+T.RT_666 = {
+  BossValue = 15,
+  CauseHit = "HeavyHit_30",
+  Function = "CutToughness",
+  Value = 100
+}
+T.RT_667 = {Function = "PlaySE", SEId = 320307}
+T.RT_668 = {
+  BossValue = 12,
+  CauseHit = "HitFly_XY200Z500",
+  Function = "CutToughness",
+  Value = 100
+}
+T.RT_669 = {Function = "PlaySE", SEId = 320305}
+T.RT_670 = {
+  [1] = T.RT_663,
+  [2] = T.RT_668,
+  [3] = T.RT_669
+}
+T.RT_671 = {
+  Function = "PlaySE",
+  SEId = 320306,
+  SceneSe = true
+}
+T.RT_672 = {
+  Function = "EndLoopShoot",
+  LoopShootId = 320301
+}
+T.RT_673 = {
+  Function = "ExecuteClientPassiveFunction",
+  FunctionName = "StopSe01"
+}
+T.RT_674 = {
+  [1] = T.RT_672,
+  [2] = T.RT_673
+}
+T.RT_675 = {
+  "Skill",
+  "HyperTrigger"
+}
+T.RT_676 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_197,
+  DamageTag = T.RT_196,
   Delay = 0.2,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_595 = {
+T.RT_677 = {
   BuffId = 201,
   Delay = 0.2,
   Function = "AddBuff",
   LastTime = 2
 }
-T.RT_596 = {
+T.RT_678 = {
   BossValue = 23,
   CauseHit = "LightHit",
   Delay = 0.2,
   Function = "CutToughness",
   Value = 5
 }
-T.RT_597 = {
+T.RT_679 = {
   BaseChar = "Target",
   FXId = 330110,
   Function = "PlayFX",
   IsEffectCreature = true
 }
-T.RT_598 = {Function = "PlaySE", SEId = 330101}
-T.RT_599 = {
+T.RT_680 = {Function = "PlaySE", SEId = 330101}
+T.RT_681 = {
+  0,
+  300,
+  -90
+}
+T.RT_682 = {
   BaseChar = "Target",
   CreateWithoutTarget = false,
   CreatureId = 330103,
-  DefaultLocationOffset = T.RT_328,
+  DefaultLocationOffset = T.RT_681,
   Function = "CreateSkillCreature"
 }
-T.RT_600 = {
-  [1] = T.RT_594,
-  [2] = T.RT_595,
-  [3] = T.RT_596,
-  [4] = T.RT_597,
-  [5] = T.RT_598,
-  [6] = T.RT_599
+T.RT_683 = {
+  [1] = T.RT_676,
+  [2] = T.RT_677,
+  [3] = T.RT_678,
+  [4] = T.RT_679,
+  [5] = T.RT_680,
+  [6] = T.RT_682
 }
-T.RT_601 = {
+T.RT_684 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "ClearSkill01TargetNum",
   PassiveEffectId = 330101
 }
-T.RT_602 = {
-  [1] = T.RT_594,
-  [2] = T.RT_595,
-  [3] = T.RT_596,
-  [4] = T.RT_597,
-  [5] = T.RT_598,
-  [6] = T.RT_601
+T.RT_685 = {
+  [1] = T.RT_676,
+  [2] = T.RT_677,
+  [3] = T.RT_678,
+  [4] = T.RT_679,
+  [5] = T.RT_680,
+  [6] = T.RT_684
 }
-T.RT_603 = {
+T.RT_686 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 2000,
   ShakeClass = "BP_CS_Maer_Hit01"
 }
-T.RT_604 = {
+T.RT_687 = {
   BossValue = 93,
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 30
 }
-T.RT_605 = {
+T.RT_688 = {
   CauseHit = "HitFly_XY200Z300",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_606 = {"Support"}
-T.RT_607 = {
+T.RT_689 = {"Support"}
+T.RT_690 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_606,
+  DamageTag = T.RT_689,
   DamageType = "Dark",
   Delay = 0.4,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_608 = {
+T.RT_691 = {
   CauseHit = "LightHit_100_F",
   Delay = 0.4,
   Function = "CutToughness",
   Value = 80
 }
-T.RT_609 = {
+T.RT_692 = {
   BaseChar = "Self",
   Function = "PlaySE",
   SEId = 2018
 }
-T.RT_610 = {
+T.RT_693 = {
   BaseChar = "Self",
   Function = "PlaySE",
   SEId = 2016
 }
-T.RT_611 = {
+T.RT_694 = {
   FXId = 90003,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_612 = {
+T.RT_695 = {
   CauseHit = "HitFly_Force_Common",
   Function = "CutToughness",
   Value = 1000
 }
-T.RT_613 = {
+T.RT_696 = {
   FXId = 90003,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_614 = {
+T.RT_697 = {
   BaseAttr = "ATK_Char",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 5
 }
-T.RT_615 = {
+T.RT_698 = {
   FXId = 90004,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_616 = {
+T.RT_699 = {
   CauseHit = "RangedWeapon_Shotgun",
   Function = "CutToughness",
   Value = 0.2
 }
-T.RT_617 = {
-  [1] = T.RT_615
+T.RT_700 = {
+  [1] = T.RT_698
 }
-T.RT_618 = {
+T.RT_701 = {
   BaseAttr = "ATK_Char",
   DamageType = "Default",
   Function = "Damage",
   Rate = 24
 }
-T.RT_619 = {
+T.RT_702 = {
   CauseHit = "HitFly_XY400Z300_F",
   Function = "CutToughness",
   Value = 1000
 }
-T.RT_620 = {Function = "PlaySE", SEId = 2017}
-T.RT_621 = {
-  [1] = T.RT_618,
-  [2] = T.RT_613,
-  [3] = T.RT_619,
-  [4] = T.RT_620
+T.RT_703 = {Function = "PlaySE", SEId = 2017}
+T.RT_704 = {
+  [1] = T.RT_701,
+  [2] = T.RT_696,
+  [3] = T.RT_702,
+  [4] = T.RT_703
 }
-T.RT_622 = {
+T.RT_705 = {
   BaseAttr = "ATK_Char",
   DamageType = "Default",
   Function = "Damage",
   Rate = 2.8
 }
-T.RT_623 = {
-  [1] = T.RT_622,
-  [2] = T.RT_615
+T.RT_706 = {
+  [1] = T.RT_705,
+  [2] = T.RT_698
 }
-T.RT_624 = {
+T.RT_707 = {
   BaseAttr = "ATK_Char",
   DamageType = "Default",
   Function = "Damage",
   Rate = 5
 }
-T.RT_625 = {
-  [1] = T.RT_624,
-  [2] = T.RT_615
+T.RT_708 = {
+  [1] = T.RT_707,
+  [2] = T.RT_698
 }
-T.RT_626 = {Function = "PlaySE", SEId = 900402}
-T.RT_627 = {
+T.RT_709 = {Function = "PlaySE", SEId = 900402}
+T.RT_710 = {
   BuffId = 850204,
   Function = "AddBuff",
   LastTime = 1.3
 }
-T.RT_628 = {
+T.RT_711 = {
   BuffId = 850204,
   BySource = true,
   Function = "RemoveBuff"
 }
-T.RT_629 = {
+T.RT_712 = {
   FXId = 40101007,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_630 = {
-  [1] = T.RT_618,
-  [2] = T.RT_629,
-  [3] = T.RT_619,
-  [4] = T.RT_620
+T.RT_713 = {
+  [1] = T.RT_701,
+  [2] = T.RT_712,
+  [3] = T.RT_702,
+  [4] = T.RT_703
 }
-T.RT_631 = {
+T.RT_714 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 5
 }
-T.RT_632 = {
-  [1] = T.RT_631
+T.RT_715 = {
+  [1] = T.RT_714
 }
-T.RT_633 = {
+T.RT_716 = {
   Delay = 0.4,
   Function = "AddEnergyShield",
   IsOverShield = 1,
   Rate = 0,
   Value = "#1"
 }
-T.RT_634 = {
+T.RT_717 = {
   BaseAttr = "MaxHp",
   DamageType = "Default",
   Delay = 0.4,
   Function = "Heal",
   Rate = "#1"
 }
-T.RT_635 = {
+T.RT_718 = {
   BossValue = 1,
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 33
 }
-T.RT_636 = {Function = "PlaySE", SEId = 410105}
-T.RT_637 = {
+T.RT_719 = {Function = "PlaySE", SEId = 410105}
+T.RT_720 = {
   AimTarget = true,
   FXId = 410121,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_638 = {
-  [1] = T.RT_232,
-  [2] = T.RT_635,
-  [3] = T.RT_118
+T.RT_721 = {
+  [1] = T.RT_253,
+  [2] = T.RT_718,
+  [3] = T.RT_117
 }
-T.RT_639 = {
+T.RT_722 = {
   0,
   0,
   -87
 }
-T.RT_640 = {Function = "PlaySE", SEId = 410207}
-T.RT_641 = {
+T.RT_723 = {Function = "PlaySE", SEId = 410207}
+T.RT_724 = {
   ATKBase = "ATK_Char",
   CreatureId = 410222,
   Function = "CreateSkillCreature",
   UseSaveLoc = "ZhiliuTD"
 }
-T.RT_642 = {
+T.RT_725 = {
   ATKBase = "ATK_Char",
   CreatureId = 410223,
   Function = "CreateSkillCreature",
   UseSaveLoc = "ZhiliuTD"
 }
-T.RT_643 = {Function = "PlaySE", SEId = 410211}
-T.RT_644 = {
+T.RT_726 = {Function = "PlaySE", SEId = 410211}
+T.RT_727 = {
   Function = "ExecuteClientPassiveFunction",
   FunctionName = "EndPP"
 }
-T.RT_645 = {
+T.RT_728 = {
   CreatureId = 410225,
   Function = "RemoveSkillCreature"
 }
-T.RT_646 = {
+T.RT_729 = {
   CreatureId = 410245,
   Function = "RemoveSkillCreature"
 }
-T.RT_647 = {
+T.RT_730 = {
   BossValue = 12,
   CauseHit = "HitFly_XY400Z300",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_648 = {
+T.RT_731 = {
   CanBeScaled = true,
   FXId = 410215,
   Function = "PlayFX",
   IsAttached = 1
 }
-T.RT_649 = {Function = "PlaySE", SEId = 410210}
-T.RT_650 = {
-  [1] = T.RT_232,
-  [2] = T.RT_647,
-  [3] = T.RT_648,
-  [4] = T.RT_649
+T.RT_732 = {Function = "PlaySE", SEId = 410210}
+T.RT_733 = {
+  [1] = T.RT_253,
+  [2] = T.RT_730,
+  [3] = T.RT_731,
+  [4] = T.RT_732
 }
-T.RT_651 = {
+T.RT_734 = {
   "Skill",
   "Skill1",
   "SPliseGun01"
 }
-T.RT_652 = {
+T.RT_735 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_651,
+  DamageTag = T.RT_734,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_653 = {
+T.RT_736 = {
   BossValue = 5,
   CauseHit = "HeavyHit_30",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_654 = {FXId = 410311, Function = "PlayFX"}
-T.RT_655 = {Function = "PlaySE", SEId = 410313}
-T.RT_656 = {
+T.RT_737 = {FXId = 410311, Function = "PlayFX"}
+T.RT_738 = {Function = "PlaySE", SEId = 410313}
+T.RT_739 = {
   "Skill",
   "Skill1",
   "SPliseGun02"
 }
-T.RT_657 = {
+T.RT_740 = {
   BaseAttr = "ATK_Char",
   Condition = 410301,
-  DamageTag = T.RT_656,
+  DamageTag = T.RT_739,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_658 = {
+T.RT_741 = {
   BossValue = 5,
   CauseHit = "HeavyHit_30",
   Condition = 410301,
   Function = "CutToughness",
   Value = 15
 }
-T.RT_659 = {
-  [1] = T.RT_652,
-  [2] = T.RT_653,
-  [3] = T.RT_654,
-  [4] = T.RT_161,
-  [5] = T.RT_655,
-  [6] = T.RT_657,
-  [7] = T.RT_658,
-  [8] = T.RT_657,
-  [9] = T.RT_658
+T.RT_742 = {
+  [1] = T.RT_735,
+  [2] = T.RT_736,
+  [3] = T.RT_737,
+  [4] = T.RT_160,
+  [5] = T.RT_738,
+  [6] = T.RT_740,
+  [7] = T.RT_741,
+  [8] = T.RT_740,
+  [9] = T.RT_741
 }
-T.RT_660 = {
+T.RT_743 = {
   Function = "ExecuteClientPassiveFunction",
   FunctionName = "CircleRandom"
 }
-T.RT_661 = {
+T.RT_744 = {
   "Skill",
   "Skill2",
   "SPliseGun01"
 }
-T.RT_662 = {
+T.RT_745 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_661,
+  DamageTag = T.RT_744,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_663 = {
+T.RT_746 = {
   FXId = 410321,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_664 = {Function = "PlaySE", SEId = 410302}
-T.RT_665 = {
+T.RT_747 = {Function = "PlaySE", SEId = 410302}
+T.RT_748 = {
   CauseHit = "RangedWeapon_Shotgun",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_666 = {Function = "PlaySE", SEId = 410301}
-T.RT_667 = {
+T.RT_749 = {Function = "PlaySE", SEId = 410301}
+T.RT_750 = {
   "Skill",
   "Skill2",
   "SPliseGun02"
 }
-T.RT_668 = {
+T.RT_751 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_667,
+  DamageTag = T.RT_750,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_669 = {
+T.RT_752 = {
   AimSkeletal = "hit1",
   Condition = 410303,
   CreatureId = 410305,
   Direction = "Camera",
   Function = "CreateSkillCreature"
 }
-T.RT_670 = {
+T.RT_753 = {
   ClientSkillLogicId = 410301,
   Function = "ExecuteClientSkillLogicFunction",
   FunctionName = "Reset"
 }
-T.RT_671 = {
-  [1] = T.RT_670
+T.RT_754 = {
+  [1] = T.RT_753
 }
-T.RT_672 = {
+T.RT_755 = {
   30,
   0,
   0
 }
-T.RT_673 = {
+T.RT_756 = {
   30,
   120,
   0
 }
-T.RT_674 = {
+T.RT_757 = {
   30,
   -120,
   0
 }
-T.RT_675 = {FXId = 4172, Function = "PlayFX"}
-T.RT_676 = {ComboCount = 1, Function = "HitCount"}
-T.RT_677 = {
-  [1] = T.RT_676
+T.RT_758 = {FXId = 4172, Function = "PlayFX"}
+T.RT_759 = {ComboCount = 1, Function = "HitCount"}
+T.RT_760 = {
+  [1] = T.RT_759
 }
-T.RT_678 = {
+T.RT_761 = {
   DamageType = "Default",
   Function = "Damage",
   Value = 117840
 }
-T.RT_679 = {
+T.RT_762 = {
   CauseHit = "HitFly_XY500Z300",
   Function = "CutToughness",
   Value = 1000
 }
-T.RT_680 = {
-  BuffId = 420111,
+T.RT_763 = {
+  BuffId = 420114,
+  Condition = 420102,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_681 = {
+T.RT_764 = {
+  BuffId = 420114,
+  Condition = 420121,
+  Function = "AddBuff",
+  LastTime = -1
+}
+T.RT_765 = {
   Delay = 0.1,
   FXId = 26,
   Function = "PlayFX"
 }
-T.RT_682 = {
+T.RT_766 = {
   "Skill",
   "Skill2",
   "YumingExtra"
 }
-T.RT_683 = {
+T.RT_767 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_682,
+  DamageTag = T.RT_766,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_684 = {
+T.RT_768 = {
   BaseChar = "Target",
   FXId = 420103,
   Function = "PlayFX"
 }
-T.RT_685 = {
-  [1] = T.RT_683,
-  [2] = T.RT_684
+T.RT_769 = {
+  [1] = T.RT_767,
+  [2] = T.RT_768
 }
-T.RT_686 = {
+T.RT_770 = {10}
+T.RT_771 = {
   BaseAttr = "DEF",
-  DamageTag = T.RT_40,
+  DamageTag = T.RT_39,
   DamageType = "EsDamage",
   Function = "Damage",
   Rate = "#1",
   Value = "#2"
 }
-T.RT_687 = {
+T.RT_772 = {
   "Skill",
   "Skill1",
   "XibiSkill01",
   "XibiSkill01SP"
 }
-T.RT_688 = {
+T.RT_773 = {
   CreatureId = 430111,
   Function = "RemoveSkillCreature"
 }
-T.RT_689 = {
+T.RT_774 = {
   CreatureId = 430113,
   Function = "RemoveSkillCreature"
 }
-T.RT_690 = {
+T.RT_775 = {
   CreatureId = 430114,
   Function = "RemoveSkillCreature"
 }
-T.RT_691 = {
-  [1] = T.RT_688,
-  [2] = T.RT_689,
-  [3] = T.RT_690
+T.RT_776 = {
+  [1] = T.RT_773,
+  [2] = T.RT_774,
+  [3] = T.RT_775
 }
-T.RT_692 = {
+T.RT_777 = {
   BaseAttr = "MaxHp",
-  DamageTag = T.RT_123,
+  DamageTag = T.RT_122,
   DamageType = "Thunder",
   Function = "Damage",
   Rate = "#1",
   Value = "#2"
 }
-T.RT_693 = {
-  [1] = T.RT_692
+T.RT_778 = {
+  [1] = T.RT_777
 }
-T.RT_694 = {-200, 200}
-T.RT_695 = {
+T.RT_779 = {-200, 200}
+T.RT_780 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 3
 }
-T.RT_696 = {
+T.RT_781 = {
   BaseAttr = "MaxHp",
-  DamageTag = T.RT_197,
+  DamageTag = T.RT_196,
   DamageType = "Wind",
   Function = "Damage",
   Rate = "#1",
   Value = "#2"
 }
-T.RT_697 = {
+T.RT_782 = {
   BuffType = 10,
   Function = "RemoveBuff",
   Num = 1
 }
-T.RT_698 = {
+T.RT_783 = {
   BossValue = 56,
   CauseHit = "HitFly_XY1000Z500",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_699 = {FXId = 510105, Function = "PlayFX"}
-T.RT_700 = {Function = "PlaySE", SEId = 510102}
-T.RT_701 = {"MeleeWord", "Skill"}
-T.RT_702 = {
+T.RT_784 = {FXId = 510105, Function = "PlayFX"}
+T.RT_785 = {Function = "PlaySE", SEId = 510102}
+T.RT_786 = {"MeleeWord", "Skill"}
+T.RT_787 = {
   BaseAttr = "MaxHp",
-  DamageTag = T.RT_701,
+  DamageTag = T.RT_786,
   DamageType = "Wind",
   Function = "Damage",
   Rate = "#1",
   Value = "#2"
 }
-T.RT_703 = {
+T.RT_788 = {
   BodyAccessoryEffect = true,
   DieEffect = false,
   Function = "AdditionalHitFX"
 }
-T.RT_704 = {
+T.RT_789 = {
   Function = "ExecutePassiveFunction",
   FunctionName = "QuitSkill02",
   PassiveEffectId = 510201
 }
-T.RT_705 = {Function = "PlaySE", SEId = 25}
-T.RT_706 = {
+T.RT_790 = {Function = "PlaySE", SEId = 25}
+T.RT_791 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.05,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_707 = {
+T.RT_792 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.1,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_708 = {
+T.RT_793 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.15,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_709 = {
+T.RT_794 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.2,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_710 = {"RootSource"}
-T.RT_711 = {Function = "PlaySE", SEId = 530102}
-T.RT_712 = {
+T.RT_795 = {"RootSource"}
+T.RT_796 = {Function = "PlaySE", SEId = 530102}
+T.RT_797 = {
   "Skill",
   "Skill1",
   "SaiqiSkill01"
 }
-T.RT_713 = {
+T.RT_798 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_712,
+  DamageTag = T.RT_797,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_714 = {
+T.RT_799 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.25,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_715 = {
+T.RT_800 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.3,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_716 = {
+T.RT_801 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.35,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_717 = {
+T.RT_802 = {
   ATKBase = "ATK",
   CreatureId = 530111,
   Delay = 0.4,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SaiqiMissle"
 }
-T.RT_718 = {
+T.RT_803 = {
   ClientSkillLogicId = 530101,
   Function = "ExecuteClientSkillLogicFunction",
   FunctionName = "SetShootLoc"
 }
-T.RT_719 = {
+T.RT_804 = {
   BaseAttr = "ATK_Ultra",
-  DamageTag = T.RT_572,
+  DamageTag = T.RT_637,
   Function = "Damage",
   Rate = "#1"
 }
-T.RT_720 = {
+T.RT_805 = {
   BossValue = 14,
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_721 = {Function = "PlaySE", SEId = 530106}
-T.RT_722 = {
+T.RT_806 = {Function = "PlaySE", SEId = 530106}
+T.RT_807 = {
   BaseAttr = "ATK_Char",
   Function = "Heal",
   Rate = "#1",
   Value = 35
 }
-T.RT_723 = {
+T.RT_808 = {
   ATKBase = "ATK_Ranged",
   CreatureId = 540201,
   Function = "CreateSkillCreature"
 }
-T.RT_724 = {
+T.RT_809 = {
   BaseAttr = "ATK_Ranged",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 1
 }
-T.RT_725 = {
+T.RT_810 = {
   BossValue = 7,
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_726 = {
-  [1] = T.RT_724,
-  [2] = T.RT_725,
-  [3] = T.RT_384
-}
-T.RT_727 = {
-  "Skill",
-  "HyperTrigger"
-}
-T.RT_728 = {
+T.RT_811 = {
   BaseAttr = "ATK_Char",
   Function = "Heal",
   Rate = 1,
   Value = 35
 }
-T.RT_729 = {
-  [1] = T.RT_728
+T.RT_812 = {
+  [1] = T.RT_811
 }
-T.RT_730 = {
+T.RT_813 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_727,
+  DamageTag = T.RT_675,
   Function = "Damage",
   Rate = 1
 }
-T.RT_731 = {
+T.RT_814 = {
   "PhantomAvoid"
 }
-T.RT_732 = {
+T.RT_815 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_731,
+  DamageTag = T.RT_814,
   Function = "Damage",
   Rate = 0.1
 }
-T.RT_733 = {FXId = 600001, Function = "PlayFX"}
-T.RT_734 = {
+T.RT_816 = {FXId = 600001, Function = "PlayFX"}
+T.RT_817 = {
   AimTarget = true,
   FXId = 600000402,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_735 = {
+T.RT_818 = {
   "PhantomAvoid",
   "Fade"
 }
-T.RT_736 = {
+T.RT_819 = {
   CauseHit = "HitFly_XY800Z1000",
   Function = "CutToughness"
 }
-T.RT_737 = {
+T.RT_820 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.67
 }
-T.RT_738 = {FXId = 600009, Function = "PlayFX"}
-T.RT_739 = {
-  [1] = T.RT_737,
-  [2] = T.RT_738,
+T.RT_821 = {FXId = 600009, Function = "PlayFX"}
+T.RT_822 = {
+  [1] = T.RT_820,
+  [2] = T.RT_821,
   [3] = T.RT_5
 }
-T.RT_740 = {
+T.RT_823 = {
   BuffId = 600101,
   Function = "AddBuff",
   LastTime = 5
 }
-T.RT_741 = {
-  [1] = T.RT_740
+T.RT_824 = {
+  [1] = T.RT_823
 }
-T.RT_742 = {
+T.RT_825 = {
   BuffId = 600101,
   BySource = true,
   Function = "RemoveBuff"
 }
-T.RT_743 = {
-  [1] = T.RT_742
+T.RT_826 = {
+  [1] = T.RT_825
 }
-T.RT_744 = {
+T.RT_827 = {
   "hit1",
   "hit2",
   "hit3"
 }
-T.RT_745 = {
+T.RT_828 = {
   FXId = 600203,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_746 = {Function = "PlaySE", SEId = 600201}
-T.RT_747 = {
+T.RT_829 = {Function = "PlaySE", SEId = 600201}
+T.RT_830 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.57
 }
-T.RT_748 = {
+T.RT_831 = {
   FXId = 600203,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_749 = {
+T.RT_832 = {
   Function = "PlaySE",
   SEId = 600201,
   SceneSe = true
 }
-T.RT_750 = {
-  [1] = T.RT_748,
-  [2] = T.RT_749
+T.RT_833 = {
+  [1] = T.RT_831,
+  [2] = T.RT_832
 }
-T.RT_751 = {
+T.RT_834 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 2.67
 }
-T.RT_752 = {
+T.RT_835 = {
   BaseAttr = "MaxHp",
   Function = "Heal",
   Rate = 0.3
 }
-T.RT_753 = {
+T.RT_836 = {
   BaseAttr = "MaxHp",
   Function = "Heal",
   Rate = 0.5
 }
-T.RT_754 = {
+T.RT_837 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 2.1
 }
-T.RT_755 = {
-  [1] = T.RT_754,
-  [2] = T.RT_738,
+T.RT_838 = {
+  [1] = T.RT_837,
+  [2] = T.RT_821,
   [3] = T.RT_5
 }
-T.RT_756 = {Function = "PlaySE", SEId = 600401}
-T.RT_757 = {
+T.RT_839 = {Function = "PlaySE", SEId = 600401}
+T.RT_840 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 2.5
 }
-T.RT_758 = {
+T.RT_841 = {
   CauseHit = "HitFly_XY1200Z1000",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_759 = {
+T.RT_842 = {
   CauseHit = "LightHit_300",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_760 = {
+T.RT_843 = {
   BuffId = 600501,
   Function = "AddBuff",
   LastTime = 3
 }
-T.RT_761 = {
+T.RT_844 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 4
 }
-T.RT_762 = {
+T.RT_845 = {
   CauseHit = "LightHit_300",
   Function = "CutToughness"
 }
-T.RT_763 = {Function = "PlaySE", SEId = 600701}
-T.RT_764 = {
+T.RT_846 = {Function = "PlaySE", SEId = 600701}
+T.RT_847 = {
   Function = "PlaySE",
   SEId = 600701,
   SceneSe = true
 }
-T.RT_765 = {
+T.RT_848 = {
   BaseAttr = "MaxHP",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 0.5
 }
-T.RT_766 = {
-  [1] = T.RT_765,
+T.RT_849 = {
+  [1] = T.RT_848,
   [2] = T.RT_10,
-  [3] = T.RT_763
+  [3] = T.RT_846
 }
-T.RT_767 = {
+T.RT_850 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.85
 }
-T.RT_768 = {FXId = 600704, Function = "PlayFX"}
-T.RT_769 = {
+T.RT_851 = {FXId = 600704, Function = "PlayFX"}
+T.RT_852 = {
   0,
   800,
   0
 }
-T.RT_770 = {
+T.RT_853 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_606,
+  DamageTag = T.RT_689,
   Function = "Damage",
   Rate = 60
 }
-T.RT_771 = {FXId = 6011, Function = "PlayFX"}
-T.RT_772 = {Function = "PlaySE", SEId = 624}
-T.RT_773 = {
+T.RT_854 = {FXId = 6011, Function = "PlayFX"}
+T.RT_855 = {Function = "PlaySE", SEId = 624}
+T.RT_856 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_606,
+  DamageTag = T.RT_689,
   Function = "Damage",
   Rate = 120
 }
-T.RT_774 = {
+T.RT_857 = {
   FXId = 601202,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_775 = {
+T.RT_858 = {
   BuffId = 6000301,
   Function = "AddBuff",
   LastTime = 5
 }
-T.RT_776 = {Function = "PlaySE", SEId = 600203}
-T.RT_777 = {
+T.RT_859 = {Function = "PlaySE", SEId = 600203}
+T.RT_860 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.43
 }
-T.RT_778 = {
+T.RT_861 = {
   CauseHit = "LightHit_100",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_779 = {Function = "PlaySE", SEId = 600303}
-T.RT_780 = {
+T.RT_862 = {Function = "PlaySE", SEId = 600303}
+T.RT_863 = {
   BaseAttr = "MaxHp",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 2
 }
-T.RT_781 = {Function = "PlaySE", SEId = 601502}
-T.RT_782 = {Function = "PlaySE", SEId = 601503}
-T.RT_783 = {FXId = 601504, Function = "PlayFX"}
-T.RT_784 = {
+T.RT_864 = {Function = "PlaySE", SEId = 601502}
+T.RT_865 = {Function = "PlaySE", SEId = 601503}
+T.RT_866 = {FXId = 601504, Function = "PlayFX"}
+T.RT_867 = {
   FXId = 601603,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_785 = {Function = "PlaySE", SEId = 601601}
-T.RT_786 = {
+T.RT_868 = {Function = "PlaySE", SEId = 601601}
+T.RT_869 = {
   FXId = 601606,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_787 = {
-  [1] = T.RT_786
+T.RT_870 = {
+  [1] = T.RT_869
 }
-T.RT_788 = {Function = "PlaySE", SEId = 601701}
-T.RT_789 = {
-  [1] = T.RT_737,
-  [2] = T.RT_738,
-  [3] = T.RT_788
+T.RT_871 = {Function = "PlaySE", SEId = 601701}
+T.RT_872 = {
+  [1] = T.RT_820,
+  [2] = T.RT_821,
+  [3] = T.RT_871
 }
-T.RT_790 = {
+T.RT_873 = {
   CreatureId = 60200,
   Function = "CreateSkillCreature"
 }
-T.RT_791 = {
-  [1] = T.RT_790,
-  [2] = T.RT_790,
-  [3] = T.RT_790,
-  [4] = T.RT_790,
-  [5] = T.RT_790,
-  [6] = T.RT_790,
-  [7] = T.RT_790,
-  [8] = T.RT_790
+T.RT_874 = {
+  [1] = T.RT_873,
+  [2] = T.RT_873,
+  [3] = T.RT_873,
+  [4] = T.RT_873,
+  [5] = T.RT_873,
+  [6] = T.RT_873,
+  [7] = T.RT_873,
+  [8] = T.RT_873
 }
-T.RT_792 = {
+T.RT_875 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_606,
+  DamageTag = T.RT_689,
   Function = "Damage",
   Rate = 5
 }
-T.RT_793 = {FXId = 6022, Function = "PlayFX"}
-T.RT_794 = {
+T.RT_876 = {FXId = 6022, Function = "PlayFX"}
+T.RT_877 = {
   CauseHit = "LightHit_100",
   Function = "CutToughness",
   Value = 15
 }
-T.RT_795 = {Function = "PlaySE", SEId = 626}
-T.RT_796 = {
+T.RT_878 = {Function = "PlaySE", SEId = 626}
+T.RT_879 = {
   CreatureId = 60202,
   Function = "CreateSkillCreature"
 }
-T.RT_797 = {
-  [1] = T.RT_796,
-  [2] = T.RT_796,
-  [3] = T.RT_796,
-  [4] = T.RT_796,
-  [5] = T.RT_796,
-  [6] = T.RT_796,
-  [7] = T.RT_796,
-  [8] = T.RT_796
+T.RT_880 = {
+  [1] = T.RT_879,
+  [2] = T.RT_879,
+  [3] = T.RT_879,
+  [4] = T.RT_879,
+  [5] = T.RT_879,
+  [6] = T.RT_879,
+  [7] = T.RT_879,
+  [8] = T.RT_879
 }
-T.RT_798 = {
+T.RT_881 = {
   CreatureId = 60301,
   Function = "CreateSkillCreature"
 }
-T.RT_799 = {
+T.RT_882 = {
   CreatureId = 60303,
   Function = "CreateSkillCreature"
 }
-T.RT_800 = {
+T.RT_883 = {
   CauseHit = "HitFly_XY200Z300",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_801 = {Function = "PlaySE", SEId = 629}
-T.RT_802 = {
+T.RT_884 = {Function = "PlaySE", SEId = 629}
+T.RT_885 = {
   BaseAttr = "ATK_Char",
-  DamageTag = T.RT_606,
+  DamageTag = T.RT_689,
   Function = "Damage",
   Rate = 1
 }
-T.RT_803 = {
-  [1] = T.RT_802,
-  [2] = T.RT_305,
-  [3] = T.RT_675
+T.RT_886 = {
+  [1] = T.RT_885,
+  [2] = T.RT_344,
+  [3] = T.RT_758
 }
-T.RT_804 = {
+T.RT_887 = {
   CreatureId = 700101,
   ExtraRotation = 105,
   Function = "CreateSkillCreature"
 }
-T.RT_805 = {
+T.RT_888 = {
   FXId = 700104,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_806 = {
-  [1] = T.RT_804,
-  [2] = T.RT_805
+T.RT_889 = {
+  [1] = T.RT_887,
+  [2] = T.RT_888
 }
-T.RT_807 = {
+T.RT_890 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.75
 }
-T.RT_808 = {
+T.RT_891 = {
   FXId = 600006,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_809 = {Function = "PlaySE", SEId = 1001}
-T.RT_810 = {
+T.RT_892 = {Function = "PlaySE", SEId = 1001}
+T.RT_893 = {
   FXId = 600006,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_811 = {
+T.RT_894 = {
   Function = "PlaySE",
   SEId = 1001,
   SceneSe = true
 }
-T.RT_812 = {
+T.RT_895 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.53
 }
-T.RT_813 = {
-  [1] = T.RT_812,
+T.RT_896 = {
+  [1] = T.RT_895,
   [2] = T.RT_4
 }
-T.RT_814 = {
+T.RT_897 = {
   -25,
   -90,
   0
 }
-T.RT_815 = {
+T.RT_898 = {
   FXId = 600008,
   Function = "PlayFX",
-  FxRotator = T.RT_814,
+  FxRotator = T.RT_897,
   IsFaceToChar = true
 }
-T.RT_816 = {
+T.RT_899 = {
   30,
   -90,
   0
 }
-T.RT_817 = {
+T.RT_900 = {
   FXId = 600008,
   Function = "PlayFX",
-  FxRotator = T.RT_816,
+  FxRotator = T.RT_899,
   IsFaceToChar = true
 }
-T.RT_818 = {
+T.RT_901 = {
   FXId = 600008,
   Function = "PlayFX",
   IsFaceToChar = true
 }
-T.RT_819 = {
+T.RT_902 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.18
 }
-T.RT_820 = {
+T.RT_903 = {
   FXId = 700302,
   Function = "PlayFX",
   NormalToHit = true
 }
-T.RT_821 = {
+T.RT_904 = {
   "hit1",
   "hit2",
   "hit3",
   "hit4"
 }
-T.RT_822 = {
+T.RT_905 = {
   0,
   40,
   0
 }
-T.RT_823 = {FXId = 600007, Function = "PlayFX"}
-T.RT_824 = {
+T.RT_906 = {FXId = 600007, Function = "PlayFX"}
+T.RT_907 = {
   10,
   -90,
   0
 }
-T.RT_825 = {
+T.RT_908 = {
   FXId = 600008,
   Function = "PlayFX",
-  FxRotator = T.RT_824,
+  FxRotator = T.RT_907,
   IsFaceToChar = true
 }
-T.RT_826 = {
+T.RT_909 = {
   CauseHit = "HitFly_XY1000Z1000",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_827 = {
+T.RT_910 = {
   BuffId = 700501,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_828 = {
-  [1] = T.RT_827
+T.RT_911 = {
+  [1] = T.RT_910
 }
-T.RT_829 = {BuffId = 700501, Function = "RemoveBuff"}
-T.RT_830 = {
-  [1] = T.RT_829
+T.RT_912 = {BuffId = 700501, Function = "RemoveBuff"}
+T.RT_913 = {
+  [1] = T.RT_912
 }
-T.RT_831 = {
+T.RT_914 = {
   BuffId = 700502,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_832 = {
-  [1] = T.RT_831
+T.RT_915 = {
+  [1] = T.RT_914
 }
-T.RT_833 = {
+T.RT_916 = {
   BaseAttr = "MaxHp",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 1
 }
-T.RT_834 = {
-  [1] = T.RT_833
+T.RT_917 = {
+  [1] = T.RT_916
 }
-T.RT_835 = {
-  [1] = T.RT_378,
+T.RT_918 = {
+  [1] = T.RT_426,
   [2] = T.RT_10,
-  [3] = T.RT_823
+  [3] = T.RT_906
 }
-T.RT_836 = {
+T.RT_919 = {
   BaseAttr = "ATK",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 1
 }
-T.RT_837 = {Function = "PlaySE", SEId = 700804}
-T.RT_838 = {
+T.RT_920 = {Function = "PlaySE", SEId = 700804}
+T.RT_921 = {
   FXId = 700802,
   Function = "PlayFX",
   NormalToHit = true
 }
-T.RT_839 = {
+T.RT_922 = {
   CauseHit = "HitFly_XY600Z1000",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_840 = {Function = "PlaySE", SEId = 700803}
-T.RT_841 = {
+T.RT_923 = {Function = "PlaySE", SEId = 700803}
+T.RT_924 = {
   CauseHit = "LightHit_200",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_842 = {Tag = 6}
-T.RT_843 = {
+T.RT_925 = {Tag = 6}
+T.RT_926 = {
   Function = "EffectFunction",
   FunctionName = "SelfLocation",
-  Vars = T.RT_842
+  Vars = T.RT_925
 }
-T.RT_844 = {
+T.RT_927 = {
   Distance = 700,
   MaxNum = 4,
   Radius = 1000
 }
-T.RT_845 = {
+T.RT_928 = {
   Function = "EffectFunction",
   FunctionName = "RandomAreaLocation",
-  Vars = T.RT_844
+  Vars = T.RT_927
 }
-T.RT_846 = {
+T.RT_929 = {
   CauseHit = "HitFly_XY800Z1000",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_847 = {Function = "PlaySE", SEId = 700901}
-T.RT_848 = {
-  [1] = T.RT_737,
-  [2] = T.RT_738,
-  [3] = T.RT_847
+T.RT_930 = {Function = "PlaySE", SEId = 700901}
+T.RT_931 = {
+  [1] = T.RT_820,
+  [2] = T.RT_821,
+  [3] = T.RT_930
 }
-T.RT_849 = {
+T.RT_932 = {
   0,
   0,
   -50
 }
-T.RT_850 = {Function = "PlaySE", SEId = 701001}
-T.RT_851 = {FXId = 701006, Function = "PlayFX"}
-T.RT_852 = {
+T.RT_933 = {Function = "PlaySE", SEId = 701001}
+T.RT_934 = {FXId = 701006, Function = "PlayFX"}
+T.RT_935 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.39
 }
-T.RT_853 = {
+T.RT_936 = {
   FXId = 701304,
   Function = "PlayFX",
   NormalToHit = true
 }
-T.RT_854 = {Function = "SaveLoc", TargetType = "Target"}
-T.RT_855 = {
-  [1] = T.RT_854
+T.RT_937 = {Function = "SaveLoc", TargetType = "Target"}
+T.RT_938 = {
+  [1] = T.RT_937
 }
-T.RT_856 = {
+T.RT_939 = {
   0,
   20,
   40
 }
-T.RT_857 = {
+T.RT_940 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 15
 }
-T.RT_858 = {FXId = 701504, Function = "PlayFX"}
-T.RT_859 = {
+T.RT_941 = {FXId = 701504, Function = "PlayFX"}
+T.RT_942 = {
   BaseAttr = "MaxHP",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 1
 }
-T.RT_860 = {
-  [1] = T.RT_859
+T.RT_943 = {
+  [1] = T.RT_942
 }
-T.RT_861 = {
+T.RT_944 = {
   CauseHit = "HitFly_XY400Z600",
   Function = "CutToughness",
   Value = 150
 }
-T.RT_862 = {Function = "PlaySE", SEId = 701602}
-T.RT_863 = {Function = "PlaySE", SEId = 701801}
-T.RT_864 = {
+T.RT_945 = {Function = "PlaySE", SEId = 701602}
+T.RT_946 = {Function = "PlaySE", SEId = 701801}
+T.RT_947 = {
   [1] = T.RT_16,
   [2] = T.RT_4,
-  [3] = T.RT_863
+  [3] = T.RT_946
 }
-T.RT_865 = {Function = "PlaySE", SEId = 701901}
-T.RT_866 = {
+T.RT_948 = {Function = "PlaySE", SEId = 701901}
+T.RT_949 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.3
 }
-T.RT_867 = {
+T.RT_950 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.6
 }
-T.RT_868 = {
+T.RT_951 = {
   [1] = T.RT_7,
   [2] = T.RT_4
 }
-T.RT_869 = {
+T.RT_952 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.8
 }
-T.RT_870 = {Function = "PlaySE", SEId = 800101}
-T.RT_871 = {Function = "PlaySE", SEId = 800102}
-T.RT_872 = {
+T.RT_953 = {Function = "PlaySE", SEId = 800101}
+T.RT_954 = {Function = "PlaySE", SEId = 800102}
+T.RT_955 = {
   [1] = T.RT_3,
   [2] = T.RT_4,
-  [3] = T.RT_871
+  [3] = T.RT_954
 }
-T.RT_873 = {
+T.RT_956 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.6
 }
-T.RT_874 = {
+T.RT_957 = {
   CauseHit = "LightHit_400",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_875 = {Function = "PlaySE", SEId = 800501}
-T.RT_876 = {
+T.RT_958 = {Function = "PlaySE", SEId = 800501}
+T.RT_959 = {
   [1] = T.RT_3,
-  [2] = T.RT_738,
-  [3] = T.RT_875
+  [2] = T.RT_821,
+  [3] = T.RT_958
 }
-T.RT_877 = {FXId = 850001, Function = "PlayFX"}
-T.RT_878 = {
+T.RT_960 = {FXId = 850001, Function = "PlayFX"}
+T.RT_961 = {
   CauseHit = "LightHit_150",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_879 = {
-  [1] = T.RT_695,
-  [2] = T.RT_877,
-  [3] = T.RT_878,
+T.RT_962 = {
+  [1] = T.RT_780,
+  [2] = T.RT_960,
+  [3] = T.RT_961,
   [4] = T.RT_5
 }
-T.RT_880 = {
+T.RT_963 = {
   [1] = T.RT_16,
-  [2] = T.RT_877,
-  [3] = T.RT_878,
+  [2] = T.RT_960,
+  [3] = T.RT_961,
   [4] = T.RT_5
 }
-T.RT_881 = {
+T.RT_964 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 2.3
 }
-T.RT_882 = {
-  [1] = T.RT_881,
-  [2] = T.RT_877,
-  [3] = T.RT_759,
+T.RT_965 = {
+  [1] = T.RT_964,
+  [2] = T.RT_960,
+  [3] = T.RT_842,
   [4] = T.RT_5
 }
-T.RT_883 = {
-  [1] = T.RT_22,
-  [2] = T.RT_877,
-  [3] = T.RT_759,
+T.RT_966 = {
+  [1] = T.RT_21,
+  [2] = T.RT_960,
+  [3] = T.RT_842,
   [4] = T.RT_5
 }
-T.RT_884 = {
+T.RT_967 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 4.5
 }
-T.RT_885 = {
-  [1] = T.RT_884,
-  [2] = T.RT_877,
-  [3] = T.RT_878,
+T.RT_968 = {
+  [1] = T.RT_967,
+  [2] = T.RT_960,
+  [3] = T.RT_961,
   [4] = T.RT_5
 }
-T.RT_886 = {
+T.RT_969 = {
   CreatureId = 850011,
   Function = "CreateSkillCreature"
 }
-T.RT_887 = {
-  [1] = T.RT_886
+T.RT_970 = {
+  [1] = T.RT_969
 }
-T.RT_888 = {
+T.RT_971 = {
   CreatureId = 850011,
   Function = "RemoveSkillCreature"
 }
-T.RT_889 = {
-  [1] = T.RT_888
+T.RT_972 = {
+  [1] = T.RT_971
 }
-T.RT_890 = {
+T.RT_973 = {
   [1] = T.RT_3,
-  [2] = T.RT_877,
-  [3] = T.RT_878,
+  [2] = T.RT_960,
+  [3] = T.RT_961,
   [4] = T.RT_5
 }
-T.RT_891 = {
+T.RT_974 = {
   CreatureId = 850012,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SwordDashLocStart"
 }
-T.RT_892 = {
+T.RT_975 = {
   CreatureId = 850012,
   Delay = 0.3,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SwordDashLocMid"
 }
-T.RT_893 = {
+T.RT_976 = {
   CreatureId = 850012,
   Delay = 0.6,
   Function = "CreateSkillCreature",
   UseSaveLoc = "SwordDashLocEnd"
 }
-T.RT_894 = {
-  [1] = T.RT_891,
-  [2] = T.RT_892,
-  [3] = T.RT_893
+T.RT_977 = {
+  [1] = T.RT_974,
+  [2] = T.RT_975,
+  [3] = T.RT_976
 }
-T.RT_895 = {
+T.RT_978 = {
   [1] = T.RT_3,
-  [2] = T.RT_877,
-  [3] = T.RT_759,
+  [2] = T.RT_960,
+  [3] = T.RT_842,
   [4] = T.RT_5
 }
-T.RT_896 = {
+T.RT_979 = {
   0,
   0,
   -100
 }
-T.RT_897 = {
+T.RT_980 = {
   Delay = 0.1,
   FXId = 850002,
   Function = "PlayFX"
 }
-T.RT_898 = {
+T.RT_981 = {
   CauseHit = "LightHit_100",
   Delay = 0.1,
   Function = "CutToughness",
   Value = 100
 }
-T.RT_899 = {
+T.RT_982 = {
   50,
   -50,
   0
 }
-T.RT_900 = {
+T.RT_983 = {
   0,
   50,
   0
 }
-T.RT_901 = {
+T.RT_984 = {
   50,
   50,
   0
 }
-T.RT_902 = {FXId = 850002, Function = "PlayFX"}
-T.RT_903 = {
-  [1] = T.RT_751,
-  [2] = T.RT_902,
-  [3] = T.RT_778
+T.RT_985 = {FXId = 850002, Function = "PlayFX"}
+T.RT_986 = {
+  [1] = T.RT_834,
+  [2] = T.RT_985,
+  [3] = T.RT_861
 }
-T.RT_904 = {
+T.RT_987 = {
   BoneName = "head",
   DanmakuTemplateId = 850051,
   Duration = 3,
   Function = "CreateDanmaku"
 }
-T.RT_905 = {
-  [1] = T.RT_904
+T.RT_988 = {
+  [1] = T.RT_987
 }
-T.RT_906 = {
+T.RT_989 = {
   FXId = 850011,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_907 = {
-  [1] = T.RT_545,
-  [2] = T.RT_906,
-  [3] = T.RT_902
+T.RT_990 = {
+  [1] = T.RT_611,
+  [2] = T.RT_989,
+  [3] = T.RT_985
 }
-T.RT_908 = {
+T.RT_991 = {
   CantLockTime = 0.8,
   Function = "CameraUnlock"
 }
-T.RT_909 = {
-  [1] = T.RT_908
+T.RT_992 = {
+  [1] = T.RT_991
 }
-T.RT_910 = {
+T.RT_993 = {
   Function = "SetSelfLoc",
   SaveLocTag = "BornLoc",
   TargetCenterLoc = "SavedLoc"
 }
-T.RT_911 = {
-  [1] = T.RT_910
+T.RT_994 = {
+  [1] = T.RT_993
 }
-T.RT_912 = {
+T.RT_995 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 5.5
 }
-T.RT_913 = {
-  [1] = T.RT_912,
-  [2] = T.RT_877,
-  [3] = T.RT_39
+T.RT_996 = {
+  [1] = T.RT_995,
+  [2] = T.RT_960,
+  [3] = T.RT_38
 }
-T.RT_914 = {
+T.RT_997 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.4
 }
-T.RT_915 = {
-  [1] = T.RT_914,
-  [2] = T.RT_902
+T.RT_998 = {
+  [1] = T.RT_997,
+  [2] = T.RT_985
 }
-T.RT_916 = {
+T.RT_999 = {
   CauseHit = "BossXibi_Skill07",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_917 = {
-  [1] = T.RT_912,
-  [2] = T.RT_916
+T.RT_1000 = {
+  [1] = T.RT_995,
+  [2] = T.RT_999
 }
-T.RT_918 = {"hit7"}
-T.RT_919 = {
+T.RT_1001 = {
   0,
   0,
   350
 }
-T.RT_920 = {
+T.RT_1002 = {
   FixLocation = true,
   FixLocationEndZ = -2000,
   FixLocationStartZ = 100,
   Function = "SetSelfLoc",
-  LocOffset = T.RT_919,
+  LocOffset = T.RT_1001,
   TargetCenterLoc = "SavedLoc"
 }
-T.RT_921 = {
-  [1] = T.RT_920
+T.RT_1003 = {
+  [1] = T.RT_1002
 }
-T.RT_922 = {"hit8"}
-T.RT_923 = {
+T.RT_1004 = {"hit8"}
+T.RT_1005 = {
   CauseHit = "BossXibi_Skill08",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_924 = {
+T.RT_1006 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.25
 }
-T.RT_925 = {
-  [1] = T.RT_924,
-  [2] = T.RT_902
+T.RT_1007 = {
+  [1] = T.RT_1006,
+  [2] = T.RT_985
 }
-T.RT_926 = {"MajoDodge"}
-T.RT_927 = {
+T.RT_1008 = {"MajoDodge"}
+T.RT_1009 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_926,
+  DamageTag = T.RT_1008,
   Function = "Damage",
   Rate = 0.7
 }
-T.RT_928 = {
+T.RT_1010 = {
   CauseHit = "LightHit_120",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_929 = {Function = "PlaySE", SEId = 850107}
-T.RT_930 = {
-  [1] = T.RT_927,
-  [2] = T.RT_928,
-  [3] = T.RT_929
+T.RT_1011 = {Function = "PlaySE", SEId = 850107}
+T.RT_1012 = {
+  [1] = T.RT_1009,
+  [2] = T.RT_1010,
+  [3] = T.RT_1011
 }
-T.RT_931 = {
+T.RT_1013 = {
   CauseHit = "BossLizhan_Skill02",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_932 = {Function = "PlaySE", SEId = 850108}
-T.RT_933 = {
+T.RT_1014 = {Function = "PlaySE", SEId = 850108}
+T.RT_1015 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_926,
+  DamageTag = T.RT_1008,
   Function = "Damage",
   Rate = 1.2
 }
-T.RT_934 = {
-  [1] = T.RT_933,
-  [2] = T.RT_931,
-  [3] = T.RT_932
+T.RT_1016 = {
+  [1] = T.RT_1015,
+  [2] = T.RT_1013,
+  [3] = T.RT_1014
 }
-T.RT_935 = {
+T.RT_1017 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_926,
+  DamageTag = T.RT_1008,
   Function = "Damage",
   Rate = 0.9
 }
-T.RT_936 = {
+T.RT_1018 = {
   100,
   0,
   200
 }
-T.RT_937 = {FXId = 850313, Function = "PlayFX"}
-T.RT_938 = {
+T.RT_1019 = {FXId = 850313, Function = "PlayFX"}
+T.RT_1020 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_926,
+  DamageTag = T.RT_1008,
   Function = "Damage",
   Rate = 0.3
 }
-T.RT_939 = {
+T.RT_1021 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_926,
+  DamageTag = T.RT_1008,
   Function = "Damage",
   Rate = 0.6
 }
-T.RT_940 = {
+T.RT_1022 = {
   CauseHit = "LightHit_60",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_941 = {
+T.RT_1023 = {
   Function = "PlayFX",
-  FxRotator = T.RT_193,
+  FxRotator = T.RT_192,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_942 = {Function = "PlaySE", SEId = 850211}
-T.RT_943 = {
-  [1] = T.RT_22,
-  [2] = T.RT_106,
-  [3] = T.RT_941,
-  [4] = T.RT_942
+T.RT_1024 = {Function = "PlaySE", SEId = 850211}
+T.RT_1025 = {
+  [1] = T.RT_21,
+  [2] = T.RT_105,
+  [3] = T.RT_1023,
+  [4] = T.RT_1024
 }
-T.RT_944 = {
+T.RT_1026 = {
   3,
   -90,
   0
 }
-T.RT_945 = {
+T.RT_1027 = {
   Function = "PlayFX",
-  FxRotator = T.RT_944,
+  FxRotator = T.RT_1026,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_946 = {
-  [1] = T.RT_695,
-  [2] = T.RT_106,
-  [3] = T.RT_945,
-  [4] = T.RT_942
+T.RT_1028 = {
+  [1] = T.RT_780,
+  [2] = T.RT_105,
+  [3] = T.RT_1027,
+  [4] = T.RT_1024
 }
-T.RT_947 = {
-  [1] = T.RT_695,
-  [2] = T.RT_778,
-  [3] = T.RT_942
+T.RT_1029 = {
+  [1] = T.RT_780,
+  [2] = T.RT_861,
+  [3] = T.RT_1024
 }
-T.RT_948 = {
+T.RT_1030 = {
   0,
   0,
   140
 }
-T.RT_949 = {
+T.RT_1031 = {
   CreatureId = 850207,
   Function = "CreateSkillCreature",
-  Location = T.RT_948
+  Location = T.RT_1030
 }
-T.RT_950 = {
-  [1] = T.RT_949
+T.RT_1032 = {
+  [1] = T.RT_1031
 }
-T.RT_951 = {
+T.RT_1033 = {
   CreatureId = 850210,
   Function = "CreateSkillCreature",
-  Location = T.RT_948
+  Location = T.RT_1030
 }
-T.RT_952 = {
-  [1] = T.RT_951
+T.RT_1034 = {
+  [1] = T.RT_1033
 }
-T.RT_953 = {Function = "PlaySE", SEId = 850232}
-T.RT_954 = {
+T.RT_1035 = {Function = "PlaySE", SEId = 850232}
+T.RT_1036 = {
   [1] = T.RT_16,
-  [2] = T.RT_106,
-  [3] = T.RT_953
+  [2] = T.RT_105,
+  [3] = T.RT_1035
 }
-T.RT_955 = {
-  [1] = T.RT_761,
-  [2] = T.RT_841,
-  [3] = T.RT_331,
-  [4] = T.RT_942
+T.RT_1037 = {
+  -5,
+  90,
+  0
 }
-T.RT_956 = {
+T.RT_1038 = {
   Function = "PlayFX",
-  FxRotator = T.RT_56,
+  FxRotator = T.RT_1037,
   IsFaceToChar = true,
   WeaponFXGroupName = "Hit"
 }
-T.RT_957 = {
-  [1] = T.RT_695,
-  [2] = T.RT_778,
-  [3] = T.RT_956,
-  [4] = T.RT_942
+T.RT_1039 = {
+  [1] = T.RT_844,
+  [2] = T.RT_924,
+  [3] = T.RT_1038,
+  [4] = T.RT_1024
 }
-T.RT_958 = {
+T.RT_1040 = {
+  Function = "PlayFX",
+  FxRotator = T.RT_55,
+  IsFaceToChar = true,
+  WeaponFXGroupName = "Hit"
+}
+T.RT_1041 = {
+  [1] = T.RT_780,
+  [2] = T.RT_861,
+  [3] = T.RT_1040,
+  [4] = T.RT_1024
+}
+T.RT_1042 = {
   BuffId = 850202,
   Function = "AddBuff",
   LastTime = 99
 }
-T.RT_959 = {
+T.RT_1043 = {
   BuffId = 850206,
   Function = "AddBuff",
   LastTime = 99
 }
-T.RT_960 = {
+T.RT_1044 = {
   BuffId = 850207,
   Function = "AddBuff",
   LastTime = 99
 }
-T.RT_961 = {
+T.RT_1045 = {
   BuffId = 850208,
   Function = "AddBuff",
   LastTime = 99
 }
-T.RT_962 = {
+T.RT_1046 = {
   BuffId = 850209,
   Function = "AddBuff",
   LastTime = 99
 }
-T.RT_963 = {
-  [1] = T.RT_959,
-  [2] = T.RT_960,
-  [3] = T.RT_961,
-  [4] = T.RT_962
+T.RT_1047 = {
+  [1] = T.RT_1043,
+  [2] = T.RT_1044,
+  [3] = T.RT_1045,
+  [4] = T.RT_1046
 }
-T.RT_964 = {"hit13"}
-T.RT_965 = {BuffId = 850202, Function = "RemoveBuff"}
-T.RT_966 = {BuffId = 850206, Function = "RemoveBuff"}
-T.RT_967 = {BuffId = 850207, Function = "RemoveBuff"}
-T.RT_968 = {BuffId = 850208, Function = "RemoveBuff"}
-T.RT_969 = {BuffId = 850209, Function = "RemoveBuff"}
-T.RT_970 = {
-  [1] = T.RT_965,
-  [2] = T.RT_966,
-  [3] = T.RT_967,
-  [4] = T.RT_968,
-  [5] = T.RT_969
+T.RT_1048 = {"hit13"}
+T.RT_1049 = {BuffId = 850202, Function = "RemoveBuff"}
+T.RT_1050 = {BuffId = 850206, Function = "RemoveBuff"}
+T.RT_1051 = {BuffId = 850207, Function = "RemoveBuff"}
+T.RT_1052 = {BuffId = 850208, Function = "RemoveBuff"}
+T.RT_1053 = {BuffId = 850209, Function = "RemoveBuff"}
+T.RT_1054 = {
+  [1] = T.RT_1049,
+  [2] = T.RT_1050,
+  [3] = T.RT_1051,
+  [4] = T.RT_1052,
+  [5] = T.RT_1053
 }
-T.RT_971 = {
+T.RT_1055 = {
   0,
   600,
   400
 }
-T.RT_972 = {
+T.RT_1056 = {
   CreatureId = 850201,
-  Direction = T.RT_971,
+  Direction = T.RT_1055,
   Function = "CreateSkillCreature"
 }
-T.RT_973 = {
-  [1] = T.RT_972
+T.RT_1057 = {
+  [1] = T.RT_1056
 }
-T.RT_974 = {
+T.RT_1058 = {
   0,
   600,
   -400
 }
-T.RT_975 = {
+T.RT_1059 = {
   CreatureId = 850202,
-  Direction = T.RT_974,
+  Direction = T.RT_1058,
   Function = "CreateSkillCreature"
 }
-T.RT_976 = {
-  [1] = T.RT_975
+T.RT_1060 = {
+  [1] = T.RT_1059
 }
-T.RT_977 = {
+T.RT_1061 = {
   0,
   -600,
   400
 }
-T.RT_978 = {
+T.RT_1062 = {
   CreatureId = 850204,
-  Direction = T.RT_977,
+  Direction = T.RT_1061,
   Function = "CreateSkillCreature"
 }
-T.RT_979 = {
-  [1] = T.RT_978
+T.RT_1063 = {
+  [1] = T.RT_1062
 }
-T.RT_980 = {
+T.RT_1064 = {
   0,
   -600,
   -400
 }
-T.RT_981 = {
+T.RT_1065 = {
   CreatureId = 850205,
-  Direction = T.RT_980,
+  Direction = T.RT_1064,
   Function = "CreateSkillCreature"
 }
-T.RT_982 = {
-  [1] = T.RT_981
+T.RT_1066 = {
+  [1] = T.RT_1065
 }
-T.RT_983 = {Function = "PlaySE", SEId = 850262}
-T.RT_984 = {
+T.RT_1067 = {Function = "PlaySE", SEId = 850262}
+T.RT_1068 = {
   FixLocationEndZ = -3500,
   Function = "SaveLoc",
   IsOnGround = true,
   TargetType = "Target"
 }
-T.RT_985 = {Distance = 600}
-T.RT_986 = {
+T.RT_1069 = {Distance = 600}
+T.RT_1070 = {
   Function = "EffectFunction",
   FunctionName = "RelativeLocationToTarget",
-  Vars = T.RT_985
+  Vars = T.RT_1069
 }
-T.RT_987 = {
-  [1] = T.RT_866,
-  [2] = T.RT_841,
-  [3] = T.RT_332
+T.RT_1071 = {
+  [1] = T.RT_949,
+  [2] = T.RT_924,
+  [3] = T.RT_372
 }
-T.RT_988 = {
-  [1] = T.RT_984
+T.RT_1072 = {
+  [1] = T.RT_1068
 }
-T.RT_989 = {
+T.RT_1073 = {
   CreatureId = 850213,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = ""
 }
-T.RT_990 = {
+T.RT_1074 = {
   CreatureId = 850211,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = ""
 }
-T.RT_991 = {
-  [1] = T.RT_695,
-  [2] = T.RT_335
+T.RT_1075 = {
+  [1] = T.RT_780,
+  [2] = T.RT_375
 }
-T.RT_992 = {
-  [1] = T.RT_627
+T.RT_1076 = {
+  [1] = T.RT_710
 }
-T.RT_993 = {
-  [1] = T.RT_628
+T.RT_1077 = {
+  [1] = T.RT_711
 }
-T.RT_994 = {
+T.RT_1078 = {
   Function = "CreateUnit",
   LifeTime = 15,
   UnitId = 850291,
   UnitType = "MechanismSummon"
 }
-T.RT_995 = {
-  [1] = T.RT_994
+T.RT_1079 = {
+  [1] = T.RT_1078
 }
-T.RT_996 = {
+T.RT_1080 = {
   "hit3",
   "hit5",
   "hit7",
   "hit9"
 }
-T.RT_997 = {
+T.RT_1081 = {
   "hit4",
   "hit6",
   "hit8",
   "hit10"
 }
-T.RT_998 = {
+T.RT_1082 = {
   CreatureId = 850212,
   Function = "CreateSkillCreature",
   UseSaveLoc = ""
 }
-T.RT_999 = {
-  [1] = T.RT_998
+T.RT_1083 = {
+  [1] = T.RT_1082
 }
-T.RT_1000 = {Function = "PlaySE", SEId = 850292}
-T.RT_1001 = {"hit11"}
-T.RT_1002 = {
+T.RT_1084 = {Function = "PlaySE", SEId = 850292}
+T.RT_1085 = {"hit11"}
+T.RT_1086 = {
   CreatureId = 850208,
   Function = "CreateSkillCreature",
   UseSaveLoc = ""
 }
-T.RT_1003 = {
-  [1] = T.RT_1002
+T.RT_1087 = {
+  [1] = T.RT_1086
 }
-T.RT_1004 = {
-  [1] = T.RT_695,
-  [2] = T.RT_758,
-  [3] = T.RT_275
+T.RT_1088 = {
+  [1] = T.RT_780,
+  [2] = T.RT_841,
+  [3] = T.RT_296
 }
-T.RT_1005 = {
-  [1] = T.RT_761,
-  [2] = T.RT_839,
-  [3] = T.RT_275
+T.RT_1089 = {
+  [1] = T.RT_844,
+  [2] = T.RT_922,
+  [3] = T.RT_296
 }
-T.RT_1006 = {"hit12"}
-T.RT_1007 = {
+T.RT_1090 = {"hit12"}
+T.RT_1091 = {
   CantLockTime = 6,
   Function = "CameraUnlock"
 }
-T.RT_1008 = {
-  [1] = T.RT_1007
+T.RT_1092 = {
+  [1] = T.RT_1091
 }
-T.RT_1009 = {
+T.RT_1093 = {
   CantLockTime = 1.5,
   Function = "CameraUnlock"
 }
-T.RT_1010 = {
-  [1] = T.RT_1009
+T.RT_1094 = {
+  [1] = T.RT_1093
 }
-T.RT_1011 = {
-  [1] = T.RT_695,
-  [2] = T.RT_942,
-  [3] = T.RT_841
+T.RT_1095 = {
+  [1] = T.RT_780,
+  [2] = T.RT_1024,
+  [3] = T.RT_924
 }
-T.RT_1012 = {
+T.RT_1096 = {
   [1] = T.RT_16,
-  [2] = T.RT_758,
-  [3] = T.RT_942
+  [2] = T.RT_841,
+  [3] = T.RT_1024
 }
-T.RT_1013 = {
-  [1] = T.RT_695,
-  [2] = T.RT_758,
-  [3] = T.RT_942
+T.RT_1097 = {
+  [1] = T.RT_780,
+  [2] = T.RT_841,
+  [3] = T.RT_1024
 }
-T.RT_1014 = {
+T.RT_1098 = {
   CreatureId = 850211,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "1"
 }
-T.RT_1015 = {
+T.RT_1099 = {
   CreatureId = 850211,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "2"
 }
-T.RT_1016 = {
+T.RT_1100 = {
   CreatureId = 850211,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "3"
 }
-T.RT_1017 = {
+T.RT_1101 = {
   CreatureId = 850211,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "4"
 }
-T.RT_1018 = {
+T.RT_1102 = {
   CreatureId = 850213,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "1"
 }
-T.RT_1019 = {
+T.RT_1103 = {
   CreatureId = 850213,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "2"
 }
-T.RT_1020 = {
+T.RT_1104 = {
   CreatureId = 850213,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "3"
 }
-T.RT_1021 = {
+T.RT_1105 = {
   CreatureId = 850213,
   Function = "CreateSkillCreature",
-  Location = T.RT_849,
+  Location = T.RT_932,
   UseSaveLoc = "4"
 }
-T.RT_1022 = {
+T.RT_1106 = {
   0,
   300,
   0
 }
-T.RT_1023 = {
+T.RT_1107 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.7
 }
-T.RT_1024 = {
+T.RT_1108 = {
   CauseHit = "BossShijingzhe_Effect850301",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1025 = {FXId = 850312, Function = "PlayFX"}
-T.RT_1026 = {Function = "PlaySE", SEId = 850322}
-T.RT_1027 = {
-  [1] = T.RT_873,
-  [2] = T.RT_1024,
-  [3] = T.RT_1025,
-  [4] = T.RT_1026
+T.RT_1109 = {FXId = 850312, Function = "PlayFX"}
+T.RT_1110 = {Function = "PlaySE", SEId = 850322}
+T.RT_1111 = {
+  [1] = T.RT_956,
+  [2] = T.RT_1108,
+  [3] = T.RT_1109,
+  [4] = T.RT_1110
 }
-T.RT_1028 = {
+T.RT_1112 = {
   CauseHit = "BossShijingzhe_Effect850302",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1029 = {
-  [1] = T.RT_873,
-  [2] = T.RT_1028,
-  [3] = T.RT_1025,
-  [4] = T.RT_1026
+T.RT_1113 = {
+  [1] = T.RT_956,
+  [2] = T.RT_1112,
+  [3] = T.RT_1109,
+  [4] = T.RT_1110
 }
-T.RT_1030 = {
+T.RT_1114 = {
   CreatureId = 850305,
   Function = "CreateSkillCreature"
 }
-T.RT_1031 = {
-  [1] = T.RT_1030
+T.RT_1115 = {
+  [1] = T.RT_1114
 }
-T.RT_1032 = {
+T.RT_1116 = {
   CauseHit = "BossShijingzhe_Effect850304",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1033 = {Function = "PlaySE", SEId = 850320}
-T.RT_1034 = {
+T.RT_1117 = {Function = "PlaySE", SEId = 850320}
+T.RT_1118 = {
   [1] = T.RT_16,
-  [2] = T.RT_1032,
-  [3] = T.RT_1025,
-  [4] = T.RT_1033
+  [2] = T.RT_1116,
+  [3] = T.RT_1109,
+  [4] = T.RT_1117
 }
-T.RT_1035 = {
+T.RT_1119 = {
   CreatureId = 850301,
   Function = "CreateSkillCreature"
 }
-T.RT_1036 = {
-  [1] = T.RT_1035
+T.RT_1120 = {
+  [1] = T.RT_1119
 }
-T.RT_1037 = {
+T.RT_1121 = {
   CreatureId = 850301,
   Function = "RemoveSkillCreature"
 }
-T.RT_1038 = {
-  [1] = T.RT_1037
+T.RT_1122 = {
+  [1] = T.RT_1121
 }
-T.RT_1039 = {
+T.RT_1123 = {
   BoneName = "head",
   DanmakuTemplateId = 850303,
   Duration = 7,
   Function = "CreateDanmaku"
 }
-T.RT_1040 = {
-  [1] = T.RT_1039
+T.RT_1124 = {
+  [1] = T.RT_1123
 }
-T.RT_1041 = {
+T.RT_1125 = {
   CauseHit = "BossShijingzhe_Effect850316",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1042 = {
+T.RT_1126 = {
   CauseHit = "BossShijingzhe_Effect850320",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1043 = {
+T.RT_1127 = {
   [1] = T.RT_14,
-  [2] = T.RT_1042,
-  [3] = T.RT_1025,
-  [4] = T.RT_1026
+  [2] = T.RT_1126,
+  [3] = T.RT_1109,
+  [4] = T.RT_1110
 }
-T.RT_1044 = {
+T.RT_1128 = {
   CreatureId = 850305,
   Function = "RemoveSkillCreature"
 }
-T.RT_1045 = {
-  [1] = T.RT_1044
+T.RT_1129 = {
+  [1] = T.RT_1128
 }
-T.RT_1046 = {
+T.RT_1130 = {
   -350,
   300,
   0
 }
-T.RT_1047 = {
+T.RT_1131 = {
   50,
   0,
   0
 }
-T.RT_1048 = {"hit98", "hit99"}
-T.RT_1049 = {
+T.RT_1132 = {"hit98", "hit99"}
+T.RT_1133 = {
   BaseAttr = "ATK",
   Function = "Damage",
   JumpWordHide = true,
   Rate = 999
 }
-T.RT_1050 = {
-  [1] = T.RT_1049
+T.RT_1134 = {
+  [1] = T.RT_1133
 }
-T.RT_1051 = {Function = "PlaySE", SEId = 850321}
-T.RT_1052 = {Radius = 1500}
-T.RT_1053 = {
+T.RT_1135 = {Function = "PlaySE", SEId = 850321}
+T.RT_1136 = {Radius = 1500}
+T.RT_1137 = {
   Function = "EffectFunction",
   FunctionName = "RandomAreaLocation_Shijingzhe",
-  Vars = T.RT_1052
+  Vars = T.RT_1136
 }
-T.RT_1054 = {
+T.RT_1138 = {
   CreatureId = 850312,
   Function = "CreateSkillCreature",
   UseSaveLoc = "1"
 }
-T.RT_1055 = {
+T.RT_1139 = {
   CreatureId = 850319,
   Function = "CreateSkillCreature",
   UseSaveLoc = "4"
 }
-T.RT_1056 = {
+T.RT_1140 = {
   CreatureId = 850320,
   Function = "CreateSkillCreature",
   UseSaveLoc = "5"
 }
-T.RT_1057 = {
+T.RT_1141 = {
   CreatureId = 850318,
   Function = "CreateSkillCreature",
   UseSaveLoc = "3"
 }
-T.RT_1058 = {
+T.RT_1142 = {
   CreatureId = 850321,
   Function = "CreateSkillCreature",
   UseSaveLoc = "6"
 }
-T.RT_1059 = {
+T.RT_1143 = {
   CreatureId = 850322,
   Function = "CreateSkillCreature",
   UseSaveLoc = "7"
 }
-T.RT_1060 = {
-  [1] = T.RT_1053,
-  [2] = T.RT_1057,
-  [3] = T.RT_1058,
-  [4] = T.RT_1059
+T.RT_1144 = {
+  [1] = T.RT_1137,
+  [2] = T.RT_1141,
+  [3] = T.RT_1142,
+  [4] = T.RT_1143
 }
-T.RT_1061 = {
+T.RT_1145 = {
   CreatureId = 850323,
   Function = "CreateSkillCreature",
   UseSaveLoc = "8"
 }
-T.RT_1062 = {
+T.RT_1146 = {
   CreatureId = 850303,
   Function = "CreateSkillCreature",
   UseSaveLoc = "1"
 }
-T.RT_1063 = {
+T.RT_1147 = {
   CreatureId = 850313,
   Function = "CreateSkillCreature",
   UseSaveLoc = "2"
 }
-T.RT_1064 = {
+T.RT_1148 = {
   CreatureId = 850314,
   Function = "CreateSkillCreature",
   UseSaveLoc = "3"
 }
-T.RT_1065 = {
+T.RT_1149 = {
   CreatureId = 850315,
   Function = "CreateSkillCreature",
   UseSaveLoc = "4"
 }
-T.RT_1066 = {
+T.RT_1150 = {
   CreatureId = 850317,
   Function = "CreateSkillCreature",
   UseSaveLoc = "2"
 }
-T.RT_1067 = {
+T.RT_1151 = {
   CreatureId = 850303,
   Function = "TriggerSkillCreatureTriggerEvent"
 }
-T.RT_1068 = {
+T.RT_1152 = {
   CreatureId = 850313,
   Function = "TriggerSkillCreatureTriggerEvent"
 }
-T.RT_1069 = {
+T.RT_1153 = {
   CreatureId = 850314,
   Function = "TriggerSkillCreatureTriggerEvent"
 }
-T.RT_1070 = {
+T.RT_1154 = {
   CreatureId = 850315,
   Function = "TriggerSkillCreatureTriggerEvent"
 }
-T.RT_1071 = {
-  [1] = T.RT_1067,
-  [2] = T.RT_1068,
-  [3] = T.RT_1069,
-  [4] = T.RT_1070
+T.RT_1155 = {
+  [1] = T.RT_1151,
+  [2] = T.RT_1152,
+  [3] = T.RT_1153,
+  [4] = T.RT_1154
 }
-T.RT_1072 = {
+T.RT_1156 = {
   BoneName = "head",
   DanmakuTemplateId = 850301,
   Duration = 3.5,
   Function = "CreateDanmaku"
 }
-T.RT_1073 = {
-  [1] = T.RT_1072
+T.RT_1157 = {
+  [1] = T.RT_1156
 }
-T.RT_1074 = {FXId = 850320, Function = "PlayFX"}
-T.RT_1075 = {
+T.RT_1158 = {FXId = 850320, Function = "PlayFX"}
+T.RT_1159 = {
   0,
   200,
   0
 }
-T.RT_1076 = {
-  [1] = T.RT_22,
-  [2] = T.RT_1042,
-  [3] = T.RT_1025,
-  [4] = T.RT_1026
+T.RT_1160 = {
+  [1] = T.RT_21,
+  [2] = T.RT_1126,
+  [3] = T.RT_1109,
+  [4] = T.RT_1110
 }
-T.RT_1077 = {
+T.RT_1161 = {
   -50,
   0,
   0
 }
-T.RT_1078 = {
+T.RT_1162 = {
   -350,
   -200,
   0
 }
-T.RT_1079 = {
+T.RT_1163 = {
   -50,
   -50,
   0
 }
-T.RT_1080 = {
+T.RT_1164 = {
   350,
   -200,
   0
 }
-T.RT_1081 = {
+T.RT_1165 = {
   0,
   0,
   -150
 }
-T.RT_1082 = {
+T.RT_1166 = {
   CauseHit = "BossShijingzhe_Effect850322",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1083 = {
+T.RT_1167 = {
   [1] = T.RT_16,
-  [2] = T.RT_1082,
-  [3] = T.RT_1025,
-  [4] = T.RT_1033
+  [2] = T.RT_1166,
+  [3] = T.RT_1109,
+  [4] = T.RT_1117
 }
-T.RT_1084 = {
+T.RT_1168 = {
   FXId = 600000,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1085 = {
+T.RT_1169 = {
   BuffId = 207,
   Function = "AddBuff",
   LastTime = 5
 }
-T.RT_1086 = {
+T.RT_1170 = {
   EventName = "OnBeforeGrabHit",
   Function = "TriggerBattleEvent"
 }
-T.RT_1087 = {
-  [1] = T.RT_1085,
-  [2] = T.RT_1086
+T.RT_1171 = {
+  [1] = T.RT_1169,
+  [2] = T.RT_1170
 }
-T.RT_1088 = {
+T.RT_1172 = {
   [1] = T.RT_16
 }
-T.RT_1089 = {
-  [1] = T.RT_869,
-  [2] = T.RT_1028,
-  [3] = T.RT_1025,
-  [4] = T.RT_1033
+T.RT_1173 = {
+  [1] = T.RT_952,
+  [2] = T.RT_1112,
+  [3] = T.RT_1109,
+  [4] = T.RT_1117
 }
-T.RT_1090 = {
+T.RT_1174 = {
   CantLockTime = -1,
   Function = "CameraUnlock"
 }
-T.RT_1091 = {
+T.RT_1175 = {
   0,
   0,
   600
 }
-T.RT_1092 = {
+T.RT_1176 = {
   90,
   0,
   0
 }
-T.RT_1093 = {
+T.RT_1177 = {
   CreatureId = 850324,
   Function = "CreateSkillCreature",
-  Location = T.RT_1091,
-  Rotation = T.RT_1092
+  Location = T.RT_1175,
+  Rotation = T.RT_1176
 }
-T.RT_1094 = {
+T.RT_1178 = {
   0,
   35,
   0
 }
-T.RT_1095 = {
+T.RT_1179 = {
   CreatureId = 850306,
   Function = "RemoveSkillCreature"
 }
-T.RT_1096 = {
+T.RT_1180 = {
   0,
   0,
   700
 }
-T.RT_1097 = {
-  [1] = T.RT_869,
-  [2] = T.RT_1028,
-  [3] = T.RT_1025,
-  [4] = T.RT_1026
+T.RT_1181 = {
+  [1] = T.RT_952,
+  [2] = T.RT_1112,
+  [3] = T.RT_1109,
+  [4] = T.RT_1110
 }
-T.RT_1098 = {DEF = 2, MaxHp = 0.1}
-T.RT_1099 = {DEF = 2, MaxHp = 0.18}
-T.RT_1100 = {
+T.RT_1182 = {DEF = 2, MaxHp = 0.1}
+T.RT_1183 = {DEF = 2, MaxHp = 0.18}
+T.RT_1184 = {
   -100,
   -100,
   0
 }
-T.RT_1101 = {
+T.RT_1185 = {
   100,
   100,
   0
 }
-T.RT_1102 = {
+T.RT_1186 = {
   ATK = 1,
   DEF = 1,
   ES = 1,
   MaxES = 1,
   MaxHp = 0.1
 }
-T.RT_1103 = {
+T.RT_1187 = {
   BuffId = 6000205,
   Function = "AddBuff",
   LastTime = 9999
 }
-T.RT_1104 = {
+T.RT_1188 = {
   BuffId = 850406,
   Function = "AddBuff",
   LastTime = 10
 }
-T.RT_1105 = {Function = "PlaySE", SEId = 850409}
-T.RT_1106 = {
+T.RT_1189 = {Function = "PlaySE", SEId = 850409}
+T.RT_1190 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.3
 }
-T.RT_1107 = {
+T.RT_1191 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 6
 }
-T.RT_1108 = {
+T.RT_1192 = {
   CauseHit = "LightHit_40",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1109 = {Function = "PlaySE", SEId = 850402}
-T.RT_1110 = {
+T.RT_1193 = {Function = "PlaySE", SEId = 850402}
+T.RT_1194 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 8
 }
-T.RT_1111 = {
+T.RT_1195 = {
   BuffId = 850403,
   Function = "AddBuff",
   LastTime = 100000
 }
-T.RT_1112 = {
-  [1] = T.RT_1111
+T.RT_1196 = {
+  [1] = T.RT_1195
 }
-T.RT_1113 = {
-  [1] = T.RT_552,
-  [2] = T.RT_1109
+T.RT_1197 = {
+  [1] = T.RT_618,
+  [2] = T.RT_1193
 }
-T.RT_1114 = {
+T.RT_1198 = {
   ATK = 1,
   DEF = 1,
   ES = 1,
@@ -4956,204 +5357,204 @@ T.RT_1114 = {
   MaxES = 1,
   MaxHp = 0.1
 }
-T.RT_1115 = {
-  AttrRates = T.RT_1114,
+T.RT_1199 = {
+  AttrRates = T.RT_1198,
   AutoAttach = 1,
   Function = "CreateUnit",
   LifeTime = 9999,
   UnitId = 850402,
   UnitType = "MechanismSummon"
 }
-T.RT_1116 = {
+T.RT_1200 = {
   CantLockTime = 20,
   Function = "CameraUnlock"
 }
-T.RT_1117 = {
+T.RT_1201 = {
   -400,
   300,
   200
 }
-T.RT_1118 = {
+T.RT_1202 = {
   0,
   300,
   200
 }
-T.RT_1119 = {
+T.RT_1203 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.15
 }
-T.RT_1120 = {
+T.RT_1204 = {
   Function = "PlaySE",
   MeleeHitLevel = "Normal",
   SEId = 503
 }
-T.RT_1121 = {
+T.RT_1205 = {
   [1] = T.RT_3,
-  [2] = T.RT_759,
-  [3] = T.RT_1120
+  [2] = T.RT_842,
+  [3] = T.RT_1204
 }
-T.RT_1122 = {
+T.RT_1206 = {
   [1] = T.RT_3,
-  [2] = T.RT_841,
-  [3] = T.RT_1120
+  [2] = T.RT_924,
+  [3] = T.RT_1204
 }
-T.RT_1123 = {
-  [1] = T.RT_22,
-  [2] = T.RT_841,
-  [3] = T.RT_1120
+T.RT_1207 = {
+  [1] = T.RT_21,
+  [2] = T.RT_924,
+  [3] = T.RT_1204
 }
-T.RT_1124 = {"hit2", "hit3"}
-T.RT_1125 = {
-  [1] = T.RT_33,
-  [2] = T.RT_778,
-  [3] = T.RT_1120
+T.RT_1208 = {"hit2", "hit3"}
+T.RT_1209 = {
+  [1] = T.RT_32,
+  [2] = T.RT_861,
+  [3] = T.RT_1204
 }
-T.RT_1126 = {
-  [1] = T.RT_33,
-  [2] = T.RT_759,
-  [3] = T.RT_1120
+T.RT_1210 = {
+  [1] = T.RT_32,
+  [2] = T.RT_842,
+  [3] = T.RT_1204
 }
-T.RT_1127 = {
-  [1] = T.RT_22,
-  [2] = T.RT_35,
-  [3] = T.RT_1120
+T.RT_1211 = {
+  [1] = T.RT_21,
+  [2] = T.RT_34,
+  [3] = T.RT_1204
 }
-T.RT_1128 = {Function = "PlaySE", SEId = 850510}
-T.RT_1129 = {
+T.RT_1212 = {Function = "PlaySE", SEId = 850510}
+T.RT_1213 = {
   [1] = T.RT_7,
-  [2] = T.RT_605,
-  [3] = T.RT_1128
+  [2] = T.RT_688,
+  [3] = T.RT_1212
 }
-T.RT_1130 = {
+T.RT_1214 = {
   BuffId = 850503,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_1131 = {
+T.RT_1215 = {
   [1] = T.RT_16,
-  [2] = T.RT_1130,
-  [3] = T.RT_1128,
-  [4] = T.RT_778
+  [2] = T.RT_1214,
+  [3] = T.RT_1212,
+  [4] = T.RT_861
 }
-T.RT_1132 = {
+T.RT_1216 = {
   CantLockTime = 1,
   Function = "CameraUnlock"
 }
-T.RT_1133 = {
-  [1] = T.RT_1132
+T.RT_1217 = {
+  [1] = T.RT_1216
 }
-T.RT_1134 = {
+T.RT_1218 = {
   0,
   0,
   -270
 }
-T.RT_1135 = {
+T.RT_1219 = {
   FormationId = 850501,
   Function = "BossSPSaveLocs",
-  Location = T.RT_1134,
+  Location = T.RT_1218,
   SetSaveLocs = "First"
 }
-T.RT_1136 = {
-  [1] = T.RT_869,
-  [2] = T.RT_841,
-  [3] = T.RT_1128
+T.RT_1220 = {
+  [1] = T.RT_952,
+  [2] = T.RT_924,
+  [3] = T.RT_1212
 }
-T.RT_1137 = {
+T.RT_1221 = {
   500,
   0,
   500
 }
-T.RT_1138 = {
+T.RT_1222 = {
   CreatureId = 850503,
   Function = "CreateSkillCreature",
-  Location = T.RT_1137
+  Location = T.RT_1221
 }
-T.RT_1139 = {
-  [1] = T.RT_1138
+T.RT_1223 = {
+  [1] = T.RT_1222
 }
-T.RT_1140 = {
+T.RT_1224 = {
   CreatureId = 850503,
   Function = "RemoveSkillCreature"
 }
-T.RT_1141 = {
-  [1] = T.RT_1140
+T.RT_1225 = {
+  [1] = T.RT_1224
 }
-T.RT_1142 = {
+T.RT_1226 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.1
 }
-T.RT_1143 = {
+T.RT_1227 = {
   CauseHit = "HitFly_XY0Z300",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1144 = {
-  [1] = T.RT_1142,
-  [2] = T.RT_1143,
-  [3] = T.RT_1120
+T.RT_1228 = {
+  [1] = T.RT_1226,
+  [2] = T.RT_1227,
+  [3] = T.RT_1204
 }
-T.RT_1145 = {
+T.RT_1229 = {
   [1] = T.RT_16,
-  [2] = T.RT_826,
-  [3] = T.RT_1128
+  [2] = T.RT_909,
+  [3] = T.RT_1212
 }
-T.RT_1146 = {
+T.RT_1230 = {
   FormationId = 850502,
   Function = "BossSPSaveLocs",
-  Location = T.RT_1134,
+  Location = T.RT_1218,
   SetSaveLocs = "Fire"
 }
-T.RT_1147 = {
+T.RT_1231 = {
   CreatureId = 850515,
   Function = "CreateSkillCreature",
-  Location = T.RT_1134,
+  Location = T.RT_1218,
   UseRelativeOffset = true,
   UseSaveLoc = "Fire1"
 }
-T.RT_1148 = {
+T.RT_1232 = {
   CreatureId = 850515,
   Function = "CreateSkillCreature",
-  Location = T.RT_1134,
+  Location = T.RT_1218,
   UseRelativeOffset = true,
   UseSaveLoc = "Fire2"
 }
-T.RT_1149 = {
+T.RT_1233 = {
   CreatureId = 850515,
   Function = "CreateSkillCreature",
-  Location = T.RT_1134,
+  Location = T.RT_1218,
   UseRelativeOffset = true,
   UseSaveLoc = "Fire3"
 }
-T.RT_1150 = {
+T.RT_1234 = {
   CreatureId = 850515,
   Function = "CreateSkillCreature",
-  Location = T.RT_1134,
+  Location = T.RT_1218,
   UseRelativeOffset = true,
   UseSaveLoc = "Fire4"
 }
-T.RT_1151 = {
-  [1] = T.RT_1146,
-  [2] = T.RT_1147,
-  [3] = T.RT_1148,
-  [4] = T.RT_1149,
-  [5] = T.RT_1150
+T.RT_1235 = {
+  [1] = T.RT_1230,
+  [2] = T.RT_1231,
+  [3] = T.RT_1232,
+  [4] = T.RT_1233,
+  [5] = T.RT_1234
 }
-T.RT_1152 = {
+T.RT_1236 = {
   [1] = T.RT_16,
-  [2] = T.RT_841,
-  [3] = T.RT_1128
+  [2] = T.RT_924,
+  [3] = T.RT_1212
 }
-T.RT_1153 = {
+T.RT_1237 = {
   CauseHit = "BossLianhuo_Effect850507",
   Function = "GrabHit"
 }
-T.RT_1154 = {
-  [1] = T.RT_1153,
-  [2] = T.RT_545
+T.RT_1238 = {
+  [1] = T.RT_1237,
+  [2] = T.RT_611
 }
-T.RT_1155 = {
+T.RT_1239 = {
   "hit2",
   "hit4",
   "hit6",
@@ -5161,24 +5562,24 @@ T.RT_1155 = {
   "hit10",
   "hit12"
 }
-T.RT_1156 = {
+T.RT_1240 = {
   CreatureId = 850504,
   Function = "CreateSkillCreature"
 }
-T.RT_1157 = {
-  [1] = T.RT_1156
+T.RT_1241 = {
+  [1] = T.RT_1240
 }
-T.RT_1158 = {
+T.RT_1242 = {
   Function = "PlaySE",
   MeleeHitLevel = "Heavy",
   SEId = 503
 }
-T.RT_1159 = {
-  [1] = T.RT_1142,
-  [2] = T.RT_841,
-  [3] = T.RT_1158
+T.RT_1243 = {
+  [1] = T.RT_1226,
+  [2] = T.RT_924,
+  [3] = T.RT_1242
 }
-T.RT_1160 = {
+T.RT_1244 = {
   "hit3",
   "hit5",
   "hit7",
@@ -5186,800 +5587,800 @@ T.RT_1160 = {
   "hit11",
   "hit13"
 }
-T.RT_1161 = {
+T.RT_1245 = {
   CreatureId = 850504,
   Function = "RemoveSkillCreature"
 }
-T.RT_1162 = {
-  [1] = T.RT_1161
+T.RT_1246 = {
+  [1] = T.RT_1245
 }
-T.RT_1163 = {"hit14"}
-T.RT_1164 = {
+T.RT_1247 = {"hit14"}
+T.RT_1248 = {
   CreatureId = 850505,
   Function = "CreateSkillCreature"
 }
-T.RT_1165 = {
-  [1] = T.RT_1164
+T.RT_1249 = {
+  [1] = T.RT_1248
 }
-T.RT_1166 = {"hit16"}
-T.RT_1167 = {"hit17"}
-T.RT_1168 = {
-  [1] = T.RT_1090
+T.RT_1250 = {"hit16"}
+T.RT_1251 = {"hit17"}
+T.RT_1252 = {
+  [1] = T.RT_1174
 }
-T.RT_1169 = {
+T.RT_1253 = {
   Function = "CameraRelock"
 }
-T.RT_1170 = {"hit20", "hit24"}
-T.RT_1171 = {
+T.RT_1254 = {"hit20", "hit24"}
+T.RT_1255 = {
   Distance = 600,
   MaxNum = 3,
   Radius = 700
 }
-T.RT_1172 = {
+T.RT_1256 = {
   Function = "EffectFunction",
   FunctionName = "RandomAreaLocation",
-  Vars = T.RT_1171
+  Vars = T.RT_1255
 }
-T.RT_1173 = {
-  [1] = T.RT_1172
+T.RT_1257 = {
+  [1] = T.RT_1256
 }
-T.RT_1174 = {"hit21", "hit25"}
-T.RT_1175 = {
+T.RT_1258 = {"hit21", "hit25"}
+T.RT_1259 = {
   CreatureId = 850509,
   Function = "CreateSkillCreature",
   UseSaveLoc = "1"
 }
-T.RT_1176 = {
+T.RT_1260 = {
   CreatureId = 850509,
   Function = "CreateSkillCreature",
   UseSaveLoc = "2"
 }
-T.RT_1177 = {
+T.RT_1261 = {
   CreatureId = 850509,
   Function = "CreateSkillCreature",
   UseSaveLoc = "3"
 }
-T.RT_1178 = {
-  [1] = T.RT_1175,
-  [2] = T.RT_1176,
-  [3] = T.RT_1177
+T.RT_1262 = {
+  [1] = T.RT_1259,
+  [2] = T.RT_1260,
+  [3] = T.RT_1261
 }
-T.RT_1179 = {"hit19", "hit23"}
-T.RT_1180 = {
+T.RT_1263 = {"hit19", "hit23"}
+T.RT_1264 = {
   CreatureId = 850509,
   Function = "CreateSkillCreature",
   UseSaveLoc = ""
 }
-T.RT_1181 = {
-  [1] = T.RT_1180
+T.RT_1265 = {
+  [1] = T.RT_1264
 }
-T.RT_1182 = {
+T.RT_1266 = {
   BuffId = 6000205,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_1183 = {"hit26"}
-T.RT_1184 = {BuffId = 6000205, Function = "RemoveBuff"}
-T.RT_1185 = {
-  [1] = T.RT_867,
-  [2] = T.RT_1120
+T.RT_1267 = {"hit26"}
+T.RT_1268 = {BuffId = 6000205, Function = "RemoveBuff"}
+T.RT_1269 = {
+  [1] = T.RT_950,
+  [2] = T.RT_1204
 }
-T.RT_1186 = {
+T.RT_1270 = {
   [1] = T.RT_7,
-  [2] = T.RT_841,
-  [3] = T.RT_1120
+  [2] = T.RT_924,
+  [3] = T.RT_1204
 }
-T.RT_1187 = {
+T.RT_1271 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.4
 }
-T.RT_1188 = {
-  [1] = T.RT_1187,
-  [2] = T.RT_759,
-  [3] = T.RT_1120
+T.RT_1272 = {
+  [1] = T.RT_1271,
+  [2] = T.RT_842,
+  [3] = T.RT_1204
 }
-T.RT_1189 = {"hit24"}
-T.RT_1190 = {
+T.RT_1273 = {"hit24"}
+T.RT_1274 = {
   CreatureId = 850510,
   Function = "CreateSkillCreature"
 }
-T.RT_1191 = {
-  [1] = T.RT_1190
+T.RT_1275 = {
+  [1] = T.RT_1274
 }
-T.RT_1192 = {
+T.RT_1276 = {
   CauseHit = "LightHit_200",
   Function = "CutToughness",
   Value = 10
 }
-T.RT_1193 = {
+T.RT_1277 = {
   BuffId = 6000209,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_1194 = {BuffId = 6000209, Function = "RemoveBuff"}
-T.RT_1195 = {
+T.RT_1278 = {BuffId = 6000209, Function = "RemoveBuff"}
+T.RT_1279 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_926,
+  DamageTag = T.RT_1008,
   Function = "Damage",
   Rate = 0.4
 }
-T.RT_1196 = {Function = "PlaySE", SEId = 850601}
-T.RT_1197 = {
+T.RT_1280 = {Function = "PlaySE", SEId = 850601}
+T.RT_1281 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_926,
+  DamageTag = T.RT_1008,
   Function = "Damage",
   Rate = 1.5
 }
-T.RT_1198 = {
+T.RT_1282 = {
   CauseHit = "HitFly_XY600Z300",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1199 = {
-  [1] = T.RT_1197,
-  [2] = T.RT_1196,
-  [3] = T.RT_72,
-  [4] = T.RT_38,
-  [5] = T.RT_1198
+T.RT_1283 = {
+  [1] = T.RT_1281,
+  [2] = T.RT_1280,
+  [3] = T.RT_71,
+  [4] = T.RT_37,
+  [5] = T.RT_1282
 }
-T.RT_1200 = {"hit3", "hit4"}
-T.RT_1201 = {
+T.RT_1284 = {"hit3", "hit4"}
+T.RT_1285 = {
   CauseHit = "LightHit_200",
   Function = "CutToughness"
 }
-T.RT_1202 = {Function = "PlaySE", SEId = 850916}
-T.RT_1203 = {
+T.RT_1286 = {Function = "PlaySE", SEId = 850916}
+T.RT_1287 = {
   [1] = T.RT_16,
   [2] = T.RT_17,
-  [3] = T.RT_1202
+  [3] = T.RT_1286
 }
-T.RT_1204 = {
+T.RT_1288 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.9
 }
-T.RT_1205 = {
+T.RT_1289 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.9
 }
-T.RT_1206 = {
-  [1] = T.RT_1205,
+T.RT_1290 = {
+  [1] = T.RT_1289,
   [2] = T.RT_17,
-  [3] = T.RT_1202
+  [3] = T.RT_1286
 }
-T.RT_1207 = {
+T.RT_1291 = {
   Falloff = 0.1,
   Function = "CameraShake",
   IsSceneCameraShake = true,
   OuterRadius = 2000,
   ShakeClass = "BP_Camera_BossTuosi_Burst"
 }
-T.RT_1208 = {Function = "PlaySE", SEId = 850919}
-T.RT_1209 = {
+T.RT_1292 = {Function = "PlaySE", SEId = 850919}
+T.RT_1293 = {
   CauseHit = "HitFly_XY2000Z1000",
   Function = "CutToughness"
 }
-T.RT_1210 = {Function = "PlaySE", SEId = 850920}
-T.RT_1211 = {
-  [1] = T.RT_1194
+T.RT_1294 = {Function = "PlaySE", SEId = 850920}
+T.RT_1295 = {
+  [1] = T.RT_1278
 }
-T.RT_1212 = {
+T.RT_1296 = {
   CantLockTime = 13,
   Function = "CameraUnlock"
 }
-T.RT_1213 = {
+T.RT_1297 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 2.4
 }
-T.RT_1214 = {Function = "PlaySE", SEId = 851003}
-T.RT_1215 = {
+T.RT_1298 = {Function = "PlaySE", SEId = 851003}
+T.RT_1299 = {
   BuffId = 851001,
   Function = "AddBuff",
   LastTime = 5
 }
-T.RT_1216 = {Function = "PlaySE", SEId = 851004}
-T.RT_1217 = {
+T.RT_1300 = {Function = "PlaySE", SEId = 851004}
+T.RT_1301 = {
   [1] = T.RT_14,
-  [2] = T.RT_1215,
-  [3] = T.RT_861,
-  [4] = T.RT_1216
+  [2] = T.RT_1299,
+  [3] = T.RT_944,
+  [4] = T.RT_1300
 }
-T.RT_1218 = {
+T.RT_1302 = {
   [1] = T.RT_14,
-  [2] = T.RT_1215,
-  [3] = T.RT_762,
-  [4] = T.RT_1216
+  [2] = T.RT_1299,
+  [3] = T.RT_845,
+  [4] = T.RT_1300
 }
-T.RT_1219 = {
-  [1] = T.RT_1215
+T.RT_1303 = {
+  [1] = T.RT_1299
 }
-T.RT_1220 = {
+T.RT_1304 = {
   ATK = 1,
   DEF = 0,
   MaxHp = 0.06
 }
-T.RT_1221 = {Function = "PlaySE", SEId = 851009}
-T.RT_1222 = {Function = "PlaySE", SEId = 851010}
-T.RT_1223 = {
+T.RT_1305 = {Function = "PlaySE", SEId = 851009}
+T.RT_1306 = {Function = "PlaySE", SEId = 851010}
+T.RT_1307 = {
   DanmakuTemplateId = 851002,
   Duration = 15,
   Function = "CreateDanmaku"
 }
-T.RT_1224 = {
-  [1] = T.RT_1223
+T.RT_1308 = {
+  [1] = T.RT_1307
 }
-T.RT_1225 = {Function = "PlaySE", SEId = 851012}
-T.RT_1226 = {
+T.RT_1309 = {Function = "PlaySE", SEId = 851012}
+T.RT_1310 = {
   CantLockTime = 18,
   Function = "CameraUnlock"
 }
-T.RT_1227 = {Function = "PlaySE", SEId = 851016}
-T.RT_1228 = {
+T.RT_1311 = {Function = "PlaySE", SEId = 851016}
+T.RT_1312 = {
   DanmakuTemplateId = 851004,
   Duration = 20,
   Function = "CreateDanmaku"
 }
-T.RT_1229 = {
-  [1] = T.RT_1228
+T.RT_1313 = {
+  [1] = T.RT_1312
 }
-T.RT_1230 = {
+T.RT_1314 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0901"
 }
-T.RT_1231 = {
+T.RT_1315 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0902"
 }
-T.RT_1232 = {
+T.RT_1316 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0903"
 }
-T.RT_1233 = {
+T.RT_1317 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0904"
 }
-T.RT_1234 = {
+T.RT_1318 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0905"
 }
-T.RT_1235 = {
+T.RT_1319 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0906"
 }
-T.RT_1236 = {
+T.RT_1320 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0907"
 }
-T.RT_1237 = {
+T.RT_1321 = {
   CreatureId = 851007,
   Function = "CreateSkillCreature",
   UseSaveLoc = "Skill0908"
 }
-T.RT_1238 = {
+T.RT_1322 = {
   CauseHit = "LightHit_100",
   Function = "CutToughness"
 }
-T.RT_1239 = {Function = "PlaySE", SEId = 851113}
-T.RT_1240 = {
+T.RT_1323 = {Function = "PlaySE", SEId = 851113}
+T.RT_1324 = {
   [1] = T.RT_14,
   [2] = T.RT_10,
-  [3] = T.RT_1222
+  [3] = T.RT_1306
 }
-T.RT_1241 = {
+T.RT_1325 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_735,
+  DamageTag = T.RT_818,
   Function = "Damage",
   Rate = 0.8
 }
-T.RT_1242 = {"hit9"}
-T.RT_1243 = {
+T.RT_1326 = {"hit9"}
+T.RT_1327 = {
   BuffId = 851101,
   Function = "AddBuff",
   LastTime = 10
 }
-T.RT_1244 = {Function = "PlaySE", SEId = 851102}
-T.RT_1245 = {
-  [1] = T.RT_1213,
-  [2] = T.RT_1201,
-  [3] = T.RT_1243,
-  [4] = T.RT_1244
+T.RT_1328 = {Function = "PlaySE", SEId = 851102}
+T.RT_1329 = {
+  [1] = T.RT_1297,
+  [2] = T.RT_1285,
+  [3] = T.RT_1327,
+  [4] = T.RT_1328
 }
-T.RT_1246 = {Function = "PlaySE", SEId = 851104}
-T.RT_1247 = {
+T.RT_1330 = {Function = "PlaySE", SEId = 851104}
+T.RT_1331 = {
   [1] = T.RT_14,
-  [2] = T.RT_1201,
-  [3] = T.RT_1246
+  [2] = T.RT_1285,
+  [3] = T.RT_1330
 }
-T.RT_1248 = {
+T.RT_1332 = {
   CreatureId = 851108,
   Function = "CreateSkillCreature",
   UseSaveLoc = "IceRingRight"
 }
-T.RT_1249 = {
+T.RT_1333 = {
   ATK = 1,
   DEF = 0,
   MaxHp = 0.02
 }
-T.RT_1250 = {Function = "PlaySE", SEId = 851202}
-T.RT_1251 = {
+T.RT_1334 = {Function = "PlaySE", SEId = 851202}
+T.RT_1335 = {
   CauseHit = "BossLinen_Skill06",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1252 = {
+T.RT_1336 = {
   CreatureId = 851208,
   Function = "CreateSkillCreature"
 }
-T.RT_1253 = {
-  [1] = T.RT_1252,
-  [2] = T.RT_1252,
-  [3] = T.RT_1252,
-  [4] = T.RT_1252,
-  [5] = T.RT_1252,
-  [6] = T.RT_1252
+T.RT_1337 = {
+  [1] = T.RT_1336,
+  [2] = T.RT_1336,
+  [3] = T.RT_1336,
+  [4] = T.RT_1336,
+  [5] = T.RT_1336,
+  [6] = T.RT_1336
 }
-T.RT_1254 = {FXId = 851212, Function = "PlayFX"}
-T.RT_1255 = {Function = "PlaySE", SEId = 851201}
-T.RT_1256 = {
+T.RT_1338 = {FXId = 851212, Function = "PlayFX"}
+T.RT_1339 = {Function = "PlaySE", SEId = 851201}
+T.RT_1340 = {
   CreatureId = 851203,
   Delay = 0.167,
   Function = "CreateSkillCreature"
 }
-T.RT_1257 = {
+T.RT_1341 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 30
 }
-T.RT_1258 = {FXId = 851205, Function = "PlayFX"}
-T.RT_1259 = {
+T.RT_1342 = {FXId = 851205, Function = "PlayFX"}
+T.RT_1343 = {
   FXId = 851204,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_1260 = {
+T.RT_1344 = {
   CauseHit = "LightHit_100",
   Function = "CutToughness",
   Value = 20
 }
-T.RT_1261 = {
+T.RT_1345 = {
   ATK = 1,
   DEF = 1,
   MaxHp = 0.007
 }
-T.RT_1262 = {
+T.RT_1346 = {
   [1] = T.RT_16,
-  [2] = T.RT_1251,
-  [3] = T.RT_1255
+  [2] = T.RT_1335,
+  [3] = T.RT_1339
 }
-T.RT_1263 = {
+T.RT_1347 = {
   CauseHit = "BossLinen_Skill07",
   Function = "CutToughness",
   Value = 50
 }
-T.RT_1264 = {
+T.RT_1348 = {
   BuffId = 851201,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_1265 = {Function = "AddTnToMax"}
-T.RT_1266 = {
-  [1] = T.RT_1264,
-  [2] = T.RT_1265
+T.RT_1349 = {Function = "AddTnToMax"}
+T.RT_1350 = {
+  [1] = T.RT_1348,
+  [2] = T.RT_1349
 }
-T.RT_1267 = {
+T.RT_1351 = {
   ATK = 1,
   DEF = 1,
   MaxHp = 0.01
 }
-T.RT_1268 = {
+T.RT_1352 = {
   ATK = 1,
   DEF = 1,
   MaxHp = 0.02
 }
-T.RT_1269 = {
+T.RT_1353 = {
   [1] = T.RT_7,
-  [2] = T.RT_1251,
-  [3] = T.RT_1255
+  [2] = T.RT_1335,
+  [3] = T.RT_1339
 }
-T.RT_1270 = {
+T.RT_1354 = {
   BaseAttr = "ATK",
-  DamageTag = T.RT_247,
+  DamageTag = T.RT_268,
   Function = "Damage",
   Rate = 0.6
 }
-T.RT_1271 = {
+T.RT_1355 = {
   CreatureId = 8512908,
   Function = "CreateSkillCreature"
 }
-T.RT_1272 = {
-  [1] = T.RT_1271,
-  [2] = T.RT_1271,
-  [3] = T.RT_1271,
-  [4] = T.RT_1271,
-  [5] = T.RT_1271,
-  [6] = T.RT_1271
+T.RT_1356 = {
+  [1] = T.RT_1355,
+  [2] = T.RT_1355,
+  [3] = T.RT_1355,
+  [4] = T.RT_1355,
+  [5] = T.RT_1355,
+  [6] = T.RT_1355
 }
-T.RT_1273 = {
+T.RT_1357 = {
   CreatureId = 8512903,
   Delay = 0.167,
   Function = "CreateSkillCreature"
 }
-T.RT_1274 = {
+T.RT_1358 = {
   BaseAttr = "MaxHp",
   BaseChar = "Target",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 0.1
 }
-T.RT_1275 = {
-  [1] = T.RT_1274
+T.RT_1359 = {
+  [1] = T.RT_1358
 }
-T.RT_1276 = {Function = "PlaySE", SEId = 851301}
-T.RT_1277 = {
+T.RT_1360 = {Function = "PlaySE", SEId = 851301}
+T.RT_1361 = {
   -8.89,
   153.32,
   50
 }
-T.RT_1278 = {
+T.RT_1362 = {
   CreatureId = 851302,
   Function = "CreateSkillCreature",
-  Location = T.RT_1277
+  Location = T.RT_1361
 }
-T.RT_1279 = {
-  [1] = T.RT_1278
+T.RT_1363 = {
+  [1] = T.RT_1362
 }
-T.RT_1280 = {
+T.RT_1364 = {
   CauseHit = "BossKuxiu_ShockWave",
   Function = "CutToughness"
 }
-T.RT_1281 = {
+T.RT_1365 = {
   FXId = 851303,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1282 = {
+T.RT_1366 = {
   FXId = 851303,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_1283 = {
-  [1] = T.RT_1282
+T.RT_1367 = {
+  [1] = T.RT_1366
 }
-T.RT_1284 = {
+T.RT_1368 = {
   CreatureId = 851304,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "End1",
   UseSaveLoc = "StartCenter"
 }
-T.RT_1285 = {
+T.RT_1369 = {
   CreatureId = 851304,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "End2",
   UseSaveLoc = "StartCenter"
 }
-T.RT_1286 = {
+T.RT_1370 = {
   CreatureId = 851304,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "End3",
   UseSaveLoc = "StartCenter"
 }
-T.RT_1287 = {
+T.RT_1371 = {
   CreatureId = 851304,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "End4",
   UseSaveLoc = "StartCenter"
 }
-T.RT_1288 = {
+T.RT_1372 = {
   CreatureId = 851304,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "End5",
   UseSaveLoc = "StartCenter"
 }
-T.RT_1289 = {
+T.RT_1373 = {
   CreatureId = 851304,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "End6",
   UseSaveLoc = "StartCenter"
 }
-T.RT_1290 = {
+T.RT_1374 = {
   BaseChar = "Self",
   Function = "PlaySE",
   SEId = 851307
 }
-T.RT_1291 = {Function = "PlaySE", SEId = 851309}
-T.RT_1292 = {FXId = 851311, Function = "PlayFX"}
-T.RT_1293 = {
-  [1] = T.RT_1292
+T.RT_1375 = {Function = "PlaySE", SEId = 851309}
+T.RT_1376 = {FXId = 851311, Function = "PlayFX"}
+T.RT_1377 = {
+  [1] = T.RT_1376
 }
-T.RT_1294 = {
+T.RT_1378 = {
   Function = "EffectFunction",
   FunctionName = "Mon_BossShenpan_Skill03BulletLoc"
 }
-T.RT_1295 = {
+T.RT_1379 = {
   CreatureId = 851402,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "Skill03Right01"
 }
-T.RT_1296 = {
+T.RT_1380 = {
   CreatureId = 851411,
   Delay = 0.3,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "Skill03Right02"
 }
-T.RT_1297 = {
+T.RT_1381 = {
   CreatureId = 851403,
   Delay = 0.1,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "Skill03Left01"
 }
-T.RT_1298 = {
+T.RT_1382 = {
   CreatureId = 851412,
   Delay = 0.2,
   Function = "CreateSkillCreature",
   SetSavelocAsTarget = "Skill03Left02"
 }
-T.RT_1299 = {
-  [1] = T.RT_1294,
-  [2] = T.RT_1295,
-  [3] = T.RT_1296,
-  [4] = T.RT_1297,
-  [5] = T.RT_1298
+T.RT_1383 = {
+  [1] = T.RT_1378,
+  [2] = T.RT_1379,
+  [3] = T.RT_1380,
+  [4] = T.RT_1381,
+  [5] = T.RT_1382
 }
-T.RT_1300 = {
+T.RT_1384 = {
   CauseHit = "LightHit_400",
   Function = "CutToughness"
 }
-T.RT_1301 = {Function = "PlaySE", SEId = 851408}
-T.RT_1302 = {
+T.RT_1385 = {Function = "PlaySE", SEId = 851408}
+T.RT_1386 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 3.5
 }
-T.RT_1303 = {Function = "PlaySE", SEId = 851519}
-T.RT_1304 = {
+T.RT_1387 = {Function = "PlaySE", SEId = 851519}
+T.RT_1388 = {
   [1] = T.RT_3,
   [2] = T.RT_10,
-  [3] = T.RT_738,
-  [4] = T.RT_1303
+  [3] = T.RT_821,
+  [4] = T.RT_1387
 }
-T.RT_1305 = {Function = "PlaySE", SEId = 851507}
-T.RT_1306 = {
+T.RT_1389 = {Function = "PlaySE", SEId = 851507}
+T.RT_1390 = {
   0,
   175,
   455
 }
-T.RT_1307 = {
+T.RT_1391 = {
   Function = "EffectFunction",
   FunctionName = "Mon_BossJushi_Skill08Bullet"
 }
-T.RT_1308 = {
+T.RT_1392 = {
   BoneName = "ShoulderLaserR2",
   DanmakuTemplateId = 851506,
   Duration = 2,
   Function = "CreateDanmaku"
 }
-T.RT_1309 = {
+T.RT_1393 = {
   BoneName = "ShoulderLaserL2",
   DanmakuTemplateId = 851506,
   Duration = 2,
   Function = "CreateDanmaku"
 }
-T.RT_1310 = {
+T.RT_1394 = {
   FXId = 851510,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1311 = {Function = "PlaySE", SEId = 851601}
-T.RT_1312 = {
-  [1] = T.RT_869,
+T.RT_1395 = {Function = "PlaySE", SEId = 851601}
+T.RT_1396 = {
+  [1] = T.RT_952,
   [2] = T.RT_10,
-  [3] = T.RT_738,
-  [4] = T.RT_1311
+  [3] = T.RT_821,
+  [4] = T.RT_1395
 }
-T.RT_1313 = {
+T.RT_1397 = {
   CreatureId = 851603,
   ExtraRotation = 101,
   Function = "CreateSkillCreature"
 }
-T.RT_1314 = {
+T.RT_1398 = {
   CreatureId = 851603,
   Delay = 0.1,
   ExtraRotation = 101,
   Function = "CreateSkillCreature"
 }
-T.RT_1315 = {
+T.RT_1399 = {
   CreatureId = 851603,
   Delay = 0.2,
   ExtraRotation = 101,
   Function = "CreateSkillCreature"
 }
-T.RT_1316 = {
+T.RT_1400 = {
   CreatureId = 851603,
   Delay = 0.3,
   ExtraRotation = 101,
   Function = "CreateSkillCreature"
 }
-T.RT_1317 = {
+T.RT_1401 = {
   CreatureId = 851603,
   Delay = 0.4,
   ExtraRotation = 101,
   Function = "CreateSkillCreature"
 }
-T.RT_1318 = {Function = "PlaySE", SEId = 851610}
-T.RT_1319 = {
+T.RT_1402 = {Function = "PlaySE", SEId = 851610}
+T.RT_1403 = {
   FXId = 851609,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1320 = {Function = "PlaySE", SEId = 851615}
-T.RT_1321 = {
-  [1] = T.RT_839,
+T.RT_1404 = {Function = "PlaySE", SEId = 851615}
+T.RT_1405 = {
+  [1] = T.RT_922,
   [2] = T.RT_3,
-  [3] = T.RT_738,
-  [4] = T.RT_1320
+  [3] = T.RT_821,
+  [4] = T.RT_1404
 }
-T.RT_1322 = {Function = "PlaySE", SEId = 851616}
-T.RT_1323 = {
-  [1] = T.RT_914,
+T.RT_1406 = {Function = "PlaySE", SEId = 851616}
+T.RT_1407 = {
+  [1] = T.RT_997,
   [2] = T.RT_10,
-  [3] = T.RT_738,
-  [4] = T.RT_1322
+  [3] = T.RT_821,
+  [4] = T.RT_1406
 }
-T.RT_1324 = {Function = "PlaySE", SEId = 851701}
-T.RT_1325 = {
+T.RT_1408 = {Function = "PlaySE", SEId = 851701}
+T.RT_1409 = {
   [1] = T.RT_3,
-  [2] = T.RT_1238,
-  [3] = T.RT_1324
+  [2] = T.RT_1322,
+  [3] = T.RT_1408
 }
-T.RT_1326 = {Function = "PlaySE", SEId = 851702}
-T.RT_1327 = {
-  [1] = T.RT_695,
-  [2] = T.RT_1201,
-  [3] = T.RT_1324
+T.RT_1410 = {Function = "PlaySE", SEId = 851702}
+T.RT_1411 = {
+  [1] = T.RT_780,
+  [2] = T.RT_1285,
+  [3] = T.RT_1408
 }
-T.RT_1328 = {
-  [1] = T.RT_695,
-  [2] = T.RT_839,
-  [3] = T.RT_1326
+T.RT_1412 = {
+  [1] = T.RT_780,
+  [2] = T.RT_922,
+  [3] = T.RT_1410
 }
-T.RT_1329 = {
+T.RT_1413 = {
   [1] = T.RT_3,
-  [2] = T.RT_839
+  [2] = T.RT_922
 }
-T.RT_1330 = {Function = "PlaySE", SEId = 851823}
-T.RT_1331 = {
+T.RT_1414 = {Function = "PlaySE", SEId = 851823}
+T.RT_1415 = {
   [1] = T.RT_16,
   [2] = T.RT_10,
-  [3] = T.RT_1330
+  [3] = T.RT_1414
 }
-T.RT_1332 = {
+T.RT_1416 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "1"
 }
-T.RT_1333 = {
+T.RT_1417 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "2"
 }
-T.RT_1334 = {
+T.RT_1418 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "5"
 }
-T.RT_1335 = {
+T.RT_1419 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "3"
 }
-T.RT_1336 = {
+T.RT_1420 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "6"
 }
-T.RT_1337 = {
+T.RT_1421 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "9"
 }
-T.RT_1338 = {
+T.RT_1422 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "4"
 }
-T.RT_1339 = {
+T.RT_1423 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "7"
 }
-T.RT_1340 = {
+T.RT_1424 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "10"
 }
-T.RT_1341 = {
+T.RT_1425 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "13"
 }
-T.RT_1342 = {
+T.RT_1426 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "8"
 }
-T.RT_1343 = {
+T.RT_1427 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "11"
 }
-T.RT_1344 = {
+T.RT_1428 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "14"
 }
-T.RT_1345 = {
+T.RT_1429 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "12"
 }
-T.RT_1346 = {
+T.RT_1430 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "15"
 }
-T.RT_1347 = {
+T.RT_1431 = {
   CreatureId = 851805,
   Function = "CreateSkillCreature",
   IsOnGround = true,
   UseSaveLoc = "16"
 }
-T.RT_1348 = {
+T.RT_1432 = {
   [1] = T.RT_3,
-  [2] = T.RT_839,
-  [3] = T.RT_1330
+  [2] = T.RT_922,
+  [3] = T.RT_1414
 }
-T.RT_1349 = {
+T.RT_1433 = {
   Function = "InactiveStaticCreator",
   StaticCreatorId = 2700004
 }
-T.RT_1350 = {
-  [1] = T.RT_1349
+T.RT_1434 = {
+  [1] = T.RT_1433
 }
-T.RT_1351 = {
+T.RT_1435 = {
   CauseHit = "HitFly_XY0Z800",
   Function = "CutToughness"
 }
-T.RT_1352 = {Function = "PlaySE", SEId = 851908}
-T.RT_1353 = {MaxHp = 0.03}
-T.RT_1354 = {
-  AttrRates = T.RT_1353,
+T.RT_1436 = {Function = "PlaySE", SEId = 851908}
+T.RT_1437 = {MaxHp = 0.03}
+T.RT_1438 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -5987,8 +6388,8 @@ T.RT_1354 = {
   UnitType = "Monster",
   UseBattlePointId = 85193202
 }
-T.RT_1355 = {
-  AttrRates = T.RT_1353,
+T.RT_1439 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -5996,8 +6397,8 @@ T.RT_1355 = {
   UnitType = "Monster",
   UseBattlePointId = 85193204
 }
-T.RT_1356 = {
-  AttrRates = T.RT_1353,
+T.RT_1440 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6005,8 +6406,8 @@ T.RT_1356 = {
   UnitType = "Monster",
   UseBattlePointId = 85193206
 }
-T.RT_1357 = {
-  AttrRates = T.RT_1353,
+T.RT_1441 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6014,8 +6415,8 @@ T.RT_1357 = {
   UnitType = "Monster",
   UseBattlePointId = 85193203
 }
-T.RT_1358 = {
-  AttrRates = T.RT_1353,
+T.RT_1442 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6023,8 +6424,8 @@ T.RT_1358 = {
   UnitType = "Monster",
   UseBattlePointId = 85193205
 }
-T.RT_1359 = {
-  AttrRates = T.RT_1353,
+T.RT_1443 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6032,8 +6433,8 @@ T.RT_1359 = {
   UnitType = "Monster",
   UseBattlePointId = 85193207
 }
-T.RT_1360 = {
-  AttrRates = T.RT_1353,
+T.RT_1444 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6041,8 +6442,8 @@ T.RT_1360 = {
   UnitType = "Monster",
   UseBattlePointId = 85193208
 }
-T.RT_1361 = {
-  AttrRates = T.RT_1353,
+T.RT_1445 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6050,8 +6451,8 @@ T.RT_1361 = {
   UnitType = "Monster",
   UseBattlePointId = 85193210
 }
-T.RT_1362 = {
-  AttrRates = T.RT_1353,
+T.RT_1446 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6059,8 +6460,8 @@ T.RT_1362 = {
   UnitType = "Monster",
   UseBattlePointId = 85193201
 }
-T.RT_1363 = {
-  AttrRates = T.RT_1353,
+T.RT_1447 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 3,
   SingleSummonCount = 1,
@@ -6068,26 +6469,26 @@ T.RT_1363 = {
   UnitType = "Monster",
   UseBattlePointId = 85193209
 }
-T.RT_1364 = {FXId = 900406, Function = "PlayFX"}
-T.RT_1365 = {
+T.RT_1448 = {FXId = 900406, Function = "PlayFX"}
+T.RT_1449 = {
   CreatureId = 851903,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85190303,
   UseBattlePointRotation = 1
 }
-T.RT_1366 = {Function = "PlaySE", SEId = 851935}
-T.RT_1367 = {
-  [1] = T.RT_22,
+T.RT_1450 = {Function = "PlaySE", SEId = 851935}
+T.RT_1451 = {
+  [1] = T.RT_21,
   [2] = T.RT_10,
-  [3] = T.RT_1366
+  [3] = T.RT_1450
 }
-T.RT_1368 = {Function = "PlaySE", SEId = 851917}
-T.RT_1369 = {
-  [1] = T.RT_780
+T.RT_1452 = {Function = "PlaySE", SEId = 851917}
+T.RT_1453 = {
+  [1] = T.RT_863
 }
-T.RT_1370 = {MaxHp = 0.02}
-T.RT_1371 = {
-  AttrRates = T.RT_1370,
+T.RT_1454 = {MaxHp = 0.02}
+T.RT_1455 = {
+  AttrRates = T.RT_1454,
   Function = "CreateUnit",
   MaxSummonCount = 2,
   SingleSummonCount = 1,
@@ -6095,8 +6496,8 @@ T.RT_1371 = {
   UnitType = "Monster",
   UseBattlePointId = 85191701
 }
-T.RT_1372 = {
-  AttrRates = T.RT_1370,
+T.RT_1456 = {
+  AttrRates = T.RT_1454,
   Function = "CreateUnit",
   MaxSummonCount = 2,
   SingleSummonCount = 1,
@@ -6104,12 +6505,12 @@ T.RT_1372 = {
   UnitType = "Monster",
   UseBattlePointId = 85191702
 }
-T.RT_1373 = {
+T.RT_1457 = {
   CauseHit = "HitFly_XY0Z300",
   Function = "CutToughness"
 }
-T.RT_1374 = {
-  AttrRates = T.RT_1370,
+T.RT_1458 = {
+  AttrRates = T.RT_1454,
   Function = "CreateUnit",
   MaxSummonCount = 2,
   SingleSummonCount = 1,
@@ -6117,14 +6518,14 @@ T.RT_1374 = {
   UnitType = "Monster",
   UseBattlePointId = 85191703
 }
-T.RT_1375 = {
+T.RT_1459 = {
   CreatureId = 851903,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85190403,
   UseBattlePointRotation = 1
 }
-T.RT_1376 = {
-  AttrRates = T.RT_1353,
+T.RT_1460 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6132,8 +6533,8 @@ T.RT_1376 = {
   UnitType = "Monster",
   UseBattlePointId = 85193210
 }
-T.RT_1377 = {
-  AttrRates = T.RT_1353,
+T.RT_1461 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6141,8 +6542,8 @@ T.RT_1377 = {
   UnitType = "Monster",
   UseBattlePointId = 85193201
 }
-T.RT_1378 = {
-  AttrRates = T.RT_1353,
+T.RT_1462 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6150,8 +6551,8 @@ T.RT_1378 = {
   UnitType = "Monster",
   UseBattlePointId = 85193203
 }
-T.RT_1379 = {
-  AttrRates = T.RT_1353,
+T.RT_1463 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6159,8 +6560,8 @@ T.RT_1379 = {
   UnitType = "Monster",
   UseBattlePointId = 85193205
 }
-T.RT_1380 = {
-  AttrRates = T.RT_1353,
+T.RT_1464 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6168,8 +6569,8 @@ T.RT_1380 = {
   UnitType = "Monster",
   UseBattlePointId = 85193207
 }
-T.RT_1381 = {
-  AttrRates = T.RT_1353,
+T.RT_1465 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6177,8 +6578,8 @@ T.RT_1381 = {
   UnitType = "Monster",
   UseBattlePointId = 85193208
 }
-T.RT_1382 = {
-  AttrRates = T.RT_1353,
+T.RT_1466 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6186,8 +6587,8 @@ T.RT_1382 = {
   UnitType = "Monster",
   UseBattlePointId = 85193209
 }
-T.RT_1383 = {
-  AttrRates = T.RT_1353,
+T.RT_1467 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6195,8 +6596,8 @@ T.RT_1383 = {
   UnitType = "Monster",
   UseBattlePointId = 85193202
 }
-T.RT_1384 = {
-  AttrRates = T.RT_1353,
+T.RT_1468 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6204,8 +6605,8 @@ T.RT_1384 = {
   UnitType = "Monster",
   UseBattlePointId = 85193204
 }
-T.RT_1385 = {
-  AttrRates = T.RT_1353,
+T.RT_1469 = {
+  AttrRates = T.RT_1437,
   Function = "CreateUnit",
   MaxSummonCount = 9,
   SingleSummonCount = 1,
@@ -6213,508 +6614,505 @@ T.RT_1385 = {
   UnitType = "Monster",
   UseBattlePointId = 85193206
 }
-T.RT_1386 = {Function = "PlaySE", SEId = 851940}
-T.RT_1387 = {
+T.RT_1470 = {Function = "PlaySE", SEId = 851940}
+T.RT_1471 = {
   [1] = T.RT_16,
   [2] = T.RT_10,
-  [3] = T.RT_902,
-  [4] = T.RT_1386
+  [3] = T.RT_985,
+  [4] = T.RT_1470
 }
-T.RT_1388 = {
-  [1] = T.RT_869,
-  [2] = T.RT_1352
+T.RT_1472 = {
+  [1] = T.RT_952,
+  [2] = T.RT_1436
 }
-T.RT_1389 = {
+T.RT_1473 = {
   [1] = T.RT_3,
   [2] = T.RT_17,
-  [3] = T.RT_1352
+  [3] = T.RT_1436
 }
-T.RT_1390 = {Function = "PlaySE", SEId = 851904}
-T.RT_1391 = {
-  [1] = T.RT_807,
-  [2] = T.RT_1351,
-  [3] = T.RT_1390
+T.RT_1474 = {Function = "PlaySE", SEId = 851904}
+T.RT_1475 = {
+  [1] = T.RT_890,
+  [2] = T.RT_1435,
+  [3] = T.RT_1474
 }
-T.RT_1392 = {Function = "PlaySE", SEId = 852001}
-T.RT_1393 = {
+T.RT_1476 = {Function = "PlaySE", SEId = 852001}
+T.RT_1477 = {
   [1] = T.RT_3,
   [2] = T.RT_10,
-  [3] = T.RT_1392
+  [3] = T.RT_1476
 }
-T.RT_1394 = {
-  [1] = T.RT_914,
-  [2] = T.RT_1351,
-  [3] = T.RT_1392
+T.RT_1478 = {
+  [1] = T.RT_997,
+  [2] = T.RT_1435,
+  [3] = T.RT_1476
 }
-T.RT_1395 = {
+T.RT_1479 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200702,
   UseBattlePointRotation = 1
 }
-T.RT_1396 = {
+T.RT_1480 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200711,
   UseBattlePointRotation = 1
 }
-T.RT_1397 = {
+T.RT_1481 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200703,
   UseBattlePointRotation = 1
 }
-T.RT_1398 = {
+T.RT_1482 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200705,
   UseBattlePointRotation = 1
 }
-T.RT_1399 = {
+T.RT_1483 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200706,
   UseBattlePointRotation = 1
 }
-T.RT_1400 = {
+T.RT_1484 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200707,
   UseBattlePointRotation = 1
 }
-T.RT_1401 = {
+T.RT_1485 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200708,
   UseBattlePointRotation = 1
 }
-T.RT_1402 = {
+T.RT_1486 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200710,
   UseBattlePointRotation = 1
 }
-T.RT_1403 = {
+T.RT_1487 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200704,
   UseBattlePointRotation = 1
 }
-T.RT_1404 = {
+T.RT_1488 = {
   CreatureId = 85200111,
   Function = "CreateSkillCreature",
   UseBattlePointID = 85200709,
   UseBattlePointRotation = 1
 }
-T.RT_1405 = {
+T.RT_1489 = {
   FXId = 852002,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1406 = {
+T.RT_1490 = {
   BuffId = 852003,
   Function = "AddBuff",
   LastTime = 1.5
 }
-T.RT_1407 = {
-  [1] = T.RT_1406
+T.RT_1491 = {
+  [1] = T.RT_1490
 }
-T.RT_1408 = {Function = "PlaySE", SEId = 852101}
-T.RT_1409 = {
+T.RT_1492 = {Function = "PlaySE", SEId = 852101}
+T.RT_1493 = {
   [1] = T.RT_16,
-  [2] = T.RT_841,
-  [3] = T.RT_1408
+  [2] = T.RT_924,
+  [3] = T.RT_1492
 }
-T.RT_1410 = {
+T.RT_1494 = {
   0,
   0,
   -130
 }
-T.RT_1411 = {
+T.RT_1495 = {
   0,
   0,
   -120
 }
-T.RT_1412 = {
+T.RT_1496 = {
   CauseHit = "HitFly_XY300Z800",
   Function = "CutToughness"
 }
-T.RT_1413 = {
+T.RT_1497 = {
   Function = "SpawnDrop",
   UnitId = 1052,
   UnitType = "Drop"
 }
-T.RT_1414 = {Function = "PlaySE", SEId = 852201}
-T.RT_1415 = {
+T.RT_1498 = {Function = "PlaySE", SEId = 852201}
+T.RT_1499 = {
   [1] = T.RT_16,
   [2] = T.RT_10,
-  [3] = T.RT_738,
-  [4] = T.RT_1414
+  [3] = T.RT_821,
+  [4] = T.RT_1498
 }
-T.RT_1416 = {Function = "PlaySE", SEId = 852207}
-T.RT_1417 = {Function = "PlaySE", SEId = 852203}
-T.RT_1418 = {FXId = 852203, Function = "PlayFX"}
-T.RT_1419 = {Function = "PlaySE", SEId = 852214}
-T.RT_1420 = {Function = "PlaySE", SEId = 852216}
-T.RT_1421 = {Function = "PlaySE", SEId = 852304}
-T.RT_1422 = {Function = "PlaySE", SEId = 852305}
-T.RT_1423 = {
+T.RT_1500 = {Function = "PlaySE", SEId = 852207}
+T.RT_1501 = {Function = "PlaySE", SEId = 852203}
+T.RT_1502 = {FXId = 852203, Function = "PlayFX"}
+T.RT_1503 = {Function = "PlaySE", SEId = 852214}
+T.RT_1504 = {Function = "PlaySE", SEId = 852216}
+T.RT_1505 = {Function = "PlaySE", SEId = 852304}
+T.RT_1506 = {Function = "PlaySE", SEId = 852305}
+T.RT_1507 = {
   CauseHit = "HitFly_XY600Z1000",
   Function = "CutToughness"
 }
-T.RT_1424 = {
-  FXId = 852402,
-  Function = "PlayFX",
-  Overlap = true
+T.RT_1508 = {
+  [1] = T.RT_16,
+  [2] = T.RT_10,
+  [3] = T.RT_821
 }
-T.RT_1425 = {
-  [1] = T.RT_33,
-  [2] = T.RT_1424
+T.RT_1509 = {
+  BuffId = 852401,
+  Function = "AddBuff",
+  LastTime = 3
 }
-T.RT_1426 = {
-  Function = "EffectFunction",
-  FunctionName = "Mon_BossHengmeng_Skill03GetLoc"
+T.RT_1510 = {FXId = 852403, Function = "PlayFX"}
+T.RT_1511 = {FXId = 852404, Function = "PlayFX"}
+T.RT_1512 = {
+  25,
+  -25,
+  0
 }
-T.RT_1427 = {
-  0,
-  0,
-  400
+T.RT_1513 = {
+  [1] = T.RT_3
 }
-T.RT_1428 = {
-  CreatureId = 852404,
-  Function = "CreateSkillCreature",
-  Location = T.RT_1427,
-  UseSaveLoc = "Skill03Loc1"
-}
-T.RT_1429 = {
-  [1] = T.RT_3,
-  [2] = T.RT_1424,
-  [3] = T.RT_1412
-}
-T.RT_1430 = {MaxHp = 0.05}
-T.RT_1431 = {
+T.RT_1514 = {MaxHp = 0.05}
+T.RT_1515 = {
   BuffId = 852501,
   Function = "AddBuff",
   LastTime = 5
 }
-T.RT_1432 = {
-  [1] = T.RT_1431
+T.RT_1516 = {
+  [1] = T.RT_1515
 }
-T.RT_1433 = {
+T.RT_1517 = {
   BuffId = 852502,
   Function = "AddBuff",
   LastTime = 5
 }
-T.RT_1434 = {
-  [1] = T.RT_1433
+T.RT_1518 = {
+  [1] = T.RT_1517
 }
-T.RT_1435 = {
-  [1] = T.RT_867,
-  [2] = T.RT_1257,
-  [3] = T.RT_1258
+T.RT_1519 = {
+  Function = "SaveLoc",
+  IsOnGround = true,
+  TargetType = "Self"
 }
-T.RT_1436 = {
+T.RT_1520 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1000
 }
-T.RT_1437 = {
+T.RT_1521 = {
   CreatureId = 852505,
   Function = "CreateSkillCreature",
   UseBattlePointID = 5,
   UseBattlePointRotation = 1
 }
-T.RT_1438 = {
+T.RT_1522 = {
   CreatureId = 852505,
   Function = "CreateSkillCreature",
   UseBattlePointID = 14,
   UseBattlePointRotation = 1
 }
-T.RT_1439 = {
+T.RT_1523 = {
   CreatureId = 852506,
   Function = "CreateSkillCreature",
   UseBattlePointID = 5,
   UseBattlePointRotation = 1
 }
-T.RT_1440 = {
+T.RT_1524 = {
   CreatureId = 852506,
   Function = "CreateSkillCreature",
   UseBattlePointID = 14,
   UseBattlePointRotation = 1
 }
-T.RT_1441 = {
+T.RT_1525 = {
+  [1] = T.RT_844,
+  [2] = T.RT_1112,
+  [3] = T.RT_1109,
+  [4] = T.RT_1110
+}
+T.RT_1526 = {
   CauseHit = "HitFly_XY600Z1000",
   Function = "CutToughness",
   Value = 150
 }
-T.RT_1442 = {
+T.RT_1527 = {
   0,
   0,
   1900
 }
-T.RT_1443 = {
+T.RT_1528 = {
   CreatureId = 900001,
   Function = "CreateSkillCreature",
-  Location = T.RT_1442,
+  Location = T.RT_1527,
   UseSaveLoc = ""
 }
-T.RT_1444 = {
+T.RT_1529 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0.01
 }
-T.RT_1445 = {
+T.RT_1530 = {
   Function = "EffectFunction",
   FunctionName = "RandomLocation",
-  Vars = T.RT_1052
+  Vars = T.RT_1136
 }
-T.RT_1446 = {
+T.RT_1531 = {
   BaseAttr = "MaxHp",
   BaseChar = "Target",
   DamageType = "Default",
   Function = "Damage",
   Rate = 0.05
 }
-T.RT_1447 = {
+T.RT_1532 = {
   BuffId = 5000020,
   Function = "AddBuff",
   LastTime = 1.3
 }
-T.RT_1448 = {
+T.RT_1533 = {
   BaseAttr = "MaxHp",
   BaseChar = "Target",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 0.35
 }
-T.RT_1449 = {
+T.RT_1534 = {
   BaseChar = "Target",
   FXId = 900074,
   Function = "PlayFX",
   IsAttached = true
 }
-T.RT_1450 = {
+T.RT_1535 = {
   CreatureId = 900005,
   Function = "CreateSkillCreature",
-  Location = T.RT_1442,
+  Location = T.RT_1527,
   UseSaveLoc = ""
 }
-T.RT_1451 = {
+T.RT_1536 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 300
 }
-T.RT_1452 = {
+T.RT_1537 = {
   BaseAttr = "ATK",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 10
 }
-T.RT_1453 = {
+T.RT_1538 = {
   CauseHit = "HitFly_XY800Z1000",
   Function = "CutToughness",
   Value = 300
 }
-T.RT_1454 = {
-  [1] = T.RT_1444
+T.RT_1539 = {
+  [1] = T.RT_1529
 }
-T.RT_1455 = {Function = "PlaySE", SEId = 111}
-T.RT_1456 = {
+T.RT_1540 = {Function = "PlaySE", SEId = 111}
+T.RT_1541 = {
   FXId = 900062,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1457 = {
+T.RT_1542 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 0,
   Value = 1
 }
-T.RT_1458 = {
-  [1] = T.RT_1457,
-  [2] = T.RT_1423
+T.RT_1543 = {
+  [1] = T.RT_1542,
+  [2] = T.RT_1507
 }
-T.RT_1459 = {
+T.RT_1544 = {
   CauseHit = "HitFly_XY600Z1000",
   Function = "CutToughness",
   Value = 500
 }
-T.RT_1460 = {
+T.RT_1545 = {
   CauseHit = "Hitfly_Laser",
   Function = "CutToughness",
   Value = 100
 }
-T.RT_1461 = {Function = "PlaySE", SEId = 231}
-T.RT_1462 = {
+T.RT_1546 = {Function = "PlaySE", SEId = 231}
+T.RT_1547 = {
   BaseAttr = "ATK",
   Function = "Damage",
   Rate = 1.65
 }
-T.RT_1463 = {Function = "PlaySE", SEId = 900101}
-T.RT_1464 = {
+T.RT_1548 = {Function = "PlaySE", SEId = 900101}
+T.RT_1549 = {
   DamageType = "TrueDamage",
   Function = "Damage",
   Value = 200
 }
-T.RT_1465 = {
+T.RT_1550 = {
   CreatureId = 90012,
   Function = "CreateSkillCreature"
 }
-T.RT_1466 = {
-  [1] = T.RT_1465,
-  [2] = T.RT_96,
-  [3] = T.RT_609
+T.RT_1551 = {
+  [1] = T.RT_1550,
+  [2] = T.RT_95,
+  [3] = T.RT_692
 }
-T.RT_1467 = {Function = "PlaySE", SEId = 900201}
-T.RT_1468 = {
+T.RT_1552 = {Function = "PlaySE", SEId = 900201}
+T.RT_1553 = {
   "WeeklyPaoTai"
 }
-T.RT_1469 = {
-  DamageTag = T.RT_1468,
+T.RT_1554 = {
+  DamageTag = T.RT_1553,
   DamageType = "Default",
   Function = "Damage",
   Rate = 1.1
 }
-T.RT_1470 = {
+T.RT_1555 = {
   Function = "PlaySE",
   MeleeHitLevel = "light",
   SEId = 502
 }
-T.RT_1471 = {
-  [1] = T.RT_23,
-  [2] = T.RT_738,
-  [3] = T.RT_39,
-  [4] = T.RT_1470
+T.RT_1556 = {
+  [1] = T.RT_22,
+  [2] = T.RT_821,
+  [3] = T.RT_38,
+  [4] = T.RT_1555
 }
-T.RT_1472 = {FXId = 90009, Function = "PlayFX"}
-T.RT_1473 = {
-  [1] = T.RT_836,
-  [2] = T.RT_1472,
-  [3] = T.RT_612,
-  [4] = T.RT_189
+T.RT_1557 = {FXId = 90009, Function = "PlayFX"}
+T.RT_1558 = {
+  [1] = T.RT_919,
+  [2] = T.RT_1557,
+  [3] = T.RT_695,
+  [4] = T.RT_188
 }
-T.RT_1474 = {
+T.RT_1559 = {
   BaseAttr = "ATK",
   DamageType = "TrueDamage",
   Function = "Damage",
   Rate = 0.25
 }
-T.RT_1475 = {
-  AttackRangeBulletModify = T.RT_209,
+T.RT_1560 = {
+  AttackRangeBulletModify = T.RT_208,
   CreatureId = 90033,
   Function = "CreateSkillCreature",
   Horizontally = true,
-  RandomOffsetX = T.RT_415,
-  RandomOffsetY = T.RT_415,
-  RandomOffsetZ = T.RT_416,
-  RandomVelocityX = T.RT_417,
-  RandomVelocityY = T.RT_417,
-  RandomVelocityZ = T.RT_418
+  RandomOffsetX = T.RT_464,
+  RandomOffsetY = T.RT_464,
+  RandomOffsetZ = T.RT_465,
+  RandomVelocityX = T.RT_466,
+  RandomVelocityY = T.RT_466,
+  RandomVelocityZ = T.RT_467
 }
-T.RT_1476 = {
+T.RT_1561 = {
   Function = "PlaySE",
   MeleeHitLevel = "light",
   SEId = 504
 }
-T.RT_1477 = {
+T.RT_1562 = {
   CreatureId = 900701,
   Function = "CreateSkillCreature"
 }
-T.RT_1478 = {
-  [1] = T.RT_1477
+T.RT_1563 = {
+  [1] = T.RT_1562
 }
-T.RT_1479 = {
+T.RT_1564 = {
   FXId = 900702,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1480 = {Function = "PlaySE", SEId = 900701}
-T.RT_1481 = {
+T.RT_1565 = {Function = "PlaySE", SEId = 900701}
+T.RT_1566 = {
   [1] = T.RT_3,
-  [2] = T.RT_1479,
-  [3] = T.RT_1480
+  [2] = T.RT_1564,
+  [3] = T.RT_1565
 }
-T.RT_1482 = {
+T.RT_1567 = {
   FXId = 900702,
   Function = "PlayFX",
   NormalToHit = true,
   Overlap = true
 }
-T.RT_1483 = {
-  [1] = T.RT_1482
+T.RT_1568 = {
+  [1] = T.RT_1567
 }
-T.RT_1484 = {
+T.RT_1569 = {
   CreatureId = 950004,
   Function = "CreateSkillCreature",
-  Location = T.RT_450
+  Location = T.RT_512
 }
-T.RT_1485 = {
+T.RT_1570 = {
   CreatureId = 950011,
   Function = "CreateSkillCreature",
-  Location = T.RT_450
+  Location = T.RT_512
 }
-T.RT_1486 = {Function = "PlaySE", SEId = 950102}
-T.RT_1487 = {
+T.RT_1571 = {Function = "PlaySE", SEId = 950102}
+T.RT_1572 = {
   [1] = T.RT_16,
   [2] = T.RT_4,
-  [3] = T.RT_1486
+  [3] = T.RT_1571
 }
-T.RT_1488 = {
+T.RT_1573 = {
   CauseHit = "HitFly_XY200Z300",
   Function = "CutToughness",
   Value = 1
 }
-T.RT_1489 = {
+T.RT_1574 = {
   [1] = T.RT_3,
-  [2] = T.RT_1488
+  [2] = T.RT_1573
 }
-T.RT_1490 = {
+T.RT_1575 = {
   CauseHit = "LightHit",
   Function = "CutToughness",
   Value = 1
 }
-T.RT_1491 = {Function = "PlaySE", SEId = 950701}
-T.RT_1492 = {
+T.RT_1576 = {Function = "PlaySE", SEId = 950701}
+T.RT_1577 = {
   [1] = T.RT_3,
   [2] = T.RT_4,
-  [3] = T.RT_1491
+  [3] = T.RT_1576
 }
-T.RT_1493 = {Function = "PlaySE", SEId = 951001}
-T.RT_1494 = {
+T.RT_1578 = {Function = "PlaySE", SEId = 951001}
+T.RT_1579 = {
   [1] = T.RT_3,
   [2] = T.RT_4,
-  [3] = T.RT_1493
+  [3] = T.RT_1578
 }
-T.RT_1495 = {
+T.RT_1580 = {
   FXId = 951102,
   Function = "PlayFX",
   Overlap = true
 }
-T.RT_1496 = {Function = "PlaySE", SEId = 980101}
-T.RT_1497 = {
+T.RT_1581 = {Function = "PlaySE", SEId = 980101}
+T.RT_1582 = {
   [1] = T.RT_16,
   [2] = T.RT_10,
-  [3] = T.RT_1496
+  [3] = T.RT_1581
 }
-T.RT_1498 = {Function = "PlaySE", SEId = 980201}
-T.RT_1499 = {
-  [1] = T.RT_737,
-  [2] = T.RT_1201,
-  [3] = T.RT_1498
+T.RT_1583 = {Function = "PlaySE", SEId = 980201}
+T.RT_1584 = {
+  [1] = T.RT_820,
+  [2] = T.RT_1285,
+  [3] = T.RT_1583
 }
-T.RT_1500 = {
-  [1] = T.RT_737,
-  [2] = T.RT_1238,
-  [3] = T.RT_1498
+T.RT_1585 = {
+  [1] = T.RT_820,
+  [2] = T.RT_1322,
+  [3] = T.RT_1583
 }
-T.RT_1501 = {Function = "PlaySE", SEId = 980301}
-T.RT_1502 = {
+T.RT_1586 = {Function = "PlaySE", SEId = 980301}
+T.RT_1587 = {
   BuffId = 980501,
   Function = "AddBuff",
   LastTime = -1
 }
-T.RT_1503 = {
-  [1] = T.RT_1502
+T.RT_1588 = {
+  [1] = T.RT_1587
 }
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
@@ -6765,13 +7163,13 @@ return ReadOnly("SkillEffects", {
         Rate = 0.05,
         Value = 15
       },
-      [2] = T.RT_91
+      [2] = T.RT_90
     },
     TaskId = 11
   },
   [12] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_260,
+    TaskEffects = T.RT_281,
     TaskId = 12
   },
   [13] = {
@@ -6814,22 +7212,22 @@ return ReadOnly("SkillEffects", {
   [23] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_394
+      [1] = T.RT_443
     },
     TaskId = 23
   },
   [24] = {
     EffectExecuteTiming = "Leave",
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 24
   },
   [25] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_130,
-      [2] = T.RT_79
+      [1] = T.RT_129,
+      [2] = T.RT_78
     },
     TaskId = 25
   },
@@ -6845,7 +7243,7 @@ return ReadOnly("SkillEffects", {
   [27] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_117
+      [1] = T.RT_116
     },
     TaskId = 27
   },
@@ -6881,7 +7279,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseAttr = "SkillIntensity",
         Condition = 301,
-        DamageTag = T.RT_37,
+        DamageTag = T.RT_36,
         DamageType = "TrueDamage",
         Function = "Damage",
         Rate = "$0.25*math.exp(0.0002*Source:GetAttr('Level')^2+0.0868*Source:GetAttr('Level')+7.0885)$"
@@ -6890,7 +7288,7 @@ return ReadOnly("SkillEffects", {
         BaseAttr = "MaxHp",
         BaseChar = "Target",
         Condition = 300,
-        DamageTag = T.RT_37,
+        DamageTag = T.RT_36,
         DamageType = "TrueDamage",
         Function = "Damage",
         Rate = 0.05
@@ -6916,7 +7314,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseAttr = "SkillIntensity",
         Condition = 301,
-        DamageTag = T.RT_37,
+        DamageTag = T.RT_36,
         DamageType = "TrueDamage",
         Function = "Damage",
         Rate = "$0.75*math.exp(0.0002*Source:GetAttr('Level')^2+0.0868*Source:GetAttr('Level')+7.0885)$"
@@ -6925,7 +7323,7 @@ return ReadOnly("SkillEffects", {
         BaseAttr = "MaxHp",
         BaseChar = "Target",
         Condition = 300,
-        DamageTag = T.RT_37,
+        DamageTag = T.RT_36,
         DamageType = "TrueDamage",
         Function = "Damage",
         Rate = 0.15
@@ -6947,12 +7345,12 @@ return ReadOnly("SkillEffects", {
   },
   [42] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_677,
+    TaskEffects = T.RT_760,
     TaskId = 42
   },
   [43] = {
     TargetFilter = "RootSource",
-    TaskEffects = T.RT_677,
+    TaskEffects = T.RT_760,
     TaskId = 43
   },
   [101] = {
@@ -6979,7 +7377,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true,
-        RandomRotation = T.RT_129
+        RandomRotation = T.RT_128
       },
       [2] = {
         BuffId = 5000202,
@@ -7025,7 +7423,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [2] = T.RT_191,
+      [2] = T.RT_190,
       [3] = {Function = "PlaySE", SEId = 2018}
     },
     TaskId = 105
@@ -7050,20 +7448,20 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 111
   },
   [112] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_252,
+    TaskEffects = T.RT_273,
     TaskId = 112
   },
   [113] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_258,
+    TaskEffects = T.RT_279,
     TaskId = 113
   },
   [1502] = {
@@ -7071,20 +7469,20 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_272,
+        DamageTag = T.RT_293,
         DamageType = "Wind",
         Function = "Damage",
         Rate = 2.56
       },
-      [2] = T.RT_273,
-      [3] = T.RT_274,
+      [2] = T.RT_294,
+      [3] = T.RT_295,
       [4] = {
         Delay = 0.05,
         Dilation = 0,
         Duration = 0.03,
         Function = "HitStop"
       },
-      [5] = T.RT_275
+      [5] = T.RT_296
     },
     TaskId = 1502
   },
@@ -7093,7 +7491,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_272,
+        DamageTag = T.RT_293,
         DamageType = "Smash",
         Function = "Damage",
         Rate = 1.28
@@ -7109,9 +7507,9 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 45
       },
-      [4] = T.RT_270,
-      [5] = T.RT_271,
-      [6] = T.RT_332
+      [4] = T.RT_291,
+      [5] = T.RT_292,
+      [6] = T.RT_372
     },
     TaskId = 1513
   },
@@ -7159,13 +7557,13 @@ return ReadOnly("SkillEffects", {
         TotalBullet = 1,
         Value = "$Source:GetInt('Mod2701Bullet')$"
       },
-      [2] = T.RT_130
+      [2] = T.RT_129
     },
     TaskId = 2701
   },
   [2702] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_174,
+    TaskEffects = T.RT_173,
     TaskId = 2702
   },
   [3311] = {
@@ -7177,8 +7575,8 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_605,
-      [3] = T.RT_41,
+      [2] = T.RT_688,
+      [3] = T.RT_40,
       [4] = {Function = "PlaySE", SEId = 3331102}
     },
     TaskId = 3311
@@ -7186,13 +7584,13 @@ return ReadOnly("SkillEffects", {
   [3322] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_574
+      [1] = T.RT_639
     },
     TaskId = 3322
   },
   [3332] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_453,
+    TaskEffects = T.RT_515,
     TaskId = 3332
   },
   [3343] = {
@@ -7209,7 +7607,7 @@ return ReadOnly("SkillEffects", {
   },
   [3701] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_90,
+    TaskEffects = T.RT_89,
     TaskId = 3701
   },
   [3702] = {
@@ -7228,19 +7626,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_272,
+        DamageTag = T.RT_293,
         DamageType = "Smash",
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_605,
-      [3] = T.RT_446
+      [2] = T.RT_688,
+      [3] = T.RT_502
     },
     TaskId = 3703
   },
   [4204] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_90,
+    TaskEffects = T.RT_89,
     TaskId = 4204
   },
   [10001] = {
@@ -7264,12 +7662,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_37,
+        DamageTag = T.RT_36,
         Function = "Damage",
         Rate = 7.5
       },
-      [2] = T.RT_38,
-      [3] = T.RT_39,
+      [2] = T.RT_37,
+      [3] = T.RT_38,
       [4] = {
         CauseHit = "LightHit_50",
         Condition = 15,
@@ -7309,7 +7707,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_40,
+        DamageTag = T.RT_39,
         Function = "Damage",
         Rate = 7.5
       },
@@ -7318,7 +7716,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_41
+      [3] = T.RT_40
     },
     TaskId = 10022
   },
@@ -7341,7 +7739,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 11301,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_121
+        Rotation = T.RT_120
       }
     },
     TaskId = 10111
@@ -7353,7 +7751,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 11302,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_122
+        Rotation = T.RT_121
       }
     },
     TaskId = 10112
@@ -7414,14 +7812,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_123,
+        DamageTag = T.RT_122,
         Function = "Damage",
         Rate = 0.001,
         TriggerProbability = 1
       },
-      [2] = T.RT_124,
-      [3] = T.RT_125,
-      [4] = T.RT_126
+      [2] = T.RT_123,
+      [3] = T.RT_124,
+      [4] = T.RT_125
     },
     TaskId = 10121
   },
@@ -7467,7 +7865,7 @@ return ReadOnly("SkillEffects", {
         Distance = 2000,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_340
+      [2] = T.RT_382
     },
     TaskId = 18012
   },
@@ -7480,7 +7878,7 @@ return ReadOnly("SkillEffects", {
         Distance = 2000,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_340
+      [2] = T.RT_382
     },
     TaskId = 18013
   },
@@ -7493,56 +7891,56 @@ return ReadOnly("SkillEffects", {
         Distance = 2000,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_340
+      [2] = T.RT_382
     },
     TaskId = 18014
   },
   [18015] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_345,
+    TaskEffects = T.RT_389,
     TaskId = 18015
   },
   [18016] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_349,
+    TaskEffects = T.RT_393,
     TaskId = 18016
   },
   [18017] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_353,
+    TaskEffects = T.RT_397,
     TaskId = 18017
   },
   [18018] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_345,
+    TaskEffects = T.RT_389,
     TaskId = 18018
   },
   [18019] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_349,
+    TaskEffects = T.RT_393,
     TaskId = 18019
   },
   [18020] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_353,
+    TaskEffects = T.RT_397,
     TaskId = 18020
   },
   [19101] = {
     TargetFilter = "Char_Sphere_Middle_Trgt",
     TaskEffects = {
-      [1] = T.RT_358
+      [1] = T.RT_402
     },
     TaskId = 19101
   },
   [19102] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_360,
+    TaskEffects = T.RT_404,
     TaskId = 19102
   },
   [19103] = {
     TargetFilter = "Char_Sphere_Middle_Trgt",
     TaskEffects = {
-      [1] = T.RT_361
+      [1] = T.RT_405
     },
     TaskId = 19103
   },
@@ -7551,7 +7949,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_357,
+        DamageTag = T.RT_401,
         Function = "Damage",
         Rate = 0.5
       }
@@ -7560,7 +7958,7 @@ return ReadOnly("SkillEffects", {
   },
   [19202] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_360,
+    TaskEffects = T.RT_404,
     TaskId = 19202
   },
   [19401] = {
@@ -7568,17 +7966,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_357,
+        DamageTag = T.RT_401,
         Function = "Damage",
         Rate = 0.75
       },
-      [2] = T.RT_305
+      [2] = T.RT_344
     },
     TaskId = 19401
   },
   [19402] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_360,
+    TaskEffects = T.RT_404,
     TaskId = 19402
   },
   [19501] = {
@@ -7586,18 +7984,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_357,
+        DamageTag = T.RT_401,
         Function = "Damage",
         Rate = 2
       },
-      [2] = T.RT_363,
+      [2] = T.RT_407,
       [3] = {FXId = 40201003, Function = "PlayFX"}
     },
     TaskId = 19501
   },
   [19502] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_365,
+    TaskEffects = T.RT_409,
     TaskId = 19502
   },
   [19503] = {
@@ -7612,11 +8010,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_357,
+        DamageTag = T.RT_401,
         Function = "Damage",
         Rate = 10
       },
-      [2] = T.RT_363
+      [2] = T.RT_407
     },
     TaskId = 19801
   },
@@ -7625,11 +8023,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_357,
+        DamageTag = T.RT_401,
         Function = "Damage",
         Rate = 10
       },
-      [2] = T.RT_363
+      [2] = T.RT_407
     },
     TaskId = 19802
   },
@@ -7651,9 +8049,9 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 20101,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_209
+        Rotation = T.RT_208
       },
-      [2] = T.RT_72
+      [2] = T.RT_71
     },
     TaskId = 20111
   },
@@ -7664,9 +8062,9 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 20102,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_145
+        Rotation = T.RT_144
       },
-      [2] = T.RT_72
+      [2] = T.RT_71
     },
     TaskId = 20112
   },
@@ -7677,9 +8075,9 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 20103,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_144
+        Rotation = T.RT_143
       },
-      [2] = T.RT_72
+      [2] = T.RT_71
     },
     TaskId = 20113
   },
@@ -7688,14 +8086,18 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_378,
+      [1] = T.RT_426,
       [2] = {
         BuffId = 201001,
         Function = "AddBuff",
         LastTime = 8
       },
       [3] = {FXId = 20102, Function = "PlayFX"},
-      [4] = T.RT_325
+      [4] = {
+        CauseHit = "HitFly_XY500Z300",
+        Function = "CutToughness",
+        Value = 30
+      }
     },
     TaskId = 20114
   },
@@ -7732,8 +8134,8 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Sphere_800_360",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_543,
-      [3] = T.RT_544
+      [2] = T.RT_609,
+      [3] = T.RT_610
     },
     TaskId = 30402
   },
@@ -7741,26 +8143,26 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Sphere_800_360",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_543,
-      [3] = T.RT_544
+      [2] = T.RT_609,
+      [3] = T.RT_610
     },
     TaskId = 30403
   },
   [30404] = {
     TargetFilter = "Mon_Sphere_800_360",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_543,
-      [3] = T.RT_544
+      [1] = T.RT_32,
+      [2] = T.RT_609,
+      [3] = T.RT_610
     },
     TaskId = 30404
   },
   [30405] = {
     TargetFilter = "Mon_Sphere_800_360",
     TaskEffects = {
-      [1] = T.RT_545,
-      [2] = T.RT_543,
-      [3] = T.RT_544
+      [1] = T.RT_611,
+      [2] = T.RT_609,
+      [3] = T.RT_610
     },
     TaskId = 30405
   },
@@ -7791,17 +8193,17 @@ return ReadOnly("SkillEffects", {
   },
   [30408] = {
     TargetFilter = "BossOnline_Skill04Cylinder1",
-    TaskEffects = T.RT_546,
+    TaskEffects = T.RT_612,
     TaskId = 30408
   },
   [30409] = {
     TargetFilter = "BossOnline_Skill05Damage",
-    TaskEffects = T.RT_547,
+    TaskEffects = T.RT_613,
     TaskId = 30409
   },
   [30410] = {
     TargetFilter = "BossOnline_Skill06Damage",
-    TaskEffects = T.RT_547,
+    TaskEffects = T.RT_613,
     TaskId = 30410
   },
   [30411] = {
@@ -7825,7 +8227,7 @@ return ReadOnly("SkillEffects", {
   },
   [30413] = {
     TargetFilter = "BossOnline_Skill07Damage",
-    TaskEffects = T.RT_553,
+    TaskEffects = T.RT_619,
     TaskId = 30413
   },
   [30414] = {
@@ -7842,7 +8244,7 @@ return ReadOnly("SkillEffects", {
   },
   [30415] = {
     TargetFilter = "Mon_Sphere_50_360",
-    TaskEffects = T.RT_554,
+    TaskEffects = T.RT_620,
     TaskId = 30415
   },
   [30416] = {
@@ -7882,7 +8284,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 30418
   },
   [30419] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TaskEffects = {
       [1] = {
         CreatureId = 30404,
@@ -7894,7 +8296,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 30419
   },
   [30420] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TaskEffects = {
       [1] = {
         CreatureId = 30404,
@@ -7955,13 +8357,13 @@ return ReadOnly("SkillEffects", {
   [30425] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_552,
-      [2] = T.RT_556
+      [1] = T.RT_618,
+      [2] = T.RT_621
     },
     TaskId = 30425
   },
   [30426] = {
-    TaskEffects = T.RT_558,
+    TaskEffects = T.RT_623,
     TaskId = 30426
   },
   [30427] = {
@@ -8020,7 +8422,7 @@ return ReadOnly("SkillEffects", {
   },
   [30430] = {
     TargetFilter = "BossOnline_Skill10Damage",
-    TaskEffects = T.RT_547,
+    TaskEffects = T.RT_613,
     TaskId = 30430
   },
   [30431] = {
@@ -8038,7 +8440,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 30431
   },
   [30432] = {
-    NotifyName = T.RT_559,
+    NotifyName = T.RT_624,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -8135,7 +8537,7 @@ return ReadOnly("SkillEffects", {
   },
   [30438] = {
     TargetFilter = "BossOnline_Skill02Cylinder1",
-    TaskEffects = T.RT_546,
+    TaskEffects = T.RT_612,
     TaskId = 30438
   },
   [30439] = {
@@ -8264,28 +8666,28 @@ return ReadOnly("SkillEffects", {
   },
   [30447] = {
     TargetFilter = "Mon_SPTarget01",
-    TaskEffects = T.RT_561,
+    TaskEffects = T.RT_626,
     TaskId = 30447
   },
   [30448] = {
     TargetFilter = "Mon_SPTarget02",
-    TaskEffects = T.RT_563,
+    TaskEffects = T.RT_628,
     TaskId = 30448
   },
   [30449] = {
     TargetFilter = "Mon_SPTarget03",
-    TaskEffects = T.RT_561,
+    TaskEffects = T.RT_626,
     TaskId = 30449
   },
   [30450] = {
     TargetFilter = "Mon_SPTarget04",
-    TaskEffects = T.RT_563,
+    TaskEffects = T.RT_628,
     TaskId = 30450
   },
   [30451] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossOnline_Skill12Cylinder1",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30451
   },
   [30452] = {
@@ -8333,12 +8735,12 @@ return ReadOnly("SkillEffects", {
   },
   [30453] = {
     TargetFilter = "BossOnline_Skill13Cylinder1",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30453
   },
   [30454] = {
     TargetFilter = "BossOnline_Skill13Cylinder2",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30454
   },
   [30455] = {
@@ -8356,21 +8758,21 @@ return ReadOnly("SkillEffects", {
   [30456] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossOnline_Skill15Cylinder1",
-    TaskEffects = T.RT_565,
+    TaskEffects = T.RT_630,
     TaskId = 30456
   },
   [30457] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossOnline_Skill16Cylinder1",
-    TaskEffects = T.RT_565,
+    TaskEffects = T.RT_630,
     TaskId = 30457
   },
   [30458] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossOnline_Skill16Cylinder1",
     TaskEffects = {
-      [1] = T.RT_545,
-      [2] = T.RT_544,
+      [1] = T.RT_611,
+      [2] = T.RT_610,
       [3] = T.RT_10
     },
     TaskId = 30458
@@ -8378,8 +8780,8 @@ return ReadOnly("SkillEffects", {
   [30459] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_566,
-      [2] = T.RT_567
+      [1] = T.RT_631,
+      [2] = T.RT_632
     },
     TaskId = 30459
   },
@@ -8418,12 +8820,12 @@ return ReadOnly("SkillEffects", {
   },
   [30463] = {
     TargetFilter = "Mon_Cylinder_300_40_360",
-    TaskEffects = T.RT_561,
+    TaskEffects = T.RT_626,
     TaskId = 30463
   },
   [30464] = {
     TargetFilter = "Mon_Cylinder_300_40_360",
-    TaskEffects = T.RT_563,
+    TaskEffects = T.RT_628,
     TaskId = 30464
   },
   [30465] = {
@@ -8622,7 +9024,7 @@ return ReadOnly("SkillEffects", {
         Function = "Heal",
         Rate = 0.001
       },
-      [2] = T.RT_568
+      [2] = T.RT_633
     },
     TaskId = 30470
   },
@@ -8711,31 +9113,31 @@ return ReadOnly("SkillEffects", {
   [30479] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossOnline_Skill12Cylinder2",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30479
   },
   [30480] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossOnline_Skill12Cylinder3",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30480
   },
   [30481] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossOnline_Skill12Cylinder4",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30481
   },
   [30482] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossOnline_Skill12Cylinder5",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30482
   },
   [30483] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossOnline_Skill12Cylinder6",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30483
   },
   [30484] = {
@@ -8794,30 +9196,30 @@ return ReadOnly("SkillEffects", {
   },
   [30488] = {
     TargetFilter = "Mon_Sphere_150_360",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30488
   },
   [30489] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossOnline_Skill14SPTarget01",
-    TaskEffects = T.RT_551,
+    TaskEffects = T.RT_617,
     TaskId = 30489
   },
   [30490] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossOnline_Skill14SPTarget02",
-    TaskEffects = T.RT_551,
+    TaskEffects = T.RT_617,
     TaskId = 30490
   },
   [30491] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossOnline_Skill14SPTarget03",
-    TaskEffects = T.RT_551,
+    TaskEffects = T.RT_617,
     TaskId = 30491
   },
   [30492] = {
     TargetFilter = "BossOnline_Skill14Cylinder1",
-    TaskEffects = T.RT_564,
+    TaskEffects = T.RT_629,
     TaskId = 30492
   },
   [30493] = {
@@ -8852,13 +9254,13 @@ return ReadOnly("SkillEffects", {
   [30496] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossOnline_Skill18Cylinder1",
-    TaskEffects = T.RT_569,
+    TaskEffects = T.RT_634,
     TaskId = 30496
   },
   [30497] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossOnline_Skill19Cylinder1",
-    TaskEffects = T.RT_569,
+    TaskEffects = T.RT_634,
     TaskId = 30497
   },
   [30498] = {
@@ -8906,13 +9308,13 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_607,
+      [1] = T.RT_690,
       [2] = {
         Delay = 0.4,
         FXId = 4012,
         Function = "PlayFX"
       },
-      [3] = T.RT_608,
+      [3] = T.RT_691,
       [4] = {
         BuffType = 100,
         Delay = 0.4,
@@ -9003,7 +9405,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 10
       },
-      [2] = T.RT_633,
+      [2] = T.RT_716,
       [3] = {
         BaseChar = "Target",
         Delay = 0.4,
@@ -9031,7 +9433,7 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "AlmostAllFrd",
     TaskEffects = {
-      [1] = T.RT_634,
+      [1] = T.RT_717,
       [2] = {
         BaseChar = "Target",
         Delay = 0.4,
@@ -9061,7 +9463,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         DamageType = "Light",
         Delay = 0.4,
         Function = "Damage",
@@ -9106,7 +9508,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         Delay = 0.4,
         Function = "Damage",
         Rate = "#1"
@@ -9198,13 +9600,13 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_607,
+      [1] = T.RT_690,
       [2] = {
         Delay = 0.4,
         FXId = 4112,
         Function = "PlayFX"
       },
-      [3] = T.RT_608,
+      [3] = T.RT_691,
       [4] = {
         BuffId = 411,
         Delay = 0.4,
@@ -9310,7 +9712,7 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "AlmostAllFrd",
     TaskEffects = {
-      [1] = T.RT_633,
+      [1] = T.RT_716,
       [2] = {
         Delay = 0.4,
         Function = "AddSp",
@@ -9349,7 +9751,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 15
       },
-      [2] = T.RT_634
+      [2] = T.RT_717
     },
     TaskId = 41501
   },
@@ -9372,7 +9774,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         DamageType = "Light",
         Delay = 0.5,
         Function = "Damage",
@@ -9403,17 +9805,17 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 41700,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_672
+        Rotation = T.RT_755
       },
       [2] = {
         CreatureId = 41700,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_673
+        Rotation = T.RT_756
       },
       [3] = {
         CreatureId = 41700,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_674
+        Rotation = T.RT_757
       }
     },
     TaskId = 41700
@@ -9424,12 +9826,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_305,
-      [3] = T.RT_675
+      [2] = T.RT_344,
+      [3] = T.RT_758
     },
     TaskId = 41701
   },
@@ -9448,7 +9850,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         DamageType = "Dark",
         Function = "Damage",
         Rate = "#1"
@@ -9529,13 +9931,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         DamageType = "Fire",
         Function = "Damage",
         Rate = "#1"
       },
       [2] = {FXId = 4132, Function = "PlayFX"},
-      [3] = T.RT_84
+      [3] = T.RT_83
     },
     TaskId = 42301
   },
@@ -9565,7 +9967,7 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "AlmostAllFrd",
     TaskEffects = {
-      [1] = T.RT_89,
+      [1] = T.RT_88,
       [2] = {
         BuffId = 424,
         Function = "AddBuff",
@@ -9625,13 +10027,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         DamageType = "Light",
         Function = "Damage",
         Rate = "#1"
       },
       [2] = {FXId = 4162, Function = "PlayFX"},
-      [3] = T.RT_84
+      [3] = T.RT_83
     },
     TaskId = 42601
   },
@@ -9680,7 +10082,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 60100,
         Function = "CreateSkillCreature",
-        Location = T.RT_769
+        Location = T.RT_852
       }
     },
     TaskId = 60100
@@ -9688,9 +10090,9 @@ return ReadOnly("SkillEffects", {
   [60101] = {
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_770,
-      [2] = T.RT_771,
-      [3] = T.RT_772
+      [1] = T.RT_853,
+      [2] = T.RT_854,
+      [3] = T.RT_855
     },
     TaskId = 60101
   },
@@ -9700,7 +10102,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 60102,
         Function = "CreateSkillCreature",
-        Location = T.RT_769
+        Location = T.RT_852
       }
     },
     TaskId = 60102
@@ -9708,9 +10110,9 @@ return ReadOnly("SkillEffects", {
   [60103] = {
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_773,
-      [2] = T.RT_771,
-      [3] = T.RT_772
+      [1] = T.RT_856,
+      [2] = T.RT_854,
+      [3] = T.RT_855
     },
     TaskId = 60103
   },
@@ -9727,25 +10129,25 @@ return ReadOnly("SkillEffects", {
   },
   [60105] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_375,
+    TaskEffects = T.RT_421,
     TaskId = 60105
   },
   [60200] = {
-    TaskEffects = T.RT_791,
+    TaskEffects = T.RT_874,
     TaskId = 60200
   },
   [60201] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_792,
-      [2] = T.RT_793,
-      [3] = T.RT_794,
-      [4] = T.RT_795
+      [1] = T.RT_875,
+      [2] = T.RT_876,
+      [3] = T.RT_877,
+      [4] = T.RT_878
     },
     TaskId = 60201
   },
   [60202] = {
-    TaskEffects = T.RT_797,
+    TaskEffects = T.RT_880,
     TaskId = 60202
   },
   [60203] = {
@@ -9753,13 +10155,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_606,
+        DamageTag = T.RT_689,
         Function = "Damage",
         Rate = 10
       },
-      [2] = T.RT_793,
-      [3] = T.RT_794,
-      [4] = T.RT_795
+      [2] = T.RT_876,
+      [3] = T.RT_877,
+      [4] = T.RT_878
     },
     TaskId = 60203
   },
@@ -9780,11 +10182,11 @@ return ReadOnly("SkillEffects", {
     TaskId = 60204
   },
   [60205] = {
-    TaskEffects = T.RT_791,
+    TaskEffects = T.RT_874,
     TaskId = 60205
   },
   [60206] = {
-    TaskEffects = T.RT_797,
+    TaskEffects = T.RT_880,
     TaskId = 60206
   },
   [60300] = {
@@ -9799,17 +10201,17 @@ return ReadOnly("SkillEffects", {
   },
   [60301] = {
     TaskEffects = {
-      [1] = T.RT_798,
-      [2] = T.RT_798,
-      [3] = T.RT_798
+      [1] = T.RT_881,
+      [2] = T.RT_881,
+      [3] = T.RT_881
     },
     TaskId = 60301
   },
   [60302] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_792,
-      [2] = T.RT_273,
+      [1] = T.RT_875,
+      [2] = T.RT_294,
       [3] = {Function = "PlaySE", SEId = 628}
     },
     TaskId = 60302
@@ -9826,9 +10228,9 @@ return ReadOnly("SkillEffects", {
   },
   [60304] = {
     TaskEffects = {
-      [1] = T.RT_799,
-      [2] = T.RT_799,
-      [3] = T.RT_799
+      [1] = T.RT_882,
+      [2] = T.RT_882,
+      [3] = T.RT_882
     },
     TaskId = 60304
   },
@@ -9846,20 +10248,20 @@ return ReadOnly("SkillEffects", {
   [60400] = {
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_770,
+      [1] = T.RT_853,
       [2] = {FXId = 6041, Function = "PlayFX"},
-      [3] = T.RT_800,
-      [4] = T.RT_801
+      [3] = T.RT_883,
+      [4] = T.RT_884
     },
     TaskId = 60400
   },
   [60401] = {
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_773,
+      [1] = T.RT_856,
       [2] = {FXId = 6043, Function = "PlayFX"},
-      [3] = T.RT_800,
-      [4] = T.RT_801
+      [3] = T.RT_883,
+      [4] = T.RT_884
     },
     TaskId = 60401
   },
@@ -9880,17 +10282,17 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 60500,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_672
+        Rotation = T.RT_755
       },
       [2] = {
         CreatureId = 60500,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_673
+        Rotation = T.RT_756
       },
       [3] = {
         CreatureId = 60500,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_674
+        Rotation = T.RT_757
       }
     },
     TaskId = 60500
@@ -9898,7 +10300,7 @@ return ReadOnly("SkillEffects", {
   [60501] = {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Char_Sphere_Middle",
-    TaskEffects = T.RT_803,
+    TaskEffects = T.RT_886,
     TaskId = 60501
   },
   [60600] = {
@@ -9936,7 +10338,7 @@ return ReadOnly("SkillEffects", {
   [60601] = {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Char_Sphere_Middle",
-    TaskEffects = T.RT_803,
+    TaskEffects = T.RT_886,
     TaskId = 60601
   },
   [61000] = {
@@ -9954,8 +10356,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 90001,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_610
+      [2] = T.RT_95,
+      [3] = T.RT_693
     },
     TaskId = 90001
   },
@@ -9969,9 +10371,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 17
       },
-      [2] = T.RT_611,
-      [3] = T.RT_612,
-      [4] = T.RT_189
+      [2] = T.RT_694,
+      [3] = T.RT_695,
+      [4] = T.RT_188
     },
     TaskId = 90002
   },
@@ -9984,9 +10386,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 17
       },
-      [2] = T.RT_613,
-      [3] = T.RT_612,
-      [4] = T.RT_189
+      [2] = T.RT_696,
+      [3] = T.RT_695,
+      [4] = T.RT_188
     },
     TaskId = 90003
   },
@@ -9996,8 +10398,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 90002,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_609
+      [2] = T.RT_95,
+      [3] = T.RT_692
     },
     TaskId = 90004
   },
@@ -10010,14 +10412,14 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 1.7
       },
-      [2] = T.RT_615,
-      [3] = T.RT_616
+      [2] = T.RT_698,
+      [3] = T.RT_699
     },
     TaskId = 90005
   },
   [90006] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_617,
+    TaskEffects = T.RT_700,
     TaskId = 90006
   },
   [90007] = {
@@ -10037,8 +10439,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 90011,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_610
+      [2] = T.RT_95,
+      [3] = T.RT_693
     },
     TaskId = 90011
   },
@@ -10046,10 +10448,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_1464,
-      [2] = T.RT_611,
-      [3] = T.RT_612,
-      [4] = T.RT_189
+      [1] = T.RT_1549,
+      [2] = T.RT_694,
+      [3] = T.RT_695,
+      [4] = T.RT_188
     },
     TaskId = 90012
   },
@@ -10057,15 +10459,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_1464,
-      [2] = T.RT_613,
-      [3] = T.RT_612,
-      [4] = T.RT_189
+      [1] = T.RT_1549,
+      [2] = T.RT_696,
+      [3] = T.RT_695,
+      [4] = T.RT_188
     },
     TaskId = 90013
   },
   [90014] = {
-    TaskEffects = T.RT_1466,
+    TaskEffects = T.RT_1551,
     TaskId = 90014
   },
   [90015] = {
@@ -10076,14 +10478,14 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Value = 20
       },
-      [2] = T.RT_615,
-      [3] = T.RT_616
+      [2] = T.RT_698,
+      [3] = T.RT_699
     },
     TaskId = 90015
   },
   [90016] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_617,
+    TaskEffects = T.RT_700,
     TaskId = 90016
   },
   [90017] = {
@@ -10103,8 +10505,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 90021,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_610,
+      [2] = T.RT_95,
+      [3] = T.RT_693,
       [4] = {
         CreatureId = 90022,
         Function = "CreateSkillCreature"
@@ -10116,14 +10518,14 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_1469,
+      [1] = T.RT_1554,
       [2] = {
         FXId = 90006,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_441,
-      [4] = T.RT_189
+      [3] = T.RT_498,
+      [4] = T.RT_188
     },
     TaskId = 90022
   },
@@ -10131,39 +10533,39 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_1469,
+      [1] = T.RT_1554,
       [2] = {
         FXId = 90006,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_441,
-      [4] = T.RT_189
+      [3] = T.RT_498,
+      [4] = T.RT_188
     },
     TaskId = 90023
   },
   [90024] = {
-    TaskEffects = T.RT_1466,
+    TaskEffects = T.RT_1551,
     TaskId = 90024
   },
   [90025] = {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {
-        DamageTag = T.RT_1468,
+        DamageTag = T.RT_1553,
         DamageType = "Default",
         Function = "Damage",
         Rate = 0.175
       },
-      [2] = T.RT_615,
-      [3] = T.RT_616
+      [2] = T.RT_698,
+      [3] = T.RT_699
     },
     TaskId = 90025
   },
   [90026] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_617,
+    TaskEffects = T.RT_700,
     TaskId = 90026
   },
   [90027] = {
@@ -10183,21 +10585,21 @@ return ReadOnly("SkillEffects", {
         CreatureId = 90031,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_610
+      [2] = T.RT_95,
+      [3] = T.RT_693
     },
     TaskId = 90031
   },
   [90032] = {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_1473,
+    TaskEffects = T.RT_1558,
     TaskId = 90032
   },
   [90033] = {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_1473,
+    TaskEffects = T.RT_1558,
     TaskId = 90033
   },
   [90034] = {
@@ -10206,8 +10608,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 90032,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
+      [2] = T.RT_71,
+      [3] = T.RT_95,
       [4] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -10220,10 +10622,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_1474,
-      [2] = T.RT_411,
-      [3] = T.RT_189,
-      [4] = T.RT_406
+      [1] = T.RT_1559,
+      [2] = T.RT_460,
+      [3] = T.RT_188,
+      [4] = T.RT_455
     },
     TaskId = 90035
   },
@@ -10231,16 +10633,16 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_1474,
+      [1] = T.RT_1559,
       [2] = {
         FXId = 90007,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_411,
-      [4] = T.RT_189,
-      [5] = T.RT_406
+      [3] = T.RT_460,
+      [4] = T.RT_188,
+      [5] = T.RT_455
     },
     TaskId = 90036
   },
@@ -10254,8 +10656,8 @@ return ReadOnly("SkillEffects", {
   [90038] = {
     TargetFilter = "Char_Sphere_Xlarge",
     TaskEffects = {
-      [1] = T.RT_1475,
-      [2] = T.RT_1475,
+      [1] = T.RT_1560,
+      [2] = T.RT_1560,
       [3] = {
         Function = "PlaySE",
         SEId = 2043,
@@ -10268,10 +10670,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_1474,
-      [2] = T.RT_1472,
-      [3] = T.RT_422,
-      [4] = T.RT_189
+      [1] = T.RT_1559,
+      [2] = T.RT_1557,
+      [3] = T.RT_471,
+      [4] = T.RT_188
     },
     TaskId = 90039
   },
@@ -10280,7 +10682,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_202,
+    TaskEffects = T.RT_201,
     TaskId = 110111
   },
   [110112] = {
@@ -10288,7 +10690,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_202,
+    TaskEffects = T.RT_201,
     TaskId = 110112
   },
   [110113] = {
@@ -10296,7 +10698,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_12,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_202,
+    TaskEffects = T.RT_201,
     TaskId = 110113
   },
   [110114] = {
@@ -10305,15 +10707,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_199,
+      [1] = T.RT_197,
+      [2] = T.RT_198,
       [3] = {
         BossValue = 29,
         CauseHit = "HitFly_XY600Z400_F",
         Function = "CutToughness",
         Value = 25
       },
-      [4] = T.RT_201
+      [4] = T.RT_200
     },
     TaskId = 110114
   },
@@ -10338,8 +10740,8 @@ return ReadOnly("SkillEffects", {
         ATKBase = "ATK_Ultra",
         CreatureId = 110141,
         Function = "CreateSkillCreature",
-        Location = T.RT_203,
-        Rotation = T.RT_203
+        Location = T.RT_202,
+        Rotation = T.RT_202
       }
     },
     TaskId = 110122
@@ -10359,16 +10761,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_199,
+      [1] = T.RT_204,
+      [2] = T.RT_198,
       [3] = {
         BossValue = 15,
         CauseHit = "HitFly_XY400Z400_F",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_77,
-      [5] = T.RT_201
+      [4] = T.RT_76,
+      [5] = T.RT_200
     },
     TaskId = 110141
   },
@@ -10379,16 +10781,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_199,
+      [1] = T.RT_204,
+      [2] = T.RT_198,
       [3] = {
         BossValue = 20,
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_77,
-      [5] = T.RT_201
+      [4] = T.RT_76,
+      [5] = T.RT_200
     },
     TaskId = 110142
   },
@@ -10399,16 +10801,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_199,
+      [1] = T.RT_204,
+      [2] = T.RT_198,
       [3] = {
         BossValue = 25,
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 25
       },
-      [4] = T.RT_77,
-      [5] = T.RT_201
+      [4] = T.RT_76,
+      [5] = T.RT_200
     },
     TaskId = 110143
   },
@@ -10419,16 +10821,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_199,
+      [1] = T.RT_204,
+      [2] = T.RT_198,
       [3] = {
         BossValue = 30,
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 30
       },
-      [4] = T.RT_77,
-      [5] = T.RT_201
+      [4] = T.RT_76,
+      [5] = T.RT_200
     },
     TaskId = 110144
   },
@@ -10439,16 +10841,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_199,
+      [1] = T.RT_204,
+      [2] = T.RT_198,
       [3] = {
         BossValue = 35,
         CauseHit = "HitFly_XY400Z300_F",
         Function = "CutToughness",
         Value = 40
       },
-      [4] = T.RT_77,
-      [5] = T.RT_201
+      [4] = T.RT_76,
+      [5] = T.RT_200
     },
     TaskId = 110145
   },
@@ -10456,7 +10858,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_208
+      [1] = T.RT_207
     },
     TaskId = 110146
   },
@@ -10464,7 +10866,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_211
+      [1] = T.RT_210
     },
     TaskId = 110147
   },
@@ -10472,7 +10874,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_214
+      [1] = T.RT_213
     },
     TaskId = 110148
   },
@@ -10480,7 +10882,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_216
+      [1] = T.RT_215
     },
     TaskId = 110149
   },
@@ -10488,7 +10890,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_217
+      [1] = T.RT_216
     },
     TaskId = 110150
   },
@@ -10496,15 +10898,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_218,
+      [1] = T.RT_204,
+      [2] = T.RT_217,
       [3] = {
         BossValue = 27,
         CauseHit = "HitFly_XY400Z400_F",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_219
+      [4] = T.RT_218
     },
     TaskId = 110151
   },
@@ -10512,15 +10914,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_218,
+      [1] = T.RT_204,
+      [2] = T.RT_217,
       [3] = {
         BossValue = 32,
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_219
+      [4] = T.RT_218
     },
     TaskId = 110152
   },
@@ -10528,15 +10930,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_218,
+      [1] = T.RT_204,
+      [2] = T.RT_217,
       [3] = {
         BossValue = 37,
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_219
+      [4] = T.RT_218
     },
     TaskId = 110153
   },
@@ -10544,15 +10946,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_218,
+      [1] = T.RT_204,
+      [2] = T.RT_217,
       [3] = {
         BossValue = 42,
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_219
+      [4] = T.RT_218
     },
     TaskId = 110154
   },
@@ -10560,15 +10962,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_205,
-      [2] = T.RT_218,
+      [1] = T.RT_204,
+      [2] = T.RT_217,
       [3] = {
         BossValue = 47,
         CauseHit = "HitFly_XY400Z300_F",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_219
+      [4] = T.RT_218
     },
     TaskId = 110155
   },
@@ -10576,15 +10978,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_208,
+      [1] = T.RT_207,
       [2] = {
         ATKBase = "ATK_Ultra",
         Condition = 110102,
         CreatureId = 110141,
         Delay = 0.2,
         Function = "CreateSkillCreature",
-        Location = T.RT_206,
-        Rotation = T.RT_207
+        Location = T.RT_205,
+        Rotation = T.RT_206
       }
     },
     TaskId = 110161
@@ -10593,15 +10995,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_211,
+      [1] = T.RT_210,
       [2] = {
         ATKBase = "ATK_Ultra",
         Condition = 110102,
         CreatureId = 110142,
         Delay = 0.2,
         Function = "CreateSkillCreature",
-        Location = T.RT_209,
-        Rotation = T.RT_210
+        Location = T.RT_208,
+        Rotation = T.RT_209
       }
     },
     TaskId = 110162
@@ -10610,15 +11012,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_214,
+      [1] = T.RT_213,
       [2] = {
         ATKBase = "ATK_Ultra",
         Condition = 110102,
         CreatureId = 110143,
         Delay = 0.2,
         Function = "CreateSkillCreature",
-        Location = T.RT_212,
-        Rotation = T.RT_213
+        Location = T.RT_211,
+        Rotation = T.RT_212
       }
     },
     TaskId = 110163
@@ -10627,15 +11029,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_216,
+      [1] = T.RT_215,
       [2] = {
         ATKBase = "ATK_Ultra",
         Condition = 110102,
         CreatureId = 110144,
         Delay = 0.2,
         Function = "CreateSkillCreature",
-        Location = T.RT_203,
-        Rotation = T.RT_215
+        Location = T.RT_202,
+        Rotation = T.RT_214
       }
     },
     TaskId = 110164
@@ -10644,15 +11046,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Heitao_Skill02_Search",
     TaskEffects = {
-      [1] = T.RT_217,
+      [1] = T.RT_216,
       [2] = {
         ATKBase = "ATK_Ultra",
         Condition = 110102,
         CreatureId = 110145,
         Delay = 0.2,
         Function = "CreateSkillCreature",
-        Location = T.RT_209,
-        Rotation = T.RT_129
+        Location = T.RT_208,
+        Rotation = T.RT_128
       }
     },
     TaskId = 110165
@@ -10681,10 +11083,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_221,
+      [1] = T.RT_220,
       [2] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_220,
+        DamageTag = T.RT_219,
         Delay = 0.05,
         Function = "Damage",
         Rate = "#2"
@@ -10700,7 +11102,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         MaxHitFXNum = 8
       },
-      [5] = T.RT_222
+      [5] = T.RT_221
     },
     TaskId = 110211
   },
@@ -10710,14 +11112,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Fuluo_Skill01_Long",
     TaskEffects = {
-      [1] = T.RT_221,
+      [1] = T.RT_220,
       [2] = {
         BossValue = 14,
         CauseHit = "HitFly_XY800Z400_F",
         Function = "CutToughness",
         Value = 25
       },
-      [3] = T.RT_223,
+      [3] = T.RT_222,
       [4] = {Function = "PlaySE", SEId = 110205}
     },
     TaskId = 110212
@@ -10743,38 +11145,39 @@ return ReadOnly("SkillEffects", {
     TaskId = 110213
   },
   [110214] = {
+    DNASeasonAffixReplaceEffect = {
+      [110201] = 110261
+    },
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = {
-        CreatureId = 110201,
-        Function = "CreateSkillCreature",
-        Location = T.RT_224
-      },
+      [1] = T.RT_224,
       [2] = T.RT_225
     },
     TaskId = 110214
   },
   [110215] = {
+    DNASeasonAffixReplaceEffect = {
+      [110201] = 110262
+    },
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = {
-        CreatureId = 110211,
-        Function = "CreateSkillCreature",
-        Location = T.RT_224
-      },
+      [1] = T.RT_226,
       [2] = T.RT_225
     },
     TaskId = 110215
   },
   [110216] = {
     AllowSkillRangeModify = true,
+    DNASeasonAffixReplaceEffect = {
+      [110201] = 110264
+    },
     HatredIncrement = 40,
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_221,
-      [2] = T.RT_223,
-      [3] = T.RT_222
+      [1] = T.RT_220,
+      [2] = T.RT_222,
+      [3] = T.RT_221
     },
     TaskId = 110216
   },
@@ -10784,7 +11187,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 110212,
         Function = "CreateSkillCreature",
-        Location = T.RT_226
+        Location = T.RT_227
       }
     },
     TaskId = 110217
@@ -10795,7 +11198,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 110213,
         Function = "CreateSkillCreature",
-        Location = T.RT_226
+        Location = T.RT_227
       }
     },
     TaskId = 110218
@@ -10889,8 +11292,8 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_221,
-      [2] = T.RT_87,
+      [1] = T.RT_220,
+      [2] = T.RT_86,
       [3] = {
         BossValue = 15,
         CauseHit = "LightHit",
@@ -10922,7 +11325,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_227,
+        DamageTag = T.RT_228,
         DamageType = "Dark",
         Function = "Damage",
         Rate = "#1"
@@ -10933,7 +11336,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 25
       },
-      [3] = T.RT_228,
+      [3] = T.RT_229,
       [4] = {
         CanBeScaled = true,
         Condition = 110201,
@@ -10941,7 +11344,7 @@ return ReadOnly("SkillEffects", {
         FXId = 110204,
         Function = "PlayFX"
       },
-      [5] = T.RT_222
+      [5] = T.RT_221
     },
     TaskId = 110251
   },
@@ -10949,12 +11352,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = {
-        Function = "ExecutePassiveFunction",
-        FunctionName = "ClearComboCount",
-        OnlyOwnerSkill = 1,
-        PassiveEffectId = 102
-      },
+      [1] = T.RT_230,
       [2] = {
         Function = "ExecutePassiveFunction",
         FunctionName = "HeavyAttackEnd",
@@ -10965,7 +11363,9 @@ return ReadOnly("SkillEffects", {
     TaskId = 110252
   },
   [110253] = {
-    AllowSkillRangeModify = true,
+    DNASeasonAffixReplaceEffect = {
+      [110201] = 110263
+    },
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -10975,78 +11375,12 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = -1
       },
-      [2] = {
-        CreatureId = 110214,
-        Function = "CreateSkillCreature",
-        Location = {
-          0,
-          300,
-          80
-        },
-        Rotation = T.RT_209
-      },
-      [3] = {
-        CreatureId = 110214,
-        Function = "CreateSkillCreature",
-        Location = {
-          176,
-          -242,
-          80
-        },
-        Rotation = {
-          0,
-          144,
-          0
-        }
-      },
-      [4] = {
-        CreatureId = 110214,
-        Function = "CreateSkillCreature",
-        Location = {
-          -176,
-          -242,
-          80
-        },
-        Rotation = {
-          0,
-          -144,
-          0
-        }
-      },
-      [5] = {
-        CreatureId = 110214,
-        Function = "CreateSkillCreature",
-        Location = {
-          285,
-          92,
-          80
-        },
-        Rotation = {
-          0,
-          72,
-          0
-        }
-      },
-      [6] = {
-        CreatureId = 110214,
-        Function = "CreateSkillCreature",
-        Location = {
-          -285,
-          92,
-          80
-        },
-        Rotation = {
-          0,
-          -72,
-          0
-        }
-      },
-      [7] = {
-        Delay = 0.2,
-        FeedbackPath = "FE_Loop_Light",
-        Function = "PlayForceFeedback",
-        Tag = "Bonus"
-      }
+      [2] = T.RT_232,
+      [3] = T.RT_235,
+      [4] = T.RT_238,
+      [5] = T.RT_241,
+      [6] = T.RT_244,
+      [7] = T.RT_245
     },
     TaskId = 110253
   },
@@ -11064,19 +11398,101 @@ return ReadOnly("SkillEffects", {
     },
     TaskId = 110254
   },
+  [110261] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = T.RT_224,
+      [2] = T.RT_246
+    },
+    TaskId = 110261
+  },
+  [110262] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = T.RT_226,
+      [2] = T.RT_246
+    },
+    TaskId = 110262
+  },
+  [110263] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffCount = 5,
+        BuffId = 110221,
+        Condition = 71,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [2] = T.RT_232,
+      [3] = T.RT_235,
+      [4] = T.RT_238,
+      [5] = T.RT_241,
+      [6] = T.RT_244,
+      [7] = T.RT_245
+    },
+    TaskId = 110263
+  },
+  [110264] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    SkillEffectSourceFlag = "RootSource",
+    TargetFilter = "Char_Cylinder_Small",
+    TaskEffects = {
+      [1] = T.RT_220,
+      [2] = T.RT_222,
+      [3] = T.RT_221,
+      [4] = {
+        Condition = 110212,
+        EffectIds = {110265},
+        Function = "Executeskilleffect",
+        Skill = 110201
+      }
+    },
+    TaskId = 110264
+  },
+  [110265] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {ComboCount = 9, Function = "HitCount"}
+    },
+    TaskId = 110265
+  },
+  [110266] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        EffectIds = {110267},
+        Function = "Executeskilleffect",
+        Skill = 110201
+      }
+    },
+    TaskId = 110266
+  },
+  [110267] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 110201,
+        Function = "AddBuff",
+        LastTime = -1
+      }
+    },
+    TaskId = 110267
+  },
   [110311] = {
     AllowSkillRangeModify = true,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle120",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 25,
         CauseHit = "LightHit",
         Function = "CutToughness",
         Value = 25
       },
-      [3] = T.RT_229,
+      [3] = T.RT_247,
       [4] = {
         BuffCount = 5,
         BuffId = 110301,
@@ -11101,8 +11517,8 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 5
       },
-      [2] = T.RT_230,
-      [3] = T.RT_231
+      [2] = T.RT_248,
+      [3] = T.RT_249
     },
     TaskId = 110312
   },
@@ -11126,14 +11542,9 @@ return ReadOnly("SkillEffects", {
   [110314] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = {
-        BossValue = 25,
-        CauseHit = "HitFly_XY1000Z300_F",
-        Function = "CutToughness",
-        Value = 25
-      },
-      [3] = T.RT_229,
+      [1] = T.RT_197,
+      [2] = T.RT_250,
+      [3] = T.RT_247,
       [4] = {Function = "PlaySE", SEId = 110305}
     },
     TaskId = 110314
@@ -11147,8 +11558,8 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 5
       },
-      [2] = T.RT_230,
-      [3] = T.RT_231
+      [2] = T.RT_248,
+      [3] = T.RT_249
     },
     TaskId = 110315
   },
@@ -11217,13 +11628,60 @@ return ReadOnly("SkillEffects", {
     },
     TaskId = 110324
   },
+  [110325] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 110302,
+        Function = "CreateSkillCreature",
+        Location = {
+          0,
+          0,
+          500
+        }
+      },
+      [2] = {
+        Function = "AddSecondSp",
+        SpChange = 180
+      }
+    },
+    TaskId = 110325
+  },
+  [110326] = {
+    HatredIncrement = 40,
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_251,
+      [2] = T.RT_250,
+      [3] = T.RT_247
+    },
+    TaskId = 110326
+  },
+  [110327] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_large",
+    TaskEffects = {
+      [1] = T.RT_251,
+      [2] = {
+        CanBeScaled = true,
+        FXId = 110326,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true
+      },
+      [3] = T.RT_252
+    },
+    TaskId = 110327
+  },
   [110331] = {
     AllowSkillRangeModify = true,
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         FXId = 110304,
         Function = "PlayFX",
@@ -11235,9 +11693,9 @@ return ReadOnly("SkillEffects", {
         IsFaceToChar = true,
         MaxHitFXNum = 3
       },
-      [3] = T.RT_233,
-      [4] = T.RT_72,
-      [5] = T.RT_234
+      [3] = T.RT_254,
+      [4] = T.RT_71,
+      [5] = T.RT_255
     },
     TaskId = 110331
   },
@@ -11247,17 +11705,17 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         FXId = 110304,
         Function = "PlayFX",
-        FxRotator = T.RT_59,
+        FxRotator = T.RT_58,
         IsFaceToChar = true,
         MaxHitFXNum = 3
       },
-      [3] = T.RT_233,
-      [4] = T.RT_72,
-      [5] = T.RT_234
+      [3] = T.RT_254,
+      [4] = T.RT_71,
+      [5] = T.RT_255
     },
     TaskId = 110332
   },
@@ -11267,15 +11725,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_236,
-      [2] = T.RT_237,
+      [1] = T.RT_257,
+      [2] = T.RT_258,
       [3] = {
         BossValue = 14,
         CauseHit = "LightHit_Tuosi",
         Function = "CutToughness",
         Value = 15
       },
-      [4] = T.RT_72,
+      [4] = T.RT_71,
       [5] = {
         BaseChar = "Self",
         Condition = 100,
@@ -11283,7 +11741,7 @@ return ReadOnly("SkillEffects", {
         FunctionName = "AddMspOnHit",
         PassiveEffectId = 110301
       },
-      [6] = T.RT_234
+      [6] = T.RT_255
     },
     TaskId = 110333
   },
@@ -11293,23 +11751,23 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_239,
-      [2] = T.RT_237,
+      [1] = T.RT_260,
+      [2] = T.RT_258,
       [3] = {
         BossValue = 49,
         CauseHit = "HitFly_XY800Z400_F",
         Function = "CutToughness",
         Value = 100
       },
-      [4] = T.RT_72,
+      [4] = T.RT_71,
       [5] = {Function = "PlaySE", SEId = 110307}
     },
     TaskId = 110334
   },
   [110341] = {
-    NotifyName = T.RT_240,
+    NotifyName = T.RT_261,
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 110341
   },
   [110342] = {
@@ -11318,15 +11776,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_239,
-      [2] = T.RT_237,
+      [1] = T.RT_260,
+      [2] = T.RT_258,
       [3] = {
         BossValue = 49,
         CauseHit = "HitFly_XY300Z800",
         Function = "CutToughness",
         Value = 50
       },
-      [4] = T.RT_72,
+      [4] = T.RT_71,
       [5] = {Function = "PlaySE", SEId = 110308}
     },
     TaskId = 110342
@@ -11354,8 +11812,8 @@ return ReadOnly("SkillEffects", {
         Function = "CreateRayCreature",
         RayEndLoc = true
       },
-      [4] = T.RT_72,
-      [5] = T.RT_96
+      [4] = T.RT_71,
+      [5] = T.RT_95
     },
     TaskId = 110351
   },
@@ -11404,7 +11862,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_236,
+      [1] = T.RT_257,
       [2] = {
         BossValue = 17,
         CauseHit = "LightHit",
@@ -11433,7 +11891,7 @@ return ReadOnly("SkillEffects", {
   [110356] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_241,
+      [1] = T.RT_262,
       [2] = {
         Function = "PlaySE",
         SEId = 110310,
@@ -11445,7 +11903,7 @@ return ReadOnly("SkillEffects", {
   [110357] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_241
+      [1] = T.RT_262
     },
     TaskId = 110357
   },
@@ -11470,7 +11928,7 @@ return ReadOnly("SkillEffects", {
   },
   [110413] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_243,
+    TaskEffects = T.RT_264,
     TaskId = 110413
   },
   [110414] = {
@@ -11492,7 +11950,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 110403,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_244
+      [2] = T.RT_265
     },
     TaskId = 110415
   },
@@ -11509,12 +11967,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = {
-        BaseAttr = "ATK_Char",
-        DamageTag = T.RT_40,
-        Function = "Damage",
-        Rate = 1
-      },
+      [1] = T.RT_251,
       [2] = {FXId = 160124, Function = "PlayFX"}
     },
     TaskId = 110421
@@ -11559,13 +12012,13 @@ return ReadOnly("SkillEffects", {
   [110431] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_246
+      [1] = T.RT_267
     },
     TaskId = 110431
   },
   [110432] = {
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_243,
+    TaskEffects = T.RT_264,
     TaskId = 110432
   },
   [110433] = {
@@ -11583,7 +12036,7 @@ return ReadOnly("SkillEffects", {
   [110434] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_246,
+      [1] = T.RT_267,
       [2] = {
         CreatureId = 110411,
         Function = "CreateSkillCreature",
@@ -11602,7 +12055,7 @@ return ReadOnly("SkillEffects", {
           0
         }
       },
-      [4] = T.RT_244
+      [4] = T.RT_265
     },
     TaskId = 110434
   },
@@ -11658,14 +12111,14 @@ return ReadOnly("SkillEffects", {
   [110444] = {
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_242,
+      [1] = T.RT_263,
       [2] = {
         Function = "GatherTargets",
         GatherSpeed = 1000,
-        LocationOffset = T.RT_94,
+        LocationOffset = T.RT_93,
         StopDistance = 50
       },
-      [3] = T.RT_39
+      [3] = T.RT_38
     },
     TaskId = 110444
   },
@@ -11688,7 +12141,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 35,
         CauseHit = "HitFly_XY600Z400_F",
@@ -11718,7 +12171,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 35,
         CauseHit = "HitFly_XY400Z400_F",
@@ -11726,7 +12179,7 @@ return ReadOnly("SkillEffects", {
         Value = 50
       },
       [3] = {FXId = 120102, Function = "PlayFX"},
-      [4] = T.RT_261
+      [4] = T.RT_282
     },
     TaskId = 120113
   },
@@ -11751,7 +12204,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.12
       },
-      [2] = T.RT_262
+      [2] = T.RT_283
     },
     TaskId = 120121
   },
@@ -11765,7 +12218,7 @@ return ReadOnly("SkillEffects", {
         Function = "Heal",
         Rate = 0.06
       },
-      [2] = T.RT_262
+      [2] = T.RT_283
     },
     TaskId = 120122
   },
@@ -11774,7 +12227,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 60,
         CauseHit = "HitFly_XY500Z300",
@@ -11783,7 +12236,7 @@ return ReadOnly("SkillEffects", {
       },
       [3] = {FXId = 120111, Function = "PlayFX"},
       [4] = {FXId = 120114, Function = "PlayFX"},
-      [5] = T.RT_261
+      [5] = T.RT_282
     },
     TaskId = 120123
   },
@@ -11810,11 +12263,11 @@ return ReadOnly("SkillEffects", {
       },
       [2] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_40,
+        DamageTag = T.RT_39,
         Function = "Damage",
         Rate = 10.5
       },
-      [3] = T.RT_261
+      [3] = T.RT_282
     },
     TaskId = 120125
   },
@@ -11834,20 +12287,20 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 60,
         CauseHit = "HitFly_XY500Z300",
         Function = "CutToughness",
         Value = 60
       },
-      [3] = T.RT_261
+      [3] = T.RT_282
     },
     TaskId = 120128
   },
   [120129] = {
     TargetFilter = "AlmostAllFrd",
-    TaskEffects = T.RT_174,
+    TaskEffects = T.RT_173,
     TaskId = 120129
   },
   [120130] = {
@@ -11925,7 +12378,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_263,
+        DamageTag = T.RT_284,
         Function = "Damage",
         Rate = "#1"
       },
@@ -11935,7 +12388,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 30
       },
-      [3] = T.RT_261
+      [3] = T.RT_282
     },
     TaskId = 120134
   },
@@ -11964,7 +12417,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Delay = 0.5,
-        EffectIds = T.RT_264,
+        EffectIds = T.RT_285,
         Function = "Executeskilleffect",
         Skill = 120103
       }
@@ -11976,7 +12429,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Delay = 0.33,
-        EffectIds = T.RT_264,
+        EffectIds = T.RT_285,
         Function = "Executeskilleffect",
         Skill = 120103
       }
@@ -11988,7 +12441,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Delay = 0.44,
-        EffectIds = T.RT_264,
+        EffectIds = T.RT_285,
         Function = "Executeskilleffect",
         Skill = 120103
       }
@@ -12000,7 +12453,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Delay = 0.48,
-        EffectIds = T.RT_264,
+        EffectIds = T.RT_285,
         Function = "Executeskilleffect",
         Skill = 120103
       }
@@ -12013,7 +12466,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_263,
+        DamageTag = T.RT_284,
         Function = "Damage",
         Rate = 9.42
       },
@@ -12023,7 +12476,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 20
       },
-      [3] = T.RT_261
+      [3] = T.RT_282
     },
     TaskId = 120141
   },
@@ -12044,15 +12497,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 11,
         CauseHit = "HitFly_XY1000Z300_F",
         Function = "CutToughness",
         Value = 15
       },
-      [3] = T.RT_62,
-      [4] = T.RT_265
+      [3] = T.RT_61,
+      [4] = T.RT_286
     },
     TaskId = 150111
   },
@@ -12061,16 +12514,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 28,
         CauseHit = "HitFly_XY800Z400_F",
         Function = "CutToughness",
         Value = 80
       },
-      [3] = T.RT_228,
-      [4] = T.RT_64,
-      [5] = T.RT_266
+      [3] = T.RT_229,
+      [4] = T.RT_63,
+      [5] = T.RT_287
     },
     TaskId = 150112
   },
@@ -12107,14 +12560,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Large240_InAir",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 50,
         CauseHit = "HitFly_XY800Z600_F",
         Function = "CutToughness",
         Value = 30
       },
-      [3] = T.RT_266
+      [3] = T.RT_287
     },
     TaskId = 150123
   },
@@ -12123,16 +12576,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_205,
+      [1] = T.RT_204,
       [2] = {
         BossValue = 42,
         CauseHit = "LightHit_100_F",
         Function = "CutToughness",
         Value = 25
       },
-      [3] = T.RT_160,
-      [4] = T.RT_161,
-      [5] = T.RT_265
+      [3] = T.RT_159,
+      [4] = T.RT_160,
+      [5] = T.RT_286
     },
     TaskId = 150131
   },
@@ -12141,16 +12594,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Rectangle_Small",
     TaskEffects = {
-      [1] = T.RT_205,
+      [1] = T.RT_204,
       [2] = {
         BossValue = 49,
         CauseHit = "LightHit_150_F",
         Function = "CutToughness",
         Value = 25
       },
-      [3] = T.RT_87,
-      [4] = T.RT_161,
-      [5] = T.RT_266
+      [3] = T.RT_86,
+      [4] = T.RT_160,
+      [5] = T.RT_287
     },
     TaskId = 150132
   },
@@ -12159,21 +12612,21 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_205,
+      [1] = T.RT_204,
       [2] = {
         BossValue = 24,
         CauseHit = "HitFly_XY500Z300_F",
         Function = "CutToughness",
         Value = 15
       },
-      [3] = T.RT_75,
+      [3] = T.RT_74,
       [4] = {
         Condition = 100,
         Dilation = 0.03,
         Duration = 0.05,
         Function = "HitStop"
       },
-      [5] = T.RT_265
+      [5] = T.RT_286
     },
     TaskId = 150133
   },
@@ -12182,7 +12635,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_205,
+      [1] = T.RT_204,
       [2] = {
         BossValue = 30,
         CauseHit = "HitFly_XY400Z500_F",
@@ -12191,13 +12644,13 @@ return ReadOnly("SkillEffects", {
       },
       [3] = {
         Function = "PlayFX",
-        FxRotator = T.RT_56,
+        FxRotator = T.RT_55,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [4] = T.RT_161,
-      [5] = T.RT_266
+      [4] = T.RT_160,
+      [5] = T.RT_287
     },
     TaskId = 150134
   },
@@ -12206,7 +12659,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Rectangle_Middle",
     TaskEffects = {
-      [1] = T.RT_205,
+      [1] = T.RT_204,
       [2] = {
         BossValue = 60,
         CauseHit = "HitFly_XY800Z600_F",
@@ -12225,7 +12678,7 @@ return ReadOnly("SkillEffects", {
         Duration = 0.07,
         Function = "HitStop"
       },
-      [5] = T.RT_266
+      [5] = T.RT_287
     },
     TaskId = 150135
   },
@@ -12234,7 +12687,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Char_Rectangle_Middle",
     TaskEffects = {
-      [1] = T.RT_268,
+      [1] = T.RT_289,
       [2] = {
         Function = "ExecutePassiveFunction",
         FunctionName = "ClearComboCount",
@@ -12252,8 +12705,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 80
       },
-      [5] = T.RT_57,
-      [6] = T.RT_266
+      [5] = T.RT_56,
+      [6] = T.RT_287
     },
     TaskId = 150141
   },
@@ -12302,7 +12755,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_268,
+      [1] = T.RT_289,
       [2] = {
         BossValue = 50,
         CauseHit = "HitFly_XY200Z500_F",
@@ -12311,13 +12764,13 @@ return ReadOnly("SkillEffects", {
       },
       [3] = {
         Function = "PlayFX",
-        FxRotator = T.RT_56,
+        FxRotator = T.RT_55,
         IsFaceToChar = true,
         MaxHitFXNum = 5,
         WeaponFXGroupName = "Hit"
       },
-      [4] = T.RT_161,
-      [5] = T.RT_266
+      [4] = T.RT_160,
+      [5] = T.RT_287
     },
     TaskId = 150145
   },
@@ -12325,7 +12778,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_269,
+      [1] = T.RT_290,
       [2] = {FXId = 150101, Function = "PlayFX"},
       [3] = {
         CauseHit = "LightHit",
@@ -12333,9 +12786,9 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 45
       },
-      [4] = T.RT_270,
-      [5] = T.RT_271,
-      [6] = T.RT_265,
+      [4] = T.RT_291,
+      [5] = T.RT_292,
+      [6] = T.RT_286,
       [7] = {
         FeedbackPath = "FE_Light_R_Big",
         Function = "PlayForceFeedback",
@@ -12363,14 +12816,14 @@ return ReadOnly("SkillEffects", {
         BaseChar = "Target",
         Condition = 150201,
         CreatureId = 150201,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       },
       [2] = {
         BaseChar = "Target",
         Condition = 150203,
         CreatureId = 150203,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
@@ -12385,14 +12838,14 @@ return ReadOnly("SkillEffects", {
         BaseChar = "Target",
         Condition = 150202,
         CreatureId = 150202,
-        DefaultLocationOffset = T.RT_276,
+        DefaultLocationOffset = T.RT_297,
         Function = "CreateSkillCreature"
       },
       [2] = {
         BaseChar = "Target",
         Condition = 150204,
         CreatureId = 150204,
-        DefaultLocationOffset = T.RT_276,
+        DefaultLocationOffset = T.RT_297,
         Function = "CreateSkillCreature"
       }
     },
@@ -12400,59 +12853,26 @@ return ReadOnly("SkillEffects", {
   },
   [150213] = {
     AllowSkillRangeModify = true,
+    DNASeasonAffixReplaceEffect = {
+      [150202] = 150245
+    },
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = {
-      [1] = {
-        BaseAttr = "ATK_Char",
-        DamageTag = {
-          "Skill",
-          "Skill1",
-          "NifuLight"
-        },
-        DamageType = "Light",
-        Function = "Damage",
-        Rate = "#1",
-        TriggerProbability = "$Source:GetRootSource():GetFloat('Skill04TriggerRate')$"
-      },
-      [2] = T.RT_277,
-      [3] = T.RT_278,
-      [4] = {
-        CanBeScaled = true,
-        FXId = 150201,
-        Function = "PlayFX"
-      },
-      [5] = T.RT_279,
-      [6] = T.RT_280,
-      [7] = T.RT_281
-    },
+    TaskEffects = T.RT_306,
     TaskId = 150213
   },
   [150214] = {
     AllowSkillRangeModify = true,
+    DNASeasonAffixReplaceEffect = {
+      [150203] = 150246
+    },
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Large",
-    TaskEffects = {
-      [1] = T.RT_283,
-      [2] = {
-        BossValue = 150,
-        CauseHit = "HitFly_XY0Z500",
-        Function = "CutToughness",
-        Value = 100
-      },
-      [3] = T.RT_278,
-      [4] = {
-        CanBeScaled = true,
-        FXId = 150202,
-        Function = "PlayFX"
-      },
-      [5] = T.RT_284,
-      [6] = T.RT_285,
-      [7] = T.RT_281
-    },
+    TaskEffects = T.RT_313,
     TaskId = 150214
   },
   [150215] = {
+    DNASeasonAffixReplaceEffect = T.RT_314,
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
@@ -12465,6 +12885,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 150215
   },
   [150216] = {
+    DNASeasonAffixReplaceEffect = T.RT_315,
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
@@ -12473,6 +12894,10 @@ return ReadOnly("SkillEffects", {
     TaskId = 150216
   },
   [150217] = {
+    ReplaceEffectParam = {
+      Condition = 150211,
+      SkillEffect = {150241}
+    },
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {
@@ -12483,6 +12908,10 @@ return ReadOnly("SkillEffects", {
     TaskId = 150217
   },
   [150218] = {
+    ReplaceEffectParam = {
+      Condition = 150211,
+      SkillEffect = {150242}
+    },
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {
@@ -12505,6 +12934,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 150221
   },
   [150222] = {
+    DNASeasonAffixReplaceEffect = T.RT_314,
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
@@ -12517,6 +12947,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 150222
   },
   [150223] = {
+    DNASeasonAffixReplaceEffect = T.RT_315,
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
@@ -12526,86 +12957,140 @@ return ReadOnly("SkillEffects", {
   },
   [150224] = {
     AllowSkillRangeModify = true,
+    DNASeasonAffixReplaceEffect = {
+      [150202] = 150247
+    },
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = {
-      [1] = {
-        BaseAttr = "ATK_Char",
-        DamageTag = {
-          "Skill",
-          "Skill1",
-          "NifuLight",
-          "NifuSpLight"
-        },
-        DamageType = "Light",
-        Function = "Damage",
-        Rate = "#1",
-        TriggerProbability = "$Source:GetRootSource():GetFloat('Skill04TriggerRate')$"
-      },
-      [2] = T.RT_277,
-      [3] = T.RT_278,
-      [4] = {FXId = 150203, Function = "PlayFX"},
-      [5] = T.RT_284,
-      [6] = T.RT_280,
-      [7] = T.RT_281
-    },
+    TaskEffects = T.RT_319,
     TaskId = 150224
   },
   [150225] = {
     AllowSkillRangeModify = true,
+    DNASeasonAffixReplaceEffect = {
+      [150203] = 150248
+    },
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Large",
-    TaskEffects = {
-      [1] = T.RT_283,
-      [2] = {
-        Function = "GatherTargets",
-        GatherSpeed = 2000,
-        LocationOffset = {
-          0,
-          0,
-          200
-        },
-        StopDistance = 50
-      },
-      [3] = T.RT_278,
-      [4] = {FXId = 150204, Function = "PlayFX"},
-      [5] = T.RT_279,
-      [6] = T.RT_285,
-      [7] = T.RT_281
-    },
+    TaskEffects = T.RT_323,
     TaskId = 150225
   },
   [150231] = {
+    ReplaceEffectParam = {
+      Condition = 150211,
+      SkillEffect = {150243}
+    },
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {
         BaseChar = "Target",
         CreatureId = 150201,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
     TaskId = 150231
   },
   [150232] = {
+    ReplaceEffectParam = {
+      Condition = 150211,
+      SkillEffect = {150244}
+    },
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {
         BaseChar = "Target",
         CreatureId = 150202,
-        DefaultLocationOffset = T.RT_276,
+        DefaultLocationOffset = T.RT_297,
         Function = "CreateSkillCreature"
       }
     },
     TaskId = 150232
   },
+  [150241] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 150203,
+        Function = "CreateSkillCreature"
+      },
+      [2] = T.RT_324
+    },
+    TaskId = 150241
+  },
+  [150242] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 150204,
+        Function = "CreateSkillCreature"
+      },
+      [2] = T.RT_324
+    },
+    TaskId = 150242
+  },
+  [150243] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseChar = "Target",
+        CreatureId = 150203,
+        DefaultLocationOffset = T.RT_155,
+        Function = "CreateSkillCreature"
+      },
+      [2] = T.RT_324
+    },
+    TaskId = 150243
+  },
+  [150244] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseChar = "Target",
+        CreatureId = 150204,
+        DefaultLocationOffset = T.RT_297,
+        Function = "CreateSkillCreature"
+      },
+      [2] = T.RT_324
+    },
+    TaskId = 150244
+  },
+  [150245] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    TargetFilter = "Char_Cylinder_Small",
+    TaskEffects = T.RT_306,
+    TaskId = 150245
+  },
+  [150246] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    TargetFilter = "Char_Cylinder_Large",
+    TaskEffects = T.RT_313,
+    TaskId = 150246
+  },
+  [150247] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    TargetFilter = "Char_Cylinder_Middle",
+    TaskEffects = T.RT_319,
+    TaskId = 150247
+  },
+  [150248] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    TargetFilter = "Char_Cylinder_Large",
+    TaskEffects = T.RT_323,
+    TaskId = 150248
+  },
+  [150249] = {TaskId = 150249},
   [150311] = {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
         CreatureId = 150301,
         Function = "CreateSkillCreature",
-        Location = T.RT_152
+        Location = T.RT_151
       },
       [2] = {
         CanBeScaled = true,
@@ -12617,7 +13102,7 @@ return ReadOnly("SkillEffects", {
         FXId = 150313,
         Function = "PlayFX"
       },
-      [4] = T.RT_286,
+      [4] = T.RT_325,
       [5] = {
         BaseChar = "Target",
         Function = "PlaySE",
@@ -12636,22 +13121,22 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         Delay = 0.2,
         Function = "Damage",
         Rate = "#2"
       },
       [3] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         Delay = 0.4,
         Function = "Damage",
         Rate = "#3"
       },
-      [4] = T.RT_287,
+      [4] = T.RT_326,
       [5] = {
         Delay = 0.2,
         FXId = 150314,
@@ -12663,7 +13148,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX"
       },
       [7] = {FXId = 150315, Function = "PlayFX"},
-      [8] = T.RT_288,
+      [8] = T.RT_327,
       [9] = {
         Delay = 0.2,
         Function = "PlaySE",
@@ -13006,8 +13491,8 @@ return ReadOnly("SkillEffects", {
         UnitId = 150302,
         UnitType = "MechanismSummon"
       },
-      [3] = T.RT_289,
-      [4] = T.RT_290
+      [3] = T.RT_328,
+      [4] = T.RT_329
     },
     TaskId = 150325
   },
@@ -13016,8 +13501,8 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_232,
-      [2] = T.RT_291,
+      [1] = T.RT_253,
+      [2] = T.RT_330,
       [3] = {
         CorrectDirection = true,
         FXId = 150307,
@@ -13025,8 +13510,8 @@ return ReadOnly("SkillEffects", {
         IsAttached = true,
         NormalToHit = true
       },
-      [4] = T.RT_287,
-      [5] = T.RT_292
+      [4] = T.RT_326,
+      [5] = T.RT_331
     },
     TaskId = 150326
   },
@@ -13035,8 +13520,8 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_232,
-      [2] = T.RT_291,
+      [1] = T.RT_253,
+      [2] = T.RT_330,
       [3] = {
         CorrectDirection = true,
         FXId = 150309,
@@ -13044,8 +13529,8 @@ return ReadOnly("SkillEffects", {
         IsAttached = true,
         NormalToHit = true
       },
-      [4] = T.RT_287,
-      [5] = T.RT_292
+      [4] = T.RT_326,
+      [5] = T.RT_331
     },
     TaskId = 150327
   },
@@ -13076,7 +13561,7 @@ return ReadOnly("SkillEffects", {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_290
+      [1] = T.RT_329
     },
     TaskId = 150331
   },
@@ -13121,7 +13606,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_295,
+    TaskEffects = T.RT_334,
     TaskId = 150335
   },
   [150336] = {
@@ -13130,10 +13615,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_293,
-      [3] = T.RT_294,
-      [4] = T.RT_292
+      [1] = T.RT_82,
+      [2] = T.RT_332,
+      [3] = T.RT_333,
+      [4] = T.RT_331
     },
     TaskId = 150336
   },
@@ -13142,7 +13627,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_295,
+    TaskEffects = T.RT_334,
     TaskId = 150337
   },
   [150338] = {
@@ -13151,10 +13636,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_293,
-      [3] = T.RT_294,
-      [4] = T.RT_179
+      [1] = T.RT_82,
+      [2] = T.RT_332,
+      [3] = T.RT_333,
+      [4] = T.RT_178
     },
     TaskId = 150338
   },
@@ -13168,7 +13653,7 @@ return ReadOnly("SkillEffects", {
       [4] = {BuffId = 150323, Function = "RemoveBuff"},
       [5] = {BuffId = 150324, Function = "RemoveBuff"},
       [6] = {BuffId = 150325, Function = "RemoveBuff"},
-      [7] = T.RT_289
+      [7] = T.RT_328
     },
     TaskId = 150340
   },
@@ -13183,7 +13668,7 @@ return ReadOnly("SkillEffects", {
         MinDistance = 10,
         SetSpeed = 0,
         TargetSocket = "hook_arm_r",
-        TargetSocketLocation = T.RT_209
+        TargetSocketLocation = T.RT_208
       },
       [2] = {
         CreatureId = 150322,
@@ -13192,7 +13677,7 @@ return ReadOnly("SkillEffects", {
         MinDistance = 10,
         SetSpeed = 0,
         TargetSocket = "hook_arm_r",
-        TargetSocketLocation = T.RT_209
+        TargetSocketLocation = T.RT_208
       },
       [3] = {
         CreatureId = 150323,
@@ -13201,7 +13686,7 @@ return ReadOnly("SkillEffects", {
         MinDistance = 10,
         SetSpeed = 0,
         TargetSocket = "hook_arm_r",
-        TargetSocketLocation = T.RT_209
+        TargetSocketLocation = T.RT_208
       },
       [4] = {
         CreatureId = 150324,
@@ -13210,7 +13695,7 @@ return ReadOnly("SkillEffects", {
         MinDistance = 10,
         SetSpeed = 0,
         TargetSocket = "hook_arm_r",
-        TargetSocketLocation = T.RT_209
+        TargetSocketLocation = T.RT_208
       },
       [5] = {
         CreatureId = 150325,
@@ -13244,14 +13729,14 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 100,
         CauseHit = "RangedWeapon_Common",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_287,
+      [3] = T.RT_326,
       [4] = {
         CanBeScaled = true,
         FXId = 150324,
@@ -13264,7 +13749,7 @@ return ReadOnly("SkillEffects", {
         OuterRadius = 1000,
         ShakeClass = "BP_CS_Kezhou_Skill02_Off"
       },
-      [6] = T.RT_58,
+      [6] = T.RT_57,
       [7] = {
         FeedbackPath = "FE_Medium_R",
         Function = "PlayForceFeedback",
@@ -13313,7 +13798,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 10
       },
-      [3] = T.RT_288,
+      [3] = T.RT_327,
       [4] = {FXId = 150326, Function = "PlayFX"}
     },
     TaskId = 150345
@@ -13335,11 +13820,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_181,
-      [3] = T.RT_176,
-      [4] = T.RT_293,
-      [5] = T.RT_48
+      [1] = T.RT_82,
+      [2] = T.RT_180,
+      [3] = T.RT_175,
+      [4] = T.RT_332,
+      [5] = T.RT_47
     },
     TaskId = 150351
   },
@@ -13349,7 +13834,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_83,
+      [1] = T.RT_82,
       [2] = {
         Function = "PlayFX",
         FxRotator = {
@@ -13365,8 +13850,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 20
       },
-      [4] = T.RT_293,
-      [5] = T.RT_48
+      [4] = T.RT_332,
+      [5] = T.RT_47
     },
     TaskId = 150352
   },
@@ -13376,7 +13861,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_83,
+      [1] = T.RT_82,
       [2] = {
         Function = "PlayFX",
         FxRotator = {
@@ -13387,9 +13872,9 @@ return ReadOnly("SkillEffects", {
         IsFaceToChar = true,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_84,
-      [4] = T.RT_293,
-      [5] = T.RT_48
+      [3] = T.RT_83,
+      [4] = T.RT_332,
+      [5] = T.RT_47
     },
     TaskId = 150353
   },
@@ -13414,11 +13899,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_296,
-      [3] = T.RT_195,
-      [4] = T.RT_48,
-      [5] = T.RT_114
+      [1] = T.RT_82,
+      [2] = T.RT_335,
+      [3] = T.RT_194,
+      [4] = T.RT_47,
+      [5] = T.RT_113
     },
     TaskId = 150355
   },
@@ -13428,23 +13913,23 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle180",
     TaskEffects = {
-      [1] = T.RT_148,
-      [2] = T.RT_61,
-      [3] = T.RT_38,
+      [1] = T.RT_147,
+      [2] = T.RT_60,
+      [3] = T.RT_37,
       [4] = {
         CauseHit = "HitFly_XY800Z400_F",
         Function = "CutToughness",
         Value = 80
       },
-      [5] = T.RT_64,
-      [6] = T.RT_58
+      [5] = T.RT_63,
+      [6] = T.RT_57
     },
     TaskId = 150356
   },
   [150357] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 150357
   },
   [150358] = {
@@ -13452,7 +13937,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_298,
+    TaskEffects = T.RT_337,
     TaskId = 150358
   },
   [150359] = {
@@ -13460,7 +13945,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_299,
+    TaskEffects = T.RT_338,
     TaskId = 150359
   },
   [150361] = {
@@ -13469,11 +13954,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_38,
-      [3] = T.RT_132,
-      [4] = T.RT_133,
-      [5] = T.RT_292
+      [1] = T.RT_82,
+      [2] = T.RT_37,
+      [3] = T.RT_131,
+      [4] = T.RT_132,
+      [5] = T.RT_331
     },
     TaskId = 150361
   },
@@ -13482,7 +13967,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_300,
+    TaskEffects = T.RT_339,
     TaskId = 150362
   },
   [150363] = {
@@ -13506,7 +13991,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_300,
+    TaskEffects = T.RT_339,
     TaskId = 150364
   },
   [150365] = {
@@ -13515,11 +14000,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_38,
-      [3] = T.RT_88,
-      [4] = T.RT_64,
-      [5] = T.RT_292
+      [1] = T.RT_82,
+      [2] = T.RT_37,
+      [3] = T.RT_87,
+      [4] = T.RT_63,
+      [5] = T.RT_331
     },
     TaskId = 150365
   },
@@ -13528,11 +14013,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_296,
-      [3] = T.RT_195,
-      [4] = T.RT_292,
-      [5] = T.RT_114
+      [1] = T.RT_82,
+      [2] = T.RT_335,
+      [3] = T.RT_194,
+      [4] = T.RT_331,
+      [5] = T.RT_113
     },
     TaskId = 150366
   },
@@ -13548,24 +14033,24 @@ return ReadOnly("SkillEffects", {
       [2] = {
         CreatureId = 150343,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_144
+        Rotation = T.RT_143
       },
       [3] = {
         CreatureId = 150343,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_145
+        Rotation = T.RT_144
       },
       [4] = {
         CreatureId = 150343,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_146
+        Rotation = T.RT_145
       },
       [5] = {
         CreatureId = 150343,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_147
+        Rotation = T.RT_146
       },
-      [6] = T.RT_61
+      [6] = T.RT_60
     },
     TaskId = 150367
   },
@@ -13574,18 +14059,18 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_148,
-      [2] = T.RT_296,
-      [3] = T.RT_107,
-      [4] = T.RT_48,
-      [5] = T.RT_114
+      [1] = T.RT_147,
+      [2] = T.RT_335,
+      [3] = T.RT_106,
+      [4] = T.RT_47,
+      [5] = T.RT_113
     },
     TaskId = 150368
   },
   [150369] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 150369
   },
   [150370] = {
@@ -13594,15 +14079,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_150,
-      [2] = T.RT_38,
-      [3] = T.RT_167,
-      [4] = T.RT_48,
-      [5] = T.RT_72,
+      [1] = T.RT_149,
+      [2] = T.RT_37,
+      [3] = T.RT_166,
+      [4] = T.RT_47,
+      [5] = T.RT_71,
       [6] = {
         CreatureId = 150344,
         Function = "CreateSkillCreature",
-        Location = T.RT_152
+        Location = T.RT_151
       }
     },
     TaskId = 150370
@@ -13612,21 +14097,21 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_150,
-      [2] = T.RT_38,
+      [1] = T.RT_149,
+      [2] = T.RT_37,
       [3] = {
         CauseHit = "HitFly_XY600Z600",
         Function = "CutToughness",
         Value = 35
       },
-      [4] = T.RT_48,
-      [5] = T.RT_72
+      [4] = T.RT_47,
+      [5] = T.RT_71
     },
     TaskId = 150371
   },
   [150372] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_155,
+    TaskEffects = T.RT_154,
     TaskId = 150372
   },
   [150373] = {
@@ -13634,7 +14119,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_299,
+    TaskEffects = T.RT_338,
     TaskId = 150373
   },
   [150381] = {
@@ -13643,11 +14128,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_184,
-      [3] = T.RT_192,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [1] = T.RT_82,
+      [2] = T.RT_183,
+      [3] = T.RT_191,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 150381
   },
@@ -13657,11 +14142,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_302,
-      [3] = T.RT_192,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [1] = T.RT_82,
+      [2] = T.RT_341,
+      [3] = T.RT_191,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 150382
   },
@@ -13671,15 +14156,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_304,
+      [1] = T.RT_82,
+      [2] = T.RT_343,
       [3] = {
         CauseHit = "LightHit_100_F",
         Function = "CutToughness",
         Value = 60
       },
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 150383
   },
@@ -13689,11 +14174,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_38,
-      [3] = T.RT_305,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [1] = T.RT_82,
+      [2] = T.RT_37,
+      [3] = T.RT_344,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 150384
   },
@@ -13703,15 +14188,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_148,
-      [2] = T.RT_181,
+      [1] = T.RT_147,
+      [2] = T.RT_180,
       [3] = {
         CauseHit = "HitFly_XY200Z300",
         Function = "CutToughness",
         Value = 30
       },
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 150385
   },
@@ -13721,19 +14206,19 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_148,
-      [2] = T.RT_61,
-      [3] = T.RT_184,
-      [4] = T.RT_170,
-      [5] = T.RT_77,
-      [6] = T.RT_58
+      [1] = T.RT_147,
+      [2] = T.RT_60,
+      [3] = T.RT_183,
+      [4] = T.RT_169,
+      [5] = T.RT_76,
+      [6] = T.RT_57
     },
     TaskId = 150386
   },
   [150387] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 150387
   },
   [150388] = {
@@ -13741,7 +14226,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_298,
+    TaskEffects = T.RT_337,
     TaskId = 150388
   },
   [150389] = {
@@ -13750,15 +14235,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_190,
-      [2] = T.RT_306,
+      [1] = T.RT_189,
+      [2] = T.RT_345,
       [3] = {
         CauseHit = "HitFly_XY600Z400_F",
         Function = "CutToughness",
         Value = 20
       },
-      [4] = T.RT_77,
-      [5] = T.RT_48
+      [4] = T.RT_76,
+      [5] = T.RT_47
     },
     TaskId = 150389
   },
@@ -13768,10 +14253,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_184,
-      [3] = T.RT_84,
-      [4] = T.RT_179
+      [1] = T.RT_82,
+      [2] = T.RT_183,
+      [3] = T.RT_83,
+      [4] = T.RT_178
     },
     TaskId = 150391
   },
@@ -13781,10 +14266,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_302,
-      [3] = T.RT_142,
-      [4] = T.RT_179
+      [1] = T.RT_82,
+      [2] = T.RT_341,
+      [3] = T.RT_141,
+      [4] = T.RT_178
     },
     TaskId = 150392
   },
@@ -13794,16 +14279,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_304,
+      [1] = T.RT_82,
+      [2] = T.RT_343,
       [3] = {
         CauseHit = "HitFly_XY200Z300_B",
         Delay = 0.1,
         Function = "CutToughness",
         Value = 60
       },
-      [4] = T.RT_161,
-      [5] = T.RT_179
+      [4] = T.RT_160,
+      [5] = T.RT_178
     },
     TaskId = 150393
   },
@@ -13813,14 +14298,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_38,
+      [1] = T.RT_82,
+      [2] = T.RT_37,
       [3] = {
         CauseHit = "HitFly_XY500Z300_F",
         Function = "CutToughness",
         Value = 80
       },
-      [4] = T.RT_179
+      [4] = T.RT_178
     },
     TaskId = 150394
   },
@@ -13830,14 +14315,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_148,
-      [2] = T.RT_181,
-      [3] = {
-        CauseHit = "LightHit",
-        Function = "CutToughness",
-        Value = 15
-      },
-      [4] = T.RT_183
+      [1] = T.RT_147,
+      [2] = T.RT_180,
+      [3] = T.RT_346,
+      [4] = T.RT_182
     },
     TaskId = 150395
   },
@@ -13847,23 +14328,23 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_148,
-      [2] = T.RT_61,
-      [3] = T.RT_184,
+      [1] = T.RT_147,
+      [2] = T.RT_60,
+      [3] = T.RT_183,
       [4] = {
         CauseHit = "HitFly_XY500Z300_F",
         Function = "CutToughness",
         Value = 200
       },
-      [5] = T.RT_77,
-      [6] = T.RT_58
+      [5] = T.RT_76,
+      [6] = T.RT_57
     },
     TaskId = 150396
   },
   [150397] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 150397
   },
   [150398] = {
@@ -13872,11 +14353,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_150,
-      [2] = T.RT_38,
-      [3] = T.RT_297,
-      [4] = T.RT_72,
-      [5] = T.RT_58
+      [1] = T.RT_149,
+      [2] = T.RT_37,
+      [3] = T.RT_336,
+      [4] = T.RT_71,
+      [5] = T.RT_57
     },
     TaskId = 150398
   },
@@ -13886,11 +14367,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_190,
-      [2] = T.RT_306,
-      [3] = T.RT_132,
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [1] = T.RT_189,
+      [2] = T.RT_345,
+      [3] = T.RT_131,
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 150399
   },
@@ -13918,7 +14399,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_307,
+      [1] = T.RT_347,
       [2] = {
         CreatureId = 150401,
         Function = "RemoveSkillCreature"
@@ -13930,10 +14411,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_100,
-      [3] = T.RT_118,
-      [4] = T.RT_308,
+      [1] = T.RT_197,
+      [2] = T.RT_99,
+      [3] = T.RT_117,
+      [4] = T.RT_348,
       [5] = {Function = "PlaySE", SEId = 150419}
     },
     TaskId = 150414
@@ -13963,16 +14444,16 @@ return ReadOnly("SkillEffects", {
       [2] = {
         Function = "AddBullet",
         TotalBullet = 1,
-        UltraWeapon = T.RT_309,
+        UltraWeapon = T.RT_349,
         Value = 300
       },
       [3] = {
         Function = "AddBullet",
         TotalBullet = 1,
-        UltraWeapon = T.RT_309,
+        UltraWeapon = T.RT_349,
         Value = "$Source:GetInt('AddSkill02BulletNum')$"
       },
-      [4] = T.RT_130,
+      [4] = T.RT_129,
       [5] = {
         Condition = 150406,
         FXId = 150447,
@@ -14005,7 +14486,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {BuffId = 150401, Function = "RemoveBuff"},
       [2] = {BuffId = 150424, Function = "RemoveBuff"},
-      [3] = T.RT_307,
+      [3] = T.RT_347,
       [4] = {
         Function = "ExecuteClientPassiveFunction",
         FunctionName = "Skill02OffNoAction"
@@ -14098,13 +14579,13 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_100,
+      [2] = T.RT_99,
       [3] = {
         CanBeScaled = true,
         FXId = 150449,
         Function = "PlayFX"
       },
-      [4] = T.RT_189,
+      [4] = T.RT_188,
       [5] = {
         Delay = 0.1,
         Falloff = 0.3,
@@ -14137,13 +14618,13 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_100,
+      [2] = T.RT_99,
       [3] = {
         CanBeScaled = true,
         FXId = 150450,
         Function = "PlayFX"
       },
-      [4] = T.RT_189
+      [4] = T.RT_188
     },
     TaskId = 150428
   },
@@ -14177,21 +14658,21 @@ return ReadOnly("SkillEffects", {
         Function = "EndLoopShoot",
         LoopShootId = 150431
       },
-      [2] = T.RT_310
+      [2] = T.RT_350
     },
     TaskId = 150432
   },
   [150433] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_311,
+      [1] = T.RT_351,
       [2] = {
         CreatureId = 150402,
         Direction = "Camera",
         Function = "CreateSkillCreature",
         UseSaveLoc = "SuyiShoot"
       },
-      [3] = T.RT_96,
+      [3] = T.RT_95,
       [4] = {
         Condition = 32,
         FeedbackPath = "FE_ExtraLight_L",
@@ -14206,14 +14687,14 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_313,
+      [1] = T.RT_353,
       [2] = {
         CanBeScaled = true,
         FXId = 150422,
         Function = "PlayFX"
       },
-      [3] = T.RT_314,
-      [4] = T.RT_189
+      [3] = T.RT_354,
+      [4] = T.RT_188
     },
     TaskId = 150434
   },
@@ -14222,17 +14703,17 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_313,
+      [1] = T.RT_353,
       [2] = {
         CanBeScaled = true,
         FXId = 150422,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true,
-        RandomRotation = T.RT_129
+        RandomRotation = T.RT_128
       },
-      [3] = T.RT_314,
-      [4] = T.RT_189
+      [3] = T.RT_354,
+      [4] = T.RT_188
     },
     TaskId = 150435
   },
@@ -14259,7 +14740,7 @@ return ReadOnly("SkillEffects", {
   [150441] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_311,
+      [1] = T.RT_351,
       [2] = {
         AimSkeletal = "hit1",
         CreatureId = 150403,
@@ -14267,9 +14748,9 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature",
         UseSaveLoc = "SuyiShoot"
       },
-      [3] = T.RT_315,
-      [4] = T.RT_72,
-      [5] = T.RT_130,
+      [3] = T.RT_355,
+      [4] = T.RT_71,
+      [5] = T.RT_129,
       [6] = {
         Condition = 32,
         FeedbackPath = "FE_ExtraLight_R",
@@ -14296,7 +14777,7 @@ return ReadOnly("SkillEffects", {
         LoopShootId = 150402,
         SkillEffect = {150441, 150436}
       },
-      [3] = T.RT_316
+      [3] = T.RT_356
     },
     TaskId = 150442
   },
@@ -14312,8 +14793,8 @@ return ReadOnly("SkillEffects", {
         Function = "EndLoopShoot",
         LoopShootId = 150402
       },
-      [3] = T.RT_317,
-      [4] = T.RT_310
+      [3] = T.RT_357,
+      [4] = T.RT_350
     },
     TaskId = 150443
   },
@@ -14332,8 +14813,8 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_313,
-      [2] = T.RT_314,
+      [1] = T.RT_353,
+      [2] = T.RT_354,
       [3] = {
         CanBeScaled = true,
         FXId = 150432,
@@ -14361,14 +14842,14 @@ return ReadOnly("SkillEffects", {
     EffectExecuteTiming = "Leave",
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_317
+      [1] = T.RT_357
     },
     TaskId = 150447
   },
   [150451] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_319,
+    TaskEffects = T.RT_359,
     TaskId = 150451
   },
   [150452] = {
@@ -14385,7 +14866,7 @@ return ReadOnly("SkillEffects", {
   [150453] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_319,
+    TaskEffects = T.RT_359,
     TaskId = 150453
   },
   [150454] = {
@@ -14403,16 +14884,16 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_313,
-      [2] = T.RT_191,
+      [1] = T.RT_353,
+      [2] = T.RT_190,
       [3] = {
         BossValue = 100,
         CauseHit = "HitFly_XY800Z300A90",
         Function = "CutToughness",
         Value = 100
       },
-      [4] = T.RT_114,
-      [5] = T.RT_320
+      [4] = T.RT_113,
+      [5] = T.RT_360
     },
     TaskId = 150455
   },
@@ -14420,23 +14901,23 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_313,
-      [2] = T.RT_191,
+      [1] = T.RT_353,
+      [2] = T.RT_190,
       [3] = {
         BossValue = 100,
         CauseHit = "HitFly_XY800Z300A270",
         Function = "CutToughness",
         Value = 100
       },
-      [4] = T.RT_114,
-      [5] = T.RT_320
+      [4] = T.RT_113,
+      [5] = T.RT_360
     },
     TaskId = 150456
   },
   [150457] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_321,
+      [1] = T.RT_361,
       [2] = {
         CorrectDirection = true,
         FXId = 150411,
@@ -14446,7 +14927,7 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true,
         RefinedOverlap = true,
-        ReplaceFXId = T.RT_255
+        ReplaceFXId = T.RT_276
       }
     },
     TaskId = 150457
@@ -14468,7 +14949,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         Function = "AddBullet",
         TotalBullet = 1,
-        UltraWeapon = T.RT_309,
+        UltraWeapon = T.RT_349,
         Value = -1
       }
     },
@@ -14499,17 +14980,17 @@ return ReadOnly("SkillEffects", {
   [150472] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_322,
-      [2] = T.RT_322,
-      [3] = T.RT_322,
-      [4] = T.RT_322
+      [1] = T.RT_362,
+      [2] = T.RT_362,
+      [3] = T.RT_362,
+      [4] = T.RT_362
     },
     TaskId = 150472
   },
   [150473] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_311,
+      [1] = T.RT_351,
       [2] = {
         CreatureId = 150402,
         Function = "CreateSkillCreature",
@@ -14521,7 +15002,7 @@ return ReadOnly("SkillEffects", {
   [150474] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_311,
+      [1] = T.RT_351,
       [2] = {
         CreatureId = 150403,
         Function = "CreateSkillCreature",
@@ -14547,7 +15028,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         Function = "GatherTargets",
         GatherSpeed = 800,
-        LocationOffset = T.RT_36,
+        LocationOffset = T.RT_35,
         StopDistance = 50
       },
       [2] = {FXId = 150443, Function = "PlayFX"}
@@ -14566,280 +15047,320 @@ return ReadOnly("SkillEffects", {
     },
     TaskId = 150511
   },
-  [150521] = {
-    AllowSkillRangeModify = true,
-    NotifyName = T.RT_2,
-    TargetFilter = "Char_Cylinder_Middle240",
-    TaskEffects = T.RT_324,
-    TaskId = 150521
-  },
-  [150522] = {
-    AllowSkillRangeModify = true,
+  [150512] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
     TaskEffects = {
+      [1] = {BuffId = 150501, Function = "RemoveBuff"}
+    },
+    TaskId = 150512
+  },
+  [150521] = {
+    AllowSkillRangeModify = true,
+    AttackRangeType = "Normal",
+    NotifyName = T.RT_2,
+    TargetFilter = "Char_Cylinder_Large180",
+    TaskEffects = {
       [1] = {
-        Function = "ExecutePassiveFunction",
-        FunctionName = "BladeUp",
-        PassiveEffectId = 150501
+        BaseAttr = "ATK_Ultra",
+        DamageTag = T.RT_363,
+        Function = "Damage",
+        Rate = 3
       },
-      [2] = {BuffId = 150502, Function = "RemoveBuff"}
+      [2] = T.RT_150,
+      [3] = T.RT_61
+    },
+    TaskId = 150521
+  },
+  [150522] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 150521,
+        Function = "CreateSkillCreature",
+        Location = {
+          -100,
+          0,
+          0
+        }
+      },
+      [2] = T.RT_364
     },
     TaskId = 150522
   },
-  [150531] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "ShootingTargets",
+  [150523] = {
+    NotifyName = T.RT_12,
+    TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        CreatureId = 150501,
-        Direction = "Camera",
-        Distance = 2000,
+        CreatureId = 150524,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_21
-      },
-      [2] = {
-        Condition = 150501,
-        CreatureId = 150511,
-        Direction = "Camera",
-        Distance = 2000,
-        Function = "CreateSkillCreature",
-        Rotation = {
+        Location = {
+          100,
           0,
-          0,
-          5
+          0
         }
-      }
+      },
+      [2] = T.RT_364
+    },
+    TaskId = 150523
+  },
+  [150524] = {
+    NotifyName = T.RT_13,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 150522,
+        Function = "CreateSkillCreature",
+        Location = {
+          -200,
+          100,
+          0
+        },
+        Rotation = T.RT_144
+      },
+      [2] = T.RT_364
+    },
+    TaskId = 150524
+  },
+  [150525] = {
+    NotifyName = T.RT_365,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 150525,
+        Function = "CreateSkillCreature",
+        Location = {
+          200,
+          100,
+          0
+        },
+        Rotation = T.RT_144
+      },
+      [2] = T.RT_364
+    },
+    TaskId = 150525
+  },
+  [150526] = {
+    NotifyName = T.RT_366,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 150523,
+        Function = "CreateSkillCreature",
+        Location = {
+          -300,
+          200,
+          0
+        },
+        Rotation = T.RT_146
+      },
+      [2] = T.RT_364
+    },
+    TaskId = 150526
+  },
+  [150527] = {
+    NotifyName = T.RT_367,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 150526,
+        Function = "CreateSkillCreature",
+        Location = {
+          300,
+          200,
+          0
+        },
+        Rotation = T.RT_146
+      },
+      [2] = T.RT_364
+    },
+    TaskId = 150527
+  },
+  [150528] = {
+    TargetFilter = "Char_Cylinder_Large180",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Ultra",
+        DamageTag = T.RT_363,
+        Function = "Damage",
+        Rate = 1
+      },
+      [2] = T.RT_346,
+      [3] = T.RT_61
+    },
+    TaskId = 150528
+  },
+  [150529] = {
+    EffectExecuteTiming = "Leave",
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {BuffId = 150521, Function = "RemoveBuff"}
+    },
+    TaskId = 150529
+  },
+  [150531] = {
+    AllowSkillRangeModify = true,
+    AttackRangeType = "Normal",
+    NotifyName = T.RT_2,
+    TargetFilter = "Char_Cylinder_Large",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Ultra",
+        DamageTag = {
+          "Melee",
+          "Weapon",
+          "Attack",
+          "Ultra",
+          "Skill1"
+        },
+        Function = "Damage",
+        Rate = 1
+      },
+      [2] = T.RT_346,
+      [3] = T.RT_61
     },
     TaskId = 150531
   },
   [150532] = {
     NotifyName = T.RT_2,
-    TargetFilter = "ShootingTargets",
+    TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        CreatureId = 150502,
-        Direction = "Camera",
-        Distance = 2000,
-        Function = "CreateSkillCreature",
-        Rotation = T.RT_129
-      },
-      [2] = {
-        Condition = 150501,
-        CreatureId = 150521,
-        Direction = "Camera",
-        Distance = 2000,
-        Function = "CreateSkillCreature",
-        Rotation = T.RT_129
+        BuffId = 150511,
+        Function = "AddBuff",
+        LastTime = -1
       }
     },
     TaskId = 150532
   },
-  [150533] = {
-    HatredIncrement = 40,
-    TargetFilter = "Target",
-    TaskEffects = {
-      [1] = T.RT_323,
-      [2] = {
-        CauseHit = "LightHit_120",
-        Function = "CutToughness",
-        Value = 15
-      },
-      [3] = T.RT_41,
-      [4] = T.RT_87
-    },
-    TaskId = 150533
-  },
-  [150534] = {
-    HatredIncrement = 40,
-    TargetFilter = "Target",
-    TaskEffects = {
-      [1] = {
-        BaseAttr = "ATK_Ultra",
-        DamageTag = T.RT_44,
-        Function = "Damage",
-        Rate = 2
-      },
-      [2] = T.RT_325,
-      [3] = T.RT_41,
-      [4] = T.RT_38
-    },
-    TaskId = 150534
-  },
   [150541] = {
+    HatredIncrement = 40,
     NotifyName = T.RT_2,
-    TargetFilter = "Self",
+    TargetFilter = "SpBaonu_Rectangle_Back",
     TaskEffects = {
-      [1] = {
-        CreatureId = 150503,
-        Function = "CreateSkillCreature"
-      },
-      [2] = {
-        Function = "ExecutePassiveFunction",
-        FunctionName = "Skill1End",
-        PassiveEffectId = 150501
-      }
+      [1] = T.RT_368,
+      [2] = T.RT_150,
+      [3] = T.RT_86,
+      [4] = T.RT_369
     },
     TaskId = 150541
   },
   [150542] = {
     HatredIncrement = 40,
-    TargetFilter = "Target",
+    NotifyName = T.RT_2,
+    TargetFilter = "SpBaonu_Rectangle_Back",
     TaskEffects = {
-      [1] = T.RT_327,
-      [2] = T.RT_151,
-      [3] = T.RT_62
+      [1] = {
+        BaseAttr = "ATK_Ultra",
+        DamageTag = T.RT_203,
+        Function = "Damage",
+        Rate = 2
+      },
+      [2] = T.RT_150,
+      [3] = T.RT_86,
+      [4] = T.RT_369
     },
     TaskId = 150542
   },
   [150543] = {
     HatredIncrement = 40,
-    TargetFilter = "Char_Cylinder_Middle",
+    NotifyName = T.RT_2,
+    TargetFilter = "SpBaonu_Rectangle_Back",
     TaskEffects = {
-      [1] = T.RT_327,
-      [2] = T.RT_151,
-      [3] = {
-        FXId = 1060212,
-        Function = "PlayFX",
-        IsAttached = false
+      [1] = {
+        BaseAttr = "ATK_Ultra",
+        DamageTag = T.RT_203,
+        Function = "Damage",
+        Rate = 3
       },
-      [4] = T.RT_87
+      [2] = T.RT_150,
+      [3] = T.RT_86,
+      [4] = T.RT_369
     },
     TaskId = 150543
   },
   [150544] = {
     HatredIncrement = 40,
-    TargetFilter = "Char_Cylinder_Middle",
+    NotifyName = T.RT_2,
+    TargetFilter = "SpBaonu_Rectangle_Back",
     TaskEffects = {
-      [1] = T.RT_327,
-      [2] = T.RT_151,
-      [3] = {
-        FXId = 1060213,
-        Function = "PlayFX",
-        IsAttached = false
+      [1] = {
+        BaseAttr = "ATK_Ultra",
+        DamageTag = T.RT_203,
+        Function = "Damage",
+        Rate = 4
       },
-      [4] = T.RT_87
+      [2] = T.RT_150,
+      [3] = T.RT_86,
+      [4] = T.RT_369
     },
     TaskId = 150544
   },
   [150545] = {
     HatredIncrement = 40,
-    TargetFilter = "Char_Cylinder_Middle",
+    NotifyName = T.RT_2,
+    TargetFilter = "SpBaonu_Rectangle_Back",
     TaskEffects = {
-      [1] = T.RT_327,
-      [2] = T.RT_151,
-      [3] = {
-        FXId = 1060214,
-        Function = "PlayFX",
-        IsAttached = false
+      [1] = {
+        BaseAttr = "ATK_Ultra",
+        DamageTag = T.RT_203,
+        Function = "Damage",
+        Rate = 5
       },
-      [4] = T.RT_87
+      [2] = T.RT_150,
+      [3] = T.RT_86,
+      [4] = T.RT_369
     },
     TaskId = 150545
   },
   [150546] = {
     HatredIncrement = 40,
-    TargetFilter = "Char_Cylinder_Middle",
+    NotifyName = T.RT_9,
+    TargetFilter = "SpBaonu_Cylinder_Back",
     TaskEffects = {
-      [1] = T.RT_327,
-      [2] = T.RT_151,
-      [3] = {
-        FXId = 1060215,
-        Function = "PlayFX",
-        IsAttached = false
+      [1] = {
+        BaseAttr = "ATK_Ultra",
+        DamageTag = {
+          "Melee",
+          "Weapon",
+          "HeavyAttack",
+          "Ultra",
+          "Skill2"
+        },
+        Function = "Damage",
+        Rate = 3
       },
-      [4] = T.RT_87
+      [2] = T.RT_150,
+      [3] = T.RT_86,
+      [4] = T.RT_230
     },
     TaskId = 150546
   },
   [150547] = {
-    HatredIncrement = 40,
-    TargetFilter = "Char_Cylinder_Middle",
+    NotifyName = T.RT_9,
+    TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_327,
-      [2] = T.RT_151,
-      [3] = {
-        FXId = 1060216,
-        Function = "PlayFX",
-        IsAttached = false
-      },
-      [4] = T.RT_87
+      [1] = {BuffId = 150512, Function = "RemoveBuff"}
     },
     TaskId = 150547
   },
-  [150548] = {
-    HatredIncrement = 40,
-    TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = {
-      [1] = T.RT_327,
-      [2] = T.RT_151,
-      [3] = {
-        FXId = 1060217,
-        Function = "PlayFX",
-        IsAttached = false
-      },
-      [4] = T.RT_87
-    },
-    TaskId = 150548
-  },
   [150551] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "Target",
+    AllowSkillRangeModify = true,
+    TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = {
-        CreatureId = 1060221,
-        Function = "CreateSkillCreature",
-        Location = T.RT_328
-      }
+      [1] = T.RT_368,
+      [2] = T.RT_346,
+      [3] = T.RT_86
     },
     TaskId = 150551
   },
   [150552] = {
-    HatredIncrement = 40,
-    NotifyName = T.RT_2,
-    TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_329,
+    AllowSkillRangeModify = true,
+    TargetFilter = "Target",
+    TaskEffects = T.RT_371,
     TaskId = 150552
-  },
-  [150553] = {
-    HatredIncrement = 40,
-    TargetFilter = "Target",
-    TaskEffects = T.RT_329,
-    TaskId = 150553
-  },
-  [150561] = {
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 150504,
-        Function = "CreateSkillCreature"
-      }
-    },
-    TaskId = 150561
-  },
-  [150562] = {
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 150504,
-        Function = "RemoveSkillCreature"
-      }
-    },
-    TaskId = 150562
-  },
-  [150563] = {
-    HatredIncrement = 40,
-    TargetFilter = "Char_Sphere_Small_Trgt",
-    TaskEffects = T.RT_324,
-    TaskId = 150563
-  },
-  [150564] = {
-    HatredIncrement = 40,
-    TargetFilter = "Target",
-    TaskEffects = {
-      [1] = T.RT_331
-    },
-    TaskId = 150564
   },
   [160111] = {
     NotifyName = T.RT_2,
@@ -14847,7 +15368,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 160101,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_122
+        Rotation = T.RT_121
       }
     },
     TaskId = 160111
@@ -14858,7 +15379,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 160102,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_121
+        Rotation = T.RT_120
       }
     },
     TaskId = 160112
@@ -14868,14 +15389,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         Function = "Damage",
         Rate = "#1",
         TriggerProbability = 1
       },
-      [2] = T.RT_124,
-      [3] = T.RT_125,
-      [4] = T.RT_126
+      [2] = T.RT_123,
+      [3] = T.RT_124,
+      [4] = T.RT_125
     },
     TaskId = 160113
   },
@@ -14911,14 +15432,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         CauseHit = "HitFly_XY500Z300",
         Function = "CutToughness",
         Value = 150
       },
-      [3] = T.RT_41,
-      [4] = T.RT_336
+      [3] = T.RT_40,
+      [4] = T.RT_376
     },
     TaskId = 160122
   },
@@ -14974,7 +15495,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Small_Trgt",
     TaskEffects = {
-      [1] = T.RT_269,
+      [1] = T.RT_290,
       [2] = {
         CauseHit = "LightHit_50_F",
         Function = "CutToughness",
@@ -14986,13 +15507,7 @@ return ReadOnly("SkillEffects", {
   [160133] = {
     AllowSkillRangeModify = true,
     TargetFilter = "Target",
-    TaskEffects = {
-      [1] = {
-        BaseChar = "Target",
-        FXId = 160131,
-        Function = "PlayFX"
-      }
-    },
+    TaskEffects = T.RT_371,
     TaskId = 160133
   },
   [180111] = {
@@ -15000,20 +15515,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle180",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_337,
+      [1] = T.RT_197,
+      [2] = T.RT_377,
       [3] = {
         BossValue = 56,
         CauseHit = "HitFly_XY800Z400",
         Function = "CutToughness",
         Value = 40
       },
-      [4] = T.RT_338,
-      [5] = {
-        Delay = 0.1,
-        FXId = 25,
-        Function = "PlayFX"
-      }
+      [4] = T.RT_378,
+      [5] = T.RT_379
     },
     TaskId = 180111
   },
@@ -15033,11 +15544,11 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large_Trgt",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_337,
-      [3] = T.RT_339,
-      [4] = T.RT_338,
-      [5] = T.RT_274,
+      [1] = T.RT_197,
+      [2] = T.RT_377,
+      [3] = T.RT_380,
+      [4] = T.RT_378,
+      [5] = T.RT_295,
       [6] = {Function = "PlaySE", SEId = 180107}
     },
     TaskId = 180113
@@ -15046,11 +15557,11 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large_Trgt",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_337,
-      [3] = T.RT_339,
-      [4] = T.RT_338,
-      [5] = T.RT_274,
+      [1] = T.RT_197,
+      [2] = T.RT_377,
+      [3] = T.RT_380,
+      [4] = T.RT_378,
+      [5] = T.RT_295,
       [6] = {Function = "PlaySE", SEId = 180108}
     },
     TaskId = 180114
@@ -15059,11 +15570,11 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large_Trgt",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_337,
-      [3] = T.RT_339,
-      [4] = T.RT_338,
-      [5] = T.RT_274,
+      [1] = T.RT_197,
+      [2] = T.RT_377,
+      [3] = T.RT_380,
+      [4] = T.RT_378,
+      [5] = T.RT_295,
       [6] = {Function = "PlaySE", SEId = 180109}
     },
     TaskId = 180115
@@ -15072,12 +15583,12 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large_Trgt",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_337,
-      [3] = T.RT_339,
-      [4] = T.RT_338,
-      [5] = T.RT_274,
-      [6] = {Function = "PlaySE", SEId = 180110}
+      [1] = T.RT_197,
+      [2] = T.RT_377,
+      [3] = T.RT_380,
+      [4] = T.RT_378,
+      [5] = T.RT_295,
+      [6] = T.RT_381
     },
     TaskId = 180116
   },
@@ -15086,6 +15597,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         AttrRates = T.RT_1,
+        Delay = 0.05,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 1,
@@ -15121,7 +15633,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180131,
         Function = "AddBuff",
@@ -15134,7 +15646,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180132,
         Function = "AddBuff",
@@ -15147,7 +15659,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180133,
         Function = "AddBuff",
@@ -15160,7 +15672,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180134,
         Function = "AddBuff",
@@ -15173,7 +15685,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180135,
         Function = "AddBuff",
@@ -15186,7 +15698,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180136,
         Function = "AddBuff",
@@ -15199,7 +15711,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180137,
         Function = "AddBuff",
@@ -15212,7 +15724,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "AlmostAllFrd_Trgt",
     TaskEffects = {
-      [1] = T.RT_341,
+      [1] = T.RT_383,
       [2] = {
         BuffId = 180138,
         Function = "AddBuff",
@@ -15221,6 +15733,212 @@ return ReadOnly("SkillEffects", {
     },
     TaskId = 180138
   },
+  [180141] = {
+    EffectExecuteTiming = "Leave",
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 180102,
+        Function = "CreateSkillCreature",
+        Location = {
+          100,
+          200,
+          80
+        },
+        MaxCount = 1
+      },
+      [2] = {
+        BuffId = 180105,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [3] = {
+        BuffId = 180152,
+        Function = "AddBuff",
+        LastTime = -1
+      }
+    },
+    TaskId = 180141
+  },
+  [180142] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 180102,
+        Function = "RemoveSkillCreature"
+      },
+      [2] = {BuffType = 180105, Function = "RemoveBuff"}
+    },
+    TaskId = 180142
+  },
+  [180143] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    TargetFilter = "Char_Cylinder_Large",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Ranged",
+        DamageTag = T.RT_384,
+        DamageType = "Water",
+        Function = "Damage",
+        Rate = 2.67
+      },
+      [2] = {
+        BaseAttr = "ATK_Ranged",
+        DamageTag = T.RT_384,
+        DamageType = "Fire",
+        Delay = 0.5,
+        Function = "Damage",
+        Rate = 2.67
+      },
+      [3] = {
+        BaseAttr = "ATK_Ranged",
+        DamageTag = T.RT_384,
+        DamageType = "Thunder",
+        Delay = 1,
+        Function = "Damage",
+        Rate = 2.67
+      },
+      [4] = {
+        BaseAttr = "ATK_Ranged",
+        DamageTag = T.RT_384,
+        DamageType = "Wind",
+        Delay = 1.5,
+        Function = "Damage",
+        Rate = 2.67
+      },
+      [5] = {Function = "PlaySE", SEId = 180111},
+      [6] = {
+        Delay = 0.5,
+        Function = "PlaySE",
+        SEId = 180111
+      },
+      [7] = {
+        Delay = 1,
+        Function = "PlaySE",
+        SEId = 180111
+      },
+      [8] = {
+        Delay = 1.5,
+        Function = "PlaySE",
+        SEId = 180111
+      }
+    },
+    TaskId = 180143
+  },
+  [180144] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "ExecutePassiveFunction",
+        FunctionName = "AddPassiveBuff",
+        PassiveEffectId = 180121
+      }
+    },
+    TaskId = 180144
+  },
+  [180145] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "SetFloat",
+        Key = "FeinaSkill01DmgRate",
+        Value = 0.34
+      },
+      [2] = {
+        Function = "SetFloat",
+        Key = "FeinaSkill01Max",
+        Value = 5
+      },
+      [3] = {
+        Function = "SetFloat",
+        Key = "FeinaSkill01Consume",
+        Value = 0.1
+      },
+      [4] = {
+        ATKBase = "ATK_Ranged",
+        CreatureId = 180101,
+        Function = "CreateSkillCreature",
+        Location = {
+          30,
+          60,
+          150
+        },
+        MaxCount = 1
+      },
+      [5] = T.RT_378,
+      [6] = T.RT_385
+    },
+    TaskId = 180145
+  },
+  [180146] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 180101,
+        Function = "RemoveSkillCreature"
+      },
+      [2] = {BuffId = 180154, Function = "RemoveBuff"}
+    },
+    TaskId = 180146
+  },
+  [180147] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    TargetFilter = "Feina_Rectangle_Season01",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Ranged",
+        DamageTag = {
+          "Ranged",
+          "Weapon",
+          "Skill1"
+        },
+        DamageType = "Light",
+        Function = "Damage",
+        Rate = "$Source:GetFloat('FeinaSkill01DmgRate')*Source:GetFloat('FeinaSkill01ConsumeNum')$"
+      },
+      [2] = T.RT_377,
+      [3] = T.RT_346,
+      [4] = T.RT_379,
+      [5] = T.RT_381
+    },
+    TaskId = 180147
+  },
+  [180148] = {
+    NotifyName = T.RT_2,
+    ReplaceEffectParam = {
+      Condition = 42,
+      SkillEffect = {180146}
+    },
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 180154,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [2] = {
+        Function = "SetFloat",
+        Key = "FeinaSkill01ConsumeNum",
+        Value = "$math.min(math.floor(Source.RangedWeapon:GetAttr('BulletMax')*Source:GetFloat('FeinaSkill01Consume')),Source:GetFloat('FeinaSkill01Max'),Source.RangedWeapon:GetAttr('MagazineBulletNum'))$"
+      },
+      [3] = {
+        BaseChar = "Self",
+        ConsumeAmount = "$Source:GetFloat('FeinaSkill01ConsumeNum')$",
+        Function = "ConsumeBullet"
+      }
+    },
+    TaskId = 180148
+  },
+  [180149] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = T.RT_385
+    },
+    TaskId = 180149
+  },
   [180211] = {
     NotifyName = T.RT_2,
     TargetFilter = "Target",
@@ -15228,14 +15946,14 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 180201,
         Function = "CreateSkillCreature",
-        Location = T.RT_187,
-        Rotation = T.RT_188
+        Location = T.RT_186,
+        Rotation = T.RT_187
       },
       [2] = {
         CreatureId = 180202,
         Function = "CreateSkillCreature",
-        Location = T.RT_187,
-        Rotation = T.RT_354
+        Location = T.RT_186,
+        Rotation = T.RT_398
       }
     },
     TaskId = 180211
@@ -15271,25 +15989,25 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_227,
+        DamageTag = T.RT_228,
         DamageType = "Light",
         Function = "Damage",
         Rate = 1
       },
-      [2] = T.RT_143,
-      [3] = T.RT_41,
+      [2] = T.RT_142,
+      [3] = T.RT_40,
       [4] = {
         Condition = 180201,
         FXId = 180202,
         Function = "PlayFX"
       },
-      [5] = T.RT_336
+      [5] = T.RT_376
     },
     TaskId = 180232
   },
   [180241] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_356,
+    TaskEffects = T.RT_400,
     TaskId = 180241
   },
   [191301] = {
@@ -15299,7 +16017,7 @@ return ReadOnly("SkillEffects", {
         BaseChar = "Target",
         CreatureId = 19131,
         Function = "CreateSkillCreature",
-        Location = T.RT_362
+        Location = T.RT_406
       }
     },
     TaskId = 191301
@@ -15307,8 +16025,8 @@ return ReadOnly("SkillEffects", {
   [191302] = {
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_358,
-      [2] = T.RT_363,
+      [1] = T.RT_402,
+      [2] = T.RT_407,
       [3] = {FXId = 40201011, Function = "PlayFX"}
     },
     TaskId = 191302
@@ -15316,8 +16034,8 @@ return ReadOnly("SkillEffects", {
   [191303] = {
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_361,
-      [2] = T.RT_363,
+      [1] = T.RT_405,
+      [2] = T.RT_407,
       [3] = {FXId = 40201013, Function = "PlayFX"}
     },
     TaskId = 191303
@@ -15329,7 +16047,7 @@ return ReadOnly("SkillEffects", {
         BaseChar = "Target",
         CreatureId = 19132,
         Function = "CreateSkillCreature",
-        Location = T.RT_362
+        Location = T.RT_406
       }
     },
     TaskId = 191304
@@ -15347,13 +16065,13 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 1
       },
-      [2] = T.RT_363
+      [2] = T.RT_407
     },
     TaskId = 191501
   },
   [191502] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_360,
+    TaskEffects = T.RT_404,
     TaskId = 191502
   },
   [210111] = {
@@ -15378,7 +16096,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Large",
-    TaskEffects = T.RT_526,
+    TaskEffects = T.RT_590,
     TaskId = 210112
   },
   [210113] = {
@@ -15403,7 +16121,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Large",
-    TaskEffects = T.RT_526,
+    TaskEffects = T.RT_590,
     TaskId = 210114
   },
   [210115] = {
@@ -15448,15 +16166,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_232,
-      [2] = T.RT_445,
-      [3] = {
-        BossValue = 233,
-        CauseHit = "HitFly_XY300Z1000",
-        Function = "CutToughness",
-        Value = 100
-      },
-      [4] = T.RT_527
+      [1] = T.RT_253,
+      [2] = T.RT_501,
+      [3] = T.RT_591,
+      [4] = T.RT_592
     },
     TaskId = 210121
   },
@@ -15468,7 +16181,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_40,
+        DamageTag = T.RT_39,
         Delay = 0.3,
         Function = "Damage",
         Rate = "#1"
@@ -15485,7 +16198,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [4] = T.RT_527
+      [4] = T.RT_592
     },
     TaskId = 210122
   },
@@ -15497,7 +16210,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_40,
+        DamageTag = T.RT_39,
         Delay = 0.6,
         Function = "Damage",
         Rate = "#1"
@@ -15514,16 +16227,58 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [4] = T.RT_527
+      [4] = T.RT_592
     },
     TaskId = 210123
   },
   [210131] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_445
+      [1] = T.RT_501
     },
     TaskId = 210131
+  },
+  [210141] = {
+    AllowSkillRangeModify = true,
+    HatredIncrement = 40,
+    NotifyName = T.RT_9,
+    TargetFilter = "Char_Cylinder_Large",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK",
+        DamageTag = {
+          "Skill",
+          "Skill2",
+          "Summon",
+          "ShuimuSummonAttack"
+        },
+        Function = "Damage",
+        Rate = 120
+      },
+      [2] = T.RT_501,
+      [3] = T.RT_591,
+      [4] = T.RT_592,
+      [5] = T.RT_433,
+      [6] = {
+        BaseChar = "Self",
+        Function = "PlaySE",
+        SEId = 210111
+      }
+    },
+    TaskId = 210141
+  },
+  [210142] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK",
+        DamageTag = T.RT_593,
+        DamageType = "Water",
+        Function = "Damage",
+        Rate = 120
+      }
+    },
+    TaskId = 210142
   },
   [210211] = {
     NotifyName = T.RT_2,
@@ -15535,7 +16290,7 @@ return ReadOnly("SkillEffects", {
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 1,
-        SetInt = T.RT_528,
+        SetInt = T.RT_594,
         SingleSummonCount = 1,
         UnitId = 210201,
         UnitType = "Monster"
@@ -15572,7 +16327,7 @@ return ReadOnly("SkillEffects", {
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 2,
-        SetInt = T.RT_528,
+        SetInt = T.RT_594,
         SingleSummonCount = 1,
         UnitId = 210203,
         UnitType = "Monster"
@@ -15614,7 +16369,7 @@ return ReadOnly("SkillEffects", {
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 1,
-        SetInt = T.RT_528,
+        SetInt = T.RT_594,
         SingleSummonCount = 1,
         UnitId = 210204,
         UnitType = "Monster"
@@ -15625,8 +16380,8 @@ return ReadOnly("SkillEffects", {
   [210217] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_529,
-      [2] = T.RT_530
+      [1] = T.RT_595,
+      [2] = T.RT_596
     },
     TaskId = 210217
   },
@@ -15635,9 +16390,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_531,
+      [1] = T.RT_597,
       [2] = T.RT_4,
-      [3] = T.RT_139,
+      [3] = T.RT_138,
       [4] = {Function = "PlaySE", SEId = 210207}
     },
     TaskId = 210221
@@ -15649,16 +16404,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Eve_Sum03",
     TaskEffects = {
       [1] = {
-        BaseChar = "Target",
         Condition = 210206,
-        CreateWithoutTarget = false,
-        CreatureId = 210202,
-        Function = "CreateSkillCreature",
-        Rotation = {
-          -90,
-          0,
-          0
-        }
+        Function = "CreatePointEvent",
+        PointEventId = 210202
       }
     },
     TaskId = 210223
@@ -15669,7 +16417,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_123,
+        DamageTag = T.RT_593,
         Function = "Damage",
         Rate = 9.52
       },
@@ -15678,7 +16426,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_445
+      [3] = T.RT_501
     },
     TaskId = 210224
   },
@@ -15699,7 +16447,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_531,
+      [1] = T.RT_597,
       [2] = {FXId = 210203, Function = "PlayFX"},
       [3] = {
         CauseHit = "HeavyHit_30",
@@ -15731,7 +16479,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {Function = "AddSp", SpChange = 2},
-      [2] = T.RT_532
+      [2] = T.RT_598
     },
     TaskId = 210242
   },
@@ -15763,8 +16511,8 @@ return ReadOnly("SkillEffects", {
         Function = "RemoveBuff",
         LastTime = -1
       },
-      [2] = T.RT_529,
-      [3] = T.RT_530
+      [2] = T.RT_595,
+      [3] = T.RT_596
     },
     TaskId = 210251
   },
@@ -15773,7 +16521,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Eve_Sum03",
     TaskEffects = {
-      [1] = T.RT_531,
+      [1] = T.RT_597,
       [2] = T.RT_4,
       [3] = {
         BossValue = 50,
@@ -15839,7 +16587,7 @@ return ReadOnly("SkillEffects", {
         Function = "CreateUnit",
         LifeTime = 99,
         MaxSummonCount = 8,
-        SetInt = T.RT_528,
+        SetInt = T.RT_594,
         SingleSummonCount = 1,
         UnitId = 210202,
         UnitType = "Monster"
@@ -15869,7 +16617,7 @@ return ReadOnly("SkillEffects", {
         Function = "CreateUnit",
         LifeTime = 20,
         MaxSummonCount = 8,
-        SetInt = T.RT_528,
+        SetInt = T.RT_594,
         SingleSummonCount = "$Source:GetRootSource():GetInt('PassiveWaitingNum')$",
         UnitId = 210202,
         UnitType = "Monster"
@@ -15979,7 +16727,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 20
       },
-      [3] = T.RT_538
+      [3] = T.RT_604
     },
     TaskId = 220113
   },
@@ -16046,7 +16794,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_538
+      [3] = T.RT_604
     },
     TaskId = 220124
   },
@@ -16085,7 +16833,7 @@ return ReadOnly("SkillEffects", {
         Value = 15
       },
       [3] = {FXId = 220101, Function = "PlayFX"},
-      [4] = T.RT_538
+      [4] = T.RT_604
     },
     TaskId = 220131
   },
@@ -16307,7 +17055,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_540,
+      [1] = T.RT_606,
       [2] = {
         BossValue = 3,
         CauseHit = "LightHit_50",
@@ -16319,7 +17067,7 @@ return ReadOnly("SkillEffects", {
   },
   [230134] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_453,
+    TaskEffects = T.RT_515,
     TaskId = 230134
   },
   [230135] = {
@@ -16327,7 +17075,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Zhangyu_TentacleAttackSp",
     TaskEffects = {
-      [1] = T.RT_540,
+      [1] = T.RT_606,
       [2] = {
         BossValue = 3,
         CauseHit = "LightHit_100_F",
@@ -16354,7 +17102,7 @@ return ReadOnly("SkillEffects", {
         FXId = 6,
         Function = "PlayFX"
       },
-      [4] = T.RT_532
+      [4] = T.RT_598
     },
     TaskId = 240103
   },
@@ -16434,7 +17182,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "AlmostAllOtFr",
     TaskEffects = {
-      [1] = T.RT_541,
+      [1] = T.RT_607,
       [2] = {
         Function = "ExecutePassiveFunction",
         FunctionName = "AddbuffSkillintensity",
@@ -16444,10 +17192,13 @@ return ReadOnly("SkillEffects", {
     TaskId = 240121
   },
   [240122] = {
+    DNASeasonAffixReplaceEffect = {
+      [240103] = 240124
+    },
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_541,
+      [1] = T.RT_607,
       [2] = {
         BuffId = 240123,
         Condition = 96,
@@ -16469,16 +17220,36 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 100,
         CauseHit = "HitFly_XY200Z300",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_445
+      [3] = T.RT_501
     },
     TaskId = 240123
+  },
+  [240124] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = T.RT_607,
+      [2] = {
+        BuffId = 240127,
+        Condition = 96,
+        Function = "AddBuff",
+        LastTime = 12
+      },
+      [3] = {
+        BuffId = 240128,
+        Condition = 76,
+        Function = "AddBuff",
+        LastTime = 12
+      }
+    },
+    TaskId = 240124
   },
   [240141] = {
     AllowSkillRangeModify = true,
@@ -16487,7 +17258,12 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_531,
+      [1] = {
+        BaseAttr = "ATK",
+        DamageTag = T.RT_122,
+        Function = "Damage",
+        Rate = "#1"
+      },
       [2] = {
         BossValue = 1,
         CauseHit = "LightHit",
@@ -16503,7 +17279,7 @@ return ReadOnly("SkillEffects", {
       [4] = {
         FXId = 240105,
         Function = "PlayFX",
-        FxRotator = T.RT_209,
+        FxRotator = T.RT_208,
         IsFaceToChar = true
       }
     },
@@ -16519,8 +17295,8 @@ return ReadOnly("SkillEffects", {
   [304100] = {
     TargetFilter = "BossOnline_Skill20Cylinder1",
     TaskEffects = {
-      [1] = T.RT_548,
-      [2] = T.RT_544
+      [1] = T.RT_614,
+      [2] = T.RT_610
     },
     TaskId = 304100
   },
@@ -16537,19 +17313,19 @@ return ReadOnly("SkillEffects", {
   [304102] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_SPTarget01",
-    TaskEffects = T.RT_551,
+    TaskEffects = T.RT_617,
     TaskId = 304102
   },
   [304103] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_SPTarget02",
-    TaskEffects = T.RT_551,
+    TaskEffects = T.RT_617,
     TaskId = 304103
   },
   [304104] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_SPTarget03",
-    TaskEffects = T.RT_551,
+    TaskEffects = T.RT_617,
     TaskId = 304104
   },
   [310111] = {
@@ -16557,7 +17333,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_XLarge120",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BaseAttr = "ATK_Ultra",
         BuffId = "$Source:GetRootSource():GetInt('Skill1Buff')$",
@@ -16571,8 +17347,8 @@ return ReadOnly("SkillEffects", {
         Value = 15
       },
       [4] = {FXId = 310111, Function = "PlayFX"},
-      [5] = T.RT_161,
-      [6] = T.RT_570
+      [5] = T.RT_160,
+      [6] = T.RT_635
     },
     TaskId = 310111
   },
@@ -16644,7 +17420,7 @@ return ReadOnly("SkillEffects", {
   [310131] = {
     AllowSkillRangeModify = true,
     HatredIncrement = 40,
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "Linen_Skill02",
     TaskEffects = {
       [1] = {
@@ -16654,7 +17430,7 @@ return ReadOnly("SkillEffects", {
       },
       [2] = {
         BaseAttr = "ATK_Ultra",
-        DamageTag = T.RT_572,
+        DamageTag = T.RT_637,
         Function = "Damage",
         Rate = "$Source:GetFloat('LinenSkill02ShootRate')*Source:GetCurrentWeaponAttr('MultiShoot', 1)$"
       },
@@ -16674,14 +17450,14 @@ return ReadOnly("SkillEffects", {
         Function = "PlayUIAnim",
         UIName = "UISkill2Linen"
       },
-      [6] = T.RT_570
+      [6] = T.RT_635
     },
     TaskId = 310131
   },
   [310201] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_573,
+      [1] = T.RT_638,
       [2] = {
         FXId = 310213,
         Function = "PlayFX",
@@ -16734,7 +17510,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_574,
+      [2] = T.RT_639,
       [3] = {
         BossValue = 47,
         CauseHit = "HitFly_XY200Z300",
@@ -16742,9 +17518,9 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 33
       },
-      [4] = T.RT_446,
-      [5] = T.RT_575,
-      [6] = T.RT_114
+      [4] = T.RT_502,
+      [5] = T.RT_640,
+      [6] = T.RT_113
     },
     TaskId = 310203
   },
@@ -16794,18 +17570,18 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Target",
-    TaskEffects = T.RT_577,
+    TaskEffects = T.RT_642,
     TaskId = 310212
   },
   [310213] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 310213
   },
   [310214] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_578,
+      [1] = T.RT_643,
       [2] = {
         FXId = 310215,
         Function = "PlayFX",
@@ -16817,7 +17593,7 @@ return ReadOnly("SkillEffects", {
   [310215] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_578,
+      [1] = T.RT_643,
       [2] = {
         FXId = 310216,
         Function = "PlayFX",
@@ -16847,8 +17623,8 @@ return ReadOnly("SkillEffects", {
         Value = 33
       },
       [3] = {Function = "PlaySE", SEId = 310201},
-      [4] = T.RT_114,
-      [5] = T.RT_446
+      [4] = T.RT_113,
+      [5] = T.RT_502
     },
     TaskId = 310216
   },
@@ -16872,13 +17648,13 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Target",
-    TaskEffects = T.RT_577,
+    TaskEffects = T.RT_642,
     TaskId = 310218
   },
   [310219] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_573,
+      [1] = T.RT_638,
       [2] = {
         FXId = 310214,
         Function = "PlayFX",
@@ -16919,6 +17695,50 @@ return ReadOnly("SkillEffects", {
     },
     TaskId = 310222
   },
+  [310231] = {
+    TargetFilter = "Target",
+    TaskEffects = T.RT_646,
+    TaskId = 310231
+  },
+  [310232] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {BuffId = 310222, Function = "RemoveBuff"}
+    },
+    TaskId = 310232
+  },
+  [310233] = {
+    TaskEffects = {
+      [1] = {
+        Function = "ExecutePassiveFunction",
+        FunctionName = "ExecuteSkill1_Quit",
+        PassiveEffectId = 310202
+      }
+    },
+    TaskId = 310233
+  },
+  [310234] = {
+    HatredIncrement = 40,
+    SkillEffectSourceFlag = "RootSource",
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Char",
+        DamageTag = T.RT_122,
+        Function = "Damage",
+        Rate = 9.03552
+      },
+      [2] = T.RT_641,
+      [3] = {Function = "PlaySE", SEId = 310214},
+      [4] = T.RT_502
+    },
+    TaskId = 310234
+  },
+  [310235] = {
+    TargetFilter = "Target",
+    TaskEffects = T.RT_646,
+    TaskId = 310235
+  },
   [310311] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
@@ -16953,16 +17773,16 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Yeer_Skill01_Enemy",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 120,
         CauseHit = "HitFly_XY0Z500",
         Function = "CutToughness",
         Value = 120
       },
-      [3] = T.RT_189,
-      [4] = T.RT_579,
-      [5] = T.RT_446
+      [3] = T.RT_188,
+      [4] = T.RT_647,
+      [5] = T.RT_502
     },
     TaskId = 310313
   },
@@ -16988,16 +17808,16 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Yeer_Skill01_Enemy",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 20,
         CauseHit = "HitFly_XY0Z500",
         Function = "CutToughness",
         Value = 20
       },
-      [3] = T.RT_189,
-      [4] = T.RT_579,
-      [5] = T.RT_446
+      [3] = T.RT_188,
+      [4] = T.RT_647,
+      [5] = T.RT_502
     },
     TaskId = 310315
   },
@@ -17065,14 +17885,14 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 25
       },
-      [3] = T.RT_189,
+      [3] = T.RT_188,
       [4] = {
         Function = "CameraShake",
         IsSceneCameraShake = true,
         OuterRadius = 1000,
         ShakeClass = "BP_Camera_Yeer_Explode_Heavy"
       },
-      [5] = T.RT_446
+      [5] = T.RT_502
     },
     TaskId = 310322
   },
@@ -17090,8 +17910,8 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_446
+      [1] = T.RT_197,
+      [2] = T.RT_502
     },
     TaskId = 310331
   },
@@ -17101,14 +17921,14 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Yeer_Skill01_Enemy",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 120,
         CauseHit = "HitFly_Force_Common",
         Function = "CutToughness",
         Value = 120
       },
-      [3] = T.RT_189,
+      [3] = T.RT_188,
       [4] = {
         FXId = 2030102,
         Function = "PlayFX",
@@ -17159,14 +17979,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         DamageType = "Fire",
         Function = "Damage",
         Rate = "#1",
         TriggerProbability = 1
       },
-      [2] = T.RT_199,
-      [3] = T.RT_167,
+      [2] = T.RT_198,
+      [3] = T.RT_166,
       [4] = {Function = "PlaySE", SEId = 310404}
     },
     TaskId = 310414
@@ -17189,14 +18009,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         DamageType = "Fire",
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_199,
-      [3] = T.RT_167,
-      [4] = T.RT_77,
+      [2] = T.RT_198,
+      [3] = T.RT_166,
+      [4] = T.RT_76,
       [5] = {Function = "PlaySE", SEId = 310403}
     },
     TaskId = 310419
@@ -17209,19 +18029,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_40,
+        DamageTag = T.RT_39,
         DamageType = "Fire",
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_199,
+      [2] = T.RT_198,
       [3] = {
         CauseHit = "LightHit_50",
         Function = "CutToughness",
         Value = 30
       },
-      [4] = T.RT_77,
-      [5] = T.RT_580
+      [4] = T.RT_76,
+      [5] = T.RT_648
     },
     TaskId = 310421
   },
@@ -17259,7 +18079,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_581,
+        DamageTag = T.RT_649,
         DamageType = "Fire",
         Function = "Damage",
         Rate = "#1"
@@ -17269,7 +18089,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = -1
       },
-      [3] = T.RT_580
+      [3] = T.RT_648
     },
     TaskId = 310426
   },
@@ -17278,7 +18098,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_581,
+        DamageTag = T.RT_649,
         DamageType = "Fire",
         Function = "Damage",
         Rate = "#1",
@@ -17292,14 +18112,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_40,
+        DamageTag = T.RT_39,
         DamageType = "Fire",
         Function = "Damage",
         Rate = 6.6
       },
       [2] = {FXId = 310404, Function = "PlayFX"},
-      [3] = T.RT_582,
-      [4] = T.RT_77
+      [3] = T.RT_650,
+      [4] = T.RT_76
     },
     TaskId = 310431
   },
@@ -17329,7 +18149,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_580
+      [2] = T.RT_648
     },
     TaskId = 310433
   },
@@ -17354,7 +18174,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         DamageType = "Fire",
         Function = "Damage",
         Rate = "#1",
@@ -17371,7 +18191,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         NormalToHit = true
       },
-      [4] = T.RT_446,
+      [4] = T.RT_502,
       [5] = {Function = "PlaySE", SEId = 320104}
     },
     TaskId = 320112
@@ -17383,7 +18203,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         DamageType = "Fire",
         Delay = 0.1,
         Function = "Damage",
@@ -17446,11 +18266,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_XLarge",
     TaskEffects = {
-      [1] = T.RT_584,
-      [2] = T.RT_585,
-      [3] = T.RT_586,
-      [4] = T.RT_446,
-      [5] = T.RT_587
+      [1] = T.RT_652,
+      [2] = T.RT_653,
+      [3] = T.RT_654,
+      [4] = T.RT_502,
+      [5] = T.RT_655
     },
     TaskId = 320123
   },
@@ -17460,12 +18280,12 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_XLarge",
     TaskEffects = {
-      [1] = T.RT_584,
-      [2] = T.RT_585,
-      [3] = T.RT_586,
-      [4] = T.RT_446,
+      [1] = T.RT_652,
+      [2] = T.RT_653,
+      [3] = T.RT_654,
+      [4] = T.RT_502,
       [5] = {FXId = 320111, Function = "PlayFX"},
-      [6] = T.RT_587
+      [6] = T.RT_655
     },
     TaskId = 320124
   },
@@ -17486,7 +18306,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 14,
         CauseHit = "HitFly_XY200Z300_F",
@@ -17601,11 +18421,11 @@ return ReadOnly("SkillEffects", {
           60
         }
       },
-      [4] = T.RT_589,
-      [5] = T.RT_589,
-      [6] = T.RT_589,
-      [7] = T.RT_589,
-      [8] = T.RT_589
+      [4] = T.RT_657,
+      [5] = T.RT_657,
+      [6] = T.RT_657,
+      [7] = T.RT_657,
+      [8] = T.RT_657
     },
     TaskId = 320232
   },
@@ -17653,7 +18473,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_400,
+      [2] = T.RT_449,
       [3] = {FXId = 320205, Function = "PlayFX"},
       [4] = {
         BuffId = 320201,
@@ -17702,7 +18522,7 @@ return ReadOnly("SkillEffects", {
         BySource = 1,
         Function = "RemoveBuff"
       },
-      [5] = T.RT_590
+      [5] = T.RT_658
     },
     TaskId = 320241
   },
@@ -17745,23 +18565,35 @@ return ReadOnly("SkillEffects", {
         FXId = 7,
         Function = "PlayFX"
       },
-      [3] = T.RT_590
+      [3] = T.RT_658
     },
     TaskId = 320243
   },
   [320311] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_592,
+    TaskEffects = {
+      [1] = {
+        CreatureId = 320301,
+        Function = "CreateSkillCreature"
+      }
+    },
     TaskId = 320311
   },
   [320312] = {
     AllowSkillRangeModify = true,
     HatredIncrement = 40,
-    TargetFilter = "Char_Sphere_Middle",
+    TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_593,
-      [2] = {FXId = 320311, Function = "PlayFX"}
+      [1] = T.RT_197,
+      [2] = {FXId = 320311, Function = "PlayFX"},
+      [3] = {
+        BossValue = 5,
+        CauseHit = "HeavyHit_30",
+        Function = "CutToughness",
+        Value = 100
+      },
+      [4] = T.RT_659
     },
     TaskId = 320312
   },
@@ -17770,13 +18602,34 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_593,
-      [2] = {FXId = 320312, Function = "PlayFX"}
+      [1] = T.RT_197,
+      [2] = {FXId = 320312, Function = "PlayFX"},
+      [3] = {
+        BossValue = 15,
+        CauseHit = "HitFly_XY200Z500",
+        Function = "CutToughness",
+        Value = 100
+      },
+      [4] = T.RT_659,
+      [5] = {
+        FeedbackPath = "FE_Medium",
+        Function = "PlayForceFeedback",
+        Tag = "Skill1"
+      }
     },
     TaskId = 320313
   },
+  [320314] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_197,
+      [2] = T.RT_138,
+      [3] = T.RT_659
+    },
+    TaskId = 320314
+  },
   [320321] = {
-    NotifyName = T.RT_9,
+    NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -17788,10 +18641,11 @@ return ReadOnly("SkillEffects", {
     TaskId = 320321
   },
   [320322] = {
-    NotifyName = T.RT_2,
+    NotifyName = T.RT_9,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
+        Delay = 0.5,
         FixLocation = true,
         Function = "CreateUnit",
         LifeTime = -1,
@@ -17800,38 +18654,470 @@ return ReadOnly("SkillEffects", {
         UnitId = 320301,
         UnitType = "Monster",
         UseSaveLoc = "KajiaSum01"
+      },
+      [2] = {
+        FixLocation = true,
+        Function = "CreateUnit",
+        LifeTime = -1,
+        MaxSummonCount = 2,
+        SingleSummonCount = 1,
+        UnitId = 320302,
+        UnitType = "Monster",
+        UseSaveLoc = "KajiaSum02"
+      },
+      [3] = {
+        FixLocation = true,
+        Function = "CreateUnit",
+        LifeTime = -1,
+        MaxSummonCount = 2,
+        SingleSummonCount = 1,
+        UnitId = 320302,
+        UnitType = "Monster",
+        UseSaveLoc = "KajiaSum03"
       }
     },
     TaskId = 320322
   },
+  [320323] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 320301,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [2] = {
+        BuffId = 320351,
+        Function = "AddBuff",
+        LastTime = -1
+      }
+    },
+    TaskId = 320323
+  },
+  [320324] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {BuffId = 320301, Function = "RemoveBuff"}
+    },
+    TaskId = 320324
+  },
+  [320325] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "ExecutePassiveFunction",
+        FunctionName = "ChangeSummonAttack",
+        PassiveEffectId = 320301
+      },
+      [2] = T.RT_660,
+      [3] = T.RT_661
+    },
+    TaskId = 320325
+  },
   [320331] = {
     NotifyName = T.RT_2,
-    TargetFilter = "Target",
-    TaskEffects = T.RT_592,
+    TargetFilter = "BTTarget",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 320331,
+        Function = "CreateSkillCreature",
+        RandomOffsetX = T.RT_464,
+        RandomOffsetY = T.RT_464,
+        RandomOffsetZ = T.RT_465
+      },
+      [2] = {
+        FXId = 320322,
+        Function = "PlayFX",
+        IsAttached = true
+      }
+    },
     TaskId = 320331
   },
   [320332] = {
+    TargetFilter = "Target",
     TaskEffects = {
-      [1] = {
-        BaseAttr = "ATK_Char",
-        DamageTag = T.RT_123,
-        Function = "Damage",
-        Rate = 5
-      }
+      [1] = T.RT_663,
+      [2] = {FXId = 320323, Function = "PlayFX"},
+      [3] = T.RT_664,
+      [4] = T.RT_665
     },
     TaskId = 320332
   },
   [320333] = {
     NotifyName = T.RT_2,
-    TargetFilter = "Target",
-    TaskEffects = T.RT_592,
+    TargetFilter = "BTTarget",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 320332,
+        Function = "CreateSkillCreature"
+      },
+      [2] = {
+        FXId = 320325,
+        Function = "PlayFX",
+        IsAttached = true
+      }
+    },
     TaskId = 320333
   },
   [320334] = {
-    NotifyName = T.RT_2,
     TargetFilter = "Target",
-    TaskEffects = T.RT_592,
+    TaskEffects = {
+      [1] = T.RT_663,
+      [2] = {FXId = 320326, Function = "PlayFX"},
+      [3] = T.RT_666,
+      [4] = T.RT_667
+    },
     TaskId = 320334
+  },
+  [320335] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "BTTarget",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 320333,
+        Function = "CreateSkillCreature"
+      },
+      [2] = {
+        FXId = 320328,
+        Function = "PlayFX",
+        IsAttached = true
+      }
+    },
+    TaskId = 320335
+  },
+  [320336] = {
+    AllowSkillRangeModify = true,
+    TargetFilter = "Char_Sphere_Middle",
+    TaskEffects = T.RT_670,
+    TaskId = 320336
+  },
+  [320337] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {FXId = 320329, Function = "PlayFX"}
+    },
+    TaskId = 320337
+  },
+  [320338] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        FXId = 320330,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true
+      },
+      [2] = T.RT_671
+    },
+    TaskId = 320338
+  },
+  [320340] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "ExecuteClientPassiveFunction",
+        FunctionName = "CreatePaotai"
+      }
+    },
+    TaskId = 320340
+  },
+  [320341] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 320321,
+        Function = "AddBuff",
+        LastTime = -1
+      }
+    },
+    TaskId = 320341
+  },
+  [320342] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "ExecuteClientPassiveFunction",
+        FunctionName = "PaotaiEnd"
+      },
+      [2] = {
+        Delay = 1.6,
+        Function = "ExecuteClientPassiveFunction",
+        FunctionName = "RemovePaotai"
+      }
+    },
+    TaskId = 320342
+  },
+  [320343] = {
+    EffectExecuteTiming = "Enter",
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {BuffId = 320321, Function = "RemoveBuff"}
+    },
+    TaskId = 320343
+  },
+  [320351] = {
+    EffectExecuteTiming = "Enter",
+    ReplaceEffectParam = {
+      Condition = 320302,
+      SkillEffect = {320353}
+    },
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "StartLoopShoot",
+        LoopInterval = 0.1,
+        LoopShootId = 320301,
+        SkillEffect = {320361}
+      },
+      [2] = {
+        Function = "ExecuteClientPassiveFunction",
+        FunctionName = "PlaySe01"
+      }
+    },
+    TaskId = 320351
+  },
+  [320352] = {
+    NotifyName = T.RT_2,
+    ReplaceEffectParam = {
+      Condition = 320302,
+      SkillEffect = {320354}
+    },
+    TargetFilter = "Self",
+    TaskEffects = T.RT_674,
+    TaskId = 320352
+  },
+  [320353] = {
+    EffectExecuteTiming = "Enter",
+    ReplaceEffectParam = {
+      Condition = 320303,
+      SkillEffect = {320355}
+    },
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "StartLoopShoot",
+        LoopInterval = 0.5,
+        LoopShootId = 320301,
+        SkillEffect = {320362}
+      }
+    },
+    TaskId = 320353
+  },
+  [320354] = {
+    NotifyName = T.RT_2,
+    ReplaceEffectParam = {
+      Condition = 320303,
+      SkillEffect = {320356}
+    },
+    TargetFilter = "Self",
+    TaskEffects = T.RT_674,
+    TaskId = 320354
+  },
+  [320355] = {
+    EffectExecuteTiming = "Enter",
+    ReplaceEffectParam = {
+      Condition = 320304,
+      SkillEffect = {320351}
+    },
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "StartLoopShoot",
+        LoopInterval = 0.5,
+        LoopShootId = 320301,
+        SkillEffect = {320363}
+      }
+    },
+    TaskId = 320355
+  },
+  [320356] = {
+    NotifyName = T.RT_2,
+    ReplaceEffectParam = {
+      Condition = 320304,
+      SkillEffect = {320352}
+    },
+    TargetFilter = "Self",
+    TaskEffects = T.RT_674,
+    TaskId = 320356
+  },
+  [320361] = {
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 320321,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        RandomOffsetX = T.RT_464,
+        RandomOffsetY = T.RT_464,
+        RandomOffsetZ = T.RT_465
+      },
+      [2] = T.RT_95,
+      [3] = {
+        Function = "ExecuteClientPassiveFunction",
+        FunctionName = "PlayOpenfireFx1"
+      },
+      [4] = {
+        Function = "CameraShake",
+        ShakeClass = "BP_CS_Kajia_Skill02_Shoot01"
+      }
+    },
+    TaskId = 320361
+  },
+  [320362] = {
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 320322,
+        Direction = "Camera",
+        Function = "CreateSkillCreature"
+      },
+      [2] = T.RT_95,
+      [3] = {
+        Function = "ExecuteClientPassiveFunction",
+        FunctionName = "PlayOpenfireFx2"
+      },
+      [4] = {
+        Function = "CameraShake",
+        ShakeClass = "BP_CS_Kajia_Skill02_Shoot02"
+      },
+      [5] = {
+        BaseChar = "Self",
+        Function = "PlaySE",
+        SEId = 320311
+      }
+    },
+    TaskId = 320362
+  },
+  [320363] = {
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 320323,
+        Direction = "Camera",
+        Function = "CreateSkillCreature"
+      },
+      [2] = T.RT_95,
+      [3] = {
+        Function = "ExecuteClientPassiveFunction",
+        FunctionName = "PlayOpenfireFx3"
+      },
+      [4] = {
+        Function = "CameraShake",
+        ShakeClass = "BP_CS_Kajia_Skill02_Shoot03"
+      },
+      [5] = {
+        BaseChar = "Self",
+        Function = "PlaySE",
+        SEId = 320312
+      }
+    },
+    TaskId = 320363
+  },
+  [320364] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_663,
+      [2] = {FXId = 320343, Function = "PlayFX"},
+      [3] = T.RT_664,
+      [4] = T.RT_665
+    },
+    TaskId = 320364
+  },
+  [320365] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_663,
+      [2] = {FXId = 320346, Function = "PlayFX"},
+      [3] = T.RT_666,
+      [4] = T.RT_667
+    },
+    TaskId = 320365
+  },
+  [320366] = {
+    AllowSkillRangeModify = true,
+    TargetFilter = "Char_Sphere_Middle",
+    TaskEffects = T.RT_670,
+    TaskId = 320366
+  },
+  [320367] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {FXId = 320349, Function = "PlayFX"}
+    },
+    TaskId = 320367
+  },
+  [320368] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        FXId = 320350,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true
+      },
+      [2] = T.RT_671
+    },
+    TaskId = 320368
+  },
+  [320371] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "ExecutePassiveFunction",
+        FunctionName = "ChangeShootingType",
+        PassiveEffectId = 320301
+      },
+      [2] = T.RT_660,
+      [3] = T.RT_661
+    },
+    TaskId = 320371
+  },
+  [320381] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_290,
+      [2] = T.RT_114,
+      [3] = {Function = "PlaySE", SEId = 320309}
+    },
+    TaskId = 320381
+  },
+  [320382] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseChar = "Target",
+        FXId = 320332,
+        Function = "PlayFX"
+      }
+    },
+    TaskId = 320382
+  },
+  [320391] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Char",
+        DamageTag = T.RT_675,
+        DamageType = "Fire",
+        Function = "Damage",
+        Rate = 5
+      },
+      [2] = {
+        BaseChar = "Target",
+        FXId = 320333,
+        Function = "PlayFX"
+      }
+    },
+    TaskId = 320391
   },
   [330111] = {
     AllowSkillRangeModify = true,
@@ -17839,7 +19125,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_12,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_600,
+    TaskEffects = T.RT_683,
     TaskId = 330111
   },
   [330112] = {
@@ -17848,7 +19134,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_602,
+    TaskEffects = T.RT_685,
     TaskId = 330112
   },
   [330114] = {
@@ -17857,7 +19143,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_12,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_600,
+    TaskEffects = T.RT_683,
     TaskId = 330114
   },
   [330115] = {
@@ -17866,7 +19152,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_602,
+    TaskEffects = T.RT_685,
     TaskId = 330115
   },
   [330116] = {
@@ -17889,20 +19175,20 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 330111,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_209,
-        Scale = T.RT_506
+        Rotation = T.RT_208,
+        Scale = T.RT_568
       },
       [2] = {
         CreatureId = 330111,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_147,
-        Scale = T.RT_506
+        Rotation = T.RT_146,
+        Scale = T.RT_568
       },
       [3] = {
         CreatureId = 330111,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_146,
-        Scale = T.RT_506
+        Rotation = T.RT_145,
+        Scale = T.RT_568
       }
     },
     TaskId = 330121
@@ -17916,7 +19202,7 @@ return ReadOnly("SkillEffects", {
     },
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 60,
         CauseHit = "HitFly_Force_Common",
@@ -17924,7 +19210,7 @@ return ReadOnly("SkillEffects", {
         Value = 30
       },
       [3] = {FXId = 330101, Function = "PlayFX"},
-      [4] = T.RT_603,
+      [4] = T.RT_686,
       [5] = {
         FeedbackPath = "FE_ExtraLight_L",
         Function = "PlayForceFeedback",
@@ -17938,10 +19224,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_232,
-      [2] = T.RT_604,
+      [1] = T.RT_253,
+      [2] = T.RT_687,
       [3] = {FXId = 330102, Function = "PlayFX"},
-      [4] = T.RT_603
+      [4] = T.RT_686
     },
     TaskId = 330124
   },
@@ -17950,7 +19236,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_232
+      [1] = T.RT_253
     },
     TaskId = 330125
   },
@@ -17959,8 +19245,8 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_232,
-      [2] = T.RT_604,
+      [1] = T.RT_253,
+      [2] = T.RT_687,
       [3] = {FXId = 330103, Function = "PlayFX"},
       [4] = {
         Falloff = 0.1,
@@ -18068,10 +19354,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_635,
-      [3] = T.RT_118,
-      [4] = T.RT_308,
+      [1] = T.RT_197,
+      [2] = T.RT_718,
+      [3] = T.RT_117,
+      [4] = T.RT_348,
       [5] = {Function = "PlaySE", SEId = 410104}
     },
     TaskId = 410114
@@ -18080,11 +19366,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_198,
-      [2] = T.RT_635,
-      [3] = T.RT_118,
-      [4] = T.RT_308,
-      [5] = T.RT_636
+      [1] = T.RT_197,
+      [2] = T.RT_718,
+      [3] = T.RT_117,
+      [4] = T.RT_348,
+      [5] = T.RT_719
     },
     TaskId = 410115
   },
@@ -18169,15 +19455,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BuffId = 410121,
         Function = "AddBuff",
         LastTime = 6
       },
-      [3] = T.RT_635,
-      [4] = T.RT_637,
-      [5] = T.RT_118
+      [3] = T.RT_718,
+      [4] = T.RT_720,
+      [5] = T.RT_117
     },
     TaskId = 410122
   },
@@ -18185,15 +19471,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BuffId = 410122,
         Function = "AddBuff",
         LastTime = 6
       },
-      [3] = T.RT_635,
-      [4] = T.RT_637,
-      [5] = T.RT_118
+      [3] = T.RT_718,
+      [4] = T.RT_720,
+      [5] = T.RT_117
     },
     TaskId = 410123
   },
@@ -18201,16 +19487,16 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_232,
-      [2] = T.RT_635,
-      [3] = T.RT_637,
-      [4] = T.RT_118
+      [1] = T.RT_253,
+      [2] = T.RT_718,
+      [3] = T.RT_720,
+      [4] = T.RT_117
     },
     TaskId = 410124
   },
   [410125] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_638,
+    TaskEffects = T.RT_721,
     TaskId = 410125
   },
   [410126] = {
@@ -18219,15 +19505,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Sphere_large",
     TaskEffects = {
-      [1] = T.RT_232,
-      [2] = T.RT_118,
+      [1] = T.RT_253,
+      [2] = T.RT_117,
       [3] = {FXId = 410127, Function = "PlayFX"},
       [4] = {
         CauseHit = "HitFly_XY0Z500",
         Function = "CutToughness",
         Value = 90
       },
-      [5] = T.RT_636
+      [5] = T.RT_719
     },
     TaskId = 410126
   },
@@ -18246,7 +19532,7 @@ return ReadOnly("SkillEffects", {
   },
   [410141] = {
     TargetFilter = "Char_Sphere_Small_Trgt",
-    TaskEffects = T.RT_638,
+    TaskEffects = T.RT_721,
     TaskId = 410141
   },
   [410211] = {
@@ -18255,7 +19541,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 410201,
         Function = "CreateSkillCreature",
-        Location = T.RT_639
+        Location = T.RT_722
       }
     },
     TaskId = 410211
@@ -18276,7 +19562,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Middle180",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 40,
         CauseHit = "HitFly_XY0Z500",
@@ -18291,7 +19577,7 @@ return ReadOnly("SkillEffects", {
         OuterRadius = 500,
         ShakeClass = "BP_Camera_Zhiliu_Skill02"
       },
-      [4] = T.RT_640
+      [4] = T.RT_723
     },
     TaskId = 410213
   },
@@ -18300,14 +19586,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 82,
         CauseHit = "HitFly_XY400Z300",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_640
+      [3] = T.RT_723
     },
     TaskId = 410214
   },
@@ -18355,7 +19641,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 410211,
         Function = "CreateSkillCreature",
-        Location = T.RT_639
+        Location = T.RT_722
       }
     },
     TaskId = 410221
@@ -18364,7 +19650,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 89,
         CauseHit = "HitFly_XY800Z400",
@@ -18405,7 +19691,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 105,
         CauseHit = "LightHit",
@@ -18468,7 +19754,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Zhiliu_TT",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 90,
         CauseHit = "HitFly_XY0Z500",
@@ -18573,8 +19859,8 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature",
         UseSaveLoc = "ZhiliuTD"
       },
-      [2] = T.RT_641,
-      [3] = T.RT_642,
+      [2] = T.RT_724,
+      [3] = T.RT_725,
       [4] = {
         ATKBase = "ATK_Char",
         CreatureId = 410224,
@@ -18598,14 +19884,14 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 25,
         CauseHit = "LightHit",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_643
+      [3] = T.RT_726
     },
     TaskId = 410243
   },
@@ -18619,7 +19905,7 @@ return ReadOnly("SkillEffects", {
         FXId = 410216,
         Function = "PlayFX"
       },
-      [3] = T.RT_644
+      [3] = T.RT_727
     },
     TaskId = 410244
   },
@@ -18627,27 +19913,27 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 100,
         CauseHit = "HitFly_XY0Z500",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_643
+      [3] = T.RT_726
     },
     TaskId = 410245
   },
   [410246] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_356,
+    TaskEffects = T.RT_400,
     TaskId = 410246
   },
   [410247] = {
     SkillEffectSourceFlag = "RootSource",
     TaskEffects = {
-      [1] = T.RT_645,
-      [2] = T.RT_646,
+      [1] = T.RT_728,
+      [2] = T.RT_729,
       [3] = {
         ATKBase = "ATK_Char",
         CreatureId = 410225,
@@ -18659,7 +19945,7 @@ return ReadOnly("SkillEffects", {
   [410248] = {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_650,
+    TaskEffects = T.RT_733,
     TaskId = 410248
   },
   [410249] = {
@@ -18677,7 +19963,7 @@ return ReadOnly("SkillEffects", {
   [410250] = {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Cylinder_Middle",
-    TaskEffects = T.RT_650,
+    TaskEffects = T.RT_733,
     TaskId = 410250
   },
   [410251] = {
@@ -18693,7 +19979,7 @@ return ReadOnly("SkillEffects", {
   },
   [410252] = {
     TaskEffects = {
-      [1] = T.RT_646
+      [1] = T.RT_729
     },
     TaskId = 410252
   },
@@ -18724,8 +20010,8 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature",
         UseSaveLoc = "ZhiliuTD"
       },
-      [2] = T.RT_641,
-      [3] = T.RT_642,
+      [2] = T.RT_724,
+      [3] = T.RT_725,
       [4] = {
         ATKBase = "ATK_Char",
         CreatureId = 410244,
@@ -18755,15 +20041,15 @@ return ReadOnly("SkillEffects", {
         FXId = 410236,
         Function = "PlayFX"
       },
-      [3] = T.RT_644
+      [3] = T.RT_727
     },
     TaskId = 410264
   },
   [410267] = {
     SkillEffectSourceFlag = "RootSource",
     TaskEffects = {
-      [1] = T.RT_645,
-      [2] = T.RT_646,
+      [1] = T.RT_728,
+      [2] = T.RT_729,
       [3] = {
         ATKBase = "ATK_Char",
         CreatureId = 410245,
@@ -18780,7 +20066,7 @@ return ReadOnly("SkillEffects", {
       SkillEffect = {410313}
     },
     TargetFilter = "SpLise_Skill01_01",
-    TaskEffects = T.RT_659,
+    TaskEffects = T.RT_742,
     TaskId = 410311
   },
   [410312] = {
@@ -18799,7 +20085,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "SpLise_Skill01_02",
-    TaskEffects = T.RT_659,
+    TaskEffects = T.RT_742,
     TaskId = 410313
   },
   [410321] = {
@@ -18896,15 +20182,15 @@ return ReadOnly("SkillEffects", {
     },
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_660,
+      [1] = T.RT_743,
       [2] = {
         AimSkeletal = "hit1",
         CreatureId = 410301,
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [3] = T.RT_72,
-      [4] = T.RT_96,
+      [3] = T.RT_71,
+      [4] = T.RT_95,
       [5] = {
         Function = "CameraShake",
         ShakeClass = "BP_CS_SPLise_Skill02Shoot"
@@ -18927,15 +20213,15 @@ return ReadOnly("SkillEffects", {
         Function = "Executeskilleffect",
         Skill = 410301
       },
-      [2] = T.RT_660,
+      [2] = T.RT_743,
       [3] = {
         AimSkeletal = "hit1",
         CreatureId = 410304,
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [4] = T.RT_72,
-      [5] = T.RT_96,
+      [4] = T.RT_71,
+      [5] = T.RT_95,
       [6] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -18978,7 +20264,7 @@ return ReadOnly("SkillEffects", {
           80
         }
       },
-      [3] = T.RT_72
+      [3] = T.RT_71
     },
     TaskId = 410332
   },
@@ -18986,10 +20272,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_662,
-      [2] = T.RT_663,
-      [3] = T.RT_372,
-      [4] = T.RT_664
+      [1] = T.RT_745,
+      [2] = T.RT_746,
+      [3] = T.RT_418,
+      [4] = T.RT_747
     },
     TaskId = 410333
   },
@@ -18997,10 +20283,10 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_662,
-      [2] = T.RT_663,
-      [3] = T.RT_665,
-      [4] = T.RT_666
+      [1] = T.RT_745,
+      [2] = T.RT_746,
+      [3] = T.RT_748,
+      [4] = T.RT_749
     },
     TaskId = 410334
   },
@@ -19008,9 +20294,9 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_668,
-      [2] = T.RT_372,
-      [3] = T.RT_664
+      [1] = T.RT_751,
+      [2] = T.RT_418,
+      [3] = T.RT_747
     },
     TaskId = 410335
   },
@@ -19018,16 +20304,16 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_668,
-      [2] = T.RT_665,
-      [3] = T.RT_666
+      [1] = T.RT_751,
+      [2] = T.RT_748,
+      [3] = T.RT_749
     },
     TaskId = 410336
   },
   [410337] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_256
+      [1] = T.RT_277
     },
     TaskId = 410337
   },
@@ -19035,15 +20321,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_669,
-      [2] = T.RT_669,
-      [3] = T.RT_72
+      [1] = T.RT_752,
+      [2] = T.RT_752,
+      [3] = T.RT_71
     },
     TaskId = 410338
   },
   [410339] = {
     NotifyName = T.RT_2,
-    TaskEffects = T.RT_671,
+    TaskEffects = T.RT_754,
     TaskId = 410339
   },
   [410341] = {
@@ -19072,14 +20358,14 @@ return ReadOnly("SkillEffects", {
   },
   [410343] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_671,
+    TaskEffects = T.RT_754,
     TaskId = 410343
   },
   [410344] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_670,
+      [1] = T.RT_753,
       [2] = {
         ClientSkillLogicId = 410301,
         Function = "ExecuteClientSkillLogicFunction",
@@ -19127,7 +20413,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Function = "ChargeBullet",
-        UltraWeapon = T.RT_309
+        UltraWeapon = T.RT_349
       }
     },
     TaskId = 410351
@@ -19139,7 +20425,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         Condition = 410302,
         Function = "ChargeBullet",
-        UltraWeapon = T.RT_309
+        UltraWeapon = T.RT_349
       },
       [2] = {
         Condition = 410302,
@@ -19211,17 +20497,62 @@ return ReadOnly("SkillEffects", {
     },
     TaskId = 410364
   },
-  [420111] = {
-    NotifyName = T.RT_2,
+  [410371] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_680,
+      [1] = {
+        BuffId = 410341,
+        Function = "AddBuff",
+        LastTime = -1
+      },
       [2] = {
-        BuffId = 420114,
-        Condition = 420102,
+        BuffId = 410331,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [3] = {
+        BuffId = 410332,
         Function = "AddBuff",
         LastTime = -1
       }
+    },
+    TaskId = 410371
+  },
+  [410372] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 410341,
+        Function = "RemoveBuff",
+        LastTime = -1
+      },
+      [2] = {
+        BuffId = 410331,
+        Function = "RemoveBuff",
+        LastTime = -1
+      },
+      [3] = {
+        BuffId = 410332,
+        Function = "RemoveBuff",
+        LastTime = -1
+      }
+    },
+    TaskId = 410372
+  },
+  [420111] = {
+    DNASeasonAffixReplaceEffect = {
+      [420101] = 420146
+    },
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 420111,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [2] = T.RT_763,
+      [3] = T.RT_764
     },
     TaskId = 420111
   },
@@ -19245,7 +20576,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 420101,
-        DefaultLocationOffset = T.RT_209,
+        DefaultLocationOffset = T.RT_208,
         Delay = 0.1,
         Function = "CreateSkillCreature"
       },
@@ -19265,7 +20596,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 420101,
-        DefaultLocationOffset = T.RT_209,
+        DefaultLocationOffset = T.RT_208,
         Delay = 0.3,
         Function = "CreateSkillCreature"
       }
@@ -19278,7 +20609,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 420101,
-        DefaultLocationOffset = T.RT_209,
+        DefaultLocationOffset = T.RT_208,
         Delay = 0.5,
         Function = "CreateSkillCreature"
       },
@@ -19298,7 +20629,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 420101,
-        DefaultLocationOffset = T.RT_209,
+        DefaultLocationOffset = T.RT_208,
         Delay = 0.7,
         Function = "CreateSkillCreature"
       }
@@ -19311,7 +20642,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 420101,
-        DefaultLocationOffset = T.RT_209,
+        DefaultLocationOffset = T.RT_208,
         Delay = 0.9,
         Function = "CreateSkillCreature"
       },
@@ -19324,21 +20655,6 @@ return ReadOnly("SkillEffects", {
       }
     },
     TaskId = 420117
-  },
-  [420118] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = T.RT_680,
-      [2] = {
-        BuffCount = 2,
-        BuffId = 420114,
-        Condition = 420102,
-        Function = "AddBuff",
-        LastTime = -1
-      }
-    },
-    TaskId = 420118
   },
   [420121] = {
     EffectExecuteTiming = "Leave",
@@ -19373,14 +20689,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Large_Front",
     TaskEffects = {
-      [1] = T.RT_232,
+      [1] = T.RT_253,
       [2] = {
         BossValue = 50,
         CauseHit = "HitFly_XY800Z400",
         Function = "CutToughness",
         Value = 33
       },
-      [3] = T.RT_681,
+      [3] = T.RT_765,
       [4] = {
         Condition = 100,
         Dilation = 0,
@@ -19392,12 +20708,12 @@ return ReadOnly("SkillEffects", {
   },
   [420123] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_685,
+    TaskEffects = T.RT_769,
     TaskId = 420123
   },
   [420124] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_685,
+    TaskEffects = T.RT_769,
     TaskId = 420124
   },
   [420131] = {
@@ -19405,7 +20721,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 30,
         CauseHit = "HitDown",
@@ -19416,7 +20732,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 420131
   },
   [420141] = {
-    NotifyName = T.RT_240,
+    NotifyName = T.RT_261,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {BuffId = 420114, Function = "RemoveBuff"},
@@ -19440,7 +20756,11 @@ return ReadOnly("SkillEffects", {
     TaskId = 420141
   },
   [420142] = {
-    NotifyName = T.RT_240,
+    NotifyName = T.RT_261,
+    ReplaceEffectParam = {
+      Condition = 91,
+      SkillEffect = T.RT_770
+    },
     TargetFilter = "AlmostAllFrd",
     TaskEffects = {
       [1] = {
@@ -19471,17 +20791,17 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
       [1] = {
-        BaseAttr = "ATK",
+        BaseAttr = "ATK_Melee",
         Condition = 420104,
-        DamageTag = T.RT_69,
+        DamageTag = T.RT_68,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = "#1"
       },
       [2] = {
-        BaseAttr = "ATK",
+        BaseAttr = "ATK_Melee",
         Condition = 420103,
-        DamageTag = T.RT_69,
+        DamageTag = T.RT_68,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = "#2"
@@ -19501,12 +20821,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_682,
+        DamageTag = T.RT_766,
         Delay = 0.1,
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_681,
+      [2] = T.RT_765,
       [3] = {
         BaseChar = "Self",
         FXId = 420101,
@@ -19514,6 +20834,55 @@ return ReadOnly("SkillEffects", {
       }
     },
     TaskId = 420145
+  },
+  [420146] = {
+    NotifyName = T.RT_12,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 420115,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [2] = T.RT_763,
+      [3] = T.RT_764
+    },
+    TaskId = 420146
+  },
+  [420147] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BaseChar = "Self",
+        BuffType = 420111,
+        Function = "RemoveBuff"
+      }
+    },
+    TaskId = 420147
+  },
+  [420148] = {
+    NotifyName = T.RT_261,
+    ReplaceEffectParam = {
+      Condition = 420141,
+      SkillEffect = T.RT_770
+    },
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        BuffId = 420116,
+        Condition = 420103,
+        Function = "AddBuff",
+        LastTime = -1
+      },
+      [2] = {
+        Condition = 420103,
+        Function = "ExecutePassiveFunction",
+        FunctionName = "ClearComboCount",
+        PassiveEffectId = 102
+      }
+    },
+    TaskId = 420148
   },
   [420211] = {
     NotifyName = T.RT_2,
@@ -19567,7 +20936,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "DEF",
-        DamageTag = T.RT_197,
+        DamageTag = T.RT_196,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = "#1",
@@ -19580,7 +20949,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_681
+      [3] = T.RT_765
     },
     TaskId = 420214
   },
@@ -19592,7 +20961,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 420202,
         Function = "CreateSkillCreature",
-        Location = T.RT_94,
+        Location = T.RT_93,
         MaxCount = 3
       }
     },
@@ -19618,7 +20987,7 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     TargetFilter = "Char_Sphere_Middle_Trgt",
     TaskEffects = {
-      [1] = T.RT_686,
+      [1] = T.RT_771,
       [2] = {
         BossValue = 16,
         CauseHit = "HitFly_XY200Z300",
@@ -19631,7 +21000,7 @@ return ReadOnly("SkillEffects", {
         FXId = 420221,
         Function = "PlayFX"
       },
-      [4] = T.RT_681
+      [4] = T.RT_765
     },
     TaskId = 420223
   },
@@ -19640,14 +21009,14 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Char_Sphere_Middle_Trgt",
     TaskEffects = {
-      [1] = T.RT_686,
+      [1] = T.RT_771,
       [2] = {
         BossValue = 16,
         CauseHit = "LightHit",
         Function = "CutToughness",
         Value = 33
       },
-      [3] = T.RT_681
+      [3] = T.RT_765
     },
     TaskId = 420224
   },
@@ -19658,7 +21027,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Char_Sphere_Middle_Trgt",
     TargetFilterVars = {ConditionId = 420202},
     TaskEffects = {
-      [1] = T.RT_470
+      [1] = T.RT_532
     },
     TaskId = 420225
   },
@@ -19703,7 +21072,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 430112,
         Function = "CreateSkillCreature",
-        Location = T.RT_209,
+        Location = T.RT_208,
         MaxCount = 3
       }
     },
@@ -19764,7 +21133,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_687,
+        DamageTag = T.RT_772,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = "#1",
@@ -19788,13 +21157,13 @@ return ReadOnly("SkillEffects", {
   },
   [430116] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_691,
+    TaskEffects = T.RT_776,
     TaskId = 430116
   },
   [430117] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_278,
+      [1] = T.RT_301,
       [2] = {Function = "PlaySE", SEId = 430102}
     },
     TaskId = 430117
@@ -19828,7 +21197,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseAttr = "MaxHp",
         Condition = 430105,
-        DamageTag = T.RT_687,
+        DamageTag = T.RT_772,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = "#1",
@@ -19855,7 +21224,7 @@ return ReadOnly("SkillEffects", {
   },
   [430120] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_691,
+    TaskEffects = T.RT_776,
     TaskId = 430120
   },
   [430121] = {
@@ -19888,7 +21257,7 @@ return ReadOnly("SkillEffects", {
   [430122] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_693,
+    TaskEffects = T.RT_778,
     TaskId = 430122
   },
   [430123] = {
@@ -19898,7 +21267,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Char_Cylinder_Large",
     TargetFilterVars = {Id = 430101},
     TaskEffects = {
-      [1] = T.RT_692,
+      [1] = T.RT_777,
       [2] = {
         BossValue = 46,
         CauseHit = "HitFly_XY200Z300",
@@ -19913,7 +21282,7 @@ return ReadOnly("SkillEffects", {
   [430125] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_693,
+    TaskEffects = T.RT_778,
     TaskId = 430125
   },
   [430151] = {
@@ -19939,7 +21308,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_123,
+        DamageTag = T.RT_122,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = "#1",
@@ -19952,11 +21321,11 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 33
       },
-      [3] = T.RT_278,
+      [3] = T.RT_301,
       [4] = {
         BaseChar = "Target",
         CreatureId = 430102,
-        DefaultLocationOffset = T.RT_209,
+        DefaultLocationOffset = T.RT_208,
         Function = "CreateSkillCreature"
       }
     },
@@ -19966,11 +21335,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_696,
-      [2] = T.RT_697,
-      [3] = T.RT_698,
-      [4] = T.RT_699,
-      [5] = T.RT_700
+      [1] = T.RT_781,
+      [2] = T.RT_782,
+      [3] = T.RT_783,
+      [4] = T.RT_784,
+      [5] = T.RT_785
     },
     TaskId = 510101
   },
@@ -19979,12 +21348,12 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_696,
-      [2] = T.RT_697,
-      [3] = T.RT_698,
+      [1] = T.RT_781,
+      [2] = T.RT_782,
+      [3] = T.RT_783,
       [4] = {FXId = 510101, Function = "PlayFX"},
-      [5] = T.RT_699,
-      [6] = T.RT_700
+      [5] = T.RT_784,
+      [6] = T.RT_785
     },
     TaskId = 510102
   },
@@ -20022,7 +21391,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_696,
+      [1] = T.RT_781,
       [2] = {
         BossValue = 56,
         CauseHit = "HitFly_Force_Songlu",
@@ -20034,8 +21403,8 @@ return ReadOnly("SkillEffects", {
         FXId = 510121,
         Function = "PlayFX"
       },
-      [4] = T.RT_699,
-      [5] = T.RT_700
+      [4] = T.RT_784,
+      [5] = T.RT_785
     },
     TaskId = 510113
   },
@@ -20180,7 +21549,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "MaxHp",
-        DamageTag = T.RT_40,
+        DamageTag = T.RT_39,
         DamageType = "Wind",
         Function = "Damage",
         Rate = "#1",
@@ -20192,8 +21561,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_699,
-      [4] = T.RT_700
+      [3] = T.RT_784,
+      [4] = T.RT_785
     },
     TaskId = 510126
   },
@@ -20219,16 +21588,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_702,
+      [1] = T.RT_787,
       [2] = {
         BossValue = 14,
         CauseHit = "HitFly_XY400Z300_F",
         Function = "CutToughness",
         Value = 40
       },
-      [3] = T.RT_41,
-      [4] = T.RT_703,
-      [5] = T.RT_700
+      [3] = T.RT_40,
+      [4] = T.RT_788,
+      [5] = T.RT_785
     },
     TaskId = 510141
   },
@@ -20237,23 +21606,23 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_702,
+      [1] = T.RT_787,
       [2] = {
         BossValue = 14,
         CauseHit = "HitFly_XY400Z300_F",
         Function = "CutToughness",
         Value = 60
       },
-      [3] = T.RT_41,
-      [4] = T.RT_703,
-      [5] = T.RT_700
+      [3] = T.RT_40,
+      [4] = T.RT_788,
+      [5] = T.RT_785
     },
     TaskId = 510142
   },
   [510151] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 510151
   },
   [510152] = {
@@ -20261,16 +21630,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_702,
+      [1] = T.RT_787,
       [2] = {
         BossValue = 14,
         CauseHit = "HitFly_XY1000Z500",
         Function = "CutToughness",
         Value = 60
       },
-      [3] = T.RT_699,
-      [4] = T.RT_703,
-      [5] = T.RT_700
+      [3] = T.RT_784,
+      [4] = T.RT_788,
+      [5] = T.RT_785
     },
     TaskId = 510152
   },
@@ -20327,7 +21696,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = "#1"
       },
-      [2] = T.RT_704
+      [2] = T.RT_789
     },
     TaskId = 510211
   },
@@ -20358,7 +21727,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = "#1"
       },
-      [2] = T.RT_704
+      [2] = T.RT_789
     },
     TaskId = 510213
   },
@@ -20403,7 +21772,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 510201,
         Function = "CreateSkillCreature",
-        Location = T.RT_401,
+        Location = T.RT_450,
         MaxCount = 10
       }
     },
@@ -20414,7 +21783,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 510201,
         Function = "CreateSkillCreature",
-        Location = T.RT_402,
+        Location = T.RT_451,
         MaxCount = 10
       }
     },
@@ -20426,7 +21795,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_123,
+        DamageTag = T.RT_122,
         DamageType = "Wind",
         Function = "Damage",
         Rate = "#1"
@@ -20465,28 +21834,28 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 0.3
       },
-      [3] = T.RT_705,
-      [4] = T.RT_286
+      [3] = T.RT_790,
+      [4] = T.RT_325
     },
     TaskId = 530111
   },
   [530112] = {
     TaskEffects = {
-      [1] = T.RT_706,
-      [2] = T.RT_706,
-      [3] = T.RT_707,
-      [4] = T.RT_707,
-      [5] = T.RT_708,
-      [6] = T.RT_708,
-      [7] = T.RT_709,
-      [8] = T.RT_709
+      [1] = T.RT_791,
+      [2] = T.RT_791,
+      [3] = T.RT_792,
+      [4] = T.RT_792,
+      [5] = T.RT_793,
+      [6] = T.RT_793,
+      [7] = T.RT_794,
+      [8] = T.RT_794
     },
     TaskId = 530112
   },
   [530113] = {
     AllowSkillRangeModify = true,
     HatredIncrement = 40,
-    NotifyName = T.RT_710,
+    NotifyName = T.RT_795,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
       [1] = {
@@ -20500,18 +21869,18 @@ return ReadOnly("SkillEffects", {
   [530114] = {
     AllowSkillRangeModify = true,
     HatredIncrement = 40,
-    NotifyName = T.RT_710,
+    NotifyName = T.RT_795,
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_198,
+      [1] = T.RT_197,
       [2] = {
         BossValue = 30,
         CauseHit = "HitFly_XY200Z300",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_41,
-      [4] = T.RT_711
+      [3] = T.RT_40,
+      [4] = T.RT_796
     },
     TaskId = 530114
   },
@@ -20519,20 +21888,20 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_713,
+      [1] = T.RT_798,
       [2] = {
         BossValue = 7,
         CauseHit = "HitFly_XY200Z300",
         Function = "CutToughness",
         Value = 15
       },
-      [3] = T.RT_384,
+      [3] = T.RT_432,
       [4] = {
         BuffId = 530102,
         Function = "AddBuff",
         LastTime = 10
       },
-      [5] = T.RT_711
+      [5] = T.RT_796
     },
     TaskId = 530115
   },
@@ -20540,7 +21909,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_713,
+      [1] = T.RT_798,
       [2] = {FXId = 530141, Function = "PlayFX"}
     },
     TaskId = 530116
@@ -20555,20 +21924,20 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature",
         MaxCount = 1
       },
-      [2] = T.RT_705
+      [2] = T.RT_790
     },
     TaskId = 530117
   },
   [530118] = {
     TaskEffects = {
-      [1] = T.RT_714,
-      [2] = T.RT_714,
-      [3] = T.RT_715,
-      [4] = T.RT_715,
-      [5] = T.RT_716,
-      [6] = T.RT_716,
-      [7] = T.RT_717,
-      [8] = T.RT_717
+      [1] = T.RT_799,
+      [2] = T.RT_799,
+      [3] = T.RT_800,
+      [4] = T.RT_800,
+      [5] = T.RT_801,
+      [6] = T.RT_801,
+      [7] = T.RT_802,
+      [8] = T.RT_802
     },
     TaskId = 530118
   },
@@ -20636,7 +22005,7 @@ return ReadOnly("SkillEffects", {
         LoopShootId = 5301,
         SkillEffect = {530131}
       },
-      [2] = T.RT_718
+      [2] = T.RT_803
     },
     TaskId = 530123
   },
@@ -20645,15 +22014,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Saiqi_Skill02_Shoot",
     TaskEffects = {
-      [1] = T.RT_719,
-      [2] = T.RT_720,
+      [1] = T.RT_804,
+      [2] = T.RT_805,
       [3] = {
         FXId = 530107,
         Function = "PlayFX",
         Overlap = true
       },
-      [4] = T.RT_41,
-      [5] = T.RT_721
+      [4] = T.RT_40,
+      [5] = T.RT_806
     },
     TaskId = 530124
   },
@@ -20662,8 +22031,8 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Saiqi_Skill02_Shoot",
     TaskEffects = {
-      [1] = T.RT_719,
-      [2] = T.RT_720,
+      [1] = T.RT_804,
+      [2] = T.RT_805,
       [3] = {
         FXId = 530107,
         Function = "PlayFX",
@@ -20671,8 +22040,8 @@ return ReadOnly("SkillEffects", {
         Overlap = true,
         RefinedOverlap = true
       },
-      [4] = T.RT_41,
-      [5] = T.RT_721
+      [4] = T.RT_40,
+      [5] = T.RT_806
     },
     TaskId = 530125
   },
@@ -20697,7 +22066,7 @@ return ReadOnly("SkillEffects", {
         Overlap = true,
         RefinedOverlap = true
       },
-      [2] = T.RT_721
+      [2] = T.RT_806
     },
     TaskId = 530127
   },
@@ -20722,7 +22091,7 @@ return ReadOnly("SkillEffects", {
   [530131] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_718,
+      [1] = T.RT_803,
       [2] = {
         ATKBase = "ATK_Ultra",
         AimSkeletal = "hit1",
@@ -20838,7 +22207,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "AlmostAllFrd",
     TaskEffects = {
-      [1] = T.RT_722,
+      [1] = T.RT_807,
       [2] = {
         BuffId = 540121,
         Function = "AddBuff",
@@ -20882,7 +22251,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "AlmostAllFrd",
     TaskEffects = {
-      [1] = T.RT_722,
+      [1] = T.RT_807,
       [2] = {
         BuffId = 540122,
         Function = "AddBuff",
@@ -20922,7 +22291,8 @@ return ReadOnly("SkillEffects", {
         Function = "ExecutePassiveFunction",
         FunctionName = "TrySuperBeat",
         PassiveEffectId = 540201
-      }
+      },
+      [3] = {FXId = 540214, Function = "PlayFX"}
     },
     TaskId = 540212
   },
@@ -20933,9 +22303,9 @@ return ReadOnly("SkillEffects", {
     },
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_723,
-      [2] = T.RT_723,
-      [3] = T.RT_723
+      [1] = T.RT_808,
+      [2] = T.RT_808,
+      [3] = T.RT_808
     },
     TaskId = 540213
   },
@@ -20960,7 +22330,11 @@ return ReadOnly("SkillEffects", {
     AllowSkillRangeModify = true,
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_726,
+    TaskEffects = {
+      [1] = T.RT_809,
+      [2] = T.RT_810,
+      [3] = {FXId = 540213, Function = "PlayFX"}
+    },
     TaskId = 540215
   },
   [540216] = {
@@ -20970,23 +22344,23 @@ return ReadOnly("SkillEffects", {
     },
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_723,
-      [2] = T.RT_723,
-      [3] = T.RT_723,
-      [4] = T.RT_723,
-      [5] = T.RT_723
+      [1] = T.RT_808,
+      [2] = T.RT_808,
+      [3] = T.RT_808,
+      [4] = T.RT_808,
+      [5] = T.RT_808
     },
     TaskId = 540216
   },
   [540217] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_723,
-      [2] = T.RT_723,
-      [3] = T.RT_723,
-      [4] = T.RT_723,
-      [5] = T.RT_723,
-      [6] = T.RT_723
+      [1] = T.RT_808,
+      [2] = T.RT_808,
+      [3] = T.RT_808,
+      [4] = T.RT_808,
+      [5] = T.RT_808,
+      [6] = T.RT_808
     },
     TaskId = 540217
   },
@@ -21023,11 +22397,12 @@ return ReadOnly("SkillEffects", {
       [1] = {BuffType = 540202, Function = "RemoveBuff"},
       [2] = {
         BuffId = 540221,
-        Delay = 3,
+        Delay = 1.8,
         Function = "AddBuff",
         LastTime = 16
       },
-      [3] = {
+      [3] = {BuffId = 540201, Function = "RemoveBuff"},
+      [4] = {
         BuffId = 540201,
         Delay = 0.5,
         Function = "AddBuff",
@@ -21063,7 +22438,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
       [1] = {
-        ATKBase = "ATK",
+        ATKBase = "ATK_Ranged",
         CreatureId = 540211,
         Function = "CreateSkillCreature"
       }
@@ -21073,7 +22448,11 @@ return ReadOnly("SkillEffects", {
   [540224] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_726,
+    TaskEffects = {
+      [1] = T.RT_809,
+      [2] = T.RT_810,
+      [3] = T.RT_40
+    },
     TaskId = 540224
   },
   [540225] = {
@@ -21083,7 +22462,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_727,
+        DamageTag = T.RT_675,
         Delay = 0.5,
         Function = "Damage",
         Rate = 1
@@ -21132,15 +22511,27 @@ return ReadOnly("SkillEffects", {
   },
   [540229] = {
     TargetFilter = "AlmostAllFrd",
-    TaskEffects = T.RT_729,
+    TaskEffects = T.RT_812,
     TaskId = 540229
+  },
+  [540230] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "ExecutePassiveFunction",
+        FunctionName = "RealOnStage",
+        PassiveEffectId = 540201
+      }
+    },
+    TaskId = 540230
   },
   [540231] = {
     AllowSkillRangeModify = true,
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_730,
+      [1] = T.RT_813,
       [2] = {FXId = 540221, Function = "PlayFX"}
     },
     TaskId = 540231
@@ -21179,14 +22570,14 @@ return ReadOnly("SkillEffects", {
   },
   [540234] = {
     TargetFilter = "AlmostAllFrd",
-    TaskEffects = T.RT_729,
+    TaskEffects = T.RT_812,
     TaskId = 540234
   },
   [540241] = {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Middle_Trgt",
     TaskEffects = {
-      [1] = T.RT_730
+      [1] = T.RT_813
     },
     TaskId = 540241
   },
@@ -21227,13 +22618,13 @@ return ReadOnly("SkillEffects", {
   [600101] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_739,
+    TaskEffects = T.RT_822,
     TaskId = 600101
   },
   [600102] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_739,
+    TaskEffects = T.RT_822,
     TaskId = 600102
   },
   [600103] = {
@@ -21250,7 +22641,7 @@ return ReadOnly("SkillEffects", {
   [600104] = {
     TargetFilter = "Mon_Sphere_100_360",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = {FXId = 600103, Function = "PlayFX"}
     },
     TaskId = 600104
@@ -21269,16 +22660,16 @@ return ReadOnly("SkillEffects", {
   },
   [600106] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_741,
+    TaskEffects = T.RT_824,
     TaskId = 600106
   },
   [600107] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_743,
+    TaskEffects = T.RT_826,
     TaskId = 600107
   },
   [600201] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -21331,26 +22722,26 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.14
       },
-      [2] = T.RT_745,
-      [3] = T.RT_746
+      [2] = T.RT_828,
+      [3] = T.RT_829
     },
     TaskId = 600204
   },
   [600205] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_747,
-      [2] = T.RT_745,
-      [3] = T.RT_746
+      [1] = T.RT_830,
+      [2] = T.RT_828,
+      [3] = T.RT_829
     },
     TaskId = 600205
   },
   [600206] = {
-    TaskEffects = T.RT_750,
+    TaskEffects = T.RT_833,
     TaskId = 600206
   },
   [600207] = {
-    TaskEffects = T.RT_750,
+    TaskEffects = T.RT_833,
     TaskId = 600207
   },
   [600208] = {
@@ -21367,14 +22758,14 @@ return ReadOnly("SkillEffects", {
   [600209] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_739,
+    TaskEffects = T.RT_822,
     TaskId = 600209
   },
   [600301] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_400_360",
     TaskEffects = {
-      [1] = T.RT_751,
+      [1] = T.RT_834,
       [2] = {FXId = 600303, Function = "PlayFX"},
       [3] = T.RT_5
     },
@@ -21384,8 +22775,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_800_360_OtFr_01",
     TaskEffects = {
-      [1] = T.RT_752,
-      [2] = T.RT_568
+      [1] = T.RT_835,
+      [2] = T.RT_633
     },
     TaskId = 600302
   },
@@ -21393,8 +22784,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_753,
-      [2] = T.RT_568
+      [1] = T.RT_836,
+      [2] = T.RT_633
     },
     TaskId = 600303
   },
@@ -21412,7 +22803,7 @@ return ReadOnly("SkillEffects", {
   [600305] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_751,
+      [1] = T.RT_834,
       [2] = {
         FXId = 600305,
         Function = "PlayFX",
@@ -21436,13 +22827,13 @@ return ReadOnly("SkillEffects", {
   [600401] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_755,
+    TaskEffects = T.RT_838,
     TaskId = 600401
   },
   [600402] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_755,
+    TaskEffects = T.RT_838,
     TaskId = 600402
   },
   [600403] = {
@@ -21464,18 +22855,18 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 3.54
       },
-      [2] = T.RT_738,
-      [3] = T.RT_756
+      [2] = T.RT_821,
+      [3] = T.RT_839
     },
     TaskId = 600404
   },
   [600405] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_758,
-      [3] = T.RT_738,
-      [4] = T.RT_756
+      [1] = T.RT_840,
+      [2] = T.RT_841,
+      [3] = T.RT_821,
+      [4] = T.RT_839
     },
     TaskId = 600405
   },
@@ -21492,8 +22883,8 @@ return ReadOnly("SkillEffects", {
   [600407] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_759,
-      [2] = T.RT_738
+      [1] = T.RT_842,
+      [2] = T.RT_821
     },
     TaskId = 600407
   },
@@ -21506,9 +22897,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 7
       },
-      [2] = T.RT_758,
-      [3] = T.RT_738,
-      [4] = T.RT_756
+      [2] = T.RT_841,
+      [3] = T.RT_821,
+      [4] = T.RT_839
     },
     TaskId = 600408
   },
@@ -21532,8 +22923,8 @@ return ReadOnly("SkillEffects", {
   [600502] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_760,
+      [1] = T.RT_21,
+      [2] = T.RT_843,
       [3] = {
         FXId = 600502,
         Function = "PlayFX",
@@ -21587,7 +22978,7 @@ return ReadOnly("SkillEffects", {
   [600505] = {
     TargetFilter = "Mon_Cylinder_200_40_360_NoMch",
     TaskEffects = {
-      [1] = T.RT_760
+      [1] = T.RT_843
     },
     TaskId = 600505
   },
@@ -21660,7 +23051,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 600603,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 600604
@@ -21678,8 +23069,8 @@ return ReadOnly("SkillEffects", {
   [600606] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_761,
-      [2] = T.RT_762,
+      [1] = T.RT_844,
+      [2] = T.RT_845,
       [3] = {FXId = 600603, Function = "PlayFX"},
       [4] = {Function = "PlaySE", SEId = 600602}
     },
@@ -21699,13 +23090,13 @@ return ReadOnly("SkillEffects", {
   [600702] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_751,
+      [1] = T.RT_834,
       [2] = {
         FXId = 600702,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_763
+      [3] = T.RT_846
     },
     TaskId = 600702
   },
@@ -21718,7 +23109,7 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_764
+      [2] = T.RT_847
     },
     TaskId = 600703
   },
@@ -21735,32 +23126,32 @@ return ReadOnly("SkillEffects", {
   },
   [600705] = {
     TargetFilter = "Mon_Sphere_400_360_OtFr",
-    TaskEffects = T.RT_766,
+    TaskEffects = T.RT_849,
     TaskId = 600705
   },
   [600706] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_736,
-      [3] = T.RT_763
+      [1] = T.RT_714,
+      [2] = T.RT_819,
+      [3] = T.RT_846
     },
     TaskId = 600706
   },
   [600707] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_767,
-      [2] = T.RT_768,
-      [3] = T.RT_763
+      [1] = T.RT_850,
+      [2] = T.RT_851,
+      [3] = T.RT_846
     },
     TaskId = 600707
   },
   [600708] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_768,
-      [2] = T.RT_764
+      [1] = T.RT_851,
+      [2] = T.RT_847
     },
     TaskId = 600708
   },
@@ -21770,7 +23161,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 600703,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 600709
@@ -21779,7 +23170,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = {
         AimTarget = true,
         FXId = 601101,
@@ -21810,16 +23201,16 @@ return ReadOnly("SkillEffects", {
   [601203] = {
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_747,
-      [2] = T.RT_774,
-      [3] = T.RT_775,
-      [4] = T.RT_776
+      [1] = T.RT_830,
+      [2] = T.RT_857,
+      [3] = T.RT_858,
+      [4] = T.RT_859
     },
     TaskId = 601203
   },
   [601204] = {
     TaskEffects = {
-      [1] = T.RT_774,
+      [1] = T.RT_857,
       [2] = {
         Function = "PlaySE",
         SEId = 600203,
@@ -21829,7 +23220,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 601204
   },
   [601205] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -21843,10 +23234,10 @@ return ReadOnly("SkillEffects", {
   [601206] = {
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_777,
-      [2] = T.RT_774,
-      [3] = T.RT_775,
-      [4] = T.RT_776
+      [1] = T.RT_860,
+      [2] = T.RT_857,
+      [3] = T.RT_858,
+      [4] = T.RT_859
     },
     TaskId = 601206
   },
@@ -21886,10 +23277,10 @@ return ReadOnly("SkillEffects", {
   [601303] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_751,
+      [1] = T.RT_834,
       [2] = {FXId = 601302, Function = "PlayFX"},
-      [3] = T.RT_778,
-      [4] = T.RT_779
+      [3] = T.RT_861,
+      [4] = T.RT_862
     },
     TaskId = 601303
   },
@@ -21897,9 +23288,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_500_400_90",
     TaskEffects = {
-      [1] = T.RT_751,
-      [2] = T.RT_778,
-      [3] = T.RT_779
+      [1] = T.RT_834,
+      [2] = T.RT_861,
+      [3] = T.RT_862
     },
     TaskId = 601304
   },
@@ -21907,9 +23298,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_754,
-      [2] = T.RT_733,
-      [3] = T.RT_775,
+      [1] = T.RT_837,
+      [2] = T.RT_816,
+      [3] = T.RT_858,
       [4] = T.RT_5
     },
     TaskId = 601401
@@ -21918,11 +23309,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_754,
-      [2] = T.RT_733,
-      [3] = T.RT_775,
+      [1] = T.RT_837,
+      [2] = T.RT_816,
+      [3] = T.RT_858,
       [4] = T.RT_5,
-      [5] = T.RT_756
+      [5] = T.RT_839
     },
     TaskId = 601402
   },
@@ -21930,10 +23321,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_758,
-      [3] = T.RT_733,
-      [4] = T.RT_775
+      [1] = T.RT_714,
+      [2] = T.RT_841,
+      [3] = T.RT_816,
+      [4] = T.RT_858
     },
     TaskId = 601403
   },
@@ -21941,9 +23332,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_400_360_OtFr",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_758,
-      [3] = T.RT_733
+      [1] = T.RT_714,
+      [2] = T.RT_841,
+      [3] = T.RT_816
     },
     TaskId = 601404
   },
@@ -21951,14 +23342,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_2500_360",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_733,
+      [1] = T.RT_714,
+      [2] = T.RT_816,
       [3] = {
         BuffId = 30400017,
         Function = "AddBuff",
         LastTime = -1
       },
-      [4] = T.RT_756
+      [4] = T.RT_839
     },
     TaskId = 601405
   },
@@ -21966,8 +23357,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_780,
-      [2] = T.RT_733
+      [1] = T.RT_863,
+      [2] = T.RT_816
     },
     TaskId = 601406
   },
@@ -21985,13 +23376,13 @@ return ReadOnly("SkillEffects", {
   [601502] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_751,
+      [1] = T.RT_834,
       [2] = {
         FXId = 601502,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_781
+      [3] = T.RT_864
     },
     TaskId = 601502
   },
@@ -22021,34 +23412,34 @@ return ReadOnly("SkillEffects", {
   [601505] = {
     TargetFilter = "Mon_Sphere_400_360_OtFr",
     TaskEffects = {
-      [1] = T.RT_765,
+      [1] = T.RT_848,
       [2] = T.RT_10,
-      [3] = T.RT_782
+      [3] = T.RT_865
     },
     TaskId = 601505
   },
   [601506] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_736,
-      [3] = T.RT_782
+      [1] = T.RT_714,
+      [2] = T.RT_819,
+      [3] = T.RT_865
     },
     TaskId = 601506
   },
   [601507] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_767,
-      [2] = T.RT_783,
-      [3] = T.RT_781
+      [1] = T.RT_850,
+      [2] = T.RT_866,
+      [3] = T.RT_864
     },
     TaskId = 601507
   },
   [601508] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_783
+      [1] = T.RT_866
     },
     TaskId = 601508
   },
@@ -22058,13 +23449,13 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 601503,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 601509
   },
   [601601] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -22112,35 +23503,35 @@ return ReadOnly("SkillEffects", {
   [601604] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_777,
-      [2] = T.RT_784,
-      [3] = T.RT_785
+      [1] = T.RT_860,
+      [2] = T.RT_867,
+      [3] = T.RT_868
     },
     TaskId = 601604
   },
   [601605] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_747,
-      [2] = T.RT_784,
-      [3] = T.RT_785
+      [1] = T.RT_830,
+      [2] = T.RT_867,
+      [3] = T.RT_868
     },
     TaskId = 601605
   },
   [601606] = {
-    TaskEffects = T.RT_787,
+    TaskEffects = T.RT_870,
     TaskId = 601606
   },
   [601607] = {
-    TaskEffects = T.RT_787,
+    TaskEffects = T.RT_870,
     TaskId = 601607
   },
   [601609] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_738,
+      [1] = T.RT_820,
+      [2] = T.RT_821,
       [3] = {Function = "PlaySE", SEId = 601602}
     },
     TaskId = 601609
@@ -22148,13 +23539,13 @@ return ReadOnly("SkillEffects", {
   [601701] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_789,
+    TaskEffects = T.RT_872,
     TaskId = 601701
   },
   [601702] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_789,
+    TaskEffects = T.RT_872,
     TaskId = 601702
   },
   [601703] = {
@@ -22171,7 +23562,7 @@ return ReadOnly("SkillEffects", {
   [601704] = {
     TargetFilter = "Mon_Sphere_100_360",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = {FXId = 601703, Function = "PlayFX"},
       [3] = {Function = "PlaySE", SEId = 601703}
     },
@@ -22191,40 +23582,40 @@ return ReadOnly("SkillEffects", {
   },
   [601706] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_741,
+    TaskEffects = T.RT_824,
     TaskId = 601706
   },
   [601707] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_743,
+    TaskEffects = T.RT_826,
     TaskId = 601707
   },
   [700101] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_806,
+    TaskEffects = T.RT_889,
     TaskId = 700101
   },
   [700102] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_806,
+    TaskEffects = T.RT_889,
     TaskId = 700102
   },
   [700103] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_807,
-      [2] = T.RT_808,
-      [3] = T.RT_809
+      [1] = T.RT_890,
+      [2] = T.RT_891,
+      [3] = T.RT_892
     },
     TaskId = 700103
   },
   [700104] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_810,
-      [2] = T.RT_811
+      [1] = T.RT_893,
+      [2] = T.RT_894
     },
     TaskId = 700104
   },
@@ -22249,7 +23640,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 700101,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_805
+      [2] = T.RT_888
     },
     TaskId = 700107
   },
@@ -22269,13 +23660,13 @@ return ReadOnly("SkillEffects", {
   [700109] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_813,
+    TaskEffects = T.RT_896,
     TaskId = 700109
   },
   [700110] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_813,
+    TaskEffects = T.RT_896,
     TaskId = 700110
   },
   [700121] = {
@@ -22314,8 +23705,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_815,
+      [1] = T.RT_820,
+      [2] = T.RT_898,
       [3] = T.RT_5
     },
     TaskId = 700201
@@ -22324,8 +23715,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_817,
+      [1] = T.RT_820,
+      [2] = T.RT_900,
       [3] = T.RT_5
     },
     TaskId = 700202
@@ -22334,9 +23725,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_106,
-      [3] = T.RT_818,
+      [1] = T.RT_820,
+      [2] = T.RT_105,
+      [3] = T.RT_901,
       [4] = T.RT_5
     },
     TaskId = 700203
@@ -22378,7 +23769,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 700224
   },
   [700301] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -22392,21 +23783,21 @@ return ReadOnly("SkillEffects", {
   [700302] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_819,
-      [2] = T.RT_820,
-      [3] = T.RT_809
+      [1] = T.RT_902,
+      [2] = T.RT_903,
+      [3] = T.RT_892
     },
     TaskId = 700302
   },
   [700303] = {
-    NotifyName = T.RT_821,
+    NotifyName = T.RT_904,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         AimSkeletal = "root",
         CreatureId = 700302,
         Function = "CreateSkillCreature",
-        Location = T.RT_822
+        Location = T.RT_905
       }
     },
     TaskId = 700303
@@ -22414,21 +23805,21 @@ return ReadOnly("SkillEffects", {
   [700304] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_631,
+      [1] = T.RT_714,
       [2] = {FXId = 700304, Function = "PlayFX"},
-      [3] = T.RT_823
+      [3] = T.RT_906
     },
     TaskId = 700304
   },
   [700305] = {
-    NotifyName = T.RT_821,
+    NotifyName = T.RT_904,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         AimSkeletal = "root",
         CreatureId = 700303,
         Function = "CreateSkillCreature",
-        Location = T.RT_822
+        Location = T.RT_905
       }
     },
     TaskId = 700305
@@ -22437,7 +23828,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
-      [1] = T.RT_812,
+      [1] = T.RT_895,
       [2] = T.RT_4,
       [3] = T.RT_5
     },
@@ -22446,33 +23837,33 @@ return ReadOnly("SkillEffects", {
   [700307] = {
     TargetFilter = "Mon_Sphere_400_360_Fr",
     TaskEffects = {
-      [1] = T.RT_545,
+      [1] = T.RT_611,
       [2] = {
         CauseHit = "HeavyHit_80",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_823
+      [3] = T.RT_906
     },
     TaskId = 700307
   },
   [700308] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_813,
+    TaskEffects = T.RT_896,
     TaskId = 700308
   },
   [700309] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_813,
+    TaskEffects = T.RT_896,
     TaskId = 700309
   },
   [700312] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_820,
-      [2] = T.RT_811
+      [1] = T.RT_903,
+      [2] = T.RT_894
     },
     TaskId = 700312
   },
@@ -22480,9 +23871,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
-      [1] = T.RT_812,
+      [1] = T.RT_895,
       [2] = T.RT_4,
-      [3] = T.RT_778,
+      [3] = T.RT_861,
       [4] = T.RT_5
     },
     TaskId = 700321
@@ -22507,9 +23898,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 7.7
       },
-      [2] = T.RT_106,
+      [2] = T.RT_105,
       [3] = {FXId = 700305, Function = "PlayFX"},
-      [4] = T.RT_823,
+      [4] = T.RT_906,
       [5] = {
         BuffId = 6000113,
         Function = "AddBuff",
@@ -22522,9 +23913,9 @@ return ReadOnly("SkillEffects", {
   [700324] = {
     TargetFilter = "Jt_Ranger_LandMine_Fr",
     TaskEffects = {
-      [1] = T.RT_545,
-      [2] = T.RT_106,
-      [3] = T.RT_823,
+      [1] = T.RT_611,
+      [2] = T.RT_105,
+      [3] = T.RT_906,
       [4] = {Function = "PlaySE", SEId = 700315}
     },
     TaskId = 700324
@@ -22534,7 +23925,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_825,
+      [2] = T.RT_908,
       [3] = T.RT_5
     },
     TaskId = 700401
@@ -22545,7 +23936,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 700401,
         Function = "CreateSkillCreature",
-        Location = T.RT_822
+        Location = T.RT_905
       }
     },
     TaskId = 700402
@@ -22554,7 +23945,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_14,
-      [2] = T.RT_39,
+      [2] = T.RT_38,
       [3] = T.RT_4,
       [4] = T.RT_5
     },
@@ -22575,7 +23966,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_150_50_90",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_826,
+      [2] = T.RT_909,
       [3] = T.RT_4,
       [4] = T.RT_5
     },
@@ -22595,18 +23986,18 @@ return ReadOnly("SkillEffects", {
   [700501] = {
     NotifyName = T.RT_2,
     TargetFilter = "Jt_Commander_Cylinder_1500_500_360",
-    TaskEffects = T.RT_828,
+    TaskEffects = T.RT_911,
     TaskId = 700501
   },
   [700502] = {
     TargetFilter = "Jt_Commander_Cylinder_1500_500_360",
-    TaskEffects = T.RT_830,
+    TaskEffects = T.RT_913,
     TaskId = 700502
   },
   [700503] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_832,
+    TaskEffects = T.RT_915,
     TaskId = 700503
   },
   [700621] = {
@@ -22680,7 +24071,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 1.5
       },
-      [4] = T.RT_823
+      [4] = T.RT_906
     },
     TaskId = 700722
   },
@@ -22701,21 +24092,21 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Jt_BlastRobot_NoTrolly",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_823
+      [1] = T.RT_820,
+      [2] = T.RT_906
     },
     TaskId = 700731
   },
   [700732] = {
     NotifyName = T.RT_2,
     TargetFilter = "Jt_BlastRobot_OnlyTrolly",
-    TaskEffects = T.RT_632,
+    TaskEffects = T.RT_715,
     TaskId = 700732
   },
   [700733] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_834,
+    TaskEffects = T.RT_917,
     TaskId = 700733
   },
   [700741] = {
@@ -22728,52 +24119,52 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 510
       },
-      [2] = T.RT_106,
-      [3] = T.RT_823
+      [2] = T.RT_105,
+      [3] = T.RT_906
     },
     TaskId = 700741
   },
   [700742] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_600_360",
-    TaskEffects = T.RT_835,
+    TaskEffects = T.RT_918,
     TaskId = 700742
   },
   [700743] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_834,
+    TaskEffects = T.RT_917,
     TaskId = 700743
   },
   [700751] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_600_360_OtFr",
     TaskEffects = {
-      [1] = T.RT_836,
-      [2] = T.RT_106,
-      [3] = T.RT_823
+      [1] = T.RT_919,
+      [2] = T.RT_105,
+      [3] = T.RT_906
     },
     TaskId = 700751
   },
   [700752] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_600_360",
-    TaskEffects = T.RT_835,
+    TaskEffects = T.RT_918,
     TaskId = 700752
   },
   [700753] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_834,
+    TaskEffects = T.RT_917,
     TaskId = 700753
   },
   [700801] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_837,
-      [3] = T.RT_106
+      [1] = T.RT_21,
+      [2] = T.RT_920,
+      [3] = T.RT_105
     },
     TaskId = 700801
   },
@@ -22793,9 +24184,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_838,
-      [3] = T.RT_839,
-      [4] = T.RT_840
+      [2] = T.RT_921,
+      [3] = T.RT_922,
+      [4] = T.RT_923
     },
     TaskId = 700803
   },
@@ -22803,9 +24194,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_837,
-      [3] = T.RT_841
+      [1] = T.RT_840,
+      [2] = T.RT_920,
+      [3] = T.RT_924
     },
     TaskId = 700804
   },
@@ -22819,8 +24210,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_843,
-      [2] = T.RT_845,
+      [1] = T.RT_926,
+      [2] = T.RT_928,
       [3] = {
         CreatureId = 700802,
         Function = "CreateSkillCreature",
@@ -22858,9 +24249,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_543,
-      [3] = T.RT_846,
-      [4] = T.RT_840
+      [2] = T.RT_609,
+      [3] = T.RT_929,
+      [4] = T.RT_923
     },
     TaskId = 700807
   },
@@ -22873,8 +24264,8 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         NormalToHit = true
       },
-      [3] = T.RT_846,
-      [4] = T.RT_840
+      [3] = T.RT_929,
+      [4] = T.RT_923
     },
     TaskId = 700808
   },
@@ -22882,9 +24273,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_650_200_100",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_106,
-      [3] = T.RT_840
+      [1] = T.RT_840,
+      [2] = T.RT_105,
+      [3] = T.RT_923
     },
     TaskId = 700809
   },
@@ -22903,18 +24294,18 @@ return ReadOnly("SkillEffects", {
   [700811] = {
     NotifyName = T.RT_2,
     TargetFilter = "Jt_Commander_Cylinder_1500_500_360",
-    TaskEffects = T.RT_828,
+    TaskEffects = T.RT_911,
     TaskId = 700811
   },
   [700812] = {
     TargetFilter = "Jt_Commander_Cylinder_1500_500_360",
-    TaskEffects = T.RT_830,
+    TaskEffects = T.RT_913,
     TaskId = 700812
   },
   [700813] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_832,
+    TaskEffects = T.RT_915,
     TaskId = 700813
   },
   [700814] = {
@@ -22922,8 +24313,8 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_150_50_90",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_837,
-      [3] = T.RT_778
+      [2] = T.RT_920,
+      [3] = T.RT_861
     },
     TaskId = 700814
   },
@@ -22931,8 +24322,8 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_838,
-      [3] = T.RT_840
+      [2] = T.RT_921,
+      [3] = T.RT_923
     },
     TaskId = 700815
   },
@@ -22959,21 +24350,21 @@ return ReadOnly("SkillEffects", {
   [700901] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_40",
-    TaskEffects = T.RT_848,
+    TaskEffects = T.RT_931,
     TaskId = 700901
   },
   [700902] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_40",
-    TaskEffects = T.RT_848,
+    TaskEffects = T.RT_931,
     TaskId = 700902
   },
   [700903] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_230_200_40",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_738,
+      [1] = T.RT_820,
+      [2] = T.RT_821,
       [3] = T.RT_10,
       [4] = {Function = "PlaySE", SEId = 700902}
     },
@@ -22985,7 +24376,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 700901,
         Function = "CreateSkillCreature",
-        Location = T.RT_849
+        Location = T.RT_932
       }
     },
     TaskId = 700904
@@ -23003,9 +24394,9 @@ return ReadOnly("SkillEffects", {
   [700906] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_737,
+      [1] = T.RT_820,
       [2] = T.RT_10,
-      [3] = T.RT_738,
+      [3] = T.RT_821,
       [4] = {Function = "PlaySE", SEId = 700903}
     },
     TaskId = 700906
@@ -23030,7 +24421,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_850
+      [3] = T.RT_933
     },
     TaskId = 701002
   },
@@ -23069,7 +24460,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_850
+      [3] = T.RT_933
     },
     TaskId = 701005
   },
@@ -23094,8 +24485,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_800_360_OtFr",
     TaskEffects = {
-      [1] = T.RT_752,
-      [2] = T.RT_851
+      [1] = T.RT_835,
+      [2] = T.RT_934
     },
     TaskId = 701008
   },
@@ -23103,8 +24494,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_753,
-      [2] = T.RT_851
+      [1] = T.RT_836,
+      [2] = T.RT_934
     },
     TaskId = 701009
   },
@@ -23136,8 +24527,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
-      [1] = T.RT_852,
-      [2] = T.RT_815,
+      [1] = T.RT_935,
+      [2] = T.RT_898,
       [3] = T.RT_5
     },
     TaskId = 701201
@@ -23146,8 +24537,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
-      [1] = T.RT_852,
-      [2] = T.RT_817,
+      [1] = T.RT_935,
+      [2] = T.RT_900,
       [3] = T.RT_5
     },
     TaskId = 701202
@@ -23156,9 +24547,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_852,
-      [2] = T.RT_106,
-      [3] = T.RT_818,
+      [1] = T.RT_935,
+      [2] = T.RT_105,
+      [3] = T.RT_901,
       [4] = T.RT_5
     },
     TaskId = 701203
@@ -23183,7 +24574,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.54
       },
-      [2] = T.RT_853,
+      [2] = T.RT_936,
       [3] = {Function = "PlaySE", SEId = 700322}
     },
     TaskId = 701302
@@ -23191,19 +24582,19 @@ return ReadOnly("SkillEffects", {
   [701303] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_853
+      [1] = T.RT_936
     },
     TaskId = 701303
   },
   [701304] = {
-    NotifyName = T.RT_821,
+    NotifyName = T.RT_904,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         AimSkeletal = "root",
         CreatureId = 701302,
         Function = "CreateSkillCreature",
-        Location = T.RT_822
+        Location = T.RT_905
       }
     },
     TaskId = 701304
@@ -23211,10 +24602,10 @@ return ReadOnly("SkillEffects", {
   [701305] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_631,
+      [1] = T.RT_714,
       [2] = {FXId = 701303, Function = "PlayFX"},
-      [3] = T.RT_823,
-      [4] = T.RT_841,
+      [3] = T.RT_906,
+      [4] = T.RT_924,
       [5] = {Function = "PlaySE", SEId = 700324}
     },
     TaskId = 701305
@@ -23224,8 +24615,8 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_825,
-      [3] = T.RT_841,
+      [2] = T.RT_908,
+      [3] = T.RT_924,
       [4] = {Function = "PlaySE", SEId = 700401}
     },
     TaskId = 701401
@@ -23237,7 +24628,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 701401,
         Function = "CreateSkillCreature",
-        Location = T.RT_822
+        Location = T.RT_905
       }
     },
     TaskId = 701402
@@ -23257,7 +24648,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_14,
-      [2] = T.RT_759,
+      [2] = T.RT_842,
       [3] = {
         FXId = 701401,
         Function = "PlayFX",
@@ -23270,7 +24661,7 @@ return ReadOnly("SkillEffects", {
   [701501] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 701501
   },
   [701502] = {
@@ -23280,14 +24671,14 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 701501,
         Function = "CreateSkillCreature",
-        Location = T.RT_856,
+        Location = T.RT_939,
         SetSavelocAsTarget = ""
       },
       [2] = {
         CreatureId = 701501,
         Delay = 0.1,
         Function = "CreateSkillCreature",
-        Location = T.RT_856,
+        Location = T.RT_939,
         SetSavelocAsTarget = ""
       }
     },
@@ -23296,13 +24687,13 @@ return ReadOnly("SkillEffects", {
   [701503] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_751,
+      [1] = T.RT_834,
       [2] = {
         FXId = 701502,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_763
+      [3] = T.RT_846
     },
     TaskId = 701503
   },
@@ -23315,7 +24706,7 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_764
+      [2] = T.RT_847
     },
     TaskId = 701504
   },
@@ -23326,37 +24717,37 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 701502,
         Function = "CreateSkillCreature",
-        Location = T.RT_856
+        Location = T.RT_939
       }
     },
     TaskId = 701505
   },
   [701506] = {
     TargetFilter = "Mon_Sphere_400_360_OtFr",
-    TaskEffects = T.RT_766,
+    TaskEffects = T.RT_849,
     TaskId = 701506
   },
   [701507] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_857,
-      [2] = T.RT_736,
-      [3] = T.RT_763
+      [1] = T.RT_940,
+      [2] = T.RT_819,
+      [3] = T.RT_846
     },
     TaskId = 701507
   },
   [701508] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_767,
-      [2] = T.RT_858,
-      [3] = T.RT_763
+      [1] = T.RT_850,
+      [2] = T.RT_941,
+      [3] = T.RT_846
     },
     TaskId = 701508
   },
   [701509] = {
     TaskEffects = {
-      [1] = T.RT_858
+      [1] = T.RT_941
     },
     TaskId = 701509
   },
@@ -23366,7 +24757,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 701503,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 701510
@@ -23387,7 +24778,7 @@ return ReadOnly("SkillEffects", {
   [701512] = {
     NotifyName = T.RT_9,
     TargetFilter = "RootSource",
-    TaskEffects = T.RT_860,
+    TaskEffects = T.RT_943,
     TaskId = 701512
   },
   [701513] = {
@@ -23396,7 +24787,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 701504,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 701513
@@ -23446,7 +24837,7 @@ return ReadOnly("SkillEffects", {
   [701603] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_552,
+      [1] = T.RT_618,
       [2] = {
         FXId = 701602,
         Function = "PlayFX",
@@ -23459,7 +24850,7 @@ return ReadOnly("SkillEffects", {
   },
   [701604] = {
     TargetFilter = "Mon_Sphere_50_360",
-    TaskEffects = T.RT_553,
+    TaskEffects = T.RT_619,
     TaskId = 701604
   },
   [701605] = {
@@ -23471,8 +24862,8 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.1
       },
-      [2] = T.RT_861,
-      [3] = T.RT_862,
+      [2] = T.RT_944,
+      [3] = T.RT_945,
       [4] = {FXId = 701603, Function = "PlayFX"}
     },
     TaskId = 701605
@@ -23480,22 +24871,22 @@ return ReadOnly("SkillEffects", {
   [701606] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_545,
+      [1] = T.RT_611,
       [2] = T.RT_10,
-      [3] = T.RT_862
+      [3] = T.RT_945
     },
     TaskId = 701606
   },
   [701801] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_864,
+    TaskEffects = T.RT_947,
     TaskId = 701801
   },
   [701802] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_864,
+    TaskEffects = T.RT_947,
     TaskId = 701802
   },
   [701803] = {
@@ -23515,13 +24906,13 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = {
         CauseHit = "LightHit_80",
         Function = "CutToughness"
       },
       [3] = T.RT_4,
-      [4] = T.RT_863
+      [4] = T.RT_946
     },
     TaskId = 701804
   },
@@ -23554,13 +24945,13 @@ return ReadOnly("SkillEffects", {
   [701903] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = {
         FXId = 701902,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_865
+      [3] = T.RT_948
     },
     TaskId = 701903
   },
@@ -23600,13 +24991,13 @@ return ReadOnly("SkillEffects", {
   [701907] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_866,
+      [1] = T.RT_949,
       [2] = {
         FXId = 701904,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_865
+      [3] = T.RT_948
     },
     TaskId = 701907
   },
@@ -23646,13 +25037,13 @@ return ReadOnly("SkillEffects", {
   [701911] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_867,
+      [1] = T.RT_950,
       [2] = {
         FXId = 701906,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_865
+      [3] = T.RT_948
     },
     TaskId = 701911
   },
@@ -23670,13 +25061,13 @@ return ReadOnly("SkillEffects", {
   [701913] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_868,
+    TaskEffects = T.RT_951,
     TaskId = 701913
   },
   [701914] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_868,
+    TaskEffects = T.RT_951,
     TaskId = 701914
   },
   [800101] = {
@@ -23706,28 +25097,28 @@ return ReadOnly("SkillEffects", {
   [800103] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_869,
-      [2] = T.RT_808,
-      [3] = T.RT_870
+      [1] = T.RT_952,
+      [2] = T.RT_891,
+      [3] = T.RT_953
     },
     TaskId = 800103
   },
   [800104] = {
     TaskEffects = {
-      [1] = T.RT_810
+      [1] = T.RT_893
     },
     TaskId = 800104
   },
   [800105] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_872,
+    TaskEffects = T.RT_955,
     TaskId = 800105
   },
   [800106] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_872,
+    TaskEffects = T.RT_955,
     TaskId = 800106
   },
   [800107] = {
@@ -23746,9 +25137,9 @@ return ReadOnly("SkillEffects", {
   [800108] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_873,
-      [2] = T.RT_808,
-      [3] = T.RT_870
+      [1] = T.RT_956,
+      [2] = T.RT_891,
+      [3] = T.RT_953
     },
     TaskId = 800108
   },
@@ -23822,7 +25213,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "Mon_Cylinder_300_200_360",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_4,
       [3] = T.RT_10,
       [4] = T.RT_5
@@ -23894,7 +25285,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 800302,
         Function = "CreateSkillCreature",
-        Location = T.RT_94
+        Location = T.RT_93
       }
     },
     TaskId = 800304
@@ -23902,7 +25293,7 @@ return ReadOnly("SkillEffects", {
   [800305] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_874,
+      [1] = T.RT_957,
       [2] = T.RT_3,
       [3] = {Function = "PlaySE", SEId = 800302}
     },
@@ -23912,7 +25303,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_752,
+      [1] = T.RT_835,
       [2] = {FXId = 800305, Function = "PlayFX"}
     },
     TaskId = 800306
@@ -23984,13 +25375,13 @@ return ReadOnly("SkillEffects", {
   [800501] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_200_200_180",
-    TaskEffects = T.RT_876,
+    TaskEffects = T.RT_959,
     TaskId = 800501
   },
   [800502] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_200_200_180",
-    TaskEffects = T.RT_876,
+    TaskEffects = T.RT_959,
     TaskId = 800502
   },
   [800503] = {
@@ -24021,76 +25412,76 @@ return ReadOnly("SkillEffects", {
   [850011] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Skill01_Whip01",
-    TaskEffects = T.RT_879,
+    TaskEffects = T.RT_962,
     TaskId = 850011
   },
   [850012] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossXibi_Skill01_Whip02",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 850012
   },
   [850013] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Dash_Whip01",
-    TaskEffects = T.RT_883,
+    TaskEffects = T.RT_966,
     TaskId = 850013
   },
   [850014] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossXibi_Dash_Whip02",
-    TaskEffects = T.RT_883,
+    TaskEffects = T.RT_966,
     TaskId = 850014
   },
   [850015] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossXibi_Dash_Sword",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 850015
   },
   [850016] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_887,
+    TaskEffects = T.RT_970,
     TaskId = 850016
   },
   [850017] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_889,
+    TaskEffects = T.RT_972,
     TaskId = 850017
   },
   [850018] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_890,
+    TaskEffects = T.RT_973,
     TaskId = 850018
   },
   [850021] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Skill02_Sword01",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 850021
   },
   [850022] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossXibi_Skill02_Sword02",
-    TaskEffects = T.RT_879,
+    TaskEffects = T.RT_962,
     TaskId = 850022
   },
   [850023] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Dash_Whip01",
-    TaskEffects = T.RT_895,
+    TaskEffects = T.RT_978,
     TaskId = 850023
   },
   [850024] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossXibi_Dash_Whip02",
-    TaskEffects = T.RT_895,
+    TaskEffects = T.RT_978,
     TaskId = 850024
   },
   [850025] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossXibi_Dash_Sword",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 850025
   },
   [850041] = {
@@ -24099,105 +25490,105 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850041,
         Function = "CreateSkillCreature",
-        Location = T.RT_900
+        Location = T.RT_983
       }
     },
     TaskId = 850041
   },
   [850042] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_903,
+    TaskEffects = T.RT_986,
     TaskId = 850042
   },
   [850051] = {
     NotifyName = T.RT_2,
-    TaskEffects = T.RT_905,
+    TaskEffects = T.RT_988,
     TaskId = 850051
   },
   [850052] = {
     TargetFilter = "Mon_Sphere_200_360",
-    TaskEffects = T.RT_907,
+    TaskEffects = T.RT_990,
     TaskId = 850052
   },
   [850061] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_909,
+    TaskEffects = T.RT_992,
     TaskId = 850061
   },
   [850062] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_911,
+    TaskEffects = T.RT_994,
     TaskId = 850062
   },
   [850063] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Skill06_Donut01",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 850063
   },
   [850064] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossXibi_Skill06_Donut02",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 850064
   },
   [850065] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossXibi_Skill06_Donut03",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 850065
   },
   [850071] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Skill07",
-    TaskEffects = T.RT_917,
+    TaskEffects = T.RT_1000,
     TaskId = 850071
   },
   [850081] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Dash_Whip01",
-    TaskEffects = T.RT_883,
+    TaskEffects = T.RT_966,
     TaskId = 850081
   },
   [850082] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossXibi_Dash_Whip02",
-    TaskEffects = T.RT_883,
+    TaskEffects = T.RT_966,
     TaskId = 850082
   },
   [850083] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Dash_Sword",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 850083
   },
   [850084] = {
     NotifyName = T.RT_13,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 850084
   },
   [850085] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
-    TaskEffects = T.RT_909,
+    TaskEffects = T.RT_992,
     TaskId = 850085
   },
   [850086] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
-    TaskEffects = T.RT_921,
+    TaskEffects = T.RT_1003,
     TaskId = 850086
   },
   [850087] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "BossXibi_Skill08_Jump",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_902,
-      [3] = T.RT_923,
+      [1] = T.RT_780,
+      [2] = T.RT_985,
+      [3] = T.RT_1005,
       [4] = T.RT_5
     },
     TaskId = 850087
@@ -24205,108 +25596,108 @@ return ReadOnly("SkillEffects", {
   [850201] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_943,
+    TaskEffects = T.RT_1025,
     TaskId = 850201
   },
   [850202] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_946,
+    TaskEffects = T.RT_1028,
     TaskId = 850202
   },
   [850203] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_947,
+    TaskEffects = T.RT_1029,
     TaskId = 850203
   },
   [850204] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_950,
+    TaskEffects = T.RT_1032,
     TaskId = 850204
   },
   [850205] = {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_106,
-      [3] = T.RT_942
+      [2] = T.RT_105,
+      [3] = T.RT_1024
     },
     TaskId = 850205
   },
   [850206] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_952,
+    TaskEffects = T.RT_1034,
     TaskId = 850206
   },
   [850207] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_954,
+    TaskEffects = T.RT_1036,
     TaskId = 850207
   },
   [850208] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossSaiqi_Skill04_Cylinder_300_200_360",
-    TaskEffects = T.RT_955,
+    TaskEffects = T.RT_1039,
     TaskId = 850208
   },
   [850209] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossSaiqi_Skill13_Cylinder_300_200_360",
-    TaskEffects = T.RT_957,
+    TaskEffects = T.RT_1041,
     TaskId = 850209
   },
   [850210] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_958
+      [1] = T.RT_1042
     },
     TaskId = 850210
   },
   [850211] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_963,
+    TaskEffects = T.RT_1047,
     TaskId = 850211
   },
   [850212] = {
-    NotifyName = T.RT_964,
+    NotifyName = T.RT_1048,
     TargetFilter = "Self",
-    TaskEffects = T.RT_970,
+    TaskEffects = T.RT_1054,
     TaskId = 850212
   },
   [850213] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_973,
+    TaskEffects = T.RT_1057,
     TaskId = 850213
   },
   [850214] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_976,
+    TaskEffects = T.RT_1060,
     TaskId = 850214
   },
   [850215] = {
     NotifyName = T.RT_12,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_979,
+    TaskEffects = T.RT_1063,
     TaskId = 850215
   },
   [850216] = {
     NotifyName = T.RT_13,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_982,
+    TaskEffects = T.RT_1066,
     TaskId = 850216
   },
   [850217] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1023,
-      [2] = T.RT_983
+      [1] = T.RT_1107,
+      [2] = T.RT_1067
     },
     TaskId = 850217
   },
@@ -24314,8 +25705,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_984,
-      [2] = T.RT_986
+      [1] = T.RT_1068,
+      [2] = T.RT_1070
     },
     TaskId = 850218
   },
@@ -24333,26 +25724,26 @@ return ReadOnly("SkillEffects", {
   },
   [850220] = {
     TargetFilter = "BossSaiqi_Skill07_Cylinder_300_800_360",
-    TaskEffects = T.RT_987,
+    TaskEffects = T.RT_1071,
     TaskId = 850220
   },
   [850221] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 850221
   },
   [850222] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_990
+      [1] = T.RT_1074
     },
     TaskId = 850222
   },
   [850223] = {
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_991,
+    TaskEffects = T.RT_1075,
     TaskId = 850223
   },
   [850224] = {
@@ -24369,125 +25760,125 @@ return ReadOnly("SkillEffects", {
   },
   [850225] = {
     TargetFilter = "LaserTarget",
-    TaskEffects = T.RT_992,
+    TaskEffects = T.RT_1076,
     TaskId = 850225
   },
   [850226] = {
     TargetFilter = "LaserTarget",
-    TaskEffects = T.RT_993,
+    TaskEffects = T.RT_1077,
     TaskId = 850226
   },
   [850227] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_995,
+    TaskEffects = T.RT_1079,
     TaskId = 850227
   },
   [850228] = {
-    NotifyName = T.RT_996,
+    NotifyName = T.RT_1080,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 850228
   },
   [850229] = {
-    NotifyName = T.RT_997,
+    NotifyName = T.RT_1081,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_999,
+    TaskEffects = T.RT_1083,
     TaskId = 850229
   },
   [850230] = {
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1000
+      [1] = T.RT_21,
+      [2] = T.RT_1084
     },
     TaskId = 850230
   },
   [850231] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 850231
   },
   [850232] = {
-    NotifyName = T.RT_1001,
+    NotifyName = T.RT_1085,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1003,
+    TaskEffects = T.RT_1087,
     TaskId = 850232
   },
   [850233] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_1004,
+    TaskEffects = T.RT_1088,
     TaskId = 850233
   },
   [850234] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1005,
+    TaskEffects = T.RT_1089,
     TaskId = 850234
   },
   [850235] = {
-    NotifyName = T.RT_1006,
+    NotifyName = T.RT_1090,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1008,
+    TaskEffects = T.RT_1092,
     TaskId = 850235
   },
   [850236] = {
     NotifyName = T.RT_12,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1010,
+    TaskEffects = T.RT_1094,
     TaskId = 850236
   },
   [850237] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_1011,
+    TaskEffects = T.RT_1095,
     TaskId = 850237
   },
   [850238] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 850238
   },
   [850239] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_1012,
+    TaskEffects = T.RT_1096,
     TaskId = 850239
   },
   [850240] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_1013,
+    TaskEffects = T.RT_1097,
     TaskId = 850240
   },
   [850301] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill01_L",
-    TaskEffects = T.RT_1027,
+    TaskEffects = T.RT_1111,
     TaskId = 850301
   },
   [850302] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill02_Cylinder01",
-    TaskEffects = T.RT_1029,
+    TaskEffects = T.RT_1113,
     TaskId = 850302
   },
   [850303] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1031,
+    TaskEffects = T.RT_1115,
     TaskId = 850303
   },
   [850304] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill03_Cylinder_1000_200_360",
-    TaskEffects = T.RT_1034,
+    TaskEffects = T.RT_1118,
     TaskId = 850304
   },
   [850305] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1036,
+    TaskEffects = T.RT_1120,
     TaskId = 850305
   },
   [850306] = {
@@ -24499,38 +25890,38 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850306
   },
   [850307] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1038,
+    TaskEffects = T.RT_1122,
     TaskId = 850307
   },
   [850308] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_106,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [1] = T.RT_21,
+      [2] = T.RT_105,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850308
   },
   [850309] = {
     NotifyName = T.RT_2,
-    TaskEffects = T.RT_1040,
+    TaskEffects = T.RT_1124,
     TaskId = 850309
   },
   [850310] = {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1041,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1125,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850310
   },
@@ -24556,16 +25947,16 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Target",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_839,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_922,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850312
   },
   [850313] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 850313
   },
   [850314] = {
@@ -24581,41 +25972,41 @@ return ReadOnly("SkillEffects", {
           Radius = 1500
         }
       },
-      [2] = T.RT_1062,
-      [3] = T.RT_1063,
-      [4] = T.RT_1064,
-      [5] = T.RT_1065
+      [2] = T.RT_1146,
+      [3] = T.RT_1147,
+      [4] = T.RT_1148,
+      [5] = T.RT_1149
     },
     TaskId = 850314
   },
   [850315] = {
     NotifyName = T.RT_12,
-    TaskEffects = T.RT_1071,
+    TaskEffects = T.RT_1155,
     TaskId = 850315
   },
   [850316] = {
     TargetFilter = "BossShijingzhe_Cylinder_100_100_360",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1041,
-      [3] = T.RT_1025,
-      [4] = T.RT_1033
+      [2] = T.RT_1125,
+      [3] = T.RT_1109,
+      [4] = T.RT_1117
     },
     TaskId = 850316
   },
   [850317] = {
     NotifyName = T.RT_2,
-    TaskEffects = T.RT_1073,
+    TaskEffects = T.RT_1157,
     TaskId = 850317
   },
   [850318] = {
     TargetFilter = "BossShijingzhe_Target",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1024,
-      [3] = T.RT_1084,
-      [4] = T.RT_1025,
-      [5] = T.RT_1051
+      [2] = T.RT_1108,
+      [3] = T.RT_1168,
+      [4] = T.RT_1109,
+      [5] = T.RT_1135
     },
     TaskId = 850318
   },
@@ -24624,31 +26015,31 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Skill01_R",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_1024,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1108,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850319
   },
   [850320] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossShijingzhe_Skill02_Cylinder02",
-    TaskEffects = T.RT_1043,
+    TaskEffects = T.RT_1127,
     TaskId = 850320
   },
   [850321] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Cylinder_320_250_360",
-    TaskEffects = T.RT_1029,
+    TaskEffects = T.RT_1113,
     TaskId = 850321
   },
   [850322] = {
     TargetFilter = "BossShijingzhe_Cylinder_1000_200_360",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1082,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1166,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850322
   },
@@ -24659,7 +26050,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 850303,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_1095
+      [2] = T.RT_1179
     },
     TaskId = 850323
   },
@@ -24672,7 +26063,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_1025
+      [3] = T.RT_1109
     },
     TaskId = 850324
   },
@@ -24691,7 +26082,7 @@ return ReadOnly("SkillEffects", {
   [850326] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill05_RushPillar",
-    TaskEffects = T.RT_1050,
+    TaskEffects = T.RT_1134,
     TaskId = 850326
   },
   [850327] = {
@@ -24745,19 +26136,19 @@ return ReadOnly("SkillEffects", {
   [850331] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Cylinder_skill12_L",
-    TaskEffects = T.RT_1076,
+    TaskEffects = T.RT_1160,
     TaskId = 850331
   },
   [850332] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Cylinder_skill12_R",
-    TaskEffects = T.RT_1076,
+    TaskEffects = T.RT_1160,
     TaskId = 850332
   },
   [850333] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossShijingzhe_Skill03_Cylinder_1000_200_360",
-    TaskEffects = T.RT_1034,
+    TaskEffects = T.RT_1118,
     TaskId = 850333
   },
   [850334] = {
@@ -24765,9 +26156,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Cylinder_600_350_360",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1032,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1116,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850334
   },
@@ -24776,9 +26167,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Skill07_Cylinder01",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1024,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1108,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850335
   },
@@ -24801,24 +26192,24 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850306,
         Function = "CreateSkillCreature",
-        Location = T.RT_1096
+        Location = T.RT_1180
       }
     },
     TaskId = 850336
   },
   [850337] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1045,
+    TaskEffects = T.RT_1129,
     TaskId = 850337
   },
   [850338] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossShijingzhe_Skill07_Cylinder02",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1024,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [1] = T.RT_21,
+      [2] = T.RT_1108,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850338
   },
@@ -24826,10 +26217,10 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Target",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1028,
-      [3] = T.RT_1084,
-      [4] = T.RT_1025,
-      [5] = T.RT_1033
+      [2] = T.RT_1112,
+      [3] = T.RT_1168,
+      [4] = T.RT_1109,
+      [5] = T.RT_1117
     },
     TaskId = 850339
   },
@@ -24838,9 +26229,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Skill07_Cylinder03",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1032,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1116,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 850340
   },
@@ -24852,21 +26243,21 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.334
       },
-      [2] = T.RT_1025
+      [2] = T.RT_1109
     },
     TaskId = 850341
   },
   [850342] = {
     TargetFilter = "Mon_Cylinder_150_400_360",
     TaskEffects = {
-      [1] = T.RT_1095,
+      [1] = T.RT_1179,
       [2] = {
         FXId = 850311,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_866,
+      [3] = T.RT_949,
       [4] = {
         CauseHit = "LightHit_60",
         Function = "CutToughness",
@@ -24876,29 +26267,29 @@ return ReadOnly("SkillEffects", {
     TaskId = 850342
   },
   [850343] = {
-    NotifyName = T.RT_1048,
+    NotifyName = T.RT_1132,
     TargetFilter = "BossShijingzhe_Skill03_Cylinder_1000_200_360",
     TaskEffects = {
-      [1] = T.RT_545
+      [1] = T.RT_611
     },
     TaskId = 850343
   },
   [850344] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill11_Donut01",
-    TaskEffects = T.RT_1097,
+    TaskEffects = T.RT_1181,
     TaskId = 850344
   },
   [850345] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossShijingzhe_Skill11_Donut02",
-    TaskEffects = T.RT_1097,
+    TaskEffects = T.RT_1181,
     TaskId = 850345
   },
   [850346] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossShijingzhe_Skill11_Donut03",
-    TaskEffects = T.RT_1097,
+    TaskEffects = T.RT_1181,
     TaskId = 850346
   },
   [850347] = {
@@ -24929,7 +26320,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1098,
+        AttrRates = T.RT_1182,
         Function = "CreateUnit",
         MaxSummonCount = 1,
         SingleSummonCount = 1,
@@ -24937,7 +26328,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "MechanismSummon"
       },
       [2] = {
-        AttrRates = T.RT_1099,
+        AttrRates = T.RT_1183,
         Function = "CreateUnit",
         MaxSummonCount = 1,
         SingleSummonCount = 1,
@@ -24945,7 +26336,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "MechanismSummon"
       },
       [3] = {
-        AttrRates = T.RT_1098,
+        AttrRates = T.RT_1182,
         Function = "CreateUnit",
         MaxSummonCount = 1,
         SingleSummonCount = 1,
@@ -24953,7 +26344,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "MechanismSummon"
       },
       [4] = {
-        AttrRates = T.RT_1099,
+        AttrRates = T.RT_1183,
         Function = "CreateUnit",
         MaxSummonCount = 1,
         SingleSummonCount = 1,
@@ -24966,19 +26357,19 @@ return ReadOnly("SkillEffects", {
   [850351] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill11_Donut01_Pillar",
-    TaskEffects = T.RT_1050,
+    TaskEffects = T.RT_1134,
     TaskId = 850351
   },
   [850352] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossShijingzhe_Skill11_Donut02_Pillar",
-    TaskEffects = T.RT_1050,
+    TaskEffects = T.RT_1134,
     TaskId = 850352
   },
   [850353] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossShijingzhe_Skill11_Donut03_Pillar",
-    TaskEffects = T.RT_1050,
+    TaskEffects = T.RT_1134,
     TaskId = 850353
   },
   [850401] = {
@@ -25041,12 +26432,12 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850402,
         Function = "CreateSkillCreature",
-        Location = T.RT_1100
+        Location = T.RT_1184
       },
       [2] = {
         CreatureId = 850402,
         Function = "CreateSkillCreature",
-        Location = T.RT_1079
+        Location = T.RT_1163
       },
       [3] = {
         CreatureId = 850402,
@@ -25055,12 +26446,12 @@ return ReadOnly("SkillEffects", {
       [4] = {
         CreatureId = 850402,
         Function = "CreateSkillCreature",
-        Location = T.RT_901
+        Location = T.RT_984
       },
       [5] = {
         CreatureId = 850402,
         Function = "CreateSkillCreature",
-        Location = T.RT_1101
+        Location = T.RT_1185
       }
     },
     TaskId = 850405
@@ -25068,7 +26459,7 @@ return ReadOnly("SkillEffects", {
   [850406] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_552,
+      [1] = T.RT_618,
       [2] = {Function = "PlaySE", SEId = 850404}
     },
     TaskId = 850406
@@ -25078,7 +26469,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1102,
+        AttrRates = T.RT_1186,
         FormationId = 850401,
         Function = "CreateUnit",
         LifeTime = 9999,
@@ -25088,7 +26479,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "Monster"
       },
       [2] = {
-        AttrRates = T.RT_1102,
+        AttrRates = T.RT_1186,
         FormationId = 850402,
         Function = "CreateUnit",
         LifeTime = 9999,
@@ -25098,14 +26489,14 @@ return ReadOnly("SkillEffects", {
         UnitType = "Monster"
       },
       [3] = {
-        AttrRates = T.RT_1102,
+        AttrRates = T.RT_1186,
         AutoAttach = 1,
         Function = "CreateUnit",
         LifeTime = 9999,
         UnitId = 850402,
         UnitType = "MechanismSummon"
       },
-      [4] = T.RT_1103
+      [4] = T.RT_1187
     },
     TaskId = 850407
   },
@@ -25135,7 +26526,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 850408
   },
   [850409] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
       [1] = {
@@ -25143,9 +26534,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 2.8
       },
-      [2] = T.RT_940,
-      [3] = T.RT_1104,
-      [4] = T.RT_1105
+      [2] = T.RT_1022,
+      [3] = T.RT_1188,
+      [4] = T.RT_1189
     },
     TaskId = 850409
   },
@@ -25158,9 +26549,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 3.2
       },
-      [2] = T.RT_841,
-      [3] = T.RT_1104,
-      [4] = T.RT_1105
+      [2] = T.RT_924,
+      [3] = T.RT_1188,
+      [4] = T.RT_1189
     },
     TaskId = 850410
   },
@@ -25177,7 +26568,7 @@ return ReadOnly("SkillEffects", {
       [3] = {
         CreatureId = 850401,
         Function = "CreateSkillCreature",
-        Location = T.RT_542,
+        Location = T.RT_608,
         Saveloc = "1",
         SetSavelocAsTarget = ""
       }
@@ -25187,9 +26578,9 @@ return ReadOnly("SkillEffects", {
   [850412] = {
     TargetFilter = "Mon_Cylinder_300_200_360",
     TaskEffects = {
-      [1] = T.RT_1106,
-      [2] = T.RT_1104,
-      [3] = T.RT_1105
+      [1] = T.RT_1190,
+      [2] = T.RT_1188,
+      [3] = T.RT_1189
     },
     TaskId = 850412
   },
@@ -25202,9 +26593,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 4.8
       },
-      [2] = T.RT_1104,
-      [3] = T.RT_940,
-      [4] = T.RT_1105
+      [2] = T.RT_1188,
+      [3] = T.RT_1022,
+      [4] = T.RT_1189
     },
     TaskId = 850413
   },
@@ -25215,7 +26606,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850403,
         Function = "CreateSkillCreature",
-        Location = T.RT_36
+        Location = T.RT_35
       }
     },
     TaskId = 850414
@@ -25223,10 +26614,10 @@ return ReadOnly("SkillEffects", {
   [850415] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1107,
-      [2] = T.RT_1104,
-      [3] = T.RT_1108,
-      [4] = T.RT_1109
+      [1] = T.RT_1191,
+      [2] = T.RT_1188,
+      [3] = T.RT_1192,
+      [4] = T.RT_1193
     },
     TaskId = 850415
   },
@@ -25234,17 +26625,17 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_200_360",
     TaskEffects = {
-      [1] = T.RT_1110,
-      [2] = T.RT_841,
-      [3] = T.RT_1104,
-      [4] = T.RT_1109
+      [1] = T.RT_1194,
+      [2] = T.RT_924,
+      [3] = T.RT_1188,
+      [4] = T.RT_1193
     },
     TaskId = 850416
   },
   [850417] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 850417
   },
   [850418] = {TaskId = 850418},
@@ -25276,7 +26667,7 @@ return ReadOnly("SkillEffects", {
   [850422] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 850422
   },
   [850423] = {
@@ -25293,13 +26684,13 @@ return ReadOnly("SkillEffects", {
   [850424] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1112,
+    TaskEffects = T.RT_1196,
     TaskId = 850424
   },
   [850425] = {
     NotifyName = T.RT_12,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1112,
+    TaskEffects = T.RT_1196,
     TaskId = 850425
   },
   [850426] = {
@@ -25318,7 +26709,7 @@ return ReadOnly("SkillEffects", {
   [850427] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_1107,
+      [1] = T.RT_1191,
       [2] = {FXId = 530106, Function = "PlayFX"}
     },
     TaskId = 850427
@@ -25338,8 +26729,8 @@ return ReadOnly("SkillEffects", {
   [850429] = {
     TargetFilter = "BossSaiqi02_Cylinder_750_2500_360",
     TaskEffects = {
-      [1] = T.RT_866,
-      [2] = T.RT_841,
+      [1] = T.RT_949,
+      [2] = T.RT_924,
       [3] = {Function = "PlaySE", SEId = 850420}
     },
     TaskId = 850429
@@ -25348,8 +26739,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Mon_Sphere_200_360",
     TaskEffects = {
-      [1] = T.RT_1110,
-      [2] = T.RT_846
+      [1] = T.RT_1194,
+      [2] = T.RT_929
     },
     TaskId = 850430
   },
@@ -25357,8 +26748,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_761,
-      [2] = T.RT_39
+      [1] = T.RT_844,
+      [2] = T.RT_38
     },
     TaskId = 850431
   },
@@ -25454,14 +26845,14 @@ return ReadOnly("SkillEffects", {
           0,
           200
         },
-        Rotation = T.RT_121
+        Rotation = T.RT_120
       }
     },
     TaskId = 850438
   },
   [850439] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1113,
+    TaskEffects = T.RT_1197,
     TaskId = 850439
   },
   [850440] = {
@@ -25477,7 +26868,7 @@ return ReadOnly("SkillEffects", {
   },
   [850441] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1113,
+    TaskEffects = T.RT_1197,
     TaskId = 850441
   },
   [850442] = {
@@ -25514,7 +26905,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1114,
+        AttrRates = T.RT_1198,
         FormationId = 850402,
         Function = "CreateUnit",
         LifeTime = 9999,
@@ -25524,7 +26915,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "Monster"
       },
       [2] = {
-        AttrRates = T.RT_1114,
+        AttrRates = T.RT_1198,
         FormationId = 850404,
         Function = "CreateUnit",
         LifeTime = 9999,
@@ -25533,8 +26924,8 @@ return ReadOnly("SkillEffects", {
         UnitId = 8504004,
         UnitType = "Monster"
       },
-      [3] = T.RT_1115,
-      [4] = T.RT_1103
+      [3] = T.RT_1199,
+      [4] = T.RT_1187
     },
     TaskId = 850445
   },
@@ -25543,7 +26934,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1114,
+        AttrRates = T.RT_1198,
         FormationId = 850401,
         Function = "CreateUnit",
         LifeTime = 9999,
@@ -25553,7 +26944,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "Monster"
       },
       [2] = {
-        AttrRates = T.RT_1114,
+        AttrRates = T.RT_1198,
         FormationId = 850403,
         Function = "CreateUnit",
         LifeTime = 9999,
@@ -25562,8 +26953,8 @@ return ReadOnly("SkillEffects", {
         UnitId = 8504004,
         UnitType = "Monster"
       },
-      [3] = T.RT_1115,
-      [4] = T.RT_1103
+      [3] = T.RT_1199,
+      [4] = T.RT_1187
     },
     TaskId = 850446
   },
@@ -25571,7 +26962,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1116
+      [1] = T.RT_1200
     },
     TaskId = 850447
   },
@@ -25581,8 +26972,8 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850406,
         Function = "CreateSkillCreature",
-        Location = T.RT_1117,
-        Rotation = T.RT_122
+        Location = T.RT_1201,
+        Rotation = T.RT_121
       }
     },
     TaskId = 850448
@@ -25593,7 +26984,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850406,
         Function = "CreateSkillCreature",
-        Location = T.RT_1118
+        Location = T.RT_1202
       }
     },
     TaskId = 850449
@@ -25604,14 +26995,14 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850406,
         Function = "CreateSkillCreature",
-        Location = T.RT_1118,
-        Rotation = T.RT_129
+        Location = T.RT_1202,
+        Rotation = T.RT_128
       }
     },
     TaskId = 850450
   },
   [850451] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TaskEffects = {
       [1] = {
         CreatureId = 850406,
@@ -25621,31 +27012,31 @@ return ReadOnly("SkillEffects", {
           300,
           200
         },
-        Rotation = T.RT_129
+        Rotation = T.RT_128
       },
       [2] = {
         CreatureId = 850406,
         Function = "CreateSkillCreature",
-        Location = T.RT_1117,
-        Rotation = T.RT_129
+        Location = T.RT_1201,
+        Rotation = T.RT_128
       }
     },
     TaskId = 850451
   },
   [850452] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TaskEffects = {
       [1] = {
         CreatureId = 850406,
         Function = "CreateSkillCreature",
-        Location = T.RT_1118,
-        Rotation = T.RT_121
+        Location = T.RT_1202,
+        Rotation = T.RT_120
       }
     },
     TaskId = 850452
   },
   [850453] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
       [1] = {
         CreatureId = 850406,
@@ -25655,7 +27046,7 @@ return ReadOnly("SkillEffects", {
           300,
           500
         },
-        Rotation = T.RT_129
+        Rotation = T.RT_128
       },
       [2] = {
         CreatureId = 850406,
@@ -25665,19 +27056,19 @@ return ReadOnly("SkillEffects", {
           30,
           -100
         },
-        Rotation = T.RT_129
+        Rotation = T.RT_128
       }
     },
     TaskId = 850453
   },
   [850454] = {
-    NotifyName = T.RT_922,
+    NotifyName = T.RT_1004,
     TaskEffects = {
       [1] = {
         CreatureId = 850406,
         Function = "CreateSkillCreature",
-        Location = T.RT_1118,
-        Rotation = T.RT_122
+        Location = T.RT_1202,
+        Rotation = T.RT_121
       }
     },
     TaskId = 850454
@@ -25725,12 +27116,12 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850408,
         Function = "CreateSkillCreature",
-        Location = T.RT_1100
+        Location = T.RT_1184
       },
       [2] = {
         CreatureId = 850408,
         Function = "CreateSkillCreature",
-        Location = T.RT_1079
+        Location = T.RT_1163
       },
       [3] = {
         CreatureId = 850408,
@@ -25739,12 +27130,12 @@ return ReadOnly("SkillEffects", {
       [4] = {
         CreatureId = 850408,
         Function = "CreateSkillCreature",
-        Location = T.RT_901
+        Location = T.RT_984
       },
       [5] = {
         CreatureId = 850408,
         Function = "CreateSkillCreature",
-        Location = T.RT_1101
+        Location = T.RT_1185
       }
     },
     TaskId = 850457
@@ -25753,7 +27144,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_300_200_360",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1108
+      [2] = T.RT_1192
     },
     TaskId = 850458
   },
@@ -25833,21 +27224,21 @@ return ReadOnly("SkillEffects", {
   [850466] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1119,
-      [2] = T.RT_983
+      [1] = T.RT_1203,
+      [2] = T.RT_1067
     },
     TaskId = 850466
   },
   [850501] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill01_Cylinder_01",
-    TaskEffects = T.RT_1121,
+    TaskEffects = T.RT_1205,
     TaskId = 850501
   },
   [850502] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLianhuo_Skill01_Cylinder_02",
-    TaskEffects = T.RT_1122,
+    TaskEffects = T.RT_1206,
     TaskId = 850502
   },
   [850503] = {
@@ -25855,39 +27246,39 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossLianhuo_Skill01_Cylinder_02",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_605,
-      [3] = T.RT_1120
+      [2] = T.RT_688,
+      [3] = T.RT_1204
     },
     TaskId = 850503
   },
   [850504] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_01",
-    TaskEffects = T.RT_1123,
+    TaskEffects = T.RT_1207,
     TaskId = 850504
   },
   [850505] = {
-    NotifyName = T.RT_1124,
+    NotifyName = T.RT_1208,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_02",
-    TaskEffects = T.RT_1125,
+    TaskEffects = T.RT_1209,
     TaskId = 850505
   },
   [850506] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_03",
-    TaskEffects = T.RT_1126,
+    TaskEffects = T.RT_1210,
     TaskId = 850506
   },
   [850507] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_03",
-    TaskEffects = T.RT_1127,
+    TaskEffects = T.RT_1211,
     TaskId = 850507
   },
   [850508] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill03_Cylinder",
-    TaskEffects = T.RT_1129,
+    TaskEffects = T.RT_1213,
     TaskId = 850508
   },
   [850509] = {
@@ -25908,7 +27299,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850501,
         Function = "CreateSkillCreature",
-        Location = T.RT_36
+        Location = T.RT_35
       }
     },
     TaskId = 850510
@@ -25916,32 +27307,32 @@ return ReadOnly("SkillEffects", {
   [850511] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
+      [1] = T.RT_32,
       [2] = {
         FXId = 601202,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_1128
+      [3] = T.RT_1212
     },
     TaskId = 850511
   },
   [850512] = {
-    NotifyName = T.RT_1124,
+    NotifyName = T.RT_1208,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1135,
+      [1] = T.RT_1219,
       [2] = {
         CreatureId = 850502,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
+        Location = T.RT_1218,
         UseRelativeOffset = true,
         UseSaveLoc = "First1"
       },
       [3] = {
         CreatureId = 850502,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
+        Location = T.RT_1218,
         UseRelativeOffset = true,
         UseSaveLoc = "First2"
       }
@@ -25951,18 +27342,18 @@ return ReadOnly("SkillEffects", {
   [850513] = {
     NotifyName = T.RT_13,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1139,
+    TaskEffects = T.RT_1223,
     TaskId = 850513
   },
   [850514] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1144,
+    TaskEffects = T.RT_1228,
     TaskId = 850514
   },
   [850515] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 850515
   },
   [850516] = {
@@ -25979,21 +27370,21 @@ return ReadOnly("SkillEffects", {
   },
   [850517] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1136,
+    TaskEffects = T.RT_1220,
     TaskId = 850517
   },
   [850518] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill06_Cylinder",
-    TaskEffects = T.RT_1145,
+    TaskEffects = T.RT_1229,
     TaskId = 850518
   },
   [850519] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill07_Select",
     TaskEffects = {
-      [1] = T.RT_1192,
-      [2] = T.RT_1128
+      [1] = T.RT_1276,
+      [2] = T.RT_1212
     },
     TaskId = 850519
   },
@@ -26006,7 +27397,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 2.4
       },
-      [2] = T.RT_1086
+      [2] = T.RT_1170
     },
     TaskId = 850520
   },
@@ -26014,8 +27405,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "BossLianhuo_Skill07_GetActor",
     TaskEffects = {
-      [1] = T.RT_1192,
-      [2] = T.RT_545
+      [1] = T.RT_1276,
+      [2] = T.RT_611
     },
     TaskId = 850521
   },
@@ -26028,7 +27419,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 2.2
       },
-      [2] = T.RT_758
+      [2] = T.RT_841
     },
     TaskId = 850522
   },
@@ -26052,36 +27443,36 @@ return ReadOnly("SkillEffects", {
         Function = "ActiveStaticCreator",
         StaticCreatorId = 1660021
       },
-      [2] = T.RT_1116
+      [2] = T.RT_1200
     },
     TaskId = 850524
   },
   [850525] = {
-    NotifyName = T.RT_1155,
+    NotifyName = T.RT_1239,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1157,
+    TaskEffects = T.RT_1241,
     TaskId = 850525
   },
   [850526] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1159,
+    TaskEffects = T.RT_1243,
     TaskId = 850526
   },
   [850527] = {
-    NotifyName = T.RT_1160,
+    NotifyName = T.RT_1244,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1162,
+    TaskEffects = T.RT_1246,
     TaskId = 850527
   },
   [850528] = {
-    NotifyName = T.RT_1167,
+    NotifyName = T.RT_1251,
     TargetFilter = "AlmostAllEnemy",
     TaskEffects = {
       [1] = {
         Function = "InactiveStaticCreator",
         StaticCreatorId = 1660021
       },
-      [2] = T.RT_1169
+      [2] = T.RT_1253
     },
     TaskId = 850528
   },
@@ -26092,25 +27483,25 @@ return ReadOnly("SkillEffects", {
       "hit22"
     },
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 850529
   },
   [850530] = {
-    NotifyName = T.RT_1166,
+    NotifyName = T.RT_1250,
     TargetFilter = "BossLianhuo_Skill08_Cylinder",
-    TaskEffects = T.RT_1145,
+    TaskEffects = T.RT_1229,
     TaskId = 850530
   },
   [850531] = {
-    NotifyName = T.RT_1163,
+    NotifyName = T.RT_1247,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1165,
+    TaskEffects = T.RT_1249,
     TaskId = 850531
   },
   [850532] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 850532
   },
   [850533] = {
@@ -26120,7 +27511,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850506,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = ""
       }
     },
@@ -26129,8 +27520,8 @@ return ReadOnly("SkillEffects", {
   [850534] = {
     TargetFilter = "BossLianhuo_Skill07_Select",
     TaskEffects = {
-      [1] = T.RT_1085,
-      [2] = T.RT_1086,
+      [1] = T.RT_1169,
+      [2] = T.RT_1170,
       [3] = {
         BuffId = 850504,
         Function = "AddBuff",
@@ -26142,75 +27533,75 @@ return ReadOnly("SkillEffects", {
   [850535] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossLianhuo_Skill07_GetActor",
-    TaskEffects = T.RT_1154,
+    TaskEffects = T.RT_1238,
     TaskId = 850535
   },
   [850536] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossLianhuo_Skill07_GetActor",
-    TaskEffects = T.RT_1088,
+    TaskEffects = T.RT_1172,
     TaskId = 850536
   },
   [850537] = {
     TargetFilter = "BossLianhuo_Skill08_Field",
     TaskEffects = {
-      [1] = T.RT_914,
-      [2] = T.RT_1128
+      [1] = T.RT_997,
+      [2] = T.RT_1212
     },
     TaskId = 850537
   },
   [850538] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill12_Rectangle",
-    TaskEffects = T.RT_1186,
+    TaskEffects = T.RT_1270,
     TaskId = 850538
   },
   [850539] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_01",
-    TaskEffects = T.RT_1188,
+    TaskEffects = T.RT_1272,
     TaskId = 850539
   },
   [850540] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1185,
+    TaskEffects = T.RT_1269,
     TaskId = 850540
   },
   [850541] = {
     TargetFilter = "Mon_Sphere_200_360",
-    TaskEffects = T.RT_1185,
+    TaskEffects = T.RT_1269,
     TaskId = 850541
   },
   [850542] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1146,
+      [1] = T.RT_1230,
       [2] = {
         CreatureId = 850508,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
+        Location = T.RT_1218,
         UseRelativeOffset = true,
         UseSaveLoc = "Fire1"
       },
       [3] = {
         CreatureId = 850508,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
+        Location = T.RT_1218,
         UseRelativeOffset = true,
         UseSaveLoc = "Fire2"
       },
       [4] = {
         CreatureId = 850508,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
+        Location = T.RT_1218,
         UseRelativeOffset = true,
         UseSaveLoc = "Fire3"
       },
       [5] = {
         CreatureId = 850508,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
+        Location = T.RT_1218,
         UseRelativeOffset = true,
         UseSaveLoc = "Fire4"
       }
@@ -26220,40 +27611,40 @@ return ReadOnly("SkillEffects", {
   [850543] = {
     TargetFilter = "BossLianhuo_Skill06_Cylinder_02",
     TaskEffects = {
-      [1] = T.RT_1119,
-      [2] = T.RT_1128
+      [1] = T.RT_1203,
+      [2] = T.RT_1212
     },
     TaskId = 850543
   },
   [850544] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1133,
+    TaskEffects = T.RT_1217,
     TaskId = 850544
   },
   [850545] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1141,
+    TaskEffects = T.RT_1225,
     TaskId = 850545
   },
   [850546] = {
-    NotifyName = T.RT_1167,
+    NotifyName = T.RT_1251,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1168,
+    TaskEffects = T.RT_1252,
     TaskId = 850546
   },
   [850547] = {
-    NotifyName = T.RT_1174,
+    NotifyName = T.RT_1258,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1178,
+    TaskEffects = T.RT_1262,
     TaskId = 850547
   },
   [850548] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_914,
-      [2] = T.RT_1120,
+      [1] = T.RT_997,
+      [2] = T.RT_1204,
       [3] = {
         FXId = 850510,
         Function = "PlayFX",
@@ -26266,47 +27657,47 @@ return ReadOnly("SkillEffects", {
   [850549] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossLianhuo_Skill06_Cylinder",
-    TaskEffects = T.RT_1152,
+    TaskEffects = T.RT_1236,
     TaskId = 850549
   },
   [850550] = {
-    NotifyName = T.RT_1179,
+    NotifyName = T.RT_1263,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1181,
+    TaskEffects = T.RT_1265,
     TaskId = 850550
   },
   [850551] = {
-    NotifyName = T.RT_1189,
+    NotifyName = T.RT_1273,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1191,
+    TaskEffects = T.RT_1275,
     TaskId = 850551
   },
   [850552] = {
     NotifyName = {"hit25"},
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1182,
-      [2] = T.RT_1193
+      [1] = T.RT_1266,
+      [2] = T.RT_1277
     },
     TaskId = 850552
   },
   [850553] = {
-    NotifyName = T.RT_1183,
+    NotifyName = T.RT_1267,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1184,
-      [2] = T.RT_1194
+      [1] = T.RT_1268,
+      [2] = T.RT_1278
     },
     TaskId = 850553
   },
   [850554] = {
-    NotifyName = T.RT_1170,
+    NotifyName = T.RT_1254,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1173,
+    TaskEffects = T.RT_1257,
     TaskId = 850554
   },
   [850555] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossLianhuo_Skill07_GetActor",
     TaskEffects = {
       [1] = {
@@ -26321,7 +27712,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_1195,
+      [1] = T.RT_1279,
       [2] = {
         Function = "PlayFX",
         FxRotator = {
@@ -26332,8 +27723,8 @@ return ReadOnly("SkillEffects", {
         IsFaceToChar = true,
         WeaponFXGroupName = "Hit2"
       },
-      [3] = T.RT_778,
-      [4] = T.RT_1196
+      [3] = T.RT_861,
+      [4] = T.RT_1280
     },
     TaskId = 850601
   },
@@ -26341,16 +27732,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_1195,
+      [1] = T.RT_1279,
       [2] = {
         Delay = 0.1,
         Function = "PlayFX",
-        FxRotator = T.RT_50,
+        FxRotator = T.RT_49,
         IsFaceToChar = true,
         WeaponFXGroupName = "Hit2"
       },
-      [3] = T.RT_778,
-      [4] = T.RT_1196
+      [3] = T.RT_861,
+      [4] = T.RT_1280
     },
     TaskId = 850602
   },
@@ -26358,10 +27749,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Mon_Cylinder_300_200_360",
     TaskEffects = {
-      [1] = T.RT_1195,
+      [1] = T.RT_1279,
       [2] = {FXId = 850601, Function = "PlayFX"},
-      [3] = T.RT_778,
-      [4] = T.RT_1196
+      [3] = T.RT_861,
+      [4] = T.RT_1280
     },
     TaskId = 850603
   },
@@ -26371,14 +27762,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 1
       },
       [2] = {
         Delay = 0.05,
         Function = "PlayFX",
-        FxRotator = T.RT_56,
+        FxRotator = T.RT_55,
         IsFaceToChar = true,
         WeaponFXGroupName = "Hit2"
       },
@@ -26387,20 +27778,20 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [4] = T.RT_1196
+      [4] = T.RT_1280
     },
     TaskId = 850604
   },
   [850605] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1199,
+    TaskEffects = T.RT_1283,
     TaskId = 850605
   },
   [850606] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_300_200_360",
-    TaskEffects = T.RT_1199,
+    TaskEffects = T.RT_1283,
     TaskId = 850606
   },
   [850607] = {
@@ -26409,12 +27800,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 2
       },
-      [2] = T.RT_1198,
-      [3] = T.RT_1196
+      [2] = T.RT_1282,
+      [3] = T.RT_1280
     },
     TaskId = 850607
   },
@@ -26424,28 +27815,28 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 2.5
       },
-      [2] = T.RT_1198,
-      [3] = T.RT_1196
+      [2] = T.RT_1282,
+      [3] = T.RT_1280
     },
     TaskId = 850608
   },
   [850609] = {
-    NotifyName = T.RT_1200,
+    NotifyName = T.RT_1284,
     TargetFilter = "Mon_Cylinder_300_200_360",
     TaskEffects = {
-      [1] = T.RT_1195,
+      [1] = T.RT_1279,
       [2] = {
         Delay = 0.05,
         Function = "PlayFX",
-        FxRotator = T.RT_74,
+        FxRotator = T.RT_73,
         IsFaceToChar = true,
         WeaponFXGroupName = "Hit2"
       },
-      [3] = T.RT_1196
+      [3] = T.RT_1280
     },
     TaskId = 850609
   },
@@ -26454,7 +27845,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossTuosi_Skill01_Cylinder01",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1201,
+      [2] = T.RT_1285,
       [3] = {Function = "PlaySE", SEId = 850912}
     },
     TaskId = 850901
@@ -26463,8 +27854,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossTuosi_Skill01_Cylinder02",
     TaskEffects = {
-      [1] = T.RT_1142,
-      [2] = T.RT_1201,
+      [1] = T.RT_1226,
+      [2] = T.RT_1285,
       [3] = {Function = "PlaySE", SEId = 850913}
     },
     TaskId = 850902
@@ -26491,7 +27882,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850901,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 850905
@@ -26508,12 +27899,12 @@ return ReadOnly("SkillEffects", {
   },
   [850907] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1203,
+    TaskEffects = T.RT_1287,
     TaskId = 850907
   },
   [850908] = {
     TargetFilter = "BossTuosi_Skill04_Box",
-    TaskEffects = T.RT_1203,
+    TaskEffects = T.RT_1287,
     TaskId = 850908
   },
   [850909] = {
@@ -26522,7 +27913,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850902,
         Function = "CreateSkillCreature",
-        Location = T.RT_209,
+        Location = T.RT_208,
         SetSavelocAsTarget = "Skill04"
       }
     },
@@ -26530,16 +27921,16 @@ return ReadOnly("SkillEffects", {
   },
   [850910] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1203,
+    TaskEffects = T.RT_1287,
     TaskId = 850910
   },
   [850911] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossTuosi_Skill06_Cylinder01",
     TaskEffects = {
-      [1] = T.RT_869,
+      [1] = T.RT_952,
       [2] = T.RT_10,
-      [3] = T.RT_1202
+      [3] = T.RT_1286
     },
     TaskId = 850911
   },
@@ -26547,32 +27938,32 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossTuosi_Skill06_Cylinder02",
     TaskEffects = {
-      [1] = T.RT_869,
+      [1] = T.RT_952,
       [2] = {
         CauseHit = "HitFly_XY300Z1000",
         Function = "CutToughness"
       },
-      [3] = T.RT_1202
+      [3] = T.RT_1286
     },
     TaskId = 850912
   },
   [850913] = {
     TargetFilter = "BossTuosi_Skill06_BoxRotate0",
     TaskEffects = {
-      [1] = T.RT_1204,
+      [1] = T.RT_1288,
       [2] = T.RT_17,
-      [3] = T.RT_1202
+      [3] = T.RT_1286
     },
     TaskId = 850913
   },
   [850914] = {
     TargetFilter = "BossTuosi_Skill06_BoxRotate+45",
-    TaskEffects = T.RT_1206,
+    TaskEffects = T.RT_1290,
     TaskId = 850914
   },
   [850915] = {
     TargetFilter = "BossTuosi_Skill06_BoxRotate-45",
-    TaskEffects = T.RT_1206,
+    TaskEffects = T.RT_1290,
     TaskId = 850915
   },
   [850916] = {
@@ -26591,10 +27982,10 @@ return ReadOnly("SkillEffects", {
   [850917] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
+      [1] = T.RT_32,
       [2] = T.RT_10,
-      [3] = T.RT_556,
-      [4] = T.RT_1202
+      [3] = T.RT_621,
+      [4] = T.RT_1286
     },
     TaskId = 850917
   },
@@ -26656,17 +28047,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_16,
       [2] = T.RT_17,
-      [3] = T.RT_1207,
-      [4] = T.RT_1208
+      [3] = T.RT_1291,
+      [4] = T.RT_1292
     },
     TaskId = 850922
   },
   [850923] = {
     TargetFilter = "BossTuosi_Skill08_AroundBurstCylinder",
     TaskEffects = {
-      [1] = T.RT_1205,
+      [1] = T.RT_1289,
       [2] = T.RT_17,
-      [3] = T.RT_1207,
+      [3] = T.RT_1291,
       [4] = {Function = "PlaySE", SEId = 850917}
     },
     TaskId = 850923
@@ -26686,15 +28077,15 @@ return ReadOnly("SkillEffects", {
   [850927] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_1209,
-      [3] = T.RT_556,
-      [4] = T.RT_1208
+      [1] = T.RT_32,
+      [2] = T.RT_1293,
+      [3] = T.RT_621,
+      [4] = T.RT_1292
     },
     TaskId = 850927
   },
   [850928] = {
-    TaskEffects = T.RT_558,
+    TaskEffects = T.RT_623,
     TaskId = 850928
   },
   [850929] = {
@@ -26713,14 +28104,14 @@ return ReadOnly("SkillEffects", {
   [850930] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_545,
-      [2] = T.RT_556,
-      [3] = T.RT_1210
+      [1] = T.RT_611,
+      [2] = T.RT_621,
+      [3] = T.RT_1294
     },
     TaskId = 850930
   },
   [850931] = {
-    TaskEffects = T.RT_558,
+    TaskEffects = T.RT_623,
     TaskId = 850931
   },
   [850932] = {
@@ -26729,7 +28120,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850903,
         Function = "CreateSkillCreature",
-        Location = T.RT_209,
+        Location = T.RT_208,
         SetSavelocAsTarget = "Skill04"
       }
     },
@@ -26740,9 +28131,9 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         CreatureId = 850904,
-        Direction = T.RT_1047,
+        Direction = T.RT_1131,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 850933
@@ -26752,9 +28143,9 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         CreatureId = 850905,
-        Direction = T.RT_1047,
+        Direction = T.RT_1131,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 850934
@@ -26764,9 +28155,9 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         CreatureId = 850906,
-        Direction = T.RT_1047,
+        Direction = T.RT_1131,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 850935
@@ -26776,13 +28167,13 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossTuosi_Skill02_Cylinder02",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1201,
+      [2] = T.RT_1285,
       [3] = {Function = "PlaySE", SEId = 850915}
     },
     TaskId = 850937
   },
   [850939] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -26796,39 +28187,39 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossTuosi_Skill08_BigBurst",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1209,
+      [2] = T.RT_1293,
       [3] = {FXId = 850904, Function = "PlayFX"},
-      [4] = T.RT_1208
+      [4] = T.RT_1292
     },
     TaskId = 850940
   },
   [850941] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "BossTuosi_Skill07_Hit",
     TaskEffects = {
-      [1] = T.RT_1142,
-      [2] = T.RT_1201,
-      [3] = T.RT_1202
+      [1] = T.RT_1226,
+      [2] = T.RT_1285,
+      [3] = T.RT_1286
     },
     TaskId = 850941
   },
   [850942] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1193
+      [1] = T.RT_1277
     },
     TaskId = 850942
   },
   [850943] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1211,
+    TaskEffects = T.RT_1295,
     TaskId = 850943
   },
   [850944] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1212
+      [1] = T.RT_1296
     },
     TaskId = 850944
   },
@@ -26893,25 +28284,25 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_14,
       [2] = T.RT_17,
-      [3] = T.RT_1202
+      [3] = T.RT_1286
     },
     TaskId = 850953
   },
   [850954] = {
     TargetFilter = "BossTuosi_Skill05_Box02",
     TaskEffects = {
-      [1] = T.RT_1106,
+      [1] = T.RT_1190,
       [2] = T.RT_17,
-      [3] = T.RT_1202
+      [3] = T.RT_1286
     },
     TaskId = 850954
   },
   [850955] = {
     TargetFilter = "BossTuosi_Skill05_Box03",
     TaskEffects = {
-      [1] = T.RT_869,
+      [1] = T.RT_952,
       [2] = T.RT_17,
-      [3] = T.RT_1202
+      [3] = T.RT_1286
     },
     TaskId = 850955
   },
@@ -26939,10 +28330,10 @@ return ReadOnly("SkillEffects", {
   [850959] = {
     TargetFilter = "Mon_Sphere_100_360",
     TaskEffects = {
-      [1] = T.RT_866,
+      [1] = T.RT_949,
       [2] = T.RT_10,
-      [3] = T.RT_738,
-      [4] = T.RT_1210
+      [3] = T.RT_821,
+      [4] = T.RT_1294
     },
     TaskId = 850959
   },
@@ -26975,8 +28366,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossHeilong_Skill02_Cylinder_Left",
     TaskEffects = {
-      [1] = T.RT_1213,
-      [2] = T.RT_1201,
+      [1] = T.RT_1297,
+      [2] = T.RT_1285,
       [3] = {Function = "PlaySE", SEId = 851002}
     },
     TaskId = 851002
@@ -26985,17 +28376,17 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossHeilong_Skill02_Cylinder_Right",
     TaskEffects = {
-      [1] = T.RT_1213,
-      [2] = T.RT_1201,
-      [3] = T.RT_1214
+      [1] = T.RT_1297,
+      [2] = T.RT_1285,
+      [3] = T.RT_1298
     },
     TaskId = 851003
   },
   [851004] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1214
+      [1] = T.RT_780,
+      [2] = T.RT_1298
     },
     TaskId = 851004
   },
@@ -27025,22 +28416,22 @@ return ReadOnly("SkillEffects", {
   },
   [851007] = {
     TargetFilter = "BossHeilong_Skill04_Cylinder_In",
-    TaskEffects = T.RT_1217,
+    TaskEffects = T.RT_1301,
     TaskId = 851007
   },
   [851008] = {
     TargetFilter = "BossHeilong_Skill04_Cylinder_Out",
-    TaskEffects = T.RT_1218,
+    TaskEffects = T.RT_1302,
     TaskId = 851008
   },
   [851009] = {
     TargetFilter = "BossHeilong_Skill04_Cylinder_In",
-    TaskEffects = T.RT_1219,
+    TaskEffects = T.RT_1303,
     TaskId = 851009
   },
   [851010] = {
     TargetFilter = "BossHeilong_Skill04_Cylinder_Out",
-    TaskEffects = T.RT_1219,
+    TaskEffects = T.RT_1303,
     TaskId = 851010
   },
   [851011] = {
@@ -27048,7 +28439,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1220,
+        AttrRates = T.RT_1304,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27058,7 +28449,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "FireBall1"
       },
       [2] = {
-        AttrRates = T.RT_1220,
+        AttrRates = T.RT_1304,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27074,26 +28465,26 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossHeilong_Skill06_Cylinder",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
-      [3] = T.RT_1221,
-      [4] = T.RT_1222
+      [3] = T.RT_1305,
+      [4] = T.RT_1306
     },
     TaskId = 851012
   },
   [851013] = {
     TargetFilter = "BossHeilong_Skill05_Cylinder",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1201,
+      [1] = T.RT_780,
+      [2] = T.RT_1285,
       [3] = {FXId = 851006, Function = "PlayFX"},
-      [4] = T.RT_1221
+      [4] = T.RT_1305
     },
     TaskId = 851013
   },
   [851014] = {
     NotifyName = T.RT_12,
-    TaskEffects = T.RT_1224,
+    TaskEffects = T.RT_1308,
     TaskId = 851014
   },
   [851015] = {
@@ -27101,7 +28492,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = T.RT_19,
-      [2] = T.RT_986
+      [2] = T.RT_1070
     },
     TaskId = 851015
   },
@@ -27112,7 +28503,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851004,
         Function = "CreateSkillCreature",
-        Location = T.RT_849,
+        Location = T.RT_932,
         UseSaveLoc = "HeilongStrom01"
       }
     },
@@ -27135,7 +28526,7 @@ return ReadOnly("SkillEffects", {
   [851019] = {
     TargetFilter = "AlmostAllEnemy",
     TaskEffects = {
-      [1] = T.RT_1110,
+      [1] = T.RT_1194,
       [2] = T.RT_17
     },
     TaskId = 851019
@@ -27144,8 +28535,8 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
       [1] = T.RT_14,
-      [2] = T.RT_1201,
-      [3] = T.RT_1225
+      [2] = T.RT_1285,
+      [3] = T.RT_1309
     },
     TaskId = 851020
   },
@@ -27167,7 +28558,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851006,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 851022
@@ -27175,21 +28566,21 @@ return ReadOnly("SkillEffects", {
   [851023] = {
     TargetFilter = "Mon_Sphere_600_360",
     TaskEffects = {
-      [1] = T.RT_884,
-      [2] = T.RT_1201,
-      [3] = T.RT_1225
+      [1] = T.RT_967,
+      [2] = T.RT_1285,
+      [3] = T.RT_1309
     },
     TaskId = 851023
   },
   [851024] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_753
+      [1] = T.RT_836
     },
     TaskId = 851024
   },
   [851025] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27197,7 +28588,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 18
       },
-      [2] = T.RT_1226
+      [2] = T.RT_1310
     },
     TaskId = 851025
   },
@@ -27205,26 +28596,26 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossHeilong_Skill08_Cylinder",
     TaskEffects = {
       [1] = T.RT_14,
-      [2] = T.RT_1227
+      [2] = T.RT_1311
     },
     TaskId = 851026
   },
   [851027] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1229,
+    TaskEffects = T.RT_1313,
     TaskId = 851027
   },
   [851028] = {
     TargetFilter = "BossHeilong_Skill07_Cylinder",
     TaskEffects = {
-      [1] = T.RT_1213,
+      [1] = T.RT_1297,
       [2] = {Function = "PlaySE", SEId = 851014}
     },
     TaskId = 851028
   },
   [851029] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -27240,7 +28631,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1220,
+        AttrRates = T.RT_1304,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27250,7 +28641,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "IceBall1"
       },
       [2] = {
-        AttrRates = T.RT_1220,
+        AttrRates = T.RT_1304,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27260,7 +28651,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "IceBall2"
       },
       [3] = {
-        AttrRates = T.RT_1220,
+        AttrRates = T.RT_1304,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27276,23 +28667,23 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1230,
-      [2] = T.RT_1231,
-      [3] = T.RT_1232,
-      [4] = T.RT_1233,
-      [5] = T.RT_1234,
-      [6] = T.RT_1235,
-      [7] = T.RT_1236,
-      [8] = T.RT_1237
+      [1] = T.RT_1314,
+      [2] = T.RT_1315,
+      [3] = T.RT_1316,
+      [4] = T.RT_1317,
+      [5] = T.RT_1318,
+      [6] = T.RT_1319,
+      [7] = T.RT_1320,
+      [8] = T.RT_1321
     },
     TaskId = 851031
   },
   [851032] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_873,
-      [2] = T.RT_1238,
-      [3] = T.RT_1239
+      [1] = T.RT_956,
+      [2] = T.RT_1322,
+      [3] = T.RT_1323
     },
     TaskId = 851032
   },
@@ -27357,7 +28748,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851037
   },
   [851038] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27365,29 +28756,29 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 13
       },
-      [2] = T.RT_1212
+      [2] = T.RT_1296
     },
     TaskId = 851038
   },
   [851039] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1234,
-      [2] = T.RT_1235,
-      [3] = T.RT_1236,
-      [4] = T.RT_1237,
-      [5] = T.RT_1230,
-      [6] = T.RT_1231,
-      [7] = T.RT_1232,
-      [8] = T.RT_1233
+      [1] = T.RT_1318,
+      [2] = T.RT_1319,
+      [3] = T.RT_1320,
+      [4] = T.RT_1321,
+      [5] = T.RT_1314,
+      [6] = T.RT_1315,
+      [7] = T.RT_1316,
+      [8] = T.RT_1317
     },
     TaskId = 851039
   },
   [851040] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1238,
+      [1] = T.RT_1322,
       [2] = {Function = "PlaySE", SEId = 851116}
     },
     TaskId = 851040
@@ -27395,13 +28786,13 @@ return ReadOnly("SkillEffects", {
   [851041] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossHeilong_Skill06_Cylinder",
-    TaskEffects = T.RT_1240,
+    TaskEffects = T.RT_1324,
     TaskId = 851041
   },
   [851042] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1241,
+      [1] = T.RT_1325,
       [2] = T.RT_10,
       [3] = {Function = "PlaySE", SEId = 851001}
     },
@@ -27410,14 +28801,14 @@ return ReadOnly("SkillEffects", {
   [851043] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1241,
+      [1] = T.RT_1325,
       [2] = T.RT_10,
-      [3] = T.RT_1227
+      [3] = T.RT_1311
     },
     TaskId = 851043
   },
   [851044] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27430,7 +28821,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851044
   },
   [851045] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27443,7 +28834,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851045
   },
   [851046] = {
-    NotifyName = T.RT_922,
+    NotifyName = T.RT_1004,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27456,7 +28847,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851046
   },
   [851047] = {
-    NotifyName = T.RT_1242,
+    NotifyName = T.RT_1326,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27474,15 +28865,15 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_14,
       [2] = T.RT_10,
-      [3] = T.RT_1221,
-      [4] = T.RT_1222
+      [3] = T.RT_1305,
+      [4] = T.RT_1306
     },
     TaskId = 851048
   },
   [851049] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossHeilong_Skill06H_Cylinder",
-    TaskEffects = T.RT_1240,
+    TaskEffects = T.RT_1324,
     TaskId = 851049
   },
   [851050] = {
@@ -27512,17 +28903,17 @@ return ReadOnly("SkillEffects", {
   },
   [851052] = {
     TargetFilter = "BossHeilong_Skill04H_Cylinder_In",
-    TaskEffects = T.RT_1217,
+    TaskEffects = T.RT_1301,
     TaskId = 851052
   },
   [851053] = {
     TargetFilter = "BossHeilong_Skill04H_Cylinder_Out",
-    TaskEffects = T.RT_1218,
+    TaskEffects = T.RT_1302,
     TaskId = 851053
   },
   [851054] = {
     NotifyName = T.RT_12,
-    TaskEffects = T.RT_1224,
+    TaskEffects = T.RT_1308,
     TaskId = 851054
   },
   [851055] = {
@@ -27549,9 +28940,9 @@ return ReadOnly("SkillEffects", {
   [851057] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_761,
-      [2] = T.RT_839,
-      [3] = T.RT_1239
+      [1] = T.RT_844,
+      [2] = T.RT_922,
+      [3] = T.RT_1323
     },
     TaskId = 851057
   },
@@ -27569,37 +28960,37 @@ return ReadOnly("SkillEffects", {
   [851102] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossHeilong_Skill02_Cylinder_Left",
-    TaskEffects = T.RT_1245,
+    TaskEffects = T.RT_1329,
     TaskId = 851102
   },
   [851103] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossHeilong_Skill02_Cylinder_Right",
-    TaskEffects = T.RT_1245,
+    TaskEffects = T.RT_1329,
     TaskId = 851103
   },
   [851104] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1243,
-      [3] = T.RT_1244
+      [1] = T.RT_780,
+      [2] = T.RT_1327,
+      [3] = T.RT_1328
     },
     TaskId = 851104
   },
   [851105] = {
     TargetFilter = "BossBailong_Skill04_Rectangle",
-    TaskEffects = T.RT_1247,
+    TaskEffects = T.RT_1331,
     TaskId = 851105
   },
   [851106] = {
     TargetFilter = "BossBailong_Skill04_Rectangle_Middle",
-    TaskEffects = T.RT_1247,
+    TaskEffects = T.RT_1331,
     TaskId = 851106
   },
   [851107] = {
     TargetFilter = "BossBailong_Skill04_Rectangle",
-    TaskEffects = T.RT_1247,
+    TaskEffects = T.RT_1331,
     TaskId = 851107
   },
   [851108] = {
@@ -27623,7 +29014,7 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature",
         UseSaveLoc = "IceRingLeft"
       },
-      [2] = T.RT_1248
+      [2] = T.RT_1332
     },
     TaskId = 851109
   },
@@ -27631,7 +29022,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1248
+      [1] = T.RT_1332
     },
     TaskId = 851110
   },
@@ -27640,7 +29031,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1249,
+        AttrRates = T.RT_1333,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27650,7 +29041,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "IceBall1"
       },
       [2] = {
-        AttrRates = T.RT_1249,
+        AttrRates = T.RT_1333,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27660,7 +29051,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "IceBall2"
       },
       [3] = {
-        AttrRates = T.RT_1249,
+        AttrRates = T.RT_1333,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -27675,7 +29066,7 @@ return ReadOnly("SkillEffects", {
   [851112] = {
     TargetFilter = "LaserTarget",
     TaskEffects = {
-      [1] = T.RT_33,
+      [1] = T.RT_32,
       [2] = {
         CauseHit = "LightHit_150_Laser",
         Function = "CutToughness"
@@ -27685,7 +29076,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851112
   },
   [851113] = {
-    NotifyName = T.RT_821,
+    NotifyName = T.RT_904,
     TargetFilter = "BossBailong_Skill08_Cylinder",
     TaskEffects = {
       [1] = T.RT_14,
@@ -27696,7 +29087,7 @@ return ReadOnly("SkillEffects", {
   [851114] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1229,
+    TaskEffects = T.RT_1313,
     TaskId = 851114
   },
   [851115] = {
@@ -27726,7 +29117,7 @@ return ReadOnly("SkillEffects", {
   [851117] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1085
+      [1] = T.RT_1169
     },
     TaskId = 851117
   },
@@ -27779,7 +29170,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851121
   },
   [851122] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27792,7 +29183,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851122
   },
   [851123] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27805,7 +29196,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851123
   },
   [851124] = {
-    NotifyName = T.RT_922,
+    NotifyName = T.RT_1004,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27818,7 +29209,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851124
   },
   [851125] = {
-    NotifyName = T.RT_1242,
+    NotifyName = T.RT_1326,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -27842,9 +29233,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossLinen_Skill01",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_39,
-      [3] = T.RT_1250
+      [1] = T.RT_21,
+      [2] = T.RT_38,
+      [3] = T.RT_1334
     },
     TaskId = 851201
   },
@@ -27862,9 +29253,9 @@ return ReadOnly("SkillEffects", {
   [851203] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1213,
-      [2] = T.RT_1251,
-      [3] = T.RT_1250
+      [1] = T.RT_1297,
+      [2] = T.RT_1335,
+      [3] = T.RT_1334
     },
     TaskId = 851203
   },
@@ -27881,20 +29272,20 @@ return ReadOnly("SkillEffects", {
   [851206] = {
     NotifyName = T.RT_2,
     TargetFilter = "Target",
-    TaskEffects = T.RT_1253,
+    TaskEffects = T.RT_1337,
     TaskId = 851206
   },
   [851207] = {
     TargetFilter = "BossLinen_Skill02_Scene",
     TaskEffects = {
-      [1] = T.RT_1023,
+      [1] = T.RT_1107,
       [2] = {
         CauseHit = "BossLinen_Skill02",
         Function = "CutToughness",
         Value = 30
       },
-      [3] = T.RT_1254,
-      [4] = T.RT_1255
+      [3] = T.RT_1338,
+      [4] = T.RT_1339
     },
     TaskId = 851207
   },
@@ -27907,9 +29298,9 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_545,
-      [3] = T.RT_582,
-      [4] = T.RT_1255
+      [2] = T.RT_611,
+      [3] = T.RT_650,
+      [4] = T.RT_1339
     },
     TaskId = 851208
   },
@@ -27921,7 +29312,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 851202,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_1256,
+      [2] = T.RT_1340,
       [3] = {
         CreatureId = 851204,
         Delay = 0.333,
@@ -27983,7 +29374,7 @@ return ReadOnly("SkillEffects", {
         Delay = 0.133,
         Function = "CreateSkillCreature"
       },
-      [7] = T.RT_1256,
+      [7] = T.RT_1340,
       [8] = {
         CreatureId = 851207,
         Delay = 0.2,
@@ -27995,20 +29386,20 @@ return ReadOnly("SkillEffects", {
   [851214] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_866,
-      [2] = T.RT_1257,
-      [3] = T.RT_1258,
-      [4] = T.RT_1255
+      [1] = T.RT_949,
+      [2] = T.RT_1341,
+      [3] = T.RT_1342,
+      [4] = T.RT_1339
     },
     TaskId = 851214
   },
   [851215] = {
     TargetFilter = "BossLinen_Skill03_Scene1",
     TaskEffects = {
-      [1] = T.RT_1259,
-      [2] = T.RT_545,
-      [3] = T.RT_1260,
-      [4] = T.RT_1255
+      [1] = T.RT_1343,
+      [2] = T.RT_611,
+      [3] = T.RT_1344,
+      [4] = T.RT_1339
     },
     TaskId = 851215
   },
@@ -28077,20 +29468,20 @@ return ReadOnly("SkillEffects", {
   [851222] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
+      [1] = T.RT_32,
       [2] = {
         CauseHit = "BossLinen_Skill05",
         Function = "CutToughness",
         Value = 50
       },
-      [3] = T.RT_1255
+      [3] = T.RT_1339
     },
     TaskId = 851222
   },
   [851223] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 851223
   },
   [851224] = {
@@ -28110,7 +29501,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1261,
+        AttrRates = T.RT_1345,
         Function = "CreateUnit",
         LifeTime = 30,
         MaxSummonCount = 3,
@@ -28119,7 +29510,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "Monster"
       },
       [2] = {
-        AttrRates = T.RT_1261,
+        AttrRates = T.RT_1345,
         Delay = 0.02,
         Function = "CreateUnit",
         LifeTime = 30,
@@ -28144,12 +29535,12 @@ return ReadOnly("SkillEffects", {
   },
   [851227] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1262,
+    TaskEffects = T.RT_1346,
     TaskId = 851227
   },
   [851228] = {
     TargetFilter = "BossLinen_Skill06_Scene2",
-    TaskEffects = T.RT_1262,
+    TaskEffects = T.RT_1346,
     TaskId = 851228
   },
   [851229] = {
@@ -28212,25 +29603,25 @@ return ReadOnly("SkillEffects", {
   [851232] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_1263,
-      [3] = T.RT_1255
+      [1] = T.RT_32,
+      [2] = T.RT_1347,
+      [3] = T.RT_1339
     },
     TaskId = 851232
   },
   [851233] = {
     TargetFilter = "BossLinen_Skill07_Scene",
     TaskEffects = {
-      [1] = T.RT_1107,
-      [2] = T.RT_1263,
-      [3] = T.RT_1255
+      [1] = T.RT_1191,
+      [2] = T.RT_1347,
+      [3] = T.RT_1339
     },
     TaskId = 851233
   },
   [851236] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1266,
+    TaskEffects = T.RT_1350,
     TaskId = 851236
   },
   [851237] = {
@@ -28254,7 +29645,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1267,
+        AttrRates = T.RT_1351,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 3,
@@ -28264,7 +29655,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill08_1"
       },
       [2] = {
-        AttrRates = T.RT_1261,
+        AttrRates = T.RT_1345,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 3,
@@ -28274,7 +29665,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill08_2"
       },
       [3] = {
-        AttrRates = T.RT_1268,
+        AttrRates = T.RT_1352,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 2,
@@ -28284,7 +29675,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill08_3"
       },
       [4] = {
-        AttrRates = T.RT_1267,
+        AttrRates = T.RT_1351,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 3,
@@ -28301,7 +29692,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1261,
+        AttrRates = T.RT_1345,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 3,
@@ -28311,7 +29702,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill08_5"
       },
       [2] = {
-        AttrRates = T.RT_1268,
+        AttrRates = T.RT_1352,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 2,
@@ -28321,7 +29712,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill08_6"
       },
       [3] = {
-        AttrRates = T.RT_1267,
+        AttrRates = T.RT_1351,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 3,
@@ -28331,7 +29722,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill08_7"
       },
       [4] = {
-        AttrRates = T.RT_1261,
+        AttrRates = T.RT_1345,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 3,
@@ -28348,7 +29739,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 22,
         MaxSummonCount = 1,
@@ -28357,7 +29748,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "MechanismSummon"
       },
       [2] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Delay = 0.2,
         Function = "CreateUnit",
         LifeTime = 22.8,
@@ -28367,7 +29758,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "MechanismSummon"
       },
       [3] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Delay = 5.2,
         Function = "CreateUnit",
         LifeTime = 19.8,
@@ -28377,7 +29768,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "MechanismSummon"
       },
       [4] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Delay = 5.4,
         Function = "CreateUnit",
         LifeTime = 18.6,
@@ -28423,13 +29814,13 @@ return ReadOnly("SkillEffects", {
   [851245] = {
     TargetFilter = "BossLinen_Skill03_Scene1",
     TaskEffects = {
-      [1] = T.RT_924,
+      [1] = T.RT_1006,
       [2] = {
         CauseHit = "BossLinen_Skill11",
         Function = "CutToughness",
         Value = 30
       },
-      [3] = T.RT_1255
+      [3] = T.RT_1339
     },
     TaskId = 851245
   },
@@ -28438,7 +29829,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1267,
+        AttrRates = T.RT_1351,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 5,
@@ -28447,7 +29838,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "Monster"
       },
       [2] = {
-        AttrRates = T.RT_1267,
+        AttrRates = T.RT_1351,
         Delay = 0.3,
         Function = "CreateUnit",
         LifeTime = -1,
@@ -28457,7 +29848,7 @@ return ReadOnly("SkillEffects", {
         UnitType = "Monster"
       },
       [3] = {
-        AttrRates = T.RT_1267,
+        AttrRates = T.RT_1351,
         Delay = 0.6,
         Function = "CreateUnit",
         LifeTime = -1,
@@ -28507,11 +29898,11 @@ return ReadOnly("SkillEffects", {
   [851252] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_924,
-      [2] = T.RT_937,
-      [3] = T.RT_1074,
-      [4] = T.RT_1255,
-      [5] = T.RT_1257
+      [1] = T.RT_1006,
+      [2] = T.RT_1019,
+      [3] = T.RT_1158,
+      [4] = T.RT_1339,
+      [5] = T.RT_1341
     },
     TaskId = 851252
   },
@@ -28524,16 +29915,16 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_866,
-      [3] = T.RT_1255,
-      [4] = T.RT_1257
+      [2] = T.RT_949,
+      [3] = T.RT_1339,
+      [4] = T.RT_1341
     },
     TaskId = 851253
   },
   [851254] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1266,
+    TaskEffects = T.RT_1350,
     TaskId = 851254
   },
   [851255] = {
@@ -28574,7 +29965,7 @@ return ReadOnly("SkillEffects", {
   [851256] = {
     NotifyName = T.RT_2,
     TargetFilter = "Target",
-    TaskEffects = T.RT_1253,
+    TaskEffects = T.RT_1337,
     TaskId = 851256
   },
   [851257] = {
@@ -28654,17 +30045,17 @@ return ReadOnly("SkillEffects", {
   },
   [851262] = {
     TargetFilter = "BossLinen_Skill06_Scene1",
-    TaskEffects = T.RT_1269,
+    TaskEffects = T.RT_1353,
     TaskId = 851262
   },
   [851263] = {
     TargetFilter = "BossLinen_Skill06_Scene2",
-    TaskEffects = T.RT_1269,
+    TaskEffects = T.RT_1353,
     TaskId = 851263
   },
   [851264] = {
     TargetFilter = "BossLinen_Skill06_Scene3",
-    TaskEffects = T.RT_1269,
+    TaskEffects = T.RT_1353,
     TaskId = 851264
   },
   [851266] = {
@@ -28672,7 +30063,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28682,7 +30073,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill09Summon1"
       },
       [2] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28692,7 +30083,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill09Summon2"
       },
       [3] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28702,7 +30093,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill09Summon3"
       },
       [4] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28727,9 +30118,9 @@ return ReadOnly("SkillEffects", {
   [851268] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1270,
-      [2] = T.RT_106,
-      [3] = T.RT_1255
+      [1] = T.RT_1354,
+      [2] = T.RT_105,
+      [3] = T.RT_1339
     },
     TaskId = 851268
   },
@@ -28738,7 +30129,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28748,7 +30139,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill09Summon5"
       },
       [2] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28758,7 +30149,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill09Summon6"
       },
       [3] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28768,7 +30159,7 @@ return ReadOnly("SkillEffects", {
         UseSaveLoc = "Skill09Summon7"
       },
       [4] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 23,
         MaxSummonCount = 1,
@@ -28850,8 +30241,8 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_545,
-      [3] = T.RT_115
+      [2] = T.RT_611,
+      [3] = T.RT_114
     },
     TaskId = 851276
   },
@@ -28910,8 +30301,8 @@ return ReadOnly("SkillEffects", {
   [851285] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1270,
-      [2] = T.RT_1255
+      [1] = T.RT_1354,
+      [2] = T.RT_1339
     },
     TaskId = 851285
   },
@@ -28928,8 +30319,8 @@ return ReadOnly("SkillEffects", {
   [851287] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_377,
-      [2] = T.RT_191,
+      [1] = T.RT_423,
+      [2] = T.RT_190,
       [3] = {Function = "PlaySE", SEId = 851210}
     },
     TaskId = 851287
@@ -28937,7 +30328,7 @@ return ReadOnly("SkillEffects", {
   [851288] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_392,
+      [1] = T.RT_441,
       [2] = {
         AttachToTarget = true,
         FXId = 2020106,
@@ -28946,7 +30337,7 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true,
         RefinedOverlap = true,
-        ReplaceFXId = T.RT_255
+        ReplaceFXId = T.RT_276
       }
     },
     TaskId = 851288
@@ -28966,7 +30357,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 1.2
       },
@@ -28975,7 +30366,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_1255
+      [3] = T.RT_1339
     },
     TaskId = 851290
   },
@@ -29053,12 +30444,12 @@ return ReadOnly("SkillEffects", {
   },
   [851296] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1275,
+    TaskEffects = T.RT_1359,
     TaskId = 851296
   },
   [851297] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1275,
+    TaskEffects = T.RT_1359,
     TaskId = 851297
   },
   [851298] = {
@@ -29079,9 +30470,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossKuxiu_Attack",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1201,
-      [3] = T.RT_738,
-      [4] = T.RT_1276
+      [2] = T.RT_1285,
+      [3] = T.RT_821,
+      [4] = T.RT_1360
     },
     TaskId = 851301
   },
@@ -29094,8 +30485,8 @@ return ReadOnly("SkillEffects", {
         CauseHit = "BossKuxiu_Skill01",
         Function = "CutToughness"
       },
-      [3] = T.RT_738,
-      [4] = T.RT_1276
+      [3] = T.RT_821,
+      [4] = T.RT_1360
     },
     TaskId = 851302
   },
@@ -29116,7 +30507,7 @@ return ReadOnly("SkillEffects", {
   },
   [851304] = {
     NotifyName = T.RT_9,
-    TaskEffects = T.RT_1279,
+    TaskEffects = T.RT_1363,
     TaskId = 851304
   },
   [851305] = {
@@ -29124,22 +30515,22 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossKuxiu_Attack",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1201,
-      [3] = T.RT_738
+      [2] = T.RT_1285,
+      [3] = T.RT_821
     },
     TaskId = 851305
   },
   [851306] = {
     NotifyName = T.RT_9,
-    TaskEffects = T.RT_1279,
+    TaskEffects = T.RT_1363,
     TaskId = 851306
   },
   [851307] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1204,
-      [2] = T.RT_1280,
-      [3] = T.RT_738,
+      [1] = T.RT_1288,
+      [2] = T.RT_1364,
+      [3] = T.RT_821,
       [4] = {Function = "PlaySE", SEId = 851303}
     },
     TaskId = 851307
@@ -29175,15 +30566,15 @@ return ReadOnly("SkillEffects", {
   [851309] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1201,
-      [3] = T.RT_1281,
+      [1] = T.RT_21,
+      [2] = T.RT_1285,
+      [3] = T.RT_1365,
       [4] = {Function = "PlaySE", SEId = 851306}
     },
     TaskId = 851309
   },
   [851310] = {
-    TaskEffects = T.RT_1283,
+    TaskEffects = T.RT_1367,
     TaskId = 851310
   },
   [851311] = {
@@ -29194,27 +30585,27 @@ return ReadOnly("SkillEffects", {
         Function = "EffectFunction",
         FunctionName = "Mon_BossKuxiu_Skill05BulletLoc"
       },
-      [2] = T.RT_1284,
-      [3] = T.RT_1285,
-      [4] = T.RT_1286,
-      [5] = T.RT_1287,
-      [6] = T.RT_1288,
-      [7] = T.RT_1289,
-      [8] = T.RT_1290
+      [2] = T.RT_1368,
+      [3] = T.RT_1369,
+      [4] = T.RT_1370,
+      [5] = T.RT_1371,
+      [6] = T.RT_1372,
+      [7] = T.RT_1373,
+      [8] = T.RT_1374
     },
     TaskId = 851311
   },
   [851312] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1201,
+      [1] = T.RT_21,
+      [2] = T.RT_1285,
       [3] = {
         FXId = 851313,
         Function = "PlayFX",
         Overlap = true
       },
-      [4] = T.RT_1291
+      [4] = T.RT_1375
     },
     TaskId = 851312
   },
@@ -29255,43 +30646,43 @@ return ReadOnly("SkillEffects", {
   [851315] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1201,
-      [3] = T.RT_1281,
-      [4] = T.RT_1291
+      [1] = T.RT_21,
+      [2] = T.RT_1285,
+      [3] = T.RT_1365,
+      [4] = T.RT_1375
     },
     TaskId = 851315
   },
   [851316] = {
-    TaskEffects = T.RT_1283,
+    TaskEffects = T.RT_1367,
     TaskId = 851316
   },
   [851317] = {
-    TaskEffects = T.RT_1293,
+    TaskEffects = T.RT_1377,
     TaskId = 851317
   },
   [851318] = {
     TargetFilter = "Mon_Sphere_200_360",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
       [3] = {
         CreatureId = 851315,
         Function = "CreateSkillCreature",
-        Location = T.RT_94
+        Location = T.RT_93
       },
       [4] = {Function = "PlaySE", SEId = 851316}
     },
     TaskId = 851318
   },
   [851319] = {
-    TaskEffects = T.RT_1293,
+    TaskEffects = T.RT_1377,
     TaskId = 851319
   },
   [851320] = {
     NotifyName = T.RT_12,
     TargetFilter = "Target",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 851320
   },
   [851321] = {
@@ -29319,8 +30710,8 @@ return ReadOnly("SkillEffects", {
   [851323] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1201,
+      [1] = T.RT_21,
+      [2] = T.RT_1285,
       [3] = {
         FXId = 851308,
         Function = "PlayFX",
@@ -29409,7 +30800,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851328
   },
   [851329] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -29446,8 +30837,8 @@ return ReadOnly("SkillEffects", {
   [851332] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1201,
+      [1] = T.RT_21,
+      [2] = T.RT_1285,
       [3] = {
         FXId = 851314,
         Function = "PlayFX",
@@ -29464,13 +30855,13 @@ return ReadOnly("SkillEffects", {
         Function = "EffectFunction",
         FunctionName = "Mon_BossKuxiu_Skill05BulletLoc2"
       },
-      [2] = T.RT_1284,
-      [3] = T.RT_1285,
-      [4] = T.RT_1286,
-      [5] = T.RT_1287,
-      [6] = T.RT_1288,
-      [7] = T.RT_1289,
-      [8] = T.RT_1290
+      [2] = T.RT_1368,
+      [3] = T.RT_1369,
+      [4] = T.RT_1370,
+      [5] = T.RT_1371,
+      [6] = T.RT_1372,
+      [7] = T.RT_1373,
+      [8] = T.RT_1374
     },
     TaskId = 851333
   },
@@ -29506,8 +30897,8 @@ return ReadOnly("SkillEffects", {
   [851336] = {
     TargetFilter = "Mech_DiaoxiangBorn_1.6",
     TaskEffects = {
-      [1] = T.RT_552,
-      [2] = T.RT_1201
+      [1] = T.RT_618,
+      [2] = T.RT_1285
     },
     TaskId = 851336
   },
@@ -29559,7 +30950,7 @@ return ReadOnly("SkillEffects", {
   },
   [851405] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 851405
   },
   [851406] = {
@@ -29587,8 +30978,8 @@ return ReadOnly("SkillEffects", {
   [851408] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_867,
-      [2] = T.RT_1201,
+      [1] = T.RT_950,
+      [2] = T.RT_1285,
       [3] = {
         FXId = 851406,
         Function = "PlayFX",
@@ -29611,14 +31002,14 @@ return ReadOnly("SkillEffects", {
   [851410] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1299,
+    TaskEffects = T.RT_1383,
     TaskId = 851410
   },
   [851411] = {
     TargetFilter = "Mon_Sphere_100_360",
     TaskEffects = {
-      [1] = T.RT_1205,
-      [2] = T.RT_1201,
+      [1] = T.RT_1289,
+      [2] = T.RT_1285,
       [3] = {
         FXId = 851408,
         Function = "PlayFX",
@@ -29650,7 +31041,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851413
   },
   [851414] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -29661,7 +31052,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851414
   },
   [851415] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -29672,7 +31063,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851415
   },
   [851416] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -29696,16 +31087,16 @@ return ReadOnly("SkillEffects", {
     TaskId = 851417
   },
   [851418] = {
-    NotifyName = T.RT_922,
+    NotifyName = T.RT_1004,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1299,
+    TaskEffects = T.RT_1383,
     TaskId = 851418
   },
   [851419] = {
     TargetFilter = "BossShenpan_GroundHit",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1201
+      [1] = T.RT_21,
+      [2] = T.RT_1285
     },
     TaskId = 851419
   },
@@ -29713,10 +31104,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossShenpan_Skill07",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_1300,
-      [3] = T.RT_738,
-      [4] = T.RT_1301
+      [1] = T.RT_840,
+      [2] = T.RT_1384,
+      [3] = T.RT_821,
+      [4] = T.RT_1385
     },
     TaskId = 851420
   },
@@ -29724,10 +31115,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossShenpan_Skill08",
     TaskEffects = {
-      [1] = T.RT_1302,
-      [2] = T.RT_1300,
-      [3] = T.RT_738,
-      [4] = T.RT_1301
+      [1] = T.RT_1386,
+      [2] = T.RT_1384,
+      [3] = T.RT_821,
+      [4] = T.RT_1385
     },
     TaskId = 851421
   },
@@ -29741,20 +31132,20 @@ return ReadOnly("SkillEffects", {
   [851501] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossJushi_Skill01_Cylinder",
-    TaskEffects = T.RT_1304,
+    TaskEffects = T.RT_1388,
     TaskId = 851501
   },
   [851502] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossJushi_Skill02_Cylinder",
-    TaskEffects = T.RT_1304,
+    TaskEffects = T.RT_1388,
     TaskId = 851502
   },
   [851503] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1132,
+      [1] = T.RT_1216,
       [2] = {
         FixLocation = true,
         FixLocationZ = 160,
@@ -29814,13 +31205,13 @@ return ReadOnly("SkillEffects", {
   [851505] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = {
         FXId = 851502,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_1305
+      [3] = T.RT_1389
     },
     TaskId = 851505
   },
@@ -29851,14 +31242,14 @@ return ReadOnly("SkillEffects", {
   [851508] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_545,
-      [2] = T.RT_556,
-      [3] = T.RT_1305
+      [1] = T.RT_611,
+      [2] = T.RT_621,
+      [3] = T.RT_1389
     },
     TaskId = 851508
   },
   [851509] = {
-    TaskEffects = T.RT_558,
+    TaskEffects = T.RT_623,
     TaskId = 851509
   },
   [851510] = {
@@ -29894,7 +31285,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851502,
         Function = "CreateSkillCreature",
-        Location = T.RT_1306
+        Location = T.RT_1390
       }
     },
     TaskId = 851512
@@ -29902,7 +31293,7 @@ return ReadOnly("SkillEffects", {
   [851513] = {
     TargetFilter = "Mon_Sphere_200_360",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
       [3] = {FXId = 851504, Function = "PlayFX"},
       [4] = {Function = "PlaySE", SEId = 851511}
@@ -29913,7 +31304,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1307,
+      [1] = T.RT_1391,
       [2] = {
         CreatureId = 851503,
         Function = "CreateSkillCreature",
@@ -29935,7 +31326,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851504,
         Function = "CreateSkillCreature",
-        Location = T.RT_1306
+        Location = T.RT_1390
       }
     },
     TaskId = 851515
@@ -29943,7 +31334,7 @@ return ReadOnly("SkillEffects", {
   [851516] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
       [3] = {FXId = 851506, Function = "PlayFX"},
       [4] = {Function = "PlaySE", SEId = 851512}
@@ -29970,8 +31361,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 851508,
         Function = "CreateSkillCreature"
       },
-      [5] = T.RT_1308,
-      [6] = T.RT_1309
+      [5] = T.RT_1392,
+      [6] = T.RT_1393
     },
     TaskId = 851517
   },
@@ -29995,15 +31386,15 @@ return ReadOnly("SkillEffects", {
         CreatureId = 851512,
         Function = "CreateSkillCreature"
       },
-      [5] = T.RT_1308,
-      [6] = T.RT_1309
+      [5] = T.RT_1392,
+      [6] = T.RT_1393
     },
     TaskId = 851518
   },
   [851519] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_867,
+      [1] = T.RT_950,
       [2] = T.RT_10,
       [3] = {
         FXId = 851508,
@@ -30035,7 +31426,7 @@ return ReadOnly("SkillEffects", {
   [851521] = {
     TargetFilter = "BossJushi_Skill07_Burst",
     TaskEffects = {
-      [1] = T.RT_1204,
+      [1] = T.RT_1288,
       [2] = T.RT_10,
       [3] = {Function = "PlaySE", SEId = 851516}
     },
@@ -30055,14 +31446,14 @@ return ReadOnly("SkillEffects", {
   [851523] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_556,
+      [1] = T.RT_21,
+      [2] = T.RT_621,
       [3] = {Function = "PlaySE", SEId = 851502}
     },
     TaskId = 851523
   },
   [851524] = {
-    TaskEffects = T.RT_558,
+    TaskEffects = T.RT_623,
     TaskId = 851524
   },
   [851525] = {
@@ -30071,7 +31462,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851513,
         Function = "CreateSkillCreature",
-        Location = T.RT_31
+        Location = T.RT_30
       }
     },
     TaskId = 851525
@@ -30081,7 +31472,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_3,
       [2] = T.RT_10,
-      [3] = T.RT_1310,
+      [3] = T.RT_1394,
       [4] = {Function = "PlaySE", SEId = 851518}
     },
     TaskId = 851526
@@ -30094,7 +31485,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 3000
       },
-      [2] = T.RT_567
+      [2] = T.RT_632
     },
     TaskId = 851527
   },
@@ -30146,7 +31537,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1307,
+      [1] = T.RT_1391,
       [2] = {
         CreatureId = 851503,
         Function = "CreateSkillCreature",
@@ -30165,7 +31556,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1307,
+      [1] = T.RT_1391,
       [2] = {
         CreatureId = 851503,
         Function = "CreateSkillCreature",
@@ -30184,7 +31575,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1307,
+      [1] = T.RT_1391,
       [2] = {
         CreatureId = 851503,
         Function = "CreateSkillCreature",
@@ -30200,10 +31591,10 @@ return ReadOnly("SkillEffects", {
     TaskId = 851534
   },
   [851535] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1307,
+      [1] = T.RT_1391,
       [2] = {
         CreatureId = 851503,
         Function = "CreateSkillCreature",
@@ -30233,7 +31624,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1132,
+      [1] = T.RT_1216,
       [2] = {
         FixLocation = true,
         FixLocationZ = 160,
@@ -30247,30 +31638,30 @@ return ReadOnly("SkillEffects", {
   [851603] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossFuer_Skill02_01",
-    TaskEffects = T.RT_1312,
+    TaskEffects = T.RT_1396,
     TaskId = 851603
   },
   [851604] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossFuer_Skill02_02",
-    TaskEffects = T.RT_1312,
+    TaskEffects = T.RT_1396,
     TaskId = 851604
   },
   [851605] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossFuer_Skill02_03",
-    TaskEffects = T.RT_1312,
+    TaskEffects = T.RT_1396,
     TaskId = 851605
   },
   [851606] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1313,
-      [2] = T.RT_1314,
-      [3] = T.RT_1315,
-      [4] = T.RT_1316,
-      [5] = T.RT_1317,
+      [1] = T.RT_1397,
+      [2] = T.RT_1398,
+      [3] = T.RT_1399,
+      [4] = T.RT_1400,
+      [5] = T.RT_1401,
       [6] = {
         CreatureId = 851603,
         Delay = 0.5,
@@ -30296,18 +31687,18 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1313,
-      [2] = T.RT_1314,
-      [3] = T.RT_1315,
-      [4] = T.RT_1316,
-      [5] = T.RT_1317
+      [1] = T.RT_1397,
+      [2] = T.RT_1398,
+      [3] = T.RT_1399,
+      [4] = T.RT_1400,
+      [5] = T.RT_1401
     },
     TaskId = 851607
   },
   [851608] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_552,
+      [1] = T.RT_618,
       [2] = {
         FXId = 851604,
         Function = "PlayFX",
@@ -30331,7 +31722,7 @@ return ReadOnly("SkillEffects", {
   [851610] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 851610
   },
   [851611] = {
@@ -30349,14 +31740,14 @@ return ReadOnly("SkillEffects", {
   [851612] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
       [3] = {
         FXId = 851607,
         Function = "PlayFX",
         Overlap = true
       },
-      [4] = T.RT_1318
+      [4] = T.RT_1402
     },
     TaskId = 851612
   },
@@ -30405,7 +31796,7 @@ return ReadOnly("SkillEffects", {
         SetSavelocAsTarget = "End6",
         UseSaveLoc = "HitLoc"
       },
-      [8] = T.RT_22,
+      [8] = T.RT_21,
       [9] = T.RT_10
     },
     TaskId = 851613
@@ -30413,18 +31804,18 @@ return ReadOnly("SkillEffects", {
   [851614] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_552,
+      [1] = T.RT_618,
       [2] = T.RT_10,
-      [3] = T.RT_1319,
-      [4] = T.RT_1318
+      [3] = T.RT_1403,
+      [4] = T.RT_1402
     },
     TaskId = 851614
   },
   [851615] = {
     TargetFilter = "BossFuer_Skill04_02",
     TaskEffects = {
-      [1] = T.RT_1319,
-      [2] = T.RT_552,
+      [1] = T.RT_1403,
+      [2] = T.RT_618,
       [3] = T.RT_10
     },
     TaskId = 851615
@@ -30483,7 +31874,7 @@ return ReadOnly("SkillEffects", {
   [851623] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_552,
+      [1] = T.RT_618,
       [2] = {FXId = 851615, Function = "PlayFX"},
       [3] = {Function = "PlaySE", SEId = 851614}
     },
@@ -30502,7 +31893,7 @@ return ReadOnly("SkillEffects", {
   [851625] = {
     TargetFilter = "Mon_Sphere_100_360",
     TaskEffects = {
-      [1] = T.RT_545,
+      [1] = T.RT_611,
       [2] = {FXId = 851617, Function = "PlayFX"}
     },
     TaskId = 851625
@@ -30514,7 +31905,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851609,
         Function = "CreateSkillCreature",
-        Location = T.RT_94
+        Location = T.RT_93
       }
     },
     TaskId = 851626
@@ -30522,8 +31913,8 @@ return ReadOnly("SkillEffects", {
   [851627] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_839,
-      [2] = T.RT_1320
+      [1] = T.RT_922,
+      [2] = T.RT_1404
     },
     TaskId = 851627
   },
@@ -30541,7 +31932,7 @@ return ReadOnly("SkillEffects", {
   [851630] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossFuer_Skill06_Rectangle",
-    TaskEffects = T.RT_1321,
+    TaskEffects = T.RT_1405,
     TaskId = 851630
   },
   [851631] = {
@@ -30561,13 +31952,13 @@ return ReadOnly("SkillEffects", {
     TaskId = 851632
   },
   [851635] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossFuer_Skill06_Cylinder",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_738,
+      [1] = T.RT_21,
+      [2] = T.RT_821,
       [3] = T.RT_10,
-      [4] = T.RT_1322
+      [4] = T.RT_1406
     },
     TaskId = 851635
   },
@@ -30649,7 +32040,7 @@ return ReadOnly("SkillEffects", {
   [851643] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossFuer_Skill01_1",
-    TaskEffects = T.RT_1323,
+    TaskEffects = T.RT_1407,
     TaskId = 851643
   },
   [851644] = {
@@ -30673,36 +32064,36 @@ return ReadOnly("SkillEffects", {
   [851646] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossFuer_Skill01_2",
-    TaskEffects = T.RT_1323,
+    TaskEffects = T.RT_1407,
     TaskId = 851646
   },
   [851647] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossFuer_Skill01_3",
-    TaskEffects = T.RT_1323,
+    TaskEffects = T.RT_1407,
     TaskId = 851647
   },
   [851648] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossFuer_Skill01_4",
-    TaskEffects = T.RT_1323,
+    TaskEffects = T.RT_1407,
     TaskId = 851648
   },
   [851649] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossFuer_Skill01_5",
-    TaskEffects = T.RT_1323,
+    TaskEffects = T.RT_1407,
     TaskId = 851649
   },
   [851650] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "BossFuer_Skill01_6",
-    TaskEffects = T.RT_1323,
+    TaskEffects = T.RT_1407,
     TaskId = 851650
   },
   [851651] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1321,
+    TaskEffects = T.RT_1405,
     TaskId = 851651
   },
   [851652] = {
@@ -30730,8 +32121,8 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_10,
       [2] = T.RT_3,
-      [3] = T.RT_738,
-      [4] = T.RT_1322
+      [3] = T.RT_821,
+      [4] = T.RT_1406
     },
     TaskId = 851654
   },
@@ -30756,9 +32147,9 @@ return ReadOnly("SkillEffects", {
     TaskId = 851656
   },
   [851701] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1325,
+    TaskEffects = T.RT_1409,
     TaskId = 851701
   },
   [851702] = {
@@ -30767,7 +32158,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851702,
         Function = "CreateSkillCreature",
-        Location = T.RT_36
+        Location = T.RT_35
       }
     },
     TaskId = 851702
@@ -30777,52 +32168,52 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_3,
       [2] = T.RT_10,
-      [3] = T.RT_1326
+      [3] = T.RT_1410
     },
     TaskId = 851703
   },
   [851704] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1201,
-      [3] = T.RT_1324
+      [2] = T.RT_1285,
+      [3] = T.RT_1408
     },
     TaskId = 851704
   },
   [851705] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_400_200_360",
-    TaskEffects = T.RT_1327,
+    TaskEffects = T.RT_1411,
     TaskId = 851705
   },
   [851706] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_500_360",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_839,
-      [3] = T.RT_1324
+      [1] = T.RT_780,
+      [2] = T.RT_922,
+      [3] = T.RT_1408
     },
     TaskId = 851706
   },
   [851707] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1327,
+    TaskEffects = T.RT_1411,
     TaskId = 851707
   },
   [851708] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_400_360",
-    TaskEffects = T.RT_1328,
+    TaskEffects = T.RT_1412,
     TaskId = 851708
   },
   [851709] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_400_360",
-    TaskEffects = T.RT_1328,
+    TaskEffects = T.RT_1412,
     TaskId = 851709
   },
   [851710] = {
@@ -30851,26 +32242,26 @@ return ReadOnly("SkillEffects", {
       "hit3"
     },
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1325,
+    TaskEffects = T.RT_1409,
     TaskId = 851711
   },
   [851712] = {
     TargetFilter = "Mon_Sphere_200_360",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1238,
-      [3] = T.RT_1326
+      [2] = T.RT_1322,
+      [3] = T.RT_1410
     },
     TaskId = 851712
   },
   [851713] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "BTTarget",
     TaskEffects = T.RT_20,
     TaskId = 851713
   },
   [851714] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {
@@ -30889,7 +32280,7 @@ return ReadOnly("SkillEffects", {
         Function = "CreateUnit",
         LifeTime = 4.5,
         MaxSummonCount = 5,
-        Rotation = T.RT_203,
+        Rotation = T.RT_202,
         SingleSummonCount = 1,
         UnitId = 851801,
         UnitType = "MechanismSummon"
@@ -30922,7 +32313,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossRobot_Skill07_Cylinder",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_839,
+      [2] = T.RT_922,
       [3] = {Function = "PlaySE", SEId = 851812}
     },
     TaskId = 851803
@@ -30938,7 +32329,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_843,
+      [1] = T.RT_926,
       [2] = {
         CreatureId = 851803,
         Function = "CreateSkillCreature",
@@ -30960,15 +32351,15 @@ return ReadOnly("SkillEffects", {
   [851808] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossJuque_Skill01_Cylinder",
-    TaskEffects = T.RT_1329,
+    TaskEffects = T.RT_1413,
     TaskId = 851808
   },
   [851810] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossRobot_Skill02_Cylinder",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_839,
+      [1] = T.RT_780,
+      [2] = T.RT_922,
       [3] = {Function = "PlaySE", SEId = 851803}
     },
     TaskId = 851810
@@ -30980,62 +32371,62 @@ return ReadOnly("SkillEffects", {
       [1] = {
         FormationId = 851801,
         Function = "BossSPSaveLocs",
-        Location = T.RT_373,
+        Location = T.RT_419,
         SetSaveLocs = "First"
       },
       [2] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First1"
       },
       [3] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First2"
       },
       [4] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First3"
       },
       [5] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First4"
       },
       [6] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First5"
       },
       [7] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First6"
       },
       [8] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First7"
       },
       [9] = {
         CreatureId = 851802,
         Function = "CreateSkillCreature",
-        Location = T.RT_373,
+        Location = T.RT_419,
         UseRelativeOffset = true,
         UseSaveLoc = "First8"
       }
@@ -31043,7 +32434,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851811
   },
   [851812] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "BossJuque_Skill01_Cylinder",
     TaskEffects = {
       [1] = T.RT_3,
@@ -31056,7 +32447,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_843,
+      [1] = T.RT_926,
       [2] = {
         CreatureId = 851801,
         Function = "CreateSkillCreature",
@@ -31070,8 +32461,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_843,
-      [2] = T.RT_845,
+      [1] = T.RT_926,
+      [2] = T.RT_928,
       [3] = {
         CreatureId = 851804,
         Function = "CreateSkillCreature",
@@ -31110,7 +32501,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossRobot_Skill06_Cylinder",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_839,
+      [2] = T.RT_922,
       [3] = {Function = "PlaySE", SEId = 851807}
     },
     TaskId = 851815
@@ -31124,7 +32515,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_839,
+      [3] = T.RT_922,
       [4] = {Function = "PlaySE", SEId = 851809}
     },
     TaskId = 851816
@@ -31167,7 +32558,7 @@ return ReadOnly("SkillEffects", {
   },
   [851820] = {
     TargetFilter = "BossJuque_Creature_Rectangle",
-    TaskEffects = T.RT_1331,
+    TaskEffects = T.RT_1415,
     TaskId = 851820
   },
   [851821] = {
@@ -31190,14 +32581,14 @@ return ReadOnly("SkillEffects", {
   },
   [851823] = {
     TargetFilter = "Mon_Cylinder_500_40_360",
-    TaskEffects = T.RT_1331,
+    TaskEffects = T.RT_1415,
     TaskId = 851823
   },
   [851824] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1332
+      [1] = T.RT_1416
     },
     TaskId = 851824
   },
@@ -31205,8 +32596,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1333,
-      [2] = T.RT_1334
+      [1] = T.RT_1417,
+      [2] = T.RT_1418
     },
     TaskId = 851825
   },
@@ -31214,9 +32605,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1335,
-      [2] = T.RT_1336,
-      [3] = T.RT_1337
+      [1] = T.RT_1419,
+      [2] = T.RT_1420,
+      [3] = T.RT_1421
     },
     TaskId = 851826
   },
@@ -31224,87 +32615,87 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1338,
-      [2] = T.RT_1339,
-      [3] = T.RT_1340,
-      [4] = T.RT_1341
+      [1] = T.RT_1422,
+      [2] = T.RT_1423,
+      [3] = T.RT_1424,
+      [4] = T.RT_1425
     },
     TaskId = 851827
   },
   [851828] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1342,
-      [2] = T.RT_1343,
-      [3] = T.RT_1344
+      [1] = T.RT_1426,
+      [2] = T.RT_1427,
+      [3] = T.RT_1428
     },
     TaskId = 851828
   },
   [851829] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1345,
-      [2] = T.RT_1346
+      [1] = T.RT_1429,
+      [2] = T.RT_1430
     },
     TaskId = 851829
   },
   [851830] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1347
+      [1] = T.RT_1431
     },
     TaskId = 851830
   },
   [851831] = {
-    NotifyName = T.RT_922,
+    NotifyName = T.RT_1004,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         CreatureId = 851807,
         Function = "CreateSkillCreature",
-        Location = T.RT_948,
+        Location = T.RT_1030,
         UseSaveLoc = "1"
       }
     },
     TaskId = 851831
   },
   [851832] = {
-    NotifyName = T.RT_1242,
+    NotifyName = T.RT_1326,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         CreatureId = 851807,
         Function = "CreateSkillCreature",
-        Location = T.RT_948,
+        Location = T.RT_1030,
         UseSaveLoc = "2"
       }
     },
     TaskId = 851832
   },
   [851833] = {
-    NotifyName = T.RT_559,
+    NotifyName = T.RT_624,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         CreatureId = 851807,
         Function = "CreateSkillCreature",
-        Location = T.RT_948,
+        Location = T.RT_1030,
         UseSaveLoc = "3"
       }
     },
     TaskId = 851833
   },
   [851834] = {
-    NotifyName = T.RT_1001,
+    NotifyName = T.RT_1085,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         CreatureId = 851807,
         Function = "CreateSkillCreature",
-        Location = T.RT_948,
+        Location = T.RT_1030,
         UseSaveLoc = "4"
       }
     },
@@ -31314,7 +32705,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_839,
+      [2] = T.RT_922,
       [3] = {Function = "PlaySE", SEId = 851822}
     },
     TaskId = 851835
@@ -31327,7 +32718,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 99
       },
-      [2] = T.RT_1226
+      [2] = T.RT_1310
     },
     TaskId = 851836
   },
@@ -31341,80 +32732,80 @@ return ReadOnly("SkillEffects", {
   [851838] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1332,
-      [2] = T.RT_1334,
-      [3] = T.RT_1337,
-      [4] = T.RT_1341
+      [1] = T.RT_1416,
+      [2] = T.RT_1418,
+      [3] = T.RT_1421,
+      [4] = T.RT_1425
     },
     TaskId = 851838
   },
   [851839] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1333,
-      [2] = T.RT_1336,
-      [3] = T.RT_1340,
-      [4] = T.RT_1344
+      [1] = T.RT_1417,
+      [2] = T.RT_1420,
+      [3] = T.RT_1424,
+      [4] = T.RT_1428
     },
     TaskId = 851839
   },
   [851840] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1335,
-      [2] = T.RT_1339,
-      [3] = T.RT_1343,
-      [4] = T.RT_1346
+      [1] = T.RT_1419,
+      [2] = T.RT_1423,
+      [3] = T.RT_1427,
+      [4] = T.RT_1430
     },
     TaskId = 851840
   },
   [851841] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1338,
-      [2] = T.RT_1342,
-      [3] = T.RT_1345,
-      [4] = T.RT_1347
+      [1] = T.RT_1422,
+      [2] = T.RT_1426,
+      [3] = T.RT_1429,
+      [4] = T.RT_1431
     },
     TaskId = 851841
   },
   [851842] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1332,
-      [2] = T.RT_1333,
-      [3] = T.RT_1335,
-      [4] = T.RT_1338
+      [1] = T.RT_1416,
+      [2] = T.RT_1417,
+      [3] = T.RT_1419,
+      [4] = T.RT_1422
     },
     TaskId = 851842
   },
   [851843] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1334,
-      [2] = T.RT_1336,
-      [3] = T.RT_1339,
-      [4] = T.RT_1342
+      [1] = T.RT_1418,
+      [2] = T.RT_1420,
+      [3] = T.RT_1423,
+      [4] = T.RT_1426
     },
     TaskId = 851843
   },
   [851844] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1337,
-      [2] = T.RT_1340,
-      [3] = T.RT_1343,
-      [4] = T.RT_1345
+      [1] = T.RT_1421,
+      [2] = T.RT_1424,
+      [3] = T.RT_1427,
+      [4] = T.RT_1429
     },
     TaskId = 851844
   },
   [851845] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1341,
-      [2] = T.RT_1344,
-      [3] = T.RT_1346,
-      [4] = T.RT_1347
+      [1] = T.RT_1425,
+      [2] = T.RT_1428,
+      [3] = T.RT_1430,
+      [4] = T.RT_1431
     },
     TaskId = 851845
   },
@@ -31466,7 +32857,7 @@ return ReadOnly("SkillEffects", {
   [851848] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossJuque_Skill12_Rectangle",
-    TaskEffects = T.RT_1348,
+    TaskEffects = T.RT_1432,
     TaskId = 851848
   },
   [851849] = {
@@ -31488,19 +32879,19 @@ return ReadOnly("SkillEffects", {
   [851850] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1350,
+    TaskEffects = T.RT_1434,
     TaskId = 851850
   },
   [851851] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1350,
+    TaskEffects = T.RT_1434,
     TaskId = 851851
   },
   [851852] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossJuque_Skill11_Rectangle",
-    TaskEffects = T.RT_1348,
+    TaskEffects = T.RT_1432,
     TaskId = 851852
   },
   [851853] = {
@@ -31510,37 +32901,37 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 851809,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 851853
   },
   [851854] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1348,
+    TaskEffects = T.RT_1432,
     TaskId = 851854
   },
   [851855] = {
-    NotifyName = T.RT_922,
+    NotifyName = T.RT_1004,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         CreatureId = 851811,
         Function = "CreateSkillCreature",
-        Location = T.RT_948,
+        Location = T.RT_1030,
         UseSaveLoc = "1"
       }
     },
     TaskId = 851855
   },
   [851856] = {
-    NotifyName = T.RT_1001,
+    NotifyName = T.RT_1085,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         CreatureId = 851811,
         Function = "CreateSkillCreature",
-        Location = T.RT_948,
+        Location = T.RT_1030,
         UseSaveLoc = "4"
       }
     },
@@ -31549,46 +32940,46 @@ return ReadOnly("SkillEffects", {
   [851857] = {
     TargetFilter = "Mon_Sphere_500_360",
     TaskEffects = {
-      [1] = T.RT_839,
+      [1] = T.RT_922,
       [2] = T.RT_3,
-      [3] = T.RT_1330
+      [3] = T.RT_1414
     },
     TaskId = 851857
   },
   [851858] = {
     TargetFilter = "BossJuque_Skill09_Rectangle",
-    TaskEffects = T.RT_1348,
+    TaskEffects = T.RT_1432,
     TaskId = 851858
   },
   [851859] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1332,
-      [2] = T.RT_1334
+      [1] = T.RT_1416,
+      [2] = T.RT_1418
     },
     TaskId = 851859
   },
   [851860] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1333,
-      [2] = T.RT_1336
+      [1] = T.RT_1417,
+      [2] = T.RT_1420
     },
     TaskId = 851860
   },
   [851861] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1335,
-      [2] = T.RT_1339
+      [1] = T.RT_1419,
+      [2] = T.RT_1423
     },
     TaskId = 851861
   },
   [851862] = {
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1338,
-      [2] = T.RT_1342
+      [1] = T.RT_1422,
+      [2] = T.RT_1426
     },
     TaskId = 851862
   },
@@ -31608,7 +32999,7 @@ return ReadOnly("SkillEffects", {
   [851902] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
       [3] = {Function = "PlaySE", SEId = 851910}
     },
@@ -31657,14 +33048,14 @@ return ReadOnly("SkillEffects", {
   [851905] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_914,
-      [2] = T.RT_556
+      [1] = T.RT_997,
+      [2] = T.RT_621
     },
     TaskId = 851905
   },
   [851906] = {
     TaskEffects = {
-      [1] = T.RT_556
+      [1] = T.RT_621
     },
     TaskId = 851906
   },
@@ -31683,15 +33074,15 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossLiecheHand_Skill01",
     TaskEffects = {
       [1] = T.RT_14,
-      [2] = T.RT_1351,
-      [3] = T.RT_1352
+      [2] = T.RT_1435,
+      [3] = T.RT_1436
     },
     TaskId = 851908
   },
   [851909] = {
     TargetFilter = "Mon_Cylinder_150_400_360",
     TaskEffects = {
-      [1] = T.RT_22
+      [1] = T.RT_21
     },
     TaskId = 851909
   },
@@ -31703,14 +33094,14 @@ return ReadOnly("SkillEffects", {
         Function = "Heal",
         Rate = 0.25
       },
-      [2] = T.RT_1364
+      [2] = T.RT_1448
     },
     TaskId = 851912
   },
   [851913] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TaskEffects = {
-      [1] = T.RT_1365,
+      [1] = T.RT_1449,
       [2] = {
         CreatureId = 851903,
         Delay = 2,
@@ -31731,9 +33122,9 @@ return ReadOnly("SkillEffects", {
   [851914] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1213,
+      [1] = T.RT_1297,
       [2] = T.RT_10,
-      [3] = T.RT_1310,
+      [3] = T.RT_1394,
       [4] = {Function = "PlaySE", SEId = 851913}
     },
     TaskId = 851914
@@ -31842,7 +33233,7 @@ return ReadOnly("SkillEffects", {
   },
   [851918] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1367,
+    TaskEffects = T.RT_1451,
     TaskId = 851918
   },
   [851919] = {
@@ -31866,17 +33257,17 @@ return ReadOnly("SkillEffects", {
   [851920] = {
     TargetFilter = "BossLiecheCannon_Skill0501",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
       [3] = {FXId = 851917, Function = "PlayFX"},
-      [4] = T.RT_1368
+      [4] = T.RT_1452
     },
     TaskId = 851920
   },
   [851921] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1369,
+    TaskEffects = T.RT_1453,
     TaskId = 851921
   },
   [851922] = {
@@ -31895,10 +33286,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1371,
-      [2] = T.RT_1372,
+      [1] = T.RT_1455,
+      [2] = T.RT_1456,
       [3] = {
-        AttrRates = T.RT_1370,
+        AttrRates = T.RT_1454,
         Function = "CreateUnit",
         MaxSummonCount = 1,
         SingleSummonCount = 1,
@@ -31913,8 +33304,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossLiecheBomb_Burst",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1373,
+      [1] = T.RT_780,
+      [2] = T.RT_1457,
       [3] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -31942,15 +33333,15 @@ return ReadOnly("SkillEffects", {
   },
   [851926] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1369,
+    TaskEffects = T.RT_1453,
     TaskId = 851926
   },
   [851927] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLiecheBomb_Skill01Burst",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1373
+      [1] = T.RT_780,
+      [2] = T.RT_1457
     },
     TaskId = 851927
   },
@@ -31970,18 +33361,18 @@ return ReadOnly("SkillEffects", {
   [851930] = {
     TargetFilter = "BossLiecheCannon_Skill09Step01",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
       [3] = {FXId = 851902, Function = "PlayFX"},
-      [4] = T.RT_1368
+      [4] = T.RT_1452
     },
     TaskId = 851930
   },
   [851931] = {
     TargetFilter = "BossLiecheCannon_Skill09Step02",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1373,
+      [1] = T.RT_21,
+      [2] = T.RT_1457,
       [3] = {FXId = 851903, Function = "PlayFX"},
       [4] = {Function = "PlaySE", SEId = 851926}
     },
@@ -31990,8 +33381,8 @@ return ReadOnly("SkillEffects", {
   [851932] = {
     TargetFilter = "BossLiecheCannon_Skill09AllLieche",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1373,
+      [1] = T.RT_21,
+      [2] = T.RT_1457,
       [3] = {FXId = 851906, Function = "PlayFX"},
       [4] = {FXId = 851908, Function = "PlayFX"}
     },
@@ -32009,8 +33400,8 @@ return ReadOnly("SkillEffects", {
   [851934] = {
     TargetFilter = "BossLiecheCannon_Skill09Attach",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1373,
+      [1] = T.RT_21,
+      [2] = T.RT_1457,
       [3] = {FXId = 851905, Function = "PlayFX"}
     },
     TaskId = 851934
@@ -32027,8 +33418,8 @@ return ReadOnly("SkillEffects", {
   [851936] = {
     TargetFilter = "BossLiecheCannon_Skill09Step03",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1373,
+      [1] = T.RT_21,
+      [2] = T.RT_1457,
       [3] = {FXId = 851904, Function = "PlayFX"}
     },
     TaskId = 851936
@@ -32054,10 +33445,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1371,
-      [2] = T.RT_1374,
+      [1] = T.RT_1455,
+      [2] = T.RT_1458,
       [3] = {
-        AttrRates = T.RT_1370,
+        AttrRates = T.RT_1454,
         Function = "CreateUnit",
         MaxSummonCount = 1,
         SingleSummonCount = 1,
@@ -32072,10 +33463,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1372,
-      [2] = T.RT_1374,
+      [1] = T.RT_1456,
+      [2] = T.RT_1458,
       [3] = {
-        AttrRates = T.RT_1370,
+        AttrRates = T.RT_1454,
         Function = "CreateUnit",
         MaxSummonCount = 1,
         SingleSummonCount = 1,
@@ -32101,7 +33492,7 @@ return ReadOnly("SkillEffects", {
   },
   [851941] = {
     TargetFilter = "Mon_Sphere_50_360",
-    TaskEffects = T.RT_1367,
+    TaskEffects = T.RT_1451,
     TaskId = 851941
   },
   [851943] = {
@@ -32119,7 +33510,7 @@ return ReadOnly("SkillEffects", {
   [851944] = {
     TargetFilter = "BossLiecheCore_Skill02Burst",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_10,
       [3] = {FXId = 851907, Function = "PlayFX"},
       [4] = {Function = "PlaySE", SEId = 851937}
@@ -32160,9 +33551,9 @@ return ReadOnly("SkillEffects", {
     TaskId = 851948
   },
   [851950] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
-      [1] = T.RT_1375,
+      [1] = T.RT_1459,
       [2] = {
         CreatureId = 851903,
         Delay = 2,
@@ -32197,10 +33588,10 @@ return ReadOnly("SkillEffects", {
     TaskId = 851952
   },
   [851953] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1375,
+      [1] = T.RT_1459,
       [2] = {
         CreatureId = 851903,
         Delay = 0.2,
@@ -32219,10 +33610,10 @@ return ReadOnly("SkillEffects", {
     TaskId = 851953
   },
   [851955] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1365,
+      [1] = T.RT_1449,
       [2] = {
         CreatureId = 851903,
         Delay = 0.2,
@@ -32243,64 +33634,64 @@ return ReadOnly("SkillEffects", {
   [851963] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1354,
-      [2] = T.RT_1355,
-      [3] = T.RT_1356,
-      [4] = T.RT_1377,
-      [5] = T.RT_1378,
-      [6] = T.RT_1379,
-      [7] = T.RT_1380,
-      [8] = T.RT_1381,
-      [9] = T.RT_1382,
-      [10] = T.RT_1376
+      [1] = T.RT_1438,
+      [2] = T.RT_1439,
+      [3] = T.RT_1440,
+      [4] = T.RT_1461,
+      [5] = T.RT_1462,
+      [6] = T.RT_1463,
+      [7] = T.RT_1464,
+      [8] = T.RT_1465,
+      [9] = T.RT_1466,
+      [10] = T.RT_1460
     },
     TaskId = 851963
   },
   [851964] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1357,
-      [2] = T.RT_1358,
-      [3] = T.RT_1359,
-      [4] = T.RT_1377,
-      [5] = T.RT_1383,
-      [6] = T.RT_1384,
-      [7] = T.RT_1385,
-      [8] = T.RT_1381,
-      [9] = T.RT_1382,
-      [10] = T.RT_1376
+      [1] = T.RT_1441,
+      [2] = T.RT_1442,
+      [3] = T.RT_1443,
+      [4] = T.RT_1461,
+      [5] = T.RT_1467,
+      [6] = T.RT_1468,
+      [7] = T.RT_1469,
+      [8] = T.RT_1465,
+      [9] = T.RT_1466,
+      [10] = T.RT_1460
     },
     TaskId = 851964
   },
   [851965] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1354,
-      [2] = T.RT_1360,
-      [3] = T.RT_1361,
-      [4] = T.RT_1377,
-      [5] = T.RT_1378,
-      [6] = T.RT_1379,
-      [7] = T.RT_1380,
-      [8] = T.RT_1384,
-      [9] = T.RT_1382,
-      [10] = T.RT_1385
+      [1] = T.RT_1438,
+      [2] = T.RT_1444,
+      [3] = T.RT_1445,
+      [4] = T.RT_1461,
+      [5] = T.RT_1462,
+      [6] = T.RT_1463,
+      [7] = T.RT_1464,
+      [8] = T.RT_1468,
+      [9] = T.RT_1466,
+      [10] = T.RT_1469
     },
     TaskId = 851965
   },
   [851966] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1362,
-      [2] = T.RT_1355,
-      [3] = T.RT_1363,
-      [4] = T.RT_1383,
-      [5] = T.RT_1378,
-      [6] = T.RT_1379,
-      [7] = T.RT_1380,
-      [8] = T.RT_1381,
-      [9] = T.RT_1385,
-      [10] = T.RT_1376
+      [1] = T.RT_1446,
+      [2] = T.RT_1439,
+      [3] = T.RT_1447,
+      [4] = T.RT_1467,
+      [5] = T.RT_1462,
+      [6] = T.RT_1463,
+      [7] = T.RT_1464,
+      [8] = T.RT_1465,
+      [9] = T.RT_1469,
+      [10] = T.RT_1460
     },
     TaskId = 851966
   },
@@ -32351,12 +33742,12 @@ return ReadOnly("SkillEffects", {
   },
   [851976] = {
     TargetFilter = "BossLiecheCore_Skill05Burst1",
-    TaskEffects = T.RT_1387,
+    TaskEffects = T.RT_1471,
     TaskId = 851976
   },
   [851977] = {
     TargetFilter = "BossLiecheCore_Skill05Burst2",
-    TaskEffects = T.RT_1387,
+    TaskEffects = T.RT_1471,
     TaskId = 851977
   },
   [851979] = {
@@ -32384,39 +33775,39 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_7,
       [2] = T.RT_10,
-      [3] = T.RT_738,
-      [4] = T.RT_1352
+      [3] = T.RT_821,
+      [4] = T.RT_1436
     },
     TaskId = 851981
   },
   [851982] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLiecheHand_Skill0201",
-    TaskEffects = T.RT_1388,
+    TaskEffects = T.RT_1472,
     TaskId = 851982
   },
   [851983] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLiecheHand_Skill0202",
-    TaskEffects = T.RT_1389,
+    TaskEffects = T.RT_1473,
     TaskId = 851983
   },
   [851984] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLiecheHand_Skill0301",
-    TaskEffects = T.RT_1389,
+    TaskEffects = T.RT_1473,
     TaskId = 851984
   },
   [851985] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLiecheHand_Skill0401",
-    TaskEffects = T.RT_1388,
+    TaskEffects = T.RT_1472,
     TaskId = 851985
   },
   [851986] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLiecheHand_Skill0402",
-    TaskEffects = T.RT_1389,
+    TaskEffects = T.RT_1473,
     TaskId = 851986
   },
   [851987] = {
@@ -32433,7 +33824,7 @@ return ReadOnly("SkillEffects", {
   [851988] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_807,
+      [1] = T.RT_890,
       [2] = {FXId = 851913, Function = "PlayFX"},
       [3] = {Function = "PlaySE", SEId = 851902}
     },
@@ -32442,19 +33833,19 @@ return ReadOnly("SkillEffects", {
   [851989] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLiecheHand_Skill0601",
-    TaskEffects = T.RT_1391,
+    TaskEffects = T.RT_1475,
     TaskId = 851989
   },
   [851990] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLiecheHand_Skill0602",
-    TaskEffects = T.RT_1391,
+    TaskEffects = T.RT_1475,
     TaskId = 851990
   },
   [851991] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossLiecheHand_Skill0603",
-    TaskEffects = T.RT_1391,
+    TaskEffects = T.RT_1475,
     TaskId = 851991
   },
   [851992] = {
@@ -32502,7 +33893,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851995
   },
   [851996] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TaskEffects = {
       [1] = {
         CreatureId = 851924,
@@ -32513,7 +33904,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 851996
   },
   [851997] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TaskEffects = {
       [1] = {
         CreatureId = 851924,
@@ -32527,8 +33918,8 @@ return ReadOnly("SkillEffects", {
   [851998] = {
     TargetFilter = "BossLiecheCannon_Skill0101",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1351,
+      [1] = T.RT_780,
+      [2] = T.RT_1435,
       [3] = {Function = "PlaySE", SEId = 851907}
     },
     TaskId = 851998
@@ -32543,7 +33934,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1430,
+        AttrRates = T.RT_1514,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 20,
@@ -32559,7 +33950,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1430,
+        AttrRates = T.RT_1514,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 20,
@@ -32575,7 +33966,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1430,
+        AttrRates = T.RT_1514,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 20,
@@ -32591,7 +33982,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1430,
+        AttrRates = T.RT_1514,
         Function = "CreateUnit",
         LifeTime = -1,
         MaxSummonCount = 20,
@@ -32605,36 +33996,36 @@ return ReadOnly("SkillEffects", {
   },
   [852505] = {
     TargetFilter = "BossYidai_Sum1Level1",
-    TaskEffects = T.RT_1083,
+    TaskEffects = T.RT_1167,
     TaskId = 852505
   },
   [852506] = {
     TargetFilter = "BossYidai_Sum1Level2",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_778,
-      [3] = T.RT_1128
+      [1] = T.RT_780,
+      [2] = T.RT_861,
+      [3] = T.RT_1212
     },
     TaskId = 852506
   },
   [852507] = {
     TargetFilter = "BossYidai_Sum1Level3",
     TaskEffects = {
-      [1] = T.RT_1107,
-      [2] = T.RT_1082,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [1] = T.RT_1191,
+      [2] = T.RT_1166,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 852507
   },
   [852508] = {
     TargetFilter = "Mon_Cylinder_4000_1000_360_OtFr",
-    TaskEffects = T.RT_1432,
+    TaskEffects = T.RT_1516,
     TaskId = 852508
   },
   [852509] = {
     TargetFilter = "Mon_Cylinder_4000_1000_360_OtFr",
-    TaskEffects = T.RT_1434,
+    TaskEffects = T.RT_1518,
     TaskId = 852509
   },
   [852511] = {
@@ -32643,57 +34034,122 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         CreatureId = 852501,
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        Rotation = {
+          25,
+          5,
+          0
+        }
+      },
+      [2] = {
+        CreatureId = 852501,
+        Function = "CreateSkillCreature",
+        Rotation = {
+          -25,
+          5,
+          0
+        }
+      },
+      [3] = {
+        CreatureId = 852501,
+        Function = "CreateSkillCreature",
+        Rotation = T.RT_146
       }
     },
     TaskId = 852511
   },
   [852512] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1435,
+    TaskEffects = {
+      [1] = T.RT_950,
+      [2] = T.RT_1341,
+      [3] = {FXId = 852511, Function = "PlayFX"}
+    },
     TaskId = 852512
   },
   [852513] = {
     TargetFilter = "BossYidai_Skill01_Scene",
     TaskEffects = {
-      [1] = T.RT_1259,
-      [2] = T.RT_545,
-      [3] = T.RT_1260
+      [1] = {
+        FXId = 852510,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true
+      },
+      [2] = T.RT_611,
+      [3] = T.RT_1344
     },
     TaskId = 852513
   },
   [852516] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossYidai_Skill02_Cylinder",
-    TaskEffects = T.RT_1435,
+    TaskEffects = {
+      [1] = T.RT_950,
+      [2] = T.RT_1341
+    },
     TaskId = 852516
   },
+  [852517] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "BossYidai_Skill02_Cylinder",
+    TaskEffects = {
+      [1] = T.RT_7,
+      [2] = {
+        CauseHit = "LightHit",
+        Function = "CutToughness",
+        Value = 60
+      }
+    },
+    TaskId = 852517
+  },
   [852521] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = T.RT_1519
+    },
     TaskId = 852521
   },
   [852522] = {
-    NotifyName = T.RT_9,
-    TargetFilter = "BTTarget",
+    TargetFilter = "Self",
     TaskEffects = {
       [1] = {
         CreatureId = 852502,
         Function = "CreateSkillCreature",
-        UseSaveLoc = ""
+        UseSaveLoc = "YidaiSkill03Note1"
       }
     },
     TaskId = 852522
   },
   [852523] = {
-    TargetFilter = "BossYidai_Skill03_Rectangle",
+    TargetFilter = "BossYidai_Skill03_Cylinder",
     TaskEffects = {
-      [1] = T.RT_1302,
-      [2] = T.RT_1257,
-      [3] = T.RT_1258
+      [1] = T.RT_1386,
+      [2] = T.RT_1341
     },
     TaskId = 852523
+  },
+  [852524] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852521,
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "YidaiSkill03Note2"
+      }
+    },
+    TaskId = 852524
+  },
+  [852525] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852522,
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "YidaiSkill03Note3"
+      }
+    },
+    TaskId = 852525
   },
   [852526] = {
     NotifyName = T.RT_2,
@@ -32709,7 +34165,7 @@ return ReadOnly("SkillEffects", {
   [852527] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1436
+      [1] = T.RT_1520
     },
     TaskId = 852527
   },
@@ -32720,29 +34176,42 @@ return ReadOnly("SkillEffects", {
         BuffId = 852506,
         Function = "AddBuff",
         LastTime = 5
-      }
+      },
+      [2] = {FXId = 852517, Function = "PlayFX"}
     },
     TaskId = 852528
+  },
+  [852529] = {
+    TargetFilter = "BossYidai_Skill01_Scene",
+    TaskEffects = {
+      [1] = {
+        FXId = 852516,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true
+      }
+    },
+    TaskId = 852529
   },
   [852531] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossYidai_Skill05_Cylinder",
     TaskEffects = {
-      [1] = T.RT_1107,
-      [2] = T.RT_1082
+      [1] = T.RT_1191,
+      [2] = T.RT_1166
     },
     TaskId = 852531
   },
   [852532] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossYidai_Skill05_OtherFriendCylinder",
-    TaskEffects = T.RT_1434,
+    TaskEffects = T.RT_1518,
     TaskId = 852532
   },
   [852536] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_20,
     TaskId = 852536
   },
   [852537] = {
@@ -32760,15 +34229,15 @@ return ReadOnly("SkillEffects", {
   [852538] = {
     TargetFilter = "BossYidai_Skill06_Cylinder",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_1082,
+      [1] = T.RT_840,
+      [2] = T.RT_1166,
       [3] = {FXId = 852504, Function = "PlayFX"}
     },
     TaskId = 852538
   },
   [852539] = {
     TargetFilter = "BossYidai_Skill06_OtherFriendCylinder",
-    TaskEffects = T.RT_1434,
+    TaskEffects = T.RT_1518,
     TaskId = 852539
   },
   [852541] = {
@@ -32780,7 +34249,7 @@ return ReadOnly("SkillEffects", {
         UseBattlePointID = 4,
         UseBattlePointRotation = 1
       },
-      [2] = T.RT_1437,
+      [2] = T.RT_1521,
       [3] = {
         CreatureId = 852505,
         Function = "CreateSkillCreature",
@@ -32799,7 +34268,7 @@ return ReadOnly("SkillEffects", {
         UseBattlePointID = 15,
         UseBattlePointRotation = 1
       },
-      [2] = T.RT_1438,
+      [2] = T.RT_1522,
       [3] = {
         CreatureId = 852505,
         Function = "CreateSkillCreature",
@@ -32812,7 +34281,7 @@ return ReadOnly("SkillEffects", {
   [852543] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1437,
+      [1] = T.RT_1521,
       [2] = {
         CreatureId = 852505,
         Function = "CreateSkillCreature",
@@ -32831,7 +34300,7 @@ return ReadOnly("SkillEffects", {
   [852544] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1438,
+      [1] = T.RT_1522,
       [2] = {
         CreatureId = 852505,
         Function = "CreateSkillCreature",
@@ -32856,7 +34325,7 @@ return ReadOnly("SkillEffects", {
         UseBattlePointID = 4,
         UseBattlePointRotation = 1
       },
-      [2] = T.RT_1439,
+      [2] = T.RT_1523,
       [3] = {
         CreatureId = 852506,
         Function = "CreateSkillCreature",
@@ -32875,7 +34344,7 @@ return ReadOnly("SkillEffects", {
         UseBattlePointID = 15,
         UseBattlePointRotation = 1
       },
-      [2] = T.RT_1440,
+      [2] = T.RT_1524,
       [3] = {
         CreatureId = 852506,
         Function = "CreateSkillCreature",
@@ -32888,7 +34357,7 @@ return ReadOnly("SkillEffects", {
   [852547] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1439,
+      [1] = T.RT_1523,
       [2] = {
         CreatureId = 852506,
         Function = "CreateSkillCreature",
@@ -32907,7 +34376,7 @@ return ReadOnly("SkillEffects", {
   [852548] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1440,
+      [1] = T.RT_1524,
       [2] = {
         CreatureId = 852506,
         Function = "CreateSkillCreature",
@@ -32925,36 +34394,34 @@ return ReadOnly("SkillEffects", {
   },
   [852549] = {
     TargetFilter = "BossShijingzhe_Target",
-    TaskEffects = {
-      [1] = T.RT_761,
-      [2] = T.RT_1028,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
-    },
+    TaskEffects = T.RT_1525,
     TaskId = 852549
   },
   [852551] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossYidai_Skill08_OtherFriend",
-    TaskEffects = T.RT_1432,
+    TaskEffects = T.RT_1516,
     TaskId = 852551
   },
   [852552] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossYidai_Skill08_Enemy",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = {FXId = 852508, Function = "PlayFX"}
+      [1] = T.RT_714,
+      [2] = {FXId = 852508, Function = "PlayFX"},
+      [3] = T.RT_1112
     },
     TaskId = 852552
   },
   [852556] = {
     TaskEffects = {
-      [1] = {
-        CreatureId = 852507,
-        Function = "CreateSkillCreature"
-      },
+      [1] = T.RT_1519,
       [2] = {
+        CreatureId = 852507,
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
+      },
+      [3] = {
         CreatureId = 852507,
         Direction = {
           -100,
@@ -32962,9 +34429,10 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       },
-      [3] = {
+      [4] = {
         CreatureId = 852507,
         Direction = {
           -100,
@@ -32972,14 +34440,16 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       }
     },
     TaskId = 852556
   },
   [852557] = {
     TaskEffects = {
-      [1] = {
+      [1] = T.RT_1519,
+      [2] = {
         CreatureId = 852507,
         Direction = {
           100,
@@ -32987,9 +34457,10 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       },
-      [2] = {
+      [3] = {
         CreatureId = 852507,
         Direction = {
           -100,
@@ -32997,9 +34468,10 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       },
-      [3] = {
+      [4] = {
         CreatureId = 852507,
         Direction = {
           18,
@@ -33007,14 +34479,16 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       }
     },
     TaskId = 852557
   },
   [852558] = {
     TaskEffects = {
-      [1] = {
+      [1] = T.RT_1519,
+      [2] = {
         CreatureId = 852507,
         Direction = {
           18,
@@ -33022,9 +34496,10 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       },
-      [2] = {
+      [3] = {
         CreatureId = 852507,
         Direction = {
           -100,
@@ -33032,9 +34507,10 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       },
-      [3] = {
+      [4] = {
         CreatureId = 852507,
         Direction = {
           100,
@@ -33042,7 +34518,8 @@ return ReadOnly("SkillEffects", {
           0
         },
         DirectionBase = "Creature",
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = ""
       }
     },
     TaskId = 852558
@@ -33064,6 +34541,11 @@ return ReadOnly("SkillEffects", {
       }
     },
     TaskId = 852559
+  },
+  [852560] = {
+    TargetFilter = "BossShijingzhe_Target",
+    TaskEffects = T.RT_1525,
+    TaskId = 852560
   },
   [852561] = {
     TargetFilter = "Self",
@@ -33125,8 +34607,8 @@ return ReadOnly("SkillEffects", {
   [852565] = {
     TargetFilter = "BossYidai_Skill10_Cylinder1",
     TaskEffects = {
-      [1] = T.RT_1110,
-      [2] = T.RT_1082,
+      [1] = T.RT_1194,
+      [2] = T.RT_1166,
       [3] = {FXId = 852505, Function = "PlayFX"}
     },
     TaskId = 852565
@@ -33134,8 +34616,8 @@ return ReadOnly("SkillEffects", {
   [852566] = {
     TargetFilter = "BossYidai_Skill10_Cylinder2",
     TaskEffects = {
-      [1] = T.RT_857,
-      [2] = T.RT_1082,
+      [1] = T.RT_940,
+      [2] = T.RT_1166,
       [3] = {FXId = 852506, Function = "PlayFX"}
     },
     TaskId = 852566
@@ -33143,8 +34625,8 @@ return ReadOnly("SkillEffects", {
   [852567] = {
     TargetFilter = "BossYidai_Skill10_Cylinder3",
     TaskEffects = {
-      [1] = T.RT_1436,
-      [2] = T.RT_1082,
+      [1] = T.RT_1520,
+      [2] = T.RT_1166,
       [3] = {FXId = 852507, Function = "PlayFX"}
     },
     TaskId = 852567
@@ -33183,8 +34665,8 @@ return ReadOnly("SkillEffects", {
   [852571] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1280
+      [1] = T.RT_780,
+      [2] = T.RT_1364
     },
     TaskId = 852571
   },
@@ -33198,6 +34680,41 @@ return ReadOnly("SkillEffects", {
       }
     },
     TaskId = 852572
+  },
+  [852701] = {
+    NotifyName = T.RT_2,
+    TaskEffects = T.RT_1363,
+    TaskId = 852701
+  },
+  [852702] = {
+    NotifyName = T.RT_2,
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852701,
+        Function = "CreateSkillCreature"
+      }
+    },
+    TaskId = 852702
+  },
+  [852703] = {
+    NotifyName = T.RT_2,
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852701,
+        Function = "RemoveSkillCreature"
+      }
+    },
+    TaskId = 852703
+  },
+  [852704] = {
+    TargetFilter = "BTTarget",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852702,
+        Function = "CreateSkillCreature"
+      }
+    },
+    TaskId = 852704
   },
   [900001] = {
     TargetFilter = "Target",
@@ -33214,21 +34731,21 @@ return ReadOnly("SkillEffects", {
   },
   [900002] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1329,
+    TaskEffects = T.RT_1413,
     TaskId = 900002
   },
   [900003] = {
     TargetFilter = "Mech_Bomb_MonAndSelf",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_839
+      [1] = T.RT_714,
+      [2] = T.RT_922
     },
     TaskId = 900003
   },
   [900004] = {
     TargetFilter = "Mech_Bomb_MonAndSelf",
     TaskEffects = {
-      [1] = T.RT_631,
+      [1] = T.RT_714,
       [2] = {
         CauseHit = "HitFly_XY600Z1000",
         Function = "CutToughness",
@@ -33240,8 +34757,8 @@ return ReadOnly("SkillEffects", {
   [900005] = {
     TargetFilter = "Mech_Bomb_MonAndSelf",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_1441
+      [1] = T.RT_714,
+      [2] = T.RT_1526
     },
     TaskId = 900005
   },
@@ -33271,21 +34788,21 @@ return ReadOnly("SkillEffects", {
   [900008] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1443,
-      [2] = T.RT_759
+      [1] = T.RT_1528,
+      [2] = T.RT_842
     },
     TaskId = 900008
   },
   [900009] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 900009
   },
   [900010] = {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1441
+      [2] = T.RT_1526
     },
     TaskId = 900010
   },
@@ -33314,7 +34831,7 @@ return ReadOnly("SkillEffects", {
   [900013] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1444,
+      [1] = T.RT_1529,
       [2] = {
         CauseHit = "HitFly_XY0Z1000",
         Function = "CutToughness",
@@ -33326,8 +34843,8 @@ return ReadOnly("SkillEffects", {
   [900014] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1444,
-      [2] = T.RT_106
+      [1] = T.RT_1529,
+      [2] = T.RT_105
     },
     TaskId = 900014
   },
@@ -33351,8 +34868,8 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_757,
-      [3] = T.RT_759
+      [2] = T.RT_840,
+      [3] = T.RT_842
     },
     TaskId = 900016
   },
@@ -33397,9 +34914,9 @@ return ReadOnly("SkillEffects", {
   [900020] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1445,
-      [2] = T.RT_1443,
-      [3] = T.RT_759
+      [1] = T.RT_1530,
+      [2] = T.RT_1528,
+      [3] = T.RT_842
     },
     TaskId = 900020
   },
@@ -33441,7 +34958,7 @@ return ReadOnly("SkillEffects", {
   [900023] = {
     TargetFilter = "Mech_PlayerSingle",
     TaskEffects = {
-      [1] = T.RT_1446
+      [1] = T.RT_1531
     },
     TaskId = 900023
   },
@@ -33449,17 +34966,17 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "LaserTarget",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_605,
-      [3] = T.RT_1447
+      [2] = T.RT_688,
+      [3] = T.RT_1532
     },
     TaskId = 900024
   },
   [900025] = {
     TargetFilter = "Mech_Target_OtFr",
     TaskEffects = {
-      [1] = T.RT_1448,
-      [2] = T.RT_605,
-      [3] = T.RT_1447
+      [1] = T.RT_1533,
+      [2] = T.RT_688,
+      [3] = T.RT_1532
     },
     TaskId = 900025
   },
@@ -33467,20 +34984,20 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {Function = "Heal", Value = 800},
-      [2] = T.RT_1449
+      [2] = T.RT_1534
     },
     TaskId = 900026
   },
   [900027] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_260,
+    TaskEffects = T.RT_281,
     TaskId = 900027
   },
   [900028] = {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {Function = "Heal", Value = 30},
-      [2] = T.RT_259,
+      [2] = T.RT_280,
       [3] = {Function = "AddBullet", Value = 10}
     },
     TaskId = 900028
@@ -33489,7 +35006,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {Function = "Heal", Value = 300},
-      [2] = T.RT_1449
+      [2] = T.RT_1534
     },
     TaskId = 900029
   },
@@ -33497,13 +35014,13 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = {Function = "AddSp", SpChange = 100},
-      [2] = T.RT_92
+      [2] = T.RT_91
     },
     TaskId = 900030
   },
   [900031] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1275,
+    TaskEffects = T.RT_1359,
     TaskId = 900031
   },
   [900032] = {
@@ -33514,21 +35031,21 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 100000
       },
-      [2] = T.RT_1446
+      [2] = T.RT_1531
     },
     TaskId = 900032
   },
   [900034] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1450,
-      [2] = T.RT_759
+      [1] = T.RT_1535,
+      [2] = T.RT_842
     },
     TaskId = 900034
   },
   [900035] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 900035
   },
   [900036] = {
@@ -33540,17 +35057,17 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_757,
-      [3] = T.RT_759
+      [2] = T.RT_840,
+      [3] = T.RT_842
     },
     TaskId = 900036
   },
   [900037] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1445,
-      [2] = T.RT_1450,
-      [3] = T.RT_759
+      [1] = T.RT_1530,
+      [2] = T.RT_1535,
+      [3] = T.RT_842
     },
     TaskId = 900037
   },
@@ -33558,7 +35075,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mech_TouchBomb_Player",
     TaskEffects = {
       [1] = {FXId = 900038, Function = "PlayFX"},
-      [2] = T.RT_552
+      [2] = T.RT_618
     },
     TaskId = 900040
   },
@@ -33570,7 +35087,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 999
       },
-      [2] = T.RT_1451
+      [2] = T.RT_1536
     },
     TaskId = 900041
   },
@@ -33578,23 +35095,23 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mech_TouchBomb_Player",
     TaskEffects = {
       [1] = {FXId = 900039, Function = "PlayFX"},
-      [2] = T.RT_1444
+      [2] = T.RT_1529
     },
     TaskId = 900042
   },
   [900043] = {
     TargetFilter = "Mech_TouchBomb_Monster",
     TaskEffects = {
-      [1] = T.RT_1452,
-      [2] = T.RT_1453
+      [1] = T.RT_1537,
+      [2] = T.RT_1538
     },
     TaskId = 900043
   },
   [900044] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1452,
-      [2] = T.RT_1453,
+      [1] = T.RT_1537,
+      [2] = T.RT_1538,
       [3] = {Function = "PlaySE", SEId = 9000405}
     },
     TaskId = 900044
@@ -33602,36 +35119,36 @@ return ReadOnly("SkillEffects", {
   [900045] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1452,
+      [1] = T.RT_1537,
       [2] = {
         FXId = 900042,
         Function = "PlayFX",
         IsAttached = true
       },
-      [3] = T.RT_1453
+      [3] = T.RT_1538
     },
     TaskId = 900045
   },
   [900046] = {
     TargetFilter = "Mech_RockBomb_Player",
     TaskEffects = {
-      [1] = T.RT_1444,
-      [2] = T.RT_1453
+      [1] = T.RT_1529,
+      [2] = T.RT_1538
     },
     TaskId = 900046
   },
   [900047] = {
     TargetFilter = "Mech_RockBomb_Monster",
     TaskEffects = {
-      [1] = T.RT_1452,
+      [1] = T.RT_1537,
       [2] = {FXId = 900040, Function = "PlayFX"},
-      [3] = T.RT_1453
+      [3] = T.RT_1538
     },
     TaskId = 900047
   },
   [900048] = {
     TargetFilter = "Mech_BallBomb_Player",
-    TaskEffects = T.RT_1454,
+    TaskEffects = T.RT_1539,
     TaskId = 900048
   },
   [900049] = {
@@ -33651,15 +35168,15 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "LaserTarget",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1455
+      [2] = T.RT_1540
     },
     TaskId = 900050
   },
   [900051] = {
     TargetFilter = "Mech_Target_OtFr",
     TaskEffects = {
-      [1] = T.RT_1448,
-      [2] = T.RT_1455
+      [1] = T.RT_1533,
+      [2] = T.RT_1540
     },
     TaskId = 900051
   },
@@ -33681,15 +35198,15 @@ return ReadOnly("SkillEffects", {
   [900062] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_819,
-      [2] = T.RT_1456,
+      [1] = T.RT_902,
+      [2] = T.RT_1541,
       [3] = {Function = "PlaySE", SEId = 9000602}
     },
     TaskId = 900062
   },
   [900063] = {
     TaskEffects = {
-      [1] = T.RT_1456
+      [1] = T.RT_1541
     },
     TaskId = 900063
   },
@@ -33701,13 +35218,13 @@ return ReadOnly("SkillEffects", {
   },
   [900070] = {
     TargetFilter = "Mech_IceBomb_Player",
-    TaskEffects = T.RT_1454,
+    TaskEffects = T.RT_1539,
     TaskId = 900070
   },
   [900071] = {
     TargetFilter = "Mech_IceBomb_Monster",
     TaskEffects = {
-      [1] = T.RT_1444,
+      [1] = T.RT_1529,
       [2] = {FXId = 900043, Function = "PlayFX"},
       [3] = {
         CauseHit = "LightHit_IceBomb",
@@ -33796,7 +35313,7 @@ return ReadOnly("SkillEffects", {
   },
   [900078] = {
     TargetFilter = "Mech_Bomb_Player",
-    TaskEffects = T.RT_1458,
+    TaskEffects = T.RT_1543,
     TaskId = 900078
   },
   [900079] = {
@@ -33808,7 +35325,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 50
       },
-      [2] = T.RT_1459
+      [2] = T.RT_1544
     },
     TaskId = 900079
   },
@@ -33820,15 +35337,15 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature",
         UseSaveLoc = ""
       },
-      [2] = T.RT_759
+      [2] = T.RT_842
     },
     TaskId = 900080
   },
   [900081] = {
     TargetFilter = "Mon_Cylinder_300_200_360",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_1459
+      [1] = T.RT_840,
+      [2] = T.RT_1544
     },
     TaskId = 900081
   },
@@ -33846,7 +35363,7 @@ return ReadOnly("SkillEffects", {
         Rate = 0,
         Value = 10
       },
-      [2] = T.RT_839
+      [2] = T.RT_922
     },
     TaskId = 900083
   },
@@ -33877,7 +35394,7 @@ return ReadOnly("SkillEffects", {
   },
   [900086] = {
     TargetFilter = "Mech_Bomb",
-    TaskEffects = T.RT_1458,
+    TaskEffects = T.RT_1543,
     TaskId = 900086
   },
   [900087] = {
@@ -33888,7 +35405,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 50
       },
-      [2] = T.RT_1459
+      [2] = T.RT_1544
     },
     TaskId = 900087
   },
@@ -33898,7 +35415,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 900003,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 900088
   },
@@ -33906,33 +35423,33 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "LaserTarget",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1460,
-      [3] = T.RT_1447
+      [2] = T.RT_1545,
+      [3] = T.RT_1532
     },
     TaskId = 900089
   },
   [900090] = {
     TargetFilter = "Mech_Target_OtFr",
     TaskEffects = {
-      [1] = T.RT_1448,
-      [2] = T.RT_1460,
-      [3] = T.RT_1447
+      [1] = T.RT_1533,
+      [2] = T.RT_1545,
+      [3] = T.RT_1532
     },
     TaskId = 900090
   },
   [900091] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1274,
-      [2] = T.RT_1461
+      [1] = T.RT_1358,
+      [2] = T.RT_1546
     },
     TaskId = 900091
   },
   [900092] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_548,
-      [2] = T.RT_1461
+      [1] = T.RT_614,
+      [2] = T.RT_1546
     },
     TaskId = 900092
   },
@@ -33950,19 +35467,19 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_1462,
-      [2] = T.RT_738,
-      [3] = T.RT_1463
+      [1] = T.RT_1547,
+      [2] = T.RT_821,
+      [3] = T.RT_1548
     },
     TaskId = 900101
   },
   [900102] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_1142,
-      [2] = T.RT_738,
-      [3] = T.RT_1463
+      [1] = T.RT_1226,
+      [2] = T.RT_821,
+      [3] = T.RT_1548
     },
     TaskId = 900102
   },
@@ -33975,9 +35492,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 2.75
       },
-      [2] = T.RT_738,
-      [3] = T.RT_106,
-      [4] = T.RT_1463
+      [2] = T.RT_821,
+      [3] = T.RT_105,
+      [4] = T.RT_1548
     },
     TaskId = 900103
   },
@@ -33996,13 +35513,13 @@ return ReadOnly("SkillEffects", {
   [900202] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1106,
+      [1] = T.RT_1190,
       [2] = {
         FXId = 900202,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_1467
+      [3] = T.RT_1552
     },
     TaskId = 900202
   },
@@ -34021,16 +35538,16 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_1462,
-      [2] = T.RT_738,
-      [3] = T.RT_1467
+      [1] = T.RT_1547,
+      [2] = T.RT_821,
+      [3] = T.RT_1552
     },
     TaskId = 900204
   },
   [900301] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_1471,
+    TaskEffects = T.RT_1556,
     TaskId = 900301
   },
   [900302] = {
@@ -34083,7 +35600,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 900304
   },
   [900305] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
       [1] = {
@@ -34091,16 +35608,16 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 1.935
       },
-      [2] = T.RT_39,
-      [3] = T.RT_738,
-      [4] = T.RT_1470
+      [2] = T.RT_38,
+      [3] = T.RT_821,
+      [4] = T.RT_1555
     },
     TaskId = 900305
   },
   [900401] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 900401
   },
   [900402] = {
@@ -34162,35 +35679,35 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_845,
+      [1] = T.RT_928,
       [2] = {
         CreatureId = 900405,
         Function = "CreateSkillCreature",
-        Location = T.RT_207,
+        Location = T.RT_206,
         SetSavelocAsTarget = "1"
       },
       [3] = {
         CreatureId = 900405,
         Function = "CreateSkillCreature",
-        Location = T.RT_207,
+        Location = T.RT_206,
         SetSavelocAsTarget = "2"
       },
       [4] = {
         CreatureId = 900405,
         Function = "CreateSkillCreature",
-        Location = T.RT_207,
+        Location = T.RT_206,
         SetSavelocAsTarget = "3"
       },
       [5] = {
         CreatureId = 900405,
         Function = "CreateSkillCreature",
-        Location = T.RT_207,
+        Location = T.RT_206,
         SetSavelocAsTarget = "4"
       },
       [6] = {
         CreatureId = 900405,
         Function = "CreateSkillCreature",
-        Location = T.RT_207,
+        Location = T.RT_206,
         SetSavelocAsTarget = ""
       }
     },
@@ -34199,8 +35716,8 @@ return ReadOnly("SkillEffects", {
   [900407] = {
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_106,
+      [1] = T.RT_21,
+      [2] = T.RT_105,
       [3] = {
         FXId = 900405,
         Function = "PlayFX",
@@ -34218,14 +35735,14 @@ return ReadOnly("SkillEffects", {
         Function = "Heal",
         Rate = 0.2
       },
-      [2] = T.RT_1364
+      [2] = T.RT_1448
     },
     TaskId = 900408
   },
   [900501] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_1471,
+    TaskEffects = T.RT_1556,
     TaskId = 900501
   },
   [900502] = {
@@ -34243,10 +35760,10 @@ return ReadOnly("SkillEffects", {
   [900503] = {
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_757,
+      [1] = T.RT_840,
       [2] = T.RT_18,
-      [3] = T.RT_544,
-      [4] = T.RT_733
+      [3] = T.RT_610,
+      [4] = T.RT_816
     },
     TaskId = 900503
   },
@@ -34254,26 +35771,26 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_800_360",
     TaskEffects = {
-      [1] = T.RT_378,
+      [1] = T.RT_426,
       [2] = T.RT_18,
-      [3] = T.RT_733
+      [3] = T.RT_816
     },
     TaskId = 900504
   },
   [900505] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_834,
+    TaskEffects = T.RT_917,
     TaskId = 900505
   },
   [900506] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_738,
-      [3] = T.RT_39,
-      [4] = T.RT_1470
+      [1] = T.RT_21,
+      [2] = T.RT_821,
+      [3] = T.RT_38,
+      [4] = T.RT_1555
     },
     TaskId = 900506
   },
@@ -34281,18 +35798,18 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "SQ_Baozha_Skill03_Sphere",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_18,
-      [3] = T.RT_733
+      [3] = T.RT_816
     },
     TaskId = 900507
   },
   [900508] = {
     TargetFilter = "SQ_Baozha_Die_Sphere",
     TaskEffects = {
-      [1] = T.RT_378,
+      [1] = T.RT_426,
       [2] = T.RT_10,
-      [3] = T.RT_733
+      [3] = T.RT_816
     },
     TaskId = 900508
   },
@@ -34300,10 +35817,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_23,
-      [2] = T.RT_738,
-      [3] = T.RT_39,
-      [4] = T.RT_1476
+      [1] = T.RT_22,
+      [2] = T.RT_821,
+      [3] = T.RT_38,
+      [4] = T.RT_1561
     },
     TaskId = 900601
   },
@@ -34312,9 +35829,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_738,
-      [3] = T.RT_39,
-      [4] = T.RT_1476
+      [2] = T.RT_821,
+      [3] = T.RT_38,
+      [4] = T.RT_1561
     },
     TaskId = 900602
   },
@@ -34322,10 +35839,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_738,
-      [3] = T.RT_39,
-      [4] = T.RT_1476
+      [1] = T.RT_21,
+      [2] = T.RT_821,
+      [3] = T.RT_38,
+      [4] = T.RT_1561
     },
     TaskId = 900603
   },
@@ -34335,7 +35852,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 900601,
         Function = "CreateSkillCreature",
-        Location = T.RT_207
+        Location = T.RT_206
       }
     },
     TaskId = 900604
@@ -34353,10 +35870,10 @@ return ReadOnly("SkillEffects", {
   [900606] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1204,
+      [1] = T.RT_1288,
       [2] = T.RT_10,
       [3] = T.RT_4,
-      [4] = T.RT_1476
+      [4] = T.RT_1561
     },
     TaskId = 900606
   },
@@ -34414,7 +35931,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 900602,
         Function = "CreateSkillCreature",
-        Location = T.RT_207
+        Location = T.RT_206
       }
     },
     TaskId = 900611
@@ -34432,10 +35949,10 @@ return ReadOnly("SkillEffects", {
   [900613] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_757,
+      [1] = T.RT_840,
       [2] = T.RT_10,
       [3] = T.RT_4,
-      [4] = T.RT_1476
+      [4] = T.RT_1561
     },
     TaskId = 900613
   },
@@ -34475,7 +35992,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Function = "SetSelfLoc",
-        LocOffset = T.RT_1047,
+        LocOffset = T.RT_1131,
         TargetCenterLoc = "SavedLoc"
       }
     },
@@ -34514,41 +36031,41 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_738,
-      [3] = T.RT_39,
-      [4] = T.RT_1476
+      [1] = T.RT_840,
+      [2] = T.RT_821,
+      [3] = T.RT_38,
+      [4] = T.RT_1561
     },
     TaskId = 900620
   },
   [900701] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1478,
+    TaskEffects = T.RT_1563,
     TaskId = 900701
   },
   [900702] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1481,
+    TaskEffects = T.RT_1566,
     TaskId = 900702
   },
   [900703] = {
-    TaskEffects = T.RT_1483,
+    TaskEffects = T.RT_1568,
     TaskId = 900703
   },
   [900704] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1478,
+    TaskEffects = T.RT_1563,
     TaskId = 900704
   },
   [900705] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1481,
+    TaskEffects = T.RT_1566,
     TaskId = 900705
   },
   [900706] = {
-    TaskEffects = T.RT_1483,
+    TaskEffects = T.RT_1568,
     TaskId = 900706
   },
   [900707] = {
@@ -34565,7 +36082,7 @@ return ReadOnly("SkillEffects", {
   [900708] = {
     TargetFilter = "Mon_Sphere_100_360",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = {FXId = 900704, Function = "PlayFX"}
     },
     TaskId = 900708
@@ -34574,8 +36091,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_738,
+      [1] = T.RT_820,
+      [2] = T.RT_821,
       [3] = T.RT_10,
       [4] = {Function = "PlaySE", SEId = 900704}
     },
@@ -34584,11 +36101,11 @@ return ReadOnly("SkillEffects", {
   [950001] = {
     NotifyName = T.RT_2,
     TaskEffects = {
-      [1] = T.RT_1484,
-      [2] = T.RT_1484,
-      [3] = T.RT_1484,
-      [4] = T.RT_1484,
-      [5] = T.RT_1484
+      [1] = T.RT_1569,
+      [2] = T.RT_1569,
+      [3] = T.RT_1569,
+      [4] = T.RT_1569,
+      [5] = T.RT_1569
     },
     TaskId = 950001
   },
@@ -34616,19 +36133,19 @@ return ReadOnly("SkillEffects", {
     TaskId = 950003
   },
   [950004] = {
-    NotifyName = T.RT_821,
+    NotifyName = T.RT_904,
     TaskEffects = {
       [1] = {
         CreatureId = 950001,
         Function = "CreateSkillCreature",
-        Location = T.RT_450
+        Location = T.RT_512
       },
       [2] = {
         CreatureId = 950002,
         Function = "CreateSkillCreature",
-        Location = T.RT_450
+        Location = T.RT_512
       },
-      [3] = T.RT_1484
+      [3] = T.RT_1569
     },
     TaskId = 950004
   },
@@ -34647,13 +36164,13 @@ return ReadOnly("SkillEffects", {
   [950006] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1413
+      [1] = T.RT_1497
     },
     TaskId = 950006
   },
   [950007] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_365,
+    TaskEffects = T.RT_409,
     TaskId = 950007
   },
   [950008] = {
@@ -34683,7 +36200,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 950005,
         Function = "CreateSkillCreature",
-        Location = T.RT_450
+        Location = T.RT_512
       }
     },
     TaskId = 950010
@@ -34693,7 +36210,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 950007,
         Function = "CreateSkillCreature",
-        Location = T.RT_450
+        Location = T.RT_512
       }
     },
     TaskId = 950011
@@ -34703,7 +36220,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 950008,
         Function = "CreateSkillCreature",
-        Location = T.RT_450
+        Location = T.RT_512
       }
     },
     TaskId = 950012
@@ -34713,7 +36230,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 950009,
         Function = "CreateSkillCreature",
-        Location = T.RT_450
+        Location = T.RT_512
       }
     },
     TaskId = 950013
@@ -34827,7 +36344,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 950010,
         Function = "CreateSkillCreature",
-        Location = T.RT_450
+        Location = T.RT_512
       }
     },
     TaskId = 950018
@@ -34835,16 +36352,16 @@ return ReadOnly("SkillEffects", {
   [950019] = {
     NotifyName = T.RT_2,
     TaskEffects = {
-      [1] = T.RT_1485,
-      [2] = T.RT_1485,
-      [3] = T.RT_1485
+      [1] = T.RT_1570,
+      [2] = T.RT_1570,
+      [3] = T.RT_1570
     },
     TaskId = 950019
   },
   [950020] = {
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_1451,
+      [1] = T.RT_1536,
       [2] = {
         FXId = 950005,
         Function = "PlayFX",
@@ -34856,7 +36373,7 @@ return ReadOnly("SkillEffects", {
   [950021] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_566
+      [1] = T.RT_631
     },
     TaskId = 950021
   },
@@ -34891,7 +36408,7 @@ return ReadOnly("SkillEffects", {
   },
   [950025] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_834,
+    TaskEffects = T.RT_917,
     TaskId = 950025
   },
   [950026] = {
@@ -34908,23 +36425,23 @@ return ReadOnly("SkillEffects", {
   [950101] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1487,
+    TaskEffects = T.RT_1572,
     TaskId = 950101
   },
   [950102] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1487,
+    TaskEffects = T.RT_1572,
     TaskId = 950102
   },
   [950103] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1487,
+    TaskEffects = T.RT_1572,
     TaskId = 950103
   },
   [950104] = {
-    NotifyName = T.RT_1200,
+    NotifyName = T.RT_1284,
     TargetFilter = "Mon_Cylinder_150_200_180",
     TaskEffects = {
       [1] = T.RT_3,
@@ -34934,7 +36451,7 @@ return ReadOnly("SkillEffects", {
         Value = 100
       },
       [3] = T.RT_4,
-      [4] = T.RT_1486
+      [4] = T.RT_1571
     },
     TaskId = 950104
   },
@@ -34953,7 +36470,7 @@ return ReadOnly("SkillEffects", {
   [950106] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
       [3] = {
         FXId = 950102,
@@ -34996,7 +36513,7 @@ return ReadOnly("SkillEffects", {
   [950110] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_834,
+    TaskEffects = T.RT_917,
     TaskId = 950110
   },
   [950401] = {
@@ -35018,7 +36535,7 @@ return ReadOnly("SkillEffects", {
   [950402] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
+      [1] = T.RT_32,
       [2] = {
         FXId = 950401,
         Function = "PlayFX",
@@ -35064,19 +36581,19 @@ return ReadOnly("SkillEffects", {
   [950405] = {
     NotifyName = T.RT_2,
     TargetFilter = "NEWuyou_Skill02Burst1",
-    TaskEffects = T.RT_1489,
+    TaskEffects = T.RT_1574,
     TaskId = 950405
   },
   [950406] = {
     NotifyName = T.RT_9,
     TargetFilter = "NEWuyou_Skill02Burst2",
-    TaskEffects = T.RT_1489,
+    TaskEffects = T.RT_1574,
     TaskId = 950406
   },
   [950407] = {
     NotifyName = T.RT_12,
     TargetFilter = "NEWuyou_Skill02Burst3",
-    TaskEffects = T.RT_1489,
+    TaskEffects = T.RT_1574,
     TaskId = 950407
   },
   [950408] = {
@@ -35086,7 +36603,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 950401,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_450
+        Rotation = T.RT_512
       }
     },
     TaskId = 950408
@@ -35095,8 +36612,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1490,
+      [1] = T.RT_21,
+      [2] = T.RT_1575,
       [3] = {FXId = 950501, Function = "PlayFX"}
     },
     TaskId = 950501
@@ -35105,8 +36622,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_869,
-      [2] = T.RT_1488
+      [1] = T.RT_952,
+      [2] = T.RT_1573
     },
     TaskId = 950502
   },
@@ -35115,7 +36632,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_400_200_180",
     TaskEffects = {
       [1] = T.RT_14,
-      [2] = T.RT_1490
+      [2] = T.RT_1575
     },
     TaskId = 950601
   },
@@ -35135,31 +36652,31 @@ return ReadOnly("SkillEffects", {
   [950701] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1492,
+    TaskEffects = T.RT_1577,
     TaskId = 950701
   },
   [950702] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1492,
+    TaskEffects = T.RT_1577,
     TaskId = 950702
   },
   [951001] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1494,
+    TaskEffects = T.RT_1579,
     TaskId = 951001
   },
   [951002] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1494,
+    TaskEffects = T.RT_1579,
     TaskId = 951002
   },
   [951003] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_200_180",
-    TaskEffects = T.RT_1494,
+    TaskEffects = T.RT_1579,
     TaskId = 951003
   },
   [951101] = {
@@ -35201,8 +36718,8 @@ return ReadOnly("SkillEffects", {
   [951102] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_914,
-      [2] = T.RT_1495,
+      [1] = T.RT_997,
+      [2] = T.RT_1580,
       [3] = {Function = "PlaySE", SEId = 951103}
     },
     TaskId = 951102
@@ -35237,8 +36754,8 @@ return ReadOnly("SkillEffects", {
   [951105] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_1495,
+      [1] = T.RT_32,
+      [2] = T.RT_1580,
       [3] = T.RT_10,
       [4] = {Function = "PlaySE", SEId = 951104}
     },
@@ -35254,15 +36771,15 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_1201
+      [3] = T.RT_1285
     },
     TaskId = 951106
   },
   [951107] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_1495
+      [1] = T.RT_32,
+      [2] = T.RT_1580
     },
     TaskId = 951107
   },
@@ -35279,114 +36796,112 @@ return ReadOnly("SkillEffects", {
   },
   [951109] = {
     TargetFilter = "Target",
-    TaskEffects = {
-      [1] = T.RT_3
-    },
+    TaskEffects = T.RT_1513,
     TaskId = 951109
   },
   [980101] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_1496
+      [1] = T.RT_820,
+      [2] = T.RT_1581
     },
     TaskId = 980101
   },
   [980102] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "Mon_Cylinder_230_200_180",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1496
+      [2] = T.RT_1581
     },
     TaskId = 980102
   },
   [980103] = {
     NotifyName = T.RT_12,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_1497,
+    TaskEffects = T.RT_1582,
     TaskId = 980103
   },
   [980104] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_737,
+      [1] = T.RT_820,
       [2] = T.RT_10,
-      [3] = T.RT_1496
+      [3] = T.RT_1581
     },
     TaskId = 980104
   },
   [980105] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1238,
-      [3] = T.RT_1496
+      [2] = T.RT_1322,
+      [3] = T.RT_1581
     },
     TaskId = 980105
   },
   [980106] = {
     NotifyName = T.RT_12,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1497,
+    TaskEffects = T.RT_1582,
     TaskId = 980106
   },
   [980107] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_860,
+    TaskEffects = T.RT_943,
     TaskId = 980107
   },
   [980108] = {
     TargetFilter = "Mon_Sphere_400_360_Fr",
     TaskEffects = {
-      [1] = T.RT_765,
-      [2] = T.RT_861,
-      [3] = T.RT_763
+      [1] = T.RT_848,
+      [2] = T.RT_944,
+      [3] = T.RT_846
     },
     TaskId = 980108
   },
   [980109] = {
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_545,
+      [1] = T.RT_611,
       [2] = T.RT_10,
-      [3] = T.RT_763
+      [3] = T.RT_846
     },
     TaskId = 980109
   },
   [980201] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_300_90",
-    TaskEffects = T.RT_1499,
+    TaskEffects = T.RT_1584,
     TaskId = 980201
   },
   [980202] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_230_200_180",
-    TaskEffects = T.RT_1500,
+    TaskEffects = T.RT_1585,
     TaskId = 980202
   },
   [980203] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1500,
+    TaskEffects = T.RT_1585,
     TaskId = 980203
   },
   [980204] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Rectangle_80_200_100",
-    TaskEffects = T.RT_1499,
+    TaskEffects = T.RT_1584,
     TaskId = 980204
   },
   [980301] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_50_90",
     TaskEffects = {
-      [1] = T.RT_737,
-      [2] = T.RT_1501
+      [1] = T.RT_820,
+      [2] = T.RT_1586
     },
     TaskId = 980301
   },
@@ -35395,7 +36910,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_150_50_90",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1501
+      [2] = T.RT_1586
     },
     TaskId = 980302
   },
@@ -35403,9 +36918,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_150_50_90",
     TaskEffects = {
-      [1] = T.RT_737,
+      [1] = T.RT_820,
       [2] = T.RT_10,
-      [3] = T.RT_1501
+      [3] = T.RT_1586
     },
     TaskId = 980303
   },
@@ -35425,7 +36940,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_16,
       [2] = T.RT_10,
-      [3] = T.RT_1501
+      [3] = T.RT_1586
     },
     TaskId = 980305
   },
@@ -35434,21 +36949,21 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_150_50_90",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_1238,
-      [3] = T.RT_1501
+      [2] = T.RT_1322,
+      [3] = T.RT_1586
     },
     TaskId = 980306
   },
   [980401] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1503,
+    TaskEffects = T.RT_1588,
     TaskId = 980401
   },
   [980501] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1503,
+    TaskEffects = T.RT_1588,
     TaskId = 980501
   },
   [980701] = {
@@ -35466,7 +36981,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_762
+      [2] = T.RT_845
     },
     TaskId = 980702
   },
@@ -35668,7 +37183,11 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 1000201,
         Function = "CreateSkillCreature",
-        Location = T.RT_21,
+        Location = {
+          0,
+          0,
+          -5
+        },
         SetSavelocAsTarget = ""
       }
     },
@@ -35703,7 +37222,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_500_360",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_18
     },
     TaskId = 1000212
@@ -35768,7 +37287,7 @@ return ReadOnly("SkillEffects", {
   [1000301] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossBianA_Attack01_1",
-    TaskEffects = T.RT_25,
+    TaskEffects = T.RT_24,
     TaskId = 1000301
   },
   [1000302] = {
@@ -35781,7 +37300,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossBianA_Skill01_1",
     TaskEffects = {
-      [1] = T.RT_23,
+      [1] = T.RT_22,
       [2] = T.RT_10,
       [3] = {Function = "PlaySE", SEId = 10003002}
     },
@@ -35832,7 +37351,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_7,
       [2] = T.RT_10,
-      [3] = T.RT_26,
+      [3] = T.RT_25,
       [4] = {Function = "PlaySE", SEId = 10003005}
     },
     TaskId = 1000307
@@ -35869,16 +37388,16 @@ return ReadOnly("SkillEffects", {
   [1000309] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_600_200_360",
-    TaskEffects = T.RT_28,
+    TaskEffects = T.RT_27,
     TaskId = 1000309
   },
   [1000310] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossBiAn_Corp_Rectangle",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_18,
-      [3] = T.RT_26,
+      [3] = T.RT_25,
       [4] = {Function = "PlaySE", SEId = 10003007}
     },
     TaskId = 1000310
@@ -35886,13 +37405,13 @@ return ReadOnly("SkillEffects", {
   [1000311] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossBiAn_Corp_Cylinder",
-    TaskEffects = T.RT_28,
+    TaskEffects = T.RT_27,
     TaskId = 1000311
   },
   [1000312] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_30,
+    TaskEffects = T.RT_29,
     TaskId = 1000312
   },
   [1000313] = {
@@ -35905,16 +37424,16 @@ return ReadOnly("SkillEffects", {
   [1000314] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossBianA_Attack01_2",
-    TaskEffects = T.RT_25,
+    TaskEffects = T.RT_24,
     TaskId = 1000314
   },
   [1000315] = {
     NotifyName = T.RT_12,
     TargetFilter = "Mon_Sphere_400_360",
     TaskEffects = {
-      [1] = T.RT_23,
+      [1] = T.RT_22,
       [2] = T.RT_18,
-      [3] = T.RT_24
+      [3] = T.RT_23
     },
     TaskId = 1000315
   },
@@ -35925,7 +37444,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 1000401,
         Function = "CreateSkillCreature",
-        Location = T.RT_31
+        Location = T.RT_30
       }
     },
     TaskId = 1000401
@@ -35933,15 +37452,15 @@ return ReadOnly("SkillEffects", {
   [1000402] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_23,
-      [2] = T.RT_32,
+      [1] = T.RT_22,
+      [2] = T.RT_31,
       [3] = {Function = "PlaySE", SEId = 10004001}
     },
     TaskId = 1000402
   },
   [1000403] = {
     TaskEffects = {
-      [1] = T.RT_32
+      [1] = T.RT_31
     },
     TaskId = 1000403
   },
@@ -35973,7 +37492,7 @@ return ReadOnly("SkillEffects", {
   [1000406] = {
     TargetFilter = "Mon_Sphere_50_360",
     TaskEffects = {
-      [1] = T.RT_33,
+      [1] = T.RT_32,
       [2] = {
         FXId = 1000403,
         Function = "PlayFX",
@@ -36004,16 +37523,16 @@ return ReadOnly("SkillEffects", {
   [1000409] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_23,
+      [1] = T.RT_22,
       [2] = T.RT_10,
-      [3] = T.RT_34,
+      [3] = T.RT_33,
       [4] = {Function = "PlaySE", SEId = 10004004}
     },
     TaskId = 1000409
   },
   [1000410] = {
     TaskEffects = {
-      [1] = T.RT_34
+      [1] = T.RT_33
     },
     TaskId = 1000410
   },
@@ -36051,7 +37570,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_35,
+      [2] = T.RT_34,
       [3] = {FXId = 1000402, Function = "PlayFX"},
       [4] = {Function = "PlaySE", SEId = 10004007}
     },
@@ -36061,9 +37580,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossBiAn_Corp_Rectangle",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_18,
-      [3] = T.RT_26,
+      [3] = T.RT_25,
       [4] = {Function = "PlaySE", SEId = 10004008}
     },
     TaskId = 1000414
@@ -36074,7 +37593,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_7,
       [2] = T.RT_18,
-      [3] = T.RT_26,
+      [3] = T.RT_25,
       [4] = {Function = "PlaySE", SEId = 10004009}
     },
     TaskId = 1000415
@@ -36082,7 +37601,7 @@ return ReadOnly("SkillEffects", {
   [1000416] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_30,
+    TaskEffects = T.RT_29,
     TaskId = 1000416
   },
   [1000417] = {
@@ -36091,7 +37610,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 1000406,
         Function = "CreateSkillCreature",
-        Location = T.RT_36
+        Location = T.RT_35
       }
     },
     TaskId = 1000417
@@ -36112,7 +37631,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_45,
+      [1] = T.RT_44,
       [2] = {
         Function = "PlayFX",
         FxRotator = {
@@ -36124,9 +37643,9 @@ return ReadOnly("SkillEffects", {
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_46,
-      [4] = T.RT_47,
-      [5] = T.RT_48
+      [3] = T.RT_45,
+      [4] = T.RT_46,
+      [5] = T.RT_47
     },
     TaskId = 1010111
   },
@@ -36136,11 +37655,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_49,
+      [1] = T.RT_48,
       [2] = {
         Delay = 0.1,
         Function = "PlayFX",
-        FxRotator = T.RT_50,
+        FxRotator = T.RT_49,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
@@ -36151,8 +37670,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 30
       },
-      [4] = T.RT_51,
-      [5] = T.RT_48
+      [4] = T.RT_50,
+      [5] = T.RT_47
     },
     TaskId = 1010112
   },
@@ -36162,17 +37681,17 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_52,
+      [1] = T.RT_51,
       [2] = {
         Delay = 0.05,
         Function = "PlayFX",
-        FxRotator = T.RT_53,
+        FxRotator = T.RT_52,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_54,
-      [4] = T.RT_48
+      [3] = T.RT_53,
+      [4] = T.RT_47
     },
     TaskId = 1010113
   },
@@ -36182,11 +37701,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_55,
+      [1] = T.RT_54,
       [2] = {
         Delay = 0.05,
         Function = "PlayFX",
-        FxRotator = T.RT_56,
+        FxRotator = T.RT_55,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
@@ -36196,8 +37715,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 50
       },
-      [4] = T.RT_57,
-      [5] = T.RT_58
+      [4] = T.RT_56,
+      [5] = T.RT_57
     },
     TaskId = 1010114
   },
@@ -36207,17 +37726,17 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_52,
+      [1] = T.RT_51,
       [2] = {
         Delay = 0.05,
         Function = "PlayFX",
-        FxRotator = T.RT_59,
+        FxRotator = T.RT_58,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_54,
-      [4] = T.RT_48
+      [3] = T.RT_53,
+      [4] = T.RT_47
     },
     TaskId = 1010115
   },
@@ -36229,22 +37748,22 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 3.29
       },
-      [2] = T.RT_61,
-      [3] = T.RT_62,
-      [4] = T.RT_63,
-      [5] = T.RT_64,
-      [6] = T.RT_58
+      [2] = T.RT_60,
+      [3] = T.RT_61,
+      [4] = T.RT_62,
+      [5] = T.RT_63,
+      [6] = T.RT_57
     },
     TaskId = 1010121
   },
   [1010131] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 1010131
   },
   [1010132] = {
@@ -36253,11 +37772,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_70,
-      [2] = T.RT_62,
-      [3] = T.RT_71,
-      [4] = T.RT_58,
-      [5] = T.RT_72
+      [1] = T.RT_69,
+      [2] = T.RT_61,
+      [3] = T.RT_70,
+      [4] = T.RT_57,
+      [5] = T.RT_71
     },
     TaskId = 1010132
   },
@@ -36269,14 +37788,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_73,
+        DamageTag = T.RT_72,
         Function = "Damage",
         Rate = 1.53
       },
-      [2] = T.RT_75,
-      [3] = T.RT_76,
-      [4] = T.RT_77,
-      [5] = T.RT_48
+      [2] = T.RT_74,
+      [3] = T.RT_75,
+      [4] = T.RT_76,
+      [5] = T.RT_47
     },
     TaskId = 1010141
   },
@@ -36296,7 +37815,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_83,
+      [1] = T.RT_82,
       [2] = {
         Function = "PlayFX",
         FxRotator = {
@@ -36308,9 +37827,9 @@ return ReadOnly("SkillEffects", {
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_84,
-      [4] = T.RT_64,
-      [5] = T.RT_48
+      [3] = T.RT_83,
+      [4] = T.RT_63,
+      [5] = T.RT_47
     },
     TaskId = 1010211
   },
@@ -36320,18 +37839,18 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_83,
+      [1] = T.RT_82,
       [2] = {
         Delay = 0.1,
         Function = "PlayFX",
-        FxRotator = T.RT_85,
+        FxRotator = T.RT_84,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_86,
-      [4] = T.RT_64,
-      [5] = T.RT_48
+      [3] = T.RT_85,
+      [4] = T.RT_63,
+      [5] = T.RT_47
     },
     TaskId = 1010212
   },
@@ -36341,15 +37860,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Rectangle_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_87,
+      [1] = T.RT_82,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "LightHit_100_F",
         Delay = 0.05,
         Function = "CutToughness",
         Value = 25
       },
-      [4] = T.RT_48
+      [4] = T.RT_47
     },
     TaskId = 1010213
   },
@@ -36359,7 +37878,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_83,
+      [1] = T.RT_82,
       [2] = {
         Delay = 0.05,
         Function = "PlayFX",
@@ -36372,9 +37891,9 @@ return ReadOnly("SkillEffects", {
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_88,
-      [4] = T.RT_77,
-      [5] = T.RT_58
+      [3] = T.RT_87,
+      [4] = T.RT_76,
+      [5] = T.RT_57
     },
     TaskId = 1010214
   },
@@ -36386,20 +37905,20 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 6.56
       },
-      [2] = T.RT_61,
+      [2] = T.RT_60,
       [3] = {
         Function = "PlayFX",
-        FxRotator = T.RT_85,
+        FxRotator = T.RT_84,
         IsFaceToChar = true,
         WeaponFXGroupName = "Hit"
       },
-      [4] = T.RT_63,
-      [5] = T.RT_77,
-      [6] = T.RT_58
+      [4] = T.RT_62,
+      [5] = T.RT_76,
+      [6] = T.RT_57
     },
     TaskId = 1010221
   },
@@ -36429,7 +37948,7 @@ return ReadOnly("SkillEffects", {
           0
         }
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1010321
   },
@@ -36441,17 +37960,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 3.28
       },
-      [2] = T.RT_62,
+      [2] = T.RT_61,
       [3] = {
         CauseHit = "HitFly_XY0Z500",
         Function = "CutToughness",
         Value = 36
       },
-      [4] = T.RT_58
+      [4] = T.RT_57
     },
     TaskId = 1010322
   },
@@ -36472,19 +37991,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_123,
+        DamageTag = T.RT_122,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 35
       },
-      [2] = T.RT_127,
-      [3] = T.RT_128
+      [2] = T.RT_126,
+      [3] = T.RT_127
     },
     TaskId = 1019901
   },
   [1020001] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 1020001
   },
   [1020002] = {
@@ -36506,14 +38025,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 1.05
       },
-      [2] = T.RT_87,
-      [3] = T.RT_132,
-      [4] = T.RT_133,
-      [5] = T.RT_58
+      [2] = T.RT_86,
+      [3] = T.RT_131,
+      [4] = T.RT_132,
+      [5] = T.RT_57
     },
     TaskId = 1020111
   },
@@ -36523,10 +38042,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_134,
-      [2] = T.RT_87,
-      [3] = T.RT_135,
-      [4] = T.RT_48
+      [1] = T.RT_133,
+      [2] = T.RT_86,
+      [3] = T.RT_134,
+      [4] = T.RT_47
     },
     TaskId = 1020112
   },
@@ -36536,10 +38055,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_49,
-      [2] = T.RT_87,
-      [3] = T.RT_136,
-      [4] = T.RT_58
+      [1] = T.RT_48,
+      [2] = T.RT_86,
+      [3] = T.RT_135,
+      [4] = T.RT_57
     },
     TaskId = 1020113
   },
@@ -36549,15 +38068,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_52,
-      [2] = T.RT_87,
+      [1] = T.RT_51,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY400Z300_F",
         Function = "CutToughness",
         Value = 25
       },
-      [4] = T.RT_64,
-      [5] = T.RT_48
+      [4] = T.RT_63,
+      [5] = T.RT_47
     },
     TaskId = 1020114
   },
@@ -36569,18 +38088,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 2.25
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY600Z400_F",
         Function = "CutToughness",
         Value = 50
       },
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1020115
   },
@@ -36593,7 +38112,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 1020101,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1020121
   },
@@ -36601,7 +38120,7 @@ return ReadOnly("SkillEffects", {
     AttackRangeType = "Normal",
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_140,
+    TaskEffects = T.RT_139,
     TaskId = 1020122
   },
   [1020123] = {
@@ -36619,13 +38138,13 @@ return ReadOnly("SkillEffects", {
   [1020124] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_140,
+    TaskEffects = T.RT_139,
     TaskId = 1020124
   },
   [1020131] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 1020131
   },
   [1020132] = {
@@ -36636,18 +38155,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_69,
+        DamageTag = T.RT_68,
         Function = "Damage",
         Rate = 1.43
       },
-      [2] = T.RT_62,
+      [2] = T.RT_61,
       [3] = {
         CauseHit = "HitFly_XY400Z600",
         Function = "CutToughness",
         Value = 30
       },
-      [4] = T.RT_58,
-      [5] = T.RT_72
+      [4] = T.RT_57,
+      [5] = T.RT_71
     },
     TaskId = 1020132
   },
@@ -36659,18 +38178,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_73,
+        DamageTag = T.RT_72,
         Function = "Damage",
         Rate = 1.2
       },
-      [2] = T.RT_75,
+      [2] = T.RT_74,
       [3] = {
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 26
       },
-      [4] = T.RT_77,
-      [5] = T.RT_48
+      [4] = T.RT_76,
+      [5] = T.RT_47
     },
     TaskId = 1020141
   },
@@ -36716,7 +38235,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_141,
+    TaskEffects = T.RT_140,
     TaskId = 1020211
   },
   [1020212] = {
@@ -36724,7 +38243,7 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
-    TaskEffects = T.RT_141,
+    TaskEffects = T.RT_140,
     TaskId = 1020212
   },
   [1020213] = {
@@ -36733,10 +38252,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_87,
-      [3] = T.RT_142,
-      [4] = T.RT_48
+      [1] = T.RT_82,
+      [2] = T.RT_86,
+      [3] = T.RT_141,
+      [4] = T.RT_47
     },
     TaskId = 1020213
   },
@@ -36746,15 +38265,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Middle180",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_87,
+      [1] = T.RT_82,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY0Z300",
         Function = "CutToughness",
         Value = 40
       },
-      [4] = T.RT_133,
-      [5] = T.RT_48
+      [4] = T.RT_132,
+      [5] = T.RT_47
     },
     TaskId = 1020214
   },
@@ -36764,11 +38283,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_87,
-      [3] = T.RT_135,
-      [4] = T.RT_64,
-      [5] = T.RT_48
+      [1] = T.RT_82,
+      [2] = T.RT_86,
+      [3] = T.RT_134,
+      [4] = T.RT_63,
+      [5] = T.RT_47
     },
     TaskId = 1020215
   },
@@ -36778,11 +38297,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_87,
-      [3] = T.RT_143,
-      [4] = T.RT_133,
-      [5] = T.RT_48
+      [1] = T.RT_82,
+      [2] = T.RT_86,
+      [3] = T.RT_142,
+      [4] = T.RT_132,
+      [5] = T.RT_47
     },
     TaskId = 1020216
   },
@@ -36798,24 +38317,24 @@ return ReadOnly("SkillEffects", {
       [2] = {
         CreatureId = 1020201,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_144
+        Rotation = T.RT_143
       },
       [3] = {
         CreatureId = 1020201,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_145
+        Rotation = T.RT_144
       },
       [4] = {
         CreatureId = 1020201,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_146
+        Rotation = T.RT_145
       },
       [5] = {
         CreatureId = 1020201,
         Function = "CreateSkillCreature",
-        Rotation = T.RT_147
+        Rotation = T.RT_146
       },
-      [6] = T.RT_61
+      [6] = T.RT_60
     },
     TaskId = 1020221
   },
@@ -36824,22 +38343,22 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_148,
-      [2] = T.RT_149,
+      [1] = T.RT_147,
+      [2] = T.RT_148,
       [3] = {
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 10
       },
-      [4] = T.RT_48,
-      [5] = T.RT_114
+      [4] = T.RT_47,
+      [5] = T.RT_113
     },
     TaskId = 1020222
   },
   [1020231] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 1020231
   },
   [1020232] = {
@@ -36848,15 +38367,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_150,
-      [2] = T.RT_87,
-      [3] = T.RT_151,
-      [4] = T.RT_48,
-      [5] = T.RT_72,
+      [1] = T.RT_149,
+      [2] = T.RT_86,
+      [3] = T.RT_150,
+      [4] = T.RT_47,
+      [5] = T.RT_71,
       [6] = {
         CreatureId = 1020202,
         Function = "CreateSkillCreature",
-        Location = T.RT_152
+        Location = T.RT_151
       }
     },
     TaskId = 1020232
@@ -36866,21 +38385,21 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Cylinder_Large",
     TaskEffects = {
-      [1] = T.RT_150,
-      [2] = T.RT_62,
+      [1] = T.RT_149,
+      [2] = T.RT_61,
       [3] = {
         CauseHit = "HitFly_XY600Z600",
         Function = "CutToughness",
         Value = 20
       },
-      [4] = T.RT_48,
-      [5] = T.RT_72
+      [4] = T.RT_47,
+      [5] = T.RT_71
     },
     TaskId = 1020233
   },
   [1020234] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_155,
+    TaskEffects = T.RT_154,
     TaskId = 1020234
   },
   [1020321] = {
@@ -36891,7 +38410,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 1020321,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1020321
   },
@@ -36912,17 +38431,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 4.74
       },
-      [2] = T.RT_149,
+      [2] = T.RT_148,
       [3] = {
         CauseHit = "HitFly_XY800Z400",
         Function = "CutToughness",
         Value = 40
       },
-      [4] = T.RT_48
+      [4] = T.RT_47
     },
     TaskId = 1020323
   },
@@ -36932,7 +38451,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 1029901,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
@@ -36944,7 +38463,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 1029902,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
@@ -36955,15 +38474,15 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_157,
+        DamageTag = T.RT_156,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 10
       },
-      [2] = T.RT_127,
-      [3] = T.RT_128,
-      [4] = T.RT_158,
-      [5] = T.RT_159
+      [2] = T.RT_126,
+      [3] = T.RT_127,
+      [4] = T.RT_157,
+      [5] = T.RT_158
     },
     TaskId = 1029903
   },
@@ -36972,15 +38491,15 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_157,
+        DamageTag = T.RT_156,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 17
       },
-      [2] = T.RT_127,
-      [3] = T.RT_128,
-      [4] = T.RT_158,
-      [5] = T.RT_159
+      [2] = T.RT_126,
+      [3] = T.RT_127,
+      [4] = T.RT_157,
+      [5] = T.RT_158
     },
     TaskId = 1029904
   },
@@ -36997,11 +38516,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_52,
-      [2] = T.RT_160,
-      [3] = T.RT_142,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [1] = T.RT_51,
+      [2] = T.RT_159,
+      [3] = T.RT_141,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030111
   },
@@ -37011,11 +38530,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_45,
-      [2] = T.RT_162,
-      [3] = T.RT_163,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [1] = T.RT_44,
+      [2] = T.RT_161,
+      [3] = T.RT_162,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030112
   },
@@ -37025,15 +38544,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_49,
-      [2] = T.RT_165,
+      [1] = T.RT_48,
+      [2] = T.RT_164,
       [3] = {
         CauseHit = "LightHit_100_F",
         Function = "CutToughness",
         Value = 30
       },
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030113
   },
@@ -37043,15 +38562,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_166,
-      [2] = T.RT_87,
+      [1] = T.RT_165,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY600Z600",
         Function = "CutToughness",
         Value = 85
       },
-      [4] = T.RT_161,
-      [5] = T.RT_58
+      [4] = T.RT_160,
+      [5] = T.RT_57
     },
     TaskId = 1030114
   },
@@ -37063,14 +38582,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 1.65
       },
-      [2] = T.RT_75,
-      [3] = T.RT_167,
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [2] = T.RT_74,
+      [3] = T.RT_166,
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1030121
   },
@@ -37082,22 +38601,22 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 3.58
       },
-      [2] = T.RT_61,
-      [3] = T.RT_169,
-      [4] = T.RT_170,
-      [5] = T.RT_77,
-      [6] = T.RT_58
+      [2] = T.RT_60,
+      [3] = T.RT_168,
+      [4] = T.RT_169,
+      [5] = T.RT_76,
+      [6] = T.RT_57
     },
     TaskId = 1030122
   },
   [1030131] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 1030131
   },
   [1030132] = {
@@ -37106,11 +38625,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_171,
-      [2] = T.RT_62,
-      [3] = T.RT_71,
-      [4] = T.RT_58,
-      [5] = T.RT_72
+      [1] = T.RT_170,
+      [2] = T.RT_61,
+      [3] = T.RT_70,
+      [4] = T.RT_57,
+      [5] = T.RT_71
     },
     TaskId = 1030132
   },
@@ -37122,13 +38641,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_73,
+        DamageTag = T.RT_72,
         Function = "Damage",
         Rate = 2.25
       },
       [2] = {
         Function = "PlayFX",
-        FxRotator = T.RT_172,
+        FxRotator = T.RT_171,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
@@ -37138,14 +38657,14 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 47
       },
-      [4] = T.RT_77,
-      [5] = T.RT_48
+      [4] = T.RT_76,
+      [5] = T.RT_47
     },
     TaskId = 1030141
   },
   [1030152] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_174,
+    TaskEffects = T.RT_173,
     TaskId = 1030152
   },
   [1030211] = {
@@ -37153,15 +38672,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_169,
+      [1] = T.RT_82,
+      [2] = T.RT_168,
       [3] = {
         CauseHit = "HitFly_XY400Z400_F",
         Function = "CutToughness",
         Value = 30
       },
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030211
   },
@@ -37170,15 +38689,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_169,
+      [1] = T.RT_82,
+      [2] = T.RT_168,
       [3] = {
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 35
       },
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030212
   },
@@ -37190,19 +38709,19 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 1030201,
         Function = "CreateSkillCreature",
-        Location = T.RT_31
+        Location = T.RT_30
       },
       [2] = {
         CreatureId = 1030202,
         Function = "CreateSkillCreature",
-        Location = T.RT_31,
-        Rotation = T.RT_147
+        Location = T.RT_30,
+        Rotation = T.RT_146
       },
       [3] = {
         CreatureId = 1030202,
         Function = "CreateSkillCreature",
-        Location = T.RT_31,
-        Rotation = T.RT_146
+        Location = T.RT_30,
+        Rotation = T.RT_145
       }
     },
     TaskId = 1030213
@@ -37212,15 +38731,15 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_169,
+      [1] = T.RT_82,
+      [2] = T.RT_168,
       [3] = {
         CauseHit = "HitFly_XY400Z300_F",
         Function = "CutToughness",
         Value = 70
       },
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030214
   },
@@ -37228,8 +38747,8 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_83,
-      [2] = T.RT_87,
+      [1] = T.RT_82,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY200Z100",
         Function = "CutToughness",
@@ -37284,7 +38803,7 @@ return ReadOnly("SkillEffects", {
         FunctionName = "EndGrab",
         PassiveEffectId = 1030202
       },
-      [2] = T.RT_175,
+      [2] = T.RT_174,
       [3] = {
         CreatureId = 1030222,
         Function = "RemoveSkillCreature"
@@ -37312,18 +38831,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 6.35
       },
-      [2] = T.RT_61,
-      [3] = T.RT_169,
+      [2] = T.RT_60,
+      [3] = T.RT_168,
       [4] = {
         CauseHit = "HitFly_XY800Z400",
         Function = "CutToughness",
         Value = 62
       },
-      [5] = T.RT_175,
+      [5] = T.RT_174,
       [6] = {
         Function = "PlaySE",
         MeleeHitLevel = "heavy",
@@ -37348,7 +38867,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 1.65
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "LightHit_80",
         Function = "CutToughness",
@@ -37369,11 +38888,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 1.65
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY800Z400",
         Function = "CutToughness",
@@ -37388,11 +38907,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_52,
-      [2] = T.RT_160,
-      [3] = T.RT_176,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [1] = T.RT_51,
+      [2] = T.RT_159,
+      [3] = T.RT_175,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030311
   },
@@ -37402,11 +38921,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small180",
     TaskEffects = {
-      [1] = T.RT_49,
-      [2] = T.RT_162,
-      [3] = T.RT_132,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [1] = T.RT_48,
+      [2] = T.RT_161,
+      [3] = T.RT_131,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030312
   },
@@ -37418,14 +38937,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 2.1
       },
-      [2] = T.RT_165,
-      [3] = T.RT_177,
-      [4] = T.RT_161,
-      [5] = T.RT_48
+      [2] = T.RT_164,
+      [3] = T.RT_176,
+      [4] = T.RT_160,
+      [5] = T.RT_47
     },
     TaskId = 1030313
   },
@@ -37437,18 +38956,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 10.2
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY500Z300",
         Function = "CutToughness",
         Value = 80
       },
-      [4] = T.RT_161,
-      [5] = T.RT_58
+      [4] = T.RT_160,
+      [5] = T.RT_57
     },
     TaskId = 1030314
   },
@@ -37460,11 +38979,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 5.66
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY500Z300",
         Function = "CutToughness",
@@ -37476,7 +38995,7 @@ return ReadOnly("SkillEffects", {
         Duration = 0.13,
         Function = "HitStop"
       },
-      [5] = T.RT_58
+      [5] = T.RT_57
     },
     TaskId = 1030321
   },
@@ -37498,10 +39017,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_178,
-      [2] = T.RT_87,
-      [3] = T.RT_135,
-      [4] = T.RT_179
+      [1] = T.RT_177,
+      [2] = T.RT_86,
+      [3] = T.RT_134,
+      [4] = T.RT_178
     },
     TaskId = 1040111
   },
@@ -37511,10 +39030,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_134,
-      [2] = T.RT_87,
-      [3] = T.RT_142,
-      [4] = T.RT_179
+      [1] = T.RT_133,
+      [2] = T.RT_86,
+      [3] = T.RT_141,
+      [4] = T.RT_178
     },
     TaskId = 1040112
   },
@@ -37526,20 +39045,20 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 1.14
       },
-      [2] = T.RT_87,
-      [3] = T.RT_136,
-      [4] = T.RT_161,
+      [2] = T.RT_86,
+      [3] = T.RT_135,
+      [4] = T.RT_160,
       [5] = {
         FXId = 1040101,
         Function = "PlayFX",
         IsAttached = false,
         IsEffectCreature = true
       },
-      [6] = T.RT_180
+      [6] = T.RT_179
     },
     TaskId = 1040113
   },
@@ -37551,17 +39070,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 1.29
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY500Z300_F",
         Function = "CutToughness",
         Value = 20
       },
-      [4] = T.RT_180
+      [4] = T.RT_179
     },
     TaskId = 1040114
   },
@@ -37573,13 +39092,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 0.3
       },
-      [2] = T.RT_181,
-      [3] = T.RT_182,
-      [4] = T.RT_183
+      [2] = T.RT_180,
+      [3] = T.RT_181,
+      [4] = T.RT_182
     },
     TaskId = 1040121
   },
@@ -37591,26 +39110,26 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 0.84
       },
-      [2] = T.RT_61,
-      [3] = T.RT_184,
+      [2] = T.RT_60,
+      [3] = T.RT_183,
       [4] = {
         CauseHit = "HitFly_XY500Z300_F",
         Function = "CutToughness",
         Value = 40
       },
-      [5] = T.RT_77,
-      [6] = T.RT_58
+      [5] = T.RT_76,
+      [6] = T.RT_57
     },
     TaskId = 1040122
   },
   [1040131] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 1040131
   },
   [1040132] = {
@@ -37619,11 +39138,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_70,
-      [2] = T.RT_62,
-      [3] = T.RT_71,
-      [4] = T.RT_72,
-      [5] = T.RT_58
+      [1] = T.RT_69,
+      [2] = T.RT_61,
+      [3] = T.RT_70,
+      [4] = T.RT_71,
+      [5] = T.RT_57
     },
     TaskId = 1040132
   },
@@ -37635,14 +39154,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_73,
+        DamageTag = T.RT_72,
         Function = "Damage",
         Rate = 1.1
       },
-      [2] = T.RT_87,
-      [3] = T.RT_185,
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [2] = T.RT_86,
+      [3] = T.RT_184,
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1040141
   },
@@ -37652,11 +39171,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_186,
-      [2] = T.RT_87,
-      [3] = T.RT_84,
-      [4] = T.RT_64,
-      [5] = T.RT_179
+      [1] = T.RT_185,
+      [2] = T.RT_86,
+      [3] = T.RT_83,
+      [4] = T.RT_63,
+      [5] = T.RT_178
     },
     TaskId = 1040211
   },
@@ -37666,11 +39185,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_166,
-      [2] = T.RT_87,
-      [3] = T.RT_136,
-      [4] = T.RT_64,
-      [5] = T.RT_179
+      [1] = T.RT_165,
+      [2] = T.RT_86,
+      [3] = T.RT_135,
+      [4] = T.RT_63,
+      [5] = T.RT_178
     },
     TaskId = 1040212
   },
@@ -37680,10 +39199,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_186,
-      [2] = T.RT_87,
-      [3] = T.RT_84,
-      [4] = T.RT_179
+      [1] = T.RT_185,
+      [2] = T.RT_86,
+      [3] = T.RT_83,
+      [4] = T.RT_178
     },
     TaskId = 1040213
   },
@@ -37693,10 +39212,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_55,
-      [2] = T.RT_87,
-      [3] = T.RT_177,
-      [4] = T.RT_180
+      [1] = T.RT_54,
+      [2] = T.RT_86,
+      [3] = T.RT_176,
+      [4] = T.RT_179
     },
     TaskId = 1040214
   },
@@ -37707,10 +39226,10 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 1040222,
         Function = "CreateSkillCreature",
-        Location = T.RT_187,
-        Rotation = T.RT_188
+        Location = T.RT_186,
+        Rotation = T.RT_187
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1040221
   },
@@ -37721,25 +39240,25 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 2.15
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY200Z300",
         Function = "CutToughness",
         Value = 28
       },
-      [4] = T.RT_179,
-      [5] = T.RT_189
+      [4] = T.RT_178,
+      [5] = T.RT_188
     },
     TaskId = 1040222
   },
   [1040223] = {
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_189
+      [1] = T.RT_188
     },
     TaskId = 1040223
   },
@@ -37758,15 +39277,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_190,
-      [2] = T.RT_87,
+      [1] = T.RT_189,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY200Z300_F",
         Function = "CutToughness",
         Value = 66
       },
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1040242
   },
@@ -37789,7 +39308,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 1040321,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1040321
   },
@@ -37810,11 +39329,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 4.12
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY800Z400",
         Function = "CutToughness",
@@ -37845,17 +39364,17 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_52,
+      [1] = T.RT_51,
       [2] = {
         Function = "PlayFX",
-        FxRotator = T.RT_53,
+        FxRotator = T.RT_52,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_86,
-      [4] = T.RT_47,
-      [5] = T.RT_48
+      [3] = T.RT_85,
+      [4] = T.RT_46,
+      [5] = T.RT_47
     },
     TaskId = 1050111
   },
@@ -37865,7 +39384,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_49,
+      [1] = T.RT_48,
       [2] = {
         Function = "PlayFX",
         FxRotator = {
@@ -37877,9 +39396,9 @@ return ReadOnly("SkillEffects", {
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
       },
-      [3] = T.RT_192,
-      [4] = T.RT_51,
-      [5] = T.RT_48
+      [3] = T.RT_191,
+      [4] = T.RT_50,
+      [5] = T.RT_47
     },
     TaskId = 1050112
   },
@@ -37891,17 +39410,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 1.8
       },
-      [2] = T.RT_75,
+      [2] = T.RT_74,
       [3] = {
         CauseHit = "HitFly_XY400Z500_F",
         Function = "CutToughness",
         Value = 35
       },
-      [4] = T.RT_48
+      [4] = T.RT_47
     },
     TaskId = 1050113
   },
@@ -37911,10 +39430,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_49,
+      [1] = T.RT_48,
       [2] = {
         Function = "PlayFX",
-        FxRotator = T.RT_193,
+        FxRotator = T.RT_192,
         IsFaceToChar = true,
         MaxHitFXNum = 3,
         WeaponFXGroupName = "Hit"
@@ -37924,8 +39443,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 35
       },
-      [4] = T.RT_57,
-      [5] = T.RT_58
+      [4] = T.RT_56,
+      [5] = T.RT_57
     },
     TaskId = 1050114
   },
@@ -37937,7 +39456,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 1050121,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1050121
   },
@@ -37948,14 +39467,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 0.535
       },
-      [2] = T.RT_87,
-      [3] = T.RT_185,
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [2] = T.RT_86,
+      [3] = T.RT_184,
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1050122
   },
@@ -37965,11 +39484,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Rectangle_Middle",
     TaskEffects = {
-      [1] = T.RT_194,
-      [2] = T.RT_38,
-      [3] = T.RT_195,
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [1] = T.RT_193,
+      [2] = T.RT_37,
+      [3] = T.RT_194,
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1050123
   },
@@ -37981,7 +39500,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.2,
         Function = "Damage",
         Rate = 1
@@ -38021,7 +39540,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.4,
         Function = "Damage",
         Rate = 1
@@ -38061,7 +39580,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.6,
         Function = "Damage",
         Rate = 1
@@ -38101,7 +39620,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.8,
         Function = "Damage",
         Rate = 1
@@ -38141,7 +39660,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 1.0,
         Function = "Damage",
         Rate = 1
@@ -38181,7 +39700,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 1.2,
         Function = "Damage",
         Rate = 1
@@ -38222,7 +39741,7 @@ return ReadOnly("SkillEffects", {
   [1050131] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 1050131
   },
   [1050132] = {
@@ -38233,14 +39752,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_69,
+        DamageTag = T.RT_68,
         Function = "Damage",
         Rate = 1.55
       },
-      [2] = T.RT_87,
-      [3] = T.RT_71,
-      [4] = T.RT_58,
-      [5] = T.RT_72
+      [2] = T.RT_86,
+      [3] = T.RT_70,
+      [4] = T.RT_57,
+      [5] = T.RT_71
     },
     TaskId = 1050132
   },
@@ -38252,14 +39771,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_73,
+        DamageTag = T.RT_72,
         Function = "Damage",
         Rate = 1.55
       },
-      [2] = T.RT_87,
-      [3] = T.RT_76,
-      [4] = T.RT_77,
-      [5] = T.RT_48
+      [2] = T.RT_86,
+      [3] = T.RT_75,
+      [4] = T.RT_76,
+      [5] = T.RT_47
     },
     TaskId = 1050141
   },
@@ -38271,7 +39790,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 1050221,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1050221
   },
@@ -38292,17 +39811,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 4.96
       },
-      [2] = T.RT_149,
+      [2] = T.RT_148,
       [3] = {
         CauseHit = "HitFly_XY800Z400",
         Function = "CutToughness",
         Value = 36
       },
-      [4] = T.RT_48
+      [4] = T.RT_47
     },
     TaskId = 1050223
   },
@@ -38312,14 +39831,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_194,
-      [2] = T.RT_149,
+      [1] = T.RT_193,
+      [2] = T.RT_148,
       [3] = {
         CauseHit = "LightHit_50_F",
         Function = "CutToughness",
         Value = 10
       },
-      [4] = T.RT_48
+      [4] = T.RT_47
     },
     TaskId = 1050224
   },
@@ -38329,10 +39848,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_178,
-      [2] = T.RT_87,
-      [3] = T.RT_176,
-      [4] = T.RT_48
+      [1] = T.RT_177,
+      [2] = T.RT_86,
+      [3] = T.RT_175,
+      [4] = T.RT_47
     },
     TaskId = 1060111
   },
@@ -38344,13 +39863,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 0.9
       },
-      [2] = T.RT_87,
-      [3] = T.RT_84,
-      [4] = T.RT_48
+      [2] = T.RT_86,
+      [3] = T.RT_83,
+      [4] = T.RT_47
     },
     TaskId = 1060112
   },
@@ -38360,14 +39879,14 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_52,
-      [2] = T.RT_87,
+      [1] = T.RT_51,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "LightHit_50_F",
         Function = "CutToughness",
         Value = 25
       },
-      [4] = T.RT_48
+      [4] = T.RT_47
     },
     TaskId = 1060113
   },
@@ -38379,7 +39898,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 2.55
       },
@@ -38399,8 +39918,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 50
       },
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1060114
   },
@@ -38410,11 +39929,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Char_Cylinder_Small240",
     TaskEffects = {
-      [1] = T.RT_45,
-      [2] = T.RT_87,
-      [3] = T.RT_163,
-      [4] = T.RT_64,
-      [5] = T.RT_58
+      [1] = T.RT_44,
+      [2] = T.RT_86,
+      [3] = T.RT_162,
+      [4] = T.RT_63,
+      [5] = T.RT_57
     },
     TaskId = 1060115
   },
@@ -38427,9 +39946,9 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 1060121,
         Function = "CreateSkillCreature",
-        Location = T.RT_152
+        Location = T.RT_151
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1060120
   },
@@ -38440,19 +39959,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 0.18
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY200Z300_F",
         Delay = 0.05,
         Function = "CutToughness",
         Value = 8
       },
-      [4] = T.RT_64,
-      [5] = T.RT_48,
+      [4] = T.RT_63,
+      [5] = T.RT_47,
       [6] = {
         FXId = 1010121,
         Function = "PlayFX",
@@ -38468,7 +39987,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.045,
         Function = "Damage",
         Rate = 0.18
@@ -38514,7 +40033,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.112,
         Function = "Damage",
         Rate = 0.18
@@ -38560,7 +40079,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.165,
         Function = "Damage",
         Rate = 0.18
@@ -38606,7 +40125,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.229,
         Function = "Damage",
         Rate = 0.18
@@ -38652,7 +40171,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.284,
         Function = "Damage",
         Rate = 0.18
@@ -38698,7 +40217,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.342,
         Function = "Damage",
         Rate = 0.18
@@ -38744,7 +40263,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.365,
         Function = "Damage",
         Rate = 0.18
@@ -38790,12 +40309,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.441,
         Function = "Damage",
         Rate = 0.7
       },
-      [2] = T.RT_61,
+      [2] = T.RT_60,
       [3] = {
         Delay = 0.441,
         Function = "PlayFX",
@@ -38833,7 +40352,7 @@ return ReadOnly("SkillEffects", {
   [1060131] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_68,
+    TaskEffects = T.RT_67,
     TaskId = 1060131
   },
   [1060132] = {
@@ -38842,11 +40361,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle",
     TaskEffects = {
-      [1] = T.RT_171,
-      [2] = T.RT_87,
-      [3] = T.RT_71,
-      [4] = T.RT_58,
-      [5] = T.RT_72
+      [1] = T.RT_170,
+      [2] = T.RT_86,
+      [3] = T.RT_70,
+      [4] = T.RT_57,
+      [5] = T.RT_71
     },
     TaskId = 1060132
   },
@@ -38858,14 +40377,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_73,
+        DamageTag = T.RT_72,
         Function = "Damage",
         Rate = 1.55
       },
-      [2] = T.RT_87,
-      [3] = T.RT_76,
-      [4] = T.RT_77,
-      [5] = T.RT_48
+      [2] = T.RT_86,
+      [3] = T.RT_75,
+      [4] = T.RT_76,
+      [5] = T.RT_47
     },
     TaskId = 1060141
   },
@@ -38875,9 +40394,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Char_Cylinder_Middle240",
     TaskEffects = {
-      [1] = T.RT_134,
-      [2] = T.RT_87,
-      [3] = T.RT_196,
+      [1] = T.RT_133,
+      [2] = T.RT_86,
+      [3] = T.RT_195,
       [4] = {
         Function = "PlaySE",
         MeleeHitLevel = "Normal",
@@ -38894,12 +40413,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_44,
+        DamageTag = T.RT_43,
         Function = "Damage",
         Rate = 1.1
       },
-      [2] = T.RT_87,
-      [3] = T.RT_182,
+      [2] = T.RT_86,
+      [3] = T.RT_181,
       [4] = {Function = "PlaySE", SEId = 120}
     },
     TaskId = 1060212
@@ -38913,9 +40432,9 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 1060221,
         Function = "CreateSkillCreature",
-        Location = T.RT_152
+        Location = T.RT_151
       },
-      [2] = T.RT_61
+      [2] = T.RT_60
     },
     TaskId = 1060220
   },
@@ -38927,18 +40446,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 0.64
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "HitFly_XY200Z500_F",
         Function = "CutToughness",
         Value = 6
       },
-      [4] = T.RT_64,
-      [5] = T.RT_48
+      [4] = T.RT_63,
+      [5] = T.RT_47
     },
     TaskId = 1060221
   },
@@ -38949,7 +40468,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.845,
         Function = "Damage",
         Rate = 0.64
@@ -38995,7 +40514,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.895,
         Function = "Damage",
         Rate = 0.64
@@ -39041,7 +40560,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 0.957,
         Function = "Damage",
         Rate = 0.64
@@ -39087,7 +40606,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 1.042,
         Function = "Damage",
         Rate = 0.64
@@ -39133,7 +40652,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 1.107,
         Function = "Damage",
         Rate = 0.64
@@ -39179,7 +40698,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 1.192,
         Function = "Damage",
         Rate = 0.64
@@ -39225,7 +40744,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 1.267,
         Function = "Damage",
         Rate = 0.64
@@ -39271,12 +40790,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Delay = 1.392,
         Function = "Damage",
         Rate = 1.9
       },
-      [2] = T.RT_61,
+      [2] = T.RT_60,
       [3] = {
         Delay = 1.392,
         Function = "PlayFX",
@@ -39319,19 +40838,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Melee",
-        DamageTag = T.RT_60,
+        DamageTag = T.RT_59,
         Function = "Damage",
         Rate = 0.75
       },
-      [2] = T.RT_87,
+      [2] = T.RT_86,
       [3] = {
         CauseHit = "LightHit_150_F",
         Function = "CutToughness",
         Value = 5
       },
-      [4] = T.RT_64,
-      [5] = T.RT_38,
-      [6] = T.RT_48
+      [4] = T.RT_63,
+      [5] = T.RT_37,
+      [6] = T.RT_47
     },
     TaskId = 1060251
   },
@@ -39355,6 +40874,29 @@ return ReadOnly("SkillEffects", {
       [1] = {BuffId = 1060202, Function = "RemoveBuff"}
     },
     TaskId = 1060253
+  },
+  [1069911] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "AddBullet",
+        TotalBullet = 1,
+        Value = "$Source:GetInt('Katana10699Bullet')$"
+      },
+      [2] = T.RT_129
+    },
+    TaskId = 1069911
+  },
+  [1069912] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        Function = "SpawnDrop",
+        UnitId = 1003,
+        UnitType = "Drop"
+      }
+    },
+    TaskId = 1069912
   },
   [1502001] = {
     TargetFilter = "Self",
@@ -39384,38 +40926,38 @@ return ReadOnly("SkillEffects", {
   [1532001] = {
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_333,
+      [1] = T.RT_373,
       [2] = {
         CauseHit = "LightHit_150_F",
         Delay = 0.1,
         Function = "CutToughness",
         Value = 15
       },
-      [3] = T.RT_334,
+      [3] = T.RT_374,
       [4] = {
         FXId = 15321,
         Function = "PlayFX",
         IsAttached = true
       },
-      [5] = T.RT_47,
-      [6] = T.RT_335
+      [5] = T.RT_46,
+      [6] = T.RT_375
     },
     TaskId = 1532001
   },
   [1532002] = {
     TargetFilter = "Char_Cylinder_Small",
     TaskEffects = {
-      [1] = T.RT_333,
+      [1] = T.RT_373,
       [2] = {
         CauseHit = "LightHit_100",
         Delay = 0.1,
         Function = "CutToughness",
         Value = 15
       },
-      [3] = T.RT_334,
+      [3] = T.RT_374,
       [4] = {FXId = 15322, Function = "PlayFX"},
-      [5] = T.RT_47,
-      [6] = T.RT_335
+      [5] = T.RT_46,
+      [6] = T.RT_375
     },
     TaskId = 1532002
   },
@@ -39428,14 +40970,10 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2010111,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = {
-          0,
-          0,
-          10
-        }
+        Location = T.RT_410
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
+      [2] = T.RT_71,
+      [3] = T.RT_95,
       [4] = {
         FXId = 2010101,
         Function = "PlayFX",
@@ -39448,11 +40986,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_366,
+      [1] = T.RT_411,
       [2] = {FXId = 2010121, Function = "PlayFX"},
-      [3] = T.RT_367,
+      [3] = T.RT_412,
       [4] = {Function = "PlaySE", SEId = 2010106},
-      [5] = T.RT_251
+      [5] = T.RT_272
     },
     TaskId = 2010112
   },
@@ -39465,7 +41003,7 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_72,
+      [2] = T.RT_71,
       [3] = {
         Function = "PlaySE",
         SEId = 2010105,
@@ -39479,17 +41017,13 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_368,
+      [1] = T.RT_413,
       [2] = {FXId = 2010122, Function = "PlayFX"},
-      [3] = {
-        CauseHit = "HitFly_Force_Common",
-        Function = "CutToughness",
-        Value = 20
-      },
-      [4] = T.RT_72,
-      [5] = T.RT_369,
-      [6] = T.RT_370,
-      [7] = T.RT_371
+      [3] = T.RT_414,
+      [4] = T.RT_71,
+      [5] = T.RT_415,
+      [6] = T.RT_416,
+      [7] = T.RT_417
     },
     TaskId = 2010114,
     UseWeaponGradeLevel = true
@@ -39499,18 +41033,18 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_368,
+      [1] = T.RT_413,
       [2] = {
         FXId = 2010122,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_372,
-      [4] = T.RT_72,
-      [5] = T.RT_369,
-      [6] = T.RT_370,
-      [7] = T.RT_371
+      [3] = T.RT_418,
+      [4] = T.RT_71,
+      [5] = T.RT_415,
+      [6] = T.RT_416,
+      [7] = T.RT_417
     },
     TaskId = 2010115,
     UseWeaponGradeLevel = true
@@ -39535,9 +41069,9 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2010121,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = T.RT_373
+        Location = T.RT_419
       },
-      [2] = T.RT_72,
+      [2] = T.RT_71,
       [3] = {
         FXId = 2010102,
         Function = "PlayFX",
@@ -39549,7 +41083,7 @@ return ReadOnly("SkillEffects", {
   [2010121] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2010121
   },
   [2010411] = {
@@ -39562,8 +41096,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
+      [2] = T.RT_71,
+      [3] = T.RT_95,
       [4] = {
         FXId = 2010404,
         Function = "PlayFX",
@@ -39578,17 +41112,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.07
       },
-      [2] = T.RT_376,
+      [2] = T.RT_422,
       [3] = {
         CauseHit = "HeavyHit_120",
         Function = "CutToughness",
         Value = 2
       },
-      [4] = T.RT_251
+      [4] = T.RT_272
     },
     TaskId = 2010412
   },
@@ -39601,8 +41135,8 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_256,
-      [3] = T.RT_257
+      [2] = T.RT_277,
+      [3] = T.RT_278
     },
     TaskId = 2010413
   },
@@ -39620,7 +41154,7 @@ return ReadOnly("SkillEffects", {
   [2010415] = {
     TargetFilter = "Char_Pistol_20104",
     TaskEffects = {
-      [1] = T.RT_377,
+      [1] = T.RT_423,
       [2] = {
         BossValue = 4,
         CauseHit = "HitFly_XY0Z800",
@@ -39644,7 +41178,7 @@ return ReadOnly("SkillEffects", {
   [2010417] = {
     TargetFilter = "Char_Pistol_20104",
     TaskEffects = {
-      [1] = T.RT_377,
+      [1] = T.RT_423,
       [2] = {
         BossValue = 4,
         CauseHit = "HitDown02",
@@ -39658,8 +41192,146 @@ return ReadOnly("SkillEffects", {
   [2010421] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2010421
+  },
+  [2010511] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 2010511,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = T.RT_410
+      },
+      [2] = T.RT_71,
+      [3] = T.RT_95,
+      [4] = {
+        FXId = 2010501,
+        Function = "PlayFX",
+        IsAttached = true
+      }
+    },
+    TaskId = 2010511
+  },
+  [2010512] = {
+    HatredIncrement = 40,
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_411,
+      [2] = {FXId = 2010521, Function = "PlayFX"},
+      [3] = T.RT_412,
+      [4] = {Function = "PlaySE", SEId = 2010504},
+      [5] = T.RT_272
+    },
+    TaskId = 2010512
+  },
+  [2010513] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        FXId = 2010521,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true
+      },
+      [2] = T.RT_71,
+      [3] = {
+        Function = "PlaySE",
+        SEId = 2010504,
+        SceneSe = true
+      }
+    },
+    TaskId = 2010513
+  },
+  [2010514] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = {
+      [1] = T.RT_413,
+      [2] = {FXId = 2010522, Function = "PlayFX"},
+      [3] = T.RT_414,
+      [4] = T.RT_71,
+      [5] = T.RT_424,
+      [6] = T.RT_416,
+      [7] = T.RT_425
+    },
+    TaskId = 2010514,
+    UseWeaponGradeLevel = true
+  },
+  [2010515] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = {
+      [1] = T.RT_413,
+      [2] = {
+        FXId = 2010522,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true
+      },
+      [3] = T.RT_418,
+      [4] = T.RT_71,
+      [5] = T.RT_424,
+      [6] = T.RT_416,
+      [7] = T.RT_425
+    },
+    TaskId = 2010515,
+    UseWeaponGradeLevel = true
+  },
+  [2010516] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        Condition = 1003,
+        Function = "ExecutePassiveFunction",
+        FunctionName = "ShootJudge",
+        PassiveEffectId = 20105
+      }
+    },
+    TaskId = 2010516
+  },
+  [2010517] = {
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 2010521,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = T.RT_419
+      },
+      [2] = T.RT_71,
+      [3] = {
+        FXId = 2010502,
+        Function = "PlayFX",
+        IsAttached = true
+      }
+    },
+    TaskId = 2010517
+  },
+  [2010521] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = T.RT_130,
+    TaskId = 2010521
+  },
+  [2010531] = {
+    TargetFilter = "AlmostAllFrd",
+    TaskEffects = {
+      [1] = {
+        BuffId = 20105,
+        Function = "AddBuff",
+        LastTime = "#1"
+      }
+    },
+    TaskId = 2010531,
+    UseWeaponGradeLevel = true
   },
   [2019911] = {
     NotifyName = T.RT_2,
@@ -39671,8 +41343,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
+      [2] = T.RT_71,
+      [3] = T.RT_95,
       [4] = {
         FXId = 2019901,
         Function = "PlayFX",
@@ -39685,22 +41357,22 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_366,
-      [2] = T.RT_376,
-      [3] = T.RT_367,
-      [4] = T.RT_251
+      [1] = T.RT_411,
+      [2] = T.RT_422,
+      [3] = T.RT_412,
+      [4] = T.RT_272
     },
     TaskId = 2019912
   },
   [2019913] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_393,
+    TaskEffects = T.RT_442,
     TaskId = 2019913
   },
   [2019921] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2019921
   },
   [2020111] = {
@@ -39713,8 +41385,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2020111
   },
@@ -39728,9 +41400,9 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
-      [4] = T.RT_394
+      [2] = T.RT_71,
+      [3] = T.RT_95,
+      [4] = T.RT_443
     },
     TaskId = 2020112
   },
@@ -39738,22 +41410,22 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_395,
-      [2] = T.RT_376,
-      [3] = T.RT_396,
-      [4] = T.RT_251
+      [1] = T.RT_444,
+      [2] = T.RT_422,
+      [3] = T.RT_445,
+      [4] = T.RT_272
     },
     TaskId = 2020113
   },
   [2020114] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_393,
+    TaskEffects = T.RT_442,
     TaskId = 2020114
   },
   [2020121] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2020121
   },
   [2020311] = {
@@ -39766,8 +41438,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2020311
   },
@@ -39781,27 +41453,27 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
-      [4] = T.RT_394
+      [2] = T.RT_71,
+      [3] = T.RT_95,
+      [4] = T.RT_443
     },
     TaskId = 2020312
   },
   [2020313] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_397,
+    TaskEffects = T.RT_446,
     TaskId = 2020313
   },
   [2020314] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_399,
+    TaskEffects = T.RT_448,
     TaskId = 2020314
   },
   [2020321] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2020321
   },
   [2020711] = {
@@ -39814,8 +41486,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2020711
   },
@@ -39829,9 +41501,9 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
-      [4] = T.RT_394
+      [2] = T.RT_71,
+      [3] = T.RT_95,
+      [4] = T.RT_443
     },
     TaskId = 2020712
   },
@@ -39841,12 +41513,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.021
       },
-      [2] = T.RT_191,
-      [3] = T.RT_400,
+      [2] = T.RT_190,
+      [3] = T.RT_449,
       [4] = {Function = "PlaySE", SEId = 2020701},
       [5] = {Function = "PlaySE", SEId = 2020702}
     },
@@ -39855,7 +41527,7 @@ return ReadOnly("SkillEffects", {
   [2020714] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_398,
+      [1] = T.RT_447,
       [2] = {
         Function = "PlaySE",
         SEId = 2020701,
@@ -39867,7 +41539,7 @@ return ReadOnly("SkillEffects", {
   [2020721] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2020721
   },
   [2029911] = {
@@ -39880,8 +41552,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2029911
   },
@@ -39895,21 +41567,21 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
-      [4] = T.RT_394
+      [2] = T.RT_71,
+      [3] = T.RT_95,
+      [4] = T.RT_443
     },
     TaskId = 2029912
   },
   [2029913] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_397,
+    TaskEffects = T.RT_446,
     TaskId = 2029913
   },
   [2029914] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_399,
+    TaskEffects = T.RT_448,
     TaskId = 2029914
   },
   [2029921] = {
@@ -39918,9 +41590,9 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 2029913,
         Function = "CreateSkillCreature",
-        Location = T.RT_401
+        Location = T.RT_450
       },
-      [2] = T.RT_72
+      [2] = T.RT_71
     },
     TaskId = 2029921
   },
@@ -39930,9 +41602,9 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 2029913,
         Function = "CreateSkillCreature",
-        Location = T.RT_402
+        Location = T.RT_451
       },
-      [2] = T.RT_72
+      [2] = T.RT_71
     },
     TaskId = 2029922
   },
@@ -39942,12 +41614,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 5
       },
-      [2] = T.RT_396
+      [2] = T.RT_445
     },
     TaskId = 2029931
   },
@@ -39966,7 +41638,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 5
       },
-      [2] = T.RT_396
+      [2] = T.RT_445
     },
     TaskId = 2029932
   },
@@ -39990,10 +41662,10 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2030111,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = T.RT_93
+        Location = T.RT_92
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2030111
   },
@@ -40002,16 +41674,16 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_404,
+      [1] = T.RT_453,
       [2] = {
         FXId = 2030102,
         Function = "PlayFX",
         Overlap = true,
-        RandomRotation = T.RT_209
+        RandomRotation = T.RT_208
       },
-      [3] = T.RT_405,
-      [4] = T.RT_189,
-      [5] = T.RT_406
+      [3] = T.RT_454,
+      [4] = T.RT_188,
+      [5] = T.RT_455
     },
     TaskId = 2030112
   },
@@ -40020,30 +41692,30 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_404,
+      [1] = T.RT_453,
       [2] = {
         FXId = 2030102,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true,
-        RandomRotation = T.RT_129
+        RandomRotation = T.RT_128
       },
-      [3] = T.RT_405,
-      [4] = T.RT_189,
-      [5] = T.RT_406
+      [3] = T.RT_454,
+      [4] = T.RT_188,
+      [5] = T.RT_455
     },
     TaskId = 2030113
   },
   [2030114] = {
     ExtraBPFilter = "Common_CreatorFilter",
     TargetFilter = "Char_Sphere_Small_Frd",
-    TaskEffects = T.RT_407,
+    TaskEffects = T.RT_456,
     TaskId = 2030114
   },
   [2030121] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_409,
+    TaskEffects = T.RT_458,
     TaskId = 2030121
   },
   [2030211] = {
@@ -40055,10 +41727,10 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2030211,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = T.RT_93
+        Location = T.RT_92
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2030211
   },
@@ -40067,17 +41739,17 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_410,
+      [1] = T.RT_459,
       [2] = {
         FXId = 2030201,
         Function = "PlayFX",
-        Rotation = T.RT_74
+        Rotation = T.RT_73
       },
-      [3] = T.RT_411,
-      [4] = T.RT_189,
-      [5] = T.RT_412,
-      [6] = T.RT_406,
-      [7] = T.RT_413
+      [3] = T.RT_460,
+      [4] = T.RT_188,
+      [5] = T.RT_461,
+      [6] = T.RT_455,
+      [7] = T.RT_462
     },
     TaskId = 2030212
   },
@@ -40086,35 +41758,35 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_410,
+      [1] = T.RT_459,
       [2] = {
         FXId = 2030201,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_411,
-      [4] = T.RT_189,
-      [5] = T.RT_406,
-      [6] = T.RT_413
+      [3] = T.RT_460,
+      [4] = T.RT_188,
+      [5] = T.RT_455,
+      [6] = T.RT_462
     },
     TaskId = 2030213
   },
   [2030214] = {
     ExtraBPFilter = "Common_CreatorFilter",
     TargetFilter = "Char_Sphere_Small_Frd",
-    TaskEffects = T.RT_407,
+    TaskEffects = T.RT_456,
     TaskId = 2030214
   },
   [2030215] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_419,
-      [2] = T.RT_419,
-      [3] = T.RT_419,
-      [4] = T.RT_420,
-      [5] = T.RT_420,
-      [6] = T.RT_420
+      [1] = T.RT_468,
+      [2] = T.RT_468,
+      [3] = T.RT_468,
+      [4] = T.RT_469,
+      [5] = T.RT_469,
+      [6] = T.RT_469
     },
     TaskId = 2030215
   },
@@ -40122,11 +41794,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_421,
+      [1] = T.RT_470,
       [2] = {FXId = 2030202, Function = "PlayFX"},
-      [3] = T.RT_422,
-      [4] = T.RT_189,
-      [5] = T.RT_412,
+      [3] = T.RT_471,
+      [4] = T.RT_188,
+      [5] = T.RT_461,
       [6] = {
         Function = "PlaySE",
         SEId = 2030203,
@@ -40138,7 +41810,7 @@ return ReadOnly("SkillEffects", {
   [2030221] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2030221
   },
   [2030311] = {
@@ -40150,10 +41822,10 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2030311,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = T.RT_93
+        Location = T.RT_92
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2030311
   },
@@ -40162,17 +41834,17 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_423,
+      [1] = T.RT_472,
       [2] = {
         FXId = 2030301,
         Function = "PlayFX",
         Overlap = true,
-        RandomRotation = T.RT_209
+        RandomRotation = T.RT_208
       },
-      [3] = T.RT_424,
-      [4] = T.RT_425,
-      [5] = T.RT_426,
-      [6] = T.RT_427
+      [3] = T.RT_473,
+      [4] = T.RT_474,
+      [5] = T.RT_475,
+      [6] = T.RT_476
     },
     TaskId = 2030312
   },
@@ -40181,18 +41853,18 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_423,
+      [1] = T.RT_472,
       [2] = {
         FXId = 2030301,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true,
-        RandomRotation = T.RT_129
+        RandomRotation = T.RT_128
       },
-      [3] = T.RT_424,
-      [4] = T.RT_425,
-      [5] = T.RT_426,
-      [6] = T.RT_427
+      [3] = T.RT_473,
+      [4] = T.RT_474,
+      [5] = T.RT_475,
+      [6] = T.RT_476
     },
     TaskId = 2030313
   },
@@ -40200,69 +41872,83 @@ return ReadOnly("SkillEffects", {
     AttackRangeType = "Bullet",
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_432,
+    TaskEffects = T.RT_481,
     TaskId = 2030314
   },
   [2030315] = {
     AttackRangeType = "Bullet",
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_432,
+    TaskEffects = T.RT_481,
     TaskId = 2030315
   },
   [2030316] = {
     AttackRangeType = "Bullet",
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_432,
+    TaskEffects = T.RT_481,
     TaskId = 2030316
   },
   [2030317] = {
     AttackRangeType = "Bullet",
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_432,
+    TaskEffects = T.RT_481,
     TaskId = 2030317
   },
   [2030321] = {
+    DNASeasonAffixReplaceEffect = {
+      [2030301] = 2030341
+    },
     NotifyName = T.RT_9,
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = {
-        AimSkeletal = "hit1",
-        CreatureId = 2030312,
-        Direction = "Camera",
-        Function = "CreateSkillCreature",
-        Location = T.RT_93
-      },
-      [2] = T.RT_96,
-      [3] = T.RT_394,
-      [4] = T.RT_96
+      [1] = T.RT_482,
+      [2] = T.RT_95,
+      [3] = T.RT_443,
+      [4] = T.RT_95
     },
     TaskId = 2030321
   },
   [2030322] = {
+    DNASeasonAffixReplaceEffect = {
+      [2030301] = 2030342
+    },
     NotifyName = T.RT_12,
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = {
-        AimSkeletal = "hit1",
-        CreatureId = 2030313,
-        Direction = "Camera",
-        Function = "CreateSkillCreature",
-        Location = T.RT_93
-      },
-      [2] = T.RT_96,
-      [3] = T.RT_394,
-      [4] = T.RT_96
+      [1] = T.RT_483,
+      [2] = T.RT_95,
+      [3] = T.RT_443,
+      [4] = T.RT_95
     },
     TaskId = 2030322
   },
   [2030331] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2030331
+  },
+  [2030341] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = T.RT_482,
+      [2] = T.RT_95,
+      [3] = T.RT_95
+    },
+    TaskId = 2030341
+  },
+  [2030342] = {
+    NotifyName = T.RT_12,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = T.RT_483,
+      [2] = T.RT_95,
+      [3] = T.RT_95
+    },
+    TaskId = 2030342
   },
   [2030411] = {
     NotifyName = T.RT_2,
@@ -40273,8 +41959,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2030411
   },
@@ -40284,17 +41970,17 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2030403,
         Delay = 0.1,
         Function = "CreateSkillCreature",
-        Location = T.RT_207,
-        Rotation = T.RT_145
+        Location = T.RT_206,
+        Rotation = T.RT_144
       },
       [2] = {
         CreatureId = 2030403,
         Delay = 0.1,
         Function = "CreateSkillCreature",
-        Location = T.RT_207,
-        Rotation = T.RT_144
+        Location = T.RT_206,
+        Rotation = T.RT_143
       },
-      [3] = T.RT_72,
+      [3] = T.RT_71,
       [4] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -40308,11 +41994,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_421,
+      [1] = T.RT_470,
       [2] = {FXId = 2030403, Function = "PlayFX"},
-      [3] = T.RT_433,
-      [4] = T.RT_189,
-      [5] = T.RT_434
+      [3] = T.RT_484,
+      [4] = T.RT_188,
+      [5] = T.RT_485
     },
     TaskId = 2030413
   },
@@ -40323,14 +42009,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.04
       },
-      [2] = T.RT_433,
-      [3] = T.RT_189,
+      [2] = T.RT_484,
+      [3] = T.RT_188,
       [4] = {FXId = 2030401, Function = "PlayFX"},
-      [5] = T.RT_434
+      [5] = T.RT_485
     },
     TaskId = 2030414
   },
@@ -40341,21 +42027,21 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_403,
+        DamageTag = T.RT_452,
         Function = "Damage",
         Rate = 0.08
       },
       [2] = {FXId = 2030402, Function = "PlayFX"},
-      [3] = T.RT_433,
-      [4] = T.RT_189,
-      [5] = T.RT_434
+      [3] = T.RT_484,
+      [4] = T.RT_188,
+      [5] = T.RT_485
     },
     TaskId = 2030416
   },
   [2030421] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2030421
   },
   [2030511] = {
@@ -40368,8 +42054,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2030511
   },
@@ -40380,7 +42066,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.072
       },
@@ -40396,7 +42082,7 @@ return ReadOnly("SkillEffects", {
   },
   [2030513] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_393,
+    TaskEffects = T.RT_442,
     TaskId = 2030513
   },
   [2030514] = {
@@ -40407,13 +42093,13 @@ return ReadOnly("SkillEffects", {
         Function = "StartLoopShoot",
         LoopInterval = 0.35,
         LoopShootId = 20305,
-        SkillEffect = T.RT_435
+        SkillEffect = T.RT_486
       }
     },
     TaskId = 2030514
   },
   [2030515] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TaskEffects = {
       [1] = {
         Function = "EndLoopShoot",
@@ -40445,7 +42131,7 @@ return ReadOnly("SkillEffects", {
         Function = "UpdateLoopShoot",
         LoopInterval = 0.25,
         LoopShootId = 20305,
-        SkillEffect = T.RT_435
+        SkillEffect = T.RT_486
       }
     },
     TaskId = 2030517
@@ -40457,7 +42143,7 @@ return ReadOnly("SkillEffects", {
         Function = "UpdateLoopShoot",
         LoopInterval = 0.15,
         LoopShootId = 20305,
-        SkillEffect = T.RT_435
+        SkillEffect = T.RT_486
       }
     },
     TaskId = 2030518
@@ -40469,7 +42155,7 @@ return ReadOnly("SkillEffects", {
         Function = "UpdateLoopShoot",
         LoopInterval = 0.05,
         LoopShootId = 20305,
-        SkillEffect = T.RT_435
+        SkillEffect = T.RT_486
       }
     },
     TaskId = 2030519
@@ -40477,7 +42163,7 @@ return ReadOnly("SkillEffects", {
   [2030521] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2030521
   },
   [2030611] = {
@@ -40489,10 +42175,10 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2030611,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = T.RT_93
+        Location = T.RT_92
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2030611
   },
@@ -40501,16 +42187,16 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_404,
+      [1] = T.RT_453,
       [2] = {
         FXId = 2030602,
         Function = "PlayFX",
         Overlap = true,
-        RandomRotation = T.RT_209
+        RandomRotation = T.RT_208
       },
-      [3] = T.RT_405,
-      [4] = T.RT_189,
-      [5] = T.RT_406
+      [3] = T.RT_454,
+      [4] = T.RT_188,
+      [5] = T.RT_455
     },
     TaskId = 2030612
   },
@@ -40519,62 +42205,187 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_404,
+      [1] = T.RT_453,
       [2] = {
         FXId = 2030602,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true,
-        RandomRotation = T.RT_129
+        RandomRotation = T.RT_128
       },
       [3] = {
         FXId = 2030603,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true,
-        RandomRotation = T.RT_129
+        RandomRotation = T.RT_128
       },
-      [4] = T.RT_405,
-      [5] = T.RT_189,
-      [6] = T.RT_406
+      [4] = T.RT_454,
+      [5] = T.RT_188,
+      [6] = T.RT_455
     },
     TaskId = 2030613
   },
   [2030621] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_409,
+    TaskEffects = T.RT_458,
     TaskId = 2030621
+  },
+  [2030711] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 2030711,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = T.RT_92
+      },
+      [2] = T.RT_71,
+      [3] = T.RT_95
+    },
+    TaskId = 2030711
+  },
+  [2030712] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = {
+      [1] = T.RT_472,
+      [2] = {
+        FXId = 2030701,
+        Function = "PlayFX",
+        Overlap = true,
+        RandomRotation = T.RT_208
+      },
+      [3] = T.RT_473,
+      [4] = T.RT_487,
+      [5] = T.RT_488,
+      [6] = T.RT_475,
+      [7] = T.RT_489
+    },
+    TaskId = 2030712
+  },
+  [2030713] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = {
+      [1] = T.RT_472,
+      [2] = {
+        FXId = 2030701,
+        Function = "PlayFX",
+        NormalToHit = true,
+        Overlap = true,
+        RandomRotation = T.RT_128
+      },
+      [3] = T.RT_473,
+      [4] = T.RT_487,
+      [5] = T.RT_488,
+      [6] = T.RT_475,
+      [7] = T.RT_489
+    },
+    TaskId = 2030713
+  },
+  [2030714] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = T.RT_493,
+    TaskId = 2030714
+  },
+  [2030715] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = T.RT_493,
+    TaskId = 2030715
+  },
+  [2030716] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = T.RT_493,
+    TaskId = 2030716
+  },
+  [2030717] = {
+    AttackRangeType = "Bullet",
+    HatredIncrement = 40,
+    TargetFilter = "Char_Sphere_Small",
+    TaskEffects = T.RT_493,
+    TaskId = 2030717
+  },
+  [2030721] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 2030712,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = T.RT_92
+      },
+      [2] = T.RT_95,
+      [3] = T.RT_443,
+      [4] = T.RT_95
+    },
+    TaskId = 2030721
+  },
+  [2030722] = {
+    NotifyName = T.RT_12,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 2030713,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = T.RT_92
+      },
+      [2] = T.RT_95,
+      [3] = T.RT_443,
+      [4] = T.RT_95
+    },
+    TaskId = 2030722
+  },
+  [2030731] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "Self",
+    TaskEffects = T.RT_130,
+    TaskId = 2030731
   },
   [2040111] = {
     NotifyName = T.RT_2,
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_437,
-      [2] = T.RT_437,
-      [3] = T.RT_437,
-      [4] = T.RT_437,
-      [5] = T.RT_437,
-      [6] = T.RT_72,
-      [7] = T.RT_96
+      [1] = T.RT_494,
+      [2] = T.RT_494,
+      [3] = T.RT_494,
+      [4] = T.RT_494,
+      [5] = T.RT_494,
+      [6] = T.RT_71,
+      [7] = T.RT_95
     },
     TaskId = 2040111
   },
   [2040112] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_252,
+    TaskEffects = T.RT_273,
     TaskId = 2040112
   },
   [2040113] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_258,
+    TaskEffects = T.RT_279,
     TaskId = 2040113
   },
   [2040121] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2040121
   },
   [2040211] = {
@@ -40586,8 +42397,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2040211
   },
@@ -40603,14 +42414,14 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseAttr = "ATK_Ranged",
         Condition = 2040201,
-        DamageTag = T.RT_403,
+        DamageTag = T.RT_452,
         Function = "Damage",
         Rate = 1
       },
-      [2] = T.RT_438,
-      [3] = T.RT_100,
-      [4] = T.RT_189,
-      [5] = T.RT_439
+      [2] = T.RT_495,
+      [3] = T.RT_99,
+      [4] = T.RT_188,
+      [5] = T.RT_496
     },
     TaskId = 2040213
   },
@@ -40623,11 +42434,11 @@ return ReadOnly("SkillEffects", {
     },
     TargetFilter = "Char_Shotgun_20402_2",
     TaskEffects = {
-      [1] = T.RT_440,
-      [2] = T.RT_438,
-      [3] = T.RT_441,
-      [4] = T.RT_189,
-      [5] = T.RT_439
+      [1] = T.RT_497,
+      [2] = T.RT_495,
+      [3] = T.RT_498,
+      [4] = T.RT_188,
+      [5] = T.RT_496
     },
     TaskId = 2040214,
     UseWeaponGradeLevel = true
@@ -40643,18 +42454,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_403,
+        DamageTag = T.RT_452,
         Function = "Damage",
         Rate = "#2"
       },
-      [2] = T.RT_438,
+      [2] = T.RT_495,
       [3] = {
         CauseHit = "HitFly_Force_Common",
         Function = "CutToughness",
         Value = 150
       },
-      [4] = T.RT_189,
-      [5] = T.RT_439
+      [4] = T.RT_188,
+      [5] = T.RT_496
     },
     TaskId = 2040215,
     UseWeaponGradeLevel = true
@@ -40666,19 +42477,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_403,
+        DamageTag = T.RT_452,
         Function = "Damage",
         Rate = "#3"
       },
-      [2] = T.RT_438,
+      [2] = T.RT_495,
       [3] = {
         CauseHit = "HitFly_Force_Common",
         Function = "CutToughness",
         Value = 200
       },
-      [4] = T.RT_189,
-      [5] = T.RT_439,
-      [6] = T.RT_101
+      [4] = T.RT_188,
+      [5] = T.RT_496,
+      [6] = T.RT_100
     },
     TaskId = 2040216,
     UseWeaponGradeLevel = true
@@ -40686,7 +42497,7 @@ return ReadOnly("SkillEffects", {
   [2040221] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2040221
   },
   [2040311] = {
@@ -40698,8 +42509,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2040311
   },
@@ -40708,15 +42519,15 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_442,
+      [1] = T.RT_499,
       [2] = {
         FXId = 2040302,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_443,
-      [4] = T.RT_189,
-      [5] = T.RT_101
+      [3] = T.RT_252,
+      [4] = T.RT_188,
+      [5] = T.RT_100
     },
     TaskId = 2040313
   },
@@ -40725,16 +42536,16 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_442,
+      [1] = T.RT_499,
       [2] = {
         FXId = 2040302,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_443,
-      [4] = T.RT_189,
-      [5] = T.RT_101
+      [3] = T.RT_252,
+      [4] = T.RT_188,
+      [5] = T.RT_100
     },
     TaskId = 2040314
   },
@@ -40742,15 +42553,15 @@ return ReadOnly("SkillEffects", {
     ExtraBPFilter = "Common_CreatorFilter",
     TargetFilter = "Char_Sphere_Small_Frd",
     TaskEffects = {
-      [1] = T.RT_106,
-      [2] = T.RT_189
+      [1] = T.RT_105,
+      [2] = T.RT_188
     },
     TaskId = 2040315
   },
   [2040321] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2040321
   },
   [2040511] = {
@@ -40763,8 +42574,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
+      [2] = T.RT_71,
+      [3] = T.RT_95,
       [4] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -40780,13 +42591,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.33
       },
       [2] = {FXId = 2040504, Function = "PlayFX"},
-      [3] = T.RT_367,
-      [4] = T.RT_189,
+      [3] = T.RT_412,
+      [4] = T.RT_188,
       [5] = {Function = "PlaySE", SEId = 2040505}
     },
     TaskId = 2040512
@@ -40794,7 +42605,7 @@ return ReadOnly("SkillEffects", {
   [2040513] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_444,
+      [1] = T.RT_500,
       [2] = {
         Function = "PlaySE",
         SEId = 2040505,
@@ -40812,8 +42623,8 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96,
+      [2] = T.RT_71,
+      [3] = T.RT_95,
       [4] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -40829,11 +42640,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.1
       },
-      [2] = T.RT_445,
+      [2] = T.RT_501,
       [3] = {Function = "PlaySE", SEId = 2040506}
     },
     TaskId = 2040515
@@ -40845,7 +42656,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_403,
+        DamageTag = T.RT_452,
         Function = "Damage",
         Rate = 2
       },
@@ -40854,8 +42665,8 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 80
       },
-      [3] = T.RT_189,
-      [4] = T.RT_446,
+      [3] = T.RT_188,
+      [4] = T.RT_502,
       [5] = {Function = "PlaySE", SEId = 2040508},
       [6] = {
         Falloff = 0.5,
@@ -40871,14 +42682,14 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {FXId = 2040503, Function = "PlayFX"},
-      [2] = T.RT_189
+      [2] = T.RT_188
     },
     TaskId = 2040519
   },
   [2040521] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2040521
   },
   [2040531] = {
@@ -40887,11 +42698,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Function = "StartHeavyCharge",
-        GradeInterval = T.RT_309,
+        GradeInterval = T.RT_349,
         HeavyChargeId = 20405,
         MaxGrade = 1
       },
-      [2] = T.RT_316
+      [2] = T.RT_356
     },
     TaskId = 2040531
   },
@@ -40917,8 +42728,8 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature",
         MaxCount = 5
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2040611
   },
@@ -40928,14 +42739,14 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_447,
+        DamageTag = T.RT_503,
         Function = "Damage",
         Rate = 0.05
       },
-      [2] = {FXId = 2040603, Function = "PlayFX"},
-      [3] = T.RT_448,
-      [4] = T.RT_189,
-      [5] = {Function = "PlaySE", SEId = 2040602}
+      [2] = T.RT_504,
+      [3] = T.RT_505,
+      [4] = T.RT_188,
+      [5] = T.RT_506
     },
     TaskId = 2040612
   },
@@ -40957,23 +42768,87 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_447,
+        DamageTag = T.RT_503,
         Function = "Damage",
         Rate = 0.17
       },
-      [2] = {FXId = 2040403, Function = "PlayFX"},
-      [3] = T.RT_449,
-      [4] = T.RT_189,
-      [5] = {Function = "PlaySE", SEId = 2040604}
+      [2] = T.RT_507,
+      [3] = T.RT_508,
+      [4] = T.RT_188,
+      [5] = T.RT_509
     },
     TaskId = 2040615
   },
   [2040616] = {
     TargetFilter = "Self",
-    TaskEffects = {
-      [1] = {FXId = 2040604, Function = "PlayFX"}
-    },
+    TaskEffects = T.RT_511,
     TaskId = 2040616
+  },
+  [2040631] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 2040631,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        MaxCount = 3
+      },
+      [2] = T.RT_71,
+      [3] = T.RT_95
+    },
+    TaskId = 2040631
+  },
+  [2040632] = {
+    HatredIncrement = 40,
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Ranged",
+        DamageTag = T.RT_503,
+        Function = "Damage",
+        Rate = 0.11
+      },
+      [2] = T.RT_504,
+      [3] = T.RT_505,
+      [4] = T.RT_188,
+      [5] = T.RT_506
+    },
+    TaskId = 2040632
+  },
+  [2040634] = {
+    AttackRangeType = "Bullet",
+    ExtraBPFilter = "Common_Random",
+    TargetFilter = "Char_Sphere_large",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 2040632,
+        Function = "CreateSkillCreature"
+      }
+    },
+    TaskId = 2040634
+  },
+  [2040635] = {
+    HatredIncrement = 40,
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = {
+        BaseAttr = "ATK_Ranged",
+        DamageTag = T.RT_503,
+        Function = "Damage",
+        Rate = 0.374
+      },
+      [2] = T.RT_507,
+      [3] = T.RT_508,
+      [4] = T.RT_188,
+      [5] = T.RT_509
+    },
+    TaskId = 2040635
+  },
+  [2040636] = {
+    TargetFilter = "Self",
+    TaskEffects = T.RT_511,
+    TaskId = 2040636
   },
   [2040711] = {
     NotifyName = T.RT_2,
@@ -40995,7 +42870,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2040711,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_450
+        Rotation = T.RT_512
       },
       [3] = {
         AimSkeletal = "hit1",
@@ -41008,8 +42883,8 @@ return ReadOnly("SkillEffects", {
           0
         }
       },
-      [4] = T.RT_72,
-      [5] = T.RT_96,
+      [4] = T.RT_71,
+      [5] = T.RT_95,
       [6] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -41023,14 +42898,14 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_451,
+      [1] = T.RT_513,
       [2] = {
         FXId = 2040702,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_452,
-      [4] = T.RT_189,
+      [3] = T.RT_514,
+      [4] = T.RT_188,
       [5] = {Function = "PlaySE", SEId = 2040703}
     },
     TaskId = 2040712
@@ -41040,22 +42915,22 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_451,
+      [1] = T.RT_513,
       [2] = {
         FXId = 2040702,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_452,
-      [4] = T.RT_189
+      [3] = T.RT_514,
+      [4] = T.RT_188
     },
     TaskId = 2040713
   },
   [2040721] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2040721
   },
   [2050001] = {
@@ -41071,7 +42946,7 @@ return ReadOnly("SkillEffects", {
   },
   [2050002] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_453,
+    TaskEffects = T.RT_515,
     TaskId = 2050002
   },
   [2050111] = {
@@ -41083,10 +42958,10 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_454,
-      [3] = T.RT_72,
-      [4] = T.RT_96,
-      [5] = T.RT_455
+      [2] = T.RT_516,
+      [3] = T.RT_71,
+      [4] = T.RT_95,
+      [5] = T.RT_517
     },
     TaskId = 2050111
   },
@@ -41096,19 +42971,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.16
       },
-      [2] = T.RT_191,
-      [3] = T.RT_456,
+      [2] = T.RT_190,
+      [3] = T.RT_518,
       [4] = {Function = "PlaySE", SEId = 110}
     },
     TaskId = 2050113
   },
   [2050114] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_393,
+    TaskEffects = T.RT_442,
     TaskId = 2050114
   },
   [2050115] = {
@@ -41137,7 +43012,7 @@ return ReadOnly("SkillEffects", {
   [2050121] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2050121
   },
   [2050211] = {
@@ -41161,8 +43036,8 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         IsAttached = true
       },
-      [4] = T.RT_72,
-      [5] = T.RT_96
+      [4] = T.RT_71,
+      [5] = T.RT_95
     },
     TaskId = 2050211
   },
@@ -41170,9 +43045,9 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_458,
-      [2] = T.RT_456,
-      [3] = T.RT_459
+      [1] = T.RT_520,
+      [2] = T.RT_518,
+      [3] = T.RT_521
     },
     TaskId = 2050213
   },
@@ -41180,8 +43055,8 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_458,
-      [2] = T.RT_456,
+      [1] = T.RT_520,
+      [2] = T.RT_518,
       [3] = {
         AimFrom = "SaveLoc",
         AimTarget = true,
@@ -41217,7 +43092,7 @@ return ReadOnly("SkillEffects", {
   },
   [2050217] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_461,
+    TaskEffects = T.RT_523,
     TaskId = 2050217
   },
   [2050218] = {
@@ -41235,7 +43110,7 @@ return ReadOnly("SkillEffects", {
   [2050221] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2050221
   },
   [2050311] = {
@@ -41251,8 +43126,8 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         IsAttached = true
       },
-      [3] = T.RT_72,
-      [4] = T.RT_96
+      [3] = T.RT_71,
+      [4] = T.RT_95
     },
     TaskId = 2050311
   },
@@ -41260,8 +43135,8 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_463,
-      [2] = T.RT_456,
+      [1] = T.RT_525,
+      [2] = T.RT_518,
       [3] = {Function = "PlaySE", SEId = 151}
     },
     TaskId = 2050314
@@ -41292,13 +43167,13 @@ return ReadOnly("SkillEffects", {
   [2050321] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2050321
   },
   [2050331] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_78
+      [1] = T.RT_77
     },
     TaskId = 2050331
   },
@@ -41311,38 +43186,38 @@ return ReadOnly("SkillEffects", {
         Function = "CreateRayCreature",
         RayEndLoc = true
       },
-      [2] = T.RT_72,
-      [3] = T.RT_96
+      [2] = T.RT_71,
+      [3] = T.RT_95
     },
     TaskId = 2050411
   },
   [2050412] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_464,
+      [1] = T.RT_526,
       [2] = {
         CreatureId = 2050412,
         Direction = "Camera",
         Function = "CreateRayCreature",
         RayEndLoc = true
       },
-      [3] = T.RT_72,
-      [4] = T.RT_96
+      [3] = T.RT_71,
+      [4] = T.RT_95
     },
     TaskId = 2050412
   },
   [2050413] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_465,
+      [1] = T.RT_527,
       [2] = {
         CreatureId = 2050413,
         Direction = "Camera",
         Function = "CreateRayCreature",
         RayEndLoc = true
       },
-      [3] = T.RT_72,
-      [4] = T.RT_96
+      [3] = T.RT_71,
+      [4] = T.RT_95
     },
     TaskId = 2050413
   },
@@ -41366,8 +43241,8 @@ return ReadOnly("SkillEffects", {
         Function = "EndLoopShoot",
         LoopShootId = 20504
       },
-      [2] = T.RT_464,
-      [3] = T.RT_465,
+      [2] = T.RT_526,
+      [3] = T.RT_527,
       [4] = {
         CreatureId = 2050413,
         Function = "RemoveRayCreature"
@@ -41414,7 +43289,7 @@ return ReadOnly("SkillEffects", {
   [2050421] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2050421
   },
   [2050431] = {
@@ -41423,12 +43298,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_462,
+        DamageTag = T.RT_524,
         Function = "Damage",
         Rate = 0.12
       },
       [2] = {FXId = 2050411, Function = "PlayFX"},
-      [3] = T.RT_466,
+      [3] = T.RT_528,
       [4] = {Function = "PlaySE", SEId = 2050401}
     },
     TaskId = 2050431
@@ -41437,9 +43312,9 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_463,
+      [1] = T.RT_525,
       [2] = {FXId = 2050412, Function = "PlayFX"},
-      [3] = T.RT_456,
+      [3] = T.RT_518,
       [4] = {Function = "PlaySE", SEId = 2050402}
     },
     TaskId = 2050432
@@ -41450,12 +43325,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_462,
+        DamageTag = T.RT_524,
         Function = "Damage",
         Rate = 0.37
       },
       [2] = {FXId = 2050413, Function = "PlayFX"},
-      [3] = T.RT_449,
+      [3] = T.RT_508,
       [4] = {Function = "PlaySE", SEId = 2050403}
     },
     TaskId = 2050433
@@ -41464,7 +43339,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {FXId = 2050414, Function = "PlayFX"},
-      [2] = T.RT_467
+      [2] = T.RT_529
     },
     TaskId = 2050434
   },
@@ -41472,7 +43347,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {FXId = 2050415, Function = "PlayFX"},
-      [2] = T.RT_467
+      [2] = T.RT_529
     },
     TaskId = 2050435
   },
@@ -41480,7 +43355,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {FXId = 2050416, Function = "PlayFX"},
-      [2] = T.RT_467
+      [2] = T.RT_529
     },
     TaskId = 2050436
   },
@@ -41500,7 +43375,7 @@ return ReadOnly("SkillEffects", {
         IsAttached = true,
         LerpTime = 0.1
       },
-      [3] = T.RT_72
+      [3] = T.RT_71
     },
     TaskId = 2050511
   },
@@ -41533,11 +43408,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_462,
+        DamageTag = T.RT_524,
         Function = "Damage",
         Rate = 0.05
       },
-      [2] = T.RT_468,
+      [2] = T.RT_530,
       [3] = {Function = "PlaySE", SEId = 2050501}
     },
     TaskId = 2050514
@@ -41546,7 +43421,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_469,
+      [1] = T.RT_531,
       [2] = {
         Function = "ExecutePassiveFunction",
         FunctionName = "CheckBullet",
@@ -41590,7 +43465,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_403,
+        DamageTag = T.RT_452,
         Function = "Damage",
         Rate = 2.915
       },
@@ -41599,8 +43474,8 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_470,
-      [4] = T.RT_189,
+      [3] = T.RT_532,
+      [4] = T.RT_188,
       [5] = {Function = "PlaySE", SEId = 2050505}
     },
     TaskId = 2050517
@@ -41608,7 +43483,7 @@ return ReadOnly("SkillEffects", {
   [2050518] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_468,
+      [1] = T.RT_530,
       [2] = {
         Function = "PlaySE",
         SEId = 2050502,
@@ -41620,23 +43495,23 @@ return ReadOnly("SkillEffects", {
   [2050519] = {
     NotifyName = T.RT_12,
     TaskEffects = {
-      [1] = T.RT_469
+      [1] = T.RT_531
     },
     TaskId = 2050519
   },
   [2050521] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2050521
   },
   [2050611] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_474,
-      [2] = T.RT_476,
-      [3] = T.RT_72,
-      [4] = T.RT_477
+      [1] = T.RT_536,
+      [2] = T.RT_538,
+      [3] = T.RT_71,
+      [4] = T.RT_539
     },
     TaskId = 2050611
   },
@@ -41652,7 +43527,7 @@ return ReadOnly("SkillEffects", {
       },
       [2] = {
         Function = "StartHeavyCharge",
-        GradeInterval = T.RT_478,
+        GradeInterval = T.RT_540,
         HeavyChargeId = 20506,
         MaxGrade = 1
       }
@@ -41688,26 +43563,26 @@ return ReadOnly("SkillEffects", {
   [2050614] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_474,
-      [2] = T.RT_476,
+      [1] = T.RT_536,
+      [2] = T.RT_538,
       [3] = {
         CreatureId = 2050613,
         Direction = "Camera",
         Function = "CreateRayCreature",
-        InterpRotation = T.RT_472,
+        InterpRotation = T.RT_534,
         RayEndLoc = true,
-        Rotation = T.RT_473
+        Rotation = T.RT_535
       },
       [4] = {
         CreatureId = 2050614,
         Direction = "Camera",
         Function = "CreateRayCreature",
-        InterpRotation = T.RT_475,
+        InterpRotation = T.RT_537,
         RayEndLoc = true,
-        Rotation = T.RT_471
+        Rotation = T.RT_533
       },
-      [5] = T.RT_477,
-      [6] = T.RT_72
+      [5] = T.RT_539,
+      [6] = T.RT_71
     },
     TaskId = 2050614
   },
@@ -41726,24 +43601,24 @@ return ReadOnly("SkillEffects", {
   [2050621] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2050621
   },
   [2050631] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_479,
-      [2] = T.RT_480,
-      [3] = T.RT_466,
-      [4] = T.RT_481
+      [1] = T.RT_541,
+      [2] = T.RT_542,
+      [3] = T.RT_528,
+      [4] = T.RT_543
     },
     TaskId = 2050631
   },
   [2050632] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_480
+      [1] = T.RT_542
     },
     TaskId = 2050632
   },
@@ -41757,10 +43632,10 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_454,
-      [3] = T.RT_72,
-      [4] = T.RT_96,
-      [5] = T.RT_130,
+      [2] = T.RT_516,
+      [3] = T.RT_71,
+      [4] = T.RT_95,
+      [5] = T.RT_129,
       [6] = {
         BaseChar = "Self",
         Function = "PlaySE",
@@ -41773,18 +43648,18 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_482,
-      [2] = T.RT_191,
-      [3] = T.RT_400,
-      [4] = T.RT_114,
-      [5] = T.RT_483
+      [1] = T.RT_544,
+      [2] = T.RT_190,
+      [3] = T.RT_449,
+      [4] = T.RT_113,
+      [5] = T.RT_545
     },
     TaskId = 2050713
   },
   [2050714] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_321,
+      [1] = T.RT_361,
       [2] = {
         CorrectDirection = true,
         FXId = 2050701,
@@ -41794,9 +43669,9 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true,
         RefinedOverlap = true,
-        ReplaceFXId = T.RT_255
+        ReplaceFXId = T.RT_276
       },
-      [3] = T.RT_484
+      [3] = T.RT_546
     },
     TaskId = 2050714
   },
@@ -41841,7 +43716,7 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_79,
+      [1] = T.RT_78,
       [2] = {Function = "PlaySE", SEId = 2050705}
     },
     TaskId = 2050722
@@ -41856,10 +43731,10 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_315,
-      [3] = T.RT_72,
-      [4] = T.RT_96,
-      [5] = T.RT_130
+      [2] = T.RT_355,
+      [3] = T.RT_71,
+      [4] = T.RT_95,
+      [5] = T.RT_129
     },
     TaskId = 2051011
   },
@@ -41867,11 +43742,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_482,
-      [2] = T.RT_400,
+      [1] = T.RT_544,
+      [2] = T.RT_449,
       [3] = {FXId = 2051004, Function = "PlayFX"},
-      [4] = T.RT_114,
-      [5] = T.RT_483
+      [4] = T.RT_113,
+      [5] = T.RT_545
     },
     TaskId = 2051013
   },
@@ -41883,7 +43758,7 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true,
-        ReplaceFXId = T.RT_253
+        ReplaceFXId = T.RT_274
       },
       [2] = {
         CorrectDirection = true,
@@ -41894,9 +43769,9 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true,
         RefinedOverlap = true,
-        ReplaceFXId = T.RT_255
+        ReplaceFXId = T.RT_276
       },
-      [3] = T.RT_484
+      [3] = T.RT_546
     },
     TaskId = 2051014
   },
@@ -41945,7 +43820,7 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_79,
+      [1] = T.RT_78,
       [2] = {Function = "PlaySE", SEId = 2051002}
     },
     TaskId = 2051022
@@ -41965,9 +43840,9 @@ return ReadOnly("SkillEffects", {
         Function = "PlayFX",
         IsAttached = true
       },
-      [3] = T.RT_72,
-      [4] = T.RT_96,
-      [5] = T.RT_455
+      [3] = T.RT_71,
+      [4] = T.RT_95,
+      [5] = T.RT_517
     },
     TaskId = 2051111
   },
@@ -41978,7 +43853,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_403,
+        DamageTag = T.RT_452,
         Function = "Damage",
         Rate = 0.29
       },
@@ -41992,7 +43867,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 10
       },
-      [4] = T.RT_189,
+      [4] = T.RT_188,
       [5] = {Function = "PlaySE", SEId = 2051105}
     },
     TaskId = 2051113
@@ -42023,7 +43898,7 @@ return ReadOnly("SkillEffects", {
   [2051121] = {
     EffectExecuteTiming = "Enter",
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2051121
   },
   [2051122] = {
@@ -42040,10 +43915,10 @@ return ReadOnly("SkillEffects", {
   [2051211] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_485,
-      [2] = T.RT_486,
-      [3] = T.RT_72,
-      [4] = T.RT_487
+      [1] = T.RT_547,
+      [2] = T.RT_548,
+      [3] = T.RT_71,
+      [4] = T.RT_549
     },
     TaskId = 2051211
   },
@@ -42059,7 +43934,7 @@ return ReadOnly("SkillEffects", {
       },
       [2] = {
         Function = "StartHeavyCharge",
-        GradeInterval = T.RT_478,
+        GradeInterval = T.RT_540,
         HeavyChargeId = 20512,
         MaxGrade = 1
       }
@@ -42095,26 +43970,26 @@ return ReadOnly("SkillEffects", {
   [2051214] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_485,
-      [2] = T.RT_486,
+      [1] = T.RT_547,
+      [2] = T.RT_548,
       [3] = {
         CreatureId = 2051213,
         Direction = "Camera",
         Function = "CreateRayCreature",
-        InterpRotation = T.RT_472,
+        InterpRotation = T.RT_534,
         RayEndLoc = true,
-        Rotation = T.RT_473
+        Rotation = T.RT_535
       },
       [4] = {
         CreatureId = 2051214,
         Direction = "Camera",
         Function = "CreateRayCreature",
-        InterpRotation = T.RT_475,
+        InterpRotation = T.RT_537,
         RayEndLoc = true,
-        Rotation = T.RT_471
+        Rotation = T.RT_533
       },
-      [5] = T.RT_487,
-      [6] = T.RT_72
+      [5] = T.RT_549,
+      [6] = T.RT_71
     },
     TaskId = 2051214
   },
@@ -42133,24 +44008,24 @@ return ReadOnly("SkillEffects", {
   [2051221] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_131,
+    TaskEffects = T.RT_130,
     TaskId = 2051221
   },
   [2051231] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_479,
-      [2] = T.RT_488,
-      [3] = T.RT_466,
-      [4] = T.RT_481
+      [1] = T.RT_541,
+      [2] = T.RT_550,
+      [3] = T.RT_528,
+      [4] = T.RT_543
     },
     TaskId = 2051231
   },
   [2051232] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_488
+      [1] = T.RT_550
     },
     TaskId = 2051232
   },
@@ -42160,7 +44035,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 2059901,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
@@ -42172,7 +44047,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 2059902,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
@@ -42184,7 +44059,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 2059903,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
@@ -42196,7 +44071,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         BaseChar = "Target",
         CreatureId = 2059904,
-        DefaultLocationOffset = T.RT_156,
+        DefaultLocationOffset = T.RT_155,
         Function = "CreateSkillCreature"
       }
     },
@@ -42207,15 +44082,15 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 10
       },
-      [2] = T.RT_127,
-      [3] = T.RT_449,
-      [4] = T.RT_489,
-      [5] = T.RT_490
+      [2] = T.RT_126,
+      [3] = T.RT_508,
+      [4] = T.RT_551,
+      [5] = T.RT_552
     },
     TaskId = 2059905
   },
@@ -42224,15 +44099,15 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 16
       },
-      [2] = T.RT_127,
-      [3] = T.RT_449,
-      [4] = T.RT_489,
-      [5] = T.RT_490
+      [2] = T.RT_126,
+      [3] = T.RT_508,
+      [4] = T.RT_551,
+      [5] = T.RT_552
     },
     TaskId = 2059906
   },
@@ -42241,16 +44116,16 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 10,
         TriggerProbability = 1
       },
-      [2] = T.RT_127,
-      [3] = T.RT_449,
-      [4] = T.RT_491,
-      [5] = T.RT_490
+      [2] = T.RT_126,
+      [3] = T.RT_508,
+      [4] = T.RT_553,
+      [5] = T.RT_552
     },
     TaskId = 2059907
   },
@@ -42259,16 +44134,16 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         DamageType = "Psionic",
         Function = "Damage",
         Rate = 16,
         TriggerProbability = 1
       },
-      [2] = T.RT_127,
-      [3] = T.RT_449,
-      [4] = T.RT_491,
-      [5] = T.RT_490
+      [2] = T.RT_126,
+      [3] = T.RT_508,
+      [4] = T.RT_553,
+      [5] = T.RT_552
     },
     TaskId = 2059908
   },
@@ -42281,10 +44156,10 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_454,
-      [3] = T.RT_72,
-      [4] = T.RT_96,
-      [5] = T.RT_455
+      [2] = T.RT_516,
+      [3] = T.RT_71,
+      [4] = T.RT_95,
+      [5] = T.RT_517
     },
     TaskId = 2059911
   },
@@ -42294,12 +44169,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.26
       },
-      [2] = T.RT_191,
-      [3] = T.RT_449,
+      [2] = T.RT_190,
+      [3] = T.RT_508,
       [4] = {Function = "PlaySE", SEId = 2059901}
     },
     TaskId = 2059913
@@ -42307,8 +44182,8 @@ return ReadOnly("SkillEffects", {
   [2059914] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_117,
-      [2] = T.RT_444,
+      [1] = T.RT_116,
+      [2] = T.RT_500,
       [3] = {
         Function = "PlaySE",
         SEId = 2059901,
@@ -42350,22 +44225,22 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_492,
-      [4] = T.RT_96,
-      [5] = T.RT_130
+      [2] = T.RT_71,
+      [3] = T.RT_554,
+      [4] = T.RT_95,
+      [5] = T.RT_129
     },
     TaskId = 2060111
   },
   [2060112] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_498,
+    TaskEffects = T.RT_560,
     TaskId = 2060112
   },
   [2060113] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_502,
+    TaskEffects = T.RT_564,
     TaskId = 2060113
   },
   [2060121] = {
@@ -42378,10 +44253,10 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_503,
-      [4] = T.RT_96,
-      [5] = T.RT_130
+      [2] = T.RT_71,
+      [3] = T.RT_565,
+      [4] = T.RT_95,
+      [5] = T.RT_129
     },
     TaskId = 2060121
   },
@@ -42389,12 +44264,12 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_504,
-      [2] = T.RT_494,
-      [3] = T.RT_496,
-      [4] = T.RT_448,
-      [5] = T.RT_497,
-      [6] = T.RT_505
+      [1] = T.RT_566,
+      [2] = T.RT_556,
+      [3] = T.RT_558,
+      [4] = T.RT_505,
+      [5] = T.RT_559,
+      [6] = T.RT_567
     },
     TaskId = 2060122
   },
@@ -42408,14 +44283,14 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
+      [2] = T.RT_71,
       [3] = {
         FXId = 2060131,
         Function = "PlayFX",
         IsAttached = true
       },
-      [4] = T.RT_96,
-      [5] = T.RT_130
+      [4] = T.RT_95,
+      [5] = T.RT_129
     },
     TaskId = 2060131
   },
@@ -42425,19 +44300,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 1.43
       },
-      [2] = T.RT_494,
-      [3] = T.RT_496,
+      [2] = T.RT_556,
+      [3] = T.RT_558,
       [4] = {
         CauseHit = "RangedWeapon_Common",
         Function = "CutToughness",
         Value = 20
       },
-      [5] = T.RT_497,
-      [6] = T.RT_505
+      [5] = T.RT_559,
+      [6] = T.RT_567
     },
     TaskId = 2060132
   },
@@ -42447,11 +44322,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         Function = "StartHeavyCharge",
-        GradeInterval = T.RT_506,
+        GradeInterval = T.RT_568,
         HeavyChargeId = 20601,
         MaxGrade = 3
       },
-      [2] = T.RT_316
+      [2] = T.RT_356
     },
     TaskId = 2060141
   },
@@ -42492,7 +44367,7 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_507,
+      [2] = T.RT_569,
       [3] = {
         AimSkeletal = "hit1",
         Condition = 44,
@@ -42505,7 +44380,7 @@ return ReadOnly("SkillEffects", {
           0
         }
       },
-      [4] = T.RT_507,
+      [4] = T.RT_569,
       [5] = {
         AimSkeletal = "hit1",
         Condition = 44,
@@ -42518,16 +44393,16 @@ return ReadOnly("SkillEffects", {
           0
         }
       },
-      [6] = T.RT_507,
+      [6] = T.RT_569,
       [7] = {
         AimSkeletal = "hit1",
         Condition = 44,
         CreatureId = 2060211,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_508
+        Rotation = T.RT_570
       },
-      [8] = T.RT_507
+      [8] = T.RT_569
     },
     TaskId = 2060211
   },
@@ -42541,9 +44416,9 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2060211,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_509
+        Rotation = T.RT_571
       },
-      [2] = T.RT_507,
+      [2] = T.RT_569,
       [3] = {
         AimSkeletal = "hit1",
         Condition = 44,
@@ -42556,7 +44431,7 @@ return ReadOnly("SkillEffects", {
           0
         }
       },
-      [4] = T.RT_507,
+      [4] = T.RT_569,
       [5] = {
         AimSkeletal = "hit1",
         Condition = 44,
@@ -42569,46 +44444,35 @@ return ReadOnly("SkillEffects", {
           0
         }
       },
-      [6] = T.RT_507,
-      [7] = T.RT_130,
-      [8] = T.RT_72,
-      [9] = T.RT_492,
-      [10] = T.RT_96
+      [6] = T.RT_569,
+      [7] = T.RT_129,
+      [8] = T.RT_71,
+      [9] = T.RT_554,
+      [10] = T.RT_95
     },
     TaskId = 2060212
   },
   [2060213] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = {
-      [1] = {
-        BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
-        Function = "Damage",
-        Rate = 0.063
-      },
-      [2] = T.RT_494,
-      [3] = T.RT_496,
-      [4] = T.RT_466,
-      [5] = T.RT_497
-    },
+    TaskEffects = T.RT_573,
     TaskId = 2060213
   },
   [2060214] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_502,
+    TaskEffects = T.RT_564,
     TaskId = 2060214
   },
   [2060311] = {
     NotifyName = T.RT_2,
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_510,
-      [2] = T.RT_72,
-      [3] = T.RT_492,
-      [4] = T.RT_96,
-      [5] = T.RT_511,
-      [6] = T.RT_130
+      [1] = T.RT_574,
+      [2] = T.RT_71,
+      [3] = T.RT_554,
+      [4] = T.RT_95,
+      [5] = T.RT_575,
+      [6] = T.RT_129
     },
     TaskId = 2060311
   },
@@ -42627,9 +44491,9 @@ return ReadOnly("SkillEffects", {
         ExtraRotation = 2,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_492,
-      [4] = T.RT_96,
+      [2] = T.RT_71,
+      [3] = T.RT_554,
+      [4] = T.RT_95,
       [5] = {
         BaseChar = "Target",
         ConsumeAmount = 1,
@@ -42655,7 +44519,7 @@ return ReadOnly("SkillEffects", {
         LoopShootId = 20603,
         SkillEffect = {2060315}
       },
-      [2] = T.RT_316,
+      [2] = T.RT_356,
       [3] = {Function = "PlaySE", SEId = 2060305}
     },
     TaskId = 2060313
@@ -42667,8 +44531,8 @@ return ReadOnly("SkillEffects", {
         Function = "EndLoopShoot",
         LoopShootId = 20603
       },
-      [2] = T.RT_512,
-      [3] = T.RT_130
+      [2] = T.RT_576,
+      [3] = T.RT_129
     },
     TaskId = 2060314
   },
@@ -42687,11 +44551,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_513,
-      [2] = T.RT_494,
-      [3] = T.RT_466,
+      [1] = T.RT_577,
+      [2] = T.RT_556,
+      [3] = T.RT_528,
       [4] = {Function = "PlaySE", SEId = 2060302},
-      [5] = T.RT_114
+      [5] = T.RT_113
     },
     TaskId = 2060316
   },
@@ -42699,18 +44563,18 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "CustomizedTargets",
     TaskEffects = {
-      [1] = T.RT_510,
-      [2] = T.RT_72,
-      [3] = T.RT_492,
-      [4] = T.RT_96,
+      [1] = T.RT_574,
+      [2] = T.RT_71,
+      [3] = T.RT_554,
+      [4] = T.RT_95,
       [5] = {
         BaseChar = "Self",
         ConsumeAmount = 1,
         Function = "ConsumeBullet",
         TotalBullet = 1
       },
-      [6] = T.RT_511,
-      [7] = T.RT_130
+      [6] = T.RT_575,
+      [7] = T.RT_129
     },
     TaskId = 2060317
   },
@@ -42718,11 +44582,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_513,
-      [2] = T.RT_494,
-      [3] = T.RT_466,
+      [1] = T.RT_577,
+      [2] = T.RT_556,
+      [3] = T.RT_528,
       [4] = {Function = "PlaySE", SEId = 2060303},
-      [5] = T.RT_114
+      [5] = T.RT_113
     },
     TaskId = 2060318
   },
@@ -42730,7 +44594,7 @@ return ReadOnly("SkillEffects", {
     EffectExecuteTiming = "Leave",
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_512
+      [1] = T.RT_576
     },
     TaskId = 2060321
   },
@@ -42744,14 +44608,14 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
+      [2] = T.RT_71,
       [3] = {
         FXId = 2060501,
         Function = "PlayFX",
         IsAttached = true
       },
-      [4] = T.RT_96,
-      [5] = T.RT_130
+      [4] = T.RT_95,
+      [5] = T.RT_129
     },
     TaskId = 2060511
   },
@@ -42761,20 +44625,20 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Ranged",
-        DamageTag = T.RT_247,
+        DamageTag = T.RT_268,
         Function = "Damage",
         Rate = 0.65
       },
-      [2] = T.RT_494,
-      [3] = T.RT_496,
-      [4] = T.RT_396,
-      [5] = T.RT_497
+      [2] = T.RT_556,
+      [3] = T.RT_558,
+      [4] = T.RT_445,
+      [5] = T.RT_559
     },
     TaskId = 2060512
   },
   [2060513] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_514,
+    TaskEffects = T.RT_578,
     TaskId = 2060513
   },
   [2060521] = {
@@ -42792,19 +44656,19 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2060521,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_515
+        Rotation = T.RT_579
       },
       [3] = {
         AimSkeletal = "hit1",
         CreatureId = 2060521,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_516
+        Rotation = T.RT_580
       },
-      [4] = T.RT_72,
-      [5] = T.RT_517,
-      [6] = T.RT_96,
-      [7] = T.RT_130
+      [4] = T.RT_71,
+      [5] = T.RT_581,
+      [6] = T.RT_95,
+      [7] = T.RT_129
     },
     TaskId = 2060521
   },
@@ -42813,11 +44677,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_518,
-      [2] = T.RT_519,
-      [3] = T.RT_443,
-      [4] = T.RT_189,
-      [5] = T.RT_520
+      [1] = T.RT_582,
+      [2] = T.RT_583,
+      [3] = T.RT_252,
+      [4] = T.RT_188,
+      [5] = T.RT_584
     },
     TaskId = 2060522
   },
@@ -42826,11 +44690,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_518,
-      [2] = T.RT_521,
-      [3] = T.RT_443,
-      [4] = T.RT_189,
-      [5] = T.RT_520
+      [1] = T.RT_582,
+      [2] = T.RT_585,
+      [3] = T.RT_252,
+      [4] = T.RT_188,
+      [5] = T.RT_584
     },
     TaskId = 2060523
   },
@@ -42871,33 +44735,33 @@ return ReadOnly("SkillEffects", {
         CreatureId = 2060522,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_515
+        Rotation = T.RT_579
       },
       [5] = {
         AimSkeletal = "hit1",
         CreatureId = 2060522,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_516
+        Rotation = T.RT_580
       },
       [6] = {
         AimSkeletal = "hit1",
         CreatureId = 2060522,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_509
+        Rotation = T.RT_571
       },
       [7] = {
         AimSkeletal = "hit1",
         CreatureId = 2060522,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Rotation = T.RT_508
+        Rotation = T.RT_570
       },
-      [8] = T.RT_72,
-      [9] = T.RT_517,
-      [10] = T.RT_96,
-      [11] = T.RT_130
+      [8] = T.RT_71,
+      [9] = T.RT_581,
+      [10] = T.RT_95,
+      [11] = T.RT_129
     },
     TaskId = 2060524
   },
@@ -42906,11 +44770,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_440,
-      [2] = T.RT_519,
-      [3] = T.RT_443,
-      [4] = T.RT_189,
-      [5] = T.RT_520
+      [1] = T.RT_497,
+      [2] = T.RT_583,
+      [3] = T.RT_252,
+      [4] = T.RT_188,
+      [5] = T.RT_584
     },
     TaskId = 2060525
   },
@@ -42919,11 +44783,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Char_Sphere_Small",
     TaskEffects = {
-      [1] = T.RT_440,
-      [2] = T.RT_521,
-      [3] = T.RT_443,
-      [4] = T.RT_189,
-      [5] = T.RT_520
+      [1] = T.RT_497,
+      [2] = T.RT_585,
+      [3] = T.RT_252,
+      [4] = T.RT_188,
+      [5] = T.RT_584
     },
     TaskId = 2060526
   },
@@ -42941,7 +44805,7 @@ return ReadOnly("SkillEffects", {
         HeavyChargeId = 20601,
         MaxGrade = 3
       },
-      [2] = T.RT_316
+      [2] = T.RT_356
     },
     TaskId = 2060531
   },
@@ -42967,6 +44831,103 @@ return ReadOnly("SkillEffects", {
     },
     TaskId = 2060532
   },
+  [2060611] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "ShootingTargets",
+    TaskEffects = {
+      [1] = {
+        AimSkeletal = "hit1",
+        CreatureId = 2060611,
+        Direction = "Camera",
+        Function = "CreateSkillCreature"
+      },
+      [2] = T.RT_569,
+      [3] = {
+        AimSkeletal = "hit1",
+        Condition = 44,
+        CreatureId = 2060611,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = {
+          30,
+          0,
+          4
+        },
+        Rotation = {
+          0,
+          0.5,
+          0
+        }
+      },
+      [4] = T.RT_569,
+      [5] = {
+        AimSkeletal = "hit1",
+        Condition = 44,
+        CreatureId = 2060611,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = {
+          -30,
+          0,
+          -4
+        },
+        Rotation = {
+          0,
+          -0.5,
+          0
+        }
+      },
+      [6] = T.RT_569,
+      [7] = {
+        AimSkeletal = "hit1",
+        Condition = 44,
+        CreatureId = 2060611,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = {
+          60,
+          0,
+          8
+        },
+        Rotation = {
+          0,
+          1,
+          0
+        }
+      },
+      [8] = T.RT_569,
+      [9] = {
+        AimSkeletal = "hit1",
+        Condition = 44,
+        CreatureId = 2060611,
+        Direction = "Camera",
+        Function = "CreateSkillCreature",
+        Location = {
+          -60,
+          0,
+          -8
+        },
+        Rotation = {
+          0,
+          -1,
+          0
+        }
+      },
+      [10] = T.RT_569
+    },
+    TaskId = 2060611
+  },
+  [2060612] = {
+    HatredIncrement = 40,
+    TargetFilter = "Target",
+    TaskEffects = T.RT_573,
+    TaskId = 2060612
+  },
+  [2060613] = {
+    TargetFilter = "Self",
+    TaskEffects = T.RT_564,
+    TaskId = 2060613
+  },
   [2069911] = {
     NotifyName = T.RT_2,
     TargetFilter = "ShootingTargets",
@@ -42977,22 +44938,22 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_492,
-      [4] = T.RT_96,
-      [5] = T.RT_130
+      [2] = T.RT_71,
+      [3] = T.RT_554,
+      [4] = T.RT_95,
+      [5] = T.RT_129
     },
     TaskId = 2069911
   },
   [2069912] = {
     HatredIncrement = 40,
     TargetFilter = "Target",
-    TaskEffects = T.RT_498,
+    TaskEffects = T.RT_560,
     TaskId = 2069912
   },
   [2069913] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_514,
+    TaskEffects = T.RT_578,
     TaskId = 2069913
   },
   [2069921] = {
@@ -43005,10 +44966,10 @@ return ReadOnly("SkillEffects", {
         Direction = "Camera",
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_72,
-      [3] = T.RT_503,
-      [4] = T.RT_96,
-      [5] = T.RT_130
+      [2] = T.RT_71,
+      [3] = T.RT_565,
+      [4] = T.RT_95,
+      [5] = T.RT_129
     },
     TaskId = 2069921
   },
@@ -43016,11 +44977,11 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_504,
-      [2] = T.RT_494,
-      [3] = T.RT_496,
-      [4] = T.RT_448,
-      [5] = T.RT_497
+      [1] = T.RT_566,
+      [2] = T.RT_556,
+      [3] = T.RT_558,
+      [4] = T.RT_505,
+      [5] = T.RT_559
     },
     TaskId = 2069922
   },
@@ -43034,7 +44995,7 @@ return ReadOnly("SkillEffects", {
         HeavyChargeId = 20601,
         MaxGrade = 1
       },
-      [2] = T.RT_316
+      [2] = T.RT_356
     },
     TaskId = 2069931
   },
@@ -43077,13 +45038,13 @@ return ReadOnly("SkillEffects", {
     HatredIncrement = 40,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_459
+      [1] = T.RT_521
     },
     TaskId = 4200102
   },
   [4200103] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_461,
+    TaskEffects = T.RT_523,
     TaskId = 4200103
   },
   [4200104] = {
@@ -43126,29 +45087,29 @@ return ReadOnly("SkillEffects", {
   [4200107] = {
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_678,
+      [1] = T.RT_761,
       [2] = {
         FXId = 4200104,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_679,
-      [4] = T.RT_189
+      [3] = T.RT_762,
+      [4] = T.RT_188
     },
     TaskId = 4200107
   },
   [4200108] = {
     TargetFilter = "Char_Sphere_Middle",
     TaskEffects = {
-      [1] = T.RT_678,
+      [1] = T.RT_761,
       [2] = {
         FXId = 4200104,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_679,
-      [4] = T.RT_189
+      [3] = T.RT_762,
+      [4] = T.RT_188
     },
     TaskId = 4200108
   },
@@ -43196,92 +45157,92 @@ return ReadOnly("SkillEffects", {
   [8500111] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Skill01_Whip01",
-    TaskEffects = T.RT_879,
+    TaskEffects = T.RT_962,
     TaskId = 8500111
   },
   [8500112] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossXibi_Skill01_Whip02",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 8500112
   },
   [8500113] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Dash_Whip01",
-    TaskEffects = T.RT_882,
+    TaskEffects = T.RT_965,
     TaskId = 8500113
   },
   [8500114] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossXibi_Dash_Whip02",
-    TaskEffects = T.RT_883,
+    TaskEffects = T.RT_966,
     TaskId = 8500114
   },
   [8500115] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossXibi_Dash_Sword",
-    TaskEffects = T.RT_885,
+    TaskEffects = T.RT_968,
     TaskId = 8500115
   },
   [8500116] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_887,
+    TaskEffects = T.RT_970,
     TaskId = 8500116
   },
   [8500117] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_889,
+    TaskEffects = T.RT_972,
     TaskId = 8500117
   },
   [8500118] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_890,
+    TaskEffects = T.RT_973,
     TaskId = 8500118
   },
   [8500119] = {
-    NotifyName = T.RT_555,
-    TaskEffects = T.RT_894,
+    NotifyName = T.RT_366,
+    TaskEffects = T.RT_977,
     TaskId = 8500119
   },
   [8500121] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Skill02_Sword01",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 8500121
   },
   [8500122] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossXibi_Skill02_Sword02",
-    TaskEffects = T.RT_879,
+    TaskEffects = T.RT_962,
     TaskId = 8500122
   },
   [8500123] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Dash_Whip01",
-    TaskEffects = T.RT_895,
+    TaskEffects = T.RT_978,
     TaskId = 8500123
   },
   [8500124] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossXibi_Dash_Whip02",
-    TaskEffects = T.RT_895,
+    TaskEffects = T.RT_978,
     TaskId = 8500124
   },
   [8500125] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossXibi_Dash_Sword",
-    TaskEffects = T.RT_880,
+    TaskEffects = T.RT_963,
     TaskId = 8500125
   },
   [8500126] = {
-    NotifyName = T.RT_555,
-    TaskEffects = T.RT_894,
+    NotifyName = T.RT_366,
+    TaskEffects = T.RT_977,
     TaskId = 8500126
   },
   [8500131] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 8500131
   },
   [8500132] = {
@@ -43291,7 +45252,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = ""
       }
     },
@@ -43306,8 +45267,8 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 5
       },
-      [2] = T.RT_897,
-      [3] = T.RT_898
+      [2] = T.RT_980,
+      [3] = T.RT_981
     },
     TaskId = 8500133
   },
@@ -43317,42 +45278,42 @@ return ReadOnly("SkillEffects", {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder101"
       },
       [2] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder102"
       },
       [3] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder103"
       },
       [4] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder104"
       },
       [5] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder105"
       },
       [6] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder106"
       }
     },
@@ -43364,42 +45325,42 @@ return ReadOnly("SkillEffects", {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder201"
       },
       [2] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder202"
       },
       [3] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder203"
       },
       [4] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder204"
       },
       [5] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder205"
       },
       [6] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder206"
       }
     },
@@ -43411,42 +45372,42 @@ return ReadOnly("SkillEffects", {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder301"
       },
       [2] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder302"
       },
       [3] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder303"
       },
       [4] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder304"
       },
       [5] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder305"
       },
       [6] = {
         CreatureId = 850031,
         Delay = 0.6,
         Function = "CreateSkillCreature",
-        Location = T.RT_896,
+        Location = T.RT_979,
         UseSaveLoc = "FieldThunder306"
       }
     },
@@ -43457,18 +45418,18 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         CreatureId = 850042,
-        Direction = T.RT_899,
+        Direction = T.RT_982,
         DirectionBase = "Creature",
         Function = "CreateSkillCreature"
       },
       [2] = {
         CreatureId = 850042,
         Function = "CreateSkillCreature",
-        Location = T.RT_900
+        Location = T.RT_983
       },
       [3] = {
         CreatureId = 850042,
-        Direction = T.RT_901,
+        Direction = T.RT_984,
         DirectionBase = "Creature",
         Function = "CreateSkillCreature"
       }
@@ -43477,7 +45438,7 @@ return ReadOnly("SkillEffects", {
   },
   [8500142] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_903,
+    TaskEffects = T.RT_986,
     TaskId = 8500142
   },
   [8500143] = {
@@ -43489,49 +45450,49 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 3
       },
-      [2] = T.RT_897,
-      [3] = T.RT_898
+      [2] = T.RT_980,
+      [3] = T.RT_981
     },
     TaskId = 8500143
   },
   [8500151] = {
     NotifyName = T.RT_2,
-    TaskEffects = T.RT_905,
+    TaskEffects = T.RT_988,
     TaskId = 8500151
   },
   [8500152] = {
     TargetFilter = "Mon_Sphere_200_360",
-    TaskEffects = T.RT_907,
+    TaskEffects = T.RT_990,
     TaskId = 8500152
   },
   [8500161] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_909,
+    TaskEffects = T.RT_992,
     TaskId = 8500161
   },
   [8500162] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_911,
+    TaskEffects = T.RT_994,
     TaskId = 8500162
   },
   [8500163] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Skill06_Donut01",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 8500163
   },
   [8500164] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossXibi_Skill06_Donut02",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 8500164
   },
   [8500165] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossXibi_Skill06_Donut03",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 8500165
   },
   [8500166] = {
@@ -43552,7 +45513,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8500166
   },
   [8500167] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -43570,68 +45531,68 @@ return ReadOnly("SkillEffects", {
   },
   [8500168] = {
     TargetFilter = "BossXibi_Skill06_Field01",
-    TaskEffects = T.RT_915,
+    TaskEffects = T.RT_998,
     TaskId = 8500168
   },
   [8500169] = {
     TargetFilter = "BossXibi_Skill06_Field02",
-    TaskEffects = T.RT_915,
+    TaskEffects = T.RT_998,
     TaskId = 8500169
   },
   [8500171] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Skill07",
-    TaskEffects = T.RT_917,
+    TaskEffects = T.RT_1000,
     TaskId = 8500171
   },
   [8500181] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossXibi_Dash_Whip01",
-    TaskEffects = T.RT_882,
+    TaskEffects = T.RT_965,
     TaskId = 8500181
   },
   [8500182] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossXibi_Dash_Whip02",
-    TaskEffects = T.RT_882,
+    TaskEffects = T.RT_965,
     TaskId = 8500182
   },
   [8500183] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_Dash_Sword",
-    TaskEffects = T.RT_885,
+    TaskEffects = T.RT_968,
     TaskId = 8500183
   },
   [8500184] = {
     NotifyName = T.RT_13,
-    TaskEffects = T.RT_894,
+    TaskEffects = T.RT_977,
     TaskId = 8500184
   },
   [8500185] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 8500185
   },
   [8500186] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
-    TaskEffects = T.RT_909,
+    TaskEffects = T.RT_992,
     TaskId = 8500186
   },
   [8500187] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "Self",
-    TaskEffects = T.RT_921,
+    TaskEffects = T.RT_1003,
     TaskId = 8500187
   },
   [8500188] = {
-    NotifyName = T.RT_922,
+    NotifyName = T.RT_1004,
     TargetFilter = "BossXibi_Skill08_Jump",
     TaskEffects = {
-      [1] = T.RT_884,
-      [2] = T.RT_902,
-      [3] = T.RT_923,
+      [1] = T.RT_967,
+      [2] = T.RT_985,
+      [3] = T.RT_1005,
       [4] = T.RT_5
     },
     TaskId = 8500188
@@ -43639,19 +45600,19 @@ return ReadOnly("SkillEffects", {
   [8500191] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossXibi_StageSkill_Donut01",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 8500191
   },
   [8500192] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossXibi_StageSkill_Donut02",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 8500192
   },
   [8500193] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossXibi_StageSkill_Donut03",
-    TaskEffects = T.RT_913,
+    TaskEffects = T.RT_996,
     TaskId = 8500193
   },
   [8500194] = {
@@ -43672,11 +45633,11 @@ return ReadOnly("SkillEffects", {
   },
   [8500195] = {
     TargetFilter = "BossXibi_StageSkill_Field01",
-    TaskEffects = T.RT_925,
+    TaskEffects = T.RT_1007,
     TaskId = 8500195
   },
   [8500196] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -43693,7 +45654,7 @@ return ReadOnly("SkillEffects", {
   },
   [8500197] = {
     TargetFilter = "BossXibi_StageSkill_Field02",
-    TaskEffects = T.RT_925,
+    TaskEffects = T.RT_1007,
     TaskId = 8500197
   },
   [8500198] = {
@@ -43714,13 +45675,13 @@ return ReadOnly("SkillEffects", {
   },
   [8500199] = {
     TargetFilter = "BossXibi_StageSkill_Field03",
-    TaskEffects = T.RT_925,
+    TaskEffects = T.RT_1007,
     TaskId = 8500199
   },
   [8501101] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLizhan_Skill01_HalfCylinder",
-    TaskEffects = T.RT_930,
+    TaskEffects = T.RT_1012,
     TaskId = 8501101
   },
   [8501102] = {
@@ -43729,19 +45690,19 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 1.1
       },
-      [2] = T.RT_931,
-      [3] = T.RT_932
+      [2] = T.RT_1013,
+      [3] = T.RT_1014
     },
     TaskId = 8501102
   },
   [8501106] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLizhan_Skill02_Cylinder",
-    TaskEffects = T.RT_934,
+    TaskEffects = T.RT_1016,
     TaskId = 8501106
   },
   [8501111] = {
@@ -43765,13 +45726,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 1.25
       },
-      [2] = T.RT_928,
+      [2] = T.RT_1010,
       [3] = {FXId = 850103, Function = "PlayFX"},
-      [4] = T.RT_932
+      [4] = T.RT_1014
     },
     TaskId = 8501112
   },
@@ -43793,12 +45754,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 0.8
       },
-      [2] = T.RT_759,
-      [3] = T.RT_932
+      [2] = T.RT_842,
+      [3] = T.RT_1014
     },
     TaskId = 8501116
   },
@@ -43806,13 +45767,13 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossLizhan_Skill04_HalfCylinder",
     TaskEffects = {
-      [1] = T.RT_935,
+      [1] = T.RT_1017,
       [2] = {
         CauseHit = "BossLizhan_Skill04",
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_932
+      [3] = T.RT_1014
     },
     TaskId = 8501117
   },
@@ -43827,37 +45788,37 @@ return ReadOnly("SkillEffects", {
       [2] = {
         CreatureId = 850102,
         Function = "CreateSkillCreature",
-        Location = T.RT_936,
+        Location = T.RT_1018,
         SetSavelocAsTarget = "1"
       },
       [3] = {
         CreatureId = 850102,
         Function = "CreateSkillCreature",
-        Location = T.RT_936,
+        Location = T.RT_1018,
         SetSavelocAsTarget = "2"
       },
       [4] = {
         CreatureId = 850102,
         Function = "CreateSkillCreature",
-        Location = T.RT_936,
+        Location = T.RT_1018,
         SetSavelocAsTarget = "3"
       },
       [5] = {
         CreatureId = 850102,
         Function = "CreateSkillCreature",
-        Location = T.RT_936,
+        Location = T.RT_1018,
         SetSavelocAsTarget = "4"
       },
       [6] = {
         CreatureId = 850102,
         Function = "CreateSkillCreature",
-        Location = T.RT_936,
+        Location = T.RT_1018,
         SetSavelocAsTarget = "5"
       },
       [7] = {
         CreatureId = 850102,
         Function = "CreateSkillCreature",
-        Location = T.RT_936,
+        Location = T.RT_1018,
         SetSavelocAsTarget = "6"
       }
     },
@@ -43868,13 +45829,13 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 0.85
       },
-      [2] = T.RT_878,
-      [3] = T.RT_937,
-      [4] = T.RT_932
+      [2] = T.RT_961,
+      [3] = T.RT_1019,
+      [4] = T.RT_1014
     },
     TaskId = 8501122
   },
@@ -43887,8 +45848,8 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_938,
-      [3] = T.RT_932
+      [2] = T.RT_1020,
+      [3] = T.RT_1014
     },
     TaskId = 8501123
   },
@@ -43902,9 +45863,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossLizhan_Skill04_Cylinder",
     TaskEffects = {
-      [1] = T.RT_939,
-      [2] = T.RT_928,
-      [3] = T.RT_932
+      [1] = T.RT_1021,
+      [2] = T.RT_1010,
+      [3] = T.RT_1014
     },
     TaskId = 8501131
   },
@@ -43912,9 +45873,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossLizhan_Skill07_Cylinder_120",
     TaskEffects = {
-      [1] = T.RT_935,
-      [2] = T.RT_931,
-      [3] = T.RT_932
+      [1] = T.RT_1017,
+      [2] = T.RT_1013,
+      [3] = T.RT_1014
     },
     TaskId = 8501132
   },
@@ -43943,7 +45904,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_926,
+        DamageTag = T.RT_1008,
         Function = "Damage",
         Rate = 1.8
       },
@@ -43952,7 +45913,7 @@ return ReadOnly("SkillEffects", {
         Function = "CutToughness",
         Value = 100
       },
-      [3] = T.RT_929
+      [3] = T.RT_1011
     },
     TaskId = 8501135
   },
@@ -43960,9 +45921,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossLizhan_Skill04_Cylinder",
     TaskEffects = {
-      [1] = T.RT_939,
-      [2] = T.RT_940,
-      [3] = T.RT_932
+      [1] = T.RT_1021,
+      [2] = T.RT_1022,
+      [3] = T.RT_1014
     },
     TaskId = 8501146
   },
@@ -43981,9 +45942,9 @@ return ReadOnly("SkillEffects", {
   [8501148] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_933,
-      [2] = T.RT_937,
-      [3] = T.RT_932
+      [1] = T.RT_1015,
+      [2] = T.RT_1019,
+      [3] = T.RT_1014
     },
     TaskId = 8501148
   },
@@ -43996,8 +45957,8 @@ return ReadOnly("SkillEffects", {
         NormalToHit = true,
         Overlap = true
       },
-      [2] = T.RT_938,
-      [3] = T.RT_932
+      [2] = T.RT_1020,
+      [3] = T.RT_1014
     },
     TaskId = 8501149
   },
@@ -44029,7 +45990,7 @@ return ReadOnly("SkillEffects", {
   [8501153] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossLizhan_Skill11_Cylinder",
-    TaskEffects = T.RT_934,
+    TaskEffects = T.RT_1016,
     TaskId = 8501153
   },
   [8501156] = {
@@ -44055,38 +46016,38 @@ return ReadOnly("SkillEffects", {
   [8501161] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLizhan_Skill01_HalfCylinder",
-    TaskEffects = T.RT_930,
+    TaskEffects = T.RT_1012,
     TaskId = 8501161
   },
   [8502101] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_943,
+    TaskEffects = T.RT_1025,
     TaskId = 8502101
   },
   [8502102] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_946,
+    TaskEffects = T.RT_1028,
     TaskId = 8502102
   },
   [8502103] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_947,
+    TaskEffects = T.RT_1029,
     TaskId = 8502103
   },
   [8502104] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_950,
+    TaskEffects = T.RT_1032,
     TaskId = 8502104
   },
   [8502105] = {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_106,
+      [2] = T.RT_105,
       [3] = {Function = "PlaySE", SEId = 850222}
     },
     TaskId = 8502105
@@ -44094,31 +46055,31 @@ return ReadOnly("SkillEffects", {
   [8502106] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_952,
+    TaskEffects = T.RT_1034,
     TaskId = 8502106
   },
   [8502107] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_954,
+    TaskEffects = T.RT_1036,
     TaskId = 8502107
   },
   [8502108] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossSaiqi_Skill04_Cylinder_300_200_360",
-    TaskEffects = T.RT_955,
+    TaskEffects = T.RT_1039,
     TaskId = 8502108
   },
   [8502109] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossSaiqi_Skill13_Cylinder_300_200_360",
-    TaskEffects = T.RT_957,
+    TaskEffects = T.RT_1041,
     TaskId = 8502109
   },
   [8502110] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_958,
+      [1] = T.RT_1042,
       [2] = {
         BuffId = 850210,
         Function = "AddBuff",
@@ -44130,44 +46091,44 @@ return ReadOnly("SkillEffects", {
   [8502111] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_963,
+    TaskEffects = T.RT_1047,
     TaskId = 8502111
   },
   [8502112] = {
-    NotifyName = T.RT_964,
+    NotifyName = T.RT_1048,
     TargetFilter = "Self",
-    TaskEffects = T.RT_970,
+    TaskEffects = T.RT_1054,
     TaskId = 8502112
   },
   [8502113] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_973,
+    TaskEffects = T.RT_1057,
     TaskId = 8502113
   },
   [8502114] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_976,
+    TaskEffects = T.RT_1060,
     TaskId = 8502114
   },
   [8502115] = {
     NotifyName = T.RT_12,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_979,
+    TaskEffects = T.RT_1063,
     TaskId = 8502115
   },
   [8502116] = {
     NotifyName = T.RT_13,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_982,
+    TaskEffects = T.RT_1066,
     TaskId = 8502116
   },
   [8502117] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_983
+      [1] = T.RT_21,
+      [2] = T.RT_1067
     },
     TaskId = 8502117
   },
@@ -44175,8 +46136,8 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_984,
-      [2] = T.RT_986,
+      [1] = T.RT_1068,
+      [2] = T.RT_1070,
       [3] = {
         Function = "EffectFunction",
         FunctionName = "RelativeLocationToTarget",
@@ -44212,27 +46173,27 @@ return ReadOnly("SkillEffects", {
   },
   [8502120] = {
     TargetFilter = "BossSaiqi_Skill07_Cylinder_300_800_360",
-    TaskEffects = T.RT_987,
+    TaskEffects = T.RT_1071,
     TaskId = 8502120
   },
   [8502121] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8502121
   },
   [8502122] = {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_989,
-      [2] = T.RT_990
+      [1] = T.RT_1073,
+      [2] = T.RT_1074
     },
     TaskId = 8502122
   },
   [8502123] = {
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_991,
+    TaskEffects = T.RT_1075,
     TaskId = 8502123
   },
   [8502124] = {
@@ -44250,105 +46211,105 @@ return ReadOnly("SkillEffects", {
   },
   [8502125] = {
     TargetFilter = "LaserTarget",
-    TaskEffects = T.RT_992,
+    TaskEffects = T.RT_1076,
     TaskId = 8502125
   },
   [8502126] = {
     TargetFilter = "LaserTarget",
-    TaskEffects = T.RT_993,
+    TaskEffects = T.RT_1077,
     TaskId = 8502126
   },
   [8502127] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_995,
+    TaskEffects = T.RT_1079,
     TaskId = 8502127
   },
   [8502128] = {
-    NotifyName = T.RT_996,
+    NotifyName = T.RT_1080,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8502128
   },
   [8502129] = {
-    NotifyName = T.RT_997,
+    NotifyName = T.RT_1081,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_999,
+    TaskEffects = T.RT_1083,
     TaskId = 8502129
   },
   [8502130] = {
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1000
+      [1] = T.RT_780,
+      [2] = T.RT_1084
     },
     TaskId = 8502130
   },
   [8502131] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8502131
   },
   [8502132] = {
-    NotifyName = T.RT_1001,
+    NotifyName = T.RT_1085,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1003,
+    TaskEffects = T.RT_1087,
     TaskId = 8502132
   },
   [8502133] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_1004,
+    TaskEffects = T.RT_1088,
     TaskId = 8502133
   },
   [8502134] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1005,
+    TaskEffects = T.RT_1089,
     TaskId = 8502134
   },
   [8502135] = {
-    NotifyName = T.RT_1006,
+    NotifyName = T.RT_1090,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1008,
+    TaskEffects = T.RT_1092,
     TaskId = 8502135
   },
   [8502136] = {
     NotifyName = T.RT_12,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1010,
+    TaskEffects = T.RT_1094,
     TaskId = 8502136
   },
   [8502137] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossSaiqi_Skill01_Cylinder_450_200_270",
-    TaskEffects = T.RT_1011,
+    TaskEffects = T.RT_1095,
     TaskId = 8502137
   },
   [8502138] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8502138
   },
   [8502139] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_1012,
+    TaskEffects = T.RT_1096,
     TaskId = 8502139
   },
   [8502140] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Sphere_300_360",
-    TaskEffects = T.RT_1013,
+    TaskEffects = T.RT_1097,
     TaskId = 8502140
   },
   [8502141] = {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Sphere_600_360",
     TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_335
+      [1] = T.RT_714,
+      [2] = T.RT_375
     },
     TaskId = 8502141
   },
@@ -44365,8 +46326,8 @@ return ReadOnly("SkillEffects", {
   [8502143] = {
     TargetFilter = "Mon_Sphere_600_360",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_335
+      [1] = T.RT_32,
+      [2] = T.RT_375
     },
     TaskId = 8502143
   },
@@ -44374,9 +46335,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_400_200_360",
     TaskEffects = {
-      [1] = T.RT_761,
-      [2] = T.RT_759,
-      [3] = T.RT_942
+      [1] = T.RT_844,
+      [2] = T.RT_842,
+      [3] = T.RT_1024
     },
     TaskId = 8502144
   },
@@ -44426,15 +46387,15 @@ return ReadOnly("SkillEffects", {
   [8502148] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_983
+      [1] = T.RT_32,
+      [2] = T.RT_1067
     },
     TaskId = 8502148
   },
   [8502149] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8502149
   },
   [8502150] = {
@@ -44459,9 +46420,9 @@ return ReadOnly("SkillEffects", {
           Y = 0
         }
       },
-      [3] = T.RT_1014,
-      [4] = T.RT_1015,
-      [5] = T.RT_990
+      [3] = T.RT_1098,
+      [4] = T.RT_1099,
+      [5] = T.RT_1074
     },
     TaskId = 8502150
   },
@@ -44487,8 +46448,8 @@ return ReadOnly("SkillEffects", {
           Y = -700
         }
       },
-      [3] = T.RT_1016,
-      [4] = T.RT_1017
+      [3] = T.RT_1100,
+      [4] = T.RT_1101
     },
     TaskId = 8502151
   },
@@ -44496,12 +46457,12 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_845,
-      [2] = T.RT_990,
-      [3] = T.RT_1014,
-      [4] = T.RT_1015,
-      [5] = T.RT_1016,
-      [6] = T.RT_1017
+      [1] = T.RT_928,
+      [2] = T.RT_1074,
+      [3] = T.RT_1098,
+      [4] = T.RT_1099,
+      [5] = T.RT_1100,
+      [6] = T.RT_1101
     },
     TaskId = 8502152
   },
@@ -44509,7 +46470,7 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_984,
+      [1] = T.RT_1068,
       [2] = {
         Function = "EffectFunction",
         FunctionName = "SaveLoc",
@@ -44551,7 +46512,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8502155
   },
   [8502156] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
@@ -44571,18 +46532,18 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1018,
-      [2] = T.RT_1019,
-      [3] = T.RT_989
+      [1] = T.RT_1102,
+      [2] = T.RT_1103,
+      [3] = T.RT_1073
     },
     TaskId = 8502157
   },
   [8502158] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_1020,
-      [2] = T.RT_1021
+      [1] = T.RT_1104,
+      [2] = T.RT_1105
     },
     TaskId = 8502158
   },
@@ -44590,11 +46551,11 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "BTTarget",
     TaskEffects = {
-      [1] = T.RT_989,
-      [2] = T.RT_1018,
-      [3] = T.RT_1019,
-      [4] = T.RT_1020,
-      [5] = T.RT_1021
+      [1] = T.RT_1073,
+      [2] = T.RT_1102,
+      [3] = T.RT_1103,
+      [4] = T.RT_1104,
+      [5] = T.RT_1105
     },
     TaskId = 8502159
   },
@@ -44652,7 +46613,7 @@ return ReadOnly("SkillEffects", {
       [3] = {
         CreatureId = 850223,
         Function = "CreateSkillCreature",
-        Location = T.RT_1022
+        Location = T.RT_1106
       },
       [4] = {
         CreatureId = 850223,
@@ -44710,7 +46671,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8502163
   },
   [8502164] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -44723,22 +46684,22 @@ return ReadOnly("SkillEffects", {
   [8502165] = {
     TargetFilter = "BossSaiqi_Skill23_Cylinder_1000_1000_360",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_874,
-      [3] = T.RT_335
+      [1] = T.RT_32,
+      [2] = T.RT_957,
+      [3] = T.RT_375
     },
     TaskId = 8502165
   },
   [8503101] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill01_L",
-    TaskEffects = T.RT_1027,
+    TaskEffects = T.RT_1111,
     TaskId = 8503101
   },
   [8503106] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill01_R",
-    TaskEffects = T.RT_1027,
+    TaskEffects = T.RT_1111,
     TaskId = 8503106
   },
   [8503111] = {
@@ -44746,32 +46707,32 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Skill02_Cylinder01",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_1028,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1112,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 8503111
   },
   [8503112] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossShijingzhe_Skill02_Cylinder02",
-    TaskEffects = T.RT_1043,
+    TaskEffects = T.RT_1127,
     TaskId = 8503112
   },
   [8503116] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1031,
+    TaskEffects = T.RT_1115,
     TaskId = 8503116
   },
   [8503117] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1045,
+    TaskEffects = T.RT_1129,
     TaskId = 8503117
   },
   [8503118] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Cylinder_320_250_360",
-    TaskEffects = T.RT_1029,
+    TaskEffects = T.RT_1113,
     TaskId = 8503118
   },
   [8503119] = {
@@ -44786,7 +46747,7 @@ return ReadOnly("SkillEffects", {
         },
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1046
+        Location = T.RT_1130
       },
       [2] = {
         CreatureId = 850307,
@@ -44797,45 +46758,45 @@ return ReadOnly("SkillEffects", {
         },
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1046
+        Location = T.RT_1130
       },
       [3] = {
         CreatureId = 850307,
-        Direction = T.RT_1047,
+        Direction = T.RT_1131,
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1046
+        Location = T.RT_1130
       },
-      [4] = T.RT_1033
+      [4] = T.RT_1117
     },
     TaskId = 8503119
   },
   [8503121] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill03_Cylinder_1000_200_360",
-    TaskEffects = T.RT_1034,
+    TaskEffects = T.RT_1118,
     TaskId = 8503121
   },
   [8503122] = {
-    NotifyName = T.RT_1048,
+    NotifyName = T.RT_1132,
     TargetFilter = "BossShijingzhe_Skill03_Cylinder_1000_200_360",
-    TaskEffects = T.RT_554,
+    TaskEffects = T.RT_620,
     TaskId = 8503122
   },
   [8503126] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1036,
+    TaskEffects = T.RT_1120,
     TaskId = 8503126
   },
   [8503127] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1038,
+    TaskEffects = T.RT_1122,
     TaskId = 8503127
   },
   [8503128] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill05_RushPillar",
-    TaskEffects = T.RT_1050,
+    TaskEffects = T.RT_1134,
     TaskId = 8503128
   },
   [8503129] = {
@@ -44843,25 +46804,25 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Cylinder_600_350_360",
     TaskEffects = {
       [1] = T.RT_14,
-      [2] = T.RT_1032,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [2] = T.RT_1116,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 8503129
   },
   [8503131] = {
     NotifyName = T.RT_2,
-    TaskEffects = T.RT_1040,
+    TaskEffects = T.RT_1124,
     TaskId = 8503131
   },
   [8503132] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossShijingzhe_Skill07_Cylinder01",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1024,
-      [3] = T.RT_1025,
-      [4] = T.RT_1051
+      [1] = T.RT_21,
+      [2] = T.RT_1108,
+      [3] = T.RT_1109,
+      [4] = T.RT_1135
     },
     TaskId = 8503132
   },
@@ -44870,9 +46831,9 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossShijingzhe_Skill07_Cylinder02",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1024,
-      [3] = T.RT_1025,
-      [4] = T.RT_1051
+      [2] = T.RT_1108,
+      [3] = T.RT_1109,
+      [4] = T.RT_1135
     },
     TaskId = 8503133
   },
@@ -44880,10 +46841,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "BossShijingzhe_Skill07_Cylinder03",
     TaskEffects = {
-      [1] = T.RT_757,
-      [2] = T.RT_1032,
-      [3] = T.RT_1025,
-      [4] = T.RT_1051
+      [1] = T.RT_840,
+      [2] = T.RT_1116,
+      [3] = T.RT_1109,
+      [4] = T.RT_1135
     },
     TaskId = 8503134
   },
@@ -44891,52 +46852,52 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1053,
-      [2] = T.RT_1054,
-      [3] = T.RT_1055,
-      [4] = T.RT_1056
+      [1] = T.RT_1137,
+      [2] = T.RT_1138,
+      [3] = T.RT_1139,
+      [4] = T.RT_1140
     },
     TaskId = 8503136
   },
   [8503137] = {
     NotifyName = T.RT_12,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1060,
+    TaskEffects = T.RT_1144,
     TaskId = 8503137
   },
   [8503138] = {
     NotifyName = T.RT_13,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1053,
-      [2] = T.RT_1054,
-      [3] = T.RT_1055,
-      [4] = T.RT_1056,
-      [5] = T.RT_1061
+      [1] = T.RT_1137,
+      [2] = T.RT_1138,
+      [3] = T.RT_1139,
+      [4] = T.RT_1140,
+      [5] = T.RT_1145
     },
     TaskId = 8503138
   },
   [8503139] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1060,
+    TaskEffects = T.RT_1144,
     TaskId = 8503139
   },
   [8503140] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1053,
-      [2] = T.RT_1054,
-      [3] = T.RT_1066,
-      [4] = T.RT_1061
+      [1] = T.RT_1137,
+      [2] = T.RT_1138,
+      [3] = T.RT_1150,
+      [4] = T.RT_1145
     },
     TaskId = 8503140
   },
   [8503141] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8503141
   },
   [8503142] = {
@@ -44952,37 +46913,37 @@ return ReadOnly("SkillEffects", {
           Radius = 1000
         }
       },
-      [2] = T.RT_1062,
-      [3] = T.RT_1063,
-      [4] = T.RT_1064,
-      [5] = T.RT_1065
+      [2] = T.RT_1146,
+      [3] = T.RT_1147,
+      [4] = T.RT_1148,
+      [5] = T.RT_1149
     },
     TaskId = 8503142
   },
   [8503143] = {
     NotifyName = T.RT_12,
-    TaskEffects = T.RT_1071,
+    TaskEffects = T.RT_1155,
     TaskId = 8503143
   },
   [8503144] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossShijingzhe_Skill03_Cylinder_1000_200_360",
-    TaskEffects = T.RT_1034,
+    TaskEffects = T.RT_1118,
     TaskId = 8503144
   },
   [8503145] = {
     TargetFilter = "BossShijingzhe_Cylinder_1000_200_360",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_1032,
-      [3] = T.RT_1025,
-      [4] = T.RT_1033
+      [1] = T.RT_780,
+      [2] = T.RT_1116,
+      [3] = T.RT_1109,
+      [4] = T.RT_1117
     },
     TaskId = 8503145
   },
   [8503146] = {
     NotifyName = T.RT_2,
-    TaskEffects = T.RT_1073,
+    TaskEffects = T.RT_1157,
     TaskId = 8503146
   },
   [8503147] = {
@@ -45004,15 +46965,15 @@ return ReadOnly("SkillEffects", {
   [8503148] = {
     TargetFilter = "BossShijingzhe_Target",
     TaskEffects = {
-      [1] = T.RT_924,
+      [1] = T.RT_1006,
       [2] = {
         CauseHit = "LightHit_60",
         Function = "CutToughness",
         Value = 30
       },
-      [3] = T.RT_937,
-      [4] = T.RT_1074,
-      [5] = T.RT_1033
+      [3] = T.RT_1019,
+      [4] = T.RT_1158,
+      [5] = T.RT_1117
     },
     TaskId = 8503148
   },
@@ -45023,7 +46984,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           10,
           50,
@@ -45033,7 +46994,7 @@ return ReadOnly("SkillEffects", {
       [2] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           10,
           -50,
@@ -45043,14 +47004,14 @@ return ReadOnly("SkillEffects", {
       [3] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
-        Rotation = T.RT_901
+        Location = T.RT_1159,
+        Rotation = T.RT_984
       },
       [4] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
-        Rotation = T.RT_899
+        Location = T.RT_1159,
+        Rotation = T.RT_982
       }
     },
     TaskId = 8503151
@@ -45062,7 +47023,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           23,
           -30,
@@ -45072,7 +47033,7 @@ return ReadOnly("SkillEffects", {
       [2] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           23,
           30,
@@ -45082,7 +47043,7 @@ return ReadOnly("SkillEffects", {
       [3] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           36,
           -30,
@@ -45092,7 +47053,7 @@ return ReadOnly("SkillEffects", {
       [4] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           36,
           30,
@@ -45109,7 +47070,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           40,
           -40,
@@ -45126,7 +47087,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850316,
         Function = "CreateSkillCreature",
-        Location = T.RT_1075,
+        Location = T.RT_1159,
         Rotation = {
           50,
           60,
@@ -45139,7 +47100,7 @@ return ReadOnly("SkillEffects", {
   [8503156] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Cylinder_skill12_L",
-    TaskEffects = T.RT_1076,
+    TaskEffects = T.RT_1160,
     TaskId = 8503156
   },
   [8503157] = {
@@ -45147,17 +47108,17 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         CreatureId = 850307,
-        Direction = T.RT_1077,
+        Direction = T.RT_1161,
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1078
+        Location = T.RT_1162
       },
       [2] = {
         CreatureId = 850307,
-        Direction = T.RT_1079,
+        Direction = T.RT_1163,
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1078
+        Location = T.RT_1162
       },
       [3] = {
         CreatureId = 850307,
@@ -45168,7 +47129,7 @@ return ReadOnly("SkillEffects", {
         },
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1078
+        Location = T.RT_1162
       }
     },
     TaskId = 8503157
@@ -45176,17 +47137,17 @@ return ReadOnly("SkillEffects", {
   [8503158] = {
     TargetFilter = "BossShijingzhe_Target",
     TaskEffects = {
-      [1] = T.RT_867,
-      [2] = T.RT_1028,
-      [3] = T.RT_1025,
-      [4] = T.RT_1026
+      [1] = T.RT_950,
+      [2] = T.RT_1112,
+      [3] = T.RT_1109,
+      [4] = T.RT_1110
     },
     TaskId = 8503158
   },
   [8503161] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Cylinder_skill12_R",
-    TaskEffects = T.RT_1076,
+    TaskEffects = T.RT_1160,
     TaskId = 8503161
   },
   [8503162] = {
@@ -45194,10 +47155,10 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         CreatureId = 850307,
-        Direction = T.RT_1077,
+        Direction = T.RT_1161,
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1080
+        Location = T.RT_1164
       },
       [2] = {
         CreatureId = 850307,
@@ -45208,14 +47169,14 @@ return ReadOnly("SkillEffects", {
         },
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1080
+        Location = T.RT_1164
       },
       [3] = {
         CreatureId = 850307,
-        Direction = T.RT_900,
+        Direction = T.RT_983,
         DirectionBase = "Creature",
         Function = "CreateSkillCreature",
-        Location = T.RT_1080
+        Location = T.RT_1164
       }
     },
     TaskId = 8503162
@@ -45226,22 +47187,22 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 850308,
         Function = "CreateSkillCreature",
-        Location = T.RT_1081
+        Location = T.RT_1165
       },
       [2] = {
         CreatureId = 850309,
         Function = "CreateSkillCreature",
-        Location = T.RT_1081
+        Location = T.RT_1165
       },
       [3] = {
         CreatureId = 850310,
         Function = "CreateSkillCreature",
-        Location = T.RT_1081
+        Location = T.RT_1165
       },
       [4] = {
         CreatureId = 850311,
         Function = "CreateSkillCreature",
-        Location = T.RT_1081
+        Location = T.RT_1165
       }
     },
     TaskId = 8503166
@@ -45249,10 +47210,10 @@ return ReadOnly("SkillEffects", {
   [8503167] = {
     TargetFilter = "BossShijingzhe_Sphere_3000_360_NoMch",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_734,
-      [3] = T.RT_1025,
-      [4] = T.RT_1033
+      [1] = T.RT_32,
+      [2] = T.RT_817,
+      [3] = T.RT_1109,
+      [4] = T.RT_1117
     },
     TaskId = 8503167
   },
@@ -45307,12 +47268,12 @@ return ReadOnly("SkillEffects", {
   [8503176] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8503176
   },
   [8503177] = {
     TargetFilter = "BossShijingzhe_Cylinder_600_200_360",
-    TaskEffects = T.RT_1083,
+    TaskEffects = T.RT_1167,
     TaskId = 8503177
   },
   [8503181] = {
@@ -45331,7 +47292,7 @@ return ReadOnly("SkillEffects", {
   [8503182] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill13_Select",
-    TaskEffects = T.RT_1087,
+    TaskEffects = T.RT_1171,
     TaskId = 8503182
   },
   [8503183] = {
@@ -45342,84 +47303,84 @@ return ReadOnly("SkillEffects", {
         CauseHit = "BossShijingzhe_Effect8503182",
         Function = "GrabHit"
       },
-      [2] = T.RT_545
+      [2] = T.RT_611
     },
     TaskId = 8503183
   },
   [8503184] = {
     NotifyName = T.RT_13,
     TargetFilter = "Boss_Grab_GetActorByEid",
-    TaskEffects = T.RT_1088,
+    TaskEffects = T.RT_1172,
     TaskId = 8503184
   },
   [8503185] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill13_Howl_Pillar",
-    TaskEffects = T.RT_1050,
+    TaskEffects = T.RT_1134,
     TaskId = 8503185
   },
   [8503186] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossShijingzhe_Skill11_Donut01",
-    TaskEffects = T.RT_1089,
+    TaskEffects = T.RT_1173,
     TaskId = 8503186
   },
   [8503187] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossShijingzhe_Skill11_Donut02",
-    TaskEffects = T.RT_1089,
+    TaskEffects = T.RT_1173,
     TaskId = 8503187
   },
   [8503188] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossShijingzhe_Skill11_Donut03",
-    TaskEffects = T.RT_1089,
+    TaskEffects = T.RT_1173,
     TaskId = 8503188
   },
   [8503191] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8503191
   },
   [8503192] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1053,
-      [2] = T.RT_1054,
-      [3] = T.RT_1056
+      [1] = T.RT_1137,
+      [2] = T.RT_1138,
+      [3] = T.RT_1140
     },
     TaskId = 8503192
   },
   [8503193] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1060,
+    TaskEffects = T.RT_1144,
     TaskId = 8503193
   },
   [8503194] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1053,
-      [2] = T.RT_1054,
-      [3] = T.RT_1057,
-      [4] = T.RT_1056,
-      [5] = T.RT_1059
+      [1] = T.RT_1137,
+      [2] = T.RT_1138,
+      [3] = T.RT_1141,
+      [4] = T.RT_1140,
+      [5] = T.RT_1143
     },
     TaskId = 8503194
   },
   [8503195] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1053,
-      [2] = T.RT_1066,
-      [3] = T.RT_1055,
-      [4] = T.RT_1058,
-      [5] = T.RT_1061
+      [1] = T.RT_1137,
+      [2] = T.RT_1150,
+      [3] = T.RT_1139,
+      [4] = T.RT_1142,
+      [5] = T.RT_1145
     },
     TaskId = 8503195
   },
   [8503196] = {
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8503196
   },
   [8503197] = {
@@ -45434,7 +47395,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503197
   },
   [8503198] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -45458,7 +47419,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503201
   },
   [8503202] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -45485,7 +47446,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503203
   },
   [8503204] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {BuffId = 850312, Function = "RemoveBuff"}
@@ -45501,7 +47462,7 @@ return ReadOnly("SkillEffects", {
         Function = "AddBuff",
         LastTime = 31
       },
-      [2] = T.RT_1090
+      [2] = T.RT_1174
     },
     TaskId = 8503205
   },
@@ -45519,25 +47480,25 @@ return ReadOnly("SkillEffects", {
   [8503207] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_873,
-      [2] = T.RT_106,
-      [3] = T.RT_1051
+      [1] = T.RT_956,
+      [2] = T.RT_105,
+      [3] = T.RT_1135
     },
     TaskId = 8503207
   },
   [8503208] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1093,
-      [2] = T.RT_1093,
-      [3] = T.RT_1093,
-      [4] = T.RT_1093
+      [1] = T.RT_1177,
+      [2] = T.RT_1177,
+      [3] = T.RT_1177,
+      [4] = T.RT_1177
     },
     TaskId = 8503208
   },
   [8503209] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -45584,7 +47545,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 7.3
       },
-      [2] = T.RT_1033
+      [2] = T.RT_1117
     },
     TaskId = 8503211
   },
@@ -45598,12 +47559,12 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 1
       },
-      [2] = T.RT_1033
+      [2] = T.RT_1117
     },
     TaskId = 8503212
   },
   [8503213] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
       [1] = {
         CreatureId = 850326,
@@ -45627,7 +47588,7 @@ return ReadOnly("SkillEffects", {
           579.5556,
           0
         },
-        Rotation = T.RT_145
+        Rotation = T.RT_144
       },
       [3] = {
         CreatureId = 850326,
@@ -45651,7 +47612,7 @@ return ReadOnly("SkillEffects", {
           491.4912,
           0
         },
-        Rotation = T.RT_1094
+        Rotation = T.RT_1178
       },
       [5] = {
         CreatureId = 850326,
@@ -45661,7 +47622,7 @@ return ReadOnly("SkillEffects", {
           424.2642,
           0
         },
-        Rotation = T.RT_188
+        Rotation = T.RT_187
       },
       [6] = {
         CreatureId = 850326,
@@ -45681,7 +47642,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503213
   },
   [8503214] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
       [1] = {
         CreatureId = 850326,
@@ -45771,7 +47732,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503214
   },
   [8503215] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
       [1] = {
         CreatureId = 850326,
@@ -45795,7 +47756,7 @@ return ReadOnly("SkillEffects", {
           -424.2642,
           0
         },
-        Rotation = T.RT_379
+        Rotation = T.RT_427
       },
       [3] = {
         CreatureId = 850326,
@@ -45857,7 +47818,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503215
   },
   [8503216] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
       [1] = {
         CreatureId = 850326,
@@ -45923,7 +47884,7 @@ return ReadOnly("SkillEffects", {
           -424.2642,
           0
         },
-        Rotation = T.RT_380
+        Rotation = T.RT_428
       },
       [6] = {
         CreatureId = 850326,
@@ -45943,7 +47904,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503216
   },
   [8503217] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
       [1] = {
         CreatureId = 850326,
@@ -46033,7 +47994,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 8503217
   },
   [8503218] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TaskEffects = {
       [1] = {
         CreatureId = 850326,
@@ -46057,7 +48018,7 @@ return ReadOnly("SkillEffects", {
           424.2642,
           0
         },
-        Rotation = T.RT_354
+        Rotation = T.RT_398
       },
       [3] = {
         CreatureId = 850326,
@@ -46095,7 +48056,7 @@ return ReadOnly("SkillEffects", {
           579.5556,
           0
         },
-        Rotation = T.RT_144
+        Rotation = T.RT_143
       },
       [6] = {
         CreatureId = 850326,
@@ -46124,14 +48085,14 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.07
       },
-      [2] = T.RT_1033
+      [2] = T.RT_1117
     },
     TaskId = 8503219
   },
   [8503220] = {
     NotifyName = {"hit93"},
     TargetFilter = "BossShijingzhe_Skill15_ClearPillar",
-    TaskEffects = T.RT_1050,
+    TaskEffects = T.RT_1134,
     TaskId = 8503220
   },
   [8503221] = {
@@ -46160,13 +48121,13 @@ return ReadOnly("SkillEffects", {
   [8505101] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill01_Cylinder_01",
-    TaskEffects = T.RT_1121,
+    TaskEffects = T.RT_1205,
     TaskId = 8505101
   },
   [8505102] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLianhuo_Skill01_Cylinder_02",
-    TaskEffects = T.RT_1122,
+    TaskEffects = T.RT_1206,
     TaskId = 8505102
   },
   [8505103] = {
@@ -46174,57 +48135,57 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossLianhuo_Skill01_Cylinder_02",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_605,
-      [3] = T.RT_1130
+      [2] = T.RT_688,
+      [3] = T.RT_1214
     },
     TaskId = 8505103
   },
   [8505104] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossLianhuo_Skill01_Cross",
-    TaskEffects = T.RT_1131,
+    TaskEffects = T.RT_1215,
     TaskId = 8505104
   },
   [8505105] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_01",
-    TaskEffects = T.RT_1123,
+    TaskEffects = T.RT_1207,
     TaskId = 8505105
   },
   [8505106] = {
-    NotifyName = T.RT_1124,
+    NotifyName = T.RT_1208,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_02",
-    TaskEffects = T.RT_1125,
+    TaskEffects = T.RT_1209,
     TaskId = 8505106
   },
   [8505107] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_03",
-    TaskEffects = T.RT_1126,
+    TaskEffects = T.RT_1210,
     TaskId = 8505107
   },
   [8505108] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_03",
-    TaskEffects = T.RT_1127,
+    TaskEffects = T.RT_1211,
     TaskId = 8505108
   },
   [8505109] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "BossLianhuo_Skill01_Cross",
-    TaskEffects = T.RT_1131,
+    TaskEffects = T.RT_1215,
     TaskId = 8505109
   },
   [8505110] = {
-    NotifyName = T.RT_918,
+    NotifyName = T.RT_367,
     TargetFilter = "Self",
-    TaskEffects = T.RT_909,
+    TaskEffects = T.RT_992,
     TaskId = 8505110
   },
   [8505111] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill03_Cylinder",
-    TaskEffects = T.RT_1129,
+    TaskEffects = T.RT_1213,
     TaskId = 8505111
   },
   [8505112] = {
@@ -46241,7 +48202,7 @@ return ReadOnly("SkillEffects", {
   },
   [8505113] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8505113
   },
   [8505114] = {
@@ -46259,7 +48220,7 @@ return ReadOnly("SkillEffects", {
   [8505115] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
+      [1] = T.RT_32,
       [2] = {
         FixLocation = true,
         Function = "CreateUnit",
@@ -46269,34 +48230,34 @@ return ReadOnly("SkillEffects", {
         UnitId = 850502,
         UnitType = "MechanismSummon"
       },
-      [3] = T.RT_1128
+      [3] = T.RT_1212
     },
     TaskId = 8505115
   },
   [8505116] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1133,
+    TaskEffects = T.RT_1217,
     TaskId = 8505116
   },
   [8505117] = {
-    NotifyName = T.RT_1124,
+    NotifyName = T.RT_1208,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1135,
+      [1] = T.RT_1219,
       [2] = {
         CreatureId = 850502,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
-        Rotation = T.RT_188,
+        Location = T.RT_1218,
+        Rotation = T.RT_187,
         UseRelativeOffset = true,
         UseSaveLoc = "First1"
       },
       [3] = {
         CreatureId = 850502,
         Function = "CreateSkillCreature",
-        Location = T.RT_1134,
-        Rotation = T.RT_188,
+        Location = T.RT_1218,
+        Rotation = T.RT_187,
         UseRelativeOffset = true,
         UseSaveLoc = "First2"
       }
@@ -46305,36 +48266,36 @@ return ReadOnly("SkillEffects", {
   },
   [8505118] = {
     TargetFilter = "Mon_Cylinder_300_200_360",
-    TaskEffects = T.RT_1136,
+    TaskEffects = T.RT_1220,
     TaskId = 8505118
   },
   [8505119] = {
     NotifyName = T.RT_13,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1139,
+    TaskEffects = T.RT_1223,
     TaskId = 8505119
   },
   [8505120] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1141,
+    TaskEffects = T.RT_1225,
     TaskId = 8505120
   },
   [8505121] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1144,
+    TaskEffects = T.RT_1228,
     TaskId = 8505121
   },
   [8505122] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_03",
-    TaskEffects = T.RT_1126,
+    TaskEffects = T.RT_1210,
     TaskId = 8505122
   },
   [8505123] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8505123
   },
   [8505124] = {
@@ -46351,41 +48312,41 @@ return ReadOnly("SkillEffects", {
   },
   [8505125] = {
     TargetFilter = "BossLianhuo_Skill05_Cross",
-    TaskEffects = T.RT_1136,
+    TaskEffects = T.RT_1220,
     TaskId = 8505125
   },
   [8505126] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill06_Cylinder",
-    TaskEffects = T.RT_1145,
+    TaskEffects = T.RT_1229,
     TaskId = 8505126
   },
   [8505127] = {
     NotifyName = T.RT_9,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1151,
+    TaskEffects = T.RT_1235,
     TaskId = 8505127
   },
   [8505128] = {
     TargetFilter = "BossLianhuo_Skill06_Cylinder_02",
     TaskEffects = {
-      [1] = T.RT_1119,
-      [2] = T.RT_1128,
-      [3] = T.RT_1130,
-      [4] = T.RT_778
+      [1] = T.RT_1203,
+      [2] = T.RT_1212,
+      [3] = T.RT_1214,
+      [4] = T.RT_861
     },
     TaskId = 8505128
   },
   [8505129] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossLianhuo_Skill06_Cylinder",
-    TaskEffects = T.RT_1152,
+    TaskEffects = T.RT_1236,
     TaskId = 8505129
   },
   [8505130] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_855,
+    TaskEffects = T.RT_938,
     TaskId = 8505130
   },
   [8505131] = {
@@ -46402,19 +48363,19 @@ return ReadOnly("SkillEffects", {
   },
   [8505132] = {
     TargetFilter = "BossLianhuo_Skill07_Select",
-    TaskEffects = T.RT_1087,
+    TaskEffects = T.RT_1171,
     TaskId = 8505132
   },
   [8505133] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossLianhuo_Skill07_GetActor",
-    TaskEffects = T.RT_1154,
+    TaskEffects = T.RT_1238,
     TaskId = 8505133
   },
   [8505134] = {
     NotifyName = T.RT_13,
     TargetFilter = "BossLianhuo_Skill07_GetActor",
-    TaskEffects = T.RT_1088,
+    TaskEffects = T.RT_1172,
     TaskId = 8505134
   },
   [8505135] = {
@@ -46425,25 +48386,25 @@ return ReadOnly("SkillEffects", {
         Function = "ActiveStaticCreator",
         StaticCreatorId = 1660122
       },
-      [2] = T.RT_1116
+      [2] = T.RT_1200
     },
     TaskId = 8505135
   },
   [8505136] = {
-    NotifyName = T.RT_1155,
+    NotifyName = T.RT_1239,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1157,
+    TaskEffects = T.RT_1241,
     TaskId = 8505136
   },
   [8505137] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1159,
+    TaskEffects = T.RT_1243,
     TaskId = 8505137
   },
   [8505138] = {
-    NotifyName = T.RT_1160,
+    NotifyName = T.RT_1244,
     TargetFilter = "Self",
-    TaskEffects = T.RT_1162,
+    TaskEffects = T.RT_1246,
     TaskId = 8505138
   },
   [8505139] = {
@@ -46453,62 +48414,62 @@ return ReadOnly("SkillEffects", {
       "hit22"
     },
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_988,
+    TaskEffects = T.RT_1072,
     TaskId = 8505139
   },
   [8505140] = {
-    NotifyName = T.RT_1163,
+    NotifyName = T.RT_1247,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1165,
+    TaskEffects = T.RT_1249,
     TaskId = 8505140
   },
   [8505141] = {
-    NotifyName = T.RT_1166,
+    NotifyName = T.RT_1250,
     TargetFilter = "BossLianhuo_Skill08_Cylinder",
-    TaskEffects = T.RT_1145,
+    TaskEffects = T.RT_1229,
     TaskId = 8505141
   },
   [8505142] = {
-    NotifyName = T.RT_1167,
+    NotifyName = T.RT_1251,
     TargetFilter = "AlmostAllEnemy",
-    TaskEffects = T.RT_1168,
+    TaskEffects = T.RT_1252,
     TaskId = 8505142
   },
   [8505143] = {
-    NotifyName = T.RT_1167,
+    NotifyName = T.RT_1251,
     TargetFilter = "AlmostAllEnemy",
     TaskEffects = {
       [1] = {
         Function = "InactiveStaticCreator",
         StaticCreatorId = 1660122
       },
-      [2] = T.RT_1169
+      [2] = T.RT_1253
     },
     TaskId = 8505143
   },
   [8505144] = {
-    NotifyName = T.RT_1170,
+    NotifyName = T.RT_1254,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1173,
+    TaskEffects = T.RT_1257,
     TaskId = 8505144
   },
   [8505145] = {
-    NotifyName = T.RT_1174,
+    NotifyName = T.RT_1258,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1178,
+    TaskEffects = T.RT_1262,
     TaskId = 8505145
   },
   [8505146] = {
-    NotifyName = T.RT_1179,
+    NotifyName = T.RT_1263,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1181,
+    TaskEffects = T.RT_1265,
     TaskId = 8505146
   },
   [8505147] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_914,
-      [2] = T.RT_1120
+      [1] = T.RT_997,
+      [2] = T.RT_1204
     },
     TaskId = 8505147
   },
@@ -46516,26 +48477,26 @@ return ReadOnly("SkillEffects", {
     NotifyName = {"hit27"},
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1182
+      [1] = T.RT_1266
     },
     TaskId = 8505148
   },
   [8505149] = {
-    NotifyName = T.RT_1183,
+    NotifyName = T.RT_1267,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1184
+      [1] = T.RT_1268
     },
     TaskId = 8505149
   },
   [8505150] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_1185,
+    TaskEffects = T.RT_1269,
     TaskId = 8505150
   },
   [8505151] = {
     TargetFilter = "Mon_Sphere_200_360",
-    TaskEffects = T.RT_1185,
+    TaskEffects = T.RT_1269,
     TaskId = 8505151
   },
   [8505152] = {
@@ -46553,19 +48514,19 @@ return ReadOnly("SkillEffects", {
   [8505153] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossLianhuo_Skill12_Rectangle",
-    TaskEffects = T.RT_1186,
+    TaskEffects = T.RT_1270,
     TaskId = 8505153
   },
   [8505154] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossLianhuo_Skill02_Cylinder_01",
-    TaskEffects = T.RT_1188,
+    TaskEffects = T.RT_1272,
     TaskId = 8505154
   },
   [8505155] = {
-    NotifyName = T.RT_1189,
+    NotifyName = T.RT_1273,
     TargetFilter = "BTTarget",
-    TaskEffects = T.RT_1191,
+    TaskEffects = T.RT_1275,
     TaskId = 8505155
   },
   [8505156] = {
@@ -46652,7 +48613,7 @@ return ReadOnly("SkillEffects", {
   [8505161] = {
     NotifyName = {"hit28"},
     TargetFilter = "Self",
-    TaskEffects = T.RT_1151,
+    TaskEffects = T.RT_1235,
     TaskId = 8505161
   },
   [8505162] = {
@@ -46686,22 +48647,22 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossLinen_Skill01",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1250
+      [2] = T.RT_1334
     },
     TaskId = 8512901
   },
   [8512906] = {
     NotifyName = T.RT_2,
     TargetFilter = "Target",
-    TaskEffects = T.RT_1272,
+    TaskEffects = T.RT_1356,
     TaskId = 8512906
   },
   [8512907] = {
     TargetFilter = "BossLinen_Skill02_Scene",
     TaskEffects = {
-      [1] = T.RT_545,
-      [2] = T.RT_1254,
-      [3] = T.RT_1255
+      [1] = T.RT_611,
+      [2] = T.RT_1338,
+      [3] = T.RT_1339
     },
     TaskId = 8512907
   },
@@ -46713,7 +48674,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 8512902,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_1273,
+      [2] = T.RT_1357,
       [3] = {
         CreatureId = 8512904,
         Delay = 0.333,
@@ -46775,7 +48736,7 @@ return ReadOnly("SkillEffects", {
         Delay = 0.133,
         Function = "CreateSkillCreature"
       },
-      [7] = T.RT_1273,
+      [7] = T.RT_1357,
       [8] = {
         CreatureId = 8512907,
         Delay = 0.2,
@@ -46787,25 +48748,25 @@ return ReadOnly("SkillEffects", {
   [8512914] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_545,
-      [2] = T.RT_1258,
-      [3] = T.RT_1255
+      [1] = T.RT_611,
+      [2] = T.RT_1342,
+      [3] = T.RT_1339
     },
     TaskId = 8512914
   },
   [8512915] = {
     TargetFilter = "BossLinen_Skill03_Scene1",
     TaskEffects = {
-      [1] = T.RT_1259,
-      [2] = T.RT_545,
-      [3] = T.RT_1255
+      [1] = T.RT_1343,
+      [2] = T.RT_611,
+      [3] = T.RT_1339
     },
     TaskId = 8512915
   },
   [8512956] = {
     NotifyName = T.RT_2,
     TargetFilter = "Target",
-    TaskEffects = T.RT_1272,
+    TaskEffects = T.RT_1356,
     TaskId = 8512956
   },
   [8512991] = {
@@ -46901,36 +48862,36 @@ return ReadOnly("SkillEffects", {
   [8519103] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1354,
-      [2] = T.RT_1355,
-      [3] = T.RT_1356
+      [1] = T.RT_1438,
+      [2] = T.RT_1439,
+      [3] = T.RT_1440
     },
     TaskId = 8519103
   },
   [8519104] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1357,
-      [2] = T.RT_1358,
-      [3] = T.RT_1359
+      [1] = T.RT_1441,
+      [2] = T.RT_1442,
+      [3] = T.RT_1443
     },
     TaskId = 8519104
   },
   [8519105] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1354,
-      [2] = T.RT_1360,
-      [3] = T.RT_1361
+      [1] = T.RT_1438,
+      [2] = T.RT_1444,
+      [3] = T.RT_1445
     },
     TaskId = 8519105
   },
   [8519106] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1362,
-      [2] = T.RT_1355,
-      [3] = T.RT_1363
+      [1] = T.RT_1446,
+      [2] = T.RT_1439,
+      [3] = T.RT_1447
     },
     TaskId = 8519106
   },
@@ -46953,9 +48914,9 @@ return ReadOnly("SkillEffects", {
     TaskId = 8519108
   },
   [8521001] = {
-    NotifyName = T.RT_571,
+    NotifyName = T.RT_636,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1409,
+    TaskEffects = T.RT_1493,
     TaskId = 8521001
   },
   [8521002] = {
@@ -46963,7 +48924,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Mon_Cylinder_300_200_360",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_1351,
+      [2] = T.RT_1435,
       [3] = {Function = "PlaySE", SEId = 852105}
     },
     TaskId = 8521002
@@ -46980,35 +48941,35 @@ return ReadOnly("SkillEffects", {
       [2] = {
         CreatureId = 852101,
         Function = "CreateSkillCreature",
-        Location = T.RT_1410,
+        Location = T.RT_1494,
         UseRelativeOffset = true,
         UseSaveLoc = "Target1"
       },
       [3] = {
         CreatureId = 852101,
         Function = "CreateSkillCreature",
-        Location = T.RT_1410,
+        Location = T.RT_1494,
         UseRelativeOffset = true,
         UseSaveLoc = "Target2"
       },
       [4] = {
         CreatureId = 852101,
         Function = "CreateSkillCreature",
-        Location = T.RT_1410,
+        Location = T.RT_1494,
         UseRelativeOffset = true,
         UseSaveLoc = "Target3"
       },
       [5] = {
         CreatureId = 852101,
         Function = "CreateSkillCreature",
-        Location = T.RT_1410,
+        Location = T.RT_1494,
         UseRelativeOffset = true,
         UseSaveLoc = "Target4"
       },
       [6] = {
         CreatureId = 852101,
         Function = "CreateSkillCreature",
-        Location = T.RT_1410,
+        Location = T.RT_1494,
         UseRelativeOffset = true,
         UseSaveLoc = "Target5"
       }
@@ -47018,18 +48979,18 @@ return ReadOnly("SkillEffects", {
   [8521004] = {
     TargetFilter = "Mon_Cylinder_150_400_360",
     TaskEffects = {
-      [1] = T.RT_807,
-      [2] = T.RT_759
+      [1] = T.RT_890,
+      [2] = T.RT_842
     },
     TaskId = 8521004
   },
   [8521005] = {
-    NotifyName = T.RT_1124,
+    NotifyName = T.RT_1208,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_1213,
-      [2] = T.RT_759,
-      [3] = T.RT_1408
+      [1] = T.RT_1297,
+      [2] = T.RT_842,
+      [3] = T.RT_1492
     },
     TaskId = 8521005
   },
@@ -47052,7 +49013,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 2.6
       },
-      [2] = T.RT_106,
+      [2] = T.RT_105,
       [3] = {FXId = 852105, Function = "PlayFX"},
       [4] = {Function = "PlaySE", SEId = 852104}
     },
@@ -47062,9 +49023,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_873,
-      [2] = T.RT_759,
-      [3] = T.RT_1408
+      [1] = T.RT_956,
+      [2] = T.RT_842,
+      [3] = T.RT_1492
     },
     TaskId = 8521008
   },
@@ -47072,9 +49033,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_300_200_180",
     TaskEffects = {
-      [1] = T.RT_1213,
-      [2] = T.RT_1351,
-      [3] = T.RT_1408
+      [1] = T.RT_1297,
+      [2] = T.RT_1435,
+      [3] = T.RT_1492
     },
     TaskId = 8521009
   },
@@ -47094,28 +49055,28 @@ return ReadOnly("SkillEffects", {
       [2] = {
         CreatureId = 852103,
         Function = "CreateSkillCreature",
-        Location = T.RT_1411,
+        Location = T.RT_1495,
         UseRelativeOffset = true,
         UseSaveLoc = "1"
       },
       [3] = {
         CreatureId = 852103,
         Function = "CreateSkillCreature",
-        Location = T.RT_1411,
+        Location = T.RT_1495,
         UseRelativeOffset = true,
         UseSaveLoc = "2"
       },
       [4] = {
         CreatureId = 852103,
         Function = "CreateSkillCreature",
-        Location = T.RT_1411,
+        Location = T.RT_1495,
         UseRelativeOffset = true,
         UseSaveLoc = "3"
       },
       [5] = {
         CreatureId = 852103,
         Function = "CreateSkillCreature",
-        Location = T.RT_1411,
+        Location = T.RT_1495,
         UseRelativeOffset = true,
         UseSaveLoc = "4"
       }
@@ -47125,8 +49086,8 @@ return ReadOnly("SkillEffects", {
   [8521011] = {
     TargetFilter = "Mon_Cylinder_150_400_360",
     TaskEffects = {
-      [1] = T.RT_807,
-      [2] = T.RT_759,
+      [1] = T.RT_890,
+      [2] = T.RT_842,
       [3] = {FXId = 852107, Function = "PlayFX"}
     },
     TaskId = 8521011
@@ -47145,9 +49106,9 @@ return ReadOnly("SkillEffects", {
   [8521013] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_873,
-      [2] = T.RT_1412,
-      [3] = T.RT_1408
+      [1] = T.RT_956,
+      [2] = T.RT_1496,
+      [3] = T.RT_1492
     },
     TaskId = 8521013
   },
@@ -47192,36 +49153,36 @@ return ReadOnly("SkillEffects", {
   [8521017] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
-      [2] = T.RT_106,
+      [1] = T.RT_780,
+      [2] = T.RT_105,
       [3] = {Function = "PlaySE", SEId = 852103}
     },
     TaskId = 8521017
   },
   [8521018] = {
-    NotifyName = T.RT_1124,
+    NotifyName = T.RT_1208,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1409,
+    TaskEffects = T.RT_1493,
     TaskId = 8521018
   },
   [8521019] = {
     NotifyName = T.RT_9,
     TargetFilter = "Mon_Cylinder_300_200_180",
-    TaskEffects = T.RT_1409,
+    TaskEffects = T.RT_1493,
     TaskId = 8521019
   },
   [8521020] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_364,
-      [2] = T.RT_1413
+      [1] = T.RT_408,
+      [2] = T.RT_1497
     },
     TaskId = 8521020
   },
   [8522001] = {
     NotifyName = T.RT_2,
     TargetFilter = "BossTuisheng_Skill01_Cylinder1",
-    TaskEffects = T.RT_1415,
+    TaskEffects = T.RT_1499,
     TaskId = 8522001
   },
   [8522002] = {
@@ -47229,13 +49190,13 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossTuisheng_Skill02_Cylinder1",
     TaskEffects = {
       [1] = T.RT_16,
-      [2] = T.RT_762,
+      [2] = T.RT_845,
       [3] = {
         Function = "EffectFunction",
         FunctionName = "Mon_BossTuisheng_Skill02Hit1"
       },
-      [4] = T.RT_738,
-      [5] = T.RT_1414
+      [4] = T.RT_821,
+      [5] = T.RT_1498
     },
     TaskId = 8522002
   },
@@ -47252,9 +49213,9 @@ return ReadOnly("SkillEffects", {
   [8522004] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1213,
+      [1] = T.RT_1297,
       [2] = T.RT_10,
-      [3] = T.RT_1416
+      [3] = T.RT_1500
     },
     TaskId = 8522004
   },
@@ -47264,8 +49225,8 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_14,
       [2] = T.RT_10,
-      [3] = T.RT_738,
-      [4] = T.RT_1417
+      [3] = T.RT_821,
+      [4] = T.RT_1501
     },
     TaskId = 8522005
   },
@@ -47279,9 +49240,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "Mon_Cylinder_400_200_360",
     TaskEffects = {
-      [1] = T.RT_761,
-      [2] = T.RT_1351,
-      [3] = T.RT_1417
+      [1] = T.RT_844,
+      [2] = T.RT_1435,
+      [3] = T.RT_1501
     },
     TaskId = 8522007
   },
@@ -47321,14 +49282,14 @@ return ReadOnly("SkillEffects", {
           BoolValue = true
         }
       },
-      [4] = T.RT_1418,
-      [5] = T.RT_1416
+      [4] = T.RT_1502,
+      [5] = T.RT_1500
     },
     TaskId = 8522009
   },
   [8522010] = {
     TaskEffects = {
-      [1] = T.RT_1418
+      [1] = T.RT_1502
     },
     TaskId = 8522010
   },
@@ -47338,7 +49299,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 852203,
         Function = "CreateSkillCreature",
-        Location = T.RT_1094
+        Location = T.RT_1178
       }
     },
     TaskId = 8522011
@@ -47412,7 +49373,7 @@ return ReadOnly("SkillEffects", {
   [8522018] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_869,
+      [1] = T.RT_952,
       [2] = {Function = "PlaySE", SEId = 852213}
     },
     TaskId = 8522018
@@ -47421,9 +49382,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "Mon_Cylinder_400_200_180",
     TaskEffects = {
-      [1] = T.RT_1213,
+      [1] = T.RT_1297,
       [2] = T.RT_10,
-      [3] = T.RT_1419
+      [3] = T.RT_1503
     },
     TaskId = 8522019
   },
@@ -47433,7 +49394,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_16,
       [2] = T.RT_10,
-      [3] = T.RT_1419
+      [3] = T.RT_1503
     },
     TaskId = 8522020
   },
@@ -47443,7 +49404,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 852207,
         Function = "CreateSkillCreature",
-        Location = T.RT_1022,
+        Location = T.RT_1106,
         UseSaveLoc = "BossTuishengSkill08"
       }
     },
@@ -47452,17 +49413,17 @@ return ReadOnly("SkillEffects", {
   [8522022] = {
     TargetFilter = "Mon_Cylinder_500_400_360",
     TaskEffects = {
-      [1] = T.RT_869,
-      [2] = T.RT_1412,
-      [3] = T.RT_1420
+      [1] = T.RT_952,
+      [2] = T.RT_1496,
+      [3] = T.RT_1504
     },
     TaskId = 8522022
   },
   [8522023] = {
     TargetFilter = "Mon_Cylinder_500_400_360",
     TaskEffects = {
-      [1] = T.RT_1213,
-      [2] = T.RT_1420
+      [1] = T.RT_1297,
+      [2] = T.RT_1504
     },
     TaskId = 8522023
   },
@@ -47470,9 +49431,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossTuisheng_Skill06_Cylinder1",
     TaskEffects = {
-      [1] = T.RT_1213,
+      [1] = T.RT_1297,
       [2] = T.RT_10,
-      [3] = T.RT_738,
+      [3] = T.RT_821,
       [4] = {Function = "PlaySE", SEId = 852218}
     },
     TaskId = 8522024
@@ -47500,7 +49461,7 @@ return ReadOnly("SkillEffects", {
   [8522027] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1213,
+      [1] = T.RT_1297,
       [2] = {
         CauseHit = "HitFly_XY600Z600",
         Function = "CutToughness"
@@ -47524,13 +49485,13 @@ return ReadOnly("SkillEffects", {
   [8522029] = {
     NotifyName = T.RT_9,
     TargetFilter = "BossTuisheng_Skill01_Cylinder2",
-    TaskEffects = T.RT_1415,
+    TaskEffects = T.RT_1499,
     TaskId = 8522029
   },
   [8522030] = {
     NotifyName = T.RT_12,
     TargetFilter = "BossTuisheng_Skill01_Cylinder1",
-    TaskEffects = T.RT_1415,
+    TaskEffects = T.RT_1499,
     TaskId = 8522030
   },
   [8522031] = {
@@ -47562,10 +49523,10 @@ return ReadOnly("SkillEffects", {
   [8522034] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1213,
-      [2] = T.RT_1412,
+      [1] = T.RT_1297,
+      [2] = T.RT_1496,
       [3] = {BuffId = 852201, Function = "RemoveBuff"},
-      [4] = T.RT_1416
+      [4] = T.RT_1500
     },
     TaskId = 8522034
   },
@@ -47584,9 +49545,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_2,
     TargetFilter = "BossJishi_Skill01_01",
     TaskEffects = {
-      [1] = T.RT_866,
+      [1] = T.RT_949,
       [2] = T.RT_10,
-      [3] = T.RT_1421
+      [3] = T.RT_1505
     },
     TaskId = 8523001
   },
@@ -47594,12 +49555,12 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossJishi_Skill01_02",
     TaskEffects = {
-      [1] = T.RT_867,
+      [1] = T.RT_950,
       [2] = {
         CauseHit = "BossJishi_Skill01Hit01",
         Function = "CutToughness"
       },
-      [3] = T.RT_1422
+      [3] = T.RT_1506
     },
     TaskId = 8523002
   },
@@ -47612,7 +49573,7 @@ return ReadOnly("SkillEffects", {
         CauseHit = "BossJishi_Skill01Hit02",
         Function = "CutToughness"
       },
-      [3] = T.RT_1422
+      [3] = T.RT_1506
     },
     TaskId = 8523003
   },
@@ -47622,7 +49583,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_7,
       [2] = T.RT_10,
-      [3] = T.RT_1422
+      [3] = T.RT_1506
     },
     TaskId = 8523004
   },
@@ -47667,10 +49628,10 @@ return ReadOnly("SkillEffects", {
   [8523008] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_22,
+      [1] = T.RT_21,
       [2] = T.RT_4,
-      [3] = T.RT_1423,
-      [4] = T.RT_1421
+      [3] = T.RT_1507,
+      [4] = T.RT_1505
     },
     TaskId = 8523008
   },
@@ -47691,9 +49652,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossJishi_Skill04",
     TaskEffects = {
-      [1] = T.RT_22,
-      [2] = T.RT_1351,
-      [3] = T.RT_1422
+      [1] = T.RT_21,
+      [2] = T.RT_1435,
+      [3] = T.RT_1506
     },
     TaskId = 8523010
   },
@@ -47702,8 +49663,8 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossJishi_Skill01_03",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_1238,
-      [3] = T.RT_1422
+      [2] = T.RT_1322,
+      [3] = T.RT_1506
     },
     TaskId = 8523011
   },
@@ -47713,7 +49674,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_16,
       [2] = T.RT_4,
-      [3] = T.RT_1421,
+      [3] = T.RT_1505,
       [4] = T.RT_10
     },
     TaskId = 8523012
@@ -47722,9 +49683,9 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_9,
     TargetFilter = "BossJishi_Skill06_02",
     TaskEffects = {
-      [1] = T.RT_761,
+      [1] = T.RT_844,
       [2] = T.RT_4,
-      [3] = T.RT_1421,
+      [3] = T.RT_1505,
       [4] = T.RT_10
     },
     TaskId = 8523013
@@ -47733,10 +49694,10 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_12,
     TargetFilter = "BossJishi_Skill06_02",
     TaskEffects = {
-      [1] = T.RT_1107,
+      [1] = T.RT_1191,
       [2] = T.RT_4,
       [3] = T.RT_18,
-      [4] = T.RT_1422
+      [4] = T.RT_1506
     },
     TaskId = 8523014
   },
@@ -47745,8 +49706,8 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "BossJishi_Skill02_02",
     TaskEffects = {
       [1] = T.RT_7,
-      [2] = T.RT_1412,
-      [3] = T.RT_1421
+      [2] = T.RT_1496,
+      [3] = T.RT_1505
     },
     TaskId = 8523015
   },
@@ -47819,13 +49780,13 @@ return ReadOnly("SkillEffects", {
     TaskId = 8523021
   },
   [8523022] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "BossJishi_Skill06_Start",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_1238,
+      [1] = T.RT_32,
+      [2] = T.RT_1322,
       [3] = T.RT_4,
-      [4] = T.RT_1421
+      [4] = T.RT_1505
     },
     TaskId = 8523022
   },
@@ -47871,19 +49832,19 @@ return ReadOnly("SkillEffects", {
     NotifyName = T.RT_13,
     TargetFilter = "BossJishi_Skill06_02",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
-      [3] = T.RT_1422
+      [3] = T.RT_1506
     },
     TaskId = 8523028
   },
   [8523029] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "BossJishi_Skill06_02",
     TaskEffects = {
-      [1] = T.RT_1107,
+      [1] = T.RT_1191,
       [2] = T.RT_18,
-      [3] = T.RT_1422
+      [3] = T.RT_1506
     },
     TaskId = 8523029
   },
@@ -47913,7 +49874,7 @@ return ReadOnly("SkillEffects", {
       [1] = T.RT_3,
       [2] = T.RT_4,
       [3] = T.RT_10,
-      [4] = T.RT_1421
+      [4] = T.RT_1505
     },
     TaskId = 8523032
   },
@@ -47951,121 +49912,238 @@ return ReadOnly("SkillEffects", {
   },
   [8524001] = {
     NotifyName = T.RT_2,
-    TargetFilter = "BTTarget",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852401,
-        Function = "CreateSkillCreature",
-        Location = {
-          -200,
-          0,
-          100
-        }
-      },
-      [2] = {
-        CreatureId = 852401,
-        Function = "CreateSkillCreature",
-        Location = {
-          -200,
-          0,
-          300
-        }
-      },
-      [3] = {
-        CreatureId = 852401,
-        Function = "CreateSkillCreature",
-        Location = {
-          -200,
-          0,
-          500
-        }
-      },
-      [4] = {
-        CreatureId = 852402,
-        Function = "CreateSkillCreature",
-        Location = {
-          200,
-          0,
-          100
-        }
-      },
-      [5] = {
-        CreatureId = 852402,
-        Function = "CreateSkillCreature",
-        Location = {
-          200,
-          0,
-          300
-        }
-      },
-      [6] = {
-        CreatureId = 852402,
-        Function = "CreateSkillCreature",
-        Location = {
-          200,
-          0,
-          500
-        }
-      }
-    },
+    TargetFilter = "BossHengmeng_Skill01_Cylinder1",
+    TaskEffects = T.RT_1508,
     TaskId = 8524001
   },
   [8524002] = {
-    TargetFilter = "Target",
-    TaskEffects = T.RT_1425,
+    NotifyName = T.RT_9,
+    TargetFilter = "BossHengmeng_Skill01_Cylinder2",
+    TaskEffects = T.RT_1508,
     TaskId = 8524002
   },
   [8524003] = {
-    TaskEffects = {
-      [1] = {
-        FXId = 852402,
-        Function = "PlayFX",
-        NormalToHit = true,
-        Overlap = true
-      }
-    },
+    NotifyName = T.RT_12,
+    TargetFilter = "BossHengmeng_Skill01_Cylinder1",
+    TaskEffects = T.RT_1508,
     TaskId = 8524003
   },
-  [8524004] = {
+  [8524006] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "BossHengmeng_Skill02_Cylinder1",
+    TaskEffects = {
+      [1] = T.RT_16,
+      [2] = T.RT_845,
+      [3] = T.RT_821
+    },
+    TaskId = 8524006
+  },
+  [8524007] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852401,
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "Skill02Target"
+      }
+    },
+    TaskId = 8524007
+  },
+  [8524011] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "BTTarget",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852402,
+        Function = "CreateSkillCreature"
+      }
+    },
+    TaskId = 8524011
+  },
+  [8524012] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_1509,
+      [2] = T.RT_844,
+      [3] = T.RT_1510,
+      [4] = {
+        Function = "EffectFunction",
+        FunctionName = "Mon_SetBool",
+        Vars = {
+          BoolKey = "BossHengmeng_JavelinHit",
+          BoolValue = true
+        }
+      }
+    },
+    TaskId = 8524012
+  },
+  [8524013] = {
+    TargetFilter = "BossHengmeng_Javelin_Scene",
+    TaskEffects = {
+      [1] = T.RT_16,
+      [2] = T.RT_1511,
+      [3] = {
+        Function = "EffectFunction",
+        FunctionName = "Mon_SetBool",
+        Vars = {
+          BoolKey = "BossHengmeng_JavelinHit",
+          BoolValue = false
+        }
+      },
+      [4] = T.RT_1341
+    },
+    TaskId = 8524013
+  },
+  [8524014] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852401,
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "Skill03Target"
+      }
+    },
+    TaskId = 8524014
+  },
+  [8524016] = {
     NotifyName = T.RT_2,
     TargetFilter = "BTTarget",
     TaskEffects = {
       [1] = {
         CreatureId = 852403,
         Function = "CreateSkillCreature",
-        Location = T.RT_36
+        Rotation = {
+          -5,
+          25,
+          0
+        }
+      },
+      [2] = {
+        CreatureId = 852403,
+        Delay = 0.4,
+        Function = "CreateSkillCreature",
+        Rotation = T.RT_1512
+      },
+      [3] = {
+        CreatureId = 852403,
+        Delay = 0.8,
+        Function = "CreateSkillCreature",
+        Rotation = T.RT_1178
+      },
+      [4] = {
+        CreatureId = 852403,
+        Delay = 1.2,
+        Function = "CreateSkillCreature",
+        Rotation = {
+          -5,
+          -25,
+          0
+        }
       }
     },
-    TaskId = 8524004
+    TaskId = 8524016
   },
-  [8524005] = {
+  [8524021] = {
+    NotifyName = T.RT_2,
+    TargetFilter = "BTTarget",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852404,
+        Function = "CreateSkillCreature"
+      }
+    },
+    TaskId = 8524021
+  },
+  [8524022] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_1509,
+      [2] = T.RT_844,
+      [3] = T.RT_1510,
+      [4] = T.RT_19,
+      [5] = {
+        CreatureId = 852401,
+        Function = "CreateSkillCreature",
+        IsOnGround = true,
+        UseSaveLoc = ""
+      }
+    },
+    TaskId = 8524022
+  },
+  [8524023] = {
+    TargetFilter = "BossHengmeng_Javelin_Scene",
+    TaskEffects = {
+      [1] = T.RT_16,
+      [2] = T.RT_1511,
+      [3] = T.RT_1341
+    },
+    TaskId = 8524023
+  },
+  [8524024] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "BTTarget",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852403,
+        Function = "CreateSkillCreature",
+        Rotation = T.RT_1512
+      },
+      [2] = {
+        CreatureId = 852403,
+        Delay = 0.3,
+        Function = "CreateSkillCreature",
+        Rotation = T.RT_1178
+      },
+      [3] = {
+        CreatureId = 852403,
+        Delay = 0.6,
+        Function = "CreateSkillCreature",
+        Rotation = T.RT_208
+      }
+    },
+    TaskId = 8524024
+  },
+  [8524025] = {
+    TargetFilter = "Self",
+    TaskEffects = {
+      [1] = {
+        CreatureId = 852401,
+        Function = "CreateSkillCreature",
+        IsOnGround = true,
+        UseSaveLoc = "Skill05SceneLoc"
+      }
+    },
+    TaskId = 8524025
+  },
+  [8524026] = {
     NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1426,
-      [2] = T.RT_1428,
-      [3] = {
-        CreatureId = 852404,
+      [1] = {
+        CreatureId = 852401,
         Function = "CreateSkillCreature",
-        Location = T.RT_1427,
-        UseSaveLoc = "Skill03Loc2"
-      },
-      [4] = {
-        CreatureId = 852404,
-        Function = "CreateSkillCreature",
-        Location = T.RT_1427,
-        UseSaveLoc = "Skill03Loc3"
-      },
-      [5] = {
-        CreatureId = 852404,
-        Function = "CreateSkillCreature",
-        Location = T.RT_1427,
-        UseSaveLoc = "Skill03Loc4"
+        IsOnGround = true,
+        UseSaveLoc = "Skill06Self"
       }
     },
-    TaskId = 8524005
+    TaskId = 8524026
   },
-  [8524006] = {
+  [8524027] = {
+    NotifyName = T.RT_9,
+    TargetFilter = "BossHengmeng_Skill06_Cylinder1",
+    TaskEffects = {
+      [1] = T.RT_16,
+      [2] = {
+        CauseHit = "HitFly_XY400Z600",
+        Function = "CutToughness"
+      }
+    },
+    TaskId = 8524027
+  },
+  [8524031] = {
+    NotifyName = T.RT_2,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -48073,277 +50151,98 @@ return ReadOnly("SkillEffects", {
         Function = "CreateSkillCreature"
       }
     },
-    TaskId = 8524006
+    TaskId = 8524031
   },
-  [8524007] = {
-    TargetFilter = "Mon_Sphere_300_360",
+  [8524032] = {
+    TargetFilter = "BossHengmeng_Javelin_Scene",
     TaskEffects = {
-      [1] = T.RT_3,
-      [2] = T.RT_1424
-    },
-    TaskId = 8524007
-  },
-  [8524008] = {
-    TargetFilter = "Target",
-    TaskEffects = T.RT_1429,
-    TaskId = 8524008
-  },
-  [8524009] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "Mon_Sphere_800_360",
-    TaskEffects = {
-      [1] = T.RT_3,
-      [2] = T.RT_1424,
-      [3] = T.RT_762
-    },
-    TaskId = 8524009
-  },
-  [8524010] = {
-    TargetFilter = "BTTarget",
-    TaskEffects = {
-      [1] = {
+      [1] = T.RT_16,
+      [2] = T.RT_1511,
+      [3] = {
         CreatureId = 852406,
-        Function = "CreateSkillCreature"
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "Skill07Target"
+      },
+      [4] = {
+        CreatureId = 852407,
+        Direction = {
+          25,
+          -45,
+          0
+        },
+        DirectionBase = "Creature",
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "Skill07Target"
+      },
+      [5] = {
+        CreatureId = 852407,
+        Direction = {
+          25,
+          45,
+          0
+        },
+        DirectionBase = "Creature",
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "Skill07Target"
+      },
+      [6] = {
+        CreatureId = 852407,
+        Direction = T.RT_208,
+        DirectionBase = "Creature",
+        Function = "CreateSkillCreature",
+        UseSaveLoc = "Skill07Target"
       }
     },
-    TaskId = 8524010
+    TaskId = 8524032
   },
-  [8524011] = {
+  [8524033] = {
+    TargetFilter = "Target",
+    TaskEffects = {
+      [1] = T.RT_780,
+      [2] = T.RT_819
+    },
+    TaskId = 8524033
+  },
+  [8524096] = {
+    TargetFilter = "BossHengmeng_CircleBig",
+    TaskEffects = T.RT_1172,
+    TaskId = 8524096
+  },
+  [8524097] = {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_10,
-      [3] = {FXId = 852406, Function = "PlayFX"}
+      [2] = {FXId = 852406, Function = "PlayFX"},
+      [3] = T.RT_1341
     },
-    TaskId = 8524011
+    TaskId = 8524097
   },
-  [8524012] = {
+  [8524098] = {
     TaskEffects = {
       [1] = {
-        FXId = 852406,
+        FXId = 852407,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       }
     },
-    TaskId = 8524012
+    TaskId = 8524098
   },
-  [8524013] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "BTTarget",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852414,
-        Function = "CreateSkillCreature",
-        Location = {
-          -200,
-          -400,
-          100
-        }
-      },
-      [2] = {
-        CreatureId = 852415,
-        Function = "CreateSkillCreature",
-        Location = {
-          -200,
-          -400,
-          300
-        }
-      },
-      [3] = {
-        CreatureId = 852416,
-        Function = "CreateSkillCreature",
-        Location = {
-          -200,
-          -400,
-          500
-        }
-      },
-      [4] = {
-        CreatureId = 852417,
-        Function = "CreateSkillCreature",
-        Location = {
-          200,
-          -400,
-          500
-        }
-      },
-      [5] = {
-        CreatureId = 852418,
-        Function = "CreateSkillCreature",
-        Location = {
-          200,
-          -400,
-          300
-        }
-      },
-      [6] = {
-        CreatureId = 852419,
-        Function = "CreateSkillCreature",
-        Location = {
-          200,
-          -400,
-          100
-        }
-      }
-    },
-    TaskId = 8524013
-  },
-  [8524018] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "BTTarget",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852407,
-        Function = "CreateSkillCreature",
-        Location = T.RT_1075
-      }
-    },
-    TaskId = 8524018
-  },
-  [8524019] = {
-    TargetFilter = "Target",
-    TaskEffects = T.RT_1425,
-    TaskId = 8524019
-  },
-  [8524020] = {
-    TargetFilter = "Target",
-    TaskEffects = {
-      [1] = T.RT_16,
-      [2] = T.RT_1424
-    },
-    TaskId = 8524020
-  },
-  [8524021] = {
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852408,
-        Function = "CreateSkillCreature",
-        UseBattlePointId = 852401
-      }
-    },
-    TaskId = 8524021
-  },
-  [8524022] = {
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852408,
-        Function = "CreateSkillCreature",
-        UseBattlePointId = 852402
-      }
-    },
-    TaskId = 8524022
-  },
-  [8524023] = {
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852408,
-        Function = "CreateSkillCreature",
-        UseBattlePointId = 852403
-      }
-    },
-    TaskId = 8524023
-  },
-  [8524024] = {
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852408,
-        Function = "RemoveSkillCreature"
-      }
-    },
-    TaskId = 8524024
-  },
-  [8524025] = {
-    TargetFilter = "Target",
-    TaskEffects = {
-      [1] = {
-        BuffId = 852401,
-        Function = "AddBuff",
-        LastTime = 0.5
-      }
-    },
-    TaskId = 8524025
-  },
-  [8524026] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "Mon_Sphere_2500_360",
-    TaskEffects = {
-      [1] = T.RT_631,
-      [2] = T.RT_1424,
-      [3] = T.RT_1412
-    },
-    TaskId = 8524026
-  },
-  [8524027] = {
-    NotifyName = T.RT_9,
-    TargetFilter = "Self",
-    TaskEffects = {
-      [1] = T.RT_1426,
-      [2] = T.RT_1428,
-      [3] = {
-        CreatureId = 852409,
-        Function = "CreateSkillCreature",
-        Location = T.RT_1427,
-        UseSaveLoc = "Skill03Loc2"
-      },
-      [4] = {
-        CreatureId = 852410,
-        Function = "CreateSkillCreature",
-        Location = T.RT_1427,
-        UseSaveLoc = "Skill03Loc3"
-      },
-      [5] = {
-        CreatureId = 852411,
-        Function = "CreateSkillCreature",
-        Location = T.RT_1427,
-        UseSaveLoc = "Skill03Loc4"
-      }
-    },
-    TaskId = 8524027
-  },
-  [8524028] = {
-    NotifyName = T.RT_9,
-    TargetFilter = "BTTarget",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852412,
-        Function = "CreateSkillCreature",
-        Location = T.RT_1075
-      }
-    },
-    TaskId = 8524028
-  },
-  [8524029] = {
-    NotifyName = T.RT_2,
-    TargetFilter = "BTTarget",
-    TaskEffects = {
-      [1] = {
-        CreatureId = 852413,
-        Function = "CreateSkillCreature"
-      }
-    },
-    TaskId = 8524029
-  },
-  [8524030] = {
-    NotifyName = T.RT_9,
-    TargetFilter = "BossHengmeng_Skill08Cylinder",
-    TaskEffects = T.RT_1429,
-    TaskId = 8524030
+  [8524099] = {
+    TargetFilter = "BossHengmeng_CircleSamll",
+    TaskEffects = T.RT_1513,
+    TaskId = 8524099
   },
   [85200101] = {
-    NotifyName = T.RT_744,
+    NotifyName = T.RT_827,
     TargetFilter = "Mon_Cylinder_200_400_180",
-    TaskEffects = T.RT_1393,
+    TaskEffects = T.RT_1477,
     TaskId = 85200101
   },
   [85200102] = {
     NotifyName = T.RT_13,
     TargetFilter = "Mon_Cylinder_300_400_180",
-    TaskEffects = T.RT_1393,
+    TaskEffects = T.RT_1477,
     TaskId = 85200102
   },
   [85200103] = {
@@ -48353,7 +50252,7 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 85200101,
         Function = "CreateSkillCreature",
-        Location = T.RT_1096
+        Location = T.RT_1180
       }
     },
     TaskId = 85200103
@@ -48361,19 +50260,19 @@ return ReadOnly("SkillEffects", {
   [85200104] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
-      [3] = T.RT_1392
+      [3] = T.RT_1476
     },
     TaskId = 85200104
   },
   [85200105] = {
     TargetFilter = "Mon_Sphere_300_360",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
       [3] = {FXId = 852003, Function = "PlayFX"},
-      [4] = T.RT_1392
+      [4] = T.RT_1476
     },
     TaskId = 85200105
   },
@@ -48407,7 +50306,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = T.RT_16,
       [2] = T.RT_10,
-      [3] = T.RT_1392
+      [3] = T.RT_1476
     },
     TaskId = 85200108
   },
@@ -48425,10 +50324,10 @@ return ReadOnly("SkillEffects", {
   [85200110] = {
     TargetFilter = "Mon_Sphere_100_360",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
       [3] = {FXId = 852004, Function = "PlayFX"},
-      [4] = T.RT_1392
+      [4] = T.RT_1476
     },
     TaskId = 85200110
   },
@@ -48458,62 +50357,62 @@ return ReadOnly("SkillEffects", {
   },
   [85200113] = {
     TargetFilter = "BossAida_Skill05_Cylinder01",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200113
   },
   [85200114] = {
     TargetFilter = "BossAida_Skill05_Cylinder02",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200114
   },
   [85200115] = {
     TargetFilter = "BossAida_Skill05_Cylinder03",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200115
   },
   [85200116] = {
     TargetFilter = "BossAida_Skill05_Cylinder04",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200116
   },
   [85200117] = {
     TargetFilter = "BossAida_Skill05_Cylinder05",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200117
   },
   [85200118] = {
     TargetFilter = "BossAida_Skill05_Cylinder06",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200118
   },
   [85200119] = {
     TargetFilter = "BossAida_Skill05_Cylinder07",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200119
   },
   [85200120] = {
     TargetFilter = "BossAida_Skill05_Cylinder08",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200120
   },
   [85200121] = {
     TargetFilter = "BossAida_Skill05_Cylinder09",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200121
   },
   [85200122] = {
     TargetFilter = "BossAida_Skill05_Cylinder10",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200122
   },
   [85200123] = {
     TargetFilter = "BossAida_Skill05_Cylinder11",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200123
   },
   [85200124] = {
     TargetFilter = "BossAida_Skill05_Cylinder12",
-    TaskEffects = T.RT_1394,
+    TaskEffects = T.RT_1478,
     TaskId = 85200124
   },
   [85200125] = {
@@ -48672,13 +50571,13 @@ return ReadOnly("SkillEffects", {
   [85200129] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_757,
+      [1] = T.RT_840,
       [2] = {
         CauseHit = "HitFly_XY0Z2000",
         Function = "CutToughness"
       },
-      [3] = T.RT_1310,
-      [4] = T.RT_1392
+      [3] = T.RT_1394,
+      [4] = T.RT_1476
     },
     TaskId = 85200129
   },
@@ -48698,36 +50597,36 @@ return ReadOnly("SkillEffects", {
   [85200131] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1395,
-      [2] = T.RT_1397,
+      [1] = T.RT_1479,
+      [2] = T.RT_1481,
       [3] = {
         CreatureId = 85200112,
         Function = "CreateSkillCreature",
         UseBattlePointID = 85200704,
         UseBattlePointRotation = 1
       },
-      [4] = T.RT_1398,
-      [5] = T.RT_1399,
-      [6] = T.RT_1400,
-      [7] = T.RT_1401,
+      [4] = T.RT_1482,
+      [5] = T.RT_1483,
+      [6] = T.RT_1484,
+      [7] = T.RT_1485,
       [8] = {
         CreatureId = 85200112,
         Function = "CreateSkillCreature",
         UseBattlePointID = 85200709,
         UseBattlePointRotation = 1
       },
-      [9] = T.RT_1402,
-      [10] = T.RT_1396
+      [9] = T.RT_1486,
+      [10] = T.RT_1480
     },
     TaskId = 85200131
   },
   [85200132] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1395,
-      [2] = T.RT_1397,
-      [3] = T.RT_1403,
-      [4] = T.RT_1398,
+      [1] = T.RT_1479,
+      [2] = T.RT_1481,
+      [3] = T.RT_1487,
+      [4] = T.RT_1482,
       [5] = {
         CreatureId = 85200112,
         Function = "CreateSkillCreature",
@@ -48740,20 +50639,20 @@ return ReadOnly("SkillEffects", {
         UseBattlePointID = 85200707,
         UseBattlePointRotation = 1
       },
-      [7] = T.RT_1401,
-      [8] = T.RT_1404,
-      [9] = T.RT_1402,
-      [10] = T.RT_1396
+      [7] = T.RT_1485,
+      [8] = T.RT_1488,
+      [9] = T.RT_1486,
+      [10] = T.RT_1480
     },
     TaskId = 85200132
   },
   [85200133] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_1107,
-      [2] = T.RT_1351,
-      [3] = T.RT_1310,
-      [4] = T.RT_1392
+      [1] = T.RT_1191,
+      [2] = T.RT_1435,
+      [3] = T.RT_1394,
+      [4] = T.RT_1476
     },
     TaskId = 85200133
   },
@@ -48791,9 +50690,9 @@ return ReadOnly("SkillEffects", {
   [85200136] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_33,
-      [2] = T.RT_1351,
-      [3] = T.RT_1392
+      [1] = T.RT_32,
+      [2] = T.RT_1435,
+      [3] = T.RT_1476
     },
     TaskId = 85200136
   },
@@ -48836,7 +50735,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 85200138
   },
   [85200139] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -48871,7 +50770,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1353,
+        AttrRates = T.RT_1437,
         Function = "CreateUnit",
         MaxSummonCount = 3,
         SingleSummonCount = 1,
@@ -48881,7 +50780,7 @@ return ReadOnly("SkillEffects", {
         UseBattlePointRotation = 1
       },
       [2] = {
-        AttrRates = T.RT_1353,
+        AttrRates = T.RT_1437,
         Function = "CreateUnit",
         MaxSummonCount = 3,
         SingleSummonCount = 1,
@@ -48891,7 +50790,7 @@ return ReadOnly("SkillEffects", {
         UseBattlePointRotation = 1
       },
       [3] = {
-        AttrRates = T.RT_1353,
+        AttrRates = T.RT_1437,
         Function = "CreateUnit",
         MaxSummonCount = 3,
         SingleSummonCount = 1,
@@ -48934,7 +50833,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1353,
+        AttrRates = T.RT_1437,
         Function = "CreateUnit",
         MaxSummonCount = 10,
         SingleSummonCount = 1,
@@ -48951,7 +50850,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1353,
+        AttrRates = T.RT_1437,
         Function = "CreateUnit",
         MaxSummonCount = 10,
         SingleSummonCount = 1,
@@ -48968,7 +50867,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1353,
+        AttrRates = T.RT_1437,
         Function = "CreateUnit",
         MaxSummonCount = 10,
         SingleSummonCount = 1,
@@ -48981,11 +50880,11 @@ return ReadOnly("SkillEffects", {
     TaskId = 85200146
   },
   [85200147] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_1353,
+        AttrRates = T.RT_1437,
         Function = "CreateUnit",
         MaxSummonCount = 10,
         SingleSummonCount = 1,
@@ -49004,12 +50903,12 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 85200116,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       },
       [2] = {
         CreatureId = 85200117,
         Function = "CreateSkillCreature",
-        Location = T.RT_209
+        Location = T.RT_208
       }
     },
     TaskId = 85200148
@@ -49018,14 +50917,14 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Target",
     TaskEffects = {
       [1] = T.RT_3,
-      [2] = T.RT_1405,
-      [3] = T.RT_1392
+      [2] = T.RT_1489,
+      [3] = T.RT_1476
     },
     TaskId = 85200149
   },
   [85200150] = {
     TaskEffects = {
-      [1] = T.RT_1405
+      [1] = T.RT_1489
     },
     TaskId = 85200150
   },
@@ -49043,7 +50942,7 @@ return ReadOnly("SkillEffects", {
   [85200152] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
       [3] = {Function = "PlaySE", SEId = 852014}
     },
@@ -49102,7 +51001,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 85200156
   },
   [85200157] = {
-    NotifyName = T.RT_436,
+    NotifyName = T.RT_365,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -49137,7 +51036,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 85200159
   },
   [85200160] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
@@ -49354,9 +51253,9 @@ return ReadOnly("SkillEffects", {
     TaskId = 85200168
   },
   [85200169] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "HatredPlayers",
-    TaskEffects = T.RT_1407,
+    TaskEffects = T.RT_1491,
     TaskId = 85200169
   },
   [85200170] = {
@@ -49372,15 +51271,15 @@ return ReadOnly("SkillEffects", {
     TaskId = 85200170
   },
   [85200171] = {
-    NotifyName = T.RT_555,
+    NotifyName = T.RT_366,
     TargetFilter = "HatredPlayers",
-    TaskEffects = T.RT_1407,
+    TaskEffects = T.RT_1491,
     TaskId = 85200171
   },
   [85200172] = {
     NotifyName = T.RT_2,
     TargetFilter = "HatredPlayers",
-    TaskEffects = T.RT_1407,
+    TaskEffects = T.RT_1491,
     TaskId = 85200172
   },
   [85200173] = {
@@ -49396,58 +51295,58 @@ return ReadOnly("SkillEffects", {
   },
   [85200174] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_1211,
+    TaskEffects = T.RT_1295,
     TaskId = 85200174
   },
   [85200175] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1395,
-      [2] = T.RT_1397,
-      [3] = T.RT_1403,
+      [1] = T.RT_1479,
+      [2] = T.RT_1481,
+      [3] = T.RT_1487,
       [4] = {
         CreatureId = 85200112,
         Function = "CreateSkillCreature",
         UseBattlePointID = 85200705,
         UseBattlePointRotation = 1
       },
-      [5] = T.RT_1399,
-      [6] = T.RT_1400,
+      [5] = T.RT_1483,
+      [6] = T.RT_1484,
       [7] = {
         CreatureId = 85200112,
         Function = "CreateSkillCreature",
         UseBattlePointID = 85200708,
         UseBattlePointRotation = 1
       },
-      [8] = T.RT_1404,
-      [9] = T.RT_1402,
-      [10] = T.RT_1396
+      [8] = T.RT_1488,
+      [9] = T.RT_1486,
+      [10] = T.RT_1480
     },
     TaskId = 85200175
   },
   [85200176] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_1395,
+      [1] = T.RT_1479,
       [2] = {
         CreatureId = 85200112,
         Function = "CreateSkillCreature",
         UseBattlePointID = 85200703,
         UseBattlePointRotation = 1
       },
-      [3] = T.RT_1403,
-      [4] = T.RT_1398,
-      [5] = T.RT_1399,
-      [6] = T.RT_1400,
-      [7] = T.RT_1401,
-      [8] = T.RT_1404,
+      [3] = T.RT_1487,
+      [4] = T.RT_1482,
+      [5] = T.RT_1483,
+      [6] = T.RT_1484,
+      [7] = T.RT_1485,
+      [8] = T.RT_1488,
       [9] = {
         CreatureId = 85200112,
         Function = "CreateSkillCreature",
         UseBattlePointID = 85200710,
         UseBattlePointRotation = 1
       },
-      [10] = T.RT_1396
+      [10] = T.RT_1480
     },
     TaskId = 85200176
   },
@@ -49516,10 +51415,10 @@ return ReadOnly("SkillEffects", {
   [85200183] = {
     TargetFilter = "Mon_Sphere_250_360",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = T.RT_10,
       [3] = {FXId = 852005, Function = "PlayFX"},
-      [4] = T.RT_1392
+      [4] = T.RT_1476
     },
     TaskId = 85200183
   },
@@ -49535,7 +51434,7 @@ return ReadOnly("SkillEffects", {
   },
   [101011041] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_43,
+    TaskEffects = T.RT_42,
     TaskId = 101011041
   },
   [101011061] = {
@@ -49575,16 +51474,16 @@ return ReadOnly("SkillEffects", {
   },
   [101012051] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_43,
+    TaskEffects = T.RT_42,
     TaskId = 101012051
   },
   [101013021] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_65,
+      [1] = T.RT_64,
       [2] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_66,
+        DamageTag = T.RT_65,
         Delay = 0.45,
         Function = "Damage",
         Rate = "#1"
@@ -49598,7 +51497,7 @@ return ReadOnly("SkillEffects", {
       [1] = {FXId = 10101901, Function = "PlayFX"},
       [2] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_66,
+        DamageTag = T.RT_65,
         Delay = 0.45,
         Function = "Damage",
         Rate = 5.63
@@ -49609,21 +51508,21 @@ return ReadOnly("SkillEffects", {
   [101021031] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_78,
-      [2] = T.RT_79
+      [1] = T.RT_77,
+      [2] = T.RT_78
     },
     TaskId = 101021031
   },
   [101021041] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_81,
+    TaskEffects = T.RT_80,
     TaskId = 101021041
   },
   [101021061] = {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 3,
         MaxSummonCount = 1,
@@ -49637,14 +51536,14 @@ return ReadOnly("SkillEffects", {
   },
   [101022041] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_90,
+    TaskEffects = T.RT_89,
     TaskId = 101022041
   },
   [101029021] = {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         LifeTime = 2.5,
         MaxSummonCount = 1,
@@ -49679,9 +51578,9 @@ return ReadOnly("SkillEffects", {
         Function = "Heal",
         Rate = 0.03
       },
-      [2] = T.RT_91,
+      [2] = T.RT_90,
       [3] = {Function = "AddSp", SpChange = 10},
-      [4] = T.RT_92,
+      [4] = T.RT_91,
       [5] = {Function = "AddBullet", Value = 3}
     },
     TaskId = 101029023
@@ -49689,31 +51588,31 @@ return ReadOnly("SkillEffects", {
   [101029031] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_95,
-      [2] = T.RT_96
+      [1] = T.RT_94,
+      [2] = T.RT_95
     },
     TaskId = 101029031
   },
   [101029032] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_102,
+    TaskEffects = T.RT_101,
     TaskId = 101029032
   },
   [101029033] = {
     TargetFilter = "Char_Sphere_Small",
-    TaskEffects = T.RT_102,
+    TaskEffects = T.RT_101,
     TaskId = 101029033
   },
   [101029034] = {
     TargetFilter = "ShootingTargets",
     TaskEffects = {
-      [1] = T.RT_95,
+      [1] = T.RT_94,
       [2] = {
         AimSkeletal = "hit1",
         CreatureId = 1010201,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = T.RT_93,
+        Location = T.RT_92,
         Rotation = {
           0,
           10,
@@ -49725,20 +51624,20 @@ return ReadOnly("SkillEffects", {
         CreatureId = 1010201,
         Direction = "Camera",
         Function = "CreateSkillCreature",
-        Location = T.RT_93,
+        Location = T.RT_92,
         Rotation = {
           0,
           -10,
           50
         }
       },
-      [4] = T.RT_96
+      [4] = T.RT_95
     },
     TaskId = 101029034
   },
   [101031041] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_90,
+    TaskEffects = T.RT_89,
     TaskId = 101031041
   },
   [101031051] = {
@@ -49843,12 +51742,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_103,
+        DamageTag = T.RT_102,
         Function = "Damage",
         Rate = 6
       },
-      [2] = T.RT_104,
-      [3] = T.RT_105
+      [2] = T.RT_103,
+      [3] = T.RT_104
     },
     TaskId = 101041022
   },
@@ -49857,29 +51756,29 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_103,
+        DamageTag = T.RT_102,
         Function = "Damage",
         Rate = 10
       },
-      [2] = T.RT_106,
-      [3] = T.RT_105
+      [2] = T.RT_105,
+      [3] = T.RT_104
     },
     TaskId = 101041024
   },
   [101041051] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_43,
+    TaskEffects = T.RT_42,
     TaskId = 101041051
   },
   [101041061] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_90,
+    TaskEffects = T.RT_89,
     TaskId = 101041061
   },
   [101042051] = {
     TargetFilter = "Rou_10104_Sphere_Level02",
     TaskEffects = {
-      [1] = T.RT_107
+      [1] = T.RT_106
     },
     TaskId = 101042051
   },
@@ -49888,12 +51787,12 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_103,
+        DamageTag = T.RT_102,
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_104,
-      [3] = T.RT_105
+      [2] = T.RT_103,
+      [3] = T.RT_104
     },
     TaskId = 101043031
   },
@@ -49937,17 +51836,17 @@ return ReadOnly("SkillEffects", {
   [101051021] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_108,
-      [2] = T.RT_108,
-      [3] = T.RT_108
+      [1] = T.RT_107,
+      [2] = T.RT_107,
+      [3] = T.RT_107
     },
     TaskId = 101051021
   },
   [101051022] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_110,
-      [2] = T.RT_111
+      [1] = T.RT_109,
+      [2] = T.RT_110
     },
     TaskId = 101051022
   },
@@ -49966,11 +51865,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_109,
+        DamageTag = T.RT_108,
         Function = "Damage",
         Rate = 4
       },
-      [2] = T.RT_104,
+      [2] = T.RT_103,
       [3] = {FXId = 10105902, Function = "PlayFX"}
     },
     TaskId = 101051062
@@ -49988,13 +51887,13 @@ return ReadOnly("SkillEffects", {
   [101052052] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_110,
+      [1] = T.RT_109,
       [2] = {
         CauseHit = "HitFly_XY400Z400_F",
         Function = "CutToughness",
         Value = 200
       },
-      [3] = T.RT_111
+      [3] = T.RT_110
     },
     TaskId = 101052052
   },
@@ -50033,7 +51932,7 @@ return ReadOnly("SkillEffects", {
     TargetFilter = "Self",
     TaskEffects = {
       [1] = {
-        AttrRates = T.RT_82,
+        AttrRates = T.RT_81,
         Function = "CreateUnit",
         MaxSummonCount = 5,
         SingleSummonCount = 1,
@@ -50047,18 +51946,18 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_113,
-      [2] = T.RT_114,
-      [3] = T.RT_115,
-      [4] = T.RT_116
+      [1] = T.RT_112,
+      [2] = T.RT_113,
+      [3] = T.RT_114,
+      [4] = T.RT_115
     },
     TaskId = 101061012
   },
   [101061013] = {
     TargetFilter = "Self",
     TaskEffects = {
-      [1] = T.RT_116,
-      [2] = T.RT_117
+      [1] = T.RT_115,
+      [2] = T.RT_116
     },
     TaskId = 101061013
   },
@@ -50134,10 +52033,10 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Rou_10106_Group1Damage",
     TaskEffects = {
-      [1] = T.RT_113,
-      [2] = T.RT_114,
-      [3] = T.RT_115,
-      [4] = T.RT_118
+      [1] = T.RT_112,
+      [2] = T.RT_113,
+      [3] = T.RT_114,
+      [4] = T.RT_117
     },
     TaskId = 101061019
   },
@@ -50145,8 +52044,8 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Rou_10106_Group1Damage",
     TaskEffects = {
-      [1] = T.RT_113,
-      [2] = T.RT_115
+      [1] = T.RT_112,
+      [2] = T.RT_114
     },
     TaskId = 101061020
   },
@@ -50165,10 +52064,10 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Rou_10106_Group2Damage",
     TaskEffects = {
-      [1] = T.RT_119,
-      [2] = T.RT_114,
-      [3] = T.RT_115,
-      [4] = T.RT_118
+      [1] = T.RT_118,
+      [2] = T.RT_113,
+      [3] = T.RT_114,
+      [4] = T.RT_117
     },
     TaskId = 101061022
   },
@@ -50176,8 +52075,8 @@ return ReadOnly("SkillEffects", {
     SkillEffectSourceFlag = "RootSource",
     TargetFilter = "Rou_10106_Group2Damage",
     TaskEffects = {
-      [1] = T.RT_119,
-      [2] = T.RT_115
+      [1] = T.RT_118,
+      [2] = T.RT_114
     },
     TaskId = 101061023
   },
@@ -50203,7 +52102,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = "#1"
       },
-      [2] = T.RT_115
+      [2] = T.RT_114
     },
     TaskId = 101071061
   },
@@ -50220,7 +52119,7 @@ return ReadOnly("SkillEffects", {
   },
   [101072051] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_81,
+    TaskEffects = T.RT_80,
     TaskId = 101072051
   },
   [101079301] = {
@@ -50232,7 +52131,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.4
       },
-      [2] = T.RT_120
+      [2] = T.RT_119
     },
     TaskId = 101079301
   },
@@ -50245,7 +52144,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.533
       },
-      [2] = T.RT_120
+      [2] = T.RT_119
     },
     TaskId = 101079302
   },
@@ -50258,7 +52157,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.667
       },
-      [2] = T.RT_120
+      [2] = T.RT_119
     },
     TaskId = 101079303
   },
@@ -50271,7 +52170,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.8
       },
-      [2] = T.RT_120
+      [2] = T.RT_119
     },
     TaskId = 101079304
   },
@@ -50289,7 +52188,7 @@ return ReadOnly("SkillEffects", {
         Function = "Heal",
         Rate = 0.25
       },
-      [3] = T.RT_91
+      [3] = T.RT_90
     },
     TaskId = 101999991
   },
@@ -50307,7 +52206,7 @@ return ReadOnly("SkillEffects", {
   },
   [201020012] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_375,
+    TaskEffects = T.RT_421,
     TaskId = 201020012
   },
   [201040011] = {
@@ -50345,30 +52244,30 @@ return ReadOnly("SkillEffects", {
       [1] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121
+        Location = T.RT_120
       },
       [2] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121,
-        Rotation = T.RT_188
+        Location = T.RT_120,
+        Rotation = T.RT_187
       },
       [3] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121,
-        Rotation = T.RT_354
+        Location = T.RT_120,
+        Rotation = T.RT_398
       },
       [4] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121,
-        Rotation = T.RT_74
+        Location = T.RT_120,
+        Rotation = T.RT_73
       },
       [5] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121,
+        Location = T.RT_120,
         Rotation = {
           0,
           -90,
@@ -50378,19 +52277,19 @@ return ReadOnly("SkillEffects", {
       [6] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121,
-        Rotation = T.RT_379
+        Location = T.RT_120,
+        Rotation = T.RT_427
       },
       [7] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121,
-        Rotation = T.RT_380
+        Location = T.RT_120,
+        Rotation = T.RT_428
       },
       [8] = {
         CreatureId = 20130001,
         Function = "CreateSkillCreature",
-        Location = T.RT_121,
+        Location = T.RT_120,
         Rotation = {
           0,
           -180,
@@ -50409,7 +52308,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 5
       },
-      [2] = T.RT_195
+      [2] = T.RT_194
     },
     TaskId = 201300012
   },
@@ -50477,7 +52376,7 @@ return ReadOnly("SkillEffects", {
     TaskId = 201310012
   },
   [201320011] = {
-    TaskEffects = T.RT_383,
+    TaskEffects = T.RT_431,
     TaskId = 201320011
   },
   [201320012] = {
@@ -50489,13 +52388,13 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 5
       },
-      [2] = T.RT_384,
-      [3] = T.RT_196
+      [2] = T.RT_432,
+      [3] = T.RT_195
     },
     TaskId = 201320012
   },
   [201320013] = {
-    TaskEffects = T.RT_383,
+    TaskEffects = T.RT_431,
     TaskId = 201320013
   },
   [201330011] = {
@@ -50507,7 +52406,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 13.5
       },
-      [2] = {FXId = 210121, Function = "PlayFX"},
+      [2] = T.RT_433,
       [3] = {
         BossValue = 100,
         CauseHit = "HitFly_XY0Z500",
@@ -50541,7 +52440,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 7
       },
-      [2] = T.RT_132
+      [2] = T.RT_131
     },
     TaskId = 201340012
   },
@@ -50598,12 +52497,12 @@ return ReadOnly("SkillEffects", {
   },
   [201560011] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_386,
+    TaskEffects = T.RT_435,
     TaskId = 201560011
   },
   [201720011] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_388,
+    TaskEffects = T.RT_437,
     TaskId = 201720011
   },
   [201810011] = {
@@ -50611,7 +52510,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Fire",
         Function = "Damage",
         Rate = 0.2
@@ -50621,7 +52520,7 @@ return ReadOnly("SkillEffects", {
   },
   [201810012] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_391,
+    TaskEffects = T.RT_440,
     TaskId = 201810012
   },
   [201820011] = {
@@ -50629,7 +52528,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Water",
         Function = "Damage",
         Rate = 0.2
@@ -50639,7 +52538,7 @@ return ReadOnly("SkillEffects", {
   },
   [201820012] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_391,
+    TaskEffects = T.RT_440,
     TaskId = 201820012
   },
   [201830011] = {
@@ -50647,7 +52546,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Wind",
         Function = "Damage",
         Rate = 0.2
@@ -50657,7 +52556,7 @@ return ReadOnly("SkillEffects", {
   },
   [201830012] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_391,
+    TaskEffects = T.RT_440,
     TaskId = 201830012
   },
   [201840011] = {
@@ -50665,7 +52564,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = 0.2
@@ -50675,7 +52574,7 @@ return ReadOnly("SkillEffects", {
   },
   [201840012] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_391,
+    TaskEffects = T.RT_440,
     TaskId = 201840012
   },
   [211010311] = {
@@ -50699,7 +52598,7 @@ return ReadOnly("SkillEffects", {
   },
   [211020211] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_375,
+    TaskEffects = T.RT_421,
     TaskId = 211020211
   },
   [211020411] = {
@@ -50772,8 +52671,8 @@ return ReadOnly("SkillEffects", {
   [211020914] = {
     TargetFilter = "RouPro_21102091_1",
     TaskEffects = {
-      [1] = T.RT_534,
-      [2] = T.RT_535,
+      [1] = T.RT_600,
+      [2] = T.RT_601,
       [3] = {FXId = 21102091, Function = "PlayFX"}
     },
     TaskId = 211020914
@@ -50781,8 +52680,8 @@ return ReadOnly("SkillEffects", {
   [211020915] = {
     TargetFilter = "RouPro_21102091_2",
     TaskEffects = {
-      [1] = T.RT_534,
-      [2] = T.RT_535,
+      [1] = T.RT_600,
+      [2] = T.RT_601,
       [3] = {FXId = 21102092, Function = "PlayFX"}
     },
     TaskId = 211020915
@@ -50792,11 +52691,11 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_533,
+        DamageTag = T.RT_599,
         Function = "Damage",
         Rate = 20
       },
-      [2] = T.RT_441,
+      [2] = T.RT_498,
       [3] = {FXId = 21102093, Function = "PlayFX"}
     },
     TaskId = 211020916
@@ -50804,10 +52703,10 @@ return ReadOnly("SkillEffects", {
   [211021311] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_65,
+      [1] = T.RT_64,
       [2] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_533,
+        DamageTag = T.RT_599,
         Delay = 0.45,
         Function = "Damage",
         Rate = 10
@@ -50835,7 +52734,7 @@ return ReadOnly("SkillEffects", {
   },
   [211910111] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_388,
+    TaskEffects = T.RT_437,
     TaskId = 211910111
   },
   [212210111] = {
@@ -50843,7 +52742,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Fire",
         Function = "Damage",
         Rate = 1
@@ -50853,7 +52752,7 @@ return ReadOnly("SkillEffects", {
   },
   [212210112] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_537,
+    TaskEffects = T.RT_603,
     TaskId = 212210112
   },
   [212210113] = {
@@ -50861,7 +52760,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Water",
         Function = "Damage",
         Rate = 1
@@ -50871,7 +52770,7 @@ return ReadOnly("SkillEffects", {
   },
   [212210114] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_537,
+    TaskEffects = T.RT_603,
     TaskId = 212210114
   },
   [212210115] = {
@@ -50879,7 +52778,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Wind",
         Function = "Damage",
         Rate = 1
@@ -50889,7 +52788,7 @@ return ReadOnly("SkillEffects", {
   },
   [212210116] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_537,
+    TaskEffects = T.RT_603,
     TaskId = 212210116
   },
   [212210117] = {
@@ -50897,7 +52796,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK_Char",
-        DamageTag = T.RT_389,
+        DamageTag = T.RT_438,
         DamageType = "Thunder",
         Function = "Damage",
         Rate = 1
@@ -50907,12 +52806,12 @@ return ReadOnly("SkillEffects", {
   },
   [212210118] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_537,
+    TaskEffects = T.RT_603,
     TaskId = 212210118
   },
   [212410111] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_386,
+    TaskEffects = T.RT_435,
     TaskId = 212410111
   },
   [301020041] = {
@@ -50922,7 +52821,7 @@ return ReadOnly("SkillEffects", {
         ATKBase = "ATK",
         CreatureId = 30102004,
         Function = "CreateSkillCreature",
-        Location = T.RT_542
+        Location = T.RT_608
       }
     },
     TaskId = 301020041
@@ -50953,8 +52852,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010102,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_609
+      [2] = T.RT_95,
+      [3] = T.RT_692
     },
     TaskId = 401010002
   },
@@ -50964,8 +52863,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010101,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_610
+      [2] = T.RT_95,
+      [3] = T.RT_693
     },
     TaskId = 401010003
   },
@@ -50979,9 +52878,9 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 50
       },
-      [2] = T.RT_611,
-      [3] = T.RT_612,
-      [4] = T.RT_189
+      [2] = T.RT_694,
+      [3] = T.RT_695,
+      [4] = T.RT_188
     },
     TaskId = 401010004
   },
@@ -50994,24 +52893,24 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 50
       },
-      [2] = T.RT_613,
-      [3] = T.RT_612,
-      [4] = T.RT_189
+      [2] = T.RT_696,
+      [3] = T.RT_695,
+      [4] = T.RT_188
     },
     TaskId = 401010005
   },
   [401010006] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_614,
-      [2] = T.RT_615,
-      [3] = T.RT_616
+      [1] = T.RT_697,
+      [2] = T.RT_698,
+      [3] = T.RT_699
     },
     TaskId = 401010006
   },
   [401010007] = {
     TargetFilter = "Self",
-    TaskEffects = T.RT_617,
+    TaskEffects = T.RT_700,
     TaskId = 401010007
   },
   [401010008] = {
@@ -51020,7 +52919,7 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010103,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 401010008
   },
@@ -51038,9 +52937,9 @@ return ReadOnly("SkillEffects", {
   [401010010] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_614,
-      [2] = T.RT_615,
-      [3] = T.RT_616,
+      [1] = T.RT_697,
+      [2] = T.RT_698,
+      [3] = T.RT_699,
       [4] = {Function = "PlaySE", SEId = 40101001}
     },
     TaskId = 401010010
@@ -51074,13 +52973,13 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010201,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 401020001
   },
   [401020002] = {
     TargetFilter = "Mon_Sphere_600_360",
-    TaskEffects = T.RT_621,
+    TaskEffects = T.RT_704,
     TaskId = 401020002
   },
   [401020003] = {
@@ -51089,19 +52988,19 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010202,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_609
+      [2] = T.RT_95,
+      [3] = T.RT_692
     },
     TaskId = 401020003
   },
   [401020004] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_623,
+    TaskEffects = T.RT_706,
     TaskId = 401020004
   },
   [401020005] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_623,
+    TaskEffects = T.RT_706,
     TaskId = 401020005
   },
   [401020006] = {
@@ -51110,19 +53009,19 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010203,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_609
+      [2] = T.RT_95,
+      [3] = T.RT_692
     },
     TaskId = 401020006
   },
   [401020007] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_625,
+    TaskEffects = T.RT_708,
     TaskId = 401020007
   },
   [401020008] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_625,
+    TaskEffects = T.RT_708,
     TaskId = 401020008
   },
   [401020009] = {
@@ -51131,8 +53030,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010105,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_609
+      [2] = T.RT_95,
+      [3] = T.RT_692
     },
     TaskId = 401020009
   },
@@ -51153,13 +53052,13 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010204,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 401020011
   },
   [401020012] = {
     TargetFilter = "Mon_Sphere_600_360",
-    TaskEffects = T.RT_621,
+    TaskEffects = T.RT_704,
     TaskId = 401020012
   },
   [401020013] = {
@@ -51168,44 +53067,44 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010205,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 401020013
   },
   [401020014] = {
     TargetFilter = "Mon_Sphere_600_360",
     TaskEffects = {
-      [1] = T.RT_618,
+      [1] = T.RT_701,
       [2] = {
         FXId = 40101003,
         Function = "PlayFX",
         NormalToHit = true,
         Overlap = true
       },
-      [3] = T.RT_619,
-      [4] = T.RT_626
+      [3] = T.RT_702,
+      [4] = T.RT_709
     },
     TaskId = 401020014
   },
   [401020015] = {
     TargetFilter = "LaserTarget",
     TaskEffects = {
-      [1] = T.RT_627,
-      [2] = T.RT_627
+      [1] = T.RT_710,
+      [2] = T.RT_710
     },
     TaskId = 401020015
   },
   [401020016] = {
     TargetFilter = "LaserTarget",
     TaskEffects = {
-      [1] = T.RT_628,
-      [2] = T.RT_628
+      [1] = T.RT_711,
+      [2] = T.RT_711
     },
     TaskId = 401020016
   },
   [401020017] = {
     TargetFilter = "Target",
-    TaskEffects = T.RT_623,
+    TaskEffects = T.RT_706,
     TaskId = 401020017
   },
   [401020018] = {
@@ -51217,7 +53116,7 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 4.3
       },
-      [2] = T.RT_615
+      [2] = T.RT_698
     },
     TaskId = 401020018
   },
@@ -51249,8 +53148,8 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010106,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96,
-      [3] = T.RT_609
+      [2] = T.RT_95,
+      [3] = T.RT_692
     },
     TaskId = 401020026
   },
@@ -51260,13 +53159,13 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010206,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 401020027
   },
   [401020028] = {
     TargetFilter = "Mon_Sphere_800_360",
-    TaskEffects = T.RT_630,
+    TaskEffects = T.RT_713,
     TaskId = 401020028
   },
   [401020029] = {
@@ -51275,13 +53174,13 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010207,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 401020029
   },
   [401020030] = {
     TargetFilter = "Mon_Sphere_800_360",
-    TaskEffects = T.RT_630,
+    TaskEffects = T.RT_713,
     TaskId = 401020030
   },
   [401020031] = {
@@ -51290,27 +53189,27 @@ return ReadOnly("SkillEffects", {
         CreatureId = 4010208,
         Function = "CreateSkillCreature"
       },
-      [2] = T.RT_96
+      [2] = T.RT_95
     },
     TaskId = 401020031
   },
   [401020032] = {
     TargetFilter = "Mon_Sphere_800_360",
     TaskEffects = {
-      [1] = T.RT_618,
+      [1] = T.RT_701,
       [2] = {
         FXId = 40101008,
         Function = "PlayFX",
         Overlap = true
       },
-      [3] = T.RT_619,
-      [4] = T.RT_626
+      [3] = T.RT_702,
+      [4] = T.RT_709
     },
     TaskId = 401020032
   },
   [401020033] = {
     TargetFilter = "Mon_Cylinder_400_200_360",
-    TaskEffects = T.RT_632,
+    TaskEffects = T.RT_715,
     TaskId = 401020033
   },
   [401020034] = {
@@ -51328,10 +53227,10 @@ return ReadOnly("SkillEffects", {
   [401020035] = {
     TargetFilter = "Mon_Sphere_800_360",
     TaskEffects = {
-      [1] = T.RT_618,
+      [1] = T.RT_701,
       [2] = {FXId = 40101007, Function = "PlayFX"},
-      [3] = T.RT_619,
-      [4] = T.RT_620
+      [3] = T.RT_702,
+      [4] = T.RT_703
     },
     TaskId = 401020035
   },
@@ -51399,9 +53298,9 @@ return ReadOnly("SkillEffects", {
         CreateWithoutTarget = false,
         CreatureId = 500000305,
         Function = "CreateSkillCreature",
-        RandomVelocityX = T.RT_417,
-        RandomVelocityY = T.RT_417,
-        RandomVelocityZ = T.RT_418
+        RandomVelocityX = T.RT_466,
+        RandomVelocityY = T.RT_466,
+        RandomVelocityZ = T.RT_467
       }
     },
     TaskId = 500000305
@@ -51496,8 +53395,8 @@ return ReadOnly("SkillEffects", {
         CreateWithoutTarget = false,
         CreatureId = 500000401,
         Function = "CreateSkillCreature",
-        RandomVelocityX = T.RT_694,
-        RandomVelocityY = T.RT_694,
+        RandomVelocityX = T.RT_779,
+        RandomVelocityY = T.RT_779,
         RandomVelocityZ = {400, 400}
       }
     },
@@ -51520,7 +53419,7 @@ return ReadOnly("SkillEffects", {
   [500000403] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695,
+      [1] = T.RT_780,
       [2] = {
         CauseHit = "HitFly_XY400Z600",
         Function = "CutToughness",
@@ -51532,7 +53431,7 @@ return ReadOnly("SkillEffects", {
   [500000404] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_695
+      [1] = T.RT_780
     },
     TaskId = 500000404
   },
@@ -51551,7 +53450,7 @@ return ReadOnly("SkillEffects", {
   [600000102] = {
     TargetFilter = "Target",
     TaskEffects = {
-      [1] = T.RT_732,
+      [1] = T.RT_815,
       [2] = {
         BuffId = 6000102,
         Function = "AddBuff",
@@ -51610,8 +53509,8 @@ return ReadOnly("SkillEffects", {
         Function = "Damage",
         Rate = 0.65
       },
-      [2] = T.RT_35,
-      [3] = T.RT_733
+      [2] = T.RT_34,
+      [3] = T.RT_816
     },
     TaskId = 600000201
   },
@@ -51659,9 +53558,9 @@ return ReadOnly("SkillEffects", {
   [600000402] = {
     TargetFilter = "Mon_Sphere_200_360_NoMch",
     TaskEffects = {
-      [1] = T.RT_732,
-      [2] = T.RT_734,
-      [3] = T.RT_116
+      [1] = T.RT_815,
+      [2] = T.RT_817,
+      [3] = T.RT_115
     },
     TaskId = 600000402
   },
@@ -51770,7 +53669,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_735,
+        DamageTag = T.RT_818,
         Function = "Damage",
         Rate = 0.4
       },
@@ -51950,7 +53849,7 @@ return ReadOnly("SkillEffects", {
     TaskEffects = {
       [1] = {
         BaseAttr = "ATK",
-        DamageTag = T.RT_731,
+        DamageTag = T.RT_814,
         Function = "Damage",
         Rate = 0.65
       },
@@ -52105,7 +54004,8 @@ return ReadOnly("SkillEffects", {
         LastTime = 5
       },
       [3] = {FXId = 600001602, Function = "PlayFX"},
-      [4] = T.RT_736
+      [4] = {Function = "PlaySE", SEId = 600001603},
+      [5] = T.RT_819
     },
     TaskId = 600001602
   }

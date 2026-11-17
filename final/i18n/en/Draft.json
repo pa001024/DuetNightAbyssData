@@ -3189,6 +3189,27 @@
     "m": 50000
   },
   {
+    "id": 151739,
+    "n": "Blaze – Refinement",
+    "r": 5,
+    "v": "1.0",
+    "t": "Mod",
+    "c": 1,
+    "p": 51739,
+    "d": 30,
+    "b": 1,
+    "s": 1,
+    "x": [
+      {
+        "id": 41739,
+        "n": "Blaze – Refinement",
+        "c": 5,
+        "t": "Mod"
+      }
+    ],
+    "m": 50000
+  },
+  {
     "id": 151741,
     "n": "Blaze·Nirvana",
     "r": 5,
@@ -3722,6 +3743,27 @@
       {
         "id": 41768,
         "n": "Blaze – Volition",
+        "c": 5,
+        "t": "Mod"
+      }
+    ],
+    "m": 50000
+  },
+  {
+    "id": 151769,
+    "n": "Blaze – Impetus",
+    "r": 5,
+    "v": "1.0",
+    "t": "Mod",
+    "c": 1,
+    "p": 51769,
+    "d": 30,
+    "b": 1,
+    "s": 1,
+    "x": [
+      {
+        "id": 41769,
+        "n": "Blaze – Impetus",
         "c": 5,
         "t": "Mod"
       }
@@ -9994,6 +10036,32 @@
     "m": 280000
   },
   {
+    "id": 910699,
+    "n": "Unfathomed Zenith",
+    "r": 5,
+    "v": "1.5",
+    "t": "Weapon",
+    "c": 1,
+    "p": 10699,
+    "d": 180,
+    "s": 1,
+    "x": [
+      {
+        "id": 15020,
+        "n": "Forging Insight: Katana",
+        "c": 5,
+        "t": "Resource"
+      },
+      {
+        "id": 15008,
+        "n": "Prototype: Unfathomed Zenith",
+        "c": 50,
+        "t": "Resource"
+      }
+    ],
+    "m": 500000
+  },
+  {
     "id": 920101,
     "n": "Entropic Singularity",
     "r": 5,
@@ -10144,6 +10212,44 @@
       }
     ],
     "m": 280000
+  },
+  {
+    "id": 920105,
+    "n": "The Genius's Rhapsody",
+    "r": 5,
+    "v": "1.5",
+    "t": "Weapon",
+    "c": 1,
+    "p": 20105,
+    "d": 180,
+    "s": 1,
+    "x": [
+      {
+        "id": 20028,
+        "n": "Projectile",
+        "c": 2,
+        "t": "Resource"
+      },
+      {
+        "id": 12181,
+        "n": "The Genius's Rhapsody: Bolt",
+        "c": 1,
+        "t": "Resource"
+      },
+      {
+        "id": 12182,
+        "n": "The Genius's Rhapsody: Frame",
+        "c": 1,
+        "t": "Resource"
+      },
+      {
+        "id": 12183,
+        "n": "The Genius's Rhapsody: Barrel",
+        "c": 1,
+        "t": "Resource"
+      }
+    ],
+    "m": 500000
   },
   {
     "id": 920201,
@@ -10515,6 +10621,44 @@
       {
         "id": 12180,
         "n": "Blessed Burden: Barrel",
+        "c": 1,
+        "t": "Resource"
+      }
+    ],
+    "m": 500000
+  },
+  {
+    "id": 920307,
+    "n": "Flame Within Iron",
+    "r": 5,
+    "v": "1.5",
+    "t": "Weapon",
+    "c": 1,
+    "p": 20307,
+    "d": 180,
+    "s": 1,
+    "x": [
+      {
+        "id": 20028,
+        "n": "Projectile",
+        "c": 2,
+        "t": "Resource"
+      },
+      {
+        "id": 12184,
+        "n": "Flame Within Iron: Bolt",
+        "c": 1,
+        "t": "Resource"
+      },
+      {
+        "id": 12185,
+        "n": "Flame Within Iron: Frame",
+        "c": 1,
+        "t": "Resource"
+      },
+      {
+        "id": 12186,
+        "n": "Flame Within Iron: Barrel",
         "c": 1,
         "t": "Resource"
       }

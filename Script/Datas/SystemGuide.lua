@@ -94,7 +94,8 @@ return ReadOnly("SystemGuide", {
     GuideStart = 0,
     GuideStoryline = "Guide/Guide_Forge.story",
     IsInRegion = 1,
-    OpenInterface = "ForgeMain",
+    OpenInterface = "BattleMain",
+    PlayerInControl = 1,
     SysGuideId = 2010,
     UIUnlockRule = "Forging"
   },
@@ -1112,5 +1113,50 @@ return ReadOnly("SystemGuide", {
     PreSysGuideId = 2008,
     SysGuideId = 2128,
     UIUnlockRule = "Dungeon"
+  },
+  [2129] = {
+    GuideChannel = "SystemGuideWithoutUI",
+    GuideEnd = 0,
+    GuideSkip = 1,
+    GuideStart = 0,
+    GuideStoryline = "Guide/Guide_SeasonQuest.story",
+    OpenInterface = "DNASeasonQuest",
+    SysGuideId = 2129
+  },
+  [2130] = {
+    GuideChannel = "SystemGuideWithoutUI",
+    GuideEnd = 0,
+    GuideSkip = 1,
+    GuideStart = 0,
+    GuideStoryline = "Guide/Guide_SeasonTalent.story",
+    OpenInterface = "DNASeasonTopLevel",
+    SysGuideId = 2130
+  },
+  [2131] = {
+    GuideChannel = "SystemGuideWithoutUI",
+    GuideEnd = 0,
+    GuideSkip = 1,
+    GuideStart = 0,
+    GuideStoryline = "Guide/Guide_SeasonAbyss.story",
+    OpenInterface = "SeasonAbyss",
+    SysGuideId = 2131
+  },
+  [2132] = {
+    GuideChannel = "SystemGuideWithoutUI",
+    GuideEnd = 0,
+    GuideSkip = 1,
+    GuideStart = 0,
+    GuideStoryline = "Guide/Guide_SeasonBoss.story",
+    OpenInterface = "NestBossPage",
+    SysGuideId = 2132
+  },
+  [2133] = {
+    GuideChannel = "SystemGuideWithoutUI",
+    GuideEnd = 0,
+    GuideSkip = 1,
+    GuideStart = 0,
+    GuideStoryline = "Guide/Guide_SeasonBagEquipment.story",
+    OpenInterface = "DNASeasonBag",
+    SysGuideId = 2133
   }
 })

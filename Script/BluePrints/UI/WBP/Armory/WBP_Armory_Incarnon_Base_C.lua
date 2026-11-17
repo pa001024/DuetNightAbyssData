@@ -54,6 +54,9 @@ function M:InitWeaponForge()
   self.Text_Level_Max:SetText(self.MaxForgeLevel)
   
   local function CallbackFunc()
+    if self.IsPreviewMode then
+      return
+    end
     local DialogParent = self.FocusWidget and self or self.Parent
     local Params = {
       WeaponId = self.WeaponId,

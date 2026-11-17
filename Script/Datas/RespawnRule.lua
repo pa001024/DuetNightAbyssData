@@ -94,6 +94,17 @@ return ReadOnly("RespawnRule", {
     RecoverUI = "BattleResurgence",
     RuleId = "MonsterRush"
   },
+  NestBoss = {
+    DelayTime = 1.8,
+    DissolveAfterDead = false,
+    DyingDuration = -1,
+    PhantomRecoverSpeed = 0,
+    PhantomRecoverTimes = 0,
+    PlayerRecoverSpeed = 100,
+    PlayerRecoverTimes = 0,
+    RecoverUI = "BattleResurgence",
+    RuleId = "NestBoss"
+  },
   Rouge = {
     DelayTime = 1.8,
     DissolveAfterDead = true,

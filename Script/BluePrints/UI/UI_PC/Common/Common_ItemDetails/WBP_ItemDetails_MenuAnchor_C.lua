@@ -4,10 +4,12 @@ local M = Class({
   "BluePrints.Common.TimerMgr"
 })
 local PC_PADDING = 60
+local ENABLE_MENU_STACK = true
 local HoverTimer
 local Unhandled = UE4.UWidgetBlueprintLibrary.Unhandled()
 
 function M:OnMenuClose()
+  self.bAllowRetain = false
   if self.ParentWidget then
     if UIUtils.UtilsGetCurrentInputType() == ECommonInputType.Gamepad then
       if self.ParentWidget and self.ParentWidget.Content and self.ParentWidget.Content.bIsResetFocus then
@@ -41,6 +43,28 @@ function M:Construct()
     Padding.Top = Padding.Top + PC_PADDING
     Padding.Bottom = Padding.Bottom + PC_PADDING
     self.ItemDetailsMenuAnchor:SetViewportPadding(Padding)
+  end
+  self:ApplyMenuStackConfig()
+end
+
+function M:ApplyMenuStackConfig()
+  local Anchor = self.ItemDetailsMenuAnchor
+  if not Anchor or not Anchor.SetUseApplicationMenuStack then
+    return
+  end
+  if self.bGuideState then
+    return
+  end
+  if Anchor:IsOpen() then
+    return
+  end
+  Anchor:SetUseApplicationMenuStack(ENABLE_MENU_STACK)
+  if Anchor.SetUpMostLayer then
+    Anchor:SetUpMostLayer(true)
+  end
+  if not self.bMenuStackApplied then
+    self.bMenuStackApplied = true
+    DebugPrint(string.format("ItemDetails_MenuAnchor: 菜单栈=%s 最上层=true", tostring(ENABLE_MENU_STACK)))
   end
 end
 
@@ -85,6 +109,7 @@ end
 
 function M:ClearSetup()
   self.ParentWidget, self.Content, self.bAllowHover = nil, nil, nil
+  self.HoverChangedEvent = nil
 end
 
 function M:OnMouseEnter(MyGeometry, MouseEvent)
@@ -93,12 +118,22 @@ function M:OnMouseEnter(MyGeometry, MouseEvent)
   if "PC" ~= Platform then
     return
   end
+  local Content = self.Content
+  local HoverChangedEvent = Content and Content.OnHoverChanged
+  self.HoverChangedEvent = nil
+  if Content and Content.BagTipsType and HoverChangedEvent and HoverChangedEvent.Callback and HoverChangedEvent.Callback(HoverChangedEvent.Obj, true) == true then
+    self.HoverChangedEvent = HoverChangedEvent
+    return
+  end
   if not self.bAllowHover or not self.Content then
     return
   end
+  if self.Content.bIgnoreHoverReopenWhenOpen and self.ItemDetailsMenuAnchor:IsOpen() then
+    return
+  end
   local bIsHover = true
-  if self.Content.IsSelected ~= nil then
-    bIsHover = self.Content.IsSelected ~= true
+  if nil ~= self.Content.IsSelected then
+    bIsHover = true ~= self.Content.IsSelected
   end
   if nil ~= self.ParentWidget.IsSelected then
     bIsHover = true ~= self.ParentWidget.IsSelected
@@ -120,6 +155,12 @@ function M:OnMouseLeave(MouseEvent)
     return
   end
   self:StopHoverTimer()
+  local HoverChangedEvent = self.HoverChangedEvent
+  self.HoverChangedEvent = nil
+  if HoverChangedEvent and HoverChangedEvent.Callback then
+    HoverChangedEvent.Callback(HoverChangedEvent.Obj, false)
+    return
+  end
   if not self.bAllowHover or not self.Content then
     return
   end
@@ -150,6 +191,9 @@ function M:OpenItemDetailsWidget(bIsHover, Content)
   if not bIsHover and Content.bDontOpenTipsWhenClick then
     return
   end
+  if not bIsHover and Content.bIgnoreHoverReopenWhenOpen then
+    self:StopHoverTimer()
+  end
   if self.bAllowRetain and self.ItemDetailsMenuAnchor:IsOpen() then
     return
   end
@@ -162,7 +206,11 @@ function M:OpenItemDetailsWidget(bIsHover, Content)
     Transform.Shear.X = -self.RenderTransform.Shear.X
     self.ItemDetailsMenuAnchor:SetRenderTransform(Transform)
   end
-  self.ItemDetailsMenuAnchor:Open(not bIsHover)
+  self:ApplyMenuStackConfig()
+  if self.CommonItemDetails and self.CommonItemDetails.ResetPositionShift then
+    self.CommonItemDetails:ResetPositionShift()
+  end
+  self.ItemDetailsMenuAnchor:Open(not bIsHover and not Content.bNotFocus)
   if self.CommonItemDetails then
     self.CommonItemDetails.Parent = self.ItemDetailsMenuAnchor
     self.CommonItemDetails.ParentWidget = self

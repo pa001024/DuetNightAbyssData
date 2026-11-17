@@ -224,7 +224,8 @@ return ReadOnly("GalleryRule", {
     GalleryRuleId = 7016001,
     MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_JT_Zhiyan.T_Head_JT_Zhiyan",
     PreferredMonsterId = 7016001,
-    Priority = 21551
+    Priority = 21551,
+    UnlockCondition = 100405
   },
   [7018001] = {
     DescriptionDetail = "Mon_DesDetail_7018001",
@@ -259,21 +260,35 @@ return ReadOnly("GalleryRule", {
     GalleryRuleId = 8003001,
     MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Jh_Shenfu.T_Head_Jh_Shenfu",
     PreferredMonsterId = 8003001,
-    Priority = 31512
+    Priority = 31521
   },
   [8004001] = {
     DescriptionDetail = "Mon_DesDetail_8004001",
     GalleryRuleId = 8004001,
-    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Empty.T_Head_Empty",
+    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Jh_Zhutai.T_Head_Jh_Zhutai",
     PreferredMonsterId = 8004001,
-    Priority = 31513
+    Priority = 31531
   },
   [8005001] = {
     DescriptionDetail = "Mon_DesDetail_8005001",
     GalleryRuleId = 8005001,
-    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Empty.T_Head_Empty",
+    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Jh_Shiji.T_Head_Jh_Shiji",
     PreferredMonsterId = 8005001,
-    Priority = 31012
+    Priority = 31021
+  },
+  [8006001] = {
+    DescriptionDetail = "Mon_DesDetail_8006001",
+    GalleryRuleId = 8006001,
+    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Empty.T_Head_Empty",
+    PreferredMonsterId = 8006001,
+    Priority = 31541
+  },
+  [8007001] = {
+    DescriptionDetail = "Mon_DesDetail_8007001",
+    GalleryRuleId = 8007001,
+    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Empty.T_Head_Empty",
+    PreferredMonsterId = 8007001,
+    Priority = 31551
   },
   [8500001] = {
     DescriptionDetail = "Mon_DesDetail_8500001",
@@ -439,7 +454,7 @@ return ReadOnly("GalleryRule", {
     DescriptionDetail = "Mon_DesDetail_8525001",
     DisableTrainingGround = true,
     GalleryRuleId = 8525001,
-    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Boss_Linen.T_Head_Boss_Linen",
+    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Empty.T_Head_Empty",
     PreferredMonsterId = 8525001,
     Priority = 25
   },
@@ -450,6 +465,14 @@ return ReadOnly("GalleryRule", {
     MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Empty.T_Head_Empty",
     PreferredMonsterId = 8527001,
     Priority = 27
+  },
+  [8528001] = {
+    DescriptionDetail = "Mon_DesDetail_8528001",
+    DisableTrainingGround = true,
+    GalleryRuleId = 8528001,
+    MonsterIcon = "/Game/UI/Texture/Dynamic/Image/Head/Monster/T_Head_Empty.T_Head_Empty",
+    PreferredMonsterId = 8528001,
+    Priority = 28
   },
   [9001001] = {
     DescriptionDetail = "Mon_DesDetail_9001001",

@@ -1136,9 +1136,14 @@ function M:UpdateAudioListener()
   if self.bDestructed then
     return
   end
-  if self.ArmoryPlayer and IsValid(self.ArmoryPlayer.AudioListener) then
-    self:SetAudioListener(self.ArmoryPlayer.AudioListener)
-  else
+  if IsValid(self.ArmoryPlayer) then
+    local AudioListener = self.ArmoryPlayer.AudioListener
+    if IsValid(AudioListener) then
+      self:SetAudioListener(AudioListener)
+      return
+    end
+  end
+  if IsValid(self.ArmoryHelper) and IsValid(self.ArmoryHelper.Camera) then
     self:SetAudioListener(self.ArmoryHelper.Camera)
   end
 end
@@ -1233,6 +1238,7 @@ function M:Init(Params)
   self.IsPreviewMode = Params.IsPreviewMode
   self.EPreviewSceneType = Params.EPreviewSceneType
   self.PreviewSceneLocation = Params.PreviewSceneLocation
+  self.PreviewInstanceKey = Params.PreviewInstanceKey
   self.SkyBoxIndex = Params.SkyBoxIndex
   self.bNeedEndCamera = Params.bNeedEndCamera
   self.Avatar = Params.Avatar or ArmoryUtils:GetAvatar()

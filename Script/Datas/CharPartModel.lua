@@ -261,6 +261,21 @@ return ReadOnly("CharPartModel", {
     PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Common/Suit/Hat/Mesh/SP07_Hat01_SM.SP07_Hat01_SM'",
     PartType = "Hat"
   },
+  [180201] = {
+    CharPartId = 180201,
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char040_Yidai/Mesh/Yidai_Body_SM.Yidai_Body_SM'",
+    PartType = "Body"
+  },
+  [180202] = {
+    CharPartId = 180202,
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char040_Yidai/Mesh/Yidai_Hair_SM.Yidai_Hair_SM'",
+    PartType = "Hair"
+  },
+  [180203] = {
+    CharPartId = 180203,
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char040_Yidai/Mesh/Yidai_Cloak02_SM.Yidai_Cloak02_SM'",
+    PartType = "Back"
+  },
   [210101] = {
     CharPartId = 210101,
     PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char005_Shuimu/Mesh/Shuimu_Body_SM.Shuimu_Body_SM'",
@@ -557,6 +572,11 @@ return ReadOnly("CharPartModel", {
     PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Common/Suit/Body/SP18/Mesh/QNF_SP18_Body_SM.QNF_SP18_Body_SM'",
     PartType = "Body"
   },
+  [320392] = {
+    CharPartId = 320392,
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char028_Kajia/Mesh/Kajia_SP01_Hair_SM.Kajia_SP01_Hair_SM'",
+    PartType = "Hair"
+  },
   [330101] = {
     CharPartId = 330101,
     PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char024_Maer/Mesh/Maer_Body_SM.Maer_Body_SM'",
@@ -819,7 +839,7 @@ return ReadOnly("CharPartModel", {
   },
   [540204] = {
     CharPartId = 540204,
-    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char034_Lilikou/Mesh/Lilikou_Part06_SM.Lilikou_Part06_SM'",
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Char034_Lilikou/Mesh/Lilikou_Part06_New_SM.Lilikou_Part06_New_SM'",
     PartType = "Back"
   },
   [540291] = {
@@ -860,6 +880,11 @@ return ReadOnly("CharPartModel", {
   [1001005] = {
     CharPartId = 1001005,
     PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Common/Suit/Body/TP01/Mesh/ZNF00_TP01_SM.ZNF00_TP01_SM'",
+    PartType = "Body"
+  },
+  [1001006] = {
+    CharPartId = 1001006,
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Common/Suit/Body/TP01/Mesh/ZNF01_TP01_SM.ZNF01_TP01_SM'",
     PartType = "Body"
   },
   [1001007] = {
@@ -1126,6 +1151,18 @@ return ReadOnly("CharPartModel", {
   [1017002] = {
     CharPartId = 1017002,
     PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Common/Suit/Hat/Mesh/SP16_Hat01_SM.SP16_Hat01_SM'",
+    PartType = "Hat"
+  },
+  [1018001] = {
+    AdditionalFXID = {240194, 240195},
+    CharPartId = 1018001,
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Common/Suit/Body/SP19/Mesh/ZNF01_SP19_Body_SM.ZNF01_SP19_Body_SM'",
+    PartType = "Body"
+  },
+  [1018002] = {
+    AdditionalFXID = {240192, 240193},
+    CharPartId = 1018002,
+    PartPath = "SkeletalMesh'/Game/Asset/Char/Player/Common/Suit/Hat/Mesh/SP19_Hat01_SM.SP19_Hat01_SM'",
     PartType = "Hat"
   }
 })
