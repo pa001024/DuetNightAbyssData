@@ -131,5 +131,27 @@ describe("Dungeon 副本过滤", () => {
             expect("r" in find(id)).toBe(false)
         }
     })
+
+    test("DNASeason 引用的副本保留：Rift 无静态怪物、NestBoss 无奖励", async () => {
+        const dungeons = await buildDungeons()
+        const find = (id: number) => dungeons.find(item => item.id === id)!
+
+        // 螺旋迷境层数引用 24001/24002：无 DungeonReward、无 DungeonMonsters，仍输出名称/类型。
+        for (const id of [24001, 24002]) {
+            expect(find(id).t).toBe("Rift")
+            expect((find(id).n as any)?.key).toBe("UI_Rift_Title")
+            expect("r" in find(id)).toBe(false)
+        }
+        // 梦魇迷境 28101~28106：无 DungeonReward，保留名称与静态 Boss 单位。
+        for (const [dungeonId, nameKey, bossId] of [
+            [28101, "UI_NestBoss_Name_Xibi", 8500802],
+            [28102, "UI_NestBoss_Name_Saiqi", 8502802],
+        ] as Array<[number, string, number]>) {
+            expect(find(dungeonId).t).toBe("NestBoss")
+            expect((find(dungeonId).n as any)?.key).toBe(nameKey)
+            expect(find(dungeonId).m).toEqual([bossId])
+            expect("r" in find(dungeonId)).toBe(false)
+        }
+    })
 })
 

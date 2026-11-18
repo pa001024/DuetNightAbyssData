@@ -7939,6 +7939,20 @@
     "win": 2
   },
   {
+    "id": 24001,
+    "n": "Faille en spirale",
+    "t": "Rift",
+    "lv": 0,
+    "rd": 1
+  },
+  {
+    "id": 24002,
+    "n": "Faille en spirale",
+    "t": "Rift",
+    "lv": 0,
+    "rd": 1
+  },
+  {
     "id": 24101,
     "n": "UI_DNASEASONDUNGEON_TYPE_SURVIVAL",
     "t": "SurvivalMini",
@@ -8958,6 +8972,78 @@
     ],
     "r": [
       2801002
+    ],
+    "win": 2
+  },
+  {
+    "id": 28101,
+    "n": "Faille cauchemardesque : Sibylle",
+    "t": "NestBoss",
+    "lv": 80,
+    "rd": 1,
+    "desc": "Commandante de la XIIIᵉ Légion de l’Empire Hyperboréen. Ce jour-là, sur l’Île du Purgatoire, son apparition fit vaciller notre avenir et traça pour toujours une route que nul ne pouvait prévoir.",
+    "m": [
+      8500802
+    ],
+    "win": 2
+  },
+  {
+    "id": 28102,
+    "n": "Faille cauchemardesque : L’Éclose",
+    "t": "NestBoss",
+    "lv": 80,
+    "rd": 1,
+    "desc": "Graine oubliée dans la glace, elle a laissé s’éteindre l’espoir d’un doux crépuscule.",
+    "m": [
+      8502802
+    ],
+    "win": 2
+  },
+  {
+    "id": 28103,
+    "n": "Faille cauchemardesque : Geôlière de la fournaise",
+    "t": "NestBoss",
+    "lv": 80,
+    "rd": 1,
+    "desc": "Geôlière de la Prison Militaire Royale : ses chaînes châtient le péché, et ses flammes veillent sur la justice.",
+    "m": [
+      8505802
+    ],
+    "win": 2
+  },
+  {
+    "id": 28104,
+    "n": "Faille cauchemardesque : Monstre mystérieux",
+    "t": "NestBoss",
+    "lv": 80,
+    "rd": 1,
+    "desc": "Sous un rideau écarlate, le vent glacé entonne la complainte du pays enneigé.\nRecommandé : utilisez des personnages capables d’<H>ignorer la Défense</>.",
+    "m": [
+      8509802
+    ],
+    "win": 2
+  },
+  {
+    "id": 28105,
+    "n": "Faille cauchemardesque : La Bête née du blizzard",
+    "t": "NestBoss",
+    "lv": 80,
+    "rd": 1,
+    "desc": "C’est la Bête née du blizzard, celle qui ravagea le Nord, détruisant les foyers d’enfants et dissipant les rêves des fées endormies.",
+    "m": [
+      8512802
+    ],
+    "win": 2
+  },
+  {
+    "id": 28106,
+    "n": "Faille cauchemardesque : « Le Jugement » Maman Lapin",
+    "t": "NestBoss",
+    "lv": 80,
+    "rd": 1,
+    "desc": "La véritable maîtresse du Paradis et l’architecte de son cauchemar.\nRecommandé : utilisez des personnages capables d’<H>ignorer la Défense</>.",
+    "m": [
+      8520802
     ],
     "win": 2
   },

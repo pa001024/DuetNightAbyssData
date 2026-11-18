@@ -26,14 +26,43 @@ function list(value: unknown): unknown[] {
         .map(([, item]) => item)
 }
 
-function addNumbers(set: Set<number>, value: unknown): void {
-    for (const item of list(value)) {
-        const n = Number(item)
-        if (Number.isFinite(n) && n) set.add(n)
+type MonsterSource = string
+type MonsterSources = Map<number, Set<MonsterSource>>
+
+/** 加入白名单并记录来源规则；同一单位可被多条规则命中。 */
+function addUnit(valid: Set<number>, sources: MonsterSources, value: unknown, source: MonsterSource): void {
+    const n = Number(value)
+    if (!Number.isFinite(n) || !n) return
+    valid.add(n)
+    const hit = sources.get(n)
+    if (hit) hit.add(source)
+    else sources.set(n, new Set([source]))
+}
+
+function addNumbers(valid: Set<number>, sources: MonsterSources, value: unknown, source: MonsterSource): void {
+    for (const item of list(value)) addUnit(valid, sources, item, source)
+}
+
+/** MonsterSpawn 刷怪组 → 单位；组内通过 MonsterSpawnInfos 或 RelationSpawn 引用。 */
+function addSpawnUnits(
+    valid: Set<number>,
+    sources: MonsterSources,
+    monsterSpawns: Record<string, any>,
+    relations: Record<string, any>,
+    value: unknown,
+    source: MonsterSource
+): void {
+    for (const spawnId of list(value)) {
+        const spawn = monsterSpawns[String(spawnId)] ?? monsterSpawns[spawnId as number]
+        if (!spawn) continue
+        for (const info of list(spawn.MonsterSpawnInfos))
+            if (info && typeof info === "object") addUnit(valid, sources, (info as any).UnitId, source)
+        const relation = relations[String(spawn.RelationId)] ?? relations[spawn.RelationId as number]
+        if (relation) addUnit(valid, sources, (relation as any).UnitId, source)
     }
 }
 
-function addSpawnSources(ctx: ModuleContext, valid: Set<number>, dungeon: Record<string, any>): void {
+function addSpawnSources(ctx: ModuleContext, valid: Set<number>, sources: MonsterSources, dungeon: Record<string, any>): void {
     const monsterSpawns = table(ctx, "MonsterSpawn")
     const relations = table(ctx, "RelationSpawn")
     const sourceNames = [
@@ -89,29 +118,32 @@ function addSpawnSources(ctx: ModuleContext, valid: Set<number>, dungeon: Record
                 const spawn = monsterSpawns[String(spawnId)] ?? monsterSpawns[spawnId as number]
                 if (!spawn) continue
                 for (const info of list(spawn.MonsterSpawnInfos))
-                    if (info && typeof info === "object") addNumbers(valid, (info as any).UnitId)
+                    if (info && typeof info === "object") addNumbers(valid, sources, (info as any).UnitId, "dungeonSpawn")
                 const relation = relations[String(spawn.RelationId)] ?? relations[spawn.RelationId as number]
-                if (relation) addNumbers(valid, relation.UnitId)
+                if (relation) addNumbers(valid, sources, relation.UnitId, "dungeonSpawn")
             }
         }
     }
 }
 
-function validMonsterIds(ctx: ModuleContext): Set<number> {
+function validMonsterIds(ctx: ModuleContext): { valid: Set<number>; sources: MonsterSources } {
     const valid = new Set<number>()
+    const sources: MonsterSources = new Map()
     const gallery = table(ctx, "GalleryRule")
-    for (const id of Object.keys(gallery)) if (Number(id)) valid.add(Number(id))
+    for (const id of Object.keys(gallery)) addUnit(valid, sources, id, "gallery")
     const dungeon = table(ctx, "Dungeon")
     for (const [idText, info] of Object.entries(dungeon)) {
         const id = Number(idText)
         if (!Number.isFinite(id) || id <= 20000 || !info || typeof info !== "object") continue
-        addNumbers(valid, (info as any).DungeonMonsters)
+        addNumbers(valid, sources, (info as any).DungeonMonsters, "dungeon")
         const overrides = (info as any).BPOverrideVars
-        if (overrides && typeof overrides === "object") for (const key of ["BossID", "Elite1", "Elite2"]) addNumbers(valid, overrides[key])
-        addNumbers(valid, (info as any).DungeonInitGuideUnitId)
+        if (overrides && typeof overrides === "object")
+            for (const key of ["BossID", "Elite1", "Elite2"]) addNumbers(valid, sources, overrides[key], "dungeonOverride")
+        addNumbers(valid, sources, (info as any).DungeonInitGuideUnitId, "dungeonGuide")
     }
     const weaponVerify = table(ctx, "WeaponVerify")
-    for (const info of Object.values(weaponVerify)) if (info && typeof info === "object") addNumbers(valid, (info as any).DungeonMonsters)
+    for (const info of Object.values(weaponVerify))
+        if (info && typeof info === "object") addNumbers(valid, sources, (info as any).DungeonMonsters, "weaponVerify")
 
     const solo = table(ctx, "SoloTreasure")
     const randomCreators = table(ctx, "RandomCreator")
@@ -121,7 +153,7 @@ function validMonsterIds(ctx: ModuleContext): Set<number> {
             const creator = randomCreators[String(randomId)] ?? randomCreators[randomId as number]
             if (!creator || typeof creator !== "object") continue
             for (const randomInfo of list((creator as any).RandomInfos))
-                if (randomInfo && typeof randomInfo === "object") addNumbers(valid, (randomInfo as any).UnitId)
+                if (randomInfo && typeof randomInfo === "object") addUnit(valid, sources, (randomInfo as any).UnitId, "soloTreasure")
         }
     }
     const soloGameplay = table(ctx, "SoloTreasureGamePlay")
@@ -129,23 +161,29 @@ function validMonsterIds(ctx: ModuleContext): Set<number> {
     const relations = table(ctx, "RelationSpawn")
     for (const info of Object.values(soloGameplay)) {
         if (!info || typeof info !== "object") continue
-        for (let i = 1; i <= 4; i++) addNumbers(valid, (info as any)[`Monster${i}`])
-        const spawn = monsterSpawns[String((info as any).MonsterSpawn)] ?? monsterSpawns[(info as any).MonsterSpawn]
-        if (!spawn) continue
-        for (const spawnInfo of list(spawn.MonsterSpawnInfos))
-            if (spawnInfo && typeof spawnInfo === "object") addNumbers(valid, (spawnInfo as any).UnitId)
-        const relation = relations[String(spawn.RelationId)] ?? relations[spawn.RelationId]
-        if (relation) addNumbers(valid, relation.UnitId)
+        for (let i = 1; i <= 4; i++) addNumbers(valid, sources, (info as any)[`Monster${i}`], "soloGameplay")
+        addSpawnUnits(valid, sources, monsterSpawns, relations, (info as any).MonsterSpawn, "soloGameplay")
     }
     for (const info of Object.values(table(ctx, "AbyssDungeon")))
-        if (info && typeof info === "object") addNumbers(valid, (info as any).DungeonMonsters)
-    for (const info of list(table(ctx, "AsyncCombat"))) if (info && typeof info === "object") addNumbers(valid, (info as any).BossUnitID)
-    for (const info of list(table(ctx, "HardBossMain"))) if (info && typeof info === "object") addNumbers(valid, (info as any).MonsterId)
+        if (info && typeof info === "object") addNumbers(valid, sources, (info as any).DungeonMonsters, "abyssDungeon")
+    for (const info of list(table(ctx, "AsyncCombat")))
+        if (info && typeof info === "object") addNumbers(valid, sources, (info as any).BossUnitID, "asyncCombat")
+    for (const info of list(table(ctx, "HardBossMain")))
+        if (info && typeof info === "object") addNumbers(valid, sources, (info as any).MonsterId, "hardBoss")
     // 公会 Boss 运行时单位：实战 Creator.UnitId 即设为 GuildBossInfo.ID（见 BP_GuildBossComponent.OnCreateGuildBoss），
     // Dungeon 2900x 的 m 指向它；静态 Dungeon 表无此来源，需直读。
-    for (const info of list(table(ctx, "GuildBossInfo"))) if (info && typeof info === "object") addNumbers(valid, (info as any).ID)
-    addSpawnSources(ctx, valid, dungeon)
-    return valid
+    for (const info of list(table(ctx, "GuildBossInfo")))
+        if (info && typeof info === "object") addNumbers(valid, sources, (info as any).ID, "guildBoss")
+    // DNASeasonRift 每层直接配置 Boss 单位和普通/精英 MonsterSpawn 刷怪组；
+    // 这些单位不一定出现在 Dungeon.DungeonMonsters，需单独纳入。
+    for (const info of Object.values(table(ctx, "RiftFloor"))) {
+        if (!info || typeof info !== "object") continue
+        addNumbers(valid, sources, (info as any).BossUnitId, "riftBoss")
+        addSpawnUnits(valid, sources, monsterSpawns, relations, (info as any).NormalMonsterSpawn, "riftNormal")
+        addSpawnUnits(valid, sources, monsterSpawns, relations, (info as any).EliteMonsterSpawn, "riftElite")
+    }
+    addSpawnSources(ctx, valid, sources, dungeon)
+    return { valid, sources }
 }
 
 function iconFor(ctx: ModuleContext, monster: Record<string, any>, modelToIcon: Map<number, string>): string {
@@ -159,7 +197,7 @@ function iconFor(ctx: ModuleContext, monster: Record<string, any>, modelToIcon: 
 }
 
 export function monsterModule(ctx: ModuleContext): VNodeTree {
-    const valid = validMonsterIds(ctx)
+    const { valid, sources } = validMonsterIds(ctx)
     const tabs = table(ctx, "ArchiveTab")
     const tabFinal: Record<string, number> = { "Mon.Gr": 1, "Mon.Jt": 2, "Mon.Sq": 3, "Mon.Jh": 4, "Mon.Hx": 5 }
     const tabNames = new Set(
@@ -207,6 +245,7 @@ export function monsterModule(ctx: ModuleContext): VNodeTree {
         if (!output.f) delete output.f
         if (output.es === 0) delete output.es
         if (tags.length > 0) output.tags = tags as VNodeTree
+        output.source = [...(sources.get(id) ?? [])]
         result.push(output)
     }
     return result

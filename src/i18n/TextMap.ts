@@ -2,8 +2,12 @@
  * TextMap — 翻译索引。
  *
  * ★ 从 Lua 读取（零 out 依赖）：
- * - TextMap_I18n.lua（Script/Datas，24MB，各语言字段）→ 主索引
- * - TextMap_TextMapContent.lua（分片懒加载表，用 __materialize 物化）→ cn 回退
+ * - TextMap_ContentXX.lua（各语言分片懒加载表，按需按键读取）→ 语言优先源
+ * - TextMap_I18n.lua（Script/Datas，24MB，各语言字段）→ 分片缺 key 时的主索引/兜底
+ *
+ * 游戏内 GText → TextUtils.Localize 按 CommonConst.SystemLanguage 读取
+ * DataMgr["TextMap_" .. 语言字段]（如 TextMap_TextMapContent / TextMap_ContentEN）；
+ * 导出优先取同语言分片表，分片缺 key 时回退 I18n 主索引。
  *
  * Lua 源缺失时仅使用已有的内置文本回退，不读取旧的 out JSON。
  *
@@ -40,11 +44,27 @@ export const TEXT_FALLBACK: Record<string, string> = {
 /** 回退字段优先顺序（对齐老代码 translate） */
 const FALLBACK_FIELDS = ["TextMapContent", "ContentEN", "ContentJP", "ContentKR", "ContentFR", "ContentES", "ContentTC"]
 
+/** 语言 → 游戏内 DataMgr.TextMap 使用的分片表（CommonConst.SystemLanguages）。 */
+const LANG_TABLE_MAP: Record<string, string> = {
+    cn: "TextMap_TextMapContent",
+    en: "TextMap_ContentEN",
+    jp: "TextMap_ContentJP",
+    kr: "TextMap_ContentKR",
+    fr: "TextMap_ContentFR",
+    tc: "TextMap_ContentTC",
+}
+
+/** 分片表读取结果的值形态：{ TextMapContent | ContentXX: string }。 */
+function localizedValue(value: LuaValue | undefined, field: string): string | undefined {
+    if (!value || typeof value !== "object" || Array.isArray(value)) return undefined
+    const text = (value as Record<string, LuaValue>)[field]
+    return typeof text === "string" ? text : undefined
+}
+
 export type TextMapEntry = Record<string, string>
 
 export class TextMap {
     private data = new Map<string, TextMapEntry>()
-    private cnAlt = new Map<string, string>()
     private loaded = false
     /** 从 Lua 还是 JSON 加载（调试信息） */
     source = ""
@@ -57,21 +77,11 @@ export class TextMap {
         if (this.loaded) return
         const dm = getLuaDataManager()
 
-        // 主源：TextMap_I18n.lua
+        // 兜底索引：TextMap_I18n.lua（只在分片表缺 key 时读取）
         const i18n = dm.getTable("TextMap_I18n") as Record<string, TextMapEntry> | undefined
         if (i18n && Object.keys(i18n).length > 0) {
             for (const [k, v] of Object.entries(i18n)) this.data.set(k, v)
             this.source = "lua"
-        }
-        // cn 回退源：TextMap_TextMapContent.lua（分片懒加载表，物化）
-        const content = dm.materializeTable("TextMap_TextMapContent") as Record<string, LuaValue> | undefined
-        if (content && Object.keys(content).length > 0) {
-            for (const [k, v] of Object.entries(content)) {
-                const entry = v as Record<string, string> | undefined
-                if (entry && typeof entry.TextMapContent === "string") {
-                    this.cnAlt.set(k, entry.TextMapContent)
-                }
-            }
         }
 
         this.loaded = true
@@ -85,41 +95,45 @@ export class TextMap {
 
     /**
      * 取指定语言文本。
-     * 逻辑对齐老代码 get_translated_text：
-     * - 无条目时用 cnAlt（TextMapContent）兜底，再兜底 T_FALLBACK / 原 key
-     * - cn 优先 cnAlt（Loader 里的最新中文）
+     * - 优先该语言分片表 TextMap_ContentXX（游戏内 DataMgr.TextMap 的来源）
+     * - 分片无该 key 时回退 TextMap_I18n；整体无条目再回退 cn 分片 / T_FALLBACK / 原 key
      * - 目标字段为空时按 FALLBACK_FIELDS 顺序回退
      */
     get(key: string, lang: string = "cn", tFallback?: Record<string, string>, replaceSpaceMarker = true): string {
         this.load()
-        const entry = this.data.get(key)
-        if (!entry) {
-            const alt = this.cnAlt.get(key)
-            if (alt) return alt
-            return tFallback?.[key] || TEXT_FALLBACK[key] || key
-        }
-        if (lang === "cn") {
-            const alt = this.cnAlt.get(key)
-            if (alt) return alt
-        }
+        const dm = getLuaDataManager()
+        const finish = (text: string): string => (replaceSpaceMarker ? text.replace(/\{空格\}/g, " ") : text)
+
+        const tableName = LANG_TABLE_MAP[lang] ?? LANG_TABLE_MAP.cn
         const field = LANG_FIELD_MAP[lang] ?? "TextMapContent"
-        let content = entry[field] ?? ""
-        if (!content) {
-            for (const f of FALLBACK_FIELDS) {
-                if (entry[f]) {
-                    content = entry[f]
-                    break
+        const shard = localizedValue(dm.getTableItem(tableName, key), field)
+        if (shard !== undefined) return finish(shard)
+
+        const entry = this.data.get(key)
+        if (entry) {
+            let content = entry[field] ?? ""
+            if (!content) {
+                for (const f of FALLBACK_FIELDS) {
+                    if (entry[f]) {
+                        content = entry[f]
+                        break
+                    }
                 }
             }
+            if (content) return finish(content)
         }
-        const result = content || tFallback?.[key] || TEXT_FALLBACK[key] || key
-        return replaceSpaceMarker ? result.replace(/\{空格\}/g, " ") : result
+        return tFallback?.[key] || TEXT_FALLBACK[key] || key
     }
 
     /** 是否有该 key */
     has(key: string): boolean {
         this.load()
-        return this.data.has(key) || this.cnAlt.has(key)
+        if (this.data.has(key)) return true
+        const dm = getLuaDataManager()
+        for (const [lang, tableName] of Object.entries(LANG_TABLE_MAP)) {
+            if (localizedValue(dm.getTableItem(tableName, key), LANG_FIELD_MAP[lang]) !== undefined) return true
+        }
+        return false
     }
 
     get size(): number {

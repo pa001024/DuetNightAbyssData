@@ -5,6 +5,7 @@ import {
     buildLinkMaps,
     buildObjectMaps,
     createRewardResolver,
+    dnaSeasonResourceFields,
     extractPosition,
     normalizeAccessKeys,
     resourcePairs,
@@ -247,6 +248,14 @@ describe("Resource 来源文本", () => {
         const rules = new Map([["a", "Return"]])
         expect(visibleAccessKeys(["a", "b"], rules)).toEqual(["b"])
         expect(visibleAccessKeys(["a", "b"], rules, key => key === "a")).toEqual(["a", "b"])
+    })
+
+    test("DNASeason 资源专属字段按资源 ID 合并", () => {
+        const fields = dnaSeasonResourceFields(getLuaDataManager() as never)
+        expect(fields.size).toBe(46)
+        expect(fields.get(5001)).toEqual({ bagTabId: 4, saveOnSeasonEnd: false })
+        expect(fields.get(7001101)).toEqual({ bagTabId: 3, inlayType: 0, saveOnSeasonEnd: false })
+        expect(fields.get(7000000)).toEqual({ saveOnSeasonEnd: false })
     })
 
     test("真实数据：20010 只剩所有敌人掉落（与游戏内一致）", () => {

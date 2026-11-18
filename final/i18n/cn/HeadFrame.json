@@ -353,35 +353,35 @@
   },
   {
     "id": 10054,
-    "name": "螺旋迷境",
-    "desc": "UI_HeadFrame_Des_10054",
+    "name": "螺旋迷境（限时）",
+    "desc": "有效期至下次排行榜结算。",
     "icon": "",
     "access": "螺旋迷境排行奖励获得"
   },
   {
     "id": 10055,
-    "name": "九尾狐·花影",
+    "name": "摘星祈月·白樱",
     "desc": "适用于头像框。",
     "icon": "T_Head_Frame50",
     "access": "通过活动获得"
   },
   {
     "id": 10056,
-    "name": "九尾狐·狐火",
+    "name": "摘星祈月·绛紫",
     "desc": "适用于头像框。",
     "icon": "T_Head_Frame51",
     "access": "通过活动获得"
   },
   {
     "id": 10057,
-    "name": "卡嘉·星光",
+    "name": "狂想足迹",
     "desc": "适用于头像框。",
     "icon": "T_Head_Frame52",
     "access": "通过月度订单获得"
   },
   {
     "id": 10058,
-    "name": "UI_HeadFrame_Name_10058",
+    "name": "星芒",
     "desc": "适用于头像框。",
     "icon": "T_Head_Frame54",
     "access": "通过月度订单获得"

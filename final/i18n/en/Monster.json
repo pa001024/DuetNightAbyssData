@@ -14,6 +14,9 @@
       "Mon.Melee",
       "Mon.Strong.Burst",
       "Mon.Elite.Jailer"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -29,6 +32,13 @@
       "Mon.Gr",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -47,6 +57,11 @@
       "Mon.Strong.Frozen",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -65,6 +80,12 @@
       "Mon.Strong.Burst",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -84,6 +105,11 @@
       "Mon.SurvivalPoison",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -102,6 +128,11 @@
       "Mon.Strong.Thunder",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -120,6 +151,32 @@
       "Mon.Strong.Fade",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6001017,
+    "n": "Veloci Filthoid – Guardian",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Strong.Shield",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -138,6 +195,53 @@
       "Mon.Strong.Revenge",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6001019,
+    "n": "Veloci Filthoid – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Strong.IceOrb",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6001020,
+    "n": "Veloci Filthoid – Glimmer",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Strong.Reflect",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -156,6 +260,32 @@
       "Mon.Strong.Kamikaze",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6001024,
+    "n": "Veloci Filthoid – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 10,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Strong.Threefold",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -177,6 +307,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -192,6 +325,10 @@
       "Mon.Gr",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -212,6 +349,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -232,6 +372,9 @@
       "Mon.Strong.Thunder.Double",
       "Mon.Strong.Frozen.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -247,6 +390,13 @@
       "Mon.Gr",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -265,6 +415,11 @@
       "Mon.Strong.Frozen",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -283,6 +438,11 @@
       "Mon.Strong.Blood",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -301,6 +461,11 @@
       "Mon.Strong.Fade",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -319,6 +484,11 @@
       "Mon.Strong.Shield",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -337,6 +507,31 @@
       "Mon.Strong.Revenge",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6002019,
+    "n": "Guerrilla Filthoid – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -355,6 +550,53 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6002022,
+    "n": "Guerrilla Filthoid – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6002024,
+    "n": "Guerrilla Filthoid – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 5.56,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -376,6 +618,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -391,6 +636,10 @@
       "Mon.Gr",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -411,6 +660,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -431,6 +683,9 @@
       "Mon.Strong.IceOrb.Double",
       "Mon.Strong.Empower.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -447,6 +702,12 @@
       "Mon.Ranged",
       "Mon.Fly",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "dungeonSpawn"
     ]
   },
   {
@@ -466,6 +727,10 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Blood"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -482,6 +747,10 @@
       "Mon.Ranged",
       "Mon.Fly",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -498,6 +767,13 @@
       "Mon.Melee",
       "Mon.Reward.D",
       "Mon.Advanced"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -514,6 +790,9 @@
       "Mon.Melee",
       "Mon.Reward.D",
       "Mon.Advanced"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -532,6 +811,11 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -550,6 +834,11 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Burst"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -569,6 +858,12 @@
       "Mon.SurvivalPoison",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -587,6 +882,95 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6004016,
+    "n": "Savage Filthoid – Wither",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6004017,
+    "n": "Savage Filthoid – Guard",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6004018,
+    "n": "Savage Filthoid – Revenge",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6004019,
+    "n": "Savage Filthoid – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -605,6 +989,11 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -623,6 +1012,32 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6004024,
+    "n": "Savage Filthoid – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 12,
+    "def": 300,
+    "hp": 510,
+    "tn": 600,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -644,6 +1059,9 @@
       "Mon.Strong.Thunder.Triple",
       "Mon.Strong.Burst.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -666,6 +1084,9 @@
       "Mon.Strong.Poison.Triple",
       "Mon.Strong.Triple",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -682,6 +1103,10 @@
       "Mon.Melee",
       "Mon.Reward.D",
       "Mon.Advanced"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -697,6 +1122,9 @@
       "Mon.Gr",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -713,6 +1141,10 @@
       "Mon.Ranged",
       "Mon.Fly",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon"
     ]
   },
   {
@@ -728,6 +1160,9 @@
       "Mon.Gr",
       "Mon.Ranged",
       "Mon.Fly"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -743,6 +1178,12 @@
       "Mon.Gr",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal"
     ]
   },
   {
@@ -761,6 +1202,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Frozen",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -779,6 +1225,32 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6007017,
+    "n": "Soul-Scorching Filthoid – Guard",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Zhuoxin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Shield",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -797,6 +1269,74 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6007019,
+    "n": "Soul-Scorching Filthoid – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Zhuoxin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6007021,
+    "n": "Soul-Scorching Filthoid – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Zhuoxin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Kamikaze",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6007022,
+    "n": "Soul-Scorching Filthoid – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Zhuoxin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.ThunderLaser",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -815,6 +1355,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Threefold",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -836,6 +1381,9 @@
       "Mon.Strong.Revenge.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -851,6 +1399,9 @@
       "Mon.Gr",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -867,6 +1418,233 @@
       "Mon.Melee",
       "Mon.Attribute.Thunder",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6011011,
+    "n": "Veloci Filthoid Ⅱ – Frostbite",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011012,
+    "n": "Veloci Filthoid Ⅱ – Blast",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011014,
+    "n": "Veloci Filthoid Ⅱ – Thunderclap",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011016,
+    "n": "Veloci Filthoid Ⅱ – Wither",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011017,
+    "n": "Veloci Filthoid Ⅱ – Guardian",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011018,
+    "n": "Veloci Filthoid Ⅱ – Revenge",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011019,
+    "n": "Veloci Filthoid Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011020,
+    "n": "Veloci Filthoid Ⅱ – Glimmer",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011021,
+    "n": "Veloci Filthoid Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6011024,
+    "n": "Veloci Filthoid Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Jichong_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Thunder",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -888,6 +1666,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -904,6 +1685,10 @@
       "Mon.Melee",
       "Mon.Attribute.Thunder",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -920,6 +1705,189 @@
       "Mon.Ranged",
       "Mon.Attribute.Fire",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6012011,
+    "n": "Guerrilla Filthoid Ⅱ – Frostbite",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6012016,
+    "n": "Guerrilla Filthoid Ⅱ – Wither",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6012017,
+    "n": "Guerrilla Filthoid Ⅱ – Guardian",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6012018,
+    "n": "Guerrilla Filthoid Ⅱ – Revenge",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6012019,
+    "n": "Guerrilla Filthoid Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6012021,
+    "n": "Guerrilla Filthoid Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6012022,
+    "n": "Guerrilla Filthoid Ⅱ – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6012024,
+    "n": "Guerrilla Filthoid Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 5.56,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Youji_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -941,6 +1909,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -957,6 +1928,10 @@
       "Mon.Ranged",
       "Mon.Attribute.Fire",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -974,6 +1949,36 @@
       "Mon.Fly",
       "Mon.Attribute.Water",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6013011,
+    "n": "Floating Filthoid Ⅱ – Frostbite",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Piaofu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Fly",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -994,6 +1999,33 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Blood"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6013016,
+    "n": "Floating Filthoid Ⅱ – Wither",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Piaofu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Fly",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1014,6 +2046,11 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Shield"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1034,6 +2071,103 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6013019,
+    "n": "Floating Filthoid Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Piaofu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Fly",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6013021,
+    "n": "Floating Filthoid Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Piaofu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Fly",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6013022,
+    "n": "Floating Filthoid Ⅱ – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Piaofu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Fly",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6013024,
+    "n": "Floating Filthoid Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 5.56,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "Gr_Piaofu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Ranged",
+      "Mon.Fly",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1056,6 +2190,9 @@
       "Mon.Strong.Revenge.Triple",
       "Mon.Strong.Fade.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -1073,6 +2210,10 @@
       "Mon.Fly",
       "Mon.Attribute.Water",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -1090,6 +2231,233 @@
       "Mon.Attribute.Fire",
       "Mon.Reward.D",
       "Mon.Advanced"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6014011,
+    "n": "Savage Filthoid Ⅱ – Frostbite",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014012,
+    "n": "Savage Filthoid Ⅱ – Blast",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014014,
+    "n": "Savage Filthoid Ⅱ – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014016,
+    "n": "Savage Filthoid Ⅱ – Wither",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014017,
+    "n": "Savage Filthoid Ⅱ – Guard",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014018,
+    "n": "Savage Filthoid Ⅱ – Revenge",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014019,
+    "n": "Savage Filthoid Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014020,
+    "n": "Savage Filthoid Ⅱ – Glimmer",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014021,
+    "n": "Savage Filthoid Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 20,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6014024,
+    "n": "Savage Filthoid Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 12,
+    "def": 300,
+    "hp": 510,
+    "tn": 300,
+    "icon": "Gr_Baotu_C01",
+    "tags": [
+      "Mon.Gr",
+      "Mon.Melee",
+      "Mon.Attribute.Fire",
+      "Mon.Reward.B",
+      "Mon.Edlite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1111,6 +2479,9 @@
       "Mon.Strong.Thunder.Triple",
       "Mon.Strong.Burst.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -1128,6 +2499,9 @@
       "Mon.Attribute.Fire",
       "Mon.Reward.D",
       "Mon.Advanced"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -1144,6 +2518,36 @@
       "Mon.HxGr",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "weaponVerify",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6015011,
+    "n": "Ashblossom Filthoid – Frostbite",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Fangjin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Frozen",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1164,6 +2568,55 @@
       "Mon.Elite",
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6015016,
+    "n": "Ashblossom Filthoid – Wither",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Fangjin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Fade",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6015017,
+    "n": "Ashblossom Filthoid – Guard",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Fangjin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Shield",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1183,6 +2636,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6015019,
+    "n": "Ashblossom Filthoid – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Fangjin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1202,6 +2682,55 @@
       "Mon.Reward.B",
       "Mon.Strong.Kamikaze",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6015022,
+    "n": "Ashblossom Filthoid – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Fangjin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.ThunderLaser",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6015024,
+    "n": "Ashblossom Filthoid – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 5.56,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Fangjin",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1219,6 +2748,9 @@
       "Mon.Ranged",
       "Mon.Reward.E",
       "Mon.SoloTreasure.BPoint"
+    ],
+    "source": [
+      "soloGameplay"
     ]
   },
   {
@@ -1236,6 +2768,9 @@
       "Mon.Ranged",
       "Mon.Reward.E",
       "Mon.SoloTreasure.APoint"
+    ],
+    "source": [
+      "soloGameplay"
     ]
   },
   {
@@ -1258,6 +2793,9 @@
       "Mon.Strong.Revenge.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -1274,6 +2812,14 @@
       "Mon.HxGr",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "weaponVerify",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1293,6 +2839,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Frozen",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1313,6 +2863,11 @@
       "Mon.Elite",
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1332,6 +2887,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Blood",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1351,6 +2910,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1370,6 +2933,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Shield",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1389,6 +2956,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6016019,
+    "n": "Blightcalyx Filthoid – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Eshi",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1408,6 +3002,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Kamikaze",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1427,6 +3026,33 @@
       "Mon.Reward.B",
       "Mon.Strong.ThunderLaser",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6016024,
+    "n": "Blightcalyx Filthoid – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 5.56,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Eshi",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1444,6 +3070,9 @@
       "Mon.Ranged",
       "Mon.Reward.E",
       "Mon.SoloTreasure.BPoint"
+    ],
+    "source": [
+      "soloGameplay"
     ]
   },
   {
@@ -1461,6 +3090,9 @@
       "Mon.Ranged",
       "Mon.Reward.E",
       "Mon.SoloTreasure.APoint"
+    ],
+    "source": [
+      "soloGameplay"
     ]
   },
   {
@@ -1483,6 +3115,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -1499,6 +3134,36 @@
       "Mon.HxGr",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "weaponVerify",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6017011,
+    "n": "Stigma Filthoid – Frostbite",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Kuirui",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Frozen",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1518,6 +3183,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Burst",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1538,6 +3208,11 @@
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1557,6 +3232,55 @@
       "Mon.Reward.B",
       "Mon.Strong.Thunder",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6017016,
+    "n": "Stigma Filthoid – Wither",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Kuirui",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Fade",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6017017,
+    "n": "Stigma Filthoid – Guard",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Kuirui",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Shield",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1576,6 +3300,99 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 6017019,
+    "n": "Stigma Filthoid – Icehell",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Kuirui",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6017020,
+    "n": "Stigma Filthoid – Glimmer",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Kuirui",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Reflect",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6017021,
+    "n": "Stigma Filthoid – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 11,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Kuirui",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Kamikaze",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 6017024,
+    "n": "Stigma Filthoid – Phantom",
+    "t": "Elite_Monster",
+    "f": 1,
+    "atk": 5.56,
+    "def": 300,
+    "hp": 510,
+    "tn": 150,
+    "icon": "GR_Kuirui",
+    "tags": [
+      "Mon.Gr",
+      "Mon.HxGr",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1593,6 +3410,9 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.SoloTreasure.BPoint"
+    ],
+    "source": [
+      "soloGameplay"
     ]
   },
   {
@@ -1610,6 +3430,9 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.SoloTreasure.APoint"
+    ],
+    "source": [
+      "soloGameplay"
     ]
   },
   {
@@ -1632,6 +3455,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -1655,6 +3481,9 @@
       "Mon.Elite",
       "Mon.Strong.Triple",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -1671,6 +3500,13 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1690,6 +3526,9 @@
       "Mon.Capture",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -1706,6 +3545,9 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -1725,6 +3567,10 @@
       "Mon.Strong.Frozen",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1744,6 +3590,11 @@
       "Mon.Strong.Blood",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1763,6 +3614,10 @@
       "Mon.Strong.Fade",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1782,6 +3637,10 @@
       "Mon.Strong.Shield",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1801,6 +3660,10 @@
       "Mon.Strong.Revenge",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1820,6 +3683,33 @@
       "Mon.Strong.IceOrb",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7001021,
+    "n": "Sniper Private – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Strong.Kamikaze",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -1839,6 +3729,11 @@
       "Mon.Strong.ThunderLaser",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1858,6 +3753,11 @@
       "Mon.Strong.Threefold",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1880,6 +3780,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -1896,6 +3799,10 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -1912,6 +3819,13 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -1931,6 +3845,9 @@
       "Mon.Capture",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -1947,6 +3864,9 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -1966,6 +3886,10 @@
       "Mon.Strong.Frozen",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "riftElite"
     ]
   },
   {
@@ -1985,6 +3909,11 @@
       "Mon.Strong.Burst",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2004,6 +3933,10 @@
       "Mon.Strong.Thunder",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2023,6 +3956,32 @@
       "Mon.Strong.Fade",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7002017,
+    "n": "Cleaver Private – Guardian",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Strong.Shield",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2042,6 +4001,11 @@
       "Mon.Strong.Revenge",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2061,6 +4025,77 @@
       "Mon.Strong.IceOrb",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7002020,
+    "n": "Cleaver Private – Glimmer",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Strong.Reflect",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7002021,
+    "n": "Cleaver Private – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Strong.Kamikaze",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7002024,
+    "n": "Cleaver Private – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 12,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Strong.Threefold",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2083,6 +4118,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2099,6 +4137,10 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -2115,6 +4157,13 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2134,6 +4183,9 @@
       "Mon.Capture",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -2153,6 +4205,10 @@
       "Mon.Strong.Frozen",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2172,6 +4228,9 @@
       "Mon.Strong.Blood",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2191,6 +4250,12 @@
       "Mon.Strong.Fade",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2210,6 +4275,10 @@
       "Mon.Strong.Shield",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2229,6 +4298,54 @@
       "Mon.Strong.Revenge",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7003019,
+    "n": "Expedition Private – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Strong.IceOrb",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7003021,
+    "n": "Expedition Private – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Strong.Kamikaze",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2248,6 +4365,33 @@
       "Mon.Strong.ThunderLaser",
       "Mon.Reward.B",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7003024,
+    "n": "Expedition Private – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 5.56,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Strong.Threefold",
+      "Mon.Reward.B",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2270,6 +4414,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2286,6 +4433,10 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -2303,6 +4454,101 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Advanced"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7004011,
+    "n": "Assault Private – Frostbite",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7004012,
+    "n": "Assault Private – Blast",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7004014,
+    "n": "Assault Private – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7004016,
+    "n": "Assault Private – Wither",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2322,6 +4568,55 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Shield"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7004018,
+    "n": "Assault Private – Revenge",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7004019,
+    "n": "Assault Private – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2341,6 +4636,55 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7004021,
+    "n": "Assault Private – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7004024,
+    "n": "Assault Private – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2358,6 +4702,10 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Advanced"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -2374,6 +4722,9 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Summon.Light"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -2389,6 +4740,9 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Summon.Light"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -2404,6 +4758,10 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.ChangeColor.BlastRobot01"
+    ],
+    "source": [
+      "gallery",
+      "dungeon"
     ]
   },
   {
@@ -2422,6 +4780,56 @@
       "Mon.Ranged",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7008011,
+    "n": "Elite Sergeant – Frostbite",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008012,
+    "n": "Elite Sergeant – Blast",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2442,6 +4850,186 @@
       "Mon.Elite",
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7008014,
+    "n": "Elite Sergeant – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008016,
+    "n": "Elite Sergeant – Wither",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008017,
+    "n": "Elite Sergeant – Guard",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008018,
+    "n": "Elite Sergeant – Revenge",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008019,
+    "n": "Elite Sergeant – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008020,
+    "n": "Elite Sergeant – Glimmer",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008021,
+    "n": "Elite Sergeant – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7008022,
+    "n": "Elite Sergeant – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2461,6 +5049,32 @@
       "Mon.Reward.C",
       "Mon.Elite",
       "Mon.Strong.Vampire"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7008024,
+    "n": "Elite Sergeant – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 12,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 600,
+    "icon": "Jt_Zhihui",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.C",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2480,6 +5094,9 @@
       "Mon.Reward.C",
       "Mon.Elite",
       "Mon.Corp"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -2502,6 +5119,9 @@
       "Mon.Strong.Revenge.Triple",
       "Mon.Strong.Reflect.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2519,6 +5139,57 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Advanced"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7009011,
+    "n": "Benevolent Tyrant – Frostbite",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7009012,
+    "n": "Benevolent Tyrant – Blast",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2539,6 +5210,120 @@
       "Mon.Elite",
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7009014,
+    "n": "Benevolent Tyrant – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7009016,
+    "n": "Benevolent Tyrant – Wither",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7009017,
+    "n": "Benevolent Tyrant –Guard",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7009018,
+    "n": "Benevolent Tyrant – Revenge",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7009019,
+    "n": "Benevolent Tyrant – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2558,6 +5343,55 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7009021,
+    "n": "Benevolent Tyrant – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7009024,
+    "n": "Benevolent Tyrant – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 12,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Zhiren",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2580,6 +5414,9 @@
       "Mon.Strong.IceOrb.Triple",
       "Mon.Strong.Reflect.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2603,6 +5440,9 @@
       "Mon.Strong.Burst.Triple",
       "Mon.Strong.Triple",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2620,6 +5460,9 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Advanced"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -2636,6 +5479,10 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "abyssDungeon"
     ]
   },
   {
@@ -2655,6 +5502,10 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2671,6 +5522,10 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -2688,6 +5543,197 @@
       "Mon.Ranged",
       "Mon.Attribute.Water",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7011011,
+    "n": "Sniper Private – Frostbite Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7011016,
+    "n": "Sniper Private – Wither Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7011017,
+    "n": "Sniper Private – Guardian Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7011018,
+    "n": "Sniper Private – Revenge Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7011019,
+    "n": "Sniper Private Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7011021,
+    "n": "Sniper Private Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7011022,
+    "n": "Sniper Private Ⅱ – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7011024,
+    "n": "Sniper Private Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 5.56,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Juji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Attribute.Water",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2710,6 +5756,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2727,6 +5776,10 @@
       "Mon.Ranged",
       "Mon.Attribute.Water",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -2744,6 +5797,13 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Attribute.Wind"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2761,6 +5821,229 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Attribute.Wind"
+    ],
+    "source": [
+      "dungeon"
+    ]
+  },
+  {
+    "id": 7012011,
+    "n": "Cleaver Private – Frostbite Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012012,
+    "n": "Cleaver Private – Blast Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012014,
+    "n": "Cleaver Private – Thunderclap Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012016,
+    "n": "Cleaver Private – Wither Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012017,
+    "n": "Cleaver Private – Guardian Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012018,
+    "n": "Cleaver Private – Revenge Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012019,
+    "n": "Cleaver Private Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012020,
+    "n": "Cleaver Private Ⅱ – Glimmer",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012021,
+    "n": "Cleaver Private Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7012024,
+    "n": "Cleaver Private Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 12,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Pizhuo_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Wind",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2783,6 +6066,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2800,6 +6086,10 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Attribute.Wind"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -2817,6 +6107,197 @@
       "Mon.Ranged",
       "Mon.Reward.E",
       "Mon.Attribute.Thunder"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7013011,
+    "n": "Expedition Private – Frostbite Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7013016,
+    "n": "Expedition Private – Wither Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7013017,
+    "n": "Expedition Private – Guardian Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7013018,
+    "n": "Expedition Private – Revenge Ⅱ",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7013019,
+    "n": "Expedition Private Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7013021,
+    "n": "Expedition Private Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7013022,
+    "n": "Expedition Private Ⅱ – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 11,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7013024,
+    "n": "Expedition Private Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 5.56,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "Jt_Ranger_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2839,6 +6320,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2856,6 +6340,10 @@
       "Mon.Ranged",
       "Mon.Reward.E",
       "Mon.Attribute.Thunder"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -2874,6 +6362,243 @@
       "Mon.Reward.E",
       "Mon.Attribute.Thunder",
       "Mon.Advanced"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7014011,
+    "n": "Assault Private Ⅱ – Frostbite",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014012,
+    "n": "Assault Private Ⅱ – Blast",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014014,
+    "n": "Assault Private Ⅱ – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014016,
+    "n": "Assault Private Ⅱ – Wither",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014017,
+    "n": "Assault Private Ⅱ – Guard",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014018,
+    "n": "Assault Private Ⅱ – Revenge",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014019,
+    "n": "Assault Private Ⅱ – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014020,
+    "n": "Assault Private Ⅱ – Glimmer",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014021,
+    "n": "Assault Private Ⅱ – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7014024,
+    "n": "Assault Private Ⅱ – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 12,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 300,
+    "icon": "Jt_Tuji_C01",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Attribute.Thunder",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2892,6 +6617,9 @@
       "Mon.Reward.E",
       "Mon.Attribute.Thunder",
       "Mon.Advanced"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -2908,6 +6636,12 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -2927,6 +6661,165 @@
       "Mon.Reward.B",
       "Mon.Strong.Frozen",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 7015016,
+    "n": "Patrol Drone – Wither",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "JT_Jingjie",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Fade",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7015017,
+    "n": "Patrol Drone – Guard",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "JT_Jingjie",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Shield",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7015018,
+    "n": "Patrol Drone – Revenge",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "JT_Jingjie",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Revenge",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7015019,
+    "n": "Patrol Drone – Icehell",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "JT_Jingjie",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7015021,
+    "n": "Patrol Drone – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "JT_Jingjie",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Kamikaze",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7015022,
+    "n": "Patrol Drone – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 20,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "JT_Jingjie",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.ThunderLaser",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 7015024,
+    "n": "Patrol Drone – Phantom",
+    "t": "Elite_Monster",
+    "f": 2,
+    "atk": 12,
+    "def": 300,
+    "es": 340,
+    "hp": 340,
+    "tn": 150,
+    "icon": "JT_Jingjie",
+    "tags": [
+      "Mon.Jt",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -2949,6 +6842,9 @@
       "Mon.Strong.Frozen.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -2965,6 +6861,9 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -2983,6 +6882,9 @@
       "Mon.Fly",
       "Mon.Reward.E",
       "Mon.Vehicle"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -2999,6 +6901,12 @@
       "Mon.Jt",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3019,6 +6927,10 @@
       "Mon.Elite",
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3038,6 +6950,10 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3057,6 +6973,10 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3078,6 +6998,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3099,6 +7022,9 @@
       "Mon.Strong.Kamikaze.Double",
       "Mon.Strong.Reflect.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3115,6 +7041,12 @@
       "Mon.Jt",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3135,6 +7067,10 @@
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3154,6 +7090,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3175,6 +7115,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3196,6 +7139,9 @@
       "Mon.Strong.ThunderLaser.Double",
       "Mon.Strong.Thunder.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3212,6 +7158,35 @@
       "Mon.Jh",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 8001011,
+    "n": "Blessed Deacon – Frostbite",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Zhishi",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Frozen",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -3231,6 +7206,76 @@
       "Mon.Reward.B",
       "Mon.Strong.Blood",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 8001016,
+    "n": "Blessed Deacon – Wither",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Zhishi",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Fade",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 8001017,
+    "n": "Blessed Deacon – Guard",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Zhishi",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Shield",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 8001018,
+    "n": "Blessed Deacon – Revenge",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Zhishi",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Revenge",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -3250,6 +7295,11 @@
       "Mon.Reward.B",
       "Mon.Strong.IceOrb",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3269,6 +7319,55 @@
       "Mon.Reward.B",
       "Mon.Strong.Kamikaze",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 8001022,
+    "n": "Blessed Deacon – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Zhishi",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.ThunderLaser",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 8001024,
+    "n": "Blessed Deacon – Phantom",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 5.56,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Zhishi",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -3291,6 +7390,9 @@
       "Mon.Strong.Frozen.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -3307,6 +7409,10 @@
       "Mon.Jh",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -3323,6 +7429,35 @@
       "Mon.Jh",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 8002011,
+    "n": "Blessed Vanguard – Frostbite",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Xianfeng",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Frozen",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -3342,6 +7477,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Burst",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3361,6 +7501,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Thunder",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3380,6 +7524,32 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 8002017,
+    "n": "Blessed Vanguard – Guard",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Xianfeng",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Shield",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -3399,6 +7569,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 8002019,
+    "n": "Blessed Vanguard – Icehell",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Xianfeng",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -3418,6 +7615,55 @@
       "Mon.Reward.B",
       "Mon.Strong.Reflect",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 8002021,
+    "n": "Blessed Vanguard – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Xianfeng",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Kamikaze",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 8002024,
+    "n": "Blessed Vanguard – Phantom",
+    "t": "Elite_Monster",
+    "f": 4,
+    "atk": 12,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "Jh_Xianfeng",
+    "tags": [
+      "Mon.Jh",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -3440,6 +7686,9 @@
       "Mon.Strong.Thunder.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -3456,6 +7705,10 @@
       "Mon.Jh",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -3477,6 +7730,9 @@
       "Mon.Strong.IceOrb.Double",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3496,6 +7752,9 @@
       "Mon.Reward.B",
       "Mon.Strong.Thunder",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3515,6 +7774,9 @@
       "Mon.Reward.B",
       "Mon.Strong.IceOrb",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3536,6 +7798,9 @@
       "Mon.Strong.Burst.Double",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3557,6 +7822,9 @@
       "Mon.Strong.Burst.Double",
       "Mon.Strong.Revenge.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3573,6 +7841,12 @@
       "Mon.Jh",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3592,6 +7866,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3611,6 +7889,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Kamikaze",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3630,6 +7912,10 @@
       "Mon.Reward.B",
       "Mon.Strong.ThunderLaser",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3649,6 +7935,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Threefold",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -3665,6 +7955,10 @@
       "Mon.Jh",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "dungeon",
+      "abyssDungeon"
     ]
   },
   {
@@ -3686,6 +7980,9 @@
       "Mon.Strong.Shield.Double",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3705,6 +8002,9 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3724,6 +8024,9 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3745,6 +8048,9 @@
       "Mon.Strong.Vampire.Double",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3766,6 +8072,9 @@
       "Mon.Strong.Kamikaze.Double",
       "Mon.Strong.Frozen.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -3782,6 +8091,9 @@
       "Mon.Jh",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -3798,6 +8110,9 @@
       "Mon.Jh",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -3812,6 +8127,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -3826,6 +8144,10 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon",
+      "hardBoss"
     ]
   },
   {
@@ -3840,6 +8162,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -3854,6 +8179,10 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon",
+      "asyncCombat"
     ]
   },
   {
@@ -3868,6 +8197,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -3882,6 +8214,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -3896,6 +8231,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -3910,6 +8248,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -3924,6 +8265,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -3938,6 +8282,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -3952,6 +8299,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -3966,6 +8316,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -3980,6 +8333,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -3994,6 +8350,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4008,6 +8367,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4022,6 +8384,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4036,6 +8401,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4051,6 +8419,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -4065,6 +8437,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4079,6 +8454,10 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon",
+      "hardBoss"
     ]
   },
   {
@@ -4093,6 +8472,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4107,6 +8489,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4121,6 +8506,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -4135,6 +8523,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "guildBoss"
     ]
   },
   {
@@ -4149,6 +8540,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -4163,6 +8557,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -4178,6 +8575,9 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.IgnoreSeekEnemy"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4193,6 +8593,9 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.IgnoreSeekEnemy"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -4208,6 +8611,9 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.IgnoreSeekEnemy"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4222,6 +8628,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4236,6 +8645,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -4250,6 +8662,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4264,6 +8679,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4278,6 +8696,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4292,6 +8713,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4306,6 +8730,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4320,6 +8747,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4334,6 +8764,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "guildBoss"
     ]
   },
   {
@@ -4348,6 +8781,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -4362,6 +8798,26 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
+    ]
+  },
+  {
+    "id": 8505851,
+    "n": "The Warden of the Inferno",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_05_Lianhuo",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ],
+    "source": [
+      "riftBoss"
     ]
   },
   {
@@ -4376,6 +8832,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4390,6 +8849,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4404,6 +8866,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4418,6 +8883,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4432,6 +8900,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4446,6 +8917,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4460,6 +8934,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4474,6 +8951,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "guildBoss"
     ]
   },
   {
@@ -4488,6 +8968,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -4502,6 +8985,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -4516,6 +9002,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4530,6 +9019,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -4544,6 +9036,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4558,6 +9053,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -4572,6 +9070,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4586,6 +9087,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -4600,6 +9104,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4614,6 +9121,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4628,6 +9138,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4642,6 +9155,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4656,6 +9172,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4670,6 +9189,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4684,6 +9206,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -4698,6 +9223,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "guildBoss"
     ]
   },
   {
@@ -4712,6 +9240,26 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
+    ]
+  },
+  {
+    "id": 8512851,
+    "n": "\"Beast From the Snowfield\"",
+    "t": "Boss",
+    "atk": 24,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_Linen",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ],
+    "source": [
+      "riftBoss"
     ]
   },
   {
@@ -4726,6 +9274,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4740,6 +9291,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4754,6 +9308,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4768,6 +9325,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4782,6 +9342,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4796,6 +9359,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4811,6 +9377,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -4826,6 +9396,27 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Empower"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
+    ]
+  },
+  {
+    "id": 8513851,
+    "n": "Blessed Ascetic",
+    "t": "Boss",
+    "atk": 15,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_Kuxiu",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ],
+    "source": [
+      "riftBoss"
     ]
   },
   {
@@ -4840,6 +9431,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4855,6 +9449,9 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.NoTeleport"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -4869,6 +9466,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -4883,6 +9483,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4897,6 +9500,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4911,6 +9517,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4925,6 +9534,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -4939,6 +9551,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -4954,6 +9569,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -4969,6 +9588,27 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
+    ]
+  },
+  {
+    "id": 8514851,
+    "n": "Blessed Arbiter",
+    "t": "Boss",
+    "atk": 15,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss_Shenpan",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ],
+    "source": [
+      "riftBoss"
     ]
   },
   {
@@ -4983,6 +9623,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -4999,6 +9642,9 @@
       "Mon.Reward.A",
       "Mon.SoloTreasure.FPoint",
       "Mon.SoloTreasure.FContainer"
+    ],
+    "source": [
+      "soloTreasure"
     ]
   },
   {
@@ -5015,6 +9661,9 @@
       "Mon.Reward.A",
       "Mon.SoloTreasure.EPoint",
       "Mon.SoloTreasure.EContainer"
+    ],
+    "source": [
+      "soloTreasure"
     ]
   },
   {
@@ -5029,6 +9678,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -5043,6 +9695,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5057,6 +9712,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5071,6 +9729,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5085,6 +9746,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5099,6 +9763,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5114,6 +9781,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5129,6 +9800,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Shield"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5143,6 +9818,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5157,6 +9835,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -5171,6 +9852,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -5186,6 +9870,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5201,6 +9889,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5215,6 +9907,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5228,6 +9923,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -5241,6 +9939,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -5255,6 +9956,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5269,6 +9973,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "hardBoss"
     ]
   },
   {
@@ -5283,6 +9990,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
     ]
   },
   {
@@ -5297,6 +10007,26 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "dungeon"
+    ]
+  },
+  {
+    "id": 8520851,
+    "n": "\"Judgement\" Mother Bunny",
+    "t": "Boss",
+    "atk": 25,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "Boss20_Aida",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ],
+    "source": [
+      "riftBoss"
     ]
   },
   {
@@ -5311,6 +10041,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5325,6 +10058,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5339,6 +10075,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5353,6 +10092,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5367,6 +10109,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5382,6 +10127,10 @@
       "Mon.Boss",
       "Mon.Reward",
       "Mon.Strong.Fade"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5396,6 +10145,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5410,6 +10162,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -5424,6 +10179,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5438,6 +10196,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5452,6 +10213,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5466,6 +10230,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "asyncCombat"
     ]
   },
   {
@@ -5480,6 +10247,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -5495,6 +10265,9 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -5510,6 +10283,10 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5525,6 +10302,27 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Strong.Fade"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
+    ]
+  },
+  {
+    "id": 8522851,
+    "n": "Eclosis",
+    "t": "Boss",
+    "atk": 15,
+    "def": 1000,
+    "hp": 10867,
+    "tn": 8400,
+    "icon": "HX_Tuisheng",
+    "tags": [
+      "Mon.Boss",
+      "Mon.Reward.A"
+    ],
+    "source": [
+      "riftBoss"
     ]
   },
   {
@@ -5540,6 +10338,9 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.Corp"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5556,6 +10357,10 @@
       "Mon.Reward.A",
       "Mon.Corp",
       "Mon.Strong.Fade"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5572,6 +10377,10 @@
       "Mon.Reward.A",
       "Mon.Corp",
       "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonOverride"
     ]
   },
   {
@@ -5586,6 +10395,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5600,6 +10412,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5614,6 +10429,9 @@
     "tags": [
       "Mon.Boss",
       "Mon.Reward.A"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5629,6 +10447,9 @@
       "Mon.Boss",
       "Mon.Reward.A",
       "Mon.IgnoreSeekEnemy"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -5645,6 +10466,13 @@
       "Mon.Sq",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -5664,6 +10492,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Frozen",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9001012,
+    "n": "Wildswarm's Sword – Blast",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Yinxie",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Burst",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -5684,6 +10539,11 @@
       "Mon.Strong.Poison",
       "Mon.Elite",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -5703,6 +10563,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Thunder",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9001016,
+    "n": "Wildswarm's Sword – Wither",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Yinxie",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Fade",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -5722,6 +10609,55 @@
       "Mon.Reward.B",
       "Mon.Strong.Shield",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9001018,
+    "n": "Wildswarm's Sword – Revenge",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Yinxie",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Revenge",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9001019,
+    "n": "Wildswarm's Sword – Icehell",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Yinxie",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -5741,6 +10677,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Reflect",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9001021,
+    "n": "Wildswarm's Sword – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Yinxie",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Kamikaze",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -5760,6 +10723,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Vampire",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -5779,6 +10746,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Threefold",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -5801,6 +10773,9 @@
       "Mon.Strong.Reflect.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -5817,6 +10792,9 @@
       "Mon.Sq",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -5838,6 +10816,9 @@
       "Mon.Strong.Shield.Double",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -5859,6 +10840,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -5880,6 +10864,9 @@
       "Mon.Strong.Frozen.Double",
       "Mon.Strong.Empower.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -5896,6 +10883,35 @@
       "Mon.Sq",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9002011,
+    "n": "Wildswarm's Arrow – Frostbite",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Dufeng",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Frozen",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -5915,6 +10931,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Blood",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon",
+      "dungeonGuide",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9002016,
+    "n": "Wildswarm's Arrow – Wither",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Dufeng",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Fade",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -5934,6 +10977,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Shield",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -5953,6 +11001,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -5972,6 +11025,11 @@
       "Mon.Reward.B",
       "Mon.Strong.IceOrb",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -5991,6 +11049,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Kamikaze",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6010,6 +11073,11 @@
       "Mon.Reward.B",
       "Mon.Strong.ThunderLaser",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6029,6 +11097,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Vampire",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6048,6 +11120,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Threefold",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6070,6 +11147,9 @@
       "Mon.Strong.Fade.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6086,6 +11166,9 @@
       "Mon.Sq",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -6107,6 +11190,9 @@
       "Mon.Strong.Revenge.Double",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -6128,6 +11214,9 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -6149,6 +11238,9 @@
       "Mon.Strong.Shield.Double",
       "Mon.Strong.Shred.Double",
       "Mon.Strong.Double"
+    ],
+    "source": [
+      "dungeonOverride"
     ]
   },
   {
@@ -6167,6 +11259,9 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6185,6 +11280,141 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon"
+    ]
+  },
+  {
+    "id": 9003011,
+    "n": "\"Toymaker\" – Frostbite",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9003012,
+    "n": "\"Toymaker\" – Blast",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9003014,
+    "n": "\"Toymaker\" – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9003016,
+    "n": "\"Toymaker\" – Wither",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9003017,
+    "n": "\"Toymaker\" – Guard",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9003018,
+    "n": "\"Toymaker\" – Revenge",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6204,6 +11434,77 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9003020,
+    "n": "\"Toymaker\" – Glimmer",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9003021,
+    "n": "\"Toymaker\" – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9003022,
+    "n": "\"Toymaker\" – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Wanju",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6226,6 +11527,9 @@
       "Mon.Strong.Shield.Triple",
       "Mon.Strong.Burst.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6244,6 +11548,9 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6262,6 +11569,53 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon"
+    ]
+  },
+  {
+    "id": 9005011,
+    "n": "\"Bombaholic\" – Frostbite",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005012,
+    "n": "\"Bombaholic\" – Blast",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6282,6 +11636,209 @@
       "Mon.Elite",
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9005014,
+    "n": "\"Bombaholic\" – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005016,
+    "n": "\"Bombaholic\" – Wither",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005017,
+    "n": "\"Bombaholic\" – Guard",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005018,
+    "n": "\"Bombaholic\" – Revenge",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005019,
+    "n": "\"Bombaholic\" – Icehell",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005020,
+    "n": "\"Bombaholic\" – Glimmer",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005021,
+    "n": "\"Bombaholic\" – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005022,
+    "n": "\"Bombaholic\" – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9005024,
+    "n": "\"Bombaholic\" – Phantom",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 12,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Baozha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Threefold"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6304,6 +11861,9 @@
       "Mon.Strong.Thunder.Triple",
       "Mon.Strong.IceOrb.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6322,6 +11882,9 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6340,6 +11903,141 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeon"
+    ]
+  },
+  {
+    "id": 9006011,
+    "n": "\"Deceiver\" – Frostbite",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Frozen"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9006012,
+    "n": "\"Deceiver\" – Blast",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Burst"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9006014,
+    "n": "\"Deceiver\" – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Thunder"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9006016,
+    "n": "\"Deceiver\" – Wither",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Fade"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9006017,
+    "n": "\"Deceiver\" – Guard",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Shield"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9006018,
+    "n": "\"Deceiver\" – Revenge",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Revenge"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6359,6 +12057,77 @@
       "Mon.Reward.B",
       "Mon.Elite",
       "Mon.Strong.IceOrb"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9006020,
+    "n": "\"Deceiver\" – Glimmer",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Reflect"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9006021,
+    "n": "\"Deceiver\" – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.Kamikaze"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 9006022,
+    "n": "\"Deceiver\" – Thunderstorm",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 300,
+    "icon": "SQ_Qizha",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Elite",
+      "Mon.Strong.ThunderLaser"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6381,6 +12150,9 @@
       "Mon.Strong.Revenge.Triple",
       "Mon.Strong.Frozen.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6397,6 +12169,35 @@
       "Mon.Sq",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9007011,
+    "n": "Wildswarm's Agent – Frostbite",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Niaopao",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Frozen",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6416,6 +12217,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Burst",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6435,6 +12241,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6454,6 +12265,33 @@
       "Mon.Reward.B",
       "Mon.Strong.Shield",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9007018,
+    "n": "Wildswarm's Agent – Revenge",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 11,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Niaopao",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Revenge",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6473,6 +12311,11 @@
       "Mon.Reward.B",
       "Mon.Strong.IceOrb",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6492,6 +12335,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Kamikaze",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6511,6 +12359,11 @@
       "Mon.Reward.B",
       "Mon.Strong.ThunderLaser",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6530,6 +12383,32 @@
       "Mon.Reward.B",
       "Mon.Strong.Vampire",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 9007024,
+    "n": "Wildswarm's Agent – Phantom",
+    "t": "Elite_Monster",
+    "f": 3,
+    "atk": 5.56,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 600,
+    "icon": "SQ_Niaopao",
+    "tags": [
+      "Mon.Sq",
+      "Mon.Ranged",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6552,6 +12431,9 @@
       "Mon.Strong.Frozen.Triple",
       "Mon.Elite",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6575,6 +12457,9 @@
       "Mon.Elite",
       "Mon.Strong.Triple",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6591,6 +12476,9 @@
       "Mon.Sq",
       "Mon.Ranged",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "abyssDungeon"
     ]
   },
   {
@@ -6605,6 +12493,9 @@
       "Mon.Melee",
       "Mon.Reward.A",
       "Mon.Treasure"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6620,6 +12511,9 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6634,6 +12528,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6647,6 +12544,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6661,6 +12561,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6674,6 +12577,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6687,6 +12593,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6700,6 +12609,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6714,6 +12626,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6727,6 +12642,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6740,6 +12658,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6753,6 +12674,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6766,6 +12690,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6779,6 +12706,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6792,6 +12722,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6805,6 +12738,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6818,6 +12754,9 @@
     "tags": [
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -6834,6 +12773,231 @@
       "Mon.Hx",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "riftNormal",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 10001011,
+    "n": "Guard of Yingtian – Frostbite",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Frozen",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001012,
+    "n": "Guard of Yingtian – Blast",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Burst",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001014,
+    "n": "Guard of Yingtian – Thunderbolt",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Thunder",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001016,
+    "n": "Guard of Yingtian – Wither",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Fade",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001017,
+    "n": "Guard of Yingtian – Guard",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Shield",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001018,
+    "n": "Guard of Yingtian – Revenge",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Revenge",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001019,
+    "n": "Guard of Yingtian – Icehell",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.IceOrb",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001020,
+    "n": "Guard of Yingtian – Glimmer",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Reflect",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001021,
+    "n": "Guard of Yingtian – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Kamikaze",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10001024,
+    "n": "Guard of Yingtian – Phantom",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Threefold",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -6851,6 +13015,9 @@
       "Mon.Melee",
       "Mon.Reward.E",
       "Mon.Corp"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -6874,6 +13041,9 @@
       "Mon.Elite",
       "Mon.Strong.Triple",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6892,6 +13062,10 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery",
+      "weaponVerify"
     ]
   },
   {
@@ -6915,6 +13089,9 @@
       "Mon.Elite",
       "Mon.Strong.Triple",
       "Mon.SurvivalPoison"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -6932,6 +13109,11 @@
       "Mon.Melee",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "dungeonSpawn"
     ]
   },
   {
@@ -6951,6 +13133,9 @@
       "Mon.Elite",
       "Mon.SoloTreasure.DPoint",
       "Mon.SoloTreasure.DContainer"
+    ],
+    "source": [
+      "soloTreasure"
     ]
   },
   {
@@ -6970,6 +13155,10 @@
       "Mon.Elite",
       "Mon.SoloTreasure.CPoint",
       "Mon.SoloTreasure.CContainer"
+    ],
+    "source": [
+      "soloTreasure",
+      "soloGameplay"
     ]
   },
   {
@@ -6991,6 +13180,9 @@
       "Mon.Strong.Reflect.Triple",
       "Mon.Strong.Fade.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -7008,6 +13200,9 @@
       "Mon.Ranged",
       "Mon.Reward.C",
       "Mon.Elite"
+    ],
+    "source": [
+      "gallery"
     ]
   },
   {
@@ -7027,6 +13222,9 @@
       "Mon.Elite",
       "Mon.SoloTreasure.DPoint",
       "Mon.SoloTreasure.DContainer"
+    ],
+    "source": [
+      "soloTreasure"
     ]
   },
   {
@@ -7046,6 +13244,10 @@
       "Mon.Elite",
       "Mon.SoloTreasure.CPoint",
       "Mon.SoloTreasure.CContainer"
+    ],
+    "source": [
+      "soloTreasure",
+      "soloGameplay"
     ]
   },
   {
@@ -7064,6 +13266,9 @@
       "Mon.Reward.C",
       "Mon.Elite",
       "Mon.Corp"
+    ],
+    "source": [
+      "weaponVerify"
     ]
   },
   {
@@ -7085,6 +13290,9 @@
       "Mon.Strong.Reflect.Triple",
       "Mon.Strong.Fade.Triple",
       "Mon.Strong.Triple"
+    ],
+    "source": [
+      "dungeonSpawn"
     ]
   },
   {
@@ -7101,6 +13309,13 @@
       "Mon.Hx",
       "Mon.Melee",
       "Mon.Reward.E"
+    ],
+    "source": [
+      "gallery",
+      "dungeon",
+      "abyssDungeon",
+      "riftNormal",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7120,6 +13335,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Frozen",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7139,6 +13359,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Burst",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7159,6 +13384,11 @@
       "Mon.Strong.Poison",
       "Mon.SurvivalPoison",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7178,6 +13408,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Thunder",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7197,6 +13431,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Fade",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7216,6 +13454,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Shield",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7235,6 +13478,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Revenge",
       "Mon.Elite"
+    ],
+    "source": [
+      "riftElite",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7254,6 +13501,55 @@
       "Mon.Reward.B",
       "Mon.Strong.IceOrb",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
+    ]
+  },
+  {
+    "id": 10005020,
+    "n": "Frenzied Guard of Yingtian – Glimmer",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Reflect",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
+    ]
+  },
+  {
+    "id": 10005021,
+    "n": "Frenzied Guard of Yingtian – Sacrifice",
+    "t": "Elite_Monster",
+    "f": 5,
+    "atk": 20,
+    "def": 300,
+    "es": 817,
+    "hp": 102,
+    "tn": 150,
+    "icon": "HX_Tianshi02",
+    "tags": [
+      "Mon.Hx",
+      "Mon.Melee",
+      "Mon.Reward.B",
+      "Mon.Strong.Kamikaze",
+      "Mon.Elite"
+    ],
+    "source": [
+      "riftElite"
     ]
   },
   {
@@ -7273,6 +13569,10 @@
       "Mon.Reward.B",
       "Mon.Strong.Vampire",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "dungeonSpawn"
     ]
   },
   {
@@ -7292,6 +13592,11 @@
       "Mon.Reward.B",
       "Mon.Strong.Threefold",
       "Mon.Elite"
+    ],
+    "source": [
+      "dungeonGuide",
+      "riftElite",
+      "dungeonSpawn"
     ]
   }
 ]

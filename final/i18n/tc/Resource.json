@@ -6369,21 +6369,33 @@
     "name": "普通鑰匙",
     "icon": "T_Resource_Season_Key01",
     "rarity": 3,
-    "desc": "可用於開啟夢魘迷境的普通寶箱"
+    "desc": "可用於開啟夢魘迷境的普通寶箱",
+    "dnaSeason": {
+      "bagTabId": 4,
+      "saveOnSeasonEnd": false
+    }
   },
   {
     "id": 5002,
     "name": "優質鑰匙",
     "icon": "T_Resource_Season_Key02",
     "rarity": 4,
-    "desc": "可用於開啟夢魘迷境的優質寶箱"
+    "desc": "可用於開啟夢魘迷境的優質寶箱",
+    "dnaSeason": {
+      "bagTabId": 4,
+      "saveOnSeasonEnd": false
+    }
   },
   {
     "id": 5003,
     "name": "豪華鑰匙",
     "icon": "T_Resource_Season_Key03",
     "rarity": 5,
-    "desc": "可用於開啟夢魘迷境的豪華寶箱"
+    "desc": "可用於開啟夢魘迷境的豪華寶箱",
+    "dnaSeason": {
+      "bagTabId": 4,
+      "saveOnSeasonEnd": false
+    }
   },
   {
     "id": 10001,
@@ -27753,6 +27765,9 @@
     "name": "升華經驗",
     "icon": "T_Resource_Season_Exp02",
     "rarity": 5,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "委託（「步入夢鄉」活動）",
       "螺旋迷境（「步入夢鄉」活動）",
@@ -27764,6 +27779,9 @@
     "name": "天賦秘鑰",
     "icon": "T_Resource_Season_TalentKey04",
     "rarity": 5,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "提升升華等級獲取"
     ]
@@ -27773,6 +27791,9 @@
     "name": "升級秘鑰·一",
     "icon": "T_Resource_Season_TalentKey01",
     "rarity": 3,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -27782,6 +27803,9 @@
     "name": "升級秘鑰·二",
     "icon": "T_Resource_Season_TalentKey02",
     "rarity": 4,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -27791,6 +27815,9 @@
     "name": "升級秘鑰·三",
     "icon": "T_Resource_Season_TalentKey03",
     "rarity": 5,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -27801,6 +27828,9 @@
     "icon": "T_Resource_Season_Exp01",
     "rarity": 5,
     "desc": "記錄著狩月人於旅程中的各種活躍表現，可用於旅程增益的提升。",
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "完成旅程任務獲取"
     ]
@@ -27810,6 +27840,9 @@
     "name": "迷境古幣",
     "icon": "T_Resource_Season_Coin01",
     "rarity": 3,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "委託（「步入夢鄉」活動）",
       "螺旋迷境（「步入夢鄉」活動）",
@@ -27821,6 +27854,9 @@
     "name": "升華金屬",
     "icon": "T_Resource_Season_Sell01",
     "rarity": 3,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "委託（「步入夢鄉」活動）",
       "螺旋迷境（「步入夢鄉」活動）",
@@ -27832,6 +27868,9 @@
     "name": "升華水晶",
     "icon": "T_Resource_Season_Sell02",
     "rarity": 4,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "委託（「步入夢鄉」活動）",
       "螺旋迷境（「步入夢鄉」活動）",
@@ -27843,6 +27882,9 @@
     "name": "精鍛原石",
     "icon": "T_Resource_Season_Refine01",
     "rarity": 5,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "委託（「步入夢鄉」活動）",
       "螺旋迷境（「步入夢鄉」活動）",
@@ -27854,6 +27896,9 @@
     "name": "精鍛水晶",
     "icon": "T_Resource_Season_Refine02",
     "rarity": 10,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "委託（「步入夢鄉」活動）",
       "螺旋迷境（「步入夢鄉」活動）",
@@ -27865,6 +27910,10 @@
     "name": "流光之楔",
     "icon": "T_Resource_Season_Socket01",
     "rarity": 10,
+    "dnaSeason": {
+      "bagTabId": 4,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "委託（「步入夢鄉」活動）",
       "螺旋迷境（「步入夢鄉」活動）",
@@ -27875,7 +27924,10 @@
     "id": 7001001,
     "name": "RESOURCE_NAME_7001001",
     "icon": "T_Season_Gem_Piece01",
-    "rarity": 1
+    "rarity": 1,
+    "dnaSeason": {
+      "saveOnSeasonEnd": false
+    }
   },
   {
     "id": 7001002,
@@ -27954,6 +28006,11 @@
     "icon": "T_Season_Gem_Red01",
     "rarity": 2,
     "desc": "RESOURCE_DESC_7001101",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -27964,6 +28021,11 @@
     "icon": "T_Season_Gem_Red02",
     "rarity": 3,
     "desc": "RESOURCE_DESC_7001102",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -27974,6 +28036,11 @@
     "icon": "T_Season_Gem_Red03",
     "rarity": 4,
     "desc": "RESOURCE_DESC_7001103",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -27984,6 +28051,11 @@
     "icon": "T_Season_Gem_Red04",
     "rarity": 5,
     "desc": "RESOURCE_DESC_7001104",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -27994,6 +28066,11 @@
     "icon": "T_Season_Gem_Red05",
     "rarity": 6,
     "desc": "RESOURCE_DESC_7001105",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28004,6 +28081,11 @@
     "icon": "T_Season_Gem_Blue01",
     "rarity": 2,
     "desc": "RESOURCE_DESC_7001201",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28014,6 +28096,11 @@
     "icon": "T_Season_Gem_Blue02",
     "rarity": 3,
     "desc": "RESOURCE_DESC_7001202",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28024,6 +28111,11 @@
     "icon": "T_Season_Gem_Blue03",
     "rarity": 4,
     "desc": "RESOURCE_DESC_7001203",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28034,6 +28126,11 @@
     "icon": "T_Season_Gem_Blue04",
     "rarity": 5,
     "desc": "RESOURCE_DESC_7001204",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28044,6 +28141,11 @@
     "icon": "T_Season_Gem_Blue05",
     "rarity": 6,
     "desc": "RESOURCE_DESC_7001205",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28054,6 +28156,11 @@
     "icon": "T_Season_Gem_Green01",
     "rarity": 2,
     "desc": "RESOURCE_DESC_7001301",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28064,6 +28171,11 @@
     "icon": "T_Season_Gem_Green02",
     "rarity": 3,
     "desc": "RESOURCE_DESC_7001302",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28074,6 +28186,11 @@
     "icon": "T_Season_Gem_Green03",
     "rarity": 4,
     "desc": "RESOURCE_DESC_7001303",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28084,6 +28201,11 @@
     "icon": "T_Season_Gem_Green04",
     "rarity": 5,
     "desc": "RESOURCE_DESC_7001304",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28094,6 +28216,11 @@
     "icon": "T_Season_Gem_Green05",
     "rarity": 6,
     "desc": "RESOURCE_DESC_7001305",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28104,6 +28231,11 @@
     "icon": "T_Season_Gem_Purple01",
     "rarity": 2,
     "desc": "RESOURCE_DESC_7001401",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28114,6 +28246,11 @@
     "icon": "T_Season_Gem_Purple02",
     "rarity": 3,
     "desc": "RESOURCE_DESC_7001402",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28124,6 +28261,11 @@
     "icon": "T_Season_Gem_Purple03",
     "rarity": 4,
     "desc": "RESOURCE_DESC_7001403",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28134,6 +28276,11 @@
     "icon": "T_Season_Gem_Purple04",
     "rarity": 5,
     "desc": "RESOURCE_DESC_7001404",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28144,6 +28291,11 @@
     "icon": "T_Season_Gem_Purple05",
     "rarity": 6,
     "desc": "RESOURCE_DESC_7001405",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28154,6 +28306,11 @@
     "icon": "T_Season_Gem_Yellow01",
     "rarity": 2,
     "desc": "RESOURCE_DESC_7001501",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28164,6 +28321,11 @@
     "icon": "T_Season_Gem_Yellow02",
     "rarity": 3,
     "desc": "RESOURCE_DESC_7001502",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28174,6 +28336,11 @@
     "icon": "T_Season_Gem_Yellow03",
     "rarity": 4,
     "desc": "RESOURCE_DESC_7001503",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28184,6 +28351,11 @@
     "icon": "T_Season_Gem_Yellow04",
     "rarity": 5,
     "desc": "RESOURCE_DESC_7001504",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28194,6 +28366,11 @@
     "icon": "T_Season_Gem_Yellow05",
     "rarity": 6,
     "desc": "RESOURCE_DESC_7001505",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28204,6 +28381,11 @@
     "icon": "T_Season_Gem_Black01",
     "rarity": 2,
     "desc": "RESOURCE_DESC_7001601",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28214,6 +28396,11 @@
     "icon": "T_Season_Gem_Black02",
     "rarity": 3,
     "desc": "RESOURCE_DESC_7001602",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28224,6 +28411,11 @@
     "icon": "T_Season_Gem_Black03",
     "rarity": 4,
     "desc": "RESOURCE_DESC_7001603",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28234,6 +28426,11 @@
     "icon": "T_Season_Gem_Black04",
     "rarity": 5,
     "desc": "RESOURCE_DESC_7001604",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]
@@ -28244,6 +28441,11 @@
     "icon": "T_Season_Gem_Black05",
     "rarity": 6,
     "desc": "RESOURCE_DESC_7001605",
+    "dnaSeason": {
+      "bagTabId": 3,
+      "inlayType": 0,
+      "saveOnSeasonEnd": false
+    },
     "access": [
       "螺旋迷境（「步入夢鄉」活動）"
     ]

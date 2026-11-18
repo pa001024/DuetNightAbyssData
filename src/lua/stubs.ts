@@ -73,17 +73,19 @@ Mobile = 1
         L,
         to_luastring(`
 __partition_cache = setmetatable({}, {__mode = "k"})
+-- 分区键既可能是数字也可能是字符串（TextMap_TextMapContent 为字符串区间），
+-- 与 DataMgr.lua 一致直接比较 Key 与 MinKey/MaxKey；两者类型不同时该分片不匹配，
+-- 不能拿数字键去与字符串区间做 < 比较（Lua 会抛错）。
 DataMgr.BinarySearch = function(Key, DataIndexTable)
-  local NumericKey = tonumber(Key)
-  if NumericKey == nil then return nil end
+  if type(Key) ~= type(DataIndexTable[1] and DataIndexTable[1].MinKey) then return nil end
   local low, high = 1, #(DataIndexTable or {})
   while low <= high do
     local middle = math.floor((low + high) / 2)
     local Entry = DataIndexTable[middle]
     if not Entry then break end
-    if NumericKey < Entry.MinKey then
+    if Key < Entry.MinKey then
       high = middle - 1
-    elseif NumericKey > Entry.MaxKey then
+    elseif Key > Entry.MaxKey then
       low = middle + 1
     else
       local Loader = Entry.Loader
@@ -104,16 +106,14 @@ DataMgr.BinarySearch = function(Key, DataIndexTable)
 end
 DataMgr.QueryTable = function(Key, FileName, Data)
   local PartitionData = DataMgr.BinarySearch(Key, Data)
-  local NumericKey = tonumber(Key)
-  if not PartitionData or not NumericKey or not PartitionData[NumericKey] then
+  if not PartitionData or not PartitionData[Key] then
     return nil
   end
-  return PartitionData[NumericKey]
+  return PartitionData[Key]
 end
 DataMgr.GetPartitionData = function(Key, Data)
   local PartitionData = DataMgr.BinarySearch(Key, Data)
-  local NumericKey = tonumber(Key)
-  if not PartitionData or not NumericKey or not PartitionData[NumericKey] then
+  if not PartitionData or not PartitionData[Key] then
     return nil
   end
   return PartitionData

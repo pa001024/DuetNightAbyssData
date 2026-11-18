@@ -755,6 +755,23 @@ async function buildSources(
     return { sources, placements, positions }
 }
 
+/** DNASeasonResource 中资源的玩法专属字段；合并进 Resource 输出，DNASeason 模块只保留资源 ID 引用。 */
+export function dnaSeasonResourceFields(dm: ModuleContext["dm"]): Map<number, Record<string, VNodeTree>> {
+    const result = new Map<number, Record<string, VNodeTree>>()
+    for (const row of rows(dm.getTable("DNASeasonResource"))) {
+        const id = toInt(row.ResourceId)
+        if (id === undefined) continue
+        const season: Record<string, VNodeTree> = {}
+        const bagTabId = toInt(row.BagTabId)
+        if (bagTabId !== undefined) season.bagTabId = bagTabId
+        const inlayType = toInt(row.InlayType)
+        if (inlayType !== undefined) season.inlayType = inlayType
+        if (row.IfSaveDNASeasonEnd !== undefined) season.saveOnSeasonEnd = row.IfSaveDNASeasonEnd === true
+        if (Object.keys(season).length > 0) result.set(id, season)
+    }
+    return result
+}
+
 export async function resourceDataModule(ctx: ModuleContext): Promise<ResourceDataArtifact> {
     const resourceTable = ctx.dm.getTable("Resource") as Record<string, unknown> | undefined
     const resourceMap = new Map<number, Row>()
@@ -781,6 +798,7 @@ export async function resourceDataModule(ctx: ModuleContext): Promise<ResourceDa
     }
     const { sources, placements, positions } = await buildSources(ctx, resourceMap, links, unitIds, creatorTypes)
     const result: VNodeTree[] = []
+    const dnaSeasonFields = dnaSeasonResourceFields(ctx.dm)
     for (const resource of [...resourceMap.values()].sort((a, b) => Number(a.ResourceId) - Number(b.ResourceId))) {
         const resourceId = toInt(resource.ResourceId)
         if (resourceId === undefined) continue
@@ -795,6 +813,8 @@ export async function resourceDataModule(ctx: ModuleContext): Promise<ResourceDa
         }
         if (resource.DetailDes) item.desc = T(resource.DetailDes)
         if (resource.IpDes) item.desc2 = T(resource.IpDes)
+        const season = dnaSeasonFields.get(resourceId)
+        if (season) item.dnaSeason = season
         // 游戏内来源文本（AccessKey→AccessText，多语言渲染为字符串数组便于查看）
         // Return 规则项（商店/委托等，须运行时展开）静态不可见，只保留直接展示项；
         // HardBoss 例外：末段难度奖励实际引用则展示梦魇残声。

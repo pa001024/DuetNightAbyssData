@@ -86,6 +86,8 @@ class DungeonBuilder {
     private readonly guildBossByDungeon = new Map<number, { id: number; name: string }>()
     /** 历练界面/周常“委托列表”（SelectDungeon/WeeklySelectDungeon 的 DungeonList）与委托密函可选副本（WalnutSelectDungeon 的 DungeonId）：无论奖励如何都保留。 */
     private readonly entryDungeonIds = new Set<number>()
+    /** DNASeason 直接引用的副本（螺旋迷境层数、梦魇迷境）：无奖励或静态怪物列表时仍需输出名称/类型。 */
+    private readonly seasonDungeonIds = new Set<number>()
 
     constructor(private readonly ctx: ModuleContext) {
         this.rewards = table(ctx, "ModDungeonMonReward")
@@ -97,6 +99,7 @@ class DungeonBuilder {
         this.asyncCombat = asyncRows.filter(item => item.RoomType == null)
         this.asyncFree = ctx.dm.getCommonConst("AsyncCombatSysRoomOpen") === true ? asyncRows.filter(item => item.RoomType != null) : []
         this.buildEntryDungeonIds()
+        this.buildSeasonDungeonIds()
         this.rewardTable = table(ctx, "Reward")
         for (const item of rows(ctx.dm.getTable("GuildBossInfo"))) {
             const dungeonId = Number(item.DungeonID)
@@ -133,6 +136,14 @@ class DungeonBuilder {
             for (const chapter of rows(this.ctx.dm.getTable(tableName))) addList(chapter.DungeonList)
         // 委托密函（WalnutSelectDungeon）可选的副本
         for (const entry of rows(this.ctx.dm.getTable("WalnutSelectDungeon"))) addList(entry.DungeonId)
+    }
+
+    private buildSeasonDungeonIds(): void {
+        // 螺旋迷境层数直接引用 Rift 副本；梦魇迷境以副本 ID 作为 NestBossConfig 的键。
+        for (const floor of rows(this.ctx.dm.getTable("RiftFloor")))
+            for (const id of list(floor.DungeonID).map(Number)) if (id) this.seasonDungeonIds.add(id)
+        const nestBoss = this.ctx.dm.getTable("NestBossConfig") as Row | undefined
+        for (const key of Object.keys(nestBoss ?? {})) if (Number(key)) this.seasonDungeonIds.add(Number(key))
     }
 
     /** 该奖励条目是否全部为铜币（Resource#101）。 */
@@ -420,6 +431,8 @@ class DungeonBuilder {
         else if (type === "AsyncCombat") item.m = this.asyncMonsters(dungeonId)
         else if (type === "GuildBoss") {
             // Boss 实体运行时由 StaticCreator 生成（GuildBossInfo.BossCreatorID，见 BP_GuildBossComponent.OnStaticCreatorEvent），无静态 DungeonMonsters；不设 m。
+        } else if (this.seasonDungeonIds.has(dungeonId)) {
+            // 螺旋迷境层数副本的刷怪由 RiftFloor / Houdini 配置，无静态 DungeonMonsters；名称/类型仍需输出。
         } else return undefined
 
         const spawn = this.dungeonSpawn(dungeon)
@@ -431,13 +444,18 @@ class DungeonBuilder {
             // 不在历练/周常委托列表、委托密函入口，也不属于灾厄/联袂演绎/SoloRaid 的副本：仅剩单条纯铜币（如 50900/51006）即无实际价值，不输出；
             // 91701/90201 等多条铜币额度池不属于“只有铜币”，保留。
             const fromEntry =
-                type === "IronSurvival" || type === "AsyncCombat" || type === "SoloRaid" || this.entryDungeonIds.has(dungeonId)
+                type === "IronSurvival" ||
+                type === "AsyncCombat" ||
+                type === "SoloRaid" ||
+                this.entryDungeonIds.has(dungeonId) ||
+                this.seasonDungeonIds.has(dungeonId)
             if (!fromEntry && (!validRewards.length || (validRewards.length === 1 && this.isCopperOnlyReward(Number(validRewards[0])))))
                 return undefined
             item.r = validRewards
             // Raid 预热赛（分组赛，如 21701~21704）无 DungeonReward 字段：奖励走 RaidFloor/排行结算，但副本本身（怪物/胜负条件）仍需输出。
             // 公会 Boss 无 DungeonReward 字段：奖励走 GuildBossWeekReward/PointReward + 结算，与 Raid 预热赛同理保留副本行。
-        } else if (type !== "AsyncCombat" && type !== "SoloRaid" && type !== "GuildBoss") return undefined
+        } else if (type !== "AsyncCombat" && type !== "SoloRaid" && type !== "GuildBoss" && !this.seasonDungeonIds.has(dungeonId))
+            return undefined
         if (has(dungeon, "DungeonWinMode")) item.win = dungeon.DungeonWinMode
         return item
     }
