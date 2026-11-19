@@ -5456,8 +5456,6 @@
       "addAttrs": [
         {
           "attr": "攻击",
-          "attrConfigKey": "攻击",
-          "name": "ATQ",
           "addType": "Rate"
         }
       ],
@@ -5474,8 +5472,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -5492,8 +5488,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -5510,8 +5504,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -5528,8 +5520,6 @@
       "addAttrs": [
         {
           "attr": "移动速度",
-          "attrConfigKey": "移动速度",
-          "name": "Vitesse de déplacement",
           "addType": "Value",
           "isPercent": true
         }
@@ -5547,8 +5537,6 @@
       "addAttrs": [
         {
           "attr": "减伤",
-          "attrConfigKey": "减伤",
-          "name": "Dégâts subis",
           "addType": "Value",
           "individualRateZone": 1,
           "isPercent": true
@@ -5567,8 +5555,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -5585,8 +5571,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -5603,8 +5587,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -5621,8 +5603,6 @@
       "addAttrs": [
         {
           "attr": "减伤",
-          "attrConfigKey": "减伤",
-          "name": "Dégâts subis",
           "addType": "Value",
           "individualRateZone": 1,
           "isPercent": true
@@ -5641,8 +5621,6 @@
       "addAttrs": [
         {
           "attr": "增伤",
-          "attrConfigKey": "增伤",
-          "name": "Dégâts infligés",
           "addType": "Value",
           "isPercent": true
         }
@@ -5661,8 +5639,6 @@
       "addAttrs": [
         {
           "attr": "攻击",
-          "attrConfigKey": "攻击",
-          "name": "ATQ",
           "addType": "Rate"
         }
       ],
@@ -5686,8 +5662,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -5711,8 +5685,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -5736,8 +5708,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -5761,8 +5731,6 @@
       "addAttrs": [
         {
           "attr": "神智",
-          "attrConfigKey": "神智",
-          "name": "Lucidité max",
           "addType": "Rate"
         }
       ],
@@ -5786,8 +5754,6 @@
       "addAttrs": [
         {
           "attr": "水属性攻击",
-          "attrConfigKey": "水属性攻击",
-          "name": "ATQ Hydro",
           "addType": "Rate"
         }
       ],
@@ -5818,8 +5784,6 @@
       "addAttrs": [
         {
           "attr": "火属性攻击",
-          "attrConfigKey": "火属性攻击",
-          "name": "ATQ Pyro",
           "addType": "Rate"
         }
       ],
@@ -5850,8 +5814,6 @@
       "addAttrs": [
         {
           "attr": "风属性攻击",
-          "attrConfigKey": "风属性攻击",
-          "name": "ATQ Anémo",
           "addType": "Rate"
         }
       ],
@@ -5882,8 +5844,6 @@
       "addAttrs": [
         {
           "attr": "雷属性攻击",
-          "attrConfigKey": "雷属性攻击",
-          "name": "ATQ Électro",
           "addType": "Rate"
         }
       ],
@@ -5914,8 +5874,6 @@
       "addAttrs": [
         {
           "attr": "光属性攻击",
-          "attrConfigKey": "光属性攻击",
-          "name": "ATQ Lumino",
           "addType": "Rate"
         }
       ],
@@ -5946,8 +5904,6 @@
       "addAttrs": [
         {
           "attr": "暗属性攻击",
-          "attrConfigKey": "暗属性攻击",
-          "name": "ATQ Umbro",
           "addType": "Rate"
         }
       ],
@@ -5978,8 +5934,6 @@
       "addAttrs": [
         {
           "attr": "移动速度",
-          "attrConfigKey": "移动速度",
-          "name": "Vitesse de déplacement",
           "addType": "Value",
           "isPercent": true
         }
@@ -6004,8 +5958,6 @@
       "addAttrs": [
         {
           "attr": "技能威力",
-          "attrConfigKey": "技能威力",
-          "name": "Puissance de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -6030,8 +5982,6 @@
       "addAttrs": [
         {
           "attr": "技能效益",
-          "attrConfigKey": "技能效益",
-          "name": "Efficacité de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -6056,8 +6006,6 @@
       "addAttrs": [
         {
           "attr": "技能耐久",
-          "attrConfigKey": "技能耐久",
-          "name": "Durée de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -6082,8 +6030,6 @@
       "addAttrs": [
         {
           "attr": "技能范围",
-          "attrConfigKey": "技能范围",
-          "name": "Portée de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -6108,8 +6054,6 @@
       "addAttrs": [
         {
           "attr": "昂扬",
-          "attrConfigKey": "昂扬",
-          "name": "Vigueur",
           "addType": "Value",
           "isPercent": true
         }
@@ -6134,8 +6078,6 @@
       "addAttrs": [
         {
           "attr": "背水",
-          "attrConfigKey": "背水",
-          "name": "Ténacité",
           "addType": "Value",
           "isPercent": true
         }
@@ -6160,8 +6102,6 @@
       "addAttrs": [
         {
           "attr": "近战增伤",
-          "attrConfigKey": "近战增伤",
-          "name": "DGT d’arme de mêlée",
           "addType": "Value",
           "tag": "Melee",
           "isPercent": true
@@ -6187,8 +6127,6 @@
       "addAttrs": [
         {
           "attr": "远程增伤",
-          "attrConfigKey": "远程增伤",
-          "name": "DGT d’arme à distance",
           "addType": "Value",
           "tag": "Ranged",
           "isPercent": true
@@ -6214,8 +6152,6 @@
       "addAttrs": [
         {
           "attr": "技能伤害",
-          "attrConfigKey": "技能伤害",
-          "name": "Dégâts de compétence infligés",
           "addType": "Value",
           "tag": "Skill",
           "isPercent": true
@@ -6241,8 +6177,6 @@
       "addAttrs": [
         {
           "attr": "召唤物伤害",
-          "attrConfigKey": "召唤物伤害",
-          "name": "Dégâts d’invocation",
           "addType": "Value",
           "tag": "Summon",
           "isPercent": true
@@ -6268,8 +6202,6 @@
       "addAttrs": [
         {
           "attr": "增伤",
-          "attrConfigKey": "增伤",
-          "name": "Dégâts infligés",
           "addType": "Value",
           "isPercent": true
         }
@@ -6294,9 +6226,7 @@
       "addAttrs": [
         {
           "attr": "追加伤害",
-          "attrConfigKey": "追加伤害",
           "element": "Water",
-          "name": "Dégâts Hydro supplémentaires",
           "addType": "Value",
           "type": "Water",
           "isPercent": true
@@ -6329,9 +6259,7 @@
       "addAttrs": [
         {
           "attr": "追加伤害",
-          "attrConfigKey": "追加伤害",
           "element": "Fire",
-          "name": "Dégâts Pyro supplémentaires",
           "addType": "Value",
           "type": "Fire",
           "isPercent": true
@@ -6364,9 +6292,7 @@
       "addAttrs": [
         {
           "attr": "追加伤害",
-          "attrConfigKey": "追加伤害",
           "element": "Wind",
-          "name": "Dégâts Anémo supplémentaires",
           "addType": "Value",
           "type": "Wind",
           "isPercent": true
@@ -6399,9 +6325,7 @@
       "addAttrs": [
         {
           "attr": "追加伤害",
-          "attrConfigKey": "追加伤害",
           "element": "Thunder",
-          "name": "Dégâts Électro supplémentaires",
           "addType": "Value",
           "type": "Thunder",
           "isPercent": true
@@ -6434,9 +6358,7 @@
       "addAttrs": [
         {
           "attr": "追加伤害",
-          "attrConfigKey": "追加伤害",
           "element": "Light",
-          "name": "Dégâts Lumino supplémentaires",
           "addType": "Value",
           "type": "Light",
           "isPercent": true
@@ -6469,9 +6391,7 @@
       "addAttrs": [
         {
           "attr": "追加伤害",
-          "attrConfigKey": "追加伤害",
           "element": "Dark",
-          "name": "Dégâts Umbro supplémentaires",
           "addType": "Value",
           "type": "Dark",
           "isPercent": true
@@ -6503,8 +6423,6 @@
       "addAttrs": [
         {
           "attr": "增伤",
-          "attrConfigKey": "增伤",
-          "name": "Dégâts infligés (Au pays des rêves)",
           "addType": "Value",
           "rateZone": "S0DamageRate",
           "isPercent": true
@@ -6529,8 +6447,6 @@
       "addAttrs": [
         {
           "attr": "属性穿透",
-          "attrConfigKey": "属性穿透",
-          "name": "Pénétration de tous les attributs",
           "addType": "Value",
           "rateZone": "Almighty",
           "isPercent": true
@@ -6556,9 +6472,7 @@
       "addAttrs": [
         {
           "attr": "元素增伤",
-          "attrConfigKey": "元素增伤",
           "element": "Water",
-          "name": "Bonus de Dégâts Hydro",
           "addType": "Value",
           "isPercent": true
         }
@@ -6583,9 +6497,7 @@
       "addAttrs": [
         {
           "attr": "元素增伤",
-          "attrConfigKey": "元素增伤",
           "element": "Fire",
-          "name": "Bonus de Dégâts Pyro",
           "addType": "Value",
           "isPercent": true
         }
@@ -6610,9 +6522,7 @@
       "addAttrs": [
         {
           "attr": "元素增伤",
-          "attrConfigKey": "元素增伤",
           "element": "Wind",
-          "name": "Bonus de Dégâts Anémo",
           "addType": "Value",
           "isPercent": true
         }
@@ -6637,9 +6547,7 @@
       "addAttrs": [
         {
           "attr": "元素增伤",
-          "attrConfigKey": "元素增伤",
           "element": "Thunder",
-          "name": "Bonus de Dégâts Électro",
           "addType": "Value",
           "isPercent": true
         }
@@ -6664,9 +6572,7 @@
       "addAttrs": [
         {
           "attr": "元素增伤",
-          "attrConfigKey": "元素增伤",
           "element": "Light",
-          "name": "Bonus de Dégâts Lumino",
           "addType": "Value",
           "isPercent": true
         }
@@ -6691,9 +6597,7 @@
       "addAttrs": [
         {
           "attr": "元素增伤",
-          "attrConfigKey": "元素增伤",
           "element": "Dark",
-          "name": "Bonus de Dégâts Umbro",
           "addType": "Value",
           "isPercent": true
         }
@@ -6784,8 +6688,6 @@
       "addAttrs": [
         {
           "attr": "充盈威力",
-          "attrConfigKey": "充盈威力",
-          "name": "Puissance de Surabondance",
           "addType": "Value",
           "isPercent": true
         }
@@ -6810,8 +6712,6 @@
       "addAttrs": [
         {
           "attr": "普通近战攻击",
-          "attrConfigKey": "普通近战攻击",
-          "name": "ATQ des armes de mêlée standards",
           "addType": "Value",
           "type": "CMelee",
           "isPercent": true
@@ -6851,8 +6751,6 @@
       "addAttrs": [
         {
           "attr": "普通近战暴击",
-          "attrConfigKey": "普通近战暴击",
-          "name": "Taux CRIT des armes de mêlée standards",
           "addType": "Value",
           "type": "CMelee",
           "isPercent": true
@@ -6892,8 +6790,6 @@
       "addAttrs": [
         {
           "attr": "普通近战暴伤",
-          "attrConfigKey": "普通近战暴伤",
-          "name": "DGT CRIT des armes de mêlée standards",
           "addType": "Value",
           "type": "CMelee",
           "isPercent": true
@@ -6933,8 +6829,6 @@
       "addAttrs": [
         {
           "attr": "普通近战触发",
-          "attrConfigKey": "普通近战触发",
-          "name": "Chance de déclenchement des armes de mêlée standards",
           "addType": "Value",
           "type": "CMelee",
           "isPercent": true
@@ -6974,8 +6868,6 @@
       "addAttrs": [
         {
           "attr": "普通远程攻击",
-          "attrConfigKey": "普通远程攻击",
-          "name": "ATQ des armes à distance standards",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7015,8 +6907,6 @@
       "addAttrs": [
         {
           "attr": "普通远程暴击",
-          "attrConfigKey": "普通远程暴击",
-          "name": "Taux CRIT des armes à distance standards",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7056,8 +6946,6 @@
       "addAttrs": [
         {
           "attr": "普通远程暴伤",
-          "attrConfigKey": "普通远程暴伤",
-          "name": "DGT CRIT des armes à distance standards",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7097,8 +6985,6 @@
       "addAttrs": [
         {
           "attr": "普通远程触发",
-          "attrConfigKey": "普通远程触发",
-          "name": "Chance de déclenchement des armes à distance standards",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7138,8 +7024,6 @@
       "addAttrs": [
         {
           "attr": "同律近战攻击",
-          "attrConfigKey": "同律近战攻击",
-          "name": "ATQ des armes de mêlée de Consonance",
           "addType": "Value",
           "type": "UMelee",
           "isPercent": true
@@ -7179,8 +7063,6 @@
       "addAttrs": [
         {
           "attr": "同律近战暴击",
-          "attrConfigKey": "同律近战暴击",
-          "name": "Taux CRIT des armes de mêlée de Consonance",
           "addType": "Value",
           "type": "UMelee",
           "isPercent": true
@@ -7220,8 +7102,6 @@
       "addAttrs": [
         {
           "attr": "同律近战暴伤",
-          "attrConfigKey": "同律近战暴伤",
-          "name": "DGT CRIT des armes de mêlée de Consonance",
           "addType": "Value",
           "type": "UMelee",
           "isPercent": true
@@ -7261,8 +7141,6 @@
       "addAttrs": [
         {
           "attr": "同律近战触发",
-          "attrConfigKey": "同律近战触发",
-          "name": "Chance de déclenchement des armes de mêlée de Consonance",
           "addType": "Value",
           "type": "UMelee",
           "isPercent": true
@@ -7302,8 +7180,6 @@
       "addAttrs": [
         {
           "attr": "同律远程攻击",
-          "attrConfigKey": "同律远程攻击",
-          "name": "ATQ des armes à distance de Consonance",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7343,8 +7219,6 @@
       "addAttrs": [
         {
           "attr": "同律远程暴击",
-          "attrConfigKey": "同律远程暴击",
-          "name": "Taux CRIT des armes à distance de Consonance",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7384,8 +7258,6 @@
       "addAttrs": [
         {
           "attr": "同律远程暴伤",
-          "attrConfigKey": "同律远程暴伤",
-          "name": "DGT CRIT des armes à distance de Consonance",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7425,8 +7297,6 @@
       "addAttrs": [
         {
           "attr": "同律远程触发",
-          "attrConfigKey": "同律远程触发",
-          "name": "Chance de déclenchement des armes à distance de Consonance",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7466,8 +7336,6 @@
       "addAttrs": [
         {
           "attr": "神智回复",
-          "attrConfigKey": "神智回复",
-          "name": "Vitesse naturelle de régén. de Lucidité",
           "addType": "Value"
         }
       ],
@@ -7491,8 +7359,6 @@
       "addAttrs": [
         {
           "attr": "生命回复",
-          "attrConfigKey": "生命回复",
-          "name": "Régénération de PV",
           "addType": "Value"
         }
       ],
@@ -7516,8 +7382,6 @@
       "addAttrs": [
         {
           "attr": "生命恢复增幅",
-          "attrConfigKey": "生命恢复增幅",
-          "name": "Bonus de récupération de PV",
           "addType": "Value",
           "isPercent": true
         }
@@ -7542,8 +7406,6 @@
       "addAttrs": [
         {
           "attr": "减伤",
-          "attrConfigKey": "减伤",
-          "name": "Dégâts subis",
           "addType": "Value",
           "individualRateZone": 1,
           "isPercent": true
@@ -7569,8 +7431,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -7594,8 +7454,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -7619,8 +7477,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -7644,8 +7500,6 @@
       "addAttrs": [
         {
           "attr": "神智",
-          "attrConfigKey": "神智",
-          "name": "Lucidité max",
           "addType": "Rate"
         }
       ],
@@ -7669,8 +7523,6 @@
       "addAttrs": [
         {
           "attr": "移动速度",
-          "attrConfigKey": "移动速度",
-          "name": "Vitesse de déplacement",
           "addType": "Value",
           "isPercent": true
         }
@@ -7695,8 +7547,6 @@
       "addAttrs": [
         {
           "attr": "技能威力",
-          "attrConfigKey": "技能威力",
-          "name": "Puissance de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -7721,8 +7571,6 @@
       "addAttrs": [
         {
           "attr": "技能效益",
-          "attrConfigKey": "技能效益",
-          "name": "Efficacité de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -7747,8 +7595,6 @@
       "addAttrs": [
         {
           "attr": "技能耐久",
-          "attrConfigKey": "技能耐久",
-          "name": "Durée de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -7773,8 +7619,6 @@
       "addAttrs": [
         {
           "attr": "技能范围",
-          "attrConfigKey": "技能范围",
-          "name": "Portée de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -7865,8 +7709,6 @@
       "addAttrs": [
         {
           "attr": "充盈威力",
-          "attrConfigKey": "充盈威力",
-          "name": "Puissance de Surabondance",
           "addType": "Value",
           "isPercent": true
         }
@@ -7891,8 +7733,6 @@
       "addAttrs": [
         {
           "attr": "神智回复",
-          "attrConfigKey": "神智回复",
-          "name": "Vitesse naturelle de régén. de Lucidité",
           "addType": "Value"
         }
       ],
@@ -7916,8 +7756,6 @@
       "addAttrs": [
         {
           "attr": "生命回复",
-          "attrConfigKey": "生命回复",
-          "name": "Régénération de PV",
           "addType": "Value"
         }
       ],
@@ -7941,8 +7779,6 @@
       "addAttrs": [
         {
           "attr": "生命恢复增幅",
-          "attrConfigKey": "生命恢复增幅",
-          "name": "Bonus de récupération de PV",
           "addType": "Value",
           "isPercent": true
         }
@@ -7967,8 +7803,6 @@
       "addAttrs": [
         {
           "attr": "减伤",
-          "attrConfigKey": "减伤",
-          "name": "Dégâts subis",
           "addType": "Value",
           "individualRateZone": 1,
           "isPercent": true
@@ -8128,8 +7962,6 @@
       "addAttrs": [
         {
           "attr": "火属性攻击",
-          "attrConfigKey": "火属性攻击",
-          "name": "ATQ Pyro",
           "addType": "Rate"
         }
       ],
@@ -8143,8 +7975,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -8158,8 +7988,6 @@
       "addAttrs": [
         {
           "attr": "充盈威力",
-          "attrConfigKey": "充盈威力",
-          "name": "Puissance de Surabondance",
           "addType": "Value",
           "isPercent": true
         }
@@ -8174,8 +8002,6 @@
       "addAttrs": [
         {
           "attr": "火属性攻击",
-          "attrConfigKey": "火属性攻击",
-          "name": "ATQ Pyro",
           "addType": "Rate"
         }
       ],
@@ -8189,8 +8015,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -8204,8 +8028,6 @@
       "addAttrs": [
         {
           "attr": "充盈威力",
-          "attrConfigKey": "充盈威力",
-          "name": "Puissance de Surabondance",
           "addType": "Value",
           "isPercent": true
         }
@@ -8220,8 +8042,6 @@
       "addAttrs": [
         {
           "attr": "火属性攻击",
-          "attrConfigKey": "火属性攻击",
-          "name": "ATQ Pyro",
           "addType": "Rate"
         }
       ],
@@ -8235,8 +8055,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -8250,8 +8068,6 @@
       "addAttrs": [
         {
           "attr": "充盈威力",
-          "attrConfigKey": "充盈威力",
-          "name": "Puissance de Surabondance",
           "addType": "Value",
           "isPercent": true
         }
@@ -8266,8 +8082,6 @@
       "addAttrs": [
         {
           "attr": "火属性攻击",
-          "attrConfigKey": "火属性攻击",
-          "name": "ATQ Pyro",
           "addType": "Rate"
         }
       ],
@@ -8281,8 +8095,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -8296,8 +8108,6 @@
       "addAttrs": [
         {
           "attr": "充盈威力",
-          "attrConfigKey": "充盈威力",
-          "name": "Puissance de Surabondance",
           "addType": "Value",
           "isPercent": true
         }
@@ -8312,8 +8122,6 @@
       "addAttrs": [
         {
           "attr": "火属性攻击",
-          "attrConfigKey": "火属性攻击",
-          "name": "ATQ Pyro",
           "addType": "Rate"
         }
       ],
@@ -8327,8 +8135,6 @@
       "addAttrs": [
         {
           "attr": "生命",
-          "attrConfigKey": "生命",
-          "name": "PV",
           "addType": "Rate"
         }
       ],
@@ -8342,8 +8148,6 @@
       "addAttrs": [
         {
           "attr": "充盈威力",
-          "attrConfigKey": "充盈威力",
-          "name": "Puissance de Surabondance",
           "addType": "Value",
           "isPercent": true
         }
@@ -8358,8 +8162,6 @@
       "addAttrs": [
         {
           "attr": "水属性攻击",
-          "attrConfigKey": "水属性攻击",
-          "name": "ATQ Hydro",
           "addType": "Rate"
         }
       ],
@@ -8373,8 +8175,6 @@
       "addAttrs": [
         {
           "attr": "生命回复",
-          "attrConfigKey": "生命回复",
-          "name": "Régénération de PV",
           "addType": "Value"
         }
       ],
@@ -8388,8 +8188,6 @@
       "addAttrs": [
         {
           "attr": "召唤物伤害",
-          "attrConfigKey": "召唤物伤害",
-          "name": "Dégâts d’invocation",
           "addType": "Value",
           "tag": "Summon",
           "isPercent": true
@@ -8405,8 +8203,6 @@
       "addAttrs": [
         {
           "attr": "水属性攻击",
-          "attrConfigKey": "水属性攻击",
-          "name": "ATQ Hydro",
           "addType": "Rate"
         }
       ],
@@ -8420,8 +8216,6 @@
       "addAttrs": [
         {
           "attr": "生命回复",
-          "attrConfigKey": "生命回复",
-          "name": "Régénération de PV",
           "addType": "Value"
         }
       ],
@@ -8435,8 +8229,6 @@
       "addAttrs": [
         {
           "attr": "召唤物伤害",
-          "attrConfigKey": "召唤物伤害",
-          "name": "Dégâts d’invocation",
           "addType": "Value",
           "tag": "Summon",
           "isPercent": true
@@ -8452,8 +8244,6 @@
       "addAttrs": [
         {
           "attr": "水属性攻击",
-          "attrConfigKey": "水属性攻击",
-          "name": "ATQ Hydro",
           "addType": "Rate"
         }
       ],
@@ -8467,8 +8257,6 @@
       "addAttrs": [
         {
           "attr": "生命回复",
-          "attrConfigKey": "生命回复",
-          "name": "Régénération de PV",
           "addType": "Value"
         }
       ],
@@ -8482,8 +8270,6 @@
       "addAttrs": [
         {
           "attr": "召唤物伤害",
-          "attrConfigKey": "召唤物伤害",
-          "name": "Dégâts d’invocation",
           "addType": "Value",
           "tag": "Summon",
           "isPercent": true
@@ -8499,8 +8285,6 @@
       "addAttrs": [
         {
           "attr": "水属性攻击",
-          "attrConfigKey": "水属性攻击",
-          "name": "ATQ Hydro",
           "addType": "Rate"
         }
       ],
@@ -8514,8 +8298,6 @@
       "addAttrs": [
         {
           "attr": "生命回复",
-          "attrConfigKey": "生命回复",
-          "name": "Régénération de PV",
           "addType": "Value"
         }
       ],
@@ -8529,8 +8311,6 @@
       "addAttrs": [
         {
           "attr": "召唤物伤害",
-          "attrConfigKey": "召唤物伤害",
-          "name": "Dégâts d’invocation",
           "addType": "Value",
           "tag": "Summon",
           "isPercent": true
@@ -8546,8 +8326,6 @@
       "addAttrs": [
         {
           "attr": "水属性攻击",
-          "attrConfigKey": "水属性攻击",
-          "name": "ATQ Hydro",
           "addType": "Rate"
         }
       ],
@@ -8561,8 +8339,6 @@
       "addAttrs": [
         {
           "attr": "生命回复",
-          "attrConfigKey": "生命回复",
-          "name": "Régénération de PV",
           "addType": "Value"
         }
       ],
@@ -8576,8 +8352,6 @@
       "addAttrs": [
         {
           "attr": "召唤物伤害",
-          "attrConfigKey": "召唤物伤害",
-          "name": "Dégâts d’invocation",
           "addType": "Value",
           "tag": "Summon",
           "isPercent": true
@@ -8593,8 +8367,6 @@
       "addAttrs": [
         {
           "attr": "风属性攻击",
-          "attrConfigKey": "风属性攻击",
-          "name": "ATQ Anémo",
           "addType": "Rate"
         }
       ],
@@ -8608,8 +8380,6 @@
       "addAttrs": [
         {
           "attr": "神智回复",
-          "attrConfigKey": "神智回复",
-          "name": "Vitesse naturelle de régén. de Lucidité",
           "addType": "Value"
         }
       ],
@@ -8623,8 +8393,6 @@
       "addAttrs": [
         {
           "attr": "远程增伤",
-          "attrConfigKey": "远程增伤",
-          "name": "DGT d’arme à distance",
           "addType": "Value",
           "tag": "Ranged",
           "isPercent": true
@@ -8640,8 +8408,6 @@
       "addAttrs": [
         {
           "attr": "风属性攻击",
-          "attrConfigKey": "风属性攻击",
-          "name": "ATQ Anémo",
           "addType": "Rate"
         }
       ],
@@ -8655,8 +8421,6 @@
       "addAttrs": [
         {
           "attr": "神智回复",
-          "attrConfigKey": "神智回复",
-          "name": "Vitesse naturelle de régén. de Lucidité",
           "addType": "Value"
         }
       ],
@@ -8670,8 +8434,6 @@
       "addAttrs": [
         {
           "attr": "远程增伤",
-          "attrConfigKey": "远程增伤",
-          "name": "DGT d’arme à distance",
           "addType": "Value",
           "tag": "Ranged",
           "isPercent": true
@@ -8687,8 +8449,6 @@
       "addAttrs": [
         {
           "attr": "风属性攻击",
-          "attrConfigKey": "风属性攻击",
-          "name": "ATQ Anémo",
           "addType": "Rate"
         }
       ],
@@ -8702,8 +8462,6 @@
       "addAttrs": [
         {
           "attr": "神智回复",
-          "attrConfigKey": "神智回复",
-          "name": "Vitesse naturelle de régén. de Lucidité",
           "addType": "Value"
         }
       ],
@@ -8717,8 +8475,6 @@
       "addAttrs": [
         {
           "attr": "远程增伤",
-          "attrConfigKey": "远程增伤",
-          "name": "DGT d’arme à distance",
           "addType": "Value",
           "tag": "Ranged",
           "isPercent": true
@@ -8734,8 +8490,6 @@
       "addAttrs": [
         {
           "attr": "风属性攻击",
-          "attrConfigKey": "风属性攻击",
-          "name": "ATQ Anémo",
           "addType": "Rate"
         }
       ],
@@ -8749,8 +8503,6 @@
       "addAttrs": [
         {
           "attr": "神智回复",
-          "attrConfigKey": "神智回复",
-          "name": "Vitesse naturelle de régén. de Lucidité",
           "addType": "Value"
         }
       ],
@@ -8764,8 +8516,6 @@
       "addAttrs": [
         {
           "attr": "远程增伤",
-          "attrConfigKey": "远程增伤",
-          "name": "DGT d’arme à distance",
           "addType": "Value",
           "tag": "Ranged",
           "isPercent": true
@@ -8781,8 +8531,6 @@
       "addAttrs": [
         {
           "attr": "风属性攻击",
-          "attrConfigKey": "风属性攻击",
-          "name": "ATQ Anémo",
           "addType": "Rate"
         }
       ],
@@ -8796,8 +8544,6 @@
       "addAttrs": [
         {
           "attr": "神智回复",
-          "attrConfigKey": "神智回复",
-          "name": "Vitesse naturelle de régén. de Lucidité",
           "addType": "Value"
         }
       ],
@@ -8811,8 +8557,6 @@
       "addAttrs": [
         {
           "attr": "远程增伤",
-          "attrConfigKey": "远程增伤",
-          "name": "DGT d’arme à distance",
           "addType": "Value",
           "tag": "Ranged",
           "isPercent": true
@@ -8828,8 +8572,6 @@
       "addAttrs": [
         {
           "attr": "雷属性攻击",
-          "attrConfigKey": "雷属性攻击",
-          "name": "ATQ Électro",
           "addType": "Rate"
         }
       ],
@@ -8843,8 +8585,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -8858,8 +8598,6 @@
       "addAttrs": [
         {
           "attr": "技能伤害",
-          "attrConfigKey": "技能伤害",
-          "name": "Dégâts de compétence infligés",
           "addType": "Value",
           "tag": "Skill",
           "isPercent": true
@@ -8875,8 +8613,6 @@
       "addAttrs": [
         {
           "attr": "雷属性攻击",
-          "attrConfigKey": "雷属性攻击",
-          "name": "ATQ Électro",
           "addType": "Rate"
         }
       ],
@@ -8890,8 +8626,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -8905,8 +8639,6 @@
       "addAttrs": [
         {
           "attr": "技能伤害",
-          "attrConfigKey": "技能伤害",
-          "name": "Dégâts de compétence infligés",
           "addType": "Value",
           "tag": "Skill",
           "isPercent": true
@@ -8922,8 +8654,6 @@
       "addAttrs": [
         {
           "attr": "雷属性攻击",
-          "attrConfigKey": "雷属性攻击",
-          "name": "ATQ Électro",
           "addType": "Rate"
         }
       ],
@@ -8937,8 +8667,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -8952,8 +8680,6 @@
       "addAttrs": [
         {
           "attr": "技能伤害",
-          "attrConfigKey": "技能伤害",
-          "name": "Dégâts de compétence infligés",
           "addType": "Value",
           "tag": "Skill",
           "isPercent": true
@@ -8969,8 +8695,6 @@
       "addAttrs": [
         {
           "attr": "雷属性攻击",
-          "attrConfigKey": "雷属性攻击",
-          "name": "ATQ Électro",
           "addType": "Rate"
         }
       ],
@@ -8984,8 +8708,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -8999,8 +8721,6 @@
       "addAttrs": [
         {
           "attr": "技能伤害",
-          "attrConfigKey": "技能伤害",
-          "name": "Dégâts de compétence infligés",
           "addType": "Value",
           "tag": "Skill",
           "isPercent": true
@@ -9016,8 +8736,6 @@
       "addAttrs": [
         {
           "attr": "雷属性攻击",
-          "attrConfigKey": "雷属性攻击",
-          "name": "ATQ Électro",
           "addType": "Rate"
         }
       ],
@@ -9031,8 +8749,6 @@
       "addAttrs": [
         {
           "attr": "护盾",
-          "attrConfigKey": "护盾",
-          "name": "Bouclier",
           "addType": "Rate"
         }
       ],
@@ -9046,8 +8762,6 @@
       "addAttrs": [
         {
           "attr": "技能伤害",
-          "attrConfigKey": "技能伤害",
-          "name": "Dégâts de compétence infligés",
           "addType": "Value",
           "tag": "Skill",
           "isPercent": true
@@ -9063,8 +8777,6 @@
       "addAttrs": [
         {
           "attr": "光属性攻击",
-          "attrConfigKey": "光属性攻击",
-          "name": "ATQ Lumino",
           "addType": "Rate"
         }
       ],
@@ -9078,8 +8790,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -9093,8 +8803,6 @@
       "addAttrs": [
         {
           "attr": "技能威力",
-          "attrConfigKey": "技能威力",
-          "name": "Puissance de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -9109,8 +8817,6 @@
       "addAttrs": [
         {
           "attr": "光属性攻击",
-          "attrConfigKey": "光属性攻击",
-          "name": "ATQ Lumino",
           "addType": "Rate"
         }
       ],
@@ -9124,8 +8830,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -9139,8 +8843,6 @@
       "addAttrs": [
         {
           "attr": "技能威力",
-          "attrConfigKey": "技能威力",
-          "name": "Puissance de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -9155,8 +8857,6 @@
       "addAttrs": [
         {
           "attr": "光属性攻击",
-          "attrConfigKey": "光属性攻击",
-          "name": "ATQ Lumino",
           "addType": "Rate"
         }
       ],
@@ -9170,8 +8870,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -9185,8 +8883,6 @@
       "addAttrs": [
         {
           "attr": "技能威力",
-          "attrConfigKey": "技能威力",
-          "name": "Puissance de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -9201,8 +8897,6 @@
       "addAttrs": [
         {
           "attr": "光属性攻击",
-          "attrConfigKey": "光属性攻击",
-          "name": "ATQ Lumino",
           "addType": "Rate"
         }
       ],
@@ -9216,8 +8910,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -9231,8 +8923,6 @@
       "addAttrs": [
         {
           "attr": "技能威力",
-          "attrConfigKey": "技能威力",
-          "name": "Puissance de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -9247,8 +8937,6 @@
       "addAttrs": [
         {
           "attr": "光属性攻击",
-          "attrConfigKey": "光属性攻击",
-          "name": "ATQ Lumino",
           "addType": "Rate"
         }
       ],
@@ -9262,8 +8950,6 @@
       "addAttrs": [
         {
           "attr": "防御",
-          "attrConfigKey": "防御",
-          "name": "DÉF",
           "addType": "Rate"
         }
       ],
@@ -9277,8 +8963,6 @@
       "addAttrs": [
         {
           "attr": "技能威力",
-          "attrConfigKey": "技能威力",
-          "name": "Puissance de compétence",
           "addType": "Rate",
           "isPercent": true
         }
@@ -9293,8 +8977,6 @@
       "addAttrs": [
         {
           "attr": "暗属性攻击",
-          "attrConfigKey": "暗属性攻击",
-          "name": "ATQ Umbro",
           "addType": "Rate"
         }
       ],
@@ -9308,8 +8990,6 @@
       "addAttrs": [
         {
           "attr": "神智",
-          "attrConfigKey": "神智",
-          "name": "Lucidité max",
           "addType": "Rate"
         }
       ],
@@ -9323,8 +9003,6 @@
       "addAttrs": [
         {
           "attr": "近战增伤",
-          "attrConfigKey": "近战增伤",
-          "name": "DGT d’arme de mêlée",
           "addType": "Value",
           "tag": "Melee",
           "isPercent": true
@@ -9340,8 +9018,6 @@
       "addAttrs": [
         {
           "attr": "暗属性攻击",
-          "attrConfigKey": "暗属性攻击",
-          "name": "ATQ Umbro",
           "addType": "Rate"
         }
       ],
@@ -9355,8 +9031,6 @@
       "addAttrs": [
         {
           "attr": "神智",
-          "attrConfigKey": "神智",
-          "name": "Lucidité max",
           "addType": "Rate"
         }
       ],
@@ -9370,8 +9044,6 @@
       "addAttrs": [
         {
           "attr": "近战增伤",
-          "attrConfigKey": "近战增伤",
-          "name": "DGT d’arme de mêlée",
           "addType": "Value",
           "tag": "Melee",
           "isPercent": true
@@ -9387,8 +9059,6 @@
       "addAttrs": [
         {
           "attr": "暗属性攻击",
-          "attrConfigKey": "暗属性攻击",
-          "name": "ATQ Umbro",
           "addType": "Rate"
         }
       ],
@@ -9402,8 +9072,6 @@
       "addAttrs": [
         {
           "attr": "神智",
-          "attrConfigKey": "神智",
-          "name": "Lucidité max",
           "addType": "Rate"
         }
       ],
@@ -9417,8 +9085,6 @@
       "addAttrs": [
         {
           "attr": "近战增伤",
-          "attrConfigKey": "近战增伤",
-          "name": "DGT d’arme de mêlée",
           "addType": "Value",
           "tag": "Melee",
           "isPercent": true
@@ -9434,8 +9100,6 @@
       "addAttrs": [
         {
           "attr": "暗属性攻击",
-          "attrConfigKey": "暗属性攻击",
-          "name": "ATQ Umbro",
           "addType": "Rate"
         }
       ],
@@ -9449,8 +9113,6 @@
       "addAttrs": [
         {
           "attr": "神智",
-          "attrConfigKey": "神智",
-          "name": "Lucidité max",
           "addType": "Rate"
         }
       ],
@@ -9464,8 +9126,6 @@
       "addAttrs": [
         {
           "attr": "近战增伤",
-          "attrConfigKey": "近战增伤",
-          "name": "DGT d’arme de mêlée",
           "addType": "Value",
           "tag": "Melee",
           "isPercent": true
@@ -9481,8 +9141,6 @@
       "addAttrs": [
         {
           "attr": "暗属性攻击",
-          "attrConfigKey": "暗属性攻击",
-          "name": "ATQ Umbro",
           "addType": "Rate"
         }
       ],
@@ -9496,8 +9154,6 @@
       "addAttrs": [
         {
           "attr": "神智",
-          "attrConfigKey": "神智",
-          "name": "Lucidité max",
           "addType": "Rate"
         }
       ],
@@ -9511,8 +9167,6 @@
       "addAttrs": [
         {
           "attr": "近战增伤",
-          "attrConfigKey": "近战增伤",
-          "name": "DGT d’arme de mêlée",
           "addType": "Value",
           "tag": "Melee",
           "isPercent": true

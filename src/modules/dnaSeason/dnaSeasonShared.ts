@@ -187,16 +187,14 @@ export function resolveAttrConfig(entry: Row, attrConfig: Row): { key: string; c
     return { key: attrName }
 }
 
-/** 词缀/天赋 AddAttrs 单条配置的公共导出字段（属性名已规范化为 dna-builder 键）。 */
+/** 词缀 AddAttrs 单条配置的公共导出字段（属性名已规范化为 dna-builder 键，不含 attrConfigKey/name）。 */
 export function attrEntryOut(entry: Row, attrConfig: Row, owner: string): Record<string, VNodeTree> {
     const out: Record<string, VNodeTree> = {}
     const resolved = resolveAttrConfig(entry, attrConfig)
     const rawAttr = typeof entry.AttrName === "string" ? entry.AttrName : ""
     const canonical = rawAttr ? canonicalAttr(rawAttr, resolved.key, owner) : undefined
     put(out, "attr", canonical?.attr)
-    put(out, "attrConfigKey", canonical?.attrConfigKey)
     put(out, "element", canonical?.element)
-    put(out, "name", resolved.config?.Name ? textNode(resolved.config.Name) : undefined)
     put(out, "addType", typeof entry.AddType === "string" ? entry.AddType : undefined)
     put(out, "type", typeof entry.Type === "string" ? entry.Type : undefined)
     put(out, "tag", typeof entry.Tag === "string" ? entry.Tag : undefined)

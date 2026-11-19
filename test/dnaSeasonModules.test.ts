@@ -134,7 +134,9 @@ describe("DNASeasonEquip 装备与词缀", () => {
         const tree = equipModule(ctx()) as unknown as Record<string, any>
         const affix1001 = tree.affixes.find((affix: any) => affix.id === 1001)
         expect(affix1001).toMatchObject({ plan: 2, pool: 201, minValue: 0.3057, maxValue: 0.8746, totalValueLevel: 500 })
-        expect(affix1001.addAttrs[0]).toMatchObject({ attr: "攻击", attrConfigKey: "攻击", addType: "Rate" })
+        expect(affix1001.addAttrs[0]).toMatchObject({ attr: "攻击", addType: "Rate" })
+        expect(affix1001.addAttrs[0].attrConfigKey).toBeUndefined()
+        expect(affix1001.addAttrs[0].name).toBeUndefined()
         const affix1006 = tree.affixes.find((affix: any) => affix.id === 1006)
         expect(affix1006.exclusionAffixIds).toEqual([1007, 1008, 1009, 1010, 1011])
         const affix2001 = tree.affixes.find((affix: any) => affix.id === 2001)
@@ -177,17 +179,21 @@ describe("DNASeasonEquip 装备与词缀", () => {
         const tree = equipModule(ctx()) as unknown as Record<string, any>
         const affix2001 = tree.affixes.find((affix: any) => affix.id === 2001)
         const rendered = renderTree(affix2001.desc, "cn", getTextMap()) as string
-        expect(rendered).toBe("螺旋飞跃后，下一次下落攻击造成的伤害提高500.0%。")
+        expect(rendered).toBe("螺旋飞跃后，下落攻击造成的伤害提高900.0%，持续20.0秒。")
     })
 
     test("词缀属性名导出为项目规范名", () => {
         const tree = equipModule(ctx()) as unknown as Record<string, any>
         const attrOf = (id: number) => tree.affixes.find((affix: any) => affix.id === id).addAttrs[0]
-        expect(attrOf(1041)).toMatchObject({ attr: "充盈威力", attrConfigKey: "充盈威力" })
-        expect(attrOf(1042)).toMatchObject({ attr: "普通近战攻击", attrConfigKey: "普通近战攻击", type: "CMelee" })
-        expect(attrOf(1046)).toMatchObject({ attr: "普通远程攻击", attrConfigKey: "普通远程攻击", type: "CRanged" })
-        expect(attrOf(1050)).toMatchObject({ attr: "同律近战攻击", attrConfigKey: "同律近战攻击", type: "UMelee" })
-        expect(attrOf(1054)).toMatchObject({ attr: "同律远程攻击", attrConfigKey: "同律远程攻击", type: "URanged" })
+        expect(attrOf(1041)).toMatchObject({ attr: "充盈威力" })
+        expect(attrOf(1042)).toMatchObject({ attr: "普通近战攻击", type: "CMelee" })
+        expect(attrOf(1046)).toMatchObject({ attr: "普通远程攻击", type: "CRanged" })
+        expect(attrOf(1050)).toMatchObject({ attr: "同律近战攻击", type: "UMelee" })
+        expect(attrOf(1054)).toMatchObject({ attr: "同律远程攻击", type: "URanged" })
+        for (const id of [1041, 1042, 1046, 1050, 1054]) {
+            expect(attrOf(id).attrConfigKey).toBeUndefined()
+            expect(attrOf(id).name).toBeUndefined()
+        }
         expect(attrNames(tree).filter(name => RAW_ATTR_NAME.test(name))).toEqual([])
     })
 
