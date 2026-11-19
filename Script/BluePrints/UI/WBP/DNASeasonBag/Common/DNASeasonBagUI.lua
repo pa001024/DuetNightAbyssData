@@ -2,6 +2,7 @@ local UIConst = require("BluePrints.UI.UIConst")
 local CommonConst = require("CommonConst")
 local SeasonBagCommon = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagCommon")
 local EquipItem = require("BluePrints.UI.WBP.DNASeasonEquip.DNASeasonEquipItem")
+local RecycleInput = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagRecycleInput")
 local pairs, ipairs, tostring = pairs, ipairs, _ENV.tostring
 local M = {}
 local CurrencyTextNormalColors = setmetatable({}, {__mode = "k"})
@@ -464,10 +465,74 @@ function M.GetCraftItemDisabledReason(Info, State)
   return GetRarityCraftDisabledReason(Info, State)
 end
 
-function M.UpdateItemContentState(Content, bSelectTag, bShadow, Info)
+function M.OnRecycleMinus(Widget)
+  RecycleInput.Cancel(Widget)
+  local Content = Widget.Content
+  local Owner = Content and Content.ParentWidget
+  local Panel = Owner and Owner.OwnerPanel
+  if Content and Content.bRecycleInlay and Panel and Panel.OnRecycleItemClear then
+    return Panel:OnRecycleItemClear(Content.SeasonBagSlot)
+  end
+end
+
+function M.RefreshRecycleItem(Widget)
+  local Content = Widget.Content
+  local bSelected = Content and Content.bRecycleInlay and (Content.RecycleCount or 0) > 0
+  local Display = bSelected and tostring(Content.RecycleCount) or nil
   if not Content then
     return
   end
+  if not Content.bRecycleInlay or Content.bRecycleBusy or not bSelected then
+    RecycleInput.Cancel(Widget)
+  end
+  if Widget.RecycleDisplay ~= Display then
+    local Counter = Widget.SelectCountWidget
+    if Display and Widget.RecycleDisplay and IsValid(Counter) and IsValid(Counter.Text_Hold) then
+      Counter.Text_Hold:SetText(Display)
+    else
+      Widget:SetSelectNum(Display)
+    end
+    Widget.RecycleDisplay = Display
+  end
+  if Widget.bRecycleMinus == bSelected then
+    return
+  end
+  local Minus = Widget.MinusWidget
+  if IsValid(Minus) and IsValid(Minus.Btn_Minus) then
+    Minus.Btn_Minus:UnBindEventOnClicked(Widget, M.OnRecycleMinus)
+  end
+  Widget:SetItemMinus(bSelected)
+  Widget.bRecycleMinus = bSelected
+  Minus = Widget.MinusWidget
+  if bSelected and IsValid(Minus) and IsValid(Minus.Btn_Minus) then
+    Minus.Btn_Minus:BindEventOnClicked(Widget, M.OnRecycleMinus)
+    if Minus.Btn_Minus.SetIsFocusable then
+      Minus.Btn_Minus:SetIsFocusable(false)
+    end
+  end
+end
+
+function M.InitRecycleItem(Widget)
+  Widget.RecycleDisplay, Widget.bRecycleMinus = nil, nil
+  Widget:SetSelectNum(nil)
+  M.RefreshRecycleItem(Widget)
+end
+
+local function ApplyRecycleFields(Content, Info, State)
+  local bInlay = Info and Info.bInlay and not Info.bEmpty and State and State.LeftPanel == SeasonBagCommon.LeftPanel.Craft and State.CraftType == SeasonBagCommon.CraftType.Sell and Info.ContainerType == SeasonBagCommon.ContainerType.Bag and Info.PageIndex == State.BagPageIndex
+  Content.bRecycleInlay = true == bInlay
+  Content.bRecycleBusy = State and true == State.bBusy or false
+  Content.RecycleCount = bInlay and (State.RecycleCounts or {})[Info.ItemUid] or 0
+  Content.bAllUseAsyncLoadWidget = not bInlay
+  Content.AfterInitCallback = M.InitRecycleItem
+end
+
+function M.UpdateItemContentState(Content, bSelectTag, bShadow, Info, State)
+  if not Content then
+    return
+  end
+  local bSelectChanged = Content.bSelectTag ~= (true == bSelectTag)
+  local bShadowChanged = Content.bShadow ~= (true == bShadow)
   Content.bSelectTag = true == bSelectTag
   Content.bShadow = true == bShadow
   local LockType = Content.LockType
@@ -477,25 +542,27 @@ function M.UpdateItemContentState(Content, bSelectTag, bShadow, Info)
   end
   local bLockChanged = Content.LockType ~= LockType
   Content.LockType = LockType
+  ApplyRecycleFields(Content, Info, State)
   local Widget = Content.SelfWidget
   if IsValid(Widget) and Widget.Content == Content then
     if bLockChanged and Widget.SetLock then
       Widget.LockType = LockType
       Widget:SetLock(LockType)
     end
-    if Widget.SetItemSelect then
+    if bSelectChanged and Widget.SetItemSelect then
       Widget:SetItemSelect(Content.bSelectTag)
     end
-    if Widget.SetShadow then
+    if bShadowChanged and Widget.SetShadow then
       Widget:SetShadow(Content.bShadow)
     end
+    M.RefreshRecycleItem(Widget)
   end
 end
 
 function M.OnItemSecondaryAction(Owner, Info)
   local Panel = Owner and Owner.OwnerPanel
   if Panel and Panel.OnItemSecondaryAction then
-    Panel:OnItemSecondaryAction(Info)
+    return Panel:OnItemSecondaryAction(Info)
   end
 end
 
@@ -537,6 +604,7 @@ function M.ItemContent(Info, Owner, Callback, bSelected, bSecondaryAction, bSele
       Params = {Info}
     } or nil
   }
+  ApplyRecycleFields(Values, Info, State)
   if Info.bEquip and Info.bReady and Info.bResolved and not Info.bEmpty then
     local Fields = EquipItem.BuildItemFields(GWorld:GetAvatar(), Info.ItemUid, Values)
     if Fields then

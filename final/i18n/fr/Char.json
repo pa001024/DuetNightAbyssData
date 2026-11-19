@@ -949,7 +949,7 @@
         "id": 110001,
         "名称": "Dévore-cœur",
         "类型": "Support",
-        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente l’ATQ du personnage et des alliés Électro.",
+        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente l’ATQ du personnage et des alliés Umbro.",
         "icon": "PhantomPassive",
         "字段": [
           {
@@ -1683,7 +1683,7 @@
         "id": 110003,
         "名称": "Jugement de la Balance",
         "类型": "Support",
-        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente l’ATQ du personnage et des alliés Électro.",
+        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente l’ATQ du personnage et des alliés Umbro.",
         "icon": "PhantomPassive",
         "字段": [
           {
@@ -2651,7 +2651,7 @@
         "id": 110003,
         "名称": "Jugement de la Balance",
         "类型": "Support",
-        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente l’ATQ du personnage et des alliés Électro.",
+        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente l’ATQ du personnage et des alliés Umbro.",
         "icon": "PhantomPassive",
         "字段": [
           {
@@ -3326,7 +3326,7 @@
         "id": 100005,
         "名称": "Lame vive",
         "类型": "Support",
-        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente les Dégâts d’arme du personnage et des alliés.",
+        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente les DGT d’arme du personnage et des alliés.",
         "icon": "PhantomPassive",
         "字段": [
           {
@@ -7311,7 +7311,7 @@
         "id": 100005,
         "名称": "Lame vive",
         "类型": "Support",
-        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente les Dégâts d’arme du personnage et des alliés.",
+        "描述": "[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]\nAugmente les DGT d’arme du personnage et des alliés.",
         "icon": "PhantomPassive",
         "字段": [
           {
@@ -15730,7 +15730,8 @@
             "值": 1,
             "格式": "{%}Chance de déclenchement d’arme à distance"
           }
-        ]
+        ],
+        "行为": "被动效果(320302)(BP_Kajia_Passive2)"
       },
       {
         "id": 100004,

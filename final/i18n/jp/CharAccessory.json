@@ -3453,16 +3453,16 @@
   },
   {
     "id": 21021,
-    "name": "UI_Accessory_Name_21021",
-    "desc": "UI_Accessory_Desc_21021",
+    "name": "魔女の軌跡",
+    "desc": "敵の心に、自分の軌跡を刻み込む。",
     "icon": "T_Fashion_Fx58",
     "rarity": 5,
     "unlock": "プリズムの交換で獲得"
   },
   {
     "id": 21022,
-    "name": "UI_Accessory_Name_21022",
-    "desc": "UI_Accessory_Desc_21022",
+    "name": "聖潔の軌跡・アイボリー",
+    "desc": "背後に降り注ぐ星屑と飛羽は、信仰が人の世に広まった時に残されたエンバー。",
     "icon": "T_Fashion_Fx60",
     "rarity": 5,
     "unlock": "プリズムの交換で獲得"

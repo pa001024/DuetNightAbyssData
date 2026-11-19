@@ -7909,7 +7909,7 @@
           },
           {
             "id": 10699003,
-            "名称": "Limite – Méditation",
+            "名称": "Ignorance – Méditation",
             "icon": "T_Rouge_Talent_Katana_Zaie",
             "描述": "Lorsqu’un effet est déclenché par les dégâts d’une arme à distance, vous obtenez 1.0 points de calamité.",
             "解锁": {
@@ -8070,7 +8070,7 @@
             "id": 10699010,
             "名称": "Limite – Œil intérieur",
             "icon": "T_Rouge_Talent_Katana_Zaie",
-            "描述": "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance augmente (hors Arme de Consonance), d’une valeur correspondant à 50.0% de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les Dégâts CRIT des armes à distance augmentent d’une valeur correspondant à 25.0% de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance augmente d’une valeur correspondant à 25.0% de la stat correspondante d’Ignorance des limites."
+            "描述": "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance augmente (hors Arme de Consonance), d’une valeur correspondant à 50.0% de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les DGT CRIT des armes à distance augmentent d’une valeur correspondant à 25.0% de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance augmente d’une valeur correspondant à 25.0% de la stat correspondante d’Ignorance des limites."
           }
         ]
       }

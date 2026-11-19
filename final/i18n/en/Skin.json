@@ -508,8 +508,8 @@
   },
   {
     "id": 3203,
-    "name": "UI_Skin_Name_3203",
-    "desc": "UI_Skin_Des_3203",
+    "name": "Katya's Accessory",
+    "desc": "The clocks and gears the girl wears mark the passage of time, even as they count down to destruction.",
     "icon": "T_Head_Kajia",
     "rarity": 5,
     "bust": "T_Bust_Kajia",
@@ -519,7 +519,7 @@
       "HeadSculpture": [
         {
           "id": 10034,
-          "name": "Portrait: Katya",
+          "name": "Portrait: The Mad Engineer",
           "num": 1
         }
       ],
@@ -1271,7 +1271,7 @@
       "HeadSculpture": [
         {
           "id": 20017,
-          "name": "Portrait: Katya – Finery",
+          "name": "Portrait: The Mad Engineer – Angel",
           "num": 1
         }
       ]

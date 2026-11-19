@@ -902,6 +902,10 @@ function BP_PlayerCharacter_C:ShowPlayerDeadUI()
       return
     end
     if not IsValid(self) or not self:IsDead() then
+      if LoadedUI.KeyboardSetName and LoadedUI.IsBanningAction then
+        UIManager:SetBannedActionCallback(LoadedUI.KeyboardSetName, false, LoadedUI:GetName())
+        LoadedUI.IsBanningAction = nil
+      end
       UIManager:UnLoadUI(RecoverUIName)
       return
     end

@@ -354,34 +354,34 @@
   {
     "id": 10054,
     "name": "Helix Labyrinth",
-    "desc": "UI_HeadFrame_Des_10054",
+    "desc": "有效期至下次排行榜结算。",
     "icon": "",
     "access": "Source: Helix Labyrinth Ranking Rewards"
   },
   {
     "id": 10055,
-    "name": "Nine-Tailed Fox: Bloomshade",
+    "name": "A Star for the Moon: White Sakura",
     "desc": "Used as an avatar frame.",
     "icon": "T_Head_Frame50",
     "access": "Available from events"
   },
   {
     "id": 10056,
-    "name": "Nine-Tailed Fox: Foxfire",
+    "name": "A Star for the Moon: Violet",
     "desc": "Used as an avatar frame.",
     "icon": "T_Head_Frame51",
     "access": "Available from events"
   },
   {
     "id": 10057,
-    "name": "Katya: Starlight",
+    "name": "Trail of Wild Ideas",
     "desc": "Used as an avatar frame.",
     "icon": "T_Head_Frame52",
     "access": "Available through Monthly Pass"
   },
   {
     "id": 10058,
-    "name": "UI_HeadFrame_Name_10058",
+    "name": "星芒",
     "desc": "Used as an avatar frame.",
     "icon": "T_Head_Frame54",
     "access": "Available through Monthly Pass"

@@ -2166,7 +2166,7 @@
     {
       "id": 110003,
       "slot": 1,
-      "name": "UI_DNASeasonEquipName_SP110003",
+      "name": "水霧加圧の額当て",
       "icon": "T_Season_DG_0104",
       "affixId": 210101
     },
@@ -2194,7 +2194,7 @@
     {
       "id": 120003,
       "slot": 2,
-      "name": "UI_DNASeasonEquipName_SP120003",
+      "name": "星降る雲梯の戦甲",
       "icon": "T_Season_DG_0204",
       "affixId": 420101
     },
@@ -2208,7 +2208,7 @@
     {
       "id": 140001,
       "slot": 4,
-      "name": "UI_DNASeasonEquipName_SP140001",
+      "name": "ボムの天才の戦靴",
       "icon": "T_Season_DG_0403",
       "affixId": 320301
     },
@@ -2271,14 +2271,14 @@
     {
       "id": 160003,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160003",
+      "name": "変奏楽章の首飾り",
       "icon": "T_Season_DG_0506",
       "affixId": 110201
     },
     {
       "id": 160004,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160004",
+      "name": "ボムの天才の首飾り",
       "icon": "T_Season_DG_0505",
       "affixId": 320302
     },
@@ -2362,14 +2362,14 @@
     {
       "id": 210002,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210002",
+      "name": "浄化の護符",
       "icon": "T_Season_DG_0903",
       "affixId": 2014
     },
     {
       "id": 210003,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210003",
+      "name": "情熱の号令の護符",
       "icon": "T_Season_DG_0902",
       "affixId": 2015
     }
@@ -2427,7 +2427,7 @@
       "costPriceCount": 50000,
       "maxCount": 10,
       "title": "精鍛",
-      "desc": "精鍛すると、アイテムの基礎ステータスと追加効果の数値が上昇します"
+      "desc": "精鍛すると、アイテムの追加効果の数値が上昇します"
     },
     {
       "id": 2,
@@ -4182,19 +4182,19 @@
     },
     {
       "id": 203,
-      "name": "武器"
+      "name": "戦術"
     },
     {
       "id": 204,
-      "name": "汎用"
+      "name": "技巧"
     },
     {
       "id": 205,
-      "name": "資源"
+      "name": "治癒"
     },
     {
       "id": 211,
-      "name": "UI_EquipCraft_TemperTabSupport"
+      "name": "戦友"
     }
   ],
   "affixLevels": [
@@ -6731,7 +6731,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "バトルスキルLv."
     },
     {
       "id": 1039,
@@ -6753,7 +6753,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "必殺技スキルLv."
     },
     {
       "id": 1040,
@@ -6775,7 +6775,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "パッシブスキルLv."
     },
     {
       "id": 1041,
@@ -6975,7 +6975,7 @@
         {
           "attr": "普通远程攻击",
           "attrConfigKey": "普通远程攻击",
-          "name": "Attr_WeaponATKModifierRate_CRanged_Name",
+          "name": "通常遠隔武器攻撃力",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7016,7 +7016,7 @@
         {
           "attr": "普通远程暴击",
           "attrConfigKey": "普通远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_CRanged_Name",
+          "name": "通常遠隔武器クリティカル率",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7057,7 +7057,7 @@
         {
           "attr": "普通远程暴伤",
           "attrConfigKey": "普通远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_CRanged_Name",
+          "name": "通常遠隔武器クリティカルダメージ",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7098,7 +7098,7 @@
         {
           "attr": "普通远程触发",
           "attrConfigKey": "普通远程触发",
-          "name": "Attr_TriggerProbModifierRate_CRanged_Name",
+          "name": "通常遠隔武器の発動確率",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7303,7 +7303,7 @@
         {
           "attr": "同律远程攻击",
           "attrConfigKey": "同律远程攻击",
-          "name": "Attr_WeaponATKModifierRate_URanged_Name",
+          "name": "同調遠隔武器攻撃力",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7344,7 +7344,7 @@
         {
           "attr": "同律远程暴击",
           "attrConfigKey": "同律远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_URanged_Name",
+          "name": "同調遠隔武器クリティカル率",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7385,7 +7385,7 @@
         {
           "attr": "同律远程暴伤",
           "attrConfigKey": "同律远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_URanged_Name",
+          "name": "同調遠隔武器クリティカルダメージ",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7426,7 +7426,7 @@
         {
           "attr": "同律远程触发",
           "attrConfigKey": "同律远程触发",
-          "name": "Attr_TriggerProbModifierRate_URanged_Name",
+          "name": "同調遠隔武器の発動確率",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7795,7 +7795,6 @@
     {
       "id": 1510,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill1"
@@ -7813,12 +7812,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "バトルスキルLv."
     },
     {
       "id": 1511,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill2"
@@ -7836,12 +7834,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "必殺技スキルLv."
     },
     {
       "id": 1512,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Passive"
@@ -7859,7 +7856,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "パッシブスキルLv."
     },
     {
       "id": 1513,
@@ -7997,7 +7994,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "スピンジャンプ後、次の落下攻撃の与ダメージが500.0%アップする。"
+      "desc": "スピンジャンプ後、次の落下攻撃の与ダメージが900.0%アップする。"
     },
     {
       "id": 2002,
@@ -8015,7 +8012,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "SPの累計消費量が50.0に達するごとに、自身の周囲に弾薬パックを1個ドロップする。"
+      "desc": "SPの累計消費量が50.0に達するごとに、自身の周囲に弾薬補給箱を1個ドロップする。"
     },
     {
       "id": 2004,
@@ -9528,10 +9525,15 @@
     {
       "id": 110201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          110201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "フローラの[アンサンブル]が36スタックを超えている時、0.5秒ごとに[シンフォニー]を1スタック獲得する。[シンフォニー]のダメージ効果が命中した時、対象の数が3未満の場合、追加で9コンボポイントを獲得する。[1stルート]の効果で[シンフォニー]を1スタック消費するたびに、代わりに[花のトゲ]を1スタック獲得する。",
+      "desc": "<H>フローラ</>の[アンサンブル]が36スタックを超えている場合、0.5秒ごとに[シンフォニー]を1スタック獲得する。[シンフォニー]のダメージ効果が命中した時、対象が3体未満なら、コンボポイントを追加で9獲得する。<H>1stルート</>の効果が、[シンフォニー]を1スタック消費するごとに[花のトゲ]を1スタック獲得する効果に変化する。",
       "charIds": [
         1102
       ]
@@ -9539,8 +9541,13 @@
     {
       "id": 150201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150203
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>ニフル夫人</>の[百鳥の輪唱]で発動する[月食]と[日食]の効果が、ニヴルヘイムのレクイエムによって強化されるようになる。また、[百鳥の輪唱]が発動するたびに、60%の確率で[葬送]状態中の[月食]または[日食]の発動回数が1回増え、[葬送]の持続時間が0.5秒延長される。",
       "charIds": [
@@ -9550,8 +9557,13 @@
     {
       "id": 150202,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>ニフル夫人</>が[日食]を発動しても、[月食]に切り替わらなくなる。",
       "charIds": [
@@ -9561,8 +9573,13 @@
     {
       "id": 150203,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>ニフル夫人</>の[月食]のダメージが150.0%アップし、[月食]を発動しても[日食]に切り替わらなくなる。",
       "charIds": [
@@ -9584,13 +9601,19 @@
     {
       "id": 180101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180101,
+          180112
+        ]
+      },
       "activateSkills": {
         "180101": 180112
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "「あるうららかな午後のこと」の効果が変化する。遠隔武器の[最大装弾数]の10.0%に相当する弾倉内の弾薬を消費する（上限5発）。前方範囲内の敵に[消費弾薬数×34.0%]の光属性ダメージを与える。このダメージは遠隔武器ダメージとして扱われる。このスキルによる与ダメージが3.0%上昇する（独立乗算）。最大10スタックまで累積可能。その後、[ナイチンゲール]がその場に留まり、0.5秒ごとに上記の効果を繰り返す。スキルボタンを長押しするか、弾倉内の残弾数が0になると終了し、与ダメージ上昇効果がリセットされる。",
+      "desc": "<H>フィーナ</>の[「あるうららかな午後のこと」]の効果が変化する。遠隔武器の[最大弾薬数]の10.0%に相当する弾薬を弾倉から消費し（上限5発）、前方範囲内の敵に[消費量×34.0%]の光属性ダメージを与える。このダメージは遠隔武器ダメージとみなされる。また、このスキルの与ダメージが独立して3.0%アップし、最大10回まで重ねがけできる。その後、[ナイチンゲール]がその場に残り、0.5秒ごとに上記の効果を繰り返す。このスキルを長押しで発動するか、弾倉の残弾数が0になると終了し、与ダメージアップ効果がリセットされる。",
       "charIds": [
         1801
       ]
@@ -9598,13 +9621,19 @@
     {
       "id": 180102,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180102,
+          180123
+        ]
+      },
       "activateSkills": {
         "180102": 180123
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "「にぎやかなお茶会」の効果が強化される。[ナイチンゲール][猟犬][ユニコーン][チョウ]が同時に出現し、自身と味方にそれぞれ対応する4種類の属性の追加ダメージを付与する（単一バフ）。2.0秒ごとに領域内の敵に、各属性の267.0%ダメージを1回ずつ与える。これらは遠隔武器ダメージとして扱われ、「この物語はまだ続く」が1回発動する（解放が必要）。領域の継続中、ダメージを受けてものけ反らなくなる。領域の切り替え効果および「あるうららかな午後のこと」の変化効果は無効になる。",
+      "desc": "<H>フィーナ</>の[にぎやかなお茶会]の効果が強化される。[ナイチンゲール][猟犬][ユニコーン][チョウ]が同時に登場し、自身と味方にそれぞれ対応する4種類の属性の追加ダメージを20.0%付加する（単一の強化効果）。2.0秒ごとに領域内の敵に、各属性のダメージをそれぞれ267.0%ずつ1回与える。このダメージは遠隔武器ダメージとみなされ、[「物語はまだ続く」]が1回発動する（解放が必要）。領域の持続中は、ダメージを受けてものけ反らなくなる。また、領域の切り替え効果と[「あるうららかな午後のこと」]の変化効果は無効になる。",
       "charIds": [
         1801
       ]
@@ -9612,10 +9641,15 @@
     {
       "id": 210101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          210101
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>レベッカ</>の[クラゲ]の攻撃が命中するたびに、30.0%の確率でその対象に追加で12000.0%の召喚物ダメージを1回与える。",
+      "desc": "<H>レベッカ</>の[ミズクラゲ]が攻撃するたびに、30.0%の確率で範囲内の敵に追加で水属性ダメージを1回与える。ダメージ倍率は12000.0%。",
       "charIds": [
         2101
       ]
@@ -9623,8 +9657,13 @@
     {
       "id": 240101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>フーシュ</>の[九針擁護]によるスキル威力アップの上限が撤廃される。",
       "charIds": [
@@ -9634,8 +9673,13 @@
     {
       "id": 240102,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>フーシュ</>が[神の御座す形]を発動しても、他の味方に[九針擁護]を付加しなくなる。代わりに、自身のスキル威力の3.4%に相当する全属性貫通を獲得する。",
       "charIds": [
@@ -9656,9 +9700,14 @@
     {
       "id": 310201,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310202
+        ]
+      },
       "passiveEffectId": 310211,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>ヒルダ</>の[高温につきご注意を]を発動しても、[掃除機]が自身の周囲を回り続けながら[高温洗浄フレイム]を放たなくなる。代わりに、[掃除機]の自動射撃の間隔が0.2、ダメージ倍率が903.6%になる。",
       "charIds": [
@@ -9668,9 +9717,14 @@
     {
       "id": 310202,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310203
+        ]
+      },
       "passiveEffectId": 310212,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>ヒルダ</>の[華麗なる怒り]の持続中、与ダメージが200.0%アップし、遠隔武器の弾倉が空になると自動で装填する。",
       "charIds": [
@@ -9680,13 +9734,19 @@
     {
       "id": 320301,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320302,
+          320312
+        ]
+      },
       "activateSkills": {
         "320302": 320312
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>カーチャ</>の[ネコ顔出撃！]の効果が変化する。小型の[ネコ顔タレット]を生成せず、強化効果も付与しなくなる。代わりに、カーチャ自身が[ネコ顔タレット]を操作して攻撃する。カーチャが操作する[速射モード]、[貫通モード]、[爆撃モード]のダメージ倍率は、小型の[ネコ顔タレット]の元の倍率に対して、それぞれ261.9%、338.4%、422.7%アップする。",
+      "desc": "<H>カーチャ</>の[ネコ顔出撃！]の効果が変化する。[破滅のインスピレーション]を継続的に消費しなくなり、小型の[ネコ顔タレット]も生成せず、強化効果も付与しなくなる。代わりに、カーチャ自身が[ネコ顔タレット]を操作して攻撃する。カーチャが操作する[速射モード]、[貫通モード]、[爆撃モード]のダメージ倍率は、小型の[ネコ顔タレット]の元の倍率に対して、それぞれ261.9%、338.4%、422.7%アップする。",
       "charIds": [
         3203
       ]
@@ -9694,9 +9754,14 @@
     {
       "id": 320302,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320303
+        ]
+      },
       "passiveEffectId": 320311,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>カーチャ</>の[ネコ顔タレット]の効果が強化される。[破滅のインスピレーション]が300.0を超えている場合、[ネコ顔タレット]がダメージを与えると、対象の[火属性の乱調]を1.0スタック消費し、追加で500.0%の火属性チャージダメージを1回与える。",
       "charIds": [
@@ -9706,9 +9771,14 @@
     {
       "id": 420101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          420101
+        ]
+      },
       "passiveEffectId": 420111,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "[流星群]および[星川凋零]の発動時、SPを24.0消費する必要がある。発動後に空中へ戻り、[玉山崩れ]を1回発動したものとみなされる。\nコンボLvSで[星川凋零]を発動すると、与えるダメージが対象の防御を100.0%無視し、すべてのコンボポイントを消費する。",
       "charIds": [

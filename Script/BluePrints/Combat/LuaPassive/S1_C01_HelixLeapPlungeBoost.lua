@@ -1,111 +1,99 @@
 local M = {}
-local DEFAULT_TAG = "HelixLeapPlungeBoost"
+local DEFAULT_BUFF_ID = 9001
+local DEFAULT_DURATION = 20
+local DEFAULT_RATE_ADD = 9
 
 local function GetVar(self, Name, Default)
-  local Val = self[Name]
-  if nil == Val then
+  local Value
+  if self then
+    Value = self[Name]
+    if nil == Value then
+      local Vars = self.Vars
+      Value = Vars and Vars[Name]
+    end
+  end
+  if nil == Value then
     return Default
   end
-  return Val
+  local Num = tonumber(Value)
+  if nil == Num then
+    return Default
+  end
+  return Num
 end
 
-local function GetAttrTag(self)
-  local Tag = GetVar(self, "AttrTag", DEFAULT_TAG)
-  if nil == Tag or "" == Tag then
-    return DEFAULT_TAG
+local function GetBuffId(self)
+  local BuffId = GetVar(self, "BuffId", DEFAULT_BUFF_ID)
+  if nil == BuffId then
+    return DEFAULT_BUFF_ID
   end
-  return Tag
+  return math.floor(BuffId + 0.5)
+end
+
+local function GetDuration(self)
+  local Duration = GetVar(self, "Duration", DEFAULT_DURATION)
+  if nil == Duration or Duration <= 0 then
+    return DEFAULT_DURATION
+  end
+  return Duration
 end
 
 local function IsFallAttack(Skill)
   if not Skill then
     return false
   end
-  local SkillType = Skill:GetSkillType()
-  return SkillType == UE.ESkillType.FallAttack
+  return Skill:GetSkillType() == UE.ESkillType.FallAttack
 end
 
-local function ApplyRate(Character, Tag, Value)
-  if not Character then
-    return
+local function GetBuffNum(Target, BuffId)
+  if not (Target and BuffId) or BuffId <= 0 then
+    return 0
   end
-  Character:SetAddAttr("FallAttackRate", Tag, Value)
+  local Num = UE4.UBattleFunctionLibrary.GetBuffNumById(Target, BuffId)
+  if not Num then
+    return 0
+  end
+  return Num
 end
 
 function M:BeginPlay()
-  self.bPendingPlungeBoost = false
-  self.bPlungeBoostApplied = false
-  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] BeginPlay PassiveEffectId=%d", self.PassiveEffectId))
+  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] BeginPlay PassiveEffectId=%s BuffId=%s Duration=%.1f RateAdd=%.2f", tostring(self.PassiveEffectId), tostring(GetBuffId(self)), GetDuration(self), GetVar(self, "FallAttackRateAdd", DEFAULT_RATE_ADD)))
 end
 
 function M:QuitBulletJump(Character)
-  if not Character then
+  local Owner = self and self.PassiveOwner or Character
+  if not Owner then
     return
   end
-  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] QuitBulletJump 已攒加成 角色=%s 原有待用=%s", Character:GetName(), self.bPendingPlungeBoost and "是" or "否"))
-  self.bPendingPlungeBoost = true
-end
-
-function M:BeforeSkill(Character, Skill)
-  local bFallAttack = IsFallAttack(Skill)
-  if not bFallAttack then
+  if not IsAuthority(Owner) then
     return
   end
-  if not self.bPendingPlungeBoost then
-    DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] BeforeSkill 下落攻击但无待用加成（未先螺旋飞跃）角色=%s", Character and Character:GetName() or "nil"))
+  local BuffId = GetBuffId(self)
+  if BuffId <= 0 then
     return
   end
-  local RateAdd = GetVar(self, "FallAttackRateAdd", 0.3)
-  if nil == RateAdd or RateAdd <= 0 then
-    return
-  end
-  ApplyRate(Character, GetAttrTag(self), RateAdd)
-  self.bPlungeBoostApplied = true
-  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] BeforeSkill 挂上加成 %.3f 角色=%s", RateAdd, Character and Character:GetName() or "nil"))
+  local Duration = GetDuration(self)
+  UE4.UBattleFunctionLibrary.AddBuffToTarget(Owner, Owner, BuffId, Duration, 0, self, 1, self.OwnerSkill)
+  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] QuitBulletJump 已挂 buff %d 时长=%.1f 角色=%s", BuffId, Duration, Owner:GetName()))
 end
 
 function M:InitDamage(Character, Damage, Source, Target)
   if not Character or not Damage then
     return
   end
-  if not self.bPlungeBoostApplied then
-    return
-  end
   if not Damage:HaveDamageTag("FallAttack") then
     return
   end
-  local RateAdd = GetVar(self, "FallAttackRateAdd", 0.3)
+  local BuffId = GetBuffId(self)
+  if GetBuffNum(Character, BuffId) <= 0 then
+    return
+  end
+  local RateAdd = GetVar(self, "FallAttackRateAdd", DEFAULT_RATE_ADD)
   if nil == RateAdd or RateAdd <= 0 then
     return
   end
   Damage:AddGlobalDamageRate(1 + RateAdd, "Normal", false)
-  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] InitDamage 下落攻击倍率 +%.1f%% 已写入伤害 角色=%s", RateAdd * 100, Character and Character:GetName() or "nil"))
-end
-
-function M:AfterSkill(Character, Skill)
-  if not IsFallAttack(Skill) then
-    return
-  end
-  local bRevoked = false
-  if self.bPlungeBoostApplied then
-    ApplyRate(Character, GetAttrTag(self), 0)
-    self.bPlungeBoostApplied = false
-    bRevoked = true
-  end
-  self.bPendingPlungeBoost = false
-  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] AfterSkill 下落攻击结束 本次撤销加成=%s 角色=%s", bRevoked and "是" or "否", Character and Character:GetName() or "nil"))
-end
-
-function M:AfterNotExecuteSkill(Character, Skill)
-  if not self.bPlungeBoostApplied then
-    return
-  end
-  if IsFallAttack(Skill) then
-    ApplyRate(Character, GetAttrTag(self), 0)
-    self.bPlungeBoostApplied = false
-    self.bPendingPlungeBoost = false
-    DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] AfterNotExecuteSkill 技能未执行 撤销加成 角色=%s", Character and Character:GetName() or "nil"))
-  end
+  DebugPrint(string.format("[S1_C01_HelixLeapPlungeBoost] InitDamage 下落攻击倍率 x%.2f 已写入伤害 角色=%s", 1 + RateAdd, Character:GetName()))
 end
 
 return M

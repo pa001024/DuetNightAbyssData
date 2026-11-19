@@ -93,6 +93,9 @@ function Component:OpenDetailPanel(Panel, DetailContext)
   if IsValid(self.BagView) and self.BagView.SaveCurrentFocusedWidget then
     self.BagView:SaveCurrentFocusedWidget()
   end
+  if self.BagView.CloseBagTips then
+    self.BagView:CloseBagTips()
+  end
   local Session, Interaction, Popup = self.SessionId, self.InteractionId
   local Params = {
     ConfigData = {

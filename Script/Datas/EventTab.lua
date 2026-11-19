@@ -1487,7 +1487,7 @@ return ReadOnly("EventTab", {
     EventTabId = 111008,
     EventTabName = "Event_Raid_Title",
     ReddotNode = "Acti_SoloRaid",
-    Sequence = 1613
+    Sequence = 1888
   },
   [121001] = {
     EventId = {121001},
@@ -1532,7 +1532,7 @@ return ReadOnly("EventTab", {
     EventTabId = 121005,
     EventTabName = "UI_AsyncCombat_CombatRoom",
     ReddotNode = "Acti_AsyncCombatTab",
-    Sequence = 1784
+    Sequence = 1884
   },
   [121006] = {
     EventId = {10302105},

@@ -15730,7 +15730,8 @@
             "值": 1,
             "格式": "{%}Ranged Weapon Trigger Probability"
           }
-        ]
+        ],
+        "行为": "被动效果(320302)(BP_Kajia_Passive2)"
       },
       {
         "id": 100004,

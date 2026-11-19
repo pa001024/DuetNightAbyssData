@@ -149,8 +149,7 @@
       "伤害类型": [
         "PhantomAvoid"
       ],
-      "受击类型": "LightHit",
-      "削韧值": 200
+      "受击类型": "LightHit"
     }
   },
   {

@@ -482,7 +482,9 @@ function DNASeasonItemUtils.GetDNASeasonEquipAffixPool(AffixPoolId, ExistingAffi
 end
 
 function DNASeasonItemUtils.CalcDNASeasonEquipCraftCost(CraftType, Times)
-  assert(CommonUtils.HasValue(CommonConst.DNASeasonEquipCraftType, CraftType), "Invalid CraftType = " .. tostring(CraftType) .. " debug.traceback()" .. debug.traceback())
+  if not CommonUtils.HasValue(CommonConst.DNASeasonEquipCraftType, CraftType) then
+    assert(false, "Invalid CraftType = " .. tostring(CraftType) .. " debug.traceback()" .. debug.traceback())
+  end
   local CraftConfig = DataMgr.DNASeasonEquipCraft[CraftType]
   if not CraftConfig then
     return {}

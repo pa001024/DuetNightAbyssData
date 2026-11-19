@@ -7954,23 +7954,19 @@
   },
   {
     "id": 24101,
-    "n": "UI_DNASEASONDUNGEON_TYPE_SURVIVAL",
+    "n": "探险/更多升华经验",
     "t": "SurvivalMini",
     "ts": "Exploration ∞ (II)",
     "lv": 0,
     "rd": 1,
     "desc": "Obtenir le Sérum et poursuivre l’exploration",
     "m": [
-      8001001,
-      8002001,
-      8003001,
-      6001001,
-      6002001,
-      6003001,
       6013001,
-      6004001,
-      6014001,
-      8501002
+      7009001,
+      7014001,
+      7015001,
+      9002001,
+      10001001
     ],
     "spawn": [
       [
@@ -8313,7 +8309,7 @@
   },
   {
     "id": 24102,
-    "n": "UI_DNASEASONDUNGEON_TYPE_DEFENCE",
+    "n": "扼守/更多迷境古币",
     "t": "Defence",
     "ts": "Défense ∞ (I)",
     "lv": 0,
@@ -8321,17 +8317,12 @@
     "waves": 1,
     "desc": "Protéger Luno, l’exploratrice, et vaincre les ennemis",
     "m": [
-      8501002,
-      7001001,
-      7002001,
-      7012001,
-      7003001,
-      7013001,
-      7008001,
       6001001,
-      6011001,
-      6002001,
-      6012001
+      6004001,
+      6017001,
+      7009001,
+      7011001,
+      7013001
     ],
     "spawn": [
       [
@@ -8674,19 +8665,19 @@
   },
   {
     "id": 24103,
-    "n": "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
+    "n": "驱离/更多升华装备",
     "t": "ExtermPro",
     "ts": "Expulsion",
     "lv": 0,
     "rd": 1,
     "desc": "Vainquez les ennemis pour mener à bien l’expulsion",
     "m": [
-      6012001,
-      6013001,
-      7001001,
-      7013001,
-      7012001,
-      7004001
+      6004001,
+      6014001,
+      6015001,
+      7003001,
+      9001001,
+      10005001
     ],
     "spawn": [
       [
@@ -8736,25 +8727,20 @@
   },
   {
     "id": 24104,
-    "n": "UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO",
+    "n": "避险/更多精锻材料",
     "t": "SurvivalMiniPro",
     "ts": "Précaution (I)",
     "lv": 0,
     "rd": 1,
     "desc": "Préparez le Sérum pour accomplir la mission",
     "m": [
-      8501002,
       6004013,
-      8001001,
-      8002001,
-      8003001,
-      6001001,
-      6011001,
-      6002001,
-      6012001,
-      6003001,
-      6013001,
-      6004001
+      6014001,
+      6016001,
+      7002001,
+      7004001,
+      7013001,
+      7018001
     ],
     "spawn": [
       [

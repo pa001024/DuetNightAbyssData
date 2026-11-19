@@ -2,6 +2,7 @@ require("UnLua")
 local EquipItem = require("BluePrints.UI.WBP.DNASeasonEquip.DNASeasonEquipItem")
 local SeasonItemUniversal = require("BluePrints.UI.WBP.DNASeasonEquip.Widget.WBP_Com_Item_Season_Universal_C")
 local SeasonBagCommon = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagCommon")
+local RecycleInput = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagRecycleInput")
 local M = Class({
   "BluePrints.UI.UI_PC.Common.Common_Item.WBP_Com_item_Universal_L_C"
 })
@@ -18,6 +19,14 @@ function M:OnPreviewKeyDown(Geometry, Event)
   end
   if M.Super.OnPreviewKeyDown then
     return M.Super.OnPreviewKeyDown(self, Geometry, Event)
+  end
+  return UE4.UWidgetBlueprintLibrary.Unhandled()
+end
+
+function M:OnKeyUp(Geometry, Event)
+  SeasonItemUniversal.ClearRecycleAcceptOnKeyUp(self, Event)
+  if M.Super.OnKeyUp then
+    return M.Super.OnKeyUp(self, Geometry, Event)
   end
   return UE4.UWidgetBlueprintLibrary.Unhandled()
 end
@@ -278,6 +287,7 @@ function M:ShowDragIconOnly()
 end
 
 function M:InitData(Content)
+  RecycleInput.Cancel(self)
   self.bIsDealWithVirtualAccept = Content and Content.SeasonBagSlot ~= nil
   self:SetDragHighlight(false)
   self:SetDragHover(false)
@@ -535,6 +545,7 @@ function M:OnAddedToFocusPath(InFocusEvent)
 end
 
 function M:OnRemovedFromFocusPath(InFocusEvent)
+  SeasonItemUniversal.ClearRecycleAcceptForItem(self)
   self.IsInFocusPath = false
   self.bVisualHovered = IsVisualHovered(self)
   self:ApplyVisualState(true)
@@ -557,6 +568,7 @@ function M:OnMouseEnter(MyGeometry, MouseEvent)
 end
 
 function M:OnMouseLeave(MouseEvent)
+  RecycleInput.Cancel(self)
   local Bag = BagPanel(self)
   if Bag and Bag.ClearHoveredCell then
     Bag:ClearHoveredCell(self)
@@ -630,6 +642,12 @@ function M:GetTipsMenuAnchor()
   return self.Item and self.Item.ItemDetails_MenuAnchor
 end
 
+function M:OnPreviewMouseButtonDown(MyGeometry, MouseEvent)
+  local Reply = M.Super.OnPreviewMouseButtonDown(self, MyGeometry, MouseEvent)
+  RecycleInput.Start(self, MouseEvent)
+  return Reply
+end
+
 function M:OnMouseButtonDown(MyGeometry, MouseEvent)
   local Bag = BagPanel(self)
   if Bag and Bag.ClearSelectionByPress then
@@ -666,6 +684,9 @@ function M:OnMouseButtonDown(MyGeometry, MouseEvent)
 end
 
 function M:OnMouseButtonUp(MyGeometry, MouseEvent)
+  if UE4.UKismetInputLibrary.PointerEvent_GetEffectingButton(MouseEvent).KeyName == "RightMouseButton" then
+    RecycleInput.Cancel(self)
+  end
   local bGesture = self.bTouchGesture == true
   local bTap = not bGesture and self.bDeferListDrag and not self.bDragStarted and not self.bListScrollGesture and IsValid(UE4.UUserListEntryLibrary.GetOwningListView(self))
   self.bTouchGesture = false
@@ -705,6 +726,7 @@ function M:OnMouseButtonUp(MyGeometry, MouseEvent)
 end
 
 function M:OnMouseCaptureLost()
+  RecycleInput.Cancel(self)
   self.bDeferListDrag = false
   self.bListScrollGesture = false
   self.LastScrollPos = nil
@@ -859,6 +881,16 @@ function M:OnDrop(MyGeometry, PointerEvent, Operation)
   self:SetDragHover(false)
   self.bDragStarted = false
   return true
+end
+
+function M:BP_OnEntryReleased()
+  RecycleInput.Cancel(self)
+  M.Super.BP_OnEntryReleased(self)
+end
+
+function M:Destruct()
+  RecycleInput.Cancel(self)
+  M.Super.Destruct(self)
 end
 
 function M:InitDNASeasonEquip(Avatar, ItemUid, Extra)

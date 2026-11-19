@@ -633,8 +633,8 @@
   },
   {
     "id": 3011104,
-    "name": "UI_WeaponSkin_Name_3011104",
-    "desc": "UI_WeaponSkin_Des_3011104",
+    "name": "德古喵",
+    "desc": "喵呜——砰！",
     "icon": "T_Head_Pistol_Degu",
     "rarity": 5,
     "unlock": "상점을 통해 획득"

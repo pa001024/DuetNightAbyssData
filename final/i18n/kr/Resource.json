@@ -15520,11 +15520,11 @@
     "name": "푸른 하늘의 노래 쿠폰",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
-    "desc": "월석의 싹x1280 이상 상품 구매 시 월석의 싹x300 할인"
+    "desc": "쿠폰 보유 시 할인된 가격으로 푸른 하늘의 노래 시리즈 무기 코스튬을 구매할 수 있다."
   },
   {
     "id": 120009,
-    "name": "RESOURCE_NAME_120009",
+    "name": "汽笛为谁而鸣代金券",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
     "desc": "월석의 싹x480 이상 상품 구매 시 월석의 싹x360 할인"
@@ -27769,7 +27769,7 @@
       "saveOnSeasonEnd": false
     },
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
@@ -27844,7 +27844,7 @@
       "saveOnSeasonEnd": false
     },
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "여정 퀘스트 완료 시 획득"
     ]
@@ -27858,7 +27858,7 @@
       "saveOnSeasonEnd": false
     },
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "승화 장비 분해"
     ]
@@ -27872,7 +27872,7 @@
       "saveOnSeasonEnd": false
     },
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "승화 장비 분해"
     ]
@@ -27886,7 +27886,7 @@
       "saveOnSeasonEnd": false
     },
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "여정 퀘스트 완료 시 획득"
     ]
@@ -27900,7 +27900,7 @@
       "saveOnSeasonEnd": false
     },
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "여정 퀘스트 완료 시 획득"
     ]
@@ -27915,14 +27915,14 @@
       "saveOnSeasonEnd": false
     },
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "여정 퀘스트 완료 시 획득"
     ]
   },
   {
     "id": 7001001,
-    "name": "RESOURCE_NAME_7001001",
+    "name": "宝石碎片",
     "icon": "T_Season_Gem_Piece01",
     "rarity": 1,
     "dnaSeason": {
@@ -27931,81 +27931,81 @@
   },
   {
     "id": 7001002,
-    "name": "RESOURCE_NAME_7001002",
+    "name": "升华装备",
     "icon": "T_Season_General",
     "rarity": 5,
     "access": [
-      "의뢰(「꿈의 세계로」 이벤트)",
+      "의뢰 (「꿈의 세계로」 이벤트)",
       "나선의 아공간 (「꿈의 세계로」 이벤트)",
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
   },
   {
     "id": 7001003,
-    "name": "RESOURCE_NAME_7001003",
+    "name": "蚀刻涡流之戒",
     "icon": "T_Season_DG_0703_06",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001003",
+    "desc": "水属性角色的召唤物造成伤害时，无视目标部分防御。",
     "access": [
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
   },
   {
     "id": 7001004,
-    "name": "RESOURCE_NAME_7001004",
+    "name": "蚀刻烙印之戒",
     "icon": "T_Season_DG_0703_05",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001004",
+    "desc": "火属性角色造成技能伤害时，概率为目标附加火属性弱点（受到的火属性伤害提升），持续一段时间。",
     "access": [
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
   },
   {
     "id": 7001005,
-    "name": "RESOURCE_NAME_7001005",
+    "name": "蚀刻风暴之戒",
     "icon": "T_Season_DG_0703_02",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001005",
+    "desc": "风属性角色造成的武器伤害提高，数值为充盈威力的一定比例。",
     "access": [
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
   },
   {
     "id": 7001006,
-    "name": "RESOURCE_NAME_7001006",
+    "name": "蚀刻轰鸣之戒",
     "icon": "T_Season_DG_0703_04",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001006",
+    "desc": "雷属性角色造成技能伤害时，概率重复此次伤害。",
     "access": [
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
   },
   {
     "id": 7001007,
-    "name": "RESOURCE_NAME_7001007",
+    "name": "蚀刻光耀之戒",
     "icon": "T_Season_DG_0703_03",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001007",
+    "desc": "光属性角色触发紊乱后，造成的技能伤害提高，持续一段时间。",
     "access": [
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
   },
   {
     "id": 7001008,
-    "name": "RESOURCE_NAME_7001008",
+    "name": "蚀刻暗喻之戒",
     "icon": "T_Season_DG_0703_01",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001008",
+    "desc": "暗属性角色造成武器伤害时，概率获得任意属性追伤，持续一段时间，每种属性追伤最多可叠加10次。",
     "access": [
       "악몽의 아공간 (「꿈의 세계로」 이벤트)"
     ]
   },
   {
     "id": 7001101,
-    "name": "RESOURCE_NAME_7001101",
+    "name": "一级红宝石",
     "icon": "T_Season_Gem_Red01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001101",
+    "desc": "镶嵌于头盔或手套时，火属性攻击 +1%。\n镶嵌于护胸或靴子时，最大生命 +12%。\n镶嵌于耳环、项链或戒指时，充盈威力 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28017,10 +28017,10 @@
   },
   {
     "id": 7001102,
-    "name": "RESOURCE_NAME_7001102",
+    "name": "二级红宝石",
     "icon": "T_Season_Gem_Red02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001102",
+    "desc": "镶嵌于头盔或手套时，火属性攻击 +2%。\n镶嵌于护胸或靴子时，最大生命 +24%。\n镶嵌于耳环、项链或戒指时，充盈威力 +30%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28032,10 +28032,10 @@
   },
   {
     "id": 7001103,
-    "name": "RESOURCE_NAME_7001103",
+    "name": "三级红宝石",
     "icon": "T_Season_Gem_Red03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001103",
+    "desc": "镶嵌于头盔或手套时，火属性攻击 +3%。\n镶嵌于护胸或靴子时，最大生命 +36%。\n镶嵌于耳环、项链或戒指时，充盈威力 +45%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28047,10 +28047,10 @@
   },
   {
     "id": 7001104,
-    "name": "RESOURCE_NAME_7001104",
+    "name": "四级红宝石",
     "icon": "T_Season_Gem_Red04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001104",
+    "desc": "镶嵌于头盔或手套时，火属性攻击 +4%。\n镶嵌于护胸或靴子时，最大生命 +48%。\n镶嵌于耳环、项链或戒指时，充盈威力 +60%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28062,10 +28062,10 @@
   },
   {
     "id": 7001105,
-    "name": "RESOURCE_NAME_7001105",
+    "name": "五级红宝石",
     "icon": "T_Season_Gem_Red05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001105",
+    "desc": "镶嵌于头盔或手套时，火属性攻击 +5%。\n镶嵌于护胸或靴子时，最大生命 +60%。\n镶嵌于耳环、项链或戒指时，充盈威力 +75%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28077,10 +28077,10 @@
   },
   {
     "id": 7001201,
-    "name": "RESOURCE_NAME_7001201",
+    "name": "一级蓝宝石",
     "icon": "T_Season_Gem_Blue01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001201",
+    "desc": "镶嵌于头盔或手套时，水属性攻击 +1%。\n镶嵌于护胸或靴子时，每秒生命回复 +12。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28092,10 +28092,10 @@
   },
   {
     "id": 7001202,
-    "name": "RESOURCE_NAME_7001202",
+    "name": "二级蓝宝石",
     "icon": "T_Season_Gem_Blue02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001202",
+    "desc": "镶嵌于头盔或手套时，水属性攻击 +2%。\n镶嵌于护胸或靴子时，每秒生命回复 +24。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28107,10 +28107,10 @@
   },
   {
     "id": 7001203,
-    "name": "RESOURCE_NAME_7001203",
+    "name": "三级蓝宝石",
     "icon": "T_Season_Gem_Blue03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001203",
+    "desc": "镶嵌于头盔或手套时，水属性攻击 +3%。\n镶嵌于护胸或靴子时，每秒生命回复 +36。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28122,10 +28122,10 @@
   },
   {
     "id": 7001204,
-    "name": "RESOURCE_NAME_7001204",
+    "name": "四级蓝宝石",
     "icon": "T_Season_Gem_Blue04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001204",
+    "desc": "镶嵌于头盔或手套时，水属性攻击 +4%。\n镶嵌于护胸或靴子时，每秒生命回复 +48。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28137,10 +28137,10 @@
   },
   {
     "id": 7001205,
-    "name": "RESOURCE_NAME_7001205",
+    "name": "五级蓝宝石",
     "icon": "T_Season_Gem_Blue05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001205",
+    "desc": "镶嵌于头盔或手套时，水属性攻击 +5%。\n镶嵌于护胸或靴子时，每秒生命回复 +60。\n镶嵌于耳环、项链或戒指时，召唤物伤害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28152,10 +28152,10 @@
   },
   {
     "id": 7001301,
-    "name": "RESOURCE_NAME_7001301",
+    "name": "一级绿宝石",
     "icon": "T_Season_Gem_Green01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001301",
+    "desc": "镶嵌于头盔或手套时，风属性攻击 +1%。\n镶嵌于护胸或靴子时，神智自然回复速度 +1。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28167,10 +28167,10 @@
   },
   {
     "id": 7001302,
-    "name": "RESOURCE_NAME_7001302",
+    "name": "二级绿宝石",
     "icon": "T_Season_Gem_Green02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001302",
+    "desc": "镶嵌于头盔或手套时，风属性攻击 +2%。\n镶嵌于护胸或靴子时，神智自然回复速度 +2。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28182,10 +28182,10 @@
   },
   {
     "id": 7001303,
-    "name": "RESOURCE_NAME_7001303",
+    "name": "三级绿宝石",
     "icon": "T_Season_Gem_Green03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001303",
+    "desc": "镶嵌于头盔或手套时，风属性攻击 +3%。\n镶嵌于护胸或靴子时，神智自然回复速度 +3。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28197,10 +28197,10 @@
   },
   {
     "id": 7001304,
-    "name": "RESOURCE_NAME_7001304",
+    "name": "四级绿宝石",
     "icon": "T_Season_Gem_Green04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001304",
+    "desc": "镶嵌于头盔或手套时，风属性攻击 +4%。\n镶嵌于护胸或靴子时，神智自然回复速度 +4。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28212,10 +28212,10 @@
   },
   {
     "id": 7001305,
-    "name": "RESOURCE_NAME_7001305",
+    "name": "五级绿宝石",
     "icon": "T_Season_Gem_Green05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001305",
+    "desc": "镶嵌于头盔或手套时，风属性攻击 +5%。\n镶嵌于护胸或靴子时，神智自然回复速度 +5。\n镶嵌于耳环、项链或戒指时，远程武器伤害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28227,10 +28227,10 @@
   },
   {
     "id": 7001401,
-    "name": "RESOURCE_NAME_7001401",
+    "name": "一级紫宝石",
     "icon": "T_Season_Gem_Purple01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001401",
+    "desc": "镶嵌于头盔或手套时，雷属性攻击 +1%。\n镶嵌于护胸或靴子时，最大护盾 +12%。\n镶嵌于耳环、项链或戒指时，技能伤害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28242,10 +28242,10 @@
   },
   {
     "id": 7001402,
-    "name": "RESOURCE_NAME_7001402",
+    "name": "二级紫宝石",
     "icon": "T_Season_Gem_Purple02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001402",
+    "desc": "镶嵌于头盔或手套时，雷属性攻击 +2%。\n镶嵌于护胸或靴子时，最大护盾 +24%。\n镶嵌于耳环、项链或戒指时，技能伤害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28257,10 +28257,10 @@
   },
   {
     "id": 7001403,
-    "name": "RESOURCE_NAME_7001403",
+    "name": "三级紫宝石",
     "icon": "T_Season_Gem_Purple03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001403",
+    "desc": "镶嵌于头盔或手套时，雷属性攻击 +3%。\n镶嵌于护胸或靴子时，最大护盾 +36%。\n镶嵌于耳环、项链或戒指时，技能伤害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28272,10 +28272,10 @@
   },
   {
     "id": 7001404,
-    "name": "RESOURCE_NAME_7001404",
+    "name": "四级紫宝石",
     "icon": "T_Season_Gem_Purple04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001404",
+    "desc": "镶嵌于头盔或手套时，雷属性攻击 +4%。\n镶嵌于护胸或靴子时，最大护盾 +48%。\n镶嵌于耳环、项链或戒指时，技能伤害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28287,10 +28287,10 @@
   },
   {
     "id": 7001405,
-    "name": "RESOURCE_NAME_7001405",
+    "name": "五级紫宝石",
     "icon": "T_Season_Gem_Purple05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001405",
+    "desc": "镶嵌于头盔或手套时，雷属性攻击 +5%。\n镶嵌于护胸或靴子时，最大护盾 +60%。\n镶嵌于耳环、项链或戒指时，技能伤害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28302,10 +28302,10 @@
   },
   {
     "id": 7001501,
-    "name": "RESOURCE_NAME_7001501",
+    "name": "一级黄宝石",
     "icon": "T_Season_Gem_Yellow01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001501",
+    "desc": "镶嵌于头盔或手套时，光属性攻击 +1%。\n镶嵌于护胸或靴子时，防御 +12%。\n镶嵌于耳环、项链或戒指时，技能威力 +8%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28317,10 +28317,10 @@
   },
   {
     "id": 7001502,
-    "name": "RESOURCE_NAME_7001502",
+    "name": "二级黄宝石",
     "icon": "T_Season_Gem_Yellow02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001502",
+    "desc": "镶嵌于头盔或手套时，光属性攻击 +2%。\n镶嵌于护胸或靴子时，防御 +24%。\n镶嵌于耳环、项链或戒指时，技能威力 +16%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28332,10 +28332,10 @@
   },
   {
     "id": 7001503,
-    "name": "RESOURCE_NAME_7001503",
+    "name": "三级黄宝石",
     "icon": "T_Season_Gem_Yellow03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001503",
+    "desc": "镶嵌于头盔或手套时，光属性攻击 +3%。\n镶嵌于护胸或靴子时，防御 +36%。\n镶嵌于耳环、项链或戒指时，技能威力 +24%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28347,10 +28347,10 @@
   },
   {
     "id": 7001504,
-    "name": "RESOURCE_NAME_7001504",
+    "name": "四级黄宝石",
     "icon": "T_Season_Gem_Yellow04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001504",
+    "desc": "镶嵌于头盔或手套时，光属性攻击 +4%。\n镶嵌于护胸或靴子时，防御 +48%。\n镶嵌于耳环、项链或戒指时，技能威力 +32%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28362,10 +28362,10 @@
   },
   {
     "id": 7001505,
-    "name": "RESOURCE_NAME_7001505",
+    "name": "五级黄宝石",
     "icon": "T_Season_Gem_Yellow05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001505",
+    "desc": "镶嵌于头盔或手套时，光属性攻击 +5%。\n镶嵌于护胸或靴子时，防御 +60%。\n镶嵌于耳环、项链或戒指时，技能威力 +40%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28377,10 +28377,10 @@
   },
   {
     "id": 7001601,
-    "name": "RESOURCE_NAME_7001601",
+    "name": "一级黑宝石",
     "icon": "T_Season_Gem_Black01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001601",
+    "desc": "镶嵌于头盔或手套时，暗属性攻击 +1%。\n镶嵌于护胸或靴子时，最大神智 +12%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28392,10 +28392,10 @@
   },
   {
     "id": 7001602,
-    "name": "RESOURCE_NAME_7001602",
+    "name": "二级黑宝石",
     "icon": "T_Season_Gem_Black02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001602",
+    "desc": "镶嵌于头盔或手套时，暗属性攻击 +2%。\n镶嵌于护胸或靴子时，最大神智 +24%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28407,10 +28407,10 @@
   },
   {
     "id": 7001603,
-    "name": "RESOURCE_NAME_7001603",
+    "name": "三级黑宝石",
     "icon": "T_Season_Gem_Black03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001603",
+    "desc": "镶嵌于头盔或手套时，暗属性攻击 +3%。\n镶嵌于护胸或靴子时，最大神智 +36%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28422,10 +28422,10 @@
   },
   {
     "id": 7001604,
-    "name": "RESOURCE_NAME_7001604",
+    "name": "四级黑宝石",
     "icon": "T_Season_Gem_Black04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001604",
+    "desc": "镶嵌于头盔或手套时，暗属性攻击 +4%。\n镶嵌于护胸或靴子时，最大神智 +48%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28437,10 +28437,10 @@
   },
   {
     "id": 7001605,
-    "name": "RESOURCE_NAME_7001605",
+    "name": "五级黑宝石",
     "icon": "T_Season_Gem_Black05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001605",
+    "desc": "镶嵌于头盔或手套时，暗属性攻击 +5%。\n镶嵌于护胸或靴子时，最大神智 +60%。\n镶嵌于耳环、项链或戒指时，近战武器伤害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,

@@ -15520,11 +15520,11 @@
     "name": "碧霄吟代金券",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
-    "desc": "商品滿1280月石晶胚減300月石晶胚"
+    "desc": "持有此券，即可以優惠的價格，購買碧霄吟系列的武器形象。"
   },
   {
     "id": 120009,
-    "name": "RESOURCE_NAME_120009",
+    "name": "汽笛為誰而鳴代金券",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
     "desc": "商品滿480月石晶胚減360月石晶胚"
@@ -27922,7 +27922,7 @@
   },
   {
     "id": 7001001,
-    "name": "RESOURCE_NAME_7001001",
+    "name": "寶石碎片",
     "icon": "T_Season_Gem_Piece01",
     "rarity": 1,
     "dnaSeason": {
@@ -27931,7 +27931,7 @@
   },
   {
     "id": 7001002,
-    "name": "RESOURCE_NAME_7001002",
+    "name": "升华装备",
     "icon": "T_Season_General",
     "rarity": 5,
     "access": [
@@ -27942,70 +27942,70 @@
   },
   {
     "id": 7001003,
-    "name": "RESOURCE_NAME_7001003",
+    "name": "蝕刻渦流之戒",
     "icon": "T_Season_DG_0703_06",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001003",
+    "desc": "水屬性角色的召喚物造成傷害時，無視目標部分防禦。",
     "access": [
       "夢魘迷境（「步入夢鄉」活動）"
     ]
   },
   {
     "id": 7001004,
-    "name": "RESOURCE_NAME_7001004",
+    "name": "蝕刻烙印之戒",
     "icon": "T_Season_DG_0703_05",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001004",
+    "desc": "火屬性角色造成技能傷害時，概率為目標附加火弱，持續一段時間。",
     "access": [
       "夢魘迷境（「步入夢鄉」活動）"
     ]
   },
   {
     "id": 7001005,
-    "name": "RESOURCE_NAME_7001005",
+    "name": "蝕刻風暴之戒",
     "icon": "T_Season_DG_0703_02",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001005",
+    "desc": "風屬性角色造成的武器傷害提高，數值為充盈威力的一定比例。",
     "access": [
       "夢魘迷境（「步入夢鄉」活動）"
     ]
   },
   {
     "id": 7001006,
-    "name": "RESOURCE_NAME_7001006",
+    "name": "蝕刻轟鳴之戒",
     "icon": "T_Season_DG_0703_04",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001006",
+    "desc": "雷屬性角色造成技能傷害時，概率重複此次傷害。",
     "access": [
       "夢魘迷境（「步入夢鄉」活動）"
     ]
   },
   {
     "id": 7001007,
-    "name": "RESOURCE_NAME_7001007",
+    "name": "蝕刻光耀之戒",
     "icon": "T_Season_DG_0703_03",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001007",
+    "desc": "光屬性角色觸發紊亂後，造成的技能傷害提高，持續一段時間。",
     "access": [
       "夢魘迷境（「步入夢鄉」活動）"
     ]
   },
   {
     "id": 7001008,
-    "name": "RESOURCE_NAME_7001008",
+    "name": "蝕刻暗喻之戒",
     "icon": "T_Season_DG_0703_01",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001008",
+    "desc": "暗屬性角色造成武器傷害時，概率獲得任意屬性追傷，持續一段時間，每種屬性追傷最多可疊加10次。",
     "access": [
       "夢魘迷境（「步入夢鄉」活動）"
     ]
   },
   {
     "id": 7001101,
-    "name": "RESOURCE_NAME_7001101",
+    "name": "一級紅寶石",
     "icon": "T_Season_Gem_Red01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001101",
+    "desc": "鑲嵌於頭盔或手套時，火屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大生命 +12%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28017,10 +28017,10 @@
   },
   {
     "id": 7001102,
-    "name": "RESOURCE_NAME_7001102",
+    "name": "二級紅寶石",
     "icon": "T_Season_Gem_Red02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001102",
+    "desc": "鑲嵌於頭盔或手套時，火屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大生命 +24%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +30%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28032,10 +28032,10 @@
   },
   {
     "id": 7001103,
-    "name": "RESOURCE_NAME_7001103",
+    "name": "三級紅寶石",
     "icon": "T_Season_Gem_Red03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001103",
+    "desc": "鑲嵌於頭盔或手套時，火屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大生命 +36%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +45%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28047,10 +28047,10 @@
   },
   {
     "id": 7001104,
-    "name": "RESOURCE_NAME_7001104",
+    "name": "四級紅寶石",
     "icon": "T_Season_Gem_Red04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001104",
+    "desc": "鑲嵌於頭盔或手套時，火屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大生命 +48%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +60%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28062,10 +28062,10 @@
   },
   {
     "id": 7001105,
-    "name": "RESOURCE_NAME_7001105",
+    "name": "五級紅寶石",
     "icon": "T_Season_Gem_Red05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001105",
+    "desc": "鑲嵌於頭盔或手套時，火屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大生命 +60%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +75%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28077,10 +28077,10 @@
   },
   {
     "id": 7001201,
-    "name": "RESOURCE_NAME_7001201",
+    "name": "一級藍寶石",
     "icon": "T_Season_Gem_Blue01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001201",
+    "desc": "鑲嵌於頭盔或手套時，水屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，每秒生命回復 +12。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28092,10 +28092,10 @@
   },
   {
     "id": 7001202,
-    "name": "RESOURCE_NAME_7001202",
+    "name": "二級藍寶石",
     "icon": "T_Season_Gem_Blue02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001202",
+    "desc": "鑲嵌於頭盔或手套時，水屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，每秒生命回復 +24。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28107,10 +28107,10 @@
   },
   {
     "id": 7001203,
-    "name": "RESOURCE_NAME_7001203",
+    "name": "三級藍寶石",
     "icon": "T_Season_Gem_Blue03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001203",
+    "desc": "鑲嵌於頭盔或手套時，水屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，每秒生命回復 +36。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28122,10 +28122,10 @@
   },
   {
     "id": 7001204,
-    "name": "RESOURCE_NAME_7001204",
+    "name": "四級藍寶石",
     "icon": "T_Season_Gem_Blue04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001204",
+    "desc": "鑲嵌於頭盔或手套時，水屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，每秒生命回復 +48。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28137,10 +28137,10 @@
   },
   {
     "id": 7001205,
-    "name": "RESOURCE_NAME_7001205",
+    "name": "五級藍寶石",
     "icon": "T_Season_Gem_Blue05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001205",
+    "desc": "鑲嵌於頭盔或手套時，水屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，每秒生命回復 +60。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28152,10 +28152,10 @@
   },
   {
     "id": 7001301,
-    "name": "RESOURCE_NAME_7001301",
+    "name": "一級綠寶石",
     "icon": "T_Season_Gem_Green01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001301",
+    "desc": "鑲嵌於頭盔或手套時，風屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +1。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28167,10 +28167,10 @@
   },
   {
     "id": 7001302,
-    "name": "RESOURCE_NAME_7001302",
+    "name": "二級綠寶石",
     "icon": "T_Season_Gem_Green02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001302",
+    "desc": "鑲嵌於頭盔或手套時，風屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +2。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28182,10 +28182,10 @@
   },
   {
     "id": 7001303,
-    "name": "RESOURCE_NAME_7001303",
+    "name": "三級綠寶石",
     "icon": "T_Season_Gem_Green03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001303",
+    "desc": "鑲嵌於頭盔或手套時，風屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +3。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28197,10 +28197,10 @@
   },
   {
     "id": 7001304,
-    "name": "RESOURCE_NAME_7001304",
+    "name": "四級綠寶石",
     "icon": "T_Season_Gem_Green04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001304",
+    "desc": "鑲嵌於頭盔或手套時，風屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +4。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28212,10 +28212,10 @@
   },
   {
     "id": 7001305,
-    "name": "RESOURCE_NAME_7001305",
+    "name": "五級綠寶石",
     "icon": "T_Season_Gem_Green05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001305",
+    "desc": "鑲嵌於頭盔或手套時，風屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +5。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28227,10 +28227,10 @@
   },
   {
     "id": 7001401,
-    "name": "RESOURCE_NAME_7001401",
+    "name": "一級紫寶石",
     "icon": "T_Season_Gem_Purple01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001401",
+    "desc": "鑲嵌於頭盔或手套時，雷屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大護盾 +12%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28242,10 +28242,10 @@
   },
   {
     "id": 7001402,
-    "name": "RESOURCE_NAME_7001402",
+    "name": "二級紫寶石",
     "icon": "T_Season_Gem_Purple02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001402",
+    "desc": "鑲嵌於頭盔或手套時，雷屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大護盾 +24%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28257,10 +28257,10 @@
   },
   {
     "id": 7001403,
-    "name": "RESOURCE_NAME_7001403",
+    "name": "三級紫寶石",
     "icon": "T_Season_Gem_Purple03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001403",
+    "desc": "鑲嵌於頭盔或手套時，雷屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大護盾 +36%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28272,10 +28272,10 @@
   },
   {
     "id": 7001404,
-    "name": "RESOURCE_NAME_7001404",
+    "name": "四級紫寶石",
     "icon": "T_Season_Gem_Purple04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001404",
+    "desc": "鑲嵌於頭盔或手套時，雷屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大護盾 +48%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28287,10 +28287,10 @@
   },
   {
     "id": 7001405,
-    "name": "RESOURCE_NAME_7001405",
+    "name": "五級紫寶石",
     "icon": "T_Season_Gem_Purple05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001405",
+    "desc": "鑲嵌於頭盔或手套時，雷屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大護盾 +60%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28302,10 +28302,10 @@
   },
   {
     "id": 7001501,
-    "name": "RESOURCE_NAME_7001501",
+    "name": "一級黃寶石",
     "icon": "T_Season_Gem_Yellow01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001501",
+    "desc": "鑲嵌於頭盔或手套時，光屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，防禦 +12%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +8%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28317,10 +28317,10 @@
   },
   {
     "id": 7001502,
-    "name": "RESOURCE_NAME_7001502",
+    "name": "二級黃寶石",
     "icon": "T_Season_Gem_Yellow02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001502",
+    "desc": "鑲嵌於頭盔或手套時，光屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，防禦 +24%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +16%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28332,10 +28332,10 @@
   },
   {
     "id": 7001503,
-    "name": "RESOURCE_NAME_7001503",
+    "name": "三級黃寶石",
     "icon": "T_Season_Gem_Yellow03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001503",
+    "desc": "鑲嵌於頭盔或手套時，光屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，防禦 +36%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +24%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28347,10 +28347,10 @@
   },
   {
     "id": 7001504,
-    "name": "RESOURCE_NAME_7001504",
+    "name": "四級黃寶石",
     "icon": "T_Season_Gem_Yellow04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001504",
+    "desc": "鑲嵌於頭盔或手套時，光屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，防禦 +48%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +32%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28362,10 +28362,10 @@
   },
   {
     "id": 7001505,
-    "name": "RESOURCE_NAME_7001505",
+    "name": "五級黃寶石",
     "icon": "T_Season_Gem_Yellow05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001505",
+    "desc": "鑲嵌於頭盔或手套時，光屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，防禦 +60%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +40%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28377,10 +28377,10 @@
   },
   {
     "id": 7001601,
-    "name": "RESOURCE_NAME_7001601",
+    "name": "一級黑寶石",
     "icon": "T_Season_Gem_Black01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001601",
+    "desc": "鑲嵌於頭盔或手套時，暗屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大神智 +12%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28392,10 +28392,10 @@
   },
   {
     "id": 7001602,
-    "name": "RESOURCE_NAME_7001602",
+    "name": "二級黑寶石",
     "icon": "T_Season_Gem_Black02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001602",
+    "desc": "鑲嵌於頭盔或手套時，暗屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大神智 +24%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28407,10 +28407,10 @@
   },
   {
     "id": 7001603,
-    "name": "RESOURCE_NAME_7001603",
+    "name": "三級黑寶石",
     "icon": "T_Season_Gem_Black03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001603",
+    "desc": "鑲嵌於頭盔或手套時，暗屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大神智 +36%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28422,10 +28422,10 @@
   },
   {
     "id": 7001604,
-    "name": "RESOURCE_NAME_7001604",
+    "name": "四級黑寶石",
     "icon": "T_Season_Gem_Black04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001604",
+    "desc": "鑲嵌於頭盔或手套時，暗屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大神智 +48%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28437,10 +28437,10 @@
   },
   {
     "id": 7001605,
-    "name": "RESOURCE_NAME_7001605",
+    "name": "五級黑寶石",
     "icon": "T_Season_Gem_Black05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001605",
+    "desc": "鑲嵌於頭盔或手套時，暗屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大神智 +60%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,

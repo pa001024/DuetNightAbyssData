@@ -193,7 +193,7 @@
   },
   {
     "id": 10034,
-    "name": "Portrait : Katya",
+    "name": "Portrait : Ingénieure fantasque",
     "desc": "Permet de remplacer l’icône d’avatar par celle de Katya.",
     "icon": "T_Head_Kajia"
   },
@@ -295,19 +295,19 @@
   },
   {
     "id": 20017,
-    "name": "Portrait : Katya – Tenue d’apparat",
+    "name": "Portrait : Ingénieure fantasque – Ange",
     "desc": "Utilisable comme avatar.",
     "icon": "T_Head_Kajia01"
   },
   {
     "id": 20018,
-    "name": "UI_PlayerHead_Name_20018",
+    "name": "Portrait : Apothicaire de Huaxu – Lueur lunaire",
     "desc": "Utilisable comme avatar.",
     "icon": "T_Head_Baiheng02"
   },
   {
     "id": 20019,
-    "name": "UI_PlayerHead_Name_20019",
+    "name": "Portrait : La servante parfaite – Lueur lunaire",
     "desc": "Utilisable comme avatar.",
     "icon": "T_Head_Xier02"
   },
@@ -1459,7 +1459,7 @@
   },
   {
     "id": 30192,
-    "name": "Regard félin",
+    "name": "Frimousse féline rose",
     "desc": "Utilisable comme avatar.",
     "icon": "T_Head_Art_0044"
   },

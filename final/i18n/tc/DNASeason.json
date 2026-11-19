@@ -18,7 +18,7 @@
           "quests": [
             {
               "id": 1020060101,
-              "desc": "Event_TargetDes_1020060101",
+              "desc": "同時裝備<H>4</>件<H>藍色</>或以上品質的升華裝備",
               "target": 1,
               "targetIds": [
                 1020060028
@@ -30,7 +30,7 @@
             },
             {
               "id": 1020060102,
-              "desc": "Event_TargetDes_1020060102",
+              "desc": "在<H>「簡單Ⅰ」</>或以上難度下完成<H>5</>次「驅離」或「避險」委託",
               "target": 5,
               "targetIds": [
                 1020060001
@@ -42,7 +42,7 @@
             },
             {
               "id": 1020060103,
-              "desc": "Event_TargetDes_1020060103",
+              "desc": "升華等級達到<H>20</>級",
               "target": 1,
               "targetIds": [
                 1020060006
@@ -53,7 +53,7 @@
             },
             {
               "id": 1020060104,
-              "desc": "Event_TargetDes_1020060104",
+              "desc": "分解<H>20</>件<H>藍色</>或以上品質的升華裝備",
               "target": 20,
               "targetIds": [
                 1020060011
@@ -65,7 +65,7 @@
             },
             {
               "id": 1020060105,
-              "desc": "Event_TargetDes_1020060105",
+              "desc": "為<H>藍色</>及以上品質的升華裝備鑲嵌<H>1</>顆寶石",
               "target": 1,
               "targetIds": [
                 1020060013
@@ -77,7 +77,7 @@
             },
             {
               "id": 1020060106,
-              "desc": "Event_TargetDes_1020060106",
+              "desc": "將<H>1</>件升華裝備<H>精鍛</>至<H>1</>級",
               "target": 1,
               "targetIds": [
                 1020060016
@@ -89,7 +89,7 @@
             },
             {
               "id": 1020060107,
-              "desc": "Event_TargetDes_1020060107",
+              "desc": "通關「豐饒的迷境」<H>30</>層",
               "target": 1,
               "targetIds": [
                 1020060018
@@ -101,7 +101,7 @@
             },
             {
               "id": 1020060108,
-              "desc": "Event_TargetDes_1020060108",
+              "desc": "累計消耗<H>4</>份旅程記錄，提升旅程增益",
               "target": 4,
               "targetIds": [
                 1020060044
@@ -119,7 +119,7 @@
           "quests": [
             {
               "id": 1020060201,
-              "desc": "Event_TargetDes_1020060201",
+              "desc": "在夢魘迷境中擊敗<H>「困難Ⅱ」</>或以上難度的<H>煉火的典獄長</>",
               "target": 1,
               "targetIds": [
                 1020060033
@@ -131,7 +131,7 @@
             },
             {
               "id": 1020060202,
-              "desc": "Event_TargetDes_1020060202",
+              "desc": "在<H>「普通Ⅰ」</>或以上難度下完成<H>5</>次「驅離」或「避險」委託",
               "target": 5,
               "targetIds": [
                 1020060002
@@ -143,7 +143,7 @@
             },
             {
               "id": 1020060203,
-              "desc": "Event_TargetDes_1020060203",
+              "desc": "獲得<H>3</>顆任意<H>二級</>寶石",
               "target": 3,
               "targetIds": [
                 1020060040
@@ -155,7 +155,7 @@
             },
             {
               "id": 1020060204,
-              "desc": "Event_TargetDes_1020060204",
+              "desc": "升華等級達到<H>60</>級",
               "target": 1,
               "targetIds": [
                 1020060007
@@ -166,7 +166,7 @@
             },
             {
               "id": 1020060205,
-              "desc": "Event_TargetDes_1020060205",
+              "desc": "在夢魘迷境中擊敗<H>「困難Ⅰ」</>或以上難度的<H>西比爾</>",
               "target": 1,
               "targetIds": [
                 1020060032
@@ -178,7 +178,7 @@
             },
             {
               "id": 1020060206,
-              "desc": "Event_TargetDes_1020060206",
+              "desc": "通關「豐饒的迷境」<H>60</>層",
               "target": 1,
               "targetIds": [
                 1020060019
@@ -190,7 +190,7 @@
             },
             {
               "id": 1020060207,
-              "desc": "Event_TargetDes_1020060207",
+              "desc": "同時裝備<H>7</>件<H>藍色</>或以上品質的升華裝備",
               "target": 1,
               "targetIds": [
                 1020060029
@@ -202,7 +202,7 @@
             },
             {
               "id": 1020060208,
-              "desc": "Event_TargetDes_1020060208",
+              "desc": "分解<H>60</>件<H>藍色</>或以上品質的升華裝備",
               "target": 60,
               "targetIds": [
                 1020060011
@@ -214,7 +214,7 @@
             },
             {
               "id": 1020060209,
-              "desc": "Event_TargetDes_1020060209",
+              "desc": "鑲嵌<H>3</>顆寶石",
               "target": 3,
               "targetIds": [
                 1020060013
@@ -226,7 +226,7 @@
             },
             {
               "id": 1020060210,
-              "desc": "Event_TargetDes_1020060210",
+              "desc": "淬鍊<H>1</>次升華裝備",
               "target": 1,
               "targetIds": [
                 1020060024
@@ -238,7 +238,7 @@
             },
             {
               "id": 1020060211,
-              "desc": "Event_TargetDes_1020060211",
+              "desc": "附魔<H>2</>次升華裝備",
               "target": 2,
               "targetIds": [
                 1020060026
@@ -250,7 +250,7 @@
             },
             {
               "id": 1020060212,
-              "desc": "Event_TargetDes_1020060212",
+              "desc": "累計消耗<H>8</>份旅程記錄，提升旅程增益",
               "target": 8,
               "targetIds": [
                 1020060045
@@ -268,7 +268,7 @@
           "quests": [
             {
               "id": 1020060301,
-              "desc": "Event_TargetDes_1020060301",
+              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅲ」</>或以上難度的<H>雪國的野獸</>",
               "target": 1,
               "targetIds": [
                 1020060035
@@ -280,7 +280,7 @@
             },
             {
               "id": 1020060302,
-              "desc": "Event_TargetDes_1020060302",
+              "desc": "在<H>「困難Ⅰ」</>或以上難度下完成<H>10</>次「驅離」或「避險」委託",
               "target": 10,
               "targetIds": [
                 1020060003
@@ -292,7 +292,7 @@
             },
             {
               "id": 1020060303,
-              "desc": "Event_TargetDes_1020060303",
+              "desc": "獲得<H>3</>顆任意<H>三級</>寶石",
               "target": 3,
               "targetIds": [
                 1020060041
@@ -304,7 +304,7 @@
             },
             {
               "id": 1020060304,
-              "desc": "Event_TargetDes_1020060304",
+              "desc": "升華等級達到<H>75</>級",
               "target": 1,
               "targetIds": [
                 1020060008
@@ -315,7 +315,7 @@
             },
             {
               "id": 1020060305,
-              "desc": "Event_TargetDes_1020060305",
+              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅱ」</>或以上難度的<H>羽化者</>",
               "target": 1,
               "targetIds": [
                 1020060034
@@ -327,7 +327,7 @@
             },
             {
               "id": 1020060306,
-              "desc": "Event_TargetDes_1020060306",
+              "desc": "同時裝備<H>7</>件<H>金色</>或以上品質的升華裝備",
               "target": 1,
               "targetIds": [
                 1020060030
@@ -339,7 +339,7 @@
             },
             {
               "id": 1020060307,
-              "desc": "Event_TargetDes_1020060307",
+              "desc": "將<H>5</>件升華裝備<H>精鍛</>至<H>5</>級",
               "target": 5,
               "targetIds": [
                 1020060017
@@ -351,7 +351,7 @@
             },
             {
               "id": 1020060308,
-              "desc": "Event_TargetDes_1020060308",
+              "desc": "淬鍊<H>2</>次<H>金色</>或以上品質的升華裝備",
               "target": 2,
               "targetIds": [
                 1020060025
@@ -363,7 +363,7 @@
             },
             {
               "id": 1020060309,
-              "desc": "Event_TargetDes_1020060309",
+              "desc": "附魔<H>4</>次<H>金色</>或以上品質的升華裝備",
               "target": 4,
               "targetIds": [
                 1020060027
@@ -375,7 +375,7 @@
             },
             {
               "id": 1020060310,
-              "desc": "Event_TargetDes_1020060310",
+              "desc": "為<H>金色</>及以上品質的升華裝備鑲嵌<H>6</>顆<H>二級</>或以上等級的寶石",
               "target": 6,
               "targetIds": [
                 1020060014
@@ -387,7 +387,7 @@
             },
             {
               "id": 1020060311,
-              "desc": "Event_TargetDes_1020060311",
+              "desc": "通關「豐饒的迷境」<H>100</>層",
               "target": 1,
               "targetIds": [
                 1020060020
@@ -399,7 +399,7 @@
             },
             {
               "id": 1020060312,
-              "desc": "Event_TargetDes_1020060312",
+              "desc": "通關「榮耀的迷境」<H>100</>層",
               "target": 1,
               "targetIds": [
                 1020060021
@@ -411,7 +411,7 @@
             },
             {
               "id": 1020060313,
-              "desc": "Event_TargetDes_1020060313",
+              "desc": "累計消耗<H>12</>份旅程記錄，提升旅程增益",
               "target": 12,
               "targetIds": [
                 1020060046
@@ -429,7 +429,7 @@
           "quests": [
             {
               "id": 1020060401,
-              "desc": "Event_TargetDes_1020060401",
+              "desc": "通關「榮耀的迷境」<H>120</>層",
               "target": 1,
               "targetIds": [
                 1020060022
@@ -441,7 +441,7 @@
             },
             {
               "id": 1020060402,
-              "desc": "Event_TargetDes_1020060402",
+              "desc": "在<H>「挑戰Ⅳ」</>或以上難度下完成<H>10</>次「驅離」或「避險」委託",
               "target": 10,
               "targetIds": [
                 1020060004
@@ -453,7 +453,7 @@
             },
             {
               "id": 1020060403,
-              "desc": "Event_TargetDes_1020060403",
+              "desc": "獲得<H>1</>顆任意<H>四級</>寶石",
               "target": 1,
               "targetIds": [
                 1020060042
@@ -465,7 +465,7 @@
             },
             {
               "id": 1020060404,
-              "desc": "Event_TargetDes_1020060404",
+              "desc": "升華等級達到<H>85</>級",
               "target": 1,
               "targetIds": [
                 1020060009
@@ -476,7 +476,7 @@
             },
             {
               "id": 1020060405,
-              "desc": "Event_TargetDes_1020060405",
+              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅴ」</>或以上難度的<H>神秘怪物</>",
               "target": 1,
               "targetIds": [
                 1020060036
@@ -488,7 +488,7 @@
             },
             {
               "id": 1020060406,
-              "desc": "Event_TargetDes_1020060406",
+              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅴ」</>或以上難度的<H>「審判」兔媽媽</>",
               "target": 1,
               "targetIds": [
                 1020060037
@@ -500,7 +500,7 @@
             },
             {
               "id": 1020060407,
-              "desc": "Event_TargetDes_1020060407",
+              "desc": "裝備<H>1</>件<H>暗金</>品質的升華裝備",
               "target": 1,
               "targetIds": [
                 1020060031
@@ -512,7 +512,7 @@
             },
             {
               "id": 1020060408,
-              "desc": "Event_TargetDes_1020060408",
+              "desc": "淬鍊<H>3</>次<H>金色</>或以上品質的升華裝備",
               "target": 3,
               "targetIds": [
                 1020060025
@@ -524,7 +524,7 @@
             },
             {
               "id": 1020060409,
-              "desc": "Event_TargetDes_1020060409",
+              "desc": "附魔<H>6</>次<H>金色</>或以上品質的升華裝備",
               "target": 6,
               "targetIds": [
                 1020060027
@@ -543,7 +543,7 @@
           "quests": [
             {
               "id": 1020060501,
-              "desc": "Event_TargetDes_1020060501",
+              "desc": "通關「榮耀的迷境」<H>130</>層",
               "target": 1,
               "targetIds": [
                 1020060023
@@ -555,7 +555,7 @@
             },
             {
               "id": 1020060502,
-              "desc": "Event_TargetDes_1020060502",
+              "desc": "在<H>「挑戰Ⅵ」</>或以上難度下完成<H>50</>次「驅離」或「避險」委託",
               "target": 50,
               "targetIds": [
                 1020060005
@@ -567,7 +567,7 @@
             },
             {
               "id": 1020060503,
-              "desc": "Event_TargetDes_1020060503",
+              "desc": "獲得<H>1</>顆任意<H>五級</>寶石",
               "target": 1,
               "targetIds": [
                 1020060043
@@ -579,7 +579,7 @@
             },
             {
               "id": 1020060504,
-              "desc": "Event_TargetDes_1020060504",
+              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅷ」</>或以上難度的<H>西比爾</>",
               "target": 1,
               "targetIds": [
                 1020060038
@@ -591,7 +591,7 @@
             },
             {
               "id": 1020060505,
-              "desc": "Event_TargetDes_1020060505",
+              "desc": "在夢魘迷境中擊敗<H>「挑戰Ⅸ」</>或以上難度的<H>雪國的野獸</>",
               "target": 1,
               "targetIds": [
                 1020060039
@@ -603,7 +603,7 @@
             },
             {
               "id": 1020060506,
-              "desc": "Event_TargetDes_1020060506",
+              "desc": "為<H>藍色</>及以上品質的升華裝備鑲嵌<H>10</>次<H>四級</>或以上等級的寶石",
               "target": 10,
               "targetIds": [
                 1020060015
@@ -615,7 +615,7 @@
             },
             {
               "id": 1020060507,
-              "desc": "Event_TargetDes_1020060507",
+              "desc": "淬鍊<H>4</>次<H>金色</>或以上品質的升華裝備",
               "target": 4,
               "targetIds": [
                 1020060025
@@ -627,7 +627,7 @@
             },
             {
               "id": 1020060508,
-              "desc": "Event_TargetDes_1020060508",
+              "desc": "附魔<H>8</>次<H>金色</>或以上品質的升華裝備",
               "target": 8,
               "targetIds": [
                 1020060027
@@ -639,7 +639,7 @@
             },
             {
               "id": 1020060509,
-              "desc": "Event_TargetDes_1020060509",
+              "desc": "分解<H>200</>件<H>金色</>或以上品質的升華裝備",
               "target": 200,
               "targetIds": [
                 1020060012
@@ -651,7 +651,7 @@
             },
             {
               "id": 1020060510,
-              "desc": "Event_TargetDes_1020060510",
+              "desc": "升華等級達到<H>100</>級",
               "target": 1,
               "targetIds": [
                 1020060010
@@ -697,7 +697,7 @@
       "tierLevel": 1,
       "name": "簡單",
       "nameTier": "Ⅰ",
-      "tips": "·獲取裝備強度上限 <Highlight>5</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>5</>",
       "monsterLevel": 100
     },
     {
@@ -705,7 +705,7 @@
       "tierLevel": 1,
       "name": "簡單",
       "nameTier": "Ⅱ",
-      "tips": "·獲取裝備強度上限 <Highlight>10</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>10</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 115
     },
     {
@@ -713,7 +713,7 @@
       "tierLevel": 2,
       "name": "普通",
       "nameTier": "Ⅰ",
-      "tips": "·獲取裝備強度上限 <Highlight>15</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>15</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 130,
       "unlockCondition": 29002,
       "unlockText": "通關任意螺旋迷境30層"
@@ -723,7 +723,7 @@
       "tierLevel": 2,
       "name": "普通",
       "nameTier": "Ⅱ",
-      "tips": "·獲取裝備強度上限 <Highlight>25</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>25</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 145,
       "unlockCondition": 29003,
       "unlockText": "通關任意螺旋迷境45層"
@@ -733,7 +733,7 @@
       "tierLevel": 3,
       "name": "困難",
       "nameTier": "Ⅰ",
-      "tips": "·獲取裝備強度上限 <Highlight>35</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>35</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 165,
       "unlockCondition": 29004,
       "unlockText": "通關任意螺旋迷境60層"
@@ -743,20 +743,20 @@
       "tierLevel": 3,
       "name": "困難",
       "nameTier": "Ⅱ",
-      "tips": "·獲取裝備強度上限 <Highlight>45</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>45</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 180,
       "unlockCondition": 29005,
-      "unlockText": "UI_Unlock_Des_RiftLayers_16"
+      "unlockText": "通關任意螺旋迷鏡80層"
     },
     {
       "id": 7,
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅰ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+40%</>\n·迷境古幣獲取量 <Highlight>+30%</>\n·精造、分解及打孔材料獲取量 <Highlight>+20%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+40%</>\n·迷境古幣獲取量 <Highlight>+30%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+20%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 200,
       "unlockCondition": 29006,
-      "unlockText": "UI_Unlock_Des_RiftLayers_20",
+      "unlockText": "通關任意螺旋迷鏡100層",
       "dropBonus": [
         {
           "id": 2,
@@ -777,10 +777,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅱ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·精造、分解及打孔材料獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 208,
       "unlockCondition": 29007,
-      "unlockText": "UI_Unlock_Des_RiftLayers_24",
+      "unlockText": "通關任意螺旋迷鏡120層",
       "dropBonus": [
         {
           "id": 2,
@@ -801,10 +801,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅲ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·精造、分解及打孔材料獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 216,
       "unlockCondition": 29008,
-      "unlockText": "UI_Unlock_Des_RiftLayers_26",
+      "unlockText": "通關任意螺旋迷鏡130層",
       "dropBonus": [
         {
           "id": 2,
@@ -825,10 +825,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅳ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·精造、分解及打孔材料獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 224,
       "unlockCondition": 29009,
-      "unlockText": "UI_Unlock_Des_RiftLayers_28",
+      "unlockText": "通關任意螺旋迷鏡140層",
       "dropBonus": [
         {
           "id": 2,
@@ -849,10 +849,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅴ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·精造、分解及打孔材料獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 232,
       "unlockCondition": 29010,
-      "unlockText": "UI_Unlock_Des_RiftLayers_30",
+      "unlockText": "通關任意螺旋迷鏡150層",
       "dropBonus": [
         {
           "id": 2,
@@ -873,10 +873,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅵ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·精造、分解及打孔材料獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 240,
       "unlockCondition": 29011,
-      "unlockText": "UI_Unlock_Des_RiftLayers_32",
+      "unlockText": "通關任意螺旋迷鏡160層",
       "dropBonus": [
         {
           "id": 2,
@@ -897,10 +897,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅶ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·精造、分解及打孔材料獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 256,
       "unlockCondition": 29012,
-      "unlockText": "UI_Unlock_Des_RiftLayers_34",
+      "unlockText": "通關任意螺旋迷鏡170層",
       "dropBonus": [
         {
           "id": 2,
@@ -921,10 +921,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅷ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·精造、分解及打孔材料獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 272,
       "unlockCondition": 29013,
-      "unlockText": "UI_Unlock_Des_RiftLayers_36",
+      "unlockText": "通關任意螺旋迷鏡180層",
       "dropBonus": [
         {
           "id": 2,
@@ -945,10 +945,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅸ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·精造、分解及打孔材料獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 288,
       "unlockCondition": 29014,
-      "unlockText": "UI_Unlock_Des_RiftLayers_38",
+      "unlockText": "通關任意螺旋迷鏡190層",
       "dropBonus": [
         {
           "id": 2,
@@ -969,10 +969,10 @@
       "tierLevel": 4,
       "name": "挑戰",
       "nameTier": "Ⅹ",
-      "tips": "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·精造、分解及打孔材料獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升",
+      "tips": "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升",
       "monsterLevel": 304,
       "unlockCondition": 29015,
-      "unlockText": "UI_Unlock_Des_RiftLayers_40",
+      "unlockText": "通關任意螺旋迷鏡200層",
       "dropBonus": [
         {
           "id": 2,
@@ -992,25 +992,25 @@
   "buffTypes": [
     {
       "id": "EquipMaterial",
-      "desc": "SeasonBuff_EquipMaterial",
+      "desc": "裝備材料及流光之楔獲取量提升",
       "icon": "T_Season_DropBuff_02",
       "smallIcon": "T_Season_MiniDropBuff_02"
     },
     {
       "id": "GemPiece",
-      "desc": "SeasonBuff_GemPiece",
+      "desc": "寶石碎片獲取量提升",
       "icon": "T_Season_DropBuff_01",
       "smallIcon": "T_Season_MiniDropBuff_01"
     },
     {
       "id": "SeasonCoin",
-      "desc": "SeasonBuff_SeasonCoin",
+      "desc": "迷境古幣獲取量提升",
       "icon": "T_Season_DropBuff_05",
       "smallIcon": "T_Season_MiniDropBuff_05"
     },
     {
       "id": "SeasonExp",
-      "desc": "SeasonBuff_SeasonExp",
+      "desc": "升華經驗獲取量提升",
       "icon": "T_Season_DropBuff_03",
       "smallIcon": "T_Season_MiniDropBuff_03"
     }
@@ -1309,25 +1309,25 @@
       "id": 1,
       "name": "升華裝備",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_01"
+      "fullToast": "升華裝備已滿"
     },
     {
       "id": 2,
       "name": "協戰升華裝備",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_02"
+      "fullToast": "協戰升華裝備已滿"
     },
     {
       "id": 3,
       "name": "鑲嵌物",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_03"
+      "fullToast": "鑲嵌物已滿"
     },
     {
       "id": 4,
       "name": "消耗品",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_04"
+      "fullToast": "消耗品已滿"
     }
   ],
   "stashTabs": [

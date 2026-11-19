@@ -90,30 +90,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "17219781136223108089",
-            startPort = "Out",
-            endQuest = "17219796096903108751",
-            endPort = "In"
-          },
-          {
-            startQuest = "17219796096903108751",
-            startPort = "Out",
-            endQuest = "17219851513193119434",
-            endPort = "In"
-          },
-          {
-            startQuest = "17219781136223108092",
-            startPort = "Out",
-            endQuest = "17289958163809769",
-            endPort = "In"
-          },
-          {
-            startQuest = "17457684284084961660",
-            startPort = "Out",
-            endQuest = "17457685326284963150",
-            endPort = "In"
-          },
-          {
             startQuest = "17457685326284963150",
             startPort = "Out",
             endQuest = "17219851513193119434",
@@ -238,6 +214,60 @@ return {
             startPort = "Out",
             endQuest = "17219780524433106558",
             endPort = "Success"
+          },
+          {
+            startQuest = "17219781136223108089",
+            startPort = "Out",
+            endQuest = "17949902960011564",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949902960011564",
+            startPort = "Fail",
+            endQuest = "17457685326284963150",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949902960011564",
+            startPort = "Success",
+            endQuest = "17949924166542451",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949924166542451",
+            startPort = "Out",
+            endQuest = "17219851513193119434",
+            endPort = "In"
+          },
+          {
+            startQuest = "17457684284084961660",
+            startPort = "Out",
+            endQuest = "17949902960011564",
+            endPort = "In"
+          },
+          {
+            startQuest = "17219781136223108092",
+            startPort = "Out",
+            endQuest = "17949924492593264",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949924492593264",
+            startPort = "Fail",
+            endQuest = "17289958163809769",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949924492593264",
+            startPort = "Success",
+            endQuest = "17949924562673452",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949924562673452",
+            startPort = "Out",
+            endQuest = "17579418854032258",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -522,7 +552,7 @@ return {
             key = "17219781136223108092",
             type = "ShowGuideButtonNode",
             name = "区域右上角UI",
-            pos = {x = 1717.069630489313, y = 499.3123190014096},
+            pos = {x = 1571.569630489313, y = 479.8123190014096},
             propsData = {
               ShowEnable = true,
               MessageId = 301602,
@@ -546,37 +576,6 @@ return {
               UICompLocOffset = {X = 0, Y = 0},
               MessageParentLoc = "HighLightUI",
               MessageLoc = "DownLeft",
-              MessageLocOffset = {X = 0, Y = 0}
-            }
-          },
-          ["17219796096903108751"] = {
-            key = "17219796096903108751",
-            type = "ShowGuideButtonNode",
-            name = "迷津",
-            pos = {x = 2202.271436007257, y = 168.31961703303318},
-            propsData = {
-              ShowEnable = true,
-              MessageId = 301603,
-              MessageNote = "点击<H>“迷津”</>。",
-              DelayTime = 0,
-              IsForceClick = true,
-              IsControlPlayer = false,
-              IsTimePause = true,
-              IsShowCursor = true,
-              HighLightUIPath = "StyleOfPlay.ComTab.EMScrollBox_TabItem:3",
-              UICompName = "Btn",
-              GamePadWidgetName = "",
-              IsAutoClick = false,
-              IsAutoClickByGamepad = false,
-              IsFindByMainUI = false,
-              UIShape = "Square",
-              IsResetPlayer = false,
-              IsForbidInAnim = true,
-              IsForbidOutAnim = true,
-              UICompSizeOffset = {X = 0, Y = 0},
-              UICompLocOffset = {X = 0, Y = 0},
-              MessageParentLoc = "HighLightUI",
-              MessageLoc = "Down",
               MessageLocOffset = {X = 0, Y = 0}
             }
           },
@@ -677,7 +676,7 @@ return {
             key = "17289958163809769",
             type = "ShowGuideButtonNode",
             name = "迷津",
-            pos = {x = 2158.4682964094727, y = 483.184607549313},
+            pos = {x = 2387.9682964094727, y = 538.684607549313},
             propsData = {
               ShowEnable = true,
               MessageId = 301603,
@@ -715,7 +714,7 @@ return {
             key = "17457684284084961660",
             type = "ShowGuideButtonNode",
             name = "选择历练",
-            pos = {x = 2201.33662712138, y = 308.0273371516568},
+            pos = {x = 2204.33662712138, y = 305.0273371516568},
             propsData = {
               ShowEnable = true,
               MessageId = 301602,
@@ -746,7 +745,7 @@ return {
             key = "17457685326284963150",
             type = "ShowGuideButtonNode",
             name = "迷津",
-            pos = {x = 2489.265198524001, y = 299.0273371516568},
+            pos = {x = 2505.765198524001, y = 288.5273371516568},
             propsData = {
               ShowEnable = true,
               MessageId = 301603,
@@ -1002,7 +1001,7 @@ return {
             key = "17579418854032258",
             type = "ShowGuideButtonNode",
             name = "前往",
-            pos = {x = 2490.8555189670806, y = 472.28793878487244},
+            pos = {x = 2786.3555189670806, y = 499.28793878487244},
             propsData = {
               ShowEnable = true,
               MessageId = 301604,
@@ -1057,6 +1056,82 @@ return {
               UICompLocOffset = {X = 0, Y = 0},
               MessageParentLoc = "HighLightUI",
               MessageLoc = "Left",
+              MessageLocOffset = {X = 0, Y = 0}
+            }
+          },
+          ["17949902960011564"] = {
+            key = "17949902960011564",
+            type = "ConditionNode",
+            name = "条件节点",
+            pos = {x = 2234.656862745098, y = 117.31372549019602},
+            propsData = {ConditionId = 200104}
+          },
+          ["17949924166542451"] = {
+            key = "17949924166542451",
+            type = "ShowGuideButtonNode",
+            name = "迷津",
+            pos = {x = 2502.421568627451, y = 111.9313725490195},
+            propsData = {
+              ShowEnable = true,
+              MessageId = 301603,
+              MessageNote = "点击<H>“迷津”</>。",
+              DelayTime = 0,
+              IsForceClick = true,
+              IsControlPlayer = false,
+              IsTimePause = true,
+              IsShowCursor = true,
+              HighLightUIPath = "StyleOfPlay.ComTab.EMScrollBox_TabItem:4",
+              UICompName = "Btn",
+              GamePadWidgetName = "",
+              IsAutoClick = false,
+              IsAutoClickByGamepad = false,
+              IsFindByMainUI = false,
+              UIShape = "Square",
+              IsResetPlayer = false,
+              IsForbidInAnim = true,
+              IsForbidOutAnim = true,
+              UICompSizeOffset = {X = 0, Y = 0},
+              UICompLocOffset = {X = 0, Y = 0},
+              MessageParentLoc = "HighLightUI",
+              MessageLoc = "Down",
+              MessageLocOffset = {X = 0, Y = 0}
+            }
+          },
+          ["17949924492593264"] = {
+            key = "17949924492593264",
+            type = "ConditionNode",
+            name = "条件节点",
+            pos = {x = 1921.921568627451, y = 458.43137254901956},
+            propsData = {ConditionId = 200104}
+          },
+          ["17949924562673452"] = {
+            key = "17949924562673452",
+            type = "ShowGuideButtonNode",
+            name = "迷津",
+            pos = {x = 2391.421568627451, y = 423.93137254901956},
+            propsData = {
+              ShowEnable = true,
+              MessageId = 301603,
+              MessageNote = "点击<H>“迷津”</>。",
+              DelayTime = 0,
+              IsForceClick = true,
+              IsControlPlayer = false,
+              IsTimePause = true,
+              IsShowCursor = true,
+              HighLightUIPath = "StyleOfPlay.ComTab.EMScrollBox_TabItem:4",
+              UICompName = "Btn",
+              GamePadWidgetName = "",
+              IsAutoClick = false,
+              IsAutoClickByGamepad = false,
+              IsFindByMainUI = false,
+              UIShape = "Square",
+              IsResetPlayer = false,
+              IsForbidInAnim = true,
+              IsForbidOutAnim = true,
+              UICompSizeOffset = {X = 0, Y = 0},
+              UICompLocOffset = {X = 0, Y = 0},
+              MessageParentLoc = "HighLightUI",
+              MessageLoc = "Right",
               MessageLocOffset = {X = 0, Y = 0}
             }
           }

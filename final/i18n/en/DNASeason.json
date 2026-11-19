@@ -18,7 +18,7 @@
           "quests": [
             {
               "id": 1020060101,
-              "desc": "Event_TargetDes_1020060101",
+              "desc": "Have <H>4</> pieces of <H>Blue</>-tier or higher Transcendence Gear equipped at the same time",
               "target": 1,
               "targetIds": [
                 1020060028
@@ -30,7 +30,7 @@
             },
             {
               "id": 1020060102,
-              "desc": "Event_TargetDes_1020060102",
+              "desc": "Complete Commission: Expulsion or Commission: Hedge a total of <H>5</> times on <H>Easy Ⅰ</> difficulty or higher",
               "target": 5,
               "targetIds": [
                 1020060001
@@ -42,7 +42,7 @@
             },
             {
               "id": 1020060103,
-              "desc": "Event_TargetDes_1020060103",
+              "desc": "Reach Transcendence Level <H>20</>",
               "target": 1,
               "targetIds": [
                 1020060006
@@ -53,7 +53,7 @@
             },
             {
               "id": 1020060104,
-              "desc": "Event_TargetDes_1020060104",
+              "desc": "Disassemble <H>20</> pieces of <H>Blue</>-tier or higher Transcendence Gear",
               "target": 20,
               "targetIds": [
                 1020060011
@@ -65,7 +65,7 @@
             },
             {
               "id": 1020060105,
-              "desc": "Event_TargetDes_1020060105",
+              "desc": "Socket <H>1</> gem into <H>Blue</>-tier or higher Transcendence Gear",
               "target": 1,
               "targetIds": [
                 1020060013
@@ -77,7 +77,7 @@
             },
             {
               "id": 1020060106,
-              "desc": "Event_TargetDes_1020060106",
+              "desc": "Upgrade <H>1</> piece of Transcendence Gear to <H>Masterworking</> Level <H>1</>",
               "target": 1,
               "targetIds": [
                 1020060016
@@ -89,7 +89,7 @@
             },
             {
               "id": 1020060107,
-              "desc": "Event_TargetDes_1020060107",
+              "desc": "Clear Stage <H>30</> of the Realm of Plenty",
               "target": 1,
               "targetIds": [
                 1020060018
@@ -101,7 +101,7 @@
             },
             {
               "id": 1020060108,
-              "desc": "Event_TargetDes_1020060108",
+              "desc": "Consume a total of <H>4</> Journey Logs to enhance Journey Buffs",
               "target": 4,
               "targetIds": [
                 1020060044
@@ -119,7 +119,7 @@
           "quests": [
             {
               "id": 1020060201,
-              "desc": "Event_TargetDes_1020060201",
+              "desc": "Defeat <H>The Warden of the Inferno</> in the Nocturnal Labyrinth on <H>Difficult Ⅱ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060033
@@ -131,7 +131,7 @@
             },
             {
               "id": 1020060202,
-              "desc": "Event_TargetDes_1020060202",
+              "desc": "Complete Commission: Expulsion or Commission: Hedge a total of <H>5</> times on <H>Normal Ⅰ</> difficulty or higher",
               "target": 5,
               "targetIds": [
                 1020060002
@@ -143,7 +143,7 @@
             },
             {
               "id": 1020060203,
-              "desc": "Event_TargetDes_1020060203",
+              "desc": "Obtain <H>3</> <H>Level 2</> gems of any type",
               "target": 3,
               "targetIds": [
                 1020060040
@@ -155,7 +155,7 @@
             },
             {
               "id": 1020060204,
-              "desc": "Event_TargetDes_1020060204",
+              "desc": "Reach Transcendence Level <H>60</>",
               "target": 1,
               "targetIds": [
                 1020060007
@@ -166,7 +166,7 @@
             },
             {
               "id": 1020060205,
-              "desc": "Event_TargetDes_1020060205",
+              "desc": "Defeat <H>Sibylle</> in the Nocturnal Labyrinth on <H>Difficult Ⅰ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060032
@@ -178,7 +178,7 @@
             },
             {
               "id": 1020060206,
-              "desc": "Event_TargetDes_1020060206",
+              "desc": "Clear Stage <H>60</> of the Realm of Plenty",
               "target": 1,
               "targetIds": [
                 1020060019
@@ -190,7 +190,7 @@
             },
             {
               "id": 1020060207,
-              "desc": "Event_TargetDes_1020060207",
+              "desc": "Have <H>7</> pieces of <H>Blue</>-tier or higher Transcendence Gear equipped at the same time",
               "target": 1,
               "targetIds": [
                 1020060029
@@ -202,7 +202,7 @@
             },
             {
               "id": 1020060208,
-              "desc": "Event_TargetDes_1020060208",
+              "desc": "Disassemble <H>60</> pieces of <H>Blue</>-tier or higher Transcendence Gear",
               "target": 60,
               "targetIds": [
                 1020060011
@@ -214,7 +214,7 @@
             },
             {
               "id": 1020060209,
-              "desc": "Event_TargetDes_1020060209",
+              "desc": "Socket <H>3</> gems",
               "target": 3,
               "targetIds": [
                 1020060013
@@ -226,7 +226,7 @@
             },
             {
               "id": 1020060210,
-              "desc": "Event_TargetDes_1020060210",
+              "desc": "Temper Transcendence Gear <H>1</> time",
               "target": 1,
               "targetIds": [
                 1020060024
@@ -238,7 +238,7 @@
             },
             {
               "id": 1020060211,
-              "desc": "Event_TargetDes_1020060211",
+              "desc": "Enchant Transcendence Gear <H>2</> times",
               "target": 2,
               "targetIds": [
                 1020060026
@@ -250,7 +250,7 @@
             },
             {
               "id": 1020060212,
-              "desc": "Event_TargetDes_1020060212",
+              "desc": "Consume a total of <H>8</> Journey Logs to enhance Journey Buffs",
               "target": 8,
               "targetIds": [
                 1020060045
@@ -268,7 +268,7 @@
           "quests": [
             {
               "id": 1020060301,
-              "desc": "Event_TargetDes_1020060301",
+              "desc": "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅲ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060035
@@ -280,7 +280,7 @@
             },
             {
               "id": 1020060302,
-              "desc": "Event_TargetDes_1020060302",
+              "desc": "Complete Commission: Expulsion or Commission: Hedge a total of <H>10</> times on <H>Difficult Ⅰ</> difficulty or higher",
               "target": 10,
               "targetIds": [
                 1020060003
@@ -292,7 +292,7 @@
             },
             {
               "id": 1020060303,
-              "desc": "Event_TargetDes_1020060303",
+              "desc": "Obtain <H>3</> <H>Level 3</> gems of any type",
               "target": 3,
               "targetIds": [
                 1020060041
@@ -304,7 +304,7 @@
             },
             {
               "id": 1020060304,
-              "desc": "Event_TargetDes_1020060304",
+              "desc": "Reach Transcendence Level <H>75</>",
               "target": 1,
               "targetIds": [
                 1020060008
@@ -315,7 +315,7 @@
             },
             {
               "id": 1020060305,
-              "desc": "Event_TargetDes_1020060305",
+              "desc": "Defeat <H>The Eclosioner</> in the Nocturnal Labyrinth on <H>Extreme Ⅱ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060034
@@ -327,7 +327,7 @@
             },
             {
               "id": 1020060306,
-              "desc": "Event_TargetDes_1020060306",
+              "desc": "Have <H>7</> pieces of <H>Golden</>-tier or higher Transcendence Gear equipped at the same time",
               "target": 1,
               "targetIds": [
                 1020060030
@@ -339,7 +339,7 @@
             },
             {
               "id": 1020060307,
-              "desc": "Event_TargetDes_1020060307",
+              "desc": "Upgrade <H>5</> pieces of Transcendence Gear to <H>Masterworking</> Level <H>5</>",
               "target": 5,
               "targetIds": [
                 1020060017
@@ -351,7 +351,7 @@
             },
             {
               "id": 1020060308,
-              "desc": "Event_TargetDes_1020060308",
+              "desc": "Temper <H>Golden</>-tier or higher Transcendence Gear a total of <H>2</> times",
               "target": 2,
               "targetIds": [
                 1020060025
@@ -363,7 +363,7 @@
             },
             {
               "id": 1020060309,
-              "desc": "Event_TargetDes_1020060309",
+              "desc": "Enchant <H>Golden</>-tier or higher Transcendence Gear a total of <H>4</> times",
               "target": 4,
               "targetIds": [
                 1020060027
@@ -375,7 +375,7 @@
             },
             {
               "id": 1020060310,
-              "desc": "Event_TargetDes_1020060310",
+              "desc": "Socket <H>6</> gems at <H>Level 2</> or above into <H>Golden</>-tier or higher Transcendence Gear",
               "target": 6,
               "targetIds": [
                 1020060014
@@ -387,7 +387,7 @@
             },
             {
               "id": 1020060311,
-              "desc": "Event_TargetDes_1020060311",
+              "desc": "Clear Stage <H>100</> of the Realm of Plenty",
               "target": 1,
               "targetIds": [
                 1020060020
@@ -399,7 +399,7 @@
             },
             {
               "id": 1020060312,
-              "desc": "Event_TargetDes_1020060312",
+              "desc": "Clear Stage <H>100</> of the Realm of Glory",
               "target": 1,
               "targetIds": [
                 1020060021
@@ -411,7 +411,7 @@
             },
             {
               "id": 1020060313,
-              "desc": "Event_TargetDes_1020060313",
+              "desc": "Consume a total of <H>12</> Journey Logs to enhance Journey Buffs",
               "target": 12,
               "targetIds": [
                 1020060046
@@ -429,7 +429,7 @@
           "quests": [
             {
               "id": 1020060401,
-              "desc": "Event_TargetDes_1020060401",
+              "desc": "Clear Stage <H>120</> of the Realm of Glory",
               "target": 1,
               "targetIds": [
                 1020060022
@@ -441,7 +441,7 @@
             },
             {
               "id": 1020060402,
-              "desc": "Event_TargetDes_1020060402",
+              "desc": "Complete Commission: Expulsion or Commission: Hedge a total of <H>10</> times on <H>Extreme Ⅳ</> difficulty or higher",
               "target": 10,
               "targetIds": [
                 1020060004
@@ -453,7 +453,7 @@
             },
             {
               "id": 1020060403,
-              "desc": "Event_TargetDes_1020060403",
+              "desc": "Obtain <H>1</> <H>Level 4</> gem of any type",
               "target": 1,
               "targetIds": [
                 1020060042
@@ -465,7 +465,7 @@
             },
             {
               "id": 1020060404,
-              "desc": "Event_TargetDes_1020060404",
+              "desc": "Reach Transcendence Level <H>85</>",
               "target": 1,
               "targetIds": [
                 1020060009
@@ -476,7 +476,7 @@
             },
             {
               "id": 1020060405,
-              "desc": "Event_TargetDes_1020060405",
+              "desc": "Defeat the <H>Cryptid</> in the Nocturnal Labyrinth on <H>Extreme Ⅴ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060036
@@ -488,7 +488,7 @@
             },
             {
               "id": 1020060406,
-              "desc": "Event_TargetDes_1020060406",
+              "desc": "Defeat <H>\"Judgement\" Mother Bunny</> in the Nocturnal Labyrinth on <H>Extreme Ⅴ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060037
@@ -500,7 +500,7 @@
             },
             {
               "id": 1020060407,
-              "desc": "Event_TargetDes_1020060407",
+              "desc": "Equip <H>1</> piece of <H>Dark Golden</>-tier Transcendence Gear",
               "target": 1,
               "targetIds": [
                 1020060031
@@ -512,7 +512,7 @@
             },
             {
               "id": 1020060408,
-              "desc": "Event_TargetDes_1020060408",
+              "desc": "Temper <H>Golden</>-tier or higher Transcendence Gear a total of <H>3</> times",
               "target": 3,
               "targetIds": [
                 1020060025
@@ -524,7 +524,7 @@
             },
             {
               "id": 1020060409,
-              "desc": "Event_TargetDes_1020060409",
+              "desc": "Enchant <H>Golden</>-tier or higher Transcendence Gear a total of <H>6</> times",
               "target": 6,
               "targetIds": [
                 1020060027
@@ -543,7 +543,7 @@
           "quests": [
             {
               "id": 1020060501,
-              "desc": "Event_TargetDes_1020060501",
+              "desc": "Clear Stage <H>130</> of the Realm of Glory",
               "target": 1,
               "targetIds": [
                 1020060023
@@ -555,7 +555,7 @@
             },
             {
               "id": 1020060502,
-              "desc": "Event_TargetDes_1020060502",
+              "desc": "Complete Commission: Expulsion or Commission: Hedge a total of <H>50</> times on <H>Extreme Ⅵ</> difficulty or higher",
               "target": 50,
               "targetIds": [
                 1020060005
@@ -567,7 +567,7 @@
             },
             {
               "id": 1020060503,
-              "desc": "Event_TargetDes_1020060503",
+              "desc": "Obtain <H>1</> <H>Level 5</> gem of any type",
               "target": 1,
               "targetIds": [
                 1020060043
@@ -579,7 +579,7 @@
             },
             {
               "id": 1020060504,
-              "desc": "Event_TargetDes_1020060504",
+              "desc": "Defeat <H>Sibylle</> in the Nocturnal Labyrinth on <H>Extreme Ⅷ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060038
@@ -591,7 +591,7 @@
             },
             {
               "id": 1020060505,
-              "desc": "Event_TargetDes_1020060505",
+              "desc": "Defeat the <H>Beast From the Snowfield</> in the Nocturnal Labyrinth on <H>Extreme Ⅸ</> difficulty or higher",
               "target": 1,
               "targetIds": [
                 1020060039
@@ -603,7 +603,7 @@
             },
             {
               "id": 1020060506,
-              "desc": "Event_TargetDes_1020060506",
+              "desc": "Socket gems at <H>Level 4</> or above into <H>Blue</>-tier or higher Transcendence Gear a total of <H>10</> times",
               "target": 10,
               "targetIds": [
                 1020060015
@@ -615,7 +615,7 @@
             },
             {
               "id": 1020060507,
-              "desc": "Event_TargetDes_1020060507",
+              "desc": "Temper <H>Golden</>-tier or higher Transcendence Gear a total of <H>4</> times",
               "target": 4,
               "targetIds": [
                 1020060025
@@ -627,7 +627,7 @@
             },
             {
               "id": 1020060508,
-              "desc": "Event_TargetDes_1020060508",
+              "desc": "Enchant <H>Golden</>-tier or higher Transcendence Gear a total of <H>8</> times",
               "target": 8,
               "targetIds": [
                 1020060027
@@ -639,7 +639,7 @@
             },
             {
               "id": 1020060509,
-              "desc": "Event_TargetDes_1020060509",
+              "desc": "Disassemble <H>200</> pieces of <H>Golden</>-tier or higher Transcendence Gear",
               "target": 200,
               "targetIds": [
                 1020060012
@@ -651,7 +651,7 @@
             },
             {
               "id": 1020060510,
-              "desc": "Event_TargetDes_1020060510",
+              "desc": "Reach Transcendence Level <H>100</>",
               "target": 1,
               "targetIds": [
                 1020060010
@@ -697,7 +697,7 @@
       "tierLevel": 1,
       "name": "Easy",
       "nameTier": "Ⅰ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>5</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>5</>",
       "monsterLevel": 100
     },
     {
@@ -705,7 +705,7 @@
       "tierLevel": 1,
       "name": "Easy",
       "nameTier": "Ⅱ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>10</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>10</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 115
     },
     {
@@ -713,7 +713,7 @@
       "tierLevel": 2,
       "name": "Normal",
       "nameTier": "Ⅰ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>15</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>15</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 130,
       "unlockCondition": 29002,
       "unlockText": "Clear Stage 30 in any Helix Labyrinth challenge"
@@ -723,7 +723,7 @@
       "tierLevel": 2,
       "name": "Normal",
       "nameTier": "Ⅱ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>25</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>25</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 145,
       "unlockCondition": 29003,
       "unlockText": "Clear Stage 45 in any Helix Labyrinth challenge"
@@ -733,7 +733,7 @@
       "tierLevel": 3,
       "name": "Difficult",
       "nameTier": "Ⅰ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>35</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>35</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 165,
       "unlockCondition": 29004,
       "unlockText": "Clear Stage 60 of any Helix Labyrinth challenge"
@@ -743,20 +743,20 @@
       "tierLevel": 3,
       "name": "Difficult",
       "nameTier": "Ⅱ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>45</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>45</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 180,
       "unlockCondition": 29005,
-      "unlockText": "UI_Unlock_Des_RiftLayers_16"
+      "unlockText": "Clear Stage 80 in any Helix Labyrinth challenge"
     },
     {
       "id": 7,
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅰ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+40%</>\n· Labyrinth Coins gained: <Highlight>+30%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+20%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+40%</>\n· Labyrinth Coins gained: <Highlight>+30%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+20%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 200,
       "unlockCondition": 29006,
-      "unlockText": "UI_Unlock_Des_RiftLayers_20",
+      "unlockText": "Clear Stage 100 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -777,10 +777,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅱ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+80%</>\n· Labyrinth Coins gained: <Highlight>+60%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+40%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 208,
       "unlockCondition": 29007,
-      "unlockText": "UI_Unlock_Des_RiftLayers_24",
+      "unlockText": "Clear Stage 120 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -801,10 +801,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅲ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+120%</>\n· Labyrinth Coins gained: <Highlight>+90%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+60%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 216,
       "unlockCondition": 29008,
-      "unlockText": "UI_Unlock_Des_RiftLayers_26",
+      "unlockText": "Clear Stage 130 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -825,10 +825,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅳ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+160%</>\n· Labyrinth Coins gained: <Highlight>+120%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+80%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 224,
       "unlockCondition": 29009,
-      "unlockText": "UI_Unlock_Des_RiftLayers_28",
+      "unlockText": "Clear Stage 140 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -849,10 +849,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅴ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+200%</>\n· Labyrinth Coins gained: <Highlight>+150%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+100%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 232,
       "unlockCondition": 29010,
-      "unlockText": "UI_Unlock_Des_RiftLayers_30",
+      "unlockText": "Clear Stage 150 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -873,10 +873,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅵ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+240%</>\n· Labyrinth Coins gained: <Highlight>+180%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+120%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 240,
       "unlockCondition": 29011,
-      "unlockText": "UI_Unlock_Des_RiftLayers_32",
+      "unlockText": "Clear Stage 160 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -897,10 +897,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅶ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+280%</>\n· Labyrinth Coins gained: <Highlight>+210%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+140%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 256,
       "unlockCondition": 29012,
-      "unlockText": "UI_Unlock_Des_RiftLayers_34",
+      "unlockText": "Clear Stage 170 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -921,10 +921,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅷ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+320%</>\n· Labyrinth Coins gained: <Highlight>+240%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+160%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 272,
       "unlockCondition": 29013,
-      "unlockText": "UI_Unlock_Des_RiftLayers_36",
+      "unlockText": "Clear Stage 180 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -945,10 +945,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅸ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+360%</>\n· Labyrinth Coins gained: <Highlight>+270%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+180%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 288,
       "unlockCondition": 29014,
-      "unlockText": "UI_Unlock_Des_RiftLayers_38",
+      "unlockText": "Clear Stage 190 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -969,10 +969,10 @@
       "tierLevel": 4,
       "name": "Extreme",
       "nameTier": "Ⅹ",
-      "tips": "· Maximum Power of equipment obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Masterworking, disassembly and socketing materials gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
+      "tips": "· Maximum Power of Transcendence Gear obtained: <Highlight>50</>\n· Transcendence EXP gained: <Highlight>+400%</>\n· Labyrinth Coins gained: <Highlight>+300%</>\n· Transcendence Materials, Masterworking Materials and Iridescent Wedges gained: <Highlight>+200%</>\n· Increased drop chance for <Qua2>high-quality equipment</>",
       "monsterLevel": 304,
       "unlockCondition": 29015,
-      "unlockText": "UI_Unlock_Des_RiftLayers_40",
+      "unlockText": "Clear Stage 200 in any Helix Labyrinth challenge",
       "dropBonus": [
         {
           "id": 2,
@@ -992,25 +992,25 @@
   "buffTypes": [
     {
       "id": "EquipMaterial",
-      "desc": "SeasonBuff_EquipMaterial",
+      "desc": "Increased Equipment Material and Iridescent Wedge Gains",
       "icon": "T_Season_DropBuff_02",
       "smallIcon": "T_Season_MiniDropBuff_02"
     },
     {
       "id": "GemPiece",
-      "desc": "SeasonBuff_GemPiece",
+      "desc": "Increased Gem Fragment Gains",
       "icon": "T_Season_DropBuff_01",
       "smallIcon": "T_Season_MiniDropBuff_01"
     },
     {
       "id": "SeasonCoin",
-      "desc": "SeasonBuff_SeasonCoin",
+      "desc": "Increased Labyrinth Coin Gains",
       "icon": "T_Season_DropBuff_05",
       "smallIcon": "T_Season_MiniDropBuff_05"
     },
     {
       "id": "SeasonExp",
-      "desc": "SeasonBuff_SeasonExp",
+      "desc": "Increased Transcendence EXP Gains",
       "icon": "T_Season_DropBuff_03",
       "smallIcon": "T_Season_MiniDropBuff_03"
     }
@@ -1309,25 +1309,25 @@
       "id": 1,
       "name": "Transcendence Gear",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_01"
+      "fullToast": "Transcendence Gear: storage full"
     },
     {
       "id": 2,
       "name": "Gear for Combat Partners",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_02"
+      "fullToast": "Transcendence Gear for Combat Partners: storage full"
     },
     {
       "id": 3,
       "name": "Socketables",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_03"
+      "fullToast": "Socketables: storage full"
     },
     {
       "id": 4,
       "name": "Consumables",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_04"
+      "fullToast": "Consumables: storage full"
     }
   ],
   "stashTabs": [

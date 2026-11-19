@@ -16,6 +16,19 @@ function BP_InteractiveBaseComponent_C:ReceiveBeginPlay()
   end
 end
 
+function BP_InteractiveBaseComponent_C:ReceiveEndPlay()
+  local GameInstance = GWorld and GWorld.GameInstance
+  if not GameInstance then
+    return
+  end
+  local UIManager = GameInstance:GetGameUIManager()
+  local InteractiveUI = UIManager and UIManager:GetUIObj(UIConst.InteractiveUIName)
+  if not InteractiveUI then
+    return
+  end
+  InteractiveUI:RemoveInteractiveItem(self)
+end
+
 function BP_InteractiveBaseComponent_C:SetInteractiveName(Name)
   self.InteractiveName = Name
   self.DisplayInteractiveName = GText(Name)
@@ -25,6 +38,9 @@ function BP_InteractiveBaseComponent_C:SetInteractiveName(Name)
 end
 
 function BP_InteractiveBaseComponent_C:DisplayInteractiveBtn(PlayerActor)
+  if PlayerActor and not PlayerActor:CheckCanInteractiveTrigger() then
+    return
+  end
   local UIManager = UGameplayStatics.GetGameInstance(self):GetGameUIManager()
   local InteractiveUI = UIManager:LoadUINew(UIConst.InteractiveUIName)
   if not InteractiveUI then

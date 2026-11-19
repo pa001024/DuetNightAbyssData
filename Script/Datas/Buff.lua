@@ -3435,6 +3435,14 @@ return ReadOnly("Buff", {
     MergeRule1 = "Global",
     MergeRule2 = "Merge"
   },
+  [9001] = {
+    BuffId = 9001,
+    BuffType = T.RT_3,
+    BuffTypeImgPath = "Damage_Up",
+    IsShowInBillboard = true,
+    MergeRule1 = "Personal",
+    MergeRule2 = "Merge"
+  },
   [9004] = {
     BuffId = 9004,
     BuffType = T.RT_3,

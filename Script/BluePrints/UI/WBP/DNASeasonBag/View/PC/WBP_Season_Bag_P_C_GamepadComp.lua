@@ -46,6 +46,10 @@ function Component:OnCellFocused(Widget)
   if not IsValid(Widget) then
     return
   end
+  local Accept = self.RecycleAcceptRepeat
+  if Accept and Accept.Widget ~= Widget then
+    self:ClearRecycleAcceptRepeat()
+  end
   if UIUtils.IsGamepadInput() then
     self:SyncFocusedListItem(Widget)
     self:SelectFocusedSlot(Widget)
@@ -656,6 +660,22 @@ function FocusBottomKeyBuilders.Favorite(Owner)
   }
 end
 
+function FocusBottomKeyBuilders.ClearRecycleInlay(Owner)
+  if not Owner:GetFocusedRecycleInlay(true) then
+    return nil
+  end
+  return {
+    GamePadInfoList = {
+      {
+        Type = "Img",
+        ImgShortPath = UIConst.GamePadImgKey.FaceButtonLeft
+      }
+    },
+    Desc = GText("UI_WeaponStrength_Clear"),
+    KeyId = UIConst.GamePadImgKey.FaceButtonLeft
+  }
+end
+
 function FocusBottomKeyBuilders.Accept(Owner)
   local Widget = Owner.BagTipsFocusItem
   local Slot = Widget and Widget.Content and Widget.Content.SeasonBagSlot
@@ -882,6 +902,7 @@ function Component:GetFixedTipsBottomKeyInfo(KeysInfo)
     "Tips",
     "SwitchDetails",
     "Favorite",
+    "ClearRecycleInlay",
     "Accept"
   }) do
     local Info = FocusBottomKeyBuilders[Id](self)
@@ -1009,11 +1030,57 @@ function Component:ToggleFocusedFavorite()
   end
 end
 
+function Component:GetFocusedRecycleInlay(bSelectedOnly)
+  local State = SeasonBagController:GetState()
+  if State.LeftPanel ~= SeasonBagCommon.LeftPanel.Craft or State.CraftType ~= SeasonBagCommon.CraftType.Sell or State.bBusy then
+    return nil
+  end
+  local Widget = self:FindFocusedTipItem()
+  local Content = Widget and Widget.Content
+  local Slot = Content and Content.SeasonBagSlot
+  if not (Content and Content.bRecycleInlay) or Widget.NotInteractive or not Slot then
+    return nil
+  end
+  if bSelectedOnly and ((State.RecycleCounts or {})[Slot.ItemUid] or 0) <= 0 then
+    return nil
+  end
+  return Widget
+end
+
+function Component:ClearRecycleAcceptRepeat()
+  self.RecycleAcceptRepeat = nil
+end
+
+function Component:ClearFocusedRecycleInlay()
+  local Widget = self:GetFocusedRecycleInlay(true)
+  if not Widget then
+    return false
+  end
+  self:ClearRecycleAcceptRepeat()
+  SeasonBagUI.OnRecycleMinus(Widget)
+  return true
+end
+
 function Component:HandleBagPreviewKey(Event)
   local Name = UE4.UFormulaFunctionLibrary.Key_GetFName(UE4.UKismetInputLibrary.GetKey(Event))
   if Name == Keys.FaceButtonBottom then
+    local Inlay = self:GetFocusedRecycleInlay()
     if SeasonBagUI.IsRepeatKey(Event) then
+      local Accept = self.RecycleAcceptRepeat
+      local Content = Inlay and Inlay.Content
+      if Accept and Accept.Widget == Inlay and Accept.Content == Content and Content.SeasonBagSlot.ItemUid == Accept.ItemUid then
+        return self:ConfirmFocusedItem()
+      end
+      self:ClearRecycleAcceptRepeat()
       return self:FindFocusedTipItem() ~= nil
+    end
+    self:ClearRecycleAcceptRepeat()
+    if Inlay then
+      self.RecycleAcceptRepeat = {
+        Widget = Inlay,
+        Content = Inlay.Content,
+        ItemUid = Inlay.Content.SeasonBagSlot.ItemUid
+      }
     end
     return self:ConfirmFocusedItem()
   end

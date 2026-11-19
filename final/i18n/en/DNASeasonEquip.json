@@ -2166,7 +2166,7 @@
     {
       "id": 110003,
       "slot": 1,
-      "name": "UI_DNASeasonEquipName_SP110003",
+      "name": "Pressurised Mist Browguard",
       "icon": "T_Season_DG_0104",
       "affixId": 210101
     },
@@ -2194,7 +2194,7 @@
     {
       "id": 120003,
       "slot": 2,
-      "name": "UI_DNASeasonEquipName_SP120003",
+      "name": "Starfall Cloudstep Armour",
       "icon": "T_Season_DG_0204",
       "affixId": 420101
     },
@@ -2208,7 +2208,7 @@
     {
       "id": 140001,
       "slot": 4,
-      "name": "UI_DNASeasonEquipName_SP140001",
+      "name": "Blast Prodigy's Battle Boots",
       "icon": "T_Season_DG_0403",
       "affixId": 320301
     },
@@ -2271,14 +2271,14 @@
     {
       "id": 160003,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160003",
+      "name": "Melodic Cadence Necklace",
       "icon": "T_Season_DG_0506",
       "affixId": 110201
     },
     {
       "id": 160004,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160004",
+      "name": "Blast Prodigy's Necklace",
       "icon": "T_Season_DG_0505",
       "affixId": 320302
     },
@@ -2362,14 +2362,14 @@
     {
       "id": 210002,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210002",
+      "name": "Amulet of Purification",
       "icon": "T_Season_DG_0903",
       "affixId": 2014
     },
     {
       "id": 210003,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210003",
+      "name": "Amulet of the Rallying Cry",
       "icon": "T_Season_DG_0902",
       "affixId": 2015
     }
@@ -2427,7 +2427,7 @@
       "costPriceCount": 50000,
       "maxCount": 10,
       "title": "Masterworking",
-      "desc": "Masterworking increases an item's base stats and affix values"
+      "desc": "Masterworking increases an item's affix values"
     },
     {
       "id": 2,
@@ -4174,7 +4174,7 @@
   "affixPools": [
     {
       "id": 201,
-      "name": "ATK"
+      "name": "Offence"
     },
     {
       "id": 202,
@@ -4182,19 +4182,19 @@
     },
     {
       "id": 203,
-      "name": "Weapons"
+      "name": "Tactics"
     },
     {
       "id": 204,
-      "name": "General"
+      "name": "Technique"
     },
     {
       "id": 205,
-      "name": "Resources"
+      "name": "Healing"
     },
     {
       "id": 211,
-      "name": "UI_EquipCraft_TemperTabSupport"
+      "name": "Combat Partners"
     }
   ],
   "affixLevels": [
@@ -6731,7 +6731,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "Combat Skill Level"
     },
     {
       "id": 1039,
@@ -6753,7 +6753,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "Ultimate Skill Level"
     },
     {
       "id": 1040,
@@ -6775,7 +6775,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "Passive Skill Level"
     },
     {
       "id": 1041,
@@ -6975,7 +6975,7 @@
         {
           "attr": "普通远程攻击",
           "attrConfigKey": "普通远程攻击",
-          "name": "Attr_WeaponATKModifierRate_CRanged_Name",
+          "name": "Standard Ranged Weapon ATK",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7016,7 +7016,7 @@
         {
           "attr": "普通远程暴击",
           "attrConfigKey": "普通远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_CRanged_Name",
+          "name": "Standard Ranged Weapon CRIT Chance",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7057,7 +7057,7 @@
         {
           "attr": "普通远程暴伤",
           "attrConfigKey": "普通远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_CRanged_Name",
+          "name": "Standard Ranged Weapon CRIT DMG",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7098,7 +7098,7 @@
         {
           "attr": "普通远程触发",
           "attrConfigKey": "普通远程触发",
-          "name": "Attr_TriggerProbModifierRate_CRanged_Name",
+          "name": "Standard Ranged Weapon Trigger Probability",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7303,7 +7303,7 @@
         {
           "attr": "同律远程攻击",
           "attrConfigKey": "同律远程攻击",
-          "name": "Attr_WeaponATKModifierRate_URanged_Name",
+          "name": "Ranged Consonance Weapon ATK",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7344,7 +7344,7 @@
         {
           "attr": "同律远程暴击",
           "attrConfigKey": "同律远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_URanged_Name",
+          "name": "Ranged Consonance Weapon CRIT Chance",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7385,7 +7385,7 @@
         {
           "attr": "同律远程暴伤",
           "attrConfigKey": "同律远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_URanged_Name",
+          "name": "Ranged Consonance Weapon CRIT DMG",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7426,7 +7426,7 @@
         {
           "attr": "同律远程触发",
           "attrConfigKey": "同律远程触发",
-          "name": "Attr_TriggerProbModifierRate_URanged_Name",
+          "name": "Ranged Consonance Weapon Trigger Probability",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7795,7 +7795,6 @@
     {
       "id": 1510,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill1"
@@ -7813,12 +7812,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "Combat Skill Level"
     },
     {
       "id": 1511,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill2"
@@ -7836,12 +7834,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "Ultimate Skill Level"
     },
     {
       "id": 1512,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Passive"
@@ -7859,7 +7856,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "Passive Skill Level"
     },
     {
       "id": 1513,
@@ -7997,7 +7994,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "After a Helix Leap, the Damage Dealt by your next Plunging Attack is increased by 500.0%."
+      "desc": "After a Helix Leap, the Damage Dealt by your next Plunging Attack is increased by 900.0%."
     },
     {
       "id": 2002,
@@ -9528,10 +9525,15 @@
     {
       "id": 110201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          110201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "While <H>Flora</> have more than 36 stacks of [Reprise], gain 1 stack of [Symphony] every 0.5 seconds; when [Symphony]'s DMG effect hits fewer than 3 targets, gain 9 additional Combo Points; for every stack of [Symphony] consumed by the <H>Intron Lv. 1</> effect, gain 1 stack of [Thorns] instead.",
+      "desc": "While <H>Flora</> has more than 36 stacks of [Reprise], she gains 1 stack of [Symphony] every 0.5 seconds. When [Symphony]'s Damage effect hits fewer than 3 targets, she gains 9 additional Combo Points. The <H>Intron Lv. 1</> effect now grants her 1 stack of [Thorns] for every stack of [Symphony] it consumes.",
       "charIds": [
         1102
       ]
@@ -9539,8 +9541,13 @@
     {
       "id": 150201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150203
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "Misty Sea Requiem can enhance the [Lunar Hunt] and [Solar Eclipse] effects triggered by <H>Lady Nifle</>'s [Interwoven Cries]. Each time [Interwoven Cries] triggers, it has a 60% chance to grant 1 additional cast of [Lunar Hunt] or [Solar Eclipse] during [Funeral Rite] and extend the duration of [Funeral Rite] by 0.5s.",
       "charIds": [
@@ -9550,8 +9557,13 @@
     {
       "id": 150202,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>Lady Nifle</> no longer switches to [Lunar Hunt] after casting [Solar Eclipse].",
       "charIds": [
@@ -9561,8 +9573,13 @@
     {
       "id": 150203,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>Lady Nifle</>'s [Lunar Hunt] deals 150.0% more damage, and she no longer switches to [Solar Eclipse] after casting [Lunar Hunt].",
       "charIds": [
@@ -9584,13 +9601,19 @@
     {
       "id": 180101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180101,
+          180112
+        ]
+      },
       "activateSkills": {
         "180101": 180112
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Fina</>'s [\"On a Warm Afternoon\"] now consumes ammo equal to 10.0% of your ranged weapon's Max Ammo (up to 5 rounds). It deals [Ammo Consumed×34.0%] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. This skill's DMG increases by 3.0% (independent), stacking up to 10 times.\n[Nightingale] then remains in place, consuming ammo and dealing DMG in the same way every 0.5 seconds. Press and hold to end the effect. The effect also ends when the magazine is empty. The DMG bonus stacks reset when the skill is cast again.",
+      "desc": "<H>Fina's</> [\"On a Warm Afternoon\"] now consumes ammo equal to 10.0% of your ranged weapon's Max Ammo (up to 5 rounds). It deals [Ammo Consumed×34.0%] Lumino DMG to enemies in an area in front of you. This counts as Ranged Weapon DMG. The skill also gains an independent 3.0% damage bonus that stacks up to 10 times.\n[Nightingale] then remains in place, consuming ammo and dealing damage in the same way every 0.5 seconds. Press and hold to end the effect. It also ends when the magazine is empty. The damage bonus stacks reset when the skill is cast again.",
       "charIds": [
         1801
       ]
@@ -9598,13 +9621,19 @@
     {
       "id": 180102,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180102,
+          180123
+        ]
+      },
       "activateSkills": {
         "180102": 180123
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Fina</>'s [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides bonus DMG of the four summons' respective elements. Each deals 267.0% DMG of that element to enemies within the field once every 2.0 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked).\nWhile the field is active, taking DMG no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects.",
+      "desc": "<H>Fina's</> [Boisterous Tea Party] is enhanced: [Nightingale], [Hound], [Unicorn], and [Butterfly] appear simultaneously, granting Fina and her allies a single buff that provides 20.0% additional damage of each of the four summons' respective elements. Each deals 267.0% damage of that element to enemies within the field once every 2.0 seconds. This counts as Ranged Weapon DMG and triggers [\"To Be Continued\"] once (if unlocked). While the field is active, taking damage no longer causes Hitstun, field switching is disabled, and [\"On a Warm Afternoon\"] no longer switches between effects.",
       "charIds": [
         1801
       ]
@@ -9612,10 +9641,15 @@
     {
       "id": 210101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          210101
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "Each time <H>Rebecca</>'s [Aurelia Aurita] hits a target, it has a 30.0% chance to deal one additional instance of 12000.0% Summon DMG to that target.",
+      "desc": "Each time <H>Rebecca</>'s [Aurelia Aurita] attacks, it has a 30.0% chance to deal one additional instance of Hydro Damage to enemies within range. This damage has a multiplier of 12000.0%.",
       "charIds": [
         2101
       ]
@@ -9623,8 +9657,13 @@
     {
       "id": 240101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "The Skill Intensity Increase granted by <H>Fushu</>'s [Nine-Needle Therapy] is no longer capped.",
       "charIds": [
@@ -9634,8 +9673,13 @@
     {
       "id": 240102,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "When <H>Fushu</> casts [Holistic Harmony], she no longer applies [Nine-Needle Therapy] to her allies. Instead, her PEN stats increase by 3.4% of her Skill Intensity.",
       "charIds": [
@@ -9656,9 +9700,14 @@
     {
       "id": 310201,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310202
+        ]
+      },
       "passiveEffectId": 310211,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>Hilda</>'s [Pyrolytic Cleaning] no longer makes [Dirtexpellers] continuously circle her and fire [Hyperthermal Purgejet]. Instead, it sets [Dirtexpellers]' automatic firing interval to 0.2 and damage multiplier to 903.6%.",
       "charIds": [
@@ -9668,9 +9717,14 @@
     {
       "id": 310202,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310203
+        ]
+      },
       "passiveEffectId": 310212,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "While <H>Hilda</>'s [Elegant Anger] is active, she deals 200.0% more damage, and her ranged weapon automatically reloads when its magazine is empty.",
       "charIds": [
@@ -9680,13 +9734,19 @@
     {
       "id": 320301,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320302,
+          320312
+        ]
+      },
       "activateSkills": {
         "320302": 320312
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Katya</>'s [Ready, Aim, Meow!] no longer summons small [Kitty Cannons] or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by 261.9% in [Rapid Fire Mode], 338.4% in [Piercing Mode] and 422.7% in [Bombardment Mode].",
+      "desc": "<H>Katya</>'s [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by 261.9% in [Rapid Fire Mode], 338.4% in [Piercing Mode] and 422.7% in [Bombardment Mode].",
       "charIds": [
         3203
       ]
@@ -9694,9 +9754,14 @@
     {
       "id": 320302,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320303
+        ]
+      },
       "passiveEffectId": 320311,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>Katya</>'s [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds 300.0, it consumes 1.0 stacks of [Pyro Disruption] on its target, dealing one additional instance of 500.0% Pyro Overflow Damage to that target.",
       "charIds": [
@@ -9706,9 +9771,14 @@
     {
       "id": 420101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          420101
+        ]
+      },
       "passiveEffectId": 420111,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>Yuming</>'s casting [Starlight Descent] or [Starstorm Descent] costs 24 Sanity and puts him back in the air afterwards. Each cast counts as 1 cast of [Precipitous Thunderfall].\nAt Combo Level S, [Starstorm Descent] ignores 100.0% of the target's DEF when dealing DMG and consumes all Combo Points.",
       "charIds": [

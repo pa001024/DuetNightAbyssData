@@ -3453,16 +3453,16 @@
   },
   {
     "id": 21021,
-    "name": "UI_Accessory_Name_21021",
-    "desc": "UI_Accessory_Desc_21021",
+    "name": "Trail of Trouble",
+    "desc": "Etch your trail into the hearts of your enemies.",
     "icon": "T_Fashion_Fx58",
     "rarity": 5,
     "unlock": "Available through Prism Exchange"
   },
   {
     "id": 21022,
-    "name": "UI_Accessory_Name_21022",
-    "desc": "UI_Accessory_Desc_21022",
+    "name": "Sacred Wake: Opaque White",
+    "desc": "Stardust and fallen feathers scatter behind — embers left behind as faith drifts through the world.",
     "icon": "T_Fashion_Fx60",
     "rarity": 5,
     "unlock": "Available through Prism Exchange"

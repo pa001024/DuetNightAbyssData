@@ -1,6 +1,7 @@
 require("UnLua")
 local EquipItem = require("BluePrints.UI.WBP.DNASeasonEquip.DNASeasonEquipItem")
 local SeasonBagInput = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagInput")
+local RecycleInput = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagRecycleInput")
 local M = Class({
   "BluePrints.UI.UI_PC.Common.Common_Item.WBP_Com_Item_Base_C"
 })
@@ -25,6 +26,7 @@ function M.GetBagView()
 end
 
 function M:InitData(Content)
+  RecycleInput.Cancel(self)
   self.bIsDealWithVirtualAccept = Content and Content.BagTipsType ~= nil
   M.Super.InitData(self, Content)
   M.ApplySpecial(self, Content.DNASeasonIconViewModel)
@@ -79,7 +81,25 @@ function M:OnAddedToFocusPath(InFocusEvent)
   end
 end
 
+function M.ClearRecycleAcceptForItem(Widget)
+  local Content = Widget.Content
+  local Owner = Content and Content.ParentWidget
+  local Bag = Owner and Owner.OwnerPanel
+  local Accept = Bag and Bag.RecycleAcceptRepeat
+  if Accept and Accept.Widget == Widget and Bag.ClearRecycleAcceptRepeat then
+    Bag:ClearRecycleAcceptRepeat()
+  end
+end
+
+function M.ClearRecycleAcceptOnKeyUp(Widget, Event)
+  local KeyName = UE4.UFormulaFunctionLibrary.Key_GetFName(UE4.UKismetInputLibrary.GetKey(Event))
+  if KeyName == UIConst.GamePadKey.FaceButtonBottom then
+    M.ClearRecycleAcceptForItem(Widget)
+  end
+end
+
 function M:OnRemovedFromFocusPath(InFocusEvent)
+  M.ClearRecycleAcceptForItem(self)
   self.IsInFocusPath = false
   self:SetSelected(false)
   if M.Super.OnRemovedFromFocusPath then
@@ -99,6 +119,7 @@ function M:OnFocusReceived(MyGeometry, InFocusEvent)
 end
 
 function M:OnFocusLost(InFocusEvent)
+  M.ClearRecycleAcceptForItem(self)
   local BagView = M.GetBagView()
   if BagView and BagView.OnBagTipsItemFocusLost then
     BagView:OnBagTipsItemFocusLost(self)
@@ -117,6 +138,16 @@ function M:HandleBagItemPreviewKey(MyGeometry, InKeyEvent)
   local KeyName = UE4.UFormulaFunctionLibrary.Key_GetFName(UE4.UKismetInputLibrary.GetKey(InKeyEvent))
   if KeyName ~= UIConst.GamePadKey.FaceButtonBottom then
     return nil
+  end
+  local Bag = Owner and Owner.OwnerPanel
+  if Bag and Bag.HandleBagGamepadKey then
+    if SeasonBagInput.IsInputBlocked(Bag) then
+      return UE4.UWidgetBlueprintLibrary.Handled()
+    end
+    local InputEvent = UE4.UWidgetBlueprintLibrary.GetInputEventFromKeyEvent(InKeyEvent)
+    if self.Content.bRecycleInlay and UE4.UKismetInputLibrary.InputEvent_IsRepeat(InputEvent) then
+      return UE4.UWidgetBlueprintLibrary.Handled()
+    end
   end
   local RightMouseEvent = self.Content and self.Content.OnRightMouseButtonDownEvent
   if RightMouseEvent and RightMouseEvent.Callback and not self.NotInteractive then
@@ -138,6 +169,14 @@ function M:OnPreviewKeyDown(MyGeometry, InKeyEvent)
   end
   if M.Super.OnPreviewKeyDown then
     return M.Super.OnPreviewKeyDown(self, MyGeometry, InKeyEvent)
+  end
+  return UE4.UWidgetBlueprintLibrary.Unhandled()
+end
+
+function M:OnKeyUp(MyGeometry, InKeyEvent)
+  M.ClearRecycleAcceptOnKeyUp(self, InKeyEvent)
+  if M.Super.OnKeyUp then
+    return M.Super.OnKeyUp(self, MyGeometry, InKeyEvent)
   end
   return UE4.UWidgetBlueprintLibrary.Unhandled()
 end
@@ -248,6 +287,17 @@ local function IsIdleBagRightButton(Widget, MouseEvent)
   return Button.KeyName == "RightMouseButton"
 end
 
+function M:OnPreviewMouseButtonDown(MyGeometry, MouseEvent)
+  local Reply = M.Super.OnPreviewMouseButtonDown(self, MyGeometry, MouseEvent)
+  RecycleInput.Start(self, MouseEvent)
+  return Reply
+end
+
+function M:OnMouseLeave(...)
+  RecycleInput.Cancel(self)
+  return M.Super.OnMouseLeave(self, ...)
+end
+
 function M:OnMouseButtonDown(MyGeometry, MouseEvent)
   if IsIdleBagRightButton(self, MouseEvent) then
     return UE4.UWidgetBlueprintLibrary.Handled()
@@ -261,6 +311,9 @@ function M:OnMouseButtonDown(MyGeometry, MouseEvent)
 end
 
 function M:OnMouseButtonUp(MyGeometry, MouseEvent)
+  if UE4.UKismetInputLibrary.PointerEvent_GetEffectingButton(MouseEvent).KeyName == "RightMouseButton" then
+    RecycleInput.Cancel(self)
+  end
   if IsIdleBagRightButton(self, MouseEvent) then
     return UE4.UWidgetBlueprintLibrary.Handled()
   end
@@ -268,10 +321,21 @@ function M:OnMouseButtonUp(MyGeometry, MouseEvent)
 end
 
 function M:OnMouseCaptureLost()
+  RecycleInput.Cancel(self)
   local BagView = self.Content and self.Content.BagTipsType and M.GetBagView()
   if BagView and BagView.OnBagTipsPressReleased then
     BagView:OnBagTipsPressReleased()
   end
+end
+
+function M:BP_OnEntryReleased()
+  RecycleInput.Cancel(self)
+  M.Super.BP_OnEntryReleased(self)
+end
+
+function M:Destruct()
+  RecycleInput.Cancel(self)
+  M.Super.Destruct(self)
 end
 
 function M:OpenClickItemDetails(MenuAnchor, Extra)

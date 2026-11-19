@@ -8,7 +8,13 @@ local HookStopDuration = 1
 local TeleportConfirmDialogId = 100267
 local AlarmSoundEvent = "event:/ui/common/toast_warning_pre"
 local TextSoundEvent = "event:/ui/common/toast_warning"
+local AlarmSoundTimes = {
+  0,
+  1.583,
+  2.867
+}
 local TextSoundDelay = 2.85
+local AlarmSoundTimerKeyPrefix = "RiftToastWarningAlarmSound"
 local TextSoundTimerKey = "RiftToastWarningTextSound"
 
 function M:Initialize(Initializer)
@@ -35,8 +41,16 @@ function M:OnLoaded(...)
 end
 
 function M:PlayInSound()
-  self:RemoveTimer(TextSoundTimerKey)
+  self:StopInSound()
   AudioManager(self):PlayUISound(self, AlarmSoundEvent, nil, nil)
+  for Index = 2, #AlarmSoundTimes do
+    self:AddTimer(AlarmSoundTimes[Index], function()
+      if not IsValid(self) then
+        return
+      end
+      AudioManager(self):PlayUISound(self, AlarmSoundEvent, nil, nil)
+    end, false, 0, AlarmSoundTimerKeyPrefix .. Index)
+  end
   self:AddTimer(TextSoundDelay, function()
     if not IsValid(self) then
       return
@@ -45,9 +59,16 @@ function M:PlayInSound()
   end, false, 0, TextSoundTimerKey)
 end
 
+function M:StopInSound()
+  for Index = 2, #AlarmSoundTimes do
+    self:RemoveTimer(AlarmSoundTimerKeyPrefix .. Index)
+  end
+  self:RemoveTimer(TextSoundTimerKey)
+end
+
 function M:Destruct()
   self:StopListeningForInputAction(TeleportActionName, EInputEvent.IE_Pressed)
-  self:RemoveTimer(TextSoundTimerKey)
+  self:StopInSound()
   if IsValid(self.GameInputModeSubsystem) then
     self.GameInputModeSubsystem.OnInputMethodChanged:Remove(self, self.OnUpdateUIStyleByInputTypeChange)
   end
@@ -199,7 +220,7 @@ function M:Close()
   self._bIsClosing = true
   self.IsBeginToClose = true
   self:StopListeningForInputAction(TeleportActionName, EInputEvent.IE_Pressed)
-  self:RemoveTimer(TextSoundTimerKey)
+  self:StopInSound()
   if self.In then
     self:StopAnimation(self.In)
   end

@@ -8959,7 +8959,7 @@
       "monsterLevel": 240,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9034,7 +9034,7 @@
       "monsterLevel": 244,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9106,7 +9106,7 @@
       "monsterLevel": 248,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9178,7 +9178,7 @@
       "monsterLevel": 252,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9250,7 +9250,7 @@
       "monsterLevel": 256,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9325,7 +9325,7 @@
       "monsterLevel": 260,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9397,7 +9397,7 @@
       "monsterLevel": 264,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9469,7 +9469,7 @@
       "monsterLevel": 268,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9541,7 +9541,7 @@
       "monsterLevel": 272,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9616,7 +9616,7 @@
       "monsterLevel": 276,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9688,7 +9688,7 @@
       "monsterLevel": 280,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9760,7 +9760,7 @@
       "monsterLevel": 284,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9832,7 +9832,7 @@
       "monsterLevel": 288,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9907,7 +9907,7 @@
       "monsterLevel": 292,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -9979,7 +9979,7 @@
       "monsterLevel": 296,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10051,7 +10051,7 @@
       "monsterLevel": 300,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10123,7 +10123,7 @@
       "monsterLevel": 304,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10198,7 +10198,7 @@
       "monsterLevel": 308,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10270,7 +10270,7 @@
       "monsterLevel": 312,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10342,7 +10342,7 @@
       "monsterLevel": 316,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10414,7 +10414,7 @@
       "monsterLevel": 320,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10486,7 +10486,7 @@
       "monsterLevel": 324,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10558,7 +10558,7 @@
       "monsterLevel": 328,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10630,7 +10630,7 @@
       "monsterLevel": 332,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10702,7 +10702,7 @@
       "monsterLevel": 336,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10774,7 +10774,7 @@
       "monsterLevel": 340,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10846,7 +10846,7 @@
       "monsterLevel": 344,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10918,7 +10918,7 @@
       "monsterLevel": 348,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -10990,7 +10990,7 @@
       "monsterLevel": 352,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11062,7 +11062,7 @@
       "monsterLevel": 356,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11134,7 +11134,7 @@
       "monsterLevel": 360,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11206,7 +11206,7 @@
       "monsterLevel": 364,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11278,7 +11278,7 @@
       "monsterLevel": 368,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11350,7 +11350,7 @@
       "monsterLevel": 372,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11422,7 +11422,7 @@
       "monsterLevel": 376,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11494,7 +11494,7 @@
       "monsterLevel": 380,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11566,7 +11566,7 @@
       "monsterLevel": 384,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11638,7 +11638,7 @@
       "monsterLevel": 388,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11710,7 +11710,7 @@
       "monsterLevel": 392,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11782,7 +11782,7 @@
       "monsterLevel": 396,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11854,7 +11854,7 @@
       "monsterLevel": 400,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11926,7 +11926,7 @@
       "monsterLevel": 404,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -11998,7 +11998,7 @@
       "monsterLevel": 408,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12070,7 +12070,7 @@
       "monsterLevel": 412,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12142,7 +12142,7 @@
       "monsterLevel": 416,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12214,7 +12214,7 @@
       "monsterLevel": 420,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12286,7 +12286,7 @@
       "monsterLevel": 424,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12358,7 +12358,7 @@
       "monsterLevel": 428,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12430,7 +12430,7 @@
       "monsterLevel": 432,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12502,7 +12502,7 @@
       "monsterLevel": 436,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12574,7 +12574,7 @@
       "monsterLevel": 440,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12646,7 +12646,7 @@
       "monsterLevel": 444,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12718,7 +12718,7 @@
       "monsterLevel": 448,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12790,7 +12790,7 @@
       "monsterLevel": 452,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12862,7 +12862,7 @@
       "monsterLevel": 456,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -12934,7 +12934,7 @@
       "monsterLevel": 460,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13006,7 +13006,7 @@
       "monsterLevel": 464,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13078,7 +13078,7 @@
       "monsterLevel": 468,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13150,7 +13150,7 @@
       "monsterLevel": 472,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13222,7 +13222,7 @@
       "monsterLevel": 476,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13294,7 +13294,7 @@
       "monsterLevel": 480,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13366,7 +13366,7 @@
       "monsterLevel": 484,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13438,7 +13438,7 @@
       "monsterLevel": 488,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13510,7 +13510,7 @@
       "monsterLevel": 492,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13582,7 +13582,7 @@
       "monsterLevel": 496,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13654,7 +13654,7 @@
       "monsterLevel": 500,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13726,7 +13726,7 @@
       "monsterLevel": 504,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13798,7 +13798,7 @@
       "monsterLevel": 508,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13870,7 +13870,7 @@
       "monsterLevel": 512,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -13942,7 +13942,7 @@
       "monsterLevel": 516,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14014,7 +14014,7 @@
       "monsterLevel": 520,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14086,7 +14086,7 @@
       "monsterLevel": 524,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14158,7 +14158,7 @@
       "monsterLevel": 528,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14230,7 +14230,7 @@
       "monsterLevel": 532,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14302,7 +14302,7 @@
       "monsterLevel": 536,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14374,7 +14374,7 @@
       "monsterLevel": 540,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14446,7 +14446,7 @@
       "monsterLevel": 544,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14518,7 +14518,7 @@
       "monsterLevel": 548,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14590,7 +14590,7 @@
       "monsterLevel": 552,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14662,7 +14662,7 @@
       "monsterLevel": 556,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14734,7 +14734,7 @@
       "monsterLevel": 560,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14806,7 +14806,7 @@
       "monsterLevel": 564,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14878,7 +14878,7 @@
       "monsterLevel": 568,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -14950,7 +14950,7 @@
       "monsterLevel": 572,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15022,7 +15022,7 @@
       "monsterLevel": 576,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15094,7 +15094,7 @@
       "monsterLevel": 580,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15166,7 +15166,7 @@
       "monsterLevel": 584,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15238,7 +15238,7 @@
       "monsterLevel": 588,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15310,7 +15310,7 @@
       "monsterLevel": 592,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15382,7 +15382,7 @@
       "monsterLevel": 596,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15454,7 +15454,7 @@
       "monsterLevel": 600,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15526,7 +15526,7 @@
       "monsterLevel": 604,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15598,7 +15598,7 @@
       "monsterLevel": 608,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15670,7 +15670,7 @@
       "monsterLevel": 612,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15742,7 +15742,7 @@
       "monsterLevel": 616,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15814,7 +15814,7 @@
       "monsterLevel": 620,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15886,7 +15886,7 @@
       "monsterLevel": 624,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -15958,7 +15958,7 @@
       "monsterLevel": 628,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16030,7 +16030,7 @@
       "monsterLevel": 632,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16102,7 +16102,7 @@
       "monsterLevel": 636,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16174,7 +16174,7 @@
       "monsterLevel": 640,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16246,7 +16246,7 @@
       "monsterLevel": 644,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16318,7 +16318,7 @@
       "monsterLevel": 648,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16390,7 +16390,7 @@
       "monsterLevel": 652,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16462,7 +16462,7 @@
       "monsterLevel": 656,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16534,7 +16534,7 @@
       "monsterLevel": 660,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16606,7 +16606,7 @@
       "monsterLevel": 664,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16678,7 +16678,7 @@
       "monsterLevel": 668,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16750,7 +16750,7 @@
       "monsterLevel": 672,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16822,7 +16822,7 @@
       "monsterLevel": 676,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16894,7 +16894,7 @@
       "monsterLevel": 680,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -16966,7 +16966,7 @@
       "monsterLevel": 684,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17038,7 +17038,7 @@
       "monsterLevel": 688,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17110,7 +17110,7 @@
       "monsterLevel": 692,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17182,7 +17182,7 @@
       "monsterLevel": 696,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17254,7 +17254,7 @@
       "monsterLevel": 700,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17326,7 +17326,7 @@
       "monsterLevel": 704,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17398,7 +17398,7 @@
       "monsterLevel": 708,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17470,7 +17470,7 @@
       "monsterLevel": 712,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17542,7 +17542,7 @@
       "monsterLevel": 716,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17614,7 +17614,7 @@
       "monsterLevel": 720,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17686,7 +17686,7 @@
       "monsterLevel": 724,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17758,7 +17758,7 @@
       "monsterLevel": 728,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17830,7 +17830,7 @@
       "monsterLevel": 732,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17902,7 +17902,7 @@
       "monsterLevel": 736,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -17974,7 +17974,7 @@
       "monsterLevel": 740,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18046,7 +18046,7 @@
       "monsterLevel": 744,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18118,7 +18118,7 @@
       "monsterLevel": 748,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18190,7 +18190,7 @@
       "monsterLevel": 752,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18262,7 +18262,7 @@
       "monsterLevel": 756,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18334,7 +18334,7 @@
       "monsterLevel": 760,
       "completeTime": 480,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18406,7 +18406,7 @@
       "monsterLevel": 101,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18473,7 +18473,7 @@
       "monsterLevel": 102,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18540,7 +18540,7 @@
       "monsterLevel": 103,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18607,7 +18607,7 @@
       "monsterLevel": 104,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18674,7 +18674,7 @@
       "monsterLevel": 105,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18741,7 +18741,7 @@
       "monsterLevel": 106,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18808,7 +18808,7 @@
       "monsterLevel": 107,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18875,7 +18875,7 @@
       "monsterLevel": 108,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -18942,7 +18942,7 @@
       "monsterLevel": 109,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19009,7 +19009,7 @@
       "monsterLevel": 110,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19076,7 +19076,7 @@
       "monsterLevel": 111,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19143,7 +19143,7 @@
       "monsterLevel": 112,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19210,7 +19210,7 @@
       "monsterLevel": 113,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19277,7 +19277,7 @@
       "monsterLevel": 114,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19344,7 +19344,7 @@
       "monsterLevel": 115,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19411,7 +19411,7 @@
       "monsterLevel": 116,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19478,7 +19478,7 @@
       "monsterLevel": 117,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19545,7 +19545,7 @@
       "monsterLevel": 118,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19612,7 +19612,7 @@
       "monsterLevel": 119,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19679,7 +19679,7 @@
       "monsterLevel": 120,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19746,7 +19746,7 @@
       "monsterLevel": 121,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19813,7 +19813,7 @@
       "monsterLevel": 122,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19880,7 +19880,7 @@
       "monsterLevel": 123,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -19947,7 +19947,7 @@
       "monsterLevel": 124,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20014,7 +20014,7 @@
       "monsterLevel": 125,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20081,7 +20081,7 @@
       "monsterLevel": 126,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20148,7 +20148,7 @@
       "monsterLevel": 127,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20215,7 +20215,7 @@
       "monsterLevel": 128,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20282,7 +20282,7 @@
       "monsterLevel": 129,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20349,7 +20349,7 @@
       "monsterLevel": 130,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20419,7 +20419,7 @@
       "monsterLevel": 131,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20486,7 +20486,7 @@
       "monsterLevel": 132,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20553,7 +20553,7 @@
       "monsterLevel": 133,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20620,7 +20620,7 @@
       "monsterLevel": 134,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20687,7 +20687,7 @@
       "monsterLevel": 135,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20754,7 +20754,7 @@
       "monsterLevel": 136,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20821,7 +20821,7 @@
       "monsterLevel": 137,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20888,7 +20888,7 @@
       "monsterLevel": 138,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -20955,7 +20955,7 @@
       "monsterLevel": 139,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21022,7 +21022,7 @@
       "monsterLevel": 140,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21089,7 +21089,7 @@
       "monsterLevel": 141,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21156,7 +21156,7 @@
       "monsterLevel": 142,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21223,7 +21223,7 @@
       "monsterLevel": 143,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21290,7 +21290,7 @@
       "monsterLevel": 144,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21357,7 +21357,7 @@
       "monsterLevel": 145,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21427,7 +21427,7 @@
       "monsterLevel": 146,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21494,7 +21494,7 @@
       "monsterLevel": 147,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21561,7 +21561,7 @@
       "monsterLevel": 148,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21628,7 +21628,7 @@
       "monsterLevel": 149,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21695,7 +21695,7 @@
       "monsterLevel": 150,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21762,7 +21762,7 @@
       "monsterLevel": 151,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21829,7 +21829,7 @@
       "monsterLevel": 152,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21896,7 +21896,7 @@
       "monsterLevel": 153,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -21963,7 +21963,7 @@
       "monsterLevel": 154,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22030,7 +22030,7 @@
       "monsterLevel": 155,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22097,7 +22097,7 @@
       "monsterLevel": 156,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22164,7 +22164,7 @@
       "monsterLevel": 157,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22231,7 +22231,7 @@
       "monsterLevel": 158,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22298,7 +22298,7 @@
       "monsterLevel": 159,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22365,7 +22365,7 @@
       "monsterLevel": 160,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22435,7 +22435,7 @@
       "monsterLevel": 161,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22502,7 +22502,7 @@
       "monsterLevel": 162,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22569,7 +22569,7 @@
       "monsterLevel": 163,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22636,7 +22636,7 @@
       "monsterLevel": 164,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22703,7 +22703,7 @@
       "monsterLevel": 165,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22770,7 +22770,7 @@
       "monsterLevel": 166,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22837,7 +22837,7 @@
       "monsterLevel": 167,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22904,7 +22904,7 @@
       "monsterLevel": 168,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -22971,7 +22971,7 @@
       "monsterLevel": 169,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23038,7 +23038,7 @@
       "monsterLevel": 170,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23105,7 +23105,7 @@
       "monsterLevel": 171,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23172,7 +23172,7 @@
       "monsterLevel": 172,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23239,7 +23239,7 @@
       "monsterLevel": 173,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23306,7 +23306,7 @@
       "monsterLevel": 174,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23373,7 +23373,7 @@
       "monsterLevel": 175,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23440,7 +23440,7 @@
       "monsterLevel": 176,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23507,7 +23507,7 @@
       "monsterLevel": 177,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23574,7 +23574,7 @@
       "monsterLevel": 178,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23641,7 +23641,7 @@
       "monsterLevel": 179,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23708,7 +23708,7 @@
       "monsterLevel": 180,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23778,7 +23778,7 @@
       "monsterLevel": 181,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23845,7 +23845,7 @@
       "monsterLevel": 182,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23912,7 +23912,7 @@
       "monsterLevel": 183,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -23979,7 +23979,7 @@
       "monsterLevel": 184,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24046,7 +24046,7 @@
       "monsterLevel": 185,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24113,7 +24113,7 @@
       "monsterLevel": 186,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24180,7 +24180,7 @@
       "monsterLevel": 187,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24247,7 +24247,7 @@
       "monsterLevel": 188,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24314,7 +24314,7 @@
       "monsterLevel": 189,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24381,7 +24381,7 @@
       "monsterLevel": 190,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24448,7 +24448,7 @@
       "monsterLevel": 191,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24515,7 +24515,7 @@
       "monsterLevel": 192,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24582,7 +24582,7 @@
       "monsterLevel": 193,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24649,7 +24649,7 @@
       "monsterLevel": 194,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24716,7 +24716,7 @@
       "monsterLevel": 195,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24783,7 +24783,7 @@
       "monsterLevel": 196,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24850,7 +24850,7 @@
       "monsterLevel": 197,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24917,7 +24917,7 @@
       "monsterLevel": 198,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -24984,7 +24984,7 @@
       "monsterLevel": 199,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25051,7 +25051,7 @@
       "monsterLevel": 200,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25121,7 +25121,7 @@
       "monsterLevel": 202,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25188,7 +25188,7 @@
       "monsterLevel": 204,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25255,7 +25255,7 @@
       "monsterLevel": 206,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25322,7 +25322,7 @@
       "monsterLevel": 208,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25392,7 +25392,7 @@
       "monsterLevel": 210,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25459,7 +25459,7 @@
       "monsterLevel": 212,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25526,7 +25526,7 @@
       "monsterLevel": 214,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25593,7 +25593,7 @@
       "monsterLevel": 216,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25663,7 +25663,7 @@
       "monsterLevel": 218,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25730,7 +25730,7 @@
       "monsterLevel": 220,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25797,7 +25797,7 @@
       "monsterLevel": 222,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25864,7 +25864,7 @@
       "monsterLevel": 224,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -25934,7 +25934,7 @@
       "monsterLevel": 226,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26001,7 +26001,7 @@
       "monsterLevel": 228,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26068,7 +26068,7 @@
       "monsterLevel": 230,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26135,7 +26135,7 @@
       "monsterLevel": 232,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26205,7 +26205,7 @@
       "monsterLevel": 234,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26272,7 +26272,7 @@
       "monsterLevel": 236,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26339,7 +26339,7 @@
       "monsterLevel": 238,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26406,7 +26406,7 @@
       "monsterLevel": 240,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26476,7 +26476,7 @@
       "monsterLevel": 244,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26543,7 +26543,7 @@
       "monsterLevel": 248,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26610,7 +26610,7 @@
       "monsterLevel": 252,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26677,7 +26677,7 @@
       "monsterLevel": 256,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26747,7 +26747,7 @@
       "monsterLevel": 260,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26814,7 +26814,7 @@
       "monsterLevel": 264,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26881,7 +26881,7 @@
       "monsterLevel": 268,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -26948,7 +26948,7 @@
       "monsterLevel": 272,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27018,7 +27018,7 @@
       "monsterLevel": 276,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27085,7 +27085,7 @@
       "monsterLevel": 280,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27152,7 +27152,7 @@
       "monsterLevel": 284,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27219,7 +27219,7 @@
       "monsterLevel": 288,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27289,7 +27289,7 @@
       "monsterLevel": 292,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27356,7 +27356,7 @@
       "monsterLevel": 296,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27423,7 +27423,7 @@
       "monsterLevel": 300,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27490,7 +27490,7 @@
       "monsterLevel": 304,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27560,7 +27560,7 @@
       "monsterLevel": 308,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27627,7 +27627,7 @@
       "monsterLevel": 312,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27694,7 +27694,7 @@
       "monsterLevel": 316,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27761,7 +27761,7 @@
       "monsterLevel": 320,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27828,7 +27828,7 @@
       "monsterLevel": 324,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27895,7 +27895,7 @@
       "monsterLevel": 328,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -27962,7 +27962,7 @@
       "monsterLevel": 332,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28029,7 +28029,7 @@
       "monsterLevel": 336,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28096,7 +28096,7 @@
       "monsterLevel": 340,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28163,7 +28163,7 @@
       "monsterLevel": 344,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28230,7 +28230,7 @@
       "monsterLevel": 348,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28297,7 +28297,7 @@
       "monsterLevel": 352,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28364,7 +28364,7 @@
       "monsterLevel": 356,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28431,7 +28431,7 @@
       "monsterLevel": 360,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28498,7 +28498,7 @@
       "monsterLevel": 364,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28565,7 +28565,7 @@
       "monsterLevel": 368,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28632,7 +28632,7 @@
       "monsterLevel": 372,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28699,7 +28699,7 @@
       "monsterLevel": 376,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28766,7 +28766,7 @@
       "monsterLevel": 380,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28833,7 +28833,7 @@
       "monsterLevel": 384,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28900,7 +28900,7 @@
       "monsterLevel": 388,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -28967,7 +28967,7 @@
       "monsterLevel": 392,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29034,7 +29034,7 @@
       "monsterLevel": 396,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29101,7 +29101,7 @@
       "monsterLevel": 400,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29168,7 +29168,7 @@
       "monsterLevel": 404,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29235,7 +29235,7 @@
       "monsterLevel": 408,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29302,7 +29302,7 @@
       "monsterLevel": 412,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29369,7 +29369,7 @@
       "monsterLevel": 416,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29436,7 +29436,7 @@
       "monsterLevel": 420,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29503,7 +29503,7 @@
       "monsterLevel": 424,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29570,7 +29570,7 @@
       "monsterLevel": 428,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29637,7 +29637,7 @@
       "monsterLevel": 432,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29704,7 +29704,7 @@
       "monsterLevel": 436,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29771,7 +29771,7 @@
       "monsterLevel": 440,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29838,7 +29838,7 @@
       "monsterLevel": 444,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29905,7 +29905,7 @@
       "monsterLevel": 448,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -29972,7 +29972,7 @@
       "monsterLevel": 452,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30039,7 +30039,7 @@
       "monsterLevel": 456,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30106,7 +30106,7 @@
       "monsterLevel": 460,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30173,7 +30173,7 @@
       "monsterLevel": 464,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30240,7 +30240,7 @@
       "monsterLevel": 468,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30307,7 +30307,7 @@
       "monsterLevel": 472,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30374,7 +30374,7 @@
       "monsterLevel": 476,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30441,7 +30441,7 @@
       "monsterLevel": 480,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30508,7 +30508,7 @@
       "monsterLevel": 484,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30575,7 +30575,7 @@
       "monsterLevel": 488,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30642,7 +30642,7 @@
       "monsterLevel": 492,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30709,7 +30709,7 @@
       "monsterLevel": 496,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30776,7 +30776,7 @@
       "monsterLevel": 500,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30843,7 +30843,7 @@
       "monsterLevel": 504,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30910,7 +30910,7 @@
       "monsterLevel": 508,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -30977,7 +30977,7 @@
       "monsterLevel": 512,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31044,7 +31044,7 @@
       "monsterLevel": 516,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31111,7 +31111,7 @@
       "monsterLevel": 520,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31178,7 +31178,7 @@
       "monsterLevel": 524,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31245,7 +31245,7 @@
       "monsterLevel": 528,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31312,7 +31312,7 @@
       "monsterLevel": 532,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31379,7 +31379,7 @@
       "monsterLevel": 536,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31446,7 +31446,7 @@
       "monsterLevel": 540,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31513,7 +31513,7 @@
       "monsterLevel": 544,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31580,7 +31580,7 @@
       "monsterLevel": 548,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31647,7 +31647,7 @@
       "monsterLevel": 552,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31714,7 +31714,7 @@
       "monsterLevel": 556,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31781,7 +31781,7 @@
       "monsterLevel": 560,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31848,7 +31848,7 @@
       "monsterLevel": 564,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31915,7 +31915,7 @@
       "monsterLevel": 568,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -31982,7 +31982,7 @@
       "monsterLevel": 572,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32049,7 +32049,7 @@
       "monsterLevel": 576,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32116,7 +32116,7 @@
       "monsterLevel": 580,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32183,7 +32183,7 @@
       "monsterLevel": 584,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32250,7 +32250,7 @@
       "monsterLevel": 588,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32317,7 +32317,7 @@
       "monsterLevel": 592,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32384,7 +32384,7 @@
       "monsterLevel": 596,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32451,7 +32451,7 @@
       "monsterLevel": 600,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32518,7 +32518,7 @@
       "monsterLevel": 604,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32585,7 +32585,7 @@
       "monsterLevel": 608,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32652,7 +32652,7 @@
       "monsterLevel": 612,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32719,7 +32719,7 @@
       "monsterLevel": 616,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32786,7 +32786,7 @@
       "monsterLevel": 620,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32853,7 +32853,7 @@
       "monsterLevel": 624,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32920,7 +32920,7 @@
       "monsterLevel": 628,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -32987,7 +32987,7 @@
       "monsterLevel": 632,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33054,7 +33054,7 @@
       "monsterLevel": 636,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33121,7 +33121,7 @@
       "monsterLevel": 640,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33188,7 +33188,7 @@
       "monsterLevel": 644,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33255,7 +33255,7 @@
       "monsterLevel": 648,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33322,7 +33322,7 @@
       "monsterLevel": 652,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33389,7 +33389,7 @@
       "monsterLevel": 656,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33456,7 +33456,7 @@
       "monsterLevel": 660,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33523,7 +33523,7 @@
       "monsterLevel": 664,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33590,7 +33590,7 @@
       "monsterLevel": 668,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33657,7 +33657,7 @@
       "monsterLevel": 672,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33724,7 +33724,7 @@
       "monsterLevel": 676,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33791,7 +33791,7 @@
       "monsterLevel": 680,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33858,7 +33858,7 @@
       "monsterLevel": 684,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33925,7 +33925,7 @@
       "monsterLevel": 688,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -33992,7 +33992,7 @@
       "monsterLevel": 692,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34059,7 +34059,7 @@
       "monsterLevel": 696,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34126,7 +34126,7 @@
       "monsterLevel": 700,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34193,7 +34193,7 @@
       "monsterLevel": 704,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34260,7 +34260,7 @@
       "monsterLevel": 708,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34327,7 +34327,7 @@
       "monsterLevel": 712,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34394,7 +34394,7 @@
       "monsterLevel": 716,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34461,7 +34461,7 @@
       "monsterLevel": 720,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34528,7 +34528,7 @@
       "monsterLevel": 724,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34595,7 +34595,7 @@
       "monsterLevel": 728,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34662,7 +34662,7 @@
       "monsterLevel": 732,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34729,7 +34729,7 @@
       "monsterLevel": 736,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34796,7 +34796,7 @@
       "monsterLevel": 740,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34863,7 +34863,7 @@
       "monsterLevel": 744,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34930,7 +34930,7 @@
       "monsterLevel": 748,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -34997,7 +34997,7 @@
       "monsterLevel": 752,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -35064,7 +35064,7 @@
       "monsterLevel": 756,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002
@@ -35131,7 +35131,7 @@
       "monsterLevel": 760,
       "completeTime": 300,
       "isNodeLayer": 0,
-      "dsEnable": true,
+      "dsEnable": false,
       "dungeonIds": [
         24001,
         24002

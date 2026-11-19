@@ -354,7 +354,7 @@
   {
     "id": 10054,
     "name": "나선의 아공간",
-    "desc": "UI_HeadFrame_Des_10054",
+    "desc": "有效期至下次排行榜结算。",
     "icon": "",
     "access": "나선의 아공간 랭킹 보상으로 획득"
   },
@@ -374,14 +374,14 @@
   },
   {
     "id": 10057,
-    "name": "카지아·별빛",
+    "name": "기상천외한 발자취",
     "desc": "프로필 프레임에 사용된다.",
     "icon": "T_Head_Frame52",
     "access": "월간 주문을 통해 획득"
   },
   {
     "id": 10058,
-    "name": "UI_HeadFrame_Name_10058",
+    "name": "星芒",
     "desc": "프로필 프레임에 사용된다.",
     "icon": "T_Head_Frame54",
     "access": "월간 주문을 통해 획득"

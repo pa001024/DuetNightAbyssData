@@ -4,6 +4,7 @@ local SeasonBagCommon = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeason
 local CraftFeedback = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagCraftFeedback")
 local SeasonBagUI = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagUI")
 local SeasonBagListUI = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagListUI")
+local RecycleInput = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagRecycleInput")
 local EquipItem = require("BluePrints.UI.WBP.DNASeasonEquip.DNASeasonEquipItem")
 local DNASeasonActivityBackdrop = require("BluePrints.UI.WBP.Season.Common.DNASeasonActivityBackdrop")
 local DNASeasonUtils = require("Utils.DNASeasonUtils")
@@ -800,6 +801,13 @@ function M:OnItemSecondaryAction(Info)
   return self:ReportRequestResult(SeasonBagController:RequestSecondaryAction(Info))
 end
 
+function M:OnRecycleItemClear(Info)
+  if self.bClosing then
+    return false
+  end
+  return self:ReportRequestResult(SeasonBagController:ClearRecycleItem(Info))
+end
+
 function M:RequestCraftItemDrop(Source, SocketIndex, TargetItemUid)
   if self.bClosing then
     return false
@@ -973,6 +981,31 @@ function M:NotifyOnDataChanged()
   self:RefreshPage()
 end
 
+function M:NotifyOnRecycleQuantityChanged(State, ItemUid)
+  if not self.bAttached or self.bClosing then
+    return
+  end
+  local Backpack = self.Parts and self.Parts.Backpack
+  local Cache = Backpack and Backpack.Cache
+  local bSelectionChanged = false
+  for _, Content in ipairs(Cache and Cache.Contents or {}) do
+    local Info = Content.SeasonBagSlot
+    if Info and Info.ItemUid == ItemUid then
+      local bSelected = (State.RecycleCounts[ItemUid] or 0) > 0
+      bSelectionChanged = Content.bSelectTag ~= bSelected
+      SeasonBagUI.UpdateItemContentState(Content, bSelected, Content.bShadow, Info, State)
+      break
+    end
+  end
+  local Craft = self:GetCraftWidget()
+  if IsValid(Craft) and Craft.RefreshQuantity then
+    Craft:RefreshQuantity(State)
+  end
+  if bSelectionChanged and self.UpdateBottomKeyInfo then
+    self:UpdateBottomKeyInfo()
+  end
+end
+
 function M:NotifyOnStateChanged()
   self:RefreshPage()
 end
@@ -1126,6 +1159,12 @@ function M:DismissBagTips()
 end
 
 function M:DetachController()
+  if self.ClearRecycleAcceptRepeat then
+    self:ClearRecycleAcceptRepeat()
+  end
+  if IsValid(self.SeasonRecycleHoldWidget) then
+    RecycleInput.Cancel(self.SeasonRecycleHoldWidget)
+  end
   if self.bAttached then
     SeasonBagController:UnRegisterEvent(self)
   end

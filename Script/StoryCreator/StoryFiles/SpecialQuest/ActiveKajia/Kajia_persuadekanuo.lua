@@ -272,12 +272,6 @@ return {
           {
             startQuest = "17896973696536887505",
             startPort = "Out",
-            endQuest = "17927240476171593",
-            endPort = "In"
-          },
-          {
-            startQuest = "17927240476171593",
-            startPort = "Out",
             endQuest = "17914586819182812",
             endPort = "In"
           }
@@ -934,7 +928,7 @@ return {
             key = "17927240476171593",
             type = "TalkNode",
             name = "SQ_Task_12081200",
-            pos = {x = 5696.666666666667, y = 279},
+            pos = {x = 5739.298245614035, y = 89.52631578947367},
             propsData = {
               IsNpcNode = false,
               bUseFlowAssetActors = true,

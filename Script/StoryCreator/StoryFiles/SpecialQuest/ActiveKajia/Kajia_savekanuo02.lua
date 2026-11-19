@@ -47,7 +47,7 @@ return {
       key = "1789725127897201",
       type = "StoryNode",
       name = "任务节点",
-      pos = {x = 1628, y = 308},
+      pos = {x = 1628, y = 305.27272727272725},
       propsData = {
         QuestId = 0,
         QuestDescriptionComment = "",
@@ -276,18 +276,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "17899040139178053690",
-            startPort = "Out",
-            endQuest = "17926384195805790609",
-            endPort = "In"
-          },
-          {
-            startQuest = "17926384195805790609",
-            startPort = "Out",
-            endQuest = "17926391978208105811",
-            endPort = "In"
-          },
-          {
             startQuest = "17926391978208105811",
             startPort = "Out",
             endQuest = "17899614512613457797",
@@ -312,12 +300,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "17899724856524613786",
-            startPort = "Out",
-            endQuest = "17899726012834614425",
-            endPort = "In"
-          },
-          {
             startQuest = "17915989220935995",
             startPort = "Out",
             endQuest = "17915989596656493",
@@ -333,12 +315,6 @@ return {
             startQuest = "17932559756674639527",
             startPort = "Out",
             endQuest = "17898953025191161011",
-            endPort = "In"
-          },
-          {
-            startQuest = "17932559756674639527",
-            startPort = "Out",
-            endQuest = "17899721188264610448",
             endPort = "In"
           },
           {
@@ -396,30 +372,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "1789871412503661",
-            startPort = "Out",
-            endQuest = "17939602176588064430",
-            endPort = "In"
-          },
-          {
-            startQuest = "17939602176588064430",
-            startPort = "true",
-            endQuest = "17898717982871726",
-            endPort = "In"
-          },
-          {
-            startQuest = "17926384195805790609",
-            startPort = "Out",
-            endQuest = "17939602634898065380",
-            endPort = "In"
-          },
-          {
-            startQuest = "17939602176588064430",
-            startPort = "false",
-            endQuest = "17926391978208105811",
-            endPort = "In"
-          },
-          {
             startQuest = "17926391978208105811",
             startPort = "Out",
             endQuest = "17899612715222306043",
@@ -442,6 +394,24 @@ return {
             startPort = "Out",
             endQuest = "1789871412503661",
             endPort = "In"
+          },
+          {
+            startQuest = "17915987645993555",
+            startPort = "Out",
+            endQuest = "17899721188264610448",
+            endPort = "In"
+          },
+          {
+            startQuest = "1789871412503661",
+            startPort = "Out",
+            endQuest = "17898717982871726",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899040139178053690",
+            startPort = "Out",
+            endQuest = "17899726012834614425",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -456,7 +426,7 @@ return {
             key = "1789725127898210",
             type = "QuestSuccessNode",
             name = "QuestSuccess",
-            pos = {x = 6347.952087088374, y = 2464.9902875709836},
+            pos = {x = 6611.952087088374, y = 2718.9902875709836},
             propsData = {ModeType = 0}
           },
           ["1789725127898218"] = {
@@ -1053,7 +1023,7 @@ return {
             key = "17899721188264610448",
             type = "UpdateTaskBarAndTaskMainNode",
             name = "更新任务目标节点",
-            pos = {x = 2516.7423525620075, y = -221.21164753108172},
+            pos = {x = 1585.2423525620075, y = 144.78835246891828},
             propsData = {
               NewDescription = "Description_120801_05c",
               NewDetail = "Content_120801_05c",
@@ -1097,7 +1067,7 @@ return {
             key = "17899724079714612682",
             type = "UpdateTaskBarAndTaskMainNode",
             name = "更新任务目标节点",
-            pos = {x = 4694.386703409898, y = -105.21618053341345},
+            pos = {x = 4694.386703409898, y = -107.52387284110576},
             propsData = {
               NewDescription = "Description_120801_05g",
               NewDetail = "Content_120801_05g",
@@ -1122,7 +1092,7 @@ return {
             key = "17899726012834614425",
             type = "SpecialQuestSuccessNode",
             name = "成功完成特殊任务",
-            pos = {x = 6506.626345560209, y = 2132.3158018831236},
+            pos = {x = 4953.03938903847, y = 103.62014970921061},
             propsData = {}
           },
           ["179014827528750688026"] = {
@@ -1332,7 +1302,7 @@ return {
             key = "17926384195805790609",
             type = "TalkNode",
             name = "SQ_Task_12081815",
-            pos = {x = 4723.212255252685, y = 257.5621844414493},
+            pos = {x = 4951.473124817902, y = 267.9969670501449},
             propsData = {
               IsNpcNode = false,
               bUseFlowAssetActors = true,
@@ -1507,7 +1477,7 @@ return {
             key = "17939602634898065380",
             type = "SetVarNode",
             name = "设置变量值",
-            pos = {x = 5034.4759069171505, y = 1790.5572889274772},
+            pos = {x = 5092.4759069171505, y = 1286.5572889274772},
             propsData = {
               VarName = "kajia_haluojiboss",
               VarValue = 1

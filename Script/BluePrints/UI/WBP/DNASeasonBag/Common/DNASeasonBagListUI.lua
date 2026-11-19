@@ -22,12 +22,7 @@ end
 function M.IsSelected(Info, State)
   if State.LeftPanel == SeasonBagCommon.LeftPanel.Craft then
     if State.CraftType == SeasonBagCommon.CraftType.Sell then
-      for _, Uid in ipairs(State.RecycleUids) do
-        if Uid == Info.ItemUid then
-          return true
-        end
-      end
-      return false
+      return ((State.RecycleCounts or {})[Info.ItemUid] or 0) > 0
     end
     return State.CraftSelection ~= nil and State.CraftSelection.ItemUid == Info.ItemUid
   end
@@ -236,7 +231,7 @@ function M.Refresh(Cache, View, State, Owner, Callback)
     else
       local bPageChanged = Content.SeasonBagSlot.PageIndex ~= Info.PageIndex
       local bShadow = SeasonBagUI.GetCraftItemDisabledReason(Info, State) ~= nil
-      SeasonBagUI.UpdateItemContentState(Content, bSelectTag, bShadow, Info)
+      SeasonBagUI.UpdateItemContentState(Content, bSelectTag, bShadow, Info, State)
       if bPageChanged then
         SeasonBagUI.ItemContent(Info, Owner, Callback, bVisualSelected, true, bSelectTag, State, Content)
         M.ApplyPrimaryCallback(Content, Owner, Callback, Info)

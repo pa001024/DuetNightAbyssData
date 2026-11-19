@@ -420,7 +420,7 @@ return ReadOnly("SiftDimens", {
   },
   [100703] = {
     IconPaths = {
-      "nil",
+      "/Game/UI/Texture/Static/Atlas/Season/Tips/T_Season_Tips_Point_02",
       "/Game/UI/Texture/Static/Atlas/Season/Tips/T_Season_Tips_Point_02",
       "/Game/UI/Texture/Static/Atlas/Season/Tips/T_Season_Tips_Point_02",
       "/Game/UI/Texture/Static/Atlas/Season/Tips/T_Season_Tips_Point_02"

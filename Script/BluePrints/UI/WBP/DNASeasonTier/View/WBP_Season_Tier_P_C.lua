@@ -65,7 +65,7 @@ function M:RefreshExitKey()
           Type = "Text",
           ImgShortPath = "Esc",
           Owner = self,
-          ClickCallback = self.OnClickClose
+          ClickCallback = self.OnEscClose
         }
       },
       Desc = GText("UI_BACK"),
@@ -116,6 +116,7 @@ function M:HandleGamepadPreview(InKeyName)
     return true
   end
   if InKeyName == UIConst.GamePadKey.FaceButtonRight then
+    self:PlayCancelClickSound()
     self:OnClickClose()
     return true
   end
@@ -126,11 +127,17 @@ function M:HandleGamepadPreview(InKeyName)
 end
 
 function M:ConfirmSelectTier()
+  self:PlayConfirmClickSound()
   if self:IsConfirmForbidden() then
     self:OnClickConfirmForbidden()
     return
   end
   self:OnClickConfirm()
+end
+
+function M:OnEscClose()
+  self:PlayCancelClickSound()
+  self:OnClickClose()
 end
 
 function M:Destruct()

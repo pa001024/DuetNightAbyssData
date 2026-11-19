@@ -946,13 +946,13 @@ local Data = {
         Attr_TriggerProbModifierRate_CMelee_Name = {
           ContentKR = "일반 근접 무기 발동 확률"
         },
-        Attr_TriggerProbModifierRate_CRange_Name = {
+        Attr_TriggerProbModifierRate_CRanged_Name = {
           ContentKR = "일반 원거리 무기 발동 확률"
         },
         Attr_TriggerProbModifierRate_UMelee_Name = {
           ContentKR = "근접 동조 무기 발동 확률"
         },
-        Attr_TriggerProbModifierRate_URange_Name = {
+        Attr_TriggerProbModifierRate_URanged_Name = {
           ContentKR = "원거리 동조 무기 발동 확률"
         },
         Attr_TriggerProbModifierValue_Name = {
@@ -970,31 +970,31 @@ local Data = {
         Attr_WeaponATKModifierRate_CMelee_Name = {
           ContentKR = "일반 근접 무기 공격력"
         },
-        Attr_WeaponATKModifierRate_CRange_Name = {
+        Attr_WeaponATKModifierRate_CRanged_Name = {
           ContentKR = "일반 원거리 무기 공격력"
         },
         Attr_WeaponATKModifierRate_UMelee_Name = {
           ContentKR = "근접 동조 무기 공격력"
         },
-        Attr_WeaponATKModifierRate_URange_Name = {
+        Attr_WeaponATKModifierRate_URanged_Name = {
           ContentKR = "원거리 동조 무기 공격력"
         },
         Attr_WeaponCRDModifierRate_CMelee_Name = {
           ContentKR = "일반 근접 무기 크리티컬 대미지"
         },
-        Attr_WeaponCRDModifierRate_CRange_Name = {
+        Attr_WeaponCRDModifierRate_CRanged_Name = {
           ContentKR = "일반 원거리 무기 크리티컬 대미지"
         },
         Attr_WeaponCRDModifierRate_UMelee_Name = {
           ContentKR = "근접 동조 무기 크리티컬 대미지"
         },
-        Attr_WeaponCRDModifierRate_URange_Name = {
+        Attr_WeaponCRDModifierRate_URanged_Name = {
           ContentKR = "원거리 동조 무기 크리티컬 대미지"
         },
         Attr_WeaponCRIModifierRate_CMelee_Name = {
           ContentKR = "일반 근접 무기 크리티컬 확률"
         },
-        Attr_WeaponCRIModifierRate_CRange_Name = {
+        Attr_WeaponCRIModifierRate_CRanged_Name = {
           ContentKR = "일반 원거리 무기 크리티컬 확률"
         },
         Attr_WeaponCRIModifierRate_Name = {
@@ -1003,7 +1003,7 @@ local Data = {
         Attr_WeaponCRIModifierRate_UMelee_Name = {
           ContentKR = "근접 동조 무기 크리티컬 확률"
         },
-        Attr_WeaponCRIModifierRate_URange_Name = {
+        Attr_WeaponCRIModifierRate_URanged_Name = {
           ContentKR = "원거리 동조 무기 크리티컬 확률"
         },
         Attr_WindDamageRate_Name = {
@@ -15987,7 +15987,7 @@ local Data = {
           ContentKR = "[오늘의 서프라이즈!] 레벨+2, [두근두근 표식!] 레벨+1"
         },
         GRADEUP_3203_04 = {
-          ContentKR = "[잿더미 표식]이 발동 시 [잿더미 표식]이 부여된 대상에게 [불 속성 혼돈]을 1중첩 부여한다."
+          ContentKR = "[잿더미 표식]이 발동 시 [잿더미 표식]이 부여된 대상에게 [불 속성 혼돈]을 1단계 부여한다."
         },
         GRADEUP_3203_05 = {
           ContentKR = "[냐옹 출격!] 레벨+2, [두근두근 표식!] 레벨+1"
@@ -36740,7 +36740,7 @@ local Data = {
           ContentKR = "월석의 싹x480 이상 상품 구매 시 월석의 싹x360 할인"
         },
         RESOURCE_DESC_VOUCHER_6 = {
-          ContentKR = "월석의 싹x1280 이상 상품 구매 시 월석의 싹x300 할인"
+          ContentKR = "쿠폰 보유 시 할인된 가격으로 푸른 하늘의 노래 시리즈 무기 코스튬을 구매할 수 있다."
         },
         RESOURCE_DESC_WEAPONPIECE = {
           ContentKR = "힘이란 본래 같은 근원에서 나온다. 도구도, 병기도 마찬가지다. 낫은 본래 노동을 위한 것이고, 총은 본래 불꽃놀이여야 한다.\n특수한 경로를 통해 획득하며, 재앙 무기 용해에 사용할 수 있다."
@@ -46011,7 +46011,7 @@ local Data = {
           ContentKR = "원거리 무기로 대미지를 입힐 시 재앙도를 <H>#1</> 획득한다."
         },
         SKILL_10699_03_Name = {
-          ContentKR = "한계·명상"
+          ContentKR = "미지·명상"
         },
         SKILL_10699_04_DESC = {
           ContentKR = "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 원거리 무기의 폭발 범위가 <H>#1</> 증가한다."
@@ -46029,7 +46029,7 @@ local Data = {
           ContentKR = "[연마]를 획득할 때마다 탄창을 채우고 탄약 상자 1개를 생성한다.\n[연마]가 5단계에 도달하면 원거리 무기의 공격력이 상승한다(동조 무기 제외). 상승 수치: 미답의 경지의 대응 속성 <H>#1</>.\n[연마]가 10단계에 도달하면 원거리 무기의 크리티컬 대미지가 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#2</>.\n[연마]가 15단계에 도달하면 원거리 무기의 크리티컬 확률이 상승한다. 상승 수치: 미답의 경지의 대응 속성 <H>#3</>."
         },
         SKILL_10699_06_Name = {
-          ContentKR = "한계·극한"
+          ContentKR = "한계·경계"
         },
         SKILL_10699_07_DESC = {
           ContentKR = "캐릭터 공격력+#1"
@@ -50900,7 +50900,7 @@ local Data = {
           ContentKR = "나선의 아공간 (「꿈의 세계로」 이벤트)"
         },
         Text_SeasonDepute = {
-          ContentKR = "의뢰(「꿈의 세계로」 이벤트)"
+          ContentKR = "의뢰 (「꿈의 세계로」 이벤트)"
         },
         Text_SeasonEquipBreakdown = {
           ContentKR = "승화 장비 분해"
@@ -62533,7 +62533,7 @@ local Data = {
   },
   {
     MinKey = "UI_BPTitle_100004",
-    MaxKey = "UI_BattlePass_RemainTime",
+    MaxKey = "UI_BattlePass_RefreshReminder",
     Loader = function()
       return {
         UI_BPTitle_100004 = {
@@ -62813,6 +62813,12 @@ local Data = {
         UI_Banner_Get_16 = {
           ContentKR = "기이한 악장 이벤트로 획득"
         },
+        UI_Banner_Get_17_1 = {
+          ContentKR = "캔디 드림팩토리 이벤트로 획득"
+        },
+        UI_Banner_Get_17_2 = {
+          ContentKR = "한밤의 망각의 강 이벤트로 획득"
+        },
         UI_Banner_MonthlyCard = {
           ContentKR = "월간 주문"
         },
@@ -63063,21 +63069,21 @@ local Data = {
         UI_BattlePass_QuestToBeFinish = {ContentKR = "미완료"},
         UI_BattlePass_RefreshReminder = {
           ContentKR = "수령하지 않은 견문 퀘스트 보상을 자동 수령했습니다."
-        },
-        UI_BattlePass_RefreshReminder_Title = {
-          ContentKR = "재수령 알림"
-        },
-        UI_BattlePass_RemainTime = {
-          ContentKR = "남은 시간:{空格}"
         }
       }
     end
   },
   {
-    MinKey = "UI_BattlePass_RemainTime_Day",
-    MaxKey = "UI_CHAR_DATA_TEXT_15040202",
+    MinKey = "UI_BattlePass_RefreshReminder_Title",
+    MaxKey = "UI_CHAR_DATA_TEXT_15040105",
     Loader = function()
       return {
+        UI_BattlePass_RefreshReminder_Title = {
+          ContentKR = "재수령 알림"
+        },
+        UI_BattlePass_RemainTime = {
+          ContentKR = "남은 시간:{空格}"
+        },
         UI_BattlePass_RemainTime_Day = {
           ContentKR = "%d일{空格}"
         },
@@ -63639,21 +63645,21 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_15040105 = {
           ContentKR = "호경의 대란이 끝난 뒤, 오랜 시간 나그네들의 목을 옥죄어 오던 묵은 위협도 마침내 사라졌다. 더는 뒷일을 근심할 필요가 없어진 기추파 장인들은 족쇄를 벗어던지고, 전력을 다해 연구에 마음껏 매진할 수 있게 되었다.\n천량사는 산외산에서 갈라져 나간 기추파를 회유하여 산하에 거두고자, 연달아 포고령을 내리며 포상금을 천정부지로 끌어올렸다. 하지만 부름에 응하는 이는 거의 없었고, 대다수의 사람들은 그곳을 떠나려 하지 않았다. 이미 이곳에 적응한 이들은, 진심으로 이곳을 자신들의 보금자리로 여기고 있었기 때문이다."
-        },
-        UI_CHAR_DATA_TEXT_15040201 = {
-          ContentKR = "산외산, 구름 덮인 산속 깊은 곳에 숨겨진 나그네들의 본거지. 세간 사람들은 이곳에 온갖 기이한 환상을 품고 있다.\n어떤 이는 나그네들이 대풍구장의 상식은 물론, 오도의 이치마저 벗어난 존재들이라고 말한다. 그곳에선 곡식 대신 바람과 이슬을 들이마시며, 오직 천지의 영기만을 섭취한다는 것이다. 그중 무공이 뛰어난 자는 하늘과 땅을 제집 드나들 듯 넘나들며, 응천위와도 대등하게 합을 겨룬다고 한다.\n또 어떤 이는 나그네들이 산외산에서 하루 종일 무예만 논한다고 한다. 각자 산봉우리를 하나씩 꿰차고 앉아, 숨소리를 죽이고 명상에 잠겨 있다가, 돌연 매섭게 눈을 번뜩이며 자리에서 일어나, 검을 뽑아 들고 정상을 향해 도전장을 던진다는 것이다. 절벽의 바위들이 그 치열한 싸움에 못 이기고 우수수 떨어져 내려, 계곡 일대엔 늘 작은 산만 한 돌무더기가 쌓여 있다고 한다.\n만약 소설책에나 나올 법한 그 '대협'들이 당장 다음 끼니에 뭘 먹을지 고민한다는 사실을 알게 된다면, 사람들은 아마 실망하여 헛기침을 하며 자리를 뜰 것이다.\n심지어, 이들의 의식주와 경제권을 한 앳된 소녀가 틀어쥐고 있다고 한다면, 십중팔구 말도 안 되는 소리라며 얼굴을 붉히고 언성을 높일 것이다.\n직접 보지 않고서야 누가 믿겠는가. 그 우락부락하고 제멋대로인 나그네들이, 푸른 옷을 입은 검고 양갈래 머리를 늘어뜨린 소녀, 창고지기 소을의 호령 앞에 쥐 죽은 듯 엎드린다는 사실을.\n\"안 돼요!\"\n산외산의 아침은 늘 우렁찬 호통으로 시작된다.\n창고에서 좋은 술이나 육포를 슬쩍하려던 나그네들은 그 소리에 화들짝 놀라, 멋쩍게 두 손을 번쩍 든다. 그러고는 무서운 '상전님'을 향해 능청스레 엎드려 싹싹 빈다. 소을은 허리춤에 두 손을 얹은 채 창고 입구에 버티고 서 있다. 나그네들의 행동에 화가 나서 뺨은 뾰로통하게 달아올랐지만, 온몸에서 풍기는 기세만큼은 매섭기 그지없다.\n사람들이 소을을 진심으로 따르는 까닭은 그녀의 높은 서열 때문만은 아니다. 그보다는 소을이 늘 모든 일을 빈틈없고 꼼꼼하게 처리하기 때문이다. 나그네들에게 정보는 곧 생명인데, 호경성 안에서 벌어지는 모든 일을 낱낱이 파악할 수 있는 이는 소을 단 한 명뿐이다. 소을이 만든 '견기 솔개'는 소리 없이 호경성에 잠입한 뒤 그녀의 눈과 귀가 되어, 성안의 사소한 움직임까지 빠짐없이 보고한다. 소을은 비상한 기억력으로 작은 단서 하나도 놓치지 않고 완벽한 정보로 엮어낸다. 그녀가 산외산에 온 이후, 나그네들은 목숨을 잃거나 다치는 횟수가 거짓말처럼 줄어들었다.\n소녀는 굳게 믿고 있다. 이렇게 하면, 고모 소한자가 진심으로 아꼈던 이 터전을 온전히 지켜낼 수 있다고 말이다."
-        },
-        UI_CHAR_DATA_TEXT_15040202 = {
-          ContentKR = "산외산에는 발 닿는 곳마다 소을의 손길이 깃든 작품들이 놓여 있다. 밭을 가는 거대한 외발소 1호부터 시간을 알려주는 새까지, 그 생김새와 용도는 천차만별이었다. 소을이 만든 기추에는 우측 하단에 조그마한 을조 인장이 찍혀 있어, 누구나 쉽게 그녀의 발명품임을 알아볼 수 있었다.\n소을은 이처럼 용도가 확실한 기계들 외에도, 본인 입으로 \"아무짝에도 쓸모없다\"며 깎아내리는 소형 기계 꼭두각시들도 여럿 만들었다. 이것들은 겉보기엔 그저 산외산의 조경물 같아 보이지만, 새카만 유리 눈알 속에 촬영 모듈만 조립해 넣으면, 산외산을 지키는 정찰병이 되어 실시간으로 정보를 보내왔으니, 그야말로 일거양득의 묘수였다. 진짜 살아 숨 쉬는 듯 깃털과 가죽까지 완벽에 가까운 이 녀석들은, 소을의 섬세한 손끝에서 탄생하여, 산과 들을 맘껏 누비거나 가지 위에 머물며, 갈데없는 이들이 모인 이곳에 경쾌하고 자유로운 분위기를 더해주었다.\n\"난 저 기계 새들이 참 좋아... 소을 누나가 엄청 예쁘게 만들었잖아. 나도 저렇게 하늘을 날 수 있으면 얼마나 좋을까?\"\n\"그렇게 좋아하면서 새총으로 쏴 떨어뜨린 거야?\"\n\"으아앙... 일부러 그런 게 아니야! 착각했다고. 진짜 새인 줄 알고...\"\n\"진짜 새라도 새총으로 쏘면 안 되지!\""
         }
       }
     end
   },
   {
-    MinKey = "UI_CHAR_DATA_TEXT_15040203",
-    MaxKey = "UI_CHAR_DATA_TEXT_32020201",
+    MinKey = "UI_CHAR_DATA_TEXT_15040201",
+    MaxKey = "UI_CHAR_DATA_TEXT_32020102",
     Loader = function()
       return {
+        UI_CHAR_DATA_TEXT_15040201 = {
+          ContentKR = "산외산, 구름 덮인 산속 깊은 곳에 숨겨진 나그네들의 본거지. 세간 사람들은 이곳에 온갖 기이한 환상을 품고 있다.\n어떤 이는 나그네들이 대풍구장의 상식은 물론, 오도의 이치마저 벗어난 존재들이라고 말한다. 그곳에선 곡식 대신 바람과 이슬을 들이마시며, 오직 천지의 영기만을 섭취한다는 것이다. 그중 무공이 뛰어난 자는 하늘과 땅을 제집 드나들 듯 넘나들며, 응천위와도 대등하게 합을 겨룬다고 한다.\n또 어떤 이는 나그네들이 산외산에서 하루 종일 무예만 논한다고 한다. 각자 산봉우리를 하나씩 꿰차고 앉아, 숨소리를 죽이고 명상에 잠겨 있다가, 돌연 매섭게 눈을 번뜩이며 자리에서 일어나, 검을 뽑아 들고 정상을 향해 도전장을 던진다는 것이다. 절벽의 바위들이 그 치열한 싸움에 못 이기고 우수수 떨어져 내려, 계곡 일대엔 늘 작은 산만 한 돌무더기가 쌓여 있다고 한다.\n만약 소설책에나 나올 법한 그 '대협'들이 당장 다음 끼니에 뭘 먹을지 고민한다는 사실을 알게 된다면, 사람들은 아마 실망하여 헛기침을 하며 자리를 뜰 것이다.\n심지어, 이들의 의식주와 경제권을 한 앳된 소녀가 틀어쥐고 있다고 한다면, 십중팔구 말도 안 되는 소리라며 얼굴을 붉히고 언성을 높일 것이다.\n직접 보지 않고서야 누가 믿겠는가. 그 우락부락하고 제멋대로인 나그네들이, 푸른 옷을 입은 검고 양갈래 머리를 늘어뜨린 소녀, 창고지기 소을의 호령 앞에 쥐 죽은 듯 엎드린다는 사실을.\n\"안 돼요!\"\n산외산의 아침은 늘 우렁찬 호통으로 시작된다.\n창고에서 좋은 술이나 육포를 슬쩍하려던 나그네들은 그 소리에 화들짝 놀라, 멋쩍게 두 손을 번쩍 든다. 그러고는 무서운 '상전님'을 향해 능청스레 엎드려 싹싹 빈다. 소을은 허리춤에 두 손을 얹은 채 창고 입구에 버티고 서 있다. 나그네들의 행동에 화가 나서 뺨은 뾰로통하게 달아올랐지만, 온몸에서 풍기는 기세만큼은 매섭기 그지없다.\n사람들이 소을을 진심으로 따르는 까닭은 그녀의 높은 서열 때문만은 아니다. 그보다는 소을이 늘 모든 일을 빈틈없고 꼼꼼하게 처리하기 때문이다. 나그네들에게 정보는 곧 생명인데, 호경성 안에서 벌어지는 모든 일을 낱낱이 파악할 수 있는 이는 소을 단 한 명뿐이다. 소을이 만든 '견기 솔개'는 소리 없이 호경성에 잠입한 뒤 그녀의 눈과 귀가 되어, 성안의 사소한 움직임까지 빠짐없이 보고한다. 소을은 비상한 기억력으로 작은 단서 하나도 놓치지 않고 완벽한 정보로 엮어낸다. 그녀가 산외산에 온 이후, 나그네들은 목숨을 잃거나 다치는 횟수가 거짓말처럼 줄어들었다.\n소녀는 굳게 믿고 있다. 이렇게 하면, 고모 소한자가 진심으로 아꼈던 이 터전을 온전히 지켜낼 수 있다고 말이다."
+        },
+        UI_CHAR_DATA_TEXT_15040202 = {
+          ContentKR = "산외산에는 발 닿는 곳마다 소을의 손길이 깃든 작품들이 놓여 있다. 밭을 가는 거대한 외발소 1호부터 시간을 알려주는 새까지, 그 생김새와 용도는 천차만별이었다. 소을이 만든 기추에는 우측 하단에 조그마한 을조 인장이 찍혀 있어, 누구나 쉽게 그녀의 발명품임을 알아볼 수 있었다.\n소을은 이처럼 용도가 확실한 기계들 외에도, 본인 입으로 \"아무짝에도 쓸모없다\"며 깎아내리는 소형 기계 꼭두각시들도 여럿 만들었다. 이것들은 겉보기엔 그저 산외산의 조경물 같아 보이지만, 새카만 유리 눈알 속에 촬영 모듈만 조립해 넣으면, 산외산을 지키는 정찰병이 되어 실시간으로 정보를 보내왔으니, 그야말로 일거양득의 묘수였다. 진짜 살아 숨 쉬는 듯 깃털과 가죽까지 완벽에 가까운 이 녀석들은, 소을의 섬세한 손끝에서 탄생하여, 산과 들을 맘껏 누비거나 가지 위에 머물며, 갈데없는 이들이 모인 이곳에 경쾌하고 자유로운 분위기를 더해주었다.\n\"난 저 기계 새들이 참 좋아... 소을 누나가 엄청 예쁘게 만들었잖아. 나도 저렇게 하늘을 날 수 있으면 얼마나 좋을까?\"\n\"그렇게 좋아하면서 새총으로 쏴 떨어뜨린 거야?\"\n\"으아앙... 일부러 그런 게 아니야! 착각했다고. 진짜 새인 줄 알고...\"\n\"진짜 새라도 새총으로 쏘면 안 되지!\""
+        },
         UI_CHAR_DATA_TEXT_15040203 = {
           ContentKR = "소은경은 소한자의 동료였다. 천공 소씨 가문 사람은 아니었지만, 성이 같다는 이유로 소한자와 몇 차례 대화를 나눈 적이 있었다.\n소은경이 기억하는 소한자는 그 자체로 압도적인 오라를 뿜어내는 사람이었다. 성격이 소심하고 주눅이 잘 드는 소은경은 알게 모르게 그녀에게 몇 번 도움을 받기도 했다.\n장인들이 구름처럼 모여드는 천량사라 한들, 결국은 벼슬아치들이 모인 관청에 불과했고, 결국 성격 좋고 처세술에 능한 자들만이 활개 칠 수 있는 곳이었다. 내성적인 사람은 제아무리 능력이 뛰어나도 실력을 온전히 인정받지 못하고 묻히곤 했다. 하물며 타고난 재능마저 평범해서, 오로지 이 악물고 노력해서 겨우 여기까지 올라온 소은경에겐 더더욱 그랬다.\n그날도 퇴근 무렵이 되자, 동료 몇 놈이 희희낙락 몰려왔다. 그리곤 분수학원에 가서 변론 구경이나 해야겠다면서, 소은경에게 남은 서류 작업을 떠넘겼다. 어차피 남의 일을 대신 하는 데는 진작에 이골이 나 있던 터라 큰 타격은 없었다. 바로 그때, 소은경은 처음으로 소한자의 목소리를 들었다. 차분하고 나긋하면서도, 단단한 내면이 드러나는 목소리였다.\n\"야, 너희들. 본인 앞가림은 각자 알아서들 하지 그래?\"\n얄미운 동료들은 소한자 앞에서는 감히 찍소리도 못했고, 당장의 곤란한 상황은 해결되었다. 하지만 그녀가 자리를 뜨고 나면, 구겨진 체면을 되찾겠답시고 더 지독하게 소은경을 괴롭힐 게 뻔했다. 그래서 소은경의 마음속에는 원망이 앞섰다.\n'뭔데 나서는 거예요? 당신이 가고 나면 어떻게 될지 생각해 봤어요? 어설픈 동정 때문에 내 입장만 더 곤란해지잖아요.'\n하지만 소한자가 떠나고 난 뒤, 소은경은 깜짝 놀랄 수밖에 없었다. 소한자가 이미 이후의 상황까지 싹 다 정리해 두었던 것이다. 소은경은 온전히 연구에만 몰두할 수 있는 부서로 발령이 났다. 직급상으로는 소한자의 직속 부하가 된 셈이었고, 덕분에 알량한 위세를 믿고 텃세를 부리던 동료들을 마주할 필요가 없게 되었다.\n...부하라니.\n고작 열아홉 살의 나이에 백공부사에 오른 사람의 부하.\n저렇게 대단한 사람이 어째서 그 탄탄대로 같은 앞날을 걷어찼을까? 무엇 때문에 나그네들과 몰래 손을 잡고, 절대 이루어질 리 없는 이상을 좇으려 했던 걸까.\n소은경으로서는 이해할 수 없는 일이었다. 어쩌면 그게 그녀와 천재의 차이였을지도 모른다. 소한자는 기어이 저 높은 하늘에 닿으려 손을 뻗는 사람이고, 자신은 그저 그 뒷모습을 우러러보는 것밖에 못 하는 사람이니까.\n\n소한자가 나그네와 은밀히 내통했다는 소식이 호경에 전해지던 날, 소은경은 여느 때처럼 도면을 그리고 있었다.\n주변은 무척 어수선하고 소란스러웠다. 천량사로 들이닥친 자들이 여기저기서 물건을 때려 부수는 소리가 요란하게 울려 퍼졌다. 다들 혈안이 되어 무언가를 찾고 있는 듯했다.\n소은경이 고개를 돌리자, 가까운 책상 위에 미완성 도면 한 장이 눈에 들어왔다.\n\"저기, 어떤 물건을 아주 오랫동안 날아다니게 하려면 과연 어떤 구조로 만들어야 할까?\"\n소한자는 입에 붓을 문 채 의자에 거꾸로 앉아 있었다. 의자 등받이에 뺨을 딱 붙인 채 끙끙대는 꼴이, 꽤나 골머리를 앓고 있는 듯했다.\n'명색이 천재면서 왜 나한테 묻는 걸까?'\n그런 생각을 하며 소은경은 심드렁하게 대꾸했다.\n\"뭐... 아무래도 가벼울수록 좋지 않겠어요?\"\n\"흠... 재료가 문제겠네.\"\n그녀는 무언가 깨달은 듯, 곧장 고개를 푹 숙이고 도면을 그리기 시작했다.\n하지만 그녀는 끝내 그 도면을 챙기지 못했다. 책상 위에 덩그러니 남은 종이에는, 대충 휘갈긴 새의 밑그림만이 남아 있을 뿐이었다. 퇴근 시간은 진작에 지났고, 이 텅 빈 방엔 오직 소은경 혼자뿐이었다.\n그녀는 저 새를 알았다. 모를 리가 없었다! 소한자는 천재였고, 그녀의 손을 거쳐 탄생한 발명품 중 어설픈 것은 단 하나도 없었다. 이 견기 솔개만 해도 그랬다. 기존의 상식을 깨부수는 구조라, 장인이라면 누구나 눈에 불을 켜고 파고들 만한 물건이었다. 단지, 아직 덜 다듬어진 미완성작이라는 게 문제였다. 바로 그 때문에 비행 도중 집률각에 포획되었고, 결국 소한자가 나그네의 첩자라는 사실까지 모조리 까발려진 것이었다.\n제길.\n대체 이건 왜 안 챙겨 간 거지? 이러다 나까지 소한자랑 나그네들과 한통속으로 묶여버리면 어떡하라고!\n\n\"여기가 소한자가 쓰던 방이냐? 그 여자가 남긴 물건 전부 내놔!\"\n거친 무리가 우르르 들이닥치며 윽박질렀다.\n\"...저기 있는 책들이 전부예요.\"\n소은경은 기어들어 가는 목소리로 답하며 고개를 푹 숙였다.\n책상 밑으로 숨긴 그녀의 손바닥 안에는, 구깃구깃해진 종이 한 장이 쥐어져 있었다.\n그로부터 사흘 뒤, 소씨 저택 대문 앞에 발신인이 없는 서신 한 통이 놓였다. 그 안에는 도면 한 장이 들어 있었다."
         },
@@ -64247,21 +64253,21 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_32020102 = {
           ContentKR = "드문 휴일에도 카밀라는 긴장을 놓지 않으며, 가끔은 장부 앞에 앉아 꼼꼼하게 수입을 확인한다. 카밀라에게, 돈은 흐르는 물과 같다. 잘 흘러가게만 하면 끊임없이 새 생명을 피워낼 수 있지만, 쌓아두기만 한다면 결국 고인 채 생명력을 잃고 사라진다는 것이다. '돈의 중요성을 언제 처음 깨달았느냐'고 물으면, 카밀라는 씁쓸한 미소를 지으며 이렇게 말한다. \"어렸을 때 밥도 못 먹을 만큼 힘들었거든. 거기다 절대 겪고 싶지 않을 엄마까지 있었지.\""
-        },
-        UI_CHAR_DATA_TEXT_32020103 = {
-          ContentKR = "카밀라의 창고에는 돈이나 값진 물건은 없었다. 오직 낡은 소품들과 빛바랜 편지 두 장이 다였다. 편지 하나는 오랜 세월 손때가 묻어 너덜너덜해진 상태로, 앞면엔 '사랑하는 베르샤에게'라는 글귀가 쓰여 있었다. 다른 하나는 좀 더 최근의 것으로, 첫 번째 편지와 같은 필체였지만, 눈살을 찌푸리게 만드는 상스러운 말들이 뒤덮여 있었다.\n카밀라는 두 편지 모두 아버지가 엄마에게 보낸 것이라고 했다. 두 번째 편지의 거친 욕설은 첫 번째 편지의 달콤하고 애정 어린 고백과 대조를 이루었고, 결국 짙은 향의 독주가 되어 엄마를 완전히 무너뜨렸다. \n이 모든 걸 이야기하는 카밀라의 얼굴에는 아무런 감정도 드러나지 않았다. 마치 자기와는 상관없는 해묵은 옛이야기라는 듯, 담담하게 말을 이어갈 뿐이었다. 만약 누군가 카밀라의 호수 같은 눈동자에 뛰어든다면, 아마도 호수면에 이는 물결 사이로 그녀의 숨겨진 마음을 조금이나마 읽어낼 수 있을지도 모른다."
-        },
-        UI_CHAR_DATA_TEXT_32020201 = {
-          ContentKR = "카밀라 스칼렛은 아이스레이크 시티에서 모르는 사람이 없을 정도로 유명하다.\n카밀라는 자신이 만든 술로 사람들의 입맛을 사로잡고, 능숙한 사교 수완으로 손님을 끌어모은다. 게다가 신비로운 매력까지 더해져서, 늘 주위 사람들의 호기심을 자극하는 인물이다.\n카밀라의 과거는 베일에 싸여 있으며, 가장 가까운 지인조차 그녀의 진짜 모습을 알지 못한다. 그래서 사람들은 보통 그냥 아스포델의 주인쯤으로만 생각하고, 일부러 적당한 거리를 두는 편이다."
         }
       }
     end
   },
   {
-    MinKey = "UI_CHAR_DATA_TEXT_32020202",
-    MaxKey = "UI_CHAR_DATA_TEXT_53010201",
+    MinKey = "UI_CHAR_DATA_TEXT_32020103",
+    MaxKey = "UI_CHAR_DATA_TEXT_53010104",
     Loader = function()
       return {
+        UI_CHAR_DATA_TEXT_32020103 = {
+          ContentKR = "카밀라의 창고에는 돈이나 값진 물건은 없었다. 오직 낡은 소품들과 빛바랜 편지 두 장이 다였다. 편지 하나는 오랜 세월 손때가 묻어 너덜너덜해진 상태로, 앞면엔 '사랑하는 베르샤에게'라는 글귀가 쓰여 있었다. 다른 하나는 좀 더 최근의 것으로, 첫 번째 편지와 같은 필체였지만, 눈살을 찌푸리게 만드는 상스러운 말들이 뒤덮여 있었다.\n카밀라는 두 편지 모두 아버지가 엄마에게 보낸 것이라고 했다. 두 번째 편지의 거친 욕설은 첫 번째 편지의 달콤하고 애정 어린 고백과 대조를 이루었고, 결국 짙은 향의 독주가 되어 엄마를 완전히 무너뜨렸다. \n이 모든 걸 이야기하는 카밀라의 얼굴에는 아무런 감정도 드러나지 않았다. 마치 자기와는 상관없는 해묵은 옛이야기라는 듯, 담담하게 말을 이어갈 뿐이었다. 만약 누군가 카밀라의 호수 같은 눈동자에 뛰어든다면, 아마도 호수면에 이는 물결 사이로 그녀의 숨겨진 마음을 조금이나마 읽어낼 수 있을지도 모른다."
+        },
+        UI_CHAR_DATA_TEXT_32020201 = {
+          ContentKR = "카밀라 스칼렛은 아이스레이크 시티에서 모르는 사람이 없을 정도로 유명하다.\n카밀라는 자신이 만든 술로 사람들의 입맛을 사로잡고, 능숙한 사교 수완으로 손님을 끌어모은다. 게다가 신비로운 매력까지 더해져서, 늘 주위 사람들의 호기심을 자극하는 인물이다.\n카밀라의 과거는 베일에 싸여 있으며, 가장 가까운 지인조차 그녀의 진짜 모습을 알지 못한다. 그래서 사람들은 보통 그냥 아스포델의 주인쯤으로만 생각하고, 일부러 적당한 거리를 두는 편이다."
+        },
         UI_CHAR_DATA_TEXT_32020202 = {
           ContentKR = "아이스레이크 시티에 사는 카론 사람들 사이에는 이런 이야기가 전해진다. 충분한 값을 치르면 카밀라에게서 '자유'를 살 수 있다는 것이다. '자유'의 값은 오직 카밀라의 기분에 따라 정해진다. 때로는 엄청난 금화나 은화를 내야 할 때도 있고, 어떤 날엔 가벼운 포옹만으로도 충분하다. 물론 이 거래가 항상 안전한 건 아니다. 과정에서 어떤 문제가 생겨도 카밀라는 책임지지 않는다. 그럼에도 많은 사람들은 위험을 감수하며, 카밀라에게서 제국을 떠날 희망을 엿본다."
         },
@@ -64855,21 +64861,21 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_53010104 = {
           ContentKR = "당신은 자신도 모르게 상상한다. 만약 프시케가 무사히 각성에 성공했다면, 두 사람은 함께 싸우는 동료가 되었을 것이다. \n프시케는 그녀가 가장 좋아하는 나비처럼 날개를 펼치고 하늘을 날아다녔을 것이다. 전투가 끝날 때면 날개를 접고 당신 앞에 살포시 내려앉았을 것이다. 마치 나비가 꽃잎 위에 앉아 쉬는 것처럼."
-        },
-        UI_CHAR_DATA_TEXT_53010105 = {
-          ContentKR = "당신은 프시케를 위해 작은 돌무덤을 만들었다. 아무런 장식도 없는 앙상한 돌무덤이었다.\n활짝 핀 꽃을 두고 싶었지만, 꽃은 시들 것이다. 종이로 접은 나비를 놓고 싶었지만, 종이는 썩을 것이다.\n그렇다면 차라리 아무것도 놓지 말자. 당신의 그리움이 그녀와 함께할 테니까.\n돌무덤 앞에서 눈을 감자, 어렴풋이 초록색 빛이 시야에 나타났다. 빛은 나비처럼 춤추며 점점 멀어져갔다."
-        },
-        UI_CHAR_DATA_TEXT_53010201 = {
-          ContentKR = "프시케는 여관 '히프노스의 집' 투숙객이자 안내원이다. 사실 말이 안내원이지 '히프노스의 집' 대문은 여태껏 사람들에게 개방되지 않아, 아이스레이크 시티를 오가는 여행객이 그녀의 접대 서비스를 받는 일은 극히 드물다. 다만 이른 아침에 여관 계단 아래에 서서 위를 바라보면, 나뭇가지와 넝쿨 뒤로 가녀린 그림자를 어렴풋이 볼 수 있다. 바로 프시케가 두꺼운 커튼을 열어 꽃에 모처럼 햇볕을 쬐고, 부드러운 잎사귀에 물을 뿌리고, 시든 꽃가지를 세심하게 다듬으며 바삐 일하는 모습이다. 짙은 회색 벽돌과 하얀 잔설이 어우러진 차디찬 저택 '히프노스의 집'에, 몇 줄기 희미한 온기를 가져다주는 건, 오직 프시케의 꽃들뿐이다."
         }
       }
     end
   },
   {
-    MinKey = "UI_CHAR_DATA_TEXT_53010202",
-    MaxKey = "UI_CMName_Name_FufengPhantom",
+    MinKey = "UI_CHAR_DATA_TEXT_53010105",
+    MaxKey = "UI_CMName_Name_DevoutPilgrims",
     Loader = function()
       return {
+        UI_CHAR_DATA_TEXT_53010105 = {
+          ContentKR = "당신은 프시케를 위해 작은 돌무덤을 만들었다. 아무런 장식도 없는 앙상한 돌무덤이었다.\n활짝 핀 꽃을 두고 싶었지만, 꽃은 시들 것이다. 종이로 접은 나비를 놓고 싶었지만, 종이는 썩을 것이다.\n그렇다면 차라리 아무것도 놓지 말자. 당신의 그리움이 그녀와 함께할 테니까.\n돌무덤 앞에서 눈을 감자, 어렴풋이 초록색 빛이 시야에 나타났다. 빛은 나비처럼 춤추며 점점 멀어져갔다."
+        },
+        UI_CHAR_DATA_TEXT_53010201 = {
+          ContentKR = "프시케는 여관 '히프노스의 집' 투숙객이자 안내원이다. 사실 말이 안내원이지 '히프노스의 집' 대문은 여태껏 사람들에게 개방되지 않아, 아이스레이크 시티를 오가는 여행객이 그녀의 접대 서비스를 받는 일은 극히 드물다. 다만 이른 아침에 여관 계단 아래에 서서 위를 바라보면, 나뭇가지와 넝쿨 뒤로 가녀린 그림자를 어렴풋이 볼 수 있다. 바로 프시케가 두꺼운 커튼을 열어 꽃에 모처럼 햇볕을 쬐고, 부드러운 잎사귀에 물을 뿌리고, 시든 꽃가지를 세심하게 다듬으며 바삐 일하는 모습이다. 짙은 회색 벽돌과 하얀 잔설이 어우러진 차디찬 저택 '히프노스의 집'에, 몇 줄기 희미한 온기를 가져다주는 건, 오직 프시케의 꽃들뿐이다."
+        },
         UI_CHAR_DATA_TEXT_53010202 = {
           ContentKR = "프시케가 '히프노스의 집'에서 돌보는 식물은 부모님의 꽃집에서 가져온 게 아니다. 집에서 직접 키운 꽃을 좋아하지만, 그것들은 자신보다 부모님에게 더 필요하다는 걸 잘 알았다.\n꽃들은 프시케가 히프노스의 집 계단 아래에서 주워 온 것이었다. 당시 '히프노스의 집'에서 함께 묵고 있던 여자아이는 목이 터지라 울면서 부모님이 인편에 보내주신 화분을 하나씩 창밖으로 던졌다. 프시케는 울고 있는 소녀를 위로한 후, 혼자 창문 아래로 가서 부러진 가지와 잔뿌리를 다듬고, 깨진 화분 조각을 잘 모아서 다시 붙였다. 프시케의 정성 어린 보살핌으로, 바스러질 뻔했던 꽃은 되살아나 한층 더 싱싱하게 피어났다."
         },
@@ -65319,21 +65325,21 @@ local Data = {
         },
         UI_CMName_Name_DevoutPilgrims = {
           ContentKR = "경건한 참배객"
-        },
-        UI_CMName_Name_FuJinChuanLai = {
-          ContentKR = "근처에서 들려오는 소리"
-        },
-        UI_CMName_Name_FufengPhantom = {
-          ContentKR = "부풍의 환영"
         }
       }
     end
   },
   {
-    MinKey = "UI_CMName_Name_FushuPhantom",
-    MaxKey = "UI_CMNpc_Name_HeShanGongRen",
+    MinKey = "UI_CMName_Name_FuJinChuanLai",
+    MaxKey = "UI_CMNpc_Name_Hante",
     Loader = function()
       return {
+        UI_CMName_Name_FuJinChuanLai = {
+          ContentKR = "근처에서 들려오는 소리"
+        },
+        UI_CMName_Name_FufengPhantom = {
+          ContentKR = "부풍의 환영"
+        },
         UI_CMName_Name_FushuPhantom = {
           ContentKR = "부소의 환영"
         },
@@ -65757,19 +65763,19 @@ local Data = {
         },
         UI_CMNpc_Name_Hainuo = {ContentKR = "헤이노"},
         UI_CMNpc_Name_Halan = {ContentKR = "하란"},
-        UI_CMNpc_Name_Hante = {ContentKR = "한티"},
-        UI_CMNpc_Name_Hawker = {ContentKR = "행상인"},
-        UI_CMNpc_Name_HeShanGongRen = {
-          ContentKR = "친절한 일꾼"
-        }
+        UI_CMNpc_Name_Hante = {ContentKR = "한티"}
       }
     end
   },
   {
-    MinKey = "UI_CMNpc_Name_Hechangpeople",
-    MaxKey = "UI_COIN_LIMITTIME",
+    MinKey = "UI_CMNpc_Name_Hawker",
+    MaxKey = "UI_CMNpc_Yanjindu_Name_Zhang",
     Loader = function()
       return {
+        UI_CMNpc_Name_Hawker = {ContentKR = "행상인"},
+        UI_CMNpc_Name_HeShanGongRen = {
+          ContentKR = "친절한 일꾼"
+        },
         UI_CMNpc_Name_Hechangpeople = {
           ContentKR = "합창하는 군중"
         },
@@ -66149,21 +66155,21 @@ local Data = {
         UI_CMNpc_Yanjindu_Name_YiSheng = {ContentKR = "엿생"},
         UI_CMNpc_Yanjindu_Name_YuXia = {ContentKR = "여하"},
         UI_CMNpc_Yanjindu_Name_YuXian = {ContentKR = "옥한"},
-        UI_CMNpc_Yanjindu_Name_Zhang = {ContentKR = "장씨"},
+        UI_CMNpc_Yanjindu_Name_Zhang = {ContentKR = "장씨"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Yanjindu_Name_ZhangJR",
+    MaxKey = "UI_CONFIRM_PETCAPTURE",
+    Loader = function()
+      return {
         UI_CMNpc_Yanjindu_Name_ZhangJR = {
           ContentKR = "장씨 아들"
         },
         UI_COIN_LIMITTIME = {
           ContentKR = "이번 라운드 골드 소멸까지 남은 시간: "
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_COIN_LIMITTIME13",
-    MaxKey = "UI_CONFIRM_SELECTION",
-    Loader = function()
-      return {
+        },
         UI_COIN_LIMITTIME13 = {
           ContentKR = "1/3 라운드 | 이번 라운드 골드 소멸까지 남은 시간: "
         },
@@ -66731,19 +66737,19 @@ local Data = {
         UI_CONFIRM_OPENSHOP = {ContentKR = "상점"},
         UI_CONFIRM_PETCAPTURE = {
           ContentKR = "마령 먹이주기"
-        },
-        UI_CONFIRM_PLAY = {ContentKR = "의뢰"},
-        UI_CONFIRM_SELECTION = {
-          ContentKR = "선택 확인"
         }
       }
     end
   },
   {
-    MinKey = "UI_CONFIRM_SHOPTALK",
-    MaxKey = "UI_ChangeBGM_Dungeon_Des",
+    MinKey = "UI_CONFIRM_PLAY",
+    MaxKey = "UI_ChangeBGM_Close",
     Loader = function()
       return {
+        UI_CONFIRM_PLAY = {ContentKR = "의뢰"},
+        UI_CONFIRM_SELECTION = {
+          ContentKR = "선택 확인"
+        },
         UI_CONFIRM_SHOPTALK = {ContentKR = "잡담"},
         UI_CONFIRM_SITDOWN = {ContentKR = "앉기"},
         UI_CONTINUOUSINTERACTIVE_100 = {
@@ -67231,21 +67237,21 @@ local Data = {
         },
         UI_ChangeBGM_Close = {
           ContentKR = "음악 끄기"
-        },
-        UI_ChangeBGM_CurrentScene = {
-          ContentKR = "현재 장면"
-        },
-        UI_ChangeBGM_Dungeon_Des = {
-          ContentKR = "의뢰에서 기본으로 재생되는 배경 음악입니다. 쾌적한 플레이를 위해 기본 음악 사용을 권장합니다."
         }
       }
     end
   },
   {
-    MinKey = "UI_ChangeBGM_Dungeon_Name",
-    MaxKey = "UI_Chat_Imagine73",
+    MinKey = "UI_ChangeBGM_CurrentScene",
+    MaxKey = "UI_Chat_Imagine71",
     Loader = function()
       return {
+        UI_ChangeBGM_CurrentScene = {
+          ContentKR = "현재 장면"
+        },
+        UI_ChangeBGM_Dungeon_Des = {
+          ContentKR = "의뢰에서 기본으로 재생되는 배경 음악입니다. 쾌적한 플레이를 위해 기본 음악 사용을 권장합니다."
+        },
         UI_ChangeBGM_Dungeon_Name = {
           ContentKR = "기본 음악"
         },
@@ -67613,19 +67619,19 @@ local Data = {
         },
         UI_Chat_Imagine71 = {
           ContentKR = "기묘한 낚시·트러플과 헤이즐넛"
-        },
-        UI_Chat_Imagine72 = {
-          ContentKR = "기묘한 낚시·피나"
-        },
-        UI_Chat_Imagine73 = {ContentKR = "분석 중"}
+        }
       }
     end
   },
   {
-    MinKey = "UI_Chat_Imagine74",
-    MaxKey = "UI_ClueName_120213",
+    MinKey = "UI_Chat_Imagine72",
+    MaxKey = "UI_ClueName_120211",
     Loader = function()
       return {
+        UI_Chat_Imagine72 = {
+          ContentKR = "기묘한 낚시·피나"
+        },
+        UI_Chat_Imagine73 = {ContentKR = "분석 중"},
         UI_Chat_Imagine74 = {ContentKR = "간파함"},
         UI_Chat_Imagine75 = {ContentKR = "방전"},
         UI_Chat_Imagine76 = {ContentKR = "번뜩"},
@@ -68147,21 +68153,21 @@ local Data = {
         },
         UI_ClueName_120211 = {
           ContentKR = "「연인」 베나"
-        },
-        UI_ClueName_120212 = {
-          ContentKR = "「마술사」 모르가나"
-        },
-        UI_ClueName_120213 = {
-          ContentKR = "「교황」 상투스"
         }
       }
     end
   },
   {
-    MinKey = "UI_ClueName_120214",
-    MaxKey = "UI_DGNpc_Name_TiktokPasser",
+    MinKey = "UI_ClueName_120212",
+    MaxKey = "UI_DGNpc_Name_TheaterManager",
     Loader = function()
       return {
+        UI_ClueName_120212 = {
+          ContentKR = "「마술사」 모르가나"
+        },
+        UI_ClueName_120213 = {
+          ContentKR = "「교황」 상투스"
+        },
         UI_ClueName_120214 = {
           ContentKR = "「운명의 수레바퀴」 카르마"
         },
@@ -68679,19 +68685,19 @@ local Data = {
         },
         UI_DGNpc_Name_TheaterManager = {
           ContentKR = "극장 매니저"
-        },
-        UI_DGNpc_Name_TicketCollector = {ContentKR = "검표원"},
-        UI_DGNpc_Name_TiktokPasser = {
-          ContentKR = "소곤거리는 행인"
         }
       }
     end
   },
   {
-    MinKey = "UI_DGNpc_Name_bodyguard",
-    MaxKey = "UI_DUNGEON_AUTOCHESS_18",
+    MinKey = "UI_DGNpc_Name_TicketCollector",
+    MaxKey = "UI_DUNGEON_AUTOCHESS_160",
     Loader = function()
       return {
+        UI_DGNpc_Name_TicketCollector = {ContentKR = "검표원"},
+        UI_DGNpc_Name_TiktokPasser = {
+          ContentKR = "소곤거리는 행인"
+        },
         UI_DGNpc_Name_bodyguard = {
           ContentKR = "보안 요원처럼 보이는 사람"
         },
@@ -69223,21 +69229,21 @@ local Data = {
         },
         UI_DUNGEON_AUTOCHESS_160 = {
           ContentKR = "무한 체스판 140"
-        },
-        UI_DUNGEON_AUTOCHESS_17 = {
-          ContentKR = "공상 사부의 체스판 17"
-        },
-        UI_DUNGEON_AUTOCHESS_18 = {
-          ContentKR = "공상 사부의 체스판 18"
         }
       }
     end
   },
   {
-    MinKey = "UI_DUNGEON_AUTOCHESS_19",
-    MaxKey = "UI_DUNGEON_DROP_HyperWeapon",
+    MinKey = "UI_DUNGEON_AUTOCHESS_17",
+    MaxKey = "UI_DUNGEON_DROP_CHARMOD",
     Loader = function()
       return {
+        UI_DUNGEON_AUTOCHESS_17 = {
+          ContentKR = "공상 사부의 체스판 17"
+        },
+        UI_DUNGEON_AUTOCHESS_18 = {
+          ContentKR = "공상 사부의 체스판 18"
+        },
         UI_DUNGEON_AUTOCHESS_19 = {
           ContentKR = "공상 사부의 체스판 19"
         },
@@ -69805,19 +69811,19 @@ local Data = {
         },
         UI_DUNGEON_DROP_CHARMOD = {
           ContentKR = "캐릭터 악마의 쐐기"
-        },
-        UI_DUNGEON_DROP_COIN = {ContentKR = "쿠퍼"},
-        UI_DUNGEON_DROP_HyperWeapon = {
-          ContentKR = "재앙 무기 재료"
         }
       }
     end
   },
   {
-    MinKey = "UI_DUNGEON_DROP_MOD",
-    MaxKey = "UI_DispatchTag_Wisdom",
+    MinKey = "UI_DUNGEON_DROP_COIN",
+    MaxKey = "UI_DispatchTag_Rigorous",
     Loader = function()
       return {
+        UI_DUNGEON_DROP_COIN = {ContentKR = "쿠퍼"},
+        UI_DUNGEON_DROP_HyperWeapon = {
+          ContentKR = "재앙 무기 재료"
+        },
         UI_DUNGEON_DROP_MOD = {
           ContentKR = "악마의 쐐기"
         },
@@ -70353,21 +70359,21 @@ local Data = {
         UI_DispatchTag_Pet = {ContentKR = "훈련사"},
         UI_DispatchTag_Rigorous = {
           ContentKR = "본질의 깨우침"
-        },
-        UI_DispatchTag_Skilled = {
-          ContentKR = "행운의 화신"
-        },
-        UI_DispatchTag_Wisdom = {
-          ContentKR = "인상: 지혜"
         }
       }
     end
   },
   {
-    MinKey = "UI_DispatchTag_Workaholic",
-    MaxKey = "UI_DynInteract_1",
+    MinKey = "UI_DispatchTag_Skilled",
+    MaxKey = "UI_Dye_Total",
     Loader = function()
       return {
+        UI_DispatchTag_Skilled = {
+          ContentKR = "행운의 화신"
+        },
+        UI_DispatchTag_Wisdom = {
+          ContentKR = "인상: 지혜"
+        },
         UI_DispatchTag_Workaholic = {
           ContentKR = "정신 집중"
         },
@@ -70873,19 +70879,19 @@ local Data = {
         UI_Dye_Success = {
           ContentKR = "염색 성공"
         },
-        UI_Dye_Total = {ContentKR = "소모"},
-        UI_Dye_Zoom = {
-          ContentKR = "확대/축소"
-        },
-        UI_DynInteract_1 = {ContentKR = "보기"}
+        UI_Dye_Total = {ContentKR = "소모"}
       }
     end
   },
   {
-    MinKey = "UI_DynInteract_2",
-    MaxKey = "UI_Event_ModDrop_Title2_1",
+    MinKey = "UI_Dye_Zoom",
+    MaxKey = "UI_Event_ModDrop_Tips",
     Loader = function()
       return {
+        UI_Dye_Zoom = {
+          ContentKR = "확대/축소"
+        },
+        UI_DynInteract_1 = {ContentKR = "보기"},
         UI_DynInteract_2 = {ContentKR = "수리"},
         UI_DynInteract_3 = {ContentKR = "조작"},
         UI_DynInteract_4 = {
@@ -71373,21 +71379,21 @@ local Data = {
         },
         UI_Event_ModDrop_Tips = {
           ContentKR = "기간 한정 악마의 쐐기 의뢰는 매일 <highlight>1</>회만 도전할 수 있습니다. 악마의 쐐기를 더 많이 획득하려면 의뢰 수첩을 사용해 보세요!"
-        },
-        UI_Event_ModDrop_Title1 = {
-          ContentKR = "녹토 보이저 지침서 의뢰"
-        },
-        UI_Event_ModDrop_Title2_1 = {
-          ContentKR = "악마의 쐐기 의뢰 보상 증가"
         }
       }
     end
   },
   {
-    MinKey = "UI_Event_ModDrop_Title2_2",
-    MaxKey = "UI_ExtreactionTreasure_Name_26",
+    MinKey = "UI_Event_ModDrop_Title1",
+    MaxKey = "UI_ExtreactionTreasure_Name_24",
     Loader = function()
       return {
+        UI_Event_ModDrop_Title1 = {
+          ContentKR = "녹토 보이저 지침서 의뢰"
+        },
+        UI_Event_ModDrop_Title2_1 = {
+          ContentKR = "악마의 쐐기 의뢰 보상 증가"
+        },
         UI_Event_ModDrop_Title2_2 = {
           ContentKR = "기간 한정 의뢰"
         },
@@ -71919,21 +71925,21 @@ local Data = {
         },
         UI_ExtreactionTreasure_Name_24 = {
           ContentKR = "청자 그릇"
-        },
-        UI_ExtreactionTreasure_Name_25 = {
-          ContentKR = "박산 향로"
-        },
-        UI_ExtreactionTreasure_Name_26 = {
-          ContentKR = "물총새 깃 머리장식"
         }
       }
     end
   },
   {
-    MinKey = "UI_ExtreactionTreasure_Name_27",
-    MaxKey = "UI_GACHA_TYPE",
+    MinKey = "UI_ExtreactionTreasure_Name_25",
+    MaxKey = "UI_GACHA_TITLE_OVERDUE",
     Loader = function()
       return {
+        UI_ExtreactionTreasure_Name_25 = {
+          ContentKR = "박산 향로"
+        },
+        UI_ExtreactionTreasure_Name_26 = {
+          ContentKR = "물총새 깃 머리장식"
+        },
         UI_ExtreactionTreasure_Name_27 = {
           ContentKR = "태호 옥 조각상"
         },
@@ -72451,21 +72457,21 @@ local Data = {
         },
         UI_GACHA_TITLE_OVERDUE = {
           ContentKR = "광채 업데이트 알림"
-        },
-        UI_GACHA_TRANSFORMED = {
-          ContentKR = "전환 완료"
-        },
-        UI_GACHA_TYPE = {
-          ContentKR = "추억 유형"
         }
       }
     end
   },
   {
-    MinKey = "UI_GACHA_UP_PROB",
-    MaxKey = "UI_GuildShop",
+    MinKey = "UI_GACHA_TRANSFORMED",
+    MaxKey = "UI_GuildRemoveMembers",
     Loader = function()
       return {
+        UI_GACHA_TRANSFORMED = {
+          ContentKR = "전환 완료"
+        },
+        UI_GACHA_TYPE = {
+          ContentKR = "추억 유형"
+        },
         UI_GACHA_UP_PROB = {
           ContentKR = "%s성 획득 시 <highlight>%s%%</> 확률로 등장"
         },
@@ -72977,21 +72983,21 @@ local Data = {
         },
         UI_GuildRemoveMembers = {
           ContentKR = "길드원 추방"
-        },
-        UI_GuildReviewApplication = {
-          ContentKR = "가입 심사"
-        },
-        UI_GuildShop = {
-          ContentKR = "길드 상점"
         }
       }
     end
   },
   {
-    MinKey = "UI_GuildSystemLocked",
-    MaxKey = "UI_HeadFrame_Name_10040",
+    MinKey = "UI_GuildReviewApplication",
+    MaxKey = "UI_HeadFrame_Name_10038",
     Loader = function()
       return {
+        UI_GuildReviewApplication = {
+          ContentKR = "가입 심사"
+        },
+        UI_GuildShop = {
+          ContentKR = "길드 상점"
+        },
         UI_GuildSystemLocked = {
           ContentKR = "길드 콘텐츠가 아직 해제되지 않았습니다."
         },
@@ -73523,21 +73529,21 @@ local Data = {
         },
         UI_HeadFrame_Name_10038 = {
           ContentKR = "거룩한 7일의 약속·러스트 레드"
-        },
-        UI_HeadFrame_Name_10039 = {
-          ContentKR = "검은 예절"
-        },
-        UI_HeadFrame_Name_10040 = {
-          ContentKR = "화려한 전당"
         }
       }
     end
   },
   {
-    MinKey = "UI_HeadFrame_Name_10041",
-    MaxKey = "UI_Keyboard_Map_ShowCursor",
+    MinKey = "UI_HeadFrame_Name_10039",
+    MaxKey = "UI_Keyboard_Map_Recovery",
     Loader = function()
       return {
+        UI_HeadFrame_Name_10039 = {
+          ContentKR = "검은 예절"
+        },
+        UI_HeadFrame_Name_10040 = {
+          ContentKR = "화려한 전당"
+        },
         UI_HeadFrame_Name_10041 = {
           ContentKR = "화려한 전당·섬광"
         },
@@ -73585,7 +73591,7 @@ local Data = {
           ContentKR = "구미호·여우불"
         },
         UI_HeadFrame_Name_10057 = {
-          ContentKR = "카지아·별빛"
+          ContentKR = "기상천외한 발자취"
         },
         UI_HeadFrame_None = {
           ContentKR = "프로필 프레임 없음"
@@ -74041,21 +74047,21 @@ local Data = {
         UI_Keyboard_Map_OpenTask = {ContentKR = "퀘스트"},
         UI_Keyboard_Map_PreAim = {ContentKR = "조준"},
         UI_Keyboard_Map_QuitChallenge = {ContentKR = "포기"},
-        UI_Keyboard_Map_Recovery = {ContentKR = "부활"},
+        UI_Keyboard_Map_Recovery = {ContentKR = "부활"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Keyboard_Map_S",
+    MaxKey = "UI_Locked_Des_DailyGoal",
+    Loader = function()
+      return {
         UI_Keyboard_Map_S = {
           ContentKR = "뒤로 이동"
         },
         UI_Keyboard_Map_ShowCursor = {
           ContentKR = "커서 표시"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Keyboard_Map_ShowMonsterInfo",
-    MaxKey = "UI_Locked_Des_Entertainment",
-    Loader = function()
-      return {
+        },
         UI_Keyboard_Map_ShowMonsterInfo = {
           ContentKR = "몬스터 정보"
         },
@@ -74593,21 +74599,21 @@ local Data = {
         },
         UI_Locked_Des_DailyGoal = {
           ContentKR = "메모 노트가 아직 해제되지 않았습니다"
-        },
-        UI_Locked_Des_Dispatch = {
-          ContentKR = "파견 미해제"
-        },
-        UI_Locked_Des_Entertainment = {
-          ContentKR = "기억 조각 기능이 해제되지 않았습니다."
         }
       }
     end
   },
   {
-    MinKey = "UI_Locked_Des_ExploreBadgeShop",
-    MaxKey = "UI_MECHANISM_109",
+    MinKey = "UI_Locked_Des_Dispatch",
+    MaxKey = "UI_MECHANISM_107",
     Loader = function()
       return {
+        UI_Locked_Des_Dispatch = {
+          ContentKR = "파견 미해제"
+        },
+        UI_Locked_Des_Entertainment = {
+          ContentKR = "기억 조각 기능이 해제되지 않았습니다."
+        },
         UI_Locked_Des_ExploreBadgeShop = {
           ContentKR = "탐험가 선물이 아직 해제되지 않았습니다"
         },
@@ -75149,21 +75155,21 @@ local Data = {
         UI_MECHANISM_10663 = {ContentKR = "묘비"},
         UI_MECHANISM_107 = {
           ContentKR = "승강기 가동"
-        },
-        UI_MECHANISM_108 = {
-          ContentKR = "시계 반대 방향으로 돌리기"
-        },
-        UI_MECHANISM_109 = {
-          ContentKR = "시계 방향으로 돌리기"
         }
       }
     end
   },
   {
-    MinKey = "UI_MECHANISM_110",
-    MaxKey = "UI_ModGuideBook_Task_Des",
+    MinKey = "UI_MECHANISM_108",
+    MaxKey = "UI_ModGuideBook_Task_Collecting",
     Loader = function()
       return {
+        UI_MECHANISM_108 = {
+          ContentKR = "시계 반대 방향으로 돌리기"
+        },
+        UI_MECHANISM_109 = {
+          ContentKR = "시계 방향으로 돌리기"
+        },
         UI_MECHANISM_110 = {
           ContentKR = "조각상 이어 붙이기"
         },
@@ -75713,21 +75719,21 @@ local Data = {
         },
         UI_ModGuideBook_Task_Collecting = {
           ContentKR = "수집 진행도"
-        },
-        UI_ModGuideBook_Task_Complete = {
-          ContentKR = "퀘스트 완료"
-        },
-        UI_ModGuideBook_Task_Des = {
-          ContentKR = "악마의 쐐기 퀘스트를 완료하고 월석, 캐릭터 아이디어 조각, 무기, 강화 악마의 쐐기 등 풍성한 보상을 수령하세요."
         }
       }
     end
   },
   {
-    MinKey = "UI_ModGuideBook_Task_Des_01",
-    MaxKey = "UI_NPC_Name_changgeng_Sce",
+    MinKey = "UI_ModGuideBook_Task_Complete",
+    MaxKey = "UI_NPC_Name_cengcengjiaojiao_Sce",
     Loader = function()
       return {
+        UI_ModGuideBook_Task_Complete = {
+          ContentKR = "퀘스트 완료"
+        },
+        UI_ModGuideBook_Task_Des = {
+          ContentKR = "악마의 쐐기 퀘스트를 완료하고 월석, 캐릭터 아이디어 조각, 무기, 강화 악마의 쐐기 등 풍성한 보상을 수령하세요."
+        },
         UI_ModGuideBook_Task_Des_01 = {
           ContentKR = "임의의 캐릭터에 악마의 쐐기 <highlight>1개</> 이상 장착"
         },
@@ -76205,17 +76211,17 @@ local Data = {
         UI_NPC_Name_boyuan_Sce = {ContentKR = "백연"},
         UI_NPC_Name_cengcengjiaojiao_Sce = {
           ContentKR = "땅콩 루나"
-        },
-        UI_NPC_Name_changge_Sce = {ContentKR = "장효"},
-        UI_NPC_Name_changgeng_Sce = {ContentKR = "장경"}
+        }
       }
     end
   },
   {
-    MinKey = "UI_NPC_Name_chenchuan_Sce",
-    MaxKey = "UI_Name_Memory_1001_1001000",
+    MinKey = "UI_NPC_Name_changge_Sce",
+    MaxKey = "UI_Name_Gesture_01",
     Loader = function()
       return {
+        UI_NPC_Name_changge_Sce = {ContentKR = "장효"},
+        UI_NPC_Name_changgeng_Sce = {ContentKR = "장경"},
         UI_NPC_Name_chenchuan_Sce = {ContentKR = "진천"},
         UI_NPC_Name_chengyu_Sce = {ContentKR = "성우"},
         UI_NPC_Name_chengze_Sce = {ContentKR = "승택"},
@@ -76449,21 +76455,21 @@ local Data = {
         },
         UI_Name_Gesture_01 = {
           ContentKR = "쪼그려 앉기"
-        },
-        UI_Name_Gesture_02 = {
-          ContentKR = "손에 들기"
-        },
-        UI_Name_Memory_1001_1001000 = {
-          ContentKR = "모래 바다"
         }
       }
     end
   },
   {
-    MinKey = "UI_Name_Memory_1001_1001001",
-    MaxKey = "UI_Name_Walnut_151424",
+    MinKey = "UI_Name_Gesture_02",
+    MaxKey = "UI_Name_Walnut_151422",
     Loader = function()
       return {
+        UI_Name_Gesture_02 = {
+          ContentKR = "손에 들기"
+        },
+        UI_Name_Memory_1001_1001000 = {
+          ContentKR = "모래 바다"
+        },
         UI_Name_Memory_1001_1001001 = {
           ContentKR = "천둥소리"
         },
@@ -76983,21 +76989,21 @@ local Data = {
         },
         UI_Name_Walnut_151422 = {
           ContentKR = "편지·티폰의 전성·필사"
-        },
-        UI_Name_Walnut_151423 = {
-          ContentKR = "편지·티폰의 전성·체이스"
-        },
-        UI_Name_Walnut_151424 = {
-          ContentKR = "편지·티폰의 전성·안심"
         }
       }
     end
   },
   {
-    MinKey = "UI_Name_Walnut_151425",
-    MaxKey = "UI_NestBoss_ModeName",
+    MinKey = "UI_Name_Walnut_151423",
+    MaxKey = "UI_NestBoss_KeyNotEnough",
     Loader = function()
       return {
+        UI_Name_Walnut_151423 = {
+          ContentKR = "편지·티폰의 전성·체이스"
+        },
+        UI_Name_Walnut_151424 = {
+          ContentKR = "편지·티폰의 전성·안심"
+        },
         UI_Name_Walnut_151425 = {
           ContentKR = "편지·티폰의 전성·분기"
         },
@@ -77577,33 +77583,29 @@ local Data = {
         UI_NestBoss_AssistSummon = {
           ContentKR = "협력 동료 서포터 소환"
         },
-        UI_NestBoss_BoxCost = {
-          ContentKR = "상자 개봉 시 소모:"
-        },
-        UI_NestBoss_BoxCost_2 = {
-          ContentKR = "상자 개봉 시 소모:"
-        },
+        UI_NestBoss_BoxCost = {ContentKR = "소모:"},
+        UI_NestBoss_BoxCost_2 = {ContentKR = "소모:"},
         UI_NestBoss_Difficulty = {
           ContentKR = "난이도: %s"
         },
         UI_NestBoss_GoTo = {ContentKR = "이동"},
         UI_NestBoss_KeyNotEnough = {
           ContentKR = "열쇠가 부족해 보물 상자를 열어 보상을 획득할 수 없습니다."
-        },
-        UI_NestBoss_KillEliteTip = {
-          ContentKR = "악몽의 아공간 고위험 적 처치하기"
-        },
-        UI_NestBoss_ModeName = {
-          ContentKR = "악몽의 아공간"
         }
       }
     end
   },
   {
-    MinKey = "UI_NestBoss_Name_Aida",
-    MaxKey = "UI_Npc_Name_250054",
+    MinKey = "UI_NestBoss_KillEliteTip",
+    MaxKey = "UI_Npc_Name_250052",
     Loader = function()
       return {
+        UI_NestBoss_KillEliteTip = {
+          ContentKR = "악몽의 아공간 고위험 적 처치하기"
+        },
+        UI_NestBoss_ModeName = {
+          ContentKR = "악몽의 아공간"
+        },
         UI_NestBoss_Name_Aida = {
           ContentKR = "악몽의 아공간·「심판」 엄마 토끼"
         },
@@ -78017,21 +78019,21 @@ local Data = {
         },
         UI_Npc_Name_250052 = {
           ContentKR = "풀이 죽은 일꾼"
-        },
-        UI_Npc_Name_250053 = {
-          ContentKR = "갑자기 기운을 차린 일꾼"
-        },
-        UI_Npc_Name_250054 = {
-          ContentKR = "역 경비병"
         }
       }
     end
   },
   {
-    MinKey = "UI_Npc_Name_250055",
-    MaxKey = "UI_Npc_Name_HanyaWeibing",
+    MinKey = "UI_Npc_Name_250053",
+    MaxKey = "UI_Npc_Name_Haluoji",
     Loader = function()
       return {
+        UI_Npc_Name_250053 = {
+          ContentKR = "갑자기 기운을 차린 일꾼"
+        },
+        UI_Npc_Name_250054 = {
+          ContentKR = "역 경비병"
+        },
         UI_Npc_Name_250055 = {
           ContentKR = "마지의 목소리"
         },
@@ -78467,21 +78469,21 @@ local Data = {
         },
         UI_Npc_Name_Guanzhong = {ContentKR = "관객"},
         UI_Npc_Name_Haer = {ContentKR = "하알"},
-        UI_Npc_Name_Haluoji = {ContentKR = "하로기"},
+        UI_Npc_Name_Haluoji = {ContentKR = "하로기"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_HanyaGaoji",
+    MaxKey = "UI_Npc_Name_XiaoLianjin",
+    Loader = function()
+      return {
         UI_Npc_Name_HanyaGaoji = {
           ContentKR = "상급 병사"
         },
         UI_Npc_Name_HanyaWeibing = {
           ContentKR = "갈까마귀호 경비병"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_HappyBoy",
-    MaxKey = "UI_Npc_Name_XiaoZhiliu",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_HappyBoy = {
           ContentKR = "기분이 좋은 남자아이"
         },
@@ -78969,19 +78971,19 @@ local Data = {
         },
         UI_Npc_Name_XiaoLianjin = {
           ContentKR = "소년 연금술사"
-        },
-        UI_Npc_Name_XiaoYaoShengWenHao = {ContentKR = "???"},
-        UI_Npc_Name_XiaoZhiliu = {
-          ContentKR = "어린 지류"
         }
       }
     end
   },
   {
-    MinKey = "UI_Npc_Name_Xiaocheng",
-    MaxKey = "UI_OPTION_NotYetDevelop",
+    MinKey = "UI_Npc_Name_XiaoYaoShengWenHao",
+    MaxKey = "UI_OPTION_MuteBackstage",
     Loader = function()
       return {
+        UI_Npc_Name_XiaoYaoShengWenHao = {ContentKR = "???"},
+        UI_Npc_Name_XiaoZhiliu = {
+          ContentKR = "어린 지류"
+        },
         UI_Npc_Name_Xiaocheng = {ContentKR = "귤이"},
         UI_Npc_Name_Xiaochitanfan = {
           ContentKR = "먹거리 노점 주인"
@@ -79459,21 +79461,21 @@ local Data = {
         UI_OPTION_MusicVolume = {ContentKR = "음악"},
         UI_OPTION_MuteBackstage = {
           ContentKR = "백그라운드 음소거"
-        },
-        UI_OPTION_NeedLog = {
-          ContentKR = "인핸스드 로그를 먼저 활성화해 주세요."
-        },
-        UI_OPTION_NotYetDevelop = {
-          ContentKR = "기능이 아직 개발되지 않았습니다."
         }
       }
     end
   },
   {
-    MinKey = "UI_OPTION_NvdiaRefelex",
-    MaxKey = "UI_Party_Maze_Claer_Great",
+    MinKey = "UI_OPTION_NeedLog",
+    MaxKey = "UI_Party_Maze_Claer_Fail",
     Loader = function()
       return {
+        UI_OPTION_NeedLog = {
+          ContentKR = "인핸스드 로그를 먼저 활성화해 주세요."
+        },
+        UI_OPTION_NotYetDevelop = {
+          ContentKR = "기능이 아직 개발되지 않았습니다."
+        },
         UI_OPTION_NvdiaRefelex = {
           ContentKR = "NVDIA REFELEX"
         },
@@ -79941,21 +79943,21 @@ local Data = {
         },
         UI_Party_Maze_Claer_Fail = {
           ContentKR = "Fail! 도전에 실패했습니다."
-        },
-        UI_Party_Maze_Claer_Good = {
-          ContentKR = "Good! 다음 스테이지에 입장합니다."
-        },
-        UI_Party_Maze_Claer_Great = {
-          ContentKR = "Great! 보상 스테이지에 입장합니다."
         }
       }
     end
   },
   {
-    MinKey = "UI_Party_Maze_StageStart",
-    MaxKey = "UI_Play_IronModeShop1",
+    MinKey = "UI_Party_Maze_Claer_Good",
+    MaxKey = "UI_PickupExplore4",
     Loader = function()
       return {
+        UI_Party_Maze_Claer_Good = {
+          ContentKR = "Good! 다음 스테이지에 입장합니다."
+        },
+        UI_Party_Maze_Claer_Great = {
+          ContentKR = "Great! 보상 스테이지에 입장합니다."
+        },
         UI_Party_Maze_StageStart = {
           ContentKR = "탐색 시작, 카운트다운이 시작됩니다."
         },
@@ -80427,21 +80429,21 @@ local Data = {
         UI_PickupExplore3 = {
           ContentKR = "수상한 보물 상자 열기"
         },
-        UI_PickupExplore4 = {ContentKR = "인양"},
+        UI_PickupExplore4 = {ContentKR = "인양"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Play_IronModeShop",
+    MaxKey = "UI_PlayerHead_Name_30094",
+    Loader = function()
+      return {
         UI_Play_IronModeShop = {
           ContentKR = "재앙 상점"
         },
         UI_Play_IronModeShop1 = {
           ContentKR = "재앙 탐험 상점"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Play_IronModeShop2",
-    MaxKey = "UI_PlayerHead_Name_30096",
-    Loader = function()
-      return {
+        },
         UI_Play_IronModeShop2 = {
           ContentKR = "재앙 방어 상점"
         },
@@ -81019,21 +81021,21 @@ local Data = {
         },
         UI_PlayerHead_Name_30094 = {
           ContentKR = "프로필: 프리즈 프레임·벚꽃"
-        },
-        UI_PlayerHead_Name_30095 = {
-          ContentKR = "기이한 빛"
-        },
-        UI_PlayerHead_Name_30096 = {
-          ContentKR = "신나는 기분"
         }
       }
     end
   },
   {
-    MinKey = "UI_PlayerHead_Name_30097",
-    MaxKey = "UI_REGION_NAME_1001",
+    MinKey = "UI_PlayerHead_Name_30095",
+    MaxKey = "UI_REGIONMAP_NAME_204",
     Loader = function()
       return {
+        UI_PlayerHead_Name_30095 = {
+          ContentKR = "기이한 빛"
+        },
+        UI_PlayerHead_Name_30096 = {
+          ContentKR = "신나는 기분"
+        },
         UI_PlayerHead_Name_30097 = {
           ContentKR = "죄를 진 자의 초상화·휴식"
         },
@@ -81591,19 +81593,19 @@ local Data = {
         UI_REGIONMAP_NAME_203 = {ContentKR = "휴식처"},
         UI_REGIONMAP_NAME_204 = {
           ContentKR = "히프노스의 집"
-        },
-        UI_REGION_EXITONLINE_TIP = {
-          ContentKR = "멀티 모드에서 나갑니다."
-        },
-        UI_REGION_NAME_1001 = {ContentKR = "연옥도"}
+        }
       }
     end
   },
   {
-    MinKey = "UI_REGION_NAME_1011",
-    MaxKey = "UI_ReviewContent_1007",
+    MinKey = "UI_REGION_EXITONLINE_TIP",
+    MaxKey = "UI_ReviewContent_1005",
     Loader = function()
       return {
+        UI_REGION_EXITONLINE_TIP = {
+          ContentKR = "멀티 모드에서 나갑니다."
+        },
+        UI_REGION_NAME_1001 = {ContentKR = "연옥도"},
         UI_REGION_NAME_1011 = {
           ContentKR = "아이스레이크 시티 동부 "
         },
@@ -82109,21 +82111,21 @@ local Data = {
         },
         UI_ReviewContent_1005 = {
           ContentKR = "꿈을 꾸었다. 꿈속의 아이다는 낮의 모습과 전혀 달랐고, 위험하고 기이해 보였다. 펄시는 깨어난 후 나와 정보를 교환했고, 마지막으로 아이다가 매우 의심스럽다고 말하며, 아이다가 사람을 죽이는 것을 직접 목격했다고 한다. 설마 방금 전의 꿈은 무언가에 대한 암시인 것일까..."
-        },
-        UI_ReviewContent_1006 = {
-          ContentKR = "우리는 마침내 아이다를 따라 재건된 아르카노 마을에 도착했다. 이곳의 주민들은 매우 열정적이었고, 모두 내일 열릴 '낙원 퍼레이드' 축제를 준비하고 있었다.\n'낙원 퍼레이드'란 무엇이며, 마을은 어떻게 불과 몇 년 만에 이런 규모로 재건된 것일까? 촉매제는 어디에 숨겨져 있으며, 그리고... 이곳이 정말 내 고향일까?\n정보가 아직 너무 부족하다. 마을을 이곳저곳 돌아다니며 이곳에 대해 더 알아보자."
-        },
-        UI_ReviewContent_1007 = {
-          ContentKR = "우리는 마을에서 망가진 장난감 몇 개와 그걸 만든 「마술사」 모르가나를 만났다. 그녀는 과거 내 스승 중 한 명이었던 것 같고, 호두까기 인형이라는 이 장난감들을 만드는 법을 가르쳐 주었다고 한다. 나는 이런 일들에 대한 기억이 여전히 없지만, 호두까기 인형의 귀는 꽤 귀여웠다."
         }
       }
     end
   },
   {
-    MinKey = "UI_ReviewContent_1008",
-    MaxKey = "UI_Rouge_Talent_RANGE",
+    MinKey = "UI_ReviewContent_1006",
+    MaxKey = "UI_Rouge_Talent_MELEE",
     Loader = function()
       return {
+        UI_ReviewContent_1006 = {
+          ContentKR = "우리는 마침내 아이다를 따라 재건된 아르카노 마을에 도착했다. 이곳의 주민들은 매우 열정적이었고, 모두 내일 열릴 '낙원 퍼레이드' 축제를 준비하고 있었다.\n'낙원 퍼레이드'란 무엇이며, 마을은 어떻게 불과 몇 년 만에 이런 규모로 재건된 것일까? 촉매제는 어디에 숨겨져 있으며, 그리고... 이곳이 정말 내 고향일까?\n정보가 아직 너무 부족하다. 마을을 이곳저곳 돌아다니며 이곳에 대해 더 알아보자."
+        },
+        UI_ReviewContent_1007 = {
+          ContentKR = "우리는 마을에서 망가진 장난감 몇 개와 그걸 만든 「마술사」 모르가나를 만났다. 그녀는 과거 내 스승 중 한 명이었던 것 같고, 호두까기 인형이라는 이 장난감들을 만드는 법을 가르쳐 주었다고 한다. 나는 이런 일들에 대한 기억이 여전히 없지만, 호두까기 인형의 귀는 꽤 귀여웠다."
+        },
         UI_ReviewContent_1008 = {
           ContentKR = "아르카노 산에서 내 두통은 더욱 빈번해졌고, 심지어 주마등 같은 환각까지 보였다.\n나는 풀비스의 환영뿐만 아니라, 내가 과거 이곳에서 생활했던 몇몇 장면들도 보았다. 그것이 바로 내가 아직 '빅토르'였을 때의 기억일까?"
         },
@@ -82645,21 +82647,21 @@ local Data = {
         },
         UI_Rouge_Talent_MELEE = {
           ContentKR = "근접 강화"
-        },
-        UI_Rouge_Talent_NeedFront = {
-          ContentKR = "선행 구역 미해제"
-        },
-        UI_Rouge_Talent_RANGE = {
-          ContentKR = "원거리 강화"
         }
       }
     end
   },
   {
-    MinKey = "UI_Rouge_Talent_SP",
-    MaxKey = "UI_SUBREGION_NAME_101107",
+    MinKey = "UI_Rouge_Talent_NeedFront",
+    MaxKey = "UI_SUBREGION_NAME_101105",
     Loader = function()
       return {
+        UI_Rouge_Talent_NeedFront = {
+          ContentKR = "선행 구역 미해제"
+        },
+        UI_Rouge_Talent_RANGE = {
+          ContentKR = "원거리 강화"
+        },
         UI_Rouge_Talent_SP = {ContentKR = "지혜"},
         UI_Rouge_Talent_Shortcut = {ContentKR = "밝히기"},
         UI_Rougebag_BagSubTab_Name_0 = {ContentKR = "모두"},
@@ -83147,21 +83149,21 @@ local Data = {
         },
         UI_SUBREGION_NAME_101105 = {
           ContentKR = "아웃사이더의 집"
-        },
-        UI_SUBREGION_NAME_101106 = {
-          ContentKR = "'히프노스의 집'"
-        },
-        UI_SUBREGION_NAME_101107 = {
-          ContentKR = "'아스포델'"
         }
       }
     end
   },
   {
-    MinKey = "UI_SUBREGION_NAME_101108",
-    MaxKey = "UI_SendGift_Condition2",
+    MinKey = "UI_SUBREGION_NAME_101106",
+    MaxKey = "UI_SendGift_ChooseTitle",
     Loader = function()
       return {
+        UI_SUBREGION_NAME_101106 = {
+          ContentKR = "'히프노스의 집'"
+        },
+        UI_SUBREGION_NAME_101107 = {
+          ContentKR = "'아스포델'"
+        },
         UI_SUBREGION_NAME_101108 = {
           ContentKR = "페실 비밀 아지트"
         },
@@ -83659,21 +83661,21 @@ local Data = {
         },
         UI_SendGift_ChooseTitle = {
           ContentKR = "선물하기"
-        },
-        UI_SendGift_Condition1 = {
-          ContentKR = "수련 레벨"
-        },
-        UI_SendGift_Condition2 = {
-          ContentKR = "친구 기간"
         }
       }
     end
   },
   {
-    MinKey = "UI_SendGift_Condition3",
-    MaxKey = "UI_Skin_Des_310201",
+    MinKey = "UI_SendGift_Condition1",
+    MaxKey = "UI_Skin_Des_310101",
     Loader = function()
       return {
+        UI_SendGift_Condition1 = {
+          ContentKR = "수련 레벨"
+        },
+        UI_SendGift_Condition2 = {
+          ContentKR = "친구 기간"
+        },
         UI_SendGift_Condition3 = {
           ContentKR = "이번 달 남은 선물 횟수"
         },
@@ -84199,21 +84201,21 @@ local Data = {
         },
         UI_Skin_Des_310101 = {
           ContentKR = "기적이 사라진 세상에도, 여전히 믿음 하나로 가시밭길을 걷는 이들이 있다."
-        },
-        UI_Skin_Des_3102 = {
-          ContentKR = "치맛자락 위에는 정성스럽게 다듬은 꽃다발을 들고, 아래는 치명적인 총부리를 감추었다. 마치 흑백의 치마처럼, 빛과 그림자 사이로 바쁜 하루를 보내는 메이드의 일상을 기록한다."
-        },
-        UI_Skin_Des_310201 = {
-          ContentKR = "달빛 무대 위의 팬텀."
         }
       }
     end
   },
   {
-    MinKey = "UI_Skin_Des_310202",
-    MaxKey = "UI_SpeakName_FeitingZhihui",
+    MinKey = "UI_Skin_Des_3102",
+    MaxKey = "UI_SpeakName_BaguaWeibing",
     Loader = function()
       return {
+        UI_Skin_Des_3102 = {
+          ContentKR = "치맛자락 위에는 정성스럽게 다듬은 꽃다발을 들고, 아래는 치명적인 총부리를 감추었다. 마치 흑백의 치마처럼, 빛과 그림자 사이로 바쁜 하루를 보내는 메이드의 일상을 기록한다."
+        },
+        UI_Skin_Des_310201 = {
+          ContentKR = "달빛 무대 위의 팬텀."
+        },
         UI_Skin_Des_310202 = {
           ContentKR = "달빛 아래 스치는 눈길 하나로 모두의 마음을 빼앗네."
         },
@@ -84777,21 +84779,21 @@ local Data = {
         },
         UI_SpeakName_BaguaWeibing = {
           ContentKR = "수다쟁이 역 경비병"
-        },
-        UI_SpeakName_DuduZandai = {
-          ContentKR = "낯설지만 낯설지 않은 목소리"
-        },
-        UI_SpeakName_FeitingZhihui = {
-          ContentKR = "비행선 지휘관"
         }
       }
     end
   },
   {
-    MinKey = "UI_SpeakName_Fuluodiya",
-    MaxKey = "UI_TELEPORTPOINT_NAME_DEFENCE_2",
+    MinKey = "UI_SpeakName_DuduZandai",
+    MaxKey = "UI_TELEPORTPOINT_NAME_DEFENCE",
     Loader = function()
       return {
+        UI_SpeakName_DuduZandai = {
+          ContentKR = "낯설지만 낯설지 않은 목소리"
+        },
+        UI_SpeakName_FeitingZhihui = {
+          ContentKR = "비행선 지휘관"
+        },
         UI_SpeakName_Fuluodiya = {
           ContentKR = "플로렌티아 공주"
         },
@@ -85321,21 +85323,21 @@ local Data = {
         },
         UI_TELEPORTPOINT_NAME_DEFENCE = {
           ContentKR = "영혼의 새의 메아리·방어"
-        },
-        UI_TELEPORTPOINT_NAME_DEFENCE_1 = {
-          ContentKR = "영혼의 새의 메아리·방어 (갈대늪)"
-        },
-        UI_TELEPORTPOINT_NAME_DEFENCE_2 = {
-          ContentKR = "영혼의 새의 메아리·방어 (파도의 동굴)"
         }
       }
     end
   },
   {
-    MinKey = "UI_TELEPORTPOINT_NAME_DEFENCE_3",
-    MaxKey = "UI_TIP_MP",
+    MinKey = "UI_TELEPORTPOINT_NAME_DEFENCE_1",
+    MaxKey = "UI_TEXT_FOGWALL",
     Loader = function()
       return {
+        UI_TELEPORTPOINT_NAME_DEFENCE_1 = {
+          ContentKR = "영혼의 새의 메아리·방어 (갈대늪)"
+        },
+        UI_TELEPORTPOINT_NAME_DEFENCE_2 = {
+          ContentKR = "영혼의 새의 메아리·방어 (파도의 동굴)"
+        },
         UI_TELEPORTPOINT_NAME_DEFENCE_3 = {
           ContentKR = "영혼의 새의 메아리·방어(초란 마을)"
         },
@@ -85913,21 +85915,21 @@ local Data = {
         UI_TEMPLE_TOTAL_TIME = {ContentKR = "총 시간"},
         UI_TEXT_FOGWALL = {
           ContentKR = "나중에 가도 될 것 같다. 일단 다른 곳부터 둘러보자."
-        },
-        UI_TEXT_SOLDFISH = {
-          ContentKR = "낚은 물고기 판매"
-        },
-        UI_TIP_MP = {
-          ContentKR = "정신력이 부족합니다"
         }
       }
     end
   },
   {
-    MinKey = "UI_TOAST_FORGING_WARNING",
-    MaxKey = "UI_Toast_Friend_PassAllRequest",
+    MinKey = "UI_TEXT_SOLDFISH",
+    MaxKey = "UI_Toast_Friend_DeleteSuccess",
     Loader = function()
       return {
+        UI_TEXT_SOLDFISH = {
+          ContentKR = "낚은 물고기 판매"
+        },
+        UI_TIP_MP = {
+          ContentKR = "정신력이 부족합니다"
+        },
         UI_TOAST_FORGING_WARNING = {
           ContentKR = "휴식처: 대장장이 루나를 찾아가 주조를 오픈하세요."
         },
@@ -86475,21 +86477,21 @@ local Data = {
         },
         UI_Toast_Friend_DeleteSuccess = {
           ContentKR = "%s 님을 친구에서 삭제했습니다."
-        },
-        UI_Toast_Friend_InvalidUid = {
-          ContentKR = "유효하지 않은 UID입니다."
-        },
-        UI_Toast_Friend_PassAllRequest = {
-          ContentKR = "모든 신청을 수락했습니다."
         }
       }
     end
   },
   {
-    MinKey = "UI_Toast_Friend_PassRequest",
-    MaxKey = "UI_WEAPON_DESC_20398",
+    MinKey = "UI_Toast_Friend_InvalidUid",
+    MaxKey = "UI_WEAPON_DESC_20306",
     Loader = function()
       return {
+        UI_Toast_Friend_InvalidUid = {
+          ContentKR = "유효하지 않은 UID입니다."
+        },
+        UI_Toast_Friend_PassAllRequest = {
+          ContentKR = "모든 신청을 수락했습니다."
+        },
         UI_Toast_Friend_PassRequest = {
           ContentKR = "%s 님의 신청을 수락했습니다."
         },
@@ -87053,21 +87055,21 @@ local Data = {
         },
         UI_WEAPON_DESC_20306 = {
           ContentKR = "살아간다는 것, 그것은 살아 있는 자가 짊어져야 할 축복이다."
-        },
-        UI_WEAPON_DESC_20307 = {
-          ContentKR = "쇳물이 총신 위로 흘러내리며, 사납게 불타는 전장의 선율을 자아낸다."
-        },
-        UI_WEAPON_DESC_20398 = {
-          ContentKR = "최신 표면 마감 기술로 제작된 핸드 캐논. 용감한 도시 함락자들이 주로 사용하는 무기다."
         }
       }
     end
   },
   {
-    MinKey = "UI_WEAPON_DESC_20399",
-    MaxKey = "UI_Walnut_Choice",
+    MinKey = "UI_WEAPON_DESC_20307",
+    MaxKey = "UI_WalnutAccessTips_ShopLocked",
     Loader = function()
       return {
+        UI_WEAPON_DESC_20307 = {
+          ContentKR = "쇳물이 총신 위로 흘러내리며, 사납게 불타는 전장의 선율을 자아낸다."
+        },
+        UI_WEAPON_DESC_20398 = {
+          ContentKR = "최신 표면 마감 기술로 제작된 핸드 캐논. 용감한 도시 함락자들이 주로 사용하는 무기다."
+        },
         UI_WEAPON_DESC_20399 = {
           ContentKR = "최신의 제련과 도금 기술로 제작한 핸드 캐논. 대장장이들이 가장 추천하는 모델이다. 품질 좋고 가격도 저렴하여 아트라시아의 여행자들 사이에서 환영받는다."
         },
@@ -87631,21 +87633,21 @@ local Data = {
         },
         UI_WalnutAccessTips_ShopLocked = {
           ContentKR = "메인 스토리를 계속 진행하여 의뢰 편지 상점 해제"
-        },
-        UI_Walnut_Begin = {
-          ContentKR = "곧 시작합니다"
-        },
-        UI_Walnut_Choice = {
-          ContentKR = "편지 선택"
         }
       }
     end
   },
   {
-    MinKey = "UI_Walnut_CompleteCount",
-    MaxKey = "UI_WeaponSkin_Name_3010210",
+    MinKey = "UI_Walnut_Begin",
+    MaxKey = "UI_WeaponSkin_Name_3010207",
     Loader = function()
       return {
+        UI_Walnut_Begin = {
+          ContentKR = "곧 시작합니다"
+        },
+        UI_Walnut_Choice = {
+          ContentKR = "편지 선택"
+        },
         UI_Walnut_CompleteCount = {
           ContentKR = "완료 횟수:"
         },
@@ -88211,21 +88213,21 @@ local Data = {
         },
         UI_WeaponSkin_Name_3010207 = {
           ContentKR = "용서의 광륜"
-        },
-        UI_WeaponSkin_Name_3010209 = {
-          ContentKR = "절규·한손검"
-        },
-        UI_WeaponSkin_Name_3010210 = {
-          ContentKR = "온 세상의 부름·한손검"
         }
       }
     end
   },
   {
-    MinKey = "UI_WeaponSkin_Name_3010301",
-    MaxKey = "UI_teamHallModeA_7",
+    MinKey = "UI_WeaponSkin_Name_3010209",
+    MaxKey = "UI_teamHallModeA_5",
     Loader = function()
       return {
+        UI_WeaponSkin_Name_3010209 = {
+          ContentKR = "절규·한손검"
+        },
+        UI_WeaponSkin_Name_3010210 = {
+          ContentKR = "온 세상의 부름·한손검"
+        },
         UI_WeaponSkin_Name_3010301 = {
           ContentKR = "태양의 급보"
         },
@@ -88672,7 +88674,7 @@ local Data = {
         },
         UI_WuyoushengEvent_LevelBuff_0 = {ContentKR = "없음"},
         UI_WuyoushengEvent_LevelBuff_1 = {
-          ContentKR = "자신이 스킬을 시전할 때마다 1단계의 대상 방어력 6% 무시 효과(스킬 대미지)를 획득한다. 단계당 효과 지속 시간 5초, 최대 5 단계 중첩."
+          ContentKR = "자신이 스킬을 시전할 때마다 1단계의 대상 방어력 6% 무시 효과(스킬 대미지)를 획득한다. 단계당 효과 지속 시간 5초, 최대 5단계 중첩."
         },
         UI_WuyoushengEvent_LevelBuff_2 = {
           ContentKR = "자신이 최대 HP를 10% 잃을 때마다 입히는 대미지가 6% 상승한다."
@@ -88767,21 +88769,21 @@ local Data = {
         },
         UI_teamHallModeA_5 = {
           ContentKR = "무기 돌파 재료-파괴"
-        },
-        UI_teamHallModeA_6 = {
-          ContentKR = "악마의 쐐기-격퇴"
-        },
-        UI_teamHallModeA_7 = {
-          ContentKR = "진홍 구슬-호위"
         }
       }
     end
   },
   {
-    MinKey = "UI_teamHallModeA_8",
-    MaxKey = "VoiceDes160",
+    MinKey = "UI_teamHallModeA_6",
+    MaxKey = "VoiceDes158",
     Loader = function()
       return {
+        UI_teamHallModeA_6 = {
+          ContentKR = "악마의 쐐기-격퇴"
+        },
+        UI_teamHallModeA_7 = {
+          ContentKR = "진홍 구슬-호위"
+        },
         UI_teamHallModeA_8 = {
           ContentKR = "캐릭터 스킬 재료-추격"
         },
@@ -89327,21 +89329,21 @@ local Data = {
         },
         VoiceDes158 = {
           ContentKR = "수수께끼의 인물에 대하여"
-        },
-        VoiceDes159 = {
-          ContentKR = "취미에 대하여"
-        },
-        VoiceDes160 = {
-          ContentKR = "항렬에 대하여"
         }
       }
     end
   },
   {
-    MinKey = "VoiceDes161",
-    MaxKey = "WikiText_20300601",
+    MinKey = "VoiceDes159",
+    MaxKey = "WikiText_20300501",
     Loader = function()
       return {
+        VoiceDes159 = {
+          ContentKR = "취미에 대하여"
+        },
+        VoiceDes160 = {
+          ContentKR = "항렬에 대하여"
+        },
         VoiceDes161 = {
           ContentKR = "애완동물에 대하여"
         },
@@ -89887,21 +89889,21 @@ local Data = {
         },
         WikiText_20300501 = {
           ContentKR = "화서 지하 조직인 어스름 시장의 우두머리로, 암시장 상인들 사이에서 신망이 높다.\n사무실은 서쪽 해안에 좌초된 거대한 상선 내부에 있는데, 상선 안은 전혀 다른 풍경이 펼쳐져 있다."
-        },
-        WikiText_20300502 = {
-          ContentKR = "그리니치 고고학 협회 막후의 후원자 중 하나다."
-        },
-        WikiText_20300601 = {
-          ContentKR = "축유 부씨 가문의 이번 계승자. 어스름 시장에서 부상자를 치료하다가 {nickname}와(과) 만나게 되었다."
         }
       }
     end
   },
   {
-    MinKey = "WikiText_20300602",
-    MaxKey = "WikiText_40801901",
+    MinKey = "WikiText_20300502",
+    MaxKey = "WikiText_40801701",
     Loader = function()
       return {
+        WikiText_20300502 = {
+          ContentKR = "그리니치 고고학 협회 막후의 후원자 중 하나다."
+        },
+        WikiText_20300601 = {
+          ContentKR = "축유 부씨 가문의 이번 계승자. 어스름 시장에서 부상자를 치료하다가 {nickname}와(과) 만나게 되었다."
+        },
         WikiText_20300602 = {
           ContentKR = "부소는 백년 전에 활약하던 인물이다.\n대역병 시기, 부소는 환자를 치료하다가 병이 전염되어, 죽을 위기에 놓였다. 부소의 언니 부풍은 동생이 어린 나이에 세상을 떠날까 봐, 부소의 몸을 얼려 병의 진행을 늦췄다. 백년 후, 부풍의 후계자가 치료약을 연구해 부소를 깨우면서, 그녀는 다시 살아날 수 있게 되었다."
         },
@@ -90495,21 +90497,21 @@ local Data = {
         },
         WikiText_40801701 = {
           ContentKR = "'별들이 만나고, 상인들이 구름처럼 모여든다'는 의미를 지닌 호경 최대 규모의 항구. 호경의 물류 중심지 역할도 맡고 있어, 매일 수많은 상선이 분주히 드나든다."
-        },
-        WikiText_40801801 = {
-          ContentKR = "산외산은 짙은 구름과 안개에 가려져 있어 좀처럼 위치를 알기 어려워, 대풍구장에 맞서려는 이들에게 이보다 좋은 은신처는 없다고 한다. 현재는 나그네들의 비밀 기지로 사용되고 있다."
-        },
-        WikiText_40801901 = {
-          ContentKR = "먼 옛날 전성기 시절의 기추파가 축조한 지하 궁전. 이 지하 궁전 깊은 곳에는, 기추파의 어느 선조가 남겨둔 역전의 보물이 존재한다고 전해진다. 하지만 방어 기제가 워낙 복잡한 탓에, 지금까지 보물이 숨겨진 곳까지 도달한 이는 아무도 없다."
         }
       }
     end
   },
   {
-    MinKey = "WikiText_40802001",
-    MaxKey = "voice_ch_char_Dafu_vo_topic_01_5",
+    MinKey = "WikiText_40801801",
+    MaxKey = "voice_ch_char_Dafu_vo_topic_01_3",
     Loader = function()
       return {
+        WikiText_40801801 = {
+          ContentKR = "산외산은 짙은 구름과 안개에 가려져 있어 좀처럼 위치를 알기 어려워, 대풍구장에 맞서려는 이들에게 이보다 좋은 은신처는 없다고 한다. 현재는 나그네들의 비밀 기지로 사용되고 있다."
+        },
+        WikiText_40801901 = {
+          ContentKR = "먼 옛날 전성기 시절의 기추파가 축조한 지하 궁전. 이 지하 궁전 깊은 곳에는, 기추파의 어느 선조가 남겨둔 역전의 보물이 존재한다고 전해진다. 하지만 방어 기제가 워낙 복잡한 탓에, 지금까지 보물이 숨겨진 곳까지 도달한 이는 아무도 없다."
+        },
         WikiText_40802001 = {
           ContentKR = "향 제조로 유명한 마을. 호경 근교에 위치해 있으며, 무척 평화롭고 한적한 곳이다."
         },
@@ -91095,21 +91097,21 @@ local Data = {
         },
         voice_ch_char_Dafu_vo_topic_01_3 = {
           ContentKR = "하지만 전 역시, 지금이 좋아요."
-        },
-        voice_ch_char_Dafu_vo_topic_01_4 = {
-          ContentKR = "주로 전투 부상 치료에 관한 책을 읽어요. 〈전장 긴급 구조 전략〉, 〈일반적 외상 처리〉, 〈야전병원의 임시 건설〉 같은 것들이요."
-        },
-        voice_ch_char_Dafu_vo_topic_01_5 = {
-          ContentKR = "아실지 모르겠지만, 제 전공은 구호 관련은 아니었어요. 이미 군단 의무병 자격을 취득하긴 했지만, 항상 압박감과 긴장감을 느끼곤 해요."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Dafu_vo_topic_01_6",
-    MaxKey = "voice_ch_char_Fuluo_vo_topic_04_3",
+    MinKey = "voice_ch_char_Dafu_vo_topic_01_4",
+    MaxKey = "voice_ch_char_Fuluo_vo_topic_04_1",
     Loader = function()
       return {
+        voice_ch_char_Dafu_vo_topic_01_4 = {
+          ContentKR = "주로 전투 부상 치료에 관한 책을 읽어요. 〈전장 긴급 구조 전략〉, 〈일반적 외상 처리〉, 〈야전병원의 임시 건설〉 같은 것들이요."
+        },
+        voice_ch_char_Dafu_vo_topic_01_5 = {
+          ContentKR = "아실지 모르겠지만, 제 전공은 구호 관련은 아니었어요. 이미 군단 의무병 자격을 취득하긴 했지만, 항상 압박감과 긴장감을 느끼곤 해요."
+        },
         voice_ch_char_Dafu_vo_topic_01_6 = {
           ContentKR = "네, 최근엔 〈유리구두〉라는 책도 읽고 있어요. 그... 공주와 기사에 관한 내용인데... 제, 제가 로맨스 소설을 좋아하는 건 아닌데요! 그냥, 대충... 몇 페이지만..."
         },
@@ -91689,21 +91691,21 @@ local Data = {
         },
         voice_ch_char_Fuluo_vo_topic_04_1 = {
           ContentKR = "그게 왜 궁금한가요? 지루한 이야기일 뿐이에요. 기나긴 고독말고는 아무것도 없거든요."
-        },
-        voice_ch_char_Fuluo_vo_topic_04_2 = {
-          ContentKR = "낮에는 그렇죠. 하지만... 당신이 이해할지 모르겠네요. 사람들은 곁에 모여, 손등에 키스해 주고, 존경과 겸손을 담아 축복을 건네고, 시와 연극, 정원에 핀 꽃에 대해 이야기하죠."
-        },
-        voice_ch_char_Fuluo_vo_topic_04_3 = {
-          ContentKR = "하지만 조금만 더 이야기하려고 하면, 그들은 곧바로 겸손하게 고개를 숙이며, 감히 선을 넘을까 두렵다고 말할 거랍니다."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Fuluo_vo_topic_04_4",
-    MaxKey = "voice_ch_char_Kezhou_vo_topic_02_4",
+    MinKey = "voice_ch_char_Fuluo_vo_topic_04_2",
+    MaxKey = "voice_ch_char_Kezhou_vo_topic_02_2",
     Loader = function()
       return {
+        voice_ch_char_Fuluo_vo_topic_04_2 = {
+          ContentKR = "낮에는 그렇죠. 하지만... 당신이 이해할지 모르겠네요. 사람들은 곁에 모여, 손등에 키스해 주고, 존경과 겸손을 담아 축복을 건네고, 시와 연극, 정원에 핀 꽃에 대해 이야기하죠."
+        },
+        voice_ch_char_Fuluo_vo_topic_04_3 = {
+          ContentKR = "하지만 조금만 더 이야기하려고 하면, 그들은 곧바로 겸손하게 고개를 숙이며, 감히 선을 넘을까 두렵다고 말할 거랍니다."
+        },
         voice_ch_char_Fuluo_vo_topic_04_4 = {
           ContentKR = "나중에야 알았어요. 전대 황제의 딸과 너무 가깝게 지내는 건, 그들에게 불필요한 위험을 가져올 뿐이라는 걸요."
         },
@@ -91953,7 +91955,7 @@ local Data = {
           ContentKR = "땅거미가 내려앉았으니까, 죄악으로 물든 사냥을 시작하자~"
         },
         voice_ch_char_Kajia01_vo_gain = {
-          ContentKR = "너 말이야. 목이 되게 뽀얗고 예쁘구나... 살짝만 물게 해 줘. 네가 나의 공범자 씨인지, 내 사냥감인지 확인해 볼래."
+          ContentKR = "너 말이야. 목이 되게 뽀얗고 예쁘구나... 살짝만 물게 해 줘. 네가 나의 공범자인지, 내 사냥감인지 확인해 볼래."
         },
         voice_ch_char_Kajia01_vo_skill02_r01 = {
           ContentKR = "피의 연회를 시작하자——"
@@ -92291,21 +92293,21 @@ local Data = {
         },
         voice_ch_char_Kezhou_vo_topic_02_2 = {
           ContentKR = "어려서부터 자유로움에 익숙해져서 불의를 보면 검부터 뽑아 드는, 사부님과 선배의 말도 듣고 싶은 말만 듣고 반쯤은 한쪽 귀로 흘려보내는데, 어떻게 율법 같은 것에 얽매일 수가 있더냐."
-        },
-        voice_ch_char_Kezhou_vo_topic_02_3 = {
-          ContentKR = "검객으로서의 걱정이랄까... 예를 들어주마, 검을 익힐 때 기초가 되는 것은 비급에 적힌 초식을 하나하나 익히는 것이지. 외우고 나면 일반적인 적수는 깊이 생각할 필요도 없이 순식간에 검을 뽑아 상대할 수 있게 되지. "
-        },
-        voice_ch_char_Kezhou_vo_topic_02_4 = {
-          ContentKR = "하지만 비급에 과하게 의존하게 되면 융통성을 잃게 된다. 그러면 손에 쥔 검은 죽은 검, 미련한 검, 머저리 검이 되어버리지. 잘 모르는 적수를 만나게 되면 그저 허둥대는 멍청이가 될 뿐이야."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Kezhou_vo_topic_02_5",
-    MaxKey = "voice_ch_char_Nifu_vo_companio_02",
+    MinKey = "voice_ch_char_Kezhou_vo_topic_02_3",
+    MaxKey = "voice_ch_char_Nifu_vo_birthday",
     Loader = function()
       return {
+        voice_ch_char_Kezhou_vo_topic_02_3 = {
+          ContentKR = "검객으로서의 걱정이랄까... 예를 들어주마, 검을 익힐 때 기초가 되는 것은 비급에 적힌 초식을 하나하나 익히는 것이지. 외우고 나면 일반적인 적수는 깊이 생각할 필요도 없이 순식간에 검을 뽑아 상대할 수 있게 되지. "
+        },
+        voice_ch_char_Kezhou_vo_topic_02_4 = {
+          ContentKR = "하지만 비급에 과하게 의존하게 되면 융통성을 잃게 된다. 그러면 손에 쥔 검은 죽은 검, 미련한 검, 머저리 검이 되어버리지. 잘 모르는 적수를 만나게 되면 그저 허둥대는 멍청이가 될 뿐이야."
+        },
         voice_ch_char_Kezhou_vo_topic_02_5 = {
           ContentKR = "내가 보기에 지금의 화서는 〈대풍구장〉을 달달 외운 서투른 검객과 같아. 나 같은 나그네조차 제대로 처리하지 못하는데, 진정으로 강한 적을 마주치면 반드시 패할 거다."
         },
@@ -92891,21 +92893,21 @@ local Data = {
         },
         voice_ch_char_Nifu_vo_birthday = {
           ContentKR = "내 사랑하는 아이야, 또 한 해를 무사히 보낸 너를 보니 진심으로 기쁘구나.\n자, 소원을 빌어 보렴. 너의 나이엔 미래를 향한 더 많은 꿈과 희망이 있어야 하니까.\n어떤 강도 영원히 잔잔할 순 없단다. 가시에 찔리고 길을 잃더라도 용감하게 앞으로 나아갈 수 있길 바란다. 그리고, 기슭에 닿았을 땐 걸어온 길을 사랑할 수 있기를 바랄게.\n길을 잃어 도움이 필요하거나, 혹은 그저 이야기를 듣고 싶어도 좋으니, 언제든지 내게 오렴. 난 너를 위해 기도하고 축복할 거야... 영원토록."
-        },
-        voice_ch_char_Nifu_vo_companio_01 = {
-          ContentKR = "누구도 자신의 과거에서 벗어날 수 없어. 언젠가 너도 그것들과 마주해야겠지... 그때가 되면 그들과 맞설 힘을 얻었길 바랄게."
-        },
-        voice_ch_char_Nifu_vo_companio_02 = {
-          ContentKR = "아가씨는 어쩐지 낯익은 기운이 느껴지네. 혹 나와 같은 옛사람이 아닌가?"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Nifu_vo_companio_03",
-    MaxKey = "voice_ch_char_Songlu_vo_topic_04_1",
+    MinKey = "voice_ch_char_Nifu_vo_companio_01",
+    MaxKey = "voice_ch_char_Songlu_vo_topic_03_1",
     Loader = function()
       return {
+        voice_ch_char_Nifu_vo_companio_01 = {
+          ContentKR = "누구도 자신의 과거에서 벗어날 수 없어. 언젠가 너도 그것들과 마주해야겠지... 그때가 되면 그들과 맞설 힘을 얻었길 바랄게."
+        },
+        voice_ch_char_Nifu_vo_companio_02 = {
+          ContentKR = "아가씨는 어쩐지 낯익은 기운이 느껴지네. 혹 나와 같은 옛사람이 아닌가?"
+        },
         voice_ch_char_Nifu_vo_companio_03 = {
           ContentKR = "안녕. 우린 비슷한 뿔을 가지고 있네. 어쩌면 과거에 어떤 인연이 있었을지도 모르겠어. 하지만 그건 너의 이야기가 아니니, 깊이 생각할 필요도, 신경 쓸 필요도 없지. 그저 하고 싶은 일만 하면 된단다."
         },
@@ -93485,21 +93487,21 @@ local Data = {
         },
         voice_ch_char_Songlu_vo_topic_03_1 = {
           ContentKR = "많이 먹어. 다만 따로 음식을 준비할 필요는 없어. 알아서 찾아 먹거든. 먼 곳에 있는 잘 익은 베리의 냄새도 맡을 수 있는 데다가, 나를 업고 달려갈 수 있어서 엄청 대단하다구."
-        },
-        voice_ch_char_Songlu_vo_topic_03_2 = {
-          ContentKR = "걱정 마, 걱정 마. 헤이즐넛은 오히려 음식을 가져오는 입장이니까! 그러니까 진짜로, 헤이즐넛을 놀리면 안 돼. 만약 헤이즐넛이 들으면 슬플 거야. 나도 슬플 거고."
-        },
-        voice_ch_char_Songlu_vo_topic_04_1 = {
-          ContentKR = "고맙지만 정정할 게 있어. 사실 이건 바지야. 처음에는 하얗고 긴 치마였어. 정말 예뻤지. 지금은 재봉 가게 아주머니가 바지로 수선한 거야."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Songlu_vo_topic_04_2",
-    MaxKey = "voice_ch_char_Xibi_vo_companio_02",
+    MinKey = "voice_ch_char_Songlu_vo_topic_03_2",
+    MaxKey = "voice_ch_char_Xibi_vo_birthday",
     Loader = function()
       return {
+        voice_ch_char_Songlu_vo_topic_03_2 = {
+          ContentKR = "걱정 마, 걱정 마. 헤이즐넛은 오히려 음식을 가져오는 입장이니까! 그러니까 진짜로, 헤이즐넛을 놀리면 안 돼. 만약 헤이즐넛이 들으면 슬플 거야. 나도 슬플 거고."
+        },
+        voice_ch_char_Songlu_vo_topic_04_1 = {
+          ContentKR = "고맙지만 정정할 게 있어. 사실 이건 바지야. 처음에는 하얗고 긴 치마였어. 정말 예뻤지. 지금은 재봉 가게 아주머니가 바지로 수선한 거야."
+        },
         voice_ch_char_Songlu_vo_topic_04_2 = {
           ContentKR = "치마는 입고 뛰어다니기 불편하거든. 한 번은 급하게 뛰다가 치마를 밟고 넘어져서 손에 든 빵을 다 떨어뜨렸지 뭐야."
         },
@@ -94085,21 +94087,21 @@ local Data = {
         voice_ch_char_Xibi_vo_be_hit_heavy_r02 = {ContentKR = "으!"},
         voice_ch_char_Xibi_vo_birthday = {
           ContentKR = "...뭘 기대한 거야? 내가 너를 위해 생일 케이크라도 만들어 줄 거라고 생각해? 흥, 꿈 깨라. 하지만 다음 대결에서 몇 수 정도는 양보해 줄 수 있지. 기뻐하도록."
-        },
-        voice_ch_char_Xibi_vo_companio_01 = {
-          ContentKR = "...너와 나, 이제 끝을 내야지."
-        },
-        voice_ch_char_Xibi_vo_companio_02 = {
-          ContentKR = "너는 나와 정반대의 길을 걸어왔다. 한때 나도 혹시 내가 틀린 건 아닐지 스스로를 의심해 봤지만... 아쉽게도, 너의 이름은 그저 패자로서 기억될 거다."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Xibi_vo_companio_03",
-    MaxKey = "voice_ch_char_Zhiliu_vo_skill02_r02",
+    MinKey = "voice_ch_char_Xibi_vo_companio_01",
+    MaxKey = "voice_ch_char_Zhiliu_vo_skill01_r02",
     Loader = function()
       return {
+        voice_ch_char_Xibi_vo_companio_01 = {
+          ContentKR = "...너와 나, 이제 끝을 내야지."
+        },
+        voice_ch_char_Xibi_vo_companio_02 = {
+          ContentKR = "너는 나와 정반대의 길을 걸어왔다. 한때 나도 혹시 내가 틀린 건 아닐지 스스로를 의심해 봤지만... 아쉽게도, 너의 이름은 그저 패자로서 기억될 거다."
+        },
         voice_ch_char_Xibi_vo_companio_03 = {
           ContentKR = "당신이 그분의 계승자가 아니었다면... 제 손의 검은 이미 당신의 심장을 관통했을 것입니다."
         },
@@ -94675,21 +94677,21 @@ local Data = {
         },
         voice_ch_char_Zhiliu_vo_skill01_r02 = {
           ContentKR = "정신 차려."
-        },
-        voice_ch_char_Zhiliu_vo_skill02_r01 = {
-          ContentKR = "가는 곳마다 길운이 따르리."
-        },
-        voice_ch_char_Zhiliu_vo_skill02_r02 = {
-          ContentKR = "바람아, 번개를 불러다오!"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Zhiliu_vo_skill02_r03",
+    MinKey = "voice_ch_char_Zhiliu_vo_skill02_r01",
     MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
     Loader = function()
       return {
+        voice_ch_char_Zhiliu_vo_skill02_r01 = {
+          ContentKR = "가는 곳마다 길운이 따르리."
+        },
+        voice_ch_char_Zhiliu_vo_skill02_r02 = {
+          ContentKR = "바람아, 번개를 불러다오!"
+        },
         voice_ch_char_Zhiliu_vo_skill02_r03 = {
           ContentKR = "아직도 버티려고?"
         },

@@ -15520,11 +15520,11 @@
     "name": "Verdant Finale Coupon",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
-    "desc": "Spend 1280 Phoxene Plumules to save 300"
+    "desc": "Offers a discounted price on weapon skins from the Verdant Finale series."
   },
   {
     "id": 120009,
-    "name": "RESOURCE_NAME_120009",
+    "name": "Where the Whistle Calls Coupon",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
     "desc": "Spend 480 Phoxene Plumules to save 360"
@@ -27922,7 +27922,7 @@
   },
   {
     "id": 7001001,
-    "name": "RESOURCE_NAME_7001001",
+    "name": "Gem Fragment",
     "icon": "T_Season_Gem_Piece01",
     "rarity": 1,
     "dnaSeason": {
@@ -27931,7 +27931,7 @@
   },
   {
     "id": 7001002,
-    "name": "RESOURCE_NAME_7001002",
+    "name": "升华装备",
     "icon": "T_Season_General",
     "rarity": 5,
     "access": [
@@ -27942,70 +27942,70 @@
   },
   {
     "id": 7001003,
-    "name": "RESOURCE_NAME_7001003",
+    "name": "Etched Ring of the Vortex",
     "icon": "T_Season_DG_0703_06",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001003",
+    "desc": "A Hydro character's Summons ignore part of the target's DEF when dealing damage.",
     "access": [
       "Nocturnal Labyrinth (Event: [Into Slumber])"
     ]
   },
   {
     "id": 7001004,
-    "name": "RESOURCE_NAME_7001004",
+    "name": "Etched Ring of the Brand",
     "icon": "T_Season_DG_0703_05",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001004",
+    "desc": "When a Pyro character deals Skill DMG, they have a chance to apply Pyro Vulnerability to the target for a limited time.",
     "access": [
       "Nocturnal Labyrinth (Event: [Into Slumber])"
     ]
   },
   {
     "id": 7001005,
-    "name": "RESOURCE_NAME_7001005",
+    "name": "Etched Ring of the Tempest",
     "icon": "T_Season_DG_0703_02",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001005",
+    "desc": "Anemo characters gain a Weapon DMG bonus equal to a percentage of their Overflow Intensity.",
     "access": [
       "Nocturnal Labyrinth (Event: [Into Slumber])"
     ]
   },
   {
     "id": 7001006,
-    "name": "RESOURCE_NAME_7001006",
+    "name": "Etched Ring of the Roar",
     "icon": "T_Season_DG_0703_04",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001006",
+    "desc": "When an Electro character deals Skill DMG, they have a chance to deal that damage again.",
     "access": [
       "Nocturnal Labyrinth (Event: [Into Slumber])"
     ]
   },
   {
     "id": 7001007,
-    "name": "RESOURCE_NAME_7001007",
+    "name": "Etched Ring of Radiance",
     "icon": "T_Season_DG_0703_03",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001007",
+    "desc": "When a Lumino character triggers Element Disruption, their Skill DMG increases for a limited time.",
     "access": [
       "Nocturnal Labyrinth (Event: [Into Slumber])"
     ]
   },
   {
     "id": 7001008,
-    "name": "RESOURCE_NAME_7001008",
+    "name": "Etched Ring of Metaphor",
     "icon": "T_Season_DG_0703_01",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001008",
+    "desc": "When an Umbro character deals Weapon DMG, they have a chance to gain Additional Damage of any element for a limited time. This effect stacks up to 10 times per element.",
     "access": [
       "Nocturnal Labyrinth (Event: [Into Slumber])"
     ]
   },
   {
     "id": 7001101,
-    "name": "RESOURCE_NAME_7001101",
+    "name": "Ruby Ⅰ",
     "icon": "T_Season_Gem_Red01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001101",
+    "desc": "When socketed into a Helmet or Gloves: +1% Pyro ATK.\nWhen socketed into a Chestguard or Boots: +12% Max HP.\nWhen socketed into Earrings, a Necklace or a Ring: +15% Overflow Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28017,10 +28017,10 @@
   },
   {
     "id": 7001102,
-    "name": "RESOURCE_NAME_7001102",
+    "name": "Ruby Ⅱ",
     "icon": "T_Season_Gem_Red02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001102",
+    "desc": "When socketed into a Helmet or Gloves: +2% Pyro ATK.\nWhen socketed into a Chestguard or Boots: +24% Max HP.\nWhen socketed into Earrings, a Necklace or a Ring: +30% Overflow Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28032,10 +28032,10 @@
   },
   {
     "id": 7001103,
-    "name": "RESOURCE_NAME_7001103",
+    "name": "Ruby Ⅲ",
     "icon": "T_Season_Gem_Red03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001103",
+    "desc": "When socketed into a Helmet or Gloves: +3% Pyro ATK.\nWhen socketed into a Chestguard or Boots: +36% Max HP.\nWhen socketed into Earrings, a Necklace or a Ring: +45% Overflow Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28047,10 +28047,10 @@
   },
   {
     "id": 7001104,
-    "name": "RESOURCE_NAME_7001104",
+    "name": "Ruby Ⅳ",
     "icon": "T_Season_Gem_Red04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001104",
+    "desc": "When socketed into a Helmet or Gloves: +4% Pyro ATK.\nWhen socketed into a Chestguard or Boots: +48% Max HP.\nWhen socketed into Earrings, a Necklace or a Ring: +60% Overflow Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28062,10 +28062,10 @@
   },
   {
     "id": 7001105,
-    "name": "RESOURCE_NAME_7001105",
+    "name": "Ruby Ⅴ",
     "icon": "T_Season_Gem_Red05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001105",
+    "desc": "When socketed into a Helmet or Gloves: +5% Pyro ATK.\nWhen socketed into a Chestguard or Boots: +60% Max HP.\nWhen socketed into Earrings, a Necklace or a Ring: +75% Overflow Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28077,10 +28077,10 @@
   },
   {
     "id": 7001201,
-    "name": "RESOURCE_NAME_7001201",
+    "name": "Sapphire Ⅰ",
     "icon": "T_Season_Gem_Blue01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001201",
+    "desc": "When socketed into a Helmet or Gloves: +1% Hydro ATK.\nWhen socketed into a Chestguard or Boots: +12 HP Restoration per second.\nWhen socketed into Earrings, a Necklace or a Ring: +5% Summon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28092,10 +28092,10 @@
   },
   {
     "id": 7001202,
-    "name": "RESOURCE_NAME_7001202",
+    "name": "Sapphire Ⅱ",
     "icon": "T_Season_Gem_Blue02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001202",
+    "desc": "When socketed into a Helmet or Gloves: +2% Hydro ATK.\nWhen socketed into a Chestguard or Boots: +24 HP Restoration per second.\nWhen socketed into Earrings, a Necklace or a Ring: +10% Summon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28107,10 +28107,10 @@
   },
   {
     "id": 7001203,
-    "name": "RESOURCE_NAME_7001203",
+    "name": "Sapphire Ⅲ",
     "icon": "T_Season_Gem_Blue03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001203",
+    "desc": "When socketed into a Helmet or Gloves: +3% Hydro ATK.\nWhen socketed into a Chestguard or Boots: +36 HP Restoration per second.\nWhen socketed into Earrings, a Necklace or a Ring: +15% Summon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28122,10 +28122,10 @@
   },
   {
     "id": 7001204,
-    "name": "RESOURCE_NAME_7001204",
+    "name": "Sapphire Ⅳ",
     "icon": "T_Season_Gem_Blue04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001204",
+    "desc": "When socketed into a Helmet or Gloves: +4% Hydro ATK.\nWhen socketed into a Chestguard or Boots: +48 HP Restoration per second.\nWhen socketed into Earrings, a Necklace or a Ring: +20% Summon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28137,10 +28137,10 @@
   },
   {
     "id": 7001205,
-    "name": "RESOURCE_NAME_7001205",
+    "name": "Sapphire Ⅴ",
     "icon": "T_Season_Gem_Blue05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001205",
+    "desc": "When socketed into a Helmet or Gloves: +5% Hydro ATK.\nWhen socketed into a Chestguard or Boots: +60 HP Restoration per second.\nWhen socketed into Earrings, a Necklace or a Ring: +25% Summon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28152,10 +28152,10 @@
   },
   {
     "id": 7001301,
-    "name": "RESOURCE_NAME_7001301",
+    "name": "Emerald Ⅰ",
     "icon": "T_Season_Gem_Green01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001301",
+    "desc": "When socketed into a Helmet or Gloves: +1% Anemo ATK.\nWhen socketed into a Chestguard or Boots: +1 Natural Sanity Recovery Rate.\nWhen socketed into Earrings, a Necklace or a Ring: +5% Ranged Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28167,10 +28167,10 @@
   },
   {
     "id": 7001302,
-    "name": "RESOURCE_NAME_7001302",
+    "name": "Emerald Ⅱ",
     "icon": "T_Season_Gem_Green02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001302",
+    "desc": "When socketed into a Helmet or Gloves: +2% Anemo ATK.\nWhen socketed into a Chestguard or Boots: +2 Natural Sanity Recovery Rate.\nWhen socketed into Earrings, a Necklace or a Ring: +10% Ranged Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28182,10 +28182,10 @@
   },
   {
     "id": 7001303,
-    "name": "RESOURCE_NAME_7001303",
+    "name": "Emerald Ⅲ",
     "icon": "T_Season_Gem_Green03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001303",
+    "desc": "When socketed into a Helmet or Gloves: +3% Anemo ATK.\nWhen socketed into a Chestguard or Boots: +3 Natural Sanity Recovery Rate.\nWhen socketed into Earrings, a Necklace or a Ring: +15% Ranged Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28197,10 +28197,10 @@
   },
   {
     "id": 7001304,
-    "name": "RESOURCE_NAME_7001304",
+    "name": "Emerald Ⅳ",
     "icon": "T_Season_Gem_Green04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001304",
+    "desc": "When socketed into a Helmet or Gloves: +4% Anemo ATK.\nWhen socketed into a Chestguard or Boots: +4 Natural Sanity Recovery Rate.\nWhen socketed into Earrings, a Necklace or a Ring: +20% Ranged Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28212,10 +28212,10 @@
   },
   {
     "id": 7001305,
-    "name": "RESOURCE_NAME_7001305",
+    "name": "Emerald Ⅴ",
     "icon": "T_Season_Gem_Green05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001305",
+    "desc": "When socketed into a Helmet or Gloves: +5% Anemo ATK.\nWhen socketed into a Chestguard or Boots: +5 Natural Sanity Recovery Rate.\nWhen socketed into Earrings, a Necklace or a Ring: +25% Ranged Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28227,10 +28227,10 @@
   },
   {
     "id": 7001401,
-    "name": "RESOURCE_NAME_7001401",
+    "name": "Amethyst Ⅰ",
     "icon": "T_Season_Gem_Purple01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001401",
+    "desc": "When socketed into a Helmet or Gloves: +1% Electro ATK.\nWhen socketed into a Chestguard or Boots: +12% Max Shield.\nWhen socketed into Earrings, a Necklace or a Ring: +5% Skill DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28242,10 +28242,10 @@
   },
   {
     "id": 7001402,
-    "name": "RESOURCE_NAME_7001402",
+    "name": "Amethyst Ⅱ",
     "icon": "T_Season_Gem_Purple02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001402",
+    "desc": "When socketed into a Helmet or Gloves: +2% Electro ATK.\nWhen socketed into a Chestguard or Boots: +24% Max Shield.\nWhen socketed into Earrings, a Necklace or a Ring: +10% Skill DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28257,10 +28257,10 @@
   },
   {
     "id": 7001403,
-    "name": "RESOURCE_NAME_7001403",
+    "name": "Amethyst Ⅲ",
     "icon": "T_Season_Gem_Purple03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001403",
+    "desc": "When socketed into a Helmet or Gloves: +3% Electro ATK.\nWhen socketed into a Chestguard or Boots: +36% Max Shield.\nWhen socketed into Earrings, a Necklace or a Ring: +15% Skill DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28272,10 +28272,10 @@
   },
   {
     "id": 7001404,
-    "name": "RESOURCE_NAME_7001404",
+    "name": "Amethyst Ⅳ",
     "icon": "T_Season_Gem_Purple04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001404",
+    "desc": "When socketed into a Helmet or Gloves: +4% Electro ATK.\nWhen socketed into a Chestguard or Boots: +48% Max Shield.\nWhen socketed into Earrings, a Necklace or a Ring: +20% Skill DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28287,10 +28287,10 @@
   },
   {
     "id": 7001405,
-    "name": "RESOURCE_NAME_7001405",
+    "name": "Amethyst Ⅴ",
     "icon": "T_Season_Gem_Purple05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001405",
+    "desc": "When socketed into a Helmet or Gloves: +5% Electro ATK.\nWhen socketed into a Chestguard or Boots: +60% Max Shield.\nWhen socketed into Earrings, a Necklace or a Ring: +25% Skill DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28302,10 +28302,10 @@
   },
   {
     "id": 7001501,
-    "name": "RESOURCE_NAME_7001501",
+    "name": "Topaz Ⅰ",
     "icon": "T_Season_Gem_Yellow01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001501",
+    "desc": "When socketed into a Helmet or Gloves: +1% Lumino ATK.\nWhen socketed into a Chestguard or Boots: +12% DEF.\nWhen socketed into Earrings, a Necklace or a Ring: +8% Skill Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28317,10 +28317,10 @@
   },
   {
     "id": 7001502,
-    "name": "RESOURCE_NAME_7001502",
+    "name": "Topaz Ⅱ",
     "icon": "T_Season_Gem_Yellow02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001502",
+    "desc": "When socketed into a Helmet or Gloves: +2% Lumino ATK.\nWhen socketed into a Chestguard or Boots: +24% DEF.\nWhen socketed into Earrings, a Necklace or a Ring: +16% Skill Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28332,10 +28332,10 @@
   },
   {
     "id": 7001503,
-    "name": "RESOURCE_NAME_7001503",
+    "name": "Topaz Ⅲ",
     "icon": "T_Season_Gem_Yellow03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001503",
+    "desc": "When socketed into a Helmet or Gloves: +3% Lumino ATK.\nWhen socketed into a Chestguard or Boots: +36% DEF.\nWhen socketed into Earrings, a Necklace or a Ring: +24% Skill Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28347,10 +28347,10 @@
   },
   {
     "id": 7001504,
-    "name": "RESOURCE_NAME_7001504",
+    "name": "Topaz Ⅳ",
     "icon": "T_Season_Gem_Yellow04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001504",
+    "desc": "When socketed into a Helmet or Gloves: +4% Lumino ATK.\nWhen socketed into a Chestguard or Boots: +48% DEF.\nWhen socketed into Earrings, a Necklace or a Ring: +32% Skill Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28362,10 +28362,10 @@
   },
   {
     "id": 7001505,
-    "name": "RESOURCE_NAME_7001505",
+    "name": "Topaz Ⅴ",
     "icon": "T_Season_Gem_Yellow05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001505",
+    "desc": "When socketed into a Helmet or Gloves: +5% Lumino ATK.\nWhen socketed into a Chestguard or Boots: +60% DEF.\nWhen socketed into Earrings, a Necklace or a Ring: +40% Skill Intensity.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28377,10 +28377,10 @@
   },
   {
     "id": 7001601,
-    "name": "RESOURCE_NAME_7001601",
+    "name": "Onyx Ⅰ",
     "icon": "T_Season_Gem_Black01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001601",
+    "desc": "When socketed into a Helmet or Gloves: +1% Umbro ATK.\nWhen socketed into a Chestguard or Boots: +12% Max Sanity.\nWhen socketed into Earrings, a Necklace or a Ring: +5% Melee Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28392,10 +28392,10 @@
   },
   {
     "id": 7001602,
-    "name": "RESOURCE_NAME_7001602",
+    "name": "Onyx Ⅱ",
     "icon": "T_Season_Gem_Black02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001602",
+    "desc": "When socketed into a Helmet or Gloves: +2% Umbro ATK.\nWhen socketed into a Chestguard or Boots: +24% Max Sanity.\nWhen socketed into Earrings, a Necklace or a Ring: +10% Melee Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28407,10 +28407,10 @@
   },
   {
     "id": 7001603,
-    "name": "RESOURCE_NAME_7001603",
+    "name": "Onyx Ⅲ",
     "icon": "T_Season_Gem_Black03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001603",
+    "desc": "When socketed into a Helmet or Gloves: +3% Umbro ATK.\nWhen socketed into a Chestguard or Boots: +36% Max Sanity.\nWhen socketed into Earrings, a Necklace or a Ring: +15% Melee Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28422,10 +28422,10 @@
   },
   {
     "id": 7001604,
-    "name": "RESOURCE_NAME_7001604",
+    "name": "Onyx Ⅳ",
     "icon": "T_Season_Gem_Black04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001604",
+    "desc": "When socketed into a Helmet or Gloves: +4% Umbro ATK.\nWhen socketed into a Chestguard or Boots: +48% Max Sanity.\nWhen socketed into Earrings, a Necklace or a Ring: +20% Melee Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28437,10 +28437,10 @@
   },
   {
     "id": 7001605,
-    "name": "RESOURCE_NAME_7001605",
+    "name": "Onyx Ⅴ",
     "icon": "T_Season_Gem_Black05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001605",
+    "desc": "When socketed into a Helmet or Gloves: +5% Umbro ATK.\nWhen socketed into a Chestguard or Boots: +60% Max Sanity.\nWhen socketed into Earrings, a Necklace or a Ring: +25% Melee Weapon DMG.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,

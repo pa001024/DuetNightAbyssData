@@ -124,6 +124,9 @@ function M:RefreshEmptyGamepadHover()
 end
 
 function M:OnUpdateUIStyleByInputTypeChange(CurInputType, CurGamepadName)
+  if CurInputType ~= ECommonInputType.Gamepad then
+    self:ClearRecycleAcceptRepeat()
+  end
   if M.Super and M.Super.OnUpdateUIStyleByInputTypeChange then
     M.Super.OnUpdateUIStyleByInputTypeChange(self, CurInputType, CurGamepadName)
   end

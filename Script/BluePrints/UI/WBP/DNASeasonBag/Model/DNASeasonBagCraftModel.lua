@@ -143,6 +143,8 @@ end
 function M.GetRecycleView(Model, State)
   local View = {
     Items = {},
+    ItemCounts = {},
+    Count = 0,
     Rewards = {},
     SellRewards = {},
     bReady = Model:IsReady()
@@ -150,17 +152,19 @@ function M.GetRecycleView(Model, State)
   local BreakdownTotals, SellTotals = {}, {}
   local InvalidReason, SellReason, BreakdownReason
   local CurrentBagPage = State.CraftType == SeasonBagCommon.CraftType.Sell and State.BagPageIndex or nil
-  for _, Uid in ipairs(State.RecycleUids or {}) do
+  for Uid, StackCount in pairs(State.RecycleCounts or {}) do
     local Selection, SelectionReason = M.GetRecycleSelection(Model, Uid, State.bRecycleOnly, CurrentBagPage)
     if Selection then
       View.Items[#View.Items + 1] = Selection
       local bCrossSeason = Selection.bEquip and Selection.bCrossSeason == true
-      local StackCount = Selection.bInlay and Selection.Count or 1
-      if "number" ~= type(StackCount) or StackCount <= 0 or StackCount ~= math_floor(StackCount) then
+      local MaxCount = Selection.bEquip and 1 or Selection.Count
+      if "number" ~= type(StackCount) or StackCount <= 0 or StackCount ~= math_floor(StackCount) or "number" ~= type(MaxCount) or StackCount > MaxCount then
         if not InvalidReason then
           InvalidReason = SeasonBagCommon.Reason.DataUnavailable
         end
       else
+        View.ItemCounts[Uid] = StackCount
+        View.Count = View.Count + StackCount
         local Config, bConfigMatchesSelection = GetRecycleRewardConfig(Selection)
         if Selection.bEquip and bCrossSeason then
           View.bHasCrossSeasonEquip = true
@@ -192,6 +196,15 @@ function M.GetRecycleView(Model, State)
       InvalidReason = InvalidReason or SelectionReason
     end
   end
+  table_sort(View.Items, function(Left, Right)
+    if Left.ContainerType ~= Right.ContainerType then
+      return Left.ContainerType < Right.ContainerType
+    end
+    if Left.PageIndex ~= Right.PageIndex then
+      return Left.PageIndex < Right.PageIndex
+    end
+    return Left.SlotIndex < Right.SlotIndex
+  end)
   for Id, Count in pairs(BreakdownTotals) do
     local Resource = (DataMgr.Resource or {})[Id]
     View.Rewards[#View.Rewards + 1] = {
@@ -228,12 +241,11 @@ function M.GetRecycleView(Model, State)
   if 1 == #View.SellRewards then
     View.SellReward = View.SellRewards[1]
   end
-  View.Count = #View.Items
   local ModeReason = State.RecycleMode == SeasonBagCommon.RecycleMode.Sell and SellReason or BreakdownReason
   View.Reason = InvalidReason or ModeReason
   if not View.bReady then
     View.Reason = SeasonBagCommon.Reason.DataUnavailable
-  elseif 0 == View.Count then
+  elseif 0 == View.Count and not View.Reason then
     View.Reason = SeasonBagCommon.Reason.EmptySlot
   end
   View.bCanSubmit = View.Reason == nil

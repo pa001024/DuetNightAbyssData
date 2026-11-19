@@ -33,6 +33,28 @@ function M:Refresh(View, State)
   if self.Mode == SeasonBagCommon.RecycleMode.Breakdown then
     local List = SeasonBagUI.Get(self, "List_Reward")
     if IsValid(List) then
+      local bSameItems = List:GetNumItems() == #View.Rewards
+      for Index, Reward in ipairs(View.Rewards) do
+        local Content = List:GetItemAt(Index - 1)
+        if not Content or Content.Id ~= Reward.ItemId or Content.Icon ~= Reward.Icon then
+          bSameItems = false
+          break
+        end
+      end
+      if bSameItems then
+        for Index, Reward in ipairs(View.Rewards) do
+          local Content = List:GetItemAt(Index - 1)
+          if Content.Count ~= Reward.Count then
+            Content.Count = Reward.Count
+            local Widget = Content.SelfWidget
+            if IsValid(Widget) and Widget.Content == Content then
+              Widget.Count = Reward.Count
+              Widget:SetCount(Reward.Count)
+            end
+          end
+        end
+        return
+      end
       List:ClearListItems()
       for _, Reward in ipairs(View.Rewards) do
         List:AddItem(SeasonBagUI.ResourceContent(Reward.ItemId, {
@@ -50,10 +72,11 @@ function M:Refresh(View, State)
   end
   local SellReward = View.SellReward
   local Icon = SeasonBagUI.Get(self, "Com_Icon")
-  if SellReward and IsValid(Icon) and Icon.Init then
+  if SellReward and IsValid(Icon) and Icon.Init and self.SellIcon ~= SellReward.Icon then
     Icon:Init({
       Icon = SellReward.Icon
     })
+    self.SellIcon = SellReward.Icon
   end
   SeasonBagUI.Show(Icon, nil ~= SellReward)
   SeasonBagUI.SetText(SeasonBagUI.Get(self, "Text_Num"), SellReward and SellReward.Count or "")

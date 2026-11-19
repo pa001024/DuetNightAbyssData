@@ -15524,7 +15524,7 @@
   },
   {
     "id": 120009,
-    "name": "RESOURCE_NAME_120009",
+    "name": "汽笛は誰のために鳴る割引券",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
     "desc": "480月ノ核以上で360月ノ核引きになる"
@@ -27922,7 +27922,7 @@
   },
   {
     "id": 7001001,
-    "name": "RESOURCE_NAME_7001001",
+    "name": "宝石の欠片",
     "icon": "T_Season_Gem_Piece01",
     "rarity": 1,
     "dnaSeason": {
@@ -27931,7 +27931,7 @@
   },
   {
     "id": 7001002,
-    "name": "RESOURCE_NAME_7001002",
+    "name": "升华装备",
     "icon": "T_Season_General",
     "rarity": 5,
     "access": [
@@ -27942,70 +27942,70 @@
   },
   {
     "id": 7001003,
-    "name": "RESOURCE_NAME_7001003",
+    "name": "渦流を刻む指輪",
     "icon": "T_Season_DG_0703_06",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001003",
+    "desc": "水属性キャラクターの召喚ユニットがダメージを与える際、対象の防御を一部無視する。",
     "access": [
       "悪夢の迷境（「夢見る世界」イベント）"
     ]
   },
   {
     "id": 7001004,
-    "name": "RESOURCE_NAME_7001004",
+    "name": "スティグマを刻む指輪",
     "icon": "T_Season_DG_0703_05",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001004",
+    "desc": "火属性キャラクターがスキルダメージを与えると、一定の確率で対象に火耐性ダウンを付加する。一定時間持続する。",
     "access": [
       "悪夢の迷境（「夢見る世界」イベント）"
     ]
   },
   {
     "id": 7001005,
-    "name": "RESOURCE_NAME_7001005",
+    "name": "嵐を刻む指輪",
     "icon": "T_Season_DG_0703_02",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001005",
+    "desc": "風属性キャラクターの武器与ダメージが、チャージ威力の一定割合分アップする。",
     "access": [
       "悪夢の迷境（「夢見る世界」イベント）"
     ]
   },
   {
     "id": 7001006,
-    "name": "RESOURCE_NAME_7001006",
+    "name": "轟鳴を刻む指輪",
     "icon": "T_Season_DG_0703_04",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001006",
+    "desc": "雷属性キャラクターがスキルダメージを与えると、一定の確率でそのダメージがもう一度発生する。",
     "access": [
       "悪夢の迷境（「夢見る世界」イベント）"
     ]
   },
   {
     "id": 7001007,
-    "name": "RESOURCE_NAME_7001007",
+    "name": "光輝を刻む指輪",
     "icon": "T_Season_DG_0703_03",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001007",
+    "desc": "光属性キャラクターが乱調を発動すると、スキル与ダメージがアップする。一定時間持続する。",
     "access": [
       "悪夢の迷境（「夢見る世界」イベント）"
     ]
   },
   {
     "id": 7001008,
-    "name": "RESOURCE_NAME_7001008",
+    "name": "暗喩を刻む指輪",
     "icon": "T_Season_DG_0703_01",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001008",
+    "desc": "闇属性キャラクターが武器ダメージを与えると、一定の確率でランダムな属性の追撃ダメージを獲得する。一定時間持続し、各属性の追撃ダメージは最大10回まで重ねがけできる。",
     "access": [
       "悪夢の迷境（「夢見る世界」イベント）"
     ]
   },
   {
     "id": 7001101,
-    "name": "RESOURCE_NAME_7001101",
+    "name": "Lv.1 ルビー",
     "icon": "T_Season_Gem_Red01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001101",
+    "desc": "兜または手袋に装着時、火属性攻撃 +1%。\n胸当てまたは靴に装着時、最大HP +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28017,10 +28017,10 @@
   },
   {
     "id": 7001102,
-    "name": "RESOURCE_NAME_7001102",
+    "name": "Lv.2 ルビー",
     "icon": "T_Season_Gem_Red02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001102",
+    "desc": "兜または手袋に装着時、火属性攻撃 +2%。\n胸当てまたは靴に装着時、最大HP +24%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +30%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28032,10 +28032,10 @@
   },
   {
     "id": 7001103,
-    "name": "RESOURCE_NAME_7001103",
+    "name": "Lv.3 ルビー",
     "icon": "T_Season_Gem_Red03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001103",
+    "desc": "兜または手袋に装着時、火属性攻撃 +3%。\n胸当てまたは靴に装着時、最大HP +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +45%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28047,10 +28047,10 @@
   },
   {
     "id": 7001104,
-    "name": "RESOURCE_NAME_7001104",
+    "name": "Lv.4 ルビー",
     "icon": "T_Season_Gem_Red04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001104",
+    "desc": "兜または手袋に装着時、火属性攻撃 +4%。\n胸当てまたは靴に装着時、最大HP +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +60%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28062,10 +28062,10 @@
   },
   {
     "id": 7001105,
-    "name": "RESOURCE_NAME_7001105",
+    "name": "Lv.5 ルビー",
     "icon": "T_Season_Gem_Red05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001105",
+    "desc": "兜または手袋に装着時、火属性攻撃 +5%。\n胸当てまたは靴に装着時、最大HP +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、チャージ威力 +75%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28077,10 +28077,10 @@
   },
   {
     "id": 7001201,
-    "name": "RESOURCE_NAME_7001201",
+    "name": "Lv.1 サファイア",
     "icon": "T_Season_Gem_Blue01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001201",
+    "desc": "兜または手袋に装着時、水属性攻撃 +1%。\n胸当てまたは靴に装着時、毎秒HP回復 +12。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28092,10 +28092,10 @@
   },
   {
     "id": 7001202,
-    "name": "RESOURCE_NAME_7001202",
+    "name": "Lv.2 サファイア",
     "icon": "T_Season_Gem_Blue02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001202",
+    "desc": "兜または手袋に装着時、水属性攻撃 +2%。\n胸当てまたは靴に装着時、毎秒HP回復 +24。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28107,10 +28107,10 @@
   },
   {
     "id": 7001203,
-    "name": "RESOURCE_NAME_7001203",
+    "name": "Lv.3 サファイア",
     "icon": "T_Season_Gem_Blue03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001203",
+    "desc": "兜または手袋に装着時、水属性攻撃 +3%。\n胸当てまたは靴に装着時、毎秒HP回復 +36。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28122,10 +28122,10 @@
   },
   {
     "id": 7001204,
-    "name": "RESOURCE_NAME_7001204",
+    "name": "Lv.4 サファイア",
     "icon": "T_Season_Gem_Blue04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001204",
+    "desc": "兜または手袋に装着時、水属性攻撃 +4%。\n胸当てまたは靴に装着時、毎秒HP回復 +48。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28137,10 +28137,10 @@
   },
   {
     "id": 7001205,
-    "name": "RESOURCE_NAME_7001205",
+    "name": "Lv.5 サファイア",
     "icon": "T_Season_Gem_Blue05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001205",
+    "desc": "兜または手袋に装着時、水属性攻撃 +5%。\n胸当てまたは靴に装着時、毎秒HP回復 +60。\n耳飾り、首飾り、指輪のいずれかに装着時、召喚物ダメージ +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28152,10 +28152,10 @@
   },
   {
     "id": 7001301,
-    "name": "RESOURCE_NAME_7001301",
+    "name": "Lv.1 エメラルド",
     "icon": "T_Season_Gem_Green01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001301",
+    "desc": "兜または手袋に装着時、風属性攻撃 +1%。\n胸当てまたは靴に装着時、SP自然回復速度 +1。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28167,10 +28167,10 @@
   },
   {
     "id": 7001302,
-    "name": "RESOURCE_NAME_7001302",
+    "name": "Lv.2 エメラルド",
     "icon": "T_Season_Gem_Green02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001302",
+    "desc": "兜または手袋に装着時、風属性攻撃 +2%。\n胸当てまたは靴に装着時、SP自然回復速度 +2。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28182,10 +28182,10 @@
   },
   {
     "id": 7001303,
-    "name": "RESOURCE_NAME_7001303",
+    "name": "Lv.3 エメラルド",
     "icon": "T_Season_Gem_Green03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001303",
+    "desc": "兜または手袋に装着時、風属性攻撃 +3%。\n胸当てまたは靴に装着時、SP自然回復速度 +3。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28197,10 +28197,10 @@
   },
   {
     "id": 7001304,
-    "name": "RESOURCE_NAME_7001304",
+    "name": "Lv.4 エメラルド",
     "icon": "T_Season_Gem_Green04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001304",
+    "desc": "兜または手袋に装着時、風属性攻撃 +4%。\n胸当てまたは靴に装着時、SP自然回復速度 +4。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28212,10 +28212,10 @@
   },
   {
     "id": 7001305,
-    "name": "RESOURCE_NAME_7001305",
+    "name": "Lv.5 エメラルド",
     "icon": "T_Season_Gem_Green05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001305",
+    "desc": "兜または手袋に装着時、風属性攻撃 +5%。\n胸当てまたは靴に装着時、SP自然回復速度 +5。\n耳飾り、首飾り、指輪のいずれかに装着時、遠隔武器ダメージ +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28227,10 +28227,10 @@
   },
   {
     "id": 7001401,
-    "name": "RESOURCE_NAME_7001401",
+    "name": "Lv.1 アメジスト",
     "icon": "T_Season_Gem_Purple01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001401",
+    "desc": "兜または手袋に装着時、雷属性攻撃 +1%。\n胸当てまたは靴に装着時、最大シールド +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28242,10 +28242,10 @@
   },
   {
     "id": 7001402,
-    "name": "RESOURCE_NAME_7001402",
+    "name": "Lv.2 アメジスト",
     "icon": "T_Season_Gem_Purple02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001402",
+    "desc": "兜または手袋に装着時、雷属性攻撃 +2%。\n胸当てまたは靴に装着時、最大シールド +24%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28257,10 +28257,10 @@
   },
   {
     "id": 7001403,
-    "name": "RESOURCE_NAME_7001403",
+    "name": "Lv.3 アメジスト",
     "icon": "T_Season_Gem_Purple03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001403",
+    "desc": "兜または手袋に装着時、雷属性攻撃 +3%。\n胸当てまたは靴に装着時、最大シールド +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28272,10 +28272,10 @@
   },
   {
     "id": 7001404,
-    "name": "RESOURCE_NAME_7001404",
+    "name": "Lv.4 アメジスト",
     "icon": "T_Season_Gem_Purple04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001404",
+    "desc": "兜または手袋に装着時、雷属性攻撃 +4%。\n胸当てまたは靴に装着時、最大シールド +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28287,10 +28287,10 @@
   },
   {
     "id": 7001405,
-    "name": "RESOURCE_NAME_7001405",
+    "name": "Lv.5 アメジスト",
     "icon": "T_Season_Gem_Purple05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001405",
+    "desc": "兜または手袋に装着時、雷属性攻撃 +5%。\n胸当てまたは靴に装着時、最大シールド +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキルダメージ +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28302,10 +28302,10 @@
   },
   {
     "id": 7001501,
-    "name": "RESOURCE_NAME_7001501",
+    "name": "Lv.1 トパーズ",
     "icon": "T_Season_Gem_Yellow01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001501",
+    "desc": "兜または手袋に装着時、光属性攻撃 +1%。\n胸当てまたは靴に装着時、防御 +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +8%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28317,10 +28317,10 @@
   },
   {
     "id": 7001502,
-    "name": "RESOURCE_NAME_7001502",
+    "name": "Lv.2 トパーズ",
     "icon": "T_Season_Gem_Yellow02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001502",
+    "desc": "兜または手袋に装着時、光属性攻撃 +2%。\n 胸当てまたは靴に装着時、防御 +24%。\n 耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +16%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28332,10 +28332,10 @@
   },
   {
     "id": 7001503,
-    "name": "RESOURCE_NAME_7001503",
+    "name": "Lv.3 トパーズ",
     "icon": "T_Season_Gem_Yellow03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001503",
+    "desc": "兜または手袋に装着時、光属性攻撃 +3%。\n胸当てまたは靴に装着時、防御 +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +24%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28347,10 +28347,10 @@
   },
   {
     "id": 7001504,
-    "name": "RESOURCE_NAME_7001504",
+    "name": "Lv.4 トパーズ",
     "icon": "T_Season_Gem_Yellow04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001504",
+    "desc": "兜または手袋に装着時、光属性攻撃 +4%。\n胸当てまたは靴に装着時、防御 +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +32%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28362,10 +28362,10 @@
   },
   {
     "id": 7001505,
-    "name": "RESOURCE_NAME_7001505",
+    "name": "Lv.5 トパーズ",
     "icon": "T_Season_Gem_Yellow05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001505",
+    "desc": "兜または手袋に装着時、光属性攻撃 +5%。\n胸当てまたは靴に装着時、防御 +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、スキル威力 +40%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28377,10 +28377,10 @@
   },
   {
     "id": 7001601,
-    "name": "RESOURCE_NAME_7001601",
+    "name": "Lv.1 オニキス",
     "icon": "T_Season_Gem_Black01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001601",
+    "desc": "兜または手袋に装着時、闇属性攻撃 +1%。\n胸当てまたは靴に装着時、最大SP +12%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +5%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28392,10 +28392,10 @@
   },
   {
     "id": 7001602,
-    "name": "RESOURCE_NAME_7001602",
+    "name": "Lv.2 オニキス",
     "icon": "T_Season_Gem_Black02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001602",
+    "desc": "兜または手袋に装着時、闇属性攻撃 +2%。\n胸当てまたは靴に装着時、最大SP +24%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +10%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28407,10 +28407,10 @@
   },
   {
     "id": 7001603,
-    "name": "RESOURCE_NAME_7001603",
+    "name": "Lv.3 オニキス",
     "icon": "T_Season_Gem_Black03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001603",
+    "desc": "兜または手袋に装着時、闇属性攻撃 +3%。\n胸当てまたは靴に装着時、最大SP +36%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +15%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28422,10 +28422,10 @@
   },
   {
     "id": 7001604,
-    "name": "RESOURCE_NAME_7001604",
+    "name": "Lv.4 オニキス",
     "icon": "T_Season_Gem_Black04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001604",
+    "desc": "兜または手袋に装着時、闇属性攻撃 +4%。\n胸当てまたは靴に装着時、最大SP +48%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +20%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28437,10 +28437,10 @@
   },
   {
     "id": 7001605,
-    "name": "RESOURCE_NAME_7001605",
+    "name": "Lv.5 オニキス",
     "icon": "T_Season_Gem_Black05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001605",
+    "desc": "兜または手袋に装着時、闇属性攻撃 +5%。\n胸当てまたは靴に装着時、最大SP +60%。\n耳飾り、首飾り、指輪のいずれかに装着時、近接武器ダメージ +25%。",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,

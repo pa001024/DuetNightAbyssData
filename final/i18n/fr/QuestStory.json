@@ -31246,10 +31246,10 @@
             "id": "177763795518716773324",
             "type": "TalkNode",
             "name": "对话节点",
-            "srId": 106301,
+            "srId": 106001,
             "pos": [
-              -38250,
-              -6680
+              -38560,
+              -6600
             ],
             "next": [
               "177763795518716773319"
@@ -31259,10 +31259,10 @@
             "id": "177763795518716773319",
             "type": "TalkNode",
             "name": "芙罗拉出场",
-            "srId": 106301,
+            "srId": 106001,
             "pos": [
-              -38250,
-              -6680
+              -38560,
+              -6600
             ],
             "next": [
               "177763795518716773320"
@@ -31483,10 +31483,10 @@
             "id": "177763795518716773320",
             "type": "TalkNode",
             "name": "与芙罗拉交谈",
-            "srId": 106301,
+            "srId": 106001,
             "pos": [
-              -38250,
-              -6680
+              -38560,
+              -6600
             ],
             "next": [
               "177763795518716773321"
@@ -31618,10 +31618,10 @@
             "id": "177763795518716773321",
             "type": "TalkNode",
             "name": "与希尔妲交谈",
-            "srId": 106301,
+            "srId": 106001,
             "pos": [
-              -38250,
-              -6680
+              -38560,
+              -6600
             ],
             "dialogues": [
               {
@@ -114753,15 +114753,7 @@
             "pos": [
               -18258,
               7990
-            ],
-            "next": [
-              "17927240476171593"
             ]
-          },
-          {
-            "id": "17927240476171593",
-            "type": "TalkNode",
-            "name": "SQ_Task_12081200"
           }
         ]
       },
@@ -115047,42 +115039,7 @@
             "pos": [
               -32102,
               -6934
-            ],
-            "next": [
-              "17926384195805790609"
             ]
-          },
-          {
-            "id": "17926384195805790609",
-            "type": "TalkNode",
-            "name": "SQ_Task_12081815",
-            "next": [
-              "17899614643663458030",
-              "17899613109562306748"
-            ]
-          },
-          {
-            "id": "17899614643663458030",
-            "type": "TalkNode",
-            "name": "对话节点",
-            "dialogues": [
-              {
-                "id": 12081900,
-                "content": "<I>Tss... Pourquoi est-ce que je repense encore à tout ça...</>",
-                "npc": 270001,
-                "next": 12081901
-              },
-              {
-                "id": 12081901,
-                "content": "<I>Voyons voir... Plus que trente-cinq minutes. Il commence à se faire tard, mieux vaut rejoindre les environs de la ville au plus vite.</>",
-                "npc": 270001
-              }
-            ]
-          },
-          {
-            "id": "17899613109562306748",
-            "type": "TalkNode",
-            "name": "SQ_Task_12082000"
           }
         ]
       },
@@ -115120,6 +115077,70 @@
             "id": "17899909664583461994",
             "type": "TalkNode",
             "name": "SQ_Task_12082300"
+          }
+        ]
+      },
+      {
+        "id": 12080108,
+        "name": "Se rendre aux Installations de forge pour convaincre Carnot",
+        "desc": "Pour préparer un attentat, les Déchus ont besoin d’un complice à l’intérieur de la gare. Carnot, qui manque cruellement d’argent, devient leur cible.\nLes renseignements sont désormais réunis. Il est temps d’aller convaincre la cible en personne.",
+        "nodes": [
+          {
+            "id": "17949865589796284",
+            "type": "TalkNode",
+            "name": "SQ_Task_12081200",
+            "srId": 103201,
+            "pos": [
+              9510,
+              -3620
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12080109,
+        "name": "Se rendre aux environs de la ville",
+        "desc": "Tout est réglé. Katya dit vouloir prendre l’air et régler une affaire personnelle.",
+        "nodes": [
+          {
+            "id": "17949904514573467929",
+            "type": "TalkNode",
+            "name": "SQ_Task_12081815",
+            "srId": 103201,
+            "pos": [
+              9510,
+              -3620
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12080110,
+        "name": "Se rendre aux environs de la ville",
+        "desc": "Tout est réglé. Katya dit vouloir prendre l’air et régler une affaire personnelle.",
+        "nodes": [
+          {
+            "id": "1794990736511621",
+            "type": "TalkNode",
+            "name": "对话节点",
+            "dialogues": [
+              {
+                "id": 12081900,
+                "content": "<I>Tss... Pourquoi est-ce que je repense encore à tout ça...</>",
+                "npc": 270001,
+                "next": 12081901
+              },
+              {
+                "id": 12081901,
+                "content": "<I>Voyons voir... Plus que trente-cinq minutes. Il commence à se faire tard, mieux vaut rejoindre les environs de la ville au plus vite.</>",
+                "npc": 270001
+              }
+            ]
+          },
+          {
+            "id": "1794990736511619",
+            "type": "TalkNode",
+            "name": "SQ_Task_12082000"
           }
         ]
       }

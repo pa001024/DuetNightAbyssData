@@ -147,6 +147,14 @@ T.RT_43 = {
   AddType = "Value",
   AttrName = "HpRecoverValueModifierRate"
 }
+T.RT_44 = {150201}
+T.RT_45 = {
+  SkillID = T.RT_44
+}
+T.RT_46 = {240102}
+T.RT_47 = {
+  SkillID = T.RT_46
+}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -1315,7 +1323,6 @@ return ReadOnly("DNASeasonEquipAffix", {
     AddSkillLevel = T.RT_26,
     AffixDes = "EQUIP_Skill01",
     AffixId = 1510,
-    AffixPoolId = 211,
     AffixUpdatePerLvFunc = T.RT_27,
     AncientFunc = T.RT_28,
     MaxAffixUpdateFunc = T.RT_29,
@@ -1328,7 +1335,6 @@ return ReadOnly("DNASeasonEquipAffix", {
     AddSkillLevel = T.RT_31,
     AffixDes = "EQUIP_Skill02",
     AffixId = 1511,
-    AffixPoolId = 211,
     AffixUpdatePerLvFunc = T.RT_27,
     AncientFunc = T.RT_28,
     MaxAffixUpdateFunc = T.RT_29,
@@ -1341,7 +1347,6 @@ return ReadOnly("DNASeasonEquipAffix", {
     AddSkillLevel = T.RT_33,
     AffixDes = "EQUIP_Skill03",
     AffixId = 1512,
-    AffixPoolId = 211,
     AffixUpdatePerLvFunc = T.RT_27,
     AncientFunc = T.RT_28,
     MaxAffixUpdateFunc = T.RT_29,
@@ -1414,7 +1419,8 @@ return ReadOnly("DNASeasonEquipAffix", {
     AffixDes = "EQUIP_PASSIVE_HELIXLEAP_PLUNGE_DESC",
     AffixId = 2001,
     DescValues = {
-      [1] = "$#PassiveEffect[9001].Vars.FallAttackRateAdd*100$%"
+      [1] = "$#PassiveEffect[9001].Vars.FallAttackRateAdd*100$%",
+      [2] = "$#PassiveEffect[9001].Vars.Duration$"
     },
     MaxValue = 1,
     MinValue = 1,
@@ -2326,6 +2332,9 @@ return ReadOnly("DNASeasonEquipAffix", {
     TotalValueLevel = 1
   },
   [110201] = {
+    AddSkillLevel = {
+      SkillID = {110201}
+    },
     AffixDes = "S01_110201_DESC",
     AffixId = 110201,
     DescValues = {
@@ -2334,35 +2343,40 @@ return ReadOnly("DNASeasonEquipAffix", {
       [3] = "$#CombatCondition[110212].ConditionVars.CompareBaseInt$",
       [4] = "$#SkillEffects[110265].TaskEffects[1].ComboCount$"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [150201] = {
+    AddSkillLevel = {
+      SkillID = {150203}
+    },
     AffixDes = "EQUIP_150201_DESC",
     AffixId = 150201,
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [150202] = {
+    AddSkillLevel = T.RT_45,
     AffixDes = "EQUIP_150202_DESC",
     AffixId = 150202,
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [150203] = {
+    AddSkillLevel = T.RT_45,
     AffixDes = "EQUIP_150203_DESC",
     AffixId = 150203,
     DescValues = {
       [1] = "$(#SkillEffects[150246].TaskEffects[1].Rate/#SkillEffects[150214].TaskEffects[1].Rate-1)*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
@@ -2383,6 +2397,9 @@ return ReadOnly("DNASeasonEquipAffix", {
     ActivateSkills = {
       [180101] = 180112
     },
+    AddSkillLevel = {
+      SkillID = {180101, 180112}
+    },
     AffixDes = "S01_1801_Skill01",
     AffixId = 180101,
     DescValues = {
@@ -2393,14 +2410,17 @@ return ReadOnly("DNASeasonEquipAffix", {
       [5] = "$#Buff[180154].MaxLayer$",
       [6] = "$#SkillEffects[180145].TaskEffects[2].Value$"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [180102] = {
     ActivateSkills = {
       [180102] = 180123
+    },
+    AddSkillLevel = {
+      SkillID = {180102, 180123}
     },
     AffixDes = "S01_1801_Skill02",
     AffixId = 180102,
@@ -2409,39 +2429,44 @@ return ReadOnly("DNASeasonEquipAffix", {
       [2] = "$#SkillEffects[180143].TaskEffects[1].Rate*100$%",
       [3] = "$#Buff[180151].AddAttrs[1].Value*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [210101] = {
+    AddSkillLevel = {
+      SkillID = {210101}
+    },
     AffixDes = "EQUIP_210101_DESC",
     AffixId = 210101,
     DescValues = {
       [1] = "$#CombatCondition[210104].ConditionVars.Prob*100$%",
       [2] = "$#SkillEffects[210141].TaskEffects[1].Rate*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [240101] = {
+    AddSkillLevel = T.RT_47,
     AffixDes = "EQUIP_240101_DESC",
     AffixId = 240101,
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [240102] = {
+    AddSkillLevel = T.RT_47,
     AffixDes = "EQUIP_240102_DESC",
     AffixId = 240102,
     DescValues = {
       [1] = "$#PassiveEffect[240101].Vars.S0EquipRate*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
@@ -2457,26 +2482,32 @@ return ReadOnly("DNASeasonEquipAffix", {
     TotalValueLevel = 1
   },
   [310201] = {
+    AddSkillLevel = {
+      SkillID = {310202}
+    },
     AffixDes = "EQUIP_310201_DESC",
     AffixId = 310201,
     DescValues = {
       [1] = "0.2",
       [2] = "$#SkillEffects[310234].TaskEffects[1].Rate*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PassiveEffectID = 310211,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [310202] = {
+    AddSkillLevel = {
+      SkillID = {310203}
+    },
     AffixDes = "EQUIP_310202_DESC",
     AffixId = 310202,
     DescValues = {
       [1] = "$#Buff[310224].AddAttrs[1].Value*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PassiveEffectID = 310212,
     PlanId = 4,
     TotalValueLevel = 1
@@ -2485,6 +2516,9 @@ return ReadOnly("DNASeasonEquipAffix", {
     ActivateSkills = {
       [320302] = 320312
     },
+    AddSkillLevel = {
+      SkillID = {320302, 320312}
+    },
     AffixDes = "EQUIP_320301_DESC",
     AffixId = 320301,
     DescValues = {
@@ -2492,12 +2526,15 @@ return ReadOnly("DNASeasonEquipAffix", {
       [2] = "$(#SkillEffects[320365].TaskEffects[1].Rate/#SkillEffects[320334].TaskEffects[1].Rate-1)*100$%",
       [3] = "$(#SkillEffects[320366].TaskEffects[1].Rate/#SkillEffects[320336].TaskEffects[1].Rate-1)*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [320302] = {
+    AddSkillLevel = {
+      SkillID = {320303}
+    },
     AffixDes = "EQUIP_320302_DESC",
     AffixId = 320302,
     DescValues = {
@@ -2505,21 +2542,24 @@ return ReadOnly("DNASeasonEquipAffix", {
       [2] = "$#PassiveEffect[320311].Vars.RemoveLayers$",
       [3] = "$#SkillEffects[320391].TaskEffects[1].Rate*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PassiveEffectID = 320311,
     PlanId = 4,
     TotalValueLevel = 1
   },
   [420101] = {
+    AddSkillLevel = {
+      SkillID = {420101}
+    },
     AffixDes = "S01_4201_HeavyAttack01",
     AffixId = 420101,
     DescValues = {
       [1] = "$#SkillNode[420113].CostSp$",
       [2] = "$#Buff[420116].AddAttrs[1].Value*100$%"
     },
-    MaxValue = 1,
-    MinValue = 1,
+    MaxValue = 10,
+    MinValue = 10,
     PassiveEffectID = 420111,
     PlanId = 4,
     TotalValueLevel = 1

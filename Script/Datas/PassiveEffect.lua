@@ -891,8 +891,9 @@ return ReadOnly("PassiveEffect", {
     LuaPath = "BluePrints.Combat.LuaPassive.S1_C01_HelixLeapPlungeBoost",
     UniquePassive = 1,
     Vars = {
-      AttrTag = "HelixLeapPlungeBoost",
-      FallAttackRateAdd = 5
+      BuffId = 9001,
+      Duration = 20,
+      FallAttackRateAdd = 9
     }
   },
   [9002] = {

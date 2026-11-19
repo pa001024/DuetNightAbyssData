@@ -24,8 +24,14 @@ local function LogOnce(self, Key, fmt, ...)
 end
 
 local function GetVar(self, Name, Default)
-  local Vars = self and self.Vars
-  local Value = Vars and Vars[Name]
+  local Value
+  if self then
+    Value = self[Name]
+    if nil == Value then
+      local Vars = self.Vars
+      Value = Vars and Vars[Name]
+    end
+  end
   if nil == Value then
     return Default
   end

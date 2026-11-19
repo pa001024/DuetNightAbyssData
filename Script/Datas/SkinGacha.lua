@@ -283,7 +283,7 @@ return ReadOnly("SkinGacha", {
     GachaCostNum10 = 10,
     GachaCostRes = T.RT_2,
     GachaDes = "SkinGacha_Des_Special",
-    GachaDisplayPath = "FileMediaSource'/Game/Asset/UIVideo/Gacha/Gacha_Pool_SPLise01.Gacha_Pool_SPLise01'",
+    GachaDisplayPath = "FileMediaSource'/Game/Asset/UIVideo/Gacha/Gacha_Pool_Kajia01.Gacha_Pool_Kajia01'",
     GachaDisplayType = 1,
     GachaEndTime = LocalTimeProxy(1799658000),
     GachaHistoryType = 2,

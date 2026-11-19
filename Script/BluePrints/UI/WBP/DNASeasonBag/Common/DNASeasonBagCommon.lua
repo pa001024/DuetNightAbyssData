@@ -51,6 +51,7 @@ M.Event = {
   OnDataChanged = "OnDataChanged",
   OnStateChanged = "OnStateChanged",
   OnSelectionChanged = "OnSelectionChanged",
+  OnRecycleQuantityChanged = "OnRecycleQuantityChanged",
   OnCraftEquipPlaced = "OnCraftEquipPlaced",
   OnCraftInlayPlaced = "OnCraftInlayPlaced",
   OnOperationFinished = "OnOperationFinished",

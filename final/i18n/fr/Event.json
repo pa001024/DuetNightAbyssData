@@ -475,7 +475,7 @@
   {
     "id": 102006,
     "name": "Au pays des rêves",
-    "desc": "Dans ce tout nouveau mode, collectez de l’équipement de transcendance pour diversifier les configurations de votre escouade de Chasseurs de Phoxène.\n*L’équipement de transcendance n’est actif que dans ce mode et disparaîtra à la fin de l’événement.",
+    "desc": "Dans ce tout nouveau mode, collectez de l’équipement transcendant pour diversifier les configurations de votre escouade de Chasseurs de Phoxène.\n* L’équipement transcendant n’est actif que dans ce mode et disparaîtra à la fin de l’événement.\n* Il est recommandé d’atteindre le Niveau d’Aventure 55 avant de commencer.",
     "startTime": 1793498400,
     "endTime": 1799658000,
     "rule": "1) L’équipement transcendant n’est actif que dans le mode de l’événement. À la fin de celui-ci, tout l’équipement transcendant disparaîtra.\n2) Les talents de transcendance ne sont actifs que dans ce mode.\n3) Les matériaux exclusifs à l’événement, gemmes, consommables, etc. obtenus pendant l’événement disparaîtront à sa fin.\n4) Les récompenses non exclusives obtenues dans les quêtes de voyage seront conservées après la fin de l’événement."
@@ -2182,11 +2182,11 @@
   },
   {
     "id": 10302105,
-    "name": "Event_Title_10302105",
-    "desc": "Event_Des_10302105",
+    "name": "Vœux aux astres",
+    "desc": "Pendant l’événement, vous pouvez obtenir des apparences de personnage de la série « Floraison lunaire » ainsi que d’autres récompenses cosmétiques.",
     "startTime": 1797904800,
     "endTime": 1801472400,
-    "rule": "Event_Rule_10302105"
+    "rule": "1) Cet événement comprend 2 manches, chacune comportant 8 récompenses. L’une d’elles est une apparence souhaitée. Une fois cette apparence obtenue dans une manche, vous recevez immédiatement toutes les récompenses restantes de cette manche.\n \n2) Remplissez les conditions de collection dans [Collection] pour obtenir automatiquement des récompenses supplémentaires.\n \n3) Avant le premier tissage d’une manche, vous pouvez librement modifier l’apparence souhaitée et les récompenses sélectionnées. Après un premier tissage, ces choix ne peuvent plus être modifiés pour la manche en cours.\n \n4) Les récompenses d’une même manche ne peuvent être obtenues qu’une seule fois. À mesure que le nombre de récompenses restantes diminue, leur probabilité d’obtention augmente proportionnellement. Une fois la manche terminée, les probabilités sont réinitialisées.\n \n5) Probabilités initiales d’obtention :\nApparence de personnage : 0,08 %\nAccessoire de visage : 0,92 %\nAccessoire dorsal – Bas : 1 %\nAccessoire de tête : 2 %\nCadre d’avatar : 13 %\nAvatar : 13 %\nTeinture iridescente ×3 : 35 %\nCarnet de mission — Tome III ×6 : 35 %\n \n6) Le nombre de Fils stellaires requis augmente avec le nombre de tissages effectués. Une fois la manche terminée, le coût est réinitialisé.\n \nNombre de Fils stellaires requis par tissage :\n1er tissage : Fil stellaire ×1\n2e tissage : Fil stellaire ×3\n3e tissage : Fil stellaire ×6\n4e tissage : Fil stellaire ×10\n5e tissage : Fil stellaire ×15\n6e tissage : Fil stellaire ×20\n7e tissage : Fil stellaire ×25\n8e tissage : Fil stellaire ×30"
   },
   {
     "id": 10302402,
@@ -2206,8 +2206,8 @@
   },
   {
     "id": 10302404,
-    "name": "Event_Title_10302404",
-    "desc": "Event_Des_10302404",
+    "name": "Fresques chatoyantes",
+    "desc": "Pendant l’événement, collectionnez certaines apparences afin d’obtenir des points et débloquer de nombreuses récompenses.",
     "startTime": 1796004000,
     "endTime": 1799658000,
     "rule": "Accomplissez les tâches de collection de la liste d’apparences afin d’obtenir des points d’apparence. Débloquez les récompenses avec des Phoxènes afin d’obtenir de précieuses récompenses."

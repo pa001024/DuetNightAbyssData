@@ -2166,7 +2166,7 @@
     {
       "id": 110003,
       "slot": 1,
-      "name": "UI_DNASeasonEquipName_SP110003",
+      "name": "水雾增压护额",
       "icon": "T_Season_DG_0104",
       "affixId": 210101
     },
@@ -2194,7 +2194,7 @@
     {
       "id": 120003,
       "slot": 2,
-      "name": "UI_DNASeasonEquipName_SP120003",
+      "name": "星落梯云战甲",
       "icon": "T_Season_DG_0204",
       "affixId": 420101
     },
@@ -2208,7 +2208,7 @@
     {
       "id": 140001,
       "slot": 4,
-      "name": "UI_DNASeasonEquipName_SP140001",
+      "name": "爆破天才战靴",
       "icon": "T_Season_DG_0403",
       "affixId": 320301
     },
@@ -2271,14 +2271,14 @@
     {
       "id": 160003,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160003",
+      "name": "变奏乐章项链",
       "icon": "T_Season_DG_0506",
       "affixId": 110201
     },
     {
       "id": 160004,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160004",
+      "name": "爆破天才项链",
       "icon": "T_Season_DG_0505",
       "affixId": 320302
     },
@@ -2362,14 +2362,14 @@
     {
       "id": 210002,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210002",
+      "name": "净化涤荡护符",
       "icon": "T_Season_DG_0903",
       "affixId": 2014
     },
     {
       "id": 210003,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210003",
+      "name": "激昂号令护符",
       "icon": "T_Season_DG_0902",
       "affixId": 2015
     }
@@ -4194,7 +4194,7 @@
     },
     {
       "id": 211,
-      "name": "UI_EquipCraft_TemperTabSupport"
+      "name": "协战"
     }
   ],
   "affixLevels": [
@@ -6731,7 +6731,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "战技技能等级"
     },
     {
       "id": 1039,
@@ -6753,7 +6753,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "终结技技能等级"
     },
     {
       "id": 1040,
@@ -6775,7 +6775,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "被动技能等级"
     },
     {
       "id": 1041,
@@ -6975,7 +6975,7 @@
         {
           "attr": "普通远程攻击",
           "attrConfigKey": "普通远程攻击",
-          "name": "Attr_WeaponATKModifierRate_CRanged_Name",
+          "name": "일반 원거리 무기 공격력",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7016,7 +7016,7 @@
         {
           "attr": "普通远程暴击",
           "attrConfigKey": "普通远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_CRanged_Name",
+          "name": "일반 원거리 무기 크리티컬 확률",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7057,7 +7057,7 @@
         {
           "attr": "普通远程暴伤",
           "attrConfigKey": "普通远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_CRanged_Name",
+          "name": "일반 원거리 무기 크리티컬 대미지",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7098,7 +7098,7 @@
         {
           "attr": "普通远程触发",
           "attrConfigKey": "普通远程触发",
-          "name": "Attr_TriggerProbModifierRate_CRanged_Name",
+          "name": "일반 원거리 무기 발동 확률",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7303,7 +7303,7 @@
         {
           "attr": "同律远程攻击",
           "attrConfigKey": "同律远程攻击",
-          "name": "Attr_WeaponATKModifierRate_URanged_Name",
+          "name": "원거리 동조 무기 공격력",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7344,7 +7344,7 @@
         {
           "attr": "同律远程暴击",
           "attrConfigKey": "同律远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_URanged_Name",
+          "name": "원거리 동조 무기 크리티컬 확률",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7385,7 +7385,7 @@
         {
           "attr": "同律远程暴伤",
           "attrConfigKey": "同律远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_URanged_Name",
+          "name": "원거리 동조 무기 크리티컬 대미지",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7426,7 +7426,7 @@
         {
           "attr": "同律远程触发",
           "attrConfigKey": "同律远程触发",
-          "name": "Attr_TriggerProbModifierRate_URanged_Name",
+          "name": "원거리 동조 무기 발동 확률",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7795,7 +7795,6 @@
     {
       "id": 1510,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill1"
@@ -7813,12 +7812,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "战技技能等级"
     },
     {
       "id": 1511,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill2"
@@ -7836,12 +7834,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "终结技技能等级"
     },
     {
       "id": 1512,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Passive"
@@ -7859,7 +7856,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "被动技能等级"
     },
     {
       "id": 1513,
@@ -7997,7 +7994,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "스파이럴 점프 후, 다음 낙하 공격으로 입히는 대미지가 500.0% 상승한다."
+      "desc": "스파이럴 점프 후, 다음 낙하 공격으로 입히는 대미지가 900.0% 상승한다."
     },
     {
       "id": 2002,
@@ -9528,8 +9525,13 @@
     {
       "id": 110201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          110201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>플로라</>의 [앙상블]이 36단계를 초과하면 0.5초마다 [심포니] 1단계를 획득한다. [심포니]의 대미지 효과가 적중할 시 대상 수가 3 미만이면 콤보 포인트를 9 추가로 획득한다. <H>제1근원</> 효과가 [심포니] 1단계를 소모할 때마다 [꽃가시] 1단계를 획득하도록 변경된다.",
       "charIds": [
@@ -9539,8 +9541,13 @@
     {
       "id": 150201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150203
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>나이플 부인</>의 [뒤엉킨 울음]으로 발동하는 [달 사냥]과 [일식] 효과를 안개의 바다 진혼으로 강화할 수 있게 된다. 또한 [뒤엉킨 울음]이 발동할 때마다 60% 확률로 [장송] 상태에서 [달 사냥] 또는 [일식]을 시전할 수 있는 횟수가 1회 증가하고, [장송]의 지속 시간이 0.5초 연장된다.",
       "charIds": [
@@ -9550,8 +9557,13 @@
     {
       "id": 150202,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>나이플 부인</>이 [일식]을 시전한 후 [달 사냥]으로 전환되지 않는다.",
       "charIds": [
@@ -9561,8 +9573,13 @@
     {
       "id": 150203,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>나이플 부인</>의 [달 사냥] 대미지가 150.0% 상승하며, [달 사냥]을 시전한 후 [일식]으로 전환되지 않는다.",
       "charIds": [
@@ -9584,11 +9601,17 @@
     {
       "id": 180101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180101,
+          180112
+        ]
+      },
       "activateSkills": {
         "180101": 180112
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>피나</>의 ['어느 따뜻한 오후에'] 효과 변경: 원거리 무기 [최대 탄약량]의 10.0%만큼 탄약을 소모한다(최대 5발). 전방 범위 내의 적에게 [소모량×34.0%]의 빛 속성 대미지를 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, 이번 스킬로 입히는 대미지를 3.0% 상승시킨다(독립). 최대 10회 중첩된다.\n이후 [나이팅게일]이 제자리에 남아 0.5초마다 위 효과를 반복한다. 이 스킬을 길게 눌러 시전하거나 탄창에 남은 탄약이 0이 되면 해당 효과가 종료되며, 대미지 상승 효과도 초기화된다.",
       "charIds": [
@@ -9598,11 +9621,17 @@
     {
       "id": 180102,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180102,
+          180123
+        ]
+      },
       "activateSkills": {
         "180102": 180123
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>피나</>의 [떠들썩한 티타임] 효과 강화: [나이팅게일], [사냥개], [유니콘], [나비]가 동시에 등장한다. 자신과 팀원에게 각 속성에 해당하는 4종의 속성 추가 대미지를 부여하고(단일 버프), 2.0초마다 영역 내의 적에게 각 속성으로 267.0%의 대미지를 1회씩 입힌다. 해당 대미지는 원거리 무기 대미지로 간주하며, ['이야기는 끝나지 않았다']를 1회 발동한다(해제 필요).\n영역 지속 중에는 대미지를 받아도 경직되지 않으며, 영역 효과를 전환할 수 없고 ['어느 따뜻한 오후에']의 효과가 더 이상 변경되지 않는다.",
       "charIds": [
@@ -9612,8 +9641,13 @@
     {
       "id": 210101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          210101
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>레베카</>의 [달의 해파리]가 공격을 명중시킬 때마다 30.0% 확률로 해당 대상에게 12000.0%의 소환물 대미지를 1회 추가로 입힌다.",
       "charIds": [
@@ -9623,8 +9657,13 @@
     {
       "id": 240101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>부소</>의 [아홉 침의 치료]가 제공하는 스킬 위력 상승 효과의 상한이 제거된다.",
       "charIds": [
@@ -9634,8 +9673,13 @@
     {
       "id": 240102,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>부소</>가 [혼신합일]을 시전해도 다른 팀원에게 [아홉 침의 치료]를 부여하지 않는다. 대신 자신의 스킬 위력의 3.4%에 해당하는 모든 속성 관통을 획득한다.",
       "charIds": [
@@ -9656,9 +9700,14 @@
     {
       "id": 310201,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310202
+        ]
+      },
       "passiveEffectId": 310211,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>힐다</>의 [고온 청소]가 더 이상 [청소기]를 자신의 주위에서 계속 회전시키며 [고온 정화 화염]을 발사하도록 명령하지 않는다. 대신 [청소기]의 자동 사격 간격이 0.2로, 대미지 배율이 903.6%로 변경된다.",
       "charIds": [
@@ -9668,9 +9717,14 @@
     {
       "id": 310202,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310203
+        ]
+      },
       "passiveEffectId": 310212,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>힐다</>의 [우아한 분노]가 지속되는 동안 입히는 대미지가 200.0% 상승하며, 원거리 무기의 탄창이 비면 자동으로 장전된다.",
       "charIds": [
@@ -9680,11 +9734,17 @@
     {
       "id": 320301,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320302,
+          320312
+        ]
+      },
       "activateSkills": {
         "320302": 320312
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>카지아</>의 [냐옹 출격!] 효과가 변경된다. 소형 [냐옹 포대]를 생성하지 않고 버프 효과도 제공하지 않으며, 대신 카지아가 직접 [냐옹 포대]를 조종하여 공격한다. 카지아가 조종하는 [속사 모드], [관통 모드], [폭격 모드]의 대미지 배율은 기존 소형 [냐옹 포대] 대비 각각 261.9%, 338.4%, 422.7% 상승한다.",
       "charIds": [
@@ -9694,9 +9754,14 @@
     {
       "id": 320302,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320303
+        ]
+      },
       "passiveEffectId": 320311,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>카지아</>의 [냐옹 포대] 효과가 강화된다. [파멸의 영감]이 300.0을 초과할 때 [냐옹 포대]가 대미지를 입히면, 대상의 [불 속성 혼돈] 1.0단계를 소모해 500.0%의 불 속성 오버차지 대미지를 1회 추가로 입힌다.",
       "charIds": [
@@ -9706,9 +9771,14 @@
     {
       "id": 420101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          420101
+        ]
+      },
       "passiveEffectId": 420111,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>욱명</>의 [별의 추락]과 [적막한 은하수] 시전 시 정신력을 24 소모하고, 시전 후 다시 공중으로 돌아간다. 해당 시전은 [옥산붕]을 1회 시전한 것으로 간주한다.\n콤보 레벨이 S인 상태에서 [적막한 은하수]를 시전하면 대상의 방어력을 100.0% 무시하는 대미지를 입히고 모든 콤보 포인트를 소모한다.",
       "charIds": [

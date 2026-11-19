@@ -103,7 +103,7 @@ function M:OnConfirm()
       self:ConfirmFirstEnchant()
     end
   }
-  return UIManager(self):ShowCommonPopupUI(100456, Params, self) ~= nil
+  return self:ShowCommonPopupUI(100456, Params, self) ~= nil
 end
 
 function M:ConfirmFirstEnchant()

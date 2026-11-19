@@ -4209,6 +4209,23 @@ return ReadOnly("UniversalConfig", {
     SuccessBlackScreen = T.RT_4,
     UniversalConfigId = 12080107
   },
+  [12080110] = {
+    DisableBattleWheel = true,
+    FailBlackScreen = T.RT_2,
+    FailBlackScreenText = "UI_Quest_QuestFail",
+    HideBattlePet = true,
+    HideBattleWheel = true,
+    IfChangeESC = 1,
+    IfCloseRegionOnline = true,
+    IfDestoryPhantom = 1,
+    IfInitPlayer = true,
+    IfStartStoryMode = 1,
+    IfWaitDead = 1,
+    RegionDataType = T.RT_3,
+    StartBlackScreen = T.RT_4,
+    SuccessBlackScreen = T.RT_4,
+    UniversalConfigId = 12080110
+  },
   [13010104] = {
     DisableBattleWheel = true,
     FailBlackScreen = T.RT_2,

@@ -2972,6 +2972,7 @@ return ReadOnly("Monster", {
     DamageSource = true,
     DisableTicklod = true,
     EnableSummonMonsterPush = true,
+    FollowCreatorTeleport = {TeleportPointDistToOwner = 100, TeleportPointNum = 1},
     ForbidHatred = 1,
     GamePlayTags = T.RT_4,
     IgnoreByEnemyCheckRangeHit = true,
@@ -2992,6 +2993,7 @@ return ReadOnly("Monster", {
     DamageSource = true,
     DisableTicklod = true,
     EnableSummonMonsterPush = true,
+    FollowCreatorTeleport = {TeleportPointDistToOwner = 150, TeleportPointNum = 8},
     ForbidHatred = 1,
     GamePlayTags = T.RT_4,
     IgnoreByEnemyCheckRangeHit = true,
@@ -30048,7 +30050,7 @@ return ReadOnly("Monster", {
   },
   [8512802] = {
     AlertId = 10,
-    BT = "/Game/AssetDesign/AI/Monster/Boss_12_Linen/BT_Boss_Linen_HardBossEvent.BT_Boss_Linen_HardBossEvent",
+    BT = "/Game/AssetDesign/AI/Monster/Boss_12_Linen/BT_Boss_Linen_AbyssNew_Season1.BT_Boss_Linen_AbyssNew_Season1",
     BattleRoleId = 8512802,
     BloodUIParmas = T.RT_57,
     BossPenalize = T.RT_62,
@@ -30067,7 +30069,7 @@ return ReadOnly("Monster", {
     MiniMapId = 4,
     ModelId = 851201,
     NavAgentId = 2,
-    UnitBPPath = "/Game/AssetDesign/Char/Monster/Boss_12_Linen/BP_Boss_Linen_Hard.BP_Boss_Linen_Hard",
+    UnitBPPath = "/Game/AssetDesign/Char/Monster/Boss_12_Linen/BP_Boss_Linen_AbyssNew.BP_Boss_Linen_AbyssNew",
     UnitId = 8512802,
     UnitName = "Mon_Name_8512001"
   },

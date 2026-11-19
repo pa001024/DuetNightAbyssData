@@ -78,10 +78,20 @@ function M:BindButtons()
   if IsValid(self.Btn_Confirm) and self.Btn_Confirm.BindSingleEventOnClicked and not self.bConfirmBound then
     self.Btn_Confirm:BindSingleEventOnClicked(self, self.OnClickConfirm)
     self.Btn_Confirm:BindForbidStateExecuteEvent(self, self.OnClickConfirmForbidden)
+    if self.Btn_Confirm.TryOverrideSoundFunc then
+      self.Btn_Confirm:TryOverrideSoundFunc(function()
+        self:PlayConfirmClickSound()
+      end)
+    end
     self.bConfirmBound = true
   end
   if IsValid(self.Btn_Close) and self.Btn_Close.BindSingleEventOnClicked and not self.bCloseBound then
     self.Btn_Close:BindSingleEventOnClicked(self, self.OnClickClose)
+    if self.Btn_Close.TryOverrideSoundFunc then
+      self.Btn_Close:TryOverrideSoundFunc(function()
+        self:PlayCancelClickSound()
+      end)
+    end
     self.bCloseBound = true
   end
 end
@@ -376,7 +386,6 @@ function M:OnClickConfirm()
   if not IsValid(self) or not self.SelectedTierId then
     return
   end
-  self:PlayConfirmClickSound()
   if self:IsConfirmForbidden() or self.bTierSelecting then
     return
   end
@@ -407,7 +416,6 @@ function M:OnClickConfirmForbidden()
   if not IsValid(self) then
     return
   end
-  self:PlayConfirmClickSound()
   if not self.SelectedTierId or self.SelectedTierId == self.UsedTierId then
     return
   end
@@ -418,7 +426,6 @@ function M:OnClickClose()
   if not IsValid(self) then
     return
   end
-  self:PlayCancelClickSound()
   self:Close()
 end
 

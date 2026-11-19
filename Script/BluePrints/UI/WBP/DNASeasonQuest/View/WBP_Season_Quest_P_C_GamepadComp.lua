@@ -34,7 +34,28 @@ function Component:SetFocus_Lua()
 end
 
 function Component:BP_GetDesiredFocusTarget()
-  return self.List_Quest
+  if self.FocusMode ~= nil and self.FocusMode ~= FocusMode_QuestList then
+    return self.List_Quest
+  end
+  local List = self.List_Quest
+  if not (IsValid(List) and List.SetFocusWithIndex) or self.bApplyingQuestListFocus then
+    return List
+  end
+  local Index = self:GetQuestListSelectedIndex()
+  if nil == Index then
+    Index = self:GetFirstQuestContentIndex()
+  end
+  if nil == Index then
+    return List
+  end
+  self.bApplyingQuestListFocus = true
+  List:SetFocusWithIndex(Index)
+  self.bApplyingQuestListFocus = false
+  local Entry = self:GetQuestEntryByIndex(Index)
+  if IsValid(Entry) then
+    return Entry
+  end
+  return List
 end
 
 function Component:SwitchMainUIToGamePad()
@@ -705,6 +726,45 @@ function Component:HasRewardItems(List)
   end
   local Count = List:GetNumItems()
   return nil ~= Count and Count > 0
+end
+
+function Component:GetQuestListSelectedIndex()
+  local List = self.List_Quest
+  if not (IsValid(List) and List.BP_GetSelectedItem) or not List.GetListItems then
+    return nil
+  end
+  local Selected = List:BP_GetSelectedItem()
+  if not Selected or Selected.IsEmpty then
+    return nil
+  end
+  local ListItems = List:GetListItems()
+  if not ListItems or not ListItems.ToTable then
+    return nil
+  end
+  for Index, Content in ipairs(ListItems:ToTable()) do
+    if Content == Selected then
+      return Index - 1
+    end
+  end
+  return nil
+end
+
+function Component:GetQuestEntryByIndex(Index)
+  local List = self.List_Quest
+  if not (nil ~= Index and IsValid(List)) or not List.GetItemAt then
+    return nil
+  end
+  local Content = List:GetItemAt(Index)
+  if not Content or Content.IsEmpty then
+    return nil
+  end
+  if IsValid(Content.SelfWidget) then
+    return Content.SelfWidget
+  end
+  if IsValid(Content.Entry) then
+    return Content.Entry
+  end
+  return nil
 end
 
 function Component:GetFirstQuestContentIndex()

@@ -138,6 +138,8 @@ end
 
 function M:OnLoaded(Data)
   M.Super.OnLoaded(self, Data)
+  AudioManager(self):PauseAllBGM()
+  AudioManager(self):SetSoundPauseByBus(UE4.EPausedBus.SfxVoiceCine, true)
   self:SetData(Data)
 end
 
@@ -156,6 +158,8 @@ function M:Close()
 end
 
 function M:Destruct()
+  AudioManager(self):ResumeAllBGM()
+  AudioManager(self):SetSoundPauseByBus(UE4.EPausedBus.SfxVoiceCine, false)
   self:StopAutoExit()
   if self.bInputMethodListening and IsValid(self.GameInputModeSubsystem) then
     self.GameInputModeSubsystem.OnInputMethodChanged:Remove(self, self.RefreshOpInfoByInputDevice)

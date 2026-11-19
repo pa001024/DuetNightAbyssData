@@ -2442,7 +2442,7 @@ return ReadOnly("ShopBannerTab", {
   },
   [800] = {
     BannerIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Shop/T_Shop_Recommend_0112.T_Shop_Recommend_0112'",
-    BgVideoPath = "FileMediaSource'/Game/Asset/UIVideo/Gacha/Gacha_GetSkin_Fuluo01.Gacha_GetSkin_Fuluo01'",
+    BgVideoPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/ShopSkin/Shop_Skin_Kajia01.Shop_Skin_Kajia01'",
     Bp = "WBP_Shop_Recommend_Common",
     DisplayId = 320301,
     DisplayType = "Skin",

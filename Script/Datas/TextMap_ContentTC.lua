@@ -929,13 +929,13 @@ local Data = {
         Attr_TriggerProbModifierRate_CMelee_Name = {
           ContentTC = "普通近戰武器觸發概率"
         },
-        Attr_TriggerProbModifierRate_CRange_Name = {
+        Attr_TriggerProbModifierRate_CRanged_Name = {
           ContentTC = "普通遠端武器觸發概率"
         },
         Attr_TriggerProbModifierRate_UMelee_Name = {
           ContentTC = "同律近戰武器觸發概率"
         },
-        Attr_TriggerProbModifierRate_URange_Name = {
+        Attr_TriggerProbModifierRate_URanged_Name = {
           ContentTC = "同律遠端武器觸發概率"
         },
         Attr_TriggerProbModifierValue_Name = {
@@ -953,31 +953,31 @@ local Data = {
         Attr_WeaponATKModifierRate_CMelee_Name = {
           ContentTC = "普通近戰武器攻擊力"
         },
-        Attr_WeaponATKModifierRate_CRange_Name = {
+        Attr_WeaponATKModifierRate_CRanged_Name = {
           ContentTC = "普通遠端武器攻擊力"
         },
         Attr_WeaponATKModifierRate_UMelee_Name = {
           ContentTC = "同律近戰武器攻擊力"
         },
-        Attr_WeaponATKModifierRate_URange_Name = {
+        Attr_WeaponATKModifierRate_URanged_Name = {
           ContentTC = "同律遠端武器攻擊力"
         },
         Attr_WeaponCRDModifierRate_CMelee_Name = {
           ContentTC = "普通近戰武器暴擊傷害"
         },
-        Attr_WeaponCRDModifierRate_CRange_Name = {
+        Attr_WeaponCRDModifierRate_CRanged_Name = {
           ContentTC = "普通遠端武器暴擊傷害"
         },
         Attr_WeaponCRDModifierRate_UMelee_Name = {
           ContentTC = "同律近戰武器暴擊傷害"
         },
-        Attr_WeaponCRDModifierRate_URange_Name = {
+        Attr_WeaponCRDModifierRate_URanged_Name = {
           ContentTC = "同律遠端武器暴擊傷害"
         },
         Attr_WeaponCRIModifierRate_CMelee_Name = {
           ContentTC = "普通近戰武器暴擊率"
         },
-        Attr_WeaponCRIModifierRate_CRange_Name = {
+        Attr_WeaponCRIModifierRate_CRanged_Name = {
           ContentTC = "普通遠端武器暴擊率"
         },
         Attr_WeaponCRIModifierRate_Name = {
@@ -986,7 +986,7 @@ local Data = {
         Attr_WeaponCRIModifierRate_UMelee_Name = {
           ContentTC = "同律近戰武器暴擊率"
         },
-        Attr_WeaponCRIModifierRate_URange_Name = {
+        Attr_WeaponCRIModifierRate_URanged_Name = {
           ContentTC = "同律遠端武器暴擊率"
         },
         Attr_WindDamageRate_Name = {
@@ -6329,7 +6329,7 @@ local Data = {
   },
   {
     MinKey = "Content_400136_2",
-    MaxKey = "DROP_QUEST_HAVEAREST",
+    MaxKey = "DROP_QUEST_FeinaFengxi",
     Loader = function()
       return {
         Content_400136_2 = {
@@ -6688,6 +6688,28 @@ local Data = {
           ContentTC = "節日氣球"
         },
         CustomItem_Name_1006 = {ContentTC = "告示欄"},
+        DNASeasonEquip_Filter_Data1 = {ContentTC = "5"},
+        DNASeasonEquip_Filter_Data10 = {ContentTC = "50"},
+        DNASeasonEquip_Filter_Data2 = {ContentTC = "10"},
+        DNASeasonEquip_Filter_Data3 = {ContentTC = "15"},
+        DNASeasonEquip_Filter_Data4 = {ContentTC = "20"},
+        DNASeasonEquip_Filter_Data5 = {ContentTC = "25"},
+        DNASeasonEquip_Filter_Data6 = {ContentTC = "30"},
+        DNASeasonEquip_Filter_Data7 = {ContentTC = "35"},
+        DNASeasonEquip_Filter_Data8 = {ContentTC = "40"},
+        DNASeasonEquip_Filter_Data9 = {ContentTC = "45"},
+        DNASeasonEquip_Filter_Entry = {
+          ContentTC = "裝備篩選"
+        },
+        DNASeasonEquip_Filter_Title1 = {
+          ContentTC = "屏蔽稀有度低於設定品質的裝備"
+        },
+        DNASeasonEquip_Filter_Title2 = {
+          ContentTC = "屏蔽升華詞綴數量少於設定值的裝備<highlight>（未獲得帶有升華詞綴的裝備前，請謹慎設置）</>"
+        },
+        DNASeasonEquip_Filter_Title3 = {
+          ContentTC = "屏蔽強度低於設定值的裝備"
+        },
         DROP_DES_1001 = {
           ContentTC = "提升生命值"
         },
@@ -6843,7 +6865,15 @@ local Data = {
         },
         DROP_QUEST_FeinaFengxi = {
           ContentTC = "檢查縫隙"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DROP_QUEST_FeinaLeave",
+    MaxKey = "DUNGEON_NAME_80703",
+    Loader = function()
+      return {
         DROP_QUEST_FeinaLeave = {
           ContentTC = "離開奧特賽德之家"
         },
@@ -6881,15 +6911,7 @@ local Data = {
         },
         DROP_QUEST_HAVEAREST = {
           ContentTC = "就在這裡歇息吧"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DROP_QUEST_HERB",
-    MaxKey = "DUNGEON_NAME_80903",
-    Loader = function()
-      return {
+        },
         DROP_QUEST_HERB = {
           ContentTC = "新鮮的藥草"
         },
@@ -7361,7 +7383,15 @@ local Data = {
         },
         DUNGEON_NAME_80703 = {
           ContentTC = "變色解謎 Ⅲ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DUNGEON_NAME_80704",
+    MaxKey = "DUNGEON_SYNTHESIS_133",
+    Loader = function()
+      return {
         DUNGEON_NAME_80704 = {
           ContentTC = "變色解謎 Ⅳ"
         },
@@ -7403,15 +7433,7 @@ local Data = {
         },
         DUNGEON_NAME_80903 = {
           ContentTC = "快速反應·近戰 Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DUNGEON_NAME_80904",
-    MaxKey = "DUNGEON_TITLE_JOIN_GAME",
-    Loader = function()
-      return {
+        },
         DUNGEON_NAME_80904 = {
           ContentTC = "快速反應·遠端 Ⅱ"
         },
@@ -7957,7 +7979,15 @@ local Data = {
         },
         DUNGEON_SYNTHESIS_133 = {
           ContentTC = "懸賞委託耗時較長，請在保持時間充裕的情況下進行，是否繼續？（建議組隊挑戰）"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DUNGEON_SYNTHESIS_134",
+    MaxKey = "Description_110110_1_1",
+    Loader = function()
+      return {
         DUNGEON_SYNTHESIS_134 = {
           ContentTC = "使用六把鑰匙開啟獎箱後，即可獲得最終勝利"
         },
@@ -7993,15 +8023,7 @@ local Data = {
         DUNGEON_TITLE_Exit_GAME = {ContentTC = "離開"},
         DUNGEON_TITLE_JOIN_GAME = {
           ContentTC = "加入委託"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DUNGEON_TITLE_MATCHING_GAME",
-    MaxKey = "Description_110111_1",
-    Loader = function()
-      return {
+        },
         DUNGEON_TITLE_MATCHING_GAME = {
           ContentTC = "正在匹配..."
         },
@@ -8549,7 +8571,15 @@ local Data = {
         },
         Description_110110_1_1 = {
           ContentTC = "啟動炮台"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_110110_1_2",
+    MaxKey = "Description_120002_6",
+    Loader = function()
+      return {
         Description_110110_1_2 = {
           ContentTC = "消滅湧來的穢獸，保護炮台"
         },
@@ -8591,15 +8621,7 @@ local Data = {
         },
         Description_110111_1 = {
           ContentTC = "調查中央控制室內部"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_110111_10",
-    MaxKey = "Description_120101_10",
-    Loader = function()
-      return {
+        },
         Description_110111_10 = {
           ContentTC = "再次嚐試打開前往下水道的通路"
         },
@@ -9147,7 +9169,15 @@ local Data = {
         },
         Description_120002_6 = {
           ContentTC = "將月髓液拿給止流"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_120002_7",
+    MaxKey = "Description_120202_4",
+    Loader = function()
+      return {
         Description_120002_7 = {
           ContentTC = "離開蓋雷亞劇院"
         },
@@ -9189,15 +9219,7 @@ local Data = {
         },
         Description_120101_10 = {
           ContentTC = "前往百年春"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_120101_11",
-    MaxKey = "Description_120203_17",
-    Loader = function()
-      return {
+        },
         Description_120101_11 = {
           ContentTC = "與路過的行商交談"
         },
@@ -9743,7 +9765,15 @@ local Data = {
         },
         Description_120202_4 = {
           ContentTC = "等待至明日午時前"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_120202_5",
+    MaxKey = "Description_120801_05",
+    Loader = function()
+      return {
         Description_120202_5 = {
           ContentTC = "與接待員交談"
         },
@@ -9785,15 +9815,7 @@ local Data = {
         },
         Description_120203_17 = {
           ContentTC = "調校天羅拒風儀"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_120203_18",
-    MaxKey = "Description_200101_4",
-    Loader = function()
-      return {
+        },
         Description_120203_18 = {
           ContentTC = "調校天羅拒風儀"
         },
@@ -10343,7 +10365,15 @@ local Data = {
         },
         Description_120801_05 = {
           ContentTC = "「好戲」開演"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_120801_05a",
+    MaxKey = "Description_200231_6",
+    Loader = function()
+      return {
         Description_120801_05a = {
           ContentTC = "尋找卡諾"
         },
@@ -10385,15 +10415,7 @@ local Data = {
         },
         Description_200101_4 = {
           ContentTC = "在鐵匠皎皎處鑄造一份嗅鹽"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_200101_4_0",
-    MaxKey = "Description_200234_2",
-    Loader = function()
-      return {
+        },
         Description_200101_4_0 = {
           ContentTC = "進行鑄造"
         },
@@ -10951,7 +10973,15 @@ local Data = {
         },
         Description_200231_6 = {
           ContentTC = "擊敗周圍的穢獸"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_200232_1",
+    MaxKey = "Description_200405_10",
+    Loader = function()
+      return {
         Description_200232_1 = {
           ContentTC = "尋找奇怪歌聲的源頭"
         },
@@ -10993,15 +11023,7 @@ local Data = {
         },
         Description_200234_2 = {
           ContentTC = "跟著野貓回到休憩之所"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_200235_1",
-    MaxKey = "Description_20040603",
-    Loader = function()
-      return {
+        },
         Description_200235_1 = {
           ContentTC = "開始一次委託，就從避險開始吧。"
         },
@@ -11555,7 +11577,15 @@ local Data = {
         },
         Description_200405_10 = {
           ContentTC = "查看工人所說的故障機械"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_200405_11",
+    MaxKey = "Description_Nai03_02_04",
+    Loader = function()
+      return {
         Description_200405_11 = {
           ContentTC = "回去找克羅格"
         },
@@ -11597,15 +11627,7 @@ local Data = {
         },
         Description_20040603 = {
           ContentTC = "西頓對你的照片給予了堪稱誇張的高度評價，並親手將攝影活動的優勝獎勵交給了你，但他似乎還有什麼事情要拜託你。再次與西頓對話，了解他的目的。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_20040604",
-    MaxKey = "Description_Nai03_06_01",
-    Loader = function()
-      return {
+        },
         Description_20040604 = {
           ContentTC = "慷慨的贈禮背後是另一份委託。西頓希望你能代替他自己，去走訪一下艾森巴恩站長大人赴任十週年慶典的準備情況。離開貴族休息室，與同伴交流一下你的新委託。"
         },
@@ -12133,7 +12155,15 @@ local Data = {
         },
         Description_Nai03_02_04 = {
           ContentTC = "離開洞窟"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_Nai03_02_05",
+    MaxKey = "DynQuest_KuangkengProtecttanceqi_Title",
+    Loader = function()
+      return {
         Description_Nai03_02_05 = {
           ContentTC = "與前方的無由生交談"
         },
@@ -12175,15 +12205,7 @@ local Data = {
         },
         Description_Nai03_06_01 = {
           ContentTC = "離開往隙"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_Nai03_06_02",
-    MaxKey = "DynQuest_RaceBetting_Title",
-    Loader = function()
-      return {
+        },
         Description_Nai03_06_02 = {
           ContentTC = "擊敗巨噬者"
         },
@@ -12731,7 +12753,15 @@ local Data = {
         },
         DynQuest_KuangkengProtecttanceqi_Title = {
           ContentTC = "探險家大寶貝！"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DynQuest_KuangkengRunning_Des",
+    MaxKey = "EntryTitle_301003",
+    Loader = function()
+      return {
         DynQuest_KuangkengRunning_Des = {
           ContentTC = "完成賽跑"
         },
@@ -12771,15 +12801,7 @@ local Data = {
         },
         DynQuest_RaceBetting_Title = {
           ContentTC = "飛奔的孩子"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DynQuest_RiverChest_Des",
-    MaxKey = "EntryTitle_303011",
-    Loader = function()
-      return {
+        },
         DynQuest_RiverChest_Des = {
           ContentTC = "幫少女尋找箱子"
         },
@@ -12970,7 +12992,7 @@ local Data = {
           ContentTC = "<H>切割齒輪</>的子彈的攻擊倍率提升120%；且多重射擊不再額外發射彈片，轉而提升主彈片的持續時間，主彈片同時最多存在3枚。"
         },
         EQUIP_210101_DESC = {
-          ContentTC = "<H>麗蓓卡</>的[海月水母]每次攻擊命中時，有#1概率對本次命中的目標額外造成一次#2的召喚物傷害。"
+          ContentTC = "<H>麗蓓卡</>的[海月水母]每次攻擊時，有#1概率額外對範圍內敵人造成一次水屬性傷害，傷害倍率為#2。"
         },
         EQUIP_240101_DESC = {
           ContentTC = "<H>扶疏</>[九針治未]提供的技能威力提高移除上限。"
@@ -12988,7 +13010,7 @@ local Data = {
           ContentTC = "<H>希爾妲</>[優雅怒意]持續期間，造成的傷害提高#1，遠端武器彈夾清空時自動裝填。"
         },
         EQUIP_320301_DESC = {
-          ContentTC = "<H>卡嘉</>的[貓貓頭出擊！]效果變化：不再生成小型[貓貓頭炮台]且不再提供增益效果，轉而使卡嘉自身操控[貓貓頭炮台]進行攻擊。卡嘉操控下的[速射模式]、[貫穿模式]、[轟炸模式]相對小型[貓貓頭炮台]原本傷害倍率分別提高#1、#2、#3。"
+          ContentTC = "<H>卡嘉</>的[貓貓頭出擊！]效果變化：不再持續消耗[毀滅靈感]，不再生成小型[貓貓頭炮台]且不再提供增益效果，轉而使卡嘉自身操控[貓貓頭炮台]進行攻擊。卡嘉操控下的[速射模式]、[貫穿模式]、[轟炸模式]相對小型[貓貓頭炮台]原本傷害倍率分別提高#1、#2、#3。"
         },
         EQUIP_320302_DESC = {
           ContentTC = "<H>卡嘉</>的[貓貓頭炮台]效果強化：[毀滅靈感]大於#1時，[貓貓頭炮台]造成傷害時，消耗目標#2層[火屬性紊亂]對其追加1次#3火屬性充盈傷害。"
@@ -13024,7 +13046,7 @@ local Data = {
           ContentTC = "技能耐久超過#1時，溢出部分轉化為獨立的傷害提高效果，轉化比例為#2。"
         },
         EQUIP_PASSIVE_SPCONSUME_AMMODROP_DESC = {
-          ContentTC = "每累計消耗#1點神智，在自身附近掉落1個彈藥包。"
+          ContentTC = "每累計消耗#1點神智，在自身附近掉落1個彈藥補給箱。"
         },
         EQUIP_PASSIVE_THUNDER_REPEAT_DESC = {
           ContentTC = "雷屬性角色造成技能傷害時，#1概率重複此次傷害。"
@@ -13037,6 +13059,15 @@ local Data = {
         },
         EQUIP_PASSIVE_WIND_OVERLOAD_DESC = {
           ContentTC = "風屬性角色造成的武器傷害提高，數值為充盈威力超過100%部分的#1。"
+        },
+        EQUIP_Skill01 = {
+          ContentTC = "戰技技能等級"
+        },
+        EQUIP_Skill02 = {
+          ContentTC = "終結技技能等級"
+        },
+        EQUIP_Skill03 = {
+          ContentTC = "被動技能等級"
         },
         EX02_observepatten_caihai = {
           ContentTC = "飛艇殘骸"
@@ -13222,7 +13253,15 @@ local Data = {
         EntryTitle_301002 = {
           ContentTC = "維德弗尼爾山脈"
         },
-        EntryTitle_301003 = {ContentTC = "天之樹"},
+        EntryTitle_301003 = {ContentTC = "天之樹"}
+      }
+    end
+  },
+  {
+    MinKey = "EntryTitle_301004",
+    MaxKey = "Episode_Ex02_01",
+    Loader = function()
+      return {
         EntryTitle_301004 = {
           ContentTC = "群星綺晶"
         },
@@ -13251,15 +13290,7 @@ local Data = {
         EntryTitle_303010 = {
           ContentTC = "玄色狴犴"
         },
-        EntryTitle_303011 = {ContentTC = "燭陰"}
-      }
-    end
-  },
-  {
-    MinKey = "EntryTitle_303012",
-    MaxKey = "Episode_Region_Huaxu_Batt02_Trans",
-    Loader = function()
-      return {
+        EntryTitle_303011 = {ContentTC = "燭陰"},
         EntryTitle_303012 = {ContentTC = "無由生"},
         EntryTitle_304001 = {
           ContentTC = "沙海之夢"
@@ -13714,7 +13745,15 @@ local Data = {
         },
         Episode_Ex02_01 = {
           ContentTC = "第22隻樂園的白兔 之一"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Episode_Ex02_02",
+    MaxKey = "Event_FreeAppearance_tips11",
+    Loader = function()
+      return {
         Episode_Ex02_02 = {
           ContentTC = "第22隻樂園的白兔 之二"
         },
@@ -13759,15 +13798,7 @@ local Data = {
         },
         Episode_Region_Huaxu_Batt02_Trans = {
           ContentTC = "QIANSHUSHOUZHEN"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Episode_Region_Huaxu_Batt03",
-    MaxKey = "Event_Rule_103021",
-    Loader = function()
-      return {
+        },
         Episode_Region_Huaxu_Batt03 = {
           ContentTC = "千樞狩陣"
         },
@@ -14016,7 +14047,7 @@ local Data = {
           ContentTC = "熄滅的燈塔下，冰湖城的風依舊熟悉而冷冽。\n少女叩響一扇扇門扉，為人們帶來暖意。"
         },
         Event_Des_102006 = {
-          ContentTC = "在全新的活動玩法中，收集升華裝備，豐富狩月人小隊的構築吧。\n*升華裝備僅在當前活動玩法中生效，活動結束後所有升華裝備將會消失。"
+          ContentTC = "在全新的活動玩法中，收集升華裝備，豐富狩月人小隊的構築吧。\n*升華裝備僅在當前活動玩法中生效，活動結束後所有升華裝備將會消失。\n*推薦歷練等級達到55級後開始體驗"
         },
         Event_Des_102007 = {
           ContentTC = "百花車站是多麼宏偉與高大，大到讓它的陰影，足夠覆蓋無以計數的陰謀與悲哀，就像整個帝國一樣。"
@@ -14105,10 +14136,16 @@ local Data = {
         Event_Des_10302104 = {
           ContentTC = "活動期間可獲取[糖霜滿屋]系列角色形象及其他外觀"
         },
+        Event_Des_10302105 = {
+          ContentTC = "活動期間可獲取[月華夭夭]系列角色形象及其他外觀"
+        },
         Event_Des_103022 = {
           ContentTC = "完成各類活動，領取贈禮"
         },
         Event_Des_103024 = {
+          ContentTC = "活動期間收集指定外觀以獲得積分，解鎖後即可獲得豐富獎勵"
+        },
+        Event_Des_10302404 = {
           ContentTC = "活動期間收集指定外觀以獲得積分，解鎖後即可獲得豐富獎勵"
         },
         Event_Des_103025 = {
@@ -14236,7 +14273,15 @@ local Data = {
         Event_FreeAppearance_tips08 = {
           ContentTC = "停止補充"
         },
-        Event_FreeAppearance_tips11 = {ContentTC = "剩餘"},
+        Event_FreeAppearance_tips11 = {ContentTC = "剩餘"}
+      }
+    end
+  },
+  {
+    MinKey = "Event_FreeAppearance_tips12",
+    MaxKey = "Event_TargetDes_10302715",
+    Loader = function()
+      return {
         Event_FreeAppearance_tips12 = {
           ContentTC = "可用星耀硬幣兌換商品"
         },
@@ -14293,15 +14338,7 @@ local Data = {
         },
         Event_Rule_103021 = {
           ContentTC = "1、本次活動共有2輪獎勵，每輪各包含8個獎勵，其中1個獎勵為心意外觀，每輪獲得心意外觀後，將直接獲取本輪次的所有獎勵\n2、達成[收集詳情]中的收集目標後，可以自動獲得額外收集獎勵\n3、在開始一個輪次的首次編織前，可自由調整該輪的心意外觀和自選獎勵。在該輪次進行1次編織後，將無法修改本輪的心意外觀和自選獎勵\n4、同一輪次中的獎勵不會重複獲取，剩餘獎勵的獲取概率將隨著本輪獎勵數量的減少而等比例提高。完成本輪編織後，獎勵獲取概率將恢復至初始狀態\n5、各獎勵的初始獲取概率如下\n角色形象：0.08%\n螺旋飛躍特效：0.92%\n背部裝飾·上：1%\n頭部裝飾：2%\n頭像框：13%\n頭像：13%\n虹彩染劑*3：35%\n委託手冊·三*6：35%\n6、編織所消耗的星輝絲線會隨著編織次數增加而增多，完成本輪編織後，星輝絲線的消耗數量將恢復至初始狀態\n每次編織所需的星輝絲線數量如下\n第1次編織：星輝絲線*1\n第2次編織：星輝絲線*3\n第3次編織：星輝絲線*6\n第4次編織：星輝絲線*10\n第5次編織：星輝絲線*15\n第6次編織：星輝絲線*20\n第7次編織：星輝絲線*25\n第8次編織：星輝絲線*30"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Event_Rule_10302101",
-    MaxKey = "Event_Title_103013",
-    Loader = function()
-      return {
+        },
         Event_Rule_10302101 = {
           ContentTC = "1、本次活動共有2輪獎勵，每輪各包含8個獎勵，其中1個獎勵為心意外觀，每輪獲得心意外觀後，將直接獲取本輪次的所有獎勵\n2、在開始一個輪次的首次編織前，可自由調整該輪的心意外觀和自選獎勵。在該輪次進行1次編織後，將無法修改本輪的心意外觀和自選獎勵\n3、同一輪次中的獎勵不會重複獲取，剩餘獎勵的獲取概率將隨著本輪獎勵數量的減少而等比例提高。完成本輪編織後，獎勵獲取概率將恢復至初始狀態\n4、各獎勵的初始獲取概率如下\n角色形象：0.08%\n螺旋飛躍特效：0.92%\n背部裝飾·下：1%\n臉部裝飾：2%\n頭像框：13%\n頭像：13%\n虹彩染劑*3：35%\n委託手冊·三*6：35%\n5、編織所消耗的星輝絲線會隨著編織次數增加而增多，完成本輪編織後，星輝絲線的消耗數量將恢復至初始狀態\n每次編織所需的星輝絲線數量如下\n第1次編織：星輝絲線*1\n第2次編織：星輝絲線*3\n第3次編織：星輝絲線*6\n第4次編織：星輝絲線*10\n第5次編織：星輝絲線*15\n第6次編織：星輝絲線*20\n第7次編織：星輝絲線*25\n第8次編織：星輝絲線*30\n"
         },
@@ -14313,6 +14350,9 @@ local Data = {
         },
         Event_Rule_10302104 = {
           ContentTC = "1、本次活動共有2輪獎勵，每輪各包含8個獎勵，其中1個獎勵為心意外觀，每輪獲得心意外觀後，將直接獲取本輪次的所有獎勵\n2、達成[收集詳情]中的收集目標後，可以自動獲得額外收集獎勵\n3、在開始一個輪次的首次編織前，可自由調整該輪的心意外觀和自選獎勵。在該輪次進行1次編織後，將無法修改本輪的心意外觀和自選獎勵\n4、同一輪次中的獎勵不會重複獲取，剩餘獎勵的獲取概率將隨著本輪獎勵數量的減少而等比例提高。完成本輪編織後，獎勵獲取概率將恢復至初始狀態\n5、各獎勵的初始獲取概率如下\n角色形象：0.08%\n螺旋飛躍特效：0.92%\n背部裝飾·上：1%\n臉部裝飾：2%\n頭像框：13%\n頭像：13%\n虹彩染劑*3：35%\n委託手冊·三*6：35%\n6、編織所消耗的星輝絲線會隨著編織次數增加而增多，完成本輪編織後，星輝絲線的消耗數量將恢復至初始狀態\n每次編織所需的星輝絲線數量如下\n第1次編織：星輝絲線*1\n第2次編織：星輝絲線*3\n第3次編織：星輝絲線*6\n第4次編織：星輝絲線*10\n第5次編織：星輝絲線*15\n第6次編織：星輝絲線*20\n第7次編織：星輝絲線*25\n第8次編織：星輝絲線*30"
+        },
+        Event_Rule_10302105 = {
+          ContentTC = "1、本次活動共有2輪獎勵，每輪各包含8個獎勵，其中1個獎勵為心意外觀，每輪獲得心意外觀後，將直接獲取本輪次的所有獎勵\n2、達成[收集詳情]中的收集目標後，可以自動獲得額外收集獎勵\n3、在開始一個輪次的首次編織前，可自由調整該輪的心意外觀和自選獎勵。在該輪次進行1次編織後，將無法修改本輪的心意外觀和自選獎勵\n4、同一輪次中的獎勵不會重複獲取，剩餘獎勵的獲取概率將隨著本輪獎勵數量的減少而等比例提高。完成本輪編織後，獎勵獲取概率將恢復至初始狀態\n5、各獎勵的初始獲取概率如下\n角色形象：0.08%\n臉部裝飾：0.92%\n背部裝飾·下：1%\n頭部裝飾：2%\n頭像框：13%\n頭像：13%\n虹彩染劑*3：35%\n委託手冊·三*6：35%\n6、編織所消耗的星輝絲線會隨著編織次數增加而增多，完成本輪編織後，星輝絲線的消耗數量將恢復至初始狀態\n每次編織所需的星輝絲線數量如下\n第1次編織：星輝絲線*1\n第2次編織：星輝絲線*3\n第3次編織：星輝絲線*6\n第4次編織：星輝絲線*10\n第5次編織：星輝絲線*15\n第6次編織：星輝絲線*20\n第7次編織：星輝絲線*25\n第8次編織：星輝絲線*30"
         },
         Event_Rule_103024 = {
           ContentTC = "活動期間，完成外觀收集列表中的收集任務以獲得外觀積分，消耗月石解鎖後可領取豐富獎勵"
@@ -14551,6 +14591,162 @@ local Data = {
         Event_TargetDes_10200506 = {
           ContentTC = "完成活動任務「行於破曉」階段六"
         },
+        Event_TargetDes_1020060101 = {
+          ContentTC = "同時裝備<H>4</>件<H>藍色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060102 = {
+          ContentTC = "在<H>「簡單Ⅰ」</>或以上難度下完成<H>5</>次「驅離」或「避險」委託"
+        },
+        Event_TargetDes_1020060103 = {
+          ContentTC = "升華等級達到<H>20</>級"
+        },
+        Event_TargetDes_1020060104 = {
+          ContentTC = "分解<H>20</>件<H>藍色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060105 = {
+          ContentTC = "為<H>藍色</>及以上品質的升華裝備鑲嵌<H>1</>顆寶石"
+        },
+        Event_TargetDes_1020060106 = {
+          ContentTC = "將<H>1</>件升華裝備<H>精鍛</>至<H>1</>級"
+        },
+        Event_TargetDes_1020060107 = {
+          ContentTC = "通關「豐饒的迷境」<H>30</>層"
+        },
+        Event_TargetDes_1020060108 = {
+          ContentTC = "累計消耗<H>4</>份旅程記錄，提升旅程增益"
+        },
+        Event_TargetDes_1020060201 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「困難Ⅱ」</>或以上難度的<H>煉火的典獄長</>"
+        },
+        Event_TargetDes_1020060202 = {
+          ContentTC = "在<H>「普通Ⅰ」</>或以上難度下完成<H>5</>次「驅離」或「避險」委託"
+        },
+        Event_TargetDes_1020060203 = {
+          ContentTC = "獲得<H>3</>顆任意<H>二級</>寶石"
+        },
+        Event_TargetDes_1020060204 = {
+          ContentTC = "升華等級達到<H>60</>級"
+        },
+        Event_TargetDes_1020060205 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「困難Ⅰ」</>或以上難度的<H>西比爾</>"
+        },
+        Event_TargetDes_1020060206 = {
+          ContentTC = "通關「豐饒的迷境」<H>60</>層"
+        },
+        Event_TargetDes_1020060207 = {
+          ContentTC = "同時裝備<H>7</>件<H>藍色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060208 = {
+          ContentTC = "分解<H>60</>件<H>藍色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060209 = {
+          ContentTC = "鑲嵌<H>3</>顆寶石"
+        },
+        Event_TargetDes_1020060210 = {
+          ContentTC = "淬鍊<H>1</>次升華裝備"
+        },
+        Event_TargetDes_1020060211 = {
+          ContentTC = "附魔<H>2</>次升華裝備"
+        },
+        Event_TargetDes_1020060212 = {
+          ContentTC = "累計消耗<H>8</>份旅程記錄，提升旅程增益"
+        },
+        Event_TargetDes_1020060301 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅲ」</>或以上難度的<H>雪國的野獸</>"
+        },
+        Event_TargetDes_1020060302 = {
+          ContentTC = "在<H>「困難Ⅰ」</>或以上難度下完成<H>10</>次「驅離」或「避險」委託"
+        },
+        Event_TargetDes_1020060303 = {
+          ContentTC = "獲得<H>3</>顆任意<H>三級</>寶石"
+        },
+        Event_TargetDes_1020060304 = {
+          ContentTC = "升華等級達到<H>75</>級"
+        },
+        Event_TargetDes_1020060305 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅱ」</>或以上難度的<H>羽化者</>"
+        },
+        Event_TargetDes_1020060306 = {
+          ContentTC = "同時裝備<H>7</>件<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060307 = {
+          ContentTC = "將<H>5</>件升華裝備<H>精鍛</>至<H>5</>級"
+        },
+        Event_TargetDes_1020060308 = {
+          ContentTC = "淬鍊<H>2</>次<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060309 = {
+          ContentTC = "附魔<H>4</>次<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060310 = {
+          ContentTC = "為<H>金色</>及以上品質的升華裝備鑲嵌<H>6</>顆<H>二級</>或以上等級的寶石"
+        },
+        Event_TargetDes_1020060311 = {
+          ContentTC = "通關「豐饒的迷境」<H>100</>層"
+        },
+        Event_TargetDes_1020060312 = {
+          ContentTC = "通關「榮耀的迷境」<H>100</>層"
+        },
+        Event_TargetDes_1020060313 = {
+          ContentTC = "累計消耗<H>12</>份旅程記錄，提升旅程增益"
+        },
+        Event_TargetDes_1020060401 = {
+          ContentTC = "通關「榮耀的迷境」<H>120</>層"
+        },
+        Event_TargetDes_1020060402 = {
+          ContentTC = "在<H>「挑戰Ⅳ」</>或以上難度下完成<H>10</>次「驅離」或「避險」委託"
+        },
+        Event_TargetDes_1020060403 = {
+          ContentTC = "獲得<H>1</>顆任意<H>四級</>寶石"
+        },
+        Event_TargetDes_1020060404 = {
+          ContentTC = "升華等級達到<H>85</>級"
+        },
+        Event_TargetDes_1020060405 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅴ」</>或以上難度的<H>神秘怪物</>"
+        },
+        Event_TargetDes_1020060406 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅴ」</>或以上難度的<H>「審判」兔媽媽</>"
+        },
+        Event_TargetDes_1020060407 = {
+          ContentTC = "裝備<H>1</>件<H>暗金</>品質的升華裝備"
+        },
+        Event_TargetDes_1020060408 = {
+          ContentTC = "淬鍊<H>3</>次<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060409 = {
+          ContentTC = "附魔<H>6</>次<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060501 = {
+          ContentTC = "通關「榮耀的迷境」<H>130</>層"
+        },
+        Event_TargetDes_1020060502 = {
+          ContentTC = "在<H>「挑戰Ⅵ」</>或以上難度下完成<H>50</>次「驅離」或「避險」委託"
+        },
+        Event_TargetDes_1020060503 = {
+          ContentTC = "獲得<H>1</>顆任意<H>五級</>寶石"
+        },
+        Event_TargetDes_1020060504 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅷ」</>或以上難度的<H>西比爾</>"
+        },
+        Event_TargetDes_1020060505 = {
+          ContentTC = "在夢魘迷境中擊敗<H>「挑戰Ⅸ」</>或以上難度的<H>雪國的野獸</>"
+        },
+        Event_TargetDes_1020060506 = {
+          ContentTC = "為<H>藍色</>及以上品質的升華裝備鑲嵌<H>10</>次<H>四級</>或以上等級的寶石"
+        },
+        Event_TargetDes_1020060507 = {
+          ContentTC = "淬鍊<H>4</>次<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060508 = {
+          ContentTC = "附魔<H>8</>次<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060509 = {
+          ContentTC = "分解<H>200</>件<H>金色</>或以上品質的升華裝備"
+        },
+        Event_TargetDes_1020060510 = {
+          ContentTC = "升華等級達到<H>100</>級"
+        },
         Event_TargetDes_10200701 = {
           ContentTC = "完成活動任務「汽笛為誰而鳴」階段一"
         },
@@ -14673,7 +14869,15 @@ local Data = {
         },
         Event_TargetDes_10302715 = {
           ContentTC = "消耗6枚演練邀請函"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Event_TargetDes_10302716",
+    MaxKey = "FeinaEvent_SimpleDungeonDes_4_2",
+    Loader = function()
+      return {
         Event_TargetDes_10302716 = {
           ContentTC = "消耗9枚演練邀請函"
         },
@@ -14877,15 +15081,7 @@ local Data = {
         },
         Event_Title_103013 = {
           ContentTC = "飽飽大作戰"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Event_Title_103014",
-    MaxKey = "GACHA_WARNING_WEAPON_UP",
-    Loader = function()
-      return {
+        },
         Event_Title_103014 = {
           ContentTC = "奉香群英試"
         },
@@ -14925,10 +15121,16 @@ local Data = {
         Event_Title_10302104 = {
           ContentTC = "糖果夢工廠"
         },
+        Event_Title_10302105 = {
+          ContentTC = "摘星祈月"
+        },
         Event_Title_103022 = {
           ContentTC = "啟行指南"
         },
         Event_Title_103024 = {
+          ContentTC = "華彩圖記"
+        },
+        Event_Title_10302404 = {
           ContentTC = "華彩圖記"
         },
         Event_Title_103025 = {
@@ -15261,7 +15463,15 @@ local Data = {
         },
         FeinaEvent_SimpleDungeonDes_4_2 = {
           ContentTC = "與小夜鶯一起走出迷霧"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "FeinaEvent_Toast_1",
+    MaxKey = "GRADEUP_3202_06",
+    Loader = function()
+      return {
         FeinaEvent_Toast_1 = {
           ContentTC = "已離開保護魔法範圍"
         },
@@ -15465,15 +15675,7 @@ local Data = {
         },
         GACHA_WARNING_WEAPON_UP = {
           ContentTC = "<Title>追覓概率說明</>\n 追覓獲取5星武器的基礎概率為<highlight>0.8%</>，綜合概率（含保底）為<highlight>1.87%</>，至多<highlight>80</>次追覓必定獲取武器「<highlight>&Weapon&</>」。\n 追覓獲取4星角色或武器的基礎概率為<highlight>6.6%</>，4星角色的基礎概率為<highlight>3.3%</>，4星武器的基礎概率為<highlight>3.3%</>，4星角色及武器綜合概率（含保底）為<highlight>14.8%</>，至多<highlight>10</>次追覓必定獲取1名4星角色或1把4星及以上武器，通過保底獲取4星角色或武器的概率為<highlight>99.2%</>，獲取5星武器的概率為<highlight>0.8%</>。。\n \n <Title>重複獲取說明</>\n 如果重複獲取已擁有的4星角色，在第2次至第7次，每次將獲取對應角色的「根源」*<highlight>1</>和「璀璨砂礫」*<highlight>10</>；在第8次及之後獲取，將獲取「璀璨砂礫」*<highlight>25</>。\n 每獲取一把5星武器，將獲取「璀璨砂礫」*<highlight>25</>；每獲取一把4星武器，將獲取「璀璨砂礫」*<highlight>5</>；每獲取一把3星武器，將獲取「純白砂礫」*<highlight>20</>。\n \n 在任意「武器活動追覓」中未獲取5星武器的追覓次數將一直累計在「武器活動追覓」中，且與其他類型追覓次數獨立計算，互不影響。\n 目標武器在本追覓結束後，將不會加入「常規追覓」。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "GRADEUP_1101_01",
-    MaxKey = "GRADEUP_5402_02",
-    Loader = function()
-      return {
+        },
         GRADEUP_1101_01 = {
           ContentTC = "螺旋跳躍和釋放「殘光」後，自身獲得1層技能效益提高#1，持續#2秒，最多疊加3層。"
         },
@@ -15851,7 +16053,15 @@ local Data = {
         },
         GRADEUP_3202_06 = {
           ContentTC = "帶有[開酒刀]時，自身全屬性穿透提高#6。觸發[酒紅傷]移除時，額外移除1層並額外造成1次傷害。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "GRADEUP_3203_01",
+    MaxKey = "GuildBoss_TestKey_Wind",
+    Loader = function()
+      return {
         GRADEUP_3203_01 = {
           ContentTC = "初始獲得#1點[毀滅靈感]。武器攻擊觸發屬性額外效果時，獲得#2點[毀滅靈感]。"
         },
@@ -16073,15 +16283,7 @@ local Data = {
         },
         GRADEUP_5402_02 = {
           ContentTC = "[頌歌]狀態持續期間，自身和隊友全屬性穿透提高#4，造成充盈傷害時的全屬性穿透額外提高#5。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "GRADEUP_5402_04",
-    MaxKey = "HomePianoAcc_1001005",
-    Loader = function()
-      return {
+        },
         GRADEUP_5402_04 = {
           ContentTC = "[風之迴響]存在期間，自身和隊友造成的充盈傷害為原傷害的#6。"
         },
@@ -16443,7 +16645,15 @@ local Data = {
         },
         GuildBoss_TestKey_Wind = {
           ContentTC = "風屬性傷害"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "GuildCampsiteCanNotOpenMap",
+    MaxKey = "HomePianoDes_1004004",
+    Loader = function()
+      return {
         GuildCampsiteCanNotOpenMap = {
           ContentTC = "無法打開駐地地圖，可透過右上角離開按鈕退出駐地"
         },
@@ -16655,15 +16865,7 @@ local Data = {
         },
         HomePianoAcc_1001005 = {
           ContentTC = "完成主線任務「逃離淨界島」獲取"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "HomePianoAcc_1001006",
-    MaxKey = "HomePianoDes_1012001",
-    Loader = function()
-      return {
+        },
         HomePianoAcc_1001006 = {
           ContentTC = "探索淨界島神秘遺跡頂層獲取"
         },
@@ -17041,7 +17243,15 @@ local Data = {
         },
         HomePianoDes_1004004 = {
           ContentTC = "針鋒相對或許也是個相當不錯的開頭。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "HomePianoDes_1004005",
+    MaxKey = "HomePianoName_1013001",
+    Loader = function()
+      return {
         HomePianoDes_1004005 = {
           ContentTC = "隨機抽取一位幸運狩月人偶遇與自己異父異母的{性别:親兄弟|親姐妹}。"
         },
@@ -17263,15 +17473,7 @@ local Data = {
         },
         HomePianoDes_1012001 = {
           ContentTC = "伴此歌，讓天地重鑄天平"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "HomePianoDes_1013001",
-    MaxKey = "HyperWeaponQuest_1040803",
-    Loader = function()
-      return {
+        },
         HomePianoDes_1013001 = {
           ContentTC = "紫陌飛塵，雕鞍繡轂。"
         },
@@ -17631,7 +17833,15 @@ local Data = {
         },
         HomePianoName_1013001 = {
           ContentTC = "紫陌紅塵"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "HomePianoName_1013002",
+    MaxKey = "MAINUIGUIDE_TITLE_DEDUCE",
+    Loader = function()
+      return {
         HomePianoName_1013002 = {
           ContentTC = "皓京煙火"
         },
@@ -17843,15 +18053,7 @@ local Data = {
         },
         HyperWeaponQuest_1040803 = {
           ContentTC = "持有1把熔煉等級<H>3</>的災厄武器"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "HyperWeaponQuest_1040804",
-    MaxKey = "MAINUIGUIDE_TITLE_MiShi_1",
-    Loader = function()
-      return {
+        },
         HyperWeaponQuest_1040804 = {
           ContentTC = "持有1把熔煉等級<H>4</>的災厄武器"
         },
@@ -18133,7 +18335,15 @@ local Data = {
         MAINUIGUIDE_TITLE_DAMAGEMECHANISM = {
           ContentTC = "自動防衛機關"
         },
-        MAINUIGUIDE_TITLE_DEDUCE = {ContentTC = "推理"},
+        MAINUIGUIDE_TITLE_DEDUCE = {ContentTC = "推理"}
+      }
+    end
+  },
+  {
+    MinKey = "MAINUIGUIDE_TITLE_DELIVERY",
+    MaxKey = "MAIN_UI_MATCH",
+    Loader = function()
+      return {
         MAINUIGUIDE_TITLE_DELIVERY = {
           ContentTC = "快速移動"
         },
@@ -18327,15 +18537,7 @@ local Data = {
         },
         MAINUIGUIDE_TITLE_MiShi_1 = {
           ContentTC = "機樞密室與機樞密鑰"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MAINUIGUIDE_TITLE_MirrorPuzzle",
-    MaxKey = "MESSAGE_INTERACTIVE_PC",
-    Loader = function()
-      return {
+        },
         MAINUIGUIDE_TITLE_MirrorPuzzle = {
           ContentTC = "皎皎探測裝置"
         },
@@ -18627,7 +18829,15 @@ local Data = {
         MAIN_UI_MAP = {ContentTC = "地圖"},
         MAIN_UI_MATCH = {
           ContentTC = "匹配挑戰"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MAIN_UI_MEMORY",
+    MaxKey = "MESSAGE_LOADING_435",
+    Loader = function()
+      return {
         MAIN_UI_MEMORY = {
           ContentTC = "光影陳列室"
         },
@@ -18815,15 +19025,7 @@ local Data = {
         },
         MESSAGE_INTERACTIVE_PC = {
           ContentTC = "已靠近首領敵人，按&Interactive&進行「埃斯刻懲戒」"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_INTERACTIVE_Phone",
-    MaxKey = "MESSAGE_TITLE_LOADING_10_PC",
-    Loader = function()
-      return {
+        },
         MESSAGE_INTERACTIVE_Phone = {
           ContentTC = "已靠近首領敵人，進行「埃斯刻懲戒」"
         },
@@ -19201,7 +19403,15 @@ local Data = {
         },
         MESSAGE_LOADING_435 = {
           ContentTC = "格林威治考古協會在大陸各地都有下屬的分會，每個分會都有其獨特而安全的協會駐地。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_LOADING_436",
+    MaxKey = "MESSAGE_TITLE_LOADING_46_PC",
+    Loader = function()
+      return {
         MESSAGE_LOADING_436 = {
           ContentTC = "位於帝國南部弗萊格桑省的山區。曾有同名城鎮阿爾卡諾鎮坐落於山間台地。"
         },
@@ -19405,15 +19615,7 @@ local Data = {
           ContentTC = "塵漠石海"
         },
         MESSAGE_TITLE_LOADING_109_PC = {ContentTC = "蒹葭浦"},
-        MESSAGE_TITLE_LOADING_10_PC = {ContentTC = "淨界島"}
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_TITLE_LOADING_110_PC",
-    MaxKey = "MOD_DESC_1809",
-    Loader = function()
-      return {
+        MESSAGE_TITLE_LOADING_10_PC = {ContentTC = "淨界島"},
         MESSAGE_TITLE_LOADING_110_PC = {ContentTC = "幽明澗"},
         MESSAGE_TITLE_LOADING_111_PC = {ContentTC = "枯榮閣"},
         MESSAGE_TITLE_LOADING_112_PC = {
@@ -19673,7 +19875,15 @@ local Data = {
         },
         MESSAGE_TITLE_LOADING_46_PC = {
           ContentTC = "光陰集中點點滴滴"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_TITLE_LOADING_47_PC",
+    MaxKey = "MOD_NAME_1322",
+    Loader = function()
+      return {
         MESSAGE_TITLE_LOADING_47_PC = {
           ContentTC = "推理時刻"
         },
@@ -19893,15 +20103,7 @@ local Data = {
         },
         MOD_DESC_1809 = {
           ContentTC = "自身及協戰同伴每裝備1把榴炮，自身造成的傷害提高#1，最多提高#2。（作為協戰同伴時無效）"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_DESC_1810",
-    MaxKey = "MOD_NAME_1764",
-    Loader = function()
-      return {
+        },
         MOD_DESC_1810 = {
           ContentTC = "自身及協戰同伴每裝備1把霰彈槍，自身造成的傷害提高#1，最多提高#2。（作為協戰同伴時無效）"
         },
@@ -20249,7 +20451,15 @@ local Data = {
         },
         MOD_NAME_1322 = {
           ContentTC = "駭浪·燎原"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_1323",
+    MaxKey = "MOD_NAME_3404",
+    Loader = function()
+      return {
         MOD_NAME_1323 = {
           ContentTC = "焚炎·燎原"
         },
@@ -20419,15 +20629,7 @@ local Data = {
         },
         MOD_NAME_1764 = {
           ContentTC = "涅槃·決斷"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_1765",
-    MaxKey = "MOD_Type_Name_Barbatos01",
-    Loader = function()
-      return {
+        },
         MOD_NAME_1765 = {ContentTC = "昂揚"},
         MOD_NAME_1766 = {ContentTC = "決斷"},
         MOD_NAME_1767 = {
@@ -20697,7 +20899,15 @@ local Data = {
           ContentTC = "怒火射線"
         },
         MOD_NAME_3403 = {ContentTC = "聚焦"},
-        MOD_NAME_3404 = {ContentTC = "增速"},
+        MOD_NAME_3404 = {ContentTC = "增速"}
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_3405",
+    MaxKey = "Mail_Title_10069",
+    Loader = function()
+      return {
         MOD_NAME_3405 = {ContentTC = "失速"},
         MOD_NAME_3411 = {ContentTC = "威壓"},
         MOD_NAME_3501 = {
@@ -20869,15 +21079,7 @@ local Data = {
           ContentTC = "審判者之"
         },
         MOD_Type_Name_Bahamut01 = {ContentTC = "巨鯨之"},
-        MOD_Type_Name_Barbatos01 = {ContentTC = "狩者之"}
-      }
-    end
-  },
-  {
-    MinKey = "MOD_Type_Name_Cerberus01",
-    MaxKey = "Message_Guide_AutoChess_10_Pad",
-    Loader = function()
-      return {
+        MOD_Type_Name_Barbatos01 = {ContentTC = "狩者之"},
         MOD_Type_Name_Cerberus01 = {ContentTC = "冥犬之"},
         MOD_Type_Name_Cerberus02 = {
           ContentTC = "異化冥犬之"
@@ -21219,7 +21421,15 @@ local Data = {
         },
         Mail_Title_10069 = {
           ContentTC = "退款追繳信件"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mail_Title_10071",
+    MaxKey = "Message_Guide_Dungeon_13_Pad",
+    Loader = function()
+      return {
         Mail_Title_10071 = {
           ContentTC = "您已被標記為懲戒狀態"
         },
@@ -21429,15 +21639,7 @@ local Data = {
         },
         Message_Guide_AutoChess_10_Pad = {
           ContentTC = "按下關閉機傀總覽"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_AutoChess_11",
-    MaxKey = "Message_Guide_Hyper_4",
-    Loader = function()
-      return {
+        },
         Message_Guide_AutoChess_11 = {
           ContentTC = "點擊進入<H>公尚的棋局</>"
         },
@@ -21815,7 +22017,15 @@ local Data = {
         },
         Message_Guide_Dungeon_13_Pad = {
           ContentTC = "按下進入<H>委託</>界面"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Dungeon_14",
+    MaxKey = "Message_Guide_Pet_11",
+    Loader = function()
+      return {
         Message_Guide_Dungeon_14 = {
           ContentTC = "點擊這裡可以配置出戰陣容"
         },
@@ -22037,15 +22247,7 @@ local Data = {
         },
         Message_Guide_Hyper_4 = {
           ContentTC = "點擊<H>災厄熔煉</>"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Hyper_4_Pad",
-    MaxKey = "Message_Guide_Rouge_9",
-    Loader = function()
-      return {
+        },
         Message_Guide_Hyper_4_Pad = {
           ContentTC = "按下<H>災厄熔煉</>"
         },
@@ -22421,7 +22623,15 @@ local Data = {
         },
         Message_Guide_Pet_11 = {
           ContentTC = "在戰鬥時可按&Skill3&釋放魔靈支援。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Pet_11_PAD",
+    MaxKey = "Minigame_Textmap_100309",
+    Loader = function()
+      return {
         Message_Guide_Pet_11_PAD = {
           ContentTC = "在戰鬥時可按&GamepadUseSkill&+&Skill3&釋放魔靈支援。"
         },
@@ -22643,15 +22853,7 @@ local Data = {
         },
         Message_Guide_Rouge_9 = {
           ContentTC = "首次透過不同的迷津難度時，都可以獲得<H>首次通關獎勵</>。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_ShengMing_1",
-    MaxKey = "ModArchive_Name_Char_1240",
-    Loader = function()
-      return {
+        },
         Message_Guide_ShengMing_1 = {
           ContentTC = "<H>聲名</>已解鎖"
         },
@@ -23023,7 +23225,15 @@ local Data = {
         Minigame_Textmap_100308 = {ContentTC = "案件"},
         Minigame_Textmap_100309 = {
           ContentTC = "暫無線索"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Minigame_Textmap_100310",
+    MaxKey = "ModFilter_SubTitle_Attr",
+    Loader = function()
+      return {
         Minigame_Textmap_100310 = {
           ContentTC = "解決案件疑點，獲得線索"
         },
@@ -23193,15 +23403,7 @@ local Data = {
         },
         ModArchive_Name_Char_1240 = {
           ContentTC = "契約者 風"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "ModArchive_Name_Char_1250",
-    MaxKey = "Mon_DesDetail_8511001",
-    Loader = function()
-      return {
+        },
         ModArchive_Name_Char_1250 = {
           ContentTC = "契約者 雷"
         },
@@ -23419,7 +23621,15 @@ local Data = {
         ModFilter_SelectNone = {
           ContentTC = "未選擇任何選項"
         },
-        ModFilter_SubTitle_Attr = {ContentTC = "屬性"},
+        ModFilter_SubTitle_Attr = {ContentTC = "屬性"}
+      }
+    end
+  },
+  {
+    MinKey = "ModFilter_SubTitle_IsLeveledUp",
+    MaxKey = "Mon_Name_10003301",
+    Loader = function()
+      return {
         ModFilter_SubTitle_IsLeveledUp = {
           ContentTC = "是否強化"
         },
@@ -23635,15 +23845,7 @@ local Data = {
         },
         Mon_DesDetail_8511001 = {
           ContentTC = "以理正法，萬界光寒。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_DesDetail_8512001",
-    MaxKey = "Mon_Name_6003301",
-    Loader = function()
-      return {
+        },
         Mon_DesDetail_8512001 = {
           ContentTC = "那是肆虐在雪國的野獸，摧毀了孩子們的故鄉，融化了妖精的碎夢。"
         },
@@ -24009,7 +24211,15 @@ local Data = {
         },
         Mon_Name_10003301 = {
           ContentTC = "枯萎·殘火·霜獄 玄色狴犴"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_10004001",
+    MaxKey = "Mon_Name_6016019",
+    Loader = function()
+      return {
         Mon_Name_10004001 = {ContentTC = "狴犴"},
         Mon_Name_10004301 = {
           ContentTC = "枯萎·殘火·霜獄 狴犴"
@@ -24229,15 +24439,7 @@ local Data = {
         },
         Mon_Name_6003301 = {
           ContentTC = "枯萎·復仇·守護 漂浮穢獸"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_6004001",
-    MaxKey = "Mon_Name_7003024",
-    Loader = function()
-      return {
+        },
         Mon_Name_6004001 = {
           ContentTC = "暴徒穢獸"
         },
@@ -24615,7 +24817,15 @@ local Data = {
         },
         Mon_Name_6016019 = {
           ContentTC = "霜獄 萼蝕穢獸"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_6016021",
+    MaxKey = "Mon_Name_7013301",
+    Loader = function()
+      return {
         Mon_Name_6016021 = {
           ContentTC = "舍身 萼蝕穢獸"
         },
@@ -24837,15 +25047,7 @@ local Data = {
         },
         Mon_Name_7003024 = {
           ContentTC = "掠影 遠征列兵"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_7003201",
-    MaxKey = "Mon_Name_8001013",
-    Loader = function()
-      return {
+        },
         Mon_Name_7003201 = {
           ContentTC = "浴血·爆破 遠征列兵"
         },
@@ -25217,7 +25419,15 @@ local Data = {
         },
         Mon_Name_7013301 = {
           ContentTC = "轉雷·霜獄·守護 遠征列兵Ⅱ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_7014001",
+    MaxKey = "Mon_Name_8513016",
+    Loader = function()
+      return {
         Mon_Name_7014001 = {
           ContentTC = "突擊列兵Ⅱ"
         },
@@ -25437,15 +25647,7 @@ local Data = {
         },
         Mon_Name_8001013 = {
           ContentTC = "侵蝕 蒙恩的執事"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_8001014",
-    MaxKey = "Mon_Name_9001019",
-    Loader = function()
-      return {
+        },
         Mon_Name_8001014 = {
           ContentTC = "霹靂 蒙恩的執事"
         },
@@ -25807,7 +26009,15 @@ local Data = {
         },
         Mon_Name_8513016 = {
           ContentTC = "枯萎 蒙恩的苦修士"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_8513017",
+    MaxKey = "Mon_Name_9512001",
+    Loader = function()
+      return {
         Mon_Name_8513017 = {
           ContentTC = "守護 蒙恩的苦修士"
         },
@@ -26019,15 +26229,7 @@ local Data = {
         },
         Mon_Name_9001019 = {
           ContentTC = "霜獄 野蜂利刃"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_9001020",
-    MaxKey = "MonsterRushEvent_Wuyou_DungeonName06",
-    Loader = function()
-      return {
+        },
         Mon_Name_9001020 = {
           ContentTC = "殘火 野蜂利刃"
         },
@@ -26391,7 +26593,15 @@ local Data = {
         Mon_Name_9511024 = {
           ContentTC = "掠影 胡桃夾子"
         },
-        Mon_Name_9512001 = {ContentTC = "伊薇"},
+        Mon_Name_9512001 = {ContentTC = "伊薇"}
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_9801001",
+    MaxKey = "Name_200210",
+    Loader = function()
+      return {
         Mon_Name_9801001 = {ContentTC = "雪狼"},
         Mon_Name_9802001 = {ContentTC = "紅角鹿"},
         Mon_Name_9803001 = {ContentTC = "銀背鼠"},
@@ -26585,15 +26795,7 @@ local Data = {
         },
         MonsterRushEvent_Wuyou_DungeonName06 = {
           ContentTC = "幻夢迷途的試煉"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MonsterRushEvent_Wuyou_DungeonName07",
-    MaxKey = "Name_400132",
-    Loader = function()
-      return {
+        },
         MonsterRushEvent_Wuyou_DungeonName07 = {
           ContentTC = "悠然飄搖的明日"
         },
@@ -26927,7 +27129,15 @@ local Data = {
         },
         Name_200210 = {
           ContentTC = "下水道的枯木"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Name_200211",
+    MaxKey = "PET_406_SKILL",
+    Loader = function()
+      return {
         Name_200211 = {
           ContentTC = "看不見的角"
         },
@@ -27145,15 +27355,7 @@ local Data = {
         },
         Name_400132 = {
           ContentTC = "定格的往事·汽油與煙塵"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Name_400133",
-    MaxKey = "Pack_Des_Mod_Dark",
-    Loader = function()
-      return {
+        },
         Name_400133 = {
           ContentTC = "定格的往事·廢墟裡起舞"
         },
@@ -27483,7 +27685,15 @@ local Data = {
         },
         PET_406_SKILL = {
           ContentTC = "對周圍的敵人造成主角色攻擊#1的光屬性傷害，並附加造成的傷害降低#2的效果，持續#3秒。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PET_407_PASSIVE",
+    MaxKey = "Pack_Name_16_Gacha9",
+    Loader = function()
+      return {
         PET_407_PASSIVE = {
           ContentTC = "拾取範圍+#3米，擊倒敵人獲得的經驗+#2，並有#1的概率獲得額外掉落。"
         },
@@ -27701,15 +27911,7 @@ local Data = {
         },
         Pack_Des_Mod_Dark = {
           ContentTC = "領取時自動使用，獲得以下所有紫色暗屬性魔之楔各1枚：百首之全盛·昂揚+5，獅鷲之虛無·極晝+5，審判者之虛妄獻祭+5，契約者之熾灼·昂揚+5，契約者之熾灼·權能+5，契約者之熾滅+5，契約者之堅守·鼓舞+5"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Des_Mod_Fafnir01",
-    MaxKey = "Pack_Name_Draft_Mod_140038",
-    Loader = function()
-      return {
+        },
         Pack_Des_Mod_Fafnir01 = {
           ContentTC = "領取時自動使用，獲得以下所有紫色遠端武器魔之楔各1枚：邪龍之怒火爆破+5，邪龍之怒火射線+5，邪龍之聚焦+5，邪龍之增速+5，邪龍之失速+5"
         },
@@ -28087,7 +28289,15 @@ local Data = {
         },
         Pack_Name_16_Gacha9 = {
           ContentTC = "白兔萬華週禮箱"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_17_CharPiece_01",
+    MaxKey = "Pack_Name_Shop_Start_05",
+    Loader = function()
+      return {
         Pack_Name_17_CharPiece_01 = {
           ContentTC = "思緒禮箱·黎瑟·浴火"
         },
@@ -28171,6 +28381,15 @@ local Data = {
         },
         Pack_Name_18_Weekly_01 = {
           ContentTC = "汽笛萬華週禮箱"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox1 = {
+          ContentTC = "汽笛萬華支援禮箱·一"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox2 = {
+          ContentTC = "汽笛萬華支援禮箱·二"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox3 = {
+          ContentTC = "汽笛萬華支援禮箱·三"
         },
         Pack_Name_Battle_Dispatch_1 = {
           ContentTC = "戰鬥獎勵包Lv.1"
@@ -28309,15 +28528,7 @@ local Data = {
         },
         Pack_Name_Draft_Mod_140038 = {
           ContentTC = "設計稿：攻速"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Name_Draft_Mod_140039",
-    MaxKey = "PartyReward_Description_110203",
-    Loader = function()
-      return {
+        },
         Pack_Name_Draft_Mod_140039 = {
           ContentTC = "設計稿：多重射擊"
         },
@@ -28686,7 +28897,15 @@ local Data = {
         },
         Pack_Name_Shop_Start_05 = {
           ContentTC = "啟程禮箱·五"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_Shop_Start_06",
+    MaxKey = "PartyReward_Name_210101",
+    Loader = function()
+      return {
         Pack_Name_Shop_Start_06 = {
           ContentTC = "啟程禮箱·六"
         },
@@ -28909,15 +29128,7 @@ local Data = {
         },
         PartyReward_Description_110203 = {
           ContentTC = "一套白色的演出用服飾，看上去就像是一隻雪白的鳥兒，向著自由的碧空舒展羽翼。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyReward_Description_110204",
-    MaxKey = "PartyTopic_Description_110103",
-    Loader = function()
-      return {
+        },
         PartyReward_Description_110204 = {
           ContentTC = "她們都曾為了彼此捨棄最重要的東西，卻只換來一串泡影。但，這並非故事的結局。"
         },
@@ -29282,7 +29493,15 @@ local Data = {
         },
         PartyReward_Name_210101 = {
           ContentTC = "飲品·青澀"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyReward_Name_210102",
+    MaxKey = "PartyTopic_Name_180101",
+    Loader = function()
+      return {
         PartyReward_Name_210102 = {
           ContentTC = "飲品·孤獨的水母"
         },
@@ -29493,15 +29712,7 @@ local Data = {
         },
         PartyTopic_Description_110103 = {
           ContentTC = "此岸是我的整個世界，也是整個世界為我鑄造的牢籠。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyTopic_Description_110104",
-    MaxKey = "PartyTopic_Name_540102",
-    Loader = function()
-      return {
+        },
         PartyTopic_Description_110104 = {
           ContentTC = "一切結束了，一切開始了。"
         },
@@ -29862,7 +30073,15 @@ local Data = {
         },
         PartyTopic_Name_180101 = {
           ContentTC = "魔法之願"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyTopic_Name_180102",
+    MaxKey = "Pet_Name_4083",
+    Loader = function()
+      return {
         PartyTopic_Name_180102 = {
           ContentTC = "繁星之願"
         },
@@ -30067,15 +30286,7 @@ local Data = {
         },
         PartyTopic_Name_540102 = {
           ContentTC = "在榮耀的囚牢中"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyTopic_Name_540103",
-    MaxKey = "Pet_Type2",
-    Loader = function()
-      return {
+        },
         PartyTopic_Name_540103 = {
           ContentTC = "在前路等待著的"
         },
@@ -30412,7 +30623,15 @@ local Data = {
         },
         Pet_Name_4083 = {
           ContentTC = "閃亮珍珠兔"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pet_Name_409",
+    MaxKey = "Positioning_Des_DPS",
+    Loader = function()
+      return {
         Pet_Name_409 = {
           ContentTC = "好夢先生"
         },
@@ -30631,15 +30850,7 @@ local Data = {
         },
         Pet_Type2 = {
           ContentTC = "異化魔靈"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PhantomTalk_1101_Chest",
-    MaxKey = "QuestDesc_10020311",
-    Loader = function()
-      return {
+        },
         PhantomTalk_1101_Chest = {
           ContentTC = "這裡有個箱子，要打開看看嗎？我們一起。"
         },
@@ -31004,7 +31215,15 @@ local Data = {
         },
         Positioning_Des_DPS = {
           ContentTC = "角色可以造成高額輸出。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Positioning_Des_ES",
+    MaxKey = "QuestDesc_10030502",
+    Loader = function()
+      return {
         Positioning_Des_ES = {
           ContentTC = "角色可以提供護盾或超限護盾。"
         },
@@ -31219,15 +31438,7 @@ local Data = {
         },
         QuestDesc_10020311 = {
           ContentTC = "沿著廢棄的管道，你們進入了格雷姆廢礦內部。\n 曾有巨大的天之樹貫穿山體，但如今已被採掘殆盡，只留下它微小的根須——那些殘留的礦脈訴說著它曾經的繁盛。而隨處可見的落石和奇怪的晶石狀尖刺，似乎意味著某種危險。\n 深入這座廢礦，尋找恩里克委託的群星綺晶吧。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestDesc_10020312",
-    MaxKey = "QuestName_10020204",
-    Loader = function()
-      return {
+        },
         QuestDesc_10020312 = {
           ContentTC = "沿著廢棄的管道，你們進入了格雷姆廢礦內部。\n 曾有巨大的天之樹貫穿山體，但如今已被採掘殆盡，只留下它微小的根須——那些殘留的礦脈訴說著它曾經的繁盛。而隨處可見的落石和奇怪的晶石狀尖刺，似乎意味著某種危險。\n 深入這座廢礦，尋找恩里克委託的群星綺晶吧。"
         },
@@ -31596,7 +31807,15 @@ local Data = {
         },
         QuestDesc_10030502 = {
           ContentTC = "作為怪物，能做的只有遵守命令，擊敗敵人。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestDesc_10030503",
+    MaxKey = "QuestName_10030211",
+    Loader = function()
+      return {
         QuestDesc_10030503 = {
           ContentTC = "作為怪物，能做的只有遵守命令，前往試驗場擊敗敵人吧。"
         },
@@ -31827,15 +32046,7 @@ local Data = {
         },
         QuestName_10020204 = {
           ContentTC = "聽聽瑪爾潔的困難"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestName_10020205",
-    MaxKey = "QuestName_1003plus29",
-    Loader = function()
-      return {
+        },
         QuestName_10020205 = {
           ContentTC = "聽聽瑪爾潔的困難"
         },
@@ -32198,7 +32409,15 @@ local Data = {
         },
         QuestName_10030211 = {
           ContentTC = "離開下水道"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestName_10030212",
+    MaxKey = "READ_DESC_2000082",
+    Loader = function()
+      return {
         QuestName_10030212 = {
           ContentTC = "離開下水道"
         },
@@ -32429,15 +32648,7 @@ local Data = {
         },
         QuestName_1003plus29 = {
           ContentTC = "擊退穢獸"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestName_1003plus30",
-    MaxKey = "READ_NAME_2000019",
-    Loader = function()
-      return {
+        },
         QuestName_1003plus30 = {
           ContentTC = "排出廢水"
         },
@@ -32806,7 +33017,15 @@ local Data = {
         },
         READ_DESC_2000082 = {
           ContentTC = "由不知名民間人士總結的近幾年華胥新生兒起名熱門字排行，附有寓意解析。數據來源與真實性存疑，且當做消遣一看吧。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_DESC_2000083",
+    MaxKey = "READ_NAME_20602",
+    Loader = function()
+      return {
         READ_DESC_2000083 = {
           ContentTC = "一份寫於大風xx年的契書，內容圍繞著為商人佘餘慶向李老千借款一事展開。契書格式完整，條理清晰，不過其中有一個「十」字格外的小，即便是視力極佳的年輕人，若不仔細查看，也很難發現。"
         },
@@ -33035,15 +33254,7 @@ local Data = {
         },
         READ_NAME_2000019 = {
           ContentTC = "陳舊的日記"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_NAME_2000020",
-    MaxKey = "READ_TEXT_2000036",
-    Loader = function()
-      return {
+        },
         READ_NAME_2000020 = {
           ContentTC = "憤怒的劃痕"
         },
@@ -33410,7 +33621,15 @@ local Data = {
         },
         READ_NAME_20602 = {
           ContentTC = "凈界島·其一"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_NAME_20603",
+    MaxKey = "READ_TEXT_20630",
+    Loader = function()
+      return {
         READ_NAME_20603 = {
           ContentTC = "凈界島·其二"
         },
@@ -33635,15 +33854,7 @@ local Data = {
         },
         READ_TEXT_2000036 = {
           ContentTC = "……\n\n今天，我悲傷地告別了喬·弗蘭克。這個孩子在我懷中嘔出了最後一口血後，終於平靜地睡去了，與他的父母在霧海團聚。\n\n我為他終於擺脫了病痛的折磨而寬慰，但我仍為他所遭遇的一切而憤怒。他不過是一個10歲的孩子，為什麽海伯利亞的士兵在他的父母死於勞累和疾病後，仍然如此苛待一個孩子？我們發現他的時候他只有15公斤，瘦骨嶙峋，一只烏鴉都能輕易要了他的性命；更讓我憤怒的是，他的胸腔內積了大量血液，這是近期嚴重的外傷所致。\n\n我憎恨該死的海伯利亞人，我無法想象他遭受了怎樣的毆打！我憎恨該死的命運——為什麽我們不能早一天，只要早一天，他的胸部就不會受到致命傷，他可以無憂無慮地玩玩具，像10歲孩子應該做的那樣！我更憎恨自己的無能為力，我竭盡全力地使用了恢復魔法，還是無法挽救他的生命。在出發前往龍莎要塞前，我曾信誓旦旦地向小喬的爺爺保證，我一定會把他平安無事地帶回來，可是現在……\n……"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_TEXT_2000037",
-    MaxKey = "RESOURCE_DESC_103",
-    Loader = function()
-      return {
+        },
         READ_TEXT_2000037 = {
           ContentTC = "……老夥計，我明年就要退休了，我無法保證新任治安署長也能幾十年如一日地關照「修普諾斯之家」。所以，你做事必須比過去更加隱秘謹慎……"
         },
@@ -34012,7 +34223,15 @@ local Data = {
         },
         READ_TEXT_20630 = {
           ContentTC = "嗚嗚，前幾天跟朋友們玩的時候，為了耍威風爬到了<H>誡碑後方</>那座狴犴雕像的頭上，結果這兩天又是傷風，又是摔跤的，一定是遭報應了吧……\n我把這個月的零用錢都供奉到<H>狴犴大人腳下</>了，希望它大人有大量，快快原諒我……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_TEXT_20631",
+    MaxKey = "RESOURCE_DESC_12084",
+    Loader = function()
+      return {
         READ_TEXT_20631 = {
           ContentTC = "……\n\n9月21日\n今日一時興起，抽了五枚福運蛋。最初的四個蛋裡裝的是牙籤一盒，抹布一塊，告蒼種子一包，潤喉糖一盒，都平平無奇；但最後一個蛋竟開出了一包上品的煙津春茶！\n錦鯉皎皎說我運氣不錯，莫非我真是個幸運兒？\n有空再去試試手氣。\n\n……\n\n9月27日\n抽了十枚福運蛋，開出香囊三隻，桂花糕兌換票一張，戲園上座購票七銀幣優惠券兩張（還不能疊加使用？？？），木刷一把，風乾孔雀糞二兩（附帶的說明書聲稱這是一味藥材……難以理解，略微噁心，還是回家往田裡埋了罷），炭黑墨一塊，火柴一盒……\n可惡……這幾天都完全抽不出稀有商品啊！要不是看在錦鯉皎皎那麼可愛的份上，我真是一個蛋也不想再抽了。\n\n9月28日\n今日在錦鯉皎皎的慫恿下抽了二十多枚福運蛋，那皎皎說我達到了保底的數量，可以得到一隻「最稀有」的福運蛋——結果那破蛋裡開出來的都是些啥啊？！一疊破紙片子、寵物零食、小孩玩具？\n這分明就是黑店！黑店！狴犴怎麼也不管管！\n再也不抽什麼福運蛋了！\n\n等會兒就把這些破爛扔去<H>荷花池裡</>餵魚！！！"
         },
@@ -34243,15 +34462,7 @@ local Data = {
         },
         RESOURCE_DESC_103 = {
           ContentTC = "集中精力，完成委託，精疲力盡之時，記得適當休息。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_10302501",
-    MaxKey = "RESOURCE_DESC_12160",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_10302501 = {
           ContentTC = "為了紀念第一屆魔靈競速大賽的舉辦，車站特意為所有參賽魔靈定製了專屬的金屬勳章，背面刻錄著它們的選手名與戰績。魔靈們的主人對此感到滿意，而魔靈們對這種亮晶晶的小東西也很滿意！"
         },
@@ -34620,7 +34831,15 @@ local Data = {
         },
         RESOURCE_DESC_12084 = {
           ContentTC = "嚴格按照圖紙打造的鎏金歲月部件。無論刀刃是曲是直，是輕是重，它的鋒芒都只為戰鬥而生。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_12085",
+    MaxKey = "RESOURCE_DESC_3000002",
+    Loader = function()
+      return {
         RESOURCE_DESC_12085 = {
           ContentTC = "嚴格按照圖紙打造的流浪的薔薇部件。冷兵器上最貼近使用者的部分，「趁手」，是它最實際的設計目的。"
         },
@@ -34851,15 +35070,7 @@ local Data = {
         },
         RESOURCE_DESC_12160 = {
           ContentTC = "嚴格按照圖紙打造的薄暮契約部件。一旦扣下扳機，子彈就不會回頭——就如同人下定決心的那一瞬。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_12161",
-    MaxKey = "RESOURCE_DESC_4008",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_12161 = {
           ContentTC = "嚴格按照圖紙打造的薄暮契約部件。由鋼鐵打造，足夠堅硬。當子彈打空，也是一件趁手的鈍器或投擲物。"
         },
@@ -35228,7 +35439,15 @@ local Data = {
         },
         RESOURCE_DESC_3000002 = {
           ContentTC = "破舊單薄的衣服內襯裡放著一本巴掌大的日記，除了封面上愛麗絲這個姓名還算清晰，大部分日記內容都已被污漬掩蓋，只有最近寫就的文字能勉強辨認。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_3000003",
+    MaxKey = "RESOURCE_DESC_5003",
+    Loader = function()
+      return {
         RESOURCE_DESC_3000003 = {
           ContentTC = "一本破舊的冒險小說，描寫了主人公與他的瘦馬一起攻破了城堡獲得了寶藏的故事。"
         },
@@ -35459,15 +35678,7 @@ local Data = {
         },
         RESOURCE_DESC_4008 = {
           ContentTC = "使用後可立即變更狩月人的暱稱"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_4010001",
-    MaxKey = "RESOURCE_DESC_5034030",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_4010001 = {
           ContentTC = "息蝶的亞種之一，青翠的顏色代表著春天的呼喚。"
         },
@@ -35836,7 +36047,15 @@ local Data = {
         },
         RESOURCE_DESC_5003 = {
           ContentTC = "可用於開啟夢魘迷境的豪華寶箱"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_5011010",
+    MaxKey = "RESOURCE_FUNCTION_110022",
+    Loader = function()
+      return {
         RESOURCE_DESC_5011010 = {
           ContentTC = "阿特拉西亞最重要的經濟魚類之一，在各個海域均有分佈，通常以集群的形式在深海生活，在應季時它們會游向淺海，年年皆是如此。"
         },
@@ -36067,15 +36286,7 @@ local Data = {
         },
         RESOURCE_DESC_5034030 = {
           ContentTC = "從阿爾卡諾山裂隙的湖泊之中找到的軍團士兵軍靴，它的主人早已戰死，屍骨無存，只留下這隻浸泡在污染湖水中的靴子，記錄著一位無名軍團士兵最後的結局。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_5034040",
-    MaxKey = "RESOURCE_FUNCTION_PETEXP",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_5034040 = {
           ContentTC = "從阿爾卡諾山裂隙的湖泊之中找到的傳頌會士兵長劍，其上刻著密密麻麻的禱文、祝詞，訴說著一位無名傳頌會士兵虔誠的信仰，但這份信仰，也拯救不了他脆弱的生命。"
         },
@@ -36141,6 +36352,114 @@ local Data = {
         },
         RESOURCE_DESC_7000005 = {
           ContentTC = "記錄著狩月人於旅程中的各種活躍表現，可用於旅程增益的提升。"
+        },
+        RESOURCE_DESC_7001003 = {
+          ContentTC = "水屬性角色的召喚物造成傷害時，無視目標部分防禦。"
+        },
+        RESOURCE_DESC_7001004 = {
+          ContentTC = "火屬性角色造成技能傷害時，概率為目標附加火弱，持續一段時間。"
+        },
+        RESOURCE_DESC_7001005 = {
+          ContentTC = "風屬性角色造成的武器傷害提高，數值為充盈威力的一定比例。"
+        },
+        RESOURCE_DESC_7001006 = {
+          ContentTC = "雷屬性角色造成技能傷害時，概率重複此次傷害。"
+        },
+        RESOURCE_DESC_7001007 = {
+          ContentTC = "光屬性角色觸發紊亂後，造成的技能傷害提高，持續一段時間。"
+        },
+        RESOURCE_DESC_7001008 = {
+          ContentTC = "暗屬性角色造成武器傷害時，概率獲得任意屬性追傷，持續一段時間，每種屬性追傷最多可疊加10次。"
+        },
+        RESOURCE_DESC_7001101 = {
+          ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大生命 +12%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +15%。"
+        },
+        RESOURCE_DESC_7001102 = {
+          ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大生命 +24%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +30%。"
+        },
+        RESOURCE_DESC_7001103 = {
+          ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大生命 +36%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +45%。"
+        },
+        RESOURCE_DESC_7001104 = {
+          ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大生命 +48%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +60%。"
+        },
+        RESOURCE_DESC_7001105 = {
+          ContentTC = "鑲嵌於頭盔或手套時，火屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大生命 +60%。\n鑲嵌於耳環、項鍊或戒指時，充盈威力 +75%。"
+        },
+        RESOURCE_DESC_7001201 = {
+          ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，每秒生命回復 +12。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +5%。"
+        },
+        RESOURCE_DESC_7001202 = {
+          ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，每秒生命回復 +24。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +10%。"
+        },
+        RESOURCE_DESC_7001203 = {
+          ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，每秒生命回復 +36。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +15%。"
+        },
+        RESOURCE_DESC_7001204 = {
+          ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，每秒生命回復 +48。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +20%。"
+        },
+        RESOURCE_DESC_7001205 = {
+          ContentTC = "鑲嵌於頭盔或手套時，水屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，每秒生命回復 +60。\n鑲嵌於耳環、項鍊或戒指時，召喚物傷害 +25%。"
+        },
+        RESOURCE_DESC_7001301 = {
+          ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +1。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +5%。"
+        },
+        RESOURCE_DESC_7001302 = {
+          ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +2。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +10%。"
+        },
+        RESOURCE_DESC_7001303 = {
+          ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +3。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +15%。"
+        },
+        RESOURCE_DESC_7001304 = {
+          ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +4。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +20%。"
+        },
+        RESOURCE_DESC_7001305 = {
+          ContentTC = "鑲嵌於頭盔或手套時，風屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，神智自然回復速度 +5。\n鑲嵌於耳環、項鍊或戒指時，遠端武器傷害 +25%。"
+        },
+        RESOURCE_DESC_7001401 = {
+          ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大護盾 +12%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +5%。"
+        },
+        RESOURCE_DESC_7001402 = {
+          ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大護盾 +24%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +10%。"
+        },
+        RESOURCE_DESC_7001403 = {
+          ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大護盾 +36%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +15%。"
+        },
+        RESOURCE_DESC_7001404 = {
+          ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大護盾 +48%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +20%。"
+        },
+        RESOURCE_DESC_7001405 = {
+          ContentTC = "鑲嵌於頭盔或手套時，雷屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大護盾 +60%。\n鑲嵌於耳環、項鍊或戒指時，技能傷害 +25%。"
+        },
+        RESOURCE_DESC_7001501 = {
+          ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，防禦 +12%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +8%。"
+        },
+        RESOURCE_DESC_7001502 = {
+          ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，防禦 +24%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +16%。"
+        },
+        RESOURCE_DESC_7001503 = {
+          ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，防禦 +36%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +24%。"
+        },
+        RESOURCE_DESC_7001504 = {
+          ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，防禦 +48%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +32%。"
+        },
+        RESOURCE_DESC_7001505 = {
+          ContentTC = "鑲嵌於頭盔或手套時，光屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，防禦 +60%。\n鑲嵌於耳環、項鍊或戒指時，技能威力 +40%。"
+        },
+        RESOURCE_DESC_7001601 = {
+          ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +1%。\n鑲嵌於護胸或靴子時，最大神智 +12%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +5%。"
+        },
+        RESOURCE_DESC_7001602 = {
+          ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +2%。\n鑲嵌於護胸或靴子時，最大神智 +24%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +10%。"
+        },
+        RESOURCE_DESC_7001603 = {
+          ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +3%。\n鑲嵌於護胸或靴子時，最大神智 +36%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +15%。"
+        },
+        RESOURCE_DESC_7001604 = {
+          ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +4%。\n鑲嵌於護胸或靴子時，最大神智 +48%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +20%。"
+        },
+        RESOURCE_DESC_7001605 = {
+          ContentTC = "鑲嵌於頭盔或手套時，暗屬性攻擊 +5%。\n鑲嵌於護胸或靴子時，最大神智 +60%。\n鑲嵌於耳環、項鍊或戒指時，近戰武器傷害 +25%。"
         },
         RESOURCE_DESC_99 = {
           ContentTC = "自天之樹採擷的晶體，是阿特拉西亞大陸用途廣泛的礦物。\n因閃耀著滿月般的柔和光輝而得名。"
@@ -36256,6 +36575,9 @@ local Data = {
         RESOURCE_DESC_VOUCHER_1 = {
           ContentTC = "商品滿680月石晶胚減300月石晶胚"
         },
+        RESOURCE_DESC_VOUCHER_120009 = {
+          ContentTC = "持有此券，即可以優惠的價格，購買「汽笛為誰而鳴」及過往版本的頭部裝飾與軀體裝飾。"
+        },
         RESOURCE_DESC_VOUCHER_2 = {
           ContentTC = "商品滿480月石晶胚減300月石晶胚"
         },
@@ -36269,7 +36591,7 @@ local Data = {
           ContentTC = "商品滿480月石晶胚減360月石晶胚"
         },
         RESOURCE_DESC_VOUCHER_6 = {
-          ContentTC = "商品滿1280月石晶胚減300月石晶胚"
+          ContentTC = "持有此券，即可以優惠的價格，購買碧霄吟系列的武器形象。"
         },
         RESOURCE_DESC_WEAPONPIECE = {
           ContentTC = "力量本歸同源，工具是，兵器亦是。正如鐮刀本該用於勞作，槍枝本應是場煙花。\n透過特殊途徑獲取，可用於災厄武器熔煉。"
@@ -36325,7 +36647,15 @@ local Data = {
         },
         RESOURCE_FUNCTION_110022 = {
           ContentTC = "使用後可隨機獲得1個紫色不死鳥魔之楔"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_FUNCTION_110023",
+    MaxKey = "RESOURCE_NAME_1003202",
+    Loader = function()
+      return {
         RESOURCE_FUNCTION_110023 = {
           ContentTC = "使用後可隨機獲得1個藍色遠程魔之楔"
         },
@@ -36554,6 +36884,9 @@ local Data = {
         RESOURCE_FUNCTION_DYE = {
           ContentTC = "可用於染色"
         },
+        RESOURCE_FUNCTION_EQUIP_PREVIEW = {
+          ContentTC = "升華裝備"
+        },
         RESOURCE_FUNCTION_EXPLORE = {
           ContentTC = "探索道具"
         },
@@ -36665,15 +36998,7 @@ local Data = {
         },
         RESOURCE_FUNCTION_PETEXP = {
           ContentTC = "可用於魔靈升級"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_FUNCTION_PETFOOD",
-    MaxKey = "RESOURCE_NAME_110033",
-    Loader = function()
-      return {
+        },
         RESOURCE_FUNCTION_PETFOOD = {
           ContentTC = "可用於投餵魔靈"
         },
@@ -36704,6 +37029,12 @@ local Data = {
         RESOURCE_FUNCTION_SEASONEXP = {
           ContentTC = "可用於提升升華等級"
         },
+        RESOURCE_FUNCTION_SEASONGEM = {
+          ContentTC = "材料兌換商店中購買"
+        },
+        RESOURCE_FUNCTION_SEASONGEM0 = {
+          ContentTC = "可透過分解寶石獲得"
+        },
         RESOURCE_FUNCTION_SKILL = {
           ContentTC = "角色技能升級材料"
         },
@@ -36724,6 +37055,9 @@ local Data = {
         },
         RESOURCE_FUNCTION_TIANFUCOIN = {
           ContentTC = "可於[迷津-檢視提燈]中修復提燈"
+        },
+        RESOURCE_FUNCTION_UNIEQUIP_PREVIEW = {
+          ContentTC = "暗金升華裝備"
         },
         RESOURCE_FUNCTION_VOUCHER_1 = {
           ContentTC = "持有此券，即可以優惠的價格，購買父輩餘蔭系列的武器形象。"
@@ -36905,7 +37239,15 @@ local Data = {
         },
         RESOURCE_NAME_1003202 = {
           ContentTC = "思緒片段·卡蜜拉"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_1003203",
+    MaxKey = "RESOURCE_NAME_12019",
+    Loader = function()
+      return {
         RESOURCE_NAME_1003203 = {
           ContentTC = "思緒片段·卡嘉"
         },
@@ -37255,15 +37597,7 @@ local Data = {
         },
         RESOURCE_NAME_110033 = {
           ContentTC = "紫色火屬性契約者魔之楔道具箱"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_110034",
-    MaxKey = "RESOURCE_NAME_12137",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_110034 = {
           ContentTC = "紫色雷屬性契約者魔之楔道具箱"
         },
@@ -37450,6 +37784,9 @@ local Data = {
         RESOURCE_NAME_120008 = {
           ContentTC = "碧霄吟代金券"
         },
+        RESOURCE_NAME_120009 = {
+          ContentTC = "汽笛為誰而鳴代金券"
+        },
         RESOURCE_NAME_12001 = {
           ContentTC = "慧謀的攻守的握柄"
         },
@@ -37506,7 +37843,15 @@ local Data = {
         },
         RESOURCE_NAME_12019 = {
           ContentTC = "茵布拉花序的上弓臂"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_12020",
+    MaxKey = "RESOURCE_NAME_15029",
+    Loader = function()
+      return {
         RESOURCE_NAME_12020 = {
           ContentTC = "茵布拉花序的下弓臂"
         },
@@ -37863,15 +38208,7 @@ local Data = {
         },
         RESOURCE_NAME_12137 = {
           ContentTC = "雀舞雲屏的槍管"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_12138",
-    MaxKey = "RESOURCE_NAME_3000018",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_12138 = {
           ContentTC = "風雲決的握柄"
         },
@@ -38114,7 +38451,15 @@ local Data = {
         },
         RESOURCE_NAME_15029 = {
           ContentTC = "穢濁的飾章"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_15030",
+    MaxKey = "RESOURCE_NAME_31005005",
+    Loader = function()
+      return {
         RESOURCE_NAME_15030 = {
           ContentTC = "不屈的飾章"
         },
@@ -38443,15 +38788,7 @@ local Data = {
         RESOURCE_NAME_3000011 = {ContentTC = "舊鑰匙"},
         RESOURCE_NAME_3000018 = {
           ContentTC = "白色顏料"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_3000019",
-    MaxKey = "RESOURCE_NAME_4010004",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_3000019 = {ContentTC = "鎮痛劑"},
         RESOURCE_NAME_3000020 = {
           ContentTC = "車站工卡"
@@ -38684,7 +39021,15 @@ local Data = {
         },
         RESOURCE_NAME_31005005 = {
           ContentTC = "《蟄伏》"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_31005006",
+    MaxKey = "RESOURCE_NAME_41052",
+    Loader = function()
+      return {
         RESOURCE_NAME_31005006 = {
           ContentTC = "《人為刀俎》"
         },
@@ -39031,15 +39376,7 @@ local Data = {
         RESOURCE_NAME_4010001 = {ContentTC = "翠息蝶"},
         RESOURCE_NAME_4010002 = {ContentTC = "靛息蝶"},
         RESOURCE_NAME_4010003 = {ContentTC = "清泉"},
-        RESOURCE_NAME_4010004 = {ContentTC = "小雪帽"}
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_4010005",
-    MaxKey = "RESOURCE_NAME_5026050",
-    Loader = function()
-      return {
+        RESOURCE_NAME_4010004 = {ContentTC = "小雪帽"},
         RESOURCE_NAME_4010005 = {
           ContentTC = "罐裝月髓液"
         },
@@ -39230,7 +39567,15 @@ local Data = {
         },
         RESOURCE_NAME_41052 = {
           ContentTC = "休息一式"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_41053",
+    MaxKey = "RESOURCE_NAME_5034051",
+    Loader = function()
+      return {
         RESOURCE_NAME_41053 = {
           ContentTC = "休息二式"
         },
@@ -39541,15 +39886,7 @@ local Data = {
         RESOURCE_NAME_5026041 = {
           ContentTC = "小炮仗·異種"
         },
-        RESOURCE_NAME_5026050 = {ContentTC = "滄浪鯤"}
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_5026051",
-    MaxKey = "RESOURCE_TEXT_122",
-    Loader = function()
-      return {
+        RESOURCE_NAME_5026050 = {ContentTC = "滄浪鯤"},
         RESOURCE_NAME_5026051 = {
           ContentTC = "滄浪鯤·異種"
         },
@@ -39732,7 +40069,15 @@ local Data = {
         },
         RESOURCE_NAME_5034051 = {
           ContentTC = "不知名的煉金物質·異種"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_5110100",
+    MaxKey = "RESOURCE_TEXT_20032",
+    Loader = function()
+      return {
         RESOURCE_NAME_5110100 = {
           ContentTC = "新手訓練竿"
         },
@@ -39831,6 +40176,117 @@ local Data = {
         },
         RESOURCE_NAME_7000106 = {
           ContentTC = "流光之楔"
+        },
+        RESOURCE_NAME_7001001 = {
+          ContentTC = "寶石碎片"
+        },
+        RESOURCE_NAME_7001003 = {
+          ContentTC = "蝕刻渦流之戒"
+        },
+        RESOURCE_NAME_7001004 = {
+          ContentTC = "蝕刻烙印之戒"
+        },
+        RESOURCE_NAME_7001005 = {
+          ContentTC = "蝕刻風暴之戒"
+        },
+        RESOURCE_NAME_7001006 = {
+          ContentTC = "蝕刻轟鳴之戒"
+        },
+        RESOURCE_NAME_7001007 = {
+          ContentTC = "蝕刻光耀之戒"
+        },
+        RESOURCE_NAME_7001008 = {
+          ContentTC = "蝕刻暗喻之戒"
+        },
+        RESOURCE_NAME_7001101 = {
+          ContentTC = "一級紅寶石"
+        },
+        RESOURCE_NAME_7001102 = {
+          ContentTC = "二級紅寶石"
+        },
+        RESOURCE_NAME_7001103 = {
+          ContentTC = "三級紅寶石"
+        },
+        RESOURCE_NAME_7001104 = {
+          ContentTC = "四級紅寶石"
+        },
+        RESOURCE_NAME_7001105 = {
+          ContentTC = "五級紅寶石"
+        },
+        RESOURCE_NAME_7001201 = {
+          ContentTC = "一級藍寶石"
+        },
+        RESOURCE_NAME_7001202 = {
+          ContentTC = "二級藍寶石"
+        },
+        RESOURCE_NAME_7001203 = {
+          ContentTC = "三級藍寶石"
+        },
+        RESOURCE_NAME_7001204 = {
+          ContentTC = "四級藍寶石"
+        },
+        RESOURCE_NAME_7001205 = {
+          ContentTC = "五級藍寶石"
+        },
+        RESOURCE_NAME_7001301 = {
+          ContentTC = "一級綠寶石"
+        },
+        RESOURCE_NAME_7001302 = {
+          ContentTC = "二級綠寶石"
+        },
+        RESOURCE_NAME_7001303 = {
+          ContentTC = "三級綠寶石"
+        },
+        RESOURCE_NAME_7001304 = {
+          ContentTC = "四級綠寶石"
+        },
+        RESOURCE_NAME_7001305 = {
+          ContentTC = "五級綠寶石"
+        },
+        RESOURCE_NAME_7001401 = {
+          ContentTC = "一級紫寶石"
+        },
+        RESOURCE_NAME_7001402 = {
+          ContentTC = "二級紫寶石"
+        },
+        RESOURCE_NAME_7001403 = {
+          ContentTC = "三級紫寶石"
+        },
+        RESOURCE_NAME_7001404 = {
+          ContentTC = "四級紫寶石"
+        },
+        RESOURCE_NAME_7001405 = {
+          ContentTC = "五級紫寶石"
+        },
+        RESOURCE_NAME_7001501 = {
+          ContentTC = "一級黃寶石"
+        },
+        RESOURCE_NAME_7001502 = {
+          ContentTC = "二級黃寶石"
+        },
+        RESOURCE_NAME_7001503 = {
+          ContentTC = "三級黃寶石"
+        },
+        RESOURCE_NAME_7001504 = {
+          ContentTC = "四級黃寶石"
+        },
+        RESOURCE_NAME_7001505 = {
+          ContentTC = "五級黃寶石"
+        },
+        RESOURCE_NAME_7001601 = {
+          ContentTC = "一級黑寶石"
+        },
+        RESOURCE_NAME_7001602 = {
+          ContentTC = "二級黑寶石"
+        },
+        RESOURCE_NAME_7001603 = {
+          ContentTC = "三級黑寶石"
+        },
+        RESOURCE_NAME_7001604 = {
+          ContentTC = "四級黑寶石"
+        },
+        RESOURCE_NAME_7001605 = {
+          ContentTC = "五級黑寶石"
         },
         RESOURCE_NAME_99 = {
           ContentTC = "月石晶胚"
@@ -40083,15 +40539,7 @@ local Data = {
         },
         RESOURCE_TEXT_122 = {
           ContentTC = "「訂單……成立，記得每天來領哦。我先繼續……睡了ZZZZZZZZZZ……」\n\n——侍者皎皎"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_19000",
-    MaxKey = "RESOURCE_TEXT_5028030",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_19000 = {
           ContentTC = "為了不讓時間偷走記憶，人們總是把回憶悄悄藏在某些物件裡。當這些物件出現，那些被封存的心跡便再度展現在眼前。"
         },
@@ -40223,7 +40671,15 @@ local Data = {
         },
         RESOURCE_TEXT_20032 = {
           ContentTC = "「帶我去看北方的冰川藍吧，\n在灰色的天空下，\n那一泓冷峻的金屬色的汪洋。」\n\n——吟遊詩人 莉莉蔻，《霧海紀》"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_20033",
+    MaxKey = "RESOURCE_TEXT_5210500",
+    Loader = function()
+      return {
         RESOURCE_TEXT_20033 = {
           ContentTC = "「孩子，不必因相逢而狂喜，也不必因離別而傷悲，只因我們都是光陰的一瞬。」\n\n——霧海引渡人 妮弗爾夫人"
         },
@@ -40691,15 +41147,7 @@ local Data = {
         },
         RESOURCE_TEXT_5028030 = {
           ContentTC = "「無明魚因為生存在昏暗中而拋棄了眼睛，就像華胥人為了和諧共存而拋棄了武力，我們本來都一樣自得其樂——但前提是，我們所在的環境能永遠不變，並且永遠與世隔絕。」\n\n——華胥生物學家 林草草"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_5028040",
-    MaxKey = "RLBlessing_Desc_510",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_5028040 = {
           ContentTC = "「……扶風當時到底出於什麼心態把這種東西當成藥材研究的？」\n\n——華胥醫師 扶疏……"
         },
@@ -40831,7 +41279,15 @@ local Data = {
         },
         RESOURCE_TEXT_5210500 = {
           ContentTC = "釣魚客絕不空軍，這是一種信念，一種高手的自矜。魚護可以空，心不能空。心若滿了，風是魚，月是魚，竿影也可以是魚。\n\n——某以漁入道的釣魚高手"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_99",
+    MaxKey = "RLBlessing_Name_109",
+    Loader = function()
+      return {
         RESOURCE_TEXT_99 = {
           ContentTC = "「那些天之樹以它月亮般的果實照耀著南國的高塔，人類最早的信仰於此誕生……千年之後，那些致力於發掘天之樹秘密的研究者又從中提煉出月髓，阿特拉西亞自此進入『藍色黃金』與齒輪的時代。這是人類的又一場巨大變革……阿特拉西亞大陸的一切歷史，都是天之樹的歷史。」\n \n ——艾莉西安歷史學家 塔奇圖斯，《編年史》"
         },
@@ -41271,15 +41727,7 @@ local Data = {
         },
         RLBlessing_Desc_510 = {
           ContentTC = "閃避時，生成1個[鱗粉]領域，對其中的敵人每秒造成<Highlight>$2</>角色攻擊的傷害。效果每<Highlight>$1</>秒最多觸發1次。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_Desc_511",
-    MaxKey = "RLBlessing_SimpleDesc_414",
-    Loader = function()
-      return {
+        },
         RLBlessing_Desc_511 = {
           ContentTC = "每<Highlight>$1</>秒獲得<Highlight>$2</>層[噬影]。自身的[噬影]大於<Highlight>$3</>層時，通過此祝福獲得[噬影]時，還會發射1顆[刃翼]，命中敵人造成<Highlight>$4</>角色攻擊的傷害。"
         },
@@ -41411,7 +41859,15 @@ local Data = {
         },
         RLBlessing_Name_109 = {
           ContentTC = "迸發之刃"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_Name_110",
+    MaxKey = "RLBlessing_SimpleDesc_713",
+    Loader = function()
+      return {
         RLBlessing_Name_110 = {
           ContentTC = "不息的野火"
         },
@@ -41879,15 +42335,7 @@ local Data = {
         },
         RLBlessing_SimpleDesc_414 = {
           ContentTC = "每次召喚非流明枝係列召喚物時，在召喚位置觸發1次爆炸衝擊。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_SimpleDesc_415",
-    MaxKey = "RLTalent_Name_106",
-    Loader = function()
-      return {
+        },
         RLBlessing_SimpleDesc_415 = {
           ContentTC = "[流明種]進化為[流明枝葉]的概率提高至<Highlight>100%</>。"
         },
@@ -42019,7 +42467,15 @@ local Data = {
         },
         RLBlessing_SimpleDesc_713 = {
           ContentTC = "釋放[終結技]時，失去全部防禦，轉化為角色攻擊。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_SimpleDesc_714",
+    MaxKey = "RLTreasure_Desc_10105",
+    Loader = function()
+      return {
         RLBlessing_SimpleDesc_714 = {
           ContentTC = "技能傷害無視目標一定防禦，生命百分比較低時效果更強。"
         },
@@ -42483,15 +42939,7 @@ local Data = {
         },
         RLTalent_Name_106 = {
           ContentTC = "背水提高"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTalent_Name_107",
-    MaxKey = "RLTreasure_Name_10216",
-    Loader = function()
-      return {
+        },
         RLTalent_Name_107 = {
           ContentTC = "技能威力提高+"
         },
@@ -42621,7 +43069,15 @@ local Data = {
         },
         RLTreasure_Desc_10105 = {
           ContentTC = "行跡獲取量提高<Highlight>@1</>。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_Desc_10106",
+    MaxKey = "RLTreasure_SimpleDesc_10108",
+    Loader = function()
+      return {
         RLTreasure_Desc_10106 = {
           ContentTC = "復蘇次數增加<Highlight>#1</>次。"
         },
@@ -43089,15 +43545,7 @@ local Data = {
         },
         RLTreasure_Name_10216 = {
           ContentTC = "護燭司祭的召喚術·流明枝"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTreasure_Name_10217",
-    MaxKey = "RL_Event329_Select_2",
-    Loader = function()
-      return {
+        },
         RLTreasure_Name_10217 = {
           ContentTC = "護燭司祭的召喚術·噬影蝶"
         },
@@ -43229,7 +43677,15 @@ local Data = {
         },
         RLTreasure_SimpleDesc_10108 = {
           ContentTC = "技能傷害提高，近戰武器傷害降低。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_SimpleDesc_10109",
+    MaxKey = "RaceLottery_PlayerName_4923",
+    Loader = function()
+      return {
         RLTreasure_SimpleDesc_10109 = {
           ContentTC = "技能傷害提高，遠端武器傷害降低。"
         },
@@ -43685,15 +44141,7 @@ local Data = {
         },
         RL_Event329_Select_2 = {
           ContentTC = "獲得[遺物]<Highlight>純潔天使的聖音</>。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RL_Event329_Select_3",
-    MaxKey = "RegionReputation_EntrustTitle08",
-    Loader = function()
-      return {
+        },
         RL_Event329_Select_3 = {
           ContentTC = "獲得[遺物]<Highlight>純潔天使的聖音</>。"
         },
@@ -43821,7 +44269,15 @@ local Data = {
         },
         RaceLottery_PlayerName_4923 = {
           ContentTC = "球形閃電"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RaceLottery_PlayerName_4931",
+    MaxKey = "RegionReputation_Refresh",
+    Loader = function()
+      return {
         RaceLottery_PlayerName_4931 = {
           ContentTC = "我也要賽嗎"
         },
@@ -43984,6 +44440,18 @@ local Data = {
         Raid_Season_Floor_UI_Floor = {ContentTC = "第 %d 層"},
         Raid_Season_Floor_Unlock_Floor = {
           ContentTC = "已解鎖後續 %d 層挑戰"
+        },
+        Raid_Season_Rift_Lost_Tips1 = {
+          ContentTC = "提升角色武器等級"
+        },
+        Raid_Season_Rift_Lost_Tips2 = {
+          ContentTC = "最佳化魔之楔搭配"
+        },
+        Raid_Season_Rift_Lost_Tips3 = {
+          ContentTC = "選擇適合關卡效果的角色"
+        },
+        Raid_Season_Rift_Lost_Tips4 = {
+          ContentTC = "獲取強力升華裝備"
         },
         Ranged = {ContentTC = "遠程"},
         Reading_Content_101223 = {
@@ -44245,15 +44713,7 @@ local Data = {
         },
         RegionReputation_EntrustTitle08 = {
           ContentTC = "物資收集"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RegionReputation_EntrustTitle_new01",
-    MaxKey = "RougeLike_Room302_Char01",
-    Loader = function()
-      return {
+        },
         RegionReputation_EntrustTitle_new01 = {
           ContentTC = "日常的委託"
         },
@@ -44359,7 +44819,15 @@ local Data = {
         RegionReputation_RecurringTask_35 = {
           ContentTC = "累積完成<highlight>%s</>次派遣"
         },
-        RegionReputation_Refresh = {ContentTC = "刷新"},
+        RegionReputation_Refresh = {ContentTC = "刷新"}
+      }
+    end
+  },
+  {
+    MinKey = "RegionReputation_RefreshTime",
+    MaxKey = "RougeLike_RoomName_304",
+    Loader = function()
+      return {
         RegionReputation_RefreshTime = {
           ContentTC = "刷新時間"
         },
@@ -44807,15 +45275,7 @@ local Data = {
         },
         RougeLike_Room302_Char01 = {
           ContentTC = "孤獨的老人"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RougeLike_Room303_Char01",
-    MaxKey = "SKILL_10602_DESC",
-    Loader = function()
-      return {
+        },
         RougeLike_Room303_Char01 = {
           ContentTC = "織夢的女人"
         },
@@ -44929,7 +45389,15 @@ local Data = {
         RougeLike_RoomName_303 = {ContentTC = "織夢師"},
         RougeLike_RoomName_304 = {
           ContentTC = "提燈交易"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RougeLike_RoomName_305",
+    MaxKey = "SKILL_110204_DESC",
+    Loader = function()
+      return {
         RougeLike_RoomName_305 = {
           ContentTC = "天使唱詩班"
         },
@@ -45081,13 +45549,13 @@ local Data = {
           ContentTC = "優先備選武器占用中，協戰夥伴將使用其他武器"
         },
         S01_110201_DESC = {
-          ContentTC = "<H>芙羅拉</>的[重奏]大於{int}#1層時，每#2秒獲得1層[交響]；[交響]的傷害效果命中時，如果目標數量少於{int}#3，額外獲得{int}#4點連擊點數；<H>第一根源</>效果每消耗1層[交響]，改為獲得1層[花刺]。"
+          ContentTC = "<H>芙羅拉</>的[重奏]大於{int}#1層時，每#2秒獲得1層[交響]；[交響]的傷害效果命中時，如果目標數量少於{int}#3，額外獲得{int}#4點連擊點數；<H>第一根源</>效果變化為每消耗1層[交響]，獲得1層[花刺]。"
         },
         S01_1801_Skill01 = {
-          ContentTC = "\n<H>菲娜</>的[「在一個暖和的午後」]效果變化：消耗相等於遠端武器[最大彈藥量]的#1的彈夾彈藥（上限{int}#6發），對前方範圍內的敵人造成[消耗量×#2]光屬性傷害，視為遠端武器傷害，使此次技能造成的傷害提高#4（獨立），最多疊加{int}#5次。\n隨後[夜鶯]留在原地，每#3秒重複上述效果，長按釋放此技能或彈夾內剩餘彈藥為0時結束。"
+          ContentTC = "\n<H>菲娜</>的[「在一個暖和的午後」]效果變化：消耗相等於遠端武器[最大彈藥量]的#1的彈夾彈藥（上限{int}#6發），對前方範圍內的敵人造成[消耗量×#2]光屬性傷害，視為遠端武器傷害，並使此次技能造成的傷害提高#4（獨立），最多疊加{int}#5次。\n隨後[夜鶯]留在原地，每#3秒重複上述效果，長按釋放此技能或彈夾內剩餘彈藥為0時結束並重置傷害提高效果。"
         },
         S01_1801_Skill02 = {
-          ContentTC = "<H>菲娜</>的[喧鬧下午茶]效果強化：[夜鶯][獵犬][獨角獸][蝴蝶]同時出場，為自身和隊友附加4種對應屬性的追加傷害（單一增益），每#1秒對領域內敵人造成#2對應屬性傷害各1次，視為遠端武器傷害，並觸發1次[「故事還沒有結束」]（需解鎖）。領域持續期間，受到傷害時不會產生僵直，取消領域切換及[「在一個暖和的午後」]的變化效果。"
+          ContentTC = "<H>菲娜</>的[喧鬧下午茶]效果強化：[夜鶯][獵犬][獨角獸][蝴蝶]同時出場，為自身和隊友附加4種對應屬性的#3追加傷害（單一增益），每#1秒對領域內敵人造成#2對應屬性傷害各1次，視為遠端武器傷害，並觸發1次[「故事還沒有結束」]（需解鎖）。領域持續期間，受到傷害時不會產生僵直，取消領域切換及[「在一個暖和的午後」]的變化效果。"
         },
         S01_4201_HeavyAttack01 = {
           ContentTC = "<H>煜明</>釋放[疑星落]及[星河寥落]時，需消耗{int}#1點神智，並在釋放後回到空中，視為釋放了1次[玉山崩]。\n連擊等級S釋放[星河寥落]時，造成的傷害無視目標#2防禦，並消耗所有連擊點數。"
@@ -45369,15 +45837,7 @@ local Data = {
         },
         SKILL_10602_DESC = {
           ContentTC = "技能範圍+<H>#1</>。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_10603_DESC",
-    MaxKey = "SKILL_210202_NAME",
-    Loader = function()
-      return {
+        },
         SKILL_10603_DESC = {
           ContentTC = "角色攻擊+<H>#1</>。使用此武器進行蓄力攻擊時，獲得暴擊傷害提高<H>#2</>，持續<H>#3</>秒。切換至其他武器時，失去效果。"
         },
@@ -45400,7 +45860,7 @@ local Data = {
           ContentTC = "遠端武器造成的傷害觸發時，獲得<H>#1</>點災厄值。"
         },
         SKILL_10699_03_Name = {
-          ContentTC = "限界·冥想"
+          ContentTC = "無明·冥想"
         },
         SKILL_10699_04_DESC = {
           ContentTC = "[磨礪]額外獲得效果：層數上限+5。且遠端武器爆炸範圍增加<H>#1</>。"
@@ -45489,7 +45949,15 @@ local Data = {
         },
         SKILL_110204_DESC = {
           ContentTC = "每消耗1層[交響]或[重奏]時，自身回復{int}#1點神智。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_110204_NAME",
+    MaxKey = "SKILL_310103_NAME",
+    Loader = function()
+      return {
         SKILL_110204_NAME = {ContentTC = "忘我"},
         SKILL_110301_DESC = {
           ContentTC = "對面前範圍內的敵人造成暗屬性傷害，並附加5層「柔板」，最多疊加10層，疊加時刷新剩餘時間。 \n 「化身為獸」狀態中，此技能被替換為「詠歎調」。"
@@ -45937,15 +46405,7 @@ local Data = {
         },
         SKILL_210202_NAME = {
           ContentTC = "慶典開始嘍"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_210203_DESC",
-    MaxKey = "SKILL_DESC_1101WaveDamage3",
-    Loader = function()
-      return {
+        },
         SKILL_210203_DESC = {
           ContentTC = "召喚永續的[召喚物·世界]並肩作戰。"
         },
@@ -46063,7 +46523,15 @@ local Data = {
         },
         SKILL_310103_NAME = {
           ContentTC = "戰術速射"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_310104_DESC",
+    MaxKey = "SKILL_DESC_1201Skill02Buff",
+    Loader = function()
+      return {
         SKILL_310104_DESC = {
           ContentTC = "「裂傷創口」計數達到上限時立即移除「裂傷」並造成傷害"
         },
@@ -46517,15 +46985,7 @@ local Data = {
         },
         SKILL_DESC_1101WaveDamage3 = {
           ContentTC = "三段劍氣傷害"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_1101WaveDamage4",
-    MaxKey = "SKILL_DESC_3301Skill02DotDamage",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_1101WaveDamage4 = {
           ContentTC = "四段劍氣傷害"
         },
@@ -46643,7 +47103,15 @@ local Data = {
         },
         SKILL_DESC_1201Skill02Buff = {
           ContentTC = "追加傷害倍率"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_1201Skill02ComboCount",
+    MaxKey = "SKILL_DESC_4103Skill02_Button02",
+    Loader = function()
+      return {
         SKILL_DESC_1201Skill02ComboCount = {
           ContentTC = "增加連擊點數"
         },
@@ -47111,15 +47579,7 @@ local Data = {
         },
         SKILL_DESC_3301Skill02DotDamage = {
           ContentTC = "灰燼區域傷害"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_3301Skill02DotDamageRadius",
-    MaxKey = "SKILL_DESC_PathDamageRadius",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_3301Skill02DotDamageRadius = {
           ContentTC = "灰燼區域範圍"
         },
@@ -47235,7 +47695,15 @@ local Data = {
           ContentTC = "每層[專注][狙擊槍]射擊神智消耗降低"
         },
         SKILL_DESC_4103Skill02_Button01 = {ContentTC = "射擊"},
-        SKILL_DESC_4103Skill02_Button02 = {ContentTC = "關鏡"},
+        SKILL_DESC_4103Skill02_Button02 = {ContentTC = "關鏡"}
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_4103Skill02_CostSp",
+    MaxKey = "SKILL_DESC_SlideAttackDemage",
+    Loader = function()
+      return {
         SKILL_DESC_4103Skill02_CostSp = {
           ContentTC = "[狙擊槍]射擊神智消耗"
         },
@@ -47697,15 +48165,7 @@ local Data = {
         },
         SKILL_DESC_PathDamageRadius = {
           ContentTC = "路徑傷害半徑"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_PathDamageWidth",
-    MaxKey = "StarterQuest_Des_102001_4_4",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_PathDamageWidth = {
           ContentTC = "路徑傷害寬度"
         },
@@ -47821,7 +48281,15 @@ local Data = {
         },
         SKILL_DESC_SlideAttackDemage = {
           ContentTC = "滑行攻擊傷害"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_SlowSustain",
+    MaxKey = "StoryDungeon03_Des",
+    Loader = function()
+      return {
         SKILL_DESC_SlowSustain = {
           ContentTC = "移動速度降低持續時間"
         },
@@ -47998,6 +48466,18 @@ local Data = {
         ScrollLock = {ContentTC = "ScrLk"},
         SearchChannel = {
           ContentTC = "搜索頻道"
+        },
+        SeasonBuff_EquipMaterial = {
+          ContentTC = "裝備材料及流光之楔獲取量提升"
+        },
+        SeasonBuff_GemPiece = {
+          ContentTC = "寶石碎片獲取量提升"
+        },
+        SeasonBuff_SeasonCoin = {
+          ContentTC = "迷境古幣獲取量提升"
+        },
+        SeasonBuff_SeasonExp = {
+          ContentTC = "升華經驗獲取量提升"
         },
         Semicolon = {ContentTC = "；"},
         Seven = {ContentTC = "7"},
@@ -48231,15 +48711,7 @@ local Data = {
         },
         StarterQuest_Des_102001_4_4 = {
           ContentTC = "完成1次探險家皎皎的挑戰"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "StarterQuest_Des_102001_4_5",
-    MaxKey = "TARGET_DUNGEON_DEFENCE_104",
-    Loader = function()
-      return {
+        },
         StarterQuest_Des_102001_4_5 = {
           ContentTC = "完成1次「驅逐」委託"
         },
@@ -48343,7 +48815,15 @@ local Data = {
         StoryDungeon02_Title = {ContentTC = "煙津渡"},
         StoryDungeon03_Des = {
           ContentTC = "塵漠石海曾因燭陰之災而淪為無人之境，令華胥人聞之心驚。現燭陰歸位，此地的晶塵化現象卻無法徹底改繕，為消弭群眾心中對於此地的恐懼，也為了清理此地剩餘的盤踞穢獸，大典官方將第二道賽場安排在這裡。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "StoryDungeon03_Title",
+    MaxKey = "TARGET_DUNGEON_RougeLike_109_Sub",
+    Loader = function()
+      return {
         StoryDungeon03_Title = {
           ContentTC = "塵漠石海"
         },
@@ -48763,15 +49243,7 @@ local Data = {
         },
         TARGET_DUNGEON_DEFENCE_104 = {
           ContentTC = "距可撤離：()波"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TARGET_DUNGEON_DEFENCE_105",
-    MaxKey = "TERM_3104_Skill02_01",
-    Loader = function()
-      return {
+        },
         TARGET_DUNGEON_DEFENCE_105 = {ContentTC = "第()波"},
         TARGET_DUNGEON_DEFENCE_106 = {
           ContentTC = "保護探險家皎皎"
@@ -48869,7 +49341,15 @@ local Data = {
         },
         TARGET_DUNGEON_RougeLike_109_Sub = {
           ContentTC = "可選：與深淵行商交易\n可選：通過靈鳥獲取補給"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TARGET_DUNGEON_RougeLike_110",
+    MaxKey = "TERM_5301_Skill01",
+    Loader = function()
+      return {
         TARGET_DUNGEON_RougeLike_110 = {ContentTC = "奇遇"},
         TARGET_DUNGEON_RougeLike_111 = {
           ContentTC = "觸碰篝火，查看火光中的倒影"
@@ -49309,15 +49789,7 @@ local Data = {
           ContentTC = "小可愛·奧利弗製"
         },
         TERM_3104_Skill01_01 = {ContentTC = "伏擊"},
-        TERM_3104_Skill02_01 = {ContentTC = "執行者"}
-      }
-    end
-  },
-  {
-    MinKey = "TERM_3104_Skill02_02",
-    MaxKey = "TextMap_AnswerDetail_200503",
-    Loader = function()
-      return {
+        TERM_3104_Skill02_01 = {ContentTC = "執行者"},
         TERM_3104_Skill02_02 = {
           ContentTC = "暗影奔襲"
         },
@@ -49391,7 +49863,15 @@ local Data = {
         TERM_5102_Skill03 = {
           ContentTC = "獠牙之刺"
         },
-        TERM_5301_Skill01 = {ContentTC = "逐光"},
+        TERM_5301_Skill01 = {ContentTC = "逐光"}
+      }
+    end
+  },
+  {
+    MinKey = "TERM_5301_Skill01Mark",
+    MaxKey = "TextMap_AnswerName_120704",
+    Loader = function()
+      return {
         TERM_5301_Skill01Mark = {
           ContentTC = "鱗粉印記"
         },
@@ -49821,15 +50301,7 @@ local Data = {
         },
         TextMap_AnswerDetail_200503 = {
           ContentTC = "近期只有一位叫漢迪的煙囪工匆忙離職，離職時間是昨天。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TextMap_AnswerDetail_200504",
-    MaxKey = "TitleFrame_10023",
-    Loader = function()
-      return {
+        },
         TextMap_AnswerDetail_200504 = {
           ContentTC = "據煙囪工漢迪的同事回饋，漢迪笨手笨腳，工作效率很低，這在工人裡很不常見。"
         },
@@ -49937,7 +50409,15 @@ local Data = {
         },
         TextMap_AnswerName_120704 = {
           ContentTC = "蕾伊知道姐姐已遭遇不測"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TextMap_AnswerName_120705",
+    MaxKey = "TitleFrame_10062",
+    Loader = function()
+      return {
         TextMap_AnswerName_120705 = {
           ContentTC = "蕾伊似乎掌握一些有關改造實驗的資訊"
         },
@@ -50409,15 +50889,7 @@ local Data = {
         },
         TitleFrame_10023 = {
           ContentTC = "S級狩月人·3"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TitleFrame_10024",
-    MaxKey = "Title_20031",
-    Loader = function()
-      return {
+        },
         TitleFrame_10024 = {
           ContentTC = "A級狩月人·3"
         },
@@ -50525,7 +50997,15 @@ local Data = {
         },
         TitleFrame_10062 = {
           ContentTC = "S級狩月人·8"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TitleFrame_10063",
+    MaxKey = "Title_20067",
+    Loader = function()
+      return {
         TitleFrame_10063 = {
           ContentTC = "A級狩月人·8"
         },
@@ -50815,15 +51295,7 @@ local Data = {
         Title_20028 = {ContentTC = "分解者"},
         Title_20029 = {ContentTC = "穿越者"},
         Title_20030 = {ContentTC = "新裝"},
-        Title_20031 = {ContentTC = "新秀"}
-      }
-    end
-  },
-  {
-    MinKey = "Title_20032",
-    MaxKey = "Title_Talent_100117",
-    Loader = function()
-      return {
+        Title_20031 = {ContentTC = "新秀"},
         Title_20032 = {ContentTC = "舞者"},
         Title_20033 = {ContentTC = "太陽"},
         Title_20034 = {ContentTC = "戀人"},
@@ -50865,7 +51337,15 @@ local Data = {
         },
         Title_20067 = {
           ContentTC = "急急國王"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Title_20068",
+    MaxKey = "Title_Talent_100153",
+    Loader = function()
+      return {
         Title_20068 = {ContentTC = "魔王"},
         Title_20069 = {
           ContentTC = "貝蕾妮卡"
@@ -51261,15 +51741,7 @@ local Data = {
         },
         Title_Talent_100117 = {
           ContentTC = "武器暴擊傷害"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Title_Talent_100118",
-    MaxKey = "UIGUIDE_FALLATTACK",
-    Loader = function()
-      return {
+        },
         Title_Talent_100118 = {
           ContentTC = "技能持續"
         },
@@ -51369,7 +51841,15 @@ local Data = {
         },
         Title_Talent_100153 = {
           ContentTC = "武器觸發概率"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Title_Talent_100154",
+    MaxKey = "UIGuide_Appearance_1",
+    Loader = function()
+      return {
         Title_Talent_100154 = {ContentTC = "攻擊"},
         Title_Talent_100155 = {ContentTC = "防禦"},
         Title_Talent_100156 = {
@@ -51807,15 +52287,7 @@ local Data = {
         },
         UIGUIDE_FALLATTACK = {
           ContentTC = "在空中點擊&Attack&，可急速落地，進行下落攻擊。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGUIDE_GUN",
-    MaxKey = "UIGuide_MiShi_1",
-    Loader = function()
-      return {
+        },
         UIGUIDE_GUN = {
           ContentTC = "遠端武器可用於擊敗遠方和高處的敵人。遠端武器有裝彈數和彈藥上限的限制。"
         },
@@ -51921,7 +52393,15 @@ local Data = {
         },
         UIGuide_Appearance_1 = {
           ContentTC = "收集外觀或進行染色可以提升華彩值"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Appearance_2",
+    MaxKey = "UIGuide_Phantom_2_2",
+    Loader = function()
+      return {
         UIGuide_Appearance_2 = {
           ContentTC = "提升華彩值可以獲得獎勵"
         },
@@ -52413,15 +52893,7 @@ local Data = {
         },
         UIGuide_MiShi_1 = {
           ContentTC = "賽場中會有固定數量的<Highlight>機樞密室</>分布在不同位置，每個<Highlight>機樞密室</>均有自己的序號，但不為唯一。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_MiShi_2",
-    MaxKey = "UIGuide_Title_TrainingGround_2",
-    Loader = function()
-      return {
+        },
         UIGuide_MiShi_2 = {
           ContentTC = "<Highlight>機樞密室</>可使用對應編號的<Highlight>機樞密鑰</>開啟，其中不僅有高價值寶物容器，還有概率開出藏匿毒煙的容器，請小心躲避毒煙。\n開啟密室所用的機樞密鑰可於賽內搜索特定容器獲得，每枚密鑰僅可使用一次；參與賽中守護任務將大幅提升獲取密鑰概率。如將密鑰帶出賽場，則折算為100文籌（文籌折算不受薰香效果影響）。"
         },
@@ -52529,7 +53001,15 @@ local Data = {
         },
         UIGuide_Phantom_2_2 = {
           ContentTC = "在進行<h>委託</>以及<H>夢魘殘聲</>時，召喚的協戰同伴<H>無法撤回</>。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Phantom_3_1",
+    MaxKey = "UIGuide_XiaoYao_3",
+    Loader = function()
+      return {
         UIGuide_Phantom_3_1 = {
           ContentTC = "在<H>世界探索</>中，協戰同伴陣亡時，可使用印記<H>重新召喚</>。"
         },
@@ -52995,15 +53475,7 @@ local Data = {
         },
         UIGuide_Title_TrainingGround_2 = {
           ContentTC = "固定補給"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_Title_TrainingGround_3",
-    MaxKey = "UI_Accessory_Desc_12004",
-    Loader = function()
-      return {
+        },
         UIGuide_Title_TrainingGround_3 = {
           ContentTC = "快速切換角色"
         },
@@ -53109,7 +53581,15 @@ local Data = {
         },
         UIGuide_XiaoYao_3 = {
           ContentTC = "暴露行蹤的逍遙生可能會逃跑，再次附身到場景內其他物件中；\n跟隨逍遙生留下的痕跡，把它抓住。\n一定時間內未成功抓住逍遙生，會失去其蹤跡，導致追蹤失敗。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_XiaoYao_4",
+    MaxKey = "UI_Accessory_Desc_20006",
+    Loader = function()
+      return {
         UIGuide_XiaoYao_4 = {
           ContentTC = "逃跑中的逍遙生可能會在身後留下無由徑，無由徑能將玩家快速傳送至其他地點。"
         },
@@ -53583,15 +54063,7 @@ local Data = {
         },
         UI_Accessory_Desc_12004 = {
           ContentTC = "迴廊轉角處，髮帶在柔風中輕搖。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Desc_12005",
-    MaxKey = "UI_Accessory_Name_00057",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Desc_12005 = {
           ContentTC = "晨光揮灑，勾勒出輕柔的問候。"
         },
@@ -53699,7 +54171,15 @@ local Data = {
         },
         UI_Accessory_Desc_20006 = {
           ContentTC = "毒霧、烈火、硝煙、沙塵，簡單的結構，維繫著生命存續絕不簡單的可能。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Desc_20007",
+    MaxKey = "UI_Accessory_Name_10033",
+    Loader = function()
+      return {
         UI_Accessory_Desc_20007 = {
           ContentTC = "飛翔的渴望紮根於肉體的囚籠，那伸展的羽翼，便是對自由的向往。"
         },
@@ -53834,6 +54314,12 @@ local Data = {
         },
         UI_Accessory_Desc_21020 = {
           ContentTC = "蛛絲在空中搖曳，勾勒出獵手的輪廓。"
+        },
+        UI_Accessory_Desc_21021 = {
+          ContentTC = "在敵人的心頭，刻入自己的軌跡。"
+        },
+        UI_Accessory_Desc_21022 = {
+          ContentTC = "身後灑落的星塵與飛羽，是信仰播散人間時留下的餘燼。"
         },
         UI_Accessory_Desc_21023 = {
           ContentTC = "在敵人的心頭，刻入自己的軌跡。"
@@ -54181,15 +54667,7 @@ local Data = {
         },
         UI_Accessory_Name_00057 = {
           ContentTC = "魔法發條·鎏金"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_00155",
-    MaxKey = "UI_Accessory_Name_12024",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_00155 = {
           ContentTC = "緘默刺骨·墨玉"
         },
@@ -54291,7 +54769,15 @@ local Data = {
         },
         UI_Accessory_Name_10033 = {
           ContentTC = "金斧銀斧與腦斧"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_10034",
+    MaxKey = "UI_Accessory_Name_13009",
+    Loader = function()
+      return {
         UI_Accessory_Name_10034 = {
           ContentTC = "貪睡水豚"
         },
@@ -54769,15 +55255,7 @@ local Data = {
         },
         UI_Accessory_Name_12024 = {
           ContentTC = "哼哼河豚·涅白"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_12025",
-    MaxKey = "UI_Accessory_Name_20117",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_12025 = {ContentTC = "承龍冠"},
         UI_Accessory_Name_12026 = {ContentTC = "千絲結"},
         UI_Accessory_Name_12027 = {
@@ -54871,7 +55349,15 @@ local Data = {
         },
         UI_Accessory_Name_13009 = {
           ContentTC = "短喵喵腰飾·涅白"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_13010",
+    MaxKey = "UI_Accessory_Name_30018",
+    Loader = function()
+      return {
         UI_Accessory_Name_13010 = {
           ContentTC = "短喵喵腰飾·墨玉"
         },
@@ -55369,15 +55855,7 @@ local Data = {
         },
         UI_Accessory_Name_20117 = {
           ContentTC = "靈狐覆面·涅白"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_20118",
-    MaxKey = "UI_Accessory_Name_60005",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_20118 = {
           ContentTC = "靈狐覆面·銹紅"
         },
@@ -55432,6 +55910,12 @@ local Data = {
         UI_Accessory_Name_21020 = {
           ContentTC = "懸絲曳影·黛藍"
         },
+        UI_Accessory_Name_21021 = {
+          ContentTC = "邪魅軌跡"
+        },
+        UI_Accessory_Name_21022 = {
+          ContentTC = "聖潔軌跡·涅白"
+        },
         UI_Accessory_Name_21023 = {
           ContentTC = "邪魅軌跡"
         },
@@ -55459,7 +55943,15 @@ local Data = {
         },
         UI_Accessory_Name_30018 = {
           ContentTC = "兔玲瓏·涅白"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_30019",
+    MaxKey = "UI_Accessory_Name_70083",
+    Loader = function()
+      return {
         UI_Accessory_Name_30019 = {
           ContentTC = "星霜雪人"
         },
@@ -55955,15 +56447,7 @@ local Data = {
         },
         UI_Accessory_Name_60005 = {
           ContentTC = "水墨盤龍"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_70001",
-    MaxKey = "UI_Achievement_Des_1301",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_70001 = {
           ContentTC = "搖曳軌跡"
         },
@@ -56059,7 +56543,15 @@ local Data = {
         },
         UI_Accessory_Name_70083 = {
           ContentTC = "幽燃餘燼·絳紫"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_70084",
+    MaxKey = "UI_Achievement_Des_17002012",
+    Loader = function()
+      return {
         UI_Accessory_Name_70084 = {
           ContentTC = "花影懸絲·絳紫"
         },
@@ -56551,15 +57043,7 @@ local Data = {
         },
         UI_Achievement_Des_1301 = {
           ContentTC = "累計登入<highlight>#1</>天<highlight>（致明日測試限定成就）</>"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_1302",
-    MaxKey = "UI_Achievement_Des_50309",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_1302 = {
           ContentTC = "累計登入<highlight>#1</>天<highlight>（致明日測試限定成就）</>"
         },
@@ -56655,7 +57139,15 @@ local Data = {
         },
         UI_Achievement_Des_17002012 = {
           ContentTC = "於休憩之所「點滴」處完整閱讀琳恩的光陰集故事"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_17002013",
+    MaxKey = "UI_Achievement_Des_5063001",
+    Loader = function()
+      return {
         UI_Achievement_Des_17002013 = {
           ContentTC = "於休憩之所「點滴」處完整閱讀希爾妲的光陰集故事"
         },
@@ -57159,15 +57651,7 @@ local Data = {
         },
         UI_Achievement_Des_50309 = {
           ContentTC = "三分鐘內完成委託「調停」"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_5031",
-    MaxKey = "UI_Achievement_Des_9414",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_5031 = {
           ContentTC = "取得最高難度「探險·無盡」委託的勝利，<highlight>且不召喚協戰同伴</>"
         },
@@ -57263,7 +57747,15 @@ local Data = {
         },
         UI_Achievement_Des_5063001 = {
           ContentTC = "單人挑戰下，<highlight>420</>秒內取得最高難度「驅逐」委託的勝利"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_5063002",
+    MaxKey = "UI_Achievement_Name_101001",
+    Loader = function()
+      return {
         UI_Achievement_Des_5063002 = {
           ContentTC = "單人挑戰下，<highlight>300</>秒內取得最高難度「驅逐」委託的勝利"
         },
@@ -57767,15 +58259,7 @@ local Data = {
         },
         UI_Achievement_Des_9414 = {
           ContentTC = "「迷津」中，單次造成的火屬性傷害達到<highlight>#1</>點"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_9415",
-    MaxKey = "UI_Achievement_Name_17003024",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_9415 = {
           ContentTC = "「迷津」中，單次造成的雷屬性傷害達到<highlight>#1</>點"
         },
@@ -57869,7 +58353,15 @@ local Data = {
         },
         UI_Achievement_Name_101001 = {
           ContentTC = "聖光會護佑你Ⅰ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_10100101",
+    MaxKey = "UI_Achievement_Name_200601",
+    Loader = function()
+      return {
         UI_Achievement_Name_10100101 = {
           ContentTC = "水中草中孤島中"
         },
@@ -58373,15 +58865,7 @@ local Data = {
         },
         UI_Achievement_Name_17003024 = {
           ContentTC = "休憩一刻·奧特賽德"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_17003025",
-    MaxKey = "UI_Achievement_Name_500302",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_17003025 = {
           ContentTC = "休憩一刻·賽琪"
         },
@@ -58477,7 +58961,15 @@ local Data = {
         },
         UI_Achievement_Name_200601 = {
           ContentTC = "也就那樣的對手Ⅰ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_200602",
+    MaxKey = "UI_Achievement_Name_5013401",
+    Loader = function()
+      return {
         UI_Achievement_Name_200602 = {
           ContentTC = "也就那樣的對手Ⅱ"
         },
@@ -58981,15 +59473,7 @@ local Data = {
         },
         UI_Achievement_Name_500302 = {
           ContentTC = "夢魘終結羽化者Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_500303",
-    MaxKey = "UI_Achievement_Name_7014301",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_500303 = {
           ContentTC = "夢魘終結羽化者Ⅲ"
         },
@@ -59083,7 +59567,15 @@ local Data = {
         },
         UI_Achievement_Name_5013401 = {
           ContentTC = "瘋狂的山瑚"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_501401",
+    MaxKey = "UI_Achievement_Name_910001",
+    Loader = function()
+      return {
         UI_Achievement_Name_501401 = {
           ContentTC = "夢魘終結·孤行：煉火的典獄長"
         },
@@ -59573,15 +60065,7 @@ local Data = {
         },
         UI_Achievement_Name_7014301 = {
           ContentTC = "大風起兮"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_7014401",
-    MaxKey = "UI_AppearanceScore_NotHoldChar",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_7014401 = {
           ContentTC = "哇，是幽靈！"
         },
@@ -59671,7 +60155,15 @@ local Data = {
         },
         UI_Achievement_Name_910001 = {
           ContentTC = "星星點燈"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_910101",
+    MaxKey = "UI_Archive_CollectionClaimAll",
+    Loader = function()
+      return {
         UI_Achievement_Name_910101 = {
           ContentTC = "予孤行者以榮譽Ⅰ"
         },
@@ -60115,15 +60607,7 @@ local Data = {
         UI_AppearanceScore_NotHold = {ContentTC = "未持有"},
         UI_AppearanceScore_NotHoldChar = {
           ContentTC = "未追憶該角色"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AppearanceScore_Rank",
-    MaxKey = "UI_AsyncCombat_ConditionNotMet",
-    Loader = function()
-      return {
+        },
         UI_AppearanceScore_Rank = {ContentTC = "排名"},
         UI_AppearanceScore_RankEntrance = {
           ContentTC = "華彩排行"
@@ -60199,7 +60683,15 @@ local Data = {
         UI_Archive_CollectionClaim = {ContentTC = "領取"},
         UI_Archive_CollectionClaimAll = {
           ContentTC = "全部領取"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Archive_CollectionInProgress",
+    MaxKey = "UI_AsyncCombat_Hall",
+    Loader = function()
+      return {
         UI_Archive_CollectionInProgress = {ContentTC = "待完成"},
         UI_Archive_CollectionProgress = {
           ContentTC = "收集進度<H>%s/</>%s"
@@ -60623,15 +61115,7 @@ local Data = {
         },
         UI_AsyncCombat_ConditionNotMet = {
           ContentTC = "未滿足所需條件"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AsyncCombat_ConfirmBecomeHost",
-    MaxKey = "UI_AutoChess_ExtraBuffDesc_28",
-    Loader = function()
-      return {
+        },
         UI_AsyncCombat_ConfirmBecomeHost = {
           ContentTC = "確認要成為主演？成為主演將而無法獲得本次最佳獎勵。"
         },
@@ -60709,7 +61193,15 @@ local Data = {
         },
         UI_AsyncCombat_Hall = {
           ContentTC = "舞台大廳"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AsyncCombat_Host",
+    MaxKey = "UI_AutoChess_ExtraBuffDesc_57",
+    Loader = function()
+      return {
         UI_AsyncCombat_Host = {ContentTC = "主演"},
         UI_AsyncCombat_HostBonus = {
           ContentTC = "主演獎勵："
@@ -61145,15 +61637,7 @@ local Data = {
         },
         UI_AutoChess_ExtraBuffDesc_28 = {
           ContentTC = "<Title>詞條效果:</> 造成傷害時，提升自身攻速<H>#1</>，最多疊加<H>#2</>層，切換目標後重置。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AutoChess_ExtraBuffDesc_29",
-    MaxKey = "UI_BPTitle_100006",
-    Loader = function()
-      return {
+        },
         UI_AutoChess_ExtraBuffDesc_29 = {
           ContentTC = "<Title>詞條效果:</> 造成傷害時，每與目標血量相差<H>#1</>點，提升該次傷害<H>#2</>，最多疊加<H>#3</>層。"
         },
@@ -61249,7 +61733,15 @@ local Data = {
         },
         UI_AutoChess_ExtraBuffDesc_57 = {
           ContentTC = "風屬性機傀"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AutoChess_ExtraBuffDesc_58",
+    MaxKey = "UI_Background_SocialList",
+    Loader = function()
+      return {
         UI_AutoChess_ExtraBuffDesc_58 = {
           ContentTC = "雷屬性機傀"
         },
@@ -61677,15 +62169,7 @@ local Data = {
         },
         UI_BPTitle_100006 = {
           ContentTC = "吟遊詩集·晨曦序曲Ⅱ"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_BPTitle_100007",
-    MaxKey = "UI_BattlePass_RemainTime_Minute",
-    Loader = function()
-      return {
+        },
         UI_BPTitle_100007 = {
           ContentTC = "吟遊詩集：午夜搖滾Ⅰ"
         },
@@ -61756,6 +62240,12 @@ local Data = {
         UI_Background_Name_6 = {
           ContentTC = "忘川夜話"
         },
+        UI_Background_Name_7 = {
+          ContentTC = "摘星祈月"
+        },
+        UI_Background_Name_8 = {
+          ContentTC = "禱音迴廊"
+        },
         UI_Background_Owned = {ContentTC = "已擁有"},
         UI_Background_Profile = {
           ContentTC = "主頁背景"
@@ -61765,7 +62255,15 @@ local Data = {
         },
         UI_Background_SocialList = {
           ContentTC = "好友背景"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Background_SysMenu",
+    MaxKey = "UI_BreakItemTriggerMis",
+    Loader = function()
+      return {
         UI_Background_SysMenu = {
           ContentTC = "菜單背景"
         },
@@ -61949,6 +62447,12 @@ local Data = {
         },
         UI_Banner_Get_16 = {
           ContentTC = "奇想樂章活動獲取"
+        },
+        UI_Banner_Get_17_1 = {
+          ContentTC = "糖果夢工廠活動獲取"
+        },
+        UI_Banner_Get_17_2 = {
+          ContentTC = "忘川夜話活動獲取"
         },
         UI_Banner_MonthlyCard = {
           ContentTC = "月度訂單"
@@ -62211,15 +62715,7 @@ local Data = {
         },
         UI_BattlePass_RemainTime_Day = {ContentTC = "%d天"},
         UI_BattlePass_RemainTime_Hour = {ContentTC = "%d小時"},
-        UI_BattlePass_RemainTime_Minute = {ContentTC = "%d分鐘"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_BattlePass_RemainTime_Second",
-    MaxKey = "UI_CHAR_DATA_TEXT_15040205",
-    Loader = function()
-      return {
+        UI_BattlePass_RemainTime_Minute = {ContentTC = "%d分鐘"},
         UI_BattlePass_RemainTime_Second = {ContentTC = "%s秒"},
         UI_BattlePass_RewardExpandRule = {
           ContentTC = "達到當前等級上限後，獎勵會繼續擴展"
@@ -62285,7 +62781,15 @@ local Data = {
         },
         UI_Branch = {ContentTC = "%s分鐘"},
         UI_BreakItemTriggerFail = {ContentTC = "未觸發"},
-        UI_BreakItemTriggerMis = {ContentTC = "免疫"},
+        UI_BreakItemTriggerMis = {ContentTC = "免疫"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_BreakItemTriggerSuc",
+    MaxKey = "UI_CHAR_DATA_TEXT_18010403",
+    Loader = function()
+      return {
         UI_BreakItemTriggerSuc = {ContentTC = "觸發"},
         UI_Btn_Armory_PetCancelStared = {
           ContentTC = "取消置頂"
@@ -62781,15 +63285,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_15040205 = {
           ContentTC = "皓京大亂結束了，華胥似乎有了天翻地覆的變化，又似乎什麼都沒有改變。對山外山發出的通緝令一筆勾銷，但人們依舊對飄零人望而生畏。一片惶惶不安中，關於皓京大亂那日曾出現過的少女的傳聞，卻一番常態地小範圍發酵著。\n「飄零人似乎也沒有想像中那麼可怕……」\n「是那個人救了我的囡囡！」\n「她讓我發現了，只要心中有勇氣，無論是誰都可以拿起武器，為自己重視的東西而戰！」\n縱使輕微，縱使遲緩，縱使無法一蹶而就，有些改變也在悄然發生著。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_15040301",
-    MaxKey = "UI_CHAR_DATA_TEXT_32020204",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_15040301 = {
           ContentTC = "蘇暮鷓留下了不少遺物，有價的財物，和無價的知識。姑姑的研究筆記，蘇乙都一一珍藏，時時翻閱。\n但比起這些，蘇乙更加珍重的是一件特殊的紀念物品一一她自己的名字。\n「你叫蘇乙？」\n彼時蘇乙站在山外山的入口處，向其它飄零人自我介紹。宴山亭聽見她報了個陌生的名字，不免投來詫異一瞥。\n「嗯，我叫蘇乙，乙鳥的乙。」\n今天起，天工蘇氏的蘇乙不復存在，山外山只有蘇乙。"
         },
@@ -62873,7 +63369,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_18010403 = {
           ContentTC = "「我和第六軍團談妥了，下周就把她送過去。這孩子留在葛籣維爾家對我們沒有任何價值，不如送去那邊，說不定還能掙兩枚勳章。」\n「您在說什麼？！莫里斯，她只有十三歲，怎麼能去軍隊——您知道她身體弱，她會死在那裡！」\n「無所謂，軍團要的是她的魔法。讓她在軍隊鍛煉鍛煉，說不定身體就好了。這樣一來你也可以省點心，安心照顧我們的孩子。」\n「可是……！」\n——爭吵響徹客廳，菲娜躲在二樓的走廊拐角處偷偷聽著，不知所措地抱緊了白鳥玩偶。\n在發現自己能夠使用魔法之後，菲娜歡快地跑下閣樓，從背後環抱住母親，告訴她這個好消息。然而母親似乎並不為此感到高興——她滿面愁容，反複叮囑菲娜一定不能把這件事告訴其他人。\n菲娜心想，一定是因為自己還不夠強大，所以母親無法放心。於是菲娜一有機會就躲在房間裡偷偷地練習。沒有課本、沒有老師，她就把童話故事當成課本，把故事中的仙女當成老師……慢慢地，她學會了將童話中的「朋友們」邀請到現實中的魔法。\n一個母親和繼父不在的下午，菲娜看見年幼的弟弟在花園裡哭泣，僕人也不知去了哪裡。爸爸媽媽不在身邊，他一定非常不安吧，菲娜想。她猶豫了一會兒，還是鼓起勇氣走過去，伸出手，將孩童稚嫩的小手包裹起來。\n「噓。」菲娜向著手背輕輕吹了一口氣：「不要哭，我給你變一個禮物好不好？」\n待菲娜鬆開手的時候，幾隻蝴蝶便撲扇著翅膀從他們的掌心簌簌飛出，在光禿禿的冬日花園裡跳起輕盈的舞步。年幼的孩子好奇而笨拙地追著這些漂亮的小動物，破涕為笑。果然，魔法是可以帶來幸福的，菲娜心想。她看著弟弟的笑臉，全然沒有發覺身後僕人的幽冷目光。\n菲娜不理解僕人為什麼要將這件事報告給繼父，正如菲娜不理解為什麼世界上有一個叫做「軍團」的地方，會強行將擁有天賦的卡戎孩子從他們的家人身邊帶走。\n在繼父和母親激烈的爭吵和玻璃摔碎的脆響中，菲娜只聽明白了一件事：魔法，這份她為了保護母親而獲得的力量，現在要將她們分開了。\n為什麼事情會變成這樣？她問白鳥先生。\n——白鳥先生沒有回答，只是用圓溜溜的黑眼睛看著菲娜。\n如果白鳥先生的翅膀真的能夠飛翔，是不是就可以帶著媽媽和菲娜一起，離開這個傷心的地方？\n——白鳥先生沒有回答，只是用毛茸茸的大翅膀貼著菲娜。\n\n那個深夜，菲娜在睡夢中被母親搖醒。母親並沒有出聲，只有雨滴粗暴地拍打在閣樓的窗玻璃上。菲娜迷迷糊糊地睜開眼睛，發現母親換上了一身漆黑的斗篷。\n「媽媽，怎麼了？」她問，「我們要出門嗎？」\n「嗯。媽媽帶你去一個地方。」母親溫柔地把她拉起來，給她套上大衣，「去一個新家，像童話書裡的小木屋那樣。」\n「白鳥先生和我們一起去嗎？」菲娜問。\n母親愣了一下，猶豫著答道：「我們……不能帶太多東西。抱歉，菲娜。」\n看見母親臉上複雜的神情，菲娜終於意識到，這不是一次普通的出行，而是……「逃亡」。\n「那就讓白鳥先生留下陪弟弟妹妹玩吧！」菲娜裹起母親遞來的圍巾，打了一個結，「菲娜只要和媽媽在一起，就足夠了。」\n「好。」母親憐愛地摸了摸她的腦袋，「等我們到了新家，媽媽會努力工作賺錢，給菲娜帶回來更多的好朋友。不止白鳥先生，還有小狗、小馬、小蝴蝶……所有菲娜喜歡的朋友，媽媽都會把它們帶回家。」\n「嗯！」菲娜點點頭。她到門口，又折回，認真地給白鳥玩偶蓋好了被子，確保它的翅膀沒有露在外面受涼。\n「再見，白鳥先生。」她在白鳥玩偶的耳邊悄悄說道，「不用擔心我，因為媽媽會和菲娜在一起。白鳥先生，你也要照顧好自己哦。」\n她似乎看到白鳥先生眨眨眼睛，揮揮翅膀，「啾啾，小夜鶯，祝你一路平安！」\n菲娜踮起腳尖，跟著母親，悄無聲息地走下旋轉樓梯。最後一次，菲娜抬頭看向那盞水晶吊燈。一片昏暗之中，它泛著淡淡的金光，像睜開了無數雙金色的眼睛注視著她。\n打開門的瞬間，一道閃電劃破長空，冷雨撲面而來，激得菲娜縮了縮脖子。母親舉起了傘，在雨幕中撐開一片小小的安靜的天地，輕聲呼喚道：「我們走吧，菲娜。」\n這一聲呼喚讓暴雨、閃電和響雷都變得不足為懼。菲娜拉住母親的手，堅定地踏入了雨中。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_18010404",
+    MaxKey = "UI_CHAR_DATA_TEXT_32030403",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_18010404 = {
           ContentTC = "「菲娜，我回來嘍——」\n夜色漸沉，風雪中，奧特賽德抱著他從小攤販那裡精挑細選的打折食材，推開了畫著小鳥圖案的木門。\n這座簡陋狹小的房子，就是菲娜現在的家。\n這裡沒有漂亮的衣裙、沒有華貴的盤子、也沒有亮閃閃的黃金……但正因如此，她再不會擔心因為記不住苛刻的禮儀而被漂亮的衣裙絆倒，再不用吃下盛在華貴的盤子裡的冰冷剩飯，也再不必害怕被黃金製成的精美手杖打出一身的淤青。取而代之的，是用粗糙的破布精心縫製的花邊，用缺了口的木碗裝著的熱氣騰騰的濃湯，還有用廢棄的玻璃製成的玲瓏剔透的小夜燈。\n奧特賽德身上的雪化成了水珠，他拿毛巾胡亂擦了擦，便走向灶台開始準備晚餐。不一會兒，灶台處飄起了誘人的香味。菲娜合上畫到一半的繪本，小心地放在膝上，把桌子讓給奧特賽德端來的濃湯——\n這本是一個再尋常不過的夜晚，直到那扇破舊的木門被粗暴地叩響。穿著華貴衣服的紳士站在門外，看到那根熟悉的黃金手杖，菲娜手中的刀叉「叮」地一下跌落，膝上的繪本和畫筆也散落一地。\n「奧特賽德先生是嗎？」紳士彬彬有禮地摘下禮帽，「我是莫里斯·葛籣維爾。感謝這些天您收留了塞拉菲娜，我走失的女兒。我來帶她回家。」\n\n奧特賽德回過頭，看到菲娜躲在牆角，瑟縮成嬰兒一樣小小的一團。她顫抖著抬起頭，眼睛溢滿了驚恐的淚水——於是。奧特賽德知道了自己的答案。\n他向前一步，擋在女孩身前，「請你離開。她是我的妹妹，不是你女兒。」\n「也許您誤解了什麼，先生。」紳士嘴角揚了起來，眼神卻愈發森冷，「她是誰，一個低賤的卡戎之民說了可不算。」他從大衣口袋裡掏出一把手槍，黑洞洞的槍口對準奧特賽德：「也許您聽過我的名字——我最討厭無聊的討價還價。放輕鬆，別怕。只要您明白自己的立場，我不會追究您的不敬，還會付給您一筆可觀的報酬，作為您這些天照顧我女兒的獎賞。」\n紳士又望向牆角的菲娜，「乖女兒，不要任性——把媽媽給你的盒子還給爸爸，然後跟我回家。」\n他們都沒有回答。或許對於這場獨角戲已經不耐煩，紳士提高了嗓音，把槍抵上奧特賽德的額頭，「不要消耗我的耐心。我數到十，如果你們不接受這場談判，我就不得不動用一些不太體面的手段了。」\n\n「十。」\n菲娜注視著那把手槍。她想起半個月前的那場雨夜，就是這把槍奪走了母親的生命。子彈本是射向菲娜的，但母親用血肉之軀擋住了那顆子彈。她倒在地上，彈孔裡汩汩流出鮮血，像雨泊中暈開的紅花。\n她一直重複著一句話：「菲娜，快跑，不要回頭。」\n\n「九。」\n菲娜看向奧特賽德。他的手背在身後，手指悄悄觸到了匕首的刀柄。但他微微顫抖著。即使是深居簡出的菲娜也從僕人口中聽說過，如果卡戎之民對人類動用暴力，會遭遇怎樣的下場。\n\n「八。」\n菲娜想起那個雨夜。她竭盡全力地奔跑，繼父和家僕們的腳步在身後窮追不捨。她呼喚出童話故事裡的白鳥先生，短暫地擋住了他們的路。可當她重重地喘著氣，終於以為自己得救的時候，腳下卻突然一滑。\n在一片漆黑中，她能感受到和雨一樣冰冷的湍急水流，它們簇擁著她，向一個比雨夜更加幽深的地方去了。她拼命掙扎，卻只能摸到一些碎木板，尚不足以支撐她的體重，讓她漂浮起來；她還摸到腐爛的蔬菜，鋒利的魚骨，以及魚骨上濕滑黏膩的液體。最終，她已經無力抓住什麼，只能任由流水裹挾著自己，沖刷到未知的地方。\n\n「七。」\n菲娜想起那個雨夜。「我也要和爸爸、媽媽一起，到另一個國度去了。」菲娜這樣想，她覺得很多東西正在慢慢從自己身軀中抽離——意識、記憶、以及生命本身。「媽媽。」她呼喊著，聲音愈發微弱，「媽媽。」\n也許是她的呼喊抵達了仙境。她似乎聽到腳步聲在她身邊停下了，一雙手溫柔地抱起了她，帶著她離開了那片黑暗。那一定是媽媽，她想。她終於沉沉睡去。\n\n「六。」\n菲娜想起一個清晨。她終於從睡夢中醒轉，發現自己整躺在一個陌生的小屋子。房間很小，比她住的閣樓房間還要小；床很硬，比僕人們的床還要硬。但一縷陽光自破了一個小洞的屋頂偷偷鑽了進來，細小的灰塵在那束陽光中歡快地舞動，最終落在一個人背上。她不認識那人，卻並不害怕。因為她想起很小很小的時候，在她還擁有「家」的時候，她在睡夢中醒來，也常看到母親這樣忙碌著，腳步輕盈。\n「媽媽。」她用嘶啞的喉嚨對著那個背影輕聲喊，「媽媽。」\n\n「五。」\n菲娜想起自己朝著奧特賽德喊出「媽媽」的時候，他抱起雙臂，臉上寫滿了困惑：「要喊也是喊『爸爸』吧？哦不行，我還沒那麼老……你還是喊我『哥哥』比較好。」\n但她的腦袋昏昏沉沉，還是沒能快一些改口。「媽媽。」她依舊這樣喃喃。於是奧特賽德搖了搖頭，不情願地歎了口氣：「算了，愛喊什麼就喊什麼吧。」\n\n「四。」\n菲娜的手在身邊摩挲著。自打跌進下水道受了重傷，她小小的魔力還未能恢復。她只能努力摸索，看看有沒有什麼工具，能幫上自己一點忙。\n突然，她的手觸碰到了一個硬硬的、冰涼的物品——她想起了，那也是一把手槍，奧特賽德的手槍。\n\n「三。」\n菲娜想起自己剛剛在這個家住下時，奧特賽德還不知道怎麼照顧小孩子。她總想起母親，眼淚怎麼也止不住。奧特賽德急得將自己的頭髮抓了又抓，突然恍然大悟，打了個響指，從櫃子裡翻出一把槍。他把子彈一枚枚取出來，把槍殼丟給自己，「這個給你，很好玩的，我小時候超愛玩。」\n回憶起就是這種叫做「槍」的東西奪走了母親的生命，菲娜哭得更凶了。\n\n「二。」\n菲娜想起當自己把槍丟掉的時候，奧特賽德陷入了沉默。但最終，他還是把槍撿了回來，交到了自己手裡。他思索了一會兒，終於開口，語氣嚴肅但溫柔。\n「不要怕，我會教你馴服這把槍。」他說，「它能奪走一條生命。但它也是唯一能保護自己，保護你重視的人的東西。」\n\n「一。」\n菲娜想起那場屬於她的小小生日會。菲娜用白鳥玩偶的翅膀裹住母親。\n「菲娜會保護媽媽。」\n\n「零。」\n白鳥玩偶的羽毛如大雪般落下，遮蔽了她的視線。\n\n「砰——」\n槍聲響起。\n莫里斯·葛籣維爾重重仰面倒下去，發出重物墜地的悶響。不可置信的錯愕表情凝固在他的臉上，一把匕首貫穿了他的心臟，又有一枚子彈擊中了他的胸膛。\n「啪嗒。」硝煙未散的槍從菲娜手中落下。「奧特賽德，」她仰起頭，甜美而哀傷的笑容在她的臉上綻開，「現在，我們都是『壞巫師』了，對嗎？」"
         },
@@ -63389,15 +63893,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_32020204 = {
           ContentTC = "在那片無主之地，沒有人不想成為「家長」。\n皺皺眉頭便會有下屬戰戰兢兢詢問緣由，寥寥數語就可以安排人的生死，像是一家之長一樣去規劃無主之地的運轉邏輯，這便是當地幫派的首腦，家長。\n而卡蜜拉的父親，便是一名家長。\n當然，沒有人生下來就是家長，卡蜜拉的父親也不例外。這位家長在年輕的時候也喜歡手持沉甸甸的槍械，沖在所有弟兄的最前面。\n同樣的，他也有屬於自己的浪漫故事，而這則浪漫故事的女主角，便是他當時的未婚妻，卡蜜拉的母親。\n何為少年？是熊熊燃燒的烈火；\n何為少女？是封凍愛欲的冰雪。\n原本像蜜糖一般甜美的愛情，卻最終變得苦澀如膽汁。\n在一次劍拔弩張的談判中，母親在名為愛情的藥劑的催動下，對侮辱了父親的仇敵扣下了扳機。\n積怨已久的兩個幫派之間，一場計劃之外的火併就此展開。雖然敵人最終在戰慄和悲鳴中安眠，但是父親的幫派的每一位成員也都失去了自己的好友，兄弟，母親，以及「家長」。\n於是，此時尚未出生的卡蜜拉的父親、新任的家長在手槍的硝煙尚未散盡之際，宣告了母親的命運——為了讓這場沒有人期待的勝利有一個結局，她必須離開。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_32020205",
-    MaxKey = "UI_CHAR_DATA_TEXT_53010204",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_32020205 = {
           ContentTC = "傑夫·伊森是一個信差。冰湖城的人們總說，他是最可靠的信差。因為只有他願意常年穿行在雪原之上，在寒冷的冰湖城和更寒冷的「無主之地」間送信。雪原的路這樣冷，穢獸又這樣多，即使對一位卡戎之民來說，這也是十足的苦差事。\n每次傑夫跨越雪原，將「那邊」的信件帶到冰湖城來時，霧區的人們便奔走相告著「傑夫又來了」的訊息，不一會兒就圍了好幾圈。他總被笑聲、哭聲和嘆息聲包圍著。有人終於得知偷渡去的親人已平安抵達、成功安家，狂喜地轉了一圈又一圈；有人得知親朋在幫派鬥爭中不幸殞命，發出痛苦的悲鳴；而更多的則是「沒有訊息」的嘆息。\n而如今，傑夫·伊森已經不需要聽這些聲音了。當了二十年信差，他終於攢夠了一筆錢，這筆錢足以讓他全家人乘坐特快列車前往南方定居。他再也不需要駕駛著那輛破馬車奔行在雪原上了。\n而在傑夫二十年的信差生涯裡，最大的一筆收入來自一位「無主之地」的貴婦人——她舉手投足都像極了一位操縱著他人生死的「家長」。貴婦人將沉甸甸的金幣袋子塞在傑夫手裡，告訴這位信差，她希望懲罰一下不忠的丈夫——傑夫只需要把她丈夫和一個住在冰湖城、叫做伯莎的女人托他送的所有信件都交到自己手上，再把自己準備好的信件分別送給二人就可以了。而他得到的報酬，足以讓他少做十年信差。\n從這些人的話語和神色中，傑夫·伊森多少猜到發生了什麼。他也曾睡在馬車裡徹夜難眠，猶豫是否要將真相告知那對苦命的舊情人——可那夜下了那麼大的雪，積雪壓壞了馬車棚，他一邊咒罵著該死的雪，盤算著還能不能平安抵達冰湖城，一邊盤算著修馬車的費用。最後他想起冰湖城的妻子和女兒，不知道她們現在是否在熟睡，她們是否會和自己一樣冷得無法安眠。\n最後他還是選擇保守秘密——是的，兩頭騙的是那個壞心眼的貴婦人，而她的丈夫同樣對她不忠。瘋癲的伯莎也時常打罵她可憐的女兒，他們三個沒有一個好東西！而他傑夫·伊森有什麼錯呢？他只是一介庸人，一個普通的信差。除了送信，他什麼都做不到，也無需去做。\n\n「親愛的，」妻子環抱住傑夫的腰，凝望著他，「我們要去的地方，是一個很暖和的地方是嗎？」\n不知為何，看著妻子平靜而渴望的笑臉，他的腦海中突然閃過那個叫做伯莎的瘋女人——她多年前就已經死了。傑夫的身體猛地顫抖了一下，像是打了一個寒顫。妻子擔憂地看著他。\n信差拍拍妻子的肩膀，握緊了手中的車票。車票的起點處印著：冰湖城，百花車站，極光號。\n「是的。從今以後，你和我，和我們的女兒，我們再也不會冷了。」他說。他仿佛看到了遠方，和暖的陽光照射下來，百花盛開。"
         },
@@ -63481,7 +63977,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_32030403 = {
           ContentTC = "從人墮為野獸只需要一個冬天——這一點，卡嘉已經見過了——可從野獸變成人，又需要多久呢？卡嘉不知道。但自從遇見了那個卡戎工程師後，她就開始了永無止境的嘗試。\n第一次，她給自己制定了細緻的計劃，縮在「家裡」將那本《機械工程入門》翻得幾乎掉頁。她要製作出世界上最偉大的機械，這些機械可以源源不斷地生產食物、產出月髓液，還可以炸飛欺負她的人……\n「快跑吧，治安署的條子來了！」同伴提醒她。於是還沉浸在美夢裡的卡嘉不得不甩了書開始奔逃，又不得不在治安署的高牆裡假情假意地懺悔。直到卡嘉終於被釋放，再次回到自己的「家」，才發現那本珍藏的書被撕成了兩半。誰幹的呢？卡嘉一點頭緒也沒有。誰都有可能——每個人都在嘲笑她，說她是妄想做天鵝的蠢鴨子。曾經她不以為然，可現在她看清了：精湛的手藝毫無用處，她還要更多。\n第二次，十六歲的卡嘉去參加海伯利亞軍事學院的入學選拔。她特意換上最乾淨的衣服，把脊背挺得筆直，就像那些有著漂亮脖頸的小姐一樣。那一天格外晴朗，耀眼的陽光讓她有那麼一瞬間，產生了自己真的是個體面人的幻覺。\n「那邊那個粉頭髮的卡戎，從隊伍裡滾出來。」\n「士兵先生！」她試圖抗辯，「就算是卡戎之民，也有為帝國效命的機會——」\n「效命？你？你是不是忘了，三年前就是你這個賤坯子偷了我的錢，還把爐灰澆在我頭上！」\n她體面的幻覺沒有持續太久。五大三粗的士兵粗暴地揪住她的頭髮，將她按在地上一頓毒打。乾淨的衣服很快便骯髒不堪。「賤民」和「罪犯」的咒罵聲此起彼伏，還有一個人站在一旁宣讀她曾在治安署留下過的斑斑劣跡：行騙、偷竊、敲詐……卡嘉已經記不清自己後來是怎麼離開的了。她只記得自己把衣服脫下來洗了又洗，可塵土和污血滲進布料裡怎麼也洗不乾淨，就像一旦沾上就再難掙脫的案底。她終於明白，自己需要的不只是衣服，她還要更多。\n第三次，十七歲的卡嘉終於找到了訣竅。她花光這些年偷騙來的全部積蓄，從黑市商人那裡買來了一枚「桂冠卡戎」的徽章，並造了一張假通行證。不知是黑市的造假能力太過優秀，還是卡嘉的騙術太過嫻熟，她竟然幸運地騙過了工程煉金院的審查，在選拔中脫穎而出。她穿過街巷時，一聲聲「女士」從平民們口中傳來；笑臉和逢迎絡繹不絕。原來成為人要這樣久，久到春去秋來過了好幾遭；而要成為人也這樣快，只要披好了人皮，一夜之間便能天翻地覆。卡嘉享受著這一切——她要一直風光，一直高高在上。所以當她在工程院的頂頭上司，出身卡戎之民的工程師克拉拉·布倫特發出應當專注於技術本身的勸誡時，卡嘉嗤之以鼻。\n「你所謂的『技術』在身份面前根本不值一提。」卡嘉不屑地把玩著一枚銀幣，「承認吧，如果我不是桂冠卡戎，你會讓我通過煉金院的選拔嗎？」\n「我會的。因為你在測驗中完成得那樣出色。」克拉拉很認真地看著她，「並且，我早就知道你不是什麼桂冠卡戎。」\n「還記得嗎？」她柔和地笑了，「我們見過面的，那時我送了你一本書——《機械工程入門》。」\n"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_32030404",
+    MaxKey = "UI_CHAR_DATA_TEXT_54010402",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_32030404 = {
           ContentTC = "在工程煉金院裡，卡嘉最喜歡做的事有兩件，一件是研究機械，還有一件是研究自己的頂頭上司克拉拉·布倫特。她翻出了這位向她傾囊相授的老師的手稿，在後面的空白頁裡新開了一欄，叫做「老太婆觀察日記」。\n「六月三日，老太婆被扣了三分之一的薪水，因為她忘了給那位大人的侄子做玩具模型。」\n「八月十四日，新的晉升名單出來了，沒有老太婆。列奧那個廢物的名字倒是在上面。」\n「十一月二十一日，我問老太婆鍋爐裡的燃料什麼時候能補充，她說過幾天。開玩笑，分明是我們實驗室的經費被剋扣了，老太婆還什麼都不說。」\n「十一月二十六日，鍋爐裡的燃料終於補足了，實驗繼續……看到了她的欠條，居然借錢來補經費的窟窿嗎，腦子和鍋爐一起燒壞掉了吧……」\n卡嘉知道自己寫的東西會被克拉拉看到，不過沒關係，自己就是寫給她看的。十二月的一天，卡嘉在觀察日記裡看到了克拉拉的批註：來辦公室找我一下。\n卡嘉去到時，克拉拉正坐在桌前，桌上平鋪著一張巨大的設計圖。卡嘉在手稿裡見過這個設計的雛形，是一種挖掘礦石的外骨骼裝置。她不明所以地在克拉拉對面坐下。\n「卡嘉，我覺得你最近的心思沒有放在機械上。」克拉拉說，「你和那些官員走得太近，往來太頻繁了。茶會、沙龍……你每週都要去好幾趟，但是你負責的那個新型月髓引擎的進展還不太理想。」\n「那難道像你一樣，悶頭在實驗室裡，就能出成果？」卡嘉說，「醒醒吧，那些老爺們給你下的絆子還少嗎？他們搶了你多少成果，難道你……」\n「卡嘉，創造的意義從不在於個人名利。我們要做的，是用機械把人從勞作中解放出來。」\n「這是我新設計的挖掘月石用的外骨骼。你看，這三個輔助結構能把壓力分散，再加上這裡的減震裝置，可以極大程度上保護其中的操作者。這項技術一旦投入使用，人們有了工具輔助，就不用再以血肉之軀承受採礦的艱辛，帝國的採礦效率也能得到極大提升。」\n「只要我們能發明更多、更多這樣的技術，最終所有人就都可以衣食無憂。」\n那是一個平平無奇的午後，窗外的風吹動了帝國的旌旗。卡嘉在克拉拉平緩悠長的語調中走神了，她的目光越過窗棱，她看到群山中，一輛火車呼嘯而過。它搭載著最新的月髓引擎，載著人們的笑語歡聲，奔向名叫「未來」的遠方。\n——那幅圖景真的會實現嗎？僅僅靠著機械的力量，能夠帶來這樣大的變革嗎？\n「想什麼呢。」克拉拉輕輕捏了下她的手臂，「圖紙也給你一份，你有空也可以一起看看還能不能改進。」\n卡嘉回過神來，收起了桌上的圖紙：「知道了，老太婆。」\n她一點兒也不相信克拉拉所描述的美好未來能實現。人都是壞的，只是有的人壞得少一些，有的人壞得多一些。可是……卡嘉忘不掉克拉拉的眼睛，她從沒見過那樣充滿希冀的，閃著光的眼神。\n那便試試吧，或許會好呢？就算……就算沒有作用，反正這個世界也爛透了，還能再壞到哪裡去呢。\n"
         },
@@ -63997,15 +64501,7 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_53010204 = {
           ContentTC = "在修普諾斯之家的其他住客眼裡，賽琪無疑是一個異類。他們是一群還未茁壯成長就已經奔向墳墓的人，沒有未來，亦沒有希望，只需要等待恩里克賜予他們慈悲就好。可賽琪不一樣，她總是向每個人露出微笑，好像她的未來還很長很長。她用自己的笑容在這座冰冷建築的牆壁上鑿出了一個分明的缺口，陽光從中照進來，讓那些習慣了黑暗的少年少女們猛地睜開雙眼，感受到了生命真實的刺痛。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_53010205",
-    MaxKey = "UI_CMName_Name_HeitaoPhantom",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_53010205 = {
           ContentTC = "那個笑容明媚的少女，最終變成了白紙黑字的報告上一個冷冰冰的條目。\n「……巨型穢獸，雌性。推斷曾為穢蝕者，具體身份仍在調查中……11月21日夜於淚湖區域被擊斃，未造成人員傷亡。」"
         },
@@ -64089,7 +64585,15 @@ local Data = {
         },
         UI_CHAR_DATA_TEXT_54010402 = {
           ContentTC = "皇家煉金院坐落在皇都迪斯瑪尼亞七座山丘裡最高的那一座上。自最高處的塔樓向下望，絮語河如一道割開晦明的晨昏線將城市切成兩半，一半是白磚的老城，一半是黑鐵的新城；而人們則變得那樣微小，像一隻隻忙碌著搬運米粒的蟲蟻。這是皇家煉金院的煉金術師們每日所見之景，也是大多數人理解世界的方式 —— 偉大的煉金術師是繁榮國度的締造者，也理所當然地是居高臨下的俯視者。\n而彼時彼刻，皇家佩劍煉金院的禮堂裡，西比爾・梅森正俯視著煉金術師們。這是佩劍煉金院下屬大學 —— 阿佐特學院的入學典禮，慣常的新生演說環節。西比爾・梅森百無聊賴地打起哈欠，她清楚這座禮堂和觥籌交錯的舞池並無太多區別，那些或古板或浮誇的演說，也無非是另一種社交籌碼。她不需要仔細聽就知道這些學生會說些什麼：最常見也是最不會出錯的一種演講便是訴說對海伯利亞的忠誠，發誓將為皇帝的榮耀獻出一切；而如今最受歡迎的說辭則是把自己包裝成一個瘋狂的研究員，侃侃而談自己對那些「生命奧秘」的熱愛（通常是關於穢獸、卡戎人和各種奇異生物的奧秘），語氣和表情通常越浮誇、越古怪、越像一個瘋子越好，這樣演說者便能因為足夠時髦和特立獨行而收穫更多掌聲。\n上一個新生的浮誇演說結束了。學生們熱烈地鼓掌，西比爾只能隱約聽到下一個演說者的名字，似乎叫達芙涅・塞什麼什麼，隨之一個清瘦的女生走上演講台。在一群打扮得儘可能讓自己看起來更像怪人的學生裡，這個只穿了白衫黑裙套裝的女生看起來如此不起眼。\n女生開始了演講，她的聲音比其他學生聽起來更加稚嫩一些。西比爾突然想起自己曾經聽到過這個名字 —— 在自己曾經的老師弗拉梅女士那裡。那時弗拉梅曾指著一篇文章對她說，這個叫達芙涅・塞奧多爾的女生很聰明，和當年的西比爾一樣聰明。雖然只有 15 歲，但她在未來一定能成為一位優秀的煉金術師。\n但是聰明又如何呢？海伯利亞的煉金院從不缺天才。西比爾繼續百無聊賴地翻著手裡的書。演講快要結束了，女生已經在開始最後的致辭。\n「所以，請讓我以我真正的理想作結：煉金術是為人類帶來幸福的學問，這便是我如今站在這兒的理由。」\n台下僅有寥寥的鼓掌，甚至夾雜著零星的笑聲和噓聲。西比爾放下書，她知道，這是一個逐漸變得庸俗的時代，人們開始恥於談論理想與夢。尤其是在煉金院這個以瘋狂和冷血為時尚的地方，達芙涅的言辭無異於在對所有人宣告，自己是一個跟不上時代的老古董，或者一個根本不懂「現實」的幼稚鬼。\n新生們嘲笑着，但笑容卻漸漸僵在臉上。因為他們聽到主席台上響起清脆的掌聲，鼓掌的人正是軍團的高級軍官、學院的榮譽院長西比爾・梅森 —— 那個他們既不屑她的血脈，又不得不服從於她權力的桂冠卡戎。於是，他們不得不硬著頭皮，跟著西比爾鼓起掌來。\n演講台上的達芙涅轉過臉來注視著帶頭鼓掌的西比爾。一束燈光剛好打在女生的臉龐，讓西比爾只能看到光暈中的輪廓。那張臉是什麼表情呢？微笑嗎？疑惑嗎？感謝嗎？又或者和她剛才的話語一樣溫和而堅定？\n不過，那時的西比爾並不關注這些。那時她只是萌生出帶著一絲惡意的玩味 —— 佩劍煉金院已經很久未見這樣懷抱著古老而天真理想的家伙。而她想知道的不過是，當佩劍煉金院那層漂亮的鍍金被磨去，露出森然的血肉與骨骼時，這個叫做達芙涅・塞奧多爾的女孩，她的「理想」又能存在多久。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_54010403",
+    MaxKey = "UI_CMName_Name_ZhongRen",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_54010403 = {
           ContentTC = "達芙涅漠然地交出背包，接受士兵的搜身，又穿過兩道厚重的門。據說這種門是用強力磁體製造而成，足夠使任何金屬兵刃槍械無所遁形，從而保護門裡的軍團高官躲過大部分暗殺。然而，當達芙涅走入最後一扇門後，她有些許驚訝 —— 與繁瑣的安保流程相比，這座屬於西比爾・梅森的私宅內部竟然如此簡單，甚至已經到了簡陋的地步。牆面是粗礪的石灰色，沒有任何畫框或裝飾；一張寬大的餐桌和幾把靠背椅便是僅存的家具，那些椅子質地堅實，棱角分明，毫無雕飾，線條粗獷得如同兵營的裝備；它們唯一的作用便是承託身體的重量。\n「你來了，達芙涅。」西比爾的聲音隔著一道走廊悶悶地傳來，「我在廚房，進來吧。」\n達芙涅應了一聲，便走過去。她的步履有些拘謹，她不知道這位身居高位的師姐為何特意邀請自己來她的私宅。\n廚房和會客室是同樣毫無修飾的灰白，在這片灰白中格外顯眼的，是紫髮女人手裡的鮮紅石榴。女人手裡的刀尖劃過石榴堅硬而光滑的表皮。\n「你早來了十五分鐘。我還沒有準備好招待。」西比爾專心剝開石榴的外殼，露出飽滿的籽粒，「我不喜歡僱僕人，所以這裡的一切都是我自己來。」\n「讓您費心了。」達芙涅的雙手絞在一起，「也許…… 也許您會需要我幫 ——」\n\n「叮鈴鈴 ——」\n電話聲打斷了達芙涅的詢問。「達芙涅，」西比爾開始把石榴的籽粒剝進白色瓷盤，「接電話。」她似乎並不忌諱達芙涅在場，「你拿著聽筒，靠過來。」\n達芙涅小心翼翼地拿起聽筒，放在西比爾耳邊。聽筒裡傳來聲音，是一個青年男聲，達芙涅可以明晰地聽到。\n「西比爾大人，是關於那兩個神棄者同盟的間諜。」電話那頭的男人說，「已經拷問了四天，他們依舊不肯說出他們的共謀。但他們已經要不行了。」\n「對很多人來說，肉體的疼痛並無意義。你不夠成熟，你該刺痛的不是他們最堅硬的部分，而是最柔軟的部分。」\n飽滿的石榴籽應聲而落，簌簌地跌入盤中，歡快地彈跳著，碰撞出微弱的叮咚聲。西比爾眼也沒抬，「我記得那兩人是一對兄弟。」\n「我們已經拿他們的命威脅過彼此，但他們依舊沒鬆口。或許他們原本就已約定赴死。」\n「不，你並沒有真正理解什麼是『最柔軟的部分』。」西比爾說。\n她把瑩白的石榴籽倒進細密的銅絲網篩，又把網篩架在另一隻更深的玻璃壺上。隨後便是擠壓，緩慢而堅決地按壓、揉搓、碾磨。她的五指收攏，再收攏，直到指節發白。鮮紅的石榴汁液開始汩汩地滲出，穿過網眼，連成一線。\n「不要用死亡去威脅，用希望去引誘。告訴他們，說出情報的那人會死，但他的兄弟卻能活。」\n電話那頭應了聲是，便掛了電話，網篩裡的石榴籽也變得蒼白、乾癟。西比爾將小半壺石榴汁分成兩杯。達芙涅握著聽筒的手還僵在半空，額頭沁出細密的汗珠。她們一前一後走向會客室。\n「達芙涅，你想知道那對兄弟的下場，對嗎？」西比爾把一杯石榴汁遞給達芙涅，「那你便留在這裡，見證他們的結局吧。」\n達芙涅遲疑了一下，咬咬嘴唇，點點頭。她故作鎮定地搖晃著玻璃杯，凝視那一杯殷紅。石榴是她喜歡的植物，她兒時總會和父母一起在石榴園散步。但如今這熟悉的鮮紅汁液卻讓她生出一絲憂懼來。\n\n時鐘的分針撥動了一圈半，電話再度響起，還是剛才的年輕男人。「兩人中的兄長招供了和他聯絡的內線，我們已經即刻去抓捕。按照承諾，我們放過了弟弟，甚至交還了他的配槍。」\n達芙涅鬆了一口氣，但幾秒鐘後她的微笑僵在了臉上。\n「弟弟無論如何也無法接受哥哥用寶貴的秘密換取他的生命。他出了監獄，便一槍打穿了自己的腦袋。」男人說。\n「啊，那真是可惜了，這樣一個鋼鐵般意志的年輕人。」西比爾並不可惜地說。她看著達芙涅，似笑非笑。\n「您從一開始就預判到他們會落得如此結局，所以您沒有半分意外。您今天讓我來這兒，也是為了讓我聽這個。」達芙涅嘴唇乾澀，她盡力讓自己的聲音抖得沒有那麼劇烈，「是…… 是塞拉斯院長他讓您勸說我，勸說我應當以何種方式效忠我們的帝國，對嗎？」\n「塞拉斯的控訴並不值得我花時間親自處理。達芙涅，我只是為了告訴『你』，在軍團也好，煉金院也好，要如何生存下去。」西比爾說，「你的共情心應該維持在一個恰如其分的程度。它們足以讓你對敵人的軟肋足夠敏感，又不至於多度泛濫而令你一事無成。」\n「達芙涅，過多的共情心不止會令你一事無成，還會令你陷入更多不幸。」\n達芙涅已經不太記得那天她是如何強顏謝過師姐的好意，又是怎樣飛也似地逃離了那座高大的灰白宅邸。她只記得那兩杯石榴汁，西比爾那杯早已一飲而盡，而自己那杯則一口未動。她時而夢到那杯中之物 —— 那是石榴的顏色，生命的顏色 —— 它們從杯口溢出來，越來越多，匯成殷紅的河，將她緩緩吞沒。"
         },
@@ -64457,15 +64961,7 @@ local Data = {
         },
         UI_CMName_Name_HeitaoPhantom = {
           ContentTC = "貝蕾的幻影"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMName_Name_HuanzhePhantom",
-    MaxKey = "UI_CMNpc_Name_HengSheng",
-    Loader = function()
-      return {
+        },
         UI_CMName_Name_HuanzhePhantom = {
           ContentTC = "患者幻影"
         },
@@ -64531,7 +65027,15 @@ local Data = {
         UI_CMName_Name_ZhongNianNan = {
           ContentTC = "中年男子"
         },
-        UI_CMName_Name_ZhongRen = {ContentTC = "眾人"},
+        UI_CMName_Name_ZhongRen = {ContentTC = "眾人"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMName_Name_ZhuYing",
+    MaxKey = "UI_CMNpc_Name_KeLuoGe",
+    Loader = function()
+      return {
         UI_CMName_Name_ZhuYing = {ContentTC = "燭陰"},
         UI_CMNpc_CheckStele = {
           ContentTC = "查看石碑"
@@ -64867,15 +65371,7 @@ local Data = {
           ContentTC = "合唱的人群"
         },
         UI_CMNpc_Name_Heerluo = {ContentTC = "荷爾洛"},
-        UI_CMNpc_Name_HengSheng = {ContentTC = "橫生"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMNpc_Name_HengSheng2",
-    MaxKey = "UI_COIN_LIMITTIME23",
-    Loader = function()
-      return {
+        UI_CMNpc_Name_HengSheng = {ContentTC = "橫生"},
         UI_CMNpc_Name_HengSheng2 = {ContentTC = "哼生"},
         UI_CMNpc_Name_Hesite = {ContentTC = "赫斯特"},
         UI_CMNpc_Name_Holy = {ContentTC = "霍莉"},
@@ -64931,7 +65427,15 @@ local Data = {
         },
         UI_CMNpc_Name_Kaiselin = {ContentTC = "凱瑟琳"},
         UI_CMNpc_Name_Kate = {ContentTC = "卡特"},
-        UI_CMNpc_Name_KeLuoGe = {ContentTC = "克羅格"},
+        UI_CMNpc_Name_KeLuoGe = {ContentTC = "克羅格"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Name_Kelao",
+    MaxKey = "UI_COMMONPOP_TEXT_100016",
+    Loader = function()
+      return {
         UI_CMNpc_Name_Kelao = {
           ContentTC = "克勞迪婭"
         },
@@ -65249,15 +65753,7 @@ local Data = {
         },
         UI_COIN_LIMITTIME23 = {
           ContentTC = "第2/3輪 本輪次金幣消失時間剩餘："
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_COIN_LIMITTIME26",
-    MaxKey = "UI_CONTINUOUSINTERACTIVE_100",
-    Loader = function()
-      return {
+        },
         UI_COIN_LIMITTIME26 = {
           ContentTC = "第2/6輪 本輪次金幣消失時間剩餘："
         },
@@ -65339,7 +65835,15 @@ local Data = {
         },
         UI_COMMONPOP_TEXT_100016 = {
           ContentTC = "商品已下架，請返回商店"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_COMMONPOP_TEXT_100018",
+    MaxKey = "UI_CTL_CloseTips",
+    Loader = function()
+      return {
         UI_COMMONPOP_TEXT_100018 = {
           ContentTC = "確定要花費%s×%d加速鑄造嗎？"
         },
@@ -65823,15 +66327,7 @@ local Data = {
         UI_CONFIRM_SITDOWN = {ContentTC = "坐下"},
         UI_CONTINUOUSINTERACTIVE_100 = {
           ContentTC = "長按以操作裝置"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CONTINUOUSINTERACTIVE_101",
-    MaxKey = "UI_ChangeBGM_Toast_Reset",
-    Loader = function()
-      return {
+        },
         UI_CONTINUOUSINTERACTIVE_101 = {
           ContentTC = "拉開帷幕"
         },
@@ -65907,7 +66403,15 @@ local Data = {
         },
         UI_CTL_CloseTips = {
           ContentTC = "關閉提示"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CTL_Commentary",
+    MaxKey = "UI_CharArchive_MainProgress",
+    Loader = function()
+      return {
         UI_CTL_Commentary = {
           ContentTC = "顯示/隱藏解說"
         },
@@ -66305,15 +66809,7 @@ local Data = {
         },
         UI_ChangeBGM_Toast_Reset = {
           ContentTC = "已恢復為默認音樂"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ChangeBGM_Using",
-    MaxKey = "UI_Chat_Imagine76",
-    Loader = function()
-      return {
+        },
         UI_ChangeBGM_Using = {ContentTC = "使用中"},
         UI_Change_Character = {
           ContentTC = "切換角色"
@@ -66359,7 +66855,15 @@ local Data = {
         },
         UI_CharArchive_MainProgress = {
           ContentTC = "角色總收集"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CharArchive_SubProgress",
+    MaxKey = "UI_Chat_ImagineGroup3",
+    Loader = function()
+      return {
         UI_CharArchive_SubProgress = {
           ContentTC = "%s角色收集"
         },
@@ -66653,15 +67157,7 @@ local Data = {
         UI_Chat_Imagine73 = {ContentTC = "分析"},
         UI_Chat_Imagine74 = {ContentTC = "看透"},
         UI_Chat_Imagine75 = {ContentTC = "沒電了"},
-        UI_Chat_Imagine76 = {ContentTC = "有了"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Chat_Imagine77",
-    MaxKey = "UI_ClueName_120216",
-    Loader = function()
-      return {
+        UI_Chat_Imagine76 = {ContentTC = "有了"},
         UI_Chat_Imagine77 = {
           ContentTC = "不好意思"
         },
@@ -66701,7 +67197,15 @@ local Data = {
         },
         UI_Chat_ImagineGroup3 = {
           ContentTC = "角色表情包"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Chat_InDungeon",
+    MaxKey = "UI_CommonPopup_CopyAccount_ContentConfirm_Tips",
+    Loader = function()
+      return {
         UI_Chat_InDungeon = {ContentTC = "副本內"},
         UI_Chat_InSpecialQuest = {
           ContentTC = "特殊任務中"
@@ -67187,15 +67691,7 @@ local Data = {
         },
         UI_ClueName_120216 = {
           ContentTC = "「倒吊人」伊薩克"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ClueName_120217",
-    MaxKey = "UI_DNASeasonEquipBaseName_1002",
-    Loader = function()
-      return {
+        },
         UI_ClueName_120217 = {
           ContentTC = "「塔」安比修"
         },
@@ -67277,7 +67773,15 @@ local Data = {
         },
         UI_CommonPopup_CopyAccount_ContentConfirm_Tips = {
           ContentTC = "本彈窗僅出現一次，不進行複製本次測試將創建新角色進行遊玩"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CommonPopup_ResetLayout_Content",
+    MaxKey = "UI_DNASeasonEquipBaseName_1030",
+    Loader = function()
+      return {
         UI_CommonPopup_ResetLayout_Content = {
           ContentTC = "確定要重置自定義布局？"
         },
@@ -67711,15 +68215,7 @@ local Data = {
         },
         UI_DNASeasonEquipBaseName_1002 = {
           ContentTC = "海霧頭盔"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DNASeasonEquipBaseName_1003",
-    MaxKey = "UI_DUNGEON_AUTOCHESS_21",
-    Loader = function()
-      return {
+        },
         UI_DNASeasonEquipBaseName_1003 = {
           ContentTC = "海妖頭盔"
         },
@@ -67803,7 +68299,15 @@ local Data = {
         },
         UI_DNASeasonEquipBaseName_1030 = {
           ContentTC = "海妖紋飾"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DNASeasonEquipBaseName_1031",
+    MaxKey = "UI_DUNGEON_AUTOCHESS_23",
+    Loader = function()
+      return {
         UI_DNASeasonEquipBaseName_1031 = {
           ContentTC = "海蝕典籍"
         },
@@ -67910,9 +68414,44 @@ local Data = {
         UI_DNASeasonEquipName_SP1029 = {
           ContentTC = "奇妙占卜戒指"
         },
+        UI_DNASeasonEquipName_SP110003 = {
+          ContentTC = "水霧增壓護額"
+        },
+        UI_DNASeasonEquipName_SP120003 = {
+          ContentTC = "星落梯雲戰甲"
+        },
+        UI_DNASeasonEquipName_SP140001 = {
+          ContentTC = "爆破天才戰靴"
+        },
+        UI_DNASeasonEquipName_SP160003 = {
+          ContentTC = "變奏樂章項鍊"
+        },
+        UI_DNASeasonEquipName_SP160004 = {
+          ContentTC = "爆破天才項鍊"
+        },
+        UI_DNASeasonEquipName_SP210002 = {
+          ContentTC = "淨化滌盪護符"
+        },
+        UI_DNASeasonEquipName_SP210003 = {
+          ContentTC = "激昂號令護符"
+        },
+        UI_DNASeasonEquip_CrossSeason = {
+          ContentTC = "活動已結束：無法打造或分解，售價為0"
+        },
+        UI_DNASeasonEquip_EmptyGroove = {ContentTC = "鑲孔"},
+        UI_DNASeasonEquip_Equip = {ContentTC = "裝備"},
         UI_DNASeasonEquip_EquipTypeName = {ContentTC = "裝備"},
+        UI_DNASeasonEquip_FilterToast = {
+          ContentTC = "篩選已應用"
+        },
         UI_DNASeasonEquip_Location_Bag = {ContentTC = "背包"},
+        UI_DNASeasonEquip_Location_Equipped = {ContentTC = "裝備中"},
         UI_DNASeasonEquip_Location_Stash = {ContentTC = "倉庫"},
+        UI_DNASeasonEquip_Lock = {ContentTC = "鎖定"},
+        UI_DNASeasonEquip_Masterwork = {
+          ContentTC = "精鍛 %d級"
+        },
+        UI_DNASeasonEquip_Power_Default = {ContentTC = "強度 %d"},
         UI_DNASeasonEquip_Rarity1 = {
           ContentTC = "白色品質"
         },
@@ -67925,6 +68464,13 @@ local Data = {
         UI_DNASeasonEquip_Rarity5 = {
           ContentTC = "金色品質"
         },
+        UI_DNASeasonEquip_Season = {
+          ContentTC = "升華裝備.%s"
+        },
+        UI_DNASeasonEquip_SeasonUniqupeEquip = {
+          ContentTC = "暗金裝備.%s"
+        },
+        UI_DNASeasonEquip_SellPrice = {ContentTC = "售價 %d"},
         UI_DNASeasonEquip_Slot_Amulet = {ContentTC = "護符"},
         UI_DNASeasonEquip_Slot_Chest = {ContentTC = "護胸"},
         UI_DNASeasonEquip_Slot_CrystalBall = {ContentTC = "印章"},
@@ -67935,7 +68481,11 @@ local Data = {
         UI_DNASeasonEquip_Slot_Ring = {ContentTC = "戒指"},
         UI_DNASeasonEquip_Slot_Shield = {ContentTC = "紋飾"},
         UI_DNASeasonEquip_Slot_SpellBook = {ContentTC = "典籍"},
+        UI_DNASeasonEquip_Slot_Unknown = {ContentTC = "部位 %s"},
         UI_DNASeasonEquip_Slot_Waist = {ContentTC = "耳環"},
+        UI_DNASeasonEquip_SwitchTip = {
+          ContentTC = "切換對比"
+        },
         UI_DNASeasonQuest_BuffDetails = {ContentTC = "詳情"},
         UI_DNASeasonQuest_BuffMax = {
           ContentTC = "已達上限"
@@ -67968,52 +68518,52 @@ local Data = {
           ContentTC = "該難度暫未開啟"
         },
         UI_DNASeasonTier_Tips_1 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>5</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>5</>"
         },
         UI_DNASeasonTier_Tips_10 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·精造、分解及打孔材料獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+280%</>\n·迷境古幣獲取量 <Highlight>+210%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+140%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_11 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·精造、分解及打孔材料獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+320%</>\n·迷境古幣獲取量 <Highlight>+240%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+160%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_12 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·精造、分解及打孔材料獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+360%</>\n·迷境古幣獲取量 <Highlight>+270%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+180%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_13 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·精造、分解及打孔材料獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+400%</>\n·迷境古幣獲取量 <Highlight>+300%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+200%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_1_2 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>10</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>10</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_2 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>15</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>15</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_2_2 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>25</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>25</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_3 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>35</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>35</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_3_2 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>45</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>45</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_4 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+40%</>\n·迷境古幣獲取量 <Highlight>+30%</>\n·精造、分解及打孔材料獲取量 <Highlight>+20%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+40%</>\n·迷境古幣獲取量 <Highlight>+30%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+20%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_5 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·精造、分解及打孔材料獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+80%</>\n·迷境古幣獲取量 <Highlight>+60%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+40%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_6 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·精造、分解及打孔材料獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+120%</>\n·迷境古幣獲取量 <Highlight>+90%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+60%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_7 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·精造、分解及打孔材料獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+160%</>\n·迷境古幣獲取量 <Highlight>+120%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+80%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_8 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·精造、分解及打孔材料獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+200%</>\n·迷境古幣獲取量 <Highlight>+150%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+100%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_Tips_9 = {
-          ContentTC = "·獲取裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·精造、分解及打孔材料獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升"
+          ContentTC = "·獲取升華裝備強度上限 <Highlight>50</>\n·升華經驗獲取量 <Highlight>+240%</>\n·迷境古幣獲取量 <Highlight>+180%</>\n·升華材料、精鍛材料及流光之楔獲取量 <Highlight>+120%</>\n·<Qua2>高品質裝備</>掉落機率提升"
         },
         UI_DNASeasonTier_TitleCondition = {
           ContentTC = "解鎖條件"
@@ -68021,6 +68571,12 @@ local Data = {
         UI_DNASeasonTier_TitleDetail = {
           ContentTC = "難度詳情"
         },
+        UI_DNASeason_GemShop_1 = {ContentTC = "紅寶石"},
+        UI_DNASeason_GemShop_2 = {ContentTC = "藍寶石"},
+        UI_DNASeason_GemShop_3 = {ContentTC = "綠寶石"},
+        UI_DNASeason_GemShop_4 = {ContentTC = "紫寶石"},
+        UI_DNASeason_GemShop_5 = {ContentTC = "黃寶石"},
+        UI_DNASeason_GemShop_6 = {ContentTC = "黑寶石"},
         UI_DO_NOT_PASS_CONDITION = {
           ContentTC = "不滿足使用條件"
         },
@@ -68257,21 +68813,21 @@ local Data = {
         },
         UI_DUNGEON_AUTOCHESS_21 = {
           ContentTC = "無盡棋局001"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_AUTOCHESS_22",
-    MaxKey = "UI_DUNGEON_DROP_RESOURCE",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_AUTOCHESS_22 = {
           ContentTC = "無盡棋局002"
         },
         UI_DUNGEON_AUTOCHESS_23 = {
           ContentTC = "無盡棋局003"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_AUTOCHESS_24",
+    MaxKey = "UI_DUNGEON_DROP_SKILL",
+    Loader = function()
+      return {
         UI_DUNGEON_AUTOCHESS_24 = {
           ContentTC = "無盡棋局004"
         },
@@ -68841,21 +69397,21 @@ local Data = {
         },
         UI_DUNGEON_DROP_RESOURCE = {
           ContentTC = "通用材料"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_DROP_RangedWEAPONMOD",
-    MaxKey = "UI_Dispatch_DispatchCompleteObtain",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_DROP_RangedWEAPONMOD = {
           ContentTC = "遠端武器魔之楔"
         },
         UI_DUNGEON_DROP_SKILL = {
           ContentTC = "角色技能材料"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_DROP_SKILL_JOB",
+    MaxKey = "UI_Dispatch_OpenPackObtain",
+    Loader = function()
+      return {
         UI_DUNGEON_DROP_SKILL_JOB = {
           ContentTC = "職業技能解鎖材料"
         },
@@ -69379,21 +69935,21 @@ local Data = {
         },
         UI_Dispatch_DispatchCompleteObtain = {
           ContentTC = "派遣代理人完成事件後獲得"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Dispatch_GotoNear",
-    MaxKey = "UI_DynInteract_5",
-    Loader = function()
-      return {
+        },
         UI_Dispatch_GotoNear = {
           ContentTC = "前往附近"
         },
         UI_Dispatch_OpenPackObtain = {
           ContentTC = "開啟獎勵包概率獲得以下數量道具"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Dispatch_PackDetail",
+    MaxKey = "UI_ENERGYSUPPLY_100",
+    Loader = function()
+      return {
         UI_Dispatch_PackDetail = {
           ContentTC = "獎勵包詳情"
         },
@@ -69859,19 +70415,19 @@ local Data = {
         UI_DynInteract_2 = {ContentTC = "修理"},
         UI_DynInteract_3 = {ContentTC = "操作"},
         UI_DynInteract_4 = {ContentTC = "拍照"},
-        UI_DynInteract_5 = {ContentTC = "排隊"}
+        UI_DynInteract_5 = {ContentTC = "排隊"},
+        UI_DynInteract_6 = {ContentTC = "搬運"},
+        UI_ENERGYSUPPLY_100 = {
+          ContentTC = "長按獲取"
+        }
       }
     end
   },
   {
-    MinKey = "UI_DynInteract_6",
-    MaxKey = "UI_Event_RaceLottery_BetHistory",
+    MinKey = "UI_EVENT_FEINA_LeftCheck",
+    MaxKey = "UI_Event_ModDrop_Count",
     Loader = function()
       return {
-        UI_DynInteract_6 = {ContentTC = "搬運"},
-        UI_ENERGYSUPPLY_100 = {
-          ContentTC = "長按獲取"
-        },
         UI_EVENT_FEINA_LeftCheck = {
           ContentTC = "故事中還有散落的白鳥之羽尚未收集"
         },
@@ -69992,6 +70548,27 @@ local Data = {
         UI_Entrust_Submit = {ContentTC = "提交"},
         UI_Entrust_Submitted = {ContentTC = "已提交"},
         UI_Entry = {ContentTC = "增益"},
+        UI_EquipCraft_ConfirmCraft1 = {
+          ContentTC = "確認精鍛"
+        },
+        UI_EquipCraft_ConfirmCraft2 = {
+          ContentTC = "確認最終精鍛"
+        },
+        UI_EquipCraft_ConfirmCraft3 = {
+          ContentTC = "確認淬鍊"
+        },
+        UI_EquipCraft_ConfirmCraft4 = {
+          ContentTC = "確認附魔"
+        },
+        UI_EquipCraft_ConfirmCraft5 = {
+          ContentTC = "確認添加鑲孔"
+        },
+        UI_EquipCraft_ConfirmCraft6 = {
+          ContentTC = "確認鑲嵌"
+        },
+        UI_EquipCraft_ConfirmCraft7 = {
+          ContentTC = "確認拆取"
+        },
         UI_EquipCraft_ConfirmEnhance = {
           ContentTC = "確認強化"
         },
@@ -70000,6 +70577,9 @@ local Data = {
         },
         UI_EquipCraft_EnchantDesc = {
           ContentTC = "附魔會用新的詞綴替換一條已有的詞綴"
+        },
+        UI_EquipCraft_EnchantNoChange = {
+          ContentTC = "保持原狀（不返還消耗）"
         },
         UI_EquipCraft_EnchantPlaceHolder = {
           ContentTC = "請放入要附魔的裝備"
@@ -70016,13 +70596,19 @@ local Data = {
         UI_EquipCraft_EnchantSelectAffixTitle = {
           ContentTC = "選擇附魔詞綴"
         },
+        UI_EquipCraft_EnchantSelectTip = {
+          ContentTC = "每件裝備只能選擇一條詞綴進行替換，是否確認附魔？"
+        },
         UI_EquipCraft_EnchantTitle = {ContentTC = "附魔"},
         UI_EquipCraft_EquipPanelTitle = {ContentTC = "裝備"},
         UI_EquipCraft_MaterialNeeded = {
           ContentTC = "所需材料"
         },
         UI_EquipCraft_RecycleConfirm = {
-          ContentTC = "確定回收"
+          ContentTC = "確定分解"
+        },
+        UI_EquipCraft_RecycleConfirm2 = {
+          ContentTC = "確定出售"
         },
         UI_EquipCraft_RecycleDecompose = {ContentTC = "分解"},
         UI_EquipCraft_RecycleGainMaterial = {
@@ -70038,6 +70624,15 @@ local Data = {
           ContentTC = "已選擇數量"
         },
         UI_EquipCraft_RecycleSell = {ContentTC = "出售"},
+        UI_EquipCraft_RecycleSellAutoSelect = {
+          ContentTC = "一鍵選擇"
+        },
+        UI_EquipCraft_RecycleSellAutoSelectTip = {
+          ContentTC = "自動選擇所有當前背包中未鎖定的物品"
+        },
+        UI_EquipCraft_RecycleSellHolder = {
+          ContentTC = "請選擇要回收的物品"
+        },
         UI_EquipCraft_RecycleTitle = {ContentTC = "回收"},
         UI_EquipCraft_RefineChangeAffixTitle = {
           ContentTC = "更改精鍛強化的詞綴"
@@ -70046,7 +70641,7 @@ local Data = {
           ContentTC = "當前詞綴"
         },
         UI_EquipCraft_RefineDesc = {
-          ContentTC = "精鍛會提升物品的基礎屬性和詞綴數值"
+          ContentTC = "精鍛會提升物品的詞綴數值"
         },
         UI_EquipCraft_RefineFinalDesc = {
           ContentTC = "最終精鍛：隨機強化一個已有詞綴"
@@ -70070,6 +70665,12 @@ local Data = {
         UI_EquipCraft_SocketDesc = {
           ContentTC = "可為放入的裝備添加鑲孔、鑲嵌寶石、拆取鑲嵌的寶石"
         },
+        UI_EquipCraft_SocketDetachConfirm = {
+          ContentTC = "全部拆取"
+        },
+        UI_EquipCraft_SocketDetachTip = {
+          ContentTC = "寶石鑲嵌"
+        },
         UI_EquipCraft_SocketInlayAvailable = {ContentTC = "可鑲嵌"},
         UI_EquipCraft_SocketInlayConfirm = {
           ContentTC = "確認鑲嵌"
@@ -70077,6 +70678,7 @@ local Data = {
         UI_EquipCraft_SocketInlayPlaceHolder = {
           ContentTC = "請放入鑲嵌的寶石"
         },
+        UI_EquipCraft_SocketInlayUnavailable = {ContentTC = "未鑲嵌"},
         UI_EquipCraft_SocketPlaceHolder = {
           ContentTC = "請放入要處理的裝備"
         },
@@ -70112,11 +70714,18 @@ local Data = {
         UI_EquipCraft_TemperReplace = {
           ContentTC = "更換：%s"
         },
-        UI_EquipCraft_TemperTabAttack = {ContentTC = "攻擊"},
+        UI_EquipCraft_TemperSelectAffixHint = {
+          ContentTC = "請選擇目標詞綴"
+        },
+        UI_EquipCraft_TemperSelectedAffix = {
+          ContentTC = "已選擇詞綴"
+        },
+        UI_EquipCraft_TemperTabAttack = {ContentTC = "進攻"},
         UI_EquipCraft_TemperTabDefense = {ContentTC = "防禦"},
-        UI_EquipCraft_TemperTabGeneral = {ContentTC = "通用"},
-        UI_EquipCraft_TemperTabResource = {ContentTC = "資源"},
-        UI_EquipCraft_TemperTabWeapon = {ContentTC = "武器"},
+        UI_EquipCraft_TemperTabGeneral = {ContentTC = "技巧"},
+        UI_EquipCraft_TemperTabResource = {ContentTC = "治癒"},
+        UI_EquipCraft_TemperTabSupport = {ContentTC = "協戰"},
+        UI_EquipCraft_TemperTabWeapon = {ContentTC = "戰術"},
         UI_EquipCraft_TemperTitle = {ContentTC = "淬鍊"},
         UI_EquipCraft_Title = {
           ContentTC = "倉庫/改造"
@@ -70306,7 +70915,15 @@ local Data = {
         UI_Event_ModDrop_ChallengeStart = {
           ContentTC = "開始戰鬥"
         },
-        UI_Event_ModDrop_Count = {ContentTC = "%d/%d"},
+        UI_Event_ModDrop_Count = {ContentTC = "%d/%d"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Event_ModDrop_DropDes_1",
+    MaxKey = "UI_ExtreactionTreasure_Name_14",
+    Loader = function()
+      return {
         UI_Event_ModDrop_DropDes_1 = {
           ContentTC = "委託獎勵"
         },
@@ -70355,15 +70972,7 @@ local Data = {
         },
         UI_Event_RaceLottery_BetHistory = {
           ContentTC = "賽果公布欄"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Event_RaceLottery_BetNum",
-    MaxKey = "UI_ExtreactionTreasure_Name_3",
-    Loader = function()
-      return {
+        },
         UI_Event_RaceLottery_BetNum = {
           ContentTC = "支持數量"
         },
@@ -70836,7 +71445,15 @@ local Data = {
         UI_ExtreactionTreasure_Name_13 = {ContentTC = "硯臺"},
         UI_ExtreactionTreasure_Name_14 = {
           ContentTC = "單盞油燈"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ExtreactionTreasure_Name_15",
+    MaxKey = "UI_GACHA_ONE",
+    Loader = function()
+      return {
         UI_ExtreactionTreasure_Name_15 = {
           ContentTC = "金製雀牌（中）"
         },
@@ -70875,15 +71492,7 @@ local Data = {
         },
         UI_ExtreactionTreasure_Name_3 = {
           ContentTC = "竹製雀牌（板）"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ExtreactionTreasure_Name_30",
-    MaxKey = "UI_GATHERING_NAME_ICELAKECITY",
-    Loader = function()
-      return {
+        },
         UI_ExtreactionTreasure_Name_30 = {
           ContentTC = "機樞密鑰壹號"
         },
@@ -71328,7 +71937,15 @@ local Data = {
         },
         UI_GACHA_ONE = {
           ContentTC = "追覓%d次"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_GACHA_OVERDUE",
+    MaxKey = "UI_GuildMemberEditConfirm",
+    Loader = function()
+      return {
         UI_GACHA_OVERDUE = {
           ContentTC = "萬華資訊發生變更，點擊確認返回主界面"
         },
@@ -71367,15 +71984,7 @@ local Data = {
           ContentTC = "追覓時間"
         },
         UI_GATHERING_NAME_GATHER = {ContentTC = "集結"},
-        UI_GATHERING_NAME_ICELAKECITY = {ContentTC = "集結"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_GATHERING_NAME_INN",
-    MaxKey = "UI_GuildTerritory",
-    Loader = function()
-      return {
+        UI_GATHERING_NAME_ICELAKECITY = {ContentTC = "集結"},
         UI_GATHERING_NAME_INN = {ContentTC = "集結"},
         UI_GATHERING_NAME_SPR = {ContentTC = "集結"},
         UI_GESTURE_INTERACITVE = {ContentTC = "互動"},
@@ -71838,7 +72447,15 @@ local Data = {
           ContentTC = "[%s 駐地] 當前人數（%d）"
         },
         UI_GuildMemberEditCancel = {ContentTC = "關閉"},
-        UI_GuildMemberEditConfirm = {ContentTC = "保存"},
+        UI_GuildMemberEditConfirm = {ContentTC = "保存"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_GuildMembers",
+    MaxKey = "UI_HeadFrame_Name_10026",
+    Loader = function()
+      return {
         UI_GuildMembers = {
           ContentTC = "協會成員"
         },
@@ -71889,15 +72506,7 @@ local Data = {
         },
         UI_GuildTerritory = {
           ContentTC = "協會駐地"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_GuildVisit",
-    MaxKey = "UI_HeadFrame_Name_10044",
-    Loader = function()
-      return {
+        },
         UI_GuildVisit = {ContentTC = "拜訪中"},
         UI_Guild_Level = {ContentTC = "等級"},
         UI_Guild_OnlineTime = {
@@ -72360,7 +72969,15 @@ local Data = {
         },
         UI_HeadFrame_Name_10026 = {
           ContentTC = "以筆尖銘記·黛藍"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_HeadFrame_Name_10027",
+    MaxKey = "UI_Keyboard_Map_OpenBag",
+    Loader = function()
+      return {
         UI_HeadFrame_Name_10027 = {ContentTC = "爭鋒"},
         UI_HeadFrame_Name_10028 = {ContentTC = "祥雲"},
         UI_HeadFrame_Name_10029 = {
@@ -72399,15 +73016,7 @@ local Data = {
         UI_HeadFrame_Name_10043 = {ContentTC = "遊園會"},
         UI_HeadFrame_Name_10044 = {
           ContentTC = "惑夜伶人·墨玉"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_HeadFrame_Name_10045",
-    MaxKey = "UI_Keyboard_Map_Skill3",
-    Loader = function()
-      return {
+        },
         UI_HeadFrame_Name_10045 = {
           ContentTC = "惑夜伶人·銹紅"
         },
@@ -72439,13 +73048,13 @@ local Data = {
           ContentTC = "螺旋迷境"
         },
         UI_HeadFrame_Name_10055 = {
-          ContentTC = "九尾狐·花影"
+          ContentTC = "摘星祈月·白櫻"
         },
         UI_HeadFrame_Name_10056 = {
-          ContentTC = "九尾狐·狐火"
+          ContentTC = "摘星祈月·絳紫"
         },
         UI_HeadFrame_Name_10057 = {
-          ContentTC = "卡嘉·星光"
+          ContentTC = "狂想足跡"
         },
         UI_HeadFrame_None = {
           ContentTC = "目前無頭像框"
@@ -72872,7 +73481,15 @@ local Data = {
         UI_Keyboard_Map_OpenArmory = {
           ContentTC = "前往整備"
         },
-        UI_Keyboard_Map_OpenBag = {ContentTC = "背包"},
+        UI_Keyboard_Map_OpenBag = {ContentTC = "背包"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Keyboard_Map_OpenBattleWheel",
+    MaxKey = "UI_Locked_Des_Abyss",
+    Loader = function()
+      return {
         UI_Keyboard_Map_OpenBattleWheel = {
           ContentTC = "戰術背包"
         },
@@ -72903,15 +73520,7 @@ local Data = {
         UI_Keyboard_Map_Skill2 = {ContentTC = "終結技"},
         UI_Keyboard_Map_Skill3 = {
           ContentTC = "魔靈支援"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Keyboard_Map_Slide",
-    MaxKey = "UI_Locked_Des_GameEvent",
-    Loader = function()
-      return {
+        },
         UI_Keyboard_Map_Slide = {
           ContentTC = "滑行/下蹲"
         },
@@ -73111,6 +73720,9 @@ local Data = {
         },
         UI_LimitedPrizePool_Background17_2 = {
           ContentTC = "忘川夜話活動獲取"
+        },
+        UI_LimitedPrizePool_Background18_1 = {
+          ContentTC = "摘星祈月活動獲取"
         },
         UI_LimitedPrizePool_BeginCheck = {
           ContentTC = "開始本輪編織後，將無法再次更換所選獎勵，是否確認開始編織？"
@@ -73409,7 +74021,15 @@ local Data = {
         },
         UI_Locked_Des_Abyss = {
           ContentTC = "沉浸式戲劇暫未解鎖"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Locked_Des_AbyssShop",
+    MaxKey = "UI_MECHANISM_10653",
+    Loader = function()
+      return {
         UI_Locked_Des_AbyssShop = {
           ContentTC = "觀劇紀念商店暫未解鎖"
         },
@@ -73463,15 +74083,7 @@ local Data = {
         },
         UI_Locked_Des_GameEvent = {
           ContentTC = "活動暫未解鎖"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Locked_Des_GuideBook",
-    MaxKey = "UI_MECHANISM_114",
-    Loader = function()
-      return {
+        },
         UI_Locked_Des_GuideBook = {
           ContentTC = "教學暫未解鎖"
         },
@@ -73955,7 +74567,15 @@ local Data = {
         },
         UI_MECHANISM_10653 = {
           ContentTC = "金屬製品"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_MECHANISM_10654",
+    MaxKey = "UI_ModCardLevelUp_NotGet",
+    Loader = function()
+      return {
         UI_MECHANISM_10654 = {
           ContentTC = "傳頌會士兵的武器"
         },
@@ -74005,15 +74625,7 @@ local Data = {
         },
         UI_MECHANISM_114 = {
           ContentTC = "拂去灰塵"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_MECHANISM_115",
-    MaxKey = "UI_ModGuideBook_Task_Des_05",
-    Loader = function()
-      return {
+        },
         UI_MECHANISM_115 = {ContentTC = "堆起來"},
         UI_MECHANISM_116 = {
           ContentTC = "用筆劃掉"
@@ -74503,7 +75115,15 @@ local Data = {
         },
         UI_ModCardLevelUp_NotGet = {
           ContentTC = "暫未持有該素材"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ModCardLevelUp_Title",
+    MaxKey = "UI_NPC_Name_anyong_Sce",
+    Loader = function()
+      return {
         UI_ModCardLevelUp_Title = {
           ContentTC = "可用於增幅的素材"
         },
@@ -74555,15 +75175,7 @@ local Data = {
         },
         UI_ModGuideBook_Task_Des_05 = {
           ContentTC = "收集以下全部<highlight>遠程魔之楔</>"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ModGuideBook_Task_Des_06",
-    MaxKey = "UI_NPC_Name_chenqi_Sce",
-    Loader = function()
-      return {
+        },
         UI_ModGuideBook_Task_Des_06 = {
           ContentTC = "為任意角色裝備至少<highlight>5枚</>魔之楔"
         },
@@ -74999,7 +75611,15 @@ local Data = {
         },
         UI_NPC_Name_Zhuangye_Sce = {ContentTC = "壯業"},
         UI_NPC_Name_aheng_Sce = {ContentTC = "阿珩"},
-        UI_NPC_Name_anyong_Sce = {ContentTC = "安永"},
+        UI_NPC_Name_anyong_Sce = {ContentTC = "安永"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_aqiao_Sce",
+    MaxKey = "UI_NPC_Name_zhengtian_Sce",
+    Loader = function()
+      return {
         UI_NPC_Name_aqiao_Sce = {ContentTC = "阿喬"},
         UI_NPC_Name_asheng_Sce = {ContentTC = "阿勝"},
         UI_NPC_Name_awan_Sce = {ContentTC = "阿菀"},
@@ -75023,15 +75643,7 @@ local Data = {
         UI_NPC_Name_chengyu_Sce = {ContentTC = "成雨"},
         UI_NPC_Name_chengze_Sce = {ContentTC = "承澤"},
         UI_NPC_Name_chennanqing_Sce = {ContentTC = "陳楠卿"},
-        UI_NPC_Name_chenqi_Sce = {ContentTC = "陳岐"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_chuanbosiguanyuan_Sce",
-    MaxKey = "UI_Name_Memory_1001_1001005",
-    Loader = function()
-      return {
+        UI_NPC_Name_chenqi_Sce = {ContentTC = "陳岐"},
         UI_NPC_Name_chuanbosiguanyuan_Sce = {
           ContentTC = "船舶司官員"
         },
@@ -75227,7 +75839,15 @@ local Data = {
         UI_NPC_Name_zhangyuan_Sce = {ContentTC = "張遠"},
         UI_NPC_Name_zhangzhizhi_Sce = {ContentTC = "張吱吱"},
         UI_NPC_Name_zhengjing_Sce = {ContentTC = "鄭景"},
-        UI_NPC_Name_zhengtian_Sce = {ContentTC = "鎮天"},
+        UI_NPC_Name_zhengtian_Sce = {ContentTC = "鎮天"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_zhirou_Sce",
+    MaxKey = "UI_Name_Walnut_151332",
+    Loader = function()
+      return {
         UI_NPC_Name_zhirou_Sce = {ContentTC = "芷柔"},
         UI_NPC_Name_zhongxun_Sce = {ContentTC = "禹臣"},
         UI_NPC_Name_zhouboyuan_Sce = {ContentTC = "周伯遠"},
@@ -75249,15 +75869,7 @@ local Data = {
         UI_Name_Memory_1001_1001004 = {ContentTC = "取劍"},
         UI_Name_Memory_1001_1001005 = {
           ContentTC = "命運之匙"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Memory_1001_1001006",
-    MaxKey = "UI_Name_Walnut_151434",
-    Loader = function()
-      return {
+        },
         UI_Name_Memory_1001_1001006 = {
           ContentTC = "穢獸異動"
         },
@@ -75699,7 +76311,15 @@ local Data = {
         },
         UI_Name_Walnut_151332 = {
           ContentTC = "密函：獅鷲之駭浪・極晝"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Walnut_151333",
+    MaxKey = "UI_Name_Walnut_2067",
+    Loader = function()
+      return {
         UI_Name_Walnut_151333 = {
           ContentTC = "密函：獅鷲之焚炎・極晝"
         },
@@ -75753,15 +76373,7 @@ local Data = {
         },
         UI_Name_Walnut_151434 = {
           ContentTC = "密函：百首之全盛・安神"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Walnut_151435",
-    MaxKey = "UI_NestBoss_Name_Tuosi",
-    Loader = function()
-      return {
+        },
         UI_Name_Walnut_151435 = {
           ContentTC = "密函：百首之全盛・振奮"
         },
@@ -76307,7 +76919,15 @@ local Data = {
         },
         UI_Name_Walnut_2067 = {
           ContentTC = "密函：聖血·鞭刃"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Walnut_2068",
+    MaxKey = "UI_Npc_Name_250041",
+    Loader = function()
+      return {
         UI_Name_Walnut_2068 = {
           ContentTC = "密函：活著的重量"
         },
@@ -76359,15 +76979,7 @@ local Data = {
         },
         UI_NestBoss_Name_Tuosi = {
           ContentTC = "夢魘迷境·神秘怪物"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_NestBoss_Name_Xibi",
-    MaxKey = "UI_Npc_Name_250059",
-    Loader = function()
-      return {
+        },
         UI_NestBoss_Name_Xibi = {
           ContentTC = "夢魘迷境·西比爾"
         },
@@ -76731,7 +77343,15 @@ local Data = {
         UI_Npc_Name_250040 = {
           ContentTC = "無奈的青年"
         },
-        UI_Npc_Name_250041 = {ContentTC = "凱蘭"},
+        UI_Npc_Name_250041 = {ContentTC = "凱蘭"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_250042",
+    MaxKey = "UI_Npc_Name_Gelangde",
+    Loader = function()
+      return {
         UI_Npc_Name_250042 = {ContentTC = "列維"},
         UI_Npc_Name_250043 = {ContentTC = "託蘭"},
         UI_Npc_Name_250044 = {
@@ -76773,15 +77393,7 @@ local Data = {
           ContentTC = "車站警衛的聲音"
         },
         UI_Npc_Name_250058 = {ContentTC = "柯尼"},
-        UI_Npc_Name_250059 = {ContentTC = "羅文"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_250060",
-    MaxKey = "UI_Npc_Name_Hengte",
-    Loader = function()
-      return {
+        UI_Npc_Name_250059 = {ContentTC = "羅文"},
         UI_Npc_Name_250060 = {ContentTC = "克羅格"},
         UI_Npc_Name_250061 = {
           ContentTC = "忙碌的醫生"
@@ -77187,7 +77799,15 @@ local Data = {
         UI_Npc_Name_Gaokongzuoye = {
           ContentTC = "苦惱的工人"
         },
-        UI_Npc_Name_Gelangde = {ContentTC = "格朗德"},
+        UI_Npc_Name_Gelangde = {ContentTC = "格朗德"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_GiftBoy",
+    MaxKey = "UI_Npc_Name_Won5",
+    Loader = function()
+      return {
         UI_Npc_Name_GiftBoy = {
           ContentTC = "焦慮的男子"
         },
@@ -77231,15 +77851,7 @@ local Data = {
         UI_Npc_Name_HelperShouyueren = {
           ContentTC = "路過的狩月人"
         },
-        UI_Npc_Name_Hengte = {ContentTC = "亨特"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_Hunhun",
-    MaxKey = "UI_Npc_Name_Xiaonan",
-    Loader = function()
-      return {
+        UI_Npc_Name_Hengte = {ContentTC = "亨特"},
         UI_Npc_Name_Hunhun = {
           ContentTC = "陰影中的聲音"
         },
@@ -77667,7 +78279,15 @@ local Data = {
         },
         UI_Npc_Name_Won5 = {
           ContentTC = "散碎的白花"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_WorriedCustom",
+    MaxKey = "UI_OPTION_Logoff",
+    Loader = function()
+      return {
         UI_Npc_Name_WorriedCustom = {
           ContentTC = "愁容的酒客"
         },
@@ -77705,15 +78325,7 @@ local Data = {
           ContentTC = "愛狗的魔靈獵人"
         },
         UI_Npc_Name_Xiaohei = {ContentTC = "小黑"},
-        UI_Npc_Name_Xiaonan = {ContentTC = "小男孩"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_Xiaonanhai",
-    MaxKey = "UI_OPTION_OverallPreset",
-    Loader = function()
-      return {
+        UI_Npc_Name_Xiaonan = {ContentTC = "小男孩"},
         UI_Npc_Name_Xiaonanhai = {
           ContentTC = "聰慧的男孩"
         },
@@ -78127,7 +78739,15 @@ local Data = {
         },
         UI_OPTION_Logoff = {
           ContentTC = "點擊註銷"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_OPTION_LongPressLockShooting",
+    MaxKey = "UI_PATCH_OPTIONALPATCH",
+    Loader = function()
+      return {
         UI_OPTION_LongPressLockShooting = {
           ContentTC = "長按鎖定射擊"
         },
@@ -78173,15 +78793,7 @@ local Data = {
         UI_OPTION_Other = {ContentTC = "其他"},
         UI_OPTION_OverallPreset = {
           ContentTC = "品質預設"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_OPTION_PasswordVerifyPerLogin",
-    MaxKey = "UI_Party_MiniQuest_SpeedUp",
-    Loader = function()
-      return {
+        },
         UI_OPTION_PasswordVerifyPerLogin = {
           ContentTC = "每次登入驗證首次操作"
         },
@@ -78593,7 +79205,15 @@ local Data = {
         },
         UI_PATCH_OPTIONALPATCH = {
           ContentTC = "有%s可選資源可更新，是否確定更新？"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PATCH_PERSISTENTFAILED",
+    MaxKey = "UI_Pet_Title",
+    Loader = function()
+      return {
         UI_PATCH_PERSISTENTFAILED = {
           ContentTC = "資源持久化失敗，可能沒有足夠的空間，是否重新嘗試？"
         },
@@ -78633,15 +79253,7 @@ local Data = {
         },
         UI_Party_MiniQuest_SpeedUp = {
           ContentTC = "拾取的玩家移速X2 拾取範圍X2（功能未實現）"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Party_Parkour_FinishingRate",
-    MaxKey = "UI_Play_TreasureHunt_Quest",
-    Loader = function()
-      return {
+        },
         UI_Party_Parkour_FinishingRate = {
           ContentTC = "完成進度"
         },
@@ -79071,7 +79683,15 @@ local Data = {
         },
         UI_Pet_Title = {
           ContentTC = "投喂魔靈"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Pet_ToDecompose",
+    MaxKey = "UI_PlayerHead_Name_30081",
+    Loader = function()
+      return {
         UI_Pet_ToDecompose = {ContentTC = "待放生"},
         UI_Pet_Toast_LowSuccRate = {
           ContentTC = "與魔靈成為朋友的概率過低，請選擇更高級的罐罐"
@@ -79117,15 +79737,7 @@ local Data = {
         },
         UI_Play_TreasureHunt_Quest = {
           ContentTC = "限時嘉贈"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Play_TreasureHunt_ResetCoin_Day",
-    MaxKey = "UI_PlayerHead_Name_30101",
-    Loader = function()
-      return {
+        },
         UI_Play_TreasureHunt_ResetCoin_Day = {
           ContentTC = "%s天后文武籌重置"
         },
@@ -79366,7 +79978,7 @@ local Data = {
           ContentTC = "復仇者的肖像"
         },
         UI_PlayerHead_Name_10034 = {
-          ContentTC = "卡嘉的肖像"
+          ContentTC = "狂想工程師的肖像"
         },
         UI_PlayerHead_Name_20001 = {
           ContentTC = "播種之人的肖像·仲夏"
@@ -79417,7 +80029,13 @@ local Data = {
           ContentTC = "謀愛之人的肖像·誓約"
         },
         UI_PlayerHead_Name_20017 = {
-          ContentTC = "卡嘉的肖像·盛裝"
+          ContentTC = "狂想工程師的肖像·天使"
+        },
+        UI_PlayerHead_Name_20018 = {
+          ContentTC = "華胥藥師的肖像·月華"
+        },
+        UI_PlayerHead_Name_20019 = {
+          ContentTC = "完美女僕的肖像·月華"
         },
         UI_PlayerHead_Name_30001 = {ContentTC = "恍惚"},
         UI_PlayerHead_Name_30002 = {ContentTC = "恍惚"},
@@ -79641,7 +80259,15 @@ local Data = {
         },
         UI_PlayerHead_Name_30081 = {
           ContentTC = "西比爾·陣亡"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PlayerHead_Name_30082",
+    MaxKey = "UI_Quest_WaitDafu",
+    Loader = function()
+      return {
         UI_PlayerHead_Name_30082 = {
           ContentTC = "西比爾·協戰"
         },
@@ -79699,15 +80325,7 @@ local Data = {
         },
         UI_PlayerHead_Name_30101 = {
           ContentTC = "華胥藥師的肖像·專注"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PlayerHead_Name_30102",
-    MaxKey = "UI_REGION_NAME_1017",
-    Loader = function()
-      return {
+        },
         UI_PlayerHead_Name_30102 = {
           ContentTC = "回憶中的肖像·決意"
         },
@@ -79954,7 +80572,7 @@ local Data = {
           ContentTC = "逐燈者的肖像·夜行"
         },
         UI_PlayerHead_Name_30192 = {
-          ContentTC = "貓貓凝視"
+          ContentTC = "粉紅貓貓頭"
         },
         UI_PlayerHead_Name_40001 = {
           ContentTC = "詭異的光·閃爍"
@@ -80205,7 +80823,15 @@ local Data = {
         },
         UI_Quest_WaitDafu = {
           ContentTC = "等待調查結果"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_QuitGuild",
+    MaxKey = "UI_ResetLangLater",
+    Loader = function()
+      return {
         UI_QuitGuild = {
           ContentTC = "退出協會"
         },
@@ -80255,15 +80881,7 @@ local Data = {
         UI_REGION_NAME_1014 = {ContentTC = "？？？"},
         UI_REGION_NAME_1017 = {
           ContentTC = "冰湖城下水道"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_REGION_NAME_1018",
-    MaxKey = "UI_ReviewContent_1012",
-    Loader = function()
-      return {
+        },
         UI_REGION_NAME_1018 = {
           ContentTC = "龍莎要塞"
         },
@@ -80701,7 +81319,15 @@ local Data = {
         },
         UI_ResetLangLater = {
           ContentTC = "暫不切換"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ResetLangNow",
+    MaxKey = "UI_Rouge_ESC_HalfwayOut",
+    Loader = function()
+      return {
         UI_ResetLangNow = {
           ContentTC = "立即切換"
         },
@@ -80759,15 +81385,7 @@ local Data = {
         },
         UI_ReviewContent_1012 = {
           ContentTC = "據鎮長切薩雷所說，這裡就是我曾經的家。雖然各種物品堆放得有些雜亂，但仍能看出有人幫我用心打掃過的痕跡，他們一直都在等著我回到小鎮的這一天嗎？"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ReviewContent_1013",
-    MaxKey = "UI_Rougebag_BagSubTab_Name_102",
-    Loader = function()
-      return {
+        },
         UI_ReviewContent_1013 = {
           ContentTC = "「女皇」特蕾莎拜託我們給「正義」加斯圖斯送幾瓶酒過去，最終我們在酣夢池附近碰到了加斯圖斯，但加斯圖斯看到我們的反應卻十分古怪，他大聲斥責艾達為什麼要把我帶到酣夢池附近，又讓艾達背誦小鎮的規則。\n沒有鎮長允許，任何人都不能靠近酣夢池嗎？這座建築內部隱藏著什麼？有機會的話再來調查一下吧。"
         },
@@ -80949,6 +81567,9 @@ local Data = {
         UI_Rift_MaterialRiftName = {
           ContentTC = "豐饒的迷境"
         },
+        UI_Rift_MaterialRiftName_2 = {
+          ContentTC = "豐饒的迷境 - %d層"
+        },
         UI_Rift_NextAreaUnlock = {
           ContentTC = "解鎖下一區域"
         },
@@ -80981,6 +81602,9 @@ local Data = {
         },
         UI_Rift_RankRiftName = {
           ContentTC = "榮耀的迷境"
+        },
+        UI_Rift_RankRiftName_2 = {
+          ContentTC = "榮耀的迷境 - %d層"
         },
         UI_Rift_RankTitle = {ContentTC = "排行榜"},
         UI_Rift_ResetTimeTip = {
@@ -81231,7 +81855,15 @@ local Data = {
         UI_Rouge_ESC_EndOut = {
           ContentTC = "退出並結算"
         },
-        UI_Rouge_ESC_HalfwayOut = {ContentTC = "暫離"},
+        UI_Rouge_ESC_HalfwayOut = {ContentTC = "暫離"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Rouge_Event_ReviewESC",
+    MaxKey = "UI_STAT_Sigil_SUFFER",
+    Loader = function()
+      return {
         UI_Rouge_Event_ReviewESC = {ContentTC = "返回"},
         UI_Rouge_Shop_MainTab = {
           ContentTC = "深淵行商"
@@ -81277,15 +81909,7 @@ local Data = {
         UI_Rouge_Talent_Shortcut = {ContentTC = "點亮"},
         UI_Rougebag_BagSubTab_Name_0 = {ContentTC = "全部"},
         UI_Rougebag_BagSubTab_Name_101 = {ContentTC = "爐心炎"},
-        UI_Rougebag_BagSubTab_Name_102 = {ContentTC = "浮海月"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Rougebag_BagSubTab_Name_103",
-    MaxKey = "UI_SUBREGION_NAME_101202",
-    Loader = function()
-      return {
+        UI_Rougebag_BagSubTab_Name_102 = {ContentTC = "浮海月"},
         UI_Rougebag_BagSubTab_Name_103 = {ContentTC = "輝螢石"},
         UI_Rougebag_BagSubTab_Name_104 = {ContentTC = "流明枝"},
         UI_Rougebag_BagSubTab_Name_105 = {ContentTC = "噬影蝶"},
@@ -81683,7 +82307,15 @@ local Data = {
         },
         UI_STAT_Sigil_SUFFER = {
           ContentTC = "協戰印記承受傷害"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_STAT_Sigil_Weapon_Config",
+    MaxKey = "UI_Season_Main_Phase",
+    Loader = function()
+      return {
         UI_STAT_Sigil_Weapon_Config = {
           ContentTC = "協戰同伴武器配置"
         },
@@ -81747,15 +82379,7 @@ local Data = {
         },
         UI_SUBREGION_NAME_101202 = {
           ContentTC = "下水道二"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SUBREGION_NAME_101203",
-    MaxKey = "UI_SendGift_DefaultWord",
-    Loader = function()
-      return {
+        },
         UI_SUBREGION_NAME_101203 = {
           ContentTC = "下水道三"
         },
@@ -81896,10 +82520,85 @@ local Data = {
         UI_SeasonBag_Craft = {
           ContentTC = "裝備改造"
         },
+        UI_SeasonBag_CraftToast_Limit_PunchAdd = {
+          ContentTC = "當前裝備已達鑲孔上限"
+        },
+        UI_SeasonBag_CraftToast_NoDetachableInlay = {
+          ContentTC = "當前沒有可拆取的寶石"
+        },
+        UI_SeasonBag_CraftToast_NoEmptySocket = {
+          ContentTC = "當前沒有可鑲嵌的鑲孔"
+        },
+        UI_SeasonBag_CraftToast_NotEquip_CannotRecycle = {
+          ContentTC = "非裝備道具不可回收"
+        },
+        UI_SeasonBag_CraftToast_OldSeason_CannotBreakdown = {
+          ContentTC = "舊升華裝備不可分解"
+        },
+        UI_SeasonBag_CraftToast_OldSeason_CannotCraft = {
+          ContentTC = "舊升華裝備不可進行當前打造"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Enchant = {
+          ContentTC = "請先選擇要附魔的裝備"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Masterwork = {
+          ContentTC = "請先選擇要精鍛的裝備"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Recycle = {
+          ContentTC = "請先選擇要回收的裝備"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Temper = {
+          ContentTC = "請先選擇要淬鍊的裝備"
+        },
+        UI_SeasonBag_CraftToast_Select_EnchantAffix = {
+          ContentTC = "請選擇要附魔的詞綴"
+        },
+        UI_SeasonBag_CraftToast_Select_EnchantCandidate = {
+          ContentTC = "請選擇附魔替換結果"
+        },
+        UI_SeasonBag_CraftToast_Select_TemperAffix = {
+          ContentTC = "請選擇淬鍊詞綴"
+        },
+        UI_SeasonBag_CraftToast_Success_Breakdown = {
+          ContentTC = "分解成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Enchant = {
+          ContentTC = "附魔成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Masterwork = {
+          ContentTC = "精鍛成功"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchAdd = {
+          ContentTC = "添加鑲孔成功"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchDetach = {
+          ContentTC = "拆取成功"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchInlay = {
+          ContentTC = "鑲嵌成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Sell = {
+          ContentTC = "出售成功"
+        },
+        UI_SeasonBag_CraftToast_Success_Temper = {
+          ContentTC = "淬鍊成功"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Enchant = {
+          ContentTC = "目標裝備不支持附魔"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Masterwork = {
+          ContentTC = "目標裝備不支持精鍛"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_PunchInlay = {
+          ContentTC = "目標裝備不支持鑲嵌打造"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Temper = {
+          ContentTC = "目標裝備不支持淬鍊"
+        },
         UI_SeasonBag_Deposit = {ContentTC = "放入"},
         UI_SeasonBag_DungeonRecycle = {ContentTC = "回收"},
         UI_SeasonBag_EquipBuff_Empty = {
-          ContentTC = "暫無裝備"
+          ContentTC = "暫無裝備增益"
         },
         UI_SeasonBag_Equipping_AssistPartner = {
           ContentTC = "協戰同伴"
@@ -81920,9 +82619,8 @@ local Data = {
         UI_SeasonBag_PhantomEquip = {
           ContentTC = "協戰升華裝備"
         },
-        UI_SeasonBag_Power = {
-          ContentTC = "生存韌性"
-        },
+        UI_SeasonBag_Power = {ContentTC = "韌性"},
+        UI_SeasonBag_Select = {ContentTC = "選擇"},
         UI_SeasonBag_Sort = {ContentTC = "整理"},
         UI_SeasonBag_Stash = {ContentTC = "倉庫"},
         UI_SeasonBag_StashNoMore = {
@@ -81941,13 +82639,13 @@ local Data = {
           ContentTC = "角色屬性"
         },
         UI_SeasonBag_Tab_EquipBuff = {
-          ContentTC = "裝備屬性"
+          ContentTC = "裝備增益"
         },
         UI_SeasonBag_Tab_EquipGroup01 = {
-          ContentTC = "協戰同伴01"
+          ContentTC = "協戰裝備組01"
         },
         UI_SeasonBag_Tab_EquipGroup02 = {
-          ContentTC = "協戰同伴02"
+          ContentTC = "協戰裝備組02"
         },
         UI_SeasonBag_TakeAll = {
           ContentTC = "全部取出"
@@ -81982,8 +82680,32 @@ local Data = {
         UI_SeasonBag_Tip_StashLocked = {
           ContentTC = "倉庫暫未解鎖"
         },
+        UI_SeasonBag_Toast_BagFull_01 = {
+          ContentTC = "升華裝備已滿"
+        },
+        UI_SeasonBag_Toast_BagFull_02 = {
+          ContentTC = "協戰升華裝備已滿"
+        },
+        UI_SeasonBag_Toast_BagFull_03 = {
+          ContentTC = "鑲嵌物已滿"
+        },
+        UI_SeasonBag_Toast_BagFull_04 = {
+          ContentTC = "消耗品已滿"
+        },
+        UI_SeasonBag_Toast_EmptyBagSort = {
+          ContentTC = "倉庫中暫無物品，無法排序"
+        },
+        UI_SeasonBag_Toast_Sort1 = {
+          ContentTC = "以裝備強度排序完成"
+        },
+        UI_SeasonBag_Toast_Sort2 = {
+          ContentTC = "以裝備稀有度排序完成"
+        },
         UI_SeasonBag_UnlockStash = {
           ContentTC = "解鎖倉庫"
+        },
+        UI_SeasonBag_Unselect = {
+          ContentTC = "取消選擇"
         },
         UI_SeasonBag_Withdraw = {ContentTC = "取出"},
         UI_SeasonExpSource_Dungeon_Des = {
@@ -82083,7 +82805,15 @@ local Data = {
         UI_Season_Depute_Title = {ContentTC = "委託"},
         UI_Season_Main_Phase = {
           ContentTC = "第%s階段"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Season_Talent_Title",
+    MaxKey = "UI_SkinPreview_Accessory_Tail",
+    Loader = function()
+      return {
         UI_Season_Talent_Title = {
           ContentTC = "升華天賦"
         },
@@ -82223,15 +82953,7 @@ local Data = {
         },
         UI_SendGift_DefaultWord = {
           ContentTC = "請收下我的小小心意，願你我友誼長存！"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SendGift_Desc",
-    MaxKey = "UI_Skin_Des_3201",
-    Loader = function()
-      return {
+        },
         UI_SendGift_Desc = {
           ContentTC = "贈禮方與收禮方成為好友需滿14天"
         },
@@ -82571,7 +83293,15 @@ local Data = {
         },
         UI_SkinPreview_Accessory_Tail = {
           ContentTC = "背部裝飾·下"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SkinPreview_Accessory_Waist",
+    MaxKey = "UI_SoloTreasure_Evacuation_TotalGains",
+    Loader = function()
+      return {
         UI_SkinPreview_Accessory_Waist = {
           ContentTC = "腰部裝飾"
         },
@@ -82735,20 +83465,15 @@ local Data = {
         },
         UI_Skin_Des_3201 = {
           ContentTC = "身負的鎖鏈與棘刺不僅是對罪惡的懲戒，同時也是對心中正義之火的約束。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Skin_Des_3202",
-    MaxKey = "UI_SpeakName_HaoshiGongren",
-    Loader = function()
-      return {
+        },
         UI_Skin_Des_3202 = {
           ContentTC = "瑰麗的光澤勾勒出令人屏息的曲線，舉手投足，盡是酒香與夜色交融的氤氳吐息。"
         },
         UI_Skin_Des_320201 = {
           ContentTC = "月華作幕，魅影為妝。"
+        },
+        UI_Skin_Des_3203 = {
+          ContentTC = "少女身上的鐘表與齒輪，記錄流逝過往的同時，也在細數著距離毀滅的倒計時。"
         },
         UI_Skin_Des_320301 = {
           ContentTC = "把世界，揉成一段甜美而危險的童話吧。"
@@ -82949,6 +83674,9 @@ local Data = {
         UI_Skin_Name_320201 = {
           ContentTC = "惑夜伶人·卡蜜拉"
         },
+        UI_Skin_Name_3203 = {
+          ContentTC = "卡嘉的衣飾"
+        },
         UI_Skin_Name_320301 = {
           ContentTC = "惡作劇天使"
         },
@@ -83143,7 +83871,15 @@ local Data = {
         },
         UI_SoloTreasure_Evacuation_TotalGains = {
           ContentTC = "本局收穫總價值"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SoloTreasure_EventProgress",
+    MaxKey = "UI_TELEPORTPOINT_NAME_102102_1",
+    Loader = function()
+      return {
         UI_SoloTreasure_EventProgress = {
           ContentTC = "賽程進度"
         },
@@ -83301,15 +84037,7 @@ local Data = {
         },
         UI_SpeakName_HaoshiGongren = {
           ContentTC = "好事的車站工人"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SpeakName_HaoshiWeibing",
-    MaxKey = "UI_TELEPORTPOINT_NAME_EXTERNPRO",
-    Loader = function()
-      return {
+        },
         UI_SpeakName_HaoshiWeibing = {
           ContentTC = "好事的車站衛兵"
         },
@@ -83691,7 +84419,15 @@ local Data = {
         },
         UI_TELEPORTPOINT_NAME_102102_1 = {
           ContentTC = "龍莎要塞下水道"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TELEPORTPOINT_NAME_102102_2",
+    MaxKey = "UI_TEMPLE_DES_81403",
+    Loader = function()
+      return {
         UI_TELEPORTPOINT_NAME_102102_2 = {
           ContentTC = "龍莎要塞模擬戰場"
         },
@@ -83817,15 +84553,7 @@ local Data = {
         },
         UI_TELEPORTPOINT_NAME_EXTERNPRO = {
           ContentTC = "靈鳥回聲 驅離"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TELEPORTPOINT_NAME_EXTERNPRO_1",
-    MaxKey = "UI_TREASURE_COMPLETE",
-    Loader = function()
-      return {
+        },
         UI_TELEPORTPOINT_NAME_EXTERNPRO_1 = {
           ContentTC = "靈鳥回聲·驅離（浮星埠）"
         },
@@ -84249,7 +84977,15 @@ local Data = {
         },
         UI_TEMPLE_DES_81403 = {
           ContentTC = "下落攻擊可擊暈打劫皎皎\n在打劫皎皎到達終點前，不要手下留情"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TEMPLE_DES_81501",
+    MaxKey = "UI_Theater_Mail_Sent",
+    Loader = function()
+      return {
         UI_TEMPLE_DES_81501 = {
           ContentTC = "當下落機關與旋轉機關上的圖案相同時，下落機關會在落至最下方時被消除"
         },
@@ -84405,15 +85141,7 @@ local Data = {
         UI_TRAIN_CLOSE = {
           ContentTC = "點擊空白區域關閉"
         },
-        UI_TREASURE_COMPLETE = {ContentTC = "已挖掘"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_TeamAllGameModes",
-    MaxKey = "UI_Toast_Friend_SearchYourself",
-    Loader = function()
-      return {
+        UI_TREASURE_COMPLETE = {ContentTC = "已挖掘"},
         UI_TeamAllGameModes = {
           ContentTC = "全部委託"
         },
@@ -84789,7 +85517,15 @@ local Data = {
         UI_Theater_Donate_Success = {
           ContentTC = "提交成功"
         },
-        UI_Theater_Mail_Sent = {ContentTC = "已發送"},
+        UI_Theater_Mail_Sent = {ContentTC = "已發送"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Theater_PremiumReward",
+    MaxKey = "UI_Voucher_NotUse",
+    Loader = function()
+      return {
         UI_Theater_PremiumReward = {
           ContentTC = "高級獎勵"
         },
@@ -84863,7 +85599,7 @@ local Data = {
           ContentTC = "屬性詳情"
         },
         UI_Title_SeasonBagPhantomAttribute = {
-          ContentTC = "裝備屬性"
+          ContentTC = "協戰裝備增益"
         },
         UI_Title_SeasonExpSource = {
           ContentTC = "經驗來源"
@@ -84945,15 +85681,7 @@ local Data = {
         },
         UI_Toast_Friend_SearchYourself = {
           ContentTC = "請勿搜索自己的uid"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Toast_Friend_SetStarSuccess",
-    MaxKey = "UI_WEAPON_DESC_20405",
-    Loader = function()
-      return {
+        },
         UI_Toast_Friend_SetStarSuccess = {
           ContentTC = "添加星標成功"
         },
@@ -85152,7 +85880,7 @@ local Data = {
           ContentTC = "完成前置難度後解鎖"
         },
         UI_Unlock_Des_NestBoss = {
-          ContentTC = "解鎖挑戰3難度開啟夢魘迷境"
+          ContentTC = "解鎖普通Ⅰ難度開啟夢魘迷境"
         },
         UI_Unlock_Des_RiftLayers_1 = {
           ContentTC = "通關任意螺旋迷境5層"
@@ -85175,14 +85903,68 @@ local Data = {
         UI_Unlock_Des_RiftLayers_15 = {
           ContentTC = "通關任意螺旋迷鏡75層"
         },
+        UI_Unlock_Des_RiftLayers_16 = {
+          ContentTC = "通關任意螺旋迷鏡80層"
+        },
+        UI_Unlock_Des_RiftLayers_18 = {
+          ContentTC = "通關任意螺旋迷鏡90層"
+        },
         UI_Unlock_Des_RiftLayers_2 = {
           ContentTC = "通關任意螺旋迷境10層"
+        },
+        UI_Unlock_Des_RiftLayers_20 = {
+          ContentTC = "通關任意螺旋迷鏡100層"
+        },
+        UI_Unlock_Des_RiftLayers_21 = {
+          ContentTC = "通關任意螺旋迷鏡105層"
+        },
+        UI_Unlock_Des_RiftLayers_23 = {
+          ContentTC = "通關任意螺旋迷鏡115層"
+        },
+        UI_Unlock_Des_RiftLayers_24 = {
+          ContentTC = "通關任意螺旋迷鏡120層"
+        },
+        UI_Unlock_Des_RiftLayers_25 = {
+          ContentTC = "通關任意螺旋迷鏡125層"
+        },
+        UI_Unlock_Des_RiftLayers_26 = {
+          ContentTC = "通關任意螺旋迷鏡130層"
+        },
+        UI_Unlock_Des_RiftLayers_28 = {
+          ContentTC = "通關任意螺旋迷鏡140層"
+        },
+        UI_Unlock_Des_RiftLayers_29 = {
+          ContentTC = "通關任意螺旋迷鏡145層"
         },
         UI_Unlock_Des_RiftLayers_3 = {
           ContentTC = "通關任意螺旋迷境15層"
         },
+        UI_Unlock_Des_RiftLayers_30 = {
+          ContentTC = "通關任意螺旋迷鏡150層"
+        },
+        UI_Unlock_Des_RiftLayers_31 = {
+          ContentTC = "通關任意螺旋迷鏡155層"
+        },
+        UI_Unlock_Des_RiftLayers_32 = {
+          ContentTC = "通關任意螺旋迷鏡160層"
+        },
+        UI_Unlock_Des_RiftLayers_34 = {
+          ContentTC = "通關任意螺旋迷鏡170層"
+        },
+        UI_Unlock_Des_RiftLayers_35 = {
+          ContentTC = "通關任意螺旋迷鏡175層"
+        },
+        UI_Unlock_Des_RiftLayers_36 = {
+          ContentTC = "通關任意螺旋迷鏡180層"
+        },
+        UI_Unlock_Des_RiftLayers_38 = {
+          ContentTC = "通關任意螺旋迷鏡190層"
+        },
         UI_Unlock_Des_RiftLayers_4 = {
           ContentTC = "通關任意螺旋迷境20層"
+        },
+        UI_Unlock_Des_RiftLayers_40 = {
+          ContentTC = "通關任意螺旋迷鏡200層"
         },
         UI_Unlock_Des_RiftLayers_5 = {
           ContentTC = "通關任意螺旋迷境25層"
@@ -85283,7 +86065,15 @@ local Data = {
         },
         UI_Voucher_NotUse = {
           ContentTC = "不使用代金券"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Voucher_Unavailable",
+    MaxKey = "UI_WEAPON_NAME_20699",
+    Loader = function()
+      return {
         UI_Voucher_Unavailable = {
           ContentTC = "無可用代金券"
         },
@@ -85511,15 +86301,7 @@ local Data = {
         },
         UI_WEAPON_DESC_20405 = {
           ContentTC = "——嗯？阿特拉西亞要毀滅了？無所謂，爆炸吧。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WEAPON_DESC_20406",
-    MaxKey = "UI_Walnut_Dungeon_Opening",
-    Loader = function()
-      return {
+        },
         UI_WEAPON_DESC_20406 = {
           ContentTC = "能讓敵人潰逃的除了易爆的炮彈，還有鋼鋸的齒輪。"
         },
@@ -85853,7 +86635,15 @@ local Data = {
         },
         UI_WEAPON_NAME_20699 = {
           ContentTC = "金屬長弓"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_NAME_310101",
+    MaxKey = "UI_WeaponCardLevel_Popup_HaveUpgraded",
+    Loader = function()
+      return {
         UI_WEAPON_NAME_310101 = {
           ContentTC = "漢塞爾與格雷特"
         },
@@ -86069,15 +86859,7 @@ local Data = {
         },
         UI_Walnut_Dungeon_Opening = {
           ContentTC = "目前開放"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Walnut_Dungeon_Refresh",
-    MaxKey = "UI_WeaponSkin_Name_3010305",
-    Loader = function()
-      return {
+        },
         UI_Walnut_Dungeon_Refresh = {
           ContentTC = "刷新密函委託"
         },
@@ -86431,7 +87213,15 @@ local Data = {
         },
         UI_WeaponCardLevel_Popup_HaveUpgraded = {
           ContentTC = "當前選中的武器中，存在已升級的武器，是否繼續熔煉？"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponCardLevel_Popup_Normal",
+    MaxKey = "UI_Wiki_DefaultSearch",
+    Loader = function()
+      return {
         UI_WeaponCardLevel_Popup_Normal = {
           ContentTC = "是否消耗當前選中的熔煉素材進行熔煉？"
         },
@@ -86560,6 +87350,9 @@ local Data = {
           ContentTC = "疾書凝玄甲，談笑燼千軍。"
         },
         UI_WeaponSkin_Des_3011101 = {ContentTC = "喵。"},
+        UI_WeaponSkin_Des_3011104 = {
+          ContentTC = "喵嗚——砰！"
+        },
         UI_WeaponSkin_Des_3011201 = {ContentTC = "喵喵。"},
         UI_WeaponSkin_Des_3011207 = {
           ContentTC = "初雪融化之前，請不要忘記它原本的模樣。"
@@ -86645,15 +87438,7 @@ local Data = {
         },
         UI_WeaponSkin_Name_3010305 = {
           ContentTC = "碧霄吟·弓（短弓）"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WeaponSkin_Name_3010306",
-    MaxKey = "UI_teamHallModeB_2",
-    Loader = function()
-      return {
+        },
         UI_WeaponSkin_Name_3010306 = {
           ContentTC = "吶喊·長弓"
         },
@@ -86800,6 +87585,7 @@ local Data = {
         UI_WeaponSkin_Name_3011103 = {
           ContentTC = "吶喊·手槍"
         },
+        UI_WeaponSkin_Name_3011104 = {ContentTC = "德古喵"},
         UI_WeaponSkin_Name_3011201 = {
           ContentTC = "貓餅二號"
         },
@@ -86993,7 +87779,15 @@ local Data = {
         },
         UI_Wiki_DefaultSearch = {
           ContentTC = "搜尋詞條標題..."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Wiki_Entrance",
+    MaxKey = "VoiceDes087",
+    Loader = function()
+      return {
         UI_Wiki_Entrance = {
           ContentTC = "阿特拉西亞百科全書"
         },
@@ -87201,15 +87995,7 @@ local Data = {
         },
         UI_teamHallModeB_2 = {
           ContentTC = "武器密函"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_teamHallModeB_3",
-    MaxKey = "VoiceDes165",
-    Loader = function()
-      return {
+        },
         UI_teamHallModeB_3 = {
           ContentTC = "魔之楔密函"
         },
@@ -87493,7 +88279,15 @@ local Data = {
         },
         VoiceDes087 = {
           ContentTC = "關於家人"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "VoiceDes088",
+    MaxKey = "WikiText_20101304",
+    Loader = function()
+      return {
         VoiceDes088 = {
           ContentTC = "關於休息"
         },
@@ -87723,15 +88517,7 @@ local Data = {
         },
         VoiceDes165 = {
           ContentTC = "關於名字"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "VoiceDes166",
-    MaxKey = "WikiText_20300801",
-    Loader = function()
-      return {
+        },
         VoiceDes166 = {
           ContentTC = "關於童年"
         },
@@ -88041,7 +88827,15 @@ local Data = {
         },
         WikiText_20101304 = {
           ContentTC = "為了不讓龍莎事件的真相被埋沒，阿瓦爾在臨死前製定了一個方案：他假裝親手殺死{nickname2}並向富爾維斯投誠，以自己的生命為代價換得讓{nickname2}逃生的機會，並留下了寶貴的錄音證據。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_20101305",
+    MaxKey = "WikiText_40500506",
+    Loader = function()
+      return {
         WikiText_20101305 = {
           ContentTC = "數月前，阿瓦爾誤入阿爾卡諾山，在藥物影響下扮演樂園鎮的鎮民「惡魔」亞蒙數日，最終他恢復了意識，發現了觸媒的秘密，逃離了阿爾卡諾山。在龍莎要塞的戰役中，他於臨終前將這個秘密託付給了{nickname2}。"
         },
@@ -88275,15 +89069,7 @@ local Data = {
         },
         WikiText_20300801 = {
           ContentTC = "身份不明的無由生，性情頑劣，來去無蹤，以「逍遙」為口頭禪。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_20300901",
-    MaxKey = "WikiText_40802302",
-    Loader = function()
-      return {
+        },
         WikiText_20300901 = {
           ContentTC = "刻舟的「姑奶奶」，據刻舟所說脾氣不太好。但顯然刻舟有應對此人的獨特辦法。"
         },
@@ -88649,7 +89435,15 @@ local Data = {
         },
         WikiText_40500506 = {
           ContentTC = "在一名兇手身亡、另一名兇手被十三軍團控制後，案件告終。由於案情涉及軍團機密，具體真相並未對外公佈。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_40500601",
+    MaxKey = "voice_ch_char_Baiheng_vo_topic_02_1",
+    Loader = function()
+      return {
         WikiText_40500601 = {
           ContentTC = "冰湖城的傳統節日，最早可以追溯到海伯利亞建國之初的時代。如今的冰湖城，在節日當晚，人們會戴上面具、穿上戲裝，相聚於燭火通明的蓋雷亞劇院，一同觀賞表演，載歌載舞直至天明。\n在秩序森嚴的冰湖城，這一天是人們唯一可以拋開身份與種族、毫無顧慮地釋放自我的機會。或許這便是銀燭狂歡慶典儘管與城市本身的氣質判然不同，卻能夠一直延續至今的原因。"
         },
@@ -88883,15 +89677,7 @@ local Data = {
         },
         WikiText_40802302 = {
           ContentTC = "四年前的戰爭在阿爾卡諾山中留下了不可挽回的影響。山間的阿爾卡諾鎮被摧毀，村民全部遇難，大量區域變得不適合人類生存。此外，傳頌會士兵撤退時，為了延緩帝國追兵的進軍速度，在山中鋪設了大量地雷。諸多因素疊加在一起，讓帝國在這些年始終沒有對阿爾卡諾山及阿爾卡諾鎮進行收復與重建。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_40802401",
-    MaxKey = "voice_ch_char_Dafu_vo_topic_02_4",
-    Loader = function()
-      return {
+        },
         WikiText_40802401 = {
           ContentTC = "阿爾卡諾鎮位於阿爾卡諾山的山間台地，與阿爾卡諾山同名。起初它的規模很小，隨著鎮民完成了鎮內遊樂園的建設，大量觀光客湧入了阿爾卡諾鎮，小鎮也因此得到了擴建，成為一座繁華的旅遊城鎮。\n四年前的戰爭中，阿爾卡諾鎮曾短暫成為邊境軍團的眾多補給點之一。但隨著戰爭愈演愈烈，很多原本安全的城鎮也被捲入了戰火，阿爾卡諾鎮正是這些被戰爭摧毀的城鎮之一。"
         },
@@ -89247,7 +90033,15 @@ local Data = {
         },
         voice_ch_char_Baiheng_vo_topic_02_1 = {
           ContentTC = "人死如燈滅，一切痕跡湮沒，一切聲息斷絕。那種與世隔絕的寂靜會吞沒一切希望與可能，如果可以，我不希望任何一個病人落入那種境地。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Baiheng_vo_topic_02_2",
+    MaxKey = "voice_ch_char_Feina_vo_birthday",
+    Loader = function()
+      return {
         voice_ch_char_Baiheng_vo_topic_02_2 = {
           ContentTC = "的確如你所說，我……曾經從一場重病中逃出生天。假使讓我再次面對這樣的考驗，我也不知道自己是否還會堅持當初的選擇。"
         },
@@ -89479,15 +90273,7 @@ local Data = {
         },
         voice_ch_char_Dafu_vo_topic_02_4 = {
           ContentTC = "……是的。不過，那已經是過去的事了。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Dafu_vo_topic_02_5",
-    MaxKey = "voice_ch_char_Fuluo_vo_topic_05_1",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Dafu_vo_topic_02_5 = {
           ContentTC = "因為後來的佩劍煉金院偏離了軌道，走在了一條錯誤的路上。它是海伯利亞這座戰車最熾熱的爐芯，但燃料卻是太多人的痛苦和不幸。"
         },
@@ -89841,7 +90627,15 @@ local Data = {
         },
         voice_ch_char_Feina_vo_birthday = {
           ContentTC = "在生日那天，白色的獨角獸{性别:先生|小姐}，回到了{性别:先生|小姐}小小的，溫暖的家。純白羽毛的鳥兒銜來桂葉，魔法師吟唱著帶來歡笑的咒語，勇敢的騎士守在{性别:他|她}身旁，一如往昔。火苗在壁爐裡跳著輕快的舞，雪花自天空送來遙遠的祝福。小小的家啊，搖曳著無可比擬的幸福……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Feina_vo_companio_01",
+    MaxKey = "voice_ch_char_Kajia_vo_topic_04_3",
+    Loader = function()
+      return {
         voice_ch_char_Feina_vo_companio_01 = {
           ContentTC = "答應菲娜，再也再也再也……不要去那些有很多很多壞巫師的危險地方了，好嗎？"
         },
@@ -90073,15 +90867,7 @@ local Data = {
         },
         voice_ch_char_Fuluo_vo_topic_05_1 = {
           ContentTC = "她是被派來侍奉我的女僕，我們沒有任何血緣關係。但比起如今坐在柏羅納宮的那位與我有著相似血脈的皇帝，希爾妲更像是我的「親人」。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Fuluo_vo_topic_05_2",
-    MaxKey = "voice_ch_char_Kezhou_vo_topic_04_1",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Fuluo_vo_topic_05_2 = {
           ContentTC = "她早已習慣對我僭越。在她的眼裡我從來不是什麼「尊貴的殿下」，也不是什麼「皇位覬覦者」，只是「芙羅拉」。而我……喜歡她這樣的僭越。"
         },
@@ -90437,7 +91223,15 @@ local Data = {
         },
         voice_ch_char_Kajia_vo_topic_04_3 = {
           ContentTC = "……死啦。服藥過度走了。走的時候嘴唇都紫了，涎水流了一臉，很不體面。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Kajia_vo_topic_04_4",
+    MaxKey = "voice_ch_char_Maer_vo_birthday",
+    Loader = function()
+      return {
         voice_ch_char_Kajia_vo_topic_04_4 = {
           ContentTC = "沒關係呀，你道歉什麼？她又不是你害死的。那個老太婆是被自己相信的東西害死的，她相信技術能改變世界，相信人性的善意能壓倒惡意，你說傻不傻？"
         },
@@ -90669,15 +91463,7 @@ local Data = {
         },
         voice_ch_char_Kezhou_vo_topic_04_1 = {
           ContentTC = "確實，你這麼一問我能想到不少。啥啥一哥，什麼王，某仙之類，用動物來做外號的尤其多，龍虎獅鶴，飛禽走獸都有，非常熱鬧。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Kezhou_vo_topic_04_2",
-    MaxKey = "voice_ch_char_Nifu_vo_fail",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Kezhou_vo_topic_04_2 = {
           ContentTC = "然後這些外號啊，往往字數越長，功夫越差。四個字的一看就是剛入門，三個字的有頭有臉，兩個字，高手。至於沒有外號的，那都是大宗師了。"
         },
@@ -91031,7 +91817,15 @@ local Data = {
         },
         voice_ch_char_Maer_vo_birthday = {
           ContentTC = "生日快樂！喏，這個給你，是我親手做的胖尾巴小玩偶，和我一個款式哦~我知道的，你早就想這麼揉胖尾巴了吧？嘿嘿，緘默偵探早就已經看穿一切啦！"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Maer_vo_companio_01",
+    MaxKey = "voice_ch_char_Shuimu_vo_battlestart",
+    Loader = function()
+      return {
         voice_ch_char_Maer_vo_companio_01 = {
           ContentTC = "這個布料，這個徽章，這個皮革！希爾妲大姐，你是我的神嗎？！要是還有這種不法之徒的東西需要「妥善處理」，找我就對了，包準給您處理得安全無憂！"
         },
@@ -91261,15 +92055,7 @@ local Data = {
         },
         voice_ch_char_Nifu_vo_fail = {
           ContentTC = "無妨，勝敗只是一時，重振旗鼓從頭再來便是。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Nifu_vo_gain",
-    MaxKey = "voice_ch_char_Songlu_vo_topic_05_3",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Nifu_vo_gain = {
           ContentTC = "我是霧海引渡人，妮弗爾。不必懼怕，此處不是通向霧海之河，你也並非亡靈。請僅僅當我是一個過客吧，亦或是一位見證者。"
         },
@@ -91623,7 +92409,15 @@ local Data = {
         },
         voice_ch_char_Shuimu_vo_battlestart = {
           ContentTC = "我的毒素，正和我甘美的愛情一起沸騰……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Shuimu_vo_be_hit_heavy_r01",
+    MaxKey = "voice_ch_char_Tuosi_vo_die_r02",
+    Loader = function()
+      return {
         voice_ch_char_Shuimu_vo_be_hit_heavy_r01 = {
           ContentTC = "好狠心。"
         },
@@ -91853,15 +92647,7 @@ local Data = {
         },
         voice_ch_char_Songlu_vo_topic_05_3 = {
           ContentTC = "唉，修士們的話我總是聽得半懂不懂的，比如他們總是說貪吃是非常非常嚴重的罪過……可是好像越是大吃大喝的人，地位就越高哦。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Songlu_vo_victory",
-    MaxKey = "voice_ch_char_Xibi_vo_die_r02",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Songlu_vo_victory = {
           ContentTC = "辦場慶功宴吧！……唔，算啦算啦，怪浪費食物的。"
         },
@@ -92217,7 +93003,15 @@ local Data = {
         },
         voice_ch_char_Tuosi_vo_die_r02 = {
           ContentTC = "歌唱……我前所未見的世界……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Tuosi_vo_fail",
+    MaxKey = "voice_ch_char_Yuming_vo_skill02_r02",
+    Loader = function()
+      return {
         voice_ch_char_Tuosi_vo_fail = {
           ContentTC = "悲劇是勇者的受難。"
         },
@@ -92449,15 +93243,7 @@ local Data = {
         },
         voice_ch_char_Xibi_vo_die_r02 = {
           ContentTC = "陛下，您的願望，我……"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Xibi_vo_fail",
-    MaxKey = "voice_ch_char_Zhiliu_vo_topic_01_3",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Xibi_vo_fail = {
           ContentTC = "下次，我定會碾碎這片戰場。"
         },
@@ -92815,7 +93601,15 @@ local Data = {
         },
         voice_ch_char_Yuming_vo_skill02_r02 = {
           ContentTC = "玄蛟，與我破陣。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Yuming_vo_skill02_r03",
+    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
+    Loader = function()
+      return {
         voice_ch_char_Yuming_vo_skill02_r03 = {
           ContentTC = "且托身白刃。"
         },
@@ -93043,15 +93837,7 @@ local Data = {
         },
         voice_ch_char_Zhiliu_vo_topic_01_3 = {
           ContentTC = "對於渺小的人類而言，能夠用自己僅有的籌碼，去償換欲求之物，未嘗不是一件幸事。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Zhiliu_vo_topic_01_4",
-    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Zhiliu_vo_topic_01_4 = {
           ContentTC = "討厭這個答案嗎？那就向我證明，我所言非實吧。"
         },

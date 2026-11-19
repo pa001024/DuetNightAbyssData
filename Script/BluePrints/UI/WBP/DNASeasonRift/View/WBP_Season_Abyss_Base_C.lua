@@ -1096,6 +1096,7 @@ end
 function M:OnShow(ShowTag)
   M.Super.OnShow(self, ShowTag)
   self:RefreshTempBagWarning()
+  self:RefreshSeasonBagReddot()
   self:RestoreMouseCursor()
   self.bBagLongPressActive = false
   self.bBagLongPressFired = false
@@ -1120,10 +1121,14 @@ function M:OnShow(ShowTag)
 end
 
 function M:OnSystemUIUnLoad(UIName)
-  if "ChatMain" ~= UIName then
+  if not IsValid(self) or self.IsBeginToClose or self.IsMarkToRemove then
     return
   end
-  if not IsValid(self) or self.IsBeginToClose or self.IsMarkToRemove then
+  if "DNASeasonBag" == UIName then
+    self:RefreshSeasonBagReddot()
+    return
+  end
+  if "ChatMain" ~= UIName then
     return
   end
   if self.RestoreFocusAfterChat then
@@ -1691,10 +1696,12 @@ function M:FillTrialListByChallenge(Cfg)
       local Title = GText(Conf.Title or "")
       local DetailTitle = GText(Conf.DetailTitle or "")
       local DetailDesc = GText(Conf.DetailDesc or "")
-      local FloorTime = tonumber(Cfg.CompleteTime) or 0
-      local TitleTime = FloorTime > 0 and FloorTime or tonumber(Conf.Param1) or 0
+      local TitleTime = tonumber(Conf.Param1) or 0
       if string.find(DetailTitle, "%%s", 1, false) then
-        local TitleSeconds = math.max(0, math.floor(tonumber(TitleTime) or 0))
+        if TitleTime <= 0 then
+          DebugPrint(string_format("[RiftDetail] [试炼] %s 未配 Param1，按 0 秒显示", tostring(ChallengeId)))
+        end
+        local TitleSeconds = math.max(0, math.floor(TitleTime))
         DetailTitle = string_format(DetailTitle, tostring(TitleSeconds))
       end
       local ParamTime = self:FormatSeconds(tonumber(Conf.Param1) or 0)
@@ -2117,6 +2124,23 @@ function M:InitSeasonBagEntrance()
   local EntranceWidget = EntranceNode.EntranceWidgetList and EntranceNode.EntranceWidgetList.SeasonBag
   DebugPrint("[SeasonAbyss][BagKey] InitSeasonBagEntrance 完成，入口有效:", IsValid(EntranceWidget), "HostAllow:", EntranceNode.bHostAllowGamePadKey, "有SetGamePadKeyVisible:", IsValid(EntranceWidget) and EntranceWidget.SetGamePadKeyVisible ~= nil or false, "KeyController有效:", IsValid(EntranceWidget) and IsValid(EntranceWidget.Key_Controller) or false)
   self:RefreshSeasonBagEntranceKey(UIUtils.IsGamepadInput())
+end
+
+function M:RefreshSeasonBagReddot()
+  local Tab = self.Tab
+  local EntranceNode = IsValid(Tab) and Tab.WBP_Com_Tab_Node_Entrance or nil
+  local EntranceWidget = self.SeasonBagSoundEntrance
+  if IsValid(EntranceNode) then
+    local EntranceList = EntranceNode.EntranceWidgetList
+    local Widget = EntranceList and EntranceList.SeasonBag
+    if IsValid(Widget) then
+      EntranceWidget = Widget
+    end
+  end
+  if not IsValid(EntranceWidget) or type(EntranceWidget.RefreshTempBagReddot) ~= "function" then
+    return
+  end
+  EntranceWidget:RefreshTempBagReddot(DNASeasonUtils.IsTempBackpackHasItem())
 end
 
 function M:RefreshSeasonBagEntranceKey(bGamepad)

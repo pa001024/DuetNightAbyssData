@@ -124884,13 +124884,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
   },
   BP_ZLPoint01 = {
-    X = -36940.0,
-    Y = 40.0,
-    Z = -19452.210938,
+    X = -40890.449219,
+    Y = 5547.22998,
+    Z = -8996.870117,
     R = 0.0,
-    SubRegionId = 106301,
+    SubRegionId = 106001,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   },
   Mechanism_DongguoCharge_Mo_162440023 = {
     X = 33003.0,
@@ -130005,13 +130005,13 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_1"
   },
   BP_ZZZEnd = {
-    X = -38250.0,
-    Y = -6680.0,
-    Z = -3840.0,
+    X = -38560.0,
+    Y = -6600.0,
+    Z = 2120.0,
     R = 0.0,
-    SubRegionId = 106301,
+    SubRegionId = 106001,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   },
   BP_ZZZstart = {
     X = -17710.0,
@@ -131584,9 +131584,9 @@ local QuestGuidePointLoc = {
     Y = 18513.640625,
     Z = 425.119995,
     R = 0.0,
-    SubRegionId = 106301,
+    SubRegionId = 106001,
     FloorId = 0,
-    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_3"
+    TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   },
   yt_gongren43 = {
     X = -35916.179688,
@@ -155232,9 +155232,9 @@ local QuestGuidePointLoc = {
     TeleportPointName = "UI_TELEPORTPOINT_NAME_106001_4"
   },
   Drop_Kajia_drop_enter12080107_142480755 = {
-    X = -91104.84375,
-    Y = -11702.55957,
-    Z = -341.040009,
+    X = -68477.375,
+    Y = -2391.170654,
+    Z = 529.210815,
     R = 0.0,
     SubRegionId = 106001,
     FloorId = 0,

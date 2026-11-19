@@ -242,7 +242,7 @@ return {
             key = "1746709440225561053",
             type = "ShowGuideButtonNode",
             name = "Button显示/隐藏信息",
-            pos = {x = 1501.9999999999998, y = 312.01190473595443},
+            pos = {x = 1499.9999999999998, y = 312.01190473595443},
             propsData = {
               ShowEnable = true,
               MessageId = 302702,
@@ -252,7 +252,7 @@ return {
               IsControlPlayer = false,
               IsTimePause = true,
               IsShowCursor = true,
-              HighLightUIPath = "ArmoryMain.EMListView_SubTab:4",
+              HighLightUIPath = "ArmoryMain.EMListView_SubTab:5",
               UICompName = "TextBlock_Name",
               GamePadWidgetName = "",
               IsAutoClick = false,
@@ -848,7 +848,7 @@ return {
             key = "175664327849429839488",
             type = "ShowGuideButtonNode",
             name = "Button显示/隐藏信息",
-            pos = {x = 1332, y = 16},
+            pos = {x = 1330.3333333333333, y = 11},
             propsData = {
               ShowEnable = true,
               MessageId = 300002,

@@ -6639,6 +6639,7 @@
     ],
     "source": [
       "gallery",
+      "dungeon",
       "abyssDungeon",
       "riftNormal",
       "dungeonSpawn"
@@ -12776,6 +12777,7 @@
     ],
     "source": [
       "gallery",
+      "dungeon",
       "riftNormal",
       "dungeonSpawn"
     ]

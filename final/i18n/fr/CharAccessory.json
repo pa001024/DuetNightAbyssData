@@ -3453,16 +3453,16 @@
   },
   {
     "id": 21021,
-    "name": "UI_Accessory_Name_21021",
-    "desc": "UI_Accessory_Desc_21021",
+    "name": "Sillage envoûtant",
+    "desc": "Gravez votre trace dans le cœur de vos ennemis.",
     "icon": "T_Fashion_Fx58",
     "rarity": 5,
     "unlock": "Disponible via l’échange de Prismes"
   },
   {
     "id": 21022,
-    "name": "UI_Accessory_Name_21022",
-    "desc": "UI_Accessory_Desc_21022",
+    "name": "Sillage sacré – Blanc ivoire",
+    "desc": "La poussière d’étoiles et les plumes semées dans son sillage sont les braises laissées par une foi répandue à travers le monde.",
     "icon": "T_Fashion_Fx60",
     "rarity": 5,
     "unlock": "Disponible via l’échange de Prismes"

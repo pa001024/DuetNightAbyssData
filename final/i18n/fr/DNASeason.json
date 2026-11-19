@@ -18,7 +18,7 @@
           "quests": [
             {
               "id": 1020060101,
-              "desc": "Event_TargetDes_1020060101",
+              "desc": "Équiper simultanément <H>4</> équipements transcendants <H>rares</> ou de rareté supérieure",
               "target": 1,
               "targetIds": [
                 1020060028
@@ -30,7 +30,7 @@
             },
             {
               "id": 1020060102,
-              "desc": "Event_TargetDes_1020060102",
+              "desc": "Terminer <H>5</> missions « Expulsion » ou « Précaution » en difficulté <H>« Facile I »</> ou supérieure",
               "target": 5,
               "targetIds": [
                 1020060001
@@ -42,7 +42,7 @@
             },
             {
               "id": 1020060103,
-              "desc": "Event_TargetDes_1020060103",
+              "desc": "Atteindre le niveau de transcendance <H>20</>",
               "target": 1,
               "targetIds": [
                 1020060006
@@ -53,7 +53,7 @@
             },
             {
               "id": 1020060104,
-              "desc": "Event_TargetDes_1020060104",
+              "desc": "Démanteler <H>20</> équipements transcendants <H>rares</> ou de rareté supérieure",
               "target": 20,
               "targetIds": [
                 1020060011
@@ -65,7 +65,7 @@
             },
             {
               "id": 1020060105,
-              "desc": "Event_TargetDes_1020060105",
+              "desc": "Sertir <H>1</> gemme sur un équipement transcendant <H>rare</> ou de rareté supérieure",
               "target": 1,
               "targetIds": [
                 1020060013
@@ -77,7 +77,7 @@
             },
             {
               "id": 1020060106,
-              "desc": "Event_TargetDes_1020060106",
+              "desc": "Perfectionner <H>1</> équipement transcendant jusqu’au <H>niveau 1</>",
               "target": 1,
               "targetIds": [
                 1020060016
@@ -89,7 +89,7 @@
             },
             {
               "id": 1020060107,
-              "desc": "Event_TargetDes_1020060107",
+              "desc": "Terminer l’étage <H>30</> de la Faille d’abondance",
               "target": 1,
               "targetIds": [
                 1020060018
@@ -101,7 +101,7 @@
             },
             {
               "id": 1020060108,
-              "desc": "Event_TargetDes_1020060108",
+              "desc": "Consommer <H>4</> Carnets de voyage pour améliorer le Bonus de voyage",
               "target": 4,
               "targetIds": [
                 1020060044
@@ -119,7 +119,7 @@
           "quests": [
             {
               "id": 1020060201,
-              "desc": "Event_TargetDes_1020060201",
+              "desc": "Vaincre la <H>Geôlière de la fournaise</> dans la Faille cauchemardesque en difficulté <H>« Difficile II »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060033
@@ -131,7 +131,7 @@
             },
             {
               "id": 1020060202,
-              "desc": "Event_TargetDes_1020060202",
+              "desc": "Terminer <H>5</> missions « Expulsion » ou « Précaution » en difficulté <H>« Normal I »</> ou supérieure",
               "target": 5,
               "targetIds": [
                 1020060002
@@ -143,7 +143,7 @@
             },
             {
               "id": 1020060203,
-              "desc": "Event_TargetDes_1020060203",
+              "desc": "Obtenir <H>3</> gemmes de <H>niveau 2</> de n’importe quel type",
               "target": 3,
               "targetIds": [
                 1020060040
@@ -155,7 +155,7 @@
             },
             {
               "id": 1020060204,
-              "desc": "Event_TargetDes_1020060204",
+              "desc": "Atteindre le niveau de transcendance <H>60</>",
               "target": 1,
               "targetIds": [
                 1020060007
@@ -166,7 +166,7 @@
             },
             {
               "id": 1020060205,
-              "desc": "Event_TargetDes_1020060205",
+              "desc": "Vaincre <H>Sibylle</> dans la Faille cauchemardesque en difficulté <H>« Difficile I »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060032
@@ -178,7 +178,7 @@
             },
             {
               "id": 1020060206,
-              "desc": "Event_TargetDes_1020060206",
+              "desc": "Terminer l’étage <H>60</> de la Faille d’abondance",
               "target": 1,
               "targetIds": [
                 1020060019
@@ -190,7 +190,7 @@
             },
             {
               "id": 1020060207,
-              "desc": "Event_TargetDes_1020060207",
+              "desc": "Équiper simultanément <H>7</> équipements transcendants <H>rares</> ou de rareté supérieure",
               "target": 1,
               "targetIds": [
                 1020060029
@@ -202,7 +202,7 @@
             },
             {
               "id": 1020060208,
-              "desc": "Event_TargetDes_1020060208",
+              "desc": "Démanteler <H>60</> équipements transcendants <H>rares</> ou de rareté supérieure",
               "target": 60,
               "targetIds": [
                 1020060011
@@ -214,7 +214,7 @@
             },
             {
               "id": 1020060209,
-              "desc": "Event_TargetDes_1020060209",
+              "desc": "Sertir <H>3</> gemmes",
               "target": 3,
               "targetIds": [
                 1020060013
@@ -226,7 +226,7 @@
             },
             {
               "id": 1020060210,
-              "desc": "Event_TargetDes_1020060210",
+              "desc": "Effectuer <H>1</> trempe sur un équipement transcendant",
               "target": 1,
               "targetIds": [
                 1020060024
@@ -238,7 +238,7 @@
             },
             {
               "id": 1020060211,
-              "desc": "Event_TargetDes_1020060211",
+              "desc": "Effectuer <H>2</> enchantements sur de l’équipement transcendant",
               "target": 2,
               "targetIds": [
                 1020060026
@@ -250,7 +250,7 @@
             },
             {
               "id": 1020060212,
-              "desc": "Event_TargetDes_1020060212",
+              "desc": "Consommer <H>8</> Carnets de voyage pour améliorer le Bonus de voyage",
               "target": 8,
               "targetIds": [
                 1020060045
@@ -268,7 +268,7 @@
           "quests": [
             {
               "id": 1020060301,
-              "desc": "Event_TargetDes_1020060301",
+              "desc": "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême III »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060035
@@ -280,7 +280,7 @@
             },
             {
               "id": 1020060302,
-              "desc": "Event_TargetDes_1020060302",
+              "desc": "Terminer <H>10</> missions « Expulsion » ou « Précaution » en difficulté <H>« Difficile I »</> ou supérieure",
               "target": 10,
               "targetIds": [
                 1020060003
@@ -292,7 +292,7 @@
             },
             {
               "id": 1020060303,
-              "desc": "Event_TargetDes_1020060303",
+              "desc": "Obtenir <H>3</> gemmes de <H>niveau 3</> de n’importe quel type",
               "target": 3,
               "targetIds": [
                 1020060041
@@ -304,7 +304,7 @@
             },
             {
               "id": 1020060304,
-              "desc": "Event_TargetDes_1020060304",
+              "desc": "Atteindre le niveau de transcendance <H>75</>",
               "target": 1,
               "targetIds": [
                 1020060008
@@ -315,7 +315,7 @@
             },
             {
               "id": 1020060305,
-              "desc": "Event_TargetDes_1020060305",
+              "desc": "Vaincre <H>L’Éclose</> dans la Faille cauchemardesque en difficulté <H>« Extrême II »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060034
@@ -327,7 +327,7 @@
             },
             {
               "id": 1020060306,
-              "desc": "Event_TargetDes_1020060306",
+              "desc": "Équiper simultanément <H>7</> équipements transcendants <H>légendaires</> ou de rareté supérieure",
               "target": 1,
               "targetIds": [
                 1020060030
@@ -339,7 +339,7 @@
             },
             {
               "id": 1020060307,
-              "desc": "Event_TargetDes_1020060307",
+              "desc": "Perfectionner <H>5</> équipements transcendants jusqu’au <H>niveau 5</>",
               "target": 5,
               "targetIds": [
                 1020060017
@@ -351,7 +351,7 @@
             },
             {
               "id": 1020060308,
-              "desc": "Event_TargetDes_1020060308",
+              "desc": "Effectuer <H>2</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
               "target": 2,
               "targetIds": [
                 1020060025
@@ -363,7 +363,7 @@
             },
             {
               "id": 1020060309,
-              "desc": "Event_TargetDes_1020060309",
+              "desc": "Effectuer <H>4</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
               "target": 4,
               "targetIds": [
                 1020060027
@@ -375,7 +375,7 @@
             },
             {
               "id": 1020060310,
-              "desc": "Event_TargetDes_1020060310",
+              "desc": "Sertir <H>6</> gemmes de <H>niveau 2</> ou supérieur sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
               "target": 6,
               "targetIds": [
                 1020060014
@@ -387,7 +387,7 @@
             },
             {
               "id": 1020060311,
-              "desc": "Event_TargetDes_1020060311",
+              "desc": "Terminer l’étage <H>100</> de la Faille d’abondance",
               "target": 1,
               "targetIds": [
                 1020060020
@@ -399,7 +399,7 @@
             },
             {
               "id": 1020060312,
-              "desc": "Event_TargetDes_1020060312",
+              "desc": "Terminer l’étage <H>100</> de la Faille de gloire",
               "target": 1,
               "targetIds": [
                 1020060021
@@ -411,7 +411,7 @@
             },
             {
               "id": 1020060313,
-              "desc": "Event_TargetDes_1020060313",
+              "desc": "Consommer <H>12</> Carnets de voyage pour améliorer le Bonus de voyage",
               "target": 12,
               "targetIds": [
                 1020060046
@@ -429,7 +429,7 @@
           "quests": [
             {
               "id": 1020060401,
-              "desc": "Event_TargetDes_1020060401",
+              "desc": "Terminer l’étage <H>120</> de la Faille de gloire",
               "target": 1,
               "targetIds": [
                 1020060022
@@ -441,7 +441,7 @@
             },
             {
               "id": 1020060402,
-              "desc": "Event_TargetDes_1020060402",
+              "desc": "Terminer <H>10</> missions « Expulsion » ou « Précaution » en difficulté <H>« Extrême IV »</> ou supérieure",
               "target": 10,
               "targetIds": [
                 1020060004
@@ -453,7 +453,7 @@
             },
             {
               "id": 1020060403,
-              "desc": "Event_TargetDes_1020060403",
+              "desc": "Obtenir <H>1</> gemme de <H>niveau 4</> de n’importe quel type",
               "target": 1,
               "targetIds": [
                 1020060042
@@ -465,7 +465,7 @@
             },
             {
               "id": 1020060404,
-              "desc": "Event_TargetDes_1020060404",
+              "desc": "Atteindre le niveau de transcendance <H>85</>",
               "target": 1,
               "targetIds": [
                 1020060009
@@ -476,7 +476,7 @@
             },
             {
               "id": 1020060405,
-              "desc": "Event_TargetDes_1020060405",
+              "desc": "Vaincre le <H>Monstre mystérieux</> dans la Faille cauchemardesque en difficulté <H>« Extrême V »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060036
@@ -488,7 +488,7 @@
             },
             {
               "id": 1020060406,
-              "desc": "Event_TargetDes_1020060406",
+              "desc": "Vaincre <H>« Le Jugement » Maman Lapin</> dans la Faille cauchemardesque en difficulté <H>« Extrême V »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060037
@@ -500,7 +500,7 @@
             },
             {
               "id": 1020060407,
-              "desc": "Event_TargetDes_1020060407",
+              "desc": "Équiper <H>1</> équipement transcendant <H>mythique</>",
               "target": 1,
               "targetIds": [
                 1020060031
@@ -512,7 +512,7 @@
             },
             {
               "id": 1020060408,
-              "desc": "Event_TargetDes_1020060408",
+              "desc": "Effectuer <H>3</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
               "target": 3,
               "targetIds": [
                 1020060025
@@ -524,7 +524,7 @@
             },
             {
               "id": 1020060409,
-              "desc": "Event_TargetDes_1020060409",
+              "desc": "Effectuer <H>6</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
               "target": 6,
               "targetIds": [
                 1020060027
@@ -543,7 +543,7 @@
           "quests": [
             {
               "id": 1020060501,
-              "desc": "Event_TargetDes_1020060501",
+              "desc": "Terminer l’étage <H>130</> de la Faille de gloire",
               "target": 1,
               "targetIds": [
                 1020060023
@@ -555,7 +555,7 @@
             },
             {
               "id": 1020060502,
-              "desc": "Event_TargetDes_1020060502",
+              "desc": "Terminer <H>50</> missions « Expulsion » ou « Précaution » en difficulté <H>« Extrême VI »</> ou supérieure",
               "target": 50,
               "targetIds": [
                 1020060005
@@ -567,7 +567,7 @@
             },
             {
               "id": 1020060503,
-              "desc": "Event_TargetDes_1020060503",
+              "desc": "Obtenir <H>1</> gemme de <H>niveau 5</>",
               "target": 1,
               "targetIds": [
                 1020060043
@@ -579,7 +579,7 @@
             },
             {
               "id": 1020060504,
-              "desc": "Event_TargetDes_1020060504",
+              "desc": "Vaincre <H>Sibylle</> dans la Faille cauchemardesque en difficulté <H>« Extrême VIII »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060038
@@ -591,7 +591,7 @@
             },
             {
               "id": 1020060505,
-              "desc": "Event_TargetDes_1020060505",
+              "desc": "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême IX »</> ou supérieure",
               "target": 1,
               "targetIds": [
                 1020060039
@@ -603,7 +603,7 @@
             },
             {
               "id": 1020060506,
-              "desc": "Event_TargetDes_1020060506",
+              "desc": "Effectuer <H>10</> sertissages avec des gemmes de <H>niveau 4</> ou supérieur sur de l’équipement transcendant <H>rare</> ou de rareté supérieure",
               "target": 10,
               "targetIds": [
                 1020060015
@@ -615,7 +615,7 @@
             },
             {
               "id": 1020060507,
-              "desc": "Event_TargetDes_1020060507",
+              "desc": "Effectuer <H>4</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
               "target": 4,
               "targetIds": [
                 1020060025
@@ -627,7 +627,7 @@
             },
             {
               "id": 1020060508,
-              "desc": "Event_TargetDes_1020060508",
+              "desc": "Effectuer <H>8</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure",
               "target": 8,
               "targetIds": [
                 1020060027
@@ -639,7 +639,7 @@
             },
             {
               "id": 1020060509,
-              "desc": "Event_TargetDes_1020060509",
+              "desc": "Démanteler <H>200</> équipements transcendants <H>légendaires</> ou de rareté supérieure",
               "target": 200,
               "targetIds": [
                 1020060012
@@ -651,7 +651,7 @@
             },
             {
               "id": 1020060510,
-              "desc": "Event_TargetDes_1020060510",
+              "desc": "Atteindre le niveau de transcendance <H>100</>",
               "target": 1,
               "targetIds": [
                 1020060010
@@ -697,7 +697,7 @@
       "tierLevel": 1,
       "name": "Facile",
       "nameTier": "Ⅰ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>5</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>5</>",
       "monsterLevel": 100
     },
     {
@@ -705,7 +705,7 @@
       "tierLevel": 1,
       "name": "Facile",
       "nameTier": "Ⅱ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>10</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>10</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 115
     },
     {
@@ -713,7 +713,7 @@
       "tierLevel": 2,
       "name": "Normal",
       "nameTier": "Ⅰ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>15</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>15</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 130,
       "unlockCondition": 29002,
       "unlockText": "Terminer l’étage 30 dans n’importe quelle Faille en spirale"
@@ -723,7 +723,7 @@
       "tierLevel": 2,
       "name": "Normal",
       "nameTier": "Ⅱ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>25</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>25</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 145,
       "unlockCondition": 29003,
       "unlockText": "Terminer l’étage 45 dans n’importe quelle Faille en spirale"
@@ -733,7 +733,7 @@
       "tierLevel": 3,
       "name": "Difficile",
       "nameTier": "Ⅰ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>35</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>35</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 165,
       "unlockCondition": 29004,
       "unlockText": "Terminer l’étage 60 dans n’importe quelle Faille en spirale"
@@ -743,20 +743,20 @@
       "tierLevel": 3,
       "name": "Difficile",
       "nameTier": "Ⅱ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>45</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>45</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 180,
       "unlockCondition": 29005,
-      "unlockText": "UI_Unlock_Des_RiftLayers_16"
+      "unlockText": "Terminer l’étage 80 dans n’importe quelle Faille en spirale"
     },
     {
       "id": 7,
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅰ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+40 %</>\n– Pièces de la Faille obtenues <Highlight>+30 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+20 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+40 %</>\n– Pièces de la Faille obtenues <Highlight>+30 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+20 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 200,
       "unlockCondition": 29006,
-      "unlockText": "UI_Unlock_Des_RiftLayers_20",
+      "unlockText": "Terminer l’étage 100 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -777,10 +777,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅱ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 208,
       "unlockCondition": 29007,
-      "unlockText": "UI_Unlock_Des_RiftLayers_24",
+      "unlockText": "Terminer l’étage 120 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -801,10 +801,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅲ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 216,
       "unlockCondition": 29008,
-      "unlockText": "UI_Unlock_Des_RiftLayers_26",
+      "unlockText": "Terminer l’étage 130 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -825,10 +825,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅳ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 224,
       "unlockCondition": 29009,
-      "unlockText": "UI_Unlock_Des_RiftLayers_28",
+      "unlockText": "Terminer l’étage 140 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -849,10 +849,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅴ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 232,
       "unlockCondition": 29010,
-      "unlockText": "UI_Unlock_Des_RiftLayers_30",
+      "unlockText": "Terminer l’étage 150 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -873,10 +873,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅵ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 240,
       "unlockCondition": 29011,
-      "unlockText": "UI_Unlock_Des_RiftLayers_32",
+      "unlockText": "Terminer l’étage 160 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -897,10 +897,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅶ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 256,
       "unlockCondition": 29012,
-      "unlockText": "UI_Unlock_Des_RiftLayers_34",
+      "unlockText": "Terminer l’étage 170 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -921,10 +921,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅷ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 272,
       "unlockCondition": 29013,
-      "unlockText": "UI_Unlock_Des_RiftLayers_36",
+      "unlockText": "Terminer l’étage 180 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -945,10 +945,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅸ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 288,
       "unlockCondition": 29014,
-      "unlockText": "UI_Unlock_Des_RiftLayers_38",
+      "unlockText": "Terminer l’étage 190 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -969,10 +969,10 @@
       "tierLevel": 4,
       "name": "Extrême",
       "nameTier": "Ⅹ",
-      "tips": "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté",
+      "tips": "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté",
       "monsterLevel": 304,
       "unlockCondition": 29015,
-      "unlockText": "UI_Unlock_Des_RiftLayers_40",
+      "unlockText": "Terminer l’étage 200 dans n’importe quelle Faille en spirale",
       "dropBonus": [
         {
           "id": 2,
@@ -992,25 +992,25 @@
   "buffTypes": [
     {
       "id": "EquipMaterial",
-      "desc": "SeasonBuff_EquipMaterial",
+      "desc": "Gain de matériaux d’équipement\net de Sceaux iridescents",
       "icon": "T_Season_DropBuff_02",
       "smallIcon": "T_Season_MiniDropBuff_02"
     },
     {
       "id": "GemPiece",
-      "desc": "SeasonBuff_GemPiece",
+      "desc": "Gain de fragments de gemme",
       "icon": "T_Season_DropBuff_01",
       "smallIcon": "T_Season_MiniDropBuff_01"
     },
     {
       "id": "SeasonCoin",
-      "desc": "SeasonBuff_SeasonCoin",
+      "desc": "Gain de Pièces de la Faille",
       "icon": "T_Season_DropBuff_05",
       "smallIcon": "T_Season_MiniDropBuff_05"
     },
     {
       "id": "SeasonExp",
-      "desc": "SeasonBuff_SeasonExp",
+      "desc": "Gain d’EXP de transcendance",
       "icon": "T_Season_DropBuff_03",
       "smallIcon": "T_Season_MiniDropBuff_03"
     }
@@ -1309,25 +1309,25 @@
       "id": 1,
       "name": "Équipement transcendant",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_01"
+      "fullToast": "Limite d’équipements transcendants atteinte"
     },
     {
       "id": 2,
-      "name": "Équipement du Partenaire",
+      "name": "Équipement de partenaire",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_02"
+      "fullToast": "Limite d’équipements de partenaires atteinte"
     },
     {
       "id": 3,
       "name": "Gemmes",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_03"
+      "fullToast": "Limite de gemmes atteinte"
     },
     {
       "id": 4,
       "name": "Consommables",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_04"
+      "fullToast": "Limite de consommables atteinte"
     }
   ],
   "stashTabs": [

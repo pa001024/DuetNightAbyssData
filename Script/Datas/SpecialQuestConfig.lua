@@ -2930,6 +2930,17 @@ return ReadOnly("SpecialQuestConfig", {
     TalkTriggerId = 1001,
     UniversalConfigId = 12080107
   },
+  [12080110] = {
+    BuffId = T.RT_1,
+    FailCustomEvent = "Fail",
+    QuestChainId = 120801,
+    QuestFailTalkTriggerId = 1002,
+    SpecialConfigId = 12080110,
+    StoryPath = "SpecialQuest\\ActiveKajia\\Kajia_gotoyw.story",
+    SubRegionIds = T.RT_6,
+    TalkTriggerId = 1001,
+    UniversalConfigId = 12080110
+  },
   [20020901] = {
     FailCustomEvent = "Fail",
     QuestChainId = 200209,

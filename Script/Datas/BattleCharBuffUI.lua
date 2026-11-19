@@ -384,5 +384,12 @@ return ReadOnly("BattleCharBuffUI", {
     },
     ID = 1039901,
     Type = "LastTime"
+  },
+  [1069901] = {
+    BuffId = {
+      [0] = 1069901
+    },
+    ID = 1069901,
+    Type = "Layer"
   }
 })

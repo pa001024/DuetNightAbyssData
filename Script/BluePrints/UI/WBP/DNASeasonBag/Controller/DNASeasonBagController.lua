@@ -192,13 +192,17 @@ function M:OnAvatarDataChanged(Avatar)
     self.Selection = SeasonBagModel:FindSelection(self.Selection.ItemUid)
   end
   self.CraftSelection = self.CraftSelection and SeasonBagModel:FindSelection(self.CraftSelection.ItemUid)
-  local Uids = {}
-  for _, Uid in ipairs(self.RecycleUids) do
-    if SeasonBagCraftModel.GetRecycleSelection(SeasonBagModel, Uid, self:IsRecycleOnly(), self.BagPageIndex) then
-      Uids[#Uids + 1] = Uid
+  local Counts = {}
+  for Uid, SelectedCount in pairs(self.RecycleCounts) do
+    local Info = SeasonBagCraftModel.GetRecycleSelection(SeasonBagModel, Uid, self:IsRecycleOnly(), self.BagPageIndex)
+    if Info then
+      local Count = Info.bEquip and 1 or math.min(SelectedCount, Info.Count or 0)
+      if Count > 0 then
+        Counts[Uid] = Count
+      end
     end
   end
-  self.RecycleUids = Uids
+  self.RecycleCounts = Counts
   if self.EnchantCandidates and not SeasonBagModel:FindSelection(self.EnchantCandidates.ItemUid) then
     self.EnchantCandidates = nil
   end

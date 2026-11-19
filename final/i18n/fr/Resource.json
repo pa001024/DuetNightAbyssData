@@ -15520,11 +15520,11 @@
     "name": "Bon de Chant du Firmament",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
-    "desc": "Réduction de 300 Gemmes de Phoxène pour tout achat d’au moins 1 280 Gemmes de Phoxène"
+    "desc": "Permet d’acheter à prix réduit des apparences d’armes de la série « Chant du Firmament »."
   },
   {
     "id": 120009,
-    "name": "RESOURCE_NAME_120009",
+    "name": "Bon du Sifflet",
     "icon": "T_Resource_DiscountTicket_01",
     "rarity": 5,
     "desc": "Réduction de 360 Gemmes de Phoxène pour tout achat d’au moins 480 Gemmes de Phoxène"
@@ -27922,7 +27922,7 @@
   },
   {
     "id": 7001001,
-    "name": "RESOURCE_NAME_7001001",
+    "name": "Fragment de gemme",
     "icon": "T_Season_Gem_Piece01",
     "rarity": 1,
     "dnaSeason": {
@@ -27931,7 +27931,7 @@
   },
   {
     "id": 7001002,
-    "name": "RESOURCE_NAME_7001002",
+    "name": "升华装备",
     "icon": "T_Season_General",
     "rarity": 5,
     "access": [
@@ -27942,70 +27942,70 @@
   },
   {
     "id": 7001003,
-    "name": "RESOURCE_NAME_7001003",
+    "name": "Anneau au vortex gravé",
     "icon": "T_Season_DG_0703_06",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001003",
+    "desc": "Lorsque les invocations des personnages Hydro infligent des dégâts, elles ignorent une partie de la DÉF de la cible.",
     "access": [
       "Faille cauchemardesque (« Au pays des rêves »)"
     ]
   },
   {
     "id": 7001004,
-    "name": "RESOURCE_NAME_7001004",
+    "name": "Anneau à la marque gravée",
     "icon": "T_Season_DG_0703_05",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001004",
+    "desc": "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont une chance d’appliquer une Faiblesse Pyro à la cible pendant un certain temps.",
     "access": [
       "Faille cauchemardesque (« Au pays des rêves »)"
     ]
   },
   {
     "id": 7001005,
-    "name": "RESOURCE_NAME_7001005",
+    "name": "Anneau à la tempête gravée",
     "icon": "T_Season_DG_0703_02",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001005",
+    "desc": "Les DGT d’arme des personnages Anémo augmentent d’une valeur correspondant à un certain pourcentage de leur Puissance de Surabondance.",
     "access": [
       "Faille cauchemardesque (« Au pays des rêves »)"
     ]
   },
   {
     "id": 7001006,
-    "name": "RESOURCE_NAME_7001006",
+    "name": "Anneau au grondement gravé",
     "icon": "T_Season_DG_0703_04",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001006",
+    "desc": "Lorsque les personnages Électro infligent des Dégâts de compétence, ils ont une chance de répéter ces dégâts.",
     "access": [
       "Faille cauchemardesque (« Au pays des rêves »)"
     ]
   },
   {
     "id": 7001007,
-    "name": "RESOURCE_NAME_7001007",
+    "name": "Anneau à l’éclat gravé",
     "icon": "T_Season_DG_0703_03",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001007",
+    "desc": "Lorsqu’un personnage Lumino déclenche un Désordre, ses Dégâts de compétence augmentent pendant un certain temps.",
     "access": [
       "Faille cauchemardesque (« Au pays des rêves »)"
     ]
   },
   {
     "id": 7001008,
-    "name": "RESOURCE_NAME_7001008",
+    "name": "Anneau à la métaphore gravée",
     "icon": "T_Season_DG_0703_01",
     "rarity": 10,
-    "desc": "RESOURCE_DESC_7001008",
+    "desc": "Lorsque les personnages Umbro infligent des DGT d’arme, ils ont une chance d’obtenir 1 cumul de Dégâts supplémentaires d’un attribut aléatoire pendant un certain temps, jusqu’à 10 cumuls par attribut.",
     "access": [
       "Faille cauchemardesque (« Au pays des rêves »)"
     ]
   },
   {
     "id": 7001101,
-    "name": "RESOURCE_NAME_7001101",
+    "name": "Rubis – Niv. 1",
     "icon": "T_Season_Gem_Red01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001101",
+    "desc": "Casque ou gants : ATQ Pyro +1 %.\nPlastron ou bottes : PV max +12 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +15 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28017,10 +28017,10 @@
   },
   {
     "id": 7001102,
-    "name": "RESOURCE_NAME_7001102",
+    "name": "Rubis – Niv. 2",
     "icon": "T_Season_Gem_Red02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001102",
+    "desc": "Casque ou gants : ATQ Pyro +2 %.\nPlastron ou bottes : PV max +24 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +30 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28032,10 +28032,10 @@
   },
   {
     "id": 7001103,
-    "name": "RESOURCE_NAME_7001103",
+    "name": "Rubis – Niv. 3",
     "icon": "T_Season_Gem_Red03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001103",
+    "desc": "Casque ou gants : ATQ Pyro +3 %.\nPlastron ou bottes : PV max +36 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +45 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28047,10 +28047,10 @@
   },
   {
     "id": 7001104,
-    "name": "RESOURCE_NAME_7001104",
+    "name": "Rubis – Niv. 4",
     "icon": "T_Season_Gem_Red04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001104",
+    "desc": "Casque ou gants : ATQ Pyro +4 %.\nPlastron ou bottes : PV max +48 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +60 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28062,10 +28062,10 @@
   },
   {
     "id": 7001105,
-    "name": "RESOURCE_NAME_7001105",
+    "name": "Rubis – Niv. 5",
     "icon": "T_Season_Gem_Red05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001105",
+    "desc": "Casque ou gants : ATQ Pyro +5 %.\nPlastron ou bottes : PV max +60 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +75 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28077,10 +28077,10 @@
   },
   {
     "id": 7001201,
-    "name": "RESOURCE_NAME_7001201",
+    "name": "Saphir – Niv. 1",
     "icon": "T_Season_Gem_Blue01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001201",
+    "desc": "Casque ou gants : ATQ Hydro +1 %.\nPlastron ou bottes : Régénération de PV +12.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +5 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28092,10 +28092,10 @@
   },
   {
     "id": 7001202,
-    "name": "RESOURCE_NAME_7001202",
+    "name": "Saphir – Niv. 2",
     "icon": "T_Season_Gem_Blue02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001202",
+    "desc": "Casque ou gants : ATQ Hydro +2 %.\nPlastron ou bottes : Régénération de PV +24.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +10 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28107,10 +28107,10 @@
   },
   {
     "id": 7001203,
-    "name": "RESOURCE_NAME_7001203",
+    "name": "Saphir – Niv. 3",
     "icon": "T_Season_Gem_Blue03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001203",
+    "desc": "Casque ou gants : ATQ Hydro +3 %.\nPlastron ou bottes : Régénération de PV +36.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +15 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28122,10 +28122,10 @@
   },
   {
     "id": 7001204,
-    "name": "RESOURCE_NAME_7001204",
+    "name": "Saphir – Niv. 4",
     "icon": "T_Season_Gem_Blue04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001204",
+    "desc": "Casque ou gants : ATQ Hydro +4 %.\nPlastron ou bottes : Régénération de PV +48.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +20 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28137,10 +28137,10 @@
   },
   {
     "id": 7001205,
-    "name": "RESOURCE_NAME_7001205",
+    "name": "Saphir – Niv. 5",
     "icon": "T_Season_Gem_Blue05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001205",
+    "desc": "Casque ou gants : ATQ Hydro +5 %.\nPlastron ou bottes : Régénération de PV +60.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +25 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28152,10 +28152,10 @@
   },
   {
     "id": 7001301,
-    "name": "RESOURCE_NAME_7001301",
+    "name": "Émeraude – Niv. 1",
     "icon": "T_Season_Gem_Green01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001301",
+    "desc": "Casque ou gants : ATQ Anémo +1 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +1.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +5 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28167,10 +28167,10 @@
   },
   {
     "id": 7001302,
-    "name": "RESOURCE_NAME_7001302",
+    "name": "Émeraude – Niv. 2",
     "icon": "T_Season_Gem_Green02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001302",
+    "desc": "Casque ou gants : ATQ Anémo +2 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +2.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +10 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28182,10 +28182,10 @@
   },
   {
     "id": 7001303,
-    "name": "RESOURCE_NAME_7001303",
+    "name": "Émeraude – Niv. 3",
     "icon": "T_Season_Gem_Green03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001303",
+    "desc": "Casque ou gants : ATQ Anémo +3 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +3.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +15 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28197,10 +28197,10 @@
   },
   {
     "id": 7001304,
-    "name": "RESOURCE_NAME_7001304",
+    "name": "Émeraude – Niv. 4",
     "icon": "T_Season_Gem_Green04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001304",
+    "desc": "Casque ou gants : ATQ Anémo +4 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +4.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +20 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28212,10 +28212,10 @@
   },
   {
     "id": 7001305,
-    "name": "RESOURCE_NAME_7001305",
+    "name": "Émeraude – Niv. 5",
     "icon": "T_Season_Gem_Green05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001305",
+    "desc": "Casque ou gants : ATQ Anémo +5 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +5.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +25 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28227,10 +28227,10 @@
   },
   {
     "id": 7001401,
-    "name": "RESOURCE_NAME_7001401",
+    "name": "Améthyste – Niv. 1",
     "icon": "T_Season_Gem_Purple01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001401",
+    "desc": "Casque ou gants : ATQ Électro +1 %.\nPlastron ou bottes : Bouclier max +12 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +5 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28242,10 +28242,10 @@
   },
   {
     "id": 7001402,
-    "name": "RESOURCE_NAME_7001402",
+    "name": "Améthyste – Niv. 2",
     "icon": "T_Season_Gem_Purple02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001402",
+    "desc": "Casque ou gants : ATQ Électro +2 %.\nPlastron ou bottes : Bouclier max +24 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +10 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28257,10 +28257,10 @@
   },
   {
     "id": 7001403,
-    "name": "RESOURCE_NAME_7001403",
+    "name": "Améthyste – Niv. 3",
     "icon": "T_Season_Gem_Purple03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001403",
+    "desc": "Casque ou gants : ATQ Électro +3 %.\nPlastron ou bottes : Bouclier max +36 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +15 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28272,10 +28272,10 @@
   },
   {
     "id": 7001404,
-    "name": "RESOURCE_NAME_7001404",
+    "name": "Améthyste – Niv. 4",
     "icon": "T_Season_Gem_Purple04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001404",
+    "desc": "Casque ou gants : ATQ Électro +4 %.\nPlastron ou bottes : Bouclier max +48 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +20 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28287,10 +28287,10 @@
   },
   {
     "id": 7001405,
-    "name": "RESOURCE_NAME_7001405",
+    "name": "Améthyste – Niv. 5",
     "icon": "T_Season_Gem_Purple05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001405",
+    "desc": "Casque ou gants : ATQ Électro +5 %.\nPlastron ou bottes : Bouclier max +60 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +25 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28302,10 +28302,10 @@
   },
   {
     "id": 7001501,
-    "name": "RESOURCE_NAME_7001501",
+    "name": "Topaze – Niv. 1",
     "icon": "T_Season_Gem_Yellow01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001501",
+    "desc": "Casque ou gants : ATQ Lumino +1 %.\nPlastron ou bottes : DÉF +12 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +8 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28317,10 +28317,10 @@
   },
   {
     "id": 7001502,
-    "name": "RESOURCE_NAME_7001502",
+    "name": "Topaze – Niv. 2",
     "icon": "T_Season_Gem_Yellow02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001502",
+    "desc": "Casque ou gants : ATQ Lumino +2 %.\nPlastron ou bottes : DÉF +24 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +16 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28332,10 +28332,10 @@
   },
   {
     "id": 7001503,
-    "name": "RESOURCE_NAME_7001503",
+    "name": "Topaze – Niv. 3",
     "icon": "T_Season_Gem_Yellow03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001503",
+    "desc": "Casque ou gants : ATQ Lumino +3 %.\nPlastron ou bottes : DÉF +36 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +24 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28347,10 +28347,10 @@
   },
   {
     "id": 7001504,
-    "name": "RESOURCE_NAME_7001504",
+    "name": "Topaze – Niv. 4",
     "icon": "T_Season_Gem_Yellow04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001504",
+    "desc": "Casque ou gants : ATQ Lumino +4 %.\nPlastron ou bottes : DÉF +48 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +32 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28362,10 +28362,10 @@
   },
   {
     "id": 7001505,
-    "name": "RESOURCE_NAME_7001505",
+    "name": "Topaze – Niv. 5",
     "icon": "T_Season_Gem_Yellow05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001505",
+    "desc": "Casque ou gants : ATQ Lumino +5 %.\nPlastron ou bottes : DÉF +60 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +40 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28377,10 +28377,10 @@
   },
   {
     "id": 7001601,
-    "name": "RESOURCE_NAME_7001601",
+    "name": "Onyx – Niv. 1",
     "icon": "T_Season_Gem_Black01",
     "rarity": 2,
-    "desc": "RESOURCE_DESC_7001601",
+    "desc": "Casque ou gants : ATQ Umbro +1 %.\nPlastron ou bottes : Lucidité max +12 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +5 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28392,10 +28392,10 @@
   },
   {
     "id": 7001602,
-    "name": "RESOURCE_NAME_7001602",
+    "name": "Onyx – Niv. 2",
     "icon": "T_Season_Gem_Black02",
     "rarity": 3,
-    "desc": "RESOURCE_DESC_7001602",
+    "desc": "Casque ou gants : ATQ Umbro +2 %.\nPlastron ou bottes : Lucidité max +24 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +10 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28407,10 +28407,10 @@
   },
   {
     "id": 7001603,
-    "name": "RESOURCE_NAME_7001603",
+    "name": "Onyx – Niv. 3",
     "icon": "T_Season_Gem_Black03",
     "rarity": 4,
-    "desc": "RESOURCE_DESC_7001603",
+    "desc": "Casque ou gants : ATQ Umbro +3 %.\nPlastron ou bottes : Lucidité max +36 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +15 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28422,10 +28422,10 @@
   },
   {
     "id": 7001604,
-    "name": "RESOURCE_NAME_7001604",
+    "name": "Onyx – Niv. 4",
     "icon": "T_Season_Gem_Black04",
     "rarity": 5,
-    "desc": "RESOURCE_DESC_7001604",
+    "desc": "Casque ou gants : ATQ Umbro +4 %.\nPlastron ou bottes : Lucidité max +48 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +20 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,
@@ -28437,10 +28437,10 @@
   },
   {
     "id": 7001605,
-    "name": "RESOURCE_NAME_7001605",
+    "name": "Onyx – Niv. 5",
     "icon": "T_Season_Gem_Black05",
     "rarity": 6,
-    "desc": "RESOURCE_DESC_7001605",
+    "desc": "Casque ou gants : ATQ Umbro +5 %.\nPlastron ou bottes : Lucidité max +60 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +25 %.",
     "dnaSeason": {
       "bagTabId": 3,
       "inlayType": 0,

@@ -193,7 +193,7 @@
   },
   {
     "id": 10034,
-    "name": "卡嘉的肖像",
+    "name": "狂想工程師的肖像",
     "desc": "可將頭像更換為卡嘉的形象。",
     "icon": "T_Head_Kajia"
   },
@@ -295,19 +295,19 @@
   },
   {
     "id": 20017,
-    "name": "卡嘉的肖像·盛裝",
+    "name": "狂想工程師的肖像·天使",
     "desc": "適用於頭像。",
     "icon": "T_Head_Kajia01"
   },
   {
     "id": 20018,
-    "name": "UI_PlayerHead_Name_20018",
+    "name": "華胥藥師的肖像·月華",
     "desc": "適用於頭像。",
     "icon": "T_Head_Baiheng02"
   },
   {
     "id": 20019,
-    "name": "UI_PlayerHead_Name_20019",
+    "name": "完美女僕的肖像·月華",
     "desc": "適用於頭像。",
     "icon": "T_Head_Xier02"
   },
@@ -1459,7 +1459,7 @@
   },
   {
     "id": 30192,
-    "name": "貓貓凝視",
+    "name": "粉紅貓貓頭",
     "desc": "適用於頭像。",
     "icon": "T_Head_Art_0044"
   },

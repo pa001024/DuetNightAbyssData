@@ -374,5 +374,11 @@ return ReadOnly("CustomGesture", {
     GestureTag = "Gesture",
     Name = "1.7黎瑟03",
     ReleaseWheel = 41074
+  },
+  [2060] = {
+    GestureId = 2060,
+    GestureTag = "Gesture",
+    Name = "喝彩",
+    ReleaseWheel = 41027
   }
 })

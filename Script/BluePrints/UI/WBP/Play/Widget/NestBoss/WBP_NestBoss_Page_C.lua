@@ -42,6 +42,7 @@ function M:Initialize(Initializer)
   self.bBagLongPressActive = false
   self.bBagLongPressFired = false
   self.EnterPopup = nil
+  self.BagEntranceWidget = nil
 end
 
 function M:Construct()
@@ -81,6 +82,7 @@ function M:OnShow(ShowTag)
   self:StopBagLongPress()
   self:RefreshSeasonBagEntranceKey(UIUtils.IsGamepadInput())
   self:RefreshTopCurrency()
+  self:RefreshBagReddot()
 end
 
 function M:Destruct()
@@ -104,6 +106,7 @@ function M:Destruct()
   self.TitleWidget = nil
   self.TitleWidgetCache = nil
   self.TopCurrencyWidgets = nil
+  self.BagEntranceWidget = nil
   M.Super.Destruct(self)
 end
 
@@ -941,6 +944,7 @@ end
 function M:InitSeasonBagEntrance()
   local UIConfig = self:IsMobilePlatform() and SEASON_BAG_ENTRANCE_PATH_M or SEASON_BAG_ENTRANCE_PATH_P
   if self:IsMobilePlatform() and self:MountBagEntranceToPosRight(UIConfig) then
+    self:RefreshBagReddot()
     return
   end
   local EntranceNode = self.Tab and self.Tab.WBP_Com_Tab_Node_Entrance
@@ -957,6 +961,7 @@ function M:InitSeasonBagEntrance()
   })
   self:HideEntranceMenuKeyHint()
   self:RefreshSeasonBagEntranceKey(UIUtils.IsGamepadInput())
+  self:RefreshBagReddot()
 end
 
 function M:HideEntranceMenuKeyHint()
@@ -990,6 +995,27 @@ function M:RefreshSeasonBagEntranceKey(bGamepad)
   end
 end
 
+function M:GetBagEntranceWidget()
+  local EntranceNode = self.Tab and self.Tab.WBP_Com_Tab_Node_Entrance
+  local Widget = EntranceNode and EntranceNode.EntranceWidgetList and EntranceNode.EntranceWidgetList.SeasonBag
+  if IsValid(Widget) then
+    self.BagEntranceWidget = Widget
+    return Widget
+  end
+  if IsValid(self.BagEntranceWidget) then
+    return self.BagEntranceWidget
+  end
+  return nil
+end
+
+function M:RefreshBagReddot(bShow)
+  local Widget = self:GetBagEntranceWidget()
+  if not IsValid(Widget) or type(Widget.RefreshTempBagReddot) ~= "function" then
+    return
+  end
+  Widget:RefreshTempBagReddot(bShow)
+end
+
 function M:MountBagEntranceToPosRight(UIConfig)
   local PosRight = self.Tab and self.Tab.Pos_Right
   if not IsValid(PosRight) then
@@ -1005,6 +1031,7 @@ function M:MountBagEntranceToPosRight(UIConfig)
     DebugPrint("[NestBoss] 背包入口创建失败（资源加载不到）:", UIConfig)
     return false
   end
+  self.BagEntranceWidget = Widget
   PosRight:AddChild(Widget)
   PosRight:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
   DebugPrint("[NestBoss] 背包入口已挂到 Tab.Pos_Right（Mobile 端）:", UIConfig)
@@ -1589,6 +1616,9 @@ function M:OnSystemUIUnLoad(UIName)
       self:FocusSelfForKeyboard()
     end
     return
+  end
+  if "DNASeasonBag" == UIName then
+    self:RefreshBagReddot()
   end
   if not self.IsInSelectState then
     return

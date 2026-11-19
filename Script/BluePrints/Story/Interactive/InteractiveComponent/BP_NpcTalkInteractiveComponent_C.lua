@@ -52,6 +52,7 @@ function BP_NpcTalkInteractiveComponent_C:ReceiveEndPlay()
     self:TryExitInterativeTalkState()
   end
   self:DeInitDailyTalk()
+  self.Super.ReceiveEndPlay(self)
 end
 
 function BP_NpcTalkInteractiveComponent_C:DisableNameDisplay()
@@ -149,6 +150,9 @@ end
 
 function BP_NpcTalkInteractiveComponent_C:BtnPressed(PlayerActor)
   if self:IsForbidden() then
+    return
+  end
+  if self:IsInInteractive() then
     return
   end
   self:SwitchState(ETalkInteractiveState.InteractiveTalk, PlayerActor)

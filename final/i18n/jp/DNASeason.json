@@ -18,7 +18,7 @@
           "quests": [
             {
               "id": 1020060101,
-              "desc": "Event_TargetDes_1020060101",
+              "desc": "<H>レア</>以上の昇華装備を同時に<H>4</>個装着する",
               "target": 1,
               "targetIds": [
                 1020060028
@@ -30,7 +30,7 @@
             },
             {
               "id": 1020060102,
-              "desc": "Event_TargetDes_1020060102",
+              "desc": "難易度<H>「イージーⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>5</>回クリアする",
               "target": 5,
               "targetIds": [
                 1020060001
@@ -42,7 +42,7 @@
             },
             {
               "id": 1020060103,
-              "desc": "Event_TargetDes_1020060103",
+              "desc": "昇華レベルがLv.<H>20</>に到達する",
               "target": 1,
               "targetIds": [
                 1020060006
@@ -53,7 +53,7 @@
             },
             {
               "id": 1020060104,
-              "desc": "Event_TargetDes_1020060104",
+              "desc": "<H>レア</>以上の昇華装備を<H>20</>個分解する",
               "target": 20,
               "targetIds": [
                 1020060011
@@ -65,7 +65,7 @@
             },
             {
               "id": 1020060105,
-              "desc": "Event_TargetDes_1020060105",
+              "desc": "<H>レア</>以上の昇華装備に宝石を<H>1</>個装着する",
               "target": 1,
               "targetIds": [
                 1020060013
@@ -77,7 +77,7 @@
             },
             {
               "id": 1020060106,
-              "desc": "Event_TargetDes_1020060106",
+              "desc": "昇華装備<H>1</>個を<H>精鍛</>でLv.<H>1</>まで強化する",
               "target": 1,
               "targetIds": [
                 1020060016
@@ -89,7 +89,7 @@
             },
             {
               "id": 1020060107,
-              "desc": "Event_TargetDes_1020060107",
+              "desc": "「豊穣の迷境」の<H>30</>層をクリアする",
               "target": 1,
               "targetIds": [
                 1020060018
@@ -101,7 +101,7 @@
             },
             {
               "id": 1020060108,
-              "desc": "Event_TargetDes_1020060108",
+              "desc": "旅の記録を累計<H>4</>個消費し、旅路強化をアップする",
               "target": 4,
               "targetIds": [
                 1020060044
@@ -119,7 +119,7 @@
           "quests": [
             {
               "id": 1020060201,
-              "desc": "Event_TargetDes_1020060201",
+              "desc": "悪夢の迷境で、難易度<H>「ハードⅡ」</>以上の<H>煉火の典獄</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060033
@@ -131,7 +131,7 @@
             },
             {
               "id": 1020060202,
-              "desc": "Event_TargetDes_1020060202",
+              "desc": "難易度<H>「ノーマルⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>5</>回クリアする",
               "target": 5,
               "targetIds": [
                 1020060002
@@ -143,7 +143,7 @@
             },
             {
               "id": 1020060203,
-              "desc": "Event_TargetDes_1020060203",
+              "desc": "<H>Lv.2</>の宝石を<H>3</>個獲得する",
               "target": 3,
               "targetIds": [
                 1020060040
@@ -155,7 +155,7 @@
             },
             {
               "id": 1020060204,
-              "desc": "Event_TargetDes_1020060204",
+              "desc": "昇華レベルがLv.<H>60</>に到達する",
               "target": 1,
               "targetIds": [
                 1020060007
@@ -166,7 +166,7 @@
             },
             {
               "id": 1020060205,
-              "desc": "Event_TargetDes_1020060205",
+              "desc": "悪夢の迷境で、難易度<H>「ハードⅠ」</>以上の<H>シビル</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060032
@@ -178,7 +178,7 @@
             },
             {
               "id": 1020060206,
-              "desc": "Event_TargetDes_1020060206",
+              "desc": "「豊穣の迷境」の<H>60</>層をクリアする",
               "target": 1,
               "targetIds": [
                 1020060019
@@ -190,7 +190,7 @@
             },
             {
               "id": 1020060207,
-              "desc": "Event_TargetDes_1020060207",
+              "desc": "<H>レア</>以上の昇華装備を同時に<H>7</>個装着する",
               "target": 1,
               "targetIds": [
                 1020060029
@@ -202,7 +202,7 @@
             },
             {
               "id": 1020060208,
-              "desc": "Event_TargetDes_1020060208",
+              "desc": "<H>レア</>以上の昇華装備を<H>60</>個分解する",
               "target": 60,
               "targetIds": [
                 1020060011
@@ -214,7 +214,7 @@
             },
             {
               "id": 1020060209,
-              "desc": "Event_TargetDes_1020060209",
+              "desc": "宝石を<H>3</>個装着する",
               "target": 3,
               "targetIds": [
                 1020060013
@@ -226,7 +226,7 @@
             },
             {
               "id": 1020060210,
-              "desc": "Event_TargetDes_1020060210",
+              "desc": "昇華装備に<H>1</>回焼き入れを行う",
               "target": 1,
               "targetIds": [
                 1020060024
@@ -238,7 +238,7 @@
             },
             {
               "id": 1020060211,
-              "desc": "Event_TargetDes_1020060211",
+              "desc": "昇華装備に<H>2</>回エンチャントを行う",
               "target": 2,
               "targetIds": [
                 1020060026
@@ -250,7 +250,7 @@
             },
             {
               "id": 1020060212,
-              "desc": "Event_TargetDes_1020060212",
+              "desc": "旅の記録を累計<H>8</>個消費し、旅路強化をアップする",
               "target": 8,
               "targetIds": [
                 1020060045
@@ -268,7 +268,7 @@
           "quests": [
             {
               "id": 1020060301,
-              "desc": "Event_TargetDes_1020060301",
+              "desc": "悪夢の迷境で、難易度<H>「チャレンジⅢ」</>以上の<H>雪国の野獣</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060035
@@ -280,7 +280,7 @@
             },
             {
               "id": 1020060302,
-              "desc": "Event_TargetDes_1020060302",
+              "desc": "難易度<H>「ハードⅠ」</>以上で「駆逐」または「サバイバル」の依頼を<H>10</>回クリアする",
               "target": 10,
               "targetIds": [
                 1020060003
@@ -292,7 +292,7 @@
             },
             {
               "id": 1020060303,
-              "desc": "Event_TargetDes_1020060303",
+              "desc": "任意の<H>Lv.3</>の宝石を<H>3</>個獲得する",
               "target": 3,
               "targetIds": [
                 1020060041
@@ -304,7 +304,7 @@
             },
             {
               "id": 1020060304,
-              "desc": "Event_TargetDes_1020060304",
+              "desc": "昇華レベルがLv.<H>75</>に到達する",
               "target": 1,
               "targetIds": [
                 1020060008
@@ -315,7 +315,7 @@
             },
             {
               "id": 1020060305,
-              "desc": "Event_TargetDes_1020060305",
+              "desc": "悪夢の迷境で、難易度<H>「チャレンジⅡ」</>以上の<H>羽化せし者</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060034
@@ -327,7 +327,7 @@
             },
             {
               "id": 1020060306,
-              "desc": "Event_TargetDes_1020060306",
+              "desc": "<H>エピック</>以上の昇華装備を同時に<H>7</>個装着する",
               "target": 1,
               "targetIds": [
                 1020060030
@@ -339,7 +339,7 @@
             },
             {
               "id": 1020060307,
-              "desc": "Event_TargetDes_1020060307",
+              "desc": "昇華装備<H>5</>個を<H>精鍛</>でLv.<H>5</>まで強化する",
               "target": 5,
               "targetIds": [
                 1020060017
@@ -351,7 +351,7 @@
             },
             {
               "id": 1020060308,
-              "desc": "Event_TargetDes_1020060308",
+              "desc": "<H>エピック</>以上の昇華装備に<H>2</>回焼き入れを行う",
               "target": 2,
               "targetIds": [
                 1020060025
@@ -363,7 +363,7 @@
             },
             {
               "id": 1020060309,
-              "desc": "Event_TargetDes_1020060309",
+              "desc": "<H>エピック</>以上の昇華装備に<H>4</>回エンチャントを行う",
               "target": 4,
               "targetIds": [
                 1020060027
@@ -375,7 +375,7 @@
             },
             {
               "id": 1020060310,
-              "desc": "Event_TargetDes_1020060310",
+              "desc": "<H>エピック</>以上の昇華装備に、<H>Lv.2</>以上の宝石を<H>6</>個装着する",
               "target": 6,
               "targetIds": [
                 1020060014
@@ -387,7 +387,7 @@
             },
             {
               "id": 1020060311,
-              "desc": "Event_TargetDes_1020060311",
+              "desc": "「豊穣の迷境」の<H>100</>層をクリアする",
               "target": 1,
               "targetIds": [
                 1020060020
@@ -399,7 +399,7 @@
             },
             {
               "id": 1020060312,
-              "desc": "Event_TargetDes_1020060312",
+              "desc": "「栄光の迷境」の<H>100</>層をクリアする",
               "target": 1,
               "targetIds": [
                 1020060021
@@ -411,7 +411,7 @@
             },
             {
               "id": 1020060313,
-              "desc": "Event_TargetDes_1020060313",
+              "desc": "旅の記録を累計<H>12</>個消費し、旅路強化をアップする",
               "target": 12,
               "targetIds": [
                 1020060046
@@ -429,7 +429,7 @@
           "quests": [
             {
               "id": 1020060401,
-              "desc": "Event_TargetDes_1020060401",
+              "desc": "「栄光の迷境」の<H>120</>層をクリアする",
               "target": 1,
               "targetIds": [
                 1020060022
@@ -441,7 +441,7 @@
             },
             {
               "id": 1020060402,
-              "desc": "Event_TargetDes_1020060402",
+              "desc": "難易度<H>「チャレンジⅣ」</>以上で「駆逐」または「サバイバル」の依頼を<H>10</>回クリアする",
               "target": 10,
               "targetIds": [
                 1020060004
@@ -453,7 +453,7 @@
             },
             {
               "id": 1020060403,
-              "desc": "Event_TargetDes_1020060403",
+              "desc": "任意の<H>Lv.4</>の宝石を<H>1</>個獲得する",
               "target": 1,
               "targetIds": [
                 1020060042
@@ -465,7 +465,7 @@
             },
             {
               "id": 1020060404,
-              "desc": "Event_TargetDes_1020060404",
+              "desc": "昇華レベルがLv.<H>85</>に到達する",
               "target": 1,
               "targetIds": [
                 1020060009
@@ -476,7 +476,7 @@
             },
             {
               "id": 1020060405,
-              "desc": "Event_TargetDes_1020060405",
+              "desc": "悪夢の迷境で、難易度<H>「チャレンジⅤ」</>以上の<H>謎の怪物</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060036
@@ -488,7 +488,7 @@
             },
             {
               "id": 1020060406,
-              "desc": "Event_TargetDes_1020060406",
+              "desc": "悪夢の迷境で、難易度<H>「チャレンジⅤ」</>以上の<H>「審判」ウサギママ</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060037
@@ -500,7 +500,7 @@
             },
             {
               "id": 1020060407,
-              "desc": "Event_TargetDes_1020060407",
+              "desc": "<H>ミシック</>レアリティの昇華装備を<H>1</>個装着する",
               "target": 1,
               "targetIds": [
                 1020060031
@@ -512,7 +512,7 @@
             },
             {
               "id": 1020060408,
-              "desc": "Event_TargetDes_1020060408",
+              "desc": "<H>エピック</>以上の昇華装備に<H>3</>回焼き入れを行う",
               "target": 3,
               "targetIds": [
                 1020060025
@@ -524,7 +524,7 @@
             },
             {
               "id": 1020060409,
-              "desc": "Event_TargetDes_1020060409",
+              "desc": "<H>エピック</>以上の昇華装備に<H>6</>回エンチャントを行う",
               "target": 6,
               "targetIds": [
                 1020060027
@@ -543,7 +543,7 @@
           "quests": [
             {
               "id": 1020060501,
-              "desc": "Event_TargetDes_1020060501",
+              "desc": "「栄光の迷境」の<H>130</>層をクリアする",
               "target": 1,
               "targetIds": [
                 1020060023
@@ -555,7 +555,7 @@
             },
             {
               "id": 1020060502,
-              "desc": "Event_TargetDes_1020060502",
+              "desc": "難易度<H>「チャレンジⅥ」</>以上で「駆逐」または「サバイバル」の依頼を<H>50</>回クリアする",
               "target": 50,
               "targetIds": [
                 1020060005
@@ -567,7 +567,7 @@
             },
             {
               "id": 1020060503,
-              "desc": "Event_TargetDes_1020060503",
+              "desc": "<H>Lv.5</>の宝石を<H>1</>個獲得する",
               "target": 1,
               "targetIds": [
                 1020060043
@@ -579,7 +579,7 @@
             },
             {
               "id": 1020060504,
-              "desc": "Event_TargetDes_1020060504",
+              "desc": "悪夢の迷境で、難易度<H>「チャレンジⅧ」</>以上の<H>シビル</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060038
@@ -591,7 +591,7 @@
             },
             {
               "id": 1020060505,
-              "desc": "Event_TargetDes_1020060505",
+              "desc": "悪夢の迷境で、難易度<H>「チャレンジⅨ」</>以上の<H>雪国の野獣</>を倒す",
               "target": 1,
               "targetIds": [
                 1020060039
@@ -603,7 +603,7 @@
             },
             {
               "id": 1020060506,
-              "desc": "Event_TargetDes_1020060506",
+              "desc": "<H>レア</>以上の昇華装備に、<H>Lv.4</>以上の宝石を<H>10</>回装着する",
               "target": 10,
               "targetIds": [
                 1020060015
@@ -615,7 +615,7 @@
             },
             {
               "id": 1020060507,
-              "desc": "Event_TargetDes_1020060507",
+              "desc": "<H>エピック</>以上の昇華装備に<H>4</>回焼き入れを行う",
               "target": 4,
               "targetIds": [
                 1020060025
@@ -627,7 +627,7 @@
             },
             {
               "id": 1020060508,
-              "desc": "Event_TargetDes_1020060508",
+              "desc": "<H>エピック</>以上の昇華装備に<H>8</>回エンチャントを行う",
               "target": 8,
               "targetIds": [
                 1020060027
@@ -639,7 +639,7 @@
             },
             {
               "id": 1020060509,
-              "desc": "Event_TargetDes_1020060509",
+              "desc": "<H>エピック</>以上の昇華装備を<H>200</>個分解する",
               "target": 200,
               "targetIds": [
                 1020060012
@@ -651,7 +651,7 @@
             },
             {
               "id": 1020060510,
-              "desc": "Event_TargetDes_1020060510",
+              "desc": "昇華レベルがLv.<H>100</>に到達する",
               "target": 1,
               "targetIds": [
                 1020060010
@@ -695,25 +695,25 @@
     {
       "id": 1,
       "tierLevel": 1,
-      "name": "イージー",
+      "name": "・獲得する昇華装備の強度上限 <Highlight>10</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "nameTier": "Ⅰ",
-      "tips": "・獲得装備の強度上限 <Highlight>5</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>5</>",
       "monsterLevel": 100
     },
     {
       "id": 2,
       "tierLevel": 1,
-      "name": "イージー",
+      "name": "・獲得する昇華装備の強度上限 <Highlight>10</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "nameTier": "Ⅱ",
-      "tips": "・獲得装備の強度上限 <Highlight>10</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>10</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 115
     },
     {
       "id": 3,
       "tierLevel": 2,
-      "name": "ノーマル",
+      "name": "・獲得する昇華装備の強度上限 <Highlight>25</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "nameTier": "Ⅰ",
-      "tips": "・獲得装備の強度上限 <Highlight>15</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>15</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 130,
       "unlockCondition": 29002,
       "unlockText": "いずれかの螺旋の迷境の30層をクリア"
@@ -721,9 +721,9 @@
     {
       "id": 4,
       "tierLevel": 2,
-      "name": "ノーマル",
+      "name": "・獲得する昇華装備の強度上限 <Highlight>25</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "nameTier": "Ⅱ",
-      "tips": "・獲得装備の強度上限 <Highlight>25</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>25</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 145,
       "unlockCondition": 29003,
       "unlockText": "いずれかの螺旋の迷境の45層をクリア"
@@ -731,9 +731,9 @@
     {
       "id": 5,
       "tierLevel": 3,
-      "name": "ハード",
+      "name": "・獲得する昇華装備の強度上限 <Highlight>45</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "nameTier": "Ⅰ",
-      "tips": "・獲得装備の強度上限 <Highlight>35</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>35</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 165,
       "unlockCondition": 29004,
       "unlockText": "いずれかの螺旋の迷境の60層をクリア"
@@ -741,22 +741,22 @@
     {
       "id": 6,
       "tierLevel": 3,
-      "name": "ハード",
+      "name": "・獲得する昇華装備の強度上限 <Highlight>45</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "nameTier": "Ⅱ",
-      "tips": "・獲得装備の強度上限 <Highlight>45</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>45</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 180,
       "unlockCondition": 29005,
-      "unlockText": "UI_Unlock_Des_RiftLayers_16"
+      "unlockText": "いずれかの螺旋の迷境の80層をクリア"
     },
     {
       "id": 7,
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅰ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+40%</>\n・迷境古銭獲得量 <Highlight>+30%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+20%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+40%</>\n・迷境古銭獲得量 <Highlight>+30%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+20%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 200,
       "unlockCondition": 29006,
-      "unlockText": "UI_Unlock_Des_RiftLayers_20",
+      "unlockText": "いずれかの螺旋の迷境の100層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -777,10 +777,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅱ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+80%</>\n・迷境古銭獲得量 <Highlight>+60%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+40%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+80%</>\n・迷境古銭獲得量 <Highlight>+60%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+40%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 208,
       "unlockCondition": 29007,
-      "unlockText": "UI_Unlock_Des_RiftLayers_24",
+      "unlockText": "いずれかの螺旋の迷境の120層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -801,10 +801,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅲ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n ・昇華経験値獲得量 <Highlight>+120%</>\n ・迷境古銭獲得量 <Highlight>+90%</>\n ・精造、分解、穴開け素材の獲得量 <Highlight>+60%</>\n ・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+120%</>\n・迷境古銭獲得量 <Highlight>+90%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+60%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 216,
       "unlockCondition": 29008,
-      "unlockText": "UI_Unlock_Des_RiftLayers_26",
+      "unlockText": "いずれかの螺旋の迷境の130層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -825,10 +825,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅳ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+160%</>\n・迷境古銭獲得量 <Highlight>+120%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+80%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+160%</>\n・迷境古銭獲得量 <Highlight>+120%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+80%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 224,
       "unlockCondition": 29009,
-      "unlockText": "UI_Unlock_Des_RiftLayers_28",
+      "unlockText": "いずれかの螺旋の迷境の140層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -849,10 +849,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅴ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+200%</>\n・迷境古銭獲得量 <Highlight>+150%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+100%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+200%</>\n・迷境古銭獲得量 <Highlight>+150%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+100%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 232,
       "unlockCondition": 29010,
-      "unlockText": "UI_Unlock_Des_RiftLayers_30",
+      "unlockText": "いずれかの螺旋の迷境の150層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -873,10 +873,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅵ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+240%</>\n・迷境古銭獲得量 <Highlight>+180%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+120%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+240%</>\n・迷境古銭獲得量 <Highlight>+180%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+120%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 240,
       "unlockCondition": 29011,
-      "unlockText": "UI_Unlock_Des_RiftLayers_32",
+      "unlockText": "いずれかの螺旋の迷境の160層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -897,10 +897,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅶ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+280%</>\n・迷境古銭獲得量 <Highlight>+210%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+140%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+280%</>\n・迷境古銭獲得量 <Highlight>+210%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+140%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 256,
       "unlockCondition": 29012,
-      "unlockText": "UI_Unlock_Des_RiftLayers_34",
+      "unlockText": "いずれかの螺旋の迷境の170層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -921,10 +921,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅷ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+320%</>\n・迷境古銭獲得量 <Highlight>+240%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+160%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+320%</>\n・迷境古銭獲得量 <Highlight>+240%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+160%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 272,
       "unlockCondition": 29013,
-      "unlockText": "UI_Unlock_Des_RiftLayers_36",
+      "unlockText": "いずれかの螺旋の迷境の180層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -945,10 +945,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅸ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+360%</>\n・迷境古銭獲得量 <Highlight>+270%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+180%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+360%</>\n・迷境古銭獲得量 <Highlight>+270%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+180%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 288,
       "unlockCondition": 29014,
-      "unlockText": "UI_Unlock_Des_RiftLayers_38",
+      "unlockText": "いずれかの螺旋の迷境の190層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -969,10 +969,10 @@
       "tierLevel": 4,
       "name": "チャレンジ",
       "nameTier": "Ⅹ",
-      "tips": "・獲得装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+400%</>\n・迷境古銭獲得量 <Highlight>+300%</>\n・精造、分解、穴開け素材の獲得量 <Highlight>+200%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
+      "tips": "・獲得する昇華装備の強度上限 <Highlight>50</>\n・昇華経験値獲得量 <Highlight>+400%</>\n・迷境古銭獲得量 <Highlight>+300%</>\n・昇華素材、精鍛素材、流光の楔の獲得量 <Highlight>+200%</>\n・<Qua2>高レアリティ装備</>のドロップ率がアップ",
       "monsterLevel": 304,
       "unlockCondition": 29015,
-      "unlockText": "UI_Unlock_Des_RiftLayers_40",
+      "unlockText": "いずれかの螺旋の迷境の200層をクリア",
       "dropBonus": [
         {
           "id": 2,
@@ -992,25 +992,25 @@
   "buffTypes": [
     {
       "id": "EquipMaterial",
-      "desc": "SeasonBuff_EquipMaterial",
+      "desc": "装備素材と流光の楔の獲得量アップ",
       "icon": "T_Season_DropBuff_02",
       "smallIcon": "T_Season_MiniDropBuff_02"
     },
     {
       "id": "GemPiece",
-      "desc": "SeasonBuff_GemPiece",
+      "desc": "宝石の欠片の獲得量アップ",
       "icon": "T_Season_DropBuff_01",
       "smallIcon": "T_Season_MiniDropBuff_01"
     },
     {
       "id": "SeasonCoin",
-      "desc": "SeasonBuff_SeasonCoin",
+      "desc": "迷境古銭の獲得量アップ",
       "icon": "T_Season_DropBuff_05",
       "smallIcon": "T_Season_MiniDropBuff_05"
     },
     {
       "id": "SeasonExp",
-      "desc": "SeasonBuff_SeasonExp",
+      "desc": "昇華経験値の獲得量アップ",
       "icon": "T_Season_DropBuff_03",
       "smallIcon": "T_Season_MiniDropBuff_03"
     }
@@ -1309,25 +1309,25 @@
       "id": 1,
       "name": "昇華装備",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_01"
+      "fullToast": "昇華装備がいっぱいです"
     },
     {
       "id": 2,
       "name": "戦友の昇華装備",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_02"
+      "fullToast": "戦友の昇華装備がいっぱいです"
     },
     {
       "id": 3,
       "name": "装着アイテム",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_03"
+      "fullToast": "装着アイテムがいっぱいです"
     },
     {
       "id": 4,
       "name": "消耗品",
       "maxItemNum": 30,
-      "fullToast": "UI_SeasonBag_Toast_BagFull_04"
+      "fullToast": "消耗品がいっぱいです"
     }
   ],
   "stashTabs": [

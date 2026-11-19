@@ -581,6 +581,7 @@ return ReadOnly("HyperWeaponSkillTree", {
     bShowSecondaryResource = true
   },
   [10699001] = {
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[10699].Vars.AddWeaponSP01$",
       [2] = "$#PassiveEffect[10699].Vars.AddBuffLayer$",
@@ -592,11 +593,13 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 0,
     WeaponId = 10699,
     WeaponSkillId = 10699001,
-    WeaponSkillName = "SKILL_10699_01_Name"
+    WeaponSkillName = "SKILL_10699_01_Name",
+    bShowSecondaryResource = true
   },
   [10699002] = {
     ResourceId = T.RT_12,
     ResourceNum = T.RT_2,
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[10699].Vars.AddWeaponSP02$"
     },
@@ -607,11 +610,13 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 1,
     WeaponId = 10699,
     WeaponSkillId = 10699002,
-    WeaponSkillName = "SKILL_10699_02_Name"
+    WeaponSkillName = "SKILL_10699_02_Name",
+    bShowSecondaryResource = true
   },
   [10699003] = {
     ResourceId = T.RT_12,
     ResourceNum = T.RT_2,
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[10699].Vars.AddWeaponSP03$"
     },
@@ -622,22 +627,26 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 1,
     WeaponId = 10699,
     WeaponSkillId = 10699003,
-    WeaponSkillName = "SKILL_10699_03_Name"
+    WeaponSkillName = "SKILL_10699_03_Name",
+    bShowSecondaryResource = true
   },
   [10699004] = {
     ResourceId = T.RT_14,
     ResourceNum = T.RT_5,
+    SecondaryResourceBuffID = 1069901,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Chongying.T_Rouge_Talent_Chongying'",
     SkillIndex = 1,
     UnlockCondition = {10699002},
     WeaponCardLevel = 2,
     WeaponId = 10699,
     WeaponSkillId = 10699004,
-    WeaponSkillName = "SKILL_10699_04_Name"
+    WeaponSkillName = "SKILL_10699_04_Name",
+    bShowSecondaryResource = true
   },
   [10699005] = {
     ResourceId = T.RT_14,
     ResourceNum = T.RT_5,
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#BattleWeapon[10699].AddAttrs[2].Rate*100$%"
     },
@@ -648,11 +657,13 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 2,
     WeaponId = 10699,
     WeaponSkillId = 10699005,
-    WeaponSkillName = "SKILL_10699_05_Name"
+    WeaponSkillName = "SKILL_10699_05_Name",
+    bShowSecondaryResource = true
   },
   [10699006] = {
     ResourceId = T.RT_12,
     ResourceNum = T.RT_2,
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#Buff[1069911].AddAttrs[1].Value/100$"
     },
@@ -663,11 +674,13 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 3,
     WeaponId = 10699,
     WeaponSkillId = 10699006,
-    WeaponSkillName = "SKILL_10699_06_Name"
+    WeaponSkillName = "SKILL_10699_06_Name",
+    bShowSecondaryResource = true
   },
   [10699007] = {
     ResourceId = T.RT_12,
     ResourceNum = T.RT_2,
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#Buff[1069912].AddAttrs[1].Value*100$%"
     },
@@ -678,11 +691,13 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 3,
     WeaponId = 10699,
     WeaponSkillId = 10699007,
-    WeaponSkillName = "SKILL_10699_07_Name"
+    WeaponSkillName = "SKILL_10699_07_Name",
+    bShowSecondaryResource = true
   },
   [10699008] = {
     ResourceId = T.RT_14,
     ResourceNum = T.RT_5,
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#Buff[1069902].AddAttrs[1].Value*100$%"
     },
@@ -693,20 +708,24 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 4,
     WeaponId = 10699,
     WeaponSkillId = 10699008,
-    WeaponSkillName = "SKILL_10699_08_Name"
+    WeaponSkillName = "SKILL_10699_08_Name",
+    bShowSecondaryResource = true
   },
   [10699009] = {
     ResourceId = T.RT_14,
     ResourceNum = T.RT_5,
+    SecondaryResourceBuffID = 1069901,
     SkillIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/RougeLike/T_Rouge_Talent_Morale.T_Rouge_Talent_Morale'",
     SkillIndex = 2,
     UnlockCondition = {10699007},
     WeaponCardLevel = 4,
     WeaponId = 10699,
     WeaponSkillId = 10699009,
-    WeaponSkillName = "SKILL_10699_09_Name"
+    WeaponSkillName = "SKILL_10699_09_Name",
+    bShowSecondaryResource = true
   },
   [10699010] = {
+    SecondaryResourceBuffID = 1069901,
     SkillDescParameter = {
       [1] = "$#PassiveEffect[10699].Vars.EnhanceAttrRateATK*100$%",
       [2] = "$#PassiveEffect[10699].Vars.EnhanceAttrRateCRD*100$%",
@@ -719,7 +738,8 @@ return ReadOnly("HyperWeaponSkillTree", {
     WeaponCardLevel = 5,
     WeaponId = 10699,
     WeaponSkillId = 10699010,
-    WeaponSkillName = "SKILL_10699_10_Name"
+    WeaponSkillName = "SKILL_10699_10_Name",
+    bShowSecondaryResource = true
   },
   [20299001] = {
     SkillDescParameter = {

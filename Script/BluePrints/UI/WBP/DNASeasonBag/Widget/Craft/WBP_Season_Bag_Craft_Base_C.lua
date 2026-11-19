@@ -28,6 +28,7 @@ end
 function M:Initialize(Initializer)
   self.OwnerPanel, self.BagTipsType, self.Bindings, self.ItemContent, self.CurrentView, self.CurrentState = nil, nil, {}, nil, nil, nil
   self.FocusSlotSelectedWidget = nil
+  self.bBusyConfirmRequested = false
 end
 
 function M:Init(OwnerPanel, BagTipsType)
@@ -71,6 +72,14 @@ function M:RefreshCraftHelp(State, CurInputType)
   SeasonBagUI.Show(Key, bHasHelp and bGamepad)
 end
 
+function M:ShowCommonPopupUI(PopupId, Params, Owner)
+  local OwnerPanel = self.OwnerPanel
+  if IsValid(OwnerPanel) and OwnerPanel.CloseBagTips then
+    OwnerPanel:CloseBagTips()
+  end
+  return UIManager(self):ShowCommonPopupUI(PopupId, Params, Owner)
+end
+
 function M:OnCraftHelp()
   local PopupId = self:GetCraftHelpPopupId(self.CurrentState)
   if not PopupId then
@@ -80,7 +89,7 @@ function M:OnCraftHelp()
   if Manager:GetUIObj("CommonDialog") then
     return false
   end
-  return Manager:ShowCommonPopupUI(PopupId) ~= nil
+  return self:ShowCommonPopupUI(PopupId) ~= nil
 end
 
 function M:BindControls()
@@ -91,6 +100,7 @@ function M:GetEquipHintTextId(View, State)
 end
 
 function M:Refresh(State)
+  self.bBusyConfirmRequested = State.bBusy
   self.CurrentState, self.CurrentView = State, SeasonBagController:GetModel():GetCraftView(State)
   self:RefreshContent(self.CurrentView, State)
   self:RefreshGamepadView()
@@ -172,6 +182,11 @@ end
 
 function M:OnConfirm()
   if self.OwnerPanel then
+    local bBusy = SeasonBagController:GetState().bBusy
+    if bBusy and self.bBusyConfirmRequested then
+      return false, SeasonBagCommon.Reason.Busy
+    end
+    self.bBusyConfirmRequested = bBusy
     return self.OwnerPanel:ReportRequestResult(SeasonBagController:RequestCraftWithConfirmation())
   end
 end
@@ -199,6 +214,7 @@ function M:OnCraftDragReleased(Payload, PointerEvent)
 end
 
 function M:DetachCraftPanel()
+  self.bBusyConfirmRequested = false
   self:DetachGamepadView()
   SeasonBagUI.UnbindAll(self)
   local Item = SeasonBagUI.Get(self, "Item")

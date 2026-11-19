@@ -915,13 +915,13 @@ local Data = {
         Attr_TriggerProbModifierRate_CMelee_Name = {
           ContentFR = "Chance de déclenchement des armes de mêlée standards"
         },
-        Attr_TriggerProbModifierRate_CRange_Name = {
+        Attr_TriggerProbModifierRate_CRanged_Name = {
           ContentFR = "Chance de déclenchement des armes à distance standards"
         },
         Attr_TriggerProbModifierRate_UMelee_Name = {
           ContentFR = "Chance de déclenchement des armes de mêlée de Consonance"
         },
-        Attr_TriggerProbModifierRate_URange_Name = {
+        Attr_TriggerProbModifierRate_URanged_Name = {
           ContentFR = "Chance de déclenchement des armes à distance de Consonance"
         },
         Attr_TriggerProbModifierValue_Name = {
@@ -939,31 +939,31 @@ local Data = {
         Attr_WeaponATKModifierRate_CMelee_Name = {
           ContentFR = "ATQ des armes de mêlée standards"
         },
-        Attr_WeaponATKModifierRate_CRange_Name = {
+        Attr_WeaponATKModifierRate_CRanged_Name = {
           ContentFR = "ATQ des armes à distance standards"
         },
         Attr_WeaponATKModifierRate_UMelee_Name = {
           ContentFR = "ATQ des armes de mêlée de Consonance"
         },
-        Attr_WeaponATKModifierRate_URange_Name = {
+        Attr_WeaponATKModifierRate_URanged_Name = {
           ContentFR = "ATQ des armes à distance de Consonance"
         },
         Attr_WeaponCRDModifierRate_CMelee_Name = {
-          ContentFR = "Dégâts CRIT des armes de mêlée standards"
+          ContentFR = "DGT CRIT des armes de mêlée standards"
         },
-        Attr_WeaponCRDModifierRate_CRange_Name = {
-          ContentFR = "Dégâts CRIT des armes à distance standards"
+        Attr_WeaponCRDModifierRate_CRanged_Name = {
+          ContentFR = "DGT CRIT des armes à distance standards"
         },
         Attr_WeaponCRDModifierRate_UMelee_Name = {
-          ContentFR = "Dégâts CRIT des armes de mêlée de Consonance"
+          ContentFR = "DGT CRIT des armes de mêlée de Consonance"
         },
-        Attr_WeaponCRDModifierRate_URange_Name = {
-          ContentFR = "Dégâts CRIT des armes à distance de Consonance"
+        Attr_WeaponCRDModifierRate_URanged_Name = {
+          ContentFR = "DGT CRIT des armes à distance de Consonance"
         },
         Attr_WeaponCRIModifierRate_CMelee_Name = {
           ContentFR = "Taux CRIT des armes de mêlée standards"
         },
-        Attr_WeaponCRIModifierRate_CRange_Name = {
+        Attr_WeaponCRIModifierRate_CRanged_Name = {
           ContentFR = "Taux CRIT des armes à distance standards"
         },
         Attr_WeaponCRIModifierRate_Name = {
@@ -972,7 +972,7 @@ local Data = {
         Attr_WeaponCRIModifierRate_UMelee_Name = {
           ContentFR = "Taux CRIT des armes de mêlée de Consonance"
         },
-        Attr_WeaponCRIModifierRate_URange_Name = {
+        Attr_WeaponCRIModifierRate_URanged_Name = {
           ContentFR = "Taux CRIT des armes à distance de Consonance"
         },
         Attr_WindDamageRate_Name = {
@@ -6357,7 +6357,7 @@ local Data = {
   },
   {
     MinKey = "Content_Batt02_01_01",
-    MaxKey = "DROP_QUEST_Observegun",
+    MaxKey = "DROP_QUEST_HERB",
     Loader = function()
       return {
         Content_Batt02_01_01 = {
@@ -6665,6 +6665,28 @@ local Data = {
         CustomItem_Name_1006 = {
           ContentFR = "Panneau d’affichage"
         },
+        DNASeasonEquip_Filter_Data1 = {ContentFR = "5"},
+        DNASeasonEquip_Filter_Data10 = {ContentFR = "50"},
+        DNASeasonEquip_Filter_Data2 = {ContentFR = "10"},
+        DNASeasonEquip_Filter_Data3 = {ContentFR = "15"},
+        DNASeasonEquip_Filter_Data4 = {ContentFR = "20"},
+        DNASeasonEquip_Filter_Data5 = {ContentFR = "25"},
+        DNASeasonEquip_Filter_Data6 = {ContentFR = "30"},
+        DNASeasonEquip_Filter_Data7 = {ContentFR = "35"},
+        DNASeasonEquip_Filter_Data8 = {ContentFR = "40"},
+        DNASeasonEquip_Filter_Data9 = {ContentFR = "45"},
+        DNASeasonEquip_Filter_Entry = {
+          ContentFR = "Filtres d’équipement"
+        },
+        DNASeasonEquip_Filter_Title1 = {
+          ContentFR = "Rareté minimale affichée"
+        },
+        DNASeasonEquip_Filter_Title2 = {
+          ContentFR = "Nombre minimal d’affixes de transcendance <highlight>(À régler avec prudence avant d’obtenir de l’équipement avec des affixes de transcendance)</>"
+        },
+        DNASeasonEquip_Filter_Title3 = {
+          ContentFR = "Puissance minimale affichée"
+        },
         DROP_DES_1001 = {
           ContentFR = "Restaure les PV"
         },
@@ -6859,7 +6881,15 @@ local Data = {
         },
         DROP_QUEST_HERB = {
           ContentFR = "Herbes fraîches"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DROP_QUEST_HIDEYUMING",
+    MaxKey = "DUNGEON_NAME_80904",
+    Loader = function()
+      return {
         DROP_QUEST_HIDEYUMING = {
           ContentFR = "Recoin dissimulé"
         },
@@ -6889,15 +6919,7 @@ local Data = {
         DROP_QUEST_ObservePatten_Ground2 = {ContentFR = "Observer"},
         DROP_QUEST_ObservePatten_shanding = {ContentFR = "Observer"},
         DROP_QUEST_ObservePatten_shanjiao = {ContentFR = "Observer"},
-        DROP_QUEST_Observegun = {ContentFR = "Examiner"}
-      }
-    end
-  },
-  {
-    MinKey = "DROP_QUEST_PILE",
-    MaxKey = "DUNGEON_NAME_8120401",
-    Loader = function()
-      return {
+        DROP_QUEST_Observegun = {ContentFR = "Examiner"},
         DROP_QUEST_PILE = {
           ContentFR = "Empiler les blocs"
         },
@@ -7413,7 +7435,15 @@ local Data = {
         },
         DUNGEON_NAME_80904 = {
           ContentFR = "Réflexes : Distance II"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DUNGEON_NAME_81001",
+    MaxKey = "DUNGEON_TITLE_MATCHING_GAME",
+    Loader = function()
+      return {
         DUNGEON_NAME_81001 = {
           ContentFR = "Épreuve intégrale I"
         },
@@ -7455,15 +7485,7 @@ local Data = {
         },
         DUNGEON_NAME_8120401 = {
           ContentFR = "Tir à couvert IV"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DUNGEON_NAME_81301",
-    MaxKey = "DailyTaskDes_10000107",
-    Loader = function()
-      return {
+        },
         DUNGEON_NAME_81301 = {
           ContentFR = "Voleur de cristal I"
         },
@@ -8009,7 +8031,15 @@ local Data = {
         },
         DUNGEON_TITLE_MATCHING_GAME = {
           ContentFR = "Recherche de partie en cours..."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DUNGEON_TITLE_WAITING_CONFIRM",
+    MaxKey = "Description_110111_10",
+    Loader = function()
+      return {
         DUNGEON_TITLE_WAITING_CONFIRM = {
           ContentFR = "En attente de confirmation des coéquipiers"
         },
@@ -8051,15 +8081,7 @@ local Data = {
         },
         DailyTaskDes_10000107 = {
           ContentFR = "Terminer <H>1</> niveau du Dédale mystique"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DailyTaskDes_10000108",
-    MaxKey = "Description_110112_2",
-    Loader = function()
-      return {
+        },
         DailyTaskDes_10000108 = {
           ContentFR = "Remporter <H>1</> combat dans les Échos nocturnes"
         },
@@ -8607,7 +8629,15 @@ local Data = {
         },
         Description_110111_10 = {
           ContentFR = "Essayer de nouveau de déverrouiller l’accès aux égouts"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_110111_11",
+    MaxKey = "Description_120101_10",
+    Loader = function()
+      return {
         Description_110111_11 = {
           ContentFR = "Vaincre les soldats Narvals qui approchent"
         },
@@ -8647,15 +8677,7 @@ local Data = {
         },
         Description_110112_2 = {
           ContentFR = "Protéger le système d’évacuation et ouvrir les vannes"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_110112_3",
-    MaxKey = "Description_120101_9",
-    Loader = function()
-      return {
+        },
         Description_110112_3 = {
           ContentFR = "Activer le système d’évacuation"
         },
@@ -9209,7 +9231,15 @@ local Data = {
         },
         Description_120101_10 = {
           ContentFR = "Aller à l’Éternel Printemps"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_120101_11",
+    MaxKey = "Description_120203_17",
+    Loader = function()
+      return {
         Description_120101_11 = {
           ContentFR = "Parler à la marchande itinérante"
         },
@@ -9249,15 +9279,7 @@ local Data = {
         },
         Description_120101_9 = {
           ContentFR = "Toucher la stèle"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_120102_1",
-    MaxKey = "Description_120203_7_1",
-    Loader = function()
-      return {
+        },
         Description_120102_1 = {
           ContentFR = "Parler à Zhiliu"
         },
@@ -9811,7 +9833,15 @@ local Data = {
         },
         Description_120203_17 = {
           ContentFR = "Calibrer le Voile de Tianluo"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_120203_18",
+    MaxKey = "Description_200101_4",
+    Loader = function()
+      return {
         Description_120203_18 = {
           ContentFR = "Calibrer le Voile de Tianluo"
         },
@@ -9851,15 +9881,7 @@ local Data = {
         },
         Description_120203_7_1 = {
           ContentFR = "Attaquer pour activer le signal"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_120203_7_2",
-    MaxKey = "Description_200104_1",
-    Loader = function()
-      return {
+        },
         Description_120203_7_2 = {
           ContentFR = "Suivre les indications du signal"
         },
@@ -10409,7 +10431,15 @@ local Data = {
         },
         Description_200101_4 = {
           ContentFR = "Fabriquer une fiole de Sel volatil avec Luno, la forgeronne"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_200101_4_0",
+    MaxKey = "Description_200234_2",
+    Loader = function()
+      return {
         Description_200101_4_0 = {
           ContentFR = "Commencer à forger"
         },
@@ -10451,15 +10481,7 @@ local Data = {
         },
         Description_200104_1 = {
           ContentFR = "Camilla semble elle aussi avoir entendu parler de Truffle"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_200104_3",
-    MaxKey = "Description_200240_2",
-    Loader = function()
-      return {
+        },
         Description_200104_3 = {
           ContentFR = "Sortir de Givrelac pour chercher Truffle"
         },
@@ -11017,7 +11039,15 @@ local Data = {
         },
         Description_200234_2 = {
           ContentFR = "Suivre le chat jusqu’au Sanctuaire"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_200235_1",
+    MaxKey = "Description_20040602",
+    Loader = function()
+      return {
         Description_200235_1 = {
           ContentFR = "Effectuer une mission [Précaution]"
         },
@@ -11059,15 +11089,7 @@ local Data = {
         },
         Description_200240_2 = {
           ContentFR = "Posséder une Arme de calamité avec un niveau de fusion de +4 ou supérieur"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_200301_1",
-    MaxKey = "Description_20040703",
-    Loader = function()
-      return {
+        },
         Description_200301_1 = {
           ContentFR = "Se rendre dans la Mer de Poussière"
         },
@@ -11619,7 +11641,15 @@ local Data = {
         },
         Description_20040602 = {
           ContentFR = "Au milieu de ses plaintes et de ses explications, Snow vous apprend que Seaton vous attend au Salon du Sifflet depuis un bon moment. Rendez-vous sur place pour le retrouver."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_20040603",
+    MaxKey = "Description_Nai03_05_02",
+    Loader = function()
+      return {
         Description_20040603 = {
           ContentFR = "Seaton couvre votre photographie d’éloges presque excessifs et vous remet lui-même la récompense réservée au grand gagnant du concours. Mais il semble avoir une autre faveur à vous demander. Parlez-lui de nouveau afin de découvrir ce qu’il attend de vous."
         },
@@ -11661,15 +11691,7 @@ local Data = {
         },
         Description_20040703 = {
           ContentFR = "Dans la zone de fret, discutez avec le marchand afin de connaître son avis sur l’affaire de la photo."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Description_20040704",
-    MaxKey = "DropTypeText_SynthesisChest",
-    Loader = function()
-      return {
+        },
         Description_20040704 = {
           ContentFR = "Dans le hall de la gare, discutez avec les manifestants afin de comprendre les répercussions de l’affaire de la photo."
         },
@@ -12225,7 +12247,15 @@ local Data = {
         },
         Description_Nai03_05_02 = {
           ContentFR = "Quitter la Faille de l’Oubli"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Description_Nai03_06_01",
+    MaxKey = "DynQuest_RaceBetting_Des",
+    Loader = function()
+      return {
         Description_Nai03_06_01 = {
           ContentFR = "Quitter la Faille de l’Oubli"
         },
@@ -12259,15 +12289,7 @@ local Data = {
         DropTypeText_Rare = {ContentFR = "Butin rare"},
         DropTypeText_SynthesisChest = {
           ContentFR = "Coffres de récompenses (sans limite)"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DropTypeText_WeeklyReward",
-    MaxKey = "DynQuest_SewHuishoulaixi_Title",
-    Loader = function()
-      return {
+        },
         DropTypeText_WeeklyReward = {
           ContentFR = "Récompenses de mission (limite hebdomadaire)"
         },
@@ -12825,7 +12847,15 @@ local Data = {
         },
         DynQuest_RaceBetting_Des = {
           ContentFR = "Superviser l’entraînement des enfants"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "DynQuest_RaceBetting_Title",
+    MaxKey = "EntryTitle_303007",
+    Loader = function()
+      return {
         DynQuest_RaceBetting_Title = {
           ContentFR = "Les enfants en pleine course"
         },
@@ -12867,15 +12897,7 @@ local Data = {
         },
         DynQuest_SewHuishoulaixi_Title = {
           ContentFR = "Attaque des Souillés"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "DynQuest_SewPet_Des",
-    MaxKey = "EntryTitle_401003",
-    Loader = function()
-      return {
+        },
         DynQuest_SewPet_Des = {
           ContentFR = "Vaincre les ennemis et libérer le Géniemon"
         },
@@ -13027,7 +13049,7 @@ local Data = {
           ContentFR = "Le multiplicateur d’attaque des projectiles d’<H>Engrenage déchiqueté</> augmente de 120 %. Le Tir multiple ne génère plus de projectiles supplémentaires ; à la place, il prolonge la durée du projectile principal. Jusqu’à 3 projectiles principaux peuvent être présents simultanément."
         },
         EQUIP_210101_DESC = {
-          ContentFR = "À chaque attaque d’[Aurelia] de <H>Rebecca</> qui touche, il y a #1 de chances d’infliger #2 de Dégâts d’invocation supplémentaires à la cible touchée."
+          ContentFR = "À chaque attaque d’[Aurelia] de <H>Rebecca</>, il y a #1 de chances d’infliger des Dégâts Hydro supplémentaires aux ennemis dans la zone, avec un multiplicateur de dégâts de #2."
         },
         EQUIP_240101_DESC = {
           ContentFR = "La limite du bonus de Puissance de compétence conféré par [Thérapie des neuf aiguilles] de <H>Fushu</> est supprimée."
@@ -13045,7 +13067,7 @@ local Data = {
           ContentFR = "Pendant [Colère raffinée] de <H>Hilda</>, les dégâts infligés augmentent de #1 et l’arme à distance se recharge automatiquement lorsque son chargeur est vide."
         },
         EQUIP_320301_DESC = {
-          ContentFR = "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de #1, #2 et #3 par rapport à ceux des petites [Tourelles félines]."
+          ContentFR = "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne consomme plus [Inspiration destructrice] en continu, ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de #1, #2 et #3 par rapport à ceux des petites [Tourelles félines]."
         },
         EQUIP_320302_DESC = {
           ContentFR = "L’effet des [Tourelles félines] de <H>Katya</> est renforcé : lorsque l’[Inspiration destructrice] est supérieure à #1, les dégâts infligés par une [Tourelle féline] consomment #2 cumuls de [Désordre Pyro] sur la cible pour lui infliger #3 de Dégâts de Surabondance Pyro supplémentaires."
@@ -13094,6 +13116,15 @@ local Data = {
         },
         EQUIP_PASSIVE_WIND_OVERLOAD_DESC = {
           ContentFR = "Les DGT d’arme des personnages Anémo augmentent d’une valeur correspondant à #1 de la portion de Puissance de Surabondance dépassant 100 %."
+        },
+        EQUIP_Skill01 = {
+          ContentFR = "Niveau de compétence de combat"
+        },
+        EQUIP_Skill02 = {
+          ContentFR = "Niveau de compétence ultime"
+        },
+        EQUIP_Skill03 = {
+          ContentFR = "Niveau de compétence passive"
         },
         EX02_observepatten_caihai = {
           ContentFR = "Épave de dirigeable"
@@ -13302,7 +13333,15 @@ local Data = {
         },
         EntryTitle_303007 = {
           ContentFR = "Les Solariens"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "EntryTitle_303008",
+    MaxKey = "Episode_Region_Huaxu_Batt",
+    Loader = function()
+      return {
         EntryTitle_303008 = {ContentFR = "Taihao"},
         EntryTitle_303009 = {ContentFR = "Bi’an"},
         EntryTitle_303010 = {
@@ -13341,15 +13380,7 @@ local Data = {
         },
         EntryTitle_401003 = {
           ContentFR = "Bataille de Shuli"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "EntryTitle_401004",
-    MaxKey = "Episode_Region_Huaxu_Jlc",
-    Loader = function()
-      return {
+        },
         EntryTitle_401004 = {
           ContentFR = "La Grande Épidémie"
         },
@@ -13872,7 +13903,15 @@ local Data = {
         },
         Episode_Region_Huaxu_Batt = {
           ContentFR = "Plaine des Corbeaux"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Episode_Region_Huaxu_Batt01",
+    MaxKey = "Event_Rule_103011",
+    Loader = function()
+      return {
         Episode_Region_Huaxu_Batt01 = {
           ContentFR = "Formation des Mille-Serrures"
         },
@@ -13921,15 +13960,7 @@ local Data = {
         },
         Episode_Region_Huaxu_Jlc = {
           ContentFR = "Village de Jiaolan"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Episode_Region_Huaxu_Nai01",
-    MaxKey = "Event_STitle_102001",
-    Loader = function()
-      return {
+        },
         Episode_Region_Huaxu_Nai01 = {
           ContentFR = "Faille de l’Oubli"
         },
@@ -14201,7 +14232,7 @@ local Data = {
           ContentFR = "Sous le phare éteint, le vent de Givrelac reste aussi familier que glacial.\nLa jeune fille frappe à une porte après l’autre, apportant aux autres un peu de chaleur."
         },
         Event_Des_102006 = {
-          ContentFR = "Dans ce tout nouveau mode, collectez de l’équipement de transcendance pour diversifier les configurations de votre escouade de Chasseurs de Phoxène.\n*L’équipement de transcendance n’est actif que dans ce mode et disparaîtra à la fin de l’événement."
+          ContentFR = "Dans ce tout nouveau mode, collectez de l’équipement transcendant pour diversifier les configurations de votre escouade de Chasseurs de Phoxène.\n* L’équipement transcendant n’est actif que dans ce mode et disparaîtra à la fin de l’événement.\n* Il est recommandé d’atteindre le Niveau d’Aventure 55 avant de commencer."
         },
         Event_Des_102007 = {
           ContentFR = "La Gare des Cent-Fleurs est si majestueuse, si imposante, que son ombre suffirait à recouvrir d’innombrables complots et chagrins — à l’image de l’Empire tout entier."
@@ -14290,10 +14321,16 @@ local Data = {
         Event_Des_10302104 = {
           ContentFR = "Pendant l’événement, vous pouvez obtenir des apparences de personnage de la série « Sucreries à foison » ainsi que d’autres récompenses cosmétiques."
         },
+        Event_Des_10302105 = {
+          ContentFR = "Pendant l’événement, vous pouvez obtenir des apparences de personnage de la série « Floraison lunaire » ainsi que d’autres récompenses cosmétiques."
+        },
         Event_Des_103022 = {
           ContentFR = "Terminez les activités pour récupérer des récompenses."
         },
         Event_Des_103024 = {
+          ContentFR = "Pendant l’événement, collectionnez certaines apparences afin d’obtenir des points et débloquer de nombreuses récompenses."
+        },
+        Event_Des_10302404 = {
           ContentFR = "Pendant l’événement, collectionnez certaines apparences afin d’obtenir des points et débloquer de nombreuses récompenses."
         },
         Event_Des_103025 = {
@@ -14460,7 +14497,15 @@ local Data = {
         },
         Event_Rule_103011 = {
           ContentFR = "<H>Règles de l’événement du Théâtre Spécial des Luno</>\n \n1) Après avoir terminé la quête « <H>Théâtre Spécial des Luno</> », vous pouvez vous inscrire à l’événement auprès de la Directrice Putsch au <H>Théâtre Galea</>.\n2) Lors du <H>Bal de Luno</>, suivez les instructions de Luno sur scène et présentez le <H>Géniemon</> ainsi que la <H>posture</> correspondants afin de réussir l’association et obtenir des récompenses. Présenter un Géniemon du même type suffit à valider l’association. Déclencher la compétence du <H>Poto Carta mystique</> permet également de valider l’association du <H>Poto Carta ardent</> et du <H>Poto Carta mystique</>.\n3) Lors de chaque <H>Bal de Luno</>, réussir au moins une association permet d’obtenir une <H>récompense avancée</> à la fin du bal. Chaque compte peut obtenir jusqu’à <H>5</> <H>récompenses avancées</> pendant la durée de l’événement. Au-delà, même en réussissant plusieurs associations, seules des <H>récompenses ordinaires</> seront attribuées. L’intervalle entre deux <H>Bals de Luno</> est de trente minutes.\n4) Lors d’<H>Un Instant de Liesse : Gare des Cent-Fleurs</>, des récompenses sont accordées une fois qu’un certain seuil de progression dans la remise de matériaux est atteint. Les récompenses seront envoyées par courrier à l’ensemble des joueurs.\n5) Lors d’<H>Un Instant de Liesse : Gare des Cent-Fleurs</>, cliquer sur [Ajout automatique] ajoute automatiquement les matériaux livrables en fonction de leur qualité.\n6) Lors d’<H>Un Instant de Liesse : Gare des Cent-Fleurs</>, une fois l’ensemble des paliers de remise de matériaux complétés, la fonction [Ajout automatique] devient indisponible. Il reste toutefois possible d’ajouter manuellement des matériaux, de les remettre, d’achever les quêtes et d’obtenir les récompenses."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Event_Rule_10301101",
+    MaxKey = "Event_TargetDes_11400103",
+    Loader = function()
+      return {
         Event_Rule_10301101 = {
           ContentFR = "<H>Règles de l’événement Périple ferroviaire de Luno</>\n  \n1) Une fois l’événement ouvert, vous pouvez vous inscrire auprès de <H>Luno, au sifflet</> à la <H>Gare des Cent-Fleurs</>.\n2) Lors du <H>Bal de Luno</>, suivez les instructions de Luno sur scène et présentez le <H>Géniemon</> ainsi que la <H>posture</> correspondants afin de réussir l’association et obtenir des récompenses. Présenter un Géniemon du même type suffit à valider l’association. Déclencher la compétence du <H>Poto Carta mystique</> permet également de valider l’association du <H>Poto Carta ardent</> et du <H>Poto Carta mystique</>.\n3) Lors de chaque <H>Bal de Luno</>, réussir au moins une association permet d’obtenir une <H>récompense avancée</> à la fin du bal. Chaque compte peut obtenir jusqu’à <H>5</> <H>récompenses avancées</> pendant la durée de l’événement. Au-delà, même en réussissant plusieurs associations, seules des <H>récompenses ordinaires</> seront attribuées. L’intervalle entre deux <H>Bals de Luno</> est de trente minutes.\n4) Lors d’<H>Un Instant de Liesse : Gare des Cent-Fleurs</>, des récompenses sont accordées une fois qu’un certain seuil de progression dans la remise de matériaux est atteint. Les récompenses seront envoyées par courrier à l’ensemble des joueurs.\n5) Lors d’<H>Un Instant de Liesse : Gare des Cent-Fleurs</>, cliquer sur [Ajout automatique] ajoute automatiquement les matériaux livrables en fonction de leur qualité.\n6) Lors d’<H>Un Instant de Liesse : Gare des Cent-Fleurs</>, une fois l’ensemble des paliers de remise de matériaux complétés, la fonction [Ajout automatique] devient indisponible. Il reste toutefois possible d’ajouter manuellement des matériaux, de les remettre, d’achever les quêtes et d’obtenir les récompenses."
         },
@@ -14491,6 +14536,9 @@ local Data = {
         Event_Rule_10302104 = {
           ContentFR = "1) Cet événement comprend 2 manches, chacune comportant 8 récompenses. L’une d’elles est une apparence souhaitée. Une fois cette apparence obtenue dans une manche, vous recevez immédiatement toutes les récompenses restantes de cette manche.\n \n2) Remplissez les conditions de collection dans [Collection] pour obtenir automatiquement des récompenses supplémentaires.\n \n3) Avant le premier tissage d’une manche, vous pouvez librement modifier l’apparence souhaitée et les récompenses sélectionnées. Après un premier tissage, ces choix ne peuvent plus être modifiés pour la manche en cours.\n \n4) Les récompenses d’une même manche ne peuvent être obtenues qu’une seule fois. À mesure que le nombre de récompenses restantes diminue, leur probabilité d’obtention augmente proportionnellement. Une fois la manche terminée, les probabilités sont réinitialisées.\n \n5) Probabilités initiales d’obtention :\nApparence de personnage : 0,08 %\nEffet de Bond cyclonique : 0,92 %\nAccessoire dorsal – Haut : 1 %\nAccessoire de visage : 2 %\nCadre d’avatar : 13 %\nAvatar : 13 %\nTeinture iridescente ×3 : 35 %\nCarnet de mission — Tome III ×6 : 35 %\n\n6) Le nombre de Fils stellaires requis augmente avec le nombre de tissages effectués. Une fois la manche terminée, le coût est réinitialisé.\n \nNombre de Fils stellaires requis par tissage :\n1er tissage : Fil stellaire ×1\n2e tissage : Fil stellaire ×3\n3e tissage : Fil stellaire ×6\n4e tissage : Fil stellaire ×10\n5e tissage : Fil stellaire ×15\n6e tissage : Fil stellaire ×20\n7e tissage : Fil stellaire ×25\n8e tissage : Fil stellaire ×30"
         },
+        Event_Rule_10302105 = {
+          ContentFR = "1) Cet événement comprend 2 manches, chacune comportant 8 récompenses. L’une d’elles est une apparence souhaitée. Une fois cette apparence obtenue dans une manche, vous recevez immédiatement toutes les récompenses restantes de cette manche.\n \n2) Remplissez les conditions de collection dans [Collection] pour obtenir automatiquement des récompenses supplémentaires.\n \n3) Avant le premier tissage d’une manche, vous pouvez librement modifier l’apparence souhaitée et les récompenses sélectionnées. Après un premier tissage, ces choix ne peuvent plus être modifiés pour la manche en cours.\n \n4) Les récompenses d’une même manche ne peuvent être obtenues qu’une seule fois. À mesure que le nombre de récompenses restantes diminue, leur probabilité d’obtention augmente proportionnellement. Une fois la manche terminée, les probabilités sont réinitialisées.\n \n5) Probabilités initiales d’obtention :\nApparence de personnage : 0,08 %\nAccessoire de visage : 0,92 %\nAccessoire dorsal – Bas : 1 %\nAccessoire de tête : 2 %\nCadre d’avatar : 13 %\nAvatar : 13 %\nTeinture iridescente ×3 : 35 %\nCarnet de mission — Tome III ×6 : 35 %\n \n6) Le nombre de Fils stellaires requis augmente avec le nombre de tissages effectués. Une fois la manche terminée, le coût est réinitialisé.\n \nNombre de Fils stellaires requis par tissage :\n1er tissage : Fil stellaire ×1\n2e tissage : Fil stellaire ×3\n3e tissage : Fil stellaire ×6\n4e tissage : Fil stellaire ×10\n5e tissage : Fil stellaire ×15\n6e tissage : Fil stellaire ×20\n7e tissage : Fil stellaire ×25\n8e tissage : Fil stellaire ×30"
+        },
         Event_Rule_103024 = {
           ContentFR = "Accomplissez les tâches de collection de la liste d’apparences afin d’obtenir des points d’apparence. Débloquez les récompenses avec des Phoxènes afin d’obtenir de précieuses récompenses."
         },
@@ -14517,15 +14565,7 @@ local Data = {
         },
         Event_STitle_102001 = {
           ContentFR = "L’estuaire voilé de brume"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Event_STitle_103002",
-    MaxKey = "Event_Title_10302104",
-    Loader = function()
-      return {
+        },
         Event_STitle_103002 = {
           ContentFR = "Légendes des braves"
         },
@@ -14748,6 +14788,162 @@ local Data = {
         Event_TargetDes_10200506 = {
           ContentFR = "Terminer la phase 6 de la quête d’événement\n« En marche vers l’aube »"
         },
+        Event_TargetDes_1020060101 = {
+          ContentFR = "Équiper simultanément <H>4</> équipements transcendants <H>rares</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060102 = {
+          ContentFR = "Terminer <H>5</> missions « Expulsion » ou « Précaution » en difficulté <H>« Facile I »</> ou supérieure"
+        },
+        Event_TargetDes_1020060103 = {
+          ContentFR = "Atteindre le niveau de transcendance <H>20</>"
+        },
+        Event_TargetDes_1020060104 = {
+          ContentFR = "Démanteler <H>20</> équipements transcendants <H>rares</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060105 = {
+          ContentFR = "Sertir <H>1</> gemme sur un équipement transcendant <H>rare</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060106 = {
+          ContentFR = "Perfectionner <H>1</> équipement transcendant jusqu’au <H>niveau 1</>"
+        },
+        Event_TargetDes_1020060107 = {
+          ContentFR = "Terminer l’étage <H>30</> de la Faille d’abondance"
+        },
+        Event_TargetDes_1020060108 = {
+          ContentFR = "Consommer <H>4</> Carnets de voyage pour améliorer le Bonus de voyage"
+        },
+        Event_TargetDes_1020060201 = {
+          ContentFR = "Vaincre la <H>Geôlière de la fournaise</> dans la Faille cauchemardesque en difficulté <H>« Difficile II »</> ou supérieure"
+        },
+        Event_TargetDes_1020060202 = {
+          ContentFR = "Terminer <H>5</> missions « Expulsion » ou « Précaution » en difficulté <H>« Normal I »</> ou supérieure"
+        },
+        Event_TargetDes_1020060203 = {
+          ContentFR = "Obtenir <H>3</> gemmes de <H>niveau 2</> de n’importe quel type"
+        },
+        Event_TargetDes_1020060204 = {
+          ContentFR = "Atteindre le niveau de transcendance <H>60</>"
+        },
+        Event_TargetDes_1020060205 = {
+          ContentFR = "Vaincre <H>Sibylle</> dans la Faille cauchemardesque en difficulté <H>« Difficile I »</> ou supérieure"
+        },
+        Event_TargetDes_1020060206 = {
+          ContentFR = "Terminer l’étage <H>60</> de la Faille d’abondance"
+        },
+        Event_TargetDes_1020060207 = {
+          ContentFR = "Équiper simultanément <H>7</> équipements transcendants <H>rares</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060208 = {
+          ContentFR = "Démanteler <H>60</> équipements transcendants <H>rares</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060209 = {
+          ContentFR = "Sertir <H>3</> gemmes"
+        },
+        Event_TargetDes_1020060210 = {
+          ContentFR = "Effectuer <H>1</> trempe sur un équipement transcendant"
+        },
+        Event_TargetDes_1020060211 = {
+          ContentFR = "Effectuer <H>2</> enchantements sur de l’équipement transcendant"
+        },
+        Event_TargetDes_1020060212 = {
+          ContentFR = "Consommer <H>8</> Carnets de voyage pour améliorer le Bonus de voyage"
+        },
+        Event_TargetDes_1020060301 = {
+          ContentFR = "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême III »</> ou supérieure"
+        },
+        Event_TargetDes_1020060302 = {
+          ContentFR = "Terminer <H>10</> missions « Expulsion » ou « Précaution » en difficulté <H>« Difficile I »</> ou supérieure"
+        },
+        Event_TargetDes_1020060303 = {
+          ContentFR = "Obtenir <H>3</> gemmes de <H>niveau 3</> de n’importe quel type"
+        },
+        Event_TargetDes_1020060304 = {
+          ContentFR = "Atteindre le niveau de transcendance <H>75</>"
+        },
+        Event_TargetDes_1020060305 = {
+          ContentFR = "Vaincre <H>L’Éclose</> dans la Faille cauchemardesque en difficulté <H>« Extrême II »</> ou supérieure"
+        },
+        Event_TargetDes_1020060306 = {
+          ContentFR = "Équiper simultanément <H>7</> équipements transcendants <H>légendaires</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060307 = {
+          ContentFR = "Perfectionner <H>5</> équipements transcendants jusqu’au <H>niveau 5</>"
+        },
+        Event_TargetDes_1020060308 = {
+          ContentFR = "Effectuer <H>2</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060309 = {
+          ContentFR = "Effectuer <H>4</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060310 = {
+          ContentFR = "Sertir <H>6</> gemmes de <H>niveau 2</> ou supérieur sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060311 = {
+          ContentFR = "Terminer l’étage <H>100</> de la Faille d’abondance"
+        },
+        Event_TargetDes_1020060312 = {
+          ContentFR = "Terminer l’étage <H>100</> de la Faille de gloire"
+        },
+        Event_TargetDes_1020060313 = {
+          ContentFR = "Consommer <H>12</> Carnets de voyage pour améliorer le Bonus de voyage"
+        },
+        Event_TargetDes_1020060401 = {
+          ContentFR = "Terminer l’étage <H>120</> de la Faille de gloire"
+        },
+        Event_TargetDes_1020060402 = {
+          ContentFR = "Terminer <H>10</> missions « Expulsion » ou « Précaution » en difficulté <H>« Extrême IV »</> ou supérieure"
+        },
+        Event_TargetDes_1020060403 = {
+          ContentFR = "Obtenir <H>1</> gemme de <H>niveau 4</> de n’importe quel type"
+        },
+        Event_TargetDes_1020060404 = {
+          ContentFR = "Atteindre le niveau de transcendance <H>85</>"
+        },
+        Event_TargetDes_1020060405 = {
+          ContentFR = "Vaincre le <H>Monstre mystérieux</> dans la Faille cauchemardesque en difficulté <H>« Extrême V »</> ou supérieure"
+        },
+        Event_TargetDes_1020060406 = {
+          ContentFR = "Vaincre <H>« Le Jugement » Maman Lapin</> dans la Faille cauchemardesque en difficulté <H>« Extrême V »</> ou supérieure"
+        },
+        Event_TargetDes_1020060407 = {
+          ContentFR = "Équiper <H>1</> équipement transcendant <H>mythique</>"
+        },
+        Event_TargetDes_1020060408 = {
+          ContentFR = "Effectuer <H>3</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060409 = {
+          ContentFR = "Effectuer <H>6</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060501 = {
+          ContentFR = "Terminer l’étage <H>130</> de la Faille de gloire"
+        },
+        Event_TargetDes_1020060502 = {
+          ContentFR = "Terminer <H>50</> missions « Expulsion » ou « Précaution » en difficulté <H>« Extrême VI »</> ou supérieure"
+        },
+        Event_TargetDes_1020060503 = {
+          ContentFR = "Obtenir <H>1</> gemme de <H>niveau 5</>"
+        },
+        Event_TargetDes_1020060504 = {
+          ContentFR = "Vaincre <H>Sibylle</> dans la Faille cauchemardesque en difficulté <H>« Extrême VIII »</> ou supérieure"
+        },
+        Event_TargetDes_1020060505 = {
+          ContentFR = "Vaincre <H>La Bête née du blizzard</> dans la Faille cauchemardesque en difficulté <H>« Extrême IX »</> ou supérieure"
+        },
+        Event_TargetDes_1020060506 = {
+          ContentFR = "Effectuer <H>10</> sertissages avec des gemmes de <H>niveau 4</> ou supérieur sur de l’équipement transcendant <H>rare</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060507 = {
+          ContentFR = "Effectuer <H>4</> trempes sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060508 = {
+          ContentFR = "Effectuer <H>8</> enchantements sur de l’équipement transcendant <H>légendaire</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060509 = {
+          ContentFR = "Démanteler <H>200</> équipements transcendants <H>légendaires</> ou de rareté supérieure"
+        },
+        Event_TargetDes_1020060510 = {
+          ContentFR = "Atteindre le niveau de transcendance <H>100</>"
+        },
         Event_TargetDes_10200701 = {
           ContentFR = "Terminer la phase 1 de la quête d’événement\n« Pour qui retentit le sifflet ? »"
         },
@@ -14909,7 +15105,15 @@ local Data = {
         },
         Event_TargetDes_11400103 = {
           ContentFR = "Accomplir <H>3</> Mandats scellés (tous types)"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Event_TargetDes_11400104",
+    MaxKey = "FishingSpot_Name_10410801",
+    Loader = function()
+      return {
         Event_TargetDes_11400104 = {
           ContentFR = "Obtenir <H>3</> Sceaux démoniaques"
         },
@@ -15125,19 +15329,17 @@ local Data = {
         },
         Event_Title_10302104 = {
           ContentFR = "Fabrique de rêves sucrés"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Event_Title_103022",
-    MaxKey = "GRADEUP_1103_01",
-    Loader = function()
-      return {
+        },
+        Event_Title_10302105 = {
+          ContentFR = "Vœux aux astres"
+        },
         Event_Title_103022 = {
           ContentFR = "Guide de départ"
         },
         Event_Title_103024 = {
+          ContentFR = "Fresques chatoyantes"
+        },
+        Event_Title_10302404 = {
           ContentFR = "Fresques chatoyantes"
         },
         Event_Title_103025 = {
@@ -15499,7 +15701,15 @@ local Data = {
         },
         FishingSpot_Name_10410801 = {
           ContentFR = "Point de pêche : Quai-aux-Étoiles"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "FishingSpot_Name_10410901",
+    MaxKey = "GRADEUP_4101_01",
+    Loader = function()
+      return {
         FishingSpot_Name_10410901 = {
           ContentFR = "Point de pêche : Marché Voilé"
         },
@@ -15713,15 +15923,7 @@ local Data = {
         },
         GRADEUP_1103_01 = {
           ContentFR = "La [Fusion] obtenue via [Duo] augmente jusqu’à #1 de la Lucidité max."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "GRADEUP_1103_02",
-    MaxKey = "GoodsName_BattlePassRank2to3",
-    Loader = function()
-      return {
+        },
         GRADEUP_1103_02 = {
           ContentFR = "Pendant l’utilisation du 3ᵉ coup de [Griffes sauvages] et de [Hurlement funèbre], réduit les Dégâts subis de #2 et porte la probabilité d’appliquer [Adagio] via [Concerto] à 100 %."
         },
@@ -16099,7 +16301,15 @@ local Data = {
         },
         GRADEUP_4101_01 = {
           ContentFR = "La [Charge statique] inflige désormais des Dégâts de zone dans un rayon de 3 m."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "GRADEUP_4101_02",
+    MaxKey = "GuildGarrisonTip_2",
+    Loader = function()
+      return {
         GRADEUP_4101_02 = {
           ContentFR = "Lorsqu’un ennemi affecté par [Charge statique] est vaincu, sa [Charge statique] est transmise à une cible aléatoire dans un rayon de 20 m, conservant sa durée restante."
         },
@@ -16321,15 +16531,7 @@ local Data = {
         },
         GoodsName_BattlePassRank2to3 = {
           ContentFR = "Amélioration de la Ballade du Ménestrel"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "GoodsName_BattlePassRank3",
-    MaxKey = "HomePianoAcc_1004005",
-    Loader = function()
-      return {
+        },
         GoodsName_BattlePassRank3 = {
           ContentFR = "Ballade du Ménestrel : Édition collector"
         },
@@ -16699,7 +16901,15 @@ local Data = {
         },
         GuildGarrisonTip_2 = {
           ContentFR = "Le territoire est déjà dans son état initial"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "GuildHasLeft",
+    MaxKey = "HomePianoDes_1005009",
+    Loader = function()
+      return {
         GuildHasLeft = {
           ContentFR = "Cette personne a quitté la guilde"
         },
@@ -16913,15 +17123,7 @@ local Data = {
         },
         HomePianoAcc_1004005 = {
           ContentFR = "Source : Terminer la quête principale « L’art de survivre »"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "HomePianoAcc_1004006",
-    MaxKey = "HomePianoDes_101402",
-    Loader = function()
-      return {
+        },
         HomePianoAcc_1004006 = {
           ContentFR = "Source : Explorer les Asphodèles"
         },
@@ -17299,7 +17501,15 @@ local Data = {
         },
         HomePianoDes_1005009 = {
           ContentFR = "Voyageur égaré, quitte ce rêve à présent : l’Oiseau onirique a déjà pris son envol."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "HomePianoDes_1005010",
+    MaxKey = "HomePianoName_101403",
+    Loader = function()
+      return {
         HomePianoDes_1005010 = {
           ContentFR = "Elle enfanta grandeur et souffrance, les déposant au berceau de fer noir, au pied des monts blanchis."
         },
@@ -17521,15 +17731,7 @@ local Data = {
         },
         HomePianoDes_101402 = {
           ContentFR = "Comme chacun sait, l’heure du goûter s’accompagne toujours de petits imprévus."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "HomePianoDes_101403",
-    MaxKey = "Impression_Name_Empathy",
-    Loader = function()
-      return {
+        },
         HomePianoDes_101403 = {
           ContentFR = "Se mettre doucement sur la pointe des pieds, glisser... puis se faufiler en silence."
         },
@@ -17905,7 +18107,15 @@ local Data = {
         },
         HomePianoName_101403 = {
           ContentFR = "Graceful Steps — Pas glissés légers"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "HomePianoName_101404",
+    MaxKey = "MAINUIGUIDE_TITLE_ELEVATOR",
+    Loader = function()
+      return {
         HomePianoName_101404 = {
           ContentFR = "Hilda - A Maid's Virtue — Hilda : Les Vertus d’une servante"
         },
@@ -18101,15 +18311,7 @@ local Data = {
         ImpressionRegionName_1041 = {ContentFR = "Huaxu"},
         Impression_Name_Benefit = {ContentFR = "Avantage"},
         Impression_Name_Chaos = {ContentFR = "Chaos"},
-        Impression_Name_Empathy = {ContentFR = "Empathie"}
-      }
-    end
-  },
-  {
-    MinKey = "Impression_Name_Morality",
-    MaxKey = "MAINUIGUIDE_TITLE_Observation_1",
-    Loader = function()
-      return {
+        Impression_Name_Empathy = {ContentFR = "Empathie"},
         Impression_Name_Morality = {ContentFR = "Morale"},
         Impression_Name_Wisdom = {ContentFR = "Sagesse"},
         Impression_Repeat_Dice = {
@@ -18439,7 +18641,15 @@ local Data = {
         MAINUIGUIDE_TITLE_DianFeng_1 = {
           ContentFR = "Classement suprême"
         },
-        MAINUIGUIDE_TITLE_ELEVATOR = {ContentFR = "Ascenseurs"},
+        MAINUIGUIDE_TITLE_ELEVATOR = {ContentFR = "Ascenseurs"}
+      }
+    end
+  },
+  {
+    MinKey = "MAINUIGUIDE_TITLE_EX01MAP",
+    MaxKey = "MAIN_UI_POLARITY",
+    Loader = function()
+      return {
         MAINUIGUIDE_TITLE_EX01MAP = {
           ContentFR = "Chapitre du Crépuscule"
         },
@@ -18653,15 +18863,7 @@ local Data = {
         },
         MAINUIGUIDE_TITLE_Observation_1 = {
           ContentFR = "Observation"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MAINUIGUIDE_TITLE_PARTIALDAMAGE",
-    MaxKey = "MESSAGE_LOADING_110_PC",
-    Loader = function()
-      return {
+        },
         MAINUIGUIDE_TITLE_PARTIALDAMAGE = {
           ContentFR = "Destruction de parties"
         },
@@ -18983,7 +19185,15 @@ local Data = {
         },
         MAIN_UI_POLARITY = {
           ContentFR = "Modification d’affinité"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MAIN_UI_PermanentGameEvent",
+    MaxKey = "MESSAGE_LOADING_48_PC",
+    Loader = function()
+      return {
         MAIN_UI_PermanentGameEvent = {ContentFR = "Permanent"},
         MAIN_UI_QUEST = {ContentFR = "Quêtes"},
         MAIN_UI_RELATEDPRODUCT = {
@@ -19193,15 +19403,7 @@ local Data = {
         },
         MESSAGE_LOADING_110_PC = {
           ContentFR = "Une île nichée au cœur du lac central du Port-des-Brumes, paisible et profonde, enveloppée d’une végétation luxuriante. La rumeur veut que les Wishen y aient élu demeure."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_LOADING_111_PC",
-    MaxKey = "MESSAGE_TITLE_LOADING_14_PC",
-    Loader = function()
-      return {
+        },
         MESSAGE_LOADING_111_PC = {
           ContentFR = "La clinique ancestrale de la Maison Fu, transmise de génération en génération parmi les Zhuyou. Située dans un verger d’abricotiers au nord de Port-des-Brumes, elle demeure un lieu où l’on vient chercher remède et salut."
         },
@@ -19579,7 +19781,15 @@ local Data = {
         },
         MESSAGE_LOADING_48_PC = {
           ContentFR = "Des quêtes dynamiques peuvent survenir un peu partout dans le monde. Votre intervention peut en changer le cours, et vos choix influenceront la manière dont les autres vous perçoivent."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MESSAGE_LOADING_49_PC",
+    MaxKey = "MOD_DESC_101001",
+    Loader = function()
+      return {
         MESSAGE_LOADING_49_PC = {
           ContentFR = "La boutique de Lunoeggy regorge d’objets précieux. Réussissez les tests d’Impression de Lunoeggy dans chaque dimension pour recevoir de superbes récompenses."
         },
@@ -19797,15 +20007,7 @@ local Data = {
         },
         MESSAGE_TITLE_LOADING_14_PC = {
           ContentFR = "Les Souillés"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MESSAGE_TITLE_LOADING_15_PC",
-    MaxKey = "MOD_DESC_1962",
-    Loader = function()
-      return {
+        },
         MESSAGE_TITLE_LOADING_15_PC = {
           ContentFR = "Les Lunariens"
         },
@@ -20137,7 +20339,15 @@ local Data = {
         },
         MOD_DESC_101001 = {
           ContentFR = "Modifie l’Attaque normale de l’Épée : inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MOD_DESC_101002",
+    MaxKey = "MOD_NAME_1403",
+    Loader = function()
+      return {
         MOD_DESC_101002 = {
           ContentFR = "Modifie l’Attaque chargée de l’Épée : inflige 100 % de dégâts supplémentaires par rapport à l’attaque de base."
         },
@@ -20359,15 +20569,7 @@ local Data = {
         },
         MOD_DESC_1962 = {
           ContentFR = "Les personnages Lumino obtiennent une augmentation d’ATQ équivalente à [leur Durée de compétence × #1], jusqu’à un maximum de #2."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_DESC_201001",
-    MaxKey = "MOD_NAME_1809",
-    Loader = function()
-      return {
+        },
         MOD_DESC_201001 = {
           ContentFR = "Modifie l’Attaque normale de l’Épée : inflige #1 de dégâts supplémentaires par rapport à l’attaque de base."
         },
@@ -20719,7 +20921,15 @@ local Data = {
         },
         MOD_NAME_1403 = {
           ContentFR = "Apogée · Poursuite"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_1404",
+    MaxKey = "MOD_NAME_3701",
+    Loader = function()
+      return {
         MOD_NAME_1404 = {
           ContentFR = "Apogée · Sérénité"
         },
@@ -20893,15 +21103,7 @@ local Data = {
         },
         MOD_NAME_1809 = {
           ContentFR = "Lance-grenades affûté"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MOD_NAME_1810",
-    MaxKey = "MOD_Type_Name_Pan01",
-    Loader = function()
-      return {
+        },
         MOD_NAME_1810 = {
           ContentFR = "Fusil à pompe affûté"
         },
@@ -21213,7 +21415,15 @@ local Data = {
         },
         MOD_NAME_3701 = {
           ContentFR = "Siphon d’âme"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "MOD_NAME_3702",
+    MaxKey = "Mail_Title_10085",
+    Loader = function()
+      return {
         MOD_NAME_3702 = {ContentFR = "Mutation"},
         MOD_NAME_3703 = {
           ContentFR = "Malédiction"
@@ -21391,15 +21601,7 @@ local Data = {
         MOD_Type_Name_Mephisto01 = {
           ContentFR = "du Pactisant"
         },
-        MOD_Type_Name_Pan01 = {ContentFR = "du Faune"}
-      }
-    end
-  },
-  {
-    MinKey = "MOD_Type_Name_Phoenix01",
-    MaxKey = "Message_Guide_AutoChess_4_Pad",
-    Loader = function()
-      return {
+        MOD_Type_Name_Pan01 = {ContentFR = "du Faune"},
         MOD_Type_Name_Phoenix01 = {ContentFR = "du Phénix"},
         MOD_Type_Name_Siren01 = {ContentFR = "de Sirène"},
         MOD_Type_Name_Songlu01 = {ContentFR = "Filbert"},
@@ -21759,7 +21961,15 @@ local Data = {
         },
         Mail_Title_10085 = {
           ContentFR = "Récompenses de la Représentation conjointe"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mail_Title_10086",
+    MaxKey = "Message_Guide_Dungeon_2",
+    Loader = function()
+      return {
         Mail_Title_10086 = {
           ContentFR = "Récompense de l’événement Rhapsodie fantasque"
         },
@@ -21973,15 +22183,7 @@ local Data = {
         },
         Message_Guide_AutoChess_4_Pad = {
           ContentFR = "Ouvrir l’<H>aperçu des runes</>"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_AutoChess_5",
-    MaxKey = "Message_Guide_Intron_6_Pad",
-    Loader = function()
-      return {
+        },
         Message_Guide_AutoChess_5 = {
           ContentFR = "Sélectionner une rune"
         },
@@ -22359,7 +22561,15 @@ local Data = {
         },
         Message_Guide_Dungeon_2 = {
           ContentFR = "Accomplissez diverses missions pour obtenir des matériaux d’ascension, des Pièces, des Sceaux démoniaques et bien d’autres ressources utiles"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Dungeon_3",
+    MaxKey = "Message_Guide_Quest_5",
+    Loader = function()
+      return {
         Message_Guide_Dungeon_3 = {
           ContentFR = "Appuyez sur « Retour » pour fermer l’écran des missions"
         },
@@ -22581,15 +22791,7 @@ local Data = {
         },
         Message_Guide_Intron_6_Pad = {
           ContentFR = "Appuyer sur <H>Intron I</> pour afficher les détails"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Intron_7",
-    MaxKey = "Message_Guide_Tracking_1",
-    Loader = function()
-      return {
+        },
         Message_Guide_Intron_7 = {
           ContentFR = "Cliquez pour utiliser des <H>Fragments de pensée</> et débloquer <H>Intron I</>"
         },
@@ -22965,7 +23167,15 @@ local Data = {
         },
         Message_Guide_Quest_5 = {
           ContentFR = "Appuyez pour suivre ou arrêter le suivi de la mission"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Message_Guide_Quest_5_Pad",
+    MaxKey = "Minigame_Textmap_100323",
+    Loader = function()
+      return {
         Message_Guide_Quest_5_Pad = {
           ContentFR = "Appuyer pour suivre ou arrêter de suivre la quête sélectionnée"
         },
@@ -23187,15 +23397,7 @@ local Data = {
         },
         Message_Guide_Tracking_1 = {
           ContentFR = "Sélectionner <H>&ActiveGuide&</> pour activer la navigation. Suivez les repères jusqu’à votre objectif."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Message_Guide_Tracking_1_PAD",
-    MaxKey = "ModArchive_Name_Char_1380",
-    Loader = function()
-      return {
+        },
         Message_Guide_Tracking_1_PAD = {
           ContentFR = "La navigation s’affiche ici. Suivez l’indicateur pour atteindre l’objectif."
         },
@@ -23567,7 +23769,15 @@ local Data = {
         },
         Minigame_Textmap_100323 = {
           ContentFR = "Incohérence résolue"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Minigame_Textmap_100324",
+    MaxKey = "Mod_SuitName_3",
+    Loader = function()
+      return {
         Minigame_Textmap_100324 = {ContentFR = "Soumis"},
         Minigame_Textmap_100325 = {
           ContentFR = "Indice soumis"
@@ -23743,15 +23953,7 @@ local Data = {
         ModArchive_Name_Char_1350 = {ContentFR = "Arbitre"},
         ModArchive_Name_Char_1360 = {ContentFR = "Phénix V"},
         ModArchive_Name_Char_1370 = {ContentFR = "Sirène II"},
-        ModArchive_Name_Char_1380 = {ContentFR = "Sphinx II"}
-      }
-    end
-  },
-  {
-    MinKey = "ModArchive_Name_Char_1390",
-    MaxKey = "Mon_DesDetail_9001001",
-    Loader = function()
-      return {
+        ModArchive_Name_Char_1380 = {ContentFR = "Sphinx II"},
         ModArchive_Name_Char_1390 = {
           ContentFR = "Griffon : Lumino"
         },
@@ -24039,7 +24241,15 @@ local Data = {
         },
         Mod_SuitName_3 = {
           ContentFR = "Ensemble III"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mod_Upgrade_Start",
+    MaxKey = "Mon_Name_10005023",
+    Loader = function()
+      return {
         Mod_Upgrade_Start = {
           ContentFR = "Améliorer Sceau démoniaque"
         },
@@ -24261,15 +24471,7 @@ local Data = {
         },
         Mon_DesDetail_9001001 = {
           ContentFR = "Membre des Déchus, de rang « Essaim sauvage ». Spécialiste des assauts à courte portée. Avant de prendre les armes, la plupart n’étaient que de simples habitants Charons de l’Empire. Leurs techniques martiales manquent parfois de finesse, mais la colère, nouée par le sang des leurs, se change en lame prête à briser les chaînes et à réduire en éclats les plus lourds marteaux ennemis."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_DesDetail_9002001",
-    MaxKey = "Mon_Name_6004023",
-    Loader = function()
-      return {
+        },
         Mon_DesDetail_9002001 = {
           ContentFR = "Membre des Déchus, de rang « Essaim sauvage ». Spécialiste de la suppression et du harcèlement à distance. Sentinelles tapies dans l’ombre, ils excellent à perturber et étouffer l’ennemi sous un feu continu. Ceux qui pénètrent leur zone de vigilance affrontent bien plus que des regards glacés : des flèches venues des angles morts les frappent là où la vigilance se relâche."
         },
@@ -24641,7 +24843,15 @@ local Data = {
         },
         Mon_Name_10005023 = {
           ContentFR = "Garde de Yingtian frénétique — Bain de sang"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_10005024",
+    MaxKey = "Mon_Name_6017019",
+    Loader = function()
+      return {
         Mon_Name_10005024 = {
           ContentFR = "Garde de Yingtian frénétique — Spectre"
         },
@@ -24859,15 +25069,7 @@ local Data = {
         },
         Mon_Name_6004023 = {
           ContentFR = "Souillé déchaîné — Bain de sang"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_6004024",
-    MaxKey = "Mon_Name_7004021",
-    Loader = function()
-      return {
+        },
         Mon_Name_6004024 = {
           ContentFR = "Souillé déchaîné — Spectre"
         },
@@ -25245,7 +25447,15 @@ local Data = {
         },
         Mon_Name_6017019 = {
           ContentFR = "Souillé stigmate — Geôle de givre"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_6017020",
+    MaxKey = "Mon_Name_7014023",
+    Loader = function()
+      return {
         Mon_Name_6017020 = {
           ContentFR = "Souillé stigmate — Feu résiduel"
         },
@@ -25467,15 +25677,7 @@ local Data = {
         },
         Mon_Name_7004021 = {
           ContentFR = "Soldat d’assaut — Sacrifice"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_7004022",
-    MaxKey = "Mon_Name_8002001",
-    Loader = function()
-      return {
+        },
         Mon_Name_7004022 = {
           ContentFR = "Soldat d’assaut — Tempête électrique"
         },
@@ -25851,7 +26053,15 @@ local Data = {
         },
         Mon_Name_7014023 = {
           ContentFR = "Soldat d’assaut II — Bain de sang"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_7014024",
+    MaxKey = "Mon_Name_8514013",
+    Loader = function()
+      return {
         Mon_Name_7014024 = {
           ContentFR = "Soldat d’assaut II — Spectre"
         },
@@ -26073,15 +26283,7 @@ local Data = {
         },
         Mon_Name_8002001 = {
           ContentFR = "Sentinelle bénie"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_8002011",
-    MaxKey = "Mon_Name_9002013",
-    Loader = function()
-      return {
+        },
         Mon_Name_8002011 = {
           ContentFR = "Sentinelle bénie — Morsure de givre"
         },
@@ -26449,7 +26651,15 @@ local Data = {
         },
         Mon_Name_8514013 = {
           ContentFR = "Juge béni — Corrosion"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_8514014",
+    MaxKey = "Mon_Name_AutoChess_12",
+    Loader = function()
+      return {
         Mon_Name_8514014 = {
           ContentFR = "Juge béni — Éclair foudroyant"
         },
@@ -26667,15 +26877,7 @@ local Data = {
         },
         Mon_Name_9002013 = {
           ContentFR = "Flèche de l’Essaim — Corrosion"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Mon_Name_9002014",
-    MaxKey = "MouseScrollDown",
-    Loader = function()
-      return {
+        },
         Mon_Name_9002014 = {
           ContentFR = "Flèche de l’Essaim — Éclair foudroyant"
         },
@@ -27035,7 +27237,15 @@ local Data = {
         },
         Mon_Name_AutoChess_12 = {
           ContentFR = "Méchapoupée Tyran miséricordieux I"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Mon_Name_AutoChess_13",
+    MaxKey = "Name_200224",
+    Loader = function()
+      return {
         Mon_Name_AutoChess_13 = {
           ContentFR = "Méchapoupée Soldat expéditionnaire II"
         },
@@ -27247,15 +27457,7 @@ local Data = {
         },
         MouseScrollDown = {
           ContentFR = "Faire défiler vers le bas"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "MouseScrollUp",
-    MaxKey = "No_Blueprints",
-    Loader = function()
-      return {
+        },
         MouseScrollUp = {
           ContentFR = "Faire défiler vers le haut"
         },
@@ -27613,7 +27815,15 @@ local Data = {
         },
         Name_200224 = {
           ContentFR = "Jusqu’à la dernière chute de pétale"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Name_200225",
+    MaxKey = "PET_414_SKILL",
+    Loader = function()
+      return {
         Name_200225 = {
           ContentFR = "Une expérience théâtrale inédite"
         },
@@ -27831,15 +28041,7 @@ local Data = {
         NoHistoryChannels = {
           ContentFR = "Aucun canal récent"
         },
-        No_Blueprints = {ContentFR = "Aucun plan"}
-      }
-    end
-  },
-  {
-    MinKey = "NotInAnyGuild",
-    MaxKey = "Pack_Des_Resource_Fuma",
-    Loader = function()
-      return {
+        No_Blueprints = {ContentFR = "Aucun plan"},
         NotInAnyGuild = {
           ContentFR = "Vous n’avez rejoint aucune guilde"
         },
@@ -28171,7 +28373,15 @@ local Data = {
         },
         PET_414_SKILL = {
           ContentFR = "Octroie à vous et vos alliés #1 points d’Ultra-bouclier et restaure #2 de Lucidité."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PET_415_PASSIVE",
+    MaxKey = "Pack_Name_17_Weekly_01",
+    Loader = function()
+      return {
         PET_415_PASSIVE = {
           ContentFR = "Augmente l’ATQ Anémo du personnage principal et des Partenaires de combat de #1.\nAugmente de #2 les statistiques fournies par les Sceaux démoniaques dont le nom se termine par [Phénix]."
         },
@@ -28391,15 +28601,7 @@ local Data = {
         },
         Pack_Des_Resource_Fuma = {
           ContentFR = "Permet d’obtenir aléatoirement un Plan de fabrication de Module de transfert d’affinité"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Des_Shop_Accessory_01",
-    MaxKey = "Pack_Name_Fish_Dispatch_1",
-    Loader = function()
-      return {
+        },
         Pack_Des_Shop_Accessory_01 = {
           ContentFR = "Coffret de Versets en suspens – Bleu indigo / Coffret du Bal du songe – Bleu indigo\nUn seul de ces coffrets peut être acheté."
         },
@@ -28777,7 +28979,15 @@ local Data = {
         },
         Pack_Name_17_Weekly_01 = {
           ContentFR = "Coffret hebdomadaire de Myriade – Lumière"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_18_CharPiece_01",
+    MaxKey = "Pack_Name_Weapon_Progress",
+    Loader = function()
+      return {
         Pack_Name_18_CharPiece_01 = {
           ContentFR = "Coffret de pensées : Katya"
         },
@@ -28819,6 +29029,15 @@ local Data = {
         },
         Pack_Name_18_Weekly_01 = {
           ContentFR = "Coffret hebdomadaire de Myriade – Sifflet"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox1 = {
+          ContentFR = "Coffret de soutien de Myriade – Sifflet I"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox2 = {
+          ContentFR = "Coffret de soutien de Myriade – Sifflet II"
+        },
+        Pack_Name_18_WhistleKaleidoscopeSupportGiftBox3 = {
+          ContentFR = "Coffret de soutien de Myriade – Sifflet III"
         },
         Pack_Name_Battle_Dispatch_1 = {
           ContentFR = "Coffret de récompenses — Combat Niv. 1"
@@ -28995,15 +29214,7 @@ local Data = {
         },
         Pack_Name_Fish_Dispatch_1 = {
           ContentFR = "Coffret de récompenses — Pêche Niv. 1"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Pack_Name_Fish_Dispatch_10",
-    MaxKey = "PartyReward_Description_150401",
-    Loader = function()
-      return {
+        },
         Pack_Name_Fish_Dispatch_10 = {
           ContentFR = "Coffret de récompenses — Pêche Niv. 10"
         },
@@ -29372,7 +29583,15 @@ local Data = {
         },
         Pack_Name_Weapon_Progress = {
           ContentFR = "Coffret de ravitaillement – Progression d’arme (I)"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pack_Name_Weapon_Track",
+    MaxKey = "PartyReward_Name_240104",
+    Loader = function()
+      return {
         Pack_Name_Weapon_Track = {
           ContentFR = "Coffret de transfert d’affinité – Arme"
         },
@@ -29589,15 +29808,7 @@ local Data = {
         },
         PartyReward_Description_150401 = {
           ContentFR = "Un petit oiseau rondouillard dont nul ne connaît le nom, gros comme un avant-bras. En le serrant contre soi, on peut enfouir son visage dans son ventre moelleux et laisser s’envoler la fatigue de la journée."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyReward_Description_150402",
-    MaxKey = "PartyTopic_Description_150301",
-    Loader = function()
-      return {
+        },
         PartyReward_Description_150402 = {
           ContentFR = "L’œuvre méticuleuse d’une jeune artisane. Ses poulies ont été améliorées et un moteur de propulsion y a été ajouté, réduisant considérablement l’effort nécessaire pour la transporter. Idéale pour partir de chez soi."
         },
@@ -29960,7 +30171,15 @@ local Data = {
         PartyReward_Name_240103 = {
           ContentFR = "Poulpe Shouxing"
         },
-        PartyReward_Name_240104 = {ContentFR = "Rêvolis"},
+        PartyReward_Name_240104 = {ContentFR = "Rêvolis"}
+      }
+    end
+  },
+  {
+    MinKey = "PartyReward_Name_310101",
+    MaxKey = "PartyTopic_Name_230104",
+    Loader = function()
+      return {
         PartyReward_Name_310101 = {
           ContentFR = "Boisson : Salutation pimentée"
         },
@@ -30183,15 +30402,7 @@ local Data = {
         },
         PartyTopic_Description_150301 = {
           ContentFR = "Là où les forêts sont épaisses et les roseaux entremêlés, circulent toujours des récits de vagabonds retirés du monde. La plupart parlent de haines et de serments. Mais ceux qui se sont réellement détachés ne laissent derrière eux aucune trace."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PartyTopic_Description_150302",
-    MaxKey = "PermanentRepeatDungeon02_Title",
-    Loader = function()
-      return {
+        },
         PartyTopic_Description_150302 = {
           ContentFR = "Derrière chaque montagne naît un espoir, avant de s’éteindre à son tour. Pourtant, en se retournant, le plus beau paysage reste toujours celui du départ."
         },
@@ -30552,7 +30763,15 @@ local Data = {
         },
         PartyTopic_Name_230104 = {
           ContentFR = "Le sixième tentacule de Tabethe"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "PartyTopic_Name_240101",
+    MaxKey = "Pet_Name_4131",
+    Loader = function()
+      return {
         PartyTopic_Name_240101 = {ContentFR = "Insomnie"},
         PartyTopic_Name_240102 = {
           ContentFR = "Rêves troublés"
@@ -30767,15 +30986,7 @@ local Data = {
         },
         PermanentRepeatDungeon02_Title = {
           ContentFR = "Mer de Poussière"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PermanentRepeatDungeon03_Des",
-    MaxKey = "PhantomTalk_2101_Chest",
-    Loader = function()
-      return {
+        },
         PermanentRepeatDungeon03_Des = {
           ContentFR = "Principalement composée de zones boisées et peu peuplée, la Banlieue Ouest de Haojing a servi de terrain final lors de la dernière édition du Tournoi de l’Encens."
         },
@@ -31110,7 +31321,15 @@ local Data = {
         Pet_Name_413 = {ContentFR = "Pyrocoda"},
         Pet_Name_4131 = {
           ContentFR = "Pyrocoda mystique"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Pet_Name_4132",
+    MaxKey = "Positioning_Name_ES",
+    Loader = function()
+      return {
         Pet_Name_4132 = {
           ContentFR = "Pyrocoda ardent"
         },
@@ -31311,15 +31530,7 @@ local Data = {
         },
         PhantomTalk_2101_Chest = {
           ContentFR = "L’amour a besoin de surprises pour s’épanouir. Tiens, en voilà une."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "PhantomTalk_2102_Chest",
-    MaxKey = "QuestDesc_10020409",
-    Loader = function()
-      return {
+        },
         PhantomTalk_2102_Chest = {
           ContentFR = "Yiou~ Tu crois qu’un joli gros insecte va sortir du coffre ?"
         },
@@ -31676,7 +31887,15 @@ local Data = {
         Positioning_Name_Control = {ContentFR = "Contrôle"},
         Positioning_Name_DEF = {ContentFR = "DÉF"},
         Positioning_Name_DPS = {ContentFR = "DPS"},
-        Positioning_Name_ES = {ContentFR = "Bouclier"},
+        Positioning_Name_ES = {ContentFR = "Bouclier"}
+      }
+    end
+  },
+  {
+    MinKey = "Positioning_Name_HP",
+    MaxKey = "QuestDesc_1003plus04",
+    Loader = function()
+      return {
         Positioning_Name_HP = {ContentFR = "PV max"},
         Positioning_Name_Heal = {ContentFR = "Soin"},
         Positioning_Name_MaxSP = {
@@ -31897,15 +32116,7 @@ local Data = {
         },
         QuestDesc_10020409 = {
           ContentFR = "Les pensionnaires de la Maison d’Hypnos semblent pour le moins singuliers.\nInterrogez-les pour recueillir des indices concernant Henrik."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestDesc_10020410",
-    MaxKey = "QuestName_10020222",
-    Loader = function()
-      return {
+        },
         QuestDesc_10020410 = {
           ContentFR = "Vous avez appris que le bureau d’Henrik, verrouillé à double tour, est un lieu interdit dans cet établissement. Vous savez désormais qu’il quitte toujours la Maison d’Hypnos à dix-sept heures précises, le vingtième jour de chaque mois.\nEnfin, il est confirmé que Hunt, le Chasseur de Phoxène disparu, a bien séjourné ici autrefois — Henrik devrait rentrer d’un instant à l’autre."
         },
@@ -32274,7 +32485,15 @@ local Data = {
         },
         QuestDesc_1003plus04 = {
           ContentFR = "Au terme de cet échange, vous décidez de mener l’enquête sur la Traque aux Charons aux côtés de Rhythm. La première étape est claire : retourner sur les lieux du crime et y chercher tout indice capable de vous mettre sur la piste de l’agresseur."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestDesc_1003plus05",
+    MaxKey = "QuestName_100302sp202",
+    Loader = function()
+      return {
         QuestDesc_1003plus05 = {
           ContentFR = "Une rangée d’affiches immenses vous accueille dès votre arrivée au Théâtre Galea.\nEn les examinant de plus près, vous pourriez y déceler des indices sur les activités récentes de la troupe. Allez jeter un œil."
         },
@@ -32507,15 +32726,7 @@ Allez voir ce qui se passe.]]
         },
         QuestName_10020222 = {
           ContentFR = "Consulter le tableau des Missions"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestName_10020223",
-    MaxKey = "QuestName_99999801",
-    Loader = function()
-      return {
+        },
         QuestName_10020223 = {
           ContentFR = "Parler à Camilla"
         },
@@ -32878,7 +33089,15 @@ Allez voir ce qui se passe.]]
         },
         QuestName_100302sp202 = {
           ContentFR = "Rétablir le fonctionnement de la console de commande"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "QuestName_100302sp203",
+    MaxKey = "READ_DESC_2000099",
+    Loader = function()
+      return {
         QuestName_100302sp203 = {
           ContentFR = "Secourir le citoyen piégé"
         },
@@ -33109,15 +33328,7 @@ Allez voir ce qui se passe.]]
         },
         QuestName_99999801 = {
           ContentFR = "Se rendre à la Rive du Lac du Deuil"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "QuestName_99999802",
-    MaxKey = "READ_NAME_2000033",
-    Loader = function()
-      return {
+        },
         QuestName_99999802 = {
           ContentFR = "Se rendre à la Rive du Lac du Deuil et vaincre l’ennemi puissant"
         },
@@ -33486,7 +33697,15 @@ Allez voir ce qui se passe.]]
         },
         READ_DESC_2000099 = {
           ContentFR = "Un traité qui semble consigner les règles régissant la Cérémonie de l’Encens de Huaxu. L’ouvrage détaille avec minutie les différents rites sacrificiels pratiqués lors des antiques cérémonies d’offrande d’encens. En conclusion figurent quelques annotations laissées par une main inconnue."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_DESC_2000100",
+    MaxKey = "READ_NAME_20620",
+    Loader = function()
+      return {
         READ_DESC_2000100 = {
           ContentFR = "Des notes laissées par un érudit étranger ayant étudié les origines historiques de la Cérémonie de l’Encens de Huaxu. La date de rédaction demeure inconnue. Toutefois, nombre des hypothèses avancées par l’auteur ne reposent sur aucune source historique ni preuve matérielle, si bien que la majorité de ses thèses ne sont pas reconnues par les historiens contemporains."
         },
@@ -33715,15 +33934,7 @@ Allez voir ce qui se passe.]]
         },
         READ_NAME_2000033 = {
           ContentFR = "Mes plus fidèles compagnons"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_NAME_2000034",
-    MaxKey = "READ_TEXT_2000050",
-    Loader = function()
-      return {
+        },
         READ_NAME_2000034 = {
           ContentFR = "Rapport médical d’urgence"
         },
@@ -34092,7 +34303,15 @@ Allez voir ce qui se passe.]]
         },
         READ_NAME_20620 = {
           ContentFR = "Forteresse de Lonza — Tome I"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_NAME_20621",
+    MaxKey = "READ_TEXT_20661",
+    Loader = function()
+      return {
         READ_NAME_20621 = {
           ContentFR = "Forteresse de Lonza — Tome II"
         },
@@ -34323,15 +34542,7 @@ Allez voir ce qui se passe.]]
         },
         READ_TEXT_2000050 = {
           ContentFR = "...\nAujourd’hui, j’ai enfin remis chaque chose à sa place — enfin, sa place à moi. Une base secrète se doit d’être en désordre !\nSi je range tout selon les manies de ma sœur, on ne sera plus dans une planque... mais dans un musée poussiéreux.\n\nQuand comprendra-t-elle ce frisson merveilleux qu’on ressent en retrouvant, par hasard, un trésor qu’on croyait perdu depuis longtemps ?\n...\nJ’ai réussi l’épreuve d’entrée de la VIᵉ Légion. Je suis ravi !\nEt la demande pour utiliser officiellement cet ancien local de maintenance a été approuvée elle aussi. Deux fois plus heureux !\nQui aurait cru que les supérieurs diraient oui aussi vite ?\nFini de me faufiler en douce. C’est parfait.\n...\nJ’ai confié la clé à ma sœur aujourd’hui. On en a déjà parlé : quand je rentrerai de la VIᵉ Légion, on agrandira l’endroit. Une pièce entière pour mes cassettes, avec la plus grosse enceinte possible, le micro le plus puissant et l’harmonica le plus précis ! Quand on veut devenir comédien, il faut investir dans son matériel.\n\nUne autre pièce pour les affiches que je recopie, les peintures, les chevalets...\nEn plus d’être comédien, je crois que j’ai un petit talent pour le dessin. Peut-être que décorateur de scène, ça m’irait aussi ? Bah — j’essaierai tout, quand j’en aurai le temps !\n\nEt bien sûr, une pièce pour nos médailles. Dans quelques années, on devrait toutes les deux être Charons Couronnés... on en aura tellement qu’on ne pourra plus les compter. Il faudra bien une salle rien que pour elles.\n\nEt puis... ah. Ce carnet est déjà plein.\nQuand j’arriverai dans la cité intérieure, il faudra que j’en achète un autre."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "READ_TEXT_2000051",
-    MaxKey = "RESOURCE_DESC_110052",
-    Loader = function()
-      return {
+        },
         READ_TEXT_2000051 = {
           ContentFR = "Chapitre 235 — Mon cœur n’appartient qu’à Hyperborea\n\nLe banquet de célébration était terminé. Hormis les patrouilleurs, chacun dormait du sommeil lourd des soldats exténués. L’adjudante glissait entre les tentes, prenant garde que ses pas n’interrompent pas le repos de ses camarades.\n\nFinalement, elle souleva la tenture de la tente qu’elle cherchait.\nLà, assis dans la pénombre, se tenait celui dont la simple présence inspirait confiance : le Commandant. Il insérait les balles une à une dans son chargeur, d’un geste méthodique.\n— « Commandant, nous sommes revenus du front. Vous n’avez plus besoin d’être aussi tendu. »\n— « Quand aura lieu le prochain combat ? »\nIl n’avait pas relevé la tête.\nIl n’avait pas entendu — ou plutôt, il avait refusé d’entendre.\n— « Lors de la dernière bataille, vous avez écrasé l’assaut élyséen. Ils ne tenteront rien de sitôt. »\n\nSilence. Une goutte de sueur glissa le long de la tempe de l’adjudante.\nEnfin, elle prit son courage à deux mains et sortit de sa veste une liasse de lettres richement décorées.\n— « Commandant... ne pourriez-vous pas, comme les autres, prendre un moment pour simplement vivre ? Voici une invitation au bal de la duchesse, une autre pour la partie de chasse de la princesse, et... »\n— « Mille affaires pressantes, infiltration élyséenne à surveiller. Répondez cela pour toutes. »\n— « Mais... vous avez déjà utilisé cette excuse dix-huit fois... »\n<I>Zssh—</>\nLe Commandant posa son arme, se leva et marcha jusqu’à l’étendard des Trois Loups.\nD’un geste lent, il effleura les marques brûlées laissées par la guerre.\n— « Je comprends ton inquiétude. Et je respecte leur sollicitude. Mais pendant que nous nous reposons, les sbires d’Élysium harcèlent nos frontières. Ils chassent des milliers de Solariens de leurs foyers. Ils brandissent la bannière de leurs faux dieux, prétendant purifier les hérétiques, tout en massacrant nos camarades et nos frères.\nMais nous savons la vérité : <H>les gens de l’Empire ne sont pas des hérétiques — seulement des êtres libérés des chaînes divines, avides de liberté et de délivrance.</> »\n\nSa main se crispa. L’étendard claqua comme une flamme prise dans le vent.\n— « Leurs dieux mensongers occupent encore notre antique patrie. Tant que leur tour sacrée ne sera pas abattue, mon cœur ne connaîtra pas la paix. Si je dois goûter au repos... que ce soit lorsque je serai enveloppé dans ce drapeau, afin que même mort, je puisse encore l’embrasser... »\n— « Ne dites pas de telles choses ! »\nElle l’avait interrompu. Il se retourna, surpris. Mais elle ne baissa pas les yeux.\nCette fois, elle le regarda droit dans les siens.\n\n— « Commandant, je... »\nMême le légendaire Commandant invincible doit faire face un jour... au champ de bataille des mondanités ! Que voulait-elle lui avouer ?\nLa suite dans le prochain numéro de <I>L’Invincible Commandant de Légion</>."
         },
@@ -34700,7 +34911,15 @@ Allez voir ce qui se passe.]]
         },
         READ_TEXT_20661 = {
           ContentFR = "Pourquoi refuses-tu de me croire ? Tu t’obstines à dire que ce n’est qu’une <H>Pierre Lapin</> !\nC’est pourtant l’incarnation de Maman Lapin. Tu n’entends donc pas Sa voix ?\n \nCe n’est pas une hallucination, vraiment... Si tu y vas maintenant, tu pourras encore voir Son cadeau. Il est juste <H>à Ses pieds</> !\n \nElle m’a choisi ! Elle m’a reconnu ! Elle m’a pardonné ! Elle m’a invité à rejoindre Son monde, pour La servir à Ses côtés. Là-bas, c’est le paradis, c’est le Paradis, c’est la terre où coule le Fleuve de Miel... C’est le Paradis... le Paradis... le Paradis ! Son Paradis !"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "READ_TEXT_20662",
+    MaxKey = "RESOURCE_DESC_12098",
+    Loader = function()
+      return {
         READ_TEXT_20662 = {
           ContentFR = "Félicitations au quatre-vingt-dix-neuvième heureux gagnant des tasses tournantes ! Vous avez décroché le gros lot !\nDescendez d’ici et rendez-vous dans la pièce où un cadeau exceptionnel vous attend. Une récompense à la hauteur de votre incroyable chance.\nJe ne sais pas lequel des habitants d’Arcano vous êtes. Peut-être la petite Ada, toujours prête à s’amuser ? Hahaha ! Enfin, peu importe qui vous êtes. Le Paradis existe avant tout pour rendre les gens heureux. Peu importe à qui cette joie est offerte, c’est une bonne chose.\n \nIci, c’est notre Arcano à tous. Ici, c’est notre foyer, notre Paradis à tous.\nPour ce cadeau inattendu, ne remerciez personne. La seule personne que vous devez remercier, c’est vous-même. C’est votre bonne étoile qui vous a conduit jusqu’ici, et c’est grâce à votre sens de l’observation que vous avez trouvé ce billet et obtenu cette récompense.\nArcano devient chaque jour un endroit meilleur grâce aux efforts de chacun. Il est donc naturel que chacun puisse profiter des fruits de ces efforts.\nAllez maintenant récupérer votre cadeau dans <H>la pièce juste en face, à l’enseigne dorée</> !\n \nJe vous souhaite une merveilleuse journée !\nÀ l’avenir d’Arcano ! À notre avenir !"
         },
@@ -34931,15 +35150,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_110052 = {
           ContentFR = "Taux et quantités détaillés :\nViolon de cuivre ×1 : 3 %\nCristal répulsif ×1 : 10 %\nSable d’or ×1 : 10 %\nPièces ×10 000 : 10 %\nPièces ×20 000 : 13 %\nPièces ×50 000 : 23 %\nPièces ×100 000 : 30 %"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_110053",
-    MaxKey = "RESOURCE_DESC_12174",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_110053 = {
           ContentFR = "Taux et quantités détaillés :\nInvitation cosmique – Épée-fouet ×1 : 3 %\nCristal répulsif ×1 : 10 %\nSable d’or ×1 : 10 %\nPièces ×10 000 : 10 %\nPièces ×20 000 : 13 %\nPièces ×50 000 : 23 %\nPièces ×100 000 : 30 %"
         },
@@ -35308,7 +35519,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_12098 = {
           ContentFR = "Assemblé selon les plans de Pneuma, ce corps résonne d’un chœur étouffé — même réduit à l’acier brut, il porte encore le rythme du sacré."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_12099",
+    MaxKey = "RESOURCE_DESC_3000022",
+    Loader = function()
+      return {
         RESOURCE_DESC_12099 = {
           ContentFR = "Forgée selon les plans de Pneuma, sa lame chante une note longue — une vibration qui persiste bien après l’impact."
         },
@@ -35539,15 +35758,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_12174 = {
           ContentFR = "Façonné selon les plans du Banquet du Chapelier, ce bras d’arc allie souplesse et résistance. Sa courbure harmonieuse canalise la tension comme si chaque tir invitait au début d’un festin absurde."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_12175",
-    MaxKey = "RESOURCE_DESC_4010014",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_12175 = {
           ContentFR = "Façonné selon les plans du Banquet du Chapelier, ce bras d’arc allie souplesse et résistance. Sa courbure harmonieuse canalise la tension comme si chaque tir invitait au début d’un festin absurde."
         },
@@ -35916,7 +36127,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_3000022 = {
           ContentFR = "Pince hémostatique à usage médical."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_3000023",
+    MaxKey = "RESOURCE_DESC_5021050",
+    Loader = function()
+      return {
         RESOURCE_DESC_3000023 = {
           ContentFR = "Flasque métallique aplatie."
         },
@@ -36147,15 +36366,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_4010014 = {
           ContentFR = "Fleur la plus répandue et la plus essentielle de Huaxu. Lorsqu’elle s’épanouit, son parfum singulier emplit l’air, et elle constitue l’une des principales sources utilisées dans la confection d’encens à Huaxu. Ce sont pourtant ces plantes frêles, qu’un simple geste suffit à briser, qui sont devenues la force maintenant le fonctionnement des Neuf Chapitres de Dafeng."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_4010015",
-    MaxKey = "RESOURCE_DESC_5210500",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_4010015 = {
           ContentFR = "Un cristal issu du Fléau de Zhuyin. Sa présence entrave la croissance de toute végétation alentour, plongeant l’écosystème local dans une stagnation durable. En raison de cette nature brutale et déraisonnable, on la nomme « Pierre rétive »."
         },
@@ -36524,7 +36735,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_5021050 = {
           ContentFR = "Rare et d’une beauté saisissante, ce poisson arbore des nageoires rappelant les feuilles scintillantes de l’Arbre Céleste. Considéré comme une offrande divine sur l’Île du Purgatoire, il est presque toujours relâché avec respect lorsqu’il se laisse prendre."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_DESC_5022010",
+    MaxKey = "RESOURCE_FUNCTION_110036",
+    Loader = function()
+      return {
         RESOURCE_DESC_5022010 = {
           ContentFR = "Trésor des eaux de Huaxu, elle est surnommée la « chauve-souris des mers ». Tapissant son dos, de petites perles blanches confèrent à sa peau une texture recherchée pour l’ornement des armes de luxe."
         },
@@ -36755,15 +36974,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_5210500 = {
           ContentFR = "Appât légendaire qui, lors de la pêche automatique, garantit une pêche réussie quel que soit le niveau. Un outil dont rêve tout pêcheur."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_DESC_6000001",
-    MaxKey = "RESOURCE_FUNCTION_TALENTPOINTLEVEL",
-    Loader = function()
-      return {
+        },
         RESOURCE_DESC_6000001 = {
           ContentFR = "Un bon émis par Printemps éternel, la guilde marchande placée sous la houlette de Zhiliu."
         },
@@ -36787,6 +36998,114 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_DESC_7000005 = {
           ContentFR = "Consigne les différentes activités du Chasseur de Phoxène au fil de son voyage. Peut être utilisé pour améliorer les bonus de voyage."
+        },
+        RESOURCE_DESC_7001003 = {
+          ContentFR = "Lorsque les invocations des personnages Hydro infligent des dégâts, elles ignorent une partie de la DÉF de la cible."
+        },
+        RESOURCE_DESC_7001004 = {
+          ContentFR = "Lorsque les personnages Pyro infligent des Dégâts de compétence, ils ont une chance d’appliquer une Faiblesse Pyro à la cible pendant un certain temps."
+        },
+        RESOURCE_DESC_7001005 = {
+          ContentFR = "Les DGT d’arme des personnages Anémo augmentent d’une valeur correspondant à un certain pourcentage de leur Puissance de Surabondance."
+        },
+        RESOURCE_DESC_7001006 = {
+          ContentFR = "Lorsque les personnages Électro infligent des Dégâts de compétence, ils ont une chance de répéter ces dégâts."
+        },
+        RESOURCE_DESC_7001007 = {
+          ContentFR = "Lorsqu’un personnage Lumino déclenche un Désordre, ses Dégâts de compétence augmentent pendant un certain temps."
+        },
+        RESOURCE_DESC_7001008 = {
+          ContentFR = "Lorsque les personnages Umbro infligent des DGT d’arme, ils ont une chance d’obtenir 1 cumul de Dégâts supplémentaires d’un attribut aléatoire pendant un certain temps, jusqu’à 10 cumuls par attribut."
+        },
+        RESOURCE_DESC_7001101 = {
+          ContentFR = "Casque ou gants : ATQ Pyro +1 %.\nPlastron ou bottes : PV max +12 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +15 %."
+        },
+        RESOURCE_DESC_7001102 = {
+          ContentFR = "Casque ou gants : ATQ Pyro +2 %.\nPlastron ou bottes : PV max +24 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +30 %."
+        },
+        RESOURCE_DESC_7001103 = {
+          ContentFR = "Casque ou gants : ATQ Pyro +3 %.\nPlastron ou bottes : PV max +36 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +45 %."
+        },
+        RESOURCE_DESC_7001104 = {
+          ContentFR = "Casque ou gants : ATQ Pyro +4 %.\nPlastron ou bottes : PV max +48 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +60 %."
+        },
+        RESOURCE_DESC_7001105 = {
+          ContentFR = "Casque ou gants : ATQ Pyro +5 %.\nPlastron ou bottes : PV max +60 %.\nBoucles d’oreilles, collier ou anneau : Puissance de Surabondance +75 %."
+        },
+        RESOURCE_DESC_7001201 = {
+          ContentFR = "Casque ou gants : ATQ Hydro +1 %.\nPlastron ou bottes : Régénération de PV +12.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +5 %."
+        },
+        RESOURCE_DESC_7001202 = {
+          ContentFR = "Casque ou gants : ATQ Hydro +2 %.\nPlastron ou bottes : Régénération de PV +24.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +10 %."
+        },
+        RESOURCE_DESC_7001203 = {
+          ContentFR = "Casque ou gants : ATQ Hydro +3 %.\nPlastron ou bottes : Régénération de PV +36.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +15 %."
+        },
+        RESOURCE_DESC_7001204 = {
+          ContentFR = "Casque ou gants : ATQ Hydro +4 %.\nPlastron ou bottes : Régénération de PV +48.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +20 %."
+        },
+        RESOURCE_DESC_7001205 = {
+          ContentFR = "Casque ou gants : ATQ Hydro +5 %.\nPlastron ou bottes : Régénération de PV +60.\nBoucles d’oreilles, collier ou anneau : Dégâts d’invocation +25 %."
+        },
+        RESOURCE_DESC_7001301 = {
+          ContentFR = "Casque ou gants : ATQ Anémo +1 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +1.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +5 %."
+        },
+        RESOURCE_DESC_7001302 = {
+          ContentFR = "Casque ou gants : ATQ Anémo +2 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +2.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +10 %."
+        },
+        RESOURCE_DESC_7001303 = {
+          ContentFR = "Casque ou gants : ATQ Anémo +3 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +3.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +15 %."
+        },
+        RESOURCE_DESC_7001304 = {
+          ContentFR = "Casque ou gants : ATQ Anémo +4 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +4.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +20 %."
+        },
+        RESOURCE_DESC_7001305 = {
+          ContentFR = "Casque ou gants : ATQ Anémo +5 %.\nPlastron ou bottes : Vitesse naturelle de régén. de Lucidité +5.\nBoucles d’oreilles, collier ou anneau : DGT d’arme à distance +25 %."
+        },
+        RESOURCE_DESC_7001401 = {
+          ContentFR = "Casque ou gants : ATQ Électro +1 %.\nPlastron ou bottes : Bouclier max +12 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +5 %."
+        },
+        RESOURCE_DESC_7001402 = {
+          ContentFR = "Casque ou gants : ATQ Électro +2 %.\nPlastron ou bottes : Bouclier max +24 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +10 %."
+        },
+        RESOURCE_DESC_7001403 = {
+          ContentFR = "Casque ou gants : ATQ Électro +3 %.\nPlastron ou bottes : Bouclier max +36 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +15 %."
+        },
+        RESOURCE_DESC_7001404 = {
+          ContentFR = "Casque ou gants : ATQ Électro +4 %.\nPlastron ou bottes : Bouclier max +48 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +20 %."
+        },
+        RESOURCE_DESC_7001405 = {
+          ContentFR = "Casque ou gants : ATQ Électro +5 %.\nPlastron ou bottes : Bouclier max +60 %.\nBoucles d’oreilles, collier ou anneau : Dégâts de compétence +25 %."
+        },
+        RESOURCE_DESC_7001501 = {
+          ContentFR = "Casque ou gants : ATQ Lumino +1 %.\nPlastron ou bottes : DÉF +12 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +8 %."
+        },
+        RESOURCE_DESC_7001502 = {
+          ContentFR = "Casque ou gants : ATQ Lumino +2 %.\nPlastron ou bottes : DÉF +24 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +16 %."
+        },
+        RESOURCE_DESC_7001503 = {
+          ContentFR = "Casque ou gants : ATQ Lumino +3 %.\nPlastron ou bottes : DÉF +36 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +24 %."
+        },
+        RESOURCE_DESC_7001504 = {
+          ContentFR = "Casque ou gants : ATQ Lumino +4 %.\nPlastron ou bottes : DÉF +48 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +32 %."
+        },
+        RESOURCE_DESC_7001505 = {
+          ContentFR = "Casque ou gants : ATQ Lumino +5 %.\nPlastron ou bottes : DÉF +60 %.\nBoucles d’oreilles, collier ou anneau : Puissance de compétence +40 %."
+        },
+        RESOURCE_DESC_7001601 = {
+          ContentFR = "Casque ou gants : ATQ Umbro +1 %.\nPlastron ou bottes : Lucidité max +12 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +5 %."
+        },
+        RESOURCE_DESC_7001602 = {
+          ContentFR = "Casque ou gants : ATQ Umbro +2 %.\nPlastron ou bottes : Lucidité max +24 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +10 %."
+        },
+        RESOURCE_DESC_7001603 = {
+          ContentFR = "Casque ou gants : ATQ Umbro +3 %.\nPlastron ou bottes : Lucidité max +36 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +15 %."
+        },
+        RESOURCE_DESC_7001604 = {
+          ContentFR = "Casque ou gants : ATQ Umbro +4 %.\nPlastron ou bottes : Lucidité max +48 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +20 %."
+        },
+        RESOURCE_DESC_7001605 = {
+          ContentFR = "Casque ou gants : ATQ Umbro +5 %.\nPlastron ou bottes : Lucidité max +60 %.\nBoucles d’oreilles, collier ou anneau : DGT d’arme de mêlée +25 %."
         },
         RESOURCE_DESC_99 = {
           ContentFR = "Un cristal prélevé sur un Arbre Céleste, l’un des minéraux les plus polyvalents du continent d’Atlasia.\nIl doit son nom à l’éclat doux et laiteux qu’il diffuse, semblable à celui d’une pleine lune."
@@ -36902,6 +37221,9 @@ Allez voir ce qui se passe.]]
         RESOURCE_DESC_VOUCHER_1 = {
           ContentFR = "Réduction de 300 Gemmes de Phoxène pour tout achat d’au moins 680 Gemmes de Phoxène"
         },
+        RESOURCE_DESC_VOUCHER_120009 = {
+          ContentFR = "Permet d’acheter à prix réduit des accessoires de tête et de corps issus de « Pour qui retentit le sifflet ? » ainsi que des versions précédentes."
+        },
         RESOURCE_DESC_VOUCHER_2 = {
           ContentFR = "Réduction de 300 Gemmes de Phoxène pour tout achat d’au moins 480 Gemmes de Phoxène"
         },
@@ -36915,7 +37237,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Réduction de 360 Gemmes de Phoxène pour tout achat d’au moins 480 Gemmes de Phoxène"
         },
         RESOURCE_DESC_VOUCHER_6 = {
-          ContentFR = "Réduction de 300 Gemmes de Phoxène pour tout achat d’au moins 1 280 Gemmes de Phoxène"
+          ContentFR = "Permet d’acheter à prix réduit des apparences d’armes de la série « Chant du Firmament »."
         },
         RESOURCE_DESC_WEAPONPIECE = {
           ContentFR = "Toute puissance procède d’une même source, qu’elle prenne la forme d’un outil ou d’une arme. La faux était destinée au labeur ; les armes à feu, aux feux d’artifice.\nObtenu par des moyens spéciaux. Peut servir à la fusion des Armes de calamité."
@@ -37013,7 +37335,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_FUNCTION_110036 = {
           ContentFR = "Permet d’obtenir aléatoirement un Sceau démoniaque épique de Pactisant Lumino"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_FUNCTION_110037",
+    MaxKey = "RESOURCE_NAME_1005401",
+    Loader = function()
+      return {
         RESOURCE_FUNCTION_110037 = {
           ContentFR = "Permet d’obtenir aléatoirement un Sceau démoniaque épique de Pactisant Umbro"
         },
@@ -37200,6 +37530,9 @@ Allez voir ce qui se passe.]]
         RESOURCE_FUNCTION_DYE = {
           ContentFR = "Permet de teindre certains objets"
         },
+        RESOURCE_FUNCTION_EQUIP_PREVIEW = {
+          ContentFR = "Équipement transcendant"
+        },
         RESOURCE_FUNCTION_EXPLORE = {
           ContentFR = "Objet d’exploration"
         },
@@ -37342,6 +37675,12 @@ Allez voir ce qui se passe.]]
         RESOURCE_FUNCTION_SEASONEXP = {
           ContentFR = "Permet d’augmenter le niveau de transcendance"
         },
+        RESOURCE_FUNCTION_SEASONGEM = {
+          ContentFR = "Disponible dans la boutique d’échange de matériaux"
+        },
+        RESOURCE_FUNCTION_SEASONGEM0 = {
+          ContentFR = "S’obtient en démantelant des gemmes"
+        },
         RESOURCE_FUNCTION_SKILL = {
           ContentFR = "Matériau d’amélioration de compétences"
         },
@@ -37353,15 +37692,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_FUNCTION_TALENTPOINTLEVEL = {
           ContentFR = "Permet d’améliorer les nœuds de talent de transcendance"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_FUNCTION_TASK",
-    MaxKey = "RESOURCE_NAME_110049",
-    Loader = function()
-      return {
+        },
         RESOURCE_FUNCTION_TASK = {
           ContentFR = "Objet de quête"
         },
@@ -37370,6 +37701,9 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_FUNCTION_TIANFUCOIN = {
           ContentFR = "Permet d’activer les bénédictions de la lanterne dans le Dédale mystique – Éveiller la lanterne"
+        },
+        RESOURCE_FUNCTION_UNIEQUIP_PREVIEW = {
+          ContentFR = "Équipement transcendant mythique"
         },
         RESOURCE_FUNCTION_VOUCHER_1 = {
           ContentFR = "Permet d’acheter à prix réduit des apparences d’armes de la série « Héritage paternel »."
@@ -37603,7 +37937,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_1005401 = {
           ContentFR = "Fragment de pensée : Daphne"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_1005402",
+    MaxKey = "RESOURCE_NAME_12033",
+    Loader = function()
+      return {
         RESOURCE_NAME_1005402 = {
           ContentFR = "Fragment de pensée : Lirico"
         },
@@ -37953,15 +38295,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_110049 = {
           ContentFR = "Coffre de Sceau démoniaque — Pactisant Lumino"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_11005",
-    MaxKey = "RESOURCE_NAME_12151",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_11005 = {
           ContentFR = "Composant d’arme intermédiaire : Lame"
         },
@@ -38106,6 +38440,9 @@ Allez voir ce qui se passe.]]
         RESOURCE_NAME_120008 = {
           ContentFR = "Bon de Chant du Firmament"
         },
+        RESOURCE_NAME_120009 = {
+          ContentFR = "Bon du Sifflet"
+        },
         RESOURCE_NAME_12001 = {
           ContentFR = "Stratagème habile : Poignée"
         },
@@ -38204,7 +38541,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_12033 = {
           ContentFR = "Art de la détonation : Verrou"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_12034",
+    MaxKey = "RESOURCE_NAME_19002",
+    Loader = function()
+      return {
         RESOURCE_NAME_12034 = {
           ContentFR = "Art de la détonation : Armature"
         },
@@ -38561,15 +38906,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_12151 = {
           ContentFR = "Écho aurifère : Lame"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_12152",
-    MaxKey = "RESOURCE_NAME_3005",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_12152 = {
           ContentFR = "Engrenage déchiqueté : Verrou"
         },
@@ -38812,7 +39149,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_19002 = {
           ContentFR = "Empreinte d’âme : Tristesse"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_19003",
+    MaxKey = "RESOURCE_NAME_31006009",
+    Loader = function()
+      return {
         RESOURCE_NAME_19003 = {
           ContentFR = "Empreinte d’âme : Peur"
         },
@@ -39153,15 +39498,7 @@ Allez voir ce qui se passe.]]
         RESOURCE_NAME_3004 = {ContentFR = "Crème Yum"},
         RESOURCE_NAME_3005 = {
           ContentFR = "Crème Yum-Yum"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_3006",
-    MaxKey = "RESOURCE_NAME_4010018",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_3006 = {
           ContentFR = "Crème Yum-Yum-Yum"
         },
@@ -39400,7 +39737,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_31006009 = {
           ContentFR = "Parce que je suis d’ici"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_31006010",
+    MaxKey = "RESOURCE_NAME_41067",
+    Loader = function()
+      return {
         RESOURCE_NAME_31006010 = {ContentFR = "Amarante"},
         RESOURCE_NAME_31007001 = {
           ContentFR = "Avant la guerre"
@@ -39735,15 +40080,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_4010018 = {
           ContentFR = "Scinque de pierre"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_4010019",
-    MaxKey = "RESOURCE_NAME_5028020",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_4010019 = {
           ContentFR = "Grenouille guette-pluie"
         },
@@ -39964,7 +40301,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_41067 = {
           ContentFR = "Sérénade des premières neiges – Doré"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_41068",
+    MaxKey = "RESOURCE_NAME_6000002",
+    Loader = function()
+      return {
         RESOURCE_NAME_41068 = {
           ContentFR = "Sérénade des premières neiges – Blanc sakura"
         },
@@ -40297,15 +40642,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_5028020 = {
           ContentFR = "Sauteur de vase"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_NAME_5028021",
-    MaxKey = "RESOURCE_TEXT_20005",
-    Loader = function()
-      return {
+        },
         RESOURCE_NAME_5028021 = {
           ContentFR = "Sauteur de vase variant"
         },
@@ -40532,7 +40869,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_6000002 = {
           ContentFR = "Coffre merveilleux"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_NAME_6000004",
+    MaxKey = "RESOURCE_TEXT_216",
+    Loader = function()
+      return {
         RESOURCE_NAME_6000004 = {
           ContentFR = "Jetons stratégiques et martiaux"
         },
@@ -40595,6 +40940,117 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_NAME_7000106 = {
           ContentFR = "Sceau iridescent"
+        },
+        RESOURCE_NAME_7001001 = {
+          ContentFR = "Fragment de gemme"
+        },
+        RESOURCE_NAME_7001003 = {
+          ContentFR = "Anneau au vortex gravé"
+        },
+        RESOURCE_NAME_7001004 = {
+          ContentFR = "Anneau à la marque gravée"
+        },
+        RESOURCE_NAME_7001005 = {
+          ContentFR = "Anneau à la tempête gravée"
+        },
+        RESOURCE_NAME_7001006 = {
+          ContentFR = "Anneau au grondement gravé"
+        },
+        RESOURCE_NAME_7001007 = {
+          ContentFR = "Anneau à l’éclat gravé"
+        },
+        RESOURCE_NAME_7001008 = {
+          ContentFR = "Anneau à la métaphore gravée"
+        },
+        RESOURCE_NAME_7001101 = {
+          ContentFR = "Rubis – Niv. 1"
+        },
+        RESOURCE_NAME_7001102 = {
+          ContentFR = "Rubis – Niv. 2"
+        },
+        RESOURCE_NAME_7001103 = {
+          ContentFR = "Rubis – Niv. 3"
+        },
+        RESOURCE_NAME_7001104 = {
+          ContentFR = "Rubis – Niv. 4"
+        },
+        RESOURCE_NAME_7001105 = {
+          ContentFR = "Rubis – Niv. 5"
+        },
+        RESOURCE_NAME_7001201 = {
+          ContentFR = "Saphir – Niv. 1"
+        },
+        RESOURCE_NAME_7001202 = {
+          ContentFR = "Saphir – Niv. 2"
+        },
+        RESOURCE_NAME_7001203 = {
+          ContentFR = "Saphir – Niv. 3"
+        },
+        RESOURCE_NAME_7001204 = {
+          ContentFR = "Saphir – Niv. 4"
+        },
+        RESOURCE_NAME_7001205 = {
+          ContentFR = "Saphir – Niv. 5"
+        },
+        RESOURCE_NAME_7001301 = {
+          ContentFR = "Émeraude – Niv. 1"
+        },
+        RESOURCE_NAME_7001302 = {
+          ContentFR = "Émeraude – Niv. 2"
+        },
+        RESOURCE_NAME_7001303 = {
+          ContentFR = "Émeraude – Niv. 3"
+        },
+        RESOURCE_NAME_7001304 = {
+          ContentFR = "Émeraude – Niv. 4"
+        },
+        RESOURCE_NAME_7001305 = {
+          ContentFR = "Émeraude – Niv. 5"
+        },
+        RESOURCE_NAME_7001401 = {
+          ContentFR = "Améthyste – Niv. 1"
+        },
+        RESOURCE_NAME_7001402 = {
+          ContentFR = "Améthyste – Niv. 2"
+        },
+        RESOURCE_NAME_7001403 = {
+          ContentFR = "Améthyste – Niv. 3"
+        },
+        RESOURCE_NAME_7001404 = {
+          ContentFR = "Améthyste – Niv. 4"
+        },
+        RESOURCE_NAME_7001405 = {
+          ContentFR = "Améthyste – Niv. 5"
+        },
+        RESOURCE_NAME_7001501 = {
+          ContentFR = "Topaze – Niv. 1"
+        },
+        RESOURCE_NAME_7001502 = {
+          ContentFR = "Topaze – Niv. 2"
+        },
+        RESOURCE_NAME_7001503 = {
+          ContentFR = "Topaze – Niv. 3"
+        },
+        RESOURCE_NAME_7001504 = {
+          ContentFR = "Topaze – Niv. 4"
+        },
+        RESOURCE_NAME_7001505 = {
+          ContentFR = "Topaze – Niv. 5"
+        },
+        RESOURCE_NAME_7001601 = {
+          ContentFR = "Onyx – Niv. 1"
+        },
+        RESOURCE_NAME_7001602 = {
+          ContentFR = "Onyx – Niv. 2"
+        },
+        RESOURCE_NAME_7001603 = {
+          ContentFR = "Onyx – Niv. 3"
+        },
+        RESOURCE_NAME_7001604 = {
+          ContentFR = "Onyx – Niv. 4"
+        },
+        RESOURCE_NAME_7001605 = {
+          ContentFR = "Onyx – Niv. 5"
         },
         RESOURCE_NAME_99 = {
           ContentFR = "Gemme de Phoxène"
@@ -40889,15 +41345,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_TEXT_20005 = {
           ContentFR = "« Privé de mes yeux, j’entends les pierres me parler... leurs murmures guident mon ciseau, sculptant les formes qu’elles désirent devenir. »\n\n— Vena, sculptrice d’Élysium"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_20006",
-    MaxKey = "RESOURCE_TEXT_5031020",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_20006 = {
           ContentFR = "« Chevaliers de l’Ordre Sacré de l’Iris ! Vous êtes les plus dévots d’Élysium, revêtus d’armures éclatantes, lances en main, combattant pour votre foi ! En servant une cause si grande, vous serez bénis par Sa main, protégés par Sa volonté, invincibles sur le champ de bataille, et vous rentrerez victorieux ! »\n\n— Eilon, 132ᵉ commandant de l’Ordre Sacré de l’Iris, <I>Discours avant la bataille</>"
         },
@@ -41029,7 +41477,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_TEXT_216 = {
           ContentFR = "« Remplissez les coupes de votre vin de raisin le plus généreux !\nCette nuit appartient aux Chasseurs de Phoxène.\nN’épargnez ni fleurs ni pièces de cuivre :\ndevant vous marche une légende, digne à cet instant de sa couronne ! »\n\n— Percy Ballard, ménestrel errant, <I>Chant des Chasseurs de Phoxène</>"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_217",
+    MaxKey = "RESOURCE_TEXT_TICKETPIECE",
+    Loader = function()
+      return {
         RESOURCE_TEXT_217 = {
           ContentFR = "Seules les équipes de Chasseurs de Phoxène s’étant distinguées au fil d’innombrables missions et aventures peuvent recevoir ce laissez-passer et prétendre à la compétition des rangs supérieurs. Il protège les débutants tout en consacrant l’expérience des vétérans."
         },
@@ -41497,15 +41953,7 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_TEXT_5031020 = {
           ContentFR = "« Ces Palourdes taro viennent tout juste d’être pêchées ! C’est normal qu’il reste un peu de boue dessus. Rassurez-vous, je tiens cette échoppe depuis des années — je ne vais tout de même pas vous vendre de la boue en prétendant que c’est de la Palourde taro ! »\n\n— Un poissonnier criant sa marchandise dans un marché de Haojing"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RESOURCE_TEXT_5031030",
-    MaxKey = "RLBlessing_Desc_609",
-    Loader = function()
-      return {
+        },
         RESOURCE_TEXT_5031030 = {
           ContentFR = "« À la base, je voulais juste finir mes appâts et rentrer. Mais j’ai fini par attraper un Ver des rivières. Alors je me suis dit : puisque je l’ai déjà pêché, autant l’utiliser comme appât... puis encore une fois... puis encore une fois... Et voilà pourquoi il est déjà si tard... »\n\n— Un pêcheur d’âge mûr expliquant son retard à sa femme"
         },
@@ -41637,7 +42085,15 @@ Allez voir ce qui se passe.]]
         },
         RESOURCE_TEXT_TICKETPIECE = {
           ContentFR = "Il avançait en tâtonnant le long d’une paroi rocheuse aux aspérités tranchantes. Ses mains étaient lacérées, couvertes de sang, mais il ne s’arrêtait pas. Sa respiration devenait de plus en plus lourde, ses jambes de plus en plus engourdies. Il avait le pressentiment qu’un seul faux pas suffirait à le précipiter dans sa chute et à sceller son destin.\nPuis il aperçut une lueur vacillante... si ténue qu’il crut d’abord à une illusion.\n« Qu’est-ce que... Suis-je déjà mort ? » murmura-t-il.\nPourtant, son instinct le poussa à suivre cette lumière.\n \n— <I>Le Mystère du Fourneau de calamité</>, roman d’aventure"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RESOURCE_TEXT_WEAPONPIECE",
+    MaxKey = "RLBlessing_Name_208",
+    Loader = function()
+      return {
         RESOURCE_TEXT_WEAPONPIECE = {
           ContentFR = "Le Père Ask déclara : « Parce qu’ils sont incapables de vaincre la souffrance, ils en connaissent toute la cruauté. C’est pourquoi ils deviennent cruels à leur tour ; lorsqu’ils infligent le malheur aux autres, ils ne montrent aucune pitié.\nOui... Mère, j’ai eu tort. »\n \n— Légende tribale d’Askard"
         },
@@ -42095,15 +42551,7 @@ Allez voir ce qui se passe.]]
         },
         RLBlessing_Desc_609 = {
           ContentFR = "Augmentation de l’Efficacité de compétence de <Highlight>#1</>."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_Desc_610",
-    MaxKey = "RLBlessing_SimpleDesc_513",
-    Loader = function()
-      return {
+        },
         RLBlessing_Desc_610 = {
           ContentFR = "Lorsque aucune [Luciole brillante] n’est présente, le Tir multiple des armes à distance augmente de <Highlight>$1</>.\nLorsqu’une [Luciole brillante] est présente, le Tir multiple des armes à distance augmente de <Highlight>$2</>."
         },
@@ -42235,7 +42683,15 @@ Allez voir ce qui se passe.]]
         },
         RLBlessing_Name_208 = {
           ContentFR = "Toxines composites"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_Name_209",
+    MaxKey = "RLBlessing_UnlockCon_111",
+    Loader = function()
+      return {
         RLBlessing_Name_209 = {
           ContentFR = "Don de l’océan"
         },
@@ -42703,15 +43159,7 @@ Allez voir ce qui se passe.]]
         },
         RLBlessing_SimpleDesc_513 = {
           ContentFR = "Augmente l’ATQ du personnage."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLBlessing_SimpleDesc_514",
-    MaxKey = "RLTalent_Name_303",
-    Loader = function()
-      return {
+        },
         RLBlessing_SimpleDesc_514 = {
           ContentFR = "Augmente la Vitesse d’attaque."
         },
@@ -42843,7 +43291,15 @@ Allez voir ce qui se passe.]]
         },
         RLBlessing_UnlockCon_111 = {
           ContentFR = "Lucimèche non débloquée"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLBlessing_UnlockCon_201",
+    MaxKey = "RLTreasure_Desc_10205",
+    Loader = function()
+      return {
         RLBlessing_UnlockCon_201 = {
           ContentFR = "Lucimèche non débloquée"
         },
@@ -43307,15 +43763,7 @@ Allez voir ce qui se passe.]]
         },
         RLTalent_Name_303 = {
           ContentFR = "Augmentation de la Chance de déclenchement"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTalent_Name_304",
-    MaxKey = "RLTreasure_Name_10310",
-    Loader = function()
-      return {
+        },
         RLTalent_Name_304 = {
           ContentFR = "Augmentation du Taux CRIT"
         },
@@ -43447,7 +43895,15 @@ Allez voir ce qui se passe.]]
         },
         RLTreasure_Desc_10205 = {
           ContentFR = "Après avoir obtenu cet Artéfact, confère un cumul de +<Highlight>$1</> de dégâts infligés après chaque réanimation."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_Desc_10206",
+    MaxKey = "RLTreasure_SimpleDesc_10208",
+    Loader = function()
+      return {
         RLTreasure_Desc_10206 = {
           ContentFR = "Les Dégâts de compétence ignorent <Highlight>$1</> de la DÉF de la cible.\nPour chaque type de [Lucimèche] possédé, cet effet est réduit de <Highlight>$3</>, jusqu’à un minimum de <Highlight>$2</>."
         },
@@ -43915,15 +44371,7 @@ Allez voir ce qui se passe.]]
         },
         RLTreasure_Name_10310 = {
           ContentFR = "Lame de la Pleine Lune"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RLTreasure_Name_10311",
-    MaxKey = "RaceLotteryEventTask_103025101",
-    Loader = function()
-      return {
+        },
         RLTreasure_Name_10311 = {
           ContentFR = "Effroi du dévoreur de rêves"
         },
@@ -44055,7 +44503,15 @@ Allez voir ce qui se passe.]]
         },
         RLTreasure_SimpleDesc_10208 = {
           ContentFR = "Plus vous possédez de Braises, plus les dégâts infligés augmentent."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RLTreasure_SimpleDesc_10209",
+    MaxKey = "RaidDungeon_PreRaid_End",
+    Loader = function()
+      return {
         RLTreasure_SimpleDesc_10209 = {
           ContentFR = "Après avoir sélectionné une Lucimèche <Highlight>rare</> dans Umbrés vacillants ou Umbrés dispersés, celle-ci est immédiatement améliorée."
         },
@@ -44511,15 +44967,7 @@ Allez voir ce qui se passe.]]
         },
         RaceLotteryEventTask_103025101 = {
           ContentFR = "Se connecter 1 jour"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RaceLotteryEventTask_103025102",
-    MaxKey = "RegionReputation_RecurringTask_10",
-    Loader = function()
-      return {
+        },
         RaceLotteryEventTask_103025102 = {
           ContentFR = "Se connecter 2 jours"
         },
@@ -44641,7 +45089,15 @@ Allez voir ce qui se passe.]]
         RaidDungeon_PreRaid_Comfim = {
           ContentFR = "Groupes confirmés"
         },
-        RaidDungeon_PreRaid_End = {ContentFR = "Terminé"},
+        RaidDungeon_PreRaid_End = {ContentFR = "Terminé"}
+      }
+    end
+  },
+  {
+    MinKey = "RaidDungeon_PreRaid_Rank",
+    MaxKey = "RepeatDungeon03_Title",
+    Loader = function()
+      return {
         RaidDungeon_PreRaid_Rank = {
           ContentFR = "Phase de groupes"
         },
@@ -44774,6 +45230,18 @@ Allez voir ce qui se passe.]]
         Raid_Season_Floor_UI_Floor = {ContentFR = "Étage %d"},
         Raid_Season_Floor_Unlock_Floor = {
           ContentFR = "Défis des %d prochains étages débloqués"
+        },
+        Raid_Season_Rift_Lost_Tips1 = {
+          ContentFR = "Augmenter le niveau des armes du personnage"
+        },
+        Raid_Season_Rift_Lost_Tips2 = {
+          ContentFR = "Optimiser la configuration des Sceaux démoniaques"
+        },
+        Raid_Season_Rift_Lost_Tips3 = {
+          ContentFR = "Choisir des personnages adaptés aux effets de l’étage"
+        },
+        Raid_Season_Rift_Lost_Tips4 = {
+          ContentFR = "Obtenir de puissants équipements transcendants"
         },
         Ranged = {
           ContentFR = "À distance"
@@ -45075,15 +45543,7 @@ Allez voir ce qui se passe.]]
         },
         RegionReputation_RecurringTask_10 = {
           ContentFR = "Accomplir <highlight>%s</> Missions avec un personnage Lumino, Umbro ou Pyro"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RegionReputation_RecurringTask_11",
-    MaxKey = "RougeLike_Room317_Char01",
-    Loader = function()
-      return {
+        },
         RegionReputation_RecurringTask_11 = {
           ContentFR = "Dans une Mission ∞ (hors Mandats scellés et Manuel des Vagabonds de la Nuit), survivre au moins <highlight>3</> manches"
         },
@@ -45181,7 +45641,15 @@ Allez voir ce qui se passe.]]
         },
         RepeatDungeon03_Title = {
           ContentFR = "Banlieue Ouest de Haojing"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RepeatDungeon04_Des",
+    MaxKey = "RougeLike_RoomName_318",
+    Loader = function()
+      return {
         RepeatDungeon04_Des = {
           ContentFR = "Depuis son lancement, le Tournoi de l’Encens suscite un immense engouement à travers toute Huaxu. Les performances remarquables des participants de renom attirent particulièrement l’attention.\nAfin d’encourager les jeunes générations à embrasser les profonds changements que traverse Huaxu, les organisateurs ont convié ces compétiteurs d’exception à participer à un tournoi sur invitation plus exigeant, accompagné de lettres d’invitation exclusives."
         },
@@ -45641,15 +46109,7 @@ Allez voir ce qui se passe.]]
         },
         RougeLike_Room317_Char01 = {
           ContentFR = "L’Homme au masque d’oiseau"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "RougeLike_Room318_Char01",
-    MaxKey = "SKILL_10699_06_Name",
-    Loader = function()
-      return {
+        },
         RougeLike_Room318_Char01 = {
           ContentFR = "Vieil homme chaleureux"
         },
@@ -45767,7 +46227,15 @@ Allez voir ce qui se passe.]]
         },
         RougeLike_RoomName_318 = {
           ContentFR = "Quelle nuit est-ce ? (II)"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "RougeLike_RoomName_319",
+    MaxKey = "SKILL_120103_DESC",
+    Loader = function()
+      return {
         RougeLike_RoomName_319 = {
           ContentFR = "Quelle nuit est-ce ? (I)"
         },
@@ -45894,10 +46362,10 @@ Allez voir ce qui se passe.]]
           ContentFR = "Lorsque <H>Flora</> a plus de {int}#1 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les #2 s. Lorsque les dégâts de [Symphonie] touchent moins de {int}#3 cibles, elle obtient {int}#4 points de Combo supplémentaires. L’effet de <H>Intron I</> est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale]."
         },
         S01_1801_Skill01 = {
-          ContentFR = "L’effet de [« Par une belle journée »] de <H>Fina</> est modifié : consomme une quantité de munitions du chargeur correspondant à #1 des [Munitions max] de l’arme à distance (maximum {int}#6 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × #2]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de #4 (bonus indépendant), jusqu’à {int}#5 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les #3 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide."
+          ContentFR = "L’effet de [« Par une belle journée »] de <H>Fina</> est modifié : consomme une quantité de munitions du chargeur correspondant à #1 des [Munitions max] de l’arme à distance (maximum {int}#6 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × #2]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de #4 (bonus indépendant), jusqu’à {int}#5 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les #3 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide, et le bonus de dégâts est alors réinitialisé."
         },
         S01_1801_Skill02 = {
-          ContentFR = "L’effet de [Goûter endiablé] de <H>Fina</> est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, quatre types de Dégâts supplémentaires correspondant à leurs attributs respectifs, sous la forme d’un bonus unique. Toutes les #1 s, chacun inflige #2 Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet."
+          ContentFR = "L’effet de [Goûter endiablé] de <H>Fina</> est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, #3 de Dégâts supplémentaires pour chacun des quatre attributs correspondants, sous la forme d’un bonus unique. Toutes les #1 s, chacun inflige #2 Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet."
         },
         S01_4201_HeavyAttack01 = {
           ContentFR = "Lorsque <H>Yuming</> utilise [Fracas étoilé] ou [Fracas astral], {int}#1 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent #2 de la DÉF de la cible et tous les points de Combo sont consommés."
@@ -45925,7 +46393,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Art prodigieux"
         },
         SKILL_100005_DESC = {
-          ContentFR = "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente les Dégâts d’arme du personnage et des alliés."
+          ContentFR = "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente les DGT d’arme du personnage et des alliés."
         },
         SKILL_100005_NAME = {ContentFR = "Lame vive"},
         SKILL_100007_DESC = {
@@ -46208,7 +46676,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Lorsqu’un effet est déclenché par les dégâts d’une arme à distance, vous obtenez <H>#1</> points de calamité."
         },
         SKILL_10699_03_Name = {
-          ContentFR = "Limite – Méditation"
+          ContentFR = "Ignorance – Méditation"
         },
         SKILL_10699_04_DESC = {
           ContentFR = "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Portée d’explosion des armes à distance +<H>#1</>."
@@ -46223,19 +46691,11 @@ Allez voir ce qui se passe.]]
           ContentFR = "Ignorance – Combat"
         },
         SKILL_10699_06_DESC = {
-          ContentFR = "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance augmente (hors Arme de Consonance), d’une valeur correspondant à <H>#1</> de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les Dégâts CRIT des armes à distance augmentent d’une valeur correspondant à <H>#2</> de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance augmente d’une valeur correspondant à <H>#3</> de la stat correspondante d’Ignorance des limites."
+          ContentFR = "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance augmente (hors Arme de Consonance), d’une valeur correspondant à <H>#1</> de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les DGT CRIT des armes à distance augmentent d’une valeur correspondant à <H>#2</> de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance augmente d’une valeur correspondant à <H>#3</> de la stat correspondante d’Ignorance des limites."
         },
         SKILL_10699_06_Name = {
           ContentFR = "Limite – Seuil"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_10699_07_DESC",
-    MaxKey = "SKILL_230101_NAME",
-    Loader = function()
-      return {
+        },
         SKILL_10699_07_DESC = {
           ContentFR = "ATQ du personnage +#1"
         },
@@ -46255,13 +46715,13 @@ Allez voir ce qui se passe.]]
           ContentFR = "Limite – Œil intérieur"
         },
         SKILL_110001_DESC = {
-          ContentFR = "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente l’ATQ du personnage et des alliés Électro."
+          ContentFR = "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente l’ATQ du personnage et des alliés Umbro."
         },
         SKILL_110001_NAME = {
           ContentFR = "Dévore-cœur"
         },
         SKILL_110003_DESC = {
-          ContentFR = "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente l’ATQ du personnage et des alliés Électro."
+          ContentFR = "<H>[Actif uniquement lorsqu’il est déployé comme Partenaire de combat]</>\nAugmente l’ATQ du personnage et des alliés Umbro."
         },
         SKILL_110003_NAME = {
           ContentFR = "Jugement de la Balance"
@@ -46349,7 +46809,15 @@ Allez voir ce qui se passe.]]
         },
         SKILL_120103_DESC = {
           ContentFR = "Lorsqu’une [Main d’ébène] est présente, toutes les 8 attaques normales de mêlée déclenchent une attaque de [Main d’ébène], qui restaure les PV du personnage. Cette attaque inflige des Dégâts Umbro de zone et est considérée comme des dégâts d’Attaque normale. Cet effet peut se déclencher au maximum une fois toutes les 2 s.\nLe personnage ne perd pas de points de Combo lors de l’utilisation de compétences ou d’attaques à distance, et la durée des combos est augmentée.\nLorsque le personnage consomme des points de Combo avec une attaque chargée, les autres alliés gagnent des points de Combo proportionnellement au nombre consommé."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_120103_NAME",
+    MaxKey = "SKILL_310302_NAME",
+    Loader = function()
+      return {
         SKILL_120103_NAME = {
           ContentFR = "Refrain de l’âme"
         },
@@ -46823,15 +47291,7 @@ Allez voir ce qui se passe.]]
         },
         SKILL_230101_NAME = {
           ContentFR = "Coup de maître !"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_230102_DESC",
-    MaxKey = "SKILL_DESC_1103DamageRadius",
-    Loader = function()
-      return {
+        },
         SKILL_230102_DESC = {
           ContentFR = "Invoque 9 [Tentacules] autour de Tabethe."
         },
@@ -46951,7 +47411,15 @@ Allez voir ce qui se passe.]]
         },
         SKILL_310302_NAME = {
           ContentFR = "Souvenir cauchemardesque"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_310303_DESC",
+    MaxKey = "SKILL_DESC_1502Skill01BuffTime1",
+    Loader = function()
+      return {
         SKILL_310303_DESC = {
           ContentFR = "Lorsqu’un [P’tit Boum] est lancé depuis une hauteur d’au moins 2 mètres, il inflige des Dégâts Pyro aux ennemis proches à l’atterrissage."
         },
@@ -47429,15 +47897,7 @@ Allez voir ce qui se passe.]]
         },
         SKILL_DESC_1103DamageRadius = {
           ContentFR = "Rayon des dégâts de [Griffes sauvages]"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_1103ExSpToAtk",
-    MaxKey = "SKILL_DESC_4102Skill01_Range02",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_1103ExSpToAtk = {
           ContentFR = "Bonus d’ATQ supplémentaire"
         },
@@ -47553,7 +48013,15 @@ Allez voir ce qui se passe.]]
         },
         SKILL_DESC_1502Skill01BuffTime1 = {
           ContentFR = "Durée de la réduction d’ATQ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_1502Skill01BuffTime2",
+    MaxKey = "SKILL_DESC_4202Skill01DebuffRate",
+    Loader = function()
+      return {
         SKILL_DESC_1502Skill01BuffTime2 = {
           ContentFR = "Durée de la réduction de Vitesse de déplacement"
         },
@@ -48017,15 +48485,7 @@ Allez voir ce qui se passe.]]
         },
         SKILL_DESC_4102Skill01_Range02 = {
           ContentFR = "Rayon des dégâts de [Révélation céleste : Xun]"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_4102Skill01_Shield",
-    MaxKey = "SKILL_DESC_ShootingPerSecond",
-    Loader = function()
-      return {
+        },
         SKILL_DESC_4102Skill01_Shield = {
           ContentFR = "Ultra-bouclier de [Révélation céleste : Xun]"
         },
@@ -48143,7 +48603,15 @@ Allez voir ce qui se passe.]]
         },
         SKILL_DESC_4202Skill01DebuffRate = {
           ContentFR = "Réduction d’ATQ"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_4202Skill02EsConvertRate",
+    MaxKey = "SKILL_DESC_SummonedHeal",
+    Loader = function()
+      return {
         SKILL_DESC_4202Skill02EsConvertRate = {
           ContentFR = "Octroie un Ultra-bouclier"
         },
@@ -48599,15 +49067,7 @@ Allez voir ce qui se passe.]]
         SKILL_DESC_ShootingDamageRadius = {
           ContentFR = "Rayon des Dégâts de tir"
         },
-        SKILL_DESC_ShootingPerSecond = {ContentFR = "tirs/s"}
-      }
-    end
-  },
-  {
-    MinKey = "SKILL_DESC_ShootingRate",
-    MaxKey = "StarterQuest_Des_102001_7_1",
-    Loader = function()
-      return {
+        SKILL_DESC_ShootingPerSecond = {ContentFR = "tirs/s"},
         SKILL_DESC_ShootingRate = {
           ContentFR = "Intervalle de tir"
         },
@@ -48727,7 +49187,15 @@ Allez voir ce qui se passe.]]
         },
         SKILL_DESC_SummonedHeal = {
           ContentFR = "Soins des Invocations"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "SKILL_DESC_SummonedMaxCount",
+    MaxKey = "StoryEvent21_Char04",
+    Loader = function()
+      return {
         SKILL_DESC_SummonedMaxCount = {
           ContentFR = "Nombre max. d’invocations"
         },
@@ -48886,6 +49354,18 @@ Allez voir ce qui se passe.]]
         },
         SearchChannel = {
           ContentFR = "Rechercher un canal"
+        },
+        SeasonBuff_EquipMaterial = {
+          ContentFR = "Gain de matériaux d’équipement\net de Sceaux iridescents"
+        },
+        SeasonBuff_GemPiece = {
+          ContentFR = "Gain de fragments de gemme"
+        },
+        SeasonBuff_SeasonCoin = {
+          ContentFR = "Gain de Pièces de la Faille"
+        },
+        SeasonBuff_SeasonExp = {
+          ContentFR = "Gain d’EXP de transcendance"
         },
         Semicolon = {ContentFR = ";"},
         Seven = {ContentFR = "7"},
@@ -49159,15 +49639,7 @@ Allez voir ce qui se passe.]]
         },
         StarterQuest_Des_102001_7_1 = {
           ContentFR = "Terminer un défi [Dédale mystique — Difficulté II]"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "StarterQuest_Des_102001_7_2",
-    MaxKey = "TARGET_DUNGEON_EXCAVATION_104",
-    Loader = function()
-      return {
+        },
         StarterQuest_Des_102001_7_2 = {
           ContentFR = "Obtenir 5 Sceaux démoniaques épiques"
         },
@@ -49257,7 +49729,15 @@ Allez voir ce qui se passe.]]
         StoryEvent21_Char01 = {ContentFR = "Cathy"},
         StoryEvent21_Char02 = {ContentFR = "Flynn"},
         StoryEvent21_Char03 = {ContentFR = "Calista"},
-        StoryEvent21_Char04 = {ContentFR = "Milton"},
+        StoryEvent21_Char04 = {ContentFR = "Milton"}
+      }
+    end
+  },
+  {
+    MinKey = "StoryEventName_11",
+    MaxKey = "TERMEXP_1103_Combo",
+    Loader = function()
+      return {
         StoryEventName_11 = {
           ContentFR = "Chute des Oiseaux dans l’Abysse (I)"
         },
@@ -49687,15 +50167,7 @@ Allez voir ce qui se passe.]]
         },
         TARGET_DUNGEON_EXCAVATION_104 = {
           ContentFR = "Activez jusqu’à <Highlight>trois</> Excavateurs par manche. Leur efficacité varie selon leur niveau."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TARGET_DUNGEON_EXCAVATION_105",
-    MaxKey = "TERM_4102_Skill02_03",
-    Loader = function()
-      return {
+        },
         TARGET_DUNGEON_EXCAVATION_105 = {
           ContentFR = "Les Excavateurs nécessitent des <Highlight>Modules d’excavation</> pour fonctionner, que vous pouvez <Highlight>obtenir</> en vainquant certains ennemis."
         },
@@ -49793,7 +50265,15 @@ Allez voir ce qui se passe.]]
         },
         TERMEXP_1103_Combo = {
           ContentFR = "Accorde une certaine quantité de [Fusion]. Ne peut se déclencher qu’une fois toutes les 0,1 s."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TERMEXP_1103_Finish",
+    MaxKey = "TERM_Rou_10102_SeaborneMoon",
+    Loader = function()
+      return {
         TERMEXP_1103_Finish = {
           ContentFR = "Augmente les Dégâts en fonction du nombre de cumuls d’[Adagio] sur la cible, puis les retire.\nSi la cible possède 10 cumuls, restaure de la Lucidité et confère de la [Fusion].\nDéclenchement limité à une fois par attaque."
         },
@@ -50257,15 +50737,7 @@ Allez voir ce qui se passe.]]
         },
         TERM_4102_Skill02_03 = {
           ContentFR = "Clarté du destin"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TERM_4103_Passive01_01",
-    MaxKey = "TextMap_AnswerDetail_200606",
-    Loader = function()
-      return {
+        },
         TERM_4103_Passive01_01 = {
           ContentFR = "Maîtrise du courant"
         },
@@ -50367,7 +50839,15 @@ Allez voir ce qui se passe.]]
         },
         TERM_Rou_10102_SeaborneMoon = {
           ContentFR = "Lune marine"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TERM_Rou_10102_Stinger",
+    MaxKey = "TextMap_AnswerName_200201",
+    Loader = function()
+      return {
         TERM_Rou_10102_Stinger = {ContentFR = "Aiguillon"},
         TERM_Rou_10102_VeiledMoon = {
           ContentFR = "Lune voilée"
@@ -50827,15 +51307,7 @@ Allez voir ce qui se passe.]]
         },
         TextMap_AnswerDetail_200606 = {
           ContentFR = "La bombe n’était pas très puissante et personne n’a été grièvement blessé. On peut donc supposer que l’objectif n’était pas de faire des victimes, mais de provoquer la panique."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TextMap_AnswerDetail_200607",
-    MaxKey = "TitleFrame_10038",
-    Loader = function()
-      return {
+        },
         TextMap_AnswerDetail_200607 = {
           ContentFR = "Le coupable connaissait bien la structure de la gare et a déclenché la bombe à l’intérieur même de celle-ci. Son objectif n’était pas de blesser qui que ce soit, mais de provoquer la panique."
         },
@@ -50943,7 +51415,15 @@ Allez voir ce qui se passe.]]
         },
         TextMap_AnswerName_200201 = {
           ContentFR = "L’enlèvement survenu il y a seize ans"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "TextMap_AnswerName_200202",
+    MaxKey = "Title_10011",
+    Loader = function()
+      return {
         TextMap_AnswerName_200202 = {
           ContentFR = "La démission de Giselle des Veilleurs, il y a seize ans"
         },
@@ -51415,15 +51895,7 @@ Allez voir ce qui se passe.]]
         },
         TitleFrame_10038 = {
           ContentFR = "Palais des merveilles – VI"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "TitleFrame_10039",
-    MaxKey = "Title_20045",
-    Loader = function()
-      return {
+        },
         TitleFrame_10039 = {
           ContentFR = "Palais des merveilles – VII"
         },
@@ -51509,7 +51981,15 @@ Allez voir ce qui se passe.]]
         Title_10008 = {ContentFR = "éveillé"},
         Title_10009 = {ContentFR = "assidu"},
         Title_10010 = {ContentFR = "bestial"},
-        Title_10011 = {ContentFR = "fatidique"},
+        Title_10011 = {ContentFR = "fatidique"}
+      }
+    end
+  },
+  {
+    MinKey = "Title_10012",
+    MaxKey = "Title_20081",
+    Loader = function()
+      return {
         Title_10012 = {ContentFR = "rayonnant"},
         Title_10013 = {ContentFR = "Géniemon"},
         Title_10014 = {ContentFR = "avisé"},
@@ -51791,15 +52271,7 @@ Allez voir ce qui se passe.]]
         },
         Title_20045 = {
           ContentFR = "Être de songes"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "Title_20046",
-    MaxKey = "Title_Talent_100131",
-    Loader = function()
-      return {
+        },
         Title_20046 = {ContentFR = "Étranger"},
         Title_20047 = {ContentFR = "Comédien"},
         Title_20048 = {ContentFR = "Géniemon"},
@@ -51843,7 +52315,15 @@ Allez voir ce qui se passe.]]
         Title_20078 = {ContentFR = "Tabethe"},
         Title_20079 = {ContentFR = "Fushu"},
         Title_20080 = {ContentFR = "Lynn"},
-        Title_20081 = {ContentFR = "Hilda"},
+        Title_20081 = {ContentFR = "Hilda"}
+      }
+    end
+  },
+  {
+    MinKey = "Title_20082",
+    MaxKey = "Title_Talent_100167",
+    Loader = function()
+      return {
         Title_20082 = {ContentFR = "Yale"},
         Title_20083 = {ContentFR = "Oliver"},
         Title_20084 = {ContentFR = "Vulcera"},
@@ -52241,15 +52721,7 @@ Allez voir ce qui se passe.]]
         Title_Talent_100130 = {
           ContentFR = "Taux CRIT (Arme)"
         },
-        Title_Talent_100131 = {ContentFR = "PV max"}
-      }
-    end
-  },
-  {
-    MinKey = "Title_Talent_100132",
-    MaxKey = "UIGUIDE_TITLE_AMMO",
-    Loader = function()
-      return {
+        Title_Talent_100131 = {ContentFR = "PV max"},
         Title_Talent_100132 = {
           ContentFR = "ATQ de l’arme"
         },
@@ -52349,7 +52821,15 @@ Allez voir ce qui se passe.]]
         },
         Title_Talent_100167 = {
           ContentFR = "Chance de déclenchement d’arme"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "Title_Talent_100168",
+    MaxKey = "UIGuide_BattleWheel_2_Phone",
+    Loader = function()
+      return {
         Title_Talent_100168 = {ContentFR = "Ténacité"},
         Title_Talent_100169 = {
           ContentFR = "Dégâts infligés"
@@ -52771,15 +53251,7 @@ Allez voir ce qui se passe.]]
         UIGUIDE_SLIDEATTACK = {
           ContentFR = "Appuyez sur &Attack& pendant une glissade pour exécuter une Attaque en glissade."
         },
-        UIGUIDE_TITLE_AMMO = {ContentFR = "Munitions"}
-      }
-    end
-  },
-  {
-    MinKey = "UIGUIDE_TITLE_ATTACK",
-    MaxKey = "UIGuide_Online_01_02",
-    Loader = function()
-      return {
+        UIGUIDE_TITLE_AMMO = {ContentFR = "Munitions"},
         UIGUIDE_TITLE_ATTACK = {
           ContentFR = "Attaque de mêlée"
         },
@@ -52885,7 +53357,15 @@ Allez voir ce qui se passe.]]
         },
         UIGuide_BattleWheel_2_Phone = {
           ContentFR = "Touchez le bouton pour appeler un Partenaire de combat . Celui-ci se battra à vos côtés."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Biography",
+    MaxKey = "UIGuide_QueXie_2_Phone",
+    Loader = function()
+      return {
         UIGuide_Biography = {
           ContentFR = "Les biographies retracent la vie des personnages du monde. En apprenant à mieux les connaître, vous en débloquerez les récits personnels."
         },
@@ -53375,15 +53855,7 @@ Allez voir ce qui se passe.]]
         },
         UIGuide_Online_01_02 = {
           ContentFR = "Lors d’une <H>mission publique</> en solo ou avec des amis, d’autres joueurs peuvent <H>rejoindre</> la partie en cours."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_Online_02_01",
-    MaxKey = "UIGuide_TrialRank_1",
-    Loader = function()
-      return {
+        },
         UIGuide_Online_02_01 = {
           ContentFR = "En mode solo, une <H>mission privée</> débute immédiatement après sa sélection."
         },
@@ -53491,7 +53963,15 @@ Allez voir ce qui se passe.]]
         },
         UIGuide_QueXie_2_Phone = {
           ContentFR = "Après invocation, appuyer sur le bouton pour tirer un rayon et interagir avec certains mécanismes."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_Reading",
+    MaxKey = "UIGuide_YinZong_1",
+    Loader = function()
+      return {
         UIGuide_Reading = {
           ContentFR = "Vous pouvez lire les livres, lettres et notes éparpillés à travers le monde."
         },
@@ -53963,15 +54443,7 @@ Allez voir ce qui se passe.]]
         },
         UIGuide_TrialRank_1 = {
           ContentFR = "Gagner de l’EXP d’aventure en améliorant vos personnages, armes, Géniemon et Sceaux démoniaques, ou en accomplissant des missions, afin d’augmenter votre Niveau d’Aventure."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UIGuide_TrialRank_2",
-    MaxKey = "UI_Accessory_Desc_12027",
-    Loader = function()
-      return {
+        },
         UIGuide_TrialRank_2 = {
           ContentFR = "Atteindre un Niveau d’Aventure élevé octroie de précieuses récompenses et de puissants bonus."
         },
@@ -54079,7 +54551,15 @@ Allez voir ce qui se passe.]]
         },
         UIGuide_YinZong_1 = {
           ContentFR = "Xiaoyao apparaît parfois aux quatre coins de Huaxu. Après interaction, retrouvez ses traces dans la zone alentour pour obtenir des récompenses."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UIGuide_YuBo_1",
+    MaxKey = "UI_Accessory_Desc_20041",
+    Loader = function()
+      return {
         UIGuide_YuBo_1 = {
           ContentFR = "Certains brûle-encens de Haojing sont encore profondément affectés par le Fléau de Zhuyin et ne parviennent pas à retrouver leur lien avec les Neuf Chapitres de Dafeng. Aidez les Officiants de l’Encens de la Secte Xuanheng à en purifier les effets afin de restaurer leur fonctionnement."
         },
@@ -54555,15 +55035,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Desc_12027 = {
           ContentFR = "Dessine les contours de la paix."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Desc_12031",
-    MaxKey = "UI_Accessory_Name_10012",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Desc_12031 = {
           ContentFR = "Cette douleur n’est rien face au vent et à la pluie."
         },
@@ -54671,7 +55143,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Desc_20041 = {
           ContentFR = "Les enfants, êtes-vous prêts à recevoir vos cadeaux ?"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Desc_20043",
+    MaxKey = "UI_Accessory_Name_10047",
+    Loader = function()
+      return {
         UI_Accessory_Desc_20043 = {
           ContentFR = "Il tamise la lumière, repousse la poussière, et permet de discerner le vrai du faux."
         },
@@ -54764,6 +55244,12 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Desc_21020 = {
           ContentFR = "Des fils d’araignée ondulent dans les airs, dessinant la silhouette de la chasseuse."
+        },
+        UI_Accessory_Desc_21021 = {
+          ContentFR = "Gravez votre trace dans le cœur de vos ennemis."
+        },
+        UI_Accessory_Desc_21022 = {
+          ContentFR = "La poussière d’étoiles et les plumes semées dans son sillage sont les braises laissées par une foi répandue à travers le monde."
         },
         UI_Accessory_Desc_21023 = {
           ContentFR = "Gravez votre trace dans le cœur de vos ennemis."
@@ -55151,15 +55637,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_10012 = {
           ContentFR = "Nœud papillon – Rouille"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_10013",
-    MaxKey = "UI_Accessory_Name_12127",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_10013 = {
           ContentFR = "Nœud papillon – Blanc sakura"
         },
@@ -55261,7 +55739,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_10047 = {
           ContentFR = "Ornement chaton – Blanc sakura"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_10048",
+    MaxKey = "UI_Accessory_Name_13023",
+    Loader = function()
+      return {
         UI_Accessory_Name_10048 = {
           ContentFR = "Ornement chaton – Gris plomb"
         },
@@ -55755,15 +56241,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_12127 = {
           ContentFR = "Casque de vitesse – Blanc sakura"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_12128",
-    MaxKey = "UI_Accessory_Name_21016",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_12128 = {
           ContentFR = "Casque de vitesse – Jade noir"
         },
@@ -55865,7 +56343,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_13023 = {
           ContentFR = "Cerf-volant Yi – Jade noir"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_13024",
+    MaxKey = "UI_Accessory_Name_30026",
+    Loader = function()
+      return {
         UI_Accessory_Name_13024 = {
           ContentFR = "Cerf-volant Yi – Bleu indigo"
         },
@@ -56363,15 +56849,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_21016 = {
           ContentFR = "Chatôme – Blanc ivoire"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_21017",
-    MaxKey = "UI_Accessory_Name_70011",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_21017 = {
           ContentFR = "Fantrouille – Doré"
         },
@@ -56383,6 +56861,12 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_21020 = {
           ContentFR = "Fils d’ombre – Bleu indigo"
+        },
+        UI_Accessory_Name_21021 = {
+          ContentFR = "Sillage envoûtant"
+        },
+        UI_Accessory_Name_21022 = {
+          ContentFR = "Sillage sacré – Blanc ivoire"
         },
         UI_Accessory_Name_21023 = {
           ContentFR = "Sillage envoûtant"
@@ -56465,7 +56949,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_30026 = {
           ContentFR = "Charme du lapin raffiné – Blanc sakura"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_30027",
+    MaxKey = "UI_Accessory_Name_70091",
+    Loader = function()
+      return {
         UI_Accessory_Name_30027 = {
           ContentFR = "Charme du lapin raffiné – Doré"
         },
@@ -56969,15 +57461,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_70011 = {
           ContentFR = "Trace ondoyante – Rouille"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Accessory_Name_70012",
-    MaxKey = "UI_Achievement_Des_1400301",
-    Loader = function()
-      return {
+        },
         UI_Accessory_Name_70012 = {
           ContentFR = "Trace ondoyante – Jade noir"
         },
@@ -57073,7 +57557,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Accessory_Name_70091 = {
           ContentFR = "Empreintes envoûtantes – Menthe"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Accessory_Name_80001",
+    MaxKey = "UI_Achievement_Des_17002020",
+    Loader = function()
+      return {
         UI_Accessory_Name_80001 = {
           ContentFR = "Invitation d’une nuit d’été"
         },
@@ -57573,15 +58065,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Des_1400301 = {
           ContentFR = "Posséder <highlight>1</> Géniemon ayant atteint la phase <highlight>3</> d’ascension "
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_1400302",
-    MaxKey = "UI_Achievement_Des_5045",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_1400302 = {
           ContentFR = "Posséder <highlight>5</> Géniemon ayant atteint la phase <highlight>3</> d’ascension "
         },
@@ -57677,7 +58161,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Des_17002020 = {
           ContentFR = "Lire intégralement l’Anthologie du temps de Yuming dans les Fragments de mémoire du Sanctuaire."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_17002021",
+    MaxKey = "UI_Achievement_Des_5065003",
+    Loader = function()
+      return {
         UI_Achievement_Des_17002021 = {
           ContentFR = "Lire intégralement l’Anthologie du temps de Randy dans les Fragments de mémoire du Sanctuaire."
         },
@@ -58181,15 +58673,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Des_5045 = {
           ContentFR = "Remporter une fois [Échos nocturnes : La Bête née du blizzard]"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Des_505001",
-    MaxKey = "UI_Achievement_Fishing_Des_3002",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Des_505001 = {
           ContentFR = "Trouver <highlight>#1</> trésors indiqués sur les Feuilles perdues de l’Île du Purgatoire"
         },
@@ -58285,7 +58769,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Des_5065003 = {
           ContentFR = "Remporter la mission [Expulsion] en mode solo et en difficulté maximale en moins de <highlight>180</> s"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Des_5071",
+    MaxKey = "UI_Achievement_Name_10100502",
+    Loader = function()
+      return {
         UI_Achievement_Des_5071 = {
           ContentFR = "Neutraliser un total de <highlight>#1</> projectiles dans [Échos nocturnes : Sibylle] en difficulté maximale"
         },
@@ -58789,15 +59281,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Fishing_Des_3002 = {
           ContentFR = "Débloquer toutes les entrées de poissons propres à Givrelac"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Fishing_Des_3003",
-    MaxKey = "UI_Achievement_Name_20010101",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Fishing_Des_3003 = {
           ContentFR = "Débloquer toutes les entrées de poissons propres aux Égouts de Givrelac"
         },
@@ -58891,7 +59375,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Name_10100502 = {
           ContentFR = "Maître des runes II"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_10100503",
+    MaxKey = "UI_Achievement_Name_200803",
+    Loader = function()
+      return {
         UI_Achievement_Name_10100503 = {
           ContentFR = "Maître des runes III"
         },
@@ -59395,15 +59887,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Name_20010101 = {
           ContentFR = "Dés pipés I"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_20010102",
-    MaxKey = "UI_Achievement_Name_50100101",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_20010102 = {
           ContentFR = "Dés pipés II"
         },
@@ -59499,7 +59983,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Name_200803 = {
           ContentFR = "Un monde sans voleurs III"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_200901",
+    MaxKey = "UI_Achievement_Name_502601",
+    Loader = function()
+      return {
         UI_Achievement_Name_200901 = {
           ContentFR = "Némésis de Huaxu I"
         },
@@ -60003,15 +60495,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Name_50100101 = {
           ContentFR = "La tempête approche"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_50100201",
-    MaxKey = "UI_Achievement_Name_7015501",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_50100201 = {
           ContentFR = "Foi inébranlable"
         },
@@ -60107,7 +60591,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Name_502601 = {
           ContentFR = "Pas fait pour la course — Solo"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_502701",
+    MaxKey = "UI_Achievement_Name_910402",
+    Loader = function()
+      return {
         UI_Achievement_Name_502701 = {
           ContentFR = "Chasseur de Phoxène inarrêtable — Solo"
         },
@@ -60609,15 +61101,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Name_7015501 = {
           ContentFR = "Retour à l’Origine"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Achievement_Name_7015601",
-    MaxKey = "UI_AppearanceScore_RewardDes",
-    Loader = function()
-      return {
+        },
         UI_Achievement_Name_7015601 = {
           ContentFR = "Son sourire"
         },
@@ -60713,7 +61197,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Achievement_Name_910402 = {
           ContentFR = "Justice au chercheur II"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Achievement_Name_911101",
+    MaxKey = "UI_Archive_SpecialCollectionDes",
+    Loader = function()
+      return {
         UI_Achievement_Name_911101 = {
           ContentFR = "Éclosion sanglante I"
         },
@@ -61153,15 +61645,7 @@ Allez voir ce qui se passe.]]
         },
         UI_AppearanceScore_RewardDes = {
           ContentFR = "Récompense : %d de score d’éclat"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AppearanceScore_RewardGet",
-    MaxKey = "UI_AsyncCombat_ContributionRequirement",
-    Loader = function()
-      return {
+        },
         UI_AppearanceScore_RewardGet = {ContentFR = "Réclamer"},
         UI_AppearanceScore_RewardGetAll = {
           ContentFR = "Tout réclamer"
@@ -61245,7 +61729,15 @@ Allez voir ce qui se passe.]]
         UI_Archive_Special = {ContentFR = "Aventure"},
         UI_Archive_SpecialCollectionDes = {
           ContentFR = "La collecte de ces objets accorde de l’EXP d’aventure."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Archive_SpecialItemDes",
+    MaxKey = "UI_AsyncCombat_InProgress",
+    Loader = function()
+      return {
         UI_Archive_SpecialItemDes = {
           ContentFR = "Débloquer un <H>personnage</> ou une <H>arme</> pour la première fois octroie automatiquement de <H>l’EXP d’aventure</>."
         },
@@ -61689,15 +62181,7 @@ Allez voir ce qui se passe.]]
         },
         UI_AsyncCombat_ContributionRequirement = {
           ContentFR = "Contribution requise : <H>%d %%</>"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AsyncCombat_CoolDown",
-    MaxKey = "UI_AutoChess_ExtraBuffDesc_34",
-    Loader = function()
-      return {
+        },
         UI_AsyncCombat_CoolDown = {
           ContentFR = "En temps de recharge"
         },
@@ -61773,7 +62257,15 @@ Allez voir ce qui se passe.]]
         UI_AsyncCombat_HostRewardTip = {
           ContentFR = "Disponible uniquement avec le premier rôle"
         },
-        UI_AsyncCombat_InProgress = {ContentFR = "En cours"},
+        UI_AsyncCombat_InProgress = {ContentFR = "En cours"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_AsyncCombat_IndividualContribution",
+    MaxKey = "UI_AutoChess_FinalTime",
+    Loader = function()
+      return {
         UI_AsyncCombat_IndividualContribution = {
           ContentFR = "Contribution personnelle"
         },
@@ -62217,15 +62709,7 @@ Allez voir ce qui se passe.]]
         },
         UI_AutoChess_ExtraBuffDesc_34 = {
           ContentFR = "<Title>Effet du trait :</> Les dégâts des méchapoupées Électro augmentent, tandis que ceux des méchapoupées Anémo diminuent."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_AutoChess_ExtraBuffDesc_35",
-    MaxKey = "UI_BPTitle_100013",
-    Loader = function()
-      return {
+        },
         UI_AutoChess_ExtraBuffDesc_35 = {
           ContentFR = "<Title>Effet du trait :</> Les dégâts des méchapoupées Hydro augmentent, tandis que ceux des méchapoupées Pyro diminuent."
         },
@@ -62321,7 +62805,15 @@ Allez voir ce qui se passe.]]
         },
         UI_AutoChess_FinalTime = {
           ContentFR = "Milieu de partie"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_AutoChess_FirstComplete",
+    MaxKey = "UI_BackpackPuzzle_RewardBtn",
+    Loader = function()
+      return {
         UI_AutoChess_FirstComplete = {
           ContentFR = "Première réussite"
         },
@@ -62785,15 +63277,7 @@ Allez voir ce qui se passe.]]
         },
         UI_BPTitle_100013 = {
           ContentFR = "Ballade du Ménestrel : Sonate stellaire"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_BPTitle_100014",
-    MaxKey = "UI_BattlePass_UnlockPlatinumRank",
-    Loader = function()
-      return {
+        },
         UI_BPTitle_100014 = {
           ContentFR = "Ballade du Ménestrel : Harmonie de bronze"
         },
@@ -62841,6 +63325,12 @@ Allez voir ce qui se passe.]]
         UI_Background_Name_6 = {
           ContentFR = "Nocturnes du Fleuve de l’Oubli"
         },
+        UI_Background_Name_7 = {
+          ContentFR = "Vœux aux astres"
+        },
+        UI_Background_Name_8 = {
+          ContentFR = "Cloître des prières"
+        },
         UI_Background_Owned = {ContentFR = "Possédé"},
         UI_Background_Profile = {ContentFR = "Profil"},
         UI_Background_SetAsCard = {
@@ -62865,7 +63355,15 @@ Allez voir ce qui se passe.]]
         },
         UI_BackpackPuzzle_RewardBtn = {
           ContentFR = "Récompenses"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_BackpackPuzzle_StartGame",
+    MaxKey = "UI_CAN_MULTIPLAY",
+    Loader = function()
+      return {
         UI_BackpackPuzzle_StartGame = {ContentFR = "Commencer"},
         UI_BackpackPuzzle_Target1 = {
           ContentFR = "Atteindre un score de %d"
@@ -63028,10 +63526,16 @@ Allez voir ce qui se passe.]]
           ContentFR = "Disponible via « Cloître des prières »"
         },
         UI_Banner_Get_15 = {
-          ContentFR = "Disponible via l’événement Cauchemar écarlate"
+          ContentFR = "Disponible via « Cauchemar écarlate »"
         },
         UI_Banner_Get_16 = {
           ContentFR = "Disponible via « Rhapsodie fantasque »"
+        },
+        UI_Banner_Get_17_1 = {
+          ContentFR = "Disponible via « Fabrique de rêves sucrés »"
+        },
+        UI_Banner_Get_17_2 = {
+          ContentFR = "Disponible via « Nocturnes du Fleuve de l’Oubli »"
         },
         UI_Banner_MonthlyCard = {
           ContentFR = "Pass mensuel"
@@ -63303,15 +63807,7 @@ Allez voir ce qui se passe.]]
         },
         UI_BattlePass_UnlockPlatinumRank = {
           ContentFR = "Passer à l’édition collector"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_BattlePass_VersionQuest",
-    MaxKey = "UI_CHAR_DATA_TEXT_15040402",
-    Loader = function()
-      return {
+        },
         UI_BattlePass_VersionQuest = {ContentFR = "Saisonnier"},
         UI_BattlePass_WeeklyQuest = {
           ContentFR = "Hebdomadaire"
@@ -63377,7 +63873,15 @@ Allez voir ce qui se passe.]]
         },
         UI_CAN_MULTIPLAY = {
           ContentFR = "Formation d’équipe possible"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CBT1_INFOBINDING_TOAST",
+    MaxKey = "UI_CHAR_DATA_TEXT_21010105",
+    Loader = function()
+      return {
         UI_CBT1_INFOBINDING_TOAST = {
           ContentFR = "Attention : ce compte de test ne peut être lié qu’à un seul appareil. Ce choix est définitif. Souhaitez-vous le lier à cet appareil ?"
         },
@@ -63883,15 +64387,7 @@ Allez voir ce qui se passe.]]
         },
         UI_CHAR_DATA_TEXT_15040402 = {
           ContentFR = "Dans les souvenirs de Su Yi, sa première rencontre privée avec Su Muzhe ne fut pas vraiment élégante.\nÀ cette époque, elle ne s’appelait pas encore Su Yi, mais Su Keyi. Un nom choisi par ses parents pour exprimer leurs espoirs : respecter les règles, parler avec prudence, mener une vie irréprochable.\nMais depuis le jour de sa naissance, Su Yi était destinée à trahir ces attentes.\nLe talent exceptionnel qu’elle manifesta pour les méchapoupées dès l’âge de trois ans terrifia sa mère. Dans cette époque où les mécanismes déclinaient, posséder un tel talent signifiait potentiellement menacer l’ordre établi par les Neuf Chapitres de Dafeng.\n\nSon don devint ainsi son premier péché.\n\nLa petite Su Yi ne comprenait pas pourquoi sa mère voulait lui arracher ces petites pièces fascinantes qu’elle tenait dans les mains. Elle protesta pour les récupérer et fut aussitôt grondée, ce qui la remplit d’un profond chagrin.\n\nC’est à ce moment-là que Su Muzhe ouvrit la porte.\n\nLa jeune fille de quatorze ans resta un instant figée sur le seuil, embarrassée. Entrer ou repartir ? Interrompre une scène familiale n’était pas son intention ; elle était simplement arrivée au mauvais moment.\nEn entendant la porte s’ouvrir, Su Yi tourna instinctivement la tête. Elle avait déjà vu cette sœur élégante quelques fois, lors des repas familiaux des fêtes, mais elles n’avaient jamais vraiment parlé.\nLa belle grande sœur s’appelait Su Muzhe — la plus jeune sœur de son père, autrement dit sa tante.\n\nDevant la mère de Su Yi, la tante déclara :\n« Les méchapoupées ne sont pas une bonne chose. Elles blessent les autres autant qu’elles-mêmes. Si tu veux apprendre quelque chose, apprends plutôt la véritable mécanique. Plus tard, tu pourras devenir une grande officielle au Bureau des Travaux ! »\n\nSu Yi fit la moue et détourna la tête, refusant de parler à cette méchante personne qui semblait s’être alliée à sa mère.\nMais dès que la mère quitta la maison pour son travail et que la porte se referma...\nLa jeune fille sérieuse et droite changea aussitôt de visage.\nSu Muzhe esquissa un sourire, se pencha vers elle et murmura d’un ton conspirateur :\n\n« Petite, tu veux apprendre à fabriquer des méchapoupées ? »\nSu Yi ouvrit de grands yeux.\n« Mais... tante, tu viens de dire que... »\nSu Muzhe éclata de rire.\n« Petite fille trop sérieuse. Je disais ça parce que ta mère était là. Maintenant qu’elle est partie, on peut parler en secret. »\nSu Yi fronça les sourcils comme un petit pain mal cuit.\n« Mais maman a dit... qu’il ne faut pas mentir ! »\n« Je vais le lui dire tout de suite ! »\nElle se leva pour ouvrir la porte, mais Su Muzhe s’y adossa, bloquant complètement le passage. Su Yi ne pouvait même pas atteindre la poignée qu’elle cachait derrière son dos.\n\n« Réfléchis bien », dit tranquillement Su Muzhe.\n« Tu veux vraiment arrêter de jouer avec ces jouets fascinants ? Tu es heureuse quand tu les assembles, n’est-ce pas ? Et quand tu as fini, tu te sens fière de toi. Ta tante te comprend. J’étais exactement comme toi quand j’étais petite. »\n« Comme on dit : quand on a soi-même été trempé par la pluie, on doit tenir un parapluie pour ceux qui viennent après. Quand j’apprenais la mécanique des méchapoupées, je devais étudier en cachette sous ma couverture à la lumière d’une lampe. Toi, tu n’auras pas besoin de faire ça. »\nLes yeux de Su Yi s’agrandirent peu à peu.\nLes paroles de Su Muzhe lui ouvraient un monde entièrement nouveau.\nLe cœur battant à tout rompre, Su Yi se trouvait en plein conflit intérieur. Elle savait qu’elle devrait refuser et rester une enfant sage qui écoute sa mère.\n\nMais certaines pensées... sont impossibles à retenir.\n\nLes enfants ne comprennent pas grand-chose au monde. Elle voulait simplement un compagnon — quelqu’un qui partage ses secrets et ses passions.\nVoyant son hésitation, Su Muzhe continua :\n« Je vois bien que tu as du talent. Tes mains sont même plus habiles que les miennes à ton âge. »\n« Avec moi, tu éviteras beaucoup d’erreurs. Après tout, je suis la meilleure fabricante de méchapoupées de tout Haojing. Tu es sûre que tu ne veux pas apprendre avec moi ? »\n« Et puis ces temps-ci, je suis très libre. Je pourrai venir jouer avec toi souvent. Tu n’en as pas envie ? »\n\nSu Yi...\nSu Yi succomba honteusement à la tentation.\n\nAvec un air grave, elle prit la première grande décision de sa vie.\n« Très bien ! J’apprendrai avec toi. »"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_15040403",
-    MaxKey = "UI_CHAR_DATA_TEXT_32020401",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_15040403 = {
           ContentFR = "\n    \nLorsque Su Yi était encore très jeune, un événement majeur se produisit à Haojing.\n— Yan Shanting, officier des encens, détourna les eaux de la Rivière de la Haine et éteignit l’encensoir centenaire, détruisant ainsi la Cérémonie de l’Encens. Il bondit sur un toit et lança ces mots :\n« Cet endroit n’est pas digne de me retenir. » Puis il s’éloigna avec désinvolture.\n \nIssu d’une grande famille, Yan Shanting jouissait d’une grande réputation. On le surnommait « Mille Coupes de la Rivière de la Haine ». Il avait officié pendant des années au Pavillon de l’Encens, présidant d’innombrables rituels sans jamais commettre la moindre erreur.\nSous l’ordre des Neuf Chapitres de Dafeng, tous vénéraient le Seigneur Dragon d’Argent. Personne n’aurait imaginé qu’un tel homme commettrait un acte aussi rebelle sous les yeux de tous.\nL’incident fut si soudain que même les Sentinelles de Fer de Juntian, envoyées par le Pavillon de l’Arbitrage, ne purent l’arrêter. Une prime fut affichée avec rage.\nCe n’est que bien plus tard que Haojing apprit qu’il était devenu un Vagabond.\n \nCe n’était guère surprenant. Puisque Haojing ne pouvait plus le tolérer, il était naturel qu’il rejoigne les Pics Extérieurs — ce repaire que beaucoup qualifiaient de « nid de vipères ».\nDes années avaient déjà passé.\nNul ne savait plus si son acte avait été prémédité ou impulsif. Yan Shanting avait ruiné sa carrière... et l’honneur du Pavillon de l’Encens.\nSon nom devint presque tabou.\nSes anciens amis furent eux aussi réduits au silence sous la pression. Parmi eux se trouvait Su Muzhe, autrefois très proche de Yan Shanting, presque comme un membre de sa famille.\nElle, pourtant, était restée à Haojing.\nAinsi, chaque fois que l’on évoquait Yan Shanting, on mentionnait inévitablement Su Muzhe.\n \nDans son enfance, Su Yi ne connaissait pas très bien Yan Shanting. Elle ne l’avait rencontré que deux fois. Le reste venait des récits de sa tante.\n« Peu fiable. »\n« Tête brûlée. »\n« Trop téméraire. »\nVoilà comment Su Muzhe le décrivait.\n \nPourtant, malgré leur grande différence d’âge, elle ne semblait éprouver envers lui aucune admiration particulière. Les quelques anecdotes qu’elle racontait avaient plutôt la chaleur familière de souvenirs partagés entre vieux amis. Su Yi l’entendait souvent évoquer ses habitudes : il se déconcentrait pendant les rituels, détestait les vêtements au col trop serré, et tenait toujours ses promesses, quelles qu’en soient les conséquences. Peu à peu, toutes ces histoires dessinèrent dans l’esprit de Su Yi l’image d’un homme complexe mais familier.\nMême avec si peu de rencontres, il lui avait laissé une impression profonde.\nYan Shanting avait vu grandir Su Muzhe ; on aurait dit qu’il la connaissait parfois mieux qu’elle-même. Bien des choses qu’elle n’avait pas encore remarquées, il les anticipait déjà à sa place. Par exemple, lorsqu’elle voulait attraper un livre, à peine levait-elle la main que Yan Shanting le lui tendait déjà. Grand et élancé, il la devançait toujours d’un geste.\nSu Yi, qui avait pourtant traîné un tabouret pour aider sa tante, grimpait dessus sur la pointe des pieds... pour découvrir que le livre avait déjà disparu entre ses mains. Cet affreux adulte lui volait systématiquement l’occasion de prendre soin de sa tante.\nÀ chaque fois, Su Yi ouvrait de grands yeux furieux et lançait à Yan Shanting :\n« Attends un peu ! Quand je serai grande, la place aux côtés de ma tante sera à moi ! »\nCette menace fit éclater Yan Shanting de rire. Il leva la main et ébouriffa la tête des deux jeunes filles, visiblement satisfait.\n« Petite Su veut déjà me chasser ? Alors partageons : une place à gauche, une place à droite. »\nSu Muzhe soupira avec impuissance :\n« ... Je ne crois pas avoir besoin de deux gardiens. »\nYan Shanting n’avait jamais perdu son âme d’enfant. Déjà lorsqu’elle était petite, il adorait la taquiner ; et même maintenant qu’elle avait grandi, il demeurait incapable de résister à l’envie de plaisanter avec des enfants bien plus jeunes que lui.\nEn présence de Yan Shanting, sa tante paraissait toujours détendue — ce qui inquiétait énormément Su Yi.\nChaque jour, elle mesurait sa taille, impatiente de grandir pour pouvoir elle aussi soutenir sa tante. Mais avant qu’elle ne puisse rivaliser avec cet obstacle humain...\nYan Shanting quitta Haojing et devint, aux yeux de ses parents, un criminel impardonnable. Durant cette période, Su Muzhe semblait profondément affectée.\nQuand elle enseignait les mécanismes à Su Yi, elle s’interrompait souvent en plein milieu, perdue dans ses pensées.\nAlors Su Yi s’entraînait seule, lisait des livres, notait les caractères qu’elle ne comprenait pas et les apportait à sa tante pour lui demander des explications.\nSa tante avait besoin de temps.\nSu Yi le savait.\nElle ne pouvait rien faire d’autre que détourner son attention et espérer qu’elle retrouverait courage.\n \nPuis, un jour, Su Muzhe revint avec une humeur bien plus légère. Quelqu’un avait manifestement dissipé le nœud qui pesait sur son cœur.\n« Keyi, dis-moi... si un jour les Neuf Chapitres de Dafeng n’étaient plus comme aujourd’hui... qu’est-ce que cela changerait ? »\nÀ dix-neuf ans, les yeux de Su Muzhe brillaient d’une joie audacieuse.\nSu Yi répondit, très sérieusement :\n« Si cela arrivait... je crois que je serais heureuse. Parce que nous ne serions plus obligées de rester enfermées dans notre chambre. »\nElle baissa la tête.\n« Maman dit que la technique des méchapoupées est dangereuse. Selon les lois des Neuf Chapitres de Dafeng, je ne devrais pas l’étudier. Pour me protéger, ils m’ont toujours gardée à la maison. »\nSes doigts froissèrent la manche de sa robe.\n« Je... ne veux pas abandonner ce que j’aime. Mais je ne veux pas non plus rendre maman triste. »\nSu Muzhe demanda doucement :\n« Alors tu veux être heureuse... et que tes parents le soient aussi ? »\nSu Yi hocha la tête.\n« Je veux... »\nElle prit une grande inspiration.\n« Je veux utiliser l’art des méchapoupées pour que tous les habitants de Huaxu puissent être heureux. »\nCette année-là, le projet hydraulique Miemeng vit le jour.\nContre l’avis de tous, Su Muzhe utilisa une gigantesque méchapoupée pour maîtriser les inondations.\nLorsque les travaux furent achevés, le gigantesque oiseau mécanique Miemeng se posa sur la Rivière de la Haine. Ses ailes battaient lentement, comme une apparition divine.\nGrâce à un système de pompes, il redirigeait les eaux débordantes vers des cours d’eau voisins encore calmes. La rivière, qui inondait les terres depuis des années, fut enfin maîtrisée. Les habitants des deux rives louèrent ses mérites.\nÀ Haojing, les conteurs changèrent rapidement leurs histoires pour raconter les exploits de Su Muzhe, l’Hirondelle de la Plaine Apaisée.\nPeu après, à seulement dix-neuf ans, elle fut promue vice-commissaire des Cent Métiers, à un pas du rang suprême.\n \n...\n \nMais les jours heureux ne durèrent pas.\nAprès cette visite de sa tante, Su Yi ressentit un pressentiment.\nPeut-être... que sa tante partirait bientôt.\nEt elle partit.\nCette année-là, Su Yi avait neuf ans. Su Muzhe en avait vingt.\nDepuis ce jour, Su Yi n’a cessé de se poser une question : Comment changer les Neuf Chapitres de Dafeng ?\nElle prit alors une décision. Elle retrouverait Su Muzhe. Et elle irait lui demander la réponse en face."
         },
@@ -63975,7 +64471,15 @@ Allez voir ce qui se passe.]]
         },
         UI_CHAR_DATA_TEXT_21010105 = {
           ContentFR = "Tu écoutais Rebecca te raconter une histoire, un vieux conte de fées transmis dans sa contrée natale.\nIl parlait d’une princesse sirène tombée amoureuse d’un humain. Pour le rejoindre, elle avala un poison qui transforma sa queue en jambes humaines. Mais chaque pas qu’elle faisait devenait un supplice, comme si elle dansait sur des lames.\n« Ce conte est affreusement cruel », as-tu murmuré. « Et à la fin ? Est-ce que l’humain l’a aimée en retour ? Tout ce qu’elle a enduré... ça en valait vraiment la peine ? »\nRebecca sourit avec tendresse.\n« La fin n’a aucune importance, pas plus que ce que l’humain a ressenti », a-t-elle dit, les yeux sombres et profonds comme l’océan.\n« Ce qui compte, c’est que la princesse sirène a aimé, follement, celle qu’elle devenait en poursuivant l’amour. »"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_21010201",
+    MaxKey = "UI_CHAR_DATA_TEXT_33010105",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_21010201 = {
           ContentFR = "« Si je pouvais vivre une histoire d’amour avec Mademoiselle Rebecca, je mourrais heureux demain. »\n« Quand est-ce que ce monstre quittera enfin notre ville ? »\n« Tu crois que si j’obtiens l’un de ses parfums, ma prochaine relation se passera mieux ? »\n\nLes avis sur la parfumeuse Rebecca sont plus que partagés. D’un côté, on la murmure comme la plus cruelle des créatures. De l’autre, on l’idolâtre telle une ange venue des cieux. L’ensemble de ces récits fragmentés trace deux portraits opposés : \nRebecca, le démon aux charmes mortels. Rebecca, l’ange au parfum d’amour."
         },
@@ -64491,15 +64995,7 @@ Allez voir ce qui se passe.]]
         },
         UI_CHAR_DATA_TEXT_32020401 = {
           ContentFR = "Le vent apportait une légère odeur de sang. Camilla descendit du véhicule et fixa l’horizon. Elle connaissait parfaitement le nom de la terre qui s’étendait dans cette direction.\n\n« Le pays natal. »\n\nCe n’était pas une bonne terre. Désolée et stérile, plus froide encore que Givrelac, elle ne possédait presque aucune richesse digne d’être mentionnée. On aurait dit qu’elle n’existait que pour prouver que l’être humain pouvait survivre dans un climat aussi impitoyable.\nLes tribus d’Askard, retranchées dans leurs fjords isolés du monde ; les habitants de Khemet, habitués aux oasis fertiles ; et même l’Empire Hyperboréen, pourtant si avide d’étendre ses frontières — tous n’avaient guère d’intérêt pour cette lointaine étendue sauvage.\nMais l’absence de pouvoir signifie aussi que la terre peut accueillir ceux que le pouvoir rejette. Peu à peu, les pauvres écrasés par les lourdes taxes, certains Charons désireux d’échapper aux injustices, ainsi que des vagabonds, des criminels et des contrebandiers vinrent s’y rassembler.\nLorsque l’ordre disparaît, les hommes créent leurs propres lois.\nDes lois primitives.\nDes lois brutales.\n\nLe vent semblait l’accueillir, glissant dans ses cheveux comme un vieil ami, l’invitant à rentrer rendre visite — Camilla avait déjà longé cette frontière indistincte à plusieurs reprises. Pourtant, elle n’avait jamais franchi la limite.\nPourquoi donc ?\nUne part d’elle voulait voir de ses propres yeux quel genre de terre pouvait engendrer une mère folle... et un père au cœur de pierre.\nEt pourtant, Camilla hésitait.\nCe pays natal et les gens qui y vivaient n’existaient pour elle qu’à travers les plaintes de sa mère — comme une vieille lettre qu’elle n’aurait jamais dû ouvrir.\nCamilla en sentait le danger.\nSi elle décidait de chercher la vérité, tout ce qu’elle possédait aujourd’hui pourrait bien se révéler aussi fragile qu’un vieux papier jauni, prêt à se réduire en poussière au moindre contact."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_32020402",
-    MaxKey = "UI_CHAR_DATA_TEXT_53010401",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_32020402 = {
           ContentFR = "Camilla se souvient encore du crépuscule où elle reçut la première lettre des mains du facteur. Elle n’était alors qu’une adolescente. Serrant l’enveloppe contre sa poitrine, elle courut jusqu’à la maison. Les phrases de la lettre résonnaient sans cesse dans son esprit : son père y exprimait combien sa mère lui manquait, et la joie qu’il avait ressentie en apprenant qu’il avait une fille. Son cœur battait si fort qu’elle crut un instant qu’il allait jaillir hors de sa poitrine.\nAinsi donc, ce « pays natal » dont sa mère parlait depuis des années existait vraiment. Ce n’était pas une illusion née de la folie de Bertha.\n\nDans les souvenirs de sa mère, ce pays était une terre dominée par les gangs, où régnaient en permanence le chaos et les affrontements : un territoire sans maître, privé de toute autorité, où la violence et le crime prospéraient. Comparé à l’Empire Hyperboréen, c’était une autre forme de malheur. Et pourtant, Bertha semblait y être attachée avec une obstination presque étrange.\nPeut-être parce qu’elle n’était pas partie de son plein gré. Elle en avait été chassée par le père de Camilla.\nDésespérée, Bertha avait erré jusqu’à Givrelac, où elle donna naissance à Camilla, le cœur rempli d’humiliation et d’amertume.\nMais dans la lettre de cet homme, l’histoire était toute différente.\nIl disait n’avoir eu aucun choix.\n\n« Famille ».\n« Rivalités ».\n« Règles ».\n\nCamilla savait lire ces mots, mais elle ne comprenait pas encore ce qu’ils signifiaient réellement. Pourtant, elle sentait confusément qu’ils avaient été comme des lames acérées, gravant dans le cœur de sa mère des blessures impossibles à effacer. Et malgré tout, la lettre laissait entendre que tout cela appartenait désormais au passé.\nCe soir-là, Bertha ne but pas. Mais ses mains tremblaient en ouvrant la lettre, plus violemment encore que lorsqu’elle tenait une bouteille. Elle pleura, puis se mit à rire, puis pleura de nouveau — comme une enfant incapable de contenir ses émotions. Elle passa la nuit entière à rédiger sa réponse.\nÀ l’aube, dans la brume matinale, elle glissa dans la boîte aux lettres une enveloppe remplie d’espoir.\nMais aucune réponse ne vint.\nBertha se persuada que le facteur avait dû égarer la lettre sur la route. Elle en écrivit une autre. Puis encore une autre. Lorsque Camilla lui posait des questions, sa mère lui caressait doucement la joue en murmurant les mêmes paroles : Son père était un homme important. Lorsqu’il aurait réglé les affaires de sa famille... il viendrait les chercher.\nPendant un temps, Bertha cessa même de boire.\nElle trouva une place de domestique dans une maison aisée. Et lorsqu’elle avait un moment de liberté, elle se rendait près des portes de la cité, fixant la route qui s’étendait au-delà des murailles — persuadée qu’un jour, une silhouette familière apparaîtrait au bout de la route, surgissant du vent et de la neige.\n\nTout semblait enfin aller mieux.\nJusqu’au jour où, la veille des dix-huit ans de Camilla, arriva la deuxième lettre."
         },
@@ -64583,7 +65079,15 @@ Allez voir ce qui se passe.]]
         },
         UI_CHAR_DATA_TEXT_33010105 = {
           ContentFR = "À Givrelac, les emplacements des poubelles ne sont jamais figés. Margie ajuste régulièrement leur position selon la météo, la topographie, ou encore la variation des revenus des habitants. Ces changements bien pensés maximisent souvent ses chances de trouver quelque chose de précieux.\nLa voir tracer avec entrain sur sa carte les itinéraires les plus rentables pour les jours à venir rappelle vos journées de chasse à l’Île du Purgatoire, quand toi et Berenica discutions des meilleurs endroits pour poser des pièges, afin d’attirer les proies rusées et agiles.\nPeut-être que, pour Margie, ces poubelles sont en fait les « pièges » urbains de sa propre chasse."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_TEXT_33010201",
+    MaxKey = "UI_CHAR_DATA_UNLOCK_50",
+    Loader = function()
+      return {
         UI_CHAR_DATA_TEXT_33010201 = {
           ContentFR = "À Givrelac, le nom de Margie reste absent des conversations... tant que la vie demeure clémente. Mais lorsque le malheur frappe à la porte et que les vents glacials de la cité emportent tout ce que l’on possède, ce nom devient bien souvent la dernière lueur d’espoir.\nQuand ces âmes en détresse reçoivent de ses mains quelques pièces, un morceau de pain ou un manteau d’hiver, leur première réaction est toujours la même : un mélange de méfiance et de doute. Cherche-t-elle une contrepartie ? Ou bien s’offre-t-elle le luxe d’une charité hautaine, juste pour se donner bonne conscience ?\nÀ chaque fois, leurs questions se heurtent au sourire espiègle de la jeune fille, sans la moindre réponse sérieuse. Et, à force de traverser à ses côtés les longs hivers de Givrelac, leurs soupçons finissent par disparaître, jetés comme de vulgaires déchets au fond de la poubelle de leurs souvenirs."
         },
@@ -65099,15 +65603,7 @@ Allez voir ce qui se passe.]]
         },
         UI_CHAR_DATA_TEXT_53010401 = {
           ContentFR = "« Psyche, il est l’heure de se lever. »\nÀ 6 ans, Psyche bondit hors du lit, elle attendait ce moment depuis si longtemps.\nLa veille, ses parents avaient enfin cédé : ils allaient lui apprendre à s’occuper des fleurs. Elle était si excitée qu’elle n’avait pas fermé l’œil de la nuit.\nMain dans la main avec son père et sa mère, Psyche entra dans la boutique.\nC’était un été trop court, le soleil perçait à travers les fenêtres, projetant, depuis les décorations en forme de papillons, de fines ombres sur les pétales... comme si de vrais papillons s’étaient posés parmi les fleurs.\nElle imita ses parents pour arroser le dernier pot, et, un peu fatiguée après une nuit blanche, alla somnoler sur le balcon.\nDans son rêve, le soleil faisait fondre la terre gelée de Givrelac, les champs se couvraient de fleurs éclatantes, et des papillons multicolores dansaient dans les airs. Les bras grands ouverts, Psyche courait vers la lumière, et avec les papillons, elle s’envolait sur un souffle de vent malicieux, libre comme jamais.\n\n« Psyche, il est l’heure de se lever. »\nÀ 12 ans, Psyche se leva sans bruit. Il faisait encore nuit, mais elle savait qu’elle devait aider à la boutique. Elle retroussa ses manches et suivit son père jusqu’au puits, à un kilomètre de là. En revenant, les pieds trempés de rosée, l’horizon s’éclairait à peine.\nSa mère avait déjà mis l’eau à bouillir. Sans prendre le temps de soulager ses bras endoloris, Psyche et son père mélangèrent l’eau chaude et froide pour atteindre la température idéale, à Givrelac, l’eau du puits est bien trop glacée pour les racines fragiles. Une fois la dernière plante arrosée et installée sur son étagère, elle regarda ses parents ouvrir les vitrines et lancer la journée. Alors seulement, elle leur fit un signe de la main et prit le chemin de l’école.\nÀ 12 ans, Psyche comprenait enfin pourquoi ses parents ne voulaient pas lui apprendre à jardiner quand elle était petite : pour eux, ce n’était ni une passion, ni un passe-temps, c’était leur gagne-pain. Heureusement, elle, elle les aimait, ces fleurs.\nLeurs bourgeons en train d’éclore suffisaient à lui faire sourire, même au cœur du froid et de la fatigue.\n\n« Psyche, il est l’heure de se lever. »\nÀ 17 ans, Psyche s’assit lentement sur son lit. Ses doigts caressèrent la vieille couverture usée par les années, elle n’était pas si chaude, et elle n’avait pas vraiment froid, mais elle avait du mal à s’en détacher. Elle savait que c’était sa dernière nuit ici. Sa mère portait une longue robe noire. Sous ses yeux, de larges cernes. Sur ses joues, des larmes déjà sèches. Psyche tendit la main pour lisser les mèches de cheveux en désordre.\n« Je t’aime, maman », murmura-t-elle, en essuyant une nouvelle larme sur sa joue.\nPuis, comme toujours, elle glissa un bras sous celui de son père, prit sa mère par la main, et ensemble, ils s’avancèrent vers la grande demeure dressée au nord de la cité."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CHAR_DATA_TEXT_53010402",
-    MaxKey = "UI_CMName_Name_NanHai",
-    Loader = function()
-      return {
+        },
         UI_CHAR_DATA_TEXT_53010402 = {
           ContentFR = "« Ne joue pas avec elle ! »\nC’est une phrase que Psyche a entendue toute son enfance, tant de fois, de la bouche de tant d’adultes. À chaque fois, les enfants qu’elle venait de rencontrer étaient entraînés loin d’elle, et disparaissaient pour de bon. Une seule fois, il y eut une exception. Une fillette Sola de son âge, rencontrée par hasard dans la boutique de fleurs. Curieuse et intrépide, elle n’écoutait ni les mises en garde de ses domestiques ni les regards réprobateurs. Elle courait retrouver Psyche, chaque jour, pour jouer.\nUn jour, elle l’invita dans sa maison luxueuse, où elles passèrent des heures à assembler de jolis blocs de bois.\n« Regarde, celui-là c’est moi, et celui avec les cornes... c’est toi ! »\n« On joue ensemble, comme ça... »\n« Mes cornes... elles ne te font pas peur ? » demanda Psyche, un peu gênée.\n« Pas du tout ! Je les trouve très belles ! » répondit la fillette sans hésiter.\n« Tiens, on pourrait même les décorer ! » Elle bondit sur ses pieds et fila vers une armoire pleine de rubans et de barrettes.\n« Mmmh... le rouge est joli, mais il ne va pas trop avec ta robe... et celui-là, doré, tu crois que... » En se relevant, le tissu de sa robe renversa la figurine cornue. Psyche la remit doucement debout, à côté de l’autre, et sourit. La fillette revint, les bras chargés de décorations.\n« Alors ? Tu préfères lequel ? Tu peux tout prendre, si tu veux ! »\n« Je... » \nMais Psyche n’eut pas le temps de répondre. La porte s’ouvrit. Une dame parfaitement apprêtée entra dans la pièce. Quand elle posa les yeux sur Psyche, son visage se tordit d’un mélange de colère et de dégoût, comme si une bête sale s’était introduite chez elle. Le reste se passa comme toujours : cris, reproches, insultes. Et Psyche, chassée de la maison, entendit la fillette pleurer et lui crier : \n« Psyche, pardon... ! Je viendrai te revoir, c’est promis ! » Mais dès ce jour-là, ses parents l’enfermèrent à la maison. Ils condamnèrent même ses fenêtres, qu’ils couvrirent de papier opaque.\nPsyche s’y attendait. Mais elle tenait à lui dire au moins une chose :\n« Peu importe ce que tu m’offres, je l’aimerai. » Un merci, en somme. Cette phrase, elle l’a gardée longtemps dans son cœur. Jusqu’à ce jour, des années plus tard, où elle heurta un jeune garçon vêtu de riches habits. Avant qu’elle puisse s’excuser, une adolescente tout aussi bien habillée s’interposa :\n« Combien de fois faut-il te le dire ? Ne t’approche pas de ces gens-là ! Et toi ! Espèce de Charon, t’as pas d’yeux ou quoi ? Tu te rends compte que t’as fait tomber... » Elle s’interrompit brusquement. Ses yeux venaient de se poser sur les cornes de Psyche. Son doigt pointé s’arrêta en plein air. Psyche, elle, la reconnut tout de suite.\nC’était elle. La fillette d’autrefois.\n« Psyche... ? Tu... » dit-elle, complètement perdue. « Je... »\n« Vous devez me confondre avec quelqu’un d’autre, mademoiselle » répondit Psyche avec un léger sourire. « Pardonnez-moi, j’ai eu un vertige. Je n’ai pas bien vu où j’allais. » Puis elle s’éloigna.\nEt la phrase qu’elle avait voulu dire, qu’elle avait gardée si longtemps dans un coin de son cœur... finit balayée avec les années, comme les rubans et les jouets qu’elle n’a jamais pu garder."
         },
@@ -65191,7 +65687,15 @@ Allez voir ce qui se passe.]]
         },
         UI_CHAR_DATA_UNLOCK_50 = {
           ContentFR = "Atteindre le Niv. 50 du personnage"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CHAR_DATA_UNLOCK_60",
+    MaxKey = "UI_CMNpc_Chezhan_Name_Bulaike",
+    Loader = function()
+      return {
         UI_CHAR_DATA_UNLOCK_60 = {
           ContentFR = "Atteindre le Niv. 60 du personnage"
         },
@@ -65599,15 +66103,7 @@ Allez voir ce qui se passe.]]
         UI_CMName_Name_MatureWuyou = {
           ContentFR = "Wishen expérimenté"
         },
-        UI_CMName_Name_NanHai = {ContentFR = "Garçon"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMName_Name_Photo",
-    MaxKey = "UI_CMNpc_Name_HuoJi",
-    Loader = function()
-      return {
+        UI_CMName_Name_NanHai = {ContentFR = "Garçon"},
         UI_CMName_Name_Photo = {
           ContentFR = "Panneau d’exposition"
         },
@@ -65675,7 +66171,15 @@ Allez voir ce qui se passe.]]
         UI_CMNpc_Chezhan_Name_BuganWorker = {
           ContentFR = "Ouvrier tenace"
         },
-        UI_CMNpc_Chezhan_Name_Bulaike = {ContentFR = "Blake"},
+        UI_CMNpc_Chezhan_Name_Bulaike = {ContentFR = "Blake"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Chezhan_Name_Bulunda",
+    MaxKey = "UI_CMNpc_Name_Langshu",
+    Loader = function()
+      return {
         UI_CMNpc_Chezhan_Name_Bulunda = {ContentFR = "Brenda"},
         UI_CMNpc_Chezhan_Name_Buluomu = {ContentFR = "Braum"},
         UI_CMNpc_Chezhan_Name_ChenwenGirl = {
@@ -66017,15 +66521,7 @@ Allez voir ce qui se passe.]]
         UI_CMNpc_Name_Hulaoban = {ContentFR = "Patron Hu"},
         UI_CMNpc_Name_HuoJi = {
           ContentFR = "Jeune commis"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CMNpc_Name_IntoxicatedAudience",
-    MaxKey = "UI_COMMONPOP_1000353_ShowItemDiffrentResult",
-    Loader = function()
-      return {
+        },
         UI_CMNpc_Name_IntoxicatedAudience = {
           ContentFR = "Spectateur envoûté"
         },
@@ -66079,7 +66575,15 @@ Allez voir ce qui se passe.]]
         UI_CMNpc_Name_Lali = {ContentFR = "Larry"},
         UI_CMNpc_Name_Langshu = {
           ContentFR = "Monsieur Loup"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CMNpc_Name_Lars",
+    MaxKey = "UI_COMMONPOP_TEXT_100035",
+    Loader = function()
+      return {
         UI_CMNpc_Name_Lars = {ContentFR = "Lars"},
         UI_CMNpc_Name_Leimy = {ContentFR = "Rémy"},
         UI_CMNpc_Name_LengMoGongRen = {
@@ -66419,15 +66923,7 @@ Allez voir ce qui se passe.]]
         },
         UI_COMMONPOP_1000353_ShowItemDiffrentResult = {
           ContentFR = "Les réactions peuvent varier selon l’objet présenté."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_COMMONPOP_1000353_ShowItemNoDisplayable",
-    MaxKey = "UI_CTL_Barrage",
-    Loader = function()
-      return {
+        },
         UI_COMMONPOP_1000353_ShowItemNoDisplayable = {
           ContentFR = "Aucun objet à présenter"
         },
@@ -66509,7 +67005,15 @@ Allez voir ce qui se passe.]]
         },
         UI_COMMONPOP_TEXT_100035 = {
           ContentFR = "est déjà utilisé par [%s], qui ne peut pas être modifié"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_COMMONPOP_TEXT_100036",
+    MaxKey = "UI_CTL_Expand",
+    Loader = function()
+      return {
         UI_COMMONPOP_TEXT_100036 = {
           ContentFR = "La touche est utilisée par [%s]. Confirmer l’échange des touches ?"
         },
@@ -67001,15 +67505,7 @@ Allez voir ce qui se passe.]]
         },
         UI_CTL_Barrage = {
           ContentFR = "Afficher / Masquer les commentaires"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CTL_BattleBag_Check",
-    MaxKey = "UI_Channel_Name_6",
-    Loader = function()
-      return {
+        },
         UI_CTL_BattleBag_Check = {
           ContentFR = "Ouvrir le Sac tactique"
         },
@@ -67083,7 +67579,15 @@ Allez voir ce qui se passe.]]
           ContentFR = "Modifier le plateau"
         },
         UI_CTL_Esc_Mod = {ContentFR = "Quitter"},
-        UI_CTL_Expand = {ContentFR = "Déplier"},
+        UI_CTL_Expand = {ContentFR = "Déplier"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_CTL_ExpandList",
+    MaxKey = "UI_CharTrial_FinishTitle",
+    Loader = function()
+      return {
         UI_CTL_ExpandList = {
           ContentFR = "Dérouler la liste"
         },
@@ -67505,15 +68009,7 @@ Allez voir ce qui se passe.]]
         UI_Channel_Name_5 = {
           ContentFR = "Messages privés"
         },
-        UI_Channel_Name_6 = {ContentFR = "Zone"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Channel_Name_7",
-    MaxKey = "UI_Chat_Imagine84",
-    Loader = function()
-      return {
+        UI_Channel_Name_6 = {ContentFR = "Zone"},
         UI_Channel_Name_7 = {ContentFR = "Résultats"},
         UI_Channel_Name_8 = {ContentFR = "Guilde"},
         UI_Chapter03_Transition01 = {
@@ -67573,7 +68069,15 @@ Allez voir ce qui se passe.]]
         },
         UI_CharTrial_FinishTitle = {
           ContentFR = "Défi d’essai terminé"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CharTrial_GachaLocked",
+    MaxKey = "UI_Chat_ModInfoTitle",
+    Loader = function()
+      return {
         UI_CharTrial_GachaLocked = {
           ContentFR = "Cette bannière n’est pas encore disponible"
         },
@@ -67919,15 +68423,7 @@ Allez voir ce qui se passe.]]
         UI_Chat_Imagine81 = {ContentFR = "Hmpf"},
         UI_Chat_Imagine82 = {ContentFR = "Vigilance"},
         UI_Chat_Imagine83 = {ContentFR = "Impassible"},
-        UI_Chat_Imagine84 = {ContentFR = "Caresser"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Chat_Imagine85",
-    MaxKey = "UI_CombackEvent_EventQuestTitle",
-    Loader = function()
-      return {
+        UI_Chat_Imagine84 = {ContentFR = "Caresser"},
         UI_Chat_Imagine85 = {ContentFR = "Tu as tort"},
         UI_Chat_Imagine86 = {
           ContentFR = "Qu’est-ce que tu racontes ?"
@@ -67993,7 +68489,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Chat_ModInfoTitle = {
           ContentFR = "Partager un ensemble de Sceaux démoniaques"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Chat_ModSuitFormat",
+    MaxKey = "UI_CommonQuest_11100103",
+    Loader = function()
+      return {
         UI_Chat_ModSuitFormat = {
           ContentFR = "[Ensemble de Sceaux démoniaques : %s]"
         },
@@ -68489,15 +68993,7 @@ Allez voir ce qui se passe.]]
         },
         UI_CombackEvent_EventQuestTitle = {
           ContentFR = "Missions de retour"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_CombackEvent_EventQuest_WelcomeTitle",
-    MaxKey = "UI_DNASeasonEquipBaseName_1010",
-    Loader = function()
-      return {
+        },
         UI_CombackEvent_EventQuest_WelcomeTitle = {ContentFR = "Bienvenue"},
         UI_Combat_Tutorial = {ContentFR = "Combat"},
         UI_ComeBackEvent_Invite_Des = {
@@ -68571,7 +69067,15 @@ Allez voir ce qui se passe.]]
         },
         UI_CommonQuest_11100103 = {
           ContentFR = "Terminer <highlight>5</> défis de phase de groupes"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_CommonQuest_11100104",
+    MaxKey = "UI_DNASeasonEquipName_1005",
+    Loader = function()
+      return {
         UI_CommonQuest_11100104 = {
           ContentFR = "Terminer <highlight>10</> défis de phase de groupes"
         },
@@ -69027,15 +69531,7 @@ Allez voir ce qui se passe.]]
         },
         UI_DNASeasonEquipBaseName_1010 = {
           ContentFR = "Bottes d’érosion marine"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DNASeasonEquipBaseName_1011",
-    MaxKey = "UI_DUNGEON_AUTOCHESS_29",
-    Loader = function()
-      return {
+        },
         UI_DNASeasonEquipBaseName_1011 = {
           ContentFR = "Bottes de brume marine"
         },
@@ -69106,30 +69602,40 @@ Allez voir ce qui se passe.]]
           ContentFR = "Tome de sirène"
         },
         UI_DNASeasonEquipName_1001 = {
-          ContentFR = "· Puissance"
+          ContentFR = "– Puissance"
         },
         UI_DNASeasonEquipName_1002 = {
-          ContentFR = "· Raffinement"
+          ContentFR = "– Raffinement"
         },
         UI_DNASeasonEquipName_1003 = {
-          ContentFR = "· Robustesse"
+          ContentFR = "– Robustesse"
         },
         UI_DNASeasonEquipName_1004 = {
-          ContentFR = "· Tranchant"
+          ContentFR = "– Tranchant"
         },
         UI_DNASeasonEquipName_1005 = {
-          ContentFR = "· Perfection"
-        },
+          ContentFR = "– Perfection"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DNASeasonEquipName_1006",
+    MaxKey = "UI_DUNGEON_AUTOCHESS_30",
+    Loader = function()
+      return {
         UI_DNASeasonEquipName_1006 = {
-          ContentFR = "· Prestige"
+          ContentFR = "– Prestige"
         },
-        UI_DNASeasonEquipName_1007 = {ContentFR = "· Antique"},
+        UI_DNASeasonEquipName_1007 = {
+          ContentFR = "– Antique"
+        },
         UI_DNASeasonEquipName_1008 = {
-          ContentFR = "· Excellence"
+          ContentFR = "– Excellence"
         },
-        UI_DNASeasonEquipName_1009 = {ContentFR = "· Massif"},
+        UI_DNASeasonEquipName_1009 = {ContentFR = "– Massif"},
         UI_DNASeasonEquipName_1010 = {
-          ContentFR = "· Mystère"
+          ContentFR = "– Mystère"
         },
         UI_DNASeasonEquipName_SP1001 = {
           ContentFR = "Amulette de grâce universelle"
@@ -69180,13 +69686,13 @@ Allez voir ce qui se passe.]]
           ContentFR = "Marcheur des lames"
         },
         UI_DNASeasonEquipName_SP1017 = {
-          ContentFR = "Boucles des limites inversées · Durée de compétence"
+          ContentFR = "Boucles des limites inversées – Durée de compétence"
         },
         UI_DNASeasonEquipName_SP1018 = {
-          ContentFR = "Boucles des limites inversées · Portée de compétence"
+          ContentFR = "Boucles des limites inversées – Portée de compétence"
         },
         UI_DNASeasonEquipName_SP1019 = {
-          ContentFR = "Boucles des limites inversées · Efficacité de compétence"
+          ContentFR = "Boucles des limites inversées – Efficacité de compétence"
         },
         UI_DNASeasonEquipName_SP1020 = {
           ContentFR = "Anneau des vestiges du sage"
@@ -69218,16 +69724,64 @@ Allez voir ce qui se passe.]]
         UI_DNASeasonEquipName_SP1029 = {
           ContentFR = "Anneau des augures prodigieux"
         },
+        UI_DNASeasonEquipName_SP110003 = {
+          ContentFR = "Diadème de brume comprimée"
+        },
+        UI_DNASeasonEquipName_SP120003 = {
+          ContentFR = "Plastron de l’ascension stellaire"
+        },
+        UI_DNASeasonEquipName_SP140001 = {
+          ContentFR = "Bottes du génie explosif"
+        },
+        UI_DNASeasonEquipName_SP160003 = {
+          ContentFR = "Collier des variations"
+        },
+        UI_DNASeasonEquipName_SP160004 = {
+          ContentFR = "Collier du génie explosif"
+        },
+        UI_DNASeasonEquipName_SP210002 = {
+          ContentFR = "Amulette de purification"
+        },
+        UI_DNASeasonEquipName_SP210003 = {
+          ContentFR = "Amulette du commandement exalté"
+        },
+        UI_DNASeasonEquip_CrossSeason = {
+          ContentFR = "Événement terminé : impossible de modifier ou démanteler cet équipement.\nPrix de vente : 0"
+        },
+        UI_DNASeasonEquip_EmptyGroove = {ContentFR = "Châsse"},
+        UI_DNASeasonEquip_Equip = {ContentFR = "Équiper"},
         UI_DNASeasonEquip_EquipTypeName = {
           ContentFR = "Équipement"
         },
+        UI_DNASeasonEquip_FilterToast = {
+          ContentFR = "Filtres appliqués"
+        },
         UI_DNASeasonEquip_Location_Bag = {ContentFR = "Inventaire"},
+        UI_DNASeasonEquip_Location_Equipped = {ContentFR = "Équipé"},
         UI_DNASeasonEquip_Location_Stash = {ContentFR = "Coffre"},
+        UI_DNASeasonEquip_Lock = {
+          ContentFR = "Verrouiller"
+        },
+        UI_DNASeasonEquip_Masterwork = {
+          ContentFR = "Perfectionnement – Niv. %d"
+        },
+        UI_DNASeasonEquip_Power_Default = {
+          ContentFR = "Puissance : %d"
+        },
         UI_DNASeasonEquip_Rarity1 = {ContentFR = "Commun"},
         UI_DNASeasonEquip_Rarity10 = {ContentFR = "Mythique"},
         UI_DNASeasonEquip_Rarity3 = {ContentFR = "Rare"},
         UI_DNASeasonEquip_Rarity5 = {
           ContentFR = "Légendaire"
+        },
+        UI_DNASeasonEquip_Season = {
+          ContentFR = "Équipement transcendant – %s"
+        },
+        UI_DNASeasonEquip_SeasonUniqupeEquip = {
+          ContentFR = "Équipement mythique – %s"
+        },
+        UI_DNASeasonEquip_SellPrice = {
+          ContentFR = "Prix de vente : %d"
         },
         UI_DNASeasonEquip_Slot_Amulet = {ContentFR = "Amulette"},
         UI_DNASeasonEquip_Slot_Chest = {ContentFR = "Plastron"},
@@ -69239,8 +69793,14 @@ Allez voir ce qui se passe.]]
         UI_DNASeasonEquip_Slot_Ring = {ContentFR = "Anneau"},
         UI_DNASeasonEquip_Slot_Shield = {ContentFR = "Ornement"},
         UI_DNASeasonEquip_Slot_SpellBook = {ContentFR = "Tome"},
+        UI_DNASeasonEquip_Slot_Unknown = {
+          ContentFR = "Emplacement %s"
+        },
         UI_DNASeasonEquip_Slot_Waist = {
           ContentFR = "Boucles d’oreilles"
+        },
+        UI_DNASeasonEquip_SwitchTip = {
+          ContentFR = "Changer de comparaison"
         },
         UI_DNASeasonQuest_BuffDetails = {ContentFR = "Détails"},
         UI_DNASeasonQuest_BuffMax = {
@@ -69272,52 +69832,52 @@ Allez voir ce qui se passe.]]
           ContentFR = "Cette difficulté n’est pas encore disponible"
         },
         UI_DNASeasonTier_Tips_1 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>5</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>5</>"
         },
         UI_DNASeasonTier_Tips_10 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+280 %</>\n– Pièces de la Faille obtenues <Highlight>+210 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+140 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_11 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+320 %</>\n– Pièces de la Faille obtenues <Highlight>+240 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+160 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_12 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+360 %</>\n– Pièces de la Faille obtenues <Highlight>+270 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+180 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_13 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+400 %</>\n– Pièces de la Faille obtenues <Highlight>+300 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+200 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_1_2 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>10</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>10</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_2 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>15</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>15</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_2_2 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>25</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>25</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_3 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>35</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>35</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_3_2 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>45</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>45</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_4 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+40 %</>\n– Pièces de la Faille obtenues <Highlight>+30 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+20 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+40 %</>\n– Pièces de la Faille obtenues <Highlight>+30 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+20 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_5 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+80 %</>\n– Pièces de la Faille obtenues <Highlight>+60 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+40 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_6 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+120 %</>\n– Pièces de la Faille obtenues <Highlight>+90 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+60 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_7 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+160 %</>\n– Pièces de la Faille obtenues <Highlight>+120 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+80 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_8 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+200 %</>\n– Pièces de la Faille obtenues <Highlight>+150 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+100 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_Tips_9 = {
-          ContentFR = "– Puissance max de l’équipement obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de perfectionnement, de démantèlement et d’ajout de châsses obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de haute qualité</> augmenté"
+          ContentFR = "– Puissance max de l’équipement transcendant obtenu : <Highlight>50</>\n– EXP de transcendance obtenue <Highlight>+240 %</>\n– Pièces de la Faille obtenues <Highlight>+180 %</>\n– Matériaux de transcendance, de perfectionnement et Sceaux iridescents obtenus <Highlight>+120 %</>\n– Taux d’obtention d’<Qua2>équipements de rareté élevée</> augmenté"
         },
         UI_DNASeasonTier_TitleCondition = {
           ContentFR = "Conditions de déblocage"
@@ -69325,6 +69885,14 @@ Allez voir ce qui se passe.]]
         UI_DNASeasonTier_TitleDetail = {
           ContentFR = "Détails de la difficulté"
         },
+        UI_DNASeason_GemShop_1 = {ContentFR = "Rubis"},
+        UI_DNASeason_GemShop_2 = {ContentFR = "Saphirs"},
+        UI_DNASeason_GemShop_3 = {ContentFR = "Émeraudes"},
+        UI_DNASeason_GemShop_4 = {
+          ContentFR = "Améthystes"
+        },
+        UI_DNASeason_GemShop_5 = {ContentFR = "Topazes"},
+        UI_DNASeason_GemShop_6 = {ContentFR = "Onyx"},
         UI_DO_NOT_PASS_CONDITION = {
           ContentFR = "Fonction indisponible dans l’état actuel"
         },
@@ -69585,21 +70153,21 @@ Allez voir ce qui se passe.]]
         },
         UI_DUNGEON_AUTOCHESS_29 = {
           ContentFR = "Partie sans fin 009"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_AUTOCHESS_3",
-    MaxKey = "UI_DUNGEON_Enter",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_AUTOCHESS_3 = {
           ContentFR = "Plateau de Maître Gongshang 03"
         },
         UI_DUNGEON_AUTOCHESS_30 = {
           ContentFR = "Partie sans fin 010"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_AUTOCHESS_31",
+    MaxKey = "UI_DUNGEON_GUIDE_EXIT",
+    Loader = function()
+      return {
         UI_DUNGEON_AUTOCHESS_31 = {
           ContentFR = "Partie sans fin 011"
         },
@@ -70169,21 +70737,21 @@ Allez voir ce qui se passe.]]
         },
         UI_DUNGEON_Enter = {
           ContentFR = "Accepter la mission"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_DUNGEON_GUIDE_DEFENCEMECHANISM",
-    MaxKey = "UI_Dispatch_StopConfirm_Waring",
-    Loader = function()
-      return {
+        },
         UI_DUNGEON_GUIDE_DEFENCEMECHANISM = {
           ContentFR = "Protégez la cible"
         },
         UI_DUNGEON_GUIDE_EXIT = {
           ContentFR = "Point d’évacuation"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_DUNGEON_GUIDE_MECHANISM",
+    MaxKey = "UI_Dispatch_Toast_AgentFull",
+    Loader = function()
+      return {
         UI_DUNGEON_GUIDE_MECHANISM = {
           ContentFR = "Dispositif de contrôle"
         },
@@ -70725,21 +71293,21 @@ Allez voir ce qui se passe.]]
         },
         UI_Dispatch_StopConfirm_Waring = {
           ContentFR = "L’expédition en cours sera interrompue et ne pourra pas être reprise."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Dispatch_TimeToDone",
-    MaxKey = "UI_EXPLORE_BOX_2",
-    Loader = function()
-      return {
+        },
         UI_Dispatch_TimeToDone = {
           ContentFR = "avant fin d’expédition"
         },
         UI_Dispatch_Toast_AgentFull = {
           ContentFR = "Limite de personnages atteinte"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Dispatch_Toast_BaseReward",
+    MaxKey = "UI_EXPLORE_KEY",
+    Loader = function()
+      return {
         UI_Dispatch_Toast_BaseReward = {
           ContentFR = "Récompenses garanties"
         },
@@ -71241,21 +71809,21 @@ Allez voir ce qui se passe.]]
           ContentFR = "Défi de monture"
         },
         UI_EXPLORE_BOX_1 = {ContentFR = "Ouvrir"},
-        UI_EXPLORE_BOX_2 = {ContentFR = "Fouiller"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_EXPLORE_BOX_RLSUPPLY",
-    MaxKey = "UI_Event_RaceLottery_Button_PlaceBet",
-    Loader = function()
-      return {
+        UI_EXPLORE_BOX_2 = {ContentFR = "Fouiller"},
         UI_EXPLORE_BOX_RLSUPPLY = {
           ContentFR = "Obtenir du ravitaillement"
         },
         UI_EXPLORE_KEY = {
           ContentFR = "Il vous faut une clé pour ouvrir ce coffre !"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_EXPLORE_PETCHEST_TOAST",
+    MaxKey = "UI_Event_ModDrop_Remain",
+    Loader = function()
+      return {
         UI_EXPLORE_PETCHEST_TOAST = {
           ContentFR = "Aidez le petit Géniemon en détresse — brandissez votre arme !"
         },
@@ -71364,12 +71932,22 @@ Allez voir ce qui se passe.]]
         UI_Entrust_Submit = {ContentFR = "Soumettre"},
         UI_Entrust_Submitted = {ContentFR = "Soumis"},
         UI_Entry = {ContentFR = "Bonus"},
+        UI_EquipCraft_ConfirmCraft1 = {ContentFR = "Confirmer"},
+        UI_EquipCraft_ConfirmCraft2 = {ContentFR = "Confirmer"},
+        UI_EquipCraft_ConfirmCraft3 = {ContentFR = "Confirmer"},
+        UI_EquipCraft_ConfirmCraft4 = {ContentFR = "Confirmer"},
+        UI_EquipCraft_ConfirmCraft5 = {ContentFR = "Confirmer"},
+        UI_EquipCraft_ConfirmCraft6 = {ContentFR = "Confirmer"},
+        UI_EquipCraft_ConfirmCraft7 = {ContentFR = "Confirmer"},
         UI_EquipCraft_ConfirmEnhance = {ContentFR = "Confirmer"},
         UI_EquipCraft_EnchantCurrentAffix = {
           ContentFR = "Affixe enchanté actuel"
         },
         UI_EquipCraft_EnchantDesc = {
           ContentFR = "L’enchantement remplace un affixe existant par un nouvel affixe"
+        },
+        UI_EquipCraft_EnchantNoChange = {
+          ContentFR = "Conserver l’affixe actuel (matériaux non remboursés)"
         },
         UI_EquipCraft_EnchantPlaceHolder = {
           ContentFR = "Placez l’équipement à enchanter"
@@ -71386,6 +71964,9 @@ Allez voir ce qui se passe.]]
         UI_EquipCraft_EnchantSelectAffixTitle = {
           ContentFR = "Choisir l’affixe à enchanter"
         },
+        UI_EquipCraft_EnchantSelectTip = {
+          ContentFR = "Un seul affixe peut être remplacé par équipement. Confirmer ?"
+        },
         UI_EquipCraft_EnchantTitle = {
           ContentFR = "Enchantement"
         },
@@ -71396,6 +71977,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Matériaux requis"
         },
         UI_EquipCraft_RecycleConfirm = {ContentFR = "Confirmer"},
+        UI_EquipCraft_RecycleConfirm2 = {ContentFR = "Confirmer"},
         UI_EquipCraft_RecycleDecompose = {
           ContentFR = "Démanteler"
         },
@@ -71409,9 +71991,18 @@ Allez voir ce qui se passe.]]
           ContentFR = "Choisir le mode de recyclage"
         },
         UI_EquipCraft_RecycleSelectedCount = {
-          ContentFR = "Objets sélectionnés"
+          ContentFR = "Objets sélectionnés :"
         },
         UI_EquipCraft_RecycleSell = {ContentFR = "Vendre"},
+        UI_EquipCraft_RecycleSellAutoSelect = {
+          ContentFR = "Tout sélectionner"
+        },
+        UI_EquipCraft_RecycleSellAutoSelectTip = {
+          ContentFR = "Sélectionne automatiquement tous les objets non verrouillés de l’inventaire"
+        },
+        UI_EquipCraft_RecycleSellHolder = {
+          ContentFR = "Sélectionnez les objets à recycler"
+        },
         UI_EquipCraft_RecycleTitle = {ContentFR = "Recyclage"},
         UI_EquipCraft_RefineChangeAffixTitle = {
           ContentFR = "Changer l’affixe renforcé"
@@ -71420,7 +72011,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Affixe actuel"
         },
         UI_EquipCraft_RefineDesc = {
-          ContentFR = "Le perfectionnement augmente les attributs de base de l’objet et la valeur de ses affixes"
+          ContentFR = "Le perfectionnement augmente la valeur des affixes de l’objet"
         },
         UI_EquipCraft_RefineFinalDesc = {
           ContentFR = "Perfectionnement final : renforce aléatoirement un affixe existant"
@@ -71444,12 +72035,21 @@ Allez voir ce qui se passe.]]
         UI_EquipCraft_SocketDesc = {
           ContentFR = "Permet d’ajouter des châsses à l’équipement, d’y sertir des gemmes et de retirer les gemmes serties"
         },
+        UI_EquipCraft_SocketDetachConfirm = {
+          ContentFR = "Tout retirer"
+        },
+        UI_EquipCraft_SocketDetachTip = {
+          ContentFR = "Sertissage de gemmes"
+        },
         UI_EquipCraft_SocketInlayAvailable = {
           ContentFR = "Sertissable"
         },
         UI_EquipCraft_SocketInlayConfirm = {ContentFR = "Confirmer"},
         UI_EquipCraft_SocketInlayPlaceHolder = {
           ContentFR = "Placez la gemme à sertir"
+        },
+        UI_EquipCraft_SocketInlayUnavailable = {
+          ContentFR = "Aucune gemme sertie"
         },
         UI_EquipCraft_SocketPlaceHolder = {
           ContentFR = "Placez l’équipement à modifier"
@@ -71488,11 +72088,20 @@ Allez voir ce qui se passe.]]
         UI_EquipCraft_TemperReplace = {
           ContentFR = "Remplacer par : %s"
         },
-        UI_EquipCraft_TemperTabAttack = {ContentFR = "Attaque"},
+        UI_EquipCraft_TemperSelectAffixHint = {
+          ContentFR = "Sélectionnez l’affixe souhaité"
+        },
+        UI_EquipCraft_TemperSelectedAffix = {
+          ContentFR = "Affixe sélectionné"
+        },
+        UI_EquipCraft_TemperTabAttack = {ContentFR = "Offensive"},
         UI_EquipCraft_TemperTabDefense = {ContentFR = "Défense"},
-        UI_EquipCraft_TemperTabGeneral = {ContentFR = "Général"},
-        UI_EquipCraft_TemperTabResource = {ContentFR = "Ressources"},
-        UI_EquipCraft_TemperTabWeapon = {ContentFR = "Arme"},
+        UI_EquipCraft_TemperTabGeneral = {ContentFR = "Technique"},
+        UI_EquipCraft_TemperTabResource = {ContentFR = "Soins"},
+        UI_EquipCraft_TemperTabSupport = {
+          ContentFR = "Partenaire de combat"
+        },
+        UI_EquipCraft_TemperTabWeapon = {ContentFR = "Tactique"},
         UI_EquipCraft_TemperTitle = {ContentFR = "Trempe"},
         UI_EquipCraft_Title = {
           ContentFR = "Coffre / Modification"
@@ -71694,7 +72303,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Event_ModDrop_Remain = {
           ContentFR = "Tentatives restantes aujourd’hui"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Event_ModDrop_Reset",
+    MaxKey = "UI_ExtreactionTreasure_Name_21",
+    Loader = function()
+      return {
         UI_Event_ModDrop_Reset = {
           ContentFR = "Réinitialisation quotidienne des tentatives"
         },
@@ -71739,15 +72356,7 @@ Allez voir ce qui se passe.]]
         UI_Event_RaceLottery_Button_GotoPlaygroundClaimReward = {
           ContentFR = "Réclamer la récompense"
         },
-        UI_Event_RaceLottery_Button_PlaceBet = {ContentFR = "Valider"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Event_RaceLottery_CancelBet",
-    MaxKey = "UI_ExtreactionTreasure_Name_37",
-    Loader = function()
-      return {
+        UI_Event_RaceLottery_Button_PlaceBet = {ContentFR = "Valider"},
         UI_Event_RaceLottery_CancelBet = {ContentFR = "Annuler"},
         UI_Event_RaceLottery_CancelChoice = {ContentFR = "Annuler"},
         UI_Event_RaceLottery_CheckRumor = {
@@ -72236,7 +72845,15 @@ Allez voir ce qui se passe.]]
         },
         UI_ExtreactionTreasure_Name_21 = {
           ContentFR = "Pendentif en jade"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ExtreactionTreasure_Name_22",
+    MaxKey = "UI_GACHA_RULE",
+    Loader = function()
+      return {
         UI_ExtreactionTreasure_Name_22 = {
           ContentFR = "Bracelet en or"
         },
@@ -72287,15 +72904,7 @@ Allez voir ce qui se passe.]]
         },
         UI_ExtreactionTreasure_Name_37 = {
           ContentFR = "Sceptre du dragon assoupi"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ExtreactionTreasure_Name_38",
-    MaxKey = "UI_Gacha_GetItem_Title",
-    Loader = function()
-      return {
+        },
         UI_ExtreactionTreasure_Name_38 = {
           ContentFR = "Gourde des nuages errants"
         },
@@ -72754,7 +73363,15 @@ Allez voir ce qui se passe.]]
           ContentFR = "Évocations restantes aujourd’hui : %d"
         },
         UI_GACHA_RESULT = {ContentFR = "Résultats"},
-        UI_GACHA_RULE = {ContentFR = "Règles"},
+        UI_GACHA_RULE = {ContentFR = "Règles"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_GACHA_SKIP",
+    MaxKey = "UI_GuildNotFound",
+    Loader = function()
+      return {
         UI_GACHA_SKIP = {ContentFR = "Passer"},
         UI_GACHA_TEN = {
           ContentFR = "Évoquer 10 fois"
@@ -72799,15 +73416,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Gacha_GetItem_Title = {
           ContentFR = "Résultats de l’Évocation"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Gacha_Start_Select",
-    MaxKey = "UI_HOME_FORGING",
-    Loader = function()
-      return {
+        },
         UI_Gacha_Start_Select = {
           ContentFR = "Sélectionner un personnage de départ"
         },
@@ -73274,7 +73883,15 @@ Allez voir ce qui se passe.]]
         UI_GuildName_2 = {ContentFR = "Nom"},
         UI_GuildNotFound = {
           ContentFR = "Cette guilde n’existe pas"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_GuildNotFound_2",
+    MaxKey = "UI_HeadFrame_Name_10035",
+    Loader = function()
+      return {
         UI_GuildNotFound_2 = {
           ContentFR = "Aucune guilde correspondante trouvée"
         },
@@ -73319,15 +73936,7 @@ Allez voir ce qui se passe.]]
         },
         UI_HOME_FORGING = {
           ContentFR = "Sanctuaire : Forge de Luno, la forgeronne"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_HUDToast_AutoMelee",
-    MaxKey = "UI_HeadFrame_Name_10052",
-    Loader = function()
-      return {
+        },
         UI_HUDToast_AutoMelee = {
           ContentFR = "Mêlée auto activée"
         },
@@ -73834,7 +74443,15 @@ Allez voir ce qui se passe.]]
         UI_HeadFrame_Name_10033 = {
           ContentFR = "Murmures indicibles – Bleu céleste"
         },
-        UI_HeadFrame_Name_10035 = {ContentFR = "Rose bleue"},
+        UI_HeadFrame_Name_10035 = {ContentFR = "Rose bleue"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_HeadFrame_Name_10036",
+    MaxKey = "UI_Keyboard_Map_OpenTask",
+    Loader = function()
+      return {
         UI_HeadFrame_Name_10036 = {
           ContentFR = "Nettoyage opérationnel"
         },
@@ -73881,15 +74498,7 @@ Allez voir ce qui se passe.]]
         },
         UI_HeadFrame_Name_10052 = {
           ContentFR = "Sucreries à foison – Doré"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_HeadFrame_Name_10053",
-    MaxKey = "UI_Keyboard_SwitchMaster",
-    Loader = function()
-      return {
+        },
         UI_HeadFrame_Name_10053 = {
           ContentFR = "Sucreries à foison – Jade noir"
         },
@@ -73897,13 +74506,13 @@ Allez voir ce qui se passe.]]
           ContentFR = "Faille en spirale"
         },
         UI_HeadFrame_Name_10055 = {
-          ContentFR = "Renard à neuf queues – Ombres fleuries"
+          ContentFR = "Vœux aux astres – Blanc sakura"
         },
         UI_HeadFrame_Name_10056 = {
-          ContentFR = "Renard à neuf queues – Feu follet"
+          ContentFR = "Vœux aux astres – Pourpre profond"
         },
         UI_HeadFrame_Name_10057 = {
-          ContentFR = "Katya – Éclat stellaire"
+          ContentFR = "Empreintes fantasques"
         },
         UI_HeadFrame_None = {
           ContentFR = "Aucun cadre d’avatar disponible"
@@ -74352,7 +74961,15 @@ Allez voir ce qui se passe.]]
         UI_Keyboard_Map_OpenMap = {ContentFR = "Carte"},
         UI_Keyboard_Map_OpenMenu = {ContentFR = "Menu"},
         UI_Keyboard_Map_OpenPlay = {ContentFR = "Missions"},
-        UI_Keyboard_Map_OpenTask = {ContentFR = "Quêtes"},
+        UI_Keyboard_Map_OpenTask = {ContentFR = "Quêtes"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Keyboard_Map_PreAim",
+    MaxKey = "UI_Locked_Des_Chat",
+    Loader = function()
+      return {
         UI_Keyboard_Map_PreAim = {ContentFR = "Visée"},
         UI_Keyboard_Map_QuitChallenge = {
           ContentFR = "Abandonner le défi"
@@ -74391,15 +75008,7 @@ Allez voir ce qui se passe.]]
         UI_Keyboard_Mount_FlyUp = {ContentFR = "Monter"},
         UI_Keyboard_SwitchMaster = {
           ContentFR = "Changer de protagoniste"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Keyboard_TeamInfo",
-    MaxKey = "UI_Locked_Des_IronMode",
-    Loader = function()
-      return {
+        },
         UI_Keyboard_TeamInfo = {
           ContentFR = "Composition d’équipe"
         },
@@ -74567,6 +75176,9 @@ Allez voir ce qui se passe.]]
         },
         UI_LimitedPrizePool_Background17_2 = {
           ContentFR = "Disponible via « Nocturnes du Fleuve de l’Oubli »"
+        },
+        UI_LimitedPrizePool_Background18_1 = {
+          ContentFR = "Disponible via « Vœux aux astres »"
         },
         UI_LimitedPrizePool_BeginCheck = {
           ContentFR = "Une fois la sélection lancée, les récompenses ne pourront plus être modifiées. Confirmer ?"
@@ -74895,7 +75507,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Locked_Des_Chat = {
           ContentFR = "Discussion pas encore disponible"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Locked_Des_Comission",
+    MaxKey = "UI_MECHANISM_10661",
+    Loader = function()
+      return {
         UI_Locked_Des_Comission = {
           ContentFR = "Missions non débloquées"
         },
@@ -74949,15 +75569,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Locked_Des_IronMode = {
           ContentFR = "Les Missions abyssales ne sont pas encore débloquées"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Locked_Des_Mail",
-    MaxKey = "UI_MECHANISM_118006",
-    Loader = function()
-      return {
+        },
         UI_Locked_Des_Mail = {
           ContentFR = "Messagerie non déverrouillée"
         },
@@ -75459,7 +76071,15 @@ Allez voir ce qui se passe.]]
         },
         UI_MECHANISM_10661 = {
           ContentFR = "Cage ruisselante"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_MECHANISM_10662",
+    MaxKey = "UI_ModGuideBook_Show_New",
+    Loader = function()
+      return {
         UI_MECHANISM_10662 = {
           ContentFR = "Ossements de pigeon"
         },
@@ -75509,15 +76129,7 @@ Allez voir ce qui se passe.]]
         UI_MECHANISM_118005 = {
           ContentFR = "Manœuvrer l’embarcation"
         },
-        UI_MECHANISM_118006 = {ContentFR = "Activer"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_MECHANISM_118007",
-    MaxKey = "UI_ModGuideBook_Task_Des_13",
-    Loader = function()
-      return {
+        UI_MECHANISM_118006 = {ContentFR = "Activer"},
         UI_MECHANISM_118007 = {ContentFR = "Activer"},
         UI_MECHANISM_118008 = {
           ContentFR = "Chambre Jishu n° 1"
@@ -76013,7 +76625,15 @@ Allez voir ce qui se passe.]]
         UI_ModGuideBook_Reward_Complete = {ContentFR = "Obtenues"},
         UI_ModGuideBook_Show_New = {
           ContentFR = "Les Sceaux démoniaques suivants ont été révélés"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_ModGuideBook_Task",
+    MaxKey = "UI_NPC_Name_beimei_Sce",
+    Loader = function()
+      return {
         UI_ModGuideBook_Task = {
           ContentFR = "Quêtes de Sceaux démoniaques"
         },
@@ -76067,15 +76687,7 @@ Allez voir ce qui se passe.]]
         },
         UI_ModGuideBook_Task_Des_13 = {
           ContentFR = "Collecter tous les <highlight>Sceaux démoniaques d’arme de mêlée</> suivants"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ModGuideBook_Task_Des_14",
-    MaxKey = "UI_NPC_Name_dufeng_Sce",
-    Loader = function()
-      return {
+        },
         UI_ModGuideBook_Task_Des_14 = {
           ContentFR = "Collecter tous les <highlight>Sceaux démoniaques d’arme à distance</> suivants"
         },
@@ -76517,7 +77129,15 @@ Allez voir ce qui se passe.]]
         UI_NPC_Name_azhou_Sce = {ContentFR = "Zhou"},
         UI_NPC_Name_bailingxi_Sce = {ContentFR = "Bai Lingxi"},
         UI_NPC_Name_baosheng_Sce = {ContentFR = "Bao Sheng"},
-        UI_NPC_Name_beimei_Sce = {ContentFR = "Bei Mei"},
+        UI_NPC_Name_beimei_Sce = {ContentFR = "Bei Mei"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_beishangwuyou_Sce",
+    MaxKey = "UI_NPC_Name_zhuheling_Sce",
+    Loader = function()
+      return {
         UI_NPC_Name_beishangwuyou_Sce = {
           ContentFR = "Wishen triste"
         },
@@ -76545,15 +77165,7 @@ Allez voir ce qui se passe.]]
         },
         UI_NPC_Name_dongxue_Sce = {ContentFR = "Dongxue"},
         UI_NPC_Name_dongye_Sce = {ContentFR = "Dong Ye"},
-        UI_NPC_Name_dufeng_Sce = {ContentFR = "Du Feng"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_NPC_Name_duyue_Sce",
-    MaxKey = "UI_Name_Memory_1001_1001014",
-    Loader = function()
-      return {
+        UI_NPC_Name_dufeng_Sce = {ContentFR = "Du Feng"},
         UI_NPC_Name_duyue_Sce = {ContentFR = "Du Yue"},
         UI_NPC_Name_fangmusheng_Sce = {
           ContentFR = "Fang Musheng"
@@ -76839,7 +77451,15 @@ Allez voir ce qui se passe.]]
         },
         UI_NPC_Name_zhouyuan_Sce = {ContentFR = "Zhou Yuan"},
         UI_NPC_Name_zhugetao_Sce = {ContentFR = "Zhuge Tao"},
-        UI_NPC_Name_zhuheling_Sce = {ContentFR = "Zhu Heling"},
+        UI_NPC_Name_zhuheling_Sce = {ContentFR = "Zhu Heling"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_NPC_Name_zongrui_Sce",
+    MaxKey = "UI_Name_Walnut_151414",
+    Loader = function()
+      return {
         UI_NPC_Name_zongrui_Sce = {ContentFR = "Zong Rui"},
         UI_NUM_NAME = {ContentFR = "Possédés"},
         UI_Name_Gesture_01 = {
@@ -76885,15 +77505,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Name_Memory_1001_1001014 = {
           ContentFR = "Rapport de l’Île du Purgatoire"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Memory_1001_1001015",
-    MaxKey = "UI_Name_Walnut_151452",
-    Loader = function()
-      return {
+        },
         UI_Name_Memory_1001_1001015 = {
           ContentFR = "À la poursuite du tonnerre"
         },
@@ -77399,7 +78011,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Name_Walnut_151414 = {
           ContentFR = "Mandat scellé : Apogée du Typhon · Sérénité"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Name_Walnut_151415",
+    MaxKey = "UI_NestBoss_BoxCost_2",
+    Loader = function()
+      return {
         UI_Name_Walnut_151415 = {
           ContentFR = "Mandat scellé : Apogée du Typhon · Exaltation"
         },
@@ -77453,15 +78073,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Name_Walnut_151452 = {
           ContentFR = "Mandat scellé : Apogée du Typhon · Ténacité"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Name_Walnut_151453",
-    MaxKey = "UI_NextLevelPreview",
-    Loader = function()
-      return {
+        },
         UI_Name_Walnut_151453 = {
           ContentFR = "Mandat scellé : Apogée du Typhon · Poursuite"
         },
@@ -78003,11 +78615,19 @@ Allez voir ce qui se passe.]]
           ContentFR = "Invocation d’un Partenaire de combat"
         },
         UI_NestBoss_BoxCost = {
-          ContentFR = "Coût d’ouverture :{空格}"
+          ContentFR = "Coût :{空格}"
         },
         UI_NestBoss_BoxCost_2 = {
-          ContentFR = "Coût d’ouverture :{空格}"
-        },
+          ContentFR = "Coût :{空格}"
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_NestBoss_Difficulty",
+    MaxKey = "UI_Npc_Name_250049",
+    Loader = function()
+      return {
         UI_NestBoss_Difficulty = {
           ContentFR = "Difficulté : %s"
         },
@@ -78057,15 +78677,7 @@ Allez voir ce qui se passe.]]
         UI_New_Content = {ContentFR = "Nouveau"},
         UI_NextLevelPreview = {
           ContentFR = "Prochain niveau"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Next_Level_Attr",
-    MaxKey = "UI_Npc_Name_260005",
-    Loader = function()
-      return {
+        },
         UI_Next_Level_Attr = {
           ContentFR = "Attributs au niveau suivant"
         },
@@ -78443,7 +79055,15 @@ Allez voir ce qui se passe.]]
           ContentFR = "Manifestant fanatique"
         },
         UI_Npc_Name_250048 = {ContentFR = "Maggie"},
-        UI_Npc_Name_250049 = {ContentFR = "Lorent"},
+        UI_Npc_Name_250049 = {ContentFR = "Lorent"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_250050",
+    MaxKey = "UI_Npc_Name_GotoFort",
+    Loader = function()
+      return {
         UI_Npc_Name_250050 = {
           ContentFR = "Ouvrier en pause"
         },
@@ -78485,15 +79105,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Npc_Name_260005 = {
           ContentFR = "Mamie Rhodes"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_260006",
-    MaxKey = "UI_Npc_Name_James",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_260006 = {
           ContentFR = "Garde impatient"
         },
@@ -78909,7 +79521,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Npc_Name_GotoFort = {
           ContentFR = "Maintenir pour quitter la zone"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_Guanzhong",
+    MaxKey = "UI_Npc_Name_Wuzang",
+    Loader = function()
+      return {
         UI_Npc_Name_Guanzhong = {
           ContentFR = "Spectateurs"
         },
@@ -78951,15 +79571,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Soldat des Griffons"
         },
         UI_Npc_Name_Jack = {ContentFR = "Jack"},
-        UI_Npc_Name_James = {ContentFR = "James"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_Jerry",
-    MaxKey = "UI_Npc_Name_XuanSeBiAn",
-    Loader = function()
-      return {
+        UI_Npc_Name_James = {ContentFR = "James"},
         UI_Npc_Name_Jerry = {ContentFR = "Jerry"},
         UI_Npc_Name_Jianshang = {ContentFR = "Colporteur"},
         UI_Npc_Name_JiaohengGuizu = {
@@ -79397,7 +80009,15 @@ Allez voir ce qui se passe.]]
         UI_Npc_Name_Wuyoushengmen = {ContentFR = "Wishen"},
         UI_Npc_Name_Wuzang = {
           ContentFR = "Sbire au serpent"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Npc_Name_Wuzishibing",
+    MaxKey = "UI_OPTION_MoveLock",
+    Loader = function()
+      return {
         UI_Npc_Name_Wuzishibing = {
           ContentFR = "Soldat prudent"
         },
@@ -79435,15 +80055,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Npc_Name_XuanSeBiAn = {
           ContentFR = "Bi’an obscur"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Npc_Name_XunluoShibing",
-    MaxKey = "UI_OPTION_QualityMode",
-    Loader = function()
-      return {
+        },
         UI_Npc_Name_XunluoShibing = {
           ContentFR = "Soldat en patrouille"
         },
@@ -79893,7 +80505,15 @@ Allez voir ce qui se passe.]]
         },
         UI_OPTION_MoveLock = {
           ContentFR = "Balayer vers le haut pour verrouiller le déplacement"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_OPTION_MoveModel",
+    MaxKey = "UI_Panel_Experience",
+    Loader = function()
+      return {
         UI_OPTION_MoveModel = {
           ContentFR = "Mode du joystick de déplacement"
         },
@@ -79945,15 +80565,7 @@ Allez voir ce qui se passe.]]
         },
         UI_OPTION_QualityMode = {
           ContentFR = "Mode de qualité"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_OPTION_RayTracing",
-    MaxKey = "UI_Party_Parkour_Skill_06",
-    Loader = function()
-      return {
+        },
         UI_OPTION_RayTracing = {
           ContentFR = "Ray tracing"
         },
@@ -80387,7 +80999,15 @@ Allez voir ce qui se passe.]]
         UI_Pan_Push = {ContentFR = "Déplacer"},
         UI_Pan_Survey = {ContentFR = "Pister"},
         UI_Pan_Touch = {ContentFR = "Fouiller"},
-        UI_Panel_Experience = {ContentFR = "EXP"},
+        UI_Panel_Experience = {ContentFR = "EXP"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Panel_LevelName",
+    MaxKey = "UI_PickupExplore1",
+    Loader = function()
+      return {
         UI_Panel_LevelName = {ContentFR = "Niv."},
         UI_Party_Lockedcondition = {
           ContentFR = "Déverrouillé après avoir terminé <Highlight>%s</>"
@@ -80439,15 +81059,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Party_Parkour_Skill_06 = {
           ContentFR = "Rafale d’esquives"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Party_Parkour_Skill_ColdDown",
-    MaxKey = "UI_Play_TreasureHunt_TreasureArchiveLocked",
-    Loader = function()
-      return {
+        },
         UI_Party_Parkour_Skill_ColdDown = {
           ContentFR = "Un seul effet spécial peut être actif à la fois"
         },
@@ -80881,7 +81493,15 @@ Allez voir ce qui se passe.]]
         UI_PhotoEvent_View = {
           ContentFR = "Voir la photo"
         },
-        UI_PickupExplore1 = {ContentFR = "Ramasser"},
+        UI_PickupExplore1 = {ContentFR = "Ramasser"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_PickupExplore2",
+    MaxKey = "UI_PlayerHead_Name_30089",
+    Loader = function()
+      return {
         UI_PickupExplore2 = {ContentFR = "Fouiller"},
         UI_PickupExplore3 = {
           ContentFR = "Ouvrir le coffre suspect"
@@ -80927,15 +81547,7 @@ Allez voir ce qui se passe.]]
         UI_Play_TreasureHunt_TreasureArchive = {ContentFR = "Trésors"},
         UI_Play_TreasureHunt_TreasureArchiveLocked = {
           ContentFR = "Non débloqué"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Play_TreasureHunt_TreasureArchiveProgress",
-    MaxKey = "UI_PlayerHead_Name_30109",
-    Loader = function()
-      return {
+        },
         UI_Play_TreasureHunt_TreasureArchiveProgress = {
           ContentFR = "Progression"
         },
@@ -81156,7 +81768,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Portrait : La vengeresse"
         },
         UI_PlayerHead_Name_10034 = {
-          ContentFR = "Portrait : Katya"
+          ContentFR = "Portrait : Ingénieure fantasque"
         },
         UI_PlayerHead_Name_20001 = {
           ContentFR = "Portrait : La semeuse – Nuit d’été"
@@ -81207,7 +81819,13 @@ Allez voir ce qui se passe.]]
           ContentFR = "Portrait : Chercheuse d’amour – Vœux"
         },
         UI_PlayerHead_Name_20017 = {
-          ContentFR = "Portrait : Katya – Tenue d’apparat"
+          ContentFR = "Portrait : Ingénieure fantasque – Ange"
+        },
+        UI_PlayerHead_Name_20018 = {
+          ContentFR = "Portrait : Apothicaire de Huaxu – Lueur lunaire"
+        },
+        UI_PlayerHead_Name_20019 = {
+          ContentFR = "Portrait : La servante parfaite – Lueur lunaire"
         },
         UI_PlayerHead_Name_30001 = {
           ContentFR = "Hébétude I"
@@ -81465,7 +82083,15 @@ Allez voir ce qui se passe.]]
         },
         UI_PlayerHead_Name_30089 = {
           ContentFR = "Avatar : Rives paisibles – Blanc sakura"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_PlayerHead_Name_30090",
+    MaxKey = "UI_REGIONMAP_NAME_100",
+    Loader = function()
+      return {
         UI_PlayerHead_Name_30090 = {
           ContentFR = "Avatar : Rives paisibles"
         },
@@ -81523,15 +82149,7 @@ Allez voir ce qui se passe.]]
         UI_PlayerHead_Name_30108 = {
           ContentFR = "Poisson stupéfait"
         },
-        UI_PlayerHead_Name_30109 = {ContentFR = "Le Cri"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_PlayerHead_Name_30110",
-    MaxKey = "UI_REGION_NAME_1043",
-    Loader = function()
-      return {
+        UI_PlayerHead_Name_30109 = {ContentFR = "Le Cri"},
         UI_PlayerHead_Name_30110 = {
           ContentFR = "Dominer monts et fleuves – Pourpre profond"
         },
@@ -81766,7 +82384,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Portrait : Chasseuse de lumière – Marche nocturne"
         },
         UI_PlayerHead_Name_30192 = {
-          ContentFR = "Regard félin"
+          ContentFR = "Frimousse féline rose"
         },
         UI_PlayerHead_Name_40001 = {
           ContentFR = "Lueur inquiétante – Scintillant"
@@ -82043,7 +82661,15 @@ Allez voir ce qui se passe.]]
         },
         UI_REGIONMAP_NAME_100 = {
           ContentFR = "Île du Purgatoire"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_REGIONMAP_NAME_200",
+    MaxKey = "UI_Return_Forged",
+    Loader = function()
+      return {
         UI_REGIONMAP_NAME_200 = {
           ContentFR = "Monument de la Paix d’Argent"
         },
@@ -82099,15 +82725,7 @@ Allez voir ce qui se passe.]]
         },
         UI_REGION_NAME_1043 = {
           ContentFR = "Faille de l’Oubli"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_REGION_NAME_1044",
-    MaxKey = "UI_ReviewContent_1020",
-    Loader = function()
-      return {
+        },
         UI_REGION_NAME_1044 = {
           ContentFR = "Faille de l’Oubli"
         },
@@ -82565,7 +83183,15 @@ Allez voir ce qui se passe.]]
         UI_Return_Forge_Unfinished = {
           ContentFR = "Matériaux inutilisés restitués"
         },
-        UI_Return_Forged = {ContentFR = "Forgé"},
+        UI_Return_Forged = {ContentFR = "Forgé"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_ReviewContent_1001",
+    MaxKey = "UI_Rouge_TalentSubTitle_RANGE",
+    Loader = function()
+      return {
         UI_ReviewContent_1001 = {
           ContentFR = "Peu après mon arrivée dans les Montagnes d’Arcano, j’ai rencontré Ada et Bernard, deux habitants du village situé au cœur des montagnes. Ils m’ont affirmé que les Montagnes d’Arcano étaient ma terre natale et que mon véritable nom était « Le Chariot » Victor.\nJe n’ai aucun souvenir de cet endroit ni de ma vie en tant que Victor. Pourtant, peut-être que je retrouverai certains souvenirs une fois arrivé au village. Pour l’instant, je vais suivre Ada jusqu’à Arcano, recueillir des informations sur Fulvis et le Catalyseur, puis décider de la suite."
         },
@@ -82625,15 +83251,7 @@ Allez voir ce qui se passe.]]
         },
         UI_ReviewContent_1020 = {
           ContentFR = "Après avoir mis Falsi en sécurité, il est temps de retourner sauver Ada et de mettre fin à ce jeu absurde."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ReviewContent_1021",
-    MaxKey = "UI_Rougelike_Contract_Name",
-    Loader = function()
-      return {
+        },
         UI_ReviewContent_1021 = {
           ContentFR = "Refusant de se soumettre une nouvelle fois, Ada s’est dressée contre Maman Lapin et a choisi un nouveau nom pour elle-même : Eve.\nAprès avoir vaincu Maman Lapin, sauvé Eve et aidé les autres habitants à fuir le Paradis, j’ai aperçu sous le masque de Maman Lapin un visage identique à celui d’Eve...\nMaman Lapin était en réalité la véritable Ada. Et Eve était sa copie."
         },
@@ -82787,6 +83405,9 @@ Allez voir ce qui se passe.]]
         UI_Rift_MaterialRiftName = {
           ContentFR = "Faille d’abondance"
         },
+        UI_Rift_MaterialRiftName_2 = {
+          ContentFR = "Faille d’abondance – Étage %d"
+        },
         UI_Rift_NextAreaUnlock = {
           ContentFR = "Zone suivante débloquée"
         },
@@ -82809,7 +83430,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Aperçu du classement"
         },
         UI_Rift_RankRewardMailTip = {
-          ContentFR = "Les récompenses seront envoyées par courrier"
+          ContentFR = "– Les récompenses seront envoyées par courrier"
         },
         UI_Rift_RankRewardPreviewDesc = {
           ContentFR = "Pour les %s premiers du classement général / les %s premiers du groupe A"
@@ -82819,6 +83440,9 @@ Allez voir ce qui se passe.]]
         },
         UI_Rift_RankRiftName = {
           ContentFR = "Faille de gloire"
+        },
+        UI_Rift_RankRiftName_2 = {
+          ContentFR = "Faille de gloire – Étage %d"
         },
         UI_Rift_RankTitle = {ContentFR = "Classement"},
         UI_Rift_ResetTimeTip = {
@@ -83089,7 +83713,15 @@ Allez voir ce qui se passe.]]
         },
         UI_Rouge_TalentSubTitle_RANGE = {
           ContentFR = "Socle : Bénédiction de justice"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Rouge_Talent_ActiveBtn",
+    MaxKey = "UI_SUBREGION_NAME_100102",
+    Loader = function()
+      return {
         UI_Rouge_Talent_ActiveBtn = {ContentFR = "Éveiller"},
         UI_Rouge_Talent_CHARATK = {
           ContentFR = "Renforcement des compétences"
@@ -83141,15 +83773,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Rougelike_Contract_Name = {
           ContentFR = "Profondeur de l’Abysse"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Rougelike_Contract_Reset",
-    MaxKey = "UI_SUBREGION_NAME_101401",
-    Loader = function()
-      return {
+        },
         UI_Rougelike_Contract_Reset = {
           ContentFR = "Réinitialiser"
         },
@@ -83571,7 +84195,15 @@ Allez voir ce qui se passe.]]
         },
         UI_SUBREGION_NAME_100102 = {
           ContentFR = "Ruines Mystiques – Niveau Intermédiaire"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SUBREGION_NAME_100103",
+    MaxKey = "UI_SecPwd_PopUpContent_SetSucc",
+    Loader = function()
+      return {
         UI_SUBREGION_NAME_100103 = {
           ContentFR = "Ruines Mystiques – Sommet"
         },
@@ -83619,15 +84251,7 @@ Allez voir ce qui se passe.]]
         UI_SUBREGION_NAME_101303 = {ContentFR = "Mine III"},
         UI_SUBREGION_NAME_101304 = {ContentFR = "Mine IV"},
         UI_SUBREGION_NAME_101305 = {ContentFR = "Mine II"},
-        UI_SUBREGION_NAME_101401 = {ContentFR = "???"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_SUBREGION_NAME_101701",
-    MaxKey = "UI_SendGift_GotoMail",
-    Loader = function()
-      return {
+        UI_SUBREGION_NAME_101401 = {ContentFR = "???"},
         UI_SUBREGION_NAME_101701 = {ContentFR = "Réservoir"},
         UI_SUBREGION_NAME_101702 = {
           ContentFR = "Quartier des Conduits"
@@ -83806,10 +84430,85 @@ Allez voir ce qui se passe.]]
         UI_SeasonBag_Craft = {
           ContentFR = "Modification d’équipement"
         },
+        UI_SeasonBag_CraftToast_Limit_PunchAdd = {
+          ContentFR = "Nombre maximal de châsses atteint"
+        },
+        UI_SeasonBag_CraftToast_NoDetachableInlay = {
+          ContentFR = "Aucune gemme à retirer"
+        },
+        UI_SeasonBag_CraftToast_NoEmptySocket = {
+          ContentFR = "Aucune châsse disponible pour le sertissage"
+        },
+        UI_SeasonBag_CraftToast_NotEquip_CannotRecycle = {
+          ContentFR = "Seuls les équipements peuvent être recyclés"
+        },
+        UI_SeasonBag_CraftToast_OldSeason_CannotBreakdown = {
+          ContentFR = "Équipement d’une saison précédente : démantèlement impossible"
+        },
+        UI_SeasonBag_CraftToast_OldSeason_CannotCraft = {
+          ContentFR = "Équipement d’une saison précédente : modification impossible"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Enchant = {
+          ContentFR = "Sélectionnez d’abord l’équipement à enchanter"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Masterwork = {
+          ContentFR = "Sélectionnez d’abord l’équipement à perfectionner"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Recycle = {
+          ContentFR = "Sélectionnez d’abord l’équipement à recycler"
+        },
+        UI_SeasonBag_CraftToast_SelectEquip_Temper = {
+          ContentFR = "Sélectionnez d’abord l’équipement à tremper"
+        },
+        UI_SeasonBag_CraftToast_Select_EnchantAffix = {
+          ContentFR = "Sélectionnez l’affixe à enchanter"
+        },
+        UI_SeasonBag_CraftToast_Select_EnchantCandidate = {
+          ContentFR = "Sélectionnez le résultat souhaité"
+        },
+        UI_SeasonBag_CraftToast_Select_TemperAffix = {
+          ContentFR = "Sélectionnez l’affixe à tremper"
+        },
+        UI_SeasonBag_CraftToast_Success_Breakdown = {
+          ContentFR = "Démantèlement réussi"
+        },
+        UI_SeasonBag_CraftToast_Success_Enchant = {
+          ContentFR = "Enchantement réussi"
+        },
+        UI_SeasonBag_CraftToast_Success_Masterwork = {
+          ContentFR = "Perfectionnement réussi"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchAdd = {
+          ContentFR = "Châsse ajoutée"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchDetach = {
+          ContentFR = "Retrait réussi"
+        },
+        UI_SeasonBag_CraftToast_Success_PunchInlay = {
+          ContentFR = "Sertissage réussi"
+        },
+        UI_SeasonBag_CraftToast_Success_Sell = {
+          ContentFR = "Vente réussie"
+        },
+        UI_SeasonBag_CraftToast_Success_Temper = {
+          ContentFR = "Trempe réussie"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Enchant = {
+          ContentFR = "Cet équipement ne peut pas être enchanté"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Masterwork = {
+          ContentFR = "Cet équipement ne peut pas être perfectionné"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_PunchInlay = {
+          ContentFR = "Cet équipement ne permet pas le sertissage"
+        },
+        UI_SeasonBag_CraftToast_Unsupported_Temper = {
+          ContentFR = "Cet équipement ne peut pas être trempé"
+        },
         UI_SeasonBag_Deposit = {ContentFR = "Déposer"},
         UI_SeasonBag_DungeonRecycle = {ContentFR = "Recycler"},
         UI_SeasonBag_EquipBuff_Empty = {
-          ContentFR = "Aucun équipement"
+          ContentFR = "Aucun bonus d’équipement"
         },
         UI_SeasonBag_Equipping_AssistPartner = {
           ContentFR = "Partenaires de combat"
@@ -83828,10 +84527,13 @@ Allez voir ce qui se passe.]]
           ContentFR = "Matériaux de sertissage"
         },
         UI_SeasonBag_PhantomEquip = {
-          ContentFR = "Équipement transcendant du Partenaire de combat"
+          ContentFR = "Équipement transcendant de partenaire de combat"
         },
         UI_SeasonBag_Power = {
-          ContentFR = "Survivabilité"
+          ContentFR = "Résilience"
+        },
+        UI_SeasonBag_Select = {
+          ContentFR = "Sélectionner"
         },
         UI_SeasonBag_Sort = {ContentFR = "Trier"},
         UI_SeasonBag_Stash = {ContentFR = "Coffre"},
@@ -83845,7 +84547,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Équipement transcendant"
         },
         UI_SeasonBag_TabName_02 = {
-          ContentFR = "Équipement du Partenaire"
+          ContentFR = "Équipement de partenaire"
         },
         UI_SeasonBag_TabName_03 = {ContentFR = "Gemmes"},
         UI_SeasonBag_TabName_04 = {
@@ -83855,13 +84557,13 @@ Allez voir ce qui se passe.]]
           ContentFR = "Stats du personnage"
         },
         UI_SeasonBag_Tab_EquipBuff = {
-          ContentFR = "Stats de l’équipement"
+          ContentFR = "Bonus d’équipement"
         },
         UI_SeasonBag_Tab_EquipGroup01 = {
-          ContentFR = "Partenaire de combat 1"
+          ContentFR = "Groupe d’équipements 1"
         },
         UI_SeasonBag_Tab_EquipGroup02 = {
-          ContentFR = "Partenaire de combat 2"
+          ContentFR = "Groupe d’équipements 2"
         },
         UI_SeasonBag_TakeAll = {
           ContentFR = "Tout récupérer"
@@ -83882,7 +84584,7 @@ Allez voir ce qui se passe.]]
           ContentFR = "Objet en favori : action impossible"
         },
         UI_SeasonBag_Tip_InvalidTarget = {
-          ContentFR = "Action impossible sur cette cible"
+          ContentFR = "Action impossible ici"
         },
         UI_SeasonBag_Tip_LimitReached = {
           ContentFR = "Limite atteinte"
@@ -83896,7 +84598,31 @@ Allez voir ce qui se passe.]]
         UI_SeasonBag_Tip_StashLocked = {
           ContentFR = "Le coffre n’est pas encore débloqué"
         },
+        UI_SeasonBag_Toast_BagFull_01 = {
+          ContentFR = "Limite d’équipements transcendants atteinte"
+        },
+        UI_SeasonBag_Toast_BagFull_02 = {
+          ContentFR = "Limite d’équipements de partenaires atteinte"
+        },
+        UI_SeasonBag_Toast_BagFull_03 = {
+          ContentFR = "Limite de gemmes atteinte"
+        },
+        UI_SeasonBag_Toast_BagFull_04 = {
+          ContentFR = "Limite de consommables atteinte"
+        },
+        UI_SeasonBag_Toast_EmptyBagSort = {
+          ContentFR = "Coffre vide : tri impossible"
+        },
+        UI_SeasonBag_Toast_Sort1 = {
+          ContentFR = "Tri par puissance"
+        },
+        UI_SeasonBag_Toast_Sort2 = {
+          ContentFR = "Tri par rareté"
+        },
         UI_SeasonBag_UnlockStash = {ContentFR = "Débloquer"},
+        UI_SeasonBag_Unselect = {
+          ContentFR = "Désélectionner"
+        },
         UI_SeasonBag_Withdraw = {ContentFR = "Retirer"},
         UI_SeasonExpSource_Dungeon_Des = {
           ContentFR = "Terminez des défis de voyage pour obtenir de l’EXP de transcendance (la valeur indiquée correspond à l’EXP de base <H>sans bonus</>)."
@@ -84015,7 +84741,15 @@ Allez voir ce qui se passe.]]
         },
         UI_SecPwd_PopUpContent_SetSucc = {
           ContentFR = "Mot de passe secondaire activé. Si vous l’oubliez, il ne pourra pas être récupéré automatiquement. Veuillez le conserver précieusement."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SecPwd_PopUpContent_TurnoffConfirm",
+    MaxKey = "UI_SkinPreview_Suit",
+    Loader = function()
+      return {
         UI_SecPwd_PopUpContent_TurnoffConfirm = {
           ContentFR = "Une fois désactivée, la protection par mot de passe secondaire sera supprimée. Si vous l’activez de nouveau plus tard, vous devrez définir un nouveau mot de passe. Confirmez-vous la désactivation ?"
         },
@@ -84163,15 +84897,7 @@ Allez voir ce qui se passe.]]
         },
         UI_SendGift_GotoMail = {
           ContentFR = "Le cadeau a été reçu"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SendGift_MailTitle",
-    MaxKey = "UI_Skin_Des_410201",
-    Loader = function()
-      return {
+        },
         UI_SendGift_MailTitle = {
           ContentFR = "Cadeau d’un ami"
         },
@@ -84539,7 +85265,15 @@ Allez voir ce qui se passe.]]
         },
         UI_SkinPreview_Suit = {
           ContentFR = "Contenu de la tenue"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SkinPreview_WeaponType",
+    MaxKey = "UI_SoloTreasure_GuardTask_AttackWarning",
+    Loader = function()
+      return {
         UI_SkinPreview_WeaponType = {
           ContentFR = "Spécifique aux armes de type %s"
         },
@@ -84688,6 +85422,9 @@ Allez voir ce qui se passe.]]
         UI_Skin_Des_320201 = {
           ContentFR = "La clarté lunaire pour rideau, les ombres fantomatiques pour parure."
         },
+        UI_Skin_Des_3203 = {
+          ContentFR = "Les horloges et engrenages qui ornent la jeune fille gardent la trace du temps qui passe tout en égrenant les secondes jusqu’à la destruction."
+        },
         UI_Skin_Des_320301 = {
           ContentFR = "Transformons le monde en un conte de fées aussi doux que dangereux."
         },
@@ -84705,15 +85442,7 @@ Allez voir ce qui se passe.]]
         },
         UI_Skin_Des_410201 = {
           ContentFR = "Dans l’entrelacs des coupes et des voix, s’écoulent des affrontements muets."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Skin_Des_4103",
-    MaxKey = "UI_SpeakName_RenzhenWeibing",
-    Loader = function()
-      return {
+        },
         UI_Skin_Des_4103 = {
           ContentFR = "Dans sa tenue rouge, sobre et élégante, elle rayonne sur les terres glacées comme un soleil chaleureux, une flamme ou une lueur."
         },
@@ -84896,6 +85625,9 @@ Allez voir ce qui se passe.]]
         },
         UI_Skin_Name_320201 = {
           ContentFR = "Nuit envoûtante — Camilla"
+        },
+        UI_Skin_Name_3203 = {
+          ContentFR = "Tenue de Katya"
         },
         UI_Skin_Name_320301 = {
           ContentFR = "Ange espiègle"
@@ -85119,7 +85851,15 @@ Allez voir ce qui se passe.]]
         },
         UI_SoloTreasure_GuardTask_AttackWarning = {
           ContentFR = "Le conteneur de ressources est attaqué"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SoloTreasure_GuardTask_ContainerName",
+    MaxKey = "UI_TELEPORTPOINT_NAME_104101_12",
+    Loader = function()
+      return {
         UI_SoloTreasure_GuardTask_ContainerName = {ContentFR = "Conteneur"},
         UI_SoloTreasure_GuardTask_LevelText = {
           ContentFR = "Difficulté"
@@ -85275,15 +86015,7 @@ Allez voir ce qui se passe.]]
         },
         UI_SpeakName_RenzhenWeibing = {
           ContentFR = "Garde consciencieux"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SpeakName_Shenminvzi",
-    MaxKey = "UI_TELEPORTPOINT_NAME_SURVIVALMINIPRO_2",
-    Loader = function()
-      return {
+        },
         UI_SpeakName_Shenminvzi = {
           ContentFR = "Mystérieuse jeune femme"
         },
@@ -85675,7 +86407,15 @@ Allez voir ce qui se passe.]]
         },
         UI_TELEPORTPOINT_NAME_104101_12 = {
           ContentFR = "Ravin du Clair-Obscur"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TELEPORTPOINT_NAME_104101_13",
+    MaxKey = "UI_TEMPLE_DES_81702",
+    Loader = function()
+      return {
         UI_TELEPORTPOINT_NAME_104101_13 = {
           ContentFR = "Crête de Liaofeng — Est"
         },
@@ -85845,15 +86585,7 @@ Allez voir ce qui se passe.]]
         },
         UI_TELEPORTPOINT_NAME_SURVIVALMINIPRO_2 = {
           ContentFR = "Écho de l’Oiseau onirique : Précaution (Crête de Liaofeng)"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TELEPORTPOINT_NAME_SURVIVALMINIPRO_3",
-    MaxKey = "UI_TeamCannotJoinTeamNow",
-    Loader = function()
-      return {
+        },
         UI_TELEPORTPOINT_NAME_SURVIVALMINIPRO_3 = {
           ContentFR = "Écho de l’Oiseau onirique : Précaution (Banlieue Ouest)"
         },
@@ -86293,7 +87025,15 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_TEMPLE_DES_81702 = {
           ContentFR = "Plus il y a d’ennemis piégés dans les cages, plus le multiplicateur de score augmente."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TEMPLE_DES_81703",
+    MaxKey = "UI_Ticket_Choose",
+    Loader = function()
+      return {
         UI_TEMPLE_DES_81703 = {
           ContentFR = "Plus il y a d’ennemis piégés dans les cages, plus le multiplicateur de score augmente."
         },
@@ -86453,15 +87193,7 @@ Tirer sur les cibles pour marquer des points.
         UI_TeamCancelRecruit = {ContentFR = "Annuler"},
         UI_TeamCannotJoinTeamNow = {
           ContentFR = "Impossible de rejoindre une équipe pour le moment"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TeamComplete",
-    MaxKey = "UI_Toast_MaxTicketLevel",
-    Loader = function()
-      return {
+        },
         UI_TeamComplete = {ContentFR = "Valider"},
         UI_TeamConfirmCancelRecruit = {
           ContentFR = "Confirmer l’<H>annulation</> du recrutement ?"
@@ -86837,7 +87569,15 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_Ticket_Choose = {
           ContentFR = "Confirmer la sélection"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Ticket_Effect",
+    MaxKey = "UI_WEAPON_DESC_10104",
+    Loader = function()
+      return {
         UI_Ticket_Effect = {
           ContentFR = "Utilise <highlight>1</> <highlight>%s</> pour lancer le défi (chance de butin +<highlight>%d</>%%)"
         },
@@ -86895,7 +87635,7 @@ Tirer sur les cibles pour marquer des points.
           ContentFR = "Détails des stats"
         },
         UI_Title_SeasonBagPhantomAttribute = {
-          ContentFR = "Stats de l’équipement"
+          ContentFR = "Bonus d’équipement des partenaires"
         },
         UI_Title_SeasonExpSource = {
           ContentFR = "Sources d’EXP"
@@ -86993,15 +87733,7 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_Toast_MaxTicketLevel = {
           ContentFR = "Le niveau du Compas a atteint sa limite. Impossible de continuer à l’utiliser"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Toast_ModType_Wrong",
-    MaxKey = "UI_WEAPON_DESC_20502",
-    Loader = function()
-      return {
+        },
         UI_Toast_ModType_Wrong = {
           ContentFR = "Impossible d’équiper. Le type de Sceau démoniaque ne correspond pas à l’emplacement."
         },
@@ -87184,7 +87916,7 @@ Tirer sur les cibles pour marquer des points.
           ContentFR = "Débloqué après avoir terminé la difficulté précédente"
         },
         UI_Unlock_Des_NestBoss = {
-          ContentFR = "Débloquer la difficulté Extrême III pour accéder à la Faille cauchemardesque"
+          ContentFR = "Débloquer la difficulté Normal I pour accéder à la Faille cauchemardesque"
         },
         UI_Unlock_Des_RiftLayers_1 = {
           ContentFR = "Terminer l’étage 5 dans n’importe quelle Faille en spirale"
@@ -87207,14 +87939,68 @@ Tirer sur les cibles pour marquer des points.
         UI_Unlock_Des_RiftLayers_15 = {
           ContentFR = "Terminer l’étage 75 dans n’importe quelle Faille en spirale"
         },
+        UI_Unlock_Des_RiftLayers_16 = {
+          ContentFR = "Terminer l’étage 80 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_18 = {
+          ContentFR = "Terminer l’étage 90 dans n’importe quelle Faille en spirale"
+        },
         UI_Unlock_Des_RiftLayers_2 = {
           ContentFR = "Terminer l’étage 10 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_20 = {
+          ContentFR = "Terminer l’étage 100 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_21 = {
+          ContentFR = "Terminer l’étage 105 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_23 = {
+          ContentFR = "Terminer l’étage 115 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_24 = {
+          ContentFR = "Terminer l’étage 120 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_25 = {
+          ContentFR = "Terminer l’étage 125 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_26 = {
+          ContentFR = "Terminer l’étage 130 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_28 = {
+          ContentFR = "Terminer l’étage 140 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_29 = {
+          ContentFR = "Terminer l’étage 145 dans n’importe quelle Faille en spirale"
         },
         UI_Unlock_Des_RiftLayers_3 = {
           ContentFR = "Terminer l’étage 15 dans n’importe quelle Faille en spirale"
         },
+        UI_Unlock_Des_RiftLayers_30 = {
+          ContentFR = "Terminer l’étage 150 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_31 = {
+          ContentFR = "Terminer l’étage 155 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_32 = {
+          ContentFR = "Terminer l’étage 160 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_34 = {
+          ContentFR = "Terminer l’étage 170 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_35 = {
+          ContentFR = "Terminer l’étage 175 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_36 = {
+          ContentFR = "Terminer l’étage 180 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_38 = {
+          ContentFR = "Terminer l’étage 190 dans n’importe quelle Faille en spirale"
+        },
         UI_Unlock_Des_RiftLayers_4 = {
           ContentFR = "Terminer l’étage 20 dans n’importe quelle Faille en spirale"
+        },
+        UI_Unlock_Des_RiftLayers_40 = {
+          ContentFR = "Terminer l’étage 200 dans n’importe quelle Faille en spirale"
         },
         UI_Unlock_Des_RiftLayers_5 = {
           ContentFR = "Terminer l’étage 25 dans n’importe quelle Faille en spirale"
@@ -87337,7 +88123,15 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_WEAPON_DESC_10104 = {
           ContentFR = "La meilleure défense reste l’attaque... mais n’oublie jamais qu’un repos suffisant en est aussi la clef."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_DESC_10105",
+    MaxKey = "UI_WEAPON_NAME_AutoChess_12",
+    Loader = function()
+      return {
         UI_WEAPON_DESC_10105 = {
           ContentFR = "Je marcherai à tes côtés, vers des horizons lointains, bien au-delà des sables mouvants."
         },
@@ -87565,15 +88359,7 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_WEAPON_DESC_20502 = {
           ContentFR = "Arme des Corvins des Déchus. Écoutez... voici la colère des bannis ! Voici la cloche funèbre qui résonne pour l’Empire !"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WEAPON_DESC_20503",
-    MaxKey = "UI_Walnut_Giveup_Toast",
-    Loader = function()
-      return {
+        },
         UI_WEAPON_DESC_20503 = {
           ContentFR = "Un lance-flammes manié par les chevaliers de l’Ordre Sacré de l’Iris. Sainteté suprême ! Ô feu sacré, descends sur nous ! En ton nom, nous jurons de réduire en cendres toute corruption."
         },
@@ -87931,7 +88717,15 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_WEAPON_NAME_AutoChess_12 = {
           ContentFR = "Rune de trempe"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_NAME_AutoChess_13",
+    MaxKey = "UI_WeaponSkin_Des_3010102",
+    Loader = function()
+      return {
         UI_WEAPON_NAME_AutoChess_13 = {
           ContentFR = "Rune d’enragement"
         },
@@ -88151,15 +88945,7 @@ Tirer sur les cibles pour marquer des points.
         UI_Walnut_Giveup = {ContentFR = "Quitter"},
         UI_Walnut_Giveup_Toast = {
           ContentFR = "%s a quitter le défi"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Walnut_NoReward",
-    MaxKey = "UI_WeaponSkin_Name_3010404",
-    Loader = function()
-      return {
+        },
         UI_Walnut_NoReward = {
           ContentFR = "Impossible d’obtenir la récompense du Mandat scellé"
         },
@@ -88525,7 +89311,15 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_WeaponSkin_Des_3010102 = {
           ContentFR = "Juste avant leur collision, les étoiles s’échangèrent un dernier baiser.\nLeurs murmures brisés se muèrent en traînées de feu — souffle de deux amantes dérivant dans la voie lactée."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponSkin_Des_3010103",
+    MaxKey = "UI_Wiki_MainTab_Civilization",
+    Loader = function()
+      return {
         UI_WeaponSkin_Des_3010103 = {
           ContentFR = "Certaines gloires ne s’obtiennent qu’au prix d’une destruction totale ; certaines vérités ne se révèlent que dans le rugissement des lames-tronçonneuses."
         },
@@ -88634,6 +89428,9 @@ Tirer sur les cibles pour marquer des points.
           ContentFR = "Un trait fait naître l’armure ; un sourire réduit mille armées en cendres."
         },
         UI_WeaponSkin_Des_3011101 = {ContentFR = "Miaou."},
+        UI_WeaponSkin_Des_3011104 = {
+          ContentFR = "Miaou... Boum !"
+        },
         UI_WeaponSkin_Des_3011201 = {
           ContentFR = "Miaou miaou."
         },
@@ -88741,15 +89538,7 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_WeaponSkin_Name_3010404 = {
           ContentFR = "Miaou-mentum"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WeaponSkin_Name_3010405",
-    MaxKey = "UI_teamHallModeD_1",
-    Loader = function()
-      return {
+        },
         UI_WeaponSkin_Name_3010405 = {
           ContentFR = "Vigueur irrésistible – Arme d’hast"
         },
@@ -88882,6 +89671,7 @@ Tirer sur les cibles pour marquer des points.
         UI_WeaponSkin_Name_3011103 = {
           ContentFR = "Le Cri – Pistolet"
         },
+        UI_WeaponSkin_Name_3011104 = {ContentFR = "Dracumiaou"},
         UI_WeaponSkin_Name_3011201 = {
           ContentFR = "Galette de chat n° 2"
         },
@@ -89091,7 +89881,15 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_Wiki_MainTab_Civilization = {
           ContentFR = "Civilisations"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Wiki_MainTab_Customs",
+    MaxKey = "VoiceDes093",
+    Loader = function()
+      return {
         UI_Wiki_MainTab_Customs = {ContentFR = "Nature"},
         UI_Wiki_MainTab_Faction = {ContentFR = "Factions"},
         UI_Wiki_MainTitle = {ContentFR = "Atlasium"},
@@ -89299,15 +90097,7 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_teamHallModeD_1 = {
           ContentFR = "Expédition abyssale"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_teamHallModeD_2",
-    MaxKey = "VoiceDes171",
-    Loader = function()
-      return {
+        },
         UI_teamHallModeD_2 = {
           ContentFR = "Défense abyssale"
         },
@@ -89627,7 +90417,15 @@ Tirer sur les cibles pour marquer des points.
         },
         VoiceDes093 = {
           ContentFR = "À propos de ton identité"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "VoiceDes094",
+    MaxKey = "WikiText_20101405",
+    Loader = function()
+      return {
         VoiceDes094 = {
           ContentFR = "À propos d’Oliver"
         },
@@ -89859,15 +90657,7 @@ Tirer sur les cibles pour marquer des points.
         },
         VoiceDes171 = {
           ContentFR = "À propos de Victor"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "VoiceDes172",
-    MaxKey = "WikiText_20301201",
-    Loader = function()
-      return {
+        },
         VoiceDes172 = {
           ContentFR = "À propos de « Yiou »"
         },
@@ -90191,7 +90981,15 @@ Tirer sur les cibles pour marquer des points.
         },
         WikiText_20101405 = {
           ContentFR = "En réalité, Fulvis n’avait jamais perdu la mémoire. Depuis le début, il se faisait passer pour « Le Fou » Joy, attisant secrètement le conflit entre {nickname2} et le Paradis dans le seul but de s’emparer du Catalyseur lorsque les deux camps seraient affaiblis."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_20101406",
+    MaxKey = "WikiText_40501001",
+    Loader = function()
+      return {
         WikiText_20101406 = {
           ContentFR = "{nickname2} perça finalement à jour la supercherie de Fulvis et échangea discrètement le communicateur de ce dernier, réduisant ainsi son complot à néant. Comprenant qu’il n’avait plus aucune chance de renverser la situation, Fulvis fit exploser son véhicule de combat, transformant les ruines d’Arcano en un véritable océan de flammes, avec l’intention d’entraîner {nickname2} et les autres dans sa mort."
         },
@@ -90425,15 +91223,7 @@ Tirer sur les cibles pour marquer des points.
         },
         WikiText_20301201 = {
           ContentFR = "Maître de Zhiliu, et actuel chef de la Secte de l’Insondable Trésor."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_20301301",
-    MaxKey = "WikiText_40900201",
-    Loader = function()
-      return {
+        },
         WikiText_20301301 = {
           ContentFR = "Récit légendaire très répandu à Haojing, inspiré des exploits de célèbres Vagabonds actifs il y a une dizaine d’années. Les Quatre Vagabonds étaient en réalité cinq personnes : « Purificateur des Mille Montagnes » — Yan Shanting, « Aube aux Flammes Blanches » — Xing Xiangzi, « Hirondelle de la Plaine Apaisée » — Su Muzhe, ainsi que les sœurs Wen, surnommées « Bambou à l’Anneau de Jade »."
         },
@@ -90799,7 +91589,15 @@ Tirer sur les cibles pour marquer des points.
         },
         WikiText_40501001 = {
           ContentFR = "Exécuteurs du système des Neuf Chapitres de Dafeng, d’un rang supérieur à celui des Bi’an. Eux aussi sont issus de la transformation de Descendants draconiques. Par analogie avec le Bi’an, certains chercheurs estiment que les Magistrats de Yingtian correspondent à ce que l’on appelle communément des « Daimons »."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_40501002",
+    MaxKey = "voice_ch_char_Baiheng_vo_topic_04_2",
+    Loader = function()
+      return {
         WikiText_40501002 = {
           ContentFR = "Leur pouvoir provient des Neuf Chapitres de Dafeng. Tant que leur colonne vertébrale n’a pas subi de dommages mortels, les Magistrats de Yingtian peuvent progressivement régénérer leurs blessures en puisant l’énergie de cette loi suprême."
         },
@@ -91033,15 +91831,7 @@ Tirer sur les cibles pour marquer des points.
         },
         WikiText_40900201 = {
           ContentFR = "« Là où il y a des fleurs, il se passe de belles choses. »\nScénario : Aura\n\nAprès avoir été séparé de Berenica et être tombé dans la mer, {nickname} fut sauvé par une Figure mystérieuse vêtue de blanc, qui le conduisit ensuite à Givrelac, une ville du nord d’Hyperborea.\nTout à Givrelac semblait étranger et complexe, traversé de contradictions. Pourtant, la chaleur de l’accueil de Psyche de la Maison d’Hypnos apporta un rare réconfort à cette terre gelée.\nPour survivre et retrouver la trace de Berenica, {nickname} forma avec l’Étranger, un Chasseur de Phoxène, et Snow, une Luno, l’équipe des Vagabonds de la Nuit, obtenant ainsi une nouvelle identité : Chasseur de Phoxène.\nDans le même temps, un complot lié à la Maison d’Hypnos commence à se dévoiler. Toutes les pistes semblent mener vers la lignée maudite des Charons..."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_40900301",
-    MaxKey = "voice_ch_char_Dafu_vo_topic_03_5",
-    Loader = function()
-      return {
+        },
         WikiText_40900301 = {
           ContentFR = "« Prie pour l’enfant sans nom. »\nScénario : Aura / AYIN\n\nDans les profondeurs de la nuit, une créature terrifiante se mit à chasser dans les rues de Givrelac. Afin d’enquêter sur la tragédie connue sous le nom de « Traque aux Charons », les Vagabonds de la Nuit acceptèrent une mission confiée par Rhythm, officier subalterne des Veilleurs.\nL’identité du monstre demeure inconnue, et les indices pointant vers les Déchus, ainsi que l’intervention de la XIIIᵉ Légion, ne font qu’épaissir le mystère.\nAlors que Rhythm et l’équipe se retrouvent dans une impasse, le monstre finit par apparaître lui-même... révélant une vérité aussi tragique qu’effroyable."
         },
@@ -91403,7 +92193,15 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Baiheng_vo_topic_04_2 = {
           ContentFR = "C’est peut-être utopique, mais même sans miracles, la vocation du guérisseur ne change pas. Dire ça alors que je peine à comprendre les ouvrages médicaux..."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Baiheng_vo_topic_04_3",
+    MaxKey = "voice_ch_char_Feina_vo_fail",
+    Loader = function()
+      return {
         voice_ch_char_Baiheng_vo_topic_04_3 = {
           ContentFR = "Pourtant, je suivrai ce chemin, pour les gens, pour le Pavillon de l’Éphémère, et pour moi-même aussi."
         },
@@ -91635,15 +92433,7 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Dafu_vo_topic_03_5 = {
           ContentFR = "J’aimerais juste... que leurs proches puissent les voir apaisés, propres, comme s’ils dormaient. Après une si longue séparation, aucun parent ne devrait revoir le visage de son enfant déformé par la douleur."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Dafu_vo_topic_04_1",
-    MaxKey = "voice_ch_char_Haier_vo_be_hit_heavy_r01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Dafu_vo_topic_04_1 = {
           ContentFR = "Oh, ça va ! Ce n’est pas si dur... Enfin, un peu quand même. Tout ce qui est soins et premiers secours, ça va encore. Mais les tests physiques... je dois avouer que c’est vraiment difficile pour moi."
         },
@@ -91999,7 +92789,15 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Feina_vo_fail = {
           ContentFR = "Je déteste cette fin..."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Feina_vo_gain",
+    MaxKey = "voice_ch_char_Kami_vo_battlestart",
+    Loader = function()
+      return {
         voice_ch_char_Feina_vo_gain = {
           ContentFR = "« Piou piou ! » gazouilla le petit rossignol. Cela signifie : « Bonjour, {性别:Monsieur Licorne blanche ! À partir de maintenant, toi et Fina allez être de bons amis ! »|Mademoiselle Licorne blanche ! À partir de maintenant, toi et Fina allez être de bonnes amies ! »}"
         },
@@ -92231,15 +93029,7 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Haier_vo_be_hit_heavy_r01 = {
           ContentFR = "Misérable !"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Haier_vo_be_hit_heavy_r02",
-    MaxKey = "voice_ch_char_Landi_vo_battleidle",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Haier_vo_be_hit_heavy_r02 = {
           ContentFR = "Tiens bon !"
         },
@@ -92597,7 +93387,15 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Kami_vo_battlestart = {
           ContentFR = "Très bien. Je vais vous montrer... à ma manière, comment ce monde fonctionne vraiment."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Kami_vo_be_hit_heavy_r01",
+    MaxKey = "voice_ch_char_Maer_vo_die_r02",
+    Loader = function()
+      return {
         voice_ch_char_Kami_vo_be_hit_heavy_r01 = {
           ContentFR = "Tu veux la jouer comme ça ?"
         },
@@ -92829,15 +93627,7 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Landi_vo_battleidle = {
           ContentFR = "Si seulement ils savaient aussi bien que moi la valeur du repos."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Landi_vo_battlestart",
-    MaxKey = "voice_ch_char_Nifu_vo_skill02_r01",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Landi_vo_battlestart = {
           ContentFR = "Visons la faille dans leur défense."
         },
@@ -93193,7 +93983,15 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Maer_vo_die_r02 = {
           ContentFR = "Si seulement je pouvais voir Givrelac... une dernière fois..."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Maer_vo_fail",
+    MaxKey = "voice_ch_char_Shuimu_vo_topic_01_1",
+    Loader = function()
+      return {
         voice_ch_char_Maer_vo_fail = {
           ContentFR = "Ce n’est pas grave, l’important c’est de rester en vie !"
         },
@@ -93425,15 +94223,7 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Nifu_vo_skill02_r01 = {
           ContentFR = "Tels les larmes pleines de grâce de la Mère Embla."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Nifu_vo_skill02_r02",
-    MaxKey = "voice_ch_char_SpLise_vo_gain",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Nifu_vo_skill02_r02 = {
           ContentFR = "Toutes les rivières retournent à la Mer du Silence."
         },
@@ -93789,7 +94579,15 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Shuimu_vo_topic_01_1 = {
           ContentFR = "Oui, j’adore la pluie. Dans les romans que j’ai lus, les rencontres amoureuses ont toujours lieu sous la pluie."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Shuimu_vo_topic_01_2",
+    MaxKey = "voice_ch_char_Tuosi_vo_topic_03_1",
+    Loader = function()
+      return {
         voice_ch_char_Shuimu_vo_topic_01_2 = {
           ContentFR = "As-tu déjà observé ceux qui se protègent de la pluie ? Sous l’auvent, ils se croisent, l’humidité exhale un parfum de verdure, et l’amour naît doucement..."
         },
@@ -94019,15 +94817,7 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_SpLise_vo_gain = {
           ContentFR = "Je continuerai à vivre, {nickname}. Pas seulement pour ne pas trahir les dernières volontés de Blues... mais aussi parce que j’ai enfin trouvé une raison d’avancer."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_SpLise_vo_idle",
-    MaxKey = "voice_ch_char_Xibi_vo_topic_04_3",
-    Loader = function()
-      return {
+        },
         voice_ch_char_SpLise_vo_idle = {
           ContentFR = "Mon week-end est enfin libre... Hum. Un vrai jour de repos, pour une fois."
         },
@@ -94387,7 +95177,15 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Tuosi_vo_topic_03_1 = {
           ContentFR = "Merci pour ta bonté, mais mes serments sont accomplis, et mon cœur est désormais vide de désirs."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Tuosi_vo_topic_03_3",
+    MaxKey = "voice_ch_char_Zhangyu_vo_gain",
+    Loader = function()
+      return {
         voice_ch_char_Tuosi_vo_topic_03_3 = {
           ContentFR = "Si jamais tu passes par le Théâtre Galea, s’il te plaît, fais savoir à Madame Violetta que je me suis installé à Aethyrie. Qu’elle ne s’inquiète pas, je vais très bien maintenant."
         },
@@ -94617,15 +95415,7 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Xibi_vo_topic_04_3 = {
           ContentFR = "Évidemment. C’est précisément pour cela que je ne leur montrerai jamais la moindre faiblesse. Sinon, ils se jetteraient sur moi comme des loups à l’odeur du sang."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Xibi_vo_victory",
-    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Xibi_vo_victory = {
           ContentFR = "Ce n’est qu’un détail. Inutile de célébrer."
         },
@@ -94991,7 +95781,15 @@ Oliver : Pff. Encore une pauvre victime.]]
         },
         voice_ch_char_Zhangyu_vo_gain = {
           ContentFR = "Hihihi ! T’as plein de trucs amusants ici ! Mes doigts me démangent... Mais t’en fais pas, Démon Tabethe, la Main Rouge ne vole jamais les gentils. Ou bien... t’es peut-être un super vilain ?"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Zhangyu_vo_idle",
+    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
+    Loader = function()
+      return {
         voice_ch_char_Zhangyu_vo_idle = {
           ContentFR = "Hé ho, laisse-moi me battre avec toi. Je m’ennuie à mourir et mes tentacules ont besoin de s’étirer !"
         },

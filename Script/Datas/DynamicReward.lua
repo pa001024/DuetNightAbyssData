@@ -1234,8 +1234,8 @@ return ReadOnly("DynamicReward", {
       DynamicRewardId = 1024,
       EndTime = LocalTimeProxy(1797886800),
       Index = 459,
-      RewardId = 1301024,
-      RewardView = 1301024,
+      RewardId = 1711024,
+      RewardView = 1711024,
       StartTime = LocalTimeProxy(1796083201)
     },
     [489] = {
@@ -1510,8 +1510,8 @@ return ReadOnly("DynamicReward", {
       DynamicRewardId = 1026,
       EndTime = LocalTimeProxy(1797886800),
       Index = 461,
-      RewardId = 1301026,
-      RewardView = 1301026,
+      RewardId = 1711026,
+      RewardView = 1711026,
       StartTime = LocalTimeProxy(1796083201)
     },
     [491] = {
@@ -3166,8 +3166,8 @@ return ReadOnly("DynamicReward", {
       DynamicRewardId = 1038,
       EndTime = LocalTimeProxy(1797886800),
       Index = 473,
-      RewardId = 1101038,
-      RewardView = 1101038,
+      RewardId = 1711038,
+      RewardView = 1711038,
       StartTime = LocalTimeProxy(1796083201)
     },
     [503] = {

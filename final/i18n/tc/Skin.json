@@ -508,8 +508,8 @@
   },
   {
     "id": 3203,
-    "name": "UI_Skin_Name_3203",
-    "desc": "UI_Skin_Des_3203",
+    "name": "卡嘉的衣飾",
+    "desc": "少女身上的鐘表與齒輪，記錄流逝過往的同時，也在細數著距離毀滅的倒計時。",
     "icon": "T_Head_Kajia",
     "rarity": 5,
     "bust": "T_Bust_Kajia",
@@ -519,7 +519,7 @@
       "HeadSculpture": [
         {
           "id": 10034,
-          "name": "卡嘉的肖像",
+          "name": "狂想工程師的肖像",
           "num": 1
         }
       ],
@@ -1271,7 +1271,7 @@
       "HeadSculpture": [
         {
           "id": 20017,
-          "name": "卡嘉的肖像·盛裝",
+          "name": "狂想工程師的肖像·天使",
           "num": 1
         }
       ]

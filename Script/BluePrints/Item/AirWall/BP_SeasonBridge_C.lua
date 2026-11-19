@@ -2,7 +2,7 @@ require("UnLua")
 local M = Class({
   "BluePrints.Item.BP_CombatItemBase_C"
 })
-local DEFAULT_WALL_HEIGHT = 2000
+local DEFAULT_WALL_HEIGHT = 5000
 local DEFAULT_WALL_THICKNESS = 100
 local DEFAULT_WALL_DOWN_EXTEND = 200
 local AIR_WALL_MATERIAL_PATH = "/Game/Asset/TA/Scene/Materials/AirWall/MI_AirWall_Plane.MI_AirWall_Plane"

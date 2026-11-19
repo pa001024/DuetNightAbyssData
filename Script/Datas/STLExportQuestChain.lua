@@ -26,31 +26,31 @@ T.RT_5 = {
 }
 T.RT_6 = {
   DeliverType = 1,
-  Id = 101901,
+  Id = 103201,
   IsWhite = false,
   StartIndex = 1
 }
 T.RT_7 = {
   DeliverType = 1,
-  Id = 106301,
+  Id = 101901,
   IsWhite = false,
   StartIndex = 1
 }
 T.RT_8 = {
   DeliverType = 1,
-  Id = 106001,
+  Id = 106301,
   IsWhite = false,
   StartIndex = 1
 }
 T.RT_9 = {
   DeliverType = 1,
-  Id = 106101,
+  Id = 106001,
   IsWhite = false,
   StartIndex = 1
 }
 T.RT_10 = {
   DeliverType = 1,
-  Id = 107001,
+  Id = 106101,
   IsWhite = false,
   StartIndex = 1
 }
@@ -58,128 +58,134 @@ T.RT_11 = {
   DeliverType = 1,
   Id = 107001,
   IsWhite = false,
+  StartIndex = 1
+}
+T.RT_12 = {
+  DeliverType = 1,
+  Id = 107001,
+  IsWhite = false,
   StartIndex = 3
 }
-T.RT_12 = {Success = 11021406}
-T.RT_13 = {
+T.RT_13 = {Success = 11021406}
+T.RT_14 = {
   DeliverType = 1,
   Id = 107101,
   IsWhite = false,
   StartIndex = 2
-}
-T.RT_14 = {
-  IsBacktrack = false,
-  IsMultiQuest = false,
-  QuestDeatil = "Content_110221_01",
-  SubRegionId = 0,
-  SuccQuestDeliver = T.RT_11,
-  nextQuestIds = T.RT_2
 }
 T.RT_15 = {
   IsBacktrack = false,
   IsMultiQuest = false,
   QuestDeatil = "Content_110221_01",
   SubRegionId = 0,
+  SuccQuestDeliver = T.RT_12,
   nextQuestIds = T.RT_2
 }
 T.RT_16 = {
+  IsBacktrack = false,
+  IsMultiQuest = false,
+  QuestDeatil = "Content_110221_01",
+  SubRegionId = 0,
+  nextQuestIds = T.RT_2
+}
+T.RT_17 = {
   DeliverType = 1,
   Id = 107101,
   IsWhite = false,
   StartIndex = 3
 }
-T.RT_17 = {
+T.RT_18 = {
   DeliverType = 1,
   Id = 104301,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_18 = {
+T.RT_19 = {
   DeliverType = 1,
   Id = 101105,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_19 = {
+T.RT_20 = {
   DeliverType = 1,
   Id = 101101,
   IsWhite = false,
   StartIndex = 4
 }
-T.RT_20 = {
+T.RT_21 = {
   DeliverType = 1,
   Id = 104501,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_21 = {
+T.RT_22 = {
   DeliverType = 1,
   Id = 104506,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_22 = {
+T.RT_23 = {
   DeliverType = 1,
   Id = 105501,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_23 = {
+T.RT_24 = {
   DeliverType = 1,
   Id = 105601,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_24 = {
+T.RT_25 = {
   DeliverType = 1,
   Id = 105201,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_25 = {
+T.RT_26 = {
   DeliverType = 1,
   Id = 104504,
   IsWhite = false,
   StartIndex = 2
 }
-T.RT_26 = {
+T.RT_27 = {
   DeliverType = 1,
   Id = 105301,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_27 = {
+T.RT_28 = {
   DeliverType = 1,
   Id = 104503,
   IsWhite = false,
   StartIndex = 1
 }
-T.RT_28 = {Success = 20020905}
-T.RT_29 = {
+T.RT_29 = {Success = 20020905}
+T.RT_30 = {
   IsBacktrack = false,
   IsMultiQuest = false,
   QuestDeatil = "Content_200227_1",
   SubRegionId = 101101,
   nextQuestIds = T.RT_2
 }
-T.RT_30 = {
+T.RT_31 = {
   IsBacktrack = false,
   IsMultiQuest = false,
   QuestDeatil = "Content_200236_2",
   SubRegionId = 0,
   nextQuestIds = T.RT_2
 }
-T.RT_31 = {Success = 20040411}
-T.RT_32 = {
+T.RT_32 = {Success = 20040411}
+T.RT_33 = {
   IsBacktrack = false,
   IsMultiQuest = false,
   QuestDeatil = "Content_200404_9",
   SubRegionId = 106301,
   nextQuestId = 20040411,
-  nextQuestIds = T.RT_31
+  nextQuestIds = T.RT_32
 }
-T.RT_33 = {Success = 20040505}
-T.RT_34 = {Success = 20040814}
+T.RT_34 = {Success = 20040505}
+T.RT_35 = {Success = 20040814}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -1622,12 +1628,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "QuestDesc_1003plus20",
         SubRegionId = 0,
-        SuccQuestDeliver = {
-          DeliverType = 1,
-          Id = 103201,
-          IsWhite = false,
-          StartIndex = 1
-        },
+        SuccQuestDeliver = T.RT_6,
         nextQuestIds = T.RT_2
       },
       [10030498] = {
@@ -1745,7 +1746,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "QuestDesc_1003plus21",
         SubRegionId = 101101,
-        SuccQuestDeliver = T.RT_6,
+        SuccQuestDeliver = T.RT_7,
         nextQuestId = 10030511,
         nextQuestIds = {Success = 10030511}
       },
@@ -1844,7 +1845,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_10040108_01",
         SubRegionId = 106001,
-        SuccQuestDeliver = T.RT_7,
+        SuccQuestDeliver = T.RT_8,
         nextQuestId = 10040107,
         nextQuestIds = {Success = 10040107}
       },
@@ -1947,7 +1948,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_10040210_01",
         SubRegionId = 106301,
-        SuccQuestDeliver = T.RT_8,
+        SuccQuestDeliver = T.RT_9,
         nextQuestId = 10040207,
         nextQuestIds = {Success = 10040207}
       },
@@ -1956,7 +1957,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_10040210_01",
         SubRegionId = 106001,
-        SuccQuestDeliver = T.RT_7,
+        SuccQuestDeliver = T.RT_8,
         nextQuestId = 10040205,
         nextQuestIds = {Success = 10040205}
       },
@@ -2133,7 +2134,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_10040401_01",
         SubRegionId = 106001,
-        SuccQuestDeliver = T.RT_9,
+        SuccQuestDeliver = T.RT_10,
         nextQuestId = 10040402,
         nextQuestIds = {Success = 10040402}
       },
@@ -2404,7 +2405,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_10040507_01",
         SubRegionId = 106201,
-        SuccQuestDeliver = T.RT_8,
+        SuccQuestDeliver = T.RT_9,
         nextQuestId = 10040511,
         nextQuestIds = {Success = 10040511}
       },
@@ -2429,7 +2430,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_10040507_01",
         SubRegionId = 106001,
-        SuccQuestDeliver = T.RT_9,
+        SuccQuestDeliver = T.RT_10,
         nextQuestId = 10040509,
         nextQuestIds = {Success = 10040509}
       },
@@ -3010,7 +3011,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110113_4",
         SubRegionId = 102104,
-        SuccQuestDeliver = T.RT_6,
+        SuccQuestDeliver = T.RT_7,
         nextQuestId = 11010909,
         nextQuestIds = {Success = 11010909}
       },
@@ -3060,7 +3061,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110201_01",
         SubRegionId = 210101,
-        SuccQuestDeliver = T.RT_10,
+        SuccQuestDeliver = T.RT_11,
         nextQuestId = 11020102,
         nextQuestIds = {Success = 11020102}
       },
@@ -3219,7 +3220,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110213_2",
         SubRegionId = 107001,
-        SuccQuestDeliver = T.RT_11,
+        SuccQuestDeliver = T.RT_12,
         nextQuestIds = T.RT_2
       }
     },
@@ -3260,9 +3261,9 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110214_8",
         SubRegionId = 0,
-        SuccQuestDeliver = T.RT_11,
+        SuccQuestDeliver = T.RT_12,
         nextQuestId = 11021406,
-        nextQuestIds = T.RT_12
+        nextQuestIds = T.RT_13
       },
       [11021405] = {
         IsBacktrack = false,
@@ -3270,7 +3271,7 @@ return ReadOnly("STLExportQuestChain", {
         QuestDeatil = "Content_110214_8",
         SubRegionId = 0,
         nextQuestId = 11021406,
-        nextQuestIds = T.RT_12
+        nextQuestIds = T.RT_13
       },
       [11021406] = {
         IsBacktrack = false,
@@ -3350,7 +3351,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110221_01",
         SubRegionId = 107001,
-        SuccQuestDeliver = T.RT_13,
+        SuccQuestDeliver = T.RT_14,
         nextQuestId = 11022102,
         nextQuestIds = {Success = 11022102}
       },
@@ -3370,8 +3371,8 @@ return ReadOnly("STLExportQuestChain", {
         nextQuestId = 11022104,
         nextQuestIds = {Distransport = 11022105, Transport = 11022104}
       },
-      [11022104] = T.RT_14,
-      [11022105] = T.RT_15
+      [11022104] = T.RT_15,
+      [11022105] = T.RT_16
     },
     StartQuestId = 11022101
   },
@@ -3428,8 +3429,8 @@ return ReadOnly("STLExportQuestChain", {
         nextQuestId = 11022205,
         nextQuestIds = {Distransport = 11022206, Transport = 11022205}
       },
-      [11022205] = T.RT_14,
-      [11022206] = T.RT_15
+      [11022205] = T.RT_15,
+      [11022206] = T.RT_16
     },
     StartQuestId = 11022201
   },
@@ -3458,7 +3459,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110231_8",
         SubRegionId = 107001,
-        SuccQuestDeliver = T.RT_11,
+        SuccQuestDeliver = T.RT_12,
         nextQuestId = 11023103,
         nextQuestIds = {Success = 11023103}
       },
@@ -3467,7 +3468,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110231_14",
         SubRegionId = 107001,
-        SuccQuestDeliver = T.RT_13,
+        SuccQuestDeliver = T.RT_14,
         nextQuestId = 11023104,
         nextQuestIds = {Success = 11023104}
       },
@@ -3476,7 +3477,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110231_18",
         SubRegionId = 107101,
-        SuccQuestDeliver = T.RT_11,
+        SuccQuestDeliver = T.RT_12,
         nextQuestIds = T.RT_2
       }
     },
@@ -3507,7 +3508,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110232_4",
         SubRegionId = 107601,
-        SuccQuestDeliver = T.RT_16,
+        SuccQuestDeliver = T.RT_17,
         nextQuestId = 11023203,
         nextQuestIds = {Success = 11023203}
       },
@@ -3532,7 +3533,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110232_7",
         SubRegionId = 107101,
-        SuccQuestDeliver = T.RT_10,
+        SuccQuestDeliver = T.RT_11,
         nextQuestId = 11023206,
         nextQuestIds = {Success = 11023206}
       },
@@ -3565,7 +3566,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110233_1",
         SubRegionId = 107701,
-        SuccQuestDeliver = T.RT_16,
+        SuccQuestDeliver = T.RT_17,
         nextQuestId = 11023302,
         nextQuestIds = {Success = 11023302}
       },
@@ -3582,7 +3583,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_110233_3",
         SubRegionId = 107101,
-        SuccQuestDeliver = T.RT_10,
+        SuccQuestDeliver = T.RT_11,
         nextQuestId = 11023304,
         nextQuestIds = {Success = 11023304}
       },
@@ -4347,7 +4348,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120104_15",
         SubRegionId = 104104,
-        SuccQuestDeliver = T.RT_17,
+        SuccQuestDeliver = T.RT_18,
         nextQuestId = 12010416,
         nextQuestIds = {Success = 12010416}
       },
@@ -4814,7 +4815,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120113_3",
         SubRegionId = 101101,
-        SuccQuestDeliver = T.RT_18,
+        SuccQuestDeliver = T.RT_19,
         nextQuestId = 12011305,
         nextQuestIds = {Success = 12011305}
       },
@@ -4881,7 +4882,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120114_3",
         SubRegionId = 101101,
-        SuccQuestDeliver = T.RT_18,
+        SuccQuestDeliver = T.RT_19,
         nextQuestId = 12011404,
         nextQuestIds = {Success = 12011404}
       },
@@ -4890,7 +4891,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120114_4",
         SubRegionId = 101105,
-        SuccQuestDeliver = T.RT_19,
+        SuccQuestDeliver = T.RT_20,
         nextQuestId = 12011405,
         nextQuestIds = {Success = 12011405}
       },
@@ -4947,7 +4948,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120114_11",
         SubRegionId = 101105,
-        SuccQuestDeliver = T.RT_19,
+        SuccQuestDeliver = T.RT_20,
         nextQuestId = 12011415,
         nextQuestIds = {Success = 12011415}
       },
@@ -4982,7 +4983,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120114_11",
         SubRegionId = 101101,
-        SuccQuestDeliver = T.RT_18,
+        SuccQuestDeliver = T.RT_19,
         nextQuestId = 12011412,
         nextQuestIds = {Success = 12011412}
       },
@@ -5015,7 +5016,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120201_1",
         SubRegionId = 105602,
-        SuccQuestDeliver = T.RT_20,
+        SuccQuestDeliver = T.RT_21,
         nextQuestId = 12020102,
         nextQuestIds = {Success = 12020102}
       },
@@ -5214,7 +5215,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120202_8",
         SubRegionId = 105101,
-        SuccQuestDeliver = T.RT_21,
+        SuccQuestDeliver = T.RT_22,
         nextQuestId = 12020210,
         nextQuestIds = {Success = 12020210}
       },
@@ -5245,7 +5246,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120202_12",
         SubRegionId = 104503,
-        SuccQuestDeliver = T.RT_22,
+        SuccQuestDeliver = T.RT_23,
         nextQuestIds = T.RT_2
       },
       [12020213] = {
@@ -5308,7 +5309,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120203_4",
         SubRegionId = 105501,
-        SuccQuestDeliver = T.RT_23,
+        SuccQuestDeliver = T.RT_24,
         nextQuestId = 12020305,
         nextQuestIds = {Success = 12020305}
       },
@@ -5317,7 +5318,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120203_5",
         SubRegionId = 105601,
-        SuccQuestDeliver = T.RT_22,
+        SuccQuestDeliver = T.RT_23,
         nextQuestId = 12020306,
         nextQuestIds = {Success = 12020306}
       },
@@ -5350,7 +5351,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120203_9",
         SubRegionId = 104505,
-        SuccQuestDeliver = T.RT_24,
+        SuccQuestDeliver = T.RT_25,
         nextQuestId = 12020310,
         nextQuestIds = {Success = 12020310}
       },
@@ -5533,7 +5534,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120204_7",
         SubRegionId = 104801,
-        SuccQuestDeliver = T.RT_24,
+        SuccQuestDeliver = T.RT_25,
         nextQuestId = 12020409,
         nextQuestIds = {Success = 12020409}
       },
@@ -5566,7 +5567,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120204_12",
         SubRegionId = 105201,
-        SuccQuestDeliver = T.RT_23,
+        SuccQuestDeliver = T.RT_24,
         nextQuestId = 12020413,
         nextQuestIds = {Success = 12020413}
       },
@@ -5575,7 +5576,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120204_13",
         SubRegionId = 105601,
-        SuccQuestDeliver = T.RT_21,
+        SuccQuestDeliver = T.RT_22,
         nextQuestId = 12020414,
         nextQuestIds = {Success = 12020414}
       },
@@ -5584,7 +5585,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120204_14",
         SubRegionId = 104506,
-        SuccQuestDeliver = T.RT_24,
+        SuccQuestDeliver = T.RT_25,
         nextQuestIds = T.RT_2
       }
     },
@@ -5633,7 +5634,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120205_6",
         SubRegionId = 105201,
-        SuccQuestDeliver = T.RT_25,
+        SuccQuestDeliver = T.RT_26,
         nextQuestId = 12020507,
         nextQuestIds = {Success = 12020507}
       },
@@ -5674,7 +5675,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120205_11",
         SubRegionId = 104504,
-        SuccQuestDeliver = T.RT_23,
+        SuccQuestDeliver = T.RT_24,
         nextQuestId = 12020512,
         nextQuestIds = {Success = 12020512}
       },
@@ -5683,7 +5684,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120205_12",
         SubRegionId = 105601,
-        SuccQuestDeliver = T.RT_26,
+        SuccQuestDeliver = T.RT_27,
         nextQuestId = 12020513,
         nextQuestIds = {Success = 12020513}
       },
@@ -5700,7 +5701,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120205_16",
         SubRegionId = 105301,
-        SuccQuestDeliver = T.RT_27,
+        SuccQuestDeliver = T.RT_28,
         nextQuestId = 12020517,
         nextQuestIds = {Success = 12020517}
       },
@@ -5709,7 +5710,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120205_17",
         SubRegionId = 104503,
-        SuccQuestDeliver = T.RT_25,
+        SuccQuestDeliver = T.RT_26,
         nextQuestIds = T.RT_2
       }
     },
@@ -5726,7 +5727,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120206_1",
         SubRegionId = 104504,
-        SuccQuestDeliver = T.RT_20,
+        SuccQuestDeliver = T.RT_21,
         nextQuestId = 12020602,
         nextQuestIds = {Success = 12020602}
       },
@@ -5791,7 +5792,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120206_11",
         SubRegionId = 104503,
-        SuccQuestDeliver = T.RT_21,
+        SuccQuestDeliver = T.RT_22,
         nextQuestId = 12020612,
         nextQuestIds = {Success = 12020612}
       },
@@ -5800,7 +5801,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120206_12",
         SubRegionId = 104506,
-        SuccQuestDeliver = T.RT_26,
+        SuccQuestDeliver = T.RT_27,
         nextQuestId = 12020613,
         nextQuestIds = {Success = 12020613}
       },
@@ -5825,7 +5826,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120206_15",
         SubRegionId = 105301,
-        SuccQuestDeliver = T.RT_27,
+        SuccQuestDeliver = T.RT_28,
         nextQuestId = 12020617,
         nextQuestIds = {Success = 12020617}
       },
@@ -5834,7 +5835,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120206_17",
         SubRegionId = 104503,
-        SuccQuestDeliver = T.RT_26,
+        SuccQuestDeliver = T.RT_27,
         nextQuestId = 12020619,
         nextQuestIds = {Success = 12020619}
       },
@@ -5903,7 +5904,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120206_26",
         SubRegionId = 104506,
-        SuccQuestDeliver = T.RT_25,
+        SuccQuestDeliver = T.RT_26,
         nextQuestId = 12020627,
         nextQuestIds = {Success = 12020627}
       },
@@ -6080,7 +6081,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content__120304_3",
         SubRegionId = 104503,
-        SuccQuestDeliver = T.RT_24,
+        SuccQuestDeliver = T.RT_25,
         nextQuestIds = T.RT_2
       }
     },
@@ -6209,7 +6210,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content__120307_8",
         SubRegionId = 104503,
-        SuccQuestDeliver = T.RT_21,
+        SuccQuestDeliver = T.RT_22,
         nextQuestId = 12030707,
         nextQuestIds = {Success = 12030707}
       },
@@ -6484,7 +6485,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120801_01",
         SubRegionId = 106301,
-        SuccQuestDeliver = T.RT_8,
+        SuccQuestDeliver = T.RT_9,
         nextQuestId = 12080102,
         nextQuestIds = {Success = 12080102}
       },
@@ -6507,8 +6508,14 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120801_03",
         SubRegionId = 106301,
-        nextQuestId = 12080104,
-        nextQuestIds = {Success = 12080104}
+        SuccQuestDeliver = {
+          DeliverType = 1,
+          Id = 103201,
+          IsWhite = true,
+          StartIndex = 1
+        },
+        nextQuestId = 12080108,
+        nextQuestIds = {Success = 12080108}
       },
       [12080104] = {
         IsBacktrack = false,
@@ -6529,15 +6536,16 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120801_05",
         SubRegionId = 106001,
-        nextQuestId = 12080106,
-        nextQuestIds = {Success = 12080106}
+        SuccQuestDeliver = T.RT_6,
+        nextQuestId = 12080109,
+        nextQuestIds = {Success = 12080109}
       },
       [12080106] = {
         IsBacktrack = false,
         IsMultiQuest = false,
         QuestDeatil = "Content_120801_06",
         SubRegionId = 106001,
-        SuccQuestDeliver = T.RT_9,
+        SuccQuestDeliver = T.RT_10,
         nextQuestId = 12080107,
         nextQuestIds = {Success = 12080107}
       },
@@ -6546,8 +6554,44 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_120801_07",
         SubRegionId = 106101,
-        SuccQuestDeliver = T.RT_8,
+        SuccQuestDeliver = T.RT_9,
         nextQuestIds = T.RT_2
+      },
+      [12080108] = {
+        IsBacktrack = false,
+        IsMultiQuest = false,
+        QuestDeatil = "Content_120801_03",
+        SubRegionId = 103201,
+        SuccQuestDeliver = {
+          DeliverType = 1,
+          Id = 106301,
+          IsWhite = true,
+          StartIndex = 4
+        },
+        nextQuestId = 12080104,
+        nextQuestIds = {Success = 12080104}
+      },
+      [12080109] = {
+        IsBacktrack = false,
+        IsMultiQuest = false,
+        QuestDeatil = "Content_120801_05g",
+        SubRegionId = 103201,
+        SuccQuestDeliver = {
+          DeliverType = 1,
+          Id = 106001,
+          IsWhite = true,
+          StartIndex = 9
+        },
+        nextQuestId = 12080110,
+        nextQuestIds = {Success = 12080110}
+      },
+      [12080110] = {
+        IsBacktrack = false,
+        IsMultiQuest = false,
+        QuestDeatil = "Content_120801_05g",
+        SubRegionId = 106001,
+        nextQuestId = 12080106,
+        nextQuestIds = {Success = 12080106}
       }
     },
     StartQuestId = 12080100
@@ -7275,7 +7319,7 @@ return ReadOnly("STLExportQuestChain", {
         QuestDeatil = "Content_200209_3",
         SubRegionId = 101101,
         nextQuestId = 20020905,
-        nextQuestIds = T.RT_28
+        nextQuestIds = T.RT_29
       },
       [20020904] = {
         IsBacktrack = false,
@@ -7283,7 +7327,7 @@ return ReadOnly("STLExportQuestChain", {
         QuestDeatil = "Content_200209_4",
         SubRegionId = 101101,
         nextQuestId = 20020905,
-        nextQuestIds = T.RT_28
+        nextQuestIds = T.RT_29
       },
       [20020905] = {
         IsBacktrack = false,
@@ -7976,8 +8020,8 @@ return ReadOnly("STLExportQuestChain", {
           ["选项2"] = 20022702
         }
       },
-      [20022702] = T.RT_29,
-      [20022703] = T.RT_29
+      [20022702] = T.RT_30,
+      [20022703] = T.RT_30
     },
     StartQuestId = 20022701
   },
@@ -8340,7 +8384,7 @@ return ReadOnly("STLExportQuestChain", {
         nextQuestId = 20023603,
         nextQuestIds = {Success = 20023603}
       },
-      [20023602] = T.RT_30,
+      [20023602] = T.RT_31,
       [20023603] = {
         IsBacktrack = false,
         IsMultiQuest = true,
@@ -8352,7 +8396,7 @@ return ReadOnly("STLExportQuestChain", {
           ["未合成"] = 20023602
         }
       },
-      [20023604] = T.RT_30
+      [20023604] = T.RT_31
     },
     StartQuestId = 20023601
   },
@@ -9352,7 +9396,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_20031806",
         SubRegionId = 104501,
-        SuccQuestDeliver = T.RT_17,
+        SuccQuestDeliver = T.RT_18,
         nextQuestId = 20031807,
         nextQuestIds = {Success = 20031807}
       },
@@ -9614,7 +9658,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Content_200404_3",
         SubRegionId = 106301,
-        SuccQuestDeliver = T.RT_7,
+        SuccQuestDeliver = T.RT_8,
         nextQuestId = 20040404,
         nextQuestIds = {Success = 20040404}
       },
@@ -9658,8 +9702,8 @@ return ReadOnly("STLExportQuestChain", {
         nextQuestId = 20040409,
         nextQuestIds = {easymode = 20040409, normalmode = 20040410}
       },
-      [20040409] = T.RT_32,
-      [20040410] = T.RT_32,
+      [20040409] = T.RT_33,
+      [20040410] = T.RT_33,
       [20040411] = {
         IsBacktrack = false,
         IsMultiQuest = false,
@@ -9764,7 +9808,7 @@ return ReadOnly("STLExportQuestChain", {
         QuestDeatil = "Content_200405_3",
         SubRegionId = 106301,
         nextQuestId = 20040505,
-        nextQuestIds = T.RT_33
+        nextQuestIds = T.RT_34
       },
       [20040504] = {
         IsBacktrack = false,
@@ -9772,7 +9816,7 @@ return ReadOnly("STLExportQuestChain", {
         QuestDeatil = "Content_200405_4",
         SubRegionId = 106301,
         nextQuestId = 20040505,
-        nextQuestIds = T.RT_33
+        nextQuestIds = T.RT_34
       },
       [20040505] = {
         IsBacktrack = false,
@@ -10002,7 +10046,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_20040801",
         SubRegionId = 106001,
-        SuccQuestDeliver = T.RT_7,
+        SuccQuestDeliver = T.RT_8,
         nextQuestId = 20040802,
         nextQuestIds = {Success = 20040802}
       },
@@ -10087,7 +10131,7 @@ return ReadOnly("STLExportQuestChain", {
         QuestDeatil = "Description_20040812",
         SubRegionId = 106001,
         nextQuestId = 20040814,
-        nextQuestIds = T.RT_34
+        nextQuestIds = T.RT_35
       },
       [20040813] = {
         IsBacktrack = false,
@@ -10095,7 +10139,7 @@ return ReadOnly("STLExportQuestChain", {
         QuestDeatil = "Description_20040813",
         SubRegionId = 106001,
         nextQuestId = 20040814,
-        nextQuestIds = T.RT_34
+        nextQuestIds = T.RT_35
       },
       [20040814] = {
         IsBacktrack = false,
@@ -10110,7 +10154,7 @@ return ReadOnly("STLExportQuestChain", {
         IsMultiQuest = false,
         QuestDeatil = "Description_20040816",
         SubRegionId = 106001,
-        SuccQuestDeliver = T.RT_7,
+        SuccQuestDeliver = T.RT_8,
         nextQuestId = 20040817,
         nextQuestIds = {Success = 20040817}
       },

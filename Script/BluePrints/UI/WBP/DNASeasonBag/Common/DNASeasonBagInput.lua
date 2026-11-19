@@ -44,9 +44,15 @@ function M.PreviewKeyDown(Owner, Geometry, Event)
   end
   local Bag = ResolveBag(Owner)
   if not Bag or IsInputBlocked(Bag) then
+    if Bag and Bag.ClearRecycleAcceptRepeat then
+      Bag:ClearRecycleAcceptRepeat()
+    end
     return nil
   end
   if Bag.IsResourceBarFocused and Bag:IsResourceBarFocused() then
+    if Bag.ClearRecycleAcceptRepeat then
+      Bag:ClearRecycleAcceptRepeat()
+    end
     return nil
   end
   if Bag.HandleBagPreviewKey and Bag:HandleBagPreviewKey(Event) then
@@ -115,6 +121,10 @@ end
 
 function M.KeyUp(Owner, Geometry, Event)
   local Bag = ResolveBag(Owner)
+  local KeyName = UE4.UFormulaFunctionLibrary.Key_GetFName(UE4.UKismetInputLibrary.GetKey(Event))
+  if Bag and KeyName == UIConst.GamePadKey.FaceButtonBottom and Bag.ClearRecycleAcceptRepeat then
+    Bag:ClearRecycleAcceptRepeat()
+  end
   if not Bag or not Bag.ProcessOnKeyUp then
     return UE4.UWidgetBlueprintLibrary.Unhandled()
   end

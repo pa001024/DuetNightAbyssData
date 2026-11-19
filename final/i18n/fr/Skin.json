@@ -508,8 +508,8 @@
   },
   {
     "id": 3203,
-    "name": "UI_Skin_Name_3203",
-    "desc": "UI_Skin_Des_3203",
+    "name": "Tenue de Katya",
+    "desc": "Les horloges et engrenages qui ornent la jeune fille gardent la trace du temps qui passe tout en égrenant les secondes jusqu’à la destruction.",
     "icon": "T_Head_Kajia",
     "rarity": 5,
     "bust": "T_Bust_Kajia",
@@ -519,7 +519,7 @@
       "HeadSculpture": [
         {
           "id": 10034,
-          "name": "Portrait : Katya",
+          "name": "Portrait : Ingénieure fantasque",
           "num": 1
         }
       ],
@@ -1271,7 +1271,7 @@
       "HeadSculpture": [
         {
           "id": 20017,
-          "name": "Portrait : Katya – Tenue d’apparat",
+          "name": "Portrait : Ingénieure fantasque – Ange",
           "num": 1
         }
       ]

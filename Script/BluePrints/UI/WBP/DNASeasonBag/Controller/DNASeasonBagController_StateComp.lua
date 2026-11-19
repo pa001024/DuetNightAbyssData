@@ -1,7 +1,7 @@
 local SeasonBagCommon = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagCommon")
 local SeasonBagCraftModel = require("BluePrints.UI.WBP.DNASeasonBag.Model.DNASeasonBagCraftModel")
 local SeasonBagUI = require("BluePrints.UI.WBP.DNASeasonBag.Common.DNASeasonBagUI")
-local pairs, ipairs, table_sort = pairs, ipairs, table.sort
+local pairs, ipairs = pairs, _ENV.ipairs
 local Component = {}
 local PunchModeOrder = {
   SeasonBagCommon.PunchMode.Add,
@@ -93,16 +93,18 @@ function Component:ResetState()
   self.BagPageIndex, self.StashPageIndex, self.Selection, self.CraftSelection, self.DetailPanel, self.DetailContext = nil, nil, nil, nil, nil, nil
   self.CurrentSortRule = SeasonBagCommon.SortRule.Score
   self.CraftType, self.RecycleMode, self.PunchMode = SeasonBagCommon.CraftType.Sell, SeasonBagCommon.RecycleMode.Breakdown, SeasonBagCommon.PunchMode.Add
-  self.RecycleUids, self.EnchantCandidates, self.PendingRecycleConfirm = {}, nil, nil
+  self.EnchantCandidates, self.PendingRecycleConfirm = nil, nil
+  self.RecycleCounts = {}
   self.SocketIndex, self.InlayItemUid, self.InlayPreviewSocketIndex, self.AffixSlot, self.TemperingPoolId, self.TemperingAffixId = nil, nil, nil, nil, nil, nil
   self.InlayPreviewUids = {}
   self.PendingPunchDetach = nil
 end
 
 function Component:GetState()
-  local Uids, InlayPreviewUids = {}, {}
-  for Index, Uid in ipairs(self.RecycleUids) do
-    Uids[Index] = Uid
+  local InlayPreviewUids = {}
+  local Counts = {}
+  for Uid, Count in pairs(self.RecycleCounts or {}) do
+    Counts[Uid] = Count
   end
   for SocketIndex, ItemUid in pairs(self.InlayPreviewUids or {}) do
     InlayPreviewUids[SocketIndex] = ItemUid
@@ -119,7 +121,7 @@ function Component:GetState()
     CraftType = self.CraftType,
     RecycleMode = self.RecycleMode,
     PunchMode = self.PunchMode,
-    RecycleUids = Uids,
+    RecycleCounts = Counts,
     SocketIndex = self.SocketIndex,
     InlayItemUid = self.InlayItemUid,
     InlayPreviewSocketIndex = self.InlayPreviewSocketIndex,
@@ -210,7 +212,7 @@ function Component:SelectPage(ContainerType, PageIndex)
   local PreviousBagPageIndex, PreviousStashPageIndex = self.BagPageIndex, self.StashPageIndex
   if ContainerType == SeasonBagCommon.ContainerType.Bag then
     if self.BagPageIndex ~= PageIndex and self.LeftPanel == SeasonBagCommon.LeftPanel.Craft and self.CraftType == SeasonBagCommon.CraftType.Sell then
-      self.RecycleUids = {}
+      self.RecycleCounts = {}
     end
     self.BagPageIndex = PageIndex
   elseif ContainerType == SeasonBagCommon.ContainerType.Stash then
@@ -230,7 +232,8 @@ function Component:ClearCraftSelection(bNotify)
   if self:IsEnchantSelectionLocked() then
     return false, SeasonBagCommon.Reason.Busy
   end
-  self.CraftSelection, self.EnchantCandidates, self.RecycleUids = nil, nil, {}
+  self.CraftSelection, self.EnchantCandidates = nil, nil
+  self.RecycleCounts = {}
   self.SocketIndex, self.InlayItemUid, self.InlayPreviewSocketIndex, self.AffixSlot, self.TemperingPoolId, self.TemperingAffixId = nil, nil, nil, nil, nil, nil
   self.InlayPreviewUids = {}
   self.PendingPunchDetach = nil
@@ -359,40 +362,30 @@ function Component:AutoSelectRecycleItems(RecycleMode)
       end)
     end
   end
-  table_sort(Locations, function(Left, Right)
-    if Left.PageIndex ~= Right.PageIndex then
-      return Left.PageIndex < Right.PageIndex
-    end
-    return Left.SlotIndex < Right.SlotIndex
-  end)
   local TargetState = self:GetState()
   TargetState.RecycleMode = RecycleMode
-  local Uids, Seen = {}, {}
-  local PreviousUids, bAddedEquip = {}, false
-  for _, Uid in ipairs(self.RecycleUids or {}) do
-    PreviousUids[Uid] = true
-  end
+  local Counts, bAddedEquip = {}, false
   for _, Location in ipairs(Locations) do
     local Slot = Model:GetSlot(Location.ContainerType, Location.PageIndex, Location.SlotIndex)
-    if Slot.bReady and Slot.bResolved and not Slot.bEmpty and (Slot.bEquip or Slot.bInlay) and Slot.ItemUid == Location.ItemUid and not Seen[Location.ItemUid] then
+    local Count = Slot.bEquip and 1 or Slot.Count
+    if Slot.bReady and Slot.bResolved and not Slot.bEmpty and (Slot.bEquip or Slot.bInlay) and Slot.ItemUid == Location.ItemUid and not Counts[Location.ItemUid] and type(Count) == "number" and Count > 0 and Count == math.floor(Count) then
       local Selection = SeasonBagCraftModel.GetRecycleSelection(Model, Location.ItemUid, self:IsRecycleOnly(), ActiveBagPageIndex)
       if Selection and Selection.ContainerType == Location.ContainerType and Selection.PageIndex == Location.PageIndex and Selection.SlotIndex == Location.SlotIndex and not SeasonBagUI.GetCraftItemDisabledReason(Selection, TargetState) then
-        Seen[Location.ItemUid] = true
-        Uids[#Uids + 1] = Location.ItemUid
-        if Slot.bEquip and not PreviousUids[Location.ItemUid] then
+        Counts[Location.ItemUid] = Count
+        if Slot.bEquip and not self.RecycleCounts[Location.ItemUid] then
           bAddedEquip = true
         end
       end
     end
   end
-  if 0 == #Uids then
+  if next(Counts) == nil then
     if self.RecycleMode ~= RecycleMode then
       self.RecycleMode = RecycleMode
       self:NotifyStateChanged()
     end
     return true
   end
-  self.RecycleMode, self.RecycleUids = RecycleMode, Uids
+  self.RecycleMode, self.RecycleCounts = RecycleMode, Counts
   self:NotifyStateChanged()
   if bAddedEquip then
     self:NotifyEvent(SeasonBagCommon.Event.OnCraftEquipPlaced)
@@ -409,16 +402,16 @@ function Component:SetCraftMode(Field, Value)
     return false
   end
   if "RecycleMode" == Field and Value == SeasonBagCommon.RecycleMode.Breakdown and self.CraftType == SeasonBagCommon.CraftType.Sell then
-    local Model, Uids = self:GetModel(), {}
+    local Model, Counts = self:GetModel(), {}
     local TargetState = self:GetState()
     TargetState.RecycleMode = Value
-    for _, ItemUid in ipairs(self.RecycleUids or {}) do
+    for ItemUid, Count in pairs(self.RecycleCounts) do
       local Selection = SeasonBagCraftModel.GetRecycleSelection(Model, ItemUid, self:IsRecycleOnly(), self.BagPageIndex)
       if Selection and not SeasonBagUI.GetCraftItemDisabledReason(Selection, TargetState) then
-        Uids[#Uids + 1] = ItemUid
+        Counts[ItemUid] = Count
       end
     end
-    self.RecycleUids = Uids
+    self.RecycleCounts = Counts
   end
   self[Field] = Value
   if "PunchMode" == Field then
@@ -545,10 +538,8 @@ function Component:RequestPlaceCraftItem(Source, SocketIndex, TargetItemUid)
     if not Valid then
       return false, Reject
     end
-    for _, Uid in ipairs(self.RecycleUids or {}) do
-      if Uid == Slot.ItemUid then
-        return true
-      end
+    if self.RecycleCounts[Slot.ItemUid] then
+      return true
     end
   elseif self.CraftSelection and self.CraftSelection.ItemUid == Slot.ItemUid then
     return true
@@ -574,6 +565,25 @@ function Component:SelectSlot(ContainerType, PageIndex, SlotIndex, bNotify)
   return true
 end
 
+function Component:ClearRecycleItem(Info)
+  if self.LeftPanel ~= SeasonBagCommon.LeftPanel.Craft or self.CraftType ~= SeasonBagCommon.CraftType.Sell then
+    return false, SeasonBagCommon.Reason.InvalidTarget
+  end
+  if self:GetState().bBusy then
+    return false, SeasonBagCommon.Reason.Busy
+  end
+  if not Info or not self:GetModel():IsSelectionValid(Info) then
+    return false, SeasonBagCommon.Reason.InvalidPosition
+  end
+  local Selection, Reason = SeasonBagCraftModel.GetRecycleSelection(self:GetModel(), Info.ItemUid, self:IsRecycleOnly(), self.BagPageIndex)
+  if not Selection or not Selection.bInlay then
+    return false, Reason or SeasonBagCommon.Reason.InvalidTarget
+  end
+  self.RecycleCounts[Info.ItemUid] = nil
+  self:NotifyEvent(SeasonBagCommon.Event.OnRecycleQuantityChanged, self:GetState(), Info.ItemUid)
+  return true
+end
+
 function Component:ToggleCraftSlot(ContainerType, PageIndex, SlotIndex)
   if self.LeftPanel ~= SeasonBagCommon.LeftPanel.Craft then
     return false, SeasonBagCommon.Reason.InvalidTarget
@@ -582,6 +592,9 @@ function Component:ToggleCraftSlot(ContainerType, PageIndex, SlotIndex)
     return false, SeasonBagCommon.Reason.DungeonRestricted
   end
   if self:IsEnchantSelectionLocked() then
+    return false, SeasonBagCommon.Reason.Busy
+  end
+  if self.CraftType == SeasonBagCommon.CraftType.Sell and self:GetState().bBusy then
     return false, SeasonBagCommon.Reason.Busy
   end
   local Slot = self:GetModel():GetSlot(ContainerType, PageIndex, SlotIndex)
@@ -610,18 +623,25 @@ function Component:ToggleCraftSlot(ContainerType, PageIndex, SlotIndex)
       if not Selection then
         return false, Reason
       end
-      local New, bFound = {}, false
-      for _, Uid in ipairs(self.RecycleUids) do
-        if Uid == Slot.ItemUid then
-          bFound = true
-        else
-          New[#New + 1] = Uid
+      if Slot.bInlay then
+        local MaxCount = Slot.Count
+        if type(MaxCount) ~= "number" or MaxCount < 1 or MaxCount ~= math.floor(MaxCount) then
+          return false, SeasonBagCommon.Reason.DataUnavailable
         end
+        local Count = self.RecycleCounts[Slot.ItemUid] or 0
+        if MaxCount <= Count then
+          return true
+        end
+        self.RecycleCounts[Slot.ItemUid] = Count + 1
+        self:NotifyEvent(SeasonBagCommon.Event.OnRecycleQuantityChanged, self:GetState(), Slot.ItemUid)
+        return true
       end
-      if not bFound then
-        New[#New + 1] = Slot.ItemUid
+      local bFound = self.RecycleCounts[Slot.ItemUid] ~= nil
+      if bFound then
+        self.RecycleCounts[Slot.ItemUid] = nil
+      else
+        self.RecycleCounts[Slot.ItemUid] = 1
       end
-      self.RecycleUids = New
       bAddedEquip = not bFound and Slot.bEquip
     elseif Slot.bEquip then
       if self.CraftSelection and self.CraftSelection.ItemUid == Slot.ItemUid then
@@ -695,6 +715,9 @@ function Component:GetSlotAction(ContainerType, BagTipsType, bSelectTag, bEquip)
     end
     if BagTipsType == SeasonBagCommon.BagTipsType.CraftStash then
       return "Unselect"
+    end
+    if self.CraftType == SeasonBagCommon.CraftType.Sell and false == bEquip and ContainerType == SeasonBagCommon.ContainerType.Bag then
+      return "Select"
     end
     return bSelectTag and "Unselect" or "Select"
   end

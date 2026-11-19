@@ -405,8 +405,10 @@ function M:CreatePlayerActor()
   Params.PrePlayerCapsuleHalfHeight = Player.CapsuleComponent:GetScaledCapsuleHalfHeight()
   if not IsCharActorFirstCreated and self.CurrentCharInfo then
     self:ChangeCharModel(self.CurrentCharInfo, true, nil, true)
+  else
+    local InfoForInit = self.ArmoryPlayer.InfoForInit
+    self.CurrentAppearanceInfo = InfoForInit and InfoForInit.AppearanceSuit
   end
-  self.CurrentAppearanceInfo = self.ArmoryPlayer.InfoForInit and self.ArmoryPlayer.InfoForInit.AppearanceSuit
   
   local function AfterCreated(PlayerActor)
     if not PlayerActor then

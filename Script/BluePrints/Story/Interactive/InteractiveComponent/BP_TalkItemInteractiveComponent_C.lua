@@ -42,10 +42,7 @@ function BP_TalkItemInteractiveComponent_C:IsCanInteractive(PlayerActor)
 end
 
 function BP_TalkItemInteractiveComponent_C:ReceiveEndPlay()
-  local PlayerActor = UE4.UGameplayStatics.GetPlayerCharacter(self, 0)
-  if IsValid(PlayerActor) then
-    self:NotDisplayInteractiveBtn(PlayerActor)
-  end
+  self.Super.ReceiveEndPlay(self)
 end
 
 return BP_TalkItemInteractiveComponent_C

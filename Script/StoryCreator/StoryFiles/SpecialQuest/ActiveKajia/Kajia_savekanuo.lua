@@ -382,8 +382,8 @@ return {
             name = "更新任务目标节点",
             pos = {x = 3240.0046374274543, y = 447.19405421906583},
             propsData = {
-              NewDescription = "Description_120801_04a",
-              NewDetail = "Content_120801_04a",
+              NewDescription = "Description_120801_04c",
+              NewDetail = "Content_120801_04c",
               SubTaskTargetIndex = 0
             }
           },

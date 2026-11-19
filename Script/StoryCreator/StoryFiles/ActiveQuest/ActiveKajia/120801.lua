@@ -15,21 +15,9 @@ return {
       endPort = "In"
     },
     {
-      startStory = "178962753236710896508",
-      startPort = "Success",
-      endStory = "17897013466621720867",
-      endPort = "In"
-    },
-    {
       startStory = "17897013466621720867",
       startPort = "Success",
       endStory = "17897260106138602097",
-      endPort = "In"
-    },
-    {
-      startStory = "17897260106138602097",
-      startPort = "Success",
-      endStory = "178997176908312449",
       endPort = "In"
     },
     {
@@ -54,6 +42,36 @@ return {
       startStory = "17900613841043457354",
       startPort = "Success",
       endStory = "17889439470959163695",
+      endPort = "In"
+    },
+    {
+      startStory = "178962753236710896508",
+      startPort = "Success",
+      endStory = "17949862827963654",
+      endPort = "In"
+    },
+    {
+      startStory = "17949862827963654",
+      startPort = "Success",
+      endStory = "17897013466621720867",
+      endPort = "In"
+    },
+    {
+      startStory = "17897260106138602097",
+      startPort = "Success",
+      endStory = "17949871405593460708",
+      endPort = "In"
+    },
+    {
+      startStory = "17949871405593460708",
+      startPort = "Success",
+      endStory = "17949872709573462631",
+      endPort = "In"
+    },
+    {
+      startStory = "17949872709573462631",
+      startPort = "Success",
+      endStory = "178997176908312449",
       endPort = "In"
     }
   },
@@ -630,7 +648,13 @@ return {
             type = "QuestSuccessNode",
             name = "QuestSuccess",
             pos = {x = 2614.65034965035, y = 245.45454545454547},
-            propsData = {ModeType = 0}
+            propsData = {
+              ModeType = 1,
+              Id = 103201,
+              StartIndex = 1,
+              LoadingId = 0,
+              IsWhite = true
+            }
           },
           ["178962753236710896515"] = {
             key = "178962753236710896515",
@@ -753,7 +777,7 @@ return {
       key = "17897013466621720867",
       type = "StoryNode",
       name = "前往上层车站",
-      pos = {x = 1957.5485601355165, y = 126.36156890357759},
+      pos = {x = 1958.5830428941372, y = 126.36156890357759},
       propsData = {
         QuestId = 12080104,
         QuestDescriptionComment = "",
@@ -978,7 +1002,7 @@ return {
       key = "17897260106138602097",
       type = "StoryNode",
       name = "拯救卡诺",
-      pos = {x = 2323.2682603380567, y = 91.59722368255865},
+      pos = {x = 2245.2682603380567, y = 108.39722368255865},
       propsData = {
         QuestId = 12080105,
         QuestDescriptionComment = "",
@@ -1112,7 +1136,13 @@ return {
             type = "QuestSuccessNode",
             name = "QuestSuccess",
             pos = {x = 2820, y = 128},
-            propsData = {ModeType = 0}
+            propsData = {
+              ModeType = 1,
+              Id = 103201,
+              StartIndex = 1,
+              LoadingId = 0,
+              IsWhite = false
+            }
           },
           ["17897260106138602104"] = {
             key = "17897260106138602104",
@@ -1280,7 +1310,7 @@ return {
       key = "178997176908312449",
       type = "StoryNode",
       name = "哈洛吉精英战斗",
-      pos = {x = 2648.0918143013596, y = 75.13420262006598},
+      pos = {x = 2649.202925412471, y = 76.20563119149455},
       propsData = {
         QuestId = 12080106,
         QuestDescriptionComment = "",
@@ -1848,6 +1878,498 @@ return {
               StaticCreatorId = 142890226,
               GuideType = "M",
               GuidePointName = "Mechanism_Kajia_goto_start_142890226"
+            }
+          }
+        },
+        commentData = {}
+      }
+    },
+    ["17949862827963654"] = {
+      isStoryNode = true,
+      key = "17949862827963654",
+      type = "StoryNode",
+      name = "任务节点",
+      pos = {x = 1782.3675306152563, y = -81.1830997156881},
+      propsData = {
+        QuestId = 12080108,
+        QuestDescriptionComment = "",
+        QuestDescription = "Description_120801_03",
+        QuestDeatil = "Content_120801_03",
+        TaskRegionReName = "",
+        TaskSubRegionReName = "",
+        RecommendLevel = -1,
+        bIsStartQuest = false,
+        bIsEndQuest = false,
+        bIsNotifyGameMode = true,
+        bIsStartChapter = false,
+        bIsEndChapter = false,
+        bIsPlayBlackScreenOnComplete = true,
+        bIsPlayBlackScreenOnFail = false,
+        bIsDynamicEvent = false,
+        ResurgencePoint = "",
+        bUseQuestCoordinate = false,
+        bDeadTriggerQuestFail = false,
+        IsFairyLand = false,
+        SubRegionId = 103201,
+        SubRegionIdList = {},
+        StoryGuideType = "Point",
+        StoryGuidePointName = "movetPoint01",
+        JumpId = 0,
+        IsBacktrack = false
+      },
+      questNodeData = {
+        lineData = {
+          {
+            startQuest = "17949862827963655",
+            startPort = "QuestStart",
+            endQuest = "17949865589796284",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949865589796284",
+            startPort = "Out",
+            endQuest = "17949862827963658",
+            endPort = "Success"
+          }
+        },
+        nodeData = {
+          ["17949862827963655"] = {
+            key = "17949862827963655",
+            type = "QuestStartNode",
+            name = "QuestStart",
+            pos = {x = 800, y = 300},
+            propsData = {ModeType = 0}
+          },
+          ["17949862827963658"] = {
+            key = "17949862827963658",
+            type = "QuestSuccessNode",
+            name = "QuestSuccess",
+            pos = {x = 2800, y = 297.6923076923077},
+            propsData = {
+              ModeType = 1,
+              Id = 106301,
+              StartIndex = 4,
+              LoadingId = 0,
+              IsWhite = true
+            }
+          },
+          ["17949862827963661"] = {
+            key = "17949862827963661",
+            type = "QuestFailNode",
+            name = "QuestFail",
+            pos = {x = 2800, y = 700},
+            propsData = {}
+          },
+          ["17949865589796284"] = {
+            key = "17949865589796284",
+            type = "TalkNode",
+            name = "SQ_Task_12081200",
+            pos = {x = 1586, y = 260},
+            propsData = {
+              IsNpcNode = false,
+              bUseFlowAssetActors = true,
+              FirstDialogueId = 0,
+              FlowAssetPath = "DialogueAsset'/Game/Dialogue/ActiveQuest/ActiveKajia/12081200.12081200'",
+              TalkType = "FixSimpleNew",
+              TalkStageName = "",
+              BlendInTime = 0,
+              BlendOutTime = 0,
+              InType = "FadeIn",
+              OutType = "FadeOut",
+              ShowFadeDetail = false,
+              BlendEaseExp = 2,
+              UseProceduralCamera = false,
+              ProceduralCameraId = 1,
+              HideNpcs = false,
+              HideMonsters = true,
+              bHidePickup = true,
+              bHideSkillCreature = true,
+              HideMechanismsFX = false,
+              ShowSkipButton = true,
+              ShowReviewButton = true,
+              ShowWikiButton = true,
+              SkipToOption = false,
+              DisableNpcOptimization = false,
+              DoNotReceiveCharacterShadow = false,
+              CloseMotionBlur = false,
+              PauseTimeElapse = false,
+              BeginNewTargetPointName = "",
+              EndNewTargetPointName = "",
+              CameraLookAtTartgetPoint = "",
+              RestoreStand = false,
+              PauseNpcBT = true,
+              bLockNpcSpawn = false,
+              OptionType = "normal",
+              bLockHighestLOD = false,
+              FreezeWorldComposition = false,
+              bTravelFullLoadWorldComposition = false,
+              SwitchToMaster = "None",
+              bNpcActionKeepIn = false,
+              bNpcActionKeepOut = false,
+              bForceWaitNavLoaded = false,
+              NormalOptions = {},
+              OverrideFailBlend = false
+            }
+          }
+        },
+        commentData = {}
+      }
+    },
+    ["17949871405593460708"] = {
+      isStoryNode = true,
+      key = "17949871405593460708",
+      type = "StoryNode",
+      name = "任务节点",
+      pos = {x = 2348.243030630619, y = -199.0931762120047},
+      propsData = {
+        QuestId = 12080109,
+        QuestDescriptionComment = "",
+        QuestDescription = "Description_120801_05g",
+        QuestDeatil = "Content_120801_05g",
+        TaskRegionReName = "",
+        TaskSubRegionReName = "",
+        RecommendLevel = -1,
+        bIsStartQuest = false,
+        bIsEndQuest = false,
+        bIsNotifyGameMode = true,
+        bIsStartChapter = false,
+        bIsEndChapter = false,
+        bIsPlayBlackScreenOnComplete = true,
+        bIsPlayBlackScreenOnFail = false,
+        bIsDynamicEvent = false,
+        ResurgencePoint = "",
+        bUseQuestCoordinate = false,
+        bDeadTriggerQuestFail = false,
+        IsFairyLand = false,
+        SubRegionId = 103201,
+        SubRegionIdList = {},
+        StoryGuideType = "Point",
+        StoryGuidePointName = "movetPoint01",
+        JumpId = 0,
+        IsBacktrack = false
+      },
+      questNodeData = {
+        lineData = {
+          {
+            startQuest = "17949871405593460713",
+            startPort = "QuestStart",
+            endQuest = "17949904514573467929",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949904514573467929",
+            startPort = "Out",
+            endQuest = "17949871405593460714",
+            endPort = "Success"
+          }
+        },
+        nodeData = {
+          ["17949871405593460713"] = {
+            key = "17949871405593460713",
+            type = "QuestStartNode",
+            name = "QuestStart",
+            pos = {x = 800, y = 300},
+            propsData = {ModeType = 0}
+          },
+          ["17949871405593460714"] = {
+            key = "17949871405593460714",
+            type = "QuestSuccessNode",
+            name = "QuestSuccess",
+            pos = {x = 2802.1428571428573, y = 297.6923076923077},
+            propsData = {
+              ModeType = 1,
+              Id = 106001,
+              StartIndex = 9,
+              LoadingId = 0,
+              IsWhite = true
+            }
+          },
+          ["17949871405593460715"] = {
+            key = "17949871405593460715",
+            type = "QuestFailNode",
+            name = "QuestFail",
+            pos = {x = 2800, y = 700},
+            propsData = {}
+          },
+          ["17949904514573467929"] = {
+            key = "17949904514573467929",
+            type = "TalkNode",
+            name = "SQ_Task_12081815",
+            pos = {x = 1673.401539636834, y = 313.7159507159507},
+            propsData = {
+              IsNpcNode = false,
+              bUseFlowAssetActors = true,
+              FirstDialogueId = 0,
+              FlowAssetPath = "DialogueAsset'/Game/Dialogue/ActiveQuest/ActiveKajia/12081815.12081815'",
+              TalkType = "FixSimpleNew",
+              TalkStageName = "",
+              BlendInTime = 0,
+              BlendOutTime = 0,
+              InType = "FadeIn",
+              OutType = "FadeOut",
+              ShowFadeDetail = false,
+              BlendEaseExp = 2,
+              UseProceduralCamera = false,
+              ProceduralCameraId = 1,
+              HideNpcs = false,
+              HideMonsters = true,
+              bHidePickup = true,
+              bHideSkillCreature = true,
+              HideMechanismsFX = false,
+              ShowSkipButton = true,
+              ShowReviewButton = true,
+              ShowWikiButton = true,
+              SkipToOption = false,
+              DisableNpcOptimization = false,
+              DoNotReceiveCharacterShadow = false,
+              CloseMotionBlur = false,
+              PauseTimeElapse = false,
+              BeginNewTargetPointName = "",
+              EndNewTargetPointName = "",
+              CameraLookAtTartgetPoint = "",
+              RestoreStand = false,
+              PauseNpcBT = true,
+              bLockNpcSpawn = false,
+              OptionType = "normal",
+              bLockHighestLOD = false,
+              FreezeWorldComposition = false,
+              bTravelFullLoadWorldComposition = false,
+              SwitchToMaster = "None",
+              bNpcActionKeepIn = false,
+              bNpcActionKeepOut = false,
+              bForceWaitNavLoaded = false,
+              NormalOptions = {},
+              OverrideFailBlend = false
+            }
+          }
+        },
+        commentData = {}
+      }
+    },
+    ["17949872709573462631"] = {
+      isStoryNode = true,
+      key = "17949872709573462631",
+      type = "StoryNode",
+      name = "拯救卡诺拆分",
+      pos = {x = 2638.6430306306193, y = -212.2931762120043},
+      propsData = {
+        QuestId = 12080110,
+        QuestDescriptionComment = "",
+        QuestDescription = "Description_120801_05g",
+        QuestDeatil = "Content_120801_05g",
+        TaskRegionReName = "",
+        TaskSubRegionReName = "",
+        RecommendLevel = -1,
+        bIsStartQuest = false,
+        bIsEndQuest = false,
+        bIsNotifyGameMode = true,
+        bIsStartChapter = false,
+        bIsEndChapter = false,
+        bIsPlayBlackScreenOnComplete = true,
+        bIsPlayBlackScreenOnFail = false,
+        bIsDynamicEvent = false,
+        ResurgencePoint = "",
+        bUseQuestCoordinate = false,
+        bDeadTriggerQuestFail = false,
+        IsFairyLand = false,
+        SubRegionId = 106001,
+        SubRegionIdList = {},
+        StoryGuideType = "Mechanism",
+        StoryGuidePointName = "Drop_Kajia_drop_enter12080107_142480755",
+        JumpId = 0,
+        IsBacktrack = false
+      },
+      questNodeData = {
+        lineData = {
+          {
+            startQuest = "17949872709583462639",
+            startPort = "true",
+            endQuest = "17949872709583462640",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949872709583462636",
+            startPort = "QuestStart",
+            endQuest = "17949872709583462639",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949872709583462642",
+            startPort = "Out",
+            endQuest = "17949872709583462641",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949872709583462641",
+            startPort = "Out",
+            endQuest = "17949872709583462643",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949872709583462639",
+            startPort = "false",
+            endQuest = "17949872709583462642",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949872709583462643",
+            startPort = "Out",
+            endQuest = "17949872709583462644",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949872709583462644",
+            startPort = "Success",
+            endQuest = "17949872709583462637",
+            endPort = "Success"
+          },
+          {
+            startQuest = "17949872709583462639",
+            startPort = "true",
+            endQuest = "17949872709583462644",
+            endPort = "In"
+          },
+          {
+            startQuest = "17949872709583462644",
+            startPort = "Fail",
+            endQuest = "17949872709593462649",
+            endPort = "Input"
+          },
+          {
+            startQuest = "17949914189888650969",
+            startPort = "Out",
+            endQuest = "17949872709583462638",
+            endPort = "Fail"
+          },
+          {
+            startQuest = "17949872709593462649",
+            startPort = "Out",
+            endQuest = "17949914189888650969",
+            endPort = "In"
+          }
+        },
+        nodeData = {
+          ["17949872709583462636"] = {
+            key = "17949872709583462636",
+            type = "QuestStartNode",
+            name = "QuestStart",
+            pos = {x = 800, y = 300},
+            propsData = {ModeType = 0}
+          },
+          ["17949872709583462637"] = {
+            key = "17949872709583462637",
+            type = "QuestSuccessNode",
+            name = "QuestSuccess",
+            pos = {x = 2820, y = 125.5},
+            propsData = {ModeType = 0}
+          },
+          ["17949872709583462638"] = {
+            key = "17949872709583462638",
+            type = "QuestFailNode",
+            name = "QuestFail",
+            pos = {x = 3260.6190476190477, y = 456.8571428571429},
+            propsData = {}
+          },
+          ["17949872709583462639"] = {
+            key = "17949872709583462639",
+            type = "ExecuteBlueprintFunctionCheckVarNode",
+            name = "执行变量检测函数",
+            pos = {x = 1125.741091860085, y = 207.05639097744358},
+            propsData = {
+              FunctionName = "Equal",
+              VarName = "kajia_haluojiboss",
+              Duration = 0,
+              VarInfos = {
+                {VarName = "Value", VarValue = "0"}
+              }
+            }
+          },
+          ["17949872709583462640"] = {
+            key = "17949872709583462640",
+            type = "SetVarNode",
+            name = "设置变量值",
+            pos = {x = 1421.8458646616543, y = -100.36073880353054},
+            propsData = {
+              VarName = "kajia_haluojiboss",
+              VarValue = 1
+            }
+          },
+          ["17949872709583462641"] = {
+            key = "17949872709583462641",
+            type = "PickUpNode",
+            name = "拾取物品",
+            pos = {x = 1695.5518853953063, y = 309.11963565330416},
+            propsData = {
+              bActiveEnable = false,
+              StaticCreatorIdList = {},
+              QuestPickupId = -1,
+              UnitId = 12080108,
+              UnitCount = 1,
+              bGuideUIEnable = true,
+              GuideType = "M",
+              GuidePointName = "Drop_Kajia_drop_enter12080107_142480755",
+              IsUseCount = false
+            }
+          },
+          ["17949872709583462642"] = {
+            key = "17949872709583462642",
+            type = "ChangeStaticCreatorNode",
+            name = "生成/销毁节点",
+            pos = {x = 1409.0518853953063, y = 297.41963565330417},
+            propsData = {
+              ActiveEnable = true,
+              EnableBlackScreenSync = false,
+              EnableFadeIn = false,
+              EnableFadeOut = false,
+              NewTargetPointName = "",
+              StaticCreatorIdList = {142480755}
+            }
+          },
+          ["17949872709583462643"] = {
+            key = "17949872709583462643",
+            type = "ChangeStaticCreatorNode",
+            name = "生成/销毁节点",
+            pos = {x = 1974.823313966735, y = 325.39106422473276},
+            propsData = {
+              ActiveEnable = false,
+              EnableBlackScreenSync = false,
+              EnableFadeIn = false,
+              EnableFadeOut = false,
+              NewTargetPointName = "",
+              StaticCreatorIdList = {142480755}
+            }
+          },
+          ["17949872709583462644"] = {
+            key = "17949872709583462644",
+            type = "WaitingSpecialQuestStartAndFinishNode",
+            name = "等待特殊任务开始并完成",
+            pos = {x = 2311.7860845295054, y = 145.0417135753821},
+            propsData = {SpecialConfigId = 12080110, BlackScreenImmediately = true}
+          },
+          ["17949872709593462649"] = {
+            key = "17949872709593462649",
+            type = "SetTimeOfDayNode",
+            name = "设置TOD",
+            pos = {x = 2589.630827829123, y = 350.16666666666663},
+            propsData = {
+              TargetTime = 12,
+              NeedLerp = false,
+              LerpTime = 0,
+              StopTimeElapse = false,
+              RevertToDefaultWeather = false,
+              ForceWeatherType = -1
+            }
+          },
+          ["17949914189888650969"] = {
+            key = "17949914189888650969",
+            type = "SkipRegionNode",
+            name = "跨区域传送设置玩家位置",
+            pos = {x = 2894.368299512442, y = 380.00545449300955},
+            propsData = {
+              ModeType = 1,
+              Id = 106001,
+              StartIndex = 9,
+              IsWhite = false
             }
           }
         },

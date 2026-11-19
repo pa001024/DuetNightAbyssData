@@ -1281,6 +1281,9 @@ return ReadOnly("Skin", {
       }
     },
     Des = "UI_Skin_Des_320301",
+    DisplayPath = "FileMediaSource'/Game/Asset/UIVideo/Gacha/Gacha_GetSkin_Kajia01.Gacha_GetSkin_Kajia01'",
+    GachaResultDisplayPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/Gacha/Video_Gacha_ExclusiveDraw_KaJia01.Video_Gacha_ExclusiveDraw_KaJia01'",
+    GetDisplayType = 1,
     GoShopTypeId = {140601},
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia01.T_Head_Kajia01'",
     LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarKajia01.T_Gacha_AvatarKajia01'",
@@ -1296,7 +1299,9 @@ return ReadOnly("Skin", {
     SkinName = "UI_Skin_Name_320301",
     SkinTag = "Kajia01",
     Sound = "SOUND_ITEM_NORMAL",
-    TimerInterval = T.RT_18
+    TimerInterval = T.RT_18,
+    UIDisplayTime = 12,
+    VideoCover = "Texture2D'/Game/UI/Texture/Dynamic/Image/SkinVideo/T_SkinVideo_Kajia.T_SkinVideo_Kajia'"
   },
   [410101] = {
     CharId = 4101,

@@ -2166,7 +2166,7 @@
     {
       "id": 110003,
       "slot": 1,
-      "name": "UI_DNASeasonEquipName_SP110003",
+      "name": "水霧增壓護額",
       "icon": "T_Season_DG_0104",
       "affixId": 210101
     },
@@ -2194,7 +2194,7 @@
     {
       "id": 120003,
       "slot": 2,
-      "name": "UI_DNASeasonEquipName_SP120003",
+      "name": "星落梯雲戰甲",
       "icon": "T_Season_DG_0204",
       "affixId": 420101
     },
@@ -2208,7 +2208,7 @@
     {
       "id": 140001,
       "slot": 4,
-      "name": "UI_DNASeasonEquipName_SP140001",
+      "name": "爆破天才戰靴",
       "icon": "T_Season_DG_0403",
       "affixId": 320301
     },
@@ -2271,14 +2271,14 @@
     {
       "id": 160003,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160003",
+      "name": "變奏樂章項鍊",
       "icon": "T_Season_DG_0506",
       "affixId": 110201
     },
     {
       "id": 160004,
       "slot": 6,
-      "name": "UI_DNASeasonEquipName_SP160004",
+      "name": "爆破天才項鍊",
       "icon": "T_Season_DG_0505",
       "affixId": 320302
     },
@@ -2362,14 +2362,14 @@
     {
       "id": 210002,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210002",
+      "name": "淨化滌盪護符",
       "icon": "T_Season_DG_0903",
       "affixId": 2014
     },
     {
       "id": 210003,
       "slot": 8,
-      "name": "UI_DNASeasonEquipName_SP210003",
+      "name": "激昂號令護符",
       "icon": "T_Season_DG_0902",
       "affixId": 2015
     }
@@ -2427,7 +2427,7 @@
       "costPriceCount": 50000,
       "maxCount": 10,
       "title": "精鍛",
-      "desc": "精鍛會提升物品的基礎屬性和詞綴數值"
+      "desc": "精鍛會提升物品的詞綴數值"
     },
     {
       "id": 2,
@@ -4174,7 +4174,7 @@
   "affixPools": [
     {
       "id": 201,
-      "name": "攻擊"
+      "name": "進攻"
     },
     {
       "id": 202,
@@ -4182,19 +4182,19 @@
     },
     {
       "id": 203,
-      "name": "武器"
+      "name": "戰術"
     },
     {
       "id": 204,
-      "name": "通用"
+      "name": "技巧"
     },
     {
       "id": 205,
-      "name": "資源"
+      "name": "治癒"
     },
     {
       "id": 211,
-      "name": "UI_EquipCraft_TemperTabSupport"
+      "name": "協戰"
     }
   ],
   "affixLevels": [
@@ -6731,7 +6731,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "戰技技能等級"
     },
     {
       "id": 1039,
@@ -6753,7 +6753,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "終結技技能等級"
     },
     {
       "id": 1040,
@@ -6775,7 +6775,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "被動技能等級"
     },
     {
       "id": 1041,
@@ -6975,7 +6975,7 @@
         {
           "attr": "普通远程攻击",
           "attrConfigKey": "普通远程攻击",
-          "name": "Attr_WeaponATKModifierRate_CRanged_Name",
+          "name": "普通遠端武器攻擊力",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7016,7 +7016,7 @@
         {
           "attr": "普通远程暴击",
           "attrConfigKey": "普通远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_CRanged_Name",
+          "name": "普通遠端武器暴擊率",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7057,7 +7057,7 @@
         {
           "attr": "普通远程暴伤",
           "attrConfigKey": "普通远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_CRanged_Name",
+          "name": "普通遠端武器暴擊傷害",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7098,7 +7098,7 @@
         {
           "attr": "普通远程触发",
           "attrConfigKey": "普通远程触发",
-          "name": "Attr_TriggerProbModifierRate_CRanged_Name",
+          "name": "普通遠端武器觸發概率",
           "addType": "Value",
           "type": "CRanged",
           "isPercent": true
@@ -7303,7 +7303,7 @@
         {
           "attr": "同律远程攻击",
           "attrConfigKey": "同律远程攻击",
-          "name": "Attr_WeaponATKModifierRate_URanged_Name",
+          "name": "同律遠端武器攻擊力",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7344,7 +7344,7 @@
         {
           "attr": "同律远程暴击",
           "attrConfigKey": "同律远程暴击",
-          "name": "Attr_WeaponCRIModifierRate_URanged_Name",
+          "name": "同律遠端武器暴擊率",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7385,7 +7385,7 @@
         {
           "attr": "同律远程暴伤",
           "attrConfigKey": "同律远程暴伤",
-          "name": "Attr_WeaponCRDModifierRate_URanged_Name",
+          "name": "同律遠端武器暴擊傷害",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7426,7 +7426,7 @@
         {
           "attr": "同律远程触发",
           "attrConfigKey": "同律远程触发",
-          "name": "Attr_TriggerProbModifierRate_URanged_Name",
+          "name": "同律遠端武器觸發概率",
           "addType": "Value",
           "type": "URanged",
           "isPercent": true
@@ -7795,7 +7795,6 @@
     {
       "id": 1510,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill1"
@@ -7813,12 +7812,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill01"
+      "desc": "戰技技能等級"
     },
     {
       "id": 1511,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Skill2"
@@ -7836,12 +7834,11 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill02"
+      "desc": "終結技技能等級"
     },
     {
       "id": 1512,
       "plan": 3,
-      "pool": 211,
       "addSkillLevel": {
         "skillTypes": [
           "Passive"
@@ -7859,7 +7856,7 @@
       "maxAffixUpdateFunc": {
         "Add": 1
       },
-      "desc": "EQUIP_Skill03"
+      "desc": "被動技能等級"
     },
     {
       "id": 1513,
@@ -7997,7 +7994,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "螺旋飛躍後，下一次下落攻擊造成的傷害提高500.0%。"
+      "desc": "螺旋飛躍後，下一次下落攻擊造成的傷害提高900.0%。"
     },
     {
       "id": 2002,
@@ -8015,7 +8012,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "每累計消耗50.0點神智，在自身附近掉落1個彈藥包。"
+      "desc": "每累計消耗50.0點神智，在自身附近掉落1個彈藥補給箱。"
     },
     {
       "id": 2004,
@@ -9528,10 +9525,15 @@
     {
       "id": 110201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          110201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>芙羅拉</>的[重奏]大於36層時，每0.5秒獲得1層[交響]；[交響]的傷害效果命中時，如果目標數量少於3，額外獲得9點連擊點數；<H>第一根源</>效果每消耗1層[交響]，改為獲得1層[花刺]。",
+      "desc": "<H>芙羅拉</>的[重奏]大於36層時，每0.5秒獲得1層[交響]；[交響]的傷害效果命中時，如果目標數量少於3，額外獲得9點連擊點數；<H>第一根源</>效果變化為每消耗1層[交響]，獲得1層[花刺]。",
       "charIds": [
         1102
       ]
@@ -9539,8 +9541,13 @@
     {
       "id": 150201,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150203
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>妮弗爾夫人</>[啼鳴交織]觸發的[月獵]和[日食]效果可以被霧海安魂提升，且每次觸發[啼鳴交織]有60%概率增加1次[送葬]狀態下釋放[月獵]或[日食]的次數並使[送葬]持續時間延長0.5s。",
       "charIds": [
@@ -9550,8 +9557,13 @@
     {
       "id": 150202,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>妮弗爾夫人</>釋放[日食]後不會切換至[月獵]。",
       "charIds": [
@@ -9561,8 +9573,13 @@
     {
       "id": 150203,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          150201
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>妮弗爾夫人</>[月獵]的傷害提升150.0%，且釋放[月獵]後不會切換至[日食]。",
       "charIds": [
@@ -9584,13 +9601,19 @@
     {
       "id": 180101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180101,
+          180112
+        ]
+      },
       "activateSkills": {
         "180101": 180112
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "\n<H>菲娜</>的[「在一個暖和的午後」]效果變化：消耗相等於遠端武器[最大彈藥量]的10.0%的彈夾彈藥（上限5發），對前方範圍內的敵人造成[消耗量×34.0%]光屬性傷害，視為遠端武器傷害，使此次技能造成的傷害提高3.0%（獨立），最多疊加10次。\n隨後[夜鶯]留在原地，每0.5秒重複上述效果，長按釋放此技能或彈夾內剩餘彈藥為0時結束。",
+      "desc": "\n<H>菲娜</>的[「在一個暖和的午後」]效果變化：消耗相等於遠端武器[最大彈藥量]的10.0%的彈夾彈藥（上限5發），對前方範圍內的敵人造成[消耗量×34.0%]光屬性傷害，視為遠端武器傷害，並使此次技能造成的傷害提高3.0%（獨立），最多疊加10次。\n隨後[夜鶯]留在原地，每0.5秒重複上述效果，長按釋放此技能或彈夾內剩餘彈藥為0時結束並重置傷害提高效果。",
       "charIds": [
         1801
       ]
@@ -9598,13 +9621,19 @@
     {
       "id": 180102,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          180102,
+          180123
+        ]
+      },
       "activateSkills": {
         "180102": 180123
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>菲娜</>的[喧鬧下午茶]效果強化：[夜鶯][獵犬][獨角獸][蝴蝶]同時出場，為自身和隊友附加4種對應屬性的追加傷害（單一增益），每2.0秒對領域內敵人造成267.0%對應屬性傷害各1次，視為遠端武器傷害，並觸發1次[「故事還沒有結束」]（需解鎖）。領域持續期間，受到傷害時不會產生僵直，取消領域切換及[「在一個暖和的午後」]的變化效果。",
+      "desc": "<H>菲娜</>的[喧鬧下午茶]效果強化：[夜鶯][獵犬][獨角獸][蝴蝶]同時出場，為自身和隊友附加4種對應屬性的20.0%追加傷害（單一增益），每2.0秒對領域內敵人造成267.0%對應屬性傷害各1次，視為遠端武器傷害，並觸發1次[「故事還沒有結束」]（需解鎖）。領域持續期間，受到傷害時不會產生僵直，取消領域切換及[「在一個暖和的午後」]的變化效果。",
       "charIds": [
         1801
       ]
@@ -9612,10 +9641,15 @@
     {
       "id": 210101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          210101
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>麗蓓卡</>的[海月水母]每次攻擊命中時，有30.0%概率對本次命中的目標額外造成一次12000.0%的召喚物傷害。",
+      "desc": "<H>麗蓓卡</>的[海月水母]每次攻擊時，有30.0%概率額外對範圍內敵人造成一次水屬性傷害，傷害倍率為12000.0%。",
       "charIds": [
         2101
       ]
@@ -9623,8 +9657,13 @@
     {
       "id": 240101,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>扶疏</>[九針治未]提供的技能威力提高移除上限。",
       "charIds": [
@@ -9634,8 +9673,13 @@
     {
       "id": 240102,
       "plan": 4,
-      "minValue": 1,
-      "maxValue": 1,
+      "addSkillLevel": {
+        "skillIds": [
+          240102
+        ]
+      },
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>扶疏</>釋放[形與神俱]不再為其他隊友附加[九針治未]，轉而獲得全屬性穿透，數值為自身技能威力的3.4%。",
       "charIds": [
@@ -9656,9 +9700,14 @@
     {
       "id": 310201,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310202
+        ]
+      },
       "passiveEffectId": 310211,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>希爾妲</>的[高溫清掃]不再命令[清掃機]在自身周圍持續旋轉並發射[高溫祛污焰束]，轉而使[清掃機]自動射擊間隔變為0.2，傷害倍率為903.6%。",
       "charIds": [
@@ -9668,9 +9717,14 @@
     {
       "id": 310202,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          310203
+        ]
+      },
       "passiveEffectId": 310212,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>希爾妲</>[優雅怒意]持續期間，造成的傷害提高200.0%，遠端武器彈夾清空時自動裝填。",
       "charIds": [
@@ -9680,13 +9734,19 @@
     {
       "id": 320301,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320302,
+          320312
+        ]
+      },
       "activateSkills": {
         "320302": 320312
       },
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>卡嘉</>的[貓貓頭出擊！]效果變化：不再生成小型[貓貓頭炮台]且不再提供增益效果，轉而使卡嘉自身操控[貓貓頭炮台]進行攻擊。卡嘉操控下的[速射模式]、[貫穿模式]、[轟炸模式]相對小型[貓貓頭炮台]原本傷害倍率分別提高261.9%、338.4%、422.7%。",
+      "desc": "<H>卡嘉</>的[貓貓頭出擊！]效果變化：不再持續消耗[毀滅靈感]，不再生成小型[貓貓頭炮台]且不再提供增益效果，轉而使卡嘉自身操控[貓貓頭炮台]進行攻擊。卡嘉操控下的[速射模式]、[貫穿模式]、[轟炸模式]相對小型[貓貓頭炮台]原本傷害倍率分別提高261.9%、338.4%、422.7%。",
       "charIds": [
         3203
       ]
@@ -9694,9 +9754,14 @@
     {
       "id": 320302,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          320303
+        ]
+      },
       "passiveEffectId": 320311,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>卡嘉</>的[貓貓頭炮台]效果強化：[毀滅靈感]大於300.0時，[貓貓頭炮台]造成傷害時，消耗目標1.0層[火屬性紊亂]對其追加1次500.0%火屬性充盈傷害。",
       "charIds": [
@@ -9706,9 +9771,14 @@
     {
       "id": 420101,
       "plan": 4,
+      "addSkillLevel": {
+        "skillIds": [
+          420101
+        ]
+      },
       "passiveEffectId": 420111,
-      "minValue": 1,
-      "maxValue": 1,
+      "minValue": 10,
+      "maxValue": 10,
       "totalValueLevel": 1,
       "desc": "<H>煜明</>釋放[疑星落]及[星河寥落]時，需消耗24點神智，並在釋放後回到空中，視為釋放了1次[玉山崩]。\n連擊等級S釋放[星河寥落]時，造成的傷害無視目標100.0%防禦，並消耗所有連擊點數。",
       "charIds": [

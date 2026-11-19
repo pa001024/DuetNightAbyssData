@@ -3453,16 +3453,16 @@
   },
   {
     "id": 21021,
-    "name": "UI_Accessory_Name_21021",
-    "desc": "UI_Accessory_Desc_21021",
+    "name": "邪魅軌跡",
+    "desc": "在敵人的心頭，刻入自己的軌跡。",
     "icon": "T_Fashion_Fx58",
     "rarity": 5,
     "unlock": "通過稜鏡兌換獲得"
   },
   {
     "id": 21022,
-    "name": "UI_Accessory_Name_21022",
-    "desc": "UI_Accessory_Desc_21022",
+    "name": "聖潔軌跡·涅白",
+    "desc": "身後灑落的星塵與飛羽，是信仰播散人間時留下的餘燼。",
     "icon": "T_Fashion_Fx60",
     "rarity": 5,
     "unlock": "通過稜鏡兌換獲得"

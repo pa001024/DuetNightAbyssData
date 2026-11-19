@@ -35,8 +35,18 @@ function M:BindControls()
   end
 end
 
-function M:RefreshContent(View, State)
-  M.Super.RefreshContent(self, View, State)
+function M:RefreshContent(View, State, bQuantityOnly)
+  if bQuantityOnly then
+    local Confirm = SeasonBagUI.Get(self, "Btn_Confirm")
+    if IsValid(Confirm) and Confirm.ForbidBtn and self.bQuantityCanSubmit ~= View.bCanSubmit then
+      Confirm:ForbidBtn(not View.bCanSubmit)
+    end
+    SeasonBagUI.SetText(SeasonBagUI.Get(self, "Text_Tip"), View.Reason)
+    SeasonBagUI.Switch(SeasonBagUI.Get(self, "WS_Button"), #View.Items > 0 and Confirm or SeasonBagUI.Get(self, "Hint"))
+  else
+    M.Super.RefreshContent(self, View, State)
+  end
+  self.bQuantityCanSubmit = View.bCanSubmit
   SeasonBagUI.SetText(SeasonBagUI.Get(self, "Text_Num"), View.Count)
   local Type_1 = SeasonBagUI.Get(self, "Type_1")
   local Type_2 = SeasonBagUI.Get(self, "Type_2")
@@ -49,6 +59,15 @@ function M:RefreshContent(View, State)
   local bHasSelectedItems = (View.Count or 0) > 0
   SeasonBagUI.Show(SeasonBagUI.Get(self, "SubContent"), bHasSelectedItems)
   SeasonBagUI.Show(SeasonBagUI.Get(self, "Btn_AutoSelect"), not bHasSelectedItems)
+end
+
+function M:RefreshQuantity(State)
+  local bWasSelected = self.CurrentView and (self.CurrentView.Count or 0) > 0
+  self.CurrentState, self.CurrentView = State, SeasonBagController:GetModel():GetCraftView(State)
+  self:RefreshContent(self.CurrentView, State, true)
+  if bWasSelected ~= ((self.CurrentView.Count or 0) > 0) then
+    self:RefreshGamepadView()
+  end
 end
 
 function M:GetMaterialList()
@@ -82,7 +101,7 @@ function M:OnAutoSelect()
       self:ConfirmAutoSelect(RecycleMode)
     end
   }
-  return UIManager(self):ShowCommonPopupUI(100456, Params, self) ~= nil
+  return self:ShowCommonPopupUI(100456, Params, self) ~= nil
 end
 
 function M:ConfirmAutoSelect(RecycleMode)
@@ -168,7 +187,7 @@ function M:OnRefreshGamepadView(CurInputType)
   end
   local bMaterialFocus = self:IsGamepadFocusMaterial()
   local State = self.CurrentState or SeasonBagController:GetState()
-  local bCanClear = #(State and State.RecycleUids or {}) > 0
+  local bCanClear = next(State and State.RecycleCounts or {}) ~= nil
   local Action = self.bRecycleLongPressAction
   if not (bGamepad and ("Clear" ~= Action or bCanClear)) or "AutoSelect" == Action and bCanClear then
     self:OnRecycleLongPressCancel()
@@ -182,6 +201,9 @@ function M:OnRefreshPCView(CurInputType)
 end
 
 function M:OnClearShortPress()
+  if self.OwnerPanel and self.OwnerPanel.ClearFocusedRecycleInlay and self.OwnerPanel:ClearFocusedRecycleInlay() then
+    return UE4.UWidgetBlueprintLibrary.Handled(), true
+  end
   if self.OwnerPanel and self.OwnerPanel.ToggleFocusedFavorite then
     self.OwnerPanel:ToggleFocusedFavorite()
   end
@@ -190,7 +212,7 @@ end
 
 function M:OnRecycleLongPressStart()
   local State = SeasonBagController:GetState()
-  local bCanClear = #(State and State.RecycleUids or {}) > 0
+  local bCanClear = next(State and State.RecycleCounts or {}) ~= nil
   local Action = bCanClear and "Clear" or "AutoSelect"
   local Button = SeasonBagUI.Get(self, bCanClear and "Controller_Clear" or "Btn_AutoSelect")
   if not (Button and Button.IsVisible) or not Button:IsVisible() then
@@ -229,7 +251,7 @@ end
 function M:OnRecycleLongPressEnd()
   local Action = self.bRecycleLongPressAction
   local State = SeasonBagController:GetState()
-  local bHasSelectedItems = #(State and State.RecycleUids or {}) > 0
+  local bHasSelectedItems = next(State and State.RecycleCounts or {}) ~= nil
   self:OnRecycleLongPressCancel()
   if "Clear" == Action and bHasSelectedItems then
     self:OnClear()

@@ -475,7 +475,7 @@
   {
     "id": 102006,
     "name": "Into Slumber",
-    "desc": "Collect Transcendence Gear in this brand-new event mode to expand your squad's build options.\n*Transcendence Gear effects only apply in this event mode. All Transcendence Gear will disappear when the event ends.",
+    "desc": "Collect Transcendence Gear in this brand-new event mode to expand your squad's build options.\n*Transcendence Gear effects only apply in this event mode. All Transcendence Gear will disappear when the event ends.\n*Recommended Trial Rank: 55 or above",
     "startTime": 1793498400,
     "endTime": 1799658000,
     "rule": "1. Transcendence Gear is only effective in this event mode. All Transcendence Gear will be removed when the event ends.\n2. Transcendence Talents are only effective in this event mode.\n3. Event-exclusive materials, socketables, and consumables obtained during the event will be removed when the event ends.\n4. Non-event-exclusive rewards obtained from commissions will be retained after the event ends."
@@ -2182,11 +2182,11 @@
   },
   {
     "id": 10302105,
-    "name": "Event_Title_10302105",
-    "desc": "Event_Des_10302105",
+    "name": "A Star for the Moon",
+    "desc": "During the event, you can obtain skins from the [Lunar Allure] series along with other cosmetic rewards.",
     "startTime": 1797904800,
     "endTime": 1801472400,
-    "rule": "Event_Rule_10302105"
+    "rule": "1. The event consists of 2 rounds, each containing 8 rewards, including 1 featured skin. Obtaining the featured skin immediately grants all remaining rewards in that round.\n2. Reach the collection goals in [Collection Overview] to automatically receive bonus rewards.\n3. Before your first Weave in each round, you may freely change the featured skin and other selected rewards. Once you have performed a Weave, your selections can no longer be changed.\n4. Each reward can only be obtained once per round. Whenever a reward is obtained, the probabilities of the remaining rewards increase proportionally. Upon completing a round, all probabilities reset to their initial values for the next round.\n5. The initial probability for each reward is as follows:\n[Character Skin]: 0.08%\n[Facepiece]: 0.92%\n[Lower-Backpiece]: 1%\n[Headpiece]: 2%\n[Avatar Frame]: 13%\n[Avatar]: 13%\n[Iridescent Dye ×3]: 35%\n[Commission Manual: Volume Ⅲ ×6]: 35%\n6. The Starweave Thread cost increases with each Weave. Upon completing a round, the cost resets for the next round.\n\nStarweave Thread Cost per Weave:\n1st Weave: Starweave Thread ×1\n2nd Weave: Starweave Thread ×3\n3rd Weave: Starweave Thread ×6\n4th Weave: Starweave Thread ×10\n5th Weave: Starweave Thread ×15\n6th Weave: Starweave Thread ×20\n7th Weave: Starweave Thread ×25\n8th Weave: Starweave Thread ×30"
   },
   {
     "id": 10302402,
@@ -2206,8 +2206,8 @@
   },
   {
     "id": 10302404,
-    "name": "Event_Title_10302404",
-    "desc": "Event_Des_10302404",
+    "name": "Vibrant Strokes",
+    "desc": "Collect eligible skins during the event to earn points and unlock rewards",
     "startTime": 1796004000,
     "endTime": 1799658000,
     "rule": "During the event, complete collection tasks in the Cosmetics Collection list to earn cosmetic points. Spend Phoxene to unlock and claim bountiful rewards."

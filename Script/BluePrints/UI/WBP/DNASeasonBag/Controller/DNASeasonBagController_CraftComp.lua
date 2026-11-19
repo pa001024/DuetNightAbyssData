@@ -50,7 +50,7 @@ local function BuildRecycleConfirmParams(View, Mode, Avatar)
         DNASeasonItemUid = Info.ItemUid,
         Avatar = Avatar,
         StuffType = "Resource",
-        StuffCount = Info.Count or 1,
+        StuffCount = View.ItemCounts[Info.ItemUid],
         StuffIcon = Info.Icon,
         StuffName = Info.NameKey and GText(Info.NameKey) or "",
         Rarity = Info.Rarity or 1
@@ -175,9 +175,9 @@ function Component:RequestRecycle()
   if self.CraftType ~= SeasonBagCommon.CraftType.Sell or not View.bCanSubmit then
     return false, View.Reason or SeasonBagCommon.Reason.InvalidTarget
   end
-  local Uids, Mode = {}, self.RecycleMode
+  local ItemCounts, Mode = {}, self.RecycleMode
   for _, Info in ipairs(View.Items) do
-    Uids[#Uids + 1] = Info.ItemUid
+    ItemCounts[Info.ItemUid] = View.ItemCounts[Info.ItemUid]
   end
   local CanReceive, Reason = CanRecycleRewardsEnterBag(self, View)
   if not CanReceive then
@@ -185,9 +185,13 @@ function Component:RequestRecycle()
   end
   return self:SendOperation(Mode, function(Callback)
     if Mode == SeasonBagCommon.RecycleMode.Sell then
-      self:GetAvatar():DNASeasonEquipSell(Callback, Uids)
+      self:GetAvatar():DNASeasonEquipSell(Callback, ItemCounts)
     else
-      self:GetAvatar():DNASeasonEquipBreakdown(Callback, Uids)
+      self:GetAvatar():DNASeasonEquipBreakdown(Callback, ItemCounts)
+    end
+  end, function(Ret)
+    if Ret == ErrorCode.RET_SUCCESS then
+      self:ClearCraftSelection(false)
     end
   end)
 end
@@ -214,6 +218,9 @@ function Component:OpenRecycleConfirm()
   local Token, Session, Interaction, BagView = {}, self.SessionId, self.InteractionId, self.BagView
   self.PendingRecycleConfirm = Token
   self:NotifyStateChanged()
+  if self.BagView.CloseBagTips then
+    self.BagView:CloseBagTips()
+  end
   local Params = BuildRecycleConfirmParams(View, self.RecycleMode, self:GetAvatar())
   Params.RightCallbackObj = self
   
