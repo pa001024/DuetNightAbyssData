@@ -100,6 +100,25 @@ function generateGroups(ctx: ModuleContext): VNodeTree[] {
         })
 }
 
+/**
+ * 打造类型的官方标题 / 机制说明 TextMap 键，按 CraftId 对应。
+ * 标题取各打造面板的 Text_Title，说明取 Text_Empty / Text_Desc，见：
+ * - 1/2 精锻与最终精锻：WBP_Season_Bag_Craft_FinalForge_Base_C.lua:48-49,63,70
+ * - 3 淬炼：WBP_Season_Bag_Craft_Temper_Base_C.lua:63-64
+ * - 4 附魔：WBP_Season_Bag_Craft_Enchant_Base_C.lua:38-39
+ * - 5/6/7 同属 Punch 面板（:73-74,83-87），共用 SocketDesc；5 用面板标题，
+ *   6/7 用各自的镶嵌 / 拆取页签标题。
+ */
+const CRAFT_TEXT_KEYS: Record<number, { title: string; desc: string }> = {
+    1: { title: "UI_EquipCraft_RefineTitle", desc: "UI_EquipCraft_RefineDesc" },
+    2: { title: "UI_EquipCraft_RefineTitle", desc: "UI_EquipCraft_RefineFinalDesc" },
+    3: { title: "UI_EquipCraft_TemperTitle", desc: "UI_EquipCraft_TemperDesc" },
+    4: { title: "UI_EquipCraft_EnchantTitle", desc: "UI_EquipCraft_EnchantDesc" },
+    5: { title: "UI_EquipCraft_SocketTitle", desc: "UI_EquipCraft_SocketDesc" },
+    6: { title: "UI_EquipCraft_SocketTabInlay", desc: "UI_EquipCraft_SocketDesc" },
+    7: { title: "UI_EquipCraft_SocketTabRemove", desc: "UI_EquipCraft_SocketDesc" },
+}
+
 function crafts(ctx: ModuleContext): VNodeTree[] {
     return objectRows(tableValue(ctx, "DNASeasonEquipCraft"))
         .sort((a, b) => numberValue(a.CraftId) - numberValue(b.CraftId))
@@ -113,6 +132,11 @@ function crafts(ctx: ModuleContext): VNodeTree[] {
             put(out, "maxCount", toNumber(row.MaxCount))
             put(out, "enchantGrowthFactor", toNumber(row.EnchantGrowthFactor))
             put(out, "enchantGrowthMaxCount", toNumber(row.EnchantGrowthMaxCount))
+            const text = CRAFT_TEXT_KEYS[numberValue(row.CraftId)]
+            if (text) {
+                put(out, "title", textNode(text.title))
+                put(out, "desc", textNode(text.desc))
+            }
             return out
         })
 }
@@ -192,7 +216,7 @@ function affixDescription(ctx: ModuleContext, row: Row): VNodeTree | undefined {
         .filter((value): value is string => typeof value === "string")
         .map(value => compile(ctx.dm.calcSkillDesc(value, 1)))
     if (computed.length === 0) return T(row.AffixDes)
-    return LTemplate(row.AffixDes, computed, true)
+    return LTemplate(row.AffixDes, computed, true, true)
 }
 
 /**

@@ -436,9 +436,9 @@ export async function charModule(ctx: ModuleContext) {
             })
         })
         // 字段
-        // 技能曲线等级上限 20：技能等级词条（1512 等）叠加后可达 12 级以上，
-        // 上游 Skill/SkillGrow 提供至 30 级（DataConst.MaxSkillLevel）真实数据。
-        const maxLevel = Math.min(skillInfoLevels(dm, skillId), 20)
+        // 技能曲线等级上限 30：技能等级词条（1512 等）可叠加，取源数据上限
+        // （DataConst.MaxSkillLevel = 30）；Skill/SkillGrow 均提供 1–30 级真实数据。
+        const maxLevel = Math.min(skillInfoLevels(dm, skillId), 30)
         const fields = await processSkillDesc(skillInfo, skillId, maxLevel)
         if (fields.length > 0) result.字段 = fields
 

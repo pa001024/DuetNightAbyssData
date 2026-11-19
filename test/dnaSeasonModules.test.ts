@@ -105,6 +105,31 @@ describe("DNASeasonEquip 装备与词缀", () => {
         expect(tree.slotTypes["1"]).toBe("Head")
     })
 
+    test("打造类型带官方标题与机制说明（TextMap 原文，六语言同源）", () => {
+        const tree = equipModule(ctx()) as unknown as Record<string, any>
+        const textmap = getTextMap()
+        const rendered = (id: number, field: "title" | "desc", lang = "cn") =>
+            renderTree(tree.crafts.find((craft: any) => craft.id === id)[field], lang, textmap)
+        const titles = [1, 2, 3, 4, 5, 6, 7].map(id => rendered(id, "title"))
+        expect(titles).toEqual(["精锻", "精锻", "淬炼", "附魔", "镶嵌", "镶嵌", "拆取"])
+        const descs = [1, 2, 3, 4, 5, 6, 7].map(id => rendered(id, "desc"))
+        expect(descs).toEqual([
+            "精锻会提升物品的词缀数值",
+            "最终精锻：随机强化一个已有词缀",
+            "淬炼可为装备新增一条词缀",
+            "附魔会用新的词缀替换一条已有的词缀",
+            "可为放入的装备添加镶孔、镶嵌宝石、拆取镶嵌的宝石",
+            "可为放入的装备添加镶孔、镶嵌宝石、拆取镶嵌的宝石",
+            "可为放入的装备添加镶孔、镶嵌宝石、拆取镶嵌的宝石",
+        ])
+        expect(rendered(6, "title", "en")).toBe("Socket")
+        expect(rendered(4, "desc", "fr")).toBe("L’enchantement remplace un affixe existant par un nouvel affixe")
+        for (const craft of tree.crafts) {
+            expect(craft.title.__t).toBe("t")
+            expect(craft.desc.__t).toBe("t")
+        }
+    }, 30_000)
+
     test("词缀计划、池与互斥", () => {
         const tree = equipModule(ctx()) as unknown as Record<string, any>
         const affix1001 = tree.affixes.find((affix: any) => affix.id === 1001)

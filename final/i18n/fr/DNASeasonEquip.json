@@ -2425,7 +2425,9 @@
       },
       "costPriceId": 7000101,
       "costPriceCount": 50000,
-      "maxCount": 10
+      "maxCount": 10,
+      "title": "Perfectionnement",
+      "desc": "Le perfectionnement augmente les attributs de base de l’objet et la valeur de ses affixes"
     },
     {
       "id": 2,
@@ -2435,7 +2437,9 @@
         "7000105": 1
       },
       "costPriceId": 7000101,
-      "costPriceCount": 500000
+      "costPriceCount": 500000,
+      "title": "Perfectionnement",
+      "desc": "Perfectionnement final : renforce aléatoirement un affixe existant"
     },
     {
       "id": 3,
@@ -2444,7 +2448,9 @@
         "7000103": 50
       },
       "costPriceId": 7000101,
-      "costPriceCount": 600000
+      "costPriceCount": 600000,
+      "title": "Trempe",
+      "desc": "La trempe ajoute un nouvel affixe à l’équipement"
     },
     {
       "id": 4,
@@ -2456,7 +2462,9 @@
       "costPriceId": 7000101,
       "costPriceCount": 300000,
       "enchantGrowthFactor": 1,
-      "enchantGrowthMaxCount": 5
+      "enchantGrowthMaxCount": 5,
+      "title": "Enchantement",
+      "desc": "L’enchantement remplace un affixe existant par un nouvel affixe"
     },
     {
       "id": 5,
@@ -2464,15 +2472,21 @@
         "7000106": 1
       },
       "costPriceId": 7000101,
-      "costPriceCount": 450000
+      "costPriceCount": 450000,
+      "title": "Sertissage",
+      "desc": "Permet d’ajouter des châsses à l’équipement, d’y sertir des gemmes et de retirer les gemmes serties"
     },
     {
-      "id": 6
+      "id": 6,
+      "title": "Sertir",
+      "desc": "Permet d’ajouter des châsses à l’équipement, d’y sertir des gemmes et de retirer les gemmes serties"
     },
     {
       "id": 7,
       "costPriceId": 7000101,
-      "costPriceCount": 50000
+      "costPriceCount": 50000,
+      "title": "Retirer",
+      "desc": "Permet d’ajouter des châsses à l’équipement, d’y sertir des gemmes et de retirer les gemmes serties"
     }
   ],
   "breakdowns": [
@@ -9517,7 +9531,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Lorsque Flora a plus de 36 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les 0.5 s. Lorsque les dégâts de [Symphonie] touchent moins de 3 cibles, elle obtient 9 points de Combo supplémentaires. L’effet de Intron I est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale].",
+      "desc": "Lorsque <H>Flora</> a plus de 36 cumuls de [Reprise], elle obtient 1 cumul de [Symphonie] toutes les 0.5 s. Lorsque les dégâts de [Symphonie] touchent moins de 3 cibles, elle obtient 9 points de Combo supplémentaires. L’effet de <H>Intron I</> est modifié : chaque cumul de [Symphonie] consommé confère désormais 1 cumul d’[Épine florale].",
       "charIds": [
         1102
       ]
@@ -9550,7 +9564,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Les dégâts de [Chasse lunaire] de Dame Nifle augmentent de 150.0%. Après avoir utilisé [Chasse lunaire], elle ne passe plus à [Éclipse solaire].",
+      "desc": "Les dégâts de [Chasse lunaire] de <H>Dame Nifle</> augmentent de 150.0%. Après avoir utilisé [Chasse lunaire], elle ne passe plus à [Éclipse solaire].",
       "charIds": [
         1502
       ]
@@ -9562,7 +9576,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "La durée d’[Errance céleste] de Su Yi devient permanente. À 10 cumuls, sa Vitesse de compétence augmente de 120.0% et chaque attaque de [Lame irisée] consomme désormais 3 munitions.",
+      "desc": "La durée d’[Errance céleste] de <H>Su Yi</> devient permanente. À 10 cumuls, sa Vitesse de compétence augmente de 120.0% et chaque attaque de [Lame irisée] consomme désormais 3 munitions.",
       "charIds": [
         1504
       ]
@@ -9576,7 +9590,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "L’effet de [« Par une belle journée »] de Fina est modifié : consomme une quantité de munitions du chargeur correspondant à 10.0% des [Munitions max] de l’arme à distance (maximum 5 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × 34.0%]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de 3.0% (bonus indépendant), jusqu’à 10 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les 0.5 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide.",
+      "desc": "L’effet de [« Par une belle journée »] de <H>Fina</> est modifié : consomme une quantité de munitions du chargeur correspondant à 10.0% des [Munitions max] de l’arme à distance (maximum 5 munitions) pour infliger aux ennemis devant vous des Dégâts Lumino équivalents à [quantité consommée × 34.0%]. Ces dégâts sont considérés comme des DGT d’arme à distance. Les dégâts de cette compétence augmentent alors de 3.0% (bonus indépendant), jusqu’à 10 cumuls.\n[Rossignol] reste ensuite sur place et répète cet effet toutes les 0.5 s. L’effet prend fin si la compétence est utilisée en maintenant la touche ou si le chargeur est vide.",
       "charIds": [
         1801
       ]
@@ -9590,7 +9604,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "L’effet de [Goûter endiablé] de Fina est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, quatre types de Dégâts supplémentaires correspondant à leurs attributs respectifs, sous la forme d’un bonus unique. Toutes les 2.0 s, chacun inflige 267.0% Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet.",
+      "desc": "L’effet de [Goûter endiablé] de <H>Fina</> est renforcé : [Rossignol], [Limier], [Licorne] et [Papillon] apparaissent simultanément et vous confèrent, ainsi qu’à vos alliés, quatre types de Dégâts supplémentaires correspondant à leurs attributs respectifs, sous la forme d’un bonus unique. Toutes les 2.0 s, chacun inflige 267.0% Dégâts de son attribut aux ennemis dans le champ. Ces dégâts sont considérés comme des DGT d’arme à distance et déclenchent 1 fois [« Ce n’est pas fini ! »] (si débloqué).\nTant que le champ est actif, les dégâts reçus ne provoquent pas d’interruption. Il n’est plus possible de changer l’effet du champ, et [« Par une belle journée »] ne change plus d’effet.",
       "charIds": [
         1801
       ]
@@ -9601,7 +9615,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "À chaque attaque d’[Aurelia] de Rebecca qui touche, il y a 30.0% de chances d’infliger 12000.0% de Dégâts d’invocation supplémentaires à la cible touchée.",
+      "desc": "À chaque attaque d’[Aurelia] de <H>Rebecca</> qui touche, il y a 30.0% de chances d’infliger 12000.0% de Dégâts d’invocation supplémentaires à la cible touchée.",
       "charIds": [
         2101
       ]
@@ -9623,7 +9637,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Lorsque Fushu utilise [Symbiose parfaite], [Thérapie des neuf aiguilles] n’est plus accordée aux autres alliés. À la place, Fushu obtient un bonus de Pénétration de tous les attributs égal à 3.4% de sa Puissance de compétence.",
+      "desc": "Lorsque <H>Fushu</> utilise [Symbiose parfaite], [Thérapie des neuf aiguilles] n’est plus accordée aux autres alliés. À la place, Fushu obtient un bonus de Pénétration de tous les attributs égal à 3.4% de sa Puissance de compétence.",
       "charIds": [
         2401
       ]
@@ -9634,7 +9648,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "L’effet de l’Intron VI de Fushu est modifié : tant que l’augmentation de Vitesse d’attaque de [Symbiose parfaite] est active, Fushu obtient 100.0% de Dégâts supplémentaires pour chacun des attributs Hydro, Pyro, Anémo et Électro.",
+      "desc": "L’effet de l’Intron VI de <H>Fushu</> est modifié : tant que l’augmentation de Vitesse d’attaque de [Symbiose parfaite] est active, Fushu obtient 100.0% de Dégâts supplémentaires pour chacun des attributs Hydro, Pyro, Anémo et Électro.",
       "charIds": [
         2401
       ]
@@ -9646,7 +9660,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Le [Nettoyage thermique] de Hilda ne commande plus aux [Crassinators] de tourner continuellement autour d’elle en projetant des [Rayons incinérateurs]. À la place, l’intervalle entre les tirs automatiques des [Crassinators] passe à 0.2 et leur multiplicateur de dégâts à 903.6%.",
+      "desc": "Le [Nettoyage thermique] de <H>Hilda</> ne commande plus aux [Crassinators] de tourner continuellement autour d’elle en projetant des [Rayons incinérateurs]. À la place, l’intervalle entre les tirs automatiques des [Crassinators] passe à 0.2 et leur multiplicateur de dégâts à 903.6%.",
       "charIds": [
         3102
       ]
@@ -9658,7 +9672,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Pendant [Colère raffinée] de Hilda, les dégâts infligés augmentent de 200.0% et l’arme à distance se recharge automatiquement lorsque son chargeur est vide.",
+      "desc": "Pendant [Colère raffinée] de <H>Hilda</>, les dégâts infligés augmentent de 200.0% et l’arme à distance se recharge automatiquement lorsque son chargeur est vide.",
       "charIds": [
         3102
       ]
@@ -9672,7 +9686,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "L’effet de [Tourelles félines, à l’attaque !] de Katya est modifié : ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de 261.9%, 338.4% et 422.7% par rapport à ceux des petites [Tourelles félines].",
+      "desc": "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de 261.9%, 338.4% et 422.7% par rapport à ceux des petites [Tourelles félines].",
       "charIds": [
         3203
       ]
@@ -9684,7 +9698,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "L’effet des [Tourelles félines] de Katya est renforcé : lorsque l’[Inspiration destructrice] est supérieure à 300.0, les dégâts infligés par une [Tourelle féline] consomment 1.0 cumuls de [Désordre Pyro] sur la cible pour lui infliger 500.0% de Dégâts de Surabondance Pyro supplémentaires.",
+      "desc": "L’effet des [Tourelles félines] de <H>Katya</> est renforcé : lorsque l’[Inspiration destructrice] est supérieure à 300.0, les dégâts infligés par une [Tourelle féline] consomment 1.0 cumuls de [Désordre Pyro] sur la cible pour lui infliger 500.0% de Dégâts de Surabondance Pyro supplémentaires.",
       "charIds": [
         3203
       ]
@@ -9696,7 +9710,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Lorsque Yuming utilise [Fracas étoilé] ou [Fracas astral], 24 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent 100.0% de la DÉF de la cible et tous les points de Combo sont consommés.",
+      "desc": "Lorsque <H>Yuming</> utilise [Fracas étoilé] ou [Fracas astral], 24 de Lucidité sont consommés. Après utilisation, Yuming retourne dans les airs ; l’action est considérée comme 1 utilisation de [Chute foudroyante].\nLorsque [Fracas astral] est utilisé avec un Niveau de Combo S, les dégâts infligés ignorent 100.0% de la DÉF de la cible et tous les points de Combo sont consommés.",
       "charIds": [
         4201
       ]
@@ -9708,7 +9722,7 @@
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
-      "desc": "Chaque salve de Banquet incandescent ne consomme qu’1 munition. Les dégâts infligés augmentent (bonus indépendant) selon le multiplicateur [5.8% × valeur de Puissance de compétence]."
+      "desc": "Chaque salve de <H>Banquet incandescent</> ne consomme qu’1 munition. Les dégâts infligés augmentent (bonus indépendant) selon le multiplicateur [5.8% × valeur de Puissance de compétence]."
     },
     {
       "id": 2040601,
