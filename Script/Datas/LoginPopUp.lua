@@ -630,6 +630,7 @@ return ReadOnly("LoginPopUp", {
     PopId = 45,
     PopInterfaceJump = 160107,
     PopStartTime = LocalTimeProxy(1797559200),
+    PopSubTitle = "UI_AsyncCombat_CombatRoom",
     PopTimePerCycle = 1,
     PopTitle = "UI_AsyncCombat_Name",
     TabBp = "/Game/UI/Texture/Dynamic/Image/Activity/T_Activity_Tab_Head_Coop.T_Activity_Tab_Head_Coop",

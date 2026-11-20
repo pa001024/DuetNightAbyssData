@@ -175,9 +175,12 @@ function Component:RequestRecycle()
   if self.CraftType ~= SeasonBagCommon.CraftType.Sell or not View.bCanSubmit then
     return false, View.Reason or SeasonBagCommon.Reason.InvalidTarget
   end
-  local ItemCounts, Mode = {}, self.RecycleMode
+  local Items, Mode = {}, self.RecycleMode
   for _, Info in ipairs(View.Items) do
-    ItemCounts[Info.ItemUid] = View.ItemCounts[Info.ItemUid]
+    Items[#Items + 1] = {
+      ItemUid = Info.ItemUid,
+      Count = View.ItemCounts[Info.ItemUid]
+    }
   end
   local CanReceive, Reason = CanRecycleRewardsEnterBag(self, View)
   if not CanReceive then
@@ -185,9 +188,9 @@ function Component:RequestRecycle()
   end
   return self:SendOperation(Mode, function(Callback)
     if Mode == SeasonBagCommon.RecycleMode.Sell then
-      self:GetAvatar():DNASeasonEquipSell(Callback, ItemCounts)
+      self:GetAvatar():DNASeasonEquipSell(Callback, Items)
     else
-      self:GetAvatar():DNASeasonEquipBreakdown(Callback, ItemCounts)
+      self:GetAvatar():DNASeasonEquipBreakdown(Callback, Items)
     end
   end, function(Ret)
     if Ret == ErrorCode.RET_SUCCESS then

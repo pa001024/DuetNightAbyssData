@@ -13057,9 +13057,61 @@ return ReadOnly("ErrorCode", {
     ErrorCodeContent = "招募信息已失效",
     ErrorCodeId = 120011
   },
+  [121007] = {
+    ErrorCodeContent = "当前装备、道具或宝石不存在",
+    ErrorCodeId = 121007
+  },
+  [121008] = {
+    ErrorCodeContent = "当前装备不属于当前赛季",
+    ErrorCodeId = 121008
+  },
+  [121009] = {
+    ErrorCodeContent = "已穿戴当前装备",
+    ErrorCodeId = 121009
+  },
+  [121010] = {
+    ErrorCodeContent = "目标装备已开启收藏保护",
+    ErrorCodeId = 121010
+  },
+  [121011] = {
+    ErrorCodeContent = "装备部位相关属性无效",
+    ErrorCodeId = 121011
+  },
+  [121012] = {
+    ErrorCodeContent = "角色等级不满足装备要求",
+    ErrorCodeId = 121012
+  },
+  [121013] = {
+    ErrorCodeContent = "所选镶嵌孔已被占用",
+    ErrorCodeId = 121013
+  },
+  [121014] = {
+    ErrorCodeContent = "词缀不合法",
+    ErrorCodeId = 121014
+  },
+  [121015] = {
+    ErrorCodeContent = "镶嵌物类型或共享孔位规则不匹配",
+    ErrorCodeId = 121015
+  },
+  [121016] = {
+    ErrorCodeContent = "共享孔位达到装备配置上限",
+    ErrorCodeId = 121016
+  },
   [121017] = {
     ErrorCodeContent = "参数错误",
     ErrorCodeId = 121017
+  },
+  [121018] = {
+    ErrorCodeContent = "无法改造当前装备",
+    ErrorCodeId = 121018
+  },
+  [121019] = {
+    ErrorCodeContent = "无法镶嵌当前物品",
+    ErrorCodeId = 121019
+  },
+  [121020] = {
+    ErrorCodeContent = "精锻次数已达到上限",
+    ErrorCodeId = 121020
   },
   [122011] = {
     ErrorCodeContent = "尚未到宝箱开启阶段",

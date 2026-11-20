@@ -92,14 +92,17 @@ T.RT_33 = {
   [1] = T.RT_7,
   [2] = T.RT_32
 }
-T.RT_34 = {"100"}
-T.RT_35 = {
-  [1] = T.RT_7,
-  [2] = T.RT_34
-}
-T.RT_36 = {
+T.RT_34 = {
   "2",
   "3",
+  "4",
+  "5",
+  "10"
+}
+T.RT_35 = {
+  [1] = T.RT_34
+}
+T.RT_36 = {
   "4",
   "5",
   "10"
@@ -107,16 +110,13 @@ T.RT_36 = {
 T.RT_37 = {
   [1] = T.RT_36
 }
-T.RT_38 = {
-  "4",
-  "5",
-  "10"
+T.RT_38 = {"5"}
+T.RT_39 = {"30"}
+T.RT_40 = {"100"}
+T.RT_41 = {
+  [1] = T.RT_7,
+  [2] = T.RT_40
 }
-T.RT_39 = {
-  [1] = T.RT_38
-}
-T.RT_40 = {"5"}
-T.RT_41 = {"30"}
 T.RT_42 = {"2"}
 T.RT_43 = {"28101"}
 T.RT_44 = {
@@ -134,7 +134,7 @@ T.RT_50 = {
 }
 T.RT_51 = {"1002"}
 T.RT_52 = {
-  [1] = T.RT_41
+  [1] = T.RT_39
 }
 T.RT_53 = {"Fish"}
 T.RT_54 = {
@@ -157,7 +157,7 @@ T.RT_60 = {
   [1] = T.RT_59
 }
 T.RT_61 = {
-  [1] = T.RT_40
+  [1] = T.RT_38
 }
 T.RT_62 = {"6"}
 T.RT_63 = {
@@ -180,16 +180,16 @@ T.RT_71 = {
   [1] = T.RT_70
 }
 T.RT_72 = {
-  [1] = T.RT_40,
+  [1] = T.RT_38,
   [2] = T.RT_7
 }
 T.RT_73 = {
-  [1] = T.RT_40,
+  [1] = T.RT_38,
   [2] = T.RT_1
 }
 T.RT_74 = {
-  [1] = T.RT_40,
-  [2] = T.RT_40
+  [1] = T.RT_38,
+  [2] = T.RT_38
 }
 T.RT_75 = {
   [1] = T.RT_32
@@ -201,7 +201,7 @@ T.RT_77 = {
 }
 T.RT_78 = {
   [1] = T.RT_1,
-  [2] = T.RT_40
+  [2] = T.RT_38
 }
 T.RT_79 = {"12"}
 T.RT_80 = {"1006"}
@@ -326,10 +326,10 @@ T.RT_105 = {
 }
 T.RT_106 = {
   [1] = T.RT_59,
-  [2] = T.RT_40
+  [2] = T.RT_38
 }
 T.RT_107 = {
-  [1] = T.RT_40,
+  [1] = T.RT_38,
   [2] = T.RT_9
 }
 T.RT_108 = {"10101"}
@@ -1317,7 +1317,7 @@ return ReadOnly("Target", {
   [9500] = {
     ConditionId = T.RT_163,
     TargetId = 9500,
-    TargetParam = T.RT_35,
+    TargetParam = T.RT_41,
     TargetType = 9009
   },
   [10101] = {
@@ -1927,7 +1927,7 @@ return ReadOnly("Target", {
     TargetId = 10302,
     TargetParam = {
       [1] = T.RT_53,
-      [2] = T.RT_40
+      [2] = T.RT_38
     },
     TargetType = 10103
   },
@@ -2524,7 +2524,7 @@ return ReadOnly("Target", {
     TargetId = 40701,
     TargetParam = {
       [1] = T.RT_108,
-      [2] = T.RT_40
+      [2] = T.RT_38
     },
     TargetType = 10407
   },
@@ -3432,7 +3432,7 @@ return ReadOnly("Target", {
   [60602] = {
     TargetId = 60602,
     TargetParam = {
-      [1] = T.RT_40,
+      [1] = T.RT_38,
       [2] = T.RT_62
     },
     TargetType = 10606
@@ -3897,7 +3897,7 @@ return ReadOnly("Target", {
     TargetId = 90101,
     TargetParam = {
       [1] = T.RT_164,
-      [2] = T.RT_40
+      [2] = T.RT_38
     },
     TargetType = 10901
   },
@@ -3921,7 +3921,7 @@ return ReadOnly("Target", {
     TargetId = 90104,
     TargetParam = {
       [1] = T.RT_88,
-      [2] = T.RT_40
+      [2] = T.RT_38
     },
     TargetType = 10901
   },
@@ -4219,7 +4219,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_84,
-      [3] = T.RT_41
+      [3] = T.RT_39
     },
     TargetType = 12002
   },
@@ -4228,7 +4228,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_85,
-      [3] = T.RT_41
+      [3] = T.RT_39
     },
     TargetType = 12002
   },
@@ -4237,7 +4237,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_86,
-      [3] = T.RT_41
+      [3] = T.RT_39
     },
     TargetType = 12002
   },
@@ -4246,7 +4246,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_87,
-      [3] = T.RT_41
+      [3] = T.RT_39
     },
     TargetType = 12002
   },
@@ -4255,7 +4255,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_83,
-      [3] = T.RT_41
+      [3] = T.RT_39
     },
     TargetType = 12002
   },
@@ -4264,7 +4264,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_84,
-      [3] = T.RT_34
+      [3] = T.RT_40
     },
     TargetType = 12002
   },
@@ -4273,7 +4273,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_85,
-      [3] = T.RT_34
+      [3] = T.RT_40
     },
     TargetType = 12002
   },
@@ -4282,7 +4282,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_86,
-      [3] = T.RT_34
+      [3] = T.RT_40
     },
     TargetType = 12002
   },
@@ -4291,7 +4291,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_87,
-      [3] = T.RT_34
+      [3] = T.RT_40
     },
     TargetType = 12002
   },
@@ -4300,7 +4300,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_82,
       [2] = T.RT_83,
-      [3] = T.RT_34
+      [3] = T.RT_40
     },
     TargetType = 12002
   },
@@ -4321,7 +4321,7 @@ return ReadOnly("Target", {
         "Empathy",
         "Chaos"
       },
-      [3] = T.RT_34
+      [3] = T.RT_40
     },
     TargetType = 12002
   },
@@ -5254,7 +5254,7 @@ return ReadOnly("Target", {
   [1030913] = {
     TargetId = 1030913,
     TargetParam = {
-      [1] = T.RT_34
+      [1] = T.RT_40
     },
     TargetType = 22017
   },
@@ -5529,7 +5529,7 @@ return ReadOnly("Target", {
   [1040800] = {
     TargetId = 1040800,
     TargetParam = {
-      [1] = T.RT_40,
+      [1] = T.RT_38,
       [2] = T.RT_57
     },
     TargetType = 10408
@@ -5542,7 +5542,7 @@ return ReadOnly("Target", {
   [1040802] = {
     TargetId = 1040802,
     TargetParam = {
-      [1] = T.RT_40,
+      [1] = T.RT_38,
       [2] = T.RT_42
     },
     TargetType = 10408
@@ -5555,7 +5555,7 @@ return ReadOnly("Target", {
   [1040804] = {
     TargetId = 1040804,
     TargetParam = {
-      [1] = T.RT_40,
+      [1] = T.RT_38,
       [2] = T.RT_59
     },
     TargetType = 10408
@@ -5725,7 +5725,7 @@ return ReadOnly("Target", {
   [1500105] = {
     TargetId = 1500105,
     TargetParam = {
-      [1] = T.RT_40,
+      [1] = T.RT_38,
       [2] = T.RT_42,
       [3] = T.RT_1
     },
@@ -5745,7 +5745,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_7,
       [2] = T.RT_1,
-      [3] = T.RT_40
+      [3] = T.RT_38
     },
     TargetType = 15001
   },
@@ -5763,7 +5763,7 @@ return ReadOnly("Target", {
     TargetParam = {
       [1] = T.RT_7,
       [2] = T.RT_7,
-      [3] = T.RT_40
+      [3] = T.RT_38
     },
     TargetType = 15001
   },
@@ -7438,44 +7438,47 @@ return ReadOnly("Target", {
   },
   [1020060007] = {
     TargetId = 1020060007,
-    TargetParam = T.RT_33,
+    TargetParam = {
+      [1] = T.RT_7,
+      [2] = {"45"}
+    },
     TargetType = 24001
   },
   [1020060008] = {
     TargetId = 1020060008,
-    TargetParam = {
-      [1] = T.RT_7,
-      [2] = {"75"}
-    },
+    TargetParam = T.RT_33,
     TargetType = 24001
   },
   [1020060009] = {
     TargetId = 1020060009,
     TargetParam = {
       [1] = T.RT_7,
-      [2] = {"85"}
+      [2] = {"70"}
     },
     TargetType = 24001
   },
   [1020060010] = {
     TargetId = 1020060010,
-    TargetParam = T.RT_35,
+    TargetParam = {
+      [1] = T.RT_7,
+      [2] = {"85"}
+    },
     TargetType = 24001
   },
   [1020060011] = {
     TargetId = 1020060011,
-    TargetParam = T.RT_37,
+    TargetParam = T.RT_35,
     TargetType = 24003
   },
   [1020060012] = {
     TargetId = 1020060012,
-    TargetParam = T.RT_39,
+    TargetParam = T.RT_37,
     TargetType = 24003
   },
   [1020060013] = {
     TargetId = 1020060013,
     TargetParam = {
-      [1] = T.RT_36,
+      [1] = T.RT_34,
       [2] = {
         "2",
         "3",
@@ -7489,7 +7492,7 @@ return ReadOnly("Target", {
   [1020060014] = {
     TargetId = 1020060014,
     TargetParam = {
-      [1] = T.RT_38,
+      [1] = T.RT_36,
       [2] = {
         "3",
         "4",
@@ -7502,7 +7505,7 @@ return ReadOnly("Target", {
   [1020060015] = {
     TargetId = 1020060015,
     TargetParam = {
-      [1] = T.RT_38,
+      [1] = T.RT_36,
       [2] = {"5", "6"}
     },
     TargetType = 24004
@@ -7510,7 +7513,7 @@ return ReadOnly("Target", {
   [1020060016] = {
     TargetId = 1020060016,
     TargetParam = {
-      [1] = T.RT_36,
+      [1] = T.RT_34,
       [2] = T.RT_7
     },
     TargetType = 24008
@@ -7518,8 +7521,8 @@ return ReadOnly("Target", {
   [1020060017] = {
     TargetId = 1020060017,
     TargetParam = {
-      [1] = T.RT_36,
-      [2] = T.RT_40
+      [1] = T.RT_34,
+      [2] = T.RT_38
     },
     TargetType = 24008
   },
@@ -7527,7 +7530,7 @@ return ReadOnly("Target", {
     TargetId = 1020060018,
     TargetParam = {
       [1] = T.RT_7,
-      [2] = T.RT_41
+      [2] = T.RT_39
     },
     TargetType = 24005
   },
@@ -7538,14 +7541,14 @@ return ReadOnly("Target", {
   },
   [1020060020] = {
     TargetId = 1020060020,
-    TargetParam = T.RT_35,
+    TargetParam = T.RT_41,
     TargetType = 24005
   },
   [1020060021] = {
     TargetId = 1020060021,
     TargetParam = {
       [1] = T.RT_42,
-      [2] = T.RT_34
+      [2] = T.RT_40
     },
     TargetType = 24005
   },
@@ -7553,7 +7556,7 @@ return ReadOnly("Target", {
     TargetId = 1020060022,
     TargetParam = {
       [1] = T.RT_42,
-      [2] = {"120"}
+      [2] = {"110"}
     },
     TargetType = 24005
   },
@@ -7561,28 +7564,28 @@ return ReadOnly("Target", {
     TargetId = 1020060023,
     TargetParam = {
       [1] = T.RT_42,
-      [2] = {"130"}
+      [2] = {"120"}
     },
     TargetType = 24005
   },
   [1020060024] = {
     TargetId = 1020060024,
-    TargetParam = T.RT_37,
+    TargetParam = T.RT_35,
     TargetType = 24006
   },
   [1020060025] = {
     TargetId = 1020060025,
-    TargetParam = T.RT_39,
+    TargetParam = T.RT_37,
     TargetType = 24006
   },
   [1020060026] = {
     TargetId = 1020060026,
-    TargetParam = T.RT_37,
+    TargetParam = T.RT_35,
     TargetType = 24007
   },
   [1020060027] = {
     TargetId = 1020060027,
-    TargetParam = T.RT_39,
+    TargetParam = T.RT_37,
     TargetType = 24007
   },
   [1020060028] = {

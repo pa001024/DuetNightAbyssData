@@ -160,7 +160,7 @@ local function ApplyDisplayReduce(ResolvedAffix, Reduce)
   return Reduced
 end
 
-local function ResolveAffixText(Equip, Affix, AffixIndex, bBase, bAncient, Reduce, AffixRange)
+local function ResolveAffixText(Equip, Affix, AffixIndex, bBase, bAncient, Reduce, AffixRange, bUnique)
   local ResolveEquip, ResolveAffix = Equip, Affix
   if bBase then
     ResolveEquip = {
@@ -179,12 +179,12 @@ local function ResolveAffixText(Equip, Affix, AffixIndex, bBase, bAncient, Reduc
   if EquipAffix then
     local Result = EquipAffix.Result or {}
     if bForceWhite then
-      return WrapRichText("Default", AffixValueUtils.FormatEquipmentAffixEffectText(EquipAffix, nil, AffixRange))
+      return WrapRichText("Default", AffixValueUtils.FormatEquipmentAffixEffectText(EquipAffix, nil, AffixRange, bUnique))
     end
     local ValueTag = Result.Value == Result.Base and "Default" or "Gold"
     return AffixValueUtils.FormatEquipmentAffixEffectText(EquipAffix, function(ValueText)
       return WrapRichText(ValueTag, ValueText)
-    end, AffixRange)
+    end, AffixRange, bUnique)
   end
   if "MissingAffixConfig" == Err then
     return "Affix " .. tostring(Affix and Affix.AffixId) .. " Missing Config"
@@ -228,7 +228,7 @@ local function BuildAffixRow(Equip, Affix, AffixIndex, bCrossSeason)
   local bDisabled = bCrossSeason and bUnique
   local Reduce = ResolveCrossSeasonReduce(Equip, bCrossSeason, bBase, bUnique)
   local AffixRange = not (bBase or bUnique or bAncient) and ResolveRollRange(Equip, Affix, AffixIndex, Reduce) or nil
-  local Text = ResolveAffixText(Equip, Affix, AffixIndex, bBase, bAncient, Reduce, AffixRange)
+  local Text = ResolveAffixText(Equip, Affix, AffixIndex, bBase, bAncient, Reduce, AffixRange, bUnique)
   local bFinalMasterwork = not bBase and AffixIndex == Equip.FinalMasterworkAffixIdIndex
   local bTempering = not bBase and AffixIndex == Equip.TemperingAffixIdIndex
   local bEnchant = not bBase and AffixIndex == Equip.EnchantAffixIdIndex

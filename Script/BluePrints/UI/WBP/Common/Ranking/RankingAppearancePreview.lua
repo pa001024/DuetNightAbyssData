@@ -553,14 +553,14 @@ function M:HandlePreviewPayload(Context, Ret, Source)
   local DefaultSlot = not bCustomSource and DisplayDraft:GetCharacterSlot(Draft, 1) or nil
   if DefaultSlot and DefaultSlot.CharData and type(Context.ShowDefaultPreview) == "function" then
     local AppliedUid = Context.PendingPreviewUid
-    if not Context.ShowDefaultPreview(DummyAvatar, DefaultSlot.CharData, DefaultSlot.WeaponData) then
+    if not Context.ShowDefaultPreview(DummyAvatar, DefaultSlot.CharData, DefaultSlot.WeaponData, Context.bBackgroundOnly) then
       return false
     end
     Context.PendingPreviewUid = nil
     Context.PendingPreviewRankInfo = nil
     if Context.UI then
       Context.UI._LastWeaponTag = WeaponTag or Context.UI._LastWeaponTag
-      if Context.UI.ApplyRankingStickerPreview then
+      if not Context.bBackgroundOnly and Context.UI.ApplyRankingStickerPreview then
         Context.UI:ApplyRankingStickerPreview(nil, AppliedUid)
       end
     end
@@ -585,6 +585,9 @@ function M:HandlePreviewPayload(Context, Ret, Source)
     end
     ApplyRankingDefaultScene(Draft, bKeepDraftScene)
   end
+  if Context.bBackgroundOnly then
+    Draft = Context.Scene:BuildBackgroundDraft(Draft)
+  end
   local bShown = Context.Scene:Show(Draft)
   if not bShown then
     if "LocalAvatar" ~= Source then
@@ -597,7 +600,7 @@ function M:HandlePreviewPayload(Context, Ret, Source)
   Context.PendingPreviewUid = nil
   Context.PendingPreviewRankInfo = nil
   Context.UI._LastWeaponTag = WeaponTag or Context.UI._LastWeaponTag
-  if Context.UI and Context.UI.ApplyRankingStickerPreview then
+  if not Context.bBackgroundOnly and Context.UI and Context.UI.ApplyRankingStickerPreview then
     local StickerData = Draft.Other and Draft.Other.Sticker
     Context.UI:ApplyRankingStickerPreview(StickerData, AppliedUid)
   end
@@ -611,13 +614,17 @@ function M:BuildDraftFromLocalAvatar(Context)
     return false
   end
   local CustomDisplay = Avatar.PersonalInfo and Avatar.PersonalInfo.CustomDisplay or nil
-  local CustomCharCount = 0
-  for _, CharParam in ipairs(CustomDisplay and CustomDisplay.CharParamGroup or {}) do
-    if tonumber(CharParam and CharParam.CharId) and tonumber(CharParam.CharId) > 0 then
-      CustomCharCount = CustomCharCount + 1
+  local HasCustomDisplay = false
+  for _, CharParam in pairs(CustomDisplay and CustomDisplay.CharParamGroup or {}) do
+    local CharId = tonumber(CharParam and CharParam.CharId)
+    if CharId and CharId > 0 then
+      HasCustomDisplay = true
+      break
     end
   end
-  local HasCustomDisplay = CustomCharCount > 0
+  if CustomDisplay and Context.Scene and Context.Scene.bKeepDraftScene then
+    HasCustomDisplay = HasCustomDisplay or false
+  end
   local RankAccessoryInfo, SourceType
   if HasCustomDisplay then
     RankAccessoryInfo = AvatarUtils:GetPersonalInfoCustomDisplay(Avatar, true)

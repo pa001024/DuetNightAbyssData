@@ -852,11 +852,19 @@ function M:HasBoardData()
   return true
 end
 
+function M:ShouldShowTeamToggle()
+  if not self:IsShowTeamFeatureEnabled() then
+    return false
+  end
+  local HideWhenEmptyByPrimaryTab = self.Params.FilterBar.ShowTeam.HideWhenEmptyByPrimaryTab
+  return not HideWhenEmptyByPrimaryTab or not HideWhenEmptyByPrimaryTab[self.PrimaryTabId] or self:HasBoardData()
+end
+
 function M:UpdateShowTeamToggleVisibility()
   if self.Text_ShowTeam then
     self.Text_ShowTeam:SetText(GText(ShowTeamTextKey))
   end
-  local bShow = self:IsShowTeamFeatureEnabled()
+  local bShow = self:ShouldShowTeamToggle()
   self:SetFilterBarItemVisible(self.CheckBox_ShowTeam, bShow)
   self:SetFilterBarItemVisible(self.Text_ShowTeam, bShow)
   self:RefreshShowTeamControllerVisibility()
@@ -1064,6 +1072,7 @@ end
 function M:UpdateRankInfos(TabId)
   local bWasEmpty = self._bEmptyStateBottomFocusLocked == true
   M.Super.UpdateRankInfos(self, TabId)
+  self:UpdateShowTeamToggleVisibility()
   if self:IsRankingListEmpty() then
     self:HideRankingListNavigation()
   else
@@ -1124,7 +1133,7 @@ function M:RefreshShowTeamControllerVisibility()
     return
   end
   local bIsGamepad = self.IsGamePad or UIUtils.UtilsGetCurrentInputType() == ECommonInputType.Gamepad
-  local bShow = bIsGamepad and self:IsShowTeamFeatureEnabled()
+  local bShow = bIsGamepad and self:ShouldShowTeamToggle()
   self.Controller_ShowTeam:SetVisibility(bShow and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
 end
 
@@ -1289,7 +1298,7 @@ function M:OnGamepadHeaderQaSwitchLeft()
 end
 
 function M:OnGamepadRightThumbPressed()
-  if not self:IsShowTeamFeatureEnabled() then
+  if not self:ShouldShowTeamToggle() then
     return false
   end
   local bNew = self.bShowTeam ~= true

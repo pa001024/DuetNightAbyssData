@@ -9337,7 +9337,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne consomme plus [Inspiration destructrice] en continu, ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de 261.9%, 338.4% et 422.7% par rapport à ceux des petites [Tourelles félines].",
+      "desc": "L’effet de [Tourelles félines, à l’attaque !] de <H>Katya</> est modifié : ne consomme plus [Inspiration destructrice] en continu, ne génère plus de petites [Tourelles félines] et ne confère plus de bonus. À la place, Katya contrôle elle-même une [Tourelle féline] pour attaquer. Lorsqu’elle la contrôle, les multiplicateurs de dégâts de [Mode tir rapide], [Mode perforant] et [Mode bombardement] augmentent respectivement de 319.3%, 408.9% et 508.2% par rapport à ceux des petites [Tourelles félines].",
       "charIds": [
         3203
       ]
@@ -9354,7 +9354,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "L’effet des [Tourelles félines] de <H>Katya</> est renforcé : lorsque l’[Inspiration destructrice] est supérieure à 300.0, les dégâts infligés par une [Tourelle féline] consomment 1.0 cumuls de [Désordre Pyro] sur la cible pour lui infliger 500.0% de Dégâts de Surabondance Pyro supplémentaires.",
+      "desc": "L’effet des [Tourelles félines] de <H>Katya</> est renforcé : lorsque l’[Inspiration destructrice] est supérieure à 300.0, les dégâts infligés par une [Tourelle féline] consomment 1.0 cumuls de [Désordre Pyro] sur la cible pour lui infliger 700.0% de Dégâts de Surabondance Pyro supplémentaires.",
       "charIds": [
         3203
       ]

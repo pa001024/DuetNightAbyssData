@@ -1,5 +1,6 @@
 require("UnLua")
 local DisplayController = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayController")
+local DisplayDraft = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayDraft")
 local PreviewLevelHandoffMask = require("BluePrints.UI.Common.Preview.PreviewLevelHandoffMask")
 local M = {}
 local TAG = "[RankingPreviewScene]"
@@ -74,6 +75,20 @@ function M:Show(Draft)
   end
   self.LastDraft = Draft
   return true
+end
+
+function M:BuildBackgroundDraft(Draft)
+  local BackgroundDraft = DisplayDraft:CreateEmpty(Draft.Scene and Draft.Scene.SceneId)
+  BackgroundDraft.Scene = Draft.Scene or BackgroundDraft.Scene
+  BackgroundDraft.Camera = Draft.Camera or BackgroundDraft.Camera
+  return BackgroundDraft
+end
+
+function M:ClearPreviewForEmptyBoard()
+  self.Controller:CancelDeferredEntityRebuild()
+  if self.LastDraft then
+    self.LastDraft = self:BuildBackgroundDraft(self.LastDraft)
+  end
 end
 
 function M:SuspendView()

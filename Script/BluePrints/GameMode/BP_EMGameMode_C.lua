@@ -2186,6 +2186,7 @@ function BP_EMGameMode_C:GetScenePlayersInfo(MainPlayer)
         local bIsPhantom = TargetCharacter:IsPhantom()
         PlayersInfo[#PlayersInfo + 1] = self:SimplifyInfoForInit(TargetCharacter.InfoForInit, EM_INIT_SIMPLIFY_SETTLEMENT)
         PlayersInfo[#PlayersInfo].IsDungeonEnd = true
+        PlayersInfo[#PlayersInfo].ScenePlayerEid = TargetEid
         PlayersInfo[#PlayersInfo].IsPhantom = bIsPhantom
         if bIsPhantom then
           PlayersInfo[#PlayersInfo].IsMainPlayerPhantom = TargetCharacter.PhantomOwner == MainPlayer
@@ -2214,6 +2215,7 @@ function BP_EMGameMode_C:GetScenePlayersInfo(MainPlayer)
   else
     PlayersInfo[1] = self:SimplifyInfoForInit(MainPlayer.InfoForInit, EM_INIT_SIMPLIFY_SETTLEMENT)
     PlayersInfo[1].IsDungeonEnd = true
+    PlayersInfo[1].ScenePlayerEid = MainPlayer.Eid
     PlayersInfo[1].IsMainPlayer = true
     PlayersInfo[1].IsDead = MainPlayer:IsDead()
     local MainPlayerWeapon = MainPlayer:GetCurrentWeapon()
@@ -2233,6 +2235,7 @@ function BP_EMGameMode_C:GetScenePlayersInfo(MainPlayer)
         end
         PlayersInfo[#PlayersInfo + 1] = self:SimplifyInfoForInit(InitInfo, EM_INIT_SIMPLIFY_SETTLEMENT)
         PlayersInfo[#PlayersInfo].IsDungeonEnd = true
+        PlayersInfo[#PlayersInfo].ScenePlayerEid = v.Eid
         local bIsPhantom = v:IsPhantom()
         PlayersInfo[#PlayersInfo].IsPhantom = bIsPhantom
         if bIsPhantom then

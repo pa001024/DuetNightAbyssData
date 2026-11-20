@@ -656,12 +656,12 @@ local function FormatAffixAddAttrsRange(Range)
   return table.concat(Texts, "\n")
 end
 
-local function FormatAffixEffectText(ResolvedAffix, FormatValue, AffixRange)
+local function FormatAffixEffectText(ResolvedAffix, FormatValue, AffixRange, bUnique)
   if not ResolvedAffix or not ResolvedAffix.Row then
     return ""
   end
   local AffixConfig = ResolvedAffix.Row
-  if AffixConfig.AddSkillLevel ~= nil then
+  if AffixConfig.AddSkillLevel ~= nil and not bUnique then
     local ValueText = string.format("%d", CommonUtils.Round(ResolvedAffix.Result.Value))
     ValueText = FormatValue and FormatValue(ValueText, ResolvedAffix) or ValueText
     local AffixDes = AffixConfig.AffixDes and GText(AffixConfig.AffixDes) or ""
@@ -723,8 +723,8 @@ function M.ResolveEquipmentAffix(Equip, Affix, AffixIndex)
   }
 end
 
-function M.FormatEquipmentAffixEffectText(EquipAffix, FormatValue, AffixRange)
-  return FormatAffixEffectText(EquipAffix, FormatValue, AffixRange)
+function M.FormatEquipmentAffixEffectText(EquipAffix, FormatValue, AffixRange, bUnique)
+  return FormatAffixEffectText(EquipAffix, FormatValue, AffixRange, bUnique)
 end
 
 function M.ResolveEquipmentAffixRange(AffixId)

@@ -931,11 +931,21 @@ function BP_EMGameInstance_C:RecordCombatData()
   PrintTable(self.CombatData, 5)
 end
 
+local function BuildTeammateDataByEid(TeammateData)
+  local TeammateDataByEid = {}
+  for _, Data in ipairs(TeammateData) do
+    if Data.TeammateEid then
+      TeammateDataByEid[Data.TeammateEid] = Data
+    end
+  end
+  return TeammateDataByEid
+end
+
 function BP_EMGameInstance_C:CalculateMVP()
   local ScenePlayers = self.ScenePlayers
   local PhantomsData = self.CombatData.PhantomAttrInfos
   local TeammateData = self.CombatData.TeammateDamageInfos or {}
-  local CurTeammateNum = 0
+  local TeammateDataByEid = BuildTeammateDataByEid(TeammateData)
   local RealPlayerNum = 0
   for _, Player in ipairs(ScenePlayers) do
     if Player.IsMainPlayer or not Player.IsPhantom then
@@ -988,10 +998,11 @@ function BP_EMGameInstance_C:CalculateMVP()
       if Player.IsMainPlayer then
         Damage = self.CombatData.TotalDamage
       elseif not Player.IsPhantom then
-        CurTeammateNum = CurTeammateNum + 1
-        local Teammate = TeammateData[CurTeammateNum]
+        local Teammate = TeammateDataByEid[Player.ScenePlayerEid]
         if Teammate then
           Damage = Teammate.FinalDamage
+        else
+          DebugPrint("Error CalculateMVP TeammateData is nil", Player.ScenePlayerEid, Player.ScenePlayerName)
         end
       else
         local PhantomData
@@ -2869,8 +2880,8 @@ function BP_EMGameInstance_C:CalcPlayersMVPData()
   local ScenePlayers = self.ScenePlayers
   local PhantomsData = self.CombatData.PhantomAttrInfos
   local TeammateData = self.CombatData.TeammateDamageInfos or {}
+  local TeammateDataByEid = BuildTeammateDataByEid(TeammateData)
   local TeammateNum = self.CombatData.TeammateNum or 0
-  local CurTeammateNum = 0
   local DamageOffset = 0
   TeamTotalDamage = self.CombatData.TotalDamage
   TeamTotalTakedDamage = self.CombatData.TakedDamage
@@ -3003,8 +3014,7 @@ function BP_EMGameInstance_C:CalcPlayersMVPData()
             Value = self.CombatData.MaxComboCount
           }
         elseif not Player.IsPhantom then
-          CurTeammateNum = CurTeammateNum + 1
-          local Teammate = TeammateData[CurTeammateNum]
+          local Teammate = TeammateDataByEid[Player.ScenePlayerEid]
           if Teammate then
             AllPlayerBattleData[1].Damage[CurPlayerIndex] = {
               PlayerIndex = PlayerIndex,
@@ -3034,6 +3044,8 @@ function BP_EMGameInstance_C:CalcPlayersMVPData()
               PlayerIndex = PlayerIndex,
               Value = Teammate.MaxComboCount
             }
+          else
+            DebugPrint("Error CalcPlayersMVPData TeammateData is nil", Player.ScenePlayerEid, Player.ScenePlayerName)
           end
         else
           local Phantom = self:GetPhantomInfo(Player.RoleId, PhantomsData, Player.IsMainPlayerPhantom)

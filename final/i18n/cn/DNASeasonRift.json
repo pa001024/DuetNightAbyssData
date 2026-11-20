@@ -35204,7 +35204,7 @@
       "id": 2,
       "rankType": 2,
       "rankSubType": 1,
-      "capacity": 500,
+      "capacity": 1000,
       "viewCapacity": 200,
       "rankTypeName": "Role",
       "serverRankType": "RiftRoleRank",
@@ -35214,7 +35214,7 @@
       "id": 3,
       "rankType": 2,
       "rankSubType": 2,
-      "capacity": 200,
+      "capacity": 1000,
       "viewCapacity": 200,
       "rankTypeName": "Role",
       "serverRankType": "RiftRoleRank",
@@ -35224,7 +35224,7 @@
       "id": 4,
       "rankType": 2,
       "rankSubType": 3,
-      "capacity": 200,
+      "capacity": 1000,
       "viewCapacity": 200,
       "rankTypeName": "Role",
       "serverRankType": "RiftRoleRank",
@@ -35234,7 +35234,7 @@
       "id": 5,
       "rankType": 2,
       "rankSubType": 4,
-      "capacity": 200,
+      "capacity": 1000,
       "viewCapacity": 200,
       "rankTypeName": "Role",
       "serverRankType": "RiftRoleRank",
@@ -35244,7 +35244,7 @@
       "id": 6,
       "rankType": 2,
       "rankSubType": 5,
-      "capacity": 200,
+      "capacity": 1000,
       "viewCapacity": 200,
       "rankTypeName": "Role",
       "serverRankType": "RiftRoleRank",
@@ -35254,7 +35254,7 @@
       "id": 7,
       "rankType": 2,
       "rankSubType": 6,
-      "capacity": 200,
+      "capacity": 1000,
       "viewCapacity": 200,
       "rankTypeName": "Role",
       "serverRankType": "RiftRoleRank",
@@ -35298,7 +35298,7 @@
       "rankType": 1,
       "rankRange": [
         1,
-        500
+        1000
       ],
       "rewardType": 1,
       "rewardMailId": 10091,
@@ -35356,7 +35356,7 @@
       "rankType": 1,
       "rankRange": [
         1,
-        500
+        1000
       ],
       "rewardType": 1,
       "rewardMailId": 10091,
@@ -35414,7 +35414,7 @@
       "rankType": 1,
       "rankRange": [
         1,
-        500
+        1000
       ],
       "rewardType": 1,
       "rewardMailId": 10091,
@@ -35449,6 +35449,456 @@
       "rewardMailId": 10091,
       "rankTypeName": "Role",
       "groupLetter": "A",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "subSeasonId": 1001,
+      "rankType": 2,
+      "rankSubType": 2,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "B",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "subSeasonId": 1001,
+      "rankType": 2,
+      "rankSubType": 3,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "C",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "subSeasonId": 1001,
+      "rankType": 2,
+      "rankSubType": 4,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "D",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "subSeasonId": 1001,
+      "rankType": 2,
+      "rankSubType": 5,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "E",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "subSeasonId": 1001,
+      "rankType": 2,
+      "rankSubType": 6,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "F",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "subSeasonId": 1002,
+      "rankType": 2,
+      "rankSubType": 2,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "B",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "subSeasonId": 1002,
+      "rankType": 2,
+      "rankSubType": 3,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "C",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "subSeasonId": 1002,
+      "rankType": 2,
+      "rankSubType": 4,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "D",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "subSeasonId": 1002,
+      "rankType": 2,
+      "rankSubType": 5,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "E",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "subSeasonId": 1002,
+      "rankType": 2,
+      "rankSubType": 6,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "F",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "subSeasonId": 1003,
+      "rankType": 2,
+      "rankSubType": 2,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "B",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "subSeasonId": 1003,
+      "rankType": 2,
+      "rankSubType": 3,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "C",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "subSeasonId": 1003,
+      "rankType": 2,
+      "rankSubType": 4,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "D",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "subSeasonId": 1003,
+      "rankType": 2,
+      "rankSubType": 5,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "E",
+      "rewardTypeName": "Period",
+      "mail": {
+        "title": "螺旋迷境排行奖励",
+        "content": "感谢您参与螺旋迷境挑战，您已达到本期排行奖励条件，请查收附件奖励",
+        "timeLimitDays": 30,
+        "ifStar": true
+      },
+      "rewardId": 82054,
+      "items": [
+        {
+          "type": "HeadFrame",
+          "id": 10054,
+          "count": 1,
+          "name": "螺旋迷境（限时）"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "subSeasonId": 1003,
+      "rankType": 2,
+      "rankSubType": 6,
+      "rankRange": [
+        1,
+        200
+      ],
+      "rewardType": 1,
+      "rewardMailId": 10091,
+      "rankTypeName": "Role",
+      "groupLetter": "F",
       "rewardTypeName": "Period",
       "mail": {
         "title": "螺旋迷境排行奖励",

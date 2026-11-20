@@ -479,7 +479,7 @@ return ReadOnly("EventMain", {
   },
   [101023] = {
     EventBgBPPathPC = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/WarmUp/Lilikou/WBP_Activity_WarmUp_Lilikou_BG.WBP_Activity_WarmUp_Lilikou_BG'",
-    EventBgSound = "/ui/activity/kajia_sign_in_1_7_entrance_loop",
+    EventBgSound = "/ui/activity/countdown_1_7_entrance_loop",
     EventDes = "Event_Des_101023",
     EventEndTime = LocalTimeProxy(1800090000),
     EventEndTimeMail = T.RT_1,
@@ -2568,6 +2568,7 @@ return ReadOnly("EventMain", {
   [10302105] = {
     EventBgBPPathMobile = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_BG_NineTails.WBP_LimitedPrizePool_BG_NineTails'",
     EventBgBPPathPC = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_BG_NineTails.WBP_LimitedPrizePool_BG_NineTails'",
+    EventBgSound = "/ui/activity/limit_gift_pool_jiuweihu_entrance_loop",
     EventCoinId = T.RT_6,
     EventDes = "Event_Des_10302105",
     EventEndTime = LocalTimeProxy(1801472400),

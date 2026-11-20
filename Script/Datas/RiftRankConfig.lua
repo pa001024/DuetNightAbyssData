@@ -12,42 +12,42 @@ return ReadOnly("RiftRankConfig", {
     ViewCapacity = 500
   },
   [2] = {
-    Capacity = 500,
+    Capacity = 1000,
     ID = 2,
     RankSubType = 1,
     RankType = 2,
     ViewCapacity = 200
   },
   [3] = {
-    Capacity = 200,
+    Capacity = 1000,
     ID = 3,
     RankSubType = 2,
     RankType = 2,
     ViewCapacity = 200
   },
   [4] = {
-    Capacity = 200,
+    Capacity = 1000,
     ID = 4,
     RankSubType = 3,
     RankType = 2,
     ViewCapacity = 200
   },
   [5] = {
-    Capacity = 200,
+    Capacity = 1000,
     ID = 5,
     RankSubType = 4,
     RankType = 2,
     ViewCapacity = 200
   },
   [6] = {
-    Capacity = 200,
+    Capacity = 1000,
     ID = 6,
     RankSubType = 5,
     RankType = 2,
     ViewCapacity = 200
   },
   [7] = {
-    Capacity = 200,
+    Capacity = 1000,
     ID = 7,
     RankSubType = 6,
     RankType = 2,

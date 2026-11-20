@@ -1909,13 +1909,15 @@ return {
         ResurgencePoint = "",
         bUseQuestCoordinate = false,
         bDeadTriggerQuestFail = false,
-        IsFairyLand = false,
+        IsFairyLand = true,
         SubRegionId = 103201,
         SubRegionIdList = {},
         StoryGuideType = "Point",
-        StoryGuidePointName = "movetPoint01",
+        StoryGuidePointName = "",
         JumpId = 0,
-        IsBacktrack = false
+        IsBacktrack = false,
+        FairyLandStaticCreatorId = 0,
+        FairyLandDeliverIndex = 1
       },
       questNodeData = {
         lineData = {
@@ -2040,13 +2042,15 @@ return {
         ResurgencePoint = "",
         bUseQuestCoordinate = false,
         bDeadTriggerQuestFail = false,
-        IsFairyLand = false,
+        IsFairyLand = true,
         SubRegionId = 103201,
         SubRegionIdList = {},
         StoryGuideType = "Point",
-        StoryGuidePointName = "movetPoint01",
+        StoryGuidePointName = "",
         JumpId = 0,
-        IsBacktrack = false
+        IsBacktrack = false,
+        FairyLandStaticCreatorId = 0,
+        FairyLandDeliverIndex = 1
       },
       questNodeData = {
         lineData = {

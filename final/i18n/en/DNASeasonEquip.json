@@ -9337,7 +9337,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Katya</>'s [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by 261.9% in [Rapid Fire Mode], 338.4% in [Piercing Mode] and 422.7% in [Bombardment Mode].",
+      "desc": "<H>Katya</>'s [Ready, Aim, Meow!] no longer consumes [Destructive Inspiration] over time, summons small [Kitty Cannon] units or provides buffs. Instead, Katya takes direct control of a [Kitty Cannon] to attack. Compared with the small [Kitty Cannon] units' original values, its damage multipliers increase by 319.3% in [Rapid Fire Mode], 408.9% in [Piercing Mode] and 508.2% in [Bombardment Mode].",
       "charIds": [
         3203
       ]
@@ -9354,7 +9354,7 @@
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
-      "desc": "<H>Katya</>'s [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds 300.0, it consumes 1.0 stacks of [Pyro Disruption] on its target, dealing one additional instance of 500.0% Pyro Overflow Damage to that target.",
+      "desc": "<H>Katya</>'s [Kitty Cannon] is enhanced: each time [Kitty Cannon] deals damage while [Destructive Inspiration] exceeds 300.0, it consumes 1.0 stacks of [Pyro Disruption] on its target, dealing one additional instance of 700.0% Pyro Overflow Damage to that target.",
       "charIds": [
         3203
       ]

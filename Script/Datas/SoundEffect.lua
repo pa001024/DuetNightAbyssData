@@ -2039,6 +2039,27 @@ return ReadOnly("SoundEffect", {
     SoundId = 320317,
     SoundPath = "event:/sfx/player/Kajia/anjin_sushe_loop"
   },
+  [320318] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_sushe_hit"
+    },
+    SoundId = 320318,
+    SoundPath = "event:/sfx/player/Kajia/anjin_sushe_hit"
+  },
+  [320319] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_hongzha_hit"
+    },
+    SoundId = 320319,
+    SoundPath = "event:/sfx/player/Kajia/anjin_hongzha_hit"
+  },
+  [320320] = {
+    ReplaceSoundID = {
+      [320399] = "event:/sfx/player/Kajia01/anjin_guanchuan_hit"
+    },
+    SoundId = 320320,
+    SoundPath = "event:/sfx/player/Kajia/anjin_guanchuan_hit"
+  },
   [330101] = {
     NumLimit = 5,
     SoundId = 330101,

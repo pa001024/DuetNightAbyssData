@@ -172257,7 +172257,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 1,
           Type = "SkillEffects",
-          Value = 7.4434
+          Value = 8.6257
         }
       },
       [2] = {
@@ -172266,7 +172266,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 2,
           Type = "SkillEffects",
-          Value = 9.097
+          Value = 10.5421
         }
       },
       [3] = {
@@ -172275,7 +172275,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 3,
           Type = "SkillEffects",
-          Value = 10.7507
+          Value = 12.4584
         }
       },
       [4] = {
@@ -172284,7 +172284,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 4,
           Type = "SkillEffects",
-          Value = 12.4044
+          Value = 14.3748
         }
       },
       [5] = {
@@ -172293,7 +172293,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 5,
           Type = "SkillEffects",
-          Value = 14.0581
+          Value = 16.2911
         }
       },
       [6] = {
@@ -172302,7 +172302,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 6,
           Type = "SkillEffects",
-          Value = 15.7117
+          Value = 18.2075
         }
       },
       [7] = {
@@ -172311,7 +172311,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 7,
           Type = "SkillEffects",
-          Value = 17.3654
+          Value = 20.1238
         }
       },
       [8] = {
@@ -172320,7 +172320,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 8,
           Type = "SkillEffects",
-          Value = 19.0191
+          Value = 22.0402
         }
       },
       [9] = {
@@ -172329,7 +172329,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 9,
           Type = "SkillEffects",
-          Value = 20.6728
+          Value = 23.9565
         }
       },
       [10] = {
@@ -172338,7 +172338,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 10,
           Type = "SkillEffects",
-          Value = 22.3265
+          Value = 25.8729
         }
       },
       [11] = {
@@ -172347,7 +172347,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 11,
           Type = "SkillEffects",
-          Value = 23.9801
+          Value = 27.7892
         }
       },
       [12] = {
@@ -172356,7 +172356,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 12,
           Type = "SkillEffects",
-          Value = 25.6338
+          Value = 29.7056
         }
       },
       [13] = {
@@ -172365,7 +172365,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 13,
           Type = "SkillEffects",
-          Value = 27.2875
+          Value = 31.622
         }
       },
       [14] = {
@@ -172374,7 +172374,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 14,
           Type = "SkillEffects",
-          Value = 28.9412
+          Value = 33.5383
         }
       },
       [15] = {
@@ -172383,7 +172383,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 15,
           Type = "SkillEffects",
-          Value = 30.5948
+          Value = 35.4547
         }
       },
       [16] = {
@@ -172392,7 +172392,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 16,
           Type = "SkillEffects",
-          Value = 32.2485
+          Value = 37.371
         }
       },
       [17] = {
@@ -172401,7 +172401,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 17,
           Type = "SkillEffects",
-          Value = 33.9022
+          Value = 39.2874
         }
       },
       [18] = {
@@ -172410,7 +172410,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 18,
           Type = "SkillEffects",
-          Value = 35.5559
+          Value = 41.2037
         }
       },
       [19] = {
@@ -172419,7 +172419,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 19,
           Type = "SkillEffects",
-          Value = 37.2095
+          Value = 43.1201
         }
       },
       [20] = {
@@ -172428,7 +172428,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 20,
           Type = "SkillEffects",
-          Value = 38.8632
+          Value = 45.0364
         }
       },
       [21] = {
@@ -172437,7 +172437,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 21,
           Type = "SkillEffects",
-          Value = 40.5169
+          Value = 46.9528
         }
       },
       [22] = {
@@ -172446,7 +172446,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 22,
           Type = "SkillEffects",
-          Value = 42.1706
+          Value = 48.8692
         }
       },
       [23] = {
@@ -172455,7 +172455,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 23,
           Type = "SkillEffects",
-          Value = 43.8243
+          Value = 50.7855
         }
       },
       [24] = {
@@ -172464,7 +172464,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 24,
           Type = "SkillEffects",
-          Value = 45.4779
+          Value = 52.7019
         }
       },
       [25] = {
@@ -172473,7 +172473,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 25,
           Type = "SkillEffects",
-          Value = 47.1316
+          Value = 54.6182
         }
       },
       [26] = {
@@ -172482,7 +172482,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 26,
           Type = "SkillEffects",
-          Value = 48.7853
+          Value = 56.5346
         }
       },
       [27] = {
@@ -172491,7 +172491,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 27,
           Type = "SkillEffects",
-          Value = 50.439
+          Value = 58.4509
         }
       },
       [28] = {
@@ -172500,7 +172500,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 28,
           Type = "SkillEffects",
-          Value = 52.0926
+          Value = 60.3673
         }
       },
       [29] = {
@@ -172509,7 +172509,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 29,
           Type = "SkillEffects",
-          Value = 53.7463
+          Value = 62.2836
         }
       },
       [30] = {
@@ -172518,7 +172518,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 30,
           Type = "SkillEffects",
-          Value = 55.4
+          Value = 64.2
         }
       }
     },
@@ -172529,7 +172529,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 1,
           Type = "SkillEffects",
-          Value = 27.5662
+          Value = 31.9972
         }
       },
       [2] = {
@@ -172538,7 +172538,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 2,
           Type = "SkillEffects",
-          Value = 33.695
+          Value = 39.1111
         }
       },
       [3] = {
@@ -172547,7 +172547,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 3,
           Type = "SkillEffects",
-          Value = 39.8237
+          Value = 46.225
         }
       },
       [4] = {
@@ -172556,7 +172556,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 4,
           Type = "SkillEffects",
-          Value = 45.9525
+          Value = 53.3389
         }
       },
       [5] = {
@@ -172565,7 +172565,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 5,
           Type = "SkillEffects",
-          Value = 52.0812
+          Value = 60.4528
         }
       },
       [6] = {
@@ -172574,7 +172574,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 6,
           Type = "SkillEffects",
-          Value = 58.21
+          Value = 67.5667
         }
       },
       [7] = {
@@ -172583,7 +172583,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 7,
           Type = "SkillEffects",
-          Value = 64.3387
+          Value = 74.6806
         }
       },
       [8] = {
@@ -172592,7 +172592,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 8,
           Type = "SkillEffects",
-          Value = 70.4675
+          Value = 81.7945
         }
       },
       [9] = {
@@ -172601,7 +172601,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 9,
           Type = "SkillEffects",
-          Value = 76.5962
+          Value = 88.9083
         }
       },
       [10] = {
@@ -172610,7 +172610,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 10,
           Type = "SkillEffects",
-          Value = 82.725
+          Value = 96.0222
         }
       },
       [11] = {
@@ -172619,7 +172619,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 11,
           Type = "SkillEffects",
-          Value = 88.8537
+          Value = 103.1361
         }
       },
       [12] = {
@@ -172628,7 +172628,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 12,
           Type = "SkillEffects",
-          Value = 94.9825
+          Value = 110.25
         }
       },
       [13] = {
@@ -172637,7 +172637,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 13,
           Type = "SkillEffects",
-          Value = 101.1112
+          Value = 117.3639
         }
       },
       [14] = {
@@ -172646,7 +172646,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 14,
           Type = "SkillEffects",
-          Value = 107.24
+          Value = 124.4778
         }
       },
       [15] = {
@@ -172655,7 +172655,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 15,
           Type = "SkillEffects",
-          Value = 113.3687
+          Value = 131.5917
         }
       },
       [16] = {
@@ -172664,7 +172664,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 16,
           Type = "SkillEffects",
-          Value = 119.4975
+          Value = 138.7056
         }
       },
       [17] = {
@@ -172673,7 +172673,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 17,
           Type = "SkillEffects",
-          Value = 125.6262
+          Value = 145.8194
         }
       },
       [18] = {
@@ -172682,7 +172682,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 18,
           Type = "SkillEffects",
-          Value = 131.755
+          Value = 152.9333
         }
       },
       [19] = {
@@ -172691,7 +172691,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 19,
           Type = "SkillEffects",
-          Value = 137.8837
+          Value = 160.0472
         }
       },
       [20] = {
@@ -172700,7 +172700,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 20,
           Type = "SkillEffects",
-          Value = 144.0125
+          Value = 167.1611
         }
       },
       [21] = {
@@ -172709,7 +172709,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 21,
           Type = "SkillEffects",
-          Value = 150.1412
+          Value = 174.275
         }
       },
       [22] = {
@@ -172718,7 +172718,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 22,
           Type = "SkillEffects",
-          Value = 156.27
+          Value = 181.3889
         }
       },
       [23] = {
@@ -172727,7 +172727,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 23,
           Type = "SkillEffects",
-          Value = 162.3987
+          Value = 188.5028
         }
       },
       [24] = {
@@ -172736,7 +172736,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 24,
           Type = "SkillEffects",
-          Value = 168.5275
+          Value = 195.6167
         }
       },
       [25] = {
@@ -172745,7 +172745,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 25,
           Type = "SkillEffects",
-          Value = 174.6562
+          Value = 202.7306
         }
       },
       [26] = {
@@ -172754,7 +172754,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 26,
           Type = "SkillEffects",
-          Value = 180.785
+          Value = 209.8444
         }
       },
       [27] = {
@@ -172763,7 +172763,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 27,
           Type = "SkillEffects",
-          Value = 186.9137
+          Value = 216.9583
         }
       },
       [28] = {
@@ -172772,7 +172772,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 28,
           Type = "SkillEffects",
-          Value = 193.0425
+          Value = 224.0722
         }
       },
       [29] = {
@@ -172781,7 +172781,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 29,
           Type = "SkillEffects",
-          Value = 199.1712
+          Value = 231.1861
         }
       },
       [30] = {
@@ -172790,7 +172790,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 30,
           Type = "SkillEffects",
-          Value = 205.3
+          Value = 238.3
         }
       }
     },
@@ -172801,7 +172801,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 1,
           Type = "SkillEffects",
-          Value = 19.9568
+          Value = 23.2225
         }
       },
       [2] = {
@@ -172810,7 +172810,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 2,
           Type = "SkillEffects",
-          Value = 24.3893
+          Value = 28.3803
         }
       },
       [3] = {
@@ -172819,7 +172819,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 3,
           Type = "SkillEffects",
-          Value = 28.8219
+          Value = 33.5382
         }
       },
       [4] = {
@@ -172828,7 +172828,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 4,
           Type = "SkillEffects",
-          Value = 33.2544
+          Value = 38.696
         }
       },
       [5] = {
@@ -172837,7 +172837,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 5,
           Type = "SkillEffects",
-          Value = 37.6869
+          Value = 43.8539
         }
       },
       [6] = {
@@ -172846,7 +172846,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 6,
           Type = "SkillEffects",
-          Value = 42.1194
+          Value = 49.0117
         }
       },
       [7] = {
@@ -172855,7 +172855,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 7,
           Type = "SkillEffects",
-          Value = 46.552
+          Value = 54.1695
         }
       },
       [8] = {
@@ -172864,7 +172864,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 8,
           Type = "SkillEffects",
-          Value = 50.9845
+          Value = 59.3274
         }
       },
       [9] = {
@@ -172873,7 +172873,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 9,
           Type = "SkillEffects",
-          Value = 55.417
+          Value = 64.4852
         }
       },
       [10] = {
@@ -172882,7 +172882,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 10,
           Type = "SkillEffects",
-          Value = 59.8495
+          Value = 69.6431
         }
       },
       [11] = {
@@ -172891,7 +172891,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 11,
           Type = "SkillEffects",
-          Value = 64.282
+          Value = 74.8009
         }
       },
       [12] = {
@@ -172900,7 +172900,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 12,
           Type = "SkillEffects",
-          Value = 68.7146
+          Value = 79.9588
         }
       },
       [13] = {
@@ -172909,7 +172909,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 13,
           Type = "SkillEffects",
-          Value = 73.1471
+          Value = 85.1166
         }
       },
       [14] = {
@@ -172918,7 +172918,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 14,
           Type = "SkillEffects",
-          Value = 77.5796
+          Value = 90.2745
         }
       },
       [15] = {
@@ -172927,7 +172927,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 15,
           Type = "SkillEffects",
-          Value = 82.0121
+          Value = 95.4323
         }
       },
       [16] = {
@@ -172936,7 +172936,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 16,
           Type = "SkillEffects",
-          Value = 86.4447
+          Value = 100.5902
         }
       },
       [17] = {
@@ -172945,7 +172945,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 17,
           Type = "SkillEffects",
-          Value = 90.8772
+          Value = 105.748
         }
       },
       [18] = {
@@ -172954,7 +172954,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 18,
           Type = "SkillEffects",
-          Value = 95.3097
+          Value = 110.9059
         }
       },
       [19] = {
@@ -172963,7 +172963,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 19,
           Type = "SkillEffects",
-          Value = 99.7422
+          Value = 116.0637
         }
       },
       [20] = {
@@ -172972,7 +172972,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 20,
           Type = "SkillEffects",
-          Value = 104.1748
+          Value = 121.2215
         }
       },
       [21] = {
@@ -172981,7 +172981,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 21,
           Type = "SkillEffects",
-          Value = 108.6073
+          Value = 126.3794
         }
       },
       [22] = {
@@ -172990,7 +172990,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 22,
           Type = "SkillEffects",
-          Value = 113.0398
+          Value = 131.5372
         }
       },
       [23] = {
@@ -172999,7 +172999,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 23,
           Type = "SkillEffects",
-          Value = 117.4723
+          Value = 136.6951
         }
       },
       [24] = {
@@ -173008,7 +173008,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 24,
           Type = "SkillEffects",
-          Value = 121.9049
+          Value = 141.8529
         }
       },
       [25] = {
@@ -173017,7 +173017,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 25,
           Type = "SkillEffects",
-          Value = 126.3374
+          Value = 147.0108
         }
       },
       [26] = {
@@ -173026,7 +173026,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 26,
           Type = "SkillEffects",
-          Value = 130.7699
+          Value = 152.1686
         }
       },
       [27] = {
@@ -173035,7 +173035,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 27,
           Type = "SkillEffects",
-          Value = 135.2024
+          Value = 157.3265
         }
       },
       [28] = {
@@ -173044,7 +173044,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 28,
           Type = "SkillEffects",
-          Value = 139.635
+          Value = 162.4843
         }
       },
       [29] = {
@@ -173053,7 +173053,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 29,
           Type = "SkillEffects",
-          Value = 144.0675
+          Value = 167.6422
         }
       },
       [30] = {
@@ -173062,7 +173062,7 @@ return ReadOnly("SkillGrow", {
           Index = 1,
           Level = 30,
           Type = "SkillEffects",
-          Value = 148.5
+          Value = 172.8
         }
       }
     },

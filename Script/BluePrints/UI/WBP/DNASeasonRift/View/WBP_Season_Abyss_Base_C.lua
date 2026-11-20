@@ -2436,7 +2436,14 @@ function M:BuildRankParams(TopNBySeason, SelfBySeason)
           return self:OpenRankRoleGroupDialog(Owner)
         end
       },
-      ShowTeam = {bEnable = true, bDefaultChecked = false},
+      ShowTeam = {
+        bEnable = true,
+        bDefaultChecked = false,
+        HideWhenEmptyByPrimaryTab = {
+          [CommonConst.RiftRankType.Solo] = true,
+          [CommonConst.RiftRankType.Role] = true
+        }
+      },
       SortVisible = M.bEnableSquadVisibleSwitch and {
         Options = BuildSquadVisibleOptions(),
         RebuildOptions = BuildSquadVisibleOptions
@@ -2450,6 +2457,7 @@ function M:BuildRankParams(TopNBySeason, SelfBySeason)
     end,
     ResetTimeTipText = SeasonAbyssRankingUtils.GetResetTimeTipText(),
     bUseTabHideUIButton = not self:IsPcPlatform(),
+    bHidePreviewWhenEmpty = true,
     FillRankingEmptyContent = true
   }
   for Key, Value in pairs(CurBoard) do
@@ -2747,6 +2755,8 @@ function M:OpenRankRewardPreview(Owner)
       bDescIsRaw = true,
       RewardItems = PopupParams.RewardItems,
       EndTime = PopupParams.EndTime,
+      TipText = PopupParams.TipText,
+      bTipIsRaw = PopupParams.bTipIsRaw,
       OnClose = PopupParams.OnCloseCallbackFunction
     })
   end
@@ -2784,9 +2794,37 @@ function M:BuildRankRewardItems()
 end
 
 function M:GetRankRewardTime()
-  local SeasonList = self:GetRankSeasonList()
-  local CurSeason = SeasonList[self:GetCurRankSeasonIndex(SeasonList)]
-  return CurSeason and CurSeason.Cfg.EndTime or nil
+  local SubSeasonId = self:GetRankRewardSubSeasonId()
+  local Season = SubSeasonId and DataMgr.RiftSeason[SubSeasonId]
+  local PeriodConfig = DataMgr.RiftGlobal.RiftRankRewardTime
+  local PeriodWeeks = PeriodConfig and PeriodConfig.ConstantValue
+  if not (Season and Season.StartTime and Season.EndTime and PeriodWeeks) or PeriodWeeks <= 0 then
+    return nil
+  end
+  local StartTime = type(Season.StartTime) == "table" and Season.StartTime:GetTime() or Season.StartTime
+  local EndTime = type(Season.EndTime) == "table" and Season.EndTime:GetTime() or Season.EndTime
+  local Now = TimeUtils.NowTime()
+  if EndTime <= Now then
+    return nil
+  end
+  local StartDate = TimeUtils.TimestampToDataObj(StartTime)
+  local Sunday = StartDate.day - (StartDate.wday + 5) % 7 + PeriodWeeks * 7 - 1
+  local RewardTime = TimeUtils.DataToTimestamp(StartDate.year, StartDate.month, Sunday, table.unpack(CommonConst.GAME_REFRESH_HMS))
+  local PeriodSeconds = PeriodWeeks * CommonConst.SECOND_IN_WEEKDAY
+  if StartTime > RewardTime then
+    RewardTime = RewardTime + PeriodSeconds
+  end
+  if Now >= RewardTime then
+    RewardTime = RewardTime + (math.floor((Now - RewardTime) / PeriodSeconds) + 1) * PeriodSeconds
+  end
+  if EndTime < RewardTime then
+    return nil
+  end
+  for _, Reward in pairs(DataMgr.RiftRankReward or {}) do
+    if Reward.SubSeasonID == SubSeasonId and Reward.RewardType == CommonConst.RiftRankRewardType.Period then
+      return RewardTime
+    end
+  end
 end
 
 function M:GetRankRewardSubSeasonId()

@@ -1619,6 +1619,9 @@ function WBP_GameStartMainPage_C:OnRepairGameFailed()
 end
 
 function WBP_GameStartMainPage_C:OnPatchFailed(UpdateEvent, bRetry)
+  if (UpdateEvent == EUpdateEvent.GetRemoteVersionFailed or UpdateEvent == EUpdateEvent.GetRemotePakListFailed) and self:TryRecoverHarmonyExamineCDN() then
+    return
+  end
   if UpdateEvent == EUpdateEvent.GetRemoteVersionFailed then
     if bRetry then
       local GameMode = UGameplayStatics.GetGameMode(self)
@@ -1712,6 +1715,7 @@ function WBP_GameStartMainPage_C:OnPatchPreSuccess(bFrist)
 end
 
 function WBP_GameStartMainPage_C:OnPatchFinished(bFrist)
+  self.bRetriedHarmonyExamineCDN = nil
   local totalVersionNumber = UE.AHotUpdateGameMode.GetTotalVersionNumber()
   self.Text_Version:SetText(totalVersionNumber)
   self.PatchFinish = true
@@ -1888,7 +1892,42 @@ function WBP_GameStartMainPage_C:ShowPatchResourcePopUI(BaseSize, TotalSize)
   UIManager:ShowCommonPopupUI(100329, Params, self)
 end
 
+function WBP_GameStartMainPage_C:TryRecoverHarmonyExamineCDN()
+  if self.bRetriedHarmonyExamineCDN or UGameplayStatics.GetPlatformName() ~= "OpenHarmony" or not AHotUpdateGameMode.IsExamineDistribution() then
+    return false
+  end
+  local Settings = UE4.UGameConfigSetttings.Get()
+  local CurrentCDN = Settings.HotUpdateExamineCDNUrl
+  local NormalCDNs = Settings.RealCDN and DataMgr.ExternalCDNWeight or DataMgr.InternalCDNWeight
+  local GameMode = UGameplayStatics.GetGameMode(self)
+  if not NormalCDNs[CurrentCDN] or not IsValid(GameMode) then
+    return false
+  end
+  local ExamineCDN, MaxWeight
+  local bIsGlobal = AHotUpdateGameMode.IsGlobalPak()
+  for CDN, Info in pairs(DataMgr.ExamineCDNWeight) do
+    if Info.IsGlobal == bIsGlobal and (not MaxWeight or MaxWeight < Info.Weight) then
+      ExamineCDN, MaxWeight = CDN, Info.Weight
+    end
+  end
+  if not ExamineCDN then
+    return false
+  end
+  self.bRetriedHarmonyExamineCDN = true
+  Settings.HotUpdateExamineCDNUrl = ExamineCDN
+  self:AddTimer(0.01, function()
+    local CurrentGameMode = UGameplayStatics.GetGameMode(self)
+    if IsValid(CurrentGameMode) then
+      CurrentGameMode:ReGetRemoveVersion()
+    end
+  end)
+  return true
+end
+
 function WBP_GameStartMainPage_C:ShowDownloadBasepakUI(bLargeVersion)
+  if bLargeVersion and self:TryRecoverHarmonyExamineCDN() then
+    return
+  end
   self:ShowPatchPopUI_ForceUpdate(bLargeVersion and 100020 or 100031, function()
     local NewGMHyperLink = GWorld.GameInstance.GMHyperLink
     local PlatformName = UGameplayStatics.GetPlatformName()

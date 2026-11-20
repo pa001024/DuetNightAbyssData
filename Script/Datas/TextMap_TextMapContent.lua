@@ -14794,7 +14794,7 @@ local Data = {
           TextMapContent = "获得<H>3</>颗<H>二级</>宝石"
         },
         Event_TargetDes_1020060204 = {
-          TextMapContent = "升华等级达到<H>60</>级"
+          TextMapContent = "升华等级达到<H>45</>级"
         },
         Event_TargetDes_1020060205 = {
           TextMapContent = "在梦魇迷境中击败<H>“困难Ⅰ”</>或以上难度的<H>西比尔</>"
@@ -14830,7 +14830,7 @@ local Data = {
           TextMapContent = "获得<H>3</>颗任意<H>三级</>宝石"
         },
         Event_TargetDes_1020060304 = {
-          TextMapContent = "升华等级达到<H>75</>级"
+          TextMapContent = "升华等级达到<H>60</>级"
         },
         Event_TargetDes_1020060305 = {
           TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅱ”</>或以上难度的<H>羽化者</>"
@@ -14868,7 +14868,7 @@ local Data = {
           TextMapContent = "累计消耗<H>12</>份旅程记录，提升旅程增益"
         },
         Event_TargetDes_1020060401 = {
-          TextMapContent = "通关“荣耀的迷境”<H>120</>层"
+          TextMapContent = "通关“荣耀的迷境”<H>110</>层"
         },
         Event_TargetDes_1020060402 = {
           TextMapContent = "在<H>“挑战Ⅳ”</>或以上难度下完成<H>10</>次“驱离”或“避险”委托"
@@ -14877,7 +14877,7 @@ local Data = {
           TextMapContent = "获得<H>1</>颗任意<H>四级</>宝石"
         },
         Event_TargetDes_1020060404 = {
-          TextMapContent = "升华等级达到<H>85</>级"
+          TextMapContent = "升华等级达到<H>70</>级"
         },
         Event_TargetDes_1020060405 = {
           TextMapContent = "在梦魇迷境中击败<H>“挑战Ⅴ”</>或以上难度的<H>神秘怪物</>"
@@ -14895,7 +14895,7 @@ local Data = {
           TextMapContent = "附魔<H>6</>次<H>金色</>或以上品质的升华装备"
         },
         Event_TargetDes_1020060501 = {
-          TextMapContent = "通关“荣耀的迷境”<H>130</>层"
+          TextMapContent = "通关“荣耀的迷境”<H>120</>层"
         },
         Event_TargetDes_1020060502 = {
           TextMapContent = "在<H>“挑战Ⅵ”</>或以上难度下完成<H>50</>次“驱离”或“避险”委托"
@@ -14922,7 +14922,7 @@ local Data = {
           TextMapContent = "分解<H>200</>件<H>金色</>或以上品质的升华装备"
         },
         Event_TargetDes_1020060510 = {
-          TextMapContent = "升华等级达到<H>100</>级"
+          TextMapContent = "升华等级达到<H>85</>级"
         },
         Event_TargetDes_10200701 = {
           TextMapContent = "完成活动任务“汽笛为谁而鸣”阶段一"
@@ -37065,7 +37065,7 @@ local Data = {
           TextMapContent = "商品满480月石晶胚减360月石晶胚"
         },
         RESOURCE_DESC_VOUCHER_6 = {
-          TextMapContent = "持有此券，即可以优惠的价格，购买碧霄吟系列的武器形象。"
+          TextMapContent = "商品满1280月石晶胚减300月石晶胚"
         },
         RESOURCE_DESC_WEAPONPIECE = {
           TextMapContent = "力量本归同源，工具是，兵器亦是。正如镰刀本该用于劳作，枪支本应是场烟花。\n通过特殊途径获取，可用于灾厄武器熔炼。"
@@ -53644,7 +53644,7 @@ local Data = {
           TextMapContent = "完成丰饶的迷境中的局内挑战，可获得额外掉落加成。\n击败怪物可获得积分，达到指定积分后解锁下一区域。\n累计积分达到进度槽要求值后会出现首领，击败首领即可完成本层挑战。"
         },
         UIGuide_SeasonAbyss_3 = {
-          TextMapContent = "完成荣耀的迷境，可获得排行成绩。\n单人挑战可参与总榜，并根据使用角色参与角色分组排名；多人挑战可参与多人排名。\n总榜和角色A组榜的玩家，还有机会获得周期奖励。"
+          TextMapContent = "完成荣耀的迷境，可获得排行成绩。\n单人挑战可参与总榜，并根据使用角色参与角色分组排名；多人挑战可参与多人排名。\n总榜前1000名或任一角色分组榜前200名，可获得周期奖励。"
         },
         UIGuide_SeasonBag_1 = {
           TextMapContent = "旅程中获得的装备与道具均存放于背包中"
@@ -82726,7 +82726,7 @@ local Data = {
           TextMapContent = "奖励会以邮件形式发放"
         },
         UI_Rift_RankRewardPreviewDesc = {
-          TextMapContent = "总上榜前%s名/角色A组%s名获得限时头像框"
+          TextMapContent = "总榜前%s名或任一角色分组榜前%s名，可获得限时头像框。"
         },
         UI_Rift_RankRiftDesc = {
           TextMapContent = "提升实力不断挑战强敌，刷新成绩，角逐赛季排行与荣耀。荣耀迷境不设通关奖励，排行榜周期结算时将发放限时荣耀类奖励。"

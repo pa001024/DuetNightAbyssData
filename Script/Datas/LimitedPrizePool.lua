@@ -160,6 +160,7 @@ return ReadOnly("LimitedPrizePool", {
   [10302105] = {
     BigPrizeBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_SelectPrize_NineTails_P.WBP_LimitedPrizePool_SelectPrize_NineTails_P'",
     BigPrizeMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_SelectPrize_NineTails_M.WBP_LimitedPrizePool_SelectPrize_NineTails_M'",
+    BigPrizeSoundEffects = "event:/ui/activity/limit_gift_pool_sub_page_in_jiuweihu",
     BigPrizeVideoPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/Activity/Activity_LimitedPrizePool_BG04.Activity_LimitedPrizePool_BG04'",
     EventId = 10302105,
     ExtraItem = {
@@ -188,6 +189,7 @@ return ReadOnly("LimitedPrizePool", {
     LimitedPrizePoolId = {1011, 1012},
     ProcessBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_Gacha_NineTails_P.WBP_LimitedPrizePool_Gacha_NineTails_P'",
     ProcessMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_Gacha_NineTails_M.WBP_LimitedPrizePool_Gacha_NineTails_M'",
+    ProcessSoundEffects = "event:/ui/activity/limit_gift_pool_gacha_show_jiuweihu",
     ResultBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/PC/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_GetReward_NineTails_P.WBP_LimitedPrizePool_GetReward_NineTails_P'",
     ResultMobileBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Mobile/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_GetReward_NineTails_M.WBP_LimitedPrizePool_GetReward_NineTails_M'",
     RoundBPPath = "WidgetBlueprint'/Game/UI/WBP/Activity/Widget/LimitedPrizePool/NineTails/WBP_LimitedPrizePool_RewardSwitchTip_NineTails.WBP_LimitedPrizePool_RewardSwitchTip_NineTails'"

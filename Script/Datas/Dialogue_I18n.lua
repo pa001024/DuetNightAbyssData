@@ -3398,7 +3398,7 @@ But tears will not stop you. You rise and continue your journey.]],
 "I am a <H>Chanter</> of the Elysian Church. Perhaps I may be of some help to you. I can grant you a dream, and through it, bring you the solace of the divine.]],
     ContentFR = "« Bonjour, voyageur. » Elle cesse de jouer et vous salue d’un léger signe de tête.\n « Je suis une <H>Chanteresse</> de l’Église Élyséenne. Peut-être aurez-vous besoin de mon aide... Je vous offrirai un rêve, afin de vous apporter le réconfort des dieux. »",
     ContentJP = "「ごきげんよう、旅人さん」と彼女は演奏を止め、あなたに軽く会釈した。\n  「私は礼賛会の<up text=\"しおん\">司音</>です。私の助けが必要かもしれません——あなたに夢を授け、神の癒やしをもたらしましょう」",
-    ContentKR = "\"안녕하세요, 여행자님.\"\n그녀가 연주를 멈추고 당신에게 살짝 고개를 숙여 인사한다.\n\"저는 엘리시안 교회의 <H>에코</>라고 해요. 아마 제 도움이 필요하실 것 같네요. 당신에게 꿈을 선사하여 신의 위로를 가져다드릴게요.\"",
+    ContentKR = "\"안녕하세요, 여행자님.\"\n그녀가 연주를 멈추고 당신에게 살짝 고개를 숙여 인사한다.\n\"저는 엘리시안 교회의 <H>성음 사제</>라고 해요. 아마 제 도움이 필요하실 것 같네요. 당신에게 꿈을 선사하여 신의 위로를 가져다드릴게요.\"",
     ContentTC = "「您好，旅人。」她停下彈奏，向你略微頷首致意。\n\n「我是一名傳頌會<H>司音</>。也許您會需要我的幫助——我將予您夢境，為您帶來神的撫慰。」",
     GUID = "0F475A94"
   },
@@ -3410,7 +3410,7 @@ The Elysian faith teaches that dreams are the realm in which mortals commune wit
 You have taken part in such rites before, and more than once heard both the grace and the admonitions of the gods.]],
     ContentFR = "« Chanteresse » — ainsi nomme-t-on une catégorie particulière de prêtresses au sein de l’Église Élyséenne.\n La foi élyséenne enseigne que les rêves sont le lieu où les mortels communient avec les dieux. Les Chanteresses façonnent les songes par la musique, permettant aux fidèles d’effleurer directement la volonté divine.\n Vous avez déjà pris part à de tels sacrements, et entendu plus d’une fois le réconfort et les avertissements des dieux.",
     ContentJP = "「<up text=\"しおん\">司音</>」——それは礼賛会における特殊な聖職者の一種である。\n  エリュシオン正教では、夢は人と神が通じ合う場であると信じられている。そして<up text=\"しおん\">司音</>は調べによって夢を築き、人々が神意に直接触れられるようにするのだ。\n  あなたもかつてこのような聖儀に参列し、何度か神の癒やしと<up text=\"いまし\">戒</>めを授かったことがある。",
-    ContentKR = "'에코', 그것은 엘리시안 교회의 특별한 성직자 계급이다.\n엘리시안 교회는 꿈이 인간과 신이 소통하는 장소라고 믿는다. 그리고 에코는 선율로 꿈의 세계를 빚어내, 사람들이 직접 신의 뜻에 닿을 수 있게 한다.\n당신은 그런 성사에 참여하여, 여러 번 신의 위로와 경고를 들었던 기억이 있다.",
+    ContentKR = "'성음 사제', 그것은 엘리시안 교회의 특별한 성직자 계급이다.\n엘리시안 교회는 꿈이 인간과 신이 소통하는 장소라고 믿는다. 그리고 성음 사제는 선율로 꿈의 세계를 빚어내, 사람들이 직접 신의 뜻에 닿을 수 있게 한다.\n당신은 그런 성사에 참여하여, 여러 번 신의 위로와 경고를 들었던 기억이 있다.",
     ContentTC = "「司音」——那是傳頌會一類特別的神職人員。\n艾利西安正教相信，夢是人與神溝通的場域。而司音則以音律築造夢境，讓人們得以直接觸碰神意。\n你曾參加過這樣的聖事，並數次聆聽過神的撫慰與告誡。",
     GUID = "0F475ABE"
   },
@@ -3545,7 +3545,7 @@ A flicker of surprise passes across her face.
 There is said to be an island whose people have cast aside all worldly ties, seeking eternal salvation within dreams."]],
     ContentFR = "« À Élysium, nul ne refuse un rêve accordé par une Chanteresse. »\n Une légère surprise traverse son visage.\n « Les rêves sont la volonté des dieux. Ils délivrent de toute souffrance. »\n « On raconte que les habitants d’une île ont renoncé à tout ce qui les liait au monde afin de trouver, dans les rêves, un salut éternel. »",
     ContentJP = "「エリュシオンにおいて、<up text=\"しおん\">司音</>が授ける夢を拒む者などおりません」\n  彼女はわずかに驚きの色を見せた。\n  「夢は神の意志であり、あらゆる苦痛を救うものなのです」\n  「ある島の人々は、夢の中での永遠の救済のために現世のすべてを捨てたというのに」",
-    ContentKR = "\"엘리시안에서는 아무도 에코가 주는 꿈을 거부하지 않아요.\"\n여인이 약간 놀라워한다.\n\"꿈은 신의 뜻이고, 모든 고통을 구원할 거예요.\"\n\"어떤 섬의 사람들은 현세의 모든 것을 버리고, 오직 꿈속에서 영원한 구원을 얻기 위해서만 산다고 들었어요.\"",
+    ContentKR = "\"엘리시안에서는 아무도 성음 사제가 주는 꿈을 거부하지 않아요.\"\n여인이 약간 놀라워한다.\n\"꿈은 신의 뜻이고, 모든 고통을 구원할 거예요.\"\n\"어떤 섬의 사람들은 현세의 모든 것을 버리고, 오직 꿈속에서 영원한 구원을 얻기 위해서만 산다고 들었어요.\"",
     ContentTC = "「在艾利西安，沒有人會拒絕一位司音給予的夢。」\n\n女人有些微的驚訝。\n\n「夢是神的旨意，它會拯救一切苦痛。」\n\n「我聽說有一座島上的人們，拋棄塵世的一切，只為在夢中得到永恆的救贖。」",
     GUID = "0F475CB6"
   },

@@ -20,6 +20,7 @@ M.RankEmptyPreviewTag = "RankingEmptyPreview"
 function M:Initialize()
   self._SubTabStripOriginWidth = nil
   self._SubTabStripOriginX = nil
+  self._CoveredCustomDisplayRevision = nil
 end
 
 function M:Construct()
@@ -181,6 +182,9 @@ function M:ReceiveExitState(StackAction)
     return
   end
   self._bStackCovered = true
+  if "PersonInfoPageMain" == IncomingName and self.Avatar then
+    self._CoveredCustomDisplayRevision = self.Avatar.LocalCustomDisplayRevision or 0
+  end
   PreviewLevelHandoffMask.Show(self)
   if self.PreviewScene and self.PreviewScene.ReleaseLevelForStack then
     self.PreviewScene:ReleaseLevelForStack()
@@ -200,6 +204,13 @@ function M:ReceiveEnterState(StackAction)
   if 1 ~= StackAction or not self._bStackCovered then
     return
   end
+  local CoveredRevision = self._CoveredCustomDisplayRevision
+  self._CoveredCustomDisplayRevision = nil
+  local Avatar = self.Avatar
+  local Context = self.PreviewContext
+  if nil ~= CoveredRevision and Avatar and Context and not Context.bBackgroundOnly and CoveredRevision ~= (Avatar.LocalCustomDisplayRevision or 0) and self:IsSelfUid(Context.PendingPreviewUid or self._RankingStickerUid) then
+    RankingAppearancePreview:RequestPreview(Context, Avatar.Uid)
+  end
   self._bStackCovered = nil
   if self.PreviewScene and self.PreviewScene.RestoreLevelForStack then
     self.PreviewScene:RestoreLevelForStack()
@@ -210,7 +221,7 @@ function M:ReceiveEnterState(StackAction)
     if not self._bDefaultArmoryLevelUnloaded then
       PreviewLevelHandoffMask.Hide(self)
     end
-    self:ShowDefaultArmoryPreview(Pending.DummyAvatar, Pending.CharData, Pending.WeaponData)
+    self:ShowDefaultArmoryPreview(Pending.DummyAvatar, Pending.CharData, Pending.WeaponData, Pending.bBackgroundOnly)
   end
 end
 
@@ -218,6 +229,7 @@ function M:Destruct()
   self:CloseOpenedRankHeadMenus()
   self._bRankingShown = false
   self._bStackCovered = nil
+  self._CoveredCustomDisplayRevision = nil
   if self._bIsClosing then
     self:BlockAllUIInput(false)
     self._bIsClosing = false
@@ -285,6 +297,7 @@ function M:OnLoaded(...)
   self._bRankingShown = false
   self._bIsClosing = false
   self._bStackCovered = nil
+  self._CoveredCustomDisplayRevision = nil
   self:DestroyDefaultArmoryPreview()
   if self.PreviewScene then
     self.PreviewScene:Destroy()
@@ -596,9 +609,6 @@ function M:ApplyLeafTabId(LeafTabId)
   end
   self:UpdateRankInfos(LeafTabId)
   self:UpdateSelfInfos(LeafTabId)
-  if self.UpdateShowTeamToggleVisibility then
-    self:UpdateShowTeamToggleVisibility()
-  end
   self:UpdateHeaderInfo(LeafTabId)
   self:UpdateBottomKeyOnSubTabChange()
   if self.Params and type(self.Params.OnTabActivated) == "function" then
@@ -785,9 +795,10 @@ function M:StopRankingResetTimeTick()
   self:RemoveTimer(M.RankingResetTimerKey)
 end
 
-function M:HideHBox_Type()
+function M:UpdateRankHeaderVisibility(bHasRankRows)
   if self.HBox_Type then
-    self.HBox_Type:SetVisibility(UIConst.VisibilityOp.Collapsed)
+    local bShow = bHasRankRows or self.Params and self.Params.bShowHeaderWhenEmpty
+    self.HBox_Type:SetVisibility(bShow and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
   end
 end
 
@@ -797,11 +808,7 @@ function M:UpdateHeaderInfo(TabId)
     return
   end
   local TopNInfo = self.TopNRankInfo and self.TopNRankInfo[TabId]
-  if not TopNInfo or ComRankingUtils.IsEmptyTable(TopNInfo) then
-    self.HBox_Type:SetVisibility(UIConst.VisibilityOp.Collapsed)
-  else
-    self.HBox_Type:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
-  end
+  self:UpdateRankHeaderVisibility(not ComRankingUtils.IsEmptyTable(TopNInfo))
   self.HBox_Type:ClearChildren()
   self.HeaderColumns = {}
   self.QaWidgets = {}
@@ -1086,7 +1093,7 @@ function M:UpdateRankInfos(TabId)
     if IsValid(self.Com_Empty) then
       self.Com_Empty:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
     end
-    self:HideHBox_Type()
+    self:UpdateRankHeaderVisibility(false)
     local EmptyText = GText(self.Params and self.Params.RankEmptyText or "UI_AppearanceScore_NoRanktoast")
     local EmptyTextWidget = self.Text_Empty
     if not IsValid(EmptyTextWidget) and IsValid(self.Com_Empty) then
@@ -1101,12 +1108,14 @@ function M:UpdateRankInfos(TabId)
     end
     self.ValidItemNum = 0
     self.LastClickedItem = nil
-    self:ClearRankPreview()
+    if self.Params.bHidePreviewWhenEmpty and self.PreviewScene then
+      self:ShowEmptyRankPreview()
+    else
+      self:ClearRankPreview()
+    end
     return
   end
-  if self.HBox_Type then
-    self.HBox_Type:SetVisibility(UIConst.VisibilityOp.SelfHitTestInvisible)
-  end
+  self:UpdateRankHeaderVisibility(true)
   self.WS_Type:SetActiveWidgetIndex(0)
   if IsValid(self.Com_Empty) then
     self.Com_Empty:SetVisibility(UIConst.VisibilityOp.Collapsed)
@@ -1520,11 +1529,11 @@ function M:EnsurePreviewContext()
       UI = self,
       Scene = self.PreviewScene,
       Avatar = self.Avatar,
-      ShowDefaultPreview = function(DummyAvatar, CharData, WeaponData)
+      ShowDefaultPreview = function(DummyAvatar, CharData, WeaponData, bBackgroundOnly)
         if not IsValid(self) then
           return false
         end
-        return self:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData)
+        return self:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgroundOnly)
       end,
       HideDefaultPreview = function()
         if IsValid(self) then
@@ -1538,7 +1547,7 @@ function M:EnsurePreviewContext()
   return self.PreviewContext
 end
 
-function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData)
+function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgroundOnly)
   if not CharData then
     DebugPrint("[AccessoryRank] DefaultArmoryPreview missing char data")
     return false
@@ -1549,7 +1558,8 @@ function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData)
   local PreviewArgs = {
     DummyAvatar = DummyAvatar,
     CharData = CharData,
-    WeaponData = WeaponData
+    WeaponData = WeaponData,
+    bBackgroundOnly = bBackgroundOnly
   }
   if self._bStackCovered then
     self._PendingDefaultArmoryPreview = PreviewArgs
@@ -1580,9 +1590,6 @@ function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData)
     self.DefaultArmoryController = Controller
     Controller:OnOpened()
   end
-  if Controller.HidePlayerActor then
-    Controller:HidePlayerActor(M.RankEmptyPreviewTag, false)
-  end
   self.ActorController = Controller
   if WeaponData then
     Controller:ChangeWeaponModel(WeaponData)
@@ -1591,10 +1598,15 @@ function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData)
   else
     Controller:SetMontageAndCamera("Char", "Char", "Char")
   end
+  Controller:HidePlayerActor(M.RankEmptyPreviewTag, true == bBackgroundOnly)
+  Controller:HideWeaponActor(M.RankEmptyPreviewTag, true == bBackgroundOnly)
   return true
 end
 
 function M:HideDefaultArmoryPreview()
+  if self._DefaultArmoryArgs and self._DefaultArmoryArgs.bBackgroundOnly then
+    self.DefaultArmoryController:HideWeaponActor(M.RankEmptyPreviewTag, false)
+  end
   self._PendingDefaultArmoryPreview = nil
   self._DefaultArmoryArgs = nil
   self.ActorController = nil
@@ -1606,6 +1618,9 @@ function M:HideDefaultArmoryPreview()
 end
 
 function M:DestroyDefaultArmoryPreview()
+  if self._DefaultArmoryArgs and self._DefaultArmoryArgs.bBackgroundOnly then
+    self.DefaultArmoryController:HideWeaponActor(M.RankEmptyPreviewTag, false)
+  end
   self._PendingDefaultArmoryPreview = nil
   self._DefaultArmoryArgs = nil
   self._bDefaultArmoryLevelUnloaded = nil
@@ -1621,20 +1636,63 @@ function M:DestroyDefaultArmoryPreview()
   Controller:OnDestruct()
 end
 
-function M:InitRankingPreviewScene()
-  self:EnsurePreviewContext()
-  self.PreviewScene:Init()
-  local TopNInfo = self.TopNRankInfo[self.PreviewActorTabId] or {}
-  local RankInfo = TopNInfo[1]
+function M:ShowEmptyRankPreview()
+  local Context = self.PreviewContext
+  if Context.bBackgroundOnly then
+    return
+  end
+  self:ClearRankPreview()
+  self.PreviewScene:ClearPreviewForEmptyBoard()
+  if self._DefaultArmoryArgs then
+    self._DefaultArmoryArgs.bBackgroundOnly = true
+    self.DefaultArmoryController:HideWeaponActor(M.RankEmptyPreviewTag, true)
+  end
+  if self._PendingDefaultArmoryPreview then
+    self._PendingDefaultArmoryPreview.bBackgroundOnly = true
+  end
+  Context.bBackgroundOnly = true
+  Context.PreviewRequestId = (Context.PreviewRequestId or 0) + 1
+  if self.PreviewScene.LastDraft or self._DefaultArmoryArgs or self._PendingDefaultArmoryPreview then
+    return
+  end
+  local Uid = self.Avatar and tonumber(self.Avatar.Uid)
+  if Uid and Uid > 0 then
+    RankingAppearancePreview:RequestPreview(Context, Uid)
+  end
+end
+
+function M:RefreshInitialRankPreview(TabId)
+  if not self.PreviewContext then
+    return
+  end
+  local TopNInfo = self.TopNRankInfo[TabId]
+  local RankInfo = TopNInfo and TopNInfo[1]
   local PreviewUid = ComRankingUtils.ResolvePreviewUid(RankInfo)
   if PreviewUid then
     self:RequestRankTargetPreview(PreviewUid, RankInfo)
-  elseif self.Avatar and self.Avatar.Uid then
+  elseif not self.Params.bHidePreviewWhenEmpty and self.Avatar then
     self:RequestRankTargetPreview(self.Avatar.Uid)
   end
 end
 
+function M:InitRankingPreviewScene()
+  self:EnsurePreviewContext()
+  self.PreviewScene:Init()
+  local TabId = self.PreviewActorTabId
+  if self.Params.bHidePreviewWhenEmpty then
+    TabId = self.TabId or TabId
+    if ComRankingUtils.IsEmptyTable(self.TopNRankInfo[TabId]) then
+      self:ShowEmptyRankPreview()
+      return
+    end
+  end
+  self:RefreshInitialRankPreview(TabId)
+end
+
 function M:OnRankPreviewFailed(Uid)
+  if self.PreviewContext and self.PreviewContext.bBackgroundOnly then
+    return
+  end
   self:ClearRankPreview()
   if self.PreviewScene then
     self.PreviewScene.LastDraft = nil
@@ -1648,6 +1706,9 @@ function M:RequestRankTargetPreview(Uid, RankInfo)
   if not Context then
     return
   end
+  if self.Params.bHidePreviewWhenEmpty and ComRankingUtils.IsEmptyTable(self.TopNRankInfo[self.TabId or self.PreviewActorTabId]) then
+    return
+  end
   if (nil == Uid or 0 == Uid) and RankInfo then
     Uid = ComRankingUtils.ResolvePreviewUid(RankInfo)
   end
@@ -1658,9 +1719,10 @@ function M:RequestRankTargetPreview(Uid, RankInfo)
   if RankInfo then
     Context.PendingPreviewRankInfo = RankInfo
   end
-  if Context.PendingPreviewUid == Uid then
+  if not Context.bBackgroundOnly and Context.PendingPreviewUid == Uid then
     return
   end
+  Context.bBackgroundOnly = nil
   RankingAppearancePreview:RequestPreview(Context, Uid)
 end
 

@@ -1235,7 +1235,8 @@ function M:SaveCustomDisplay(CustomDisplayInfo, Callback)
     DebugPrint("SaveCustomDisplay only owner can save")
     return false
   end
-  if not self._Avatar or not CustomDisplayInfo then
+  local Avatar = self._Avatar
+  if not Avatar or not CustomDisplayInfo then
     DebugPrint("SaveCustomDisplay Invalid arguments")
     return false
   end
@@ -1244,7 +1245,7 @@ function M:SaveCustomDisplay(CustomDisplayInfo, Callback)
   
   local function OnSaveCallback(ret)
     local bSuccess = ErrorCode:Check(ret)
-    if bSuccess and self._Avatar and self._Avatar.PersonalInfo then
+    if bSuccess and self._Avatar == Avatar and Avatar.PersonalInfo then
       self:_CacheCustomDisplayExtend({
         PetParamGroup = CustomDisplayServerSupport.Pet == true and CustomDisplayInfo.PetParamGroup or {},
         StickerParam = CustomDisplayInfo.StickerParam or BuildStickerParam(CustomDisplayInfo.Sticker),
@@ -1261,14 +1262,15 @@ function M:SaveCustomDisplay(CustomDisplayInfo, Callback)
         StickerParam = CustomDisplayInfo.StickerParam or BuildStickerParam(CustomDisplayInfo.Sticker),
         Filter = true == CustomDisplayServerSupport.Filter and CustomDisplayInfo.Filter or {}
       }
-      self._Avatar.PersonalInfo.CustomDisplay = PersonalInfoCustomTypes.PersonalInfoCustomDisplay(ConfirmedCustomDisplayInfo)
+      Avatar.PersonalInfo.CustomDisplay = PersonalInfoCustomTypes.PersonalInfoCustomDisplay(ConfirmedCustomDisplayInfo)
+      Avatar.LocalCustomDisplayRevision = (Avatar.LocalCustomDisplayRevision or 0) + 1
     end
     if Callback then
       Callback(ret)
     end
   end
   
-  self._Avatar:SetCustomDisplay(OnSaveCallback, CustomDisplayInfo)
+  Avatar:SetCustomDisplay(OnSaveCallback, CustomDisplayInfo)
   return true
 end
 

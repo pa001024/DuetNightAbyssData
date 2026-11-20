@@ -441,7 +441,7 @@ function DNASeasonItemUtils.GetDNASeasonEquipAffixPool(AffixPoolId, ExistingAffi
   if type(AffixConfigs) ~= "table" then
     return AffixPool
   end
-  local ExistingRexclusionAffixIds = {}
+  local ExistingExcludedAffixIds = {}
   if type(ExistingAffixIdList) == "table" then
     for _, ExistingAffixId in ipairs(ExistingAffixIdList) do
       if nil ~= ExistingAffixId and -1 ~= ExistingAffixId and ExistingAffixId ~= ExcludeAffixId then
@@ -449,29 +449,18 @@ function DNASeasonItemUtils.GetDNASeasonEquipAffixPool(AffixPoolId, ExistingAffi
         local RexclusionAffixId = ExistingAffixConfig and ExistingAffixConfig.RexclusionAffixId
         if type(RexclusionAffixId) == "table" then
           for _, RexclusionId in pairs(RexclusionAffixId) do
-            ExistingRexclusionAffixIds[RexclusionId] = true
+            ExistingExcludedAffixIds[RexclusionId] = true
           end
         elseif nil ~= RexclusionAffixId then
-          ExistingRexclusionAffixIds[RexclusionAffixId] = true
+          ExistingExcludedAffixIds[RexclusionAffixId] = true
         end
       end
     end
   end
   for AffixId, AffixConfig in pairs(AffixConfigs) do
     if type(AffixConfig) == "table" and AffixConfig.AffixPoolId == AffixPoolId then
-      local IsRexclusion = false
-      local RexclusionAffixId = AffixConfig.RexclusionAffixId
-      if type(RexclusionAffixId) == "table" then
-        for _, RexclusionId in pairs(RexclusionAffixId) do
-          if ExistingRexclusionAffixIds[RexclusionId] then
-            IsRexclusion = true
-            break
-          end
-        end
-      elseif nil ~= RexclusionAffixId then
-        IsRexclusion = true == ExistingRexclusionAffixIds[RexclusionAffixId]
-      end
       local CandidateAffixId = AffixConfig.AffixId or AffixId
+      local IsRexclusion = true == ExistingExcludedAffixIds[CandidateAffixId]
       if not IsRexclusion and CandidateAffixId ~= ExcludeAffixId then
         table.insert(AffixPool, CandidateAffixId)
       end

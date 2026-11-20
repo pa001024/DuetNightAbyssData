@@ -152,12 +152,12 @@ function Component:DNASeasonEquipUnEquipAllSockets(Callback, ItemUid)
   self:CallServer("DNASeasonEquipUnEquipAllSockets", Callback, ItemUid)
 end
 
-function Component:DNASeasonEquipSell(Callback, ItemUidList)
-  self:CallServer("DNASeasonEquipSell", Callback, ItemUidList)
+function Component:DNASeasonEquipSell(Callback, Items)
+  self:CallServer("DNASeasonEquipSell", Callback, Items)
 end
 
-function Component:DNASeasonEquipBreakdown(Callback, ItemUidList)
-  self:CallServer("DNASeasonEquipBreakdown", Callback, ItemUidList)
+function Component:DNASeasonEquipBreakdown(Callback, Items)
+  self:CallServer("DNASeasonEquipBreakdown", Callback, Items)
 end
 
 function Component:OnDNASeasonEquipChanged(AvatarEid, EquipChangeInfo)

@@ -1,5 +1,4 @@
 require("UnLua")
-local ComRankingUtils = require("BluePrints.UI.WBP.Common.Ranking.ComRankingUtils")
 local GuildWarUtils = require("BluePrints.UI.WBP.Activity.Widget.GuildWar.GuildWarUtils")
 local PersonInfoRankingParams = {}
 local GroupLetters = {
@@ -245,17 +244,7 @@ local function ApplyTabExtras(Owner, TabId, bHasSeasonOptions)
   if Owner.SetSortUpVisible then
     Owner:SetSortUpVisible(TabId == SeasonTabId and true == bHasSeasonOptions)
   end
-  if not Owner.PreviewContext or not Owner.RequestRankTargetPreview then
-    return
-  end
-  local Rows = Owner.TopNRankInfo and Owner.TopNRankInfo[TabId]
-  local Info = Rows and Rows[1]
-  local Uid = ComRankingUtils.ResolvePreviewUid(Info)
-  if not Uid then
-    local Avatar = GWorld:GetAvatar()
-    Uid = Avatar and Avatar.Uid
-  end
-  Owner:RequestRankTargetPreview(Uid, Info)
+  Owner:RefreshInitialRankPreview(TabId)
 end
 
 function PersonInfoRankingParams.Build(Records, RaidRows, TargetUid)
@@ -298,6 +287,10 @@ function PersonInfoRankingParams.Build(Records, RaidRows, TargetUid)
     ShowTeam = {
       bEnable = true,
       bDefaultChecked = GuildWarUtils.IsShowTeamEnabled(),
+      HideWhenEmptyByPrimaryTab = {
+        [RaidTabId] = true,
+        [SeasonTabId] = true
+      },
       OnCheckChanged = function(bChecked)
         GuildWarUtils.SetShowTeamEnabled(bChecked)
       end
@@ -329,6 +322,8 @@ function PersonInfoRankingParams.Build(Records, RaidRows, TargetUid)
     DefaultSubTabId = RaidTabId,
     SourceTag = PersonInfoRankingParams.SourceTag,
     RankEmptyText = "UI_AppearanceScore_NoRanktoast",
+    bShowHeaderWhenEmpty = true,
+    bHidePreviewWhenEmpty = true,
     FillRankingEmptyContent = true,
     PreviewActorTabId = RaidTabId,
     OnTabActivated = function(Owner, TabId)

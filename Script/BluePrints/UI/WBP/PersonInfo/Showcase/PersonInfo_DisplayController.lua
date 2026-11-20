@@ -537,11 +537,19 @@ function M:RebuildEntities(EntitySpecs)
   DebugPrint(string.format("PersonInfoDisplayController: RebuildEntities finished handleCount=%s", tostring(#OrderedEntitySpecs)))
 end
 
+local DeferredEntityRebuildTimerKey = "PersonInfoDeferredEntityRebuild"
+
+function M:CancelDeferredEntityRebuild()
+  if IsValid(self.ViewUI) then
+    self.ViewUI:RemoveTimer(DeferredEntityRebuildTimerKey)
+  end
+end
+
 function M:RebuildEntitiesDeferred(EntitySpecs)
+  self:CancelDeferredEntityRebuild()
   local Co = coroutine.create(function()
     self:RebuildEntities(EntitySpecs)
   end)
-  local TimerKey = "PersonInfoDeferredEntityRebuild"
   
   local function Drive()
     if not IsValid(self.ViewUI) then
@@ -553,7 +561,7 @@ function M:RebuildEntitiesDeferred(EntitySpecs)
       return
     end
     if coroutine.status(Co) ~= "dead" then
-      self.ViewUI:AddTimer(0.01, Drive, false, 0, TimerKey, true)
+      self.ViewUI:AddTimer(0.01, Drive, false, 0, DeferredEntityRebuildTimerKey, true)
     end
   end
   
