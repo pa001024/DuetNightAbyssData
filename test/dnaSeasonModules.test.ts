@@ -423,9 +423,6 @@ describe("DNASeasonRift 赛季深渊", () => {
                 timeLimitDays: 30,
                 ifStar: true,
             })
-            expect(reward.items).toEqual([
-                { type: "HeadFrame", id: 10054, count: 1, name: { __t: "t", key: "UI_HeadFrame_Name_10054" } },
-            ])
         }
         expect(tree.rankRewards.map((item: any) => item.rankRange)).toEqual([
             [1, 500],
@@ -454,8 +451,5 @@ describe("DNASeasonRift 赛季深渊", () => {
         expect(titles.every(title => title.length > 0 && title !== "Mail_Title_10091" && !title.includes("%s"))).toBe(true)
         const contents = rendered.map(output => output.rankRewards[0].mail.content as string)
         expect(new Set(contents).size).toBe(LANGS.length)
-        const itemNames = rendered.map(output => output.rankRewards[0].items[0].name as string)
-        expect(new Set(itemNames).size).toBe(LANGS.length)
-        expect(itemNames.every(name => name !== "UI_HeadFrame_Name_10054" && !name.includes("%s"))).toBe(true)
     })
 })

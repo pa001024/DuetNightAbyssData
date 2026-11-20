@@ -13,7 +13,6 @@ import {
     objectTable,
     put,
     type Row,
-    stringList,
     tableValue,
     textNode,
     toNumber,
@@ -47,13 +46,6 @@ function rowById(ctx: ModuleContext, table: string, id: number | undefined): Row
     if (!isRow(value)) return undefined
     const row = value[String(id)]
     return isRow(row) ? row : undefined
-}
-
-/** 奖励数量数组：第 index 项（可能嵌套一层数组，取首值）。 */
-function countAt(value: unknown, index: number): number | undefined {
-    const list = Array.isArray(value) ? value : value === undefined || value === null ? [] : [value]
-    const entry = list[index] ?? list[0]
-    return toNumber(Array.isArray(entry) ? entry[0] : entry)
 }
 
 function seasons(ctx: ModuleContext): VNodeTree[] {
@@ -136,24 +128,6 @@ function mailInfo(ctx: ModuleContext, mailId: number | undefined): { node: Recor
     return { node, rewardId: toNumber(mail.MailReward) }
 }
 
-/** 奖励物品：Reward 的 Type/Id 按位对齐，数量取 Count 同下标。 */
-function rewardItems(ctx: ModuleContext, rewardId: number | undefined): VNodeTree[] {
-    const reward = rowById(ctx, "Reward", rewardId)
-    if (!reward) return []
-    const ids = numberList(reward.Id)
-    const types = stringList(reward.Type)
-    const items: VNodeTree[] = []
-    for (let index = 0; index < Math.min(ids.length, types.length); index++) {
-        const type = types[index]
-        const id = ids[index]
-        const item: Record<string, VNodeTree> = { type, id }
-        put(item, "count", countAt(reward.Count, index))
-        if (type === "HeadFrame") put(item, "name", textNode(rowById(ctx, "HeadFrame", id)?.Name))
-        items.push(item)
-    }
-    return items
-}
-
 function rankRewards(ctx: ModuleContext): VNodeTree[] {
     const types = rankTypes(ctx)
     const rewardTypeNames = enumByValue(ctx.dm.getCommonConst("RiftRankRewardType"))
@@ -177,8 +151,6 @@ function rankRewards(ctx: ModuleContext): VNodeTree[] {
             if (mail) {
                 out.mail = mail.node
                 put(out, "rewardId", mail.rewardId)
-                const items = rewardItems(ctx, mail.rewardId)
-                if (items.length > 0) out.items = items
             }
             return out
         })
