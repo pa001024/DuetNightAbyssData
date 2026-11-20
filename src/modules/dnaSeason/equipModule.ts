@@ -79,15 +79,30 @@ function baseNames(ctx: ModuleContext): VNodeTree[] {
     })
 }
 
+/**
+ * 现行赛季唯一装：1.8 前遗留行（1001–3003）沿用 Items 通用图集 `T_BreakRes_*`，
+ * 其 UniqueAffixId 已在新赛季被其它槽位复用，继续导出会污染「所属唯一装」。
+ * 现行行全部使用 `/Prop/Season/T_Season_*` 图集且为 6 位 id；图集缺失时按 id 段兜底。
+ */
+function isCurrentUniqueEquip(id: number, row: Row): boolean {
+    const icon = typeof row.EquipIcon === "string" ? row.EquipIcon : ""
+    if (icon) {
+        return icon.includes("/Prop/Season") || icon.includes("T_Season_")
+    }
+    return id >= 100000
+}
+
 function uniqueEquips(ctx: ModuleContext): VNodeTree[] {
-    return entriesById(tableValue(ctx, "DNASeasonUniqueEquip")).map(([id, row]) => {
-        const out: Record<string, VNodeTree> = { id }
-        put(out, "slot", toNumber(row.EquipSlot))
-        put(out, "name", textNode(row.EquipName))
-        put(out, "icon", row.EquipIcon ? iconName(row.EquipIcon) : undefined)
-        put(out, "affixId", toNumber(row.UniqueAffixId))
-        return out
-    })
+    return entriesById(tableValue(ctx, "DNASeasonUniqueEquip"))
+        .filter(([id, row]) => isCurrentUniqueEquip(id, row))
+        .map(([id, row]) => {
+            const out: Record<string, VNodeTree> = { id }
+            put(out, "slot", toNumber(row.EquipSlot))
+            put(out, "name", textNode(row.EquipName))
+            put(out, "icon", row.EquipIcon ? iconName(row.EquipIcon) : undefined)
+            put(out, "affixId", toNumber(row.UniqueAffixId))
+            return out
+        })
 }
 
 function generateGroups(ctx: ModuleContext): VNodeTree[] {

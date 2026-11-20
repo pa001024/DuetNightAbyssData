@@ -122,9 +122,7 @@ function talentEffects(talentId: number, row: Row, attrConfig: Row): VNodeTree[]
         const rawAttr = typeof effect.AttrName === "string" ? effect.AttrName : ""
         const canonical = rawAttr ? canonicalAttr(rawAttr, resolved.key, `talent ${talentId}`) : undefined
         put(out, "attr", canonical?.attr)
-        put(out, "attrConfigKey", canonical?.attrConfigKey)
         put(out, "element", canonical?.element)
-        put(out, "name", resolved.config?.Name ? textNode(resolved.config.Name) : undefined)
         const value = effectBase(effect)
         put(out, "addType", value.addType)
         put(out, "base", value.base)

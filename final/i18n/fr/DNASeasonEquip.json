@@ -2087,69 +2087,6 @@
   ],
   "uniqueEquips": [
     {
-      "id": 1001,
-      "slot": 1,
-      "name": "Amulette de grâce universelle",
-      "icon": "T_BreakRes_Wind02",
-      "affixId": 2001
-    },
-    {
-      "id": 1002,
-      "slot": 2,
-      "name": "Poigne des arts anciens",
-      "icon": "T_BreakRes_Wind03",
-      "affixId": 2002
-    },
-    {
-      "id": 1003,
-      "slot": 3,
-      "name": "Pendentif du lien radieux",
-      "icon": "T_BreakRes_Wind04",
-      "affixId": 2003
-    },
-    {
-      "id": 2001,
-      "slot": 4,
-      "name": "Diadème de la rose de plomb",
-      "icon": "T_BreakRes_Wind05",
-      "affixId": 2004
-    },
-    {
-      "id": 2002,
-      "slot": 5,
-      "name": "Anneau du rechargement perpétuel",
-      "icon": "T_BreakRes_Fire02",
-      "affixId": 2005
-    },
-    {
-      "id": 2003,
-      "slot": 6,
-      "name": "Main de la maîtrise",
-      "icon": "T_BreakRes_Fire03",
-      "affixId": 2006
-    },
-    {
-      "id": 3001,
-      "slot": 7,
-      "name": "Boucles du pacte de la lune noire",
-      "icon": "T_BreakRes_Fire04",
-      "affixId": 2007
-    },
-    {
-      "id": 3002,
-      "slot": 8,
-      "name": "Chaîne par-delà l’aube",
-      "icon": "T_BreakRes_Fire05",
-      "affixId": 2008
-    },
-    {
-      "id": 3003,
-      "slot": 9,
-      "name": "Plastron du spectre lunaire",
-      "icon": "T_BreakRes_Water02",
-      "affixId": 2009
-    },
-    {
       "id": 110001,
       "slot": 1,
       "name": "Diadème de la rose de plomb",
@@ -6422,7 +6359,7 @@
       "plan": 2,
       "addAttrs": [
         {
-          "attr": "增伤",
+          "attr": "赛季增伤",
           "addType": "Value",
           "rateZone": "S0DamageRate",
           "isPercent": true
@@ -6471,7 +6408,7 @@
       "pool": 204,
       "addAttrs": [
         {
-          "attr": "元素增伤",
+          "attr": "水属性增伤",
           "element": "Water",
           "addType": "Value",
           "isPercent": true
@@ -6496,7 +6433,7 @@
       "pool": 204,
       "addAttrs": [
         {
-          "attr": "元素增伤",
+          "attr": "火属性增伤",
           "element": "Fire",
           "addType": "Value",
           "isPercent": true
@@ -6521,7 +6458,7 @@
       "pool": 204,
       "addAttrs": [
         {
-          "attr": "元素增伤",
+          "attr": "风属性增伤",
           "element": "Wind",
           "addType": "Value",
           "isPercent": true
@@ -6546,7 +6483,7 @@
       "pool": 204,
       "addAttrs": [
         {
-          "attr": "元素增伤",
+          "attr": "雷属性增伤",
           "element": "Thunder",
           "addType": "Value",
           "isPercent": true
@@ -6571,7 +6508,7 @@
       "pool": 204,
       "addAttrs": [
         {
-          "attr": "元素增伤",
+          "attr": "光属性增伤",
           "element": "Light",
           "addType": "Value",
           "isPercent": true
@@ -6596,7 +6533,7 @@
       "pool": 204,
       "addAttrs": [
         {
-          "attr": "元素增伤",
+          "attr": "暗属性增伤",
           "element": "Dark",
           "addType": "Value",
           "isPercent": true

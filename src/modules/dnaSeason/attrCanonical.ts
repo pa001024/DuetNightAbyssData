@@ -53,7 +53,7 @@ const DAMAGE_RATE_KEYS = new Map<string, string>([
     ["DamageRate_Skill_Normal", "技能伤害"],
     ["DamageRate_Summon_Normal", "召唤物伤害"],
     ["DamageRate_Almighty", "属性穿透"],
-    ["DamageRate_NoTag_S0DamageRate", "增伤"],
+    ["DamageRate_NoTag_S0DamageRate", "赛季增伤"],
     ["DamageRate", "增伤"],
 ])
 
@@ -101,8 +101,12 @@ export function canonicalAttr(raw: string, configKey: string, owner: string): Ca
         }
     }
     if (raw.endsWith("DamageRate")) {
-        const element = raw.slice(0, -"DamageRate".length)
-        if (ELEMENT_NAMES.has(element)) return { attr: "元素增伤", attrConfigKey: "元素增伤", element }
+        const elementKey = raw.slice(0, -"DamageRate".length)
+        const element = ELEMENT_NAMES.get(elementKey)
+        if (element) {
+            const name = `${element}属性增伤`
+            return { attr: name, attrConfigKey: name, element: elementKey }
+        }
     }
     if (raw === "BonusDamage" || raw.startsWith("BonusDamage_")) {
         const prefix = "BonusDamage_"

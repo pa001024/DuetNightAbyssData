@@ -93,7 +93,9 @@ describe("DNASeasonEquip 装备与词缀", () => {
         expect(tree.powerTiers).toHaveLength(266)
         expect(tree.namePrefixes).toHaveLength(11)
         expect(tree.baseNames).toHaveLength(33)
-        expect(tree.uniqueEquips).toHaveLength(41)
+        expect(tree.uniqueEquips).toHaveLength(32)
+        expect(tree.uniqueEquips.every((equip: any) => equip.id >= 100000)).toBe(true)
+        expect(tree.uniqueEquips.some((equip: any) => equip.icon?.startsWith("T_Season_"))).toBe(true)
         expect(tree.generateGroups).toHaveLength(10)
         expect(tree.crafts).toHaveLength(7)
         expect(tree.breakdowns).toHaveLength(6)
@@ -197,14 +199,26 @@ describe("DNASeasonEquip 装备与词缀", () => {
         expect(attrNames(tree).filter(name => RAW_ATTR_NAME.test(name))).toEqual([])
     })
 
+    test("S0 伤害率导出为赛季增伤，普通增伤不变", () => {
+        const tree = equipModule(ctx()) as unknown as Record<string, any>
+        const attrOf = (id: number) => tree.affixes.find((affix: any) => affix.id === id).addAttrs[0]
+        expect(attrOf(1030)).toMatchObject({ attr: "赛季增伤", rateZone: "S0DamageRate", isPercent: true })
+        expect(attrOf(111)).toMatchObject({ attr: "增伤" })
+        expect(attrOf(1023)).toMatchObject({ attr: "增伤" })
+        for (const id of [1030, 111, 1023]) {
+            expect(attrOf(id).attrConfigKey).toBeUndefined()
+            expect(attrOf(id).name).toBeUndefined()
+        }
+    })
+
     test("元素折叠词条输出 element，非折叠词条不带 element", () => {
         const tree = equipModule(ctx()) as unknown as Record<string, any>
         const attrOf = (id: number) => tree.affixes.find((affix: any) => affix.id === id).addAttrs[0]
         expect(attrOf(1024)).toMatchObject({ attr: "追加伤害", type: "Water", element: "Water" })
         expect(attrOf(1029)).toMatchObject({ attr: "追加伤害", type: "Dark", element: "Dark" })
-        expect(attrOf(1032)).toMatchObject({ attr: "元素增伤", element: "Water" })
-        expect(attrOf(1035)).toMatchObject({ attr: "元素增伤", element: "Thunder" })
-        expect(attrOf(1037)).toMatchObject({ attr: "元素增伤", element: "Dark" })
+        expect(attrOf(1032)).toMatchObject({ attr: "水属性增伤", element: "Water" })
+        expect(attrOf(1035)).toMatchObject({ attr: "雷属性增伤", element: "Thunder" })
+        expect(attrOf(1037)).toMatchObject({ attr: "暗属性增伤", element: "Dark" })
         expect(attrOf(1041).element).toBeUndefined()
         expect(attrOf(1042).element).toBeUndefined()
     })
@@ -237,19 +251,21 @@ describe("DNASeasonProgress 阶段与天赋", () => {
     test("天赋属性名导出为项目规范名", () => {
         const tree = progressModule(ctx()) as unknown as Record<string, any>
         const talent = tree.talents.find((item: any) => item.id === 100010)
-        expect(talent.effects[0]).toMatchObject({ attr: "普通近战暴击", attrConfigKey: "普通近战暴击", type: "CMelee" })
+        expect(talent.effects[0]).toMatchObject({ attr: "普通近战暴击", type: "CMelee" })
+        expect(talent.effects[0].attrConfigKey).toBeUndefined()
+        expect(talent.effects[0].name).toBeUndefined()
         expect(attrNames(tree).filter(name => RAW_ATTR_NAME.test(name))).toEqual([])
     })
 
     test("天赋元素折叠词条输出 element", () => {
         const tree = progressModule(ctx()) as unknown as Record<string, any>
         const effectOf = (id: number) => tree.talents.find((item: any) => item.id === id).effects[4]
-        expect(effectOf(100210)).toMatchObject({ attr: "元素增伤", element: "Wind" })
-        expect(effectOf(100230)).toMatchObject({ attr: "元素增伤", element: "Fire" })
-        expect(effectOf(100250)).toMatchObject({ attr: "元素增伤", element: "Dark" })
-        expect(effectOf(100280)).toMatchObject({ attr: "元素增伤", element: "Thunder" })
-        expect(effectOf(100290)).toMatchObject({ attr: "元素增伤", element: "Water" })
-        expect(effectOf(100300)).toMatchObject({ attr: "元素增伤", element: "Light" })
+        expect(effectOf(100210)).toMatchObject({ attr: "风属性增伤", element: "Wind" })
+        expect(effectOf(100230)).toMatchObject({ attr: "火属性增伤", element: "Fire" })
+        expect(effectOf(100250)).toMatchObject({ attr: "暗属性增伤", element: "Dark" })
+        expect(effectOf(100280)).toMatchObject({ attr: "雷属性增伤", element: "Thunder" })
+        expect(effectOf(100290)).toMatchObject({ attr: "水属性增伤", element: "Water" })
+        expect(effectOf(100300)).toMatchObject({ attr: "光属性增伤", element: "Light" })
         const talent = tree.talents.find((item: any) => item.id === 100010)
         expect(talent.effects[0].element).toBeUndefined()
     })
@@ -257,6 +273,14 @@ describe("DNASeasonProgress 阶段与天赋", () => {
 
 describe("属性规范化 canonicalAttr", () => {
     const elementKeys = ["Fire", "Water", "Thunder", "Wind", "Light", "Dark"] as const
+    const elementCn: Record<(typeof elementKeys)[number], string> = {
+        Fire: "火",
+        Water: "水",
+        Thunder: "雷",
+        Wind: "风",
+        Light: "光",
+        Dark: "暗",
+    }
 
     test("武器作用域 × 后缀映射为规范名", () => {
         const scopes = { CMelee: "普通近战", CRanged: "普通远程", UMelee: "同律近战", URanged: "同律远程" }
@@ -286,11 +310,12 @@ describe("属性规范化 canonicalAttr", () => {
         })
     })
 
-    test("六个元素的两种折叠均输出 element", () => {
+    test("六个元素的伤害率按元素输出独立键，追伤折叠并输出 element", () => {
         for (const element of elementKeys) {
+            const name = `${elementCn[element]}属性增伤`
             expect(canonicalAttr(`${element}DamageRate`, `${element}DamageRate`, "affix 1032")).toEqual({
-                attr: "元素增伤",
-                attrConfigKey: "元素增伤",
+                attr: name,
+                attrConfigKey: name,
                 element,
             })
             expect(canonicalAttr(`BonusDamage_${element}`, `BonusDamage_${element}`, "affix 1024")).toEqual({
