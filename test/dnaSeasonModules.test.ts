@@ -8,9 +8,25 @@ import { equipModule } from "../src/modules/dnaSeason/equipModule.ts"
 import { progressModule } from "../src/modules/dnaSeason/progressModule.ts"
 import { riftModule } from "../src/modules/dnaSeason/riftModule.ts"
 import { seasonModule } from "../src/modules/dnaSeason/seasonModule.ts"
+import { skillModule } from "../src/modules/skill/skillModule.ts"
 
 function ctx(): ModuleContext {
-    return { dm: getLuaDataManager() } as unknown as ModuleContext
+    return { dm: getLuaDataManager(), log: () => {} } as unknown as ModuleContext
+}
+
+/** DNASeasonEquip 依赖 Skill 产物；同一进程内复用构建结果。 */
+let equipTreePromise: Promise<Record<string, any>> | undefined
+function equipTree(): Promise<Record<string, any>> {
+    if (!equipTreePromise) {
+        const base = ctx()
+        const skill = skillModule(base)
+        const full = {
+            ...base,
+            getArtifact: (name: string) => (name === "Skill" ? skill : undefined),
+        } as unknown as ModuleContext
+        equipTreePromise = equipModule(full) as Promise<Record<string, any>>
+    }
+    return equipTreePromise
 }
 
 /** 收集 vnode 树中所有 attr / attrConfigKey 值。 */
@@ -86,8 +102,8 @@ describe("DNASeason 赛季总览", () => {
 })
 
 describe("DNASeasonEquip 装备与词缀", () => {
-    test("装备目录规模", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("装备目录规模", async () => {
+        const tree = await equipTree()
         expect(tree.slots).toHaveLength(11)
         expect(tree.rarities).toHaveLength(6)
         expect(tree.powerTiers).toHaveLength(266)
@@ -107,8 +123,8 @@ describe("DNASeasonEquip 装备与词缀", () => {
         expect(tree.slotTypes["1"]).toBe("Head")
     })
 
-    test("打造类型带官方标题与机制说明（TextMap 原文，六语言同源）", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("打造类型带官方标题与机制说明（TextMap 原文，六语言同源）", async () => {
+        const tree = await equipTree()
         const textmap = getTextMap()
         const rendered = (id: number, field: "title" | "desc", lang = "cn") =>
             renderTree(tree.crafts.find((craft: any) => craft.id === id)[field], lang, textmap)
@@ -132,8 +148,8 @@ describe("DNASeasonEquip 装备与词缀", () => {
         }
     }, 30_000)
 
-    test("词缀计划、池与互斥", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("词缀计划、池与互斥", async () => {
+        const tree = await equipTree()
         const affix1001 = tree.affixes.find((affix: any) => affix.id === 1001)
         expect(affix1001).toMatchObject({ plan: 2, pool: 201, minValue: 0.3057, maxValue: 0.8746, totalValueLevel: 500 })
         expect(affix1001.addAttrs[0]).toMatchObject({ attr: "攻击", addType: "Rate" })
@@ -146,8 +162,8 @@ describe("DNASeasonEquip 装备与词缀", () => {
         expect(affix2001.desc.__t).toBe("lt")
     })
 
-    test("强度 1/50 的计划 RollLevel 与回收档覆盖", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("强度 1/50 的计划 RollLevel 与回收档覆盖", async () => {
+        const tree = await equipTree()
         expect(tree.affixLevels[0].power).toBe(1)
         expect(tree.affixLevels[0].plans).toEqual([
             { planId: 1, minRollLevel: 1, maxRollLevel: 1 },
@@ -167,8 +183,8 @@ describe("DNASeasonEquip 装备与词缀", () => {
         expect(tree.breakdowns[0]).toMatchObject({ itemIds: [7000102], itemCounts: [1], priceId: 7000101, price: 20 })
     })
 
-    test("镶嵌词缀按槽位映射并关联分解配置", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("镶嵌词缀按槽位映射并关联分解配置", async () => {
+        const tree = await equipTree()
         expect(tree.inlays[0]).toMatchObject({
             id: 7001101,
             inlayType: 0,
@@ -177,15 +193,15 @@ describe("DNASeasonEquip 装备与词缀", () => {
         })
     })
 
-    test("被动词缀 DescValues 在构建期按 RollLevel 1 计算", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("被动词缀 DescValues 在构建期按 RollLevel 1 计算", async () => {
+        const tree = await equipTree()
         const affix2001 = tree.affixes.find((affix: any) => affix.id === 2001)
         const rendered = renderTree(affix2001.desc, "cn", getTextMap()) as string
         expect(rendered).toBe("螺旋飞跃后，下落攻击造成的伤害提高900.0%，持续20.0秒。")
     })
 
-    test("词缀属性名导出为项目规范名", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("词缀属性名导出为项目规范名", async () => {
+        const tree = await equipTree()
         const attrOf = (id: number) => tree.affixes.find((affix: any) => affix.id === id).addAttrs[0]
         expect(attrOf(1041)).toMatchObject({ attr: "充盈威力" })
         expect(attrOf(1042)).toMatchObject({ attr: "普通近战攻击", type: "CMelee" })
@@ -199,8 +215,8 @@ describe("DNASeasonEquip 装备与词缀", () => {
         expect(attrNames(tree).filter(name => RAW_ATTR_NAME.test(name))).toEqual([])
     })
 
-    test("S0 伤害率导出为赛季增伤，普通增伤不变", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("S0 伤害率导出为赛季增伤，普通增伤不变", async () => {
+        const tree = await equipTree()
         const attrOf = (id: number) => tree.affixes.find((affix: any) => affix.id === id).addAttrs[0]
         expect(attrOf(1030)).toMatchObject({ attr: "赛季增伤", rateZone: "S0DamageRate", isPercent: true })
         expect(attrOf(111)).toMatchObject({ attr: "增伤" })
@@ -211,16 +227,66 @@ describe("DNASeasonEquip 装备与词缀", () => {
         }
     })
 
-    test("元素折叠词条输出 element，非折叠词条不带 element", () => {
-        const tree = equipModule(ctx()) as unknown as Record<string, any>
+    test("元素折叠词条输出 element，非折叠词条不带 element", async () => {
+        const tree = await equipTree()
         const attrOf = (id: number) => tree.affixes.find((affix: any) => affix.id === id).addAttrs[0]
-        expect(attrOf(1024)).toMatchObject({ attr: "追加伤害", type: "Water", element: "Water" })
-        expect(attrOf(1029)).toMatchObject({ attr: "追加伤害", type: "Dark", element: "Dark" })
+        expect(attrOf(1024)).toMatchObject({ attr: "水属性追伤", type: "Water", element: "Water" })
+        expect(attrOf(1029)).toMatchObject({ attr: "暗属性追伤", type: "Dark", element: "Dark" })
         expect(attrOf(1032)).toMatchObject({ attr: "水属性增伤", element: "Water" })
         expect(attrOf(1035)).toMatchObject({ attr: "雷属性增伤", element: "Thunder" })
         expect(attrOf(1037)).toMatchObject({ attr: "暗属性增伤", element: "Dark" })
         expect(attrOf(1041).element).toBeUndefined()
         expect(attrOf(1042).element).toBeUndefined()
+    })
+
+    test("技能替换表覆盖直接与 Buff 间接映射，只给可解析字段", async () => {
+        const tree = await equipTree()
+        const affixOf = (id: number) => tree.affixes.find((affix: any) => affix.id === id)
+        const replacementsOf = (id: number): Record<string, any> => affixOf(id).skillReplacements
+
+        expect(replacementsOf(180101)["180101"].id).toBe(180112)
+        expect(replacementsOf(180102)["180102"].id).toBe(180123)
+        expect(replacementsOf(320301)["320302"].id).toBe(320312)
+        expect(replacementsOf(310201)["310201"].id).toBe(310212)
+        expect(replacementsOf(2040601)["2040601"].id).toBe(2040603)
+        expect(replacementsOf(2040601)["2040601"].字段.length).toBeGreaterThanOrEqual(2)
+        for (const [affixId, from] of [
+            [180101, "180101"],
+            [180102, "180102"],
+            [310201, "310201"],
+            [320301, "320302"],
+        ] as const) {
+            expect(replacementsOf(affixId)[from].字段).toBeUndefined()
+        }
+        // activateSkills 原样保留；310201 本身没有 ActivateSkills（全表唯一 Buff 间接路径）
+        expect(affixOf(180101).activateSkills).toEqual({ "180101": 180112 })
+        expect(affixOf(310201).activateSkills).toBeUndefined()
+        expect(affixOf(310201).passiveEffectId).toBe(310211)
+        expect(
+            tree.affixes.filter((affix: any) => affix.skillReplacements && !affix.activateSkills).map((affix: any) => affix.id)
+        ).toEqual([310201])
+        // 外层键只保留数字原技能 id（SkillOwner 等非数字键在解析时被跳过）
+        for (const affix of tree.affixes) {
+            for (const key of Object.keys(affix.skillReplacements ?? {})) expect(key).toMatch(/^\d+$/)
+        }
+
+        const rendered = renderTree(
+            {
+                indirect: replacementsOf(310201),
+                direct: replacementsOf(180101),
+                second: replacementsOf(180102),
+                cat: replacementsOf(320301),
+                weapon: replacementsOf(2040601),
+            },
+            "cn",
+            getTextMap()
+        ) as Record<string, any>
+        expect(rendered.indirect["310201"]).toMatchObject({ 名称: "高温清扫", 类型: "伤害" })
+        expect(rendered.direct["180101"].名称).toBe("“在一个暖和的午后”")
+        // 名称继承源技能（180112/180123/320312 无官方 SkillName）
+        expect(rendered.second["180102"].名称).toBe("“下午茶开始了！”")
+        expect(rendered.cat["320302"].名称).toBe("猫猫头出击！")
+        expect(rendered.weapon["2040601"].名称).toBe("射击")
     })
 })
 
@@ -310,7 +376,7 @@ describe("属性规范化 canonicalAttr", () => {
         })
     })
 
-    test("六个元素的伤害率按元素输出独立键，追伤折叠并输出 element", () => {
+    test("六个元素的伤害率 / 追伤按元素输出独立键并保留 element", () => {
         for (const element of elementKeys) {
             const name = `${elementCn[element]}属性增伤`
             expect(canonicalAttr(`${element}DamageRate`, `${element}DamageRate`, "affix 1032")).toEqual({
@@ -318,17 +384,37 @@ describe("属性规范化 canonicalAttr", () => {
                 attrConfigKey: name,
                 element,
             })
+            const chase = `${elementCn[element]}属性追伤`
             expect(canonicalAttr(`BonusDamage_${element}`, `BonusDamage_${element}`, "affix 1024")).toEqual({
-                attr: "追加伤害",
-                attrConfigKey: "追加伤害",
+                attr: chase,
+                attrConfigKey: chase,
                 element,
             })
+            // 裸 AttrName + Type 解析出的 attrConfigKey 同样保留元素
             expect(canonicalAttr("BonusDamage", `BonusDamage_${element}`, "affix 1024")).toEqual({
-                attr: "追加伤害",
-                attrConfigKey: "追加伤害",
+                attr: chase,
+                attrConfigKey: chase,
                 element,
             })
         }
+        // 无元素信息时按角色自身元素结算
+        expect(canonicalAttr("BonusDamage", "BonusDamage", "affix 9999")).toEqual({
+            attr: "自属性追伤",
+            attrConfigKey: "自属性追伤",
+        })
+        // resolveAttrConfig 未命中元素配置（key 无元素后缀 / Type 非元素）同样落自属性
+        expect(canonicalAttr("BonusDamage", "BonusDamage_Normal", "affix 9999")).toEqual({
+            attr: "自属性追伤",
+            attrConfigKey: "自属性追伤",
+        })
+        expect(canonicalAttr("BonusDamage", "BonusDamage_Attack", "affix 9999")).toEqual({
+            attr: "自属性追伤",
+            attrConfigKey: "自属性追伤",
+        })
+        // 未登记的元素后缀仍直接失败
+        expect(() => canonicalAttr("BonusDamage_Psionic", "BonusDamage_Psionic", "affix 9999")).toThrow(
+            /BonusDamage_Psionic.*affix 9999/
+        )
     })
 
     test("未知属性与未注册 DamageRate 抛错并带 affix/talent id", () => {

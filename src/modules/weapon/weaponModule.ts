@@ -17,6 +17,7 @@ import { compile, LTemplate, LTemplateColumns, record, T, TLang, TMap, type VNod
 import { AssetReader } from "../../lua/AssetReader.ts"
 import type { SkillArtifacts } from "../skill/skillModule.ts"
 import {
+    ELEMENT_TYPE_CN,
     extractFieldValueAndFormatFromSource,
     P_MAP,
     resolveFieldCombatMetaImpl,
@@ -96,6 +97,34 @@ function resourceNameKey(dm: ModuleContext["dm"], resourceId: number): string | 
         if (v && v.ResourceId === resourceId && v.ResourceName) return v.ResourceName
     }
     return undefined
+}
+
+/** 武器自身元素：BattleWeapon 的 ATK_<Element>（灾厄等非元素武器返回 undefined）。 */
+function weaponElementKey(battleWeapon: Record<string, any>): string | undefined {
+    return Object.keys(ELEMENT_TYPE_CN).find(
+        element => battleWeapon[`ATK_${element}`] !== undefined && battleWeapon[`ATK_${element}`] !== null
+    )
+}
+
+/**
+ * 熔炉追伤键：技能追伤优先；描述写「自属性/同属性追加伤害」→ 自属性追伤；
+ * 否则 Buff Type 为六元素 → `<元素>属性追伤`，Type 非空但非元素时落自属性（不回退武器元素），
+ * 仅 Type 缺失才用武器自身元素；均无则自属性追伤。
+ */
+export function weaponChaseKey(
+    attr: Record<string, any>,
+    options: { skillChase: boolean; cnDescription: string; weaponElement?: string }
+): string {
+    if (options.skillChase) return "技能追伤"
+    if (/(自属性|同属性)追加伤害/.test(options.cnDescription)) return "自属性追伤"
+    const type = String(attr?.Type ?? "")
+    const element = type ? (ELEMENT_TYPE_CN[type] ? type : undefined) : options.weaponElement
+    return element && ELEMENT_TYPE_CN[element] ? `${ELEMENT_TYPE_CN[element]}属性追伤` : "自属性追伤"
+}
+
+/** 描述是否提及追伤（顶层 cn 加成与技能描述的去重门）。 */
+export function descMentionsChase(description: string): boolean {
+    return /追加伤害|追伤/.test(description)
 }
 
 export async function weaponModule(ctx: ModuleContext) {
@@ -275,9 +304,9 @@ export async function weaponModule(ctx: ModuleContext) {
             const treeId = tree.WeaponSkillId ?? tree.SkillId
             const treeAttrs = (battleWeapon.AddAttrs ?? []).filter((attr: any) => Number(attr?.HyperWeaponSkillTreeID) === Number(treeId))
             const directAddon = processAddAttr({ ...battleWeapon, AddAttrs: treeAttrs }, true)
-            // 技能追伤改名：SkillDescParameter 引用的 Damage 任务含 Skill 标签且不含 Weapon
-            //（如 10199 的 SkillEffects[1019901]），则该技能 Buff 来的 BonusDamage 改记“技能追伤”；
-            // Weapon 追伤保留“追加伤害”原先路径，不新增字段。
+            // 技能追伤保持技能池专用（DamageTag 含 Skill 不含 Weapon 时改名）；
+            // Weapon 追伤按属性拆分：描述写「自属性/同属性」→ 自属性追伤，
+            // 否则取 Buff AddAttrs.Type / 武器元素 → `<元素>属性追伤`，缺元素回退自属性追伤。
             const hasSkillChase = (() => {
                 for (const parameter of Array.isArray(tree.SkillDescParameter) ? tree.SkillDescParameter : []) {
                     const expr = String(parameter)
@@ -298,7 +327,14 @@ export async function weaponModule(ctx: ModuleContext) {
                 }
                 return false
             })()
-            const chaseBonusKey = hasSkillChase ? "技能追伤" : "追加伤害"
+            const cnSkillDesc = ctx.textmap.get(String(tree.SkillDescription ?? ""), "cn")
+            const chaseKeyOf = (attr: Record<string, any>): string =>
+                weaponChaseKey(attr, {
+                    skillChase: hasSkillChase,
+                    cnDescription: cnSkillDesc,
+                    weaponElement: weaponElementKey(battleWeapon),
+                })
+            const chaseKeys = new Set<string>()
             const descAddon: Array<[VNode, VNode]> = []
             for (const parameter of Array.isArray(tree.SkillDescParameter) ? tree.SkillDescParameter : []) {
                 const match = String(parameter).match(/Buff\[(\d+)\]/)
@@ -308,16 +344,19 @@ export async function weaponModule(ctx: ModuleContext) {
                     const attrName = String(attr?.AttrName ?? "")
                     const value = Number(attr?.Rate ?? attr?.Value)
                     if (!Number.isFinite(value)) continue
-                    if (attrName === "BonusDamage") descAddon.push([chaseBonusKey, value])
-                    else if (attrName === "DamageRate" && String(attr?.RateZone ?? "") === "Almighty") descAddon.push(["属性穿透", value])
+                    if (attrName === "BonusDamage") {
+                        const key = chaseKeyOf(attr)
+                        chaseKeys.add(key)
+                        descAddon.push([key, value])
+                    } else if (attrName === "DamageRate" && String(attr?.RateZone ?? "") === "Almighty") descAddon.push(["属性穿透", value])
                 }
             }
             const skillAddon = [...directAddon, ...descAddon]
             if (skillAddon.length > 0) skill.加成 = record(skillAddon)
             if (descAddon.length > 0) {
-                const bonusDamage = descAddon.find(([key]) => key === chaseBonusKey)?.[1]
+                const chaseAddon = descAddon.filter(([key]) => chaseKeys.has(String(key)))
                 const penetration = descAddon.find(([key]) => key === "属性穿透")?.[1]
-                if (bonusDamage && ctx.textmap.get(String(tree.SkillDescription ?? ""), "cn").includes("追加伤害")) {
+                if (chaseAddon.length > 0 && descMentionsChase(cnSkillDesc)) {
                     // 去重：描述只有 Buff 数值句时（如 10399/20599 的“自属性追加伤害+#1”），
                     // cn 描述与加成完全重复才隐藏；一旦 SkillDescParameter 引用了 Buff 之外的
                     // 数据源（10199 的 SkillEffects[1019901]/PassiveEffect[10199] 追伤参数），
@@ -325,7 +364,7 @@ export async function weaponModule(ctx: ModuleContext) {
                     const params = Array.isArray(tree.SkillDescParameter) ? tree.SkillDescParameter : []
                     const onlyBuffParams = params.length > 0 && params.every(p => /Buff\[\d+\]/.test(String(p)))
                     if (onlyBuffParams) skill.__fieldLangs = { 描述: ["en", "jp", "kr", "fr", "tc"] }
-                    addon.push([TLang(chaseBonusKey, ["cn"]), bonusDamage])
+                    for (const [key, value] of chaseAddon) addon.push([TLang(key, ["cn"]), value])
                 }
                 if (penetration) addon.push(["属性穿透", penetration])
             }

@@ -1,9 +1,10 @@
 import { describe, expect, setDefaultTimeout, test } from "bun:test"
+import { readFileSync } from "node:fs"
 import { Graph } from "../src/core/Graph.ts"
-import { getTextMap } from "../src/i18n/TextMap.ts"
+import { getTextMap, LANGS } from "../src/i18n/TextMap.ts"
 import { renderTree } from "../src/i18n/vnode.ts"
 import { skillModule } from "../src/modules/skill/skillModule.ts"
-import { weaponModule } from "../src/modules/weapon/weaponModule.ts"
+import { descMentionsChase, weaponChaseKey, weaponModule } from "../src/modules/weapon/weaponModule.ts"
 
 setDefaultTimeout(60000)
 
@@ -106,7 +107,7 @@ describe("weapon 模块", () => {
         expect(smelting).toEqual(["可通过灾厄熔炼解锁武器潜能，潜能仅在角色的精通武器与该武器类型相同时生效。"])
     })
 
-    test("追加伤害去重只隐藏纯数值句：10199 保留追伤描述，10399/20599 仍隐藏", async () => {
+    test("追伤去重只隐藏纯数值句：10199 保留追伤描述，10399/20599 仍隐藏", async () => {
         const weapons = await buildWeapons()
         const furnaceSkill = (weaponId: number, level: number): Record<string, any> | undefined =>
             weapons
@@ -125,12 +126,12 @@ describe("weapon 模块", () => {
 
         // 10399/20599 描述只有“自属性追加伤害+#1”一句，与加成重复，cn 仍隐藏
         expect(furnaceSkill(10399, 4)?.描述).toBeUndefined()
-        expect(furnaceSkill(10399, 4)?.加成).toEqual({ 追加伤害: 0.35 })
+        expect(furnaceSkill(10399, 4)?.加成).toEqual({ 自属性追伤: 0.35 })
         expect(furnaceSkill(20599, 4)?.描述).toBeUndefined()
-        expect(furnaceSkill(20599, 4)?.加成).toEqual({ 追加伤害: 0.35 })
+        expect(furnaceSkill(20599, 4)?.加成).toEqual({ 自属性追伤: 0.35 })
     })
 
-    test("技能追伤改名：带 Skill 追伤的技能改记技能追伤，Weapon 追伤走原先追加伤害", async () => {
+    test("Weapon 追伤按元素拆分：自属性追加伤害 → 自属性追伤，技能追伤不变", async () => {
         const weapons = await buildWeapons()
         const furnaceSkill = (weaponId: number, level: number): Record<string, any> | undefined =>
             weapons
@@ -138,17 +139,104 @@ describe("weapon 模块", () => {
                 ?.熔炉?.find((row: Record<string, any>) => row.lv === level)
                 ?.技能?.[0]
 
-        // 10199 lv5：只有技能追伤 0.5（改名，无追加伤害键）
+        // 10199 lv5：只有技能追伤 0.5（改名，无自属性追伤键）
         expect(furnaceSkill(10199, 5)?.加成).toEqual({ 技能追伤: 0.5 })
         // 顶层汇总同步改名
         expect(weapons.find(item => item.id === 10199)?.加成).toMatchObject({ 技能追伤: 0.5 })
-        expect(weapons.find(item => item.id === 10199)?.加成).not.toHaveProperty("追加伤害")
-        // Weapon 追伤 / 纯数值句保留原先追加伤害路径
-        expect(furnaceSkill(10399, 4)?.加成).toEqual({ 追加伤害: 0.35 })
-        expect(weapons.find(item => item.id === 10399)?.加成).toMatchObject({ 追加伤害: 0.35 })
+        expect(weapons.find(item => item.id === 10199)?.加成).not.toHaveProperty("自属性追伤")
+        // Weapon 追伤（描述写自属性追加伤害）记为自属性追伤
+        expect(furnaceSkill(10399, 4)?.加成).toEqual({ 自属性追伤: 0.35 })
+        expect(weapons.find(item => item.id === 10399)?.加成).toMatchObject({ 自属性追伤: 0.35 })
         expect(weapons.find(item => item.id === 10399)?.加成).not.toHaveProperty("技能追伤")
+        // 10699 同为自属性追伤（old output 的 追加伤害 聚合键已移除）
+        expect(furnaceSkill(10699, 4)?.加成).toEqual({ 自属性追伤: 0.35 })
+        expect(weapons.find(item => item.id === 10699)?.加成).toMatchObject({ 自属性追伤: 0.35 })
+        expect(weapons.find(item => item.id === 10699)?.加成).not.toHaveProperty("追加伤害")
         for (const weaponId of [10299, 20599, 20298]) {
             expect(furnaceSkill(weaponId, 0)?.加成 ?? {}).not.toHaveProperty("技能追伤")
+        }
+    })
+})
+
+describe("追伤键判定（合成数据）", () => {
+    const base = { skillChase: false, cnDescription: "" }
+
+    test("技能追伤 / 自属性文案 / Buff Type / 武器元素", () => {
+        expect(weaponChaseKey({ Type: "Water" }, { ...base, skillChase: true })).toBe("技能追伤")
+        expect(weaponChaseKey({ Type: "Water" }, { ...base, cnDescription: "自属性追加伤害+#1。" })).toBe("自属性追伤")
+        expect(weaponChaseKey({ Type: "Water" }, { ...base, cnDescription: "同属性追加伤害。" })).toBe("自属性追伤")
+        expect(weaponChaseKey({ Type: "Thunder" }, base)).toBe("雷属性追伤")
+        // Type 非元素：不回退武器元素
+        expect(weaponChaseKey({ Type: "Attack" }, { ...base, weaponElement: "Dark" })).toBe("自属性追伤")
+        expect(weaponChaseKey({ Type: "Skill" }, { ...base, weaponElement: "Dark" })).toBe("自属性追伤")
+        // 仅 Type 缺失才用武器自身元素
+        expect(weaponChaseKey({}, { ...base, weaponElement: "Dark" })).toBe("暗属性追伤")
+        expect(weaponChaseKey({}, base)).toBe("自属性追伤")
+    })
+
+    test("顶层去重门接受「追伤」文案", () => {
+        expect(descMentionsChase("自属性追加伤害+#1。")).toBe(true)
+        expect(descMentionsChase("暗属性追伤+50.0%")).toBe(true)
+        expect(descMentionsChase("技能追伤+50.0%")).toBe(true)
+        expect(descMentionsChase("攻击提高10.0%")).toBe(false)
+    })
+})
+
+const FINAL_FILES = ["DNASeasonEquip", "Mod", "Weapon"] as const
+
+function readFinal(lang: string, file: (typeof FINAL_FILES)[number]): any {
+    return JSON.parse(readFileSync(new URL(`../final/i18n/${lang}/${file}.json`, import.meta.url), "utf8"))
+}
+
+function walkJson(node: any, visit: (obj: Record<string, any>) => void): void {
+    if (Array.isArray(node)) {
+        for (const item of node) walkJson(item, visit)
+        return
+    }
+    if (!node || typeof node !== "object") return
+    visit(node)
+    for (const value of Object.values(node)) walkJson(value, visit)
+}
+
+function hasKeyDeep(node: any, key: string): boolean {
+    let found = false
+    walkJson(node, obj => {
+        if (Object.prototype.hasOwnProperty.call(obj, key)) found = true
+    })
+    return found
+}
+
+/** 追伤键集合：DNASeasonEquip 取 attr、Mod 取加成/生效、Weapon 取熔炉技能加成（顶层 cn 键为既有 TLang 设计）。 */
+function chaseProfile(lang: string, file: (typeof FINAL_FILES)[number]): string[] {
+    const keys: string[] = []
+    const pushChaseKeys = (record: any) => {
+        if (!record || typeof record !== "object" || Array.isArray(record)) return
+        for (const key of Object.keys(record)) if (key.endsWith("属性追伤")) keys.push(key)
+    }
+    walkJson(readFinal(lang, file), obj => {
+        if (file === "DNASeasonEquip") {
+            if (typeof obj.attr === "string" && obj.attr.endsWith("属性追伤")) keys.push(obj.attr)
+        } else if (file === "Mod") {
+            pushChaseKeys(obj.加成)
+            pushChaseKeys(obj.生效)
+        } else if (Array.isArray(obj.熔炉)) {
+            for (const row of obj.熔炉) for (const skill of row?.技能 ?? []) pushChaseKeys(skill?.加成)
+        }
+    })
+    return keys.sort()
+}
+
+describe("产物契约与六语言一致性（读 final/i18n，不重建）", () => {
+    test("三个模块六语言均无 追加伤害 属性键", () => {
+        for (const lang of LANGS)
+            for (const file of FINAL_FILES) expect(hasKeyDeep(readFinal(lang, file), "追加伤害")).toBe(false)
+    })
+
+    test("六语言追伤键集合一致", () => {
+        for (const file of FINAL_FILES) {
+            const base = chaseProfile("cn", file)
+            expect(base.length).toBeGreaterThan(0)
+            for (const lang of LANGS) expect(chaseProfile(lang, file)).toEqual(base)
         }
     })
 })

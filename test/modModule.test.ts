@@ -1,8 +1,8 @@
 import { describe, expect, setDefaultTimeout, test } from "bun:test"
 import { Graph } from "../src/core/Graph.ts"
 import { getTextMap } from "../src/i18n/TextMap.ts"
-import { renderTree } from "../src/i18n/vnode.ts"
-import { modModule } from "../src/modules/mod/modModule.ts"
+import { renderTree, type VNode, type VNodeTree } from "../src/i18n/vnode.ts"
+import { chaseDamageKey, modModule, removeConditionalBonus } from "../src/modules/mod/modModule.ts"
 import { skillModule } from "../src/modules/skill/skillModule.ts"
 
 setDefaultTimeout(60000)
@@ -137,6 +137,32 @@ describe("mod 模块", () => {
         expect(JSON.stringify(mods)).not.toContain("歧视")
     })
 
+    test("追伤按属性拆分为 <元素>属性追伤，不再输出追加伤害", async () => {
+        const mods = await buildMods()
+        const bonusOf = (id: number) => mods.find(item => item.id === id)?.加成 as Record<string, unknown>
+        // 全盛·追袭：BonusDamage_<Element> 按元素输出（六元素各一档）
+        const expected: Array<[number, string]> = [
+            [41413, "暗属性追伤"],
+            [41423, "水属性追伤"],
+            [41433, "火属性追伤"],
+            [41443, "雷属性追伤"],
+            [41453, "风属性追伤"],
+            [41463, "光属性追伤"],
+        ]
+        for (const [id, key] of expected) {
+            expect(bonusOf(id)).toMatchObject({ [key]: 0.18 })
+            expect(bonusOf(id)).not.toHaveProperty("追加伤害")
+        }
+        // 被动阈值模板的子句（自身获得#2暗属性追加伤害）同样按元素拆键
+        expect(mods.find(item => item.id === 56111)?.生效).toEqual({ 条件: [["昂扬", ">=", 0.6]], 暗属性追伤: 0.66 })
+        expect(mods.find(item => item.id === 56112)?.生效).toEqual({ 条件: [["昂扬", ">=", 0.6]], 暗属性追伤: 0.66 })
+        // 加成 / 生效 里不再出现旧的聚合键（描述文本不受影响）
+        for (const mod of mods) {
+            expect((mod.加成 as Record<string, unknown> | undefined) ?? {}).not.toHaveProperty("追加伤害")
+            expect((mod.生效 as Record<string, unknown> | undefined) ?? {}).not.toHaveProperty("追加伤害")
+        }
+    })
+
     test("AddCharModCost 补最大耐受（满级耐受 × 系数下取整）", async () => {
         const mods = await buildMods()
 
@@ -241,7 +267,7 @@ describe("mod 模块", () => {
         expect(mods.find(item => item.id === 41725)?.生效).toEqual({ 条件: [["*id", "<=", 1]], 召唤物伤害: 0.6 })
         expect(mods.find(item => item.id === 51725)?.生效).toEqual({ 条件: [["*id", "<=", 1]], 召唤物伤害: 1.1 })
         // 阈值：条件 + 子句属性末列值
-        expect(mods.find(item => item.id === 56111)?.生效).toEqual({ 条件: [["昂扬", ">=", 0.6]], 追加伤害: 0.66 })
+        expect(mods.find(item => item.id === 56111)?.生效).toEqual({ 条件: [["昂扬", ">=", 0.6]], 暗属性追伤: 0.66 })
         expect(bonusOf(56111)).toMatchObject({ 减伤: [0.3] })
         expect(mods.find(item => item.id === 56132)?.生效).toEqual({ 条件: [["充盈威力", ">=", 5]], 技能威力: 0.88 })
         expect(mods.find(item => item.id === 56143)?.生效).toEqual({ 条件: [["神智", ">=", 300]], 昂扬: 0.66 })
@@ -272,5 +298,53 @@ describe("mod 模块", () => {
         expect(fields[0].削韧).toBe(120)
         expect(fields[0].tag).toEqual(expect.arrayContaining(["近战", "武器"]))
         expect(fields[0].卡肉).toBe(0.13)
+    })
+})
+
+describe("追伤元素判定（合成数据）", () => {
+    test("后缀 / Type / 亲和回退；非元素与未知后缀一律自属性", () => {
+        // 显式元素后缀
+        expect(chaseDamageKey({ AttrName: "BonusDamage_Thunder" }, "")).toBe("雷属性追伤")
+        // 裸 BonusDamage + 元素 Type
+        expect(chaseDamageKey({ AttrName: "BonusDamage", Type: "Fire" }, "暗")).toBe("火属性追伤")
+        // 裸 + 无 Type：AllowModMultiplier 优先于 mod 亲和
+        expect(chaseDamageKey({ AttrName: "BonusDamage", AllowModMultiplier: "Wind" }, "暗")).toBe("风属性追伤")
+        expect(chaseDamageKey({ AttrName: "BonusDamage" }, "暗")).toBe("暗属性追伤")
+        // Type 非元素：不得回退 AllowModMultiplier / mod 亲和
+        expect(chaseDamageKey({ AttrName: "BonusDamage", Type: "Attack", AllowModMultiplier: "Wind" }, "暗")).toBe("自属性追伤")
+        expect(chaseDamageKey({ AttrName: "BonusDamage", Type: "FallAttack" }, "暗")).toBe("自属性追伤")
+        // 未知元素后缀：告警一次 + 自属性，不误标 mod 亲和
+        expect(chaseDamageKey({ AttrName: "BonusDamage_Psionic" }, "暗", 9999)).toBe("自属性追伤")
+        // 裸 + 无任何元素信息
+        expect(chaseDamageKey({ AttrName: "BonusDamage" }, "")).toBe("自属性追伤")
+    })
+
+    test("追伤族去重：加成元素键与生效自属性键不双计", () => {
+        // AddAttrs 暗属性追伤 + 子句自属性追伤 → 加成侧剔除
+        const bonus: Array<[VNode, VNodeTree]> = [
+            ["暗属性追伤", 0.66],
+            ["减伤", [0.3]],
+            ["攻击", 0.5],
+        ]
+        removeConditionalBonus(bonus, new Set(["自属性追伤"]))
+        expect(bonus).toEqual([
+            ["减伤", [0.3]],
+            ["攻击", 0.5],
+        ])
+        // 反序：AddAttrs 自属性键 + 子句元素键
+        const reverse: Array<[VNode, VNodeTree]> = [
+            ["自属性追伤", 0.66],
+            ["技能追伤", 0.5],
+        ]
+        removeConditionalBonus(reverse, new Set(["暗属性追伤"]))
+        // 技能追伤是独立键，不随追伤族剔除
+        expect(reverse).toEqual([["技能追伤", 0.5]])
+        // 非追伤键仍按同名精确剔除
+        const other: Array<[VNode, VNodeTree]> = [
+            ["昂扬", 0.6],
+            ["暗属性追伤", 0.66],
+        ]
+        removeConditionalBonus(other, new Set(["昂扬"]))
+        expect(other).toEqual([["暗属性追伤", 0.66]])
     })
 })

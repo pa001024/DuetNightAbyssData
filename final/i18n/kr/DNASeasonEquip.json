@@ -6162,7 +6162,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "水属性追伤",
           "element": "Water",
           "addType": "Value",
           "type": "Water",
@@ -6195,7 +6195,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "火属性追伤",
           "element": "Fire",
           "addType": "Value",
           "type": "Fire",
@@ -6228,7 +6228,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "风属性追伤",
           "element": "Wind",
           "addType": "Value",
           "type": "Wind",
@@ -6261,7 +6261,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "雷属性追伤",
           "element": "Thunder",
           "addType": "Value",
           "type": "Thunder",
@@ -6294,7 +6294,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "光属性追伤",
           "element": "Light",
           "addType": "Value",
           "type": "Light",
@@ -6327,7 +6327,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "暗属性追伤",
           "element": "Dark",
           "addType": "Value",
           "type": "Dark",

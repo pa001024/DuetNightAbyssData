@@ -60,7 +60,7 @@ export const P_MAP: Record<string, string> = {
     AttackRangeModifierValue: "攻击范围加成",
     AttackSpeedModifierRate: "攻速加成",
     AvoidChargeCd: "闪避充能CD",
-    BonusDamage: "追加伤害",
+    BonusDamage: "自属性追伤",
     BossTNToZeroRecoverSpeed: "Boss战姿恢复速度",
     CutTNModify: "战姿削减修正",
     DarkDamagedRate: "受到暗属性伤害",
@@ -109,14 +109,19 @@ export const DAMAGE_TAG_CN: Record<string, string> = {
     Summon: "召唤物",
 }
 
-/** 伤害类型 → 中文（沿用旧版导出的类型表） */
-export const DAMAGE_TYPE_CN: Record<string, string> = {
+/** 六元素（追伤 / 增伤按元素拆分的判定集） */
+export const ELEMENT_TYPE_CN: Record<string, string> = {
     Fire: "火",
     Water: "水",
     Thunder: "雷",
     Wind: "风",
     Light: "光",
     Dark: "暗",
+}
+
+/** 伤害类型 → 中文（沿用旧版导出的类型表） */
+export const DAMAGE_TYPE_CN: Record<string, string> = {
+    ...ELEMENT_TYPE_CN,
     Slash: "切割",
     Pierce: "贯穿",
     Smash: "震荡",

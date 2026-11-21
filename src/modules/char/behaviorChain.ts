@@ -66,7 +66,7 @@ import type { ModuleContext } from "../../core/Graph.ts"
 import { seq, TMap, type VNode, type VNodeTree } from "../../i18n/vnode.ts"
 import { GT_RE } from "../../lua/stubs.ts"
 import type { SkillArtifacts } from "../skill/skillModule.ts"
-import { ACTION_CN, BASE_ATTR_CN, DAMAGE_TAG_CN, DAMAGE_TYPE_CN, P_MAP, roundValue } from "../skill/skillModule.ts"
+import { ACTION_CN, BASE_ATTR_CN, DAMAGE_TAG_CN, DAMAGE_TYPE_CN, ELEMENT_TYPE_CN, P_MAP, roundValue } from "../skill/skillModule.ts"
 
 const BEHAVIOR_ATTR_CN: Record<string, string> = {
     SkillIntensity: "技能威力",
@@ -281,9 +281,29 @@ export function generateSkillBehavior(
         return attrConfig()[normalKey] ? normalKey : attrName
     }
 
+    /**
+     * 追伤 Buff 的元素：AttrName 的 `BonusDamage_<元素>` 后缀优先，其次 AddAttrs.Type；
+     * 非元素 Type（Attack/FallAttack/Skill）不猜元素，交由调用方回退「自属性追伤」。
+     */
+    const chaseAttrElement = (attrName: string, attr: Record<string, any>): string | undefined => {
+        if (attrName.startsWith("BonusDamage_")) {
+            const suffix = attrName.slice("BonusDamage_".length)
+            return ELEMENT_TYPE_CN[suffix] ? suffix : undefined
+        }
+        const type = String(attr.Type ?? "")
+        return type && ELEMENT_TYPE_CN[type] ? type : undefined
+    }
+
     const attrSummaryName = (attrName: string, attr: Record<string, any>): string => {
         const direct = BEHAVIOR_ATTR_CN[attrName]
         if (direct) return direct
+        if (attrName === "BonusDamage" || attrName.startsWith("BonusDamage_")) {
+            const element = chaseAttrElement(attrName, attr)
+            const config = element ? attrConfig()[`BonusDamage_${element}`] : undefined
+            if (config?.Name) return `\x01GT{${config.Name}}\x01`
+            if (element) return `${ELEMENT_TYPE_CN[element]}属性追伤`
+            return P_MAP.BonusDamage ?? "自属性追伤"
+        }
         const config = attrConfig()[attrConfigKey(attrName, attr)]
         if (config?.Name) return `\x01GT{${config.Name}}\x01`
         return P_MAP[attrName] ?? attrName

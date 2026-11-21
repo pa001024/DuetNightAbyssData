@@ -3,8 +3,9 @@
 import type { ModuleContext } from "../../core/Graph.ts"
 import { compile, LTemplateColumns, record, T, TMap, TReplace, type VNode, type VNodeTree } from "../../i18n/vnode.ts"
 import { AssetReader } from "../../lua/AssetReader.ts"
+import { collectReplacementFields, sequence, skillDisplayName, skillEntry } from "../shared/skillReplacement.ts"
 import type { SkillArtifacts } from "../skill/skillModule.ts"
-import { P_MAP, roundValue, weaponSkillName } from "../skill/skillModule.ts"
+import { ELEMENT_TYPE_CN, P_MAP, roundValue } from "../skill/skillModule.ts"
 import { WEAPON_TYPE_CN } from "../weapon/weaponModule.ts"
 
 type Row = Record<string, any>
@@ -54,14 +55,6 @@ function skillWeaponIndex(ctx: ModuleContext): Map<string, string[]> {
         }
     }
     return index
-}
-
-function sequence(value: unknown): unknown[] {
-    if (Array.isArray(value)) return value
-    if (!value || typeof value !== "object") return value === undefined || value === null || value === "" ? [] : [value]
-    return Object.entries(value as Row)
-        .sort(([a], [b]) => Number(a) - Number(b))
-        .map(([, v]) => v)
 }
 
 function release(value: unknown): string {
@@ -141,8 +134,15 @@ function descMaxNumber(ctx: ModuleContext, dv: string, modId: number, level: num
 /** “X提高#N”子句 → 属性名（最长命中优先，如“召唤物造成的伤害”优先于“造成的伤害”）。 */
 const VALUE_ATTR_PHRASES: Record<string, string> = {
     召唤物造成的伤害: "召唤物伤害",
-    暗属性追加伤害: "追加伤害",
-    追加伤害: "追加伤害",
+    火属性追加伤害: "火属性追伤",
+    水属性追加伤害: "水属性追伤",
+    雷属性追加伤害: "雷属性追伤",
+    风属性追加伤害: "风属性追伤",
+    光属性追加伤害: "光属性追伤",
+    暗属性追加伤害: "暗属性追伤",
+    自属性追加伤害: "自属性追伤",
+    同属性追加伤害: "自属性追伤",
+    追加伤害: "自属性追伤",
     暴击伤害: "暴伤",
     暴击率: "暴击",
     造成的伤害: "增伤",
@@ -157,6 +157,53 @@ function mapValueAttr(clause: string): string | undefined {
     if (hits.length === 0) return undefined
     hits.sort((a, b) => b.length - a.length)
     return VALUE_ATTR_PHRASES[hits[0]]
+}
+
+const warnedChaseSuffixes = new Set<string>()
+
+/**
+ * 追伤元素：
+ * - `BonusDamage_<已知元素>` → 该元素；未知后缀 → undefined（自属性追伤 + 一次性告警，不误标元素）；
+ * - 裸 BonusDamage：Type 非空时按 Type（非元素 → undefined，不回退亲和）；Type 缺失才走
+ *   AllowModMultiplier / mod 元素亲和。
+ */
+export function chaseElement(attr: Record<string, any>, modElement: unknown, modId?: number): string | undefined {
+    const name = String(attr.AttrName ?? "")
+    if (name.startsWith("BonusDamage_")) {
+        const suffix = name.slice("BonusDamage_".length)
+        if (ELEMENT_TYPE_CN[suffix]) return suffix
+        if (!warnedChaseSuffixes.has(suffix)) {
+            warnedChaseSuffixes.add(suffix)
+            console.warn(`[Mod] 未登记的追伤元素后缀 ${name}（mod ${modId ?? "?"}），按自属性追伤导出`)
+        }
+        return undefined
+    }
+    const type = String(attr.Type ?? "")
+    if (type) return ELEMENT_TYPE_CN[type] ? type : undefined
+    const multiplier = String(attr.AllowModMultiplier ?? "")
+    if (ELEMENT_TYPE_CN[multiplier]) return multiplier
+    const elementCn = String(modElement ?? "")
+    return Object.keys(ELEMENT_TYPE_CN).find(element => ELEMENT_TYPE_CN[element] === elementCn)
+}
+
+/** 追伤键名：有元素信息 → `<元素>属性追伤`，否则 `自属性追伤`（结算时取角色当前元素）。 */
+export function chaseDamageKey(attr: Record<string, any>, modElement: unknown, modId?: number): string {
+    const element = chaseElement(attr, modElement, modId)
+    return element ? `${ELEMENT_TYPE_CN[element]}属性追伤` : "自属性追伤"
+}
+
+/** 追伤族判定：自属性追伤与六元素追伤同族（技能追伤是独立键，不在此列）。 */
+const CHASE_ATTR_KEY_RE = /^(?:自|火|水|雷|风|光|暗)属性追伤$/
+
+/**
+ * 条件生效剔除：同名精确匹配，追伤族互认（AddAttrs 的元素追伤与子句的自属性追伤同一数值不双计）。
+ */
+export function removeConditionalBonus(bonus: Array<[VNode, VNodeTree]>, remove: Set<string>): void {
+    const removesChase = [...remove].some(key => CHASE_ATTR_KEY_RE.test(key))
+    for (let i = bonus.length - 1; i >= 0; i--) {
+        const key = String(bonus[i][0])
+        if (remove.has(key) || (removesChase && CHASE_ATTR_KEY_RE.test(key))) bonus.splice(i, 1)
+    }
 }
 
 /** “X大于等于N%时”的条件属性映射（最大神智在前端口径里叫神智）。 */
@@ -353,87 +400,6 @@ function passiveDescription(ctx: ModuleContext, mod: Row, modId: number, level: 
     return LTemplateColumns(String(mod.PassiveEffectsDesc), columns, true)
 }
 
-function skillEntry(ctx: ModuleContext, id: number): Row | undefined {
-    const value = ctx.dm.getTableItem("Skill", id) as any
-    const first = value?.[0]
-    if (!first || typeof first !== "object") return undefined
-    return (first[0] ?? first["0"] ?? first) as Row
-}
-
-function skillDisplayName(id: number, entry: Row | undefined): VNodeTree {
-    if (entry?.SkillName) return T(entry.SkillName)
-    const name = weaponSkillName(entry?.SkillType)
-    return name === "" ? String(id) : name
-}
-
-/**
- * 收集技能节点链上的伤害任务引用（1-based 任务序号）。
- *
- * 仅用于新技能缺 `SkillDescKeys` 的合成兜底（如 Skill[1030302] 的 RT_143 无描述键，
- * 伤害在 SkillNode[1030321] → SkillEffects[1030321] 的 Damage 任务里）。跟随 NextNodeId，
- * 上限 32 步并去重防环；TaskEffects 支持数组/稀疏数字键两种形态。
- */
-function collectChainDamageRefs(ctx: ModuleContext, entry: Row): Array<{ effectId: number; taskIndex: number }> {
-    const refs: Array<{ effectId: number; taskIndex: number }> = []
-    const seenNodes = new Set<number>()
-    let current = entry?.BeginNodeId
-    let steps = 0
-    while (current !== null && current !== undefined && current !== "" && !seenNodes.has(Number(current)) && steps < 32) {
-        seenNodes.add(Number(current))
-        steps++
-        const raw = ctx.dm.getTableItem("SkillNode", current as number) as Row | undefined
-        const node = (Array.isArray(raw) ? ((raw[0] as Row | undefined) ?? undefined) : raw) as Row | undefined
-        if (!node || typeof node !== "object") break
-        const effectIds = sequence(node.SkillNodeEffects)
-        for (const effectId of effectIds) {
-            const effectIdNum = Number(effectId)
-            if (!Number.isFinite(effectIdNum)) continue
-            const effect = ctx.dm.getTableItem("SkillEffects", effectIdNum) as Row | undefined
-            if (!effect || typeof effect !== "object") continue
-            const tasks = effect.TaskEffects
-            const entries: Array<[number, Row]> = Array.isArray(tasks)
-                ? tasks.map((task, index) => [index + 1, task as Row])
-                : Object.entries((tasks ?? {}) as Row)
-                      .filter(([key]) => /^\d+$/.test(key))
-                      .sort(([a], [b]) => Number(a) - Number(b))
-                      .map(([key, task]) => [Number(key), task as Row])
-            for (const [taskIndex, task] of entries) {
-                if (!task || typeof task !== "object" || task.Function !== "Damage") continue
-                if (task.Rate === null || task.Rate === undefined) continue
-                refs.push({ effectId: effectIdNum, taskIndex })
-            }
-        }
-        current = (node as Row).NextNodeId
-    }
-    return refs
-}
-
-/**
- * 无描述键替换技能的字段合成：名称按顺序复用被替换旧技能的 DescKey（超出时复用最后一个），
- * 数值表达式按新技能节点链上的 `$#SkillEffects[E].TaskEffects[I].Rate*100$%` 构造，复用
- * `parseWeaponLikeSkillField` 做值/格式/削韧/tag/延迟/卡肉解析。旧技能亦无 DescKey 时返回空，
- * 不凭空发明名称；多段连击的 `×N` 后缀只来自 authored DescValues，合成不补。
- */
-function synthesizeReplacementFields(
-    ctx: ModuleContext,
-    skill: SkillArtifacts,
-    oldIdNum: number,
-    newId: number,
-    entry: Row
-): Array<Record<string, any>> {
-    const oldKeys = sequence(skillEntry(ctx, oldIdNum)?.SkillDescKeys).filter((key): key is string => typeof key === "string")
-    if (oldKeys.length === 0) return []
-    const refs = collectChainDamageRefs(ctx, entry)
-    if (refs.length === 0) return []
-    const fields: Array<Record<string, any>> = []
-    for (let i = 0; i < refs.length; i++) {
-        const descKey = oldKeys[i] ?? oldKeys[oldKeys.length - 1]
-        const descValue = `$#SkillEffects[${refs[i].effectId}].TaskEffects[${refs[i].taskIndex}].Rate*100$%`
-        fields.push(skill.parseWeaponLikeSkillField(descKey, descValue, newId, entry) as Record<string, any>)
-    }
-    return fields
-}
-
 async function skillReplacements(ctx: ModuleContext, mod: Row, skill: SkillArtifacts, assetReader: AssetReader): Promise<Row | undefined> {
     if (!mod.ModActivateSkills || typeof mod.ModActivateSkills !== "object") return undefined
     const out: Row = {}
@@ -442,14 +408,7 @@ async function skillReplacements(ctx: ModuleContext, mod: Row, skill: SkillArtif
         const newId = Number(newIdValue)
         const entry = skillEntry(ctx, newId)
         if (!entry) continue
-        const fields: Array<Record<string, any>> = []
-        const keys = sequence(entry.SkillDescKeys)
-        const values = sequence(entry.SkillDescValues)
-        for (let i = 0; i < Math.min(keys.length, values.length); i++) {
-            if (typeof keys[i] !== "string" || typeof values[i] !== "string") continue
-            fields.push(skill.parseWeaponLikeSkillField(String(keys[i]), String(values[i]), newId, entry))
-        }
-        if (fields.length === 0) fields.push(...synthesizeReplacementFields(ctx, skill, oldIdNum, newId, entry))
+        const fields = collectReplacementFields(ctx, skill, oldIdNum, newId, entry)
         await skill.applySkillTiming(entry, fields, {
             skillNodeData: nodeId => {
                 const node = ctx.dm.getTableItem("SkillNode", nodeId) as Row | undefined
@@ -495,6 +454,8 @@ export async function modModule(ctx: ModuleContext): Promise<VNodeTree> {
         if (polarity) output.极性 = polarity
         const attrKey = String(sequence(tag?.ModTagText)[1] ?? "")
         if (attrKey) output.属性 = TReplace(attrKey, "属性", "")
+        // 元素亲和（输出 属性 是渲染期 vnode，构建期只取 cn 裸元素名用于追伤兜底）
+        const modElementCn = attrKey ? ctx.textmap.get(attrKey, "cn").replace("属性", "") : ""
         const tolerance = Number(mod.Cost ?? 0) + level * Number(mod.CostChange ?? 1)
         output.耐受 = tolerance
         output.类型 = TMap(typeKey, P_MAP)
@@ -508,7 +469,8 @@ export async function modModule(ctx: ModuleContext): Promise<VNodeTree> {
             if (!attrRow || typeof attrRow !== "object" || !attrRow.AttrName) continue
             const cfg = config[attrConfigKey(attrRow, config)] ?? {}
             let name = cfg.Name ? ctx.textmap.get(String(cfg.Name), "cn") : String(attrRow.AttrName)
-            if (String(attrRow.AttrName).startsWith("BonusDamage_")) name = "追加伤害"
+            if (String(attrRow.AttrName) === "BonusDamage" || String(attrRow.AttrName).startsWith("BonusDamage_"))
+                name = chaseDamageKey(attrRow, modElementCn, id)
             // 阵营增伤（Gr/Jt/Jh/Sq/HxRate）：译名取 mod 名去掉“狩猎”前缀 + “增伤”
             // （如 狩猎秽兽→秽兽增伤）；非狩猎命名时回退 P_MAP 兜底。
             const factionName = factionRateName(ctx, mod, String(attrRow.AttrName))
@@ -539,11 +501,7 @@ export async function modModule(ctx: ModuleContext): Promise<VNodeTree> {
         }
         // 被动效果派生的条件数值：生效对象顶层输出，加成内同名项剔除（旧 patch 合并语义）
         const conditional = passiveConditionalFields(ctx, mod, id, level, bonus)
-        if (conditional) {
-            for (let i = bonus.length - 1; i >= 0; i--) {
-                if (conditional.remove.has(String(bonus[i][0]))) bonus.splice(i, 1)
-            }
-        }
+        if (conditional) removeConditionalBonus(bonus, conditional.remove)
         if (bonus.length > 0) output.加成 = record(bonus)
         // 架势 mod（id>100000 非角色）：被替换技能反查武器定限定；角色/已有下限定时跳过
         // （类型判定与输出渲染同口径：TMap(typeKey, P_MAP) 的中文结果）

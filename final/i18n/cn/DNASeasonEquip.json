@@ -6162,7 +6162,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "水属性追伤",
           "element": "Water",
           "addType": "Value",
           "type": "Water",
@@ -6195,7 +6195,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "火属性追伤",
           "element": "Fire",
           "addType": "Value",
           "type": "Fire",
@@ -6228,7 +6228,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "风属性追伤",
           "element": "Wind",
           "addType": "Value",
           "type": "Wind",
@@ -6261,7 +6261,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "雷属性追伤",
           "element": "Thunder",
           "addType": "Value",
           "type": "Thunder",
@@ -6294,7 +6294,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "光属性追伤",
           "element": "Light",
           "addType": "Value",
           "type": "Light",
@@ -6327,7 +6327,7 @@
       "pool": 203,
       "addAttrs": [
         {
-          "attr": "追加伤害",
+          "attr": "暗属性追伤",
           "element": "Dark",
           "addType": "Value",
           "type": "Dark",
@@ -9201,6 +9201,13 @@
       "activateSkills": {
         "180101": 180112
       },
+      "skillReplacements": {
+        "180101": {
+          "id": 180112,
+          "名称": "“在一个暖和的午后”",
+          "类型": "伤害"
+        }
+      },
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
@@ -9220,6 +9227,13 @@
       },
       "activateSkills": {
         "180102": 180123
+      },
+      "skillReplacements": {
+        "180102": {
+          "id": 180123,
+          "名称": "“下午茶开始了！”",
+          "类型": "增益"
+        }
       },
       "minValue": 10,
       "maxValue": 10,
@@ -9297,6 +9311,13 @@
         ]
       },
       "passiveEffectId": 310211,
+      "skillReplacements": {
+        "310201": {
+          "id": 310212,
+          "名称": "高温清扫",
+          "类型": "伤害"
+        }
+      },
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
@@ -9333,6 +9354,13 @@
       },
       "activateSkills": {
         "320302": 320312
+      },
+      "skillReplacements": {
+        "320302": {
+          "id": 320312,
+          "名称": "猫猫头出击！",
+          "类型": "伤害"
+        }
       },
       "minValue": 10,
       "maxValue": 10,
@@ -9390,6 +9418,35 @@
       "plan": 4,
       "activateSkills": {
         "2040601": 2040603
+      },
+      "skillReplacements": {
+        "2040601": {
+          "id": 2040603,
+          "名称": "射击",
+          "类型": "射击",
+          "字段": [
+            {
+              "名称": "射击伤害",
+              "值": 0.05,
+              "削韧": 10,
+              "tag": [
+                "远程",
+                "武器",
+                "Shotgun20406"
+              ]
+            },
+            {
+              "名称": "子弹伤害",
+              "值": 0.17,
+              "削韧": 5,
+              "tag": [
+                "远程",
+                "武器",
+                "Shotgun20406"
+              ]
+            }
+          ]
+        }
       },
       "minValue": 1,
       "maxValue": 1,

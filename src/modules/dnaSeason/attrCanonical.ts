@@ -61,7 +61,7 @@ const DAMAGE_RATE_KEYS = new Map<string, string>([
 export interface CanonicalAttr {
     attr: string
     attrConfigKey: string
-    /** 折叠为「元素增伤」/「追加伤害」时保留的元素英文键（Fire/Water/Thunder/Wind/Light/Dark）。 */
+    /** 追伤 / 增伤按元素拆分时保留的元素英文键（Fire/Water/Thunder/Wind/Light/Dark）。 */
     element?: string
 }
 
@@ -75,7 +75,7 @@ function unmapped(raw: string, configKey: string, owner: string): never {
  * @param raw 上游 AttrName
  * @param configKey resolveAttrConfig 解析出的原始属性配置键
  * @param owner 词条/天赋标识（`affix 1001` / `talent 100010`），用于报错定位
- * @returns attr 与 attrConfigKey 同为规范名；折叠为「元素增伤」/「追加伤害」时附 element
+ * @returns attr 与 attrConfigKey 同为规范名；按元素拆分的增伤 / 追伤附 element
  */
 export function canonicalAttr(raw: string, configKey: string, owner: string): CanonicalAttr {
     const key = configKey || raw
@@ -111,7 +111,13 @@ export function canonicalAttr(raw: string, configKey: string, owner: string): Ca
     if (raw === "BonusDamage" || raw.startsWith("BonusDamage_")) {
         const prefix = "BonusDamage_"
         const element = key.startsWith(prefix) ? key.slice(prefix.length) : raw.slice(prefix.length)
-        if (ELEMENT_NAMES.has(element)) return { attr: "追加伤害", attrConfigKey: "追加伤害", element }
+        const elementName = ELEMENT_NAMES.get(element)
+        if (elementName) {
+            const name = `${elementName}属性追伤`
+            return { attr: name, attrConfigKey: name, element }
+        }
+        // 无元素信息（裸 BonusDamage / Type 非元素）：按角色自身元素结算
+        if (raw === "BonusDamage") return { attr: "自属性追伤", attrConfigKey: "自属性追伤" }
     }
     if (raw === "DamagedRate" && key === "DamagedRate_NoTag_Individual") {
         return { attr: "减伤", attrConfigKey: "减伤" }

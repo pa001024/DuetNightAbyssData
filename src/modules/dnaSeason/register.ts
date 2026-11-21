@@ -8,7 +8,7 @@ import { seasonModule } from "./seasonModule.ts"
 
 export const plugins: ModulePlugin[] = [
     { name: "DNASeason", build: ctx => ({ DNASeason: seasonModule(ctx) }) },
-    { name: "DNASeasonEquip", build: ctx => ({ DNASeasonEquip: equipModule(ctx) }) },
+    { name: "DNASeasonEquip", deps: ["Skill"], build: async ctx => ({ DNASeasonEquip: await equipModule(ctx) }) },
     { name: "DNASeasonProgress", build: ctx => ({ DNASeasonProgress: progressModule(ctx) }) },
     { name: "DNASeasonRift", build: ctx => ({ DNASeasonRift: riftModule(ctx) }) },
 ]

@@ -2,6 +2,8 @@
 
 import type { ModuleContext } from "../../core/Graph.ts"
 import { compile, LTemplate, T, type VNodeTree } from "../../i18n/vnode.ts"
+import { collectReplacementFields, skillDisplayName, skillEntry, skillTypeLabel } from "../shared/skillReplacement.ts"
+import type { SkillArtifacts } from "../skill/skillModule.ts"
 import type { Row } from "./dnaSeasonShared.ts"
 import {
     attrEntryOut,
@@ -256,40 +258,118 @@ function charIdsBySkill(ctx: ModuleContext): Map<number, number[]> {
     return result
 }
 
-function affixes(ctx: ModuleContext): VNodeTree[] {
+/** 严格数值 id：拒绝空串/非有限值（Number("") === 0）。 */
+function numericId(value: unknown): number | undefined {
+    if (typeof value === "number") return Number.isFinite(value) ? value : undefined
+    if (typeof value !== "string" || value.trim() === "") return undefined
+    const number = Number(value)
+    return Number.isFinite(number) ? number : undefined
+}
+
+/**
+ * 词条技能替换表（与 MOD `技能替换` 同形）：直接 ActivateSkills 优先，再合并
+ * PassiveEffect.Vars.BuffId → Buff.ActivateSkills 的间接映射（如 310201→310212）。
+ * 名称优先取新技能 SkillName，缺失时沿用原技能名；类型取技能按钮分类 SkillBtnDesc
+ * （本地 Skill.类型 同源），缺失回落 weaponSkillName，消费侧不得据此做伤害分类。
+ * `字段` 是目标技能自身 SkillDesc 的展示值（1 级），不是词条改写后的伤害：
+ * 2040601→2040603 两者共用同一组 desc（字段与源 2040601 逐值相同），词条「子弹倍率 +120%」
+ * 在 BeginNodeId=2040631 → SkillEffects[2040631] → CreateSkillCreature 链上，当前未导出。
+ * 无可解析字段时只输出身份/名称，不编造数值；未启用 uasset，取消/连段时序固定为空。
+ */
+async function affixSkillReplacements(
+    ctx: ModuleContext,
+    skill: SkillArtifacts,
+    affixId: number,
+    row: Row
+): Promise<Record<string, VNodeTree> | undefined> {
+    const pairs = new Map<number, number>()
+    const direct = isRow(row.ActivateSkills) ? row.ActivateSkills : {}
+    for (const [fromKey, toValue] of Object.entries(direct)) {
+        const from = numericId(fromKey)
+        const to = numericId(toValue)
+        if (from === undefined || to === undefined) continue
+        pairs.set(from, to)
+    }
+    const passiveId = numericId(row.PassiveEffectID)
+    if (passiveId !== undefined) {
+        const passive = ctx.dm.getTableItem("PassiveEffect", passiveId) as Row | undefined
+        const buffId = numericId(passive?.Vars?.BuffId)
+        const buff = buffId === undefined ? undefined : (ctx.dm.getTableItem("Buff", buffId) as Row | undefined)
+        const activated = isRow(buff?.ActivateSkills) ? buff.ActivateSkills : {}
+        for (const [fromKey, toValue] of Object.entries(activated)) {
+            const from = numericId(fromKey)
+            const to = numericId(toValue)
+            if (from === undefined || to === undefined || pairs.has(from)) continue
+            pairs.set(from, to)
+        }
+    }
+    if (pairs.size === 0) return undefined
+    const out: Record<string, VNodeTree> = {}
+    for (const from of [...pairs.keys()].sort((a, b) => a - b)) {
+        const to = pairs.get(from) as number
+        const entry = skillEntry(ctx, to)
+        if (!entry) {
+            ctx.log(`[DNASeasonEquip] 词条 ${affixId} 的替换技能 ${to} 不在 Skill 表，已跳过`)
+            continue
+        }
+        const fields = collectReplacementFields(ctx, skill, from, to, entry)
+        await skill.applySkillTiming(entry, fields, {
+            skillNodeData: nodeId => {
+                const node = ctx.dm.getTableItem("SkillNode", nodeId) as Row | undefined
+                return node && typeof node === "object" ? node : undefined
+            },
+            animMetaForNode: async () => ({ cancel: 0, combo: 0 }),
+        })
+        const replacement: Record<string, VNodeTree> = {
+            id: to,
+            名称: entry.SkillName ? T(entry.SkillName) : skillDisplayName(from, skillEntry(ctx, from)),
+        }
+        const type = skillTypeLabel(entry)
+        if (type !== undefined) replacement.类型 = type
+        if (fields.length > 0) replacement.字段 = fields
+        out[String(from)] = replacement
+    }
+    return Object.keys(out).length > 0 ? out : undefined
+}
+
+async function affixes(ctx: ModuleContext, skill: SkillArtifacts): Promise<VNodeTree[]> {
     const attrConfig = objectTable(ctx, "AttrConfig")
     const charIndex = charIdsBySkill(ctx)
-    return entriesById(tableValue(ctx, "DNASeasonEquipAffix")).map(([id, row]) => {
-        const out: Record<string, VNodeTree> = { id }
-        put(out, "plan", toNumber(row.PlanId))
-        put(out, "pool", toNumber(row.AffixPoolId))
-        const addAttrs = indexedEntries(row.AddAttrs)
-            .map(([, entry]) => attrEntryOut(entry, attrConfig, `affix ${id}`))
-            .filter(item => Object.keys(item).length > 0)
-        if (addAttrs.length > 0) out.addAttrs = addAttrs
-        const addSkillLevel = isRow(row.AddSkillLevel) ? row.AddSkillLevel : undefined
-        if (addSkillLevel) {
-            const skill: Record<string, VNodeTree> = {}
-            const skillIds = numberList(addSkillLevel.SkillID)
-            if (skillIds.length > 0) skill.skillIds = skillIds
-            const skillTypes = stringList(addSkillLevel.SkillType)
-            if (skillTypes.length > 0) skill.skillTypes = skillTypes
-            if (Object.keys(skill).length > 0) out.addSkillLevel = skill
-        }
-        put(out, "passiveEffectId", toNumber(row.PassiveEffectID))
-        if (isRow(row.ActivateSkills)) out.activateSkills = row.ActivateSkills
-        put(out, "minValue", toNumber(row.MinValue))
-        put(out, "maxValue", toNumber(row.MaxValue))
-        put(out, "totalValueLevel", toNumber(row.TotalValueLevel))
-        if (isRow(row.AffixUpdatePerLvFunc)) out.affixUpdatePerLvFunc = row.AffixUpdatePerLvFunc
-        if (isRow(row.AncientFunc)) out.ancientFunc = row.AncientFunc
-        if (isRow(row.MaxAffixUpdateFunc)) out.maxAffixUpdateFunc = row.MaxAffixUpdateFunc
-        const exclusionAffixIds = numberList(row.RexclusionAffixId)
-        if (exclusionAffixIds.length > 0) out.exclusionAffixIds = exclusionAffixIds
-        put(out, "desc", affixDescription(ctx, row))
-        put(out, "charIds", charIndex.get(id))
-        return out
-    })
+    return Promise.all(
+        entriesById(tableValue(ctx, "DNASeasonEquipAffix")).map(async ([id, row]) => {
+            const out: Record<string, VNodeTree> = { id }
+            put(out, "plan", toNumber(row.PlanId))
+            put(out, "pool", toNumber(row.AffixPoolId))
+            const addAttrs = indexedEntries(row.AddAttrs)
+                .map(([, entry]) => attrEntryOut(entry, attrConfig, `affix ${id}`))
+                .filter(item => Object.keys(item).length > 0)
+            if (addAttrs.length > 0) out.addAttrs = addAttrs
+            const addSkillLevel = isRow(row.AddSkillLevel) ? row.AddSkillLevel : undefined
+            if (addSkillLevel) {
+                const skillOut: Record<string, VNodeTree> = {}
+                const skillIds = numberList(addSkillLevel.SkillID)
+                if (skillIds.length > 0) skillOut.skillIds = skillIds
+                const skillTypes = stringList(addSkillLevel.SkillType)
+                if (skillTypes.length > 0) skillOut.skillTypes = skillTypes
+                if (Object.keys(skillOut).length > 0) out.addSkillLevel = skillOut
+            }
+            put(out, "passiveEffectId", toNumber(row.PassiveEffectID))
+            if (isRow(row.ActivateSkills)) out.activateSkills = row.ActivateSkills
+            const replacements = await affixSkillReplacements(ctx, skill, id, row)
+            if (replacements) out.skillReplacements = replacements
+            put(out, "minValue", toNumber(row.MinValue))
+            put(out, "maxValue", toNumber(row.MaxValue))
+            put(out, "totalValueLevel", toNumber(row.TotalValueLevel))
+            if (isRow(row.AffixUpdatePerLvFunc)) out.affixUpdatePerLvFunc = row.AffixUpdatePerLvFunc
+            if (isRow(row.AncientFunc)) out.ancientFunc = row.AncientFunc
+            if (isRow(row.MaxAffixUpdateFunc)) out.maxAffixUpdateFunc = row.MaxAffixUpdateFunc
+            const exclusionAffixIds = numberList(row.RexclusionAffixId)
+            if (exclusionAffixIds.length > 0) out.exclusionAffixIds = exclusionAffixIds
+            put(out, "desc", affixDescription(ctx, row))
+            put(out, "charIds", charIndex.get(id))
+            return out
+        })
+    )
 }
 
 function inlays(ctx: ModuleContext): VNodeTree[] {
@@ -320,7 +400,9 @@ function inlays(ctx: ModuleContext): VNodeTree[] {
     })
 }
 
-export function equipModule(ctx: ModuleContext): VNodeTree {
+export async function equipModule(ctx: ModuleContext): Promise<VNodeTree> {
+    const skill = ctx.getArtifact<SkillArtifacts>("Skill")
+    if (!skill) throw new Error('DNASeasonEquip 需要 Skill 模块产物（register.ts deps: ["Skill"]）')
     const slotTypes = enumByValue(ctx.dm.getCommonConst("DNASeasonEquipSlotType"))
     const craftTypes = enumByValue(ctx.dm.getCommonConst("DNASeasonEquipCraftType"))
     return {
@@ -337,7 +419,7 @@ export function equipModule(ctx: ModuleContext): VNodeTree {
         breakdowns: breakdowns(ctx),
         affixPools: affixPools(ctx),
         affixLevels: affixLevels(ctx),
-        affixes: affixes(ctx),
+        affixes: await affixes(ctx, skill),
         inlays: inlays(ctx),
     }
 }

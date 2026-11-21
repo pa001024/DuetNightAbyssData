@@ -3165,7 +3165,7 @@
         "术语解释": {
           "[Appel]": "Inflige des Dégâts Umbro supplémentaires"
         },
-        "行为": "造成目标最大生命12%的HpConsume属性伤害;附加增益(120102)[追加伤害+#1](持续16秒);恢复类效果(MaxHp);造成角色攻击720.0%的伤害(技能/终结技);削减战姿100;Boss削韧60;召唤实体(120121);触发被动功能[检测并移除增益](被动效果120101·BP_Nvzhu_Dark_Passive)"
+        "行为": "造成目标最大生命12%的HpConsume属性伤害;附加增益(120102)[Dégâts Umbro supplémentaires+#1](持续16秒);恢复类效果(MaxHp);造成角色攻击720.0%的伤害(技能/终结技);削减战姿100;Boss削韧60;召唤实体(120121);触发被动功能[检测并移除增益](被动效果120101·BP_Nvzhu_Dark_Passive)"
       },
       {
         "id": 120103,
@@ -4272,7 +4272,7 @@
             "Trace du crépuscule": 1
           }
         ],
-        "行为": "被动效果(150101)(BP_Baonu_Passive);增益(150141)[攻击+0.35];增益(150104)[追加伤害+0.3];增益(150103)[减伤30%, 霸体, 防抓取, 无法被命中]"
+        "行为": "被动效果(150101)(BP_Baonu_Passive);增益(150141)[攻击+0.35];增益(150104)[Dégâts Lumino supplémentaires+0.3];增益(150103)[减伤30%, 霸体, 防抓取, 无法被命中]"
       },
       {
         "id": 150104,
@@ -7925,7 +7925,7 @@
         "术语解释": {
           "Plume enchantée": "Inflige des Dégâts Lumino supplémentaires."
         },
-        "行为": "被动效果(180101)(BP_Feina);增益(180101)[追加伤害+#1];增益(180102)[每1秒消耗12神智, 激活技能]"
+        "行为": "被动效果(180101)(BP_Feina);增益(180101)[Dégâts Lumino supplémentaires+#1];增益(180102)[每1秒消耗12神智, 激活技能]"
       },
       {
         "id": 180104,
@@ -10869,7 +10869,7 @@
         "术语解释": {
           "Thérapie des neuf aiguilles": "Augmente la Puissance de compétence en fonction d’un pourcentage de la Puissance de compétence de Fushu."
         },
-        "行为": "获得护盾;触发被动功能[附加技能威力增益](被动效果240101·BP_Baiheng_Passive);附加增益(240123)[攻速加成+#1](持续12秒);附加增益(240124)[攻速加成+#1, 追加伤害+2.2](持续12秒);造成角色攻击524.0%的伤害(技能/终结技);削减战姿100"
+        "行为": "获得护盾;触发被动功能[附加技能威力增益](被动效果240101·BP_Baiheng_Passive);附加增益(240123)[攻速加成+#1](持续12秒);附加增益(240124)[攻速加成+#1, 自属性追伤+2.2](持续12秒);造成角色攻击524.0%的伤害(技能/终结技);削减战姿100"
       },
       {
         "id": 240103,
@@ -19295,7 +19295,7 @@
             "Trace du crépuscule": 1
           }
         ],
-        "行为": "被动效果(420101)(BP_Yuming);增益(420123);增益(420141)[Pénétration de tous les attributs+25%];增益(420104)[追加伤害上限0.36]"
+        "行为": "被动效果(420101)(BP_Yuming);增益(420123);增益(420141)[Pénétration de tous les attributs+25%];增益(420104)[自属性追伤上限0.36]"
       },
       {
         "id": 420104,
@@ -22448,7 +22448,7 @@
         "术语解释": {
           "Éclat de croc": "Lorsqu’il est généré, l’[Éclat de croc] vole vers sa cible, inflige des Dégâts Anémo aux ennemis traversés et applique [Tranche-gorge], augmentant les dégâts que l’Étranger leur inflige. Après un court temps de vol, il chute au sol et y reste.\nJusqu’à 10 [Éclats de croc] peuvent exister simultanément."
         },
-        "行为": "被动效果(510201)(BP_Aote_Passive);增益(510213)[Taux CRIT (Arme)+60%];增益(510222)[攻速加成+#1, Ténacité+#2, 追加伤害+0.2, 霸体, 防抓取, 无法被命中];增益(510221)[攻速加成+#1, Ténacité+#2, 霸体, 防抓取, 无法被命中]"
+        "行为": "被动效果(510201)(BP_Aote_Passive);增益(510213)[Taux CRIT (Arme)+60%];增益(510222)[攻速加成+#1, Ténacité+#2, Dégâts Anémo supplémentaires+0.2, 霸体, 防抓取, 无法被命中];增益(510221)[攻速加成+#1, Ténacité+#2, 霸体, 防抓取, 无法被命中]"
       },
       {
         "id": 510204,
@@ -23667,7 +23667,7 @@
           "Formule purificatrice": "Octroie un bonus de Dégâts Anémo.",
           "Formule de déclin": "Réduit l’Attaque et inflige des Dégâts Anémo toutes les 2 s."
         },
-        "行为": "恢复类效果(ATK_Char);附加增益(540121)[追加伤害+#1](持续12秒);附加增益(540102)[攻击+-0.15, 每2秒造成风持续伤害×#1](持续12秒);附加增益(540124)[眩晕](持续3秒);触发被动功能[终结技叠加被动层数](被动效果540101·BP_Dafu)"
+        "行为": "恢复类效果(ATK_Char);附加增益(540121)[Dégâts Anémo supplémentaires+#1](持续12秒);附加增益(540102)[攻击+-0.15, 每2秒造成风持续伤害×#1](持续12秒);附加增益(540124)[眩晕](持续3秒);触发被动功能[终结技叠加被动层数](被动效果540101·BP_Dafu)"
       },
       {
         "id": 540103,
