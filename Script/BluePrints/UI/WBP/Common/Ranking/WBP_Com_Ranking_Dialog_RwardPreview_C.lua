@@ -27,7 +27,7 @@ local function FormatRewardTime(Timestamp)
   if 23 == Hour and 59 == Minute and 59 == Second then
     Hour, Minute, Second = 24, 0, 0
   end
-  return string.format("%s%02d:%02d:%02d", DateStr, Hour, Minute, Second)
+  return string.format("%s %02d:%02d:%02d", DateStr, Hour, Minute, Second)
 end
 
 local M = Class("BluePrints.UI.UI_PC.Common.Common_Dialog.Common_Dialog_ContentBase")
@@ -77,14 +77,18 @@ function M:Init(Params)
       end
     end
   end
+  local bTipShown = false
   if self.Time then
     local TipText = Params.TipText or Params.TimeText
     if TipText and "" ~= TipText and not Params.bTipIsRaw then
       TipText = GText(TipText)
     end
     local TimeStr = FormatRewardTime(Params.EndTime)
-    local bTipShown = false
-    if TipText and "" ~= TipText then
+    if not Params.EndTime and Params.PeriodEndedText and self.Time.Text_TimeTitle and self.Time.Text_TimeDesc then
+      self.Time.Text_TimeTitle:SetText("")
+      self.Time.Text_TimeDesc:SetText(Params.PeriodEndedText)
+      bTipShown = true
+    elseif TipText and "" ~= TipText then
       if TimeStr and self.Time.Text_TimeTitle and self.Time.Text_TimeDesc then
         self.Time.Text_TimeTitle:SetText(TimeStr)
         self.Time.Text_TimeDesc:SetText(TipText)
@@ -94,9 +98,9 @@ function M:Init(Params)
         bTipShown = true
       end
     end
-    if self.Panel_Tip then
-      self.Panel_Tip:SetVisibility(bTipShown and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
-    end
+  end
+  if self.Panel_Tip then
+    self.Panel_Tip:SetVisibility(bTipShown and UIConst.VisibilityOp.SelfHitTestInvisible or UIConst.VisibilityOp.Collapsed)
   end
 end
 

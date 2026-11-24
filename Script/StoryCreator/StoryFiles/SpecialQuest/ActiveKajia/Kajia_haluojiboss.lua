@@ -112,6 +112,12 @@ return {
             startPort = "Out",
             endQuest = "17899755284981154107",
             endPort = "In"
+          },
+          {
+            startQuest = "17899754524961152709",
+            startPort = "Out",
+            endQuest = "1795435204139525",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -206,6 +212,22 @@ return {
             name = "成功完成特殊任务",
             pos = {x = 2333.185304117966, y = 296.45195890281025},
             propsData = {}
+          },
+          ["1795435204139525"] = {
+            key = "1795435204139525",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 1752.3158946316844, y = 91.13999158736002},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/1_4/0168_boss_haluoji",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106001},
+              bStoreToServer = true
+            }
           }
         },
         commentData = {}

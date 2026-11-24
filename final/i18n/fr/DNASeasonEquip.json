@@ -9201,6 +9201,13 @@
       "activateSkills": {
         "180101": 180112
       },
+      "skillReplacements": {
+        "180101": {
+          "id": 180112,
+          "名称": "« Par une belle journée »",
+          "类型": "Dégâts"
+        }
+      },
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
@@ -9220,6 +9227,13 @@
       },
       "activateSkills": {
         "180102": 180123
+      },
+      "skillReplacements": {
+        "180102": {
+          "id": 180123,
+          "名称": "« C’est l’heure du goûter »",
+          "类型": "Bonus"
+        }
       },
       "minValue": 10,
       "maxValue": 10,
@@ -9297,6 +9311,13 @@
         ]
       },
       "passiveEffectId": 310211,
+      "skillReplacements": {
+        "310201": {
+          "id": 310212,
+          "名称": "Nettoyage thermique",
+          "类型": "Dégâts"
+        }
+      },
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
@@ -9333,6 +9354,13 @@
       },
       "activateSkills": {
         "320302": 320312
+      },
+      "skillReplacements": {
+        "320302": {
+          "id": 320312,
+          "名称": "Tourelles félines, à l’attaque !",
+          "类型": "Dégâts"
+        }
       },
       "minValue": 10,
       "maxValue": 10,
@@ -9390,6 +9418,35 @@
       "plan": 4,
       "activateSkills": {
         "2040601": 2040603
+      },
+      "skillReplacements": {
+        "2040601": {
+          "id": 2040603,
+          "名称": "Tirer",
+          "类型": "Tirer",
+          "字段": [
+            {
+              "名称": "Dégâts de tir",
+              "值": 0.05,
+              "削韧": 10,
+              "tag": [
+                "远程",
+                "武器",
+                "Shotgun20406"
+              ]
+            },
+            {
+              "名称": "Dégâts du projectile",
+              "值": 0.17,
+              "削韧": 5,
+              "tag": [
+                "远程",
+                "武器",
+                "Shotgun20406"
+              ]
+            }
+          ]
+        }
       },
       "minValue": 1,
       "maxValue": 1,

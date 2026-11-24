@@ -30,10 +30,14 @@ function WBP_CommonChangeSceneBg_C:OnShowLoading()
   DebugPrint(WarningTag, LXYTag, "Loading界面打开....")
   UIManager():DestroyAfterLoadingMgr()
   EventManager:FireEvent(EventID.InLoading)
-  if GWorld:GetAvatar() then
-    EMCache:SaveUser()
+  if SpecialLoadingRule:ConsumeSkipCacheSaveOnLoading() then
+    DebugPrint(DebugTag, "副本内传送打开Loading，跳过本地缓存保存")
+  else
+    if GWorld:GetAvatar() then
+      EMCache:SaveUser()
+    end
+    EMCache:SaveCommon()
   end
-  EMCache:SaveCommon()
   print(_G.LogTag, "SetSyncLoaderOptimization False")
   GWorld.GameInstance:SetSyncLoaderOptimization(false)
   local PlayerCharacter = UE4.UGameplayStatics.GetPlayerCharacter(self, 0)

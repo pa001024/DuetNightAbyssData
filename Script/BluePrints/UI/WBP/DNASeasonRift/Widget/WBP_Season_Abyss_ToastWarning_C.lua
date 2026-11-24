@@ -6,6 +6,9 @@ local TeleportActionName = "Recovery"
 local TeleportRequestCD = 1
 local HookStopDuration = 1
 local TeleportConfirmDialogId = 100267
+local GotoConfirmLockCheckInterval = 0.1
+local GotoConfirmLockMaxDuration = 3
+local GotoConfirmLockTimerKey = "RiftToastWarningGotoConfirmLock"
 local AlarmSoundEvent = "event:/ui/common/toast_warning_pre"
 local TextSoundEvent = "event:/ui/common/toast_warning"
 local AlarmSoundTimes = {
@@ -20,11 +23,13 @@ local TextSoundTimerKey = "RiftToastWarningTextSound"
 function M:Initialize(Initializer)
   self._bIsClosing = false
   self.bTeleportRequesting = false
+  self.bGotoConfirmLock = false
 end
 
 function M:OnLoaded(...)
   M.Super.OnLoaded(self, ...)
   self.bTeleportRequesting = false
+  self:ClearGotoConfirmLock()
   if self.Text_Toast then
     self.Text_Toast:SetText(GText("UI_Rift_BossAppearTip"))
   end
@@ -69,6 +74,7 @@ end
 function M:Destruct()
   self:StopListeningForInputAction(TeleportActionName, EInputEvent.IE_Pressed)
   self:StopInSound()
+  self:ClearGotoConfirmLock()
   if IsValid(self.GameInputModeSubsystem) then
     self.GameInputModeSubsystem.OnInputMethodChanged:Remove(self, self.OnUpdateUIStyleByInputTypeChange)
   end
@@ -175,6 +181,11 @@ function M:OnMobileGotoClicked()
   if self._bIsClosing then
     return
   end
+  if self.bGotoConfirmLock or UIManager(self):GetUIObj("CommonDialog") then
+    return
+  end
+  self.bGotoConfirmLock = true
+  self:StartGotoConfirmLockWatch()
   local CommonDialogParams = {
     RightCallbackFunction = function()
       self:OnTeleportRequest()
@@ -184,6 +195,24 @@ function M:OnMobileGotoClicked()
     AutoFocus = true
   }
   UIManager(self):ShowCommonPopupUI(TeleportConfirmDialogId, CommonDialogParams, self)
+end
+
+function M:StartGotoConfirmLockWatch()
+  local StartTime = UE4.UKismetSystemLibrary.GetGameTimeInSeconds(self) or 0
+  self:AddTimer(GotoConfirmLockCheckInterval, function()
+    if not IsValid(self) then
+      return
+    end
+    local Now = UE4.UKismetSystemLibrary.GetGameTimeInSeconds(self) or 0
+    if UIManager(self):GetUIObj("CommonDialog") or Now - StartTime >= GotoConfirmLockMaxDuration then
+      self:ClearGotoConfirmLock()
+    end
+  end, true, 0, GotoConfirmLockTimerKey)
+end
+
+function M:ClearGotoConfirmLock()
+  self.bGotoConfirmLock = false
+  self:RemoveTimer(GotoConfirmLockTimerKey)
 end
 
 function M:OnTeleportRequest()

@@ -26,6 +26,42 @@ function BP_MiniGame_C:CommonInitInfo(Info)
   end
   self.UIPath = self.UnitParams.UIPath or "/Game/LGUI/UI_IPHONE/MiniGame/MiniGame"
   self.MiniGameType = self.UnitParams.MiniGameType or "ConnectLine"
+  if IsAuthority(self) then
+    local GameState = UE4.UGameplayStatics.GetGameState(self)
+    if GameState then
+      GameState:RegisterGameModeEvent("OnDisconnect", self, self.OnDisconnect)
+    end
+  end
+end
+
+function BP_MiniGame_C:OnDisconnect(AvatarEidStr)
+  if not (IsAuthority(self) and self.PlayerEid) or self.PlayerEid <= 0 then
+    return
+  end
+  local Player = Battle(self):GetEntity(self.PlayerEid)
+  if not (IsValid(Player) and Player.PlayerState) or Player.PlayerState.AvatarEidStr ~= AvatarEidStr then
+    return
+  end
+  local StateData = DataMgr.MechanismState[self.StateId]
+  if not StateData or not StateData.StateEvent then
+    return
+  end
+  for _, StateInfo in pairs(StateData.StateEvent) do
+    if StateInfo.TypeNextState and StateInfo.TypeNextState.Type == "InteractBreak" then
+      self:ForceCloseMechanism(self.PlayerEid, false)
+      return
+    end
+  end
+end
+
+function BP_MiniGame_C:ReceiveEndPlay(EndReason)
+  if IsAuthority(self) then
+    local GameState = UE4.UGameplayStatics.GetGameState(self)
+    if GameState then
+      GameState:RemoveGameModeEvent("OnDisconnect", self, self.OnDisconnect)
+    end
+  end
+  BP_MiniGame_C.Super.ReceiveEndPlay(self, EndReason)
 end
 
 function BP_MiniGame_C:OnActorReady(Info)

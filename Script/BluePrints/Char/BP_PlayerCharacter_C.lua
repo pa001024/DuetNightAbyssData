@@ -2728,6 +2728,13 @@ function BP_PlayerCharacter_C:TryOpenSkillUI(CharUIId, bIsOpenByBuff)
         local SkillUIRequest = {CharUIId = CharUIId, Version = RequestVersion}
         self.SkillUIRequestVersions[UIName] = RequestVersion
         self.SkillUIRequests[UIName] = SkillUIRequest
+        if not bIsOpenByBuff and not UIManager:GetUIObjIsAsyncLoading(UIName) then
+          local LoadedUIObj = UIManager:LoadUINew(UIName, self, CharUIInfo.Params)
+          if LoadedUIObj and LoadedUIObj.InitBattleCharUI then
+            LoadedUIObj:InitBattleCharUI(CharUIId, GradeLevel)
+          end
+          return
+        end
         
         local function OnSkillUILoaded(AsyncUIObj)
           local IsCurrentRequest = IsValid(self) and self.SkillUIRequests and self.SkillUIRequests[UIName] == SkillUIRequest

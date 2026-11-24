@@ -13,15 +13,21 @@ function M:OnLoaded(OwnerPlayer, Params)
   self.CurState = KAJIA_STATE.NONE
   self.LastValue = 0
   self.bClosing = false
+  if self.Out then
+    self:UnbindAllFromAnimationFinished(self.Out)
+  end
+  self:StopAllAnimations()
+  if self.Main then
+    self.Main:SetRenderOpacity(1)
+  end
   self:InitListenEvent()
-  self:TryPlayAnimation(self.In)
   local Value = 0
   if IsValid(OwnerPlayer) then
     Value = OwnerPlayer:GetAttr("SecondSp") or 0
   end
   self.LastValue = Value
   self:UpdateNumber(Value)
-  self:ApplyState(Value)
+  self:ApplyState(Value, true)
 end
 
 function M:InitListenEvent()
@@ -39,11 +45,12 @@ function M:RefreshValue(Value)
   if self.bClosing then
     return
   end
-  if Value > self.LastValue then
+  local bIncreased = Value > self.LastValue
+  self:UpdateNumber(Value)
+  self:ApplyState(Value, false)
+  if bIncreased then
     self:TryPlayAnimation(self.Add)
   end
-  self:UpdateNumber(Value)
-  self:ApplyState(Value)
   self.LastValue = Value
 end
 
@@ -53,21 +60,39 @@ function M:UpdateNumber(Value)
   end
 end
 
-function M:ApplyState(Value)
+function M:ApplyState(Value, bImmediate)
   local TargetState = Value >= NORMAL_LIMIT and KAJIA_STATE.NORMAL or KAJIA_STATE.FORBIDDEN
-  if TargetState == self.CurState then
+  if not bImmediate and TargetState == self.CurState then
     return
   end
   self.CurState = TargetState
   if TargetState == KAJIA_STATE.NORMAL then
-    self:TryPlayAnimation(self.Normal)
+    self:TryStopAnimation(self.In)
+    self:TryStopAnimation(self.Forbidden)
+    self:TryStopAnimation(self.Out)
+    self:TryPlayAnimation(self.Normal, bImmediate)
   else
-    self:TryPlayAnimation(self.Forbidden)
+    self:TryStopAnimation(self.In)
+    self:TryStopAnimation(self.Normal)
+    self:TryStopAnimation(self.Add)
+    self:TryStopAnimation(self.Out)
+    self:TryPlayAnimation(self.Forbidden, bImmediate)
   end
 end
 
-function M:TryPlayAnimation(Animation)
-  if Animation then
+function M:TryStopAnimation(Animation)
+  if Animation and self:IsAnimationPlaying(Animation) then
+    self:StopAnimation(Animation)
+  end
+end
+
+function M:TryPlayAnimation(Animation, bToEnd)
+  if not Animation then
+    return
+  end
+  if bToEnd then
+    self:PlayAnimation(Animation, Animation:GetEndTime())
+  else
     self:PlayAnimation(Animation)
   end
 end
@@ -77,6 +102,7 @@ function M:RemoveSelf()
     return
   end
   self.bClosing = true
+  self:StopAllAnimations()
   if not self.Out then
     self:Close()
     return

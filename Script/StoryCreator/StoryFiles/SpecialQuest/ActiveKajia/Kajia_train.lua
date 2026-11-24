@@ -144,12 +144,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "17899906961833461500",
-            startPort = "Out",
-            endQuest = "17899909664583461994",
-            endPort = "In"
-          },
-          {
             startQuest = "17899909664583461994",
             startPort = "Out",
             endQuest = "17899910798024613842",
@@ -243,6 +237,24 @@ return {
             startQuest = "17949178180103457693",
             startPort = "Out",
             endQuest = "17916250289066934379",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899903178253459256",
+            startPort = "Out",
+            endQuest = "17954181241041515",
+            endPort = "In"
+          },
+          {
+            startQuest = "17899906961833461500",
+            startPort = "Out",
+            endQuest = "17954181832821935",
+            endPort = "In"
+          },
+          {
+            startQuest = "17954181832821935",
+            startPort = "Out",
+            endQuest = "17899909664583461994",
             endPort = "In"
           }
         },
@@ -488,7 +500,7 @@ return {
             key = "17899909664583461994",
             type = "TalkNode",
             name = "SQ_Task_12082300",
-            pos = {x = 3748.3044880491852, y = 545.8917305793603},
+            pos = {x = 4012.3044880491852, y = 536.8917305793603},
             propsData = {
               IsNpcNode = false,
               bUseFlowAssetActors = true,
@@ -539,7 +551,7 @@ return {
             key = "17899910798024613842",
             type = "SpecialQuestSuccessNode",
             name = "成功完成特殊任务",
-            pos = {x = 4087.00187802274, y = 542.2189425445439},
+            pos = {x = 4333.00187802274, y = 516.7189425445439},
             propsData = {}
           },
           ["17899910927004614312"] = {
@@ -703,6 +715,38 @@ return {
               MessageType = "GameMode",
               MessageContent = "HideAllYWDoo",
               UnitId = -1
+            }
+          },
+          ["17954181241041515"] = {
+            key = "17954181241041515",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 3504.6642156862745, y = 338.8088235294117},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/mute",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106101},
+              bStoreToServer = true
+            }
+          },
+          ["17954181832821935"] = {
+            key = "17954181832821935",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 3719.1642156862745, y = 530.8088235294117},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/cbt03/0080_story_the_abandoned_theme",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106101},
+              bStoreToServer = true
             }
           }
         },

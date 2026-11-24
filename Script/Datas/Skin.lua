@@ -627,7 +627,12 @@ return ReadOnly("Skin", {
   },
   [4103] = {
     CharId = 4103,
-    DefaultItem = T.RT_24,
+    DefaultItem = {
+      HeadSculpture = {
+        [10035] = 1
+      },
+      Resource = T.RT_1
+    },
     Des = "UI_Skin_Des_4103",
     ExcludeCollect = true,
     ExcludeCollectServer = true,
@@ -1284,6 +1289,7 @@ return ReadOnly("Skin", {
     DisplayPath = "FileMediaSource'/Game/Asset/UIVideo/Gacha/Gacha_GetSkin_Kajia01.Gacha_GetSkin_Kajia01'",
     GachaResultDisplayPath = "FileMediaSource'/Game/Asset/UIVideo/SystemShow/Gacha/Video_Gacha_ExclusiveDraw_KaJia01.Video_Gacha_ExclusiveDraw_KaJia01'",
     GetDisplayType = 1,
+    GetSoundPath = "event:/ui/btc/cg_kajia_skin01",
     GoShopTypeId = {140601},
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia01.T_Head_Kajia01'",
     LongIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Gacha/Avatar/T_Gacha_AvatarKajia01.T_Gacha_AvatarKajia01'",

@@ -153,6 +153,10 @@ function M:RefreshContent(View, State)
       Obj = self,
       Callback = self.OnClear
     }
+    self.ItemContent.OnMouseButtonUpEvents = {
+      Obj = self,
+      Callback = self.OnMobileItemClicked
+    }
   end
   if IsValid(Item) and Item.Init then
     Item:Init(self.ItemContent)
@@ -193,6 +197,12 @@ end
 
 function M:OnClear()
   return SeasonBagController:ClearCraftSelection()
+end
+
+function M:OnMobileItemClicked()
+  if UIUtils.IsMobileInput() then
+    return self:OnClear()
+  end
 end
 
 function M:OnCraftDragReleased(Payload, PointerEvent)

@@ -8205,7 +8205,12 @@ return ReadOnly("ShopItem2ShopSubId", {
         }
       },
       [30001] = {
-        [1] = {ShopItemId = 160165, SubTabId = 1401}
+        [1] = {
+          AccessOrder = 2,
+          ShopItemId = 140640,
+          SubTabId = 1402
+        },
+        [2] = {ShopItemId = 160165, SubTabId = 1401}
       },
       [40001] = {
         [1] = {

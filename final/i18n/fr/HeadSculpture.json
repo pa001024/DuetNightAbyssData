@@ -198,6 +198,12 @@
     "icon": "T_Head_Kajia"
   },
   {
+    "id": 10035,
+    "name": "Portrait : Chasseuse de lumière – Née des flammes",
+    "desc": "Permet de remplacer l’icône d’avatar par celle de Rhythm – Née des flammes.",
+    "icon": "T_Head_SPLise"
+  },
+  {
     "id": 20001,
     "name": "Portrait : La semeuse – Nuit d’été",
     "desc": "Permet de remplacer l’icône d’avatar par celle de « Bal du songe ».",

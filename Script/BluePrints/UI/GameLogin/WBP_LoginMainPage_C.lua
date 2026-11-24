@@ -1851,45 +1851,46 @@ function WBP_GameStartMainPage_C:ShowOptionPatchPopUI(OptionalAssetsSize, TotalS
   end)
 end
 
+local function FormatPatchSize(Value)
+  local Size = Value or 0
+  if Size >= 1073741824 then
+    return string.format("%.2fGB", Size / 1073741824)
+  elseif Size >= 1048576 then
+    return string.format("%.2fMB", Size / 1048576)
+  end
+  return string.format("%.2fKB", Size / 1024)
+end
+
 function WBP_GameStartMainPage_C:ShowPatchResourcePopUI(BaseSize, TotalSize)
-  local function FormatSize(Value)
-    local val, unit
+  local function DownloadAll()
+    local GameMode = UGameplayStatics.GetGameMode(self)
     
-    local v = Value or 0
-    if v >= 1073741824 then
-      val = v / 1073741824
-      unit = "GB"
-    elseif v >= 1048576 then
-      val = v / 1048576
-      unit = "MB"
-    else
-      val = v / 1024
-      unit = "KB"
-    end
-    return string.format("%.2f%s", val, unit)
-  end
-  
-  local Params = {}
-  
-  function Params.CloseBtnCallbackFunction()
-    local GameMode = UGameplayStatics.GetGameMode(self)
-    GameMode:EnsureDonwloadOptionAssets(true)
-  end
-  
-  function Params.LeftCallbackFunction()
-    local GameMode = UGameplayStatics.GetGameMode(self)
     GameMode:EnsureDownloadWithPatchResourcePending()
   end
   
-  function Params.RightCallbackFunction()
+  local UIManager = GWorld.GameInstance:GetGameUIManager()
+  if UGameplayStatics.GetPlatformName() == "OpenHarmony" then
+    local TotalSizeMB = string.format("%.2f", TotalSize / 1024 / 1024)
+    UIManager:ShowCommonPopupUI(100024, {
+      ShortText = string.format(GText("UI_Loading_Download_Complete"), TotalSizeMB),
+      YesButtonText = GText("UI_Patch_Download_Complete"),
+      RightCallbackFunction = DownloadAll
+    }, self)
+    return
+  end
+  
+  local function QuickDownload()
     local GameMode = UGameplayStatics.GetGameMode(self)
     GameMode:EnsureDonwloadOptionAssets(true)
   end
   
-  Params.NoButtonText = GText("UI_Patch_Download_Complete") .. "(" .. FormatSize(TotalSize) .. ")"
-  Params.YesButtonText = GText("UI_Patch_Download_Quick") .. "(" .. FormatSize(BaseSize) .. ")"
-  local UIManager = GWorld.GameInstance:GetGameUIManager()
-  UIManager:ShowCommonPopupUI(100329, Params, self)
+  UIManager:ShowCommonPopupUI(100329, {
+    CloseBtnCallbackFunction = QuickDownload,
+    LeftCallbackFunction = DownloadAll,
+    RightCallbackFunction = QuickDownload,
+    NoButtonText = GText("UI_Patch_Download_Complete") .. "(" .. FormatPatchSize(TotalSize) .. ")",
+    YesButtonText = GText("UI_Patch_Download_Quick") .. "(" .. FormatPatchSize(BaseSize) .. ")"
+  }, self)
 end
 
 function WBP_GameStartMainPage_C:TryRecoverHarmonyExamineCDN()

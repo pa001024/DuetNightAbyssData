@@ -52,6 +52,7 @@ end
 
 local LoadingCondition = {}
 local LoadingConditionState = {}
+local SkipCacheSaveOnLoading = false
 
 function LoadingCondition:QuestStart(Params)
   local QuestId = Params.QuestId
@@ -105,6 +106,16 @@ function SpecialLoadingRule:SetLoadingConditionState(Key, Value)
   if Key then
     LoadingConditionState[Key] = Value
   end
+end
+
+function SpecialLoadingRule:SetSkipCacheSaveOnLoading(bSkip)
+  SkipCacheSaveOnLoading = true == bSkip
+end
+
+function SpecialLoadingRule:ConsumeSkipCacheSaveOnLoading()
+  local bSkip = SkipCacheSaveOnLoading
+  SkipCacheSaveOnLoading = false
+  return bSkip
 end
 
 function SpecialLoadingRule:TryEnterActivityRacingLoading()

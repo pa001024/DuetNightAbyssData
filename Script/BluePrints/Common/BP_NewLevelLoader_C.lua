@@ -1,4 +1,5 @@
 local MiscUtils = require("Utils.MiscUtils")
+local SpecialLoadingRule = require("Utils.LoadingUtils")
 local M = Class("BluePrints.Common.BP_LevelLoader_C")
 
 function M:LoadLevelByBPArrow(PlayerCharacter, BPArrow)
@@ -435,7 +436,9 @@ function M:TeleportInDedicatedServer(PlayerCharacter, TargetPosition, TargetRota
         DebugPrint("NewLevelLoader", "Load By TeleportInDedicatedServer", LoadId, TargetLevelId)
       end
     end
+    SpecialLoadingRule:SetSkipCacheSaveOnLoading(true)
     self.LoadingUI = GWorld.GameInstance:ShowLoadingUI(UIConst.COMMONCHANGESCENE)
+    SpecialLoadingRule:ConsumeSkipCacheSaveOnLoading()
     local SaveLocation = FVector()
     SaveLocation:Set(TargetPosition.X, TargetPosition.Y, TargetPosition.Z)
     local SaveRotation = FRotator()

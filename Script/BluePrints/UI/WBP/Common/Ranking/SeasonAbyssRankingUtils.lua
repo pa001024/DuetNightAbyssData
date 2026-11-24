@@ -127,6 +127,7 @@ function SeasonAbyssRankingUtils.MakeRankRoleCharItem(CharId, OwnedCharIdSet)
     bOwned = SeasonAbyssRankingUtils.IsCharOwned(CharId)
   end
   Content.HaveCountNumber = bOwned and 1 or 0
+  Content.NotShowInfo = bOwned
   Content.bHideHoldCount = true
   Content.bCanSelect = false
   Content.bHideCheckBtn = true

@@ -791,7 +791,12 @@ function M:OnItemClicked(Info)
   elseif Info and Info.bEquip and not Info.bEmpty and IconId and IconId > 0 then
     AudioManager(self):PlayItemSound(self, IconId, "Click", "DNASeasonEquipIcon")
   end
-  return self:ReportRequestResult(SeasonBagController:SelectSlot(Info.ContainerType, Info.PageIndex, Info.SlotIndex))
+  local Ok, Reason = SeasonBagController:SelectSlot(Info.ContainerType, Info.PageIndex, Info.SlotIndex)
+  self:ReportRequestResult(Ok, Reason)
+  if Ok and UIUtils.IsMobileInput() and SeasonBagController.LeftPanel == SeasonBagCommon.LeftPanel.Craft and Info and not Info.bEmpty then
+    return self:OnItemSecondaryAction(Info)
+  end
+  return Ok, Reason
 end
 
 function M:OnItemSecondaryAction(Info)

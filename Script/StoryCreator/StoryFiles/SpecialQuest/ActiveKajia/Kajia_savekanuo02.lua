@@ -412,6 +412,18 @@ return {
             startPort = "Out",
             endQuest = "17899726012834614425",
             endPort = "In"
+          },
+          {
+            startQuest = "17899031088526904824",
+            startPort = "Out",
+            endQuest = "17954171052111155134",
+            endPort = "In"
+          },
+          {
+            startQuest = "17898968344175756114",
+            startPort = "Out",
+            endQuest = "17954170293562614",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -1495,6 +1507,33 @@ return {
               StopTimeElapse = true,
               RevertToDefaultWeather = false,
               ForceWeatherType = -1
+            }
+          },
+          ["17954170293562614"] = {
+            key = "17954170293562614",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 4186.547368421053, y = -222.37894736842088},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/mute",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106001},
+              bStoreToServer = true
+            }
+          },
+          ["17954171052111155134"] = {
+            key = "17954171052111155134",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 4416.631578947368, y = 586.4210526315793},
+            propsData = {
+              SoundStateType = 3,
+              SoundPriority = 0,
+              SoundType = 0
             }
           }
         },

@@ -513,6 +513,13 @@ function M:UnloadScene(bKeepWorldLoaded)
   local PreviewLevelName = self.PreviewLevelName or self:GetPreviewLevelName()
   self.SceneState = ESceneState.Idle
   self.bPendingLightingUpdate = false
+  if IsValid(self.ViewUI) then
+    self.ViewUI:RemoveTimer(TIMER_NAME_DELAY_CALL_SCENE_LOADED)
+  end
+  if IsValid(self.ArmoryHelper) then
+    self.ArmoryHelper:RemoveTimer(TIMER_NAME_REFRESH_ENVIRONMENT)
+  end
+  self:AbortDeferredSceneBehavior()
   DecreasePreviewSceneRefCount(PreviewLevelName)
   if IsPreviewSceneHasRef(PreviewLevelName) then
     return

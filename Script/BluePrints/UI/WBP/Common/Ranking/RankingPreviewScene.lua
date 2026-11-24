@@ -2,6 +2,7 @@ require("UnLua")
 local DisplayController = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayController")
 local DisplayDraft = require("BluePrints.UI.WBP.PersonInfo.Showcase.PersonInfo_DisplayDraft")
 local PreviewLevelHandoffMask = require("BluePrints.UI.Common.Preview.PreviewLevelHandoffMask")
+local PreviewScenePreloader = require("BluePrints.UI.Common.Preview.PreviewScenePreloader")
 local M = {}
 local TAG = "[RankingPreviewScene]"
 
@@ -100,10 +101,13 @@ end
 
 function M:ReleaseLevelForStack()
   self.bStackCovered = true
-  local Service = self.Controller and self.Controller.SceneService
-  if Service and Service.UnloadScene then
-    Service:UnloadScene(true)
+  PreviewScenePreloader:Release(self.Config.PreviewInstanceKey or "RankingPreview", true)
+  local Controller = self.Controller
+  if not Controller then
+    return
   end
+  Controller:SuspendPreviewControl()
+  Controller.SceneService:UnloadScene(true)
 end
 
 function M:RestoreLevelForStack()

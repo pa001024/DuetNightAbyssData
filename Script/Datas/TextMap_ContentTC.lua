@@ -79689,7 +79689,7 @@ local Data = {
   },
   {
     MinKey = "UI_Pet_ToDecompose",
-    MaxKey = "UI_PlayerHead_Name_30081",
+    MaxKey = "UI_PlayerHead_Name_30079",
     Loader = function()
       return {
         UI_Pet_ToDecompose = {ContentTC = "待放生"},
@@ -79866,6 +79866,9 @@ local Data = {
         UI_PlayerHead_Des_10034 = {
           ContentTC = "可將頭像更換為卡嘉的形象。"
         },
+        UI_PlayerHead_Des_10035 = {
+          ContentTC = "可將頭像更換為黎瑟·浴火的形象。"
+        },
         UI_PlayerHead_Des_20001 = {
           ContentTC = "可將頭像更換為「夢中的舞會」的形象。"
         },
@@ -79979,6 +79982,9 @@ local Data = {
         },
         UI_PlayerHead_Name_10034 = {
           ContentTC = "狂想工程師的肖像"
+        },
+        UI_PlayerHead_Name_10035 = {
+          ContentTC = "逐燈者的肖像·浴火"
         },
         UI_PlayerHead_Name_20001 = {
           ContentTC = "播種之人的肖像·仲夏"
@@ -80253,21 +80259,21 @@ local Data = {
         },
         UI_PlayerHead_Name_30079 = {
           ContentTC = "松露·陣亡"
-        },
-        UI_PlayerHead_Name_30080 = {
-          ContentTC = "松露·協戰"
-        },
-        UI_PlayerHead_Name_30081 = {
-          ContentTC = "西比爾·陣亡"
         }
       }
     end
   },
   {
-    MinKey = "UI_PlayerHead_Name_30082",
-    MaxKey = "UI_Quest_WaitDafu",
+    MinKey = "UI_PlayerHead_Name_30080",
+    MaxKey = "UI_Quest_TakeQuest",
     Loader = function()
       return {
+        UI_PlayerHead_Name_30080 = {
+          ContentTC = "松露·協戰"
+        },
+        UI_PlayerHead_Name_30081 = {
+          ContentTC = "西比爾·陣亡"
+        },
         UI_PlayerHead_Name_30082 = {
           ContentTC = "西比爾·協戰"
         },
@@ -80817,21 +80823,21 @@ local Data = {
         },
         UI_Quest_TakeQuest = {
           ContentTC = "接取任務"
-        },
-        UI_Quest_TargetArea = {
-          ContentTC = "<gold>已抵達任務區域</>"
-        },
-        UI_Quest_WaitDafu = {
-          ContentTC = "等待調查結果"
         }
       }
     end
   },
   {
-    MinKey = "UI_QuitGuild",
-    MaxKey = "UI_ResetLangLater",
+    MinKey = "UI_Quest_TargetArea",
+    MaxKey = "UI_Report_Tab2",
     Loader = function()
       return {
+        UI_Quest_TargetArea = {
+          ContentTC = "<gold>已抵達任務區域</>"
+        },
+        UI_Quest_WaitDafu = {
+          ContentTC = "等待調查結果"
+        },
         UI_QuitGuild = {
           ContentTC = "退出協會"
         },
@@ -81313,21 +81319,21 @@ local Data = {
         UI_Report_Tab1 = {
           ContentTC = "用戶名/簽名"
         },
-        UI_Report_Tab2 = {ContentTC = "聊天"},
+        UI_Report_Tab2 = {ContentTC = "聊天"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Report_Tab3",
+    MaxKey = "UI_Rouge_Detail",
+    Loader = function()
+      return {
         UI_Report_Tab3 = {
           ContentTC = "遊戲秩序"
         },
         UI_ResetLangLater = {
           ContentTC = "暫不切換"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_ResetLangNow",
-    MaxKey = "UI_Rouge_ESC_HalfwayOut",
-    Loader = function()
-      return {
+        },
         UI_ResetLangNow = {
           ContentTC = "立即切換"
         },
@@ -81851,19 +81857,19 @@ local Data = {
         },
         UI_Rouge_Detail = {
           ContentTC = "迷津說明"
-        },
-        UI_Rouge_ESC_EndOut = {
-          ContentTC = "退出並結算"
-        },
-        UI_Rouge_ESC_HalfwayOut = {ContentTC = "暫離"}
+        }
       }
     end
   },
   {
-    MinKey = "UI_Rouge_Event_ReviewESC",
-    MaxKey = "UI_STAT_Sigil_SUFFER",
+    MinKey = "UI_Rouge_ESC_EndOut",
+    MaxKey = "UI_STAT_Sigil_DEAD",
     Loader = function()
       return {
+        UI_Rouge_ESC_EndOut = {
+          ContentTC = "退出並結算"
+        },
+        UI_Rouge_ESC_HalfwayOut = {ContentTC = "暫離"},
         UI_Rouge_Event_ReviewESC = {ContentTC = "返回"},
         UI_Rouge_Shop_MainTab = {
           ContentTC = "深淵行商"
@@ -82301,21 +82307,21 @@ local Data = {
         },
         UI_STAT_Sigil_DEAD = {
           ContentTC = "協戰印記無法行動次數"
-        },
-        UI_STAT_Sigil_KILL = {
-          ContentTC = "協戰印記擊敗數"
-        },
-        UI_STAT_Sigil_SUFFER = {
-          ContentTC = "協戰印記承受傷害"
         }
       }
     end
   },
   {
-    MinKey = "UI_STAT_Sigil_Weapon_Config",
-    MaxKey = "UI_Season_Main_Phase",
+    MinKey = "UI_STAT_Sigil_KILL",
+    MaxKey = "UI_Season_Bag_Title",
     Loader = function()
       return {
+        UI_STAT_Sigil_KILL = {
+          ContentTC = "協戰印記擊敗數"
+        },
+        UI_STAT_Sigil_SUFFER = {
+          ContentTC = "協戰印記承受傷害"
+        },
         UI_STAT_Sigil_Weapon_Config = {
           ContentTC = "協戰同伴武器配置"
         },
@@ -82801,19 +82807,19 @@ local Data = {
         UI_SeasonTopLevel_ExpSource_TopAbyss = {
           ContentTC = "螺旋迷境-榮耀的迷境"
         },
-        UI_Season_Bag_Title = {ContentTC = "背包"},
-        UI_Season_Depute_Title = {ContentTC = "委託"},
-        UI_Season_Main_Phase = {
-          ContentTC = "第%s階段"
-        }
+        UI_Season_Bag_Title = {ContentTC = "背包"}
       }
     end
   },
   {
-    MinKey = "UI_Season_Talent_Title",
-    MaxKey = "UI_SkinPreview_Accessory_Tail",
+    MinKey = "UI_Season_Depute_Title",
+    MaxKey = "UI_SkinPreview_Accessory_Head",
     Loader = function()
       return {
+        UI_Season_Depute_Title = {ContentTC = "委託"},
+        UI_Season_Main_Phase = {
+          ContentTC = "第%s階段"
+        },
         UI_Season_Talent_Title = {
           ContentTC = "升華天賦"
         },
@@ -83287,21 +83293,21 @@ local Data = {
         },
         UI_SkinPreview_Accessory_Head = {
           ContentTC = "頭部裝飾"
-        },
-        UI_SkinPreview_Accessory_MVP = {
-          ContentTC = "勝利動作"
-        },
-        UI_SkinPreview_Accessory_Tail = {
-          ContentTC = "背部裝飾·下"
         }
       }
     end
   },
   {
-    MinKey = "UI_SkinPreview_Accessory_Waist",
-    MaxKey = "UI_SoloTreasure_Evacuation_TotalGains",
+    MinKey = "UI_SkinPreview_Accessory_MVP",
+    MaxKey = "UI_SoloTreasure_Evacuation_PointsNotEnoughTips",
     Loader = function()
       return {
+        UI_SkinPreview_Accessory_MVP = {
+          ContentTC = "勝利動作"
+        },
+        UI_SkinPreview_Accessory_Tail = {
+          ContentTC = "背部裝飾·下"
+        },
         UI_SkinPreview_Accessory_Waist = {
           ContentTC = "腰部裝飾"
         },
@@ -83865,21 +83871,21 @@ local Data = {
         },
         UI_SoloTreasure_Evacuation_PointsNotEnoughTips = {
           ContentTC = "積分不足"
-        },
-        UI_SoloTreasure_Evacuation_Success = {
-          ContentTC = "撤離成功"
-        },
-        UI_SoloTreasure_Evacuation_TotalGains = {
-          ContentTC = "本局收穫總價值"
         }
       }
     end
   },
   {
-    MinKey = "UI_SoloTreasure_EventProgress",
-    MaxKey = "UI_TELEPORTPOINT_NAME_102102_1",
+    MinKey = "UI_SoloTreasure_Evacuation_Success",
+    MaxKey = "UI_TELEPORTPOINT_NAME_102101_2",
     Loader = function()
       return {
+        UI_SoloTreasure_Evacuation_Success = {
+          ContentTC = "撤離成功"
+        },
+        UI_SoloTreasure_Evacuation_TotalGains = {
+          ContentTC = "本局收穫總價值"
+        },
         UI_SoloTreasure_EventProgress = {
           ContentTC = "賽程進度"
         },
@@ -84413,21 +84419,21 @@ local Data = {
         },
         UI_TELEPORTPOINT_NAME_102101_2 = {
           ContentTC = "龍莎要塞外環"
-        },
-        UI_TELEPORTPOINT_NAME_102101_3 = {
-          ContentTC = "龍莎要塞動力室"
-        },
-        UI_TELEPORTPOINT_NAME_102102_1 = {
-          ContentTC = "龍莎要塞下水道"
         }
       }
     end
   },
   {
-    MinKey = "UI_TELEPORTPOINT_NAME_102102_2",
-    MaxKey = "UI_TEMPLE_DES_81403",
+    MinKey = "UI_TELEPORTPOINT_NAME_102101_3",
+    MaxKey = "UI_TEMPLE_DES_81401",
     Loader = function()
       return {
+        UI_TELEPORTPOINT_NAME_102101_3 = {
+          ContentTC = "龍莎要塞動力室"
+        },
+        UI_TELEPORTPOINT_NAME_102102_1 = {
+          ContentTC = "龍莎要塞下水道"
+        },
         UI_TELEPORTPOINT_NAME_102102_2 = {
           ContentTC = "龍莎要塞模擬戰場"
         },
@@ -84971,21 +84977,21 @@ local Data = {
         },
         UI_TEMPLE_DES_81401 = {
           ContentTC = "下落攻擊可擊暈打劫皎皎\n在打劫皎皎到達終點前，不要手下留情"
-        },
-        UI_TEMPLE_DES_81402 = {
-          ContentTC = "下落攻擊可擊暈打劫皎皎\n在打劫皎皎到達終點前，不要手下留情"
-        },
-        UI_TEMPLE_DES_81403 = {
-          ContentTC = "下落攻擊可擊暈打劫皎皎\n在打劫皎皎到達終點前，不要手下留情"
         }
       }
     end
   },
   {
-    MinKey = "UI_TEMPLE_DES_81501",
-    MaxKey = "UI_Theater_Mail_Sent",
+    MinKey = "UI_TEMPLE_DES_81402",
+    MaxKey = "UI_Theater_Donate_Step",
     Loader = function()
       return {
+        UI_TEMPLE_DES_81402 = {
+          ContentTC = "下落攻擊可擊暈打劫皎皎\n在打劫皎皎到達終點前，不要手下留情"
+        },
+        UI_TEMPLE_DES_81403 = {
+          ContentTC = "下落攻擊可擊暈打劫皎皎\n在打劫皎皎到達終點前，不要手下留情"
+        },
         UI_TEMPLE_DES_81501 = {
           ContentTC = "當下落機關與旋轉機關上的圖案相同時，下落機關會在落至最下方時被消除"
         },
@@ -85513,19 +85519,19 @@ local Data = {
         UI_Theater_Donate_NotStart = {
           ContentTC = "階段未開始"
         },
-        UI_Theater_Donate_Step = {ContentTC = "%s階段"},
-        UI_Theater_Donate_Success = {
-          ContentTC = "提交成功"
-        },
-        UI_Theater_Mail_Sent = {ContentTC = "已發送"}
+        UI_Theater_Donate_Step = {ContentTC = "%s階段"}
       }
     end
   },
   {
-    MinKey = "UI_Theater_PremiumReward",
-    MaxKey = "UI_Voucher_NotUse",
+    MinKey = "UI_Theater_Donate_Success",
+    MaxKey = "UI_Voucher_DefaultUse",
     Loader = function()
       return {
+        UI_Theater_Donate_Success = {
+          ContentTC = "提交成功"
+        },
+        UI_Theater_Mail_Sent = {ContentTC = "已發送"},
         UI_Theater_PremiumReward = {
           ContentTC = "高級獎勵"
         },
@@ -86059,21 +86065,21 @@ local Data = {
         UI_Voucher_Count = {ContentTC = "%s ×1"},
         UI_Voucher_DefaultUse = {
           ContentTC = "默認選擇最優折扣方案"
-        },
-        UI_Voucher_DefaultUseDes = {
-          ContentTC = "若持有代金券，則默認選中折扣優惠最高檔位代金券，若未持有則不選擇（單次購買最多使用一張代金券）"
-        },
-        UI_Voucher_NotUse = {
-          ContentTC = "不使用代金券"
         }
       }
     end
   },
   {
-    MinKey = "UI_Voucher_Unavailable",
-    MaxKey = "UI_WEAPON_NAME_20699",
+    MinKey = "UI_Voucher_DefaultUseDes",
+    MaxKey = "UI_WEAPON_NAME_20605",
     Loader = function()
       return {
+        UI_Voucher_DefaultUseDes = {
+          ContentTC = "若持有代金券，則默認選中折扣優惠最高檔位代金券，若未持有則不選擇（單次購買最多使用一張代金券）"
+        },
+        UI_Voucher_NotUse = {
+          ContentTC = "不使用代金券"
+        },
         UI_Voucher_Unavailable = {
           ContentTC = "無可用代金券"
         },
@@ -86629,21 +86635,21 @@ local Data = {
         UI_WEAPON_NAME_20604 = {ContentTC = "裂魂"},
         UI_WEAPON_NAME_20605 = {
           ContentTC = "帽匠的宴會"
-        },
-        UI_WEAPON_NAME_20698 = {
-          ContentTC = "斥候長弓"
-        },
-        UI_WEAPON_NAME_20699 = {
-          ContentTC = "金屬長弓"
         }
       }
     end
   },
   {
-    MinKey = "UI_WEAPON_NAME_310101",
-    MaxKey = "UI_WeaponCardLevel_Popup_HaveUpgraded",
+    MinKey = "UI_WEAPON_NAME_20698",
+    MaxKey = "UI_WeaponCardLevel_Popup_Equiped",
     Loader = function()
       return {
+        UI_WEAPON_NAME_20698 = {
+          ContentTC = "斥候長弓"
+        },
+        UI_WEAPON_NAME_20699 = {
+          ContentTC = "金屬長弓"
+        },
         UI_WEAPON_NAME_310101 = {
           ContentTC = "漢塞爾與格雷特"
         },
@@ -87207,21 +87213,21 @@ local Data = {
         UI_WeaponArchive_SubProgress = {ContentTC = "%s收集"},
         UI_WeaponCardLevel_Popup_Equiped = {
           ContentTC = "當前選中的武器中，存在協戰同伴正在使用的武器，是否繼續熔煉？"
-        },
-        UI_WeaponCardLevel_Popup_HaveMax = {
-          ContentTC = "當前選中的武器中，存在已熔煉過的武器，本次熔煉將額外提升熔煉等級至 %s 級，是否繼續熔煉？"
-        },
-        UI_WeaponCardLevel_Popup_HaveUpgraded = {
-          ContentTC = "當前選中的武器中，存在已升級的武器，是否繼續熔煉？"
         }
       }
     end
   },
   {
-    MinKey = "UI_WeaponCardLevel_Popup_Normal",
-    MaxKey = "UI_Wiki_DefaultSearch",
+    MinKey = "UI_WeaponCardLevel_Popup_HaveMax",
+    MaxKey = "UI_WeeklyTasks",
     Loader = function()
       return {
+        UI_WeaponCardLevel_Popup_HaveMax = {
+          ContentTC = "當前選中的武器中，存在已熔煉過的武器，本次熔煉將額外提升熔煉等級至 %s 級，是否繼續熔煉？"
+        },
+        UI_WeaponCardLevel_Popup_HaveUpgraded = {
+          ContentTC = "當前選中的武器中，存在已升級的武器，是否繼續熔煉？"
+        },
         UI_WeaponCardLevel_Popup_Normal = {
           ContentTC = "是否消耗當前選中的熔煉素材進行熔煉？"
         },
@@ -87773,21 +87779,21 @@ local Data = {
         },
         UI_WeeklyTasks = {
           ContentTC = "每週考察"
-        },
-        UI_WhenGetLottery = {
-          ContentTC = "獲得薰香效果"
-        },
-        UI_Wiki_DefaultSearch = {
-          ContentTC = "搜尋詞條標題..."
         }
       }
     end
   },
   {
-    MinKey = "UI_Wiki_Entrance",
-    MaxKey = "VoiceDes087",
+    MinKey = "UI_WhenGetLottery",
+    MaxKey = "VoiceDes085",
     Loader = function()
       return {
+        UI_WhenGetLottery = {
+          ContentTC = "獲得薰香效果"
+        },
+        UI_Wiki_DefaultSearch = {
+          ContentTC = "搜尋詞條標題..."
+        },
         UI_Wiki_Entrance = {
           ContentTC = "阿特拉西亞百科全書"
         },
@@ -88273,21 +88279,21 @@ local Data = {
         },
         VoiceDes085 = {
           ContentTC = "關於榛子"
-        },
-        VoiceDes086 = {
-          ContentTC = "關於貪吃"
-        },
-        VoiceDes087 = {
-          ContentTC = "關於家人"
         }
       }
     end
   },
   {
-    MinKey = "VoiceDes088",
-    MaxKey = "WikiText_20101304",
+    MinKey = "VoiceDes086",
+    MaxKey = "WikiText_20101302",
     Loader = function()
       return {
+        VoiceDes086 = {
+          ContentTC = "關於貪吃"
+        },
+        VoiceDes087 = {
+          ContentTC = "關於家人"
+        },
         VoiceDes088 = {
           ContentTC = "關於休息"
         },
@@ -88821,21 +88827,21 @@ local Data = {
         },
         WikiText_20101302 = {
           ContentTC = "是達芙涅的父親。多年前，由於尤里烏斯皇帝對卡戎之民的政策出現了從懷柔到強硬的轉向，達芙涅的母親為了保護女兒未來的前途，選擇與身為卡戎之民的丈夫阿瓦爾離婚，並更改了達芙涅的姓氏。\n阿瓦爾認可了妻子的這個決定。為了避免年幼的達芙涅多做他想，他故意將自己偽裝成了一個拋棄家人的冷血父親；即便是在軍隊中重逢之後，也時刻與達芙涅保持距離，防止他人察覺到兩人的關係。"
-        },
-        WikiText_20101303 = {
-          ContentTC = "在龍莎特別行動中發現了富爾維斯的陰謀，遭到滅口。"
-        },
-        WikiText_20101304 = {
-          ContentTC = "為了不讓龍莎事件的真相被埋沒，阿瓦爾在臨死前製定了一個方案：他假裝親手殺死{nickname2}並向富爾維斯投誠，以自己的生命為代價換得讓{nickname2}逃生的機會，並留下了寶貴的錄音證據。"
         }
       }
     end
   },
   {
-    MinKey = "WikiText_20101305",
-    MaxKey = "WikiText_40500506",
+    MinKey = "WikiText_20101303",
+    MaxKey = "WikiText_40500504",
     Loader = function()
       return {
+        WikiText_20101303 = {
+          ContentTC = "在龍莎特別行動中發現了富爾維斯的陰謀，遭到滅口。"
+        },
+        WikiText_20101304 = {
+          ContentTC = "為了不讓龍莎事件的真相被埋沒，阿瓦爾在臨死前製定了一個方案：他假裝親手殺死{nickname2}並向富爾維斯投誠，以自己的生命為代價換得讓{nickname2}逃生的機會，並留下了寶貴的錄音證據。"
+        },
         WikiText_20101305 = {
           ContentTC = "數月前，阿瓦爾誤入阿爾卡諾山，在藥物影響下扮演樂園鎮的鎮民「惡魔」亞蒙數日，最終他恢復了意識，發現了觸媒的秘密，逃離了阿爾卡諾山。在龍莎要塞的戰役中，他於臨終前將這個秘密託付給了{nickname2}。"
         },
@@ -89429,21 +89435,21 @@ local Data = {
         },
         WikiText_40500504 = {
           ContentTC = "一度逃脫後，兇手似乎改變了犯案方式，潛入內城殺害數位索拉之民並留下大量宣揚對索拉之民仇恨的塗鴉。此舉引起了海伯利亞高層注意，十三軍團因此奉命介入調查。"
-        },
-        WikiText_40500505 = {
-          ContentTC = "兩位兇手實際上是第六軍團秘密實驗的受害者，真實身分為經過改造的卡戎之民。為揭露第六軍團隱瞞的真相，其中一位理智尚存的實驗體與神棄者同盟合作，在內城犯下罪行，引來十三軍團，希望逼迫十三軍團調查此案，揭露第六軍團的罪行。發現十三軍團無意揭露真相後，兇手殺死了神棄者同盟的成員。"
-        },
-        WikiText_40500506 = {
-          ContentTC = "在一名兇手身亡、另一名兇手被十三軍團控制後，案件告終。由於案情涉及軍團機密，具體真相並未對外公佈。"
         }
       }
     end
   },
   {
-    MinKey = "WikiText_40500601",
-    MaxKey = "voice_ch_char_Baiheng_vo_topic_02_1",
+    MinKey = "WikiText_40500505",
+    MaxKey = "voice_ch_char_Baiheng_vo_topic_01_3",
     Loader = function()
       return {
+        WikiText_40500505 = {
+          ContentTC = "兩位兇手實際上是第六軍團秘密實驗的受害者，真實身分為經過改造的卡戎之民。為揭露第六軍團隱瞞的真相，其中一位理智尚存的實驗體與神棄者同盟合作，在內城犯下罪行，引來十三軍團，希望逼迫十三軍團調查此案，揭露第六軍團的罪行。發現十三軍團無意揭露真相後，兇手殺死了神棄者同盟的成員。"
+        },
+        WikiText_40500506 = {
+          ContentTC = "在一名兇手身亡、另一名兇手被十三軍團控制後，案件告終。由於案情涉及軍團機密，具體真相並未對外公佈。"
+        },
         WikiText_40500601 = {
           ContentTC = "冰湖城的傳統節日，最早可以追溯到海伯利亞建國之初的時代。如今的冰湖城，在節日當晚，人們會戴上面具、穿上戲裝，相聚於燭火通明的蓋雷亞劇院，一同觀賞表演，載歌載舞直至天明。\n在秩序森嚴的冰湖城，這一天是人們唯一可以拋開身份與種族、毫無顧慮地釋放自我的機會。或許這便是銀燭狂歡慶典儘管與城市本身的氣質判然不同，卻能夠一直延續至今的原因。"
         },
@@ -90027,21 +90033,21 @@ local Data = {
         },
         voice_ch_char_Baiheng_vo_topic_01_3 = {
           ContentTC = "然而，這種治療方式雖然會帶來「治愈」與「平安」，但也代表著「交換」與「犧牲」。從沒有壽終正寢的醫者，透支生命直至亡故才是我們唯一的選擇。"
-        },
-        voice_ch_char_Baiheng_vo_topic_01_4 = {
-          ContentTC = "枯榮閣雖然已是歲月的一件遺物，但在治病救人的道路上，永遠不缺後繼者。即便使命沉重，總有人會肩負起這份責任，矢志不渝地走下去。"
-        },
-        voice_ch_char_Baiheng_vo_topic_02_1 = {
-          ContentTC = "人死如燈滅，一切痕跡湮沒，一切聲息斷絕。那種與世隔絕的寂靜會吞沒一切希望與可能，如果可以，我不希望任何一個病人落入那種境地。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Baiheng_vo_topic_02_2",
-    MaxKey = "voice_ch_char_Feina_vo_birthday",
+    MinKey = "voice_ch_char_Baiheng_vo_topic_01_4",
+    MaxKey = "voice_ch_char_Feina_vo_be_hit_heavy_r02",
     Loader = function()
       return {
+        voice_ch_char_Baiheng_vo_topic_01_4 = {
+          ContentTC = "枯榮閣雖然已是歲月的一件遺物，但在治病救人的道路上，永遠不缺後繼者。即便使命沉重，總有人會肩負起這份責任，矢志不渝地走下去。"
+        },
+        voice_ch_char_Baiheng_vo_topic_02_1 = {
+          ContentTC = "人死如燈滅，一切痕跡湮沒，一切聲息斷絕。那種與世隔絕的寂靜會吞沒一切希望與可能，如果可以，我不希望任何一個病人落入那種境地。"
+        },
         voice_ch_char_Baiheng_vo_topic_02_2 = {
           ContentTC = "的確如你所說，我……曾經從一場重病中逃出生天。假使讓我再次面對這樣的考驗，我也不知道自己是否還會堅持當初的選擇。"
         },
@@ -90621,21 +90627,21 @@ local Data = {
         },
         voice_ch_char_Feina_vo_be_hit_heavy_r02 = {
           ContentTC = "我不怕……！"
-        },
-        voice_ch_char_Feina_vo_be_hit_r02 = {
-          ContentTC = "別碰我！"
-        },
-        voice_ch_char_Feina_vo_birthday = {
-          ContentTC = "在生日那天，白色的獨角獸{性别:先生|小姐}，回到了{性别:先生|小姐}小小的，溫暖的家。純白羽毛的鳥兒銜來桂葉，魔法師吟唱著帶來歡笑的咒語，勇敢的騎士守在{性别:他|她}身旁，一如往昔。火苗在壁爐裡跳著輕快的舞，雪花自天空送來遙遠的祝福。小小的家啊，搖曳著無可比擬的幸福……"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Feina_vo_companio_01",
-    MaxKey = "voice_ch_char_Kajia_vo_topic_04_3",
+    MinKey = "voice_ch_char_Feina_vo_be_hit_r02",
+    MaxKey = "voice_ch_char_Kajia_vo_topic_04_1",
     Loader = function()
       return {
+        voice_ch_char_Feina_vo_be_hit_r02 = {
+          ContentTC = "別碰我！"
+        },
+        voice_ch_char_Feina_vo_birthday = {
+          ContentTC = "在生日那天，白色的獨角獸{性别:先生|小姐}，回到了{性别:先生|小姐}小小的，溫暖的家。純白羽毛的鳥兒銜來桂葉，魔法師吟唱著帶來歡笑的咒語，勇敢的騎士守在{性别:他|她}身旁，一如往昔。火苗在壁爐裡跳著輕快的舞，雪花自天空送來遙遠的祝福。小小的家啊，搖曳著無可比擬的幸福……"
+        },
         voice_ch_char_Feina_vo_companio_01 = {
           ContentTC = "答應菲娜，再也再也再也……不要去那些有很多很多壞巫師的危險地方了，好嗎？"
         },
@@ -91217,21 +91223,21 @@ local Data = {
         },
         voice_ch_char_Kajia_vo_topic_04_1 = {
           ContentTC = "嗯？你難不成說的是……老太婆？算是吧，人特煩，天天嘮叨，但……還不算壞吧。"
-        },
-        voice_ch_char_Kajia_vo_topic_04_2 = {
-          ContentTC = "她教過我一些東西，包括怎麼畫機械圖紙，怎麼拆解月髓裝置的核心結構……怎麼突然問這個？"
-        },
-        voice_ch_char_Kajia_vo_topic_04_3 = {
-          ContentTC = "……死啦。服藥過度走了。走的時候嘴唇都紫了，涎水流了一臉，很不體面。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Kajia_vo_topic_04_4",
-    MaxKey = "voice_ch_char_Maer_vo_birthday",
+    MinKey = "voice_ch_char_Kajia_vo_topic_04_2",
+    MaxKey = "voice_ch_char_Maer_vo_be_hit_heavy_r01",
     Loader = function()
       return {
+        voice_ch_char_Kajia_vo_topic_04_2 = {
+          ContentTC = "她教過我一些東西，包括怎麼畫機械圖紙，怎麼拆解月髓裝置的核心結構……怎麼突然問這個？"
+        },
+        voice_ch_char_Kajia_vo_topic_04_3 = {
+          ContentTC = "……死啦。服藥過度走了。走的時候嘴唇都紫了，涎水流了一臉，很不體面。"
+        },
         voice_ch_char_Kajia_vo_topic_04_4 = {
           ContentTC = "沒關係呀，你道歉什麼？她又不是你害死的。那個老太婆是被自己相信的東西害死的，她相信技術能改變世界，相信人性的善意能壓倒惡意，你說傻不傻？"
         },
@@ -91811,21 +91817,21 @@ local Data = {
         },
         voice_ch_char_Maer_vo_be_hit_heavy_r01 = {
           ContentTC = "下手太重了吧！"
-        },
-        voice_ch_char_Maer_vo_be_hit_heavy_r02 = {
-          ContentTC = "痛痛痛！"
-        },
-        voice_ch_char_Maer_vo_birthday = {
-          ContentTC = "生日快樂！喏，這個給你，是我親手做的胖尾巴小玩偶，和我一個款式哦~我知道的，你早就想這麼揉胖尾巴了吧？嘿嘿，緘默偵探早就已經看穿一切啦！"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Maer_vo_companio_01",
-    MaxKey = "voice_ch_char_Shuimu_vo_battlestart",
+    MinKey = "voice_ch_char_Maer_vo_be_hit_heavy_r02",
+    MaxKey = "voice_ch_char_Shuimu_vo_appear",
     Loader = function()
       return {
+        voice_ch_char_Maer_vo_be_hit_heavy_r02 = {
+          ContentTC = "痛痛痛！"
+        },
+        voice_ch_char_Maer_vo_birthday = {
+          ContentTC = "生日快樂！喏，這個給你，是我親手做的胖尾巴小玩偶，和我一個款式哦~我知道的，你早就想這麼揉胖尾巴了吧？嘿嘿，緘默偵探早就已經看穿一切啦！"
+        },
         voice_ch_char_Maer_vo_companio_01 = {
           ContentTC = "這個布料，這個徽章，這個皮革！希爾妲大姐，你是我的神嗎？！要是還有這種不法之徒的東西需要「妥善處理」，找我就對了，包準給您處理得安全無憂！"
         },
@@ -92403,21 +92409,21 @@ local Data = {
         },
         voice_ch_char_Shuimu_vo_appear = {
           ContentTC = "誒，這是要和我出去約會？"
-        },
-        voice_ch_char_Shuimu_vo_battleidle = {
-          ContentTC = "啊呀，再不快點的話，我們的約會就趕不上了……"
-        },
-        voice_ch_char_Shuimu_vo_battlestart = {
-          ContentTC = "我的毒素，正和我甘美的愛情一起沸騰……"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Shuimu_vo_be_hit_heavy_r01",
-    MaxKey = "voice_ch_char_Tuosi_vo_die_r02",
+    MinKey = "voice_ch_char_Shuimu_vo_battleidle",
+    MaxKey = "voice_ch_char_Tuosi_vo_companio_05",
     Loader = function()
       return {
+        voice_ch_char_Shuimu_vo_battleidle = {
+          ContentTC = "啊呀，再不快點的話，我們的約會就趕不上了……"
+        },
+        voice_ch_char_Shuimu_vo_battlestart = {
+          ContentTC = "我的毒素，正和我甘美的愛情一起沸騰……"
+        },
         voice_ch_char_Shuimu_vo_be_hit_heavy_r01 = {
           ContentTC = "好狠心。"
         },
@@ -92997,21 +93003,21 @@ local Data = {
         },
         voice_ch_char_Tuosi_vo_companio_05 = {
           ContentTC = "我不需要一面鏡子，來時刻提醒自己醜陋的模樣。"
-        },
-        voice_ch_char_Tuosi_vo_die_r01 = {
-          ContentTC = "我完成……這場演出了。"
-        },
-        voice_ch_char_Tuosi_vo_die_r02 = {
-          ContentTC = "歌唱……我前所未見的世界……"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Tuosi_vo_fail",
-    MaxKey = "voice_ch_char_Yuming_vo_skill02_r02",
+    MinKey = "voice_ch_char_Tuosi_vo_die_r01",
+    MaxKey = "voice_ch_char_Yuming_vo_skill01_r02",
     Loader = function()
       return {
+        voice_ch_char_Tuosi_vo_die_r01 = {
+          ContentTC = "我完成……這場演出了。"
+        },
+        voice_ch_char_Tuosi_vo_die_r02 = {
+          ContentTC = "歌唱……我前所未見的世界……"
+        },
         voice_ch_char_Tuosi_vo_fail = {
           ContentTC = "悲劇是勇者的受難。"
         },
@@ -93595,21 +93601,21 @@ local Data = {
         },
         voice_ch_char_Yuming_vo_skill01_r02 = {
           ContentTC = "星垂平野。"
-        },
-        voice_ch_char_Yuming_vo_skill02_r01 = {
-          ContentTC = "罪業伏誅！"
-        },
-        voice_ch_char_Yuming_vo_skill02_r02 = {
-          ContentTC = "玄蛟，與我破陣。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Yuming_vo_skill02_r03",
+    MinKey = "voice_ch_char_Yuming_vo_skill02_r01",
     MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
     Loader = function()
       return {
+        voice_ch_char_Yuming_vo_skill02_r01 = {
+          ContentTC = "罪業伏誅！"
+        },
+        voice_ch_char_Yuming_vo_skill02_r02 = {
+          ContentTC = "玄蛟，與我破陣。"
+        },
         voice_ch_char_Yuming_vo_skill02_r03 = {
           ContentTC = "且托身白刃。"
         },

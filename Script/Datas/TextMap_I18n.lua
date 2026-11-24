@@ -145436,7 +145436,6 @@ At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealin
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
-    TextMapContent = " ",
     TextMapId = "SCEREAD_NAME_1000001"
   },
   SCEREAD_NAME_1000002 = {
@@ -145445,7 +145444,6 @@ At Combo Level S, [Starstorm Descent] ignores #2 of the target's DEF when dealin
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
-    TextMapContent = " ",
     TextMapId = "SCEREAD_NAME_1000002"
   },
   SCEREAD_TEXT_1000001 = {
@@ -175168,7 +175166,6 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
-    TextMapContent = " ",
     TextMapId = "UI_Accessory_Desc_50004"
   },
   UI_Accessory_Desc_60001 = {
@@ -175177,7 +175174,6 @@ Once it is removed, you can damage them. Destroy both Justiciar Basalt Sentinels
     ContentJP = "{空格}",
     ContentKR = "{空格}",
     ContentTC = "{空格}",
-    TextMapContent = " ",
     TextMapId = "UI_Accessory_Desc_60001"
   },
   UI_Accessory_Desc_60002 = {
@@ -264562,6 +264558,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     TextMapContent = "可将头像更换为卡嘉的形象。",
     TextMapId = "UI_PlayerHead_Des_10034"
   },
+  UI_PlayerHead_Des_10035 = {
+    ContentEN = "Unlocks Rhythm: Flamewrought as your avatar icon.",
+    ContentFR = "Permet de remplacer l’icône d’avatar par celle de Rhythm – Née des flammes.",
+    ContentJP = "リズム・焔を纏う者のアイコンに変更可能。",
+    ContentKR = "프로필을 리듬·되살아난 불꽃의 이미지로 변경할 수 있다.",
+    ContentTC = "可將頭像更換為黎瑟·浴火的形象。",
+    TextMapContent = "可将头像更换为黎瑟·浴火的形象。",
+    TextMapId = "UI_PlayerHead_Des_10035"
+  },
   UI_PlayerHead_Des_20001 = {
     ContentEN = "Unlocks \"Minuet Reverie\" as your avatar icon.",
     ContentFR = "Permet de remplacer l’icône d’avatar par celle de « Bal du songe ».",
@@ -264903,6 +264908,15 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
     ContentTC = "狂想工程師的肖像",
     TextMapContent = "狂想工程师的肖像",
     TextMapId = "UI_PlayerHead_Name_10034"
+  },
+  UI_PlayerHead_Name_10035 = {
+    ContentEN = "Portrait: The Light Chaser – Flamewrought",
+    ContentFR = "Portrait : Chasseuse de lumière – Née des flammes",
+    ContentJP = "灯を追う人の肖像・焔を纏う者",
+    ContentKR = "등불 추적자의 초상화·되살아난 불꽃",
+    ContentTC = "逐燈者的肖像·浴火",
+    TextMapContent = "逐灯者的肖像·浴火",
+    TextMapId = "UI_PlayerHead_Name_10035"
   },
   UI_PlayerHead_Name_20001 = {
     ContentEN = "Portrait: The Sower - Midsummer",

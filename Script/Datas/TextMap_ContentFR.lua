@@ -81499,7 +81499,7 @@ Allez voir ce qui se passe.]]
   },
   {
     MinKey = "UI_PickupExplore2",
-    MaxKey = "UI_PlayerHead_Name_30089",
+    MaxKey = "UI_PlayerHead_Name_30087",
     Loader = function()
       return {
         UI_PickupExplore2 = {ContentFR = "Fouiller"},
@@ -81656,6 +81656,9 @@ Allez voir ce qui se passe.]]
         UI_PlayerHead_Des_10034 = {
           ContentFR = "Permet de remplacer l’icône d’avatar par celle de Katya."
         },
+        UI_PlayerHead_Des_10035 = {
+          ContentFR = "Permet de remplacer l’icône d’avatar par celle de Rhythm – Née des flammes."
+        },
         UI_PlayerHead_Des_20001 = {
           ContentFR = "Permet de remplacer l’icône d’avatar par celle de « Bal du songe »."
         },
@@ -81769,6 +81772,9 @@ Allez voir ce qui se passe.]]
         },
         UI_PlayerHead_Name_10034 = {
           ContentFR = "Portrait : Ingénieure fantasque"
+        },
+        UI_PlayerHead_Name_10035 = {
+          ContentFR = "Portrait : Chasseuse de lumière – Née des flammes"
         },
         UI_PlayerHead_Name_20001 = {
           ContentFR = "Portrait : La semeuse – Nuit d’été"
@@ -82077,21 +82083,21 @@ Allez voir ce qui se passe.]]
         UI_PlayerHead_Name_30086 = {
           ContentFR = "Tabethe : Soutien"
         },
-        UI_PlayerHead_Name_30087 = {ContentFR = "Poto Carta"},
+        UI_PlayerHead_Name_30087 = {ContentFR = "Poto Carta"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_PlayerHead_Name_30088",
+    MaxKey = "UI_RARITY_NAME",
+    Loader = function()
+      return {
         UI_PlayerHead_Name_30088 = {
           ContentFR = "Soleil peint"
         },
         UI_PlayerHead_Name_30089 = {
           ContentFR = "Avatar : Rives paisibles – Blanc sakura"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_PlayerHead_Name_30090",
-    MaxKey = "UI_REGIONMAP_NAME_100",
-    Loader = function()
-      return {
+        },
         UI_PlayerHead_Name_30090 = {
           ContentFR = "Avatar : Rives paisibles"
         },
@@ -82655,21 +82661,21 @@ Allez voir ce qui se passe.]]
         UI_RANGED_FORBIDDEN = {
           ContentFR = "Les armes à distance sont désactivées dans cette épreuve"
         },
-        UI_RARITY_NAME = {ContentFR = "Rareté"},
+        UI_RARITY_NAME = {ContentFR = "Rareté"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_REGIONDUNGEON_EXIT",
+    MaxKey = "UI_ReturnToTerritory",
+    Loader = function()
+      return {
         UI_REGIONDUNGEON_EXIT = {
           ContentFR = "Quitter l’Écho de l’Oiseau onirique"
         },
         UI_REGIONMAP_NAME_100 = {
           ContentFR = "Île du Purgatoire"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_REGIONMAP_NAME_200",
-    MaxKey = "UI_Return_Forged",
-    Loader = function()
-      return {
+        },
         UI_REGIONMAP_NAME_200 = {
           ContentFR = "Monument de la Paix d’Argent"
         },
@@ -83179,19 +83185,19 @@ Allez voir ce qui se passe.]]
         },
         UI_ReturnToTerritory = {
           ContentFR = "Aller au territoire de guilde"
-        },
-        UI_Return_Forge_Unfinished = {
-          ContentFR = "Matériaux inutilisés restitués"
-        },
-        UI_Return_Forged = {ContentFR = "Forgé"}
+        }
       }
     end
   },
   {
-    MinKey = "UI_ReviewContent_1001",
-    MaxKey = "UI_Rouge_TalentSubTitle_RANGE",
+    MinKey = "UI_Return_Forge_Unfinished",
+    MaxKey = "UI_Rouge_TalentSubTitle_CHARDEF",
     Loader = function()
       return {
+        UI_Return_Forge_Unfinished = {
+          ContentFR = "Matériaux inutilisés restitués"
+        },
+        UI_Return_Forged = {ContentFR = "Forgé"},
         UI_ReviewContent_1001 = {
           ContentFR = "Peu après mon arrivée dans les Montagnes d’Arcano, j’ai rencontré Ada et Bernard, deux habitants du village situé au cœur des montagnes. Ils m’ont affirmé que les Montagnes d’Arcano étaient ma terre natale et que mon véritable nom était « Le Chariot » Victor.\nJe n’ai aucun souvenir de cet endroit ni de ma vie en tant que Victor. Pourtant, peut-être que je retrouverai certains souvenirs une fois arrivé au village. Pour l’instant, je vais suivre Ada jusqu’à Arcano, recueillir des informations sur Fulvis et le Catalyseur, puis décider de la suite."
         },
@@ -83707,21 +83713,21 @@ Allez voir ce qui se passe.]]
         },
         UI_Rouge_TalentSubTitle_CHARDEF = {
           ContentFR = "Poignée : Bénédiction de lumière"
-        },
-        UI_Rouge_TalentSubTitle_MELEE = {
-          ContentFR = "Corps : Bénédiction de courage"
-        },
-        UI_Rouge_TalentSubTitle_RANGE = {
-          ContentFR = "Socle : Bénédiction de justice"
         }
       }
     end
   },
   {
-    MinKey = "UI_Rouge_Talent_ActiveBtn",
-    MaxKey = "UI_SUBREGION_NAME_100102",
+    MinKey = "UI_Rouge_TalentSubTitle_MELEE",
+    MaxKey = "UI_SUBREGION_DES_101110",
     Loader = function()
       return {
+        UI_Rouge_TalentSubTitle_MELEE = {
+          ContentFR = "Corps : Bénédiction de courage"
+        },
+        UI_Rouge_TalentSubTitle_RANGE = {
+          ContentFR = "Socle : Bénédiction de justice"
+        },
         UI_Rouge_Talent_ActiveBtn = {ContentFR = "Éveiller"},
         UI_Rouge_Talent_CHARATK = {
           ContentFR = "Renforcement des compétences"
@@ -84189,21 +84195,21 @@ Allez voir ce qui se passe.]]
         },
         UI_SUBREGION_DES_101110 = {
           ContentFR = "Informations sur la Salle de soins"
-        },
-        UI_SUBREGION_NAME_100101 = {
-          ContentFR = "Village Dévasté par les Souillés"
-        },
-        UI_SUBREGION_NAME_100102 = {
-          ContentFR = "Ruines Mystiques – Niveau Intermédiaire"
         }
       }
     end
   },
   {
-    MinKey = "UI_SUBREGION_NAME_100103",
-    MaxKey = "UI_SecPwd_PopUpContent_SetSucc",
+    MinKey = "UI_SUBREGION_NAME_100101",
+    MaxKey = "UI_SecPwd_PopUpContent_SetButton",
     Loader = function()
       return {
+        UI_SUBREGION_NAME_100101 = {
+          ContentFR = "Village Dévasté par les Souillés"
+        },
+        UI_SUBREGION_NAME_100102 = {
+          ContentFR = "Ruines Mystiques – Niveau Intermédiaire"
+        },
         UI_SUBREGION_NAME_100103 = {
           ContentFR = "Ruines Mystiques – Sommet"
         },
@@ -84735,21 +84741,21 @@ Allez voir ce qui se passe.]]
         },
         UI_SecPwd_PopUpContent_SetButton = {
           ContentFR = "Définir le mot de passe"
-        },
-        UI_SecPwd_PopUpContent_SetConfirm = {
-          ContentFR = "Êtes-vous sûr de vouloir activer le mot de passe secondaire ? (Celui-ci sera requis pour déverrouiller des objets, utiliser des objets importants, envoyer des cadeaux et effectuer d’autres actions sensibles.)"
-        },
-        UI_SecPwd_PopUpContent_SetSucc = {
-          ContentFR = "Mot de passe secondaire activé. Si vous l’oubliez, il ne pourra pas être récupéré automatiquement. Veuillez le conserver précieusement."
         }
       }
     end
   },
   {
-    MinKey = "UI_SecPwd_PopUpContent_TurnoffConfirm",
-    MaxKey = "UI_SkinPreview_Suit",
+    MinKey = "UI_SecPwd_PopUpContent_SetConfirm",
+    MaxKey = "UI_SkinPreview_PreSave",
     Loader = function()
       return {
+        UI_SecPwd_PopUpContent_SetConfirm = {
+          ContentFR = "Êtes-vous sûr de vouloir activer le mot de passe secondaire ? (Celui-ci sera requis pour déverrouiller des objets, utiliser des objets importants, envoyer des cadeaux et effectuer d’autres actions sensibles.)"
+        },
+        UI_SecPwd_PopUpContent_SetSucc = {
+          ContentFR = "Mot de passe secondaire activé. Si vous l’oubliez, il ne pourra pas être récupéré automatiquement. Veuillez le conserver précieusement."
+        },
         UI_SecPwd_PopUpContent_TurnoffConfirm = {
           ContentFR = "Une fois désactivée, la protection par mot de passe secondaire sera supprimée. Si vous l’activez de nouveau plus tard, vous devrez définir un nouveau mot de passe. Confirmez-vous la désactivation ?"
         },
@@ -85259,21 +85265,21 @@ Allez voir ce qui se passe.]]
         },
         UI_SkinPreview_PreSave = {
           ContentFR = "Sauvegarder"
-        },
-        UI_SkinPreview_ShowSuit = {
-          ContentFR = "Voir la tenue complète"
-        },
-        UI_SkinPreview_Suit = {
-          ContentFR = "Contenu de la tenue"
         }
       }
     end
   },
   {
-    MinKey = "UI_SkinPreview_WeaponType",
-    MaxKey = "UI_SoloTreasure_GuardTask_AttackWarning",
+    MinKey = "UI_SkinPreview_ShowSuit",
+    MaxKey = "UI_SoloTreasure_GoToUnlockBag",
     Loader = function()
       return {
+        UI_SkinPreview_ShowSuit = {
+          ContentFR = "Voir la tenue complète"
+        },
+        UI_SkinPreview_Suit = {
+          ContentFR = "Contenu de la tenue"
+        },
         UI_SkinPreview_WeaponType = {
           ContentFR = "Spécifique aux armes de type %s"
         },
@@ -85845,21 +85851,21 @@ Allez voir ce qui se passe.]]
         UI_SoloTreasure_GachaMachine_Title = {
           ContentFR = "Tourne-encens"
         },
-        UI_SoloTreasure_GoToUnlockBag = {ContentFR = "Débloquer"},
+        UI_SoloTreasure_GoToUnlockBag = {ContentFR = "Débloquer"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_SoloTreasure_GuardContainer_Title",
+    MaxKey = "UI_TELEPORTPOINT_NAME_104101_10",
+    Loader = function()
+      return {
         UI_SoloTreasure_GuardContainer_Title = {
           ContentFR = "Conteneur de haute qualité scellé"
         },
         UI_SoloTreasure_GuardTask_AttackWarning = {
           ContentFR = "Le conteneur de ressources est attaqué"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SoloTreasure_GuardTask_ContainerName",
-    MaxKey = "UI_TELEPORTPOINT_NAME_104101_12",
-    Loader = function()
-      return {
+        },
         UI_SoloTreasure_GuardTask_ContainerName = {ContentFR = "Conteneur"},
         UI_SoloTreasure_GuardTask_LevelText = {
           ContentFR = "Difficulté"
@@ -86401,21 +86407,21 @@ Allez voir ce qui se passe.]]
         },
         UI_TELEPORTPOINT_NAME_104101_10 = {
           ContentFR = "Entrée du Chant-des-Marées"
-        },
-        UI_TELEPORTPOINT_NAME_104101_11 = {
-          ContentFR = "Pavillon de l’Éphémère"
-        },
-        UI_TELEPORTPOINT_NAME_104101_12 = {
-          ContentFR = "Ravin du Clair-Obscur"
         }
       }
     end
   },
   {
-    MinKey = "UI_TELEPORTPOINT_NAME_104101_13",
-    MaxKey = "UI_TEMPLE_DES_81702",
+    MinKey = "UI_TELEPORTPOINT_NAME_104101_11",
+    MaxKey = "UI_TEMPLE_DES_81602",
     Loader = function()
       return {
+        UI_TELEPORTPOINT_NAME_104101_11 = {
+          ContentFR = "Pavillon de l’Éphémère"
+        },
+        UI_TELEPORTPOINT_NAME_104101_12 = {
+          ContentFR = "Ravin du Clair-Obscur"
+        },
         UI_TELEPORTPOINT_NAME_104101_13 = {
           ContentFR = "Crête de Liaofeng — Est"
         },
@@ -87019,21 +87025,21 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_TEMPLE_DES_81602 = {
           ContentFR = "Être touché réduit votre score. Videz le Sérum au Poste d’Alchimie pour dissiper les puissants bonus ennemis."
-        },
-        UI_TEMPLE_DES_81701 = {
-          ContentFR = "Plus il y a d’ennemis piégés dans les cages, plus le multiplicateur de score augmente."
-        },
-        UI_TEMPLE_DES_81702 = {
-          ContentFR = "Plus il y a d’ennemis piégés dans les cages, plus le multiplicateur de score augmente."
         }
       }
     end
   },
   {
-    MinKey = "UI_TEMPLE_DES_81703",
-    MaxKey = "UI_Ticket_Choose",
+    MinKey = "UI_TEMPLE_DES_81701",
+    MaxKey = "UI_Theater_Started",
     Loader = function()
       return {
+        UI_TEMPLE_DES_81701 = {
+          ContentFR = "Plus il y a d’ennemis piégés dans les cages, plus le multiplicateur de score augmente."
+        },
+        UI_TEMPLE_DES_81702 = {
+          ContentFR = "Plus il y a d’ennemis piégés dans les cages, plus le multiplicateur de score augmente."
+        },
         UI_TEMPLE_DES_81703 = {
           ContentFR = "Plus il y a d’ennemis piégés dans les cages, plus le multiplicateur de score augmente."
         },
@@ -87563,21 +87569,21 @@ Tirer sur les cibles pour marquer des points.
         UI_Theater_Start = {
           ContentFR = "Début dans %s"
         },
-        UI_Theater_Started = {ContentFR = "En cours"},
+        UI_Theater_Started = {ContentFR = "En cours"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Theater_Waiting",
+    MaxKey = "UI_WEAPON_DESC_10102",
+    Loader = function()
+      return {
         UI_Theater_Waiting = {
           ContentFR = "Bientôt disponible"
         },
         UI_Ticket_Choose = {
           ContentFR = "Confirmer la sélection"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Ticket_Effect",
-    MaxKey = "UI_WEAPON_DESC_10104",
-    Loader = function()
-      return {
+        },
         UI_Ticket_Effect = {
           ContentFR = "Utilise <highlight>1</> <highlight>%s</> pour lancer le défi (chance de butin +<highlight>%d</>%%)"
         },
@@ -88117,21 +88123,21 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_WEAPON_DESC_10102 = {
           ContentFR = "Puisse une ivresse sans fin combler chaque vide laissé par ta solitude."
-        },
-        UI_WEAPON_DESC_10103 = {
-          ContentFR = "Une épée d’origine inconnue, présente à tes côtés depuis aussi longtemps que tu t’en souviennes. Peut-être qu’un jour, elle deviendra la clé qui reliera le passé au présent."
-        },
-        UI_WEAPON_DESC_10104 = {
-          ContentFR = "La meilleure défense reste l’attaque... mais n’oublie jamais qu’un repos suffisant en est aussi la clef."
         }
       }
     end
   },
   {
-    MinKey = "UI_WEAPON_DESC_10105",
-    MaxKey = "UI_WEAPON_NAME_AutoChess_12",
+    MinKey = "UI_WEAPON_DESC_10103",
+    MaxKey = "UI_WEAPON_NAME_AutoChess_10",
     Loader = function()
       return {
+        UI_WEAPON_DESC_10103 = {
+          ContentFR = "Une épée d’origine inconnue, présente à tes côtés depuis aussi longtemps que tu t’en souviennes. Peut-être qu’un jour, elle deviendra la clé qui reliera le passé au présent."
+        },
+        UI_WEAPON_DESC_10104 = {
+          ContentFR = "La meilleure défense reste l’attaque... mais n’oublie jamais qu’un repos suffisant en est aussi la clef."
+        },
         UI_WEAPON_DESC_10105 = {
           ContentFR = "Je marcherai à tes côtés, vers des horizons lointains, bien au-delà des sables mouvants."
         },
@@ -88711,21 +88717,21 @@ Tirer sur les cibles pour marquer des points.
         UI_WEAPON_NAME_AutoChess_1 = {ContentFR = "Rune de PV"},
         UI_WEAPON_NAME_AutoChess_10 = {
           ContentFR = "Rune de rupture"
-        },
-        UI_WEAPON_NAME_AutoChess_11 = {
-          ContentFR = "Rune de désagrégation"
-        },
-        UI_WEAPON_NAME_AutoChess_12 = {
-          ContentFR = "Rune de trempe"
         }
       }
     end
   },
   {
-    MinKey = "UI_WEAPON_NAME_AutoChess_13",
-    MaxKey = "UI_WeaponSkin_Des_3010102",
+    MinKey = "UI_WEAPON_NAME_AutoChess_11",
+    MaxKey = "UI_WeaponCardLevel_Popup_UseGeneral",
     Loader = function()
       return {
+        UI_WEAPON_NAME_AutoChess_11 = {
+          ContentFR = "Rune de désagrégation"
+        },
+        UI_WEAPON_NAME_AutoChess_12 = {
+          ContentFR = "Rune de trempe"
+        },
         UI_WEAPON_NAME_AutoChess_13 = {
           ContentFR = "Rune d’enragement"
         },
@@ -89305,21 +89311,21 @@ Tirer sur les cibles pour marquer des points.
         },
         UI_WeaponCardLevel_Popup_UseGeneral = {
           ContentFR = "Souhaitez-vous consommer les matériaux sélectionnés pour la fusion ? (Inclut des matériaux universels de fusion d’armes ×<highlight>%d</>)"
-        },
-        UI_WeaponSkin_Des_3010101 = {
-          ContentFR = "Un vrai pêcheur ne rentre jamais bredouille. Par chance, le marché faisait des soldes aujourd’hui — quatre-vingts pièces la bête. Inutile de préciser d’où vient la prise."
-        },
-        UI_WeaponSkin_Des_3010102 = {
-          ContentFR = "Juste avant leur collision, les étoiles s’échangèrent un dernier baiser.\nLeurs murmures brisés se muèrent en traînées de feu — souffle de deux amantes dérivant dans la voie lactée."
         }
       }
     end
   },
   {
-    MinKey = "UI_WeaponSkin_Des_3010103",
-    MaxKey = "UI_Wiki_MainTab_Civilization",
+    MinKey = "UI_WeaponSkin_Des_3010101",
+    MaxKey = "UI_Wiki_MainTab_All",
     Loader = function()
       return {
+        UI_WeaponSkin_Des_3010101 = {
+          ContentFR = "Un vrai pêcheur ne rentre jamais bredouille. Par chance, le marché faisait des soldes aujourd’hui — quatre-vingts pièces la bête. Inutile de préciser d’où vient la prise."
+        },
+        UI_WeaponSkin_Des_3010102 = {
+          ContentFR = "Juste avant leur collision, les étoiles s’échangèrent un dernier baiser.\nLeurs murmures brisés se muèrent en traînées de feu — souffle de deux amantes dérivant dans la voie lactée."
+        },
         UI_WeaponSkin_Des_3010103 = {
           ContentFR = "Certaines gloires ne s’obtiennent qu’au prix d’une destruction totale ; certaines vérités ne se révèlent que dans le rugissement des lames-tronçonneuses."
         },
@@ -89875,21 +89881,21 @@ Tirer sur les cibles pour marquer des points.
         UI_Wiki_EntryUpdate = {
           ContentFR = "Entrée mise à jour"
         },
-        UI_Wiki_MainTab_All = {ContentFR = "Tout"},
+        UI_Wiki_MainTab_All = {ContentFR = "Tout"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Wiki_MainTab_Character",
+    MaxKey = "VoiceDes091",
+    Loader = function()
+      return {
         UI_Wiki_MainTab_Character = {
           ContentFR = "Personnages"
         },
         UI_Wiki_MainTab_Civilization = {
           ContentFR = "Civilisations"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Wiki_MainTab_Customs",
-    MaxKey = "VoiceDes093",
-    Loader = function()
-      return {
+        },
         UI_Wiki_MainTab_Customs = {ContentFR = "Nature"},
         UI_Wiki_MainTab_Faction = {ContentFR = "Factions"},
         UI_Wiki_MainTitle = {ContentFR = "Atlasium"},
@@ -90411,21 +90417,21 @@ Tirer sur les cibles pour marquer des points.
         },
         VoiceDes091 = {
           ContentFR = "À propos de l’Empire"
-        },
-        VoiceDes092 = {
-          ContentFR = "À propos des sentiments"
-        },
-        VoiceDes093 = {
-          ContentFR = "À propos de ton identité"
         }
       }
     end
   },
   {
-    MinKey = "VoiceDes094",
-    MaxKey = "WikiText_20101405",
+    MinKey = "VoiceDes092",
+    MaxKey = "WikiText_20101403",
     Loader = function()
       return {
+        VoiceDes092 = {
+          ContentFR = "À propos des sentiments"
+        },
+        VoiceDes093 = {
+          ContentFR = "À propos de ton identité"
+        },
         VoiceDes094 = {
           ContentFR = "À propos d’Oliver"
         },
@@ -90975,21 +90981,21 @@ Tirer sur les cibles pour marquer des points.
         },
         WikiText_20101403 = {
           ContentFR = "Afin de mettre la main sur le Catalyseur complet, Fulvis s’est infiltré seul dans les Montagnes d’Arcano. Les soldats qui l’accompagnaient sont restés en attente à proximité des montagnes et ne l’ont pas suivi à l’intérieur."
-        },
-        WikiText_20101404 = {
-          ContentFR = "Ayant perdu la mémoire, Fulvis jouait au Paradis le rôle de Joy, « Le Fou », le meilleur ami de Victor. Pour permettre à {nickname2} de s’échapper, il s’interposa résolument devant le canon du chef du village et fut finalement abattu par ce dernier."
-        },
-        WikiText_20101405 = {
-          ContentFR = "En réalité, Fulvis n’avait jamais perdu la mémoire. Depuis le début, il se faisait passer pour « Le Fou » Joy, attisant secrètement le conflit entre {nickname2} et le Paradis dans le seul but de s’emparer du Catalyseur lorsque les deux camps seraient affaiblis."
         }
       }
     end
   },
   {
-    MinKey = "WikiText_20101406",
-    MaxKey = "WikiText_40501001",
+    MinKey = "WikiText_20101404",
+    MaxKey = "WikiText_40500901",
     Loader = function()
       return {
+        WikiText_20101404 = {
+          ContentFR = "Ayant perdu la mémoire, Fulvis jouait au Paradis le rôle de Joy, « Le Fou », le meilleur ami de Victor. Pour permettre à {nickname2} de s’échapper, il s’interposa résolument devant le canon du chef du village et fut finalement abattu par ce dernier."
+        },
+        WikiText_20101405 = {
+          ContentFR = "En réalité, Fulvis n’avait jamais perdu la mémoire. Depuis le début, il se faisait passer pour « Le Fou » Joy, attisant secrètement le conflit entre {nickname2} et le Paradis dans le seul but de s’emparer du Catalyseur lorsque les deux camps seraient affaiblis."
+        },
         WikiText_20101406 = {
           ContentFR = "{nickname2} perça finalement à jour la supercherie de Fulvis et échangea discrètement le communicateur de ce dernier, réduisant ainsi son complot à néant. Comprenant qu’il n’avait plus aucune chance de renverser la situation, Fulvis fit exploser son véhicule de combat, transformant les ruines d’Arcano en un véritable océan de flammes, avec l’intention d’entraîner {nickname2} et les autres dans sa mort."
         },
@@ -91583,21 +91589,21 @@ Tirer sur les cibles pour marquer des points.
         },
         WikiText_40500901 = {
           ContentFR = "Imposantes stèles de pierre gravées des préceptes des Neuf Chapitres de Dafeng. Érigées dans des lieux visibles à travers tout Huaxu, elles ont pour vocation d’avertir et de rappeler la loi à tous."
-        },
-        WikiText_40500902 = {
-          ContentFR = "{nickname} est capable de percevoir directement le contenu de la Stèle de l’Admonition. Cette aptitude semble être liée au pouvoir de Résonance."
-        },
-        WikiText_40501001 = {
-          ContentFR = "Exécuteurs du système des Neuf Chapitres de Dafeng, d’un rang supérieur à celui des Bi’an. Eux aussi sont issus de la transformation de Descendants draconiques. Par analogie avec le Bi’an, certains chercheurs estiment que les Magistrats de Yingtian correspondent à ce que l’on appelle communément des « Daimons »."
         }
       }
     end
   },
   {
-    MinKey = "WikiText_40501002",
-    MaxKey = "voice_ch_char_Baiheng_vo_topic_04_2",
+    MinKey = "WikiText_40500902",
+    MaxKey = "voice_ch_char_Baiheng_vo_topic_03_4",
     Loader = function()
       return {
+        WikiText_40500902 = {
+          ContentFR = "{nickname} est capable de percevoir directement le contenu de la Stèle de l’Admonition. Cette aptitude semble être liée au pouvoir de Résonance."
+        },
+        WikiText_40501001 = {
+          ContentFR = "Exécuteurs du système des Neuf Chapitres de Dafeng, d’un rang supérieur à celui des Bi’an. Eux aussi sont issus de la transformation de Descendants draconiques. Par analogie avec le Bi’an, certains chercheurs estiment que les Magistrats de Yingtian correspondent à ce que l’on appelle communément des « Daimons »."
+        },
         WikiText_40501002 = {
           ContentFR = "Leur pouvoir provient des Neuf Chapitres de Dafeng. Tant que leur colonne vertébrale n’a pas subi de dommages mortels, les Magistrats de Yingtian peuvent progressivement régénérer leurs blessures en puisant l’énergie de cette loi suprême."
         },
@@ -92187,21 +92193,21 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Baiheng_vo_topic_03_4 = {
           ContentFR = "La vie s’écoule en un éclair, un cheval lancé au galop dans un défilé étroit, une étincelle jaillie d’un silex, une ombre qui erre dans un rêve. Comment retrouver sa route au cœur d’une existence si fugace ? Le passé s’éloigne un peu plus chaque jour, et les espoirs de réparer ce qui fut s’effacent comme la brume aux premières lueurs du matin."
-        },
-        voice_ch_char_Baiheng_vo_topic_04_1 = {
-          ContentFR = "Je rêve d’un monde sans maladies incurables."
-        },
-        voice_ch_char_Baiheng_vo_topic_04_2 = {
-          ContentFR = "C’est peut-être utopique, mais même sans miracles, la vocation du guérisseur ne change pas. Dire ça alors que je peine à comprendre les ouvrages médicaux..."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Baiheng_vo_topic_04_3",
-    MaxKey = "voice_ch_char_Feina_vo_fail",
+    MinKey = "voice_ch_char_Baiheng_vo_topic_04_1",
+    MaxKey = "voice_ch_char_Feina_vo_die_r01",
     Loader = function()
       return {
+        voice_ch_char_Baiheng_vo_topic_04_1 = {
+          ContentFR = "Je rêve d’un monde sans maladies incurables."
+        },
+        voice_ch_char_Baiheng_vo_topic_04_2 = {
+          ContentFR = "C’est peut-être utopique, mais même sans miracles, la vocation du guérisseur ne change pas. Dire ça alors que je peine à comprendre les ouvrages médicaux..."
+        },
         voice_ch_char_Baiheng_vo_topic_04_3 = {
           ContentFR = "Pourtant, je suivrai ce chemin, pour les gens, pour le Pavillon de l’Éphémère, et pour moi-même aussi."
         },
@@ -92783,21 +92789,21 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Feina_vo_die_r01 = {
           ContentFR = "Il est temps pour moi de partir pour ce pays lointain..."
-        },
-        voice_ch_char_Feina_vo_die_r02 = {
-          ContentFR = "C’est comme si j’avais fait un très long rêve..."
-        },
-        voice_ch_char_Feina_vo_fail = {
-          ContentFR = "Je déteste cette fin..."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Feina_vo_gain",
-    MaxKey = "voice_ch_char_Kami_vo_battlestart",
+    MinKey = "voice_ch_char_Feina_vo_die_r02",
+    MaxKey = "voice_ch_char_Kami_vo_appear",
     Loader = function()
       return {
+        voice_ch_char_Feina_vo_die_r02 = {
+          ContentFR = "C’est comme si j’avais fait un très long rêve..."
+        },
+        voice_ch_char_Feina_vo_fail = {
+          ContentFR = "Je déteste cette fin..."
+        },
         voice_ch_char_Feina_vo_gain = {
           ContentFR = "« Piou piou ! » gazouilla le petit rossignol. Cela signifie : « Bonjour, {性别:Monsieur Licorne blanche ! À partir de maintenant, toi et Fina allez être de bons amis ! »|Mademoiselle Licorne blanche ! À partir de maintenant, toi et Fina allez être de bonnes amies ! »}"
         },
@@ -93381,21 +93387,21 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Kami_vo_appear = {
           ContentFR = "Il est temps de remplir la cave des Asphodèles."
-        },
-        voice_ch_char_Kami_vo_battleidle = {
-          ContentFR = "Le temps, c’est de l’argent. On se reposera quand cette affaire sera conclue."
-        },
-        voice_ch_char_Kami_vo_battlestart = {
-          ContentFR = "Très bien. Je vais vous montrer... à ma manière, comment ce monde fonctionne vraiment."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Kami_vo_be_hit_heavy_r01",
-    MaxKey = "voice_ch_char_Maer_vo_die_r02",
+    MinKey = "voice_ch_char_Kami_vo_battleidle",
+    MaxKey = "voice_ch_char_Maer_vo_companio_05",
     Loader = function()
       return {
+        voice_ch_char_Kami_vo_battleidle = {
+          ContentFR = "Le temps, c’est de l’argent. On se reposera quand cette affaire sera conclue."
+        },
+        voice_ch_char_Kami_vo_battlestart = {
+          ContentFR = "Très bien. Je vais vous montrer... à ma manière, comment ce monde fonctionne vraiment."
+        },
         voice_ch_char_Kami_vo_be_hit_heavy_r01 = {
           ContentFR = "Tu veux la jouer comme ça ?"
         },
@@ -93977,21 +93983,21 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Maer_vo_companio_05 = {
           ContentFR = "Camilla ! Toi, la plus gentille et la plus belle de Givrelac ! J’ai un tout petit, tout petit problème, tu pourrais m’aider à m’en sortir... Promis, c’est la dernière fois ! Euh, enfin, la dernière fois ce mois-ci ! Tu vas pas me dire non, hein ?"
-        },
-        voice_ch_char_Maer_vo_die_r01 = {
-          ContentFR = "Moi aussi... je vais me faire recycler ?"
-        },
-        voice_ch_char_Maer_vo_die_r02 = {
-          ContentFR = "Si seulement je pouvais voir Givrelac... une dernière fois..."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Maer_vo_fail",
-    MaxKey = "voice_ch_char_Shuimu_vo_topic_01_1",
+    MinKey = "voice_ch_char_Maer_vo_die_r01",
+    MaxKey = "voice_ch_char_Shuimu_vo_skill02_r02",
     Loader = function()
       return {
+        voice_ch_char_Maer_vo_die_r01 = {
+          ContentFR = "Moi aussi... je vais me faire recycler ?"
+        },
+        voice_ch_char_Maer_vo_die_r02 = {
+          ContentFR = "Si seulement je pouvais voir Givrelac... une dernière fois..."
+        },
         voice_ch_char_Maer_vo_fail = {
           ContentFR = "Ce n’est pas grave, l’important c’est de rester en vie !"
         },
@@ -94573,21 +94579,21 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Shuimu_vo_skill02_r02 = {
           ContentFR = "Pourrissez dans ce doux parfum !"
-        },
-        voice_ch_char_Shuimu_vo_skill02_r03 = {
-          ContentFR = "N’ayez crainte, car je vous enverrai au Pays de l’Amour."
-        },
-        voice_ch_char_Shuimu_vo_topic_01_1 = {
-          ContentFR = "Oui, j’adore la pluie. Dans les romans que j’ai lus, les rencontres amoureuses ont toujours lieu sous la pluie."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Shuimu_vo_topic_01_2",
-    MaxKey = "voice_ch_char_Tuosi_vo_topic_03_1",
+    MinKey = "voice_ch_char_Shuimu_vo_skill02_r03",
+    MaxKey = "voice_ch_char_Tuosi_vo_topic_02_3",
     Loader = function()
       return {
+        voice_ch_char_Shuimu_vo_skill02_r03 = {
+          ContentFR = "N’ayez crainte, car je vous enverrai au Pays de l’Amour."
+        },
+        voice_ch_char_Shuimu_vo_topic_01_1 = {
+          ContentFR = "Oui, j’adore la pluie. Dans les romans que j’ai lus, les rencontres amoureuses ont toujours lieu sous la pluie."
+        },
         voice_ch_char_Shuimu_vo_topic_01_2 = {
           ContentFR = "As-tu déjà observé ceux qui se protègent de la pluie ? Sous l’auvent, ils se croisent, l’humidité exhale un parfum de verdure, et l’amour naît doucement..."
         },
@@ -95171,21 +95177,21 @@ Tirer sur les cibles pour marquer des points.
         },
         voice_ch_char_Tuosi_vo_topic_02_3 = {
           ContentFR = "Dans ce cas, je jouerai jusqu’au bout cette dernière scène, pour toi, mon seul et dernier spectateur."
-        },
-        voice_ch_char_Tuosi_vo_topic_02_4 = {
-          ContentFR = "Merci de m’avoir offert une scène où reposer mon âme fatiguée."
-        },
-        voice_ch_char_Tuosi_vo_topic_03_1 = {
-          ContentFR = "Merci pour ta bonté, mais mes serments sont accomplis, et mon cœur est désormais vide de désirs."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Tuosi_vo_topic_03_3",
-    MaxKey = "voice_ch_char_Zhangyu_vo_gain",
+    MinKey = "voice_ch_char_Tuosi_vo_topic_02_4",
+    MaxKey = "voice_ch_char_Zhangyu_vo_die_r02",
     Loader = function()
       return {
+        voice_ch_char_Tuosi_vo_topic_02_4 = {
+          ContentFR = "Merci de m’avoir offert une scène où reposer mon âme fatiguée."
+        },
+        voice_ch_char_Tuosi_vo_topic_03_1 = {
+          ContentFR = "Merci pour ta bonté, mais mes serments sont accomplis, et mon cœur est désormais vide de désirs."
+        },
         voice_ch_char_Tuosi_vo_topic_03_3 = {
           ContentFR = "Si jamais tu passes par le Théâtre Galea, s’il te plaît, fais savoir à Madame Violetta que je me suis installé à Aethyrie. Qu’elle ne s’inquiète pas, je vais très bien maintenant."
         },
@@ -95775,21 +95781,21 @@ Oliver : Pff. Encore une pauvre victime.]]
         },
         voice_ch_char_Zhangyu_vo_die_r02 = {
           ContentFR = "Je veux pas... que le jeu s’arrête..."
-        },
-        voice_ch_char_Zhangyu_vo_fail = {
-          ContentFR = "Vous êtes que des méchants ! Je vous aime pas !"
-        },
-        voice_ch_char_Zhangyu_vo_gain = {
-          ContentFR = "Hihihi ! T’as plein de trucs amusants ici ! Mes doigts me démangent... Mais t’en fais pas, Démon Tabethe, la Main Rouge ne vole jamais les gentils. Ou bien... t’es peut-être un super vilain ?"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Zhangyu_vo_idle",
+    MinKey = "voice_ch_char_Zhangyu_vo_fail",
     MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
     Loader = function()
       return {
+        voice_ch_char_Zhangyu_vo_fail = {
+          ContentFR = "Vous êtes que des méchants ! Je vous aime pas !"
+        },
+        voice_ch_char_Zhangyu_vo_gain = {
+          ContentFR = "Hihihi ! T’as plein de trucs amusants ici ! Mes doigts me démangent... Mais t’en fais pas, Démon Tabethe, la Main Rouge ne vole jamais les gentils. Ou bien... t’es peut-être un super vilain ?"
+        },
         voice_ch_char_Zhangyu_vo_idle = {
           ContentFR = "Hé ho, laisse-moi me battre avec toi. Je m’ennuie à mourir et mes tentacules ont besoin de s’étirer !"
         },

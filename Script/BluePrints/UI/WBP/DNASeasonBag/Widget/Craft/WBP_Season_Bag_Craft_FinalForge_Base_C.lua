@@ -60,6 +60,7 @@ function M:RefreshContent(View, State)
   SeasonBagUI.SetText(SeasonBagUI.Get(self, "Text_Preview"), GText(FinalAffix and "UI_EquipCraft_RefineChangeAffixTitle" or "UI_EquipCraft_RefineResultPreview"))
   local Text_Desc = SeasonBagUI.Get(self, "Text_Desc")
   if not bFinal then
+    SeasonBagUI.Show(Text_Desc, true)
     SeasonBagUI.SetText(Text_Desc, GText("UI_EquipCraft_RefineDesc"))
     if IsValid(FirstEntry) and FirstEntry.Init then
       local Progress = string_format(GText("UI_EquipCraft_RefineProgress"), (tonumber(Equip and Equip.MasterworkLevel) or 0) + 1, View.MaxMasterworkCount or 0)

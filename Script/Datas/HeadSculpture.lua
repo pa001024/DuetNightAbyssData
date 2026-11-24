@@ -299,6 +299,15 @@ return ReadOnly("HeadSculpture", {
     Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_Kajia.T_Head_Kajia'",
     Name = "UI_PlayerHead_Name_10034"
   },
+  [10035] = {
+    AccessText = "UI_Accessory_Unlock_Char",
+    CanPreView = true,
+    Des = "UI_PlayerHead_Des_10035",
+    HeadId = 10035,
+    HeadPath = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_SPLise.T_Head_SPLise'",
+    Icon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Head/Avatar/T_Head_SPLise.T_Head_SPLise'",
+    Name = "UI_PlayerHead_Name_10035"
+  },
   [20001] = {
     AccessText = "UI_Accessory_Unlock_Skin",
     CanPreView = true,

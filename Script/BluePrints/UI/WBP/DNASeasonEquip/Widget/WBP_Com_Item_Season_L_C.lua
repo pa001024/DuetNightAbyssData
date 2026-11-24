@@ -648,6 +648,10 @@ function M:OnPreviewMouseButtonDown(MyGeometry, MouseEvent)
   return Reply
 end
 
+local function OnRecycleTouchHeld(Widget)
+  Widget.bTouchGesture = true
+end
+
 function M:OnMouseButtonDown(MyGeometry, MouseEvent)
   local Bag = BagPanel(self)
   if Bag and Bag.ClearSelectionByPress then
@@ -668,6 +672,9 @@ function M:OnMouseButtonDown(MyGeometry, MouseEvent)
   self.bVisualPressed = bLeftButton and IsPCPointer(self) or bTouch
   local Reply = CallWithVisualRestore(self, M.Super.OnMouseButtonDown, MyGeometry, MouseEvent)
   local bCapture = self.bEnableDrag and (bLeftButton or bTouch) and not UIUtils.IsGamepadInput()
+  if bCapture and bTouch and UIUtils.IsMobileInput() and self.Content and self.Content.bRecycleInlay then
+    RecycleInput.StartTouch(self, MouseEvent, OnRecycleTouchHeld)
+  end
   if UIUtils.IsGamepadInput() then
     return UE4.UWidgetBlueprintLibrary.SetUserFocus(UE4.UWidgetBlueprintLibrary.Handled(), self)
   end
@@ -684,7 +691,8 @@ function M:OnMouseButtonDown(MyGeometry, MouseEvent)
 end
 
 function M:OnMouseButtonUp(MyGeometry, MouseEvent)
-  if UE4.UKismetInputLibrary.PointerEvent_GetEffectingButton(MouseEvent).KeyName == "RightMouseButton" then
+  local Input = UE4.UKismetInputLibrary
+  if Input.PointerEvent_IsTouchEvent(MouseEvent) or Input.PointerEvent_GetEffectingButton(MouseEvent).KeyName == "RightMouseButton" then
     RecycleInput.Cancel(self)
   end
   local bGesture = self.bTouchGesture == true
@@ -697,6 +705,7 @@ function M:OnMouseButtonUp(MyGeometry, MouseEvent)
   if bGesture then
     self.bMouseButtonDown = false
     self.bListDragGesture = false
+    self:ApplyVisualState(true)
     local Reply = UE4.UWidgetBlueprintLibrary.Handled()
     if self:HasMouseCapture() then
       Reply = UE4.UWidgetBlueprintLibrary.ReleaseMouseCapture(Reply)
@@ -741,6 +750,7 @@ function M:OnTouchMoved(MyGeometry, TouchEvent)
 end
 
 function M:OnMouseMove(MyGeometry, MouseEvent)
+  RecycleInput.CancelTouchOnMove(self, MouseEvent)
   if self.bDeferListDrag then
     return HandleDeferredListDrag(self, MouseEvent, UE4.EKeys.LeftMouseButton) or UE4.UWidgetBlueprintLibrary.Unhandled()
   end

@@ -82263,7 +82263,7 @@ local Data = {
   },
   {
     MinKey = "UI_PhotoEvent_Progress",
-    MaxKey = "UI_PlayerHead_Name_30084",
+    MaxKey = "UI_PlayerHead_Name_30082",
     Loader = function()
       return {
         UI_PhotoEvent_Progress = {
@@ -82435,6 +82435,9 @@ local Data = {
         UI_PlayerHead_Des_10034 = {
           ContentJP = "アイコンをカーチャの姿に変更できる。"
         },
+        UI_PlayerHead_Des_10035 = {
+          ContentJP = "リズム・焔を纏う者のアイコンに変更可能。"
+        },
         UI_PlayerHead_Des_20001 = {
           ContentJP = "「夢の舞踏会」のアイコンに変更できる。"
         },
@@ -82548,6 +82551,9 @@ local Data = {
         },
         UI_PlayerHead_Name_10034 = {
           ContentJP = "狂想のエンジニアの肖像"
+        },
+        UI_PlayerHead_Name_10035 = {
+          ContentJP = "灯を追う人の肖像・焔を纏う者"
         },
         UI_PlayerHead_Name_20001 = {
           ContentJP = "種まく者の肖像・真夏"
@@ -82837,21 +82843,21 @@ local Data = {
         },
         UI_PlayerHead_Name_30082 = {
           ContentJP = "シビル・戦友"
-        },
-        UI_PlayerHead_Name_30083 = {
-          ContentJP = "イェール・戦闘不能"
-        },
-        UI_PlayerHead_Name_30084 = {
-          ContentJP = "イェール・戦友"
         }
       }
     end
   },
   {
-    MinKey = "UI_PlayerHead_Name_30085",
-    MaxKey = "UI_QuitGuildSuccess",
+    MinKey = "UI_PlayerHead_Name_30083",
+    MaxKey = "UI_QuitGuild",
     Loader = function()
       return {
+        UI_PlayerHead_Name_30083 = {
+          ContentJP = "イェール・戦闘不能"
+        },
+        UI_PlayerHead_Name_30084 = {
+          ContentJP = "イェール・戦友"
+        },
         UI_PlayerHead_Name_30085 = {
           ContentJP = "タビテ・戦闘不能"
         },
@@ -83423,21 +83429,21 @@ local Data = {
         },
         UI_QuitGuild = {
           ContentJP = "協会を脱退"
-        },
-        UI_QuitGuildCooldown = {
-          ContentJP = "前回の協会脱退から%s時間経っていないため、しばらくしてからお試しください"
-        },
-        UI_QuitGuildSuccess = {
-          ContentJP = "協会を脱退しました"
         }
       }
     end
   },
   {
-    MinKey = "UI_QuitGuild_2",
-    MaxKey = "UI_Resources_Exchange",
+    MinKey = "UI_QuitGuildCooldown",
+    MaxKey = "UI_ResetLangNow",
     Loader = function()
       return {
+        UI_QuitGuildCooldown = {
+          ContentJP = "前回の協会脱退から%s時間経っていないため、しばらくしてからお試しください"
+        },
+        UI_QuitGuildSuccess = {
+          ContentJP = "協会を脱退しました"
+        },
         UI_QuitGuild_2 = {ContentJP = "離れる"},
         UI_RANGED_FORBIDDEN = {
           ContentJP = "射撃は使用禁止"
@@ -83963,21 +83969,21 @@ local Data = {
         },
         UI_ResetLangNow = {
           ContentJP = "今すぐ切り替える"
-        },
-        UI_ResetRemaining = {
-          ContentJP = "更新時間"
-        },
-        UI_Resources_Exchange = {
-          ContentJP = "心の跡を交換する"
         }
       }
     end
   },
   {
-    MinKey = "UI_Restart_Immediate",
-    MaxKey = "UI_Rouge_Shop_SubTab_Blessing",
+    MinKey = "UI_ResetRemaining",
+    MaxKey = "UI_Rouge_Event_ReviewESC",
     Loader = function()
       return {
+        UI_ResetRemaining = {
+          ContentJP = "更新時間"
+        },
+        UI_Resources_Exchange = {
+          ContentJP = "心の跡を交換する"
+        },
         UI_Restart_Immediate = {
           ContentJP = "すぐに再起動"
         },
@@ -84527,21 +84533,21 @@ local Data = {
         UI_Rouge_ESC_HalfwayOut = {
           ContentJP = "一時離脱"
         },
-        UI_Rouge_Event_ReviewESC = {ContentJP = "戻る"},
+        UI_Rouge_Event_ReviewESC = {ContentJP = "戻る"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Rouge_Shop_MainTab",
+    MaxKey = "UI_STAT_Sigil_Weapon_Config",
+    Loader = function()
+      return {
         UI_Rouge_Shop_MainTab = {
           ContentJP = "謎の行商人"
         },
         UI_Rouge_Shop_SubTab_Blessing = {
           ContentJP = "キャンドルの芯"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Rouge_Shop_SubTab_Treasure",
-    MaxKey = "UI_STORY_EX02_PROTECT_EVE_01",
-    Loader = function()
-      return {
+        },
         UI_Rouge_Shop_SubTab_Treasure = {
           ContentJP = "レリック"
         },
@@ -85035,21 +85041,21 @@ local Data = {
         },
         UI_STAT_Sigil_Weapon_Config = {
           ContentJP = "戦友の武器設定"
-        },
-        UI_STAT_Time = {
-          ContentJP = "戦闘時間"
-        },
-        UI_STORY_EX02_PROTECT_EVE_01 = {
-          ContentJP = "エイダを守る"
         }
       }
     end
   },
   {
-    MinKey = "UI_SUBMIT_10630",
-    MaxKey = "UI_SecPwd_ConfirmTurnoffButton",
+    MinKey = "UI_STAT_Time",
+    MaxKey = "UI_Season_Talent_Title",
     Loader = function()
       return {
+        UI_STAT_Time = {
+          ContentJP = "戦闘時間"
+        },
+        UI_STORY_EX02_PROTECT_EVE_01 = {
+          ContentJP = "エイダを守る"
+        },
         UI_SUBMIT_10630 = {
           ContentJP = "素材提出"
         },
@@ -85561,21 +85567,21 @@ local Data = {
         },
         UI_Season_Talent_Title = {
           ContentJP = "天賦を昇華"
-        },
-        UI_SecPwd_ConfirmSetButton = {
-          ContentJP = "有効化する"
-        },
-        UI_SecPwd_ConfirmTurnoffButton = {
-          ContentJP = "無効化する"
         }
       }
     end
   },
   {
-    MinKey = "UI_SecPwd_ForgetPwd",
-    MaxKey = "UI_SkinPreview_CharNotOwned",
+    MinKey = "UI_SecPwd_ConfirmSetButton",
+    MaxKey = "UI_SkinPreview_Accessory_Waist",
     Loader = function()
       return {
+        UI_SecPwd_ConfirmSetButton = {
+          ContentJP = "有効化する"
+        },
+        UI_SecPwd_ConfirmTurnoffButton = {
+          ContentJP = "無効化する"
+        },
         UI_SecPwd_ForgetPwd = {
           ContentJP = "パスワードをお忘れですか？"
         },
@@ -86083,19 +86089,19 @@ local Data = {
         },
         UI_SkinPreview_Accessory_Waist = {
           ContentJP = "ウエスト"
-        },
-        UI_SkinPreview_Accessory_Weapon = {ContentJP = "武器"},
-        UI_SkinPreview_CharNotOwned = {
-          ContentJP = "未所持キャラクター"
         }
       }
     end
   },
   {
-    MinKey = "UI_SkinPreview_Dye",
-    MaxKey = "UI_SoloTreasure_ExtraReward",
+    MinKey = "UI_SkinPreview_Accessory_Weapon",
+    MaxKey = "UI_SoloTreasure_EventProgress",
     Loader = function()
       return {
+        UI_SkinPreview_Accessory_Weapon = {ContentJP = "武器"},
+        UI_SkinPreview_CharNotOwned = {
+          ContentJP = "未所持キャラクター"
+        },
         UI_SkinPreview_Dye = {
           ContentJP = "染色プレビュー"
         },
@@ -86675,21 +86681,21 @@ local Data = {
         },
         UI_SoloTreasure_EventProgress = {
           ContentJP = "進行状況"
-        },
-        UI_SoloTreasure_EventShop = {
-          ContentJP = "文武得点報酬"
-        },
-        UI_SoloTreasure_ExtraReward = {
-          ContentJP = "追加獲得"
         }
       }
     end
   },
   {
-    MinKey = "UI_SoloTreasure_FinalProgress",
-    MaxKey = "UI_TELEPORTPOINT_NAME_104101_1",
+    MinKey = "UI_SoloTreasure_EventShop",
+    MaxKey = "UI_TELEPORTPOINT_NAME_102102_2",
     Loader = function()
       return {
+        UI_SoloTreasure_EventShop = {
+          ContentJP = "文武得点報酬"
+        },
+        UI_SoloTreasure_ExtraReward = {
+          ContentJP = "追加獲得"
+        },
         UI_SoloTreasure_FinalProgress = {
           ContentJP = "最終試合まで進行済み"
         },
@@ -87225,21 +87231,21 @@ local Data = {
         },
         UI_TELEPORTPOINT_NAME_102102_2 = {
           ContentJP = "ロンザ要塞‐模擬戦場"
-        },
-        UI_TELEPORTPOINT_NAME_102102_3 = {
-          ContentJP = "ロンザ要塞‐中央制御室"
-        },
-        UI_TELEPORTPOINT_NAME_104101_1 = {
-          ContentJP = "浮星の埠"
         }
       }
     end
   },
   {
-    MinKey = "UI_TELEPORTPOINT_NAME_104101_10",
-    MaxKey = "UI_TEMPLE_DES_81601",
+    MinKey = "UI_TELEPORTPOINT_NAME_102102_3",
+    MaxKey = "UI_TEMPLE_DES_81501",
     Loader = function()
       return {
+        UI_TELEPORTPOINT_NAME_102102_3 = {
+          ContentJP = "ロンザ要塞‐中央制御室"
+        },
+        UI_TELEPORTPOINT_NAME_104101_1 = {
+          ContentJP = "浮星の埠"
+        },
         UI_TELEPORTPOINT_NAME_104101_10 = {
           ContentJP = "潮騒の洞窟入り口"
         },
@@ -87801,21 +87807,21 @@ local Data = {
         },
         UI_TEMPLE_DES_81501 = {
           ContentJP = "回転トラップと同じ模様を持つ落下トラップは、最下段で自動的に消滅する。"
-        },
-        UI_TEMPLE_DES_81502 = {
-          ContentJP = "回転トラップと同じ模様を持つ落下トラップは、最下段で自動的に消滅する。"
-        },
-        UI_TEMPLE_DES_81601 = {
-          ContentJP = "敵に攻撃されるとポイントが減少。浄化装置の浄化剤を空にすると、敵の強力な強化効果を解除できる"
         }
       }
     end
   },
   {
-    MinKey = "UI_TEMPLE_DES_81602",
-    MaxKey = "UI_Theater_Start",
+    MinKey = "UI_TEMPLE_DES_81502",
+    MaxKey = "UI_Theater_PremiumReward",
     Loader = function()
       return {
+        UI_TEMPLE_DES_81502 = {
+          ContentJP = "回転トラップと同じ模様を持つ落下トラップは、最下段で自動的に消滅する。"
+        },
+        UI_TEMPLE_DES_81601 = {
+          ContentJP = "敵に攻撃されるとポイントが減少。浄化装置の浄化剤を空にすると、敵の強力な強化効果を解除できる"
+        },
         UI_TEMPLE_DES_81602 = {
           ContentJP = "敵に攻撃されるとポイントが減少。浄化装置の浄化剤を空にすると、敵の強力な強化効果を解除できる"
         },
@@ -88363,21 +88369,21 @@ local Data = {
         },
         UI_Theater_PremiumReward = {
           ContentJP = "上級報酬"
-        },
-        UI_Theater_Round = {
-          ContentJP = "今日第%sラウンド"
-        },
-        UI_Theater_Start = {
-          ContentJP = "%s後スタート"
         }
       }
     end
   },
   {
-    MinKey = "UI_Theater_Started",
-    MaxKey = "UI_WEAPON_DESC_10101",
+    MinKey = "UI_Theater_Round",
+    MaxKey = "UI_Voucher_Unavailable",
     Loader = function()
       return {
+        UI_Theater_Round = {
+          ContentJP = "今日第%sラウンド"
+        },
+        UI_Theater_Start = {
+          ContentJP = "%s後スタート"
+        },
         UI_Theater_Started = {ContentJP = "進行中"},
         UI_Theater_Waiting = {
           ContentJP = "まもなく始まります"
@@ -88919,21 +88925,21 @@ local Data = {
         },
         UI_Voucher_Unavailable = {
           ContentJP = "使用可能な割引券はありません"
-        },
-        UI_WALNUTDUNGEON_REFRESH_TOAST = {
-          ContentJP = "依頼が更新されました。いったん依頼を終了してから再挑戦してください"
-        },
-        UI_WEAPON_DESC_10101 = {
-          ContentJP = "ベレニカが愛用する武器。金の装飾が施された片手刀。刀身の黒い金属は一般流通している素材でないことは、誰の目から見ても明らかだ――パーガトリー島の村人が手に入れられるような代物とは思えない。"
         }
       }
     end
   },
   {
-    MinKey = "UI_WEAPON_DESC_10102",
-    MaxKey = "UI_WEAPON_NAME_AutoChess_1",
+    MinKey = "UI_WALNUTDUNGEON_REFRESH_TOAST",
+    MaxKey = "UI_WEAPON_NAME_310101",
     Loader = function()
       return {
+        UI_WALNUTDUNGEON_REFRESH_TOAST = {
+          ContentJP = "依頼が更新されました。いったん依頼を終了してから再挑戦してください"
+        },
+        UI_WEAPON_DESC_10101 = {
+          ContentJP = "ベレニカが愛用する武器。金の装飾が施された片手刀。刀身の黒い金属は一般流通している素材でないことは、誰の目から見ても明らかだ――パーガトリー島の村人が手に入れられるような代物とは思えない。"
+        },
         UI_WEAPON_DESC_10102 = {
           ContentJP = "思うがままの狂宴が、あなたの孤独を埋めてくれますように。"
         },
@@ -89501,21 +89507,21 @@ local Data = {
         },
         UI_WEAPON_NAME_310101 = {
           ContentJP = "ヘンゼル&グレーテル"
-        },
-        UI_WEAPON_NAME_530101 = {
-          ContentJP = "イカルス"
-        },
-        UI_WEAPON_NAME_AutoChess_1 = {
-          ContentJP = "生命のルーン石"
         }
       }
     end
   },
   {
-    MinKey = "UI_WEAPON_NAME_AutoChess_10",
-    MaxKey = "UI_WeaponCardLevel_Popup_PlayerEquiped",
+    MinKey = "UI_WEAPON_NAME_530101",
+    MaxKey = "UI_WeaponCardLevel_Popup_Normal",
     Loader = function()
       return {
+        UI_WEAPON_NAME_530101 = {
+          ContentJP = "イカルス"
+        },
+        UI_WEAPON_NAME_AutoChess_1 = {
+          ContentJP = "生命のルーン石"
+        },
         UI_WEAPON_NAME_AutoChess_10 = {
           ContentJP = "撃破のルーン石"
         },
@@ -90085,21 +90091,21 @@ local Data = {
         },
         UI_WeaponCardLevel_Popup_Normal = {
           ContentJP = "選択された製錬素材を消費して製錬を行いますか？"
-        },
-        UI_WeaponCardLevel_Popup_Overflow = {
-          ContentJP = "製錬レベルが上限より %s 超過します。消費した武器は返却されません。溶錬を続けますか？"
-        },
-        UI_WeaponCardLevel_Popup_PlayerEquiped = {
-          ContentJP = "この武器は装着中のため、製錬素材として消費できません"
         }
       }
     end
   },
   {
-    MinKey = "UI_WeaponCardLevel_Popup_UseGeneral",
-    MaxKey = "UI_Wiki_EntryUpdate",
+    MinKey = "UI_WeaponCardLevel_Popup_Overflow",
+    MaxKey = "UI_Wiki_Entrance",
     Loader = function()
       return {
+        UI_WeaponCardLevel_Popup_Overflow = {
+          ContentJP = "製錬レベルが上限より %s 超過します。消費した武器は返却されません。溶錬を続けますか？"
+        },
+        UI_WeaponCardLevel_Popup_PlayerEquiped = {
+          ContentJP = "この武器は装着中のため、製錬素材として消費できません"
+        },
         UI_WeaponCardLevel_Popup_UseGeneral = {
           ContentJP = "現在選択中の素材を消費して製錬しますか？\n （共通武器製錬アイテム*<highlight>%d</>を含む）"
         },
@@ -90673,21 +90679,21 @@ local Data = {
         },
         UI_Wiki_Entrance = {
           ContentJP = "「アトラシア事典」"
-        },
-        UI_Wiki_EntryUnlock = {
-          ContentJP = "新用語解放"
-        },
-        UI_Wiki_EntryUpdate = {
-          ContentJP = "用語更新"
         }
       }
     end
   },
   {
-    MinKey = "UI_Wiki_MainTab_All",
-    MaxKey = "VoiceDes090",
+    MinKey = "UI_Wiki_EntryUnlock",
+    MaxKey = "VoiceDes088",
     Loader = function()
       return {
+        UI_Wiki_EntryUnlock = {
+          ContentJP = "新用語解放"
+        },
+        UI_Wiki_EntryUpdate = {
+          ContentJP = "用語更新"
+        },
         UI_Wiki_MainTab_All = {ContentJP = "すべて"},
         UI_Wiki_MainTab_Character = {ContentJP = "人物"},
         UI_Wiki_MainTab_Civilization = {ContentJP = "文明"},
@@ -91175,21 +91181,21 @@ local Data = {
         },
         VoiceDes088 = {
           ContentJP = "休憩とは"
-        },
-        VoiceDes089 = {
-          ContentJP = "何をしているの？"
-        },
-        VoiceDes090 = {
-          ContentJP = "帝国軍第十三軍団"
         }
       }
     end
   },
   {
-    MinKey = "VoiceDes091",
-    MaxKey = "WikiText_20101402",
+    MinKey = "VoiceDes089",
+    MaxKey = "WikiText_20101305",
     Loader = function()
       return {
+        VoiceDes089 = {
+          ContentJP = "何をしているの？"
+        },
+        VoiceDes090 = {
+          ContentJP = "帝国軍第十三軍団"
+        },
         VoiceDes091 = {
           ContentJP = "帝国について"
         },
@@ -91739,21 +91745,21 @@ local Data = {
         },
         WikiText_20101305 = {
           ContentJP = "数ヶ月前、アヴァールはアルカノ山に迷い込み、薬物の影響で数日間、「悪魔」アモンとして振る舞っていた。\nやがて正気を取り戻した彼は、触媒の秘密を突き止め、アルカノ山から脱出した。\nロンザ要塞の戦いで死の間際、彼はその秘密を{nickname2}に託した。"
-        },
-        WikiText_20101401 = {
-          ContentJP = "アンソニー・フルヴィス――ヒュペリア第十三軍団の大佐にして、「ロンザ特別作戦」の総司令官。\nヒュペリアの貴族家系に生まれ、元老院の爵位を足掛かりに軍団上層部へと登りつめた人物。しかし、実戦経験や指揮能力には乏しく、傲慢かつ自己中心的な性格で、作戦においてもしばしば部下の安否を顧みない無謀な判断を下す。"
-        },
-        WikiText_20101402 = {
-          ContentJP = "ソラの民の中でも特に偏見的な思想を持つ過激派。カロンに対して強い憎悪と敵意を抱いており、皇帝ジュリアスの即位初期における懐柔政策を「愚策」と断じている。また、カロン族であるシビル軍団長に対しても、表には出さぬものの激しい軽蔑と不満を抱いており、密かにその座を奪うことを狙っている。\nロンザ特別作戦においては、作戦の機密情報を意図的にフォーセイクン同盟へと漏洩し、その罪をカロンの軍人アヴァールに擦りつけるための偽証を準備。これにより帝国上層部に「裏切り者はカロンにこそ多い」と印象づけ、軍内部での大規模な粛清を引き起こそうと画策していた。"
         }
       }
     end
   },
   {
-    MinKey = "WikiText_20101403",
-    MaxKey = "WikiText_40500801",
+    MinKey = "WikiText_20101401",
+    MaxKey = "WikiText_40500601",
     Loader = function()
       return {
+        WikiText_20101401 = {
+          ContentJP = "アンソニー・フルヴィス――ヒュペリア第十三軍団の大佐にして、「ロンザ特別作戦」の総司令官。\nヒュペリアの貴族家系に生まれ、元老院の爵位を足掛かりに軍団上層部へと登りつめた人物。しかし、実戦経験や指揮能力には乏しく、傲慢かつ自己中心的な性格で、作戦においてもしばしば部下の安否を顧みない無謀な判断を下す。"
+        },
+        WikiText_20101402 = {
+          ContentJP = "ソラの民の中でも特に偏見的な思想を持つ過激派。カロンに対して強い憎悪と敵意を抱いており、皇帝ジュリアスの即位初期における懐柔政策を「愚策」と断じている。また、カロン族であるシビル軍団長に対しても、表には出さぬものの激しい軽蔑と不満を抱いており、密かにその座を奪うことを狙っている。\nロンザ特別作戦においては、作戦の機密情報を意図的にフォーセイクン同盟へと漏洩し、その罪をカロンの軍人アヴァールに擦りつけるための偽証を準備。これにより帝国上層部に「裏切り者はカロンにこそ多い」と印象づけ、軍内部での大規模な粛清を引き起こそうと画策していた。"
+        },
         WikiText_20101403 = {
           ContentJP = "フルヴィスは完全な触媒を手に入れるため、ひとりでアルカノ山へ潜入した。\n彼の部下はアルカノ山付近に駐屯しており、山の奥深くまでは入っていない。"
         },
@@ -92347,21 +92353,21 @@ local Data = {
         },
         WikiText_40500601 = {
           ContentJP = "アイスレイク城に伝わる伝統祭事で、その起源はヒュペリア建国初期にまでさかのぼるとされている。現在のアイスレイク城では、祭りの夜になると人々は仮面をつけ、衣装に身を包み、無数の灯火が輝くガレア劇場に集い、舞台を観賞し、夜明けまで歌い踊って楽しむ。\n厳格な秩序が支配するこの都市において、この日は唯一、身分や種族を忘れ、誰もが心のままに自分を解き放てる時間。だからこそ――都市の気風とは相容れぬこの銀燭祭りが、今なお受け継がれているのかもしれない。"
-        },
-        WikiText_40500701 = {
-          ContentJP = "華胥で対外交易に従事する商人の総称。星織人（ほしおりびと）の当初の理想は、星座のように大陸に点在する孤立した地点をつなぎ合わせることにあり、名の由来となった。\n 星織人は遠洋航海と対外交易に長け、星宿を読んで方角を定める秘伝を掌握し、最も苛烈な航海も成し遂げれる。アトラシア大陸の最も辺鄙な隅々にも彼らの足跡がある。"
-        },
-        WikiText_40500801 = {
-          ContentJP = "華胥におけるカロン族の呼称。\n ヒュペリアとは逆に、華胥の人々はカロン族を国家を護る瑞兆の種族と捉え、龍の民は崇敬の対象となっている。"
         }
       }
     end
   },
   {
-    MinKey = "WikiText_40500901",
-    MaxKey = "voice_ch_char_Baiheng_vo_topic_03_2",
+    MinKey = "WikiText_40500701",
+    MaxKey = "voice_ch_char_Baiheng_vo_topic_02_2",
     Loader = function()
       return {
+        WikiText_40500701 = {
+          ContentJP = "華胥で対外交易に従事する商人の総称。星織人（ほしおりびと）の当初の理想は、星座のように大陸に点在する孤立した地点をつなぎ合わせることにあり、名の由来となった。\n 星織人は遠洋航海と対外交易に長け、星宿を読んで方角を定める秘伝を掌握し、最も苛烈な航海も成し遂げれる。アトラシア大陸の最も辺鄙な隅々にも彼らの足跡がある。"
+        },
+        WikiText_40500801 = {
+          ContentJP = "華胥におけるカロン族の呼称。\n ヒュペリアとは逆に、華胥の人々はカロン族を国家を護る瑞兆の種族と捉え、龍の民は崇敬の対象となっている。"
+        },
         WikiText_40500901 = {
           ContentJP = "大風九章の戒律を記す巨大な石碑。華胥各地の目立つ場所に設けられ、人々への戒めとする。"
         },
@@ -92953,21 +92959,21 @@ local Data = {
         },
         voice_ch_char_Baiheng_vo_topic_02_2 = {
           ContentJP = "おっしゃる通り、私は……かつて重い病を患い、生死の境をさまよったことがございます。もし再びあの試練を迎えることになったとして、果たして同じ選択を貫けるのか――正直、自信はありません。"
-        },
-        voice_ch_char_Baiheng_vo_topic_03_1 = {
-          ContentJP = "病を癒し、命を救う場所でございます。"
-        },
-        voice_ch_char_Baiheng_vo_topic_03_2 = {
-          ContentJP = "枯栄閣の使命は、それに尽きます。強いて挙げるとすれば……枯栄閣で修行を積む医師たちは、杏の木を一本手植えする習わしがございます。しかし、時の移ろいとともに雨風に晒され、今も残る木は半数にさえ及ばぬありさまです。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Baiheng_vo_topic_03_3",
-    MaxKey = "voice_ch_char_Feina_vo_companio_03",
+    MinKey = "voice_ch_char_Baiheng_vo_topic_03_1",
+    MaxKey = "voice_ch_char_Feina_vo_companio_01",
     Loader = function()
       return {
+        voice_ch_char_Baiheng_vo_topic_03_1 = {
+          ContentJP = "病を癒し、命を救う場所でございます。"
+        },
+        voice_ch_char_Baiheng_vo_topic_03_2 = {
+          ContentJP = "枯栄閣の使命は、それに尽きます。強いて挙げるとすれば……枯栄閣で修行を積む医師たちは、杏の木を一本手植えする習わしがございます。しかし、時の移ろいとともに雨風に晒され、今も残る木は半数にさえ及ばぬありさまです。"
+        },
         voice_ch_char_Baiheng_vo_topic_03_3 = {
           ContentJP = "長い眠りから覚めた後、私も記憶を便りに自分の杏の木を探しに行ったことがございます。残念ながら、その木はすでに枯れ果て、花どころか新芽のひとつもつけておりませんでした。今年の春は例年より暖かかったのですがね……"
         },
@@ -93559,21 +93565,21 @@ local Data = {
         },
         voice_ch_char_Feina_vo_companio_01 = {
           ContentJP = "約束して。もう絶対に、絶対に絶対に……悪い呪い師がたくさんいる危険な場所には行かないで。いい？"
-        },
-        voice_ch_char_Feina_vo_companio_02 = {
-          ContentJP = "それは……何？ハムスターのお姉さんが飼っている妖精？不思議……きっとお姉さんを乗せて、どんなお城の壁でも飛び越えてしまうのね？"
-        },
-        voice_ch_char_Feina_vo_companio_03 = {
-          ContentJP = "ライオンのお姉さんは大剣の中に眠っている女神様を呼び覚ましたいのね？多分だけど、呪文をいっぱい唱えないといけないのかも。例えばーー「この聖剣サマエルを覚醒させし者は、エリュシオンの王となるであろう！」とか！"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Feina_vo_companio_04",
-    MaxKey = "voice_ch_char_Kajia_vo_victory",
+    MinKey = "voice_ch_char_Feina_vo_companio_02",
+    MaxKey = "voice_ch_char_Kajia_vo_topic_04_4",
     Loader = function()
       return {
+        voice_ch_char_Feina_vo_companio_02 = {
+          ContentJP = "それは……何？ハムスターのお姉さんが飼っている妖精？不思議……きっとお姉さんを乗せて、どんなお城の壁でも飛び越えてしまうのね？"
+        },
+        voice_ch_char_Feina_vo_companio_03 = {
+          ContentJP = "ライオンのお姉さんは大剣の中に眠っている女神様を呼び覚ましたいのね？多分だけど、呪文をいっぱい唱えないといけないのかも。例えばーー「この聖剣サマエルを覚醒させし者は、エリュシオンの王となるであろう！」とか！"
+        },
         voice_ch_char_Feina_vo_companio_04 = {
           ContentJP = "南の国から来たタツノオトシゴのお兄さん。どこかで会ったことある気が……あっ、思い出した！ずっとずっと昔、お父さんがお家にあなたの肖像画を飾っていたわ！"
         },
@@ -94167,21 +94173,21 @@ local Data = {
         },
         voice_ch_char_Kajia_vo_topic_04_4 = {
           ContentJP = "別に。なんであんたが謝るの？あんたのせいじゃないでしょ。あのババアは、自分が信じたものに裏切られただけ。技術で世界は変えられる、人の善意は悪意に勝てる……ねぇ、馬鹿みたいだと思わない？"
-        },
-        voice_ch_char_Kajia_vo_topic_04_5 = {
-          ContentJP = "私？そうねぇ……派手に一発吹き飛ばせば、面倒なことってだいたい単純になる。そこだけは信じてる♪"
-        },
-        voice_ch_char_Kajia_vo_victory = {
-          ContentJP = "もう終わり？やっと楽しくなってきたところなのに。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Kajia_vo_welcome",
-    MaxKey = "voice_ch_char_Maer_vo_companio_03",
+    MinKey = "voice_ch_char_Kajia_vo_topic_04_5",
+    MaxKey = "voice_ch_char_Maer_vo_companio_01",
     Loader = function()
       return {
+        voice_ch_char_Kajia_vo_topic_04_5 = {
+          ContentJP = "私？そうねぇ……派手に一発吹き飛ばせば、面倒なことってだいたい単純になる。そこだけは信じてる♪"
+        },
+        voice_ch_char_Kajia_vo_victory = {
+          ContentJP = "もう終わり？やっと楽しくなってきたところなのに。"
+        },
         voice_ch_char_Kajia_vo_welcome = {
           ContentJP = "おかえり、私の親愛なる共犯者さん！ねぇ、こんな素敵な日はさぁ……ド派手な「花火」でも打ち上げて、景気よくいかない？"
         },
@@ -94775,21 +94781,21 @@ local Data = {
         },
         voice_ch_char_Maer_vo_companio_01 = {
           ContentJP = "この生地、この紋章、この革！ヒルダお姉さま、もしやあなたはマジの神様なのでしょうか！？このような「イケナイモノ」を「適切に処理」するご用向きの際は、ぜひとも私をお呼びくださいませ！安心安全きれいさっぱり処理することをお約束しますので！"
-        },
-        voice_ch_char_Maer_vo_companio_02 = {
-          ContentJP = "フィーナちゃん、おひさ～！んっ？『雪ネコ冒険者と茶トラ探偵』の続きを聞きたいって？オーケー、椅子を持ってくるから待ってて！座ってゆっくりとお話して進ぜよう！"
-        },
-        voice_ch_char_Maer_vo_companio_03 = {
-          ContentJP = "典獄様、私は根っからの善良な市民でございます！空腹を満たすべくゴミ箱から少～しばかし食べ残しなどをちょうだいしているだけで、盗んだり奪ったりはしておりません！いくら仕事熱心な典獄様でも、ゴミ箱は管轄外だと思いますです、はい。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Maer_vo_companio_04",
-    MaxKey = "voice_ch_char_Shuimu_vo_be_hit_r01",
+    MinKey = "voice_ch_char_Maer_vo_companio_02",
+    MaxKey = "voice_ch_char_Shuimu_vo_be_hit_heavy_r01",
     Loader = function()
       return {
+        voice_ch_char_Maer_vo_companio_02 = {
+          ContentJP = "フィーナちゃん、おひさ～！んっ？『雪ネコ冒険者と茶トラ探偵』の続きを聞きたいって？オーケー、椅子を持ってくるから待ってて！座ってゆっくりとお話して進ぜよう！"
+        },
+        voice_ch_char_Maer_vo_companio_03 = {
+          ContentJP = "典獄様、私は根っからの善良な市民でございます！空腹を満たすべくゴミ箱から少～しばかし食べ残しなどをちょうだいしているだけで、盗んだり奪ったりはしておりません！いくら仕事熱心な典獄様でも、ゴミ箱は管轄外だと思いますです、はい。"
+        },
         voice_ch_char_Maer_vo_companio_04 = {
           ContentJP = "リーンさんの暮らしぶりってすごく……大変そう。私と一緒にゴミ拾いしよっか？少しは生活に余裕が出るかもだよ？"
         },
@@ -95379,21 +95385,21 @@ local Data = {
         },
         voice_ch_char_Shuimu_vo_be_hit_heavy_r01 = {
           ContentJP = "酷いことしないで。"
-        },
-        voice_ch_char_Shuimu_vo_be_hit_heavy_r02 = {
-          ContentJP = "なんて冷たい人なの！"
-        },
-        voice_ch_char_Shuimu_vo_be_hit_r01 = {
-          ContentJP = "うっ……！"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Shuimu_vo_be_hit_r02",
-    MaxKey = "voice_ch_char_Tuosi_vo_idle",
+    MinKey = "voice_ch_char_Shuimu_vo_be_hit_heavy_r02",
+    MaxKey = "voice_ch_char_Tuosi_vo_fail",
     Loader = function()
       return {
+        voice_ch_char_Shuimu_vo_be_hit_heavy_r02 = {
+          ContentJP = "なんて冷たい人なの！"
+        },
+        voice_ch_char_Shuimu_vo_be_hit_r01 = {
+          ContentJP = "うっ……！"
+        },
         voice_ch_char_Shuimu_vo_be_hit_r02 = {
           ContentJP = "痛っ……！"
         },
@@ -95985,21 +95991,21 @@ local Data = {
         },
         voice_ch_char_Tuosi_vo_fail = {
           ContentJP = "悲劇は勇者の苦痛である。"
-        },
-        voice_ch_char_Tuosi_vo_gain = {
-          ContentJP = "最も夜が深まる刻に会おう。この病に蝕まれた醜い顔が、君を怯えさせぬように。"
-        },
-        voice_ch_char_Tuosi_vo_idle = {
-          ContentJP = "静かに……あとちょっとで役に入れそうだから。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Tuosi_vo_lvup",
-    MaxKey = "voice_ch_char_Yuming_vo_topic_01_2",
+    MinKey = "voice_ch_char_Tuosi_vo_gain",
+    MaxKey = "voice_ch_char_Yuming_vo_skill02_r03",
     Loader = function()
       return {
+        voice_ch_char_Tuosi_vo_gain = {
+          ContentJP = "最も夜が深まる刻に会おう。この病に蝕まれた醜い顔が、君を怯えさせぬように。"
+        },
+        voice_ch_char_Tuosi_vo_idle = {
+          ContentJP = "静かに……あとちょっとで役に入れそうだから。"
+        },
         voice_ch_char_Tuosi_vo_lvup = {
           ContentJP = "昔も、こんなふうにリハーサルを繰り返していたものだ。"
         },
@@ -96589,21 +96595,21 @@ local Data = {
         },
         voice_ch_char_Yuming_vo_skill02_r03 = {
           ContentJP = "白刃に我が身を託す。"
-        },
-        voice_ch_char_Yuming_vo_topic_01_1 = {
-          ContentJP = "……物売りの星織人に尋ねるか、本で調べた方がいい。俺に聞くよりもずっと早いと思うが。"
-        },
-        voice_ch_char_Yuming_vo_topic_01_2 = {
-          ContentJP = "……日がな一日を忙しなく生きてきた。そんな人間の目にするモノなど限られている。本当に興味があるのならば他人の言葉よりも自身の目で確かめるべきだ。"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Yuming_vo_topic_02_1",
+    MinKey = "voice_ch_char_Yuming_vo_topic_01_1",
     MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
     Loader = function()
       return {
+        voice_ch_char_Yuming_vo_topic_01_1 = {
+          ContentJP = "……物売りの星織人に尋ねるか、本で調べた方がいい。俺に聞くよりもずっと早いと思うが。"
+        },
+        voice_ch_char_Yuming_vo_topic_01_2 = {
+          ContentJP = "……日がな一日を忙しなく生きてきた。そんな人間の目にするモノなど限られている。本当に興味があるのならば他人の言葉よりも自身の目で確かめるべきだ。"
+        },
         voice_ch_char_Yuming_vo_topic_02_1 = {
           ContentJP = "華胥に定められた絶対的な法が『大風九章』なのだが、仮に背くような者が現れたとしたら、当然ながら収拾を図る者も必要だろう？"
         },

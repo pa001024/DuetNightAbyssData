@@ -115,6 +115,7 @@ function BP_LevelLoader_C:ReceiveBeginPlay()
   self.StreamLevelLoadFlag = false
   local platformName = UGameplayStatics.GetPlatformName()
   self.UseDungeonLevelBounds = _G.UseDungeonLevelBounds or "Android" == platformName or "IOS" == platformName
+  self:InitRiftMobileEnvironmentPresets()
   coroutine.resume(coroutine.create(self.PreloadLevels), self)
   EventManager:AddEvent(EventID.ElevatorMechanismCompleteNotify, self, self.OnElevatorMechanismCompleteNotify)
   local GameInstance = UE4.UGameplayStatics.GetGameInstance(self)
@@ -125,6 +126,7 @@ function BP_LevelLoader_C:ReceiveBeginPlay()
 end
 
 function BP_LevelLoader_C:ReceiveEndPlay(reason)
+  self:ReleaseRiftMobileEnvironmentPresets()
   if EMLuaConst and self.UseCCDOldValue ~= nil then
     EMLuaConst.UseCCDInPC = self.UseCCDOldValue
   end
@@ -389,7 +391,74 @@ function BP_LevelLoader_C:OnPostAttachNavMeshDataChunk_Lua(InLevel)
   self.StreamLevelLoadFlag = false
 end
 
+function BP_LevelLoader_C:InitRiftMobileEnvironmentPresets()
+  if self.IsPC then
+    return
+  end
+  local DungeonInfo = DataMgr.Dungeon[GWorld.GameInstance:GetCurrentDungeonId()]
+  if not DungeonInfo or DungeonInfo.DungeonType ~= CommonConst.DungeonType.Rift then
+    return
+  end
+  local Success = false
+  Success, self.RiftMobileLightingScenario = UE4.ULevelStreamingDynamic.LoadLevelInstance(self, "/Game/Maps/Levels/Season/Season01/Season01_LightingScenario", FVector(0, 0, 0), FRotator(0, 0, 0), Success, "Season01_LightingScenario")
+  local PresetRoot = "/Game/Asset/Scene/EN000_Special/Data/Season01/"
+  local PresetNames = {
+    DA_Season01 = "DA_Season01_Mobile",
+    DA_Seson01_02 = "DA_Seson01_02_Mobile"
+  }
+  self.RiftMobileEnvironmentPresets = {}
+  for DefaultName, MobileName in pairs(PresetNames) do
+    local MobilePreset = LoadObject(PresetRoot .. MobileName .. "." .. MobileName)
+    if IsValid(MobilePreset) then
+      AddToRoot(MobilePreset)
+      self.RiftMobileEnvironmentPresets[DefaultName] = MobilePreset
+    end
+  end
+  self.EnvirSystemActorClass = LoadClass("/Game/Asset/Scene/common/EnvirSystem/EnvirSystemActor.EnvirSystemActor")
+  if IsValid(self.EnvirSystemActorClass) then
+    AddToRoot(self.EnvirSystemActorClass)
+  end
+end
+
+function BP_LevelLoader_C:ReleaseRiftMobileEnvironmentPresets()
+  if self.RiftMobileEnvironmentPresets then
+    for _, MobilePreset in pairs(self.RiftMobileEnvironmentPresets) do
+      if IsValid(MobilePreset) then
+        RemoveFromRoot(MobilePreset)
+      end
+    end
+    self.RiftMobileEnvironmentPresets = nil
+  end
+  if IsValid(self.EnvirSystemActorClass) then
+    RemoveFromRoot(self.EnvirSystemActorClass)
+  end
+  self.EnvirSystemActorClass = nil
+end
+
+function BP_LevelLoader_C:ApplyRiftMobileEnvironmentPreset(LevelId)
+  if not self.RiftMobileEnvironmentPresets or not IsValid(self.EnvirSystemActorClass) then
+    return
+  end
+  local StreamingLevel = self.ID2ArtStreamingLevel[tostring(LevelId)]
+  local ArtLevel = StreamingLevel and StreamingLevel:GetLoadedLevel()
+  if not ArtLevel then
+    return
+  end
+  local Actors = TArray(AActor)
+  URuntimeCommonFunctionLibrary.GetLevelActors(ArtLevel, Actors)
+  for _, Actor in pairs(Actors:ToTable()) do
+    if IsValid(Actor) and Actor:IsA(self.EnvirSystemActorClass) and IsValid(Actor.DefaultPreset) then
+      local DefaultName = Actor.DefaultPreset:GetName()
+      local MobilePreset = self.RiftMobileEnvironmentPresets[DefaultName]
+      if IsValid(MobilePreset) then
+        Actor.DefaultPreset = MobilePreset
+      end
+    end
+  end
+end
+
 function BP_LevelLoader_C:OnArtLevelLoaded(loadedID)
+  self:ApplyRiftMobileEnvironmentPreset(loadedID)
   DebugPrint("zzzzzz", "OnArtLevelLoaded")
   PrintTable(self.ArtLevelLoaded:ToTable())
   if self.ID2ArtStreamingLevel[loadedID]:GetLoadedLevel() ~= nil and not self:GetLevelLoaded(loadedID) then

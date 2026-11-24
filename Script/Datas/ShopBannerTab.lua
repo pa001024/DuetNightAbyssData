@@ -2581,11 +2581,11 @@ return ReadOnly("ShopBannerTab", {
     Id = 807,
     InterfaceJumpId = 173,
     InterfaceJumpText = "UI_Banner_Get_18_2",
-    MarkText = "UI_Banner_Tab_NewSkinShort",
+    MarkText = "UI_Banner_Tab_ReNew",
     ShortTabSequence = 2,
     ShowRemainTime = true,
     StartTime = LocalTimeProxy(1797886800),
-    Text1 = "UI_Skin_Name_150201"
+    Text1 = "UI_BannerName_1401S"
   },
   [808] = {
     BannerIcon = "Texture2D'/Game/UI/Texture/Dynamic/Image/Shop/T_Shop_Recommend_S_0030.T_Shop_Recommend_S_0030'",
@@ -2603,7 +2603,7 @@ return ReadOnly("ShopBannerTab", {
     ShortTabSequence = 3,
     ShowRemainTime = true,
     StartTime = LocalTimeProxy(1796004000),
-    Text1 = "RESOURCE_NAME_1003203",
+    Text1 = "DailyPack_Name_1",
     Text2 = "UI_DailyPack_RuleDes_12",
     Text2EntryText = "UI_DailyPack_Rule"
   },

@@ -501,17 +501,8 @@ end
 local function FormatAffixAttrRangeValue(Entry, AttrConfig, MinValue, MaxValue, bAdaptivePrecision)
   local MinDisplayValue, bMinPercent = ConvertAffixAttrDisplayValue(Entry, AttrConfig, MinValue)
   local MaxDisplayValue, bMaxPercent = ConvertAffixAttrDisplayValue(Entry, AttrConfig, MaxValue)
-  
-  local function FormatUnsigned(DisplayValue)
-    local ValueText = FormatAffixRoundedNumber(math.abs(DisplayValue))
-    if bMinPercent then
-      local Percent = CommonConst.SystemLanguage == CommonConst.SystemLanguages.FR and " %" or "%"
-      ValueText = ValueText .. Percent
-    end
-    return ValueText
-  end
-  
-  local MinText, MaxText = FormatUnsigned(MinDisplayValue), FormatUnsigned(MaxDisplayValue)
+  local MinText = FormatAffixRoundedNumber(math.abs(MinDisplayValue))
+  local MaxText = FormatAffixRoundedNumber(math.abs(MaxDisplayValue))
   if bAdaptivePrecision and bMinPercent and bMaxPercent and MinText == MaxText then
     local FineMin, FineMax
     if MinDisplayValue == MaxDisplayValue then
@@ -524,23 +515,16 @@ local function FormatAffixAttrRangeValue(Entry, AttrConfig, MinValue, MaxValue, 
       FineMin = math.floor(MinDisplayValue * 20 + 1.0E-8) / 20
       FineMax = math.ceil(MaxDisplayValue * 20 - 1.0E-8) / 20
     end
-    
-    local function FormatFine(DisplayValue)
-      local ValueText = FormatAffixFineNumber(math.abs(DisplayValue))
-      local Percent = CommonConst.SystemLanguage == CommonConst.SystemLanguages.FR and " %" or "%"
-      return ValueText .. Percent
-    end
-    
-    MinText, MaxText = FormatFine(FineMin), FormatFine(FineMax)
+    MinText = FormatAffixFineNumber(math.abs(FineMin))
+    MaxText = FormatAffixFineNumber(math.abs(FineMax))
     MinDisplayValue, MaxDisplayValue = FineMin, FineMax
   end
-  local MinNumber, MinUnit = string.match(MinText, "^(.*)(%%)$")
-  local MaxNumber, MaxUnit = string.match(MaxText, "^(.*)(%%)$")
-  if MinNumber and MaxNumber and MinUnit == MaxUnit then
-    MinText, MaxText = MinNumber, MaxNumber
+  local bFrench = CommonConst.SystemLanguage == CommonConst.SystemLanguages.FR
+  local Unit = ""
+  if bMinPercent and bMaxPercent then
+    Unit = bFrench and " %" or "%"
   end
-  local Unit = MinUnit and MaxUnit and MinUnit == MaxUnit and MinUnit or ""
-  local RangeSeparator = "~"
+  local RangeSeparator = bFrench and " ~ " or "~"
   if MinDisplayValue >= 0 and MaxDisplayValue >= 0 then
     return "+[" .. MinText .. RangeSeparator .. MaxText .. "]" .. Unit
   end

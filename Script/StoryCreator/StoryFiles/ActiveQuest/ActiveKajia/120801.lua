@@ -107,7 +107,7 @@ return {
       key = "17889439470959163695",
       type = "StoryNode",
       name = "前往赌场",
-      pos = {x = 1031.6034806267003, y = 203.5548835595276},
+      pos = {x = 1031.6034806267003, y = 177.3048835595276},
       propsData = {
         QuestId = 12080101,
         QuestDescriptionComment = "前往赌场接取任务",
@@ -240,7 +240,7 @@ return {
             key = "17894705419295739622",
             type = "TalkNode",
             name = "对话节点",
-            pos = {x = 1926.0085124364368, y = 207.88409696025835},
+            pos = {x = 1922.0085124364368, y = 209.88409696025835},
             propsData = {
               IsNpcNode = false,
               FirstDialogueId = 12080000,
@@ -872,6 +872,12 @@ return {
             startPort = "Out",
             endQuest = "17897013466631720874",
             endPort = "Fail"
+          },
+          {
+            startQuest = "17897013466621720868",
+            startPort = "QuestStart",
+            endQuest = "17954167804323462165",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -992,6 +998,22 @@ return {
               bForceAsyncLoading = false,
               IsWhite = false
             }
+          },
+          ["17954167804323462165"] = {
+            key = "17954167804323462165",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 1110, y = 28},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/1_4/0166_story_danger",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106301, 106001},
+              bStoreToServer = true
+            }
           }
         },
         commentData = {}
@@ -1002,7 +1024,7 @@ return {
       key = "17897260106138602097",
       type = "StoryNode",
       name = "拯救卡诺",
-      pos = {x = 2245.2682603380567, y = 108.39722368255865},
+      pos = {x = 2245.2682603380567, y = 109.89722368255865},
       propsData = {
         QuestId = 12080105,
         QuestDescriptionComment = "",
@@ -1300,6 +1322,22 @@ return {
               RevertToDefaultWeather = false,
               ForceWeatherType = -1
             }
+          },
+          ["17954176240398649271"] = {
+            key = "17954176240398649271",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 1124, y = -214},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/1_4/0166_story_danger",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106001},
+              bStoreToServer = true
+            }
           }
         },
         commentData = {}
@@ -1310,7 +1348,7 @@ return {
       key = "178997176908312449",
       type = "StoryNode",
       name = "哈洛吉精英战斗",
-      pos = {x = 2649.202925412471, y = 76.20563119149455},
+      pos = {x = 2649.202925412471, y = 73.76813119149455},
       propsData = {
         QuestId = 12080106,
         QuestDescriptionComment = "",
@@ -1383,12 +1421,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "17899732310361741518",
-            startPort = "Success",
-            endQuest = "17899755686476918515",
-            endPort = "In"
-          },
-          {
             startQuest = "17899755686476918515",
             startPort = "Out",
             endQuest = "178997176908312453",
@@ -1411,6 +1443,18 @@ return {
             startPort = "Out",
             endQuest = "178997176908312456",
             endPort = "Fail"
+          },
+          {
+            startQuest = "17899732310361741518",
+            startPort = "Success",
+            endQuest = "179541778693912105755",
+            endPort = "In"
+          },
+          {
+            startQuest = "179541778693912105755",
+            startPort = "Out",
+            endQuest = "17899755686476918515",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -1425,7 +1469,7 @@ return {
             key = "178997176908312453",
             type = "QuestSuccessNode",
             name = "QuestSuccess",
-            pos = {x = 3036.6666666666665, y = 217.91666666666666},
+            pos = {x = 3374.6666666666665, y = 175.91666666666666},
             propsData = {
               ModeType = 1,
               Id = 106101,
@@ -1521,7 +1565,7 @@ return {
             key = "17899755686476918515",
             type = "TalkNode",
             name = "SQ_Task_12082100",
-            pos = {x = 2695.201989759914, y = 228.50416437109854},
+            pos = {x = 2979.201989759914, y = 190.50416437109854},
             propsData = {
               IsNpcNode = false,
               bUseFlowAssetActors = true,
@@ -1580,6 +1624,33 @@ return {
               StopTimeElapse = false,
               RevertToDefaultWeather = false,
               ForceWeatherType = -1
+            }
+          },
+          ["179541772354210377516"] = {
+            key = "179541772354210377516",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 1010, y = -94},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/1_4/0168_boss_haluoji",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106001},
+              bStoreToServer = true
+            }
+          },
+          ["179541778693912105755"] = {
+            key = "179541778693912105755",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 2586, y = 144},
+            propsData = {
+              SoundStateType = 3,
+              SoundPriority = 0,
+              SoundType = 0
             }
           }
         },
@@ -1676,6 +1747,12 @@ return {
             startPort = "Out",
             endQuest = "178997576653710369635",
             endPort = "Fail"
+          },
+          {
+            startQuest = "178997576653710369629",
+            startPort = "QuestStart",
+            endQuest = "179541790601215561753",
+            endPort = "In"
           }
         },
         nodeData = {
@@ -1793,6 +1870,22 @@ return {
               StartIndex = 9,
               IsWhite = false
             }
+          },
+          ["179541790601215561753"] = {
+            key = "179541790601215561753",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 2128, y = 128},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/1_4/0166_story_danger",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {106101},
+              bStoreToServer = true
+            }
           }
         },
         commentData = {}
@@ -1889,7 +1982,7 @@ return {
       key = "17949862827963654",
       type = "StoryNode",
       name = "任务节点",
-      pos = {x = 1782.3675306152563, y = -81.1830997156881},
+      pos = {x = 1782.3675306152563, y = -82.1205997156881},
       propsData = {
         QuestId = 12080108,
         QuestDescriptionComment = "",
@@ -1928,7 +2021,19 @@ return {
             endPort = "In"
           },
           {
+            startQuest = "17949862827963655",
+            startPort = "QuestStart",
+            endQuest = "17954157077281938",
+            endPort = "In"
+          },
+          {
             startQuest = "17949865589796284",
+            startPort = "Out",
+            endQuest = "17954174258396920467",
+            endPort = "In"
+          },
+          {
+            startQuest = "17954174258396920467",
             startPort = "Out",
             endQuest = "17949862827963658",
             endPort = "Success"
@@ -2012,6 +2117,33 @@ return {
               NormalOptions = {},
               OverrideFailBlend = false
             }
+          },
+          ["17954157077281938"] = {
+            key = "17954157077281938",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 1131.625, y = 81},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/mute",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {103201},
+              bStoreToServer = true
+            }
+          },
+          ["17954174258396920467"] = {
+            key = "17954174258396920467",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 2080.125, y = 208.42857142857142},
+            propsData = {
+              SoundStateType = 3,
+              SoundPriority = 0,
+              SoundType = 0
+            }
           }
         },
         commentData = {}
@@ -2061,7 +2193,19 @@ return {
             endPort = "In"
           },
           {
+            startQuest = "17949871405593460713",
+            startPort = "QuestStart",
+            endQuest = "17954171577385191535",
+            endPort = "In"
+          },
+          {
             startQuest = "17949904514573467929",
+            startPort = "Out",
+            endQuest = "17954173851915192423",
+            endPort = "In"
+          },
+          {
+            startQuest = "17954173851915192423",
             startPort = "Out",
             endQuest = "17949871405593460714",
             endPort = "Success"
@@ -2144,6 +2288,33 @@ return {
               bForceWaitNavLoaded = false,
               NormalOptions = {},
               OverrideFailBlend = false
+            }
+          },
+          ["17954171577385191535"] = {
+            key = "17954171577385191535",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 1286, y = 118},
+            propsData = {
+              SoundStateType = 0,
+              SoundPriority = 0,
+              SoundType = 0,
+              SoundPath = "event:/bgm/mute",
+              ParamKey = "",
+              ParamValue = 0,
+              RelatedRegionId = {103201},
+              bStoreToServer = true
+            }
+          },
+          ["17954173851915192423"] = {
+            key = "17954173851915192423",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 2094, y = 286},
+            propsData = {
+              SoundStateType = 3,
+              SoundPriority = 0,
+              SoundType = 0
             }
           }
         },

@@ -2725,10 +2725,20 @@ function M:OpenRankRewardPreview(Owner)
     return
   end
   local ShortTextParams = self:GetRankRewardDescParams()
+  local RewardTime = self:GetRankRewardTime()
+  local PeriodEndedText
+  if not RewardTime then
+    local TextKey = "UI_Rift_RankRewardPeriodEnded"
+    PeriodEndedText = GText(TextKey)
+    if PeriodEndedText == TextKey then
+      PeriodEndedText = GText("UI_GuildBoss_PeriodEnded_2")
+    end
+  end
   local PopupParams = {
     ShortTextParams = ShortTextParams,
     RewardItems = self:BuildRankRewardItems(),
-    EndTime = self:GetRankRewardTime(),
+    EndTime = RewardTime,
+    PeriodEndedText = PeriodEndedText,
     TipText = GText("UI_Rift_RankRewardMailTip"),
     bTipIsRaw = true,
     OnCloseCallbackObj = Owner,
@@ -2755,6 +2765,7 @@ function M:OpenRankRewardPreview(Owner)
       bDescIsRaw = true,
       RewardItems = PopupParams.RewardItems,
       EndTime = PopupParams.EndTime,
+      PeriodEndedText = PopupParams.PeriodEndedText,
       TipText = PopupParams.TipText,
       bTipIsRaw = PopupParams.bTipIsRaw,
       OnClose = PopupParams.OnCloseCallbackFunction

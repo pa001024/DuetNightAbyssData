@@ -18870,7 +18870,7 @@ local Data = {
           TextMapContent = "螺旋迷境"
         },
         MAINUIGUIDE_TITLE_SeasonBagEquipment = {
-          TextMapContent = "赛季背包与装备"
+          TextMapContent = "背包与装备"
         }
       }
     end
@@ -54032,15 +54032,11 @@ local Data = {
         UIGuide_Title_SeasonAbyss_3 = {
           TextMapContent = "荣耀的迷境"
         },
-        UIGuide_Title_SeasonBag = {
-          TextMapContent = "赛季背包"
-        },
+        UIGuide_Title_SeasonBag = {TextMapContent = "背包"},
         UIGuide_Title_SeasonBoss_2 = {
           TextMapContent = "宝箱奖励"
         },
-        UIGuide_Title_SeasonEquipment = {
-          TextMapContent = "赛季装备"
-        },
+        UIGuide_Title_SeasonEquipment = {TextMapContent = "装备"},
         UIGuide_Title_Shadow_1 = {
           TextMapContent = "协战同伴"
         },
@@ -69212,7 +69208,7 @@ local Data = {
           TextMapContent = "激昂号令护符"
         },
         UI_DNASeasonEquip_CrossSeason = {
-          TextMapContent = "活动已结束：无法打造或分解，售价为0"
+          TextMapContent = "活动已结束：无法改造或分解，售价为0"
         },
         UI_DNASeasonEquip_EmptyGroove = {TextMapContent = "镶孔"},
         UI_DNASeasonEquip_Equip = {TextMapContent = "装备"},
@@ -80749,7 +80745,7 @@ local Data = {
   },
   {
     MinKey = "UI_PhotoEvent_Progress",
-    MaxKey = "UI_PlayerHead_Name_30079",
+    MaxKey = "UI_PlayerHead_Name_30077",
     Loader = function()
       return {
         UI_PhotoEvent_Progress = {
@@ -80934,6 +80930,9 @@ local Data = {
         UI_PlayerHead_Des_10034 = {
           TextMapContent = "可将头像更换为卡嘉的形象。"
         },
+        UI_PlayerHead_Des_10035 = {
+          TextMapContent = "可将头像更换为黎瑟·浴火的形象。"
+        },
         UI_PlayerHead_Des_20001 = {
           TextMapContent = "可将头像更换为\"梦中的舞会\"的形象。"
         },
@@ -81047,6 +81046,9 @@ local Data = {
         },
         UI_PlayerHead_Name_10034 = {
           TextMapContent = "狂想工程师的肖像"
+        },
+        UI_PlayerHead_Name_10035 = {
+          TextMapContent = "逐灯者的肖像·浴火"
         },
         UI_PlayerHead_Name_20001 = {
           TextMapContent = "播种之人的肖像·仲夏"
@@ -81315,21 +81317,21 @@ local Data = {
         },
         UI_PlayerHead_Name_30077 = {
           TextMapContent = "丽蓓卡·阵亡"
-        },
-        UI_PlayerHead_Name_30078 = {
-          TextMapContent = "丽蓓卡·协战"
-        },
-        UI_PlayerHead_Name_30079 = {
-          TextMapContent = "松露·阵亡"
         }
       }
     end
   },
   {
-    MinKey = "UI_PlayerHead_Name_30080",
-    MaxKey = "UI_QuestReview_07",
+    MinKey = "UI_PlayerHead_Name_30078",
+    MaxKey = "UI_QuestReview_05",
     Loader = function()
       return {
+        UI_PlayerHead_Name_30078 = {
+          TextMapContent = "丽蓓卡·协战"
+        },
+        UI_PlayerHead_Name_30079 = {
+          TextMapContent = "松露·阵亡"
+        },
         UI_PlayerHead_Name_30080 = {
           TextMapContent = "松露·协战"
         },
@@ -81881,21 +81883,21 @@ local Data = {
         },
         UI_QuestReview_05 = {
           TextMapContent = "是否确认从 %s 回溯，确认后将中断 %s ？【待包装】"
-        },
-        UI_QuestReview_06 = {
-          TextMapContent = "回溯【待包装】"
-        },
-        UI_QuestReview_07 = {
-          TextMapContent = "终止回溯将失去已完成进度，是否确认终止回溯 %s 【待包装】"
         }
       }
     end
   },
   {
-    MinKey = "UI_QuestReview_08",
-    MaxKey = "UI_RegionOnline_NoApplication",
+    MinKey = "UI_QuestReview_06",
+    MaxKey = "UI_RegionOnline_Invite_State",
     Loader = function()
       return {
+        UI_QuestReview_06 = {
+          TextMapContent = "回溯【待包装】"
+        },
+        UI_QuestReview_07 = {
+          TextMapContent = "终止回溯将失去已完成进度，是否确认终止回溯 %s 【待包装】"
+        },
         UI_QuestReview_08 = {
           TextMapContent = "完成前置任务解锁【待包装】"
         },
@@ -82381,19 +82383,19 @@ local Data = {
         },
         UI_RegionOnline_Invite_State = {
           TextMapContent = "邀请失败，玩家暂时不可被邀请"
-        },
-        UI_RegionOnline_Invited = {TextMapContent = "已邀请"},
-        UI_RegionOnline_NoApplication = {
-          TextMapContent = "暂无申请"
         }
       }
     end
   },
   {
-    MinKey = "UI_RegionOnline_NoInvitation",
-    MaxKey = "UI_RougeLike_Blessing_Upgraded",
+    MinKey = "UI_RegionOnline_Invited",
+    MaxKey = "UI_RougeLike_BlessingConfirm",
     Loader = function()
       return {
+        UI_RegionOnline_Invited = {TextMapContent = "已邀请"},
+        UI_RegionOnline_NoApplication = {
+          TextMapContent = "暂无申请"
+        },
         UI_RegionOnline_NoInvitation = {
           TextMapContent = "暂无邀请"
         },
@@ -82725,11 +82727,14 @@ local Data = {
         UI_Rift_RankRewardMailTip = {
           TextMapContent = "奖励会以邮件形式发放"
         },
+        UI_Rift_RankRewardPeriodEnded = {
+          TextMapContent = "本期已结束"
+        },
         UI_Rift_RankRewardPreviewDesc = {
           TextMapContent = "总榜前%s名或任一角色分组榜前%s名，可获得限时头像框。"
         },
         UI_Rift_RankRiftDesc = {
-          TextMapContent = "提升实力不断挑战强敌，刷新成绩，角逐赛季排行与荣耀。荣耀迷境不设通关奖励，排行榜周期结算时将发放限时荣耀类奖励。"
+          TextMapContent = "提升实力不断挑战强敌，刷新成绩，角逐排行与荣耀。荣耀迷境不设通关奖励，排行榜周期结算时将发放限时荣耀类奖励。"
         },
         UI_Rift_RankRiftName = {
           TextMapContent = "荣耀的迷境"
@@ -82932,20 +82937,20 @@ local Data = {
         UI_RougeLike_Bag = {
           TextMapContent = "探索详情"
         },
-        UI_RougeLike_BlessingConfirm = {TextMapContent = "选择"},
-        UI_RougeLike_BlessingUpgrade_Title = {
-          TextMapContent = "烛芯升级"
-        },
-        UI_RougeLike_Blessing_CanUpgrade = {TextMapContent = "升级"},
-        UI_RougeLike_Blessing_Upgraded = {TextMapContent = "已升级"}
+        UI_RougeLike_BlessingConfirm = {TextMapContent = "选择"}
       }
     end
   },
   {
-    MinKey = "UI_RougeLike_ClickEmptyContinue",
-    MaxKey = "UI_STAT_KILL_MINION",
+    MinKey = "UI_RougeLike_BlessingUpgrade_Title",
+    MaxKey = "UI_STAT_Healing",
     Loader = function()
       return {
+        UI_RougeLike_BlessingUpgrade_Title = {
+          TextMapContent = "烛芯升级"
+        },
+        UI_RougeLike_Blessing_CanUpgrade = {TextMapContent = "升级"},
+        UI_RougeLike_Blessing_Upgraded = {TextMapContent = "已升级"},
         UI_RougeLike_ClickEmptyContinue = {
           TextMapContent = "点击空白处继续"
         },
@@ -83388,7 +83393,15 @@ local Data = {
         },
         UI_STAT_Healing = {
           TextMapContent = "治疗效果"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_STAT_KILL_CHAR",
+    MaxKey = "UI_SeasonBag_TempBagEmpty",
+    Loader = function()
+      return {
         UI_STAT_KILL_CHAR = {
           TextMapContent = "技能击败"
         },
@@ -83397,15 +83410,7 @@ local Data = {
         },
         UI_STAT_KILL_MINION = {
           TextMapContent = "召唤物击败"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_STAT_KILL_Pet",
-    MaxKey = "UI_SeasonBag_Tip_Busy",
-    Loader = function()
-      return {
+        },
         UI_STAT_KILL_Pet = {
           TextMapContent = "魔灵击败"
         },
@@ -83745,10 +83750,10 @@ local Data = {
           TextMapContent = "该道具不可回收"
         },
         UI_SeasonBag_CraftToast_OldSeason_CannotBreakdown = {
-          TextMapContent = "旧升华装备不可分解"
+          TextMapContent = "旧升华装备无法分解"
         },
         UI_SeasonBag_CraftToast_OldSeason_CannotCraft = {
-          TextMapContent = "旧升华装备不可进行当前打造"
+          TextMapContent = "旧升华装备无法进行当前改造"
         },
         UI_SeasonBag_CraftToast_SelectEquip_Enchant = {
           TextMapContent = "请先选择要附魔的装备"
@@ -83802,7 +83807,7 @@ local Data = {
           TextMapContent = "目标装备不支持精锻"
         },
         UI_SeasonBag_CraftToast_Unsupported_PunchInlay = {
-          TextMapContent = "目标装备不支持镶嵌打造"
+          TextMapContent = "目标装备不支持镶嵌"
         },
         UI_SeasonBag_CraftToast_Unsupported_Temper = {
           TextMapContent = "目标装备不支持淬炼"
@@ -83864,7 +83869,15 @@ local Data = {
         },
         UI_SeasonBag_TempBagEmpty = {
           TextMapContent = "暂无物品"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SeasonBag_Temporary",
+    MaxKey = "UI_SkillTree_Attr_Add",
+    Loader = function()
+      return {
         UI_SeasonBag_Temporary = {
           TextMapContent = "临时背包"
         },
@@ -83873,15 +83886,7 @@ local Data = {
         },
         UI_SeasonBag_Tip_Busy = {
           TextMapContent = "操作处理中，请稍候"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SeasonBag_Tip_FavoriteProtected",
-    MaxKey = "UI_SkinDisplay_Suffix",
-    Loader = function()
-      return {
+        },
         UI_SeasonBag_Tip_FavoriteProtected = {
           TextMapContent = "已收藏，无法操作"
         },
@@ -84374,22 +84379,22 @@ local Data = {
         UI_ShowCharStand = {
           TextMapContent = "查看角色立绘"
         },
-        UI_SkillTree_Attr_Add = {TextMapContent = "提升"},
+        UI_SkillTree_Attr_Add = {TextMapContent = "提升"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_SkillTree_NeedLevel",
+    MaxKey = "UI_Skin_Name_5301",
+    Loader = function()
+      return {
         UI_SkillTree_NeedLevel = {
           TextMapContent = "角色需升级至%d级"
         },
         UI_SkillTree_NeedSkill = {
           TextMapContent = "角色需升级<H>%s</>技能至%d"
         },
-        UI_SkinDisplay_Suffix = {TextMapContent = "·形象"}
-      }
-    end
-  },
-  {
-    MinKey = "UI_SkinGacha_Again_One",
-    MaxKey = "UI_Skin_Name_5401",
-    Loader = function()
-      return {
+        UI_SkinDisplay_Suffix = {TextMapContent = "·形象"},
         UI_SkinGacha_Again_One = {
           TextMapContent = "再次寻觅"
         },
@@ -84940,7 +84945,15 @@ local Data = {
         },
         UI_Skin_Name_5301 = {
           TextMapContent = "赛琪的衣饰"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Skin_Name_530101",
+    MaxKey = "UI_SwitchToClue",
+    Loader = function()
+      return {
         UI_Skin_Name_530101 = {
           TextMapContent = "梦中的舞会"
         },
@@ -84949,15 +84962,7 @@ local Data = {
         },
         UI_Skin_Name_5401 = {
           TextMapContent = "达芙涅的衣饰"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Skin_NoChar",
-    MaxKey = "UI_SwitchedToGuildChannel",
-    Loader = function()
-      return {
+        },
         UI_Skin_NoChar = {
           TextMapContent = "未拥有角色"
         },
@@ -85488,22 +85493,22 @@ local Data = {
         },
         UI_SwitchToClue = {
           TextMapContent = "线索整理"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_SwitchToReview",
+    MaxKey = "UI_TEMPLE_81901",
+    Loader = function()
+      return {
         UI_SwitchToReview = {TextMapContent = "备忘录"},
         UI_Switch_Attribute = {
           TextMapContent = "切换属性"
         },
         UI_SwitchedToGuildChannel = {
           TextMapContent = "已切换至 [%s] 的驻地频道"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_SystemNotice_TestContent",
-    MaxKey = "UI_TEMPLE_BLANK",
-    Loader = function()
-      return {
+        },
         UI_SystemNotice_TestContent = {
           TextMapContent = "<Title>【测试公告balabala】</> \n            Text <Warning>展示文本balabala</> Text Block<a href=\"www.bilibili.com\" color=\"#998811ff\" underline=\"true\">\"Text Block超链接到bilibili....\"</> \n            Text Block。<Highlight>23333333333333333333333333balabala</> 然后是一堆无意义文字然后是一堆无意义文字\n            然后是一堆无意义文字然后是一堆无意义文字然后是一堆无意义文字然后是一堆无意义文字\n            然后是一堆无意义文字\n            然后是一堆无意义文字\n            然后是一堆无意义文字\n            然后是一堆无意义文字\n            <Warning>然后是一堆无意义文字</>"
         },
@@ -86024,22 +86029,22 @@ local Data = {
         },
         UI_TEMPLE_81901 = {
           TextMapContent = "收集金币，变身逃脱【远期待包装】"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TEMPLE_81902",
+    MaxKey = "UI_Team_InviteSend",
+    Loader = function()
+      return {
         UI_TEMPLE_81902 = {
           TextMapContent = "收集金币，变身逃脱【远期待包装】"
         },
         UI_TEMPLE_81903 = {
           TextMapContent = "收集金币，变身逃脱【远期待包装】"
         },
-        UI_TEMPLE_BLANK = {TextMapContent = "◆ "}
-      }
-    end
-  },
-  {
-    MinKey = "UI_TEMPLE_BLOCK_RELEASE",
-    MaxKey = "UI_Team_JoinSent",
-    Loader = function()
-      return {
+        UI_TEMPLE_BLANK = {TextMapContent = "◆ "},
         UI_TEMPLE_BLOCK_RELEASE = {
           TextMapContent = "卡扣已解锁，障碍物即将落下【远期待包装】"
         },
@@ -86584,22 +86589,22 @@ local Data = {
         },
         UI_Team_InviteSend = {
           TextMapContent = "组队邀请已发送"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_Team_Invited",
+    MaxKey = "UI_UNLOCK",
+    Loader = function()
+      return {
         UI_Team_Invited = {TextMapContent = "已邀请"},
         UI_Team_Join = {
           TextMapContent = "加入队伍"
         },
         UI_Team_JoinSent = {
           TextMapContent = "已发送入队申请"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Team_Kick",
-    MaxKey = "UI_UnlockQuestAdvance_Button",
-    Loader = function()
-      return {
+        },
         UI_Team_Kick = {
           TextMapContent = "请离队伍"
         },
@@ -87132,22 +87137,22 @@ local Data = {
         UI_UIGUIDE_CLOSE = {TextMapContent = "关闭"},
         UI_UIGUIDE_NEXT = {TextMapContent = "下一页"},
         UI_UIGUIDE_PREV = {TextMapContent = "上一页"},
-        UI_UNLOCK = {TextMapContent = "解锁"},
+        UI_UNLOCK = {TextMapContent = "解锁"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_UNLOCKED",
+    MaxKey = "UI_WEAPON_NAME_10209",
+    Loader = function()
+      return {
         UI_UNLOCKED = {TextMapContent = "已解锁"},
         UI_Undo = {
           TextMapContent = "撤销(待包装）"
         },
         UI_UnlockQuestAdvance_Button = {
           TextMapContent = "提前解锁"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_UnlockQuestAdvance_Content",
-    MaxKey = "UI_WEAPON_NAME_10301",
-    Loader = function()
-      return {
+        },
         UI_UnlockQuestAdvance_Content = {
           TextMapContent = "<H>注意事项：</>\n1、将提前接取主线任务，可以体验最新的主线剧情\n2、提前解锁主线任务会在一定程度上影响剧情体验，推荐先完成前置主线任务"
         },
@@ -87712,7 +87717,15 @@ local Data = {
         },
         UI_WEAPON_NAME_10209 = {
           TextMapContent = "锥心黑曜镰"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_NAME_10298",
+    MaxKey = "UI_WeaponAccessory_Desc_10035",
+    Loader = function()
+      return {
         UI_WEAPON_NAME_10298 = {
           TextMapContent = "守卫长枪"
         },
@@ -87721,15 +87734,7 @@ local Data = {
         },
         UI_WEAPON_NAME_10301 = {
           TextMapContent = "惩戒的炼火"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WEAPON_NAME_10302",
-    MaxKey = "UI_WeaponAccessory_Desc_10038",
-    Loader = function()
-      return {
+        },
         UI_WEAPON_NAME_10302 = {TextMapContent = "铸铁者"},
         UI_WEAPON_NAME_10303 = {TextMapContent = "焦渴"},
         UI_WEAPON_NAME_10304 = {
@@ -88262,7 +88267,15 @@ local Data = {
         },
         UI_WeaponAccessory_Desc_10035 = {
           TextMapContent = "长夜无眠时，似乎能听到其中齿轮咬合的韵律。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponAccessory_Desc_10036",
+    MaxKey = "UI_WeaponSkin_Name_3010903",
+    Loader = function()
+      return {
         UI_WeaponAccessory_Desc_10036 = {
           TextMapContent = "微光流转，演算千机。"
         },
@@ -88271,15 +88284,7 @@ local Data = {
         },
         UI_WeaponAccessory_Desc_10038 = {
           TextMapContent = "芳华终是刹那，死亡才是永恒。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WeaponAccessory_Desc_10039",
-    MaxKey = "UI_WeaponSkin_Name_3011001",
-    Loader = function()
-      return {
+        },
         UI_WeaponAccessory_Desc_10039 = {
           TextMapContent = "咻——嘎！！！"
         },
@@ -88848,7 +88853,15 @@ local Data = {
         },
         UI_WeaponSkin_Name_3010903 = {
           TextMapContent = "呐喊·榴炮"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_WeaponSkin_Name_3010904",
+    MaxKey = "ViceGuildMaster",
+    Loader = function()
+      return {
         UI_WeaponSkin_Name_3010904 = {
           TextMapContent = "夜烬雪舞·榴炮"
         },
@@ -88857,15 +88870,7 @@ local Data = {
         },
         UI_WeaponSkin_Name_3011001 = {
           TextMapContent = "电橘他二号"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WeaponSkin_Name_3011002",
-    MaxKey = "VoiceDes003",
-    Loader = function()
-      return {
+        },
         UI_WeaponSkin_Name_3011002 = {
           TextMapContent = "火力全开"
         },
@@ -89364,18 +89369,18 @@ local Data = {
           TextMapContent = "发生未知错误"
         },
         Up = {TextMapContent = "Up"},
-        ViceGuildMaster = {TextMapContent = "副会长"},
-        VoiceDes001 = {TextMapContent = "闲谈·"},
-        VoiceDes002 = {TextMapContent = "初见"},
-        VoiceDes003 = {TextMapContent = "致候"}
+        ViceGuildMaster = {TextMapContent = "副会长"}
       }
     end
   },
   {
-    MinKey = "VoiceDes004",
-    MaxKey = "WeaponType_Sword",
+    MinKey = "VoiceDes001",
+    MaxKey = "WeaponType_Pistol",
     Loader = function()
       return {
+        VoiceDes001 = {TextMapContent = "闲谈·"},
+        VoiceDes002 = {TextMapContent = "初见"},
+        VoiceDes003 = {TextMapContent = "致候"},
         VoiceDes004 = {TextMapContent = "独白"},
         VoiceDes005 = {
           TextMapContent = "生日祝福"
@@ -89904,18 +89909,18 @@ local Data = {
         WeaponType_Dualblade = {TextMapContent = "双刀"},
         WeaponType_Katana = {TextMapContent = "太刀"},
         WeaponType_Machinegun = {TextMapContent = "突击枪"},
-        WeaponType_Pistol = {TextMapContent = "手枪"},
-        WeaponType_Polearm = {TextMapContent = "长柄"},
-        WeaponType_Shotgun = {TextMapContent = "霰弹枪"},
-        WeaponType_Sword = {TextMapContent = "单手剑"}
+        WeaponType_Pistol = {TextMapContent = "手枪"}
       }
     end
   },
   {
-    MinKey = "WeaponType_Swordwhip",
-    MaxKey = "WikiText_30300301",
+    MinKey = "WeaponType_Polearm",
+    MaxKey = "WikiText_30300101",
     Loader = function()
       return {
+        WeaponType_Polearm = {TextMapContent = "长柄"},
+        WeaponType_Shotgun = {TextMapContent = "霰弹枪"},
+        WeaponType_Sword = {TextMapContent = "单手剑"},
         WeaponType_Swordwhip = {TextMapContent = "鞭刃"},
         WeaponVerify_DungeonName01 = {TextMapContent = "知其行I"},
         WeaponVerify_DungeonName02 = {
@@ -90472,7 +90477,15 @@ local Data = {
         },
         WikiText_30300101 = {
           TextMapContent = "广泛分布于阿特拉西亚大陆的异兽，拥有多种多样的分化形态，大多具有强攻击性。在文明之初，秽兽曾是人类最强大的敌人。\n时至今日，随着国家的扩张与战争的演进，秽兽之于人类已经不再是文明存亡级别的威胁。但对于人类个体和小规模聚落而言，仍然是不可小觑的危险。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_30300201",
+    MaxKey = "WuyoushengEvent_Pet603_SkillDesLv_4",
+    Loader = function()
+      return {
         WikiText_30300201 = {
           TextMapContent = "外表类似人类孩童且拥有高等智慧的生物种族，以白皙的肤色和发色为主要外貌特征，寿命较长却不会衰老。皎皎之民十分亲近人类，在阿特拉西亚大陆的各个地区都能见到她们与人类一同生活的融洽景象。"
         },
@@ -90481,15 +90494,7 @@ local Data = {
         },
         WikiText_30300301 = {
           TextMapContent = "长着特殊的角和脊椎的人类，通常拥有比普通人类（即通称为索拉之民的族群）更强健的身体素质，对严寒和暑热的适应性均高于索拉之民。\n“卡戎”这一词语来源于该种族自古流传的创世神话，意为将新生的生命送往尘世的渡船。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_30300302",
-    MaxKey = "WuyoushengEvent_Pet604_SkillDesLv_3",
-    Loader = function()
-      return {
+        },
         WikiText_30300302 = {
           TextMapContent = "在海伯利亚帝国，卡戎之民的人口约占总人口20%左右。他们被认为流淌着邪恶的血液，也因此被称为“恶魔的孩子”，无法享有与索拉之民相同的基本权利。"
         },
@@ -91078,7 +91083,15 @@ local Data = {
         },
         WuyoushengEvent_Pet603_SkillDesLv_4 = {
           TextMapContent = "近战武器攻击速度提高90%"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WuyoushengEvent_Pet604_SkillDesLv_1",
+    MaxKey = "voice_ch_char_Eve_vo_birthday",
+    Loader = function()
+      return {
         WuyoushengEvent_Pet604_SkillDesLv_1 = {
           TextMapContent = "伤害提高至主角色攻击的12000%"
         },
@@ -91087,15 +91100,7 @@ local Data = {
         },
         WuyoushengEvent_Pet604_SkillDesLv_3 = {
           TextMapContent = "支援技能冷却时间减少50%"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WuyoushengEvent_Pet604_SkillDesLv_4",
-    MaxKey = "voice_ch_char_Eve_vo_companio_03",
-    Loader = function()
-      return {
+        },
         WuyoushengEvent_Pet604_SkillDesLv_4 = {
           TextMapContent = "自身的召唤物造成的伤害提高500%"
         },
@@ -91672,7 +91677,15 @@ local Data = {
         voice_ch_char_Eve_vo_be_hit_r02 = {TextMapContent = "唔！"},
         voice_ch_char_Eve_vo_birthday = {
           TextMapContent = "哇， 今天是你的生日吗？祝你生日快乐！\n在“乐园”的时候，虽然我们也会给每个人过生日，但那只是在模仿艾达对于生日的记忆而已……其实我并不真的了解真正的“过生日”应该是什么样的。所以，可以拜托你满足我一个小小的愿望吗？我想你来陪我度过这一天，看看人们是怎么庆祝一个真正的生日的。作为回报，我会用我的能力让你的这一天一直下着漂亮的鲜花雨哦～"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Eve_vo_companio_01",
+    MaxKey = "voice_ch_char_Haier_vo_topic_02_3",
+    Loader = function()
+      return {
         voice_ch_char_Eve_vo_companio_01 = {
           TextMapContent = "蓝头发的小鸟妹妹，我也会变“魔法朋友”哦，你看你看，这是小灰猫，这是小黄鸭……咿呜？！不，不，我不是故意变出三个翅膀的！呜呜，好妹妹，你假装刚才什么都没看见好不好？"
         },
@@ -91681,15 +91694,7 @@ local Data = {
         },
         voice_ch_char_Eve_vo_companio_03 = {
           TextMapContent = "咿呜，小猫咪你去哪里了呀，我和{nickname2}都很想你哦，快回来吧~"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Eve_vo_die_r01",
-    MaxKey = "voice_ch_char_Haier_vo_topic_03_3",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Eve_vo_die_r01 = {
           TextMapContent = "对不起，明明约好了……"
         },
@@ -92266,7 +92271,15 @@ local Data = {
         },
         voice_ch_char_Haier_vo_topic_02_3 = {
           TextMapContent = "成为典狱长并非愿望的终点，相反，这只是一个开始，它意味着我需要时刻保持戒备和警醒一一斩除帝国土地上孳生的任何不义，直到死亡将我熄灭。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Haier_vo_topic_03_1",
+    MaxKey = "voice_ch_char_Landi_vo_topic_03_1",
+    Loader = function()
+      return {
         voice_ch_char_Haier_vo_topic_03_1 = {
           TextMapContent = "那当然，帝国监狱里多的是难缠的犯人，审讯案件、查阅卷宗、防止那些狡猾的老鼠设法逃走都是典狱长的职责所在。"
         },
@@ -92275,15 +92288,7 @@ local Data = {
         },
         voice_ch_char_Haier_vo_topic_03_3 = {
           TextMapContent = "确实有学者设想过没有罪犯的世界。如果真的有那天，我也将不复存在，因为正是罪恶造就了典狱长。但是在那之前，我会尽力维护好现存的秩序。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Haier_vo_topic_04_1",
-    MaxKey = "voice_ch_char_Landi_vo_topic_04_2",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Haier_vo_topic_04_1 = {
           TextMapContent = "正义？正义就是权力约束欲望，力量桎梏罪孽，强者鞭挞恶徒。"
         },
@@ -92866,7 +92871,15 @@ local Data = {
         },
         voice_ch_char_Landi_vo_topic_03_1 = {
           TextMapContent = "她可太能使唤人了，一个人劈三份都不够用……咳，我是说，西比尔大人作为长官，对下属一向严格。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Landi_vo_topic_03_2",
+    MaxKey = "voice_ch_char_Nifu_vo_topic_04_6",
+    Loader = function()
+      return {
         voice_ch_char_Landi_vo_topic_03_2 = {
           TextMapContent = "哎呀，这可怎么办才好呢……要不，我请你一份下午茶，你就当什么都没有听见，怎么样？别担心，里面没有下药。"
         },
@@ -92875,15 +92888,7 @@ local Data = {
         },
         voice_ch_char_Landi_vo_topic_04_2 = {
           TextMapContent = "怎么样，是不是感觉浑身充满力量？等我把它做出来……"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Landi_vo_topic_04_3",
-    MaxKey = "voice_ch_char_Nifu_vo_topic_04_9",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Landi_vo_topic_04_3 = {
           TextMapContent = "喂喂，别走啊，图纸可是我瞒着西比尔长官，用宝贵的休息时间画的——"
         },
@@ -93456,7 +93461,15 @@ local Data = {
         },
         voice_ch_char_Nifu_vo_topic_04_6 = {
           TextMapContent = "嗯……有一次，莱克西斯为了某件事去给艾瑞卡道歉，艾瑞卡便随口指着士兵们用来练箭的靶子说，他要是能射中红心就原谅他……"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Nifu_vo_topic_04_7",
+    MaxKey = "voice_ch_char_SpLise_vo_skill02_r05",
+    Loader = function()
+      return {
         voice_ch_char_Nifu_vo_topic_04_7 = {
           TextMapContent = "当然，这是一句气话。连士兵都不是每个人都做得到，更何况莱克西斯的双手并不是用来握剑，而是用来书写灵智与真理的。"
         },
@@ -93465,15 +93478,7 @@ local Data = {
         },
         voice_ch_char_Nifu_vo_topic_04_9 = {
           TextMapContent = "当然，历史不是英雄传说。即使是聪慧如莱克西斯，也有学不会的事。他一直练习到手心被磨出血，艾瑞卡为他包上麻布，也没能射中靶心。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Nifu_vo_victory",
-    MaxKey = "voice_ch_char_SpLise_vo_topic_01_3",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Nifu_vo_victory = {
           TextMapContent = "流向雾海的灵魂，将在她的怀抱中，乘着新生的雨，汇入下一条不息的河。"
         },
@@ -94046,7 +94051,15 @@ local Data = {
         },
         voice_ch_char_SpLise_vo_skill02_r05 = {
           TextMapContent = "需要调整时机。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_SpLise_vo_topic_01_1",
+    MaxKey = "voice_ch_char_Xier_vo_companio_03",
+    Loader = function()
+      return {
         voice_ch_char_SpLise_vo_topic_01_1 = {
           TextMapContent = "是啊，好多街坊邻居第一眼都没认出我。毕竟之前我一年到头都是穿制服，几乎没买过衣服。"
         },
@@ -94055,15 +94068,7 @@ local Data = {
         },
         voice_ch_char_SpLise_vo_topic_01_3 = {
           TextMapContent = "嗯，谢谢你。对我个人而言，我也需要一些变化来提醒自己，我已经不再是过去的我了。"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_SpLise_vo_topic_01_4",
-    MaxKey = "voice_ch_char_Xier_vo_fail",
-    Loader = function()
-      return {
+        },
         voice_ch_char_SpLise_vo_topic_01_4 = {
           TextMapContent = "……的确。尽管我说过很多次我已经辞职了，但冰湖城的许多人，仍然会习惯性地称呼我为“黎瑟长官”。"
         },
@@ -94644,7 +94649,15 @@ local Data = {
         },
         voice_ch_char_Xier_vo_companio_03 = {
           TextMapContent = "这些堆积的无用杂物令我头痛了许久，如果您想带走它们当然乐意至极。不过在您进入房间前，请务必允许我为您提供清洁服务，您无权拒绝，不许挣扎。"
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Xier_vo_die_r01",
+    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
+    Loader = function()
+      return {
         voice_ch_char_Xier_vo_die_r01 = {
           TextMapContent = "衣服脏了......"
         },
@@ -94653,15 +94666,7 @@ local Data = {
         },
         voice_ch_char_Xier_vo_fail = {
           TextMapContent = "抱歉......是我太小看这些污物了，看来我得找些更加顺手的清扫工具......"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Xier_vo_gain",
-    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Xier_vo_gain = {
           TextMapContent = "希尔妲，一介卑微女仆。负责雇主的日常起居、营养搭配、服饰剪裁、接待来客等事务——当然，也能在休息时帮雇主消灭些敌人，驱逐些觊觎者作为调剂。"
         },

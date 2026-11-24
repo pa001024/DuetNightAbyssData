@@ -178879,6 +178879,7 @@ LookAt{LookAtDescription{"250006:n(100001)"}}
           DialogueId = 12081700,
           GUID = "1E3EC9E8",
           NextDialogue = 12081701,
+          Scripts = "PlayOrStopBGM{PlayType{\"Play\"},SoundType{\"SOUND_BGM\"},EventPath{\"event:/bgm/mute\"},RelatedRegionId{\"106001\"}}",
           SpeakNpcId = 270003
         },
         [12081701] = {

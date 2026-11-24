@@ -47,7 +47,7 @@ return {
       key = "1794990716084163",
       type = "StoryNode",
       name = "任务节点",
-      pos = {x = 1752, y = 326},
+      pos = {x = 1750, y = 326},
       propsData = {
         QuestId = 0,
         QuestDescriptionComment = "",
@@ -108,12 +108,6 @@ return {
             endPort = "In"
           },
           {
-            startQuest = "1794990736511619",
-            startPort = "Out",
-            endQuest = "1794990736515622",
-            endPort = "In"
-          },
-          {
             startQuest = "1794990736515622",
             startPort = "Out",
             endQuest = "1794990736515623",
@@ -141,6 +135,18 @@ return {
             startQuest = "1794991586556984",
             startPort = "Out",
             endQuest = "1794990736515624",
+            endPort = "In"
+          },
+          {
+            startQuest = "1794990736511619",
+            startPort = "Out",
+            endQuest = "1795432123807897",
+            endPort = "In"
+          },
+          {
+            startQuest = "1795432123807897",
+            startPort = "Out",
+            endQuest = "1794990736515622",
             endPort = "In"
           }
         },
@@ -198,7 +204,7 @@ return {
             key = "1794990736511617",
             type = "GoToNode",
             name = "前往",
-            pos = {x = 1576.0984430387243, y = 319.9025437917021},
+            pos = {x = 1353.0549647778548, y = 351.20689161778904},
             propsData = {
               GuideUIEnable = true,
               StaticCreatorId = 142480751,
@@ -224,7 +230,7 @@ return {
             key = "1794990736511619",
             type = "TalkNode",
             name = "SQ_Task_12082000",
-            pos = {x = 1932.5475995267834, y = 322.10689855212104},
+            pos = {x = 1709.504121265914, y = 353.411246378208},
             propsData = {
               IsNpcNode = false,
               bUseFlowAssetActors = true,
@@ -350,6 +356,17 @@ return {
               StopTimeElapse = true,
               RevertToDefaultWeather = false,
               ForceWeatherType = -1
+            }
+          },
+          ["1795432123807897"] = {
+            key = "1795432123807897",
+            type = "PlayOrStopBGMNode",
+            name = "BGM节点",
+            pos = {x = 1975.18124568668, y = 316.1320738440301},
+            propsData = {
+              SoundStateType = 3,
+              SoundPriority = 0,
+              SoundType = 0
             }
           }
         },

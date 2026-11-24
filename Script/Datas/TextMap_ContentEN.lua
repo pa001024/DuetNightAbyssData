@@ -82437,7 +82437,7 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
   },
   {
     MinKey = "UI_Pet_Title",
-    MaxKey = "UI_PlayerHead_Name_30080",
+    MaxKey = "UI_PlayerHead_Name_30078",
     Loader = function()
       return {
         UI_Pet_Title = {
@@ -82617,6 +82617,9 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         UI_PlayerHead_Des_10034 = {
           ContentEN = "Unlocks Katya as your avatar icon."
         },
+        UI_PlayerHead_Des_10035 = {
+          ContentEN = "Unlocks Rhythm: Flamewrought as your avatar icon."
+        },
         UI_PlayerHead_Des_20001 = {
           ContentEN = "Unlocks \"Minuet Reverie\" as your avatar icon."
         },
@@ -82730,6 +82733,9 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_PlayerHead_Name_10034 = {
           ContentEN = "Portrait: The Mad Engineer"
+        },
+        UI_PlayerHead_Name_10035 = {
+          ContentEN = "Portrait: The Light Chaser – Flamewrought"
         },
         UI_PlayerHead_Name_20001 = {
           ContentEN = "Portrait: The Sower - Midsummer"
@@ -83005,21 +83011,21 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_PlayerHead_Name_30078 = {
           ContentEN = "Rebecca: Assist"
-        },
-        UI_PlayerHead_Name_30079 = {
-          ContentEN = "Truffle: Fallen"
-        },
-        UI_PlayerHead_Name_30080 = {
-          ContentEN = "Truffle: Assist"
         }
       }
     end
   },
   {
-    MinKey = "UI_PlayerHead_Name_30081",
-    MaxKey = "UI_Quest_TargetArea",
+    MinKey = "UI_PlayerHead_Name_30079",
+    MaxKey = "UI_Quest_StartTime",
     Loader = function()
       return {
+        UI_PlayerHead_Name_30079 = {
+          ContentEN = "Truffle: Fallen"
+        },
+        UI_PlayerHead_Name_30080 = {
+          ContentEN = "Truffle: Assist"
+        },
         UI_PlayerHead_Name_30081 = {
           ContentEN = "Sibylle: Fallen"
         },
@@ -83561,21 +83567,21 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_Quest_StartTime = {
           ContentEN = "Unlocks in: "
-        },
-        UI_Quest_TakeQuest = {
-          ContentEN = "Accept the quest"
-        },
-        UI_Quest_TargetArea = {
-          ContentEN = "<gold>You have arrived at the mission area</>"
         }
       }
     end
   },
   {
-    MinKey = "UI_Quest_WaitDafu",
-    MaxKey = "UI_Report_Tab3",
+    MinKey = "UI_Quest_TakeQuest",
+    MaxKey = "UI_Report_Tab1",
     Loader = function()
       return {
+        UI_Quest_TakeQuest = {
+          ContentEN = "Accept the quest"
+        },
+        UI_Quest_TargetArea = {
+          ContentEN = "<gold>You have arrived at the mission area</>"
+        },
         UI_Quest_WaitDafu = {
           ContentEN = "Wait for the investigation to finish"
         },
@@ -84059,17 +84065,17 @@ Complete the Avian Spirit Trial and achieve a certain star rating for the first 
         },
         UI_Report_Tab1 = {
           ContentEN = "Username/Profile"
-        },
-        UI_Report_Tab2 = {ContentEN = "Chat"},
-        UI_Report_Tab3 = {ContentEN = "Fair Play"}
+        }
       }
     end
   },
   {
-    MinKey = "UI_ResetLangLater",
-    MaxKey = "UI_Rouge_ESC_EndOut",
+    MinKey = "UI_Report_Tab2",
+    MaxKey = "UI_Rouge_Des",
     Loader = function()
       return {
+        UI_Report_Tab2 = {ContentEN = "Chat"},
+        UI_Report_Tab3 = {ContentEN = "Fair Play"},
         UI_ResetLangLater = {ContentEN = "Not now"},
         UI_ResetLangNow = {ContentEN = "Switch now"},
         UI_ResetRemaining = {
@@ -84602,19 +84608,19 @@ But Vergilius and I had already put a plan in place.]]
         },
         UI_Rouge_Des = {
           ContentEN = "Allow me to lead you onto the endless pathways of time."
-        },
-        UI_Rouge_Detail = {
-          ContentEN = "About Mystic Maze"
-        },
-        UI_Rouge_ESC_EndOut = {ContentEN = "Exit"}
+        }
       }
     end
   },
   {
-    MinKey = "UI_Rouge_ESC_HalfwayOut",
-    MaxKey = "UI_STAT_Sigil_KILL",
+    MinKey = "UI_Rouge_Detail",
+    MaxKey = "UI_STAT_Sigil_DAMAGE",
     Loader = function()
       return {
+        UI_Rouge_Detail = {
+          ContentEN = "About Mystic Maze"
+        },
+        UI_Rouge_ESC_EndOut = {ContentEN = "Exit"},
         UI_Rouge_ESC_HalfwayOut = {ContentEN = "Leave"},
         UI_Rouge_Event_ReviewESC = {ContentEN = "Back"},
         UI_Rouge_Shop_MainTab = {
@@ -85050,21 +85056,21 @@ But Vergilius and I had already put a plan in place.]]
         },
         UI_STAT_Sigil_DAMAGE = {
           ContentEN = "Combat Partner Sigil Damage Dealt"
-        },
-        UI_STAT_Sigil_DEAD = {
-          ContentEN = "Combat Partner Sigil Defeated"
-        },
-        UI_STAT_Sigil_KILL = {
-          ContentEN = "Combat Partner Sigil Defeats"
         }
       }
     end
   },
   {
-    MinKey = "UI_STAT_Sigil_SUFFER",
-    MaxKey = "UI_Season_Depute_Title",
+    MinKey = "UI_STAT_Sigil_DEAD",
+    MaxKey = "UI_SeasonTopLevel_ExpSource_TopAbyss",
     Loader = function()
       return {
+        UI_STAT_Sigil_DEAD = {
+          ContentEN = "Combat Partner Sigil Defeated"
+        },
+        UI_STAT_Sigil_KILL = {
+          ContentEN = "Combat Partner Sigil Defeats"
+        },
         UI_STAT_Sigil_SUFFER = {
           ContentEN = "Combat Partner Sigil Damage Taken"
         },
@@ -85578,19 +85584,19 @@ But Vergilius and I had already put a plan in place.]]
         },
         UI_SeasonTopLevel_ExpSource_TopAbyss = {
           ContentEN = "Helix Labyrinth – Realm of Glory"
-        },
-        UI_Season_Bag_Title = {ContentEN = "Inventory"},
-        UI_Season_Depute_Title = {
-          ContentEN = "Commissions"
         }
       }
     end
   },
   {
-    MinKey = "UI_Season_Main_Phase",
-    MaxKey = "UI_SkinPreview_Accessory_MVP",
+    MinKey = "UI_Season_Bag_Title",
+    MaxKey = "UI_SkinPreview_Accessory_Hat",
     Loader = function()
       return {
+        UI_Season_Bag_Title = {ContentEN = "Inventory"},
+        UI_Season_Depute_Title = {
+          ContentEN = "Commissions"
+        },
         UI_Season_Main_Phase = {ContentEN = "Stage %s"},
         UI_Season_Talent_Title = {
           ContentEN = "Transcendence Talents"
@@ -86056,19 +86062,19 @@ Add First:
           ContentEN = "Teleport Effects"
         },
         UI_SkinPreview_Accessory_Face = {ContentEN = "Facepiece"},
-        UI_SkinPreview_Accessory_Hat = {ContentEN = "Hatpiece"},
-        UI_SkinPreview_Accessory_Head = {ContentEN = "Headpiece"},
-        UI_SkinPreview_Accessory_MVP = {
-          ContentEN = "Victory Posture"
-        }
+        UI_SkinPreview_Accessory_Hat = {ContentEN = "Hatpiece"}
       }
     end
   },
   {
-    MinKey = "UI_SkinPreview_Accessory_Tail",
-    MaxKey = "UI_SoloTreasure_Evacuation_Success",
+    MinKey = "UI_SkinPreview_Accessory_Head",
+    MaxKey = "UI_SoloTreasure_Evacuation_PlayAgainConfirm",
     Loader = function()
       return {
+        UI_SkinPreview_Accessory_Head = {ContentEN = "Headpiece"},
+        UI_SkinPreview_Accessory_MVP = {
+          ContentEN = "Victory Posture"
+        },
         UI_SkinPreview_Accessory_Tail = {
           ContentEN = "Lower-Backpiece"
         },
@@ -86619,21 +86625,21 @@ On Hard difficulty, completing scoring also grants <H>bonus</> Coins based on th
         UI_SoloTreasure_Evacuation_PlayAgain = {ContentEN = "Play Again"},
         UI_SoloTreasure_Evacuation_PlayAgainConfirm = {
           ContentEN = "Start the challenge? (Entry points will not be refunded if you fail to retreat.)"
-        },
-        UI_SoloTreasure_Evacuation_PointsNotEnoughTips = {
-          ContentEN = "Insufficient points"
-        },
-        UI_SoloTreasure_Evacuation_Success = {
-          ContentEN = "Retreat Successful"
         }
       }
     end
   },
   {
-    MinKey = "UI_SoloTreasure_Evacuation_TotalGains",
-    MaxKey = "UI_TELEPORTPOINT_NAME_102101_3",
+    MinKey = "UI_SoloTreasure_Evacuation_PointsNotEnoughTips",
+    MaxKey = "UI_TELEPORTPOINT_NAME_102101_1",
     Loader = function()
       return {
+        UI_SoloTreasure_Evacuation_PointsNotEnoughTips = {
+          ContentEN = "Insufficient points"
+        },
+        UI_SoloTreasure_Evacuation_Success = {
+          ContentEN = "Retreat Successful"
+        },
         UI_SoloTreasure_Evacuation_TotalGains = {
           ContentEN = "Total Value Earned: "
         },
@@ -87153,21 +87159,21 @@ On Hard difficulty, completing scoring also grants <H>bonus</> Coins based on th
         },
         UI_TELEPORTPOINT_NAME_102101_1 = {
           ContentEN = "Lonza Fortress Loading Dock"
-        },
-        UI_TELEPORTPOINT_NAME_102101_2 = {
-          ContentEN = "Lonza Fortress Outer Perimeter"
-        },
-        UI_TELEPORTPOINT_NAME_102101_3 = {
-          ContentEN = "Lonza Fortress Engine Room"
         }
       }
     end
   },
   {
-    MinKey = "UI_TELEPORTPOINT_NAME_102102_1",
-    MaxKey = "UI_TEMPLE_DES_81402",
+    MinKey = "UI_TELEPORTPOINT_NAME_102101_2",
+    MaxKey = "UI_TEMPLE_DES_81302",
     Loader = function()
       return {
+        UI_TELEPORTPOINT_NAME_102101_2 = {
+          ContentEN = "Lonza Fortress Outer Perimeter"
+        },
+        UI_TELEPORTPOINT_NAME_102101_3 = {
+          ContentEN = "Lonza Fortress Engine Room"
+        },
         UI_TELEPORTPOINT_NAME_102102_1 = {
           ContentEN = "Lonza Fortress Sewers"
         },
@@ -87762,7 +87768,15 @@ Step on the correct tiles
         },
         UI_TEMPLE_DES_81302 = {
           ContentEN = "Stay out of enemies' sight. Press and hold to collect crystals."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "UI_TEMPLE_DES_81401",
+    MaxKey = "UI_Theater_Donate_NotStart",
+    Loader = function()
+      return {
         UI_TEMPLE_DES_81401 = {
           ContentEN = [[
 Plunging Attacks can stun Lulu Lunoloot. 
@@ -87772,15 +87786,7 @@ Don't let up until she reaches the finish!]]
           ContentEN = [[
 Plunging Attacks can stun Lulu Lunoloot. 
 Don't let up until she reaches the finish!]]
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_TEMPLE_DES_81403",
-    MaxKey = "UI_Theater_Donate_Success",
-    Loader = function()
-      return {
+        },
         UI_TEMPLE_DES_81403 = {
           ContentEN = [[
 Plunging Attacks can stun Lulu Lunoloot. 
@@ -88294,19 +88300,19 @@ Don't let up until she reaches the finish!]]
         UI_Theater_Donate_Finish = {ContentEN = "Completed"},
         UI_Theater_Donate_NotStart = {
           ContentEN = "Not Yet Open"
-        },
-        UI_Theater_Donate_Step = {ContentEN = "Stage %s"},
-        UI_Theater_Donate_Success = {
-          ContentEN = "Submission Successful"
         }
       }
     end
   },
   {
-    MinKey = "UI_Theater_Mail_Sent",
-    MaxKey = "UI_Voucher_DefaultUseDes",
+    MinKey = "UI_Theater_Donate_Step",
+    MaxKey = "UI_Voucher_Count",
     Loader = function()
       return {
+        UI_Theater_Donate_Step = {ContentEN = "Stage %s"},
+        UI_Theater_Donate_Success = {
+          ContentEN = "Submission Successful"
+        },
         UI_Theater_Mail_Sent = {ContentEN = "Sent"},
         UI_Theater_PremiumReward = {
           ContentEN = "Premium Reward"
@@ -88829,21 +88835,21 @@ About Zones
         UI_Voucher_Available = {
           ContentEN = "<H>Coupon Available</>"
         },
-        UI_Voucher_Count = {ContentEN = "%s ×1"},
+        UI_Voucher_Count = {ContentEN = "%s ×1"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_Voucher_DefaultUse",
+    MaxKey = "UI_WEAPON_NAME_20604",
+    Loader = function()
+      return {
         UI_Voucher_DefaultUse = {
           ContentEN = "Auto-Select the Best Discount"
         },
         UI_Voucher_DefaultUseDes = {
           ContentEN = "If you have any Coupons, the system will automatically select the one offering the highest discount. If not, no Coupon will be selected. Only one Coupon can be used per purchase."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_Voucher_NotUse",
-    MaxKey = "UI_WEAPON_NAME_20698",
-    Loader = function()
-      return {
+        },
         UI_Voucher_NotUse = {
           ContentEN = "Do not use Coupons"
         },
@@ -89416,21 +89422,21 @@ In the end, those fragile strings could bear no more, and snapped. She was made 
         UI_WEAPON_NAME_20603 = {
           ContentEN = "Embla Inflorescence"
         },
-        UI_WEAPON_NAME_20604 = {ContentEN = "Soulrend"},
+        UI_WEAPON_NAME_20604 = {ContentEN = "Soulrend"}
+      }
+    end
+  },
+  {
+    MinKey = "UI_WEAPON_NAME_20605",
+    MaxKey = "UI_WeaponArchive_SubProgress",
+    Loader = function()
+      return {
         UI_WEAPON_NAME_20605 = {
           ContentEN = "The Hatter's Banquet"
         },
         UI_WEAPON_NAME_20698 = {
           ContentEN = "Sentry Longbow"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "UI_WEAPON_NAME_20699",
-    MaxKey = "UI_WeaponCardLevel_Popup_HaveMax",
-    Loader = function()
-      return {
+        },
         UI_WEAPON_NAME_20699 = {
           ContentEN = "Metal Longbow"
         },
@@ -89996,21 +90002,21 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         UI_WeaponArchive_SubProgress = {
           ContentEN = "%s Entries unlocked:"
-        },
-        UI_WeaponCardLevel_Popup_Equiped = {
-          ContentEN = "The selected weapons include weapon(s) currently equipped by a Combat Partner. Proceed with smelting anyway?"
-        },
-        UI_WeaponCardLevel_Popup_HaveMax = {
-          ContentEN = "The selected weapons include previously smelted weapon(s). This process will additionally boost the Smelting Level to %s. Proceed with smelting anyway?"
         }
       }
     end
   },
   {
-    MinKey = "UI_WeaponCardLevel_Popup_HaveUpgraded",
-    MaxKey = "UI_WhenGetLottery",
+    MinKey = "UI_WeaponCardLevel_Popup_Equiped",
+    MaxKey = "UI_WeeklyPersonalActivity",
     Loader = function()
       return {
+        UI_WeaponCardLevel_Popup_Equiped = {
+          ContentEN = "The selected weapons include weapon(s) currently equipped by a Combat Partner. Proceed with smelting anyway?"
+        },
+        UI_WeaponCardLevel_Popup_HaveMax = {
+          ContentEN = "The selected weapons include previously smelted weapon(s). This process will additionally boost the Smelting Level to %s. Proceed with smelting anyway?"
+        },
         UI_WeaponCardLevel_Popup_HaveUpgraded = {
           ContentEN = "The selected weapons include weapon(s) already upgraded. Proceed with smelting anyway?"
         },
@@ -90550,21 +90556,21 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         UI_WeeklyPersonalActivity = {
           ContentEN = "Weekly Personal Activity"
-        },
-        UI_WeeklyTasks = {
-          ContentEN = "Weekly Tasks"
-        },
-        UI_WhenGetLottery = {
-          ContentEN = "Incense buff acquired"
         }
       }
     end
   },
   {
-    MinKey = "UI_Wiki_DefaultSearch",
-    MaxKey = "VoiceDes086",
+    MinKey = "UI_WeeklyTasks",
+    MaxKey = "VoiceDes084",
     Loader = function()
       return {
+        UI_WeeklyTasks = {
+          ContentEN = "Weekly Tasks"
+        },
+        UI_WhenGetLottery = {
+          ContentEN = "Incense buff acquired"
+        },
         UI_Wiki_DefaultSearch = {
           ContentEN = "Search for entry title…"
         },
@@ -91066,21 +91072,21 @@ Gaming services will only be available to minors for 1 hour between 20:00 and 21
         },
         VoiceDes084 = {
           ContentEN = "About Being a Commissary"
-        },
-        VoiceDes085 = {
-          ContentEN = "About Filbert"
-        },
-        VoiceDes086 = {
-          ContentEN = "About Gluttony"
         }
       }
     end
   },
   {
-    MinKey = "VoiceDes087",
-    MaxKey = "WikiText_20101303",
+    MinKey = "VoiceDes085",
+    MaxKey = "WikiText_20101301",
     Loader = function()
       return {
+        VoiceDes085 = {
+          ContentEN = "About Filbert"
+        },
+        VoiceDes086 = {
+          ContentEN = "About Gluttony"
+        },
         VoiceDes087 = {
           ContentEN = "About Family"
         },
@@ -91616,7 +91622,15 @@ Her love for fairy tales has granted her the power to summon storybook friends, 
         },
         WikiText_20101301 = {
           ContentEN = "Avar Hrodland, captain of the 13th Legion's Snow Wolves squad and former instructor to {nickname2} during {性别2:his|her} time at the Imperial Military College. A seasoned and dependable soldier, respected both as a mentor and a comrade."
-        },
+        }
+      }
+    end
+  },
+  {
+    MinKey = "WikiText_20101302",
+    MaxKey = "WikiText_40500503",
+    Loader = function()
+      return {
         WikiText_20101302 = {
           ContentEN = [[
 Avar is the biological father of Daphne. Years ago, when Emperor Julius shifted the Empire's policy towards Charon citizens from leniency to suppression, Daphne's mother chose to divorce Avar and legally changed their daughter's surname to safeguard her future.
@@ -91625,15 +91639,7 @@ Avar agreed to the arrangement and, to prevent young Daphne from clinging to the
         },
         WikiText_20101303 = {
           ContentEN = "During the Lonza Fortress Operation, Avar uncovered Fulvis' conspiracy and was killed by Fulvis in an attempt to silence him."
-        }
-      }
-    end
-  },
-  {
-    MinKey = "WikiText_20101304",
-    MaxKey = "WikiText_40500505",
-    Loader = function()
-      return {
+        },
         WikiText_20101304 = {
           ContentEN = "In a final effort to ensure the truth behind the Lonza incident would not be buried, Avar devised a plan before his death. He faked the execution of {nickname2} and pledged loyalty to Fulvis, using the deception to secure {nickname2}'s escape. In doing so, he sacrificed his life and left behind an audio recording as vital evidence."
         },
@@ -92333,21 +92339,21 @@ Though it does not always cause heavy casualties, it is highly effective at spre
         },
         WikiText_40500503 = {
           ContentEN = "Officer Rhythm Fischer and the Noctoyagers engaged the entity underground. Although they managed to inflict significant damage, they were forced to retreat following an ambush by a second assailant."
-        },
-        WikiText_40500504 = {
-          ContentEN = "After initially escaping, the perpetrator shifted to a new pattern of attacks. Infiltrating the inner city, it killed several Solarian citizens and left behind graffiti bearing anti-Solarian slogans. This escalation drew the attention of Hyperborea's upper echelons, prompting direct intervention by the 13th Legion."
-        },
-        WikiText_40500505 = {
-          ContentEN = "The two assailants were later revealed to be subjects of a covert experiment conducted by the 6th Legion — Charon individuals who had undergone forced alchemical augmentation. In an effort to expose the truth behind these experiments, one of them — still retaining fragments of reason — aligned with the Forsakens and carried out targeted attacks in the inner city, aiming to provoke a formal investigation by the 13th Legion. However, upon realising that the Legion intended to suppress the truth, the assailant turned on their Forsaken allies, killing their own handlers."
         }
       }
     end
   },
   {
-    MinKey = "WikiText_40500506",
-    MaxKey = "voice_ch_char_Baiheng_vo_topic_01_4",
+    MinKey = "WikiText_40500504",
+    MaxKey = "voice_ch_char_Baiheng_vo_topic_01_2",
     Loader = function()
       return {
+        WikiText_40500504 = {
+          ContentEN = "After initially escaping, the perpetrator shifted to a new pattern of attacks. Infiltrating the inner city, it killed several Solarian citizens and left behind graffiti bearing anti-Solarian slogans. This escalation drew the attention of Hyperborea's upper echelons, prompting direct intervention by the 13th Legion."
+        },
+        WikiText_40500505 = {
+          ContentEN = "The two assailants were later revealed to be subjects of a covert experiment conducted by the 6th Legion — Charon individuals who had undergone forced alchemical augmentation. In an effort to expose the truth behind these experiments, one of them — still retaining fragments of reason — aligned with the Forsakens and carried out targeted attacks in the inner city, aiming to provoke a formal investigation by the 13th Legion. However, upon realising that the Legion intended to suppress the truth, the assailant turned on their Forsaken allies, killing their own handlers."
+        },
         WikiText_40500506 = {
           ContentEN = "The case concluded with the death of one assailant and the capture of the other by the 13th Legion. Due to its connection with classified military operations, the full details of the incident were never disclosed to the public."
         },
@@ -93010,21 +93016,21 @@ While a healer may ease affliction, defying fate is beyond us. I can offer a rem
         },
         voice_ch_char_Baiheng_vo_topic_01_2 = {
           ContentEN = "In my time... medication was not the primary means of healing. People practised a miraculous healing art called \"Zhuyou\" to ward off illness."
-        },
-        voice_ch_char_Baiheng_vo_topic_01_3 = {
-          ContentEN = "While this method could bring healing and peace, it demanded the sacrifice of a healer's very life force. None of us lived to see old age — pouring out our essence unto death was the only path we knew."
-        },
-        voice_ch_char_Baiheng_vo_topic_01_4 = {
-          ContentEN = "The Hall of Ephemerality may now be but a relic of time, yet the path of healing and saving lives has never lacked successors. Even under the heaviest burdens, there will always be those who press forward with unwavering resolve."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Baiheng_vo_topic_02_1",
-    MaxKey = "voice_ch_char_Feina_vo_be_hit_r02",
+    MinKey = "voice_ch_char_Baiheng_vo_topic_01_3",
+    MaxKey = "voice_ch_char_Feina_vo_battlestart",
     Loader = function()
       return {
+        voice_ch_char_Baiheng_vo_topic_01_3 = {
+          ContentEN = "While this method could bring healing and peace, it demanded the sacrifice of a healer's very life force. None of us lived to see old age — pouring out our essence unto death was the only path we knew."
+        },
+        voice_ch_char_Baiheng_vo_topic_01_4 = {
+          ContentEN = "The Hall of Ephemerality may now be but a relic of time, yet the path of healing and saving lives has never lacked successors. Even under the heaviest burdens, there will always be those who press forward with unwavering resolve."
+        },
         voice_ch_char_Baiheng_vo_topic_02_1 = {
           ContentEN = "Death is like a lamp extinguished — all traces vanish, all voices fade. That isolation, that profound stillness, consumes every glimmer of hope and possibility. If it lies within my power, I would spare any patient from falling into such an abyss."
         },
@@ -93606,21 +93612,21 @@ We used to celebrate birthdays back in Arcano too... but those were all just cop
         },
         voice_ch_char_Feina_vo_battlestart = {
           ContentEN = "What a huge garden!"
-        },
-        voice_ch_char_Feina_vo_be_hit_heavy_r02 = {
-          ContentEN = "I'm not scared!"
-        },
-        voice_ch_char_Feina_vo_be_hit_r02 = {
-          ContentEN = "Don't touch me!"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Feina_vo_birthday",
-    MaxKey = "voice_ch_char_Kajia_vo_topic_04_2",
+    MinKey = "voice_ch_char_Feina_vo_be_hit_heavy_r02",
+    MaxKey = "voice_ch_char_Kajia_vo_topic_03_4",
     Loader = function()
       return {
+        voice_ch_char_Feina_vo_be_hit_heavy_r02 = {
+          ContentEN = "I'm not scared!"
+        },
+        voice_ch_char_Feina_vo_be_hit_r02 = {
+          ContentEN = "Don't touch me!"
+        },
         voice_ch_char_Feina_vo_birthday = {
           ContentEN = "On the day of {性别:his|her} birthday, {性别:Mr|Miss} White Unicorn returned to {性别:his|her} cosy little home. The pure white bird brought cinnamon leaves; the magician chanted spells that brought laughter; and the brave knight stood faithfully by {性别:his|her} side, just like before. Flames danced merrily in the stove, while snowflakes delivered distant blessings from the sky. The little home brimmed with great happiness..."
         },
@@ -94204,21 +94210,21 @@ I am Hellfire, and I'll show you what hell is truly like!]]
         },
         voice_ch_char_Kajia_vo_topic_03_4 = {
           ContentEN = "Aww, so impatient. That's not how you win my heart, you know."
-        },
-        voice_ch_char_Kajia_vo_topic_04_1 = {
-          ContentEN = "Huh? You mean the old lady? Maybe. Annoying as hell, always nagging. But... she wasn't bad, I guess."
-        },
-        voice_ch_char_Kajia_vo_topic_04_2 = {
-          ContentEN = "She taught me a few things. How to read blueprints, how to take apart the core of a Phoxichor device. Why the sudden interest?"
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Kajia_vo_topic_04_3",
-    MaxKey = "voice_ch_char_Maer_vo_be_hit_heavy_r02",
+    MinKey = "voice_ch_char_Kajia_vo_topic_04_1",
+    MaxKey = "voice_ch_char_Maer_vo_battlestart",
     Loader = function()
       return {
+        voice_ch_char_Kajia_vo_topic_04_1 = {
+          ContentEN = "Huh? You mean the old lady? Maybe. Annoying as hell, always nagging. But... she wasn't bad, I guess."
+        },
+        voice_ch_char_Kajia_vo_topic_04_2 = {
+          ContentEN = "She taught me a few things. How to read blueprints, how to take apart the core of a Phoxichor device. Why the sudden interest?"
+        },
         voice_ch_char_Kajia_vo_topic_04_3 = {
           ContentEN = "Ah... Dead. Overdosed on something. Lips went blue, drool running down her face. Not a pretty way to go."
         },
@@ -94798,19 +94804,19 @@ so I suppose I could lend a hand. In my own personal capacity, of course.]]
         },
         voice_ch_char_Maer_vo_battlestart = {
           ContentEN = "Let's see what we can find this time!"
-        },
-        voice_ch_char_Maer_vo_be_hit_heavy_r01 = {
-          ContentEN = "That really hurt!"
-        },
-        voice_ch_char_Maer_vo_be_hit_heavy_r02 = {ContentEN = "Owwww!"}
+        }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Maer_vo_birthday",
-    MaxKey = "voice_ch_char_Shuimu_vo_battleidle",
+    MinKey = "voice_ch_char_Maer_vo_be_hit_heavy_r01",
+    MaxKey = "voice_ch_char_Shuimu02_vo_skill02_r03",
     Loader = function()
       return {
+        voice_ch_char_Maer_vo_be_hit_heavy_r01 = {
+          ContentEN = "That really hurt!"
+        },
+        voice_ch_char_Maer_vo_be_hit_heavy_r02 = {ContentEN = "Owwww!"},
         voice_ch_char_Maer_vo_birthday = {
           ContentEN = "Happy Birthday! Look, I made this for you — a little Plumpytail doll, just like mine~ You've been dying to give Plumpytail a good squeeze, haven't you? Hehe, this reticent detective has figured you out!"
         },
@@ -95398,21 +95404,21 @@ Delicious ones, you say?]]
         },
         voice_ch_char_Shuimu02_vo_skill02_r03 = {
           ContentEN = "Guests who make too much noise… will be punished."
-        },
-        voice_ch_char_Shuimu_vo_appear = {
-          ContentEN = "Are you inviting me on a date?"
-        },
-        voice_ch_char_Shuimu_vo_battleidle = {
-          ContentEN = "Hurry up! I don't want to ruin our date by being late."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Shuimu_vo_battlestart",
-    MaxKey = "voice_ch_char_Tuosi_vo_die_r01",
+    MinKey = "voice_ch_char_Shuimu_vo_appear",
+    MaxKey = "voice_ch_char_Tuosi_vo_companio_04",
     Loader = function()
       return {
+        voice_ch_char_Shuimu_vo_appear = {
+          ContentEN = "Are you inviting me on a date?"
+        },
+        voice_ch_char_Shuimu_vo_battleidle = {
+          ContentEN = "Hurry up! I don't want to ruin our date by being late."
+        },
         voice_ch_char_Shuimu_vo_battlestart = {
           ContentEN = "My venom is surging like my passion for love..."
         },
@@ -95998,21 +96004,21 @@ Ah, an original composition of yours... Such an enviable gift. Might I have the 
         },
         voice_ch_char_Tuosi_vo_companio_04 = {
           ContentEN = "Your mimicry is extraordinary. Even the finest stage prop artists couldn't craft something so exquisitely detailed."
-        },
-        voice_ch_char_Tuosi_vo_companio_05 = {
-          ContentEN = "I have no need for a mirror to continuously remind me of my own grotesqueness."
-        },
-        voice_ch_char_Tuosi_vo_die_r01 = {
-          ContentEN = "My final act... is done."
         }
       }
     end
   },
   {
-    MinKey = "voice_ch_char_Tuosi_vo_die_r02",
-    MaxKey = "voice_ch_char_Yuming_vo_skill02_r01",
+    MinKey = "voice_ch_char_Tuosi_vo_companio_05",
+    MaxKey = "voice_ch_char_Yuming_vo_skill01_r01",
     Loader = function()
       return {
+        voice_ch_char_Tuosi_vo_companio_05 = {
+          ContentEN = "I have no need for a mirror to continuously remind me of my own grotesqueness."
+        },
+        voice_ch_char_Tuosi_vo_die_r01 = {
+          ContentEN = "My final act... is done."
+        },
         voice_ch_char_Tuosi_vo_die_r02 = {
           ContentEN = "Here's to... a brand-new world..."
         },
@@ -96603,21 +96609,21 @@ Yale: Peter Piker p-picked a peck of p-p-peckled peppers...
         voice_ch_char_Yuming_vo_revive = {
           ContentEN = "Do the shackles pursue even those who took refuge in death?"
         },
-        voice_ch_char_Yuming_vo_skill01_r01 = {ContentEN = "Shatter."},
+        voice_ch_char_Yuming_vo_skill01_r01 = {ContentEN = "Shatter."}
+      }
+    end
+  },
+  {
+    MinKey = "voice_ch_char_Yuming_vo_skill01_r02",
+    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
+    Loader = function()
+      return {
         voice_ch_char_Yuming_vo_skill01_r02 = {
           ContentEN = "Starfall strike."
         },
         voice_ch_char_Yuming_vo_skill02_r01 = {
           ContentEN = "Judgment falls!"
-        }
-      }
-    end
-  },
-  {
-    MinKey = "voice_ch_char_Yuming_vo_skill02_r02",
-    MaxKey = "voice_ch_char_Zhiliu_vo_welcome",
-    Loader = function()
-      return {
+        },
         voice_ch_char_Yuming_vo_skill02_r02 = {
           ContentEN = "Xuanjiao, rend the front."
         },

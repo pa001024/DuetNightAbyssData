@@ -14235,6 +14235,22 @@ return ReadOnly("Reward", {
     Sound = "SOUND_ITEM_NORMAL",
     Type = T.RT_22
   },
+  [12092] = {
+    Count = T.RT_1005,
+    Id = {
+      [1] = 320301,
+      [2] = 3011104,
+      [3] = 20113,
+      [4] = 40101,
+      [5] = 70088,
+      [6] = 80074
+    },
+    Mode = "Fixed",
+    Rarity = 5,
+    RewardId = 12092,
+    Sound = "SOUND_ITEM_NORMAL",
+    Type = T.RT_1006
+  },
   [12093] = {
     Count = T.RT_1005,
     Id = {

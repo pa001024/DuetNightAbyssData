@@ -29793,7 +29793,7 @@
                 "num": 1,
                 "limit": 1,
                 "subTabId": 1402,
-                "sequence": 1435,
+                "sequence": 1436,
                 "startTime": 1796004000,
                 "endTime": 1800219600,
                 "isSpPopup": 1
@@ -30098,6 +30098,22 @@
                 "limit": 1,
                 "subTabId": 1402,
                 "sequence": 1416,
+                "startTime": 1796004000,
+                "endTime": 1800219600,
+                "isSpPopup": 1
+              },
+              {
+                "id": 140640,
+                "itemType": "WeaponAccessory",
+                "typeId": 30001,
+                "typeName": "腾龙诀",
+                "price": 6,
+                "priceType": 111,
+                "priceName": "虹色棱镜",
+                "num": 1,
+                "limit": 1,
+                "subTabId": 1402,
+                "sequence": 1435,
                 "startTime": 1796004000,
                 "endTime": 1800219600,
                 "isSpPopup": 1

@@ -179446,6 +179446,7 @@ In the slums, she knocks on a weathered door. In the square, she sits beside a g
           DialogueId = 12081700,
           GUID = "1E3EC9E8",
           NextDialogue = 12081701,
+          Scripts = "PlayOrStopBGM{PlayType{\"Play\"},SoundType{\"SOUND_BGM\"},EventPath{\"event:/bgm/mute\"},RelatedRegionId{\"106001\"}}",
           SpeakNpcId = 270003
         },
         [12081701] = {

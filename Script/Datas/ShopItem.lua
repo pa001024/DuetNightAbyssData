@@ -65,16 +65,17 @@ T.RT_63 = {12094}
 T.RT_64 = {4030042}
 T.RT_65 = {12093}
 T.RT_66 = {4030053}
-T.RT_67 = {
+T.RT_67 = {12092}
+T.RT_68 = {
   160111,
   160316,
   1601084
 }
-T.RT_68 = {160118, 160317}
-T.RT_69 = {160132, 160318}
-T.RT_70 = {160133, 160319}
-T.RT_71 = {MONTH = 1}
-T.RT_72 = {10040102}
+T.RT_69 = {160118, 160317}
+T.RT_70 = {160132, 160318}
+T.RT_71 = {160133, 160319}
+T.RT_72 = {MONTH = 1}
+T.RT_73 = {10040102}
 local LocalTimeProxy = (DataMgr or {}).LocalTimeProxy or function(x)
   return x
 end
@@ -19157,6 +19158,7 @@ return ReadOnly("ShopItem", {
     SoldOutDisplay = true,
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1401,
+    SuitRewardId = T.RT_67,
     TypeId = 3011104,
     TypeNum = 1
   },
@@ -19173,6 +19175,7 @@ return ReadOnly("ShopItem", {
     SoldOutDisplay = true,
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1401,
+    SuitRewardId = T.RT_67,
     TypeId = 20113,
     TypeNum = 1
   },
@@ -19237,6 +19240,7 @@ return ReadOnly("ShopItem", {
     SoldOutDisplay = true,
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1401,
+    SuitRewardId = T.RT_67,
     TypeId = 40101,
     TypeNum = 1
   },
@@ -19301,6 +19305,7 @@ return ReadOnly("ShopItem", {
     SoldOutDisplay = true,
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1401,
+    SuitRewardId = T.RT_67,
     TypeId = 70088,
     TypeNum = 1
   },
@@ -19365,6 +19370,7 @@ return ReadOnly("ShopItem", {
     SoldOutDisplay = true,
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1401,
+    SuitRewardId = T.RT_67,
     TypeId = 80074,
     TypeNum = 1
   },
@@ -19429,6 +19435,7 @@ return ReadOnly("ShopItem", {
     SoldOutDisplay = true,
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1401,
+    SuitRewardId = T.RT_67,
     TypeId = 320301,
     TypeNum = 1
   },
@@ -19743,7 +19750,7 @@ return ReadOnly("ShopItem", {
     Price = 6,
     PriceType = 111,
     PurchaseLimit = 1,
-    Sequence = 1435,
+    Sequence = 1436,
     SoldOutDisplay = true,
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1402,
@@ -20054,6 +20061,22 @@ return ReadOnly("ShopItem", {
     StartTime = LocalTimeProxy(1796004000),
     SubTabId = 1402,
     TypeId = 10049,
+    TypeNum = 1
+  },
+  [140640] = {
+    EndTime = LocalTimeProxy(1800219600),
+    IsAccessItem = 2,
+    IsSpPopup = 1,
+    ItemId = 140640,
+    ItemType = "WeaponAccessory",
+    Price = 6,
+    PriceType = 111,
+    PurchaseLimit = 1,
+    Sequence = 1435,
+    SoldOutDisplay = true,
+    StartTime = LocalTimeProxy(1796004000),
+    SubTabId = 1402,
+    TypeId = 30001,
     TypeNum = 1
   },
   [150001] = {
@@ -23053,7 +23076,7 @@ return ReadOnly("ShopItem", {
     Price = 6,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_67,
+    RexclusionGroup = T.RT_68,
     Sequence = 104,
     ShowBonus = 2030,
     StartTime = LocalTimeProxy(1672545600),
@@ -23171,7 +23194,7 @@ return ReadOnly("ShopItem", {
     Price = 6,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_68,
+    RexclusionGroup = T.RT_69,
     Sequence = 114,
     ShowBonus = 2030,
     StartTime = LocalTimeProxy(1766408400),
@@ -23411,7 +23434,7 @@ return ReadOnly("ShopItem", {
     Price = 6,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_69,
+    RexclusionGroup = T.RT_70,
     Sequence = 244,
     ShowBonus = 1530,
     StartTime = LocalTimeProxy(1772503200),
@@ -23429,7 +23452,7 @@ return ReadOnly("ShopItem", {
     Price = 6,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_70,
+    RexclusionGroup = T.RT_71,
     Sequence = 243,
     ShowBonus = 2030,
     StartTime = LocalTimeProxy(1770602400),
@@ -24541,7 +24564,7 @@ return ReadOnly("ShopItem", {
     Price = 1280,
     PriceType = 99,
     PurchaseLimit = 1,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 100,
     ShowBonus = 110,
     StartTime = LocalTimeProxy(1672545600),
@@ -24557,7 +24580,7 @@ return ReadOnly("ShopItem", {
     Price = 980,
     PriceType = 99,
     PurchaseLimit = 1,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 99,
     ShowBonus = 100,
     StartTime = LocalTimeProxy(1672545600),
@@ -24801,7 +24824,7 @@ return ReadOnly("ShopItem", {
     Price = 2680,
     PriceType = 99,
     PurchaseLimit = 1,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 101,
     ShowBonus = 270,
     StartTime = LocalTimeProxy(1770602400),
@@ -24818,7 +24841,7 @@ return ReadOnly("ShopItem", {
     Price = 1280,
     PriceType = 99,
     PurchaseLimit = 1,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 98,
     ShowBonus = 480,
     StartTime = LocalTimeProxy(1770602400),
@@ -24835,7 +24858,7 @@ return ReadOnly("ShopItem", {
     Price = 1280,
     PriceType = 99,
     PurchaseLimit = 1,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 97,
     ShowBonus = 360,
     StartTime = LocalTimeProxy(1770602400),
@@ -24852,7 +24875,7 @@ return ReadOnly("ShopItem", {
     Price = 1280,
     PriceType = 99,
     PurchaseLimit = 1,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 96,
     ShowBonus = 360,
     StartTime = LocalTimeProxy(1770602400),
@@ -24868,7 +24891,7 @@ return ReadOnly("ShopItem", {
     Price = 2680,
     PriceType = 99,
     PurchaseLimit = 3,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 101,
     ShowBonus = 270,
     StartTime = LocalTimeProxy(1772312400),
@@ -24884,7 +24907,7 @@ return ReadOnly("ShopItem", {
     Price = 1280,
     PriceType = 99,
     PurchaseLimit = 5,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 98,
     ShowBonus = 480,
     StartTime = LocalTimeProxy(1772312400),
@@ -24900,7 +24923,7 @@ return ReadOnly("ShopItem", {
     Price = 1280,
     PriceType = 99,
     PurchaseLimit = 5,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 97,
     ShowBonus = 360,
     StartTime = LocalTimeProxy(1772312400),
@@ -24916,7 +24939,7 @@ return ReadOnly("ShopItem", {
     Price = 1280,
     PriceType = 99,
     PurchaseLimit = 5,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 96,
     ShowBonus = 360,
     StartTime = LocalTimeProxy(1772312400),
@@ -24950,7 +24973,7 @@ return ReadOnly("ShopItem", {
     Price = 2680,
     PriceType = 99,
     PurchaseLimit = 3,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Sequence = 102,
     ShowBonus = 140,
     StartTime = LocalTimeProxy(1785117600),
@@ -25215,7 +25238,7 @@ return ReadOnly("ShopItem", {
     Price = 128,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_67,
+    RexclusionGroup = T.RT_68,
     Sequence = 10,
     StartTime = LocalTimeProxy(1764018001),
     SubTabId = 1606,
@@ -25231,7 +25254,7 @@ return ReadOnly("ShopItem", {
     Price = 128,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_68,
+    RexclusionGroup = T.RT_69,
     Sequence = 11,
     StartTime = LocalTimeProxy(1770667201),
     SubTabId = 1606,
@@ -25247,7 +25270,7 @@ return ReadOnly("ShopItem", {
     Price = 98,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_69,
+    RexclusionGroup = T.RT_70,
     Sequence = 12,
     StartTime = LocalTimeProxy(1775466001),
     SubTabId = 1606,
@@ -25263,7 +25286,7 @@ return ReadOnly("ShopItem", {
     Price = 128,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_70,
+    RexclusionGroup = T.RT_71,
     Sequence = 13,
     StartTime = LocalTimeProxy(1775466001),
     SubTabId = 1606,
@@ -26712,7 +26735,7 @@ return ReadOnly("ShopItem", {
     UnlockLevel = 35
   },
   [702011] = {
-    ItemCondition = T.RT_72,
+    ItemCondition = T.RT_73,
     ItemId = 702011,
     ItemType = "Resource",
     Price = 4,
@@ -26725,7 +26748,7 @@ return ReadOnly("ShopItem", {
     TypeNum = 1
   },
   [702012] = {
-    ItemCondition = T.RT_72,
+    ItemCondition = T.RT_73,
     ItemId = 702012,
     ItemType = "Resource",
     Price = 4,
@@ -26738,7 +26761,7 @@ return ReadOnly("ShopItem", {
     TypeNum = 1
   },
   [702013] = {
-    ItemCondition = T.RT_72,
+    ItemCondition = T.RT_73,
     ItemId = 702013,
     ItemType = "Resource",
     Price = 10,
@@ -27096,7 +27119,7 @@ return ReadOnly("ShopItem", {
     Price = 20,
     PriceType = 210,
     PurchaseLimit = 5,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Require = 801009,
     Sequence = 5,
     StartTime = LocalTimeProxy(1672545600),
@@ -27943,7 +27966,7 @@ return ReadOnly("ShopItem", {
     Price = 20,
     PriceType = 210,
     PurchaseLimit = 5,
-    RefreshTime = T.RT_71,
+    RefreshTime = T.RT_72,
     Require = 802010,
     Sequence = 5,
     StartTime = LocalTimeProxy(1672545600),
@@ -31022,7 +31045,7 @@ return ReadOnly("ShopItem", {
     Price = 6,
     PriceType = 99,
     PurchaseLimit = 1,
-    RexclusionGroup = T.RT_67,
+    RexclusionGroup = T.RT_68,
     Sequence = 673,
     ShowBonus = 2030,
     StartTime = LocalTimeProxy(1796004000),

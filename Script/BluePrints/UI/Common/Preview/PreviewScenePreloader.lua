@@ -74,17 +74,17 @@ function M:Preload(ViewUI, InstanceKey, OnDone, Timeout)
   return true
 end
 
-function M:Release()
-  if not Active then
+function M:Release(InstanceKey, bKeepWorldLoaded)
+  local Session = Active
+  if not Session or InstanceKey and Session.InstanceKey ~= InstanceKey then
     return
   end
-  local Session = Active
   Active = nil
   if IsValid(Session.ViewUI) then
     Session.ViewUI:RemoveTimer(TIMER_KEY)
   end
   if Session.Service then
-    Session.Service:UnloadScene()
+    Session.Service:UnloadScene(bKeepWorldLoaded)
   end
   Session.Callbacks = nil
 end

@@ -1593,10 +1593,25 @@ function M:ShowDefaultArmoryPreview(DummyAvatar, CharData, WeaponData, bBackgrou
   self.ActorController = Controller
   if WeaponData then
     Controller:ChangeWeaponModel(WeaponData)
-    local WeaponTag = WeaponData.IsMelee and WeaponData:IsMelee() and "Melee" or "Ranged"
-    Controller:SetMontageAndCamera("Weapon", WeaponTag)
+  end
+  
+  local function ApplyMontageAndCamera()
+    if WeaponData then
+      local WeaponTag = WeaponData.IsMelee and WeaponData:IsMelee() and "Melee" or "Ranged"
+      Controller:SetMontageAndCamera("Weapon", WeaponTag)
+    else
+      Controller:SetMontageAndCamera("Char", "Char", "Char")
+    end
+  end
+  
+  if Controller.bPreviewSceneLoaded and Controller:IsSceneActorLoading() then
+    Controller:DoSomethingWithScene("RankingDefaultPreviewCamera", function()
+      if Controller:WaitForPreviewSceneLoadFinished() and IsValid(self) and not self._bStackCovered and self._DefaultArmoryArgs == PreviewArgs and self.ActorController == Controller and Controller:IsViewTarget() then
+        ApplyMontageAndCamera()
+      end
+    end)
   else
-    Controller:SetMontageAndCamera("Char", "Char", "Char")
+    ApplyMontageAndCamera()
   end
   Controller:HidePlayerActor(M.RankEmptyPreviewTag, true == bBackgroundOnly)
   Controller:HideWeaponActor(M.RankEmptyPreviewTag, true == bBackgroundOnly)

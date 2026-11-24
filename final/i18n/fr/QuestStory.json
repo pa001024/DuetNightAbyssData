@@ -114763,6 +114763,17 @@
         "desc": "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nElle compte maintenant traverser les Installations de forge souterraines avec Halogi afin d’assister à un « spectacle ».",
         "nodes": [
           {
+            "id": "17954167804323462165",
+            "type": "PlayOrStopBGMNode",
+            "name": "BGM节点",
+            "resource": "bgm/1_4/0166_story_danger",
+            "srId": 106301,
+            "pos": [
+              -11815,
+              8232
+            ]
+          },
+          {
             "id": "17897233236675741076",
             "type": "TalkNode",
             "name": "对话节点",
@@ -114817,6 +114828,17 @@
         "name": "Assister au début du « spectacle »",
         "desc": "Après l’échec de sa tentative pour soudoyer Carnot, Katya reste pourtant très confiante et affirme que tout est sous contrôle.\nKatya et Halogi se sont infiltrés dans la Gare des Cent-Fleurs depuis les Installations de forge souterraines. Selon Katya, l’acteur principal est désormais en place et le spectacle peut commencer.",
         "nodes": [
+          {
+            "id": "17954176240398649271",
+            "type": "PlayOrStopBGMNode",
+            "name": "BGM节点",
+            "resource": "bgm/1_4/0166_story_danger",
+            "srId": 106001,
+            "pos": [
+              -38435,
+              -6345
+            ]
+          },
           {
             "id": "17898953346311161422",
             "type": "TalkNode",
@@ -115057,7 +115079,28 @@
               -87937,
               -11559
             ]
+          },
+          {
+            "id": "179541772354210377516",
+            "type": "PlayOrStopBGMNode",
+            "name": "BGM节点",
+            "resource": "bgm/1_4/0168_boss_haluoji",
+            "srId": 106001,
+            "pos": [
+              -87937,
+              -11559
+            ]
+          },
+          {
+            "id": "1795435204139525",
+            "type": "PlayOrStopBGMNode",
+            "name": "BGM节点",
+            "resource": "bgm/1_4/0168_boss_haluoji"
           }
+        ],
+        "startIds": [
+          "17899755686476918515",
+          "179541772354210377516"
         ]
       },
       {
@@ -115066,9 +115109,24 @@
         "desc": "Une exécution s’impose : débarrassez-vous de ce parasite.",
         "nodes": [
           {
+            "id": "179541790601215561753",
+            "type": "PlayOrStopBGMNode",
+            "name": "BGM节点",
+            "resource": "bgm/1_4/0166_story_danger"
+          },
+          {
             "id": "17899903178253459256",
             "type": "TalkNode",
             "name": "SQ_Task_12082200",
+            "next": [
+              "17954181832821935"
+            ]
+          },
+          {
+            "id": "17954181832821935",
+            "type": "PlayOrStopBGMNode",
+            "name": "BGM节点",
+            "resource": "bgm/cbt03/0080_story_the_abandoned_theme",
             "next": [
               "17899909664583461994"
             ]

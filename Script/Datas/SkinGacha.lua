@@ -275,6 +275,8 @@ return ReadOnly("SkinGacha", {
     TabId = 9
   },
   [9010] = {
+    BgBGM = "event:/bgm/1_8/0196_kajia_skin",
+    BgMusic = "event:/ui/btc/gacha_pool_kajia_skin01",
     BubbleShowGoods = {140584},
     ConditionId = 4041,
     DisplayCostRes = T.RT_1,

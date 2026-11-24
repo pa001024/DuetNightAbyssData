@@ -66,9 +66,9 @@ function M:TryOpenGuildWarGroupConfirm()
   if not GuildWarUtils.IsOfficalRaidTime() then
     return
   end
-  local IsNotFirstRaidTime = EMCache:Get("FirstRaidTime", true)
-  DebugPrint("ljl@ TryOpenGuildWarGroupConfirm 本地缓存是否打开过: ", IsNotFirstRaidTime)
-  if IsNotFirstRaidTime then
+  local IsPreRaidRewardGot = RaidSeasons:IsPreRaidRewardGot()
+  DebugPrint("ljl@ TryOpenGuildWarGroupConfirm 当前赛季预选赛奖励是否已领取: ", IsPreRaidRewardGot)
+  if IsPreRaidRewardGot then
     return
   end
   if GuildWarUtils.IsFloorMode() then
@@ -80,7 +80,6 @@ function M:TryOpenGuildWarGroupConfirm()
     DebugPrint("ljl@ TryOpenGuildWarGroupConfirm OldMode 没参加预选赛")
     return
   end
-  EMCache:Set("FirstRaidTime", true, true)
   local GuildWarGroupConfirm = UIManager(self):LoadUINew("GuildWarGroupConfirm")
   if GuildWarGroupConfirm then
     GuildWarGroupConfirm:Init()
@@ -106,14 +105,15 @@ function M:TryOpenGuildWarRankConfirm()
     DebugPrint("ljl@ TryOpenGuildWarRankConfirm 没有配置奖励, CurrentRaidSeasonId=", CurrentRaidSeasonId, " PreRaidGroupId=", RaidSeasons.PreRaidGroupId, " FinalRank=", FinalRank)
     return
   end
-  local IsNotFirstRaidEnd = EMCache:Get("FirstRaidEnd", true)
+  local FirstRaidEndKey = "FirstRaidEnd_" .. CurrentRaidSeasonId
+  local IsNotFirstRaidEnd = EMCache:Get(FirstRaidEndKey, true)
   DebugPrint("ljl@ TryOpenGuildWarRankConfirm 本地缓存是否打开过: ", IsNotFirstRaidEnd)
   if IsNotFirstRaidEnd then
     return
   end
   DebugPrint("ljl@ TryOpenGuildWarRankConfirm RaidGroupId=", RaidSeasons.RaidGroupId)
   if RaidSeasons.RaidGroupId > 0 then
-    EMCache:Set("FirstRaidEnd", true, true)
+    EMCache:Set(FirstRaidEndKey, true, true)
     local GuildWarGroupConfirm = UIManager(self):LoadUINew("GuildWarGroupConfirm")
     if GuildWarGroupConfirm then
       GuildWarGroupConfirm:Init()
