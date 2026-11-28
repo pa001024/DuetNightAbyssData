@@ -353,7 +353,6 @@ async function affixes(ctx: ModuleContext, skill: SkillArtifacts): Promise<VNode
                 if (skillTypes.length > 0) skillOut.skillTypes = skillTypes
                 if (Object.keys(skillOut).length > 0) out.addSkillLevel = skillOut
             }
-            put(out, "passiveEffectId", toNumber(row.PassiveEffectID))
             if (isRow(row.ActivateSkills)) out.activateSkills = row.ActivateSkills
             const replacements = await affixSkillReplacements(ctx, skill, id, row)
             if (replacements) out.skillReplacements = replacements
@@ -376,7 +375,6 @@ function inlays(ctx: ModuleContext): VNodeTree[] {
     const breakdownTable = objectTable(ctx, "DNASeasonInlayBreakdown")
     return entriesById(tableValue(ctx, "DNASeasonEquipInlay")).map(([id, row]) => {
         const out: Record<string, VNodeTree> = { id }
-        put(out, "inlayType", toNumber(row.InlayType))
         const affixIdsBySlot: Record<string, number[]> = {}
         if (isRow(row.InlayAffixId)) {
             for (const [affixId, slotTypes] of Object.entries(row.InlayAffixId)) {

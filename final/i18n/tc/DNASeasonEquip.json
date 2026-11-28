@@ -5475,7 +5475,6 @@
         {
           "attr": "减伤",
           "addType": "Value",
-          "individualRateZone": 1,
           "isPercent": true
         }
       ],
@@ -5541,7 +5540,6 @@
         {
           "attr": "减伤",
           "addType": "Value",
-          "individualRateZone": 1,
           "isPercent": true
         }
       ],
@@ -6040,7 +6038,6 @@
         {
           "attr": "近战增伤",
           "addType": "Value",
-          "tag": "Melee",
           "isPercent": true
         }
       ],
@@ -6065,7 +6062,6 @@
         {
           "attr": "远程增伤",
           "addType": "Value",
-          "tag": "Ranged",
           "isPercent": true
         }
       ],
@@ -6090,7 +6086,6 @@
         {
           "attr": "技能伤害",
           "addType": "Value",
-          "tag": "Skill",
           "isPercent": true
         }
       ],
@@ -6115,7 +6110,6 @@
         {
           "attr": "召唤物伤害",
           "addType": "Value",
-          "tag": "Summon",
           "isPercent": true
         }
       ],
@@ -7344,7 +7338,6 @@
         {
           "attr": "减伤",
           "addType": "Value",
-          "individualRateZone": 1,
           "isPercent": true
         }
       ],
@@ -7741,7 +7734,6 @@
         {
           "attr": "减伤",
           "addType": "Value",
-          "individualRateZone": 1,
           "isPercent": true
         }
       ],
@@ -7761,7 +7753,6 @@
     {
       "id": 2001,
       "plan": 4,
-      "passiveEffectId": 9001,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7770,7 +7761,6 @@
     {
       "id": 2002,
       "plan": 4,
-      "passiveEffectId": 9002,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7779,7 +7769,6 @@
     {
       "id": 2003,
       "plan": 4,
-      "passiveEffectId": 9003,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7788,7 +7777,6 @@
     {
       "id": 2004,
       "plan": 4,
-      "passiveEffectId": 9004,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7797,7 +7785,6 @@
     {
       "id": 2005,
       "plan": 4,
-      "passiveEffectId": 9005,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7806,7 +7793,6 @@
     {
       "id": 2006,
       "plan": 4,
-      "passiveEffectId": 9006,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7815,7 +7801,6 @@
     {
       "id": 2007,
       "plan": 4,
-      "passiveEffectId": 9007,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7824,7 +7809,6 @@
     {
       "id": 2008,
       "plan": 4,
-      "passiveEffectId": 9008,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7833,7 +7817,6 @@
     {
       "id": 2009,
       "plan": 4,
-      "passiveEffectId": 9009,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7842,7 +7825,6 @@
     {
       "id": 2010,
       "plan": 4,
-      "passiveEffectId": 9010,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7851,7 +7833,6 @@
     {
       "id": 2011,
       "plan": 4,
-      "passiveEffectId": 9011,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7860,7 +7841,6 @@
     {
       "id": 2012,
       "plan": 4,
-      "passiveEffectId": 9012,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7869,7 +7849,6 @@
     {
       "id": 2013,
       "plan": 4,
-      "passiveEffectId": 9013,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7878,7 +7857,6 @@
     {
       "id": 2014,
       "plan": 4,
-      "passiveEffectId": 9014,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -7887,7 +7865,6 @@
     {
       "id": 2015,
       "plan": 4,
-      "passiveEffectId": 9015,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -8126,7 +8103,6 @@
         {
           "attr": "召唤物伤害",
           "addType": "Value",
-          "tag": "Summon",
           "isPercent": true
         }
       ],
@@ -8167,7 +8143,6 @@
         {
           "attr": "召唤物伤害",
           "addType": "Value",
-          "tag": "Summon",
           "isPercent": true
         }
       ],
@@ -8208,7 +8183,6 @@
         {
           "attr": "召唤物伤害",
           "addType": "Value",
-          "tag": "Summon",
           "isPercent": true
         }
       ],
@@ -8249,7 +8223,6 @@
         {
           "attr": "召唤物伤害",
           "addType": "Value",
-          "tag": "Summon",
           "isPercent": true
         }
       ],
@@ -8290,7 +8263,6 @@
         {
           "attr": "召唤物伤害",
           "addType": "Value",
-          "tag": "Summon",
           "isPercent": true
         }
       ],
@@ -8331,7 +8303,6 @@
         {
           "attr": "远程增伤",
           "addType": "Value",
-          "tag": "Ranged",
           "isPercent": true
         }
       ],
@@ -8372,7 +8343,6 @@
         {
           "attr": "远程增伤",
           "addType": "Value",
-          "tag": "Ranged",
           "isPercent": true
         }
       ],
@@ -8413,7 +8383,6 @@
         {
           "attr": "远程增伤",
           "addType": "Value",
-          "tag": "Ranged",
           "isPercent": true
         }
       ],
@@ -8454,7 +8423,6 @@
         {
           "attr": "远程增伤",
           "addType": "Value",
-          "tag": "Ranged",
           "isPercent": true
         }
       ],
@@ -8495,7 +8463,6 @@
         {
           "attr": "远程增伤",
           "addType": "Value",
-          "tag": "Ranged",
           "isPercent": true
         }
       ],
@@ -8536,7 +8503,6 @@
         {
           "attr": "技能伤害",
           "addType": "Value",
-          "tag": "Skill",
           "isPercent": true
         }
       ],
@@ -8577,7 +8543,6 @@
         {
           "attr": "技能伤害",
           "addType": "Value",
-          "tag": "Skill",
           "isPercent": true
         }
       ],
@@ -8618,7 +8583,6 @@
         {
           "attr": "技能伤害",
           "addType": "Value",
-          "tag": "Skill",
           "isPercent": true
         }
       ],
@@ -8659,7 +8623,6 @@
         {
           "attr": "技能伤害",
           "addType": "Value",
-          "tag": "Skill",
           "isPercent": true
         }
       ],
@@ -8700,7 +8663,6 @@
         {
           "attr": "技能伤害",
           "addType": "Value",
-          "tag": "Skill",
           "isPercent": true
         }
       ],
@@ -8941,7 +8903,6 @@
         {
           "attr": "近战增伤",
           "addType": "Value",
-          "tag": "Melee",
           "isPercent": true
         }
       ],
@@ -8982,7 +8943,6 @@
         {
           "attr": "近战增伤",
           "addType": "Value",
-          "tag": "Melee",
           "isPercent": true
         }
       ],
@@ -9023,7 +8983,6 @@
         {
           "attr": "近战增伤",
           "addType": "Value",
-          "tag": "Melee",
           "isPercent": true
         }
       ],
@@ -9064,7 +9023,6 @@
         {
           "attr": "近战增伤",
           "addType": "Value",
-          "tag": "Melee",
           "isPercent": true
         }
       ],
@@ -9105,7 +9063,6 @@
         {
           "attr": "近战增伤",
           "addType": "Value",
-          "tag": "Melee",
           "isPercent": true
         }
       ],
@@ -9180,7 +9137,6 @@
     {
       "id": 150401,
       "plan": 4,
-      "passiveEffectId": 150411,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -9310,7 +9266,6 @@
           310202
         ]
       },
-      "passiveEffectId": 310211,
       "skillReplacements": {
         "310201": {
           "id": 310212,
@@ -9334,7 +9289,6 @@
           310203
         ]
       },
-      "passiveEffectId": 310212,
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
@@ -9378,7 +9332,6 @@
           320303
         ]
       },
-      "passiveEffectId": 320311,
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
@@ -9395,7 +9348,6 @@
           420101
         ]
       },
-      "passiveEffectId": 420111,
       "minValue": 10,
       "maxValue": 10,
       "totalValueLevel": 1,
@@ -9407,7 +9359,6 @@
     {
       "id": 2030301,
       "plan": 4,
-      "passiveEffectId": 2030201,
       "minValue": 1,
       "maxValue": 1,
       "totalValueLevel": 1,
@@ -9457,7 +9408,6 @@
   "inlays": [
     {
       "id": 7001101,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3101": [
           1,
@@ -9486,7 +9436,6 @@
     },
     {
       "id": 7001102,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3111": [
           1,
@@ -9515,7 +9464,6 @@
     },
     {
       "id": 7001103,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3121": [
           1,
@@ -9544,7 +9492,6 @@
     },
     {
       "id": 7001104,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3131": [
           1,
@@ -9573,7 +9520,6 @@
     },
     {
       "id": 7001105,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3141": [
           1,
@@ -9602,7 +9548,6 @@
     },
     {
       "id": 7001201,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3201": [
           1,
@@ -9631,7 +9576,6 @@
     },
     {
       "id": 7001202,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3211": [
           1,
@@ -9660,7 +9604,6 @@
     },
     {
       "id": 7001203,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3221": [
           1,
@@ -9689,7 +9632,6 @@
     },
     {
       "id": 7001204,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3231": [
           1,
@@ -9718,7 +9660,6 @@
     },
     {
       "id": 7001205,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3241": [
           1,
@@ -9747,7 +9688,6 @@
     },
     {
       "id": 7001301,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3301": [
           1,
@@ -9776,7 +9716,6 @@
     },
     {
       "id": 7001302,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3311": [
           1,
@@ -9805,7 +9744,6 @@
     },
     {
       "id": 7001303,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3321": [
           1,
@@ -9834,7 +9772,6 @@
     },
     {
       "id": 7001304,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3331": [
           1,
@@ -9863,7 +9800,6 @@
     },
     {
       "id": 7001305,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3341": [
           1,
@@ -9892,7 +9828,6 @@
     },
     {
       "id": 7001401,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3401": [
           1,
@@ -9921,7 +9856,6 @@
     },
     {
       "id": 7001402,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3411": [
           1,
@@ -9950,7 +9884,6 @@
     },
     {
       "id": 7001403,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3421": [
           1,
@@ -9979,7 +9912,6 @@
     },
     {
       "id": 7001404,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3431": [
           1,
@@ -10008,7 +9940,6 @@
     },
     {
       "id": 7001405,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3441": [
           1,
@@ -10037,7 +9968,6 @@
     },
     {
       "id": 7001501,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3501": [
           1,
@@ -10066,7 +9996,6 @@
     },
     {
       "id": 7001502,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3511": [
           1,
@@ -10095,7 +10024,6 @@
     },
     {
       "id": 7001503,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3521": [
           1,
@@ -10124,7 +10052,6 @@
     },
     {
       "id": 7001504,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3531": [
           1,
@@ -10153,7 +10080,6 @@
     },
     {
       "id": 7001505,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3541": [
           1,
@@ -10182,7 +10108,6 @@
     },
     {
       "id": 7001601,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3601": [
           1,
@@ -10211,7 +10136,6 @@
     },
     {
       "id": 7001602,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3611": [
           1,
@@ -10240,7 +10164,6 @@
     },
     {
       "id": 7001603,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3621": [
           1,
@@ -10269,7 +10192,6 @@
     },
     {
       "id": 7001604,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3631": [
           1,
@@ -10298,7 +10220,6 @@
     },
     {
       "id": 7001605,
-      "inlayType": 0,
       "affixIdsBySlot": {
         "3641": [
           1,

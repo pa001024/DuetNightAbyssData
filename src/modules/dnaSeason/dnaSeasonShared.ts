@@ -197,12 +197,10 @@ export function attrEntryOut(entry: Row, attrConfig: Row, owner: string): Record
     put(out, "element", canonical?.element)
     put(out, "addType", typeof entry.AddType === "string" ? entry.AddType : undefined)
     put(out, "type", typeof entry.Type === "string" ? entry.Type : undefined)
-    put(out, "tag", typeof entry.Tag === "string" ? entry.Tag : undefined)
     put(out, "damageTag", typeof entry.DamageTag === "string" ? entry.DamageTag : undefined)
     put(out, "rateZone", typeof entry.RateZone === "string" ? entry.RateZone : undefined)
     put(out, "elementType", typeof entry.ElementType === "string" ? entry.ElementType : undefined)
     put(out, "allowModMultiplier", typeof entry.AllowModMultiplier === "string" ? entry.AllowModMultiplier : undefined)
-    if (entry.IndividualRateZone !== undefined) out.individualRateZone = numberValue(entry.IndividualRateZone)
     if (entry.AllowSkillIntensity !== undefined)
         out.allowSkillIntensity = entry.AllowSkillIntensity === true || numberValue(entry.AllowSkillIntensity) === 1
     if (entry.SupLimitRate !== undefined) out.supLimitRate = numberValue(entry.SupLimitRate)

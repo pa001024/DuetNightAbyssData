@@ -158,7 +158,8 @@ describe("DNASeasonEquip 装备与词缀", () => {
         const affix1006 = tree.affixes.find((affix: any) => affix.id === 1006)
         expect(affix1006.exclusionAffixIds).toEqual([1007, 1008, 1009, 1010, 1011])
         const affix2001 = tree.affixes.find((affix: any) => affix.id === 2001)
-        expect(affix2001).toMatchObject({ plan: 4, passiveEffectId: 9001 })
+        expect(affix2001).toMatchObject({ plan: 4 })
+        expect(affix2001.passiveEffectId).toBeUndefined()
         expect(affix2001.desc.__t).toBe("lt")
     })
 
@@ -187,10 +188,10 @@ describe("DNASeasonEquip 装备与词缀", () => {
         const tree = await equipTree()
         expect(tree.inlays[0]).toMatchObject({
             id: 7001101,
-            inlayType: 0,
             affixIdsBySlot: { "3101": [1, 3], "3102": [2, 4], "3103": [5, 6, 7] },
             breakdown: { itemIds: [7001001], itemCounts: [1], priceId: 7000101, price: 200 },
         })
+        expect(tree.inlays[0].inlayType).toBeUndefined()
     })
 
     test("被动词缀 DescValues 在构建期按 RollLevel 1 计算", async () => {
@@ -261,7 +262,7 @@ describe("DNASeasonEquip 装备与词缀", () => {
         // activateSkills 原样保留；310201 本身没有 ActivateSkills（全表唯一 Buff 间接路径）
         expect(affixOf(180101).activateSkills).toEqual({ "180101": 180112 })
         expect(affixOf(310201).activateSkills).toBeUndefined()
-        expect(affixOf(310201).passiveEffectId).toBe(310211)
+        expect(affixOf(310201).passiveEffectId).toBeUndefined()
         expect(
             tree.affixes.filter((affix: any) => affix.skillReplacements && !affix.activateSkills).map((affix: any) => affix.id)
         ).toEqual([310201])
